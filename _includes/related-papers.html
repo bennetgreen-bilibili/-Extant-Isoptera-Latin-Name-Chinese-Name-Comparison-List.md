@@ -33,7 +33,7 @@
   <p class="species-papers-empty">{{ T.papers_no_results }}</p>
   {%- endif -%}
   <p class="species-papers-actions">
-    <a class="papers-cta" href="{{ site.base_url }}{{ LP }}/papers/?q={{ page.latin | uri_escape }}&amp;syn=1">{% if page.lang == 'en' %}Papers on this species, synonyms included →{% elsif page.lang == 'es' %}Artículos sobre esta especie, sinónimos incluidos →{% else %}检索本种文献（含异名）→{% endif %}</a>
+    <a class="papers-cta" href="{{ site.base_url }}{{ LP }}/papers/?q={{ page.latin | uri_escape }}&amp;syn=1" rel="nofollow">{% if page.lang == 'en' %}Papers on this species, synonyms included →{% elsif page.lang == 'es' %}Artículos sobre esta especie, sinónimos incluidos →{% else %}检索本种文献（含异名）→{% endif %}</a>
     <a href="https://openalex.org/works?search={{ page.latin | uri_escape }}" target="_blank" rel="noopener">OpenAlex</a>
     <a href="https://scholar.google.com/scholar?q={{ page.latin | uri_escape }}" target="_blank" rel="noopener">Google Scholar</a>
     <a href="https://kns.cnki.net/kns8s/defaultresult/index?kw={{ page.latin | uri_escape }}" target="_blank" rel="noopener">{% if page.lang == 'en' or page.lang == 'es' %}CNKI{% else %}知网{% endif %}</a>

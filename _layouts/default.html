@@ -96,6 +96,22 @@
 {%- endif -%}
 <meta name="description" content="{{ meta_desc | escape }}">
 <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{% endif %}">
+{%- comment -%}
+  站内检索的参数页（?q=、?syn= 以及由它们派生的筛选参数）在渲染后改成 noindex, follow：
+  /papers/、/list/name-issues/、/photos/ 都会把筛选状态写进 URL，站内链接把这些
+  「搜索结果页」交给 Google 后会被当成独立页面收录（有展示、无点击）。GitHub Pages
+  没有服务端，无法按 query 输出不同 HTML，只能改同一枚 meta；Google 以渲染后的 DOM
+  为准，基页（不带参数）仍保持 index。已经静态 noindex 的页面（如 search.md）跳过。
+{%- endcomment -%}
+{%- unless page.noindex -%}
+<script>
+(function () {
+  if (!/[?&](q|syn)=/.test(location.search)) return;
+  var m = document.querySelector('meta[name="robots"]');
+  if (m) m.setAttribute('content', 'noindex, follow');
+})();
+</script>
+{%- endunless -%}
 <meta name="author" content="{{ site.author }}">
 <link rel="canonical" href="{{ canonical_url }}">
 <meta property="og:site_name" content="{{ og_site_name }}">
