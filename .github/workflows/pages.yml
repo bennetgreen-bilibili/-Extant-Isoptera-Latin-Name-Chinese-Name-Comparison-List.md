@@ -86,6 +86,11 @@ jobs:
       - name: Build sitemap-core.xml (taxonomy hubs first)
         run: python .github/workflows/build_sitemap_core.py
 
+      # 按「语言 + 页面类型」拆分的五份 sitemap 分片：URL 集合与 sitemap.xml 相同，
+      # 拆开是为了在 Search Console 的 Sitemaps 报告里分别看各语言的收录数
+      - name: Build per-language sitemap shards
+        run: python .github/workflows/build_sitemap_shards.py
+
       # 命名差异看板数据（/list/name-issues/）：从 GBIF / COL / BSF 缓存整理，确定性输出
       - name: Build name-issues dashboard data
         run: python .github/workflows/build_name_issues.py --write
@@ -443,5 +448,19 @@ jobs:
           python-version: "3.12"
 
       - name: Submit changed URLs to IndexNow (Bing/Yandex/Seznam/Naver)
-        continue-on-error: true
-        run: python .github/workflows/indexnow.py --changed
+        shell: bash
+        run: |
+          set +e
+          python .github/workflows/indexnow.py --changed
+          code=$?
+          if [ "$code" -eq 2 ]; then
+            echo "IndexNow：本次提交没有可提交的 URL（exit 2，视为成功）" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if [ "$code" -ne 0 ]; then
+            # 原来这一步挂着 continue-on-error: true，等于把失败藏起来（2026-11 之前一次都没成功过也没人知道）。
+            # 现在失败会让 job 变红，并在 job summary 里留一行。
+            echo "IndexNow 提交失败（exit $code）：检查根目录 IndexNow key 文件、sitemap 可达性与 endpoints 返回码。" >> "$GITHUB_STEP_SUMMARY"
+            exit "$code"
+          fi
+          echo "IndexNow：已提交变更 URL。" >> "$GITHUB_STEP_SUMMARY"

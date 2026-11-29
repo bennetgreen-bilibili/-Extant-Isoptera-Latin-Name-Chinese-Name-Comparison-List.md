@@ -1,0 +1,31 @@
+{%- comment -%}
+  把 front matter 的 type_locality 收拾成能放进 meta description 的短形式。
+
+  原始值来自物种描述库，形态有三种噪声：
+    1) 一个种列了多个产地，用「; 」分隔（部分条目累计几百字符，最长的 464 字符）；
+    2) 每个产地后面跟着经纬度方括号（"Argentina: Formosa: Formosa [ 26.1833S 58.1833W ]"）；
+    3) 没查到具体地点的条目写成 "Panama: ?"、"Egypt: ?"、"Cameroon: Abo; Sierra Leone: ?"。
+
+  所以依次：只取第一个产地 → 去掉方括号及其后的经纬度 → 去掉「: ?」占位符。
+  页面正文里的完整产地不受影响，这里只作用于 description。
+
+  调用方式：assign tlv，再 capture 包住 include；结果放在 tl_out。
+{%- endcomment -%}
+{%- assign tl_first = tlv | split: '; ' | first -%}
+{%- assign tl_out = tl_first | split: '[' | first | strip -%}
+{%- assign tl_out = tl_out | remove: ': ?' | strip -%}
+{%- comment -%}
+  还得去掉「存疑」标记的残留：源数据用问号标未定地点，位置不固定——"South Africa: Cape Province?"、
+  "Cameroon: (Mapanja?)"、"Papua New Guinea: Graget Island (= Kranket Island?)"。
+  只管这一个字段，正文不动。
+{%- endcomment -%}
+{%- assign tl_out = tl_out | remove: '?' | remove: '？' | strip -%}
+{%- assign tl_out_size = tl_out | size -%}
+{%- if tl_out_size > 0 -%}
+  {%- assign tl_last = tl_out | slice: -1, 1 -%}
+  {%- if tl_last == ':' or tl_last == '：' or tl_last == ',' or tl_last == '，' or tl_last == '.' or tl_last == '。' or tl_last == ';' or tl_last == '；' -%}
+    {%- assign tl_n = tl_out_size | minus: 1 -%}
+    {%- assign tl_out = tl_out | slice: 0, tl_n -%}
+  {%- endif -%}
+{%- endif -%}
+{{- tl_out -}}

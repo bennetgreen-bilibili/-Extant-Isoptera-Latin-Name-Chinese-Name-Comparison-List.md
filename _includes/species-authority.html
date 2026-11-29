@@ -143,7 +143,8 @@
 
   {%- assign issue_count = site.data.name_issues.meta.by_latin[page.latin] -%}
   {%- if issue_count -%}
-  <p class="authority-board-link"><a href="{{ site.base_url }}{{ LP }}/list/name-issues/?q={{ page.latin | uri_escape }}" rel="nofollow">{% if en %}Name discrepancies: {{ issue_count }} pending checks for this species{% elsif es %}Discrepancias de nombres: {{ issue_count }} comprobaciones pendientes para esta especie{% else %}命名差异看板：该种有 {{ issue_count }} 条待核对{% endif %} →</a></p>
+  {%- comment -%}静态 HTML 不带 ?q=：查询串在点击时由 assets/site.js 拼上（P0-2）{%- endcomment -%}
+  <p class="authority-board-link"><a href="{{ site.base_url }}{{ LP }}/list/name-issues/" data-qparam="q" data-qvalue="{{ page.latin | uri_escape }}" rel="nofollow">{% if en %}Name discrepancies: {{ issue_count }} pending checks for this species{% elsif es %}Discrepancias de nombres: {{ issue_count }} comprobaciones pendientes para esta especie{% else %}命名差异看板：该种有 {{ issue_count }} 条待核对{% endif %} →</a></p>
   {%- endif -%}
 </section>
 {%- endif -%}

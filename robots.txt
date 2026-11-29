@@ -49,5 +49,15 @@ Allow: /
 # 新域名抓取配额有限时，先在 Search Console 提交这一份，等这批页稳定收录再提交下面整份。
 # Google 不把 sitemap 当抓取队列，也不看 <priority>；真正的排序信号是站内链接与页面质量。
 Sitemap: https://termite-extant-isoptera.org/sitemap-core.xml
+
+# 按「语言 + 页面类型」拆开的五份分片（.github/workflows/build_sitemap_shards.py 生成）。
+# 覆盖的 URL 与下面整份 sitemap.xml 完全相同，拆开只为在 Search Console 的 Sitemaps 报告里
+# 分别看到每一片自己的「已编入索引 / 已发现未编入索引」，从而定位收录缺口落在哪个语言。
+Sitemap: https://termite-extant-isoptera.org/sitemap-species-zh.xml
+Sitemap: https://termite-extant-isoptera.org/sitemap-species-en.xml
+Sitemap: https://termite-extant-isoptera.org/sitemap-species-es.xml
+Sitemap: https://termite-extant-isoptera.org/sitemap-taxonomy.xml
+Sitemap: https://termite-extant-isoptera.org/sitemap-pages.xml
+
 Sitemap: https://termite-extant-isoptera.org/sitemap.xml
 Sitemap: https://termite-extant-isoptera.org/sitemap.txt

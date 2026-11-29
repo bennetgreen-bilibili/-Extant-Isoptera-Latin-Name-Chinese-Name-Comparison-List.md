@@ -463,9 +463,30 @@
     for (var i = 0; i < details.length; i++) details[i].open = true;
   }
 
+  /* 站内检索入口（「检索本种文献」「命名差异看板」）：静态 HTML 里只给基址，
+     查询串在点击时才拼到地址上。这样搜索引擎拿不到 ?q= 这类参数 URL，
+     而人点进去仍然是筛选好的结果页。见 _reports/搜索表现优化方案-2026-11-29.md §4 P0-2。 */
+  function setupParamLinks() {
+    document.addEventListener('click', function (ev) {
+      if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      var el = ev.target;
+      while (el && el.nodeType !== 1) el = el.parentNode;
+      var link = el && el.closest ? el.closest('a[data-qparam]') : null;
+      if (!link) return;
+      var param = link.getAttribute('data-qparam');
+      var value = link.getAttribute('data-qvalue') || '';
+      var extra = link.getAttribute('data-qextra') || '';
+      var href = link.getAttribute('href') || '';
+      if (!param || !value || !href) return;
+      var sep = href.indexOf('?') === -1 ? '?' : '&';
+      ev.preventDefault();
+      window.location.href = href + sep + param + '=' + value + (extra ? '&' + extra : '');
+    });
+  }
+
   function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
   ready(function () {
-    setupToc(); italicizeTaxa(); wrapTables(); setupBackTop(); setupCitations(); setupTheme(); setupNavScrollHint();
+    setupToc(); italicizeTaxa(); wrapTables(); setupBackTop(); setupCitations(); setupTheme(); setupNavScrollHint(); setupParamLinks();
     window.addEventListener('beforeprint', openCiteDetailsForPrint);
   });
 })();

@@ -1,0 +1,73 @@
+{%- comment -%}
+  在词边界上截断一段描述文本（只输出文本，不输出标签）。
+
+  调用方式（先 assign 两个变量，再用 capture 包住 include）：
+
+    {%- assign dt_text = 要截的字符串 -%}
+    {%- assign dt_limit = 158 -%}
+    {%- capture out -%}{%- include desc-truncate.html -%}{%- endcapture -%}
+
+  为什么不用 Jekyll 自带的 truncate：它按字符硬切，英文句子会停在半个词上。线上实测
+  /en/species/ 随机 40 页，40 页的 description 尾巴都是这种断词形式（"Thaila…"、
+  "Mar…"、"Santa Catalina Mo…"），既占掉字符预算又显得粗糙。
+
+  这里的做法：按空格切词后逐词累加，最后一个词会顶破上限时整词丢掉，再补一个「…」。
+  没有空格的长串（中文、连续的拉丁地名）退回按字符硬切，否则会一个词都放不进去。
+{%- endcomment -%}
+{%- assign dt_words = dt_text | split: ' ' -%}
+{%- assign dt_size = dt_text | size -%}
+{%- assign dt_buf = '' -%}
+{%- if dt_size > dt_limit -%}
+  {%- assign dt_over = false -%}
+  {%- for dt_w in dt_words -%}
+    {%- if dt_over -%}{%- break -%}{%- endif -%}
+    {%- if dt_buf == '' -%}
+      {%- assign dt_try = dt_w -%}
+    {%- else -%}
+      {%- assign dt_try = dt_buf | append: ' ' | append: dt_w -%}
+    {%- endif -%}
+    {%- assign dt_try_size = dt_try | size -%}
+    {%- if dt_try_size > dt_limit -%}
+      {%- assign dt_over = true -%}
+      {%- comment -%}
+        溢出的是「一个长串」（中日文地名列表没有空格，永远是同一个词；连续的地名串同理）时，
+        整串丢掉等于把剩下的预算一起扔掉——实测会出现「……尖白蚁亚科（Apicotermitinae）。分布…」
+        这种断在半句上的尾巴。这种情况下取它的前缀把预算填满，再补省略号。
+        判据是「剩余预算 > 24 且这一串 > 24」：英文单词几乎不会这么长，所以英文仍然停在词边界上。
+      {%- endcomment -%}
+      {%- assign dt_buf_size = dt_buf | size -%}
+      {%- assign dt_rem = dt_limit | minus: dt_buf_size | minus: 1 -%}
+      {%- assign dt_w_size = dt_w | size -%}
+      {%- if dt_rem > 24 and dt_w_size > 24 -%}
+        {%- assign dt_fill = dt_w | slice: 0, dt_rem -%}
+        {%- if dt_buf == '' -%}
+          {%- assign dt_buf = dt_fill -%}
+        {%- else -%}
+          {%- assign dt_buf = dt_buf | append: ' ' | append: dt_fill -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- else -%}
+      {%- assign dt_buf = dt_try -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign dt_half = dt_limit | divided_by: 2 -%}
+  {%- assign dt_buf_size = dt_buf | size -%}
+  {%- if dt_buf_size < dt_half -%}
+    {%- assign dt_buf = dt_text | slice: 0, dt_limit -%}
+  {%- endif -%}
+  {%- comment -%}
+    丢掉末尾的标点再补省略号：截到「…模式产地 Malaysia:」比「…模式产地 Malaysia」更难看，
+    冒号、逗号、分号、破折号都算未完成的痕迹。
+  {%- endcomment -%}
+  {%- for dt_i in (1..3) -%}
+    {%- assign dt_last = dt_buf | slice: -1, 1 -%}
+    {%- if ':：,，;；、·-–— ' contains dt_last -%}
+      {%- assign dt_short = dt_buf | size | minus: 1 -%}
+      {%- assign dt_buf = dt_buf | slice: 0, dt_short -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign dt_buf = dt_buf | append: '…' -%}
+{%- else -%}
+  {%- assign dt_buf = dt_text -%}
+{%- endif -%}
+{{- dt_buf -}}

@@ -9,76 +9,158 @@
        便于逐页打磨措辞；
     2) 物种页（_species/ 下 3089 条 + 68 亚种，三语各一份）：front matter 没有 description，
        用拉丁学名 + 命名人年份 + 科/亚科 + 分布 + 模式产地自动拼一段唯一描述，再接该语言的
-       品牌尾巴，最后统一截到 160 字。en/es 页用 distribution_en（地名保留原文）与英/西句式，
-       中文页用 distribution_zh；
+       品牌尾巴。en/es 页用 distribution_en（地名保留原文）与英/西句式，中文页用 distribution_zh；
     3) 文章页：excerpt 去 HTML 后接站点后缀，供以后新增文章自动得到合格长度；
     4) 兜底：_config.yml 里按语言的 description_zh / description_en / description_es。
 
-  排序原则：唯一信息（学名/分布/模式产地）在前，站点品牌句在后；
-  截断因此只会切掉尾巴，不会把页面的独特信息切没。
+  排序原则：唯一信息（学名/分布/模式产地）在前，站点品牌句在后。
+
+  两处收敛（2026-11-29，见 _reports/搜索表现优化方案-2026-11-29.md §4 P0-1）：
+    · 截断走 _includes/desc-truncate.html，在词边界上停，不再出现 "Thaila…" 这种半个词；
+      分布单独先截到 110 字，好让后面的字段也有位置；全文上限 158 字 + 省略号。
+    · 模式产地走 _includes/type-locality-clean.html：只取第一个产地、去掉经纬度方括号、
+      去掉 "Panama: ?" 这种占位符，避免把几百字符的坐标串塞进 description。
+    · 品牌尾巴与模式产地都是「装得下才要」的可选项：整段拼不进 158 字时逐级丢弃，
+      以一句完整的话收尾；只有连核心信息都放不下，才在词边界上截（见下面三级阶梯）。
+      原来的写法是核心已含模式产地、再整体截断，结果 en 有 77% 的物种页以「…」结尾。
 {%- endcomment -%}
 {%- assign meta_desc = '' -%}
 {%- if page.description and page.description != '' -%}
   {%- assign meta_desc = page.description -%}
 {%- elsif page.collection == 'species' or page.species_page -%}
   {%- assign sci = page.latin | append: ' ' | append: page.author_year -%}
+  {%- if page.type_locality -%}
+    {%- assign tlv = page.type_locality -%}
+    {%- capture tl -%}{%- include type-locality-clean.html -%}{%- endcapture -%}
+    {%- assign tl_size = tl | size -%}
+  {%- endif -%}
+  {%- assign meta_core = '' -%}
+  {%- assign meta_brand = '' -%}
+  {%- assign meta_tl_seg = '' -%}
+  {%- assign meta_end = '。' -%}
   {%- if page.lang == 'en' -%}
-    {%- assign meta_desc = sci | append: ' (' | append: page.zh | append: '). Family ' | append: page.family_latin -%}
+    {%- assign meta_end = '.' -%}
+    {%- assign meta_core = sci | append: ' (' | append: page.zh | append: '). ' | append: page.family_latin -%}
     {%- if page.subfamily_latin -%}
-      {%- assign meta_desc = meta_desc | append: ', subfamily ' | append: page.subfamily_latin -%}
+      {%- assign meta_core = meta_core | append: ': ' | append: page.subfamily_latin -%}
     {%- endif -%}
     {%- if page.distribution_en -%}
-      {%- assign dist = page.distribution_en | truncate: 60, '…' -%}
-      {%- assign meta_desc = meta_desc | append: '. Distribution: ' | append: dist -%}
+      {%- assign dt_text = page.distribution_en -%}
+      {%- assign dt_limit = 110 -%}
+      {%- capture dist -%}{%- include desc-truncate.html -%}{%- endcapture -%}
+      {%- assign dist = dist | strip -%}
+      {%- assign dist_size = dist | size -%}
+      {%- if dist_size > 0 -%}
+        {%- assign dist_last = dist | slice: -1, 1 -%}
+        {%- if dist_last == '.' or dist_last == '。' -%}
+          {%- assign dist_n = dist_size | minus: 1 -%}
+          {%- assign dist = dist | slice: 0, dist_n -%}
+        {%- endif -%}
+      {%- endif -%}
+      {%- assign meta_core = meta_core | append: '. Distribution: ' | append: dist -%}
     {%- elsif page.parent_latin -%}
-      {%- assign meta_desc = meta_desc | append: '. Parent species ' | append: page.parent_latin | append: ' (' | append: page.parent_zh | append: ')' -%}
+      {%- assign meta_core = meta_core | append: '. Parent species ' | append: page.parent_latin | append: ' (' | append: page.parent_zh | append: ')' -%}
     {%- endif -%}
-    {%- if page.type_locality -%}
-      {%- assign meta_desc = meta_desc | append: '. Type locality: ' | append: page.type_locality -%}
+    {%- if tl_size and tl_size > 0 -%}
+      {%- assign meta_tl_seg = '. Type locality: ' | append: tl -%}
     {%- endif -%}
-    {%- assign meta_desc = meta_desc | append: '. An annotated Latin–Chinese checklist of extant Isoptera (termites): classification, distribution maps, congeners, literature and GB/T 7714, BibTeX and RIS citations.' -%}
+    {%- assign meta_brand = '. An annotated Latin–Chinese checklist of extant Isoptera (termites): classification, distribution maps, congeners, literature and GB/T 7714, BibTeX and RIS citations.' -%}
   {%- elsif page.lang == 'es' -%}
-    {%- assign meta_desc = sci | append: ' (' | append: page.zh | append: '). Familia ' | append: page.family_latin -%}
+    {%- assign meta_end = '.' -%}
+    {%- assign meta_core = sci | append: ' (' | append: page.zh | append: '). ' | append: page.family_latin -%}
     {%- if page.subfamily_latin -%}
-      {%- assign meta_desc = meta_desc | append: ', subfamilia ' | append: page.subfamily_latin -%}
+      {%- assign meta_core = meta_core | append: ': ' | append: page.subfamily_latin -%}
     {%- endif -%}
     {%- if page.distribution_en -%}
-      {%- assign dist = page.distribution_en | truncate: 60, '…' -%}
-      {%- assign meta_desc = meta_desc | append: '. Distribución: ' | append: dist -%}
+      {%- assign dt_text = page.distribution_en -%}
+      {%- assign dt_limit = 110 -%}
+      {%- capture dist -%}{%- include desc-truncate.html -%}{%- endcapture -%}
+      {%- assign dist = dist | strip -%}
+      {%- assign dist_size = dist | size -%}
+      {%- if dist_size > 0 -%}
+        {%- assign dist_last = dist | slice: -1, 1 -%}
+        {%- if dist_last == '.' or dist_last == '。' -%}
+          {%- assign dist_n = dist_size | minus: 1 -%}
+          {%- assign dist = dist | slice: 0, dist_n -%}
+        {%- endif -%}
+      {%- endif -%}
+      {%- assign meta_core = meta_core | append: '. Distribución: ' | append: dist -%}
     {%- elsif page.parent_latin -%}
-      {%- assign meta_desc = meta_desc | append: '. Especie parental ' | append: page.parent_latin | append: ' (' | append: page.parent_zh | append: ')' -%}
+      {%- assign meta_core = meta_core | append: '. Especie parental ' | append: page.parent_latin | append: ' (' | append: page.parent_zh | append: ')' -%}
     {%- endif -%}
-    {%- if page.type_locality -%}
-      {%- assign meta_desc = meta_desc | append: '. Localidad tipo: ' | append: page.type_locality -%}
+    {%- if tl_size and tl_size > 0 -%}
+      {%- assign meta_tl_seg = '. Localidad tipo: ' | append: tl -%}
     {%- endif -%}
-    {%- assign meta_desc = meta_desc | append: '. Lista comentada latín–chino de Isoptera (termitas) actuales: clasificación, mapas de distribución, congéneres, bibliografía y citas GB/T 7714, BibTeX y RIS.' -%}
+    {%- assign meta_brand = '. Lista comentada latín–chino de Isoptera (termitas) actuales: clasificación, mapas de distribución, congéneres, bibliografía y citas GB/T 7714, BibTeX y RIS.' -%}
   {%- else -%}
-    {%- assign meta_desc = page.zh | append: '（' | append: sci | append: '）：' | append: page.family_zh | append: '（' | append: page.family_latin | append: '）' -%}
+    {%- assign meta_core = page.zh | append: '（' | append: sci | append: '）：' | append: page.family_zh | append: '（' | append: page.family_latin | append: '）' -%}
     {%- if page.subfamily_zh -%}
-      {%- assign meta_desc = meta_desc | append: page.subfamily_zh | append: '（' | append: page.subfamily_latin | append: '）' -%}
+      {%- assign meta_core = meta_core | append: page.subfamily_zh | append: '（' | append: page.subfamily_latin | append: '）' -%}
     {%- endif -%}
     {%- if page.distribution_zh -%}
-      {%- assign dist = page.distribution_zh | truncate: 60, '…' -%}
-      {%- assign meta_desc = meta_desc | append: '。分布 ' | append: dist -%}
+      {%- assign dt_text = page.distribution_zh -%}
+      {%- assign dt_limit = 110 -%}
+      {%- capture dist -%}{%- include desc-truncate.html -%}{%- endcapture -%}
+      {%- assign dist = dist | strip -%}
+      {%- assign dist_size = dist | size -%}
+      {%- if dist_size > 0 -%}
+        {%- assign dist_last = dist | slice: -1, 1 -%}
+        {%- if dist_last == '.' or dist_last == '。' -%}
+          {%- assign dist_n = dist_size | minus: 1 -%}
+          {%- assign dist = dist | slice: 0, dist_n -%}
+        {%- endif -%}
+      {%- endif -%}
+      {%- assign meta_core = meta_core | append: '。分布 ' | append: dist -%}
     {%- elsif page.parent_zh -%}
-      {%- assign meta_desc = meta_desc | append: '。隶属 ' | append: page.parent_zh | append: '（' | append: page.parent_latin | append: '）' -%}
+      {%- assign meta_core = meta_core | append: '。隶属 ' | append: page.parent_zh | append: '（' | append: page.parent_latin | append: '）' -%}
     {%- endif -%}
-    {%- assign meta_desc = meta_desc | append: '，模式产地 ' | append: page.type_locality -%}
-    {%- assign meta_desc = meta_desc | append: '。白蚁名录（现生等翅下目）：分类位置、模式产地、分布地图、同属物种、参考文献与 GB/T 7714、BibTeX、RIS 引用格式。' -%}
+    {%- if tl_size and tl_size > 0 -%}
+      {%- assign meta_tl_seg = '，模式产地 ' | append: tl -%}
+    {%- endif -%}
+    {%- assign meta_brand = '。白蚁名录（现生等翅下目）：分类位置、模式产地、分布地图、同属物种、参考文献与 GB/T 7714、BibTeX、RIS 引用格式。' -%}
   {%- endif -%}
-  {%- assign meta_desc = meta_desc | truncate: 160, '…' -%}
+  {%- comment -%}
+    三级阶梯（2026-11-29 二次调整）：模式产地是可选项，不能因为它把整段挤到截断。
+      ① 核心 + 模式产地 + 品牌句都放得下 → 全都要；
+      ② 核心 + 模式产地放得下 → 丢掉品牌句，用完整句收尾；
+      ③ 只有核心放得下 → 连模式产地一起丢，用完整句收尾；
+      ④ 连核心都超 → 才在词边界上截核心。
+    实测 3,021 个有 distribution_en 的物种里，③ 能覆盖 93.5%，② 覆盖 67.1%，
+    对比原来的「一律截断」（en 77% 以省略号结尾）是质变。
+  {%- endcomment -%}
+  {%- assign meta_core2 = meta_core -%}
+  {%- if meta_tl_seg != '' -%}
+    {%- assign meta_core2 = meta_core | append: meta_tl_seg -%}
+  {%- endif -%}
+  {%- assign merged = meta_core2 | append: meta_brand -%}
+  {%- assign merged_size = merged | size -%}
+  {%- assign core2_size = meta_core2 | size -%}
+  {%- assign core_size = meta_core | size -%}
+  {%- if merged_size <= 158 -%}
+    {%- assign meta_desc = merged -%}
+  {%- elsif core2_size <= 158 -%}
+    {%- assign meta_desc = meta_core2 | append: meta_end -%}
+  {%- elsif core_size <= 158 -%}
+    {%- assign meta_desc = meta_core | append: meta_end -%}
+  {%- else -%}
+    {%- assign dt_text = meta_core -%}
+    {%- assign dt_limit = 158 -%}
+    {%- capture meta_desc -%}{%- include desc-truncate.html -%}{%- endcapture -%}
+  {%- endif -%}
 {%- elsif page.collection == 'posts' and page.excerpt -%}
   {%- assign excerpt_txt = page.excerpt | strip_html | normalize_whitespace | strip -%}
-  {%- assign meta_desc = excerpt_txt | append: ' — 白蚁名录博客：现生等翅下目的版本更新、分类讨论与参考文献导读。' -%}
-  {%- assign meta_desc = meta_desc | truncate: 160, '…' -%}
+  {%- assign dt_text = excerpt_txt | append: ' — 白蚁名录博客：现生等翅下目的版本更新、分类讨论与参考文献导读。' -%}
+  {%- assign dt_limit = 158 -%}
+  {%- capture meta_desc -%}{%- include desc-truncate.html -%}{%- endcapture -%}
 {%- else -%}
   {%- if page.lang == 'en' -%}
-    {%- assign meta_desc = site.description_en | default: site.description -%}
+    {%- assign dt_text = site.description_en | default: site.description -%}
   {%- elsif page.lang == 'es' -%}
-    {%- assign meta_desc = site.description_es | default: site.description -%}
+    {%- assign dt_text = site.description_es | default: site.description -%}
   {%- else -%}
-    {%- assign meta_desc = site.description_zh | default: site.description -%}
+    {%- assign dt_text = site.description_zh | default: site.description -%}
   {%- endif -%}
-  {%- assign meta_desc = meta_desc | truncate: 160, '…' -%}
+  {%- assign dt_limit = 158 -%}
+  {%- capture meta_desc -%}{%- include desc-truncate.html -%}{%- endcapture -%}
 {%- endif -%}
 {{- meta_desc -}}
