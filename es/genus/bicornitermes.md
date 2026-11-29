@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Bicornitermes (双角白蚁属) — listado"
+title: "Bicornitermes (双角白蚁属): 4 especies"
 description: "El género Bicornitermes (双角白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 4 especies. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

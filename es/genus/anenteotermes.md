@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Anenteotermes (无甲白蚁属) — listado"
+title: "Anenteotermes (无甲白蚁属): 11 especies"
 description: "El género Anenteotermes (无甲白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 11 especies. Ver abajo."
 lang: es
 single_lang: true

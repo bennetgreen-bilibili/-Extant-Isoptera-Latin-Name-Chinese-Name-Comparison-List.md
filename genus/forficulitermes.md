@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "剪白蚁属 Forficulitermes 物种名录"
+title: "剪白蚁属 Forficulitermes 物种名录（1 种）"
 description: "剪白蚁属（Forficulitermes）是白蚁科（Termitidae）下的一个属，隶属剪白蚁亚科（Forficulitermitinae），本站收录 1 种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。属的分类位置见名录索引与上级科、亚科页面。详见名录索引。"
 lang: zh-CN
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Prorhinotermes (原鼻白蚁属) checklist"
+title: "Prorhinotermes (原鼻白蚁属): 12 species"
 description: "The genus Prorhinotermes (原鼻白蚁属) belongs to the family Psammotermitidae (沙白蚁科); the site records 12 species. Morphology and etymology are summarized above."
 lang: en
 single_lang: true

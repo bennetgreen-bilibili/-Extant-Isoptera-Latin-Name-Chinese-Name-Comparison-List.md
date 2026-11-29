@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Familia Archotermopsidae (古白蚁科) — listado"
+title: "Archotermopsidae (古白蚁科): 2 géneros, 5 especies"
 description: "La familia Archotermopsidae (古白蚁科) es una de las familias de termitas actuales (Isoptera); el sitio registra 2 géneros, 5 especies y 2 subespecies. Ver abajo."
 lang: es
 single_lang: true

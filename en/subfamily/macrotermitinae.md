@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamily Macrotermitinae (大白蚁亚科) checklist"
+title: "Macrotermitinae (大白蚁亚科): 12 genera, 373 species"
 description: "The subfamily Macrotermitinae (大白蚁亚科) belongs to the family Termitidae (白蚁科); the site records 12 genera, 373 species and 16 subspecies. See the list below."
 lang: en
 single_lang: true

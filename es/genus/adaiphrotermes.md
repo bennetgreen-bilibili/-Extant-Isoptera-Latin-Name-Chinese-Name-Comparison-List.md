@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Adaiphrotermes (和白蚁属) — listado"
+title: "Adaiphrotermes (和白蚁属): 3 especies"
 description: "El género Adaiphrotermes (和白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 3 especies. Ver abajo."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Diversitermes (歧白蚁属) checklist"
+title: "Diversitermes (歧白蚁属): 4 species"
 description: "The genus Diversitermes (歧白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 4 species. See below."
 lang: en
 single_lang: true

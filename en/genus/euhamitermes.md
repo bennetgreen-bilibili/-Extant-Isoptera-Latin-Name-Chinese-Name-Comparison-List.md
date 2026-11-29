@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Euhamitermes (亮白蚁属) checklist"
+title: "Euhamitermes (亮白蚁属): 24 species"
 description: "The genus Euhamitermes (亮白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 24 species. See below."
 lang: en
 single_lang: true

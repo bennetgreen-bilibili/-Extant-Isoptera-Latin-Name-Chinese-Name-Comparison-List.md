@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Kemneritermes (凯姆勒白蚁属) — listado"
+title: "Kemneritermes (凯姆勒白蚁属): 1 especie"
 description: "El género Kemneritermes (凯姆勒白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 1 especie. Ver abajo."
 lang: es
 single_lang: true

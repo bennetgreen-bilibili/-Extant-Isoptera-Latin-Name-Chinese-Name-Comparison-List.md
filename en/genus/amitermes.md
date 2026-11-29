@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Amitermes (弓白蚁属) checklist"
+title: "Amitermes (弓白蚁属): 113 species"
 description: "The genus Amitermes (弓白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Amitermitinae (弓白蚁亚科); the site records 113 species. See the list below."
 lang: en
 single_lang: true

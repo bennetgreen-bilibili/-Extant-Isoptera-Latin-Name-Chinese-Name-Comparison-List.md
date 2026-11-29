@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Postelectrotermes (后琥珀白蚁属) checklist"
+title: "Postelectrotermes (后琥珀白蚁属): 15 species"
 description: "The genus Postelectrotermes (后琥珀白蚁属) belongs to the family Kalotermitidae (木白蚁科); the site records 15 species. Morphology and etymology are summarized above."
 lang: en
 single_lang: true

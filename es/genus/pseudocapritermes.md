@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Pseudocapritermes (伪扭白蚁属) — listado"
+title: "Pseudocapritermes (伪扭白蚁属): 19 especies"
 description: "El género Pseudocapritermes (伪扭白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 19 especies."
 lang: es
 single_lang: true

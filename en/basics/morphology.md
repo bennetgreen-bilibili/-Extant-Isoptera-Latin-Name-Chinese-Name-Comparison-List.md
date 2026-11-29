@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Termite Basics — Morphology
+title: "Termite Morphology: Castes, Head, Wings, Soldier and Internal Organs"
 description: "Termite morphology term by term: head, fontanelle, mandibles, wings, tarsi, abdominal plates and internal organs, with Latin/English names, caste notes and a note on competing names for the same structure."
 lang: en
 author: 班奈特格林 (Bennet Green)

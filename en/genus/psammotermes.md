@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Psammotermes (沙白蚁属) checklist"
+title: "Psammotermes (沙白蚁属): 6 species"
 description: "The genus Psammotermes (沙白蚁属) belongs to the family Psammotermitidae (沙白蚁科); the site records 6 species. Morphology and etymology are summarized above."
 lang: en
 single_lang: true

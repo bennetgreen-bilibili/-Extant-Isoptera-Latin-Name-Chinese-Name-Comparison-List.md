@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Family Mastotermitidae (澳白蚁科) checklist"
+title: "Mastotermitidae (澳白蚁科): 1 genus, 1 species"
 description: "The family Mastotermitidae (澳白蚁科) is one of the extant termite families (Isoptera); the site records 1 genus and 1 species. See below. See the list below."
 lang: en
 single_lang: true

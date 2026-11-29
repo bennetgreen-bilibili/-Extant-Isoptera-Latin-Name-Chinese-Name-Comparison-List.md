@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "稀白蚁属 Speculitermes 物种名录"
+title: "稀白蚁属 Speculitermes 物种名录（13 种）"
 description: "稀白蚁属（Speculitermes）是白蚁科（Termitidae）下的一个属，隶属尖白蚁亚科（Apicotermitinae），本站收录 13 种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。属的分类位置见名录索引与上级科、亚科页面。详见名录索引。按分类系统逐级排列。"
 lang: zh-CN
 single_lang: true

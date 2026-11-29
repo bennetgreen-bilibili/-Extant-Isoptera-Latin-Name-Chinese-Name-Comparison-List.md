@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Ahmaditermes (钝颚白蚁属) checklist"
+title: "Ahmaditermes (钝颚白蚁属): 21 species"
 description: "The genus Ahmaditermes (钝颚白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 21 species. See below."
 lang: en
 single_lang: true

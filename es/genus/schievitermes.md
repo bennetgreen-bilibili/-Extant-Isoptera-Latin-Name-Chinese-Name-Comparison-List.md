@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Schievitermes (不对称白蚁属) — listado"
+title: "Schievitermes (不对称白蚁属): 1 especie"
 description: "El género Schievitermes (不对称白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Neocapritermitinae (新扭白蚁亚科); el sitio registra 1 especie. Ver abajo."
 lang: es
 single_lang: true

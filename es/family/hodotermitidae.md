@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Familia Hodotermitidae (草白蚁科) — listado"
+title: "Hodotermitidae (草白蚁科): 3 géneros, 21 especies"
 description: "La familia Hodotermitidae (草白蚁科) es una de las familias de termitas actuales (Isoptera); el sitio registra 3 géneros y 21 especies. Ver abajo. Ver el listado."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Parrhinotermes (棒鼻白蚁属) checklist"
+title: "Parrhinotermes (棒鼻白蚁属): 13 species"
 description: "The genus Parrhinotermes (棒鼻白蚁属) belongs to the family Rhinotermitidae (鼻白蚁科); the site records 13 species. Morphology and etymology are summarized above."
 lang: en
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Unguitermes (爪白蚁属) — listado"
+title: "Unguitermes (爪白蚁属): 7 especies"
 description: "El género Unguitermes (爪白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 7 especies. Ver abajo."
 lang: es
 single_lang: true

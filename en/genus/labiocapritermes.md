@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Labiocapritermes (唇扭白蚁属) checklist"
+title: "Labiocapritermes (唇扭白蚁属): 4 species"
 description: "The genus Labiocapritermes (唇扭白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Mirocapritermitinae (瘤白蚁亚科); the site records 4 species. See below."
 lang: en
 single_lang: true

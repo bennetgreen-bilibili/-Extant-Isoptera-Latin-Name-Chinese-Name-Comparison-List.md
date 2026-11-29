@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Tauritermes (牛白蚁属) — listado"
+title: "Tauritermes (牛白蚁属): 4 especies"
 description: "El género Tauritermes (牛白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 4 especies. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

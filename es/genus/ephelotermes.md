@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Ephelotermes (棒颚白蚁属) — listado"
+title: "Ephelotermes (棒颚白蚁属): 6 especies"
 description: "El género Ephelotermes (棒颚白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Termitinae (白蚁亚科); el sitio registra 6 especies. Ver el listado."
 lang: es
 single_lang: true

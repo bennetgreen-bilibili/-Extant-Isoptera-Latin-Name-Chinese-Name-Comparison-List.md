@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "似锥白蚁属 Subulioiditermes 物种名录"
+title: "似锥白蚁属 Subulioiditermes 物种名录（3 种）"
 description: "似锥白蚁属（Subulioiditermes）是白蚁科（Termitidae）下的一个属，隶属象白蚁亚科（Nasutitermitinae），本站收录 3 种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。属的分类位置见名录索引与上级科、亚科页面。详见名录索引。按分类系统逐级排列。"
 lang: zh-CN
 single_lang: true

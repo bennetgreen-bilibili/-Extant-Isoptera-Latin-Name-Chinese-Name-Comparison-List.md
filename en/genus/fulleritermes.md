@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Fulleritermes (富勒白蚁属) checklist"
+title: "Fulleritermes (富勒白蚁属): 4 species"
 description: "The genus Fulleritermes (富勒白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 4 species. See below."
 lang: en
 single_lang: true

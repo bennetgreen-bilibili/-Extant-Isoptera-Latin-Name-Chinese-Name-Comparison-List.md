@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Euchilotermes (真唇白蚁属) checklist"
+title: "Euchilotermes (真唇白蚁属): 4 species"
 description: "The genus Euchilotermes (真唇白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 4 species, 2 subspecies."
 lang: en
 single_lang: true

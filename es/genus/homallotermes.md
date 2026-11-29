@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Homallotermes (平白蚁属) — listado"
+title: "Homallotermes (平白蚁属): 4 especies"
 description: "El género Homallotermes (平白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 4 especies. Ver abajo."
 lang: es
 single_lang: true

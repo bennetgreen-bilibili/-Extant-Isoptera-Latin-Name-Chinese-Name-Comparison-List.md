@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Bandeiratermes (班代拉白蚁属) — listado"
+title: "Bandeiratermes (班代拉白蚁属): 2 especies"
 description: "El género Bandeiratermes (班代拉白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 2 especies. Ver abajo."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Hoplotermes (武白蚁属) — listado"
+title: "Hoplotermes (武白蚁属): 1 especie"
 description: "El género Hoplotermes (武白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Amitermitinae (弓白蚁亚科); el sitio registra 1 especie. Ver el listado."
 lang: es
 single_lang: true

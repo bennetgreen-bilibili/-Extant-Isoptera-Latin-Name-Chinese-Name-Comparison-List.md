@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Apagotermes (疲白蚁属) checklist"
+title: "Apagotermes (疲白蚁属): 1 species"
 description: "The genus Apagotermes (疲白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 1 species. See the list below."
 lang: en
 single_lang: true

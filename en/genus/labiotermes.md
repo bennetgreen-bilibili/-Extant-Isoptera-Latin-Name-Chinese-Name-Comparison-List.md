@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Labiotermes (厚唇白蚁属) checklist"
+title: "Labiotermes (厚唇白蚁属): 10 species"
 description: "The genus Labiotermes (厚唇白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Syntermitinae (聚白蚁亚科); the site records 10 species. See the list below."
 lang: en
 single_lang: true

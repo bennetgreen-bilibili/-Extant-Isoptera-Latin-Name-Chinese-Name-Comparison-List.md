@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Engelitermes (恩格尔白蚁属) checklist"
+title: "Engelitermes (恩格尔白蚁属): 1 species"
 description: "The genus Engelitermes (恩格尔白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Engelitermitinae (恩格尔白蚁亚科); the site records 1 species. See below."
 lang: en
 single_lang: true

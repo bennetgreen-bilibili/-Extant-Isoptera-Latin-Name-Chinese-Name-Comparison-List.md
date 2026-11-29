@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Comatermes (毛白蚁属) checklist"
+title: "Comatermes (毛白蚁属): 1 species"
 description: "The genus Comatermes (毛白蚁属) belongs to the family Kalotermitidae (木白蚁科); the site records 1 species. Every species and subspecies of the genus is listed below."
 lang: en
 single_lang: true

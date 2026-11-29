@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "孔白蚁亚科 Foraminitermitinae 属与物种名录"
+title: "孔白蚁亚科 Foraminitermitinae 属与物种名录（3 属、10 种）"
 description: "孔白蚁亚科（Foraminitermitinae）是白蚁科（Termitidae）下的一个亚科，本站收录 3 个属、10 个种。本页列出该亚科下属的全部属及其物种数量，逐级链接到属页面与物种页面。物种页包含拉丁学名与命名人年份、中文正名、模式产地、分布地图、同属物种、参考文献与引用格式。详见名录索引。"
 lang: zh-CN
 single_lang: true

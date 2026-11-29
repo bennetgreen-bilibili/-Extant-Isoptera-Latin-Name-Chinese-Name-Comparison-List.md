@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Uncitermes (弯钩白蚁属) — listado"
+title: "Uncitermes (弯钩白蚁属): 2 especies"
 description: "El género Uncitermes (弯钩白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 2 especies. Ver abajo."
 lang: es
 single_lang: true

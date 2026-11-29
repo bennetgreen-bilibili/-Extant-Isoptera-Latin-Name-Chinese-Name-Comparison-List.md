@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "大白蚁亚科 Macrotermitinae 属与物种名录"
+title: "大白蚁亚科 Macrotermitinae 属与物种名录（12 属、373 种）"
 description: "大白蚁亚科（Macrotermitinae）是白蚁科（Termitidae）下的一个亚科，本站收录 12 个属、373 个种、16 个亚种。本页列出该亚科下属的全部属及其物种数量，逐级链接到属页面与物种页面。物种页包含拉丁学名与命名人年份、中文正名、模式产地、分布地图、同属物种、参考文献与引用格式。"
 lang: zh-CN
 single_lang: true

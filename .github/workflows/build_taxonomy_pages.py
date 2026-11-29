@@ -192,13 +192,14 @@ WORDS = {
 }
 
 # 页面标题（front matter title）。zh 沿用原文；en/es 把拉丁名放前、中文正名放括注里。
+# 标题带本站实际收录的数量：同名查询的 SERP 前两位通常是 Wikipedia 与 GBIF，
+# 名称 + 数量能说明这一页给的是哪个级别的完整清单；数字从 _species 汇总，随数据版本自动变，
+# 不要手写（亚种数不进标题，正文与 meta description 里另有）。
 TITLE_FMT = {
-    "zh-CN": {"family": "%s %s 分类名录", "subfamily": "%s %s 属与物种名录",
-              "genus": "%s %s 物种名录"},
-    "en": {"family": "Family %s (%s) checklist", "subfamily": "Subfamily %s (%s) checklist",
-           "genus": "Genus %s (%s) checklist"},
-    "es": {"family": "Familia %s (%s) — listado", "subfamily": "Subfamilia %s (%s) — listado",
-           "genus": "Género %s (%s) — listado"},
+    "zh-CN": {"family": "%s %s 分类名录（%s）", "subfamily": "%s %s 属与物种名录（%s）",
+              "genus": "%s %s 物种名录（%s）"},
+    "en": {"family": "%s (%s): %s", "subfamily": "%s (%s): %s", "genus": "%s (%s): %s"},
+    "es": {"family": "%s (%s): %s", "subfamily": "%s (%s): %s", "genus": "%s (%s): %s"},
 }
 
 # h1 的阶元前缀（en/es）。zh 页的 h1 是「中文名 + 拉丁名」，不加前缀。
@@ -1121,10 +1122,25 @@ def main():
             return desc_zh(rank, fam=fam, sub=sub, gen=gen)
         return desc_foreign(lang, rank, fam=fam, sub=sub, gen=gen)
 
-    def page_title(lang, rank, zh, latin):
+    def title_counts(lang, rank, fam=None, sub=None, gen=None):
+        """标题里的收录数量：属页给种数，亚科 / 科页给属数与种数。"""
+        if rank == "genus":
+            return count_unit(lang, gen["species"], "species")
+        if rank == "subfamily":
+            genera, species = len(sub["genera"]), sub["species"]
+        else:
+            genera, species = len(fam["genera"]), fam["species"]
         if lang == "zh-CN":
-            return TITLE_FMT[lang][rank] % (zh, latin)
-        return TITLE_FMT[lang][rank] % (display_latin(latin), zh)
+            return "%s、%s" % (plural(genera, WORDS[lang]["genus"]),
+                                plural(species, WORDS[lang]["species"]))
+        return "%s, %s" % (count_unit(lang, genera, "genus"),
+                           count_unit(lang, species, "species"))
+
+    def page_title(lang, rank, zh, latin, fam=None, sub=None, gen=None):
+        counts = title_counts(lang, rank, fam=fam, sub=sub, gen=gen)
+        if lang == "zh-CN":
+            return TITLE_FMT[lang][rank] % (zh, latin, counts)
+        return TITLE_FMT[lang][rank] % (display_latin(latin), zh, counts)
 
     def front_matter(lang, title, description, permalink, breadcrumb, image, family_id,
                      last_modified=None, has_map=False, taxon_search=False,
@@ -1533,7 +1549,7 @@ def main():
             )
             desc = desc_for(lang, "family", fam=fam)
             outputs[OUT_DIRS[lang]["family"] / (fid + ".md")] = (
-                front_matter(lang, page_title(lang, "family", fam["zh"], fam["latin"]), desc,
+                front_matter(lang, page_title(lang, "family", fam["zh"], fam["latin"], fam=fam), desc,
                              "/family/%s/" % fid, breadcrumb_for(lang, "family", fam=fam),
                              image_path(fid), fid,
                              has_map=has_geo("family", fid), taxon_search=True,
@@ -1575,7 +1591,7 @@ def main():
             )
             desc = desc_for(lang, "subfamily", sub=sub)
             outputs[OUT_DIRS[lang]["subfamily"] / (sid + ".md")] = (
-                front_matter(lang, page_title(lang, "subfamily", sub["zh"], sub["latin"]), desc,
+                front_matter(lang, page_title(lang, "subfamily", sub["zh"], sub["latin"], sub=sub), desc,
                              "/subfamily/%s/" % sid,
                              breadcrumb_for(lang, "subfamily", fam=fam, sub=sub),
                              image_path(sid), fam["id"],
@@ -1626,7 +1642,7 @@ def main():
             )
             desc = desc_for(lang, "genus", gen=gen)
             outputs[OUT_DIRS[lang]["genus"] / (gid + ".md")] = (
-                front_matter(lang, page_title(lang, "genus", gen["zh"], gen["latin"]), desc,
+                front_matter(lang, page_title(lang, "genus", gen["zh"], gen["latin"], gen=gen), desc,
                              "/genus/%s/" % gid,
                              breadcrumb_for(lang, "genus", fam=fam,
                                             sub=subfamilies.get(gen["subfamily"]), gen=gen),

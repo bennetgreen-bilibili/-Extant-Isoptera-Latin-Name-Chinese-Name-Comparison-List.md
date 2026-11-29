@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Eucryptotermes (真砂白蚁属) checklist"
+title: "Eucryptotermes (真砂白蚁属): 2 species"
 description: "The genus Eucryptotermes (真砂白蚁属) belongs to the family Kalotermitidae (木白蚁科); the site records 2 species. Morphology and etymology are summarized above."
 lang: en
 single_lang: true

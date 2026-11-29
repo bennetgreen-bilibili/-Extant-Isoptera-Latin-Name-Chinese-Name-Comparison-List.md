@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Cyrilliotermes (壶头白蚁属) — listado"
+title: "Cyrilliotermes (壶头白蚁属): 4 especies"
 description: "El género Cyrilliotermes (壶头白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 4 especies. Ver abajo."
 lang: es
 single_lang: true

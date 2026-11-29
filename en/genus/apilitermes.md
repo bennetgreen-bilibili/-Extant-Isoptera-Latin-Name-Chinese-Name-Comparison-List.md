@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Apilitermes (无毛白蚁属) checklist"
+title: "Apilitermes (无毛白蚁属): 1 species"
 description: "The genus Apilitermes (无毛白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 1 species. See the list below."
 lang: en
 single_lang: true

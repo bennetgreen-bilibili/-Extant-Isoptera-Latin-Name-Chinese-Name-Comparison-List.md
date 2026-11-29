@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamilia Neocapritermitinae (新扭白蚁亚科) — listado"
+title: "Neocapritermitinae (新扭白蚁亚科): 3 géneros, 20 especies"
 description: "La subfamilia Neocapritermitinae (新扭白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 3 géneros y 20 especies. Ver abajo. Ver el listado."
 lang: es
 single_lang: true

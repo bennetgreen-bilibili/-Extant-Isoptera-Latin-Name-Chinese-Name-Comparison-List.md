@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Nitiditermes (净白蚁属) — listado"
+title: "Nitiditermes (净白蚁属): 15 especies"
 description: "El género Nitiditermes (净白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 15 especies. Ver abajo."
 lang: es
 single_lang: true

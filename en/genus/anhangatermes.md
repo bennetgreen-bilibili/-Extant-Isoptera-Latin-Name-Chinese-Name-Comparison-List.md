@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Anhangatermes (魔白蚁属) checklist"
+title: "Anhangatermes (魔白蚁属): 5 species"
 description: "The genus Anhangatermes (魔白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 5 species. See below."
 lang: en
 single_lang: true

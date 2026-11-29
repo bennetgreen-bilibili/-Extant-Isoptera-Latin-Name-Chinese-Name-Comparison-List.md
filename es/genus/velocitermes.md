@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Velocitermes (快白蚁属) — listado"
+title: "Velocitermes (快白蚁属): 9 especies"
 description: "El género Velocitermes (快白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 9 especies. Ver abajo."
 lang: es
 single_lang: true

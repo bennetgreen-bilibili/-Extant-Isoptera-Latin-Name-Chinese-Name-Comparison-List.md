@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Longustitermes (长工白蚁属) — listado"
+title: "Longustitermes (长工白蚁属): 1 especie"
 description: "El género Longustitermes (长工白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 1 especie. Ver abajo."
 lang: es
 single_lang: true

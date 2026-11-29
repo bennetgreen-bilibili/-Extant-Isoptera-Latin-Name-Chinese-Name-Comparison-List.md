@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamilia Promirotermitinae (前奇白蚁亚科) — listado"
+title: "Promirotermitinae (前奇白蚁亚科): 2 géneros, 39 especies"
 description: "La subfamilia Promirotermitinae (前奇白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 2 géneros, 39 especies y 2 subespecies. Ver abajo."
 lang: es
 single_lang: true

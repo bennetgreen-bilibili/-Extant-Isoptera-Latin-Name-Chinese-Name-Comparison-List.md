@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Procornitermes (前角白蚁属) — listado"
+title: "Procornitermes (前角白蚁属): 5 especies"
 description: "El género Procornitermes (前角白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 5 especies. Ver abajo."
 lang: es
 single_lang: true

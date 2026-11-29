@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Planicapritermes (平扭白蚁属) checklist"
+title: "Planicapritermes (平扭白蚁属): 2 species"
 description: "The genus Planicapritermes (平扭白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Neocapritermitinae (新扭白蚁亚科); the site records 2 species. See below."
 lang: en
 single_lang: true

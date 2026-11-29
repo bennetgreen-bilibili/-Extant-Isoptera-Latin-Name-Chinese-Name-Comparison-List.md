@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Embiratermes (生白蚁属) checklist"
+title: "Embiratermes (生白蚁属): 9 species"
 description: "The genus Embiratermes (生白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Syntermitinae (聚白蚁亚科); the site records 9 species. See the list below."
 lang: en
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Lophotermes (小脊突白蚁属) — listado"
+title: "Lophotermes (小脊突白蚁属): 9 especies"
 description: "El género Lophotermes (小脊突白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Termitinae (白蚁亚科); el sitio registra 9 especies. Ver el listado."
 lang: es
 single_lang: true

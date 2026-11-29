@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamily Amitermitinae (弓白蚁亚科) checklist"
+title: "Amitermitinae (弓白蚁亚科): 14 genera, 194 species"
 description: "The subfamily Amitermitinae (弓白蚁亚科) belongs to the family Termitidae (白蚁科); the site records 14 genera, 194 species and 4 subspecies. See the list below."
 lang: en
 single_lang: true

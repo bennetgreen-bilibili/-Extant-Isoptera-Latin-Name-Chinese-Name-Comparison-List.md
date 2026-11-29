@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Serritermes (齿白蚁属) — listado"
+title: "Serritermes (齿白蚁属): 1 especie"
 description: "El género Serritermes (齿白蚁属) pertenece a la familia Serritermitidae (齿白蚁科); el sitio registra 1 especie. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

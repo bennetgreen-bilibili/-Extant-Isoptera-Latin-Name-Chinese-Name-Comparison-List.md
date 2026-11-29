@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Cristatitermes (脊突白蚁属) — listado"
+title: "Cristatitermes (脊突白蚁属): 6 especies"
 description: "El género Cristatitermes (脊突白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Termitinae (白蚁亚科); el sitio registra 6 especies. Ver abajo."
 lang: es
 single_lang: true

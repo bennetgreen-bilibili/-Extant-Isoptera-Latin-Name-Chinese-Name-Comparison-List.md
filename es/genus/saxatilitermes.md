@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Saxatilitermes (石白蚁属) — listado"
+title: "Saxatilitermes (石白蚁属): 1 especie"
 description: "El género Saxatilitermes (石白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Termitinae (白蚁亚科); el sitio registra 1 especie. Ver el listado."
 lang: es
 single_lang: true

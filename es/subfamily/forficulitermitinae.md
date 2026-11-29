@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamilia Forficulitermitinae (剪白蚁亚科) — listado"
+title: "Forficulitermitinae (剪白蚁亚科): 1 género, 1 especie"
 description: "La subfamilia Forficulitermitinae (剪白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 1 género y 1 especie. Ver abajo. Ver el índice del listado."
 lang: es
 single_lang: true

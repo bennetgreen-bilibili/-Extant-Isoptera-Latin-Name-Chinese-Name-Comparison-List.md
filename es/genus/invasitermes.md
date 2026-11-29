@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Invasitermes (闯白蚁属) — listado"
+title: "Invasitermes (闯白蚁属): 2 especies"
 description: "El género Invasitermes (闯白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Amitermitinae (弓白蚁亚科); el sitio registra 2 especies. Ver abajo."
 lang: es
 single_lang: true

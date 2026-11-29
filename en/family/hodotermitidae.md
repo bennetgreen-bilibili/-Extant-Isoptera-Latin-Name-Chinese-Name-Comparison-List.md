@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Family Hodotermitidae (草白蚁科) checklist"
+title: "Hodotermitidae (草白蚁科): 3 genera, 21 species"
 description: "The family Hodotermitidae (草白蚁科) is one of the extant termite families (Isoptera); the site records 3 genera and 21 species. See below. See the list below."
 lang: en
 single_lang: true

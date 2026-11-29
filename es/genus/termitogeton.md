@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Termitogeton (寡脉白蚁属) — listado"
+title: "Termitogeton (寡脉白蚁属): 2 especies"
 description: "El género Termitogeton (寡脉白蚁属) pertenece a la familia Termitogetonidae (寡脉白蚁科); el sitio registra 2 especies. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

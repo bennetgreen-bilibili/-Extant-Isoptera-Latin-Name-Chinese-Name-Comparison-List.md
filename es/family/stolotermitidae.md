@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Familia Stolotermitidae (胄白蚁科) — listado"
+title: "Stolotermitidae (胄白蚁科): 2 géneros, 10 especies"
 description: "La familia Stolotermitidae (胄白蚁科) es una de las familias de termitas actuales (Isoptera); el sitio registra 2 géneros y 10 especies. Ver abajo. Ver el listado."
 lang: es
 single_lang: true

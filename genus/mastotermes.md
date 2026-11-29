@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "澳白蚁属 Mastotermes 物种名录"
+title: "澳白蚁属 Mastotermes 物种名录（1 种）"
 description: "澳白蚁属（Mastotermes）是澳白蚁科（Mastotermitidae）下的一个属，本站收录 1 种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。每一条目均可跳转到对应的物种页面，查看拉丁学名、命名人年份、中文正名、参考文献与引用格式。详见名录索引。按分类系统逐级排列。"
 lang: zh-CN
 single_lang: true

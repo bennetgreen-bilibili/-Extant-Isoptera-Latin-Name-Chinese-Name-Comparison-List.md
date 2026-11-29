@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Mimeutermes (仿白蚁属) — listado"
+title: "Mimeutermes (仿白蚁属): 6 especies"
 description: "El género Mimeutermes (仿白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 6 especies. Ver abajo."
 lang: es
 single_lang: true

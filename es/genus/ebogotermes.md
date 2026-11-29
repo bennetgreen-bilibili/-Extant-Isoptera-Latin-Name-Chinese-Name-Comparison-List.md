@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Ebogotermes (埃博戈白蚁属) — listado"
+title: "Ebogotermes (埃博戈白蚁属): 1 especie"
 description: "El género Ebogotermes (埃博戈白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 1 especie. Ver abajo."
 lang: es
 single_lang: true

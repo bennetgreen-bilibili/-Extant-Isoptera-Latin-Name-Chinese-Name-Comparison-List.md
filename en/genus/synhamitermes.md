@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Synhamitermes (同钩白蚁属) checklist"
+title: "Synhamitermes (同钩白蚁属): 4 species"
 description: "The genus Synhamitermes (同钩白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Amitermitinae (弓白蚁亚科); the site records 4 species. See below."
 lang: en
 single_lang: true

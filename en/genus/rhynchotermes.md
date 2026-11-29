@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Rhynchotermes (喙白蚁属) checklist"
+title: "Rhynchotermes (喙白蚁属): 8 species"
 description: "The genus Rhynchotermes (喙白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Syntermitinae (聚白蚁亚科); the site records 8 species. See the list below."
 lang: en
 single_lang: true

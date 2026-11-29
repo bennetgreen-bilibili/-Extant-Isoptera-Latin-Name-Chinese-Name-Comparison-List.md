@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamilia Cubitermitinae (方白蚁亚科) — listado"
+title: "Cubitermitinae (方白蚁亚科): 28 géneros, 149 especies"
 description: "La subfamilia Cubitermitinae (方白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 28 géneros, 149 especies y 10 subespecies. Ver el listado."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Allodontermes (奇齿白蚁属) checklist"
+title: "Allodontermes (奇齿白蚁属): 3 species"
 description: "The genus Allodontermes (奇齿白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Macrotermitinae (大白蚁亚科); the site records 3 species. See below."
 lang: en
 single_lang: true

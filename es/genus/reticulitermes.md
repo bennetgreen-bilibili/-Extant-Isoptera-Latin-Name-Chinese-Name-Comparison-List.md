@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Reticulitermes (散白蚁属) — listado"
+title: "Reticulitermes (散白蚁属): 140 especies"
 description: "El género Reticulitermes (散白蚁属) pertenece a la familia Heterotermitidae (异白蚁科); el sitio registra 140 especies, 6 subespecies. Ver abajo. Ver el listado."
 lang: es
 single_lang: true

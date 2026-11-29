@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Grallatotermes (高跷白蚁属) checklist"
+title: "Grallatotermes (高跷白蚁属): 7 species"
 description: "The genus Grallatotermes (高跷白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 7 species. See below."
 lang: en
 single_lang: true

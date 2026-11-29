@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Syntermes (聚白蚁属) checklist"
+title: "Syntermes (聚白蚁属): 23 species"
 description: "The genus Syntermes (聚白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Syntermitinae (聚白蚁亚科); the site records 23 species. See the list below."
 lang: en
 single_lang: true

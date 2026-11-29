@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Procubitermes (原方白蚁属) checklist"
+title: "Procubitermes (原方白蚁属): 9 species"
 description: "The genus Procubitermes (原方白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 9 species. See below."
 lang: en
 single_lang: true

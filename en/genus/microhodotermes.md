@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Microhodotermes (小草白蚁属) checklist"
+title: "Microhodotermes (小草白蚁属): 3 species"
 description: "The genus Microhodotermes (小草白蚁属) belongs to the family Hodotermitidae (草白蚁科); the site records 3 species. Morphology and etymology are summarized above."
 lang: en
 single_lang: true

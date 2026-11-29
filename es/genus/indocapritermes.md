@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Indocapritermes (印扭白蚁属) — listado"
+title: "Indocapritermes (印扭白蚁属): 1 especie"
 description: "El género Indocapritermes (印扭白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 1 especie. Ver abajo."
 lang: es
 single_lang: true

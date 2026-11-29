@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Mucrotermes (锐尖白蚁属) checklist"
+title: "Mucrotermes (锐尖白蚁属): 2 species"
 description: "The genus Mucrotermes (锐尖白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 2 species. See the list below."
 lang: en
 single_lang: true

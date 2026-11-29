@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Inquilinitermes (客白蚁属) checklist"
+title: "Inquilinitermes (客白蚁属): 4 species"
 description: "The genus Inquilinitermes (客白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Termitinae (白蚁亚科); the site records 4 species. See the list below."
 lang: en
 single_lang: true

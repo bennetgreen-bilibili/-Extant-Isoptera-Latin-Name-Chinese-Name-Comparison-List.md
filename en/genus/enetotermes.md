@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Enetotermes (针筒白蚁属) checklist"
+title: "Enetotermes (针筒白蚁属): 1 species"
 description: "The genus Enetotermes (针筒白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 1 species. See below."
 lang: en
 single_lang: true

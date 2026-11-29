@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Rotunditermes (圆白蚁属) — listado"
+title: "Rotunditermes (圆白蚁属): 2 especies"
 description: "El género Rotunditermes (圆白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 2 especies. Ver abajo."
 lang: es
 single_lang: true

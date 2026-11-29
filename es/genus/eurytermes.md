@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Eurytermes (宽白蚁属) — listado"
+title: "Eurytermes (宽白蚁属): 6 especies"
 description: "El género Eurytermes (宽白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 6 especies, 2 subespecies."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Dolichorhinotermes (狭鼻白蚁属) checklist"
+title: "Dolichorhinotermes (狭鼻白蚁属): 7 species"
 description: "The genus Dolichorhinotermes (狭鼻白蚁属) belongs to the family Rhinotermitidae (鼻白蚁科); the site records 7 species. Morphology and etymology are summarized above."
 lang: en
 single_lang: true

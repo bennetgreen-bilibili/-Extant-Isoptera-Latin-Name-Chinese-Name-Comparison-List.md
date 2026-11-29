@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Drepanotermes (镰白蚁属) — listado"
+title: "Drepanotermes (镰白蚁属): 24 especies"
 description: "El género Drepanotermes (镰白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Amitermitinae (弓白蚁亚科); el sitio registra 24 especies. Ver abajo."
 lang: es
 single_lang: true

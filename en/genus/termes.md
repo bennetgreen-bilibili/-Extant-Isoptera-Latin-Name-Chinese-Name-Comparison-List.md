@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Termes (白蚁属) checklist"
+title: "Termes (白蚁属): 27 species"
 description: "The genus Termes (白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Termitinae (白蚁亚科); the site records 27 species. See below. See the list below."
 lang: en
 single_lang: true

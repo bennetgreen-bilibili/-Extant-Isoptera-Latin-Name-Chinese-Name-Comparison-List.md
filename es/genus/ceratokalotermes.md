@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Ceratokalotermes (角木白蚁属) — listado"
+title: "Ceratokalotermes (角木白蚁属): 1 especie"
 description: "El género Ceratokalotermes (角木白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 1 especie. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Ruptitermes (腹爆白蚁属) checklist"
+title: "Ruptitermes (腹爆白蚁属): 13 species"
 description: "The genus Ruptitermes (腹爆白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 13 species. See below."
 lang: en
 single_lang: true

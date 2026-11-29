@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Sphaerotermes (圆球白蚁属) — listado"
+title: "Sphaerotermes (圆球白蚁属): 1 especie"
 description: "El género Sphaerotermes (圆球白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Sphaerotermitinae (圆球白蚁亚科); el sitio registra 1 especie. Ver abajo."
 lang: es
 single_lang: true

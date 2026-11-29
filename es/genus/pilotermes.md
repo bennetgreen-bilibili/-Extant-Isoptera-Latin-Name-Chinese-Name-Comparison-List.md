@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Pilotermes (棘白蚁属) — listado"
+title: "Pilotermes (棘白蚁属): 1 especie"
 description: "El género Pilotermes (棘白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 1 especie. Ver el listado."
 lang: es
 single_lang: true

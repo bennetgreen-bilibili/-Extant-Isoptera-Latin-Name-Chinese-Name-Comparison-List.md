@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Rinacapritermes (丽娜扭白蚁属) checklist"
+title: "Rinacapritermes (丽娜扭白蚁属): 2 species"
 description: "The genus Rinacapritermes (丽娜扭白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Mirocapritermitinae (瘤白蚁亚科); the site records 2 species. See below."
 lang: en
 single_lang: true

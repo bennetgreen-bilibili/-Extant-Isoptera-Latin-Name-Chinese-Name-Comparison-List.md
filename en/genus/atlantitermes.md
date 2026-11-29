@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Atlantitermes (阿特拉斯白蚁属) checklist"
+title: "Atlantitermes (阿特拉斯白蚁属): 8 species"
 description: "The genus Atlantitermes (阿特拉斯白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 8 species. See below."
 lang: en
 single_lang: true

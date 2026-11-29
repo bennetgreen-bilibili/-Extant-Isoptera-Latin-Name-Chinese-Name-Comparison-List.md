@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Orientotermes (东方白蚁属) — listado"
+title: "Orientotermes (东方白蚁属): 1 especie"
 description: "El género Orientotermes (东方白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Protohamitermitinae (始钩白蚁亚科); el sitio registra 1 especie. Ver abajo."
 lang: es
 single_lang: true

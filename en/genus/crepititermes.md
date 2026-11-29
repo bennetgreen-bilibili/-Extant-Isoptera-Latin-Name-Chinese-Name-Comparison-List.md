@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Crepititermes (响白蚁属) checklist"
+title: "Crepititermes (响白蚁属): 1 species"
 description: "The genus Crepititermes (响白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Crepititermitinae (响白蚁亚科); the site records 1 species. See below."
 lang: en
 single_lang: true

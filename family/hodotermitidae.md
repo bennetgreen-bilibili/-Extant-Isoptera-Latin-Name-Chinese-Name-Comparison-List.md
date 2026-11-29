@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "草白蚁科 Hodotermitidae 分类名录"
+title: "草白蚁科 Hodotermitidae 分类名录（3 属、21 种）"
 description: "草白蚁科（Hodotermitidae）是现存等翅下目（Isoptera）下的一个科，本站收录 3 个属、21 个种。本页按分类系统列出该科的全部属，并汇总各级物种数量。点击任一属可查看其全部物种与亚种，点击物种可查看模式产地、分布地图、同属物种与 GB/T 7714、BibTeX、RIS 引用格式。"
 lang: zh-CN
 single_lang: true

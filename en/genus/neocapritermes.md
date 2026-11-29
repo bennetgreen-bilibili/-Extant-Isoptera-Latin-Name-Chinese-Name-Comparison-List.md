@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Neocapritermes (新扭白蚁属) checklist"
+title: "Neocapritermes (新扭白蚁属): 17 species"
 description: "The genus Neocapritermes (新扭白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Neocapritermitinae (新扭白蚁亚科); the site records 17 species. See below."
 lang: en
 single_lang: true

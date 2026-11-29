@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Bifiditermes (双裂白蚁属) — listado"
+title: "Bifiditermes (双裂白蚁属): 12 especies"
 description: "El género Bifiditermes (双裂白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 12 especies. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Roisinitermes (罗伊辛白蚁属) — listado"
+title: "Roisinitermes (罗伊辛白蚁属): 1 especie"
 description: "El género Roisinitermes (罗伊辛白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 1 especie. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

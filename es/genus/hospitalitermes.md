@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Hospitalitermes (须白蚁属) — listado"
+title: "Hospitalitermes (须白蚁属): 37 especies"
 description: "Género Hospitalitermes (须白蚁属), de la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 37 especies, 2 subespecies."
 lang: es
 single_lang: true

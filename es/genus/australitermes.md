@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Australitermes (澳大利亚白蚁属) — listado"
+title: "Australitermes (澳大利亚白蚁属): 3 especies"
 description: "El género Australitermes (澳大利亚白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 3 especies. Ver abajo."
 lang: es
 single_lang: true

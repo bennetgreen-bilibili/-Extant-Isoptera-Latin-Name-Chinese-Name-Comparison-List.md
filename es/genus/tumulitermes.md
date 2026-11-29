@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Tumulitermes (冢白蚁属) — listado"
+title: "Tumulitermes (冢白蚁属): 17 especies"
 description: "El género Tumulitermes (冢白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 17 especies. Ver abajo."
 lang: es
 single_lang: true

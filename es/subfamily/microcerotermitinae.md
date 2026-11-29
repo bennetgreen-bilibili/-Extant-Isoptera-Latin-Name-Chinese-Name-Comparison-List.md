@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamilia Microcerotermitinae (锯白蚁亚科) — listado"
+title: "Microcerotermitinae (锯白蚁亚科): 2 géneros, 150 especies"
 description: "La subfamilia Microcerotermitinae (锯白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 2 géneros, 150 especies y 7 subespecies. Ver abajo."
 lang: es
 single_lang: true

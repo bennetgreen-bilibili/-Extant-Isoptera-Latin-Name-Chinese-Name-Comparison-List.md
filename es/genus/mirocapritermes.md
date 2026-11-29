@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Mirocapritermes (瘤白蚁属) — listado"
+title: "Mirocapritermes (瘤白蚁属): 8 especies"
 description: "El género Mirocapritermes (瘤白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 8 especies. Ver abajo."
 lang: es
 single_lang: true

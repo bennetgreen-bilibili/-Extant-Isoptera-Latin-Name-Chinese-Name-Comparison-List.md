@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Ancistrotermes (钩白蚁属) — listado"
+title: "Ancistrotermes (钩白蚁属): 16 especies"
 description: "El género Ancistrotermes (钩白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Macrotermitinae (大白蚁亚科); el sitio registra 16 especies, 2 subespecies."
 lang: es
 single_lang: true

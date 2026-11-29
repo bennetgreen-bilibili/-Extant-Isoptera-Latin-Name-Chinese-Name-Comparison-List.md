@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Gnathamitermes (颚钩白蚁属) — listado"
+title: "Gnathamitermes (颚钩白蚁属): 4 especies"
 description: "El género Gnathamitermes (颚钩白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Amitermitinae (弓白蚁亚科); el sitio registra 4 especies. Ver abajo."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Subulioiditermes (似锥白蚁属) — listado"
+title: "Subulioiditermes (似锥白蚁属): 3 especies"
 description: "El género Subulioiditermes (似锥白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 3 especies. Ver abajo."
 lang: es
 single_lang: true

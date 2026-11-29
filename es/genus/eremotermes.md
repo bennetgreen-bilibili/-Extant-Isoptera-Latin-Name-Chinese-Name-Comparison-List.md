@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Eremotermes (漠白蚁属) — listado"
+title: "Eremotermes (漠白蚁属): 10 especies"
 description: "El género Eremotermes (漠白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Amitermitinae (弓白蚁亚科); el sitio registra 10 especies. Ver abajo."
 lang: es
 single_lang: true

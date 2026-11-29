@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Dicuspiditermes (突扭白蚁属) — listado"
+title: "Dicuspiditermes (突扭白蚁属): 21 especies"
 description: "El género Dicuspiditermes (突扭白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 21 especies."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Longipeditermes (长足白蚁属) checklist"
+title: "Longipeditermes (长足白蚁属): 2 species"
 description: "The genus Longipeditermes (长足白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 2 species. See below."
 lang: en
 single_lang: true

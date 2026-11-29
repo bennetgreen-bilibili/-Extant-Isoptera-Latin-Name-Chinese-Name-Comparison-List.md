@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Familia Hodotermopsidae (原白蚁科) — listado"
+title: "Hodotermopsidae (原白蚁科): 1 género, 1 especie"
 description: "La familia Hodotermopsidae (原白蚁科) es una de las familias de termitas actuales (Isoptera); el sitio registra 1 género y 1 especie. Ver abajo. Ver el listado."
 lang: es
 single_lang: true

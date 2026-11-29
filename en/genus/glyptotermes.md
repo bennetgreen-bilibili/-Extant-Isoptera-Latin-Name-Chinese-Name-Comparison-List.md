@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Glyptotermes (树白蚁属) checklist"
+title: "Glyptotermes (树白蚁属): 131 species"
 description: "The genus Glyptotermes (树白蚁属) belongs to the family Kalotermitidae (木白蚁科); the site records 131 species. Morphology and etymology are summarized above."
 lang: en
 single_lang: true

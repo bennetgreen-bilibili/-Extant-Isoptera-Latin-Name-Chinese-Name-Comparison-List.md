@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Procubitermes (原方白蚁属) — listado"
+title: "Procubitermes (原方白蚁属): 9 especies"
 description: "El género Procubitermes (原方白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 9 especies. Ver abajo."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Hodotermes (草白蚁属) — listado"
+title: "Hodotermes (草白蚁属): 2 especies"
 description: "El género Hodotermes (草白蚁属) pertenece a la familia Hodotermitidae (草白蚁科); el sitio registra 2 especies. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

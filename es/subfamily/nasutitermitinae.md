@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamilia Nasutitermitinae (象白蚁亚科) — listado"
+title: "Nasutitermitinae (象白蚁亚科): 81 géneros, 606 especies"
 description: "La subfamilia Nasutitermitinae (象白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 81 géneros, 606 especies y 10 subespecies. Ver abajo."
 lang: es
 single_lang: true

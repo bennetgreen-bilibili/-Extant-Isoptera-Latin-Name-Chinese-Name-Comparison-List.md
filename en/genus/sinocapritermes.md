@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Sinocapritermes (华扭白蚁属) checklist"
+title: "Sinocapritermes (华扭白蚁属): 16 species"
 description: "The genus Sinocapritermes (华扭白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Mirocapritermitinae (瘤白蚁亚科); the site records 16 species. See below."
 lang: en
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Archotermopsis (古白蚁属) — listado"
+title: "Archotermopsis (古白蚁属): 2 especies"
 description: "El género Archotermopsis (古白蚁属) pertenece a la familia Archotermopsidae (古白蚁科); el sitio registra 2 especies. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

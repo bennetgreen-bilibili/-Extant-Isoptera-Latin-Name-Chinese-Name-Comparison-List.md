@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamilia Mirocapritermitinae (瘤白蚁亚科) — listado"
+title: "Mirocapritermitinae (瘤白蚁亚科): 14 géneros, 135 especies"
 description: "La subfamilia Mirocapritermitinae (瘤白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 14 géneros, 135 especies y 3 subespecies. Ver abajo."
 lang: es
 single_lang: true

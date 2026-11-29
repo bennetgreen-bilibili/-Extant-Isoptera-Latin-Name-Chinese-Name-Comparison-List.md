@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Promirotermes (前奇白蚁属) — listado"
+title: "Promirotermes (前奇白蚁属): 10 especies"
 description: "Género Promirotermes (前奇白蚁属), de la familia Termitidae (白蚁科), en la subfamilia Promirotermitinae (前奇白蚁亚科); el sitio registra 10 especies, 2 subespecies."
 lang: es
 single_lang: true

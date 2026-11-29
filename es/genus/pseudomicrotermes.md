@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Pseudomicrotermes (伪小白蚁属) — listado"
+title: "Pseudomicrotermes (伪小白蚁属): 1 especie"
 description: "El género Pseudomicrotermes (伪小白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Foraminitermitinae (孔白蚁亚科); el sitio registra 1 especie."
 lang: es
 single_lang: true

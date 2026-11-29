@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Krecekitermes (克雷切克白蚁属) checklist"
+title: "Krecekitermes (克雷切克白蚁属): 1 species"
 description: "The genus Krecekitermes (克雷切克白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 1 species. See below."
 lang: en
 single_lang: true

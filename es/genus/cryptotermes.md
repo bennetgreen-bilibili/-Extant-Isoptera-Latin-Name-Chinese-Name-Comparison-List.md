@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Cryptotermes (堆砂白蚁属) — listado"
+title: "Cryptotermes (堆砂白蚁属): 74 especies"
 description: "El género Cryptotermes (堆砂白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 74 especies. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

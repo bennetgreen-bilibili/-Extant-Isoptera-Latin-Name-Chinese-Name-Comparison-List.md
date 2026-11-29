@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Familia Kalotermitidae (木白蚁科) — listado"
+title: "Kalotermitidae (木白蚁科): 23 géneros, 480 especies"
 description: "La familia Kalotermitidae (木白蚁科) es una de las familias de termitas actuales (Isoptera); el sitio registra 23 géneros, 480 especies y 4 subespecies. Ver abajo."
 lang: es
 single_lang: true

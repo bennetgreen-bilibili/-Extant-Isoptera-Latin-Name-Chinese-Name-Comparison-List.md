@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Allognathotermes (异颚白蚁属) checklist"
+title: "Allognathotermes (异颚白蚁属): 3 species"
 description: "The genus Allognathotermes (异颚白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 3 species. See below."
 lang: en
 single_lang: true

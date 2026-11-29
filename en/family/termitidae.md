@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Family Termitidae (白蚁科) checklist"
+title: "Termitidae (白蚁科): 280 genera, 2144 species"
 description: "The family Termitidae (白蚁科) is one of the extant termite families (Isoptera); the site records 18 subfamilies, 280 genera, 2144 species and 54 subspecies."
 lang: en
 single_lang: true

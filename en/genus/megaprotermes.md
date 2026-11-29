@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Megaprotermes (大前白蚁属) checklist"
+title: "Megaprotermes (大前白蚁属): 1 species"
 description: "The genus Megaprotermes (大前白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Macrotermitinae (大白蚁亚科); the site records 1 species. See below."
 lang: en
 single_lang: true

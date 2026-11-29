@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Sinonasutitermes (华象白蚁属) — listado"
+title: "Sinonasutitermes (华象白蚁属): 11 especies"
 description: "El género Sinonasutitermes (华象白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 11 especies. Ver abajo."
 lang: es
 single_lang: true

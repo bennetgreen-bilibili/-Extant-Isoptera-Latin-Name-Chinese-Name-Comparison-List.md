@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Subfamily Termitinae (白蚁亚科) checklist"
+title: "Termitinae (白蚁亚科): 23 genera, 107 species"
 description: "The subfamily Termitinae (白蚁亚科) belongs to the family Termitidae (白蚁科); the site records 23 genera and 107 species. See below. See the checklist index."
 lang: en
 single_lang: true

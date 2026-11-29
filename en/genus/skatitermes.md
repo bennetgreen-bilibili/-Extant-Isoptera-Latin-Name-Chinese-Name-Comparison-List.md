@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Skatitermes (洁白蚁属) checklist"
+title: "Skatitermes (洁白蚁属): 2 species"
 description: "The genus Skatitermes (洁白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 2 species. See the list below."
 lang: en
 single_lang: true

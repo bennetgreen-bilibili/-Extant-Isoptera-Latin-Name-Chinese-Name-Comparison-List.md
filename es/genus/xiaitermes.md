@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Xiaitermes (夏氏白蚁属) — listado"
+title: "Xiaitermes (夏氏白蚁属): 1 especie"
 description: "El género Xiaitermes (夏氏白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 1 especie. Ver abajo."
 lang: es
 single_lang: true

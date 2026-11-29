@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Paracurvitermes (近曲白蚁属) — listado"
+title: "Paracurvitermes (近曲白蚁属): 1 especie"
 description: "El género Paracurvitermes (近曲白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 1 especie. Ver abajo."
 lang: es
 single_lang: true

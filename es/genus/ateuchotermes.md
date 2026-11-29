@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Ateuchotermes (无锐白蚁属) — listado"
+title: "Ateuchotermes (无锐白蚁属): 8 especies"
 description: "El género Ateuchotermes (无锐白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 8 especies. Ver abajo."
 lang: es
 single_lang: true

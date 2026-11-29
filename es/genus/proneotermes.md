@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Proneotermes (前新白蚁属) — listado"
+title: "Proneotermes (前新白蚁属): 4 especies"
 description: "El género Proneotermes (前新白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 4 especies. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

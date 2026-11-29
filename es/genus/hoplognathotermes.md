@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Hoplognathotermes (锐颚白蚁属) — listado"
+title: "Hoplognathotermes (锐颚白蚁属): 3 especies"
 description: "El género Hoplognathotermes (锐颚白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 3 especies. Ver abajo."
 lang: es
 single_lang: true

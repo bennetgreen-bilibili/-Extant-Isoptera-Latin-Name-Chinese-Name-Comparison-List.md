@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Armitermes (戟白蚁属) — listado"
+title: "Armitermes (戟白蚁属): 3 especies"
 description: "El género Armitermes (戟白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 3 especies. Ver el listado."
 lang: es
 single_lang: true

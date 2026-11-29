@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Biratermes (拜拉白蚁属) — listado"
+title: "Biratermes (拜拉白蚁属): 1 especie"
 description: "El género Biratermes (拜拉白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 1 especie. Ver el listado."
 lang: es
 single_lang: true

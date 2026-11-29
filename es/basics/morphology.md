@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Fundamentos de los termites — Morfología
+title: "Morfología de los termites: castas, cabeza, alas y órganos internos"
 description: "Morfología de los termites término a término: cabeza, fontanela, mandíbulas, alas, tarzos y órganos internos, con nombres latinos y una nota sobre nombres alternativos."
 lang: es
 author: 班奈特格林 (Bennet Green)

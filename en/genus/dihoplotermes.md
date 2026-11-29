@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Genus Dihoplotermes (双戟白蚁属) checklist"
+title: "Dihoplotermes (双戟白蚁属): 2 species"
 description: "The genus Dihoplotermes (双戟白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Termitinae (白蚁亚科); the site records 2 species. See the list below."
 lang: en
 single_lang: true

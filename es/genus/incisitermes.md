@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Género Incisitermes (楹白蚁属) — listado"
+title: "Incisitermes (楹白蚁属): 30 especies"
 description: "El género Incisitermes (楹白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 30 especies. La morfología y la etimología se resumen arriba."
 lang: es
 single_lang: true

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Familia Termitogetonidae (寡脉白蚁科) — listado"
+title: "Termitogetonidae (寡脉白蚁科): 1 género, 2 especies"
 description: "La familia Termitogetonidae (寡脉白蚁科) es una de las familias de termitas actuales (Isoptera); el sitio registra 1 género y 2 especies. Ver abajo. Ver el listado."
 lang: es
 single_lang: true
