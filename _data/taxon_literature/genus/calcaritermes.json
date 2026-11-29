@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "鉴别特征、中胸锉与蛀道",
@@ -31,6 +31,21 @@
      "text_es": "Las galerías del género son estrechas y tubulares (apenas del ancho suficiente para que pasen dos termites a la vez), están muy separadas entre sí dentro de la madera y ocupan poco volumen; en su interior hay pocos gránulos fecales dispersos, las paredes están cubiertas por una pasta húmeda de aspecto fecal o microbiano, y en los bordes de las galerías son frecuentes los halos manchados que se extienden hacia el interior de la madera (se supone que por infección fúngica), con <i>Calcaritermes temnocephalus</i> como excepción."
     }
    ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "墨西哥的中新世琥珀给出了距白蚁属（Calcaritermes）唯一的化石种，即 Calcaritermes vetus（程冬保、杨兆芬 2014）。",
+     "text_en": "The only fossil of Calcaritermes is Calcaritermes vetus, from Miocene amber in Mexico (Cheng & Yang 2014).",
+     "text_es": "El único fósil de Calcaritermes es Calcaritermes vetus, del ámbar mioceno de México (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +53,11 @@
    "id": "S0303",
    "citation": "Scheffrahn, R. H. 2011. Distribution, diversity, mesonotal morphology, gallery architecture, and queen physogastry of the termite genus Calcaritermes (Isoptera, Kalotermitidae). Pensoft Publishers.",
    "doi": "10.3897/zookeys.148.1505"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

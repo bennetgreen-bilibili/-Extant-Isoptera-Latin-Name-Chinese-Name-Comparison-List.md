@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "兵蚁的萜类防御分泌物",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen de Baker et al. (1978), la secreción defensiva de los soldados de <i>Ancistrotermes cavithorax</i> está formada por diterpenos: los soldados menores producen solo ancistrodial (compuesto 1), mientras que los soldados mayores producen ancistrofurano (compuesto 6) junto con los compuestos 4 y 5; la diferencia química entre ambas castas de soldados sugiere una división de la función defensiva."
     }
    ]
+  },
+  {
+   "heading": "与小白蚁属的竞争",
+   "heading_en": "Competition with Microtermes",
+   "heading_es": "Competencia con Microtermes",
+   "paragraphs": [
+    {
+     "text": "凹胸钩白蚁（Ancistrotermes cavithorax）与图莫迪小白蚁（Microtermes toumodiensis）的召集和侵犯能力不同，却具有相似的生态影响（程冬保、杨兆芬 2014）。",
+     "text_en": "Ancistrotermes cavithorax and Microtermes toumodiensis differ in their recruitment and invasion abilities yet have similar ecological effects (Cheng & Yang 2014).",
+     "text_es": "Ancistrotermes cavithorax y Microtermes toumodiensis difieren en su capacidad de reclutamiento e invasión, pero ejercen efectos ecológicos similares (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0216",
    "citation": "Baker, R.; Briner, P. H.; Evans, D. A. 1978. Chemical defence in the termite Ancistrotermes cavithorax: ancistrodial and ancistrofuran. Journal of the Chemical Society, Chemical Communications 1978: 410–411.",
    "doi": "10.1039/c39780000410"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

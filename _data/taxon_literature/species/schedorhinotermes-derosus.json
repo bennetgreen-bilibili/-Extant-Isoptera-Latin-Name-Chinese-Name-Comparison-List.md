@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "兼食干材与露天草料",
+   "heading_en": "Feeding on dry wood and open grass",
+   "heading_es": "Se alimenta de madera seca y de hierba al aire libre",
+   "paragraphs": [
+    {
+     "text": "据 Watson（1969）的观察，分布在澳大利亚的流浪长鼻白蚁（Schedorhinotermes derosus）除取食干燥木材外，还收集露天的草料，因此兼有木食与收获两类取食方式（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Watson (1969), Cheng and Yang (2014) reports that Schedorhinotermes derosus, which occurs in Australia, feeds on dry wood and also collects grass in the open, combining wood feeding with harvesting.",
+     "text_es": "Citando a Watson (1969), Cheng y Yang (2014) refiere que Schedorhinotermes derosus, presente en Australia, se alimenta de madera seca y además recoge hierba al aire libre, combinando la xilofagia con el comportamiento de cosechadora.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "长鼻白蚁属的兵蚁",
+   "heading_en": "Soldiers of Schedorhinotermes",
+   "heading_es": "Soldados de Schedorhinotermes",
+   "paragraphs": [
+    {
+     "text": "流浪长鼻白蚁（Schedorhinotermes derosus）归入长鼻白蚁属（Schedorhinotermes），该属以兵蚁形态分化著称，收取露天草料的行为使它在同属木食种类中显得特殊；《白蚁学》把这一记录作为长鼻白蚁属食性扩展的例子。",
+     "text_en": "Placed in Schedorhinotermes, a genus known for the differentiation of its soldier caste, Schedorhinotermes derosus stands out among its wood-feeding congeners by harvesting grass in the open, and Cheng and Yang (2014) cites the record as an example of dietary breadth in the genus.",
+     "text_es": "Situada en Schedorhinotermes, género conocido por la diferenciación de sus soldados, Schedorhinotermes derosus destaca entre sus congéneres xilófagos por cosechar hierba al aire libre, y Cheng y Yang (2014) cita el registro como ejemplo de amplitud trófica en el género.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Watson J AL. 1969. Schedorhinotermes derosus, a harvester termite in northern Australia (Isoptera: Rhinotermitidae). Insectes Sociaux, 16(3): 173-178"
+ ]
+}

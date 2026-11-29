@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "马库希白蚁属（Macuxitermes）由 Cancello 与 Bandeira 于 1992 年定名，属名取自巴西印第安人的马库希分支，该分支的人口总数不超过 1 万；属内 1 种，分布于新热带区的巴西（程冬保、杨兆芬 2014）。",
+     "text_en": "Macuxitermes was named by Cancello and Bandeira in 1992 after the Macuxi, an indigenous people of Brazil numbering no more than 10,000; the genus contains 1 species, in Brazil (Neotropical region; Cheng & Yang 2014).",
+     "text_es": "Macuxitermes fue nombrado por Cancello y Bandeira en 1992 en referencia a los macuxi, pueblo indígena de Brasil que no supera los 10.000 individuos; el género contiene 1 especie, en Brasil (región neotropical; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

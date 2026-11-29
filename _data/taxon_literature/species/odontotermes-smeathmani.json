@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "鸟类的捕食量",
+   "heading_en": "Predation by birds",
+   "heading_es": "Depredación por aves",
+   "paragraphs": [
+    {
+     "text": "据用的萨赫勒地区研究，红嘴奎利亚雀平均体重 19 g，每天平均取食 46 头斯米瑟曼土白蚁（Odontotermes smeathmani）有翅成虫，日热量消耗约 59 kJ（程冬保、杨兆芬 2014）。",
+     "text_en": "In the Sahel study cited in Cheng and Yang (2014), the red-billed quelea, averaging 19 g in body mass, takes on average 46 alates of Odontotermes smeathmani per day, with a daily energy expenditure of about 59 kJ.",
+     "text_es": "En el estudio del Sahel citado en Cheng y Yang (2014), el quelea de pico rojo, con un peso medio de 19 g, consume por término medio 46 alados de Odontotermes smeathmani al día, con un gasto energético diario de unos 59 kJ.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分飞期的能量供给",
+   "heading_en": "Energy supply during the swarming season",
+   "heading_es": "Aporte energético durante la enjambrazón",
+   "paragraphs": [
+    {
+     "text": "同地每平方米每年该白蚁有翅成虫的产能为 1.46 kJ，分飞期 31 天，据此可支撑每公顷 8 只红嘴奎利亚雀；取食量与产能的对比是《白蚁学》估算鸟类承载力的依据。",
+     "text_en": "There the alate production of this termite reaches 1.46 kJ per square metre per year over a 31-day swarming season, enough to support 8 red-billed queleas per hectare; Cheng and Yang (2014) bases its estimate of bird carrying capacity on this comparison of intake and production.",
+     "text_es": "Allí la producción de alados de esta termita alcanza 1,46 kJ por metro cuadrado y año a lo largo de una estación de enjambrazón de 31 días, suficiente para sustentar 8 queleas de pico rojo por hectárea; Cheng y Yang (2014) basa su estimación de la capacidad de carga de las aves en esta comparación entre consumo y producción.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

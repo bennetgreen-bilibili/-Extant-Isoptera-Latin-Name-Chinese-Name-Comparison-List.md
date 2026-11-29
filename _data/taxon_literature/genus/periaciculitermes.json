@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "近针白蚁属（Periaciculitermes）在中国云南省有 1 种；属名由李桂祥于 1985 年拟定，以词头 peri- 与针白蚁属（Aciculitermes）合成，该地属东洋区（程冬保、杨兆芬 2014）。",
+     "text_en": "Periaciculitermes was named by Li Guixiang in 1985, joining the prefix peri- with Aciculitermes; the genus contains 1 species, from Yunnan, China (Oriental region; Cheng & Yang 2014).",
+     "text_es": "Periaciculitermes fue nombrado por Li Guixiang en 1985, uniendo el prefijo peri- con Aciculitermes; el género contiene 1 especie, de Yunnan, China (región oriental; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

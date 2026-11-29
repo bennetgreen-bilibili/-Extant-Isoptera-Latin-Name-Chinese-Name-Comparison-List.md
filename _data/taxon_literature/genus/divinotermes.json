@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "迪维努白蚁属（Divinotermes）2011 年由 Carrijo 与 Cancello 命名，新热带区记 3 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Divinotermes was named by Carrijo and Cancello in 2011 and has three species in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Divinotermes fue nombrado por Carrijo y Cancello en 2011 y tiene tres especies en la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

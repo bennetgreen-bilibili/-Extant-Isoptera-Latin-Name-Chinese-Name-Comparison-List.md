@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "Emerson 于 1950 年命名相似白蚁属（Quasitermes），属内只有 1 种，产地为非洲区；属名词头 quasi- 出自拉丁语，意为「好像、相似」（程冬保、杨兆芬 2014）。",
+     "text_en": "Quasitermes was established by Emerson in 1950 and contains a single species in the African region; the prefix quasi- comes from Latin and means “as if, resembling” (Cheng & Yang 2014).",
+     "text_es": "Quasitermes fue establecido por Emerson en 1950 y contiene una sola especie en la región africana; el prefijo quasi- procede del latín y significa «como si, semejante» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

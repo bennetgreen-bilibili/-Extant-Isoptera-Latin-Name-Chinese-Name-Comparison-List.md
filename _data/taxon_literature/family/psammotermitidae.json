@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "沙白蚁科的建立（2024）",
@@ -23,6 +23,21 @@
    ],
    "heading_en": "Establishment of Psammotermitidae (2024)",
    "heading_es": "Establecimiento de Psammotermitidae (2024)"
+  },
+  {
+   "heading": "形态特征",
+   "heading_en": "Morphology",
+   "heading_es": "Morfología",
+   "paragraphs": [
+    {
+     "text": "沙白蚁亚科兵蚁头部近似三角形、后缘平滑，上颚有明显缘齿，前胸背板前部没有中突；沙白蚁亚科以沙白蚁属（<i>Psammotermes</i>）为代表（程冬保、杨兆芬 2014）。",
+     "text_en": "Soldiers of the psammotermitine group have an approximately triangular head with a smooth posterior margin, mandibles with distinct marginal teeth and a pronotum without an anterior median process; the group is represented by <i>Psammotermes</i> (Cheng & Yang 2014).",
+     "text_es": "Los soldados del grupo psamotermitino tienen cabeza casi triangular de margen posterior liso, mandíbulas con dientes marginales evidentes y pronoto sin proceso medio anterior; el grupo está representado por <i>Psammotermes</i> (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0008",
    "citation": "Hellemans S., Rocha M. M., Wang M., et al. Genomic data provide insights into the classification of extant termites. 2024.",
    "doi": "10.1038/s41467-024-51028-y"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

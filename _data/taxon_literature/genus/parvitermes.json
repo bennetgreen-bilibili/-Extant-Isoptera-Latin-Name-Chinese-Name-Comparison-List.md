@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "中美洲的种类",
@@ -38,6 +38,36 @@
      "text_es": "Salvo una especie de <i>Constrictotermes</i> en Cuba, la fauna de termitas nasutas pequeñas de las Antillas Mayores y de las Bahamas y las Islas Vírgenes adyacentes se considera ahora endémica de la región a nivel de género; los autores plantean la hipótesis de que un ancestro próximo a <i>Obtusitermes</i> se diversificó en las Antillas Mayores y dio origen a todas las especies de <i>Parvitermes</i> y a las especies de dos géneros afines (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "微白蚁属（Parvitermes）在新热带区共 9 种，Emerson 于 1949 年建立，属名意为拉丁语 parvus（微小；程冬保、杨兆芬 2014）。",
+     "text_en": "Parvitermes was named by Emerson in 1949 from the Latin word for small; Cheng and Yang (2014) counts 9 species, all Neotropical.",
+     "text_es": "Parvitermes fue nombrado por Emerson en 1949 a partir del latín «pequeño»; Cheng y Yang (2014) contabiliza 9 especies, todas neotropicales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的化石名录，微白蚁属（Parvitermes）只有 1 种化石，Parvitermes longinasus，为多米尼加中新世琥珀中的兵蚁。",
+     "text_en": "According to the fossil list compiled in Cheng and Yang (2014), Parvitermes has a single fossil species, Parvitermes longinasus, a soldier preserved in Dominican amber of Miocene age.",
+     "text_es": "Según la lista de fósiles de Cheng y Yang (2014), Parvitermes tiene una sola especie fósil, Parvitermes longinasus, un soldado conservado en ámbar dominicano del mioceno.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -50,6 +80,11 @@
    "id": "S0270",
    "citation": "Roisin, Y.; Scheffrahn, R. H.; Jan Křečk. 1996. Generic Revision of the Smaller Nasute Termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America.",
    "doi": "10.1093/aesa/89.6.775"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

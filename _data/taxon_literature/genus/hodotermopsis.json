@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "科级归属的变动",
@@ -53,6 +53,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据黄复生等（1996、2000）的研究，亚洲曾记录 7 种原白蚁属（Hodotermopsis）白蚁，作者依据兵蚁形态的变异把这 7 种合并为 1 种，即山林原白蚁（Hodotermopsis sjostedti；程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study of Huang Fusheng et al. (1996, 2000) cited in Cheng and Yang (2014), 7 species of Hodotermopsis were once recorded from Asia; on the basis of variation in soldier morphology the authors merged them into a single species, Hodotermopsis sjostedti.",
+     "text_es": "Según el estudio de Huang Fusheng et al. (1996, 2000) citado en Cheng y Yang (2014), en Asia se habían registrado 7 especies de Hodotermopsis; a partir de la variación morfológica de los soldados, los autores las reunieron en una sola especie, Hodotermopsis sjostedti.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态特征",
+   "heading_en": "Morphology",
+   "heading_es": "Morfología",
+   "paragraphs": [
+    {
+     "text": "原白蚁属（Hodotermopsis）兵蚁仅后足胫节有侧刺，头后缘均匀弯曲，尾须 4~6 节，触角 24 或 25 节（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the generic diagnosis in Cheng and Yang (2014), the soldiers of Hodotermopsis bear lateral spines only on the hind tibia, have an evenly curved posterior margin of the head, 4~6 cercal segments and 24 or 25 antennal segments.",
+     "text_es": "Según la diagnosis genérica de Cheng y Yang (2014), los soldados de Hodotermopsis presentan espinas laterales solo en la tibia posterior, el margen posterior de la cabeza uniformemente curvado, 4~6 segmentos cercales y 24 o 25 artejos antenales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分布与化石",
+   "heading_en": "Distribution and fossils",
+   "heading_es": "Distribución y fósiles",
+   "paragraphs": [
+    {
+     "text": "原白蚁属（Hodotermopsis）现今只承认 1 种，产于东洋区与古北区；化石仅 1 种，标本产自日本本州岛，地质年代为中新世（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the distribution and fossil data in Cheng and Yang (2014), Hodotermopsis now contains a single species, from the Oriental and Palaearctic regions; 1 fossil species is known, from Honshu, Japan, of Miocene age.",
+     "text_es": "Según los datos de distribución y fósiles de Cheng y Yang (2014), Hodotermopsis comprende hoy una sola especie, de las regiones oriental y paleártica; se conoce 1 especie fósil, de Honshu (Japón), del mioceno.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -70,6 +115,11 @@
    "id": "S0367",
    "citation": "Miura, T.; Kamikouchi, A.; Sawata, M.; Takeuchi, H.; Natori, S.; Kubo, T.; Matsumoto, T. 1999. Soldier caste-specific gene expression in the mandibular glands of Hodotermopsis japonica (Isoptera: Termopsidae). Proceedings of the National Academy of Sciences.",
    "url": "https://doi.org/10.1073/pnas.96.24.13874"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

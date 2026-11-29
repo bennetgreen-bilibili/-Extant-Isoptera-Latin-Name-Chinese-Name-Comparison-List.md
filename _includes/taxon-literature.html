@@ -62,5 +62,13 @@
     {%- endfor %}
   </ul>
   {%- endif %}
+  {%- if lit.originals and lit.originals.size > 0 %}
+  <h3>{% if LL == 'en' %}Original sources (as cited in the Chinese textbook, not verified directly){% elsif LL == 'es' %}Fuentes originales (citadas en el manual chino, no verificadas directamente){% else %}原始文献（转引自《白蚁学》，未直接核验）{% endif %}</h3>
+  <ul class="taxon-literature-refs taxon-literature-originals">
+    {%- for item in lit.originals %}
+    <li>{{ item }}</li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
 </section>
 {%- endif -%}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属级修订与客虫记录",
@@ -23,6 +23,21 @@
      "text_es": "Según Zilberman y Fontes (2020), el holotipo macho de un estafilínido (MZSP 21174) fue recolectado el 29 de julio de 1975 por de Araujo en Belo Horizonte, Minas Gerais, Brasil, junto con una especie de <i>Diversitermes</i> (MZSP 6171); la muestra de nido de termitas (MZSP 6170) contenía, además de <i>Diversitermes</i>, <i>Spinitermes</i> (Termitinae), <i>Syntermes</i> y <i>Labiotermes</i> (Syntermitinae), y los autores consideran que la especie de <i>Diversitermes</i> es el huésped más probable."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Holmgren（1912）描述歧白蚁属（Diversitermes）时，新热带区已有 5 种（程冬保、杨兆芬 2014）。",
+     "text_en": "When Holmgren (1912) described Diversitermes, five species were already known from the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Cuando Holmgren (1912) describió Diversitermes, ya se conocían cinco especies de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +50,13 @@
    "id": "S0312",
    "citation": "de Oliveira, D. E.; Constantino, R. 2016. A taxonomic revision of the neotropical termite genus Diversitermes (Isoptera: Termitidae: Nasutitermitinae). Zootaxa.",
    "doi": "10.11646/zootaxa.4158.2.5"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Holmgren N. 1912. Termitenstudien III. Systematik der Termiten. Die Familien Metatermitidac."
  ]
 }

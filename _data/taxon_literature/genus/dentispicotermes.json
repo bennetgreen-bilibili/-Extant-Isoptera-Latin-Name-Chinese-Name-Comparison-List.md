@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Emerson（1949）的研究，齿尖白蚁属（Dentispicotermes）5 种都可归于新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Emerson (1949) cited in that book, Dentispicotermes contains five species, all of them Neotropical (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Emerson (1949) citado en esa obra, Dentispicotermes comprende cinco especies, todas neotropicales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Emerson 1949"
+ ]
+}

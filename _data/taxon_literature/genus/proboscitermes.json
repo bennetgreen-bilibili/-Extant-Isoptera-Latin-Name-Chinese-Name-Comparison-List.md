@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "象鼻白蚁属（Proboscitermes）由 Sjostedt 在 1924 年命名，现知 2 种；其名称源于希腊语 probosc-，本义为象鼻（程冬保、杨兆芬 2014）。",
+     "text_en": "The genus Proboscitermes was established by Sjostedt in 1924 and contains two species; the name comes from the Greek probosc-, meaning “elephant trunk” (Cheng & Yang 2014).",
+     "text_es": "El género Proboscitermes fue establecido por Sjostedt en 1924 y contiene dos especies; el nombre procede del griego probosc-, que significa «trompa de elefante» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

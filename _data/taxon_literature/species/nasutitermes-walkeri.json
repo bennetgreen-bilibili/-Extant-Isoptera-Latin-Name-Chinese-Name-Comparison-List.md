@@ -1,0 +1,53 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "中肠酶的分泌与分布",
+   "heading_en": "Secretion and distribution of midgut enzymes",
+   "heading_es": "Secreción y distribución de enzimas del mesenterón",
+   "paragraphs": [
+    {
+     "text": "沃克象白蚁（Nasutitermes walkeri）的 β-葡糖苷酶与 β-半乳糖苷酶由中肠分泌（Hogan 等，1988）；其内源纤维素酶在中肠内分布不均，中肠前段活性最高并水解木聚糖与淀粉，而栖北散白蚁（Reticulitermes speratus）是中肠中央的纤维素与半纤维素水解活性最强（程冬保、杨兆芬 2014）。",
+     "text_en": "The β-glucosidase and β-galactosidase of Nasutitermes walkeri are secreted by the midgut (Hogan et al., 1988); its endogenous cellulase is unevenly distributed, with the highest activity in the anterior midgut, where xylan and starch are also hydrolysed, whereas in Reticulitermes speratus cellulose and hemicellulose hydrolysis peaks in the middle of the midgut (Cheng & Yang 2014).",
+     "text_es": "La β-glucosidasa y la β-galactosidasa de Nasutitermes walkeri se secretan en el mesenterón (Hogan et al., 1988); su celulasa endógena se distribuye de forma desigual, con la mayor actividad en la parte anterior del mesenterón, donde también se hidrolizan xilano y almidón, mientras que en Reticulitermes speratus la hidrólisis de celulosa y hemicelulosa es máxima en la parte media (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠的耗氧与细菌量",
+   "heading_en": "Hindgut oxygen use and bacterial mass",
+   "heading_es": "Consumo de oxígeno y masa bacteriana del intestino posterior",
+   "paragraphs": [
+    {
+     "text": "呼吸测定显示，沃克象白蚁（Nasutitermes walkeri）破裂后的后肠利用相当于活体 27% 的含氧量，活体后肠细菌可能利用总耗氧量的 20%（Slaytor，2000）。",
+     "text_en": "Respirometry compiled in Cheng and Yang (2014) shows that the ruptured hindgut of Nasutitermes walkeri consumes oxygen equal to 27% of that used by the intact termite, and that hindgut bacteria of the intact insect may account for 20% of total oxygen consumption (Slaytor, 2000).",
+     "text_es": "La respirometría recopilada en Cheng y Yang (2014) muestra que el intestino posterior roto de Nasutitermes walkeri consume oxígeno equivalente al 27% del usado por la termita intacta, y que las bacterias del intestino posterior del insecto intacto podrían suponer el 20% del consumo total de oxígeno (Slaytor, 2000).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》引用的称重数据显示，沃克象白蚁（Nasutitermes walkeri）肠道原核生物的重量可达体重的 40%。",
+     "text_en": "Weighing data cited there show that the prokaryotes of the gut of Nasutitermes walkeri may weigh as much as 40% of body mass.",
+     "text_es": "Los datos de pesaje citados allí muestran que los procariotas del intestino de Nasutitermes walkeri pueden pesar hasta el 40% de la masa corporal.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Hogan M, Pamela C, Veivers M, et al. 1988. The site of cellulose breakdown in higher termites (Nasutitermes walkeri and Nasutitermes exitiosus). Journal of Insect Physiology, 34: 891-899",
+  "Slaytor M. 2000. Energy metabolism in the termites and its gut microflora//Abe T, Bignell D E, Higashi M. Termites: evolution, sociality, symbioses, ecology."
+ ]
+}

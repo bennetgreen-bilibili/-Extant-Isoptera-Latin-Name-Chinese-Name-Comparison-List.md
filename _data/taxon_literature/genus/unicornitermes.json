@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "Coaton 1971 年建立独角白蚁属（Unicornitermes），仅 1 种；属名由 uni-（一）与 corn-（角）组合而成（程冬保、杨兆芬 2014）。",
+     "text_en": "Unicornitermes was established by Coaton in 1971 and contains a single species; its name combines uni-, meaning “one”, and corn-, meaning “horn” (Cheng & Yang 2014).",
+     "text_es": "Unicornitermes fue establecido por Coaton en 1971 y contiene una sola especie; su nombre combina uni-, que significa «uno», y corn-, que significa «cuerno» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

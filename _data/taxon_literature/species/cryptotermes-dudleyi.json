@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "1949 年世界名录中的异名",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "入侵地位与传入途径",
+   "heading_en": "Invasive status and route of introduction",
+   "heading_es": "Estatus invasor y vía de introducción",
+   "paragraphs": [
+    {
+     "text": "长颚堆砂白蚁（Cryptotermes dudleyi）被 Krishna 等（2013）列为危害最严重的入侵白蚁之一；Gay 和 Watson（1982）认为，截头堆砂白蚁（Cryptotermes domesticus）和长颚堆砂白蚁可能因印度尼西亚人使用木船在澳大利亚沿岸水域捕鱼而传入澳大利亚北部（程冬保、杨兆芬 2014）。",
+     "text_en": "Cryptotermes dudleyi is listed by Krishna et al. (2013) among the most damaging invasive termites, and Gay and Watson (1982) suggested that both Cryptotermes domesticus and Cryptotermes dudleyi may have reached northern Australia with Indonesian fishermen using wooden boats in coastal waters (Cheng & Yang 2014).",
+     "text_es": "Cryptotermes dudleyi figura entre las termitas invasoras más dañinas según Krishna et al. (2013), y Gay y Watson (1982) sugirieron que tanto Cryptotermes domesticus como Cryptotermes dudleyi pudieron llegar al norte de Australia con pescadores indonesios que faenaban en aguas costeras con barcos de madera (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,13 @@
    "id": "S0187",
    "citation": "F. J. Gay; J. A. L. Watson 1982 The genus Cryptotermes in Australia (Isoptera : Kalotermitidae). Australian Journal of Zoology Supplementary Series.",
    "doi": "10.1071/ajzs088"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Watson 1982"
  ]
 }

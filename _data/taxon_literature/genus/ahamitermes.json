@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "寄居乳白蚁巢的生物学",
@@ -31,6 +31,36 @@
      "text_es": "Otra especie del género se distribuye en Nueva Gales del Sur y Australia Occidental; la liberación de sus alados también depende del hospedador, y esos alados son huéspedes tolerados en el nido del hospedador (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "无钩白蚁属（Ahamitermes）的分布不出澳洲区，属名由 Mjöberg 在 1920 年提出（程冬保、杨兆芬 2014）。",
+     "text_en": "Ahamitermes was named by Mjöberg in 1920 and is confined to the Australian region (Cheng & Yang 2014).",
+     "text_es": "Ahamitermes fue nombrado por Mjöberg en 1920 y está confinado a la región australiana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食物与摄食",
+   "heading_en": "Food and feeding",
+   "heading_es": "Alimento y alimentación",
+   "paragraphs": [
+    {
+     "text": "取食其他白蚁所建蚁丘的行为见于澳大利亚的无钩白蚁属（Ahamitermes），可分专性与兼性两种（程冬保、杨兆芬 2014）。",
+     "text_en": "The Australian species of Ahamitermes feed, obligately or facultatively, on the mounds built by other termite species (Cheng & Yang 2014).",
+     "text_es": "Las especies australianas de Ahamitermes se alimentan, de manera obligada o facultativa, de los termiteros construidos por otras especies de termitas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +68,11 @@
    "id": "S0288",
    "citation": "Calaby, J. H. 1956. The distribution and biology of the genus Ahamitermes (Isoptera). Australian Journal of Zoology.",
    "doi": "10.1071/zo9560111"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

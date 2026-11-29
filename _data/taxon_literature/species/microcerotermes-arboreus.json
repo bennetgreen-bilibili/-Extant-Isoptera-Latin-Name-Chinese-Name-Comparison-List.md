@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "基于可遗传气味的巢友识别",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "巢伴识别的依据",
+   "heading_en": "Basis of nestmate recognition",
+   "heading_es": "Base del reconocimiento de congéneres",
+   "paragraphs": [
+    {
+     "text": "树栖锯白蚁（Microcerotermes arboreus）识别巢伴并不只依赖可遗传的气味，亲缘较近但并不熟悉的个体被放入巢中时遭受更多攻击（Adams，1991；程冬保、杨兆芬 2014）。",
+     "text_en": "Nestmate recognition in Microcerotermes arboreus does not rest on heritable odours alone: close but unfamiliar relatives placed in a nest suffer more attacks (Adams, 1991; Cheng & Yang 2014).",
+     "text_es": "El reconocimiento de congéneres en Microcerotermes arboreus no depende solo de olores hereditarios: los parientes cercanos pero desconocidos introducidos en un nido sufren más ataques (Adams, 1991; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,13 @@
    "id": "S0376",
    "citation": "Adams, E. S. 1991. Nest-mate recognition based on heritable odors in the termite Microcerotermes arboreus. Proceedings of the National Academy of Sciences.",
    "url": "https://doi.org/10.1073/pnas.88.5.2031"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Adams E S. 1991. Nest-made recognition based on heritable odors in the termite Microcerotermes arboreus. PNAS, 88: 2031-2034"
  ]
 }

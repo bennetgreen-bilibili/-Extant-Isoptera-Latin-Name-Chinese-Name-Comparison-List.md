@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "华象白蚁属（Sinonasutitermes）为李桂祥与平正明 1986 年所命名，11 个种均产于中国；sino-（中国的）与象白蚁属（Nasutitermes）合成了这一属名（程冬保、杨兆芬 2014）。",
+     "text_en": "Sinonasutitermes was established by Li Guixiang and Ping Zhengming in 1986 and contains 11 species, all in China; its name combines sino-, meaning “Chinese”, with the genus Nasutitermes (Cheng & Yang 2014).",
+     "text_es": "Sinonasutitermes fue establecido por Li Guixiang y Ping Zhengming en 1986 y contiene 11 especies, todas en China; su nombre combina sino-, que significa «chino», con el género Nasutitermes (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

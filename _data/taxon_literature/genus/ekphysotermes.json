@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "瘤突白蚁属（Ekphysotermes）1971 年由 Gay 命名，澳洲区 5 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Ekphysotermes was named by Gay in 1971 and has five species in the Australian region (Cheng & Yang 2014).",
+     "text_es": "Ekphysotermes fue nombrado por Gay en 1971 y tiene cinco especies en la región australiana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

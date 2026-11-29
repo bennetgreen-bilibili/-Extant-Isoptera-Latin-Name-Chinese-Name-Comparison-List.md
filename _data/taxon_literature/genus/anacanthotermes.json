@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "印度地区的种类与分布",
@@ -30,6 +30,36 @@
    ],
    "heading_en": "Representative species in southern and northern India",
    "heading_es": "Especies representativas del sur y del norte de la India"
+  },
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "无刺白蚁属（Anacanthotermes）共 16 种，分布于东洋区、古北区和非洲区（程冬保、杨兆芬 2014）。",
+     "text_en": "Anacanthotermes comprises 16 species and occurs in the Oriental, Palaearctic and Afrotropical regions (Cheng & Yang 2014).",
+     "text_es": "Anacanthotermes comprende 16 especies y se distribuye por las regiones oriental, paleártica y afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级与发育",
+   "heading_en": "Castes and development",
+   "heading_es": "Castas y desarrollo",
+   "paragraphs": [
+    {
+     "text": "据品级研究的结果，黄赭无刺白蚁（Anacanthotermes ochraceus）与安格无刺白蚁（Anacanthotermes ahngerianus）的全部工蚁和兵蚁均为雄性，安格无刺白蚁的雌性无翅路线可能已经丧失（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing caste studies, Cheng and Yang (2014) reports that all workers and soldiers of Anacanthotermes ochraceus and Anacanthotermes ahngerianus are male, and that the female apterous pathway may have been lost in Anacanthotermes ahngerianus.",
+     "text_es": "Citando estudios de castas, Cheng y Yang (2014) indica que todas las obreras y los soldados de Anacanthotermes ochraceus y Anacanthotermes ahngerianus son machos, y que la vía áptera femenina podría haberse perdido en Anacanthotermes ahngerianus.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -37,6 +67,11 @@
    "id": "S0105",
    "citation": "Roonwal, M. L. & Bose, G. 1988. The Harvester Termites (Anacanthotermes) of the Indian Region. Identity, Distribution and Biology (Isoptera, Hodotermitidae). Records of the Zoological Survey of India, Miscellaneous Publication, Occasional Paper No. 111.",
    "url": "https://archive.org/details/dli.zoological.occpapers.111"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

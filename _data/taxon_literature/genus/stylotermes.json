@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "巢群组成与实验室饲养",
@@ -38,6 +38,29 @@
      "text_es": "Según Liang et al. (2017), Stylotermitidae contiene un solo género actual, <i>Stylotermes</i>, distribuido únicamente en Asia oriental; el género presenta tarsos característicos de tres segmentos y se considera un tipo intermedio entre Rhinotermitidae y Kalotermitidae. El trabajo registra por primera vez Stylotermitidae en Taiwán, describe la nueva especie <i>Stylotermes halumicus</i> y, por primera vez para una misma especie, aporta secuencias génicas y descripciones morfológicas detalladas de las tres castas, alados, soldados y obreros (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "Operculitermes 是尤其伟与平正明 1964 年建立的新属，后来被证实为杆白蚁属（Stylotermes）的异名（程冬保、杨兆芬 2014）。",
+     "text_en": "Operculitermes was described as a new genus by You Qiwei and Ping Zhengming in 1964 and was later shown to be a synonym of Stylotermes (Cheng & Yang 2014).",
+     "text_es": "Operculitermes fue descrito como género nuevo por You Qiwei y Ping Zhengming en 1964 y posteriormente se demostró que es sinónimo de Stylotermes (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "杆白蚁属（Stylotermes）由 Holmgren 与 Holmgren 命名于 1917 年，45 个种产于东洋区、古北区与新北区，中国记录 34 种。",
+     "text_en": "Stylotermes was established by Holmgren and Holmgren in 1917 and contains 45 species in the Oriental, Palaearctic and Nearctic regions, with 34 species in China.",
+     "text_es": "Stylotermes fue establecido por Holmgren y Holmgren en 1917 y contiene 45 especies en las regiones oriental, paleártica y neártica, con 34 especies en China.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -55,6 +78,11 @@
    "id": "S0250",
    "citation": "Liang, W.-R.; Wu, C.-C.; Li, H.-F. 2017. Discovery of a Cryptic Termite Genus, Stylotermes (Isoptera: Stylotermitidae), in Taiwan, With the Description of a New Species. Annals of the Entomological Society of America.",
    "doi": "10.1093/aesa/sax034"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

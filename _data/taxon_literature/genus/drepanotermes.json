@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "1981 年的属级修订",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Silvestri（1909）的研究，镰白蚁属（Drepanotermes）自建立后共记 24 种，清一色分布在澳洲区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Silvestri (1909) cited in that book, 24 species have been recorded in Drepanotermes since its establishment, all from the Australian region (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Silvestri (1909) citado en esa obra, desde su establecimiento se han registrado 24 especies en Drepanotermes, todas de la región australiana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,13 @@
    "id": "S0190",
    "citation": "Watson, J. A. L.; Perry, D. H. 1981. The Australian harvester termites of the genus Drepanotermes (Isoptera: Termitinae). Australian Journal of Zoology, Supplementary Series 78.",
    "doi": "10.1071/AJZS078"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Silvestri 1909"
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "鳞白蚁属（Lepidotermes）的定名人是 Sjostedt，时为 1924 年，《白蚁学》记 9 种；属名以希腊语「鳞」构成。",
+     "text_en": "Lepidotermes was named by Sjostedt in 1924 from the Greek word for scale; Cheng and Yang (2014) counts 9 species.",
+     "text_es": "Lepidotermes fue nombrado por Sjostedt en 1924 a partir del griego «escama»; Cheng y Yang (2014) contabiliza 9 especies.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

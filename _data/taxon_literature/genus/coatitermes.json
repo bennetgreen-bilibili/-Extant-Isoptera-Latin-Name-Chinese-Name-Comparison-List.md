@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "4 个种都产在新热带区的凸鼻白蚁属（Coatitermes），由 Fontes 于 1982 年命名（程冬保、杨兆芬 2014）。",
+     "text_en": "Fontes named Coatitermes in 1982; all four species occur in the Neotropical region with no records elsewhere (Cheng & Yang 2014).",
+     "text_es": "Fontes nombró Coatitermes en 1982; las cuatro especies se encuentran en la región neotropical, sin registros fuera de ella (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

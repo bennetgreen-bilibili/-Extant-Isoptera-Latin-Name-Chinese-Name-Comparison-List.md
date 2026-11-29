@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "印度的地下有害种",
+   "heading_en": "A subterranean pest in India",
+   "heading_es": "Una plaga subterránea en la India",
+   "paragraphs": [
+    {
+     "text": "据 Rajagopal（2002）的研究，锡兰乳白蚁（Coptotermes ceylonicus）是印度有害的地下白蚁之一，与同属其他种类共同构成当地建筑与农林业的地下危害群体（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Rajagopal (2002), Cheng and Yang (2014) counts Coptotermes ceylonicus among the injurious subterranean termites of India, where it joins other species of the genus in the subterranean pest complex of buildings, agriculture and forestry.",
+     "text_es": "Citando a Rajagopal (2002), Cheng y Yang (2014) incluye a Coptotermes ceylonicus entre las termitas subterráneas dañinas de la India, donde se suma a otras especies del género en el complejo de plagas subterráneas de edificios, agricultura y silvicultura.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Rajagopal D. 2002. 33 economically important termite species in India. Sociobiology, 40( 1): 33—46"
+ ]
+}

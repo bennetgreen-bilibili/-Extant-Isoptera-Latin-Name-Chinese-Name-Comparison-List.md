@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-11",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "消化道细菌的分布与数量",
@@ -15,6 +15,36 @@
    ],
    "heading_en": "Distribution and abundance of gut bacteria",
    "heading_es": "Distribución y abundancia de bacterias en el tubo digestivo"
+  },
+  {
+   "heading": "P3、P4 肠壁的组织学",
+   "heading_en": "Histology of the P3 and P4 gut walls",
+   "heading_es": "Histología de las paredes intestinales P3 y P4",
+   "paragraphs": [
+    {
+     "text": "据 Bignell 等（1979、1980b、1983）的研究，阿布里原方白蚁（Procubitermes aburiensis）与严肃等颚白蚁（Isognathotermes severus）的 P3、P4 上皮及肠壁已被描述，后者的所在属在引用文献里当时置于方白蚁属（Cubitermes），P4 后端自肠内膜长出的角质刺能固定丝状体和其他微生物；P4 上表皮结构精细，利于主动运输，可能吸收终端产物或降低 pH（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Bignell et al. (1979, 1980b, 1983), Cheng and Yang (2014) describes the P3 and P4 epithelia and gut walls of Procubitermes aburiensis and of Isognathotermes severus, a species then placed in Cubitermes; cuticular spines growing from the intima at the posterior P4 anchor filaments and other microorganisms, and the finely structured P4 cuticle favours active transport, possibly absorbing end products or lowering pH.",
+     "text_es": "Citando a Bignell et al. (1979, 1980b, 1983), Cheng y Yang (2014) describe los epitelios y las paredes intestinales P3 y P4 de Procubitermes aburiensis y de Isognathotermes severus, especie entonces situada en Cubitermes; las espinas cuticulares que crecen de la íntima en la parte posterior del P4 fijan filamentos y otros microorganismos, y la cutícula finamente estructurada del P4 favorece el transporte activo, quizá para absorber productos finales o bajar el pH.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "原核生物密度",
+   "heading_en": "Prokaryote density",
+   "heading_es": "Densidad de procariotas",
+   "paragraphs": [
+    {
+     "text": "阿布里原方白蚁（Procubitermes aburiensis）肠道原核生物密度达 1×10¹² 个/mL，属于《白蚁学》列举的高密度值。",
+     "text_en": "In the gut-microbe counts compiled by Cheng and Yang (2014), the prokaryote density in the gut of Procubitermes aburiensis reaches 1 × 10¹² cells/mL, one of the high values listed in Cheng and Yang (2014).",
+     "text_es": "En los recuentos de microbios intestinales recopilados por Cheng y Yang (2014), la densidad de procariotas en el intestino de Procubitermes aburiensis alcanza 1 × 10¹² células/mL, uno de los valores altos que recoge Cheng y Yang (2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,11 @@
    "id": "S0152",
    "citation": "Bignell, D. E.; Oskarsson, H.; Anderson, J. M. 1980. Distribution and abundance of bacteria in the gut of a soil-feeding termite Procubitermes aburiensis (Termitidae, Termitinae). Microbiology 117(2).",
    "doi": "10.1099/00221287-117-2-393"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

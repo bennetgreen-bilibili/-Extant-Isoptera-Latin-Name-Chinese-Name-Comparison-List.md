@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-11",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "内源性内切葡聚糖酶的结构",
@@ -15,6 +15,36 @@
    ],
    "heading_en": "Structure of an endogenous endoglucanase",
    "heading_es": "Estructura de una endoglucanasa endógena"
+  },
+  {
+   "heading": "内切葡聚糖酶的活性",
+   "heading_en": "Activity of the endoglucanase",
+   "heading_es": "Actividad de la endoglucanasa",
+   "paragraphs": [
+    {
+     "text": "高砂象白蚁（Nasutitermes takasagoensis，书中作高山象白蚁）的内切葡聚糖酶特别活性高达 1200 单位/mg、分子质量 47 kDa，为《白蚁学》表 11.2 中最高。",
+     "text_en": "The endoglucanase of Nasutitermes takasagoensis reaches a specific activity of 1200 units per mg at a molecular mass of 47 kDa, the highest value in table 11.2 of that work (Cheng & Yang 2014).",
+     "text_es": "La endoglucanasa de Nasutitermes takasagoensis alcanza una actividad específica de 1200 unidades por mg con una masa molecular de 47 kDa, el valor más alto de la tabla 11.2 de esa obra (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "中肠细菌对木质素的分解",
+   "heading_en": "Lignin breakdown by midgut bacteria",
+   "heading_es": "Degradación de lignina por bacterias del mesenterón",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》引 Kato 等（1998）的测定指出，高砂象白蚁（Nasutitermes takasagoensis）中肠内位于有氧肠表皮附近的细菌能分解木质素成分的 28%。",
+     "text_en": "Kato et al. (1998), cited there, found that bacteria lying near the aerobic gut epithelium in the midgut of Nasutitermes takasagoensis break down 28% of the lignin fraction (Cheng & Yang 2014).",
+     "text_es": "Kato et al. (1998), citados allí, hallaron que las bacterias situadas cerca del epitelio intestinal aerobio en el mesenterón de Nasutitermes takasagoensis degradan el 28% de la fracción de lignina (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,11 @@
    "id": "S0155",
    "citation": "Khademi, S. et al. 2002. Structure of an endoglucanase from termite, Nasutitermes takasagoensis. Acta Crystallographica Section D: Biological Crystallography.",
    "doi": "10.1107/s0907444902002366"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

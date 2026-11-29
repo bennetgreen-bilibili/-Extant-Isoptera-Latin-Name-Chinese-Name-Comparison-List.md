@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "「助手」形成的繁殖品级",
+   "heading_en": "Reproductive castes formed by helpers",
+   "heading_es": "Castas reproductoras formadas por ayudantes",
+   "paragraphs": [
+    {
+     "text": "巴布亚新白蚁（Neotermes papua）的「助手」只能形成雄性的补充型繁殖蚁，雌性补充型则由脱翅成虫代替（程冬保、杨兆芬 2014）。",
+     "text_en": "The helpers of Neotermes papua can only become male neotenic reproductives, while the female neotenics are replaced by dealate adults (Cheng & Yang 2014).",
+     "text_es": "Los ayudantes de Neotermes papua solo pueden convertirse en reproductores neoténicos machos, mientras que los neoténicos hembra son sustituidos por adultos desalados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "竖直发育中的倒退性蜕皮",
+   "heading_en": "Retrogressive moulting in linear development",
+   "heading_es": "Muda retrógrada en el desarrollo lineal",
+   "paragraphs": [
+    {
+     "text": "发育观察显示，巴布亚新白蚁（Neotermes papua）行竖直发育，末龄若蚁可倒退性蜕皮成为拟工蚁，随后重新开始翅芽生长并逐步发育到有翅成虫（程冬保、杨兆芬 2014）。",
+     "text_en": "Developmental observations in Cheng and Yang (2014) show that Neotermes papua follows linear development: a last-instar nymph may moult retrogressively into a pseudergate, then resume wing-bud growth and develop step by step into an alate.",
+     "text_es": "Las observaciones del desarrollo recopiladas en Cheng y Yang (2014) muestran que Neotermes papua sigue un desarrollo lineal: una ninfa de último estadio puede mudar de forma retrógrada a pseudergado y después reanudar el crecimiento de los esbozos alares y desarrollarse hasta alado.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

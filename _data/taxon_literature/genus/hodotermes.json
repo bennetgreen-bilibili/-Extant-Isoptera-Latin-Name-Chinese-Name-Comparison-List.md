@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "草白蚁属（Hodotermes）是非洲区的特有类群，属下仅记录 2 种，均取食草本植物（程冬保、杨兆芬 2014）。",
+     "text_en": "Hodotermes contains only two species, both confined to the Afrotropical region (Cheng & Yang 2014).",
+     "text_es": "Hodotermes contiene solo dos especies, ambas restringidas a la región afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "天敌",
+   "heading_en": "Natural enemies",
+   "heading_es": "Enemigos naturales",
+   "paragraphs": [
+    {
+     "text": "据 Bouillon（1970）的报道，南非食草的草白蚁属（Hodotermes）与小草白蚁属（Microhodotermes）白蚁被黑腹捷蚁（Anoplolepis custodiens）和阿根廷蚁（Iridomyrmex humilis）捕食（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing a report by Bouillon (1970), Cheng and Yang (2014) notes that the grass-feeding South African Hodotermes and Microhodotermes are preyed upon by the ants Anoplolepis custodiens and Iridomyrmex humilis.",
+     "text_es": "Citando un trabajo de Bouillon (1970), Cheng y Yang (2014) señala que las termitas herbívoras sudafricanas Hodotermes y Microhodotermes son depredadas por las hormigas Anoplolepis custodiens e Iridomyrmex humilis.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Bouillon 1970"
+ ]
+}

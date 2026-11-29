@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "前白蚁属（Protermes）为 Holmgren 1910 年所命名，是非洲区的 5 种白蚁；属名词头 pro- 取自希腊语，意为「前」（程冬保、杨兆芬 2014）。",
+     "text_en": "Protermes was established by Holmgren in 1910 and contains five species, all in the African region; the prefix pro- comes from the Greek for “before” (Cheng & Yang 2014).",
+     "text_es": "Protermes fue establecido por Holmgren en 1910 y contiene cinco especies, todas en la región africana; el prefijo pro- procede del griego y significa «delante» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "伪刺白蚁属（Pseudacanthotermes）仅见于非洲区，6 个种收录于该名录，属名出自 Sjöstedt 1924 年的描述（程冬保、杨兆芬 2014）。",
+     "text_en": "Pseudacanthotermes is an Afrotropical genus with six species; according to the compilation by Cheng Dongbao and Yang Zhaofen (2014), the genus was published by Sjöstedt in 1924.",
+     "text_es": "Pseudacanthotermes es un género afrotropical con seis especies; según la recopilación de Cheng Dongbao y Yang Zhaofen (2014), el género fue publicado por Sjöstedt en 1924.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菌圃管理",
+   "heading_en": "Fungus-comb management",
+   "heading_es": "Manejo del jardín fúngico",
+   "paragraphs": [
+    {
+     "text": "据伪刺白蚁属（Pseudacanthotermes）的菌圃观察，该属白蚁会把整个菌圃吃掉，再在巢腔中重建、培育新的菌圃（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing observations of the fungus comb in Pseudacanthotermes, Cheng and Yang (2014) reports that the termites eat the whole comb and then rebuild and cultivate a new one in the nest cavity.",
+     "text_es": "Citando observaciones del jardín fúngico en Pseudacanthotermes, Cheng y Yang (2014) refiere que las termitas consumen todo el jardín y luego construyen y cultivan uno nuevo en la cavidad del nido.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

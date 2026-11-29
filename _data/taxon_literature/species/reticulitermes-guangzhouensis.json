@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "一九八八年的出口退货",
+   "heading_en": "A 1988 export rejection",
+   "heading_es": "Un rechazo de exportación en 1988",
+   "paragraphs": [
+    {
+     "text": "据黄复生等（2000）的记录，1988 年春节广州某针织厂向日本出口的衬衫在包装时钻入了广州散白蚁（Reticulitermes guangzhouensis）分飞的脱翅成虫，日方检出虫体后将货物退回（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Huang et al. (2000), Cheng and Yang (2014) records that at the Spring Festival of 1988 shirts exported to Japan by a Guangzhou knitwear factory were packed while dealate alates of Reticulitermes guangzhouensis were flying, and the consignment was returned after the insects were found on the Japanese side.",
+     "text_es": "Citando a Huang et al. (2000), Cheng y Yang (2014) registra que en la Fiesta de la Primavera de 1988 unas camisas exportadas a Japón por una fábrica de punto de Cantón se embalaron mientras volaban los alados sin alas de Reticulitermes guangzhouensis, y el cargamento fue devuelto tras detectarse los insectos en Japón.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "名录中的名称来源",
+   "heading_en": "Where the name in the list comes from",
+   "heading_es": "El origen del nombre en el listado",
+   "paragraphs": [
+    {
+     "text": "这一截获事例在原始记载中只写了中文名「广州散白蚁」，没有给出拉丁名，《白蚁学》收入时按地名保留了这一名称；本站据正名对照把它对应到广州散白蚁（Reticulitermes guangzhouensis），归入散白蚁属（Reticulitermes）。",
+     "text_en": "The original record of this interception gave only the Chinese name Guangzhou termite, without a Latin name, and Cheng and Yang (2014) kept the name after the city; this site correlates it with Reticulitermes guangzhouensis in the standard-name list and places it in Reticulitermes.",
+     "text_es": "El registro original de esta interceptación solo daba el nombre chino «termita de Cantón», sin nombre latino, y Cheng y Yang (2014) conservó el nombre alusivo a la ciudad; este sitio lo correlaciona con Reticulitermes guangzhouensis en la lista de nombres estándar y lo sitúa en Reticulitermes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "Sands 1965 年建立锥形白蚁属（Rhadinotermes），仅含 1 种，分布于非洲区；其名称来自希腊语 rhadinos-，意为「锥状」（程冬保、杨兆芬 2014）。",
+     "text_en": "Rhadinotermes was established by Sands in 1965 and contains a single species in the African region; the element rhadinos- comes from Greek and means “tapered, cone-shaped” (Cheng & Yang 2014).",
+     "text_es": "Rhadinotermes fue establecido por Sands en 1965 y contiene una sola especie en la región africana; el elemento rhadinos- procede del griego y significa «cónico, afilado» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

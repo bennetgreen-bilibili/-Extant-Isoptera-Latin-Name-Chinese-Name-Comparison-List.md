@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "南印度的属级多样性与经济重要性",
@@ -23,6 +23,98 @@
      "text_es": "Según el resumen, Becker (1962) señaló que las especies de importancia económica que dañan la madera en los edificios son las de <i>Heterotermes</i> y <i>Coptotermes</i>, mientras que en el sur de la India predominan varias especies de <i>Heterotermes</i>, <i>Coptotermes</i> y <i>Odontotermes</i>; el mismo trabajo añadió registros de cinco especies que se alimentan de árboles vivos, dos de ellas de <i>Odontotermes</i> (que se alimentan de árboles)."
     }
    ]
+  },
+  {
+   "heading": "共生真菌与食物",
+   "heading_en": "Fungal symbionts and food",
+   "heading_es": "Simbiontes fúngicos y alimento",
+   "paragraphs": [
+    {
+     "text": "据蚁巢伞属的研究，海姆蚁巢伞（Termitomyces heimii）在中国与土白蚁属（Odontotermes）白蚁共生，云南西双版纳常长在蚁丘表面，俗称白蚁谷堆鸡㙡（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing work on Termitomyces, Cheng and Yang (2014) reports that Termitomyces heimii grows in symbiosis with Odontotermes in China and often fruits on mound surfaces in Xishuangbanna, Yunnan, where it is known as 白蚁谷堆鸡㙡.",
+     "text_es": "Citando trabajos sobre Termitomyces, Cheng y Yang (2014) refiere que Termitomyces heimii crece en simbiosis con Odontotermes en China y fructifica a menudo sobre la superficie de los montículos en Xishuangbanna, Yunnan, donde se conoce como 白蚁谷堆鸡㙡.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据土白蚁属（Odontotermes）尸体处理的观察，死蚁后被吃掉，其他品级个体死后则被掩埋，作者推测这与蚁后营养价值较高有关。",
+     "text_en": "Citing observations on corpse handling in Odontotermes, Cheng and Yang (2014) notes that dead queens are eaten while dead individuals of other castes are buried, which the authors relate to the higher nutritive value of the queen.",
+     "text_es": "Citando observaciones sobre el manejo de cadáveres en Odontotermes, Cheng y Yang (2014) señala que las reinas muertas se comen mientras que los individuos muertos de otras castas se entierran, lo que los autores relacionan con el mayor valor nutritivo de la reina.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "天敌与共栖生物",
+   "heading_en": "Natural enemies and inquilines",
+   "heading_es": "Enemigos naturales e inquilinos",
+   "paragraphs": [
+    {
+     "text": "据鸟类能量需求的估算，家麻雀平均体重 25 g，每天热量需求 92 kJ，约 70 头平均大小的土白蚁属（Odontotermes）白蚁即可满足（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing an estimate of avian energy needs, Cheng and Yang (2014) calculates that a house sparrow weighing 25 g requires 92 kJ per day, which about 70 average-sized Odontotermes termites can supply.",
+     "text_es": "Citando una estimación de las necesidades energéticas de las aves, Cheng y Yang (2014) calcula que un gorrión común de 25 g requiere 92 kJ al día, cantidad que aportan unas 70 termitas Odontotermes de tamaño medio.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Wood 与 Sands（1978）的观察，隐翅虫科 Zyas 属甲虫喜在土白蚁属（Odontotermes）蚁堤的通风烟囱处守候，取食白蚁的头部和胸部。",
+     "text_en": "Citing Wood and Sands (1978), Cheng and Yang (2014) reports that staphylinid beetles of the genus Zyas wait at the ventilation chimneys of Odontotermes mounds and feed on the heads and thoraces of the termites.",
+     "text_es": "Citando a Wood y Sands (1978), Cheng y Yang (2014) refiere que los estafilínidos del género Zyas acechan en las chimeneas de ventilación de los montículos de Odontotermes y se alimentan de la cabeza y el tórax de las termitas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据刘广纯和冯典兴（2011）的报道，东洋区土白蚁属（Odontotermes）菌圃中已发现双翅目蚤蝇科叉蚤蝇属（Dicranopteron）7 种寄生蝇。",
+     "text_en": "Citing Liu Guangchun and Feng Dianxing (2011), Cheng and Yang (2014) reports seven phorid flies of the genus Dicranopteron (Diptera: Phoridae) from fungus combs of Oriental Odontotermes.",
+     "text_es": "Citando a Liu Guangchun y Feng Dianxing (2011), Cheng y Yang (2014) registra siete moscas fóridas del género Dicranopteron (Diptera: Phoridae) en las cámaras de hongos de Odontotermes de la región oriental.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道与菌圃微生物",
+   "heading_en": "Gut and comb microbes",
+   "heading_es": "Microbios intestinales y del jardín fúngico",
+   "paragraphs": [
+    {
+     "text": "据黑翅土白蚁的微生物研究，其肠道与菌圃中的优势细菌为芽孢杆菌属（Bacillus），可降解木质素并抑制木霉（Trichoderma harzianum；程冬保、杨兆芬 2014）。",
+     "text_en": "Citing microbiological work on 黑翅土白蚁, Cheng and Yang (2014) reports that Bacillus dominates its gut and fungus comb, degrading lignin and inhibiting the mould Trichoderma harzianum.",
+     "text_es": "Citando trabajos microbiológicos sobre 黑翅土白蚁, Cheng y Yang (2014) refiere que Bacillus domina su intestino y su jardín fúngico, degrada la lignina e inhibe el moho Trichoderma harzianum.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "危害",
+   "heading_en": "Damage",
+   "heading_es": "Daños",
+   "paragraphs": [
+    {
+     "text": "据甘蔗白蚁危害的调查，甘蔗是中国广西等地与巴西东北部的重要农作物，植株含糖分，土白蚁属（Odontotermes）等土栖白蚁喜食其根和茎；危害以萌芽期和成熟期为重，萌芽期蔗种埋于土中、抵抗力低，最易受害；土壤水分大时白蚁不易生存，水漫蔗地易将白蚁闷死（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing surveys of termite damage to sugarcane, Cheng and Yang (2014) notes that sugarcane is an important crop in Guangxi and elsewhere in China and in northeastern Brazil, that its sugar-rich roots and stems are favoured by soil-dwelling termites, that damage is heaviest at germination, when the planted setts lie in the soil with little resistance, and at maturity, and that waterlogged fields drown the termites.",
+     "text_es": "Citando estudios sobre daños de termitas en la caña de azúcar, Cheng y Yang (2014) señala que la caña es un cultivo importante en Guangxi y otras zonas de China y en el noreste de Brasil, que sus raíces y tallos ricos en azúcar son preferidos por las termitas edáficas, que el daño es mayor en la germinación, cuando las semillas están en el suelo con poca resistencia, y en la madurez, y que el encharcamiento ahoga a las termitas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据水利工程白蚁危害的调查，土白蚁属（Odontotermes）等土栖白蚁危害堤坝的主要方式是在挡水工程主体内筑巢形成空腔、修建蚁道贯穿挡水工程，削弱其挡水、抗剪与抗压能力，高水位时易造成管漏、滑坡甚至溃坝。",
+     "text_en": "Citing surveys of termite damage to hydraulic works, Cheng and Yang (2014) describes the main mechanism as nest cavities built inside the water-retaining structure and galleries driven through it, weakening its watertightness, shear strength and compressive strength so that at high water levels piping, slope failure and even dam breaching can follow.",
+     "text_es": "Citando estudios sobre daños de termitas en obras hidráulicas, Cheng y Yang (2014) describe el mecanismo principal como cavidades de nido dentro del cuerpo que retiene el agua y galerías que lo atraviesan, lo que debilita su estanqueidad, su resistencia al corte y a la compresión, de modo que con niveles altos de agua pueden producirse tubificaciones, deslizamientos e incluso el colapso de la presa.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +127,14 @@
    "id": "S0287",
    "citation": "Günther Becker. 1962. Beiträge zur Kenntnis der geographischen Verbreitung und wirtschaftlichen Bedeutung von Termiten in Indien1. Zeitschrift für Angewandte Entomologie.",
    "doi": "10.1111/j.1439-0418.1962.tb04422.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Sands 1978",
+  "和冯典兴 2011"
  ]
 }

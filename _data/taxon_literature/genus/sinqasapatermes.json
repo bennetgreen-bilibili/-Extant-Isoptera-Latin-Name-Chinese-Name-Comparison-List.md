@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "Cuezzo 与 Nickle 在 2011 年建立鼻大白蚁属（Sinqasapatermes），仅 1 种，即森林鼻大白蚁（Sinqasapatermes sachae），产于新热带区的秘鲁北部；属名出自盖丘亚语（程冬保、杨兆芬 2014）。",
+     "text_en": "Sinqasapatermes was established by Cuezzo and Nickle in 2011 with a single species, Sinqasapatermes sachae, in the Neotropical region (northern Peru); the name comes from Quechua (Cheng & Yang 2014).",
+     "text_es": "Sinqasapatermes fue establecido por Cuezzo y Nickle en 2011 con una sola especie, Sinqasapatermes sachae, en la región neotropical (norte del Perú); el nombre procede del quechua (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "乍得甘蔗园的危害与药剂防治",
@@ -23,6 +23,21 @@
      "text_es": "El enfoque de control consistió en suprimir su hongo simbionte <i>Termitomyces medius</i> con fungicidas sistémicos y controlar así la población de termitas; tras un cribado preliminar se seleccionaron cuatro productos — Bavistin, Calixin, Erpacide y Sumi 8 — para ensayos de campo, en los que la mortalidad de los cultivos de hongos alcanzó el 30% y el rendimiento de la caña de azúcar aumentó en consecuencia un 20% (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "杀真菌剂切断共生真菌",
+   "heading_en": "Fungicides against the symbiotic fungus",
+   "heading_es": "Fungicidas contra el hongo simbionte",
+   "paragraphs": [
+    {
+     "text": "几内亚钩白蚁（Ancistrotermes guineensis）在乍得对甘蔗造成严重危害、产量损失曾达 25%；Rouland-Lefèvre 与 Mora（2002）用杀真菌剂杀死其巢内共生的蚁巢伞真菌，使菌圃衰败，取得较好成效（程冬保、杨兆芬 2014）。",
+     "text_en": "Ancistrotermes guineensis severely damages sugarcane in Chad, where yield losses have reached 25%; Rouland-Lefèvre and Mora (2002) killed the Termitomyces fungus cultivated inside its nests with fungicides, causing the fungus combs to collapse, and obtained good results (Cheng & Yang 2014).",
+     "text_es": "Ancistrotermes guineensis daña gravemente la caña de azúcar en Chad, donde las pérdidas de rendimiento han llegado al 25 %; Rouland-Lefèvre y Mora (2002) eliminaron con fungicidas el hongo Termitomyces cultivado en sus nidos, con lo que los jardines de hongo colapsaron, y obtuvieron buenos resultados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,13 @@
    "id": "S0256",
    "citation": "Corinne Rouland-Lefèvre; Mora, P. 2002. Control of Ancistrotermes guineensis Silvestri (Termitidae: Macrotermitinae), a pest of sugarcane in Chad. International Journal of Pest Management.",
    "doi": "10.1080/09670870110094387"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Mora 2002"
  ]
 }

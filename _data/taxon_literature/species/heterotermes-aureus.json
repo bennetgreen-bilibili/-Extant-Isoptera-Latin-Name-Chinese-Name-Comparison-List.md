@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "天然木材偏好",
@@ -38,6 +38,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "沙漠食谱与空间分割",
+   "heading_en": "Desert diet and spatial partitioning",
+   "heading_es": "Dieta del desierto y partición espacial",
+   "paragraphs": [
+    {
+     "text": "金黄异白蚁（Heterotermes aureus）选择摄食沙漠朴树，同域取食的复杂颚钩白蚁（Gnathamitermes perplexus）取食仙人掌，弓白蚁属种类则取食猫爪相思树，三者的食谱各有专主（程冬保、杨兆芬 2014）。",
+     "text_en": "Heterotermes aureus selects the desert hackberry, the coexisting Gnathamitermes perplexus feeds on cacti and species of Amitermes on catclaw acacia, each taxon having its own principal food (Cheng & Yang 2014).",
+     "text_es": "Heterotermes aureus selecciona el almez del desierto, el coexistente Gnathamitermes perplexus se alimenta de cactus y las especies de Amitermes de la acacia garra de gato, con un alimento principal propio para cada taxón (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "沙漠中金黄异白蚁（Heterotermes aureus）与复杂颚钩白蚁（Gnathamitermes perplexus）在时空上均不相遇，提示两者在觅食空间上存在分割；实验与野外分析还显示，金黄异白蚁可能侵占复杂颚钩白蚁的食物源。",
+     "text_en": "Heterotermes aureus and Gnathamitermes perplexus never overlap in time or space in the desert, which points to a partitioning of foraging space; experiments and field analyses further indicate that Heterotermes aureus may take over the food sources of Gnathamitermes perplexus.",
+     "text_es": "Heterotermes aureus y Gnathamitermes perplexus nunca se solapan en tiempo ni en espacio en el desierto, lo que apunta a una partición del espacio de forrajeo; además, experimentos y análisis de campo indican que Heterotermes aureus puede ocupar las fuentes de alimento de Gnathamitermes perplexus.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -50,6 +73,11 @@
    "id": "S0465",
    "citation": "Binder, B. F. 1988. Intercolonial aggression in the subterranean termite Heterotermes aureus (Isoptera: Rhinotermitidae). Psyche 95: 123–137.",
    "url": "https://doi.org/10.1155/1988/28452"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

@@ -30,6 +30,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "含氮量较高的落叶",
+   "heading_en": "Leaf litter rich in nitrogen",
+   "heading_es": "Hojarasca rica en nitrógeno",
+   "paragraphs": [
+    {
+     "text": "全武喙白蚁（Rhynchotermes perarmatus）喜食含氮量较高的树叶凋落物，取食对象按叶片含氮水平被挑选（程冬保、杨兆芬 2014）。",
+     "text_en": "Rhynchotermes perarmatus prefers leaf litter with a high nitrogen content, its food being selected by the nitrogen level of the leaves (Cheng & Yang 2014).",
+     "text_es": "Rhynchotermes perarmatus prefiere la hojarasca con alto contenido de nitrógeno, y su alimento se selecciona por el nivel de nitrógeno de las hojas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "喙白蚁属的取食类群",
+   "heading_en": "The feeding group of Rhynchotermes",
+   "heading_es": "El grupo trófico de Rhynchotermes",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》把它列在喙白蚁属（Rhynchotermes）之下，原文的属名写作喙白蚁属，站内正名为全武喙白蚁；属内种类在地表凋落物层取食，不为害建筑木材。",
+     "text_en": "The book places it in Rhynchotermes, giving the genus its Chinese name; the standard name used here is Quan-wu beak termite, and the species of the genus feed in the surface litter layer rather than attacking structural timber (Cheng & Yang 2014).",
+     "text_es": "La obra la sitúa en Rhynchotermes, con nombre genérico chino propio; el nombre estándar empleado aquí es termita de pico Quan-wu, y las especies del género se alimentan en la capa de hojarasca y no atacan la madera estructural (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +72,11 @@
    "id": "S0501",
    "citation": "Pinzón, J.; Castro, D. 2018. New records of termites (Blattodea: Termitidae: Syntermitinae) from Colombia. Journal of Threatened Taxa 10(9): 12218–12225.",
    "doi": "10.11609/jott.3909.10.9.12218-12225"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

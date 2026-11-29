@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Holmgren（1912）的研究，无毛白蚁属（Apilitermes）从发表至今仍只含 1 种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Holmgren (1912) cited in that book, Apilitermes has contained a single species since its establishment (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Holmgren (1912) citado en esa obra, Apilitermes ha contenido una sola especie desde su establecimiento (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Holmgren N. 1912. Termitenstudien III. Systematik der Termiten. Die Familien Metatermitidac."
+ ]
+}

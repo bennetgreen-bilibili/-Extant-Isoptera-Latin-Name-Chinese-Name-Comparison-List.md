@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "防御分泌物的作用方式",
@@ -15,6 +15,36 @@
      "text_es": "Según el resumen, Mill (1983) evaluó mediante bioensayos las secreciones defensivas de diez especies neotropicales sobre dos hormigas depredadoras y halló que la secreción de <i>Syntermes calvus</i> actúa como veneno de herida con escasa actividad tópica, la de <i>Armitermes</i> repele a las hormigas y muestra toxicidad tópica, y la de <i>Nasutitermes</i> combina propiedades adhesivas y de enredo con toxicidad tópica y repelencia, mientras que las secreciones pegajosas de <i>Coptotermes</i> y <i>Ruptitermes</i> son solo agentes adherentes de enredo sin propiedades tóxicas ni feromonales aparentes."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "据 Holmgren（1909）的研究，聚白蚁属（Syntermes）的 23 个种全部产于新热带区，属名即由此文确立（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Holmgren's (1909) work, Cheng and Yang (2014) records that all 23 species of Syntermes occur in the Neotropical region, the genus name being established in that paper.",
+     "text_es": "Citando el trabajo de Holmgren (1909), Cheng y Yang (2014) registra que las 23 especies de Syntermes se encuentran en la región neotropical y que el nombre genérico se estableció en ese trabajo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "天敌",
+   "heading_en": "Natural enemies",
+   "heading_es": "Enemigos naturales",
+   "paragraphs": [
+    {
+     "text": "据猛蚁亚科的捕食观察，Termitopone commutata 捕食南美聚白蚁（Syntermes）的觅食队伍，每头蚂蚁可捕食 1 或 2 头白蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing observations of ponerine ants, Cheng and Yang (2014) reports that Termitopone commutata preys on the foraging columns of Neotropical Syntermes, each ant taking one or two termites.",
+     "text_es": "Citando observaciones de hormigas ponerinas, Cheng y Yang (2014) refiere que Termitopone commutata depreda las columnas de forrajeo de Syntermes neotropicales, y que cada hormiga captura una o dos termitas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,13 @@
    "id": "S0206",
    "citation": "Mill, A. E. (1983). Behavioural and toxic effects of termite defensive secretions on ants. Physiological Entomology.",
    "doi": "10.1111/j.1365-3032.1983.tb00375.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Holmgren N. 1909. Termitenstudien. I. Anatomische Untersuchungen. Koi Svenska Vetenskapsakad Handl, 3(4): 1-215"
  ]
 }

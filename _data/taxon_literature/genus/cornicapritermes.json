@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Emerson（1950）的研究，角扭白蚁属（Cornicapritermes）在新热带区是单型属，属内 1 种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Emerson (1950) cited in that book, Cornicapritermes is a monotypic genus of the Neotropical region with a single species (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Emerson (1950) citado en esa obra, Cornicapritermes es un género monotípico de la región neotropical con una sola especie (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Emerson 1950"
+ ]
+}

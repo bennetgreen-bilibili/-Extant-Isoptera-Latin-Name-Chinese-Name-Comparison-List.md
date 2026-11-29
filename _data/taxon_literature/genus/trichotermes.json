@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "发白蚁属（Trichotermes）为 Sjostedt 1924 年所命名，3 个种均产于非洲区；tricho- 意为「毛发」，因毛白蚁属（Comatermes）已先使用，中文名取「发」相区别（程冬保、杨兆芬 2014）。",
+     "text_en": "Trichotermes was established by Sjostedt in 1924 and contains three species, all in the African region; the element tricho- means “hair”, and because the name Comatermes was already in use, the Chinese name of this genus takes “hair” to distinguish it (Cheng & Yang 2014).",
+     "text_es": "Trichotermes fue establecido por Sjostedt en 1924 y contiene tres especies, todas en la región africana; el elemento tricho- significa «pelo» y, como el nombre Comatermes ya estaba en uso, el nombre chino de este género adopta «pelo» para distinguirlo (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

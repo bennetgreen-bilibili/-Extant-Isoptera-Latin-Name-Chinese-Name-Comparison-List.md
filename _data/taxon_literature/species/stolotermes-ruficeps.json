@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "分布南界",
@@ -15,6 +15,36 @@
      "text_es": "Según Scheffrahn et al. (2015), <i>Stolotermes ruficeps</i> alcanza unos 46°S en Nueva Zelanda, solo superada por los aproximadamente 48,9°S de <i>Porotermes quadricollis</i>; la localidad registrada en Invercargill, Nueva Zelanda, tiene una temperatura media anual de unos 10 °C."
     }
    ]
+  },
+  {
+   "heading": "补充型多于原始型",
+   "heading_en": "More replacement than primary reproductives",
+   "heading_es": "Más reproductores de sustitución que primarios",
+   "paragraphs": [
+    {
+     "text": "红头胄白蚁（Stolotermes ruficeps）的群体以补充型繁殖蚁居多，原始型反而少见；补充型中拟工蚁型占主要部分，幼蚁型与翅芽型也出现，它们替代原始蚁王蚁后（程冬保、杨兆芬 2014）。",
+     "text_en": "Colonies of Stolotermes ruficeps are dominated by replacement reproductives and the primaries are the rarer form; among the replacements the ergatoid type predominates and nymphoid and brachypterous forms also occur, taking the place of the primary king and queen (Cheng & Yang 2014).",
+     "text_es": "Las colonias de Stolotermes ruficeps están dominadas por reproductores de sustitución y los primarios son la forma más rara; entre los de sustitución predomina el tipo ergatoide y también aparecen formas ninfoides y braquípteras, que ocupan el lugar del rey y la reina primarios (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "胄白蚁属与洞白蚁属的并列记载",
+   "heading_en": "Stolotermes recorded alongside Porotermes",
+   "heading_es": "Stolotermes registrado junto a Porotermes",
+   "paragraphs": [
+    {
+     "text": "胄白蚁属（Stolotermes）的名称指头部前端的盔状结构；红头胄白蚁（Stolotermes ruficeps）与亚当森洞白蚁（Porotermes adamsoni）出现在《白蚁学》同一段引文里，两者都被归入湿木白蚁。",
+     "text_en": "The name Stolotermes refers to the helmet-like structure at the front of the head; Stolotermes ruficeps and Porotermes adamsoni appear in one and the same citation in Cheng and Yang (2014), both being classed as damp-wood termites.",
+     "text_es": "El nombre Stolotermes alude a la estructura en forma de casco de la parte anterior de la cabeza; Stolotermes ruficeps y Porotermes adamsoni aparecen en una misma cita de Cheng y Yang (2014), ambas clasificadas como termitas de madera húmeda.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,11 @@
    "id": "S0247",
    "citation": "Scheffrahn, R. H. 2015. Global elevational, latitudinal, and climatic limits for termites and the redescription of Rugitermes laticollis Snyder (Isoptera: Kalotermitidae) from the Andean Highlands. Universidade Estadual de Feira de Santana.",
    "doi": "10.13102/sociobiology.v62i3.793"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

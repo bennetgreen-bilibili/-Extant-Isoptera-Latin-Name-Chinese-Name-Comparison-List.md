@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "多鞭毛精子的超微结构",
@@ -68,6 +68,192 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "腹部腺体的数量与量度",
+   "heading_en": "Number and size of abdominal glands",
+   "heading_es": "Número y tamaño de las glándulas abdominales",
+   "paragraphs": [
+    {
+     "text": "达尔文澳白蚁（Mastotermes darwiniensis）工蚁有 3 个腹板腺，分别位于第 3、4、5 腹片中间，各约 200~300×450~800×15~25 µm，由 I 型和 II 型细胞构成，是白蚁中唯一保留 3 个腹板腺的类群（程冬保、杨兆芬 2014）。",
+     "text_en": "Mastotermes darwiniensis workers have three sternal glands, one in the middle of each of sternites 3, 4 and 5, each about 200–300 × 450–800 × 15–25 µm and built of type I and type II cells; it is the only termite retaining three sternal glands (Cheng & Yang 2014).",
+     "text_es": "Las obreras de Mastotermes darwiniensis tienen tres glándulas esternales, una en el centro de cada uno de los esternitos 3, 4 y 5, de unos 200–300 × 450–800 × 15–25 µm y formadas por células de tipo I y II; es la única termita que conserva tres glándulas esternales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种背板腺 8 个，位于第 3~10 背片：雄性约 600~1000×1420~2230×30~60 µm，雌性约 700~1100×1450~2450×30~60 µm；后腹板腺雄性 4 个（第 6~9 腹片，约 730~1040×1750~2300×60~70 µm），雌性 2 个（第 6~7 腹片，约 840~940×1820~2050×40~60 µm）。",
+     "text_en": "The species has eight tergal glands on tergites 3–10, about 600–1000 × 1420–2230 × 30–60 µm in males and 700–1100 × 1450–2450 × 30–60 µm in females; males have four poststernal glands (sternites 6–9, about 730–1040 × 1750–2300 × 60–70 µm) and females two (sternites 6–7, about 840–940 × 1820–2050 × 40–60 µm).",
+     "text_es": "La especie tiene ocho glándulas tergales en los terguitos 3–10, de unos 600–1000 × 1420–2230 × 30–60 µm en los machos y 700–1100 × 1450–2450 × 30–60 µm en las hembras; los machos tienen cuatro glándulas postesternales (esternitos 6–9, unos 730–1040 × 1750–2300 × 60–70 µm) y las hembras dos (esternitos 6–7, unos 840–940 × 1820–2050 × 40–60 µm).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "腹板腺的演化在该种呈中间状态：它既保留原始的多腺与双重神经控制，又需要真正的踪迹信息素，与巢、觅食点分离的高等白蚁相似（Sillam-Dussès et al. 2007）。",
+     "text_en": "The evolution of the sternal gland in this species is intermediate: it retains the primitive multiple glands and double nervous control while requiring a true trail pheromone, as in higher termites with separated nest and foraging sites (Sillam-Dussès et al. 2007).",
+     "text_es": "La evolución de la glándula esternal en esta especie es intermedia: conserva las glándulas múltiples y el doble control nervioso primitivos y a la vez requiere una verdadera feromona de rastro, como en las termitas superiores con nido y área de forrajeo separados (Sillam-Dussès et al. 2007).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化道、复眼与唾腺",
+   "heading_en": "Alimentary canal, compound eyes and salivary glands",
+   "heading_es": "Tubo digestivo, ojos compuestos y glándulas salivales",
+   "paragraphs": [
+    {
+     "text": "该种工蚁有 12~15 根马氏管，为白蚁中最多，数目接近蜚蠊；中肠前端另有两个背侧短盲囊（程冬保、杨兆芬 2014）。",
+     "text_en": "The workers have 12–15 Malpighian tubules, the highest number among termites and close to that of cockroaches; the anterior midgut also bears two short dorsal caeca (Cheng & Yang 2014).",
+     "text_es": "Las obreras tienen 12–15 túbulos de Malpighi, el número más alto entre las termitas y cercano al de las cucarachas; el intestino medio anterior presenta además dos ciegos dorsales cortos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "有翅成虫复眼约含 200 个小眼，晶锥直径约 13.0 µm、视杆细胞约 7.6 µm（Bremer et al. 1993），小眼数明显少于台湾乳白蚁（Coptotermes formosanus）的 300~400 个。",
+     "text_en": "The alate compound eye contains about 200 ommatidia, with a crystalline cone about 13.0 µm and rhabdom about 7.6 µm in diameter (Bremer et al. 1993), clearly fewer than the 300–400 ommatidia of Coptotermes formosanus.",
+     "text_es": "El ojo compuesto del alado contiene unos 200 omatidios, con un cono cristalino de unos 13,0 µm y un rabdomo de unos 7,6 µm de diámetro (Bremer et al. 1993), claramente menos que los 300–400 omatidios de Coptotermes formosanus.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "唾腺含纤维素酶、纤维二糖酶与蔗糖酶（Veivers et al. 1982），可直接参与纤维素与蔗糖的水解。",
+     "text_en": "The salivary glands contain cellulase, cellobiase and sucrase (Veivers et al. 1982), which can directly hydrolyse cellulose and sucrose.",
+     "text_es": "Las glándulas salivales contienen celulasa, celobiasa y sacarasa (Veivers et al. 1982), que pueden hidrolizar directamente la celulosa y la sacarosa.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "发育路线与繁殖",
+   "heading_en": "Developmental pathways and reproduction",
+   "heading_es": "Rutas de desarrollo y reproducción",
+   "paragraphs": [
+    {
+     "text": "达尔文澳白蚁（Mastotermes darwiniensis）的幼蚁可经若蚁线发育为有翅成虫，也可不经若蚁期直接成为工蚁和前兵蚁（无翅线），工蚁还能发育为补充型繁殖蚁。",
+     "text_en": "Larvae of Mastotermes darwiniensis can reach the alate stage through the nymphal line or become workers and presoldiers directly without a nymphal stage (the wingless line), and workers can also develop into neotenic reproductives.",
+     "text_es": "Las larvas de Mastotermes darwiniensis pueden llegar a alados por la línea ninfal o convertirse directamente en obreras y presoldados sin estadio ninfal (línea áptera), y las obreras pueden además transformarse en reproductores neoténicos.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "产卵记录显示，达尔文澳白蚁（Mastotermes darwiniensis）每个卵鞘装 20 粒卵，卵鞘的结构很像蜚蠊的卵鞘。",
+     "text_en": "Egg records compiled in Cheng and Yang (2014) show that each ootheca of Mastotermes darwiniensis holds 20 eggs and is structured much like the ootheca of a cockroach.",
+     "text_es": "Los registros de puesta recopilados en Cheng y Yang (2014) muestran que cada ooteca de Mastotermes darwiniensis contiene 20 huevos y su estructura recuerda mucho a la de una cucaracha.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》汇总的野外群体观察显示，达尔文澳白蚁（Mastotermes darwiniensis）室外群体的补充型繁殖蚁比原始型常见，且总是职蚁型，似由食物资源引起「芽生」；补充型出现后能刺激更多补充型蜕皮，工蚁还会清除过多的补充型繁殖蚁。",
+     "text_en": "Field-colony observations compiled in Cheng and Yang (2014) show neotenic reproductives to be commoner than primaries in outdoor colonies of Mastotermes darwiniensis, always of the worker form and apparently budding off in response to food resources; the appearance of neotenics then stimulates further neotenic moults, and workers may remove surplus neotenic reproductives.",
+     "text_es": "Las observaciones de colonias de campo recopiladas en Cheng y Yang (2014) muestran que los reproductores neoténicos son más frecuentes que los primarios en las colonias exteriores de Mastotermes darwiniensis, siempre de forma obrera y al parecer por gemación debida a los recursos alimentarios; la aparición de neoténicos estimula después nuevas mudas neoténicas, y las obreras pueden eliminar los reproductores neoténicos sobrantes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蟑螂杆菌内共生",
+   "heading_en": "The Blattabacterium endosymbiosis",
+   "heading_es": "La endosimbiosis con Blattabacterium",
+   "paragraphs": [
+    {
+     "text": "细胞内共生资料指出，等翅目中只有达尔文澳白蚁（Mastotermes darwiniensis）在细胞内带有蟑螂杆菌（Blattabacterium），该菌位于含菌细胞内，作用是把尿酸再循环为可用的氮（Cochran，1985）；这种含菌细胞内的共生生物仅该种具备，归入黄杆菌-拟杆菌类群，是蜚蠊蟑螂杆菌属的姐妹组。",
+     "text_en": "Intracellular symbiont data compiled in Cheng and Yang (2014) note that among the Isoptera only Mastotermes darwiniensis harbours Blattabacterium inside cells, in bacteriocytes, where it recycles uric acid into usable nitrogen (Cochran, 1985); this bacteriocyte symbiont is unique to the species, belongs to the Flavobacteria-Bacteroidetes group and is the sister group of the cockroach Blattabacterium.",
+     "text_es": "Los datos sobre simbiontes intracelulares recopilados en Cheng y Yang (2014) señalan que, entre los Isoptera, solo Mastotermes darwiniensis alberga Blattabacterium dentro de células, en bacteriocitos, donde recicla el ácido úrico en nitrógeno utilizable (Cochran, 1985); este simbionte de los bacteriocitos es exclusivo de la especie, pertenece al grupo Flavobacteria-Bacteroidetes y es el grupo hermano del Blattabacterium de las cucarachas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》整理的命名史显示，蟑螂杆菌 1906 年的名称为 Bacillus cuenoti，1931 年更名为 Blattabacterium cuenoti；Koch（1938）证实该菌经卵巢传递给后代，其他白蚁均未见含蟑螂杆菌的细胞。",
+     "text_en": "The nomenclatural history compiled there gives the bacterium the name Bacillus cuenoti in 1906, changed to Blattabacterium cuenoti in 1931; Koch (1938) demonstrated its transmission to the offspring through the ovary, and no other termite is known to have Blattabacterium-bearing cells.",
+     "text_es": "La historia nomenclatural recopilada allí da a la bacteria el nombre Bacillus cuenoti en 1906, cambiado a Blattabacterium cuenoti en 1931; Koch (1938) demostró su transmisión a la descendencia por el ovario, y ninguna otra termita presenta células con Blattabacterium.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "以特异引物扩增时，只有达尔文澳白蚁（Mastotermes darwiniensis）得到预期产物；其共生菌与蜚蠊内共生菌的 rDNA 趋异约 5.5%，对应 1 亿~2 亿年的分离。《白蚁学》还记录，溶菌酶处理可使蜚蠊脂肪体的尿酸盐增高 20 倍，共生菌粗提物具黄嘌呤脱氢酶活性。",
+     "text_en": "Specific primers yield the expected product only from Mastotermes darwiniensis; its symbiont's rDNA diverges about 5.5% from that of the cockroach endosymbiont, corresponding to 100–200 million years of separation. The same work records that lysozyme treatment raises urate in the cockroach fat body 20-fold and that crude symbiont extracts show xanthine dehydrogenase activity.",
+     "text_es": "Los cebadores específicos solo amplifican el producto esperado en Mastotermes darwiniensis; el rDNA de su simbionte diverge un 5,5% del de la cucaracha, lo que corresponde a 100–200 millones de años de separación. La misma obra registra que el tratamiento con lisozima eleva 20 veces el urato del cuerpo graso de la cucaracha y que los extractos crudos del simbionte presentan actividad de xantina deshidrogenasa.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道微生物与酶",
+   "heading_en": "Gut microbes and enzymes",
+   "heading_es": "Microbios intestinales y enzimas",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》汇总的酶学测定显示，达尔文澳白蚁（Mastotermes darwiniensis）唾腺的 β-葡糖苷酶活性占 37%（Veivers，1983）；后肠 GHF45 纤维素酶的 cDNA 由超鞭毛虫 Koruga bonita 与 Deltotrichonympha nana 产生（Li，2003）。",
+     "text_en": "Enzyme assays compiled in Cheng and Yang (2014) show 37% of β-glucosidase activity in the salivary glands of Mastotermes darwiniensis (Veivers, 1983), while the cDNA of the hindgut GHF45 cellulase derives from the hypermastigotes Koruga bonita and Deltotrichonympha nana (Li, 2003).",
+     "text_es": "Los ensayos enzimáticos recopilados en Cheng y Yang (2014) sitúan el 37% de la actividad β-glucosidasa en las glándulas salivales de Mastotermes darwiniensis (Veivers, 1983), mientras que el cDNA de la celulasa GHF45 del intestino posterior procede de los hipermastigotos Koruga bonita y Deltotrichonympha nana (Li, 2003).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "肠道测定中，达尔文澳白蚁（Mastotermes darwiniensis）后肠体积为 0.5~10 μl，氧扩散梯度在肠壁 100 μm 深处仍可测到（Berchtold，1999）；后肠盲囊 95% 的体积被原生生物占据，与原生生物结合的原核生物约占原核生物总体积的 90%，降解木聚糖的细菌密度为 1×10⁶~1×10⁷ 个/mL。",
+     "text_en": "Gut measurements in Cheng and Yang (2014) give a hindgut volume of 0.5–10 μl for Mastotermes darwiniensis, with an oxygen diffusion gradient still measurable 100 μm deep in the gut wall (Berchtold, 1999); protists fill 95% of the hindgut paunch, prokaryotes attached to them make up about 90% of total prokaryote volume, and xylan-degrading bacteria reach 1×10⁶–1×10⁷ cells per mL.",
+     "text_es": "Las mediciones intestinales de Cheng y Yang (2014) dan un volumen del intestino posterior de 0,5–10 μl en Mastotermes darwiniensis, con un gradiente de difusión de oxígeno aún medible a 100 μm de profundidad en la pared intestinal (Berchtold, 1999); los protistas ocupan el 95% del volumen de la panza posterior, los procariotas unidos a ellos cerca del 90% del volumen procariota total, y las bacterias degradadoras de xilano alcanzan 1×10⁶–1×10⁷ células por mL.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》引用的超微结构研究显示，奇异杂毛虫（Mixotricha paradoxa）体表至少有 3 种螺旋体分区附着，并与棒状细菌共同驱动游动；达尔文澳白蚁（Mastotermes darwiniensis）肠道的硫酸盐还原菌全为脱硫弧菌属（Desulfovibrio），该种与桑顿散白蚁的后肠盲囊中密度极高。表 10.2 中澳白蚁属共 17 条细菌 16S 序列和 16 条古菌序列、合计 33 条，全部来自该种，采样地在大洋洲北部。",
+     "text_en": "Ultrastructural work cited there shows at least three kinds of spirochaetes attached in distinct zones on the surface of Mixotricha paradoxa, driving swimming together with rod-shaped bacteria; the sulphate-reducing bacteria of the gut of Mastotermes darwiniensis are all Desulfovibrio, at very high density in the hindgut paunch of this species and of Reticulitermes santonensis. In table 10.2 the genus Mastotermes accounts for 17 bacterial 16S and 16 archaeal sequences, 33 in all, every one from this species and sampled in northern Oceania.",
+     "text_es": "Los estudios ultraestructurales citados allí muestran al menos tres tipos de espiroquetas unidas en zonas distintas a la superficie de Mixotricha paradoxa, que nadan impulsadas junto con bacterias en bastón; las bacterias sulfatorreductoras del intestino de Mastotermes darwiniensis son todas Desulfovibrio, con densidad muy alta en la panza posterior de esta especie y de Reticulitermes santonensis. En la tabla 10.2 el género Mastotermes reúne 17 secuencias bacterianas de 16S y 16 de arqueas, 33 en total, todas de esta especie y muestreadas en el norte de Oceanía.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢、危害与传入",
+   "heading_en": "Nest, damage and introduction",
+   "heading_es": "Nido, daños e introducción",
+   "paragraphs": [
+    {
+     "text": "巢位记录显示，达尔文澳白蚁（Mastotermes darwiniensis）筑地下巢，多数蚁路位于地面下 0~30 cm，觅食半径达 70 m；该种对澳大利亚的房屋建筑危害较重，但不危害雨林林地上的甘蔗等作物，因为雨林中并无该种分布（程冬保、杨兆芬 2014）。",
+     "text_en": "Nest records in Cheng and Yang (2014) describe underground nests for Mastotermes darwiniensis, most galleries 0–30 cm below the surface and a foraging radius of 70 m; the species does serious damage to buildings in Australia but does not harm sugarcane and other crops on rainforest land, where it does not occur.",
+     "text_es": "Los registros de nidos de Cheng y Yang (2014) describen nidos subterráneos en Mastotermes darwiniensis, con la mayoría de las galerías a 0–30 cm de profundidad y un radio de forrajeo de 70 m; la especie daña gravemente los edificios de Australia pero no perjudica la caña de azúcar ni otros cultivos en tierras de selva, donde no está presente.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种源栖息地为澳大利亚，1959 年在巴布亚新几内亚被发现，可能于二战期间或战后不久随运输传入；莱城的两处危害点经 12 年灭治至 1973 年，20 年后在同一地点重新发现，危害区比 1973 年大 7 倍，并在 42 种本地与外地树种上查到（Evans，2010）。",
+     "text_en": "The native range is Australia; the species was found in Papua New Guinea in 1959 and may have been carried there during or shortly after the Second World War. Two infestation points at Lae were treated for 12 years up to 1973, yet were rediscovered at the same places 20 years later with an infested area 7 times larger and records on 42 native and introduced tree species (Evans, 2010).",
+     "text_es": "Su área nativa es Australia; la especie se encontró en Papúa Nueva Guinea en 1959 y pudo llegar durante la Segunda Guerra Mundial o poco después con el transporte. Dos focos en Lae se trataron durante 12 años hasta 1973, pero se redescubrieron en los mismos lugares 20 años después con un área afectada 7 veces mayor y registros en 42 especies arbóreas nativas e introducidas (Evans, 2010).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "达尔文澳白蚁（Mastotermes darwiniensis）以澳大利亚北部港口城市达尔文市命名，该市名取自达尔文姓氏；在食性上，该种不能消化木质素，而破坏象白蚁（Nasutitermes exitiosus）至少能部分降解木质素。",
+     "text_en": "Mastotermes darwiniensis is named after Darwin, the northern Australian port city, itself named after the surname Darwin; as to diet, the species cannot digest lignin, whereas Nasutitermes exitiosus degrades lignin at least in part.",
+     "text_es": "Mastotermes darwiniensis lleva el nombre de Darwin, ciudad portuaria del norte de Australia, que a su vez toma el apellido Darwin; en cuanto a la dieta, la especie no puede digerir la lignina, mientras que Nasutitermes exitiosus la degrada al menos en parte.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -90,5 +276,16 @@
    "citation": "Wier, A. M.; Dolan, M. F.; Grimaldi, D. A.; Guerrero, R.; Wagensberg, J.; Margulis, L. 2002. Spirochete and protist symbionts of a termite (Mastotermes electrodominicus) in Miocene amber. Proceedings of the National Academy of Sciences.",
    "url": "https://doi.org/10.1073/pnas.022643899"
   }
+ ],
+ "originals": [
+  "Sillam-Dusses D, Semon E, Lacey M J, et al. 2007. Trail-following pheromones in basal termites, with special reference to Mastotermes darwiniensis.",
+  "Bremer S, Head H, Wachmann E. 1993. Degeneration of the compound eye of the termite Neotermes jouteli in darkness during the phase of reproduction.",
+  "Veivers P C, Musca A M, O'Brien R W, et al. 1982. Digestive enzymes of the salivary glands and gut of Mastotermes darwiniensis. Insect Biochemistry, 12(1): 35 -40",
+  "Cochran D G. 1985. Nitrogen excretion in cockroaches. Annual Review of Entomology, 10: 29-39 DeNiro M J,",
+  "Koch A. 1938. Symbiosestudien III: Die intrazellulare bakteriensymbiose von Mastotermes dar^iniensis Froggatt (Isoptera).",
+  "Veivers P C, O,Brien R W, Slaytor M. 1983. Selective defaunation of Mastotermes danviniensis and its effect on cellulose and starch metabolism. Insect Biochemistry, 13(1): 95-101",
+  "Li L, Frohlich J, Pfeiffer P, et al. 2003. Termite gut symbiotic Archaezoa are becoming living metabolic fossils. Eukaryotic Cell, 2: 1091-1098",
+  "Berchtold M. Chatzinotas A, Schonhuber W, et al. 1999. Differential enumeration and in situ localization of micro-organisms in the hindgut of the lower termite Mastotermes dar^ iniensis by hybridization with rRNA-targetcd probes. Archives Microbiology, 172: 407-416",
+  "Evans T A. 2010. Invasive Termites/ZBignell D E, Roisin Y, Lo N. Biology of termites: a modem synthesis. Dordrecht: Springer: 519- 562"
  ]
 }

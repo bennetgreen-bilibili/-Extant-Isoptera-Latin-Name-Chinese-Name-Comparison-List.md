@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "防御液的化学组成与拒避活性",
@@ -30,6 +30,21 @@
      "text_es": "En el estudio de Khizam y Ab Majid (2021) se usaron siete loci microsatélites específicos para analizar ocho poblaciones de <i>Globitermes sulphureus</i> en Kedah y Penang, Malasia: el 60% de las colonias fueron de familias mixtas y el resto de familias simples; la parentesco medio fue similar en colonias simples y mixtas (r = 0.121), el FST global de las ocho poblaciones fue 0.086, lo que indica diferenciación moderada, con FST = 0.090 en poblaciones de familia simple frente a 0.082 en las de familia mixta; el FIT global fue 0.391 y el FIS 0.333, por lo que la endogamia no fue alta; cuatro poblaciones se desviaron del equilibrio de Hardy-Weinberg y cinco loci podrían estar bajo selección; los siete loci rindieron 363 alelos, 2-9 por locus con una media de 2.685; se detectó efecto cuello de botella en dos poblaciones (Tikam Batu y el Parque Nacional de Penang), lo que indica deriva genética."
     }
    ]
+  },
+  {
+   "heading": "兵蚁的自爆式防御",
+   "heading_en": "Explosive defence by soldiers",
+   "heading_es": "Defensa explosiva de los soldados",
+   "paragraphs": [
+    {
+     "text": "黄球白蚁（Globitermes sulphureus）的兵蚁腹部有肥厚的唾腺，遭遇蚂蚁时收缩唾腺附近的肌肉，把黏性分泌物喷射到蚂蚁身上，使对方被黏住而失去行动能力，这一行为被称为「移动的炸弹」（程冬保、杨兆芬 2014）。",
+     "text_en": "The soldier of Globitermes sulphureus has a thick salivary gland in the abdomen; when ants attack, it contracts the muscles around the gland and sprays a sticky secretion over the ants, gluing them fast and immobilising them, a behaviour known as the walking bomb (Cheng & Yang 2014).",
+     "text_es": "El soldado de Globitermes sulphureus tiene una gruesa glándula salival en el abdomen; cuando lo atacan hormigas, contrae los músculos que rodean la glándula y rocía una secreción pegajosa sobre ellas, que quedan adheridas e inmóviles, comportamiento conocido como la bomba andante (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0345",
    "citation": "Khizam, N. A. N.; Ab Majid, A. H. 2021. Population Genetic Structure and Breeding Pattern of Higher Group Termite Globitermes sulphureus (Haviland) (Blattodea: Termitidae). Sociobiology 68(1): e5772.",
    "doi": "10.13102/sociobiology.v68i1.5772"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Wasmann（1897）的研究，马达加斯加（非洲）出产的扭白蚁属（Capritermes）只有 1 种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Wasmann (1897) cited in that book, Capritermes contains a single species, restricted to Madagascar in Africa (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Wasmann (1897) citado en esa obra, Capritermes contiene una sola especie, restringida a Madagascar, en África (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Wasmann 1897"
+ ]
+}

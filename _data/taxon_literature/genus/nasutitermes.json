@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "北澳稀树草原的群落组成",
@@ -131,6 +131,144 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "象鼻兵与额腺化学",
+   "heading_en": "Nasute soldiers and frontal-gland chemistry",
+   "heading_es": "Soldados nasutos y química de la glándula frontal",
+   "paragraphs": [
+    {
+     "text": "象白蚁属（Nasutitermes）兵蚁的额腺高度发达、占据头部大部分，上颚退化，腺体具外表肌，防卫完全依靠化学物质（程冬保、杨兆芬 2014）。",
+     "text_en": "The frontal gland of Nasutitermes soldiers is highly developed and occupies most of the head, the mandibles are reduced, the gland has extrinsic musculature, and defence is entirely chemical (Cheng & Yang 2014).",
+     "text_es": "La glándula frontal de los soldados de Nasutitermes está muy desarrollada y ocupa la mayor parte de la cabeza, las mandíbulas están reducidas, la glándula posee musculatura extrínseca y la defensa es enteramente química (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属触角念珠状、14~18 节，不超过 22 节，节数与木白蚁科、鼻白蚁科同属较少的类群，而澳白蚁科与草白蚁科可多至 33 节（一般约 28 节）。",
+     "text_en": "The antennae of the genus are moniliform with 14–18 articles and never more than 22, placing it with Kalotermitidae and Rhinotermitidae among the groups with fewer antennal articles, whereas Mastotermitidae and Hodotermitidae may have up to 33 (usually about 28).",
+     "text_es": "Las antenas del género son moniliformes, con 14–18 artejos y nunca más de 22, lo que lo sitúa junto con Kalotermitidae y Rhinotermitidae entre los grupos con menos artejos antenales, mientras que Mastotermitidae y Hodotermitidae pueden tener hasta 33 (normalmente unos 28).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "腹板腺与品级分工",
+   "heading_en": "Sternal gland and caste division of labour",
+   "heading_es": "Glándula esternal y división del trabajo entre castas",
+   "paragraphs": [
+    {
+     "text": "该属腹板腺小而活跃：卢哈象白蚁（Nasutitermes lujae）工蚁腹板腺约 120×200×50 µm，其 2 龄小工蚁与 3 龄大工蚁的腹板腺最大，与它们承担觅食的分工一致（程冬保、杨兆芬 2014）。",
+     "text_en": "The sternal gland of the genus is small but active: in Nasutitermes lujae workers it measures about 120 × 200 × 50 µm, and it is largest in second-instar small workers and third-instar large workers, matching their foraging roles (Cheng & Yang 2014).",
+     "text_es": "La glándula esternal del género es pequeña pero activa: en las obreras de Nasutitermes lujae mide unos 120 × 200 × 50 µm, y es mayor en las obreras pequeñas de segundo estadio y en las grandes de tercer estadio, en consonancia con sus funciones de forrajeo (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属前胃正常、具体刺，混合节长，属象白蚁亚科的象白蚁属组；雌性有翅成虫的腹板腺大于雄性，年长的繁殖蚁腹板腺则大大退化。",
+     "text_en": "The proventriculus of the genus is normal and spiny with a long mixed segment, placing it in the Nasutitermes group of the subfamily; female alates have larger sternal glands than males, and the gland regresses greatly in older reproductives.",
+     "text_es": "El proventrículo del género es normal y espinoso, con un segmento mixto largo, lo que lo sitúa en el grupo Nasutitermes de la subfamilia; las hembras aladas tienen glándulas esternales mayores que los machos, y la glándula se degrada mucho en los reproductores de mayor edad.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类与兵蚁",
+   "heading_en": "Taxonomy and soldiers",
+   "heading_es": "Taxonomía y soldados",
+   "paragraphs": [
+    {
+     "text": "象白蚁属（Nasutitermes）含 250 种，东洋区、古北区、新热带区、巴布亚区、澳洲区与非洲区都有分布，Dudley 的属名发表于 1890 年（程冬保、杨兆芬 2014）。",
+     "text_en": "Nasutitermes ranges over the Oriental, Palaearctic, Neotropical, Papuan, Australian and Afrotropical regions and contains 250 species; according to the compilation by Cheng Dongbao and Yang Zhaofen (2014), the genus was published by Dudley in 1890.",
+     "text_es": "Nasutitermes se distribuye por las regiones oriental, paleártica, neotropical, papú, australiana y afrotropical y contiene 250 especies; según la recopilación de Cheng Dongbao y Yang Zhaofen (2014), el género fue publicado por Dudley en 1890.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据象白蚁属（Nasutitermes）的品级统计，该属兵蚁比例一般很高，有些物种兵蚁占群体总数的 25%~30%；兵蚁还承担侦察与组织觅食的职能。",
+     "text_en": "Citing caste censuses of Nasutitermes, Cheng and Yang (2014) notes that the soldier proportion is usually high, reaching 25–30% of colony members in some species, and that soldiers also scout and organise foraging.",
+     "text_es": "Citando censos de castas de Nasutitermes, Cheng y Yang (2014) señala que la proporción de soldados suele ser alta y llega al 25–30 % de los miembros de la colonia en algunas especies, y que los soldados también exploran y organizan el forrajeo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食物与蚁巢",
+   "heading_en": "Food and nests",
+   "heading_es": "Alimento y nidos",
+   "paragraphs": [
+    {
+     "text": "据树栖象白蚁的食性观察，一些树栖的象白蚁属（Nasutitermes）白蚁以树上的地衣、苔藓和藻类为食（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing observations on arboreal nasute termites, Cheng and Yang (2014) reports that some tree-nesting Nasutitermes feed on lichens, mosses and algae growing on trees.",
+     "text_es": "Citando observaciones sobre termitas nasutas arbóreas, Cheng y Yang (2014) refiere que algunas Nasutitermes que anidan en árboles se alimentan de líquenes, musgos y algas que crecen en ellos.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据委内瑞拉一种树栖象白蚁纸盒状巢的成分分析，巢的干重占 81.26%，粗蛋白 7.29%、木质素 59.40%、纤维素 2.60%、灰分 6.69%，总能量 5.31 kcal/g。",
+     "text_en": "Citing an analysis of the carton nest of a Venezuelan arboreal Nasutitermes, Cheng and Yang (2014) gives 81.26% dry matter, 7.29% crude protein, 59.40% lignin, 2.60% cellulose, 6.69% ash and a total energy content of 5.31 kcal/g.",
+     "text_es": "Citando un análisis del nido de cartón de una Nasutitermes arbórea de Venezuela, Cheng y Yang (2014) da 81,26 % de materia seca, 7,29 % de proteína bruta, 59,40 % de lignina, 2,60 % de celulosa, 6,69 % de cenizas y un contenido energético total de 5,31 kcal/g.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "纤维素酶与肠道菌",
+   "heading_en": "Cellulases and gut bacteria",
+   "heading_es": "Celulasas y bacterias intestinales",
+   "paragraphs": [
+    {
+     "text": "据肠道酶活的比较，内源性纤维素酶占整个肠道纤维素酶活性的比例在 4 种低等白蚁中分别为 12%、29%、60% 与 39%；后肠无鞭毛虫而有细菌的高砂象白蚁（Nasutitermes takasagoensis）与沃克象白蚁（Nasutitermes walkeri）均为 60%（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing a comparison of gut enzyme activities, Cheng and Yang (2014) gives the endogenous share of total gut cellulase activity in four lower termites as 12%, 29%, 60% and 39%; in Nasutitermes takasagoensis and Nasutitermes walkeri, which lack hindgut flagellates but harbour bacteria, it is 60% in both.",
+     "text_es": "Citando una comparación de actividades enzimáticas intestinales, Cheng y Yang (2014) da la fracción endógena de la celulasa intestinal total en cuatro termitas inferiores como 12 %, 29 %, 60 % y 39 %; en Nasutitermes takasagoensis y Nasutitermes walkeri, que carecen de flagelados en el intestino posterior pero albergan bacterias, es del 60 % en ambas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Warnecke 等 2007 年对象白蚁属（Nasutitermes）肠道宏基因组的分析，纤维素内切酶基因由丝状杆菌门与螺旋体门的细菌编码。",
+     "text_en": "Citing gut metagenomics of Nasutitermes, Cheng and Yang (2014) reports that endocellulase genes are encoded by Fibrobacteres and Spirochaetes.",
+     "text_es": "Citando la metagenómica intestinal de Nasutitermes, Cheng y Yang (2014) refiere que los genes de endocelulasa están codificados por Fibrobacteres y Spirochaetes.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据同一批宏基因组数据，象白蚁属（Nasutitermes）肠道的木聚糖酶与阿拉伯呋喃聚糖酶由螺旋体门的密螺旋体属（Treponema）产生；表 10.2 中该属共 26 条细菌序列与 2 条古菌序列，寄主为 3 种象白蚁，采样地含日本、中美洲与西非。",
+     "text_en": "From the same metagenomic dataset Cheng and Yang (2014) attributes the gut xylanases and arabinofuranosidases of Nasutitermes to Treponema in the Spirochaetes; table 10.2 lists 26 bacterial and 2 archaeal sequences for the genus, from three Nasutitermes hosts sampled in Japan, Central America and West Africa.",
+     "text_es": "Del mismo conjunto metagenómico Cheng y Yang (2014) atribuye las xilanasas y arabinofuranosidasas intestinales de Nasutitermes a Treponema, dentro de Spirochaetes; la tabla 10.2 asigna al género 26 secuencias bacterianas y 2 arqueanas, de tres hospedadores Nasutitermes muestreados en Japón, América Central y África Occidental.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "象白蚁属（Nasutitermes）有 9 种化石且全部产自琥珀：Nasutitermes electrinus 为墨西哥晚渐新世或早中新世的有翅成虫，Nasutitermes electronasutus 与 Nasutitermes rotundicephalus 为多米尼加中新世兵蚁，其余 6 种均为多米尼加中新世的有翅成虫（程冬保、杨兆芬 2014）。",
+     "text_en": "All nine fossil species of Nasutitermes come from amber: Nasutitermes electrinus is an alate from the late Oligocene or early Miocene of Mexico, Nasutitermes electronasutus and Nasutitermes rotundicephalus are soldiers from Miocene amber of the Dominican Republic, and the remaining six are alates from the same Dominican deposits (Cheng & Yang 2014).",
+     "text_es": "Las nueve especies fósiles de Nasutitermes proceden todas de ámbar: Nasutitermes electrinus es un alado del Oligoceno tardío o Mioceno temprano de México, Nasutitermes electronasutus y Nasutitermes rotundicephalus son soldados del ámbar mioceno de la República Dominicana, y las otras seis son alados de esos mismos depósitos dominicanos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -168,6 +306,11 @@
    "id": "S0467",
    "citation": "Ernst, E. 1959. Beobachtungen beim Spritzakt der Nasutitermes-Soldaten. Revue Suisse de Zoologie 66: 289–295. https://doi.org/10.5962/bhl.part.75218",
    "doi": "10.5962/bhl.part.75218"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

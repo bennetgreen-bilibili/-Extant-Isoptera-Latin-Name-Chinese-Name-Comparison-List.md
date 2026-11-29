@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "亮白蚁属（Euhamitermes）东洋区共 24 种，中国境内就有 13 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Euhamitermes comprises 24 species, all Oriental, of which 13 occur in China (Cheng & Yang 2014).",
+     "text_es": "Euhamitermes comprende 24 especies, todas orientales, de las cuales 13 se encuentran en China (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "巢室的空间格局",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Silvestri 1912 年的著作里已出现钩白蚁属（Ancistrotermes），现存 16 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Ancistrotermes was named by Silvestri in 1912 and contains 16 species (Cheng & Yang 2014).",
+     "text_es": "Ancistrotermes fue nombrado por Silvestri en 1912 y comprende 16 especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0193",
    "citation": "Bigger, M. 1966. The biology and control of termites damaging field crops in Tanganyika. Bulletin of Entomological Research.",
    "doi": "10.1017/S0007485300056509"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

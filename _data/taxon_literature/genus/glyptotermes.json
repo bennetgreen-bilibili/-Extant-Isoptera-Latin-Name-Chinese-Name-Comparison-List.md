@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "日本种类的表皮碳氢化合物与异名整理",
@@ -38,6 +38,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "树白蚁属（Glyptotermes）的白蚁生活于活树之中，《白蚁学》统计 117 种；其分布以东洋区为主，新热带区次之，非洲区、巴布亚区、澳洲区与古北区只有零星记录，中国有 35 种。",
+     "text_en": "The termites of the genus Glyptotermes live in living trees; Cheng and Yang (2014) counts 117 species, distributed mainly in the Oriental region and less so in the Neotropical one, with scattered records in the Afrotropical, Papuan, Australian and Palaearctic regions, and 35 species in China.",
+     "text_es": "Las termitas del género Glyptotermes viven en árboles vivos; Cheng y Yang (2014) contabiliza 117 especies, distribuidas sobre todo en la región oriental y en menor medida en la neotropical, con registros dispersos en las regiones afrotropical, papú, australiana y paleártica, y 35 especies en China.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的化石名录，树白蚁属（Glyptotermes）共列 4 种化石，其中 2 种为多米尼加中新世布尔迪加尔阶琥珀中的成虫，另 1 Glyptotermes shandongianus，地质年代为中新世。",
+     "text_en": "According to the fossil list compiled in Cheng and Yang (2014), Glyptotermes has 4 fossil species: 2 are adults preserved in Dominican amber of Burdigalian (Miocene) age, and another is Glyptotermes shandongianus, of Miocene age.",
+     "text_es": "Según la lista de fósiles recopilada en Cheng y Yang (2014), Glyptotermes cuenta con 4 especies fósiles: 2 son adultos conservados en ámbar dominicano de edad burdigaliense (mioceno) y otra es Glyptotermes shandongianus, del mioceno.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -50,6 +80,11 @@
    "id": "S0474",
    "citation": "Scheffrahn, R. H. 2021. The termite genus Glyptotermes (Isoptera, Kalotermitidae) from Paraguay. ZooKeys 1059: 23–33. https://doi.org/10.3897/zookeys.1059.70500",
    "doi": "10.3897/zookeys.1059.70500"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

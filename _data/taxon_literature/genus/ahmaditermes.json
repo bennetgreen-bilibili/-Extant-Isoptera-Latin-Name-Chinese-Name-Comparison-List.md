@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Akhtar（1975）的研究，钝颚白蚁属（Ahmaditermes）的种类后来累积到 22 种，东洋区与古北区都有分布（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Akhtar (1975) cited in that book, the species of Ahmaditermes increased to 22 after its establishment, spanning the Oriental and Palaearctic regions (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Akhtar (1975) citado en esa obra, las especies de Ahmaditermes aumentaron a 22 tras su establecimiento, abarcando las regiones oriental y paleártica (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Akhtar 1975"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "取代勇猛大白蚁的种级地位",
@@ -15,6 +15,98 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "兵蚁二型与建巢门限",
+   "heading_en": "Soldier dimorphism and the building threshold",
+   "heading_es": "Dimorfismo de soldados y umbral de construcción",
+   "paragraphs": [
+    {
+     "text": "近明大白蚁（Macrotermes subhyalinus）具大、小两型兵蚁，大兵蚁的额腺容量是小兵蚁的 500 倍（程冬保、杨兆芬 2014）。",
+     "text_en": "Macrotermes subhyalinus has two soldier forms, and the frontal gland of the major soldier holds 500 times the volume of that of the minor soldier.",
+     "text_es": "Macrotermes subhyalinus presenta dos formas de soldado, y la glándula frontal del soldado mayor tiene 500 veces el volumen de la del menor.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "建巢观察显示，近明大白蚁（Macrotermes subhyalinus）的群体约达 13000 只时才在地表以上修筑蚁丘。",
+     "text_en": "Nest-building observations compiled in Cheng and Yang (2014) show that colonies of Macrotermes subhyalinus start building above ground only at about 13000 individuals.",
+     "text_es": "Las observaciones de construcción recopiladas en Cheng y Yang (2014) muestran que las colonias de Macrotermes subhyalinus solo empiezan a construir sobre el suelo al alcanzar unos 13000 individuos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢内气体与水分",
+   "heading_en": "Nest gases and water loss",
+   "heading_es": "Gases del nido y pérdida de agua",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》汇总的气体测定中，近明大白蚁（Macrotermes subhyalinus）育蚁室的二氧化碳浓度为 3000 ppm、甲烷 21.8 ppm。",
+     "text_en": "Among the gas measurements in Cheng and Yang (2014), the brood chambers of Macrotermes subhyalinus hold 3000 ppm carbon dioxide and 21.8 ppm methane.",
+     "text_es": "Entre las mediciones de gases de Cheng y Yang (2014), las cámaras de cría de Macrotermes subhyalinus contienen 3000 ppm de dióxido de carbono y 21,8 ppm de metano.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "失水测定显示，近明大白蚁（Macrotermes subhyalinus）蚁丘每天失水 12 L；同属的另一种大白蚁（Macrotermes jeanneli）蚁丘总失水 13 L、净失水 5 L。",
+     "text_en": "Water-loss measurements compiled in Cheng and Yang (2014) give 12 L lost per day by a mound of Macrotermes subhyalinus, whereas mounds of another species of the genus (Macrotermes jeanneli) lose 13 L in total and 5 L net.",
+     "text_es": "Las mediciones de pérdida de agua recopiladas en Cheng y Yang (2014) dan 12 L perdidos al día por un termitero de Macrotermes subhyalinus, mientras que los de otra especie del género (Macrotermes jeanneli) pierden 13 L en total y 5 L netos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "群体密度与觅食分工",
+   "heading_en": "Colony density and foraging task allocation",
+   "heading_es": "Densidad de colonias y reparto de tareas",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》引用的巢群计数以 1 m³ 蚁丘为单位：近明大白蚁（Macrotermes subhyalinus）为 102 万头，同属的 Macrotermes jeanneli 为 155 万头，米夏埃尔森大白蚁（Macrotermes michaelseni）为 275 万头。",
+     "text_en": "The nest counts cited in Cheng and Yang (2014) are given per cubic metre of mound: 1.02 million individuals in Macrotermes subhyalinus, 1.55 million in Macrotermes jeanneli of the same genus and 2.75 million in Macrotermes michaelseni.",
+     "text_es": "Los recuentos citados en Cheng y Yang (2014) se dan por metro cúbico de termitero: 1,02 millones de individuos en Macrotermes subhyalinus, 1,55 millones en Macrotermes jeanneli del mismo género y 2,75 millones en Macrotermes michaelseni.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "蚁道口观察显示，近明大白蚁（Macrotermes subhyalinus）在蚁道口执行搜寻任务的为大工蚁 95%、小兵蚁 5%；外出的工蚁中 90% 为大工蚁，未发现小工蚁外出。",
+     "text_en": "Observations at gallery entrances compiled in Cheng and Yang (2014) show 95% major workers and 5% minor soldiers on searching duty in Macrotermes subhyalinus; 90% of the workers leaving the nest are major workers and no minor workers were seen outside.",
+     "text_es": "Las observaciones en las entradas de galería recopiladas en Cheng y Yang (2014) dan un 95% de obreras mayores y un 5% de soldados menores en tareas de búsqueda en Macrotermes subhyalinus; el 90% de las obreras que salen son mayores y no se vieron obreras menores fuera.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "领域划分与觅食策略",
+   "heading_en": "Territories and foraging strategy",
+   "heading_es": "Territorios y estrategia de forrajeo",
+   "paragraphs": [
+    {
+     "text": "近明大白蚁（Macrotermes subhyalinus）与勇猛大白蚁（Macrotermes bellicosus）的领域重叠时划分食物源与空间，接触区的腔室里留有死兵蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Where the ranges of Macrotermes subhyalinus and Macrotermes bellicosus overlap the two partition food sources and space, and dead soldiers are left in the chambers of the contact zone (Cheng & Yang 2014).",
+     "text_es": "Cuando los territorios de Macrotermes subhyalinus y Macrotermes bellicosus se solapan, ambas reparten las fuentes de alimento y el espacio, y en las cámaras de la zona de contacto quedan soldados muertos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "在象牙海岸，近明大白蚁（Macrotermes subhyalinus）的搜寻队列夜间才离开觅食孔，且没有蚁道网保护；这种方式定位食物更快，被捕食的代价也更高，食物稀少时其采集凋落物的速度快于勇猛大白蚁（Macrotermes bellicosus）。",
+     "text_en": "In Côte d'Ivoire the searching columns of Macrotermes subhyalinus leave the foraging holes only at night, without the protection of a gallery network; this locates food faster at a higher risk of predation, and when food is scarce the species collects litter faster than Macrotermes bellicosus.",
+     "text_es": "En Costa de Marfil las columnas de búsqueda de Macrotermes subhyalinus salen de los agujeros de forrajeo solo de noche y sin la protección de una red de galerías; así localizan el alimento más rápido a un riesgo de depredación mayor, y cuando el alimento escasea la especie recoge la hojarasca más rápido que Macrotermes bellicosus.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +114,11 @@
    "id": "S0462",
    "citation": "Ruelle, J.-E. 1970. A revision of the termites of the genus Macrotermes from the Ethiopian region (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology 24: 363–444.",
    "url": "https://doi.org/10.5962/bhl.part.1525"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "努瓦罗白蚁属（Noirotitermes）由 Cancello 与 Myles 于 2000 年定名，属名纪念法国白蚁学家 Charles Noirot；属内 1 种，分布于巴西东北部（属新热带区；程冬保、杨兆芬 2014）。",
+     "text_en": "Noirotitermes was named by Cancello and Myles in 2000 in honour of the French termite specialist Charles Noirot; the genus contains 1 species, from north-eastern Brazil (Neotropical region; Cheng & Yang 2014).",
+     "text_es": "Noirotitermes fue nombrado por Cancello y Myles en 2000 en honor del especialista francés en termitas Charles Noirot; el género contiene 1 especie, del nordeste de Brasil (región neotropical; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

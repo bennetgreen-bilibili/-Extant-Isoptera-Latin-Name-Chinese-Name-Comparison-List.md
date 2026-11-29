@@ -1,0 +1,34 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "名称与分布",
+   "heading_en": "Name and distribution",
+   "heading_es": "Nombre y distribución",
+   "paragraphs": [
+    {
+     "text": "Serritermes 的拉丁语原意为「锯白蚁属」，现有中文正名为齿白蚁属（Serritermes）；真正应称齿白蚁属的却是土白蚁属（Odontotermes；程冬保、杨兆芬 2014）。",
+     "text_en": "The Latin name Serritermes means “saw termite”, while its current Chinese name is the tooth termite genus; the name tooth termite properly belongs to Odontotermes instead (Cheng & Yang 2014).",
+     "text_es": "El nombre latino Serritermes significa «termita sierra», mientras que su nombre chino actual es el género de las termitas dentadas; ese nombre correspondería propiamente a Odontotermes (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "齿白蚁属（Serritermes）为单型属，仅锯齿白蚁（Serritermes serrifer）1 种，产于新热带区的巴西。",
+     "text_en": "Serritermes contains a single species, Serritermes serrifer, which occurs in the Neotropical region (Brazil).",
+     "text_es": "Serritermes contiene una sola especie, Serritermes serrifer, que se encuentra en la región neotropical (Brasil).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

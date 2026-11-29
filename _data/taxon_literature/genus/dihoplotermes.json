@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "双戟白蚁属（Dihoplotermes）是 Araujo（1961）的单型属，分布限于新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Dihoplotermes was named by Araujo in 1961 and has a single species in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Dihoplotermes fue nombrado por Araujo en 1961 y tiene una sola especie en la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Araujo 1961"
+ ]
+}

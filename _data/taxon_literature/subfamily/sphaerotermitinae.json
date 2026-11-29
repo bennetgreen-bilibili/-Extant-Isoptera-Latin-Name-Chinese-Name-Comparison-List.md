@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "亚科的建立与科群名称整理",
@@ -15,6 +15,29 @@
      "text_es": "Según el resumen, Engel y Krishna (2004) reconocieron 39 nombres de grupo de familia disponibles en Isoptera y, por primera vez, proporcionaron el autor, la fecha, el género tipo y la raíz de combinación correctos para cada uno; propusieron Sphaerotermitinae como subfamilia nueva para el género <i>Sphaerotermes</i>, propusieron simultáneamente Syntermitinae para las termitas nasutas mandibuladas y diagnosticaron la largamente malinterpretada Foraminitermitinae, mostrando que había sido establecida por Holmgren casi un siglo antes y no era una subfamilia nueva."
     }
    ]
+  },
+  {
+   "heading": "分类与形态",
+   "heading_en": "Taxonomy and morphology",
+   "heading_es": "Taxonomía y morfología",
+   "paragraphs": [
+    {
+     "text": "圆球白蚁属（<i>Sphaerotermes</i>）的蚁巢中虽有菌圃，却不培养蚁巢伞属（<i>Termitomyces</i>）真菌，Engel 与 Krishna（2004）据此设立圆球白蚁亚科（<i>Sphaerotermitinae</i>），仅含 1 属，只分布于非洲区（程冬保、杨兆芬 2014）。",
+     "text_en": "The nests of <i>Sphaerotermes</i> contain fungus combs but the termites do not cultivate <i>Termitomyces</i>; on this basis Engel and Krishna (2004) erected the subfamily <i>Sphaerotermitinae</i>, with a single genus confined to the Afrotropical region (Cheng & Yang 2014).",
+     "text_es": "Los nidos de <i>Sphaerotermes</i> contienen jardines de hongos pero las termitas no cultivan <i>Termitomyces</i>; por ello Engel y Krishna (2004) crearon la subfamilia <i>Sphaerotermitinae</i>, con un único género limitado a la región afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "圆球白蚁亚科成蚁与工蚁右上颚端齿基部有附齿，左上颚第 3 缘齿的前缘长为后缘的 2 倍以上。",
+     "text_en": "Alates and workers of <i>Sphaerotermitinae</i> have an accessory tooth at the base of the right mandibular apical tooth, and the anterior edge of the third left marginal tooth is more than twice as long as its posterior edge.",
+     "text_es": "Los alados y las obreras de <i>Sphaerotermitinae</i> presentan un diente accesorio en la base del diente apical de la mandíbula derecha, y el borde anterior del tercer diente marginal izquierdo es más de dos veces más largo que el posterior.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +45,13 @@
    "id": "S0146",
    "citation": "Engel, M. S.; Krishna, K. 2004. Family-Group Names for Termites (Isoptera). American Museum Novitates 3432: 1–9.",
    "doi": "10.1206/0003-0082(2004)432 2.0.co;2"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Krishna 2004"
  ]
 }

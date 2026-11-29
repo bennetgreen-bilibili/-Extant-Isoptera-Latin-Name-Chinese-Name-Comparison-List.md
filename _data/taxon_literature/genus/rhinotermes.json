@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属名的早期历史与现行科位",
@@ -46,6 +46,21 @@
      "text_es": "Las especies del complejo <i>Rhinotermes</i>, al que pertenece <i>Rhinotermes</i>, viven en madera en descomposición de selvas tropicales o de vegetación abierta; los autores infieren, a partir del origen selvático de la resina del ámbar dominicano, que la especie fósil también era forestal. El trabajo señala además que los soldados de <i>Rhinotermes</i> son dimórficos (soldados mayores y menores), a diferencia de los soldados monomórficos de <i>Parrhinotermes</i>."
     }
    ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "鼻白蚁属（Rhinotermes）的化石记录只有 1 种，即 Rhinotermes miocenicus，成虫标本发现于意大利，层位属中新世梅辛阶（程冬保、杨兆芬 2014）。",
+     "text_en": "The only fossil species of Rhinotermes is Rhinotermes miocenicus, based on an adult specimen from Italy of Messinian age in the Miocene (Cheng & Yang 2014).",
+     "text_es": "La única especie fósil de Rhinotermes es Rhinotermes miocenicus, basada en un espécimen adulto de Italia, de edad mesiniense del Mioceno (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -63,5 +78,6 @@
    "citation": "Schlemmermeyer, T.; Cancello, E. M. 2000. New fóssil termite species: Dolichorhinotermes Dominicanusfrom Dominican Amber (Isoptera, Rhinotermitidae, Rjhinotermitinae). Universidade de São Paulo. Agência de Bibliotecas e Coleções Digitais.",
    "doi": "10.11606/0031-1049.2000.41.p303-311"
   }
- ]
+ ],
+ "originals": []
 }

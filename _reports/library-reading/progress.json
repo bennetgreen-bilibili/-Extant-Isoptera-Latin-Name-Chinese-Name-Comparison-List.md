@@ -1,7 +1,7 @@
 {
  "version": 1,
  "created": "2026-11-11",
- "updated": "2026-11-26T20:47:23+08:00",
+ "updated": "2026-11-29T20:14:53+08:00",
  "notes": "每轮 20 个阅读单元（15 个文库 chunk + 5 条仅摘要记录）。扫描产出候选后由 _tools/library_scan.py mark --date 登记；只有草稿获用户批准并落盘后，才把该轮 reading_passes 记为完成。",
  "quota": {
   "total": 20,
@@ -329,8 +329,8 @@
    ]
   },
   "abstract:S0136": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 7,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -355,6 +355,11 @@
     {
      "date": "2026-11-23",
      "focus": "morphology",
+     "source_id": "S0136"
+    },
+    {
+     "date": "2026-11-26",
+     "focus": "ecology",
      "source_id": "S0136"
     },
     {
@@ -566,8 +571,8 @@
    ]
   },
   "abstract:S0139": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 7,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
     {
      "date": "2026-11-11-r2",
@@ -592,6 +597,11 @@
     {
      "date": "2026-11-23",
      "focus": "morphology",
+     "source_id": "S0139"
+    },
+    {
+     "date": "2026-11-26",
+     "focus": "ecology",
      "source_id": "S0139"
     },
     {
@@ -602,8 +612,8 @@
    ]
   },
   "abstract:S0140": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 7,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
     {
      "date": "2026-11-11-r2",
@@ -628,6 +638,11 @@
     {
      "date": "2026-11-23",
      "focus": "morphology",
+     "source_id": "S0140"
+    },
+    {
+     "date": "2026-11-26",
+     "focus": "ecology",
      "source_id": "S0140"
     },
     {
@@ -638,8 +653,8 @@
    ]
   },
   "abstract:S0141": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 7,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
     {
      "date": "2026-11-11-r2",
@@ -670,12 +685,17 @@
      "date": "2026-11-26",
      "focus": "ecology",
      "source_id": "S0141"
+    },
+    {
+     "date": "2026-11-26",
+     "focus": "ecology",
+     "source_id": "S0141"
     }
    ]
   },
   "abstract:S0143": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 7,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
     {
      "date": "2026-11-11-r2",
@@ -700,6 +720,11 @@
     {
      "date": "2026-11-23",
      "focus": "morphology",
+     "source_id": "S0143"
+    },
+    {
+     "date": "2026-11-26",
+     "focus": "ecology",
      "source_id": "S0143"
     },
     {
@@ -4555,9 +4580,14 @@
    ]
   },
   "10.3897-zookeys.954.52335::0001-0010": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0479"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4566,9 +4596,14 @@
    ]
   },
   "syaukani-2019-oriensubulitermes-inanis::0001-0008": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0480"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4577,9 +4612,14 @@
    ]
   },
   "ruelle-1970-macrotermes-ethiopian::part-001": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0490"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4588,9 +4628,14 @@
    ]
   },
   "hill-1927-termites-australian-region-1::part-001": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0491"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4599,9 +4644,14 @@
    ]
   },
   "10.30550-j.azl-2013::0001-0082": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0492"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4610,9 +4660,14 @@
    ]
   },
   "10.33307-entomon.v49i4.1342::0001-0012": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0493"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4621,9 +4676,14 @@
    ]
   },
   "10.11646-zootaxa.5428.3.6::0001-0013": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0494"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4632,9 +4692,14 @@
    ]
   },
   "10.3897-zookeys.1057.65877::full": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0495"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4643,9 +4708,14 @@
    ]
   },
   "10.3897-zookeys.1000.59219::full": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0496"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4654,9 +4724,14 @@
    ]
   },
   "10.3897-zookeys.963.55843::0001-0008": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0497"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4665,9 +4740,14 @@
    ]
   },
   "10.3897-zookeys.892.38743::full": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0498"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4676,9 +4756,14 @@
    ]
   },
   "10.3897-zookeys.793.28342::full": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0499"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4687,9 +4772,14 @@
    ]
   },
   "10.1653-024.101.0403::0001-0007": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0500"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4698,9 +4788,14 @@
    ]
   },
   "10.11609-jott.3909.10.9.12218-12225::0001-0010": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0501"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
@@ -4709,9 +4804,14 @@
    ]
   },
   "10.3897-zookeys.595.8626::full": {
-   "reads": 1,
-   "last_read": "2026-11-26T20:47:23+08:00",
+   "reads": 2,
+   "last_read": "2026-11-29T20:14:53+08:00",
    "history": [
+    {
+     "date": "2026-11-26",
+     "focus": "taxonomy",
+     "source_id": "S0502"
+    },
     {
      "date": "2026-11-26",
      "focus": "taxonomy",

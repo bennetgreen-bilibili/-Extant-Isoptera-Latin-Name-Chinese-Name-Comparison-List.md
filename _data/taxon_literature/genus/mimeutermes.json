@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "仿白蚁属（Mimeutermes）共 6 种，产于非洲区，属名取希腊语「模仿」之意，Silvestri 于 1914 年建立，早期按读音曾称为米谬白蚁属（程冬保、杨兆芬 2014）。",
+     "text_en": "Mimeutermes was named by Silvestri in 1914 from the Greek word for imitation, and earlier Chinese works rendered the name phonetically; the genus contains 6 species in the Afrotropical region (Cheng & Yang 2014).",
+     "text_es": "Mimeutermes fue nombrado por Silvestri en 1914 a partir del griego «imitación», y obras chinas anteriores transliteraron el nombre; el género contiene 6 especies de la región afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "1920 年的野外生境记录",
@@ -84,6 +84,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "海拔分布",
+   "heading_en": "Altitudinal distribution",
+   "heading_es": "Distribución altitudinal",
+   "paragraphs": [
+    {
+     "text": "罗夫顿古白蚁（Archotermopsis wroughtoni）只分布在亚洲海拔较高的地区，书中据 2743 m 的采集记录把它列为已知垂直分布最高的白蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Archotermopsis wroughtoni is confined to the highlands of Asia, and on the strength of a collection record at 2,743 m Cheng and Yang (2014) lists it as the termite known from the greatest elevation.",
+     "text_es": "Archotermopsis wroughtoni se limita a las tierras altas de Asia y, a partir de un registro de recolección a 2.743 m, Cheng y Yang (2014) la cita como la termita conocida de mayor altitud.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -114,6 +129,11 @@
   {
    "id": "S0463",
    "citation": "Беляева, Н. В. 2004. Новый вид термитов рода Archotermopsis Desneux из Северного Вьетнама (Isoptera, Hodotermitidae, Termopsinae). Энтомологическое обозрение 83(2): 369–377."
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

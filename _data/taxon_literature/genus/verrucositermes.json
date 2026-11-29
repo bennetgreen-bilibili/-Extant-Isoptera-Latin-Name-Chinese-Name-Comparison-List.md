@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "疣白蚁属（Verrucositermes）由 Emerson 命名于 1960 年，2 个种均产于非洲区；verrucosi- 意为「多疣的」（程冬保、杨兆芬 2014）。",
+     "text_en": "Verrucositermes was established by Emerson in 1960 and contains two species, both in the African region; the element verrucosi- means “warty” (Cheng & Yang 2014).",
+     "text_es": "Verrucositermes fue establecido por Emerson en 1960 y contiene dos especies, ambas en la región africana; el elemento verrucosi- significa «verrugoso» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

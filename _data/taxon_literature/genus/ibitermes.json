@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的建立（1985）",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen, Fontes (1985) estableció <i>Ibitermes</i> con una sola especie, <i>Ibitermes curupira</i>, descrita a partir de una serie de soldados y obreras de Brasil; el género nuevo parece estar relacionado con <i>Embiratermes</i>. El trabajo lo situó en <i>Nasutitermitinae</i>, mientras que este sitio lo sitúa ahora en <i>Syntermitinae</i>."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "地球白蚁属（Ibitermes）由 Fontes 于 1985 年建立，《白蚁学》统计 3 种，分布在新热带区，属名来自图皮语「地球、土壤」。",
+     "text_en": "Ibitermes was named by Fontes in 1985, the name coming from the Tupi word for earth or soil; Cheng and Yang (2014) counts 3 species, all Neotropical.",
+     "text_es": "Ibitermes fue nombrado por Fontes en 1985, con un nombre tomado del tupí «tierra, suelo»; Cheng y Yang (2014) contabiliza 3 especies, todas neotropicales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0387",
    "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical Region (Isoptera, Termitidae). Revista Brasileira de Zoologia.",
    "url": "https://doi.org/10.1590/s0101-81751985000100002"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

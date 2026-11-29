@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "甲烷产量占比",
+   "heading_en": "Share of methane in carbon release",
+   "heading_es": "Proporción de metano en la liberación de carbono",
+   "paragraphs": [
+    {
+     "text": "北方小脊突白蚁（Lophotermes septentrionalis）的甲烷产量占碳释放量的 8% 以上，是文献中产甲烷比例最高的白蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Lophotermes septentrionalis releases more than 8% of its carbon as methane, the highest proportion recorded for any termite in the literature (Cheng & Yang 2014).",
+     "text_es": "Lophotermes septentrionalis libera más del 8% de su carbono como metano, la proporción más alta registrada para una termita en la literatura (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

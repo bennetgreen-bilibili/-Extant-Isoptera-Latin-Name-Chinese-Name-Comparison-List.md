@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "丘的通风方式",
@@ -68,6 +68,122 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "保幼激素与品级分化",
+   "heading_en": "Juvenile hormone and caste determination",
+   "heading_es": "Hormona juvenil y determinación de castas",
+   "paragraphs": [
+    {
+     "text": "米夏埃尔森大白蚁（Macrotermes michaelseni）4 龄幼蚁的保幼激素浓度达幼蚁期的最高峰，羽化蜕皮前降到最低水平；分化成工蚁与有翅成虫时咽侧体体积增大，且属细胞增生而非细胞体积增大。激素滴度由高到低依次为幼蚁、若蚁、工蚁、有翅成虫，有翅成虫血淋巴滴度接近零而蚁后很高（Okot-Kotber，1980a）。",
+     "text_en": "The juvenile hormone titre of fourth-instar larvae of Macrotermes michaelseni peaks at that instar and drops to its lowest level before the imaginal moult; the corpora allata enlarge during differentiation into workers and alates through cell proliferation rather than cell growth. Titres rank from high to low as larvae, nymphs, workers, alates, the haemolymph of alates being close to zero while that of the queen is very high (Okot-Kotber, 1980a).",
+     "text_es": "El título de hormona juvenil de las larvas de cuarto estadio de Macrotermes michaelseni alcanza su máximo en ese estadio y cae al nivel más bajo antes de la muda imaginal; los cuerpos alados se agrandan durante la diferenciación en obreras y alados por proliferación celular y no por crecimiento celular. Los títulos se ordenan de mayor a menor en larvas, ninfas, obreras y alados, siendo el de la hemolinfa de los alados casi nulo y muy alto el de la reina (Okot-Kotber, 1980a).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "品级调节试验显示，米夏埃尔森大白蚁（Macrotermes michaelseni）最后一龄雌幼蚁分化出前兵蚁的比例随已有前兵蚁增多而下降，加入工蚁则可促进分化；起抑制作用的是一种非挥发或低挥发性的信息素。",
+     "text_en": "Caste-regulation experiments in Cheng and Yang (2014) show that in Macrotermes michaelseni the proportion of last-instar female larvae becoming presoldiers falls as presoldiers accumulate, while adding workers promotes differentiation; the inhibitor is a non-volatile or weakly volatile pheromone.",
+     "text_es": "Los experimentos de regulación de castas de Cheng y Yang (2014) muestran que en Macrotermes michaelseni la proporción de larvas hembra de último estadio que se convierten en presoldados disminuye al acumularse presoldados, mientras que añadir obreras favorece la diferenciación; el inhibidor es una feromona no volátil o poco volátil.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》引用的称重试验中，米夏埃尔森大白蚁（Macrotermes michaelseni）3 龄雌幼蚁里较重的一组蜕皮前体重 3.6 mg、于第 9~10 天蜕皮为小前兵蚁，较轻的一组 3.3 mg、于第 12~14 天蜕皮为小工蚁；两组咽侧体都在第 6 天最大，重组为轻组的 3 倍。",
+     "text_en": "In the weighing experiments cited there, the heavier third-instar female larvae of Macrotermes michaelseni weigh 3.6 mg before moulting and become minor presoldiers on day 9–10, whereas the lighter ones weigh 3.3 mg and become minor workers on day 12–14; both groups have their largest corpora allata on day 6, those of the heavy group being three times the light ones.",
+     "text_es": "En los experimentos de pesaje allí citados, las larvas hembra de tercer estadio más pesadas de Macrotermes michaelseni pesan 3,6 mg antes de mudar y se convierten en presoldados menores los días 9–10, mientras que las más ligeras pesan 3,3 mg y dan obreras menores los días 12–14; ambos grupos tienen los cuerpos alados mayores el día 6, los del grupo pesado el triple que los del ligero.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "补充繁殖蚁与初建群体",
+   "heading_en": "Neotenics and incipient colonies",
+   "heading_es": "Neoténicos y colonias incipientes",
+   "paragraphs": [
+    {
+     "text": "替换试验中，从 64 个米夏埃尔森大白蚁（Macrotermes michaelseni）巢取出王室，有 5 巢产生了补充型繁殖蚁；取出蚁王蚁后立即移入他巢王室的成功率为 1/10，一周后再移入为 3/10（程冬保、杨兆芬 2014）。",
+     "text_en": "In the replacement experiments compiled in Cheng and Yang (2014), royal cells were removed from 64 nests of Macrotermes michaelseni and five produced neotenic reproductives; a king and queen transferred at once into another nest's royal cell succeeded in 1 of 10 cases, and after one week in 3 of 10.",
+     "text_es": "En los experimentos de reemplazo recopilados en Cheng y Yang (2014) se retiraron las cámaras reales de 64 nidos de Macrotermes michaelseni y cinco produjeron reproductores neoténicos; una pareja real trasladada de inmediato a la cámara real de otro nido tuvo éxito en 1 de cada 10 casos, y tras una semana en 3 de cada 10.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "在初建巢中，米夏埃尔森大白蚁（Macrotermes michaelseni）的蚁王与蚁后只有被饲养在加入 400 头以上工蚁的较大空间里，中肠内的土被工蚁食物取代后，咽侧体才增大。",
+     "text_en": "In incipient nests the king and queen of Macrotermes michaelseni enlarge their corpora allata only when kept in a larger space with more than 400 workers added, after the soil in their midguts has been replaced by worker food.",
+     "text_es": "En los nidos incipientes, el rey y la reina de Macrotermes michaelseni solo agrandan sus cuerpos alados cuando se mantienen en un espacio mayor con más de 400 obreras añadidas, una vez que el suelo de su mesenterón ha sido sustituido por alimento aportado por las obreras.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁丘结构与通风",
+   "heading_en": "Mound structure and ventilation",
+   "heading_es": "Estructura del termitero y ventilación",
+   "paragraphs": [
+    {
+     "text": "蚁丘测量把米夏埃尔森大白蚁（Macrotermes michaelseni）的蚁丘分为三部分：圆柱形堤身、向北倾斜的塔尖和人形墙状的底部，白蚁只住在底部直径 1.5~2.0 m 的球形空间里；蚁丘平均高 2.16 m，最高 3.75 m，最低 0.68 m，平均容量 3.41 m³，最大 19.08 m³（程冬保、杨兆芬 2014）。",
+     "text_en": "Mound measurements compiled in Cheng and Yang (2014) divide the mound of Macrotermes michaelseni into a cylindrical shaft, a northward-leaning spire and a human-figure-shaped base, the termites occupying only a spherical space 1.5–2.0 m across in the base; mounds average 2.16 m high, ranging from 0.68 m to 3.75 m, and average 3.41 m³ in volume, the largest reaching 19.08 m³.",
+     "text_es": "Las mediciones recopiladas en Cheng y Yang (2014) dividen el termitero de Macrotermes michaelseni en un cuerpo cilíndrico, una aguja inclinada hacia el norte y una base en forma de figura humana, ocupando las termitas solo un espacio esférico de 1,5–2,0 m de diámetro en la base; los termiteros miden por término medio 2,16 m de alto, entre 0,68 m y 3,75 m, y 3,41 m³ de volumen medio, el mayor con 19,08 m³.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种的蚁丘有三类通道：中央通风管、位于表面下 1~2 cm 的垂直通道和侧面通道；通风道截面呈环形或宽椭圆形，内壁用泥抹光。",
+     "text_en": "The mound has three classes of channels: a central ventilation duct, vertical channels 1–2 cm below the surface and lateral channels; the ducts are circular or broadly oval in section and their walls are plastered smooth with mud.",
+     "text_es": "El termitero presenta tres clases de conductos: un conducto central de ventilación, conductos verticales a 1–2 cm de la superficie y conductos laterales; los conductos son de sección circular o ampliamente ovalada y sus paredes están alisadas con barro.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "热量测定显示，有蚁的巢比空巢高 (1.4±0.23)~(4.0±0.20) ℃；米夏埃尔森大白蚁（Macrotermes michaelseni）的巢温每升高 1 ℃ 约需 2750 kJ。",
+     "text_en": "Calorimetric data compiled in Cheng and Yang (2014) show that occupied nests are (1.4±0.23)–(4.0±0.20) °C warmer than empty ones, and that raising the nest temperature of Macrotermes michaelseni by 1 °C requires about 2750 kJ.",
+     "text_es": "Los datos calorimétricos recopilados en Cheng y Yang (2014) muestran que los nidos ocupados son (1,4±0,23)–(4,0±0,20) °C más cálidos que los vacíos, y que elevar 1 °C la temperatura del nido de Macrotermes michaelseni requiere unos 2750 kJ.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢内气体、湿度与蚁丘密度",
+   "heading_en": "Nest gases, humidity and mound density",
+   "heading_es": "Gases del nido, humedad y densidad de termiteros",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》汇总的气体测定显示，米夏埃尔森大白蚁（Macrotermes michaelseni）的封闭巢在白天二氧化碳浓度达 26000 ppm、甲烷 15.8 ppm。",
+     "text_en": "Gas measurements in Cheng and Yang (2014) give daytime concentrations of 26000 ppm carbon dioxide and 15.8 ppm methane in the closed nest of Macrotermes michaelseni.",
+     "text_es": "Las mediciones de gases de Cheng y Yang (2014) dan concentraciones diurnas de 26000 ppm de dióxido de carbono y 15,8 ppm de metano en el nido cerrado de Macrotermes michaelseni.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "水汽测定中，米夏埃尔森大白蚁（Macrotermes michaelseni）巢内水蒸气分压夏季为 3.4 kPa（比大气高 2.57 kPa）、冬季为 2.58 kPa（高 2.23 kPa）。",
+     "text_en": "Water-vapour measurements compiled in Cheng and Yang (2014) give a nest vapour pressure of 3.4 kPa in summer (2.57 kPa above ambient) and 2.58 kPa in winter (2.23 kPa above ambient) for Macrotermes michaelseni.",
+     "text_es": "Las mediciones de vapor de agua recopiladas en Cheng y Yang (2014) dan para el nido de Macrotermes michaelseni una presión de vapor de 3,4 kPa en verano (2,57 kPa por encima del ambiente) y de 2,58 kPa en invierno (2,23 kPa por encima).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Turner（2000）的调查，在 289 hm² 范围内记录到 303 个米夏埃尔森大白蚁（Macrotermes michaelseni）蚁丘，合 1.045 个/hm²，平均间距 70 m，间距范围 0~148 m。",
+     "text_en": "Turner (2000), cited there, recorded 303 mounds of Macrotermes michaelseni within 289 ha, or 1.045 per ha, with a mean spacing of 70 m and a range of 0–148 m.",
+     "text_es": "Turner (2000), citado allí, registró 303 termiteros de Macrotermes michaelseni en 289 ha, es decir 1,045 por hectárea, con una separación media de 70 m y un rango de 0–148 m.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -90,6 +206,14 @@
    "id": "S0462",
    "citation": "Ruelle, J.-E. 1970. A revision of the termites of the genus Macrotermes from the Ethiopian region (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology 24: 363–444.",
    "url": "https://doi.org/10.5962/bhl.part.1525"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Okot-Kotber B M. 1980a. Histological and size changes in corpora allata and prothoracic gland during development of Macrotermes michaelseni. Insects Sociaux, 27(4): 361-376 Okot-Kotber B M.",
+  "Turner J S, 2000. Architecture and morphogenesis in the mound of Macrotermes michaelseni (Sjdstedt)(Isoptera: Termitidae, Macrotermitinae) in northern Namibia. Cimbebasia, 16: 143-175"
  ]
 }

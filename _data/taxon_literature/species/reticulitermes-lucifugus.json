@@ -1,0 +1,64 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "背板腺的缺失与精巢结构",
+   "heading_en": "Absence of tergal glands and testis structure",
+   "heading_es": "Ausencia de glándulas tergales y estructura testicular",
+   "paragraphs": [
+    {
+     "text": "暗黑散白蚁（Reticulitermes lucifugus）雌雄成虫都没有背板腺，与同科原鼻白蚁属（Prorhinotermes）雌雄均有背板腺形成对照（程冬保、杨兆芬 2014）。",
+     "text_en": "Adults of Reticulitermes lucifugus of both sexes lack tergal glands, in contrast with Prorhinotermes in the same family, where both sexes have them (Cheng & Yang 2014).",
+     "text_es": "Los adultos de Reticulitermes lucifugus de ambos sexos carecen de glándulas tergales, en contraste con Prorhinotermes, de la misma familia, donde ambos sexos las poseen (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种每个精巢有 8~9 个精巢叶，每叶由 6 个精巢小管复合而成，每侧精巢约 50 个小管；雄性还有一对长管状、卷曲的性附腺，为低等白蚁雄性特有。",
+     "text_en": "Each testis of the species has 8–9 follicles, each follicle built from six testicular tubules, giving about 50 tubules per testis; males also possess a pair of long, coiled sexual accessory glands, peculiar to males of lower termites.",
+     "text_es": "Cada testículo de la especie tiene 8–9 folículos, cada folículo formado por seis túbulos testiculares, lo que da unos 50 túbulos por testículo; los machos poseen además un par de glándulas sexuales accesorias largas y enrolladas, propias de los machos de termitas inferiores.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "有翅成虫的飞行距离",
+   "heading_en": "Flight distance of alates",
+   "heading_es": "Distancia de vuelo de los alados",
+   "paragraphs": [
+    {
+     "text": "暗黑散白蚁（Reticulitermes lucifugus）的有翅成虫可飞行 10~200 m，这一区间是《白蚁学》比较不同白蚁扩散能力时使用的量度之一。",
+     "text_en": "Alates of Reticulitermes lucifugus fly 10–200 m, a range Cheng and Yang (2014) uses when comparing the dispersal ability of different termites.",
+     "text_es": "Los alados de Reticulitermes lucifugus vuelan 10–200 m, intervalo que Cheng y Yang (2014) emplea al comparar la capacidad de dispersión de distintas termitas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "入侵名录与潮湿木材",
+   "heading_en": "In the invasive list, on damp timber",
+   "heading_es": "En la lista de invasoras, sobre madera húmeda",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》引 Krishna 等（2013）把暗黑散白蚁（Reticulitermes lucifugus）列为危害最严重的入侵白蚁之一；在中东，该种只危害潮湿的木材，干燥木材不在其取食范围内。",
+     "text_en": "Citing Krishna et al. (2013), Cheng and Yang (2014) lists Reticulitermes lucifugus among the most destructive invasive termites; in the Middle East the species attacks only damp timber and does not feed on dry wood.",
+     "text_es": "Citando a Krishna et al. (2013), Cheng y Yang (2014) incluye a Reticulitermes lucifugus entre las termitas invasoras más destructivas; en Oriente Medio la especie ataca únicamente madera húmeda y no se alimenta de madera seca.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

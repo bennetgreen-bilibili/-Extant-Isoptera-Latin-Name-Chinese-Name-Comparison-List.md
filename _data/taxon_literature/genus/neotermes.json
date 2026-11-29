@@ -1,0 +1,56 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "形态特征",
+   "heading_en": "Morphology",
+   "heading_es": "Morfología",
+   "paragraphs": [
+    {
+     "text": "新白蚁属（Neotermes）有翅成虫前翅翅鳞的前缘凸出，复眼直径 0.46~0.78 mm（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the morphological data in Cheng and Yang (2014), the alates of Neotermes have a convex anterior margin of the forewing scale and compound eyes 0.46–0.78 mm in diameter.",
+     "text_es": "Según los datos morfológicos de Cheng y Yang (2014), los alados de Neotermes presentan el margen anterior de la escama del ala anterior convexo y ojos compuestos de 0,46–0,78 mm de diámetro.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分布与习性",
+   "heading_en": "Distribution and habits",
+   "heading_es": "Distribución y costumbres",
+   "paragraphs": [
+    {
+     "text": "新白蚁属（Neotermes）共 117 种，为木白蚁科第一大属，其中近一半分布于东洋区，中国有 18 种；该属与树白蚁属（Glyptotermes）、木白蚁属（Kalotermes）、楹白蚁属（Incisitermes）等同为典型的湿木白蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the distribution and habit data in Cheng and Yang (2014), Neotermes contains 117 species and is the largest genus in the Kalotermitidae, nearly half of them Oriental, with 18 in China; the genus belongs with Glyptotermes, Kalotermes and Incisitermes among the typical dampwood termites.",
+     "text_es": "Según los datos de distribución y costumbres de Cheng y Yang (2014), Neotermes contiene 117 especies y es el género mayor de Kalotermitidae, casi la mitad orientales, con 18 en China; el género figura junto con Glyptotermes, Kalotermes e Incisitermes entre las termitas típicas de madera húmeda.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的化石名录，新白蚁属（Neotermes）的化石仅 1 种，采自法国始新世地层。",
+     "text_en": "According to the fossil list compiled in Cheng and Yang (2014), Neotermes has a single fossil species, found in France and of Eocene age.",
+     "text_es": "Según la lista de fósiles de Cheng y Yang (2014), Neotermes tiene una sola especie fósil, hallada en Francia y de edad eocena.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

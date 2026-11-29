@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "白蚁亚科的收窄（2024）",
@@ -31,6 +31,44 @@
    ],
    "heading_en": "Narrowing of Termitinae (2024)",
    "heading_es": "Restricción de Termitinae (2024)"
+  },
+  {
+   "heading": "无兵蚁类群",
+   "heading_en": "Genera without soldiers",
+   "heading_es": "Géneros sin soldados",
+   "paragraphs": [
+    {
+     "text": "旧义的白蚁亚科（<i>Termitinae</i>）中，印度尼西亚的前钩白蚁属、东方白蚁属与大洋洲的闯白蚁属（<i>Invasitermes</i>）没有兵蚁品级，群体的防御由工蚁承担（程冬保、杨兆芬 2014）。",
+     "text_en": "Within the subfamily in its former sense, the Indonesian genera <i>Procapritermes</i> and <i>Orientalitermes</i>, together with the Australasian <i>Invasitermes</i>, have no soldier caste, and colony defence falls to the workers (Cheng & Yang 2014).",
+     "text_es": "Dentro de la subfamilia en su sentido antiguo, los géneros indonesios <i>Procapritermes</i> y <i>Orientalitermes</i>, junto con <i>Invasitermes</i> de Australasia, carecen de casta de soldados, y la defensa de la colonia recae en las obreras (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "土壤限制与消化道",
+   "heading_en": "Soil limits and gut tract",
+   "heading_es": "Límites edáficos y tubo digestivo",
+   "paragraphs": [
+    {
+     "text": "含沙量极高的酸性灰壤（如沙捞越的 Kerangas 森林）绝对不适合白蚁亚科生存，而食凋落物、食木和食土的其他白蚁却能在同一土壤中生存，种群还发展良好（程冬保、杨兆芬 2014）。",
+     "text_en": "Extremely sandy, acid podzols such as those of the Kerangas forest in Sarawak are wholly unsuitable for <i>Termitinae</i>, yet litter-feeding, wood-feeding and soil-feeding termites of other groups survive there and even thrive (Cheng & Yang 2014).",
+     "text_es": "Los podzoles muy arenosos y ácidos, como los del bosque de Kerangas en Sarawak, son del todo inadecuados para <i>Termitinae</i>, mientras que termitas detritívoras, xilófagas y humívoras de otros grupos sobreviven allí e incluso prosperan (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Bignell 等（1983）的研究，食土的白蚁亚科白蚁混合节中肠部分具有与中肠表皮不同的超微结构，是富含钾离子的液体流入的场所，这股液体可润湿大部分后肠，并把肠内 pH 升至碱性范围。",
+     "text_en": "Citing Bignell et al. (1983), the midgut portion of the mixed segment in soil-feeding <i>Termitinae</i> has an ultrastructure distinct from that of the midgut epithelium and is the site where potassium-rich fluid enters; that fluid wets most of the hindgut and raises the gut pH into the alkaline range.",
+     "text_es": "Citando a Bignell et al. (1983), la porción media del segmento mixto de las <i>Termitinae</i> humívoras posee una ultraestructura distinta de la del epitelio del mesenterón y es el lugar por donde entra un líquido rico en potasio; ese líquido humedece la mayor parte del intestino posterior y eleva el pH intestinal hasta el rango alcalino.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +76,11 @@
    "id": "S0008",
    "citation": "Hellemans S., Rocha M. M., Wang M., et al. Genomic data provide insights into the classification of extant termites. 2024.",
    "doi": "10.1038/s41467-024-51028-y"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

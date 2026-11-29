@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "针刺白蚁属（Spinitermes）由 Wasmann 1897 年建立，5 个种均产于新热带区；属名取拉丁语「针、刺」，形容兵蚁上颚的形状（程冬保、杨兆芬 2014）。",
+     "text_en": "Spinitermes was established by Wasmann in 1897 and contains five species, all in the Neotropical region; the name comes from the Latin for “needle, spine”, referring to the needle-like mandibles of the soldiers (Cheng & Yang 2014).",
+     "text_es": "Spinitermes fue establecido por Wasmann en 1897 y contiene cinco especies, todas en la región neotropical; el nombre procede del latín «aguja, espina», en alusión a las mandíbulas aciculares de los soldados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "品级体系与干旱适应",
@@ -85,6 +85,36 @@
      "text_es": "A 4×10⁶ esporas/ml, la reducción del consumo de cebo fue del 61,52 % con Aspergillus niger, del 35,54 % con Beauveria bassiana y del 20,06 % con Metarhizium anisopliae; los autores atribuyen el valor alto de Aspergillus niger a que los obreros evitan el cebo tratado, es decir, a un efecto repelente."
     }
    ]
+  },
+  {
+   "heading": "口岸名录中的另一名称",
+   "heading_en": "A second name in quarantine lists",
+   "heading_es": "Otro nombre en los listados de cuarentena",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》对口岸截获名录的整理，弯嘴沙白蚁（Psammotermes hybostoma）在中国的截获记录中被称为突孔沙白蚁，两个中文名指同一物种，本站采用弯嘴沙白蚁作为正名。",
+     "text_en": "In Cheng and Yang (2014)'s compilation of quarantine interception lists, Psammotermes hybostoma appears in Chinese interception records under the name Tu-kong sand termite; both Chinese names denote the same species, and this site uses Wan-zui sand termite as the standard name.",
+     "text_es": "En la recopilación de listados de interceptación cuarentenaria de Cheng y Yang (2014), Psammotermes hybostoma figura en los registros chinos con el nombre de termita de arena Tu-kong; ambos nombres chinos designan la misma especie y este sitio adopta el de termita de arena Wan-zui como nombre estándar.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "截获语境下的属级归属",
+   "heading_en": "Generic placement in the interception context",
+   "heading_es": "Adscripción genérica en el contexto de interceptación",
+   "paragraphs": [
+    {
+     "text": "弯嘴沙白蚁（Psammotermes hybostoma）在名录中与沙白蚁属（Psammotermes）的其他截获种并列，说明口岸记录按属汇集；《白蚁学》据此把它与同属的奇白沙白蚁（Psammotermes allocerus）区分开，后者是南部非洲的建筑害虫。",
+     "text_en": "Psammotermes hybostoma is listed together with other intercepted species of Psammotermes, showing that the port records are gathered by genus; Cheng and Yang (2014) thus keeps it apart from its congener Psammotermes allocerus, a building pest of southern Africa.",
+     "text_es": "Psammotermes hybostoma aparece junto a otras especies interceptadas de Psammotermes, lo que muestra que los registros portuarios se agrupan por género; Cheng y Yang (2014) la distingue así de su congénere Psammotermes allocerus, plaga de edificios del sur de África.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -107,6 +137,11 @@
    "id": "S0425",
    "citation": "Somalian M.; Khalaph Allah R.; Hammad M.; Ebnalwaled A. A. 2019. Biological control of subterranean termites (Psammotermes hypostoma) by entomopathogenic fungi.",
    "doi": "10.21608/sjas.2019.53985"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

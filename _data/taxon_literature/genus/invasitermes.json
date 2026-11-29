@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-14",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "无兵蚁品级的新属",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen, Miller (1984) demostró que la combinación antigua <i>Termes insitivus</i> y las aladas atribuidas antes a la combinación antigua <i>Termes quadratus</i>, ambas situadas entonces en <i>Termes</i>, no pertenecen a <i>Termes</i>: se trasladaron a un género nuevo del grupo de <i>Amitermes</i>, <i>Invasitermes</i>. La casta de soldados parece faltar en el género, y el trabajo aporta medidas y notas biológicas de sus dos especies."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "闯白蚁属（Invasitermes）为 Miller 于 1984 年建立，2 种都住在其他白蚁的巢内，属名意为拉丁语「闯入、进攻」，产地在澳洲区（程冬保、杨兆芬 2014）。",
+     "text_en": "Invasitermes was named by Miller in 1984 from the Latin word for intruder or attacker; its termites live inside the nests of other termites. The genus contains 2 species, both Australian (Cheng & Yang 2014).",
+     "text_es": "Invasitermes fue nombrado por Miller en 1984 a partir del latín «intruso, atacante»; sus termitas viven dentro de los nidos de otras termitas. El género contiene 2 especies, ambas australianas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0241",
    "citation": "Miller, L. R. 1984. Invasitermes, a new genus of soldierless termites from northern Australia (Isoptera: Termitidae). Australian Journal of Entomology.",
    "doi": "10.1111/j.1440-6055.1984.tb01902.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

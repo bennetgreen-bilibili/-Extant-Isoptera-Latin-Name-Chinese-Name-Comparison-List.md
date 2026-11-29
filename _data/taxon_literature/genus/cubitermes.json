@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "蚁巢被蚂蚁占用",
@@ -93,6 +93,106 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "方白蚁属（Cubitermes）是 Wasmann 于 1906 年建立的属，内计 67 种；在食土白蚁的集合体中，各地区的分类学组成差异明显，方白蚁属的种类只生活在非洲（程冬保、杨兆芬 2014）。",
+     "text_en": "Cubitermes was established by Wasmann in 1906 and contains 67 species; the taxonomic composition of soil-feeding termite assemblages differs markedly between regions, and Cubitermes itself is confined to Africa.",
+     "text_es": "Cubitermes fue establecido por Wasmann en 1906 y reúne 67 especies; la composición taxonómica de las comunidades de termitas geófagas varía notablemente entre regiones, y Cubitermes se limita a África.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据克鲁格地区的蚁丘统计，类群组成为大白蚁属（Macrotermes）62.4%、方白蚁属（Cubitermes）29.8%、弓白蚁属（Amitermes）4.3%、土白蚁属（Odontotermes）2.1%、三脉白蚁属（Trinervitermes）1.4%；美丽方白蚁（Cubitermes speciosus）的蚁丘密度为 112~152 个/hm²、平均 139 个/hm²，其中约 1/4 每年更新。",
+     "text_en": "Citing mound censuses from the Kruger area, Cheng and Yang (2014) gives the assemblage as Macrotermes 62.4%, Cubitermes 29.8%, Amitermes 4.3%, Odontotermes 2.1% and Trinervitermes 1.4%; mounds of Cubitermes speciosus reach a density of 112–152 per hectare, 139 on average, with about a quarter renewed each year.",
+     "text_es": "Citando censos de montículos del área de Kruger, Cheng y Yang (2014) da la composición como Macrotermes 62,4 %, Cubitermes 29,8 %, Amitermes 4,3 %, Odontotermes 2,1 % y Trinervitermes 1,4 %; los montículos de Cubitermes speciosus alcanzan 112–152 por hectárea, 139 de media, y cerca de una cuarta parte se renueva cada año.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道化学环境",
+   "heading_en": "Gut chemistry",
+   "heading_es": "Química intestinal",
+   "paragraphs": [
+    {
+     "text": "据 Brune 与 Kühl（1996）等的研究，方白蚁属（Cubitermes）等食土白蚁的后肠高度分化、趋于区室化，后肠前端的 pH 明显上升；P1 节（肠瓣前节）容积较大，充满类似母土的内容物，节内 pH 升至 10.5~12.0，这种极高的 pH 使有机物易于消化，并把外来微生物从后肠后端排除（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Brune and Kühl (1996) and related work, Cheng and Yang (2014) notes that the hindgut of soil-feeding termites such as Cubitermes is strongly differentiated and compartmentalised, with pH rising markedly in its anterior part; the P1 segment is voluminous, filled with soil-like contents, and reaches pH 10.5–12.0, which makes organic matter easier to digest and excludes foreign microbes from the posterior hindgut.",
+     "text_es": "Citando a Brune y Kühl (1996) y trabajos afines, Cheng y Yang (2014) señala que el intestino posterior de las termitas geófagas como Cubitermes está muy diferenciado y compartimentado, con un aumento marcado del pH en su parte anterior; el segmento P1 es voluminoso, está lleno de contenido semejante al suelo y alcanza pH 10,5–12,0, lo que facilita la digestión de la materia orgánica y excluye microbios extraños del intestino posterior distal.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据同一类研究，食土白蚁的 P1 节在无氧与强碱性条件下对土壤有机物做化学处理，释放低分子质量组分，并由生物调控产生氢；P4 节（结肠）中的产甲烷菌与还原性产乙酸菌利用上游产生的氢，以乙酸形式储存能量并恢复整体的氧化还原平衡。",
+     "text_en": "Citing the same body of work, Cheng and Yang (2014) describes how the P1 segment of soil feeders chemically processes soil organic matter under anoxic, strongly alkaline conditions, releasing low-molecular-mass fractions and generating hydrogen under biological control; methanogens and reductive acetogens in the P4 (colon) then consume the hydrogen produced upstream, storing energy as acetate and restoring the overall redox balance.",
+     "text_es": "Citando el mismo conjunto de trabajos, Cheng y Yang (2014) describe cómo el segmento P1 de las termitas geófagas procesa químicamente la materia orgánica del suelo en condiciones anóxicas y muy alcalinas, liberando fracciones de baja masa molecular y generando hidrógeno bajo control biológico; los metanógenos y acetógenos reductores del P4 (colon) consumen después el hidrógeno producido aguas arriba, almacenan energía como acetato y restablecen el equilibrio redox.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Czolij 等（1984）与 Bignell 等（1982）的组织学研究，方白蚁属（Cubitermes）中肠柱状表皮细胞的顶端可见无数分泌颗粒，可能有微顶浆分泌，或经外分泌机理高速分泌消化酶；Rouland（1994）等在两种方白蚁的后肠内鉴定出低浓度的乙酸和其他短链脂肪酸。",
+     "text_en": "Citing histological work by Czolij et al. (1984) and Bignell et al. (1982), Cheng and Yang (2014) reports that the apical ends of the columnar midgut cells of Cubitermes carry numerous secretion granules, which may indicate micro-apocrine release or rapid enzyme secretion by an exocrine mechanism; Rouland (1994) and colleagues identified low concentrations of acetate and other short-chain fatty acids in the hindgut of two Cubitermes species.",
+     "text_es": "Citando los estudios histológicos de Czolij et al. (1984) y Bignell et al. (1982), Cheng y Yang (2014) indica que el extremo apical de las células columnares del intestino medio de Cubitermes presenta numerosos gránulos de secreción, lo que podría indicar liberación microapocrina o secreción rápida de enzimas por vía exocrina; Rouland (1994) y colaboradores identificaron acetato y otros ácidos grasos de cadena corta en baja concentración en el intestino posterior de dos especies de Cubitermes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道共生微生物",
+   "heading_en": "Gut symbionts",
+   "heading_es": "Simbiontes intestinales",
+   "paragraphs": [
+    {
+     "text": "据 Brauman 等（1990）的研究，脱硫脱硫弧菌（Desulfovibrio desulfuricans）与庞大脱硫弧菌（Desulfovibrio giganteus）存在于方白蚁属（Cubitermes）的肠道内；Donovan 等（2004）发现该属肠道产甲烷菌的分布型极少随地理位置与土壤类型改变，说明菌体以垂直传递获得，而非随食物摄入。方白蚁属白蚁以甲烷形式释放的碳约占 5%~6%（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Brauman et al. (1990), Cheng and Yang (2014) records Desulfovibrio desulfuricans and Desulfovibrio giganteus in the gut of Cubitermes; Donovan et al. (2004) found that the distribution pattern of methanogens in the Cubitermes gut hardly changes with geography or soil type, indicating vertical transmission rather than acquisition with food. Cubitermes termites release roughly 5–6% of their carbon as methane.",
+     "text_es": "Citando a Brauman et al. (1990), Cheng y Yang (2014) registra Desulfovibrio desulfuricans y Desulfovibrio giganteus en el intestino de Cubitermes; Donovan et al. (2004) hallaron que el patrón de distribución de los metanógenos intestinales apenas cambia con la geografía o el tipo de suelo, lo que indica transmisión vertical y no adquisición con el alimento. Las termitas Cubitermes liberan en forma de metano alrededor del 5–6 % de su carbono.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 2004 年 7 月的序列统计，方白蚁属（Cubitermes）在基因库中有 426 条 16S rRNA 序列，其中古菌 164 条，为各属中古菌序列最多者；直颚方白蚁（Cubitermes orthognathus）的 P3 肠节以荧光原位杂交检出浮霉菌门约占该节原核生物的 1/3，密度达 2.6×10⁹ 个/mL，其消化道后部肠节中厚壁菌门比例下降，拟杆菌门、变形菌门与螺旋体门比例上升。",
+     "text_en": "In the sequence census of July 2004, Cheng and Yang (2014) lists 426 16S rRNA sequences for Cubitermes, 164 of them archaeal, the largest archaeal count of any genus; in Cubitermes orthognathus, fluorescence in situ hybridisation detected Planctomycetes at about one third of the prokaryotes in the P3 segment, at a density of 2.6×10⁹ cells per mL, and in the more posterior gut segments Firmicutes decline while Bacteroidetes, Proteobacteria and Spirochaetes rise.",
+     "text_es": "En el censo de secuencias de julio de 2004, Cheng y Yang (2014) asigna a Cubitermes 426 secuencias de 16S ARNr, 164 de ellas arqueanas, la cifra más alta de arqueas de cualquier género; en Cubitermes orthognathus la hibridación in situ fluorescente detectó Planctomycetes en cerca de un tercio de los procariotas del segmento P3, con una densidad de 2,6×10⁹ células por mL, y en los segmentos posteriores disminuyen los Firmicutes mientras aumentan Bacteroidetes, Proteobacteria y Spirochaetes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "营巢与防御",
+   "heading_en": "Nesting and defence",
+   "heading_es": "Nidificación y defensa",
+   "paragraphs": [
+    {
+     "text": "据方白蚁属（Cubitermes）的室内观察，群体约 500 只即可建地上巢；乌干达方白蚁（Cubitermes ugandensis）的原始蚁王与蚁后先建造并密封婚室，彼此吃掉对方触角末端 1~5 节，约 3 天后首次交配，喂养第一批若蚁时吃掉部分卵、幼期若蚁以及全部卵壳和幼虫蜕（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing laboratory observations of Cubitermes, Cheng and Yang (2014) notes that a colony of only about 500 individuals can build an epigeal nest; in Cubitermes ugandensis the primary king and queen first build and seal a nuptial chamber, bite off the last one to five antennal segments of each other, mate for the first time about three days later, and when rearing the first brood eat some eggs, young nymphs, and all egg shells and larval exuviae.",
+     "text_es": "Citando observaciones de laboratorio de Cubitermes, Cheng y Yang (2014) señala que una colonia de solo unos 500 individuos ya construye un nido epigeo; en Cubitermes ugandensis el rey y la reina primarios construyen y sellan primero una cámara nupcial, se cortan mutuamente los últimos uno a cinco segmentos antenales, copulan por primera vez unos tres días después y, al criar la primera prole, comen parte de los huevos, ninfas jóvenes y todas las cáscaras y exuvias larvarias.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据天敌观察的记述，Anomma kohli 只攻击在地表活动的白蚁，对筑垄的乌干达方白蚁（Cubitermes ugandensis）等 2 种方白蚁的进攻均未成功，原因是方白蚁工蚁爆裂后尸体气味难闻，并阻塞了进入蚁巢的通路。",
+     "text_en": "Citing observations of natural enemies, Cheng and Yang (2014) records that Anomma kohli attacks only termites active on the soil surface and failed against both mound-building Cubitermes species tested, including Cubitermes ugandensis, because the bursting workers leave a foul-smelling residue that also blocks the access routes into the nest.",
+     "text_es": "Citando observaciones sobre enemigos naturales, Cheng y Yang (2014) registra que Anomma kohli ataca solo a termitas activas en la superficie del suelo y fracasó frente a las dos especies de Cubitermes que construyen montículos, entre ellas Cubitermes ugandensis, porque las obreras que estallan dejan un residuo de olor desagradable que además obstruye las vías de acceso al nido.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -120,6 +220,14 @@
    "id": "S0378",
    "citation": "Ngugi, D. K.; Brune, A. 2011. Nitrate reduction, nitrous oxide formation, and anaerobic ammonia oxidation to nitrite in the gut of soil-feeding termites (Cubitermes and Ophiotermes spp.). Environmental Microbiology.",
    "url": "https://doi.org/10.1111/j.1462-2920.2011.02648.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Kühl 1996",
+  "Rouland C. 1994. Les mecanismes de production de methane par les termites en fbret tropicale."
  ]
 }

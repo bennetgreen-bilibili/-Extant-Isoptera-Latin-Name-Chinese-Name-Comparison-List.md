@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "大体型工蚁承担的劳役",
+   "heading_en": "Tasks taken by large workers",
+   "heading_es": "Tareas a cargo de las obreras grandes",
+   "paragraphs": [
+    {
+     "text": "花胸散白蚁（Reticulitermes fukienensis）大体型工蚁（头宽 1.00~1.08 mm）搬运土粒的速度是中等体型工蚁（头宽 0.88~0.94 mm）的 3 倍，所建隧道深 10 倍，耗食量为 8.5 倍；小体型工蚁不参与觅食任务（程冬保、杨兆芬 2014）。",
+     "text_en": "In Reticulitermes fukienensis large workers (head width 1.00–1.08 mm) carry soil particles three times as fast as medium workers (0.88–0.94 mm), build tunnels ten times as deep and consume 8.5 times as much food; small workers take no part in foraging (Cheng & Yang 2014).",
+     "text_es": "En Reticulitermes fukienensis las obreras grandes (anchura cefálica 1,00–1,08 mm) transportan partículas de suelo tres veces más rápido que las medianas (0,88–0,94 mm), construyen túneles diez veces más profundos y consumen 8,5 veces más alimento; las obreras pequeñas no participan en el forrajeo (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "体型分级与中文正名",
+   "heading_en": "Size classes and the Chinese name",
+   "heading_es": "Clases de tamaño y nombre chino",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》以头宽 0.88~0.94 mm 与 1.00~1.08 mm 两档把花胸散白蚁（Reticulitermes fukienensis）的工蚁分成中型与大型，说明同一巢内的工蚁可按体型分工；该种归入散白蚁属（Reticulitermes），中文正名取自胸部色泽。",
+     "text_en": "The book divides the workers of Reticulitermes fukienensis into a medium class of 0.88–0.94 mm head width and a large class of 1.00–1.08 mm, showing that workers within one nest can be allotted tasks by body size; the species belongs to Reticulitermes and its Chinese name refers to the colour of the thorax (Cheng & Yang 2014).",
+     "text_es": "La obra divide a las obreras de Reticulitermes fukienensis en una clase mediana de 0,88–0,94 mm de anchura cefálica y una grande de 1,00–1,08 mm, lo que muestra que las obreras de un mismo nido pueden repartirse las tareas por tamaño corporal; la especie pertenece a Reticulitermes y su nombre chino alude al color del tórax (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

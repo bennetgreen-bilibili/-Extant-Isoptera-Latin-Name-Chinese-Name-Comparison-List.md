@@ -1,0 +1,49 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "粪便的碳氮富集",
+   "heading_en": "Carbon and nitrogen enrichment in faeces",
+   "heading_es": "Enriquecimiento de carbono y nitrógeno en las heces",
+   "paragraphs": [
+    {
+     "text": "大胸胸白蚁（Thoracotermes macrothorax）粪便与母土相比，总碳由 2.8% 升至 7.9%、总氮由 0.21% 升至 1.08%，碳氮比由 13.33 降至 7.31，褐菌酸与腐殖酸之比由 1.66 升至 1.86。",
+     "text_en": "The faeces of Thoracotermes macrothorax compared with the parent soil rise from 2.8 % to 7.9 % in total carbon and from 0.21 % to 1.08 % in total nitrogen, the C/N ratio falling from 13.33 to 7.31 while the fulvic-to-humic acid ratio rises from 1.66 to 1.86 (Cheng & Yang 2014).",
+     "text_es": "Las heces de Thoracotermes macrothorax, frente al suelo original, pasan de un 2,8 % a un 7,9 % de carbono total y de un 0,21 % a un 1,08 % de nitrógeno total, la relación C/N baja de 13,33 a 7,31 y la relación entre ácidos fúlvicos y húmicos sube de 1,66 a 1,86 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》据此估算该种对土壤的改造量：粪便中总碳量增加 182%、总氮量增加 414%，蚁丘材质中总碳量增加 43%、总氮量增加 81%，说明经其加工的土壤在碳、氮两方面都被富集。",
+     "text_en": "The book estimates the resulting soil modification at 182 % more total carbon and 414 % more total nitrogen in the faeces, and 43 % more carbon and 81 % more nitrogen in the mound material, so the processed soil is enriched in both elements.",
+     "text_es": "La obra estima así la modificación del suelo: un 182 % más de carbono total y un 414 % más de nitrógeno total en las heces, y un 43 % más de carbono y un 81 % más de nitrógeno en el material del montículo, de modo que el suelo procesado queda enriquecido en ambos elementos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁巢内的甲烷浓度",
+   "heading_en": "Methane concentration in the nest",
+   "heading_es": "Concentración de metano en el nido",
+   "paragraphs": [
+    {
+     "text": "同书的气体测定显示，大胸胸白蚁（Thoracotermes macrothorax）蚁巢内的甲烷浓度为 0.007%，是书中列举的最高值，比森林空气高 30%~40%（程冬保、杨兆芬 2014）。",
+     "text_en": "Gas measurements in the same book give a methane concentration of 0.007 % inside nests of Thoracotermes macrothorax, the highest value listed there and 30 %–40 % above that of forest air (Cheng & Yang 2014).",
+     "text_es": "Las mediciones de gases de Cheng y Yang (2014) dan una concentración de metano del 0,007 % dentro de los nidos de Thoracotermes macrothorax, el valor más alto allí enumerado y un 30 %–40 % superior al del aire del bosque.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

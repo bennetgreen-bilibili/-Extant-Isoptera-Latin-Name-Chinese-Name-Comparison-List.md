@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "缓慢的补充繁殖蚁反应",
+   "heading_en": "A slow replacement response",
+   "heading_es": "Una respuesta de reemplazo lenta",
+   "paragraphs": [
+    {
+     "text": "昆士兰堆砂白蚁（Cryptotermes queenslandis）仅生活在大洋洲东北部的树木内，产生补充型繁殖蚁的反应缓慢，76 天的实验期不足以让它建立起替代性的繁殖蚁，这与只生活在木结构中的麻头堆砂白蚁（Cryptotermes brevis）在繁殖生物学上差异明显（程冬保、杨兆芬 2014）。",
+     "text_en": "Cryptotermes queenslandis lives only inside trees in north-eastern Oceania and responds slowly by producing replacement reproductives, a 76-day experiment proving too short for it to establish substitute reproductives, which contrasts sharply with the reproductive biology of Cryptotermes brevis, a species confined to timber structures (Cheng & Yang 2014).",
+     "text_es": "Cryptotermes queenslandis vive solo dentro de árboles en el noreste de Oceanía y responde lentamente produciendo reproductores de reemplazo, de modo que un experimento de 76 días resultó demasiado corto para que estableciera reproductores sustitutos, lo que contrasta marcadamente con la biología reproductiva de Cryptotermes brevis, especie confinada a estructuras de madera (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0187",
    "citation": "F. J. Gay; J. A. L. Watson 1982 The genus Cryptotermes in Australia (Isoptera : Kalotermitidae). Australian Journal of Zoology Supplementary Series.",
    "doi": "10.1071/ajzs088"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

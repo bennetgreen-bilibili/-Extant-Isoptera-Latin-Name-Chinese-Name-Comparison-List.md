@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "沙白蚁属（Psammotermes）已知 6 种，产地跨越非洲区、古北区与东洋区，栖息环境为沙漠（程冬保、杨兆芬 2014）。",
+     "text_en": "Psammotermes contains six species distributed in the African, Palaearctic and Oriental regions, where they live in deserts (Cheng & Yang 2014).",
+     "text_es": "Psammotermes contiene seis especies distribuidas en las regiones africana, paleártica y oriental, donde viven en desiertos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

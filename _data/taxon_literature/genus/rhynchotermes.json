@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属级修订与分布",
@@ -23,6 +23,21 @@
      "text_es": "Según el resumen, Scheffrahn (2010) revisó la literatura sobre <i>Rhynchotermes</i> al describir <i>Rhynchotermes bulbinasus</i>, y aportó observaciones de campo de la nueva especie."
     }
    ]
+  },
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "喙白蚁属（Rhynchotermes）的 7 个种全部产于新热带区，该属由 Holmgren 命名于 1912 年；rhynch- 是希腊语「喙」，用作属名词根（程冬保、杨兆芬 2014）。",
+     "text_en": "Rhynchotermes was established by Holmgren in 1912 and contains seven species, all in the Neotropical region; the element rhynch- comes from Greek and means “beak” (Cheng & Yang 2014).",
+     "text_es": "Rhynchotermes fue establecido por Holmgren en 1912 y contiene siete especies, todas en la región neotropical; el elemento rhynch- procede del griego y significa «pico» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +50,11 @@
    "id": "S0304",
    "citation": "Scheffrahn, R. H. 2010. An extraordinary new termite (Isoptera: Termitidae: Syntermitinae: Rhynchotermes) from the pasturelands of northern Colombia. Zootaxa.",
    "doi": "10.11646/zootaxa.2387.1.6"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

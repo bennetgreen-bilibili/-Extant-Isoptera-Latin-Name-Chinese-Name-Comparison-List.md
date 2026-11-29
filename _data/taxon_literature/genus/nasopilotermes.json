@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "棘象白蚁属（Nasopilotermes）由高道蓉、Lam 与 Owen 于 1992 年定名，其唯一一种此前由何秀松于 1987 年置于棘白蚁属（Pilotermes）；属名由拉丁语表示「鼻」的 naso- 与表示「毛」的词组成，分布限于中国江西（属东洋区；程冬保、杨兆芬 2014）。",
+     "text_en": "Nasopilotermes was named by Gao Daorong, Lam and Owen in 1992; its only species had been placed by He Xiusong in 1987 in Pilotermes. The name joins the Latin naso-, nose, with the word for hair, and the genus is known only from Jiangxi, China (Oriental region; Cheng & Yang 2014).",
+     "text_es": "Nasopilotermes fue nombrado por Gao Daorong, Lam y Owen en 1992; su única especie había sido situada por He Xiusong en 1987 en Pilotermes. El nombre une el latín naso-, «nariz», con la palabra para pelo, y el género solo se conoce de Jiangxi, China (región oriental; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

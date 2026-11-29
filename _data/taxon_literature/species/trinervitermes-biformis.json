@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "印度有害的地下种",
+   "heading_en": "A harmful subterranean species in India",
+   "heading_es": "Una especie subterránea dañina en la India",
+   "paragraphs": [
+    {
+     "text": "二型三脉白蚁（Trinervitermes biformis）在《白蚁学》中作为印度有害白蚁出现，Rajagopal（2002）的综述把它列为地下白蚁。",
+     "text_en": "Trinervitermes biformis appears in Cheng and Yang (2014) among the harmful termites of India, the review by Rajagopal (2002) listing it as a subterranean species.",
+     "text_es": "Trinervitermes biformis figura en Cheng y Yang (2014) entre las termitas dañinas de la India, y la revisión de Rajagopal (2002) la incluye como especie subterránea.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "属内的两种形态",
+   "heading_en": "Two forms within the species",
+   "heading_es": "Dos formas dentro de la especie",
+   "paragraphs": [
+    {
+     "text": "二型三脉白蚁（Trinervitermes biformis）的种加词指种内存在两种形态，中文正名即取「二型」之意；《白蚁学》把它与同属的贝顿三脉白蚁（Trinervitermes bettonianus）、成对三脉白蚁（Trinervitermes geminatus）分列，三者的分布与危害记录各自独立。",
+     "text_en": "The epithet of Trinervitermes biformis refers to the two forms found within the species, which the Chinese name renders; Cheng and Yang (2014) lists it apart from its congeners Trinervitermes bettonianus and Trinervitermes geminatus, each with its own range and damage record.",
+     "text_es": "El epíteto de Trinervitermes biformis alude a las dos formas que presenta la especie, lo que recoge el nombre chino; Cheng y Yang (2014) la separa de sus congéneres Trinervitermes bettonianus y Trinervitermes geminatus, cada uno con su propia área y registro de daños.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Rajagopal D. 2002. 33 economically important termite species in India. Sociobiology, 40( 1): 33—46"
+ ]
+}

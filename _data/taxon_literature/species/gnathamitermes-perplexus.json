@@ -1,0 +1,37 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "沙漠食物源",
+   "heading_en": "Desert food sources",
+   "heading_es": "Fuentes de alimento del desierto",
+   "paragraphs": [
+    {
+     "text": "复杂颚钩白蚁（Gnathamitermes perplexus）在沙漠中取食仙人掌等自然食物源，与同域的其他白蚁在食谱上明显分开（程冬保、杨兆芬 2014）。",
+     "text_en": "Gnathamitermes perplexus feeds on cacti and other natural food sources in the desert, its diet being clearly separated from that of the other termites in the same area.",
+     "text_es": "Gnathamitermes perplexus se alimenta de cactus y otras fuentes naturales en el desierto, con una dieta claramente separada de la de las demás termitas de la zona.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Jones 和 Trosset（1991）的研究，复杂颚钩白蚁（Gnathamitermes perplexus）与金黄异白蚁（Heterotermes aureus）在时间和空间上都不相遇，前者的食物源可能被后者侵占。",
+     "text_en": "Citing Jones and Trosset (1991), Cheng and Yang (2014) reports that Gnathamitermes perplexus and Heterotermes aureus never meet in time or space, and that the food sources of the former may be taken over by the latter.",
+     "text_es": "Citando a Jones y Trosset (1991), Cheng y Yang (2014) indica que Gnathamitermes perplexus y Heterotermes aureus nunca coinciden en tiempo ni en espacio, y que las fuentes de alimento del primero pueden ser ocupadas por el segundo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Trosset 1991"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "北美西部的扩散与中国的最早记录",
@@ -46,6 +46,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "甲烷释放速率",
+   "heading_en": "Methane release rate",
+   "heading_es": "Tasa de liberación de metano",
+   "paragraphs": [
+    {
+     "text": "气体测定显示，作为低等食木白蚁的小楹白蚁（Incisitermes minor），只有部分群体以 1.6 μmol/(g·h) 的高速率释放甲烷，多数群体并不产生甲烷（程冬保、杨兆芬 2014）。",
+     "text_en": "Gas measurements compiled in Cheng and Yang (2014) show that only some colonies of the lower wood-feeding termite Incisitermes minor release methane, and at the high rate of 1.6 μmol/(g·h); most colonies produce none.",
+     "text_es": "Las mediciones de gases recopiladas en Cheng y Yang (2014) muestran que solo algunas colonias de la termita inferior xilófaga Incisitermes minor liberan metano, y a una tasa elevada de 1,6 μmol/(g·h); la mayoría de las colonias no lo produce.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "冷冻致死温度",
+   "heading_en": "Freezing lethal temperature",
+   "heading_es": "Temperatura letal por congelación",
+   "paragraphs": [
+    {
+     "text": "据 Rust 等（1997）的测定，小楹白蚁（Incisitermes minor）的冷冻致死温度为 -21.3 ℃（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the measurements of Rust et al. (1997) cited there, the freezing lethal temperature of Incisitermes minor is -21.3 °C (Cheng & Yang 2014).",
+     "text_es": "Según las mediciones de Rust et al. (1997) allí citadas, la temperatura letal por congelación de Incisitermes minor es de -21,3 °C (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -62,5 +92,6 @@
    "citation": "Cabrera, B. J.; Scheffrahn, R. H. 2001 (revised 2005). Western Drywood Termite, Incisitermes minor (Hagen) (Insecta: Isoptera: Kalotermitidae). EDIS, University of Florida (EENY-248/IN526).",
    "doi": "10.32473/edis-in526-2005"
   }
- ]
+ ],
+ "originals": []
 }

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "纪念碑式蚁丘",
+   "heading_en": "Monumental mounds",
+   "heading_es": "Termiteros monumentales",
+   "paragraphs": [
+    {
+     "text": "三齿程草象白蚁（Nasutitermes triodiae）的蚁丘可高达 6 m，属纪念碑式蚁丘（程冬保、杨兆芬 2014）。",
+     "text_en": "The mound of Nasutitermes triodiae may stand 6 m high and belongs among the monumental mounds (Cheng & Yang 2014).",
+     "text_es": "El termitero de Nasutitermes triodiae puede alcanzar 6 m de altura y figura entre los monumentales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

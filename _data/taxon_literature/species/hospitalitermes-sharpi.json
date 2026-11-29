@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "队列的侦察与守卫",
+   "heading_en": "Scouting and guarding the column",
+   "heading_es": "Exploración y vigilancia de la columna",
+   "paragraphs": [
+    {
+     "text": "夏普须白蚁（Hospitalitermes sharpi）的兵蚁走在觅食队列前面侦察，并守卫队列两侧和队尾；每头兵蚁和工蚁在整个觅食期只离巢一次，夜出晨归（程冬保、杨兆芬 2014）。",
+     "text_en": "The soldiers of Hospitalitermes sharpi march at the head of the foraging column to scout and guard its flanks and rear; each soldier and worker leaves the nest only once during the whole foraging period, setting out at night and returning in the morning (Cheng & Yang 2014).",
+     "text_es": "Los soldados de Hospitalitermes sharpi marchan al frente de la columna de forrajeo para explorar y vigilan sus flancos y su retaguardia; cada soldado y obrera sale del nido una sola vez durante todo el período de forrajeo, saliendo de noche y regresando por la mañana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

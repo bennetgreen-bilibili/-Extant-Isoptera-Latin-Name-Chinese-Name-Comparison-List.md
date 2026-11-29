@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "据 Miller（1991）的研究，棒颚白蚁属（Ephelotermes）的 6 个种见于澳洲区与巴布亚区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Miller (1991) cited in that book, Ephelotermes comprises six species and ranges over the Australian and Papuan regions (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Miller (1991) citado en esa obra, Ephelotermes comprende seis especies y se extiende por las regiones australiana y papúana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Miller 1991"
+ ]
+}

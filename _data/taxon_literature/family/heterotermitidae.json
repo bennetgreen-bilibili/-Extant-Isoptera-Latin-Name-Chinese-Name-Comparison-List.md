@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "异白蚁科的建立（2024）",
@@ -23,6 +23,21 @@
    ],
    "heading_en": "Establishment of Heterotermitidae (2024)",
    "heading_es": "Establecimiento de Heterotermitidae (2024)"
+  },
+  {
+   "heading": "形态与鉴别",
+   "heading_en": "Morphology and identification",
+   "heading_es": "Morfología e identificación",
+   "paragraphs": [
+    {
+     "text": "异白蚁亚科有翅成虫头部窄、两侧平行；左上颚第 2 缘齿与第 1 缘齿等长者为散白蚁属（<i>Reticulitermes</i>），第 2 缘齿较长的为异白蚁属（<i>Heterotermes</i>），这一特征是有翅成虫分属的常用依据（程冬保、杨兆芬 2014）。",
+     "text_en": "Alates of the heterotermitine group have a narrow head with parallel sides; where the second marginal tooth of the left mandible equals the first the species belongs to <i>Reticulitermes</i>, and where the second is longer it belongs to <i>Heterotermes</i>, a character routinely used to assign alates to genus (Cheng & Yang 2014).",
+     "text_es": "Los alados del grupo heterotermitino tienen cabeza estrecha y de lados paralelos; cuando el segundo diente marginal de la mandíbula izquierda iguala al primero la especie pertenece a <i>Reticulitermes</i>, y cuando el segundo es más largo pertenece a <i>Heterotermes</i>, carácter de uso habitual para asignar los alados al género (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0008",
    "citation": "Hellemans S., Rocha M. M., Wang M., et al. Genomic data provide insights into the classification of extant termites. 2024.",
    "doi": "10.1038/s41467-024-51028-y"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

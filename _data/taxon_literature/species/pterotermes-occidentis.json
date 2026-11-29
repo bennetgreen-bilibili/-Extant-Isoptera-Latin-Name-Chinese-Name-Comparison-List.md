@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "寄主植物与分布",
@@ -46,6 +46,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道中的长醋线菌",
+   "heading_en": "Acetonema longum in the gut",
+   "heading_es": "Acetonema longum en el intestino",
+   "paragraphs": [
+    {
+     "text": "长醋线菌（Acetonema longum）分离自西部翅白蚁（Pterotermes occidentis）的肠道，是一种以 H₂/CO₂ 为底物产乙酸的细菌（程冬保、杨兆芬 2014）。",
+     "text_en": "Acetonema longum was isolated from the gut of Pterotermes occidentis and is an acetogen that uses H₂/CO₂ as substrate (Cheng & Yang 2014).",
+     "text_es": "Acetonema longum se aisló del intestino de Pterotermes occidentis y es una bacteria acetógena que utiliza H₂/CO₂ como sustrato (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "湿木白蚁属的成员",
+   "heading_en": "A member of the damp-wood genus",
+   "heading_es": "Un miembro del género de madera húmeda",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》把西部翅白蚁（Pterotermes occidentis）列为翅白蚁属（Pterotermes）的代表种之一，属内种类栖于潮湿木材；产乙酸菌的分离记录正是从这一木食性肠道环境中得到的。",
+     "text_en": "The book treats Pterotermes occidentis as one of the representative species of Pterotermes, whose members live in damp wood; the acetogen was isolated precisely from this wood-feeding gut environment (Cheng & Yang 2014).",
+     "text_es": "La obra considera a Pterotermes occidentis una de las especies representativas de Pterotermes, cuyos miembros viven en madera húmeda; la bacteria acetógena se aisló precisamente de este entorno intestinal xilófago (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -53,6 +83,11 @@
    "id": "S0400",
    "citation": "Nutting, W. L. 1966. Distribution and biology of the primitive dry-wood termite Pterotermes occidentis (Walker) (Kalotermitidae). Psyche 73: 165–179.",
    "url": "https://doi.org/10.1155/1966/20139"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

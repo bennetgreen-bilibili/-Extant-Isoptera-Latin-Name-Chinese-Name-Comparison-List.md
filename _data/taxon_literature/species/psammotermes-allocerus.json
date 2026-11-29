@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "分布间断与林波波河流域的连接",
@@ -23,6 +23,36 @@
      "text_es": "Surgió así un problema de distribución: no se conocía ningún enlace entre el área árida occidental (provincia del Cabo, África del Sudoeste y el Protectorado de Bechuanalandia) y un núcleo aislado en el este subtropical húmedo, en el Sandveld del distrito de Ubombo, en el norte de Zululandia. Coaton registró la especie en el Sandveld cerca de Vetfontein, en el distrito de Soutpansberg de la cuenca del Limpopo, y en el Sandveld del sistema del Karoo cerca de Wambia, en el norte del Parque Nacional Kruger, y, junto con ejemplares de la isla Inhaka, en Lourenço Marques, y del Sandveld del distrito de Ingwavuma, en el norte de Zululandia, concluyó que el área árida occidental se enlaza con la húmeda oriental a través del Sandveld de la cuenca del Limpopo en el norte del Transvaal, y que las arenas del sistema del Karoo forman un corredor a lo largo de las montañas Lebombo."
     }
    ]
+  },
+  {
+   "heading": "南部非洲干旱西部的建筑危害",
+   "heading_en": "Damage to buildings in the arid west of southern Africa",
+   "heading_es": "Daños en edificios del oeste árido del sur de África",
+   "paragraphs": [
+    {
+     "text": "奇白沙白蚁（Psammotermes allocerus）在南部非洲干旱的西部广泛分布，定期进入建筑危害，造成木材的严重毁坏（程冬保、杨兆芬 2014）。",
+     "text_en": "Psammotermes allocerus is widespread in the arid west of southern Africa and attacks buildings at regular intervals, causing severe destruction of timber (Cheng & Yang 2014).",
+     "text_es": "Psammotermes allocerus está ampliamente distribuida en el oeste árido del sur de África y ataca los edificios con regularidad, causando una destrucción grave de la madera (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "沙白蚁属的干旱适应",
+   "heading_en": "Arid-land adaptation in Psammotermes",
+   "heading_es": "Adaptación a la aridez en Psammotermes",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》把这一危害归在沙白蚁属（Psammotermes）名下，中文正名奇白沙白蚁与属名同源；属内种类的记录集中在非洲与中东的干旱地带，其取食与筑巢都在缺水环境中完成。",
+     "text_en": "The book places this damage under Psammotermes, whose Chinese genus name is echoed in the species name Qiba sand termite; records of the genus concentrate in the arid belt of Africa and the Middle East, where both feeding and nesting proceed under water shortage (Cheng & Yang 2014).",
+     "text_es": "La obra sitúa este daño bajo Psammotermes, cuyo nombre genérico chino se refleja en el nombre específico; los registros del género se concentran en la franja árida de África y Oriente Medio, donde tanto la alimentación como la construcción del nido ocurren en condiciones de escasez de agua (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +60,11 @@
    "id": "S0336",
    "citation": "Coaton, W. G. H. 1962. Survey of the termites of the Kruger National Park (including diagnosis of Fulleritermes gen. nov.: Nasutitermitinae). Koedoe 5(1).",
    "url": "https://doi.org/10.4102/koedoe.v5i1.842"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

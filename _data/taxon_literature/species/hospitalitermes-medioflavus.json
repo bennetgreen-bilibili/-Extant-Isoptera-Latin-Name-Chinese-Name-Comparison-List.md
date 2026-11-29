@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "觅食品级与性别判定",
@@ -23,6 +23,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "工蚁三型与性别分工",
+   "heading_en": "Three worker types and their sexes",
+   "heading_es": "Tres tipos de obreras y sus sexos",
+   "paragraphs": [
+    {
+     "text": "中黄须白蚁（Hospitalitermes medioflavus）具大、中、小 3 型工蚁和 1 型兵蚁，小工蚁全为雄性，中工蚁、大工蚁全为雌性，兵蚁（含前兵蚁）全为雄性；头宽呈 3 个峰，分别对应 1 龄幼蚁与两型不同性别的 2 龄幼蚁。分工上，大工蚁只负责运输、小工蚁只负责嚼食、中工蚁兼二者，兵蚁负责侦察和防卫；小工蚁可经前兵蚁阶段成为兵蚁，中工蚁可发育成大工蚁（Miura and Matsumoto, 1995, 1998a；程冬保、杨兆芬 2014）。",
+     "text_en": "Hospitalitermes medioflavus has three worker types — large, medium and small — and a single soldier type: small workers are all male, medium and large workers all female, and soldiers, presoldiers included, all male; head width shows three peaks corresponding to first-instar nymphs and to second-instar nymphs of the two sexes. Large workers only transport, small workers only chew, medium workers do both, and soldiers scout and defend; small workers can become soldiers through a presoldier stage and medium workers can develop into large workers (Miura and Matsumoto, 1995, 1998a; Cheng & Yang 2014).",
+     "text_es": "Hospitalitermes medioflavus tiene tres tipos de obreras —grandes, medianas y pequeñas— y un solo tipo de soldado: las pequeñas son todas machos, las medianas y grandes todas hembras, y los soldados, presoldados incluidos, todos machos; la anchura de la cabeza muestra tres picos correspondientes a ninfas de primer estadio y a ninfas de segundo estadio de los dos sexos. Las grandes solo transportan, las pequeñas solo mastican, las medianas hacen ambas cosas y los soldados exploran y defienden; las pequeñas pueden convertirse en soldados pasando por presoldado y las medianas pueden desarrollarse como grandes (Miura y Matsumoto, 1995, 1998a; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "中黄须白蚁（Hospitalitermes medioflavus）1 龄幼蚁触角 12 节、2 龄幼蚁 14 节，各类工蚁均为 15 节，前兵蚁与兵蚁 14 节；兵蚁触角节较幼蚁、工蚁的长，基部尤其明显。",
+     "text_en": "First-instar nymphs of Hospitalitermes medioflavus have 12 antennal segments and second-instar nymphs 14, all worker types 15, and presoldiers and soldiers 14; the antennal segments of soldiers are longer than those of nymphs and workers, especially at the base.",
+     "text_es": "Las ninfas de primer estadio de Hospitalitermes medioflavus tienen 12 segmentos antenales y las de segundo 14, todos los tipos de obreras 15, y los presoldados y soldados 14; los segmentos antenales de los soldados son más largos que los de ninfas y obreras, sobre todo en la base.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +53,13 @@
    "id": "S0380",
    "citation": "Miura, T.; Roisin, Y.; Matsumoto, T. 1998. Developmental pathways and polyethism of neuter castes in the processional nasute termite Hospitalitermes medioflavus (Isoptera: Termitidae). Zoological Science.",
    "url": "https://doi.org/10.2108/zsj.15.843"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Miura T, Matsumoto T. 1995. Worker polymorphism and division of labor in the foraging behavior of the black marching termite Hospitalitermes mediqflavus, on Borneo Island. Naturwissenschaften, 82: 564-567"
  ]
 }

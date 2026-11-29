@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "高等白蚁中的兼性孤雌生殖",
@@ -46,6 +46,21 @@
      "text_es": "Según el resumen, el género nuevo no se justificó solo por caracteres morfológicos de soldados, obreras y alados, sino también por el comportamiento defensivo de los soldados: el de los soldados de <i>Embiratermes</i> difiere del de los de <i>Armitermes</i>."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Fontes（1985）的研究，生白蚁属（Embiratermes）记载 14 种，仅见于新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Fontes (1985) cited in that book, Embiratermes is a Neotropical genus with 14 species (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Fontes (1985) citado en esa obra, Embiratermes es un género neotropical con 14 especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -58,6 +73,13 @@
    "id": "S0387",
    "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical Region (Isoptera, Termitidae). Revista Brasileira de Zoologia.",
    "url": "https://doi.org/10.1590/s0101-81751985000100002"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Fontes 1985"
  ]
 }

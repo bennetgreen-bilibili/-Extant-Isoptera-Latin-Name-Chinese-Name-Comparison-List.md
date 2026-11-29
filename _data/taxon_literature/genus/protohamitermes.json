@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "始钩白蚁属（Protohamitermes）是 Holmgren 1912 年命名的单型属，唯一一种为球头始钩白蚁（Protohamitermes globiceps），栖息于马来西亚沙捞越的热带雨林；该属没有兵蚁品级，东洋区无兵蚁的白蚁仅 2 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Protohamitermes was established by Holmgren in 1912 with a single species, Protohamitermes globiceps, which lives in the tropical rainforests of Sarawak, Malaysia; the genus has no soldier caste and is one of the two soldierless termites of the Oriental region (Cheng & Yang 2014).",
+     "text_es": "Protohamitermes fue establecido por Holmgren en 1912 con una sola especie, Protohamitermes globiceps, que vive en las selvas tropicales de Sarawak, Malasia; el género carece de casta de soldados y es una de las dos termitas sin soldados de la región oriental (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

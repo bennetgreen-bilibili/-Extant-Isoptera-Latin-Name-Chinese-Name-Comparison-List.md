@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "肠道细菌区系的克隆分析",
@@ -15,6 +15,130 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "内源纤维素酶的发现与基因",
+   "heading_en": "Discovery and genes of endogenous cellulases",
+   "heading_es": "Descubrimiento y genes de las celulasas endógenas",
+   "paragraphs": [
+    {
+     "text": "据 Yamaoka 和 Nagatani（1975）的酶学工作，栖北散白蚁（Reticulitermes speratus）的唾腺中检出内源性羧甲基纤维素水解酶活性，即内切-1,4-葡聚糖酶；首个被测序的白蚁纤维素酶基因 RsEG 正取自该种，其推导氨基酸序列与糖基水解酶家族 9 的催化域高度相似。",
+     "text_en": "According to the enzymatic work of Yamaoka and Nagatani (1975) cited in Cheng and Yang (2014), endo-1,4-glucanase activity, assayed as carboxymethylcellulose hydrolysis, occurs in the salivary glands of Reticulitermes speratus; the first termite cellulase gene sequenced, RsEG, came from this species, and its deduced amino acid sequence closely resembles the catalytic domain of glycoside hydrolase family 9.",
+     "text_es": "Según el trabajo enzimático de Yamaoka y Nagatani (1975) citado en Cheng y Yang (2014), en las glándulas salivales de Reticulitermes speratus hay actividad endo-1,4-glucanasa, medida como hidrólisis de carboximetilcelulosa; el primer gen de celulasa de termita secuenciado, RsEG, procede de esta especie y su secuencia de aminoácidos deducida se asemeja mucho al dominio catalítico de la familia 9 de glicósido hidrolasas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "从栖北散白蚁（Reticulitermes speratus）头部提取的 DNA 经 Southern 印迹和 PCR 证实，编码该内切葡聚糖酶的基因含典型真核内含子，属于白蚁自身的基因而非共生微生物的基因。",
+     "text_en": "DNA extracted from the heads of Reticulitermes speratus, examined by Southern blotting and PCR, showed that the endoglucanase gene contains typical eukaryotic introns and is therefore a termite gene rather than one of a symbiotic microorganism.",
+     "text_es": "El ADN extraído de las cabezas de Reticulitermes speratus, examinado por Southern blot y PCR, mostró que el gen de la endoglucanasa contiene intrones eucariotas típicos y es por tanto un gen de la termita y no de un microorganismo simbionte.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》表 11.2 载明栖北散白蚁（Reticulitermes speratus）两种内切葡聚糖酶成分 YEG1、YEG2 的特别活性分别为 73.6 和 83.4 单位每 mg，分子质量 42 和 41 kDa；YEG2 的最大反应速度为 540 单位每 mg。",
+     "text_en": "Table 11.2 of Cheng and Yang (2014) gives the specific activities of the two endoglucanase components YEG1 and YEG2 of Reticulitermes speratus as 73.6 and 83.4 units per mg, with molecular masses of 42 and 41 kDa; the maximum reaction rate of YEG2 is 540 units per mg.",
+     "text_es": "La tabla 11.2 de Cheng y Yang (2014) da las actividades específicas de los dos componentes de endoglucanasa YEG1 y YEG2 de Reticulitermes speratus como 73,6 y 83,4 unidades por mg, con masas moleculares de 42 y 41 kDa; la velocidad máxima de reacción de YEG2 es de 540 unidades por mg.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "β-葡糖苷酶与鞭毛虫来源的酶",
+   "heading_en": "β-glucosidase and enzymes of flagellate origin",
+   "heading_es": "β-glucosidasa y enzimas de origen flagelado",
+   "paragraphs": [
+    {
+     "text": "Watanabe 等（1997）从栖北散白蚁（Reticulitermes speratus）整虫洗脱出 β-葡糖苷酶，其在气相色谱上的行为不同于后肠抽提的同种酶；白蚁的 β-葡糖苷酶均属糖基水解酶家族 1（程冬保、杨兆芬 2014）。",
+     "text_en": "Watanabe et al. (1997) washed β-glucosidase from whole Reticulitermes speratus that behaved differently on gas chromatography from the same enzyme extracted from the hindgut; termite β-glucosidases all belong to glycoside hydrolase family 1.",
+     "text_es": "Watanabe et al. (1997) extrajeron una β-glucosidasa de termitas completas de Reticulitermes speratus que se comportaba de manera distinta en cromatografía de gases que la misma enzima extraída del intestino posterior; todas las β-glucosidasas de termitas pertenecen a la familia 1 de glicósido hidrolasas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "Ohtoko 等（2000）首次从栖北散白蚁（Reticulitermes speratus）肠道鞭毛虫中分离出糖基水解酶家族 45 的纤维素酶基因，部分酶来自超鞭毛虫（Teranympha mirabilis） 与敏捷披发虫（Trichonympha agilis）；同一批工作还在台湾乳白蚁（Coptotermes formosanus）和达尔文澳白蚁（Mastotermes darwiniensis）的后肠鞭毛虫中检出兼具外切纤维二糖水解酶与内切葡聚糖酶特征的酶。",
+     "text_en": "Ohtoko et al. (2000) first isolated glycoside hydrolase family 45 cellulase genes from gut flagellates of Reticulitermes speratus, some of them from the hypermastigote Teranympha mirabilis and from Trichonympha agilis; Cheng and Yang (2014) detected enzymes with both exocellobiohydrolase and endoglucanase characteristics in hindgut flagellates of Coptotermes formosanus and Mastotermes darwiniensis.",
+     "text_es": "Ohtoko et al. (2000) aislaron por primera vez genes de celulasa de la familia 45 de glicósido hidrolasas en flagelados intestinales de Reticulitermes speratus, algunos del hipermastigoto Teranympha mirabilis y de Trichonympha agilis; el mismo trabajo detectó enzimas con caracteres a la vez de exocelobiohidrolasa y de endoglucanasa en flagelados del intestino posterior de Coptotermes formosanus y Mastotermes darwiniensis.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "栖北散白蚁（Reticulitermes speratus）大部分内木聚糖酶和 β-木糖苷酶活性出现在后肠前端，选择性去除肠道原生生物后，其水解木聚糖的活性随之丧失（Inoue et al. 1997）；紫外辐射杀死原生生物后，肠内切-1,4-木聚糖酶与 β-木糖苷酶活性也几近消失。",
+     "text_en": "Most endoxylanase and β-xylosidase activity of Reticulitermes speratus occurs in the anterior hindgut, and selective removal of the gut protists abolishes its ability to hydrolyse xylan (Inoue et al. 1997); after ultraviolet radiation killed the protists, the endo-1,4-xylanase and β-xylosidase activities in the gut also nearly disappeared.",
+     "text_es": "La mayor parte de la actividad endoxilanasa y β-xilosidasa de Reticulitermes speratus se localiza en la parte anterior del intestino posterior, y la eliminación selectiva de los protistas intestinales suprime su capacidad de hidrolizar xilano (Inoue et al. 1997); tras matar los protistas con radiación ultravioleta, las actividades endo-1,4-xilanasa y β-xilosidasa del intestino casi desaparecieron también.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "孤雌生殖与蚁后继位",
+   "heading_en": "Parthenogenesis and queen succession",
+   "heading_es": "Partenogénesis y sucesión de la reina",
+   "paragraphs": [
+    {
+     "text": "据 Matsuura 等（2004）的分组饲养试验，栖北散白蚁（Reticulitermes speratus）按单雌、雌雌、雌雄三组饲养 400 天，各组存活群体都有幼蚁、工蚁和兵蚁，2 个雌雌组出现若蚁、1 个雌雌组出现补充型蚁后；雌雌组生存率最高，单雌组明显低于雌雌组和雌雄组，孤雌后代生存率低、发育慢，且全为雌性二倍体，染色体倍数靠端部融合恢复（程冬保、杨兆芬 2014）。",
+     "text_en": "In the group-rearing experiment of Matsuura et al. (2004) cited in Cheng and Yang (2014), colonies of Reticulitermes speratus kept for 400 days as single females, female pairs or female–male pairs all produced young instars, workers and soldiers; two female-pair groups produced alate nymphs and one produced a replacement queen, female pairs survived best and single females clearly worse, and parthenogenetic offspring survived poorly, developed slowly and were all diploid females, the chromosome number being restored by terminal fusion.",
+     "text_es": "En el experimento de cría en grupo de Matsuura et al. (2004) citado en Cheng y Yang (2014), las colonias de Reticulitermes speratus mantenidas 400 días como hembra sola, pareja de hembras o pareja de hembra y macho produjeron todas ninfas, obreras y soldados; dos grupos de hembras produjeron ninfas aladas y uno una reina de sustitución, las parejas de hembras sobrevivieron mejor y las hembras solas claramente peor, y la descendencia partenogenética sobrevivió mal, se desarrolló despacio y fue toda de hembras diploides, con el número cromosómico restaurado por fusión terminal.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种雌雄间没有性染色体，染色体数 2n=42，雄性减数分裂时出现 4 价染色体链（2n=19II+CIV）；室外调查的 123 个栖北散白蚁（Reticulitermes speratus）群体中有 4 个是成熟的孤雌生殖群体。",
+     "text_en": "The species has no sex chromosomes and a chromosome number of 2n=42, males forming a chain of four chromosomes at meiosis (2n=19II+CIV); four of 123 field colonies of Reticulitermes speratus examined were mature parthenogenetic colonies.",
+     "text_es": "La especie carece de cromosomas sexuales y tiene 2n=42, con una cadena de cuatro cromosomas en la meiosis masculina (2n=19II+CIV); cuatro de 123 colonias de campo de Reticulitermes speratus examinadas eran colonias partenogenéticas maduras.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "日本 5 地 30 个栖北散白蚁（Reticulitermes speratus）巢中，29 巢的原始蚁后被次级蚁后替代，另 1 巢原始蚁后与 128 头次级蚁后共存；30 巢共 1660 头次级蚁后，全部为若蚁型且是孤雌生殖产物，而工蚁与有翅成虫仍源自两性生殖；21 个种群中有 19 个仍保留原始蚁王。",
+     "text_en": "In 30 nests of Reticulitermes speratus from five localities in Japan, the primary queen had been replaced by secondary queens in 29, while one nest held the primary queen together with 128 secondary queens; the 30 nests contained 1660 secondary queens, all nymphoid and all of parthenogenetic origin, whereas workers and alates still came from sexual reproduction, and 19 of 21 populations retained their primary king.",
+     "text_es": "En 30 nidos de Reticulitermes speratus de cinco localidades de Japón, la reina primaria había sido sustituida por reinas secundarias en 29, mientras que un nido mantenía a la reina primaria junto a 128 reinas secundarias; los 30 nidos contenían 1660 reinas secundarias, todas ninfoides y de origen partenogenético, mientras que obreras y alados seguían procediendo de reproducción sexual, y 19 de 21 poblaciones conservaban su rey primario.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "群体融合、害虫地位与利用",
+   "heading_en": "Colony fusion, pest status and uses",
+   "heading_es": "Fusión de colonias, condición de plaga y usos",
+   "paragraphs": [
+    {
+     "text": "融合试验显示，迁入群体的若蚁比例高于主群体时，主群体攻击并杀死迁入的工蚁，其存活率低于 20%；若蚁比例低于主群体时，迁入工蚁的存活率接近 70%，说明若蚁比例是决定合群成败的关键。",
+     "text_en": "In fusion experiments, when the incoming group had a higher proportion of nymphs than the host colony, the host attacked and killed the incoming workers and their survival fell below 20 %; when the proportion was lower, survival of incoming workers approached 70 %, so the nymph ratio decides whether fusion succeeds.",
+     "text_es": "En los experimentos de fusión, cuando el grupo entrante tenía mayor proporción de ninfas que la colonia receptora, esta atacaba y mataba a las obreras entrantes y su supervivencia caía por debajo del 20 %; cuando la proporción era menor, la supervivencia de las obreras entrantes se acercaba al 70 %, de modo que la proporción de ninfas decide el éxito de la fusión.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "日本有 4 科 11 属 21 种白蚁，其中没有筑垄白蚁，危害建筑物的种类为栖北散白蚁（Reticulitermes speratus）、台湾乳白蚁（Coptotermes formosanus）、小楹白蚁和截头堆砂白蚁。",
+     "text_en": "Japan has 21 termite species in 11 genera and four families but no mound builders, and the species damaging buildings are Reticulitermes speratus, Coptotermes formosanus and two drywood termites known in Chinese as the Xiaoying and Jietou species.",
+     "text_es": "Japón tiene 21 especies de termitas en 11 géneros y cuatro familias, pero ninguna constructora de montículos, y las especies que dañan edificios son Reticulitermes speratus, Coptotermes formosanus y dos termitas de madera seca llamadas en chino Xiaoying y Jietou.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "尹红等（2007）报道北细辛乙醇提取物对栖北散白蚁（Reticulitermes speratus）有良好的触杀作用，活性物质为细辛脂素（Asarinin）；《白蚁学》还记载，从该种肠道分离的红城红球菌（Rhodococcus erythropolis）能降解多氯联苯。",
+     "text_en": "Yin et al. (2007) reported that an ethanol extract of Asarum heterotropoides has a good contact effect on Reticulitermes speratus, the active substance being asarinin; Cheng and Yang (2014) further records that Rhodococcus erythropolis isolated from the gut of this termite degrades polychlorinated biphenyls.",
+     "text_es": "Yin et al. (2007) comunicaron que el extracto etanólico de Asarum heterotropoides tiene un buen efecto de contacto sobre Reticulitermes speratus, siendo el principio activo la asarinina; Cheng y Yang (2014) registra además que Rhodococcus erythropolis, aislada del intestino de esta termita, degrada bifenilos policlorados.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +146,15 @@
    "id": "S0365",
    "citation": "Ohkuma, M.; Kudo, T. 1996. Phylogenetic diversity of the intestinal bacterial community in the termite Reticulitermes speratus. Applied and Environmental Microbiology.",
    "url": "https://doi.org/10.1128/aem.62.2.461-468.1996"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Nagatani 1975",
+  "Inoue T, Murashima K, Azuma J I, et al, 1997. Cellulose and xylan utilisation in the lower termite Reticulitermes speratus. Journal Insect Physiology, 43(3): 235-242",
+  "尹红等 2007"
  ]
 }

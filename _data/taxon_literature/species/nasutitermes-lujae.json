@@ -1,0 +1,56 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "后肠与木聚糖分解",
+   "heading_en": "Hindgut and xylan breakdown",
+   "heading_es": "Intestino posterior y degradación del xilano",
+   "paragraphs": [
+    {
+     "text": "高等白蚁的后肠中无原生动物，如沃克象白蚁（Nasutitermes walkeri）与卢哈象白蚁（Nasutitermes lujae），其分解木聚糖的活性可能来自细菌（Chararas 与 Noirot，1988；程冬保、杨兆芬 2014）。",
+     "text_en": "Higher termites have no protozoa in the hindgut, as in Nasutitermes walkeri and Nasutitermes lujae, and their xylan-degrading activity may come from bacteria (Chararas and Noirot, 1988; Cheng & Yang 2014).",
+     "text_es": "Las termitas superiores carecen de protozoos en el intestino posterior, como en Nasutitermes walkeri y Nasutitermes lujae, y su actividad degradadora de xilano puede proceder de bacterias (Chararas y Noirot, 1988; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁信息素",
+   "heading_en": "Soldier pheromone",
+   "heading_es": "Feromona de los soldados",
+   "paragraphs": [
+    {
+     "text": "品级调节资料显示，卢哈象白蚁（Nasutitermes lujae）兵蚁额腺分泌的信息素能抑制新兵蚁分化，且这种抑制须以直接接触幼蚁为前提（程冬保、杨兆芬 2014）。",
+     "text_en": "Caste-regulation data compiled in Cheng and Yang (2014) show that the pheromone from the frontal gland of soldiers of Nasutitermes lujae inhibits the differentiation of new soldiers, and that the inhibition requires direct contact with the larvae.",
+     "text_es": "Los datos de regulación de castas recopilados en Cheng y Yang (2014) muestran que la feromona de la glándula frontal de los soldados de Nasutitermes lujae inhibe la diferenciación de nuevos soldados, y que esa inhibición exige contacto directo con las larvas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道中的厌氧新种",
+   "heading_en": "An anaerobic species from the gut",
+   "heading_es": "Una especie anaerobia del intestino",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》汇总的细菌分离记录显示，从卢哈象白蚁（Nasutitermes lujae）肠道中分离出白蚁芽孢杆菌（Sporobacter termitidis），为一厌氧新种。",
+     "text_en": "Bacterial isolation records compiled there describe Sporobacter termitidis, an anaerobic species newly isolated from the gut of Nasutitermes lujae (Cheng & Yang 2014).",
+     "text_es": "Los registros de aislamiento bacteriano recopilados allí describen Sporobacter termitidis, una especie anaerobia aislada del intestino de Nasutitermes lujae (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

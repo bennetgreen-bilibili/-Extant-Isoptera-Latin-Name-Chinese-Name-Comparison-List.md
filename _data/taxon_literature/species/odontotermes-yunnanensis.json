@@ -1,0 +1,56 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "土坟状蚁丘",
+   "heading_en": "Tomb-shaped mounds",
+   "heading_es": "Montículos en forma de tumba",
+   "paragraphs": [
+    {
+     "text": "云南土白蚁（Odontotermes yunnanensis）的蚁巢形似土坟，地表以上的土堤可高达 3 m（程冬保、杨兆芬 2014）。",
+     "text_en": "The nest of Odontotermes yunnanensis resembles a burial mound, its earthen turret rising up to 3 m above the ground (Cheng & Yang 2014).",
+     "text_es": "El nido de Odontotermes yunnanensis semeja una tumba y su torrecilla de tierra alcanza hasta 3 m sobre el suelo (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "堤坝上的同域危害",
+   "heading_en": "Co-occurring damage on dams",
+   "heading_es": "Daño conjunto en presas",
+   "paragraphs": [
+    {
+     "text": "云南土白蚁（Odontotermes yunnanensis）的种加词取自产地云南；《白蚁学》在土栖白蚁危害水利工程的段落里，把它与黑翅土白蚁（Odontotermes formosanus）、海南土白蚁（Odontotermes hainanensis）和黄翅大白蚁一同列出，四者都在中国的土质堤坝上筑巢，蚁道横穿坝体后引发管涌与跌窝。",
+     "text_en": "The epithet of Odontotermes yunnanensis comes from Yunnan, the province of its range; in the section on soil-dwelling termites damaging waterworks Cheng and Yang (2014) lists it with Odontotermes formosanus, Odontotermes hainanensis and Macrotermes barneyi, all four nesting in earth dams in China, where galleries crossing the dam body lead to piping and collapse.",
+     "text_es": "El epíteto de Odontotermes yunnanensis procede de Yunnan, la provincia de su área; en el apartado sobre termitas del suelo que dañan obras hidráulicas Cheng y Yang (2014) lo enumera junto a Odontotermes formosanus, Odontotermes hainanensis y Macrotermes barneyi, las cuatro nidificando en presas de tierra de China, donde las galerías que cruzan el cuerpo de la presa provocan sifonamiento y hundimientos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道菌群组成",
+   "heading_en": "Gut bacterial composition",
+   "heading_es": "Composición bacteriana del intestino",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的 16S rDNA 测序结果，云南土白蚁（Odontotermes yunnanensis）肠道菌群中厚壁菌门占 38%、拟杆菌门 26.7%、变形菌门 11.8%、螺旋体门 8%，其余门类合计不足 16%。",
+     "text_en": "According to the 16S rDNA results compiled in Cheng and Yang (2014), the gut community of Odontotermes yunnanensis is 38 % Firmicutes, 26.7 % Bacteroidetes, 11.8 % Proteobacteria and 8 % Spirochaetes, the remaining phyla together making up less than 16 %.",
+     "text_es": "Según los resultados de 16S rDNA recopilados en Cheng y Yang (2014), la comunidad intestinal de Odontotermes yunnanensis está formada por un 38 % de Firmicutes, un 26,7 % de Bacteroidetes, un 11,8 % de Proteobacteria y un 8 % de Spirochaetes, y los demás filos juntos suman menos del 16 %.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "直白蚁属（Orthotermes）仅 2 种，属名以希腊语「直」的 ortho- 构成，由 Silvestri 于 1914 年命名（程冬保、杨兆芬 2014）。",
+     "text_en": "Orthotermes was named by Silvestri in 1914, the name built on the Greek ortho-, straight; the genus contains 2 species (Cheng & Yang 2014).",
+     "text_es": "Orthotermes fue nombrado por Silvestri en 1914, con un nombre formado sobre el griego ortho-, «recto»; el género contiene 2 especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

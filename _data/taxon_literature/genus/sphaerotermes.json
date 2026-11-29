@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "埃及巢迹化石与现生巢的比较",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "圆球白蚁属（Sphaerotermes）为 Holmgren 1912 年建立的单型属，仅 1 种；因球白蚁属（Globitermes）之名已先占用，其中文名取「圆球」相区别（程冬保、杨兆芬 2014）。",
+     "text_en": "Sphaerotermes was established by Holmgren in 1912 and contains a single species; because the name Globitermes was already in use, the Chinese name of this genus takes “round-ball” to distinguish it (Cheng & Yang 2014).",
+     "text_es": "Sphaerotermes fue establecido por Holmgren en 1912 y contiene una sola especie; como el nombre Globitermes ya estaba en uso, el nombre chino de este género adopta «bola redonda» para distinguirlo (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0151",
    "citation": "Genise, J. F.; Bown, T. M. 1994. New trace fossils of termites (Insecta: Isoptera) from the late Eocene-early Miocene of Egypt, and the reconstruction of ancient isopteran social behavior. Ichnos.",
    "url": "https://doi.org/10.1080/10420949409386386"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

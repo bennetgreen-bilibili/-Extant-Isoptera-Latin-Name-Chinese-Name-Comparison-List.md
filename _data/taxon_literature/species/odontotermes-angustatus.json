@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "有翅成虫的飞行距离",
+   "heading_en": "Flight distance of alates",
+   "heading_es": "Distancia de vuelo de los alados",
+   "paragraphs": [
+    {
+     "text": "细窄土白蚁（Odontotermes angustatus）的有翅成虫可飞行 800 m 以上（程冬保、杨兆芬 2014）。",
+     "text_en": "Alates of Odontotermes angustatus can fly more than 800 m (Cheng & Yang 2014).",
+     "text_es": "Los alados de Odontotermes angustatus pueden volar más de 800 m (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

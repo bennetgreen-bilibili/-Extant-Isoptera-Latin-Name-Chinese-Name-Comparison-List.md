@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "蚁巢形态",
+   "heading_en": "Nest architecture",
+   "heading_es": "Arquitectura del nido",
+   "paragraphs": [
+    {
+     "text": "喉头尖白蚁（Apicotermes gurgulifex）的蚁巢为椭圆形，高约 20 cm，外壁凸起的环带上开有小孔，用于巢内通风（程冬保、杨兆芬 2014）。",
+     "text_en": "The nest of Apicotermes gurgulifex is oval and about 20 cm high, and the raised bands on its outer wall bear small pores that ventilate the interior (Cheng & Yang 2014).",
+     "text_es": "El nido de Apicotermes gurgulifex es ovalado y mide unos 20 cm de alto, y las bandas elevadas de su pared externa presentan poros pequeños que ventilan el interior (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

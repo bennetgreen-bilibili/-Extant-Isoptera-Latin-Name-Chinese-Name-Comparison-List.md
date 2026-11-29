@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属级组成：散白蚁属旧名 Reticulitermes santonensis 的异名化",
@@ -100,6 +100,176 @@
      "text_es": "En Norteamérica, Reticulitermes flavipes es la especie de mayor distribución, desde el este de Norteamérica hacia el norte hasta Ontario, Canadá, y hacia el sur hasta Key Largo, Florida; la composición de especies de la costa del Pacífico y de la región intermontana occidental es distinta."
     }
    ]
+  },
+  {
+   "heading": "生殖系统",
+   "heading_en": "Reproductive system",
+   "heading_es": "Sistema reproductor",
+   "paragraphs": [
+    {
+     "text": "散白蚁属（Reticulitermes）蚁后的卵巢管为 30~79 根，精巢每侧有 7~9 个精巢叶（暗黑散白蚁 Reticulitermes lucifugus 为 8~9 个，西部散白蚁 Reticulitermes hesperus 为 7~9 个），每叶由 6 个精巢小管复合而成（程冬保、杨兆芬 2014）。",
+     "text_en": "The queen of Reticulitermes has 30–79 ovarioles, and each testis has 7–9 follicles (8–9 in Reticulitermes lucifugus and 7–9 in Reticulitermes hesperus), each follicle built from six testicular tubules (Cheng & Yang 2014).",
+     "text_es": "La reina de Reticulitermes tiene 30–79 ovariolas, y cada testículo presenta 7–9 folículos (8–9 en Reticulitermes lucifugus y 7–9 en Reticulitermes hesperus), cada folículo formado por seis túbulos testiculares (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属蚁王或有翅成虫有一对长管状、卷曲的性附腺，为低等白蚁雄性特有的结构；受精囊则是伸向背方并反弯的指状管。",
+     "text_en": "Kings or alates of the genus possess a pair of long, coiled sexual accessory glands, structures peculiar to males of lower termites; the spermatheca is a finger-like tube that extends dorsally and bends back.",
+     "text_es": "Los reyes o alados del género poseen un par de glándulas sexuales accesorias largas y enrolladas, estructuras propias de los machos de termitas inferiores; la espermateca es un tubo digitiforme que se extiende dorsalmente y se curva hacia atrás.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "唾腺蛋白与卵识别",
+   "heading_en": "Salivary proteins and egg recognition",
+   "heading_es": "Proteínas salivales y reconocimiento de huevos",
+   "paragraphs": [
+    {
+     "text": "散白蚁属唾腺产生的蛋白质含溶菌酶与 β-葡糖苷酶，二者协同作用时可出现在蚁卵表面，作为蚁卵识别信息素；这是首次在社会性昆虫中鉴定出的蛋白质信息素（Matsuura et al. 2007, 2009；程冬保、杨兆芬 2014）。",
+     "text_en": "Proteins from the salivary glands of Reticulitermes include lysozyme and β-glucosidase, which together can appear on the egg surface and act as an egg-recognition pheromone; this was the first protein pheromone identified in a social insect (Matsuura et al. 2007, 2009; Cheng & Yang 2014).",
+     "text_es": "Las proteínas de las glándulas salivales de Reticulitermes incluyen lisozima y β-glucosidasa, que juntas pueden aparecer en la superficie del huevo y actuar como feromona de reconocimiento de huevos; fue la primera feromona proteica identificada en un insecto social (Matsuura et al. 2007, 2009; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "除蛋白质信息素外，蚁卵还可依形态被识别，包括卵的大小、形状与表面纹理（Matsuura 2006）；暗黑散白蚁雌雄成虫都没有背板腺。",
+     "text_en": "Besides the protein pheromone, eggs can be recognized by their morphology, including size, shape and surface texture (Matsuura 2006); adults of Reticulitermes lucifugus lack tergal glands in both sexes.",
+     "text_es": "Además de la feromona proteica, los huevos pueden reconocerse por su morfología, incluidos tamaño, forma y textura superficial (Matsuura 2006); los adultos de Reticulitermes lucifugus carecen de glándulas tergales en ambos sexos.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "北美散白蚁（Reticulitermes flavipes）的旧异名桑顿散白蚁（Reticulitermes santonensis）唾腺含糖类、乙醇类、氨基酸类、多肽类、酶类与盐类，其中对苯二酚是促食信息素（Reinhard & Kaib 2001a, 2001b）。",
+     "text_en": "The salivary glands of the old synonym Reticulitermes santonensis of Reticulitermes flavipes contain carbohydrates, alcohols, amino acids, peptides, enzymes and salts, among which hydroquinone acts as a phagostimulatory pheromone (Reinhard & Kaib 2001a, 2001b).",
+     "text_es": "Las glándulas salivales del antiguo sinónimo Reticulitermes santonensis de Reticulitermes flavipes contienen carbohidratos, alcoholes, aminoácidos, péptidos, enzimas y sales, entre los que la hidroquinona actúa como feromona fagoestimulante (Reinhard & Kaib 2001a, 2001b).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "散白蚁属（Reticulitermes）共 138 种，主要分布于东洋区，中国有 111 种；蔡邦华与黄复生曾据上唇、额形与体色将该属分为 3 亚属，这一处理未被《白蚁学》采用。",
+     "text_en": "Reticulitermes contains 138 species, mainly Oriental, with 111 in China; Cai Banghua and Huang Fusheng once divided the genus into three subgenera on the labrum, frons and body colour, a treatment Cheng and Yang (2014) does not adopt.",
+     "text_es": "Reticulitermes reúne 138 especies, en su mayoría orientales, con 111 en China; Cai Banghua y Huang Fusheng dividieron el género en tres subgéneros según el labro, la frente y el color del cuerpo, tratamiento que Cheng y Yang (2014) no adopta.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据欧洲白蚁的区系统计，欧洲最重要的属为散白蚁属（Reticulitermes），有 5 种，即北美散白蚁、暗黑散白蚁、Reticulitermes grassei、Reticulitermes banyulensis 与 Reticulitermes corsicus，广布地中海周围（西班牙、法国、意大利、希腊）和黑海周围（土耳其、罗马尼亚、乌克兰）；法国有 5 种，德国与英国近年有传入。",
+     "text_en": "Citing the European fauna, Cheng and Yang (2014) records Reticulitermes as the most important genus there, with five species — 北美散白蚁, 暗黑散白蚁, Reticulitermes grassei, Reticulitermes banyulensis and Reticulitermes corsicus — widespread around the Mediterranean (Spain, France, Italy, Greece) and the Black Sea (Turkey, Romania, Ukraine); France holds all five, and Germany and Britain have recent introductions.",
+     "text_es": "Citando la fauna europea, Cheng y Yang (2014) registra a Reticulitermes como el género más importante allí, con cinco especies — 北美散白蚁, 暗黑散白蚁, Reticulitermes grassei, Reticulitermes banyulensis y Reticulitermes corsicus — extendidas alrededor del Mediterráneo (España, Francia, Italia, Grecia) y del mar Negro (Turquía, Rumanía, Ucrania); Francia tiene las cinco, y Alemania y Gran Bretaña registran introducciones recientes.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据术语的考订，地下白蚁（subterranean termite）一词曾泛指散白蚁，现多指散白蚁属（Reticulitermes）与乳白蚁属（Coptotermes），二者都属低等白蚁中的鼻白蚁科。",
+     "text_en": "Citing a terminological note, Cheng and Yang (2014) explains that \"subterranean termite\" once referred loosely to reticulitermes and now mostly designates Reticulitermes and Coptotermes, both lower termites of the family Rhinotermitidae.",
+     "text_es": "Citando una nota terminológica, Cheng y Yang (2014) explica que «termita subterránea» designaba antes de forma amplia a las reticulitermes y hoy se aplica sobre todo a Reticulitermes y Coptotermes, ambas termitas inferiores de la familia Rhinotermitidae.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态与发育",
+   "heading_en": "Morphology and development",
+   "heading_es": "Morfología y desarrollo",
+   "paragraphs": [
+    {
+     "text": "据属征记述，散白蚁属（Reticulitermes）大多分布于温带，有翅成虫深棕色、上颚宽，表皮含正十七烷等 7 种碳氢化合物，肠道原生动物比异白蚁属复杂（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing the generic diagnosis, Cheng and Yang (2014) describes Reticulitermes as mostly temperate, with dark brown alates and broad mandibles, a cuticle containing seven hydrocarbons including n-heptadecane, and a more complex gut protozoan fauna than that of Heterotermes.",
+     "text_es": "Citando la diagnosis genérica, Cheng y Yang (2014) describe a Reticulitermes como un género mayormente templado, con alados de color marrón oscuro y mandíbulas anchas, cutícula con siete hidrocarburos entre ellos el n-heptadecano y una fauna de protozoos intestinales más compleja que la de Heterotermes.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Buchli（1958）对散白蚁属两种的发育研究，暗黑散白蚁（Reticulitermes lucifugus）2 龄幼蚁之后分出两条路线：有性路线含 6 个具翅若蚁龄期（N1~N6），无翅路线含多达 9 个工蚁龄期（W1~W9），自然群体中多数兵蚁来自第 4、5 龄工蚁。",
+     "text_en": "Citing Buchli (1958) on two Reticulitermes species, Cheng and Yang (2014) reports that after the second instar 暗黑散白蚁 (Reticulitermes lucifugus) follows two pathways: a sexual one with six winged nymphal instars (N1–N6) and a wingless one with up to nine worker instars (W1–W9), most soldiers in natural colonies arising from the fourth and fifth worker instars.",
+     "text_es": "Citando a Buchli (1958) sobre dos especies de Reticulitermes, Cheng y Yang (2014) refiere que tras el segundo estadio 暗黑散白蚁 (Reticulitermes lucifugus) sigue dos vías: una sexual con seis estadios ninfales alados (N1–N6) y otra áptera con hasta nueve estadios de obrera (W1–W9), y que la mayoría de los soldados en colonias naturales procede de las obreras de cuarto y quinto estadio.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据品级诱导的实验，黄肢散白蚁的工蚁与老熟兵蚁按 2:1 混合饲养，工蚁向前兵蚁的分化率仍达 59%，未见兵蚁抑制分化的现象。",
+     "text_en": "Citing caste-induction experiments, Cheng and Yang (2014) reports that when workers of the yellow-legged species are kept with mature soldiers at a ratio of 2:1, 59% of the workers still differentiate into presoldiers, so no soldier inhibition was observed.",
+     "text_es": "Citando experimentos de inducción de castas, Cheng y Yang (2014) refiere que al mantener obreras de la especie de patas amarillas con soldados maduros en proporción 2:1, el 59 % de las obreras aún se diferenció en presoldados, sin que se observara inhibición por los soldados.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道共生与氢代谢",
+   "heading_en": "Gut symbionts and hydrogen",
+   "heading_es": "Simbiontes intestinales e hidrógeno",
+   "paragraphs": [
+    {
+     "text": "据 Kitade（2004）的研究，散白蚁属（Reticulitermes）与原白蚁属（Hodotermopsis）虽属不同科，共生鞭毛虫区系却很相似，提示二者的祖先之间曾发生水平传递，这也解释了两属均分布于东亚温带、都偏好腐烂原木（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Kitade (2004), Cheng and Yang (2014) notes that Reticulitermes and Hodotermopsis belong to different families yet share a very similar flagellate fauna, implying horizontal transfer between their ancestors and explaining why both are East Asian temperate genera that prefer rotting logs.",
+     "text_es": "Citando a Kitade (2004), Cheng y Yang (2014) señala que Reticulitermes y Hodotermopsis pertenecen a familias distintas pero comparten una fauna de flagelados muy similar, lo que sugiere transferencia horizontal entre sus ancestros y explica que ambos sean géneros templados del este de Asia que prefieren troncos en descomposición.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据肠道微电极的测定，散白蚁属（Reticulitermes）白蚁肠道中央的氢浓度最高，向四周形成陡降的放射状氢梯度；原生生物产生的氢被产甲烷菌、产乙酸菌等迅速消耗，形成「氢壑」以维持发酵。",
+     "text_en": "Citing microelectrode measurements, Cheng and Yang (2014) reports that hydrogen peaks in the centre of the Reticulitermes gut and falls steeply outwards in a radial gradient; the hydrogen produced by the protists is consumed so rapidly by methanogens and acetogens that a \"hydrogen sink\" forms and keeps fermentation running.",
+     "text_es": "Citando mediciones con microelectrodos, Cheng y Yang (2014) registra que el hidrógeno alcanza su máximo en el centro del intestino de Reticulitermes y desciende abruptamente hacia fuera en un gradiente radial; los metanógenos y acetógenos consumen tan rápido el hidrógeno producido por los protistas que se forma un «sumidero de hidrógeno» que mantiene la fermentación.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 2004 年 7 月的序列统计，散白蚁属（Reticulitermes）在基因库中有 511 条肠道共生原核生物的 16S rRNA 序列，其中细菌 496 条、古菌 15 条，为各属之首；被研究的物种为栖北散白蚁与北美散白蚁。",
+     "text_en": "In the July 2004 census, Cheng and Yang (2014) lists 511 16S rRNA sequences of gut prokaryotes for Reticulitermes, 496 bacterial and 15 archaeal, the highest of any genus, from studies of 栖北散白蚁 and 北美散白蚁.",
+     "text_es": "En el censo de julio de 2004, Cheng y Yang (2014) asigna a Reticulitermes 511 secuencias de 16S ARNr de procariotas intestinales, 496 bacterianas y 15 arqueanas, la cifra más alta de cualquier género, procedentes de estudios de 栖北散白蚁 y 北美散白蚁.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "危害与化石",
+   "heading_en": "Damage and fossils",
+   "heading_es": "Daños y fósiles",
+   "paragraphs": [
+    {
+     "text": "据园林树木的危害调查，散白蚁属（Reticulitermes）破坏园林树木的能力较弱、危害率较低，一般取食树皮与生病的树木，主要危害枯竹、枯木、大叶桉等，种群较小不易成灾，有时与黑翅土白蚁、台湾乳白蚁一起危害（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing surveys of damage to amenity trees, Cheng and Yang (2014) finds Reticulitermes a weak and infrequent destroyer there, usually feeding on bark and diseased trees and mainly damaging dead bamboo, dead wood and large-leaved eucalyptus; its colonies are small and seldom become outbreaks, although it sometimes attacks together with 黑翅土白蚁 and 台湾乳白蚁.",
+     "text_es": "Citando estudios de daños en árboles ornamentales, Cheng y Yang (2014) considera a Reticulitermes un destructor débil y poco frecuente en ese ámbito, que suele alimentarse de corteza y de árboles enfermos y daña sobre todo bambú muerto, madera muerta y eucaliptos, con colonias pequeñas que rara vez llegan a plaga, aunque a veces ataca junto con 黑翅土白蚁 y 台湾乳白蚁.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "散白蚁属（Reticulitermes）有 9 种化石；Reticulitermes minimus为波罗的海琥珀化石，体长仅 3.94 mm，是目前发现的最小的白蚁。",
+     "text_en": "Reticulitermes has nine fossil species; 迷你散白蚁 (Reticulitermes minimus) comes from Baltic amber and, at 3.94 mm body length, is the smallest termite known.",
+     "text_es": "Reticulitermes cuenta con nueve especies fósiles; 迷你散白蚁 (Reticulitermes minimus) procede del ámbar báltico y, con 3,94 mm de longitud corporal, es la termita más pequeña conocida.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -132,6 +302,17 @@
    "id": "S0424",
    "citation": "Su N.-Y.; Scheffrahn R. H.; Cabrera B. J. 2001. Native Subterranean Termites: Reticulitermes flavipes (Kollar), Reticulitermes virginicus (Banks), Reticulitermes hageni Banks (Insecta: Isoptera: Rhinotermitidae). EENY-212/IN369.",
    "doi": "10.32473/edis-in369-2001"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Matsuura K, Tamura T, Kobayashi N, et al. 2007. The antibacterial protein lysozyme identified as the termite egg recognition pheromone. PLoS One, 8: 1-9；Matsuura K, Yashiro T, Shimizu K, et al. 2009. Cuckoo fungus mimics tennite eggs by producing the cellulose-digesting enzyme 0- glucosidase. Current Biology, 19: 30-36",
+  "Matsuura K. 2006. Termite-egg mimicry by a sclerotium-forming fungus.",
+  "Reinhard J, Kaib M. 2001a. Thin layer chromatography assessing feeding stimulation by labial gland secretion compared to synthetic chemicals in the subterranean termite Reticulitermes santonensis.；Reinhard J, Kaib M. 2001b. Food exploitation in termites: indication for a general feeding stimulating signal in labial gland secretion of Isoptera.",
+  "Buchli H R. 1958. L'origine des castes et les potentialitites ontogenetiques des termites europeens du genre Reticulitermes Holmgren.",
+  "Kitade 0.2004. Comparison of symbiotic flagellate faunae between termites and a wood-feeding cockroach of the genus Ciyptocercus. Microbes and Environments, 19: 215-220"
  ]
 }

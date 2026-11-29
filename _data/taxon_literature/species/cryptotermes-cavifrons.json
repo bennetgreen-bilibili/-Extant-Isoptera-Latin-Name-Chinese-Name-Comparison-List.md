@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "肠道共生体的外共生螺旋体",
+   "heading_en": "Ectosymbiotic spirochaetes of a gut symbiont",
+   "heading_es": "Espiroquetas ectosimbiontes de un simbionte intestinal",
+   "paragraphs": [
+    {
+     "text": "凹额堆砂白蚁（Cryptotermes cavifrons）肠道内的 Caduceia versatilis 带有成束的外共生螺旋体，此外还与互养菌门细菌共生，形成层次分明的共生组合（程冬保、杨兆芬 2014）。",
+     "text_en": "Caduceia versatilis in the gut of Cryptotermes cavifrons carries bundles of ectosymbiotic spirochaetes on its surface and is in addition associated with bacteria of the phylum Synergistetes, forming a distinctly layered symbiotic assemblage (Cheng & Yang 2014).",
+     "text_es": "Caduceia versatilis en el intestino de Cryptotermes cavifrons porta haces de espiroquetas ectosimbiontes en su superficie y además se asocia con bacterias del filo Synergistetes, formando un conjunto simbiótico claramente estratificado (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "印度的筑垄危害",
+   "heading_en": "Mound building and damage in India",
+   "heading_es": "Construcción de montículos y daños en la India",
+   "paragraphs": [
+    {
+     "text": "据 Rajagopal（2002）的资料，雷德曼土白蚁（Odontotermes redemanni）是有害的筑垄白蚁之一，在印度危害农作物与房屋木结构（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Rajagopal (2002), Cheng and Yang (2014) lists Odontotermes redemanni among the harmful mound-building termites, damaging crops and the timber of houses in India.",
+     "text_es": "Citando a Rajagopal (2002), Cheng y Yang (2014) incluye a Odontotermes redemanni entre las termitas constructoras de montículos dañinas, que en la India perjudican los cultivos y la madera de las viviendas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类位置",
+   "heading_en": "Taxonomic placement",
+   "heading_es": "Posición taxonómica",
+   "paragraphs": [
+    {
+     "text": "雷德曼土白蚁（Odontotermes redemanni）归入土白蚁属（Odontotermes）；该属在印度次大陆的筑垄种类多在地表堆起土垄，巢体高出周围地面（程冬保、杨兆芬 2014）。",
+     "text_en": "In the Odontotermes material compiled by Cheng and Yang (2014), Odontotermes redemanni belongs to Odontotermes; the mound-building species of this genus on the Indian subcontinent raise earthen mounds above the surrounding ground.",
+     "text_es": "En el material sobre Odontotermes recopilado por Cheng y Yang (2014), Odontotermes redemanni pertenece a Odontotermes; las especies constructoras de montículos de este género en el subcontinente indio elevan montículos de tierra por encima del suelo circundante.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Rajagopal D. 2002. 33 economically important termite species in India. Sociobiology, 40( 1): 33—46"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "兵蚁二型、分布与火烧后存活",
@@ -39,6 +39,59 @@
      "text_es": "Según el resumen, Neoh et al. (2015) hallaron que los géneros que sobreviven en turberas severas tras el fuego incluyen <i>Coptotermes</i>, <i>Schedorhinotermes</i> y <i>Parrhinotermes</i>, y que sus estrategias de supervivencia podrían incluir la fusión de colonias, la estructura reproductiva de la colonia, los nidos satélite y la migración de colonias."
     }
    ]
+  },
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "长鼻白蚁属（Schedorhinotermes）计 34 种，中国占 5 种，东洋区、巴布亚区、澳洲区与非洲区均有分布（程冬保、杨兆芬 2014）。",
+     "text_en": "Schedorhinotermes contains 34 species, five of them in China, ranging over the Oriental, Papuan, Australian and Afrotropical regions (Cheng & Yang 2014).",
+     "text_es": "Schedorhinotermes reúne 34 especies, cinco de ellas en China, y se distribuye por las regiones oriental, papú, australiana y afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级与发育",
+   "heading_en": "Castes and development",
+   "heading_es": "Castas y desarrollo",
+   "paragraphs": [
+    {
+     "text": "据油梨长鼻白蚁的发育研究，其幼蚁第 1 次蜕皮后分出若蚁路线（5 龄，N1~N5）与无翅路线，兵蚁与工蚁几乎全为雌性，雄性工蚁少而体型小；2、3 龄幼蚁分窄头与宽头两型，前者产小型前兵蚁，后者产工蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing developmental work on 油梨长鼻白蚁, Cheng and Yang (2014) reports that after the first larval moult the brood splits into a nymphal pathway (five instars, N1–N5) and a wingless one, soldiers and workers being almost entirely female, with males rare and small among workers; second- and third-instar larvae are of a narrow-headed type giving small presoldiers and a broad-headed type giving workers.",
+     "text_es": "Citando trabajos de desarrollo sobre 油梨长鼻白蚁, Cheng y Yang (2014) refiere que tras la primera muda larval la prole se divide en una vía ninfal (cinco estadios, N1–N5) y otra áptera, con soldados y obreras casi exclusivamente hembras y machos escasos y pequeños entre las obreras; las larvas de segundo y tercer estadio son de cabeza estrecha, que origina presoldados pequeños, o de cabeza ancha, que origina obreras.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据兵蚁品级的比较，白蚁兵蚁可以是两型的，甚至三型的，长鼻白蚁属（Schedorhinotermes）即有三型兵蚁，这种形态多型常与行为多型相关。",
+     "text_en": "Citing comparisons of soldier castes, Cheng and Yang (2014) notes that termite soldiers may be dimorphic or even trimorphic, as in Schedorhinotermes with three soldier types, and that such morphological polymorphism is often coupled with behavioural polymorphism.",
+     "text_es": "Citando comparaciones de castas de soldados, Cheng y Yang (2014) señala que los soldados de las termitas pueden ser dimórficos o incluso trimórficos, como en Schedorhinotermes con tres tipos, y que ese polimorfismo morfológico suele ir unido a un polimorfismo de comportamiento.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "觅食组织",
+   "heading_en": "Foraging organisation",
+   "heading_es": "Organización del forrajeo",
+   "paragraphs": [
+    {
+     "text": "据长鼻白蚁属（Schedorhinotermes）油梨长鼻白蚁的觅食观察，觅食由小兵蚁发起，小兵蚁留下腹板腺信息素踪迹，兵蚁对同类的踪迹更为敏感，负责召集并刺激工蚁建造泥被；两种兵蚁产生两类防卫分泌物（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing foraging observations of 油梨长鼻白蚁, Cheng and Yang (2014) reports that small soldiers initiate foraging and lay sternal-gland pheromone trails, that soldiers are more sensitive to trails of their own kind and recruit and stimulate workers to build shelter tubes, and that the two soldier types produce two kinds of defensive secretion.",
+     "text_es": "Citando observaciones de forrajeo de 油梨长鼻白蚁, Cheng y Yang (2014) refiere que los soldados pequeños inician el forrajeo y dejan rastros de feromona de la glándula esternal, que los soldados son más sensibles a los rastros de sus congéneres y reclutan y estimulan a las obreras para construir galerías de barro, y que los dos tipos de soldados producen dos clases de secreción defensiva.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -56,6 +109,11 @@
    "id": "S0313",
    "citation": "Neoh, K.-B.; Bong, L.-J.; Muhammad, A. A. A.; Itoh, M.; Kozan, O.; Takematsu, Y.; Yoshimura, T. 2015. Understanding the impact of fire on termites in degraded tropical peatlands and the mechanisms for their ecological success: current knowledge and research needs. Ecological Research.",
    "doi": "10.1007/s11284-015-1289-8"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

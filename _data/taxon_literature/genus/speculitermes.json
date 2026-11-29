@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "稀白蚁属（Speculitermes）由 Wasmann 命名于 1902 年，12 个种全部产于东洋区，中国有 1 种；该属具有兵蚁品级（程冬保、杨兆芬 2014）。",
+     "text_en": "Speculitermes was established by Wasmann in 1902 and contains 12 species, all in the Oriental region, one of them in China; the genus has a soldier caste (Cheng & Yang 2014).",
+     "text_es": "Speculitermes fue establecido por Wasmann en 1902 y contiene 12 especies, todas en la región oriental, una de ellas en China; el género posee casta de soldados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

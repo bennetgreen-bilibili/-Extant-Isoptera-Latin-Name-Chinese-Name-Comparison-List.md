@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "小脊突白蚁属（Lophotermes）由 Miller 于 1991 年定名，属名出自希腊语中表示「鸟冠」的词；该属兵蚁头部具结节状突起，但不如脊突白蚁属（Cristatitermes）兵蚁的大；属内 9 种，分布于澳洲区与巴布亚区（程冬保、杨兆芬 2014）。",
+     "text_en": "Lophotermes was named by Miller in 1991 from the Greek word for crest; the soldiers have nodular projections on the head, smaller than those of Cristatitermes. The genus contains 9 species in the Australian and Papuan regions (Cheng & Yang 2014).",
+     "text_es": "Lophotermes fue nombrado por Miller en 1991 a partir del griego «cresta»; los soldados presentan proyecciones nodulares en la cabeza, menores que las de Cristatitermes. El género contiene 9 especies de las regiones australiana y papú (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

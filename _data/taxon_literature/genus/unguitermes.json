@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "爪白蚁属（Unguitermes）为 Sjostedt 1924 年所命名，属内 7 种；ungui- 出自拉丁语，意为「爪、甲、蹄」（程冬保、杨兆芬 2014）。",
+     "text_en": "Unguitermes was established by Sjostedt in 1924 and contains seven species; the element ungui- comes from Latin and means “claw, nail, hoof” (Cheng & Yang 2014).",
+     "text_es": "Unguitermes fue establecido por Sjostedt en 1924 y contiene siete especies; el elemento ungui- procede del latín y significa «garra, uña, pezuña» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

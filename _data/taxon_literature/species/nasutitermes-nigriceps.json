@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "副巢与格斗",
+   "heading_en": "Auxiliary nests and fighting",
+   "heading_es": "Nidos auxiliares y combates",
+   "paragraphs": [
+    {
+     "text": "黑头象白蚁（Nasutitermes nigriceps）与具角象白蚁（Nasutitermes corniger）在树上形成多个副巢，两者接触时的格斗常卷入数千头工蚁和兵蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Nasutitermes nigriceps and Nasutitermes corniger keep several auxiliary nests in trees, and fights where the two meet often draw in thousands of workers and soldiers (Cheng & Yang 2014).",
+     "text_es": "Nasutitermes nigriceps y Nasutitermes corniger mantienen varios nidos auxiliares en los árboles, y los combates cuando ambas se encuentran suelen atraer a miles de obreras y soldados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

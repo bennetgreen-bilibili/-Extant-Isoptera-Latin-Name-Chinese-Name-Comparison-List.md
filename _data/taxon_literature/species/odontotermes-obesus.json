@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "模式产地、分布与经济重要性",
@@ -23,6 +23,36 @@
      "text_es": "Según el resumen, Becker (1962) encontró que, para la madera empleada a la intemperie, <i>Heterotermes</i> y <i>Coptotermes</i> tenían una importancia relativamente baja, mientras que <i>Microtermes</i>, <i>Odontotermes obesus</i> y <i>Microcerotermes</i> merecían mayor atención; hasta 1962, entre las especies conocidas por alimentarse de árboles vivos figuraba <i>Odontotermes obesus</i>."
     }
    ]
+  },
+  {
+   "heading": "一次性分飞",
+   "heading_en": "Single swarming",
+   "heading_es": "Enjambrazón única",
+   "paragraphs": [
+    {
+     "text": "胖身土白蚁（Odontotermes obesus）的分飞类型在《白蚁学》里记为一次性，产地一栏写的是印度；一次性分飞的群体只在同一时段放出一批有翅成虫。",
+     "text_en": "The book records Odontotermes obesus as a single-swarming species with India entered in the range column, a single-swarming colony releasing one batch of alates in a single period (Cheng & Yang 2014).",
+     "text_es": "La obra registra a Odontotermes obesus como especie de enjambrazón única, con la India en la columna de distribución, pues una colonia de este tipo libera una sola tanda de alados en un mismo periodo (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "小麦受害率",
+   "heading_en": "Damage rate on wheat",
+   "heading_es": "Tasa de daño al trigo",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的巴基斯坦田间调查，胖身土白蚁（Odontotermes obesus）对小麦的危害率最高 7.89%，与降雨量、温度呈负相关，与湿度呈正相关；小麦随生长抗蚁能力增强，危害随之减轻。",
+     "text_en": "According to the Pakistani field surveys compiled in Cheng and Yang (2014), Odontotermes obesus damaged up to 7.89 % of wheat, the rate being negatively correlated with rainfall and temperature and positively with humidity; wheat becomes more resistant as it grows and the damage then declines.",
+     "text_es": "Según los estudios de campo paquistaníes recopilados en Cheng y Yang (2014), Odontotermes obesus dañó hasta el 7,89 % del trigo, tasa correlacionada negativamente con la lluvia y la temperatura y positivamente con la humedad; el trigo se vuelve más resistente al crecer y el daño disminuye.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +65,11 @@
    "id": "S0287",
    "citation": "Günther Becker. 1962. Beiträge zur Kenntnis der geographischen Verbreitung und wirtschaftlichen Bedeutung von Termiten in Indien1. Zeitschrift für Angewandte Entomologie.",
    "doi": "10.1111/j.1439-0418.1962.tb04422.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

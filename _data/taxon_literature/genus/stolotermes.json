@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "早中新世新西兰的化石种",
@@ -15,6 +15,29 @@
      "text_es": "Según el resumen de Kaulfuß et al. (2010), un ala anterior fósil procedente de depósitos lacustres del Mioceno temprano de Otago, en la Isla Sur de Nueva Zelanda, muestra que el género <i>Stolotermes</i> ya estaba presente en Nueva Zelanda en el Mioceno temprano: el ejemplar presenta los caracteres diagnósticos de <i>Stolotermes</i>, pero difiere de las especies actuales tanto en tamaño como en venación, y fue descrito como una especie nueva del género con el epíteto kupe (esta especie fósil no figura en el listado del sitio)."
     }
    ]
+  },
+  {
+   "heading": "分布与化石",
+   "heading_en": "Distribution and fossils",
+   "heading_es": "Distribución y fósiles",
+   "paragraphs": [
+    {
+     "text": "胄白蚁属（Stolotermes）共 7 种，6 种产于澳洲区（澳大利亚大陆、塔斯马尼亚岛与新西兰），另 1 种产于非洲区的南非（程冬保、杨兆芬 2014）。",
+     "text_en": "Stolotermes contains seven species: six in the Australian region (mainland Australia, Tasmania and New Zealand) and one in the African region (South Africa; Cheng & Yang 2014).",
+     "text_es": "Stolotermes contiene siete especies: seis en la región australiana (Australia continental, Tasmania y Nueva Zelanda) y una en la región africana (Sudáfrica; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "胄白蚁属（Stolotermes）的化石有 2 种：Stolotermes kupe 产自新西兰早中新世，标本为前翅；Stolotermes amanoi 产自日本本州岛晚中新世，标本为成虫；前者是新西兰发现的第一件白蚁化石。",
+     "text_en": "Stolotermes has two fossil species: Stolotermes kupe from early Miocene deposits of New Zealand, based on a forewing, and Stolotermes amanoi from late Miocene deposits of Honshu, Japan, based on an adult; the former is the first termite fossil found in New Zealand.",
+     "text_es": "Stolotermes tiene dos especies fósiles: Stolotermes kupe, del Mioceno temprano de Nueva Zelanda, basada en un ala anterior, y Stolotermes amanoi, del Mioceno tardío de Honshu, Japón, basada en un adulto; la primera es el primer fósil de termita hallado en Nueva Zelanda.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +45,11 @@
    "id": "S0213",
    "citation": "Kaulfuß, U.; Harris, A. C.; Lee, D. E. 2010. A New Fossil Termite (Isoptera, Stolotermitidae, Stolotermes) from the Early Miocene of Otago, New Zealand. Acta Geologica Sinica - English Edition.",
    "doi": "10.1111/j.1755-6724.2010.00275.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

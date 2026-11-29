@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "奥万博兰白蚁属（Ovambotermes）为 Coaton 于 1971 年所建，《白蚁学》只记 1 种，属名来于非洲地名奥万博兰（Ovamboland）。",
+     "text_en": "Ovambotermes was named by Coaton in 1971 after Ovamboland in Africa; the genus contains 1 species (Cheng & Yang 2014).",
+     "text_es": "Ovambotermes fue nombrado por Coaton en 1971 por Ovamboland, en África; el género contiene 1 especie (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

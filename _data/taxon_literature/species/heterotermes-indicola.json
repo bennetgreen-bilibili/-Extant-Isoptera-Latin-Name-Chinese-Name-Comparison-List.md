@@ -1,0 +1,49 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "肠道硫酸盐还原菌",
+   "heading_en": "Sulphate-reducing bacteria in the gut",
+   "heading_es": "Bacterias reductoras de sulfato en el intestino",
+   "paragraphs": [
+    {
+     "text": "印度异白蚁（Heterotermes indicola）肠道中发现白蚁脱硫弧菌（Desulfovibrio termitidis），该菌从印度异白蚁等多种白蚁的肠道中分离得到；同属的肠道脱硫弧菌（Desulfovibrio intestinalis）则存在于达尔文澳白蚁（Mastotermes darwiniensis）的肠道中，可见脱硫弧菌在白蚁肠道中的宿主并不限于单一类群（程冬保、杨兆芬 2014）。",
+     "text_en": "Desulfovibrio termitidis occurs in the gut of Heterotermes indicola and has been isolated from the guts of this and several other termite species, whereas the congeneric Desulfovibrio intestinalis lives in the gut of Mastotermes darwiniensis, so the sulphate-reducing bacteria of termite guts are not restricted to a single host group (Cheng & Yang 2014).",
+     "text_es": "Desulfovibrio termitidis aparece en el intestino de Heterotermes indicola y se ha aislado del intestino de esta y de otras varias especies de termitas, mientras que el congénere Desulfovibrio intestinalis vive en el intestino de Mastotermes darwiniensis, de modo que las bacterias reductoras de sulfato del intestino de las termitas no se limitan a un solo grupo hospedador (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "补充繁殖蚁与巴基斯坦危害",
+   "heading_en": "Replacement reproductives and damage in Pakistan",
+   "heading_es": "Reproductores de reemplazo y daños en Pakistán",
+   "paragraphs": [
+    {
+     "text": "印度异白蚁（Heterotermes indicola）同时具有若蚁型补充繁殖蚁和职蚁型补充繁殖蚁，两种来源的替代繁殖个体可以在同一群体中出现（程冬保、杨兆芬 2014）。",
+     "text_en": "Heterotermes indicola has both nymph-derived and worker-derived replacement reproductives, so replacements of the two origins can occur in the same colony (Cheng & Yang 2014).",
+     "text_es": "Heterotermes indicola posee reproductores de reemplazo tanto de origen ninfal como de origen obrero, de modo que los reemplazos de ambos orígenes pueden aparecer en la misma colonia (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该国有 11 种有害白蚁，其中对房屋木结构危害最严重的是印度异白蚁（Heterotermes indicola），其次为胖身土白蚁（Odontotermes obesus）、Microtermes obesi 与印巴乳白蚁（Coptotermes heimi）。",
+     "text_en": "Eleven termite species are pests in that country, and the one doing the heaviest damage to timber in buildings is Heterotermes indicola, followed by Odontotermes obesus, Microtermes obesi and Coptotermes heimi.",
+     "text_es": "Once especies de termitas son plagas en el país, y la que causa los daños más graves a la madera de los edificios es Heterotermes indicola, seguida de Odontotermes obesus, Microtermes obesi y Coptotermes heimi.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

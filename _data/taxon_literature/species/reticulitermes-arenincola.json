@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "沙栖散白蚁的异名处理",
+   "heading_en": "Treating arenincola as a synonym",
+   "heading_es": "Tratamiento de arenincola como sinónimo",
+   "paragraphs": [
+    {
+     "text": "据 Ye 等（2004）与 Austin 等（2007）的分子与形态比对，沙栖散白蚁（Reticulitermes arenincola）当时作为独立种描述，现已证实与北美散白蚁（Reticulitermes flavipes）同种，本站现置于北美散白蚁名下（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing the molecular and morphological comparisons of Ye et al. (2004) and Austin et al. (2007), Cheng and Yang (2014) records that Reticulitermes arenincola was originally described as a separate species but is now shown to be conspecific with Reticulitermes flavipes; this site therefore places it under Reticulitermes flavipes.",
+     "text_es": "Citando las comparaciones moleculares y morfológicas de Ye et al. (2004) y Austin et al. (2007), Cheng y Yang (2014) registra que Reticulitermes arenincola se describió como especie independiente pero hoy se demuestra conespecífica de Reticulitermes flavipes; este sitio la sitúa por tanto bajo Reticulitermes flavipes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "沙质生境的种加词",
+   "heading_en": "An epithet for sandy habitats",
+   "heading_es": "Un epíteto para hábitats arenosos",
+   "paragraphs": [
+    {
+     "text": "沙栖散白蚁（Reticulitermes arenincola）的种加词指沙质栖息环境，中文正名即取此意；合并之后这一名称只作为北美散白蚁（Reticulitermes flavipes）的异名保留，不再代表独立的分布区（程冬保、杨兆芬 2014）。",
+     "text_en": "The epithet of Reticulitermes arenincola refers to a sandy habitat, which the Chinese name renders; after the synonymy the name survives only as a synonym of Reticulitermes flavipes and no longer stands for a separate range (Cheng & Yang 2014).",
+     "text_es": "El epíteto de Reticulitermes arenincola alude a un hábitat arenoso, lo que recoge el nombre chino; tras la sinonimia el nombre solo subsiste como sinónimo de Reticulitermes flavipes y ya no representa un área de distribución propia (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

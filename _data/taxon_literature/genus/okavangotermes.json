@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "奥卡万戈白蚁属（Okavangotermes）含 2 种，属名取自博茨瓦纳的奥卡万戈（Okavango）地名，Coaton 于 1971 年建立（程冬保、杨兆芬 2014）。",
+     "text_en": "Okavangotermes was named by Coaton in 1971 after the Okavango region of Botswana; the genus contains 2 species (Cheng & Yang 2014).",
+     "text_es": "Okavangotermes fue nombrado por Coaton en 1971 por la región de Okavango, en Botsuana; el género contiene 2 especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

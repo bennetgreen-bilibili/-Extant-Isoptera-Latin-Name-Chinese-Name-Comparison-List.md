@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "无颚白蚁属（Agnathotermes）合计 2 种；定名人和分布区在书中没有交代（程冬保、杨兆芬 2014）。",
+     "text_en": "Agnathotermes comprises two species in all; the compilation records neither the author of the name nor the range of the genus (Cheng & Yang 2014).",
+     "text_es": "Agnathotermes comprende dos especies en total; Cheng y Yang (2014) no registra ni el autor del nombre ni el área de distribución del género.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

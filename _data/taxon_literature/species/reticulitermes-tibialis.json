@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "双季分飞",
+   "heading_en": "Swarming in two seasons",
+   "heading_es": "Enjambrazón en dos estaciones",
+   "paragraphs": [
+    {
+     "text": "黑胫散白蚁（Reticulitermes tibialis）在美国西部于晚冬或春季分飞，秋季还有一次分飞，一年之内出现两个分飞时段（程冬保、杨兆芬 2014）。",
+     "text_en": "Reticulitermes tibialis swarms in late winter or spring in the western United States and again in autumn, giving two flight periods within a year (Cheng & Yang 2014).",
+     "text_es": "Reticulitermes tibialis enjambra a finales del invierno o en primavera en el oeste de Estados Unidos y de nuevo en otoño, con dos periodos de vuelo en un año (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分飞时间与海拔的联系",
+   "heading_en": "Flight timing tied to elevation",
+   "heading_es": "Momento del vuelo ligado a la altitud",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》指出黑胫散白蚁（Reticulitermes tibialis）的分飞时间与海拔有关，而与降水无关；这一判断把该种的分飞节律同气温随高度的变化联系起来，区别于以降雨触发分飞的其他种类。",
+     "text_en": "The book states that the flight time of Reticulitermes tibialis depends on elevation and not on rainfall, linking its swarming rhythm to the change of temperature with height and setting it apart from species whose flights are triggered by rain (Cheng & Yang 2014).",
+     "text_es": "La obra señala que el momento del vuelo de Reticulitermes tibialis depende de la altitud y no de la lluvia, lo que liga su ritmo de enjambrazón a la variación de la temperatura con la altura y la distingue de las especies cuyo vuelo desencadena la lluvia (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

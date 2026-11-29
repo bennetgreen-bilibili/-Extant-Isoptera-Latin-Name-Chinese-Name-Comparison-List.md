@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "肠道鞭毛虫与跨科转移",
@@ -23,6 +23,90 @@
      "text_es": "Según el resumen, los autores concluyeron que Serritermitidae alberga dos linajes de triconinfos de ramificación profunda pero carece de todos los grupos característicos de los rinotermítidos ancestrales; las comunidades de flagelados intestinales de las termitas inferiores no solo se modelan por la pérdida progresiva mediante herencia vertical, sino también por transferencias horizontales ocasionales entre familias (transfaunación), y erigieron el nuevo género <i>Heliconympha</i> (especie tipo <i>Heliconympha glossotermitis</i>) para el nuevo flagelado."
     }
    ]
+  },
+  {
+   "heading": "上颚与自爆式防御",
+   "heading_en": "Mandibles and explosive defence",
+   "heading_es": "Mandíbulas y defensa explosiva",
+   "paragraphs": [
+    {
+     "text": "齿白蚁科（Serritermitidae）左上颚的缘齿被小基突代替，端齿巨大，与木白蚁科、鼻白蚁科保留分明缘齿的状态不同（程冬保、杨兆芬 2014）。",
+     "text_en": "In Serritermitidae the marginal teeth of the left mandible are replaced by small basal denticles while the apical tooth is enormous, unlike the distinct marginal teeth retained in Kalotermitidae and Rhinotermitidae (Cheng & Yang 2014).",
+     "text_es": "En Serritermitidae los dientes marginales de la mandíbula izquierda son sustituidos por pequeños dentículos basales mientras el diente apical es enorme, a diferencia de los dientes marginales bien definidos de Kalotermitidae y Rhinotermitidae (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "锯齿白蚁（Serritermes serrifer）的额腺没有对外开口，遇敌时腺体在体壁内爆裂，释出黄色黏液，黏液遇空气后变黏；具眼舌白蚁（Glossotermes oculatus）与短脊齿尖白蚁（Dentispicotermes brevicarinatus）也以这种自爆方式释放额腺分泌物。",
+     "text_en": "The frontal gland of Serritermes serrifer has no external opening: when disturbed the gland ruptures inside the body wall and releases a yellow secretion that becomes sticky on contact with air; Glossotermes oculatus and Dentispicotermes brevicarinatus release frontal-gland secretions by the same explosive mechanism.",
+     "text_es": "La glándula frontal de Serritermes serrifer carece de abertura externa: al ser molestada, la glándula se rompe dentro de la pared corporal y libera una secreción amarilla que se vuelve pegajosa al contacto con el aire; Glossotermes oculatus y Dentispicotermes brevicarinatus liberan las secreciones de la glándula frontal mediante el mismo mecanismo explosivo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "腹板腺",
+   "heading_en": "Sternal gland",
+   "heading_es": "Glándula esternal",
+   "paragraphs": [
+    {
+     "text": "齿白蚁科的腹板腺是白蚁中最大者，长约 200 µm、厚约 65 µm，只有单型 III 型细胞，缺少神经分泌纤维，胞外空间的位置比其他科更靠后（Hanus et al. 2012；程冬保、杨兆芬 2014）。",
+     "text_en": "The sternal gland of Serritermitidae is the largest among termites, about 200 µm long and 65 µm thick, with a single type of type III cell, no neurosecretory fibres, and an extracellular space situated farther posterior than in other families (Hanus et al. 2012; Cheng & Yang 2014).",
+     "text_es": "La glándula esternal de Serritermitidae es la mayor entre las termitas, de unos 200 µm de largo y 65 µm de grosor, con un solo tipo de célula III, sin fibras neurosecretoras y con un espacio extracelular situado más posteriormente que en otras familias (Hanus et al. 2012; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该科腹板腺同时具有 I 型、II 型与 III 型细胞，III 型细胞的开口位于胞外空间之后；这一组合曾被用来支持齿白蚁科位于鼻白蚁科之前、作为白蚁科系统发生基础的观点（Ahmad 1950；Krishna 1970；Emerson & Krishna 1975）。",
+     "text_en": "The sternal gland of the family contains type I, type II and type III cells at once, with the openings of the type III cells behind the extracellular space; this combination has been used to support a position of Serritermitidae before Rhinotermitidae, as the phylogenetic base of Termitidae (Ahmad 1950; Krishna 1970; Emerson & Krishna 1975).",
+     "text_es": "La glándula esternal de la familia contiene a la vez células de tipo I, II y III, con las aberturas de las células III detrás del espacio extracelular; esta combinación se ha usado para situar a Serritermitidae antes de Rhinotermitidae, como base filogenética de Termitidae (Ahmad 1950; Krishna 1970; Emerson & Krishna 1975).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "齿白蚁科（<i>Serritermitidae</i>）由 Emerson（1965）设立，理由是有翅成虫上颚具特大端齿、兵蚁上颚内缘全缘具锯齿，该科是等翅目的第 7 个科（程冬保、杨兆芬 2014）。",
+     "text_en": "Emerson (1965) established <i>Serritermitidae</i> because its alates have exceptionally large apical mandibular teeth and its soldiers bear serrations along the whole inner edge of the mandibles, making it the seventh family of the Isoptera (Cheng & Yang 2014).",
+     "text_es": "Emerson (1965) estableció <i>Serritermitidae</i> porque sus alados tienen dientes apicales excepcionalmente grandes en las mandíbulas y sus soldados presentan serrulaciones en todo el borde interno mandibular, lo que la convierte en la séptima familia de Isoptera (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "2009 年体系认为 Cancel lo 与 DeSouza 设立的舌白蚁亚科是齿白蚁科的异名，其中的舌白蚁属因此并入本科。",
+     "text_en": "The 2009 classification treated the subfamily Glossotermitinae, erected by Cancello and DeSouza, as a synonym of <i>Serritermitidae</i>, so that its genus <i>Glossotermes</i> was absorbed into the family.",
+     "text_es": "La clasificación de 2009 consideró la subfamilia Glossotermitinae, creada por Cancello y DeSouza, como sinónimo de <i>Serritermitidae</i>, por lo que su género <i>Glossotermes</i> pasó a la familia.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态与分布",
+   "heading_en": "Morphology and distribution",
+   "heading_es": "Morfología y distribución",
+   "paragraphs": [
+    {
+     "text": "齿白蚁科有翅成虫上颚各具 1 个长端齿，左上颚有 1 或 2 个缘齿，右上颚无附齿；该科现有齿白蚁属（<i>Serritermes</i>）与舌白蚁属（<i>Glossotermes</i>）2 属，分布于新热带区（巴西；程冬保、杨兆芬 2014）。",
+     "text_en": "Alates of <i>Serritermitidae</i> have a single long apical tooth on each mandible, one or two marginal teeth on the left mandible and no accessory tooth on the right; the family now holds two genera, <i>Serritermes</i> and <i>Glossotermes</i>, in the Neotropical region of Brazil (Cheng & Yang 2014).",
+     "text_es": "Los alados de <i>Serritermitidae</i> presentan un único diente apical largo en cada mandíbula, uno o dos dientes marginales en la izquierda y ningún diente accesorio en la derecha; la familia cuenta hoy con dos géneros, <i>Serritermes</i> y <i>Glossotermes</i>, en la región neotropical de Brasil (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +114,17 @@
    "id": "S0217",
    "citation": "Radek, R.; Meuser, K.; Strassert, J. F. H.; Arslan, O.; Teßmer, A.; Šobotník, J.; Sillam-Dussès, D.; Nink, R. A.; Brune, A. 2017. Exclusive Gut Flagellates of Serritermitidae Suggest a Major Transfaunation Event in Lower Termites: Description of Heliconympha glossotermitis gen. nov. spec. nov. Journal of Eukaryotic Microbiology 64(6).",
    "doi": "10.1111/jeu.12441"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Hanus R, Sobotnik J, Krasulova, et al. 2012. Nonadecadienone, a new termite trail-following pheromone identified in Glossotermes oculatus (Serritermitidae). Chemcal Senses, 37: 55-63",
+  "Ahmad M. 1950. The phylogeny of termite genera based on imago-worker mandibles. Bulletin of the American Museum of Natural History, 95: 37-86",
+  "Krishna K. 1970. Taxonomy, phylogeny and distribution of termites//Krishna K, F M Weesner. Biology of Termites, Vol. II.",
+  "Emerson A E, Krishna K. 1975. The termite family Serritermitidae (Isoptera).",
+  "Emerson A E. 1965. A review of the Mastotermitidae (Isoptera), including a new fossil genus from Brazil."
  ]
 }

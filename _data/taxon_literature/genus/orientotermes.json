@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "东方白蚁属（Orientotermes）由 Ahmad 于 1976 年定名，属名出自拉丁语中表示「升起、东方」的词，早期曾称为东洋白蚁属；属内 1 种，分布于马来西亚的沙捞越，无兵蚁品级，为东洋区 2 种无兵蚁的白蚁之一，有分类学者主张将其归入尖白蚁亚科（程冬保、杨兆芬 2014）。",
+     "text_en": "Orientotermes was named by Ahmad in 1976 from the Latin word for rising or eastern, and earlier Chinese works used another name; the genus contains 1 species, from Sarawak, Malaysia. It lacks a soldier caste, being one of 2 soldierless termites in the Oriental region, and some taxonomists would place it in the Apicotermitinae (Cheng & Yang 2014).",
+     "text_es": "Orientotermes fue nombrado por Ahmad en 1976 a partir del latín «que se alza, oriental», y obras chinas anteriores usaron otro nombre; el género contiene 1 especie, de Sarawak (Malasia). Carece de casta de soldado, es una de las 2 termitas sin soldados de la región oriental, y algunos taxónomos lo situarían en Apicotermitinae (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

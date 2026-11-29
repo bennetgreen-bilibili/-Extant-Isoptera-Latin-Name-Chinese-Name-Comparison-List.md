@@ -1,0 +1,52 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "可变的发育路径",
+   "heading_en": "A variable developmental pathway",
+   "heading_es": "Una vía de desarrollo variable",
+   "paragraphs": [
+    {
+     "text": "意外原鼻白蚁（Prorhinotermes inopinatus）5~8 龄（可能更老）的活跃幼蚁既能蜕皮成相似的幼蚁，也能蜕皮成具翅芽的若蚁或前兵蚁，个体羽化为有翅成虫所经历的实际蚁龄数因此并不固定；已形成的若蚁还可倒退成拟工蚁或前兵蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Active nymphs of Prorhinotermes inopinatus at instars 5–8 (possibly older) can moult into similar nymphs, into brachypterous nymphs or into presoldiers, so the number of instars actually passed before a winged adult emerges is not fixed; nymphs already formed can also regress into pseudergates or presoldiers (Cheng & Yang 2014).",
+     "text_es": "Las crías activas de Prorhinotermes inopinatus de 5–8 estadios (quizá más) pueden mudar a crías semejantes, a ninfas con esbozos alares o a presoldados, de modo que el número de estadios realmente atravesados hasta el adulto alado no es fijo; las ninfas ya formadas pueden además retroceder a pseudergados o presoldados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "两性一致的品级比例",
+   "heading_en": "Caste ratios identical in both sexes",
+   "heading_es": "Proporciones de castas iguales en ambos sexos",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》引 Roisin（1988）的观察指出，意外原鼻白蚁（Prorhinotermes inopinatus）除末节腹片外没有性二型，各品级的性比都接近 1:1；其兵蚁比例达 33%，被归入以化学防御为主的高比例兵蚁类群。",
+     "text_en": "Citing observations by Roisin (1988), Cheng and Yang (2014) notes that Prorhinotermes inopinatus shows no sexual dimorphism apart from the last abdominal sternite, the sex ratio of every caste being close to 1:1; soldiers make up 33 % of the colony, which places the species among the chemically defended groups with a high soldier proportion.",
+     "text_es": "Citando observaciones de Roisin (1988), Cheng y Yang (2014) señala que Prorhinotermes inopinatus no presenta dimorfismo sexual salvo en el último esternito abdominal, con una proporción de sexos cercana a 1:1 en todas las castas; los soldados alcanzan el 33 %, lo que sitúa a la especie entre los grupos de defensa química con alta proporción de soldados.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "在同一段记述里，《白蚁学》把 1:1 的性比与 33% 的兵蚁比例并置，用以说明原鼻白蚁属（Prorhinotermes）在品级构成上与兵蚁稀少、性比偏斜的类群不同。",
+     "text_en": "In the same passage Cheng and Yang (2014) sets the 1:1 sex ratio beside the 33 % soldier proportion to contrast Prorhinotermes with groups that have few soldiers and skewed sex ratios.",
+     "text_es": "En el mismo pasaje Cheng y Yang (2014) contrapone la proporción de sexos 1:1 al 33 % de soldados para distinguir a Prorhinotermes de los grupos con pocos soldados y proporciones de sexos desviadas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Roisin Y, 1988. Morphology, development and evolutionary significance of the working stages in the caste system of Prorhinotermes (Insecta, Isoptera). Zoomorphology, 107: 339-347"
+ ]
+}

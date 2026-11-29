@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "1972 年非洲无兵蚁白蚁修订",
@@ -55,6 +55,21 @@
      "text_es": "Según Carrijo et al. (2015), Mathews estableció <i>Grigiotermes</i> y <i>Ruptitermes</i> en 1977; antes de eso, todos los <i>Apicotermitinae</i> neotropicales se incluían en <i>Anoplotermes</i>. Scheffrahn et al. (2006) describieron dos especies nuevas de <i>Anoplotermes</i> de las Indias Occidentales, y Bourguignon et al. (2010) describieron <i>Longustitermes manni</i> (originalmente <i>Anoplotermes manni</i>) y <i>Anoplotermes janus</i>, y colocaron otras seis especies en sinonimia (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "解甲白蚁属（Anoplotermes）在多米尼加中新世琥珀里留下 8 个化石种：Anoplotermes bohio 仅知脱翅成虫，Anoplotermes cacique、Anoplotermes carib、Anoplotermes maboya、Anoplotermes naboria、Anoplotermes nitaino、Anoplotermes quisqueya 与 Anoplotermes taino 都据有翅成虫描述（程冬保、杨兆芬 2014）。",
+     "text_en": "Eight fossil species of Anoplotermes are recorded from Miocene Dominican amber: Anoplotermes bohio is known from a dealate, while Anoplotermes cacique, Anoplotermes carib, Anoplotermes maboya, Anoplotermes naboria, Anoplotermes nitaino, Anoplotermes quisqueya and Anoplotermes taino are all alates (Cheng & Yang 2014).",
+     "text_es": "Se registran ocho especies fósiles de Anoplotermes en el ámbar mioceno de la República Dominicana: Anoplotermes bohio se conoce por un individuo dealado, mientras que Anoplotermes cacique, Anoplotermes carib, Anoplotermes maboya, Anoplotermes naboria, Anoplotermes nitaino, Anoplotermes quisqueya y Anoplotermes taino son todos alados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +92,11 @@
    "id": "S0300",
    "citation": "Carrijo, T. F.; Scheffrahn, R. H.; Jan Křeček. 2015. Compositermes bani sp.n. (Isoptera, Termitidae, Apicotermitinae), a new species of soldierless termite from Bolivia. Zootaxa.",
    "doi": "10.11646/zootaxa.3941.2.10"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

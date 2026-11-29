@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "分布、食性与巢内共栖",
@@ -15,6 +15,21 @@
      "text_es": "Según la bibliografía revisada en la introducción de Miramontes y DeSouza (2008), <i>Cornitermes</i> se distribuye en bosques, cerrado, pastizales e incluso jardines urbanos y se alimenta de gramíneas vivas y muertas; varias especies del género (incluida <i>Cornitermes cumulans</i>) construyen nidos epigeos grandes que con frecuencia albergan comensales: termitas de otros géneros, así como hormigas, escarabajos, aves y serpientes."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "角象白蚁属（Cornitermes）14 种，全部产于新热带区，属名始于 Wasmann 1897 年（程冬保、杨兆芬 2014）。",
+     "text_en": "14 Species of Cornitermes are recorded, all from the Neotropical region; the genus name dates back to Wasmann (1897; Cheng & Yang 2014).",
+     "text_es": "Se registran 14 especies de Cornitermes, todas de la región neotropical; el nombre del género se remonta a Wasmann (1897; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0219",
    "citation": "Miramontes, O.; DeSouza, O. 2008. Individual Basis for Collective Behaviour in the Termite, Cornitermes cumulans. Journal of Insect Science 8: 22.",
    "doi": "10.1673/031.008.2201"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

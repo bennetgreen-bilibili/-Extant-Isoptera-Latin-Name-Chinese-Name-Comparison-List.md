@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "马尔加什白蚁属（Malagasitermes）只有 1 种，产于马达加斯加（属非洲区）；该属由 Emerson 于 1960 年建立，属名取自当地的马尔加什岛与语系（程冬保、杨兆芬 2014）。",
+     "text_en": "Malagasitermes was named by Emerson in 1960 after the Malagasy island and language of Madagascar; the genus contains 1 species in Madagascar (Afrotropical region; Cheng & Yang 2014).",
+     "text_es": "Malagasitermes fue nombrado por Emerson en 1960 por la isla y la lengua malgaches de Madagascar; el género contiene 1 especie en Madagascar (región afrotropical; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

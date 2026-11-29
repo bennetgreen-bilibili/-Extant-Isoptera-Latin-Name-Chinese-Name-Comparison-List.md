@@ -1,0 +1,54 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "罗盘状蚁丘的量度",
+   "heading_en": "Dimensions of the compass mound",
+   "heading_es": "Dimensiones del montículo brújula",
+   "paragraphs": [
+    {
+     "text": "南方弓白蚁（Amitermes meridionalis，书中称罗盘白蚁）的蚁丘高达 4 m、长达 3 m，常成丛出现，每丛可达几百个（Jacklyn, 1991；程冬保、杨兆芬 2014）。",
+     "text_en": "The mounds of Amitermes meridionalis, called compass termites in Cheng and Yang (2014), reach 4 m in height and 3 m in length and usually stand in clusters that may contain several hundred mounds (Jacklyn, 1991).",
+     "text_es": "Los montículos de Amitermes meridionalis, llamadas termitas brújula en Cheng y Yang (2014), alcanzan 4 m de altura y 3 m de longitud y suelen agruparse en conjuntos que pueden reunir varios centenares (Jacklyn, 1991).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "朝向与地磁、温度的关系",
+   "heading_en": "Orientation, geomagnetism and temperature",
+   "heading_es": "Orientación, geomagnetismo y temperatura",
+   "paragraphs": [
+    {
+     "text": "据 Jacklyn 与 Munro（2002）的研究，南方弓白蚁（Amitermes meridionalis）罗盘状蚁丘的南北走向被认为利用了地磁场；把蚁丘旋转 90° 成东西走向的实验（Grigg, 1973）支持这一解释，南北向可稳定巢内核心温度（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Jacklyn and Munro (2002), Cheng and Yang (2014) reports that the north–south orientation of the compass mounds of Amitermes meridionalis is thought to exploit the geomagnetic field; experiments in which mounds were rotated 90° to an east–west axis (Grigg, 1973) support this explanation, since the north–south axis stabilises the core temperature of the nest.",
+     "text_es": "Citando a Jacklyn y Munro (2002), Cheng y Yang (2014) indica que la orientación norte–sur de los montículos brújula de Amitermes meridionalis se atribuye al aprovechamiento del campo geomagnético; los experimentos en que los montículos se giraron 90° hasta un eje este–oeste (Grigg, 1973) apoyan esta explicación, pues el eje norte–sur estabiliza la temperatura central del nido.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "南方弓白蚁（Amitermes meridionalis）蚁丘南面比北面长 11.5%，丘面倾角 18.2°~19.6°，接近该纬度太阳天顶角 19.98°；蚁丘的精确走向随地点而变，向东偏离正南北 1°~10°，局部变化被认为是对阴影与风速的适应，以保证蚁丘东面温度。",
+     "text_en": "The south face of the mound of Amitermes meridionalis is 11.5% longer than the north face, and the slope of the faces is 18.2°–19.6°, close to the solar zenith angle of 19.98° at that latitude; the exact orientation varies from site to site, deviating 1°–10° east of true north–south, and this local variation is interpreted as an adaptation to shade and wind speed that keeps the east face of the mound warm.",
+     "text_es": "La cara sur del montículo de Amitermes meridionalis es un 11,5 % más larga que la norte y la inclinación de las caras es de 18,2°–19,6°, próxima al ángulo cenital solar de 19,98° en esa latitud; la orientación exacta varía de un sitio a otro, con desviaciones de 1°–10° hacia el este respecto al eje norte–sur, y esa variación local se interpreta como una adaptación a la sombra y al viento que mantiene cálida la cara oriental del montículo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Jacklyn P M . 1991. Evidence for adaptive variation in the orientation of Amitermes (Isoptera, Termitinae) mounds from northern Australia. Australian Journal of Zoology, 39: 569-578",
+  "Munro 2002",
+  "Grigg G C. 1973. Some consequences of the shape and orientation of ** magnetictermite mounds."
+ ]
+}

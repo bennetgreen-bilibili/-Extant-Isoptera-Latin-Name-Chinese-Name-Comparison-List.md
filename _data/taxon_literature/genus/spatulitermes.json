@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "匙白蚁属（Spatulitermes）是 Coaton 1971 年建立的单型属，仅 1 种，产于非洲区；属名中的 spatula- 出自拉丁语，意为「匙、调羹」（程冬保、杨兆芬 2014）。",
+     "text_en": "Spatulitermes was established by Coaton in 1971 and contains a single species in the African region; the element spatula- comes from Latin and means “spoon” (Cheng & Yang 2014).",
+     "text_es": "Spatulitermes fue establecido por Coaton en 1971 y contiene una sola especie en la región africana; el elemento spatula- procede del latín y significa «cuchara» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

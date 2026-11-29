@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "中非的捕食记录",
+   "heading_en": "A predation record from central Africa",
+   "heading_es": "Un registro de depredación en África central",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》对土狼食性的整理，中非被土狼舔食的三脉白蚁是罗得西亚三脉白蚁（Trinervitermes rhodesiensis），与东非被舔食的贝顿三脉白蚁（Trinervitermes bettonianus）分处不同地区。",
+     "text_en": "In Cheng and Yang (2014)'s account of aardwolf diet, the Trinervitermes licked up in central Africa is Trinervitermes rhodesiensis, distinct from the East African Trinervitermes bettonianus.",
+     "text_es": "En el relato de Cheng y Yang (2014) sobre la dieta del lobo de tierra, la Trinervitermes lamida en África central es Trinervitermes rhodesiensis, distinta de la Trinervitermes bettonianus de África Oriental.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "种加词与分布",
+   "heading_en": "Epithet and range",
+   "heading_es": "Epíteto y distribución",
+   "paragraphs": [
+    {
+     "text": "罗得西亚三脉白蚁（Trinervitermes rhodesiensis）的种加词取自地名罗得西亚，中文正名照此音译；《白蚁学》把它归入三脉白蚁属（Trinervitermes），其被土狼舔食的记载与属内其他露天觅食种类并列。",
+     "text_en": "The epithet of Trinervitermes rhodesiensis is taken from the place name Rhodesia, transliterated in the Chinese name; Cheng and Yang (2014) places it in Trinervitermes and records it among the open-air foragers licked up by aardwolves.",
+     "text_es": "El epíteto de Trinervitermes rhodesiensis procede del topónimo Rodesia, transliterado en el nombre chino; Cheng y Yang (2014) la sitúa en Trinervitermes y la registra entre las especies que forrajean al descubierto y son lamidas por los lobos de tierra.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "南洋杉人工林中的危害",
@@ -30,6 +30,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "东南亚的树木危害",
+   "heading_en": "Damage to trees in Southeast Asia",
+   "heading_es": "Daños a árboles en el sudeste asiático",
+   "paragraphs": [
+    {
+     "text": "曲颚乳白蚁（Coptotermes curvignathus）危害松树、橡胶树、相思木、南洋楹、云南石梓等多种树木，可将活树蛀死，是当地活树受害的主要白蚁之一（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes curvignathus attacks pines, rubber trees, acacia, Albizia falcataria and Gmelina arborea among other trees and can hollow out and kill standing trees, making it a leading termite pest of living trees there (Cheng & Yang 2014).",
+     "text_es": "Coptotermes curvignathus ataca pinos, árboles del caucho, acacias, Albizia falcataria y Gmelina arborea, entre otros, y puede perforar y matar árboles vivos, por lo que es una de las principales termitas plaga de árboles en pie de la región (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "检疫地位",
+   "heading_en": "Quarantine status",
+   "heading_es": "Estatus cuarentenario",
+   "paragraphs": [
+    {
+     "text": "1992 年 7 月 25 日农业部颁布《中华人民共和国进境植物检疫危险性病、虫、杂草名录》，把曲颚乳白蚁（Coptotermes curvignathus，书中亦称大家白蚁）定为昆虫二类危险性虫害（程冬保、杨兆芬 2014）。",
+     "text_en": "The Ministry of Agriculture promulgated on 25 July 1992 the list of dangerous diseases, insects and weeds subject to plant quarantine on entry into the People's Republic of China, which classified Coptotermes curvignathus, also called 大家白蚁 in Cheng and Yang (2014), as a class-2 dangerous insect pest.",
+     "text_es": "El 25 de julio de 1992 el Ministerio de Agricultura promulgó la lista de enfermedades, insectos y malezas peligrosos sujetos a cuarentena vegetal en la entrada a la República Popular China, que clasificó a Coptotermes curvignathus, llamada también 大家白蚁 en Cheng y Yang (2014), como insecto plaga peligroso de clase 2.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +72,11 @@
    "id": "S0402",
    "citation": "Kon, T.-W.; Bong, J. C. F.; King, J.-H. P.; Leong, C.-T. S. 2012. Biodiversity of Termite (Insecta: Isoptera) in Tropical Peat Land Cultivated with Oil Palms. Pakistan Journal of Biological Sciences.",
    "doi": "10.3923/pjbs.2012.108.120"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

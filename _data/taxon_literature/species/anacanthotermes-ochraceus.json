@@ -1,0 +1,64 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "嗉囊与前胃的位置",
+   "heading_en": "Position of the crop and proventriculus",
+   "heading_es": "Posición del buche y del proventrículo",
+   "paragraphs": [
+    {
+     "text": "黄赭无刺白蚁（Anacanthotermes ochraceus）的嗉囊极端延长，可把前胃推到腹部中部，P1 通常有 6 条隆起，是该科消化道最特化的记录之一（程冬保、杨兆芬 2014）。",
+     "text_en": "The crop of Anacanthotermes ochraceus is extremely elongated and can push the proventriculus into the middle of the abdomen, and P1 usually bears six ridges, one of the most specialized gut configurations in the family (Cheng & Yang 2014).",
+     "text_es": "El buche de Anacanthotermes ochraceus está muy alargado y puede empujar el proventrículo hasta la parte media del abdomen, y P1 suele presentar seis crestas, una de las configuraciones intestinales más especializadas de la familia (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "其工蚁腹板腺位于第 4 腹片前，约 500×1000×50~100 µm，为草白蚁科中较大的记录，与白天露天觅食、需快速铺设短效踪迹信息素的生活方式相符。",
+     "text_en": "Its worker sternal gland lies in front of sternite 4 and measures about 500 × 1000 × 50–100 µm, a large record for Hodotermitidae, consistent with diurnal open-air foraging that requires rapidly laid, short-lived trail pheromone.",
+     "text_es": "Su glándula esternal de la obrera se sitúa delante del esternito 4 y mide unos 500 × 1000 × 50–100 µm, un registro grande para Hodotermitidae, en consonancia con el forrajeo diurno al aire libre que exige una feromona de rastro de acción rápida y corta duración.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分飞温度",
+   "heading_en": "Swarming temperature",
+   "heading_es": "Temperatura de enjambrazón",
+   "paragraphs": [
+    {
+     "text": "黄赭无刺白蚁（Anacanthotermes ochraceus）可接受的分飞温度为 12~30 °C，是已知温度波动范围最大的种类（程冬保、杨兆芬 2014）。",
+     "text_en": "Anacanthotermes ochraceus swarms at temperatures of 12–30 °C, the widest range known for any species (Cheng & Yang 2014).",
+     "text_es": "Anacanthotermes ochraceus enjambra entre 12 y 30 °C, el intervalo más amplio conocido para una especie (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分飞距离",
+   "heading_en": "Flight distance at swarming",
+   "heading_es": "Distancia de vuelo en la enjambrazón",
+   "paragraphs": [
+    {
+     "text": "黄赭无刺白蚁（Anacanthotermes ochraceus）的有翅成虫可飞行约 100 m，飞行高度 10~15 m，这一距离决定了新巢与母巢之间的最小间隔（程冬保、杨兆芬 2014）。",
+     "text_en": "Alates of Anacanthotermes ochraceus fly about 100 m and at heights of 10–15 m, a distance that sets the minimum spacing between a new colony and its parent nest (Cheng & Yang 2014).",
+     "text_es": "Los alados de Anacanthotermes ochraceus vuelan unos 100 m y a 10–15 m de altura, distancia que fija la separación mínima entre una colonia nueva y su nido de origen (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

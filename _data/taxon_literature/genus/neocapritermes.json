@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "新扭白蚁属（Neocapritermes）共 17 种，分布在新热带区，属名由希腊语「新」的 neo- 与扭白蚁属（Capritermes）合成，Holmgren 于 1912 年建立，早期文献曾称为新歪嘴白蚁属（程冬保、杨兆芬 2014）。",
+     "text_en": "Neocapritermes was named by Holmgren in 1912, joining the Greek neo-, new, with Capritermes; earlier Chinese works used another name for it. The genus contains 17 species in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Neocapritermes fue nombrado por Holmgren en 1912, uniendo el griego neo-, «nuevo», con Capritermes; obras chinas anteriores usaron otro nombre. El género contiene 17 especies de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

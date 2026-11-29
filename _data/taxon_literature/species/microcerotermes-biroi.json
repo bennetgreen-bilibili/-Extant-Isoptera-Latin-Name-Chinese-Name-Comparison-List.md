@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "先锋入侵与补充繁殖蚁",
@@ -39,6 +39,21 @@
      "text_es": "Según Roisin y Pasteels (2000), una revisión taxonómica de <i>Microcerotermes</i> en Nueva Guinea confirmó la presencia y la posición taxonómica de <i>Microcerotermes biroi</i>, <i>Microcerotermes papuanus</i> y <i>Microcerotermes repugnans</i> en la región, elevó <i>Microcerotermes brevior</i>, antes subespecie o sinónimo de <i>Microcerotermes biroi</i>, al rango de especie y restableció <i>Microcerotermes piliceps</i> como especie válida (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "与第一象白蚁的竞争",
+   "heading_en": "Competition with Nasutitermes princeps",
+   "heading_es": "Competencia con Nasutitermes princeps",
+   "paragraphs": [
+    {
+     "text": "比罗锯白蚁（Microcerotermes biroi）与第一象白蚁（Nasutitermes princeps）在树上竞争性相互排除（程冬保、杨兆芬 2014）。",
+     "text_en": "Microcerotermes biroi and Nasutitermes princeps exclude each other competitively in trees (Cheng & Yang 2014).",
+     "text_es": "Microcerotermes biroi y Nasutitermes princeps se excluyen mutuamente por competencia en los árboles (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -51,6 +66,11 @@
    "id": "S0315",
    "citation": "Leponce, M.; Roisin, Y.; Jacques M. Pasteéls. 1996. Reproductive mechanisms and dynamics of habitat colonization in Microcerotermes biroi (Isoptera: Termitidae). Ecological Entomology.",
    "doi": "10.1111/j.1365-2311.1996.tb01185.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

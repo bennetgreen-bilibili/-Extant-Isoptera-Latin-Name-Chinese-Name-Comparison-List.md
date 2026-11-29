@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "印白蚁属旧异名的归并",
@@ -15,6 +15,59 @@
    ],
    "heading_en": "Merging of an old synonym of Indotermes",
    "heading_es": "Sinonimización de un antiguo sinónimo de Indotermes"
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Roonwal 与 Sen-Sarma（1960）的研究，印白蚁属（Indotermes）的白蚁具 3 个跗节，作者据此提议另立印白蚁科；由于只凭单一特征，这一提议得到的支持很少（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study of Roonwal and Sen-Sarma (1960) cited in Cheng and Yang (2014), the termites of Indotermes have 3 tarsal segments, and on that basis the authors proposed a separate family Indotermitidae; resting on a single character, the proposal was accepted by few authors.",
+     "text_es": "Según el estudio de Roonwal y Sen-Sarma (1960) citado en Cheng y Yang (2014), las termitas de Indotermes tienen 3 segmentos tarsales y, sobre esa base, los autores propusieron una familia propia, Indotermitidae; apoyada en un solo carácter, la propuesta solo fue aceptada por pocos autores.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Krishna 等（2013）的整理，Akhtar 与 Ahmad（1986）把华白蚁属（Sinotermes）处理为印白蚁属（Indotermes）的异名，《世界等翅目论述》采纳了这一意见；华白蚁属的 3 种被保留，并入印白蚁属。",
+     "text_en": "According to the revision of Krishna et al. (2013) cited in Cheng and Yang (2014), Akhtar and Ahmad (1986) treated Sinotermes as a synonym of Indotermes, a view adopted in the World Catalogue of Isoptera; the 3 species of Sinotermes were retained and transferred to Indotermes.",
+     "text_es": "Según la revisión de Krishna et al. (2013) citada en Cheng y Yang (2014), Akhtar y Ahmad (1986) trataron Sinotermes como sinónimo de Indotermes, criterio adoptado en el catálogo mundial de Isoptera; las 3 especies de Sinotermes se mantuvieron y se trasladaron a Indotermes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态特征",
+   "heading_en": "Morphology",
+   "heading_es": "Morfología",
+   "paragraphs": [
+    {
+     "text": "华白蚁属（Sinotermes）兵蚁后颏最小宽 0.45~0.56 mm、最大宽 0.23~0.32 mm，而印白蚁属（Indotermes）兵蚁分别为 0.50~0.67 mm 与 0.35~0.53 mm（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the measurements compiled in Cheng and Yang (2014), the soldiers of Sinotermes have a postmentum 0.45–0.56 mm wide at its narrowest and 0.23–0.32 mm at its widest, whereas those of Indotermes measure 0.50–0.67 mm and 0.35–0.53 mm respectively.",
+     "text_es": "Según las medidas recopiladas en Cheng y Yang (2014), los soldados de Sinotermes presentan un postmentón de 0,45–0,56 mm de ancho mínimo y 0,23–0,32 mm de ancho máximo, mientras que los de Indotermes miden 0,50–0,67 mm y 0,35–0,53 mm respectivamente.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "印白蚁属（Indotermes）共 10 种，全部产于东洋区，其中 5 种见于中国（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the distribution data in Cheng and Yang (2014), Indotermes contains 10 species, all Oriental, of which 5 occur in China.",
+     "text_es": "Según los datos de distribución de Cheng y Yang (2014), Indotermes contiene 10 especies, todas orientales, de las cuales 5 se encuentran en China.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +75,14 @@
    "id": "S0104",
    "citation": "Chhotani, O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume II (Family Termitidae). Zoological Survey of India, Calcutta.",
    "url": "https://archive.org/details/dli.zoological.fi.027"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Sen-Sarma 1960",
+  "Ahmad 1986"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "群体结构特点与琥珀化石中的肠道共生体",
@@ -23,6 +23,83 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "名称与区系",
+   "heading_en": "Name and fauna",
+   "heading_es": "Nombre y fauna",
+   "paragraphs": [
+    {
+     "text": "澳大利亚有 360 多种白蚁，地下、干木、食草、筑垄四类俱全，最具地域特点的是澳白蚁属（Mastotermes）、胄白蚁属与洞白蚁属；当地仅 5%~15% 种类的生物学特性已被了解（程冬保、杨兆芬 2014）。",
+     "text_en": "Australia has more than 360 termite species spanning the subterranean, dry-wood, grass-feeding and mound-building groups, the most characteristic being Mastotermes, 胄白蚁属 and 洞白蚁属; the biology of only 5–15% of the species is known.",
+     "text_es": "Australia tiene más de 360 especies de termitas que abarcan los grupos subterráneos, de madera seca, herbívoros y constructores de montículos, y los más característicos son Mastotermes, 胄白蚁属 y 洞白蚁属; solo se conoce la biología del 5–15 % de las especies.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据学名的考订，澳白蚁科（Mastotermitidae）与澳白蚁属（Mastotermes）的中文名沿用至今，但拉丁语原意并无「澳大利亚」或「澳洲」之意。",
+     "text_en": "Citing a note on the nomenclature, Cheng and Yang (2014) observes that the Chinese names of Mastotermitidae and Mastotermes are conventional, since the Latin original carries no meaning of \"Australia\".",
+     "text_es": "Citando una nota sobre la nomenclatura, Cheng y Yang (2014) observa que los nombres chinos de Mastotermitidae y Mastotermes son convencionales, ya que el original latino no encierra el significado de «Australia».",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "澳白蚁属（Mastotermes）由 Froggatt 于 1896 年定名，目前有 13 种化石（程冬保、杨兆芬 2014）。",
+     "text_en": "Mastotermes was named by Froggatt in 1896 and currently has 13 fossil species.",
+     "text_es": "Mastotermes fue nombrado por Froggatt en 1896 y cuenta actualmente con 13 especies fósiles.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据琥珀化石的记述，Mastotermes sarthensis 为法国白垩纪赛诺曼阶琥珀中的成虫，Mastotermes electromexicus 为墨西哥中新世琥珀中的成虫与兵蚁。",
+     "text_en": "Citing the amber record, Cheng and Yang (2014) lists Mastotermes sarthensis, an alate from Cenomanian Cretaceous amber of France, and Mastotermes electromexicus, alates and soldiers from Miocene amber of Mexico.",
+     "text_es": "Citando el registro en ámbar, Cheng y Yang (2014) cita Mastotermes sarthensis, un alado del ámbar cretácico cenomaniense de Francia, y Mastotermes electromexicus, alados y soldados del ámbar mioceno de México.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Krishna 与 Emerson（1983）的报道，1983 年在墨西哥琥珀中描述的 Mastotermes electromexicus 是第一个发现兵蚁的化石标本，同一标本还含 17 个不同发育阶段的若蚁与幼蚁，首次完整发现成虫、兵蚁、工蚁（若蚁）与幼蚁的化石。",
+     "text_en": "Citing Krishna and Emerson (1983), Cheng and Yang (2014) reports that Mastotermes electromexicus, described from Mexican amber in 1983, was the first fossil termite in which a soldier was found; the same piece holds 17 nymphs and larvae at different instars and provided the first complete fossil set of alate, soldier, worker (nymph) and larva.",
+     "text_es": "Citando a Krishna y Emerson (1983), Cheng y Yang (2014) refiere que Mastotermes electromexicus, descrito del ámbar mexicano en 1983, fue la primera termita fósil en la que se halló un soldado; la misma pieza contiene 17 ninfas y larvas de distintos estadios y aportó el primer conjunto fósil completo de alado, soldado, obrera (ninfa) y larva.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "琥珀中的共生群落",
+   "heading_en": "Symbiont community in amber",
+   "heading_es": "Comunidad de simbiontes en ámbar",
+   "paragraphs": [
+    {
+     "text": "据 Wier 等（2002）的研究，多米尼加中新世琥珀中的 Mastotermes electrodominicus 体内保存了化石状的螺旋菌与原生动物共生体（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Wier et al. (2002), Cheng and Yang (2014) notes that Mastotermes electrodominicus in Miocene amber of the Dominican Republic preserves fossilised spirochaetes and protozoan symbionts within its body.",
+     "text_es": "Citando a Wier et al. (2002), Cheng y Yang (2014) señala que Mastotermes electrodominicus del ámbar mioceno de la República Dominicana conserva espiroquetas y protozoos simbiontes fosilizados en su interior.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据琥珀中共生群落的记述，中新世约 2600 万年前多米尼加琥珀中的 Mastotermes electrodominicus，保存了由原生生物、螺旋体与细菌构成的完整肠道共生群落。",
+     "text_en": "Citing the account of the amber symbiont community, Cheng and Yang (2014) describes a complete gut symbiont community of protists, spirochaetes and bacteria preserved in Mastotermes electrodominicus from Dominican amber about 26 million years old.",
+     "text_es": "Citando la descripción de la comunidad simbionte del ámbar, Cheng y Yang (2014) describe una comunidad intestinal completa de protistas, espiroquetas y bacterias conservada en Mastotermes electrodominicus del ámbar dominicano de unos 26 millones de años.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +112,13 @@
    "id": "S0373",
    "citation": "Wier, A. M.; Dolan, M. F.; Grimaldi, D. A.; Guerrero, R.; Wagensberg, J.; Margulis, L. 2002. Spirochete and protist symbionts of a termite (Mastotermes electrodominicus) in Miocene amber. Proceedings of the National Academy of Sciences.",
    "url": "https://doi.org/10.1073/pnas.022643899"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Emerson 1983"
  ]
 }

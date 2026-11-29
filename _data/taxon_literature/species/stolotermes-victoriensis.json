@@ -1,0 +1,34 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "腹板腺与后腹板腺",
+   "heading_en": "Sternal and poststernal glands",
+   "heading_es": "Glándulas esternal y postesternales",
+   "paragraphs": [
+    {
+     "text": "维多利亚胄白蚁（Stolotermes victoriensis）工蚁的腹板腺位于第 4 腹片前，约 140×300×30 µm，由 I 型与 II 型细胞构成，腺体在胄白蚁科中偏小（程冬保、杨兆芬 2014）。",
+     "text_en": "The worker sternal gland of Stolotermes victoriensis lies in front of sternite 4 and measures about 140 × 300 × 30 µm, built of type I and type II cells and relatively small for Stolotermitidae (Cheng & Yang 2014).",
+     "text_es": "La glándula esternal de la obrera de Stolotermes victoriensis se sitúa delante del esternito 4 y mide unos 140 × 300 × 30 µm, formada por células de tipo I y II y relativamente pequeña para Stolotermitidae (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "雄性后腹板腺 2 个，位于第 8、9 腹片，约 180~210×210~230×15 µm，是已知白蚁后腹板腺中最小的量度之一。",
+     "text_en": "The male has two poststernal glands on sternites 8–9, about 180–210 × 210–230 × 15 µm, among the smallest measurements known for termite poststernal glands.",
+     "text_es": "El macho presenta dos glándulas postesternales en los esternitos 8–9, de unos 180–210 × 210–230 × 15 µm, entre las medidas más pequeñas conocidas para las glándulas postesternales de las termitas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

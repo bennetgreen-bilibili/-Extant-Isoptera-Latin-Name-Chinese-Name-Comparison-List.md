@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "洁白蚁属（Skatitermes）由南非白蚁学家 Coaton 命名于 1971 年，属下 2 种，均产于纳米比亚；该属没有兵蚁品级，属名暗指以排泄物防御的行为（程冬保、杨兆芬 2014）。",
+     "text_en": "Skatitermes was established by the South African termitologist Coaton in 1971 and contains two species, both in Namibia, Africa; the genus has no soldier caste, and its name alludes to a defence strategy based on excrement (Cheng & Yang 2014).",
+     "text_es": "Skatitermes fue establecido por el termitólogo sudafricano Coaton en 1971 y contiene dos especies, ambas en Namibia, África; el género carece de casta de soldados y su nombre alude a una estrategia de defensa basada en excrementos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

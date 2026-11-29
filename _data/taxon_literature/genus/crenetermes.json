@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "刻痕白蚁属（Crenetermes）现有 5 种，属名发表于 1912 年，命名人为 Silvestri（程冬保、杨兆芬 2014）。",
+     "text_en": "Crenetermes currently holds five species; the name was published in 1912 by Silvestri (Cheng & Yang 2014).",
+     "text_es": "Crenetermes cuenta actualmente con cinco especies; el nombre fue publicado en 1912 por Silvestri (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠酶活",
+   "heading_en": "Hindgut enzyme activity",
+   "heading_es": "Actividad enzimática del intestino posterior",
+   "paragraphs": [
+    {
+     "text": "据 Rouland 等（1989）的研究，白跗刻痕白蚁（Crenetermes albotarsalis）、黑垄棒颚白蚁（Ephelotermes melachoma）、森特长颚白蚁（Macrognathotermes sunteri）与梅尔维尔木堆白蚁（Xylochomitermes melvillensis）等澳大利亚食木白蚁后肠的内切葡聚糖酶活性占肠道总活性的 62%，提示后肠中存在水解纤维素的变形虫（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Rouland and colleagues (1989), Cheng and Yang (2014) reports that in Australian wood-feeding termites such as Crenetermes albotarsalis, Ephelotermes melachoma, Macrognathotermes sunteri and Xylochomitermes melvillensis, endoglucanase activity in the hindgut accounts for 62% of total gut activity, pointing to cellulose-hydrolysing amoebae in the hindgut.",
+     "text_es": "Citando a Rouland y colaboradores (1989), Cheng y Yang (2014) señala que en termitas xilófagas australianas como Crenetermes albotarsalis, Ephelotermes melachoma, Macrognathotermes sunteri y Xylochomitermes melvillensis la actividad endoglucanasa del intestino posterior representa el 62 % de la actividad total del tubo digestivo, lo que apunta a amebas celulolíticas en esa región.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

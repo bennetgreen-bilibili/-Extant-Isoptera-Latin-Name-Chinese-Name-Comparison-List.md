@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "肠道鞭毛虫组合",
@@ -68,6 +68,59 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "额腺的爆裂式释放",
+   "heading_en": "Explosive release of the frontal gland",
+   "heading_es": "Liberación explosiva de la glándula frontal",
+   "paragraphs": [
+    {
+     "text": "锯齿白蚁（Serritermes serrifer）兵蚁的额腺没有对外开口，防御时腺体爆裂，释出黄色黏液，黏液遇空气后变黏，属于自爆式防御（程冬保、杨兆芬 2014）。",
+     "text_en": "The soldier frontal gland of Serritermes serrifer has no external opening; in defence the gland ruptures and releases a yellow mucus that becomes sticky on contact with air, an explosive (suicidal) defence (Cheng & Yang 2014).",
+     "text_es": "La glándula frontal del soldado de Serritermes serrifer carece de abertura externa; en la defensa la glándula se rompe y libera un moco amarillo que se vuelve pegajoso al contacto con el aire, una defensa explosiva (suicida; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "其工蚁腹板腺位于第 5 腹片前，约 200×250×40 µm，由 I 型、II 型与 III 型细胞构成，III 型细胞在齿白蚁科中的存在与本科额腺、腹板腺的高度特化一致。",
+     "text_en": "Its worker sternal gland lies in front of sternite 5, about 200 × 250 × 40 µm and built of type I, type II and type III cells; the presence of type III cells in Serritermitidae agrees with the highly specialized frontal and sternal glands of the family.",
+     "text_es": "Su glándula esternal de la obrera se sitúa delante del esternito 5, mide unos 200 × 250 × 40 µm y está formada por células de tipo I, II y III; la presencia de células de tipo III en Serritermitidae concuerda con las glándulas frontal y esternal muy especializadas de la familia.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "寄生在角象白蚁丘壁内的小巢",
+   "heading_en": "A tiny nest inside a Cornitermes mound",
+   "heading_es": "Un nido diminuto dentro de un montículo de Cornitermes",
+   "paragraphs": [
+    {
+     "text": "锯齿白蚁（Serritermes serrifer）的巢很小，面积仅 19~25 cm²，巢寄生在角象白蚁蚁丘的外壁内，两者的蚁道互不相通（程冬保、杨兆芬 2014）。",
+     "text_en": "The nest of Serritermes serrifer is very small, only 19–25 cm² in extent, and is inquiline within the outer wall of a Cornitermes mound, the galleries of the two species not connecting (Cheng & Yang 2014).",
+     "text_es": "El nido de Serritermes serrifer es muy pequeño, de solo 19–25 cm², y vive como inquilino en la pared exterior de un montículo de Cornitermes, sin que las galerías de ambas especies se comuniquen (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "齿白蚁属的巢寄生习性",
+   "heading_en": "Inquilinism in Serritermes",
+   "heading_es": "Inquilinismo en Serritermes",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》把锯齿白蚁（Serritermes serrifer）置于齿白蚁属（Serritermes），属名所指的锯齿状上颚见于兵蚁；19~25 cm² 的巢体与不相通的蚁道说明它并不改造寄主蚁丘，只占用外壁空隙。",
+     "text_en": "The book places Serritermes serrifer in Serritermes, whose serrate mandibles are seen in the soldier; a nest of only 19–25 cm² with unconnected galleries shows that it does not remodel the host mound but merely occupies a cavity in the outer wall (Cheng & Yang 2014).",
+     "text_es": "La obra sitúa a Serritermes serrifer en Serritermes, cuyas mandíbulas aserradas se observan en el soldado; un nido de solo 19–25 cm² con galerías incomunicadas muestra que no remodela el montículo hospedador sino que ocupa una cavidad de la pared exterior (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -90,6 +143,11 @@
    "id": "S0404",
    "citation": "Costa-Leonardo, A. M. 1997. Secretion of salivary glands of the Brazilian termite Serritermes serrifer Hagen & Bates (Isoptera: Serritermitidae). Annales de la Société entomologique de France (Nouvelle Série).",
    "doi": "10.1080/21686351.1997.12279175"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

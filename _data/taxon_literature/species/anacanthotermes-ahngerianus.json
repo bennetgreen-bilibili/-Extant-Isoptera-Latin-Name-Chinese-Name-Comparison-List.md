@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "地上巢的量度",
+   "heading_en": "Dimensions of the epigeal nest",
+   "heading_es": "Dimensiones del nido epigeo",
+   "paragraphs": [
+    {
+     "text": "据 Abdullaev 等（2002）的研究，安格无刺白蚁（Anacanthotermes ahngerianus）的地上巢高 70 cm、直径 2 m，在土表形成显著的丘状结构（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Abdullaev et al. (2002), Cheng and Yang (2014) records that the epigeal nest of Anacanthotermes ahngerianus is 70 cm high and 2 m in diameter, forming a conspicuous mound on the soil surface.",
+     "text_es": "Citando a Abdullaev et al. (2002), Cheng y Yang (2014) señala que el nido epigeo de Anacanthotermes ahngerianus mide 70 cm de alto y 2 m de diámetro y forma un montículo conspicuo sobre el suelo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢密度",
+   "heading_en": "Nest density",
+   "heading_es": "Densidad de nidos",
+   "paragraphs": [
+    {
+     "text": "安格无刺白蚁（Anacanthotermes ahngerianus）的巢密度为每公顷 23~30 个，与土耳其斯坦无刺白蚁（Anacanthotermes turkestanicus）每公顷 6~25 个的记录相近而偏高（程冬保、杨兆芬 2014）。",
+     "text_en": "Nests of Anacanthotermes ahngerianus occur at 23–30 per hectare, close to but slightly above the 6–25 per hectare recorded for Anacanthotermes turkestanicus (Cheng & Yang 2014).",
+     "text_es": "Los nidos de Anacanthotermes ahngerianus alcanzan 23–30 por hectárea, valor próximo pero algo superior a los 6–25 por hectárea registrados para Anacanthotermes turkestanicus (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "巢型的多样性",
+   "heading_en": "Diversity of nest types",
+   "heading_es": "Diversidad de tipos de nido",
+   "paragraphs": [
+    {
+     "text": "特纳锯白蚁（Microcerotermes turneri）既可筑地上巢，也可筑树栖巢或地下巢（程冬保、杨兆芬 2014）。",
+     "text_en": "Microcerotermes turneri builds epigeal nests, arboreal nests or subterranean nests (Cheng & Yang 2014).",
+     "text_es": "Microcerotermes turneri construye nidos epigeos, arbóreos o subterráneos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

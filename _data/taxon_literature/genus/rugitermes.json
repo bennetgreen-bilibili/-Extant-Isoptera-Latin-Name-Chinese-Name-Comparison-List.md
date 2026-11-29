@@ -31,6 +31,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "皱白蚁属（Rugitermes）为 Holmgren 1910 年所命名，13 个种中 12 种产于新热带区，另 1 种产于巴布亚区（程冬保、杨兆芬 2014）。",
+     "text_en": "Rugitermes was established by Holmgren in 1910 and contains 13 species, 12 of them in the Neotropical region and one in the Papuan region (Cheng & Yang 2014).",
+     "text_es": "Rugitermes fue establecido por Holmgren en 1910 y contiene 13 especies, 12 en la región neotropical y una en la región papú (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -48,6 +63,11 @@
    "id": "S0495",
    "citation": "Casalla, R.; Scheffrahn, R. H.; Korb, J. 2021. Rugitermes ursulae (Isoptera, Kalotermitidae), a new drywood termite from the Caribbean coast of Colombia. ZooKeys 1057.",
    "doi": "10.3897/zookeys.1057.65877"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

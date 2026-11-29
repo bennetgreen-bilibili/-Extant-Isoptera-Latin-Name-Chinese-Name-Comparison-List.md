@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "大前白蚁属（Megaprotermes）仅 1 种，见于非洲区；Ruelle 于 1978 年以希腊语「大」的 mega- 加前白蚁属（Protermes）为其命名（程冬保、杨兆芬 2014）。",
+     "text_en": "Megaprotermes was named by Ruelle in 1978, combining the Greek mega-, large, with Protermes; the genus contains 1 species in the Afrotropical region (Cheng & Yang 2014).",
+     "text_es": "Megaprotermes fue nombrado por Ruelle en 1978, combinando el griego mega-, «grande», con Protermes; el género contiene 1 especie de la región afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

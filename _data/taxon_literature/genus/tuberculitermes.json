@@ -1,0 +1,34 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "Holmgren 1912 年命名的小瘤白蚁属（Tuberculitermes）含 3 个非洲区种；属名词根 tubercul- 在拉丁语中意为「小瘤」（程冬保、杨兆芬 2014）。",
+     "text_en": "Tuberculitermes was established by Holmgren in 1912 and contains three species, all in the African region; the element tubercul- comes from Latin and means “small tubercle” (Cheng & Yang 2014).",
+     "text_es": "Tuberculitermes fue establecido por Holmgren en 1912 y contiene tres especies, todas en la región africana; el elemento tubercul- procede del latín y significa «tubérculo pequeño» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "非洲中部与西部的小瘤白蚁属（Tuberculitermes）专性或兼性地取食其他白蚁建造的蚁丘。",
+     "text_en": "Species of Tuberculitermes in central and western Africa feed obligately or facultatively on the mounds built by other termites.",
+     "text_es": "Las especies de Tuberculitermes del centro y oeste de África se alimentan de forma obligada o facultativa de los montículos construidos por otras termitas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

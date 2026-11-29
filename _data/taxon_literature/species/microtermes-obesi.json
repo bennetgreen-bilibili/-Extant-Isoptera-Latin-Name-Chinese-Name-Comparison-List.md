@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "作为地下害虫",
+   "heading_en": "As an underground pest",
+   "heading_es": "Como plaga subterránea",
+   "paragraphs": [
+    {
+     "text": "奥贝斯小白蚁（Microtermes obesi）是有害的地下白蚁之一，也危害巴基斯坦的房屋木结构（Rajagopal，2002；程冬保、杨兆芬 2014）。",
+     "text_en": "Microtermes obesi is one of the damaging subterranean termites and also attacks structural timber of houses in Pakistan (Rajagopal, 2002; Cheng & Yang 2014).",
+     "text_es": "Microtermes obesi es una de las termitas subterráneas dañinas y ataca además la madera estructural de las viviendas de Pakistán (Rajagopal, 2002; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Rajagopal D. 2002. 33 economically important termite species in India. Sociobiology, 40( 1): 33—46"
+ ]
+}

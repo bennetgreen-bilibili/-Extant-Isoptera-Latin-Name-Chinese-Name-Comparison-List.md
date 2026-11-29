@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "蚁巢甲烷浓度",
+   "heading_en": "Methane concentration in the nest",
+   "heading_es": "Concentración de metano en el nido",
+   "paragraphs": [
+    {
+     "text": "劳拉弓白蚁（Amitermes laurensis）蚁巢内的甲烷浓度为 0.005%，高于乳色乳白蚁（Coptotermes lacteus）蚁丘所测的 0.002%，两者相差一倍以上（程冬保、杨兆芬 2014）。",
+     "text_en": "The methane concentration inside nests of Amitermes laurensis is 0.005%, more than double the 0.002% measured in mounds of Coptotermes lacteus (Cheng & Yang 2014).",
+     "text_es": "La concentración de metano en el interior de los nidos de Amitermes laurensis es del 0,005 %, más del doble del 0,002 % medido en los montículos de Coptotermes lacteus (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "头部、上颚与尾须",
+   "heading_en": "Head, mandibles and cerci",
+   "heading_es": "Cabeza, mandíbulas y cercos",
+   "paragraphs": [
+    {
+     "text": "古白蚁科（Archotermopsidae）左上颚有 1 枚端齿与 3 枚缘齿，右上颚有 1 枚端齿与 2 枚缘齿、第 1 缘齿基部另有一枚小附齿（程冬保、杨兆芬 2014）。",
+     "text_en": "Archotermopsidae has one apical and three marginal teeth on the left mandible, and one apical and two marginal teeth on the right mandible with an additional small accessory tooth at the base of the first marginal tooth (Cheng & Yang 2014).",
+     "text_es": "Archotermopsidae tiene un diente apical y tres marginales en la mandíbula izquierda, y un diente apical y dos marginales en la derecha, con un pequeño diente accesorio adicional en la base del primer diente marginal (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "古白蚁属（Archotermopsis）的尾须为 4 或 5 节，而白蚁多数类群只有 2 节；本科与草白蚁科、澳白蚁科同属保留较多祖征的类群。",
+     "text_en": "Archotermopsis has four or five cercal articles, whereas most termites have only two; the family belongs with Hodotermitidae and Mastotermitidae among the groups retaining more plesiomorphic characters.",
+     "text_es": "Archotermopsis tiene cuatro o cinco artejos cercales, mientras que la mayoría de las termitas solo tiene dos; la familia se sitúa junto a Hodotermitidae y Mastotermitidae entre los grupos que conservan más caracteres plesiomórficos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化道与腹板腺",
+   "heading_en": "Alimentary canal and sternal gland",
+   "heading_es": "Tubo digestivo y glándula esternal",
+   "paragraphs": [
+    {
+     "text": "本科有 8 根马氏管；古白蚁属（Archotermopsis）有 5 个中肠盲囊，动白蚁属（Zootermopsis）有 4 个，多于胄白蚁科扁头洞白蚁（Porotermes planiceps）的 3 个（程冬保、杨兆芬 2014）。",
+     "text_en": "The family has eight Malpighian tubules; Archotermopsis has five midgut caeca and Zootermopsis four, more than the three caeca of Porotermes planiceps in Stolotermitidae (Cheng & Yang 2014).",
+     "text_es": "La familia tiene ocho túbulos de Malpighi; Archotermopsis posee cinco ciegos del intestino medio y Zootermopsis cuatro, más que los tres de Porotermes planiceps en Stolotermitidae (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科腹板腺位于第 5 腹片前，因具真正的表皮通道而出现 III 型细胞，与 I 型、II 型细胞共存；内华达动白蚁（Zootermopsis nevadensis）工蚁腹板腺约 200 µm 长、50 µm 高，属 I+II+III 型。",
+     "text_en": "The sternal gland of the family lies in front of sternite 5 and, possessing true cuticular ducts, contains type III cells together with type I and II cells; in Zootermopsis nevadensis the worker gland is about 200 µm long and 50 µm high and belongs to the I+II+III type.",
+     "text_es": "La glándula esternal de la familia se sitúa delante del esternito 5 y, al poseer verdaderos conductos cuticulares, contiene células de tipo III junto con células de tipo I y II; en Zootermopsis nevadensis la glándula de la obrera mide unos 200 µm de largo y 50 µm de alto y es del tipo I+II+III.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "生殖系统与背板腺",
+   "heading_en": "Reproductive system and tergal glands",
+   "heading_es": "Sistema reproductor y glándulas tergales",
+   "paragraphs": [
+    {
+     "text": "本科精巢每侧有 8~10 个精巢叶（古白蚁属 8~10 个），每叶由 6 个精巢小管复合而成，每个精巢约 50 个小管；罗夫顿古白蚁（Archotermopsis wroughtoni）蚁后每侧有 30~45 根卵巢管（程冬保、杨兆芬 2014）。",
+     "text_en": "Each testis of the family has 8–10 follicles (8–10 in Archotermopsis), each follicle built from six testicular tubules, giving about 50 tubules per testis; the queen of Archotermopsis wroughtoni has 30–45 ovarioles per side (Cheng & Yang 2014).",
+     "text_es": "Cada testículo de la familia tiene 8–10 folículos (8–10 en Archotermopsis), cada folículo formado por seis túbulos testiculares, lo que da unos 50 túbulos por testículo; la reina de Archotermopsis wroughtoni tiene 30–45 ovariolas por lado (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "内华达动白蚁雌雄成虫都没有背板腺，是本科与草白蚁科共有的退化现象；澳白蚁科的 8 个背板腺被视为祖征。",
+     "text_en": "Adults of Zootermopsis nevadensis lack tergal glands in both sexes, a reduction shared with Hodotermitidae; the eight tergal glands of Mastotermitidae are regarded as plesiomorphic.",
+     "text_es": "La familia tiene ocho túbulos de Malpighi; Archotermopsis posee cinco ciegos del intestino medio y Zootermopsis cuatro, más que los tres de Porotermes planiceps en Stolotermitidae.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Grassé（1949）把原白蚁亚科提升为原白蚁科（<i>Termopsidae</i>），理由是这一类群栖居木材且没有工蚁品级，与食草、有工蚁的草白蚁科分开（程冬保、杨兆芬 2014）。",
+     "text_en": "Grassé (1949) raised the subfamily Termopsinae to family rank as <i>Termopsidae</i> because these termites live in wood and have no worker caste, which separates them from the grass-feeding <i>Hodotermitidae</i> with their true workers (Cheng & Yang 2014).",
+     "text_es": "Grassé (1949) elevó la subfamilia Termopsinae a la categoría de familia como <i>Termopsidae</i> porque estas termitas viven en la madera y carecen de casta de obreras, lo que las separa de <i>Hodotermitidae</i>, que se alimenta de hierba y posee obreras verdaderas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "2009 年体系新设古白蚁科（<i>Archotermopsidae</i>）取代原白蚁科这一科名，科内只有古白蚁属（<i>Archotermopsis</i>）、原白蚁属（<i>Hodotermopsis</i>）与动白蚁属（<i>Zootermopsis</i>）3 属，分布于东洋区与新北区。",
+     "text_en": "The 2009 classification replaced the name <i>Termopsidae</i> with the newly established <i>Archotermopsidae</i>, containing only three genera, <i>Archotermopsis</i>, <i>Hodotermopsis</i> and <i>Zootermopsis</i>, in the Oriental and Nearctic regions.",
+     "text_es": "La clasificación de 2009 sustituyó el nombre <i>Termopsidae</i> por el de nueva creación <i>Archotermopsidae</i>, que contiene sólo tres géneros, <i>Archotermopsis</i>, <i>Hodotermopsis</i> y <i>Zootermopsis</i>, en las regiones oriental y neártica.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态与食性",
+   "heading_en": "Morphology and feeding",
+   "heading_es": "Morfología y alimentación",
+   "paragraphs": [
+    {
+     "text": "古白蚁科有翅成虫无单眼，尾须 1~8 节，触角 13~32 节，左上颚具 3 个缘齿，跗节 4 或 5 节；该科白蚁一般生活在潮湿森林中，蛀食活树与树桩，营木栖巢，木白蚁科与古白蚁科的大部分种类都在木块中营巢，食物与巢居同在一处（程冬保、杨兆芬 2014）。",
+     "text_en": "Alates of <i>Archotermopsidae</i> lack ocelli, have one to eight cercal segments, 13–32 antennal segments, three marginal teeth on the left mandible and four or five tarsal segments; the family lives in humid forests, boring into living trees and stumps and nesting in wood, and most species of <i>Kalotermitidae</i> and <i>Archotermopsidae</i> nest inside pieces of wood, with food and nest in the same place (Cheng & Yang 2014).",
+     "text_es": "Los alados de <i>Archotermopsidae</i> carecen de ocelos, tienen de uno a ocho segmentos de cercos, 13–32 segmentos antenales, tres dientes marginales en la mandíbula izquierda y cuatro o cinco segmentos tarsales; la familia vive en bosques húmedos, perfora árboles vivos y tocones y anida en la madera, y la mayoría de las especies de <i>Kalotermitidae</i> y <i>Archotermopsidae</i> anidan dentro de piezas de madera, con el alimento y el nido en el mismo lugar (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Grasse P P. 1949. Ordre des Isopteres ou termites//Grasse P P. Traite de Zoologie. Vbl IX. Paris: Masson: 408-544"
+ ]
+}

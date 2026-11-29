@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "西印度群岛的 16S 系统发育与科级归属",
@@ -55,6 +55,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态特征",
+   "heading_en": "Morphology",
+   "heading_es": "Morfología",
+   "paragraphs": [
+    {
+     "text": "异白蚁属（Heterotermes）多数种类生活在热带，少数进入干旱或沙漠环境，所筑蚁路窄于散白蚁属；有翅成虫淡黄色、上颚细长，表皮含异哌嗪而缺少散白蚁属的 7 种碳氢化合物，肠道内的原生动物也较简单（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the generic diagnosis in Cheng and Yang (2014), most Heterotermes species live in the tropics and a few enter arid or desert habitats, and their galleries are narrower than those of Reticulitermes. The alates are pale yellow with slender mandibles; the cuticle contains a particular piperazine and lacks the 7 hydrocarbons of Reticulitermes, and the gut protozoa are simpler.",
+     "text_es": "Según la diagnosis genérica de Cheng y Yang (2014), la mayoría de las especies de Heterotermes vive en el trópico y unas pocas penetran en ambientes áridos o desérticos, y sus galerías son más estrechas que las de Reticulitermes. Los alados son amarillo pálido con mandíbulas finas; la cutícula contiene una piperazina característica y carece de los 7 hidrocarburos de Reticulitermes, y los protozoos intestinales son más simples.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "异白蚁属（Heterotermes）由 Froggatt 于 1897 年定名，共 30 种，以东洋区为主，澳洲区、新热带区、新北区、古北区与非洲区依次有分布（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the distribution data in Cheng and Yang (2014), Heterotermes was named by Froggatt in 1897 and contains 30 species, mainly Oriental, with further species in the Australian, Neotropical, Nearctic, Palaearctic and Afrotropical regions.",
+     "text_es": "Según los datos de distribución de Cheng y Yang (2014), Heterotermes fue nombrado por Froggatt en 1897 y contiene 30 especies, principalmente orientales, con otras en las regiones australiana, neotropical, neártica, paleártica y afrotropical.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的化石名录，异白蚁属（Heterotermes）的化石产自墨西哥恰帕斯的中新世琥珀，为成虫标本。",
+     "text_en": "According to the fossil list compiled in Cheng and Yang (2014), Heterotermes is represented by adult fossils in Miocene amber from Chiapas, Mexico.",
+     "text_es": "Según la lista de fósiles de Cheng y Yang (2014), Heterotermes está representado por fósiles de adultos en ámbar del mioceno de Chiapas, México.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -72,6 +117,11 @@
    "id": "S0368",
    "citation": "Bourguignon, T.; Lo, N.; Šobotník, J.; Sillam-Dussès, D.; Roisin, Y.; Evans, T. A. 2016. Oceanic dispersal, vicariance and human introduction shaped the modern distribution of the termites Reticulitermes, Heterotermes and Coptotermes. Proceedings of the Royal Society B.",
    "url": "https://doi.org/10.1098/rspb.2016.0179"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

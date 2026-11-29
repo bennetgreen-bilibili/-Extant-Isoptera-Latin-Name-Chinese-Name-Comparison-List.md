@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "奇齿白蚁属（Allodontermes）仅见于非洲区，属内 3 种，Silvestri 在 1912 年为它命名（程冬保、杨兆芬 2014）。",
+     "text_en": "Allodontermes is an Afrotropical genus named by Silvestri in 1912 and contains three species (Cheng & Yang 2014).",
+     "text_es": "Allodontermes es un género afrotropical nombrado por Silvestri en 1912 y contiene tres especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

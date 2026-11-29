@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "活树内筑巢",
+   "heading_en": "Nesting inside living trees",
+   "heading_es": "Nidificación en árboles vivos",
+   "paragraphs": [
+    {
+     "text": "弗伦奇乳白蚁（Coptotermes frenchi）在活树的根冠或树干下端筑巢，尤其喜欢在桉树内筑巢，巢完全位于树干基部内部，外部不易察觉（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes frenchi nests in the root crown or the lower trunk of living trees and prefers eucalypts in particular, the nest lying entirely inside the base of the trunk and being hard to detect from outside (Cheng & Yang 2014).",
+     "text_es": "Coptotermes frenchi nidifica en la corona radical o en la parte baja del tronco de árboles vivos y prefiere en especial los eucaliptos; el nido queda completamente dentro de la base del tronco y es difícil de detectar desde fuera (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "林业危害与书中的名称",
+   "heading_en": "Forestry damage and the name used in the book",
+   "heading_es": "Daños forestales y el nombre usado en la obra",
+   "paragraphs": [
+    {
+     "text": "弗伦奇乳白蚁（Coptotermes frenchi，书中作大唇乳白蚁）与岛生新白蚁（Neotermes insularis）是对林业危害较重的两种白蚁，前者在活树内筑巢造成的内部空洞使木材失去商用价值（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes frenchi — called 大唇乳白蚁 in Cheng and Yang (2014) — and Neotermes insularis are the two termites doing the heavier damage to forestry, the internal hollowing caused by the former's in-tree nesting destroying the commercial value of the timber.",
+     "text_es": "Coptotermes frenchi —llamada 大唇乳白蚁 en Cheng y Yang (2014)— y Neotermes insularis son las dos termitas que causan mayores daños forestales, y el ahuecamiento interno provocado por la nidificación de la primera destruye el valor comercial de la madera.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

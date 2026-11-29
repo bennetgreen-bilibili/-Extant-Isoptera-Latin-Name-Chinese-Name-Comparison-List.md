@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "巢型与密度",
+   "heading_en": "Nest type and density",
+   "heading_es": "Tipo de nido y densidad",
+   "paragraphs": [
+    {
+     "text": "土耳其斯坦无刺白蚁（Anacanthotermes turkestanicus）多筑地下巢，少数筑 5~10 cm 高的蚁丘，密度为每公顷 6~25 个（程冬保、杨兆芬 2014）。",
+     "text_en": "Anacanthotermes turkestanicus mostly builds subterranean nests and only occasionally low mounds 5–10 cm high, at densities of 6–25 per hectare (Cheng & Yang 2014).",
+     "text_es": "Anacanthotermes turkestanicus construye sobre todo nidos subterráneos y solo de forma ocasional montículos de 5–10 cm de altura, con densidades de 6–25 por hectárea (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "中亚的建筑危害",
+   "heading_en": "Damage to buildings in Central Asia",
+   "heading_es": "Daños a edificios en Asia Central",
+   "paragraphs": [
+    {
+     "text": "在乌兹别克斯坦的灌溉地和旱地上，土耳其斯坦无刺白蚁（Anacanthotermes turkestanicus）与安格无刺白蚁（Anacanthotermes ahngerianus）都危害房屋建筑，前者的危害程度高于后者（程冬保、杨兆芬 2014）。",
+     "text_en": "On irrigated and dry land in Uzbekistan both Anacanthotermes turkestanicus and Anacanthotermes ahngerianus damage buildings, with the former causing the more severe damage (Cheng & Yang 2014).",
+     "text_es": "En tierras irrigadas y de secano de Uzbekistán tanto Anacanthotermes turkestanicus como Anacanthotermes ahngerianus dañan los edificios, y la primera causa daños más graves (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

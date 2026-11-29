@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "品级特异的 DNA 甲基化与科级归属",
@@ -31,6 +31,75 @@
      "text_es": "Según el resumen, Wang et al. (2022) emplearon genes nucleares de ARNr y genomas mitocondriales de 27 muestras para confirmar la monofilia de Teletisoptera, con Stolotermitidae separándose de Hodotermitidae más Archotermopsidae hace unos 100 Ma; Archotermopsidae resultó parafilética y quedó restringida a <i>Archotermopsis</i> y <i>Zootermopsis</i>."
     }
    ]
+  },
+  {
+   "heading": "腹板腺与背板腺的有无",
+   "heading_en": "Presence and absence of sternal and tergal glands",
+   "heading_es": "Presencia y ausencia de glándulas esternales y tergales",
+   "paragraphs": [
+    {
+     "text": "内华达动白蚁（Zootermopsis nevadensis）工蚁的腹板腺位于第 4 腹片前，长约 200 µm、厚约 50 µm，由 I 型、II 型与 III 型三种细胞构成，是少数保留 III 型细胞的低等白蚁之一（程冬保、杨兆芬 2014）。",
+     "text_en": "The worker sternal gland of Zootermopsis nevadensis lies in front of sternite 4, is about 200 µm long and 50 µm thick, and is built of type I, type II and type III cells, one of the few lower termites retaining type III cells (Cheng & Yang 2014).",
+     "text_es": "La glándula esternal de la obrera de Zootermopsis nevadensis se sitúa delante del esternito 4, mide unos 200 µm de largo y 50 µm de grosor, y está formada por células de tipo I, II y III, una de las pocas termitas inferiores que conservan células de tipo III (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种没有背板腺，是低等白蚁中的例外之一；缺少背板腺意味着分飞后的配对不依赖背板腺分泌物。",
+     "text_en": "The species lacks tergal glands, one of the exceptions among lower termites; the absence implies that pairing after the nuptial flight does not rely on tergal-gland secretions.",
+     "text_es": "La especie carece de glándulas tergales, una de las excepciones entre las termitas inferiores; su ausencia implica que el emparejamiento tras el vuelo nupcial no depende de secreciones de glándulas tergales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠产氢与能量回收",
+   "heading_en": "Hindgut hydrogen production and energy recovery",
+   "heading_es": "Producción de hidrógeno en el intestino posterior y recuperación de energía",
+   "paragraphs": [
+    {
+     "text": "内华达动白蚁（Zootermopsis nevadensis）、北美散白蚁（Reticulitermes flavipes）与第二堆砂白蚁（Cryptotermes secundus）的产氢量为每肠每小时 15~470 nmol，相当于每升肠内容物每天产生 34 L 氢气；氢几乎无损失地被再循环，为白蚁增加约 20% 的能量（程冬保、杨兆芬 2014）。",
+     "text_en": "Zootermopsis nevadensis, Reticulitermes flavipes and Cryptotermes secundus produce 15–470 nmol of hydrogen per gut per hour, equivalent to 34 L of hydrogen per litre of gut contents per day; the gas is recycled almost without loss and adds about 20 % to the energy budget of the termite.",
+     "text_es": "Zootermopsis nevadensis, Reticulitermes flavipes y Cryptotermes secundus producen 15–470 nmol de hidrógeno por intestino y hora, equivalentes a 34 L de hidrógeno por litro de contenido intestinal y día; el gas se recicla casi sin pérdidas y añade alrededor del 20 % al balance energético de la termita.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "这一数值由 3 科 3 种低等白蚁合并测得，书中以它说明木食性白蚁后肠的氢循环效率；氢在降解木质纤维素的过程中充当中间体，被产乙酸菌重新利用。",
+     "text_en": "The figure comes from combined measurements on three species in three families of lower termites, and Cheng and Yang (2014) uses it to show the efficiency of hydrogen cycling in the hindgut of wood-feeding termites, hydrogen serving as an intermediate of lignocellulose degradation that acetogens reuse.",
+     "text_es": "La cifra procede de mediciones conjuntas en tres especies de tres familias de termitas inferiores, y Cheng y Yang (2014) la emplea para mostrar la eficiencia del ciclo del hidrógeno en el intestino posterior de las termitas xilófagas, donde el hidrógeno actúa como intermediario de la degradación de la lignocelulosa que las acetógenas reutilizan.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "孤雌生殖与筑巢取食",
+   "heading_en": "Parthenogenesis and nest-site feeding",
+   "heading_es": "Partenogénesis y alimentación en el lugar del nido",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》引 Light（1944）的记载，孤雌生殖首先在内华达动白蚁（Zootermopsis nevadensis）中得到证实，与狭颈动白蚁（Zootermopsis angusticollis）的记录同出一文。",
+     "text_en": "Citing Light (1944), Cheng and Yang (2014) notes that parthenogenesis was first demonstrated in Zootermopsis nevadensis, in the same paper that reported it for Zootermopsis angusticollis.",
+     "text_es": "Citando a Light (1944), Cheng y Yang (2014) señala que la partenogénesis se demostró por primera vez en Zootermopsis nevadensis, en el mismo trabajo que la refirió para Zootermopsis angusticollis.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "在食物选择上，筑单块型蚁巢的内华达动白蚁（Zootermopsis nevadensis）繁殖蚁把树木形成层作为所建巢的基地，理由是形成层的氮和其他营养成分含量较高。",
+     "text_en": "In its choice of food, the reproductives of the single-piece-nesting Zootermopsis nevadensis take the cambium of a tree as the base of the new nest because the cambium is richer in nitrogen and other nutrients.",
+     "text_es": "En la elección del alimento, los reproductores de Zootermopsis nevadensis, que construye nidos de pieza única, toman el cámbium del árbol como base del nuevo nido porque el cámbium es más rico en nitrógeno y otros nutrientes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -43,6 +112,13 @@
    "id": "S0196",
    "citation": "Wang M.; Hellemans S.; Šobotník J.; et al. 2022. Phylogeny, biogeography and classification of Teletisoptera (Blattaria: Isoptera). Systematic Entomology.",
    "doi": "10.1111/syen.12548"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Light S F. 1944. Parthenogenesis in termites of the genus Zootermopsis."
  ]
 }

@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "缩白蚁属（Constrictotermes）有 7 种，只在新热带区，1910 年经 Holmgren 定名（程冬保、杨兆芬 2014）。",
+     "text_en": "The Neotropical Constrictotermes holds seven species; the genus name goes back to Holmgren (1910; Cheng & Yang 2014).",
+     "text_es": "El neotropical Constrictotermes comprende siete especies; el nombre del género se remonta a Holmgren (1910; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "缩白蚁属（Constrictotermes）的化石记录只有 Constrictotermes electroconstrictus，标本为多米尼加中新世琥珀中的兵蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "The single fossil of Constrictotermes is Constrictotermes electroconstrictus, a soldier preserved in Miocene Dominican amber (Cheng & Yang 2014).",
+     "text_es": "El único fósil de Constrictotermes es Constrictotermes electroconstrictus, un soldado conservado en el ámbar mioceno de la República Dominicana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

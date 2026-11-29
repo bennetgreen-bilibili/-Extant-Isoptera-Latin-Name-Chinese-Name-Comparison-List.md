@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "西印度群岛的分布",
@@ -38,6 +38,29 @@
      "text_es": "Los tres bioensayos del estudio, con diez repeticiones cada uno a 24–26 °C y 80 % de humedad relativa, compararon grupos de 100 y 200 individuos con proporciones de soldados del 5 % y del 20 %; en las colonias de campo los forrajeadores consistían en 95 % de obreras, 3 % de soldados menores y 2 % de soldados mayores. Los autores sugieren por ello que la fase exploratoria del forrajeo de <i>Heterotermes tenuis</i> está regulada por el número de soldados presentes en el territorio de forrajeo."
     }
    ]
+  },
+  {
+   "heading": "侦察兵式的觅食分工",
+   "heading_en": "Scout-like division of foraging labour",
+   "heading_es": "División del trabajo de forrajeo tipo explorador",
+   "paragraphs": [
+    {
+     "text": "据 Casarin 等（2008）的研究，细瘦异白蚁（Heterotermes tenuis）的兵蚁参与觅食并存在分工：第一阶段由小兵蚁充当侦察兵寻找食物，第二阶段侦察兵返回巢内招募大量工蚁前往觅食点（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Casarin et al. (2008), Cheng and Yang (2014) reports that the soldiers of Heterotermes tenuis take part in foraging with a division of labour: in the first phase minor soldiers act as scouts searching for food, and in the second phase the scouts return to the nest and recruit large numbers of workers to the feeding site.",
+     "text_es": "Citando a Casarin et al. (2008), Cheng y Yang (2014) indica que los soldados de Heterotermes tenuis participan en el forrajeo con una división del trabajo: en la primera fase los soldados menores actúan como exploradores que buscan alimento y en la segunda los exploradores vuelven al nido y reclutan gran número de obreras hacia el punto de alimentación.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "细瘦异白蚁（Heterotermes tenuis）严重危害桉树和甘蔗，是南美人工林与甘蔗种植中需要注意的种。",
+     "text_en": "Heterotermes tenuis severely damages eucalypts and sugarcane and is a species to be reckoned with in South American plantations and cane fields.",
+     "text_es": "Heterotermes tenuis daña gravemente los eucaliptos y la caña de azúcar y es una especie a tener en cuenta en las plantaciones y cañaverales sudamericanos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -50,6 +73,11 @@
    "id": "S0199",
    "citation": "Casarin, F. E., Costa-Leonardo, A. M. & Arab, A. (2008). Soldiers initiate foraging activities in the subterranean termite, Heterotermes tenuis. Journal of Insect Science, 8.",
    "doi": "10.1673/031.008.0201"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

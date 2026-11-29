@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "研究记述",
@@ -15,6 +15,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "囊节与铜蛋白",
+   "heading_en": "Pouches and a copper protein",
+   "heading_es": "Bolsas y una proteína de cobre",
+   "paragraphs": [
+    {
+     "text": "塔拉夸新扭白蚁（Neocapritermes taracua）工蚁在胸部与腹部之间有 2 个囊节；年老工蚁的囊节含铜蛋白而呈蓝色，毒性也更大（程冬保、杨兆芬 2014）。",
+     "text_en": "Workers of Neocapritermes taracua have two abdominal pouches between thorax and abdomen; in old workers the pouches contain a copper protein, giving them a blue colour and greater toxicity (Cheng & Yang 2014).",
+     "text_es": "Las obreras de Neocapritermes taracua tienen dos bolsas entre el tórax y el abdomen; en las obreras viejas las bolsas contienen una proteína de cobre que les da color azul y mayor toxicidad (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "爆裂防御与黏质晶体",
+   "heading_en": "Explosive defence and sticky crystals",
+   "heading_es": "Defensa explosiva y cristales pegajosos",
+   "paragraphs": [
+    {
+     "text": "同书引 Sobotnik 等（2012）的观察记述，遇侵犯时年老工蚁的背囊爆裂，蓝色囊液与相邻腺体的腺液混合成有毒液滴，喷出后成为蓝色的黏质晶体（程冬保、杨兆芬 2014）。",
+     "text_en": "Sobotnik et al. (2012), cited there, describe that on attack the dorsal pouches of old workers burst, the blue pouch fluid mixing with the secretion of adjacent glands into a toxic droplet that hardens on ejection into blue sticky crystals (Cheng & Yang 2014).",
+     "text_es": "Sobotnik et al. (2012), citados allí, describen que al ser atacadas las bolsas dorsales de las obreras viejas estallan y el líquido azul se mezcla con la secreción de glándulas adyacentes formando una gota tóxica que al proyectarse se convierte en cristales azules pegajosos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,11 @@
    "id": "S0191",
    "citation": "Simon Hellemans; Klára Dolejšová; Jan Křivánek; Denis Fournier; Robert Hanus; Yves Roisin 2019 Widespread occurrence of asexual reproduction in higher termites of the Termes group (Termitidae: Termitinae). Springer Science and Business Media LLC.",
    "doi": "10.1186/s12862-019-1459-3"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

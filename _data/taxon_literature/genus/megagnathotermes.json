@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "大颚白蚁属（Megagnathotermes）由 Silvestri 于 1914 年建立，仅 2 种，属名以希腊语「大」的 mega- 与「颚」的 gnatho- 构成（程冬保、杨兆芬 2014）。",
+     "text_en": "Megagnathotermes was named by Silvestri in 1914, joining the Greek mega-, large, with gnatho-, jaw; the genus contains 2 species (Cheng & Yang 2014).",
+     "text_es": "Megagnathotermes fue nombrado por Silvestri en 1914, uniendo el griego mega-, «grande», con gnatho-, «mandíbula»; el género contiene 2 especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

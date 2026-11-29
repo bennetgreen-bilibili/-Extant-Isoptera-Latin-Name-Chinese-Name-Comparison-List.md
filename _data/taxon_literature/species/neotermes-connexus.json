@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "蒸气处理中的前兵蚁-若蚁",
+   "heading_en": "Presoldier-nymphs under vapour treatment",
+   "heading_es": "Presoldado-ninfa durante el tratamiento con vapor",
+   "paragraphs": [
+    {
+     "text": "把连接新白蚁（Neotermes connexus）倒数第 2 龄若蚁置于 ZR-512 或 ZR-515 的饱和蒸气中 3 周，可使其变成前兵蚁-若蚁，继续处理 2~3 周后蜕皮为具翅芽的兵蚁（Myles，1980；程冬保、杨兆芬 2014）。",
+     "text_en": "Penultimate-instar nymphs of Neotermes connexus kept for three weeks in saturated vapour of ZR-512 or ZR-515 become presoldier-nymphs, moulting after two to three more weeks into soldiers that still carry wing buds (Myles, 1980; Cheng & Yang 2014).",
+     "text_es": "Las ninfas del penúltimo estadio de Neotermes connexus mantenidas tres semanas en vapor saturado de ZR-512 o ZR-515 se convierten en presoldado-ninfa y mudan tras dos o tres semanas más a soldados que aún llevan esbozos alares (Myles, 1980; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "取出后形成的成虫-兵蚁品级",
+   "heading_en": "The adult-soldier caste formed after removal",
+   "heading_es": "La casta adulto-soldado formada tras la retirada",
+   "paragraphs": [
+    {
+     "text": "后续观察显示，把处理过的个体从蒸气中取出后 3~4 周，它们蜕皮为兼具成虫与兵蚁特征的「成虫-兵蚁」双重品级（程冬保、杨兆芬 2014）。",
+     "text_en": "Follow-up observations in Cheng and Yang (2014) show that, three to four weeks after removal from the vapour, the treated individuals moult into an adult-soldier intercaste combining features of both castes.",
+     "text_es": "Las observaciones posteriores recopiladas en Cheng y Yang (2014) muestran que, tres o cuatro semanas después de retirarlos del vapor, los individuos tratados mudan a una intercasta adulto-soldado que combina rasgos de ambas castas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Myles T G. 1980. The production of soldier-alate \"double castesM with juvenile hormone analogues in Neotermes connexus. American Zoologist, 20: 937"
+ ]
+}

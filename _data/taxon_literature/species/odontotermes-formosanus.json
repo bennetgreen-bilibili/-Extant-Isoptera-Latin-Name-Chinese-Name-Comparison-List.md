@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "台湾巢内的炭角菌多样性",
@@ -54,6 +54,160 @@
      "text_es": "El Treatise registra el basónimo de <i>Odontotermes formosanus</i> como la combinación antigua <i>Termes formosana</i> Shiraki, 1909, basada en sintipos alados de paradero desconocido procedentes de Taiwán."
     }
    ]
+  },
+  {
+   "heading": "复眼结构与感光峰值",
+   "heading_en": "Compound-eye structure and spectral sensitivity",
+   "heading_es": "Estructura del ojo compuesto y sensibilidad espectral",
+   "paragraphs": [
+    {
+     "text": "黑翅土白蚁（Odontotermes formosanus）有翅成虫复眼约含 360 个小眼，晶锥直径约 12 µm、视杆约 9 µm；光适应时色素颗粒偏于视杆上侧，暗适应时分布于视杆两侧（胡剑等 2009；程冬保、杨兆芬 2014）。",
+     "text_en": "The alate compound eye of Odontotermes formosanus contains about 360 ommatidia, with a crystalline cone about 12 µm and a rhabdom about 9 µm in diameter; pigment granules lie above the rhabdom in the light-adapted state and on both sides of it in the dark-adapted state (Hu et al. 2009; Cheng & Yang 2014).",
+     "text_es": "El ojo compuesto del alado de Odontotermes formosanus contiene unos 360 omatidios, con un cono cristalino de unos 12 µm y un rabdomo de unos 9 µm de diámetro; los gránulos de pigmento se sitúan sobre el rabdomo en estado adaptado a la luz y a ambos lados en estado adaptado a la oscuridad (Hu et al. 2009; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "其感光峰值在 523 nm（绿光）与 388 nm（紫光），次峰依次为 468、588、603 与 628 nm（胡剑 2007），与台湾乳白蚁（Coptotermes formosanus）对蓝绿光的趋性相近。",
+     "text_en": "Its spectral sensitivity peaks at 523 nm (green) and 388 nm (violet), with secondary peaks at 468, 588, 603 and 628 nm (Hu 2007), similar to the blue-green preference of Coptotermes formosanus.",
+     "text_es": "Su sensibilidad espectral presenta máximos en 523 nm (verde) y 388 nm (violeta), con máximos secundarios en 468, 588, 603 y 628 nm (Hu 2007), similar a la preferencia por el azul-verde de Coptotermes formosanus.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "生殖系统与品级差异",
+   "heading_en": "Reproductive system and caste differences",
+   "heading_es": "Sistema reproductor y diferencias de casta",
+   "paragraphs": [
+    {
+     "text": "该种蚁后每侧卵巢有 2,000~3,700 根卵巢管，为记录到的白蚁最高值之一；有翅成虫功能性卵巢管仅 6~13 条，非功能性卵巢管 250~280 条（程冬保、杨兆芬 2014）。",
+     "text_en": "The queen has 2,000–3,700 ovarioles per ovary, among the highest values recorded for termites; alates carry only 6–13 functional ovarioles and 250–280 non-functional ones (Cheng & Yang 2014).",
+     "text_es": "La reina tiene 2.000–3.700 ovariolas por ovario, uno de los valores más altos registrados en termitas; los alados solo presentan 6–13 ovariolas funcionales y 250–280 no funcionales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种蚁王的精巢叶数显著多于雄性有翅成虫，说明蚁王在建立群落后的生殖成熟伴随精巢结构的明显增殖；工蚁中肠长度接近兵蚁的 2 倍。",
+     "text_en": "The king has significantly more testicular follicles than the male alate, so reproductive maturation after colony founding is accompanied by marked proliferation of testicular structure; the worker midgut is nearly twice as long as that of the soldier.",
+     "text_es": "El rey tiene significativamente más folículos testiculares que el alado macho, de modo que la maduración reproductiva tras la fundación de la colonia va acompañada de una marcada proliferación de la estructura testicular; el intestino medio de la obrera es casi el doble de largo que el del soldado.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级组成与巢群",
+   "heading_en": "Castes and colony size",
+   "heading_es": "Castas y tamaño de la colonia",
+   "paragraphs": [
+    {
+     "text": "一个巢内见 2 头大小不等的翅芽型兵蚁、10 头白兵蚁和 13 头工蚁，后胸均具 1 对翅芽，可能是未来的补充型繁殖蚁；2012 年 8 月自 1 巢采得 2 头蚁后、6 头蚁王，其中 1 头蚁后严重膨腹，另 1 头较小、背存翅鳞，被疑为成蚁型补充繁殖蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Among the caste anomalies compiled by Cheng and Yang (2014), one nest contained 2 wing-bud soldiers of unequal size, 10 white soldiers and 13 workers, all with a pair of wing buds on the metathorax and possibly future replacement reproductives; a nest collected in August 2012 yielded 2 queens and 6 kings, one queen with a greatly distended abdomen and the other smaller, retaining wing scales and suspected of being an adultoid replacement reproductive.",
+     "text_es": "Entre las anomalías de castas recopiladas por Cheng y Yang (2014), un nido contenía 2 soldados con esbozos alares de tamaño desigual, 10 soldados blancos y 13 obreras, todos con un par de esbozos alares en el metatórax, posiblemente reproductores de sustitución futuros; un nido recogido en agosto de 2012 contenía 2 reinas y 6 reyes, una con el abdomen muy distendido y la otra más pequeña, con escamas alares, sospechosa de ser una reproductora adultoide de sustitución.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种的蚁巢常深达 2 m 以上，有的可达 5 m，主巢位于地表下 1~2 m；主巢通常维持 24~26 ℃，冬季周围土温降至 9~16 ℃ 时巢温不低于 20 ℃，夏季土温超过 40 ℃ 时巢温一般不超过 28 ℃，主巢腔空气湿度高达 95%~100%，菌圃及其周围泥土可达 99%~100%。",
+     "text_en": "For nest dimensions and inner conditions, Cheng and Yang (2014) gives nests commonly deeper than 2 m and sometimes 5 m, with the main nest 1–2 m below the surface; the main nest is usually kept at 24–26 °C — not below 20 °C when the surrounding soil falls to 9–16 °C in winter, and generally not above 28 °C when the soil exceeds 40 °C in summer — while the air in the main chamber reaches 95 %–100 % humidity and the fungus comb and surrounding soil 99 %–100 %.",
+     "text_es": "Sobre las dimensiones del nido y su ambiente interno, Cheng y Yang (2014) indica nidos que suelen superar los 2 m de profundidad y a veces alcanzan 5 m, con el nido principal a 1–2 m bajo la superficie; este se mantiene por lo general a 24–26 °C —no baja de 20 °C cuando el suelo circundante desciende a 9–16 °C en invierno y no suele superar los 28 °C cuando el suelo pasa de 40 °C en verano—, la humedad del aire en la cámara principal llega al 95 %–100 % y la del jardín de hongos y el suelo que lo rodea al 99 %–100 %.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分飞与扩散",
+   "heading_en": "Swarming and dispersal",
+   "heading_es": "Enjambrazón y dispersión",
+   "paragraphs": [
+    {
+     "text": "黑翅土白蚁（Odontotermes formosanus）一般在傍晚 18:00~20:00 分飞，持续约半小时；4 个群体的最大分飞距离分别为 743、319、107、888 m，分布面积分别为 26.8、14.3、42.2、15.9 hm²（胡剑, 2008）。",
+     "text_en": "Odontotermes formosanus usually swarms between 18:00 and 20:00 in the evening for about half an hour; the maximum dispersal distances of 4 colonies were 743, 319, 107 and 888 m, covering areas of 26.8, 14.3, 42.2 and 15.9 ha respectively (Hu, 2008; Cheng & Yang 2014).",
+     "text_es": "Odontotermes formosanus enjambra generalmente entre las 18:00 y las 20:00, durante unos treinta minutos; las distancias máximas de dispersión de 4 colonias fueron 743, 319, 107 y 888 m, con áreas de 26,8, 14,3, 42,2 y 15,9 ha respectivamente (Hu, 2008).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据《白蚁学》对巢外分飞孔的记述，该种巢有分飞孔 6~10 个，多建于高 3~5 cm 的小土堆上，孔口为长 3~5 cm、宽 1~2 cm 的长裂缝，孔周聚集 40~80 头白蚁，以工蚁为主、兵蚁较少。",
+     "text_en": "The book's account of the external flight holes records 6–10 per nest, mostly built on small mounds 3–5 cm high, with openings shaped as long slits 3–5 cm long and 1–2 cm wide, around which 40–80 termites gather, mainly workers with few soldiers.",
+     "text_es": "El relato de Cheng y Yang (2014) sobre los orificios externos de vuelo registra 6–10 por nido, construidos en pequeños montículos de 3–5 cm de alto, con aberturas en forma de rendija de 3–5 cm de largo y 1–2 cm de ancho, en torno a las cuales se reúnen 40–80 termitas, sobre todo obreras y pocos soldados.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菌圃、共生真菌与药用",
+   "heading_en": "Fungus comb, symbionts and medicinal use",
+   "heading_es": "Jardín de hongos, simbiontes y uso medicinal",
+   "paragraphs": [
+    {
+     "text": "黑翅土白蚁（Odontotermes formosanus）弃巢的菌圃腔壁上可悬生乌灵参，即黑柄炭角菌（Xylaria nigripes）的菌核，直径 2~12 cm、重 2~50 g，目前仅在该种的弃巢中有报道；菌圃含 15 种氨基酸，但含量明显低于虫体（程冬保、杨兆芬 2014）。",
+     "text_en": "The walls of comb chambers in abandoned nests of Odontotermes formosanus may bear Wuling ginseng, the sclerotium of Xylaria nigripes, 2–12 cm across and 2–50 g in weight, so far reported only from abandoned nests of this species; the comb contains 15 amino acids, but at markedly lower levels than the termite body.",
+     "text_es": "Las paredes de las cámaras en nidos abandonados de Odontotermes formosanus pueden portar el ginseng Wuling, el esclerocio de Xylaria nigripes, de 2–12 cm de diámetro y 2–50 g de peso, citado hasta ahora solo en nidos abandonados de esta especie; el jardín contiene 15 aminoácidos, pero en niveles muy inferiores a los del cuerpo de la termita.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据薛德钧等（2003、2004）的研究，该种是首次分离出熊果酸的动物，2004 年又从中鉴定 69 种脂溶性化学成分，熊果酸具抗炎、抗肝损伤、抗肿瘤作用；舒邓群等（2001）用其菌圃防治仔猪黄白痢，疗效高于庆大霉素和氟哌酸。",
+     "text_en": "Citing Xue et al. (2003, 2004), Cheng and Yang (2014) notes that this species was the first animal from which ursolic acid was isolated, and that 69 fat-soluble compounds were identified from it in 2004; ursolic acid is anti-inflammatory, hepatoprotective and antitumour. Shu et al. (2001) used its fungus comb against yellow and white scour in piglets with better results than gentamicin or norfloxacin.",
+     "text_es": "Citando a Xue et al. (2003, 2004), Cheng y Yang (2014) señala que esta especie fue el primer animal del que se aisló ácido ursólico y que en 2004 se identificaron en ella 69 compuestos liposolubles; el ácido ursólico es antiinflamatorio, hepatoprotector y antitumoral. Shu et al. (2001) emplearon su jardín de hongos contra la diarrea blanca y amarilla de los lechones con mejores resultados que la gentamicina o el norfloxacino.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据程梦林与莫建初（2007）及 Pan 等（2009）的酶学测定，培菌的黑翅土白蚁（Odontotermes formosanus）内源性纤维素酶活性比食木白蚁低 20%，稳定同位素显示其身体组织的大部分碳来自所摄入的共生真菌；工蚁的内切葡聚糖酶和 β-葡糖苷酶活性最高，粗酶液与菌圃漆酶混合后的葡萄糖含量高于分别测定的数值，漆酶活性依蚁巢伞、菌圃、工蚁消化道的顺序递减。",
+     "text_en": "Citing the enzyme assays of Cheng and Mo (2007) and Pan et al. (2009), Cheng and Yang (2014) reports that the fungus-growing Odontotermes formosanus has 20 % lower endogenous cellulase activity than wood-feeding termites, and that stable isotopes show most of the carbon in its tissues comes from the symbiotic fungus it ingests; workers have the highest endoglucanase and β-glucosidase activities, mixing crude enzyme with comb laccase yields more glucose than separate assays, and laccase activity decreases from the Termitomyces fruiting body to the comb and then to the worker gut.",
+     "text_es": "Citando los ensayos enzimáticos de Cheng y Mo (2007) y Pan et al. (2009), Cheng y Yang (2014) indica que el cultivo de hongos de Odontotermes formosanus reduce un 20 % la actividad celulásica endógena frente a las termitas xilófagas y que los isótopos estables muestran que la mayor parte del carbono de sus tejidos procede del hongo simbionte que ingiere; las obreras presentan la mayor actividad de endoglucanasa y β-glucosidasa, la mezcla del extracto enzimático con la lacasa del jardín produce más glucosa que los ensayos por separado, y la actividad de lacasa disminuye del cuerpo fructífero de Termitomyces al jardín y al intestino de las obreras.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "水利工程危害与防治",
+   "heading_en": "Damage to waterworks and its control",
+   "heading_es": "Daños a las obras hidráulicas y su control",
+   "paragraphs": [
+    {
+     "text": "中国南方各省（自治区、直辖市）50% 以上的堤坝遭受土栖白蚁危害，福建、江西、广东、广西、云南、海南等省（区）危害率达 90% 以上，浙江、江苏、安徽、湖北为 40%~90%；1974~1978 年广东省水利厅与广东省昆虫研究所联合抽查 41 个县 176 座水库，158 座有蚁害（90%），其中 33 座漏水或灌浆带出白蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "More than 50 % of dykes in the southern provinces, autonomous regions and municipalities of China suffer damage by soil-dwelling termites, the rate exceeding 90 % in Fujian, Jiangxi, Guangdong, Guangxi, Yunnan and Hainan and ranging from 40 % to 90 % in Zhejiang, Jiangsu, Anhui and Hubei; in 1974–1978 the Guangdong Department of Water Resources and the Guangdong Institute of Entomology jointly inspected 176 reservoirs in 41 counties, finding termites in 158 (90 %), of which 33 leaked or discharged termites during grouting.",
+     "text_es": "Más del 50 % de los diques de las provincias, regiones autónomas y municipios del sur de China sufren daños de termitas del suelo; la tasa supera el 90 % en Fujian, Jiangxi, Guangdong, Guangxi, Yunnan y Hainan y oscila entre el 40 % y el 90 % en Zhejiang, Jiangsu, Anhui y Hubei; entre 1974 y 1978 el Departamento de Recursos Hídricos de Guangdong y el Instituto de Entomología de Guangdong inspeccionaron 176 embalses en 41 condados y hallaron termitas en 158 (90 %), de los cuales 33 perdían agua o expulsaban termitas durante las inyecciones.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据毛伟光等（2000）的调查，1996 年 7 月浙江诸暨 39 座蓄水量 50 万 m³ 以上水库的白蚁危害率为 84.6%，判定内有穿坝蚁道的水库 9 座、占蚁害水库的 23%；1999 年 3 月东一乡 22 座水库危害率 95.5%（危害十分严重者 10 座），2000 年 10 月阮市镇 30 座水库为 90%（严重 18 座），1997~1999 年浦阳江、枫桥江 8500 m 堤坝危害率在 85% 以上。",
+     "text_en": "Citing surveys by Mao et al. (2000), Cheng and Yang (2014) reports that in July 1996, 84.6 % of 39 reservoirs holding more than 500,000 m³ in Zhuji, Zhejiang, were infested, with termite galleries through the dam in 9 of them (23 % of the infested reservoirs); in March 1999, 22 reservoirs in Dongyi Township showed a 95.5 % infestation rate (10 heavily damaged), in October 2000, 30 reservoirs in Ruanshi Town 90 % (18 severe), and in 1997–1999 the 8,500 m of dykes along the Puyang and Fengqiao rivers over 85 %.",
+     "text_es": "Citando los estudios de Mao et al. (2000), Cheng y Yang (2014) refiere que en julio de 1996 el 84,6 % de 39 embalses de más de 500 000 m³ en Zhuji, Zhejiang, estaba infestado, con galerías que atravesaban la presa en 9 de ellos (23 % de los infestados); en marzo de 1999, 22 embalses de Dongyi mostraban una tasa del 95,5 % (10 muy dañados), en octubre de 2000, 30 embalses de Ruanshi del 90 % (18 graves), y en 1997–1999 los 8 500 m de diques de los ríos Puyang y Fengqiao superaban el 85 %.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据毛伟光等（2000）的灾情记录，1990 年诸暨浦阳江苍象湖因白蚁危害决堤 34 m，淹没良田 4000 亩，直接经济损失 220 万元；1997 年诸暨特大洪灾中黑翅土白蚁（Odontotermes formosanus）危害造成琢玉湖决堤 75 m，淹没良田 4860 亩，10 个村庄受淹，倒塌民房 10 多间，损失 1.58 亿元。防治上可挖出主巢取除蚁王蚁后，再浇灌液剂或喷氟虫腈粉剂，每巢 3~5 g 即可杀灭 40 万~70 万头的群体；斯氏线虫（Steinernema carpocapsae）BJ-2 品系寄生后 7 天白蚁死亡率 92.5%，12 天达 100%（朱建华, 2002）。",
+     "text_en": "The disaster records cited from Mao et al. (2000) include the 1990 breach of 34 m at Cangxiang Lake on the Puyang River, which flooded 4,000 mu of farmland and caused 2.2 million yuan in direct losses, and the 1997 flood in Zhuji, where damage by Odontotermes formosanus breached 75 m at Zhuoyu Lake, flooded 4,860 mu and 10 villages, collapsed more than 10 houses and cost 158 million yuan. For control, the main nest can be dug out and the king and queen removed before pouring a liquid termiticide or dusting fipronil, 3–5 g per nest sufficing to kill a colony of 400,000–700,000; the nematode Steinernema carpocapsae (BJ-2 strain) killed 92.5 % of termites within 7 days and 100 % within 12 (Zhu, 2002).",
+     "text_es": "Los registros de catástrofe citados de Mao et al. (2000) incluyen la brecha de 34 m de 1990 en el lago Cangxiang, río Puyang, que inundó 4000 mu de cultivos y causó 2,2 millones de yuanes de pérdidas directas, y la inundación de 1997 en Zhuji, donde los daños de Odontotermes formosanus abrieron una brecha de 75 m en el lago Zhuoyu, inundaron 4860 mu y 10 aldeas, derribaron más de 10 viviendas y costaron 158 millones de yuanes. Para el control puede extraerse el nido principal y retirar la pareja real antes de verter un termiticida líquido o espolvorear fipronil, bastando 3–5 g por nido para eliminar una colonia de 400 000–700 000 individuos; el nematodo Steinernema carpocapsae (cepa BJ-2) mató el 92,5 % de las termitas en 7 días y el 100 % en 12 (Zhu, 2002).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -74,5 +228,12 @@
    "id": "S0004",
    "citation": "Krishna K. et al. Treatise on the Isoptera of the world. Bulletin of the American Museum of Natural History 377, 2013."
   }
+ ],
+ "originals": [
+  "胡剑，潘金春，谭文雅，等.2009.黑翅土白蚁有翅成虫复眼的形态结构.昆虫知识,46(2): 272-276",
+  "胡剑.2007.黑翅土白蚁扩散范围及感光性研究.广州：中国科学院华南植物园博士学位论文 胡剑，潘金春，谭文雅，等.2009.黑翅土白蚁有翅成虫复眼的形态结构.昆虫知识,46(2): 272-276",
+  "胡剑.2008.黑翅土白蚊扩散范围及感光性硏究.广州：中国科学院华南植物园博士学位论文",
+  "舒邓群，吴德龙，王建国，等.2001.菌圃对仔猪黄白痢防治效果的观察.动物科学与动物医学,18(3): 37-38 苏青，黄瑞松，杨东爱，等.1999.民族药土垄大白蚁巢理化鉴别.时珍国医国药,10(5): 33",
+  "朱建华.2002,应用昆虫病原线虫防治枝树白蚁的研究.福建林学院学报,22(4): 366-370"
  ]
 }

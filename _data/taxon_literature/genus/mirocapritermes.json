@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "瘤白蚁属（Mirocapritermes）由 Holmgren 于 1914 年定名，属名由拉丁语表示「奇异」的词与扭白蚁属（Capritermes）组合而成，中文名则源于兵蚁头部的大型峰状额突；属内 8 种，全部分布于东洋区，中国有 2 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Mirocapritermes was named by Holmgren in 1914, joining the Latin word for marvellous with Capritermes; the Chinese name refers to the large peak-like frontal projection of the soldier head. The genus contains 8 species, all Oriental, with 2 in China (Cheng & Yang 2014).",
+     "text_es": "Mirocapritermes fue nombrado por Holmgren en 1914, uniendo el latín «asombroso» con Capritermes; el nombre chino alude a la gran proyección frontal en forma de pico de la cabeza del soldado. El género contiene 8 especies, todas orientales, con 2 en China (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

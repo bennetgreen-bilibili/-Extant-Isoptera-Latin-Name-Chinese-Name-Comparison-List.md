@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "新热带区的凸白蚁属（Convexitermes）只有 2 种，属名出自 Holmgren（1910；程冬保、杨兆芬 2014）。",
+     "text_en": "Convexitermes was named by Holmgren in 1910 and has two species in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Convexitermes fue nombrado por Holmgren en 1910 y tiene dos especies en la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

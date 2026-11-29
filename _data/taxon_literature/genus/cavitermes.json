@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "对称弹颚兵蚁的化学系统学",
@@ -53,6 +53,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "腔白蚁属（Cavitermes）5 种，只见新热带区，属名出自 Emerson（1925；程冬保、杨兆芬 2014）。",
+     "text_en": "Five species of Cavitermes occur only in the Neotropical region; the genus name goes back to Emerson (1925; Cheng & Yang 2014).",
+     "text_es": "Las cinco especies de Cavitermes se dan solo en la región neotropical; el nombre del género se remonta a Emerson (1925; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -70,6 +85,11 @@
    "id": "S0407",
    "citation": "Hellemans, S.; Bourguignon, T.; Kyjaková, P.; Hanus, R.; Roisin, Y. 2017. Mitochondrial and chemical profiles reveal a new genus and species of Neotropical termite with snapping soldiers, Palmitermes impostor (Termitidae: Termitinae). Invertebrate Systematics.",
    "doi": "10.1071/is16089"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

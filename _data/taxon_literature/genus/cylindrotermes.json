@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "圆筒白蚁属（Cylindrotermes）为 Holmgren（1906）所建立，属内 8 种，仅见于新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Cylindrotermes was named by Holmgren in 1906 and contains eight species in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Cylindrotermes fue nombrado por Holmgren en 1906 y contiene ocho especies de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "危害",
+   "heading_en": "Damage",
+   "heading_es": "Daños",
+   "paragraphs": [
+    {
+     "text": "据 Miranda 等（2004）的研究，巴西的甘蔗遭受 4 种白蚁危害，其中以圆筒白蚁属（Cylindrotermes）的 1 种最为严重；同一批研究还记录巴西白蚁对水稻、玉米、蔬菜、果树与蘑菇造成危害（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Miranda et al. (2004), Cheng and Yang (2014) reports that sugarcane in Brazil is attacked by four termite species, one of them in the genus Cylindrotermes and the most damaging of the four; Cheng and Yang (2014) records Brazilian termites damaging rice, maize, vegetables, fruit trees and cultivated mushrooms.",
+     "text_es": "Citando a Miranda et al. (2004), Cheng y Yang (2014) refiere que la caña de azúcar en Brasil es atacada por cuatro especies de termitas, una de ellas del género Cylindrotermes y la más dañina de las cuatro; el mismo trabajo registra termitas brasileñas que dañan arroz, maíz, hortalizas, frutales y hongos cultivados.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Holmgren 1906"
+ ]
+}

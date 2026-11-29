@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Mathews 1977 年建立利颚白蚁属（Cortaritermes），3 个种都在新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Cortaritermes was named by Mathews in 1977 and all three species occur in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Cortaritermes fue nombrado por Mathews en 1977 y las tres especies se encuentran en la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

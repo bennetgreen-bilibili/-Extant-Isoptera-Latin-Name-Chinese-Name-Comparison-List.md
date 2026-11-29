@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "足白蚁属（Tetimatermes）由 Fontes 1986 年建立，仅 1 种，产于新热带区的巴西；该属没有兵蚁品级（程冬保、杨兆芬 2014）。",
+     "text_en": "Tetimatermes was established by Fontes in 1986 and contains a single species in the Neotropical region (Brazil); the genus has no soldier caste (Cheng & Yang 2014).",
+     "text_es": "Tetimatermes fue establecido por Fontes en 1986 y contiene una sola especie en la región neotropical (Brasil); el género carece de casta de soldados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

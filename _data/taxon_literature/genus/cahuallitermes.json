@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "弃白蚁属（Cahuallitermes）只有 2 种，属名由 Constantino 在 1994 年提出（程冬保、杨兆芬 2014）。",
+     "text_en": "Cahuallitermes holds only two species; the genus name was proposed by Constantino in 1994 (Cheng & Yang 2014).",
+     "text_es": "Cahuallitermes comprende solo dos especies; el nombre del género fue propuesto por Constantino en 1994 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

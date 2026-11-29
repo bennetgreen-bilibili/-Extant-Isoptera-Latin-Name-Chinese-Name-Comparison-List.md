@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "命名与产地",
+   "heading_en": "Naming and type locality",
+   "heading_es": "Denominación y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "屏山新白蚁（Neotermes pingshanensis）由谭速进与彭晓涛（2009）在四川屏山发现并描述为新种（程冬保、杨兆芬 2014）。",
+     "text_en": "Neotermes pingshanensis was discovered and described as new by Tan Sujin and Peng Xiaotao (2009) at Pingshan, Sichuan (Cheng & Yang 2014).",
+     "text_es": "Neotermes pingshanensis fue descubierta y descrita como nueva por Tan Sujin y Peng Xiaotao (2009) en Pingshan, Sichuan (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

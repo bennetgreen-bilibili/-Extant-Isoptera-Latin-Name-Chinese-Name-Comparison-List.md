@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "马达加斯加的单型新属",
@@ -15,6 +15,21 @@
      "text_es": "Según Sands y Lamb (1975), <i>Kaudernitermes</i> se estableció como género nuevo monotípico para acoger a la especie malgache <i>Kaudernitermes kaudernianus</i>, perteneciente al grupo de cabeza constreñida de los Nasutitermitinae; el género está más estrechamente emparentado con <i>Leptomyxotermes</i> y <i>Fulleritermes</i> de la fauna etiópica y con <i>Bulbitermes</i> de la región indomalaya, y el estudio lo diagnostica (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》把考登白蚁属（Kaudernitermes）列为含 4 种的属，分布于非洲区；属名由 Sands 与 Lamb 于 1975 年提出，用以纪念在马达加斯加考察的探险家 Walter Kaudern（1881~1942）。",
+     "text_en": "Kaudernitermes was named by Sands and Lamb in 1975 in honour of the explorer Walter Kaudern (1881–1942), who worked in Madagascar; Cheng and Yang (2014) counts 4 species, all Afrotropical.",
+     "text_es": "Kaudernitermes fue nombrado por Sands y Lamb en 1975 en honor del explorador Walter Kaudern (1881–1942), que trabajó en Madagascar; Cheng y Yang (2014) contabiliza 4 especies, todas afrotropicales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0335",
    "citation": "Sands, W. A.; Lamb, R. W. 1975. The systematic position of Kaudernitermes gen. n. (Isoptera: Termitidae, Nasutitermitinae) and its relevance to host relationships of termitophilous staphylinid beetles. Journal of Entomology, Series B: Taxonomy.",
    "url": "https://doi.org/10.1111/j.1365-3113.1975.tb00013.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

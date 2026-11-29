@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "头白蚁属（Cephalotermes）为单型属，属名由 Silvestri 于 1912 年发表，其唯一的种生活在非洲区热带雨林，营食木生活（程冬保、杨兆芬 2014）。",
+     "text_en": "Cephalotermes is monotypic: Silvestri published the genus in 1912, and its only species lives in Afrotropical rainforest as a wood feeder (Cheng & Yang 2014).",
+     "text_es": "Cephalotermes es monotípico: Silvestri publicó el género en 1912 y su única especie vive en la selva tropical afrotropical como xilófaga (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级结构",
+   "heading_en": "Caste composition",
+   "heading_es": "Composición de castas",
+   "paragraphs": [
+    {
+     "text": "据 Noirot（1990）的研究，完全食木的头白蚁属（Cephalotermes）巢中白蚁个体数量很大，兵蚁只占 0.2%~0.4%（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Noirot (1990), Cheng and Yang (2014) notes that colonies of the strictly wood-feeding Cephalotermes contain very large numbers of individuals, yet soldiers make up only 0.2–0.4% of them.",
+     "text_es": "Citando a Noirot (1990), Cheng y Yang (2014) señala que las colonias de Cephalotermes, estrictamente xilófago, contienen un número muy elevado de individuos, pero los soldados representan solo el 0,2–0,4 % de ellos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Noirot C. 1990. Sexual castes and reproductive strategies in termites/ZEngels W. Social Insects. An evolutionary approach to castes and reproduction."
+ ]
+}

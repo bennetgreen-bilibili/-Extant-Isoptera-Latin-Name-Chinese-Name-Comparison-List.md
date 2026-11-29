@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分飞的气象条件",
+   "heading_en": "Weather conditions at swarming",
+   "heading_es": "Condiciones meteorológicas del enjambrazón",
+   "paragraphs": [
+    {
+     "text": "环角土白蚁（Odontotermes annulicornis）的 4 个巢在中雨中于 9:00~12:00 分飞，当时湿度 85%~90%、温度 20~23 ℃（程冬保、杨兆芬 2014）。",
+     "text_en": "Four nests of Odontotermes annulicornis swarmed between 9:00 and 12:00 in moderate rain, at a humidity of 85–90% and a temperature of 20–23 °C (Cheng & Yang 2014).",
+     "text_es": "Cuatro nidos de Odontotermes annulicornis enjambraron entre las 9:00 y las 12:00 con lluvia moderada, a una humedad del 85–90% y una temperatura de 20–23 °C (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分飞后的命运",
+   "heading_en": "Fate after the flight",
+   "heading_es": "Destino tras el vuelo",
+   "paragraphs": [
+    {
+     "text": "观察指出，环角土白蚁（Odontotermes annulicornis）的飞行能力不强，常有大量个体被分飞洞口积水淹死，很少能成功脱翅配对（程冬保、杨兆芬 2014）。",
+     "text_en": "Observations compiled in Cheng and Yang (2014) note that the flight of Odontotermes annulicornis is weak, many individuals drown in the water standing at the emergence hole, and few succeed in dealating and pairing.",
+     "text_es": "Las observaciones recopiladas en Cheng y Yang (2014) señalan que el vuelo de Odontotermes annulicornis es débil, muchos individuos se ahogan en el agua acumulada en el orificio de salida y pocos logran desalarse y formar pareja.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

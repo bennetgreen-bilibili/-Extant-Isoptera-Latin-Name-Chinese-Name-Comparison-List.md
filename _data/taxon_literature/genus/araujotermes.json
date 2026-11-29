@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Fontes（1982）的研究，新热带区的阿劳若白蚁属（Araujotermes）不分布于区外（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Fontes (1982) cited in that book, Araujotermes was named by Fontes in 1982 and is a Neotropical genus (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Fontes (1982) citado en esa obra, Araujotermes fue nombrado por Fontes en 1982 y es un género neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Fontes 1982"
+ ]
+}

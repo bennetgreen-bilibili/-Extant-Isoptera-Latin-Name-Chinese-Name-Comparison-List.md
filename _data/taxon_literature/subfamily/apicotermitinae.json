@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "113 个线粒体基因组的系统发育（2021）",
@@ -31,6 +31,121 @@
      "text_es": "Según el resumen, <i>Apicotermitinae</i> se dispersó fuera de África dos veces, una hacia la región Oriental y otra hacia la región Neotropical; sus fechas de divergencia y dispersión son posteriores al límite Eoceno–Oligoceno, en consonancia con otros Neoisoptera."
     }
    ]
+  },
+  {
+   "heading": "消化道",
+   "heading_en": "Alimentary canal",
+   "heading_es": "Tubo digestivo",
+   "paragraphs": [
+    {
+     "text": "尖白蚁亚科（Apicotermitinae）的嗉囊大而不对称，前胃十分缩小、没有体刺，也没有混合节（程冬保、杨兆芬 2014）。",
+     "text_en": "The crop of Apicotermitinae is large and asymmetrical, the proventriculus is much reduced and lacks spines, and there is no mixed segment (Cheng & Yang 2014).",
+     "text_es": "El buche de Apicotermitinae es grande y asimétrico, el proventrículo está muy reducido y carece de espinas, y no hay segmento mixto (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该亚科 4 根马氏管各有一个壶状膨大，肠瓣有 6 个强烈几丁质化、带刺的唇状物，P4 极长并常有 1~2 个膨大，是白蚁科中肠道特化最明显的类群之一。",
+     "text_en": "Each of the four Malpighian tubules of the subfamily bears a flask-shaped swelling, the enteric valve has six strongly sclerotized, spiny lip-like structures, and P4 is extremely long and often bears one or two swellings, making the group one of the most specialized termitid lineages in gut anatomy.",
+     "text_es": "Cada uno de los cuatro túbulos de Malpighi de la subfamilia presenta una dilatación en forma de frasco, la válvula entérica tiene seis estructuras labiales fuertemente esclerotizadas y espinosas, y P4 es extremadamente largo y a menudo con una o dos dilataciones, lo que hace del grupo uno de los linajes de Termitidae con anatomía intestinal más especializada.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁、额腺与开裂腺",
+   "heading_en": "Soldiers, frontal gland and dehiscence gland",
+   "heading_es": "Soldados, glándula frontal y glándula de dehiscencia",
+   "paragraphs": [
+    {
+     "text": "该亚科额腺分化良好，但多数种类没有兵蚁；在无兵蚁的类群中，防卫依靠工蚁或若蚁的自爆行为（程冬保、杨兆芬 2014）。",
+     "text_en": "The frontal gland of the subfamily is well differentiated, yet most species lack soldiers; in soldierless lineages defence relies on the explosive behaviour of workers or nymphs (Cheng & Yang 2014).",
+     "text_es": "La glándula frontal de la subfamilia está bien diferenciada, pero la mayoría de las especies carece de soldados; en los linajes sin soldados la defensa depende del comportamiento explosivo de obreras o ninfas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "腹爆白蚁属（Ruptitermes）分布于巴西的 3 种白蚁自爆时使用的不是唾腺，而是一对新发现的开裂腺；开裂腺独立于唾腺，由众多各含一个细胞核的分泌单元组成，3 种白蚁的分泌单元在组织学上有差别，可能与分泌物化学成分有关（Costa-Leonardo 2004）。",
+     "text_en": "In three Brazilian species of Ruptitermes the explosive defence uses not the salivary glands but a newly discovered pair of dehiscence glands; these are independent of the salivary glands and consist of numerous secretory units, each with a single nucleus, and the units differ histologically among the three species, possibly reflecting differences in secretion chemistry (Costa-Leonardo 2004).",
+     "text_es": "En tres especies brasileñas de Ruptitermes la defensa explosiva no utiliza las glándulas salivales sino un par de glándulas de dehiscencia recién descritas; son independientes de las salivales y constan de numerosas unidades secretoras, cada una con un solo núcleo, y las unidades difieren histológicamente entre las tres especies, posiblemente por diferencias en la química de la secreción (Costa-Leonardo 2004).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "背板腺",
+   "heading_en": "Tergal glands",
+   "heading_es": "Glándulas tergales",
+   "paragraphs": [
+    {
+     "text": "尖白蚁亚科多数类群具 1~2 个背板腺，位于第 9、10 背片，例如尖白蚁属（Apicotermes）的特雷高尖白蚁（Apicotermes tragardhi）只有 1 个、位于第 10 背片；坚白蚁属（Firmitermes）与洁白蚁属（Skatitermes）则完全没有背板腺（程冬保、杨兆芬 2014）。",
+     "text_en": "Most apicotermitine lineages have one or two tergal glands on tergites 9–10, for example a single gland on tergite 10 in Apicotermes tragardhi, whereas Firmitermes and Skatitermes have no tergal glands at all (Cheng & Yang 2014).",
+     "text_es": "La mayoría de los linajes de Apicotermitinae tienen una o dos glándulas tergales en los terguitos 9–10, por ejemplo una sola glándula en el terguito 10 en Apicotermes tragardhi, mientras que Firmitermes y Skatitermes carecen por completo de glándulas tergales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革与形态",
+   "heading_en": "Taxonomic history and morphology",
+   "heading_es": "Historia taxonómica y morfología",
+   "paragraphs": [
+    {
+     "text": "Grassé 与 Noirot（1954）最先认识到白蚁亚科与弓白蚁亚科的肠道特征不同，把具明显肠道特征的属合并为新亚科尖白蚁亚科（<i>Apicotermitinae</i>）；该亚科分布于非洲区和东洋区（程冬保、杨兆芬 2014）。",
+     "text_en": "Grassé and Noirot (1954) were the first to recognise that the gut characters of <i>Termitinae</i> and <i>Amitermitinae</i> differ, and united the genera with distinctive gut anatomy in the new subfamily <i>Apicotermitinae</i>; the subfamily occurs in the Afrotropical and Oriental regions (Cheng & Yang 2014).",
+     "text_es": "Grassé y Noirot (1954) reconocieron por primera vez que los caracteres intestinales de <i>Termitinae</i> y <i>Amitermitinae</i> difieren, y reunieron los géneros de anatomía intestinal distintiva en la nueva subfamilia <i>Apicotermitinae</i>; la subfamilia se distribuye en las regiones afrotropical y oriental (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "尖白蚁亚科成蚁与工蚁左上颚的第 3 缘齿有明显槽或锯齿，位于第 3 缘齿与合并的第 1、2 缘齿之间；该亚科通常没有兵蚁。",
+     "text_en": "In alates and workers of <i>Apicotermitinae</i> the third marginal tooth of the left mandible carries a distinct groove or denticulation and lies between that tooth and the fused first and second marginal teeth; the subfamily usually has no soldiers.",
+     "text_es": "En alados y obreras de <i>Apicotermitinae</i> el tercer diente marginal de la mandíbula izquierda presenta un surco o denticulación evidente y se sitúa entre ese diente y los dientes primero y segundo fusionados; la subfamilia suele carecer de soldados.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "无兵蚁与食土",
+   "heading_en": "Soldierless genera and soil feeding",
+   "heading_es": "Géneros sin soldados y alimentación de suelo",
+   "paragraphs": [
+    {
+     "text": "尖白蚁亚科的兵蚁比例在各亚科中最低，不到 1.5%，许多属干脆没有兵蚁，因为它们生活在食物即土壤之中，只筑简单的巢（程冬保、杨兆芬 2014）。",
+     "text_en": "<I>Apicotermitinae</i> has the lowest soldier proportion of any subfamily, under 1.5%, and many genera have none at all because they live inside their food, the soil, and build only simple nests (Cheng & Yang 2014).",
+     "text_es": "<I>Apicotermitinae</i> presenta la proporción de soldados más baja de todas las subfamilias, por debajo del 1,5%, y muchos géneros carecen de ellos porque viven dentro de su alimento, el suelo, y construyen sólo nidos simples.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "尖白蚁亚科的解甲白蚁属（<i>Anoplotermes</i>）组是分布于新热带区与非洲区的大集合体，没有兵蚁品级；无兵蚁的属还有顺白蚁属（<i>Acholotermes</i>）、虚白蚁属（<i>Acidnotermes</i>）、和白蚁属与谐白蚁属等。",
+     "text_en": "According to the same taxonomic compilation, the <i>Anoplotermes</i> group of <i>Apicotermitinae</i>, a large assemblage of the Neotropical and Afrotropical regions, has no soldier caste; other soldierless genera include <i>Acholotermes</i>, <i>Acidnotermes</i>, <i>Anenteotermes</i> and <i>Amitermes</i>.",
+     "text_es": "Según Cheng y Yang (2014) taxonómica, el grupo <i>Anoplotermes</i> de <i>Apicotermitinae</i>, un gran conjunto de las regiones neotropical y afrotropical, carece de casta de soldados; otros géneros sin soldados son <i>Acholotermes</i>, <i>Acidnotermes</i>, <i>Anenteotermes</i> y <i>Amitermes</i>.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Donovan 等（2001）的取食分组，第 IV 型取食组取食矿物质土壤中高度降解、腐殖化的植物物质，被称为真正的土壤取食者，只由高等白蚁组成，代表是尖白蚁属进化支与方白蚁属进化支；尖白蚁亚科是非洲与南美洲森林中最具代表性的白蚁，在无该亚科或数量稀少的地方有机残渣的腐殖化过程变慢，但其物种种群密度都极低（Bignell 和 Eggleton，2000）。",
+     "text_en": "Citing the feeding groups of Donovan et al. (2001), group IV feeds on highly degraded, humified plant matter in mineral soil and comprises the true soil feeders, all of them higher termites, represented by the <i>Apicotermes</i> and <i>Cubitermes</i> clades; <i>Apicotermitinae</i> is the most characteristic termite group of African and South American forests, humification of organic residues slows where the subfamily is absent or scarce, and its species nevertheless all occur at very low population densities (Bignell and Eggleton, 2000).",
+     "text_es": "Citando los grupos tróficos de Donovan et al. (2001), el grupo IV se alimenta de materia vegetal muy degradada y humificada en el suelo mineral y comprende a los verdaderos humívoros, todos termitas superiores, representados por los clados <i>Apicotermes</i> y <i>Cubitermes</i>; <i>Apicotermitinae</i> es el grupo de termitas más característico de los bosques africanos y sudamericanos, la humificación de los residuos orgánicos se frena donde la subfamilia falta o escasea, y aun así todas sus especies presentan densidades poblacionales muy bajas (Bignell y Eggleton, 2000).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +153,15 @@
    "id": "S0393",
    "citation": "Romero Arias, J.; Boom, A. F.; Wang, M.; Clitheroe, C.; Šobotník, J.; Stiblík, P.; Bourguignon, T.; Roisin, Y. 2021. Molecular phylogeny and historical biogeography of Apicotermitinae (Blattodea: Termitidae). Systematic Entomology.",
    "url": "https://doi.org/10.1111/syen.12486"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Costa-Leonardo A M. 2004. A new interpretation of the defense glands of Neotropical Ruptitennes (Isoptera, Termitidae, Apicotermitinae).",
+  "Noirot 1954",
+  "Bignell D E. 2000. Introduction to symbiosis//Abe T, Bignell D E, Higashi M. Termites: evolution, sociality, symbioses, ecology. Netherlands: Kluwer Academic Publishers: 189-208"
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "鸟嘴白蚁属（Mycterotermes）由 Sands 于 1965 年建立，《白蚁学》统计 1 种，非洲区与古北区都有记录，属名取自希腊语「鸟嘴」。",
+     "text_en": "Mycterotermes was named by Sands in 1965 from the Greek word for beak; the genus contains 1 species in the Afrotropical and Palaearctic regions (Cheng & Yang 2014).",
+     "text_es": "Mycterotermes fue nombrado por Sands en 1965 a partir del griego «pico de ave»; el género contiene 1 especie en las regiones afrotropical y paleártica (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

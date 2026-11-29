@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "脊突白蚁属（Cristatitermes）只在澳洲区分布，计 6 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Cristatitermes comprises six species, all of them Australian (Cheng & Yang 2014).",
+     "text_es": "Cristatitermes comprende seis especies, todas australianas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "肠道簇虫的鉴定与接合",
@@ -45,6 +45,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "自融孤雌生殖产生的蚁后",
+   "heading_en": "Queens from automictic parthenogenesis",
+   "heading_es": "Reinas por partenogénesis automíctica",
+   "paragraphs": [
+    {
+     "text": "据 Vargo 等（2012）的研究，弗吉尼亚散白蚁（Reticulitermes virginicus）的原始蚁后通过自融孤雌生殖产生补充型蚁后，随后被这些补充型蚁后取代；工蚁、兵蚁与有翅成虫几乎都是单蚁王与补充型蚁后有性交配的后代，这是当时已知的第 2 例无性蚁后的皇室继位体系（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Vargo et al. (2012), Cheng and Yang (2014) reports that the primary queen of Reticulitermes virginicus produces replacement queens by automictic parthenogenesis and is then replaced by them; workers, soldiers and alates are almost all offspring of sexual matings between a single king and the replacement queens, making this the second known case of a royal succession system with asexual queens.",
+     "text_es": "Citando a Vargo et al. (2012), Cheng y Yang (2014) refiere que la reina primaria de Reticulitermes virginicus produce reinas de sustitución por partenogénesis automíctica y luego es reemplazada por ellas; obreras, soldados y alados son casi todos descendientes de apareamientos sexuales entre un rey único y las reinas de sustitución, lo que constituye el segundo caso conocido de sucesión real con reinas asexuales.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "室外 16 个弗吉尼亚散白蚁（Reticulitermes virginicus）群体中有 2 个是成熟的孤雌生殖群体，说明这种继位方式在自然种群中确实发生；同一引文并列记载了栖北散白蚁（Reticulitermes speratus）的类似现象。",
+     "text_en": "Two of 16 field colonies of Reticulitermes virginicus were mature parthenogenetic colonies, showing that this mode of succession does occur in natural populations; the same citation also records the analogous phenomenon in Reticulitermes speratus.",
+     "text_es": "Dos de 16 colonias de campo de Reticulitermes virginicus eran colonias partenogenéticas maduras, lo que muestra que este modo de sucesión ocurre en poblaciones naturales; la misma cita registra también el fenómeno análogo en Reticulitermes speratus.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "水淹半致死时间",
+   "heading_en": "Median lethal time under flooding",
+   "heading_es": "Tiempo letal medio bajo inundación",
+   "paragraphs": [
+    {
+     "text": "弗吉尼亚散白蚁（Reticulitermes virginicus）的半致死时间为 13.9 h，北美散白蚁（Reticulitermes flavipes）为 19.6 h、台湾乳白蚁（Coptotermes formosanus）为 11.1 h；栖息地被淹后，白蚁不转移而进入沉默状态（程冬保、杨兆芬 2014）。",
+     "text_en": "The median lethal time of Reticulitermes virginicus is 13.9 h, against 19.6 h in Reticulitermes flavipes and 11.1 h in Coptotermes formosanus; when their habitat is flooded the termites do not move away but become quiescent (Cheng & Yang 2014).",
+     "text_es": "El tiempo letal medio de Reticulitermes virginicus es de 13,9 h, frente a 19,6 h en Reticulitermes flavipes y 11,1 h en Coptotermes formosanus; cuando su hábitat se inunda, las termitas no se trasladan sino que entran en estado de quietud (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -57,6 +95,11 @@
    "id": "S0464",
    "citation": "Howard, R. W.; Mallette, E. J.; Haverty, M. I.; Smythe, R. V. 1981. Laboratory evaluation of within-species, between-species, and parthenogenetic reproduction in Reticulitermes flavipes and Reticulitermes virginicus. Psyche 88: 75–87.",
    "url": "https://doi.org/10.1155/1981/36030"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

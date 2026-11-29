@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "兵蚁二型与琥珀化石",
@@ -31,6 +31,21 @@
      "text_es": "Las especies del complejo <i>Rhinotermes</i> viven en madera en descomposición de selvas tropicales o de vegetación abierta, y los autores infieren, a partir del origen del ámbar dominicano en resinas de bosque denso, que la especie fósil también tenía hábitos forestales."
     }
    ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "狭鼻白蚁属（Dolichorhinotermes）名下 2 个化石种，Dolichorhinotermes dominicanus 出自多米尼加、Dolichorhinotermes apopnus 出自墨西哥，都是中新世琥珀中的成虫（程冬保、杨兆芬 2014）。",
+     "text_en": "Two fossils are referred to Dolichorhinotermes: Dolichorhinotermes dominicanus from the Dominican Republic and Dolichorhinotermes apopnus from Mexico, both alates in Miocene amber (Cheng & Yang 2014).",
+     "text_es": "Se asignan dos fósiles a Dolichorhinotermes: Dolichorhinotermes dominicanus de la República Dominicana y Dolichorhinotermes apopnus de México, ambos alados en ámbar mioceno (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +53,11 @@
    "id": "S0286",
    "citation": "Schlemmermeyer, T.; Cancello, E. M. 2000. New fóssil termite species: Dolichorhinotermes Dominicanusfrom Dominican Amber (Isoptera, Rhinotermitidae, Rjhinotermitinae). Universidade de São Paulo. Agência de Bibliotecas e Coleções Digitais.",
    "doi": "10.11606/0031-1049.2000.41.p303-311"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

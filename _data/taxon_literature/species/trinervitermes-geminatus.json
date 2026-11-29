@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "有翅成虫的低占比",
+   "heading_en": "A small share of alates",
+   "heading_es": "Una proporción pequeña de alados",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的品级统计，成对三脉白蚁（Trinervitermes geminatus）的有翅成虫只占群体总个体数的 1%~5%，其余个体仍留在工蚁、兵蚁与幼蚁等品级中。",
+     "text_en": "According to the caste counts compiled in Cheng and Yang (2014), alates make up only 1 %–5 % of all individuals in a colony of Trinervitermes geminatus, the rest remaining in the worker, soldier and young stages.",
+     "text_es": "Según los recuentos de castas recopilados en Cheng y Yang (2014), los alados constituyen solo el 1 %–5 % del total de individuos de una colonia de Trinervitermes geminatus, y el resto permanece en los estadios de obrera, soldado y cría.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "成对之名",
+   "heading_en": "Why the name means paired",
+   "heading_es": "Por qué el nombre significa emparejado",
+   "paragraphs": [
+    {
+     "text": "成对三脉白蚁（Trinervitermes geminatus）的种加词意为成对，中文正名照此译出，属名为三脉白蚁属（Trinervitermes）；《白蚁学》在同一节里用 1%~5% 这一比例说明热带草原白蚁的分飞个体在群体中占比很低。",
+     "text_en": "The epithet of Trinervitermes geminatus means paired, which the Chinese name renders, under the genus name Trinervitermes; in the same section Cheng and Yang (2014) uses the figure of 1 %–5 % to show how small a share the dispersing alates form of a savanna termite colony.",
+     "text_es": "El epíteto de Trinervitermes geminatus significa emparejado, lo que recoge el nombre chino, bajo el nombre genérico Trinervitermes; en la misma sección Cheng y Yang (2014) emplea la cifra del 1 %–5 % para mostrar qué parte tan pequeña de la colonia de una termita de sabana representan los alados dispersantes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

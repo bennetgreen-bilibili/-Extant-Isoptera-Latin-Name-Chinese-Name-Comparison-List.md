@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "肠道纤维素酶",
@@ -30,6 +30,36 @@
      "text_es": "En el estudio de Chiu, Yang y Li (2015), secuencias parciales del 16S mitocondrial confirmaron que <i>Sinocapritermes mushae</i> es la única especie de <i>Sinocapritermes</i> en Taiwán, aunque las poblaciones taiwanesas varían ampliamente en morfología; tras demostrar una variación intraespecífica tan grande, el estudio sostiene que la mayoría de los caracteres cualitativos usados para separar las especies de China continental son inválidos y, con base morfométrica, propone cinco especies descritas de China continental como sinónimos posteriores de <i>Sinocapritermes mushae</i>. El estudio subraya por ello que la delimitación de especies en <i>Sinocapritermes</i> requiere más ejemplares y una revisión más completa. (Según el resumen.)"
     }
    ]
+  },
+  {
+   "heading": "食土者的低内源酶活性",
+   "heading_en": "Low endogenous enzyme activity in a soil feeder",
+   "heading_es": "Baja actividad enzimática endógena en una especie geófaga",
+   "paragraphs": [
+    {
+     "text": "据 Tokuda 等（2004）的酶活测定，食土的台湾华扭白蚁（Sinocapritermes mushae）内源性纤维素酶活性很低，原因可能是所摄入的腐殖质中纤维素含量本身不高，无需分泌大量纤维素酶（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing enzyme assays by Tokuda et al. (2004), Cheng and Yang (2014) reports that the soil-feeding Sinocapritermes mushae has very low endogenous cellulase activity, probably because the humus it ingests contains little cellulose, so that copious cellulase is unnecessary.",
+     "text_es": "Citando ensayos enzimáticos de Tokuda et al. (2004), Cheng y Yang (2014) refiere que la especie geófaga Sinocapritermes mushae presenta una actividad celulasa endógena muy baja, probablemente porque el humus que ingiere contiene poca celulosa y no necesita segregar gran cantidad de celulasa.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "华扭白蚁属的食性位置",
+   "heading_en": "Trophic position of Sinocapritermes",
+   "heading_es": "Posición trófica de Sinocapritermes",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》把台湾华扭白蚁（Sinocapritermes mushae）列入华扭白蚁属（Sinocapritermes），并作为食土白蚁与木食白蚁在酶投入上差异的例证；同一比较框架下，木食种类需要维持较高的内源纤维素酶水平。",
+     "text_en": "The book assigns Sinocapritermes mushae to Sinocapritermes and uses it to illustrate how soil feeders differ from wood feeders in enzyme investment, wood-feeding species having to maintain a higher level of endogenous cellulase in the same comparative framework (Cheng & Yang 2014).",
+     "text_es": "La obra asigna Sinocapritermes mushae a Sinocapritermes y lo emplea para ilustrar cómo los geófagos difieren de los xilófagos en inversión enzimática, pues en el mismo marco comparativo las especies xilófagas deben mantener un nivel mayor de celulasa endógena (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +72,11 @@
    "id": "S0350",
    "citation": "Chiu, C.-I.; Yang, M.-M.; Li, H.-F. 2015. Redescription of the Soil-Feeding Termite Sinocapritermes mushae (Isoptera: Termitidae: Termitinae): The First Step of Genus Revision. Annals of the Entomological Society of America.",
    "doi": "10.1093/aesa/sav106"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

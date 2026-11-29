@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "种名保留与肠道固氮菌",
@@ -23,6 +23,36 @@
      "text_es": "Según French et al. (1976), se aislaron cepas fijadoras de nitrógeno de <i>Citrobacter freundii</i> del intestino de <i>Mastotermes darwiniensis</i>, <i>Coptotermes lacteus</i> y <i>Nasutitermes exitiosus</i>."
     }
    ]
+  },
+  {
+   "heading": "蚁丘的量度",
+   "heading_en": "Dimensions of the mound",
+   "heading_es": "Dimensiones del termitero",
+   "paragraphs": [
+    {
+     "text": "破坏象白蚁（Nasutitermes exitiosus）的蚁丘高 30~70 cm、底部直径 30~120 cm，可危害房屋的木地板（程冬保、杨兆芬 2014）。",
+     "text_en": "The mound of Nasutitermes exitiosus is 30–70 cm high and 30–120 cm across at the base, and the species damages wooden flooring in houses (Cheng & Yang 2014).",
+     "text_es": "El termitero de Nasutitermes exitiosus mide 30–70 cm de alto y 30–120 cm de diámetro en la base, y la especie daña los entarimados de madera de las viviendas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "木质素降解与危害",
+   "heading_en": "Lignin degradation and damage",
+   "heading_es": "Degradación de lignina y daños",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》汇总的食性资料显示，破坏象白蚁（Nasutitermes exitiosus）至少能部分降解木质素，是对澳大利亚房屋建筑危害较重的白蚁之一，其蚁丘以筑垄的方式覆盖地表。",
+     "text_en": "Feeding data compiled there show that Nasutitermes exitiosus degrades lignin at least in part; it is among the termites doing serious damage to buildings in Australia, and its mounds spread over the ground as low mounds (Cheng & Yang 2014).",
+     "text_es": "Los datos de alimentación recopilados allí muestran que Nasutitermes exitiosus degrada la lignina al menos en parte; es una de las termitas que causan daños graves a los edificios de Australia y sus termiteros se extienden por el suelo formando montículos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -34,5 +64,6 @@
    "id": "S0004",
    "citation": "Krishna K. et al. Treatise on the Isoptera of the world. Bulletin of the American Museum of Natural History 377, 2013."
   }
- ]
+ ],
+ "originals": []
 }

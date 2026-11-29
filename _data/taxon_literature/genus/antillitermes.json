@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "安的列斯白蚁属（Antillitermes）是 1996 年 Scheffrahn 与 Křeček 所立的单型属，见于新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Antillitermes was named by Scheffrahn and Křeček in 1996 and is a monotypic genus of the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Antillitermes fue nombrado por Scheffrahn y Křeček en 1996 y es un género monotípico de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

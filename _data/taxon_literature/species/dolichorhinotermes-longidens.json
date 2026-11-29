@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "兵蚁二型与全雌群体",
+   "heading_en": "Soldier dimorphism and an all-female sample",
+   "heading_es": "Dimorfismo de soldados y una muestra totalmente femenina",
+   "paragraphs": [
+    {
+     "text": "长齿狭鼻白蚁（Dolichorhinotermes longidens）的兵蚁高度二型，分为大兵蚁与小兵蚁；一次调查的 100 头工蚁、25 头小兵蚁和 1 头大兵蚁全部为雌性（程冬保、杨兆芬 2014）。",
+     "text_en": "The soldiers of Dolichorhinotermes longidens are strongly dimorphic, comprising major and minor soldiers; in one sample of 100 workers, 25 minor soldiers and a single major soldier, every individual was female (Cheng & Yang 2014).",
+     "text_es": "Los soldados de Dolichorhinotermes longidens son marcadamente dimórficos, con soldados mayores y menores; en una muestra de 100 obreras, 25 soldados menores y un solo soldado mayor, todos los individuos eran hembras (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

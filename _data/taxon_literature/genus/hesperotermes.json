@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "希腊语「西方、黄昏」是西澳白蚁属（Hesperotermes）属名的来源，该属由 Gay 于 1971 年建立，模式标本采自澳大利亚西部；《白蚁学》统计 1 种，见于澳洲区。",
+     "text_en": "Hesperotermes was named by Gay in 1971 from the Greek word for west or evening, and the type specimen was collected in Western Australia; the genus contains 1 species, in the Australian region (Cheng & Yang 2014).",
+     "text_es": "Hesperotermes fue nombrado por Gay en 1971 a partir del griego «oeste, atardecer», y el ejemplar tipo se recolectó en Australia Occidental; el género contiene 1 especie en la región australiana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

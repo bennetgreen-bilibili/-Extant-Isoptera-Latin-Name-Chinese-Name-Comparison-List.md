@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "额腺的分布与超微结构",
@@ -31,6 +31,36 @@
      "text_es": "El compuesto defensivo (E)-1-nitropentadeceno es más abundante en los soldados, alcanza cerca de una quinta parte del nivel del soldado en los imagos y falta en presoldados e intercastas; la colonia estudiada se recolectó el 14 de diciembre de 1964 en Soroa, Pinar del Río, Cuba."
     }
    ]
+  },
+  {
+   "heading": "翅芽出现于第 6 龄之后",
+   "heading_en": "Wing buds appear after the sixth instar",
+   "heading_es": "Los esbozos alares aparecen tras el sexto estadio",
+   "paragraphs": [
+    {
+     "text": "据 Miller（1942）的研究，简单原鼻白蚁（Prorhinotermes simplex）6 龄以前没有可见的翅芽，第 6 次蜕皮后才出现一个具翅芽的若蚁龄期，再由这个龄期羽化为有翅成虫；整个胚后发育中只此一个若蚁龄期（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Miller (1942), Cheng and Yang (2014) states that Prorhinotermes simplex shows no visible wing buds before the sixth instar; after the sixth moult a single brachypterous nymphal instar appears, and the winged adult develops from it, so the whole post-embryonic pathway contains only this one nymphal instar.",
+     "text_es": "Citando a Miller (1942), Cheng y Yang (2014) indica que Prorhinotermes simplex no muestra esbozos alares visibles antes del sexto estadio; tras la sexta muda aparece un único estadio ninfal con esbozos alares, del que surge el adulto alado, de modo que todo el desarrollo postembrionario contiene solo ese estadio ninfal.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "没有真工蚁的群体",
+   "heading_en": "A colony without true workers",
+   "heading_es": "Una colonia sin obreras verdaderas",
+   "paragraphs": [
+    {
+     "text": "同一来源记载，简单原鼻白蚁（Prorhinotermes simplex）自 2 龄起，任何龄期（含若蚁）都能产生前兵蚁和补充型繁殖蚁，群体中因此没有真正的工蚁品级，日常劳役由拟工蚁承担（程冬保、杨兆芬 2014）。",
+     "text_en": "The same source records that in Prorhinotermes simplex every instar from the second onwards, nymphs included, can give rise to presoldiers and replacement reproductives, so the colony has no true worker caste and the routine work falls to pseudergates (Cheng & Yang 2014).",
+     "text_es": "La misma fuente registra que en Prorhinotermes simplex cualquier estadio a partir del segundo, incluidas las ninfas, puede originar presoldados y reproductores de sustitución, por lo que la colonia carece de casta obrera verdadera y las tareas habituales recaen en los pseudergados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +68,13 @@
    "id": "S0205",
    "citation": "Šobotník J.; Weyda F.; Hanus R.; Kyjaková P.; Doubský J. 2004. Ultrastructure of the frontal gland in Prorhinotermes simplex (Isoptera: Rhinotermitidae) and quantity of the defensive substance.",
    "doi": "10.14411/eje.2004.020"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Miller E M. 1942. The problem of castes and caste differentiation in Prorhinotermes simplex (Hagen). Bulletin of the University of Miami, 15: 1-27"
  ]
 }

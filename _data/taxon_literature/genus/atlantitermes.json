@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "阿特拉斯白蚁属（Atlantitermes）自 Fontes（1979）之后累计 8 种，限于新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Atlantitermes came to hold eight species after Fontes (1979), all from the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Tras Fontes (1979) Atlantitermes llegó a comprender ocho especies, todas de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "阿特拉斯白蚁属（Atlantitermes）在多米尼加中新世琥珀里留有 3 个种，虫体都是有翅成虫：Atlantitermes antillea、Atlantitermes caribea 与 Atlantitermes magnoculus（程冬保、杨兆芬 2014）。",
+     "text_en": "Three species of Atlantitermes are preserved in Miocene Dominican amber, all as alates: Atlantitermes antillea, Atlantitermes caribea and Atlantitermes magnoculus (Cheng & Yang 2014).",
+     "text_es": "Tres especies de Atlantitermes se conservan en el ámbar mioceno de la República Dominicana, todas como alados: Atlantitermes antillea, Atlantitermes caribea y Atlantitermes magnoculus (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Fontes 1979"
+ ]
+}

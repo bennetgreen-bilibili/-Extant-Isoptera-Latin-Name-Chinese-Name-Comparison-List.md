@@ -1,0 +1,34 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "白蚁属（Termes）为林奈 1758 年所命名，是白蚁中最早定名的属，现有 24 种，产于东洋区、新热带区与非洲区；拉丁语 termes 意为「蛀木的」（程冬保、杨兆芬 2014）。",
+     "text_en": "Termes was established by Linnaeus in 1758 and is the earliest-named genus of termites; it contains 24 species in the Oriental, Neotropical and African regions, and termes means “wood-boring” in Latin (Cheng & Yang 2014).",
+     "text_es": "Termes fue establecido por Linneo en 1758 y es el género de termitas más antiguo; contiene 24 especies en las regiones oriental, neotropical y africana, y termes significa «que perfora la madera» en latín (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "白蚁属（Termes）的化石有 2 种：Termes primitivus 产于多米尼加中新世琥珀，标本为有翅成虫；Termes siruguei 产于法国渐新世，标本为成虫。",
+     "text_en": "Termes has two fossil species: Termes primitivus from Miocene amber of the Dominican Republic, based on an alate, and Termes siruguei from Oligocene deposits of France, based on an adult.",
+     "text_es": "Termes tiene dos especies fósiles: Termes primitivus, del ámbar mioceno de la República Dominicana, basada en un alado, y Termes siruguei, de depósitos oligocenos de Francia, basada en un adulto.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

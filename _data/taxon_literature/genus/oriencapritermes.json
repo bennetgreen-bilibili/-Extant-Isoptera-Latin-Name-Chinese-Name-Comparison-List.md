@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "东扭白蚁属（Oriencapritermes）是 Ahmad 与 Akhtar 于 1981 年建立的单型属，1 种采自马来西亚；属名以词头 orien- 加扭白蚁属（Capritermes）构成，产地在东洋区（程冬保、杨兆芬 2014）。",
+     "text_en": "Oriencapritermes was named by Ahmad and Akhtar in 1981, joining the prefix orien- with Capritermes; the genus contains 1 species, in Malaysia (Oriental region; Cheng & Yang 2014).",
+     "text_es": "Oriencapritermes fue nombrado por Ahmad y Akhtar en 1981, uniendo el prefijo orien- con Capritermes; el género contiene 1 especie, en Malasia (región oriental; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

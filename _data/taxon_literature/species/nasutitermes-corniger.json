@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "多生殖蚁群体的来源与亲缘",
@@ -54,6 +54,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "多后群体的比例",
+   "heading_en": "Frequency of polygynous colonies",
+   "heading_es": "Frecuencia de colonias políginas",
+   "paragraphs": [
+    {
+     "text": "巴拿马次生幼林中的具角象白蚁（Nasutitermes corniger）有 35 巢为一王一后、12 巢为一王多后，多后巢中的蚁后为 2~22 头（程冬保、杨兆芬 2014）。",
+     "text_en": "Of the nests of Nasutitermes corniger in Panamanian secondary forest 35 held one king and one queen and 12 held one king with several queens, the polygynous nests having 2–22 queens (Cheng & Yang 2014).",
+     "text_es": "De los nidos de Nasutitermes corniger en bosque secundario panameño 35 tenían un rey y una reina y 12 un rey con varias reinas, con 2–22 reinas en los nidos políginos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "与黑头象白蚁的格斗",
+   "heading_en": "Fighting with Nasutitermes nigriceps",
+   "heading_es": "Combates con Nasutitermes nigriceps",
+   "paragraphs": [
+    {
+     "text": "据 Adams 与 Levings（1987）的观察，具角象白蚁（Nasutitermes corniger）与黑头象白蚁（Nasutitermes nigriceps）在树上形成多个副巢，主要在 1~2 棵树的领域内觅食，两者接触时的格斗常有数千头工蚁和兵蚁参与（程冬保、杨兆芬 2014）。",
+     "text_en": "In the observations of Adams and Levings (1987), cited there, Nasutitermes corniger and Nasutitermes nigriceps keep several subsidiary nests in trees and forage mainly within a territory of one or two trees, and fights where the two meet often involve thousands of workers and soldiers (Cheng & Yang 2014).",
+     "text_es": "En las observaciones de Adams y Levings (1987), citadas allí, Nasutitermes corniger y Nasutitermes nigriceps mantienen varios nidos subsidiarios en los árboles y forrajean sobre todo en un territorio de uno o dos árboles, y los combates cuando ambas se encuentran suelen implicar a miles de obreras y soldados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "三个种的归并",
+   "heading_en": "Synonymy of three species",
+   "heading_es": "Sinonimia de tres especies",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》汇总的分类修订显示，具角象白蚁（Nasutitermes corniger）、多后象白蚁（Nasutitermes polygynus）与棱脊象白蚁（Nasutitermes costalis）原被视为 3 个种，现均归并为具角象白蚁（Scheffrahn 等，2005a、2005b），该种也是分布最广的白蚁科入侵物种。",
+     "text_en": "The taxonomic revisions compiled there show that Nasutitermes corniger, Nasutitermes polygynus and Nasutitermes costalis were once treated as three species but are now all synonymised under Nasutitermes corniger (Scheffrahn et al., 2005a, 2005b), which is also the most widely distributed invasive termite of the Termitidae (Cheng & Yang 2014).",
+     "text_es": "Las revisiones taxonómicas recopiladas allí muestran que Nasutitermes corniger, Nasutitermes polygynus y Nasutitermes costalis se consideraban tres especies y hoy se sinonimizan todas bajo Nasutitermes corniger (Scheffrahn et al., 2005a, 2005b), que es además la termita invasora de Termitidae de distribución más amplia (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -66,6 +111,14 @@
    "id": "S0461",
    "citation": "Thorne, B. L. 1980. Differences in nest architecture between the Neotropical arboreal termites Nasutitermes corniger and Nasutitermes ephratae (Isoptera: Termitidae). Psyche 87(3–4): 235–243.",
    "url": "https://doi.org/10.1155/1980/12305"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Levings 1987",
+  "Scheffrahn R H, Kick J, Szalansik A L, et al. 2005. Synonymy of two arboreal termites (Isoptera: Termitidae: Nasutitermitinae): Nasutitermes corniger from the neotropics and N. polygynus from New Guinea. Florida Entomologist, 88(1): 28-33"
  ]
 }

@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "对椰子树的危害",
+   "heading_en": "Damage to coconut palms",
+   "heading_es": "Daños en cocoteros",
+   "paragraphs": [
+    {
+     "text": "雷恩鲍新白蚁（Neotermes rainbowi）在南太平洋一些岛屿上蛀空椰子树干（程冬保、杨兆芬 2014）。",
+     "text_en": "Neotermes rainbowi hollows out the trunks of coconut palms on some islands of the South Pacific (Cheng & Yang 2014).",
+     "text_es": "Neotermes rainbowi vacía los troncos de los cocoteros en algunas islas del Pacífico Sur (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "同属其他种的寄主",
+   "heading_en": "Hosts of other species of the genus",
+   "heading_es": "Hospedadores de otras especies del género",
+   "paragraphs": [
+    {
+     "text": "记录还指出，新白蚁属（Neotermes）的其他种还危害柑橘、可可树等木本作物（程冬保、杨兆芬 2014）。",
+     "text_en": "Records compiled in Cheng and Yang (2014) add that other species of Neotermes also damage woody crops such as citrus and cacao.",
+     "text_es": "Los registros recopilados en Cheng y Yang (2014) añaden que otras especies de Neotermes dañan también cultivos leñosos como los cítricos y el cacao.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

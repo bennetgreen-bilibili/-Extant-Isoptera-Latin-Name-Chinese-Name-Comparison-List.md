@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "现行科位与兵蚁特征",
@@ -124,6 +124,159 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态特征",
+   "heading_en": "Morphology",
+   "heading_es": "Morfología",
+   "paragraphs": [
+    {
+     "text": "乳白蚁属（<i>Coptotermes</i>）有翅成虫的中脉从翅鳞中的径分脉分支出来，翅膜密布刚毛（程冬保、杨兆芬 2014）。",
+     "text_en": "In the alate of <i>Coptotermes</i>, the media branches from the radial sector within the wing scale, and the wing membrane is densely covered with setae (Cheng & Yang 2014).",
+     "text_es": "En el alado de <i>Coptotermes</i>, la media se separa del sector radial dentro de la escama alar y la membrana alar está densamente cubierta de setas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "额腺与消化道",
+   "heading_en": "Frontal gland and alimentary canal",
+   "heading_es": "Glándula frontal y tubo digestivo",
+   "paragraphs": [
+    {
+     "text": "乳白蚁属（Coptotermes）兵蚁的额腺占据腹腔背面大部分，迫使消化道向后移位，分泌物为白色液体，遇空气后变稠成胶（程冬保、杨兆芬 2014）。",
+     "text_en": "The frontal gland of Coptotermes soldiers occupies most of the dorsal abdomen and displaces the gut posteriorly; its secretion is a white liquid that thickens into a glue on contact with air (Cheng & Yang 2014).",
+     "text_es": "La glándula frontal de los soldados de Coptotermes ocupa la mayor parte del abdomen dorsal y desplaza el tubo digestivo hacia atrás; su secreción es un líquido blanco que se espesa hasta formar un pegamento al contacto con el aire (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属消化道与散白蚁属（Reticulitermes）极为相似：嗉囊卵形，P1 有 6 条纵隆起；兵蚁后肠很小，盲囊中仅有少量原生动物（舍斯泰特乳白蚁 Coptotermes sjostedti）。",
+     "text_en": "The alimentary canal of the genus closely resembles that of Reticulitermes: the crop is ovoid and P1 bears six longitudinal ridges; the soldier hindgut is very small and its caeca contain only a few protozoa (Coptotermes sjostedti).",
+     "text_es": "El tubo digestivo del género se parece mucho al de Reticulitermes: el buche es ovoide y P1 lleva seis crestas longitudinales; el intestino posterior del soldado es muy pequeño y sus ciegos contienen solo unos pocos protozoos (Coptotermes sjostedti).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "生殖系统与背板腺",
+   "heading_en": "Reproductive system and tergal glands",
+   "heading_es": "Sistema reproductor y glándulas tergales",
+   "paragraphs": [
+    {
+     "text": "台湾乳白蚁（Coptotermes formosanus）蚁后卵巢管数为 800~1,000 根，远多于散白蚁属的 30~79 根，与其高度膨大的腹部相适应（程冬保、杨兆芬 2014）。",
+     "text_en": "The queen of Coptotermes formosanus has 800–1,000 ovarioles, far more than the 30–79 of Reticulitermes, matching its greatly enlarged abdomen (Cheng & Yang 2014).",
+     "text_es": "La reina de Coptotermes formosanus tiene 800–1,000 ovariolas, muchas más que las 30–79 de Reticulitermes, en consonancia con su abdomen muy hipertrofiado (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属背板腺只在雌性出现：台湾乳白蚁雌性有 2 个，位于第 9、10 背片，雄性无；雌性背板腺含三酸甘油三亚麻酸甘油酯，有研究认为这是雌性给雄性的「婚礼礼物」而非性信息素（Park et al. 2004）。",
+     "text_en": "Tergal glands occur only in females of the genus: Coptotermes formosanus females have two on tergites 9–10 and males none; the female gland contains triacylglycerol trilinolein, which some authors regard as a nuptial gift to the male rather than a sex pheromone (Park et al. 2004).",
+     "text_es": "Las glándulas tergales aparecen solo en las hembras del género: las hembras de Coptotermes formosanus tienen dos en los terguitos 9–10 y los machos ninguna; la glándula femenina contiene triacilglicerol trilinoleína, que algunos autores consideran un regalo nupcial al macho más que una feromona sexual (Park et al. 2004).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革与属征",
+   "heading_en": "Taxonomic history and diagnosis",
+   "heading_es": "Historia taxonómica y diagnosis",
+   "paragraphs": [
+    {
+     "text": "乳白蚁属（Coptotermes）共 67 种，主要分布于东洋区；兵蚁遇扰时由囟孔分泌乳白色防卫物质，属名即由此而来，1995 年宁波会议确定中文名为「乳白蚁属」，不再使用「家白蚁属」。鼻白蚁科（Rhinotermitidae）乳白蚁亚科只有这 1 属，各动物地理区均有分布（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes contains 67 species, mainly in the Oriental region; when disturbed, soldiers release a milky defensive secretion from the fontanelle, which gives the genus its name, and a 1995 meeting in Ningbo fixed the Chinese name as 乳白蚁属, retiring 家白蚁属. The subfamily Coptotermitinae of Rhinotermitidae holds this single genus, represented in every zoogeographical region.",
+     "text_es": "Coptotermes reúne 67 especies, sobre todo en la región oriental; al ser molestados, los soldados secretan por la fontanela un líquido defensivo de aspecto lechoso que da nombre al género, y una reunión de 1995 en Ningbo fijó el nombre chino 乳白蚁属, en lugar de 家白蚁属. La subfamilia Coptotermitinae de Rhinotermitidae contiene este único género, presente en todas las regiones zoogeográficas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据《中国动物志》的处理，普见乳白蚁、桜树乳白蚁、广州乳白蚁、异型乳白蚁、香港乳白蚁、直孔乳白蚁、小良乳白蚁均并入台湾乳白蚁（Coptotermes formosanus）；乳白蚁属（Coptotermes）共记述 4 种化石，均为中新世琥珀中的有翅成虫，Coptotermes priscus、Coptotermes hirsutusCoptotermes paleodominicanus产多米尼加，Coptotermes sucineus产墨西哥，标本为雄性成虫。",
+     "text_en": "Citing the treatment in the Fauna Sinica volume, Cheng and Yang (2014) records that 普见乳白蚁, 桜树乳白蚁, 广州乳白蚁, 异型乳白蚁, 香港乳白蚁, 直孔乳白蚁 and 小良乳白蚁 are all merged into Coptotermes formosanus; Coptotermes has four fossil species, all alates in Miocene amber, with Coptotermes priscus, Coptotermes hirsutus and Coptotermes paleodominicanus from the Dominican Republic and Coptotermes sucineus from Mexico, the last represented by a male alate.",
+     "text_es": "Citando el tratamiento de la Fauna Sinica, Cheng y Yang (2014) registra que 普见乳白蚁, 桜树乳白蚁, 广州乳白蚁, 异型乳白蚁, 香港乳白蚁, 直孔乳白蚁 y 小良乳白蚁 se integran en Coptotermes formosanus; Coptotermes cuenta con cuatro especies fósiles, todas aladas en ámbar mioceno, con Coptotermes priscus, Coptotermes hirsutus y Coptotermes paleodominicanus de la República Dominicana y Coptotermes sucineus de México, esta última representada por un alado macho.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级、分飞与肠道菌群",
+   "heading_en": "Castes, swarming and gut flora",
+   "heading_es": "Castas, enjambrazón y flora intestinal",
+   "paragraphs": [
+    {
+     "text": "据 Henderson 与 Rao（1993）的研究，乳色乳白蚁（Coptotermes lacteus）的兵蚁似乎全为雌性，台湾乳白蚁（Coptotermes formosanus）的兵蚁性比为 3 头雄性对 1 头雌性；湖北宜昌一个兴旺的乳白蚁属（Coptotermes）巢中，工蚁占 81.70%、兵蚁占 7.50%、繁殖蚁占 10.80%（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Henderson and Rao (1993), Cheng and Yang (2014) reports that soldiers of Coptotermes lacteus appear to be entirely female, whereas the soldier sex ratio of Coptotermes formosanus is three males to one female; in a thriving Coptotermes colony at Yichang, Hubei, workers made up 81.70%, soldiers 7.50% and reproductives 10.80% of the individuals.",
+     "text_es": "Citando a Henderson y Rao (1993), Cheng y Yang (2014) indica que los soldados de Coptotermes lacteus parecen ser todos hembras, mientras que la proporción de sexos de los soldados de Coptotermes formosanus es de tres machos por cada hembra; en una colonia próspera de Coptotermes en Yichang, Hubei, las obreras constituían el 81,70 %, los soldados el 7,50 % y los reproductores el 10,80 %.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据马鞍山的观察，苏州乳白蚁于 6 月上旬 19:00 以后分飞，一巢分飞可持续 20 天、分 1~4 次，以第 1、2 次飞量最大，未见解因气候整年不分飞的现象；表 10.2 汇总的 90 条 16S rDNA 序列全部来自台湾乳白蚁（Coptotermes formosanus），采样地记为泛热带区。",
+     "text_en": "Citing observations at Ma'anshan, Cheng and Yang (2014) records that 苏州乳白蚁 swarms after 19:00 in early June, a single colony swarming over 20 days in one to four flights, the first two flights being the largest, and no case was seen of a colony skipping the whole year because of weather; the 90 16S rDNA sequences listed for the genus in Table 10.2 all come from Coptotermes formosanus, with the sampling locality given as the pan-tropical zone.",
+     "text_es": "Citando observaciones de Ma'anshan, Cheng y Yang (2014) registra que 苏州乳白蚁 enjambra después de las 19:00 a principios de junio, que una colonia puede enjambrar durante 20 días en uno a cuatro vuelos, siendo los dos primeros los más numerosos, y que no se observó ningún caso de supresión total del vuelo por el clima; las 90 secuencias de 16S rADN reunidas para el género en la tabla 10.2 proceden todas de Coptotermes formosanus, con la localidad de muestreo anotada como zona pantropical.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "危害与检疫",
+   "heading_en": "Damage and quarantine",
+   "heading_es": "Daños y cuarentena",
+   "paragraphs": [
+    {
+     "text": "乳白蚁属（Coptotermes）含危害种类最多，为 28 种，其次为土白蚁属（Odontotermes）16 种、锯白蚁属 15 种、散白蚁属（Reticulitermes）11 种、异白蚁属（Heterotermes）10 种；《白蚁学》认为把整个乳白蚁属列为检疫危险对象并不妥当，因为筑分离型巢的高等白蚁不具入侵性，热带生活的须白蚁属（Hospitalitermes）与象白蚁属（Nasutitermes）在青岛、大连等地无法存活。",
+     "text_en": "Coptotermes holds the largest number of pest species, 28, followed by Odontotermes with 16, 锯白蚁属 with 15, Reticulitermes with 11 and Heterotermes with 10; Cheng and Yang (2014) argues that treating the whole genus as a quarantine hazard is not justified, since higher termites that build separate nests are not invasive and tropical Hospitalitermes and Nasutitermes cannot survive at Qingdao or Dalian.",
+     "text_es": "Coptotermes concentra el mayor número de especies dañinas, 28, seguido de Odontotermes con 16, 锯白蚁属 con 15, Reticulitermes con 11 y Heterotermes con 10; Cheng y Yang (2014) sostiene que no es correcto declarar peligroso todo el género, pues las termitas superiores de nido separado no son invasoras y las tropicales Hospitalitermes y Nasutitermes no sobreviven en Qingdao ni en Dalian.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "防治",
+   "heading_en": "Control",
+   "heading_es": "Control",
+   "paragraphs": [
+    {
+     "text": "在中国，对农林作物破坏性最大的是乳白蚁属（Coptotermes）、土白蚁属（Odontotermes）、大白蚁属（Macrotermes）与散白蚁属（Reticulitermes）；防治方法分改变农林微环境、用药水或药土驱赶、诱杀三类。广西北海市白蚁防治所 2010 年 10 月筛出以草乌、川乌、栀子、大风子、半夏、雄黄为主的复方中药灭蚁药剂，适用于防治乳白蚁属白蚁，尚无针对散白蚁属与土白蚁属的配方（程冬保、杨兆芬 2014）。",
+     "text_en": "Summarizing control practice, Cheng and Yang (2014) notes that in China Coptotermes, Odontotermes, Macrotermes and Reticulitermes are the most destructive to crops and plantations, and that control falls into three approaches: altering the micro-environment, repelling with treated water or soil, and trapping plus poisoning; in October 2010 the Beihai termite control station in Guangxi screened a compound Chinese herbal formulation based on 草乌, 川乌, 栀子, 大风子, 半夏 and 雄黄 that is suited to Coptotermes, with no formulation yet for Reticulitermes or Odontotermes.",
+     "text_es": "Resumiendo la práctica de control, Cheng y Yang (2014) señala que en China Coptotermes, Odontotermes, Macrotermes y Reticulitermes son los más destructivos para cultivos y plantaciones, y que el control se divide en tres vías: modificar el microambiente, repeler con agua o tierra tratadas y atraer con cebos; en octubre de 2010 el centro de control de termitas de Beihai, Guangxi, seleccionó una fórmula compuesta de hierbas chinas a base de 草乌, 川乌, 栀子, 大风子, 半夏 y 雄黄 adecuada para Coptotermes, sin fórmula aún para Reticulitermes ni Odontotermes.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "诱杀包由杀白蚁剂氟虫胺或氟虫腈与饵料甘蔗渣粉或大叶桉树皮混配、纸袋包装而成，每包 20 g，纵横每隔 2 m 投放一包，投放时用干草或土覆盖。诱杀管由带孔塑料管与纸质饵剂组成，可按白蚁上树情况、取食点与取食痕迹选点埋设，每亩埋 10~20 只。地下型饵剂装置所用药物均为几丁质合成抑制剂，对乳白蚁属与散白蚁属效果较好，对黑翅土白蚁无效。",
+     "text_en": "On baiting practice, Cheng and Yang (2014) describes bait packets that mix the termiticide sulfluramid or fipronil with bagasse powder or large-leaved eucalyptus bark in paper sachets of 20 g each, laid every 2 m in both directions and covered with dry grass or soil; bait tubes combine a perforated plastic tube with paper bait and are buried at 10–20 per mu where termites climb trees or leave feeding marks; underground bait stations use chitin-synthesis inhibitors, which work well against Coptotermes and Reticulitermes but fail against 黑翅土白蚁.",
+     "text_es": "Sobre el uso de cebos, Cheng y Yang (2014) describe sobres que mezclan el termiticida sulfluramida o fipronil con bagazo o corteza de eucalipto de hoja grande en bolsas de papel de 20 g, colocados cada 2 m en ambas direcciones y cubiertos de hierba seca o tierra; los tubos cebo combinan un tubo plástico perforado con cebo de papel y se entierran a razón de 10–20 por mu donde las termitas trepan o dejan marcas de alimentación; las estaciones subterráneas emplean inhibidores de la síntesis de quitina, eficaces contra Coptotermes y Reticulitermes pero no contra 黑翅土白蚁.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据胡学难等（2007）的试验，用斯氏线虫防治松树上的乳白蚁时，400 条/mL 与 500 条/mL 剂量的死亡率分别为 92.5% 和 97.5%，400 条/mL 处理 14 天、500 条/mL 处理 11 天后死亡率达 100%；虫尸增殖率均为 100%，平均每头虫尸分别增殖 44.29 条与 67.71 条线虫，室内防治效果为 75.15%。",
+     "text_en": "Citing trials by Hu Xuenan and colleagues (2007), Cheng and Yang (2014) reports that steinernematid nematodes applied at 400 and 500 individuals per mL against Coptotermes on pines gave mortalities of 92.5% and 97.5%, reaching 100% after 14 days at 400 per mL and after 11 days at 500 per mL; every carcass yielded progeny, averaging 44.29 and 67.71 nematodes per insect, and the indoor control efficacy was 75.15%.",
+     "text_es": "Citando los ensayos de Hu Xuenan y colaboradores (2007), Cheng y Yang (2014) refiere que nematodos steinernemátidos a 400 y 500 individuos por mL contra Coptotermes en pinos produjeron mortalidades del 92,5 % y 97,5 %, que llegaron al 100 % a los 14 días con 400 por mL y a los 11 días con 500 por mL; todos los cadáveres produjeron descendencia, con un promedio de 44,29 y 67,71 nematodos por insecto, y la eficacia en interior fue del 75,15 %.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -156,6 +309,14 @@
    "id": "S0382",
    "citation": "Krishna, K.; Grimaldi, D. A. 2009. Diverse Rhinotermitidae and Termitidae (Isoptera) in Dominican amber. American Museum Novitates 3640: 1–48.",
    "url": "https://doi.org/10.1206/633.1"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Park Y I, Bland J M, Raina A K, 2004. Factors affecting post-flight behavior in primary reproductives of the Formosan subterranean termite, Coptotermes formosan(Isoptera: Rhinotermitidae).",
+  "Rao 1993"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "亚科的提出",
@@ -23,6 +23,98 @@
      "text_es": "Según el resumen, el mismo trabajo diagnosticó la antes mal comprendida Foraminitermitinae, subfamilia erigida por Holmgren casi un siglo antes."
     }
    ]
+  },
+  {
+   "heading": "额腺与防御方式",
+   "heading_en": "Frontal gland and defence",
+   "heading_es": "Glándula frontal y defensa",
+   "paragraphs": [
+    {
+     "text": "聚白蚁亚科（Syntermitinae）的额腺较小，并具内在肌，例如成堆角象白蚁（Cornitermes cumulans）；象白蚁亚科的额腺则有外表肌（程冬保、杨兆芬 2014）。",
+     "text_en": "The frontal gland of Syntermitinae is small and possesses intrinsic muscles, as in Cornitermes cumulans, whereas the gland of Nasutitermitinae has extrinsic muscles (Cheng & Yang 2014).",
+     "text_es": "La glándula frontal de Syntermitinae es pequeña y posee músculos intrínsecos, como en Cornitermes cumulans, mientras que la de Nasutitermitinae tiene músculos extrínsecos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该亚科兼用机械防御与化学防御：戟白蚁属（Armitermes）兼具发达的象鼻与上颚，而象白蚁亚科只用化学防御、上颚退化。",
+     "text_en": "The subfamily combines mechanical and chemical defence: Armitermes has both a well-developed nasus and functional mandibles, whereas Nasutitermitinae relies on chemical defence alone and has reduced mandibles.",
+     "text_es": "La subfamilia combina defensa mecánica y química: Armitermes posee a la vez un nasus bien desarrollado y mandíbulas funcionales, mientras que Nasutitermitinae depende solo de la defensa química y tiene mandíbulas reducidas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化道与兵蚁背板腺",
+   "heading_en": "Alimentary canal and soldier tergal glands",
+   "heading_es": "Tubo digestivo y glándulas tergales de los soldados",
+   "paragraphs": [
+    {
+     "text": "聚白蚁属（Syntermes）的混合节结构特殊，马氏管分为两组，肠瓣分化少、缺少体刺，与大白蚁亚科肠瓣具 6 条纵隆起的情形不同（程冬保、杨兆芬 2014）。",
+     "text_en": "The mixed segment of Syntermes is peculiar, the Malpighian tubules are divided into two groups, and the enteric valve is little differentiated and lacks spines, unlike the six longitudinal ridges of Macrotermitinae (Cheng & Yang 2014).",
+     "text_es": "El segmento mixto de Syntermes es peculiar, los túbulos de Malpighi se dividen en dos grupos y la válvula entérica está poco diferenciada y carece de espinas, a diferencia de las seis crestas longitudinales de Macrotermitinae (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该亚科兵蚁的背板腺由 II 型和 III 型分泌细胞构成；Costa-Leonardo 等（2012）检查了 14 个属，推测兵蚁背板腺既参与分泌防御化合物，也参与巢群中兵蚁分化的调节。",
+     "text_en": "The soldier tergal glands of the subfamily are built of type II and type III secretory cells; Costa-Leonardo et al. (2012) examined 14 genera and suggested that soldier tergal glands secrete defensive compounds and also take part in regulating soldier differentiation within the colony.",
+     "text_es": "Las glándulas tergales de los soldados de la subfamilia están formadas por células secretoras de tipo II y III; Costa-Leonardo et al. (2012) examinaron 14 géneros y sugirieron que estas glándulas secretan compuestos defensivos y participan además en la regulación de la diferenciación de soldados en la colonia.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "具兵蚁背板腺的种包括侏儒聚白蚁（Syntermes nanus）、成堆角象白蚁与阿劳若前角白蚁（Procornitermes araujoi）；成堆角象白蚁雌性有翅成虫另在第 8~10 背片具 3 个背板腺。",
+     "text_en": "Species with soldier tergal glands include Syntermes nanus, Cornitermes cumulans and Procornitermes araujoi; female alates of Cornitermes cumulans additionally have three tergal glands on tergites 8–10.",
+     "text_es": "Entre las especies con glándulas tergales en los soldados figuran Syntermes nanus, Cornitermes cumulans y Procornitermes araujoi; además, las hembras aladas de Cornitermes cumulans tienen tres glándulas tergales en los terguitos 8–10.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Engel 与 Krishna（2004）新设聚白蚁亚科（<i>Syntermitinae</i>），把原象白蚁亚科中具上颚的种类移入该亚科，设立时只包含聚白蚁属（<i>Syntermes</i>）、角象白蚁属（<i>Cornitermes</i>）、厚唇白蚁属（<i>Labiotermes</i>）与前角白蚁属（<i>Procornitermes</i>）4 属（程冬保、杨兆芬 2014）。",
+     "text_en": "Engel and Krishna (2004) erected <i>Syntermitinae</i> and moved the mandibulate forms of the former <i>Nasutitermitinae</i> into it, recognising only four genera at the outset: <i>Syntermes</i>, <i>Cornitermes</i>, <i>Labiotermes</i> and <i>Procornitermes</i> (Cheng & Yang 2014).",
+     "text_es": "Engel y Krishna (2004) crearon <i>Syntermitinae</i> y trasladaron a ella las formas con mandíbulas de la antigua <i>Nasutitermitinae</i>, reconociendo al principio sólo cuatro géneros: <i>Syntermes</i>, <i>Cornitermes</i>, <i>Labiotermes</i> y <i>Procornitermes</i> (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "Constantino 与 Carvalho（2011）认为聚白蚁亚科应包括 14 属，该亚科是象白蚁亚科的基系，代表象鼻兵进化的中间阶段；聚白蚁亚科只分布于新热带区。",
+     "text_en": "Constantino and Carvalho (2011) considered <i>Syntermitinae</i> to contain 14 genera and to be the stem lineage of <i>Nasutitermitinae</i>, representing an intermediate stage in the evolution of the nasute soldier; the subfamily is confined to the Neotropical region.",
+     "text_es": "Constantino y Carvalho (2011) consideraron que <i>Syntermitinae</i> incluye 14 géneros y que es el linaje basal de <i>Nasutitermitinae</i>, lo que representa un estadio intermedio en la evolución del soldado nasuto; la subfamilia se limita a la región neotropical.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态",
+   "heading_en": "Morphology",
+   "heading_es": "Morfología",
+   "paragraphs": [
+    {
+     "text": "聚白蚁亚科兵蚁头部有功能性咬食上颚，囟门宽而明显，胫距 3:2:2，工蚁肠道有双重混合节；兵蚁单型或二型，上颚高度发达、具 1 或 2 个缘齿，额孔宽，额管从很短到很长，聚白蚁属与厚唇白蚁属有些种类没有额管（程冬保、杨兆芬 2014）。",
+     "text_en": "Soldiers of <i>Syntermitinae</i> have functional biting mandibles, a wide and conspicuous fontanelle and tibial spurs in the formula 3:2:2, and the worker gut has a mixed segment; soldiers are monomorphic or dimorphic, with highly developed mandibles bearing one or two marginal teeth, a wide frontal pore and a frontal tube ranging from very short to very long, which is absent in some species of <i>Syntermes</i> and <i>Labiotermes</i> (Cheng & Yang 2014).",
+     "text_es": "Los soldados de <i>Syntermitinae</i> tienen mandíbulas masticadoras funcionales, fontanela ancha y visible y espolones tibiales en la fórmula 3:2:2, y el intestino de las obreras posee segmento mixto; los soldados son monomórficos o dimórficos, con mandíbulas muy desarrolladas de uno o dos dientes marginales, poro frontal ancho y tubo frontal de muy corto a muy largo, ausente en algunas especies de <i>Syntermes</i> y <i>Labiotermes</i> (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +122,14 @@
    "id": "S0146",
    "citation": "Engel M. S.; Krishna K. 2004. Family-Group Names for Termites (Isoptera).",
    "doi": "10.1206/0003-0082(2004)432&lt;0001:FGNFTI&gt;2.0.CO;2"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Krishna 2004",
+  "Carvalho S H C, Constantino R. 2011. Taxonomic revision of the Neotropical termite genus Curvitermes Holmgren (Isoptera: Termitidae: Syntermitinae)."
  ]
 }

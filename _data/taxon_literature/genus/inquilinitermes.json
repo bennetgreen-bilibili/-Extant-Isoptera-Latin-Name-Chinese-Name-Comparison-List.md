@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的客居习性",
@@ -15,6 +15,21 @@
      "text_es": "En el estudio de Scheffrahn (2014), las especies conocidas de <i>Inquilinitermes</i> son en su mayoría inquilinas en nidos de <i>Constrictotermes</i>; la recién descrita <i>Inquilinitermes johnchapmani</i> es la cuarta y menor especie del género y, a diferencia de sus congéneres, no es inquilina en nidos de <i>Constrictotermes</i>. (Según el resumen.)"
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "客白蚁属（Inquilinitermes）共 3 种，分布于新热带区，其白蚁寄居在其他白蚁的巢内；该属由 Mathews 于 1977 年建立，拉丁语「居住者、租客」是其属名，巴西称其为租客白蚁属（程冬保、杨兆芬 2014）。",
+     "text_en": "Inquilinitermes was named by Mathews in 1977 from the Latin word for lodger or tenant, and in Brazil the genus is called the tenant termite; its termites live inside the nests of other termites. The book counts 3 species, all Neotropical (Cheng & Yang 2014).",
+     "text_es": "Inquilinitermes fue nombrado por Mathews en 1977 a partir del latín «inquilino, arrendatario», y en Brasil se le llama la termita inquilina; sus termitas viven dentro de los nidos de otras termitas. El libro contabiliza 3 especies, todas neotropicales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0351",
    "citation": "Scheffrahn, R. H. 2014. Inquilinitermes johnchapmani, a New Termite (Isoptera: Termitidae: Termitinae) from the Llanos of North Central Bolivia. Sociobiology 61(1): 95-99.",
    "doi": "10.13102/sociobiology.v61i1.95-99"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

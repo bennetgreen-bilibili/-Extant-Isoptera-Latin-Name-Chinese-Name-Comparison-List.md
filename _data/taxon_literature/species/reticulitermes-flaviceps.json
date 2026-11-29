@@ -1,0 +1,83 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分飞的气温与气压条件",
+   "heading_en": "Temperature and pressure conditions for swarming",
+   "heading_es": "Condiciones de temperatura y presión para la enjambrazón",
+   "paragraphs": [
+    {
+     "text": "据唐觉、李参（1959）的观察，黄胸散白蚁（Reticulitermes flaviceps）的分飞只发生在气温升至 20 ℃ 而气压骤降到 760 mmHg 以下的温暖春日；气温骤降、气压回升时分飞随即停止。",
+     "text_en": "Citing observations by Tang and Li (1959), Cheng and Yang (2014) reports that Reticulitermes flaviceps swarms only on warm spring days when the temperature has risen to 20 °C and the pressure has dropped sharply below 760 mmHg; a sudden fall in temperature with rising pressure stops the flight at once.",
+     "text_es": "Citando observaciones de Tang y Li (1959), Cheng y Yang (2014) indica que Reticulitermes flaviceps enjambra solo en días cálidos de primavera en que la temperatura sube a 20 °C y la presión cae bruscamente por debajo de 760 mmHg; un descenso súbito de la temperatura con subida de la presión detiene el vuelo de inmediato.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "小群的分飞一次即告结束，较大的巢群则连续数日分批放出黄胸散白蚁（Reticulitermes flaviceps）的有翅成虫；《白蚁学》以这种差别说明同种群体规模不同，分飞节律也不同。",
+     "text_en": "Small colonies finish swarming in a single flight, whereas larger ones release the alates of Reticulitermes flaviceps in batches over several consecutive days; Cheng and Yang (2014) uses this difference to show that swarming rhythm varies with colony size within one species.",
+     "text_es": "Las colonias pequeñas agotan la enjambrazón en un solo vuelo, mientras que las mayores liberan los alados de Reticulitermes flaviceps por tandas durante varios días consecutivos; Cheng y Yang (2014) emplea esta diferencia para mostrar que el ritmo de enjambrazón varía con el tamaño de la colonia dentro de una misma especie.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "生存温度区间",
+   "heading_en": "Survival temperature range",
+   "heading_es": "Intervalo de temperatura de supervivencia",
+   "paragraphs": [
+    {
+     "text": "同书记载，黄胸散白蚁（Reticulitermes flaviceps）最适生存温度为 18~22 ℃；9 ℃ 以下与 34 ℃ 以上不宜生存，9~16 ℃ 和 28~32 ℃ 是勉强可生存的区间，16~28 ℃ 为适宜区（程冬保、杨兆芬 2014）。",
+     "text_en": "The same book records that Reticulitermes flaviceps is optimally kept at 18–22 °C; below 9 °C and above 34 °C survival is poor, 9–16 °C and 28–32 °C are marginal, and 16–28 °C is the suitable zone (Cheng & Yang 2014).",
+     "text_es": "La misma obra registra que Reticulitermes flaviceps vive de forma óptima entre 18 y 22 °C; por debajo de 9 °C y por encima de 34 °C la supervivencia es escasa, 9–16 °C y 28–32 °C son intervalos marginales y 16–28 °C es la zona adecuada (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁与若蚁的兵蚁分化",
+   "heading_en": "Soldier differentiation from workers and nymphs",
+   "heading_es": "Diferenciación de soldados a partir de obreras y ninfas",
+   "paragraphs": [
+    {
+     "text": "黄胸散白蚁（Reticulitermes flaviceps）各龄工蚁和若蚁都有分化为前兵蚁的能力，其中 4、5 龄工蚁与 3、4 龄若蚁最易分化，诱导分化率可达 70% 以上（程冬保、杨兆芬 2014）。",
+     "text_en": "Workers and nymphs of every instar of Reticulitermes flaviceps can differentiate into presoldiers; fourth- and fifth-instar workers and third- and fourth-instar nymphs do so most readily, with induction rates above 70 % (Cheng & Yang 2014).",
+     "text_es": "Las obreras y ninfas de todos los estadios de Reticulitermes flaviceps pueden diferenciarse en presoldados; lo hacen con mayor facilidad las obreras de cuarto y quinto estadio y las ninfas de tercero y cuarto, con tasas de inducción superiores al 70 % (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "细辛粉的毒杀活性",
+   "heading_en": "Toxicity of asarum powder",
+   "heading_es": "Toxicidad del polvo de asarum",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》引莫建初等（2003）的室内试验，细辛粉对黄胸散白蚁（Reticulitermes flaviceps）既有较好的毒杀作用，也有较强的驱避活性，是当时筛选出的植物性药剂之一。",
+     "text_en": "Citing indoor tests by Mo et al. (2003), Cheng and Yang (2014) reports that asarum powder has both a good killing effect on Reticulitermes flaviceps and strong repellency, making it one of the plant-derived agents screened at the time.",
+     "text_es": "Citando ensayos de laboratorio de Mo et al. (2003), Cheng y Yang (2014) refiere que el polvo de asarum ejerce a la vez un buen efecto insecticida sobre Reticulitermes flaviceps y una fuerte repelencia, por lo que fue uno de los agentes vegetales seleccionados entonces.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "李参 1959",
+  "引莫建初等 2003"
+ ]
+}

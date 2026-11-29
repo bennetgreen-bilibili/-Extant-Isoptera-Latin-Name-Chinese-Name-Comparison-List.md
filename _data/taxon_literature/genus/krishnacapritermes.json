@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "印度西高止山的特有属",
@@ -23,6 +23,21 @@
      "text_es": "El mismo estudio generó códigos de barras de ADN basados en el gen de la citocromo oxidasa I (COI) para <i>Krishnacapritermes thakuri</i> y <i>Krishnacapritermes dineshan</i> de varias localidades y comprobó sus relaciones filogenéticas, aportó datos sobre la ampliación del área de distribución de <i>Krishnacapritermes maitii</i> y <i>Krishnacapritermes thakuri</i>, y comentó la variabilidad intracolonial de las puntas laterales hialinas del labro en la casta de soldados. El estudio trata además <i>Pericapritermes travancorensis</i> Mathew and Ipe, combinación antigua en <i>Pericapritermes</i>, como nuevo sinónimo posterior de <i>Krishnacapritermes thakuri</i> (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "克里希纳扭白蚁属（Krishnacapritermes）由 Chhotani 于 1997 年以白蚁学家 Kumar Krishna 的姓氏加扭白蚁属（Capritermes）命名，《白蚁学》统计印度 2 种。",
+     "text_en": "Krishnacapritermes was named by Chhotani in 1997, combining the surname of the termite specialist Kumar Krishna with Capritermes; Cheng and Yang (2014) counts 2 species, in India.",
+     "text_es": "Krishnacapritermes fue nombrado por Chhotani en 1997, combinando el apellido del especialista en termitas Kumar Krishna con Capritermes; Cheng y Yang (2014) contabiliza 2 especies, en la India.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0323",
    "citation": "Amina, P.; Rajmohana, K.; Dinesh-Kumar, S. P.; Asha, G.; Sinu, P. A.; Mathew, J. 2019. Two new species of an Indian endemic genus Krishnacapritermes Chhotani (Isoptera: Termitidae) from the Kerala part of the Western Ghats, India. Oriental Insects.",
    "url": "https://doi.org/10.1080/00305316.2019.1683091"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

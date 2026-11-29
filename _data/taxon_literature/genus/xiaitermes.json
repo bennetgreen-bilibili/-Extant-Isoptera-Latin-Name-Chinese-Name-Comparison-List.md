@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的修订与异名",
@@ -31,6 +31,21 @@
      "text_es": "Los análisis filogenéticos de Ye et al. (2026) muestran que Xiaitermes y Ahmaditermes son géneros hermanos y que, en la mayoría de los árboles de genomas mitocondriales, Macrotermitinae es el grupo hermano de las demás subfamilias de Termitidae."
     }
    ]
+  },
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "高道蓉与何秀松在 1993 年建立夏氏白蚁属（Xiaitermes），属名取自夏凯龄的姓氏，属下 2 种，均产于中国浙江省，属东洋区（程冬保、杨兆芬 2014）。",
+     "text_en": "Xiaitermes was established by Gao Daorong and He Xiusong in 1993 and is named after the surname of Xia Kailing; it contains two species, both in Zhejiang Province, China (Oriental region; Cheng & Yang 2014).",
+     "text_es": "Xiaitermes fue establecido por Gao Daorong y He Xiusong en 1993 y lleva el apellido de Xia Kailing; contiene dos especies, ambas en la provincia de Zhejiang, China (región oriental; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +53,11 @@
    "id": "S0116",
    "citation": "Ye F.; Ke Y. L.; Li Z. Q. 2026. Revisiting a Chinese Endemic Termite Genus of Building Timber Pests: Mitochondrial Genomic and Morphological Dissection and Phylogenetic Positioning of Xiaitermes Gao & He, 1994 (Termitidae: Nasutitermitinae).",
    "doi": "10.3390/insects17060602"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

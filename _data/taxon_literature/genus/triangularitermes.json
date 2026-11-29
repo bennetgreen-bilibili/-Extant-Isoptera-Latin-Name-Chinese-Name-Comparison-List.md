@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "三角白蚁属（Triangularitermes）由 Mathews 命名于 1977 年，属下 1 种，产于新热带区；属名由 tri-（三）与 angular（角）组合而成（程冬保、杨兆芬 2014）。",
+     "text_en": "Triangularitermes was established by Mathews in 1977 and contains a single species in the Neotropical region; the name combines tri-, meaning “three”, and angular, meaning “angle” (Cheng & Yang 2014).",
+     "text_es": "Triangularitermes fue establecido por Mathews en 1977 y contiene una sola especie en la región neotropical; el nombre combina tri-, que significa «tres», y angular, que significa «ángulo» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

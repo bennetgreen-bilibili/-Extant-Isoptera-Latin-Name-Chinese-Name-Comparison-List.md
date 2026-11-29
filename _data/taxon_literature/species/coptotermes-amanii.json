@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "东非的建筑害虫",
+   "heading_en": "A building pest in East Africa",
+   "heading_es": "Plaga de edificios en África Oriental",
+   "paragraphs": [
+    {
+     "text": "危害建筑物的白蚁是阿马尼乳白蚁（Coptotermes amanii），该种在东非的房屋木结构中造成持续危害（程冬保、杨兆芬 2014）。",
+     "text_en": "The termite damaging buildings there is Coptotermes amanii, which causes persistent damage to timber structures of houses in East Africa (Cheng & Yang 2014).",
+     "text_es": "La termita que daña los edificios es Coptotermes amanii, que causa daños persistentes en las estructuras de madera de las viviendas de la región (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

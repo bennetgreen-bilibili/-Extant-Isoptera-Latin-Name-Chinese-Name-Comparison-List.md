@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "兵蚁单型与亚科内的位置",
@@ -23,6 +23,44 @@
      "text_es": "Según el resumen, Neoh et al. (2015) registraron <i>Parrhinotermes</i> entre los géneros que sobrevivieron en turberas gravemente quemadas."
     }
    ]
+  },
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "棒鼻白蚁属（Parrhinotermes）现含 13 种，其中卡西棒鼻白蚁与瑞丽棒鼻白蚁 2 种产于中国（程冬保、杨兆芬 2014）。",
+     "text_en": "Parrhinotermes contains 13 species, two of them in China: 卡西棒鼻白蚁 and 瑞丽棒鼻白蚁 (Cheng & Yang 2014).",
+     "text_es": "Parrhinotermes reúne 13 especies, dos de ellas en China: 卡西棒鼻白蚁 y 瑞丽棒鼻白蚁 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "补充繁殖蚁",
+   "heading_en": "Neotenic reproductives",
+   "heading_es": "Reproductores neoténicos",
+   "paragraphs": [
+    {
+     "text": "据棒鼻白蚁属（Parrhinotermes）的品级记述，相等棒鼻白蚁（Parrhinotermes aequalis）有若蚁型补充繁殖蚁，布朗棒鼻白蚁（Parrhinotermes browni）有职蚁型补充繁殖蚁，后者由第 3 龄幼蚁可能经 3 次蜕皮发育而来（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing the caste account of Parrhinotermes, Cheng and Yang (2014) records nymphoid neotenics in Parrhinotermes aequalis and ergatoid neotenics in Parrhinotermes browni, the latter probably developing from third-instar larvae through three moults.",
+     "text_es": "Citando la descripción de castas de Parrhinotermes, Cheng y Yang (2014) registra neoténicos nimfoides en Parrhinotermes aequalis y neoténicos ergatoides en Parrhinotermes browni, estos últimos desarrollados probablemente a partir de larvas de tercer estadio tras tres mudas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据同一品级记述，布朗棒鼻白蚁（Parrhinotermes browni）的无翅路线主要或完全产生雌性个体。",
+     "text_en": "In the same account, the wingless pathway of Parrhinotermes browni produces mainly or entirely female individuals.",
+     "text_es": "En la misma descripción, la vía áptera de Parrhinotermes browni produce individuos principalmente o exclusivamente hembras.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +73,11 @@
    "id": "S0313",
    "citation": "Neoh, K.-B.; Bong, L.-J.; Muhammad, A. A. A.; Itoh, M.; Kozan, O.; Takematsu, Y.; Yoshimura, T. 2015. Understanding the impact of fire on termites in degraded tropical peatlands and the mechanisms for their ecological success: current knowledge and research needs. Ecological Research.",
    "doi": "10.1007/s11284-015-1289-8"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "膝白蚁属（Genuotermes）是 Emerson 于 1950 年描述的单型属，新热带区仅 1 种；属名以拉丁语「膝」为词根（程冬保、杨兆芬 2014）。",
+     "text_en": "Genuotermes was named by Emerson in 1950, the generic name coming from the Latin word for knee; Cheng and Yang (2014) counts 1 species, from the Neotropical region.",
+     "text_es": "Genuotermes fue nombrado por Emerson en 1950, con un nombre genérico tomado del latín genu, «rodilla»; Cheng y Yang (2014) contabiliza 1 especie, de la región neotropical.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

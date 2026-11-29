@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "菱角白蚁属（Trapellitermes）是 Sands 1995 年命名的非洲区属，仅 1 种；trapella- 在拉丁语中意为「菱角」（程冬保、杨兆芬 2014）。",
+     "text_en": "Trapellitermes was established by Sands in 1995 and contains a single species in the African region; the element trapella- comes from Latin and means “water chestnut” (Cheng & Yang 2014).",
+     "text_es": "Trapellitermes fue establecido por Sands en 1995 y contiene una sola especie en la región africana; el elemento trapella- procede del latín y significa «castaña de agua» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

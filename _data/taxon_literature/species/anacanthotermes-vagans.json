@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "科威特的建筑危害",
+   "heading_en": "Damage to buildings in Kuwait",
+   "heading_es": "Daños a edificios en Kuwait",
+   "paragraphs": [
+    {
+     "text": "游荡无刺白蚁（Anacanthotermes vagans）在科威特严重危害房屋木结构，是该地区建筑白蚁防治的主要对象（程冬保、杨兆芬 2014）。",
+     "text_en": "Anacanthotermes vagans severely damages timber structures of houses in Kuwait and is the main target of termite control in buildings there (Cheng & Yang 2014).",
+     "text_es": "Anacanthotermes vagans daña gravemente las estructuras de madera de las viviendas en Kuwait y es el principal objeto de control de termitas en edificios de la región (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0105",
    "citation": "Roonwal M. L.; Bose G. 1988 The Harvester Termites (Anacanthotermes) of the Indian Region. Identity, Distribution and Biology (Isoptera, Hodotermitidae). Records of the Zoological Survey of India, Miscellaneous Publication, Occasional Paper No. 111.",
    "url": "https://archive.org/details/dli.zoological.occpapers.111"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

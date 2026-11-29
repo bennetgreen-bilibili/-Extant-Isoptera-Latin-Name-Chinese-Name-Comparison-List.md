@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "研究记述",
@@ -30,6 +30,36 @@
      "text_es": "Según Afzal y Salihah (1985), los imagos que enjambran de <i>Bifiditermes beesoni</i> incluyen ambos sexos en igual proporción y la partenogénesis es rara; aunque el emparejamiento con una pareja del sexo opuesto influye mucho en el desarrollo de los ovariolos y, por tanto, en la puesta, la pérdida de las alas es el factor primordial, y el proceso de ovogénesis parece un requisito importante para la supervivencia normal de los reproductores. Las hembras que comenzaron antes la puesta pusieron más huevos y vivieron más, y para iniciar la puesta se necesita una humedad relativa mayor que para la supervivencia normal (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "保幼激素类似物诱导前兵蚁",
+   "heading_en": "Juvenile-hormone analogue and presoldier induction",
+   "heading_es": "Análogo de hormona juvenil e inducción de presoldados",
+   "paragraphs": [
+    {
+     "text": "比森双裂白蚁（Bifiditermes beesoni）的早期若蚁与拟工蚁混合后饲喂经保幼激素类似物处理的食物，早期若蚁分化的前兵蚁比拟工蚁多，但分化速度较慢（程冬保、杨兆芬 2014）。",
+     "text_en": "When early nymphs of Bifiditermes beesoni were kept together with pseudergates and fed food treated with a juvenile-hormone analogue, the early nymphs produced more presoldiers than the pseudergates did, though their differentiation was slower (Cheng & Yang 2014).",
+     "text_es": "Cuando ninfas tempranas de Bifiditermes beesoni se mantuvieron junto con pseudoergatos y se alimentaron con comida tratada con un análogo de hormona juvenil, las ninfas tempranas produjeron más presoldados que los pseudoergatos, aunque su diferenciación fue más lenta (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "名称沿革",
+   "heading_en": "Nomenclatural history",
+   "heading_es": "Historia nomenclatural",
+   "paragraphs": [
+    {
+     "text": "比森双裂白蚁（Bifiditermes beesoni）在中国口岸截获名录中称苹果双裂白蚁，此前还曾称苹果裂木白蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Bifiditermes beesoni appears in the Chinese port-interception lists as 苹果双裂白蚁 and was formerly known as 苹果裂木白蚁 (Cheng & Yang 2014).",
+     "text_es": "Bifiditermes beesoni figura en las listas chinas de intercepción portuaria como 苹果双裂白蚁 y antes se denominaba 苹果裂木白蚁 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +72,11 @@
    "id": "S0333",
    "citation": "Afzal, M.; Salihah, Z. 1985. Sex ratio, occurrence of parthenogenesis, ovarian development and oviposition behaviour of the primary reproductives of Bifiditermes beesoni (Gardner) (Isoptera, Kalotermitidae). Zeitschrift für Angewandte Entomologie.",
    "url": "https://doi.org/10.1111/j.1439-0418.1985.tb02767.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

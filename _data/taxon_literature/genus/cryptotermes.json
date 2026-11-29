@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "澳大利亚的种与检索表",
@@ -15,6 +15,121 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "兵蚁头壳",
+   "heading_en": "Soldier head capsule",
+   "heading_es": "Cápsula cefálica del soldado",
+   "paragraphs": [
+    {
+     "text": "堆砂白蚁属（Cryptotermes）兵蚁头膨大、额短而高呈铲状，用以堵塞蚁路，是木白蚁科中 phragmosis 最发达的类群之一；兵蚁前胸背板大于或约等于头宽（程冬保、杨兆芬 2014）。",
+     "text_en": "The soldier head of Cryptotermes is inflated and the frons is short and high like a plug, used to block the gallery, making the genus one of the most specialized phragmotic groups in Kalotermitidae; the soldier pronotum is wider than or about as wide as the head (Cheng & Yang 2014).",
+     "text_es": "La cabeza del soldado de Cryptotermes está inflada y la frente es corta y alta como un tapón, que se usa para bloquear la galería, lo que hace del género uno de los grupos fragmóticos más especializados de Kalotermitidae; el pronoto del soldado es más ancho o casi tan ancho como la cabeza (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属触角不超过 22 节，一般为 14~18 节；上颚齿式与木白蚁科一致，左上颚只有 2 枚缘齿。",
+     "text_en": "The antennae of the genus do not exceed 22 articles and usually number 14–18; the mandibular dentition agrees with Kalotermitidae in having only two marginal teeth on the left mandible.",
+     "text_es": "Las antenas del género no superan los 22 artejos y suelen tener 14–18; la dentición mandibular coincide con la de Kalotermitidae en presentar solo dos dientes marginales en la mandíbula izquierda.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化道与背板腺",
+   "heading_en": "Alimentary canal and tergal glands",
+   "heading_es": "Tubo digestivo y glándulas tergales",
+   "paragraphs": [
+    {
+     "text": "麻头堆砂白蚁（Cryptotermes brevis）的嗉囊发达，P1 更伸长且纵隆起无刺，肠瓣不发达，后肠盲囊被明显收缩分为两段（程冬保、杨兆芬 2014）。",
+     "text_en": "In Cryptotermes brevis the crop is well developed, P1 is more elongate with unarmed longitudinal ridges, the enteric valve is poorly developed, and the hindgut caeca are divided into two sections by a marked constriction (Cheng & Yang 2014).",
+     "text_es": "En Cryptotermes brevis el buche está bien desarrollado, P1 es más alargado con crestas longitudinales inermes, la válvula entérica está poco desarrollada y los ciegos del intestino posterior quedan divididos en dos secciones por una constricción marcada (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属背板腺 2 个，位于第 9、10 背片，雌雄均有：麻头堆砂白蚁雄性约 160~220×440~450×30~35 µm，雌性约 170~230×475~490×60~70 µm；腹板腺单个，位于第 5 腹片前，由 I 型和 II 型细胞构成。",
+     "text_en": "The genus has two tergal glands on tergites 9–10 in both sexes: in Cryptotermes brevis they measure about 160–220 × 440–450 × 30–35 µm in males and 170–230 × 475–490 × 60–70 µm in females; the sternal gland is single, in front of sternite 5, and built of type I and type II cells.",
+     "text_es": "El género tiene dos glándulas tergales en los terguitos 9–10 en ambos sexos: en Cryptotermes brevis miden unos 160–220 × 440–450 × 30–35 µm en los machos y 170–230 × 475–490 × 60–70 µm en las hembras; la glándula esternal es única, delante del esternito 5, y está formada por células de tipo I y II.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "属征与分布",
+   "heading_en": "Diagnosis and distribution",
+   "heading_es": "Diagnosis y distribución",
+   "paragraphs": [
+    {
+     "text": "堆砂白蚁属（Cryptotermes）共 69 种，中国有 8 种；属名得自其粪便干燥成颗粒状后被推出巢外、在地面集成砂堆的习性（程冬保、杨兆芬 2014）。",
+     "text_en": "Cryptotermes contains 69 species, eight of them in China; the genus takes its name from the habit of pushing dry, pellet-like faecal matter out of the nest to form small sand piles on the ground.",
+     "text_es": "Cryptotermes reúne 69 especies, ocho de ellas en China; el género toma su nombre del hábito de expulsar del nido los excrementos secos y granulares, que forman pequeños montones de arena en el suelo.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据干木白蚁的生物学记述，堆砂白蚁属（Cryptotermes）白蚁属于干木白蚁，有翅成虫分飞时直接进入木材并在木材中筑巢。",
+     "text_en": "Citing the biology of dry-wood termites, Cheng and Yang (2014) notes that Cryptotermes belongs to the dry-wood group: alates enter timber directly during the dispersal flight and establish the colony inside the wood.",
+     "text_es": "Citando la biología de las termitas de madera seca, Cheng y Yang (2014) señala que Cryptotermes pertenece a ese grupo: los alados entran directamente en la madera durante el vuelo de dispersión y fundan la colonia dentro de ella.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据检疫性白蚁的名录，堆砂白蚁属（Cryptotermes）的麻头堆砂白蚁、长额堆砂白蚁、截头堆砂白蚁与叶额堆砂白蚁是重要的检疫害虫。",
+     "text_en": "Citing the list of quarantine termites, Cheng and Yang (2014) names 麻头堆砂白蚁, 长额堆砂白蚁, 截头堆砂白蚁 and 叶额堆砂白蚁 as important quarantine pests.",
+     "text_es": "Citando la lista de termitas cuarentenarias, Cheng y Yang (2014) cita a 麻头堆砂白蚁, 长额堆砂白蚁, 截头堆砂白蚁 y 叶额堆砂白蚁 como plagas cuarentenarias importantes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "危害与防治",
+   "heading_en": "Damage and control",
+   "heading_es": "Daños y control",
+   "paragraphs": [
+    {
+     "text": "据危害林木的白蚁统计，以堆砂白蚁属（Cryptotermes）为主的 36 种干木白蚁，主要或偶尔危害正常而干燥的木结构、木家具（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing a survey of termites damaging timber, Cheng and Yang (2014) reports 36 species of dry-wood termites, chiefly Cryptotermes, that regularly or occasionally attack sound, dry timber structures and wooden furniture.",
+     "text_es": "Citando un censo de termitas dañinas para la madera, Cheng y Yang (2014) registra 36 especies de termitas de madera seca, sobre todo Cryptotermes, que atacan de forma habitual u ocasional estructuras de madera sana y seca y muebles de madera.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据建筑物白蚁防治的经验，药物熏蒸法适用于干木白蚁（堆砂白蚁属、木白蚁属（Kalotermes）等）的灭治，可处理整个建筑；熏蒸气体在帐篷内停留 1~2 天，杀虫效率接近 100%，常用熏蒸剂为磷化铝、硫酰氟与溴甲烷。",
+     "text_en": "Citing building termite control practice, Cheng and Yang (2014) states that fumigation suits dry-wood termites such as Cryptotermes and Kalotermes and can treat a whole building; the gas is held under tent for one to two days and kills close to 100% of the termites, with aluminium phosphide, sulfuryl fluoride and methyl bromide as the usual fumigants.",
+     "text_es": "Citando la práctica del control de termitas en edificios, Cheng y Yang (2014) indica que la fumigación sirve para termitas de madera seca como Cryptotermes y Kalotermes y permite tratar un edificio entero; el gas permanece bajo carpa uno o dos días y elimina cerca del 100 % de las termitas, con fosfuro de aluminio, fluoruro de sulfurilo y bromuro de metilo como fumigantes habituales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "堆砂白蚁属（Cryptotermes）有 3 种化石：Cryptotermes ryshkoffi 为美国加利福尼亚州中新世页岩中的成虫，Cryptotermes yamini 与 Cryptotermes glaesarius 均为多米尼加中新世琥珀中的成虫（程冬保、杨兆芬 2014）。",
+     "text_en": "Cryptotermes has three fossil species: Cryptotermes ryshkoffi, an alate from Miocene shale of California, and Cryptotermes yamini and Cryptotermes glaesarius, both alates from Miocene amber of the Dominican Republic (Cheng & Yang 2014).",
+     "text_es": "Cryptotermes cuenta con tres especies fósiles: Cryptotermes ryshkoffi, un alado de esquistos miocenos de California, y Cryptotermes yamini y Cryptotermes glaesarius, ambos alados de ámbar mioceno de la República Dominicana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +137,11 @@
    "id": "S0187",
    "citation": "Gay, F. J.; Watson, J. A. L. 1982. The genus Cryptotermes in Australia (Isoptera: Kalotermitidae). Australian Journal of Zoology, Supplementary Series 88.",
    "doi": "10.1071/AJZS088"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "圆白蚁属（Rotunditermes）的属名词根 rotund- 在拉丁语中意为「圆」；该属由 Holmgren 于 1910 年命名，2 个种均产于新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Rotunditermes was established by Holmgren in 1910 and contains two species, both in the Neotropical region; the element rotund- comes from Latin and means “round” (Cheng & Yang 2014).",
+     "text_es": "Rotunditermes fue establecido por Holmgren en 1910 y contiene dos especies, ambas en la región neotropical; el elemento rotund- procede del latín y significa «redondo» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

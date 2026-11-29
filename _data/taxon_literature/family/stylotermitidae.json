@@ -1,0 +1,37 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "据 Roonwal（1975）的研究，杆白蚁属（<i>Stylotermes</i>）各品级的胸足均具 3 个跗节，据此把杆白蚁亚科提升为科，恢复杆白蚁科（<i>Stylotermitidae</i>）；该科有翅成虫跗节 3 节，而其余各科为 4 或 5 节（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Roonwal (1975), all castes of <i>Stylotermes</i> have three tarsal segments on the thoracic legs, a character used to raise the subfamily Stylotermitinae to family rank as <i>Stylotermitidae</i>; its alates have three tarsal segments, against four or five in all other families (Cheng & Yang 2014).",
+     "text_es": "Citando a Roonwal (1975), todas las castas de <i>Stylotermes</i> presentan tres segmentos tarsales en las patas torácicas, carácter con el que se elevó la subfamilia Stylotermitinae a la categoría de familia como <i>Stylotermitidae</i>; sus alados tienen tres segmentos tarsales, frente a cuatro o cinco en las demás familias (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "杆白蚁科只有 1 属，仅分布于东洋区，是等翅目中典型的单型科。",
+     "text_en": "<I>Stylotermitidae</i> contains a single genus confined to the Oriental region, a typical monotypic family within the Isoptera.",
+     "text_es": "<I>Stylotermitidae</i> comprende un único género limitado a la región oriental, una familia monotípica típica dentro de Isoptera.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Roonwal M L, 1975. Phylogeny and status of termite families Stylotermitidae and Indotermitidae with three-segmented tarsi, and the evolution of tarsal segmentation in the Isoptera. Biologisches Zentralblatt, 94( I): 27—43 Roonwal M L, Sen-Sarma P K. I960."
+ ]
+}

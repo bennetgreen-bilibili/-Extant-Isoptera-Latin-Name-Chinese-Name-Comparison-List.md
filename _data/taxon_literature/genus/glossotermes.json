@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Cancello 与 DeSouza（2004）的研究，舌白蚁属（Glossotermes）在形态上与齿白蚁属相似，基因顺序也更接近，因此被从鼻白蚁科移出、改置于齿白蚁科；《白蚁学》统计属内 2 种。",
+     "text_en": "According to the study of Cancello and DeSouza (2004) cited in Cheng and Yang (2014), Glossotermes resembles the serritermitid termites in morphology and in gene order, and was therefore removed from the Rhinotermitidae and placed in the Serritermitidae; Cheng and Yang (2014) counts 2 species.",
+     "text_es": "Según el estudio de Cancello y DeSouza (2004) citado en Cheng y Yang (2014), Glossotermes se parece a las termitas de Serritermitidae tanto en morfología como en el orden génico, por lo que fue trasladado de Rhinotermitidae a Serritermitidae; Cheng y Yang (2014) contabiliza 2 especies.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "DeSouza 2004"
+ ]
+}

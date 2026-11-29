@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "高跷白蚁属（Grallatotermes）由 Holmgren 于 1912 年定名，属名出自拉丁语中表示「高跷」的词，系由非洲高跷白蚁属、印度高跷白蚁属与菲律宾高跷白蚁属合并而成；属内 7 种，分布于东洋区、巴布亚区与非洲区，喜露天觅食，体色较深，国外称其为 black termite（程冬保、杨兆芬 2014）。",
+     "text_en": "Grallatotermes was named by Holmgren in 1912 from the Latin word for stilt; it was formed by merging the African, Indian and Philippine stilt termite genera. The genus holds 7 species in the Oriental, Papuan and Afrotropical regions; the termites forage in the open, are dark in colour and are known abroad as black termites (Cheng & Yang 2014).",
+     "text_es": "Grallatotermes fue nombrado por Holmgren en 1912 a partir del latín «zancos»; se formó al reunir los géneros africano, indio y filipino de termitas zanco. El género reúne 7 especies de las regiones oriental, papú y afrotropical; forrajean al descubierto, son oscuras y se conocen fuera de China como termitas negras (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食性",
+   "heading_en": "Feeding habits",
+   "heading_es": "Hábitos alimentarios",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》对食性的归类，高跷白蚁属（Grallatotermes）属于取食真菌、藻类与树皮上地衣的小类群，这类白蚁分布在非洲东部、印度、菲律宾与新几内亚。",
+     "text_en": "In Cheng and Yang (2014)'s classification of feeding habits, Grallatotermes belongs to a small group that feeds on fungi, algae and lichens on bark; such termites occur in eastern Africa, India, the Philippines and New Guinea.",
+     "text_es": "En la clasificación de hábitos alimentarios de Cheng y Yang (2014), Grallatotermes pertenece a un grupo reducido que se alimenta de hongos, algas y líquenes de la corteza; estas termitas se encuentran en África oriental, India, Filipinas y Nueva Guinea.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

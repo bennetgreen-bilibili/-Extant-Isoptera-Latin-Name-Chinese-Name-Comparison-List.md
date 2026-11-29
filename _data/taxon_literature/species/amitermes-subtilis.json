@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "氢气释放速率",
+   "heading_en": "Hydrogen release rate",
+   "heading_es": "Tasa de liberación de hidrógeno",
+   "paragraphs": [
+    {
+     "text": "白蚁的氢气释放速率从检测不出到 0.6 μmol/(g·h)，其中微型弓白蚁（Amitermes subtilis）高达 1.52 μmol/(g·h)，为已测种类中的最高值（程冬保、杨兆芬 2014）。",
+     "text_en": "Hydrogen release rates in termites range from undetectable to 0.6 μmol/(g·h), and Amitermes subtilis reaches 1.52 μmol/(g·h), the highest value among the species measured (Cheng & Yang 2014).",
+     "text_es": "La tasa de liberación de hidrógeno en las termitas va de indetectable a 0,6 μmol/(g·h), y Amitermes subtilis alcanza 1,52 μmol/(g·h), el valor más alto entre las especies medidas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

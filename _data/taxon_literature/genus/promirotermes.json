@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "Silvestri 于 1914 年命名前奇白蚁属（Promirotermes），10 个种全部分布在非洲区；属名包含 pro-（在前）与 miro-（奇异）两个词素（程冬保、杨兆芬 2014）。",
+     "text_en": "Promirotermes was established by Silvestri in 1914 and contains ten species, all in the African region; the name combines pro-, meaning “before”, and miro-, meaning “strange” (Cheng & Yang 2014).",
+     "text_es": "Promirotermes fue establecido por Silvestri en 1914 y contiene diez especies, todas en la región africana; el nombre combina pro-, que significa «delante», y miro-, que significa «extraño» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

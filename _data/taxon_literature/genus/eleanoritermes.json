@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "埃莉诺白蚁属（Eleanoritermes）1968 年命名，东洋区仅 1 个种，为单型属（程冬保、杨兆芬 2014）。",
+     "text_en": "Eleanoritermes was named in 1968 and is a monotypic genus of the Oriental region (Cheng & Yang 2014).",
+     "text_es": "Eleanoritermes fue nombrado en 1968 y es un género monotípico de la región oriental (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

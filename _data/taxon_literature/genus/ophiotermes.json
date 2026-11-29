@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "蛇白蚁属（Ophiotermes）由 Sjostedt 于 1924 年定名，属名出自希腊语中表示「蛇」的词；《白蚁学》统计属内 7 种。",
+     "text_en": "Ophiotermes was named by Sjostedt in 1924 from the Greek word for snake; Cheng and Yang (2014) counts 7 species.",
+     "text_es": "Ophiotermes fue nombrado por Sjostedt en 1924 a partir del griego «serpiente»; Cheng y Yang (2014) contabiliza 7 especies.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食性",
+   "heading_en": "Feeding habits",
+   "heading_es": "Hábitos alimentarios",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》对食性的归类把非洲中部与西部的蛇白蚁属（Ophiotermes）种类记为专性或兼性取食其他种白蚁蚁丘者。",
+     "text_en": "In Cheng and Yang (2014)'s classification of feeding habits, the species of Ophiotermes in central and western Africa feed obligatorily or facultatively on mounds built by other termite species.",
+     "text_es": "En la clasificación de hábitos alimentarios de Cheng y Yang (2014), las especies de Ophiotermes del África central y occidental se alimentan de forma obligada o facultativa de los montículos construidos por otras especies de termitas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

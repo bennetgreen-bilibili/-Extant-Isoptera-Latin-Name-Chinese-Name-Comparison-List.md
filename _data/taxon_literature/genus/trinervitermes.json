@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "西非五种的取食与共存",
@@ -38,6 +38,59 @@
      "text_es": "Las mismas observaciones señalan que en ambas especies los reproductores de reemplazo surgen con frecuencia por neotenia; en la migración participan todas las castas, incluidos los reproductores funcionales y los alados, que se arrastran por el suelo y transportan larvas, mientras que las obreras de <i>Anoplotermes</i> adoptan incluso comportamiento de soldado; con estas pruebas los autores establecen por primera vez, mediante observación directa, la función defensiva de los nasuti."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "三脉白蚁属（Trinervitermes）收 21 种，非洲区、东洋区与古北区都有记录，Holmgren 于 1912 年建立属名（程冬保、杨兆芬 2014）。",
+     "text_en": "Trinervitermes spans the Afrotropical, Oriental and Palaearctic regions and contains 21 species; according to the compilation by Cheng Dongbao and Yang Zhaofen (2014), the genus was established by Holmgren in 1912.",
+     "text_es": "Trinervitermes abarca las regiones afrotropical, oriental y paleártica y contiene 21 especies; según la recopilación de Cheng Dongbao y Yang Zhaofen (2014), el género fue establecido por Holmgren en 1912.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食性与蚁丘",
+   "heading_en": "Diet and mounds",
+   "heading_es": "Dieta y montículos",
+   "paragraphs": [
+    {
+     "text": "据白蚁科食性的分类，三脉白蚁属（Trinervitermes）食草，将草用作食物或菌圃的基质（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing the dietary classification of Termitidae, Cheng and Yang (2014) places Trinervitermes among the grass feeders, using grass as food or as substrate for the fungus comb.",
+     "text_es": "Citando la clasificación trófica de Termitidae, Cheng y Yang (2014) sitúa a Trinervitermes entre las termitas herbívoras, que usan el pasto como alimento o como sustrato del jardín fúngico.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据非洲蚁丘的植被调查，三脉白蚁属（Trinervitermes）、方白蚁属（Cubitermes）与弓白蚁属（Amitermes）所建的蚁丘不支持植被生长，蚁丘废弃后仍然如此。",
+     "text_en": "Citing vegetation surveys on African mounds, Cheng and Yang (2014) reports that mounds built by Trinervitermes, Cubitermes and Amitermes do not support plant growth, and that abandoned mounds remain bare.",
+     "text_es": "Citando estudios de vegetación en montículos africanos, Cheng y Yang (2014) refiere que los montículos construidos por Trinervitermes, Cubitermes y Amitermes no sostienen vegetación, y que los montículos abandonados siguen sin ella.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "三脉白蚁属（Trinervitermes）只有 1 种化石 Trinervitermes handirschi，分布于非洲贝宁，地质年代为更新世，品级情况不详（程冬保、杨兆芬 2014）。",
+     "text_en": "Trinervitermes has a single fossil, Trinervitermes handirschi, from Benin in Africa, of Pleistocene age, with its caste unknown (Cheng & Yang 2014).",
+     "text_es": "Trinervitermes tiene un solo fósil, Trinervitermes handirschi, de Benín, África, de edad pleistocena, con la casta desconocida (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -50,6 +103,11 @@
    "id": "S0211",
    "citation": "Grassé, P.-P. & Noirot, C. (1951). La sociotomie: migration et fragmentation de la termitière chez les Anoplotermes et les Trinervitermes. Behaviour.",
    "doi": "10.1163/156853951x00241"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

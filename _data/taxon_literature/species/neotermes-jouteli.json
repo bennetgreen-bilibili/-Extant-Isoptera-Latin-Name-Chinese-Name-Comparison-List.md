@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "补充繁殖蚁的类型",
+   "heading_en": "Types of neotenic reproductives",
+   "heading_es": "Tipos de reproductores neoténicos",
+   "paragraphs": [
+    {
+     "text": "黑眼新白蚁（Neotermes jouteli）的补充繁殖蚁数量较多，主要为拟工蚁型，也有翅芽型与幼蚁型（程冬保、杨兆芬 2014）。",
+     "text_en": "Neotermes jouteli produces many neotenic reproductives, mainly of the pseudergate form but also of the brachypterous and larval forms (Cheng & Yang 2014).",
+     "text_es": "Neotermes jouteli produce muchos reproductores neoténicos, sobre todo de forma pseudergada pero también braquípteros y larvales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "补充型之间的竞争",
+   "heading_en": "Competition among neotenics",
+   "heading_es": "Competencia entre neoténicos",
+   "paragraphs": [
+    {
+     "text": "观察指出，黑眼新白蚁（Neotermes jouteli）的补充繁殖蚁之间竞争激烈，最终只有 1 对保留下来（程冬保、杨兆芬 2014）。",
+     "text_en": "Observations compiled in Cheng and Yang (2014) show intense competition among the neotenic reproductives of Neotermes jouteli, in which only one pair finally remains.",
+     "text_es": "Las observaciones recopiladas en Cheng y Yang (2014) muestran una competencia intensa entre los reproductores neoténicos de Neotermes jouteli, de la que al final solo queda una pareja.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

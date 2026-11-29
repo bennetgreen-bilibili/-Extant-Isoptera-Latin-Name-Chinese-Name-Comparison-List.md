@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "怒白蚁属（Lacessititermes）由 Holmgren 于 1912 年建立，属名取拉丁语「激怒」之意，早期文献中曾称为拉瑟什特白蚁属、拉切氏白蚁属；《白蚁学》统计 19 种，全部产于东洋区，这类白蚁露天觅食，对刺激敏感。",
+     "text_en": "Lacessititermes was named by Holmgren in 1912 from the Latin word meaning to provoke, and earlier Chinese works used two other names for it; the genus contains 19 species, all Oriental. Its termites forage in the open and are sensitive to disturbance (Cheng & Yang 2014).",
+     "text_es": "Lacessititermes fue nombrado por Holmgren en 1912 a partir del latín «provocar», y obras chinas anteriores usaron otros dos nombres; el género contiene 19 especies, todas orientales. Sus termitas forrajean al descubierto y son sensibles a las perturbaciones (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

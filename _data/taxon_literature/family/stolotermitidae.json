@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "首个可靠的化石记录",
@@ -15,6 +15,90 @@
      "text_es": "Según el resumen de Kaulfuß et al. (2010), el fósil de ala anterior de <i>Stolotermes</i> procedente de depósitos lacustres del Mioceno temprano en Otago es el primer registro fósil fiable de Stolotermitidae, lo que extiende la historia fósil de la familia hasta el Mioceno temprano; es también la primera evidencia fósil directa de Isoptera en Nueva Zelanda, ya que el único material fósil anterior eran pellets fecales silicificados atribuibles a <i>Kalotermes</i>. Los autores concluyen que Stolotermitidae está presente en la región australasiática al menos desde el Mioceno temprano."
     }
    ]
+  },
+  {
+   "heading": "分类位置与形态",
+   "heading_en": "Taxonomic position and morphology",
+   "heading_es": "Posición taxonómica y morfología",
+   "paragraphs": [
+    {
+     "text": "胄白蚁科（Stolotermitidae）由原白蚁科分出，包含洞白蚁亚科（Porotermitinae）与胄白蚁亚科（Stolotermitinae）；其尾须为 4 或 5 节，而白蚁多数类群只有 2 节（程冬保、杨兆芬 2014）。",
+     "text_en": "Stolotermitidae was separated from the former Termopsidae and contains the subfamilies Porotermitinae and Stolotermitinae; its cerci have four or five articles, whereas most termites have only two (Cheng & Yang 2014).",
+     "text_es": "Stolotermitidae se separó de los antiguos Termopsidae y contiene las subfamilias Porotermitinae y Stolotermitinae; sus cercos tienen cuatro o cinco artejos, mientras que la mayoría de las termitas solo tiene dos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科腹板腺位于第 4 腹片前，只有 I 型和 II 型细胞、没有 III 型细胞，腺体表皮结构也与古白蚁科相差很大；洞白蚁属（Porotermes）与胄白蚁属（Stolotermes）的 II 型细胞中有明亮小滴聚集。",
+     "text_en": "The sternal gland of the family lies in front of sternite 4 and contains only type I and type II cells, with no type III cells, and its cuticular structure differs greatly from that of Archotermopsidae; bright droplets accumulate in the type II cells of Porotermes and Stolotermes.",
+     "text_es": "La glándula esternal de la familia se sitúa delante del esternito 4 y solo contiene células de tipo I y II, sin células de tipo III, y su estructura cuticular difiere mucho de la de Archotermopsidae; en Porotermes y Stolotermes se acumulan gotitas brillantes en las células de tipo II.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "腺体与消化道",
+   "heading_en": "Glands and alimentary canal",
+   "heading_es": "Glándulas y tubo digestivo",
+   "paragraphs": [
+    {
+     "text": "亚当森洞白蚁（Porotermes adamsoni）与胄白蚁属的维多利亚胄白蚁（Stolotermes victoriensis）各有 3 个背板腺，位于第 8~10 背片，雌雄均有；雄性后腹板腺 2 个，位于第 8、9 腹片，由 I 型和 III 型细胞构成（程冬保、杨兆芬 2014）。",
+     "text_en": "Porotermes adamsoni and Stolotermes victoriensis each have three tergal glands on tergites 8–10 in both sexes; males have two poststernal glands on sternites 8–9, built of type I and type III cells (Cheng & Yang 2014).",
+     "text_es": "Porotermes adamsoni y Stolotermes victoriensis tienen tres glándulas tergales en los terguitos 8–10 en ambos sexos; los machos presentan dos glándulas postesternales en los esternitos 8–9, formadas por células de tipo I y III (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科马氏管 8 根；扁头洞白蚁（Porotermes planiceps）有 3 个中肠盲囊，非洲胄白蚁（Stolotermes africanus）的中肠开口为简单的侧膨胀，两者都不同于古白蚁科具 4~5 个盲囊的状态。",
+     "text_en": "The family has eight Malpighian tubules; Archotermopsis has five midgut caeca and Zootermopsis four, more than the three caeca of Porotermes planiceps in Stolotermitidae.",
+     "text_es": "La familia tiene ocho túbulos de Malpighi; Archotermopsis posee cinco ciegos del intestino medio y Zootermopsis cuatro, más que los tres de Porotermes planiceps en Stolotermitidae.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "洞白蚁属（<i>Porotermes</i>）与胄白蚁属（<i>Stolotermes</i>）两个南温带孑遗属的地位长期有争议，Snyder（1949）把它们置于草白蚁科，Harris 与 Grassé 则置于原白蚁科（程冬保、杨兆芬 2014）。",
+     "text_en": "The position of the two south-temperate relict genera <i>Porotermes</i> and <i>Stolotermes</i> long remained disputed, Snyder (1949) placing them in <i>Hodotermitidae</i> and Harris and Grassé in <i>Termopsidae</i> (Cheng & Yang 2014).",
+     "text_es": "La posición de los dos géneros relictos del hemisferio sur templado <i>Porotermes</i> y <i>Stolotermes</i> estuvo largo tiempo discutida, pues Snyder (1949) los situó en <i>Hodotermitidae</i> y Harris y Grassé en <i>Termopsidae</i> (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "2009 年体系恢复胄白蚁科（<i>Stolotermitidae</i>），把原属原白蚁科的洞白蚁属与胄白蚁属分别归入洞白蚁亚科（<i>Porotermitinae</i>）和胄白蚁亚科（<i>Stolotermitinae</i>）。",
+     "text_en": "The 2009 classification reinstated <i>Stolotermitidae</i> and placed the two genera formerly in <i>Termopsidae</i> in separate subfamilies, <i>Porotermes</i> in Porotermitinae and <i>Stolotermes</i> in Stolotermitinae.",
+     "text_es": "La clasificación de 2009 restableció <i>Stolotermitidae</i> y situó los dos géneros antes incluidos en <i>Termopsidae</i> en subfamilias separadas, <i>Porotermes</i> en Porotermitinae y <i>Stolotermes</i> en Stolotermitinae.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态与分布",
+   "heading_en": "Morphology and distribution",
+   "heading_es": "Morfología y distribución",
+   "paragraphs": [
+    {
+     "text": "胄白蚁科有翅成虫尾须 4 或 5 节、触角 13~19 节、右上颚有附齿；胄白蚁亚科仅 1 属，分布于澳洲区与非洲区，洞白蚁亚科也仅 1 属，分布于澳洲区、非洲区与新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Alates of <i>Stolotermitidae</i> have four or five cercal segments, 13–19 antennal segments and an accessory tooth on the right mandible; the Stolotermitinae contain a single genus in the Australian and Afrotropical regions, and the Porotermitinae a single genus in the Australian, Afrotropical and Neotropical regions (Cheng & Yang 2014).",
+     "text_es": "Los alados de <i>Stolotermitidae</i> tienen cuatro o cinco segmentos de cercos, 13–19 segmentos antenales y un diente accesorio en la mandíbula derecha; los Stolotermitinae incluyen un solo género en las regiones australiana y afrotropical, y los Porotermitinae otro género en las regiones australiana, afrotropical y neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +106,13 @@
    "id": "S0213",
    "citation": "Kaulfuß, U.; Harris, A. C.; Lee, D. E. 2010. A New Fossil Termite (Isoptera, Stolotermitidae, Stolotermes) from the Early Miocene of Otago, New Zealand. Acta Geologica Sinica - English Edition.",
    "doi": "10.1111/j.1755-6724.2010.00275.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Snyder T E. 1949. Catalog of the termites (Isoptera) of the World."
  ]
 }

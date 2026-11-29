@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "1985 年移出的 11 个种",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen, Fontes (1985) transfirió las 11 especies de <i>Armitermes</i> al género recién establecido <i>Embiratermes</i>, formando 11 combinaciones nuevas; el autor señaló que el comportamiento defensivo de los soldados de <i>Armitermes</i> difiere del de los de <i>Embiratermes</i>, y esa diferencia conductual, junto con caracteres morfológicos de soldados, obreras y alados, respaldó la separación del género nuevo."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "戟白蚁属（Armitermes）的名称为 Wasmann 1897 年所立，今日新热带区有 10 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Armitermes was named by Wasmann in 1897 and now holds 10 species in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Armitermes fue nombrado por Wasmann en 1897 y hoy comprende 10 especies en la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0387",
    "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical Region (Isoptera, Termitidae). Revista Brasileira de Zoologia.",
    "url": "https://doi.org/10.1590/s0101-81751985000100002"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

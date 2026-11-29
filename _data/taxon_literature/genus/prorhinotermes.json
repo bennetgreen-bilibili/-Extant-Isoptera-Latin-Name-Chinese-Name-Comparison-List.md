@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "2011 年的修订",
@@ -23,6 +23,29 @@
      "text_es": "El estudio comparó además material de Prorhinotermes de Yunnan, China, con material de Filipinas, y señaló que la especie descrita en 1912 habita islas tropicales del norte del mar de China Meridional; situó al género en Rhinotermitidae, mientras que este sitio sigue la división de 2024 de esa familia y lo sitúa en Psammotermitidae."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Classification and distribution",
+   "heading_es": "Clasificación y distribución",
+   "paragraphs": [
+    {
+     "text": "据 Quennedey 与 Deligne（1975）的研究，原鼻白蚁属（Prorhinotermes）的兵蚁上唇没有刷，作者据此把它移入原鼻白蚁亚科，Grassé（1986）沿用这一安排（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing the study by Quennedey and Deligne (1975), Cheng and Yang (2014) notes that the soldiers of Prorhinotermes lack a brush on the labrum, on which ground the genus was placed in the subfamily Prorhinotermitinae; Grassé (1986) accepted this treatment.",
+     "text_es": "Citando el estudio de Quennedey y Deligne (1975), Cheng y Yang (2014) señala que los soldados de Prorhinotermes carecen de cepillo en el labro, por lo que el género se situó en la subfamilia Prorhinotermitinae; Grassé (1986) aceptó este criterio.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "原鼻白蚁属（Prorhinotermes）现含 9 种，其中中国记录 2 种：西沙原鼻白蚁（Prorhinotermes xishaensis）与黄色原鼻白蚁（Prorhinotermes flavus）；兵蚁上颚无缘齿，上唇端部无刷。",
+     "text_en": "Prorhinotermes contains nine species, two of which occur in China: Prorhinotermes xishaensis and Prorhinotermes flavus; the soldiers have mandibles without conspicuous marginal teeth and a labrum without a brush at the tip.",
+     "text_es": "Prorhinotermes contiene nueve especies, dos de ellas en China: Prorhinotermes xishaensis y Prorhinotermes flavus; los soldados presentan mandíbulas sin dientes marginales evidentes y el labro sin cepillo en el extremo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +53,14 @@
    "id": "S0420",
    "citation": "Li H.-F.; Lan Y.-C.; Su N.-Y. 2011. Redescription of Prorhinotermes japonicus (Isoptera: Rhinotermitidae) from Taiwan.",
    "doi": "10.1603/an11064"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Deligne 1975",
+  "Grasse P P. 1986. Syatematique et repartition geographique des termites. Termatologia Vbl. III."
  ]
 }

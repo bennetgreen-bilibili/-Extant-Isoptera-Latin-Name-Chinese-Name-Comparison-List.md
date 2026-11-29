@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "建巢初期的产卵与品级发育",
@@ -54,6 +54,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "对木材凋落物的选择",
+   "heading_en": "Choice of wood litter",
+   "heading_es": "Selección de hojarasca de madera",
+   "paragraphs": [
+    {
+     "text": "埃夫拉塔象白蚁（Nasutitermes ephratae）喜食含氮量较高的木材凋落物（程冬保、杨兆芬 2014）。",
+     "text_en": "Nasutitermes ephratae prefers wood litter with a higher nitrogen content (Cheng & Yang 2014).",
+     "text_es": "Nasutitermes ephratae prefiere la hojarasca de madera con mayor contenido de nitrógeno (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "取食树叶凋落物的对比种",
+   "heading_en": "A contrast species feeding on leaves",
+   "heading_es": "Una especie contrastante que se alimenta de hojas",
+   "paragraphs": [
+    {
+     "text": "同书同处的记录中，全武喙白蚁（Rhynchotermes perarmatus）喜食树叶凋落物（程冬保、杨兆芬 2014）。",
+     "text_en": "In the same record, Rhynchotermes perarmatus prefers leaf litter (Cheng & Yang 2014).",
+     "text_es": "En el mismo registro, Rhynchotermes perarmatus prefiere la hojarasca de hojas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -66,6 +96,11 @@
    "id": "S0461",
    "citation": "Thorne, B. L. 1980. Differences in nest architecture between the Neotropical arboreal termites Nasutitermes corniger and Nasutitermes ephratae (Isoptera: Termitidae). Psyche 87(3–4): 235–243.",
    "url": "https://doi.org/10.1155/1980/12305"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

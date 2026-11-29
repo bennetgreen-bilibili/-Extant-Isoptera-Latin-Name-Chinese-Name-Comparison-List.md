@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "据 Roisin 与 Pasteels（1996）的研究，木象白蚁属（Diwaitermes）的分布跨巴布亚区与澳洲区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Roisin and Pasteels (1996) cited in that book, Diwaitermes is distributed in the Papuan and Australian regions (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Roisin y Pasteels (1996) citado en esa obra, Diwaitermes se distribuye en las regiones papúana y australiana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Pasteels 1996"
+ ]
+}

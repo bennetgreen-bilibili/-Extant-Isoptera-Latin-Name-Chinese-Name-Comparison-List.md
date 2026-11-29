@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Emerson（1960）的研究，剪白蚁属（Forficulitermes）的名称之下只有 1 个种，别无他种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Emerson (1960) cited in that book, Forficulitermes has contained a single species since its establishment (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Emerson (1960) citado en esa obra, Forficulitermes ha contenido una sola especie desde su establecimiento (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Emerson 1960"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "肠道共生原核生物的 16S rRNA 调查",
@@ -30,6 +30,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "温度适应与分飞气候",
+   "heading_en": "Temperature limits and swarming weather",
+   "heading_es": "Límites térmicos y clima de enjambrazón",
+   "paragraphs": [
+    {
+     "text": "截头堆砂白蚁（Cryptotermes domesticus）若蚁的最适温度为 27 °C，生存温度为 20~30 °C；蚁卵孵化的适温为 23~27 °C，低于 20 °C 时胚胎停止发育，高于 33 °C 时卵失水收缩（程冬保、杨兆芬 2014）。",
+     "text_en": "Nymphs of Cryptotermes domesticus have an optimum of 27 °C and survive between 20 and 30 °C, and their eggs hatch best at 23–27 °C, the embryo ceasing development below 20 °C and the egg losing water and shrinking above 33 °C (Cheng & Yang 2014).",
+     "text_es": "Las ninfas de Cryptotermes domesticus tienen un óptimo de 27 °C y sobreviven entre 20 y 30 °C, y sus huevos eclosionan mejor a 23–27 °C, deteniéndose el desarrollo del embrión por debajo de 20 °C y perdiendo agua y arrugándose el huevo por encima de 33 °C (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "截头堆砂白蚁（Cryptotermes domesticus）的分飞适温为 23.5~33 °C，27~30 °C 分飞次数较多，28~29 °C 最多、占总分飞次数的 48.89%，低于 23.5 °C 或高于 33 °C 则不发生分飞；分飞时相对湿度 64%~90%，最适 75%~80%，气压 998~1008 hPa，以 1004~1005 hPa 次数最多。",
+     "text_en": "Cryptotermes domesticus swarms at 23.5–33 °C, more often at 27–30 °C and most often at 28–29 °C, which accounts for 48.89% of swarming records, and does not swarm below 23.5 °C or above 33 °C; swarming takes place at 64%–90% RH, best at 75%–80%, and at 998–1008 hPa, most often at 1004–1005 hPa.",
+     "text_es": "Cryptotermes domesticus enjambra entre 23,5 y 33 °C, con más frecuencia entre 27 y 30 °C y sobre todo entre 28 y 29 °C, intervalo que reúne el 48,89 % de los registros, y no enjambra por debajo de 23,5 °C ni por encima de 33 °C; la enjambrazón ocurre con 64 %–90 % de HR, óptima al 75 %–80 %, y a 998–1008 hPa, con máximo a 1004–1005 hPa.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "入侵地位与补充繁殖蚁",
+   "heading_en": "Invasive status and replacement reproductives",
+   "heading_es": "Estatus invasor y reproductores de reemplazo",
+   "paragraphs": [
+    {
+     "text": "截头堆砂白蚁（Cryptotermes domesticus）被 Krishna 等（2013）列为危害最严重的入侵白蚁之一；该种在失去蚁后时产生补充型繁殖蚁的反应与麻头堆砂白蚁（Cryptotermes brevis）一样（程冬保、杨兆芬 2014）。",
+     "text_en": "Cryptotermes domesticus is listed by Krishna et al. (2013) among the most damaging invasive termites, and its response to the loss of the queen — the production of replacement reproductives — is the same as that of Cryptotermes brevis (Cheng & Yang 2014).",
+     "text_es": "Cryptotermes domesticus figura entre las termitas invasoras más dañinas según Krishna et al. (2013), y su respuesta a la pérdida de la reina —la producción de reproductores de reemplazo— es la misma que la de Cryptotermes brevis (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +80,11 @@
    "id": "S0187",
    "citation": "Gay, F. J.; Watson, J. A. L. 1982. The genus Cryptotermes in Australia (Isoptera: Kalotermitidae). Australian Journal of Zoology, Supplementary Series 88.",
    "doi": "10.1071/AJZS088"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

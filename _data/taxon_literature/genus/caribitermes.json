@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Scheffrahn 与 Křeček 1996 年发表加勒比白蚁属（Caribitermes），该属在新热带区只有 1 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Caribitermes was named by Scheffrahn and Křeček in 1996 and is a monotypic genus of the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Caribitermes fue nombrado por Scheffrahn y Křeček en 1996 y es un género monotípico de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "加勒比白蚁属（Caribitermes）的化石记录由多米尼加中新世琥珀中的 Caribitermes hispaniola 兵蚁标本代表，《白蚁学》对此属只列出这 1 个化石种。",
+     "text_en": "The fossil record of Caribitermes is represented by a soldier of Caribitermes hispaniola in Miocene Dominican amber, the only fossil species Cheng and Yang (2014) lists for the genus.",
+     "text_es": "El registro fósil de Caribitermes está representado por un soldado de Caribitermes hispaniola en ámbar mioceno de la República Dominicana, la única especie fósil que Cheng y Yang (2014) enumera para el género.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

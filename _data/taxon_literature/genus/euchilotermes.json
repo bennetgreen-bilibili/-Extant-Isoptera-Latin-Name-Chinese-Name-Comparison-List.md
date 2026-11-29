@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的分布与已知种",
@@ -15,6 +15,21 @@
      "text_es": "En el estudio de Ndiaye, Njie y Correa (2019), <i>Euchilotermes</i> se limita a la región etiópica y tiene cuatro especies descritas: <i>Euchilotermes quadriceps</i> se conoce del Congo-Zaire (hoy República Democrática del Congo) y Malawi, <i>Euchilotermes umbraticola</i> de África oriental (Kenia y Tanzania), y otras dos especies fueron descritas por Silvestri como variedades de <i>Euchilotermes tensus</i>, las variedades acutidens y arcuata; la variedad acutidens fue elevada a especie por Emerson por diferencias en las mandíbulas y la gula, pasando a ser <i>Euchilotermes acutidens</i>. El estudio registró <i>Euchilotermes tensus arcuata</i> en tres áreas protegidas de Gambia, un registro nuevo para el país y uno de los tres nuevos registros de Cubitermitinae señalados."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "真唇白蚁属（Euchilotermes）含 4 种，1914 年出自 Silvestri 的研究（程冬保、杨兆芬 2014）。",
+     "text_en": "Euchilotermes was named by Silvestri in 1914 and contains four species (Cheng & Yang 2014).",
+     "text_es": "Euchilotermes fue nombrado por Silvestri en 1914 y comprende cuatro especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0346",
    "citation": "Ndiaye, A. B.; Njie, E.; Correa, P. A. 2019. Termites (Blattodea Latreille 1810, Termitoidae Latreille 1802) of Abuko Nature Reserve, Nyambai Forest Park and Tanji Bird Reserve (The Gambia). Insects 10: 122.",
    "doi": "10.3390/insects10050122"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

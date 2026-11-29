@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "印扭白蚁属（Indocapritermes）的 1 个种产在印度，属东洋区；Chhotani 于 1997 年以 indo-（印度）加扭白蚁属（Capritermes）为其命名（程冬保、杨兆芬 2014）。",
+     "text_en": "Indocapritermes was named by Chhotani in 1997, the name combining the prefix indo- with Capritermes; the genus contains 1 species, in India (Oriental region; Cheng & Yang 2014).",
+     "text_es": "Indocapritermes fue nombrado por Chhotani en 1997, combinando el prefijo indo- con Capritermes; el género contiene 1 especie, en la India (región oriental; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

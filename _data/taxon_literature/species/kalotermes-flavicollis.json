@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "基名与模式产地",
@@ -15,12 +15,104 @@
      "text_es": "El Treatise registra el basónimo de <i>Kalotermes flavicollis</i> como la combinación antigua <i>Termes flavicolle</i> Fabricius, 1793, con un lectotipo alado en el Museo Zoológico de la Universidad de Copenhague (ZMUC) y «Barbaria», generalmente situada en la Argelia actual, como localidad tipo."
     }
    ]
+  },
+  {
+   "heading": "竖直发育与品级分叉",
+   "heading_en": "Linear development and caste bifurcations",
+   "heading_es": "Desarrollo lineal y bifurcaciones de castas",
+   "paragraphs": [
+    {
+     "text": "黄颈木白蚁（Kalotermes flavicollis）以竖直发育为特征：从蚁卵到有翅成虫共经历 7 次蜕皮，途中出现 3 处分叉，分别通向兵蚁（经前兵蚁）、补充型繁殖蚁和拟工蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Kalotermes flavicollis shows linear development: seven moults separate the egg from the winged adult, and three bifurcations occur along the way, leading to the soldier (via a presoldier), to neotenic reproductives and to pseudergates.",
+     "text_es": "Kalotermes flavicollis presenta un desarrollo lineal: siete mudas separan el huevo del adulto alado y en el trayecto aparecen tres bifurcaciones, hacia el soldado (pasando por presoldado), hacia los reproductores neoténicos y hacia los pseudoergatos.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "品级观察显示，黄颈木白蚁（Kalotermes flavicollis）从第 4 龄起，任何「助手」个体都可以经蜕皮成为补充型繁殖蚁。",
+     "text_en": "Caste observations in Cheng and Yang (2014) show that from the fourth instar onwards any helper of Kalotermes flavicollis can moult into a neotenic reproductive.",
+     "text_es": "Las observaciones de castas de Cheng y Yang (2014) muestran que, a partir del cuarto estadio, cualquier individuo auxiliar de Kalotermes flavicollis puede mudar a reproductor neoténico.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Vieau 与 Lebrun（1980）的试验，用保幼激素类似物处理与蚁王隔离的黄颈木白蚁（Kalotermes flavicollis）脱翅雌蚁，可促使其在 10 天后产下未受精卵。",
+     "text_en": "In the experiment of Vieau and Lebrun (1980) cited there, dealate females of Kalotermes flavicollis isolated from the king and treated with a juvenile-hormone analogue laid unfertilised eggs 10 days later.",
+     "text_es": "En el experimento de Vieau y Lebrun (1980) allí citado, las hembras sin alas de Kalotermes flavicollis aisladas del rey y tratadas con un análogo de la hormona juvenil pusieron huevos no fecundados 10 días después.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "卵的量度与染色体数",
+   "heading_en": "Egg dimensions and chromosome number",
+   "heading_es": "Dimensiones del huevo y número de cromosomas",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》表 14.7 列出的量度为：黄颈木白蚁（Kalotermes flavicollis）的卵长 1.22 mm、宽 0.42 mm，在 26 ℃ 下孵化需 54 天。",
+     "text_en": "Table 14.7 of Cheng and Yang (2014) gives eggs of Kalotermes flavicollis as 1.22 mm long and 0.42 mm wide, requiring 54 days to hatch at 26 °C.",
+     "text_es": "La tabla 14.7 de Cheng y Yang (2014) da para Kalotermes flavicollis huevos de 1,22 mm de largo y 0,42 mm de ancho, que tardan 54 días en eclosionar a 26 °C.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "细胞学资料记载，黄颈木白蚁（Kalotermes flavicollis）的染色体数为 63 条，是已知白蚁中数目最多的。",
+     "text_en": "The cytological compilation in Cheng and Yang (2014) records 63 chromosomes for Kalotermes flavicollis, the highest number known in termites.",
+     "text_es": "La recopilación citológica de Cheng y Yang (2014) registra 63 cromosomas en Kalotermes flavicollis, el número más alto conocido en termitas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道酶与共生细菌",
+   "heading_en": "Gut enzymes and symbiotic bacteria",
+   "heading_es": "Enzimas intestinales y bacterias simbiontes",
+   "paragraphs": [
+    {
+     "text": "据 Chararas 等（1985）的测定，黄颈木白蚁（Kalotermes flavicollis）肠道内与原生生物有关的木聚糖水解活性为中肠的 9 倍，原生生物木聚糖酶降解羧甲基纤维素的活性为中肠的 6 倍。",
+     "text_en": "According to Chararas et al. (1985), cited there, xylan-hydrolysing activity associated with the protists in the gut of Kalotermes flavicollis is nine times that of the midgut, and the carboxymethyl-cellulose activity of the protist xylanase is six times that of the midgut.",
+     "text_es": "Según Chararas et al. (1985), citados allí, la actividad hidrolítica de xilano asociada a los protistas del intestino de Kalotermes flavicollis es nueve veces la del mesenterón, y la actividad sobre carboximetilcelulosa de la xilanasa de los protistas es seis veces la del mesenterón.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "电镜普查发现，黄颈木白蚁（Kalotermes flavicollis）等 8 种低等白蚁的脂肪体非含菌细胞内都有细菌，其中黄颈木白蚁（Kalotermes flavicollis）、邻近木白蚁（Kalotermes approximatus）与暗黑散白蚁（Reticulitermes lucifugus）3 种的滋养细胞核内也见细菌；达尔文澳白蚁（Mastotermes darwiniensis）的正常细胞内无菌。",
+     "text_en": "An electron-microscope survey compiled in Cheng and Yang (2014) found bacteria in non-bacteriocyte fat-body cells of eight lower termites including Kalotermes flavicollis, and in three of them — Kalotermes flavicollis, Kalotermes approximatus and Reticulitermes lucifugus — bacteria also occur inside trophocyte nuclei; the normal cells of Mastotermes darwiniensis are sterile.",
+     "text_es": "Un estudio al microscopio electrónico recopilado en Cheng y Yang (2014) halló bacterias en células no bacteriocíticas del cuerpo graso de ocho termitas inferiores, entre ellas Kalotermes flavicollis, y en tres de ellas —Kalotermes flavicollis, Kalotermes approximatus y Reticulitermes lucifugus— las bacterias aparecen también dentro de núcleos de trofocitos; las células normales de Mastotermes darwiniensis son estériles.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》表 10.2 中木白蚁属共收录 22 条细菌 16S rDNA 序列，没有古菌序列，全部来自黄颈木白蚁（Kalotermes flavicollis），采样地为欧洲。",
+     "text_en": "Table 10.2 of Cheng and Yang (2014) lists 22 bacterial 16S rDNA sequences for the genus Kalotermes, with no archaeal sequences, all from Kalotermes flavicollis and all from European samples.",
+     "text_es": "La tabla 10.2 de Cheng y Yang (2014) reúne 22 secuencias bacterianas de ADNr 16S del género Kalotermes, sin secuencias de arqueas, todas de Kalotermes flavicollis y de muestras europeas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0004",
    "citation": "Krishna K. et al. Treatise on the Isoptera of the world. Bulletin of the American Museum of Natural History 377, 2013."
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Lebrun 1980"
  ]
 }

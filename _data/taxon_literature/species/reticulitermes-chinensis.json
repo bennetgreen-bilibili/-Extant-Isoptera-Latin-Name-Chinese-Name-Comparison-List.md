@@ -1,0 +1,49 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "胚后发育与补充繁殖蚁型",
+   "heading_en": "Post-embryonic development and replacement types",
+   "heading_es": "Desarrollo postembrionario y tipos de reproductores",
+   "paragraphs": [
+    {
+     "text": "黑胸散白蚁（Reticulitermes chinensis）有 2 个龄期的幼蚁、6 个以上龄期的工蚁和 4 个龄期的若蚁；补充型繁殖蚁按翅芽状态分为翅鳞型、长翅芽型、短翅芽型、微翅芽型和无翅型，群体中还可见假工蚁与假若蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Reticulitermes chinensis has two nymphal instars, more than six worker instars and four nymphal instars; replacement reproductives are graded by wing-bud state into scale-bearing, long-bud, short-bud, micro-bud and wingless forms, and pseudergates and pseudonymphs also occur in the colony (Cheng & Yang 2014).",
+     "text_es": "Reticulitermes chinensis tiene dos estadios de cría, más de seis estadios de obrera y cuatro estadios de ninfa; los reproductores de sustitución se gradúan por el estado de los esbozos alares en formas con escamas, de esbozo largo, de esbozo corto, de microesbozo y ápteras, y en la colonia aparecen además pseudergados y pseudoninfas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "五种鞭毛虫及其共生菌",
+   "heading_en": "Five flagellates and their symbionts",
+   "heading_es": "Cinco flagelados y sus simbiontes",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》列出黑胸散白蚁（Reticulitermes chinensis）后肠的 5 种鞭毛虫，即大火焰滴虫（Pyrsonympha grandis）、中火焰滴虫（Pyrsonympha modesta）、纤细纹面虫（Dinenympha exilis）、波特纹面虫（Dinenympha porteri）和长全鞭毛虫（Holomastigotes elongatum），并分别记明各自携带的共生细菌类群。",
+     "text_en": "The book lists the five hindgut flagellates of Reticulitermes chinensis — Pyrsonympha grandis, Pyrsonympha modesta, Dinenympha exilis, Dinenympha porteri and Holomastigotes elongatum — and records for each the group of symbiotic bacteria it carries.",
+     "text_es": "La obra enumera los cinco flagelados del intestino posterior de Reticulitermes chinensis —Pyrsonympha grandis, Pyrsonympha modesta, Dinenympha exilis, Dinenympha porteri y Holomastigotes elongatum— y registra para cada uno el grupo de bacterias simbiontes que porta.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "同一物种肠道固氮菌的 nifH 基因多样性分析显示存在多个固氮菌类群，说明黑胸散白蚁（Reticulitermes chinensis）的氮素补给并不依赖单一菌株；该项测序记录收入《白蚁学》时作者名已残缺。",
+     "text_en": "Analysis of nifH diversity in the gut diazotrophs of the same species reveals several diazotroph groups, indicating that nitrogen supply in Reticulitermes chinensis does not rest on a single strain; the author name of this sequencing record was already defective when Cheng and Yang (2014) incorporated it.",
+     "text_es": "El análisis de la diversidad de nifH en los diazótrofos intestinales de la misma especie revela varios grupos de diazótrofos, lo que indica que el aporte de nitrógeno en Reticulitermes chinensis no depende de una sola cepa; el nombre del autor de este registro de secuenciación ya estaba defectuoso cuando Cheng y Yang (2014) lo incorporó.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

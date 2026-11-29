@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "对凋落物的利用",
+   "heading_en": "Use of leaf litter",
+   "heading_es": "Aprovechamiento de la hojarasca",
+   "paragraphs": [
+    {
+     "text": "勒努大白蚁（Macrotermes renouxi）属森林物种，能有效适应凋落物，以致垄断了所在生境中对凋落物的取食（程冬保、杨兆芬 2014）。",
+     "text_en": "Macrotermes renouxi is a forest species well able to exploit leaf litter, to the point of monopolising its consumption in the habitats it occupies (Cheng & Yang 2014).",
+     "text_es": "Macrotermes renouxi es una especie de bosque bien adaptada a la hojarasca, hasta el punto de monopolizar su consumo en los hábitats que ocupa (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

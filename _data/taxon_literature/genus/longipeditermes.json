@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "拉丁语「长」的 longi- 与「足」是长足白蚁属（Longipeditermes）属名的来源，该属由 Holmgren 于 1912 年建立；《白蚁学》统计 2 种，均产于东洋区，这类白蚁露天觅食。",
+     "text_en": "Longipeditermes was named by Holmgren in 1912, the name joining the Latin longi-, long, with the word for foot; Cheng and Yang (2014) counts 2 species, all Oriental, and the termites forage in the open.",
+     "text_es": "Longipeditermes fue nombrado por Holmgren en 1912, uniendo el latín longi-, «largo», con la palabra para pie; Cheng y Yang (2014) contabiliza 2 especies, todas orientales, y sus termitas forrajean al descubierto.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

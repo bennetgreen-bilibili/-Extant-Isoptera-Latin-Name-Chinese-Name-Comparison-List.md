@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "兵蚁上颚的两组与共栖生物",
@@ -77,6 +77,66 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "弓白蚁属（Amitermes）由 Silvestri 于 1901 年定名，属内共 111 种，分布于澳洲区、非洲区、新北区、古北区、新热带区、东洋区和巴布亚区（程冬保、杨兆芬 2014）。",
+     "text_en": "The genus Amitermes was established by Silvestri in 1901 and contains 111 species, distributed across the Australian, Afrotropical, Nearctic, Palaearctic, Neotropical, Oriental and Papuan regions (Cheng & Yang 2014).",
+     "text_es": "El género Amitermes fue establecido por Silvestri en 1901 y reúne 111 especies, distribuidas por las regiones australiana, afrotropical, neártica, paleártica, neotropical, oriental y papú (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级与发育",
+   "heading_en": "Castes and development",
+   "heading_es": "Castas y desarrollo",
+   "paragraphs": [
+    {
+     "text": "据 Noirot（1955）的研究，完胜弓白蚁（Amitermes evuncifer）与遗弃弓白蚁（Amitermes desertorum）的工蚁和兵蚁均无性二型，雌雄工蚁经历体型与色素略有差异的至少 4 个龄期，多数兵蚁由 1 龄工蚁发育而成（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Noirot (1955), Cheng and Yang (2014) notes that workers and soldiers of Amitermes evuncifer and Amitermes desertorum show no sexual dimorphism; male and female workers pass through at least four instars that differ slightly in body size and pigmentation, and most soldiers develop from first-instar workers.",
+     "text_es": "Citando a Noirot (1955), Cheng y Yang (2014) señala que las obreras y los soldados de Amitermes evuncifer y Amitermes desertorum no presentan dimorfismo sexual; las obreras de ambos sexos atraviesan al menos cuatro estadios que difieren ligeramente en tamaño y pigmentación, y la mayoría de los soldados se desarrolla a partir de obreras de primer estadio.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁丘与生态",
+   "heading_en": "Mounds and ecology",
+   "heading_es": "Montículos y ecología",
+   "paragraphs": [
+    {
+     "text": "据澳大利亚的观察，乳白蚁属（Coptotermes）、象白蚁属（Nasutitermes）与弓白蚁属（Amitermes）筑起的蚁丘上不支持植被生长，蚁丘废弃后仍不支持；在低洼、排水不畅的地段只有 3 种弓白蚁属白蚁筑丘，其南北长轴明显加长的罗盘状外形被解释为对季节性洪涝的适应，东面较大的表面积有利于维持热稳定与干燥（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing observations from Australia, Cheng and Yang (2014) records that mounds built by Coptotermes, Nasutitermes and Amitermes do not support plant growth, and that vegetation still fails to establish after the mounds are abandoned; in low-lying, poorly drained ground only three Amitermes species build mounds, whose compass-like shape, elongated along the north-south axis, is interpreted as an adaptation to seasonal flooding, the larger eastern surface favouring thermal stability and dryness.",
+     "text_es": "Citando observaciones australianas, Cheng y Yang (2014) registra que los montículos construidos por Coptotermes, Nasutitermes y Amitermes no sostienen vegetación, y que esta tampoco se establece tras el abandono del montículo; en terrenos bajos y mal drenados solo tres especies de Amitermes construyen montículos, cuya forma de brújula, alargada en el eje norte-sur, se interpreta como adaptación a las inundaciones estacionales, ya que la mayor superficie oriental favorece la estabilidad térmica y la sequedad.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "弓白蚁属（Amitermes）仅有 1 种化石，Amitermes lucidus，产于多米尼加中新世琥珀（程冬保、杨兆芬 2014）。",
+     "text_en": "Amitermes has a single fossil species, Amitermes lucidus, from Miocene amber of the Dominican Republic (Cheng & Yang 2014).",
+     "text_es": "Amitermes cuenta con una sola especie fósil, Amitermes lucidus, procedente del ámbar mioceno de la República Dominicana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -114,6 +174,13 @@
    "id": "S0364",
    "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Sanbena, B.; Amevoin, K.; Glitho, I. A. 2021. Termites' diversity in a protected park of the northern Sudanian savanna of Togo (West Africa). Nature Conservation.",
    "url": "https://doi.org/10.3897/natureconservation.43.59474"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Noirot C. 1955. Recherches sur le polymorphisme des termites superieurs (Termitidae). Annales des Sciences Naturelies, Zoologie, lie serie, 17: 399-595"
  ]
 }

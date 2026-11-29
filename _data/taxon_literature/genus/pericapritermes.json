@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "爪哇高地的土壤食性类群",
@@ -46,6 +46,36 @@
      "text_es": "Las otras cuatro especies, recolectadas en las sabanas del sur de Papúa, solo se conocían antes del norte de Australia: <i>Ephelotermes paleatus</i>, <i>Ephelotermes cheeli</i>, <i>Lophotermes aduncus</i> y <i>Lophotermes brevicephalus</i>. Se aportan caracteres diagnósticos e ilustraciones para todas las especies, y los autores destacan las afinidades orientales de la fauna forestal de Nueva Guinea y las semejanzas entre las sabanas de Australia y de Nueva Guinea (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "异名处理",
+   "heading_en": "Synonymy",
+   "heading_es": "Sinonimia",
+   "paragraphs": [
+    {
+     "text": "据述的《世界等翅目论述》，1925 年 Kemner 依据江苏镇江的标本描述的 1 种近扭白蚁，被处理为新渡户近扭白蚁（Pericapritermes nitobei）的异名（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the World Catalogue of Isoptera cited in Cheng and Yang (2014), a Pericapritermes species described by Kemner in 1925 from specimens collected at Zhenjiang, Jiangsu, was treated as a synonym of Pericapritermes nitobei.",
+     "text_es": "Según el catálogo mundial de Isoptera citado en Cheng y Yang (2014), una especie de Pericapritermes descrita por Kemner en 1925 a partir de ejemplares de Zhenjiang (Jiangsu) fue tratada como sinónimo de Pericapritermes nitobei.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "近扭白蚁属（Pericapritermes）由 Silvestri 于 1914 年定名，属名由表示「近、围绕」的词头 peri- 与扭白蚁属（Capritermes）组合而成；属内 40 种，分布于东洋区、古北区、非洲区与巴布亚区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the data in Cheng and Yang (2014), Pericapritermes was named by Silvestri in 1914, joining the prefix peri- with Capritermes; the genus contains 40 species in the Oriental, Palaearctic, Afrotropical and Papuan regions.",
+     "text_es": "Según los datos de Cheng y Yang (2014), Pericapritermes fue nombrado por Silvestri en 1914, uniendo el prefijo peri- con Capritermes; el género contiene 40 especies en las regiones oriental, paleártica, afrotropical y papú.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -63,6 +93,11 @@
    "id": "S0329",
    "citation": "Bourguignon, T.; Leponce, M.; Roisin, Y. 2008. Revision of the Termitinae with snapping soldiers (Isoptera: Termitidae) from New Guinea. Zootaxa 1769.",
    "url": "https://doi.org/10.11646/zootaxa.1769.1.1"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

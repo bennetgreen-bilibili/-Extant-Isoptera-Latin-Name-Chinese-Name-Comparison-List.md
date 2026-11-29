@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "平白蚁属（Homallotermes）的 4 种全部产于东洋区；属名由 John 于 1925 年按希腊语「平坦」拟定（程冬保、杨兆芬 2014）。",
+     "text_en": "Homallotermes was named by John in 1925 from the Greek word for flat; the genus contains 4 species in the Oriental region (Cheng & Yang 2014).",
+     "text_es": "Homallotermes fue nombrado por John en 1925 a partir del griego «plano»; el género contiene 4 especies de la región oriental (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

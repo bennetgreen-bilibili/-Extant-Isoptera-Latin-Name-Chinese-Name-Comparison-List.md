@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "新几内亚区系修订与生境分布",
@@ -38,6 +38,36 @@
      "text_es": "En el estudio de Ndiaye, Njie y Correa (2019), la identificación de las <i>Microcerotermes</i> africanas ha sido difícil desde hace tiempo: <i>Microcerotermes fuscotibialis</i> y sus congéneres pequeños difieren poco en morfología, tamaño y ecología, por lo que los ejemplares se han identificado erróneamente en repetidas ocasiones; citando a varios autores, el estudio sostiene que las especies africanas de <i>Microcerotermes</i> necesitan una revisión completa. El muestreo de tres áreas protegidas de Gambia añadió a <i>Microcerotermes fuscotibialis</i> como nuevo registro del género en el país y rindió material cercano a las especies pequeñas conocidas que no pudo determinarse."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "锯白蚁属（Microcerotermes）由 Silvestri 于 1901 年定名，拉丁原意为「小角白蚁属」，中文名则取自兵蚁上颚内缘的锯齿状结构；《白蚁学》统计属内 148 种，分布于东洋区、非洲区、澳洲区、新热带区、古北区与巴布亚区，中国有 5 种。",
+     "text_en": "Microcerotermes was named by Silvestri in 1901; the Latin name means small horned termite, while the Chinese name refers to the saw-like inner margin of the soldier mandibles. The book counts 148 species in the Oriental, Afrotropical, Australian, Neotropical, Palaearctic and Papuan regions, with 5 in China (Cheng & Yang 2014).",
+     "text_es": "Microcerotermes fue nombrado por Silvestri en 1901; el nombre latino significa termita de cuerno pequeño, mientras que el nombre chino alude al margen interno aserrado de las mandíbulas del soldado. El libro contabiliza 148 especies en las regiones oriental, afrotropical, australiana, neotropical, paleártica y papú, con 5 en China (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的化石名录，锯白蚁属（Microcerotermes）有 2 种化石，均为多米尼加中新世琥珀中的有翅成虫，Microcerotermes insulanusMicrocerotermes setosus。",
+     "text_en": "According to the fossil list compiled in Cheng and Yang (2014), Microcerotermes has 2 fossil species, both alates in Dominican amber of Miocene age: Microcerotermes insulanus and Microcerotermes setosus.",
+     "text_es": "Según la lista de fósiles de Cheng y Yang (2014), Microcerotermes tiene 2 especies fósiles, ambas alados en ámbar dominicano del mioceno: Microcerotermes insulanus y Microcerotermes setosus.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -55,6 +85,11 @@
    "id": "S0346",
    "citation": "Ndiaye, A. B.; Njie, E.; Correa, P. A. 2019. Termites (Blattodea Latreille 1810, Termitoidae Latreille 1802) of Abuko Nature Reserve, Nyambai Forest Park and Tanji Bird Reserve (The Gambia). Insects 10: 122.",
    "doi": "10.3390/insects10050122"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

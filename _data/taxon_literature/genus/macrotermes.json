@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "两种同域大白蚁的幼蚁品级",
@@ -68,6 +68,184 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "体型与额腺",
+   "heading_en": "Body size and frontal gland",
+   "heading_es": "Tamaño corporal y glándula frontal",
+   "paragraphs": [
+    {
+     "text": "大白蚁属（Macrotermes）是白蚁中体型最大的类群，体长 19~20 mm，有翅成虫两翅展开可达 90 mm（Robinson 2005；程冬保、杨兆芬 2014）。",
+     "text_en": "Macrotermes is the largest termite genus, with a body length of 19–20 mm and a wing span of up to 90 mm in the alate (Robinson 2005; Cheng & Yang 2014).",
+     "text_es": "Macrotermes es el género de termitas de mayor tamaño, con una longitud corporal de 19–20 mm y una envergadura alar de hasta 90 mm en el alado (Robinson 2005; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属兵蚁额腺发育不良，防卫依靠唾腺：勇猛大白蚁（Macrotermes bellicosus）兵蚁唾腺含苯醌，炭色大白蚁（Macrotermes carbonarius）为甲苯醌，两者的水囊都肥大并深入腹部。",
+     "text_en": "The soldier frontal gland of the genus is poorly developed and defence depends on the salivary glands: the secretion contains benzoquinone in Macrotermes bellicosus and toluquinone in Macrotermes carbonarius, and the water sacs are enlarged and extend into the abdomen in both.",
+     "text_es": "La glándula frontal del soldado del género está poco desarrollada y la defensa depende de las glándulas salivales: la secreción contiene benzoquinona en Macrotermes bellicosus y toluquinona en Macrotermes carbonarius, y en ambas los sacos acuosos están hipertrofiados y se extienden hacia el abdomen.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "纳塔尔大白蚁（Macrotermes natalensis）有翅成虫的额腺为一个直径约 0.5 mm 的泡囊，开口（囟）直径约 6 µm，说明该属有翅成虫的额腺可发育到相当大的体积。",
+     "text_en": "The frontal gland of Macrotermes natalensis alates is a sac about 0.5 mm in diameter with a fontanelle opening about 6 µm wide, showing that the alate frontal gland can reach a considerable size in this genus.",
+     "text_es": "La glándula frontal de los alados de Macrotermes natalensis es un saco de unos 0,5 mm de diámetro con una abertura (fontanela) de unos 6 µm, lo que muestra que la glándula frontal del alado puede alcanzar un tamaño considerable en este género.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "腹部腺体",
+   "heading_en": "Abdominal glands",
+   "heading_es": "Glándulas abdominales",
+   "paragraphs": [
+    {
+     "text": "该属背板腺数量在种间不同：勇猛大白蚁有 5 个，位于第 6~10 背片；近明大白蚁（Macrotermes subhyalinus）、纳塔尔大白蚁与乌库兹大白蚁（Macrotermes ukuzii）各有 8 个，位于第 3~10 背片（程冬保、杨兆芬 2014）。",
+     "text_en": "The number of tergal glands differs among species of the genus: Macrotermes bellicosus has five on tergites 6–10, whereas Macrotermes subhyalinus, Macrotermes natalensis and Macrotermes ukuzii each have eight on tergites 3–10 (Cheng & Yang 2014).",
+     "text_es": "El número de glándulas tergales varía entre las especies del género: Macrotermes bellicosus tiene cinco en los terguitos 6–10, mientras que Macrotermes subhyalinus, Macrotermes natalensis y Macrotermes ukuzii tienen ocho en los terguitos 3–10 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "土垄大白蚁（Macrotermes annandalei）、黄翅大白蚁（Macrotermes barneyi）、宽颚大白蚁（Macrotermes latignathus）、马六甲大白蚁（Macrotermes malaccensis）与纳塔尔大白蚁（Macrotermes natalensis）的雌性有翅成虫在第 6、7 腹片前缘各有 1 对后腹板腺；土垄大白蚁与黄翅大白蚁的腺体仅由 III 型细胞构成，其余种类为 I+III 型，均用于分飞后的招引。",
+     "text_en": "Female alates of Macrotermes annandalei, Macrotermes barneyi, Macrotermes latignathus, Macrotermes malaccensis and Macrotermes natalensis each have a pair of poststernal glands at the anterior margin of sternites 6–7; the glands are built only of type III cells in Macrotermes annandalei and Macrotermes barneyi, and of types I and III in the other species, all used for attraction after the nuptial flight.",
+     "text_es": "Las hembras aladas de Macrotermes annandalei, Macrotermes barneyi, Macrotermes latignathus, Macrotermes malaccensis y Macrotermes natalensis tienen cada una un par de glándulas postesternales en el margen anterior de los esternitos 6–7; las glándulas están formadas solo por células de tipo III en Macrotermes annandalei y Macrotermes barneyi, y por células de tipos I y III en las demás especies, utilizadas para la atracción tras el vuelo nupcial.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属工蚁腹板腺单个，位于第 5 腹片前，约 190×400×80 µm（勇猛大白蚁）；肠瓣的 6 条纵隆起在本属只表现为小刺或结节。",
+     "text_en": "The worker sternal gland of the genus is single, in front of sternite 5 and about 190 × 400 × 80 µm in Macrotermes bellicosus; the six longitudinal ridges of the enteric valve are reduced to small spines or nodules in the genus.",
+     "text_es": "La glándula esternal de la obrera del género es única, delante del esternito 5 y de unos 190 × 400 × 80 µm en Macrotermes bellicosus; las seis crestas longitudinales de la válvula entérica se reducen a pequeñas espinas o nódulos en el género.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "大白蚁属（Macrotermes）由 Holmgren 于 1909 年定名，属内 59 种，分布于东洋区、非洲区与古北区（程冬保、杨兆芬 2014）。",
+     "text_en": "Macrotermes was named by Holmgren in 1909 and contains 59 species in the Oriental, Afrotropical and Palaearctic regions (Cheng & Yang 2014).",
+     "text_es": "Macrotermes fue nombrado por Holmgren en 1909 y contiene 59 especies de las regiones oriental, afrotropical y paleártica (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "大白蚁属（Macrotermes）有 2 种化石：Macrotermes pristinus 为克罗地亚中新世布尔迪加尔阶的石灰石化石，Macrotermes scheuthlei 分布于法国与德国，地质年代为中新世。",
+     "text_en": "Macrotermes has two fossil species: Macrotermes pristinus from Burdigalian Miocene limestone of Croatia, and Macrotermes scheuthlei from France and Germany, of Miocene age.",
+     "text_es": "Macrotermes cuenta con dos especies fósiles: Macrotermes pristinus de calizas del Mioceno burdigaliense de Croacia, y Macrotermes scheuthlei de Francia y Alemania, de edad miocena.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁巢与代谢",
+   "heading_en": "Nests and metabolism",
+   "heading_es": "Nidos y metabolismo",
+   "paragraphs": [
+    {
+     "text": "据蚁巢的测量记录，大白蚁属（Macrotermes）一些种类的蚁巢体积超过 1000 m³（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing mound measurements, Cheng and Yang (2014) records that the nests of some Macrotermes species exceed 1000 m³ in volume.",
+     "text_es": "Citando mediciones de nidos, Cheng y Yang (2014) registra que los nidos de algunas especies de Macrotermes superan los 1000 m³ de volumen.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据巢内代谢的测定，让内尔大白蚁（Macrotermes jeanneli）蚁巢的代谢率约 55 W，相当于一只小山羊的产热水平，另有估计为 210 W。",
+     "text_en": "Citing measurements of nest metabolism, Cheng and Yang (2014) gives the metabolic rate of a Macrotermes jeanneli mound as about 55 W, comparable to the heat production of a small goat, with another estimate of 210 W.",
+     "text_es": "Citando mediciones del metabolismo del nido, Cheng y Yang (2014) da una tasa metabólica de unos 55 W para un montículo de Macrotermes jeanneli, comparable a la producción de calor de una cabra pequeña, con otra estimación de 210 W.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Darlington 等（1997）的测定，让内尔大白蚁（Macrotermes jeanneli）蚁巢通风空间的甲烷浓度为 0.002%，通风烟囱内为 0.001%。",
+     "text_en": "Citing Darlington et al. (1997), Cheng and Yang (2014) reports methane at 0.002% in the ventilated spaces of a Macrotermes jeanneli mound and 0.001% inside its ventilation chimney.",
+     "text_es": "Citando a Darlington et al. (1997), Cheng y Yang (2014) da metano al 0,002 % en los espacios ventilados de un montículo de Macrotermes jeanneli y al 0,001 % en su chimenea de ventilación.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "酶学与固氮",
+   "heading_en": "Enzymes and nitrogen fixation",
+   "heading_es": "Enzimas y fijación de nitrógeno",
+   "paragraphs": [
+    {
+     "text": "据 Rouland 等（1988a）的研究，大白蚁属（Macrotermes）的 Macrotermes mülleri 内切葡聚糖酶特别活性为 274 单位/mg、分子质量 52 kDa，其肠道内每毫升肠内容物中降解木聚糖的细菌数为 1×10⁶~10⁸ 个（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Rouland et al. (1988a), Cheng and Yang (2014) gives the endoglucanase of Macrotermes mülleri a specific activity of 274 units per mg at a molecular mass of 52 kDa, and the xylan-degrading bacteria of its gut as 1×10⁶–10⁸ per mL of gut contents.",
+     "text_es": "Citando a Rouland et al. (1988a), Cheng y Yang (2014) atribuye a la endoglucanasa de Macrotermes mülleri una actividad específica de 274 unidades por mg con una masa molecular de 52 kDa, y sitúa las bacterias degradadoras de xilano de su intestino en 1×10⁶–10⁸ por mL de contenido intestinal.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Rouland 等（1988a）与 Matoub（1993）的研究，Macrotermes mülleri 的肠道纤维素酶以 60% 白蚁内源酶加 40% 真菌纤维素酶混合时水解活性最高。",
+     "text_en": "Citing Rouland et al. (1988a) and Matoub (1993), Cheng and Yang (2014) reports that the gut cellulase of Macrotermes mülleri hydrolyses most actively as a mixture of 60% termite-derived enzyme and 40% fungal cellulase.",
+     "text_es": "Citando a Rouland et al. (1988a) y Matoub (1993), Cheng y Yang (2014) refiere que la celulasa intestinal de Macrotermes mülleri hidroliza con máxima actividad como mezcla de 60 % de enzima de la termita y 40 % de celulasa fúngica.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Gomathi 等 2005 年对一种培菌大白蚁（Macrotermes sp.）消化道的分析，其唾液腺中分离出需氧固氮菌（固氮菌属 Azotobacter、拜叶林克氏菌属 Beijerinckia），后肠中分离出兼性厌氧固氮菌（克雷伯氏菌属 Klebsiella、梭菌属 Clostridium）。",
+     "text_en": "Citing work on symbiotic microbes, Cheng and Yang (2014) places aerobic nitrogen-fixing bacteria (Azotobacter, Beijerinckia) in the salivary glands of Macrotermes and facultatively anaerobic nitrogen fixers (Klebsiella, Clostridium) in the hindgut.",
+     "text_es": "Citando trabajos sobre microbios simbiontes, Cheng y Yang (2014) sitúa bacterias fijadoras de nitrógeno aerobias (Azotobacter, Beijerinckia) en las glándulas salivales de Macrotermes y fijadoras anaerobias facultativas (Klebsiella, Clostridium) en el intestino posterior.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "危害",
+   "heading_en": "Damage",
+   "heading_es": "Daños",
+   "paragraphs": [
+    {
+     "text": "据南部非洲的白蚁调查，当地有 50 属白蚁，其中 18 属有危害性，农作物损失记录达 3%~100%；培菌的大白蚁亚科白蚁是危害农作物、并曾致森林 90% 树木死亡的主要类群（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing a survey of southern African termites, Cheng and Yang (2014) records 50 genera there, 18 of them pestiferous, with crop losses recorded between 3% and 100%; the fungus-growing Macrotermitinae are the main group damaging crops and once caused the death of 90% of the trees in a forest.",
+     "text_es": "Citando un estudio de las termitas del sur de África, Cheng y Yang (2014) registra 50 géneros, 18 de ellos dañinos, con pérdidas de cosechas registradas entre el 3 % y el 100 %; los Macrotermitinae cultivadores de hongos son el grupo principal que daña los cultivos y que llegó a causar la muerte del 90 % de los árboles de un bosque.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据园林树木的危害调查，次要危害种类有黄翅大白蚁、海南土白蚁与弯颚散白蚁，另有堆砂白蚁属（Cryptotermes，危害榕树）、树白蚁属、新白蚁属、杆白蚁属与原白蚁属危害园林树木的零星报道。",
+     "text_en": "Citing a survey of damage to garden trees, Cheng and Yang (2014) lists 黄翅大白蚁, 海南土白蚁 and 弯颚散白蚁 as secondary pests, plus scattered records of Cryptotermes (on banyan), 树白蚁属, 新白蚁属, 杆白蚁属 and 原白蚁属 attacking amenity trees.",
+     "text_es": "Citando un estudio de daños en árboles ornamentales, Cheng y Yang (2014) cita a 黄翅大白蚁, 海南土白蚁 y 弯颚散白蚁 como plagas secundarias, además de registros dispersos de Cryptotermes (sobre higuera de Bengala), 树白蚁属, 新白蚁属, 杆白蚁属 y 原白蚁属 atacando árboles ornamentales.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Weir（1972）的报道，大象偶尔舔食大白蚁属（Macrotermes）蚁丘以获取盐分，其他动物也可能如此，但并非普遍现象。",
+     "text_en": "Citing Weir (1972), Cheng and Yang (2014) reports that elephants occasionally lick Macrotermes mounds to obtain salt, that other animals may do the same, but that this is not a general phenomenon.",
+     "text_es": "Citando a Weir (1972), Cheng y Yang (2014) refiere que los elefantes lamen ocasionalmente los montículos de Macrotermes para obtener sal, que otros animales pueden hacer lo mismo, pero que no es un fenómeno general.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -80,6 +258,15 @@
    "id": "S0462",
    "citation": "Ruelle, J.-E. 1970. A revision of the termites of the genus Macrotermes from the Ethiopian region (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology 24: 363–444.",
    "url": "https://doi.org/10.5962/bhl.part.1525"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Robinson W H. 2005. Handbook of urban insects and arachnids. Cambridge: Cambridge University Press: 291",
+  "Matoub M. 1993. La symbiose termite-champignon chez Macrotermes bellicosus (Termitidae Macrotermitinae).",
+  "Weir J S. 1972. Air flow, evaporation and mineral accumulation in mounds of Macrotermes subhyalinus (Rambur)."
  ]
 }

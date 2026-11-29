@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "东锥白蚁属（Oriensubulitermes）共 2 种，分布在东洋区；这一名称由词头 orien- 与锥白蚁属（Subulitermes）合成，属由 Emerson 于 1960 年建立（程冬保、杨兆芬 2014）。",
+     "text_en": "Oriensubulitermes was named by Emerson in 1960, combining the prefix orien- with Subulitermes; the genus contains 2 species, both Oriental (Cheng & Yang 2014).",
+     "text_es": "Oriensubulitermes fue nombrado por Emerson en 1960, combinando el prefijo orien- con Subulitermes; el género contiene 2 especies, ambas orientales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0480",
    "citation": "Syaukani, S.; Husni, H.; Alfizar, A.; Kesumawati, E.; Novita, N.; Rusdiana, S.; Muarrif, S.; Pribadi, T. 2019. Deskripsi ulang rayap tanah (Subulitermes-branch): Oriensubulitermes inanis (Haviland) (Termitidae: Nasutitermitinae) di Indonesia. Jurnal Entomologi Indonesia 16(2): 75–82.",
    "doi": "10.5994/jei.16.2.75"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

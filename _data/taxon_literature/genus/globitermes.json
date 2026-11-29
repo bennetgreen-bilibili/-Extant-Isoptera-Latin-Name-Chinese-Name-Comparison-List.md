@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "兵蚁类型与害虫地位",
@@ -23,6 +23,21 @@
      "text_es": "En el estudio de Khizam y Ab Majid (2021), <i>Globitermes sulphureus</i> se considera una plaga secundaria en la península de Malasia que pasa del hábitat natural a las zonas urbanas tras la eliminación de plagas primarias como <i>Coptotermes</i>; de las ocho poblaciones muestreadas en Kedah y Penang, cuatro procedían de hábitats naturales (troncos muertos, árboles vivos, montículos) y cuatro de zonas verdes urbanas."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "球白蚁属（Globitermes）共 7 种，全部产于东洋区，中国有 5 种；该属由 Holmgren 于 1912 年建立，拉丁语「球」一词是其属名的来源，这类白蚁露天觅食，体色较深（程冬保、杨兆芬 2014）。",
+     "text_en": "Globitermes was established by Holmgren in 1912, its name taken from the Latin word for ball; Cheng and Yang (2014) counts 7 species, all Oriental, of which 5 occur in China. These termites forage in the open and are rather dark in colour.",
+     "text_es": "Globitermes fue establecido por Holmgren en 1912, con un nombre tomado del latín globus, «bola»; Cheng y Yang (2014) contabiliza 7 especies, todas orientales, 5 de ellas en China. Estas termitas forrajean al descubierto y presentan coloración oscura.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +50,11 @@
    "id": "S0345",
    "citation": "Khizam, N. A. N.; Ab Majid, A. H. 2021. Population Genetic Structure and Breeding Pattern of Higher Group Termite Globitermes sulphureus (Haviland) (Blattodea: Termitidae). Sociobiology 68(1): e5772.",
    "doi": "10.13102/sociobiology.v68i1.5772"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

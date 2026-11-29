@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "新热带特有属的分布与种类",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "钝白蚁属（Obtusitermes）由 Snyder 于 1924 年建立，属名取拉丁语 obtusus（钝）之意，其 3 个种全部产在新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Obtusitermes was named by Snyder in 1924 from the Latin word for blunt; Cheng and Yang (2014) counts 3 species, all Neotropical.",
+     "text_es": "Obtusitermes fue nombrado por Snyder en 1924 a partir del latín «romo»; Cheng y Yang (2014) contabiliza 3 especies, todas neotropicales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0355",
    "citation": "Cuezzo, C.; Cancello, E. M. 2009. A new species of Obtusitermes (Isoptera, Termitidae, Nasutitermitinae) from South America. Zootaxa.",
    "url": "https://doi.org/10.11646/zootaxa.1993.1.6"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "婚飞时间与地点",
@@ -38,6 +38,75 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "发育路线与地下巢",
+   "heading_en": "Developmental pathways and the underground nest",
+   "heading_es": "Rutas de desarrollo y nido subterráneo",
+   "paragraphs": [
+    {
+     "text": "莫桑比克草白蚁（Hodotermes mossambicus）的无翅发育路线在第 3 次蜕皮后出现性二型，大型个体为雄性、小型个体为雌性；幼蚁在第 6 次蜕皮时产生工蚁，兵蚁则由雄性大型幼蚁或 5~7 龄工蚁发育而成。若蚁路线至少经过 6 个龄期（程冬保、杨兆芬 2014）。",
+     "text_en": "Sexual dimorphism appears after the third moult in the wingless pathway of Hodotermes mossambicus, large individuals being male and small ones female; workers arise at the sixth nymphal moult, and soldiers develop from large male nymphs or from fifth- to seventh-instar workers, while the nymphal pathway passes through at least six instars (Cheng & Yang 2014).",
+     "text_es": "El dimorfismo sexual aparece tras la tercera muda en la vía áptera de Hodotermes mossambicus, siendo los individuos grandes machos y los pequeños hembras; las obreras surgen en la sexta muda ninfal y los soldados se desarrollan a partir de ninfas macho grandes o de obreras de quinto a séptimo estadio, mientras que la vía ninfal atraviesa al menos seis estadios (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "莫桑比克草白蚁（Hodotermes mossambicus）在 3 m 以下深处筑巢，巢由多个巢室与球形主巢组成，近地面的平巢直径可达 1 m 以上。",
+     "text_en": "Hodotermes mossambicus nests deeper than 3 m, the nest consisting of several chambers and a spherical main nest, with flat chambers near the surface reaching more than 1 m in diameter.",
+     "text_es": "Hodotermes mossambicus anida a más de 3 m de profundidad, con un nido formado por varias cámaras y una cámara principal esférica, y cámaras planas cerca de la superficie que superan 1 m de diámetro.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "鸟类天敌的取食量",
+   "heading_en": "How much birds eat",
+   "heading_es": "Cuánto comen las aves",
+   "paragraphs": [
+    {
+     "text": "牛背鹭、珍珠鸡和原鸡的每胃中均发现 380 头莫桑比克草白蚁（Hodotermes mossambicus）工蚁，约合 130 kJ，相当于这 3 种鸟日热量需求的 1/3；珍珠鸡胃中曾见 5100 头草白蚁属工蚁，蛋白质占 10%、脂肪占 12%，热量 1590 kJ，已超过其日需求量（程冬保、杨兆芬 2014）。",
+     "text_en": "The stomach of each of the cattle egret, helmeted guineafowl and red junglefowl contained 380 workers of Hodotermes mossambicus, about 130 kJ, equal to a third of the daily energy requirement of these three birds; one guineafowl stomach held 5,100 Hodotermes workers at 10% protein and 12% fat, 1,590 kJ in all, exceeding its daily requirement (Cheng & Yang 2014).",
+     "text_es": "El estómago de la garcilla bueyera, la pintada común y el gallo bankiva contenía 380 obreras de Hodotermes mossambicus, unos 130 kJ, equivalente a un tercio del requerimiento energético diario de estas tres aves; un estómago de pintada llegó a contener 5.100 obreras de Hodotermes con 10 % de proteína y 12 % de grasa, 1.590 kJ en total, por encima de su requerimiento diario (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "黑鸨胃中见 1900 头、蓝鸨胃中见 1500 头莫桑比克草白蚁（Hodotermes mossambicus）工蚁，双斑猎狗 368 头、平原鹨 34 头，说明该种在草原食物网中被多种鸟类与哺乳类取食。",
+     "text_en": "Stomachs held 1,900 workers of Hodotermes mossambicus in the black korhaan and 1,500 in the blue korhaan, while 368 were recorded from the bat-eared fox and 34 from the plain-backed pipit, so the species is eaten by a range of birds and mammals in the grassland food web.",
+     "text_es": "Los estómagos contenían 1.900 obreras de Hodotermes mossambicus en la avutarda negra y 1.500 en la avutarda azul, mientras que se registraron 368 en el zorro orejudo y 34 en la bisbita llanera, de modo que la especie es consumida por diversas aves y mamíferos en la red trófica de la sabana.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "避敌觅食与肠道菌群记录",
+   "heading_en": "Predator-avoiding foraging and gut records",
+   "heading_es": "Forrajeo que evita depredadores y registros intestinales",
+   "paragraphs": [
+    {
+     "text": "莫桑比克草白蚁（Hodotermes mossambicus）的觅食高峰期与捕食者活动高峰期呈负相关：鸟类多在早晨和下午后半捕食，该白蚁则集中在中午和夜晚觅食，两者在时间上错开（程冬保、杨兆芬 2014）。",
+     "text_en": "The foraging peak of Hodotermes mossambicus is negatively correlated with the activity peak of its predators: the birds hunt mainly in the morning and late afternoon, whereas the termite forages mainly at midday and at night, so the two are separated in time.",
+     "text_es": "El pico de forrajeo de Hodotermes mossambicus se correlaciona negativamente con el pico de actividad de sus depredadores: las aves cazan sobre todo por la mañana y a media tarde, mientras que la termita forrajea principalmente al mediodía y de noche, de modo que ambas se separan en el tiempo.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "草白蚁属的 19 条细菌 16S rDNA 序列全部来自南非所采的莫桑比克草白蚁（Hodotermes mossambicus）样本，表中没有列出古菌序列。",
+     "text_en": "In the statistical table compiled by Cheng and Yang (2014), all 19 bacterial 16S rDNA sequences of Hodotermes come from South African samples of Hodotermes mossambicus, and no archaeal sequence is listed for the genus.",
+     "text_es": "En la tabla estadística recopilada por Cheng y Yang (2014), las 19 secuencias bacterianas de ADNr 16S de Hodotermes proceden todas de muestras sudafricanas de Hodotermes mossambicus, y no se enumera ninguna secuencia arqueana para el género.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -45,6 +114,11 @@
    "id": "S0466",
    "citation": "Leuthold, R. H.; Bruinsma, O. 1977. Pairing behavior in Hodotermes mossambicus (Isoptera). Psyche 84: 109–119.",
    "url": "https://doi.org/10.1155/1977/64060"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "工蚁的冷冻致死温度",
+   "heading_en": "Freezing lethal temperature of workers",
+   "heading_es": "Temperatura letal por congelación de las obreras",
+   "paragraphs": [
+    {
+     "text": "以工蚁测定时，斯奈德楹白蚁（Incisitermes snyderi）致死所需的低温为 -17.2 ℃，数据出自程冬保和杨兆芬 2014 年所引 Rust 等（1997）的冷冻试验。",
+     "text_en": "Measured on workers, the temperature killing Incisitermes snyderi is -17.2 °C, a figure taken from the freezing tests of Rust et al. (1997) cited by Cheng and Yang (2014).",
+     "text_es": "Medida en obreras, la temperatura que mata a Incisitermes snyderi es de -17,2 °C, dato tomado de los ensayos de congelación de Rust et al. (1997) citados por Cheng y Yang (2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

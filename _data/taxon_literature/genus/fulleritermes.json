@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的建立与颚齿鉴别",
@@ -38,6 +38,21 @@
      "text_es": "El mismo estudio registró la distribución del género en Sudáfrica: <i>Fulleritermes mallyi</i> se extiende por la franja costera y las montañas de la provincia del Cabo desde Namaqualand, al oeste, hasta Malmesbury, al suroeste, y cruza las sierras costeras hacia el interior del Karoo, mientras que <i>Fulleritermes contractus</i> habita el Bushveld del norte y el oeste del Transvaal y desaparece al norte del río Orange en los distritos de Mafeking, Vryburg y Warrenton. Dentro de Sudáfrica los dos géneros se solapan solo en el distrito de Sibasa, en el noreste del Transvaal; búsquedas repetidas de <i>Fulleritermes</i> en los sectores de Letaba, Pilgrim's Rest y Nelspruit del Parque Nacional Kruger no dieron resultado, aunque <i>Coarctotermes</i> está bien representado allí."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Coaton 在 1962 年为非洲区的富勒白蚁属（Fulleritermes）命名（程冬保、杨兆芬 2014）。",
+     "text_en": "Fulleritermes is an Afrotropical genus established by Coaton in 1962 (Cheng & Yang 2014).",
+     "text_es": "Fulleritermes es un género afrotropical establecido por Coaton en 1962 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -45,6 +60,11 @@
    "id": "S0336",
    "citation": "Coaton, W. G. H. 1962. Survey of the termites of the Kruger National Park (including diagnosis of Fulleritermes gen. nov.: Nasutitermitinae). Koedoe 5(1).",
    "url": "https://doi.org/10.4102/koedoe.v5i1.842"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "分类沿革",
@@ -84,6 +84,67 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "木质素消化与卵的发育",
+   "heading_en": "Lignin digestion and egg development",
+   "heading_es": "Digestión de lignina y desarrollo del huevo",
+   "paragraphs": [
+    {
+     "text": "据 Katsumata 等（2007）的研究，经麻头堆砂白蚁（Cryptotermes brevis）消化过的木质素仅有微小改变，而约 85% 的葡糖残基和 83% 的木糖残基被消化，说明该种对多糖的利用程度远高于对木质素骨架的改造（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Katsumata et al. (2007), Cheng and Yang (2014) reports that lignin passing through the gut of Cryptotermes brevis is only slightly altered, whereas about 85% of the glucose residues and 83% of the xylose residues are digested, so that the species uses the polysaccharides far more thoroughly than it modifies the lignin skeleton.",
+     "text_es": "Citando a Katsumata et al. (2007), Cheng y Yang (2014) indica que la lignina que pasa por el intestino de Cryptotermes brevis solo se altera ligeramente, mientras que se digieren cerca del 85 % de los residuos de glucosa y el 83 % de los de xilosa, de modo que la especie aprovecha los polisacáridos mucho más de lo que modifica el esqueleto de lignina.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "麻头堆砂白蚁（Cryptotermes brevis）的卵长 1.13±0.02 mm、宽 0.5±0.01 mm，在 26 °C 下孵化需 75~81 天。",
+     "text_en": "The egg of Cryptotermes brevis measures 1.13 ± 0.02 mm by 0.5 ± 0.01 mm and hatches in 75–81 days at 26 °C.",
+     "text_es": "El huevo de Cryptotermes brevis mide 1,13 ± 0,02 mm por 0,5 ± 0,01 mm y eclosiona en 75–81 días a 26 °C.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "入侵地位与源栖息地",
+   "heading_en": "Invasive status and source habitat",
+   "heading_es": "Estatus invasor y hábitat de origen",
+   "paragraphs": [
+    {
+     "text": "麻头堆砂白蚁（Cryptotermes brevis）被 Krishna 等（2013）列为危害最严重的入侵白蚁之一；在各地外来白蚁种群中，该种在南非沿海地区造成的危害较重（Mitchell, 2002；程冬保、杨兆芬 2014）。",
+     "text_en": "Cryptotermes brevis is listed by Krishna et al. (2013) among the most damaging invasive termites, and among the alien termite populations of the world it does comparatively heavy damage in the coastal regions of South Africa (Mitchell, 2002).",
+     "text_es": "Cryptotermes brevis figura entre las termitas invasoras más dañinas según Krishna et al. (2013) y, entre las poblaciones de termitas exóticas, causa daños relativamente graves en las regiones costeras de Sudáfrica (Mitchell, 2002).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Scheffrahn 等（2009）的推断，麻头堆砂白蚁（Cryptotermes brevis）的源栖息地为秘鲁和智利太平洋沿海沙漠中的河岸栖息地，与它在世界各地干燥木结构中的分布形成对照。",
+     "text_en": "Citing the inference of Scheffrahn et al. (2009), Cheng and Yang (2014) gives the source habitat of Cryptotermes brevis as the riparian habitats of the Pacific coastal deserts of Peru and Chile, in contrast with its occurrence in dry timber structures worldwide.",
+     "text_es": "Citando la inferencia de Scheffrahn et al. (2009), Cheng y Yang (2014) sitúa el hábitat de origen de Cryptotermes brevis en los hábitats ribereños de los desiertos costeros del Pacífico de Perú y Chile, en contraste con su presencia en estructuras de madera seca de todo el mundo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "补充繁殖蚁的产生",
+   "heading_en": "Production of replacement reproductives",
+   "heading_es": "Producción de reproductores de reemplazo",
+   "paragraphs": [
+    {
+     "text": "由 30 头若蚁组成的麻头堆砂白蚁（Cryptotermes brevis）群体在移除蚁后后 6~15 天内产生 9 或 10 头补充型繁殖蚁，其中只有 1 对存活到第 20 天，第 47 天起产生第二批；补充型繁殖蚁总数平均约占原群体量的 50%（程冬保、杨兆芬 2014）。",
+     "text_en": "A group of 30 nymphs of Cryptotermes brevis produced 9 or 10 replacement reproductives within 6–15 days of the queen's removal, only one pair of which survived to day 20, and a second batch appeared from day 47 onwards; the replacements average about 50% of the original group in number (Cheng & Yang 2014).",
+     "text_es": "Un grupo de 30 ninfas de Cryptotermes brevis produjo 9 o 10 reproductores de reemplazo entre 6 y 15 días después de retirar la reina, de los cuales solo una pareja sobrevivió hasta el día 20, y un segundo lote apareció a partir del día 47; los reemplazos representan en promedio cerca del 50 % del grupo original (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -114,5 +175,8 @@
    "citation": "Minnick, D. R.; Kerr, S. H.; Wilkinson, R. C. 1972. Control of Cryptotermes brevis. Journal of Economic Entomology.",
    "url": "https://doi.org/10.1093/jee/65.6.1577"
   }
+ ],
+ "originals": [
+  "Mitchell J D. 2002. Termites as pests of crops, forestry, rangeland and structures in Southern Africa and their control. Sociobiology, 40(1): 47-69"
  ]
 }

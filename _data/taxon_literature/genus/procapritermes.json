@@ -1,0 +1,37 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "据 Chhotani（1997）的研究，Malaysiocapritermes 被并入前扭白蚁属（Procapritermes）作为异名，《世界等翅目论述》接受了这一归类（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing the study by Chhotani (1997), Cheng and Yang (2014) treats Malaysiocapritermes as a synonym of Procapritermes, a placement adopted in the World Isoptera treatise.",
+     "text_es": "Citando el estudio de Chhotani (1997), Cheng y Yang (2014) considera Malaysiocapritermes sinónimo de Procapritermes, criterio adoptado en el tratado mundial sobre Isoptera.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "前扭白蚁属（Procapritermes）是 Holmgren 1912 年建立的属，13 个种全部产于东洋区，印度尼西亚有记录；名称前半的 pro- 意为「在前」，后半取自扭白蚁属（Capritermes）。",
+     "text_en": "Procapritermes was established by Holmgren in 1912 and contains 13 species in the Oriental region (Indonesia); the name combines pro-, meaning “before”, with the genus Capritermes.",
+     "text_es": "Procapritermes fue establecido por Holmgren en 1912 y contiene 13 especies en la región oriental (Indonesia); el nombre combina pro-, que significa «delante», con el género Capritermes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Chhotani 1997"
+ ]
+}

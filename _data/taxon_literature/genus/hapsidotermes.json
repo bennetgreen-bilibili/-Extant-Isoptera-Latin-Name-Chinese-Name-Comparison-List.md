@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "络白蚁属（Hapsidotermes）共 5 种，产于澳洲区；Miller 于 1991 年以希腊语「网络」命名该属，名称取自其肠瓣形状（程冬保、杨兆芬 2014）。",
+     "text_en": "Hapsidotermes was named by Miller in 1991, the name taken from the Greek word for net, after the shape of the termite's enteric valves; the genus holds 5 species in the Australian region (Cheng & Yang 2014).",
+     "text_es": "Hapsidotermes fue nombrado por Miller en 1991, con un nombre tomado del griego «red», por la forma de las válvulas intestinales; el género contiene 5 especies de la región australiana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

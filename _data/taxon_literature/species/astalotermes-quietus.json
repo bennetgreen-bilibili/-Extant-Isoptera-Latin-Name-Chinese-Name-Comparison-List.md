@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "袋状巢的甲烷浓度",
+   "heading_en": "Methane concentration in the bag nest",
+   "heading_es": "Concentración de metano en el nido de bolsa",
+   "paragraphs": [
+    {
+     "text": "宁静无利器白蚁（Astalotermes quietus）袋状蚁巢内的甲烷浓度为 0.005%，与劳拉弓白蚁（Amitermes laurensis）蚁丘所测值相同，而高于乳色乳白蚁（Coptotermes lacteus）蚁丘的 0.002%（程冬保、杨兆芬 2014）。",
+     "text_en": "The methane concentration inside the bag-like nest of Astalotermes quietus is 0.005%, the same as the value measured in mounds of Amitermes laurensis and above the 0.002% recorded in mounds of Coptotermes lacteus (Cheng & Yang 2014).",
+     "text_es": "La concentración de metano en el nido en forma de bolsa de Astalotermes quietus es del 0,005 %, igual al valor medido en los montículos de Amitermes laurensis y superior al 0,002 % registrado en los montículos de Coptotermes lacteus (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

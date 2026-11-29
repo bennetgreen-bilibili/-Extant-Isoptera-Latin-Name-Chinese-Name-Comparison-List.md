@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的建立与分布",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Emerson（1960）的研究，小锡兰白蚁属（Ceylonitermellus）只有 2 种，且都出自东洋区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Emerson (1960) cited in that book, both species of Ceylonitermellus occur in the Oriental region (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Emerson (1960) citado en esa obra, las dos especies de Ceylonitermellus se encuentran en la región oriental (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,13 @@
    "id": "S0471",
    "citation": "Joseph, E.; Mathew, J.; Rayeefa Fathima, C. P.; Kalyani, J.; Vince, J. E.; Mathews, B. J.; Babu, T. A. 2025. Molecular characterization of Ceylonitermellus sahyadriensis Emerson, 1960 (Termitidae, Nasutitermitinae) — a rare species from Kerala part of Western Ghats, India. Entomon 50(1): 13–18. https://doi.org/10.33307/entomon.v50i1.1407",
    "doi": "10.33307/entomon.v50i1.1407"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Emerson 1960"
  ]
 }

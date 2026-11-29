@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "巢的生长阶段与微形态",
@@ -76,6 +76,60 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "腹板腺与背板腺",
+   "heading_en": "Sternal and tergal glands",
+   "heading_es": "Glándulas esternales y tergales",
+   "paragraphs": [
+    {
+     "text": "成堆角象白蚁（Cornitermes cumulans）蚁后的腹板腺在群落建立后 1~15 天内无明显变化，7 个月与 12 个月后已不发达，说明该腺随蚁后生理状态而退化（Ignatti & Costa-Leonardo 2001；程冬保、杨兆芬 2014）。",
+     "text_en": "The queen sternal gland of Cornitermes cumulans shows no clear change 1–15 days after colony founding and is poorly developed after 7 and 12 months, indicating that the gland regresses with the queen's physiological state (Ignatti & Costa-Leonardo 2001; Cheng & Yang 2014).",
+     "text_es": "La glándula esternal de la reina de Cornitermes cumulans no cambia claramente entre 1 y 15 días después de la fundación de la colonia y está poco desarrollada a los 7 y 12 meses, lo que indica que la glándula se degrada con el estado fisiológico de la reina (Ignatti & Costa-Leonardo 2001; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种雌性有翅成虫有 3 个背板腺，位于第 8~10 背片；兵蚁也有背板腺，为背片下细胞增厚、含 II 型与 III 型细胞，是白蚁中少数兵蚁具背板腺的种之一。",
+     "text_en": "Female alates of the species have three tergal glands on tergites 8–10; soldiers also have tergal glands, formed by thickened subtergal cells with type II and type III cells, making the species one of the few termites with soldier tergal glands.",
+     "text_es": "Las hembras aladas de la especie tienen tres glándulas tergales en los terguitos 8–10; los soldados también poseen glándulas tergales, formadas por células subtegales engrosadas con células de tipo II y III, lo que hace de la especie una de las pocas termitas con glándulas tergales en el soldado.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "雄虫接近雌虫时会把触角放到雌虫最后的背片上，那里兼有背板腺与皮层腺，是短距离识别与配对行为的一部分。",
+     "text_en": "When approaching a female, the male places its antennae on her last tergites, which bear both tergal and cortical glands, as part of short-range recognition and pairing behaviour.",
+     "text_es": "Al acercarse a una hembra, el macho coloca las antenas sobre sus últimos terguitos, que poseen glándulas tergales y corticales, como parte del reconocimiento y el emparejamiento a corta distancia.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "额腺与防卫",
+   "heading_en": "Frontal gland and defence",
+   "heading_es": "Glándula frontal y defensa",
+   "paragraphs": [
+    {
+     "text": "该种兵蚁额腺较小但具内在肌，与象白蚁亚科额腺具外表肌不同；聚白蚁亚科因此兼用化学与机械防御，而象白蚁亚科只用化学防御（程冬保、杨兆芬 2014）。",
+     "text_en": "The soldier frontal gland of the species is small but has intrinsic musculature, unlike the extrinsic musculature of nasute frontal glands; the Syntermitinae therefore combine chemical and mechanical defence, whereas the Nasutitermitinae rely on chemical defence alone (Cheng & Yang 2014).",
+     "text_es": "La glándula frontal del soldado de la especie es pequeña pero posee musculatura intrínseca, a diferencia de la musculatura extrínseca de las glándulas frontales de los nasutos; por ello los Syntermitinae combinan defensa química y mecánica, mientras que los Nasutitermitinae dependen solo de la defensa química (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "其额腺成分与同亚科其他属不同：角象白蚁属（Cornitermes）以倍半萜为主，戟白蚁属（Armitermes）则为 C22~C26 大环内酯，显示聚白蚁亚科内部化学防御的多样分化。",
+     "text_en": "The frontal-gland chemistry differs from that of other genera in the subfamily: Cornitermes relies mainly on sesquiterpenes, whereas Armitermes produces C22–C26 macrolides, showing diversification of chemical defence within the Syntermitinae.",
+     "text_es": "La química de la glándula frontal difiere de la de otros géneros de la subfamilia: Cornitermes se basa principalmente en sesquiterpenos, mientras que Armitermes produce macrólidos C22–C26, lo que muestra la diversificación de la defensa química dentro de los Syntermitinae.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -99,6 +153,13 @@
    "citation": "Laffont, E. R.; Torales, G. J.; Coronel, J. M.; Arbino, M. O.; Godoy, M. C. 2004. Termite (Insecta, Isoptera) fauna from natural parks of the northeast region of Argentina. Scientia Agricola 61(6): 665–670.",
    "doi": "10.1590/s0103-90162004000600016",
    "url": "https://www.scielo.br/j/sa/a/X7SLZBZHRgxCFJnjsYkZf8P/?lang=en&format=pdf"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Ignatti & Costa-Leonardo 2001"
  ]
 }

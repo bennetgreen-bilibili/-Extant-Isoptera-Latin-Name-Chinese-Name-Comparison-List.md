@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "群体迁移（sociotomy）",
@@ -15,6 +15,36 @@
      "text_es": "Según el resumen, Grassé y Noirot (1951) observaron colonias de <i>Trinervitermes bettonianus</i> abandonar el nido de día en columnas que incluían a la pareja real y todas las castas, con alados caminando por el suelo y transportando larvas; las columnas se dividieron y fundaron nuevos nidos, y los reproductores neoténicos se producen con frecuencia por neotenia."
     }
    ]
+  },
+  {
+   "heading": "土狼的夜间舔食",
+   "heading_en": "Nocturnal licking by aardwolves",
+   "heading_es": "Lameo nocturno por lobos de tierra",
+   "paragraphs": [
+    {
+     "text": "据用的东非观察，短草热带草原上的土狼（Proteles cristatus）在夜间舔食露天觅食的贝顿三脉白蚁（Trinervitermes bettonianus），捕食发生在工蚁离开蚁巢、在地表活动的时段（程冬保、杨兆芬 2014）。",
+     "text_en": "In East African observations cited in Cheng and Yang (2014), the aardwolf Proteles cristatus licks up Trinervitermes bettonianus foraging in the open at night, the predation taking place while workers are outside the nest on the surface.",
+     "text_es": "En observaciones de África Oriental citadas en Cheng y Yang (2014), el lobo de tierra Proteles cristatus lame por la noche a Trinervitermes bettonianus que forrajea al descubierto, una depredación que ocurre mientras las obreras están fuera del nido en la superficie.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "露天觅食的三脉白蚁",
+   "heading_en": "Open-air foraging in Trinervitermes",
+   "heading_es": "Forrajeo al descubierto en Trinervitermes",
+   "paragraphs": [
+    {
+     "text": "贝顿三脉白蚁（Trinervitermes bettonianus）归入三脉白蚁属（Trinervitermes），属内种类在热带草原修筑蚁丘并排队露天取食草料，这种不遮盖的取食队列正是土狼夜间捕食的入口（程冬保、杨兆芬 2014）。",
+     "text_en": "Placed in Trinervitermes, whose species build mounds on tropical grassland and harvest grass in exposed columns, Trinervitermes bettonianus forages without cover, and these open columns are what allows the aardwolf to feed at night (Cheng & Yang 2014).",
+     "text_es": "Situada en Trinervitermes, cuyas especies construyen montículos en la sabana tropical y cosechan hierba en columnas expuestas, Trinervitermes bettonianus forrajea sin cobertura, y esas columnas abiertas son lo que permite al lobo de tierra alimentarse de noche (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,11 @@
    "id": "S0211",
    "citation": "Grassé, P.-P. & Noirot, C. (1951). La sociotomie: migration et fragmentation de la termitière chez les Anoplotermes et les Trinervitermes. Behaviour.",
    "doi": "10.1163/156853951x00241"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

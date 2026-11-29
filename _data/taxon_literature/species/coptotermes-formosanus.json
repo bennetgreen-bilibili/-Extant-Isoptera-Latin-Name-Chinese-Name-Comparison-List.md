@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "区域诱饵防治的密度与成本",
@@ -77,6 +77,161 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "触角感器与趋光性",
+   "heading_en": "Antennal sensilla and phototaxis",
+   "heading_es": "Sensilios antenales y fototaxia",
+   "paragraphs": [
+    {
+     "text": "台湾乳白蚁（Coptotermes formosanus）触角感器可分为 9 类（Yanagawa et al. 2009a），其触角能探到真菌分生孢子，并通过清洁行为把孢子清除，从而降低感染风险（Yanagawa et al. 2009b；程冬保、杨兆芬 2014）。",
+     "text_en": "The antennal sensilla of Coptotermes formosanus fall into nine types (Yanagawa et al. 2009a); the antennae can detect fungal conidia, which are then removed by grooming, lowering the risk of infection (Yanagawa et al. 2009b; Cheng & Yang 2014).",
+     "text_es": "Los sensilios antenales de Coptotermes formosanus se agrupan en nueve tipos (Yanagawa et al. 2009a); las antenas detectan conidios fúngicos, que luego se eliminan por acicalamiento, reduciendo el riesgo de infección (Yanagawa et al. 2009b; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "额腺化学与卵巢",
+   "heading_en": "Frontal-gland chemistry and ovaries",
+   "heading_es": "Química de la glándula frontal y ovarios",
+   "paragraphs": [
+    {
+     "text": "其兵蚁额腺分泌物中已鉴定出 162 种物质，是白蚁额腺化学研究中最复杂的记录之一；额腺占据腹腔背面大部分，分泌物遇空气变稠成胶（程冬保、杨兆芬 2014）。",
+     "text_en": "No fewer than 162 compounds have been identified in the frontal-gland secretion of its soldiers, one of the most complex records in termite frontal-gland chemistry; the gland occupies most of the dorsal abdomen and its secretion thickens into a glue on exposure to air (Cheng & Yang 2014).",
+     "text_es": "Se han identificado 162 compuestos en la secreción de la glándula frontal de sus soldados, uno de los registros más complejos de la química de la glándula frontal de las termitas; la glándula ocupa la mayor parte del abdomen dorsal y su secreción se espesa hasta formar un pegamento al contacto con el aire (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种蚁后卵巢管数为 800~1,000 根，而有翅成虫中功能性卵巢管只有 6~13 条、非功能性卵巢管达 250~280 条，卵巢在建立群落后的膨大主要来自非功能性卵巢管的发育。",
+     "text_en": "The queen has 800–1,000 ovarioles, whereas alates carry only 6–13 functional ovarioles and 250–280 non-functional ones; ovarian enlargement after colony founding comes mainly from the development of the non-functional ovarioles.",
+     "text_es": "La reina tiene 800–1,000 ovariolas, mientras que los alados solo presentan 6–13 ovariolas funcionales y 250–280 no funcionales; el agrandamiento ovárico tras la fundación de la colonia proviene sobre todo del desarrollo de las ovariolas no funcionales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道鞭毛虫与纤维素酶",
+   "heading_en": "Gut flagellates and cellulases",
+   "heading_es": "Flagelados intestinales y celulasas",
+   "paragraphs": [
+    {
+     "text": "台湾乳白蚁（Coptotermes formosanus）后肠仅有 3 种共生鞭毛虫，少于狭颈动白蚁（Zootermopsis angusticollis）的 7 种和栖北散白蚁（Reticulitermes speratus）的至少 11 种；其中大型伪披发虫（Pseudotrichonympha grassii）与奇异拟全鞭毛虫（Holomastigotoides mirabile）都产生 GHF7 纤维素酶 cDNA，而两种白蚁的肠道中均未检出 GHF45 cDNA（程冬保、杨兆芬 2014）。",
+     "text_en": "The hindgut of Coptotermes formosanus harbours only three symbiotic flagellates, fewer than the seven of Zootermopsis angusticollis and the at least eleven of Reticulitermes speratus; the large Pseudotrichonympha grassii and Holomastigotoides mirabile both produce GHF7 cellulase cDNA, and GHF45 cDNA was not detected in the gut of either termite.",
+     "text_es": "El intestino posterior de Coptotermes formosanus alberga solo tres flagelados simbiontes, menos que los siete de Zootermopsis angusticollis y los al menos once de Reticulitermes speratus; el gran Pseudotrichonympha grassii y Holomastigotoides mirabile producen ambos ADNc de celulasa GHF7, y no se detectó ADNc de GHF45 en el intestino de ninguna de las dos termitas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据张大羽等（2001）的研究，黄胸散白蚁（Reticulitermes flaviceps）与台湾乳白蚁（Coptotermes formosanus）3 个品级中纤维素酶活性由高到低依次为 β-葡糖苷酶、内切葡聚糖酶、外切葡聚糖酶；台湾乳白蚁内切与外切葡聚糖酶活性显著高于黄胸散白蚁，同种工蚁的内切酶活性又显著高于兵蚁。崔丽丽（2007）测得台湾乳白蚁肠道内 β-葡糖苷酶占纤维素酶总量的 53%，外切葡聚糖酶仅占 11%；后肠内切酶占 45%、中肠占 22%，中肠 β-葡糖苷酶占 83%，工蚁 β-葡糖苷酶比兵蚁多 7.3%。",
+     "text_en": "Citing Zhang Dayu et al. (2001), Cheng and Yang (2014) reports that in the three castes of Reticulitermes flaviceps and Coptotermes formosanus the cellulase activities rank, from highest to lowest, as β-glucosidase, endoglucanase and exoglucanase; endo- and exoglucanase activities are significantly higher in Coptotermes formosanus than in Reticulitermes flaviceps, and within the species workers exceed soldiers in endoglucanase activity. Cui Lili (2007) measured that β-glucosidase accounts for 53% of total cellulase in the gut of Coptotermes formosanus and exoglucanase for only 11%; endoglucanase accounts for 45% in the hindgut and 22% in the midgut, midgut β-glucosidase for 83%, and workers have 7.3% more β-glucosidase than soldiers.",
+     "text_es": "Citando a Zhang Dayu et al. (2001), Cheng y Yang (2014) indica que en las tres castas de Reticulitermes flaviceps y Coptotermes formosanus las actividades celulásicas se ordenan, de mayor a menor, como β-glucosidasa, endoglucanasa y exoglucanasa; las actividades endo y exoglucanasa son significativamente mayores en Coptotermes formosanus que en Reticulitermes flaviceps, y dentro de la especie las obreras superan a los soldados en endoglucanasa. Cui Lili (2007) midió que la β-glucosidasa representa el 53 % de la celulasa total del intestino de Coptotermes formosanus y la exoglucanasa solo el 11 %; la endoglucanasa supone el 45 % en el intestino posterior y el 22 % en el medio, la β-glucosidasa del intestino medio el 83 %, y las obreras tienen un 7,3 % más de β-glucosidasa que los soldados.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Smith 等（2009）的研究，台湾乳白蚁（Coptotermes formosanus）与北美散白蚁（Reticulitermes flavipes）的前肠和后肠都有内切葡聚糖酶活性，β-葡糖苷酶遍布全肠道、以中后肠最高，外切葡聚糖酶和木聚糖酶仅限后肠；Nakashima 等（2002b）据后肠未检出内源纤维素酶、前中肠未检出原生生物纤维素酶，提出「双重纤维素消化系统」假说，两类酶在不同肠段分别起作用。该种后肠的木聚糖酶活性已有记述，奇异拟全鞭毛虫所产生的有功能木聚糖酶由 Arakawa 等（2009）报道。",
+     "text_en": "Citing Smith et al. (2009), Cheng and Yang (2014) reports that the foregut and hindgut of Coptotermes formosanus and Reticulitermes flavipes both show endoglucanase activity, that β-glucosidase occurs throughout the gut with a maximum in the mid- and hindgut, and that exoglucanase and xylanase are confined to the hindgut; because no endogenous cellulase was detected in the hindgut and no protistan cellulase in the fore- and midgut, Nakashima et al. (2002b) proposed a dual cellulose-digesting system in which the two classes of enzymes act in different gut regions. Xylanase activity has been recorded in the hindgut of the species, and a functional xylanase produced by Holomastigotoides mirabile was reported by Arakawa et al. (2009).",
+     "text_es": "Citando a Smith et al. (2009), Cheng y Yang (2014) indica que el intestino anterior y el posterior de Coptotermes formosanus y Reticulitermes flavipes presentan actividad endoglucanasa, que la β-glucosidasa se distribuye por todo el intestino con un máximo en el medio y el posterior, y que la exoglucanasa y la xilanasa se limitan al intestino posterior; como no se detectó celulasa endógena en el intestino posterior ni celulasa de protistas en el anterior y el medio, Nakashima et al. (2002b) propusieron un sistema digestivo dual de la celulosa en el que ambas clases de enzimas actúan en regiones intestinales distintas. Se ha registrado actividad xilanasa en el intestino posterior de la especie, y Arakawa et al. (2009) describieron una xilanasa funcional producida por Holomastigotoides mirabile.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "台湾乳白蚁（Coptotermes formosanus）的伪披发虫（Pseudotrichonympha grassii）体形最大、数量最少，集中于后肠盲囊；来氏旋披发虫（Spirotrichonympha leidyi）最小、最多，集中于结肠和直肠；拟全鞭毛虫（Holomastigotoides hartmanni）居中、均匀分布。日本种群工蚁后肠三段的伪披发虫合计 1210 个、拟全鞭毛虫 2160 个、来氏旋披发虫 3910 个；夏威夷种群则分别为 880、1450 与 640 个。伪披发虫只分布后肠前端，专门分解高度多聚化的纤维素；来氏旋披发虫只分布后肠后端，不摄入食物颗粒，只分解低分子质量纤维素；3 种鞭毛虫中只有来氏旋披发虫带内共生甲烷菌。",
+     "text_en": "Pseudotrichonympha grassii is the largest and least numerous flagellate of Coptotermes formosanus and is concentrated in the hindgut paunch, Spirotrichonympha leidyi is the smallest and most numerous and is concentrated in the colon and rectum, and Holomastigotoides hartmanni is intermediate and evenly distributed. In a Japanese population the three hindgut regions together held 1,210 Pseudotrichonympha, 2,160 Holomastigotoides and 3,910 Spirotrichonympha per worker, whereas a Hawaiian population held 880, 1,450 and 640 respectively. Pseudotrichonympha occurs only in the anterior hindgut and specialises in highly polymerised cellulose; Spirotrichonympha occurs only in the posterior hindgut, does not ingest food particles and decomposes only low-molecular-mass cellulose; of the three flagellates only Spirotrichonympha carries endosymbiotic methanogens.",
+     "text_es": "Pseudotrichonympha grassii es el flagelado mayor y menos numeroso de Coptotermes formosanus y se concentra en el ciego del intestino posterior, Spirotrichonympha leidyi es el menor y más numeroso y se concentra en el colon y el recto, y Holomastigotoides hartmanni es intermedio y se distribuye de manera uniforme. En una población japonesa las tres regiones del intestino posterior sumaron 1.210 Pseudotrichonympha, 2.160 Holomastigotoides y 3.910 Spirotrichonympha por obrera, mientras que una población hawaiana presentó 880, 1.450 y 640 respectivamente. Pseudotrichonympha solo aparece en la parte anterior del intestino posterior y se especializa en celulosa muy polimerizada; Spirotrichonympha solo aparece en la parte posterior, no ingiere partículas de alimento y descompone únicamente celulosa de baja masa molecular; de los tres flagelados solo Spirotrichonympha porta metanógenos endosimbiontes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道细菌、固氮与品级",
+   "heading_en": "Gut bacteria, nitrogen fixation and castes",
+   "heading_es": "Bacterias intestinales, fijación de nitrógeno y castas",
+   "paragraphs": [
+    {
+     "text": "台湾乳白蚁（Coptotermes formosanus）肠道共生群落中原生生物的 rRNA 占总 rRNA 的 70%，一种内共生的拟杆菌占肠道细菌总数的 70%~80%，而附着于肠壁的原核生物仅占 3%~20%（Nakajima et al., 2005, 2006）；伪披发虫（Pseudotrichonympha grassii）单个细胞可容纳大量内共生拟杆菌，14 个样本中除 1 个外形成单系群。工蚁与兵蚁的肠道菌群不同，拟杆菌类群 W8、W11 与螺旋体类群 W26、W29 仅见于工蚁；拟杆菌参与糖与含氮化合物的发酵及尿酸降解，螺旋体有助于产乙酸和固氮（程冬保、杨兆芬 2014）。",
+     "text_en": "Protistan rRNA makes up 70% of total rRNA in the gut community of Coptotermes formosanus, an endosymbiotic Bacteroides accounts for 70%–80% of all gut bacteria, and prokaryotes attached to the gut wall for only 3%–20% (Nakajima et al., 2005, 2006); a single Pseudotrichonympha grassii cell can harbour large numbers of endosymbiotic Bacteroides, which formed a monophyletic group in 13 of 14 samples. Workers and soldiers differ in gut microbiota: Bacteroides lineages W8 and W11 and spirochaete lineages W26 and W29 occur only in workers, and Bacteroides take part in the fermentation of sugars and nitrogenous compounds and in uric-acid degradation, whereas spirochaetes contribute to acetate production and nitrogen fixation.",
+     "text_es": "El ARNr de protistas constituye el 70 % del ARNr total de la comunidad intestinal de Coptotermes formosanus, un Bacteroides endosimbionte representa el 70 %–80 % de las bacterias intestinales y los procariontes adheridos a la pared intestinal solo el 3 %–20 % (Nakajima et al., 2005, 2006); una sola célula de Pseudotrichonympha grassii puede albergar gran número de Bacteroides endosimbiontes, que formaron un grupo monofilético en 13 de 14 muestras. Las obreras y los soldados difieren en su microbiota: los linajes de Bacteroides W8 y W11 y los de espiroquetas W26 y W29 solo aparecen en obreras, y los Bacteroides participan en la fermentación de azúcares y compuestos nitrogenados y en la degradación del ácido úrico, mientras que las espiroquetas contribuyen a la producción de acetato y a la fijación de nitrógeno.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据梅建凤等（2002）的乙炔还原测定，台湾乳白蚁（Coptotermes formosanus）工蚁肠道分离的柠檬酸杆菌属 HN1 与 YN 菌株在有氧条件下不能固氮，厌氧下乙炔还原活性分别为 4.32 和 5.87 nmol/(菌株细胞·h)；工蚁固氮速率为 0.0944 µg/(g·h)，取食滤纸 60 h 后升至 0.6853，加入硫酸铵后降至 0.0259 µg/(g·h)。据上述活性推算，每头工蚁肠道中的固氮菌约 9×10⁴~14.3×10⁴ 个；候选伪披发虫固氮拟杆菌（Candidatus Azobacteroides pseudotrichonymphae）是伪披发虫细胞质内的内共生菌，在台湾乳白蚁后肠中数量最多。",
+     "text_en": "In the nitrogen-fixation assays cited by Cheng and Yang (2014), strains HN1 and YN of Citrobacter isolated from the gut of Coptotermes formosanus workers did not fix nitrogen aerobically, and their anaerobic acetylene-reduction activities were 4.32 and 5.87 nmol/(cell·h) respectively; the fixation rate of workers was 0.0944 µg/(g·h), rising to 0.6853 after 60 h on filter paper and falling to 0.0259 µg/(g·h) after ammonium sulphate was added. From these activities the gut of a single worker was estimated to contain about 9×10⁴–14.3×10⁴ nitrogen-fixing bacteria; the candidate diazotroph Candidatus Azobacteroides pseudotrichonymphae is an endosymbiont in the cytoplasm of Pseudotrichonympha and is the most abundant such bacterium in the hindgut of Coptotermes formosanus.",
+     "text_es": "En los ensayos de fijación de nitrógeno citados por Cheng y Yang (2014), las cepas HN1 e YN de Citrobacter aisladas del intestino de obreras de Coptotermes formosanus no fijaron nitrógeno en aerobiosis, y sus actividades de reducción de acetileno en anaerobiosis fueron 4,32 y 5,87 nmol/(célula·h) respectivamente; la tasa de fijación de las obreras fue 0,0944 µg/(g·h), ascendió a 0,6853 tras 60 h con papel de filtro y bajó a 0,0259 µg/(g·h) al añadir sulfato de amonio. A partir de estas actividades se estimó que el intestino de una obrera contiene unas 9×10⁴–14,3×10⁴ bacterias fijadoras de nitrógeno; Candidatus Azobacteroides pseudotrichonymphae es un endosimbionte del citoplasma de Pseudotrichonympha y la bacteria de este tipo más abundante en el intestino posterior de Coptotermes formosanus.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Mao 等（2005）的研究，台湾乳白蚁（Coptotermes formosanus）的额腺分泌物并不能抑制兵蚁的产生，其兵蚁调节反馈中兵蚁与工蚁的身体接触是必要的（Dong et al., 2009）；前兵蚁的形成随温度升高而增加，28 °C 时所占比例最高，20 °C 时没有前兵蚁形成（Tarver et al., 2012）。",
+     "text_en": "Citing Mao et al. (2005), Cheng and Yang (2014) states that frontal-gland secretions do not inhibit soldier production in Coptotermes formosanus, and that physical contact between soldiers and workers is necessary in the soldier-regulating feedback (Dong et al., 2009); the formation of presoldiers increases with temperature, peaks at 28 °C and ceases at 20 °C (Tarver et al., 2012).",
+     "text_es": "Citando a Mao et al. (2005), Cheng y Yang (2014) señala que las secreciones de la glándula frontal no inhiben la producción de soldados en Coptotermes formosanus y que el contacto físico entre soldados y obreras es necesario en la retroalimentación que regula el número de soldados (Dong et al., 2009); la formación de presoldados aumenta con la temperatura, alcanza su máximo a 28 °C y cesa a 20 °C (Tarver et al., 2012).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Chen 和 Henderson（1998）的研究，台湾乳白蚁（Coptotermes formosanus）的工蚁和兵蚁会打开其他群体已建好的泥线进入，随后在其中建新泥线并并入现有系统，从而减少搜寻活动、分享已发现的资源。群体类型调查显示，夏威夷 37% 为简单群体、63% 为扩大群体，路易斯安那为 57% 与 43%，广东 1 个种群全部为扩大群体，日本 30 群中 27 群简单、3 群扩大。",
+     "text_en": "Citing Chen and Henderson (1998), Cheng and Yang (2014) reports that workers and soldiers of Coptotermes formosanus open shelter tubes already built by other colonies, enter them, build new tubes inside and merge them into the existing system, thereby reducing searching and sharing discovered resources. Colony-type surveys show 37% simple and 63% extended colonies in Hawaii, 57% and 43% in Louisiana, an entirely extended population in Guangdong, and 27 simple and 3 extended colonies among 30 in Japan.",
+     "text_es": "Citando a Chen y Henderson (1998), Cheng y Yang (2014) indica que las obreras y los soldados de Coptotermes formosanus abren galerías ya construidas por otras colonias, entran en ellas, construyen galerías nuevas dentro y las integran en el sistema existente, con lo que reducen la búsqueda y comparten los recursos encontrados. Los censos de tipos de colonia muestran un 37 % de colonias simples y un 63 % de extendidas en Hawái, un 57 % y un 43 % en Luisiana, una población totalmente extendida en Guangdong y 27 simples y 3 extendidas entre 30 en Japón.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "生态适应、危害与防治",
+   "heading_en": "Ecological limits, damage and control",
+   "heading_es": "Límites ecológicos, daños y control",
+   "paragraphs": [
+    {
+     "text": "台湾乳白蚁（Coptotermes formosanus）的最适温度为 25~30 °C，最低致死温度 -3 °C，最高致死温度 39~41 °C，开始活动的温度 13~17 °C；工蚁的冷冻致死温度为 -13.9 °C（Rust et al., 1997）。在 26 °C 下，1 h 后约 46% 的个体聚集到相对湿度 98% 的盒子，12 h 后约 97%，相对湿度 ≤75% 时生存率明显低于 98%；水淹半致死时间 LT50 为 11.1 h（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes formosanus has an optimum of 25–30 °C, a lower lethal temperature of −3 °C, an upper lethal temperature of 39–41 °C and a threshold for activity of 13–17 °C; the freezing lethal temperature of workers is −13.9 °C (Rust et al., 1997). At 26 °C about 46% of individuals had gathered in a box at 98% RH after 1 h and about 97% after 12 h, survival at ≤75% RH was clearly lower than at 98%, and the median lethal time under submersion was 11.1 h.",
+     "text_es": "Coptotermes formosanus tiene un óptimo de 25–30 °C, una temperatura letal inferior de −3 °C, una superior de 39–41 °C y un umbral de actividad de 13–17 °C; la temperatura letal por congelación de las obreras es −13,9 °C (Rust et al., 1997). A 26 °C, cerca del 46 % de los individuos se había reunido en una caja al 98 % de HR tras 1 h y cerca del 97 % tras 12 h, la supervivencia a ≤75 % de HR fue claramente menor que al 98 %, y el tiempo letal medio por inmersión fue de 11,1 h.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "台湾乳白蚁（Coptotermes formosanus）在中国各省的分飞时间在 18:20~22:00，一般集中在 19:00~21:00；广东危害电缆的主要白蚁种类即本种（黄海波等，2008），2001 年肇庆供电局 110 kV 电缆 1940 m 的外护套大面积蛀蚀、露出波纹铝护套，直接经济损失 100 多万元。该种危害园林树木时较为隐蔽，被害树木外观大多正常，在较粗树干中下部作「树心巢」、在树根部作「根包巢」，有时以树皮作掩护不筑明显蚁路，主要危害樟树、刺槐、枫杨、法国梧桐和榕树，兵蚁分泌的乳汁可快速识别。",
+     "text_en": "Swarming of Coptotermes formosanus in the Chinese provinces takes place between 18:20 and 22:00 and usually concentrates between 19:00 and 21:00; this is the main termite attacking cables in Guangdong (Huang Haibo et al., 2008), and in 2001 the sheath of a 1,940 m, 110 kV cable of the Zhaoqing power bureau was extensively eaten away, exposing the corrugated aluminium sheath and causing direct losses of more than one million yuan. Damage to ornamental trees is cryptic, the affected trees mostly looking normal: the termite builds a heartwood nest in the lower middle trunk and a root-collar nest at the base, sometimes uses bark as cover without building obvious galleries, attacks chiefly camphor, black locust, Chinese wingnut, London plane and banyan, and its soldiers are quickly recognised by the milky secretion.",
+     "text_es": "La enjambrazón de Coptotermes formosanus en las provincias chinas ocurre entre las 18:20 y las 22:00 y suele concentrarse entre las 19:00 y las 21:00; es la principal termita que ataca cables en Guangdong (Huang Haibo et al., 2008), y en 2001 la envoltura de un cable de 1.940 m y 110 kV de la compañía eléctrica de Zhaoqing fue consumida en gran parte, dejando al descubierto la funda ondulada de aluminio y causando pérdidas directas de más de un millón de yuanes. El daño a los árboles ornamentales es críptico y los árboles afectados parecen normales: construye un nido en el duramen de la parte baja del tronco y otro en la base de la raíz, a veces usa la corteza como cobertura sin construir galerías visibles, ataca sobre todo alcanfor, falsa acacia, nogal chino, plátano de sombra y baniano, y sus soldados se reconocen por la secreción lechosa.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "苗圃和新建园林可松土 15 cm 后用 20% 氰戊菊酯乳油 1:100 倍液、40% 毒死蜱乳油 1:40 倍液、20% 吡虫啉 1:200 倍液或 10% 氯氰菊酯 1:100 倍液淋浇表土，条状带用药 5 L/m²、大面积 3 L/m²；新建花坛防其筑巢可用 1% 毒死蜱药液喷淋底部及四周，花坛土用 0.05%~0.1% 毒死蜱处理、30 L/m²。黄珍友与张业光（1991）用非洲印楝对台湾乳白蚁做室内抗蛀测定，木材、皮质、种核均含不同程度的致死物质，皮质与种核未被蛀蚀，白蚁死亡率 100%；林树青（1993）以雷公藤、闹羊花、博落回等加巢粉制成「中草药诱饵剂」，引诱力强、取食量大，适用于台湾乳白蚁和黑翅土白蚁。用含氨苄青霉素抗性基因和 GFP 基因的重组质粒转化大肠杆菌后感染工蚁，进食 1 天后 42% 个体的肠道含重组菌，改用阴沟肠杆菌作载体可在肠道存在 11 周并建立稳固群落。",
+     "text_en": "Nursery and newly planted sites can be loosened to 15 cm and drenched with 20% fenvalerate EC at 1:100, 40% chlorpyrifos EC at 1:40, 20% imidacloprid at 1:200 or 10% cypermethrin at 1:100, using 5 L/m² in strips and 3 L/m² over large areas; new flower beds can be protected against nesting by spraying the bottom and sides with 1% chlorpyrifos and treating the soil with 0.05%–0.1% chlorpyrifos at 30 L/m². Huang Zhenyou and Zhang Yeguang (1991) tested African neem against the termite in the laboratory: wood, bark and seed kernel all contained lethal substances to different degrees, bark and kernel were not eaten, and mortality reached 100%; Lin Shuqing (1993) compounded Tripterygium, Rhododendron molle and Macleaya with nest powder into a herbal bait that is strongly attractive and heavily eaten and works against Coptotermes formosanus and Odontotermes formosanus. When workers were infected with Escherichia coli transformed by a plasmid carrying an ampicillin-resistance gene and GFP, 42% of individuals harboured the recombinant strain one day after feeding, and switching to Enterobacter cloacae as the carrier allowed the strain to persist for 11 weeks and establish a stable community.",
+     "text_es": "Los viveros y las plantaciones nuevas pueden mullirse hasta 15 cm y regarse con fenvalerato 20 % EC a 1:100, clorpirifos 40 % EC a 1:40, imidacloprid 20 % a 1:200 o cipermetrina 10 % a 1:100, con 5 L/m² en franjas y 3 L/m² en superficies grandes; los parterres nuevos pueden protegerse contra la nidificación rociando el fondo y los lados con clorpirifos al 1 % y tratando la tierra con clorpirifos al 0,05 %–0,1 % a 30 L/m². Huang Zhenyou y Zhang Yeguang (1991) probaron el nim africano en laboratorio: la madera, la corteza y la semilla contenían sustancias letales en distinto grado, la corteza y la semilla no fueron consumidas y la mortalidad llegó al 100 %; Lin Shuqing (1993) compuso con Tripterygium, Rhododendron molle y Macleaya, más polvo de nido, un cebo herbal muy atrayente y muy consumido que actúa contra Coptotermes formosanus y Odontotermes formosanus. Al infectar obreras con Escherichia coli transformada por un plásmido con un gen de resistencia a ampicilina y GFP, el 42 % de los individuos albergaba la cepa recombinante un día después de alimentarse, y al usar Enterobacter cloacae como vector la cepa persistió 11 semanas y estableció una comunidad estable.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Mori（1987）的研究，台湾乳白蚁（Coptotermes formosanus）可能在 400 年前被传入日本，因而有时间扩散到城市居住区以外并成为归化种，现在认为台湾和华南是其源栖息地；Gay（1967、1969）报道该种在美国路易斯安那州 5 个地点、得克萨斯州 1 个地点和北卡罗来纳州 1 个地点（后者仅有翅成虫）被发现，随后 40 年间从路易斯安那州和得克萨斯州扩散到阿拉巴马、加利福尼亚、佛罗里达、乔治亚、密西西比、北卡罗来纳、南卡罗来纳和田纳西 8 个州。Krishna 等（2013）把它列为危害最严重的入侵白蚁之一，Lowe 等（2000）将其列入「100 种最可怕入侵物种」；该种曾称家白蚁。",
+     "text_en": "Citing Mori (1987), Cheng and Yang (2014) notes that Coptotermes formosanus may have been introduced into Japan about 400 years ago, giving it time to spread beyond urban areas and become naturalised, and that Taiwan and southern China are now regarded as its source habitat; Gay (1967, 1969) recorded it at five sites in Louisiana, one in Texas and one in North Carolina (alates only), and over the following 40 years it spread from Louisiana and Texas into Alabama, California, Florida, Georgia, Mississippi, North Carolina, South Carolina and Tennessee, eight states in all. Krishna et al. (2013) list it among the most damaging invasive termites and Lowe et al. (2000) include it among the 100 of the world's worst invasive alien species; it was formerly called 家白蚁.",
+     "text_es": "Citando a Mori (1987), Cheng y Yang (2014) señala que Coptotermes formosanus pudo ser introducida en Japón hace unos 400 años, lo que le dio tiempo para extenderse fuera de las zonas urbanas y naturalizarse, y que hoy se considera que Taiwán y el sur de China son su hábitat de origen; Gay (1967, 1969) la registró en cinco localidades de Luisiana, una de Texas y una de Carolina del Norte (solo alados), y en los 40 años siguientes se extendió desde Luisiana y Texas a Alabama, California, Florida, Georgia, Misisipi, Carolina del Norte, Carolina del Sur y Tennessee, ocho estados en total. Krishna et al. (2013) la incluyen entre las termitas invasoras más dañinas y Lowe et al. (2000) entre las 100 especies exóticas invasoras más peligrosas del mundo; antes se denominaba 家白蚁.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -99,5 +254,18 @@
    "citation": "Bourguignon, T.; Lo, N.; Šobotník, J.; Sillam-Dussès, D.; Roisin, Y.; Evans, T. A. 2016. Oceanic dispersal, vicariance and human introduction shaped the modern distribution of the termites Reticulitermes, Heterotermes and Coptotermes. Proceedings of the Royal Society B.",
    "url": "https://doi.org/10.1098/rspb.2016.0179"
   }
+ ],
+ "originals": [
+  "Yanagawa A, Shimizu S. Noma K, et al. 2009a. Classification and distribution of antennal sensilla of the termite Coptotermes formosanus (Isoptera: Rhinotermitidae). Sociobiology, 54(2): 327-349",
+  "Yanagawa A, Yokohari F, Shimizu S. 2009b. The role of antennae in removing entomopathogenic fungi from cuticle of the termite, Coptotermes formosanus. Journal of Insect Science, 9(6): 1-9",
+  "崔丽丽.2007.台湾乳白蚁纤维素酶的特性研究.广州：中山大学硕士学位论文",
+  "Nakajima H, Hongoh Y, Usami R, et al. 2005. Spatial distribution of bacterial phylotypes in the gut of the termite Reticulitermes speratus and the bacterial community colonizing the gut epithelium. FEMS Microbiology Ecology, 54: 247-255；Nakajima H, Hongoh Y, Noda S, et al. 2006. Phylogenetic and morphological diversity of Bacteroidales members associated with the gut wall of termites. Bioscience, Biotechnology, and Biochemistry, 70(1): 211-218",
+  "Dong S L, Mao L, Henderson G. 2009. Physical contact between soldier and worker is essential in soldier self-regulation of Coptotermes formosanus (Isoptera, Rhinotermitidae).",
+  "Tarver M R, Florane C B, Zhang D H, et al. 2012. Methoprene and temperature effects on caste differentiation and protein composition in the Formosan subterranean termite, Coptotermes formosanus. Journal of Insect Science, 1218): 1-13",
+  "Henderson 1998",
+  "Rust M K, Paine E O, Reicrson D A. 1997. Evaluation of freezing to control wood-destroying insects (Isoptera, Coleoptcra). Household and Structural Insects, 90(5): 1215-1221",
+  "黄海波，何向阳，张世军.2008.埋地电缆受白蚁为害的原因及其防治方法.广东电力,21(7): 12-15",
+  "林树青 1993",
+  "Mori H, 1987. The Formosan subterranean termite in Japan: distribution, damage, and current and potential control measures/ZTamashiro M, Su N Y. Biology and control of the Formosan subterranean termite. Honolulu: Research Extension Series 083."
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的界定与分布",
@@ -23,6 +23,21 @@
    ],
    "heading_en": "Definition and distribution of the genus",
    "heading_es": "Delimitación y distribución del género"
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Constantino（1991）的研究，无名白蚁属（Ereymatermes）含 3 种，产于新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Constantino (1991) cited in that book, Ereymatermes is a Neotropical genus containing three species (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Constantino (1991) citado en esa obra, Ereymatermes es un género neotropical que comprende tres especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,13 @@
    "id": "S0098",
    "citation": "Cancello E. M., Cuezzo C. A new species of Ereymatermes Constantino (Isoptera, Termitidae, Nasutitermitinae) from the northeastern Atlantic Forest, Brazil. Papéis Avulsos de Zoologia 47(23): 283–288, 2007.",
    "url": "https://revistas.usp.br/paz/article/view/33691"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Constantino 1991"
  ]
 }

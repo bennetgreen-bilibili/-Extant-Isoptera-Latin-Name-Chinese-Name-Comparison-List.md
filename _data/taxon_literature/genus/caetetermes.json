@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属征、近缘属与已知种数",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "新热带区的林白蚁属（Caetetermes）只有一个种，1981 年由 Fontes 建立（程冬保、杨兆芬 2014）。",
+     "text_en": "Caetetermes was named by Fontes in 1981 and is a monotypic genus of the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Caetetermes fue nombrado por Fontes en 1981 y es un género monotípico de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0470",
    "citation": "Scheffrahn, R. H. 2022. Caetetermes fontesi, a new nasutiform termite (Isoptera: Termitidae: Nasutitermitinae) from French Guiana. Zootaxa 5219(6): 593–600. https://doi.org/10.11646/zootaxa.5219.6.6",
    "doi": "10.11646/zootaxa.5219.6.6"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

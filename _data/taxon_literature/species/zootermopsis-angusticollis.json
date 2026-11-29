@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "群体大小与社会性免疫",
@@ -53,6 +53,91 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道酵母与产乙酸代谢",
+   "heading_en": "Gut yeasts and acetogenic metabolism",
+   "heading_es": "Levaduras intestinales y metabolismo acetógeno",
+   "paragraphs": [
+    {
+     "text": "狭颈动白蚁（Zootermopsis angusticollis）与栗色新白蚁（Neotermes castaneus）肠道内含 1×10⁷~5×10⁸ 个降解木聚糖的酵母细胞，分离出的酵母分属假丝酵母属、隐球酵母属、德巴利氏酵母属、毕赤酵母属和孢子丝菌属（程冬保、杨兆芬 2014）。",
+     "text_en": "The gut of Zootermopsis angusticollis and Neotermes castaneus holds 1 × 10⁷–5 × 10⁸ xylan-degrading yeast cells, and the yeasts isolated belong to Candida, Cryptococcus, Debaryomyces, Pichia and Sporothrix (Cheng & Yang 2014).",
+     "text_es": "El intestino de Zootermopsis angusticollis y Neotermes castaneus alberga de 1 × 10⁷ a 5 × 10⁸ células de levadura degradadoras de xilano, y las levaduras aisladas pertenecen a Candida, Cryptococcus, Debaryomyces, Pichia y Sporothrix (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "短链脂肪酸中乙酸的占比在该种为 94 mol%，北美散白蚁（Reticulitermes flavipes）99 mol%、沃克象白蚁（Nasutitermes walkeri）93 mol%、近明大白蚁（Macrotermes subhyalinus）98 mol%；四个种的同肠代谢都定向生成乙酸。",
+     "text_en": "Acetate accounts for 94 mol% of the short-chain fatty acids in this species, against 99 mol% in Reticulitermes flavipes, 93 mol% in Nasutitermes walkeri and 98 mol% in Macrotermes subhyalinus, the hindgut metabolism of all four being directed towards acetate.",
+     "text_es": "El acetato representa el 94 mol% de los ácidos grasos de cadena corta en esta especie, frente al 99 mol% de Reticulitermes flavipes, el 93 mol% de Nasutitermes walkeri y el 98 mol% de Macrotermes subhyalinus, con el metabolismo del intestino posterior de las cuatro dirigido hacia el acetato.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种后肠有 7 种共生鞭毛虫，多于台湾乳白蚁（Coptotermes formosanus）的 3 种，少于栖北散白蚁（Reticulitermes speratus）的至少 11 种；其产甲烷菌只与体型小的原白蚁毛滴虫结合，不与大型产氢鞭毛虫结合，而球形披发虫（Trichonympha sphaerica）去除细菌后仍能降解纤维素。",
+     "text_en": "The hindgut of this species holds seven symbiotic flagellates, more than the three of Coptotermes formosanus and fewer than the at least eleven of Reticulitermes speratus; its methanogens associate only with the small trichomonadids and not with the large hydrogen-producing flagellates, while Trichonympha sphaerica degrades cellulose even after its bacteria are removed.",
+     "text_es": "El intestino posterior de esta especie alberga siete flagelados simbiontes, más que los tres de Coptotermes formosanus y menos que los al menos once de Reticulitermes speratus; sus metanógenos se asocian solo con los tricomonádidos pequeños y no con los grandes flagelados productores de hidrógeno, mientras que Trichonympha sphaerica degrada la celulosa incluso tras eliminar sus bacterias.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "补充型繁殖蚁的形成与分飞",
+   "heading_en": "Formation of replacement reproductives and swarming",
+   "heading_es": "Formación de reproductores de sustitución y enjambrazón",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》的饲养观察，把狭颈动白蚁（Zootermopsis angusticollis）的幼蚁取出原巢后 3~4 周，群内开始分化补充型繁殖蚁，10 周后它们发育成蚁王、蚁后并重新抑制其他品级的分化。",
+     "text_en": "In the rearing observations reported in Cheng and Yang (2014), replacement reproductives begin to differentiate 3–4 weeks after the young of Zootermopsis angusticollis are removed from their nest, and after 10 weeks they have become king and queen and again suppress differentiation of the other castes.",
+     "text_es": "En las observaciones de cría recogidas en Cheng y Yang (2014), los reproductores de sustitución empiezan a diferenciarse 3–4 semanas después de retirar las crías de su nido en Zootermopsis angusticollis, y a las 10 semanas ya son rey y reina y vuelven a suprimir la diferenciación de las demás castas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种有翅成虫可飞行 320 m，飞行高度达 15.2 m，这两个量度是《白蚁学》比较低等白蚁扩散距离时使用的数值。",
+     "text_en": "Alates of the species fly up to 320 m and reach a height of 15.2 m, the two figures Cheng and Yang (2014) uses when comparing dispersal distances among lower termites.",
+     "text_es": "Los alados de la especie vuelan hasta 320 m y alcanzan 15,2 m de altura, las dos cifras que Cheng y Yang (2014) emplea al comparar distancias de dispersión entre termitas inferiores.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "孤雌生殖、群体类型与旧称",
+   "heading_en": "Parthenogenesis, colony types and former names",
+   "heading_es": "Partenogénesis, tipos de colonia y nombres anteriores",
+   "paragraphs": [
+    {
+     "text": "据 Light（1944）的工作，孤雌生殖最早在狭颈动白蚁（Zootermopsis angusticollis）中得到证实，这一记录是白蚁无性繁殖研究的起点之一。",
+     "text_en": "Citing Light (1944), Cheng and Yang (2014) records that parthenogenesis was first demonstrated in Zootermopsis angusticollis, a record that stands at the origin of research on asexual reproduction in termites.",
+     "text_es": "Citando a Light (1944), Cheng y Yang (2014) registra que la partenogénesis se demostró por primera vez en Zootermopsis angusticollis, un registro que está en el origen de la investigación sobre la reproducción asexual en termitas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "加州北部 9 个狭颈动白蚁（Zootermopsis angusticollis）群体中，简单群体 4 个、扩大群体 2 个、融合群体 3 个；内华达动白蚁（Zootermopsis nevadensis）亚种 nuttingi 的 9 个群体则全部为扩大群体，两者在群体结构上差别明显。",
+     "text_en": "Of nine colonies of Zootermopsis angusticollis in northern California, four were simple, two extended and three fused, whereas all nine colonies of the subspecies nuttingi of Zootermopsis nevadensis were extended, a clear difference in colony structure.",
+     "text_es": "De nueve colonias de Zootermopsis angusticollis en el norte de California, cuatro eran simples, dos extendidas y tres fusionadas, mientras que las nueve colonias de la subespecie nuttingi de Zootermopsis nevadensis eran todas extendidas, clara diferencia en la estructura de las colonias.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》还记下两个旧称，狭颈动白蚁（Zootermopsis angusticollis）也称太平洋古白蚁、细腰湿木白蚁；食物方面，Cook 和 Scott（1933）发现只喂纯纤维素造成蛋白质不足时同类相食激烈，补足酪蛋白后几乎不再发生。",
+     "text_en": "The book also records two former names, Zootermopsis angusticollis having been called the Pacific damp-wood termite and the slender-waisted damp-wood termite; as to food, Cook and Scott (1933) found that a pure-cellulose diet causing protein deficiency led to heavy cannibalism, which almost ceased once enough casein was added.",
+     "text_es": "La obra recoge además dos nombres anteriores, pues Zootermopsis angusticollis también se ha llamado termita de madera húmeda del Pacífico y termita de madera húmeda de cintura fina; en cuanto al alimento, Cook y Scott (1933) hallaron que una dieta de celulosa pura que provocaba déficit proteico desencadenaba un canibalismo intenso, que casi cesaba al añadir suficiente caseína.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -69,6 +154,14 @@
    "id": "S0374",
    "citation": "Rosengaus, R. B.; Traniello, J. F. A. 1993. Disease risk as a cost of outbreeding in the termite Zootermopsis angusticollis. Proceedings of the National Academy of Sciences.",
    "url": "https://doi.org/10.1073/pnas.90.14.6641"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Light S F. 1944. Parthenogenesis in termites of the genus Zootermopsis.",
+  "Scott 1933"
  ]
 }

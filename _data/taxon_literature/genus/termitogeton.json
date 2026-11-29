@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "形态与分布",
+   "heading_en": "Morphology and distribution",
+   "heading_es": "Morfología y distribución",
+   "paragraphs": [
+    {
+     "text": "寡脉白蚁亚科只有寡脉白蚁属（Termitogeton）1 属，仅产于东洋区；该属头扁平、略呈三角形，头后缘弯曲，前胸背板前缘有中突；属下 2 种，均产于东洋区（程冬保、杨兆芬 2014）。",
+     "text_en": "The subfamily Termitogetoninae contains a single genus, Termitogeton, confined to the Oriental region; the head is flattened and roughly triangular with a curved posterior margin, and the anterior margin of the pronotum bears a median process; the genus contains two species, both Oriental (Cheng & Yang 2014).",
+     "text_es": "La subfamilia Termitogetoninae contiene un solo género, Termitogeton, restringido a la región oriental; la cabeza es aplanada y casi triangular, con el margen posterior curvo, y el margen anterior del pronoto presenta un proceso medio; el género contiene dos especies, ambas orientales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

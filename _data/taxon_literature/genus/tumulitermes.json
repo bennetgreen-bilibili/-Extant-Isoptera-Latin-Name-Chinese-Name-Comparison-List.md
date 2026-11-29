@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "冢白蚁属（Tumulitermes）为澳洲区特有，属下 17 种，1912 年经 Holmgren 命名并描述（程冬保、杨兆芬 2014）。",
+     "text_en": "Tumulitermes is an endemic Australian genus of only 17 species; according to the compilation by Cheng Dongbao and Yang Zhaofen (2014), Holmgren named it in 1912.",
+     "text_es": "Tumulitermes es un género endémico de Australia con solo 17 especies; según la recopilación de Cheng Dongbao y Yang Zhaofen (2014), Holmgren lo nombró en 1912.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "土壤搬运",
+   "heading_en": "Soil movement",
+   "heading_es": "Movimiento de suelo",
+   "paragraphs": [
+    {
+     "text": "据 Williams（1968）的估计，澳大利亚北部的筑垄白蚁每公顷将 6000 m³ 土壤带到地面，其中 1500 m³ 保留在地面、以每年 0.0125 mm 的速度累积，12000 年形成 15 cm 厚的土层，其余 4500 m³ 被冲蚀移走；参与筑垄的有挖掘冢白蚁（Tumulitermes pastinator）与三齿程草象白蚁（Nasutitermes triodiae；程冬保、杨兆芬 2014）。",
+     "text_en": "Citing an estimate by Williams (1968), Cheng and Yang (2014) reports that mound-building termites in northern Australia bring 6000 m³ of soil per hectare to the surface, of which 1500 m³ stays there and accumulates at 0.0125 mm per year, forming 15 cm of soil in 12,000 years, while the remaining 4500 m³ is eroded away; the builders include 挖掘冢白蚁 (Tumulitermes pastinator) and 三齿程草象白蚁 (Nasutitermes triodiae).",
+     "text_es": "Citando una estimación de Williams (1968), Cheng y Yang (2014) refiere que las termitas constructoras del norte de Australia llevan 6000 m³ de suelo por hectárea a la superficie, de los cuales 1500 m³ permanecen allí y se acumulan a 0,0125 mm por año, formando 15 cm de suelo en 12 000 años, mientras los 4500 m³ restantes se erosionan; entre los constructores figuran 挖掘冢白蚁 (Tumulitermes pastinator) y 三齿程草象白蚁 (Nasutitermes triodiae).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Williams MAJ. 1968. Termites and soil development near Brock's Creek, Northern Territory. Australian Journal of Science, 31: 153- 154"
+ ]
+}

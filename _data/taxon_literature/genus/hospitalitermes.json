@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "觅食纵队的品级分化与性别二型",
@@ -31,6 +31,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "据 Holmgren（1912）的研究，须白蚁属（Hospitalitermes）现含 35 种，其中 4 种见于中国，属名即出自这一工作（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Holmgren's (1912) work, Cheng and Yang (2014) records that Hospitalitermes contains 35 species, four of them in China, the genus name coming from that paper.",
+     "text_es": "Citando el trabajo de Holmgren (1912), Cheng y Yang (2014) registra que Hospitalitermes contiene 35 especies, cuatro de ellas en China, y que el nombre genérico procede de ese trabajo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食性",
+   "heading_en": "Diet",
+   "heading_es": "Dieta",
+   "paragraphs": [
+    {
+     "text": "据东南亚的观察，须白蚁属（Hospitalitermes）在林中露天觅食，工蚁从树干和树冠采集地衣而不取食树木本身，所采地衣的含氮量是树木含氮量的 10~60 倍（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing observations in Southeast Asia, Cheng and Yang (2014) records that Hospitalitermes forages in the open in forest, workers collecting lichens from trunks and crowns rather than feeding on the trees themselves, and that the lichens gathered contain 10–60 times as much nitrogen as the trees.",
+     "text_es": "Citando observaciones del sudeste asiático, Cheng y Yang (2014) registra que Hospitalitermes forrajea al descubierto en el bosque, con obreras que recogen líquenes de troncos y copas en lugar de alimentarse de los árboles, y que los líquenes recolectados contienen entre 10 y 60 veces más nitrógeno que los árboles.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +68,13 @@
    "id": "S0380",
    "citation": "Miura, T.; Roisin, Y.; Matsumoto, T. 1998. Developmental pathways and polyethism of neuter castes in the processional nasute termite Hospitalitermes medioflavus (Isoptera: Termitidae). Zoological Science.",
    "url": "https://doi.org/10.2108/zsj.15.843"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Holmgren N. 1912. Termitenstudien III. Systematik der Termiten. Die Familien Metatermitidac."
  ]
 }

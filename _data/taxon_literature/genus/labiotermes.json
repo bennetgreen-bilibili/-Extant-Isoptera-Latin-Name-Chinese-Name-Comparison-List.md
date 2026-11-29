@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属级修订与肠道共生体",
@@ -23,6 +23,21 @@
      "text_es": "Según el resumen, Marynowska et al. (2023) aplicaron un enfoque multiómico a nivel de holobionte a <i>Labiotermes labralis</i> y hallaron que las bacterias intestinales estaban dominadas por Firmicutes, que disminuían gradualmente hacia los segmentos posteriores mientras aumentaban Bacteroidetes, Proteobacteria y Verrucomicrobia; la microbiota intestinal expresaba una alta diversidad de enzimas activas sobre carbohidratos que degradan celulosa y hemicelulosas, y las celulasas propias del hospedero difieren en origen filogenético y estructura."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "厚唇白蚁属（Labiotermes）共 10 种，全部产自新热带区，属名来自拉丁语「唇」，1912 年由 Holmgren 建立（程冬保、杨兆芬 2014）。",
+     "text_en": "Labiotermes was named by Holmgren in 1912 from the Latin word for lip; Cheng and Yang (2014) counts 10 species, all Neotropical.",
+     "text_es": "Labiotermes fue nombrado por Holmgren en 1912 a partir del latín «labio»; Cheng y Yang (2014) contabiliza 10 especies, todas neotropicales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +50,11 @@
    "id": "S0209",
    "citation": "Marynowska, M., Sillam-Dussès, D., Untereiner, B., Klimek, D., Goux, X., Gawron, P., Roisin, Y., Delfosse, P. & Całusińska, M. (2023). A holobiont approach towards polysaccharide degradation by the highly compartmentalised gut system of the soil-feeding higher termite Labiotermes labralis. BMC Genomics, 24.",
    "doi": "10.1186/s12864-023-09224-5"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

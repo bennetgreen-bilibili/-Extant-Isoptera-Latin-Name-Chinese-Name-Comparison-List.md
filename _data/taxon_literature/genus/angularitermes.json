@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "兵蚁检索表与六个种",
@@ -15,6 +15,21 @@
      "text_es": "Según Carrijo et al. (2011), la clave de identificación basada en los soldados de <i>Angularitermes</i> abarca las cinco especies descritas previamente, <i>Angularitermes clypeatus</i>, <i>Angularitermes nasutissimus</i>, <i>Angularitermes orestes</i>, <i>Angularitermes pinocchio</i> y <i>Angularitermes tiguassu</i>, junto con <i>Angularitermes coninasus</i>, descrita en el mismo estudio: seis especies en total. La clave se basa en caracteres de la casta de soldados y se acompaña de ilustraciones de los soldados (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Emerson（1925）的研究，棱角白蚁属（Angularitermes）局限于新热带区，未见其他区的记录（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Emerson (1925) cited in that book, Angularitermes is a genus confined to the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Emerson (1925) citado en esa obra, Angularitermes es un género confinado a la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,13 @@
    "id": "S0327",
    "citation": "Carrijo, T. F.; Rocha, M. M.; Cuezzo, C.; Cancello, E. M. 2011. Key to the soldiers of Angularitermes Emerson with a new species from Brazilian Amazonia (Isoptera: Termitidae: Nasutitermitinae). Zootaxa 2967.",
    "url": "https://doi.org/10.11646/zootaxa.2967.1.6"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Emerson 1925"
  ]
 }

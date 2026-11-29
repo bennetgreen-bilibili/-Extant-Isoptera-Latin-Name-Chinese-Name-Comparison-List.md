@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "甲烷释放比例",
+   "heading_en": "Share of carbon released as methane",
+   "heading_es": "Proporción de carbono liberada como metano",
+   "paragraphs": [
+    {
+     "text": "树栖原方白蚁（Procubitermes arboricola）以甲烷形式产生 5%~6% 的碳释放，即其碳代谢中有这一比例的碳经产甲烷途径排出（程冬保、杨兆芬 2014）。",
+     "text_en": "Procubitermes arboricola releases 5 %–6 % of its carbon as methane, so that this share of its carbon metabolism leaves through the methanogenic pathway (Cheng & Yang 2014).",
+     "text_es": "Procubitermes arboricola libera un 5 %–6 % de su carbono en forma de metano, de modo que esa proporción de su metabolismo del carbono sale por la vía metanogénica (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "名称与归属",
+   "heading_en": "Name and placement",
+   "heading_es": "Nombre y adscripción",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》对原方白蚁属的记述，树栖原方白蚁（Procubitermes arboricola）属原方白蚁属（Procubitermes），种加词意为栖息于树上，中文正名据此写作树栖原方白蚁。",
+     "text_en": "In Cheng and Yang (2014)'s account of Procubitermes, Procubitermes arboricola belongs to Procubitermes; its epithet means dwelling on trees, which the Chinese name renders.",
+     "text_es": "En el tratamiento de Procubitermes de Cheng y Yang (2014), Procubitermes arboricola pertenece a Procubitermes; su epíteto significa que vive en los árboles, lo que recoge el nombre chino.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

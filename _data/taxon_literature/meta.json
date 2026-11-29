@@ -32,24 +32,12 @@
  "updated": "2026-11-26",
  "last_batch": {
   "date": "2026-11-26",
-  "round": "daily",
-  "pages": 374,
-  "batch_pages": 21,
-  "units": 20,
-  "chunks": 15,
-  "abstracts": 5,
+  "round": "book",
+  "pages": 602,
+  "batch_pages": 378,
+  "units": 22,
   "sources": [
-   "S0462",
-   "S0479",
-   "S0480",
-   "S0494",
-   "S0495",
-   "S0496",
-   "S0497",
-   "S0498",
-   "S0499",
-   "S0501",
-   "S0502"
+   "S0001"
   ]
  },
  "languages": [

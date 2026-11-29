@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "薄喙白蚁属（Leptomyxotermes）由 Sands 于 1965 年建立，属名由希腊语「薄」的 lepto- 与「喷口」的 myxa 组成；因薄嘴白蚁属（Tenuirostritermes）已用相近的中文名，该属称薄喙白蚁属，《白蚁学》统计 1 种，产于非洲区。",
+     "text_en": "Leptomyxotermes was named by Sands in 1965, joining the Greek lepto-, thin, with myxa, nozzle; because the genus Tenuirostritermes already carries the Chinese name meaning thin snout, this genus is the thin beak termite in Chinese. It contains 1 species in the Afrotropical region (Cheng & Yang 2014).",
+     "text_es": "Leptomyxotermes fue nombrado por Sands en 1965, uniendo el griego lepto-, «delgado», con myxa, «boquilla»; como el género Tenuirostritermes ya lleva el nombre chino de hocico fino, este género recibe en chino el de pico fino. Contiene 1 especie de la región afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

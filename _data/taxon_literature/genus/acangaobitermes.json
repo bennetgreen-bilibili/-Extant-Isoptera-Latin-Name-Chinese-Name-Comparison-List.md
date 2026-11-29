@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Cancello 与 Cuezzo 在 2011 年建立漏斗白蚁属（Acangaobitermes），该属只有 1 种，产自巴西的新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Acangaobitermes was established by Cancello and Cuezzo in 2011 and is a monotypic genus of the Brazilian Neotropical region, with one species (Cheng & Yang 2014).",
+     "text_es": "Acangaobitermes fue establecido por Cancello y Cuezzo en 2011 y es un género monotípico de la región neotropical brasileña, con una sola especie (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

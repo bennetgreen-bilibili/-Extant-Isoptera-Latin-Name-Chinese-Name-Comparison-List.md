@@ -1,0 +1,34 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与形态",
+   "heading_en": "Taxonomy and morphology",
+   "heading_es": "Taxonomía y morfología",
+   "paragraphs": [
+    {
+     "text": "方白蚁亚科（<i>Cubitermitinae</i>）工蚁肠道的 P3 区有支囊或盲囊；该亚科只分布于非洲区与马达加斯加区（程冬保、杨兆芬 2014）。",
+     "text_en": "The P3 region of the worker gut in <i>Cubitermitinae</i> bears a diverticulum or caecum; the subfamily is confined to the Afrotropical and Malagasy regions (Cheng & Yang 2014).",
+     "text_es": "La región P3 del intestino de las obreras de <i>Cubitermitinae</i> presenta un divertículo o ciego; la subfamilia se limita a las regiones afrotropical y malgache (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "方白蚁属（<i>Cubitermes</i>）进化支是真正的食土白蚁，按 Donovan 的划分属第 IV 摄食组，其肠道区室化最为复杂，具几个连续的后肠膨大区，彼此以括约肌或肠瓣隔开。",
+     "text_en": "The <i>Cubitermes</i> clade comprises true soil feeders of Donovan's group IV, with the most complex gut compartmentalisation of any termite: several successive hindgut dilations separated by sphincters or intestinal valves.",
+     "text_es": "El clado <i>Cubitermes</i> agrupa a los verdaderos humívoros del grupo IV de Donovan, con la compartimentación intestinal más compleja de todas las termitas: varias dilataciones sucesivas del intestino posterior separadas por esfínteres o válvulas intestinales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

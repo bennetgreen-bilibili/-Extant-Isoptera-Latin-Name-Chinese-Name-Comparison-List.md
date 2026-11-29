@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Emerson（1960）的研究，非锥白蚁属（Afrosubulitermes）在发表时就只包含 1 个种，且仅见于非洲区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Emerson (1960) cited in that book, Afrosubulitermes contained a single species when it was named and occurs in the Afrotropical region (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Emerson (1960) citado en esa obra, Afrosubulitermes contenía una sola especie al ser nombrado y se encuentra en la región afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Emerson 1960"
+ ]
+}

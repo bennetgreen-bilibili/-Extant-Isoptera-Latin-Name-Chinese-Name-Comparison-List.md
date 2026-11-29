@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Constantino 1990 年建立的魔白蚁属（Anhangatermes）只有 1 种，为新热带区所特有（程冬保、杨兆芬 2014）。",
+     "text_en": "Anhangatermes was named by Constantino in 1990 and is a monotypic genus of the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Anhangatermes fue nombrado por Constantino en 1990 y es un género monotípico de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

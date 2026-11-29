@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属级修订与异名整理",
@@ -46,6 +46,21 @@
      "text_es": "Según el resumen, el estudio aportó una clave de soldados para los 11 géneros del grupo de soldados mandibulados, así como claves de especies para <i>Rhynchotermes</i>, <i>Curvitermes</i> y <i>Cyrilliotermes</i>."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Fontes 1985 年的著作里出现了壶头白蚁属（Cyrilliotermes），该属在新热带区记 4 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Cyrilliotermes is a Neotropical genus established by Fontes in 1985 and contains four species (Cheng & Yang 2014).",
+     "text_es": "Cyrilliotermes es un género neotropical establecido por Fontes en 1985 y comprende cuatro especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -58,6 +73,11 @@
    "id": "S0387",
    "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical Region (Isoptera, Termitidae). Revista Brasileira de Zoologia.",
    "url": "https://doi.org/10.1590/s0101-81751985000100002"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

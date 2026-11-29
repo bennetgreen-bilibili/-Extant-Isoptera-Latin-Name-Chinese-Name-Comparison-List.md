@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分飞方式",
+   "heading_en": "Swarming pattern",
+   "heading_es": "Patrón de enjambrazón",
+   "paragraphs": [
+    {
+     "text": "阿斯穆斯土白蚁（Odontotermes assmuthi）属一次性分飞种类，一个群体的有翅成虫在同一分飞时段集中离巢；《白蚁学》所记的产地为印度。",
+     "text_en": "Odontotermes assmuthi is a single-swarming species: the alates of a colony leave the nest within one swarming period, and Cheng and Yang (2014) gives India as its range.",
+     "text_es": "Odontotermes assmuthi es una especie de enjambrazón única: los alados de una colonia abandonan el nido en un solo período, y Cheng y Yang (2014) sitúa su distribución en la India.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类位置",
+   "heading_en": "Taxonomic placement",
+   "heading_es": "Posición taxonómica",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》对印度土白蚁的记述，阿斯穆斯土白蚁（Odontotermes assmuthi）置于土白蚁属（Odontotermes），与中国的黑翅土白蚁（Odontotermes formosanus）同属；这一属在亚洲多为培菌筑巢的种类，巢内建有菌圃。",
+     "text_en": "In Cheng and Yang (2014)'s account of Indian Odontotermes, Odontotermes assmuthi is placed in the genus Odontotermes, to which the Chinese Odontotermes formosanus also belongs; in Asia the species of this genus mostly cultivate fungus gardens inside their nests.",
+     "text_es": "En el tratamiento de los Odontotermes de la India, Odontotermes assmuthi se sitúa en el género Odontotermes, al que también pertenece Odontotermes formosanus en China; en Asia las especies de este género cultivan jardines de hongos en el nido (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

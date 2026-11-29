@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "后琥珀白蚁属（Postelectrotermes）含 17 种，分布于东洋区、非洲区与古北区（程冬保、杨兆芬 2014）。",
+     "text_en": "Postelectrotermes contains 17 species in the Oriental, Afrotropical and Palaearctic regions (Cheng & Yang 2014).",
+     "text_es": "Postelectrotermes contiene 17 especies en las regiones oriental, afrotropical y paleártica (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

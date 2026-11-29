@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "行进队列的兵蚁护卫",
+   "heading_en": "Soldier escort on the march",
+   "heading_es": "Escolta de soldados en la marcha",
+   "paragraphs": [
+    {
+     "text": "寄宿须白蚁（Hospitalitermes hospitalis）的工蚁在地面行进的路线两侧都有兵蚁保护，护卫贯穿整条队列（程冬保、杨兆芬 2014）。",
+     "text_en": "The workers of Hospitalitermes hospitalis marching over the ground are flanked on both sides of their route by soldiers, the escort running the length of the column (Cheng & Yang 2014).",
+     "text_es": "Las obreras de Hospitalitermes hospitalis que marchan por el suelo van flanqueadas a ambos lados de su ruta por soldados, con la escolta a lo largo de toda la columna (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

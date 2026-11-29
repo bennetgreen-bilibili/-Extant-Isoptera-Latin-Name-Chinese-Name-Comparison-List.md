@@ -1,0 +1,57 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "巢型与取食",
+   "heading_en": "Nest type and feeding",
+   "heading_es": "Tipo de nido y alimentación",
+   "paragraphs": [
+    {
+     "text": "短刀乳白蚁（Coptotermes acinaciformis）在昆士兰筑蚁丘，在澳大利亚其他地区则只筑地下巢，同一个种在不同气候区呈现两种巢型（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes acinaciformis builds mounds in Queensland but only subterranean nests elsewhere in Australia, so one species shows two nest types in different climatic regions (Cheng & Yang 2014).",
+     "text_es": "Coptotermes acinaciformis construye montículos en Queensland pero solo nidos subterráneos en el resto de Australia, de modo que una misma especie muestra dos tipos de nido en regiones climáticas distintas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "短刀乳白蚁（Coptotermes acinaciformis）不能消化木质素，其取食受树木纤维素与木质素比例的影响，比例高的木材更易被取食。",
+     "text_en": "Coptotermes acinaciformis cannot digest lignin, and its feeding depends on the cellulose-to-lignin ratio of the wood, timber with a higher ratio being preferred.",
+     "text_es": "Coptotermes acinaciformis no puede digerir la lignina y su alimentación depende de la relación celulosa/lignina de la madera, prefiriéndose la madera con una relación más alta.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新西兰的入侵与名称沿革",
+   "heading_en": "Invasion of New Zealand and nomenclatural history",
+   "heading_es": "Invasión de Nueva Zelanda e historia nomenclatural",
+   "paragraphs": [
+    {
+     "text": "新西兰只有 3 种白蚁，即布龙木白蚁、红头胄白蚁与 Stolotermes inopinus，曾受来自澳大利亚的短刀乳白蚁（Coptotermes acinaciformis）和大唇乳白蚁（Coptotermes frenchi）入侵，对这两种的灭治都比较成功（程冬保、杨兆芬 2014）。",
+     "text_en": "The country has only three termites — 布龙木白蚁, 红头胄白蚁 and Stolotermes inopinus — and was invaded from Australia by Coptotermes acinaciformis and Coptotermes frenchi, both of which were eradicated rather successfully (Cheng & Yang 2014).",
+     "text_es": "El país solo tiene tres termitas — 布龙木白蚁, 红头胄白蚁 y Stolotermes inopinus — y fue invadido desde Australia por Coptotermes acinaciformis y Coptotermes frenchi, ambas erradicadas con bastante éxito (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "短刀乳白蚁（Coptotermes acinaciformis）曾称澳刀乳白蚁，这一旧名见于早期的中文检疫与防治文献。",
+     "text_en": "Coptotermes acinaciformis was formerly called 澳刀乳白蚁, an older Chinese name found in early quarantine and control literature.",
+     "text_es": "Coptotermes acinaciformis se denominaba antes 澳刀乳白蚁, nombre antiguo que aparece en la primera literatura china de cuarentena y control.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

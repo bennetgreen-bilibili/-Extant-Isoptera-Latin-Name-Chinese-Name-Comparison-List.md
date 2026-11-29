@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "2420 m 的高海拔记录",
+   "heading_en": "A record at 2420 m",
+   "heading_es": "Un registro a 2420 m",
+   "paragraphs": [
+    {
+     "text": "肖若散白蚁（Reticulitermes affinis）的海拔记录为 2420 m，是已知海拔第二高的白蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Reticulitermes affinis reaches 2420 m, the second highest elevation known for any termite (Cheng & Yang 2014).",
+     "text_es": "Reticulitermes affinis alcanza los 2420 m, la segunda cota más alta conocida para una termita (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "属名与中文正名",
+   "heading_en": "Genus name and Chinese standard name",
+   "heading_es": "Nombre genérico y nombre chino estándar",
+   "paragraphs": [
+    {
+     "text": "肖若散白蚁（Reticulitermes affinis）归入散白蚁属（Reticulitermes），中文正名由属名「散」与种加词所示特征组合而成；《白蚁学》在讨论白蚁海拔上限时以这一数值 2420 m 与更高记录对照，用来说明散白蚁属可分布到山地高处。",
+     "text_en": "Reticulitermes affinis belongs to Reticulitermes, its Chinese name combining the genus name with the feature denoted by the epithet; discussing the upper altitudinal limit of termites, Cheng and Yang (2014) sets the figure of 2420 m against higher records to show that Reticulitermes extends into high mountain ground.",
+     "text_es": "Reticulitermes affinis pertenece a Reticulitermes, y su nombre chino combina el nombre genérico con el rasgo indicado por el epíteto; al tratar el límite altitudinal superior de las termitas, Cheng y Yang (2014) contrasta la cifra de 2420 m con registros más altos para mostrar que Reticulitermes llega a terrenos de montaña elevada.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

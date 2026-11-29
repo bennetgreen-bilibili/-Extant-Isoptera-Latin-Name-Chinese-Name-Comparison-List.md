@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "Emerson 于 1949 年建立平扭白蚁属（Planicapritermes），该属 2 种都产在新热带区，名称以拉丁语 plani-（平）加扭白蚁属（Capritermes）构成（程冬保、杨兆芬 2014）。",
+     "text_en": "Planicapritermes was named by Emerson in 1949, joining the Latin plani-, flat, with Capritermes; the genus contains 2 species in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Planicapritermes fue nombrado por Emerson en 1949, uniendo el latín plani-, «plano», con Capritermes; el género contiene 2 especies de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

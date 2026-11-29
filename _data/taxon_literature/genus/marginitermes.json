@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "澳大利亚的间断分布",
@@ -46,6 +46,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "边白蚁属（Marginitermes）仅有 2 种湿木白蚁：食刺边白蚁（Marginitermes cactiphagus）分布于新北区，哈伯德边白蚁（Marginitermes hubbardi）分布于新北区与新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Marginitermes contains only 2 species of dampwood termites: Marginitermes cactiphagus occurs in the Nearctic region and Marginitermes hubbardi in the Nearctic and Neotropical regions (Cheng & Yang 2014).",
+     "text_es": "Marginitermes contiene solo 2 especies de termitas de madera húmeda: Marginitermes cactiphagus se encuentra en la región neártica y Marginitermes hubbardi en las regiones neártica y neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -58,6 +73,11 @@
    "id": "S0357",
    "citation": "Myles, T. G. 1997. A second species of the drywood termite genus Marginitermes (Isoptera: Kalotermitidae). The Canadian Entomologist.",
    "url": "https://doi.org/10.4039/ent129757-4"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

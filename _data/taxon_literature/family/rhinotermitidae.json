@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "鼻白蚁科的拆分（2024）",
@@ -31,6 +31,152 @@
    ],
    "heading_en": "The split of Rhinotermitidae (2024)",
    "heading_es": "Escisión de Rhinotermitidae (2024)"
+  },
+  {
+   "heading": "头部与上颚",
+   "heading_en": "Head and mandibles",
+   "heading_es": "Cabeza y mandíbulas",
+   "paragraphs": [
+    {
+     "text": "鼻白蚁科（Rhinotermitidae）的后唇基被一条纵沟分为两部分，头顶中线复眼后方有囟，即额腺的开口（程冬保、杨兆芬 2014）。",
+     "text_en": "The postclypeus of Rhinotermitidae is divided into two parts by a longitudinal groove, and a fontanelle, the opening of the frontal gland, lies on the midline of the vertex behind the compound eyes (Cheng & Yang 2014).",
+     "text_es": "El posclípeo de Rhinotermitidae está dividido en dos partes por un surco longitudinal, y una fontanela, la abertura de la glándula frontal, se sitúa en la línea media del vértice, detrás de los ojos compuestos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科左上颚有 3 枚缘齿，右上颚第 1 缘齿基部有一枚小附齿；兵蚁前胸背板略小于头宽。",
+     "text_en": "The family has three marginal teeth on the left mandible and a small accessory tooth at the base of the first marginal tooth of the right mandible; the soldier pronotum is slightly narrower than the head.",
+     "text_es": "La familia tiene tres dientes marginales en la mandíbula izquierda y un pequeño diente accesorio en la base del primer diente marginal de la mandíbula derecha; el pronoto del soldado es algo más estrecho que la cabeza.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科兵蚁除上颚兵外还有「类象兵」：鼻白蚁属（Rhinotermes）、狭鼻白蚁属（Dolichorhinotermes）与尖鼻白蚁属（Acorhinotermes）的上唇延长成沟、末端可以开叉，体型小于上颚兵（Grassé 1949）。",
+     "text_en": "Besides mandibulate soldiers, the family has \"nasutoid\" soldiers: in Rhinotermes, Dolichorhinotermes and Acorhinotermes the labrum is prolonged into a grooved rostrum whose tip may fork, and the body is smaller than in mandibulate soldiers (Grassé 1949).",
+     "text_es": "Además de los soldados mandibulados, la familia presenta soldados «nasutoides»: en Rhinotermes, Dolichorhinotermes y Acorhinotermes el labro se prolonga en un rostro acanalado cuya punta puede bifurcarse, y el cuerpo es menor que el de los soldados mandibulados (Grassé 1949).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "额腺、腹板腺与背板腺",
+   "heading_en": "Frontal, sternal and tergal glands",
+   "heading_es": "Glándulas frontal, esternal y tergal",
+   "paragraphs": [
+    {
+     "text": "本科兵蚁额腺高度发达、额孔明显，分泌物遇空气后变稠，起粘附与防御作用；额腺体积在本科内部差异很大，是该科兵蚁防御方式分化的解剖基础（程冬保、杨兆芬 2014）。",
+     "text_en": "The soldier frontal gland of the family is highly developed with a conspicuous fontanelle, and its secretion thickens on contact with air, serving adhesion and defence; gland volume varies widely within the family and underlies the diversification of soldier defence (Cheng & Yang 2014).",
+     "text_es": "La glándula frontal del soldado de la familia está muy desarrollada y presenta una fontanela conspicua, y su secreción se espesa al contacto con el aire, con funciones de adhesión y defensa; el volumen de la glándula varía mucho dentro de la familia y constituye la base anatómica de la diversificación de la defensa del soldado (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科腹板腺出现巨大的胞外空间与格栅式外表皮，I 型与 II 型细胞位于腺体前部，后部分化出两种 III 型细胞，被认为是白蚁中最进化的类型；原鼻白蚁亚科（Prorhinotermitinae）只有单一 III 型细胞，被视为本科最原始的亚科（Quennedey & Deligne 1975）。",
+     "text_en": "The sternal gland of the family shows a large extracellular space and a grated cuticle, with type I and II cells in the anterior part and two kinds of type III cells differentiated posteriorly, and is regarded as the most advanced among termites; the subfamily Prorhinotermitinae has a single type of type III cell and is considered the most primitive subfamily (Quennedey & Deligne 1975).",
+     "text_es": "La glándula esternal de la familia muestra un gran espacio extracelular y una cutícula enrejada, con células de tipo I y II en la parte anterior y dos clases de células de tipo III diferenciadas en la posterior, y se considera la más avanzada entre las termitas; la subfamilia Prorhinotermitinae tiene un solo tipo de célula III y se considera la más primitiva (Quennedey & Deligne 1975).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科背板腺的分布因属而异：暗黑散白蚁（Reticulitermes lucifugus）雌雄均无，原鼻白蚁属（Prorhinotermes）雌雄均有，台湾乳白蚁（Coptotermes formosanus）仅雌性在第 9、10 背片具 2 个背板腺、雄性无。",
+     "text_en": "The distribution of tergal glands varies among genera: Reticulitermes lucifugus lacks them in both sexes, Prorhinotermes has them in both sexes, and Coptotermes formosanus has two on tergites 9–10 in the female only, none in the male.",
+     "text_es": "La distribución de las glándulas tergales varía entre géneros: Reticulitermes lucifugus carece de ellas en ambos sexos, Prorhinotermes las tiene en ambos, y Coptotermes formosanus presenta dos en los terguitos 9–10 solo en la hembra, ninguna en el macho.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化道",
+   "heading_en": "Alimentary canal",
+   "heading_es": "Tubo digestivo",
+   "paragraphs": [
+    {
+     "text": "乳白蚁属与散白蚁属（Reticulitermes）的消化道极为相似，嗉囊呈卵形，P1 有 6 条纵隆起；本科与白蚁科一样，受精囊为伸向背方并反弯的指状管（程冬保、杨兆芬 2014）。",
+     "text_en": "The alimentary canal of Coptotermes and Reticulitermes is very similar, with an ovoid crop and six longitudinal ridges on P1; as in Termitidae, the spermatheca of the family is a finger-like tube that extends dorsally and bends back (Cheng & Yang 2014).",
+     "text_es": "El tubo digestivo de Coptotermes y Reticulitermes es muy similar, con un buche ovoide y seis crestas longitudinales en P1; como en Termitidae, la espermateca de la familia es un tubo digitiforme que se extiende dorsalmente y se curva hacia atrás (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "Snyder 1949 年把当时意义上的鼻白蚁科（<i>Rhinotermitidae</i>）分为 6 个亚科，即原鼻白蚁亚科、沙白蚁亚科、异白蚁亚科、鼻白蚁亚科、乳白蚁亚科与杆白蚁亚科；2009 年体系把古鼻白蚁亚科提升为古鼻白蚁科（<i>Archeorhinotermitidae</i>；程冬保、杨兆芬 2014）。",
+     "text_en": "Snyder in 1949 divided the family then called <i>Rhinotermitidae</i> into six subfamilies; in 2009 that classification raised the fossil group of the former subfamily to family rank as <i>Archeorhinotermitidae</i>.",
+     "text_es": "Snyder dividió en 1949 la entonces llamada <i>Rhinotermitidae</i> en seis subfamilias; en 2009 esa clasificación elevó el grupo fósil de la antigua subfamilia a la categoría de familia como <i>Archeorhinotermitidae</i>.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Emerson（1971）的推测，鼻白蚁科可能出现在侏罗纪晚期或白垩纪早期；这一时间推断依据的是白蚁原始特征的变化梯度，与澳白蚁科被推测出现在中生代早期、草白蚁科被推测出现在三叠纪或侏罗纪早期形成序列。",
+     "text_en": "Citing Emerson (1971), Cheng and Yang (2014) suggests that <i>Rhinotermitidae</i> may have appeared in the Late Jurassic or Early Cretaceous; the estimate rests on the gradient of primitive termite characters and follows the proposed Early Mesozoic origin of <i>Mastotermitidae</i> and the Triassic or Early Jurassic origin of <i>Hodotermitidae</i>.",
+     "text_es": "Citando a Emerson (1971), Cheng y Yang (2014) propone que <i>Rhinotermitidae</i> pudo aparecer en el Jurásico tardío o el Cretácico temprano; la estimación se basa en el gradiente de caracteres primitivos de las termitas y sigue al origen mesozoico temprano propuesto para <i>Mastotermitidae</i> y al triásico o jurásico temprano para <i>Hodotermitidae</i>.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "共生微生物",
+   "heading_en": "Symbiotic microorganisms",
+   "heading_es": "Microorganismos simbiontes",
+   "paragraphs": [
+    {
+     "text": "据 Noda 等（2007）的研究，伪披发虫属只出现在鼻白蚁科，每种白蚁只有 1 种伪披发虫，且都只携带 1 种拟杆菌门细菌，这一拟杆菌门细菌与伪披发虫及白蚁寄主三者共物种形成；伪披发虫属自身的系统发育与寄主白蚁的系统发育高度平行。该三元共生关系被用来解释鼻白蚁科在白蚁中的系统位置（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Noda et al. (2007), pseudotrichonymphid flagellates occur only in <i>Rhinotermitidae</i>, each termite species harbours a single flagellate species carrying a single Bacteroidetes symbiont, and the three partners — flagellate, bacterium and termite host — cospeciate; the phylogeny of these flagellates runs closely parallel to that of its host termites. This three-way symbiosis has been used to interpret the phylogenetic position of the family (Cheng & Yang 2014).",
+     "text_es": "Citando a Noda et al. (2007), los flagelados pseudotriconímfidos aparecen sólo en <i>Rhinotermitidae</i>, cada especie de termita alberga una sola especie de flagelado portadora de un único simbionte Bacteroidetes, y los tres socios —flagelado, bacteria y hospedador— coespecian; la filogenia de estos flagelados corre muy paralela a la de sus termitas hospedadoras. Esta simbiosis triple se ha usado para interpretar la posición filogenética de la familia (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Hongoh 等（2008）的研究，伪披发虫的胞内共生菌 <i>Candidatus</i> Azobacteroides pseudotrichonymphae 基因组约 1.1 Mb，含大量假基因，却保留了合成氨基酸与细胞器所需物质的基因以及一套完整的固氮基因；由固氮菌与原生动物构成的内共生系统在乳白蚁属（<i>Coptotermes</i>）中为原生动物提供固氮产物。将微生物群落重叠的各样品整体比较，不同白蚁种间细菌群落既有区别又存在重叠，说明共生的特异程度并不均一。",
+     "text_en": "Citing Hongoh et al. (2008), the intracellular symbiont <i>Candidatus</i> Azobacteroides pseudotrichonymphae has a genome of about 1.1 Mb with many pseudogenes but retains genes for amino-acid and organelle-precursor synthesis and a complete nitrogen-fixation gene set; the endosymbiosis between the diazotroph and the protozoon supplies the protozoon with fixed nitrogen in <i>Coptotermes</i>. Comparing whole samples whose microbial communities overlap shows that bacterial communities differ between termite species yet also overlap, so the degree of symbiotic specificity is not uniform.",
+     "text_es": "Citando a Hongoh et al. (2008), el simbionte intracelular <i>Candidatus</i> Azobacteroides pseudotrichonymphae tiene un genoma de unos 1,1 Mb con muchos pseudogenes, pero conserva genes para sintetizar aminoácidos y precursores de orgánulos y un juego completo de genes de fijación de nitrógeno; la endosimbiosis entre el diazótrofo y el protozoo aporta nitrógeno fijado al protozoo en <i>Coptotermes</i>. La comparación de muestras con comunidades microbianas solapadas muestra que las comunidades bacterianas difieren entre especies de termitas pero también se solapan, de modo que la especificidad simbiótica no es uniforme.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "危害与食性",
+   "heading_en": "Economic importance and feeding",
+   "heading_es": "Importancia económica y alimentación",
+   "paragraphs": [
+    {
+     "text": "据 Su 与 Scheffrahn（1990）的统计，危害房屋的白蚁中，当时归入鼻白蚁科的种类造成的危害至少占 80%，该科因此被认为是温带和热带地区最重要的建筑害虫类群之一。这一比例建立在把乳白蚁属（<i>Coptotermes</i>）、散白蚁属（<i>Reticulitermes</i>）、异白蚁属（<i>Heterotermes</i>）与长鼻白蚁属（<i>Schedorhinotermes</i>）等都计入本科的旧分类之上；这些属现分属不同的科，旧文献中的危害统计不能直接按今天的科名引用（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Su and Scheffrahn (1990), termites then placed in <i>Rhinotermitidae</i> cause at least 80% of house damage, making the family one of the most important structural pests of temperate and tropical regions. This figure rests on the older classification that included <i>Coptotermes</i>, <i>Reticulitermes</i>, <i>Heterotermes</i> and <i>Schedorhinotermes</i> in the family; these genera now sit in different families, so damage statistics in older literature cannot be cited directly under today's family name.",
+     "text_es": "Citando a Su y Scheffrahn (1990), las termitas entonces incluidas en <i>Rhinotermitidae</i> causan al menos el 80% del daño en viviendas, lo que convierte a la familia en uno de los principales plagas estructurales de regiones templadas y tropicales. La cifra se basa en la clasificación antigua que incluía en la familia a <i>Coptotermes</i>, <i>Reticulitermes</i>, <i>Heterotermes</i> y <i>Schedorhinotermes</i>; esos géneros se sitúan hoy en familias distintas, por lo que las estadísticas antiguas de daños no pueden citarse directamente con el nombre actual.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "旧义的鼻白蚁科中，异白蚁属（<i>Heterotermes</i>）、长鼻白蚁属（<i>Schedorhinotermes</i>）、散白蚁属（<i>Reticulitermes</i>）与乳白蚁属（<i>Coptotermes</i>）都有取食活树的记录，可蛀食树干与枝干；同书同时指出，白蚁的原始栖息地可能在枯死木材中，即圆木、树桩与活树的枯死部分，取食活树只是部分类群的习性。",
+     "text_en": "In the traditional <i>Rhinotermitidae</i> the genera <i>Heterotermes</i>, <i>Schedorhinotermes</i>, <i>Reticulitermes</i> and <i>Coptotermes</i> are all recorded feeding on living trees and may bore into trunks and branches; Cheng and Yang (2014) notes that the original habitat of termites was probably dead wood, namely logs, stumps and the dead parts of living trees, so feeding on living trees is a habit of some groups rather than of all lower termites.",
+     "text_es": "En la <i>Rhinotermitidae</i> tradicional los géneros <i>Heterotermes</i>, <i>Schedorhinotermes</i>, <i>Reticulitermes</i> y <i>Coptotermes</i> tienen registros de alimentación en árboles vivos y pueden perforar troncos y ramas; Cheng y Yang (2014) señala que el hábitat original de las termitas estaba probablemente en madera muerta, es decir troncos caídos, tocones y las partes muertas de árboles vivos, por lo que alimentarse de árboles vivos es una costumbre de algunos grupos y no de todas las termitas inferiores.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +184,16 @@
    "id": "S0008",
    "citation": "Hellemans S., Rocha M. M., Wang M., et al. Genomic data provide insights into the classification of extant termites. 2024.",
    "doi": "10.1038/s41467-024-51028-y"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Grasse P P. 1949. Ordre des Isopteres ou termites//Grasse P P. Traite de Zoologie. Vbl IX. Paris: Masson: 408-544",
+  "Quennedey A. 1975. Morphology of exocrine glands producing pheromones and defensive substances in subsocial and social insects//Noirot C, Howse P E, Le Masne G. Pheromones and Defensive Secretions in Social Insects. Dijon: Symposium IUSS1 : 1 -21",
+  "Emerson A E. 1971. Tertiary fossil species of the Rhinotermitidae (Isoptera), phylogeny of genera, and reciprocal phylogeny of associated Flagellata (Protozoa) and the Staphylinidae (Coleoptera). Bulltin of the American Museum of Natural History, 146: 245- 303",
+  "Scheffrahn 1990"
  ]
 }

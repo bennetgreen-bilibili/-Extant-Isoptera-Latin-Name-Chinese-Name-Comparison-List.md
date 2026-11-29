@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "伪扭白蚁属（Pseudocapritermes）由 Kemner 命名于 1934 年，18 个种全部产于东洋区，其中中国有 7 种；属名以 pseudo-（假、伪）加扭白蚁属（Capritermes）构成（程冬保、杨兆芬 2014）。",
+     "text_en": "Pseudocapritermes was established by Kemner in 1934 and contains 18 species, all in the Oriental region, with seven of them in China; its name combines pseudo-, meaning “false”, with the genus Capritermes (Cheng & Yang 2014).",
+     "text_es": "Pseudocapritermes fue establecido por Kemner en 1934 y contiene 18 especies, todas en la región oriental, siete de ellas en China; su nombre combina pseudo-, que significa «falso», con el género Capritermes (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的近代修订",
@@ -15,6 +15,21 @@
    ],
    "heading_en": "A modern revision of the genus",
    "heading_es": "Revisión moderna del género"
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "唇白蚁属（Labritermes）共 3 种，均产于东洋区；属名以拉丁语 labrum（唇）为词根，Holmgren 于 1914 年建立该属（程冬保、杨兆芬 2014）。",
+     "text_en": "Labritermes was named by Holmgren in 1914 from the Latin word for lip; Cheng and Yang (2014) counts 3 species, all Oriental.",
+     "text_es": "Labritermes fue nombrado por Holmgren en 1914 a partir del latín «labio»; Cheng y Yang (2014) contabiliza 3 especies, todas orientales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0115",
    "citation": "Krishna, K. & Adams, C. L. 1982. The Oriental termite genus Labritermes Holmgren (Isoptera, Termitidae, Termitinae). American Museum Novitates 2735.",
    "url": "https://digitallibrary.amnh.org/handle/2246/5290"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

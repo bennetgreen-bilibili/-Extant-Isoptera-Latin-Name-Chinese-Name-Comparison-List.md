@@ -1,0 +1,59 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "据 Holmgren（1912）的研究，快白蚁属（Velocitermes）已知 10 种，分布于新热带区与巴布亚区，其属名由该文发表（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Holmgren's (1912) work, Cheng and Yang (2014) records 10 species of Velocitermes in the Neotropical and Papuan regions, the genus name being published in that paper.",
+     "text_es": "Citando el trabajo de Holmgren (1912), Cheng y Yang (2014) registra 10 especies de Velocitermes en las regiones neotropical y papú, con el nombre genérico publicado en ese trabajo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "孤雌生殖",
+   "heading_en": "Parthenogenesis",
+   "heading_es": "Partenogénesis",
+   "paragraphs": [
+    {
+     "text": "据白蚁生殖方式的汇总表，白蚁科的某种快白蚁（Velocitermes sp.）为兼性孤雌生殖，机制不明，是表中已知 7 种兼性孤雌生殖白蚁里唯一未定种者（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing a summary table of termite reproductive modes, Cheng and Yang (2014) records facultative parthenogenesis, mechanism unknown, in an undetermined Velocitermes species, the only unnamed one among the seven termites known to be facultatively parthenogenetic.",
+     "text_es": "Citando una tabla resumen de modos reproductivos de termitas, Cheng y Yang (2014) registra partenogénesis facultativa, de mecanismo desconocido, en una especie indeterminada de Velocitermes, la única sin nombre entre las siete termitas conocidas por ser partenogenéticas facultativas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "多米尼加中新世琥珀中保存的 1 头兵蚁是快白蚁属（Velocitermes）已知唯一的化石，Velocitermes bulbus；程冬保、杨兆芬 2014。",
+     "text_en": "Velocitermes has a single fossil, 球头快白蚁 (Velocitermes bulbus), a soldier in Miocene amber from the Dominican Republic (Cheng & Yang 2014).",
+     "text_es": "Velocitermes tiene un solo fósil, 球头快白蚁 (Velocitermes bulbus), un soldado del ámbar mioceno de la República Dominicana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Holmgren N. 1912. Termitenstudien III. Systematik der Termiten. Die Familien Metatermitidac."
+ ]
+}

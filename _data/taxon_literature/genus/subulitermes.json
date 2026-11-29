@@ -1,0 +1,34 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "锥白蚁属（Subulitermes）由 Holmgren 定名于 1910 年，6 个种均产于新热带区；subula 是拉丁语「锥子、钻子」，属名即取自此（程冬保、杨兆芬 2014）。",
+     "text_en": "Subulitermes was established by Holmgren in 1910 and contains six species, all in the Neotropical region; the element subula means “awl” (Cheng & Yang 2014).",
+     "text_es": "Subulitermes fue establecido por Holmgren en 1910 y contiene seis especies, todas en la región neotropical; el elemento subula significa «lezna» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "锥白蚁属（Subulitermes）另有 2 种化石，即 Subulitermes hispaniola 与 Subulitermes insularis，均产于多米尼加中新世琥珀，标本为有翅成虫。",
+     "text_en": "Subulitermes also has two fossil species, Subulitermes hispaniola and Subulitermes insularis, both from Miocene amber of the Dominican Republic and based on alate specimens.",
+     "text_es": "Subulitermes tiene además dos especies fósiles, Subulitermes hispaniola y Subulitermes insularis, ambas del ámbar mioceno de la República Dominicana y basadas en especímenes alados.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

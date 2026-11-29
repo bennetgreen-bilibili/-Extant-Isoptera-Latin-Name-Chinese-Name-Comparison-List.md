@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属名的早期历史",
@@ -30,6 +30,105 @@
      "text_es": "Según el resumen de Kaulfuß et al. (2010), antes de que se describiera el ala anterior de un estolotermítido del Mioceno temprano, la única evidencia fósil de termitas en Nueva Zelanda eran pellets fecales silicificados atribuibles a una especie de <i>Kalotermes</i> (no incluida en esta lista); los pellets no conservan venación alar ni otros caracteres diagnósticos, por lo que su identificación es menos precisa que la de los fósiles corporales."
     }
    ]
+  },
+  {
+   "heading": "腹部腺体",
+   "heading_en": "Abdominal glands",
+   "heading_es": "Glándulas abdominales",
+   "paragraphs": [
+    {
+     "text": "木白蚁属（Kalotermes）工蚁腹板腺约 200×200×50 µm，位于第 5 腹片前，由 I 型和 II 型细胞构成（程冬保、杨兆芬 2014）。",
+     "text_en": "The worker sternal gland of Kalotermes measures about 200 × 200 × 50 µm, lies in front of sternite 5, and is built of type I and type II cells (Cheng & Yang 2014).",
+     "text_es": "La glándula esternal de la obrera de Kalotermes mide unos 200 × 200 × 50 µm, se sitúa delante del esternito 5 y está formada por células de tipo I y II (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "黄颈木白蚁（Kalotermes flavicollis）雌雄成虫各有 2 个背板腺，位于第 9、10 背片，雄性约 260~340×770×70 µm，雌性约 280~340×800~820×70 µm，两性发育程度相近但结构有差异（Noirot 1969）。",
+     "text_en": "Adults of Kalotermes flavicollis of both sexes have two tergal glands on tergites 9–10, about 260–340 × 770 × 70 µm in males and 280–340 × 800–820 × 70 µm in females; the two sexes are similar in development but differ in structure (Noirot 1969).",
+     "text_es": "Los adultos de Kalotermes flavicollis de ambos sexos tienen dos glándulas tergales en los terguitos 9–10, de unos 260–340 × 770 × 70 µm en los machos y 280–340 × 800–820 × 70 µm en las hembras; ambos sexos tienen un desarrollo similar pero difieren en estructura (Noirot 1969).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "内分泌、感觉与生殖",
+   "heading_en": "Endocrine system, senses and reproduction",
+   "heading_es": "Sistema endocrino, sentidos y reproducción",
+   "paragraphs": [
+    {
+     "text": "黄颈木白蚁拟工蚁的咽侧体在冬季缩小，形成补充型繁殖蚁时增大 4~5 倍，白兵蚁蜕皮期增大 3 倍（Lüscher 1965），显示咽侧体体积随品级分化而剧烈变化（程冬保、杨兆芬 2014）。",
+     "text_en": "The corpora allata of Kalotermes flavicollis pseudergates shrink in winter, enlarge 4–5 times when supplementary reproductives are formed, and enlarge three times during the moult of white soldiers (Lüscher 1965), showing that corpus allatum volume changes drastically with caste differentiation (Cheng & Yang 2014).",
+     "text_es": "Los cuerpos alados de los pseudergados de Kalotermes flavicollis se reducen en invierno, se agrandan 4–5 veces cuando se forman reproductores suplementarios y se agrandan tres veces durante la muda de los soldados blancos (Lüscher 1965), lo que muestra que el volumen del cuerpo alado cambia drásticamente con la diferenciación de castas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该属单眼在第 4 龄出现前体、第 7 龄完成；上颚腺随品级略有变化，成虫与补充型繁殖蚁的上颚腺比工蚁和兵蚁稍大。",
+     "text_en": "In the genus the ocelli appear as primordia in the fourth instar and are completed in the seventh; the mandibular glands vary slightly with caste, being somewhat larger in adults and supplementary reproductives than in workers and soldiers.",
+     "text_es": "En el género los ocelos aparecen como primordios en el cuarto estadio y se completan en el séptimo; las glándulas mandibulares varían ligeramente según la casta y son algo mayores en adultos y reproductores suplementarios que en obreras y soldados.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "黄颈木白蚁每个精巢有 9 个精巢叶，蚁后每侧有 7~10 根卵巢管，是该科生殖力较低的代表。",
+     "text_en": "Kalotermes flavicollis has nine testicular follicles per testis, and the queen has 7–10 ovarioles per side, representing the low fecundity typical of the family.",
+     "text_es": "Kalotermes flavicollis tiene nueve folículos testiculares por testículo, y la reina presenta 7–10 ovariolas por lado, lo que representa la baja fecundidad típica de la familia.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "木白蚁属（Kalotermes）共 21 种；Ghesini 与 Marini（2013）报道了产于意大利的新种意大利木白蚁（Kalotermes italicus；程冬保、杨兆芬 2014）。",
+     "text_en": "Kalotermes contains 21 species; Ghesini and Marini (2013) described the Italian Kalotermes italicus as new (Cheng & Yang 2014).",
+     "text_es": "Kalotermes reúne 21 especies; Ghesini y Marini (2013) describieron como nueva la especie italiana Kalotermes italicus (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态特征",
+   "heading_en": "Morphology",
+   "heading_es": "Morfología",
+   "paragraphs": [
+    {
+     "text": "据属征记述，木白蚁属（Kalotermes）有翅成虫的翅色暗，翅面上散布粉刺状小结节，跗节具爪中垫（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing the generic diagnosis, Cheng and Yang (2014) describes the alates of Kalotermes as having dark wings bearing small pimple-like nodules and tarsi with an arolium.",
+     "text_es": "Citando la diagnosis genérica, Cheng y Yang (2014) describe los alados de Kalotermes con alas oscuras que llevan pequeños nódulos semejantes a pústulas y tarsos con arolio.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "木白蚁属（Kalotermes）共 8 种化石：国外 5 种分别产自英格兰始新世、德国渐新世页岩、意大利中新世梅辛阶、德国中新世与法国始新世；中国山东临朐山旺的中新世昆虫化石中含 3 种木白蚁属成虫。早白垩纪约 1.27 亿年的缅甸琥珀中，木白蚁属白蚁的肠道内保存有共生原生生物的胞囊（程冬保、杨兆芬 2014）。",
+     "text_en": "Kalotermes has eight fossil species: five from abroad, in Eocene England, Oligocene shale of Germany, the Messinian of Italy, the Miocene of Germany and the Eocene of France, and three alates in the Miocene insect beds of Shanwang, Linqu, Shandong, China. In Burmese amber about 127 million years old, the gut of a Kalotermes termite preserves cysts of symbiotic protists (Cheng & Yang 2014).",
+     "text_es": "Kalotermes cuenta con ocho especies fósiles: cinco del exterior, del Eoceno de Inglaterra, del Oligoceno de Alemania, del Messiniense de Italia, del Mioceno de Alemania y del Eoceno de Francia, y tres alados en los estratos miocenos de Shanwang, Linqu, Shandong, China. En ámbar birmano de unos 127 millones de años, el intestino de una termita Kalotermes conserva quistes de protistas simbiontes (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,5 +141,10 @@
    "citation": "Kaulfuß, U.; Harris, A. C.; Lee, D. E. 2010. A New Fossil Termite (Isoptera, Stolotermitidae, Stolotermes) from the Early Miocene of Otago, New Zealand. Acta Geologica Sinica - English Edition.",
    "doi": "10.1111/j.1755-6724.2010.00275.x"
   }
+ ],
+ "originals": [
+  "Noirot C. 1969. Glands and secretions//Krishna K, Weesner F M. Biology of Termites.",
+  "Lüscher 1965",
+  "Marini 2013"
  ]
 }

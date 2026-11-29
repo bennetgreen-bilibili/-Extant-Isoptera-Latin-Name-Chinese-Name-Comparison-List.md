@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据范树德（1983）的研究，弧白蚁属（Arcotermes）仅东洋区有分布，属下只有 1 种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Fan Shude (1983) cited in that book, Arcotermes is a monotypic genus of the Oriental region with a single species (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Fan Shude (1983) citado en esa obra, Arcotermes es un género monotípico de la región oriental con una sola especie (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

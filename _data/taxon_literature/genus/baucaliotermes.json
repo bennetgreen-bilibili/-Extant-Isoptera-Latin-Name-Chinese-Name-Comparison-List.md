@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Sands（1965）的研究，非洲区有细颈白蚁属（Baucaliotermes），属内只有单一种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Sands (1965) cited in that book, Baucaliotermes is a monotypic genus of the Afrotropical region (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Sands (1965) citado en esa obra, Baucaliotermes es un género monotípico de la región afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Sands W A. 1965. A revision of the termite subfamily Nasutitermitinae (Isoptera, Termitidae) from the Ethiopian Region. Bulletin of the British Museum (Natural History) Entomology, Supplement 4: 1-17"
+ ]
+}

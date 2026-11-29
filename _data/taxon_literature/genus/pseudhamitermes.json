@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "Noirot 在 1966 年建立伪钩白蚁属（Pseudhamitermes），属下 2 种，产于东洋区；名称以 pseudo-（假、伪）修饰钩白蚁属（Hamitermes；程冬保、杨兆芬 2014）。",
+     "text_en": "Pseudhamitermes was established by Noirot in 1966 and contains two species in the Oriental region; its name combines pseudo-, meaning “false”, with the genus Hamitermes (Cheng & Yang 2014).",
+     "text_es": "Pseudhamitermes fue establecido por Noirot en 1966 y contiene dos especies en la región oriental; su nombre combina pseudo-, que significa «falso», con el género Hamitermes (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

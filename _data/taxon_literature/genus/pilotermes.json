@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "棘白蚁属（Pilotermes）以拉丁语「毛」为属名词根，由 Emerson 建立于 1960 年，《白蚁学》统计的种数为 1。",
+     "text_en": "Pilotermes was named by Emerson in 1960 from the Latin word for hair; the genus contains a single species (Cheng & Yang 2014).",
+     "text_es": "Pilotermes fue nombrado por Emerson en 1960 a partir del latín «pelo»; el género contiene una sola especie (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

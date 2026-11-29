@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "中国的分布记录",
+   "heading_en": "Records from China",
+   "heading_es": "Registros en China",
+   "paragraphs": [
+    {
+     "text": "据王建国（2004）的记录，中国仍有原黑翅土白蚁（Odontotermes proformosanus）分布，所据标本采于海南屯昌（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Wang (2004), Cheng and Yang (2014) records that Odontotermes proformosanus still occurs in China, on the basis of specimens collected at Tunchang, Hainan.",
+     "text_es": "Citando a Wang (2004), Cheng y Yang (2014) registra que Odontotermes proformosanus sigue presente en China, a partir de ejemplares recolectados en Tunchang, Hainan.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "命名与归属",
+   "heading_en": "Naming and placement",
+   "heading_es": "Denominación y adscripción",
+   "paragraphs": [
+    {
+     "text": "原黑翅土白蚁（Odontotermes proformosanus）置于土白蚁属（Odontotermes），其种加词与黑翅土白蚁（Odontotermes formosanus）的种加词相近，中文正名也据此冠以原字（程冬保、杨兆芬 2014）。",
+     "text_en": "In the checklist of Odontotermes compiled by Cheng and Yang (2014), Odontotermes proformosanus is placed in Odontotermes; its epithet is close to that of Odontotermes formosanus, which is reflected in the Chinese name.",
+     "text_es": "En el catálogo de Odontotermes recopilado por Cheng y Yang (2014), Odontotermes proformosanus se sitúa en Odontotermes; su epíteto es próximo al de Odontotermes formosanus, lo que se refleja en el nombre chino.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "旁扭白蚁属（Paracapritermes）由 Hill 于 1942 年建立，4 种均在澳洲区，属名以词头 para- 与扭白蚁属（Capritermes）合成（程冬保、杨兆芬 2014）。",
+     "text_en": "Paracapritermes was named by Hill in 1942, joining the Greek prefix para- with Capritermes; the genus contains 4 species, both Australian (Cheng & Yang 2014).",
+     "text_es": "Paracapritermes fue nombrado por Hill en 1942, uniendo el prefijo griego para- con Capritermes; el género contiene 4 especies, todas australianas (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

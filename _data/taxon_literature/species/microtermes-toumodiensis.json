@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "召集能力与生态影响",
+   "heading_en": "Recruitment ability and ecological impact",
+   "heading_es": "Capacidad de reclutamiento e impacto ecológico",
+   "paragraphs": [
+    {
+     "text": "图莫迪小白蚁（Microtermes toumodiensis）的召集能力与钩白蚁属（Ancistrotermes）的凹胸钩白蚁不同，但两者的生态影响相似（程冬保、杨兆芬 2014）。",
+     "text_en": "Microtermes toumodiensis differs from the Ancistrotermes species with a concave thorax in its ability to recruit nestmates, yet the two have similar ecological impact (Cheng & Yang 2014).",
+     "text_es": "Microtermes toumodiensis difiere de la especie de Ancistrotermes de tórax cóncavo en su capacidad de reclutar congéneres, pero ambas tienen un impacto ecológico similar (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

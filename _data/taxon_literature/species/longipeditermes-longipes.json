@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "白昼觅食队列",
@@ -23,6 +23,21 @@
      "text_es": "Las columnas van y vienen a los sitios de alimentación a lo largo de pistas y reutilizan la misma pista durante varios días consecutivos, con longitudes que varían de 7,0 a 14,5 m; las obreras se alimentan en la hojarasca y en troncos de árboles en descomposición, repartiéndose el trabajo entre roer el material vegetal y transportar los fragmentos al nido. Los autores reconocen además <i>Longipeditermes mandibulatus</i>, un antiguo sinónimo de <i>Longipeditermes</i>, como sinónimo más moderno de esta especie (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "取食层位与食物选择",
+   "heading_en": "Feeding stratum and food choice",
+   "heading_es": "Estrato de alimentación y elección de alimento",
+   "paragraphs": [
+    {
+     "text": "长足长足白蚁（Longipeditermes longipes）喜欢在较低的落叶层取食，这一层藏有小于 1 cm 的碎叶片，含氮量较高（程冬保、杨兆芬 2014）。",
+     "text_en": "Longipeditermes longipes prefers to feed in the lower litter layer, where leaf fragments smaller than 1 cm accumulate and nitrogen content is higher (Cheng & Yang 2014).",
+     "text_es": "Longipeditermes longipes prefiere alimentarse en el estrato inferior de la hojarasca, donde se acumulan fragmentos de hoja menores de 1 cm y el contenido de nitrógeno es mayor (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0269",
    "citation": "Hoare, A.; Jones, D. 1998. Notes on the foraging behaviour and taxonomy of the southeast Asian termiteLongipeditermes longipes(Termitidae: Nasutitermitinae). Journal of Natural History.",
    "doi": "10.1080/00222939800770681"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

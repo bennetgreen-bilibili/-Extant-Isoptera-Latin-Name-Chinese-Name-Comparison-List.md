@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "消化道固氮菌与食粪行为",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen, Golichenkov et al. (2006) señalan que la actividad vital normal de <i>Neotermes castaneus</i> requiere la presencia y la reposición continua de bacterias fijadoras de nitrógeno transitorias en el tubo digestivo, lo que se logra mediante la coprofagia y la utilización repetida de sustrato enriquecido con heces de termitas; el estudio demuestra por primera vez cambios significativos en el complejo de fijadores aerobios y anaerobios facultativos, mediados por una ampliación de la composición de grupos microbianos y un cambio de los taxones dominantes, en termitas que no pueden reutilizar sus heces."
     }
    ]
+  },
+  {
+   "heading": "肠道中的螺旋体",
+   "heading_en": "A spirochaete from the gut",
+   "heading_es": "Una espiroqueta del intestino",
+   "paragraphs": [
+    {
+     "text": "从栗色新白蚁（Neotermes castaneus）肠道中分离出类球螺旋体（Spirochaeta coccoides；程冬保、杨兆芬 2014）。",
+     "text_en": "Spirochaeta coccoides was isolated from the gut of Neotermes castaneus (Cheng & Yang 2014).",
+     "text_es": "Spirochaeta coccoides se aisló del intestino de Neotermes castaneus (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0330",
    "citation": "Golichenkov, M. V.; Kostina, N. V.; Ul'yanova, T. A.; Kuznetsova, T. A.; Umarov, M. M. 2006. Diazotrophs in the digestive tract of termite Neotermes castaneus. Biology Bulletin.",
    "url": "https://doi.org/10.1134/s106235900605013x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

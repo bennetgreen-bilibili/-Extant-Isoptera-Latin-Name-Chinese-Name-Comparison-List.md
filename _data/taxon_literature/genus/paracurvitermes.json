@@ -1,0 +1,34 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "近曲白蚁属（Paracurvitermes）由 Constantino 与 Carvalho 于 2011 年定名，属名由表示「近、旁」的词头 para- 与曲白蚁属（Curvitermes）组合而成；属内仅 1 种，分布于新热带区的玻利维亚与巴西。",
+     "text_en": "Paracurvitermes was named by Constantino and Carvalho in 2011, joining the prefix para- with Curvitermes; the genus contains a single species, in Bolivia and Brazil (Neotropical region).",
+     "text_es": "Paracurvitermes fue nombrado por Constantino y Carvalho en 2011, uniendo el prefijo para- con Curvitermes; el género contiene una sola especie, en Bolivia y Brasil (región neotropical).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据《白蚁学》对该种的记述，曼近曲白蚁（Paracurvitermes manni）分布于巴西塞拉多西北部与玻利维亚北部，兵蚁单型，具 1 个圆锥形象鼻，象鼻伸长且末端较宽，上颚弯曲。",
+     "text_en": "According to the account of the species in Cheng and Yang (2014), Paracurvitermes manni occurs in the north-west of the Brazilian Cerrado and in northern Bolivia; its soldiers are monomorphic, with 1 conical nasus that is elongate and wider at the tip, and curved mandibles.",
+     "text_es": "Según la descripción de la especie en Cheng y Yang (2014), Paracurvitermes manni se distribuye por el noroeste del Cerrado brasileño y el norte de Bolivia; sus soldados son monomórficos, con 1 naso cónico alargado y más ancho en el extremo, y mandíbulas curvadas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

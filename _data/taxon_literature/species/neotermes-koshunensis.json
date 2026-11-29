@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-14",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "兼性孤雌生殖",
@@ -23,6 +23,21 @@
      "text_es": "Según el mismo estudio, la descendencia partenogenética hereda solo alelos maternos, con una homocigosidad de 0,96-1,00 en cinco loci de microsatélites, lo que concuerda con la fusión terminal y descarta la duplicación de gametos y la fusión central; los autores concluyen que la especie se encuentra en transición entre la reproducción sexual y la partenogenética — la mayoría de las colonias de campo tienen una sola reina o carecen de reina, y no ha evolucionado un sistema de sucesión asexual de reinas (AQS), por lo que es la primera termita conocida capaz de partenogénesis sin AQS."
     }
    ]
+  },
+  {
+   "heading": "固氮作用提供的氮",
+   "heading_en": "Nitrogen supplied by fixation",
+   "heading_es": "Nitrógeno aportado por la fijación",
+   "paragraphs": [
+    {
+     "text": "恒春新白蚁（Neotermes koshunensis）工蚁体内 30%~60% 的氮来自固氮作用（程冬保、杨兆芬 2014）。",
+     "text_en": "30–60% Of the nitrogen in workers of Neotermes koshunensis comes from nitrogen fixation (Cheng & Yang 2014).",
+     "text_es": "Entre el 30% y el 60% del nitrógeno de las obreras de Neotermes koshunensis procede de la fijación de nitrógeno (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0236",
    "citation": "Kobayashi, K.; Miyaguni, Y. 2016. Facultative parthenogenesis in the Ryukyu drywood termite Neotermes koshunensis. Scientific Reports 6: 30712.",
    "doi": "10.1038/srep30712"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

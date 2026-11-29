@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "肠道固氮菌",
@@ -15,6 +15,44 @@
      "text_es": "Según French et al. (1976), se aislaron cepas fijadoras de nitrógeno de <i>Citrobacter freundii</i> del intestino de <i>Coptotermes lacteus</i>."
     }
    ]
+  },
+  {
+   "heading": "蚁丘构造与巢内气体",
+   "heading_en": "Mound structure and nest gases",
+   "heading_es": "Estructura del montículo y gases del nido",
+   "paragraphs": [
+    {
+     "text": "乳色乳白蚁（Coptotermes lacteus）筑高达 2 m 的蚁丘，丘壁由坚硬的黏土构成，巢体位于丘内；其蚁巢内的甲烷浓度为 0.002%（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes lacteus builds mounds up to 2 m high whose walls are made of hard clay, with the nest inside the mound; the methane concentration in its nest is 0.002%.",
+     "text_es": "Coptotermes lacteus construye montículos de hasta 2 m de altura cuyas paredes son de arcilla dura, con el nido en su interior; la concentración de metano en el nido es del 0,002 %.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Lynch（1991）的测定，乳色乳白蚁（Coptotermes lacteus）的甲烷释放量在四季中占全年的比例分别为春季 22%、夏季 49%、秋季 21%、冬季 8%，夏季的释放接近全年的一半。",
+     "text_en": "Citing measurements by Lynch (1991), Cheng and Yang (2014) reports that the seasonal shares of the annual methane release of Coptotermes lacteus are 22% in spring, 49% in summer, 21% in autumn and 8% in winter, so that summer accounts for nearly half of the yearly output.",
+     "text_es": "Citando mediciones de Lynch (1991), Cheng y Yang (2014) indica que las proporciones estacionales de la liberación anual de metano de Coptotermes lacteus son 22 % en primavera, 49 % en verano, 21 % en otoño y 8 % en invierno, de modo que el verano aporta casi la mitad del total anual.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "房屋危害与传播边界",
+   "heading_en": "Damage to buildings and dispersal limits",
+   "heading_es": "Daños a edificios y límites de dispersión",
+   "paragraphs": [
+    {
+     "text": "乳色乳白蚁（Coptotermes lacteus）筑堤丘营巢，是对澳大利亚房屋建筑危害较重的白蚁之一；不过该种与深棕乳白蚁（Coptotermes brunneus）一样，虽是澳大利亚的本地种，却从未被带出其自然分布范围（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes lacteus, which nests in its clay mound, is one of the termites doing heavier damage to buildings in Australia; yet the species, like Coptotermes brunneus, is native to Australia and has never been carried outside its natural range (Cheng & Yang 2014).",
+     "text_es": "Coptotermes lacteus, que anida en su montículo de arcilla, es una de las termitas que causan mayores daños a los edificios en Australia; sin embargo, al igual que Coptotermes brunneus, es nativa de Australia y nunca ha sido transportada fuera de su área natural (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,5 +60,8 @@
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 白蚁学. 北京: 科学出版社, 2014."
   }
+ ],
+ "originals": [
+  "Lynch T M. 1991. Compilation of global methane emissions data, Draft Report, Alliance Technologies Corporation fbr U S Environmental Protection Agency Lys J A,"
  ]
 }

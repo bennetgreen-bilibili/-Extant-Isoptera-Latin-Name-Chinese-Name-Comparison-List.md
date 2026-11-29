@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "追踪信息素与专性客居者",
@@ -76,6 +76,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "树栖巢位选择",
+   "heading_en": "Choice of arboreal nest site",
+   "heading_es": "Elección del sitio de nido arbóreo",
+   "paragraphs": [
+    {
+     "text": "弯肠缩白蚁（Constrictotermes cyphergaster）在牛油树上筑巢，要求树冠高 4 m 以上、宽 2 m 以上、树干直径 15 cm 以上，朝阳面的巢多于背阴面（程冬保、杨兆芬 2014）。",
+     "text_en": "Constrictotermes cyphergaster builds its nests on the Brazilian pepper tree, requiring a crown more than 4 m high and 2 m wide and a trunk more than 15 cm in diameter, and nests are commoner on the sun-facing side than in the shade (Cheng & Yang 2014).",
+     "text_es": "Constrictotermes cyphergaster construye sus nidos sobre el árbol de pimienta brasileño, para lo cual exige una copa de más de 4 m de alto y 2 m de ancho y un tronco de más de 15 cm de diámetro, y los nidos son más frecuentes en la cara soleada que en la sombreada (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -98,6 +113,11 @@
    "id": "S0416",
    "citation": "Cunha, H. F. da; Brandão, D. 2002. Multiple reproductives in nests of the Neotropical termite Constrictotermes cyphergaster (Isoptera, Termitidae, Nasutitermitinae). Revista Brasileira de Entomologia.",
    "doi": "10.1590/s0085-56262002000100004"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

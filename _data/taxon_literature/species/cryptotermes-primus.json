@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "补充繁殖蚁的反应",
+   "heading_en": "The response of replacement reproductives",
+   "heading_es": "La respuesta de los reproductores de reemplazo",
+   "paragraphs": [
+    {
+     "text": "生活在大洋洲东部的本地种第一堆砂白蚁（Cryptotermes primus）在失去蚁后时产生补充型繁殖蚁的反应与昆士兰堆砂白蚁（Cryptotermes queenslandis）相似（程冬保、杨兆芬 2014）。",
+     "text_en": "The native eastern Oceanian species Cryptotermes primus responds to the loss of its queen by producing replacement reproductives in a way similar to Cryptotermes queenslandis (Cheng & Yang 2014).",
+     "text_es": "La especie nativa del este de Oceanía Cryptotermes primus responde a la pérdida de la reina produciendo reproductores de reemplazo de manera similar a Cryptotermes queenslandis (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0187",
    "citation": "F. J. Gay; J. A. L. Watson 1982 The genus Cryptotermes in Australia (Isoptera : Kalotermitidae). Australian Journal of Zoology Supplementary Series.",
    "doi": "10.1071/ajzs088"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

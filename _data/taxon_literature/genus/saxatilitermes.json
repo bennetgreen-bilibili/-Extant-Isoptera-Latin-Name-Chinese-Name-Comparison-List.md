@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "石白蚁属（Saxatilitermes）由 Miller 命名于 1991 年，仅 1 种，产于澳洲区；属名源于拉丁语，本义为「岩石」（程冬保、杨兆芬 2014）。",
+     "text_en": "Saxatilitermes was established by Miller in 1991 and contains a single species in the Australian region; the name comes from Latin and means “rock” (Cheng & Yang 2014).",
+     "text_es": "Saxatilitermes fue establecido por Miller en 1991 y contiene una sola especie en la región australiana; el nombre procede del latín y significa «roca» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

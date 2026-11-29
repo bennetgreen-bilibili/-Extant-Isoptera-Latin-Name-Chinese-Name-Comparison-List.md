@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据李桂祥与平正明（1985）的研究，葫白蚁属（Cucurbitermes）含 2 种，为东洋区所特有（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Li Guixiang and Ping Zhengming (1985) cited in that book, Cucurbitermes is an Oriental genus of two species (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Li Guixiang y Ping Zhengming (1985) citado en esa obra, Cucurbitermes es un género oriental de dos especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

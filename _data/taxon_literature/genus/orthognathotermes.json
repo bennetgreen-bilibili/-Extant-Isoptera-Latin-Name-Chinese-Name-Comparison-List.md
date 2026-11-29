@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-14",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "新热带区的属修订",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen, la revisión del género neotropical <i>Orthognathotermes</i> realizada por Rocha y Cancello (2009) muestra que el género se distribuye en la región neotropical y pasó de 9 especies a 15: los autores redescribieron las nueve especies ya nombradas y describieron seis especies nuevas, aportaron una clave para los soldados y mapas de distribución de todas las especies, y describieron por primera vez las aladas de <i>Orthognathotermes wheeleri</i> y <i>Orthognathotermes heberi</i>. El trabajo situó el género en Termitidae: Termitinae; tras la división de Termitinae en 2024, este sitio lo sitúa en Amitermitinae."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "希腊语「直」的 ortho- 与「颚」的 gnatho- 是直颚白蚁属（Orthognathotermes）属名的来源，该属由 Holmgren 于 1910 年建立；《白蚁学》统计 15 种，全部分布于新热带区。",
+     "text_en": "Orthognathotermes was named by Holmgren in 1910, joining the Greek ortho-, straight, with gnatho-, jaw; the genus contains 15 species, all Neotropical (Cheng & Yang 2014).",
+     "text_es": "Orthognathotermes fue nombrado por Holmgren en 1910, uniendo el griego ortho-, «recto», con gnatho-, «mandíbula»; el género contiene 15 especies, todas neotropicales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0228",
    "citation": "Rocha, M. M.; Cancello, E. M. 2009. Revision of the Neotropical termite genus Orthognathotermes Holmgren (Isoptera: Termitidae: Termitinae). Zootaxa.",
    "doi": "10.11646/zootaxa.2280.1.1"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

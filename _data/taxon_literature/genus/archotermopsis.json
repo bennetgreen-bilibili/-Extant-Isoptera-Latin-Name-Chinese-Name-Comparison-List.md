@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的建立与中国记录",
@@ -61,6 +61,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态特征",
+   "heading_en": "Morphology",
+   "heading_es": "Morfología",
+   "paragraphs": [
+    {
+     "text": "古白蚁属（Archotermopsis）有翅成虫的针突很长，伸出腹部之外，复眼大；前翅翅缝略作拱形，尾须 6~8 节，触角 19~25 节（程冬保、杨兆芬 2014）。",
+     "text_en": "The alates of Archotermopsis have a long stylus extending beyond the abdomen, large compound eyes, a slightly arched forewing suture, 6–8 cercal segments and 19–25 antennal segments (Cheng & Yang 2014).",
+     "text_es": "Los alados de Archotermopsis presentan un estilete largo que sobrepasa el abdomen, ojos compuestos grandes, la sutura del ala anterior ligeramente arqueada, 6–8 segmentos cercales y 19–25 segmentos antenales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分布与化石",
+   "heading_en": "Distribution and fossils",
+   "heading_es": "Distribución y fósiles",
+   "paragraphs": [
+    {
+     "text": "古白蚁属（Archotermopsis）现知 2 种：罗夫顿古白蚁（Archotermopsis wroughtoni）分布于中国云南、印度、巴基斯坦与阿富汗，库兹涅佐夫古白蚁（Archotermopsis kuznetsovi）产于越南北部（程冬保、杨兆芬 2014）。",
+     "text_en": "Archotermopsis holds only two species: Archotermopsis wroughtoni occurs in Yunnan (China), India, Pakistan and Afghanistan, while Archotermopsis kuznetsovi occurs in northern Vietnam (Cheng & Yang 2014).",
+     "text_es": "Archotermopsis comprende sólo dos especies: Archotermopsis wroughtoni se encuentra en Yunnan (China), India, Pakistán y Afganistán, mientras que Archotermopsis kuznetsovi habita el norte de Vietnam (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "古白蚁属（Archotermopsis）只留下 1 个化石种 Archotermopsis tornquisti，材料出自始新世波罗的海琥珀（波兰）。",
+     "text_en": "The only fossil of Archotermopsis is Archotermopsis tornquisti, from Eocene Baltic amber in Poland.",
+     "text_es": "El único fósil de Archotermopsis es Archotermopsis tornquisti, del ámbar eoceno del Báltico en Polonia.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -76,6 +114,11 @@
   {
    "id": "S0463",
    "citation": "Беляева, Н. В. 2004. Новый вид термитов рода Archotermopsis Desneux из Северного Вьетнама (Isoptera, Hodotermitidae, Termopsinae). Энтомологическое обозрение 83(2): 369–377."
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

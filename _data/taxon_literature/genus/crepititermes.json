@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "响白蚁属（Crepititermes）1925 年经 Emerson 命名，是仅 1 种的新热带区属（程冬保、杨兆芬 2014）。",
+     "text_en": "Crepititermes is a monotypic genus named by Emerson in 1925 and occurs in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Crepititermes es un género monotípico nombrado por Emerson en 1925 y se encuentra en la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

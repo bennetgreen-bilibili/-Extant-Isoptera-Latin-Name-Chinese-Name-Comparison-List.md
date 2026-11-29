@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "胸白蚁属（Thoracotermes）为 Wasmann 1911 年所命名，属内 4 种；thorac- 出自希腊语，意为「胸」，是属名的词根（程冬保、杨兆芬 2014）。",
+     "text_en": "Thoracotermes was established by Wasmann in 1911 and contains four species; the element thorac- comes from Greek and means “thorax” (Cheng & Yang 2014).",
+     "text_es": "Thoracotermes fue establecido por Wasmann en 1911 y contiene cuatro especies; el elemento thorac- procede del griego y significa «tórax» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

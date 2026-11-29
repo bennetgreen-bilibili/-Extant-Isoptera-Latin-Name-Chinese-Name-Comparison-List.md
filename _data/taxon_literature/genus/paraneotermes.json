@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "近新白蚁属（Paraneotermes）由 Light 于 1934 年建立，属名以词头 para- 与新白蚁属（Neotermes）合成；该属仅 1 种，即简角近新白蚁（Paraneotermes simplicicornis），产于新北区（程冬保、杨兆芬 2014）。",
+     "text_en": "Paraneotermes was named by Light in 1934, joining the prefix para- with Neotermes; the genus contains a single species, Paraneotermes simplicicornis, from the Nearctic region (Cheng & Yang 2014).",
+     "text_es": "Paraneotermes fue nombrado por Light en 1934, uniendo el prefijo para- con Neotermes; el género contiene una sola especie, Paraneotermes simplicicornis, de la región neártica (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

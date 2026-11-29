@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "菌圃中木质素的降解",
+   "heading_en": "Lignin breakdown in the fungus comb",
+   "heading_es": "Degradación de la lignina en el jardín de hongos",
+   "paragraphs": [
+    {
+     "text": "乌库兹大白蚁（Macrotermes ukuzii）与纳塔尔大白蚁（Macrotermes natalensis）菌圃的新鲜部分比陈旧部分含更多木质素，说明部分木质素已被蚁巢伞分泌的酶降解（Rohrmann，1977、1978；程冬保、杨兆芬 2014）。",
+     "text_en": "The fresh part of the comb of Macrotermes ukuzii and Macrotermes natalensis contains more lignin than the old part, showing that some lignin is degraded by enzymes secreted by the Termitomyces fungus (Rohrmann, 1977, 1978; Cheng & Yang 2014).",
+     "text_es": "La parte fresca del jardín de Macrotermes ukuzii y Macrotermes natalensis contiene más lignina que la vieja, lo que muestra que parte de la lignina es degradada por enzimas secretadas por el hongo Termitomyces (Rohrmann, 1977, 1978; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Rohrmann G F, 1977. Biomass, distribution, and respiration of colony components of Macrotermes ukuzii Fuller (Isoptera: Termitidae: Macrotermitinae). Sociobiology, 2: 283-295；Rohrmann G F. 1978. The origin, structure, and nutritional importance of the comb in two species of Macrotermitinae (Insecta, Isoptera)."
+ ]
+}

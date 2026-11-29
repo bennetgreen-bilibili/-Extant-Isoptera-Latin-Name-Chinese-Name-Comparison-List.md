@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "β-葡萄糖苷酶活性",
@@ -15,6 +15,113 @@
      "text_es": "Según Li et al. (2013), la actividad de β-glucosidasa (BG) de las obreras de <i>Macrotermes barneyi</i> fue la más alta entre las siete especies de termitas ensayadas; esta especie es una termita cultivadora de hongos (Macrotermitinae), recolectada en el monte Luofu y el monte Maofeng, y se diseccionaron cuatro intestinos según el número de colonias."
     }
    ]
+  },
+  {
+   "heading": "背板腺、后腹板腺与卵巢",
+   "heading_en": "Tergal glands, poststernal glands and ovaries",
+   "heading_es": "Glándulas tergales, postesternales y ovarios",
+   "paragraphs": [
+    {
+     "text": "黄翅大白蚁（Macrotermes barneyi）雌性有翅成虫有 6 个背板腺，位于第 5~10 背片，数量多于勇猛大白蚁（Macrotermes bellicosus）的 5 个、少于纳塔尔大白蚁（Macrotermes natalensis）的 8 个（程冬保、杨兆芬 2014）。",
+     "text_en": "Female alates of Macrotermes barneyi have six tergal glands on tergites 5–10, more than the five of Macrotermes bellicosus and fewer than the eight of Macrotermes natalensis (Cheng & Yang 2014).",
+     "text_es": "Las hembras aladas de Macrotermes barneyi tienen seis glándulas tergales en los terguitos 5–10, más que las cinco de Macrotermes bellicosus y menos que las ocho de Macrotermes natalensis (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "其雌性有翅成虫在第 6、7 腹片前缘有 1 对后腹板腺，仅由 III 型细胞构成；蚁后每侧卵巢管达 1,000~2,000 根，而有翅成虫非功能性卵巢管为 70~100 条。",
+     "text_en": "Female alates have a pair of poststernal glands at the anterior margin of sternites 6–7, built only of type III cells; the queen has 1,000–2,000 ovarioles per ovary, while alates carry 70–100 non-functional ovarioles.",
+     "text_es": "Las hembras aladas presentan un par de glándulas postesternales en el margen anterior de los esternitos 6–7, formadas solo por células de tipo III; la reina tiene 1.000–2.000 ovariolas por ovario, mientras que los alados presentan 70–100 ovariolas no funcionales.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "该种工蚁的消化道显著长于兵蚁，与黑翅土白蚁（Odontotermes formosanus）的情形一致（高超等 2011）。",
+     "text_en": "The worker alimentary canal of the species is markedly longer than that of the soldier, as also reported for Odontotermes formosanus (Gao et al. 2011).",
+     "text_es": "El tubo digestivo de la obrera de la especie es notablemente más largo que el del soldado, como también se ha descrito en Odontotermes formosanus (Gao et al. 2011).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级比例",
+   "heading_en": "Caste proportions",
+   "heading_es": "Proporciones de castas",
+   "paragraphs": [
+    {
+     "text": "安徽 4 个黄翅大白蚁（Macrotermes barneyi）巢中工蚁占 84.08%~95.37%、兵蚁占 4.63%~15.91%；小工蚁占工蚁的 62.49%~72.73%，小兵蚁占兵蚁的 96.01%~98.00%（程冬保、杨兆芬 2014）。",
+     "text_en": "Workers make up 84.08–95.37% and soldiers 4.63–15.91% of four Macrotermes barneyi nests in Anhui; small workers are 62.49–72.73% of the workers and small soldiers 96.01–98.00% of the soldiers (Cheng & Yang 2014).",
+     "text_es": "En cuatro nidos de Macrotermes barneyi de Anhui las obreras constituyen el 84,08–95,37% y los soldados el 4,63–15,91%; las obreras pequeñas son el 62,49–72,73% de las obreras y los soldados pequeños el 96,01–98,00% de los soldados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢位深度与共生真菌",
+   "heading_en": "Nest depth and the cultivated fungus",
+   "heading_es": "Profundidad del nido y hongo cultivado",
+   "paragraphs": [
+    {
+     "text": "巢位记录显示，黄翅大白蚁（Macrotermes barneyi）的蚁巢离地表很近，仅 1 m 左右。",
+     "text_en": "Nest records compiled in Cheng and Yang (2014) show that the nest of Macrotermes barneyi lies close to the surface, only about 1 m down.",
+     "text_es": "Los registros de nidos de Cheng y Yang (2014) muestran que el termitero de Macrotermes barneyi está muy cerca de la superficie, a solo 1 m de profundidad.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "《白蚁学》表 17.2 引何银竹等（2009）的记录，球根蚁巢伞（Termitomyces bulborhizus）生长在黄翅大白蚁（Macrotermes barneyi）的巢上。",
+     "text_en": "Table 17.2 of Cheng and Yang (2014), citing He Yinzhu et al. (2009), records Termitomyces bulborhizus growing on nests of Macrotermes barneyi.",
+     "text_es": "La tabla 17.2 de Cheng y Yang (2014), citando a He Yinzhu et al. (2009), registra Termitomyces bulborhizus creciendo sobre nidos de Macrotermes barneyi.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "氨基酸含量",
+   "heading_en": "Amino acid content",
+   "heading_es": "Contenido de aminoácidos",
+   "paragraphs": [
+    {
+     "text": "成分分析显示，黄翅大白蚁（Macrotermes barneyi）含 18 种氨基酸（含人体必需 8 种），工蚁含量 45.13%、兵蚁 35.51%、成虫 40.94%（程冬保、杨兆芬 2014）。",
+     "text_en": "Composition analyses in Cheng and Yang (2014) show 18 amino acids (including the eight essential for humans) in Macrotermes barneyi, at 45.13% in workers, 35.51% in soldiers and 40.94% in adults.",
+     "text_es": "Los análisis de composición de Cheng y Yang (2014) registran 18 aminoácidos (incluidos los ocho esenciales para el ser humano) en Macrotermes barneyi: 45,13% en obreras, 35,51% en soldados y 40,94% en adultos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "在堤坝危害中的地位",
+   "heading_en": "Status among dam-damaging termites",
+   "heading_es": "Papel entre las termitas que dañan presas",
+   "paragraphs": [
+    {
+     "text": "水利工程调查指出，黄翅大白蚁（Macrotermes barneyi）与黑翅土白蚁（Odontotermes formosanus）、云南土白蚁（Odontotermes yunnanensis）、海南土白蚁（Odontotermes hainanensis）同域危害中国的土质堤坝（程冬保、杨兆芬 2014）。",
+     "text_en": "The water-conservancy surveys compiled in Cheng and Yang (2014) list Macrotermes barneyi together with Odontotermes formosanus, Odontotermes yunnanensis and Odontotermes hainanensis as termites damaging earthen dams in China.",
+     "text_es": "Los estudios hidráulicos recopilados en Cheng y Yang (2014) citan a Macrotermes barneyi junto con Odontotermes formosanus, Odontotermes yunnanensis y Odontotermes hainanensis como termitas que dañan presas de tierra en China.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "在危害程度上，海南土白蚁（Odontotermes hainanensis）主要分布在海南和雷州半岛，群体一般不如黑翅土白蚁（Odontotermes formosanus）大；黄翅大白蚁（Macrotermes barneyi）因蚁巢深度浅，群体规模也小于后者。",
+     "text_en": "In terms of damage, Odontotermes hainanensis is confined mainly to Hainan and the Leizhou Peninsula and its colonies are generally smaller than those of Odontotermes formosanus, while the shallow nests of Macrotermes barneyi also hold smaller colonies than that species.",
+     "text_es": "En cuanto al daño, Odontotermes hainanensis se limita sobre todo a Hainan y la península de Leizhou y sus colonias suelen ser menores que las de Odontotermes formosanus, mientras que los nidos poco profundos de Macrotermes barneyi albergan también colonias menores que esa especie.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +129,14 @@
    "id": "S0276",
    "citation": "Li, Z.-Q.; Liu, B.-R.; Zeng, W.; Xiao, W.-L.; Li, Q.; Zhong, J. 2013. Character of Cellulase Activity in the Guts of Flagellate-Free Termites with Different Feeding Habits. Oxford University Press (OUP).",
    "doi": "10.1673/031.013.3701"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "高超，吴婕，尚素琴.2011.八种白蚁的兵蚁和工蚁消化道形态比较研究.昆虫分类学报,33(2): 176-187 黄复生，朱世模，平正明，等.2000,中国动物志 昆虫纲 第十七卷 等翅目.北京：科学出版社:21,22",
+  "引何银竹等 2009"
  ]
 }

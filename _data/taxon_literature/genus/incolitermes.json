@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "子民白蚁属（Incolitermes）是 Gay 于 1966 年命名的澳洲区属，仅 1 种，寄居在其他白蚁巢壁内；属名取拉丁语「居民、同胞」之意（程冬保、杨兆芬 2014）。",
+     "text_en": "Incolitermes was named by Gay in 1966 from the Latin word for inhabitant or fellow resident; its termites live inside the nest walls of other termites. The genus contains 1 species in the Australian region (Cheng & Yang 2014).",
+     "text_es": "Incolitermes fue nombrado por Gay en 1966 a partir del latín «habitante, co-residente»; sus termitas viven dentro de las paredes de los nidos de otras termitas. El género contiene 1 especie de la región australiana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食性",
+   "heading_en": "Feeding habits",
+   "heading_es": "Hábitos alimentarios",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》把澳大利亚的子民白蚁属（Incolitermes）白蚁列为专性或兼性取食者，其食物来自其他种白蚁建造的蚁丘。",
+     "text_en": "In Cheng and Yang (2014)'s classification of feeding habits, the Australian species of Incolitermes feed obligatorily or facultatively on mounds built by other termite species.",
+     "text_es": "En la clasificación de hábitos alimentarios de Cheng y Yang (2014), las especies australianas de Incolitermes se alimentan de forma obligada o facultativa de los montículos construidos por otras especies de termitas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

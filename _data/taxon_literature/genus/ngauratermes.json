@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "凋落白蚁属（Ngauratermes）为 Constantino 与 Acioli 于 2009 年所建的单型属，1 种产于新热带区；属名来自图皮语「枯枝落叶」（程冬保、杨兆芬 2014）。",
+     "text_en": "Ngauratermes was named by Constantino and Acioli in 2009 from the Tupi word for leaf litter; Cheng and Yang (2014) counts 1 species, from the Neotropical region.",
+     "text_es": "Ngauratermes fue nombrado por Constantino y Acioli en 2009 a partir del tupí «hojarasca»; Cheng y Yang (2014) contabiliza 1 especie, de la región neotropical.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "似锥白蚁属（Subulioiditermes）为 Ahmad 1968 年所命名，属下 3 种，均产于东洋区；属名由 subula-（锥子）、-oides（相似）与锥白蚁属（Subulitermes）三部分构成（程冬保、杨兆芬 2014）。",
+     "text_en": "Subulioiditermes was established by Ahmad in 1968 and contains three species, all in the Oriental region; the name combines subula-, meaning “awl”, the similarity suffix -oides, and the genus Subulitermes (Cheng & Yang 2014).",
+     "text_es": "Subulioiditermes fue establecido por Ahmad en 1968 y contiene tres especies, todas en la región oriental; el nombre combina subula-, que significa «lezna», el sufijo de semejanza -oides y el género Subulitermes (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "凯姆勒白蚁属（Kemneritermes）由 Ahmad 与 Akhtar 于 1981 年以早期白蚁学家 Kemner 的姓氏命名；《白蚁学》统计 1 种，产于马来西亚的沙捞越。",
+     "text_en": "Kemneritermes was named by Ahmad and Akhtar in 1981 after the early termite specialist Kemner; the genus contains 1 species, from Sarawak, Malaysia (Cheng & Yang 2014).",
+     "text_es": "Kemneritermes fue nombrado por Ahmad y Akhtar en 1981 en honor del especialista en termitas Kemner; el género contiene 1 especie, de Sarawak (Malasia; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

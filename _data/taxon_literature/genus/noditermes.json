@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "节白蚁属（Noditermes）的 7 个种由 Sjostedt 于 1924 年一并归入该属，属名取拉丁语 nodus（节）之意（程冬保、杨兆芬 2014）。",
+     "text_en": "Noditermes was named by Sjostedt in 1924 from the Latin word for knot; Cheng and Yang (2014) counts 7 species.",
+     "text_es": "Noditermes fue nombrado por Sjostedt en 1924 a partir del latín «nudo»; Cheng y Yang (2014) contabiliza 7 especies.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

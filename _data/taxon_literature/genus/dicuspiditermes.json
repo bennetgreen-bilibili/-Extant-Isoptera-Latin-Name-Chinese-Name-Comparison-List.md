@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "突扭白蚁属（Dicuspiditermes）是 Krishna 1968 年命名的属，东洋区计 20 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Dicuspiditermes was named by Krishna in 1968 and holds 20 species in the Oriental region (Cheng & Yang 2014).",
+     "text_es": "Dicuspiditermes fue nombrado por Krishna en 1968 y comprende 20 especies en la región oriental (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "异名",
+   "heading_en": "Synonymy",
+   "heading_es": "Sinonimia",
+   "paragraphs": [
+    {
+     "text": "据 Krishna 等（2013）的研究，明亮突扭白蚁（Dicuspiditermes laetus）分布在中国、缅甸、印度与泰国，中国曾用的龙头突扭白蚁（Dicuspiditermes garthwaitei）一名已作其异名（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Krishna et al. (2013) cited in that book, Dicuspiditermes garthwaitei from China is a synonym of Dicuspiditermes laetus, which occurs in China, Myanmar, India and Thailand (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Krishna et al. (2013) citado en esa obra, Dicuspiditermes garthwaitei de China es un sinónimo de Dicuspiditermes laetus, que se distribuye en China, Myanmar, India y Tailandia (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

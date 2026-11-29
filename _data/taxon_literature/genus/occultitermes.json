@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "隐白蚁属（Occultitermes）含 2 种，分布限于澳洲区；这一属名由 Emerson 于 1960 年拟定，取拉丁语「隐藏」之意（程冬保、杨兆芬 2014）。",
+     "text_en": "Occultitermes was named by Emerson in 1960 from the Latin word for hidden; the genus contains 2 species in the Australian region (Cheng & Yang 2014).",
+     "text_es": "Occultitermes fue nombrado por Emerson en 1960 a partir del latín «oculto»; el género contiene 2 especies de la región australiana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

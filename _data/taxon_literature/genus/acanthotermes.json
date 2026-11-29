@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Sjöstedt（1900）的研究，非洲区的刺白蚁属（Acanthotermes）只有 1 种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Sjöstedt (1900) cited in that book, Acanthotermes has been placed in the Afrotropical region since its establishment and contains a single species (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Sjöstedt (1900) citado en esa obra, Acanthotermes se ha situado en la región afrotropical desde su establecimiento y contiene una sola especie (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Sjöstedt 1900"
+ ]
+}

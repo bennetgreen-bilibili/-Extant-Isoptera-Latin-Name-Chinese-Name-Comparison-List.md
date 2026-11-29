@@ -1,0 +1,37 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与形态",
+   "heading_en": "Taxonomy and morphology",
+   "heading_es": "Taxonomía y morfología",
+   "paragraphs": [
+    {
+     "text": "Engel 与 Krishna（2004）恢复了 Holmgren 设立的孔白蚁亚科（<i>Foraminitermitinae</i>）；2009 年体系认为 Holmgren 设立的伪小白蚁亚科是孔白蚁亚科的异名；该亚科有 2 属，分布于非洲区和东洋区（程冬保、杨兆芬 2014）。",
+     "text_en": "Engel and Krishna (2004) reinstated the subfamily <i>Foraminitermitinae</i> of Holmgren, and the 2009 classification treated Holmgren's Pseudomicrotermitinae as its synonym; the subfamily has two genera in the Afrotropical and Oriental regions (Cheng & Yang 2014).",
+     "text_es": "Engel y Krishna (2004) restablecieron la subfamilia <i>Foraminitermitinae</i> de Holmgren, y la clasificación de 2009 consideró sinónimo suyo a Pseudomicrotermitinae de Holmgren; la subfamilia tiene dos géneros en las regiones afrotropical y oriental (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "孔白蚁亚科工蚁肠道有假马氏结，马氏管不成对，这两个特征在亚科鉴定中用来区分近缘类群。",
+     "text_en": "The worker gut of <i>Foraminitermitinae</i> has a false Malpighian knot and unpaired Malpighian tubules, two characters used to separate related groups in subfamily identification.",
+     "text_es": "El intestino de las obreras de <i>Foraminitermitinae</i> presenta un falso nudo malpighiano y túbulos de Malpighi impares, dos caracteres empleados para separar grupos afines en la identificación de subfamilias.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Krishna 2004"
+ ]
+}

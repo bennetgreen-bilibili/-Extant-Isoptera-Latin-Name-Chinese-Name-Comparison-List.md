@@ -38,6 +38,66 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Li 等（2009）的研究，原置于木白蚁属（Kalotermes）的台湾木白蚁被重新描述，认为应归入楹白蚁属（Incisitermes），学名改为稻村楹白蚁（Incisitermes inamurae；程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Li et al. (2009), Cheng and Yang (2014) reports that 台湾木白蚁, originally placed in Kalotermes, was redescribed and referred to Incisitermes under the name Incisitermes inamurae.",
+     "text_es": "Citando a Li et al. (2009), Cheng y Yang (2014) refiere que 台湾木白蚁, situada originalmente en Kalotermes, fue redescrita y transferida a Incisitermes con el nombre Incisitermes inamurae.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分布",
+   "heading_en": "Distribution",
+   "heading_es": "Distribución",
+   "paragraphs": [
+    {
+     "text": "楹白蚁属（Incisitermes）共 29 种，中国有 2 种，即小楹白蚁与台湾楹白蚁（稻村楹白蚁；程冬保、杨兆芬 2014）。",
+     "text_en": "Incisitermes holds 29 species, two of which occur in China: 小楹白蚁 and 台湾楹白蚁 (稻村楹白蚁; Cheng & Yang 2014).",
+     "text_es": "Incisitermes reúne 29 especies, dos de ellas en China: 小楹白蚁 y 台湾楹白蚁 (稻村楹白蚁; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道共生",
+   "heading_en": "Gut symbionts",
+   "heading_es": "Simbiontes intestinales",
+   "paragraphs": [
+    {
+     "text": "据肠道微生物的研究，从楹白蚁属（Incisitermes）白蚁的肠道分离出等翅目肠道密螺旋体（Treponema isoptericolens；程冬保、杨兆芬 2014）。",
+     "text_en": "Citing gut-microbe studies, Cheng and Yang (2014) records the isolation of the termite-gut spirochaete Treponema isoptericolens from the intestine of an Incisitermes species.",
+     "text_es": "Citando estudios de microbios intestinales, Cheng y Yang (2014) registra el aislamiento de la espiroqueta intestinal de termitas Treponema isoptericolens a partir del intestino de una especie de Incisitermes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "楹白蚁属（Incisitermes）有 2 种化石：Incisitermes krishnai产墨西哥恰帕斯的中新世琥珀，最初置于木白蚁属（Kalotermes），后经 Emerson 重新鉴定；另一种产多米尼加中新世布尔迪加尔阶琥珀（程冬保、杨兆芬 2014）。",
+     "text_en": "Incisitermes has two fossil species: Incisitermes krishnai from Miocene amber of Chiapas, Mexico, first placed in Kalotermes and later reidentified by Emerson, and a second species from Burdigalian Miocene amber of the Dominican Republic (Cheng & Yang 2014).",
+     "text_es": "Incisitermes cuenta con dos especies fósiles: Incisitermes krishnai del ámbar mioceno de Chiapas, México, situada primero en Kalotermes y reidentificada después por Emerson, y otra del ámbar mioceno burdigaliense de la República Dominicana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -50,6 +110,11 @@
    "id": "S0494",
    "citation": "Scheffrahn, R. H.; Austin, J. W.; Szalanski, A. L. 2024. Two new Incisitermes (Isoptera: Kalotermitidae) species from the Caribbean Basin, genetic relationships with other regional Incisitermes, and synonymy of Incisitermes tabogae with I. schwarzi. Zootaxa 5428(3): 427–439.",
    "doi": "10.11646/zootaxa.5428.3.6"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

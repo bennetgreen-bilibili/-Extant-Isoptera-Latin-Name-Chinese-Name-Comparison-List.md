@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "洞白蚁属（Porotermes）共 3 种，分别分布于澳洲区、非洲区与新热带区，每区各 1 种；该属由 Hagen 于 1858 年建立（程冬保、杨兆芬 2014）。",
+     "text_en": "Porotermes was named by Hagen in 1858 and contains 3 species, 1 in each of the Australian, Afrotropical and Neotropical regions (Cheng & Yang 2014).",
+     "text_es": "Porotermes fue nombrado por Hagen en 1858 y contiene 3 especies, 1 en cada una de las regiones australiana, afrotropical y neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

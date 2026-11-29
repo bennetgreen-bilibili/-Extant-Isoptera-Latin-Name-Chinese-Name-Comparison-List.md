@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "蚁丘与取食活立木",
@@ -23,6 +23,36 @@
      "text_es": "Según el resumen, Becker (1962) indicó que, hasta 1962, entre las especies conocidas por alimentarse de árboles vivos figuraba <i>Odontotermes wallonensis</i>; esta especie, junto con otras del mismo género, constituye uno de los principales grupos que dañan la madera estructural en el sur de la India."
     }
    ]
+  },
+  {
+   "heading": "筑垄与危害",
+   "heading_en": "Mound building and damage",
+   "heading_es": "Construcción de montículos y daños",
+   "paragraphs": [
+    {
+     "text": "瓦隆土白蚁（Odontotermes wallonensis）是有害的筑垄白蚁之一，其危害记录出自 Rajagopal（2002）的综述（程冬保、杨兆芬 2014）。",
+     "text_en": "Odontotermes wallonensis is one of the harmful mound-building termites, its damage record going back to the review by Rajagopal (2002; Cheng & Yang 2014).",
+     "text_es": "Odontotermes wallonensis es una de las termitas constructoras de montículos dañinas, con registros de daño que proceden de la revisión de Rajagopal (2002; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "属内位置",
+   "heading_en": "Position within the genus",
+   "heading_es": "Posición en el género",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》 2014 年汇总时仍把瓦隆土白蚁（Odontotermes wallonensis）留在土白蚁属（Odontotermes）内，与同在印度筑垄的雷德曼土白蚁（Odontotermes redemanni）并列处理，两者都归入培菌的土栖类群。",
+     "text_en": "In the 2014 compilation Odontotermes wallonensis is still kept in Odontotermes, treated alongside Odontotermes redemanni, the other mound builder of India, both belonging to the fungus-growing soil-dwelling group (Cheng & Yang 2014).",
+     "text_es": "En la recopilación de 2014, Odontotermes wallonensis sigue incluida en Odontotermes, tratada junto a Odontotermes redemanni, la otra constructora de montículos de la India, ambas dentro del grupo edáfico cultivador de hongos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +65,13 @@
    "id": "S0287",
    "citation": "Günther Becker. 1962. Beiträge zur Kenntnis der geographischen Verbreitung und wirtschaftlichen Bedeutung von Termiten in Indien1. Zeitschrift für Angewandte Entomologie.",
    "doi": "10.1111/j.1439-0418.1962.tb04422.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Rajagopal D. 2002. 33 economically important termite species in India. Sociobiology, 40( 1): 33—46"
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "台湾白蚁的早期命名",
+   "heading_en": "The early naming of the Taiwan termite",
+   "heading_es": "La temprana denominación de la termita de Taiwán",
+   "paragraphs": [
+    {
+     "text": "松村松年 1904 年最早报道台湾白蚁，1907 年将其定名为赤树白蚁（Glyptotermes satsumensis），这一名称此后一直沿用（程冬保、杨兆芬 2014）。",
+     "text_en": "Shōnen Matsumura first reported the termite of Taiwan in 1904 and named it Glyptotermes satsumensis in 1907, a name that has been in use ever since (Cheng & Yang 2014).",
+     "text_es": "Shōnen Matsumura citó por primera vez la termita de Taiwán en 1904 y la denominó Glyptotermes satsumensis en 1907, nombre que se ha mantenido desde entonces (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

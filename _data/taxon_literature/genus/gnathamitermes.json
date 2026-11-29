@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "颚钩白蚁属（Gnathamitermes）由 Light 于 1932 年定名，属名由希腊语表示「下颚」的 gnathos 与拉丁语表示「钩」的 hamus 组合而成；该属在早期文献中曾称为颚白蚁属、颚弓白蚁属，属内 4 种，分布于新北区与新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Gnathamitermes was named by Light in 1932, the name combining gnathos, Greek for jaw, with hamus, Latin for hook; earlier Chinese works used two other names for the genus. It contains 4 species in the Nearctic and Neotropical regions (Cheng & Yang 2014).",
+     "text_es": "Gnathamitermes fue nombrado por Light en 1932, combinando gnathos, «mandíbula» en griego, con hamus, «gancho» en latín; obras chinas anteriores usaron otros dos nombres para el género. Contiene 4 especies de las regiones neártica y neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石记录",
+   "heading_en": "Fossil record",
+   "heading_es": "Registro fósil",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的化石名录，颚钩白蚁属（Gnathamitermes）只记 1 种化石，标本产自美国加利福尼亚州的 Calico 山，保存于岩石结核中，地质年代为中新世。",
+     "text_en": "According to the fossil list in Cheng and Yang (2014), Gnathamitermes has a single fossil species, from the Calico Mountains of California, United States, preserved in rock nodules of Miocene age.",
+     "text_es": "Según la lista de fósiles de Cheng y Yang (2014), Gnathamitermes tiene una sola especie fósil, procedente de las montañas Calico, en California (Estados Unidos), conservada en nódulos rocosos del mioceno.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

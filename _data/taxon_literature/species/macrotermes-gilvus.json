@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "爪哇的土地利用记录",
@@ -30,6 +30,36 @@
      "text_es": "En el estudio de Appalasamy et al. (2021), obreros de <i>Macrotermes gilvus</i> sirvieron como insectos de ensayo en las pruebas de repelencia y toxicidad: los extractos de <i>Globitermes sulphureus</i> y de <i>Macrotermes carbonarius</i> resultaron repelentes de clase IV-V para ellos, con 97.62% y 98.00% de repelencia a 20 mg/ml; la CL50 del extracto de <i>Globitermes sulphureus</i> frente a <i>Macrotermes gilvus</i> fue de 16.917 mg/ml, inferior al valor correspondiente del extracto de <i>Macrotermes carbonarius</i>."
     }
    ]
+  },
+  {
+   "heading": "肠道细菌的类群",
+   "heading_en": "Groups of gut bacteria",
+   "heading_es": "Grupos de bacterias intestinales",
+   "paragraphs": [
+    {
+     "text": "暗黄大白蚁（Macrotermes gilvus）大工蚁和小工蚁肠道内的细菌属拟杆菌目与芽孢梭菌目，为典型的发酵型细菌（Hongoh 等，2006；程冬保、杨兆芬 2014）。",
+     "text_en": "The gut bacteria of major and minor workers of Macrotermes gilvus belong to the Bacteroidales and Clostridiales, typical fermenting bacteria (Hongoh et al., 2006; Cheng & Yang 2014).",
+     "text_es": "Las bacterias intestinales de obreras mayores y menores de Macrotermes gilvus pertenecen a los órdenes Bacteroidales y Clostridiales, bacterias fermentadoras típicas (Hongoh et al., 2006; Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菌圃上的共栖甲虫",
+   "heading_en": "A commensal beetle on the fungus comb",
+   "heading_es": "Un escarabajo comensal en el jardín de hongos",
+   "paragraphs": [
+    {
+     "text": "据 Maruyama（2012）在柬埔寨的观察，暗黄大白蚁（Macrotermes gilvus）菌圃上的工蚁用口器搬运一种金龟子科甲虫（Eocorythoderus incredibilis；程冬保、杨兆芬 2014）。",
+     "text_en": "In observations made in Cambodia and cited there, Maruyama (2012) saw workers of Macrotermes gilvus carrying a scarab beetle (Eocorythoderus incredibilis) with their mouthparts on the fungus comb (Cheng & Yang 2014).",
+     "text_es": "En observaciones realizadas en Camboya y citadas allí, Maruyama (2012) vio obreras de Macrotermes gilvus transportar con sus piezas bucales un escarabajo (Eocorythoderus incredibilis) sobre el jardín de hongos (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +72,14 @@
    "id": "S0344",
    "citation": "Appalasamy, S.; Alia Diyana, M. H.; Arumugam, N.; Boon, J. G. 2021. Evaluation of the chemical defense fluids of Macrotermes carbonarius and Globitermes sulphureus as possible household repellents and insecticides. Scientific Reports 11.",
    "doi": "10.1038/s41598-020-80018-5"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Hongoh Y, Ekpomprasit L, Inoue T, et al. 2006. Intracolony variation of bacterial gut microbiota among castes and ages in the fungusgrowing termite Macrotermes gilvus. Molecular Ecology, 15: 505-516",
+  "Maruyama M. 2012. A new genus and species of flightless, microphthalmic Corythoderini (Coleoptera: Scarabacidae: Aphodiinae) from Cambodia, associated with Macrotermes termites."
  ]
 }

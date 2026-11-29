@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "补充生殖蚁的类型",
@@ -30,6 +30,21 @@
      "text_es": "Según el resumen, Roisin (1990) comparó la formación de reproductores de reemplazo en <i>Microcerotermes papuanus</i> con la de <i>Nasutitermes princeps</i>, especie simpátrica, y concluyó que, aunque la primera puede sustituir rápidamente a su reina por reproductores ergatoides, el proceso es energéticamente costoso para la colonia, por lo que su presión selectiva es más débil que en <i>Nasutitermes princeps</i>."
     }
    ]
+  },
+  {
+   "heading": "椰树园中的相互侵犯",
+   "heading_en": "Mutual invasion in coconut plantations",
+   "heading_es": "Invasión mutua en plantaciones de coco",
+   "paragraphs": [
+    {
+     "text": "新几内亚椰树园中的第一象白蚁（Nasutitermes princeps）与比罗锯白蚁（Microcerotermes biroi）相互侵犯，导致两者的觅食路线出现分歧，在树上竞争性相互排除（程冬保、杨兆芬 2014）。",
+     "text_en": "Nasutitermes princeps and Microcerotermes biroi invade each other, which separates their foraging routes and makes them exclude each other competitively in trees (Cheng & Yang 2014).",
+     "text_es": "Nasutitermes princeps y Microcerotermes biroi se invaden mutuamente, lo que separa sus rutas de forrajeo y hace que se excluyan por competencia en los árboles (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0397",
    "citation": "Roisin, Y. 1990. Queen replacement in the termite Microcerotermes papuanus. Entomologia Experimentalis et Applicata.",
    "url": "https://doi.org/10.1111/j.1570-7458.1990.tb01383.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

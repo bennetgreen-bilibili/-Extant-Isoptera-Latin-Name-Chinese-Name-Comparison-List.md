@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "食土白蚁的甲烷释放",
+   "heading_en": "Methane release in soil-feeding termites",
+   "heading_es": "Liberación de metano en termitas geófagas",
+   "paragraphs": [
+    {
+     "text": "森特长颚白蚁（Macrognathotermes sunteri）等 4 种食土白蚁以甲烷形式产生的碳释放占总碳释放量的 5%~6%（程冬保、杨兆芬 2014）。",
+     "text_en": "Four soil-feeding termites including Macrognathotermes sunteri release 5–6% of their total carbon release in the form of methane (Cheng & Yang 2014).",
+     "text_es": "Cuatro termitas geófagas entre ellas Macrognathotermes sunteri liberan entre el 5 y el 6% de su liberación total de carbono en forma de metano (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

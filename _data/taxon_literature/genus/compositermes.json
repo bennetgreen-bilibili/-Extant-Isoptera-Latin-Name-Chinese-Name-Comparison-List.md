@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属征",
+   "heading_en": "Generic diagnosis",
+   "heading_es": "Diagnosis del género",
+   "paragraphs": [
+    {
+     "text": "肠刺白蚁属（Compositermes）由无兵蚁的解甲白蚁属（Anoplotermes）分出，特征是后肠 P2/P3 接合处有 15 个以上梳状刺，属下仅 1 种（程冬保、杨兆芬 2014）。",
+     "text_en": "Compositermes was separated from the soldierless genus Anoplotermes; it bears 15 or more comb-like spines at the P2/P3 junction of the hindgut and contains a single species (Cheng & Yang 2014).",
+     "text_es": "Compositermes fue separado del género sin soldados Anoplotermes; presenta 15 o más espinas en forma de peine en la unión P2/P3 del intestino posterior y contiene una sola especie (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "湖南的分布与别名",
@@ -53,6 +53,52 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "拟工蚁的全能性与共生传递",
+   "heading_en": "Totipotent false workers and symbiont transfer",
+   "heading_es": "Falsas obreras totipotentes y transmisión de simbiontes",
+   "paragraphs": [
+    {
+     "text": "据 Miura 等（2000）的研究，山林原白蚁（Hodotermopsis sjostedti）的幼蚁经 6 次蜕皮发育成拟工蚁，拟工蚁多数重复静止性蜕皮而保持原状，可按群体需要进入兵蚁路线或有翅成虫路线（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Miura et al. (2000), Cheng and Yang (2014) reports that the nymphs of Hodotermopsis sjostedti reach the false-worker stage after six moults and that most false workers then repeat stationary moults and remain unchanged, entering the soldier or the alate pathway as the colony requires.",
+     "text_es": "Citando a Miura et al. (2000), Cheng y Yang (2014) indica que las ninfas de Hodotermopsis sjostedti alcanzan el estadio de falsa obrera tras seis mudas y que la mayoría de las falsas obreras repiten luego mudas estacionarias y permanecen sin cambios, entrando en la vía de soldado o de alado según lo requiera la colonia.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "山林原白蚁（Hodotermopsis sjostedti）在孵出后 1~2 天的 1 龄幼蚁期即开始传递共生的原生生物，传递发生得很早。",
+     "text_en": "Hodotermopsis sjostedti begins transmitting its symbiotic protists when the young are first-instar nymphs only 1–2 days after hatching, so the transfer takes place very early.",
+     "text_es": "Hodotermopsis sjostedti comienza a transmitir sus protistas simbiontes cuando las crías son ninfas de primer estadio de solo 1–2 días tras la eclosión, por lo que la transferencia ocurre muy temprano.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "产甲烷菌与菌群记录",
+   "heading_en": "Methanogens and gut records",
+   "heading_es": "Metanógenos y registros intestinales",
+   "paragraphs": [
+    {
+     "text": "山林原白蚁（Hodotermopsis sjostedti）肠道产甲烷菌中，与原生生物结合者和附着于肠壁者的种系型不同，两种生活方式对应不同的菌系（程冬保、杨兆芬 2014）。",
+     "text_en": "The methanogens in the gut of Hodotermopsis sjostedti fall into different phylotypes according to whether they are attached to protists or to the gut wall, the two lifestyles corresponding to different strains.",
+     "text_es": "Los metanógenos del intestino de Hodotermopsis sjostedti pertenecen a filotipos distintos según estén unidos a protistas o a la pared intestinal, correspondiendo los dos modos de vida a estirpes diferentes.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "原白蚁属的肠道菌 16S rDNA 序列共 17 条，由 15 条细菌序列与 2 条古菌序列组成，全部取自日本所采的山林原白蚁（Hodotermopsis sjostedti）样本。",
+     "text_en": "In the statistical table compiled by Cheng and Yang (2014), Hodotermopsis has 17 gut 16S rDNA sequences, 15 bacterial and 2 archaeal, all obtained from samples of Hodotermopsis sjostedti collected in Japan.",
+     "text_es": "En la tabla estadística recopilada por Cheng y Yang (2014), Hodotermopsis presenta 17 secuencias intestinales de ADNr 16S, 15 bacterianas y 2 arqueanas, todas obtenidas de muestras de Hodotermopsis sjostedti recogidas en Japón.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -70,6 +116,11 @@
    "id": "S0367",
    "citation": "Miura, T.; Kamikouchi, A.; Sawata, M.; Takeuchi, H.; Natori, S.; Kubo, T.; Matsumoto, T. 1999. Soldier caste-specific gene expression in the mandibular glands of Hodotermopsis japonica (Isoptera: Termopsidae). Proceedings of the National Academy of Sciences.",
    "url": "https://doi.org/10.1073/pnas.96.24.13874"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

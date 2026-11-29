@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "峰白蚁属（Fastigitermes）自 Sjöstedt（1924）建立以来未见第 2 个种（程冬保、杨兆芬 2014）。",
+     "text_en": "Fastigitermes has held no second species since Sjöstedt (1924) established it (Cheng & Yang 2014).",
+     "text_es": "Fastigitermes no ha llegado a tener una segunda especie desde que Sjöstedt (1924) lo estableció (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Sjöstedt 1924"
+ ]
+}

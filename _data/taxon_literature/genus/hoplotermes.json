@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "武白蚁属（Hoplotermes）是 Light 于 1933 年命名的属，仅 1 种，产自新热带区；其属名语源为希腊语「武装」（程冬保、杨兆芬 2014）。",
+     "text_en": "Hoplotermes was named by Light in 1933 from the Greek word for armed; the genus contains 1 species in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Hoplotermes fue nombrado por Light en 1933 a partir del griego «armado»; el género contiene 1 especie de la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

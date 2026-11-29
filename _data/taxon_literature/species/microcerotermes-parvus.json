@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "漆酶与木质素降解",
+   "heading_en": "Laccase and lignin degradation",
+   "heading_es": "Lacasa y degradación de lignina",
+   "paragraphs": [
+    {
+     "text": "Mora 等（1998）在 4 种食木白蚁——小锯白蚁（Microcerotermes parvus）、成对三脉白蚁（Trinervitermes geminatus）、三脉三脉白蚁（Trinervitermes trinervius）等——中检出漆酶活性，而食土白蚁中未检出木质素降解酶（程冬保、杨兆芬 2014）。",
+     "text_en": "Mora et al. (1998) detected laccase activity in four wood-feeding termites, among them Microcerotermes parvus, Trinervitermes geminatus and Trinervitermes trinervius, but found no lignin-degrading enzymes in soil-feeding species (Cheng & Yang 2014).",
+     "text_es": "Mora et al. (1998) detectaron actividad lacasa en cuatro termitas xilófagas, entre ellas Microcerotermes parvus, Trinervitermes geminatus y Trinervitermes trinervius, pero no hallaron enzimas degradadoras de lignina en las especies humívoras (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "稳定同位素中的位置",
+   "heading_en": "Position in stable-isotope space",
+   "heading_es": "Posición en el espacio de isótopos estables",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》图 12.1 中，食木的小锯白蚁（Microcerotermes parvus）聚群位于图的左下角，即低 δ¹³C 与低 δ¹⁵N 一侧；8 种食土白蚁聚于右上角，取食高度腐烂树木的直角头白蚁（Cephalotermes rectangularis）与宿主白蚁（Termes hospes）居中。",
+     "text_en": "In figure 12.1 of Cheng and Yang (2014) the wood-feeding Microcerotermes parvus clusters in the lower left, at low δ¹³C and low δ¹⁵N, eight soil-feeding species cluster at the upper right, and Cephalotermes rectangularis, which feeds on heavily decayed wood, together with Termes hospes, lies between the two.",
+     "text_es": "En la figura 12.1 de Cheng y Yang (2014) la xilófaga Microcerotermes parvus se agrupa abajo a la izquierda, con δ¹³C y δ¹⁵N bajos, ocho especies humívoras lo hacen arriba a la derecha, y Cephalotermes rectangularis, que se alimenta de madera muy descompuesta, junto con Termes hospes, queda entre ambas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

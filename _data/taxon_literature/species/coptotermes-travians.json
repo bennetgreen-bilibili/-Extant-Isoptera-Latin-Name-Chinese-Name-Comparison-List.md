@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "马来西亚的重要害虫地位",
+   "heading_en": "Pest status in Malaysia",
+   "heading_es": "Estatus de plaga en Malasia",
+   "paragraphs": [
+    {
+     "text": "据 Ngee 等（2004）的统计，马来西亚近 180 种白蚁中重要有害种不到 10%，乳白蚁属是其中的重要害虫，典型代表为南亚乳白蚁（Coptotermes travians）；2003 年马来西亚用于白蚁防治的花费为 1000 万~1200 万美元（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Ngee et al. (2004), Cheng and Yang (2014) notes that fewer than 10% of the nearly 180 termite species in Malaysia are important pests, that Coptotermes is among the important genera and is typified by Coptotermes travians, and that Malaysia spent US$10–12 million on termite control in 2003.",
+     "text_es": "Citando a Ngee et al. (2004), Cheng y Yang (2014) señala que menos del 10 % de las casi 180 especies de termitas de Malasia son plagas importantes, que Coptotermes figura entre los géneros importantes y está representado por Coptotermes travians, y que Malasia gastó 10–12 millones de dólares en el control de termitas en 2003.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

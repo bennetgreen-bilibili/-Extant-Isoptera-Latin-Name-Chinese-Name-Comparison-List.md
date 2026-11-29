@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "基齿白蚁属（Basidentitermes）8 种，属名作者为 Holmgren，年份 1912（程冬保、杨兆芬 2014）。",
+     "text_en": "Eight species are recorded in Basidentitermes, named by Holmgren (1912; Cheng & Yang 2014).",
+     "text_es": "En Basidentitermes, nombrado por Holmgren (1912), se registran ocho especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

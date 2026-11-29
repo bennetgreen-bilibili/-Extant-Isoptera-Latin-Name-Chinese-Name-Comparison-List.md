@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "新北区西南部的同属种",
@@ -45,6 +45,21 @@
      "text_es": "Según el resumen, en su revisión del estado de las termitas no nativas de Florida, Scheffrahn (2013) registró que una única colonia de <i>Marginitermes hubbardi</i> recolectada cerca de Tampa fue destruida en 2002; los registros de la revisión se basan en especímenes testigo de la Colección de Termitas de la Universidad de Florida."
     }
    ]
+  },
+  {
+   "heading": "中文名的变更",
+   "heading_en": "Change of the Chinese name",
+   "heading_es": "Cambio del nombre chino",
+   "paragraphs": [
+    {
+     "text": "哈伯德边白蚁（Marginitermes hubbardi）曾称美缘木白蚁，中文正名现作哈伯德边白蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Marginitermes hubbardi was formerly called 美缘木白蚁, while its standard Chinese name is now 哈伯德边白蚁 (Cheng & Yang 2014).",
+     "text_es": "Marginitermes hubbardi se denominaba antes 美缘木白蚁, mientras que su nombre chino normalizado es hoy 哈伯德边白蚁 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -62,6 +77,11 @@
    "id": "S0390",
    "citation": "Scheffrahn, R. H. 2013. Overview and current status of non-native termites (Isoptera) in Florida. Florida Entomologist.",
    "url": "https://doi.org/10.1653/024.096.0311"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

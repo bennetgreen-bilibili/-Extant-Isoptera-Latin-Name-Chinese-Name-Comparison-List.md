@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "Archotermopsidae 的收窄",
@@ -15,6 +15,122 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "动白蚁属（Zootermopsis）有 4 种（含 2 个亚种），均分布于新北区（程冬保、杨兆芬 2014）。",
+     "text_en": "Zootermopsis has four species, including two subspecies, all in the Nearctic region.",
+     "text_es": "Zootermopsis tiene cuatro especies, dos de ellas subespecies, todas de la región neártica.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据属征记述，动白蚁属（Zootermopsis）的有翅成虫针突短、不超过腹部，复眼小至中等，前翅翅缝强烈拱起。",
+     "text_en": "Citing the generic diagnosis, Cheng and Yang (2014) describes the alates of Zootermopsis as having short styli that do not extend beyond the abdomen, small to medium compound eyes, and a strongly arched forewing suture.",
+     "text_es": "Citando la diagnosis genérica, Cheng y Yang (2014) describe los alados de Zootermopsis con estilos cortos que no sobrepasan el abdomen, ojos compuestos pequeños a medianos y una sutura alar anterior muy arqueada.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "动白蚁属（Zootermopsis）只有 1 种化石 Zootermopsis coloradensis（曾被定名为 Parotermes scudderi），发现于美国科罗拉多州，地质年代为渐新世。",
+     "text_en": "Zootermopsis has a single fossil, Zootermopsis coloradensis (once named Parotermes scudderi), from Colorado, USA, of Oligocene age.",
+     "text_es": "Zootermopsis tiene un solo fósil, Zootermopsis coloradensis (antes Parotermes scudderi), hallado en Colorado, EE. UU., de edad oligocena.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级与发育",
+   "heading_en": "Castes and development",
+   "heading_es": "Castas y desarrollo",
+   "paragraphs": [
+    {
+     "text": "据 Heath（1927）的发育研究，内华达动白蚁（Zootermopsis nevadensis）与狭颈动白蚁（Zootermopsis angusticollis）以经历 7 次蜕皮产生有翅成虫为特征，第 6 次蜕皮分出有翅成虫与兵蚁两条路线，幼年群体中兵蚁分化更早（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Heath (1927), Cheng and Yang (2014) reports that Zootermopsis nevadensis and Zootermopsis angusticollis produce alates after seven moults, the sixth moult marking the split between the alate and soldier pathways, and that soldiers differentiate earlier in young colonies.",
+     "text_es": "Citando a Heath (1927), Cheng y Yang (2014) refiere que Zootermopsis nevadensis y Zootermopsis angusticollis producen alados tras siete mudas, con la sexta muda como punto de separación entre las vías alada y de soldado, y que los soldados se diferencian antes en colonias jóvenes.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据各属有翅成虫的比例，有翅成虫占群体总个体数的比例在翅白蚁属为 30%、近新白蚁属为 14%~16%、动白蚁属（Zootermopsis）为 39%、胖身土白蚁为 28%~43%。",
+     "text_en": "Citing alate proportions by genus, Cheng and Yang (2014) gives 30% for 翅白蚁属, 14–16% for 近新白蚁属, 39% for Zootermopsis and 28–43% for 胖身土白蚁 as the share of alates in the colony.",
+     "text_es": "Citando las proporciones de alados por género, Cheng y Yang (2014) da 30 % para 翅白蚁属, 14–16 % para 近新白蚁属, 39 % para Zootermopsis y 28–43 % para 胖身土白蚁 como fracción de alados en la colonia.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "纤维素发酵",
+   "heading_en": "Cellulose fermentation",
+   "heading_es": "Fermentación de la celulosa",
+   "paragraphs": [
+    {
+     "text": "据 Odelson 与 Breznak（1985a，1985b）的研究，动白蚁属（Zootermopsis）肠道中的原白蚁丝毛虫按 C6H12O6+2H2O→2CH3COOH+2CO2+4H2 发酵纤维素（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Odelson and Breznak (1985a, 1985b), Cheng and Yang (2014) reports that the flagellate 原白蚁丝毛虫 in the gut of Zootermopsis ferments cellulose as C6H12O6+2H2O→2CH3COOH+2CO2+4H2.",
+     "text_es": "Citando a Odelson y Breznak (1985a, 1985b), Cheng y Yang (2014) refiere que el flagelado 原白蚁丝毛虫 del intestino de Zootermopsis fermenta la celulosa según C6H12O6+2H2O→2CH3COOH+2CO2+4H2.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据同一批无菌培养实验，动白蚁属的无菌培养原白蚁丝毛虫可将 1 个纤维素分子的葡萄糖单元发酵为 2 个乙酸、2 个二氧化碳与 4 个氢分子。",
+     "text_en": "In the same axenic culture experiments, Cheng and Yang (2014) reports that the isolated 原白蚁丝毛虫 ferments the glucose units of one cellulose molecule into two acetates, two carbon dioxides and four hydrogen molecules.",
+     "text_es": "En los mismos experimentos de cultivo axénico, Cheng y Yang (2014) refiere que el 原白蚁丝毛虫 aislado fermenta las unidades de glucosa de una molécula de celulosa en dos acetatos, dos dióxidos de carbono y cuatro moléculas de hidrógeno.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据肠道微电极的测定，动白蚁属（Zootermopsis）白蚁肠道中央的氢浓度最高，向四周形成陡降的放射状氢梯度。",
+     "text_en": "Citing microelectrode measurements, Cheng and Yang (2014) reports that hydrogen is most concentrated in the centre of the Zootermopsis gut and forms a steep radial gradient outwards.",
+     "text_es": "Citando mediciones con microelectrodos, Cheng y Yang (2014) registra que el hidrógeno se concentra más en el centro del intestino de Zootermopsis y forma un gradiente radial abrupto hacia el exterior.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "鞭毛虫的纯培养",
+   "heading_en": "Axenic culture of flagellates",
+   "heading_es": "Cultivo axénico de flagelados",
+   "paragraphs": [
+    {
+     "text": "据鞭毛虫培养史，原白蚁丝毛虫（Trichomitopsis termopsidis）是最早纯培养成功的白蚁共生鞭毛虫，研究者并据以证实了它降解纤维素的能力（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing the history of flagellate culture, Cheng and Yang (2014) reports that Trichomitopsis termopsidis was the first termite symbiotic flagellate obtained in pure culture, which allowed its ability to degrade cellulose to be demonstrated.",
+     "text_es": "Citando la historia del cultivo de flagelados, Cheng y Yang (2014) refiere que Trichomitopsis termopsidis fue el primer flagelado simbionte de termitas obtenido en cultivo puro, lo que permitió demostrar su capacidad de degradar celulosa.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据除菌实验，原白蚁丝毛虫（Trichomitopsis termopsidis）在去除细菌后仍能降解纤维素。",
+     "text_en": "Citing bacteria-free experiments, Cheng and Yang (2014) notes that Trichomitopsis termopsidis still degrades cellulose once its bacteria are removed.",
+     "text_es": "Citando experimentos sin bacterias, Cheng y Yang (2014) señala que Trichomitopsis termopsidis sigue degradando la celulosa una vez eliminadas sus bacterias.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据共培养实验，原白蚁丝毛虫（Trichomitopsis termopsidis）与亨氏甲烷螺菌（Methanospirillum hungatei）共培养时，鞭毛虫提高的生长产率促进了与其共生的产甲烷菌的生长。",
+     "text_en": "Citing co-culture experiments, Cheng and Yang (2014) reports that when Trichomitopsis termopsidis is grown with Methanospirillum hungatei, the higher growth yield of the flagellate promotes the growth of its methanogenic partner.",
+     "text_es": "Citando experimentos de cocultivo, Cheng y Yang (2014) refiere que al crecer Trichomitopsis termopsidis con Methanospirillum hungatei, el mayor rendimiento de crecimiento del flagelado favorece el crecimiento de su metanógeno asociado.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +138,13 @@
    "id": "S0196",
    "citation": "Wang, M.; Hellemans, S.; Šobotník, J.; et al. 2022. Phylogeny, biogeography and classification of Teletisoptera (Blattaria: Isoptera). Systematic Entomology.",
    "doi": "10.1111/syen.12548"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Heath H. 1927. Caste formation in the termite genus Termopsis."
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "马来白蚁属（Malaysiotermes）在东洋区有 2 种；属名由 Ahmad 于 1968 年拟定，取自马来西亚（Malaysia）一词（程冬保、杨兆芬 2014）。",
+     "text_en": "Malaysiotermes was named by Ahmad in 1968 after Malaysia, from which the name is taken; the genus contains 2 species, both Oriental (Cheng & Yang 2014).",
+     "text_es": "Malaysiotermes fue nombrado por Ahmad en 1968 a partir del nombre de Malasia; el género contiene 2 especies, ambas orientales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

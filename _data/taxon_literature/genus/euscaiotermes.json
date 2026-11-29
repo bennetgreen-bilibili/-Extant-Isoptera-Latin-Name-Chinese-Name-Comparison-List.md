@@ -1,0 +1,29 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Silvestri（1923）的研究，左转白蚁属（Euscaiotermes）属下只有 1 种，产东洋区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Silvestri (1923) cited in that book, Euscaiotermes is a monotypic genus of the Oriental region (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Silvestri (1923) citado en esa obra, Euscaiotermes es un género monotípico de la región oriental (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "Silvestri 1923"
+ ]
+}

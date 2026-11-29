@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "长颚白蚁属（Macrognathotermes）由 Miller 于 1991 年定名，属名由希腊语表示「大、长」的 macro- 与表示「颚」的 gnatho- 组成；因大颚白蚁属（Megagnathotermes）已用「大颚」之名，该属中文称为长颚白蚁属，属内 4 种，分布于澳洲区与巴布亚区（程冬保、杨兆芬 2014）。",
+     "text_en": "Macrognathotermes was named by Miller in 1991, joining the Greek macro-, large or long, with gnatho-, jaw; since Megagnathotermes already carries the Chinese name meaning large jaw, this genus is the long jaw termite in Chinese. It contains 4 species in the Australian and Papuan regions (Cheng & Yang 2014).",
+     "text_es": "Macrognathotermes fue nombrado por Miller en 1991, uniendo el griego macro-, «grande, largo», con gnatho-, «mandíbula»; como Megagnathotermes ya lleva el nombre chino de mandíbula grande, este género recibe el de mandíbula larga. Contiene 4 especies de las regiones australiana y papú (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

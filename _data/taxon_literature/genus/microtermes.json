@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "坦噶尼喀农田的巢室密度",
@@ -76,6 +76,36 @@
      "text_es": "En los ensayos de 1995/96 a 1999/2000, un cultivo previo de girasol o sorgo no suprimió la actividad de las termitas en el maíz siguiente, y el análisis económico mostró que la rotación con girasol era la opción más rentable."
     }
    ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "小白蚁属（Microtermes）共 66 种，中国有 3 种；属名由 Wasmann 于 1902 年发表，分布涵盖东洋区、非洲区、古北区与巴布亚区（程冬保、杨兆芬 2014）。",
+     "text_en": "Microtermes contains 66 species, three of them in China; the genus was published by Wasmann in 1902 and ranges over the Oriental, Afrotropical, Palaearctic and Papuan regions (Cheng & Yang 2014).",
+     "text_es": "Microtermes reúne 66 especies, tres de ellas en China; el género fue publicado por Wasmann en 1902 y se distribuye por las regiones oriental, afrotropical, paleártica y papú (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁防御",
+   "heading_en": "Worker defence",
+   "heading_es": "Defensa de las obreras",
+   "paragraphs": [
+    {
+     "text": "据小白蚁属（Microtermes）的行为观察，大工蚁比兵蚁更具进攻性；在无兵蚁的种类中工蚁的防御尤为重要，工蚁修建与封堵缺口是群体防御中最重要的组成部分（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing behavioural observations of Microtermes, Cheng and Yang (2014) notes that major workers are more aggressive than soldiers; in species without soldiers the workers carry the defence, and their building and plugging of breaches is the most important component of colony defence.",
+     "text_es": "Citando observaciones de comportamiento de Microtermes, Cheng y Yang (2014) señala que las obreras mayores son más agresivas que los soldados; en las especies sin soldados la defensa recae en las obreras, y su construcción y obturación de brechas es el componente más importante de la defensa de la colonia.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -98,6 +128,11 @@
    "id": "S0423",
    "citation": "Riekert H. F.; Van den Berg J. 2003. Evaluation of maize cultivars and rotation crops for resistance to damage by fungus-growing termites.",
    "doi": "10.1080/02571862.2003.10634911"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

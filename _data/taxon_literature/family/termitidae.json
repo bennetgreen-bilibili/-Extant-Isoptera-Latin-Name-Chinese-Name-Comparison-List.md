@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "工蚁足部外分泌腺的首次报道",
@@ -30,6 +30,184 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "上颚与头部",
+   "heading_en": "Mandibles and head",
+   "heading_es": "Mandíbulas y cabeza",
+   "paragraphs": [
+    {
+     "text": "白蚁科（Termitidae）左右上颚都小而不对称，右上颚通常有 2 枚缘齿（始钩白蚁属 Protohamitermes 为 3 枚），左上颚第 1 缘齿由第 1、2 缘齿愈合而成，其基部的缘齿即所谓「第 3 缘齿」（程冬保、杨兆芬 2014）。",
+     "text_en": "Both mandibles of Termitidae are small and asymmetrical, the right mandible usually has two marginal teeth (three in Protohamitermes), and the first marginal tooth of the left mandible results from the fusion of the first and second marginal teeth, so that the basal tooth is the so-called \"third marginal tooth\" (Cheng & Yang 2014).",
+     "text_es": "Ambas mandíbulas de Termitidae son pequeñas y asimétricas, la derecha suele tener dos dientes marginales (tres en Protohamitermes), y el primer diente marginal de la izquierda resulta de la fusión del primero y el segundo, de modo que el diente basal es el llamado «tercer diente marginal» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科后颏收缩、被膜质区包围，与低等白蚁后颏呈大盾状片、紧接后头孔的状态不同；后唇基同样被纵沟分为两部分，头顶中线复眼后方有囟。",
+     "text_en": "The postmentum of the family is constricted and surrounded by a membranous area, unlike the large shield-like postmentum attached to the occipital foramen in lower termites; the postclypeus is likewise divided by a longitudinal groove, and a fontanelle lies on the midline behind the compound eyes.",
+     "text_es": "El postmentón de la familia está constreñido y rodeado por un área membranosa, a diferencia del postmentón grande y en forma de escudo unido al foramen occipital de las termitas inferiores; el posclípeo también está dividido por un surco longitudinal y una fontanela se sitúa en la línea media detrás de los ojos compuestos.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科兵蚁前胸背板远小于头宽，与木白蚁科（大于或约等于头宽）、鼻白蚁科（略小于头宽）形成对照；触角不超过 22 节，一般为 14~18 节。",
+     "text_en": "The soldier pronotum of the family is much narrower than the head, in contrast to Kalotermitidae (wider than or about equal to the head) and Rhinotermitidae (slightly narrower); antennae do not exceed 22 articles and usually number 14–18.",
+     "text_es": "El pronoto del soldado de la familia es mucho más estrecho que la cabeza, en contraste con Kalotermitidae (más ancho o casi igual) y Rhinotermitidae (algo más estrecho); las antenas no superan los 22 artejos y suelen tener 14–18.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化道与腹板腺",
+   "heading_en": "Alimentary canal and sternal gland",
+   "heading_es": "Tubo digestivo y glándula esternal",
+   "paragraphs": [
+    {
+     "text": "白蚁科全科只有 4 根马氏管，无中肠盲囊，后肠无鞭毛虫，具混合节与骨化的肠瓣，这些特征把本科与所有低等白蚁区分开（程冬保、杨兆芬 2014）。",
+     "text_en": "Termitidae has only four Malpighian tubules throughout the family, no midgut caeca, no flagellates in the hindgut, and a mixed segment with a sclerotized enteric valve, features that separate the family from all lower termites (Cheng & Yang 2014).",
+     "text_es": "Termitidae tiene solo cuatro túbulos de Malpighi en toda la familia, ningún ciego del mesenterón, ningún flagelado en el intestino posterior y un segmento mixto con válvula entérica esclerotizada, rasgos que separan a la familia de todas las termitas inferiores (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "本科腹板腺的组织结构虽然种类众多却模式相同，相比鼻白蚁科有所简化，缺少 III 型细胞，腺体与鼻白蚁科腺体的前叶非常相似。",
+     "text_en": "Despite its many species, the sternal gland of the family follows a single structural pattern that is simplified relative to Rhinotermitidae, lacking type III cells, and the gland closely resembles the anterior lobe of the rhinotermitid gland.",
+     "text_es": "A pesar de sus muchas especies, la glándula esternal de la familia sigue un único patrón estructural simplificado respecto a Rhinotermitidae, carece de células de tipo III y se parece mucho al lóbulo anterior de la glándula de los Rinhotermitidae.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "林奈 1758 年只见到白蚁的工蚁与兵蚁，未发现有翅成虫，因此在无翅目（Aptera）下建立白蚁属（<i>Termes</i>）；1832 年 Brullé 把白蚁从脉翅目分出、建立等翅目（<i>Isoptera</i>），1895 年 Comstock 把 Isopteres 改为今名 Isoptera，此后一直沿用（程冬保、杨兆芬 2014）。",
+     "text_en": "Linnaeus in 1758 knew only workers and soldiers and no alates, and therefore placed the termites in the genus <i>Termes</i> within the wingless order Aptera; in 1832 Brullé separated them from the Neuroptera as the order <i>Isoptera</i>, and in 1895 Comstock changed the spelling Isopteres to the present <i>Isoptera</i>, which has been used ever since (Cheng & Yang 2014).",
+     "text_es": "Linneo en 1758 sólo conoció obreras y soldados y ningún alado, por lo que situó a las termitas en el género <i>Termes</i> dentro del orden áptero Aptera; en 1832 Brullé las separó de los neurópteros como orden <i>Isoptera</i>, y en 1895 Comstock cambió la grafía Isopteres por la actual <i>Isoptera</i>, empleada desde entonces.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "科级体系经历了多次改动：Holmgren 于 1911、1912 年把等翅目分为澳白蚁科（<i>Mastotermitidae</i>）、前白蚁科（<i>Protermitidae</i>）、中白蚁科（<i>Mesotermitidae</i>）与后白蚁科（<i>Metatermitidae</i>）4 个主要科；Snyder 1949 年的《世界白蚁名录》改用澳白蚁科、草白蚁科（<i>Hodotermitidae</i>）、木白蚁科（<i>Kalotermitidae</i>）、鼻白蚁科（<i>Rhinotermitidae</i>）与白蚁科（<i>Termitidae</i>）5 科 14 亚科的体系，为学术界所接受。",
+     "text_en": "According to the same taxonomic compilation, the family-level arrangement changed several times: in 1911 and 1912 Holmgren divided the Isoptera into four main families — <i>Mastotermitidae</i>, <i>Protermitidae</i>, <i>Mesotermitidae</i> and <i>Metatermitidae</i>; Snyder's 1949 world catalogue replaced this with a system of five families and fourteen subfamilies — <i>Mastotermitidae</i>, <i>Hodotermitidae</i>, <i>Kalotermitidae</i>, <i>Rhinotermitidae</i> and <i>Termitidae</i> — which was accepted by the scientific community.",
+     "text_es": "Según Cheng y Yang (2014) taxonómica, el arreglo a nivel de familia cambió varias veces: en 1911 y 1912 Holmgren dividió los Isoptera en cuatro familias principales —<i>Mastotermitidae</i>, <i>Protermitidae</i>, <i>Mesotermitidae</i> y <i>Metatermitidae</i>—; el catálogo mundial de Snyder de 1949 lo sustituyó por un sistema de cinco familias y catorce subfamilias —<i>Mastotermitidae</i>, <i>Hodotermitidae</i>, <i>Kalotermitidae</i>, <i>Rhinotermitidae</i> y <i>Termitidae</i>—, que fue aceptado por la comunidad científica.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "2009 年 Engel、Grimaldi 与 Krishna 对 56 种化石白蚁（25 属）和 38 种现生白蚁（36 属）的形态与生物学特征打分，重建了等翅目分类体系；2011 年 Engel <i>Euisoptera</i><i>Neoisoptera</i>两ParvorderNanorder；2013 年 4 月 25 日出版的《世界等翅目论述》<i>Blattaria</i>，书中仍沿用等翅目一名。属级统计显示，1901—1920 年 Holmgren 命名了 63 个白蚁新属，累计有效属数由 44 增至 107；至 2013 年世界累计描述有效白蚁属 293 属。",
+     "text_en": "In 2009 Engel, Grimaldi and Krishna scored the morphology and biology of 56 fossil termite species (25 genera) and 38 extant species (36 genera) and rebuilt the isopteran classification; in 2011 Engel renamed the two clades <i>Euisoptera</i> and <i>Neoisoptera</i> as a parvorder and a nanorder respectively; and the Treatise on the Isoptera of the World, published on 25 April 2013, formally placed termites within the <i>Blattaria</i> while continuing to use the name Isoptera. At genus level, Holmgren named 63 new termite genera between 1901 and 1920, raising the number of valid genera from 44 to 107, and by 2013 a total of 293 valid genera had been described.",
+     "text_es": "En 2009 Engel, Grimaldi y Krishna puntuaron la morfología y la biología de 56 especies fósiles de termitas (25 géneros) y 38 especies actuales (36 géneros) y reconstruyeron la clasificación de los Isoptera; en 2011 Engel renombró los dos clados <i>Euisoptera</i> y <i>Neoisoptera</i> como parvorden y nanorden, respectivamente; y el Treatise on the Isoptera of the World, publicado el 25 de abril de 2013, situó formalmente a las termitas dentro de <i>Blattaria</i> manteniendo el nombre Isoptera. A nivel de género, Holmgren describió 63 géneros nuevos entre 1901 y 1920, elevando el número de géneros válidos de 44 a 107, y hacia 2013 se habían descrito 293 géneros válidos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态与分布",
+   "heading_en": "Morphology and distribution",
+   "heading_es": "Morfología y distribución",
+   "paragraphs": [
+    {
+     "text": "白蚁科（<i>Termitidae</i>）有翅成虫的前翅翅鳞不明显、与后翅翅鳞重叠，翅不呈网状，前胸背板为鞍形；该科染色体数大多为 42 条，例外为 38、40 与 44 条（程冬保、杨兆芬 2014）。",
+     "text_en": "Alates of <i>Termitidae</i> have an inconspicuous forewing scale that overlaps the hindwing scale, wings that are not reticulate, and a saddle-shaped pronotum; the chromosome number is mostly 42, with 38, 40 and 44 as exceptions (Cheng & Yang 2014).",
+     "text_es": "Los alados de <i>Termitidae</i> presentan una escama alar anterior poco marcada que se superpone a la posterior, alas no reticuladas y un pronoto en forma de silla de montar; el número cromosómico es en su mayoría 42, con 38, 40 y 44 como excepciones (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "白蚁一般分布在南、北纬 45° 之间；东半球的分布北界在法国巴黎（约北纬 49°），西半球北界为加拿大温哥华一带（约北纬 52°30′）。分布受干旱限制，海拔 3000 m 以上很少发现白蚁，青藏高原的隆起使高原南部白蚁分布北界不超过北纬 30°；古白蚁属（<i>Archotermopsis</i>）、动白蚁属（<i>Zootermopsis</i>）与洞白蚁属（<i>Porotermes</i>）等少数原始类群可进入温带或较冷地区。",
+     "text_en": "Termites generally occur between 45° N and 45° S; the northern limit is about 49° N at Paris in the eastern hemisphere and about 52°30′ N near Vancouver in the western hemisphere. Distribution is limited by aridity, termites are rarely found above 3000 m, and the uplift of the Qinghai–Tibet Plateau keeps the northern limit south of 30° N on its southern flank; a few archaic groups such as <i>Archotermopsis</i>, <i>Zootermopsis</i> and <i>Porotermes</i> reach temperate or cooler regions.",
+     "text_es": "Las termitas se distribuyen en general entre los 45° N y los 45° S; el límite septentrional se sitúa hacia los 49° N en París para el hemisferio oriental y hacia los 52°30′ N cerca de Vancouver para el occidental. La distribución está limitada por la aridez, por encima de 3000 m rara vez se encuentran termitas, y el levantamiento de la meseta Qinghai-Tíbet mantiene el límite norte al sur de los 30° N en su vertiente meridional; algunos grupos arcaicos como <i>Archotermopsis</i>, <i>Zootermopsis</i> y <i>Porotermes</i> alcanzan regiones templadas o más frías.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "中国除新疆、青海、宁夏、内蒙古、黑龙江 5 省区外均有白蚁分布；北界经吉林公主岭、辽宁丹东、北京、山西介休、陕西韩城、甘肃文县至西藏察隅与墨脱，面积约占全国 40%，最北点位于吉林公主岭（北纬 43°11′）；海拔超过 2000 m 的白蚁只有 5 种。",
+     "text_en": "According to the same distributional compilation, termites occur everywhere in China except Xinjiang, Qinghai, Ningxia, Inner Mongolia and Heilongjiang; the northern boundary runs through Gongzhuling in Jilin, Dandong in Liaoning, Beijing, Jiexiu in Shanxi, Hancheng in Shaanxi and Wenxian in Gansu to Zayü and Mêdog in Tibet, covering about 40% of the country, with the northernmost point at Gongzhuling (43°11′ N). Only five species occur above 2000 m.",
+     "text_es": "Las termitas aparecen en toda China salvo Xinjiang, Qinghai, Ningxia, Mongolia Interior y Heilongjiang; el límite norte pasa por Gongzhuling (Jilin), Dandong (Liaoning), Pekín, Jiexiu (Shanxi), Hancheng (Shaanxi) y Wenxian (Gansu) hasta Zayü y Mêdog en el Tíbet, y abarca cerca del 40% del país, con el punto más septentrional en Gongzhuling (43°11′ N). Por encima de 2000 m sólo viven cinco especies.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化与共生",
+   "heading_en": "Digestion and symbiosis",
+   "heading_es": "Digestión y simbiosis",
+   "paragraphs": [
+    {
+     "text": "白蚁的内源性纤维素酶属糖基水解酶家族 9（GHF9），与家族中其他成员一样缺少纤维素结合域，这是其不能有效水解晶体纤维素的原因；完整的纤维素降解依赖内切葡聚糖酶（EG，EC 3.2.1.4）、纤维二糖水解酶（CBH，EC 3.2.1.91）与 β-葡糖苷酶（BG，EC 3.2.1.21）3 种酶协同，而白蚁自身产生的属只含 EG 与 BG、缺 CBH 的不完全纤维素酶，只能消化无定形半晶体区。白蚁内源性纤维素酶体系由 GHF9 的几个内切葡聚糖酶种内同源基因与 GHF1 的一个或几个 β-葡糖苷酶共同构成（程冬保、杨兆芬 2014）。",
+     "text_en": "Termite endogenous cellulases belong to glycoside hydrolase family 9 (GHF9) and, like other members of that family, lack a cellulose-binding domain, which is why crystalline cellulose is not hydrolysed efficiently. Complete cellulose breakdown requires three cooperating enzymes — endoglucanase (EG, EC 3.2.1.4), cellobiohydrolase (CBH, EC 3.2.1.91) and β-glucosidase (BG, EC 3.2.1.21) — whereas the termite's own enzymes form an incomplete cellulase system containing EG and BG but no CBH, able to digest only amorphous paracrystalline regions; the endogenous system consists of several GHF9 endoglucanase paralogues together with one or several GHF1 β-glucosidases (Cheng & Yang 2014).",
+     "text_es": "Las celulasas endógenas de las termitas pertenecen a la familia 9 de glicósido hidrolasas (GHF9) y, como otros miembros de esa familia, carecen de dominio de unión a celulosa, por lo que no hidrolizan eficazmente la celulosa cristalina. La degradación completa exige tres enzimas cooperantes —endoglucanasa (EG, EC 3.2.1.4), celobiohidrolasa (CBH, EC 3.2.1.91) y β-glucosidasa (BG, EC 3.2.1.21)—, mientras que las enzimas propias de la termita forman un sistema incompleto con EG y BG pero sin CBH, capaz de digerir sólo regiones amorfas paracristalinas; el sistema endógeno consta de varios parálogos de endoglucanasa GHF9 y una o varias β-glucosidasas GHF1 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "木聚糖的完全降解需要内切木聚糖酶、木糖苷酶、葡萄糖醛酸糖苷酶、甘露聚糖酶、阿拉伯糖苷酶、乙酰酯酶与阿魏酸酯酶（或香豆酸酯酶）7 类酶共同作用，木质素降解则涉及漆酶、木质素过氧化物酶、锰过氧化物酶、苯二酚氧化酶、芳香醇氧化酶与吡喃糖氧化酶等 6 类水解与氧化酶类。据 Mishra（1979）的测定，半纤维素在白蚁肠道内的降解率为 49%~78%；粪便分析显示 5%~83% 的木质素被降解，其中高砂象白蚁（<i>Nasutitermes takasagoensis</i>）能把木质素成分分解掉 28%。",
+     "text_en": "Complete degradation of xylan requires seven classes of enzymes — endoxylanase, xylosidase, glucuronosidase, mannanase, arabinosidase, acetylesterase and feruloylesterase (or coumaroylesterase) — while lignin breakdown involves six hydrolytic and oxidative classes, among them laccase, lignin peroxidase, manganese peroxidase, benzenediol oxidase, aryl alcohol oxidase and pyranose oxidase. Citing Mishra (1979), hemicellulose is degraded in the termite gut at 49–78%, and faecal analyses show 5–83% lignin loss, with <i>Nasutitermes takasagoensis</i> breaking down 28% of the lignin fraction.",
+     "text_es": "La degradación completa del xilano requiere siete clases de enzimas —endoxilanasa, xilosidasa, glucuronosidasa, mananasa, arabinosidasa, acetilesterasa y feruloilesterasa (o cumaroilesterasa)—, mientras que la lignina se degrada mediante seis clases hidrolíticas y oxidativas, entre ellas lacasa, lignina peroxidasa, manganeso peroxidasa, bencenodiol oxidasa, alcohol arílico oxidasa y piranosa oxidasa. Citando a Mishra (1979), la hemicelulosa se degrada en el intestino en un 49–78% y los análisis de heces muestran una pérdida de lignina del 5–83%, con <i>Nasutitermes takasagoensis</i> descomponiendo el 28% de la fracción lignínica.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "从低等白蚁肠道中获得的真菌分离物属半知菌类（Ascomycetes），从高等白蚁即白蚁科肠道中获得的属担子菌类（Basidiomycetes）；低等白蚁肠道原核生物对纤维素的消化贡献很小，高等白蚁以內源纤维素酶为主要酶源，而存在于低等白蚁肠道内的双重消化系统可同化 90% 以上的木质葡聚糖。白蚁科肠道内没有共生鞭毛虫、只有共生原核生物，其中肠是纤维素酶基因表达的场所，肠道菌群随品级与日龄变化，链球菌科在刚蜕皮的大工蚁中最为丰富。",
+     "text_en": "Fungal isolates from the guts of lower termites belong to the Ascomycetes, whereas those from higher termites, that is Termitidae, belong to the Basidiomycetes. Gut prokaryotes contribute little to cellulose digestion in lower termites, higher termites rely mainly on endogenous cellulases, and the dual digestion system of lower termites can assimilate more than 90% of wood glucans. Termitidae harbour no symbiotic flagellates but only prokaryotes; the midgut is the site of cellulase gene expression, the gut community changes with caste and age, and Streptococcaceae are most abundant in freshly moulted major workers.",
+     "text_es": "Los hongos aislados del intestino de termitas inferiores pertenecen a los Ascomycetes, mientras que los de termitas superiores, es decir Termitidae, pertenecen a los Basidiomycetes. Los procariotas intestinales contribuyen poco a la digestión de la celulosa en las termitas inferiores, las superiores dependen sobre todo de celulasas endógenas, y el sistema digestivo doble de las inferiores asimila más del 90% de los glucanos de la madera. Termitidae no alberga flagelados simbiontes sino sólo procariotas; el mesenterón es el sitio de expresión de los genes de celulasa, la comunidad intestinal cambia con la casta y la edad, y Streptococcaceae abunda en las obreras mayores recién mudadas.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食土白蚁与生态功能",
+   "heading_en": "Soil-feeding and ecological role",
+   "heading_es": "Alimentación de suelo y papel ecológico",
+   "paragraphs": [
+    {
+     "text": "20 世纪 90 年代已描述约 1100 种食土白蚁，占当时已知白蚁物种数的 50%、全部属类的 67%；食土白蚁肠道细菌密度只有食木高等白蚁的 1/10~1/5，糖基水解酶活性低，纤维素酶与木聚糖酶活性低且缺乏木质素降解酶，完整的植物纤维素不能被其利用。其肠道古菌的类 16S rRNA 信号比其他营养组白蚁强 5~10 倍，后肠后端氨浓度可达 130 mmol，为已报道土栖小型无脊椎动物中最高；身体组织的 δ15N 从食木白蚁的 3‰~5‰ 升到食土白蚁的 12‰~15‰（程冬保、杨兆芬 2014）。",
+     "text_en": "About 1100 soil-feeding termite species had been described by the 1990s, accounting for 50% of the then known species and 67% of all genera. Their gut bacterial density is only one tenth to one fifth that of wood-feeding higher termites, glycoside hydrolase activity is low, cellulase and xylanase activity is low and lignin-degrading enzymes are lacking, so intact plant cellulose cannot be used. Archaeal 16S rRNA-like signals are 5–10 times stronger than in other feeding groups, ammonia in the posterior hindgut reaches 130 mmol — the highest reported for small soil invertebrates — and tissue δ15N rises from 3–5‰ in wood feeders to 12–15‰ in soil feeders.",
+     "text_es": "Hacia los años noventa se habían descrito unas 1100 especies de termitas humívoras, el 50% de las especies entonces conocidas y el 67% de todos los géneros. Su densidad bacteriana intestinal es sólo una décima a una quinta parte de la de las termitas superiores xilófagas, la actividad de glicósido hidrolasas es baja, la de celulasa y xilanasa es baja y faltan enzimas ligninolíticas, por lo que no pueden aprovechar la celulosa vegetal intacta. Las señales de tipo 16S rRNA de arqueas son 5–10 veces más fuertes que en otros grupos tróficos, el amoniaco del intestino posterior alcanza 130 mmol —el valor más alto citado para pequeños invertebrados edáficos— y el δ15N tisular sube del 3–5‰ de las xilófagas al 12–15‰ de las humívoras.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Brauman 等（2000）与 Breznak、Brune（1994）的研究，已检测的 13 种食土白蚁中有 9 种的肠道以甲烷杆菌科占优势；食土白蚁肠道中产甲烷菌胜过产乙酸菌并可连续产生甲烷，其产甲烷菌比食木白蚁或培菌白蚁更丰富。由氢驱动的还原性产乙酸所产生的乙酸占白蚁后肠总乙酸量的 1/3，氢营养产甲烷只起微小作用；产乙酸作用在食木白蚁和一种食草白蚁中占优势，产甲烷作用则在食碎屑白蚁、培菌白蚁尤其食土白蚁中占优势。",
+     "text_en": "Citing Brauman et al. (2000) and Breznak and Brune (1994), Cheng and Yang (2014) reports that Methanobacteriaceae dominate the gut in 9 of 13 soil-feeding species examined; methanogens outcompete acetogens and produce methane continuously, and are more abundant than in wood-feeding or fungus-growing termites. Acetate formed by hydrogen-driven reductive acetogenesis supplies one third of the total acetate in the termite hindgut, while hydrogenotrophic methanogenesis plays only a minor role; acetogenesis predominates in wood feeders and in one grass-feeding species, whereas methanogenesis predominates in detritus feeders, fungus growers and especially soil feeders.",
+     "text_es": "Citando a Brauman et al. (2000) y a Breznak y Brune (1994), Cheng y Yang (2014) indica que Methanobacteriaceae dominan el intestino en 9 de las 13 especies humívoras examinadas; los metanógenos superan a los acetógenos y producen metano de forma continua, y son más abundantes que en las xilófagas o en las cultivadoras de hongos. El acetato generado por acetogénesis reductiva dependiente de hidrógeno aporta un tercio del acetato total del intestino posterior, mientras que la metanogénesis hidrogenotrófica sólo desempeña un papel menor; la acetogénesis predomina en xilófagas y en una especie graminívora, y la metanogénesis en detritívoras, cultivadoras de hongos y sobre todo humívoras.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "白蚁科约占现存白蚁种类的 75%，在许多热带生态系统中是最重要的分解者；热带土壤中可有多达 10 种白蚁共建地下蚁道综合体，各种的巢系互不联通。白蚁科物种数占白蚁大多数，但入侵白蚁只有 2 种。据 Freymann 等（2008）在巴西的报道，热带生态系统中 126 种白蚁取食 18 种哺乳动物的粪便，干燥季节约 1/3 的哺乳动物粪便被白蚁消耗；土壤中氨基己糖占 5%~13%。",
+     "text_en": "According to the same ecological compilation, Termitidae account for about 75% of extant termite species and are the most important decomposers in many tropical ecosystems; up to 10 termite species may share a subterranean gallery network in tropical soils while their nest systems remain separate. Termitidae dominate termite diversity, yet only two invasive termite species are known. Citing Freymann et al. (2008) in Brazil, 126 termite species feed on the dung of 18 mammal species in tropical ecosystems, and about one third of mammal dung is consumed by termites in the dry season; amino sugars make up 5–13% of the soil.",
+     "text_es": "Según Cheng y Yang (2014) ecológica, Termitidae representa cerca del 75% de las especies actuales de termitas y son los descomponedores más importantes en muchos ecosistemas tropicales; hasta 10 especies pueden compartir una red de galerías subterráneas en suelos tropicales mientras sus nidos permanecen separados. Termitidae domina la diversidad, pero sólo se conocen dos especies invasoras. Citando a Freymann et al. (2008) en Brasil, 126 especies de termitas consumen excrementos de 18 especies de mamíferos en ecosistemas tropicales, y en la estación seca cerca de un tercio del excremento es consumido por termitas; los aminoazúcares constituyen el 5–13% del suelo.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -43,6 +221,14 @@
    "citation": "Laffont, E. R.; Torales, G. J.; Coronel, J. M.; Arbino, M. O.; Godoy, M. C. 2004. Termite (Insecta, Isoptera) fauna from natural parks of the northeast region of Argentina. Scientia Agricola 61(6): 665–670.",
    "doi": "10.1590/s0103-90162004000600016",
    "url": "https://www.scielo.br/j/sa/a/X7SLZBZHRgxCFJnjsYkZf8P/?lang=en&format=pdf"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Mishra S C. 1979. Studies on deterioration of wood by insects. IV. Digestib山ty and digestion of major wood components by the tennite Neotermes bosei Snyder(Isoptera: Kalotermitidae). Material and Organismen, 14: 269-277 Mishra S C, Sen-Sanna P K.",
+  "Brune 1994"
  ]
 }

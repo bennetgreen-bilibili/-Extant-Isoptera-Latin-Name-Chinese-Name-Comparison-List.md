@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "暴雨后的分飞",
+   "heading_en": "Swarming after heavy rain",
+   "heading_es": "Enjambrazón tras lluvias fuertes",
+   "paragraphs": [
+    {
+     "text": "云南观察的 8 个海南土白蚁（Odontotermes hainanensis）巢在 5 月 18 日、6 月 7 日和 6 月 25 日暴雨后或连续雨后分飞，时间集中在 9:00~18:00，湿度 82%~91%、温度 21~25 ℃，分飞距离 300~400 m，多数有翅成虫降落在离洞口 3~4 m 处（程冬保、杨兆芬 2014）。",
+     "text_en": "8 Nests of Odontotermes hainanensis in Yunnan swarmed after heavy or continuous rain on 18 May, 7 June and 25 June, between 09:00 and 18:00, at 82 %–91 % humidity and 21–25 °C; dispersal reached 300–400 m, and most alates landed 3–4 m from the nest opening (Cheng & Yang 2014).",
+     "text_es": "8 Nidos de Odontotermes hainanensis en Yunnan enjambraron tras lluvias fuertes o continuas el 18 de mayo, el 7 y el 25 de junio, entre las 09:00 y las 18:00, con 82 %–91 % de humedad y 21–25 °C; la dispersión alcanzó 300–400 m y la mayoría de los alados aterrizó a 3–4 m de la boca del nido (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "土质堤坝上的同域危害",
+   "heading_en": "Co-occurring damage on earth dams",
+   "heading_es": "Daño conjunto en presas de tierra",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》对水利工程蚁害的记述，海南土白蚁（Odontotermes hainanensis）与黑翅土白蚁（Odontotermes formosanus）、云南土白蚁（Odontotermes yunnanensis）和黄翅大白蚁在同一地区危害中国的土质堤坝，靠贯穿内外坡的蚁道引起管涌、跌窝。",
+     "text_en": "In Cheng and Yang (2014)'s account of termite damage to waterworks, Odontotermes hainanensis damages earth dams in China together with Odontotermes formosanus, Odontotermes yunnanensis and Macrotermes barneyi in the same areas, its galleries running through both slopes and causing piping and collapse pits.",
+     "text_es": "En el relato de Cheng y Yang (2014) sobre los daños a las obras hidráulicas, Odontotermes hainanensis daña las presas de tierra de China junto con Odontotermes formosanus, Odontotermes yunnanensis y Macrotermes barneyi en las mismas zonas, con galerías que atraviesan ambos taludes y provocan tubificación y hundimientos.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

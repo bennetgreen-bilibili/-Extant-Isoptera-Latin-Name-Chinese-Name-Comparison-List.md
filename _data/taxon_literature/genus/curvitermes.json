@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "1985 年的属级关系与种检索表",
@@ -15,6 +15,36 @@
      "text_es": "Según el resumen, Fontes (1985) consideró que <i>Cyrilliotermes</i> está relacionado con <i>Curvitermes</i> y transfirió dos especies entonces situadas en <i>Curvitermes</i> a <i>Cyrilliotermes</i>; el mismo estudio aportó una clave de especies para <i>Curvitermes</i>."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Constantino 与 Carvalho（2011）的研究，两次调整（Fontes 1985 年的处理与这一修订）之后，曲白蚁属（Curvitermes）只剩下 2 种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Constantino and Carvalho (2011) cited in that book, two rounds of adjustment, by Fontes (1985) and by that revision, left Curvitermes with only two species (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Constantino y Carvalho (2011) citado en esa obra, dos rondas de ajuste, por Fontes (1985) y por esa revisión, dejaron a Curvitermes con sólo dos especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "属的建立",
+   "heading_en": "Establishment of the genus",
+   "heading_es": "Establecimiento del género",
+   "paragraphs": [
+    {
+     "text": "曲白蚁属（Curvitermes）最早的记载来自 1912 年的 Holmgren，产地在新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "Curvitermes was named by Holmgren in 1912 and is distributed in the Neotropical region (Cheng & Yang 2014).",
+     "text_es": "Curvitermes fue nombrado por Holmgren en 1912 y se distribuye en la región neotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,13 @@
    "id": "S0387",
    "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical Region (Isoptera, Termitidae). Revista Brasileira de Zoologia.",
    "url": "https://doi.org/10.1590/s0101-81751985000100002"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Carvalho S H C, Constantino R. 2011. Taxonomic revision of the Neotropical termite genus Curvitermes Holmgren (Isoptera: Termitidae: Syntermitinae)."
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "分类地位与澳大利亚的分布",
@@ -15,6 +15,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "食物供给与品级发育",
+   "heading_en": "Food supply and caste development",
+   "heading_es": "Suministro de alimento y desarrollo de castas",
+   "paragraphs": [
+    {
+     "text": "据 Korb 和 Katrantzis（2004）的研究，食物不足的第二堆砂白蚁（Cryptotermes secundus）群体中渐进性蜕皮的发生率明显高于食物充足的群体，且不出现倒退性蜕皮，食物短缺使群体分化出更多若蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing Korb and Katrantzis (2004), Cheng and Yang (2014) reports that progressive moults are markedly more frequent in food-poor colonies of Cryptotermes secundus than in well-fed ones and that regressive moults do not occur, food shortage causing the colony to differentiate more nymphs.",
+     "text_es": "Citando a Korb y Katrantzis (2004), Cheng y Yang (2014) indica que las mudas progresivas son mucho más frecuentes en colonias pobres en alimento de Cryptotermes secundus que en las bien alimentadas y que no se producen mudas regresivas, de modo que la escasez de alimento hace que la colonia diferencie más ninfas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "据 Korb（2008）的研究，第二堆砂白蚁（Cryptotermes secundus）筑单块型蚁巢，拟工蚁具全能性，可发育为不育兵蚁、补充型繁殖蚁或有翅繁殖蚁，具体走向取决于群体当时的需求。",
+     "text_en": "Citing Korb (2008), Cheng and Yang (2014) describes Cryptotermes secundus as building a single-piece nest in which the false workers are totipotent and can develop into sterile soldiers, replacement reproductives or alate reproductives, the outcome depending on the colony's current needs.",
+     "text_es": "Citando a Korb (2008), Cheng y Yang (2014) describe a Cryptotermes secundus como constructor de un nido de una sola pieza en el que las falsas obreras son totipotentes y pueden convertirse en soldados estériles, reproductores de reemplazo o reproductores alados, según las necesidades del momento de la colonia.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "野外融合群体",
+   "heading_en": "Fused colonies in the field",
+   "heading_es": "Colonias fusionadas en el campo",
+   "paragraphs": [
+    {
+     "text": "据 Korb 和 Roux（2012）的调查，澳大利亚野外的第二堆砂白蚁（Cryptotermes secundus）群体中，融合群体所占比例超过 25%，说明这一以单块型蚁巢营固着生活的种类在自然条件下并不排斥同种个体的合并（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing a survey by Korb and Roux (2012), Cheng and Yang (2014) reports that more than 25% of the Cryptotermes secundus colonies studied in the Australian field were fused colonies, showing that this species, which lives in a single-piece nest, does not exclude the merging of conspecific individuals under natural conditions.",
+     "text_es": "Citando un estudio de Korb y Roux (2012), Cheng y Yang (2014) indica que más del 25 % de las colonias de Cryptotermes secundus estudiadas en el campo en Australia eran colonias fusionadas, lo que muestra que esta especie, que habita un nido de una sola pieza, no excluye la fusión de individuos conespecíficos en condiciones naturales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +60,15 @@
    "id": "S0187",
    "citation": "Gay, F. J.; Watson, J. A. L. 1982. The genus Cryptotermes in Australia (Isoptera: Kalotermitidae). Australian Journal of Zoology, Supplementary Series 88.",
    "doi": "10.1071/AJZS088"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Katrantzis 2004",
+  "Korb J. 2008. The ecology of social evolution in termites// Korb J, Heinze J. Ecology of social evolution.",
+  "Roux 2012"
  ]
 }

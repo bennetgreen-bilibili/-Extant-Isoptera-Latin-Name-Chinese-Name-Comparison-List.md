@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "多毛白蚁属（Hirtitermes）的分布限于东洋区，《白蚁学》统计 3 种；属名由 Holmgren 于 1912 年拟定，取拉丁语「多毛」的意思。",
+     "text_en": "Hirtitermes was named by Holmgren in 1912 from the Latin word meaning hairy; the genus contains 3 species, all Oriental (Cheng & Yang 2014).",
+     "text_es": "Hirtitermes fue nombrado por Holmgren en 1912 a partir del latín «peludo»; el género contiene 3 especies, todas orientales (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "名称沿革",
+   "heading_en": "Nomenclatural history",
+   "heading_es": "Historia nomenclatural",
+   "paragraphs": [
+    {
+     "text": "舍斯泰特乳白蚁（Coptotermes sjostedti）曾称非洲乳白蚁，也曾称斯氏乳白蚁，两个旧称都指向同一非洲物种（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes sjostedti was formerly called 非洲乳白蚁 and also 斯氏乳白蚁, both older names referring to the same African species (Cheng & Yang 2014).",
+     "text_es": "Coptotermes sjostedti se denominaba antes 非洲乳白蚁 y también 斯氏乳白蚁, dos nombres antiguos que designan la misma especie africana (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

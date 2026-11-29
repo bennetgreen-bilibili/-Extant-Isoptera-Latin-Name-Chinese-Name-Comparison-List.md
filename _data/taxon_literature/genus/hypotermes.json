@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "Termitotrox 甲虫的新寄主属",
@@ -15,6 +15,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "异名处理",
+   "heading_en": "Synonymy",
+   "heading_es": "Sinonimia",
+   "paragraphs": [
+    {
+     "text": "地白蚁属（Hypotermes）有 13 种，产于东洋区，属名由 Holmgren 于 1913 年以希腊语词头 hyp-（下）构成（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the World Catalogue of Isoptera cited in Cheng and Yang (2014), the genus in which these termites were earlier placed is a synonym of Hypotermes, and its species were transferred to Hypotermes.",
+     "text_es": "Según el catálogo mundial de Isoptera citado en Cheng y Yang (2014), el género en el que antes se situaban estas termitas es sinónimo de Hypotermes, y sus especies se trasladaron a Hypotermes.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "地白蚁属（Hypotermes）由 Holmgren 于 1913 年定名，属名由希腊语表示「下」的词头 hyp- 构成；属内 13 种，分布于东洋区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the data in Cheng and Yang (2014), Hypotermes was named by Holmgren in 1913, the name built on the Greek prefix hyp-, meaning below; the genus contains 13 species in the Oriental region.",
+     "text_es": "Según los datos de Cheng y Yang (2014), Hypotermes fue nombrado por Holmgren en 1913, con un nombre formado sobre el prefijo griego hyp-, «debajo»; el género contiene 13 especies de la región oriental.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,11 @@
    "id": "S0354",
    "citation": "Maruyama, M. 2012. Termitotrox cupido sp. n. (Coleoptera, Scarabaeidae), a new termitophilous scarab species from the Indo-Chinese subregion, associated with Hypotermes termites. ZooKeys.",
    "url": "https://doi.org/10.3897/zookeys.254.4285"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

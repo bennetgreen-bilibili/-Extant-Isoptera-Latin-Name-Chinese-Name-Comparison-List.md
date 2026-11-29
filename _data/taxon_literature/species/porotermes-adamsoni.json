@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "塔斯马尼亚桉树林中的危害",
@@ -23,6 +23,59 @@
      "text_es": "El daño consiste principalmente en un grave defecto central del duramen: se forma una cavidad tubular en el centro del tronco, las galerías se disponen de forma concéntrica y a veces se acompañan de pudrición; el 60% de los trozos para sierra evaluados fueron rechazados tras el aserrado por ser el defecto demasiado grande, y el 43% de todos los trozos potenciales para pasta fueron degradados a pasta opcional (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "腹板腺与后腹板腺",
+   "heading_en": "Sternal and poststernal glands",
+   "heading_es": "Glándulas esternal y postesternales",
+   "paragraphs": [
+    {
+     "text": "亚当森洞白蚁（Porotermes adamsoni）工蚁的单个腹板腺位于第 4 腹片前，约 500×900×70 µm，是胄白蚁科中尺寸较大的记录之一（程冬保、杨兆芬 2014）。",
+     "text_en": "The single worker sternal gland of Porotermes adamsoni lies in front of sternite 4 and measures about 500 × 900 × 70 µm, one of the larger records in Stolotermitidae (Cheng & Yang 2014).",
+     "text_es": "La única glándula esternal de la obrera de Porotermes adamsoni se sitúa delante del esternito 4 y mide unos 500 × 900 × 70 µm, uno de los registros mayores de Stolotermitidae (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "雄性有 2 个后腹板腺，位于第 8、9 腹片，约 230~320×990~1360×20 µm，由 I 型与 III 型细胞构成，用于分飞后的短距离招引。",
+     "text_en": "Males have two poststernal glands on sternites 8–9, about 230–320 × 990–1360 × 20 µm, built of type I and type III cells and used for short-range attraction after the nuptial flight.",
+     "text_es": "Los machos tienen dos glándulas postesternales en los esternitos 8–9, de unos 230–320 × 990–1360 × 20 µm, formadas por células de tipo I y III y utilizadas para la atracción a corta distancia tras el vuelo nupcial.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "补充繁殖蚁与分飞",
+   "heading_en": "Replacement reproductives and swarming",
+   "heading_es": "Reproductores de sustitución y enjambrazón",
+   "paragraphs": [
+    {
+     "text": "亚当森洞白蚁（Porotermes adamsoni）群体中补充型繁殖蚁比原始型常见，以拟工蚁型为主，兼有幼蚁型与翅芽型，次级繁殖蚁会替代原始繁殖蚁；该种为一次性分飞种类，产地记为大洋洲（程冬保、杨兆芬 2014）。",
+     "text_en": "Replacement reproductives are commoner than primaries in colonies of Porotermes adamsoni, mostly ergatoid but also nymphoid and brachypterous, and secondary reproductives replace the primaries; the species is a single swarmer, recorded from Oceania (Cheng & Yang 2014).",
+     "text_es": "En las colonias de Porotermes adamsoni los reproductores de sustitución son más frecuentes que los primarios, sobre todo ergatoides, pero también ninfoides y braquípteros, y los secundarios reemplazan a los primarios; la especie es de enjambrazón única y se registra en Oceanía (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "湿木白蚁与旧称",
+   "heading_en": "A damp-wood termite and its former name",
+   "heading_es": "Una termita de madera húmeda y su nombre anterior",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》对湿木白蚁的记述，亚当森洞白蚁（Porotermes adamsoni）属湿木白蚁，偶尔通过潮湿的木材进入室内危害；该种曾称澳洲盲白蚁。",
+     "text_en": "In Cheng and Yang (2014)'s account of damp-wood termites, Porotermes adamsoni is a damp-wood species that occasionally enters buildings in damp timber and causes damage; it was formerly called the Australian blind termite.",
+     "text_es": "En el relato de Cheng y Yang (2014) sobre las termitas de madera húmeda, Porotermes adamsoni es una especie de madera húmeda que a veces penetra en los edificios con madera húmeda y causa daños; antes se la llamaba termita ciega australiana.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +83,11 @@
    "id": "S0295",
    "citation": "Elliott, H. J.; Bashford, R. 1984. Incidence and effects of the dampwood termite, Porotermes adamsoni,in two Tasmanian east coast eucalypt forests. Australian Forestry.",
    "doi": "10.1080/00049158.1984.10675973"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

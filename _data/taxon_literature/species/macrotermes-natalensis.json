@@ -15,6 +15,52 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "获得性酶假说与分飞方式",
+   "heading_en": "The acquired-enzyme hypothesis and dispersal flights",
+   "heading_es": "La hipótesis de las enzimas adquiridas y los vuelos de dispersión",
+   "paragraphs": [
+    {
+     "text": "Martin 与 Martin（1979）首先在纳塔尔大白蚁（Macrotermes natalensis）消化道内发现获得性酶，并由此提出获得性酶假说（程冬保、杨兆芬 2014）。",
+     "text_en": "Martin and Martin (1979) first detected acquired enzymes in the digestive tract of Macrotermes natalensis and proposed the acquired-enzyme hypothesis on that basis.",
+     "text_es": "Martin y Martin (1979) detectaron por primera vez enzimas adquiridas en el tubo digestivo de Macrotermes natalensis y propusieron con ello la hipótesis de las enzimas adquiridas.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "分飞记录把纳塔尔大白蚁（Macrotermes natalensis）列为非洲的一次性分飞种类。",
+     "text_en": "Dispersal records compiled in Cheng and Yang (2014) list Macrotermes natalensis among the African species that swarm only once.",
+     "text_es": "Los registros de dispersión recopilados en Cheng y Yang (2014) incluyen a Macrotermes natalensis entre las especies africanas que enjambran una sola vez.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢内生物量与营养成分",
+   "heading_en": "Colony biomass and nutrient content",
+   "heading_es": "Biomasa de la colonia y contenido nutricional",
+   "paragraphs": [
+    {
+     "text": "巢群统计显示，纳塔尔大白蚁（Macrotermes natalensis）70% 的群体在地表以上、30% 在地下；小巢约 5000 头、中巢 45000 头、大巢 20 万头（程冬保、杨兆芬 2014）。",
+     "text_en": "Colony censuses in Cheng and Yang (2014) show that 70% of a colony of Macrotermes natalensis stands above ground and 30% below, with about 5000 individuals in small nests, 45000 in medium ones and 200000 in large ones.",
+     "text_es": "Los censos de colonias de Cheng y Yang (2014) muestran que el 70% de la colonia de Macrotermes natalensis está sobre el suelo y el 30% bajo tierra, con unos 5000 individuos en nidos pequeños, 45000 en medianos y 200000 en grandes.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "营养成分表把纳塔尔大白蚁（Macrotermes natalensis）的维生素含量列为维生素 A 2.56 μg、B2 1.54 mg、C 3.01 mg，均以每 100 g 计。",
+     "text_en": "Measurements compiled in Cheng and Yang (2014) give, per 100 g of Macrotermes natalensis, 2.56 μg vitamin A, 1.54 mg vitamin B2 and 3.01 mg vitamin C.",
+     "text_es": "Las mediciones recopiladas en Cheng y Yang (2014) dan, por 100 g de Macrotermes natalensis, 2,56 μg de vitamina A, 1,54 mg de vitamina B2 y 3,01 mg de vitamina C.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +68,13 @@
    "id": "S0462",
    "citation": "Ruelle, J.-E. 1970. A revision of the termites of the genus Macrotermes from the Ethiopian region (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology 24: 363–444.",
    "doi": "10.5962/bhl.part.1525"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Martin M M, Martin J S. 1979. The distribution and origins of the cellulolytic enzymes of the higher termite Macrotermes natalensis. Physiological Zoology, 52: 11-21"
  ]
 }

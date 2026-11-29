@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "铲白蚁属（Batillitermes）的成立见于 Uys 1994 年的工作，涵盖 2 个种（程冬保、杨兆芬 2014）。",
+     "text_en": "Batillitermes was named by Uys in 1994 and contains two species (Cheng & Yang 2014).",
+     "text_es": "Batillitermes fue nombrado por Uys en 1994 y comprende dos especies (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

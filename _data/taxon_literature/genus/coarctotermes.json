@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "狭义属的四个种与南非首记",
@@ -23,6 +23,21 @@
      "text_es": "Los estudios posteriores ampliaron el género a los distritos de Potgietersrus, Pietersburg, Soutpansberg, Lydenburg, Sibasa, Letaba, Pilgrim's Rest, Nelspruit, Barberton e Ingwavuma, con otro registro del distrito de Hlatikulu, en Suazilandia; este género tropical parece entrar en Sudáfrica solo en el Sandveld subtropical, y las montañas Lebombo del Parque Nacional Kruger, Suazilandia y Zululandia han proporcionado la cosecha más rica. En el diagnóstico, en <i>Coarctotermes</i> los dientes marginales primero y segundo fusionados de la mandíbula izquierda de la casta imago–obrera se unen al tercer diente marginal por un margen cortante más o menos uniformemente cóncavo, sin la hendidura profunda que presenta <i>Fulleritermes</i>."
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Holmgren（1912）的研究，缩狭白蚁属（Coarctotermes）建立时在非洲区已记 4 种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Holmgren (1912) cited in that book, Coarctotermes contained four species at its establishment and occurs in the Afrotropical region (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Holmgren (1912) citado en esa obra, Coarctotermes contenía cuatro especies al establecerse y se encuentra en la región afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,13 @@
    "id": "S0336",
    "citation": "Coaton, W. G. H. 1962. Survey of the termites of the Kruger National Park (including diagnosis of Fulleritermes gen. nov.: Nasutitermitinae). Koedoe 5(1).",
    "url": "https://doi.org/10.4102/koedoe.v5i1.842"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Holmgren N. 1912. Termitenstudien III. Systematik der Termiten. Die Familien Metatermitidac."
  ]
 }

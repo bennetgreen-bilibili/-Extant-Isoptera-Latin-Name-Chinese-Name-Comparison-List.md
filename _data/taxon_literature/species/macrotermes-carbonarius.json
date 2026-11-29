@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "四龄幼蚁的鉴别特征",
@@ -30,6 +30,36 @@
      "text_es": "En el estudio de Appalasamy et al. (2021), <i>Macrotermes carbonarius</i> presenta soldados mayores y menores dimórficos y rindió 0.68 g de fluido defensivo por cada 100 soldados, claramente menos que los 2.93 g obtenidos de <i>Globitermes sulphureus</i>; su extracto resultó repelente de clase IV-V para obreros de <i>Macrotermes gilvus</i>, con 68.57% de repelencia a 1 mg/ml y 98.00% a 20 mg/ml, el valor más alto de las dos especies; la cromatografía de gases-espectrometría de masas detectó seis compuestos principales, siendo el ácido octadecanoico el más abundante (20.95 mg/l) y el laurato de metilo el menos (0.76 mg/l), y la cromatografía en capa fina dio cuatro bandas con Rf de 0.11, 0.27, 0.42 y 0.70."
     }
    ]
+  },
+  {
+   "heading": "露天觅食与觅食孔",
+   "heading_en": "Open-air foraging and foraging holes",
+   "heading_es": "Forrajeo al aire libre y agujeros de forrajeo",
+   "paragraphs": [
+    {
+     "text": "炭色大白蚁（Macrotermes carbonarius）露天觅食，经放射状地下蚁道到达地表的小坑，觅食孔通常在晚上打开，兵蚁在两侧保护工蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Macrotermes carbonarius forages in the open, reaching small surface pits through radiating underground galleries; the foraging holes usually open at night, with soldiers guarding the workers on both sides (Cheng & Yang 2014).",
+     "text_es": "Macrotermes carbonarius forrajea al descubierto y llega a pequeñas fosas superficiales por galerías subterráneas radiales; los agujeros de forrajeo suelen abrirse de noche, con soldados que protegen a las obreras por ambos lados (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "截获名录中的中文名",
+   "heading_en": "The Chinese name used in interception lists",
+   "heading_es": "El nombre chino de las listas de interceptación",
+   "paragraphs": [
+    {
+     "text": "中国口岸截获名录把该种记作炭状大白蚁，中文正名现作炭色大白蚁（Macrotermes carbonarius；程冬保、杨兆芬 2014）。",
+     "text_en": "The Chinese port interception lists compiled in Cheng and Yang (2014) record this species as 炭状大白蚁, whereas its standard Chinese name is now 炭色大白蚁 (Macrotermes carbonarius).",
+     "text_es": "Las listas chinas de interceptación portuaria recopiladas en Cheng y Yang (2014) registran esta especie como 炭状大白蚁, mientras que su nombre chino normalizado es hoy 炭色大白蚁 (Macrotermes carbonarius).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +72,11 @@
    "id": "S0344",
    "citation": "Appalasamy, S.; Alia Diyana, M. H.; Arumugam, N.; Boon, J. G. 2021. Evaluation of the chemical defense fluids of Macrotermes carbonarius and Globitermes sulphureus as possible household repellents and insecticides. Scientific Reports 11.",
    "doi": "10.1038/s41598-020-80018-5"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

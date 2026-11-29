@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "肠道鞭毛虫组合",
@@ -61,6 +61,36 @@
      "text_es": "Según el resumen, la proporción de sexos de los pseudergados y de los soldados de esta especie está fuertemente sesgada hacia los machos, un rasgo que suele encontrarse solo en termitas con obreras verdaderas; los autores consideraron por ello que <i>Glossotermes oculatus</i> está cerca de un umbral en el que la transición a una casta de obreras verdaderas podría ocurrir con facilidad."
     }
    ]
+  },
+  {
+   "heading": "雄性的兵蚁路线",
+   "heading_en": "A male soldier line",
+   "heading_es": "Una línea de soldados masculina",
+   "paragraphs": [
+    {
+     "text": "眼显舌白蚁（Glossotermes oculatus）巢内的兵蚁全为雄性，它们来自 1 龄、2 龄和 3 龄拟工蚁，先成为前兵蚁再成为兵蚁；群体则经 2 龄幼蚁期发育成拟工蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "All soldiers in colonies of Glossotermes oculatus are male and derive from first-, second- and third-instar false workers that pass through a presoldier stage before becoming soldiers, while the colony passes through a second-instar nymphal stage on the way to false workers (Cheng & Yang 2014).",
+     "text_es": "Todos los soldados de las colonias de Glossotermes oculatus son machos y proceden de falsas obreras de primero, segundo y tercer estadio que pasan por una fase de presoldado antes de ser soldados, mientras que la colonia atraviesa un estadio ninfal de segundo instar antes de producir falsas obreras (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "补充繁殖蚁的类型",
+   "heading_en": "Types of replacement reproductives",
+   "heading_es": "Tipos de reproductores de reemplazo",
+   "paragraphs": [
+    {
+     "text": "眼显舌白蚁（Glossotermes oculatus）所有群体中都有无翅型补充繁殖蚁，翅芽型很少；若把含有若蚁的群体隔离，则会大量产生翅芽型补充繁殖蚁（程冬保、杨兆芬 2014）。",
+     "text_en": "Wingless replacement reproductives occur in every colony of Glossotermes oculatus whereas brachypterous ones are rare, but isolating a group containing nymphs causes brachypterous replacement reproductives to appear in large numbers (Cheng & Yang 2014).",
+     "text_es": "Los reproductores de reemplazo ápteros aparecen en todas las colonias de Glossotermes oculatus mientras que los braquípteros son raros, pero al aislar un grupo que contiene ninfas los reproductores de reemplazo braquípteros se producen en gran número (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -78,6 +108,11 @@
    "id": "S0388",
    "citation": "Bourguignon, T.; Šobotník, J.; Hanus, R.; Roisin, Y. 2009. Developmental pathways of Glossotermes oculatus (Isoptera, Serritermitidae): at the cross-roads of worker caste evolution in termites. Evolution & Development.",
    "url": "https://doi.org/10.1111/j.1525-142x.2009.00373.x"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

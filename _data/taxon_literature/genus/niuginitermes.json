@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "分类与分布",
+   "heading_en": "Taxonomy and distribution",
+   "heading_es": "Taxonomía y distribución",
+   "paragraphs": [
+    {
+     "text": "新几内亚白蚁属（Niuginitermes）由 Roisin 与 Pasteels 于 1996 年建立，属名采用当地人对新几内亚（New Guinea）的拼写；该属产于巴布亚区（程冬保、杨兆芬 2014）。",
+     "text_en": "Niuginitermes was named by Roisin and Pasteels in 1996, the name using the local spelling of New Guinea; the genus occurs in the Papuan region (Cheng & Yang 2014).",
+     "text_es": "Niuginitermes fue nombrado por Roisin y Pasteels en 1996, con el nombre según la grafía local de Nueva Guinea; el género se encuentra en la región papú (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

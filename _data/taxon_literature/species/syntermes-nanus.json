@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "巴西东北甘蔗园中的记录与害虫地位（2004）",
@@ -15,6 +15,36 @@
      "text_es": "Según el resumen, <i>Syntermes nanus</i> es una de las cuatro especies registradas en plantaciones de caña de azúcar del nordeste de Brasil y se citó por primera vez asociada a este cultivo; Miranda et al. (2004) la evaluaron como no potencialmente plaga."
     }
    ]
+  },
+  {
+   "heading": "南美最重的林业害虫",
+   "heading_en": "The worst forestry pest of South America",
+   "heading_es": "La peor plaga forestal de Sudamérica",
+   "paragraphs": [
+    {
+     "text": "据《白蚁学》汇总的南美蚁害资料，侏儒聚白蚁（Syntermes nanus）是南美危害最严重的白蚁，某些地区的致死率可高达 70%，受害对象以林木为主。",
+     "text_en": "According to the South American damage data compiled in Cheng and Yang (2014), Syntermes nanus is the most destructive termite of the continent, killing up to 70 % of trees in some areas, mainly in forestry plantations.",
+     "text_es": "Según los datos de daños sudamericanos recopilados en Cheng y Yang (2014), Syntermes nanus es la termita más destructiva del continente, con mortalidad de hasta el 70 % de los árboles en algunas zonas, sobre todo en plantaciones forestales.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "聚白蚁属的中文正名",
+   "heading_en": "The Chinese name of the genus",
+   "heading_es": "El nombre chino del género",
+   "paragraphs": [
+    {
+     "text": "《白蚁学》原文以「象鼻」形容这一类的头部形态，本站采用的中文正名为侏儒聚白蚁（Syntermes nanus），属名为聚白蚁属（Syntermes），种加词 nanus 指体型小。",
+     "text_en": "The book's original wording describes the head shape of this group with the image of an elephant trunk; the standard Chinese name used here is Zhu-ru swarm termite for Syntermes nanus, combining the genus name Syntermes with the small body denoted by the epithet nanus (Cheng & Yang 2014).",
+     "text_es": "El texto original de Cheng y Yang (2014) describe la forma de la cabeza de este grupo con la imagen de una trompa de elefante; el nombre chino estándar empleado aquí es termita de enjambre Zhu-ru para Syntermes nanus, que une el nombre genérico Syntermes con el cuerpo pequeño indicado por el epíteto nanus.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,11 @@
    "id": "S0386",
    "citation": "Miranda, C. S.; Vasconcellos, A.; Bandeira, A. G. 2004. Termites in sugar cane in Northeast Brazil: ecological aspects and pest status. Neotropical Entomology.",
    "url": "https://doi.org/10.1590/s1519-566x2004000200015"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

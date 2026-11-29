@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "胖白蚁属（Rounditermes）由 Ponchel 与 Nel 命名于 2003 年，属下仅 1 种，产地为新热带区的法属圭亚那；属名词头 round- 来自英语，意为「圆的、胖的」（程冬保、杨兆芬 2014）。",
+     "text_en": "Rounditermes was established by Ponchel and Nel in 2003 and contains a single species in the Neotropical region (French Guiana); the element round- comes from English and means “round, plump” (Cheng & Yang 2014).",
+     "text_es": "Rounditermes fue establecido por Ponchel y Nel en 2003 y contiene una sola especie en la región neotropical (Guayana Francesa); el elemento round- procede del inglés y significa «redondo, rechoncho» (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ]
+}

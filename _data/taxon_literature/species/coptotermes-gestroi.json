@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "乳白蚁属旧名 Coptotermes vastator 的异名化",
@@ -46,6 +46,83 @@
      "text_es": "Según Kulis et al. (2008), la actividad de alimentación de <i>Coptotermes gestroi</i> disminuye por debajo del 90% de humedad relativa y que la supervivencia se ve afectada al 84% de humedad relativa."
     }
    ]
+  },
+  {
+   "heading": "消化体酶系",
+   "heading_en": "The digestive proteome",
+   "heading_es": "El proteoma digestivo",
+   "paragraphs": [
+    {
+     "text": "格斯特乳白蚁（Coptotermes gestroi）整虫粗提物在 pH 4~8 范围内对 18 种天然多糖保持 70% 以上的酶活性，共鉴定 55 种蛋白质、归入 29 个 CAZy 家族；其中纤维素酶包括 GH1、GH3、GH5、GH7、GH9 与 CBM6，半纤维素酶包括 GH2、GH10、GH11、GH16、GH43 与 CBM27，果胶酶包括 GH28 与 GH29（程冬保、杨兆芬 2014）。",
+     "text_en": "A crude whole-body extract of Coptotermes gestroi retains more than 70% of its activity against 18 natural polysaccharides between pH 4 and 8, and 55 proteins belonging to 29 CAZy families were identified; the cellulases include GH1, GH3, GH5, GH7, GH9 and CBM6, the hemicellulases GH2, GH10, GH11, GH16, GH43 and CBM27, and the pectinases GH28 and GH29 (Cheng & Yang 2014).",
+     "text_es": "Un extracto crudo de cuerpo entero de Coptotermes gestroi conserva más del 70 % de su actividad frente a 18 polisacáridos naturales entre pH 4 y 8, y se identificaron 55 proteínas pertenecientes a 29 familias CAZy; las celulasas incluyen GH1, GH3, GH5, GH7, GH9 y CBM6, las hemicelulasas GH2, GH10, GH11, GH16, GH43 y CBM27, y las pectinasas GH28 y GH29 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分飞条件与气候分布",
+   "heading_en": "Swarming conditions and climatic range",
+   "heading_es": "Condiciones de enjambrazón y ámbito climático",
+   "paragraphs": [
+    {
+     "text": "格斯特乳白蚁（Coptotermes gestroi）分飞时的气压为 1009~1010 hPa、温度 27~28 °C、相对湿度 83%~84%；大气压和温度与捕获的有翅成虫数量明显相关，降雨并不是分飞的必要因素（程冬保、杨兆芬 2014）。",
+     "text_en": "Coptotermes gestroi swarms at 1009–1010 hPa, 27–28 °C and 83%–84% RH; air pressure and temperature are clearly correlated with the number of alates caught, and rain is not a prerequisite for swarming (Cheng & Yang 2014).",
+     "text_es": "Coptotermes gestroi enjambra a 1009–1010 hPa, 27–28 °C y 83 %–84 % de HR; la presión atmosférica y la temperatura se correlacionan claramente con el número de alados capturados, y la lluvia no es un requisito para la enjambrazón (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "台湾乳白蚁（Coptotermes formosanus）通常入侵气候温和的温带区域，如美国北纬 35° 以南，而格斯特乳白蚁（Coptotermes gestroi）通常只入侵较热的地区，如美国北纬 26° 以南，两者的北美分布界线因此南北错开。",
+     "text_en": "Coptotermes formosanus usually invades mild temperate regions such as the United States south of 35° N, whereas Coptotermes gestroi usually invades only hotter areas such as the United States south of 26° N, so their North American limits are offset north and south.",
+     "text_es": "Coptotermes formosanus invade normalmente regiones templadas suaves como Estados Unidos al sur de los 35° N, mientras que Coptotermes gestroi invade solo áreas más cálidas como Estados Unidos al sur de los 26° N, de modo que sus límites norteamericanos quedan desfasados.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "入侵历史、危害与形态识别",
+   "heading_en": "Invasion history, damage and identification",
+   "heading_es": "Historia de invasión, daños e identificación",
+   "paragraphs": [
+    {
+     "text": "格斯特乳白蚁（Coptotermes gestroi）的源栖息地为东南亚；20 世纪 20 年代爪泰乳白蚁（Coptotermes havilandi，现认为是格斯特乳白蚁的异名）传入巴西并在沿海建群，危害城市景观树，蛀空树干致树倒伤亡。该种 1923 年在巴西首次报道，1932 年出现在太平洋的玛贵斯岛，1936 年和 1957 年分别见于尼泊尔和留尼旺，1937 年见于巴巴多斯及其他西印度群岛（程冬保、杨兆芬 2014）。",
+     "text_en": "The source habitat of Coptotermes gestroi is Southeast Asia; in the 1920s Coptotermes havilandi, now regarded as a synonym of Coptotermes gestroi, reached Brazil and established coastal populations that attack urban ornamental trees and hollow trunks until they fall and cause casualties. The species was first reported from Brazil in 1923, from the Marquesas Islands in 1932, from Nepal and Réunion in 1936 and 1957 respectively, and from Barbados and the rest of the West Indies in 1937 (Cheng & Yang 2014).",
+     "text_es": "El hábitat de origen de Coptotermes gestroi es el sudeste asiático; en la década de 1920 Coptotermes havilandi, hoy considerada sinónimo de Coptotermes gestroi, llegó a Brasil y estableció poblaciones costeras que atacan árboles ornamentales urbanos y ahuecan los troncos hasta que caen y causan víctimas. La especie se citó por primera vez en Brasil en 1923, en las islas Marquesas en 1932, en Nepal y Reunión en 1936 y 1957 respectivamente, y en Barbados y el resto de las Antillas en 1937 (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "菲岛乳白蚁（Coptotermes vastator，现认为是格斯特乳白蚁）对菲律宾房屋建筑造成的危害占整个白蚁危害的 90%，菲律宾白蚁每年给林业、房屋和农业造成 800 万~1000 万美元的损失。在美国，格斯特乳白蚁（Coptotermes gestroi）于 1996 年首次在佛罗里达州迈阿密的教堂和店面中被采集（Su 等，1997），1999 年在基维斯特发现其危害海边房屋并首次发现群体，布劳沃德县和戴德县与台湾乳白蚁（Coptotermes formosanus）同域分布；马来半岛城区有 85% 的房屋受害，郊区和半农村地区较少见，自然森林中罕见（Evans, 2010）。",
+     "text_en": "Coptotermes vastator, now regarded as Coptotermes gestroi, accounts for 90% of all termite damage to buildings in the Philippines, where termites cause yearly losses of US$8–10 million in forestry, housing and agriculture. In the United States, Coptotermes gestroi was first collected in 1996 in churches and storefronts in Miami, Florida (Su et al., 1997), was found damaging seaside houses in Key West in 1999, where colonies were first discovered, and occurs sympatrically with Coptotermes formosanus in Broward and Dade counties; in peninsular Malaysia 85% of houses in urban areas are attacked, the species is rarer in suburbs and semi-rural areas and rare in natural forest (Evans, 2010).",
+     "text_es": "Coptotermes vastator, hoy considerada Coptotermes gestroi, causa el 90 % de todos los daños de termitas a edificios en Filipinas, donde las termitas provocan pérdidas anuales de 8–10 millones de dólares en silvicultura, vivienda y agricultura. En Estados Unidos, Coptotermes gestroi se recolectó por primera vez en 1996 en iglesias y comercios de Miami, Florida (Su et al., 1997), en 1999 se halló dañando casas costeras en Key West, donde se descubrieron por primera vez sus colonias, y convive con Coptotermes formosanus en los condados de Broward y Dade; en la Malasia peninsular el 85 % de las casas urbanas resultan atacadas, la especie es más rara en suburbios y zonas semirrurales y escasa en bosque natural (Evans, 2010).",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "格斯特乳白蚁（Coptotermes gestroi）兵蚁的囟边缘只有 1 对刚毛，台湾乳白蚁（Coptotermes formosanus）兵蚁有 2 对；格斯特乳白蚁兵蚁前头有轻微凸起，台湾乳白蚁则没有。有翅成虫方面，格斯特乳白蚁具翅全长 13~14 mm、最大头宽 1.4 mm，台湾乳白蚁分别为 14~15 mm 和 1.5 mm；格斯特乳白蚁头部、前胸背板和腹部背面均为深棕色，台湾乳白蚁为浅黄棕色或黄褐色，格斯特乳白蚁有 1 对明显的触角斑，台湾乳白蚁没有或不明显。",
+     "text_en": "The soldier of Coptotermes gestroi has only one pair of setae on the margin of the fontanelle whereas that of Coptotermes formosanus has two, and the soldier frons of Coptotermes gestroi is slightly raised, unlike that of Coptotermes formosanus. In the alates, Coptotermes gestroi measures 13–14 mm including wings with a maximum head width of 1.4 mm, against 14–15 mm and 1.5 mm in Coptotermes formosanus; the head, pronotum and dorsal abdomen of Coptotermes gestroi are dark brown against pale yellowish brown or yellowish brown in Coptotermes formosanus, and Coptotermes gestroi has one pair of distinct antennal spots that are absent or indistinct in Coptotermes formosanus.",
+     "text_es": "El soldado de Coptotermes gestroi tiene solo un par de setas en el borde de la fontanela, mientras que el de Coptotermes formosanus tiene dos, y la frente del soldado de Coptotermes gestroi está ligeramente elevada, a diferencia de la de Coptotermes formosanus. En los alados, Coptotermes gestroi mide 13–14 mm con alas y una anchura máxima de cabeza de 1,4 mm, frente a 14–15 mm y 1,5 mm en Coptotermes formosanus; la cabeza, el pronoto y el dorso del abdomen de Coptotermes gestroi son de color marrón oscuro frente al marrón amarillento pálido o amarillento de Coptotermes formosanus, y Coptotermes gestroi presenta un par de manchas antenales nítidas, ausentes o poco marcadas en Coptotermes formosanus.",
+     "src": [
+      "S0001"
+     ]
+    },
+    {
+     "text": "格斯特乳白蚁（Coptotermes gestroi）曾称印缅乳白蚁，爪泰乳白蚁（Coptotermes havilandi）与菲岛乳白蚁（Coptotermes vastator）均为其异名；崖县乳白蚁（Coptotermes yaxianensis）与斜孔乳白蚁（Coptotermes obliquus）也是该种的异名（Li et al., 2011）。",
+     "text_en": "Coptotermes gestroi was formerly called 印缅乳白蚁, and Coptotermes havilandi and Coptotermes vastator are both synonyms of it; Coptotermes yaxianensis and Coptotermes obliquus are further synonyms of the species (Li et al., 2011).",
+     "text_es": "Coptotermes gestroi se denominaba antes 印缅乳白蚁, y Coptotermes havilandi y Coptotermes vastator son ambos sinónimos suyos; Coptotermes yaxianensis y Coptotermes obliquus son asimismo sinónimos de la especie (Li et al., 2011).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -63,5 +140,10 @@
    "citation": "Li H.-F.; Ye W.; Su N.-Y.; Kanzaki N. 2009. Phylogeography of Coptotermes gestroi and Coptotermes formosanus (Isoptera: Rhinotermitidae) in Taiwan. Annals of the Entomological Society of America 102(4): 684–693.",
    "doi": "10.1603/008.102.0413"
   }
+ ],
+ "originals": [
+  "Su N Y, SchefTrahn R H, Weissling T. 1997. A new introduction of a subterranean termite, Coptotermes havilandi Holmgren (Isoptera: Rhinotermitidae) in Miami, Florida. Florida Entomologist, 80: 408-411",
+  "Evans T A. 2010. Invasive Termites/ZBignell D E, Roisin Y, Lo N. Biology of termites: a modem synthesis. Dordrecht: Springer: 519- 562",
+  "Li H F. Lan Y Ch, Su N Y 2011. Redescription of Prorhinotermes japonicus (Isoptera: Rhinotermitidae) from Taiwan. Systematics, 104(5): 878-885"
  ]
 }

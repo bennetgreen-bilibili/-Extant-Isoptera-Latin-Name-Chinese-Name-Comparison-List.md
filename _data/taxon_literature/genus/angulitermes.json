@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "印度区种类沿革",
@@ -15,6 +15,21 @@
      "text_es": "En el estudio de Roonwal y Chhotani (1965), el registro de <i>Angulitermes</i> en la región india comienza con Ahmad (1958), quien situó tres especies en el género, la mayoría antes referidas a <i>Termes</i> o a <i>Mirotermes</i>; entre 1961 y 1965 se describieron cuatro especies más de la región india, entre ellas <i>Angulitermes fletcheri</i>, que Mathur y Sen-Sarma (1961) y Krishna (1965) transfirieron desde <i>Termes</i>; en el momento de la publicación dos especies descritas originalmente de la región india seguían en <i>Termes</i>. El artículo describe dos especies nuevas más del distrito de Udhampur, estado de Jammu y Cachemira, y ofrece una clave de las especies de la región india. (Según el resumen.)"
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据 Sjöstedt（1924）的研究，角白蚁属（Angulitermes）记有 28 种，横跨东洋区、古北区与非洲区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Sjöstedt (1924) cited in that book, Angulitermes came to hold 28 species, distributed in the Oriental, Palaearctic and Afrotropical regions (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Sjöstedt (1924) citado en esa obra, Angulitermes llegó a comprender 28 especies, distribuidas en las regiones oriental, paleártica y afrotropical (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,13 @@
    "id": "S0343",
    "citation": "Roonwal, M. L.; Chhotani, O. B. 1965. Two New Termites of Genus Angulitermes Sjostedt (Isoptera: Termitidae) from India, with a Key to Species of Indian Region. Records of the Zoological Survey of India 63(1-4).",
    "doi": "10.26515/rzsi/v63/i1-4/1965/161567"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
+ ],
+ "originals": [
+  "Sjöstedt 1924"
  ]
 }

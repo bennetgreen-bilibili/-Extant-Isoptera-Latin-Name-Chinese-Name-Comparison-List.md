@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-26",
  "sections": [
   {
    "heading": "属的修订起点",
@@ -30,6 +30,21 @@
      "text_es": "El mismo estudio comparó datos morfométricos de cinco especies descritas de China continental: <i>Sinocapritermes sinensis</i> (Ping & Xu), <i>Sinocapritermes songtaoensis</i> (He), <i>Sinocapritermes tianmuensis</i> (Gao), <i>Sinocapritermes yunnanensis</i> (escrita yuannensis en el artículo; Ping & Xu) y <i>Sinocapritermes xiai</i> (Gao & Lam), no halló diferencias significativas con <i>Sinocapritermes mushae</i> y por ello propuso las cinco como sinónimos posteriores de ésta; el estudio señala además que la mayoría de los caracteres cualitativos usados para separar las especies chinas son inválidos porque la variación intraespecífica es amplia, y que se necesita una revisión adicional de <i>Sinocapritermes</i>. (Según el resumen.)"
     }
    ]
+  },
+  {
+   "heading": "属级记录",
+   "heading_en": "Genus record",
+   "heading_es": "Registro del género",
+   "paragraphs": [
+    {
+     "text": "平正明与徐月莉在 1986 年建立华扭白蚁属（Sinocapritermes），14 个种全部产于中国南部，属东洋区；属名以 sino-（中国的）加扭白蚁属（Capritermes）构成（程冬保、杨兆芬 2014）。",
+     "text_en": "Sinocapritermes was established by Ping Zhengming and Xu Yueli in 1986 and contains 14 species, all in southern China (Oriental region); its name combines sino-, meaning “Chinese”, with the genus Capritermes (Cheng & Yang 2014).",
+     "text_es": "Sinocapritermes fue establecido por Ping Zhengming y Xu Yueli en 1986 y contiene 14 especies, todas en el sur de China (región oriental); su nombre combina sino-, que significa «chino», con el género Capritermes (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -37,6 +52,11 @@
    "id": "S0350",
    "citation": "Chiu, C.-I.; Yang, M.-M.; Li, H.-F. 2015. Redescription of the Soil-Feeding Termite Sinocapritermes mushae (Isoptera: Termitidae: Termitinae): The First Step of Genus Revision. Annals of the Entomological Society of America.",
    "doi": "10.1093/aesa/sav106"
+  },
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
   }
- ]
+ ],
+ "originals": []
 }

@@ -1,0 +1,44 @@
+{
+ "updated": "2026-11-26",
+ "sections": [
+  {
+   "heading": "三个品级的精巢面积比",
+   "heading_en": "Testis area ratios across three castes",
+   "heading_es": "Proporciones de área testicular en tres castas",
+   "paragraphs": [
+    {
+     "text": "据苏晓红等（2010）的组织学测量，尖唇散白蚁（Reticulitermes aculabialis）三个品级精巢切面面积之比为：繁殖蚁与工蚁 1.7:1、繁殖蚁与兵蚁 29.3:1、工蚁与兵蚁 17.1:1；兵蚁精巢内只见精原细胞至次级精母细胞，没有精细胞和精子，工蚁中大量次级精母细胞走向凋亡（程冬保、杨兆芬 2014）。",
+     "text_en": "Citing histological measurements by Su et al. (2010), Cheng and Yang (2014) gives the testis cross-section areas of three castes of Reticulitermes aculabialis as 1.7:1 for reproductives versus workers, 29.3:1 for reproductives versus soldiers and 17.1:1 for workers versus soldiers; the soldier testis contains only spermatogonia through secondary spermatocytes, with no spermatids or sperm, and many secondary spermatocytes in workers undergo apoptosis.",
+     "text_es": "Citando mediciones histológicas de Su et al. (2010), Cheng y Yang (2014) da las áreas de la sección transversal del testículo de tres castas de Reticulitermes aculabialis como 1,7:1 entre reproductores y obreras, 29,3:1 entre reproductores y soldados y 17,1:1 entre obreras y soldados; el testículo de los soldados solo contiene espermatogonias hasta espermatocitos secundarios, sin espermátidas ni espermatozoides, y muchos espermatocitos secundarios de las obreras sufren apoptosis.",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁性腺的退化",
+   "heading_en": "Gonad degeneration in soldiers",
+   "heading_es": "Degeneración gonadal en los soldados",
+   "paragraphs": [
+    {
+     "text": "王云霞等（2011）的切片测量给出同一物种雌性一侧的数据：尖唇散白蚁（Reticulitermes aculabialis）兵蚁与工蚁卵巢横切面积之比约 1:7，卵母细胞体积之比约 1:16，兵蚁性腺极度退化，失去成为补充繁殖蚁的可能（程冬保、杨兆芬 2014）。",
+     "text_en": "Section measurements by Wang et al. (2011) give the female side of the same picture: in Reticulitermes aculabialis the ovary cross-sectional area of soldiers is about 1:7 that of workers and oocyte volume about 1:16, the soldier gonad being so reduced that a soldier cannot become a replacement reproductive (Cheng & Yang 2014).",
+     "text_es": "Las mediciones de cortes de Wang et al. (2011) aportan el lado femenino del mismo cuadro: en Reticulitermes aculabialis el área de la sección transversal del ovario de los soldados es aproximadamente 1:7 la de las obreras y el volumen de los ovocitos 1:16, con una gónada tan reducida que el soldado no puede convertirse en reproductor de sustitución (Cheng y Yang 2014).",
+     "src": [
+      "S0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  }
+ ],
+ "originals": [
+  "王云霞，苏晓红，魏艳红，等.2011.尖唇散白蚁兵蚁和工蚁卵巢和卵子形态特征的比较.应用昆虫学报,48(1): 99-103"
+ ]
+}
