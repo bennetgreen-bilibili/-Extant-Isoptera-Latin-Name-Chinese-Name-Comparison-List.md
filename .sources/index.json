@@ -3,7 +3,7 @@
     "version": 1,
     "count": 772,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-11-30T21:10:44+08:00",
+    "updated": "2026-11-30T22:27:57+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -2984,9 +2984,10 @@
         "_data/morphology_species/isognathotermes/isognathotermes-finitimus.json",
         "_data/morphology_species/isognathotermes/isognathotermes-fungifaber.json",
         "_data/morphology_species/isognathotermes/isognathotermes-ugandensis.json",
+        "_data/taxon_literature.json",
         "_tools/fauna/morphology/descriptions/isognathotermes2025.json"
       ],
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "canonical_key": "doi:10.5852/ejt.2025.1024.3099",
       "id": "S0025",
       "library": {
@@ -12505,13 +12506,12 @@
         }
       ],
       "notes": "无 OA 全文，仅有摘要（abstract_source=openalex，摘要 1803 字）。",
-      "accessed": "2026-11-09T15:11:13+00:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "used_in": [
         "_data/taxon_literature.json"
       ],
       "canonical_key": "doi:10.1098/rstb.1920.0002",
-      "id": "S0147",
-      "fulltext_status": "abstract-no-oa"
+      "id": "S0147"
     },
     {
       "title": "Seasonal Changes in the Techniques Employed by Wild Chimpanzees in the Mahale Mountains, Tanzania, to Feed on Termites (Pseudacanthotermes spiniger)",
@@ -30979,7 +30979,7 @@
       "file_path": "_unpublished/文库/10.3897-zookeys.1182.108243",
       "chars": 16596,
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.3897-zookeys.1182.108243（16596 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.3897-zookeys.1182.108243",
@@ -31005,7 +31005,8 @@
       "doi": "10.3897/zookeys.1182.108243",
       "url": "https://zookeys.pensoft.net/article/108243/download/pdf/",
       "used_in": [
-        "_data/morphology_species/cryptotermes/cryptotermes-pugnus.json"
+        "_data/morphology_species/cryptotermes/cryptotermes-pugnus.json",
+        "_data/taxon_literature.json"
       ],
       "evidence": [
         {
@@ -31028,7 +31029,7 @@
       "file_path": "_unpublished/文库/10.3897-zookeys.554.6306",
       "chars": 15442,
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.3897-zookeys.554.6306（15442 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.3897-zookeys.554.6306",
@@ -31054,7 +31055,8 @@
       "doi": "10.3897/zookeys.554.6306",
       "url": "https://doi.org/10.3897/zookeys.554.6306",
       "used_in": [
-        "_data/morphology_species/hospitalitermes/hospitalitermes-nigriantennalis.json"
+        "_data/morphology_species/hospitalitermes/hospitalitermes-nigriantennalis.json",
+        "_data/taxon_literature.json"
       ],
       "evidence": [
         {
@@ -31079,7 +31081,7 @@
       "file_path": "_unpublished/文库/Hospitalitermes-krishnai,-a-new-nasute-termite-(Nasutitermitinae,-Termitidae,-Is",
       "chars": 18934,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/Hospitalitermes-krishnai,-a-new-nasute-termite-(Nasutitermitinae,-Termitidae,-Is（9 页，18934 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Hospitalitermes-krishnai,-a-new-nasute-termite-(Nasutitermitinae,-Termitidae,-Is",
@@ -31105,7 +31107,8 @@
       "doi": "10.3897/zookeys.148.1768",
       "url": "https://doi.org/10.3897/zookeys.148.1768",
       "used_in": [
-        "_data/morphology_species/hospitalitermes/hospitalitermes-krishnai.json"
+        "_data/morphology_species/hospitalitermes/hospitalitermes-krishnai.json",
+        "_data/taxon_literature.json"
       ],
       "evidence": [
         {
@@ -31114,7 +31117,12 @@
           "note": "支撑：兵蚁与工蚁形态描述、兵蚁 9 项量度"
         }
       ],
-      "id": "S0505"
+      "id": "S0505",
+      "authors": [
+        "Syaukani S.",
+        "Thompson G. J.",
+        "Yamane S."
+      ]
     },
     {
       "title": "Neotermes costaseca: a new termite from the coastal desert of Peru and the redescription of N. chilensis (Isoptera, Kalotermitidae)",
@@ -31124,7 +31132,7 @@
       "file_path": "_unpublished/文库/10.3897-zookeys.811.30809",
       "chars": 17039,
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.3897-zookeys.811.30809（17039 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.3897-zookeys.811.30809",
@@ -31150,7 +31158,8 @@
       "doi": "10.3897/zookeys.811.30809",
       "url": "https://doi.org/10.3897/zookeys.811.30809",
       "used_in": [
-        "_data/morphology_species/neotermes/neotermes-costaseca.json"
+        "_data/morphology_species/neotermes/neotermes-costaseca.json",
+        "_data/taxon_literature.json"
       ],
       "evidence": [
         {
@@ -31172,7 +31181,7 @@
       "file_path": "_unpublished/文库/10.1002-ece3.6671",
       "chars": 17369,
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.1002-ece3.6671（17369 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.1002-ece3.6671",
@@ -31197,9 +31206,23 @@
       "license": "cc-by",
       "doi": "10.1002/ece3.6671",
       "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.6671",
-      "used_in": [],
-      "evidence": [],
-      "id": "S0507"
+      "used_in": [
+        "_data/taxon_literature.json"
+      ],
+      "evidence": [
+        {
+          "quote": "At the locus NK12‐1, all 96 males were heterozygous, but 66 of 96 females were homozygous in the Okinawa population (Fisher's exact test, p < .0001). In the Ishigaki population, all 48 males and 48 females were heterozygous and homozygous, respectively (Fisher's exact test, p < .0001). The alleles (163 and 169 bp) of NK12‐1 were detected only in males",
+          "locator": "Results 第 1 段 / full.txt",
+          "note": "支撑：NK12-1 雄性特异等位基因、两岛样本量与纯合个体"
+        }
+      ],
+      "id": "S0507",
+      "authors": [
+        "Agarie A.",
+        "Miyaguni Y.",
+        "Sugio K.",
+        "Kobayashi K."
+      ]
     },
     {
       "title": "FIRST RECORD OF THE SUBTERRANEAN TERMITE RETICULITERMES AEGEUS IN ITALY: AN UNEXPECTED FINDING IN A PUBLIC PARK IN VENICE",
@@ -31209,7 +31232,7 @@
       "file_path": "_unpublished/文库/10.19263-redia-108.25.29",
       "chars": 14583,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.19263-redia-108.25.29（4 页，14583 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.19263-redia-108.25.29",
@@ -31233,9 +31256,22 @@
       "lang": "en",
       "doi": "10.19263/redia-108.25.29",
       "url": "https://doi.org/10.19263/redia-108.25.29",
-      "used_in": [],
-      "evidence": [],
-      "id": "S0508"
+      "used_in": [
+        "_data/taxon_literature.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Mitochondrial DNA analysis (COII gene) revealed that they belong to the species R. aegeus, a recently described taxon native to northeastern Mediterranean regions, including northeastern Greece, Crete and Cyprus. This is the first record of R. aegeus in Italy.",
+          "locator": "Abstract / 0001-0004.txt",
+          "note": "支撑：R. aegeus 意大利首次记录与分子鉴定"
+        }
+      ],
+      "id": "S0508",
+      "authors": [
+        "Salemi M.",
+        "Luchetti A.",
+        "Ghesini S."
+      ]
     },
     {
       "title": "Cryptotermes (Isoptera, Kalotermitidae) on Espiritu Santo, Vanuatu: Redescription of Cryptotermes albipes (Holmgren &amp; Holmgren) and description of Cryptotermes penaoru sp. n.",
@@ -31245,7 +31281,7 @@
       "file_path": "_unpublished/文库/10.3897-zookeys.148.1718",
       "chars": 18167,
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.3897-zookeys.148.1718（18167 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.3897-zookeys.148.1718",
@@ -31271,7 +31307,8 @@
       "doi": "10.3897/zookeys.148.1718",
       "url": "https://doi.org/10.3897/zookeys.148.1718",
       "used_in": [
-        "_data/morphology_species/cryptotermes/cryptotermes-penaoru.json"
+        "_data/morphology_species/cryptotermes/cryptotermes-penaoru.json",
+        "_data/taxon_literature.json"
       ],
       "evidence": [
         {
@@ -31280,17 +31317,20 @@
           "note": ""
         }
       ],
-      "id": "S0509"
+      "id": "S0509",
+      "authors": [
+        "Roisin Y."
+      ]
     },
     {
-      "title": "Glyptotermes chiraharitae n",
+      "title": "Glyptotermes chiraharitae n. sp., a new dampwood termite species (Isoptera: Kalotermitidae) from India",
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.5252/z2016n3a2",
       "file_path": "_unpublished/文库/10.5252-z2016n3a2",
       "chars": 35727,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.5252-z2016n3a2（8 页，35727 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.5252-z2016n3a2",
@@ -31315,9 +31355,26 @@
       "license": "public-domain",
       "doi": "10.5252/z2016n3a2",
       "url": "https://doi.org/10.5252/z2016n3a2",
-      "used_in": [],
-      "evidence": [],
-      "id": "S0510"
+      "used_in": [
+        "_data/taxon_literature.json"
+      ],
+      "evidence": [
+        {
+          "quote": "95% of Glyptotermes Froggatt, 1897, of the Oriental Region are endemic.",
+          "locator": "Abstract / 0001-0008.txt",
+          "note": "支撑：东方区树白蚁属特有种比例"
+        },
+        {
+          "quote": "Type material. — India. Kerala. Kozhikode. Kakkayam MWLS 762 m, 11.4990° N, 75.8950° E, 27.xii.2012, Amina Poovoli.",
+          "locator": "Taxonomy: type material / 0001-0008.txt",
+          "note": "支撑：新种模式产地、海拔、坐标与正模编号"
+        }
+      ],
+      "id": "S0510",
+      "authors": [
+        "Amina P.",
+        "Rajmohana K."
+      ]
     },
     {
       "title": "Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890",
@@ -31327,7 +31384,7 @@
       "file_path": "_unpublished/文库/Nasutitermes-aurantius-(Isoptera,-Termitidae,-Nasutitermitinae),-a-new-nasutifor",
       "chars": 47589,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/Nasutitermes-aurantius-(Isoptera,-Termitidae,-Nasutitermitinae),-a-new-nasutifor（15 页，47589 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Nasutitermes-aurantius-(Isoptera,-Termitidae,-Nasutitermitinae),-a-new-nasutifor",
@@ -31352,9 +31409,26 @@
       "license": "cc-by",
       "doi": "10.3897/zookeys.1256.158192",
       "url": "https://zookeys.pensoft.net/article/158192/download/pdf/",
-      "used_in": [],
-      "evidence": [],
-      "id": "S0511"
+      "used_in": [
+        "_data/taxon_literature.json"
+      ],
+      "evidence": [
+        {
+          "quote": "is described from Central Panama. The soldier is unique among Central American Nasutitermes by its small size and orange head capsule coloration. The enteric valve armature is also unique among congeners. The new species constitutes the seventh Nasutitermes species in the region for which the soldier is described.",
+          "locator": "Abstract / full.txt",
+          "note": "支撑：橙黄象白蚁新种、中美洲第 7 种已知兵蚁的象白蚁"
+        }
+      ],
+      "id": "S0511",
+      "authors": [
+        "Scheffrahn R. H.",
+        "Wang M.",
+        "Bourguignon T.",
+        "Rocha M. M.",
+        "Cancello E. M.",
+        "Roisin Y.",
+        "Hellemans S."
+      ]
     },
     {
       "title": "Treatise on the Isoptera of the World",
@@ -31364,7 +31438,7 @@
       "file_path": "_unpublished/文库/10.1206-377.2",
       "chars": 529707,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.1206-377.2（202 页，529707 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.1206-377.2",
@@ -31399,9 +31473,23 @@
       "license": "cc-by",
       "doi": "10.1206/377.2",
       "url": "http://www.bioone.org/doi/10.1206/377.2",
-      "used_in": [],
-      "evidence": [],
-      "id": "S0512"
+      "used_in": [
+        "_data/taxon_literature.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Parahypotermes Zhu et al., 1990; synonymized with Hypotermes Holmgren, 1913. New synonymy. Hypotermes manyunensis (Zhu and Huang, 1990). New combination. Hypotermes ruiliensis (Zhu and Wang, 1990). New combination. Hypotermes yingjiangensis (Huang and Zhu, 1990). New combination.",
+          "locator": "p. 194 / 0001-0200.txt",
+          "note": "支撑：Parahypotermes 归入地白蚁属及三个新组合"
+        }
+      ],
+      "id": "S0512",
+      "authors": [
+        "Krishna K.",
+        "Grimaldi D. A.",
+        "Krishna V.",
+        "Engel M. S."
+      ]
     },
     {
       "title": "Reticulitermes nelsonae, a New Species of Subterranean Termite (Rhinotermitidae) from the Southeastern United States",
@@ -31411,7 +31499,7 @@
       "file_path": "_unpublished/文库/10.3390-insects3010062",
       "chars": 52439,
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.3390-insects3010062（52439 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.3390-insects3010062",
@@ -31437,7 +31525,8 @@
       "doi": "10.3390/insects3010062",
       "url": "https://www.mdpi.com/2075-4450/3/1/62/pdf?version=1326113694",
       "used_in": [
-        "_data/morphology_species/reticulitermes/reticulitermes-nelsonae.json"
+        "_data/morphology_species/reticulitermes/reticulitermes-nelsonae.json",
+        "_data/taxon_literature.json"
       ],
       "evidence": [
         {
@@ -31456,7 +31545,11 @@
           "note": "支撑：分布与模式产地"
         }
       ],
-      "id": "S0513"
+      "id": "S0513",
+      "authors": [
+        "Lim S. Y.",
+        "Forschler B. T."
+      ]
     },
     {
       "title": "Description of a new species of subterranean termite in the genus Reticulitermes (Blattodea: Heterotermitidae) from southern California",
@@ -31466,7 +31559,7 @@
       "file_path": "_unpublished/文库/10.1093-aesa-saaf019",
       "chars": 69212,
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-11-30T22:27:57+08:00",
       "notes": "全文存于 _unpublished/文库/10.1093-aesa-saaf019（69212 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.1093-aesa-saaf019",
@@ -31491,9 +31584,27 @@
       "license": "cc-by-nc-nd",
       "doi": "10.1093/aesa/saaf019",
       "url": "https://academic.oup.com/aesa/advance-article-pdf/doi/10.1093/aesa/saaf019/63662197/saaf019.pdf",
-      "used_in": [],
-      "evidence": [],
-      "id": "S0514"
+      "used_in": [
+        "_data/taxon_literature.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Using morphological assessments and phylogenetic inference, we described a new subterranean termite species in the genus Reticulitermes in southern California: Reticulitermes rusti sp. nov.",
+          "locator": "Abstract / full.txt",
+          "note": "支撑：鲁斯特散白蚁新种及所用证据"
+        }
+      ],
+      "id": "S0514",
+      "authors": [
+        "Chen J. T.-C.",
+        "Nelson L. J.",
+        "Rugman-Jones P. F.",
+        "Tseng S.-P.",
+        "Sutherland A. M.",
+        "Choe D.-H.",
+        "Haverty M. I.",
+        "Lee C.-Y."
+      ]
     },
     {
       "title": "Hill, G. F.; 1927. Termites from the Australian region.—Part I. Memoirs of the National Museum, Melbourne 7: 5-120.",

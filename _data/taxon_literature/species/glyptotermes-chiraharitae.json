@@ -1,0 +1,58 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "新种的模式材料",
+   "heading_en": "Type material of the new species",
+   "heading_es": "Material tipo de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Amina 与 Rajmohana（2016）研究，常绿树白蚁（<i>Glyptotermes chiraharitae</i>）作为新种描述，模式产地为印度喀拉拉邦科泽科德 Kakkayam 野生动物保护区（11.4990°N，75.8950°E，海拔 762 m），2012 年 12 月 27 日采于潮湿腐木，正模存于印度动物调查局西部高止区域中心（ZSI/WGRC/IR/INV/4942）。",
+     "text_en": "According to the study by Amina and Rajmohana (2016), <i>Glyptotermes chiraharitae</i> is described as a new species from the Kakkayam Wildlife Sanctuary, Kozhikode, Kerala, India (11.4990°N, 75.8950°E, 762 m), collected in wet decaying wood on 27 December 2012, with the holotype deposited at the Western Ghat Regional Centre of the Zoological Survey of India (ZSI/WGRC/IR/INV/4942).",
+     "text_es": "Según el estudio de Amina y Rajmohana (2016), <i>Glyptotermes chiraharitae</i> se describe como especie nueva del Santuario de Vida Silvestre de Kakkayam, Kozhikode, Kerala, India (11,4990°N, 75,8950°E, 762 m), recolectada en madera en descomposición húmeda el 27 de diciembre de 2012, con el holotipo depositado en el Centro Regional de los Ghats Occidentales del Zoological Survey of India (ZSI/WGRC/IR/INV/4942).",
+     "src": [
+      "S0510"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁与有翅成虫特征",
+   "heading_en": "Soldier and imago characters",
+   "heading_es": "Caracteres del soldado y del imago",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，常绿树白蚁（<i>Glyptotermes chiraharitae</i>）的兵蚁额面陡倾（大于 65°）、中部具双叶状印痕，额突弱，Y 形缝不明显，触角 12 节；头长（至上颚基）2.22~2.33 mm，头宽 1.48~1.65 mm，左上颚长 1.05~1.08 mm 并具 3 个缘齿，右上颚长 1.10~1.18 mm，后唇基长 1.48~1.70 mm。有翅成虫连翅长 10.25~10.65 mm，体长 7.03~8.09 mm，触角 13 节。",
+     "text_en": "According to the same study, the soldier of <i>Glyptotermes chiraharitae</i> has a steeply inclined frons (more than 65°), a bilobed impression in the middle of the frons, weak frontal tubercles, an indistinct Y-shaped suture and antennae of 12 segments; head length to the mandibular base is 2.22–2.33 mm, head width 1.48–1.65 mm, the left mandible is 1.05–1.08 mm long with three marginal teeth, the right mandible 1.10–1.18 mm, and the postmentum 1.48–1.70 mm long. The imago measures 10.25–10.65 mm with wings, 7.03–8.09 mm in body length, and has antennae of 13 segments.",
+     "text_es": "Según el mismo estudio, el soldado de <i>Glyptotermes chiraharitae</i> tiene la frente muy inclinada (más de 65°), una impresión bilobulada en el centro de la frente, tubérculos frontales débiles, una sutura en Y poco marcada y antenas de 12 segmentos; la longitud cefálica hasta la base mandibular es de 2,22–2,33 mm, la anchura cefálica de 1,48–1,65 mm, la mandíbula izquierda mide 1,05–1,08 mm y tiene tres dientes marginales, la derecha 1,10–1,18 mm, y el postmentón mide 1,48–1,70 mm. El imago mide 10,25–10,65 mm con alas, 7,03–8,09 mm de longitud corporal y tiene antenas de 13 segmentos.",
+     "src": [
+      "S0510"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "栖息习性与属的规模",
+   "heading_en": "Habits and size of the genus",
+   "heading_es": "Hábitos y tamaño del género",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，该种群体栖于含水量高的大块腐木中，木材外表无痕迹，内部孔道以粪粒封口，形成隐蔽坑道，虫体行动迟缓。树白蚁属（<i>Glyptotermes</i>）是木白蚁科最大的属，全世界 127 种，其中东方区 74 种，印度记录 13 种。",
+     "text_en": "According to the same study, colonies live in large pieces of decaying wood with a high water content; the wood shows no trace on the outside, the internal galleries are sealed with faecal pellets and form cryptic tunnels, and the termites move slowly. <i>Glyptotermes</i> is the largest genus of Kalotermitidae, with 127 species worldwide, 74 of them in the Oriental region, and 13 recorded from India.",
+     "text_es": "Según el mismo estudio, las colonias viven en grandes piezas de madera en descomposición con alto contenido de agua; la madera no muestra rastro exterior, las galerías internas se sellan con pélets fecales y forman túneles crípticos, y las termitas se desplazan lentamente. <i>Glyptotermes</i> es el género más grande de Kalotermitidae, con 127 especies en el mundo, 74 de ellas en la región Oriental y 13 registradas en la India.",
+     "src": [
+      "S0510"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0510",
+   "citation": "Amina, P.; Rajmohana, K. 2016. Glyptotermes chiraharitae n. sp., a new dampwood termite species (Isoptera: Kalotermitidae) from India. Zoosystema 38(3): 309–316.",
+   "doi": "10.5252/z2016n3a2"
+  }
+ ],
+ "originals": []
+}

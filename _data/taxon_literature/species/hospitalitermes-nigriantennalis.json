@@ -1,0 +1,58 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "新种的模式材料",
+   "heading_en": "Type material of the new species",
+   "heading_es": "Material tipo de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Syaukani 等（2016）研究，黑触角须白蚁（<i>Hospitalitermes nigriantennalis</i>）作为新种描述，标本于 2014 年 6 月 22 日采自印度尼西亚加里曼丹中部北巴里托县 Pararawen 自然保护区（0°38′13″S，114°41′10″E，海拔 250 m）的 8 个群体，模式群体筑巢于娑罗双属（<i>Shorea</i>）枯立木基部的土壤中；该种是婆罗洲记录的第 8 种须白蚁。",
+     "text_en": "According to the study by Syaukani et al. (2016), <i>Hospitalitermes nigriantennalis</i> is described as a new species from eight colonies collected on 22 June 2014 in the Pararawen Nature Reserve, North Barito, central Kalimantan, Indonesia (0°38′13″S, 114°41′10″E, 250 m), the type colony nesting in soil at the base of a standing dead <i>Shorea</i> tree; it is the eighth species of the genus recorded from Borneo.",
+     "text_es": "Según el estudio de Syaukani et al. (2016), <i>Hospitalitermes nigriantennalis</i> se describe como especie nueva a partir de ocho colonias recolectadas el 22 de junio de 2014 en la Reserva Natural de Pararawen, Barito del Norte, Kalimantan central, Indonesia (0°38′13″S, 114°41′10″E, 250 m), con la colonia tipo anidando en el suelo en la base de un árbol muerto en pie de <i>Shorea</i>; es la octava especie del género registrada en Borneo.",
+     "src": [
+      "S0504"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁与工蚁",
+   "heading_en": "Soldier and worker",
+   "heading_es": "Soldado y obrera",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，黑触角须白蚁（<i>Hospitalitermes nigriantennalis</i>）的兵蚁头部浅褐至橙色、头顶黄色、nasus 深褐色，触角与下颚须、下唇须黑色，与同域其他头部全黑的须白蚁形成对比；头后缘中央微凹，触角 14 节；头长（含 nasus）1.72 mm，头宽前部 0.58 mm、后部 1.06 mm，nasus 指数 0.55。工蚁二型，大工蚁头部深褐至黑色，触角 15 节。",
+     "text_en": "According to the same study, the soldier of <i>Hospitalitermes nigriantennalis</i> has a pale brown to orange head with a yellow vertex and a dark brown nasus, while the antennae, maxillary palps and labial palps are black, in contrast to the entirely black heads of other species of the genus in the same area; the posterior margin of the head is slightly concave medially, the antennae have 14 segments, head length including the nasus is 1.72 mm, head width is 0.58 mm anteriorly and 1.06 mm posteriorly, and the nasus index is 0.55. Workers are dimorphic, the large workers having a dark brown to black head and antennae of 15 segments.",
+     "text_es": "Según el mismo estudio, el soldado de <i>Hospitalitermes nigriantennalis</i> tiene la cabeza de color pardo claro a anaranjado con el vértice amarillo y el nasus pardo oscuro, mientras que las antenas y los palpos maxilares y labiales son negros, en contraste con las cabezas totalmente negras de otras especies del género en la misma zona; el margen posterior de la cabeza es ligeramente cóncavo en el medio, las antenas tienen 14 segmentos, la longitud cefálica incluido el nasus es de 1,72 mm, la anchura cefálica es de 0,58 mm por delante y 1,06 mm por detrás, y el índice del nasus es 0,55. Las obreras son dimorfas, con las obreras grandes de cabeza pardo oscura a negra y antenas de 15 segmentos.",
+     "src": [
+      "S0504"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "取食与防御行为",
+   "heading_en": "Foraging and defence behaviour",
+   "heading_es": "Comportamiento de forrajeo y defensa",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，黑触角须白蚁（<i>Hospitalitermes nigriantennalis</i>）在模式产地加里曼丹中部的龙脑香林（250 m）沿地面列队取食落叶层；受扰动时，兵蚁会沿队列边缘呈之字形奔跑。",
+     "text_en": "According to the same study, <i>Hospitalitermes nigriantennalis</i> forages in open-air columns on the ground and feeds on leaf litter in the dipterocarp forest of central Kalimantan at 250 m; when disturbed, the soldiers run in a zigzag along the edges of the column.",
+     "text_es": "Según el mismo estudio, <i>Hospitalitermes nigriantennalis</i> forrajea en columnas al aire libre sobre el suelo y se alimenta de la hojarasca en el bosque de dipterocarpáceas del Kalimantan central, a 250 m; cuando se la molesta, los soldados corren en zigzag por los bordes de la columna.",
+     "src": [
+      "S0504"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0504",
+   "citation": "Syaukani, S.; Thompson, G. J.; Zettel, H.; Pribadi, T. 2016. A new species of open-air processional column termite, Hospitalitermes nigriantennalis sp. n. (Termitidae), from Borneo. ZooKeys 554.",
+   "doi": "10.3897/zookeys.554.6306"
+  }
+ ],
+ "originals": []
+}

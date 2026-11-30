@@ -1,0 +1,43 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "意大利的首次记录",
+   "heading_en": "First record in Italy",
+   "heading_es": "Primer registro en Italia",
+   "paragraphs": [
+    {
+     "text": "根据 Salemi 等（2025）研究，爱琴散白蚁（<i>Reticulitermes aegeus</i>）在意大利首次被记录：2023 年 8 月采于威尼斯历史中心圣克罗切区 Papadopoli 花园（约 7,500 m²，1834 年起属帕帕多波利家族）内一株倒伏的欧洲朴树（<i>Celtis australis</i>）的树皮与木材。",
+     "text_en": "According to the study by Salemi et al. (2025), <i>Reticulitermes aegeus</i> is recorded from Italy for the first time: specimens were collected in August 2023 from the bark and wood of a fallen European nettle tree (<i>Celtis australis</i>) in the Papadopoli Garden (about 7,500 m², belonging to the Papadopoli family since 1834) in the Santa Croce district of central Venice.",
+     "text_es": "Según el estudio de Salemi et al. (2025), <i>Reticulitermes aegeus</i> se registra por primera vez en Italia: los ejemplares se recolectaron en agosto de 2023 en la corteza y la madera de un almez (<i>Celtis australis</i>) caído en el Jardín Papadopoli (unos 7.500 m², propiedad de la familia Papadopoli desde 1834), en el distrito de Santa Croce del centro de Venecia.",
+     "src": [
+      "S0508"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分子鉴定",
+   "heading_en": "Molecular identification",
+   "heading_es": "Identificación molecular",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，所测 COII 基因长 683 bp（GenBank 登录号 PV779558），与伯罗奔尼撒 Aria 的样品（DQ487833）相似度 99.71%，与希腊本土及克里特的样品相似度超过 98%，与洛希尼岛的样品（AY954660）为 97.66%；作者据此认为威尼斯种群是人为引入；本轮记录使意大利的散白蚁种类增至 4 种。",
+     "text_en": "According to the same study, the 683 bp COII sequence obtained (GenBank accession PV779558) is 99.71% similar to a sample from Aria in the Peloponnese (DQ487833), more than 98% similar to samples from mainland Greece and Crete, and 97.66% similar to a sample from the island of Lošinj (AY954660); on this basis the authors consider the Venetian population to be an anthropogenic introduction; the record raises to four the number of Reticulitermes species known from Italy.",
+     "text_es": "Según el mismo estudio, la secuencia de 683 pb del COII obtenida (número de acceso de GenBank PV779558) presenta una similitud del 99,71 % con una muestra de Aria, en el Peloponeso (DQ487833), superior al 98 % con muestras de la Grecia continental y Creta, y del 97,66 % con una muestra de la isla de Lošinj (AY954660); sobre esta base, los autores consideran que la población veneciana es una introducción antrópica; el registro eleva a cuatro el número de especies de Reticulitermes conocidas en Italia.",
+     "src": [
+      "S0508"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0508",
+   "citation": "Salemi, M.; Luchetti, A.; Ghesini, S. 2025. First record of the subterranean termite Reticulitermes aegeus in Italy: an unexpected finding in a public park in Venice. REDIA 108: 249–251.",
+   "doi": "10.19263/redia-108.25.29"
+  }
+ ],
+ "originals": []
+}

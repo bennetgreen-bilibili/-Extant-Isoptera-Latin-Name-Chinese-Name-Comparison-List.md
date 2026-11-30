@@ -1,0 +1,58 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "属的建立与修订范围",
+   "heading_en": "Establishment of the genus and scope of the revision",
+   "heading_es": "Establecimiento del género y alcance de la revisión",
+   "paragraphs": [
+    {
+     "text": "根据 Josens 等（2025）对等颚白蚁属（<i>Isognathotermes</i>）的整合修订，该属由 Sjöstedt 于 1926 年建立，模式种为威吓等颚白蚁（<i>Isognathotermes minitabundus</i>）；修订以工蚁后肠（EVA）结构为主要属级标准，将 EVA 属 fungifaber 型或 finitimus 型的种归入该属，并描述 7 个新种与 4 个新亚种。",
+     "text_en": "According to the integrative revision of <i>Isognathotermes</i> by Josens et al. (2025), the genus was established by Sjöstedt in 1926 with <i>Isognathotermes minitabundus</i> as type species; the revision uses the architecture of the worker enteric valve (EVA) as the main generic criterion, gathers into the genus the species with a fungifaber-type or finitimus-type EVA, and describes seven new species and four new subspecies.",
+     "text_es": "Según la revisión integradora de <i>Isognathotermes</i> de Josens et al. (2025), el género fue establecido por Sjöstedt en 1926 con <i>Isognathotermes minitabundus</i> como especie tipo; la revisión emplea la arquitectura de la válvula entérica (EVA) de las obreras como criterio genérico principal, reúne en el género las especies con EVA de tipo fungifaber o finitimus y describe siete especies nuevas y cuatro subespecies nuevas.",
+     "src": [
+      "S0025"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "异名处理与有效种数",
+   "heading_en": "Synonymy and number of valid species",
+   "heading_es": "Sinonimia y número de especies válidas",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，修订前已知的 22 个种与亚种中只有 8 个继续有效，14 个成为次异名，1 个列为位置未定：球额等颚白蚁（<i>Isognathotermes bulbifrons</i>）保留了 gibbifrons、heghi 与 kemneri 三个旧组合作为异名，菌匠等颚白蚁（<i>Isognathotermes fungifaber</i>）保留了 banksi、comstocki 与 schmidti，严肃等颚白蚁（<i>Isognathotermes severus</i>）保留了 modestior 与 silvestrii。",
+     "text_en": "According to the same study, only eight of the 22 species and subspecies known before the revision remain valid, 14 become junior synonyms and one is treated as incertae sedis: <i>Isognathotermes bulbifrons</i> retains the three former combinations gibbifrons, heghi and kemneri as synonyms, <i>Isognathotermes fungifaber</i> retains banksi, comstocki and schmidti, and <i>Isognathotermes severus</i> retains modestior and silvestrii.",
+     "text_es": "Según el mismo estudio, solo ocho de las 22 especies y subespecies conocidas antes de la revisión siguen siendo válidas, 14 pasan a sinónimos posteriores y una se considera incertae sedis: <i>Isognathotermes bulbifrons</i> conserva como sinónimos las tres combinaciones antiguas gibbifrons, heghi y kemneri, <i>Isognathotermes fungifaber</i> conserva banksi, comstocki y schmidti, e <i>Isognathotermes severus</i> conserva modestior y silvestrii.",
+     "src": [
+      "S0025"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "线粒体基因组与种级阈值",
+   "heading_en": "Mitogenomes and the species threshold",
+   "heading_es": "Mitogenomas y el umbral específico",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，15 个有效种中有 12 个已测定线粒体基因组，作者以 2% 的线粒体基因组序列差异作为种级界限。",
+     "text_en": "According to the same study, the mitogenome of 12 of the 15 valid species has been sequenced, and the authors use a 2% mitogenome sequence divergence as the threshold for species boundaries.",
+     "text_es": "Según el mismo estudio, se ha secuenciado el mitogenoma de 12 de las 15 especies válidas, y los autores emplean una divergencia del 2 % en el mitogenoma como umbral para delimitar especies.",
+     "src": [
+      "S0025"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0025",
+   "citation": "Josens, G.; Deligne, J.; Harry, M.; Roy, V.; Akama, P. D.; Coulibaly, T.; Dosso, K.; Goergen, G.; Hasson, M.; Kasangij A Kasangij, P.; Kifukieto, C.; Le Ru, B.; Loko, L. E. Y.; Ndiaye, A. B.; Roisin, Y.; Sion, N.; Šobotník, J.; Stiblik, P.; Kue Di Kuenda, S.; Traoré, S.; Viage, M.; Wango, S. P.; Kaymak, E.; Bourguignon, T. 2025. An integrative revision of the genus Isognathotermes (Termitidae: Cubitermitinae) with description of seven new species and four new subspecies. European Journal of Taxonomy 1024: 1–197.",
+   "doi": "10.5852/ejt.2025.1024.3099"
+  }
+ ],
+ "originals": []
+}

@@ -1,0 +1,58 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "新种的模式材料",
+   "heading_en": "Type material of the new species",
+   "heading_es": "Material tipo de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 等（2025）研究，橙黄象白蚁（<i>Nasutitermes aurantius</i>）作为新种描述，模式产地为巴拿马科克莱省 Omar Torrijos Herrera 国家公园（8.66969°N，−80.59302°，海拔 791 m），2010 年 6 月 4 日采集；发表后中美洲已知兵蚁的象白蚁共 7 种，新热带共 65 种。",
+     "text_en": "According to the study by Scheffrahn et al. (2025), <i>Nasutitermes aurantius</i> is described as a new species from Omar Torrijos Herrera National Park, Coclé, Panama (8.66969°N, −80.59302°, 791 m), collected on 4 June 2010; with its description seven species of the genus with known soldiers are recorded from Central America, and 65 from the Neotropics.",
+     "text_es": "Según el estudio de Scheffrahn et al. (2025), <i>Nasutitermes aurantius</i> se describe como especie nueva del Parque Nacional Omar Torrijos Herrera, Coclé, Panamá (8,66969°N, −80,59302°, 791 m), recolectada el 4 de junio de 2010; con su descripción se conocen siete especies del género con soldado en América Central y 65 en el Neotrópico.",
+     "src": [
+      "S0511"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁与有翅成虫特征",
+   "heading_en": "Soldier and imago characters",
+   "heading_es": "Caracteres del soldado y del imago",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，橙黄象白蚁（<i>Nasutitermes aurantius</i>）的兵蚁头部橙褐色、nasus 颜色更深，头背面观近三角形、两侧向 nasus 陡收，触角 13 节；头长 1.53 mm，至 nasus 基 0.91 mm，nasus 长 0.62 mm，头宽 0.84 mm，前胸背板宽 0.44 mm。有翅成虫触角 15 节，头宽（含眼）1.21~1.25 mm，前翅长 9.37~9.94 mm，连翅长 11.36~11.64 mm。",
+     "text_en": "According to the same study, the soldier of <i>Nasutitermes aurantius</i> has an orange-brown head with a darker nasus, the head nearly triangular in dorsal view with the sides converging steeply towards the nasus, and antennae of 13 segments; head length is 1.53 mm, length to the base of the nasus 0.91 mm, nasus length 0.62 mm, head width 0.84 mm and pronotal width 0.44 mm. The imago has antennae of 15 segments, head width including the eyes 1.21–1.25 mm, forewing length 9.37–9.94 mm and length with wings 11.36–11.64 mm.",
+     "text_es": "Según el mismo estudio, el soldado de <i>Nasutitermes aurantius</i> tiene la cabeza de color pardo anaranjado con el nasus más oscuro, la cabeza casi triangular en vista dorsal con los lados convergiendo abruptamente hacia el nasus, y antenas de 13 segmentos; la longitud cefálica es de 1,53 mm, la longitud hasta la base del nasus de 0,91 mm, la del nasus de 0,62 mm, la anchura cefálica de 0,84 mm y la anchura del pronoto de 0,44 mm. El imago tiene antenas de 15 segmentos, anchura cefálica incluidos los ojos de 1,21–1,25 mm, longitud del ala anterior de 9,37–9,94 mm y longitud con alas de 11,36–11,64 mm.",
+     "src": [
+      "S0511"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁、巢居与分飞",
+   "heading_en": "Workers, nesting and swarming",
+   "heading_es": "Obreras, nidificación y enjambrazón",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，该种工蚁二型，大工蚁头宽 1.04 mm、小工蚁 0.87 mm，后肠 EVA 骨化、呈卵形、表面颗粒状带刺；群体取食腐木下方，蚁巢位于地下，栖息于年降水量超过 250 cm 的雨林，分飞期在 6 月初。",
+     "text_en": "According to the same study, the workers are dimorphic, with head width 1.04 mm in the large workers and 0.87 mm in the small ones, and the enteric valve (EVA) is sclerotised, oval and granulose with spines; colonies forage under decaying wood, nest underground and inhabit rainforest with more than 250 cm of annual rainfall, swarming in early June.",
+     "text_es": "Según el mismo estudio, las obreras son dimorfas, con anchura cefálica de 1,04 mm en las obreras grandes y de 0,87 mm en las pequeñas, y la válvula entérica (EVA) es esclerotizada, oval y granulosa con espinas; las colonias forrajean bajo madera en descomposición, anidan bajo tierra y habitan selvas con más de 250 cm de precipitación anual, con enjambrazón a principios de junio.",
+     "src": [
+      "S0511"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0511",
+   "citation": "Scheffrahn, R. H.; Wang, M.; Bourguignon, T.; Rocha, M. M.; Cancello, E. M.; Roisin, Y.; Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
+   "doi": "10.3897/zookeys.1256.158192"
+  }
+ ],
+ "originals": []
+}

@@ -1,0 +1,58 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "属的建立与兵蚁的首次描述",
+   "heading_en": "Establishment of the genus and first description of the soldier",
+   "heading_es": "Establecimiento del género y primera descripción del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Roisin（2011）研究，白足堆砂白蚁（<i>Cryptotermes albipes</i>）由 Holmgren 与 Holmgren 于 1915 年描述，模式产地为新喀里多尼亚洛亚蒂群岛的 Maré 岛；堆砂白蚁属（<i>Cryptotermes</i>）由 Banks 于 1906 年建立，兵蚁头部呈 phragmotic 型（可用头部堵塞孔道），前足胫节距近等长。该研究首次描述了白足堆砂白蚁的兵蚁，其头侧与头顶具深凹，外形近似截头堆砂白蚁（<i>Cryptotermes domesticus</i>）。",
+     "text_en": "According to the study by Roisin (2011), <i>Cryptotermes albipes</i> was described by Holmgren and Holmgren in 1915 from Maré, in the Loyalty Islands of New Caledonia. The genus <i>Cryptotermes</i> was established by Banks in 1906; its soldiers have a phragmotic head, used to plug the gallery, and the fore tibial spurs are nearly equal in length. The study describes the soldier of <i>Cryptotermes albipes</i> for the first time; its head sides and vertex bear deep depressions, and it resembles <i>Cryptotermes domesticus</i>.",
+     "text_es": "Según el estudio de Roisin (2011), <i>Cryptotermes albipes</i> fue descrita por Holmgren y Holmgren en 1915 a partir de Maré, en las islas Loyalty de Nueva Caledonia. El género <i>Cryptotermes</i> fue establecido por Banks en 1906; sus soldados tienen la cabeza fragmótica, que emplean para obturar la galería, y las espinas tibiales anteriores son casi iguales en longitud. El estudio describe por primera vez el soldado de <i>Cryptotermes albipes</i>, cuyos lados y vértice de la cabeza presentan depresiones profundas, y que se asemeja a <i>Cryptotermes domesticus</i>.",
+     "src": [
+      "S0509"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁特征与分布",
+   "heading_en": "Soldier characters and distribution",
+   "heading_es": "Caracteres del soldado y distribución",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，白足堆砂白蚁（<i>Cryptotermes albipes</i>）的兵蚁头部深红褐至黑色，触角 10~12 节，头顶深凹、两侧具纵脊，genal horns 发达并指向上方，frontal horns 呈低瘤状；该种已知分布于洛亚蒂群岛、瓦努阿图（Espiritu Santo 与 Tanna）和新几内亚。",
+     "text_en": "According to the same study, the soldier of <i>Cryptotermes albipes</i> has a dark reddish brown to black head with antennae of 10–12 segments, a deeply excavated vertex flanked by longitudinal ridges, well-developed genal horns directed upwards and frontal horns reduced to low tubercles; the species is known from the Loyalty Islands, Vanuatu (Espiritu Santo and Tanna) and New Guinea.",
+     "text_es": "Según el mismo estudio, el soldado de <i>Cryptotermes albipes</i> tiene la cabeza de color castaño rojizo oscuro a negro, antenas de 10–12 segmentos, vértice profundamente excavado flanqueado por crestas longitudinales, cuernos genales bien desarrollados y dirigidos hacia arriba y cuernos frontales reducidos a tubérculos bajos; la especie se conoce de las islas Loyalty, Vanuatu (Espiritu Santo y Tanna) y Nueva Guinea.",
+     "src": [
+      "S0509"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢居与繁殖",
+   "heading_en": "Nesting and reproduction",
+   "heading_es": "Nidificación y reproducción",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，在 Espiritu Santo 岛，该种群体见于海拔 300 m 的枯树干和 15 m 高活树的枯枝中，同一段木材内可有多个繁殖对同居。",
+     "text_en": "According to the same study, on Espiritu Santo the colonies occur in dead trunks at 300 m and in dead branches of living trees 15 m tall, and several reproductive pairs may share the same piece of wood.",
+     "text_es": "Según el mismo estudio, en Espiritu Santo las colonias aparecen en troncos muertos a 300 m y en ramas muertas de árboles vivos de 15 m de altura, y varias parejas reproductoras pueden compartir la misma pieza de madera.",
+     "src": [
+      "S0509"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0509",
+   "citation": "Roisin, Y. 2011. Cryptotermes (Isoptera, Kalotermitidae) on Espiritu Santo, Vanuatu: redescription of Cryptotermes albipes (Holmgren & Holmgren) and description of Cryptotermes penaoru sp. n. ZooKeys 148: 171–182.",
+   "doi": "10.3897/zookeys.148.1718"
+  }
+ ],
+ "originals": []
+}

@@ -1,0 +1,66 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "新种的模式材料与产地",
+   "heading_en": "Type material and locality of the new species",
+   "heading_es": "Material tipo y localidad de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 与 Vasconcellos（2023）研究，拳头堆砂白蚁（<i>Cryptotermes pugnus</i>）作为新种描述，模式产地为巴西帕拉伊巴州 São José dos Cordeiros 的卡廷加（Caatinga）干林，海拔 526 m，正模采于 2000 年 8 月 17 日；副模采自巴伊亚州 Curaçá，海拔 366 m。该种是南美洲大陆记录的第 14 种堆砂白蚁、巴西的第 2 种，也是卡廷加地区的首个记录；堆砂白蚁属全世界共 72 种，其中新热带 32 种。",
+     "text_en": "According to the study by Scheffrahn and Vasconcellos (2023), <i>Cryptotermes pugnus</i> is described as a new species from the Caatinga dry forest at São José dos Cordeiros, Paraíba, Brazil, at 526 m, with the holotype collected on 17 August 2000 and paratypes from Curaçá, Bahia, at 366 m. It is the 14th species of the genus recorded from continental South America and the second from Brazil, and the first record for the Caatinga; the genus comprises 72 species worldwide, 32 of them Neotropical.",
+     "text_es": "Según el estudio de Scheffrahn y Vasconcellos (2023), <i>Cryptotermes pugnus</i> se describe como especie nueva del bosque seco de Caatinga en São José dos Cordeiros, Paraíba, Brasil, a 526 m, con el holotipo recolectado el 17 de agosto de 2000 y paratipos de Curaçá, Bahía, a 366 m. Es la 14.ª especie del género registrada en América del Sur continental y la segunda de Brasil, y el primer registro para la Caatinga; el género comprende 72 especies en el mundo, 32 de ellas neotropicales.",
+     "src": [
+      "S0503"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁与有翅成虫的鉴别特征",
+   "heading_en": "Diagnostic characters of the soldier and the imago",
+   "heading_es": "Caracteres diagnósticos del soldado y del imago",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，拳头堆砂白蚁（<i>Cryptotermes pugnus</i>）的兵蚁头部呈立方体形，后唇基极皱，深栗褐色，额部 flange 呈带深中裂的 V 形，触角 8~11 节；头长（含上颚）1.57 mm，头宽 1.20 mm，前胸背板宽 1.12 mm。",
+     "text_en": "According to the same study, the soldier of <i>Cryptotermes pugnus</i> has a cubic head capsule, a strongly rugose postclypeus and a dark chestnut colour, the frontal flange forming a V with a deep median cleft, and antennae of 8–11 segments; head length with mandibles is 1.57 mm, head width 1.20 mm and pronotal width 1.12 mm.",
+     "text_es": "Según el mismo estudio, el soldado de <i>Cryptotermes pugnus</i> tiene la cápsula cefálica cúbica, el posclípeo muy rugoso y de color castaño oscuro, el reborde frontal en forma de V con una escotadura media profunda y antenas de 8–11 segmentos; la longitud cefálica con mandíbulas es de 1,57 mm, la anchura cefálica de 1,20 mm y la anchura del pronoto de 1,12 mm.",
+     "src": [
+      "S0503"
+     ]
+    },
+    {
+     "text": "根据同一研究，该种有翅成虫无爪间突（arolium），前翅中脉发出多条分支与径分脉相连，触角 15 节；体长 5.3 mm，前翅长 6.90 mm，连翅长 8.74 mm。",
+     "text_en": "According to the same study, the imago of the species lacks arolia and has several branches of the media joining the radial sector in the forewing, with antennae of 15 segments; body length is 5.3 mm, forewing length 6.90 mm and length with wings 8.74 mm.",
+     "text_es": "Según el mismo estudio, el imago de la especie carece de arolios y presenta varias ramas de la media que se unen al sector radial en el ala anterior, con antenas de 15 segmentos; la longitud corporal es de 5,3 mm, la del ala anterior de 6,90 mm y la longitud con alas de 8,74 mm.",
+     "src": [
+      "S0503"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢居习性与分飞",
+   "heading_en": "Nesting habits and swarming",
+   "heading_es": "Hábitos de nidificación y enjambrazón",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，该种群体小，栖于卡廷加特有树种 <i>Cenostigma nordestinum</i> 的活树内，该树木材密度高于 0.84 g/cm³；有翅成虫在 12 月底至次年 2 月初分飞；尚无侵染建筑物的记录。",
+     "text_en": "According to the same study, colonies of the species are small and live inside standing trees of <i>Cenostigma nordestinum</i>, a Caatinga endemic with wood density above 0.84 g/cm³; alates swarm from late December to early February; no infestation of buildings has been recorded.",
+     "text_es": "Según el mismo estudio, las colonias de la especie son pequeñas y viven en el interior de árboles vivos de <i>Cenostigma nordestinum</i>, endémica de la Caatinga con densidad de madera superior a 0,84 g/cm³; los alados enjambran desde finales de diciembre hasta principios de febrero; no se ha registrado infestación de edificios.",
+     "src": [
+      "S0503"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0503",
+   "citation": "Scheffrahn, R. H.; Vasconcellos, A. 2023. Cryptotermes pugnus (Blattodea, Isoptera, Kalotermitidae), a new drywood termite species from the Brazilian Caatinga dry forest and key to South American Cryptotermes Banks, 1909. ZooKeys 1182: 11–18.",
+   "doi": "10.3897/zookeys.1182.108243"
+  }
+ ],
+ "originals": []
+}

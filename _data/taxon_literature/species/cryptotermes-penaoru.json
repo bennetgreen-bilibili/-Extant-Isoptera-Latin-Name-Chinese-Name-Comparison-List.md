@@ -1,0 +1,43 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "新种的模式材料",
+   "heading_en": "Type material of the new species",
+   "heading_es": "Material tipo de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Roisin（2011）研究，佩奥鲁堆砂白蚁（<i>Cryptotermes penaoru</i>）作为新种描述，模式产地为瓦努阿图 Espiritu Santo 岛 Penaoru 村，海拔 100 m，正模于 2006 年 11 月 9 日采自腐木。",
+     "text_en": "According to the study by Roisin (2011), <i>Cryptotermes penaoru</i> is described as a new species from Penaoru village on Espiritu Santo, Vanuatu, at 100 m, the holotype having been taken from decaying wood on 9 November 2006.",
+     "text_es": "Según el estudio de Roisin (2011), <i>Cryptotermes penaoru</i> se describe como especie nueva de la aldea de Penaoru, en Espiritu Santo, Vanuatu, a 100 m, con el holotipo recolectado en madera en descomposición el 9 de noviembre de 2006.",
+     "src": [
+      "S0509"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁鉴别",
+   "heading_en": "Soldier diagnosis",
+   "heading_es": "Diagnosis del soldado",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，佩奥鲁堆砂白蚁（<i>Cryptotermes penaoru</i>）的兵蚁头部方形、长大于宽，两侧平行，触角 10~15 节，上颚长，外缘在基部三分之一处隆起；与产于澳大利亚昆士兰北部热带雨林的一种近缘堆砂白蚁相比，其兵蚁头部更为狭长。",
+     "text_en": "According to the same study, the soldier of <i>Cryptotermes penaoru</i> has a quadrate head that is longer than wide with parallel sides, antennae of 10–15 segments and long mandibles whose outer margin is swollen in the basal third; compared with a closely related species of the genus inhabiting the tropical rainforest of northern Queensland, Australia, its soldier head is more elongate.",
+     "text_es": "Según el mismo estudio, el soldado de <i>Cryptotermes penaoru</i> tiene la cabeza cuadrangular, más larga que ancha y de lados paralelos, antenas de 10–15 segmentos y mandíbulas largas cuyo margen externo se engrosa en el tercio basal; en comparación con una especie próxima del género que habita la selva tropical del norte de Queensland, Australia, la cabeza de su soldado es más alargada.",
+     "src": [
+      "S0509"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0509",
+   "citation": "Roisin, Y. 2011. Cryptotermes (Isoptera, Kalotermitidae) on Espiritu Santo, Vanuatu: redescription of Cryptotermes albipes (Holmgren & Holmgren) and description of Cryptotermes penaoru sp. n. ZooKeys 148: 171–182.",
+   "doi": "10.3897/zookeys.148.1718"
+  }
+ ],
+ "originals": []
+}

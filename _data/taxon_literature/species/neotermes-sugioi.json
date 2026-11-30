@@ -1,0 +1,58 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "雄性特异微卫星等位基因",
+   "heading_en": "Male-specific microsatellite alleles",
+   "heading_es": "Alelos microsatélites específicos de los machos",
+   "paragraphs": [
+    {
+     "text": "根据 Agarie 等（2020）研究，杉尾新白蚁（<i>Neotermes sugioi</i>）的微卫星位点 NK12-1 带有雄性特异等位基因（163 bp 与 169 bp）：冲绳岛 96 头雄虫全部为杂合，96 头雌虫中 66 头为纯合；石垣岛 48 头雄虫全部为杂合，48 头雌虫全部为纯合。",
+     "text_en": "According to the study by Agarie et al. (2020), the microsatellite locus NK12-1 of <i>Neotermes sugioi</i> carries male-specific alleles of 163 bp and 169 bp: on Okinawa Island all 96 males were heterozygous and 66 of 96 females were homozygous, while on Ishigaki Island all 48 males were heterozygous and all 48 females homozygous.",
+     "text_es": "Según el estudio de Agarie et al. (2020), el locus microsatélite NK12-1 de <i>Neotermes sugioi</i> porta alelos específicos de los machos de 163 pb y 169 pb: en la isla de Okinawa los 96 machos fueron heterocigotos y 66 de 96 hembras homocigotas, mientras que en la isla de Ishigaki los 48 machos fueron heterocigotos y las 48 hembras homocigotas.",
+     "src": [
+      "S0507"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "样本与连锁关系",
+   "heading_en": "Samples and linkage",
+   "heading_es": "Muestras y ligamiento",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，分析所用 288 头有翅成虫来自 12 个群体（冲绳岛 8 个、石垣岛 4 个）；NK12-1 与位点 NK14-5、NK8-2 呈部分连锁。这是白蚁中第 3 个性连锁遗传标记，也是木白蚁科的首例，表明该种为雄性异配（XY）。",
+     "text_en": "According to the same study, the 288 alates analysed came from 12 colonies (eight on Okinawa Island and four on Ishigaki Island), and NK12-1 is partially linked to the loci NK14-5 and NK8-2. It is the third genetic marker linked to sexual phenotype reported in termites and the first for the family Kalotermitidae, indicating male heterogamety (XY) in the species.",
+     "text_es": "Según el mismo estudio, los 288 alados analizados procedían de 12 colonias (ocho en la isla de Okinawa y cuatro en la de Ishigaki), y NK12-1 está parcialmente ligado a los loci NK14-5 y NK8-2. Se trata del tercer marcador genético ligado al fenotipo sexual descrito en termitas y del primero para la familia Kalotermitidae, lo que indica heterogametia masculina (XY) en la especie.",
+     "src": [
+      "S0507"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "孤雌生殖的推断",
+   "heading_en": "Inference of parthenogenesis",
+   "heading_es": "Inferencia de partenogénesis",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，144 头雌虫中有 10 头在 9 个微卫星位点上全部纯合，作者据此推断它们来自末端融合型孤雌生殖（automixis with terminal fusion）的产物。",
+     "text_en": "According to the same study, 10 of the 144 females were homozygous at all nine microsatellite loci, which the authors interpret as evidence that they arose through automixis with terminal fusion.",
+     "text_es": "Según el mismo estudio, 10 de las 144 hembras fueron homocigotas en los nueve loci microsatélites, lo que los autores interpretan como prueba de que se originaron por automixis con fusión terminal.",
+     "src": [
+      "S0507"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0507",
+   "citation": "Agarie, A.; Miyaguni, Y.; Sugio, K.; Kobayashi, K. 2020. Male-specific alleles in the Ryukyu drywood termite Neotermes sugioi. Ecology and Evolution 10: 9584–9587.",
+   "doi": "10.1002/ece3.6671"
+  }
+ ],
+ "originals": []
+}

@@ -1,0 +1,43 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "新种的模式材料与产地",
+   "heading_en": "Type material and locality of the new species",
+   "heading_es": "Material tipo y localidad de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Syaukani 等（2011）研究，克里希纳须白蚁（<i>Hospitalitermes krishnai</i>）作为新种描述，模式产地为印度尼西亚苏门答腊楠榜省 Sumber Jaya 的 Kotabumi（4°47′16″S，103°35′8″E，海拔 1,250 m），2007 年 9 月 18 日采集，未发现其蚁巢；苏门答腊此前已知 9 种须白蚁。",
+     "text_en": "According to the study by Syaukani et al. (2011), <i>Hospitalitermes krishnai</i> is described as a new species from Kotabumi, Sumber Jaya, Lampung Province, Sumatra, Indonesia (4°47′16″S, 103°35′8″E, 1,250 m), collected on 18 September 2007 without its nest being found; nine species of the genus were previously known from Sumatra.",
+     "text_es": "Según el estudio de Syaukani et al. (2011), <i>Hospitalitermes krishnai</i> se describe como especie nueva de Kotabumi, Sumber Jaya, provincia de Lampung, Sumatra, Indonesia (4°47′16″S, 103°35′8″E, 1.250 m), recolectada el 18 de septiembre de 2007 sin que se hallara su nido; de Sumatra se conocían previamente nueve especies del género.",
+     "src": [
+      "S0505"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁鉴别",
+   "heading_en": "Soldier diagnosis",
+   "heading_es": "Diagnosis del soldado",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，克里希纳须白蚁（<i>Hospitalitermes krishnai</i>）的兵蚁头部全黑，触角 14 节，无眼，nasus 短粗、短于头长之半，背面观略上弯而端部微下弯；头长（含 nasus）1.95 mm，头宽 1.22 mm，nasus 指数 0.33。",
+     "text_en": "According to the same study, the soldier of <i>Hospitalitermes krishnai</i> has an entirely black head without eyes and antennae of 14 segments; the nasus is short and stout, less than half the head length, slightly curved upwards in dorsal view and with its tip bent slightly downwards; head length including the nasus is 1.95 mm, head width 1.22 mm and the nasus index 0.33.",
+     "text_es": "Según el mismo estudio, el soldado de <i>Hospitalitermes krishnai</i> tiene la cabeza totalmente negra, sin ojos, y antenas de 14 segmentos; el nasus es corto y grueso, menor que la mitad de la longitud cefálica, ligeramente curvado hacia arriba en vista dorsal y con el extremo algo curvado hacia abajo; la longitud cefálica incluido el nasus es de 1,95 mm, la anchura cefálica de 1,22 mm y el índice del nasus de 0,33.",
+     "src": [
+      "S0505"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0505",
+   "citation": "Syaukani, S.; Thompson, G. J.; Yamane, S. 2011. Hospitalitermes krishnai, a new nasute termite (Nasutitermitinae, Termitidae, Isoptera) from southern Sumatra, Indonesia. ZooKeys 148: 161–169.",
+   "doi": "10.3897/zookeys.148.1768"
+  }
+ ],
+ "originals": []
+}

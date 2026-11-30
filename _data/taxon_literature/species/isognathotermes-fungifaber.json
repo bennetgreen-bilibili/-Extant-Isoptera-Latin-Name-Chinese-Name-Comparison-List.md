@@ -1,0 +1,28 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "修订后的分类处理",
+   "heading_en": "Treatment in the revision",
+   "heading_es": "Tratamiento en la revisión",
+   "paragraphs": [
+    {
+     "text": "根据 Josens 等（2025）研究，菌匠等颚白蚁（<i>Isognathotermes fungifaber</i>）的三个旧组合 banksi、comstocki 与 schmidti 在等颚白蚁属修订中被列为次异名，该种本身仍为有效种。",
+     "text_en": "According to the study by Josens et al. (2025), the three former combinations banksi, comstocki and schmidti of <i>Isognathotermes fungifaber</i> are placed as junior synonyms in the revision of <i>Isognathotermes</i>, while the species itself remains valid.",
+     "text_es": "Según el estudio de Josens et al. (2025), las tres combinaciones anteriores banksi, comstocki y schmidti de <i>Isognathotermes fungifaber</i> quedan como sinónimos júnior en la revisión de <i>Isognathotermes</i>, mientras que la especie sigue siendo válida.",
+     "src": [
+      "S0025"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0025",
+   "citation": "Josens, G.; Deligne, J.; Harry, M.; Roy, V.; Akama, P. D.; Coulibaly, T.; Dosso, K.; Goergen, G.; Hasson, M.; Kasangij A Kasangij, P.; Kifukieto, C.; Le Ru, B.; Loko, L. E. Y.; Ndiaye, A. B.; Roisin, Y.; Sion, N.; Šobotník, J.; Stiblik, P.; Kue Di Kuenda, S.; Traoré, S.; Viage, M.; Wango, S. P.; Kaymak, E.; Bourguignon, T. 2025. An integrative revision of the genus Isognathotermes (Termitidae: Cubitermitinae) with description of seven new species and four new subspecies. European Journal of Taxonomy 1024: 1–197.",
+   "doi": "10.5852/ejt.2025.1024.3099"
+  }
+ ],
+ "originals": []
+}

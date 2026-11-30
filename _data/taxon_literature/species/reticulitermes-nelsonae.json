@@ -1,0 +1,58 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "新种的模式材料与命名",
+   "heading_en": "Type material and etymology of the new species",
+   "heading_es": "Material tipo y etimología de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Lim 与 Forschler（2012）研究，纳尔逊散白蚁（<i>Reticulitermes nelsonae</i>）作为新种描述，标本来自佐治亚州 McIntosh 县的 Sapelo 岛、Thomas 县的 Thomasville、北卡罗来纳州 Craven 县的 Havelock 与佛罗里达州 Suwannee 县的 Branford；种名纪念美国林务局的 Lori J. Nelson，她于 1996 年依据表皮碳氢化合物发现 Sapelo 岛标本与已知种不同。",
+     "text_en": "According to the study by Lim and Forschler (2012), <i>Reticulitermes nelsonae</i> is described as a new species based on specimens from Sapelo Island (McIntosh Co., Georgia), Thomasville (Thomas Co., Georgia), Havelock (Craven Co., North Carolina) and Branford (Suwannee Co., Florida); the species is named after Lori J. Nelson of the USDA Forest Service, who in 1996 recognised from cuticular hydrocarbons that the Sapelo Island specimens differed from known species.",
+     "text_es": "Según el estudio de Lim y Forschler (2012), <i>Reticulitermes nelsonae</i> se describe como especie nueva a partir de ejemplares de la isla de Sapelo (condado de McIntosh, Georgia), Thomasville (condado de Thomas, Georgia), Havelock (condado de Craven, Carolina del Norte) y Branford (condado de Suwannee, Florida); el nombre honra a Lori J. Nelson, del Servicio Forestal de los Estados Unidos, quien en 1996 reconoció a partir de los hidrocarburos cuticulares que los ejemplares de la isla de Sapelo diferían de las especies conocidas.",
+     "src": [
+      "S0513"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁与有翅成虫的量度",
+   "heading_en": "Measurements of soldier and imago",
+   "heading_es": "Medidas del soldado y del imago",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，96 头兵蚁头长 1.14~1.72 mm、头宽 0.70~0.99 mm，头长与头宽之比 1.52~1.98，右上颚第一曲率角 7.2~14.6°、第二曲率角 24.1~34.0°；141 头有翅成虫体长（无翅）3.26~4.63 mm、连翅长 6.53~7.88 mm，前翅长 4.94~5.98 mm，后翅长 4.81~6.21 mm，体色浅褐，翅无色素。",
+     "text_en": "According to the same study, the 96 soldiers measured 1.14–1.72 mm in head length and 0.70–0.99 mm in head width, with a head length to width ratio of 1.52–1.98, the first curvature angle of the right mandible being 7.2–14.6° and the second 24.1–34.0°; the 141 imagoes measured 3.26–4.63 mm in body length without wings and 6.53–7.88 mm with wings, with forewing length 4.94–5.98 mm and hindwing length 4.81–6.21 mm, and are pale brown with unpigmented wings.",
+     "text_es": "Según el mismo estudio, los 96 soldados midieron 1,14–1,72 mm de longitud cefálica y 0,70–0,99 mm de anchura cefálica, con una relación longitud/anchura de 1,52–1,98, siendo el primer ángulo de curvatura de la mandíbula derecha de 7,2–14,6° y el segundo de 24,1–34,0°; los 141 imagos midieron 3,26–4,63 mm de longitud corporal sin alas y 6,53–7,88 mm con alas, con ala anterior de 4,94–5,98 mm y ala posterior de 4,81–6,21 mm, y son de color pardo claro con alas sin pigmentar.",
+     "src": [
+      "S0513"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分飞期与分布",
+   "heading_en": "Swarming period and distribution",
+   "heading_es": "Período de enjambrazón y distribución",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，纳尔逊散白蚁（<i>Reticulitermes nelsonae</i>）的分飞期为 2 月至 5 月，连翅长与前翅长之比为 1.27~1.31；形态与遗传证据表明其分布于大西洋沿岸平原与南部沿海平原。",
+     "text_en": "According to the same study, <i>Reticulitermes nelsonae</i> swarms from February to May and has a ratio of length with wings to forewing length of 1.27–1.31; morphological and genetic evidence indicates that it is distributed in the Atlantic Coastal Flatwoods and the South Coastal Plain.",
+     "text_es": "Según el mismo estudio, <i>Reticulitermes nelsonae</i> enjambra de febrero a mayo y presenta una relación entre la longitud con alas y la longitud del ala anterior de 1,27–1,31; las pruebas morfológicas y genéticas indican que se distribuye en los bosques planos de la llanura costera atlántica y en la llanura costera meridional.",
+     "src": [
+      "S0513"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0513",
+   "citation": "Lim, S. Y.; Forschler, B. T. 2012. Reticulitermes nelsonae, a new species of subterranean termite (Rhinotermitidae) from the southeastern United States. Insects 3(1): 62–79.",
+   "doi": "10.3390/insects3010062"
+  }
+ ],
+ "originals": []
+}

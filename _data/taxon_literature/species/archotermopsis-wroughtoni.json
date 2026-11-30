@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "sections": [
   {
    "heading": "1920 年的野外生境记录",
@@ -96,6 +96,36 @@
      "text_es": "Archotermopsis wroughtoni se limita a las tierras altas de Asia y, a partir de un registro de recolección a 2.743 m, Cheng y Yang (2014) la cita como la termita conocida de mayor altitud.",
      "src": [
       "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "早期采集记录",
+   "heading_en": "Early collecting records",
+   "heading_es": "Registros tempranos de recolección",
+   "paragraphs": [
+    {
+     "text": "据摘要，Imms（1920）记录罗夫顿古白蚁（<i>Archotermopsis wroughtoni</i>）的早期标本来源：1903 年 6 月 Wroughton 采于克什米尔谷的喜马拉雅松（<i>Pinus excelsa</i>）老树桩，1910 年 6 月作者在 Kuari Pass 与 Ramni 之间约 8,500 英尺（约 2,590 m）的倒木中再次采到。",
+     "text_en": "According to the abstract, Imms (1920) records early sources of specimens of <i>Archotermopsis wroughtoni</i>: Wroughton collected it in June 1903 in old stumps of <i>Pinus excelsa</i> in the Kashmir Valley, and the author collected it again in June 1910 in fallen timber at about 8,500 ft (about 2,590 m) between Kuari Pass and Ramni.",
+     "text_es": "Según el resumen, Imms (1920) recoge las primeras procedencias de ejemplares de <i>Archotermopsis wroughtoni</i>: Wroughton la recolectó en junio de 1903 en tocones viejos de <i>Pinus excelsa</i> en el valle de Cachemira, y el autor la volvió a recolectar en junio de 1910 en madera caída a unos 8.500 pies (unos 2.590 m) entre Kuari Pass y Ramni.",
+     "src": [
+      "S0147"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "西北喜马拉雅的分布",
+   "heading_en": "Distribution in the northwestern Himalaya",
+   "heading_es": "Distribución en el noroeste del Himalaya",
+   "paragraphs": [
+    {
+     "text": "据摘要，1912 年 6 月该种在拉尼凯特区 Dharmoti（约 4,000 英尺，约 1,220 m）的长叶松（<i>Pinus longifolia</i>）倒木中大量出现；Bhowali（Naini Tal 附近，5,800 英尺）、Jaunsar 的 Ohakrata 区 Nadh 与克什米尔 Gulmarg 亦有记录，作者推测其分布于西北喜马拉雅低海拔针叶林至约 9,000 英尺（约 2,740 m）。",
+     "text_en": "According to the abstract, in June 1912 the species occurred in numbers in fallen <i>Pinus longifolia</i> at Dharmoti in the Ranikhet district (about 4,000 ft, about 1,220 m); it is also recorded from Bhowali near Naini Tal (5,800 ft), from Nadh in the Ohakrata block of Jaunsar and from Gulmarg in Kashmir, and the author suggests that it ranges through the lower conifer forests of the northwestern Himalaya up to about 9,000 ft (about 2,740 m).",
+     "text_es": "Según el resumen, en junio de 1912 la especie apareció en abundancia en <i>Pinus longifolia</i> caído en Dharmoti, distrito de Ranikhet (unos 4.000 pies, unos 1.220 m); también se registra en Bhowali, cerca de Naini Tal (5.800 pies), en Nadh, en el bloque de Ohakrata de Jaunsar, y en Gulmarg, Cachemira, y el autor sugiere que se distribuye por los bosques de coníferas de baja altitud del noroeste del Himalaya hasta unos 9.000 pies (unos 2.740 m).",
+     "src": [
+      "S0147"
      ]
     }
    ]

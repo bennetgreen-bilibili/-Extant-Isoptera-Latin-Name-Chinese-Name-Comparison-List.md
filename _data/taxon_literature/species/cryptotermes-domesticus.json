@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "sections": [
   {
    "heading": "肠道共生原核生物的 16S rRNA 调查",
@@ -68,6 +68,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "与白足堆砂白蚁的近缘关系",
+   "heading_en": "Relationship with Cryptotermes albipes",
+   "heading_es": "Relación con Cryptotermes albipes",
+   "paragraphs": [
+    {
+     "text": "根据 Roisin（2011）研究，白足堆砂白蚁（<i>Cryptotermes albipes</i>）在形态上近似截头堆砂白蚁（<i>Cryptotermes domesticus</i>），但头侧与头顶具深凹，可能是后者最近的亲属；该研究据此推测截头堆砂白蚁的原产地可能在东南亚。",
+     "text_en": "According to the study by Roisin (2011), <i>Cryptotermes albipes</i> resembles <i>Cryptotermes domesticus</i> but has deep depressions on the sides and vertex of the head, and may be the closest relative of the latter; on this basis the study suggests that the native range of <i>Cryptotermes domesticus</i> may lie in Southeast Asia.",
+     "text_es": "Según el estudio de Roisin (2011), <i>Cryptotermes albipes</i> se asemeja a <i>Cryptotermes domesticus</i> pero presenta depresiones profundas en los lados y el vértice de la cabeza, y podría ser su pariente más cercano; sobre esta base, el estudio sugiere que el área nativa de <i>Cryptotermes domesticus</i> podría hallarse en el sudeste asiático.",
+     "src": [
+      "S0509"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -84,6 +99,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0509",
+   "citation": "Roisin, Y. 2011. Cryptotermes (Isoptera, Kalotermitidae) on Espiritu Santo, Vanuatu: redescription of Cryptotermes albipes (Holmgren & Holmgren) and description of Cryptotermes penaoru sp. n. ZooKeys 148: 171–182.",
+   "doi": "10.3897/zookeys.148.1718"
   }
  ],
  "originals": []

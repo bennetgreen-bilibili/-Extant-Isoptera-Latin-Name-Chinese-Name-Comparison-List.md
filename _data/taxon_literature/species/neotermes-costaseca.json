@@ -1,0 +1,58 @@
+{
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "heading": "新种的模式材料与分布",
+   "heading_en": "Type material and distribution of the new species",
+   "heading_es": "Material tipo y distribución de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn（2018）研究，干海岸新白蚁（<i>Neotermes costaseca</i>）作为新种描述，标本采自秘鲁利马附近 Lurin 的太平洋沿岸荒漠；该种是秘鲁沿岸荒漠已知的第 3 种白蚁，新种发表后新白蚁属共 27 种。",
+     "text_en": "According to the study by Scheffrahn (2018), <i>Neotermes costaseca</i> is described as a new species from the Pacific coastal desert near Lurin, Lima, Peru; it is only the third termite species known from the coastal desert of Peru, and the genus <i>Neotermes</i> then comprised 27 species.",
+     "text_es": "Según el estudio de Scheffrahn (2018), <i>Neotermes costaseca</i> se describe como especie nueva del desierto costero del Pacífico cerca de Lurin, Lima, Perú; es solo la tercera especie de termita conocida del desierto costero del Perú, y el género <i>Neotermes</i> comprendía entonces 27 especies.",
+     "src": [
+      "S0506"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁特征",
+   "heading_en": "Soldier characters",
+   "heading_es": "Caracteres del soldado",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，干海岸新白蚁（<i>Neotermes costaseca</i>）的兵蚁橙褐色，触角 14~16 节，上颚基部隆起浅、位于上颚约五分之四处，genal horns 不突出，前胸背板呈领结形；头长 3.46 mm，头宽 2.44 mm，前胸背板宽 2.60 mm。",
+     "text_en": "According to the same study, the soldier of <i>Neotermes costaseca</i> is orange brown, with antennae of 14–16 segments, a shallow basal mandibular swelling at about four fifths of the mandible length, genal horns that do not project and a bow-tie-shaped pronotum; head length is 3.46 mm, head width 2.44 mm and pronotal width 2.60 mm.",
+     "text_es": "Según el mismo estudio, el soldado de <i>Neotermes costaseca</i> es de color pardo anaranjado, con antenas de 14–16 segmentos, un abultamiento mandibular basal poco profundo situado hacia los cuatro quintos de la mandíbula, cuernos genales que no sobresalen y un pronoto en forma de pajarita; la longitud cefálica es de 3,46 mm, la anchura cefálica de 2,44 mm y la anchura del pronoto de 2,60 mm.",
+     "src": [
+      "S0506"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "有翅成虫与栖息习性",
+   "heading_en": "Imago and habits",
+   "heading_es": "Imago y hábitos",
+   "paragraphs": [
+    {
+     "text": "根据同一研究，干海岸新白蚁（<i>Neotermes costaseca</i>）的有翅成虫具爪间突（arolium），复眼与单眼大于智利新白蚁（<i>Neotermes chilensis</i>），头宽（含眼）1.84 mm，前胸背板宽 2.07 mm，体长 8.56 mm，前翅长 14.67 mm，触角 17~22 节；群体栖于活树的附生枯枝与活树边材内，有翅成虫于 10 月出现，6 月未采到。",
+     "text_en": "According to the same study, the imago of <i>Neotermes costaseca</i> has arolia and eyes and ocelli larger than those of <i>Neotermes chilensis</i>, with head width including the eyes 1.84 mm, pronotal width 2.07 mm, body length 8.56 mm, forewing length 14.67 mm and antennae of 17–22 segments; colonies live in dead twigs attached to living trees and in the sapwood of living trees, and alates appear in October but were not collected in June.",
+     "text_es": "Según el mismo estudio, el imago de <i>Neotermes costaseca</i> posee arolios y ojos y ocelos mayores que los de <i>Neotermes chilensis</i>, con anchura cefálica incluidos los ojos de 1,84 mm, anchura del pronoto de 2,07 mm, longitud corporal de 8,56 mm, longitud del ala anterior de 14,67 mm y antenas de 17–22 segmentos; las colonias viven en ramitas muertas adheridas a árboles vivos y en la albura de árboles vivos, y los alados aparecen en octubre pero no se recolectaron en junio.",
+     "src": [
+      "S0506"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0506",
+   "citation": "Scheffrahn, R. H. 2018. Neotermes costaseca: a new termite from the coastal desert of Peru and the redescription of Neotermes chilensis (Isoptera, Kalotermitidae). ZooKeys 811.",
+   "doi": "10.3897/zookeys.811.30809"
+  }
+ ],
+ "originals": []
+}

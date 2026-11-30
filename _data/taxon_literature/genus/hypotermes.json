@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "sections": [
   {
    "heading": "Termitotrox 甲虫的新寄主属",
@@ -45,6 +45,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "Parahypotermes 的异名与三个新组合",
+   "heading_en": "Parahypotermes as a synonym and three new combinations",
+   "heading_es": "Parahypotermes como sinónimo y tres combinaciones nuevas",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna 等（2013）对白蚁世界名录的整理，1990 年建立的旧属 <i>Parahypotermes</i> Zhu et al., 1990 被列为地白蚁属（<i>Hypotermes</i>）的异名，其种类随之转入地白蚁属：曼允地白蚁（<i>Hypotermes manyunensis</i>）、瑞丽地白蚁（<i>Hypotermes ruiliensis</i>）与盈江地白蚁（<i>Hypotermes yingjiangensis</i>）。",
+     "text_en": "According to the nomenclatural survey of Krishna et al. (2013), the former genus <i>Parahypotermes</i> Zhu et al., 1990 is placed as a synonym of <i>Hypotermes</i>, and its species are transferred to the latter: <i>Hypotermes manyunensis</i>, <i>Hypotermes ruiliensis</i> and <i>Hypotermes yingjiangensis</i>.",
+     "text_es": "Según el estudio nomenclatural de Krishna et al. (2013), el antiguo género <i>Parahypotermes</i> Zhu et al., 1990 se sitúa como sinónimo de <i>Hypotermes</i>, y sus especies se transfieren a este último: <i>Hypotermes manyunensis</i>, <i>Hypotermes ruiliensis</i> e <i>Hypotermes yingjiangensis</i>.",
+     "src": [
+      "S0512"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -56,6 +71,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0512",
+   "citation": "Krishna, K.; Grimaldi, D. A.; Krishna, V.; Engel, M. S. 2013. Treatise on the Isoptera of the World. Bulletin of the American Museum of Natural History 377: 1–2704.",
+   "doi": "10.1206/377.2"
   }
  ],
  "originals": []

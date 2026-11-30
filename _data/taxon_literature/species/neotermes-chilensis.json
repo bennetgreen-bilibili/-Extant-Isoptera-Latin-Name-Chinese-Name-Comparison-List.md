@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-11-30",
  "sections": [
   {
    "heading": "颚磨损的品级差异",
@@ -23,6 +23,21 @@
      "text_es": "Los autores propusieron por ello la hipótesis del «precio de la adultez»: el severo desgaste mandibular causado por la alimentación de los inmaduros se interpreta como un costo evolutivo egoísta que sirve a su propia ontogenia hacia alados, mientras que los alados, que ya no pueden mudar para renovar la cutícula, deben mantener sus mandíbulas en condiciones adecuadas para excavar una cámara nupcial y fundar una nueva colonia."
     }
    ]
+  },
+  {
+   "heading": "与干海岸新白蚁的形态对比",
+   "heading_en": "Morphological comparison with Neotermes costaseca",
+   "heading_es": "Comparación morfológica con Neotermes costaseca",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn（2018）对智利新白蚁（<i>Neotermes chilensis</i>）的重新描述，该种无爪间突（arolium），复眼直径 0.44~0.51 mm（干海岸新白蚁为 0.50~0.61 mm），兵蚁 genal horns 突出、上颚基部隆起明显、前胸背板呈新月形，触角 14~18 节；其群体见于栅栏柱、枯枝与枯树干中，有翅成虫在 2 月中旬出现。",
+     "text_en": "According to the redescription of <i>Neotermes chilensis</i> by Scheffrahn (2018), the species lacks arolia, its eyes are 0.44–0.51 mm in diameter (0.50–0.61 mm in <i>Neotermes costaseca</i>), its soldiers have projecting genal horns, a distinct basal mandibular swelling and a crescent-shaped pronotum, with antennae of 14–18 segments; colonies occur in fence posts, dead branches and dead trunks, and alates appear in mid-February.",
+     "text_es": "Según la redescripción de <i>Neotermes chilensis</i> por Scheffrahn (2018), la especie carece de arolios, sus ojos miden 0,44–0,51 mm de diámetro (0,50–0,61 mm en <i>Neotermes costaseca</i>), sus soldados tienen cuernos genales sobresalientes, un abultamiento mandibular basal marcado y un pronoto en forma de media luna, con antenas de 14–18 segmentos; las colonias aparecen en postes de cerca, ramas muertas y troncos muertos, y los alados aparecen a mediados de febrero.",
+     "src": [
+      "S0506"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0439",
    "citation": "Arauco-Reyes, C.; Flores-Prado, L.; Gorena, T.; Arab, A.; Aguilera-Olivares, D. 2026. The price of adulthood: ontogenetic patterns of mandibular wear in a drywood termite. Frontiers in Ecology and Evolution 14: 1955114.",
    "doi": "10.3389/fevo.2026.1955114"
+  },
+  {
+   "id": "S0506",
+   "citation": "Scheffrahn, R. H. 2018. Neotermes costaseca: a new termite from the coastal desert of Peru and the redescription of Neotermes chilensis (Isoptera, Kalotermitidae). ZooKeys 811.",
+   "doi": "10.3897/zookeys.811.30809"
   }
  ]
 }
