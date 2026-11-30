@@ -32,6 +32,7 @@
 | `name_issue_reviews.json` | 命名差异的人工裁定 / 复核标记 | 看板的「已复核」状态 |
 | `fulltext_hosts.json` | OA 全文抓取的主机放行清单 | `fetch_fulltext.py` |
 | `ai_chat.yml` | AI 问答（访客自带 API Key）总开关 `enabled` | 全站右下角气泡、`/search/` 入口块与 `assets/ai-byok.js` |
+| `place_names_es.yml` | 分布文本的英文地名 → 西班牙语对照（手工维护，逐段精确匹配） | `build_distribution_es.py`；es 物种页与 API `distribution.es` |
 | `analytics.yml` | GoatCounter 统计配置（`count_url` 置空即停用） | 全站页脚 |
 
 ## 2. 派生文件：脚本生成，改源文件后重跑
@@ -43,6 +44,7 @@
 | `changelog.json` | `build_changelog.py` | `/changelog/` 三语页面 |
 | `photo_taxa.json` | `build_photo_pages.py` | 哪些分类单元有图集页 |
 | `subfamily_maps.json` | `build_occurrence_geojson.py` | 亚科分布图索引 |
+| `distribution_es.json` | `build_distribution_es.py` | `slug → 西语化分布文本`；es 物种页的分布与 meta description |
 | `occurrence_summary.json` | `build_occurrence_geojson.py` | 科 / 属 / 种分布图索引与计数 |
 | `build.json` | `stamp_assets.py` | CSS/JS 缓存戳（`?v=`） |
 | `taxonomy_crosswalk.json` | `_tools/build_taxonomy_crosswalk.py`（手动） | 分类变更对照表（属级来自 `name_issues.json`） |

@@ -39,6 +39,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "_tools"))
 from build_dwca import parse_synonym  # noqa: E402
+from build_distribution_es import translate_distribution  # noqa: E402
 
 API_VERSION = "1"
 SITE = "https://termite-extant-isoptera.org"
@@ -296,6 +297,8 @@ def build() -> tuple[dict[str, str], dict]:
                     "distribution": {
                         "zh": species.get("distributionZh", ""),
                         "en": species.get("distributionEn", ""),
+                        # es：地名逐段换成西语，其余保持英文原文（见 _tools/build_distribution_es.py）
+                        "es": translate_distribution(species.get("distributionEn", "")),
                     },
                     "synonyms": synonyms_by_page.get(species.get("pageUrl", ""), []),
                     "subspecies": [],

@@ -26,6 +26,7 @@
  },
  "distribution": {
   "en": "distribution to be verified",
+  "es": "distribución por verificar",
   "zh": "分布待核"
  },
  "isTypeSpecies": false,

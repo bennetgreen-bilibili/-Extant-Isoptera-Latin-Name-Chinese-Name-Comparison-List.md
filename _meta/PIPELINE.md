@@ -26,10 +26,13 @@ bash _tools/regen_all.sh
 | 11 | `_tools/build_dwca.py --write` | `dataset/data/*` → `dataset/dwca/` + DwC-A zip |
 | 12 | `_tools/build_changelog.py --write` | `dataset/CHANGELOG.md` → `changelog.md` 三语、`changelog.atom`、`_data/changelog.json` |
 | 13 | `build_name_issues.py --write` | 缓存 + `_species` → `_data/name_issues.json`、`data/name-issues.json`、CSV |
-| 14 | `_tools/build_api.py --write` | `dataset/data/*` + `_data/name_issues.json` → `api/v1/`（名称查找表、分类索引、3089 条物种记录） |
-| 15 | `_tools/stamp_assets.py` | `assets/*.css`、`assets/*.js` 内容哈希 → `_data/build.json` |
-| 16 | `_tools/check_lang_pages.py --ci` | 三语页面齐备 / 混语残留 / 站内链语言前缀 |
-| 17 | `_tools/build_ai_index.py --write` | 刷新 `SITE-INDEX.md` 现状快照的计数（含 `_data/` 顶层文件与分片目录） |
+| 14 | `_tools/build_distribution_es.py` | `_species` 的 `distribution_en` + `_data/place_names_es.yml` → `_data/distribution_es.json`（es 物种页与 API `distribution.es`） |
+| 15 | `_tools/build_api.py --write` | `dataset/data/*` + `_data/name_issues.json` → `api/v1/`（名称查找表、分类索引、3089 条物种记录） |
+| 16 | `_tools/stamp_assets.py` | `assets/*.css`、`assets/*.js` 内容哈希 → `_data/build.json` |
+| 17 | `_tools/check_lang_pages.py --ci` | 三语页面齐备 / 混语残留 / 站内链语言前缀 |
+| 18 | `_tools/build_ai_index.py --write` | 刷新 `SITE-INDEX.md` 现状快照的计数（含 `_data/` 顶层文件与分片目录） |
+
+校验命令补一条：`python _tools/build_distribution_es.py --check`（派生表是否过期）。
 
 ## 2. 不在 regen 链里的手动脚本
 

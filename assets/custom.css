@@ -506,6 +506,20 @@ body.search-overlay-open{overflow:hidden}
 .ai-byok-source-list a{color:var(--accent-strong);word-break:break-all}
 .ai-byok-cite-note{margin:.5em 0 0;font-size:.94em;color:var(--muted)}
 
+/* 站内数据直答 */
+.ai-byok-direct-title{margin:0 0 6px;line-height:1.55}
+.ai-byok-direct-title em{font-style:italic;color:var(--muted)}
+.ai-byok-tag{display:inline-block;padding:0 6px;border-radius:5px;background:var(--accent-soft);color:var(--accent-strong);font-size:.72em;font-weight:600;vertical-align:1px}
+.ai-byok-latin{color:var(--muted);font-style:italic}
+.ai-byok-facts{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:7px 0}
+.ai-byok-facts dt{color:var(--muted);white-space:nowrap}
+.ai-byok-facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.ai-byok-list{margin:6px 0;padding-left:1.35em}
+.ai-byok-list li{margin:2px 0;overflow-wrap:anywhere}
+.ai-byok-list a{color:var(--accent-strong)}
+.ai-byok-note{margin:8px 0 0;padding:6px 9px;border-radius:8px;background:rgba(0,0,0,.035);font-size:.82em;color:var(--muted);line-height:1.6}
+.ai-byok-flag{color:#8a5a1f;background:rgba(138,90,31,.08)}
+
 /* 状态行与输入区 */
 .ai-byok-status{margin:0;padding:0 16px;min-height:1.25em;font-size:.78em;color:var(--accent-strong);line-height:1.5;background:var(--paper)}
 .ai-byok-compose{display:flex;align-items:flex-end;gap:8px;padding:10px 14px;border-top:1px solid var(--line);background:var(--card)}

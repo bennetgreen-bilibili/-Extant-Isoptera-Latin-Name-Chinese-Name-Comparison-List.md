@@ -80,7 +80,7 @@ La tabla incluye dos variantes de escritura: nombre científico con autoría (po
 | `isTypeSpecies` | Si es la especie tipo de su género |
 | `typeLocality` | Localidad tipo |
 | `classification` | `clade`, `family`, `subfamily`, `genus`, cada uno con `id`, `latin` y `zh`; `subfamily` es `null` si falta |
-| `distribution` | Distribución en `zh` y `en`; solo especies |
+| `distribution` | Distribución en `zh`, `en` y `es`; solo especies. `es` traduce los nombres de lugares con `_data/place_names_es.yml`; el resto del texto se mantiene en inglés |
 | `synonyms` | Matriz con `asPublished`, `name`, `authorship`, `reference`, `note`, `typeLocality`, `localityAlignment` |
 | `subspecies` | Matriz de subespecies; solo especies |
 | `parent` | `latin`, `zh`, `slug` de la especie parental; solo subespecies |

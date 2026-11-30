@@ -80,7 +80,7 @@ def normalize(name):
 | `isTypeSpecies` | 是否为模式种 |
 | `typeLocality` | 模式产地 |
 | `classification` | `clade`、`family`、`subfamily`、`genus` 四级，每级含 `id`、`latin`、`zh`；无亚科时 `subfamily` 为 `null` |
-| `distribution` | `zh` 与 `en` 两种文字的分布；仅种级有 |
+| `distribution` | `zh`、`en`、`es` 三种文字的分布；仅种级有。`es` 的地名按 `_data/place_names_es.yml` 换成西语，其余词句保留英文原文 |
 | `synonyms` | 异名数组，含 `asPublished`、`name`、`authorship`、`reference`、`note`、`typeLocality`、`localityAlignment` |
 | `subspecies` | 亚种数组，仅种级有 |
 | `parent` | 所属种的 `latin`、`zh`、`slug`；仅亚种有 |

@@ -38,6 +38,7 @@
 | 查某条论断的出处 | `.sources/`（`Sxxxx` 记录） | `python _tools/sources.py check --strict` | 正文里的 `<!-- src:Sxxxx -->` 必须能对上记录 |
 | 补属级 / 种级形态描述 | `_data/morphology_genera/`、`_data/morphology_species/`、`_data/fauna_species/`、`_data/fauna_measurements/`（一阶元一档） | `bash _tools/regen_all.sh` | 三语译文在 `_data/translations_en/`、`_data/translations_es/`，缺译文时整节省略、不回退中文 |
 | 查命名冲突 / 外部库差异 | `_data/name_issues.json`（派生，勿手改） | `.github/workflows/build_name_issues.py --write` | 人工裁定写在 `_data/name_issue_reviews.json` |
+| 加 / 改分布用语的西语地名 | `_data/place_names_es.yml`（源，手工维护） | `python _tools/build_distribution_es.py` | 生成 `_data/distribution_es.json`（派生），未收录片段保留英文原文 |
 | 发一个新版本（数据集归档） | `dataset/CHANGELOG.md` + `dataset/metadata.json` | `python .github/workflows/build_dataset.py --write` | `dataset/LICENSE` 改动同样会让归档 zip 过期 |
 | 只在本地跑站点看效果 | — | 见 `_meta/PIPELINE.md` §4 | Windows 上 Jekyll 必须先进 `_langsrc/<lang>/` 再 build |
 
@@ -134,9 +135,9 @@
 | 种 / 亚种 / 记录合计 | 3021 / 68 / 3089 |
 | 物种页 `_species/*.md` | 3089 |
 | 科页 / 亚科页 / 属页（中文） | 13 / 18 / 326 |
-| `_data/` 顶层文件 | 26 |
+| `_data/` 顶层文件 | 28 |
 | `_data/` 分片目录（数据集 / 分片文件） | 14 / 9116 |
-| `build_*.py` 脚本（`_tools/` + `.github/workflows/`） | 23 |
+| `build_*.py` 脚本（`_tools/` + `.github/workflows/`） | 24 |
 | 说明文档（`_tools/*.md` / `_reports/**/*.md`） | 15 / 18 |
 
 > 数字由 `_tools/build_ai_index.py --write` 从 `_data/taxonomy.json`、`_species/`、各页面目录与文件系统直接统计，改完数据请重跑 `_tools/regen_all.sh`。

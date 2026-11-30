@@ -9,7 +9,8 @@
        便于逐页打磨措辞；
     2) 物种页（_species/ 下 3089 条 + 68 亚种，三语各一份）：front matter 没有 description，
        用拉丁学名 + 命名人年份 + 科/亚科 + 分布 + 模式产地自动拼一段唯一描述，再接该语言的
-       品牌尾巴。en/es 页用 distribution_en（地名保留原文）与英/西句式，中文页用 distribution_zh；
+       品牌尾巴。en 页用 distribution_en、es 页用派生表 distribution_es[slug]（地名西语化，见
+       _tools/build_distribution_es.py）、中文页用 distribution_zh；
     3) 文章页：excerpt 去 HTML 后接站点后缀，供以后新增文章自动得到合格长度；
     4) 兜底：_config.yml 里按语言的 description_zh / description_en / description_es。
 
@@ -72,7 +73,8 @@
       {%- assign meta_core = meta_core | append: ': ' | append: page.subfamily_latin -%}
     {%- endif -%}
     {%- if page.distribution_en -%}
-      {%- assign dt_text = page.distribution_en -%}
+      {%- assign dt_text = site.data.distribution_es[page.slug] -%}
+      {%- unless dt_text -%}{%- assign dt_text = page.distribution_en -%}{%- endunless -%}
       {%- assign dt_limit = 110 -%}
       {%- capture dist -%}{%- include desc-truncate.html -%}{%- endcapture -%}
       {%- assign dist = dist | strip -%}

@@ -80,7 +80,7 @@ The table also carries two spelling variants: scientific name plus authorship (f
 | `isTypeSpecies` | Whether it is the type species of its genus |
 | `typeLocality` | Type locality |
 | `classification` | `clade`, `family`, `subfamily`, `genus`, each with `id`, `latin` and `zh`; `subfamily` is `null` when absent |
-| `distribution` | Distribution in `zh` and `en`; species only |
+| `distribution` | Distribution in `zh`, `en` and `es`; species only. `es` localizes place names via `_data/place_names_es.yml`; other words stay in English |
 | `synonyms` | Array with `asPublished`, `name`, `authorship`, `reference`, `note`, `typeLocality`, `localityAlignment` |
 | `subspecies` | Array of subspecies; species only |
 | `parent` | `latin`, `zh`, `slug` of the parent species; subspecies only |

@@ -1,8 +1,8 @@
 {
   "_comment": "由 _tools/stamp_assets.py 生成，请勿手改；内容指纹随 assets/*.css|js 变化。",
   "assets": {
-    "ai-byok.js": "62ab883192",
-    "custom.css": "944d6a27cc",
+    "ai-byok.js": "222e2b211a",
+    "custom.css": "abb5adfea5",
     "gallery.css": "ac940330c9",
     "gallery.js": "fbcc0c5339",
     "map.css": "ddca26612d",

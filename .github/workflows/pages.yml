@@ -112,6 +112,10 @@ jobs:
       - name: Build dataset package (DOI export)
         run: python .github/workflows/build_dataset.py --write
 
+      # 西语地名表：es 物种页与 API 的 distribution.es 共用（见 _tools/build_distribution_es.py）。
+      - name: Build Spanish distribution names
+        run: python _tools/build_distribution_es.py
+
       # API v1 静态 JSON（api/v1/）：读 dataset/data/* 与 _data/name_issues.json，
       # 必须排在 build_dataset 与 build_name_issues 之后、Jekyll 之前。
       - name: Build API v1 JSON

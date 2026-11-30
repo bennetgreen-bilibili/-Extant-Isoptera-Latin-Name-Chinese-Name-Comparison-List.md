@@ -32,7 +32,7 @@ layout: default
     {% if page.distribution_zh or page.distribution_en %}
     <div class="species-fact">
       <dt>{% if page.lang == 'en' %}Distribution{% elsif page.lang == 'es' %}Distribución (según la fuente){% else %}分布{% endif %}</dt>
-      <dd>{% if is_zh %}{{ page.distribution_zh }}{% else %}{{ page.distribution_en }}{% endif %}</dd>
+      <dd>{% if is_zh %}{{ page.distribution_zh }}{% elsif page.lang == 'es' %}{{ site.data.distribution_es[page.slug] | default: page.distribution_en }}{% else %}{{ page.distribution_en }}{% endif %}</dd>
     </div>
     {% endif %}
 

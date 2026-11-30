@@ -33,6 +33,10 @@ python _tools/build_dwca.py --write
 python _tools/build_changelog.py --write
 python .github/workflows/build_name_issues.py --write
 
+# 西语地名表：把 _species/*.md 的 distribution_en 逐段地名换成西语，供 es 物种页与
+# API 的 distribution.es 共用（未收录片段保留原文；纯确定性替换）。
+python _tools/build_distribution_es.py
+
 # API 静态 JSON：依赖上一步的 name_issues.json，以及 build_dataset 产出的
 # dataset/data/isoptera-taxonomy.json 与 isoptera-synonyms.csv。
 python _tools/build_api.py --write

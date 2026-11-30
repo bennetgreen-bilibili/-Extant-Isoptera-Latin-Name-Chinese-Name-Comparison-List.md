@@ -881,6 +881,18 @@
     history.push({ role: 'user', content: q });
     if (history.length > MAX_HISTORY * 2) history = history.slice(-MAX_HISTORY * 2);
 
+    setStatus(D.lookingUp);
+    var direct = null;
+    try { direct = await directAnswer(q); } catch (err) { direct = null; }
+    if (direct) {
+      var dbody = addMessage('assistant', '');
+      dbody.innerHTML = direct.html;
+      setStatus('');
+      history.push({ role: 'assistant', content: direct.text || '' });
+      scrollThread();
+      return;
+    }
+
     setStatus(T.searching);
     var passages;
     try {
@@ -934,6 +946,382 @@
     } finally {
       asking = false;
     }
+  }
+
+  /* ===== 站内数据直答（api/v1，不经过模型） ===== */
+
+  var API = base + '/api/v1';
+  var apiCache = {};
+
+  function fetchJson(url) {
+    if (!apiCache[url]) {
+      apiCache[url] = fetch(url).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      }).catch(function (err) {
+        delete apiCache[url];
+        throw err;
+      });
+    }
+    return apiCache[url];
+  }
+
+  var namesPromise = null;
+
+  function namesMap() {
+    if (!namesPromise) namesPromise = fetchJson(API + '/names.json');
+    return namesPromise;
+  }
+
+  var DATA_STRINGS = {
+    'zh-CN': {
+      rank: { species: '种', subspecies: '亚种', genus: '属', subfamily: '亚科', family: '科', clade: '演化支' },
+      classification: '分类',
+      distribution: '分布',
+      distributionEn: '分布（英文原文）',
+      distributionNone: '站内暂无分布记录。',
+      typeLocality: '模式产地',
+      authorship: '命名',
+      synonyms: '异名',
+      subspecies: '亚种',
+      subfamilies: '亚科',
+      typeSpecies: '模式种',
+      speciesCount: '共 {n} 种',
+      count: '共 {n} 个',
+      listHead: '下辖 {n} 属、{m} 种：',
+      listNote: '仅列前 {n} 个，完整列表见页面。',
+      synList: '异名（{n} 个）',
+      subList: '亚种（{n} 个）',
+      synOf: '“{name}”是异名，现用名是 {accepted}。',
+      ambiguous: '“{name}”对应多个分类单元，可能想查：',
+      apiNote: '回答由站内 API 记录直接生成，不是模型生成；完整数据见来源页面。',
+      globalLine: '全名录现有 {species} 种、{subspecies} 亚种，归入 {genera} 属、{families} 科（{clades} 个演化支）。',
+      familyLine: '{family}：{genera} 属、{species} 种。',
+      genusLine: '{genus}：{species} 种。',
+      source: '来源',
+      lookingUp: '正在查站内记录…'
+    },
+    en: {
+      rank: { species: 'species', subspecies: 'subspecies', genus: 'genus', subfamily: 'subfamily', family: 'family', clade: 'clade' },
+      classification: 'Classification',
+      distribution: 'Distribution',
+      distributionEn: 'Distribution (English text)',
+      distributionNone: 'No distribution record on the site.',
+      typeLocality: 'Type locality',
+      authorship: 'Authorship',
+      synonyms: 'Synonyms',
+      subspecies: 'Subspecies',
+      subfamilies: 'Subfamilies',
+      typeSpecies: 'Type species',
+      speciesCount: '{n} species',
+      count: '{n} total',
+      listHead: '{n} genera, {m} species:',
+      listNote: 'Showing the first {n}; see the page for the full list.',
+      synList: 'Synonyms ({n})',
+      subList: 'Subspecies ({n})',
+      synOf: '“{name}” is a synonym; the accepted name is {accepted}.',
+      ambiguous: '“{name}” matches several taxa; did you mean:',
+      apiNote: 'This answer comes directly from the site API records, not from a model; see the sources for the full data.',
+      globalLine: 'The checklist currently has {species} species and {subspecies} subspecies in {genera} genera, {families} families ({clades} clades).',
+      familyLine: '{family}: {genera} genera, {species} species.',
+      genusLine: '{genus}: {species} species.',
+      source: 'Sources',
+      lookingUp: 'Looking up site records…'
+    },
+    es: {
+      rank: { species: 'especie', subspecies: 'subespecie', genus: 'género', subfamily: 'subfamilia', family: 'familia', clade: 'clado' },
+      classification: 'Clasificación',
+      distribution: 'Distribución',
+      distributionEn: 'Distribución (texto en inglés)',
+      distributionNone: 'No hay registro de distribución en el sitio.',
+      typeLocality: 'Localidad tipo',
+      authorship: 'Autoría',
+      synonyms: 'Sinónimos',
+      subspecies: 'Subespecies',
+      subfamilies: 'Subfamilias',
+      typeSpecies: 'Especie tipo',
+      speciesCount: '{n} especies',
+      count: '{n} en total',
+      listHead: '{n} géneros, {m} especies:',
+      listNote: 'Se muestran los primeros {n}; consulte la página para la lista completa.',
+      synList: 'Sinónimos ({n})',
+      subList: 'Subespecies ({n})',
+      synOf: '«{name}» es un sinónimo; el nombre aceptado es {accepted}.',
+      ambiguous: '«{name}» corresponde a varios taxones; quizá busque:',
+      apiNote: 'Esta respuesta se genera directamente de los registros de la API del sitio, no de un modelo; consulte las fuentes para los datos completos.',
+      globalLine: 'La lista contiene {species} especies y {subspecies} subespecies en {genera} géneros, {families} familias ({clades} clados).',
+      familyLine: '{family}: {genera} géneros, {species} especies.',
+      genusLine: '{genus}: {species} especies.',
+      source: 'Fuentes',
+      lookingUp: 'Consultando los registros del sitio…'
+    }
+  };
+
+  var D = DATA_STRINGS[lang] || DATA_STRINGS['zh-CN'];
+
+  function fmt(tpl, vars) {
+    return String(tpl).replace(/\{(\w+)\}/g, function (m, k) {
+      return vars[k] !== undefined ? vars[k] : m;
+    });
+  }
+
+  function norm(q) {
+    return String(q).toLowerCase()
+      .replace(/[，。？！、,.;:：；!?"'“”‘’]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function dataQuery(q) {
+    return /[A-Z][a-z]+ [a-z]{2,}/.test(q)
+      || /[a-z]{4,} \([a-z]{3,}\)/.test(q)
+      || /(属|科|亚科|亚种|分布|产地|模式|异名|命名|分类|多少|几个|哪些|一共|总共|名录|统计|学名)/.test(q)
+      || /(how many|list|species|genus|family|distribution|type locality|synonym|especies|género|familia|distribución|sinónimo|cuánt)/i.test(q);
+  }
+
+  function resolveName(q, map) {
+    var nq = norm(q);
+    if (map[nq]) return { key: nq, entry: map[nq] };
+    var best = '';
+    var bestLen = 0;
+    Object.keys(map).forEach(function (k) {
+      if (k.length < 3 || nq.indexOf(k) < 0) return;
+      if (/^[a-z]/.test(k) && k.length < 4) return;
+      if (k.length > bestLen) { best = k; bestLen = k.length; }
+    });
+    return best ? { key: best, entry: map[best] } : null;
+  }
+
+  function rankLabel(rank) {
+    return (D.rank && D.rank[rank]) || rank;
+  }
+
+  function titleHtml(zh, latin, rank) {
+    var name = lang === 'zh-CN'
+      ? '<strong>' + escapeHtml(zh || latin || '') + '</strong> <em>' + escapeHtml(latin || '') + '</em>'
+      : '<strong><em>' + escapeHtml(latin || zh || '') + '</em></strong>'
+        + (zh ? ' <span class="ai-byok-zh">' + escapeHtml(zh) + '</span>' : '');
+    return '<p class="ai-byok-direct-title">' + name
+      + ' <span class="ai-byok-tag">' + escapeHtml(rank) + '</span></p>';
+  }
+
+  function itemLabel(zh, latin) {
+    return lang === 'zh-CN' ? ((zh || '') + ' ' + (latin || '')) : ((latin || '') + (zh ? ' (' + zh + ')' : ''));
+  }
+
+  function factsHtml(rows) {
+    var html = '<dl class="ai-byok-facts">';
+    rows.forEach(function (row) {
+      if (!row[1]) return;
+      html += '<dt>' + escapeHtml(row[0]) + '</dt><dd>' + row[1] + '</dd>';
+    });
+    return html + '</dl>';
+  }
+
+  function apiNoteHtml() {
+    return '<p class="ai-byok-note">' + escapeHtml(D.apiNote) + '</p>';
+  }
+
+  function sourceBox(sources) {
+    if (!sources || !sources.length) return '';
+    var html = '<div class="ai-byok-sources"><div class="ai-byok-sources-h">' + escapeHtml(D.source) + '</div><ol class="ai-byok-source-list">';
+    sources.forEach(function (s) {
+      if (!s.url) return;
+      html += '<li><a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener noreferrer">'
+        + escapeHtml(s.title) + ' — ' + escapeHtml(hostPath(s.url)) + '</a></li>';
+    });
+    return html + '</ol></div>';
+  }
+
+  function speciesHtml(sp, slug) {
+    var cls = sp.classification || {};
+    var path = [cls.family, cls.subfamily, cls.genus].filter(function (x) {
+      return x && (x.zh || x.latin);
+    }).map(function (x) {
+      return lang === 'zh-CN'
+        ? escapeHtml(x.zh || x.latin) + ' <span class="ai-byok-latin">' + escapeHtml(x.latin || '') + '</span>'
+        : escapeHtml(x.latin || x.zh);
+    }).join(' › ');
+    var sep = lang === 'zh-CN' ? '、' : ', ';
+    var dist = sp.distribution || {};
+    var distText = lang === 'es' ? (dist.es || dist.en || '') : (lang === 'en' ? (dist.en || '') : (dist.zh || ''));
+    var distLabel = (lang === 'es' && !dist.es && distText) ? D.distributionEn : D.distribution;
+    var rows = [
+      [D.classification, path],
+      [D.authorship, escapeHtml(sp.authorship || '')],
+      [D.typeLocality, escapeHtml(sp.typeLocality || '')],
+      [distLabel, distText ? escapeHtml(distText) : escapeHtml(D.distributionNone)]
+    ];
+    if (sp.synonyms && sp.synonyms.length) {
+      var syn = sp.synonyms.slice(0, 4).map(function (s) {
+        return escapeHtml(s.name || s.asPublished || '');
+      });
+      if (sp.synonyms.length > 4) syn.push('…');
+      rows.push([fmt(D.synList, { n: sp.synonyms.length }), syn.join(sep)]);
+    }
+    if (sp.subspecies && sp.subspecies.length) {
+      var sub = sp.subspecies.slice(0, 4).map(function (s) {
+        return escapeHtml(s.latin || s.zh || '');
+      });
+      if (sp.subspecies.length > 4) sub.push('…');
+      rows.push([fmt(D.subList, { n: sp.subspecies.length }), sub.join(sep)]);
+    }
+    if (sp.isTypeSpecies) rows.push([D.typeSpecies, '✓']);
+    var html = titleHtml(sp.zh || '', sp.latin || '', rankLabel(sp.rank || 'species'))
+      + factsHtml(rows) + apiNoteHtml();
+    var sources = [];
+    if (sp.pageUrl) sources.push({ title: sp.latin || slug, url: sp.pageUrl });
+    sources.push({ title: 'API · species/' + slug + '.json', url: sp.apiUrl || (API + '/species/' + slug + '.json') });
+    return {
+      html: html + sourceBox(sources),
+      text: (sp.zh || '') + ' ' + (sp.latin || '') + (distText ? ' — ' + distText : ''),
+      sources: sources
+    };
+  }
+
+  async function speciesAnswer(entry) {
+    var sp = await fetchJson(API + '/species/' + entry.slug + '.json');
+    return speciesHtml(sp, entry.slug);
+  }
+
+  function listLinks(items) {
+    var html = '<ul class="ai-byok-list">';
+    items.forEach(function (it) {
+      html += '<li>' + it + '</li>';
+    });
+    return html + '</ul>';
+  }
+
+  async function genusAnswer(entry, q) {
+    var map = await namesMap();
+    var prefix = String(entry.latin || '').toLowerCase() + ' ';
+    var seen = {};
+    var species = [];
+    Object.keys(map).forEach(function (k) {
+      var v = map[k];
+      if (!v || v.match !== 'accepted' || v.rank !== 'species' || !v.latin) return;
+      if (v.latin.toLowerCase().indexOf(prefix) !== 0) return;
+      if (seen[v.slug]) return;
+      seen[v.slug] = 1;
+      species.push(v);
+    });
+    species.sort(function (a, b) { return a.latin.localeCompare(b.latin); });
+    var listing = /(有哪些|有什么|哪些|包括|多少种|几种|列出|清单|list|which|how many|cuáles|cuántas|cuántos)/i.test(q);
+    var html = titleHtml(entry.zh || '', entry.latin || '', rankLabel('genus'));
+    html += '<p>' + escapeHtml(fmt(D.genusLine, { genus: entry.latin, species: species.length })) + '</p>';
+    if (listing && species.length) {
+      var shown = species.slice(0, 20).map(function (s) {
+        return '<a href="' + escapeHtml(s.page) + '" target="_blank" rel="noopener noreferrer">'
+          + escapeHtml(itemLabel(s.zh, s.latin)) + '</a>';
+      });
+      html += listLinks(shown);
+      if (species.length > 20) html += '<p class="ai-byok-note">' + escapeHtml(fmt(D.listNote, { n: 20 })) + '</p>';
+    }
+    html += apiNoteHtml();
+    var sources = [{ title: entry.latin || '', url: entry.page }];
+    return { html: html + sourceBox(sources), text: itemLabel(entry.zh, entry.latin) + ' — ' + species.length, sources: sources };
+  }
+
+  async function familyAnswer(entry, q) {
+    var tx = await fetchJson(API + '/taxonomy.json');
+    var fam = null;
+    (tx.families || []).forEach(function (f) { if (f.id === entry.slug) fam = f; });
+    if (!fam) return null;
+    var sep = lang === 'zh-CN' ? '、' : ', ';
+    var genera = fam.genera || [];
+    var speciesTotal = genera.reduce(function (n, g) {
+      return n + ((g.counts && g.counts.species) || 0);
+    }, 0);
+    var listing = /(有哪些|有什么|哪些|包括|多少属|几个属|列出|清单|list|which|how many|cuáles|cuántos)/i.test(q);
+    var rows = [
+      [D.subfamilies, (fam.subfamilies || []).map(function (s) {
+        return escapeHtml(lang === 'zh-CN' ? (s.zh || s.latin || '') : (s.latin || s.zh || ''));
+      }).join(sep)],
+      [rankLabel('genus'), fmt(D.count, { n: genera.length })],
+      [rankLabel('species'), fmt(D.speciesCount, { n: speciesTotal })]
+    ];
+    var html = titleHtml(fam.zh || '', fam.latin || '', rankLabel('family')) + factsHtml(rows);
+    if (listing && genera.length) {
+      var shown = genera.slice(0, 20).map(function (g) {
+        var sp = (g.counts && g.counts.species) || 0;
+        return escapeHtml(itemLabel(g.zh, g.latin)) + ' — ' + fmt(D.speciesCount, { n: sp });
+      });
+      html += listLinks(shown);
+      if (genera.length > 20) html += '<p class="ai-byok-note">' + escapeHtml(fmt(D.listNote, { n: 20 })) + '</p>';
+    }
+    html += apiNoteHtml();
+    var sources = [{ title: fam.latin || '', url: entry.page }];
+    return {
+      html: html + sourceBox(sources),
+      text: itemLabel(fam.zh, fam.latin) + ' — ' + speciesTotal,
+      sources: sources
+    };
+  }
+
+  async function globalAnswer() {
+    var idx = await fetchJson(API + '/index.json');
+    var c = idx.counts || {};
+    var docs = (idx.docs && idx.docs[lang === 'es' ? 'es' : (lang === 'en' ? 'en' : 'zh')]) || (idx.docs && idx.docs.zh) || API;
+    var html = '<p>' + escapeHtml(fmt(D.globalLine, {
+      species: c.species || 0,
+      subspecies: c.subspecies || 0,
+      genera: c.genera || 0,
+      families: c.families || 0,
+      clades: c.clades || 0
+    })) + '</p>' + apiNoteHtml();
+    var sources = [{ title: 'API · index.json', url: API + '/index.json' }, { title: 'API docs', url: docs }];
+    return { html: html + sourceBox(sources), text: fmt(D.globalLine, c), sources: sources };
+  }
+
+  async function synonymAnswer(entry) {
+    var sp = await fetchJson(API + '/species/' + entry.acceptedSlug + '.json');
+    var out = speciesHtml(sp, entry.acceptedSlug);
+    if (!out) return null;
+    var note = '<p class="ai-byok-note ai-byok-flag">' + escapeHtml(fmt(D.synOf, {
+      name: entry.latin || '',
+      accepted: entry.accepted || sp.latin || ''
+    })) + '</p>';
+    out.html = note + out.html;
+    return out;
+  }
+
+  async function ambiguousAnswer(key, entry, map) {
+    var html = '<p>' + escapeHtml(fmt(D.ambiguous, { name: key })) + '</p>';
+    var items = [];
+    (entry.candidates || []).forEach(function (c) {
+      var accepted = c.accepted || '';
+      var hit = map[String(accepted).toLowerCase()];
+      var url = hit && hit.page ? hit.page : (API + '/names.json');
+      items.push('<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer">'
+        + escapeHtml(accepted) + '</a>');
+    });
+    html += listLinks(items) + apiNoteHtml();
+    return { html: html + sourceBox([{ title: 'names.json', url: API + '/names.json' }]), text: key, sources: [] };
+  }
+
+  async function directAnswer(q) {
+    if (!dataQuery(q)) return null;
+    var map;
+    try { map = await namesMap(); } catch (err) { return null; }
+    var hit = resolveName(q, map);
+    if (hit) {
+      var e = hit.entry;
+      if ((e.rank === 'genus' || e.rank === 'family')
+        && /(什么目|哪个目|什么纲|什么门|什么界|总科|order|class|phylum|kingdom)/i.test(q)) return null;
+      try {
+        if (e.match === 'ambiguous') return await ambiguousAnswer(hit.key, e, map);
+        if (e.match === 'synonym') return await synonymAnswer(e);
+        if (e.rank === 'species' || e.rank === 'subspecies') return await speciesAnswer(e);
+        if (e.rank === 'genus') return await genusAnswer(e, q);
+        if (e.rank === 'family') return await familyAnswer(e, q);
+      } catch (err) {
+        return null;
+      }
+    }
+    if (/(全名录|名录|全站|所有|全部|一共|总共|总计|统计|总览|total|overall|how many|cuánt)/i.test(q)) {
+      try { return await globalAnswer(); } catch (err) { return null; }
+    }
+    return null;
   }
 
   /* ===== 启动 ===== */
