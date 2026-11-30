@@ -1,33 +1,8 @@
 {
  "latin": "Cyrilliotermes",
  "zh": "壶头白蚁属",
- "fetched_at": "2026-10-30T16:53:28Z",
+ "fetched_at": "2026-11-30T14:28:45Z",
  "papers": [
-  {
-   "id": "https://openalex.org/W4299649656",
-   "openalex_url": "https://openalex.org/W4299649656",
-   "doi": "10.5281/zenodo.212268",
-   "doi_url": "https://doi.org/10.5281/zenodo.212268",
-   "title": "A taxonomic revision of the Neotropical termite genus Cyrilliotermes Fontes (Isoptera, Termitidae, Syntermitinae)",
-   "year": 2012,
-   "date": "2012-12-31",
-   "authors": [
-    "Reginaldo Constantino",
-    "Sérgio H. C. Carvalho"
-   ],
-   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-   "type": "article",
-   "language": "en",
-   "cited_by": 0,
-   "oa_url": "https://doi.org/10.5281/zenodo.212268",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "abstract": "Constantino, Reginaldo, Carvalho, Sérgio H. C. (2012): A taxonomic revision of the Neotropical termite genus Cyrilliotermes Fontes (Isoptera, Termitidae, Syntermitinae). Zootaxa 3186: 25-41, DOI: 10.5281/zenodo.212268",
-   "abstract_source": "openalex",
-   "abstract_chars": 217,
-   "abstract_truncated": false
-  },
   {
    "id": "https://openalex.org/W2235563876",
    "openalex_url": "https://openalex.org/W2235563876",
@@ -44,7 +19,7 @@
    "type": "article",
    "language": "en",
    "cited_by": 10,
-   "oa_url": "https://doi.org/10.48580/d3w4c.v82",
+   "oa_url": "",
    "volume": "3186",
    "issue": "1",
    "pages": "",
@@ -78,7 +53,7 @@
    "venue": "Current Microbiology",
    "type": "article",
    "language": "en",
-   "cited_by": 31,
+   "cited_by": 33,
    "oa_url": "",
    "volume": "76",
    "issue": "6",
@@ -86,30 +61,6 @@
    "abstract": "",
    "abstract_source": "",
    "abstract_chars": 0,
-   "abstract_truncated": false
-  },
-  {
-   "id": "https://openalex.org/W1995289581",
-   "openalex_url": "https://openalex.org/W1995289581",
-   "doi": "10.1590/s0101-81751985000100002",
-   "doi_url": "https://doi.org/10.1590/s0101-81751985000100002",
-   "title": "New genera and new species of Nasutitermitinae from the Neotropical Region (Isoptera, Termitidae)",
-   "year": 1985,
-   "date": "1985-01-01",
-   "authors": [
-    "Luiz Roberto Fontes"
-   ],
-   "venue": "Revista Brasileira de Zoologia",
-   "type": "article",
-   "language": "en",
-   "cited_by": 28,
-   "oa_url": "https://www.scielo.br/j/rbzool/a/ZNdwrB5FfnY8zTYVhWfsDxP/?lang=en&format=pdf",
-   "volume": "3",
-   "issue": "1",
-   "pages": "7-25",
-   "abstract": "Three new Neotropical genera of Nasutitermitinae, of the group with mandibulate soldiers, are described. Cyrilliotermes, gen. n., is related to Curvitermes and includes C. cupim, sp. n. (type species), C. jaci, sp. n., C. cashassa, sp. n., C. strictinasus (Mathews, 1977), comb, n., and C. angulariceps (Mathews, 1977), comb, n., both C. strictinasus and C. angulariceps being removed from Curvitermes. Alates and soldiers are described for C. cupim, from Brazil, and for C. cachassa, from Suriname, and soldiers for C. jaci, from Suriname; a new locality is reported for C. strictinasus. Embiratermes, gen. n., is related to Armitermes and include E. festivellus (Silvestri, 1901), comb. n. (type species), E. benjamini (Snyder, 1926), comb, n., E. brevinasus (Emerson & Banks, 1957), comb, n., E. chagresi (Snyder, 1925), comb, n., E. heterotypus Silvestri, 1901), comb, n., E. latidens (Emerson & Banks, 1957), comb, n., E. neotenicus (Holmgren, 1906), comb, n., E. silvestrii (Emerson, 1949), comb, n., E. snyderi (Emerson & Banks, 1957), comb, n., E. spissus (Emerson & Banks, 1957), comb, n., and E. transandinus (Araujo, 1977), comb, n., all removed from Armitermes. The creation of Embiratermes, besides being based on morphological characteristics of soldiers, workers and alates, is justified by the defensive behaviour of the soldiers, which is different from that of Armitermes soldiers. Ibitermes, gen. n., which seems to be related to Embiratermes, includes only I. curupira, sp. n., described from a series of soldiers and workers from Brazil. Keys based on the soldier caste are provided for the identification of the 11 genera with mandibulate soldiers of the Nasutitermitinae, and for the species of Rhynchotermes, Curvitermes and Cyrilliotermes. Curvitermes planioculus Mathews, 1977 is considered a junior synonym of C. minor (Silvestri, 1901), syn.n.",
-   "abstract_source": "openalex",
-   "abstract_chars": 1871,
    "abstract_truncated": false
   },
   {
@@ -132,7 +83,7 @@
    "venue": "Zeitschrift für Naturforschung C",
    "type": "article",
    "language": "en",
-   "cited_by": 18,
+   "cited_by": 22,
    "oa_url": "",
    "volume": "74",
    "issue": "9-10",
@@ -140,6 +91,30 @@
    "abstract": "The queens of advanced social insects maintain their reproductive monopoly by using exocrine chemicals. The chemistry of these \"queen pheromones\" in termites is poorly known. We show that primary queens of four higher termites from the subfamily Syntermitinae (Embiratermes neotenicus, Silvestritermes heyeri, Labiotermes labralis, and Cyrilliotermes angulariceps) emit significant amounts of the sesquiterpene alcohol (E)-nerolidol. It is the dominant analyte in queen body washes; it is present on the surface of eggs, but absent in kings, workers, and soldiers. In E. neotenicus, it is also produced by replacement neotenic queens, in quantities correlated with their fertility. Using newly synthesised (3R,6E)-nerolidol, we demonstrate that the queens of this species produce only the (R) enantiomer. It is distributed over the surface of their abdomen, in internal tissues, and in the haemolymph, as well as in the headspace of the queens. Both (R) and (S) enantiomers are perceived by the antennae of E. neotenicus workers. The naturally occurring (R) enantiomer elicited a significantly larger antennal response, but it did not show any behavioural effect. In spite of technical difficulties encountered in long-term experiments with the studied species, (3R,6E)-nerolidol remains among eventual candidates for the role in queen fertility signalling.",
    "abstract_source": "openalex",
    "abstract_chars": 1357,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W1995289581",
+   "openalex_url": "https://openalex.org/W1995289581",
+   "doi": "10.1590/s0101-81751985000100002",
+   "doi_url": "https://doi.org/10.1590/s0101-81751985000100002",
+   "title": "New genera and new species of Nasutitermitinae from the Neotropical Region (Isoptera, Termitidae)",
+   "year": 1985,
+   "date": "1985-01-01",
+   "authors": [
+    "Luiz Roberto Fontes"
+   ],
+   "venue": "Revista Brasileira de Zoologia",
+   "type": "article",
+   "language": "en",
+   "cited_by": 37,
+   "oa_url": "https://www.scielo.br/j/rbzool/a/ZNdwrB5FfnY8zTYVhWfsDxP/?lang=en&format=pdf",
+   "volume": "3",
+   "issue": "1",
+   "pages": "7-25",
+   "abstract": "Three new Neotropical genera of Nasutitermitinae, of the group with mandibulate soldiers, are described. Cyrilliotermes, gen. n., is related to Curvitermes and includes C. cupim, sp. n. (type species), C. jaci, sp. n., C. cashassa, sp. n., C. strictinasus (Mathews, 1977), comb, n., and C. angulariceps (Mathews, 1977), comb, n., both C. strictinasus and C. angulariceps being removed from Curvitermes. Alates and soldiers are described for C. cupim, from Brazil, and for C. cachassa, from Suriname, and soldiers for C. jaci, from Suriname; a new locality is reported for C. strictinasus. Embiratermes, gen. n., is related to Armitermes and include E. festivellus (Silvestri, 1901), comb. n. (type species), E. benjamini (Snyder, 1926), comb, n., E. brevinasus (Emerson & Banks, 1957), comb, n., E. chagresi (Snyder, 1925), comb, n., E. heterotypus Silvestri, 1901), comb, n., E. latidens (Emerson & Banks, 1957), comb, n., E. neotenicus (Holmgren, 1906), comb, n., E. silvestrii (Emerson, 1949), comb, n., E. snyderi (Emerson & Banks, 1957), comb, n., E. spissus (Emerson & Banks, 1957), comb, n., and E. transandinus (Araujo, 1977), comb, n., all removed from Armitermes. The creation of Embiratermes, besides being based on morphological characteristics of soldiers, workers and alates, is justified by the defensive behaviour of the soldiers, which is different from that of Armitermes soldiers. Ibitermes, gen. n., which seems to be related to Embiratermes, includes only I. curupira, sp. n., described from a series of soldiers and workers from Brazil. Keys based on the soldier caste are provided for the identification of the 11 genera with mandibulate soldiers of the Nasutitermitinae, and for the species of Rhynchotermes, Curvitermes and Cyrilliotermes. Curvitermes planioculus Mathews, 1977 is considered a junior synonym of C. minor (Silvestri, 1901), syn.n.",
+   "abstract_source": "openalex",
+   "abstract_chars": 1871,
    "abstract_truncated": false
   },
   {

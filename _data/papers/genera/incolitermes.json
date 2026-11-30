@@ -1,6 +1,31 @@
 {
  "latin": "Incolitermes",
  "zh": "子民白蚁属",
- "fetched_at": "2026-10-30T16:53:51Z",
- "papers": []
+ "fetched_at": "2026-11-30T14:30:11Z",
+ "papers": [
+  {
+   "id": "https://openalex.org/W4252260399",
+   "openalex_url": "https://openalex.org/W4252260399",
+   "doi": "10.1111/j.1440-6055.1966.tb00676.x",
+   "doi_url": "https://doi.org/10.1111/j.1440-6055.1966.tb00676.x",
+   "title": "A NEW GENUS OF TERMITES (ISOPTERA) FROM AUSTRALIA",
+   "year": 1966,
+   "date": "1966-04-01",
+   "authors": [
+    "F. J. Gay"
+   ],
+   "venue": "Australian Journal of Entomology",
+   "type": "article",
+   "language": "en",
+   "cited_by": 6,
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1440-6055.1966.tb00676.x",
+   "volume": "5",
+   "issue": "1",
+   "pages": "40-43",
+   "abstract": "A new genus of termites, Incolitermes, is erected to accommodate the species pumilus, previously placed in the genus Ahamitermes. The reasons for this transfer are given, together with diagnoses of the two genera as now defined.",
+   "abstract_source": "openalex",
+   "abstract_chars": 228,
+   "abstract_truncated": false
+  }
+ ]
 }

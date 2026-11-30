@@ -1,7 +1,7 @@
 {
  "latin": "Onkotermes",
  "zh": "倒钩白蚁属",
- "fetched_at": "2026-10-30T16:54:16Z",
+ "fetched_at": "2026-11-30T14:31:40Z",
  "papers": [
   {
    "id": "https://openalex.org/W2481369944",
@@ -19,7 +19,7 @@
    "venue": "Sociobiology",
    "type": "article",
    "language": "en",
-   "cited_by": 6,
+   "cited_by": 8,
    "oa_url": "http://europepmc.org/abstract/AGR/IND23273605",
    "volume": "39",
    "issue": "3",

@@ -1,7 +1,7 @@
 {
  "latin": "Macuxitermes",
  "zh": "马库希白蚁属",
- "fetched_at": "2026-10-30T16:54:00Z",
+ "fetched_at": "2026-11-30T14:30:57Z",
  "papers": [
   {
    "id": "https://openalex.org/W2472241043",
@@ -18,7 +18,7 @@
    "venue": "ZooKeys",
    "type": "article",
    "language": "en",
-   "cited_by": 3,
+   "cited_by": 4,
    "oa_url": "https://doi.org/10.3897/zookeys.587.7557",
    "volume": "587",
    "issue": "587",
@@ -67,14 +67,14 @@
    "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
    "type": "article",
    "language": "en",
-   "cited_by": 0,
-   "oa_url": "https://www.revistas.usp.br/paz/article/view/211548",
-   "volume": "",
+   "cited_by": 4,
+   "oa_url": "https://revistas.usp.br/paz/article/download/211548/193788",
+   "volume": "38",
    "issue": "",
    "pages": "",
-   "abstract": "",
-   "abstract_source": "",
-   "abstract_chars": 0,
+   "abstract": "Macuxitermes triceratops, a new genus and species of the mandibulate-soldier group ofNasutitermitinae are described. The type material was collected by one of the authors at the Island of Maracd, State of Roraima., Brazil (3 0 27'N and 61 0 2rW) in a rotten fallen tree trunk inside the forest. Drawings are presented of the dimorphic soldier caste and the worker's mandibles. The swollen sides of soldier's head, shaped as a cheek, the pimple-like elevations (major soldier) and the conspicuous protuberances (minor soldier), as well as the morphology of the worker's mandibules, are the diagnostic characters of this new genus.",
+   "abstract_source": "openalex",
+   "abstract_chars": 629,
    "abstract_truncated": false
   },
   {

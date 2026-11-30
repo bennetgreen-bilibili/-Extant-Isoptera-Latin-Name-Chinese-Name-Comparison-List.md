@@ -1,7 +1,7 @@
 {
  "latin": "Eucryptotermes",
  "zh": "真砂白蚁属",
- "fetched_at": "2026-10-30T16:53:36Z",
+ "fetched_at": "2026-11-30T14:29:19Z",
  "papers": [
   {
    "id": "https://openalex.org/W778739222",
@@ -45,7 +45,7 @@
    "venue": "Check List",
    "type": "article",
    "language": "en",
-   "cited_by": 1,
+   "cited_by": 2,
    "oa_url": "https://checklist.pensoft.net/article/20825/download/pdf/",
    "volume": "14",
    "issue": "2",
@@ -70,7 +70,7 @@
    "venue": "Genome",
    "type": "article",
    "language": "en",
-   "cited_by": 11,
+   "cited_by": 15,
    "oa_url": "",
    "volume": "38",
    "issue": "5",

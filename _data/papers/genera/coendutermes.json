@@ -1,7 +1,7 @@
 {
  "latin": "Coendutermes",
  "zh": "箭猪白蚁属",
- "fetched_at": "2026-10-30T16:53:21Z",
+ "fetched_at": "2026-11-30T14:28:14Z",
  "papers": [
   {
    "id": "https://openalex.org/W2559806459",
@@ -17,8 +17,8 @@
    "venue": "Zootaxa",
    "type": "article",
    "language": "en",
-   "cited_by": 1,
-   "oa_url": "https://www.openaccessrepository.it/record/198074",
+   "cited_by": 0,
+   "oa_url": "",
    "volume": "4205",
    "issue": "5",
    "pages": "zootaxa.4205.5.9-zootaxa.4205.5.9",
