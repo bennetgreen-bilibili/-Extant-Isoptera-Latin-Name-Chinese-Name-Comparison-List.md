@@ -23,15 +23,15 @@ clade_zh: "土栖等翅类"
 clade_latin: "Geoisoptera"
 author_year: "Holmgren, 1914"
 type_locality: "Malaysia: Taiping: Trong"
-distribution_zh: "南亚、东南亚、新热带界中南美洲印度、孟加拉国、马来西亚、泰国"
-distribution_en: "South Asia, Southeast Asia, Neotropics, Central and South America, India, Bangladesh, Malaysia, Thailand"
+distribution_zh: "南亚、东南亚印度、孟加拉国、马来西亚、泰国"
+distribution_en: "South Asia, Southeast Asia, India, Bangladesh, Malaysia, Thailand"
 synonym_count: 0
 ---
 
 <!-- AUTO:BEGIN -->
 ## Resumen
 
-***Odontotermes longignathus*** es una especie del género *Odontotermes*, en la familia Termitidae (subfamilia Macrotermitinae). La especie fue descrita por Holmgren en 1914; la localidad tipo es Malaysia: Taiping: Trong. Distribución según la fuente: South Asia, Southeast Asia, Neotropics, Central and South America, India, Bangladesh, Malaysia, Thailand.
+***Odontotermes longignathus*** es una especie del género *Odontotermes*, en la familia Termitidae (subfamilia Macrotermitinae). La especie fue descrita por Holmgren en 1914; la localidad tipo es Malaysia: Taiping: Trong. Distribución según la fuente: South Asia, Southeast Asia, India, Bangladesh, Malaysia, Thailand.
 
 ## Etimología
 
@@ -50,7 +50,7 @@ Epíteto específico *longignathus*: Del latín longus (largo) + del griego gnat
 
 ## Distribución
 
-- **Registros de distribución (según la fuente)**: South Asia, Southeast Asia, Neotropics, Central and South America, India, Bangladesh, Malaysia, Thailand
+- **Registros de distribución (según la fuente)**: South Asia, Southeast Asia, India, Bangladesh, Malaysia, Thailand
 
 El registro anterior sigue la redacción de los datos originales; no se han aplicado geocodificación ni nombres de lugar normalizados.
 <!-- AUTO:END -->
