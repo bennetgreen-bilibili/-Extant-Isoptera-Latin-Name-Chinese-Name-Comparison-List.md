@@ -1,7 +1,7 @@
 {
  "latin": "Emersonitermes",
  "zh": "埃默森白蚁属",
- "fetched_at": "2026-10-30T16:53:34Z",
+ "fetched_at": "2026-11-30T14:29:10Z",
  "papers": [
   {
    "id": "https://openalex.org/W1984192361",
@@ -18,14 +18,14 @@
    "venue": "Zeitschrift für Angewandte Entomologie",
    "type": "article",
    "language": "de",
-   "cited_by": 8,
+   "cited_by": 9,
    "oa_url": "",
    "volume": "45",
    "issue": "1",
    "pages": "66-78",
-   "abstract": "Summary This account is based on material collected by Prof. Dr. Günther Becker of the Bundesanstalt für Materialprüfung, Berlin-Dahlem, Germany, during his short period of stay in India (1956). His termite collection contains some 20 species, out of which one genus and two species are new to science. The descriptions of Emersonitermes thekadensis gen. et sp. nov. and Trinervitermes nigrirostris sp. nov. are given with illustrations. Nasutitermes beckeri is described by Baini Prashad und P. K. Sen-Sarma and is published elsewhere. Zusammenfassung Dieser Beitrag beruht auf einer Termiten-Sammlung von Prof. Dr. Günther Becker, Bundesanstalt für Materialprüfung, Berlin-Dahlem, Unter den Eichen 87, während seines 3monatigen Aufenthaltes in Indien 1956. Von den bisher bestimmten 20 Arten, die seine Sammlung enthält, sind ein Genus und zwei weitere Arten neu für die Wissenschaft. Emersonitermes thekadensis und Trinervitermes nigrirostris sind mit Abbildungen beschrieben. - Die Beschreibung von Nasutitermes beckeri Prashad und Sen-Sarma wird an anderer Stelle veröffentlicht.",
+   "abstract": "Summary This account is based on material collected by Prof. Dr. Günther Becker of the Bundesanstalt für Materialprüfung, Berlin-Dahlem, Germany, during his short period of stay in India (1956). His termite collection contains some 20 species, out of which one genus and two species are new to science. The descriptions of Emersonitermes thekadensis gen. et sp. nov. and Trinervitermes nigrirostris sp. nov. are given with illustrations. Nasutitermes beckeri is described by Baini Prashad und P. K. Sen-Sarma and is published elsewhere.",
    "abstract_source": "openalex",
-   "abstract_chars": 1084,
+   "abstract_chars": 536,
    "abstract_truncated": false
   },
   {
@@ -42,14 +42,14 @@
    "venue": "Zeitschrift für Angewandte Entomologie",
    "type": "article",
    "language": "en",
-   "cited_by": 16,
+   "cited_by": 17,
    "oa_url": "",
    "volume": "85",
    "issue": "1-4",
    "pages": "15-30",
-   "abstract": "Here are presented bioecological and economical observations on termites of Peninsular India, especially as regards ecological habitats, mound‐ and nest‐structure, the economic damage caused to forest trees, etc., made on 25 species belonging to 2 families (Rhinotermitidae and Termitidae) and the following 14 genera:Heterotermes, Coptotermes, Eremotermes, Microcerotermes, Angulitermes, Dicuspiditermes, Procapritermes, Labiocapritermes, Macrotermes, Odontotermes, Microtermes, Emersonitermes, NasutitermesandTrinervitermes.The study area covered an extent of roughly 22 400 km2(Tamil Nadu 400 km2, Kerala 9000 km2, and Karnataka 13 000 km2). Mounds and/or nests are described in several species.Microcerotermes minorcauses 20–30% mortality inEucalyptus citriodoraplantations, andOdontotermes horniat least 10% mortality inEucalyptusspp., in both cases by girdling tap roots. Mounds ofOdontotermes brunneus, O. obesusandO. wallonensis, and carton nests aufMicrocerotermes fletcheriandNasutitermes brunneus, are discussed. The mound and nest ofTrinervitermes biformisare described. Zusammenfassung Bioökologische und ökonomische Beobachtungen an Termiten der Halbinsel Indien Es wurden Beobachtungen über die im Südteil Indiens verbreiteten Termiten mitgeteilt, speziell was die Habitats, die Bauten‐ und Neststrukturen sowie den Schaden an Bäumen und anderem betrifft. 25 Arten werden in die Betrachtungen einbezogen. Sie gehören zu 2 Familien (Rhinotermitidae und Termitidae) sowie 14 Gattungen:Heterotermes, Coptotermes, Eremotermes, Microcerotermes, Angulitermes, Dicuspiditermes, Procapritermes, Labiocapritermes, Macrotermes, Odontotermes, Microtermes, Emersonitermes, NasutitermesundTrinervitermes. Das Untersuchungsareal umfaßte die Gebiete von Tamil Nadu, Kerala und Karnataka mit zusammen 22 400 km2.Microtermes minorverursachte 20–30% Schäden inEucalyptus‐citridora‐Plantagen,Odontotermes hornimindestens 10% beiEucalyptusspp. in beiden Fällen durch Ringelung der Hauptwurzel. Die Bauten vonOdontotermes brunneus, O. obesusund O.wallonensis, sowie die Kartonnester vonMicrocerotermes fletcheriundNasutitermes brunneuswerden näher betrachtet. Der Bau und das Nest vonTrinervitermes biformiswerden beschrieben.",
+   "abstract": "Here are presented bioecological and economical observations on termites of Peninsular India, especially as regards ecological habitats, mound‐ and nest‐structure, the economic damage caused to forest trees, etc., made on 25 species belonging to 2 families (Rhinotermitidae and Termitidae) and the following 14 genera:Heterotermes, Coptotermes, Eremotermes, Microcerotermes, Angulitermes, Dicuspiditermes, Procapritermes, Labiocapritermes, Macrotermes, Odontotermes, Microtermes, Emersonitermes, NasutitermesandTrinervitermes. The study area covered an extent of roughly 22 400 km2(Tamil Nadu 400 km2, Kerala 9000 km2, and Karnataka 13 000 km2). Mounds and/or nests are described in several species. Microcerotermes minorcauses 20–30% mortality inEucalyptus citriodoraplantations, andOdontotermes horniat least 10% mortality inEucalyptusspp., in both cases by girdling tap roots. Mounds ofOdontotermes brunneus, O. obesusandO. wallonensis, and carton nests aufMicrocerotermes fletcheriandNasutitermes brunneus, are discussed. The mound and nest ofTrinervitermes biformisare described. Zusammenfassung Bioökologische und ökonomische Beobachtungen an Termiten der Halbinsel Indien Es wurden Beobachtungen über die im Südteil Indiens verbreiteten Termiten mitgeteilt, speziell was die Habitats, die Bauten‐ und Neststrukturen sowie den Schaden an Bäumen und anderem betrifft. 25 Arten werden in die Betrachtungen einbezogen. Sie gehören zu 2 Familien (Rhinotermitidae und Termitidae) sowie 14 Gattungen:Heterotermes, Coptotermes, Eremotermes, Microcerotermes, Angulitermes, Dicuspiditermes, Procapritermes, Labiocapritermes, Macrotermes, Odontotermes, Microtermes, Emersonitermes, NasutitermesundTrinervitermes. Das Untersuchungsareal umfaßte die Gebiete von Tamil Nadu, Kerala und Karnataka mit zusammen 22 400 km2. Microtermes minorverursachte 20–30% Schäden inEucalyptus‐citridora‐Plantagen,Odontotermes hornimindestens 10% beiEucalyptusspp. in beiden Fällen durch Ringelung der Hauptwurzel. Die Bauten vonOdontotermes brunneus, O. obesusund O.wallonensis, sowie die Kartonnester vonMicrocerotermes fletcheriundNasutitermes brunneuswerden näher betrachtet. Der Bau und das Nest vonTrinervitermes biformiswerden beschrieben.",
    "abstract_source": "openalex",
-   "abstract_chars": 2220,
+   "abstract_chars": 2223,
    "abstract_truncated": false
   },
   {
@@ -66,7 +66,7 @@
    "venue": "Zeitschrift für Angewandte Entomologie",
    "type": "article",
    "language": "de",
-   "cited_by": 12,
+   "cited_by": 13,
    "oa_url": "",
    "volume": "50",
    "issue": "1-4",

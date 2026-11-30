@@ -1,7 +1,7 @@
 {
  "latin": "Hydrecotermes",
  "zh": "海德瑞克白蚁属",
- "fetched_at": "2026-10-30T16:53:47Z",
+ "fetched_at": "2026-11-30T14:30:02Z",
  "papers": [
   {
    "id": "https://openalex.org/W2232395477",
@@ -14,7 +14,7 @@
    "authors": [
     "Thomas Bourguignon",
     "Rudolf H. Scheffrahn",
-    "ZOLTÁN TAMÁS NAGY",
+    "Zoltán Tamás Nagy",
     "Gontran Sonet",
     "Benoît Host",
     "Yves Roisin"
@@ -22,7 +22,7 @@
    "venue": "Zoological Journal of the Linnean Society",
    "type": "article",
    "language": "en",
-   "cited_by": 39,
+   "cited_by": 40,
    "oa_url": "http://publication.plazi.org/id/FF8FFFAAF5215C0B53398404A52E7855",
    "volume": "176",
    "issue": "1",

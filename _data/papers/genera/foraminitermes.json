@@ -1,7 +1,7 @@
 {
  "latin": "Foraminitermes",
  "zh": "孔白蚁属",
- "fetched_at": "2026-10-30T16:53:38Z",
+ "fetched_at": "2026-11-30T14:29:28Z",
  "papers": [
   {
    "id": "https://openalex.org/W2491530186",
@@ -17,7 +17,7 @@
    "venue": "Annales de la Société entomologique de France (N S )",
    "type": "article",
    "language": "fr",
-   "cited_by": 114,
+   "cited_by": 139,
    "oa_url": "",
    "volume": "37",
    "issue": "4",

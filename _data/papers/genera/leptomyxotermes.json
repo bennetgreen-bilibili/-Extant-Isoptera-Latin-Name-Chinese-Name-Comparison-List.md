@@ -1,7 +1,7 @@
 {
  "latin": "Leptomyxotermes",
  "zh": "薄喙白蚁属",
- "fetched_at": "2026-10-30T16:53:55Z",
+ "fetched_at": "2026-11-30T14:30:41Z",
  "papers": [
   {
    "id": "https://openalex.org/W1978478543",
@@ -18,7 +18,7 @@
    "venue": "Journal of Entomology Series B Taxonomy",
    "type": "article",
    "language": "en",
-   "cited_by": 8,
+   "cited_by": 13,
    "oa_url": "",
    "volume": "44",
    "issue": "2",
@@ -42,7 +42,7 @@
    "venue": "Annals of the Entomological Society of America",
    "type": "article",
    "language": "en",
-   "cited_by": 9,
+   "cited_by": 10,
    "oa_url": "",
    "volume": "66",
    "issue": "1",

@@ -1,32 +1,8 @@
 {
  "latin": "Coatitermes",
  "zh": "凸鼻白蚁属",
- "fetched_at": "2026-10-30T16:53:21Z",
+ "fetched_at": "2026-11-30T14:28:13Z",
  "papers": [
-  {
-   "id": "https://openalex.org/W4399631744",
-   "openalex_url": "https://openalex.org/W4399631744",
-   "doi": "10.15560/20.3.700",
-   "doi_url": "https://doi.org/10.15560/20.3.700",
-   "title": "New records for Coatitermes pallidus (Snyder, 1926) and Coatitermes clevelandi (Snyder, 1926) (Isoptera, Termitidae, Nasutitermitinae) from Amazonia",
-   "year": 2024,
-   "date": "2024-06-13",
-   "authors": [
-    "Rudolf H. Scheffrahn"
-   ],
-   "venue": "Check List",
-   "type": "article",
-   "language": "en",
-   "cited_by": 0,
-   "oa_url": "http://dx.doi.org/10.15560/20.3.700",
-   "volume": "20",
-   "issue": "3",
-   "pages": "700-705",
-   "abstract": "Seven new localities are reported for Coatitermes pallidus (Snyder, 1926) from Amazonia and nine for Coatitermes clevelandi (Snyder, 1926) from Amazonia and Panama. The soldier of C. pallidus and the worker enteric valve armature are depicted for the ﬁrst time and compared with those of the sympatric C. clevelandi. The new localities extend the distribution ranges of both species by over 1,000 km.",
-   "abstract_source": "openalex",
-   "abstract_chars": 400,
-   "abstract_truncated": false
-  },
   {
    "id": "https://openalex.org/W1976254228",
    "openalex_url": "https://openalex.org/W1976254228",
@@ -41,7 +17,7 @@
    "venue": "Revista Brasileira de Zoologia",
    "type": "article",
    "language": "en",
-   "cited_by": 40,
+   "cited_by": 56,
    "oa_url": "https://www.scielo.br/j/rbzool/a/JRXTFPSC3PYkQ47mZJdHNWy/?lang=en&format=pdf",
    "volume": "3",
    "issue": "8",
@@ -65,7 +41,7 @@
    "venue": "Revista Brasileira de Zoologia",
    "type": "article",
    "language": "en",
-   "cited_by": 19,
+   "cited_by": 27,
    "oa_url": "https://www.scielo.br/j/rbzool/a/97N8F8Sk9YPdhgyHJKQvsQy/?lang=en&format=pdf",
    "volume": "3",
    "issue": "8",
@@ -73,6 +49,30 @@
    "abstract": "The morphology of the parts and the configuration in situ of the worker digestibe tube of the 8 soilfeeding genera with nasute solidiers from the Neotropical Region are studied. All genera showed a reduced or incomplete gizzard armature, a tubular first proctodeal segment terminating in the left half of the abdomen, an enteric valve armature with trilateral symmetry and often with strong spines, a paunch of two large sections separated by a constriction, and a long colon. In addition, a mixed segment at the mesenteron-proctodeal junction is absent in Convexitermes, Atlantitermes, Araujotermes, Coatitermes, Subulitermes and Agnathotermes, and present in Cyranotermes and Angularitermes, the latter having also a gizzard armature stronger than usual in the soilfeeding nasutes. The coiling of the gut and the morphology of some gut parts provide a good means for the identification of undissected workers of all genera.",
    "abstract_source": "openalex",
    "abstract_chars": 925,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W4399631744",
+   "openalex_url": "https://openalex.org/W4399631744",
+   "doi": "10.15560/20.3.700",
+   "doi_url": "https://doi.org/10.15560/20.3.700",
+   "title": "New records for Coatitermes pallidus (Snyder, 1926) and Coatitermes clevelandi (Snyder, 1926) (Isoptera, Termitidae, Nasutitermitinae) from Amazonia",
+   "year": 2024,
+   "date": "2024-06-13",
+   "authors": [
+    "Rudolf H. Scheffrahn"
+   ],
+   "venue": "Check List",
+   "type": "article",
+   "language": "en",
+   "cited_by": 0,
+   "oa_url": "https://checklist.pensoft.net/article/124008/download/pdf/",
+   "volume": "20",
+   "issue": "3",
+   "pages": "700-705",
+   "abstract": "Seven new localities are reported for Coatitermes pallidus (Snyder, 1926) from Amazonia and nine for Coatitermes clevelandi (Snyder, 1926) from Amazonia and Panama. The soldier of C. pallidus and the worker enteric valve armature are depicted for the ﬁrst time and compared with those of the sympatric C. clevelandi. The new localities extend the distribution ranges of both species by over 1,000 km.",
+   "abstract_source": "openalex",
+   "abstract_chars": 400,
    "abstract_truncated": false
   }
  ]

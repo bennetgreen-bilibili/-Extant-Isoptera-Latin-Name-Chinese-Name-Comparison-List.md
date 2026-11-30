@@ -1,7 +1,7 @@
 {
  "latin": "Duplidentitermes",
  "zh": "双齿白蚁属",
- "fetched_at": "2026-10-30T16:53:32Z",
+ "fetched_at": "2026-11-30T14:29:01Z",
  "papers": [
   {
    "id": "https://openalex.org/W2103042331",
@@ -28,55 +28,27 @@
    "abstract_truncated": false
   },
   {
-   "id": "https://openalex.org/W4211183788",
-   "openalex_url": "https://openalex.org/W4211183788",
-   "doi": "10.1016/j.asd.2021.101136",
-   "doi_url": "https://doi.org/10.1016/j.asd.2021.101136",
-   "title": "The ultrastructure of the intramandibular gland in soldiers of the termite Machadotermes rigidus (Blattodea: Termitidae: Apicotermitinae)",
-   "year": 2022,
-   "date": "2022-02-10",
+   "id": "https://openalex.org/W7157523937",
+   "openalex_url": "https://openalex.org/W7157523937",
+   "doi": "",
+   "doi_url": "",
+   "title": "Termite genera",
+   "year": 1959,
+   "date": "1959-01-01",
    "authors": [
-    "Tereza Beránková",
-    "Aleš Buček",
-    "Thomas Bourguignon",
-    "Johanna Romero Arias",
-    "Pierre Dieudonné Akama",
-    "David Sillam‐Dussès",
-    "Jan Šobotník"
+    "Alfred Edwards Emerson"
    ],
-   "venue": "Arthropod Structure & Development",
-   "type": "article",
-   "language": "en",
-   "cited_by": 4,
-   "oa_url": "",
-   "volume": "67",
-   "issue": "",
-   "pages": "101136-101136",
-   "abstract": "",
-   "abstract_source": "",
-   "abstract_chars": 0,
-   "abstract_truncated": false
-  },
-  {
-   "id": "https://openalex.org/W4281294636",
-   "openalex_url": "https://openalex.org/W4281294636",
-   "doi": "10.1016/s1467-8039(22)00038-x",
-   "doi_url": "https://doi.org/10.1016/s1467-8039(22)00038-x",
-   "title": "Outside Front Cover",
-   "year": 2022,
-   "date": "2022-05-01",
-   "authors": [],
-   "venue": "Arthropod Structure & Development",
+   "venue": "American Museum Novitates",
    "type": "article",
    "language": "en",
    "cited_by": 0,
    "oa_url": "",
-   "volume": "68",
+   "volume": "",
    "issue": "",
-   "pages": "101177-101177",
-   "abstract": "",
-   "abstract_source": "",
-   "abstract_chars": 0,
+   "pages": "",
+   "abstract": "\"The tropical African termite genera Firmitermes Sjöstedt, Hoplognathotermes Silvestri, Acutidentitermes, new genus, Duplidentitermes, new genus, and Heimitermes Grassé and Noirot, are described, and their phylogenetic relations are discussed. Four described species are redescribed and figured, and four new species are described and figured. All exhibit relatively primitive characters within the subfamily Termitinae of the family Termitidae. The genus Firmitermes and its type species F. abyssinicus, known only from a unique holotype soldier from Ethiopia, is redescribed and figured.?Firmitermes tripolitanus (Sjöstedt), known only from the imago caste from Ethiopia, is redescribed from one cotype and a number of recently collected specimens. This species was formerly included in 'Eutermes' and 'Trinervitermes,' but is now assigned to?Firmitermes with considerable doubt. The genus Hoplognathotermes is revised, and a cotype soldier and worker of the type species, H. subterranus Silvestri from French Guinea, are redescribed and figured. A species described from the worker only under the name 'Hoplognathotermes submissus Silvestri' is removed from Hoplognathotermes and is placed among the species listed under unclassified genera. Acutidentitermes, new genus, and A. osborni, new species, are described and figured from a soldier and workers from the Belgian Congo. Duplidentitermes, new genus, and the type species, D. furcatidens (Sjöstedt), formerly placed in Hoplognathotermes and known from imagoes, soldiers, and workers from the French Congo, French Equatorial Africa, are described and figured. Duplidentitermes jurioni, new species, and D. latimentonis, new species, both known from soldiers from the Belgian Congo, are described and figured. The genus Heimitermes is redescribed. Heimitermes moorei, new species, is described and figured from soldiers and workers from the Belgian Congo. Heimitermes laticeps Grassé and Noirot, known from soldiers and workers from French Equatorial Africa and Gabon, is compared to H. moorei\"--P. 40.",
+   "abstract_source": "openalex",
+   "abstract_chars": 2058,
    "abstract_truncated": false
   }
  ]

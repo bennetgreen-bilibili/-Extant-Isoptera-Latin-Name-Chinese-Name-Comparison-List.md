@@ -1,6 +1,31 @@
 {
  "latin": "Allognathotermes",
  "zh": "异颚白蚁属",
- "fetched_at": "2026-10-30T16:53:18Z",
- "papers": []
+ "fetched_at": "2026-11-30T14:27:06Z",
+ "papers": [
+  {
+   "id": "https://openalex.org/W7157510759",
+   "openalex_url": "https://openalex.org/W7157510759",
+   "doi": "",
+   "doi_url": "",
+   "title": "Termitidae",
+   "year": 1956,
+   "date": "1956-01-01",
+   "authors": [
+    "Alfred Edwards Emerson"
+   ],
+   "venue": "American Museum Novitates",
+   "type": "article",
+   "language": "en",
+   "cited_by": 0,
+   "oa_url": "",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "abstract": "\"Apicotermes gurgulifex, a new species from Angola, is described and primarily distinguished from its closest relative, A. desneuxi, by the structure of its nest. 2. Apicotermes holmgreni, a new species from Nyasaland, is described. 3. Apicotermes arquieri Grassé and Noirot is compared to other species and, with our present knowledge, is shown to be only ethologically distinct from A. occultus Silvestri. 4. The species described as Apicotermes aburiensis Sjöstedt is transferred to Allognathotermes aburiensis (Sjöstedt), new combination. 5. The terms 'ethospecies' and 'ethotype' are suggested for species and races primarily distinguished by their instinctive behavior. 6. The concept of the 'species' is discussed particularly as it applies to 'ethospecies' and to 'physiological species.' 7. The phylogeny of instinctive behavior among species of Apicotermes is substantiated\"--P. 29.",
+   "abstract_source": "openalex",
+   "abstract_chars": 892,
+   "abstract_truncated": false
+  }
+ ]
 }

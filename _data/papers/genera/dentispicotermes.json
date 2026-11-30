@@ -1,7 +1,7 @@
 {
  "latin": "Dentispicotermes",
  "zh": "齿尖白蚁属",
- "fetched_at": "2026-10-30T16:53:28Z",
+ "fetched_at": "2026-11-30T14:28:46Z",
  "papers": [
   {
    "id": "https://openalex.org/W4404085253",
@@ -18,7 +18,7 @@
    "type": "article",
    "language": "en",
    "cited_by": 1,
-   "oa_url": "http://publication.plazi.org/id/974F5F52FF93FFB8FFAB5C24FF96FFEC",
+   "oa_url": "",
    "volume": "5536",
    "issue": "3",
    "pages": "447-453",
@@ -34,7 +34,7 @@
    "doi_url": "https://doi.org/10.15560/16.2.343",
    "title": "First record of the termite, Dentispicotermes cupiporanga Bandeira & Cancello, 1992 (Isoptera, Termitidae, Termitinae) from Venezuela and new genus records from Bolivia and Paraguay",
    "year": 2020,
-   "date": "2020-03-30",
+   "date": "2020-04-03",
    "authors": [
     "Solange Issa",
     "Rudolf H. Scheffrahn"
@@ -42,7 +42,7 @@
    "venue": "Check List",
    "type": "article",
    "language": "en",
-   "cited_by": 1,
+   "cited_by": 2,
    "oa_url": "https://checklist.pensoft.net/lib/ajax_srv/generate_pdf.php?document_id=46812&readonly_preview=1&file_id=0",
    "volume": "16",
    "issue": "2",

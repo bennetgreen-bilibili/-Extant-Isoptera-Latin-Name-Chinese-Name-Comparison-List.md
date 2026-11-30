@@ -1,7 +1,7 @@
 {
  "latin": "Longustitermes",
  "zh": "长工白蚁属",
- "fetched_at": "2026-10-30T16:53:57Z",
+ "fetched_at": "2026-11-30T14:30:49Z",
  "papers": [
   {
    "id": "https://openalex.org/W2143194541",
@@ -15,14 +15,14 @@
     "Thomas Bourguignon",
     "Rudolf H. Scheffrahn",
     "Jan Křeček",
-    "ZOLTÁN TAMÁS NAGY",
+    "Zoltán Tamás Nagy",
     "Gontran Sonet",
     "Yves Roisin"
    ],
    "venue": "Invertebrate Systematics",
    "type": "article",
    "language": "en",
-   "cited_by": 47,
+   "cited_by": 52,
    "oa_url": "",
    "volume": "24",
    "issue": "4",
@@ -49,43 +49,13 @@
    "type": "article",
    "language": "en",
    "cited_by": 10,
-   "oa_url": "https://doi.org/10.48580/d3qjx.v83",
+   "oa_url": "",
    "volume": "3941",
    "issue": "2",
-   "pages": "294-8",
+   "pages": "294-298",
    "abstract": "Species of neotropical Apicotermitinae (Termitidae) are soldierless, restricting species identification in this group to workers or seasonally present winged imagos. All neotropical Apicotermitinae were placed in the genus Anoplotermes, until Mathews (1977) described two new genera, Grigiotermes and Ruptitermes. Fontes (1986) described two more genera, Aparatermes and Tetimatermes. Twenty years passed without any taxonomic advances in this group until Scheffrahn et al. 2006 described two new Anoplotermes species from the West Indies and Bourguignon et al. 2010 described Longustitermes manni, (=Anoplotermes manni Snyder), Anoplotermes janus, and placed six other species into synonymy. Finally, Scheffrahn 2013 described a new genus and species, Compositermes vindai, characterized by a ring of sclerotized paddles at the junction of the enteric valve seating (EVS) and paunch (P3).",
    "abstract_source": "openalex",
    "abstract_chars": 889,
-   "abstract_truncated": false
-  },
-  {
-   "id": "https://openalex.org/W1982107118",
-   "openalex_url": "https://openalex.org/W1982107118",
-   "doi": "10.1016/j.ympev.2013.07.007",
-   "doi_url": "https://doi.org/10.1016/j.ympev.2013.07.007",
-   "title": "Delineating species boundaries using an iterative taxonomic approach: The case of soldierless termites (Isoptera, Termitidae, Apicotermitinae)",
-   "year": 2013,
-   "date": "2013-07-24",
-   "authors": [
-    "Thomas Bourguignon",
-    "Jan Šobotník",
-    "Robert Hanus",
-    "Jana Krasulová",
-    "Vladimír Vrkoslav",
-    "Josef Cvačka",
-    "Yves Roisin"
-   ],
-   "venue": "Molecular Phylogenetics and Evolution",
-   "type": "article",
-   "language": "en",
-   "cited_by": 27,
-   "oa_url": "",
-   "volume": "69",
-   "issue": "3",
-   "pages": "694-703",
-   "abstract": "",
-   "abstract_source": "",
-   "abstract_chars": 0,
    "abstract_truncated": false
   }
  ]

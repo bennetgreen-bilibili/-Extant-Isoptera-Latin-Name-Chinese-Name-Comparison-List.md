@@ -1,31 +1,55 @@
 {
- "fetched_at": "2026-10-30T15:45:41Z",
  "latin": "Afrosubulitermes",
+ "zh": "非锥白蚁属",
+ "fetched_at": "2026-11-30T14:26:58Z",
  "papers": [
   {
-   "abstract": "Winged termites vary in size, from the large Macrotermes with a body length of 19–20 mm and a wing span of about 90 mm, to Afrosubulitermes, which is 4–5 mm long and has a wing span of 9–10 mm. Their color ranges from light to dark brown, and their wings vary from transparent to dark brown. The head is round or slightly oval and flattened above and there are usually large mandibles. In the families Rhinotermitidae and Termitidae, there is a small pore, the fontanelle, medially on the frontal region, usually behind the posterior margin of the eyes. It is the external opening of the frontal gland. In the soldiers of some species, this external gland opening has been modified for the purposes of defense. The compound eyes are large and in all families except Termopsidae and Hodotermitidae there are ocelli situated near the upper border of the eyes. The antennae are long and there are 15–32 beadlike segments. Variations in the number of segments are sometimes related to the number of molts in the nymph stage; the two antennae may not always have the same number of segments.",
-   "abstract_chars": 1086,
-   "abstract_source": "openalex",
-   "abstract_truncated": false,
+   "id": "https://openalex.org/W2132603464",
+   "openalex_url": "https://openalex.org/W2132603464",
+   "doi": "10.1017/cbo9780511542718.011",
+   "doi_url": "https://doi.org/10.1017/cbo9780511542718.011",
+   "title": "Isoptera",
+   "year": 2009,
+   "date": "2009-12-22",
    "authors": [
     "William H. Robinson"
    ],
-   "cited_by": 0,
-   "date": "2009-12-22",
-   "doi": "10.1017/cbo9780511542718.011",
-   "doi_url": "https://doi.org/10.1017/cbo9780511542718.011",
-   "id": "https://openalex.org/W2132603464",
-   "issue": "",
-   "language": "en",
-   "oa_url": "",
-   "openalex_url": "https://openalex.org/W2132603464",
-   "pages": "291-327",
-   "title": "Isoptera",
-   "type": "book-chapter",
    "venue": "Cambridge University Press eBooks",
+   "type": "book-chapter",
+   "language": "en",
+   "cited_by": 0,
+   "oa_url": "",
    "volume": "",
-   "year": 2009
+   "issue": "",
+   "pages": "291-327",
+   "abstract": "Winged termites vary in size, from the large Macrotermes with a body length of 19–20 mm and a wing span of about 90 mm, to Afrosubulitermes, which is 4–5 mm long and has a wing span of 9–10 mm. Their color ranges from light to dark brown, and their wings vary from transparent to dark brown. The head is round or slightly oval and flattened above and there are usually large mandibles. In the families Rhinotermitidae and Termitidae, there is a small pore, the fontanelle, medially on the frontal region, usually behind the posterior margin of the eyes. It is the external opening of the frontal gland. In the soldiers of some species, this external gland opening has been modified for the purposes of defense. The compound eyes are large and in all families except Termopsidae and Hodotermitidae there are ocelli situated near the upper border of the eyes. The antennae are long and there are 15–32 beadlike segments. Variations in the number of segments are sometimes related to the number of molts in the nymph stage; the two antennae may not always have the same number of segments.",
+   "abstract_source": "openalex",
+   "abstract_chars": 1086,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W7157516456",
+   "openalex_url": "https://openalex.org/W7157516456",
+   "doi": "",
+   "doi_url": "",
+   "title": "Subulitermes branch.",
+   "year": 1960,
+   "date": "1960-01-01",
+   "authors": [
+    "Alfred Edwards Emerson"
+   ],
+   "venue": "American Museum Novitates",
+   "type": "article",
+   "language": "en",
+   "cited_by": 0,
+   "oa_url": "",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "abstract": "\"Four new genera and four new species of nasute termites on the Subulitermes branch of the subfamily Nasutitermitinae of the family Termitidae are described and figured from the rain-forest formation of the Belgian Congo: Verrucositermes, new genus, with V. tuberosus, new species, as the type species, is described from the imago, soldier, and worker castes. Afrosubulitermes, new genus, with A. congoensis, new species, as the type species, is described from the soldier and worker castes. Postsubulitermes, new genus, with P. parviconstrictus, new species, as the type species, is described from the imago, soldier, and worker castes. Tarditermes, new genus, with T. contracolor, new species, as the type species, is described from the imago and soldier castes. Trinervitermes hainesi (Fuller), new combination, is tentatively proposed for the species described by Fuller (1922, p. 115) under the name 'Subulitermes hainesi'\"--P. 19-20.",
+   "abstract_source": "openalex",
+   "abstract_chars": 939,
+   "abstract_truncated": false
   }
- ],
- "zh": "非锥白蚁属"
+ ]
 }

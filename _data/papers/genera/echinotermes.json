@@ -1,7 +1,7 @@
 {
  "latin": "Echinotermes",
  "zh": "多刺白蚁属",
- "fetched_at": "2026-10-30T16:53:32Z",
+ "fetched_at": "2026-11-30T14:29:05Z",
  "papers": [
   {
    "id": "https://openalex.org/W2796137764",
@@ -19,14 +19,14 @@
    "venue": "ZooKeys",
    "type": "article",
    "language": "en",
-   "cited_by": 10,
+   "cited_by": 11,
    "oa_url": "https://doi.org/10.3897/zookeys.748.24253",
    "volume": "748",
    "issue": "748",
    "pages": "21-30",
-   "abstract": "A new Apicotermitinae genus and speciesEchinotermesbiribais described from workers collected on the Andean-Amazon Piedmont in Colombia and Peru. The enteric valve armature ofEchinotermesbiribaCastro & Scheffrahn,gen. et sp. n.is a remarkably diagnostic character. A Bayesian phylogenetic analysis using the COI gene and including all other Neotropical Apicotermitinae genera, supports the new genus as a distinct terminal.",
+   "abstract": "A new Apicotermitinae genus and species Echinotermes biriba is described from workers collected on the Andean-Amazon Piedmont in Colombia and Peru. The enteric valve armature of Echinotermes biriba Castro & Scheffrahn, gen. et sp. n. is a remarkably diagnostic character. A Bayesian phylogenetic analysis using the COI gene and including all other Neotropical Apicotermitinae genera, supports the new genus as a distinct terminal.",
    "abstract_source": "openalex",
-   "abstract_chars": 422,
+   "abstract_chars": 430,
    "abstract_truncated": false
   }
  ]
