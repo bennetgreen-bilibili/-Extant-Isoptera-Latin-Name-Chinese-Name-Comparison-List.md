@@ -1,12 +1,12 @@
 ---
 layout: default
 title: Búsqueda en todo el sitio
-description: "Búsqueda de texto completo en el listado, las 3089 páginas de especies, estadísticas y datos: chino (también tradicional), nombres latinos y pinyin. Las consultas locales no salen del navegador; el chat con IA, opcional, envía las preguntas a Cloudflare."
+description: "Búsqueda de texto completo en el listado, las 3089 páginas de especies, estadísticas y datos: chino (también tradicional), nombres latinos y pinyin. Las consultas locales no salen del navegador; el chat con IA, opcional, usa su propia clave de API, busca primero en el sitio y envía los fragmentos y la pregunta directamente al proveedor que elija (este sitio no los retransmite)."
 lang: es
 author: 班奈特格林
 date: 2026-10-17
 version: 2026.11.21
-keywords: [termitas, Isoptera, búsqueda, texto completo, Pagefind, chat con IA, Cloudflare]
+keywords: [termitas, Isoptera, búsqueda, texto completo, Pagefind, chat con IA, clave propia]
 permalink: /es/search/
 noindex: true
 sitemap: false

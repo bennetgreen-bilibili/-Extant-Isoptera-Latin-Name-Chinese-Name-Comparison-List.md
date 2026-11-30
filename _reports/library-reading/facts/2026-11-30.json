@@ -1,0 +1,97 @@
+{
+ "date": "2026-11-30",
+ "note": "本轮读到的、未写进页面的可核验事实（按 SOP §4.5 留给下一轮继续用）。按单元记，不因 chunk 被扫过就认为该章已读尽。",
+ "units": [
+  {
+   "source_id": "S0329",
+   "title": "Revision of the Termitinae with snapping soldiers (Isoptera, Termitidae) from New Guinea",
+   "locator": "chunk 0001-0034（全文 34 页）",
+   "facts": [
+    "Pericapritermes Silvestri, 1914 模式种 P. urgens Silvestri, 1914（原指定）。新几内亚唯一兵蚁上颚强不对称的属：左上颚中部强弯、末端无钩、基部内 1/3 有残齿；右上颚刀状；触角 14 节；胫距 3:2:2；工蚁左颚指数 0.4–0.6。",
+    "P. parvus sp. nov.：Holotype 兵蚁，印尼 Irian Jaya，Pusppenssat Irja（Nabire 往 Ilaga 路 50 km），1995-11-26，YR，#IRJT165，存 MBBJ；副模同群体 + PNG Enga Baiyer River（1200 m）1963-01-24。兵蚁头长 1.69–1.84、头宽 0.95–1.06、右颚 1.13–1.30、左颚 1.11–1.24、前胸背板宽 0.46–0.52；有翅成虫连翅 10.95–11.79（雄）。鉴别：体型最小 + 兵蚁额部微隆。分布：Western Irian Jaya 山地林、Baiyer River 谷地。种名意为「小」。",
+    "P. pilosus sp. nov.：Holotype 兵蚁，PNG Southern Highlands，Pimaga，1988-10-19，YR，#PNGT1319，存 IRSN。兵蚁头长 3.72–3.81、头宽 1.73–1.80、右颚 2.08–2.21、左颚 2.30–2.45、前胸背板宽 1.01–1.04。鉴别：体型大 + 兵蚁头密毛。仅知 Pimaga。",
+    "P. papuanus sp. nov.：Holotype 兵蚁，PNG Fly，Wipim，1989-03-31，YR & ML，#PNGT1500，存 IRSN。兵蚁头长 3.04–3.28、头宽 1.59–1.68、右颚 1.79–1.92、左颚 2.03–2.10、前胸背板宽 0.83–0.90；有翅成虫连翅 12.3–13.3（雄）、13.5（雌）。与 P. cf. schultzei 近，区别为头更长更密毛、工蚁 EVA 装甲更强。仅知 Wipim（Fly）南部稀树草原。",
+    "P. cf. schultzei：原组合 Capritermes schultzei Holmgren, 1911: 462；模式标本未找到（可能原存柏林 MfN）；Holmgren 记「Sepik 1570 m, 1910-11, Schultze」，据 Schultze 1914 报告应为 Peripatus 山顶（4°48′S, 141°10′E）。兵蚁头长 2.34–3.33、头宽 1.42–1.89。分布：新几内亚北部丘陵与高地。",
+    "Termes odontomachus 移至 Protocapritermes；新几内亚新增 4 种澳洲北部已知种：Ephelotermes paleatus、E. cheeli、Lophotermes aduncus、L. brevicephalus。原知 3 种（Termes odontomachus、Macrognathotermes errator、Pericapritermes schultzei），本文增至 10 种。",
+    "新几内亚森林动物区系与东方区相近、南部稀树草原与澳洲北部相似（引 Gressitt 1982）。"
+   ]
+  },
+  {
+   "source_id": "S0427",
+   "title": "A new species of Ereymatermes Constantino (Isoptera, Termitidae, Nasutitermitinae) from the Atlantic Forest of northeastern Brazil",
+   "locator": "chunk 0001-0008（全文 8 页）",
+   "facts": [
+    "Ereymatermes piquira sp. nov.：巴西 Bahia, Ilhéus, Mata de Esperança（14°47′50″S, 39°03′82″W），2001-05-22，Yana Teixeira Reis 采；holotype 兵蚁 MZUSP 11292（副模同批兵蚁与工蚁）。种名图皮语意为「小、短」。",
+    "Ereymatermes Constantino, 1991 为新热带特有属，此前 2 种：E. rotundiceps（亚马逊 Japurá 河 Jaraqui 岛沼泽林，客居一种未描述无兵蚁 Apicotermitinae 树巢）、E. panamensis（Roisin 1995，巴拿马运河区）。",
+    "兵蚁头卵形、触角 12 节、nasus 长圆柱形不上翘；工蚁有「宽 gap / 窄 gap」两型，与食性相关。"
+   ]
+  },
+  {
+   "source_id": "S0150",
+   "title": "Nutrient cycling by mound-building termites in low-fertility soils of semi-arid tropical Australia",
+   "locator": "摘要（Aust J Soil Res 26: 375–?，Holt & Coventry 1988）",
+   "facts": [
+    "昆士兰 Charters Towers 半干旱林地三种筑丘白蚁：Amitermes vitiosus、Drepanotermes perniger、Tumulitermes pastinator。",
+    "丘含 21 Mg/ha 土壤（A1 层质量的 1%，但占该系统植物养分 5–7%）；每年翻动 300–400 kg/ha 土壤；丘内养分浓度为 A1 层的 2–7 倍。"
+   ]
+  },
+  {
+   "source_id": "S0146",
+   "title": "Family-group names for termites (Isoptera)",
+   "locator": "摘要（Engel & Krishna 2004, American Museum Novitates）",
+   "facts": [
+    "Isoptera 39 个科级群名，逐一给出作者、日期、模式属、词干首次提出处。",
+    "Foraminitermitinae 由 Holmgren 近一个世纪前建立，本文给出诊断（非新亚科）；Syntermitinae 与 Sphaerotermitinae 为本文新提出，分别容纳 nasute 白蚁中的 mandibulate 属与 Sphaerotermes。"
+   ]
+  },
+  {
+   "source_id": "S0511",
+   "title": "A new species of Nasutitermes (Blattodea: Termitidae: Nasutitermitinae) from Panama",
+   "locator": "chunk 0001-0015（全文 15 页）",
+   "facts": [
+    "系统发育：N. aurantius 与非洲热带 N. lujae 更近，而非新热带其他种（线粒体基因组树）。",
+    "N. pictus Light, 1933 与 N. colimae Light, 1933 被视为 nomina dubia（体型过大，可能属 Cahuallitermes、Tenuirostritermes 或 apicotermitine）。",
+    "中美洲已知 6 种：N. corniger、N. callimorphus、N. ephratae、N. glabritergus、N. guayanae、N. nigriceps；新种为第 7 个已知兵蚁的种；新热带共 65 种，全球约 250 种。"
+   ]
+  },
+  {
+   "source_id": "S0025",
+   "title": "An integrative revision of the genus Isognathotermes (Termitidae, Cubitermitinae)",
+   "locator": "chunk 0001-0197 摘要与目录部分",
+   "facts": [
+    "22 个已知种亚种中 8 个仍有效、14 个次异名、1 个 incertae sedis；6 个形态可辨新种 + 1 隐存种 + 4 新亚种；15 个有效种中 12 个已测线粒体基因组；以 2% 线粒体基因组差异为种界。",
+    "属级形态标准 = 工蚁 EVA 为 fungifaber / finitimus 型 + 前足基节刺（前基节脊 2–7 刺，转节 3–8 刺）。",
+    "新亚种：I. ugandensis ugandensis、I. ugandensis burundii、I. ugandensis kenyae、I. ugandensis malawii。"
+   ]
+  },
+  {
+   "source_id": "S0512",
+   "title": "Treatise on the Isoptera of the World — Nomenclatural changes",
+   "locator": "chunk 0001-0200, p. 193–194（截止 June 2011）",
+   "facts": [
+    "Kalotermitidae：Eucryptotermes hagenii (Müller, 1873) 恢复原名；Incisitermes snyderi (Light, 1933) 选模；Calotermes maroccoensis Sjöstedt, 1904 → Kalotermes flavicollis；Neotermes major Snyder, 1922 → N. connexus；N. concavifrons Cachan, 1949 → N. europae；Glyptotermes alaotranus Cachan, 1951 → Postelectrotermes longiceps；Proneotermes delphinensis Cachan, 1951 → Postelectrotermes longus。",
+    "Rhinotermitidae：Coptotermes mauricianus (Rambur, 1842) 恢复种级并新组合；Termes arda Fabricius, 1781 选模；Reticulitermes huangi Krishna 为 Tsaitermes hunanensis Li & Ping, 1983 的新名（次同名）；Rhinotermes (Schedorhinotermes) celebensis (Holmgren, 1911) 选模；Schedorhinotermes robustior Silvestri, 1909 status novus；S. tenuis (Oshima, 1923) 新组合。",
+    "Apicotermitinae：Mirotermes (Cubitermes) natalensis form obscurus Holmgren, 1913 → Alyscotermes kilimandjaricus (Sjöstedt, 1907)。"
+   ]
+  },
+  {
+   "source_id": "S0508",
+   "title": "First record of the subterranean termite Reticulitermes aegeus in Italy",
+   "locator": "chunk 0001-0003（全文 3 页）",
+   "facts": [
+    "意大利原有的散白蚁记录为 3 种：Reticulitermes lucifugus（含 lucifugus / corsicus / siculus 三个亚种）、R. urbis，以及引入的 R. flavipes；加上本轮的爱琴散白蚁共 4 种。",
+    "1990 年代以前，意大利的散白蚁记录长期被归入 R. lucifugus 一种。",
+    "威尼斯 Papadopoli 花园位于圣克罗切区大运河边，面积约 7,500 m²，1834 年起属克里特帕帕多波利家族；2023 年 8 月在一株倒伏的欧洲朴树（Celtis australis）的树皮与木材中发现该种群。"
+   ]
+  },
+  {
+   "source_id": "S0512",
+   "title": "Treatise on the Isoptera of the World — Hypotermes/Parahypotermes",
+   "locator": "chunk 0001-0200, p. 193–194",
+   "facts": [
+    "Parahypotermes Zhu et al., 1990 被归入 Hypotermes Holmgren, 1913；随之产生三个新组合：Hypotermes manyunensis (Zhu & Huang, 1990)、H. ruiliensis (Zhu & Wang, 1990)、H. yingjiangensis (Huang & Zhu, 1990)。三者页面本轮未写（属页已记该命名动作）；若下轮补写，各自可写「原置于 Parahypotermes，2013 年归入地白蚁属」。",
+    "Macrotermes zhui Krishna, this work 为 Macrotermes latinotus Zhu & Luo, 1985 的新名（被 M. gilvus latinotus Kemner, 1934 占据）；Eutermes fenerivensis Sjöstedt, 1914 → Microtermes kauderni Holmgren, 1909；Microtermes magnoculus Krishna 为 M. somaliensis Sjöstedt, 1927 的新名；Odontotermes sundaicus form esuriens Kemner, 1934 → O. billitoni Holmgren, 1913。"
+   ]
+  }
+ ]
+}

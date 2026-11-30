@@ -1,16 +1,27 @@
 {%- comment -%}
-  AI 对话气泡（Cloudflare AI Search 的 chat-bubble-snippet）。
-  元素在这里先占位，官方 search-snippet.es.js 由 assets/ai-chat.js 在页面空闲时注入并升级；
-  _data/ai_chat.yml 的 api_url 留空则整段不输出。
-  组件的界面文字在 shadow DOM 内、只有英文，站点只负责占位符与入口文案（见 _data/i18n.yml）。
+  站内 AI 问答（自带 API Key）：右下角气泡按钮 + 原生 <dialog> 对话窗骨架。
+  细粒度文案与全部逻辑在 assets/ai-byok.js；这里只输出结构与 data-* 初始值，
+  以免在每个页面里重复几百行三语字符串。
+  _data/ai_chat.yml 的 enabled 为 false 时整段不输出。
 {%- endcomment -%}
 {%- assign AIS = site.data.ai_chat -%}
 {%- assign AIT = site.data.i18n[page.lang] | default: site.data.i18n['zh-CN'] -%}
-{%- if AIS.api_url.size > 0 -%}
-<chat-bubble-snippet
-  api-url="{{ AIS.api_url }}"
-  theme="auto"
-  placeholder="{{ AIT.ai_chat_placeholder | escape }}"
-  data-pagefind-ignore
-></chat-bubble-snippet>
+{%- if AIS.enabled -%}
+<button type="button" class="ai-byok-bubble" data-ai-chat-open aria-haspopup="dialog" aria-controls="ai-byok-dialog" aria-label="{{ AIT.ai_chat_cta | escape }}" data-pagefind-ignore><span aria-hidden="true">✦</span></button>
+<dialog class="ai-byok-dialog" id="ai-byok-dialog" aria-labelledby="ai-byok-title" data-pagefind-ignore>
+  <div class="ai-byok-panel">
+    <header class="ai-byok-head">
+      <h2 class="ai-byok-title" id="ai-byok-title">{{ AIT.ai_chat_heading }}</h2>
+      <div class="ai-byok-head-actions" data-ai-byok-head-actions></div>
+    </header>
+    <div class="ai-byok-settings" data-ai-byok-settings hidden></div>
+    <div class="ai-byok-thread" data-ai-byok-thread role="log" aria-live="polite" aria-relevant="additions"></div>
+    <p class="ai-byok-status" data-ai-byok-status role="status" aria-live="polite"></p>
+    <form class="ai-byok-compose" data-ai-byok-compose>
+      <textarea class="ai-byok-input" data-ai-byok-input rows="1" placeholder="{{ AIT.ai_chat_placeholder | escape }}" aria-label="{{ AIT.ai_chat_placeholder | escape }}"></textarea>
+      <button type="submit" class="ai-byok-send" data-ai-byok-send></button>
+    </form>
+    <p class="ai-byok-foot" data-ai-byok-foot></p>
+  </div>
+</dialog>
 {%- endif -%}

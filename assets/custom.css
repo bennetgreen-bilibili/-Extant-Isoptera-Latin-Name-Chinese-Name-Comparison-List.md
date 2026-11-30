@@ -431,10 +431,10 @@ body.search-overlay-open{overflow:hidden}
 @media (max-width:640px){.search-overlay{padding:6vh 10px 10px}.search-overlay-panel{padding:13px}}
 @media print{.search-overlay{display:none!important}}
 
-/* ===== AI 对话（Cloudflare AI Search 的 chat-bubble-snippet）：/search/ 页入口块 =====
-   气泡本体在 shadow DOM 里，界面文字只有英文；下面只管本站页面上的入口块与状态行，
-   并按本站主题变量重设气泡配色（见文件末尾的 chat-bubble-snippet 变量覆盖）。
-   _data/ai_chat.yml 留空 api_url 时，模板与样式都不生效。 */
+/* ===== AI 问答（自带 API Key）：/search/ 入口块 + 气泡按钮 + 站内对话窗 =====
+   对话窗内的细粒度文案在 assets/ai-byok.js（三语内置）；_data/ai_chat.yml 的
+   enabled 为 false 时模板整段不输出，这些规则也就不生效。
+   气泡抬到 76px，避开右下角的 .back-top（bottom 24px + 44px 高）。 */
 .ai-chat-block{margin:1.2em 0 2em;padding:16px 18px;background:var(--card);border:1px solid var(--accent-soft);border-left:4px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
 .ai-chat-heading{margin:0 0 .45em;font-size:1.02em;letter-spacing:.01em}
 .ai-chat-lead{margin:0 0 .85em;font-size:.88em;line-height:1.7;color:var(--muted);max-width:860px}
@@ -443,37 +443,88 @@ body.search-overlay-open{overflow:hidden}
 .ai-chat-cta:hover{background:var(--accent-softer)}
 .ai-chat-cta:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .ai-chat-cta[aria-busy="true"]{opacity:.6;cursor:progress}
-.ai-chat-status{margin:.6em 0 0;font-size:.84em;color:var(--accent-strong);line-height:1.55}
 @media (max-width:640px){.ai-chat-block{padding:13px 14px}.ai-chat-lead{font-size:.85em}}
 @media print{.ai-chat-block{display:none!important}}
 
-/* ===== chat-bubble-snippet 配色与层级 =====
-   组件在 :host 与 :host(:not([theme="dark"])) 里定义 --search-snippet-*，外部覆盖必须 !important；
-   值引用本站 :root 变量，浅色/深色各取各的。层级压到 900，低于全局搜索浮层（1000）。 */
-chat-bubble-snippet[api-url]{
-  --chat-bubble-button-z-index:900;
-  /* 默认 20px 右下角会压住「回到顶部」按钮（.back-top：right 22px / bottom 24px / 44px 高），
-     抬高到 76px 让两者上下错开。 */
-  --chat-bubble-button-bottom:76px;
-  --search-snippet-background:var(--card)!important;
-  --search-snippet-surface:var(--paper)!important;
-  --search-snippet-focus-ring:color-mix(in srgb, var(--accent) 45%, transparent)!important;
-  --search-snippet-text-color:var(--ink)!important;
-  --search-snippet-text-secondary:var(--muted)!important;
-  --search-snippet-text-description:var(--muted)!important;
-  --search-snippet-border-color:var(--line)!important;
-  --search-snippet-hover-background:var(--line-soft)!important;
-  /* 主按钮（气泡按钮、发送按钮）在组件里固定用白字（.button{color:#fff}），
-     所以主色不能跟着夜间主题变浅（#62b78a 上白字对比度只有 ~1.7:1）；
-     这里固定用站点的深绿，浅色主题下与 --accent 同值，夜间仍然可读。 */
-  --search-snippet-primary-color:#2f6b4f!important;
-  --search-snippet-primary-hover:#265c44!important;
-  --search-snippet-user-message-bg:#2f6b4f!important;
-  --search-snippet-user-message-text:#fff!important;
-  --search-snippet-assistant-message-bg:var(--line-soft)!important;
-  --search-snippet-assistant-message-text:var(--ink)!important;
+/* 气泡按钮 */
+.ai-byok-bubble{position:fixed;right:22px;bottom:76px;z-index:900;width:48px;height:48px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:#2f6b4f;color:#fff;font-size:19px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(20,40,30,.28);transition:transform .15s ease,background .15s ease}
+.ai-byok-bubble:hover{background:#265c44;transform:translateY(-1px)}
+.ai-byok-bubble:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px rgba(47,107,79,.45)}
+
+/* 对话窗：原生 dialog，窄屏铺满 */
+.ai-byok-dialog{width:min(760px,calc(100vw - 28px));max-width:760px;height:min(86vh,820px);max-height:86vh;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);box-shadow:var(--shadow-md);overflow:hidden}
+.ai-byok-dialog::backdrop{background:rgba(18,26,22,.45)}
+.ai-byok-dialog[open]{display:block;position:fixed;inset:0;margin:auto}
+.ai-byok-panel{display:flex;flex-direction:column;height:100%;min-height:0}
+.ai-byok-head{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--card)}
+.ai-byok-title{margin:0;font-size:1em;line-height:1.4;flex:1;min-width:0}
+.ai-byok-head-actions{display:flex;gap:6px;flex:none}
+.ai-byok-icon{width:32px;height:32px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--muted);font:inherit;font-size:17px;line-height:1;cursor:pointer}
+.ai-byok-icon:hover{background:var(--line-soft);color:var(--ink)}
+.ai-byok-icon:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+/* 设置表单 */
+.ai-byok-settings{padding:12px 16px 14px;border-bottom:1px solid var(--line);background:var(--card);overflow-y:auto;max-height:52vh;flex:none}
+.ai-byok-settings[hidden]{display:none}
+.ai-byok-row{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;align-items:end;margin-bottom:10px}
+.ai-byok-field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.ai-byok-field-label{font-size:.76em;color:var(--muted);letter-spacing:.02em}
+.ai-byok-text,.ai-byok-select{width:100%;box-sizing:border-box;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit;font-size:.86em}
+.ai-byok-text:focus,.ai-byok-select:focus{border-color:var(--accent);outline:2px solid var(--accent-soft);outline-offset:0}
+.ai-byok-check{display:flex;align-items:center;gap:7px;font-size:.8em;color:var(--ink);cursor:pointer;align-self:end;padding-bottom:6px}
+.ai-byok-check input{margin:0;accent-color:#2f6b4f}
+.ai-byok-settings-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.ai-byok-btn{padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;font-size:.84em;font-weight:600;cursor:pointer}
+.ai-byok-btn:hover{background:var(--line-soft)}
+.ai-byok-btn-primary{background:#2f6b4f;border-color:#2f6b4f;color:#fff}
+.ai-byok-btn-primary:hover{background:#265c44}
+.ai-byok-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ai-byok-help{margin-left:auto;font-size:.8em;color:var(--accent-strong)}
+.ai-byok-hint{margin:.6em 0 0;font-size:.75em;color:var(--muted);line-height:1.65}
+.ai-byok-settings-status{margin:.45em 0 0;min-height:1.1em;font-size:.8em;color:#8a3b2e;line-height:1.5}
+
+/* 消息区 */
+.ai-byok-thread{flex:1 1 auto;min-height:0;overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:12px;background:var(--paper)}
+.ai-byok-msg{max-width:94%;min-width:0}
+.ai-byok-msg-user{align-self:flex-end}
+.ai-byok-msg-head{font-size:.72em;color:var(--muted);margin:0 0 3px 2px}
+.ai-byok-msg-body{padding:9px 12px;border-radius:10px;font-size:.9em;line-height:1.75;overflow-wrap:anywhere}
+.ai-byok-msg-user .ai-byok-msg-body{background:var(--accent-soft);border:1px solid var(--accent-soft);color:var(--ink)}
+.ai-byok-msg-assistant .ai-byok-msg-body{background:var(--line-soft);border:1px solid transparent;color:var(--ink)}
+.ai-byok-msg-body p{margin:.4em 0}
+.ai-byok-msg-body p:first-child{margin-top:0}
+.ai-byok-msg-body p:last-child{margin-bottom:0}
+.ai-byok-msg-body a{color:var(--accent-strong);text-decoration:underline;word-break:break-all}
+.ai-byok-msg-body code{padding:1px 4px;border-radius:4px;background:rgba(0,0,0,.07);font-size:.9em}
+.ai-byok-msg-body pre.ai-byok-pre{margin:.5em 0;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,.06);overflow-x:auto;white-space:pre}
+.ai-byok-msg-body pre.ai-byok-pre code{padding:0;background:none}
+.ai-byok-cite{color:var(--accent-strong);font-weight:700;font-size:.85em;padding:0 1px}
+.ai-byok-sources{margin-top:9px;padding-top:8px;border-top:1px dashed var(--line);font-size:.78em;line-height:1.6}
+.ai-byok-sources-h{font-weight:700;color:var(--muted);margin-bottom:3px}
+.ai-byok-source-list{margin:0;padding-left:1.35em}
+.ai-byok-source-list li{margin:3px 0}
+.ai-byok-source-list a{color:var(--accent-strong);word-break:break-all}
+.ai-byok-cite-note{margin:.5em 0 0;font-size:.94em;color:var(--muted)}
+
+/* 状态行与输入区 */
+.ai-byok-status{margin:0;padding:0 16px;min-height:1.25em;font-size:.78em;color:var(--accent-strong);line-height:1.5;background:var(--paper)}
+.ai-byok-compose{display:flex;align-items:flex-end;gap:8px;padding:10px 14px;border-top:1px solid var(--line);background:var(--card)}
+.ai-byok-input{flex:1 1 auto;min-width:0;min-height:40px;max-height:160px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:.9em;line-height:1.5;resize:none}
+.ai-byok-input:focus{border-color:var(--accent);outline:2px solid var(--accent-soft);outline-offset:0}
+.ai-byok-send{flex:none;min-width:64px;padding:9px 16px;border:0;border-radius:999px;background:#2f6b4f;color:#fff;font:inherit;font-size:.88em;font-weight:600;cursor:pointer}
+.ai-byok-send:hover{background:#265c44}
+.ai-byok-send:disabled{opacity:.55;cursor:default}
+.ai-byok-send.is-stop{background:#8a3b2e}
+.ai-byok-send:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ai-byok-foot{margin:0;padding:0 14px 10px;font-size:.72em;color:var(--muted);line-height:1.55;background:var(--card)}
+
+body.ai-byok-open{overflow:hidden}
+@media (max-width:640px){
+  .ai-byok-dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border:0;border-radius:0}
+  .ai-byok-bubble{right:14px;bottom:74px;width:46px;height:46px}
+  .ai-byok-row{grid-template-columns:1fr}
 }
-@media print{chat-bubble-snippet{display:none!important}}
+@media print{.ai-byok-bubble,.ai-byok-dialog{display:none!important}}
 
 /* ===== 版本记录 /changelog/ 与文章标题备行 ===== */
 .page-title-alt{display:block;font-size:.52em;font-weight:400;color:var(--muted);margin-top:.3em}

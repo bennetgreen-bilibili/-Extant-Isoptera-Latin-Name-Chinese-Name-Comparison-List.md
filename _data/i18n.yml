@@ -96,11 +96,11 @@ zh-CN:
   search_overlay_loading: 搜索中…
   search_overlay_close: 关闭
   ai_chat_placeholder: 用中文提问，如「乳白蚁属有哪些种」
-  ai_chat_heading: AI 问答（联网）
-  ai_chat_lead: 右下角的浮动气泡由 Cloudflare AI Search 提供，可以像聊天一样提问，回答依据本站已被抓取的页面生成（索引由其爬虫按本站 sitemap 建立，刚发布、尚未被抓取的页面不在其中）。问题会直接发送到 Cloudflare，不经过本站服务器；本站的全文检索与名录检索仍然在浏览器内完成，更适合精确查学名、中文名与拼音。
-  ai_chat_cta: 打开 AI 对话
-  ai_chat_loading: 正在加载 AI 对话…
-  ai_chat_error: AI 对话加载失败，请检查网络后重试；站内全文检索不受影响。
+  ai_chat_heading: AI 问答（自带 API Key）
+  ai_chat_lead: 右下角气泡打开站内对话窗：先在「设置」里填自己选择的服务商（OpenAI、Claude、Gemini、DeepSeek、OpenRouter 或任意 OpenAI 兼容接口）的 API Key。提问时浏览器先检索本站 Pagefind 索引、挑出相关段落，再把片段与问题直接发往该服务商生成回答，并附来源页链接；本站不中转、不记录 Key。注意：ChatGPT / Claude 订阅版不含 API 额度，需另建 API Key。
+  ai_chat_cta: 打开 AI 问答
+  ai_chat_loading: 正在加载 AI 问答…
+  ai_chat_error: AI 问答未能启动。站内全文检索不受影响。
   search_local_heading: 全文检索（本地索引，不上传查询）
 
   papers_heading: 文献检索
@@ -254,11 +254,11 @@ en:
   search_overlay_loading: Searching…
   search_overlay_close: Close
   ai_chat_placeholder: "Ask a question, e.g. “which Coptotermes species are recorded here”"
-  ai_chat_heading: AI chat (online)
-  ai_chat_lead: "The floating bubble in the bottom-right corner is powered by Cloudflare AI Search. Ask in plain language; answers are generated from the pages Cloudflare has already crawled from this site (its crawler follows this site's sitemap, so pages published after the last crawl are missing). Questions go straight to Cloudflare, not through this site's server. The full-text and checklist searches on this site still run entirely in your browser and are better for exact Latin names, Chinese names and pinyin."
-  ai_chat_cta: Open the AI chat
-  ai_chat_loading: Loading the AI chat…
-  ai_chat_error: The AI chat could not be loaded. Check your connection and try again; the local full-text search still works.
+  ai_chat_heading: "AI chat (bring your own API key)"
+  ai_chat_lead: "The bubble in the bottom-right corner opens an in-page chat. Enter your own API key in Settings (OpenAI, Claude, Gemini, DeepSeek, OpenRouter or any OpenAI-compatible endpoint). When you ask, the browser first searches this site's Pagefind index, picks the relevant passages, and sends them with your question straight to that provider, with links to the source pages; this site does not relay or log your key. Note: ChatGPT / Claude subscriptions do not include API credits — create a separate API key."
+  ai_chat_cta: "Open the AI chat"
+  ai_chat_loading: "Loading the AI chat…"
+  ai_chat_error: "The AI chat could not start. The site's full-text search still works."
   search_local_heading: Full-text search (local index, queries never uploaded)
 
   papers_heading: Literature search
@@ -412,11 +412,11 @@ es:
   search_overlay_loading: Buscando…
   search_overlay_close: Cerrar
   ai_chat_placeholder: "Pregunte, p. ej. «qué especies de Coptotermes hay aquí»"
-  ai_chat_heading: Chat con IA (en línea)
-  ai_chat_lead: "El globo flotante de la esquina inferior derecha funciona con Cloudflare AI Search. Pregunte en lenguaje natural; las respuestas se generan a partir de las páginas que Cloudflare ya ha rastreado de este sitio (su rastreador sigue el sitemap, así que faltan las páginas publicadas después del último rastreo). Las preguntas se envían directamente a Cloudflare, no a través del servidor de este sitio. La búsqueda de texto completo y la del listado siguen ejecutándose por completo en su navegador y son mejores para nombres latinos, nombres chinos y pinyin exactos."
-  ai_chat_cta: Abrir el chat de IA
-  ai_chat_loading: Cargando el chat de IA…
-  ai_chat_error: No se pudo cargar el chat de IA. Compruebe la conexión e inténtelo de nuevo; la búsqueda local sigue funcionando.
+  ai_chat_heading: "Chat con IA (con su propia clave de API)"
+  ai_chat_lead: "El globo de la esquina inferior derecha abre un chat en la página. Introduzca su propia clave de API en Ajustes (OpenAI, Claude, Gemini, DeepSeek, OpenRouter o cualquier endpoint compatible con OpenAI). Al preguntar, el navegador busca primero en el índice Pagefind del sitio, elige los fragmentos relevantes y los envía con su pregunta directamente a ese proveedor, con enlaces a las páginas de origen; este sitio no retransmite ni registra su clave. Nota: las suscripciones a ChatGPT / Claude no incluyen créditos de API; cree una clave de API aparte."
+  ai_chat_cta: "Abrir el chat de IA"
+  ai_chat_loading: "Cargando el chat de IA…"
+  ai_chat_error: "No se pudo iniciar el chat de IA. La búsqueda de texto completo sigue funcionando."
   search_local_heading: Búsqueda de texto completo (índice local, sin enviar consultas)
 
   papers_heading: Búsqueda bibliográfica

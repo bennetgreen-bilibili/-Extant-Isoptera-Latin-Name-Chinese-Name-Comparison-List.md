@@ -1,12 +1,13 @@
-# 站点 AI 对话（Cloudflare AI Search 的 chat-bubble-snippet Web Component）
+# 站点 AI 问答（自带 API Key，BYOK）
 #
-# api_url   AI Search 实例地址；**留空即整体停用**——页面不输出气泡元素、不输出
-#           assets/ai-chat.js，也不加载任何第三方脚本。
-# script_src 官方 search-snippet.es.js 的地址；升级组件只改这一行（版本号在路径里）。
+# enabled  是否输出右下角气泡、站内对话窗与 assets/ai-byok.js；false 即整层停用，
+#          页面不留死按钮，也不加载任何第三方脚本。
 #
-# 气泡由 assets/ai-chat.js 在页面空闲时才注入官方脚本（首屏不请求第三方），
-# 输入框占位符来自 _data/i18n.yml 的 ai_chat_placeholder，三语各自取用。
-
-api_url: "https://2804ca2a-1c83-41f9-9206-fc8b948772f6.search.ai.cloudflare.com"
-
-script_src: "https://2804ca2a-1c83-41f9-9206-fc8b948772f6.search.ai.cloudflare.com/assets/v0.0.25/search-snippet.es.js"
+# 访客在对话窗「设置」里自己选择服务商（OpenAI / Anthropic / Gemini / DeepSeek /
+# OpenRouter / 任意 OpenAI 兼容接口）并填写自己的 API Key。Key 只保存在访客浏览器
+# （默认 sessionStorage，勾选「记住」才写 localStorage），提问时由浏览器先把本站
+# Pagefind 索引检索到的片段连同问题直接发往所选服务商；本站不中转、不记录。
+#
+# 界面文案：/search/ 入口块的六个 key 在 _data/i18n.yml 的 ai_chat_*；对话窗内的
+# 细粒度文案在 assets/ai-byok.js 的 STRINGS（三语内置）。
+enabled: true

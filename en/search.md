@@ -1,12 +1,12 @@
 ---
 layout: default
 title: Full-site search
-description: "Full-text search across the checklist, 3089 species pages, statistics and data: Chinese (traditional too), Latin names and pinyin. Local queries stay in the browser; the optional AI chat sends questions to Cloudflare."
+description: "Full-text search across the checklist, 3089 species pages, statistics and data: Chinese (traditional too), Latin names and pinyin. Local queries stay in the browser; the optional AI chat takes your own API key, searches this site first and sends the passages and your question straight to the provider you choose (this site does not relay them)."
 lang: en
 author: 班奈特格林
 date: 2026-10-17
 version: 2026.11.21
-keywords: [termites, Isoptera, search, full-text, Pagefind, AI chat, Cloudflare]
+keywords: [termites, Isoptera, search, full-text, Pagefind, AI chat, bring your own key]
 permalink: /en/search/
 noindex: true
 sitemap: false

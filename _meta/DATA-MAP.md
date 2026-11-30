@@ -31,7 +31,7 @@
 | `phylogeny.json` | 系统发育树数据（页面暂缓发布，数据保留） | `_includes/phylogeny.html` |
 | `name_issue_reviews.json` | 命名差异的人工裁定 / 复核标记 | 看板的「已复核」状态 |
 | `fulltext_hosts.json` | OA 全文抓取的主机放行清单 | `fetch_fulltext.py` |
-| `ai_chat.yml` | Cloudflare AI Search 对话气泡开关与脚本地址 | 全站右下角气泡 |
+| `ai_chat.yml` | AI 问答（访客自带 API Key）总开关 `enabled` | 全站右下角气泡、`/search/` 入口块与 `assets/ai-byok.js` |
 | `analytics.yml` | GoatCounter 统计配置（`count_url` 置空即停用） | 全站页脚 |
 
 ## 2. 派生文件：脚本生成，改源文件后重跑

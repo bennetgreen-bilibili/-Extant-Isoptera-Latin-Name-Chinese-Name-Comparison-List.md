@@ -1,12 +1,12 @@
 ---
 layout: default
 title: 全文搜索：学名、中文名与拼音
-description: "全站检索：名录、3089 个物种页、统计页与数据页可一次搜完，支持中文（含繁体）、拉丁学名与拼音；本地全文索引的查询在浏览器内完成、不上传搜索词，另附联网的 AI 问答（问题发往 Cloudflare）。结果按栏目归类，可直达物种页、属页与文献条目。｜白蚁名录：现生等翅下目 13 科、326 属、3021 种、68 亚种。"
+description: "全站检索：名录、3089 个物种页、统计页与数据页可一次搜完，支持中文（含繁体）、拉丁学名与拼音；本地全文索引的查询在浏览器内完成、不上传搜索词，另附「自带 API Key」的 AI 问答（先在站内检索，再把相关片段与问题直接发往你选择的服务商，本站不中转）。结果按栏目归类，可直达物种页、属页与文献条目。｜白蚁名录：现生等翅下目 13 科、326 属、3021 种、68 亚种。"
 lang: zh-CN
 author: 班奈特格林
 date: 2026-10-17
 version: 2026.11.21
-keywords: [白蚁, 等翅目, Isoptera, 搜索, 全文检索, Pagefind, AI 问答, Cloudflare]
+keywords: [白蚁, 等翅目, Isoptera, 搜索, 全文检索, Pagefind, AI 问答, 自带 API Key]
 permalink: /search/
 noindex: true
 sitemap: false

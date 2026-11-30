@@ -102,15 +102,15 @@
 - 浮层文案来自 `_data/i18n.yml` 的 `search_overlay_*` 三语 key，由 `_layouts/default.html` 以 data 属性传给脚本。
 - 物种页的 `<main>` 与 `<h1>` 带 `data-pagefind-filter`（科 / 阶元）与 `data-pagefind-meta`（拉丁名 / 中文名），索引里可据此过滤与展示。
 
-### 5.1 AI 对话：Cloudflare AI Search 的聊天气泡（可选层，`assets/ai-chat.js`）
-- 配置在 `_data/ai_chat.yml`：`api_url`（实例地址）、`script_src`（官方 `search-snippet.es.js` 的 ESM 包，当前 `v0.0.25`）。**`api_url` 留空即整层停用**——`_layouts/default.html` 不输出气泡元素与脚本，`_includes/ai-chat-block.html` 也不输出 `/search/` 页的入口块，页面不留死按钮。
-- 全站常驻的是官方 `<chat-bubble-snippet>`（`_includes/ai-chat.html`，右下角浮动气泡）；`/search/`、`/en/search/`、`/es/search/` 页顶另有一个入口块（`data-pagefind-ignore`，避免三语同文页面重复进索引），按钮点击由 `assets/ai-chat.js` 转成「打开气泡」。
-- 官方 ESM 包由 `assets/ai-chat.js` 在**页面空闲时**（`requestIdleCallback`，回退到 `load` 后 800 ms）注入，首屏不请求任何第三方资源；浏览器开启省流量模式（Save-Data）时不预热，点开气泡时才加载。同时同步气泡的 `theme`，并跟随站点的昼/夜主题切换。
-- 主题：站点浅色时给元素 `theme="light"`，深色时留 `auto`。v0.0.25 的深色变量只写在 `@media (prefers-color-scheme: dark)` 里，硬写 `theme="dark"` 在浅色系统上反而没有配色。气泡配色在 `assets/custom.css` 末尾用 `--search-snippet-*` 覆盖成站点变量（组件写死变量，外部覆盖必须 `!important`）；主色单独固定为站点深绿 `#2f6b4f` 而不跟随 `--accent`——组件的 `.button`（发送按钮）与用户气泡把文字写死为白色，夜间 `--accent` 是浅绿 `#62b78a`，白字对比度只剩约 1.7:1。层级 `--chat-bubble-button-z-index: 900`，低于全局搜索浮层的 1000。
-- 对话是**单轮**的：`AISearchClient.chat()` 每次只发当前这一句（`{"messages":[{"role":"user","content":…}]}`），不携带历史，回答里的 `chunks`（来源页）组件也不展示——所以它适合「问一个问题拿一段回答」，不适合追问式对话。
-- 文案：`/search/` 页入口块的标题/说明/按钮、占位符、加载与失败提示走 `_data/i18n.yml` 的 `ai_chat_*` 六个三语键；气泡与面板自身的界面文字在 shadow DOM 内、只有英文（"Type a message…"、"Send"、"Powered by Cloudflare AI Search"），无法随站点语言切换，故未翻译。
-- 索引由 Cloudflare 爬虫按站点 sitemap 抓取建立，新发布的页面要等下一次抓取；站点若启用 WAF / Bot Management / Turnstile，需为 User-Agent `Cloudflare-AI-Search` 放行，否则抓取会被拦。
-- 隐私边界：本地 Pagefind 查询全程在浏览器内；AI 层把问题**直接发往 Cloudflare**（不经过本站服务器）。`search.md` / `en/search.md` / `es/search.md` 与 `llms.txt` 的措辞已按这条边界改写，改动时三语加 `llms.txt` 要一起改。
+### 5.1 AI 问答：访客自带 API Key（可选层，`assets/ai-byok.js`）
+- 配置在 `_data/ai_chat.yml`：只有一个开关 `enabled`。**`enabled: false` 即整层停用**——`_layouts/default.html` 不输出气泡按钮与对话窗、不加载脚本，`_includes/ai-chat-block.html` 也不输出 `/search/` 页的入口块，页面不留死按钮。
+- 全站常驻：右下角气泡按钮（`_includes/ai-chat.html`）+ 原生 `<dialog>`；`/search/` 三语页面顶部另有一个入口块（`data-pagefind-ignore`，避免三语同文页面重复进索引）。两处按钮都由 `assets/ai-byok.js` 接管，打开同一个站内对话窗。
+- 运行方式：访客在「设置」里选服务商并填**自己的** API Key。提问时浏览器先调 Pagefind 全站索引取相关页面（`import(base + '/pagefind/pagefind.js')`，与搜索页同一份索引），再按查询词把页面切成段落打分挑选（默认上限 8000 字符 / 10 段），把片段连同问题直接发往所选服务商，流式显示回答，并在回答下按 `[n]` 列出出处。提示词要求只依据片段作答、片段没有就直说，不允许凭常识补充。
+- 服务商适配（`assets/ai-byok.js` 的 `PROVIDERS`）：OpenAI / DeepSeek / OpenRouter / 自建接口走 OpenAI 兼容的 `/chat/completions`；Anthropic 走 `/v1/messages`（带 `anthropic-dangerous-direct-browser-access: true`，浏览器直连的必需头）；Gemini 走 `:streamGenerateContent?alt=sse`（Key 放 `x-goog-api-key` 头）。模型 ID 是自由输入 + 常见值下拉，默认值只作示例；服务商对浏览器直连的 CORS 支持不完整时，状态行会给出可读提示。
+- Key 存储：默认 `sessionStorage`（关标签页失效）；勾选「记住」才写 `localStorage`，可一键清除。Key 不写进 URL，也不上报本站；请求由浏览器直连服务商，本站不中转。
+- 界面文案：`/search/` 入口块与对话窗标题/占位符/加载/失败提示走 `_data/i18n.yml` 的 `ai_chat_*` 六个三语键；对话窗内的设置、消息、来源等细粒度文案内置在 `assets/ai-byok.js` 的 `STRINGS`（三语，按页面 `data-lang` 取用）。
+- 隐私边界：本地 Pagefind 查询全程在浏览器内；AI 层只把**检索到的站点片段 + 问题**发往访客自己选择的服务商，不经过本站服务器，也不发送全站内容。`search.md` / `en/search.md` / `es/search.md` 与 `llms.txt` 的措辞已按这条边界改写，改动时三语加 `llms.txt` 要一起改。
+- 对话历史只存在当前页面的内存里（最多 6 条），刷新即清空；没有服务端存储。
 
 ### 6. 搜索词回流（GoatCounter 事件，无 Cookie）
 - 名录检索框（`assets/search.js`）与全文搜索页（`assets/search-page.js`）在用户停手 1.5 秒、词长 ≥ 2 时上报一次 GoatCounter 事件（`path=/list?q=…` / `/search?q=…`, `event: true`），同词每次会话只报一次。
@@ -266,7 +266,7 @@ python .github/workflows/build_occurrence_geojson.py --write --refresh   # GBIF 
 - `sitemap.xml`：站点地图，由 jekyll-sitemap 插件在构建时自动生成（含全部页面、文章与物种页）；工具页（`dataset/`、`dataset/CHANGELOG.html`、`assets/vendor/leaflet/`、Google 验证文件、根目录那份中文长文件名单文件版）已在 `_config.yml` 的 `defaults` 里用 `sitemap: false` 排除，两种格式的 URL 集合因此一致（均为 11295 条）
 - `sitemap.txt`：纯文本格式站点地图（每行一个绝对 URL，共 11295 条：三语各 3765 条 = 3295 个物种页（含 206 个 `/species/<slug>/photos/` 照片页）+ 470 个其他页面；Google/Bing 均支持该格式），由 `.github/workflows/build_sitemap_txt.py` 从仓库源文件生成，CI 在 Jekyll 构建前自动重跑（位于 `_inbox` 转换之后，故 `_inbox` 自动转成的文章也会收录进部署版）。增删页面/物种页后本地执行 `python .github/workflows/build_sitemap_txt.py` 同步，`--check` 只校验不写文件
 - `llms.txt`：llmstxt.org 规范的站点说明
-- `assets/search.js`、`assets/search-page.js`、`assets/ai-chat.js`、`assets/custom.css`：名录搜索框 / 全文搜索页 / AI 对话气泡的加载与主题同步 / 站点样式
+- `assets/search.js`、`assets/search-page.js`、`assets/ai-byok.js`、`assets/custom.css`：名录搜索框 / 全文搜索页 / AI 问答（自带 API Key）的气泡、对话窗与检索 / 站点样式
 
 ## 下载 / 留言
 - **下载页**（`download.md` / `en/download.md`）：把要提供下载的文件放进仓库 `downloads/` 文件夹即可，页面用 Jekyll `site.static_files` 自动列出，无需改页面。占位文件 `downloads/.gitkeep` 可删除。
