@@ -29,7 +29,7 @@ synonym_count: 0
 <!-- AUTO:BEGIN -->
 ## 摘要
 
-**长颚土白蚁**（*Odontotermes longignathus*）是白蚁科（Termitidae）大白蚁亚科（Macrotermitinae）土白蚁属（*Odontotermes*）的一种。本种由 Holmgren 于 1914 年描述，模式产地为 Malaysia: Taiping: Trong。分布记录包括南亚、东南亚、新热带界中南美洲印度、孟加拉国、马来西亚、泰国。
+**长颚土白蚁**（*Odontotermes longignathus*）是白蚁科（Termitidae）大白蚁亚科（Macrotermitinae）土白蚁属（*Odontotermes*）的一种。本种由 Holmgren 于 1914 年描述，模式产地为 Malaysia: Taiping: Trong。分布记录包括南亚、东南亚印度、孟加拉国、马来西亚、泰国。
 
 ## 词源
 
@@ -48,5 +48,5 @@ synonym_count: 0
 
 ## 分布
 
-- **分布记录**：南亚、东南亚、新热带界中南美洲印度、孟加拉国、马来西亚、泰国
+- **分布记录**：南亚、东南亚印度、孟加拉国、马来西亚、泰国
 <!-- AUTO:END -->

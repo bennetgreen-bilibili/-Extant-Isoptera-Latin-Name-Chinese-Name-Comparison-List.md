@@ -1,6 +1,6 @@
 {
 "type":"FeatureCollection",
-"properties":{"level":"genus","genus":"Macrotermes","genus_zh":"大白蚁属","genus_id":"macrotermes","family":"Termitidae","family_zh":"白蚁科","family_id":"termitidae","gbif_key":4803134,"records":2057,"cells":289,"species":57,"grid":"1 degree","taxon_scope":"checklist_extant","generated":"2026-10-28","source":"GBIF occurrence search API (https://api.gbif.org/v1/occurrence/search), hasCoordinate=true, hasGeospatialIssue=false, checklist extant taxa only, fossil basisOfRecord excluded, accessed 2026-10-28; aggregated to a 1 degree grid by this site"},
+"properties":{"level":"genus","genus":"Macrotermes","genus_zh":"大白蚁属","genus_id":"macrotermes","family":"Termitidae","family_zh":"白蚁科","family_id":"termitidae","gbif_key":4803134,"records":2056,"cells":288,"species":57,"grid":"1 degree","taxon_scope":"checklist_extant","generated":"2026-10-28","source":"GBIF occurrence search API (https://api.gbif.org/v1/occurrence/search), hasCoordinate=true, hasGeospatialIssue=false, checklist extant taxa only, fossil basisOfRecord excluded, accessed 2026-10-28; aggregated to a 1 degree grid by this site"},
 "features":[
     {"type":"Feature","geometry":{"type":"Point","coordinates":[30.5,-29.5]},"properties":{"n":2}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[31.5,-29.5]},"properties":{"n":4}},
@@ -97,7 +97,6 @@
     {"type":"Feature","geometry":{"type":"Point","coordinates":[37.5,-2.5]},"properties":{"n":17}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[38.5,-2.5]},"properties":{"n":1}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[114.5,-2.5]},"properties":{"n":1}},
-    {"type":"Feature","geometry":{"type":"Point","coordinates":[-35.5,-1.5]},"properties":{"n":1}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[34.5,-1.5]},"properties":{"n":20}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[35.5,-1.5]},"properties":{"n":21}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[36.5,-1.5]},"properties":{"n":26}},

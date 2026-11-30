@@ -1,0 +1,1314 @@
+{
+ "_meta": {
+  "title": "GBIF 出现记录剔除表",
+  "purpose": "记录经核验不成立（条码非目标类群、宏条形码/共生生物序列、仅由 GenBank 反推的序列来源记录、标本标签与产地不符）的 GBIF occurrence key。build_occurrence_geojson.py 聚合时跳过这些 key，apply_geo_exclusions.py 用同一份表对已提交的地图与计数做减法，四层地图（species/genus/family/subfamily）因此一致。",
+  "key_field": "gbif_id —— GBIF occurrence/search 返回的 results[].key（整数）",
+  "criteria": "只收可复核的：① 序列比对到非白蚁类群；② 宏条形码/共生生物注释（basisOfRecord=MATERIAL_SAMPLE 且 identificationRemarks 表明为混合样或共生序列）；③ institutionCode 为 'Mined from GenBank, NCBI' 的纯序列来源记录；④ 标本标签学名与 GBIF 匹配到的种不同、且产地与属的分布区不可能相容；⑤ environmental-dna：土壤/水体 eDNA 或 metabarcoding 产物按属注释（无标本，且同一 OTU 跨洲重复或属在该地无分布）；⑥ survey-misidentification：调查库/学位论文数据集中属级鉴定与属的分布区不相容；⑦ compilation-record：文献汇编型观测（无凭证标本）中属级鉴定落在该属分布区之外。不属于以上七类的地理离群记录（外来种、截获标本、采集地稀疏）不收录；本条表同时覆盖种级（slug）与属级（genus_id，无种级归属）记录，属级记录只影响 genus / family / subfamily 三层地图。",
+  "added": "2026-11-30",
+  "ref": "SITE-INDEX.md §0；_meta/DATA-MAP.md"
+ },
+ "exclusions": [
+  {
+   "gbif_id": 3442972123,
+   "occurrenceID": "PLTDB586-20",
+   "catalogNumber": "BIOUG61703-D04",
+   "slug": "odontotermes-longignathus",
+   "latin": "Odontotermes longignathus",
+   "cell": [
+    -85.5,
+    10.5
+   ],
+   "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c",
+   "dataset": "International Barcode of Life project (iBOL)",
+   "reason": "barcode-not-termite",
+   "confidence": "high",
+   "note": "654 bp COI-5P 的 NCBI BLAST 前 100 条命中全为卵菌 cox1（Aphanomyces invadans 78%、A. piscicida 78%、Achlya hypogyna 77%、Pythium 属 75-77%），无任何昆虫序列；bin_uri 与 insdc_acs 均为空。哥斯达黎加 ACG 马氏网样本，条码污染。",
+   "source": [
+    "S0769",
+    "S0771",
+    "S0772"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "species",
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "species": 0,
+     "genus": 0,
+     "family": 746,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 1414236983,
+   "occurrenceID": "CNBAM015-13",
+   "catalogNumber": "BIOUG06779-E10",
+   "slug": "coptotermes-acinaciformis",
+   "latin": "Coptotermes acinaciformis",
+   "cell": [
+    -115.5,
+    51.5
+   ],
+   "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c",
+   "dataset": "International Barcode of Life project (iBOL)",
+   "reason": "impossible-geography",
+   "confidence": "high",
+   "note": "加拿大 Alberta Banff（51.2089, -115.51）的 BOLD 组织样本记录；Coptotermes acinaciformis 为澳大利亚种，落基山冬季无室外白蚁种群，坐标或样本标签错配。",
+   "source": [
+    "S0774"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "species",
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "species": 0,
+     "genus": 0,
+     "family": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 2249961802,
+   "occurrenceID": "GBMIN34250-13",
+   "catalogNumber": null,
+   "slug": "coptotermes-formosanus",
+   "latin": "Coptotermes formosanus",
+   "cell": [
+    8.5,
+    9.5
+   ],
+   "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c",
+   "dataset": "International Barcode of Life project (iBOL)",
+   "reason": "sequence-mined-from-genbank",
+   "confidence": "high",
+   "note": "institutionCode = 'Mined from GenBank, NCBI'，无标本凭证；Coptotermes formosanus 原产东亚，尼日利亚野外无该种。",
+   "source": [
+    "S0775"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "species",
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "species": 0,
+     "genus": 2,
+     "family": 3
+    }
+   }
+  },
+  {
+   "gbif_id": 2018524042,
+   "occurrenceID": "MGYA00167466_Eukaryota:::::::Cryptotermes_havilandi_parabasalian_symbiont_clone_ChGh09",
+   "catalogNumber": null,
+   "slug": "cryptotermes-havilandi",
+   "latin": "Cryptotermes havilandi",
+   "cell": [
+    67.5,
+    17.5
+   ],
+   "datasetKey": "d596fccb-2319-42eb-b13b-986c932780ad",
+   "dataset": "Tara Oceans (SSU rRNA metabarcoding)",
+   "reason": "metagenomic-symbiont",
+   "confidence": "high",
+   "note": "印度洋（17.48, 67.99）海水宏基因组样本，序列为白蚁共生鞭毛虫 SSU rRNA 克隆，identificationRemarks 自述为 metagenomics 流程注释，GBIF 标记 TAXON_MATCH_HIGHERRANK；不是白蚁标本记录。",
+   "source": [
+    "S0776"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "species",
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "species": 0,
+     "genus": 0,
+     "family": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 5162891591,
+   "occurrenceID": "IBA_CO1_lysate_2019_MG:P27361_1234:d6bc1671d47f7007252fa5f2964b86d3",
+   "catalogNumber": null,
+   "slug": "heterotermes-malabaricus",
+   "latin": "Heterotermes malabaricus",
+   "cell": [
+    49.5,
+    -12.5
+   ],
+   "datasetKey": "bb3ce407-964b-411a-90ce-d42b394dd646",
+   "dataset": "Insect Biome Atlas: CO1 ASVs of bulk arthropod samples (Malaise, Madagascar)",
+   "reason": "metagenomic-bulk-sample",
+   "confidence": "high",
+   "note": "马达加斯加马氏网混合样本的 CO1 ASV 注释，identificationRemarks 记 'confidence at lowest specified (ASV portal) taxon: 0'；无实体标本、无形态鉴定。",
+   "source": [
+    "S0777"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "species",
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "species": 0,
+     "genus": 0,
+     "family": 6
+    }
+   }
+  },
+  {
+   "gbif_id": 2250108585,
+   "occurrenceID": "GBMNA10759-19",
+   "catalogNumber": "KP091690",
+   "slug": "microcerotermes-parvus",
+   "latin": "Microcerotermes parvus",
+   "cell": [
+    -58.5,
+    4.5
+   ],
+   "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c",
+   "dataset": "International Barcode of Life project (iBOL)",
+   "reason": "sequence-mined-from-genbank",
+   "confidence": "high",
+   "note": "institutionCode = 'Mined from GenBank, NCBI'（KP091690），无标本、无采集人、无采集日期；Microcerotermes parvus 为非洲种，圭亚那坐标无法核实。",
+   "source": [
+    "S0778"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "species",
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "species": 0,
+     "genus": 0,
+     "family": 38,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 858413600,
+   "occurrenceID": "MCNB:MCNB-Art:MZB 76-0300",
+   "catalogNumber": "MZB 76-0300",
+   "slug": "syntermes-grandis",
+   "latin": "Syntermes grandis",
+   "cell": [
+    -17.5,
+    14.5
+   ],
+   "datasetKey": "7a498826-f762-11e1-a439-00145eb45e9a",
+   "dataset": "Museu de Ciències Naturals de Barcelona: MCNB-Art",
+   "reason": "misidentified-specimen",
+   "confidence": "medium",
+   "note": "塞内加尔达喀尔（14.74, -17.38）的旧藏标本，标签定为 Syntermes grandis；Syntermes 为完全新热带属，非洲无该属，属名或标签错配。标本本身未复核，故 medium。",
+   "source": [
+    "S0779"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "species",
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "species": 0,
+     "genus": 0,
+     "family": 55,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 1306542929,
+   "occurrenceID": "MCZ:Ent:214",
+   "catalogNumber": "214",
+   "slug": "syntermes-molestus",
+   "latin": "Syntermes molestus",
+   "cell": [
+    112.5,
+    2.5
+   ],
+   "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+   "dataset": "Museum of Comparative Zoology, Harvard University",
+   "reason": "label-name-mismatch",
+   "confidence": "high",
+   "note": "标签原文 'Hagen; type 214; T. modestus, Sarawak Borneo, S. Stev., Hag. Linn. XIV 104 *'，是婆罗洲的 Termes modestus 模式系列，GBIF 把 T. modestus 匹配成新热带的 Syntermes molestus；typeStatus 记为 Syntype，产地与属的分布区不相容。",
+   "source": [
+    "S0780"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "species",
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "species": 0,
+     "genus": 0,
+     "family": 0,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 3761607918,
+   "occurrenceID": "S063:animals:OTU33365",
+   "catalogNumber": null,
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    145.8331,
+    -37.4881
+   ],
+   "datasetKey": "110155d2-f474-4012-9209-eebf20fd9be1",
+   "dataset": "Global soil microbiomes: A new frontline of biome-ecology research",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "Global soil microbiomes: A new frontline of biome-ecology research 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0781"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 6,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 3761617670,
+   "occurrenceID": "S1021:animals:OTU33365",
+   "catalogNumber": null,
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    32.4042,
+    34.7761
+   ],
+   "datasetKey": "110155d2-f474-4012-9209-eebf20fd9be1",
+   "dataset": "Global soil microbiomes: A new frontline of biome-ecology research",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "Global soil microbiomes: A new frontline of biome-ecology research 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0782"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 3761368460,
+   "occurrenceID": "G4963:animals:OTU33365",
+   "catalogNumber": null,
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    10.9289,
+    -1.8025
+   ],
+   "datasetKey": "110155d2-f474-4012-9209-eebf20fd9be1",
+   "dataset": "Global soil microbiomes: A new frontline of biome-ecology research",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "Global soil microbiomes: A new frontline of biome-ecology research 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0783"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 3761608871,
+   "occurrenceID": "S017:animals:OTU33365",
+   "catalogNumber": null,
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    2.1861,
+    9.2639
+   ],
+   "datasetKey": "110155d2-f474-4012-9209-eebf20fd9be1",
+   "dataset": "Global soil microbiomes: A new frontline of biome-ecology research",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "Global soil microbiomes: A new frontline of biome-ecology research 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0784"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 1,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 3761375381,
+   "occurrenceID": "G2677:animals:OTU108060",
+   "catalogNumber": null,
+   "genus_id": "pseudacanthotermes",
+   "latin": "Pseudacanthotermes",
+   "cell": [
+    145.4158,
+    -6.0172
+   ],
+   "datasetKey": "110155d2-f474-4012-9209-eebf20fd9be1",
+   "dataset": "Global soil microbiomes: A new frontline of biome-ecology research",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "Global soil microbiomes: A new frontline of biome-ecology research 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0785"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 6148597077,
+   "occurrenceID": "CNBF-10:DIA_OTU_847",
+   "catalogNumber": null,
+   "genus_id": "promirotermes",
+   "latin": "Promirotermes",
+   "cell": [
+    -53.26998,
+    5.38873
+   ],
+   "datasetKey": "3eeca1ed-030d-4e68-bed2-0053815119cb",
+   "dataset": "GUYASOILeDNA - Insecta 16S",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "GUYASOILeDNA - Insecta 16S 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0786"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 704,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 6148591889,
+   "occurrenceID": "GUY-7:DIA_OTU_847",
+   "catalogNumber": null,
+   "genus_id": "promirotermes",
+   "latin": "Promirotermes",
+   "cell": [
+    -52.17876,
+    4.56847
+   ],
+   "datasetKey": "3eeca1ed-030d-4e68-bed2-0053815119cb",
+   "dataset": "GUYASOILeDNA - Insecta 16S",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "GUYASOILeDNA - Insecta 16S 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0787"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 676,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 6148593990,
+   "occurrenceID": "FRG-15:DIA_OTU_847",
+   "catalogNumber": null,
+   "genus_id": "promirotermes",
+   "latin": "Promirotermes",
+   "cell": [
+    -52.23599,
+    4.31339
+   ],
+   "datasetKey": "3eeca1ed-030d-4e68-bed2-0053815119cb",
+   "dataset": "GUYASOILeDNA - Insecta 16S",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "GUYASOILeDNA - Insecta 16S 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0788"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 676,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 6148595653,
+   "occurrenceID": "FRG-11:DIA_OTU_847",
+   "catalogNumber": null,
+   "genus_id": "promirotermes",
+   "latin": "Promirotermes",
+   "cell": [
+    -52.23599,
+    4.31339
+   ],
+   "datasetKey": "3eeca1ed-030d-4e68-bed2-0053815119cb",
+   "dataset": "GUYASOILeDNA - Insecta 16S",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "GUYASOILeDNA - Insecta 16S 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0789"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 676,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 6148597839,
+   "occurrenceID": "KAP-13:DIA_OTU_847",
+   "catalogNumber": null,
+   "genus_id": "promirotermes",
+   "latin": "Promirotermes",
+   "cell": [
+    -52.20204,
+    4.15339
+   ],
+   "datasetKey": "3eeca1ed-030d-4e68-bed2-0053815119cb",
+   "dataset": "GUYASOILeDNA - Insecta 16S",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "GUYASOILeDNA - Insecta 16S 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0790"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 676,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 5906564974,
+   "occurrenceID": "89870904",
+   "catalogNumber": null,
+   "genus_id": "odontotermes",
+   "latin": "Odontotermes",
+   "cell": [
+    171.1707,
+    -44.77305
+   ],
+   "datasetKey": "87bb9a46-777f-4258-bd45-63e16664c802",
+   "dataset": "DOC eDNA public records 2025",
+   "reason": "environmental-dna",
+   "confidence": "high",
+   "note": "DOC eDNA public records 2025 的土壤/水体 eDNA、宏基因组或 metabarcoding 样本，无凭证标本，identificationRemarks 记为 OTU/ASV 级注释；属级注释落在该属分布区之外，不足以支撑一条分布记录。",
+   "source": [
+    "S0791"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 1320898968,
+   "occurrenceID": "http://n2t.net/ark:/65665/3a3815c76-19e7-463a-9fa5-e0d0fcc65e42",
+   "catalogNumber": null,
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    14.0411,
+    -5.14017
+   ],
+   "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+   "dataset": "NMNH Extant Specimen Records (USNM, US)",
+   "reason": "impossible-geography",
+   "confidence": "high",
+   "note": "馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）",
+   "source": [
+    "S0792"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 5,
+     "subfamily": 1
+    }
+   }
+  },
+  {
+   "gbif_id": 6368157441,
+   "occurrenceID": "TER1351-16",
+   "catalogNumber": "UF_AFR823",
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    29.63102,
+    -4.67843
+   ],
+   "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c",
+   "dataset": "BOLD - International Barcode of Life project",
+   "reason": "impossible-geography",
+   "confidence": "high",
+   "note": "馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）",
+   "source": [
+    "S0793"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 1275271512,
+   "occurrenceID": "urn:catalog: DMSA:DMSA_ENTO_ISO:ISO 30:30",
+   "catalogNumber": "ISO 30",
+   "genus_id": "rhinotermes",
+   "latin": "Rhinotermes",
+   "cell": [
+    31.05,
+    -29.854167
+   ],
+   "datasetKey": "b94fcfd1-f3a5-44bc-bc50-d3e5f80a733d",
+   "dataset": "DNSM: Durban Natural Science Museum Insect Collection (1900-2011)",
+   "reason": "impossible-geography",
+   "confidence": "high",
+   "note": "馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）",
+   "source": [
+    "S0794"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 3
+    }
+   }
+  },
+  {
+   "gbif_id": 1275271554,
+   "occurrenceID": "urn:catalog: DMSA:DMSA_ENTO_ISO:ISO 29:29",
+   "catalogNumber": "ISO 29",
+   "genus_id": "rhinotermes",
+   "latin": "Rhinotermes",
+   "cell": [
+    31.05,
+    -29.854167
+   ],
+   "datasetKey": "b94fcfd1-f3a5-44bc-bc50-d3e5f80a733d",
+   "dataset": "DNSM: Durban Natural Science Museum Insect Collection (1900-2011)",
+   "reason": "impossible-geography",
+   "confidence": "high",
+   "note": "馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）",
+   "source": [
+    "S0795"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 3
+    }
+   }
+  },
+  {
+   "gbif_id": 6120873510,
+   "occurrenceID": "a0e27a51-50a7-48d5-9b60-dc81c968acc4",
+   "catalogNumber": "13962",
+   "genus_id": "macrotermes",
+   "latin": "Macrotermes",
+   "cell": [
+    -35.016667,
+    -1.4
+   ],
+   "datasetKey": "4814c70d-ddb9-469c-8e07-ae7a36ba64fa",
+   "dataset": "Colecao de Isoptera do MZUSP",
+   "reason": "impossible-geography",
+   "confidence": "high",
+   "note": "馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）",
+   "source": [
+    "S0796"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 197007609,
+   "occurrenceID": null,
+   "catalogNumber": "41630",
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    -7.316,
+    4.9
+   ],
+   "datasetKey": "4d749d70-e2e1-11dd-8102-b8a03c50a862",
+   "dataset": "Rapid Assessment Program (RAP) Biodiversity Survey Database",
+   "reason": "survey-misidentification",
+   "confidence": "high",
+   "note": "Rapid Assessment Program (RAP) Biodiversity Survey Database 是调查/学位论文汇编的数据集，记录缺凭证标本或采集信息无法核对；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0797"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 31,
+     "subfamily": 2
+    }
+   }
+  },
+  {
+   "gbif_id": 197080713,
+   "occurrenceID": null,
+   "catalogNumber": "41635",
+   "genus_id": "dicuspiditermes",
+   "latin": "Dicuspiditermes",
+   "cell": [
+    -7.316,
+    4.9
+   ],
+   "datasetKey": "4d749d70-e2e1-11dd-8102-b8a03c50a862",
+   "dataset": "Rapid Assessment Program (RAP) Biodiversity Survey Database",
+   "reason": "survey-misidentification",
+   "confidence": "high",
+   "note": "Rapid Assessment Program (RAP) Biodiversity Survey Database 是调查/学位论文汇编的数据集，记录缺凭证标本或采集信息无法核对；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0798"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 31,
+     "subfamily": 4
+    }
+   }
+  },
+  {
+   "gbif_id": 197212346,
+   "occurrenceID": null,
+   "catalogNumber": "41648",
+   "genus_id": "serritermes",
+   "latin": "Serritermes",
+   "cell": [
+    -7.316,
+    4.9
+   ],
+   "datasetKey": "4d749d70-e2e1-11dd-8102-b8a03c50a862",
+   "dataset": "Rapid Assessment Program (RAP) Biodiversity Survey Database",
+   "reason": "survey-misidentification",
+   "confidence": "high",
+   "note": "Rapid Assessment Program (RAP) Biodiversity Survey Database 是调查/学位论文汇编的数据集，记录缺凭证标本或采集信息无法核对；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0799"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 1,
+     "family": 1
+    }
+   }
+  },
+  {
+   "gbif_id": 197212347,
+   "occurrenceID": null,
+   "catalogNumber": "41671",
+   "genus_id": "serritermes",
+   "latin": "Serritermes",
+   "cell": [
+    -7.788,
+    6.174
+   ],
+   "datasetKey": "4d749d70-e2e1-11dd-8102-b8a03c50a862",
+   "dataset": "Rapid Assessment Program (RAP) Biodiversity Survey Database",
+   "reason": "survey-misidentification",
+   "confidence": "high",
+   "note": "Rapid Assessment Program (RAP) Biodiversity Survey Database 是调查/学位论文汇编的数据集，记录缺凭证标本或采集信息无法核对；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0800"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 2028077017,
+   "occurrenceID": "IPB-2000NI-ST001-PL001-TN013",
+   "catalogNumber": null,
+   "genus_id": "hodotermes",
+   "latin": "Hodotermes",
+   "cell": [
+    106.82,
+    -6.91
+   ],
+   "datasetKey": "ca58433a-3ff8-492f-9d7b-6f6d289eb6d6",
+   "dataset": "Biodiverskripsi: Biodiversity Theses Database",
+   "reason": "survey-misidentification",
+   "confidence": "high",
+   "note": "Biodiverskripsi: Biodiversity Theses Database 是调查/学位论文汇编的数据集，记录缺凭证标本或采集信息无法核对；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0801"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 2028077033,
+   "occurrenceID": "IPB-2000NI-ST001-PL002-TN014",
+   "catalogNumber": null,
+   "genus_id": "hodotermes",
+   "latin": "Hodotermes",
+   "cell": [
+    106.82,
+    -6.91
+   ],
+   "datasetKey": "ca58433a-3ff8-492f-9d7b-6f6d289eb6d6",
+   "dataset": "Biodiverskripsi: Biodiversity Theses Database",
+   "reason": "survey-misidentification",
+   "confidence": "high",
+   "note": "Biodiverskripsi: Biodiversity Theses Database 是调查/学位论文汇编的数据集，记录缺凭证标本或采集信息无法核对；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0802"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 2028077040,
+   "occurrenceID": "IPB-2000NI-ST001-PL003-TN013",
+   "catalogNumber": null,
+   "genus_id": "hodotermes",
+   "latin": "Hodotermes",
+   "cell": [
+    106.82,
+    -6.91
+   ],
+   "datasetKey": "ca58433a-3ff8-492f-9d7b-6f6d289eb6d6",
+   "dataset": "Biodiverskripsi: Biodiversity Theses Database",
+   "reason": "survey-misidentification",
+   "confidence": "high",
+   "note": "Biodiverskripsi: Biodiversity Theses Database 是调查/学位论文汇编的数据集，记录缺凭证标本或采集信息无法核对；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0803"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 2028077063,
+   "occurrenceID": "IPB-2000NI-ST001-PL004-TN022",
+   "catalogNumber": null,
+   "genus_id": "hodotermes",
+   "latin": "Hodotermes",
+   "cell": [
+    106.82,
+    -6.91
+   ],
+   "datasetKey": "ca58433a-3ff8-492f-9d7b-6f6d289eb6d6",
+   "dataset": "Biodiverskripsi: Biodiversity Theses Database",
+   "reason": "survey-misidentification",
+   "confidence": "high",
+   "note": "Biodiverskripsi: Biodiversity Theses Database 是调查/学位论文汇编的数据集，记录缺凭证标本或采集信息无法核对；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0804"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 2029178407,
+   "occurrenceID": "IPB-2000NI-ST001-PL004-TN024",
+   "catalogNumber": null,
+   "genus_id": "psammotermes",
+   "latin": "Psammotermes",
+   "cell": [
+    106.82,
+    -6.91
+   ],
+   "datasetKey": "ca58433a-3ff8-492f-9d7b-6f6d289eb6d6",
+   "dataset": "Biodiverskripsi: Biodiversity Theses Database",
+   "reason": "survey-misidentification",
+   "confidence": "high",
+   "note": "Biodiverskripsi: Biodiversity Theses Database 是调查/学位论文汇编的数据集，记录缺凭证标本或采集信息无法核对；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0805"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 4027584628,
+   "occurrenceID": "SBWA001001",
+   "catalogNumber": null,
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    -5.033333,
+    6.216667
+   ],
+   "datasetKey": "197ba331-2d4b-46f6-b6a7-e8a47277c03b",
+   "dataset": "Termite occurrence data from some West African countries",
+   "reason": "compilation-record",
+   "confidence": "high",
+   "note": "Termite occurrence data from some West African countries 是文献汇编型的观测数据（无采集人、无凭证标本）；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0806"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 706,
+     "subfamily": 52
+    }
+   }
+  },
+  {
+   "gbif_id": 4027584852,
+   "occurrenceID": "SBWA000973",
+   "catalogNumber": null,
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    -5.033333,
+    6.216667
+   ],
+   "datasetKey": "197ba331-2d4b-46f6-b6a7-e8a47277c03b",
+   "dataset": "Termite occurrence data from some West African countries",
+   "reason": "compilation-record",
+   "confidence": "high",
+   "note": "Termite occurrence data from some West African countries 是文献汇编型的观测数据（无采集人、无凭证标本）；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0807"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 706,
+     "subfamily": 52
+    }
+   }
+  },
+  {
+   "gbif_id": 4027584907,
+   "occurrenceID": "SBWA000993",
+   "catalogNumber": null,
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    -5.033333,
+    6.216667
+   ],
+   "datasetKey": "197ba331-2d4b-46f6-b6a7-e8a47277c03b",
+   "dataset": "Termite occurrence data from some West African countries",
+   "reason": "compilation-record",
+   "confidence": "high",
+   "note": "Termite occurrence data from some West African countries 是文献汇编型的观测数据（无采集人、无凭证标本）；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0808"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 706,
+     "subfamily": 52
+    }
+   }
+  },
+  {
+   "gbif_id": 4027585149,
+   "occurrenceID": "SBWA000487",
+   "catalogNumber": null,
+   "genus_id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "cell": [
+    -7.3355,
+    4.890083
+   ],
+   "datasetKey": "197ba331-2d4b-46f6-b6a7-e8a47277c03b",
+   "dataset": "Termite occurrence data from some West African countries",
+   "reason": "compilation-record",
+   "confidence": "high",
+   "note": "Termite occurrence data from some West African countries 是文献汇编型的观测数据（无采集人、无凭证标本）；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0809"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 31,
+     "subfamily": 2
+    }
+   }
+  },
+  {
+   "gbif_id": 4027585158,
+   "occurrenceID": "SBWA000490",
+   "catalogNumber": null,
+   "genus_id": "dicuspiditermes",
+   "latin": "Dicuspiditermes",
+   "cell": [
+    -7.3355,
+    4.890083
+   ],
+   "datasetKey": "197ba331-2d4b-46f6-b6a7-e8a47277c03b",
+   "dataset": "Termite occurrence data from some West African countries",
+   "reason": "compilation-record",
+   "confidence": "high",
+   "note": "Termite occurrence data from some West African countries 是文献汇编型的观测数据（无采集人、无凭证标本）；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0810"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 31,
+     "subfamily": 4
+    }
+   }
+  },
+  {
+   "gbif_id": 4027585536,
+   "occurrenceID": "SBWA001649",
+   "catalogNumber": null,
+   "genus_id": "globitermes",
+   "latin": "Globitermes",
+   "cell": [
+    8.804444,
+    9.600833
+   ],
+   "datasetKey": "197ba331-2d4b-46f6-b6a7-e8a47277c03b",
+   "dataset": "Termite occurrence data from some West African countries",
+   "reason": "compilation-record",
+   "confidence": "high",
+   "note": "Termite occurrence data from some West African countries 是文献汇编型的观测数据（无采集人、无凭证标本）；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0811"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 8,
+     "subfamily": 0
+    }
+   }
+  },
+  {
+   "gbif_id": 4027585892,
+   "occurrenceID": "SBWA001641",
+   "catalogNumber": null,
+   "genus_id": "hypotermes",
+   "latin": "Hypotermes",
+   "cell": [
+    8.804444,
+    9.600833
+   ],
+   "datasetKey": "197ba331-2d4b-46f6-b6a7-e8a47277c03b",
+   "dataset": "Termite occurrence data from some West African countries",
+   "reason": "compilation-record",
+   "confidence": "high",
+   "note": "Termite occurrence data from some West African countries 是文献汇编型的观测数据（无采集人、无凭证标本）；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0812"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family",
+     "subfamily"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 8,
+     "subfamily": 3
+    }
+   }
+  },
+  {
+   "gbif_id": 4027585176,
+   "occurrenceID": "SBWA000499",
+   "catalogNumber": null,
+   "genus_id": "serritermes",
+   "latin": "Serritermes",
+   "cell": [
+    -7.787333,
+    6.120611
+   ],
+   "datasetKey": "197ba331-2d4b-46f6-b6a7-e8a47277c03b",
+   "dataset": "Termite occurrence data from some West African countries",
+   "reason": "compilation-record",
+   "confidence": "high",
+   "note": "Termite occurrence data from some West African countries 是文献汇编型的观测数据（无采集人、无凭证标本）；属级鉴定落在该属分布区之外。",
+   "source": [
+    "S0813"
+   ],
+   "applied": {
+    "date": "2026-11-30",
+    "layers": [
+     "genus",
+     "family"
+    ],
+    "cells": {
+     "genus": 0,
+     "family": 0
+    }
+   }
+  }
+ ]
+}

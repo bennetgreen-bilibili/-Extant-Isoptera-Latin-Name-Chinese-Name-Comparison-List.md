@@ -44,7 +44,8 @@ bash _tools/regen_all.sh
 | `build_papers.py` | 刷新 `/papers/` 的 OpenAlex 缓存（`papers_refresh.yml` 定期跑） |
 | `build_species_photos.py` | 抓取开放许可照片（爬虫 workflow） |
 | `build_references.py` | 从单文件「参考文献」区块补 Crossref / DOI / BHL |
-| `build_occurrence_geojson.py` | 刷新 GBIF 1° 网格分布图数据 |
+| `build_occurrence_geojson.py` | 刷新 GBIF 1° 网格分布图数据；聚合时跳过 `_data/occurrence_exclusions.json` 里的伪记录 |
+| `_tools/apply_geo_exclusions.py` | `--check` / `--write`：把剔除表应用到已提交的 species / genus / family / subfamily 四层地图与 `occurrence_summary.json`（幂等，写后记 `applied` 格计数） |
 | `_tools/build_taxonomy_crosswalk.py` | 分类变更对照表 |
 | `_tools/fetch_fulltext.py` | 抓取合法 OA 全文进文库 |
 | `_tools/library_scan.py` / `_tools/library_vault.py` | 文库扫描 / 加密备份 |

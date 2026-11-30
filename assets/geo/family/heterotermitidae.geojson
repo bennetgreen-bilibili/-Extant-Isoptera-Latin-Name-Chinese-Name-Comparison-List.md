@@ -1,6 +1,6 @@
 {
 "type":"FeatureCollection",
-"properties":{"level":"family","family":"Heterotermitidae","family_zh":"异白蚁科","family_id":"heterotermitidae","records":15809,"cells":1382,"genera":3,"species":229,"grid":"1 degree","taxon_scope":"checklist_extant","generated":"2026-10-28","source":"GBIF occurrence search API (https://api.gbif.org/v1/occurrence/search), hasCoordinate=true, hasGeospatialIssue=false, checklist extant taxa only, fossil basisOfRecord excluded, accessed 2026-10-28; aggregated to a 1 degree grid by this site"},
+"properties":{"level":"family","family":"Heterotermitidae","family_zh":"异白蚁科","family_id":"heterotermitidae","records":15806,"cells":1381,"genera":3,"species":229,"grid":"1 degree","taxon_scope":"checklist_extant","generated":"2026-10-28","source":"GBIF occurrence search API (https://api.gbif.org/v1/occurrence/search), hasCoordinate=true, hasGeospatialIssue=false, checklist extant taxa only, fossil basisOfRecord excluded, accessed 2026-10-28; aggregated to a 1 degree grid by this site"},
 "features":[
     {"type":"Feature","geometry":{"type":"Point","coordinates":[174.5,-39.5]},"properties":{"n":2}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[144.5,-38.5]},"properties":{"n":2}},
@@ -461,7 +461,7 @@
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-39.5,-12.5]},"properties":{"n":3}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-38.5,-12.5]},"properties":{"n":24}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-37.5,-12.5]},"properties":{"n":1}},
-    {"type":"Feature","geometry":{"type":"Point","coordinates":[49.5,-12.5]},"properties":{"n":7}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[49.5,-12.5]},"properties":{"n":6}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[130.5,-12.5]},"properties":{"n":29}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[131.5,-12.5]},"properties":{"n":23}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[132.5,-12.5]},"properties":{"n":25}},
@@ -692,7 +692,7 @@
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-74.5,9.5]},"properties":{"n":5}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-69.5,9.5]},"properties":{"n":1}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-5.5,9.5]},"properties":{"n":11}},
-    {"type":"Feature","geometry":{"type":"Point","coordinates":[8.5,9.5]},"properties":{"n":4}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[8.5,9.5]},"properties":{"n":3}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[79.5,9.5]},"properties":{"n":1}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[92.5,9.5]},"properties":{"n":1}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-85.5,10.5]},"properties":{"n":51}},
@@ -1382,7 +1382,6 @@
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-121.5,50.5]},"properties":{"n":6}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-120.5,50.5]},"properties":{"n":2}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[-122.5,51.5]},"properties":{"n":1}},
-    {"type":"Feature","geometry":{"type":"Point","coordinates":[-115.5,51.5]},"properties":{"n":1}},
     {"type":"Feature","geometry":{"type":"Point","coordinates":[13.5,52.5]},"properties":{"n":1}}
 ]
 }

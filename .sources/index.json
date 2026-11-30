@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 772,
+    "count": 812,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-11-30T22:27:57+08:00",
+    "updated": "2026-11-30T22:35:45+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -48323,6 +48323,1921 @@
       "used_in": [],
       "canonical_key": "url:https://en.wikipedia.org/wiki/Macrotermitinae",
       "id": "S0773"
+    },
+    {
+      "title": "GBIF occurrence: Coptotermes acinaciformis (加拿大 Banff, key 1414236983)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/1414236983",
+      "year": 2019,
+      "retrieved_via": "web_fetch (api.gbif.org/v1/occurrence)",
+      "evidence": [
+        {
+          "quote": "\"occurrenceID\":\"CNBAM015-13\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 occurrenceID",
+          "note": "支撑：Coptotermes acinaciformis（加拿大 Banff）的剔除理由"
+        },
+        {
+          "quote": "\"basisOfRecord\":\"MATERIAL_SAMPLE\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 basisOfRecord",
+          "note": "支撑：Coptotermes acinaciformis（加拿大 Banff）的剔除理由"
+        },
+        {
+          "quote": "\"institutionCode\":\"Centre for Biodiversity Genomics\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 institutionCode",
+          "note": "支撑：Coptotermes acinaciformis（加拿大 Banff）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLatitude\":51.2089",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLatitude",
+          "note": "支撑：Coptotermes acinaciformis（加拿大 Banff）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLongitude\":-115.51",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLongitude",
+          "note": "支撑：Coptotermes acinaciformis（加拿大 Banff）的剔除理由"
+        },
+        {
+          "quote": "\"countryCode\":\"CA\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 countryCode",
+          "note": "支撑：Coptotermes acinaciformis（加拿大 Banff）的剔除理由"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "该记录被 _data/occurrence_exclusions.json 剔除；剔除理由与证据见该表 note 字段。",
+      "accessed": "2026-11-30T22:21:32+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/1414236983",
+      "id": "S0774"
+    },
+    {
+      "title": "GBIF occurrence: Coptotermes formosanus (尼日利亚, key 2249961802)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/2249961802",
+      "year": 2019,
+      "retrieved_via": "web_fetch (api.gbif.org/v1/occurrence)",
+      "evidence": [
+        {
+          "quote": "\"occurrenceID\":\"GBMIN34250-13\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 occurrenceID",
+          "note": "支撑：Coptotermes formosanus（尼日利亚）的剔除理由"
+        },
+        {
+          "quote": "\"basisOfRecord\":\"MATERIAL_SAMPLE\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 basisOfRecord",
+          "note": "支撑：Coptotermes formosanus（尼日利亚）的剔除理由"
+        },
+        {
+          "quote": "\"institutionCode\":\"Mined from GenBank, NCBI\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 institutionCode",
+          "note": "支撑：Coptotermes formosanus（尼日利亚）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLatitude\":9.610293",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLatitude",
+          "note": "支撑：Coptotermes formosanus（尼日利亚）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLongitude\":8.147715",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLongitude",
+          "note": "支撑：Coptotermes formosanus（尼日利亚）的剔除理由"
+        },
+        {
+          "quote": "\"countryCode\":\"NG\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 countryCode",
+          "note": "支撑：Coptotermes formosanus（尼日利亚）的剔除理由"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "该记录被 _data/occurrence_exclusions.json 剔除；剔除理由与证据见该表 note 字段。",
+      "accessed": "2026-11-30T22:21:32+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/2249961802",
+      "id": "S0775"
+    },
+    {
+      "title": "GBIF occurrence: Cryptotermes havilandi (Tara Oceans 印度洋, key 2018524042)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/2018524042",
+      "year": 2019,
+      "retrieved_via": "web_fetch (api.gbif.org/v1/occurrence)",
+      "evidence": [
+        {
+          "quote": "\"occurrenceID\":\"MGYA00167466_Eukaryota:::::::Cryptotermes_havilandi_parabasalian_symbiont_clone_ChGh09\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 occurrenceID",
+          "note": "支撑：Cryptotermes havilandi（Tara Oceans 印度洋）的剔除理由"
+        },
+        {
+          "quote": "\"basisOfRecord\":\"MATERIAL_SAMPLE\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 basisOfRecord",
+          "note": "支撑：Cryptotermes havilandi（Tara Oceans 印度洋）的剔除理由"
+        },
+        {
+          "quote": "\"identificationRemarks\":\"SSU rRNA annotated using the taxonomic reference database described here: https://www.ebi.ac.uk/metagenomics/pipelines/4.1. This occurrence appeared in following analyses: SSU taxonomy from analyses https://www.ebi.ac.uk/metagenomics/analyses/MGYA00167466#taxonomic.\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 identificationRemarks",
+          "note": "支撑：Cryptotermes havilandi（Tara Oceans 印度洋）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLatitude\":17.4814",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLatitude",
+          "note": "支撑：Cryptotermes havilandi（Tara Oceans 印度洋）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLongitude\":67.9947",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLongitude",
+          "note": "支撑：Cryptotermes havilandi（Tara Oceans 印度洋）的剔除理由"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "该记录被 _data/occurrence_exclusions.json 剔除；剔除理由与证据见该表 note 字段。",
+      "accessed": "2026-11-30T22:21:32+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/2018524042",
+      "id": "S0776"
+    },
+    {
+      "title": "GBIF occurrence: Heterotermes malabaricus (马达加斯加, key 5162891591)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/5162891591",
+      "year": 2019,
+      "retrieved_via": "web_fetch (api.gbif.org/v1/occurrence)",
+      "evidence": [
+        {
+          "quote": "\"occurrenceID\":\"IBA_CO1_lysate_2019_MG:P27361_1234:d6bc1671d47f7007252fa5f2964b86d3\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 occurrenceID",
+          "note": "支撑：Heterotermes malabaricus（马达加斯加）的剔除理由"
+        },
+        {
+          "quote": "\"basisOfRecord\":\"MATERIAL_SAMPLE\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 basisOfRecord",
+          "note": "支撑：Heterotermes malabaricus（马达加斯加）的剔除理由"
+        },
+        {
+          "quote": "\"institutionCode\":\"NRM\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 institutionCode",
+          "note": "支撑：Heterotermes malabaricus（马达加斯加）的剔除理由"
+        },
+        {
+          "quote": "\"identificationRemarks\":\"custom-IBA annotation against COIDB (https://doi.org/10.17044/scilifelab.20514192.v5); confidence at lowest specified (ASV portal) taxon: 0\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 identificationRemarks",
+          "note": "支撑：Heterotermes malabaricus（马达加斯加）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLatitude\":-12.278013",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLatitude",
+          "note": "支撑：Heterotermes malabaricus（马达加斯加）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLongitude\":49.381504",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLongitude",
+          "note": "支撑：Heterotermes malabaricus（马达加斯加）的剔除理由"
+        },
+        {
+          "quote": "\"countryCode\":\"MG\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 countryCode",
+          "note": "支撑：Heterotermes malabaricus（马达加斯加）的剔除理由"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "该记录被 _data/occurrence_exclusions.json 剔除；剔除理由与证据见该表 note 字段。",
+      "accessed": "2026-11-30T22:21:32+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/5162891591",
+      "id": "S0777"
+    },
+    {
+      "title": "GBIF occurrence: Microcerotermes parvus (圭亚那, key 2250108585)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/2250108585",
+      "year": 2019,
+      "retrieved_via": "web_fetch (api.gbif.org/v1/occurrence)",
+      "evidence": [
+        {
+          "quote": "\"occurrenceID\":\"GBMNA10759-19\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 occurrenceID",
+          "note": "支撑：Microcerotermes parvus（圭亚那）的剔除理由"
+        },
+        {
+          "quote": "\"basisOfRecord\":\"MATERIAL_SAMPLE\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 basisOfRecord",
+          "note": "支撑：Microcerotermes parvus（圭亚那）的剔除理由"
+        },
+        {
+          "quote": "\"institutionCode\":\"Mined from GenBank, NCBI\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 institutionCode",
+          "note": "支撑：Microcerotermes parvus（圭亚那）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLatitude\":4.68212",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLatitude",
+          "note": "支撑：Microcerotermes parvus（圭亚那）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLongitude\":-58.913525",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLongitude",
+          "note": "支撑：Microcerotermes parvus（圭亚那）的剔除理由"
+        },
+        {
+          "quote": "\"countryCode\":\"GY\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 countryCode",
+          "note": "支撑：Microcerotermes parvus（圭亚那）的剔除理由"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "该记录被 _data/occurrence_exclusions.json 剔除；剔除理由与证据见该表 note 字段。",
+      "accessed": "2026-11-30T22:21:32+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/2250108585",
+      "id": "S0778"
+    },
+    {
+      "title": "GBIF occurrence: Syntermes grandis (塞内加尔达喀尔, key 858413600)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/858413600",
+      "year": 2019,
+      "retrieved_via": "web_fetch (api.gbif.org/v1/occurrence)",
+      "evidence": [
+        {
+          "quote": "\"occurrenceID\":\"MCNB:MCNB-Art:MZB 76-0300\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 occurrenceID",
+          "note": "支撑：Syntermes grandis（塞内加尔达喀尔）的剔除理由"
+        },
+        {
+          "quote": "\"basisOfRecord\":\"PRESERVED_SPECIMEN\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 basisOfRecord",
+          "note": "支撑：Syntermes grandis（塞内加尔达喀尔）的剔除理由"
+        },
+        {
+          "quote": "\"institutionCode\":\"MCNB\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 institutionCode",
+          "note": "支撑：Syntermes grandis（塞内加尔达喀尔）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLatitude\":14.7434",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLatitude",
+          "note": "支撑：Syntermes grandis（塞内加尔达喀尔）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLongitude\":-17.3843",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLongitude",
+          "note": "支撑：Syntermes grandis（塞内加尔达喀尔）的剔除理由"
+        },
+        {
+          "quote": "\"countryCode\":\"SN\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 countryCode",
+          "note": "支撑：Syntermes grandis（塞内加尔达喀尔）的剔除理由"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "该记录被 _data/occurrence_exclusions.json 剔除；剔除理由与证据见该表 note 字段。",
+      "accessed": "2026-11-30T22:21:32+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/858413600",
+      "id": "S0779"
+    },
+    {
+      "title": "GBIF occurrence: Syntermes molestus (砂拉越, key 1306542929)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/1306542929",
+      "year": 2019,
+      "retrieved_via": "web_fetch (api.gbif.org/v1/occurrence)",
+      "evidence": [
+        {
+          "quote": "\"occurrenceID\":\"MCZ:Ent:214\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 occurrenceID",
+          "note": "支撑：Syntermes molestus（砂拉越）的剔除理由"
+        },
+        {
+          "quote": "\"basisOfRecord\":\"PRESERVED_SPECIMEN\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 basisOfRecord",
+          "note": "支撑：Syntermes molestus（砂拉越）的剔除理由"
+        },
+        {
+          "quote": "\"institutionCode\":\"MCZ\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 institutionCode",
+          "note": "支撑：Syntermes molestus（砂拉越）的剔除理由"
+        },
+        {
+          "quote": "\"typeStatus\":\"Syntype\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 typeStatus",
+          "note": "支撑：Syntermes molestus（砂拉越）的剔除理由"
+        },
+        {
+          "quote": "\"identificationRemarks\":\"Labels: \\\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 identificationRemarks",
+          "note": "支撑：Syntermes molestus（砂拉越）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLatitude\":2.77437",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLatitude",
+          "note": "支撑：Syntermes molestus（砂拉越）的剔除理由"
+        },
+        {
+          "quote": "\"decimalLongitude\":112.90674",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 decimalLongitude",
+          "note": "支撑：Syntermes molestus（砂拉越）的剔除理由"
+        },
+        {
+          "quote": "\"countryCode\":\"MY\"",
+          "locator": "GBIF occurrence API 返回 JSON 的顶层字段 countryCode",
+          "note": "支撑：Syntermes molestus（砂拉越）的剔除理由"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "该记录被 _data/occurrence_exclusions.json 剔除；剔除理由与证据见该表 note 字段。",
+      "accessed": "2026-11-30T22:21:32+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/1306542929",
+      "id": "S0780"
+    },
+    {
+      "title": "GBIF occurrence 3761607918: S063:animals:OTU33365 (Global soil microbiomes: A new frontline of biome-ecology research)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/3761607918",
+      "year": "2010",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"S063:animals:OTU33365\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"110155d2-f474-4012-9209-eebf20fd9be1\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Australia\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -37.4881, \"decimalLongitude\": 145.8331",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Global soil microbiomes: A new frontline of biome-ecology research；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/3761607918",
+      "id": "S0781"
+    },
+    {
+      "title": "GBIF occurrence 3761617670: S1021:animals:OTU33365 (Global soil microbiomes: A new frontline of biome-ecology research)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/3761617670",
+      "year": "2010",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"S1021:animals:OTU33365\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"110155d2-f474-4012-9209-eebf20fd9be1\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Cyprus\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 34.7761, \"decimalLongitude\": 32.4042",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Global soil microbiomes: A new frontline of biome-ecology research；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/3761617670",
+      "id": "S0782"
+    },
+    {
+      "title": "GBIF occurrence 3761368460: G4963:animals:OTU33365 (Global soil microbiomes: A new frontline of biome-ecology research)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/3761368460",
+      "year": "2010",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"G4963:animals:OTU33365\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"110155d2-f474-4012-9209-eebf20fd9be1\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Gabon\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -1.8025, \"decimalLongitude\": 10.9289",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Global soil microbiomes: A new frontline of biome-ecology research；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/3761368460",
+      "id": "S0783"
+    },
+    {
+      "title": "GBIF occurrence 3761608871: S017:animals:OTU33365 (Global soil microbiomes: A new frontline of biome-ecology research)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/3761608871",
+      "year": "2010",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"S017:animals:OTU33365\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"110155d2-f474-4012-9209-eebf20fd9be1\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Benin\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 9.2639, \"decimalLongitude\": 2.1861",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Global soil microbiomes: A new frontline of biome-ecology research；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/3761608871",
+      "id": "S0784"
+    },
+    {
+      "title": "GBIF occurrence 3761375381: G2677:animals:OTU108060 (Global soil microbiomes: A new frontline of biome-ecology research)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/3761375381",
+      "year": "2010",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"G2677:animals:OTU108060\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"110155d2-f474-4012-9209-eebf20fd9be1\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Papua New Guinea\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -6.0172, \"decimalLongitude\": 145.4158",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Global soil microbiomes: A new frontline of biome-ecology research；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/3761375381",
+      "id": "S0785"
+    },
+    {
+      "title": "GBIF occurrence 6148597077: CNBF-10:DIA_OTU_847 (GUYASOILeDNA - Insecta 16S)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/6148597077",
+      "year": "2017",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"CNBF-10:DIA_OTU_847\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"3eeca1ed-030d-4e68-bed2-0053815119cb\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"French Guiana\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 5.38873, \"decimalLongitude\": -53.26998",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"identificationRemarks\": \"EMBL database v136 | local database\"}",
+          "locator": "字段 identificationRemarks",
+          "note": "鉴定方式"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：GUYASOILeDNA - Insecta 16S；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/6148597077",
+      "id": "S0786"
+    },
+    {
+      "title": "GBIF occurrence 6148591889: GUY-7:DIA_OTU_847 (GUYASOILeDNA - Insecta 16S)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/6148591889",
+      "year": "2017",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"GUY-7:DIA_OTU_847\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"3eeca1ed-030d-4e68-bed2-0053815119cb\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"French Guiana\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 4.56847, \"decimalLongitude\": -52.17876",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"identificationRemarks\": \"EMBL database v136 | local database\"}",
+          "locator": "字段 identificationRemarks",
+          "note": "鉴定方式"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：GUYASOILeDNA - Insecta 16S；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/6148591889",
+      "id": "S0787"
+    },
+    {
+      "title": "GBIF occurrence 6148593990: FRG-15:DIA_OTU_847 (GUYASOILeDNA - Insecta 16S)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/6148593990",
+      "year": "2017",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"FRG-15:DIA_OTU_847\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"3eeca1ed-030d-4e68-bed2-0053815119cb\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"French Guiana\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 4.31339, \"decimalLongitude\": -52.23599",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"identificationRemarks\": \"EMBL database v136 | local database\"}",
+          "locator": "字段 identificationRemarks",
+          "note": "鉴定方式"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：GUYASOILeDNA - Insecta 16S；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/6148593990",
+      "id": "S0788"
+    },
+    {
+      "title": "GBIF occurrence 6148595653: FRG-11:DIA_OTU_847 (GUYASOILeDNA - Insecta 16S)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/6148595653",
+      "year": "2017",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"FRG-11:DIA_OTU_847\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"3eeca1ed-030d-4e68-bed2-0053815119cb\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"French Guiana\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 4.31339, \"decimalLongitude\": -52.23599",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"identificationRemarks\": \"EMBL database v136 | local database\"}",
+          "locator": "字段 identificationRemarks",
+          "note": "鉴定方式"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：GUYASOILeDNA - Insecta 16S；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/6148595653",
+      "id": "S0789"
+    },
+    {
+      "title": "GBIF occurrence 6148597839: KAP-13:DIA_OTU_847 (GUYASOILeDNA - Insecta 16S)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/6148597839",
+      "year": "2017",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"KAP-13:DIA_OTU_847\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"3eeca1ed-030d-4e68-bed2-0053815119cb\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"French Guiana\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 4.15339, \"decimalLongitude\": -52.20204",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"identificationRemarks\": \"EMBL database v136 | local database\"}",
+          "locator": "字段 identificationRemarks",
+          "note": "鉴定方式"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：GUYASOILeDNA - Insecta 16S；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/6148597839",
+      "id": "S0790"
+    },
+    {
+      "title": "GBIF occurrence 5906564974: 89870904 (DOC eDNA public records 2025)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/5906564974",
+      "year": "2025",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"89870904\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"87bb9a46-777f-4258-bd45-63e16664c802\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"New Zealand\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -44.77305, \"decimalLongitude\": 171.1707",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：DOC eDNA public records 2025；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：条码/宏基因组产物按属注释，无对应标本；属在采集地不存在或该 OTU 跨洲重复出现。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/5906564974",
+      "id": "S0791"
+    },
+    {
+      "title": "GBIF occurrence 1320898968: http://n2t.net/ark:/65665/3a3815c76-19e7-463a-9fa5-e0d0fcc65e42 (NMNH Extant Specimen Records (USNM, US))",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/1320898968",
+      "year": "1904",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"http://n2t.net/ark:/65665/3a3815c76-19e7-463a-9fa5-e0d0fcc65e42\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"821cc27a-e3bb-4bc5-ac34-89ada245069d\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Congo, Democratic Republic of the\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -5.14017, \"decimalLongitude\": 14.0411",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"PRESERVED_SPECIMEN\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：NMNH Extant Specimen Records (USNM, US)；basisOfRecord=PRESERVED_SPECIMEN；taxonRank=GENUS。剔除理由：馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/1320898968",
+      "id": "S0792"
+    },
+    {
+      "title": "GBIF occurrence 6368157441: TER1351-16 (BOLD - International Barcode of Life project)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/6368157441",
+      "year": "1905",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"TER1351-16\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"040c5662-da76-4782-a48e-cdea1892d14c\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Tanzania, United Republic of\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -4.67843, \"decimalLongitude\": 29.63102",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"MATERIAL_SAMPLE\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：BOLD - International Barcode of Life project；basisOfRecord=MATERIAL_SAMPLE；taxonRank=GENUS。剔除理由：馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/6368157441",
+      "id": "S0793"
+    },
+    {
+      "title": "GBIF occurrence 1275271512: urn:catalog: DMSA:DMSA_ENTO_ISO:ISO 30:30 (DNSM: Durban Natural Science Museum Insect Collection (1900-2011))",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/1275271512",
+      "year": "1920",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"urn:catalog: DMSA:DMSA_ENTO_ISO:ISO 30:30\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"b94fcfd1-f3a5-44bc-bc50-d3e5f80a733d\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"South Africa\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -29.854167, \"decimalLongitude\": 31.05",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"PRESERVED_SPECIMEN\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：DNSM: Durban Natural Science Museum Insect Collection (1900-2011)；basisOfRecord=PRESERVED_SPECIMEN；taxonRank=GENUS。剔除理由：馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/1275271512",
+      "id": "S0794"
+    },
+    {
+      "title": "GBIF occurrence 1275271554: urn:catalog: DMSA:DMSA_ENTO_ISO:ISO 29:29 (DNSM: Durban Natural Science Museum Insect Collection (1900-2011))",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/1275271554",
+      "year": "1920",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"urn:catalog: DMSA:DMSA_ENTO_ISO:ISO 29:29\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"b94fcfd1-f3a5-44bc-bc50-d3e5f80a733d\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"South Africa\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -29.854167, \"decimalLongitude\": 31.05",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"PRESERVED_SPECIMEN\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：DNSM: Durban Natural Science Museum Insect Collection (1900-2011)；basisOfRecord=PRESERVED_SPECIMEN；taxonRank=GENUS。剔除理由：馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/1275271554",
+      "id": "S0795"
+    },
+    {
+      "title": "GBIF occurrence 6120873510: a0e27a51-50a7-48d5-9b60-dc81c968acc4 (Colecao de Isoptera do MZUSP)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/6120873510",
+      "year": "2006",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"a0e27a51-50a7-48d5-9b60-dc81c968acc4\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"4814c70d-ddb9-469c-8e07-ae7a36ba64fa\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Brazil\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -1.4, \"decimalLongitude\": -35.016667",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"PRESERVED_SPECIMEN\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Colecao de Isoptera do MZUSP；basisOfRecord=PRESERVED_SPECIMEN；taxonRank=GENUS。剔除理由：馆藏标本标签所记属与产地组合在该属已知分布之外（属在产地无分布）。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/6120873510",
+      "id": "S0796"
+    },
+    {
+      "title": "GBIF occurrence 197007609: 41630 (Rapid Assessment Program (RAP) Biodiversity Survey Database)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/197007609",
+      "year": "2002",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": null}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"4d749d70-e2e1-11dd-8102-b8a03c50a862\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 4.9, \"decimalLongitude\": -7.316",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Rapid Assessment Program (RAP) Biodiversity Survey Database；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：调查/学位论文汇总库的属级鉴定，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/197007609",
+      "id": "S0797"
+    },
+    {
+      "title": "GBIF occurrence 197080713: 41635 (Rapid Assessment Program (RAP) Biodiversity Survey Database)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/197080713",
+      "year": "2002",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": null}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"4d749d70-e2e1-11dd-8102-b8a03c50a862\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 4.9, \"decimalLongitude\": -7.316",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Rapid Assessment Program (RAP) Biodiversity Survey Database；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：调查/学位论文汇总库的属级鉴定，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/197080713",
+      "id": "S0798"
+    },
+    {
+      "title": "GBIF occurrence 197212346: 41648 (Rapid Assessment Program (RAP) Biodiversity Survey Database)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/197212346",
+      "year": "2002",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": null}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"4d749d70-e2e1-11dd-8102-b8a03c50a862\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 4.9, \"decimalLongitude\": -7.316",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Rapid Assessment Program (RAP) Biodiversity Survey Database；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：调查/学位论文汇总库的属级鉴定，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/197212346",
+      "id": "S0799"
+    },
+    {
+      "title": "GBIF occurrence 197212347: 41671 (Rapid Assessment Program (RAP) Biodiversity Survey Database)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/197212347",
+      "year": "2002",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": null}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"4d749d70-e2e1-11dd-8102-b8a03c50a862\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 6.174, \"decimalLongitude\": -7.788",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Rapid Assessment Program (RAP) Biodiversity Survey Database；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：调查/学位论文汇总库的属级鉴定，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/197212347",
+      "id": "S0800"
+    },
+    {
+      "title": "GBIF occurrence 2028077017: IPB-2000NI-ST001-PL001-TN013 (Biodiverskripsi: Biodiversity Theses Database)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/2028077017",
+      "year": "1999",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"IPB-2000NI-ST001-PL001-TN013\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"ca58433a-3ff8-492f-9d7b-6f6d289eb6d6\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Indonesia\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -6.91, \"decimalLongitude\": 106.82",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"LIVING_SPECIMEN\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Biodiverskripsi: Biodiversity Theses Database；basisOfRecord=LIVING_SPECIMEN；taxonRank=GENUS。剔除理由：调查/学位论文汇总库的属级鉴定，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/2028077017",
+      "id": "S0801"
+    },
+    {
+      "title": "GBIF occurrence 2028077033: IPB-2000NI-ST001-PL002-TN014 (Biodiverskripsi: Biodiversity Theses Database)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/2028077033",
+      "year": "1999",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"IPB-2000NI-ST001-PL002-TN014\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"ca58433a-3ff8-492f-9d7b-6f6d289eb6d6\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Indonesia\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -6.91, \"decimalLongitude\": 106.82",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"LIVING_SPECIMEN\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Biodiverskripsi: Biodiversity Theses Database；basisOfRecord=LIVING_SPECIMEN；taxonRank=GENUS。剔除理由：调查/学位论文汇总库的属级鉴定，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/2028077033",
+      "id": "S0802"
+    },
+    {
+      "title": "GBIF occurrence 2028077040: IPB-2000NI-ST001-PL003-TN013 (Biodiverskripsi: Biodiversity Theses Database)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/2028077040",
+      "year": "1999",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"IPB-2000NI-ST001-PL003-TN013\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"ca58433a-3ff8-492f-9d7b-6f6d289eb6d6\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Indonesia\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -6.91, \"decimalLongitude\": 106.82",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"LIVING_SPECIMEN\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Biodiverskripsi: Biodiversity Theses Database；basisOfRecord=LIVING_SPECIMEN；taxonRank=GENUS。剔除理由：调查/学位论文汇总库的属级鉴定，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/2028077040",
+      "id": "S0803"
+    },
+    {
+      "title": "GBIF occurrence 2028077063: IPB-2000NI-ST001-PL004-TN022 (Biodiverskripsi: Biodiversity Theses Database)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/2028077063",
+      "year": "1999",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"IPB-2000NI-ST001-PL004-TN022\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"ca58433a-3ff8-492f-9d7b-6f6d289eb6d6\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Indonesia\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -6.91, \"decimalLongitude\": 106.82",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"LIVING_SPECIMEN\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Biodiverskripsi: Biodiversity Theses Database；basisOfRecord=LIVING_SPECIMEN；taxonRank=GENUS。剔除理由：调查/学位论文汇总库的属级鉴定，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/2028077063",
+      "id": "S0804"
+    },
+    {
+      "title": "GBIF occurrence 2029178407: IPB-2000NI-ST001-PL004-TN024 (Biodiverskripsi: Biodiversity Theses Database)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/2029178407",
+      "year": "1999",
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"IPB-2000NI-ST001-PL004-TN024\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"ca58433a-3ff8-492f-9d7b-6f6d289eb6d6\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Indonesia\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": -6.91, \"decimalLongitude\": 106.82",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"LIVING_SPECIMEN\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Biodiverskripsi: Biodiversity Theses Database；basisOfRecord=LIVING_SPECIMEN；taxonRank=GENUS。剔除理由：调查/学位论文汇总库的属级鉴定，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/2029178407",
+      "id": "S0805"
+    },
+    {
+      "title": "GBIF occurrence 4027584628: SBWA001001 (Termite occurrence data from some West African countries)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/4027584628",
+      "year": null,
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"SBWA001001\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"197ba331-2d4b-46f6-b6a7-e8a47277c03b\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 6.216667, \"decimalLongitude\": -5.033333",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Termite occurrence data from some West African countries；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：文献汇编型观测数据，无凭证标本，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/4027584628",
+      "id": "S0806"
+    },
+    {
+      "title": "GBIF occurrence 4027584852: SBWA000973 (Termite occurrence data from some West African countries)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/4027584852",
+      "year": null,
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"SBWA000973\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"197ba331-2d4b-46f6-b6a7-e8a47277c03b\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 6.216667, \"decimalLongitude\": -5.033333",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Termite occurrence data from some West African countries；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：文献汇编型观测数据，无凭证标本，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/4027584852",
+      "id": "S0807"
+    },
+    {
+      "title": "GBIF occurrence 4027584907: SBWA000993 (Termite occurrence data from some West African countries)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/4027584907",
+      "year": null,
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"SBWA000993\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"197ba331-2d4b-46f6-b6a7-e8a47277c03b\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 6.216667, \"decimalLongitude\": -5.033333",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Termite occurrence data from some West African countries；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：文献汇编型观测数据，无凭证标本，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/4027584907",
+      "id": "S0808"
+    },
+    {
+      "title": "GBIF occurrence 4027585149: SBWA000487 (Termite occurrence data from some West African countries)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/4027585149",
+      "year": null,
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"SBWA000487\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"197ba331-2d4b-46f6-b6a7-e8a47277c03b\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 4.890083, \"decimalLongitude\": -7.3355",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Termite occurrence data from some West African countries；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：文献汇编型观测数据，无凭证标本，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/4027585149",
+      "id": "S0809"
+    },
+    {
+      "title": "GBIF occurrence 4027585158: SBWA000490 (Termite occurrence data from some West African countries)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/4027585158",
+      "year": null,
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"SBWA000490\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"197ba331-2d4b-46f6-b6a7-e8a47277c03b\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 4.890083, \"decimalLongitude\": -7.3355",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Termite occurrence data from some West African countries；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：文献汇编型观测数据，无凭证标本，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/4027585158",
+      "id": "S0810"
+    },
+    {
+      "title": "GBIF occurrence 4027585536: SBWA001649 (Termite occurrence data from some West African countries)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/4027585536",
+      "year": null,
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"SBWA001649\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"197ba331-2d4b-46f6-b6a7-e8a47277c03b\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Nigeria\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 9.600833, \"decimalLongitude\": 8.804444",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Termite occurrence data from some West African countries；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：文献汇编型观测数据，无凭证标本，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/4027585536",
+      "id": "S0811"
+    },
+    {
+      "title": "GBIF occurrence 4027585892: SBWA001641 (Termite occurrence data from some West African countries)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/4027585892",
+      "year": null,
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"SBWA001641\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"197ba331-2d4b-46f6-b6a7-e8a47277c03b\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Nigeria\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 9.600833, \"decimalLongitude\": 8.804444",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Termite occurrence data from some West African countries；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：文献汇编型观测数据，无凭证标本，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/4027585892",
+      "id": "S0812"
+    },
+    {
+      "title": "GBIF occurrence 4027585176: SBWA000499 (Termite occurrence data from some West African countries)",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.gbif.org/v1/occurrence/4027585176",
+      "year": null,
+      "retrieved_via": "web_fetch（GBIF Occurrence API）",
+      "evidence": [
+        {
+          "quote": "{\"occurrenceID\": \"SBWA000499\"}",
+          "locator": "字段 occurrenceID",
+          "note": "记录标识"
+        },
+        {
+          "quote": "{\"taxonRank\": \"GENUS\"}",
+          "locator": "字段 taxonRank",
+          "note": "仅鉴定到属，无种级归属"
+        },
+        {
+          "quote": "{\"datasetKey\": \"197ba331-2d4b-46f6-b6a7-e8a47277c03b\"}",
+          "locator": "字段 datasetKey",
+          "note": "发布数据集"
+        },
+        {
+          "quote": "{\"country\": \"Côte d’Ivoire\"}",
+          "locator": "字段 country",
+          "note": "记录国别"
+        },
+        {
+          "quote": "\"decimalLatitude\": 6.120611, \"decimalLongitude\": -7.787333",
+          "locator": "字段 decimalLatitude / decimalLongitude",
+          "note": "记录坐标"
+        },
+        {
+          "quote": "{\"basisOfRecord\": \"HUMAN_OBSERVATION\"}",
+          "locator": "字段 basisOfRecord",
+          "note": "记录类型"
+        }
+      ],
+      "used_in": [
+        "_data/occurrence_exclusions.json"
+      ],
+      "notes": "数据集：Termite occurrence data from some West African countries；basisOfRecord=HUMAN_OBSERVATION；taxonRank=GENUS。剔除理由：文献汇编型观测数据，无凭证标本，属在该地无分布。",
+      "accessed": "2026-11-30T22:35:45+08:00",
+      "canonical_key": "url:https://api.gbif.org/v1/occurrence/4027585176",
+      "id": "S0813"
     }
   ]
 }

@@ -25,9 +25,9 @@
   }
  },
  "distribution": {
-  "en": "South Asia, Southeast Asia, Neotropics, Central and South America, India, Bangladesh, Malaysia, Thailand",
-  "es": "Asia meridional, Sudeste asiático, Neotrópico, Centroamérica y Sudamérica, India, Bangladés, Malasia, Tailandia",
-  "zh": "南亚、东南亚、新热带界中南美洲印度、孟加拉国、马来西亚、泰国"
+  "en": "South Asia, Southeast Asia, India, Bangladesh, Malaysia, Thailand",
+  "es": "Asia meridional, Sudeste asiático, India, Bangladés, Malasia, Tailandia",
+  "zh": "南亚、东南亚印度、孟加拉国、马来西亚、泰国"
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes longignathus",

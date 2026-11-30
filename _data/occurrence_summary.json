@@ -57,8 +57,8 @@
    "id": "hodotermitidae",
    "latin": "Hodotermitidae",
    "zh": "草白蚁科",
-   "records": 1589,
-   "cells": 189,
+   "records": 1585,
+   "cells": 188,
    "genera": 3,
    "species": 21,
    "file": "assets/geo/family/hodotermitidae.geojson"
@@ -87,8 +87,8 @@
    "id": "kalotermitidae",
    "latin": "Kalotermitidae",
    "zh": "木白蚁科",
-   "records": 11328,
-   "cells": 855,
+   "records": 11327,
+   "cells": 854,
    "genera": 23,
    "species": 479,
    "file": "assets/geo/family/kalotermitidae.geojson"
@@ -97,8 +97,8 @@
    "id": "psammotermitidae",
    "latin": "Psammotermitidae",
    "zh": "沙白蚁科",
-   "records": 68,
-   "cells": 38,
+   "records": 67,
+   "cells": 37,
    "genera": 2,
    "species": 18,
    "file": "assets/geo/family/psammotermitidae.geojson"
@@ -107,7 +107,7 @@
    "id": "rhinotermitidae",
    "latin": "Rhinotermitidae",
    "zh": "鼻白蚁科",
-   "records": 1898,
+   "records": 1896,
    "cells": 387,
    "genera": 5,
    "species": 61,
@@ -117,8 +117,8 @@
    "id": "serritermitidae",
    "latin": "Serritermitidae",
    "zh": "齿白蚁科",
-   "records": 54,
-   "cells": 18,
+   "records": 51,
+   "cells": 17,
    "genera": 2,
    "species": 3,
    "file": "assets/geo/family/serritermitidae.geojson"
@@ -147,8 +147,8 @@
    "id": "heterotermitidae",
    "latin": "Heterotermitidae",
    "zh": "异白蚁科",
-   "records": 15809,
-   "cells": 1382,
+   "records": 15806,
+   "cells": 1381,
    "genera": 3,
    "species": 229,
    "file": "assets/geo/family/heterotermitidae.geojson"
@@ -157,8 +157,8 @@
    "id": "termitidae",
    "latin": "Termitidae",
    "zh": "白蚁科",
-   "records": 52763,
-   "cells": 2023,
+   "records": 52736,
+   "cells": 2016,
    "genera": 277,
    "species": 2129,
    "file": "assets/geo/family/termitidae.geojson"
@@ -225,8 +225,8 @@
    "family_latin": "Hodotermitidae",
    "family_zh": "草白蚁科",
    "gbif_key": 8179928,
-   "records": 537,
-   "cells": 131,
+   "records": 533,
+   "cells": 130,
    "species": 2,
    "file": "assets/geo/genus/hodotermes.geojson"
   },
@@ -355,8 +355,8 @@
    "family_latin": "Kalotermitidae",
    "family_zh": "木白蚁科",
    "gbif_key": 2007318,
-   "records": 3619,
-   "cells": 223,
+   "records": 3618,
+   "cells": 222,
    "species": 74,
    "file": "assets/geo/genus/cryptotermes.geojson"
   },
@@ -576,8 +576,8 @@
    "family_latin": "Psammotermitidae",
    "family_zh": "沙白蚁科",
    "gbif_key": 4802730,
-   "records": 24,
-   "cells": 14,
+   "records": 23,
+   "cells": 13,
    "species": 6,
    "file": "assets/geo/genus/psammotermes.geojson"
   },
@@ -628,8 +628,8 @@
    "family_latin": "Rhinotermitidae",
    "family_zh": "鼻白蚁科",
    "gbif_key": 4802761,
-   "records": 135,
-   "cells": 40,
+   "records": 133,
+   "cells": 39,
    "species": 4,
    "file": "assets/geo/genus/rhinotermes.geojson"
   },
@@ -667,8 +667,8 @@
    "family_latin": "Serritermitidae",
    "family_zh": "齿白蚁科",
    "gbif_key": 4802825,
-   "records": 47,
-   "cells": 14,
+   "records": 44,
+   "cells": 13,
    "species": 1,
    "file": "assets/geo/genus/serritermes.geojson"
   },
@@ -706,8 +706,8 @@
    "family_latin": "Heterotermitidae",
    "family_zh": "异白蚁科",
    "gbif_key": 2007379,
-   "records": 6395,
-   "cells": 587,
+   "records": 6393,
+   "cells": 586,
    "species": 58,
    "file": "assets/geo/genus/coptotermes.geojson"
   },
@@ -719,8 +719,8 @@
    "family_latin": "Heterotermitidae",
    "family_zh": "异白蚁科",
    "gbif_key": 2007374,
-   "records": 4929,
-   "cells": 541,
+   "records": 4928,
+   "cells": 540,
    "species": 31,
    "file": "assets/geo/genus/heterotermes.geojson"
   },
@@ -1083,8 +1083,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 2007276,
-   "records": 2132,
-   "cells": 213,
+   "records": 2121,
+   "cells": 205,
    "species": 23,
    "file": "assets/geo/genus/anoplotermes.geojson"
   },
@@ -1681,8 +1681,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 4803101,
-   "records": 21,
-   "cells": 13,
+   "records": 19,
+   "cells": 12,
    "species": 21,
    "file": "assets/geo/genus/dicuspiditermes.geojson"
   },
@@ -1967,8 +1967,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 4803352,
-   "records": 168,
-   "cells": 33,
+   "records": 167,
+   "cells": 32,
    "species": 7,
    "file": "assets/geo/genus/globitermes.geojson"
   },
@@ -2149,8 +2149,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 4802970,
-   "records": 138,
-   "cells": 18,
+   "records": 137,
+   "cells": 17,
    "species": 13,
    "file": "assets/geo/genus/hypotermes.geojson"
   },
@@ -2383,8 +2383,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 4803134,
-   "records": 2057,
-   "cells": 289,
+   "records": 2056,
+   "cells": 288,
    "species": 57,
    "file": "assets/geo/genus/macrotermes.geojson"
   },
@@ -2461,8 +2461,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 2007311,
-   "records": 3618,
-   "cells": 501,
+   "records": 3617,
+   "cells": 500,
    "species": 148,
    "file": "assets/geo/genus/microcerotermes.geojson"
   },
@@ -2617,8 +2617,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 4803344,
-   "records": 1515,
-   "cells": 201,
+   "records": 1513,
+   "cells": 199,
    "species": 198,
    "file": "assets/geo/genus/odontotermes.geojson"
   },
@@ -2890,8 +2890,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 4803396,
-   "records": 56,
-   "cells": 19,
+   "records": 51,
+   "cells": 17,
    "species": 10,
    "file": "assets/geo/genus/promirotermes.geojson"
   },
@@ -2929,8 +2929,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 4803119,
-   "records": 223,
-   "cells": 35,
+   "records": 222,
+   "cells": 34,
    "species": 6,
    "file": "assets/geo/genus/pseudacanthotermes.geojson"
   },
@@ -3228,8 +3228,8 @@
    "family_latin": "Termitidae",
    "family_zh": "白蚁科",
    "gbif_key": 4298961,
-   "records": 1161,
-   "cells": 251,
+   "records": 1159,
+   "cells": 249,
    "species": 23,
    "file": "assets/geo/genus/syntermes.geojson"
   },
@@ -6072,8 +6072,8 @@
    "family_id": "heterotermitidae",
    "genus_id": "coptotermes",
    "gbif_key": 4802734,
-   "records": 1576,
-   "cells": 237,
+   "records": 1575,
+   "cells": 236,
    "file": "assets/geo/species/coptotermes-acinaciformis.geojson"
   },
   "coptotermes-acinaciformis-acinaciformis": {
@@ -6182,8 +6182,8 @@
    "family_id": "heterotermitidae",
    "genus_id": "coptotermes",
    "gbif_key": 2007383,
-   "records": 757,
-   "cells": 86,
+   "records": 756,
+   "cells": 85,
    "file": "assets/geo/species/coptotermes-formosanus.geojson"
   },
   "coptotermes-frenchi": {
@@ -6787,8 +6787,8 @@
    "family_id": "kalotermitidae",
    "genus_id": "cryptotermes",
    "gbif_key": 2007325,
-   "records": 28,
-   "cells": 11,
+   "records": 27,
+   "cells": 10,
    "file": "assets/geo/species/cryptotermes-havilandi.geojson"
   },
   "cryptotermes-hilli": {
@@ -8646,8 +8646,8 @@
    "family_id": "heterotermitidae",
    "genus_id": "heterotermes",
    "gbif_key": 9788356,
-   "records": 3,
-   "cells": 3,
+   "records": 2,
+   "cells": 2,
    "file": "assets/geo/species/heterotermes-malabaricus.geojson"
   },
   "heterotermes-occiduus": {
@@ -10527,8 +10527,8 @@
    "family_id": "termitidae",
    "genus_id": "microcerotermes",
    "gbif_key": 9810138,
-   "records": 80,
-   "cells": 13,
+   "records": 79,
+   "cells": 12,
    "file": "assets/geo/species/microcerotermes-parvus.geojson"
   },
   "microcerotermes-peraffinis": {
@@ -13035,8 +13035,8 @@
    "family_id": "termitidae",
    "genus_id": "odontotermes",
    "gbif_key": 9045531,
-   "records": 24,
-   "cells": 9,
+   "records": 23,
+   "cells": 8,
    "file": "assets/geo/species/odontotermes-longignathus.geojson"
   },
   "odontotermes-longigula": {
@@ -15521,8 +15521,8 @@
    "family_id": "termitidae",
    "genus_id": "syntermes",
    "gbif_key": 9377655,
-   "records": 46,
-   "cells": 26,
+   "records": 45,
+   "cells": 25,
    "file": "assets/geo/species/syntermes-grandis.geojson"
   },
   "syntermes-insidians": {
@@ -15565,8 +15565,8 @@
    "family_id": "termitidae",
    "genus_id": "syntermes",
    "gbif_key": 9583145,
-   "records": 394,
-   "cells": 121,
+   "records": 393,
+   "cells": 120,
    "file": "assets/geo/species/syntermes-molestus.geojson"
   },
   "syntermes-nanus": {

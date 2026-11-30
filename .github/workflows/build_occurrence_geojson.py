@@ -83,6 +83,7 @@ FAMILY_DIR = GEO_DIR / "family"
 GENUS_DIR = GEO_DIR / "genus"
 SPECIES_GEO_DIR = GEO_DIR / "species"
 SUMMARY = ROOT / "_data" / "occurrence_summary.json"
+EXCLUSIONS = ROOT / "_data" / "occurrence_exclusions.json"
 CACHE_DIR = ROOT / "_tmp" / "gbif_cache"
 VENDOR_DIR = ROOT / "assets" / "vendor" / "leaflet"
 
@@ -578,6 +579,24 @@ def vendor_leaflet():
 # --------------------------------------------------------------------------
 # main build
 # --------------------------------------------------------------------------
+def load_excluded_ids(path=EXCLUSIONS):
+    """_data/occurrence_exclusions.json 里的 GBIF occurrence key。
+
+    这些记录已逐条核验为不成立（条码非目标类群、宏条形码/共生序列、GenBank
+    反推的序列来源、标签与产地不符），聚合时跳过，刷新后地图不会把它们加回来。
+    """
+    if not path.is_file():
+        return frozenset()
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    ids = set()
+    for item in payload.get("exclusions") or []:
+        gbif_id = item.get("gbif_id")
+        if gbif_id is None:
+            continue
+        ids.add(int(gbif_id))
+    return frozenset(ids)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -651,6 +670,8 @@ def main(argv=None):
     family_records = {}
     seen_records = 0
     seen_ids = set()
+    excluded_ids = load_excluded_ids()
+    excluded_skipped = Counter()
     pulled_genera = 0
     budget_hit = False
 
@@ -680,6 +701,9 @@ def main(argv=None):
             for rec in records:
                 rid, lat, lon, basis, rank, accepted, sp_key, genus_key, country = rec
                 if basis in FOSSIL_BASIS:
+                    continue
+                if rid is not None and rid in excluded_ids:
+                    excluded_skipped[rid] += 1
                     continue
                 if rid is not None and rid in seen_ids:
                     continue
@@ -961,6 +985,17 @@ def main(argv=None):
                 seen_records,
             )
         )
+        print(
+            "exclusions: %d key(s) configured, %d occurrence record(s) skipped"
+            % (len(excluded_ids), sum(excluded_skipped.values()))
+        )
+        unused = sorted(excluded_ids - set(excluded_skipped))
+        if unused:
+            print(
+                "exclusions not seen in this build: %d key(s) (already absent, or "
+                "their genus was not pulled): %s" % (len(unused), unused),
+                file=sys.stderr,
+            )
         print(
             "GBIF requests: %d network, %d cache hits, %.0fs elapsed"
             % (client.network_requests, client.cache_hits,
