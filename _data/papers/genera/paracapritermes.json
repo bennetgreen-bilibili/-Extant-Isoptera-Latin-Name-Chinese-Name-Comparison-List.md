@@ -1,7 +1,7 @@
 {
  "latin": "Paracapritermes",
  "zh": "旁扭白蚁属",
- "fetched_at": "2026-10-30T16:54:19Z",
+ "fetched_at": "2026-12-01T21:57:10Z",
  "papers": [
   {
    "id": "https://openalex.org/W2018069535",
@@ -17,7 +17,7 @@
    "venue": "Invertebrate Taxonomy",
    "type": "article",
    "language": "en",
-   "cited_by": 41,
+   "cited_by": 47,
    "oa_url": "",
    "volume": "4",
    "issue": "6",
@@ -25,6 +25,30 @@
    "abstract": "The Australian genera belonging to the Termes-Capritermes branch of the Termitinae are revised. Termes fatalis Linnaeus, the type species of Termes Linnaeus, is redescribed and a neotype soldier designated. Eight new genera and 27 new species are described, 18 species presently assigned to the genus Termes are transferred to other genera, Pericapritermes Silvestri is recorded from Australia for the first time. The phylogeny of the group is discussed and the general biology summarised. A key to the genera and species is given. The Australian genera and species are: Xylochomitermes, gen. nov., X. aspinosus, sp. nov., X. melvillensis (Hill), comb. nov., X. occidualis (Gay), comb. nov., X. punctillus, sp, nov., X. reductus (Gay), comb. nov., X. tomentosus (Gay), comb. nov.; Hesperotermes Gay, H. infrequens (Hill); Apsenterotermes, gen. nov., A. aspersus, sp. nov., A. declinatus, sp. nov., A. iridipennis (Gay), comb. nov., A. improcerus, sp. nov., A. stenopronos, sp. nov.; Ephelotermes, gen. nov., E. argutus (Hill), comb. nov., E. cheeli (Mjoberg), comb. nov., E. melachoma, sp. nov., E. paleatus sp. nov., E. persimilis (Gay), comb. nov., E. taylori (Hill), comb. nov.; Ekphysotermes Gay, E. jarmuranus (Hill), comb. nov., E. kalgoorliensis (Hill), E. ocellaris (Mjoberg), E. pelatus (Hill), E. percomis (Hill); Cristatitermes, gen. nov., C. arenicola, sp. nov., C. barretti, sp. nov., C. carinatus, sp. nov., C. froggatti (Hill), comb. nov., C. pineaformis, sp. nov., C. tutulatus, sp. nov.; Lophotermes, gen. nov., L. aduncus, sp. nov., L. brevicephalus, sp. nov., L. crinitus, sp. nov., L. leptognathus, sp. nov., L. parvicornis, sp. nov., L. pectinatus, sp. nov., L. pusillus, sp, nov., L. quadratus (Hill), comb. nov., L. septentrionalis (Hill), comb. nov.; Saxatilitermes, gen. nov., S. saxatilis, sp. nov.; Hapsidotermes, gen. nov., H. harrisi (Mjöberg), comb. nov., H. labellus, sp. nov., H. longius, sp. nov., H. maideni (Mjoberg), comb. nov., H. orbus (Hill), comb. nov.; Macrognathotermes, gen. nov., M. broomensis (Mjöberg), comb. nov., M. errator, sp. nov., M. prolatus, sp. nov., M. sunteri (Hill), comb. nov.; Paracapritermes Hill, P. kraepelinii (Silvestri), P. primus Hill, P. prolixus, sp. nov., P. secundus, sp. nov.; Protocapriterrnes Holmgren, P. krisiformis (Froggatt); Pericapritermes Silvestri, Pericapritermes sp.",
    "abstract_source": "openalex",
    "abstract_chars": 2350,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W7157527604",
+   "openalex_url": "https://openalex.org/W7157527604",
+   "doi": "",
+   "doi_url": "",
+   "title": "Capritermes complex",
+   "year": 1968,
+   "date": "1968-01-01",
+   "authors": [
+    "Kumar. Krishna"
+   ],
+   "venue": "American Museum Novitates",
+   "type": "article",
+   "language": "en",
+   "cited_by": 0,
+   "oa_url": "",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "abstract": "\"The termite genera with asymmetrical snapping mandibles in the soldier (Paracapritermes Hill, Protocapritermes Holmgren, Quasitermes Emerson, Capritermes Wasmann, Homallotermes John, Dicuspiditermes Krishna, Pericapritermes Silvestri, Procapritermes Holmgren, Labiocapritermes, new genus, Mirocapritermes Holmgren, Cornicapritermes Emerson, Dihoplotermes Araujo, Neocapritermes Holmgren, and Planicapritermes Emerson) are described and illustrated, and their phylogenetic relationships are discussed. A key to these genera is given. The genus Capritermes is treated in an entirely new sense. In it is now included only the single species C. capricornis (Wasmann) from Madagascar. The other species previously placed in Capritermes are now included in other genera. The genera Pseudocapritermes Kemner and Microcapritermes Mathur and Thapa are now considered synonyms of Procapritermes and Homallotermes, respectively. A new genus, Labiocapritermes, from India is described and illustrated, with its type species designated as L. distortus Silvestri, a species previously placed in Capritermes. The genus Pericapritermes, previously reported from the Ethiopian region only, now includes species from the Oriental and Papuan regions that were previously placed in Capritermes. Twelve species names are included as new synonyms\"--P. 320.",
+   "abstract_source": "openalex",
+   "abstract_chars": 1335,
    "abstract_truncated": false
   }
  ]

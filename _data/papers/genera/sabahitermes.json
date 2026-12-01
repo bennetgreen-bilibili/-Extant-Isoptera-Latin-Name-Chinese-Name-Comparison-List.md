@@ -1,7 +1,7 @@
 {
  "latin": "Sabahitermes",
  "zh": "沙巴白蚁属",
- "fetched_at": "2026-10-30T16:54:36Z",
+ "fetched_at": "2026-12-01T22:01:00Z",
  "papers": [
   {
    "id": "https://openalex.org/W4412778561",
@@ -17,7 +17,7 @@
    "venue": "The Sarawak Museum Journal",
    "type": "article",
    "language": "en",
-   "cited_by": 6,
+   "cited_by": 11,
    "oa_url": "https://museum.sarawak.gov.my/web/attachment/show/?docid=Zkh5VVVYTkpPUjRkSjE3S3F1Y09odz09OjqF-DMghmmaz0gsnAW6j_Ye",
    "volume": "LX",
    "issue": "81",

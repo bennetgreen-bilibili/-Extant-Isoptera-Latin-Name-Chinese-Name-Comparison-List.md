@@ -1,7 +1,7 @@
 {
  "latin": "Palmitermes",
  "zh": "棕榈白蚁属",
- "fetched_at": "2026-10-30T16:54:19Z",
+ "fetched_at": "2026-12-01T21:57:09Z",
  "papers": [
   {
    "id": "https://openalex.org/W2624574214",
@@ -10,7 +10,7 @@
    "doi_url": "https://doi.org/10.1071/is16089",
    "title": "Mitochondrial and chemical profiles reveal a new genus and species of Neotropical termite with snapping soldiers, Palmitermes impostor (Termitidae : Termitinae)",
    "year": 2017,
-   "date": "2017-06-05",
+   "date": "2017-06-06",
    "authors": [
     "Simon Hellemans",
     "Thomas Bourguignon",
@@ -21,7 +21,7 @@
    "venue": "Invertebrate Systematics",
    "type": "article",
    "language": "en",
-   "cited_by": 15,
+   "cited_by": 18,
    "oa_url": "https://dipot.ulb.ac.be/dspace/bitstream/2013/258519/3/Hellemans_et_al_2017_Mitochondrial_chemical_profiles.pdf",
    "volume": "31",
    "issue": "4",
@@ -50,7 +50,7 @@
    "venue": "BMC Evolutionary Biology",
    "type": "article",
    "language": "en",
-   "cited_by": 35,
+   "cited_by": 38,
    "oa_url": "https://bmcevolbiol.biomedcentral.com/track/pdf/10.1186/s12862-019-1459-3",
    "volume": "19",
    "issue": "1",

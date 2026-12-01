@@ -1,20 +1,20 @@
 {
  "latin": "Spiralitermes",
  "zh": "螺旋白蚁属",
- "fetched_at": "2026-10-31T10:46:06Z",
+ "fetched_at": "2026-12-01T22:02:05Z",
  "papers": [
   {
    "id": "https://openalex.org/W7165160997",
    "openalex_url": "https://openalex.org/W7165160997",
    "doi": "10.1111/aen.70084",
    "doi_url": "https://doi.org/10.1111/aen.70084",
-   "title": "Spiralitermes jurupari , a New Genus and Species of Soldierless Termites (Blattodea: Termitidae) From the Amazon Rainforest",
+   "title": "Spiralitermes jurupari, a New Genus and Species of Soldierless Termites (Blattodea: Termitidae) From the Amazon Rainforest",
    "year": 2026,
    "date": "2026-06-18",
    "authors": [
     "Rayssa ALMEIDA-AZEVEDO",
     "Mauricio M. Rocha",
-    "José Wellington De Morais",
+    "José Wellington de Morais",
     "Renato Almeida de Azevedo"
    ],
    "venue": "Austral Entomology",
@@ -24,7 +24,7 @@
    "oa_url": "https://doi.org/10.1111/aen.70084",
    "volume": "65",
    "issue": "3",
-   "pages": "",
+   "pages": "e70084",
    "abstract": "The soldierless termites of Apicotermitinae exhibit highly varied digestive tract morphology, with the first proctodeal segment being one of the most commonly used features in genus diagnosis. In this study, we describe Spiralitermes jurupari Almeida‐Azevedo & Azevedo gen. et sp. nov., from the Amazon Rainforest. This genus can be distinguished by its extremely long, spiral‐shaped first proctodeal segment, tubular, a unlobed enteric valve seat, and enteric valve spines directed toward P1. We detail these characteristics through analyses of the external and internal morphology of the workers. The discovery of this new genus expands our knowledge of the morphology and diversity of soldierless termites in the Amazon Rainforest.",
    "abstract_source": "openalex",
    "abstract_chars": 734,

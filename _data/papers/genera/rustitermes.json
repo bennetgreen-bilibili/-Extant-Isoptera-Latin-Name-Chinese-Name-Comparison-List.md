@@ -1,7 +1,7 @@
 {
  "latin": "Rustitermes",
  "zh": "拉斯特白蚁属",
- "fetched_at": "2026-10-30T16:54:36Z",
+ "fetched_at": "2026-12-01T22:00:59Z",
  "papers": [
   {
    "id": "https://openalex.org/W3013315299",
@@ -21,7 +21,7 @@
    "venue": "ZooKeys",
    "type": "article",
    "language": "en",
-   "cited_by": 11,
+   "cited_by": 12,
    "oa_url": "https://doi.org/10.3897/zookeys.922.47347",
    "volume": "922",
    "issue": "",
@@ -38,7 +38,7 @@
    "doi_url": "https://doi.org/10.11646/zootaxa.5706.3.4",
    "title": "Triclavitermes catoleensis (Termitidae: Apicotermitinae), a new soldierless termite genus and species from the Caatinga dry forest, northeastern Brazil",
    "year": 2025,
-   "date": "2025-10-12",
+   "date": "2025-10-13",
    "authors": [
     "Renan Rodrigues Ferreira",
     "Arthur Carvalho",
@@ -49,8 +49,8 @@
    "venue": "Zootaxa",
    "type": "article",
    "language": "en",
-   "cited_by": 1,
-   "oa_url": "https://doi.org/10.11646/zootaxa.5706.3.4",
+   "cited_by": 2,
+   "oa_url": "",
    "volume": "5706",
    "issue": "3",
    "pages": "383-396",
@@ -80,9 +80,9 @@
    "volume": "",
    "issue": "",
    "pages": "",
-   "abstract": "",
-   "abstract_source": "",
-   "abstract_chars": 0,
+   "abstract": "Soil-feeding termites have adapted to homogeneous and highly disturbed landscapes such as pastures dedicated to cattle ranching, where they build numerous mounds that can affect the useful area of pastures due to the high density of nests. This study evaluated the spatial distribution pattern and structure of the mounds built by two species of soil-feeding termites Patawatermes turricola and Rustitermes boteroi. This work was carried out in pastures of livestock systems in El Doncello municipality in acid soils and low fertility, twenty-five plots of 400 m2 were established where the mounds number present were counted and georeferenced, and the basal perimeter, height, and distance to the nearest neighbor were measured to determine the density of mounds and spatial distribution pattern. Results show a high nest density of 62.5 mounds/ha; however, the presence of these mounds does not compromise the useful area of the pastures due to their low percentage of total area (0.08%). The study showed two distribution patterns (random and regular) that can be related with intraspecific and interspecific competition, environmental conditions and flight distance of the species. P. turricola presented higher mounds and moved the greatest amount of soil; in contrast, R. boteroi presented nests with greater volume and basal perimeter. In general, study showed that presence of numerous mounds in livestock systems does not affect useful area of pastures, since they occupy less than 1% of the area that freely allows livestock activity without any affectation.",
+   "abstract_source": "openalex",
+   "abstract_chars": 1568,
    "abstract_truncated": false
   }
  ]

@@ -1,7 +1,7 @@
 {
  "latin": "Paraconvexitermes",
  "zh": "近凸白蚁属",
- "fetched_at": "2026-10-30T16:54:19Z",
+ "fetched_at": "2026-12-01T21:57:11Z",
  "papers": [
   {
    "id": "https://openalex.org/W2075268531",
@@ -18,7 +18,7 @@
    "venue": "Annales de la Société entomologique de France (N S )",
    "type": "article",
    "language": "fr",
-   "cited_by": 7,
+   "cited_by": 9,
    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/00379271.2003.10697373?needAccess=true&role=button",
    "volume": "39",
    "issue": "2",
