@@ -1,7 +1,7 @@
 {
  "version": 1,
  "created": "2026-11-11",
- "updated": "2026-11-29T20:14:53+08:00",
+ "updated": "2026-12-01T21:03:43+08:00",
  "notes": "每轮 20 个阅读单元（15 个文库 chunk + 5 条仅摘要记录）。扫描产出候选后由 _tools/library_scan.py mark --date 登记；只有草稿获用户批准并落盘后，才把该轮 reading_passes 记为完成。",
  "quota": {
   "total": 20,
@@ -936,8 +936,8 @@
    ]
   },
   "abstract:S0145": {
-   "reads": 5,
-   "last_read": "2026-11-23T22:53:17+08:00",
+   "reads": 6,
+   "last_read": "2026-12-01T21:03:43+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -962,13 +962,18 @@
     {
      "date": "2026-11-23-r2",
      "focus": "morphology",
+     "source_id": "S0145"
+    },
+    {
+     "date": "2026-12-01",
+     "focus": "ecology",
      "source_id": "S0145"
     }
    ]
   },
   "abstract:S0146": {
-   "reads": 5,
-   "last_read": "2026-11-23T22:53:17+08:00",
+   "reads": 6,
+   "last_read": "2026-12-01T21:03:43+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -993,13 +998,18 @@
     {
      "date": "2026-11-23-r2",
      "focus": "morphology",
+     "source_id": "S0146"
+    },
+    {
+     "date": "2026-12-01",
+     "focus": "ecology",
      "source_id": "S0146"
     }
    ]
   },
   "abstract:S0147": {
-   "reads": 5,
-   "last_read": "2026-11-23T22:53:17+08:00",
+   "reads": 6,
+   "last_read": "2026-12-01T21:03:43+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -1025,12 +1035,17 @@
      "date": "2026-11-23-r2",
      "focus": "morphology",
      "source_id": "S0147"
+    },
+    {
+     "date": "2026-12-01",
+     "focus": "ecology",
+     "source_id": "S0147"
     }
    ]
   },
   "abstract:S0148": {
-   "reads": 5,
-   "last_read": "2026-11-23T22:53:17+08:00",
+   "reads": 6,
+   "last_read": "2026-12-01T21:03:43+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -1055,6 +1070,11 @@
     {
      "date": "2026-11-23-r2",
      "focus": "morphology",
+     "source_id": "S0148"
+    },
+    {
+     "date": "2026-12-01",
+     "focus": "ecology",
      "source_id": "S0148"
     }
    ]
@@ -1225,8 +1245,8 @@
    ]
   },
   "abstract:S0150": {
-   "reads": 5,
-   "last_read": "2026-11-23T22:53:17+08:00",
+   "reads": 6,
+   "last_read": "2026-12-01T21:03:43+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -1251,6 +1271,11 @@
     {
      "date": "2026-11-23-r2",
      "focus": "morphology",
+     "source_id": "S0150"
+    },
+    {
+     "date": "2026-12-01",
+     "focus": "ecology",
      "source_id": "S0150"
     }
    ]
@@ -4816,6 +4841,171 @@
      "date": "2026-11-26",
      "focus": "taxonomy",
      "source_id": "S0502"
+    }
+   ]
+  },
+  "An-integrative-revision-of-the-genus-Isognathotermes-(Termitidae-Cubitermitinae)::0001-0197": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0025"
+    }
+   ]
+  },
+  "10.3897-zookeys.1182.108243::full": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0503"
+    }
+   ]
+  },
+  "10.3897-zookeys.554.6306::full": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0504"
+    }
+   ]
+  },
+  "10.3897-zookeys.148.1768::full": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": null
+    }
+   ]
+  },
+  "10.3897-zookeys.811.30809::full": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0506"
+    }
+   ]
+  },
+  "10.1002-ece3.6671::full": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0507"
+    }
+   ]
+  },
+  "10.19263-redia-108.25.29::0001-0004": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0508"
+    }
+   ]
+  },
+  "Revision-of-the-Termitinae-with-snapping-soldiers-(Isoptera-Termitidae)-from-New::0001-0034": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0329"
+    }
+   ]
+  },
+  "10.3897-zookeys.148.1718::full": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0509"
+    }
+   ]
+  },
+  "10.1590-s0031-10492007002300001::0001-0006": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0427"
+    }
+   ]
+  },
+  "10.5252-z2016n3a2::0001-0008": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0510"
+    }
+   ]
+  },
+  "10.3897-zookeys.1256.158192::full": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": null
+    }
+   ]
+  },
+  "10.1206-377.2::0001-0200": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0512"
+    }
+   ]
+  },
+  "10.3390-insects3010062::full": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0513"
+    }
+   ]
+  },
+  "10.1093-aesa-saaf019::full": {
+   "reads": 1,
+   "last_read": "2026-12-01T21:03:43+08:00",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "focus": "taxonomy",
+     "source_id": "S0514"
     }
    ]
   }

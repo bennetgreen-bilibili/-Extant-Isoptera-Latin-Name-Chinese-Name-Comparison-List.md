@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-01",
+ "sections": [
+  {
+   "heading": "模式材料与隐存种鉴别",
+   "heading_en": "Type material and cryptic-species diagnosis",
+   "heading_es": "Material tipo y diagnosis de especie críptica",
+   "paragraphs": [
+    {
+     "src": [
+      "S0025"
+     ],
+     "text": "根据 Josens 等（2025）研究，似近邻等颚白蚁（<i>Isognathotermes similifinitimus</i>）的正模采自刚果民主共和国 Yoko（0°17.62′N，25°17.77′E），2010 年 6 月 8 日由 B. Le Ru 采集，编号 DJ 0744，线粒体基因组 GenBank 登录号 PQ679199，存于比利时皇家中非博物馆（RMCA）INS.Iso.059457；副模为同批的兵蚁、工蚁与雌虫（RMCA INS.Iso.059939）；另有同地的 DJ 0745（0°17.62′N，25°17.98′E），含兵蚁、工蚁、雄虫与雌虫，GenBank PQ679249。全部材料为 1 处地点的 2 号完整标本。",
+     "text_en": "According to the 2025 study by Josens et al., the holotype of <i>Isognathotermes similifinitimus</i> was collected at Yoko, Democratic Republic of the Congo (0°17.62′N, 25°17.77′E), on 8 June 2010 by B. Le Ru under code DJ 0744, with mitogenome GenBank accession PQ679199, deposited at the Royal Museum for Central Africa (RMCA) INS.Iso.059457; paratypes are a soldier, a worker and a female from the same series (RMCA INS.Iso.059939); a further series from the same place, DJ 0745 (0°17.62′N, 25°17.98′E), contains a soldier, a worker, a male and a female (GenBank PQ679249). All material comprises two complete samples from one location.",
+     "text_es": "Según el estudio de 2025 de Josens et al., el holotipo de <i>Isognathotermes similifinitimus</i> se recolectó en Yoko, República Democrática del Congo (0°17.62′N, 25°17.77′E), el 8 de junio de 2010 por B. Le Ru con el código DJ 0744, con el número de acceso de genoma mitocondrial GenBank PQ679199, depositado en el Real Museo de África Central (RMCA) INS.Iso.059457; los paratipos son un soldado, una obrera y una hembra de la misma serie (RMCA INS.Iso.059939); otra serie de la misma localidad, DJ 0745 (0°17.62′N, 25°17.98′E), contiene un soldado, una obrera, un macho y una hembra (GenBank PQ679249). Todo el material comprende dos muestras completas de una sola localidad."
+    },
+    {
+     "src": [
+      "S0025"
+     ],
+     "text": "本种是隐存种，仅凭分子工具才能确切区分：工蚁与兵蚁的形态更接近近邻等颚白蚁（<i>Isognathotermes finitimus</i>），有翅成虫则明显更接近平额等颚白蚁（<i>Isognathotermes planifrons</i>）。作者最初把它疑为平额等颚白蚁的近缘种，但因形态混合、且分布在该种的分布区之外而将其识别为新种；此前未测序、被鉴定为近邻等颚白蚁的标本中，可能有一部分实为本种。目前仅知于刚果民主共和国基桑加尼以南的常绿林。",
+     "text_en": "The species is cryptic and can be distinguished with certainty only by molecular tools: the worker and soldier are morphologically closer to <i>Isognathotermes finitimus</i>, whereas the imago is clearly closer to <i>Isognathotermes planifrons</i>. The authors first suspected it of being a relative of <i>Isognathotermes planifrons</i>, but recognised it as a new species because its morphology is mixed and its range lies outside that of <i>Isognathotermes planifrons</i>; some previously unsequenced samples identified as <i>Isognathotermes finitimus</i> may in fact belong to this species. It is so far known only from the evergreen forest south of Kisangani, Democratic Republic of the Congo.",
+     "text_es": "La especie es críptica y solo puede distinguirse con certeza mediante herramientas moleculares: la obrera y el soldado son morfológicamente más próximos a <i>Isognathotermes finitimus</i>, mientras que el imago es claramente más próximo a <i>Isognathotermes planifrons</i>. Los autores sospecharon primero que era un pariente de <i>Isognathotermes planifrons</i>, pero la reconocieron como especie nueva porque su morfología es mixta y su área de distribución queda fuera de la de <i>Isognathotermes planifrons</i>; algunas muestras antes no secuenciadas e identificadas como <i>Isognathotermes finitimus</i> pueden pertenecer en realidad a esta especie. Solo se conoce hasta ahora del bosque siempreverde al sur de Kisangani, República Democrática del Congo."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0025",
+   "citation": "Josens, G.; Deligne, J.; Harry, M.; Roy, V.; Akama, P. D.; Coulibaly, T.; Dosso, K.; Goergen, G.; Hasson, M.; Kasangij A Kasangij, P.; Kifukieto, C.; Le Ru, B.; Loko, L. E. Y.; Ndiaye, A. B.; Roisin, Y.; Sion, N.; Šobotník, J.; Stiblik, P.; Kue Di Kuenda, S.; Traoré, S.; Viage, M.; Wango, S. P.; Kaymak, E.; Bourguignon, T. 2025. An integrative revision of the genus Isognathotermes (Termitidae: Cubitermitinae) with description of seven new species and four new subspecies. European Journal of Taxonomy 1024: 1–197.",
+   "doi": "10.5852/ejt.2025.1024.3099"
+  }
+ ],
+ "originals": []
+}

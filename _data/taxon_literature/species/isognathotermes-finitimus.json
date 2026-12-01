@@ -1,0 +1,28 @@
+{
+ "updated": "2026-12-01",
+ "sections": [
+  {
+   "heading": "鉴别、异名与分布",
+   "heading_en": "Diagnosis, synonymy and distribution",
+   "heading_es": "Diagnosis, sinonimia y distribución",
+   "paragraphs": [
+    {
+     "src": [
+      "S0025"
+     ],
+     "text": "根据 Josens 等（2025）研究，近邻等颚白蚁（<i>Isognathotermes finitimus</i>）由 Schmitz 于 1916 年以方白蚁属的旧组合 <i>Cubitermes finitimus</i> 之名描述（Schmitz 1916: 120–124），作者把方白蚁属的旧异名 <i>Cubitermes speciosus</i> Sjöstedt, 1924 作为它的新异名（syn. nov.）。本种在属内形态居中，Schmitz 已指出单凭兵蚁或有翅成虫不能可靠鉴定；分子上最容易识别，Hellemans 等（2021: 231）的线粒体基因组分析显示它构成与平额等颚白蚁（<i>Isognathotermes planifrons</i>）明显分开的一支，无分子数据时只能把工蚁肠瓣（近邻等颚白蚁型）、兵蚁上颚与地理来源合起来判断。兵蚁中型（头长 2.70–3.45 mm），额部隆起很小或没有、上缘仅微凹，上颚弯曲加速度 ln(SMlpR)−ln(SMldR) = 1.28–2.42（平额等颚白蚁 0.89–2.28），即基部弯曲较弱、端部较强；有翅成虫中型，头宽 1.47–1.71 mm。本种始终见于东经 15° 以东的大陆森林，与平额等颚白蚁的分布区在中非共和国西南部重叠；种名意为「毗邻的」，指它与同属相近种的接近。",
+     "text_en": "According to Josens et al. (2025), Isognathotermes finitimus was described by Schmitz in 1916 as the old combination Cubitermes finitimus (Schmitz 1916: 120–124), and the authors synonymize the old name Cubitermes speciosus Sjöstedt, 1924 with it (syn. nov.). The species is morphologically intermediate within the genus, and Schmitz already noted that the soldier or the alate alone cannot be identified reliably; it is easiest to recognize molecularly, since the mitogenome analysis of Hellemans et al. (2021: 231) shows it forming a clade clearly separated from Isognathotermes planifrons, while without molecular data the worker enteric valve (Isognathotermes finitimus type), the soldier mandibles and the geographic origin must be combined. The soldier is medium-sized (head length 2.70–3.45 mm), the frontal prominence is very small or absent with only a slightly concave upper margin, the mandibular curvature acceleration ln(SMlpR)−ln(SMldR) is 1.28–2.42 (0.89–2.28 in Isognathotermes planifrons), meaning weaker curvature at the base and stronger at the tip; the alate is medium-sized with a head width of 1.47–1.71 mm. The species is always found in continental forests east of 15°E longitude, and its range overlaps that of Isognathotermes planifrons in south-western Central African Republic; the specific epithet means 'bordering', referring to its closeness to related species of the same genus.",
+     "text_es": "Según Josens et al. (2025), Isognathotermes finitimus fue descrita por Schmitz en 1916 como la antigua combinación Cubitermes finitimus (Schmitz 1916: 120–124), y los autores sinonimizan el antiguo nombre Cubitermes speciosus Sjöstedt, 1924 con ella (syn. nov.). La especie es morfológicamente intermedia dentro del género, y Schmitz ya señaló que el soldado o la alada por sí solos no permiten una identificación fiable; es más fácil de reconocer molecularmente, ya que el análisis de genomas mitocondriales de Hellemans et al. (2021: 231) muestra que forma un clado claramente separado de Isognathotermes planifrons, mientras que sin datos moleculares deben combinarse la válvula entérica de la obrera (tipo Isognathotermes finitimus), las mandíbulas del soldado y el origen geográfico. El soldado es de tamaño medio (longitud de la cabeza 2.70–3.45 mm), la prominencia frontal es muy pequeña o ausente con solo un margen superior ligeramente cóncavo, la aceleración de la curvatura mandibular ln(SMlpR)−ln(SMldR) es de 1.28–2.42 (0.89–2.28 en Isognathotermes planifrons), es decir, curvatura más débil en la base y más fuerte en el extremo; la alada es de tamaño medio con una anchura de cabeza de 1.47–1.71 mm. La especie aparece siempre en bosques continentales al este de los 15°E, y su área se solapa con la de Isognathotermes planifrons en el suroeste de la República Centroafricana; el epíteto específico significa «limítrofe», en referencia a su proximidad a especies afines del mismo género."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0025",
+   "citation": "Josens, G.; Deligne, J.; Harry, M.; Roy, V.; Akama, P. D.; Coulibaly, T.; Dosso, K.; Goergen, G.; Hasson, M.; Kasangij A Kasangij, P.; Kifukieto, C.; Le Ru, B.; Loko, L. E. Y.; Ndiaye, A. B.; Roisin, Y.; Sion, N.; Šobotník, J.; Stiblik, P.; Kue Di Kuenda, S.; Traoré, S.; Viage, M.; Wango, S. P.; Kaymak, E.; Bourguignon, T. 2025. An integrative revision of the genus Isognathotermes (Termitidae: Cubitermitinae) with description of seven new species and four new subspecies. European Journal of Taxonomy 1024: 1–197.",
+   "doi": "10.5852/ejt.2025.1024.3099"
+  }
+ ],
+ "originals": []
+}

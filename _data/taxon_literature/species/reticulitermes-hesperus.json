@@ -1,0 +1,43 @@
+{
+ "updated": "2026-12-01",
+ "sections": [
+  {
+   "heading": "模式标本与分飞",
+   "heading_en": "Type material and swarming",
+   "heading_es": "Material tipo y enjambrazón",
+   "paragraphs": [
+    {
+     "src": [
+      "S0514"
+     ],
+     "text": "根据 Chen 等（2025）研究，西部散白蚁（<i>Reticulitermes hesperus</i>）由 Banks 在 Banks 与 Snyder（1920）中描述，模式产地为加利福尼亚州圣贝纳迪诺县 Lake Arrowhead（旧称 Little Bear Lake），正模与共模均为有翅成虫，于春季分飞；共模 1917 年 6 月 1 日采自 Lake Arrowhead，另一号副模于 3 月 26 日采自洛杉矶县圣加布里埃尔山（Banks & Snyder 1920: 84）；研究者核对了这批模式材料，确认其归属本种。",
+     "text_en": "According to Chen et al. (2025), Reticulitermes hesperus was described by Banks in Banks and Snyder (1920) from Lake Arrowhead (formerly Little Bear Lake), San Bernardino County, California; the holotype and cotype are alates that swarm in spring. The cotype was collected at Lake Arrowhead on 1 June 1917, and a paratype was collected in the San Gabriel Mountains, Los Angeles County, on 26 March (Banks & Snyder 1920: 84); the authors examined this type material and confirmed its identity as this species.",
+     "text_es": "Según Chen et al. (2025), Reticulitermes hesperus fue descrita por Banks en Banks y Snyder (1920) de Lake Arrowhead (antes Little Bear Lake), condado de San Bernardino, California; el holotipo y el cotipo son aladas que enjambran en primavera. El cotipo se recolectó en Lake Arrowhead el 1 de junio de 1917, y un paratipo se recolectó en las montañas de San Gabriel, condado de Los Ángeles, el 26 de marzo (Banks & Snyder 1920: 84); los autores examinaron este material tipo y confirmaron su identidad como esta especie."
+    }
+   ]
+  },
+  {
+   "heading": "加州种群的分化与同域问题",
+   "heading_en": "Differentiation of Californian populations and sympatry",
+   "heading_es": "Diferenciación de las poblaciones de California y simpatría",
+   "paragraphs": [
+    {
+     "src": [
+      "S0514"
+     ],
+     "text": "根据 Chen 等（2025）研究，加州 3 个线粒体位点（16S、COI、COII，合计 1669 bp）把当地散白蚁分为 5 支，第 5 支即西部散白蚁（<i>Reticulitermes hesperus</i>），与其余 4 支的遗传距离在 16S 为 3.34–3.62%、COI 为 7.46–9.13%、COII 为 7.34–8.55%，在系统树上为美国东部散白蚁的姐妹群但支持率低（UFBoot 77%、SH-aLRT 24.6%）。对 66 号标本的 7 个微卫星位点分析把样本分成鲁斯特散白蚁（<i>Reticulitermes rusti</i>）、北加州西部散白蚁与南加州西部散白蚁三组，预分组准确率 98%，未见混交个体；唯一例外是采自模式产地 Lake Arrowhead 的样本 R096，它在 RS33 位点带有只见于鲁斯特散白蚁的等位基因 289，最初按产地归入北加州组、后按基因型归入南加州组。当地 6 号标本（R94–R99）都鉴定为西部散白蚁，未采到鲁斯特散白蚁的巢群，两地是否同域、分飞期是否重叠仍未知，单一位点、单一个体的信号不足以判定杂交。",
+     "text_en": "According to Chen et al. (2025), three mitochondrial loci (16S, COI and COII, 1669 bp in total) divide Californian Reticulitermes into five clades; clade 5 is Reticulitermes hesperus, differing from the other four by 3.34–3.62% at 16S, 7.46–9.13% at COI and 7.34–8.55% at COII, and it is the sister group of the eastern North American Reticulitermes with low support (UFBoot 77%, SH-aLRT 24.6%). Seven microsatellite loci in 66 specimens separated Reticulitermes rusti, northern Californian Reticulitermes hesperus and southern Californian Reticulitermes hesperus, with 98% accuracy of prior assignment and no admixed individuals; the single exception was specimen R096 from the type locality Lake Arrowhead, which carries allele 289 at locus RS33, otherwise found only in Reticulitermes rusti, and was first assigned to the northern group by locality and then to the southern group by genotype. All six specimens from Lake Arrowhead (R94–R99) were identified as Reticulitermes hesperus and no Reticulitermes rusti colony was collected there; whether the two species are sympatric and whether their swarming periods overlap remain unknown, and the signal from one locus in one individual is insufficient to demonstrate hybridization.",
+     "text_es": "Según Chen et al. (2025), tres loci mitocondriales (16S, COI y COII, 1669 pb en total) dividen los Reticulitermes de California en cinco clados; el clado 5 es Reticulitermes hesperus, que difiere de los otros cuatro en un 3.34–3.62% en 16S, un 7.46–9.13% en COI y un 7.34–8.55% en COII, y es el grupo hermano de los Reticulitermes del este de Norteamérica con bajo apoyo (UFBoot 77%, SH-aLRT 24.6%). Siete loci microsatélites en 66 ejemplares separaron Reticulitermes rusti, Reticulitermes hesperus del norte de California y Reticulitermes hesperus del sur de California, con una precisión del 98% en la asignación previa y sin individuos mixtos; la única excepción fue el ejemplar R096 de la localidad tipo Lake Arrowhead, que porta el alelo 289 en el locus RS33, presente por lo demás solo en Reticulitermes rusti, y que fue asignado primero al grupo norteño por localidad y luego al sureño por genotipo. Los seis ejemplares de Lake Arrowhead (R94–R99) se identificaron como Reticulitermes hesperus y no se recolectó allí ninguna colonia de Reticulitermes rusti; se desconoce si ambas especies son simpátricas y si sus períodos de enjambrazón se solapan, y la señal de un solo locus en un solo individuo no basta para demostrar hibridación."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0514",
+   "citation": "Chen, J. T.-C.; Nelson, L. J.; Rugman-Jones, P. F.; Tseng, S.-P.; Sutherland, A. M.; Choe, D.-H.; Haverty, M. I.; Lee, C.-Y. 2025. Description of a new species of subterranean termite in the genus Reticulitermes (Blattodea: Heterotermitidae) from southern California. Annals of the Entomological Society of America 118(4): 315.",
+   "doi": "10.1093/aesa/saaf019"
+  }
+ ],
+ "originals": []
+}

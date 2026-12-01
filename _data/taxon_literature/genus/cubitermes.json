@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-01",
  "sections": [
   {
    "heading": "蚁巢被蚂蚁占用",
@@ -193,6 +193,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类历史与肠瓣特征",
+   "heading_en": "Taxonomic history and enteric valve characters",
+   "heading_es": "Historia taxonómica y caracteres de la válvula entérica",
+   "paragraphs": [
+    {
+     "src": [
+      "S0025"
+     ],
+     "text": "根据 Josens 等（2025）研究，方白蚁属（<i>Cubitermes</i>）在 2013 年被统计为 67 个分类单元（Krishna 等 2013: 1912），其原始描述多数过于简略，Emerson（1928: 507）已指出该属鉴定困难，原因在于种间形态接近而种内变异大。Bouillon 与 Vincke（1971: 269）把肠瓣分为三种类型，乌干达等颚白蚁（<i>Isognathotermes ugandensis</i>）当时的肠瓣属第一类「简单型」、无匙形片；Wango 与 Josens（2011）观察到同域共存的本属种类肠瓣各不相同；Johnson（1979）记述了工蚁盲肠形态，Krishna 等（2013: 123）把盲肠列为方白蚁亚科（Cubitermitinae）的亚科特征。",
+     "text_en": "According to Josens et al. (2025), the genus Cubitermes comprised 67 taxa in 2013 (Krishna et al. 2013: 1912); most of its original descriptions are too brief, and Emerson (1928: 507) already noted that the genus is difficult to identify because the species are morphologically similar while variation within species is large. Bouillon and Vincke (1971: 269) distinguished three types of enteric valve, the valve of Isognathotermes ugandensis then belonging to the first, 'simple' type without a spatula; Wango and Josens (2011) observed that coexisting species of the genus differ in their enteric valves; Johnson (1979) described the worker caecum, and Krishna et al. (2013: 123) listed the caecum as a subfamily character of Cubitermitinae.",
+     "text_es": "Según Josens et al. (2025), el género Cubitermes comprendía 67 taxones en 2013 (Krishna et al. 2013: 1912); la mayoría de sus descripciones originales son demasiado breves, y Emerson (1928: 507) ya señaló que el género es difícil de identificar porque las especies son morfológicamente similares mientras que la variación intraespecífica es grande. Bouillon y Vincke (1971: 269) distinguieron tres tipos de válvula entérica, y la válvula de Isognathotermes ugandensis pertenecía entonces al primero, el «tipo simple» sin spatula; Wango y Josens (2011) observaron que las especies coexistentes del género difieren en sus válvulas entéricas; Johnson (1979) describió el ciego de la obrera, y Krishna et al. (2013: 123) incluyeron el ciego como carácter subfamiliar de Cubitermitinae."
+    }
+   ]
   }
  ],
  "references": [
@@ -224,6 +239,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0025",
+   "citation": "Josens, G.; Deligne, J.; Harry, M.; Roy, V.; Akama, P. D.; Coulibaly, T.; Dosso, K.; Goergen, G.; Hasson, M.; Kasangij A Kasangij, P.; Kifukieto, C.; Le Ru, B.; Loko, L. E. Y.; Ndiaye, A. B.; Roisin, Y.; Sion, N.; Šobotník, J.; Stiblik, P.; Kue Di Kuenda, S.; Traoré, S.; Viage, M.; Wango, S. P.; Kaymak, E.; Bourguignon, T. 2025. An integrative revision of the genus Isognathotermes (Termitidae: Cubitermitinae) with description of seven new species and four new subspecies. European Journal of Taxonomy 1024: 1–197.",
+   "doi": "10.5852/ejt.2025.1024.3099"
   }
  ],
  "originals": [

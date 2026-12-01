@@ -3,7 +3,7 @@
     "version": 1,
     "count": 812,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-11-30T22:35:45+08:00",
+    "updated": "2026-12-01T20:57:12+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -2985,9 +2985,17 @@
         "_data/morphology_species/isognathotermes/isognathotermes-fungifaber.json",
         "_data/morphology_species/isognathotermes/isognathotermes-ugandensis.json",
         "_data/taxon_literature.json",
+        "_data/taxon_literature/genus/cubitermes.json",
+        "_data/taxon_literature/species/isognathotermes-acristatus.json",
+        "_data/taxon_literature/species/isognathotermes-finitimus.json",
+        "_data/taxon_literature/species/isognathotermes-minitabundus.json",
+        "_data/taxon_literature/species/isognathotermes-planifrons.json",
+        "_data/taxon_literature/species/isognathotermes-rectimalatus.json",
+        "_data/taxon_literature/species/isognathotermes-similifinitimus.json",
+        "_data/taxon_literature/species/isognathotermes-ugandensis.json",
         "_tools/fauna/morphology/descriptions/isognathotermes2025.json"
       ],
-      "accessed": "2026-11-30T22:27:57+08:00",
+      "accessed": "2026-12-01T20:57:12+08:00",
       "canonical_key": "doi:10.5852/ejt.2025.1024.3099",
       "id": "S0025",
       "library": {
@@ -22158,7 +22166,7 @@
       "file_path": "_unpublished/文库/Revision-of-the-Termitinae-with-snapping-soldiers-(Isoptera-Termitidae)-from-New",
       "chars": 76856,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-01T20:57:12+08:00",
       "notes": "全文存于 _unpublished/文库/Revision-of-the-Termitinae-with-snapping-soldiers-(Isoptera-Termitidae)-from-New（34 页，76856 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Revision-of-the-Termitinae-with-snapping-soldiers-(Isoptera-Termitidae)-from-New",
@@ -22197,7 +22205,12 @@
         "_data/morphology_species/pericapritermes/pericapritermes-pilosus.json",
         "_data/morphology_species/pericapritermes/pericapritermes-schultzei.json",
         "_data/morphology_species/protocapritermes/protocapritermes-odontomachus.json",
-        "_data/taxon_literature.json"
+        "_data/taxon_literature.json",
+        "_data/taxon_literature/genus/pericapritermes.json",
+        "_data/taxon_literature/species/pericapritermes-papuanus.json",
+        "_data/taxon_literature/species/pericapritermes-parvus.json",
+        "_data/taxon_literature/species/pericapritermes-pilosus.json",
+        "_data/taxon_literature/species/pericapritermes-schultzei.json"
       ],
       "evidence": [
         {
@@ -31384,7 +31397,7 @@
       "file_path": "_unpublished/文库/Nasutitermes-aurantius-(Isoptera,-Termitidae,-Nasutitermitinae),-a-new-nasutifor",
       "chars": 47589,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-30T22:27:57+08:00",
+      "accessed": "2026-12-01T20:57:12+08:00",
       "notes": "全文存于 _unpublished/文库/Nasutitermes-aurantius-(Isoptera,-Termitidae,-Nasutitermitinae),-a-new-nasutifor（15 页，47589 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Nasutitermes-aurantius-(Isoptera,-Termitidae,-Nasutitermitinae),-a-new-nasutifor",
@@ -31410,7 +31423,8 @@
       "doi": "10.3897/zookeys.1256.158192",
       "url": "https://zookeys.pensoft.net/article/158192/download/pdf/",
       "used_in": [
-        "_data/taxon_literature.json"
+        "_data/taxon_literature.json",
+        "_data/taxon_literature/species/nasutitermes-lujae.json"
       ],
       "evidence": [
         {
@@ -31559,7 +31573,7 @@
       "file_path": "_unpublished/文库/10.1093-aesa-saaf019",
       "chars": 69212,
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-11-30T22:27:57+08:00",
+      "accessed": "2026-12-01T20:57:12+08:00",
       "notes": "全文存于 _unpublished/文库/10.1093-aesa-saaf019（69212 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.1093-aesa-saaf019",
@@ -31585,7 +31599,9 @@
       "doi": "10.1093/aesa/saaf019",
       "url": "https://academic.oup.com/aesa/advance-article-pdf/doi/10.1093/aesa/saaf019/63662197/saaf019.pdf",
       "used_in": [
-        "_data/taxon_literature.json"
+        "_data/taxon_literature.json",
+        "_data/taxon_literature/species/reticulitermes-hesperus.json",
+        "_data/taxon_literature/species/reticulitermes-rusti.json"
       ],
       "evidence": [
         {

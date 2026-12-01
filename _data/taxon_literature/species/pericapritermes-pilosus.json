@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-01",
+ "sections": [
+  {
+   "heading": "模式材料与形态鉴别",
+   "heading_en": "Type material and morphological diagnosis",
+   "heading_es": "Material tipo y diagnosis morfológica",
+   "paragraphs": [
+    {
+     "src": [
+      "S0329"
+     ],
+     "text": "根据 Bourguignon 等（2008）研究，毛多近扭白蚁（<i>Pericapritermes pilosus</i>）是依据 1988 年 10 月 19 日 YR 在巴布亚新几内亚南部高地 Pimaga 采到的一巢标本描述的（采集编号 #PNGT1319）：正模为 1 头兵蚁，副模为同巢的兵蚁与工蚁，均存比利时皇家自然科学研究所（IRSN）；有翅成虫未知。",
+     "text_en": "According to Bourguignon et al. (2008), Pericapritermes pilosus was described from a single colony collected by YR at Pimaga, Southern Highlands, Papua New Guinea, on 19 October 1988 (collection code #PNGT1319): the holotype is a soldier and the paratypes are soldiers and workers from the same nest, all deposited in the Royal Belgian Institute of Natural Sciences (IRSN); the alate is unknown.",
+     "text_es": "Según Bourguignon et al. (2008), Pericapritermes pilosus se describió a partir de una sola colonia recolectada por YR en Pimaga, Tierras Altas del Sur, Papúa Nueva Guinea, el 19 de octubre de 1988 (código de recolección #PNGT1319): el holotipo es un soldado y los paratipos son soldados y obreras del mismo nido, depositados en el Real Instituto Belga de Ciencias Naturales (IRSN); la alada es desconocida."
+    },
+    {
+     "src": [
+      "S0329"
+     ],
+     "text": "兵蚁大型，头长（至颊前侧角）3.72–3.81 mm、头最宽 1.73–1.80 mm、右颚长 2.08–2.21 mm、左颚长 2.30–2.45 mm，头壳密被短毛、长超过宽 2 倍、后缘略圆，额平，上唇短，后颏最宽处为最窄处的 2.5 倍，右上颚大而末端不尖，触角 14 节，全体密毛；工蚁肠瓣发达，每个垫上约有 10 枚硬化三角刺。该种以体型大、兵蚁头部密毛与其他近扭白蚁区分，目前仅知于 Pimaga，种名指兵蚁头部的密毛。",
+     "text_en": "The soldier is large: head length (to the anterolateral corner of the gena) 3.72–3.81 mm, maximum head width 1.73–1.80 mm, right mandible length 2.08–2.21 mm, left mandible length 2.30–2.45 mm; the head capsule is densely covered with short setae, more than twice as long as wide, with a slightly rounded posterior margin, a flat frons, a short labrum, a postmentum whose greatest width is 2.5 times its narrowest width, a large right mandible with an unpointed tip, and 14 antennal segments, the whole body being densely hairy. The worker enteric valve is well developed, with about 10 sclerotized triangular spines on each cushion. The species is distinguished from other Pericapritermes by its large size and the densely hairy soldier head, is so far known only from Pimaga, and its name refers to the dense hairs of the soldier head.",
+     "text_es": "El soldado es grande: longitud de la cabeza (hasta la esquina anterolateral de la gena) 3.72–3.81 mm, anchura máxima de la cabeza 1.73–1.80 mm, longitud de la mandíbula derecha 2.08–2.21 mm, longitud de la mandíbula izquierda 2.30–2.45 mm; la cápsula cefálica está densamente cubierta de setas cortas, es más de dos veces más larga que ancha, con el margen posterior ligeramente redondeado, frente plana, labro corto, postmentón cuya anchura mayor es 2.5 veces la menor, mandíbula derecha grande con el extremo no puntiagudo y 14 artejos antenales, con todo el cuerpo densamente peludo. La válvula entérica de la obrera está bien desarrollada, con unas 10 espinas triangulares esclerotizadas en cada almohadilla. La especie se distingue de los demás Pericapritermes por su gran tamaño y la cabeza del soldado densamente peluda, solo se conoce de Pimaga y su nombre alude a los pelos densos de la cabeza del soldado."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0329",
+   "citation": "Bourguignon, T.; Leponce, M.; Roisin, Y. 2008. Revision of the Termitinae with snapping soldiers (Isoptera: Termitidae) from New Guinea. Zootaxa 1769.",
+   "url": "https://doi.org/10.11646/zootaxa.1769.1.1"
+  }
+ ],
+ "originals": []
+}

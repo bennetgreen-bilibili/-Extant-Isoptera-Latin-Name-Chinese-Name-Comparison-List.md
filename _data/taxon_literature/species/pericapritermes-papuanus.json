@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-01",
+ "sections": [
+  {
+   "heading": "模式材料与形态鉴别",
+   "heading_en": "Type material and morphological diagnosis",
+   "heading_es": "Material tipo y diagnosis morfológica",
+   "paragraphs": [
+    {
+     "src": [
+      "S0329"
+     ],
+     "text": "根据 Bourguignon 等（2008）研究，巴布亚近扭白蚁（<i>Pericapritermes papuanus</i>）的正模为 1 头兵蚁，由 YR 与 ML 于 1989 年 3 月 31 日在巴布亚新几内亚 Fly 省 Wipim 采获（编号 #PNGT1500），与同巢的有翅成虫、兵蚁、工蚁一并存于比利时皇家自然科学研究所（IRSN）。",
+     "text_en": "According to Bourguignon et al. (2008), the holotype of Pericapritermes papuanus is a soldier collected by YR and ML at Wipim, Fly Province, Papua New Guinea, on 31 March 1989 (code #PNGT1500); it is deposited in the Royal Belgian Institute of Natural Sciences (IRSN) together with alates, soldiers and workers from the same nest.",
+     "text_es": "Según Bourguignon et al. (2008), el holotipo de Pericapritermes papuanus es un soldado recolectado por YR y ML en Wipim, provincia de Fly, Papúa Nueva Guinea, el 31 de marzo de 1989 (código #PNGT1500); está depositado en el Real Instituto Belga de Ciencias Naturales (IRSN) junto con aladas, soldados y obreras del mismo nido."
+    },
+    {
+     "src": [
+      "S0329"
+     ],
+     "text": "兵蚁中至大型：头长（至颊前侧角）3.04–3.28 mm、头最宽 1.59–1.68 mm、左颚长 2.03–2.10 mm、右颚长 1.79–1.92 mm；头长为宽的 2 倍，具中等程度的毛被，额平，上唇很短，右上颚大而末端不尖，后颏最宽处为最窄处的 2.5 倍，触角 14 节。工蚁肠瓣发达，每个垫上约有 15 枚硬化三角刺。有翅成虫头被许多小毛与约 20 根大毛，眼大，单眼大而靠近眼但不接触，触角 15 节，雄虫连翅体长 12.3–13.3 mm、前翅长 11.0–12.1 mm。该种近似舒尔茨近扭白蚁（<i>Pericapritermes schultzei</i>）的未定种群，但兵蚁头更长、毛更密，工蚁肠瓣刺更强；仅知于 Wipim（Fly 省）的南巴布亚稀树草原，种名指巴布亚新几内亚。",
+     "text_en": "The soldier is medium-sized to large: head length (to the anterolateral corner of the gena) 3.04–3.28 mm, maximum head width 1.59–1.68 mm, left mandible length 2.03–2.10 mm, right mandible length 1.79–1.92 mm; the head is twice as long as wide, with moderate pilosity, a flat frons, a very short labrum, a large right mandible with an unpointed tip, a postmentum whose greatest width is 2.5 times its narrowest width, and 14 antennal segments. The worker enteric valve is well developed, with about 15 sclerotized triangular spines on each cushion. The alate head bears many small setae and about 20 long setae, the eyes are large, the ocelli are large, close to but not touching the eyes, and there are 15 antennal segments; males measure 12.3–13.3 mm including the wings, with a fore-wing length of 11.0–12.1 mm. The species resembles the undetermined populations of Pericapritermes schultzei, but its soldier head is longer and more densely hairy and the spines of the worker enteric valve are stronger; it is known only from the southern Papuan savanna at Wipim (Fly Province), and its name refers to Papua New Guinea.",
+     "text_es": "El soldado es de tamaño medio a grande: longitud de la cabeza (hasta la esquina anterolateral de la gena) 3.04–3.28 mm, anchura máxima de la cabeza 1.59–1.68 mm, longitud de la mandíbula izquierda 2.03–2.10 mm, longitud de la mandíbula derecha 1.79–1.92 mm; la cabeza es dos veces más larga que ancha, con pilosidad moderada, frente plana, labro muy corto, mandíbula derecha grande con el extremo no puntiagudo, postmentón cuya anchura mayor es 2.5 veces la menor y 14 artejos antenales. La válvula entérica de la obrera está bien desarrollada, con unas 15 espinas triangulares esclerotizadas en cada almohadilla. La cabeza de la alada lleva muchas setas pequeñas y unas 20 setas largas, los ojos son grandes, los ocelos son grandes y próximos a los ojos pero sin tocarlos, y hay 15 artejos antenales; los machos miden 12.3–13.3 mm con las alas, con una longitud del ala anterior de 11.0–12.1 mm. La especie se parece a las poblaciones indeterminadas de Pericapritermes schultzei, pero la cabeza del soldado es más larga y densamente peluda y las espinas de la válvula entérica de la obrera son más fuertes; solo se conoce de la sabana del sur de Papúa en Wipim (provincia de Fly), y su nombre alude a Papúa Nueva Guinea."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0329",
+   "citation": "Bourguignon, T.; Leponce, M.; Roisin, Y. 2008. Revision of the Termitinae with snapping soldiers (Isoptera: Termitidae) from New Guinea. Zootaxa 1769.",
+   "url": "https://doi.org/10.11646/zootaxa.1769.1.1"
+  }
+ ],
+ "originals": []
+}

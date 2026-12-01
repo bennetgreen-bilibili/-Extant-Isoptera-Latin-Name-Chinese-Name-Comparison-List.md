@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-01",
+ "sections": [
+  {
+   "heading": "模式材料与形态鉴别",
+   "heading_en": "Type material and morphological diagnosis",
+   "heading_es": "Material tipo y diagnosis morfológica",
+   "paragraphs": [
+    {
+     "src": [
+      "S0329"
+     ],
+     "text": "根据 Bourguignon 等（2008）研究，小型近扭白蚁（<i>Pericapritermes parvus</i>）的正模为 1 头兵蚁，采自印度尼西亚伊里安查亚 Pusppenssat Irja（Nabire 沿 Ilaga 公路 50 km 处），1995 年 11 月 26 日由 YR 采集，作者采集编号 #IRJT165，存于茂物动物学博物馆（MBBJ）；副模为同巢的有翅成虫、兵蚁与工蚁，分存 MBBJ 与比利时皇家自然科学研究所（IRSN）；另有巴布亚新几内亚 Enga 省 Baiyer River（海拔 1200 m）1963 年 1 月 24 日由 JHB 采集的 1 头兵蚁，编号 ANIC #10–11020。",
+     "text_en": "According to the 2008 study by Bourguignon et al., the holotype of <i>Pericapritermes parvus</i> is a single soldier collected at Pusppenssat Irja (50 km from Nabire on the Ilaga road), Irian Jaya, Indonesia, on 26 November 1995 by YR under the authors' collection reference #IRJT165 and deposited in the Museum Zoologicum Bogoriense (MBBJ); paratypes from the same colony comprise alates, soldiers and workers held in MBBJ and at the Royal Belgian Institute of Natural Sciences (IRSN); one further soldier collected at Baiyer River (alt. 1200 m), Enga, Papua New Guinea, on 24 January 1963 by JHB is registered as ANIC #10–11020.",
+     "text_es": "Según el estudio de 2008 de Bourguignon et al., el holotipo de <i>Pericapritermes parvus</i> es un soldado recolectado en Pusppenssat Irja (50 km de Nabire por la carretera de Ilaga), Irian Jaya, Indonesia, el 26 de noviembre de 1995 por YR con la referencia de colección #IRJT165, depositado en el Museum Zoologicum Bogoriense (MBBJ); los paratipos de la misma colonia comprenden alados, soldados y obreras conservados en MBBJ y en el Real Instituto Belga de Ciencias Naturales (IRSN); un soldado adicional recolectado en Baiyer River (1200 m), Enga, Papúa Nueva Guinea, el 24 de enero de 1963 por JHB está registrado como ANIC #10–11020."
+    },
+    {
+     "src": [
+      "S0329"
+     ],
+     "text": "兵蚁小型，头长（至颊前侧角）1.69–1.84 mm、头最宽 0.95–1.06 mm，头壳长、后缘圆、前部略窄于后部，约 60 根长毛，额部在囟的上方垂直隆起，上唇短，后颏深窄而长、最宽处约为最窄处的 2.5 倍，触角 14 节；工蚁肠瓣的每个垫上约有 10 枚小三角刺。有翅成虫全身密毛，眼与单眼都很大、单眼靠近眼但不接触，触角 15 节，雄虫连翅体长 10.95–11.79 mm、前翅长 8.66–9.46 mm。鉴别特征是体型很小、兵蚁额部有轻微隆起。该种已知 2 号标本：1 号（模式巢）来自西伊里安查亚山地林，1 号来自巴布亚新几内亚高地 Baiyer River 谷。",
+     "text_en": "The soldier is small, 1.69–1.84 mm in head length to the anterolateral corner of the genae and 0.95–1.06 mm in maximum head width; the head capsule is elongate, rounded posteriorly and slightly narrower anteriorly than posteriorly, bears about 60 long setae, rises vertically above the fontanelle, the labrum is short, the postmentum is deep, narrow and elongate with its widest part about 2.5 times the narrowest, and the antennae have 14 articles; each cushion of the worker enteric valve bears about 10 small triangular spines. Imagoes are densely hairy over the whole body, with very large eyes and ocelli that are close to but do not touch the eyes and with 15-segmented antennae; males measure 10.95–11.79 mm with wings and 8.66–9.46 mm in forewing length. The species is distinguished by its very small size and by a slight hump on the soldier frons. It is known from two samples: the type colony from hill forest in western Irian Jaya and one sample from the Baiyer River valley in the Papua New Guinea highlands.",
+     "text_es": "El soldado es pequeño, con 1,69–1,84 mm de longitud de la cabeza hasta la esquina anterolateral de las genas y 0,95–1,06 mm de anchura máxima de la cabeza; la cápsula cefálica es alargada, redondeada en la parte posterior y algo más estrecha delante que detrás, lleva unas 60 setas largas, se eleva verticalmente por encima de la fontanela, el labro es corto, el postmentón es profundo, estrecho y alargado, con su parte más ancha unas 2,5 veces la más estrecha, y las antenas tienen 14 artejos; cada cojín de la válvula entérica de la obrera lleva unas 10 espinas triangulares pequeñas. Los imagos son densamente peludos en todo el cuerpo, con ojos y ocelos muy grandes, los ocelos cercanos a los ojos pero sin tocarlos, antenas de 15 artejos; los machos miden 10,95–11,79 mm con alas y 8,66–9,46 mm de longitud del ala anterior. La especie se distingue por su tamaño muy pequeño y por una ligera joroba en el frontis del soldado. Se conoce de dos muestras: la colonia tipo de bosque de colinas del oeste de Irian Jaya y una muestra del valle de Baiyer River, en las tierras altas de Papúa Nueva Guinea."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0329",
+   "citation": "Bourguignon, T.; Leponce, M.; Roisin, Y. 2008. Revision of the Termitinae with snapping soldiers (Isoptera: Termitidae) from New Guinea. Zootaxa 1769.",
+   "url": "https://doi.org/10.11646/zootaxa.1769.1.1"
+  }
+ ],
+ "originals": []
+}

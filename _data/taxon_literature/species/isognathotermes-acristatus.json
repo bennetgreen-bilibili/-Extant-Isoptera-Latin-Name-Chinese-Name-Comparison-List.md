@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-01",
+ "sections": [
+  {
+   "heading": "模式材料与鉴别",
+   "heading_en": "Type material and diagnosis",
+   "heading_es": "Material tipo y diagnosis",
+   "paragraphs": [
+    {
+     "src": [
+      "S0025"
+     ],
+     "text": "根据 Josens 等（2025）研究，无冠等颚白蚁（<i>Isognathotermes acristatus</i>）的正模为 1 头兵蚁，采自安哥拉 Mussende（10°33.17′S，15°39.492′E），2021 年 10 月 25 日由 M. Hasson 采集，编号 DJ 0811，线粒体基因组 GenBank 登录号 PQ679177，存于比利时皇家中非博物馆（RMCA）INS.Iso.059148；副模为同批的兵蚁、工蚁、雄虫与雌虫（RMCA INS.Iso.059149）；另有 Cangandala 国家公园（9°49.33′S，16°40′E）2019 年 3 月 1 日采的 3 号标本（DJ 0865、DJ 0866、DJ 0868）。全部材料为 2 处地点的 4 号标本，目前仅知于安哥拉。",
+     "text_en": "According to the 2025 study by Josens et al., the holotype of <i>Isognathotermes acristatus</i> is a single soldier collected at Mussende, Angola (10°33.17′S, 15°39.492′E), on 25 October 2021 by M. Hasson under code DJ 0811, with mitogenome GenBank accession PQ679177, deposited at the Royal Museum for Central Africa (RMCA) INS.Iso.059148; paratypes are a soldier, a worker, a male and a female from the same series (RMCA INS.Iso.059149); three further samples were collected in Cangandala National Park (9°49.33′S, 16°40′E) on 1 March 2019 (DJ 0865, DJ 0866, DJ 0868). All material comprises four samples from two locations, and the species is so far known only from Angola.",
+     "text_es": "Según el estudio de 2025 de Josens et al., el holotipo de <i>Isognathotermes acristatus</i> es un soldado recolectado en Mussende, Angola (10°33.17′S, 15°39.492′E), el 25 de octubre de 2021 por M. Hasson con el código DJ 0811, con el número de acceso de genoma mitocondrial GenBank PQ679177, depositado en el Real Museo de África Central (RMCA) INS.Iso.059148; los paratipos son un soldado, una obrera, un macho y una hembra de la misma serie (RMCA INS.Iso.059149); otras tres muestras se recolectaron en el Parque Nacional de Cangandala (9°49.33′S, 16°40′E) el 1 de marzo de 2019 (DJ 0865, DJ 0866, DJ 0868). Todo el material comprende cuatro muestras de dos localidades, y la especie solo se conoce hasta ahora de Angola."
+    },
+    {
+     "src": [
+      "S0025"
+     ],
+     "text": "本种兵蚁在属内属小型，头长 2.44–2.59 mm，上颚弯曲极弱，左颚弯曲指数（SMlc）为 0.11–0.16，比直颚等颚白蚁（<i>Isognathotermes rectimalatus</i>）更直。工蚁的奇数垫几乎无脊，但原位着生强壮刚毛，支撑刚毛 5–10 根；前足基节具脊并生 3–4 枚强刺，可与方白蚁属（<i>Cubitermes</i>）无脊、无刺的锥形基节区分；奇数垫的伸长指数为 9.79–13.6。有翅成虫中型，单眼较大（IOcD 0.20–0.22 mm），大于乌干达等颚白蚁（<i>Isognathotermes ugandensis</i>）。",
+     "text_en": "The soldier is small for the genus, with a head length of 2.44–2.59 mm and mandibles only very weakly curved, the left mandible curvature index (SMlc) being 0.11–0.16, straighter than in <i>Isognathotermes rectimalatus</i>. In the worker the odd cushions bear almost no crests but carry strong setae in the crest position, with 5–10 supporting bristles; the fore coxa is carinate and bears 3–4 strong spines, which distinguishes the species from the uncrested and spineless conical coxae of <i>Cubitermes</i>; the elongation index of the odd cushions is 9.79–13.6. The imago is medium-sized with relatively large ocelli (IOcD 0.20–0.22 mm), larger than in <i>Isognathotermes ugandensis</i>.",
+     "text_es": "El soldado es pequeño para el género, con una longitud de la cabeza de 2,44–2,59 mm y mandíbulas solo muy débilmente curvadas, el índice de curvatura de la mandíbula izquierda (SMlc) de 0,11–0,16, más recta que en <i>Isognathotermes rectimalatus</i>. En la obrera los cojines impares casi no tienen crestas pero llevan setas fuertes en la posición de la cresta, con 5–10 cerdas de soporte; la coxa anterior es carenada y lleva 3–4 espinas fuertes, lo que distingue a la especie de las coxas cónicas sin cresta y sin espinas de <i>Cubitermes</i>; el índice de elongación de los cojines impares es 9,79–13,6. El imago es de tamaño medio, con ocelos relativamente grandes (IOcD 0,20–0,22 mm), mayores que en <i>Isognathotermes ugandensis</i>."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0025",
+   "citation": "Josens, G.; Deligne, J.; Harry, M.; Roy, V.; Akama, P. D.; Coulibaly, T.; Dosso, K.; Goergen, G.; Hasson, M.; Kasangij A Kasangij, P.; Kifukieto, C.; Le Ru, B.; Loko, L. E. Y.; Ndiaye, A. B.; Roisin, Y.; Sion, N.; Šobotník, J.; Stiblik, P.; Kue Di Kuenda, S.; Traoré, S.; Viage, M.; Wango, S. P.; Kaymak, E.; Bourguignon, T. 2025. An integrative revision of the genus Isognathotermes (Termitidae: Cubitermitinae) with description of seven new species and four new subspecies. European Journal of Taxonomy 1024: 1–197.",
+   "doi": "10.5852/ejt.2025.1024.3099"
+  }
+ ],
+ "originals": []
+}

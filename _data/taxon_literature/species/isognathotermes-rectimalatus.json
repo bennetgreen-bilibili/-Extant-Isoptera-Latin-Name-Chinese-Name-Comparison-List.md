@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-01",
+ "sections": [
+  {
+   "heading": "模式材料与鉴别",
+   "heading_en": "Type material and diagnosis",
+   "heading_es": "Material tipo y diagnosis",
+   "paragraphs": [
+    {
+     "src": [
+      "S0025"
+     ],
+     "text": "根据 Josens 等（2025）研究，直颚等颚白蚁（<i>Isognathotermes rectimalatus</i>）的正模为 1 头兵蚁，采自安哥拉 Mussende（10°33.17′S，15°39.492′E），2019 年 9 月 21 日由 M. Hasson 采集，编号 DJ 0719，线粒体基因组 GenBank 登录号 PQ679198，存于比利时皇家中非博物馆（RMCA）INS.Iso.059376；副模为同批标本（RMCA INS.Iso.059938）。其他材料同样来自安哥拉：Mussende 的 DJ 0771（2018 年 12 月，PQ679237）、DJ 0710（2019 年 8 月 13 日的工蚁，PQ679233）与 DJ 0812（2021 年 10 月 25 日的兵蚁与雄虫），以及 Cangandala 国家公园的 DJ 0864 与 DJ 0867（PQ679197、PQ679203）。",
+     "text_en": "According to the 2025 study by Josens et al., the holotype of <i>Isognathotermes rectimalatus</i> is a single soldier collected at Mussende, Angola (10°33.17′S, 15°39.492′E), on 21 September 2019 by M. Hasson under code DJ 0719, with mitogenome GenBank accession PQ679198, deposited at the Royal Museum for Central Africa (RMCA) INS.Iso.059376; paratypes are from the same series (RMCA INS.Iso.059938). All other material also comes from Angola: DJ 0771 (December 2018, PQ679237), DJ 0710 (workers, 13 August 2019, PQ679233) and DJ 0812 (soldier and male, 25 October 2021) from Mussende, and DJ 0864 and DJ 0867 (PQ679197, PQ679203) from Cangandala National Park.",
+     "text_es": "Según el estudio de 2025 de Josens et al., el holotipo de <i>Isognathotermes rectimalatus</i> es un soldado recolectado en Mussende, Angola (10°33.17′S, 15°39.492′E), el 21 de septiembre de 2019 por M. Hasson con el código DJ 0719, con el número de acceso de genoma mitocondrial GenBank PQ679198, depositado en el Real Museo de África Central (RMCA) INS.Iso.059376; los paratipos son de la misma serie (RMCA INS.Iso.059938). Todo el material restante procede también de Angola: DJ 0771 (diciembre de 2018, PQ679237), DJ 0710 (obreras, 13 de agosto de 2019, PQ679233) y DJ 0812 (soldado y macho, 25 de octubre de 2021) de Mussende, y DJ 0864 y DJ 0867 (PQ679197, PQ679203) del Parque Nacional de Cangandala."
+    },
+    {
+     "src": [
+      "S0025"
+     ],
+     "text": "兵蚁中型，上颚几乎直，左颚弯曲指数（SMlc/SMlL）为 0.05–0.07；它与威吓等颚白蚁（<i>Isognathotermes minitabundus</i>）和乌干达等颚白蚁（<i>Isognathotermes ugandensis</i>）同样上颚近直，但后两者的肠瓣为菌匠等颚白蚁（<i>Isognathotermes fungifaber</i>）型。本种工蚁大型，肠瓣为近邻等颚白蚁（<i>Isognathotermes finitimus</i>）型，奇数垫的伸长指数为 8.60–11.6；有翅成虫中型，复眼中等大但远离头缘、靠近单眼。种名由 rectus（直）与 malatus（颚）组成，指兵蚁近直的上颚；目前仅知于安哥拉疏林（米欧波林）。",
+     "text_en": "The soldier is medium-sized with almost straight mandibles, the left mandible curvature index (SMlc/SMlL) being 0.05–0.07; it shares the nearly straight mandibles with <i>Isognathotermes minitabundus</i> and <i>Isognathotermes ugandensis</i>, but those two species have the <i>Isognathotermes fungifaber</i> type of enteric valve. The worker is large, with the <i>Isognathotermes finitimus</i> type of enteric valve and an elongation index of the odd cushions of 8.60–11.6; the imago is medium-sized, with compound eyes of medium size set far from the head margin and close to the ocelli. The epithet combines rectus (straight) and malatus (mandibled), referring to the nearly straight soldier mandibles; the species is so far known only from the woodlands (miombo) of Angola.",
+     "text_es": "El soldado es de tamaño medio, con mandíbulas casi rectas y un índice de curvatura de la mandíbula izquierda (SMlc/SMlL) de 0,05–0,07; comparte las mandíbulas casi rectas con <i>Isognathotermes minitabundus</i> e <i>Isognathotermes ugandensis</i>, pero estas dos especies tienen la válvula entérica de tipo <i>Isognathotermes fungifaber</i>. La obrera es grande, con la válvula entérica de tipo <i>Isognathotermes finitimus</i> y un índice de elongación de los cojines impares de 8,60–11,6; el imago es de tamaño medio, con ojos compuestos de tamaño medio situados lejos del margen de la cabeza y cerca de los ocelos. El epíteto combina rectus (recto) y malatus (con mandíbulas), en referencia a las mandíbulas casi rectas del soldado; la especie solo se conoce hasta ahora de los bosques abiertos (miombo) de Angola."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0025",
+   "citation": "Josens, G.; Deligne, J.; Harry, M.; Roy, V.; Akama, P. D.; Coulibaly, T.; Dosso, K.; Goergen, G.; Hasson, M.; Kasangij A Kasangij, P.; Kifukieto, C.; Le Ru, B.; Loko, L. E. Y.; Ndiaye, A. B.; Roisin, Y.; Sion, N.; Šobotník, J.; Stiblik, P.; Kue Di Kuenda, S.; Traoré, S.; Viage, M.; Wango, S. P.; Kaymak, E.; Bourguignon, T. 2025. An integrative revision of the genus Isognathotermes (Termitidae: Cubitermitinae) with description of seven new species and four new subspecies. European Journal of Taxonomy 1024: 1–197.",
+   "doi": "10.5852/ejt.2025.1024.3099"
+  }
+ ],
+ "originals": []
+}

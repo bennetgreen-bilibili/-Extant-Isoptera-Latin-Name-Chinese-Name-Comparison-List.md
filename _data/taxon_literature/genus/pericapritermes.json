@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-01",
  "sections": [
   {
    "heading": "爪哇高地的土壤食性类群",
@@ -74,6 +74,29 @@
      "src": [
       "S0001"
      ]
+    }
+   ]
+  },
+  {
+   "heading": "属的建立、模式种与兵蚁鉴别",
+   "heading_en": "Establishment of the genus, type species and soldier diagnosis",
+   "heading_es": "Establecimiento del género, especie tipo y diagnosis del soldado",
+   "paragraphs": [
+    {
+     "src": [
+      "S0329"
+     ],
+     "text": "根据 Bourguignon 等（2008）研究，近扭白蚁属（<i>Pericapritermes</i>）由 Silvestri 于 1914 年建立（Silvestri 1914: 134–135），模式种由原始指定定为催促近扭白蚁（<i>Pericapritermes urgens</i> Silvestri, 1914: 135）。在新几内亚，该属是唯一兵蚁上颚强烈不对称的属：左上颚中部强烈弯曲、末端无钩、内缘基部三分之一处有一枚退化齿，右上颚呈刀状、末端常尖而向前弯、内端缘平直；上唇前缘近直、前侧角延伸成短突；触角 14 节；前足、中足与后足的胫节距依次为 3、2、2 枚，中胫节另有 1–2 枚刺。",
+     "text_en": "According to the 2008 study by Bourguignon et al., the genus <i>Pericapritermes</i> was established by Silvestri in 1914 (Silvestri 1914: 134–135), with <i>Pericapritermes urgens</i> Silvestri, 1914: 135 designated as its type species by original designation. In New Guinea it is the only genus whose soldiers have strongly asymmetrical mandibles: the left mandible is strongly curved at midlength, unhooked at the tip and bears a rudimentary tooth at the basal third of its inner margin, whereas the right mandible is bladelike, usually pointed and bent outward anteriorly, with a straight inner apical margin; the labrum has an almost straight anterior margin whose anterolateral corners extend into short processes; the antennae have 14 articles; the tibial spur formula is 3, 2, 2 on the fore, middle and hind tibiae, and the middle tibia bears one or two spines.",
+     "text_es": "Según el estudio de 2008 de Bourguignon et al., el género <i>Pericapritermes</i> fue establecido por Silvestri en 1914 (Silvestri 1914: 134–135), con <i>Pericapritermes urgens</i> Silvestri, 1914: 135 designada como especie tipo por designación original. En Nueva Guinea es el único género cuyos soldados tienen mandíbulas fuertemente asimétricas: la mandíbula izquierda se curva fuertemente en su parte media, carece de gancho en el ápice y presenta un diente rudimentario en el tercio basal de su margen interno, mientras que la derecha es de hoja de cuchillo, generalmente puntiaguda y curvada hacia fuera en la parte anterior, con el margen apical interno recto; el labro tiene el margen anterior casi recto y sus esquinas anterolaterales se prolongan en procesos cortos; las antenas tienen 14 artejos; la fórmula de espuelas tibiales es 3, 2 y 2 en las patas anterior, media y posterior, y la tibia media lleva una o dos espinas."
+    },
+    {
+     "src": [
+      "S0329"
+     ],
+     "text": "该属的分布从非洲经南亚、东南亚一直延伸到新几内亚，Miller（1991）另记录了澳大利亚北昆士兰的 1 笔记录。工蚁上颚的端齿增大，左颚第 1 与第 3 缘齿彼此远离，左颚指数为 0.4–0.6；工蚁后肠的肠瓣发达，具 6 个略不对称的垫，垫上密生短刺，压片时呈三角形或点状，垫间亦有小刺，P3 内另有大小不一的刺群。",
+     "text_en": "The genus ranges from Africa through South and Southeast Asia to New Guinea, and Miller (1991) mentioned a single record from northern Queensland, Australia. The worker mandibles have enlarged apical teeth, the first and third marginal teeth of the left mandible are widely separated, and the worker left mandible index is 0.4–0.6. The worker enteric valve is well developed, with six slightly asymmetrical cushions bearing many short spines that appear triangular or spotlike when set flat on a slide; smaller spines also occur between the cushions, and an extensive armature of spines of various sizes is present within P3.",
+     "text_es": "El género se distribuye desde África, a través del sur y el sudeste de Asia, hasta Nueva Guinea, y Miller (1991) mencionó un único registro del norte de Queensland, Australia. Las mandíbulas de las obreras tienen los dientes apicales agrandados, el primero y el tercer diente marginal de la mandíbula izquierda están muy separados y el índice de la mandíbula izquierda de la obrera es 0,4–0,6. La válvula entérica de la obrera está bien desarrollada, con seis cojines ligeramente asimétricos que llevan numerosas espinas cortas que aparecen triangulares o punteadas al montarlas planas en el portaobjetos; también hay espinas menores entre los cojines, y dentro de P3 existe una extensa armadura de espinas de diversos tamaños."
     }
    ]
   }
