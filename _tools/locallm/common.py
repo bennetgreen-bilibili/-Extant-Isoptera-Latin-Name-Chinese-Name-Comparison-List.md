@@ -346,9 +346,11 @@ SYSTEM_TRANSLATE = """你是白蚁分类学文献的专业译者，把中文研�
 
 def build_write_messages(key: str, tax: dict, heading: str, paragraph: str,
                          src_ids, sources: dict, cache: dict,
-                         width: int = 2600, max_total: int = 6500) -> tuple[list[dict], list[dict]]:
+                         width: int = 2600, max_total: int = 6500,
+                         brief: str = "") -> tuple[list[dict], list[dict]]:
     extra = heading_terms(heading) | taxon_terms(key, tax)
-    wins = windows_for(src_ids, paragraph, sources, cache, width, max_total, extra=extra)
+    wins = windows_for(src_ids, (paragraph + "\n" + brief).strip(), sources, cache,
+                       width, max_total, extra=extra)
     src_lines = []
     for sid in src_ids or []:
         rec = sources.get(sid)
@@ -364,6 +366,7 @@ def build_write_messages(key: str, tax: dict, heading: str, paragraph: str,
         "来源：" + ("\n" + "\n".join(src_lines) if src_lines else "（无）"),
         "原文摘录：",
         "\n".join(win_lines) if win_lines else "（无可用原文，只能据摘要写，句末标「据摘要」）",
+        f"写作要点（须由参考原文支撑，不得照抄）：{brief}" if brief else "",
         "请写这一段中文。",
     ])
     return [{"role": "system", "content": SYSTEM_WRITE},
