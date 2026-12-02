@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-02",
+ "sections": [
+  {
+   "heading": "1925 年的描述",
+   "heading_en": "Description in 1925",
+   "heading_es": "Descripción en 1925",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1925）研究，清晰树白蚁（<i>Glyptotermes pellucidus</i>）有翅成虫头褐黄、宽卵形、疏被毛；触角 13 节，第 2、3、4 节等长；眼中等大小，距头下缘近 3/4 眼径；单眼小、与眼接触；前胸背板褐黄、疏毛、略窄于头，两侧凹而圆、后缘近直；股节略膨大、具爪垫；翅透明，亚前缘脉在距基约 1/4 翅长处接前缘脉，径脉平行于前缘、除近端外无分支，中脉至少在一前翅与径脉合并约翅长 1/5 后平行，肘脉不显、具 13 分支。",
+     "text_en": "According to Emerson (1925), the alate of <i>Glyptotermes pellucidus</i> has a brownish-yellow head that is broadly oval and sparsely haired; the antennae have 13 segments, with segments II, III and IV equal; the eyes are of medium size and lie almost three-quarters of an eye diameter from the lower margin of the head; the ocellus is small and touches the eye; the pronotum is brownish yellow and sparsely haired, slightly narrower than the head, with concave and rounded sides and a nearly straight posterior margin; the femora are slightly swollen and bear claw pads; the wings are transparent, the subcosta meets the costa about one-quarter of the wing length from the base, the radius runs parallel to the costa without branches except near the base, the media in at least one forewing runs parallel after fusing with the radius for about one-fifth of the wing length, and the cubitus is indistinct with 13 branches.",
+     "text_es": "Según Emerson (1925), el alado de <i>Glyptotermes pellucidus</i> tiene la cabeza pardo amarillenta, ampliamente oval y escasamente pilosa; las antenas tienen 13 segmentos, con los segmentos II, III y IV iguales; los ojos son de tamaño medio y están a casi tres cuartos de un diámetro ocular del margen inferior de la cabeza; el ocelo es pequeño y toca el ojo; el pronoto es pardo amarillento y escasamente piloso, algo más estrecho que la cabeza, con los lados cóncavos y redondeados y el margen posterior casi recto; los fémures están ligeramente hinchados y llevan almohadillas ungueales; las alas son transparentes, la subcosta se une a la costa a aproximadamente un cuarto de la longitud del ala desde la base, la radio corre paralela a la costa sin ramas salvo cerca de la base, la media en al menos un ala anterior corre paralela tras fusionarse con la radio durante aproximadamente un quinto de la longitud del ala, y el cúbito es indistinto con 13 ramas.",
+     "src": [
+      "S0530"
+     ]
+    },
+    {
+     "text": "据同一研究，其量度为连翅长 7.00–8.00 mm、去翅长 4.41–4.70 mm、头长 1.06–1.12 mm、头宽 0.88–0.94 mm、触角长 1.00–1.05 mm、眼径 0.27–0.29 mm、前胸背板 0.52–0.53×0.82–0.85 mm、前翅 5.76–5.88×1.59–1.63 mm；模式产地为英属圭亚那的 Kartabo，分布仅知模式产地；正模为有翅成虫，描述基于 8 头有翅成虫与 2 头脱翅标本，有翅者均单头飞向灯光，脱翅者与数头若虫采于死藤茎。",
+     "text_en": "The same study gives measurements of 7.00–8.00 mm including the wings, 4.41–4.70 mm without wings, head length 1.06–1.12 mm, head width 0.88–0.94 mm, antennal length 1.00–1.05 mm, eye diameter 0.27–0.29 mm, pronotum 0.52–0.53 × 0.82–0.85 mm and forewing 5.76–5.88 × 1.59–1.63 mm; the type locality is Kartabo, British Guiana, and the species is known only from there; the holotype is an alate, and the description is based on eight alates and two dealate specimens, the alates all having flown to light singly and the dealates having been taken with several nymphs in a dead liana stem.",
+     "text_es": "El mismo estudio da medidas de 7,00–8,00 mm con las alas, 4,41–4,70 mm sin alas, longitud de la cabeza 1,06–1,12 mm, anchura de la cabeza 0,88–0,94 mm, longitud antenal 1,00–1,05 mm, diámetro ocular 0,27–0,29 mm, pronoto 0,52–0,53 × 0,82–0,85 mm y ala anterior 5,76–5,88 × 1,59–1,63 mm; la localidad tipo es Kartabo, Guayana Británica, y la especie sólo se conoce de allí; el holotipo es un alado y la descripción se basa en ocho alados y dos ejemplares dealados, habiendo volado los alados a la luz uno a uno y habiéndose recogido los dealados con varias ninfas en un tallo de liana muerto.",
+     "src": [
+      "S0530"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0530",
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6: 291–459.",
+   "url": "https://archive.org/details/zoologica-nyzs_1925_6_4"
+  }
+ ]
+}

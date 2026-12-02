@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-02",
+ "sections": [
+  {
+   "heading": "1936 年的描述",
+   "heading_en": "Description in 1936",
+   "heading_es": "Descripción en 1936",
+   "paragraphs": [
+    {
+     "text": "根据 Light 与 Wilson（1936）研究，南方象白蚁（<i>Nasutitermes meridianus</i>）有翅成虫极近吕宋象白蚁（<i>Nasutitermes luzonicus</i>），前胸背板或稍深，额腺孔小而不可见；量度为全长 15.2 mm、前翅 13.4×3.4 mm、头长 1.65 mm、头连眼宽 1.57 mm、眼 0.56×0.48 mm、单眼 0.20×0.14 mm、单眼与眼距 0.06 mm。",
+     "text_en": "According to Light and Wilson (1936), the alate of <i>Nasutitermes meridianus</i> is very close to <i>Nasutitermes luzonicus</i>, with the pronotum perhaps slightly darker and the fontanelle small and inconspicuous; measurements are: total length 15.2 mm, forewing 13.4 × 3.4 mm, head length 1.65 mm, width of head including eyes 1.57 mm, eye 0.56 × 0.48 mm, ocellus 0.20 × 0.14 mm and ocellus-eye distance 0.06 mm.",
+     "text_es": "Según Light y Wilson (1936), el alado de <i>Nasutitermes meridianus</i> es muy próximo a <i>Nasutitermes luzonicus</i>, con el pronoto quizá algo más oscuro y la fontanela pequeña y poco visible; las medidas son: longitud total 15,2 mm, ala anterior 13,4 × 3,4 mm, longitud de la cabeza 1,65 mm, anchura de la cabeza con los ojos 1,57 mm, ojo 0,56 × 0,48 mm, ocelo 0,20 × 0,14 mm y distancia ocelo-ojo 0,06 mm.",
+     "src": [
+      "S0537"
+     ]
+    },
+    {
+     "text": "据同一研究，其兵蚁头橙褐，吻基部较深、端部红，触角、胸部与腹背板黄而带褐，足黄；上颚变异较大，游离部通常较长，前窦短而深；触角 13 节、几与头连吻等长。采自 Jolo 的 318 号群体量度为头连吻长 1.80 mm、头长 1.14 mm、吻长 0.66 mm、头宽 1.26 mm、前胫长 1.14 mm，头-吻指数 0.56。",
+     "text_en": "The same study records the soldier with an orange-brown head, a rostrum darker at the base and red at the tip, yellow antennae, thorax and abdominal tergites tinged with brown, and yellow legs; the mandible is variable, usually with a relatively long free portion and a short, deep anterior sinus; the antennae have 13 segments and are nearly as long as the head plus rostrum. Colony No. 318 from Jolo measures: head plus rostrum 1.80 mm, head 1.14 mm, rostrum 0.66 mm, head width 1.26 mm and fore tibia 1.14 mm, with a head-rostrum index of 0.56.",
+     "text_es": "El mismo estudio registra el soldado con la cabeza pardo anaranjada, el rostro más oscuro en la base y rojo en el ápice, las antenas, el tórax y los terguitos abdominales amarillos con tinte pardo, y las patas amarillas; la mandíbula es variable, generalmente con una porción libre relativamente larga y un seno anterior corto y profundo; las antenas tienen 13 segmentos y son casi tan largas como la cabeza más el rostro. La colonia número 318 de Jolo mide: cabeza más rostro 1,80 mm, cabeza 1,14 mm, rostro 0,66 mm, anchura de la cabeza 1,26 mm y tibia anterior 1,14 mm, con un índice cabeza-rostro de 0,56.",
+     "src": [
+      "S0537"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0537",
+   "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
+   "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
+  }
+ ]
+}

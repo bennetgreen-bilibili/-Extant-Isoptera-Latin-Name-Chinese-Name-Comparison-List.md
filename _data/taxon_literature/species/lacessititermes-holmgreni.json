@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-02",
+ "sections": [
+  {
+   "heading": "1936 年的描述",
+   "heading_en": "Description in 1936",
+   "heading_es": "Descripción en 1936",
+   "paragraphs": [
+    {
+     "text": "根据 Light 与 Wilson（1936）研究，霍姆格伦怒白蚁（<i>Lacessititermes holmgreni</i>）有翅成虫体暗褐，后唇基黄褐，触角浅黄，前胸背板暗褐、后部较浅；单眼与眼的距离约等于单眼长径，两眼间宽 1.50 mm、头连眼宽 2.08 mm；额腺孔大、矛状、位于强凹区内；前胸背板后缘深凹，中胸与后胸背板圆凹而角明显。量度为全长 16.01 mm、前翅长 14.17 mm、前翅宽 3.86 mm、头长 2.16 mm、头壳宽 1.57 mm、眼径 0.55 mm、单眼长径 0.20 mm。",
+     "text_en": "According to Light and Wilson (1936), the alate of <i>Lacessititermes holmgreni</i> is dark brown, with a yellowish-brown postclypeus, pale yellow antennae and a dark brown pronotum that is paler behind; the ocellus is separated from the eye by about its long diameter, the interocular width is 1.50 mm and the width of the head including the eyes is 2.08 mm; the fontanelle is large, lanceolate and set in a strongly concave area; the posterior margin of the pronotum is deeply notched, and the mesonotum and metanotum are rounded and concave with distinct angles. Measurements are: total length 16.01 mm, forewing length 14.17 mm, forewing width 3.86 mm, head length 2.16 mm, head capsule width 1.57 mm, eye diameter 0.55 mm and ocellus long diameter 0.20 mm.",
+     "text_es": "Según Light y Wilson (1936), el alado de <i>Lacessititermes holmgreni</i> es pardo oscuro, con el posclípeo pardo amarillento, las antenas amarillo pálido y el pronoto pardo oscuro, más claro en la parte posterior; el ocelo está separado del ojo por aproximadamente su diámetro mayor, la anchura interocular es de 1,50 mm y la anchura de la cabeza con los ojos de 2,08 mm; la fontanela es grande, lanceolada y está situada en una zona muy cóncava; el margen posterior del pronoto está profundamente escotado, y el mesonoto y el metanoto son redondeados y cóncavos, con ángulos marcados. Las medidas son: longitud total 16,01 mm, longitud del ala anterior 14,17 mm, anchura del ala anterior 3,86 mm, longitud de la cabeza 2,16 mm, anchura de la cápsula cefálica 1,57 mm, diámetro del ojo 0,55 mm y diámetro mayor del ocelo 0,20 mm.",
+     "src": [
+      "S0537"
+     ]
+    },
+    {
+     "text": "据同一研究，其兵蚁头黑、吻端 1/4–1/5 带红色，吻基部粗、中部直径约 0.2 mm，触角长约为头连吻的 2 倍、第 7 与第 8 节最长、端节渐短；头连吻长 1.80 mm、头长 1.06 mm、吻长 0.72 mm、头宽 1.14 mm、前胫长 1.32 mm。该种 3 群由 A. C. Duyag 于 1934 年 5–6 月采于棉兰老岛以北的 Dinagat 岛，均含蚁后，其中一群含成蚁，作者据其形态判断为纸巢建造者；与巴拉望怒白蚁相比吻更长更粗、端部红色，与兰森埃特怒白蚁（<i>Lacessititermes ransoneti</i>）相比体型更大、吻更粗更长。",
+     "text_en": "The same study records the soldier with a black head and the distal one-fourth to one-fifth of the rostrum red, the rostrum thick at the base and about 0.2 mm in diameter at the middle, and the antennae about twice as long as the head plus rostrum, with segments VII and VIII the longest and the terminal segments successively shorter; head plus rostrum 1.80 mm, head 1.06 mm, rostrum 0.72 mm, head width 1.14 mm and fore tibia 1.32 mm. The three colonies of this species were collected by A. C. Duyag in May–June 1934 on Dinagat Island, north of Mindanao; all contained queens and one contained alates, and the authors judged it to be a carton-nest builder. It differs from <i>Lacessititermes palawanensis</i> in the longer and thicker rostrum with a red tip, and from <i>Lacessititermes ransoneti</i> in its larger size and thicker, longer rostrum.",
+     "text_es": "El mismo estudio registra el soldado con la cabeza negra y el cuarto o quinto distal del rostro rojo, el rostro grueso en la base y de unos 0,2 mm de diámetro en el medio, y las antenas aproximadamente dos veces más largas que la cabeza más el rostro, con los segmentos VII y VIII los más largos y los terminales sucesivamente más cortos; cabeza más rostro 1,80 mm, cabeza 1,06 mm, rostro 0,72 mm, anchura de la cabeza 1,14 mm y tibia anterior 1,32 mm. Las tres colonias de esta especie fueron recolectadas por A. C. Duyag en mayo–junio de 1934 en la isla de Dinagat, al norte de Mindanao; todas contenían reinas y una contenía alados, y los autores la consideraron constructora de nidos de cartón. Se distingue de <i>Lacessititermes palawanensis</i> por el rostro más largo y grueso con el ápice rojo, y de <i>Lacessititermes ransoneti</i> por su mayor tamaño y su rostro más grueso y largo.",
+     "src": [
+      "S0537"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0537",
+   "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
+   "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-02",
  "sections": [
   {
    "heading": "日本种类的表皮碳氢化合物与异名整理",
@@ -68,9 +68,28 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1925 年的种数与分布",
+   "heading_en": "Species count and distribution in 1925",
+   "heading_es": "Número de especies y distribución en 1925",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1925）研究，树白蚁属（<i>Glyptotermes</i>）当时作为木白蚁属（<i>Kalotermes</i>）的亚属处理：南美多个种因形态相符被转入，木白蚁属旧组合下的 3 个南美种也并入该亚属；当时已知分布限于澳大利亚区、东洋区与埃塞俄比亚区。连新种合计 27 种，其中澳大利亚区 7 种、东洋区 8 种、新热带区 8 种、马达加斯加及邻近岛屿 2 种、非洲 1 种、产地不明 1 种。",
+     "text_en": "According to Emerson (1925), <i>Glyptotermes</i> was then treated as a subgenus of <i>Kalotermes</i>: several South American species were transferred to it on morphological grounds, and three South American species previously placed in <i>Kalotermes</i> were also included; its known distribution was confined to the Australian, Oriental and Ethiopian regions. Including the new species, 27 species were recognized: 7 in the Australian region, 8 in the Oriental region, 8 in the Neotropical region, 2 in Madagascar and adjacent islands, 1 in Africa and 1 of unknown locality.",
+     "text_es": "Según Emerson (1925), <i>Glyptotermes</i> se trataba entonces como subgénero de <i>Kalotermes</i>: varias especies sudamericanas se transfirieron a él por sus caracteres morfológicos, y también se incluyeron tres especies sudamericanas situadas antes en <i>Kalotermes</i>; su distribución conocida se limitaba a las regiones australiana, oriental y etíope. Incluyendo las especies nuevas, se reconocían 27 especies: 7 en la región australiana, 8 en la oriental, 8 en la neotropical, 2 en Madagascar e islas adyacentes, 1 en África y 1 de localidad desconocida.",
+     "src": [
+      "S0530"
+     ]
+    }
+   ]
   }
  ],
  "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
   {
    "id": "S0412",
    "citation": "Takematsu, Y.; Yamaoka, R. 1997. Taxonomy of Glyptotermes (Isoptera, Kalotermitidae) in Japan with reference to cuticular hydrocarbon analysis as chemotaxonomic characters. Esakia.",
@@ -82,9 +101,9 @@
    "doi": "10.3897/zookeys.1059.70500"
   },
   {
-   "id": "S0001",
-   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+   "id": "S0530",
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6: 291–459.",
+   "url": "https://archive.org/details/zoologica-nyzs_1925_6_4"
   }
- ],
- "originals": []
+ ]
 }

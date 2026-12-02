@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-02",
  "sections": [
   {
    "heading": "分类与分布",
@@ -30,12 +30,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1936 年菲律宾的属征",
+   "heading_en": "Philippine genus characters in 1936",
+   "heading_es": "Caracteres del género en Filipinas en 1936",
+   "paragraphs": [
+    {
+     "text": "根据 Light 与 Wilson（1936）研究，高跷白蚁属（<i>Grallatotermes</i>）的有翅成虫翅黄褐、眼很大而突出、前胸背板后缘中央有凹；兵蚁吻短而粗、足仅中等延长、后股节远不及腹末。1936 年该研究在菲律宾只记录华美高跷白蚁（<i>Grallatotermes splendidus</i>）1 种，据吕宋岛 Lake Casili 的一群标本描述，成蚁未知。",
+     "text_en": "According to Light and Wilson (1936), the alate of <i>Grallatotermes</i> has yellowish-brown wings, very large and prominent eyes, and a pronotum with a central notch on the posterior margin; the soldier has a short, thick rostrum and only moderately elongated legs, with the hind femora falling well short of the end of the abdomen. In 1936 the study recorded only one species of the genus in the Philippines, <i>Grallatotermes splendidus</i>, described from a single colony from Lake Casili, Luzon; the alate is unknown.",
+     "text_es": "Según Light y Wilson (1936), el alado de <i>Grallatotermes</i> tiene las alas pardo amarillentas, los ojos muy grandes y prominentes y el pronoto con una escotadura central en el margen posterior; el soldado tiene el rostro corto y grueso y las patas sólo moderadamente alargadas, con los fémures posteriores muy por debajo del extremo del abdomen. En 1936 el estudio registró una sola especie del género en Filipinas, <i>Grallatotermes splendidus</i>, descrita a partir de una colonia del lago Casili, Luzon; el alado es desconocido.",
+     "src": [
+      "S0537"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0537",
+   "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
+   "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
   }
  ]
 }

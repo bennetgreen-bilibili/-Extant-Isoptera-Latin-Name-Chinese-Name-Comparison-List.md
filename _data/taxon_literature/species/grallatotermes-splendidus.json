@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-02",
+ "sections": [
+  {
+   "heading": "1936 年的描述",
+   "heading_en": "Description in 1936",
+   "heading_es": "Descripción en 1936",
+   "paragraphs": [
+    {
+     "text": "根据 Light 与 Wilson（1936）研究，华美高跷白蚁（<i>Grallatotermes splendidus</i>）兵蚁头黑并带深紫辉至暗红木色，吻前半部红，触角与前胸背板褐，其余背板浅褐，腹板与足褐黄；头大，吻短、基部粗、略上举，背缘凹陷但不呈波状，上颚刺状、中部下方有微弱齿痕；触角 13 节、略长于头连吻，第 3 节为第 2 节的 2 倍以上并长于第 4 节，第 5–13 节近等长、比第 3 节短约 1/7。量度为头连吻长 1.95 mm、头长 1.33 mm、吻长 0.62 mm、触角第 3 节 0.20 mm、头高 1.00 mm。",
+     "text_en": "According to Light and Wilson (1936), the soldier of <i>Grallatotermes splendidus</i> has a black head with a deep purplish sheen to dark mahogany, the anterior half of the rostrum red, the antennae and pronotum brown, the remaining tergites pale brown, and the sternites and legs brownish yellow; the head is large, the rostrum short, thick at the base and slightly upturned, its dorsal outline concave but not sinuous, and the mandibles are thorn-like with a faint tooth scar below the middle; the antennae have 13 segments and are slightly longer than the head plus rostrum, segment III is more than twice as long as segment II and longer than segment IV, and segments V–XIII are subequal and about one-seventh shorter than segment III. Measurements are: head plus rostrum 1.95 mm, head 1.33 mm, rostrum 0.62 mm, antennal segment III 0.20 mm and head height 1.00 mm.",
+     "text_es": "Según Light y Wilson (1936), el soldado de <i>Grallatotermes splendidus</i> tiene la cabeza negra con reflejos violáceos profundos hasta caoba oscura, la mitad anterior del rostro roja, las antenas y el pronoto pardos, los demás terguitos pardo claro y los esternitos y las patas pardo amarillentos; la cabeza es grande, el rostro corto, grueso en la base y ligeramente levantado, su perfil dorsal cóncavo pero no sinuoso, y las mandíbulas son espinosas con una débil huella dentaria por debajo del medio; las antenas tienen 13 segmentos y son algo más largas que la cabeza más el rostro, el segmento III es más de dos veces más largo que el II y más largo que el IV, y los segmentos V–XIII son subiguales y unos una séptima parte más cortos que el III. Las medidas son: cabeza más rostro 1,95 mm, cabeza 1,33 mm, rostro 0,62 mm, segmento antenal III 0,20 mm y altura de la cabeza 1,00 mm.",
+     "src": [
+      "S0537"
+     ]
+    },
+    {
+     "text": "据同一研究，该种体壁弱骨化，腹部长而较细，与奇妙高跷白蚁（<i>Grallatotermes admirabilus</i>）的驼背状腹部不同；模式群编号 238，由 Light 与 McGregor 采于吕宋岛 Arayat 对岸 Lake Casili 西南岸的沼泽丛林，筑大纸巢于小树腐桩上；采集地低地林未受扰动，虽未记录覆盖通道，但作者据其体壁弱骨化与较短的足认为不大可能昼间觅食。成蚁未知。",
+     "text_en": "The same study records that the body wall of this species is weakly sclerotized and the abdomen long and rather slender, unlike the humped abdomen of <i>Grallatotermes admirabilus</i>; the type colony, No. 238, was collected by Light and McGregor in swampy jungle on the south-western shore of Lake Casili, across the Pampanga River from Arayat, Luzon, where it built a large carton nest on the rotten stub of a small tree. The lowland forest at the site was undisturbed; although no covered runways were recorded, the authors considered daytime foraging improbable given the weak sclerotization and relatively short legs. The alate is unknown.",
+     "text_es": "El mismo estudio registra que la pared del cuerpo de esta especie está débilmente esclerotizada y el abdomen es largo y bastante delgado, a diferencia del abdomen giboso de <i>Grallatotermes admirabilus</i>; la colonia tipo, número 238, fue recolectada por Light y McGregor en selva pantanosa en la orilla suroeste del lago Casili, al otro lado del río Pampanga frente a Arayat, Luzon, donde construyó un gran nido de cartón sobre el tocón podrido de un árbol pequeño. El bosque de tierras bajas del sitio estaba poco alterado; aunque no se registraron galerías cubiertas, los autores consideraron improbable el forrajeo diurno dada la débil esclerotización y las patas relativamente cortas. El alado es desconocido.",
+     "src": [
+      "S0537"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0537",
+   "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
+   "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
+  }
+ ]
+}

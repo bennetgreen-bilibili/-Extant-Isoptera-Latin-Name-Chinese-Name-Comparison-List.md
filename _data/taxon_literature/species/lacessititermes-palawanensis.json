@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-02",
+ "sections": [
+  {
+   "heading": "1936 年的形态与量度",
+   "heading_en": "Morphology and measurements in 1936",
+   "heading_es": "Morfología y medidas en 1936",
+   "paragraphs": [
+    {
+     "text": "根据 Light 与 Wilson（1936）研究，巴拉望怒白蚁（<i>Lacessititermes palawanensis</i>）兵蚁头黑褐，头部与前胸背板近触角区锈褐，胫节、跗节与触角端半浅黄褐，吻与头同色或端部略浅；触角第 2 节明显短于第 3 节；头长 1.75–1.85 mm、头宽约 1.00 mm，头-吻指数（吻长/头长）约 0.70；腹背板后缘各有一列硬毛。",
+     "text_en": "According to Light and Wilson (1936), the soldier of <i>Lacessititermes palawanensis</i> has a blackish-brown head, with the head and the part of the pronotum near the antennal sockets rusty brown, the tibiae, tarsi and distal half of the antennae pale yellowish brown, and the rostrum concolorous with the head or slightly paler at the tip; antennal segment II is distinctly shorter than segment III; head length 1.75–1.85 mm, head width about 1.00 mm, head-rostrum index (rostrum length/head length) about 0.70; each abdominal tergite bears a posterior row of stiff hairs.",
+     "text_es": "Según Light y Wilson (1936), el soldado de <i>Lacessititermes palawanensis</i> tiene la cabeza pardo negruzca, con la cabeza y la parte del pronoto próxima a las antenas de color pardo herrumbroso, las tibias, los tarsos y la mitad distal de las antenas de color pardo amarillento claro, y el rostro del mismo color que la cabeza o algo más pálido en el ápice; el segmento antenal II es claramente más corto que el III; longitud de la cabeza 1,75–1,85 mm, anchura de la cabeza unos 1,00 mm, índice cabeza-rostro (longitud del rostro/longitud de la cabeza) unos 0,70; cada terguito abdominal lleva una fila posterior de setas rígidas.",
+     "src": [
+      "S0537"
+     ]
+    },
+    {
+     "text": "据同一研究，其脱翅蚁后体暗褐、头黑褐、后唇基浅褐、触角黄、前胸背板锈黄褐；单眼与眼的距离大于单眼长径而小于其短径的 2 倍，两眼间宽 1.22 mm、头连眼宽 1.80 mm；前胸背板后缘完整，中胸与后胸背板圆凹。研究者 1923 年在巴拉望岛 Iwahig 附近的 Thumb Peak、海拔 4,500 英尺以上采到唯一一群，巢筑于小灌木或藤上，小而轻，巢的上下均无覆盖通道，据此认为该种为露天觅食者。",
+     "text_en": "The same study records the dealate queen as dark brown, with a blackish-brown head, pale brown postclypeus, yellow antennae and rusty yellowish-brown pronotum; the ocellus is separated from the eye by more than its long diameter but by less than twice its short diameter, the interocular width is 1.22 mm and the width of the head including the eyes is 1.80 mm; the posterior margin of the pronotum is entire, and the mesonotum and metanotum are rounded and concave. In 1923 the authors collected the only known colony on Thumb Peak near Iwahig, Palawan, above 4,500 ft, in small, very light paper nests on small shrubs or rattan, with no covered runways above or below the nest, and concluded that the species forages in the open.",
+     "text_es": "El mismo estudio registra la reina dealada de color pardo oscuro, con la cabeza pardo negruzca, el posclípeo pardo claro, las antenas amarillas y el pronoto pardo amarillento herrumbroso; el ocelo está separado del ojo por más de su diámetro mayor pero por menos del doble de su diámetro menor, la anchura interocular es de 1,22 mm y la anchura de la cabeza con los ojos de 1,80 mm; el margen posterior del pronoto es entero, y el mesonoto y el metanoto son redondeados y cóncavos. En 1923 los autores recolectaron la única colonia conocida en Thumb Peak, cerca de Iwahig, Palawan, por encima de 4.500 pies, en nidos de papel pequeños y muy ligeros sobre arbustos pequeños o rotenes, sin galerías cubiertas por encima ni por debajo del nido, y concluyeron que la especie forrajea al descubierto.",
+     "src": [
+      "S0537"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0537",
+   "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
+   "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
+  }
+ ]
+}

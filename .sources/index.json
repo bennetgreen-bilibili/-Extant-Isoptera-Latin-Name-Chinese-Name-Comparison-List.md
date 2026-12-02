@@ -3,7 +3,7 @@
     "version": 1,
     "count": 812,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-01T20:57:12+08:00",
+    "updated": "2026-12-02T21:06:44+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -32715,7 +32715,7 @@
       "file_path": "_unpublished/文库/The-termites-of-Kartabo,-Bartica-District,-British-Guiana",
       "chars": 354190,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T05:54:00+08:00",
+      "accessed": "2026-12-02T21:06:44+08:00",
       "notes": "全文存于 _unpublished/文库/The-termites-of-Kartabo,-Bartica-District,-British-Guiana（354190 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "The-termites-of-Kartabo,-Bartica-District,-British-Guiana",
@@ -32758,7 +32758,22 @@
         "_data/morphology_species/rhinotermes/rhinotermes-marginalis.json",
         "_data/morphology_species/rugitermes/rugitermes-bicolor.json",
         "_data/morphology_species/rugitermes/rugitermes-flavicinctus.json",
-        "_data/morphology_species/rugitermes/rugitermes-magninotus.json"
+        "_data/morphology_species/rugitermes/rugitermes-magninotus.json",
+        "_data/taxon_literature/genus/glyptotermes.json",
+        "_data/taxon_literature/genus/grallatotermes.json",
+        "_data/taxon_literature/genus/lacessititermes.json",
+        "_data/taxon_literature/genus/nasutitermes.json",
+        "_data/taxon_literature/species/cryptotermes-cubicoceps.json",
+        "_data/taxon_literature/species/cryptotermes-verruculosus.json",
+        "_data/taxon_literature/species/glyptotermes-pellucidus.json",
+        "_data/taxon_literature/species/grallatotermes-splendidus.json",
+        "_data/taxon_literature/species/lacessititermes-holmgreni.json",
+        "_data/taxon_literature/species/lacessititermes-palawanensis.json",
+        "_data/taxon_literature/species/nasutitermes-chapmani.json",
+        "_data/taxon_literature/species/nasutitermes-meridianus.json",
+        "_data/taxon_literature/species/nasutitermes-mindanensis.json",
+        "_data/taxon_literature/species/nasutitermes-mollis.json",
+        "_data/taxon_literature/species/nasutitermes-taylori.json"
       ],
       "evidence": [
         {
@@ -33524,7 +33539,7 @@
       "file_path": "_unpublished/文库/The-nasute-termites-of-the-Philippines",
       "chars": 337817,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T03:38:34+08:00",
+      "accessed": "2026-12-02T21:06:44+08:00",
       "notes": "全文存于 _unpublished/文库/The-nasute-termites-of-the-Philippines（337817 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "The-nasute-termites-of-the-Philippines",
@@ -33568,7 +33583,22 @@
         "_data/morphology_species/nasutitermes/nasutitermes-oshimai.json",
         "_data/morphology_species/nasutitermes/nasutitermes-parvus.json",
         "_data/morphology_species/nasutitermes/nasutitermes-rotundus.json",
-        "_data/morphology_species/nasutitermes/nasutitermes-simulans.json"
+        "_data/morphology_species/nasutitermes/nasutitermes-simulans.json",
+        "_data/taxon_literature/genus/glyptotermes.json",
+        "_data/taxon_literature/genus/grallatotermes.json",
+        "_data/taxon_literature/genus/lacessititermes.json",
+        "_data/taxon_literature/genus/nasutitermes.json",
+        "_data/taxon_literature/species/cryptotermes-cubicoceps.json",
+        "_data/taxon_literature/species/cryptotermes-verruculosus.json",
+        "_data/taxon_literature/species/glyptotermes-pellucidus.json",
+        "_data/taxon_literature/species/grallatotermes-splendidus.json",
+        "_data/taxon_literature/species/lacessititermes-holmgreni.json",
+        "_data/taxon_literature/species/lacessititermes-palawanensis.json",
+        "_data/taxon_literature/species/nasutitermes-chapmani.json",
+        "_data/taxon_literature/species/nasutitermes-meridianus.json",
+        "_data/taxon_literature/species/nasutitermes-mindanensis.json",
+        "_data/taxon_literature/species/nasutitermes-mollis.json",
+        "_data/taxon_literature/species/nasutitermes-taylori.json"
       ],
       "evidence": [
         {

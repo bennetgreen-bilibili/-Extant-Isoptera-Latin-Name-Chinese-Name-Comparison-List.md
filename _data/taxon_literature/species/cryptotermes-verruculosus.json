@@ -1,0 +1,43 @@
+{
+ "updated": "2026-12-02",
+ "sections": [
+  {
+   "heading": "1925 年的描述",
+   "heading_en": "Description in 1925",
+   "heading_es": "Descripción en 1925",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1925）研究，多疣堆砂白蚁（<i>Cryptotermes verruculosus</i>）有翅成虫头红黄，触角第 3 节短于第 2 节、第 2 节与第 4 节等长，眼距头下缘 0.192 mm；除体量外，与麻头堆砂白蚁（<i>Cryptotermes brevis</i>）没有明显差异。",
+     "text_en": "According to Emerson (1925), the alate of <i>Cryptotermes verruculosus</i> has a reddish-yellow head, antennal segment III shorter than segment II and segment II equal to segment IV, and the eye 0.192 mm from the lower margin of the head; apart from body size it shows no clear difference from <i>Cryptotermes brevis</i>.",
+     "text_es": "Según Emerson (1925), el alado de <i>Cryptotermes verruculosus</i> tiene la cabeza amarillo rojiza, el segmento antenal III más corto que el II y el segmento II igual al IV, y el ojo a 0,192 mm del margen inferior de la cabeza; aparte del tamaño corporal no muestra diferencias claras con <i>Cryptotermes brevis</i>.",
+     "src": [
+      "S0530"
+     ]
+    },
+    {
+     "text": "据同一研究，其兵蚁头前部黑、后部红黄褐，后部有数根刚毛；头形似麻头堆砂白蚁，但头顶凹陷较弱、瘤突较少，额部具瘤，背缘不如后者平直；触角淡色、11–12 节，第 3 与第 4 节等长且很短，第 2 节等于第 3、4 节之和；上颚黑而短；前胸背板与头后部同色，前缘凹、中央成钝角，前角圆（麻头堆砂白蚁为尖角）。",
+     "text_en": "The same study records the soldier with the front of the head black and the back reddish yellowish brown, bearing several bristles behind; the head resembles that of <i>Cryptotermes brevis</i> but has a weaker vertex depression and fewer tubercles, the frons bears tubercles and the dorsal outline is less straight than in that species; the antennae are pale, with 11–12 segments, segments III and IV equal and very short, and segment II as long as III and IV together; the mandibles are black and short; the pronotum is concolorous with the back of the head, with a concave anterior margin forming an obtuse angle in the middle and rounded anterior angles (pointed in <i>Cryptotermes brevis</i>).",
+     "text_es": "El mismo estudio registra el soldado con la parte anterior de la cabeza negra y la posterior pardo amarillento rojiza, con varias setas detrás; la cabeza se parece a la de <i>Cryptotermes brevis</i> pero tiene la depresión del vértice más débil y menos tubérculos, la frente lleva tubérculos y el perfil dorsal es menos recto que en esa especie; las antenas son pálidas, con 11–12 segmentos, los segmentos III y IV iguales y muy cortos, y el segmento II tan largo como III y IV juntos; las mandíbulas son negras y cortas; el pronoto es del mismo color que la parte posterior de la cabeza, con el margen anterior cóncavo formando un ángulo obtuso en el centro y los ángulos anteriores redondeados (agudos en <i>Cryptotermes brevis</i>).",
+     "src": [
+      "S0530"
+     ]
+    },
+    {
+     "text": "据同一研究，其模式产地为英属圭亚那的 Kartabo，分布仅知模式产地；正模为兵蚁、形态模为蚁后；描述基于 2 个群体的 1 头蚁后与 6 头兵蚁，另有一头单独采到的有翅成虫。",
+     "text_en": "The same study gives the type locality as Kartabo, British Guiana, with the species known only from the type locality; the holotype is a soldier and the morphotype a queen; the description is based on one queen and six soldiers from two colonies, plus a single alate collected separately.",
+     "text_es": "El mismo estudio indica como localidad tipo Kartabo, Guayana Británica, y la especie sólo se conoce de la localidad tipo; el holotipo es un soldado y el morfotipo una reina; la descripción se basa en una reina y seis soldados de dos colonias, más un alado recolectado por separado.",
+     "src": [
+      "S0530"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0530",
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6: 291–459.",
+   "url": "https://archive.org/details/zoologica-nyzs_1925_6_4"
+  }
+ ]
+}

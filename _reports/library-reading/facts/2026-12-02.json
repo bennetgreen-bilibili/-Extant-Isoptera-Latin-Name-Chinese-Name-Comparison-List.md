@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-02",
+ "note": "本轮读到的、未写进页面的可核验事实（按 SOP 留给下一轮继续用）。按单元记，不因 chunk 被扫过就认为该章/该书已读尽。",
+ "units": [
+  {
+   "source_id": "S0537",
+   "title": "The nasute termites of the Philippines",
+   "locator": "part-001.txt 第 5896–5954 行（属检索表）；part-002.txt 第 508 行起各新种描述",
+   "facts": [
+    "属级检索表（成蚁）：头连眼宽 <1.60 mm 且前胸背板浅色 → 锥白蚁属（Subulitermes）或象白蚁属（Nasutitermes）指名亚属；>1.70 mm 且前胸背板深色 → 4 支：翅黄褐、眼很大、前胸背板后缘中央凹 = 高跷白蚁属（Grallatotermes）；翅黑褐、眼中等、后缘无凹 = 象白蚁属（Nasutitermes）Havilanditermes 亚属；触角第 3 节为第 2 节 2 倍、翅膜无色 = 须白蚁属（Hospitalitermes）；第 3 节约 1.5 倍、翅膜褐色 = 怒白蚁属（Lacessititermes）。",
+    "兵蚁检索：头强烈后伸且强扁 → 4；触角短、中节长不及宽 2 倍或头收缩 → 3；触角细长、头不收缩 = Havilanditermes；上颚游离端缺或退化、工蚁后唇基膨大 = 锥白蚁属；游离端发达、后唇基不特别膨大 = 象白蚁属指名亚属；吻短粗、足仅中等延长、后股节远不及腹末 = 高跷白蚁属；吻长或短而极细、足极长 → 5；吻长基部较粗、触角第 3 节短于第 4 节 = 怒白蚁属；吻短细、第 3 节长于第 4 节 = 须白蚁属。",
+    "大岛象白蚁（Nasutitermes oshimai，新种）：成蚁未知；兵蚁头淡橙褐、后部更浅，吻中央较深，背板几无色素；与班乃象白蚁（Nasutitermes panayensis）极似但更小，吻基部略粗；触角淡黄 12 节、略短于头连吻；量度头连吻 1.47、头长 0.90、吻长 0.57、头后伸 0.24、头高 0.60、头宽 0.90、前胫 0.78 mm，头指数 1.00、头-吻指数 0.63、后伸指数 0.27、足伸长指数 0.87；2 群均采于吕宋 Laguna 省 Paete，各 1 头兵蚁，由 McGregor 采集，原作为细瘦象白蚁（Nasutitermes gracilis）的 autotype 寄来，与 Oshima 描述不符；属褐头 matangensis 组，最近班乃象白蚁；为该组在吕宋唯一记录，也可能标本产地有误；种名献给 Masamitsu Oshima。",
+    "微象白蚁（Nasutitermes parvus）与球形象白蚁（Nasutitermes rotundus）等其余新种描述（part-002 第 1988、2046 行起）本轮未细读，留待下一轮。",
+    "吕宋象白蚁（Nasutitermes luzonicus）与班乃象白蚁（Nasutitermes panayensis）的种级描述（part-002 第 1019、1464 行起）本轮未细读；已知二者分别为吕宋与米沙鄢群岛的优势种（黑头/褐头），6 个 Oshima 旧组合名分别归入这两个种与细瘦象白蚁、须白蚁属（Hospitalitermes luzonensis）。"
+   ]
+  },
+  {
+   "source_id": "S0530",
+   "title": "The termites of Kartabo, Bartica District, British Guiana",
+   "locator": "part-001.txt 第 1747–3229 行（仅读 Cryptotermes/Glyptotermes 段）",
+   "facts": [
+    "该文其余属（Neotermes clearei、Neotermes kartaboensis、Neotermes holmgreni、Rugitermes flavicinctus、Rugitermes magninotus、Glyptotermes perparvus、Glyptotermes guianaensis、Glyptotermes hospitalis、Lobitermes nigriceps、Leucotermes tenuis）的描述本轮未读，留待下一轮。",
+    "全文 354,190 字符，part-001.txt 仅覆盖前 199,997 字符；本轮只精读其中 Cryptotermes 与 Glyptotermes 两属，未读部分不得视为已读。"
+   ]
+  },
+  {
+   "source_id": "S0152",
+   "title": "Distribution and Abundance of Bacteria in the Gut of a Soil-feeding Termite Procubitermes aburiensis (Termitidae, Termitinae)",
+   "locator": "摘要（仅摘要，无 OA 全文）",
+   "facts": [
+    "据摘要，对一种食土白蚁肠道细菌的调查显示，前肠（嗉囊）到直肠的总微生物现存量净增 3–4 倍；丝状微生物（推测为放线菌）在多数肠区占重要比例，且相对非丝状型在肠道中比在新摄入土壤中更丰富。",
+    "据摘要，透射与扫描电镜显示放线菌在中肠、混合节与结肠与宿主形成新型关联；非丝状细菌（主要为杆菌）除丝状体外在第 1 后肠节与结肠壁定殖，并在第 3 后肠节内容物中大量出现。"
+   ]
+  },
+  {
+   "source_id": "S0137",
+   "title": "Keys to Soldier and Winged Adult Termites (Isoptera) of Florida",
+   "locator": "摘要（仅摘要，无 OA 全文）",
+   "facts": [
+    "据摘要，该文给出佛罗里达已知 17 种白蚁的兵蚁与有翅成虫图解检索表：木白蚁科 11 种（Calcaritermes nearcticus、Neotermes castaneus、Neotermes jouteli、Neotermes luykxi、Kalotermes approximatus、Incisitermes milleri、Incisitermes minor、Incisitermes schwarzi、Incisitermes snyderi、Cryptotermes brevis、Cryptotermes cavifrons），鼻白蚁科 5 种（Coptotermes formosanus、Reticulitermes flavipes、Reticulitermes hageni、Reticulitermes virginicus、Prorhinotermes simplex），白蚁科 1 种（Amitermes floridensis）。纯名录，未写页面。"
+   ]
+  },
+  {
+   "source_id": "S0155",
+   "title": "Structure of an endoglucanase from termite, Nasutitermes takasagoensis",
+   "locator": "摘要（仅摘要，无 OA 全文）",
+   "facts": [
+    "据摘要，高砂象白蚁（Nasutitermes takasagoensis）内源性内切葡聚糖酶 NtEgl 的晶体结构在 1.40 Å 分辨率下解析，为糖苷水解酶第 9 家族常见的 (α/α)6 桶状折叠；保守残基 Glu412 为催化酸/碱，Asp54 或 Asp57 为碱；底物结合裂隙附近有 Ca2+ 结合位点；把浸泡晶体 pH 由 5.6 降到 2.5 所得无钙酶与有钙酶的 Cα 位置无显著差异，差异主要在配位 Ca2+ 的侧链构象；pH 6.5 与 5.6 的整体结构相似，主要变化是 Glu412 侧链由疏水腔转入较亲水环境，可能降低高 pH 下的酶活。该页（/species/nasutitermes-takasagoensis/）已有同源段落，本轮不重复。"
+   ]
+  },
+  {
+   "source_id": "S0154",
+   "title": "Microtubules in Prokaryotes",
+   "locator": "摘要（仅摘要，无 OA 全文）",
+   "facts": [
+    "据摘要，在几种白蚁后肠共生螺旋体（Pillotina sp.、Diplocalyx sp.、Hollandina sp.）的原生质柱中见到直径约 220 Å 的纵向排列微管；一种滑行细菌（Pterotermes occidentis 体内）也有；荧光抗体与凝胶共迁移提示其由微管蛋白组成，而 Treponema reiteri 无此蛋白。该文主体为原核生物微管，白蚁只是宿主背景，按 §8 不立页。"
+   ]
+  }
+ ],
+ "screening": [
+  {
+   "source_id": "S0515",
+   "title": "Hill, G. F. 1927. Termites from the Australian region. Part I.",
+   "coverage": "结构筛查（题名、目次、新种名录、首条描述；未通读）",
+   "facts": [
+    "新几内亚、新不列颠、新爱尔兰、新赫布里底与所罗门群岛区系，共描述 13 个新种；OCR 可辨的新种名有 Cryptotermes gulosus、Glyptotermes santholabrum，以及峭白蚁属（Glyptotermes）/堆砂白蚁属（Cryptotermes）若干种（OCR 残损，写作前须回原文核对拼写）。",
+    "第三部分为澳大利亚的 Leucotermes、Microcerotermes 与 Mirotermes 修订（该 chunk 只含 Part I 开头，修订部分在后续 chunk）。"
+   ]
+  },
+  {
+   "source_id": "S0516",
+   "title": "Sjöstedt, Y. 1925. Neue Termiten aus Afrika und Madagaskar.",
+   "coverage": "结构筛查（全文 5,255 字符，已读新种诊断与产地）",
+   "facts": [
+    "Calotermes monticola n. sp.：兵蚁上颚外缘均匀弯曲、无基齿；额上方两明显凹；前胸背板窄于头；触角 13 节、比近缘的 flavicollis 短粗；产地阿尔及利亚 Massif de l'Edough，700–1000 m（Chevreux 采），存巴黎博物馆。",
+    "Neotermes amplus n. sp.：兵蚁眼明显；头宽 2.30–2.50 mm，头连上颚 6–6.25 mm；头长约为宽的 73/66；上颚齿较大；触角第 3 节远大于第 2 节；产地马达加斯加（Sikora 采），存斯德哥尔摩博物馆。",
+    "Neotermes gracilidens n. sp.：兵蚁头宽 2 mm、头连上颚 5.75–6 mm，头长近头宽 2 倍（60–63:33）；触角第 2、3 节近等长；上颚齿很小；产地马达加斯加。",
+    "尚描述 Odontotermes egregius、O. silvestrii、O. amanicus、Cubitermes sibitiensis 等；C. sibitiensis 产地为法属刚果 Indo、Sibiti（Unsgaard 采），1925-02-09 入斯德哥尔摩博物馆。"
+   ]
+  },
+  {
+   "source_id": "S0518",
+   "title": "Holmgren, N. 1911. Neu-Guinea-Termiten.",
+   "coverage": "结构筛查（28,562 字符；读属级安排与首条描述）",
+   "facts": [
+    "按 Holmgren 的 Protermitidae/Calotermitinae 体系整理新几内亚材料，并把 Desneux 使用的旧属名改为当时通行的属名。",
+    "Calotermes (Neotermes) schultzei n. sp.：有翅成虫黄褐、腹面黄至黄白、翅浅褐，体细长且被长毛。",
+    "另记 Rhinotermes celehensis n. sp.（亦产于西里伯斯）、C. (Neotermes) ferrugineus n. sp.、C. hyaloapex n. sp.（与 C. gestroi Wasmann 极近）。"
+   ]
+  },
+  {
+   "source_id": "S0519",
+   "title": "Wasmann, E. 1893. Einige neue Termiten aus Ceylon und Madagascar.",
+   "coverage": "结构筛查（20,781 字符；读首条描述）",
+   "facts": [
+    "Termes redemanni n. sp.：有翅成虫黑褐至沥青色，头黑，口器、足、腹面及前胸背板 T 形斑黄色；触角 19 节、白环；翅黄褐、前缘脉沥青色，亚前缘下无第三条暗带；单眼大、彼此远离、与眼距约半眼径；连翅长 28 mm、体长 14 mm、翅展 52 mm（酒精标本量度）；产于科伦坡丘巢（Redemann 采）。",
+    "另描述 Eutermes incola（科伦坡，Termes redemanni 巢内）、Eutermes capricornis（马达加斯加 Andrangoloaka）、Eutermes sikorae（同地，Sikora 采）及客虫 Termitochara kraatzi n. sp.。"
+   ]
+  },
+  {
+   "source_id": "S0520",
+   "title": "Wasmann, E. 1897. Termiten von Madagaskar und Ostafrika.",
+   "coverage": "结构筛查（116,961 字符；读分类学绪论与共生讨论）",
+   "facts": [
+    "讨论 Termes/Calotermes 巢中出现黑色 nasuti 的现象，认为来自与 Eutermes 的共生，并以同巢的黑色工蚁与若虫为证；指出不同种白蚁共栖并不罕见。",
+    "分类学绪论中给出多个属的 Typus 指定（如 Mirotermes 的模式种为 Mirotermes ochraceus (Burm.) 的兵蚁；另引 Termes occidentis Walker、T. flavicollis F. 等）。",
+    "另描述 Capritermes paradoxus n. sp.、Mirotermes saltans n. sp. 等。"
+   ]
+  },
+  {
+   "source_id": "S0521",
+   "title": "Rosen, K. von 1912. Neue Termiten aus der zoologischen Staatssammlung in München.",
+   "coverage": "结构筛查（23,689 字符；读首条描述与末条产地）",
+   "facts": [
+    "Calotermes (Neotermes) arthuri-muelleri n. sp.：深栗褐、有光泽，口器周围较浅，头近圆形、疏生刚毛；单眼与眼距约等于单眼直径；触角 16 节，第 1 节等于第 2、3 节之和，第 4、5 节最短，第 13–15 节仅略短于第 1 节；前胸背板远宽于头、前缘强凹、具明显纵缝；前翅径分脉 8 支，中脉基部分支间约 8 条横脉。",
+    "另描述 Termes michelli n. sp.（与 T. goliath Sj. 比较）、Eutermes ellenriederi n. sp.、Eutermes holmgreni n. sp.（利比里亚 Kap Mesurado，1908-07-02，Scherer 采，蘑菇状巢中大量有翅成虫、30 头兵蚁；正模兵蚁存慕尼黑国立动物学博物馆）。"
+   ]
+  },
+  {
+   "source_id": "S0524",
+   "title": "Holmgren, N. 1913. Wissenschaftliche Ergebnisse einer Forschungsreise nach Ostindien (Buttel-Reepen).",
+   "coverage": "结构筛查（108,732 字符；读新种名录与首条描述）",
+   "facts": [
+    "记录 Calotermes (Glyptotermes) buttel-reepeni n. sp.（1913 年已预发表）：有翅成虫近 Glyptotermes borneensis Ray，区别为暗栗褐色（后者黄至黄褐），翅长、远过腹末。",
+    "另描述 Rhinotermes (Schedorhinotermes) butteli n. sp.、Odontotermes (O.) longignathus n. sp.、O. butteli n. sp.、O. xyroximus n. sp.、Eutermes (E.) nasutus n. sp. 等。"
+   ]
+  },
+  {
+   "source_id": null,
+   "title": "Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale（意大利文，文库无 source_id）",
+   "coverage": "结构筛查（199,955 字符；读首条描述）",
+   "facts": [
+    "Cryptotermes senegalensis sp. n.：兵蚁体黄白至稻草色，前胸背板与头后部砖红，头前部渐深至黑；头长宽近等、厚，两侧向前渐窄，前缘平截、上缘中部微凹；前部略凹，触角下内突短于外突；上唇略长于宽、前部近三角形。",
+    "该条在 .sources 中无对应 id，本轮未引用，仅登记以便补录或重切。"
+   ]
+  },
+  {
+   "source_id": "S0527",
+   "title": "Neue afrikanische Termiten（Sjöstedt）所在卷",
+   "coverage": "不可读：chunk 仅含该卷目录（Inhalts-Verzeichniss），白蚁文章正文不在本 chunk",
+   "facts": [
+    "目录显示 Sjöstedt 的「Neue afrikanische Termiten (Vorläufige Mittheilung)」位于 pp. 369–383，但该页码范围的内容未出现在 part-001.txt 中。"
+   ]
+  },
+  {
+   "source_id": "S0528",
+   "title": "Termiten aus Zambesi, Rhodesia, Nyassa und Süd-Nigeria（Sjöstedt）所在卷",
+   "coverage": "不可读：chunk 为 Arkiv för Zoologi Band 8 No 1 的卷首目录与他文，白蚁文章正文不在本 chunk",
+   "facts": [
+    "卷首目次第 27 条为 Sjöstedt「Termiten aus Madagaskar」（1–19 页）、第 28 条为「Termiten aus Zambesi, Rhodesia, Nyassa und Süd-Nigeria」（1–8 页）；chunk 正文实际是 Haplocampa africana（弹尾目）等其他文章。"
+   ]
+  },
+  {
+   "source_id": "S0529",
+   "title": "Five new termites from Panama and Costa Rica（Snyder）所在卷",
+   "coverage": "不可读：chunk 为 Proc. Ent. Soc. Wash. 28(3) 的卷首与他文，Snyder 文章正文不在本 chunk",
+   "facts": [
+    "目次列 Snyder「Five New Termites from Panama and Costa Rica」于第 43 页起，但 chunk 内只有 Eulechriops gossypii（象甲）等其它文章与「Notes and News Items」。"
+   ]
+  },
+  {
+   "source_id": "S0531",
+   "title": "A collection of termites from the Philippine Islands（Oshima 1916）所在卷",
+   "coverage": "不可读：chunk 为 Philippine Journal of Science 11(6) 的目次页，Oshima 文章正文不在本 chunk",
+   "facts": [
+    "目次载 Oshima, Masamitsu「A collection of termites from the Philippine Islands」起于第 351 页（No. 6, November, 1916），附两图版；chunk 内无该页范围正文。"
+   ]
+  },
+  {
+   "source_id": "S0536",
+   "title": "Neue Termiten aus West-Afrika (Vorläufige Mittheilung)（Sjöstedt）所在卷",
+   "coverage": "不可读：chunk 为 Entomologisk Tidskrift 1896 卷的他文，白蚁文章正文不在本 chunk",
+   "facts": [
+    "全文仅 1 处提到 Isoptera（讨论昆虫目级分类时），未出现该文标题或白蚁描述。"
+   ]
+  }
+ ]
+}

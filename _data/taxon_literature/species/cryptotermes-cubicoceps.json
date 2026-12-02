@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-02",
+ "sections": [
+  {
+   "heading": "1925 年的描述",
+   "heading_en": "Description in 1925",
+   "heading_es": "Descripción en 1925",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1925）研究，方头堆砂白蚁（<i>Cryptotermes cubicoceps</i>）兵蚁头黄褐、前部黑，头面仅有 2–3 根刚毛；头短而厚、前部凹陷，额与顶之间以及额与两侧之间均有粗脊，前部有 2 对短圆突，分别位于上颚基两侧与唇基两侧；头顶前部凹、其余光滑凸起；触角黄、12 节，第 3 节短于第 4 节；眼几不可见、与头同色；上颚短而黑；前胸背板黄褐、多刚毛，前缘宽凹、侧缘圆、后缘近直；腹背板淡、多刚毛；具针突（styli）。",
+     "text_en": "According to Emerson (1925), the soldier of <i>Cryptotermes cubicoceps</i> has a yellowish-brown head that is black in front and bears only 2–3 bristles; the head is short and thick with a concave front, coarse ridges run between the frons and the vertex and between the frons and the sides, and the front bears two pairs of short rounded projections, one on either side of the base of the mandibles and one on either side of the clypeus; the vertex is concave in front and otherwise smooth and convex; the antennae are yellow with 12 segments, segment III shorter than IV; the eyes are almost invisible and concolorous with the head; the mandibles are short and black; the pronotum is yellowish brown and densely bristled, with a widely concave anterior margin, rounded sides and a nearly straight posterior margin; the abdominal tergites are pale and densely bristled; styli are present.",
+     "text_es": "Según Emerson (1925), el soldado de <i>Cryptotermes cubicoceps</i> tiene la cabeza pardo amarillenta y negra en la parte anterior, con sólo 2–3 setas; la cabeza es corta y gruesa con la parte anterior cóncava, hay crestas gruesas entre la frente y el vértice y entre la frente y los lados, y la parte anterior lleva dos pares de proyecciones cortas y redondeadas, uno a cada lado de la base de las mandíbulas y otro a cada lado del clípeo; el vértice es cóncavo delante y por lo demás liso y convexo; las antenas son amarillas con 12 segmentos, el segmento III más corto que el IV; los ojos son casi invisibles y del mismo color que la cabeza; las mandíbulas son cortas y negras; el pronoto es pardo amarillento y densamente setoso, con el margen anterior ampliamente cóncavo, los lados redondeados y el margen posterior casi recto; los terguitos abdominales son pálidos y densamente setosos; hay estilos.",
+     "src": [
+      "S0530"
+     ]
+    },
+    {
+     "text": "据同一研究，其全长为 5.88 mm；模式产地为英属圭亚那的 Kartabo，分布仅知模式产地；正模为兵蚁，描述基于单头兵蚁，采于死藤茎中。作者当时以为它属于清晰树白蚁（<i>Glyptotermes pellucidus</i>）的群体；该兵蚁的针突明显而非退化，与 Holmgren 对树白蚁亚属的描述不同，故另立为新种。",
+     "text_en": "The same study gives a total length of 5.88 mm; the type locality is Kartabo, British Guiana, and the species is known only from there; the holotype is a soldier and the description is based on a single soldier taken in a dead liana stem. The author at first took it to belong to a colony of <i>Glyptotermes pellucidus</i>; because the styli of this soldier are distinct rather than rudimentary, contrary to Holmgren's description of the subgenus, it was described as a new species.",
+     "text_es": "El mismo estudio indica una longitud total de 5,88 mm; la localidad tipo es Kartabo, Guayana Británica, y la especie sólo se conoce de allí; el holotipo es un soldado y la descripción se basa en un solo soldado recogido en un tallo de liana muerto. El autor lo atribuyó en un principio a una colonia de <i>Glyptotermes pellucidus</i>; como los estilos de este soldado son distintos y no rudimentarios, en contra de la descripción de Holmgren del subgénero, se describió como especie nueva.",
+     "src": [
+      "S0530"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0530",
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6: 291–459.",
+   "url": "https://archive.org/details/zoologica-nyzs_1925_6_4"
+  }
+ ]
+}

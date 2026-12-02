@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-02",
+ "sections": [
+  {
+   "heading": "1936 年的描述",
+   "heading_en": "Description in 1936",
+   "heading_es": "Descripción en 1936",
+   "paragraphs": [
+    {
+     "text": "根据 Light 与 Wilson（1936）研究，泰勒象白蚁（<i>Nasutitermes taylori</i>）有翅成虫头暗褐，后唇基与上唇浅褐，触角褐，前胸背板暗褐，中胸背板深象牙褐，背板极暗烟褐，翅膜暗褐并自翅鳞至翅后 1/3 有透明带，径分脉深褐；头较小，头连眼宽 1.33 mm、眼径 0.36 mm、单眼 0.14×0.12 mm、单眼与眼距 0.09 mm。量度为全长 13.06 mm、前翅 11.04×2.94 mm、头长 1.51 mm、前胸背板 0.69×1.12 mm。",
+     "text_en": "According to Light and Wilson (1936), the alate of <i>Nasutitermes taylori</i> has a dark brown head, pale brown postclypeus and labrum, brown antennae, a dark brown pronotum, a deep ivory-brown mesonotum, very dark smoky-brown tergites, and a dark brown wing membrane with a clear band from the wing scale to one-third of the wing length and a dark brown radial sector; the head is small, 1.33 mm wide including the eyes, with an eye diameter of 0.36 mm, an ocellus of 0.14 × 0.12 mm and an ocellus-eye distance of 0.09 mm. Measurements are: total length 13.06 mm, forewing 11.04 × 2.94 mm, head length 1.51 mm and pronotum 0.69 × 1.12 mm.",
+     "text_es": "Según Light y Wilson (1936), el alado de <i>Nasutitermes taylori</i> tiene la cabeza pardo oscura, el posclípeo y el labro pardo claro, las antenas pardas, el pronoto pardo oscuro, el mesonoto pardo marfil profundo, los terguitos pardo ahumado muy oscuro y la membrana alar pardo oscura con una banda transparente desde la escama alar hasta un tercio de la longitud del ala y un sector radial pardo oscuro; la cabeza es pequeña, de 1,33 mm de anchura con los ojos, con un diámetro ocular de 0,36 mm, un ocelo de 0,14 × 0,12 mm y una distancia ocelo-ojo de 0,09 mm. Las medidas son: longitud total 13,06 mm, ala anterior 11,04 × 2,94 mm, longitud de la cabeza 1,51 mm y pronoto 0,69 × 1,12 mm.",
+     "src": [
+      "S0537"
+     ]
+    },
+    {
+     "text": "据同一研究，其兵蚁头浅烟黄褐、后部更浅，吻红色而基部较深，背板褐、骨化强，吻瘤明显、缢缩明显，头疏被细白毛；触角 12 或 13 节，13 节时第 2 与第 4 节最短、第 3 节为第 4 节的 2 倍；头连吻长 1.62 mm、头长 0.96 mm、吻长 0.66 mm、头宽 0.91 mm、前胫长 0.84 mm。该种 2 群由 E. H. Taylor 分别采于棉兰老岛 Cotabato 外海的 Tatayan 岛与 Caldera 附近，4 月初的一群含大量已着色成蚁；与栗色象白蚁（<i>Nasutitermes castaneus</i>）相比头更大、吻相对更短、前胸背板骨化较弱。",
+     "text_en": "The same study records the soldier with a pale smoky yellowish-brown head that is paler behind, a red rostrum darker at the base, brown and strongly sclerotized tergites, a conspicuous rostral hump and constriction, and sparse fine whitish hairs on the head; the antennae have 12 or 13 segments, and with 13 segments II and IV are the shortest and III is twice as long as IV; head plus rostrum 1.62 mm, head 0.96 mm, rostrum 0.66 mm, head width 0.91 mm and fore tibia 0.84 mm. Two colonies were collected by E. H. Taylor at Tatayan Island off Cotabato, Mindanao, and near Caldera, and the early-April colony contained numerous fully pigmented alates; compared with <i>Nasutitermes castaneus</i>, the head is larger, the rostrum relatively shorter and the pronotum less strongly sclerotized.",
+     "text_es": "El mismo estudio registra el soldado con la cabeza pardo amarillento ahumado claro, más pálida en la parte posterior, el rostro rojo y más oscuro en la base, los terguitos pardos y fuertemente esclerotizados, una joroba rostral y una constricción conspicuas, y escasos pelos finos blanquecinos en la cabeza; las antenas tienen 12 o 13 segmentos, y con 13 segmentos el II y el IV son los más cortos y el III es el doble de largo que el IV; cabeza más rostro 1,62 mm, cabeza 0,96 mm, rostro 0,66 mm, anchura de la cabeza 0,91 mm y tibia anterior 0,84 mm. Dos colonias fueron recolectadas por E. H. Taylor en la isla de Tatayan, frente a Cotabato, Mindanao, y cerca de Caldera, y la colonia de principios de abril contenía numerosos alados completamente pigmentados; en comparación con <i>Nasutitermes castaneus</i>, la cabeza es mayor, el rostro relativamente más corto y el pronoto está menos esclerotizado.",
+     "src": [
+      "S0537"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0537",
+   "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
+   "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
+  }
+ ]
+}

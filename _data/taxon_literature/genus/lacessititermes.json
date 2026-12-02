@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-02",
  "sections": [
   {
    "heading": "分类与分布",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1936 年菲律宾的属征与两种",
+   "heading_en": "Philippine genus characters and two species in 1936",
+   "heading_es": "Caracteres del género y dos especies en Filipinas en 1936",
+   "paragraphs": [
+    {
+     "text": "根据 Light 与 Wilson（1936）研究，怒白蚁属（<i>Lacessititermes</i>）的有翅成虫头连眼宽大于 1.70 mm、前胸背板深色、触角第 3 节约为第 2 节的 1.5 倍、翅膜褐色；兵蚁吻长而基部较粗、触角第 3 节短于第 4 节、后足极长、可伸过腹末。该研究在菲律宾记录该属 2 种：巴拉望怒白蚁（<i>Lacessititermes palawanensis</i>）与 1934 年采于 Dinagat 岛的霍姆格伦怒白蚁（<i>Lacessititermes holmgreni</i>）。",
+     "text_en": "According to Light and Wilson (1936), the alate of <i>Lacessititermes</i> has a head more than 1.70 mm wide including the eyes, a dark pronotum, antennal segment III about 1.5 times as long as segment II and a brown wing membrane; the soldier has a long rostrum that is relatively thick at the base, antennal segment III shorter than segment IV, and very long hind legs that extend beyond the end of the abdomen. The study records two species of the genus in the Philippines: <i>Lacessititermes palawanensis</i> and <i>Lacessititermes holmgreni</i>, collected on Dinagat Island in 1934.",
+     "text_es": "Según Light y Wilson (1936), el alado de <i>Lacessititermes</i> tiene la cabeza con los ojos de más de 1,70 mm de anchura, el pronoto oscuro, el segmento antenal III unas 1,5 veces más largo que el II y la membrana alar parda; el soldado tiene el rostro largo y relativamente grueso en la base, el segmento antenal III más corto que el IV y las patas posteriores muy largas, que sobrepasan el extremo del abdomen. El estudio registra dos especies del género en Filipinas: <i>Lacessititermes palawanensis</i> y <i>Lacessititermes holmgreni</i>, recolectada en la isla de Dinagat en 1934.",
+     "src": [
+      "S0537"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0537",
+   "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
+   "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
   }
  ]
 }
