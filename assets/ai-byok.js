@@ -855,7 +855,6 @@
 
   async function ask(q) {
     if (busy || asking) return;
-    if (!cfg) { toggleSettings(true); openDialog(); return; }
     asking = true;
     try {
     addMessage('user', q);
@@ -873,6 +872,9 @@
       scrollThread();
       return;
     }
+
+    // 站内直答不需要模型，也就不需要 Key；只有要走模型时才要求配置。
+    if (!cfg) { toggleSettings(true); openDialog(); return; }
 
     setStatus(T.searching);
     var passages;
