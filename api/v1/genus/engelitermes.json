@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/engelitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "engelitermes",
+   "latin": "Engelitermes",
+   "zh": "恩格尔白蚁属"
+  },
+  "subfamily": {
+   "id": "engelitermitinae",
+   "latin": "Engelitermitinae",
+   "zh": "恩格尔白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Engelitermes",
+ "members": [
+  {
+   "authorship": "Romero-Arias, Roisin & Scheffrahn, 2023",
+   "distribution": {
+    "en": "Cameroon",
+    "es": "Camerún",
+    "zh": "喀麦隆"
+   },
+   "latin": "Engelitermes zambo",
+   "pageUrl": "https://termite-extant-isoptera.org/species/engelitermes-zambo/",
+   "rank": "species",
+   "slug": "engelitermes-zambo",
+   "zh": "赞博恩格尔白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/engelitermes/",
+ "slug": "engelitermes",
+ "version": "2026.11.21",
+ "zh": "恩格尔白蚁属"
+}

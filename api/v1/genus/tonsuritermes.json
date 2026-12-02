@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/tonsuritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "tonsuritermes",
+   "latin": "Tonsuritermes",
+   "zh": "奇囟白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Tonsuritermes",
+ "members": [
+  {
+   "authorship": "Constantini & Cancello, 2018",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Tonsuritermes mathewsi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tonsuritermes-mathewsi/",
+   "rank": "species",
+   "slug": "tonsuritermes-mathewsi",
+   "zh": "马修斯奇囟白蚁"
+  },
+  {
+   "authorship": "Constantini & Cancello, 2018",
+   "distribution": {
+    "en": "South America, Brazil, Colombia, French Guiana, Paraguay, Peru",
+    "es": "Sudamérica, Brasil, Colombia, Guayana Francesa, Paraguay, Perú",
+    "zh": "南美洲、巴西、哥伦比亚、法属圭亚那、巴拉圭、秘鲁"
+   },
+   "latin": "Tonsuritermes tucki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tonsuritermes-tucki/",
+   "rank": "species",
+   "slug": "tonsuritermes-tucki",
+   "zh": "塔克奇囟白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/tonsuritermes/",
+ "slug": "tonsuritermes",
+ "version": "2026.11.21",
+ "zh": "奇囟白蚁属"
+}

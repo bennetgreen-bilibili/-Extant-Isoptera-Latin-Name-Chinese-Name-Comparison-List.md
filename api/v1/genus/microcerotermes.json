@@ -1,0 +1,2017 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/microcerotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "microcerotermes",
+   "latin": "Microcerotermes",
+   "zh": "锯白蚁属"
+  },
+  "subfamily": {
+   "id": "microcerotermitinae",
+   "latin": "Microcerotermitinae",
+   "zh": "锯白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 148,
+  "subspecies": 7
+ },
+ "latin": "Microcerotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Sierra Leone",
+    "es": "Sierra Leona",
+    "zh": "塞拉利昂"
+   },
+   "latin": "Microcerotermes acerbus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-acerbus/",
+   "rank": "species",
+   "slug": "microcerotermes-acerbus",
+   "zh": "粗鲁锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microcerotermes algoasinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-algoasinensis/",
+   "rank": "species",
+   "slug": "microcerotermes-algoasinensis",
+   "zh": "阿尔哥亚湾锯白蚁"
+  },
+  {
+   "authorship": "Kemner, 1931",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia",
+    "es": "Sudeste asiático, Indonesia",
+    "zh": "东南亚、印度尼西亚"
+   },
+   "latin": "Microcerotermes amboinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-amboinensis/",
+   "rank": "species",
+   "slug": "microcerotermes-amboinensis",
+   "zh": "安汶锯白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1923",
+   "distribution": {
+    "en": "Southeast Asia, Thailand, India, Malaysia, Myanmar",
+    "es": "Sudeste asiático, Tailandia, India, Malasia, Myanmar",
+    "zh": "东南亚、泰国、印度、马来西亚、缅甸"
+   },
+   "latin": "Microcerotermes annandalei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-annandalei/",
+   "rank": "species",
+   "slug": "microcerotermes-annandalei",
+   "zh": "安嫩代尔锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microcerotermes apricitatis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-apricitatis/",
+   "rank": "species",
+   "slug": "microcerotermes-apricitatis",
+   "zh": "阳光锯白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Neotropics, Panama, Colombia, Brazil, French Guiana, Bolivia, Cayman Islands, Guyana, Haiti, Honduras, Nicaragua, Peru, Puerto Rico, Suriname, Trinidad and Tobago, Venezuela",
+    "es": "Neotrópico, Panamá, Colombia, Brasil, Guayana Francesa, Bolivia, Islas Caimán, Guyana, Haití, Honduras, Nicaragua, Perú, Puerto Rico, Surinam, Trinidad y Tobago, Venezuela",
+    "zh": "新热带界、巴拿马、哥伦比亚、巴西、法属圭亚那、玻利维亚、开曼群岛、圭亚那、海地、洪都拉斯、尼加拉瓜、秘鲁、波多黎各、苏里南、特立尼达和多巴哥、委内瑞拉"
+   },
+   "latin": "Microcerotermes arboreus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-arboreus/",
+   "rank": "species",
+   "slug": "microcerotermes-arboreus",
+   "zh": "树栖锯白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1955",
+   "distribution": {
+    "en": "South Asia, Pakistan, India",
+    "es": "Asia meridional, Pakistán, India",
+    "zh": "南亚、巴基斯坦、印度"
+   },
+   "latin": "Microcerotermes baluchistanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-baluchistanicus/",
+   "rank": "species",
+   "slug": "microcerotermes-baluchistanicus",
+   "zh": "俾路支锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microcerotermes barbertoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-barbertoni/",
+   "rank": "species",
+   "slug": "microcerotermes-barbertoni",
+   "zh": "巴伯顿锯白蚁"
+  },
+  {
+   "authorship": "Snyder, 1933",
+   "distribution": {
+    "en": "South Asia, India, Bangladesh, Bhutan, Pakistan",
+    "es": "Asia meridional, India, Bangladés, Bután, Pakistán",
+    "zh": "南亚、印度、孟加拉国、不丹、巴基斯坦"
+   },
+   "latin": "Microcerotermes beesoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-beesoni/",
+   "rank": "species",
+   "slug": "microcerotermes-beesoni",
+   "zh": "比森锯白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1913",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Côte d'Ivoire",
+    "es": "República Democrática del Congo, Costa de Marfil",
+    "zh": "刚果民主共和国、科特迪瓦"
+   },
+   "latin": "Microcerotermes bequaertianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-bequaertianus/",
+   "rank": "species",
+   "slug": "microcerotermes-bequaertianus",
+   "zh": "贝奎特锯白蚁"
+  },
+  {
+   "authorship": "Desneux, 1905",
+   "distribution": {
+    "en": "South Asia, Oceania, Australia, Papua New Guinea, India, Indonesia, Samoa, Solomon Islands, Tonga",
+    "es": "Asia meridional, Oceanía, Australia, Papúa Nueva Guinea, India, Indonesia, Samoa, Islas Salomón, Tonga",
+    "zh": "南亚、大洋洲、澳大利亚、巴布亚新几内亚、印度、印度尼西亚、萨摩亚、所罗门群岛、汤加"
+   },
+   "latin": "Microcerotermes biroi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-biroi/",
+   "rank": "species",
+   "slug": "microcerotermes-biroi",
+   "zh": "比罗锯白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1994",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Microcerotermes biswanathae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-biswanathae/",
+   "rank": "species",
+   "slug": "microcerotermes-biswanathae",
+   "zh": "比斯瓦那塔锯白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes boreus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-boreus/",
+   "rank": "species",
+   "slug": "microcerotermes-boreus",
+   "zh": "北部锯白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 2000",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Microcerotermes bouilloni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-bouilloni/",
+   "rank": "species",
+   "slug": "microcerotermes-bouilloni",
+   "zh": "布永锯白蚁"
+  },
+  {
+   "authorship": "Desneux, 1904",
+   "distribution": {
+    "en": "Neotropics, Brazil, Colombia, Mexico",
+    "es": "Neotrópico, Brasil, Colombia, México",
+    "zh": "新热带界、巴西、哥伦比亚、墨西哥"
+   },
+   "latin": "Microcerotermes bouvieri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-bouvieri/",
+   "rank": "species",
+   "slug": "microcerotermes-bouvieri",
+   "zh": "布维尔锯白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Old World tropics, Burkina Faso, Indonesia, Guinea, South Africa, Tanzania, Zambia, Zimbabwe",
+    "es": "trópicos del Viejo Mundo, Burkina Faso, Indonesia, Guinea, Sudáfrica, Tanzania, Zambia, Zimbabue",
+    "zh": "旧热带界、布基纳法索、印度尼西亚、几内亚、南非、坦桑尼亚、赞比亚、津巴布韦"
+   },
+   "latin": "Microcerotermes brachygnathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-brachygnathus/",
+   "rank": "species",
+   "slug": "microcerotermes-brachygnathus",
+   "zh": "短颚锯白蚁"
+  },
+  {
+   "authorship": "Desneux, 1905",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Microcerotermes brevior",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-brevior/",
+   "rank": "species",
+   "slug": "microcerotermes-brevior",
+   "zh": "狭小锯白蚁"
+  },
+  {
+   "authorship": "Chhotani & Bose, 1979",
+   "distribution": {
+    "en": "Middle East, Saudi Arabia, Iran, Yemen",
+    "es": "Oriente Medio, Arabia Saudita, Irán, Yemen",
+    "zh": "中东、沙特阿拉伯、伊朗、也门"
+   },
+   "latin": "Microcerotermes buettikeri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-buettikeri/",
+   "rank": "species",
+   "slug": "microcerotermes-buettikeri",
+   "zh": "比特铁克锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "South Asia, Sri Lanka",
+    "es": "Asia meridional, Sri Lanka",
+    "zh": "南亚、斯里兰卡"
+   },
+   "latin": "Microcerotermes bugnioni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-bugnioni/",
+   "rank": "species",
+   "slug": "microcerotermes-bugnioni",
+   "zh": "布格尼恩锯白蚁"
+  },
+  {
+   "authorship": "Eggleton, 2003",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microcerotermes cachani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-cachani/",
+   "rank": "species",
+   "slug": "microcerotermes-cachani",
+   "zh": "卡占锯白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "South Asia, India, Malaysia",
+    "es": "Asia meridional, India, Malasia",
+    "zh": "南亚、印度、马来西亚"
+   },
+   "latin": "Microcerotermes cameroni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-cameroni/",
+   "rank": "species",
+   "slug": "microcerotermes-cameroni",
+   "zh": "卡梅伦锯白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes cavus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-cavus/",
+   "rank": "species",
+   "slug": "microcerotermes-cavus",
+   "zh": "凿洞锯白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia",
+    "es": "Sudeste asiático, Indonesia",
+    "zh": "东南亚、印度尼西亚"
+   },
+   "latin": "Microcerotermes celebensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-celebensis/",
+   "rank": "species",
+   "slug": "microcerotermes-celebensis",
+   "zh": "西里伯斯锯白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "South Asia, Pakistan, Iran",
+    "es": "Asia meridional, Pakistán, Irán",
+    "zh": "南亚、巴基斯坦、伊朗"
+   },
+   "latin": "Microcerotermes chaudhryi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-chaudhryi/",
+   "rank": "species",
+   "slug": "microcerotermes-chaudhryi",
+   "zh": "乔德里锯白蚁"
+  },
+  {
+   "authorship": "Ghayourfar, 1998",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Microcerotermes chhotanii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-chhotanii/",
+   "rank": "species",
+   "slug": "microcerotermes-chhotanii",
+   "zh": "乔塔里锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "Old World tropics, West Africa, southern Africa",
+    "es": "trópicos del Viejo Mundo, África occidental, África austral",
+    "zh": "旧热带界、西非、非洲南部"
+   },
+   "latin": "Microcerotermes choanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-choanensis/",
+   "rank": "species",
+   "slug": "microcerotermes-choanensis",
+   "zh": "乔安锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes collinsi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-collinsi/",
+   "rank": "species",
+   "slug": "microcerotermes-collinsi",
+   "zh": "柯林斯锯白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "Southeast Asia, Philippines, Thailand, Myanmar, Singapore, Bangladesh, China, India, Malaysia, Vietnam",
+    "es": "Sudeste asiático, Filipinas, Tailandia, Myanmar, Singapur, Bangladés, China, India, Malasia, Vietnam",
+    "zh": "东南亚、菲律宾、泰国、缅甸、新加坡、孟加拉国、中国、印度、马来西亚、越南"
+   },
+   "latin": "Microcerotermes crassus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-crassus/",
+   "rank": "species",
+   "slug": "microcerotermes-crassus",
+   "zh": "大锯白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 2000",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Microcerotermes cupreiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-cupreiceps/",
+   "rank": "species",
+   "slug": "microcerotermes-cupreiceps",
+   "zh": "铜头锯白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Microcerotermes cylindriceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-cylindriceps/",
+   "rank": "species",
+   "slug": "microcerotermes-cylindriceps",
+   "zh": "筒头锯白蚁"
+  },
+  {
+   "authorship": "Roonwal & Maiti, 1966",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Microcerotermes dammermani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-dammermani/",
+   "rank": "species",
+   "slug": "microcerotermes-dammermani",
+   "zh": "达梅尔曼锯白蚁"
+  },
+  {
+   "authorship": "Roonwal & Bose, 1970",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Microcerotermes danieli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-danieli/",
+   "rank": "species",
+   "slug": "microcerotermes-danieli",
+   "zh": "丹尼尔锯白蚁"
+  },
+  {
+   "authorship": "Ghayourfar, 2005",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Microcerotermes dashlibronensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-dashlibronensis/",
+   "rank": "species",
+   "slug": "microcerotermes-dashlibronensis",
+   "zh": "达什利布龙锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microcerotermes debilicornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-debilicornis/",
+   "rank": "species",
+   "slug": "microcerotermes-debilicornis",
+   "zh": "软角锯白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia",
+    "es": "Sudeste asiático, Indonesia",
+    "zh": "东南亚、印度尼西亚"
+   },
+   "latin": "Microcerotermes depokensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-depokensis/",
+   "rank": "species",
+   "slug": "microcerotermes-depokensis",
+   "zh": "德波锯白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Malaysia, Philippines, Thailand",
+    "es": "Sudeste asiático, Indonesia, Malasia, Filipinas, Tailandia",
+    "zh": "东南亚、印度尼西亚、马来西亚、菲律宾、泰国"
+   },
+   "latin": "Microcerotermes distans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-distans/",
+   "rank": "species",
+   "slug": "microcerotermes-distans",
+   "zh": "遥远锯白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1909",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes distinctus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-distinctus/",
+   "rank": "species",
+   "slug": "microcerotermes-distinctus",
+   "zh": "易识锯白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1920",
+   "distribution": {
+    "en": "Middle East, Iraq, Iran, Saudi Arabia, Oman, Kuwait, Yemen",
+    "es": "Oriente Medio, Irak, Irán, Arabia Saudita, Omán, Kuwait, Yemen",
+    "zh": "中东、伊拉克、伊朗、沙特阿拉伯、阿曼、科威特、也门"
+   },
+   "latin": "Microcerotermes diversus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-diversus/",
+   "rank": "species",
+   "slug": "microcerotermes-diversus",
+   "zh": "不同锯白蚁"
+  },
+  {
+   "authorship": "Gao & Lam, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Microcerotermes dolichocephalicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-dolichocephalicus/",
+   "rank": "species",
+   "slug": "microcerotermes-dolichocephalicus",
+   "zh": "长头锯白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Cameroon, Democratic Republic of the Congo, Guinea-Bissau, Nigeria, São Tomé and Príncipe, Sierra Leone",
+    "es": "África occidental, Costa de Marfil, Camerún, República Democrática del Congo, Guinea-Bisáu, Nigeria, Santo Tomé y Príncipe, Sierra Leona",
+    "zh": "西非、科特迪瓦、喀麦隆、刚果民主共和国、几内亚比绍、尼日利亚、圣多美和普林西比、塞拉利昂"
+   },
+   "latin": "Microcerotermes dolichognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-dolichognathus/",
+   "rank": "species",
+   "slug": "microcerotermes-dolichognathus",
+   "zh": "狭颚锯白蚁"
+  },
+  {
+   "authorship": "Thakur, 1989",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Microcerotermes dumasensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-dumasensis/",
+   "rank": "species",
+   "slug": "microcerotermes-dumasensis",
+   "zh": "杜马斯锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes dumisae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-dumisae/",
+   "rank": "species",
+   "slug": "microcerotermes-dumisae",
+   "zh": "杜米萨锯白蚁"
+  },
+  {
+   "authorship": "Desneux, 1904",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Malaysia",
+    "es": "Sudeste asiático, Indonesia, Malasia",
+    "zh": "东南亚、印度尼西亚、马来西亚"
+   },
+   "latin": "Microcerotermes duplex",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-duplex/",
+   "rank": "species",
+   "slug": "microcerotermes-duplex",
+   "zh": "含糊锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microcerotermes durbanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-durbanensis/",
+   "rank": "species",
+   "slug": "microcerotermes-durbanensis",
+   "zh": "德班锯白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1911",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Liberia, Angola, Cameroon, Democratic Republic of the Congo, Ghana, Nigeria, Tanzania, Uganda",
+    "es": "África occidental, Costa de Marfil, Liberia, Angola, Camerún, República Democrática del Congo, Ghana, Nigeria, Tanzania, Uganda",
+    "zh": "西非、科特迪瓦、利比里亚、安哥拉、喀麦隆、刚果民主共和国、加纳、尼日利亚、坦桑尼亚、乌干达"
+   },
+   "latin": "Microcerotermes edentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-edentatus/",
+   "rank": "species",
+   "slug": "microcerotermes-edentatus",
+   "zh": "缺齿锯白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Microcerotermes elegans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-elegans/",
+   "rank": "species",
+   "slug": "microcerotermes-elegans",
+   "zh": "苗条锯白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1911",
+   "distribution": {
+    "en": "Egypt, Sinai, Tunisia",
+    "es": "Egipto, Sinaí, Túnez",
+    "zh": "埃及、西奈、突尼斯"
+   },
+   "latin": "Microcerotermes eugnathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-eugnathus/",
+   "rank": "species",
+   "slug": "microcerotermes-eugnathus",
+   "zh": "真颚锯白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Neotropics, Costa Rica, Brazil, Colombia, Venezuela, French Guiana, Guatemala, Nicaragua, Panama, Paraguay, Peru, Trinidad and Tobago",
+    "es": "Neotrópico, Costa Rica, Brasil, Colombia, Venezuela, Guayana Francesa, Guatemala, Nicaragua, Panamá, Paraguay, Perú, Trinidad y Tobago",
+    "zh": "新热带界、哥斯达黎加、巴西、哥伦比亚、委内瑞拉、法属圭亚那、危地马拉、尼加拉瓜、巴拿马、巴拉圭、秘鲁、特立尼达和多巴哥"
+   },
+   "latin": "Microcerotermes exiguus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-exiguus/",
+   "rank": "species",
+   "slug": "microcerotermes-exiguus",
+   "zh": "微小锯白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Microcerotermes fletcheri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-fletcheri/",
+   "rank": "species",
+   "slug": "microcerotermes-fletcheri",
+   "zh": "弗莱彻锯白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 2000",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Microcerotermes flyensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-flyensis/",
+   "rank": "species",
+   "slug": "microcerotermes-flyensis",
+   "zh": "弗莱锯白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1896",
+   "latin": "Microcerotermes fuscotibialis fuscotibialis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-fuscotibialis-fuscotibialis/",
+   "rank": "subspecies",
+   "slug": "microcerotermes-fuscotibialis-fuscotibialis",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Rosen, 1912",
+   "latin": "Microcerotermes fuscotibialis libericus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-fuscotibialis-libericus/",
+   "rank": "subspecies",
+   "slug": "microcerotermes-fuscotibialis-libericus",
+   "zh": "利比里亚亚种"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "latin": "Microcerotermes fuscotibialis validior",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-fuscotibialis-validior/",
+   "rank": "subspecies",
+   "slug": "microcerotermes-fuscotibialis-validior",
+   "zh": "较壮亚种"
+  },
+  {
+   "authorship": "Sjöstedt, 1896",
+   "distribution": {
+    "en": "Old World tropics, West Africa, Central Africa",
+    "es": "trópicos del Viejo Mundo, África occidental, África central",
+    "zh": "旧热带界、西非、中非"
+   },
+   "latin": "Microcerotermes fuscotibialis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-fuscotibialis/",
+   "rank": "species",
+   "slug": "microcerotermes-fuscotibialis",
+   "zh": "棕胫锯白蚁"
+  },
+  {
+   "authorship": "Weidner, 1955",
+   "distribution": {
+    "en": "South Asia, Middle East, Afghanistan, Iran",
+    "es": "Asia meridional, Oriente Medio, Afganistán, Irán",
+    "zh": "南亚、中东、阿富汗、伊朗"
+   },
+   "latin": "Microcerotermes gabrielis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-gabrielis/",
+   "rank": "species",
+   "slug": "microcerotermes-gabrielis",
+   "zh": "加布里埃利斯锯白蚁"
+  },
+  {
+   "authorship": "Bose, 1984",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Microcerotermes ganeshi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-ganeshi/",
+   "rank": "species",
+   "slug": "microcerotermes-ganeshi",
+   "zh": "加内什锯白蚁"
+  },
+  {
+   "authorship": "Light, 1933",
+   "distribution": {
+    "en": "Neotropics, Mexico, Costa Rica, Guatemala, Honduras, Nicaragua",
+    "es": "Neotrópico, México, Costa Rica, Guatemala, Honduras, Nicaragua",
+    "zh": "新热带界、墨西哥、哥斯达黎加、危地马拉、洪都拉斯、尼加拉瓜"
+   },
+   "latin": "Microcerotermes gracilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-gracilis/",
+   "rank": "species",
+   "slug": "microcerotermes-gracilis",
+   "zh": "细瘦锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "South Asia, Sri Lanka",
+    "es": "Asia meridional, Sri Lanka",
+    "zh": "南亚、斯里兰卡"
+   },
+   "latin": "Microcerotermes greeni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-greeni/",
+   "rank": "species",
+   "slug": "microcerotermes-greeni",
+   "zh": "格林锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "southern Africa, South Africa, Democratic Republic of the Congo",
+    "es": "África austral, Sudáfrica, República Democrática del Congo",
+    "zh": "非洲南部、南非、刚果民主共和国"
+   },
+   "latin": "Microcerotermes hamatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-hamatus/",
+   "rank": "species",
+   "slug": "microcerotermes-hamatus",
+   "zh": "具钩锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Microcerotermes havilandi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-havilandi/",
+   "rank": "species",
+   "slug": "microcerotermes-havilandi",
+   "zh": "哈维兰锯白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "South Asia, India, Sri Lanka, Pakistan",
+    "es": "Asia meridional, India, Sri Lanka, Pakistán",
+    "zh": "南亚、印度、斯里兰卡、巴基斯坦"
+   },
+   "latin": "Microcerotermes heimi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-heimi/",
+   "rank": "species",
+   "slug": "microcerotermes-heimi",
+   "zh": "埃姆锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes hypaenicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-hypaenicus/",
+   "rank": "species",
+   "slug": "microcerotermes-hypaenicus",
+   "zh": "海帕恩锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes ilalazonatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-ilalazonatus/",
+   "rank": "species",
+   "slug": "microcerotermes-ilalazonatus",
+   "zh": "伊拉拉佐纳图斯锯白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes implacidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-implacidus/",
+   "rank": "species",
+   "slug": "microcerotermes-implacidus",
+   "zh": "易动锯白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Neotropics, Brazil, French Guiana, Trinidad and Tobago, Venezuela",
+    "es": "Neotrópico, Brasil, Guayana Francesa, Trinidad y Tobago, Venezuela",
+    "zh": "新热带界、巴西、法属圭亚那、特立尼达和多巴哥、委内瑞拉"
+   },
+   "latin": "Microcerotermes indistinctus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-indistinctus/",
+   "rank": "species",
+   "slug": "microcerotermes-indistinctus",
+   "zh": "模糊锯白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1994",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Microcerotermes insularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-insularis/",
+   "rank": "species",
+   "slug": "microcerotermes-insularis",
+   "zh": "岛屿锯白蚁"
+  },
+  {
+   "authorship": "Chhotani, 1997",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Microcerotermes kudremukhae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-kudremukhae/",
+   "rank": "species",
+   "slug": "microcerotermes-kudremukhae",
+   "zh": "库德雷穆克锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microcerotermes kwazulu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-kwazulu/",
+   "rank": "species",
+   "slug": "microcerotermes-kwazulu",
+   "zh": "夸祖鲁锯白蚁"
+  },
+  {
+   "authorship": "Sen-Sarma & Thakur, 1975",
+   "latin": "Microcerotermes labioangulatus labioangulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-labioangulatus-labioangulatus/",
+   "rank": "subspecies",
+   "slug": "microcerotermes-labioangulatus-labioangulatus",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Das & Choudhury, 2020",
+   "latin": "Microcerotermes labioangulatus wahkdaitensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-labioangulatus-wahkdaitensis/",
+   "rank": "subspecies",
+   "slug": "microcerotermes-labioangulatus-wahkdaitensis",
+   "zh": "瓦克代特亚种"
+  },
+  {
+   "authorship": "Sen-Sarma & Thakur, 1975",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Microcerotermes labioangulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-labioangulatus/",
+   "rank": "species",
+   "slug": "microcerotermes-labioangulatus",
+   "zh": "角唇锯白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "South Asia, Pakistan, India",
+    "es": "Asia meridional, Pakistán, India",
+    "zh": "南亚、巴基斯坦、印度"
+   },
+   "latin": "Microcerotermes lahorensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-lahorensis/",
+   "rank": "species",
+   "slug": "microcerotermes-lahorensis",
+   "zh": "拉合尔锯白蚁"
+  },
+  {
+   "authorship": "Walker, 1853",
+   "distribution": {
+    "en": "Central Africa, Cameroon, Sierra Leone",
+    "es": "África central, Camerún, Sierra Leona",
+    "zh": "中非、喀麦隆、塞拉利昂"
+   },
+   "latin": "Microcerotermes lateralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-lateralis/",
+   "rank": "species",
+   "slug": "microcerotermes-lateralis",
+   "zh": "侧移锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microcerotermes laticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-laticeps/",
+   "rank": "species",
+   "slug": "microcerotermes-laticeps",
+   "zh": "宽头锯白蚁"
+  },
+  {
+   "authorship": "Roonwal & Bose, 1964",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Microcerotermes laxmi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-laxmi/",
+   "rank": "species",
+   "slug": "microcerotermes-laxmi",
+   "zh": "拉克西米锯白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes leai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-leai/",
+   "rank": "species",
+   "slug": "microcerotermes-leai",
+   "zh": "莉锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes limpopoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-limpopoensis/",
+   "rank": "species",
+   "slug": "microcerotermes-limpopoensis",
+   "zh": "林波波锯白蚁"
+  },
+  {
+   "authorship": "Cachan, 1949",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microcerotermes longiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-longiceps/",
+   "rank": "species",
+   "slug": "microcerotermes-longiceps",
+   "zh": "头长锯白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1955",
+   "distribution": {
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "zh": "巴基斯坦"
+   },
+   "latin": "Microcerotermes longignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-longignathus/",
+   "rank": "species",
+   "slug": "microcerotermes-longignathus",
+   "zh": "长颚锯白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Microcerotermes longimalatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-longimalatus/",
+   "rank": "species",
+   "slug": "microcerotermes-longimalatus",
+   "zh": "长腭锯白蚁"
+  },
+  {
+   "authorship": "Oshima, 1914",
+   "distribution": {
+    "en": "Southeast Asia, Philippines",
+    "es": "Sudeste asiático, Filipinas",
+    "zh": "东南亚、菲律宾"
+   },
+   "latin": "Microcerotermes losbanosensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-losbanosensis/",
+   "rank": "species",
+   "slug": "microcerotermes-losbanosensis",
+   "zh": "洛斯巴尼奥斯锯白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 2000",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Microcerotermes luluai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-luluai/",
+   "rank": "species",
+   "slug": "microcerotermes-luluai",
+   "zh": "卢路亚锯白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Microcerotermes macacoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-macacoensis/",
+   "rank": "species",
+   "slug": "microcerotermes-macacoensis",
+   "zh": "马卡古锯白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia",
+    "es": "Sudeste asiático, Indonesia",
+    "zh": "东南亚、印度尼西亚"
+   },
+   "latin": "Microcerotermes madurae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-madurae/",
+   "rank": "species",
+   "slug": "microcerotermes-madurae",
+   "zh": "马都拉锯白蚁"
+  },
+  {
+   "authorship": "Cachan, 1951",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microcerotermes major",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-major/",
+   "rank": "species",
+   "slug": "microcerotermes-major",
+   "zh": "大型锯白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "zh": "巴基斯坦"
+   },
+   "latin": "Microcerotermes maliki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-maliki/",
+   "rank": "species",
+   "slug": "microcerotermes-maliki",
+   "zh": "马利克锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes malmesburyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-malmesburyi/",
+   "rank": "species",
+   "slug": "microcerotermes-malmesburyi",
+   "zh": "马姆斯伯里锯白蚁"
+  },
+  {
+   "authorship": "Cachan, 1951",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microcerotermes mandibularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-mandibularis/",
+   "rank": "species",
+   "slug": "microcerotermes-mandibularis",
+   "zh": "具颚锯白蚁"
+  },
+  {
+   "authorship": "Sen-Sarma, 1966",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Microcerotermes manjikuli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-manjikuli/",
+   "rank": "species",
+   "slug": "microcerotermes-manjikuli",
+   "zh": "曼志库尔锯白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1984",
+   "distribution": {
+    "en": "Hainan (Wanning, Ledong)",
+    "es": "Hainan (Wanning, Ledong)",
+    "zh": "海南（万宁、乐东）"
+   },
+   "latin": "Microcerotermes marilimbus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-marilimbus/",
+   "rank": "species",
+   "slug": "microcerotermes-marilimbus",
+   "zh": "海角锯白蚁"
+  },
+  {
+   "authorship": "Harris, 1954",
+   "distribution": {
+    "en": "Kenya, Tanzania",
+    "es": "Kenia, Tanzania",
+    "zh": "肯尼亚、坦桑尼亚"
+   },
+   "latin": "Microcerotermes masaiaticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-masaiaticus/",
+   "rank": "species",
+   "slug": "microcerotermes-masaiaticus",
+   "zh": "马赛亚特锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "India, Sri Lanka",
+    "es": "India, Sri Lanka",
+    "zh": "印度、斯里兰卡"
+   },
+   "latin": "Microcerotermes minor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-minor/",
+   "rank": "species",
+   "slug": "microcerotermes-minor",
+   "zh": "小型锯白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "China, Thailand",
+    "es": "China, Tailandia",
+    "zh": "中国、泰国"
+   },
+   "latin": "Microcerotermes minutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-minutus/",
+   "rank": "species",
+   "slug": "microcerotermes-minutus",
+   "zh": "小泰锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microcerotermes mzilikazi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-mzilikazi/",
+   "rank": "species",
+   "slug": "microcerotermes-mzilikazi",
+   "zh": "姆兹立卡兹锯白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "distribution": {
+    "en": "Benin, Côte d'Ivoire",
+    "es": "Benín, Costa de Marfil",
+    "zh": "贝宁、科特迪瓦"
+   },
+   "latin": "Microcerotermes nanulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-nanulus/",
+   "rank": "species",
+   "slug": "microcerotermes-nanulus",
+   "zh": "短小锯白蚁"
+  },
+  {
+   "authorship": "Hill, 1915",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes nanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-nanus/",
+   "rank": "species",
+   "slug": "microcerotermes-nanus",
+   "zh": "侏儒锯白蚁"
+  },
+  {
+   "authorship": "Harris, 1954",
+   "distribution": {
+    "en": "Tanzania, Zambia",
+    "es": "Tanzania, Zambia",
+    "zh": "坦桑尼亚、赞比亚"
+   },
+   "latin": "Microcerotermes nemoralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-nemoralis/",
+   "rank": "species",
+   "slug": "microcerotermes-nemoralis",
+   "zh": "树林锯白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes nervosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-nervosus/",
+   "rank": "species",
+   "slug": "microcerotermes-nervosus",
+   "zh": "强健锯白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes newmani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-newmani/",
+   "rank": "species",
+   "slug": "microcerotermes-newmani",
+   "zh": "纽曼锯白蚁"
+  },
+  {
+   "authorship": "Roonwal & Bose, 1970",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Microcerotermes nicobarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-nicobarensis/",
+   "rank": "species",
+   "slug": "microcerotermes-nicobarensis",
+   "zh": "尼科巴锯白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1915",
+   "distribution": {
+    "en": "Oceania, New Caledonia",
+    "es": "Oceanía, Nueva Caledonia",
+    "zh": "大洋洲、新喀里多尼亚"
+   },
+   "latin": "Microcerotermes novaecaledoniae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-novaecaledoniae/",
+   "rank": "species",
+   "slug": "microcerotermes-novaecaledoniae",
+   "zh": "新喀里多尼亚锯白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "South Asia, Pakistan, India, Iran, Malaysia",
+    "es": "Asia meridional, Pakistán, India, Irán, Malasia",
+    "zh": "南亚、巴基斯坦、印度、伊朗、马来西亚"
+   },
+   "latin": "Microcerotermes pakistanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-pakistanicus/",
+   "rank": "species",
+   "slug": "microcerotermes-pakistanicus",
+   "zh": "巴基斯坦锯白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "Algeria, Morocco, Tunisia",
+    "es": "Argelia, Marruecos, Túnez",
+    "zh": "阿尔及利亚、摩洛哥、突尼斯"
+   },
+   "latin": "Microcerotermes palaearcticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-palaearcticus/",
+   "rank": "species",
+   "slug": "microcerotermes-palaearcticus",
+   "zh": "古北锯白蚁"
+  },
+  {
+   "authorship": "Spaeth, 1964",
+   "distribution": {
+    "en": "Middle East, Israel, India",
+    "es": "Oriente Medio, Israel, India",
+    "zh": "中东、以色列、印度"
+   },
+   "latin": "Microcerotermes palestinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-palestinensis/",
+   "rank": "species",
+   "slug": "microcerotermes-palestinensis",
+   "zh": "巴勒斯坦锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Papua New Guinea",
+    "es": "Sudeste asiático, Indonesia, Papúa Nueva Guinea",
+    "zh": "东南亚、印度尼西亚、巴布亚新几内亚"
+   },
+   "latin": "Microcerotermes papuanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-papuanus/",
+   "rank": "species",
+   "slug": "microcerotermes-papuanus",
+   "zh": "巴布亚锯白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Malaysia, Thailand",
+    "es": "Malasia, Tailandia",
+    "zh": "马来西亚、泰国"
+   },
+   "latin": "Microcerotermes paracelebensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-paracelebensis/",
+   "rank": "species",
+   "slug": "microcerotermes-paracelebensis",
+   "zh": "似西里伯斯锯白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes parviceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-parviceps/",
+   "rank": "species",
+   "slug": "microcerotermes-parviceps",
+   "zh": "小头锯白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Old World tropics, West Africa, Central Africa, Chad, Congo, Democratic Republic of the Congo, Ethiopia, Ghana, Guinea, Côte d'Ivoire, Nigeria, Senegal, Tanzania, Oman, Saudi Arabia, Yemen",
+    "es": "trópicos del Viejo Mundo, África occidental, África central, Chad, Congo, República Democrática del Congo, Etiopía, Ghana, Guinea, Costa de Marfil, Nigeria, Senegal, Tanzania, Omán, Arabia Saudita, Yemen",
+    "zh": "旧热带界、西非、中非、乍得、刚果、刚果民主共和国、埃塞俄比亚、加纳、几内亚、科特迪瓦、尼日利亚、塞内加尔、坦桑尼亚、阿曼、沙特阿拉伯、也门"
+   },
+   "latin": "Microcerotermes parvulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-parvulus/",
+   "rank": "species",
+   "slug": "microcerotermes-parvulus",
+   "zh": "细小锯白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Old World tropics, Congo, Côte d'Ivoire, Senegal, Togo, South Africa, Angola, Cameroon, Democratic Republic of the Congo, Eritrea, Ethiopia, Gabon, Ghana, Kenya, Nigeria, Sudan, Tanzania, Uganda",
+    "es": "trópicos del Viejo Mundo, Congo, Costa de Marfil, Senegal, Togo, Sudáfrica, Angola, Camerún, República Democrática del Congo, Eritrea, Etiopía, Gabón, Ghana, Kenia, Nigeria, Sudán, Tanzania, Uganda",
+    "zh": "旧热带界、刚果、科特迪瓦、塞内加尔、多哥、南非、安哥拉、喀麦隆、刚果民主共和国、厄立特里亚、埃塞俄比亚、加蓬、加纳、肯尼亚、尼日利亚、苏丹、坦桑尼亚、乌干达"
+   },
+   "latin": "Microcerotermes parvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-parvus/",
+   "rank": "species",
+   "slug": "microcerotermes-parvus",
+   "zh": "小锯白蚁"
+  },
+  {
+   "authorship": "Krishna, 2013",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microcerotermes pauliani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-pauliani/",
+   "rank": "species",
+   "slug": "microcerotermes-pauliani",
+   "zh": "波利昂锯白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1909",
+   "distribution": {
+    "en": "Oceania, Tonga, Samoa",
+    "es": "Oceanía, Tonga, Samoa",
+    "zh": "大洋洲、汤加、萨摩亚"
+   },
+   "latin": "Microcerotermes peraffinis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-peraffinis/",
+   "rank": "species",
+   "slug": "microcerotermes-peraffinis",
+   "zh": "近缘锯白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1984",
+   "distribution": {
+    "en": "Hainan (Qiongzhong)",
+    "es": "Hainan (Qiongzhong)",
+    "zh": "海南（琼中）"
+   },
+   "latin": "Microcerotermes periminutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-periminutus/",
+   "rank": "species",
+   "slug": "microcerotermes-periminutus",
+   "zh": "微锯白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1947",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Microcerotermes philippinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-philippinensis/",
+   "rank": "species",
+   "slug": "microcerotermes-philippinensis",
+   "zh": "菲律宾锯白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Oceania, Solomon Islands, Papua New Guinea",
+    "es": "Oceanía, Islas Salomón, Papúa Nueva Guinea",
+    "zh": "大洋洲、所罗门群岛、巴布亚新几内亚"
+   },
+   "latin": "Microcerotermes piliceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-piliceps/",
+   "rank": "species",
+   "slug": "microcerotermes-piliceps",
+   "zh": "毛头锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes pondweniensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-pondweniensis/",
+   "rank": "species",
+   "slug": "microcerotermes-pondweniensis",
+   "zh": "庞德文尼锯白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "zh": "巴基斯坦"
+   },
+   "latin": "Microcerotermes prochampioni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-prochampioni/",
+   "rank": "species",
+   "slug": "microcerotermes-prochampioni",
+   "zh": "近冠锯白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Angola, Cameroon, Democratic Republic of the Congo, Gabon, Côte d'Ivoire, Nigeria",
+    "es": "Angola, Camerún, República Democrática del Congo, Gabón, Costa de Marfil, Nigeria",
+    "zh": "安哥拉、喀麦隆、刚果民主共和国、加蓬、科特迪瓦、尼日利亚"
+   },
+   "latin": "Microcerotermes progrediens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-progrediens/",
+   "rank": "species",
+   "slug": "microcerotermes-progrediens",
+   "zh": "行进锯白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1910",
+   "distribution": {
+    "en": "Madagascar, Réunion, Europa Island (France)",
+    "es": "Madagascar, Reunión, isla Europa (Francia)",
+    "zh": "马达加斯加、留尼汪、欧罗巴岛（法国）"
+   },
+   "latin": "Microcerotermes propinquus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-propinquus/",
+   "rank": "species",
+   "slug": "microcerotermes-propinquus",
+   "zh": "近邻锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes psammophilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-psammophilus/",
+   "rank": "species",
+   "slug": "microcerotermes-psammophilus",
+   "zh": "喜沙锯白蚁"
+  },
+  {
+   "authorship": "Roonwal & Bose, 1964",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Microcerotermes raja",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-raja/",
+   "rank": "species",
+   "slug": "microcerotermes-raja",
+   "zh": "拉贾锯白蚁"
+  },
+  {
+   "authorship": "Chatterjee & Thakur, 1964",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Microcerotermes rambanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-rambanensis/",
+   "rank": "species",
+   "slug": "microcerotermes-rambanensis",
+   "zh": "拉姆班锯白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1984",
+   "distribution": {
+    "en": "Hainan (Yaxian, Dongfang, Ledong, Lingshui)",
+    "es": "Hainan (Yaxian, Dongfang, Ledong, Lingshui)",
+    "zh": "海南（崖县、东方、乐东、陵水）"
+   },
+   "latin": "Microcerotermes remotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-remotus/",
+   "rank": "species",
+   "slug": "microcerotermes-remotus",
+   "zh": "天涯锯白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Oceania, Australia, Papua New Guinea",
+    "es": "Oceanía, Australia, Papúa Nueva Guinea",
+    "zh": "大洋洲、澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Microcerotermes repugnans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-repugnans/",
+   "rank": "species",
+   "slug": "microcerotermes-repugnans",
+   "zh": "抵抗锯白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1984",
+   "distribution": {
+    "en": "China, Guangdong, Hainan, Guangxi",
+    "es": "China, Guangdong, Hainan, Guangxi",
+    "zh": "中国、广东、海南、广西"
+   },
+   "latin": "Microcerotermes rhombinidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-rhombinidus/",
+   "rank": "species",
+   "slug": "microcerotermes-rhombinidus",
+   "zh": "菱巢锯白蚁"
+  },
+  {
+   "authorship": "Harris, 1957",
+   "distribution": {
+    "en": "Saudi Arabia, Yemen",
+    "es": "Arabia Saudita, Yemen",
+    "zh": "沙特阿拉伯、也门"
+   },
+   "latin": "Microcerotermes sabaeus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-sabaeus/",
+   "rank": "species",
+   "slug": "microcerotermes-sabaeus",
+   "zh": "塞巴锯白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Microcerotermes sabahensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-sabahensis/",
+   "rank": "species",
+   "slug": "microcerotermes-sabahensis",
+   "zh": "沙巴锯白蚁"
+  },
+  {
+   "authorship": "Cachan, 1951",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microcerotermes sakarahensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-sakarahensis/",
+   "rank": "species",
+   "slug": "microcerotermes-sakarahensis",
+   "zh": "萨卡拉哈锯白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1955",
+   "distribution": {
+    "en": "India, Pakistan",
+    "es": "India, Pakistán",
+    "zh": "印度、巴基斯坦"
+   },
+   "latin": "Microcerotermes sakesarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-sakesarensis/",
+   "rank": "species",
+   "slug": "microcerotermes-sakesarensis",
+   "zh": "瑟盖瑟尔锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes sanctaeluciae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-sanctaeluciae/",
+   "rank": "species",
+   "slug": "microcerotermes-sanctaeluciae",
+   "zh": "圣卢西亚湖锯白蚁"
+  },
+  {
+   "authorship": "Ghayourfar, 2005",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Microcerotermes saravanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-saravanensis/",
+   "rank": "species",
+   "slug": "microcerotermes-saravanensis",
+   "zh": "萨拉万锯白蚁"
+  },
+  {
+   "authorship": "Schmitz, 1917",
+   "distribution": {
+    "en": "Central African Republic, Democratic Republic of the Congo",
+    "es": "República Centroafricana, República Democrática del Congo",
+    "zh": "中非、刚果民主共和国"
+   },
+   "latin": "Microcerotermes secernens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-secernens/",
+   "rank": "species",
+   "slug": "microcerotermes-secernens",
+   "zh": "切割锯白蚁"
+  },
+  {
+   "authorship": "Light, 1933",
+   "distribution": {
+    "en": "Neotropics, Costa Rica, Mexico, Guatemala, Honduras, Belize, Nicaragua",
+    "es": "Neotrópico, Costa Rica, México, Guatemala, Honduras, Belice, Nicaragua",
+    "zh": "新热带界、哥斯达黎加、墨西哥、危地马拉、洪都拉斯、伯利兹、尼加拉瓜"
+   },
+   "latin": "Microcerotermes septentrionalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-septentrionalis/",
+   "rank": "species",
+   "slug": "microcerotermes-septentrionalis",
+   "zh": "北方锯白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Oceania, Australia, Indonesia, Malaysia, Thailand",
+    "es": "Oceanía, Australia, Indonesia, Malasia, Tailandia",
+    "zh": "大洋洲、澳大利亚、印度尼西亚、马来西亚、泰国"
+   },
+   "latin": "Microcerotermes serratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-serratus/",
+   "rank": "species",
+   "slug": "microcerotermes-serratus",
+   "zh": "锯锯白蚁"
+  },
+  {
+   "authorship": "Ghayourfar, 2005",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Microcerotermes shahroudiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-shahroudiensis/",
+   "rank": "species",
+   "slug": "microcerotermes-shahroudiensis",
+   "zh": "沙赫鲁德锯白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1893",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microcerotermes sikorae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-sikorae/",
+   "rank": "species",
+   "slug": "microcerotermes-sikorae",
+   "zh": "西科拉锯白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Tanzania",
+    "es": "República Democrática del Congo, Tanzania",
+    "zh": "刚果民主共和国、坦桑尼亚"
+   },
+   "latin": "Microcerotermes silvestrianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-silvestrianus/",
+   "rank": "species",
+   "slug": "microcerotermes-silvestrianus",
+   "zh": "西尔韦斯特里锯白蚁"
+  },
+  {
+   "authorship": "Ghayourfar & Akhtar, 2005",
+   "distribution": {
+    "en": "Iran, Sistan and Baluchestan",
+    "es": "Irán, Sistán y Baluchistán",
+    "zh": "伊朗、锡斯坦-俾路支"
+   },
+   "latin": "Microcerotermes sistaniensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-sistaniensis/",
+   "rank": "species",
+   "slug": "microcerotermes-sistaniensis",
+   "zh": "锡斯坦锯白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "West Africa, Senegal, Angola, Cameroon, Democratic Republic of the Congo, Ghana, Guinea, Guinea-Bissau, Côte d'Ivoire, Nigeria",
+    "es": "África occidental, Senegal, Angola, Camerún, República Democrática del Congo, Ghana, Guinea, Guinea-Bisáu, Costa de Marfil, Nigeria",
+    "zh": "西非、塞内加尔、安哥拉、喀麦隆、刚果民主共和国、加纳、几内亚、几内亚比绍、科特迪瓦、尼日利亚"
+   },
+   "latin": "Microcerotermes solidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-solidus/",
+   "rank": "species",
+   "slug": "microcerotermes-solidus",
+   "zh": "坚硬锯白蚁"
+  },
+  {
+   "authorship": "Sörensen, 1884",
+   "distribution": {
+    "en": "Neotropics, Brazil, Argentina, Paraguay, Peru, Venezuela",
+    "es": "Neotrópico, Brasil, Argentina, Paraguay, Perú, Venezuela",
+    "zh": "新热带界、巴西、阿根廷、巴拉圭、秘鲁、委内瑞拉"
+   },
+   "latin": "Microcerotermes strunckii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-strunckii/",
+   "rank": "species",
+   "slug": "microcerotermes-strunckii",
+   "zh": "斯特伦基锯白蚁"
+  },
+  {
+   "authorship": "Cachan, 1949",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microcerotermes subinteger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-subinteger/",
+   "rank": "species",
+   "slug": "microcerotermes-subinteger",
+   "zh": "稍全锯白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1897",
+   "distribution": {
+    "en": "Madagascar, Réunion, Comoros, Europa Island (France), Glorioso Islands (France), Seychelles, Tanzania",
+    "es": "Madagascar, Reunión, Comoras, isla Europa (Francia), islas Gloriosas (Francia), Seychelles, Tanzania",
+    "zh": "马达加斯加、留尼汪、科摩罗、欧罗巴岛（法国）、格洛里厄斯群岛（法国）、塞舌尔、坦桑尼亚"
+   },
+   "latin": "Microcerotermes subtilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-subtilis/",
+   "rank": "species",
+   "slug": "microcerotermes-subtilis",
+   "zh": "瘦长锯白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Oceania, Australia, Papua New Guinea",
+    "es": "Oceanía, Australia, Papúa Nueva Guinea",
+    "zh": "大洋洲、澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Microcerotermes taylori",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-taylori/",
+   "rank": "species",
+   "slug": "microcerotermes-taylori",
+   "zh": "泰勒锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "India, Pakistan",
+    "es": "India, Pakistán",
+    "zh": "印度、巴基斯坦"
+   },
+   "latin": "Microcerotermes tenuignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-tenuignathus/",
+   "rank": "species",
+   "slug": "microcerotermes-tenuignathus",
+   "zh": "细颚锯白蚁"
+  },
+  {
+   "authorship": "Desneux, 1906",
+   "distribution": {
+    "en": "Equatorial Guinea, São Tomé and Príncipe",
+    "es": "Guinea Ecuatorial, Santo Tomé y Príncipe",
+    "zh": "赤道几内亚、圣多美和普林西比"
+   },
+   "latin": "Microcerotermes theobromae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-theobromae/",
+   "rank": "species",
+   "slug": "microcerotermes-theobromae",
+   "zh": "可可锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microcerotermes thermarum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-thermarum/",
+   "rank": "species",
+   "slug": "microcerotermes-thermarum",
+   "zh": "沃姆巴德锯白蚁"
+  },
+  {
+   "authorship": "Rosen, 1912",
+   "distribution": {
+    "en": "West Africa, Liberia, Cameroon",
+    "es": "África occidental, Liberia, Camerún",
+    "zh": "西非、利比里亚、喀麦隆"
+   },
+   "latin": "Microcerotermes transiens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-transiens/",
+   "rank": "species",
+   "slug": "microcerotermes-transiens",
+   "zh": "经过锯白蚁"
+  },
+  {
+   "authorship": "Luppova, 1976",
+   "distribution": {
+    "en": "Turkmenistan",
+    "es": "Turkmenistán",
+    "zh": "土库曼斯坦"
+   },
+   "latin": "Microcerotermes turkmenicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-turkmenicus/",
+   "rank": "species",
+   "slug": "microcerotermes-turkmenicus",
+   "zh": "土库曼锯白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Oceania, Australia",
+    "es": "Oceanía, Australia",
+    "zh": "大洋洲、澳大利亚"
+   },
+   "latin": "Microcerotermes turneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-turneri/",
+   "rank": "species",
+   "slug": "microcerotermes-turneri",
+   "zh": "特纳锯白蚁"
+  },
+  {
+   "authorship": "Krishna, 1965",
+   "distribution": {
+    "en": "Myanmar",
+    "es": "Myanmar",
+    "zh": "缅甸"
+   },
+   "latin": "Microcerotermes uncatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-uncatus/",
+   "rank": "species",
+   "slug": "microcerotermes-uncatus",
+   "zh": "钩颚锯白蚁"
+  },
+  {
+   "authorship": "Cachan, 1949",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microcerotermes unidentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-unidentatus/",
+   "rank": "species",
+   "slug": "microcerotermes-unidentatus",
+   "zh": "单齿锯白蚁"
+  },
+  {
+   "authorship": "Ghayourfar, 1999",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Microcerotermes varaminicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-varaminicus/",
+   "rank": "species",
+   "slug": "microcerotermes-varaminicus",
+   "zh": "瓦拉明锯白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "latin": "Microcerotermes zuluensis rubriceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-zuluensis-rubriceps/",
+   "rank": "subspecies",
+   "slug": "microcerotermes-zuluensis-rubriceps",
+   "zh": "红头亚种"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "latin": "Microcerotermes zuluensis zuluensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-zuluensis-zuluensis/",
+   "rank": "subspecies",
+   "slug": "microcerotermes-zuluensis-zuluensis",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Old World tropics, West Africa, southern Africa",
+    "es": "trópicos del Viejo Mundo, África occidental, África austral",
+    "zh": "旧热带界、西非、非洲南部"
+   },
+   "latin": "Microcerotermes zuluensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-zuluensis/",
+   "rank": "species",
+   "slug": "microcerotermes-zuluensis",
+   "zh": "祖鲁锯白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microcerotermes zuluoides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-zuluoides/",
+   "rank": "species",
+   "slug": "microcerotermes-zuluoides",
+   "zh": "似祖鲁锯白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/microcerotermes/",
+ "slug": "microcerotermes",
+ "version": "2026.11.21",
+ "zh": "锯白蚁属"
+}

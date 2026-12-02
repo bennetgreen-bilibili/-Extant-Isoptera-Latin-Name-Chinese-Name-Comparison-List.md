@@ -1,0 +1,72 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/allotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "allotermes",
+   "latin": "Allotermes",
+   "zh": "奇白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Allotermes",
+ "members": [
+  {
+   "authorship": "Krishna, 1962",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Allotermes denticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/allotermes-denticulatus/",
+   "rank": "species",
+   "slug": "allotermes-denticulatus",
+   "zh": "小齿奇白蚁"
+  },
+  {
+   "authorship": "Krishna, 1962",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Allotermes papillifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/allotermes-papillifer/",
+   "rank": "species",
+   "slug": "allotermes-papillifer",
+   "zh": "乳突奇白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1910",
+   "distribution": {
+    "en": "Indian Ocean islands (Réunion), Madagascar",
+    "es": "islas del océano Índico (Reunión), Madagascar",
+    "zh": "印度洋岛屿留尼汪、马达加斯加"
+   },
+   "latin": "Allotermes paradoxus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/allotermes-paradoxus/",
+   "rank": "species",
+   "slug": "allotermes-paradoxus",
+   "zh": "奇异奇白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/allotermes/",
+ "slug": "allotermes",
+ "version": "2026.11.21",
+ "zh": "奇白蚁属"
+}

@@ -1,0 +1,310 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/dicuspiditermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "dicuspiditermes",
+   "latin": "Dicuspiditermes",
+   "zh": "突扭白蚁属"
+  },
+  "subfamily": {
+   "id": "mirocapritermitinae",
+   "latin": "Mirocapritermitinae",
+   "zh": "瘤白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 21,
+  "subspecies": 0
+ },
+ "latin": "Dicuspiditermes",
+ "members": [
+  {
+   "authorship": "Verma, 1985",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Dicuspiditermes achankovili",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-achankovili/",
+   "rank": "species",
+   "slug": "dicuspiditermes-achankovili",
+   "zh": "阿坚柯维尔突扭白蚁"
+  },
+  {
+   "authorship": "Chhotani, 1997",
+   "distribution": {
+    "en": "India, Tamil Nadu",
+    "es": "India, Tamil Nadu",
+    "zh": "印度、泰米尔纳德"
+   },
+   "latin": "Dicuspiditermes boseae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-boseae/",
+   "rank": "species",
+   "slug": "dicuspiditermes-boseae",
+   "zh": "鲍斯突扭白蚁"
+  },
+  {
+   "authorship": "Krishna, 2001",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Dicuspiditermes cacuminatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-cacuminatus/",
+   "rank": "species",
+   "slug": "dicuspiditermes-cacuminatus",
+   "zh": "尖齿突扭白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1922",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Dicuspiditermes cornutella",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-cornutella/",
+   "rank": "species",
+   "slug": "dicuspiditermes-cornutella",
+   "zh": "小角突扭白蚁"
+  },
+  {
+   "authorship": "Krishna, 2001",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Singapore",
+    "es": "Indonesia, Malasia, Singapur",
+    "zh": "印度尼西亚、马来西亚、新加坡"
+   },
+   "latin": "Dicuspiditermes fissifex",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-fissifex/",
+   "rank": "species",
+   "slug": "dicuspiditermes-fissifex",
+   "zh": "裂开突扭白蚁"
+  },
+  {
+   "authorship": "Thakur & Chatterjee, 1971",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Dicuspiditermes fontanellus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-fontanellus/",
+   "rank": "species",
+   "slug": "dicuspiditermes-fontanellus",
+   "zh": "小囟突扭白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1922",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Dicuspiditermes gravelyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-gravelyi/",
+   "rank": "species",
+   "slug": "dicuspiditermes-gravelyi",
+   "zh": "格雷夫利突扭白蚁"
+  },
+  {
+   "authorship": "Kemner, 1926",
+   "distribution": {
+    "en": "South Asia, Sri Lanka",
+    "es": "Asia meridional, Sri Lanka",
+    "zh": "南亚、斯里兰卡"
+   },
+   "latin": "Dicuspiditermes hutsoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-hutsoni/",
+   "rank": "species",
+   "slug": "dicuspiditermes-hutsoni",
+   "zh": "赫特森突扭白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1893",
+   "distribution": {
+    "en": "India, Sri Lanka",
+    "es": "India, Sri Lanka",
+    "zh": "印度、斯里兰卡"
+   },
+   "latin": "Dicuspiditermes incola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-incola/",
+   "rank": "species",
+   "slug": "dicuspiditermes-incola",
+   "zh": "栖息突扭白蚁"
+  },
+  {
+   "authorship": "Krishna, 2001",
+   "distribution": {
+    "en": "Malaysia, Singapore",
+    "es": "Malasia, Singapur",
+    "zh": "马来西亚、新加坡"
+   },
+   "latin": "Dicuspiditermes kistneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-kistneri/",
+   "rank": "species",
+   "slug": "dicuspiditermes-kistneri",
+   "zh": "基斯特纳突扭白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Southeast Asia, Thailand, Bangladesh, Cambodia, China, India, Malaysia, Myanmar, Vietnam",
+    "es": "Sudeste asiático, Tailandia, Bangladés, Camboya, China, India, Malasia, Myanmar, Vietnam",
+    "zh": "东南亚、泰国、孟加拉国、柬埔寨、中国、印度、马来西亚、缅甸、越南"
+   },
+   "latin": "Dicuspiditermes laetus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-laetus/",
+   "rank": "species",
+   "slug": "dicuspiditermes-laetus",
+   "zh": "明亮突扭白蚁"
+  },
+  {
+   "authorship": "Amina & Rajmohana, 2020",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Dicuspiditermes leghugathrae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-leghugathrae/",
+   "rank": "species",
+   "slug": "dicuspiditermes-leghugathrae",
+   "zh": "莱古加思突扭白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Dicuspiditermes makhamensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-makhamensis/",
+   "rank": "species",
+   "slug": "dicuspiditermes-makhamensis",
+   "zh": "玛堪突扭白蚁"
+  },
+  {
+   "authorship": "Akhtar & Riaz, 1992",
+   "distribution": {
+    "en": "Brunei, Indonesia, Malaysia, Singapore",
+    "es": "Brunéi, Indonesia, Malasia, Singapur",
+    "zh": "文莱、印度尼西亚、马来西亚、新加坡"
+   },
+   "latin": "Dicuspiditermes minutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-minutus/",
+   "rank": "species",
+   "slug": "dicuspiditermes-minutus",
+   "zh": "小突扭白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia, Indonesia, Singapore",
+    "es": "Sudeste asiático, Malasia, Indonesia, Singapur",
+    "zh": "东南亚、马来西亚、印度尼西亚、新加坡"
+   },
+   "latin": "Dicuspiditermes nemorosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-nemorosus/",
+   "rank": "species",
+   "slug": "dicuspiditermes-nemorosus",
+   "zh": "树荫突扭白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1923",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Dicuspiditermes obtusus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-obtusus/",
+   "rank": "species",
+   "slug": "dicuspiditermes-obtusus",
+   "zh": "迟钝突扭白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "zh": "巴基斯坦"
+   },
+   "latin": "Dicuspiditermes punjabensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-punjabensis/",
+   "rank": "species",
+   "slug": "dicuspiditermes-punjabensis",
+   "zh": "旁遮普突扭白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Dicuspiditermes rothi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-rothi/",
+   "rank": "species",
+   "slug": "dicuspiditermes-rothi",
+   "zh": "罗思突扭白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1922",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Malaysia",
+    "es": "Sudeste asiático, Indonesia, Malasia",
+    "zh": "东南亚、印度尼西亚、马来西亚"
+   },
+   "latin": "Dicuspiditermes santschii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-santschii/",
+   "rank": "species",
+   "slug": "dicuspiditermes-santschii",
+   "zh": "桑特斯基突扭白蚁"
+  },
+  {
+   "authorship": "Chhotani, 1997",
+   "distribution": {
+    "en": "India, Kerala",
+    "es": "India, Kerala",
+    "zh": "印度、喀拉拉"
+   },
+   "latin": "Dicuspiditermes sisiri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-sisiri/",
+   "rank": "species",
+   "slug": "dicuspiditermes-sisiri",
+   "zh": "西西尔突扭白蚁"
+  },
+  {
+   "authorship": "Krishna, 2001",
+   "distribution": {
+    "en": "East Asia, China, Thailand",
+    "es": "Asia oriental, China, Tailandia",
+    "zh": "东亚、中国、泰国"
+   },
+   "latin": "Dicuspiditermes spinitibialis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-spinitibialis/",
+   "rank": "species",
+   "slug": "dicuspiditermes-spinitibialis",
+   "zh": "刺胫突扭白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/dicuspiditermes/",
+ "slug": "dicuspiditermes",
+ "version": "2026.11.21",
+ "zh": "突扭白蚁属"
+}

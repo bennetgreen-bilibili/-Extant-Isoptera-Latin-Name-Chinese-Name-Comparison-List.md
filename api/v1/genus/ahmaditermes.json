@@ -1,0 +1,310 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ahmaditermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ahmaditermes",
+   "latin": "Ahmaditermes",
+   "zh": "钝颚白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 21,
+  "subspecies": 0
+ },
+ "latin": "Ahmaditermes",
+ "members": [
+  {
+   "authorship": "Ping & Tong, 1989",
+   "distribution": {
+    "en": "Hong Kong",
+    "es": "Hong Kong",
+    "zh": "香港"
+   },
+   "latin": "Ahmaditermes choui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-choui/",
+   "rank": "species",
+   "slug": "ahmaditermes-choui",
+   "zh": "周氏钝颚白蚁"
+  },
+  {
+   "authorship": "Li, 1985",
+   "distribution": {
+    "en": "Hainan (Xinglong)",
+    "es": "Hainan (Xinglong)",
+    "zh": "海南（兴隆）"
+   },
+   "latin": "Ahmaditermes crassinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-crassinasus/",
+   "rank": "species",
+   "slug": "ahmaditermes-crassinasus",
+   "zh": "粗鼻钝颚白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "Fujian (Hexi), Hainan, Yunnan (Jinping Mengla 480-680 m, Nanxi, Pingbian, Simao, Menghai, Santaishan), Thailand",
+    "es": "Fujian (Hexi), Hainan, Yunnan (Jinping Mengla 480-680 m, Nanxi, Pingbian, Simao, Menghai, Santaishan), Tailandia",
+    "zh": "福建（和溪）、海南、云南（金平猛喇480-680m、南溪、屏边、思茅、勐海、三台山）、泰国"
+   },
+   "latin": "Ahmaditermes deltocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-deltocephalus/",
+   "rank": "species",
+   "slug": "ahmaditermes-deltocephalus",
+   "zh": "角头钝颚白蚁"
+  },
+  {
+   "authorship": "Li, 1985",
+   "distribution": {
+    "en": "China, Vietnam",
+    "es": "China, Vietnam",
+    "zh": "中国、越南"
+   },
+   "latin": "Ahmaditermes dinghuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-dinghuensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-dinghuensis",
+   "zh": "鼎湖钝颚白蚁"
+  },
+  {
+   "authorship": "Gao & Deng, 1987",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Ahmaditermes dukouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-dukouensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-dukouensis",
+   "zh": "渡口钝颚白蚁"
+  },
+  {
+   "authorship": "Maiti, 1977",
+   "distribution": {
+    "en": "Bhutan, India",
+    "es": "Bután, India",
+    "zh": "不丹、印度"
+   },
+   "latin": "Ahmaditermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-emersoni/",
+   "rank": "species",
+   "slug": "ahmaditermes-emersoni",
+   "zh": "埃默森钝颚白蚁"
+  },
+  {
+   "authorship": "Gao, 1988",
+   "distribution": {
+    "en": "Zhejiang (Tianmu Mountain)",
+    "es": "Zhejiang (Tianmu Mountain)",
+    "zh": "浙江（天目山）"
+   },
+   "latin": "Ahmaditermes foveafrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-foveafrons/",
+   "rank": "species",
+   "slug": "ahmaditermes-foveafrons",
+   "zh": "凹额钝颚白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1982",
+   "distribution": {
+    "en": "China (Guizhou)",
+    "es": "China (Guizhou)",
+    "zh": "中国贵州"
+   },
+   "latin": "Ahmaditermes guizhouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-guizhouensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-guizhouensis",
+   "zh": "贵州钝颚白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "China, Vietnam, Thailand",
+    "es": "China, Vietnam, Tailandia",
+    "zh": "中国、越南、泰国"
+   },
+   "latin": "Ahmaditermes laticephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-laticephalus/",
+   "rank": "species",
+   "slug": "ahmaditermes-laticephalus",
+   "zh": "宽头钝颚白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "Guizhou (Liping)",
+    "es": "Guizhou (Liping)",
+    "zh": "贵州（黎平）"
+   },
+   "latin": "Ahmaditermes lipingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-lipingensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-lipingensis",
+   "zh": "黎平钝颚白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China, Vietnam",
+    "es": "China, Vietnam",
+    "zh": "中国、越南"
+   },
+   "latin": "Ahmaditermes parafulvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-parafulvus/",
+   "rank": "species",
+   "slug": "ahmaditermes-parafulvus",
+   "zh": "黄色钝颚白蚁"
+  },
+  {
+   "authorship": "Li & Xiao, 1989",
+   "distribution": {
+    "en": "Guangxi (Hexian Huashuichong)",
+    "es": "Guangxi (Hexian Huashuichong)",
+    "zh": "广西（贺县滑水冲）"
+   },
+   "latin": "Ahmaditermes perisinuosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-perisinuosus/",
+   "rank": "species",
+   "slug": "ahmaditermes-perisinuosus",
+   "zh": "近丘额钝颚白蚁"
+  },
+  {
+   "authorship": "Li, 1979",
+   "distribution": {
+    "en": "Zhejiang (Longquan), Fujian (Pingnan850m)",
+    "es": "Zhejiang (Longquan), Fujian (Pingnan850m)",
+    "zh": "浙江（龙泉）、福建（屏南850m）"
+   },
+   "latin": "Ahmaditermes pingnanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-pingnanensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-pingnanensis",
+   "zh": "屏南钝颚白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Hunan (Yizhang), Bangladesh, India",
+    "es": "Hunan (Yizhang), Bangladés, India",
+    "zh": "湖南（宜章）、孟加拉国、印度"
+   },
+   "latin": "Ahmaditermes pyricephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-pyricephalus/",
+   "rank": "species",
+   "slug": "ahmaditermes-pyricephalus",
+   "zh": "梨头钝颚白蚁"
+  },
+  {
+   "authorship": "Xia, Gao, Pan & Tang, 1983",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Ahmaditermes sichuanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-sichuanensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-sichuanensis",
+   "zh": "四川钝颚白蚁"
+  },
+  {
+   "authorship": "Mukherjee & Maiti, 2008",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Ahmaditermes sikkimensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-sikkimensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-sikkimensis",
+   "zh": "锡金钝颚白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1979",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Ahmaditermes sinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-sinensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-sinensis",
+   "zh": "中国钝颚白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Ahmaditermes sinuosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-sinuosus/",
+   "rank": "species",
+   "slug": "ahmaditermes-sinuosus",
+   "zh": "丘额钝颚白蚁"
+  },
+  {
+   "authorship": "Gao, 1988",
+   "distribution": {
+    "en": "China (Zhejiang)",
+    "es": "China (Zhejiang)",
+    "zh": "中国浙江"
+   },
+   "latin": "Ahmaditermes tianmuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-tianmuensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-tianmuensis",
+   "zh": "天目钝颚白蚁"
+  },
+  {
+   "authorship": "Ping & Xin, 1993",
+   "distribution": {
+    "en": "China (Zhejiang)",
+    "es": "China (Zhejiang)",
+    "zh": "中国浙江"
+   },
+   "latin": "Ahmaditermes tiantongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-tiantongensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-tiantongensis",
+   "zh": "天童钝颚白蚁"
+  },
+  {
+   "authorship": "Gao & Gong, 1989",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Ahmaditermes xiangyunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-xiangyunensis/",
+   "rank": "species",
+   "slug": "ahmaditermes-xiangyunensis",
+   "zh": "祥云钝颚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ahmaditermes/",
+ "slug": "ahmaditermes",
+ "version": "2026.11.21",
+ "zh": "钝颚白蚁属"
+}

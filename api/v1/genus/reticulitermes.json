@@ -1,0 +1,1901 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/reticulitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "heterotermitidae",
+   "latin": "Heterotermitidae",
+   "zh": "异白蚁科"
+  },
+  "genus": {
+   "id": "reticulitermes",
+   "latin": "Reticulitermes",
+   "zh": "散白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 140,
+  "subspecies": 6
+ },
+ "latin": "Reticulitermes",
+ "members": [
+  {
+   "authorship": "Tsai & Huang, 1977",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes aculabialis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-aculabialis/",
+   "rank": "species",
+   "slug": "reticulitermes-aculabialis",
+   "zh": "尖唇散白蚁"
+  },
+  {
+   "authorship": "Ghesini & Marini, 2015",
+   "distribution": {
+    "en": "eastern Mediterranean, Croatia, Greece, Turkey, Cyprus",
+    "es": "eastern Mediterranean, Croacia, Grecia, Turquía, Chipre",
+    "zh": "东地中海、克罗地亚、希腊、土耳其、塞浦路斯"
+   },
+   "latin": "Reticulitermes aegeus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-aegeus/",
+   "rank": "species",
+   "slug": "reticulitermes-aegeus",
+   "zh": "爱琴散白蚁"
+  },
+  {
+   "authorship": "Hsia & Fan, 1965",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes affinis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-affinis/",
+   "rank": "species",
+   "slug": "reticulitermes-affinis",
+   "zh": "肖若散白蚁"
+  },
+  {
+   "authorship": "Gao, Pan, Ma & Shi, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes altus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-altus/",
+   "rank": "species",
+   "slug": "reticulitermes-altus",
+   "zh": "高山散白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1968",
+   "distribution": {
+    "en": "Japan",
+    "es": "Japón",
+    "zh": "日本"
+   },
+   "latin": "Reticulitermes amamianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-amamianus/",
+   "rank": "species",
+   "slug": "reticulitermes-amamianus",
+   "zh": "奄美散白蚁"
+  },
+  {
+   "authorship": "Wang & Li, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes ampliceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-ampliceps/",
+   "rank": "species",
+   "slug": "reticulitermes-ampliceps",
+   "zh": "扩头散白蚁"
+  },
+  {
+   "authorship": "Ping, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes ancyleus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-ancyleus/",
+   "rank": "species",
+   "slug": "reticulitermes-ancyleus",
+   "zh": "钩颚散白蚁"
+  },
+  {
+   "authorship": "He & Qiu, 1990",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes angustatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-angustatus/",
+   "rank": "species",
+   "slug": "reticulitermes-angustatus",
+   "zh": "狭胸散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes angusticephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-angusticephalus/",
+   "rank": "species",
+   "slug": "reticulitermes-angusticephalus",
+   "zh": "窄头散白蚁"
+  },
+  {
+   "authorship": "Goellner, 1931",
+   "distribution": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "zh": "美国"
+   },
+   "latin": "Reticulitermes arenincola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-arenincola/",
+   "rank": "species",
+   "slug": "reticulitermes-arenincola",
+   "zh": "沙栖散白蚁"
+  },
+  {
+   "authorship": "Gardner, 1945",
+   "distribution": {
+    "en": "India, Bhutan, China",
+    "es": "India, Bután, China",
+    "zh": "印度、不丹、中国"
+   },
+   "latin": "Reticulitermes assamensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-assamensis/",
+   "rank": "species",
+   "slug": "reticulitermes-assamensis",
+   "zh": "突额散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes aurantius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-aurantius/",
+   "rank": "species",
+   "slug": "reticulitermes-aurantius",
+   "zh": "橙黄散白蚁"
+  },
+  {
+   "authorship": "Clément, 1984",
+   "distribution": {
+    "en": "Balkans, Greece etc., Albania, former Yugoslavia",
+    "es": "Balcanes, Greece etc, Albania, antigua Yugoslavia",
+    "zh": "巴尔干半岛、希腊等、阿尔巴尼亚、前南斯拉夫"
+   },
+   "latin": "Reticulitermes balkanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-balkanensis/",
+   "rank": "species",
+   "slug": "reticulitermes-balkanensis",
+   "zh": "巴尔干散白蚁"
+  },
+  {
+   "authorship": "Clément, 1977",
+   "distribution": {
+    "en": "southwestern Europe, Spain, France",
+    "es": "Europa sudoccidental, España, Francia",
+    "zh": "西南欧、西班牙、法国"
+   },
+   "latin": "Reticulitermes banyulensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-banyulensis/",
+   "rank": "species",
+   "slug": "reticulitermes-banyulensis",
+   "zh": "巴尼于勒散白蚁"
+  },
+  {
+   "authorship": "He & Qiu, 1990",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes bicristatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-bicristatus/",
+   "rank": "species",
+   "slug": "reticulitermes-bicristatus",
+   "zh": "双瘤散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes bitumulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-bitumulus/",
+   "rank": "species",
+   "slug": "reticulitermes-bitumulus",
+   "zh": "双峰散白蚁"
+  },
+  {
+   "authorship": "Li, Ping & Ji, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes brachygnathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-brachygnathus/",
+   "rank": "species",
+   "slug": "reticulitermes-brachygnathus",
+   "zh": "短颚散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes brevicurvatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-brevicurvatus/",
+   "rank": "species",
+   "slug": "reticulitermes-brevicurvatus",
+   "zh": "短弯颚散白蚁"
+  },
+  {
+   "authorship": "Zhu, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes cancrifemuris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-cancrifemuris/",
+   "rank": "species",
+   "slug": "reticulitermes-cancrifemuris",
+   "zh": "蟹腿散白蚁"
+  },
+  {
+   "authorship": "Ping, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes castanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-castanus/",
+   "rank": "species",
+   "slug": "reticulitermes-castanus",
+   "zh": "褐胸散白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1975",
+   "distribution": {
+    "en": "China (Tibet)",
+    "es": "China (Tíbet)",
+    "zh": "中国西藏"
+   },
+   "latin": "Reticulitermes chayuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-chayuensis/",
+   "rank": "species",
+   "slug": "reticulitermes-chayuensis",
+   "zh": "察隅散白蚁"
+  },
+  {
+   "authorship": "Snyder, 1923",
+   "distribution": {
+    "en": "China, India, Vietnam",
+    "es": "China, India, Vietnam",
+    "zh": "中国、印度、越南"
+   },
+   "latin": "Reticulitermes chinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-chinensis/",
+   "rank": "species",
+   "slug": "reticulitermes-chinensis",
+   "zh": "黑胸散白蚁"
+  },
+  {
+   "authorship": "Ping & Zhang, 1989",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes choui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-choui/",
+   "rank": "species",
+   "slug": "reticulitermes-choui",
+   "zh": "周氏散白蚁"
+  },
+  {
+   "authorship": "Ping, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes chryseus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-chryseus/",
+   "rank": "species",
+   "slug": "reticulitermes-chryseus",
+   "zh": "金黄散白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes citrinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-citrinus/",
+   "rank": "species",
+   "slug": "reticulitermes-citrinus",
+   "zh": "柠黄散白蚁"
+  },
+  {
+   "authorship": "Lash, 1952",
+   "distribution": {
+    "en": "Middle East, Israel, Turkey, Romania",
+    "es": "Oriente Medio, Israel, Turquía, Rumanía",
+    "zh": "中东、以色列、土耳其、罗马尼亚"
+   },
+   "latin": "Reticulitermes clypeatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-clypeatus/",
+   "rank": "species",
+   "slug": "reticulitermes-clypeatus",
+   "zh": "大唇散白蚁"
+  },
+  {
+   "authorship": "Zhu, Huang & Wang, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes coelceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-coelceps/",
+   "rank": "species",
+   "slug": "reticulitermes-coelceps",
+   "zh": "凹头散白蚁"
+  },
+  {
+   "authorship": "Xia & Fan, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes conus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-conus/",
+   "rank": "species",
+   "slug": "reticulitermes-conus",
+   "zh": "锥颚散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes croceus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-croceus/",
+   "rank": "species",
+   "slug": "reticulitermes-croceus",
+   "zh": "深黄散白蚁"
+  },
+  {
+   "authorship": "Yang, Zhu & Huang, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes curticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-curticeps/",
+   "rank": "species",
+   "slug": "reticulitermes-curticeps",
+   "zh": "短头散白蚁"
+  },
+  {
+   "authorship": "Hsia & Fan, 1965",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes curvatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-curvatus/",
+   "rank": "species",
+   "slug": "reticulitermes-curvatus",
+   "zh": "弯颚散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes cymbidii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-cymbidii/",
+   "rank": "species",
+   "slug": "reticulitermes-cymbidii",
+   "zh": "幽兰散白蚁"
+  },
+  {
+   "authorship": "Wang & Li, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes dabieshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-dabieshanensis/",
+   "rank": "species",
+   "slug": "reticulitermes-dabieshanensis",
+   "zh": "大别山散白蚁"
+  },
+  {
+   "authorship": "Gao & Zhu, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes dantuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-dantuensis/",
+   "rank": "species",
+   "slug": "reticulitermes-dantuensis",
+   "zh": "丹徒散白蚁"
+  },
+  {
+   "authorship": "Zhu, Huang & Wang, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes dayongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-dayongensis/",
+   "rank": "species",
+   "slug": "reticulitermes-dayongensis",
+   "zh": "大庸散白蚁"
+  },
+  {
+   "authorship": "Ping, Zhu & Li, 1980",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes dinghuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-dinghuensis/",
+   "rank": "species",
+   "slug": "reticulitermes-dinghuensis",
+   "zh": "鼎湖散白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu, Gong & Han, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes emei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-emei/",
+   "rank": "species",
+   "slug": "reticulitermes-emei",
+   "zh": "峨嵋散白蚁"
+  },
+  {
+   "authorship": "Ping & Chen, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes fengduensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-fengduensis/",
+   "rank": "species",
+   "slug": "reticulitermes-fengduensis",
+   "zh": "丰都散白蚁"
+  },
+  {
+   "authorship": "Oshima, 1911",
+   "distribution": {
+    "en": "southern China, Taiwan, Hong Kong, Japan, Vietnam",
+    "es": "China meridional, Taiwán, Hong Kong, Japón, Vietnam",
+    "zh": "中国南部、台湾、香港、日本、越南"
+   },
+   "latin": "Reticulitermes flaviceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-flaviceps/",
+   "rank": "species",
+   "slug": "reticulitermes-flaviceps",
+   "zh": "黄胸散白蚁"
+  },
+  {
+   "authorship": "Kollar, 1837",
+   "distribution": {
+    "en": "eastern North America, eastern United States, southeastern Canada, introduced to Europe through trade, Guatemala, Austria, Bahamas, Chile, France, Germany, Uruguay",
+    "es": "Norteamérica oriental, este de Estados Unidos, Canadá sudoriental, introducido en Europa a través del comercio, Guatemala, Austria, Bahamas, Chile, Francia, Alemania, Uruguay",
+    "zh": "北美东部、美国东部、加拿大东南部、随贸易引入欧洲、危地马拉、奥地利、巴哈马、智利、法国、德国、乌拉圭"
+   },
+   "latin": "Reticulitermes flavipes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-flavipes/",
+   "rank": "species",
+   "slug": "reticulitermes-flavipes",
+   "zh": "北美散白蚁"
+  },
+  {
+   "authorship": "Light, 1924",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes fukienensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-fukienensis/",
+   "rank": "species",
+   "slug": "reticulitermes-fukienensis",
+   "zh": "花胸散白蚁"
+  },
+  {
+   "authorship": "Wang & Li, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes fulvimarginalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-fulvimarginalis/",
+   "rank": "species",
+   "slug": "reticulitermes-fulvimarginalis",
+   "zh": "褐缘散白蚁"
+  },
+  {
+   "authorship": "Bose, 1999",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Reticulitermes ganga",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-ganga/",
+   "rank": "species",
+   "slug": "reticulitermes-ganga",
+   "zh": "恒湖散白蚁"
+  },
+  {
+   "authorship": "Li & Ma, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes gaoshi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-gaoshi/",
+   "rank": "species",
+   "slug": "reticulitermes-gaoshi",
+   "zh": "大囟散白蚁"
+  },
+  {
+   "authorship": "Tsai & Li, 1977",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes gaoyaoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-gaoyaoensis/",
+   "rank": "species",
+   "slug": "reticulitermes-gaoyaoensis",
+   "zh": "高要散白蚁"
+  },
+  {
+   "authorship": "Hsia & Fan, 1965",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes grandis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-grandis/",
+   "rank": "species",
+   "slug": "reticulitermes-grandis",
+   "zh": "大头散白蚁"
+  },
+  {
+   "authorship": "Clément, 1977",
+   "distribution": {
+    "en": "southwestern Europe, Spain, Portugal, France, United Kingdom",
+    "es": "Europa sudoccidental, España, Portugal, Francia, Reino Unido",
+    "zh": "西南欧、西班牙、葡萄牙、法国、英国"
+   },
+   "latin": "Reticulitermes grassei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-grassei/",
+   "rank": "species",
+   "slug": "reticulitermes-grassei",
+   "zh": "格拉塞散白蚁"
+  },
+  {
+   "authorship": "Ping, 1985",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes guangzhouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-guangzhouensis/",
+   "rank": "species",
+   "slug": "reticulitermes-guangzhouensis",
+   "zh": "广州散白蚁"
+  },
+  {
+   "authorship": "Li & Xiao, 1989",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes guilinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-guilinensis/",
+   "rank": "species",
+   "slug": "reticulitermes-guilinensis",
+   "zh": "桂林散白蚁"
+  },
+  {
+   "authorship": "He & Qui, 1990",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes guiyangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-guiyangensis/",
+   "rank": "species",
+   "slug": "reticulitermes-guiyangensis",
+   "zh": "贵阳散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes guizhouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-guizhouensis/",
+   "rank": "species",
+   "slug": "reticulitermes-guizhouensis",
+   "zh": "贵州散白蚁"
+  },
+  {
+   "authorship": "Gao, Pan, Ma & Shi, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes gulinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-gulinensis/",
+   "rank": "species",
+   "slug": "reticulitermes-gulinensis",
+   "zh": "古蔺散白蚁"
+  },
+  {
+   "authorship": "Banks, 1920",
+   "distribution": {
+    "en": "southeastern United States",
+    "es": "sudeste de Estados Unidos",
+    "zh": "美国东南部"
+   },
+   "latin": "Reticulitermes hageni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-hageni/",
+   "rank": "species",
+   "slug": "reticulitermes-hageni",
+   "zh": "哈根散白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1977",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes hainanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-hainanensis/",
+   "rank": "species",
+   "slug": "reticulitermes-hainanensis",
+   "zh": "海南散白蚁"
+  },
+  {
+   "authorship": "Banks, 1920",
+   "distribution": {
+    "en": "western North America, western United States, southwestern Canada",
+    "es": "oeste de Norteamérica, oeste de Estados Unidos, Canadá sudoccidental",
+    "zh": "北美西部、美国西部、加拿大西南部"
+   },
+   "latin": "Reticulitermes hesperus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-hesperus/",
+   "rank": "species",
+   "slug": "reticulitermes-hesperus",
+   "zh": "西部散白蚁"
+  },
+  {
+   "authorship": "Krishna, 2013",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes huangi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-huangi/",
+   "rank": "species",
+   "slug": "reticulitermes-huangi",
+   "zh": "黄氏散白蚁"
+  },
+  {
+   "authorship": "Li, 1980",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes huapingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-huapingensis/",
+   "rank": "species",
+   "slug": "reticulitermes-huapingensis",
+   "zh": "花坪散白蚁"
+  },
+  {
+   "authorship": "Ping & Huang, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes hubeiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-hubeiensis/",
+   "rank": "species",
+   "slug": "reticulitermes-hubeiensis",
+   "zh": "湖北散白蚁"
+  },
+  {
+   "authorship": "Tsai & Peng, 1980",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes hunanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-hunanensis/",
+   "rank": "species",
+   "slug": "reticulitermes-hunanensis",
+   "zh": "湖南散白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes hypsofrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-hypsofrons/",
+   "rank": "species",
+   "slug": "reticulitermes-hypsofrons",
+   "zh": "高额散白蚁"
+  },
+  {
+   "authorship": "Yang, Zhu & Huang, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes jiangchengensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-jiangchengensis/",
+   "rank": "species",
+   "slug": "reticulitermes-jiangchengensis",
+   "zh": "江城散白蚁"
+  },
+  {
+   "authorship": "Takematsu, 1999",
+   "distribution": {
+    "en": "Japan, Korean Peninsula, China, Taiwan, South Korea",
+    "es": "Japón, península de Corea, China, Taiwán, Corea del Sur",
+    "zh": "日本、朝鲜半岛、中国、台湾、韩国"
+   },
+   "latin": "Reticulitermes kanmonensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-kanmonensis/",
+   "rank": "species",
+   "slug": "reticulitermes-kanmonensis",
+   "zh": "关门散白蚁"
+  },
+  {
+   "authorship": "Hsia & Fan, 1965",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes labralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-labralis/",
+   "rank": "species",
+   "slug": "reticulitermes-labralis",
+   "zh": "圆唇散白蚁"
+  },
+  {
+   "authorship": "Li & Ma, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes largus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-largus/",
+   "rank": "species",
+   "slug": "reticulitermes-largus",
+   "zh": "大型散白蚁"
+  },
+  {
+   "authorship": "Ping, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes latilabris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-latilabris/",
+   "rank": "species",
+   "slug": "reticulitermes-latilabris",
+   "zh": "宽唇散白蚁"
+  },
+  {
+   "authorship": "Gao & Xia, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes leiboensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-leiboensis/",
+   "rank": "species",
+   "slug": "reticulitermes-leiboensis",
+   "zh": "雷波散白蚁"
+  },
+  {
+   "authorship": "Zhu, Huang, Wang & Han, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes leigongshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-leigongshanensis/",
+   "rank": "species",
+   "slug": "reticulitermes-leigongshanensis",
+   "zh": "雷公山散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes leptogulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-leptogulus/",
+   "rank": "species",
+   "slug": "reticulitermes-leptogulus",
+   "zh": "细颏散白蚁"
+  },
+  {
+   "authorship": "Hsia & Fan, 1965",
+   "distribution": {
+    "en": "East Asia, Taiwan, China",
+    "es": "Asia oriental, Taiwán, China",
+    "zh": "东亚、台湾、中国"
+   },
+   "latin": "Reticulitermes leptomandibularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-leptomandibularis/",
+   "rank": "species",
+   "slug": "reticulitermes-leptomandibularis",
+   "zh": "细颚散白蚁"
+  },
+  {
+   "authorship": "He & Qui, 1990",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes levatoriceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-levatoriceps/",
+   "rank": "species",
+   "slug": "reticulitermes-levatoriceps",
+   "zh": "隆头散白蚁"
+  },
+  {
+   "authorship": "Li & Ma, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes lianchengensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-lianchengensis/",
+   "rank": "species",
+   "slug": "reticulitermes-lianchengensis",
+   "zh": "连城散白蚁"
+  },
+  {
+   "authorship": "Ping & Huang, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes lii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-lii/",
+   "rank": "species",
+   "slug": "reticulitermes-lii",
+   "zh": "李氏散白蚁"
+  },
+  {
+   "authorship": "Ping, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes lingulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-lingulatus/",
+   "rank": "species",
+   "slug": "reticulitermes-lingulatus",
+   "zh": "舌唇散白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes longicephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-longicephalus/",
+   "rank": "species",
+   "slug": "reticulitermes-longicephalus",
+   "zh": "长头散白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes longigulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-longigulus/",
+   "rank": "species",
+   "slug": "reticulitermes-longigulus",
+   "zh": "长颏散白蚁"
+  },
+  {
+   "authorship": "Wang & Li, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes longipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-longipennis/",
+   "rank": "species",
+   "slug": "reticulitermes-longipennis",
+   "zh": "长翅散白蚁"
+  },
+  {
+   "authorship": "Clément, 1977",
+   "latin": "Reticulitermes lucifugus corsicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-lucifugus-corsicus/",
+   "rank": "subspecies",
+   "slug": "reticulitermes-lucifugus-corsicus",
+   "zh": "科西嘉亚种"
+  },
+  {
+   "authorship": "Rossi, 1792",
+   "latin": "Reticulitermes lucifugus lucifugus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-lucifugus-lucifugus/",
+   "rank": "subspecies",
+   "slug": "reticulitermes-lucifugus-lucifugus",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Ghesini, Luchetti & Marini, 2024",
+   "latin": "Reticulitermes lucifugus siculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-lucifugus-siculus/",
+   "rank": "subspecies",
+   "slug": "reticulitermes-lucifugus-siculus",
+   "zh": "西西里亚种"
+  },
+  {
+   "authorship": "Rossi, 1792",
+   "distribution": {
+    "en": "Mediterranean Europe, Southern Europe, West Asia, Central Europe, Eastern Europe (Algeria, Azerbaijan, Bosnia and Herzegovina, Croatia, Cyprus, Egypt, France, Germany, Greece, Iran, Iraq, Italy, Madeira (Portugal), Morocco, Portugal, Romania, Russia, Spain, Switzerland, Turkey, Ukraine, former Yugoslavia)",
+    "es": "Europa mediterránea, Europa meridional, Asia occidental, Europa central, Eastern Europe (Argelia, Azerbaiyán, Bosnia and Herzegovina, Croacia, Chipre, Egipto, Francia, Alemania, Grecia, Irán, Irak, Italia, Madeira (Portugal), Marruecos, Portugal, Rumanía, Rusia, España, Suiza, Turquía, Ucrania, antigua Yugoslavia)",
+    "zh": "地中海欧洲、南欧、西亚、中欧、东欧（阿尔及利亚、阿塞拜疆、波黑、克罗地亚、塞浦路斯、埃及、法国、德国、希腊、伊朗、伊拉克、意大利、马德拉群岛（葡萄牙）、摩洛哥、葡萄牙、罗马尼亚、俄罗斯、西班牙、瑞士、土耳其、乌克兰、南斯拉夫（旧））"
+   },
+   "latin": "Reticulitermes lucifugus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-lucifugus/",
+   "rank": "species",
+   "slug": "reticulitermes-lucifugus",
+   "zh": "暗黑散白蚁"
+  },
+  {
+   "authorship": "Zhu, Ma & Li, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes luofunicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-luofunicus/",
+   "rank": "species",
+   "slug": "reticulitermes-luofunicus",
+   "zh": "罗浮散白蚁"
+  },
+  {
+   "authorship": "Bathellier, 1927",
+   "distribution": {
+    "en": "Vietnam",
+    "es": "Vietnam",
+    "zh": "越南"
+   },
+   "latin": "Reticulitermes magdalenae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-magdalenae/",
+   "rank": "species",
+   "slug": "reticulitermes-magdalenae",
+   "zh": "马格达莱纳散白蚁"
+  },
+  {
+   "authorship": "Zhu, Huang & Wang, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes majiangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-majiangensis/",
+   "rank": "species",
+   "slug": "reticulitermes-majiangensis",
+   "zh": "麻江散白蚁"
+  },
+  {
+   "authorship": "Howard & Clément, 1985",
+   "distribution": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "zh": "美国"
+   },
+   "latin": "Reticulitermes malletei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-malletei/",
+   "rank": "species",
+   "slug": "reticulitermes-malletei",
+   "zh": "马利特散白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes mangshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-mangshanensis/",
+   "rank": "species",
+   "slug": "reticulitermes-mangshanensis",
+   "zh": "莽山散白蚁"
+  },
+  {
+   "authorship": "Zhu, Huang & Wang, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes maopingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-maopingensis/",
+   "rank": "species",
+   "slug": "reticulitermes-maopingensis",
+   "zh": "毛坪散白蚁"
+  },
+  {
+   "authorship": "Zhu, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes microcephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-microcephalus/",
+   "rank": "species",
+   "slug": "reticulitermes-microcephalus",
+   "zh": "小头散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes minutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-minutus/",
+   "rank": "species",
+   "slug": "reticulitermes-minutus",
+   "zh": "侏儒散白蚁"
+  },
+  {
+   "authorship": "He & Qui, 1990",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes mirogulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-mirogulus/",
+   "rank": "species",
+   "slug": "reticulitermes-mirogulus",
+   "zh": "奇颏散白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu & Zhao, 1985",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes mirus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-mirus/",
+   "rank": "species",
+   "slug": "reticulitermes-mirus",
+   "zh": "陌宽散白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1968",
+   "distribution": {
+    "en": "Japan",
+    "es": "Japón",
+    "zh": "日本"
+   },
+   "latin": "Reticulitermes miyatakei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-miyatakei/",
+   "rank": "species",
+   "slug": "reticulitermes-miyatakei",
+   "zh": "宫武散白蚁"
+  },
+  {
+   "authorship": "Chen & Ping, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes nanjiangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-nanjiangensis/",
+   "rank": "species",
+   "slug": "reticulitermes-nanjiangensis",
+   "zh": "南江散白蚁"
+  },
+  {
+   "authorship": "Lim & Forschler, 2012",
+   "distribution": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "zh": "美国"
+   },
+   "latin": "Reticulitermes nelsonae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-nelsonae/",
+   "rank": "species",
+   "slug": "reticulitermes-nelsonae",
+   "zh": "纳尔逊散白蚁"
+  },
+  {
+   "authorship": "Li & Huang, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes neochinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-neochinensis/",
+   "rank": "species",
+   "slug": "reticulitermes-neochinensis",
+   "zh": "新中华散白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1968",
+   "distribution": {
+    "en": "Japan",
+    "es": "Japón",
+    "zh": "日本"
+   },
+   "latin": "Reticulitermes okinawanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-okinawanus/",
+   "rank": "species",
+   "slug": "reticulitermes-okinawanus",
+   "zh": "冲绳散白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes oocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-oocephalus/",
+   "rank": "species",
+   "slug": "reticulitermes-oocephalus",
+   "zh": "蛋头散白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes oreophilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-oreophilus/",
+   "rank": "species",
+   "slug": "reticulitermes-oreophilus",
+   "zh": "喜山散白蚁"
+  },
+  {
+   "authorship": "Xia & Fan, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes ovatilabrum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-ovatilabrum/",
+   "rank": "species",
+   "slug": "reticulitermes-ovatilabrum",
+   "zh": "卵唇散白蚁"
+  },
+  {
+   "authorship": "Ping & Zhang, 1989",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes paralucifugus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-paralucifugus/",
+   "rank": "species",
+   "slug": "reticulitermes-paralucifugus",
+   "zh": "似暗散白蚁"
+  },
+  {
+   "authorship": "Li, 1979",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes parvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-parvus/",
+   "rank": "species",
+   "slug": "reticulitermes-parvus",
+   "zh": "小散白蚁"
+  },
+  {
+   "authorship": "Gao, Shi & Zhu, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes perangustus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-perangustus/",
+   "rank": "species",
+   "slug": "reticulitermes-perangustus",
+   "zh": "狭颏散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes periflaviceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-periflaviceps/",
+   "rank": "species",
+   "slug": "reticulitermes-periflaviceps",
+   "zh": "近黄胸散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes perilabralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-perilabralis/",
+   "rank": "species",
+   "slug": "reticulitermes-perilabralis",
+   "zh": "近圆唇散白蚁"
+  },
+  {
+   "authorship": "Ping, 1985",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes perilucifugus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-perilucifugus/",
+   "rank": "species",
+   "slug": "reticulitermes-perilucifugus",
+   "zh": "近暗散白蚁"
+  },
+  {
+   "authorship": "Tsai & Peng, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes pingjiangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-pingjiangensis/",
+   "rank": "species",
+   "slug": "reticulitermes-pingjiangensis",
+   "zh": "平江散白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes planifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-planifrons/",
+   "rank": "species",
+   "slug": "reticulitermes-planifrons",
+   "zh": "平额散白蚁"
+  },
+  {
+   "authorship": "Zhu, Huang & Wang, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes planimentus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-planimentus/",
+   "rank": "species",
+   "slug": "reticulitermes-planimentus",
+   "zh": "平颏散白蚁"
+  },
+  {
+   "authorship": "Gao, Pan, Ma & Shi, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes pseudaculabialis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-pseudaculabialis/",
+   "rank": "species",
+   "slug": "reticulitermes-pseudaculabialis",
+   "zh": "拟尖唇散白蚁"
+  },
+  {
+   "authorship": "Li & Ma, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes qingdaoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-qingdaoensis/",
+   "rank": "species",
+   "slug": "reticulitermes-qingdaoensis",
+   "zh": "青岛散白蚁"
+  },
+  {
+   "authorship": "Gao & Wang, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes qingjiangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-qingjiangensis/",
+   "rank": "species",
+   "slug": "reticulitermes-qingjiangensis",
+   "zh": "清江散白蚁"
+  },
+  {
+   "authorship": "Xia & Fan, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes rectis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-rectis/",
+   "rank": "species",
+   "slug": "reticulitermes-rectis",
+   "zh": "直缘散白蚁"
+  },
+  {
+   "authorship": "Chen, 2025",
+   "distribution": {
+    "en": "southern California, United States",
+    "es": "California meridional, Estados Unidos",
+    "zh": "美国加利福尼亚南部"
+   },
+   "latin": "Reticulitermes rusti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-rusti/",
+   "rank": "species",
+   "slug": "reticulitermes-rusti",
+   "zh": "鲁斯特散白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Reticulitermes saraswati",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-saraswati/",
+   "rank": "species",
+   "slug": "reticulitermes-saraswati",
+   "zh": "萨拉斯瓦特散白蚁"
+  },
+  {
+   "authorship": "Li & Xiao, 1989",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes setosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-setosus/",
+   "rank": "species",
+   "slug": "reticulitermes-setosus",
+   "zh": "刚毛散白蚁"
+  },
+  {
+   "authorship": "Li & Xiao, 1989",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes solidimandibulas",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-solidimandibulas/",
+   "rank": "species",
+   "slug": "reticulitermes-solidimandibulas",
+   "zh": "粗颚散白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1968",
+   "latin": "Reticulitermes speratus kyushuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-speratus-kyushuensis/",
+   "rank": "subspecies",
+   "slug": "reticulitermes-speratus-kyushuensis",
+   "zh": "九州亚种"
+  },
+  {
+   "authorship": "Morimoto, 1968",
+   "latin": "Reticulitermes speratus leptolabralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-speratus-leptolabralis/",
+   "rank": "subspecies",
+   "slug": "reticulitermes-speratus-leptolabralis",
+   "zh": "细唇亚种"
+  },
+  {
+   "authorship": "Kolbe, 1885",
+   "latin": "Reticulitermes speratus speratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-speratus-speratus/",
+   "rank": "subspecies",
+   "slug": "reticulitermes-speratus-speratus",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Kolbe, 1885",
+   "distribution": {
+    "en": "Japan, Korean Peninsula, northeastern China, Taiwan, Russia, United States",
+    "es": "Japón, península de Corea, China nororiental, Taiwán, Rusia, Estados Unidos",
+    "zh": "日本、朝鲜半岛、中国东北部、台湾、俄罗斯、美国"
+   },
+   "latin": "Reticulitermes speratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-speratus/",
+   "rank": "species",
+   "slug": "reticulitermes-speratus",
+   "zh": "栖北散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes subligulosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-subligulosus/",
+   "rank": "species",
+   "slug": "reticulitermes-subligulosus",
+   "zh": "近舌唇散白蚁"
+  },
+  {
+   "authorship": "Ping, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes sublongicapitatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-sublongicapitatus/",
+   "rank": "species",
+   "slug": "reticulitermes-sublongicapitatus",
+   "zh": "似长头散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes sylvestris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-sylvestris/",
+   "rank": "species",
+   "slug": "reticulitermes-sylvestris",
+   "zh": "林海散白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes testudineus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-testudineus/",
+   "rank": "species",
+   "slug": "reticulitermes-testudineus",
+   "zh": "龟唇散白蚁"
+  },
+  {
+   "authorship": "Zhu & Huang, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes tianpingshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-tianpingshanensis/",
+   "rank": "species",
+   "slug": "reticulitermes-tianpingshanensis",
+   "zh": "天平山散白蚁"
+  },
+  {
+   "authorship": "Huang & Han, 1988",
+   "distribution": {
+    "en": "China (Tibet)",
+    "es": "China (Tíbet)",
+    "zh": "中国西藏"
+   },
+   "latin": "Reticulitermes tibetanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-tibetanus/",
+   "rank": "species",
+   "slug": "reticulitermes-tibetanus",
+   "zh": "西藏散白蚁"
+  },
+  {
+   "authorship": "Banks, 1920",
+   "distribution": {
+    "en": "western North America, western United States, northern Mexico",
+    "es": "oeste de Norteamérica, oeste de Estados Unidos, México septentrional",
+    "zh": "北美西部、美国西部、墨西哥北部"
+   },
+   "latin": "Reticulitermes tibialis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-tibialis/",
+   "rank": "species",
+   "slug": "reticulitermes-tibialis",
+   "zh": "黑胫散白蚁"
+  },
+  {
+   "authorship": "Chhotani & Das, 1983",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Reticulitermes tirapi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-tirapi/",
+   "rank": "species",
+   "slug": "reticulitermes-tirapi",
+   "zh": "特拉普散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes translucens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-translucens/",
+   "rank": "species",
+   "slug": "reticulitermes-translucens",
+   "zh": "端明散白蚁"
+  },
+  {
+   "authorship": "Ping, 1985",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes trichocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-trichocephalus/",
+   "rank": "species",
+   "slug": "reticulitermes-trichocephalus",
+   "zh": "毛头散白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes tricholabralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-tricholabralis/",
+   "rank": "species",
+   "slug": "reticulitermes-tricholabralis",
+   "zh": "毛唇散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes trichothorax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-trichothorax/",
+   "rank": "species",
+   "slug": "reticulitermes-trichothorax",
+   "zh": "毛胸散白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes tricolorus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-tricolorus/",
+   "rank": "species",
+   "slug": "reticulitermes-tricolorus",
+   "zh": "三色散白蚁"
+  },
+  {
+   "authorship": "Bagnères, Uva & Clément, 2003",
+   "distribution": {
+    "en": "Europe, Croatia, Greece, Italy, France",
+    "es": "Europa, Croacia, Grecia, Italia, Francia",
+    "zh": "欧洲、克罗地亚、希腊、意大利、法国"
+   },
+   "latin": "Reticulitermes urbis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-urbis/",
+   "rank": "species",
+   "slug": "reticulitermes-urbis",
+   "zh": "城市散白蚁"
+  },
+  {
+   "authorship": "Banks, 1907",
+   "distribution": {
+    "en": "eastern United States",
+    "es": "este de Estados Unidos",
+    "zh": "美国东部"
+   },
+   "latin": "Reticulitermes virginicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-virginicus/",
+   "rank": "species",
+   "slug": "reticulitermes-virginicus",
+   "zh": "弗吉尼亚散白蚁"
+  },
+  {
+   "authorship": "Huang & Yin, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes wugangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-wugangensis/",
+   "rank": "species",
+   "slug": "reticulitermes-wugangensis",
+   "zh": "武冈散白蚁"
+  },
+  {
+   "authorship": "Li & Huang, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes wugongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-wugongensis/",
+   "rank": "species",
+   "slug": "reticulitermes-wugongensis",
+   "zh": "武宫散白蚁"
+  },
+  {
+   "authorship": "Li & Huang, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes wuyishanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-wuyishanensis/",
+   "rank": "species",
+   "slug": "reticulitermes-wuyishanensis",
+   "zh": "武夷山散白蚁"
+  },
+  {
+   "authorship": "Ping & Liu, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes xingshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-xingshanensis/",
+   "rank": "species",
+   "slug": "reticulitermes-xingshanensis",
+   "zh": "兴山散白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes xingyiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-xingyiensis/",
+   "rank": "species",
+   "slug": "reticulitermes-xingyiensis",
+   "zh": "兴义散白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1968",
+   "distribution": {
+    "en": "Japan, China",
+    "es": "Japón, China",
+    "zh": "日本、中国"
+   },
+   "latin": "Reticulitermes yaeyamanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-yaeyamanus/",
+   "rank": "species",
+   "slug": "reticulitermes-yaeyamanus",
+   "zh": "八重山散白蚁"
+  },
+  {
+   "authorship": "Zhu, Huang & Li, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes yinae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-yinae/",
+   "rank": "species",
+   "slug": "reticulitermes-yinae",
+   "zh": "尹氏散白蚁"
+  },
+  {
+   "authorship": "Tsai & Li, 1977",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes yingdeensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-yingdeensis/",
+   "rank": "species",
+   "slug": "reticulitermes-yingdeensis",
+   "zh": "英德散白蚁"
+  },
+  {
+   "authorship": "Huang & Tong, 1980",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes yizhangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-yizhangensis/",
+   "rank": "species",
+   "slug": "reticulitermes-yizhangensis",
+   "zh": "宜章散白蚁"
+  },
+  {
+   "authorship": "Ping, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes yongdingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-yongdingensis/",
+   "rank": "species",
+   "slug": "reticulitermes-yongdingensis",
+   "zh": "永定散白蚁"
+  },
+  {
+   "authorship": "Li & Huang, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes yunsiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-yunsiensis/",
+   "rank": "species",
+   "slug": "reticulitermes-yunsiensis",
+   "zh": "云寺散白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Reticulitermes zhaoi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-zhaoi/",
+   "rank": "species",
+   "slug": "reticulitermes-zhaoi",
+   "zh": "赵氏散白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/reticulitermes/",
+ "slug": "reticulitermes",
+ "version": "2026.11.21",
+ "zh": "散白蚁属"
+}

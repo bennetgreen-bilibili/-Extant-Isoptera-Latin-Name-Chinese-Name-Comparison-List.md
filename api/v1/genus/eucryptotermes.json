@@ -1,0 +1,59 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/eucryptotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "eucryptotermes",
+   "latin": "Eucryptotermes",
+   "zh": "真砂白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Eucryptotermes",
+ "members": [
+  {
+   "authorship": "Constantino, 1997",
+   "distribution": {
+    "en": "South America, Brazil, French Guiana",
+    "es": "Sudamérica, Brasil, Guayana Francesa",
+    "zh": "南美洲、巴西、法属圭亚那"
+   },
+   "latin": "Eucryptotermes breviceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eucryptotermes-breviceps/",
+   "rank": "species",
+   "slug": "eucryptotermes-breviceps",
+   "zh": "短头真砂白蚁"
+  },
+  {
+   "authorship": "Müller, 1873",
+   "distribution": {
+    "en": "South America, Brazil, Argentina",
+    "es": "Sudamérica, Brasil, Argentina",
+    "zh": "南美洲、巴西、阿根廷"
+   },
+   "latin": "Eucryptotermes hagenii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eucryptotermes-hagenii/",
+   "rank": "species",
+   "slug": "eucryptotermes-hagenii",
+   "zh": "哈根真砂白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/eucryptotermes/",
+ "slug": "eucryptotermes",
+ "version": "2026.11.21",
+ "zh": "真砂白蚁属"
+}

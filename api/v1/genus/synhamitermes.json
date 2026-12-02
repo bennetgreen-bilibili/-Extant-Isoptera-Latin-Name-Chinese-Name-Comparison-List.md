@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/synhamitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "synhamitermes",
+   "latin": "Synhamitermes",
+   "zh": "同钩白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Synhamitermes",
+ "members": [
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Synhamitermes ceylonicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/synhamitermes-ceylonicus/",
+   "rank": "species",
+   "slug": "synhamitermes-ceylonicus",
+   "zh": "锡兰同钩白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Synhamitermes colombensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/synhamitermes-colombensis/",
+   "rank": "species",
+   "slug": "synhamitermes-colombensis",
+   "zh": "科伦坡同钩白蚁"
+  },
+  {
+   "authorship": "Thakur, 1989",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Synhamitermes labioangulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/synhamitermes-labioangulatus/",
+   "rank": "species",
+   "slug": "synhamitermes-labioangulatus",
+   "zh": "角唇同钩白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "southeastern South America, Argentina/Paraguay/Uruguay, South Asia, India",
+    "es": "Sudamérica sudoriental, Argentina/Paraguay/Uruguay, Asia meridional, India",
+    "zh": "南美东南部、阿根廷/巴拉圭/乌拉圭、南亚、印度"
+   },
+   "latin": "Synhamitermes quadriceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/synhamitermes-quadriceps/",
+   "rank": "species",
+   "slug": "synhamitermes-quadriceps",
+   "zh": "方头同钩白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/synhamitermes/",
+ "slug": "synhamitermes",
+ "version": "2026.11.21",
+ "zh": "同钩白蚁属"
+}

@@ -1,0 +1,778 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/macrotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "macrotermes",
+   "latin": "Macrotermes",
+   "zh": "大白蚁属"
+  },
+  "subfamily": {
+   "id": "macrotermitinae",
+   "latin": "Macrotermitinae",
+   "zh": "大白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 57,
+  "subspecies": 0
+ },
+ "latin": "Macrotermes",
+ "members": [
+  {
+   "authorship": "Ping, 1985",
+   "distribution": {
+    "en": "Yunnan, China, Ruili",
+    "es": "Yunnan, China, Ruili",
+    "zh": "中国云南、瑞丽"
+   },
+   "latin": "Macrotermes acrocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-acrocephalus/",
+   "rank": "species",
+   "slug": "macrotermes-acrocephalus",
+   "zh": "隆头大白蚁"
+  },
+  {
+   "authorship": "Tho, 1975",
+   "distribution": {
+    "en": "Southeast Asia, Malay Peninsula, Sumatra, Indonesia, Malaysia",
+    "es": "Sudeste asiático, península de Malaca, Sumatra, Indonesia, Malasia",
+    "zh": "东南亚、马来半岛、印度尼西亚苏门答腊、马来西亚"
+   },
+   "latin": "Macrotermes ahmadi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-ahmadi/",
+   "rank": "species",
+   "slug": "macrotermes-ahmadi",
+   "zh": "阿哈默德大白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "South Asia, India, Bangladesh",
+    "es": "Asia meridional, India, Bangladés",
+    "zh": "南亚、印度、孟加拉国"
+   },
+   "latin": "Macrotermes aleemi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-aleemi/",
+   "rank": "species",
+   "slug": "macrotermes-aleemi",
+   "zh": "阿利姆大白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "Central Africa, Republic of the Congo, Democratic Republic of the Congo, Cameroon, Central African Republic, Angola, Gabon, Nigeria, Sudan",
+    "es": "África central, República del Congo, República Democrática del Congo, Camerún, República Centroafricana, Angola, Gabón, Nigeria, Sudán",
+    "zh": "中非、刚果共和国、刚果民主共和国、喀麦隆、中非共和国、安哥拉、加蓬、尼日利亚、苏丹"
+   },
+   "latin": "Macrotermes amplus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-amplus/",
+   "rank": "species",
+   "slug": "macrotermes-amplus",
+   "zh": "体大大白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Southeast Asia, East Asia, Thailand, Vietnam, Cambodia, Laos, China, India, Myanmar",
+    "es": "Sudeste asiático, Asia oriental, Tailandia, Vietnam, Camboya, Laos, China, India, Myanmar",
+    "zh": "东南亚、东亚、泰国、越南、柬埔寨、老挝、中国、印度、缅甸"
+   },
+   "latin": "Macrotermes annandalei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-annandalei/",
+   "rank": "species",
+   "slug": "macrotermes-annandalei",
+   "zh": "土垄大白蚁"
+  },
+  {
+   "authorship": "Light, 1924",
+   "distribution": {
+    "en": "East Asia, China, Hong Kong, China, Macau, China, Vietnam",
+    "es": "Asia oriental, China, Hong Kong, China, Macao, China, Vietnam",
+    "zh": "东亚、中国、中国香港、中国澳门、越南"
+   },
+   "latin": "Macrotermes barneyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-barneyi/",
+   "rank": "species",
+   "slug": "macrotermes-barneyi",
+   "zh": "黄翅大白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Southeast Asia, Singapore, Malaysia",
+    "es": "Sudeste asiático, Singapur, Malasia",
+    "zh": "东南亚、新加坡、马来西亚"
+   },
+   "latin": "Macrotermes beaufortensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-beaufortensis/",
+   "rank": "species",
+   "slug": "macrotermes-beaufortensis",
+   "zh": "保佛大白蚁"
+  },
+  {
+   "authorship": "Smeathman, 1781",
+   "distribution": {
+    "en": "Old World tropics, Côte d'Ivoire, Senegal, Togo, Benin, Ghana, Angola, Cameroon, Central African Republic, Congo, Democratic Republic of the Congo, Eritrea, Ethiopia, Guinea, Guinea-Bissau, Kenya, Liberia, Malawi, Mauritania, Mozambique, Niger, Nigeria, Sierra Leone, Somalia, Sudan, Tanzania, Uganda, Yemen",
+    "es": "trópicos del Viejo Mundo, Costa de Marfil, Senegal, Togo, Benín, Ghana, Angola, Camerún, República Centroafricana, Congo, República Democrática del Congo, Eritrea, Etiopía, Guinea, Guinea-Bisáu, Kenia, Liberia, Malaui, Mauritania, Mozambique, Níger, Nigeria, Sierra Leona, Somalia, Sudán, Tanzania, Uganda, Yemen",
+    "zh": "旧热带界、科特迪瓦、塞内加尔、多哥、贝宁、加纳、安哥拉、喀麦隆、中非共和国、刚果、刚果民主共和国、厄立特里亚、埃塞俄比亚、几内亚、几内亚比绍、肯尼亚、利比里亚、马拉维、毛里塔尼亚、莫桑比克、尼日尔、尼日利亚、塞拉利昂、索马里、苏丹、坦桑尼亚、乌干达、也门"
+   },
+   "latin": "Macrotermes bellicosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-bellicosus/",
+   "rank": "species",
+   "slug": "macrotermes-bellicosus",
+   "zh": "勇猛大白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Southeast Asia, East Asia, Singapore, Malaysia, Thailand, Cambodia, Indonesia, Vietnam",
+    "es": "Sudeste asiático, Asia oriental, Singapur, Malasia, Tailandia, Camboya, Indonesia, Vietnam",
+    "zh": "东南亚、东亚、新加坡、马来西亚、泰国、柬埔寨、印度尼西亚、越南"
+   },
+   "latin": "Macrotermes carbonarius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-carbonarius/",
+   "rank": "species",
+   "slug": "macrotermes-carbonarius",
+   "zh": "炭色大白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Southeast Asia, East Asia, China, Thailand",
+    "es": "Sudeste asiático, Asia oriental, China, Tailandia",
+    "zh": "东南亚、东亚、中国、泰国"
+   },
+   "latin": "Macrotermes chaiglomi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-chaiglomi/",
+   "rank": "species",
+   "slug": "macrotermes-chaiglomi",
+   "zh": "蔡格洛姆大白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1993",
+   "distribution": {
+    "en": "Guangdong, China, Shixing Chebaling",
+    "es": "Guangdong, China, Shixing Chebaling",
+    "zh": "中国广东、始兴车八岭"
+   },
+   "latin": "Macrotermes chebalingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-chebalingensis/",
+   "rank": "species",
+   "slug": "macrotermes-chebalingensis",
+   "zh": "车八岭大白蚁"
+  },
+  {
+   "authorship": "Ping, 1985",
+   "distribution": {
+    "en": "Yunnan, China, Yingjiang",
+    "es": "Yunnan, China, Yingjiang",
+    "zh": "中国云南、盈江"
+   },
+   "latin": "Macrotermes choui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-choui/",
+   "rank": "species",
+   "slug": "macrotermes-choui",
+   "zh": "周氏大白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1985",
+   "distribution": {
+    "en": "Sichuan, China, Dechang",
+    "es": "Sichuan, China, Dechang",
+    "zh": "中国四川、德昌"
+   },
+   "latin": "Macrotermes constrictus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-constrictus/",
+   "rank": "species",
+   "slug": "macrotermes-constrictus",
+   "zh": "缢颏大白蚁"
+  },
+  {
+   "authorship": "König, 1779",
+   "distribution": {
+    "en": "South Asia, India, Sri Lanka",
+    "es": "Asia meridional, India, Sri Lanka",
+    "zh": "南亚、印度、斯里兰卡"
+   },
+   "latin": "Macrotermes convulsionarius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-convulsionarius/",
+   "rank": "species",
+   "slug": "macrotermes-convulsionarius",
+   "zh": "震撼大白蚁"
+  },
+  {
+   "authorship": "Zhu, 1995",
+   "distribution": {
+    "en": "Yunnan, China, Jinggu",
+    "es": "Yunnan, China, Jinggu",
+    "zh": "中国云南、景谷"
+   },
+   "latin": "Macrotermes declivatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-declivatus/",
+   "rank": "species",
+   "slug": "macrotermes-declivatus",
+   "zh": "箕头大白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1983",
+   "distribution": {
+    "en": "Yunnan, China, Xiaomenglun, Hainan, Xinglong, Guangxi, Pingxiang",
+    "es": "Yunnan, China, Xiaomenglun, Hainan, Xinglong, Guangxi, Pingxiang",
+    "zh": "中国云南、小勐仑、海南、兴隆、广西、凭祥"
+   },
+   "latin": "Macrotermes denticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-denticulatus/",
+   "rank": "species",
+   "slug": "macrotermes-denticulatus",
+   "zh": "细齿大白蚁"
+  },
+  {
+   "authorship": "Gerstäcker, 1891",
+   "distribution": {
+    "en": "Old World tropics, West Africa, East Africa, southern Africa, Benin, Central African Republic, Democratic Republic of the Congo, Ghana, Guinea, Kenya, Malawi, Mozambique, South Africa, Eswatini, Tanzania, Uganda, Zambia, Zimbabwe",
+    "es": "trópicos del Viejo Mundo, África occidental, África oriental, África austral, Benín, República Centroafricana, República Democrática del Congo, Ghana, Guinea, Kenia, Malaui, Mozambique, Sudáfrica, Esuatini, Tanzania, Uganda, Zambia, Zimbabue",
+    "zh": "旧热带界、西非、东非、非洲南部、贝宁、中非共和国、刚果民主共和国、加纳、几内亚、肯尼亚、马拉维、莫桑比克、南非、斯威士兰、坦桑尼亚、乌干达、赞比亚、津巴布韦"
+   },
+   "latin": "Macrotermes falciger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-falciger/",
+   "rank": "species",
+   "slug": "macrotermes-falciger",
+   "zh": "镰刀大白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Old World tropics, Indonesia, Malaysia, Philippines, Singapore, Thailand, Cambodia, Timor-Leste, Myanmar, Vietnam",
+    "es": "trópicos del Viejo Mundo, Indonesia, Malasia, Filipinas, Singapur, Tailandia, Camboya, Timor Oriental, Myanmar, Vietnam",
+    "zh": "旧热带界、印度尼西亚、马来西亚、菲律宾、新加坡、泰国、柬埔寨、东帝汶、缅甸、越南"
+   },
+   "latin": "Macrotermes gilvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-gilvus/",
+   "rank": "species",
+   "slug": "macrotermes-gilvus",
+   "zh": "暗黄大白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1900",
+   "distribution": {
+    "en": "West Africa, Togo",
+    "es": "África occidental, Togo",
+    "zh": "西非、多哥"
+   },
+   "latin": "Macrotermes gratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-gratus/",
+   "rank": "species",
+   "slug": "macrotermes-gratus",
+   "zh": "可爱大白蚁"
+  },
+  {
+   "authorship": "Han, 1986",
+   "distribution": {
+    "en": "Guangxi, China, Nanning",
+    "es": "Guangxi, China, Nanning",
+    "zh": "中国广西、南宁"
+   },
+   "latin": "Macrotermes guangxiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-guangxiensis/",
+   "rank": "species",
+   "slug": "macrotermes-guangxiensis",
+   "zh": "广西大白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1983",
+   "distribution": {
+    "en": "China (Hainan); Yunnan (Pingbian), China",
+    "es": "China (Hainan); Yunnan (Pingbian), China",
+    "zh": "中国海南、云南（屏边）"
+   },
+   "latin": "Macrotermes hainanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-hainanensis/",
+   "rank": "species",
+   "slug": "macrotermes-hainanensis",
+   "zh": "海南大白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1914",
+   "distribution": {
+    "en": "Old World tropics, West Africa, East Africa, Ethiopia, Guinea, Kenya, Nigeria, Somalia, Sudan, Tanzania",
+    "es": "trópicos del Viejo Mundo, África occidental, África oriental, Etiopía, Guinea, Kenia, Nigeria, Somalia, Sudán, Tanzania",
+    "zh": "旧热带界、西非、东非、埃塞俄比亚、几内亚、肯尼亚、尼日利亚、索马里、苏丹、坦桑尼亚"
+   },
+   "latin": "Macrotermes herus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-herus/",
+   "rank": "species",
+   "slug": "macrotermes-herus",
+   "zh": "优势大白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1956",
+   "distribution": {
+    "en": "Myanmar, northeastern India",
+    "es": "Myanmar, India nororiental",
+    "zh": "缅甸、印度东北部"
+   },
+   "latin": "Macrotermes hopini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-hopini/",
+   "rank": "species",
+   "slug": "macrotermes-hopini",
+   "zh": "和平大白蚁"
+  },
+  {
+   "authorship": "He & Qiu, 1990",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Macrotermes incisus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-incisus/",
+   "rank": "species",
+   "slug": "macrotermes-incisus",
+   "zh": "凹缘大白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Central African Republic, Democratic Republic of the Congo",
+    "es": "República Centroafricana, República Democrática del Congo",
+    "zh": "中非、刚果民主共和国"
+   },
+   "latin": "Macrotermes ituriensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-ituriensis/",
+   "rank": "species",
+   "slug": "macrotermes-ituriensis",
+   "zh": "伊图里大白蚁"
+  },
+  {
+   "authorship": "Grassé & Noirot, 1951",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Democratic Republic of the Congo, Gabon, Guinea, Nigeria, Senegal, Sierra Leone",
+    "es": "África occidental, Costa de Marfil, República Democrática del Congo, Gabón, Guinea, Nigeria, Senegal, Sierra Leona",
+    "zh": "西非、科特迪瓦、刚果民主共和国、加蓬、几内亚、尼日利亚、塞内加尔、塞拉利昂"
+   },
+   "latin": "Macrotermes ivorensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-ivorensis/",
+   "rank": "species",
+   "slug": "macrotermes-ivorensis",
+   "zh": "象牙海岸大白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1985",
+   "distribution": {
+    "en": "China (Yunnan), Jinghong",
+    "es": "China (Yunnan), Jinghong",
+    "zh": "中国云南、景洪"
+   },
+   "latin": "Macrotermes jinghongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-jinghongensis/",
+   "rank": "species",
+   "slug": "macrotermes-jinghongensis",
+   "zh": "景洪大白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "northeastern India, Bhutan",
+    "es": "India nororiental, Bután",
+    "zh": "印度东北部、不丹"
+   },
+   "latin": "Macrotermes khajuriai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-khajuriai/",
+   "rank": "species",
+   "slug": "macrotermes-khajuriai",
+   "zh": "哈贾瑞大白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Nepal, Malaysia",
+    "es": "Nepal, Malasia",
+    "zh": "尼泊尔、马来西亚"
+   },
+   "latin": "Macrotermes latignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-latignathus/",
+   "rank": "species",
+   "slug": "macrotermes-latignathus",
+   "zh": "宽颚大白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1896",
+   "distribution": {
+    "en": "Central Africa, Cameroon, Republic of the Congo, Gabon, Democratic Republic of the Congo, Nigeria, Tanzania",
+    "es": "África central, Camerún, República del Congo, Gabón, República Democrática del Congo, Nigeria, Tanzania",
+    "zh": "中非、喀麦隆、刚果共和国、加蓬、刚果民主共和国、尼日利亚、坦桑尼亚"
+   },
+   "latin": "Macrotermes lilljeborgi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-lilljeborgi/",
+   "rank": "species",
+   "slug": "macrotermes-lilljeborgi",
+   "zh": "利勒伯格大白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1983",
+   "distribution": {
+    "en": "Hainan, China, Diaoluo Mountain, Guangxi",
+    "es": "Hainan, China, Diaoluo Mountain, Guangxi",
+    "zh": "中国海南、吊罗山、广西"
+   },
+   "latin": "Macrotermes longiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-longiceps/",
+   "rank": "species",
+   "slug": "macrotermes-longiceps",
+   "zh": "长头大白蚁"
+  },
+  {
+   "authorship": "Zhu & Luo, 1987",
+   "distribution": {
+    "en": "Guangxi, China, Beihai",
+    "es": "Guangxi, China, Beihai",
+    "zh": "中国广西、北海"
+   },
+   "latin": "Macrotermes longimentis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-longimentis/",
+   "rank": "species",
+   "slug": "macrotermes-longimentis",
+   "zh": "长颏大白蚁"
+  },
+  {
+   "authorship": "Lin & Shi, 1982",
+   "distribution": {
+    "en": "Guangdong, China, Dianbai",
+    "es": "Guangdong, China, Dianbai",
+    "zh": "中国广东、电白"
+   },
+   "latin": "Macrotermes luokengensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-luokengensis/",
+   "rank": "species",
+   "slug": "macrotermes-luokengensis",
+   "zh": "罗坑大白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Southeast Asia, Vietnam, Thailand",
+    "es": "Sudeste asiático, Vietnam, Tailandia",
+    "zh": "东南亚、越南、泰国"
+   },
+   "latin": "Macrotermes maesodensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-maesodensis/",
+   "rank": "species",
+   "slug": "macrotermes-maesodensis",
+   "zh": "湄索德大白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia, Indonesia, Singapore, Cambodia, Thailand, Vietnam",
+    "es": "Sudeste asiático, Malasia, Indonesia, Singapur, Camboya, Tailandia, Vietnam",
+    "zh": "东南亚、马来西亚、印度尼西亚、新加坡、柬埔寨、泰国、越南"
+   },
+   "latin": "Macrotermes malaccensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-malaccensis/",
+   "rank": "species",
+   "slug": "macrotermes-malaccensis",
+   "zh": "马六甲大白蚁"
+  },
+  {
+   "authorship": "Huang & Han, 1988",
+   "distribution": {
+    "en": "Tibet, China, Medog",
+    "es": "Tíbet, China, Medog",
+    "zh": "中国西藏、墨脱"
+   },
+   "latin": "Macrotermes meidoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-meidoensis/",
+   "rank": "species",
+   "slug": "macrotermes-meidoensis",
+   "zh": "梅多大白蚁"
+  },
+  {
+   "authorship": "Han, 1986",
+   "distribution": {
+    "en": "Yunnan, China, Damenglong",
+    "es": "Yunnan, China, Damenglong",
+    "zh": "中国云南、大勐龙"
+   },
+   "latin": "Macrotermes menglongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-menglongensis/",
+   "rank": "species",
+   "slug": "macrotermes-menglongensis",
+   "zh": "勐龙大白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1914",
+   "distribution": {
+    "en": "Old World tropics, East Africa, southern Africa, Angola, Botswana, Cameroon, Kenya, Malawi, Mozambique, Namibia, South Africa, Eswatini, Tanzania, Zambia, Zimbabwe",
+    "es": "trópicos del Viejo Mundo, África oriental, África austral, Angola, Botsuana, Camerún, Kenia, Malaui, Mozambique, Namibia, Sudáfrica, Esuatini, Tanzania, Zambia, Zimbabue",
+    "zh": "旧热带界、东非、非洲南部、安哥拉、博茨瓦纳、喀麦隆、肯尼亚、马拉维、莫桑比克、纳米比亚、南非、斯威士兰、坦桑尼亚、赞比亚、津巴布韦"
+   },
+   "latin": "Macrotermes michaelseni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-michaelseni/",
+   "rank": "species",
+   "slug": "macrotermes-michaelseni",
+   "zh": "米夏埃尔森大白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Old World tropics, West Africa, Central Africa, East Africa, southern Africa, Angola, Botswana, Central African Republic, Chad, Congo, Democratic Republic of the Congo, Eritrea, Ghana, Guinea, Guinea-Bissau, Côte d'Ivoire, Kenya, Liberia, Madagascar, Malawi, Mozambique, Namibia, Nigeria, Senegal, South Africa, Sudan, Tanzania, Togo, Uganda, Zambia, Zimbabwe",
+    "es": "trópicos del Viejo Mundo, África occidental, África central, África oriental, África austral, Angola, Botsuana, República Centroafricana, Chad, Congo, República Democrática del Congo, Eritrea, Ghana, Guinea, Guinea-Bisáu, Costa de Marfil, Kenia, Liberia, Madagascar, Malaui, Mozambique, Namibia, Nigeria, Senegal, Sudáfrica, Sudán, Tanzania, Togo, Uganda, Zambia, Zimbabue",
+    "zh": "旧热带界、西非、中非、东非、非洲南部、安哥拉、博茨瓦纳、中非共和国、乍得、刚果、刚果民主共和国、厄立特里亚、加纳、几内亚、几内亚比绍、科特迪瓦、肯尼亚、利比里亚、马达加斯加、马拉维、莫桑比克、纳米比亚、尼日利亚、塞内加尔、南非、苏丹、坦桑尼亚、多哥、乌干达、赞比亚、津巴布韦"
+   },
+   "latin": "Macrotermes natalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-natalensis/",
+   "rank": "species",
+   "slug": "macrotermes-natalensis",
+   "zh": "纳塔尔大白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1898",
+   "distribution": {
+    "en": "Central African Republic, Cameroon",
+    "es": "República Centroafricana, Camerún",
+    "zh": "中非、喀麦隆"
+   },
+   "latin": "Macrotermes niger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-niger/",
+   "rank": "species",
+   "slug": "macrotermes-niger",
+   "zh": "黑色大白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1900",
+   "distribution": {
+    "en": "Central Africa, Cameroon, Congo, Democratic Republic of the Congo, Gabon",
+    "es": "África central, Camerún, Congo, República Democrática del Congo, Gabón",
+    "zh": "中非、喀麦隆、刚果、刚果民主共和国、加蓬"
+   },
+   "latin": "Macrotermes nobilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-nobilis/",
+   "rank": "species",
+   "slug": "macrotermes-nobilis",
+   "zh": "闻名大白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1985",
+   "distribution": {
+    "en": "Guizhou, China, Xingyi",
+    "es": "Guizhou, China, Xingyi",
+    "zh": "中国贵州、兴义"
+   },
+   "latin": "Macrotermes orthognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-orthognathus/",
+   "rank": "species",
+   "slug": "macrotermes-orthognathus",
+   "zh": "直颚大白蚁"
+  },
+  {
+   "authorship": "Li & Xiao, 1989",
+   "distribution": {
+    "en": "Guangxi (Hexian, Huashuichong) and Yunnan (Pingbian), China",
+    "es": "Guangxi (Hexian, Huashuichong) and Yunnan (Pingbian), China",
+    "zh": "中国广西（贺县滑水冲）、云南（屏边）"
+   },
+   "latin": "Macrotermes peritrimorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-peritrimorphus/",
+   "rank": "species",
+   "slug": "macrotermes-peritrimorphus",
+   "zh": "近三型大白蚁"
+  },
+  {
+   "authorship": "Gao & Lau, 1996",
+   "distribution": {
+    "en": "China (Hong Kong)",
+    "es": "China (Hong Kong)",
+    "zh": "中国香港"
+   },
+   "latin": "Macrotermes planicapitatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-planicapitatus/",
+   "rank": "species",
+   "slug": "macrotermes-planicapitatus",
+   "zh": "平头大白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Macrotermes probeaufortensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-probeaufortensis/",
+   "rank": "species",
+   "slug": "macrotermes-probeaufortensis",
+   "zh": "似保佛大白蚁"
+  },
+  {
+   "authorship": "Rouland, 1993",
+   "distribution": {
+    "en": "Cameroon, Congo",
+    "es": "Camerún, Congo",
+    "zh": "喀麦隆、刚果"
+   },
+   "latin": "Macrotermes renouxi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-renouxi/",
+   "rank": "species",
+   "slug": "macrotermes-renouxi",
+   "zh": "勒努大白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "Southeast Asia, Myanmar, Bangladesh, India",
+    "es": "Sudeste asiático, Myanmar, Bangladés, India",
+    "zh": "东南亚、缅甸、孟加拉国、印度"
+   },
+   "latin": "Macrotermes serrulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-serrulatus/",
+   "rank": "species",
+   "slug": "macrotermes-serrulatus",
+   "zh": "细锯齿大白蚁"
+  },
+  {
+   "authorship": "Oshima, 1913",
+   "distribution": {
+    "en": "Singapore",
+    "es": "Singapur",
+    "zh": "新加坡"
+   },
+   "latin": "Macrotermes singaporensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-singaporensis/",
+   "rank": "species",
+   "slug": "macrotermes-singaporensis",
+   "zh": "新加坡大白蚁"
+  },
+  {
+   "authorship": "Rambur, 1842",
+   "distribution": {
+    "en": "Old World tropics, Kenya, Ethiopia, Tanzania, Senegal, Côte d'Ivoire, Angola, Benin, Botswana, Burundi, Central African Republic, Chad, Democratic Republic of the Congo, Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Malawi, Mali, Mozambique, Namibia, Nigeria, Oman, Rwanda, Saudi Arabia, Sierra Leone, Somalia, Sudan, Togo, Uganda, Yemen, Zambia, Zimbabwe",
+    "es": "trópicos del Viejo Mundo, Kenia, Etiopía, Tanzania, Senegal, Costa de Marfil, Angola, Benín, Botsuana, Burundi, República Centroafricana, Chad, República Democrática del Congo, Gambia, Ghana, Guinea, Guinea-Bisáu, Liberia, Malaui, Malí, Mozambique, Namibia, Nigeria, Omán, Ruanda, Arabia Saudita, Sierra Leona, Somalia, Sudán, Togo, Uganda, Yemen, Zambia, Zimbabue",
+    "zh": "旧热带界、肯尼亚、埃塞俄比亚、坦桑尼亚、塞内加尔、科特迪瓦、安哥拉、贝宁、博茨瓦纳、布隆迪、中非共和国、乍得、刚果民主共和国、冈比亚、加纳、几内亚、几内亚比绍、利比里亚、马拉维、马里、莫桑比克、纳米比亚、尼日利亚、阿曼、卢旺达、沙特阿拉伯、塞拉利昂、索马里、苏丹、多哥、乌干达、也门、赞比亚、津巴布韦"
+   },
+   "latin": "Macrotermes subhyalinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-subhyalinus/",
+   "rank": "species",
+   "slug": "macrotermes-subhyalinus",
+   "zh": "近明大白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1985",
+   "distribution": {
+    "en": "Hainan (Yaxian) and Yunnan (Baoshan), China",
+    "es": "Hainan (Yaxian) and Yunnan (Baoshan), China",
+    "zh": "中国海南（崖县）、云南（保山）"
+   },
+   "latin": "Macrotermes trapezoides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-trapezoides/",
+   "rank": "species",
+   "slug": "macrotermes-trapezoides",
+   "zh": "梯头大白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1983",
+   "distribution": {
+    "en": "Guangxi, China, Longzhou",
+    "es": "Guangxi, China, Longzhou",
+    "zh": "中国广西、龙州"
+   },
+   "latin": "Macrotermes trimorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-trimorphus/",
+   "rank": "species",
+   "slug": "macrotermes-trimorphus",
+   "zh": "三型大白蚁"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "distribution": {
+    "en": "southern Africa, Zimbabwe, South Africa, Eswatini, Tanzania",
+    "es": "África austral, Zimbabue, Sudáfrica, Esuatini, Tanzania",
+    "zh": "非洲南部、津巴布韦、南非、斯威士兰、坦桑尼亚"
+   },
+   "latin": "Macrotermes ukuzii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-ukuzii/",
+   "rank": "species",
+   "slug": "macrotermes-ukuzii",
+   "zh": "乌库兹大白蚁"
+  },
+  {
+   "authorship": "Thakur, Kumar & Tyagi, 2011",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Macrotermes vikaspurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-vikaspurensis/",
+   "rank": "species",
+   "slug": "macrotermes-vikaspurensis",
+   "zh": "维卡斯布尔大白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "Old World tropics, Central Africa, East Africa, southern Africa, Angola, Congo, Democratic Republic of the Congo, Malawi, Mozambique, Namibia, South Africa, Tanzania, Zambia, Zimbabwe",
+    "es": "trópicos del Viejo Mundo, África central, África oriental, África austral, Angola, Congo, República Democrática del Congo, Malaui, Mozambique, Namibia, Sudáfrica, Tanzania, Zambia, Zimbabue",
+    "zh": "旧热带界、中非、东非、非洲南部、安哥拉、刚果、刚果民主共和国、马拉维、莫桑比克、纳米比亚、南非、坦桑尼亚、赞比亚、津巴布韦"
+   },
+   "latin": "Macrotermes vitrialatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-vitrialatus/",
+   "rank": "species",
+   "slug": "macrotermes-vitrialatus",
+   "zh": "明翼大白蚁"
+  },
+  {
+   "authorship": "Han, 1986",
+   "distribution": {
+    "en": "China (Yunnan), Jinghong (Damenglong)",
+    "es": "China (Yunnan), Jinghong (Damenglong)",
+    "zh": "中国云南、景洪大勐龙"
+   },
+   "latin": "Macrotermes yunnanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-yunnanensis/",
+   "rank": "species",
+   "slug": "macrotermes-yunnanensis",
+   "zh": "云南大白蚁"
+  },
+  {
+   "authorship": "Ping & Dong, 1994",
+   "distribution": {
+    "en": "Zhejiang, China, Quzhou",
+    "es": "Zhejiang, China, Quzhou",
+    "zh": "中国浙江、衢州"
+   },
+   "latin": "Macrotermes zhejiangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-zhejiangensis/",
+   "rank": "species",
+   "slug": "macrotermes-zhejiangensis",
+   "zh": "浙江大白蚁"
+  },
+  {
+   "authorship": "Krishna, 2013",
+   "distribution": {
+    "en": "China (Guangxi)",
+    "es": "China (Guangxi)",
+    "zh": "中国广西"
+   },
+   "latin": "Macrotermes zhui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-zhui/",
+   "rank": "species",
+   "slug": "macrotermes-zhui",
+   "zh": "朱氏大白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/macrotermes/",
+ "slug": "macrotermes",
+ "version": "2026.11.21",
+ "zh": "大白蚁属"
+}

@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/afrosubulitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "afrosubulitermes",
+   "latin": "Afrosubulitermes",
+   "zh": "非锥白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Afrosubulitermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1960",
+   "distribution": {
+    "en": "Republic of the Congo, Angola, Cameroon, Democratic Republic of the Congo, Ghana, Côte d'Ivoire, Nigeria, Uganda",
+    "es": "República del Congo, Angola, Camerún, República Democrática del Congo, Ghana, Costa de Marfil, Nigeria, Uganda",
+    "zh": "刚果共和国、安哥拉、喀麦隆、刚果民主共和国、加纳、科特迪瓦、尼日利亚、乌干达"
+   },
+   "latin": "Afrosubulitermes congoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/afrosubulitermes-congoensis/",
+   "rank": "species",
+   "slug": "afrosubulitermes-congoensis",
+   "zh": "刚果非锥白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/afrosubulitermes/",
+ "slug": "afrosubulitermes",
+ "version": "2026.11.21",
+ "zh": "非锥白蚁属"
+}

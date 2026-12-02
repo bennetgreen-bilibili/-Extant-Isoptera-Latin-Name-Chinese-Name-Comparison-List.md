@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/spiralitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "spiralitermes",
+   "latin": "Spiralitermes",
+   "zh": "螺旋白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Spiralitermes",
+ "members": [
+  {
+   "authorship": "Almeida-Azevedo, Rocha, Morais & Azevedo, 2026",
+   "distribution": {
+    "en": "Amazon Rainforest",
+    "es": "selva amazónica",
+    "zh": "亚马孙雨林"
+   },
+   "latin": "Spiralitermes jurupari",
+   "pageUrl": "https://termite-extant-isoptera.org/species/spiralitermes-jurupari/",
+   "rank": "species",
+   "slug": "spiralitermes-jurupari",
+   "zh": "尤鲁帕里螺旋白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/spiralitermes/",
+ "slug": "spiralitermes",
+ "version": "2026.11.21",
+ "zh": "螺旋白蚁属"
+}

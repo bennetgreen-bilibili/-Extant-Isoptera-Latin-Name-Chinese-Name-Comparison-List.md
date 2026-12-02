@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/vaninitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "vaninitermes",
+   "latin": "Vaninitermes",
+   "zh": "瓦宁白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Vaninitermes",
+ "members": [
+  {
+   "authorship": "Emerson & Banks, 1957",
+   "distribution": {
+    "en": "French Guiana, Brazil, Guyana",
+    "es": "Guayana Francesa, Brasil, Guyana",
+    "zh": "法属圭亚那、巴西、圭亚那"
+   },
+   "latin": "Vaninitermes brevinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/vaninitermes-brevinasus/",
+   "rank": "species",
+   "slug": "vaninitermes-brevinasus",
+   "zh": "短鼻瓦宁白蚁"
+  },
+  {
+   "authorship": "Constantino, 1991",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Peru",
+    "es": "Brasil, Colombia, Guayana Francesa, Perú",
+    "zh": "巴西、哥伦比亚、法属圭亚那、秘鲁"
+   },
+   "latin": "Vaninitermes ignotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/vaninitermes-ignotus/",
+   "rank": "species",
+   "slug": "vaninitermes-ignotus",
+   "zh": "忽视瓦宁白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/vaninitermes/",
+ "slug": "vaninitermes",
+ "version": "2026.11.21",
+ "zh": "瓦宁白蚁属"
+}

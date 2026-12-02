@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/grigiotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "grigiotermes",
+   "latin": "Grigiotermes",
+   "zh": "灰白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Grigiotermes",
+ "members": [
+  {
+   "authorship": "Snyder & Emerson, 1949",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Venezuela, Bolivia, Paraguay, Argentina, Trinidad and Tobago",
+    "es": "Brasil, Colombia, Guayana Francesa, Venezuela, Bolivia, Paraguay, Argentina, Trinidad y Tobago",
+    "zh": "巴西、哥伦比亚、法属圭亚那、委内瑞拉、玻利维亚、巴拉圭、阿根廷、特立尼达和多巴哥"
+   },
+   "latin": "Grigiotermes hageni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/grigiotermes-hageni/",
+   "rank": "species",
+   "slug": "grigiotermes-hageni",
+   "zh": "哈根灰白蚁"
+  },
+  {
+   "authorship": "Carvalho & Vasconcellos, 2024",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Grigiotermes piassava",
+   "pageUrl": "https://termite-extant-isoptera.org/species/grigiotermes-piassava/",
+   "rank": "species",
+   "slug": "grigiotermes-piassava",
+   "zh": "皮亚萨瓦灰白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/grigiotermes/",
+ "slug": "grigiotermes",
+ "version": "2026.11.21",
+ "zh": "灰白蚁属"
+}

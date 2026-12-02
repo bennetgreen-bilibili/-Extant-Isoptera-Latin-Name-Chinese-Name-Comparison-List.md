@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/apolemotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "apolemotermes",
+   "latin": "Apolemotermes",
+   "zh": "和平白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Apolemotermes",
+ "members": [
+  {
+   "authorship": "Romero-Arias & Roisin, 2021",
+   "distribution": {
+    "en": "Cameroon",
+    "es": "Camerún",
+    "zh": "喀麦隆"
+   },
+   "latin": "Apolemotermes fodiens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apolemotermes-fodiens/",
+   "rank": "species",
+   "slug": "apolemotermes-fodiens",
+   "zh": "挖掘和平白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/apolemotermes/",
+ "slug": "apolemotermes",
+ "version": "2026.11.21",
+ "zh": "和平白蚁属"
+}

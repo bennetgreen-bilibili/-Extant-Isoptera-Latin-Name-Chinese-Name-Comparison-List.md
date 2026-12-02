@@ -1,0 +1,102 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/cortaritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "cortaritermes",
+   "latin": "Cortaritermes",
+   "zh": "利颚白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 5,
+  "subspecies": 0
+ },
+ "latin": "Cortaritermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Argentina, Uruguay, Brazil, Paraguay",
+    "es": "Argentina, Uruguay, Brasil, Paraguay",
+    "zh": "阿根廷、乌拉圭、巴西、巴拉圭"
+   },
+   "latin": "Cortaritermes fulviceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cortaritermes-fulviceps/",
+   "rank": "species",
+   "slug": "cortaritermes-fulviceps",
+   "zh": "栗头利颚白蚁"
+  },
+  {
+   "authorship": "Banks, 1919",
+   "distribution": {
+    "en": "Brazil, Argentina, Colombia, French Guiana, Uruguay, Venezuela, Bolivia, Paraguay, Trinidad, Trinidad and Tobago",
+    "es": "Brasil, Argentina, Colombia, Guayana Francesa, Uruguay, Venezuela, Bolivia, Paraguay, Trinidad, Trinidad y Tobago",
+    "zh": "巴西、阿根廷、哥伦比亚、法属圭亚那、乌拉圭、委内瑞拉、玻利维亚、巴拉圭、特立尼达、特立尼达和多巴哥"
+   },
+   "latin": "Cortaritermes intermedius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cortaritermes-intermedius/",
+   "rank": "species",
+   "slug": "cortaritermes-intermedius",
+   "zh": "中间利颚白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Argentina, Colombia, French Guiana, Uruguay, Venezuela, Bolivia, Paraguay, Trinidad",
+    "es": "Brasil, Argentina, Colombia, Guayana Francesa, Uruguay, Venezuela, Bolivia, Paraguay, Trinidad",
+    "zh": "巴西、阿根廷、哥伦比亚、法属圭亚那、乌拉圭、委内瑞拉、玻利维亚、巴拉圭、特立尼达"
+   },
+   "latin": "Cortaritermes piliceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cortaritermes-piliceps/",
+   "rank": "species",
+   "slug": "cortaritermes-piliceps",
+   "zh": "毛头利颚白蚁"
+  },
+  {
+   "authorship": "Araujo, 1971",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Cortaritermes rizzinii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cortaritermes-rizzinii/",
+   "rank": "species",
+   "slug": "cortaritermes-rizzinii",
+   "zh": "里兹尼利颚白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Argentina, Paraguay",
+    "es": "Brasil, Argentina, Paraguay",
+    "zh": "巴西、阿根廷、巴拉圭"
+   },
+   "latin": "Cortaritermes silvestrii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cortaritermes-silvestrii/",
+   "rank": "species",
+   "slug": "cortaritermes-silvestrii",
+   "zh": "西尔韦斯特里利颚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/cortaritermes/",
+ "slug": "cortaritermes",
+ "version": "2026.11.21",
+ "zh": "利颚白蚁属"
+}

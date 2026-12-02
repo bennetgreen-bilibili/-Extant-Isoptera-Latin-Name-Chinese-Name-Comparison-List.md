@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/niuginitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "niuginitermes",
+   "latin": "Niuginitermes",
+   "zh": "新几内亚白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Niuginitermes",
+ "members": [
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Niuginitermes liklik",
+   "pageUrl": "https://termite-extant-isoptera.org/species/niuginitermes-liklik/",
+   "rank": "species",
+   "slug": "niuginitermes-liklik",
+   "zh": "小新几内亚白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Niuginitermes variratae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/niuginitermes-variratae/",
+   "rank": "species",
+   "slug": "niuginitermes-variratae",
+   "zh": "瓦里拉塔新几内亚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/niuginitermes/",
+ "slug": "niuginitermes",
+ "version": "2026.11.21",
+ "zh": "新几内亚白蚁属"
+}

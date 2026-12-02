@@ -1,0 +1,167 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/labiotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "labiotermes",
+   "latin": "Labiotermes",
+   "zh": "厚唇白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 10,
+  "subspecies": 0
+ },
+ "latin": "Labiotermes",
+ "members": [
+  {
+   "authorship": "Emerson & Banks, 1965",
+   "distribution": {
+    "en": "Brazil, Bolivia",
+    "es": "Brasil, Bolivia",
+    "zh": "巴西、玻利维亚"
+   },
+   "latin": "Labiotermes brevilabius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-brevilabius/",
+   "rank": "species",
+   "slug": "labiotermes-brevilabius",
+   "zh": "短唇厚唇白蚁"
+  },
+  {
+   "authorship": "Araujo, 1954",
+   "distribution": {
+    "en": "Brazil, Bolivia, Argentina, Paraguay",
+    "es": "Brasil, Bolivia, Argentina, Paraguay",
+    "zh": "巴西、玻利维亚、阿根廷、巴拉圭"
+   },
+   "latin": "Labiotermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-emersoni/",
+   "rank": "species",
+   "slug": "labiotermes-emersoni",
+   "zh": "埃默森厚唇白蚁"
+  },
+  {
+   "authorship": "Constantino & Acioli, 2006",
+   "distribution": {
+    "en": "Brazil, Colombia, Peru",
+    "es": "Brasil, Colombia, Perú",
+    "zh": "巴西、哥伦比亚、秘鲁"
+   },
+   "latin": "Labiotermes guasu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-guasu/",
+   "rank": "species",
+   "slug": "labiotermes-guasu",
+   "zh": "大厚唇白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia, Peru, Venezuela, Ecuador, Trinidad and Tobago, Bolivia",
+    "es": "Brasil, Guayana Francesa, Colombia, Perú, Venezuela, Ecuador, Trinidad y Tobago, Bolivia",
+    "zh": "巴西、法属圭亚那、哥伦比亚、秘鲁、委内瑞拉、厄瓜多尔、特立尼达和多巴哥、玻利维亚"
+   },
+   "latin": "Labiotermes labralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-labralis/",
+   "rank": "species",
+   "slug": "labiotermes-labralis",
+   "zh": "细唇厚唇白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Bolivia, Paraguay, Argentina",
+    "es": "Brasil, Bolivia, Paraguay, Argentina",
+    "zh": "巴西、玻利维亚、巴拉圭、阿根廷"
+   },
+   "latin": "Labiotermes laticephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-laticephalus/",
+   "rank": "species",
+   "slug": "labiotermes-laticephalus",
+   "zh": "宽头厚唇白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil, Colombia",
+    "es": "Brasil, Colombia",
+    "zh": "巴西、哥伦比亚"
+   },
+   "latin": "Labiotermes leptothrix",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-leptothrix/",
+   "rank": "species",
+   "slug": "labiotermes-leptothrix",
+   "zh": "纤毛厚唇白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, French Guiana, Paraguay",
+    "es": "Brasil, Guayana Francesa, Paraguay",
+    "zh": "巴西、法属圭亚那、巴拉圭"
+   },
+   "latin": "Labiotermes longilabius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-longilabius/",
+   "rank": "species",
+   "slug": "labiotermes-longilabius",
+   "zh": "长唇厚唇白蚁"
+  },
+  {
+   "authorship": "Constantino, 2006",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Labiotermes oreadicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-oreadicus/",
+   "rank": "species",
+   "slug": "labiotermes-oreadicus",
+   "zh": "山神厚唇白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Paraguay",
+    "es": "Brasil, Paraguay",
+    "zh": "巴西、巴拉圭"
+   },
+   "latin": "Labiotermes orthocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-orthocephalus/",
+   "rank": "species",
+   "slug": "labiotermes-orthocephalus",
+   "zh": "直头厚唇白蚁"
+  },
+  {
+   "authorship": "Emerson & Banks, 1965",
+   "distribution": {
+    "en": "Brazil, Colombia, Guyana, Bolivia, Ecuador, Peru",
+    "es": "Brasil, Colombia, Guyana, Bolivia, Ecuador, Perú",
+    "zh": "巴西、哥伦比亚、圭亚那、玻利维亚、厄瓜多尔、秘鲁"
+   },
+   "latin": "Labiotermes pelliceus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiotermes-pelliceus/",
+   "rank": "species",
+   "slug": "labiotermes-pelliceus",
+   "zh": "毛头厚唇白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/labiotermes/",
+ "slug": "labiotermes",
+ "version": "2026.11.21",
+ "zh": "厚唇白蚁属"
+}

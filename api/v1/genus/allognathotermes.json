@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/allognathotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "allognathotermes",
+   "latin": "Allognathotermes",
+   "zh": "异颚白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Allognathotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "Ghana, Guinea, Nigeria",
+    "es": "Ghana, Guinea, Nigeria",
+    "zh": "加纳、几内亚、尼日利亚"
+   },
+   "latin": "Allognathotermes aburiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/allognathotermes-aburiensis/",
+   "rank": "species",
+   "slug": "allognathotermes-aburiensis",
+   "zh": "阿布里异颚白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "West Africa, Cameroon",
+    "es": "África occidental, Camerún",
+    "zh": "西非、喀麦隆"
+   },
+   "latin": "Allognathotermes hypogeus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/allognathotermes-hypogeus/",
+   "rank": "species",
+   "slug": "allognathotermes-hypogeus",
+   "zh": "地下异颚白蚁"
+  },
+  {
+   "authorship": "Grassé & Noirot, 1955",
+   "distribution": {
+    "en": "West Africa",
+    "es": "África occidental",
+    "zh": "西非"
+   },
+   "latin": "Allognathotermes ivorensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/allognathotermes-ivorensis/",
+   "rank": "species",
+   "slug": "allognathotermes-ivorensis",
+   "zh": "象牙海岸异颚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/allognathotermes/",
+ "slug": "allognathotermes",
+ "version": "2026.11.21",
+ "zh": "异颚白蚁属"
+}

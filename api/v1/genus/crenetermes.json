@@ -1,0 +1,102 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/crenetermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "crenetermes",
+   "latin": "Crenetermes",
+   "zh": "刻痕白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 5,
+  "subspecies": 0
+ },
+ "latin": "Crenetermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1897",
+   "distribution": {
+    "en": "Central Africa, Cameroon, Congo, Democratic Republic of the Congo, Gabon, Nigeria, Rwanda, Tanzania, Zambia",
+    "es": "África central, Camerún, Congo, República Democrática del Congo, Gabón, Nigeria, Ruanda, Tanzania, Zambia",
+    "zh": "中非、喀麦隆、刚果、刚果民主共和国、加蓬、尼日利亚、卢旺达、坦桑尼亚、赞比亚"
+   },
+   "latin": "Crenetermes albotarsalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/crenetermes-albotarsalis/",
+   "rank": "species",
+   "slug": "crenetermes-albotarsalis",
+   "zh": "白跗刻痕白蚁"
+  },
+  {
+   "authorship": "Weidner, 1974",
+   "distribution": {
+    "en": "Old World tropics",
+    "es": "trópicos del Viejo Mundo",
+    "zh": "旧热带界"
+   },
+   "latin": "Crenetermes elongatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/crenetermes-elongatus/",
+   "rank": "species",
+   "slug": "crenetermes-elongatus",
+   "zh": "细长刻痕白蚁"
+  },
+  {
+   "authorship": "Harris, 1958",
+   "distribution": {
+    "en": "Old World tropics",
+    "es": "trópicos del Viejo Mundo",
+    "zh": "旧热带界"
+   },
+   "latin": "Crenetermes fruitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/crenetermes-fruitus/",
+   "rank": "species",
+   "slug": "crenetermes-fruitus",
+   "zh": "可爱刻痕白蚁"
+  },
+  {
+   "authorship": "Weidner, 1974",
+   "distribution": {
+    "en": "Old World tropics",
+    "es": "trópicos del Viejo Mundo",
+    "zh": "旧热带界"
+   },
+   "latin": "Crenetermes mandibulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/crenetermes-mandibulatus/",
+   "rank": "species",
+   "slug": "crenetermes-mandibulatus",
+   "zh": "大颚刻痕白蚁"
+  },
+  {
+   "authorship": "Williams, 1962",
+   "distribution": {
+    "en": "Old World tropics",
+    "es": "trópicos del Viejo Mundo",
+    "zh": "旧热带界"
+   },
+   "latin": "Crenetermes mixtus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/crenetermes-mixtus/",
+   "rank": "species",
+   "slug": "crenetermes-mixtus",
+   "zh": "混杂刻痕白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/crenetermes/",
+ "slug": "crenetermes",
+ "version": "2026.11.21",
+ "zh": "刻痕白蚁属"
+}

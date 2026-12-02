@@ -29,6 +29,7 @@ single_lang: true
 | `/api/v1/names.json` | 名称 → 分类单元的查找表，含接受名、异名、中文名、属、科、亚科 |
 | `/api/v1/taxonomy.json` | 支系 → 科 → 亚科 / 属的层级与计数，不含种级明细 |
 | `/api/v1/species/<slug>.json` | 单个种或亚种的完整记录，共 3089 个 |
+| `/api/v1/genus/<slug>.json` | 单个属的成员明细（种与亚种），含每条的分布，共 326 个 |
 | `/data/name-issues.json` | 与 GBIF、Catalogue of Life、BSF 的名称对照及人工裁定 |
 
 `<slug>` 由学名生成：属名、种加词、亚种加词依次用连字符连接，全部小写。例如 `Coptotermes formosanus` 对应 `coptotermes-formosanus`，`Zootermopsis nevadensis nevadensis` 对应 `zootermopsis-nevadensis-nevadensis`。
@@ -89,6 +90,18 @@ def normalize(name):
 | `pageUrl`、`apiUrl` | 对应的人类可读页面与 API 地址 |
 
 `reference` 是原始文献页码，`asPublished` 是名录里的原始写法。`localityAlignment` 表示异名模式产地与接受名是否一致。
+
+## 属记录
+
+`/api/v1/genus/<slug>.json` 是一个属的成员明细，用于「某属有哪些种、分布在哪」这类查询。属的 slug 就是属名小写，例如 `Amitermes` 对应 `amitermes`。
+
+| 字段 | 说明 |
+| --- | --- |
+| `latin`、`zh`、`slug` | 属名、中文属名、slug |
+| `classification` | `clade`、`family`、`subfamily`、`genus` 四级 |
+| `counts` | 该属的种数与亚种数 |
+| `members` | 成员数组，每条含 `latin`、`zh`、`rank`、`authorship`、`distribution`（仅种级）、`slug`、`pageUrl` |
+| `pageUrl`、`apiUrl` | 属页面与 API 地址 |
 
 ## 分类索引
 

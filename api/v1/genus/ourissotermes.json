@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ourissotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ourissotermes",
+   "latin": "Ourissotermes",
+   "zh": "海胆白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Ourissotermes",
+ "members": [
+  {
+   "authorship": "Scheffrahn, Carrijo & Castro, 2023",
+   "distribution": {
+    "en": "South America",
+    "es": "Sudamérica",
+    "zh": "南美洲"
+   },
+   "latin": "Ourissotermes giblinorum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ourissotermes-giblinorum/",
+   "rank": "species",
+   "slug": "ourissotermes-giblinorum",
+   "zh": "吉布林海胆白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ourissotermes/",
+ "slug": "ourissotermes",
+ "version": "2026.11.21",
+ "zh": "海胆白蚁属"
+}

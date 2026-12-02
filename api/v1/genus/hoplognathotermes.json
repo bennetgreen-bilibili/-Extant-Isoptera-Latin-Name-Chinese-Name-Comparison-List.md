@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/hoplognathotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "hoplognathotermes",
+   "latin": "Hoplognathotermes",
+   "zh": "锐颚白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Hoplognathotermes",
+ "members": [
+  {
+   "authorship": "Weidner, 1974",
+   "distribution": {
+    "en": "Africa, Angola",
+    "es": "África, Angola",
+    "zh": "非洲、安哥拉"
+   },
+   "latin": "Hoplognathotermes angolensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hoplognathotermes-angolensis/",
+   "rank": "species",
+   "slug": "hoplognathotermes-angolensis",
+   "zh": "安哥拉锐颚白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Old World tropics, Cameroon",
+    "es": "trópicos del Viejo Mundo, Camerún",
+    "zh": "旧热带界、喀麦隆"
+   },
+   "latin": "Hoplognathotermes submissus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hoplognathotermes-submissus/",
+   "rank": "species",
+   "slug": "hoplognathotermes-submissus",
+   "zh": "地下锐颚白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire",
+    "es": "África occidental, Costa de Marfil",
+    "zh": "西非、科特迪瓦"
+   },
+   "latin": "Hoplognathotermes subterraneus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hoplognathotermes-subterraneus/",
+   "rank": "species",
+   "slug": "hoplognathotermes-subterraneus",
+   "zh": "土栖锐颚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/hoplognathotermes/",
+ "slug": "hoplognathotermes",
+ "version": "2026.11.21",
+ "zh": "锐颚白蚁属"
+}

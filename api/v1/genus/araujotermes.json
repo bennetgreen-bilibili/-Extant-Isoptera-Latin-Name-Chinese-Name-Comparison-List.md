@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/araujotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "araujotermes",
+   "latin": "Araujotermes",
+   "zh": "阿劳若白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Araujotermes",
+ "members": [
+  {
+   "authorship": "Fontes, 1982",
+   "distribution": {
+    "en": "Brazil, Argentina",
+    "es": "Brasil, Argentina",
+    "zh": "巴西、阿根廷"
+   },
+   "latin": "Araujotermes caissara",
+   "pageUrl": "https://termite-extant-isoptera.org/species/araujotermes-caissara/",
+   "rank": "species",
+   "slug": "araujotermes-caissara",
+   "zh": "凯萨拉阿劳若白蚁"
+  },
+  {
+   "authorship": "Constantino, 1991",
+   "distribution": {
+    "en": "Brazil, Colombia",
+    "es": "Brasil, Colombia",
+    "zh": "巴西、哥伦比亚"
+   },
+   "latin": "Araujotermes nanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/araujotermes-nanus/",
+   "rank": "species",
+   "slug": "araujotermes-nanus",
+   "zh": "侏儒阿劳若白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1923",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Guyana, Trinidad and Tobago, Venezuela",
+    "es": "Brasil, Colombia, Guayana Francesa, Guyana, Trinidad y Tobago, Venezuela",
+    "zh": "巴西、哥伦比亚、法属圭亚那、圭亚那、特立尼达和多巴哥、委内瑞拉"
+   },
+   "latin": "Araujotermes parvellus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/araujotermes-parvellus/",
+   "rank": "species",
+   "slug": "araujotermes-parvellus",
+   "zh": "长毛阿劳若白蚁"
+  },
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "Colombia, Brazil, Panama, Venezuela",
+    "es": "Colombia, Brasil, Panamá, Venezuela",
+    "zh": "哥伦比亚、巴西、巴拿马、委内瑞拉"
+   },
+   "latin": "Araujotermes zeteki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/araujotermes-zeteki/",
+   "rank": "species",
+   "slug": "araujotermes-zeteki",
+   "zh": "策特克阿劳若白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/araujotermes/",
+ "slug": "araujotermes",
+ "version": "2026.11.21",
+ "zh": "阿劳若白蚁属"
+}

@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/euscaiotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "euscaiotermes",
+   "latin": "Euscaiotermes",
+   "zh": "左转白蚁属"
+  },
+  "subfamily": {
+   "id": "macrotermitinae",
+   "latin": "Macrotermitinae",
+   "zh": "大白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Euscaiotermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1923",
+   "distribution": {
+    "en": "Afrotropics, India",
+    "es": "Afrotropical, India",
+    "zh": "非洲热带、印度"
+   },
+   "latin": "Euscaiotermes primus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euscaiotermes-primus/",
+   "rank": "species",
+   "slug": "euscaiotermes-primus",
+   "zh": "第一左转白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/euscaiotermes/",
+ "slug": "euscaiotermes",
+ "version": "2026.11.21",
+ "zh": "左转白蚁属"
+}

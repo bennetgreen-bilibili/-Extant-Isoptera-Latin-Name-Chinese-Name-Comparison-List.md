@@ -1,0 +1,154 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/embiratermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "embiratermes",
+   "latin": "Embiratermes",
+   "zh": "生白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 9,
+  "subspecies": 0
+ },
+ "latin": "Embiratermes",
+ "members": [
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia, Venezuela",
+    "es": "Bolivia, Venezuela",
+    "zh": "玻利维亚、委内瑞拉"
+   },
+   "latin": "Embiratermes benjamini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-benjamini/",
+   "rank": "species",
+   "slug": "embiratermes-benjamini",
+   "zh": "本杰明生白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Colombia, Panama, Costa Rica, Ecuador, Nicaragua",
+    "es": "Colombia, Panamá, Costa Rica, Ecuador, Nicaragua",
+    "zh": "哥伦比亚、巴拿马、哥斯达黎加、厄瓜多尔、尼加拉瓜"
+   },
+   "latin": "Embiratermes chagresi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-chagresi/",
+   "rank": "species",
+   "slug": "embiratermes-chagresi",
+   "zh": "查格雷斯生白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Embiratermes festivellus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-festivellus/",
+   "rank": "species",
+   "slug": "embiratermes-festivellus",
+   "zh": "喜庆生白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Argentina, Paraguay",
+    "es": "Brasil, Argentina, Paraguay",
+    "zh": "巴西、阿根廷、巴拉圭"
+   },
+   "latin": "Embiratermes heterotypus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-heterotypus/",
+   "rank": "species",
+   "slug": "embiratermes-heterotypus",
+   "zh": "异型生白蚁"
+  },
+  {
+   "authorship": "Emerson & Banks, 1957",
+   "distribution": {
+    "en": "Brazil, Bolivia, Colombia, Paraguay, Peru, Suriname, Venezuela",
+    "es": "Brasil, Bolivia, Colombia, Paraguay, Perú, Surinam, Venezuela",
+    "zh": "巴西、玻利维亚、哥伦比亚、巴拉圭、秘鲁、苏里南、委内瑞拉"
+   },
+   "latin": "Embiratermes latidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-latidens/",
+   "rank": "species",
+   "slug": "embiratermes-latidens",
+   "zh": "宽齿生白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Peru, Brazil, French Guiana, Colombia, Suriname, Ecuador, Bolivia, Guyana, Venezuela",
+    "es": "Perú, Brasil, Guayana Francesa, Colombia, Surinam, Ecuador, Bolivia, Guyana, Venezuela",
+    "zh": "秘鲁、巴西、法属圭亚那、哥伦比亚、苏里南、厄瓜多尔、玻利维亚、圭亚那、委内瑞拉"
+   },
+   "latin": "Embiratermes neotenicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-neotenicus/",
+   "rank": "species",
+   "slug": "embiratermes-neotenicus",
+   "zh": "幼态生白蚁"
+  },
+  {
+   "authorship": "Emerson & Banks, 1957",
+   "distribution": {
+    "en": "French Guiana, Guyana",
+    "es": "Guayana Francesa, Guyana",
+    "zh": "法属圭亚那、圭亚那"
+   },
+   "latin": "Embiratermes snyderi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-snyderi/",
+   "rank": "species",
+   "slug": "embiratermes-snyderi",
+   "zh": "斯奈德生白蚁"
+  },
+  {
+   "authorship": "Emerson & Banks, 1957",
+   "distribution": {
+    "en": "Colombia, Peru, Brazil, Ecuador, Guyana, Venezuela",
+    "es": "Colombia, Perú, Brasil, Ecuador, Guyana, Venezuela",
+    "zh": "哥伦比亚、秘鲁、巴西、厄瓜多尔、圭亚那、委内瑞拉"
+   },
+   "latin": "Embiratermes spissus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-spissus/",
+   "rank": "species",
+   "slug": "embiratermes-spissus",
+   "zh": "密实生白蚁"
+  },
+  {
+   "authorship": "Araujo, 1977",
+   "distribution": {
+    "en": "Brazil, Ecuador, Venezuela",
+    "es": "Brasil, Ecuador, Venezuela",
+    "zh": "巴西、厄瓜多尔、委内瑞拉"
+   },
+   "latin": "Embiratermes transandinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-transandinus/",
+   "rank": "species",
+   "slug": "embiratermes-transandinus",
+   "zh": "安弟斯生白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/embiratermes/",
+ "slug": "embiratermes",
+ "version": "2026.11.21",
+ "zh": "生白蚁属"
+}

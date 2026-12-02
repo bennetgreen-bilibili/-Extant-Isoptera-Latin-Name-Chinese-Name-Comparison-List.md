@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/longipeditermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "longipeditermes",
+   "latin": "Longipeditermes",
+   "zh": "长足白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Longipeditermes",
+ "members": [
+  {
+   "authorship": "Akhtar & Ahmad, 1985",
+   "distribution": {
+    "en": "Malaysia, Indonesia",
+    "es": "Malasia, Indonesia",
+    "zh": "马来西亚、印度尼西亚"
+   },
+   "latin": "Longipeditermes kistneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/longipeditermes-kistneri/",
+   "rank": "species",
+   "slug": "longipeditermes-kistneri",
+   "zh": "基斯特纳长足白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia, Singapore, Thailand, Indonesia, Brunei",
+    "es": "Malasia, Singapur, Tailandia, Indonesia, Brunéi",
+    "zh": "马来西亚、新加坡、泰国、印度尼西亚、文莱"
+   },
+   "latin": "Longipeditermes longipes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/longipeditermes-longipes/",
+   "rank": "species",
+   "slug": "longipeditermes-longipes",
+   "zh": "长足长足白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/longipeditermes/",
+ "slug": "longipeditermes",
+ "version": "2026.11.21",
+ "zh": "长足白蚁属"
+}

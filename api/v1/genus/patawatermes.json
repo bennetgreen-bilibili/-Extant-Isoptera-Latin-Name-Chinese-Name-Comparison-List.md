@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/patawatermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "patawatermes",
+   "latin": "Patawatermes",
+   "zh": "帕塔瓦白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Patawatermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "South America, Colombia, French Guiana, Ecuador, Brazil, Bolivia, Peru, Trinidad and Tobago",
+    "es": "Sudamérica, Colombia, Guayana Francesa, Ecuador, Brasil, Bolivia, Perú, Trinidad y Tobago",
+    "zh": "南美洲、哥伦比亚、法属圭亚那、厄瓜多尔、巴西、玻利维亚、秘鲁、特立尼达和多巴哥"
+   },
+   "latin": "Patawatermes nigripunctatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/patawatermes-nigripunctatus/",
+   "rank": "species",
+   "slug": "patawatermes-nigripunctatus",
+   "zh": "黑点帕塔瓦白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "South America, Colombia, Brazil, Peru, Ecuador, Venezuela, Paraguay, Argentina, Bolivia, Panama, Trinidad and Tobago",
+    "es": "Sudamérica, Colombia, Brasil, Perú, Ecuador, Venezuela, Paraguay, Argentina, Bolivia, Panamá, Trinidad y Tobago",
+    "zh": "南美洲、哥伦比亚、巴西、秘鲁、厄瓜多尔、委内瑞拉、巴拉圭、阿根廷、玻利维亚、巴拿马、特立尼达和多巴哥"
+   },
+   "latin": "Patawatermes turricola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/patawatermes-turricola/",
+   "rank": "species",
+   "slug": "patawatermes-turricola",
+   "zh": "土栖帕塔瓦白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/patawatermes/",
+ "slug": "patawatermes",
+ "version": "2026.11.21",
+ "zh": "帕塔瓦白蚁属"
+}

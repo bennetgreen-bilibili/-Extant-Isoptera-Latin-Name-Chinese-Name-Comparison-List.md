@@ -1,0 +1,219 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/cornitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "cornitermes",
+   "latin": "Cornitermes",
+   "zh": "角象白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 14,
+  "subspecies": 0
+ },
+ "latin": "Cornitermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Costa Rica, Colombia, Panama, Ecuador",
+    "es": "Costa Rica, Colombia, Panamá, Ecuador",
+    "zh": "哥斯达黎加、哥伦比亚、巴拿马、厄瓜多尔"
+   },
+   "latin": "Cornitermes acignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-acignathus/",
+   "rank": "species",
+   "slug": "cornitermes-acignathus",
+   "zh": "尖颚角象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1952",
+   "distribution": {
+    "en": "Brazil, Bolivia, Paraguay",
+    "es": "Brasil, Bolivia, Paraguay",
+    "zh": "巴西、玻利维亚、巴拉圭"
+   },
+   "latin": "Cornitermes bequaerti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-bequaerti/",
+   "rank": "species",
+   "slug": "cornitermes-bequaerti",
+   "zh": "贝奎特角象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Brazil, Colombia, Bolivia, Peru, Ecuador, Venezuela",
+    "es": "Brasil, Colombia, Bolivia, Perú, Ecuador, Venezuela",
+    "zh": "巴西、哥伦比亚、玻利维亚、秘鲁、厄瓜多尔、委内瑞拉"
+   },
+   "latin": "Cornitermes bolivianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-bolivianus/",
+   "rank": "species",
+   "slug": "cornitermes-bolivianus",
+   "zh": "玻利维亚角象白蚁"
+  },
+  {
+   "authorship": "Kollar, 1832",
+   "distribution": {
+    "en": "Brazil, Argentina, Paraguay, Colombia, Bolivia, Ecuador",
+    "es": "Brasil, Argentina, Paraguay, Colombia, Bolivia, Ecuador",
+    "zh": "巴西、阿根廷、巴拉圭、哥伦比亚、玻利维亚、厄瓜多尔"
+   },
+   "latin": "Cornitermes cumulans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-cumulans/",
+   "rank": "species",
+   "slug": "cornitermes-cumulans",
+   "zh": "成堆角象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1952",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Cornitermes falcatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-falcatus/",
+   "rank": "species",
+   "slug": "cornitermes-falcatus",
+   "zh": "弯钩角象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1952",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Cornitermes incisus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-incisus/",
+   "rank": "species",
+   "slug": "cornitermes-incisus",
+   "zh": "切割角象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1952",
+   "distribution": {
+    "en": "Brazil, Colombia",
+    "es": "Brasil, Colombia",
+    "zh": "巴西、哥伦比亚"
+   },
+   "latin": "Cornitermes ovatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-ovatus/",
+   "rank": "species",
+   "slug": "cornitermes-ovatus",
+   "zh": "卵形角象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Brazil, Peru, Colombia, Bolivia",
+    "es": "Brasil, Perú, Colombia, Bolivia",
+    "zh": "巴西、秘鲁、哥伦比亚、玻利维亚"
+   },
+   "latin": "Cornitermes pilosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-pilosus/",
+   "rank": "species",
+   "slug": "cornitermes-pilosus",
+   "zh": "多毛角象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia, Peru, Guyana, Suriname, Ecuador, Venezuela",
+    "es": "Brasil, Guayana Francesa, Colombia, Perú, Guyana, Surinam, Ecuador, Venezuela",
+    "zh": "巴西、法属圭亚那、哥伦比亚、秘鲁、圭亚那、苏里南、厄瓜多尔、委内瑞拉"
+   },
+   "latin": "Cornitermes pugnax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-pugnax/",
+   "rank": "species",
+   "slug": "cornitermes-pugnax",
+   "zh": "好斗角象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1949",
+   "distribution": {
+    "en": "Brazil, Bolivia",
+    "es": "Brasil, Bolivia",
+    "zh": "巴西、玻利维亚"
+   },
+   "latin": "Cornitermes silvestrii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-silvestrii/",
+   "rank": "species",
+   "slug": "cornitermes-silvestrii",
+   "zh": "西尔韦斯特里角象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1952",
+   "distribution": {
+    "en": "Brazil, Colombia, Bolivia, Ecuador",
+    "es": "Brasil, Colombia, Bolivia, Ecuador",
+    "zh": "巴西、哥伦比亚、玻利维亚、厄瓜多尔"
+   },
+   "latin": "Cornitermes snyderi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-snyderi/",
+   "rank": "species",
+   "slug": "cornitermes-snyderi",
+   "zh": "斯奈德角象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1952",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Cornitermes villosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-villosus/",
+   "rank": "species",
+   "slug": "cornitermes-villosus",
+   "zh": "密毛角象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1929",
+   "distribution": {
+    "en": "Costa Rica, Panama, Colombia",
+    "es": "Costa Rica, Panamá, Colombia",
+    "zh": "哥斯达黎加、巴拿马、哥伦比亚"
+   },
+   "latin": "Cornitermes walkeri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-walkeri/",
+   "rank": "species",
+   "slug": "cornitermes-walkeri",
+   "zh": "沃克角象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1952",
+   "distribution": {
+    "en": "Brazil, French Guiana, Guyana, Suriname",
+    "es": "Brasil, Guayana Francesa, Guyana, Surinam",
+    "zh": "巴西、法属圭亚那、圭亚那、苏里南"
+   },
+   "latin": "Cornitermes weberi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cornitermes-weberi/",
+   "rank": "species",
+   "slug": "cornitermes-weberi",
+   "zh": "韦伯角象白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/cornitermes/",
+ "slug": "cornitermes",
+ "version": "2026.11.21",
+ "zh": "角象白蚁属"
+}

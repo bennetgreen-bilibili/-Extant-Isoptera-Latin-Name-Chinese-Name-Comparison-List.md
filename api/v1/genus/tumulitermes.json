@@ -1,0 +1,258 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/tumulitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "tumulitermes",
+   "latin": "Tumulitermes",
+   "zh": "冢白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 17,
+  "subspecies": 0
+ },
+ "latin": "Tumulitermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1909",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes apiocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-apiocephalus/",
+   "rank": "species",
+   "slug": "tumulitermes-apiocephalus",
+   "zh": "蜂头冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes comatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-comatus/",
+   "rank": "species",
+   "slug": "tumulitermes-comatus",
+   "zh": "长毛冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes curtus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-curtus/",
+   "rank": "species",
+   "slug": "tumulitermes-curtus",
+   "zh": "缩短冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes dalbiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-dalbiensis/",
+   "rank": "species",
+   "slug": "tumulitermes-dalbiensis",
+   "zh": "多尔比冢白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes hastilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-hastilis/",
+   "rank": "species",
+   "slug": "tumulitermes-hastilis",
+   "zh": "甘蔗冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes kershawi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-kershawi/",
+   "rank": "species",
+   "slug": "tumulitermes-kershawi",
+   "zh": "克肖冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Tumulitermes marcidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-marcidus/",
+   "rank": "species",
+   "slug": "tumulitermes-marcidus",
+   "zh": "凋零冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1922",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes mareebensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-mareebensis/",
+   "rank": "species",
+   "slug": "tumulitermes-mareebensis",
+   "zh": "马里巴冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes nichollsi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-nichollsi/",
+   "rank": "species",
+   "slug": "tumulitermes-nichollsi",
+   "zh": "尼科尔斯冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1915",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes pastinator",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-pastinator/",
+   "rank": "species",
+   "slug": "tumulitermes-pastinator",
+   "zh": "挖掘冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1925",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes peracutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-peracutus/",
+   "rank": "species",
+   "slug": "tumulitermes-peracutus",
+   "zh": "锐利冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes petilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-petilus/",
+   "rank": "species",
+   "slug": "tumulitermes-petilus",
+   "zh": "修长冢白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes pulleinei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-pulleinei/",
+   "rank": "species",
+   "slug": "tumulitermes-pulleinei",
+   "zh": "普雷勒冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes recalvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-recalvus/",
+   "rank": "species",
+   "slug": "tumulitermes-recalvus",
+   "zh": "无毛冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes subaquilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-subaquilus/",
+   "rank": "species",
+   "slug": "tumulitermes-subaquilus",
+   "zh": "稍暗冢白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes tumuli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-tumuli/",
+   "rank": "species",
+   "slug": "tumulitermes-tumuli",
+   "zh": "土垄冢白蚁"
+  },
+  {
+   "authorship": "Hill, 1921",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Tumulitermes westraliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-westraliensis/",
+   "rank": "species",
+   "slug": "tumulitermes-westraliensis",
+   "zh": "西澳冢白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/tumulitermes/",
+ "slug": "tumulitermes",
+ "version": "2026.11.21",
+ "zh": "冢白蚁属"
+}

@@ -1,0 +1,59 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/hodotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "teletisoptera",
+   "latin": "Teletisoptera",
+   "zh": "远等翅类"
+  },
+  "family": {
+   "id": "hodotermitidae",
+   "latin": "Hodotermitidae",
+   "zh": "草白蚁科"
+  },
+  "genus": {
+   "id": "hodotermes",
+   "latin": "Hodotermes",
+   "zh": "草白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Hodotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1912",
+   "distribution": {
+    "en": "Eritrea, Ethiopia, Somalia",
+    "es": "Eritrea, Etiopía, Somalia",
+    "zh": "厄立特里亚、埃塞俄比亚、索马里"
+   },
+   "latin": "Hodotermes erithreensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hodotermes-erithreensis/",
+   "rank": "species",
+   "slug": "hodotermes-erithreensis",
+   "zh": "厄立特里亚草白蚁"
+  },
+  {
+   "authorship": "Hagen, 1853",
+   "distribution": {
+    "en": "southern and eastern Africa",
+    "es": "southern and eastern Africa",
+    "zh": "非洲南部及东部"
+   },
+   "latin": "Hodotermes mossambicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hodotermes-mossambicus/",
+   "rank": "species",
+   "slug": "hodotermes-mossambicus",
+   "zh": "莫桑比克草白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/hodotermes/",
+ "slug": "hodotermes",
+ "version": "2026.11.21",
+ "zh": "草白蚁属"
+}

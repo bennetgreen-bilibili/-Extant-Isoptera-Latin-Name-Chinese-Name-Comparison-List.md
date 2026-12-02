@@ -1,0 +1,46 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/hodotermopsis.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "teletisoptera",
+   "latin": "Teletisoptera",
+   "zh": "远等翅类"
+  },
+  "family": {
+   "id": "hodotermopsidae",
+   "latin": "Hodotermopsidae",
+   "zh": "原白蚁科"
+  },
+  "genus": {
+   "id": "hodotermopsis",
+   "latin": "Hodotermopsis",
+   "zh": "原白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Hodotermopsis",
+ "members": [
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Japan, China (Taiwan), southern China, Vietnam",
+    "es": "Japón, China (Taiwán), China meridional, Vietnam",
+    "zh": "日本、中国台湾、中国南部、越南"
+   },
+   "latin": "Hodotermopsis sjostedti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hodotermopsis-sjostedti/",
+   "rank": "species",
+   "slug": "hodotermopsis-sjostedti",
+   "zh": "山林原白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/hodotermopsis/",
+ "slug": "hodotermopsis",
+ "version": "2026.11.21",
+ "zh": "原白蚁属"
+}

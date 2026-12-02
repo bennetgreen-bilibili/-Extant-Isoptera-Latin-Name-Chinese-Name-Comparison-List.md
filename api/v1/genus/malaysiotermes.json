@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/malaysiotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "malaysiotermes",
+   "latin": "Malaysiotermes",
+   "zh": "马来白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Malaysiotermes",
+ "members": [
+  {
+   "authorship": "Ahmad, 1968",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Malaysiotermes holmgreni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/malaysiotermes-holmgreni/",
+   "rank": "species",
+   "slug": "malaysiotermes-holmgreni",
+   "zh": "霍姆格伦马来白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1968",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Malaysiotermes spinocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/malaysiotermes-spinocephalus/",
+   "rank": "species",
+   "slug": "malaysiotermes-spinocephalus",
+   "zh": "刺头马来白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/malaysiotermes/",
+ "slug": "malaysiotermes",
+ "version": "2026.11.21",
+ "zh": "马来白蚁属"
+}

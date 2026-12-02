@@ -1,0 +1,115 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/dentispicotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "dentispicotermes",
+   "latin": "Dentispicotermes",
+   "zh": "齿尖白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 6,
+  "subspecies": 0
+ },
+ "latin": "Dentispicotermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1950",
+   "distribution": {
+    "en": "Guiana Shield, French Guiana/Guyana/Suriname, Brazil",
+    "es": "escudo guayanés, Guayana Francesa/Guyana/Surinam, Brasil",
+    "zh": "圭亚那地盾、法属圭亚那/圭亚那/苏里南、巴西"
+   },
+   "latin": "Dentispicotermes brevicarinatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dentispicotermes-brevicarinatus/",
+   "rank": "species",
+   "slug": "dentispicotermes-brevicarinatus",
+   "zh": "短脊齿尖白蚁"
+  },
+  {
+   "authorship": "Araujo, 1969",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Dentispicotermes conjunctus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dentispicotermes-conjunctus/",
+   "rank": "species",
+   "slug": "dentispicotermes-conjunctus",
+   "zh": "邻近齿尖白蚁"
+  },
+  {
+   "authorship": "Bandeira & Cancello, 1992",
+   "distribution": {
+    "en": "Brazil, Venezuela",
+    "es": "Brasil, Venezuela",
+    "zh": "巴西、委内瑞拉"
+   },
+   "latin": "Dentispicotermes cupiporanga",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dentispicotermes-cupiporanga/",
+   "rank": "species",
+   "slug": "dentispicotermes-cupiporanga",
+   "zh": "库皮珀安加齿尖白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Dentispicotermes globicephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dentispicotermes-globicephalus/",
+   "rank": "species",
+   "slug": "dentispicotermes-globicephalus",
+   "zh": "球头齿尖白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil, Cerrado",
+    "es": "Brasil, Cerrado",
+    "zh": "巴西、塞拉多"
+   },
+   "latin": "Dentispicotermes pantanalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dentispicotermes-pantanalis/",
+   "rank": "species",
+   "slug": "dentispicotermes-pantanalis",
+   "zh": "沼泽齿尖白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2024",
+   "distribution": {
+    "en": "Bolivia, Paraguay, Pantanal–Chaco",
+    "es": "Bolivia, Paraguay, Pantanal-Chaco",
+    "zh": "玻利维亚、巴拉圭、潘塔纳尔-查科"
+   },
+   "latin": "Dentispicotermes trapezia",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dentispicotermes-trapezia/",
+   "rank": "species",
+   "slug": "dentispicotermes-trapezia",
+   "zh": "梯形齿尖白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/dentispicotermes/",
+ "slug": "dentispicotermes",
+ "version": "2026.11.21",
+ "zh": "齿尖白蚁属"
+}

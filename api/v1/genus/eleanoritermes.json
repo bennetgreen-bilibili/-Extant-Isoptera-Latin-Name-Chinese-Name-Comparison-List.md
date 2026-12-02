@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/eleanoritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "eleanoritermes",
+   "latin": "Eleanoritermes",
+   "zh": "埃莉诺白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Eleanoritermes",
+ "members": [
+  {
+   "authorship": "Ahmad, 1968",
+   "distribution": {
+    "en": "Borneo",
+    "es": "Borneo",
+    "zh": "婆罗洲"
+   },
+   "latin": "Eleanoritermes borneensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eleanoritermes-borneensis/",
+   "rank": "species",
+   "slug": "eleanoritermes-borneensis",
+   "zh": "婆罗埃莉诺白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/eleanoritermes/",
+ "slug": "eleanoritermes",
+ "version": "2026.11.21",
+ "zh": "埃莉诺白蚁属"
+}

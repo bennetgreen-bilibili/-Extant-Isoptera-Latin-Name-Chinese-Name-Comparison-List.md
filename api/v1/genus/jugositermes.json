@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/jugositermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "jugositermes",
+   "latin": "Jugositermes",
+   "zh": "岗白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Jugositermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Central Africa, Cameroon, Central African Republic, Democratic Republic of the Congo, Gabon, Nigeria",
+    "es": "África central, Camerún, República Centroafricana, República Democrática del Congo, Gabón, Nigeria",
+    "zh": "中非、喀麦隆、中非共和国、刚果民主共和国、加蓬、尼日利亚"
+   },
+   "latin": "Jugositermes tuberculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/jugositermes-tuberculatus/",
+   "rank": "species",
+   "slug": "jugositermes-tuberculatus",
+   "zh": "具瘤岗白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/jugositermes/",
+ "slug": "jugositermes",
+ "version": "2026.11.21",
+ "zh": "岗白蚁属"
+}

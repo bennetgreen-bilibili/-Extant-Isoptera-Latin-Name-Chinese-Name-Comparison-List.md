@@ -1,0 +1,3260 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/nasutitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "nasutitermes",
+   "latin": "Nasutitermes",
+   "zh": "象白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 243,
+  "subspecies": 8
+ },
+ "latin": "Nasutitermes",
+ "members": [
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Colombia, Puerto Rico, United States, French Guiana, Trinidad and Tobago, Antigua and Barbuda, Barbados, Montserrat, Suriname, Venezuela, British Virgin Islands, United States Virgin Islands",
+    "es": "Colombia, Puerto Rico, Estados Unidos, Guayana Francesa, Trinidad y Tobago, Antigua y Barbuda, Barbados, Montserrat, Surinam, Venezuela, Islas Vírgenes Británicas, Islas Vírgenes de los Estados Unidos",
+    "zh": "哥伦比亚、波多黎各、美国、法属圭亚那、特立尼达和多巴哥、安提瓜和巴布达、巴巴多斯、蒙特塞拉特、苏里南、委内瑞拉、英属维尔京群岛、美属维尔京群岛"
+   },
+   "latin": "Nasutitermes acajutlae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-acajutlae/",
+   "rank": "species",
+   "slug": "nasutitermes-acajutlae",
+   "zh": "阿卡胡特拉象白蚁"
+  },
+  {
+   "authorship": "Bandeira & Fontes, 1979",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia, Ecuador, Peru",
+    "es": "Brasil, Guayana Francesa, Colombia, Ecuador, Perú",
+    "zh": "巴西、法属圭亚那、哥伦比亚、厄瓜多尔、秘鲁"
+   },
+   "latin": "Nasutitermes acangussu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-acangussu/",
+   "rank": "species",
+   "slug": "nasutitermes-acangussu",
+   "zh": "头大象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Nasutitermes acutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-acutus/",
+   "rank": "species",
+   "slug": "nasutitermes-acutus",
+   "zh": "尖锐象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Brazil, Peru, Bolivia",
+    "es": "Brasil, Perú, Bolivia",
+    "zh": "巴西、秘鲁、玻利维亚"
+   },
+   "latin": "Nasutitermes aduncus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-aduncus/",
+   "rank": "species",
+   "slug": "nasutitermes-aduncus",
+   "zh": "弯曲象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Nasutitermes alticola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-alticola/",
+   "rank": "species",
+   "slug": "nasutitermes-alticola",
+   "zh": "高地象白蚁"
+  },
+  {
+   "authorship": "Kemner, 1931",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes amboinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-amboinensis/",
+   "rank": "species",
+   "slug": "nasutitermes-amboinensis",
+   "zh": "安汶象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1933",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes anamalaiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-anamalaiensis/",
+   "rank": "species",
+   "slug": "nasutitermes-anamalaiensis",
+   "zh": "安纳马莱象白蚁"
+  },
+  {
+   "authorship": "Gao & Guo, 1995",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes anjiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-anjiensis/",
+   "rank": "species",
+   "slug": "nasutitermes-anjiensis",
+   "zh": "安吉象白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh",
+    "es": "Bangladés",
+    "zh": "孟加拉国"
+   },
+   "latin": "Nasutitermes anoniensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-anoniensis/",
+   "rank": "species",
+   "slug": "nasutitermes-anoniensis",
+   "zh": "阿诺尼象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Paraguay, Argentina, Colombia",
+    "es": "Brasil, Paraguay, Argentina, Colombia",
+    "zh": "巴西、巴拉圭、阿根廷、哥伦比亚"
+   },
+   "latin": "Nasutitermes aquilinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-aquilinus/",
+   "rank": "species",
+   "slug": "nasutitermes-aquilinus",
+   "zh": "鹰喙象白蚁"
+  },
+  {
+   "authorship": "Roonwal & Rathore, 1976",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Nasutitermes araujoi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-araujoi/",
+   "rank": "species",
+   "slug": "nasutitermes-araujoi",
+   "zh": "阿劳若象白蚁"
+  },
+  {
+   "authorship": "Smeathman, 1781",
+   "distribution": {
+    "en": "Côte d'Ivoire, Cameroon, Gambia, Nigeria, Senegal, Togo, Benin, Republic of the Congo (Brazzaville), Democratic Republic of the Congo (Kinshasa), Gabon, Ghana, Guinea, Guinea-Bissau, Liberia, Sierra Leone, Uganda",
+    "es": "Costa de Marfil, Camerún, Gambia, Nigeria, Senegal, Togo, Benín, República del Congo (Brazavila), República Democrática del Congo (Kinsasa), Gabón, Ghana, Guinea, Guinea-Bisáu, Liberia, Sierra Leona, Uganda",
+    "zh": "科特迪瓦、喀麦隆、冈比亚、尼日利亚、塞内加尔、多哥、贝宁、刚果（布）、刚果民主共和国、加蓬、加纳、几内亚、几内亚比绍、利比里亚、塞拉利昂、乌干达"
+   },
+   "latin": "Nasutitermes arborum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-arborum/",
+   "rank": "species",
+   "slug": "nasutitermes-arborum",
+   "zh": "树生象白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Brazil, Suriname, Venezuela",
+    "es": "Brasil, Surinam, Venezuela",
+    "zh": "巴西、苏里南、委内瑞拉"
+   },
+   "latin": "Nasutitermes arenarius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-arenarius/",
+   "rank": "species",
+   "slug": "nasutitermes-arenarius",
+   "zh": "沙地象白蚁"
+  },
+  {
+   "authorship": "John, 1925",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes aruensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-aruensis/",
+   "rank": "species",
+   "slug": "nasutitermes-aruensis",
+   "zh": "阿鲁象白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Philippines",
+    "es": "Indonesia, Malasia, Filipinas",
+    "zh": "印度尼西亚、马来西亚、菲律宾"
+   },
+   "latin": "Nasutitermes atripennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-atripennis/",
+   "rank": "species",
+   "slug": "nasutitermes-atripennis",
+   "zh": "黑翅象白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2025",
+   "distribution": {
+    "en": "Panama",
+    "es": "Panamá",
+    "zh": "巴拿马"
+   },
+   "latin": "Nasutitermes aurantius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-aurantius/",
+   "rank": "species",
+   "slug": "nasutitermes-aurantius",
+   "zh": "橙黄象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1917",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes balingtauagensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-balingtauagensis/",
+   "rank": "species",
+   "slug": "nasutitermes-balingtauagensis",
+   "zh": "巴林他象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia, Guyana, Bolivia, Peru",
+    "es": "Brasil, Guayana Francesa, Colombia, Guyana, Bolivia, Perú",
+    "zh": "巴西、法属圭亚那、哥伦比亚、圭亚那、玻利维亚、秘鲁"
+   },
+   "latin": "Nasutitermes banksi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-banksi/",
+   "rank": "species",
+   "slug": "nasutitermes-banksi",
+   "zh": "班克斯象白蚁"
+  },
+  {
+   "authorship": "Li, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes bannaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bannaensis/",
+   "rank": "species",
+   "slug": "nasutitermes-bannaensis",
+   "zh": "版纳象白蚁"
+  },
+  {
+   "authorship": "Zhang, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes bashanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bashanensis/",
+   "rank": "species",
+   "slug": "nasutitermes-bashanensis",
+   "zh": "巴山象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Mauritius",
+    "es": "Mauricio",
+    "zh": "毛里求斯"
+   },
+   "latin": "Nasutitermes benjamini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-benjamini/",
+   "rank": "species",
+   "slug": "nasutitermes-benjamini",
+   "zh": "本杰明象白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes bikpelanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bikpelanus/",
+   "rank": "species",
+   "slug": "nasutitermes-bikpelanus",
+   "zh": "鼻大象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Costa Rica, Colombia, Argentina",
+    "es": "Brasil, Costa Rica, Colombia, Argentina",
+    "zh": "巴西、哥斯达黎加、哥伦比亚、阿根廷"
+   },
+   "latin": "Nasutitermes bivalens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bivalens/",
+   "rank": "species",
+   "slug": "nasutitermes-bivalens",
+   "zh": "二价象白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes boengiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-boengiensis/",
+   "rank": "species",
+   "slug": "nasutitermes-boengiensis",
+   "zh": "博恩象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1914",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes boetoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-boetoni/",
+   "rank": "species",
+   "slug": "nasutitermes-boetoni",
+   "zh": "博顿象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1959",
+   "distribution": {
+    "en": "Bolivia, Brazil, Venezuela",
+    "es": "Bolivia, Brasil, Venezuela",
+    "zh": "玻利维亚、巴西、委内瑞拉"
+   },
+   "latin": "Nasutitermes bolivari",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bolivari/",
+   "rank": "species",
+   "slug": "nasutitermes-bolivari",
+   "zh": "玻利瓦尔象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Nasutitermes bolivianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bolivianus/",
+   "rank": "species",
+   "slug": "nasutitermes-bolivianus",
+   "zh": "玻利维亚象白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1973",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Nasutitermes brachynasutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-brachynasutus/",
+   "rank": "species",
+   "slug": "nasutitermes-brachynasutus",
+   "zh": "鼻短象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Argentina, Bolivia, Paraguay",
+    "es": "Brasil, Argentina, Bolivia, Paraguay",
+    "zh": "巴西、阿根廷、玻利维亚、巴拉圭"
+   },
+   "latin": "Nasutitermes brevioculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-brevioculatus/",
+   "rank": "species",
+   "slug": "nasutitermes-brevioculatus",
+   "zh": "小眼象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1917",
+   "distribution": {
+    "en": "Marshall Islands, Micronesia, Palau",
+    "es": "Islas Marshall, Micronesia, Palaos",
+    "zh": "马绍尔群岛、密克罗尼西亚、帕劳"
+   },
+   "latin": "Nasutitermes brevirostris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-brevirostris/",
+   "rank": "species",
+   "slug": "nasutitermes-brevirostris",
+   "zh": "短吻象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes brunneus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-brunneus/",
+   "rank": "species",
+   "slug": "nasutitermes-brunneus",
+   "zh": "棕色象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Nasutitermes bulbiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bulbiceps/",
+   "rank": "species",
+   "slug": "nasutitermes-bulbiceps",
+   "zh": "葱头象白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1979",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes bulbus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bulbus/",
+   "rank": "species",
+   "slug": "nasutitermes-bulbus",
+   "zh": "胖头象白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Costa Rica, Trinidad and Tobago, Bolivia, Ecuador, Guadeloupe (France), Martinique (France), Mexico, Panama, Paraguay, Peru, Venezuela",
+    "es": "Brasil, Colombia, Guayana Francesa, Costa Rica, Trinidad y Tobago, Bolivia, Ecuador, Guadalupe (Francia), Martinica (Francia), México, Panamá, Paraguay, Perú, Venezuela",
+    "zh": "巴西、哥伦比亚、法属圭亚那、哥斯达黎加、特立尼达和多巴哥、玻利维亚、厄瓜多尔、瓜德罗普（法）、马提尼克（法）、墨西哥、巴拿马、巴拉圭、秘鲁、委内瑞拉"
+   },
+   "latin": "Nasutitermes callimorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-callimorphus/",
+   "rank": "species",
+   "slug": "nasutitermes-callimorphus",
+   "zh": "硬皮象白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "Cameroon, Nigeria",
+    "es": "Camerún, Nigeria",
+    "zh": "喀麦隆、尼日利亚"
+   },
+   "latin": "Nasutitermes camerunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-camerunensis/",
+   "rank": "species",
+   "slug": "nasutitermes-camerunensis",
+   "zh": "喀麦隆象白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes carnarvonensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-carnarvonensis/",
+   "rank": "species",
+   "slug": "nasutitermes-carnarvonensis",
+   "zh": "卡那封象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1920",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes castaneus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-castaneus/",
+   "rank": "species",
+   "slug": "nasutitermes-castaneus",
+   "zh": "栗色象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes celebensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-celebensis/",
+   "rank": "species",
+   "slug": "nasutitermes-celebensis",
+   "zh": "西里伯斯象白蚁"
+  },
+  {
+   "authorship": "Hill, 1925",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes centraliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-centraliensis/",
+   "rank": "species",
+   "slug": "nasutitermes-centraliensis",
+   "zh": "中部象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Nasutitermes ceylonicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-ceylonicus/",
+   "rank": "species",
+   "slug": "nasutitermes-ceylonicus",
+   "zh": "锡兰象白蚁"
+  },
+  {
+   "authorship": "Gao, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes changningensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-changningensis/",
+   "rank": "species",
+   "slug": "nasutitermes-changningensis",
+   "zh": "长宁象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes chapmani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-chapmani/",
+   "rank": "species",
+   "slug": "nasutitermes-chapmani",
+   "zh": "查普曼象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Brazil, Peru, Bolivia, Paraguay",
+    "es": "Brasil, Perú, Bolivia, Paraguay",
+    "zh": "巴西、秘鲁、玻利维亚、巴拉圭"
+   },
+   "latin": "Nasutitermes chaquimayensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-chaquimayensis/",
+   "rank": "species",
+   "slug": "nasutitermes-chaquimayensis",
+   "zh": "查基马约象白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes cherraensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-cherraensis/",
+   "rank": "species",
+   "slug": "nasutitermes-cherraensis",
+   "zh": "乞拉象白蚁"
+  },
+  {
+   "authorship": "Bose, 1997",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes chhotanii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-chhotanii/",
+   "rank": "species",
+   "slug": "nasutitermes-chhotanii",
+   "zh": "乔塔里象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1989",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes choui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-choui/",
+   "rank": "species",
+   "slug": "nasutitermes-choui",
+   "zh": "周氏象白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1897",
+   "distribution": {
+    "en": "Cameroon",
+    "es": "Camerún",
+    "zh": "喀麦隆"
+   },
+   "latin": "Nasutitermes chrysopleura",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-chrysopleura/",
+   "rank": "species",
+   "slug": "nasutitermes-chrysopleura",
+   "zh": "金纹象白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes coalescens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-coalescens/",
+   "rank": "species",
+   "slug": "nasutitermes-coalescens",
+   "zh": "团结象白蚁"
+  },
+  {
+   "authorship": "Light, 1933",
+   "distribution": {
+    "en": "Mexico",
+    "es": "México",
+    "zh": "墨西哥"
+   },
+   "latin": "Nasutitermes colimae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-colimae/",
+   "rank": "species",
+   "slug": "nasutitermes-colimae",
+   "zh": "科利马象白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes communis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-communis/",
+   "rank": "species",
+   "slug": "nasutitermes-communis",
+   "zh": "圆头象白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1910",
+   "distribution": {
+    "en": "Comoros",
+    "es": "Comoras",
+    "zh": "科摩罗"
+   },
+   "latin": "Nasutitermes comorensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-comorensis/",
+   "rank": "species",
+   "slug": "nasutitermes-comorensis",
+   "zh": "科摩罗象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Colombia, Brazil, French Guiana",
+    "es": "Colombia, Brasil, Guayana Francesa",
+    "zh": "哥伦比亚、巴西、法属圭亚那"
+   },
+   "latin": "Nasutitermes comstockae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-comstockae/",
+   "rank": "species",
+   "slug": "nasutitermes-comstockae",
+   "zh": "科姆斯托克象白蚁"
+  },
+  {
+   "authorship": "Motschulsky, 1855",
+   "distribution": {
+    "en": "Brazil, Costa Rica, Mexico, Panama, Puerto Rico, Colombia, Antigua and Barbuda, Argentina, Barbados, Belize, Bolivia, Cayman Islands, Cuba, Dominica, Dominican Republic, Ecuador, French Guiana, Grenada, Guadeloupe (France), Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique (France), Montserrat, Netherlands Antilles, Nicaragua, Paraguay, Peru, Saint Kitts and Nevis, Anguilla, Saint Lucia, Saint Martin (France), Saint Vincent and the Grenadines, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Venezuela, British Virgin Islands, U.S. Virgin Islands, introduced: Bahamas, introduced: Palau, introduced: Papua New Guinea, introduced: United States",
+    "es": "Brasil, Costa Rica, México, Panamá, Puerto Rico, Colombia, Antigua y Barbuda, Argentina, Barbados, Belice, Bolivia, Islas Caimán, Cuba, Dominica, República Dominicana, Ecuador, Guayana Francesa, Granada, Guadalupe (Francia), Guatemala, Guyana, Haití, Honduras, Jamaica, Martinica (Francia), Montserrat, Antillas Neerlandesas, Nicaragua, Paraguay, Perú, San Cristóbal y Nieves, Anguila, Santa Lucía, San Martín (Francia), San Vicente y las Granadinas, Surinam, Trinidad y Tobago, Islas Turcas y Caicos, Venezuela, Islas Vírgenes Británicas, Islas Vírgenes de los Estados Unidos, introducido: Bahamas, introducido: Palaos, introducido: Papúa Nueva Guinea, introducido: Estados Unidos",
+    "zh": "巴西、哥斯达黎加、墨西哥、巴拿马、波多黎各、哥伦比亚、安提瓜和巴布达、阿根廷、巴巴多斯、伯利兹、玻利维亚、开曼群岛、古巴、多米尼克、多米尼加、厄瓜多尔、法属圭亚那、格林纳达、瓜德罗普（法）、危地马拉、圭亚那、海地、洪都拉斯、牙买加、马提尼克（法）、蒙特塞拉特、荷属安的列斯、尼加拉瓜、巴拉圭、秘鲁、圣基茨和尼维斯、安圭拉、圣卢西亚、圣马丁（法）、圣文森特和格林纳丁斯、苏里南、特立尼达和多巴哥、特克斯和凯科斯群岛、委内瑞拉、英属维尔京群岛、美属维尔京群岛、引入：巴哈马、引入：帕劳、引入：巴布亚新几内亚、引入：美国"
+   },
+   "latin": "Nasutitermes corniger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-corniger/",
+   "rank": "species",
+   "slug": "nasutitermes-corniger",
+   "zh": "具角象白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1922",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes corporaali",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-corporaali/",
+   "rank": "species",
+   "slug": "nasutitermes-corporaali",
+   "zh": "科尔波弱尔象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, French Guiana, Argentina",
+    "es": "Brasil, Guayana Francesa, Argentina",
+    "zh": "巴西、法属圭亚那、阿根廷"
+   },
+   "latin": "Nasutitermes coxipoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-coxipoensis/",
+   "rank": "species",
+   "slug": "nasutitermes-coxipoensis",
+   "zh": "科西波象白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes crassicornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-crassicornis/",
+   "rank": "species",
+   "slug": "nasutitermes-crassicornis",
+   "zh": "厚角象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Nasutitermes crassus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-crassus/",
+   "rank": "species",
+   "slug": "nasutitermes-crassus",
+   "zh": "粗颚象白蚁"
+  },
+  {
+   "authorship": "He, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes curtinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-curtinasus/",
+   "rank": "species",
+   "slug": "nasutitermes-curtinasus",
+   "zh": "短鼻象白蚁"
+  },
+  {
+   "authorship": "Desneux, 1906",
+   "distribution": {
+    "en": "Ecuador, Brazil, Peru",
+    "es": "Ecuador, Brasil, Perú",
+    "zh": "厄瓜多尔、巴西、秘鲁"
+   },
+   "latin": "Nasutitermes dendrophilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-dendrophilus/",
+   "rank": "species",
+   "slug": "nasutitermes-dendrophilus",
+   "zh": "喜树象白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1994",
+   "distribution": {
+    "en": "India (Nicobar Islands)",
+    "es": "India (islas Nicobar)",
+    "zh": "印度尼科巴群岛"
+   },
+   "latin": "Nasutitermes devrayi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-devrayi/",
+   "rank": "species",
+   "slug": "nasutitermes-devrayi",
+   "zh": "德沃瑞象白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1907",
+   "distribution": {
+    "en": "Republic of the Congo (Brazzaville), Côte d'Ivoire, Cameroon, Democratic Republic of the Congo (Kinshasa), Gabon, Nigeria, Uganda",
+    "es": "República del Congo (Brazavila), Costa de Marfil, Camerún, República Democrática del Congo (Kinsasa), Gabón, Nigeria, Uganda",
+    "zh": "刚果（布）、科特迪瓦、喀麦隆、刚果民主共和国、加蓬、尼日利亚、乌干达"
+   },
+   "latin": "Nasutitermes diabolus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-diabolus/",
+   "rank": "species",
+   "slug": "nasutitermes-diabolus",
+   "zh": "魔鬼象白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Malaysia, Thailand",
+    "es": "Malasia, Tailandia",
+    "zh": "马来西亚、泰国"
+   },
+   "latin": "Nasutitermes dimorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-dimorphus/",
+   "rank": "species",
+   "slug": "nasutitermes-dimorphus",
+   "zh": "二型象白蚁"
+  },
+  {
+   "authorship": "Hill, 1932",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes dixoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-dixoni/",
+   "rank": "species",
+   "slug": "nasutitermes-dixoni",
+   "zh": "迪克森象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1914",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes dobonensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-dobonensis/",
+   "rank": "species",
+   "slug": "nasutitermes-dobonensis",
+   "zh": "多波象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes dolichorhinos",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-dolichorhinos/",
+   "rank": "species",
+   "slug": "nasutitermes-dolichorhinos",
+   "zh": "长鼻象白蚁"
+  },
+  {
+   "authorship": "Gao & Lam, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes dudgeoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-dudgeoni/",
+   "rank": "species",
+   "slug": "nasutitermes-dudgeoni",
+   "zh": "香港象白蚁"
+  },
+  {
+   "authorship": "Chatterjee & Thakur, 1969",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes dunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-dunensis/",
+   "rank": "species",
+   "slug": "nasutitermes-dunensis",
+   "zh": "德拉敦象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Ecuador, Brazil",
+    "es": "Ecuador, Brasil",
+    "zh": "厄瓜多尔、巴西"
+   },
+   "latin": "Nasutitermes ecuadorianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-ecuadorianus/",
+   "rank": "species",
+   "slug": "nasutitermes-ecuadorianus",
+   "zh": "厄瓜多尔象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Argentina",
+    "es": "Brasil, Argentina",
+    "zh": "巴西、阿根廷"
+   },
+   "latin": "Nasutitermes ehrhardti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-ehrhardti/",
+   "rank": "species",
+   "slug": "nasutitermes-ehrhardti",
+   "zh": "埃尔哈特象白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Republic of the Congo (Brazzaville), Angola, Cameroon, Democratic Republic of the Congo (Kinshasa), Gabon, Ghana, Guinea, Nigeria, São Tomé and Príncipe, Uganda",
+    "es": "República del Congo (Brazavila), Angola, Camerún, República Democrática del Congo (Kinsasa), Gabón, Ghana, Guinea, Nigeria, Santo Tomé y Príncipe, Uganda",
+    "zh": "刚果（布）、安哥拉、喀麦隆、刚果民主共和国、加蓬、加纳、几内亚、尼日利亚、圣多美和普林西比、乌干达"
+   },
+   "latin": "Nasutitermes elegantulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-elegantulus/",
+   "rank": "species",
+   "slug": "nasutitermes-elegantulus",
+   "zh": "小雅象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "India, Bangladesh",
+    "es": "India, Bangladés",
+    "zh": "印度、孟加拉国"
+   },
+   "latin": "Nasutitermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-emersoni/",
+   "rank": "species",
+   "slug": "nasutitermes-emersoni",
+   "zh": "埃默森象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Mexico, Brazil, Colombia, Costa Rica, French Guiana, Panama, Belize, Bolivia, Dominica, Ecuador, Guadeloupe (France), Guatemala, Honduras, Montserrat, Nicaragua, Paraguay, Peru, Puerto Rico, Suriname, Trinidad and Tobago, Venezuela, U.S. Virgin Islands",
+    "es": "México, Brasil, Colombia, Costa Rica, Guayana Francesa, Panamá, Belice, Bolivia, Dominica, Ecuador, Guadalupe (Francia), Guatemala, Honduras, Montserrat, Nicaragua, Paraguay, Perú, Puerto Rico, Surinam, Trinidad y Tobago, Venezuela, Islas Vírgenes de los Estados Unidos",
+    "zh": "墨西哥、巴西、哥伦比亚、哥斯达黎加、法属圭亚那、巴拿马、伯利兹、玻利维亚、多米尼克、厄瓜多尔、瓜德罗普（法）、危地马拉、洪都拉斯、蒙特塞拉特、尼加拉瓜、巴拉圭、秘鲁、波多黎各、苏里南、特立尼达和多巴哥、委内瑞拉、美属维尔京群岛"
+   },
+   "latin": "Nasutitermes ephratae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-ephratae/",
+   "rank": "species",
+   "slug": "nasutitermes-ephratae",
+   "zh": "埃夫拉塔象白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes eucalypti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-eucalypti/",
+   "rank": "species",
+   "slug": "nasutitermes-eucalypti",
+   "zh": "桉树象白蚁"
+  },
+  {
+   "authorship": "Hill, 1925",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes exitiosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-exitiosus/",
+   "rank": "species",
+   "slug": "nasutitermes-exitiosus",
+   "zh": "破坏象白蚁"
+  },
+  {
+   "authorship": "Krishna, 1965",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes fabricii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-fabricii/",
+   "rank": "species",
+   "slug": "nasutitermes-fabricii",
+   "zh": "法布里克象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes falciformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-falciformis/",
+   "rank": "species",
+   "slug": "nasutitermes-falciformis",
+   "zh": "鹰鼻象白蚁"
+  },
+  {
+   "authorship": "Li, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes fengkaiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-fengkaiensis/",
+   "rank": "species",
+   "slug": "nasutitermes-fengkaiensis",
+   "zh": "封开象白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1911",
+   "distribution": {
+    "en": "Democratic Republic of the Congo (Kinshasa), Angola, Republic of the Congo (Brazzaville), Democratic Republic of the Congo (Kinshasa), Nigeria",
+    "es": "República Democrática del Congo (Kinsasa), Angola, República del Congo (Brazavila), República Democrática del Congo (Kinsasa), Nigeria",
+    "zh": "刚果（金）、安哥拉、刚果（布）、刚果民主共和国、尼日利亚"
+   },
+   "latin": "Nasutitermes ferranti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-ferranti/",
+   "rank": "species",
+   "slug": "nasutitermes-ferranti",
+   "zh": "费朗象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Nasutitermes feytaudi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-feytaudi/",
+   "rank": "species",
+   "slug": "nasutitermes-feytaudi",
+   "zh": "费淘德象白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes fletcheri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-fletcheri/",
+   "rank": "species",
+   "slug": "nasutitermes-fletcheri",
+   "zh": "弗莱彻象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Democratic Republic of the Congo (Kinshasa), Nigeria, Angola, Cameroon, Central African Republic, Democratic Republic of the Congo (Kinshasa), Gabon, Guinea, Sierra Leone, Uganda",
+    "es": "República Democrática del Congo (Kinsasa), Nigeria, Angola, Camerún, República Centroafricana, República Democrática del Congo (Kinsasa), Gabón, Guinea, Sierra Leona, Uganda",
+    "zh": "刚果（金）、尼日利亚、安哥拉、喀麦隆、中非共和国、刚果民主共和国、加蓬、几内亚、塞拉利昂、乌干达"
+   },
+   "latin": "Nasutitermes fulleri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-fulleri/",
+   "rank": "species",
+   "slug": "nasutitermes-fulleri",
+   "zh": "富勒象白蚁"
+  },
+  {
+   "authorship": "Brauer, 1865",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes fumigatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-fumigatus/",
+   "rank": "species",
+   "slug": "nasutitermes-fumigatus",
+   "zh": "烟色象白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia, Thailand",
+    "es": "Malasia, Tailandia",
+    "zh": "马来西亚、泰国"
+   },
+   "latin": "Nasutitermes fuscipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-fuscipennis/",
+   "rank": "species",
+   "slug": "nasutitermes-fuscipennis",
+   "zh": "暗翅象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia, Bolivia, Trinidad and Tobago, Guyana, Martinique (France), Venezuela",
+    "es": "Brasil, Guayana Francesa, Colombia, Bolivia, Trinidad y Tobago, Guyana, Martinica (Francia), Venezuela",
+    "zh": "巴西、法属圭亚那、哥伦比亚、玻利维亚、特立尼达和多巴哥、圭亚那、马提尼克（法）、委内瑞拉"
+   },
+   "latin": "Nasutitermes gaigei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-gaigei/",
+   "rank": "species",
+   "slug": "nasutitermes-gaigei",
+   "zh": "盖格象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1933",
+   "distribution": {
+    "en": "Bhutan, China, India",
+    "es": "Bután, China, India",
+    "zh": "不丹、中国、印度"
+   },
+   "latin": "Nasutitermes gardneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-gardneri/",
+   "rank": "species",
+   "slug": "nasutitermes-gardneri",
+   "zh": "尖鼻象白蚁"
+  },
+  {
+   "authorship": "Xia, Gao, Pan & Tang, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes gardneriformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-gardneriformis/",
+   "rank": "species",
+   "slug": "nasutitermes-gardneriformis",
+   "zh": "若尖象白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "Bhutan, China, India",
+    "es": "Bután, China, India",
+    "zh": "不丹、中国、印度"
+   },
+   "latin": "Nasutitermes garoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-garoensis/",
+   "rank": "species",
+   "slug": "nasutitermes-garoensis",
+   "zh": "山地象白蚁"
+  },
+  {
+   "authorship": "Snyder & Emerson, 1949",
+   "distribution": {
+    "en": "Costa Rica, Panama, Guatemala, Ecuador",
+    "es": "Costa Rica, Panamá, Guatemala, Ecuador",
+    "zh": "哥斯达黎加、巴拿马、危地马拉、厄瓜多尔"
+   },
+   "latin": "Nasutitermes glabritergus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-glabritergus/",
+   "rank": "species",
+   "slug": "nasutitermes-glabritergus",
+   "zh": "光背象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Bolivia, Colombia, Paraguay",
+    "es": "Brasil, Bolivia, Colombia, Paraguay",
+    "zh": "巴西、玻利维亚、哥伦比亚、巴拉圭"
+   },
+   "latin": "Nasutitermes globiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-globiceps/",
+   "rank": "species",
+   "slug": "nasutitermes-globiceps",
+   "zh": "球头象白蚁"
+  },
+  {
+   "authorship": "Desneux, 1905",
+   "distribution": {
+    "en": "Indonesia, Papua New Guinea",
+    "es": "Indonesia, Papúa Nueva Guinea",
+    "zh": "印度尼西亚、巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes gracilirostris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-gracilirostris/",
+   "rank": "species",
+   "slug": "nasutitermes-gracilirostris",
+   "zh": "细嘴象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1916",
+   "distribution": {
+    "en": "Indonesia, Philippines",
+    "es": "Indonesia, Filipinas",
+    "zh": "印度尼西亚、菲律宾"
+   },
+   "latin": "Nasutitermes gracilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-gracilis/",
+   "rank": "species",
+   "slug": "nasutitermes-gracilis",
+   "zh": "细瘦象白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes grandinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-grandinasus/",
+   "rank": "species",
+   "slug": "nasutitermes-grandinasus",
+   "zh": "大鼻象白蚁"
+  },
+  {
+   "authorship": "Hill, 1925",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes graveolus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-graveolus/",
+   "rank": "species",
+   "slug": "nasutitermes-graveolus",
+   "zh": "稍重象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Colombia, Brazil, French Guiana, Suriname, Venezuela, Ecuador, Costa Rica, Panama, Peru, Trinidad and Tobago",
+    "es": "Colombia, Brasil, Guayana Francesa, Surinam, Venezuela, Ecuador, Costa Rica, Panamá, Perú, Trinidad y Tobago",
+    "zh": "哥伦比亚、巴西、法属圭亚那、苏里南、委内瑞拉、厄瓜多尔、哥斯达黎加、巴拿马、秘鲁、特立尼达和多巴哥"
+   },
+   "latin": "Nasutitermes guayanae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-guayanae/",
+   "rank": "species",
+   "slug": "nasutitermes-guayanae",
+   "zh": "圭亚那象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes guizhouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-guizhouensis/",
+   "rank": "species",
+   "slug": "nasutitermes-guizhouensis",
+   "zh": "贵州象白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1994",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes haddoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-haddoensis/",
+   "rank": "species",
+   "slug": "nasutitermes-haddoensis",
+   "zh": "哈多象白蚁"
+  },
+  {
+   "authorship": "Desneux, 1904",
+   "distribution": {
+    "en": "Singapore, Malaysia, Nigeria, Indonesia, Thailand",
+    "es": "Singapur, Malasia, Nigeria, Indonesia, Tailandia",
+    "zh": "新加坡、马来西亚、尼日利亚、印度尼西亚、泰国"
+   },
+   "latin": "Nasutitermes havilandi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-havilandi/",
+   "rank": "species",
+   "slug": "nasutitermes-havilandi",
+   "zh": "哈维兰象白蚁"
+  },
+  {
+   "authorship": "Gao & Tian, 1990",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes hejiangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-hejiangensis/",
+   "rank": "species",
+   "slug": "nasutitermes-hejiangensis",
+   "zh": "合江象白蚁"
+  },
+  {
+   "authorship": "Gao, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes heterodon",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-heterodon/",
+   "rank": "species",
+   "slug": "nasutitermes-heterodon",
+   "zh": "异齿象白蚁"
+  },
+  {
+   "authorship": "Krishna, 2013",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes hexianensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-hexianensis/",
+   "rank": "species",
+   "slug": "nasutitermes-hexianensis",
+   "zh": "和县象白蚁"
+  },
+  {
+   "authorship": "Sands, 1965",
+   "distribution": {
+    "en": "São Tomé and Príncipe",
+    "es": "Santo Tomé y Príncipe",
+    "zh": "圣多美和普林西比"
+   },
+   "latin": "Nasutitermes hirticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-hirticeps/",
+   "rank": "species",
+   "slug": "nasutitermes-hirticeps",
+   "zh": "毛头象白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Nasutitermes horni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-horni/",
+   "rank": "species",
+   "slug": "nasutitermes-horni",
+   "zh": "霍恩象白蚁"
+  },
+  {
+   "authorship": "Gao & Chen, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes huangshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-huangshanensis/",
+   "rank": "species",
+   "slug": "nasutitermes-huangshanensis",
+   "zh": "黄山象白蚁"
+  },
+  {
+   "authorship": "Banks, 1919",
+   "distribution": {
+    "en": "Cuba, Dominican Republic, Jamaica, Haiti",
+    "es": "Cuba, República Dominicana, Jamaica, Haití",
+    "zh": "古巴、多米尼加、牙买加、海地"
+   },
+   "latin": "Nasutitermes hubbardi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-hubbardi/",
+   "rank": "species",
+   "slug": "nasutitermes-hubbardi",
+   "zh": "哈伯德象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes inclinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-inclinasus/",
+   "rank": "species",
+   "slug": "nasutitermes-inclinasus",
+   "zh": "倾鼻象白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes indicola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-indicola/",
+   "rank": "species",
+   "slug": "nasutitermes-indicola",
+   "zh": "印度象白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1902",
+   "distribution": {
+    "en": "Democratic Republic of the Congo (Kinshasa), Kenya, Malawi, Tanzania, Zimbabwe, Democratic Republic of the Congo (Kinshasa)",
+    "es": "República Democrática del Congo (Kinsasa), Kenia, Malaui, Tanzania, Zimbabue, República Democrática del Congo (Kinsasa)",
+    "zh": "刚果（金）、肯尼亚、马拉维、坦桑尼亚、津巴布韦、刚果民主共和国"
+   },
+   "latin": "Nasutitermes infuscatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-infuscatus/",
+   "rank": "species",
+   "slug": "nasutitermes-infuscatus",
+   "zh": "暗色象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Argentina",
+    "es": "Brasil, Argentina",
+    "zh": "巴西、阿根廷"
+   },
+   "latin": "Nasutitermes itapocuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-itapocuensis/",
+   "rank": "species",
+   "slug": "nasutitermes-itapocuensis",
+   "zh": "伊塔波库象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1923",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes jacobsoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-jacobsoni/",
+   "rank": "species",
+   "slug": "nasutitermes-jacobsoni",
+   "zh": "雅各布森象白蚁"
+  },
+  {
+   "authorship": "Prashad & Sen-Sarma, 1959",
+   "distribution": {
+    "en": "Bangladesh, India",
+    "es": "Bangladés, India",
+    "zh": "孟加拉国、印度"
+   },
+   "latin": "Nasutitermes jalpaigurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-jalpaigurensis/",
+   "rank": "species",
+   "slug": "nasutitermes-jalpaigurensis",
+   "zh": "杰尔拜古里象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Argentina",
+    "es": "Brasil, Argentina",
+    "zh": "巴西、阿根廷"
+   },
+   "latin": "Nasutitermes jaraguae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-jaraguae/",
+   "rank": "species",
+   "slug": "nasutitermes-jaraguae",
+   "zh": "哈拉瓜象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes javanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-javanicus/",
+   "rank": "species",
+   "slug": "nasutitermes-javanicus",
+   "zh": "爪哇象白蚁"
+  },
+  {
+   "authorship": "Fu & Xu, 1994",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes jiangxiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-jiangxiensis/",
+   "rank": "species",
+   "slug": "nasutitermes-jiangxiensis",
+   "zh": "江西象白蚁"
+  },
+  {
+   "authorship": "John, 1925",
+   "distribution": {
+    "en": "Malaysia, Thailand",
+    "es": "Malasia, Tailandia",
+    "zh": "马来西亚、泰国"
+   },
+   "latin": "Nasutitermes johoricus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-johoricus/",
+   "rank": "species",
+   "slug": "nasutitermes-johoricus",
+   "zh": "柔佛象白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes kali",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-kali/",
+   "rank": "species",
+   "slug": "nasutitermes-kali",
+   "zh": "卡尔象白蚁"
+  },
+  {
+   "authorship": "Snyder & Emerson, 1949",
+   "distribution": {
+    "en": "Brazil, Bolivia",
+    "es": "Brasil, Bolivia",
+    "zh": "巴西、玻利维亚"
+   },
+   "latin": "Nasutitermes kemneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-kemneri/",
+   "rank": "species",
+   "slug": "nasutitermes-kemneri",
+   "zh": "凯姆勒象白蚁"
+  },
+  {
+   "authorship": "Harris, 1954",
+   "distribution": {
+    "en": "Kenya, Malawi, Mozambique, South Africa, Tanzania",
+    "es": "Kenia, Malaui, Mozambique, Sudáfrica, Tanzania",
+    "zh": "肯尼亚、马拉维、莫桑比克、南非、坦桑尼亚"
+   },
+   "latin": "Nasutitermes kempae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-kempae/",
+   "rank": "species",
+   "slug": "nasutitermes-kempae",
+   "zh": "肯帕象白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes kimberleyensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-kimberleyensis/",
+   "rank": "species",
+   "slug": "nasutitermes-kimberleyensis",
+   "zh": "金伯利象白蚁"
+  },
+  {
+   "authorship": "Hozawa, 1915",
+   "distribution": {
+    "en": "China (Taiwan)",
+    "es": "China (Taiwán)",
+    "zh": "中国台湾"
+   },
+   "latin": "Nasutitermes kinoshitai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-kinoshitai/",
+   "rank": "species",
+   "slug": "nasutitermes-kinoshitai",
+   "zh": "木下象白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes koiari",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-koiari/",
+   "rank": "species",
+   "slug": "nasutitermes-koiari",
+   "zh": "科伊阿瑞象白蚁"
+  },
+  {
+   "authorship": "Roonwal & Bose, 1970",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes krishna",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-krishna/",
+   "rank": "species",
+   "slug": "nasutitermes-krishna",
+   "zh": "克里希纳象白蚁"
+  },
+  {
+   "authorship": "Bugnion, 1912",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Nasutitermes lacustris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-lacustris/",
+   "rank": "species",
+   "slug": "nasutitermes-lacustris",
+   "zh": "湖泊象白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1896",
+   "distribution": {
+    "en": "Republic of the Congo (Brazzaville), Côte d'Ivoire, Cameroon, Benin, Ghana, Angola, Democratic Republic of the Congo (Kinshasa), Equatorial Guinea, Gabon, Guinea, Guinea-Bissau, Nigeria, São Tomé and Príncipe, Sierra Leone, Sudan, Togo, Uganda",
+    "es": "República del Congo (Brazavila), Costa de Marfil, Camerún, Benín, Ghana, Angola, República Democrática del Congo (Kinsasa), Guinea Ecuatorial, Gabón, Guinea, Guinea-Bisáu, Nigeria, Santo Tomé y Príncipe, Sierra Leona, Sudán, Togo, Uganda",
+    "zh": "刚果（布）、科特迪瓦、喀麦隆、贝宁、加纳、安哥拉、刚果民主共和国、赤道几内亚、加蓬、几内亚、几内亚比绍、尼日利亚、圣多美和普林西比、塞拉利昂、苏丹、多哥、乌干达"
+   },
+   "latin": "Nasutitermes latifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-latifrons/",
+   "rank": "species",
+   "slug": "nasutitermes-latifrons",
+   "zh": "宽额象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes latus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-latus/",
+   "rank": "species",
+   "slug": "nasutitermes-latus",
+   "zh": "宽阔象白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Indonesia, Papua New Guinea",
+    "es": "Indonesia, Papúa Nueva Guinea",
+    "zh": "印度尼西亚、巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes leponcei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-leponcei/",
+   "rank": "species",
+   "slug": "nasutitermes-leponcei",
+   "zh": "莱波斯象白蚁"
+  },
+  {
+   "authorship": "Burmeister, 1839",
+   "distribution": {
+    "en": "Haiti, Cuba, Dominican Republic",
+    "es": "Haití, Cuba, República Dominicana",
+    "zh": "海地、古巴、多米尼加"
+   },
+   "latin": "Nasutitermes lividus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-lividus/",
+   "rank": "species",
+   "slug": "nasutitermes-lividus",
+   "zh": "青色象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Brazil, Ecuador, Peru",
+    "es": "Brasil, Ecuador, Perú",
+    "zh": "巴西、厄瓜多尔、秘鲁"
+   },
+   "latin": "Nasutitermes llinquipatensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-llinquipatensis/",
+   "rank": "species",
+   "slug": "nasutitermes-llinquipatensis",
+   "zh": "林奎帕塔象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Nasutitermes longiarticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-longiarticulatus/",
+   "rank": "species",
+   "slug": "nasutitermes-longiarticulatus",
+   "zh": "显长象白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Singapore, Indonesia, Malaysia",
+    "es": "Singapur, Indonesia, Malasia",
+    "zh": "新加坡、印度尼西亚、马来西亚"
+   },
+   "latin": "Nasutitermes longinasoides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-longinasoides/",
+   "rank": "species",
+   "slug": "nasutitermes-longinasoides",
+   "zh": "似鼻长象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Malaysia, Indonesia, Singapore",
+    "es": "Malasia, Indonesia, Singapur",
+    "zh": "马来西亚、印度尼西亚、新加坡"
+   },
+   "latin": "Nasutitermes longinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-longinasus/",
+   "rank": "species",
+   "slug": "nasutitermes-longinasus",
+   "zh": "鼻长象白蚁"
+  },
+  {
+   "authorship": "Hill, 1915",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes longipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-longipennis/",
+   "rank": "species",
+   "slug": "nasutitermes-longipennis",
+   "zh": "长翅象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Bolivia, Peru",
+    "es": "Bolivia, Perú",
+    "zh": "玻利维亚、秘鲁"
+   },
+   "latin": "Nasutitermes longirostratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-longirostratus/",
+   "rank": "species",
+   "slug": "nasutitermes-longirostratus",
+   "zh": "喙长象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "latin": "Nasutitermes longirostris longirostris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-longirostris-longirostris/",
+   "rank": "subspecies",
+   "slug": "nasutitermes-longirostris-longirostris",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Engel & Krishna, 2013",
+   "latin": "Nasutitermes longirostris sabahicola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-longirostris-sabahicola/",
+   "rank": "subspecies",
+   "slug": "nasutitermes-longirostris-sabahicola",
+   "zh": "沙巴亚种"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Nasutitermes longirostris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-longirostris/",
+   "rank": "species",
+   "slug": "nasutitermes-longirostris",
+   "zh": "长喙象白蚁"
+  },
+  {
+   "authorship": "Gao, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes longwangshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-longwangshanensis/",
+   "rank": "species",
+   "slug": "nasutitermes-longwangshanensis",
+   "zh": "龙王山象白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1911",
+   "distribution": {
+    "en": "Cameroon, Nigeria, Gabon, Uganda, Angola, Congo (Brazzaville), Democratic Republic of the Congo, Ghana, Côte d'Ivoire",
+    "es": "Camerún, Nigeria, Gabón, Uganda, Angola, Congo (Brazavila), República Democrática del Congo, Ghana, Costa de Marfil",
+    "zh": "喀麦隆、尼日利亚、加蓬、乌干达、安哥拉、刚果（布）、刚果民主共和国、加纳、科特迪瓦"
+   },
+   "latin": "Nasutitermes lujae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-lujae/",
+   "rank": "species",
+   "slug": "nasutitermes-lujae",
+   "zh": "卢哈象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1914",
+   "distribution": {
+    "en": "Indonesia, Guam (USA), Malaysia, Philippines",
+    "es": "Indonesia, Guam (EE. UU.), Malasia, Filipinas",
+    "zh": "印度尼西亚、关岛（美）、马来西亚、菲律宾"
+   },
+   "latin": "Nasutitermes luzonicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-luzonicus/",
+   "rank": "species",
+   "slug": "nasutitermes-luzonicus",
+   "zh": "吕宋象白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes machengensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-machengensis/",
+   "rank": "species",
+   "slug": "nasutitermes-machengensis",
+   "zh": "麻城象白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1903",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Ecuador, Peru, Argentina, Bolivia, Paraguay, Venezuela",
+    "es": "Brasil, Colombia, Guayana Francesa, Ecuador, Perú, Argentina, Bolivia, Paraguay, Venezuela",
+    "zh": "巴西、哥伦比亚、法属圭亚那、厄瓜多尔、秘鲁、阿根廷、玻利维亚、巴拉圭、委内瑞拉"
+   },
+   "latin": "Nasutitermes macrocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-macrocephalus/",
+   "rank": "species",
+   "slug": "nasutitermes-macrocephalus",
+   "zh": "大头象白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes magnus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-magnus/",
+   "rank": "species",
+   "slug": "nasutitermes-magnus",
+   "zh": "巨大象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Seychelles",
+    "es": "Seychelles",
+    "zh": "塞舌尔"
+   },
+   "latin": "Nasutitermes maheensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-maheensis/",
+   "rank": "species",
+   "slug": "nasutitermes-maheensis",
+   "zh": "马埃象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Brazil, Peru, Colombia, Bolivia",
+    "es": "Brasil, Perú, Colombia, Bolivia",
+    "zh": "巴西、秘鲁、哥伦比亚、玻利维亚"
+   },
+   "latin": "Nasutitermes major",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-major/",
+   "rank": "species",
+   "slug": "nasutitermes-major",
+   "zh": "大型象白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes makassarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-makassarensis/",
+   "rank": "species",
+   "slug": "nasutitermes-makassarensis",
+   "zh": "望加锡象白蚁"
+  },
+  {
+   "authorship": "Li, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes mangshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mangshanensis/",
+   "rank": "species",
+   "slug": "nasutitermes-mangshanensis",
+   "zh": "莽山象白蚁"
+  },
+  {
+   "authorship": "John, 1920",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Nasutitermes maniseri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-maniseri/",
+   "rank": "species",
+   "slug": "nasutitermes-maniseri",
+   "zh": "马尼塞象白蚁"
+  },
+  {
+   "authorship": "Krishna, 2013",
+   "latin": "Nasutitermes matangensis christmasensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-matangensis-christmasensis/",
+   "rank": "subspecies",
+   "slug": "nasutitermes-matangensis-christmasensis",
+   "zh": "圣诞岛亚种"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "latin": "Nasutitermes matangensis matangensioides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-matangensis-matangensioides/",
+   "rank": "subspecies",
+   "slug": "nasutitermes-matangensis-matangensioides",
+   "zh": "似马登亚种"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "latin": "Nasutitermes matangensis matangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-matangensis-matangensis/",
+   "rank": "subspecies",
+   "slug": "nasutitermes-matangensis-matangensis",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "latin": "Nasutitermes matangensis pyricephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-matangensis-pyricephalus/",
+   "rank": "subspecies",
+   "slug": "nasutitermes-matangensis-pyricephalus",
+   "zh": "梨头亚种"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Bangladesh, India, Myanmar, Thailand, Malaysia, Indonesia, Cambodia, Vietnam",
+    "es": "Bangladés, India, Myanmar, Tailandia, Malasia, Indonesia, Camboya, Vietnam",
+    "zh": "孟加拉国、印度、缅甸、泰国、马来西亚、印度尼西亚、柬埔寨、越南"
+   },
+   "latin": "Nasutitermes matangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-matangensis/",
+   "rank": "species",
+   "slug": "nasutitermes-matangensis",
+   "zh": "马登象白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1910",
+   "distribution": {
+    "en": "Madagascar, Mauritius",
+    "es": "Madagascar, Mauricio",
+    "zh": "马达加斯加、毛里求斯"
+   },
+   "latin": "Nasutitermes mauritianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mauritianus/",
+   "rank": "species",
+   "slug": "nasutitermes-mauritianus",
+   "zh": "毛里求斯象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Peru",
+    "es": "Perú",
+    "zh": "秘鲁"
+   },
+   "latin": "Nasutitermes maximus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-maximus/",
+   "rank": "species",
+   "slug": "nasutitermes-maximus",
+   "zh": "最大象白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1979",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes medoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-medoensis/",
+   "rank": "species",
+   "slug": "nasutitermes-medoensis",
+   "zh": "墨脱象白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1894",
+   "distribution": {
+    "en": "Venezuela",
+    "es": "Venezuela",
+    "zh": "委内瑞拉"
+   },
+   "latin": "Nasutitermes meinerti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-meinerti/",
+   "rank": "species",
+   "slug": "nasutitermes-meinerti",
+   "zh": "迈纳特象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes meridianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-meridianus/",
+   "rank": "species",
+   "slug": "nasutitermes-meridianus",
+   "zh": "南方象白蚁"
+  },
+  {
+   "authorship": "Light, 1933",
+   "distribution": {
+    "en": "Mexico",
+    "es": "México",
+    "zh": "墨西哥"
+   },
+   "latin": "Nasutitermes mexicanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mexicanus/",
+   "rank": "species",
+   "slug": "nasutitermes-mexicanus",
+   "zh": "墨西哥象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes mindanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mindanensis/",
+   "rank": "species",
+   "slug": "nasutitermes-mindanensis",
+   "zh": "棉兰老岛象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Brazil, Peru, Bolivia",
+    "es": "Brasil, Perú, Bolivia",
+    "zh": "巴西、秘鲁、玻利维亚"
+   },
+   "latin": "Nasutitermes minimus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-minimus/",
+   "rank": "species",
+   "slug": "nasutitermes-minimus",
+   "zh": "最小象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Bolivia, Brazil",
+    "es": "Bolivia, Brasil",
+    "zh": "玻利维亚、巴西"
+   },
+   "latin": "Nasutitermes minor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-minor/",
+   "rank": "species",
+   "slug": "nasutitermes-minor",
+   "zh": "小型象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes mirabilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mirabilis/",
+   "rank": "species",
+   "slug": "nasutitermes-mirabilis",
+   "zh": "奇鼻象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Bolivia, Peru",
+    "es": "Bolivia, Perú",
+    "zh": "玻利维亚、秘鲁"
+   },
+   "latin": "Nasutitermes mojosensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mojosensis/",
+   "rank": "species",
+   "slug": "nasutitermes-mojosensis",
+   "zh": "莫霍斯象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes mollis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mollis/",
+   "rank": "species",
+   "slug": "nasutitermes-mollis",
+   "zh": "柔软象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Suriname",
+    "es": "Surinam",
+    "zh": "苏里南"
+   },
+   "latin": "Nasutitermes montanae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-montanae/",
+   "rank": "species",
+   "slug": "nasutitermes-montanae",
+   "zh": "大山象白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "China, India",
+    "es": "China, India",
+    "zh": "中国、印度"
+   },
+   "latin": "Nasutitermes moratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-moratus/",
+   "rank": "species",
+   "slug": "nasutitermes-moratus",
+   "zh": "拖延象白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes motu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-motu/",
+   "rank": "species",
+   "slug": "nasutitermes-motu",
+   "zh": "易动象白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes muli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-muli/",
+   "rank": "species",
+   "slug": "nasutitermes-muli",
+   "zh": "柑橘象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1933",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Nasutitermes myersi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-myersi/",
+   "rank": "species",
+   "slug": "nasutitermes-myersi",
+   "zh": "迈尔斯象白蚁"
+  },
+  {
+   "authorship": "Cachan, 1949",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Nasutitermes neonanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-neonanus/",
+   "rank": "species",
+   "slug": "nasutitermes-neonanus",
+   "zh": "新鼻象白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Brunei, Indonesia, Malaysia",
+    "es": "Brunéi, Indonesia, Malasia",
+    "zh": "文莱、印度尼西亚、马来西亚"
+   },
+   "latin": "Nasutitermes neoparvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-neoparvus/",
+   "rank": "species",
+   "slug": "nasutitermes-neoparvus",
+   "zh": "新微象白蚁"
+  },
+  {
+   "authorship": "Haldeman, 1854",
+   "distribution": {
+    "en": "Mexico, Colombia, Brazil, Panama, Belize, French Guiana, Antigua and Barbuda, Aruba, Bahamas, Bonaire, Cayman Islands, Costa Rica, Curaçao, Ecuador, El Salvador, Guatemala, Honduras, Jamaica, Nicaragua, Peru, Puerto Rico, Trinidad and Tobago, Turks and Caicos Islands, Venezuela, United States Virgin Islands",
+    "es": "México, Colombia, Brasil, Panamá, Belice, Guayana Francesa, Antigua y Barbuda, Aruba, Bahamas, Bonaire, Islas Caimán, Costa Rica, Curazao, Ecuador, El Salvador, Guatemala, Honduras, Jamaica, Nicaragua, Perú, Puerto Rico, Trinidad y Tobago, Islas Turcas y Caicos, Venezuela, Islas Vírgenes de los Estados Unidos",
+    "zh": "墨西哥、哥伦比亚、巴西、巴拿马、伯利兹、法属圭亚那、安提瓜和巴布达、阿鲁巴、巴哈马、博奈尔、开曼群岛、哥斯达黎加、库拉索、厄瓜多尔、萨尔瓦多、危地马拉、洪都拉斯、牙买加、尼加拉瓜、秘鲁、波多黎各、特立尼达和多巴哥、特克斯和凯科斯群岛、委内瑞拉、美属维尔京群岛"
+   },
+   "latin": "Nasutitermes nigriceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-nigriceps/",
+   "rank": "species",
+   "slug": "nasutitermes-nigriceps",
+   "zh": "黑头象白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes nomadensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-nomadensis/",
+   "rank": "species",
+   "slug": "nasutitermes-nomadensis",
+   "zh": "诺马德象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Argentina, Paraguay, Bolivia",
+    "es": "Argentina, Paraguay, Bolivia",
+    "zh": "阿根廷、巴拉圭、玻利维亚"
+   },
+   "latin": "Nasutitermes nordenskioldi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-nordenskioldi/",
+   "rank": "species",
+   "slug": "nasutitermes-nordenskioldi",
+   "zh": "努登舍尔德象白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1915",
+   "distribution": {
+    "en": "Solomon Islands, New Caledonia (France), Papua New Guinea, Vanuatu",
+    "es": "Islas Salomón, Nueva Caledonia (Francia), Papúa Nueva Guinea, Vanuatu",
+    "zh": "所罗门群岛、新喀里多尼亚（法）、巴布亚新几内亚、瓦努阿图"
+   },
+   "latin": "Nasutitermes novarumhebridarum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-novarumhebridarum/",
+   "rank": "species",
+   "slug": "nasutitermes-novarumhebridarum",
+   "zh": "新赫布里底象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Peru, Brazil, French Guiana",
+    "es": "Perú, Brasil, Guayana Francesa",
+    "zh": "秘鲁、巴西、法属圭亚那"
+   },
+   "latin": "Nasutitermes obscurus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-obscurus/",
+   "rank": "species",
+   "slug": "nasutitermes-obscurus",
+   "zh": "昏暗象白蚁"
+  },
+  {
+   "authorship": "Li, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes obtusimandibulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-obtusimandibulus/",
+   "rank": "species",
+   "slug": "nasutitermes-obtusimandibulus",
+   "zh": "钝颚象白蚁"
+  },
+  {
+   "authorship": "Banks, 1918",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia, Guyana, India, Peru, Ecuador, Venezuela",
+    "es": "Brasil, Guayana Francesa, Colombia, Guyana, India, Perú, Ecuador, Venezuela",
+    "zh": "巴西、法属圭亚那、哥伦比亚、圭亚那、印度、秘鲁、厄瓜多尔、委内瑞拉"
+   },
+   "latin": "Nasutitermes octopilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-octopilis/",
+   "rank": "species",
+   "slug": "nasutitermes-octopilis",
+   "zh": "八毛象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Nasutitermes oculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-oculatus/",
+   "rank": "species",
+   "slug": "nasutitermes-oculatus",
+   "zh": "眼显象白蚁"
+  },
+  {
+   "authorship": "Hill, 1926",
+   "distribution": {
+    "en": "Fiji",
+    "es": "Fiyi",
+    "zh": "斐济"
+   },
+   "latin": "Nasutitermes olidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-olidus/",
+   "rank": "species",
+   "slug": "nasutitermes-olidus",
+   "zh": "臭味象白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes orthonasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-orthonasus/",
+   "rank": "species",
+   "slug": "nasutitermes-orthonasus",
+   "zh": "直鼻象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes oshimai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-oshimai/",
+   "rank": "species",
+   "slug": "nasutitermes-oshimai",
+   "zh": "大岛象白蚁"
+  },
+  {
+   "authorship": "Fan, 1983",
+   "distribution": {
+    "en": "China, Vietnam",
+    "es": "China, Vietnam",
+    "zh": "中国、越南"
+   },
+   "latin": "Nasutitermes ovatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-ovatus/",
+   "rank": "species",
+   "slug": "nasutitermes-ovatus",
+   "zh": "卵头象白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Nasutitermes ovipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-ovipennis/",
+   "rank": "species",
+   "slug": "nasutitermes-ovipennis",
+   "zh": "椭圆翅象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1942",
+   "distribution": {
+    "en": "Micronesia",
+    "es": "Micronesia",
+    "zh": "密克罗尼西亚"
+   },
+   "latin": "Nasutitermes palaoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-palaoensis/",
+   "rank": "species",
+   "slug": "nasutitermes-palaoensis",
+   "zh": "帕劳象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1920",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes panayensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-panayensis/",
+   "rank": "species",
+   "slug": "nasutitermes-panayensis",
+   "zh": "班乃象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes parviceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-parviceps/",
+   "rank": "species",
+   "slug": "nasutitermes-parviceps",
+   "zh": "小头象白蚁"
+  },
+  {
+   "authorship": "Nawa, 1911",
+   "distribution": {
+    "en": "China (Taiwan)",
+    "es": "China (Taiwán)",
+    "zh": "中国台湾"
+   },
+   "latin": "Nasutitermes parvonasutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-parvonasutus/",
+   "rank": "species",
+   "slug": "nasutitermes-parvonasutus",
+   "zh": "小象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes parvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-parvus/",
+   "rank": "species",
+   "slug": "nasutitermes-parvus",
+   "zh": "微象白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Vietnam, Malaysia, Thailand",
+    "es": "Vietnam, Malasia, Tailandia",
+    "zh": "越南、马来西亚、泰国"
+   },
+   "latin": "Nasutitermes perparvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-perparvus/",
+   "rank": "species",
+   "slug": "nasutitermes-perparvus",
+   "zh": "似微象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Peru, Ecuador, Brazil, Bolivia",
+    "es": "Perú, Ecuador, Brasil, Bolivia",
+    "zh": "秘鲁、厄瓜多尔、巴西、玻利维亚"
+   },
+   "latin": "Nasutitermes peruanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-peruanus/",
+   "rank": "species",
+   "slug": "nasutitermes-peruanus",
+   "zh": "秘鲁象白蚁"
+  },
+  {
+   "authorship": "Light, 1933",
+   "distribution": {
+    "en": "Mexico",
+    "es": "México",
+    "zh": "墨西哥"
+   },
+   "latin": "Nasutitermes pictus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-pictus/",
+   "rank": "species",
+   "slug": "nasutitermes-pictus",
+   "zh": "着色象白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Brazil, French Guiana, Bolivia",
+    "es": "Brasil, Guayana Francesa, Bolivia",
+    "zh": "巴西、法属圭亚那、玻利维亚"
+   },
+   "latin": "Nasutitermes pilosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-pilosus/",
+   "rank": "species",
+   "slug": "nasutitermes-pilosus",
+   "zh": "多毛象白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Indonesia, Papua New Guinea",
+    "es": "Indonesia, Papúa Nueva Guinea",
+    "zh": "印度尼西亚、巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes pinocchio",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-pinocchio/",
+   "rank": "species",
+   "slug": "nasutitermes-pinocchio",
+   "zh": "皮诺基奥象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes planiusculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-planiusculus/",
+   "rank": "species",
+   "slug": "nasutitermes-planiusculus",
+   "zh": "平圆象白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Argentina, Uruguay",
+    "es": "Brasil, Argentina, Uruguay",
+    "zh": "巴西、阿根廷、乌拉圭"
+   },
+   "latin": "Nasutitermes pluriarticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-pluriarticulatus/",
+   "rank": "species",
+   "slug": "nasutitermes-pluriarticulatus",
+   "zh": "多节象白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes pluvialis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-pluvialis/",
+   "rank": "species",
+   "slug": "nasutitermes-pluvialis",
+   "zh": "招雨象白蚁"
+  },
+  {
+   "authorship": "Desneux, 1905",
+   "distribution": {
+    "en": "Australia, Indonesia, Papua New Guinea",
+    "es": "Australia, Indonesia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、印度尼西亚、巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes princeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-princeps/",
+   "rank": "species",
+   "slug": "nasutitermes-princeps",
+   "zh": "第一象白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Malaysia, Thailand",
+    "es": "Malasia, Tailandia",
+    "zh": "马来西亚、泰国"
+   },
+   "latin": "Nasutitermes proatripennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-proatripennis/",
+   "rank": "species",
+   "slug": "nasutitermes-proatripennis",
+   "zh": "似黑翅象白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh, India, Thailand",
+    "es": "Bangladés, India, Tailandia",
+    "zh": "孟加拉国、印度、泰国"
+   },
+   "latin": "Nasutitermes profuscipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-profuscipennis/",
+   "rank": "species",
+   "slug": "nasutitermes-profuscipennis",
+   "zh": "似暗翅象白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes projectus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-projectus/",
+   "rank": "species",
+   "slug": "nasutitermes-projectus",
+   "zh": "喷射象白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Uruguay",
+    "es": "Brasil, Uruguay",
+    "zh": "巴西、乌拉圭"
+   },
+   "latin": "Nasutitermes proximus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-proximus/",
+   "rank": "species",
+   "slug": "nasutitermes-proximus",
+   "zh": "最新象白蚁"
+  },
+  {
+   "authorship": "Gao & Chen, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes qimenensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-qimenensis/",
+   "rank": "species",
+   "slug": "nasutitermes-qimenensis",
+   "zh": "祁门象白蚁"
+  },
+  {
+   "authorship": "Li, 1979",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes qingjiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-qingjiensis/",
+   "rank": "species",
+   "slug": "nasutitermes-qingjiensis",
+   "zh": "庆界象白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Nasutitermes rectangularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-rectangularis/",
+   "rank": "species",
+   "slug": "nasutitermes-rectangularis",
+   "zh": "直角象白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Nasutitermes regularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-regularis/",
+   "rank": "species",
+   "slug": "nasutitermes-regularis",
+   "zh": "规律象白蚁"
+  },
+  {
+   "authorship": "Kemner, 1931",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes retus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-retus/",
+   "rank": "species",
+   "slug": "nasutitermes-retus",
+   "zh": "红色象白蚁"
+  },
+  {
+   "authorship": "Rambur, 1842",
+   "distribution": {
+    "en": "Cuba, Bahamas, Jamaica",
+    "es": "Cuba, Bahamas, Jamaica",
+    "zh": "古巴、巴哈马、牙买加"
+   },
+   "latin": "Nasutitermes rippertii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-rippertii/",
+   "rank": "species",
+   "slug": "nasutitermes-rippertii",
+   "zh": "里珀特象白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Myanmar",
+    "es": "Myanmar",
+    "zh": "缅甸"
+   },
+   "latin": "Nasutitermes roboratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-roboratus/",
+   "rank": "species",
+   "slug": "nasutitermes-roboratus",
+   "zh": "强壮象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Brazil, Peru, Argentina, Bolivia, Colombia, Ecuador",
+    "es": "Brasil, Perú, Argentina, Bolivia, Colombia, Ecuador",
+    "zh": "巴西、秘鲁、阿根廷、玻利维亚、哥伦比亚、厄瓜多尔"
+   },
+   "latin": "Nasutitermes rotundatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-rotundatus/",
+   "rank": "species",
+   "slug": "nasutitermes-rotundatus",
+   "zh": "圆形象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes rotundus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-rotundus/",
+   "rank": "species",
+   "slug": "nasutitermes-rotundus",
+   "zh": "球形象白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes saleierensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-saleierensis/",
+   "rank": "species",
+   "slug": "nasutitermes-saleierensis",
+   "zh": "萨莱尔象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Paraguay, Argentina",
+    "es": "Paraguay, Argentina",
+    "zh": "巴拉圭、阿根廷"
+   },
+   "latin": "Nasutitermes sanctaeanae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-sanctaeanae/",
+   "rank": "species",
+   "slug": "nasutitermes-sanctaeanae",
+   "zh": "圣安娜象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1914",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Nasutitermes sandakensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-sandakensis/",
+   "rank": "species",
+   "slug": "nasutitermes-sandakensis",
+   "zh": "山打根象白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Angola, Cameroon, Republic of the Congo (Brazzaville), Democratic Republic of the Congo (Kinshasa), Gabon, Côte d'Ivoire, Nigeria, Uganda, Democratic Republic of the Congo (Kinshasa)",
+    "es": "Angola, Camerún, República del Congo (Brazavila), República Democrática del Congo (Kinsasa), Gabón, Costa de Marfil, Nigeria, Uganda, República Democrática del Congo (Kinsasa)",
+    "zh": "安哥拉、喀麦隆、刚果（布）、刚果（金）、加蓬、科特迪瓦、尼日利亚、乌干达、刚果民主共和国"
+   },
+   "latin": "Nasutitermes schoutedeni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-schoutedeni/",
+   "rank": "species",
+   "slug": "nasutitermes-schoutedeni",
+   "zh": "斯考特登象白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "latin": "Nasutitermes seghersi malangganus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-seghersi-malangganus/",
+   "rank": "subspecies",
+   "slug": "nasutitermes-seghersi-malangganus",
+   "zh": "马兰干亚种"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "latin": "Nasutitermes seghersi seghersi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-seghersi-seghersi/",
+   "rank": "subspecies",
+   "slug": "nasutitermes-seghersi-seghersi",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Tanzania, Papua New Guinea",
+    "es": "Tanzania, Papúa Nueva Guinea",
+    "zh": "坦桑尼亚、巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes seghersi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-seghersi/",
+   "rank": "species",
+   "slug": "nasutitermes-seghersi",
+   "zh": "西格象白蚁"
+  },
+  {
+   "authorship": "Wang & Li, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes shangchengensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-shangchengensis/",
+   "rank": "species",
+   "slug": "nasutitermes-shangchengensis",
+   "zh": "商城象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1923",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes simaluris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-simaluris/",
+   "rank": "species",
+   "slug": "nasutitermes-simaluris",
+   "zh": "锡默卢象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1935",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia, Guyana, Suriname, Ecuador, Peru, Venezuela",
+    "es": "Brasil, Guayana Francesa, Colombia, Guyana, Surinam, Ecuador, Perú, Venezuela",
+    "zh": "巴西、法属圭亚那、哥伦比亚、圭亚那、苏里南、厄瓜多尔、秘鲁、委内瑞拉"
+   },
+   "latin": "Nasutitermes similis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-similis/",
+   "rank": "species",
+   "slug": "nasutitermes-similis",
+   "zh": "相似象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes simulans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-simulans/",
+   "rank": "species",
+   "slug": "nasutitermes-simulans",
+   "zh": "模仿象白蚁"
+  },
+  {
+   "authorship": "Gao & Tian, 1990",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes sinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-sinensis/",
+   "rank": "species",
+   "slug": "nasutitermes-sinensis",
+   "zh": "中华象白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Nasutitermes smithi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-smithi/",
+   "rank": "species",
+   "slug": "nasutitermes-smithi",
+   "zh": "史密斯象白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil, Venezuela",
+    "es": "Brasil, Venezuela",
+    "zh": "巴西、委内瑞拉"
+   },
+   "latin": "Nasutitermes stricticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-stricticeps/",
+   "rank": "species",
+   "slug": "nasutitermes-stricticeps",
+   "zh": "缩头象白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1979",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes subtibetanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-subtibetanus/",
+   "rank": "species",
+   "slug": "nasutitermes-subtibetanus",
+   "zh": "亚藏象白蚁"
+  },
+  {
+   "authorship": "Fan, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes subtibialis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-subtibialis/",
+   "rank": "species",
+   "slug": "nasutitermes-subtibialis",
+   "zh": "亚径象白蚁"
+  },
+  {
+   "authorship": "Prashad & Sen-Sarma, 1959",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes suknensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-suknensis/",
+   "rank": "species",
+   "slug": "nasutitermes-suknensis",
+   "zh": "苏克纳象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Bolivia, Guyana, Peru, Ecuador, Suriname, Venezuela",
+    "es": "Brasil, Colombia, Guayana Francesa, Bolivia, Guyana, Perú, Ecuador, Surinam, Venezuela",
+    "zh": "巴西、哥伦比亚、法属圭亚那、玻利维亚、圭亚那、秘鲁、厄瓜多尔、苏里南、委内瑞拉"
+   },
+   "latin": "Nasutitermes surinamensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-surinamensis/",
+   "rank": "species",
+   "slug": "nasutitermes-surinamensis",
+   "zh": "苏里南象白蚁"
+  },
+  {
+   "authorship": "Nawa, 1911",
+   "distribution": {
+    "en": "Japan, Guam, Taiwan, China, Christmas Island",
+    "es": "Japón, Guam, Taiwán, China, Isla de Navidad",
+    "zh": "日本、关岛、中国台湾、圣诞岛"
+   },
+   "latin": "Nasutitermes takasagoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-takasagoensis/",
+   "rank": "species",
+   "slug": "nasutitermes-takasagoensis",
+   "zh": "高砂象白蚁"
+  },
+  {
+   "authorship": "Bose, 1997",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes tandoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tandoni/",
+   "rank": "species",
+   "slug": "nasutitermes-tandoni",
+   "zh": "坦登象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Peru, Argentina, Bolivia, Paraguay",
+    "es": "Brasil, Perú, Argentina, Bolivia, Paraguay",
+    "zh": "巴西、秘鲁、阿根廷、玻利维亚、巴拉圭"
+   },
+   "latin": "Nasutitermes tatarendae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tatarendae/",
+   "rank": "species",
+   "slug": "nasutitermes-tatarendae",
+   "zh": "塔塔恩达象白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Nasutitermes taylori",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-taylori/",
+   "rank": "species",
+   "slug": "nasutitermes-taylori",
+   "zh": "泰勒象白蚁"
+  },
+  {
+   "authorship": "Prashad & Sen-Sarma, 1959",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes thanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-thanensis/",
+   "rank": "species",
+   "slug": "nasutitermes-thanensis",
+   "zh": "塔诺象白蚁"
+  },
+  {
+   "authorship": "Gao, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes tianmuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tianmuensis/",
+   "rank": "species",
+   "slug": "nasutitermes-tianmuensis",
+   "zh": "天目象白蚁"
+  },
+  {
+   "authorship": "Zhou & Xu, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes tiantongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tiantongensis/",
+   "rank": "species",
+   "slug": "nasutitermes-tiantongensis",
+   "zh": "天童象白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1979",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes tibetanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tibetanus/",
+   "rank": "species",
+   "slug": "nasutitermes-tibetanus",
+   "zh": "西藏象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Nasutitermes timoriensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-timoriensis/",
+   "rank": "species",
+   "slug": "nasutitermes-timoriensis",
+   "zh": "帝汶象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Bolivia, Paraguay",
+    "es": "Bolivia, Paraguay",
+    "zh": "玻利维亚、巴拉圭"
+   },
+   "latin": "Nasutitermes tipuanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tipuanicus/",
+   "rank": "species",
+   "slug": "nasutitermes-tipuanicus",
+   "zh": "蒂普阿尼象白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes torresi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-torresi/",
+   "rank": "species",
+   "slug": "nasutitermes-torresi",
+   "zh": "托里斯象白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Ecuador",
+    "es": "Brasil, Ecuador",
+    "zh": "巴西、厄瓜多尔"
+   },
+   "latin": "Nasutitermes tredecimarticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tredecimarticulatus/",
+   "rank": "species",
+   "slug": "nasutitermes-tredecimarticulatus",
+   "zh": "十三节象白蚁"
+  },
+  {
+   "authorship": "Bose, 1980",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes triloki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-triloki/",
+   "rank": "species",
+   "slug": "nasutitermes-triloki",
+   "zh": "特里洛克象白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Nasutitermes triodiae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-triodiae/",
+   "rank": "species",
+   "slug": "nasutitermes-triodiae",
+   "zh": "三齿程草象白蚁"
+  },
+  {
+   "authorship": "Huang & Han, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes tsaii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tsaii/",
+   "rank": "species",
+   "slug": "nasutitermes-tsaii",
+   "zh": "蔡氏象白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Malaysia, Thailand",
+    "es": "Malasia, Tailandia",
+    "zh": "马来西亚、泰国"
+   },
+   "latin": "Nasutitermes tungsalangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tungsalangensis/",
+   "rank": "species",
+   "slug": "nasutitermes-tungsalangensis",
+   "zh": "通沙朗象白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil, French Guiana",
+    "es": "Brasil, Guayana Francesa",
+    "zh": "巴西、法属圭亚那"
+   },
+   "latin": "Nasutitermes unduliceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-unduliceps/",
+   "rank": "species",
+   "slug": "nasutitermes-unduliceps",
+   "zh": "浪头象白蚁"
+  },
+  {
+   "authorship": "Cachan, 1951",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Nasutitermes vadoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-vadoni/",
+   "rank": "species",
+   "slug": "nasutitermes-vadoni",
+   "zh": "瓦东象白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1979",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes vallis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-vallis/",
+   "rank": "species",
+   "slug": "nasutitermes-vallis",
+   "zh": "山谷象白蚁"
+  },
+  {
+   "authorship": "Bose, 1984",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Nasutitermes vishnu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-vishnu/",
+   "rank": "species",
+   "slug": "nasutitermes-vishnu",
+   "zh": "维什鲁象白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia, New Zealand",
+    "es": "Australia, Nueva Zelanda",
+    "zh": "澳大利亚、新西兰"
+   },
+   "latin": "Nasutitermes walkeri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-walkeri/",
+   "rank": "species",
+   "slug": "nasutitermes-walkeri",
+   "zh": "沃克象白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana",
+    "es": "Brasil, Colombia, Guayana Francesa",
+    "zh": "巴西、哥伦比亚、法属圭亚那"
+   },
+   "latin": "Nasutitermes wheeleri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-wheeleri/",
+   "rank": "species",
+   "slug": "nasutitermes-wheeleri",
+   "zh": "惠勒象白蚁"
+  },
+  {
+   "authorship": "Ping & Yin, 1992",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Nasutitermes xingshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-xingshanensis/",
+   "rank": "species",
+   "slug": "nasutitermes-xingshanensis",
+   "zh": "兴山象白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/nasutitermes/",
+ "slug": "nasutitermes",
+ "version": "2026.11.21",
+ "zh": "象白蚁属"
+}

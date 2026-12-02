@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/rostrotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "rostrotermes",
+   "latin": "Rostrotermes",
+   "zh": "突吻白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Rostrotermes",
+ "members": [
+  {
+   "authorship": "Grassé, 1943",
+   "distribution": {
+    "en": "West Africa, Ivory Coast, Guinea, Liberia, Nigeria, Sierra Leone",
+    "es": "África occidental, Costa de Marfil, Guinea, Liberia, Nigeria, Sierra Leona",
+    "zh": "西非、科特迪瓦、几内亚、利比里亚、尼日利亚、塞拉利昂"
+   },
+   "latin": "Rostrotermes cornutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rostrotermes-cornutus/",
+   "rank": "species",
+   "slug": "rostrotermes-cornutus",
+   "zh": "具角突吻白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/rostrotermes/",
+ "slug": "rostrotermes",
+ "version": "2026.11.21",
+ "zh": "突吻白蚁属"
+}

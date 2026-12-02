@@ -1,0 +1,46 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/longicaputermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "longicaputermes",
+   "latin": "Longicaputermes",
+   "zh": "头长白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Longicaputermes",
+ "members": [
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Sinai Peninsula, Egypt, Israel",
+    "es": "península del Sinaí, Egipto, Israel",
+    "zh": "埃及西奈半岛、以色列"
+   },
+   "latin": "Longicaputermes sinaicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/longicaputermes-sinaicus/",
+   "rank": "species",
+   "slug": "longicaputermes-sinaicus",
+   "zh": "西奈头长白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/longicaputermes/",
+ "slug": "longicaputermes",
+ "version": "2026.11.21",
+ "zh": "头长白蚁属"
+}

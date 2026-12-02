@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/leptomyxotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "leptomyxotermes",
+   "latin": "Leptomyxotermes",
+   "zh": "薄喙白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Leptomyxotermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "Cameroon, Equatorial Guinea, Côte d'Ivoire, Democratic Republic of the Congo, Gabon, Ghana, Nigeria, Senegal, Sierra Leone",
+    "es": "Camerún, Guinea Ecuatorial, Costa de Marfil, República Democrática del Congo, Gabón, Ghana, Nigeria, Senegal, Sierra Leona",
+    "zh": "喀麦隆、赤道几内亚、科特迪瓦、刚果民主共和国、加蓬、加纳、尼日利亚、塞内加尔、塞拉利昂"
+   },
+   "latin": "Leptomyxotermes doriae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/leptomyxotermes-doriae/",
+   "rank": "species",
+   "slug": "leptomyxotermes-doriae",
+   "zh": "多利亚薄喙白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/leptomyxotermes/",
+ "slug": "leptomyxotermes",
+ "version": "2026.11.21",
+ "zh": "薄喙白蚁属"
+}

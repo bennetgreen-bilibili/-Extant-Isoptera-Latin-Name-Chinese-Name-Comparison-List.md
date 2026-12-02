@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/invasitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "invasitermes",
+   "latin": "Invasitermes",
+   "zh": "闯白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Invasitermes",
+ "members": [
+  {
+   "authorship": "Miller, 1984",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Invasitermes inermis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/invasitermes-inermis/",
+   "rank": "species",
+   "slug": "invasitermes-inermis",
+   "zh": "非武闯白蚁"
+  },
+  {
+   "authorship": "Hill, 1929",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Invasitermes insitivus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/invasitermes-insitivus/",
+   "rank": "species",
+   "slug": "invasitermes-insitivus",
+   "zh": "候补闯白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/invasitermes/",
+ "slug": "invasitermes",
+ "version": "2026.11.21",
+ "zh": "闯白蚁属"
+}

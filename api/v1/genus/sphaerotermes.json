@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/sphaerotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "sphaerotermes",
+   "latin": "Sphaerotermes",
+   "zh": "圆球白蚁属"
+  },
+  "subfamily": {
+   "id": "sphaerotermitinae",
+   "latin": "Sphaerotermitinae",
+   "zh": "圆球白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Sphaerotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Republic of the Congo (Brazzaville), Cameroon, Central African Republic, Angola, Democratic Republic of the Congo (Kinshasa), Gabon, Guinea, Nigeria",
+    "es": "República del Congo (Brazavila), Camerún, República Centroafricana, Angola, República Democrática del Congo (Kinsasa), Gabón, Guinea, Nigeria",
+    "zh": "刚果（布）、喀麦隆、中非共和国、安哥拉、刚果民主共和国、加蓬、几内亚、尼日利亚"
+   },
+   "latin": "Sphaerotermes sphaerothorax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sphaerotermes-sphaerothorax/",
+   "rank": "species",
+   "slug": "sphaerotermes-sphaerothorax",
+   "zh": "圆胸圆球白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/sphaerotermes/",
+ "slug": "sphaerotermes",
+ "version": "2026.11.21",
+ "zh": "圆球白蚁属"
+}

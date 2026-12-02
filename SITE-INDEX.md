@@ -100,7 +100,7 @@
 `family/*.md`、`subfamily/*.md`、`genus/*.md`、`en/` 与 `es/` 下的全部分类页与物种页、
 `photos/**`、`stats.md`、`en/stats.md`、`es/stats.md`、`isoptera-data.json`、`data/*.json`、
 `search-index.json`、`sitemap.txt`、`sitemap-core.xml`、`changelog.md`、`changelog.atom`、`name-issues.md`、
-`api/v1/`（索引、名称查找表、分类索引、物种记录）、
+`api/v1/`（索引、名称查找表、分类索引、物种记录、属成员记录）、
 `dataset/data/*`、`dataset/datapackage.json`、`dataset/datacite-metadata.xml`、`dataset/CHECKSUMS.sha256`、
 `downloads/*.zip`、`_data/` 里 `_meta/DATA-MAP.md` §2 与 §3 列出的文件（§1 的分片是源文件，不在此列）。
 
@@ -136,9 +136,9 @@
 | 物种页 `_species/*.md` | 3089 |
 | 科页 / 亚科页 / 属页（中文） | 13 / 18 / 326 |
 | `_data/` 顶层文件 | 29 |
-| `_data/` 分片目录（数据集 / 分片文件） | 14 / 9132 |
+| `_data/` 分片目录（数据集 / 分片文件） | 14 / 9144 |
 | `build_*.py` 脚本（`_tools/` + `.github/workflows/`） | 24 |
-| 说明文档（`_tools/*.md` / `_reports/**/*.md`） | 15 / 18 |
+| 说明文档（`_tools/*.md` / `_reports/**/*.md`） | 15 / 19 |
 
 > 数字由 `_tools/build_ai_index.py --write` 从 `_data/taxonomy.json`、`_species/`、各页面目录与文件系统直接统计，改完数据请重跑 `_tools/regen_all.sh`。
 <!-- AUTO:INDEX:END -->

@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/diwaitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "diwaitermes",
+   "latin": "Diwaitermes",
+   "zh": "木象白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Diwaitermes",
+ "members": [
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Diwaitermes castanopsis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/diwaitermes-castanopsis/",
+   "rank": "species",
+   "slug": "diwaitermes-castanopsis",
+   "zh": "锥栗木象白蚁"
+  },
+  {
+   "authorship": "Roisin & Pasteels, 1996",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Diwaitermes foi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/diwaitermes-foi/",
+   "rank": "species",
+   "slug": "diwaitermes-foi",
+   "zh": "福阿木象白蚁"
+  },
+  {
+   "authorship": "Oshima, 1914",
+   "distribution": {
+    "en": "Indonesia, Solomon Islands, Australia, Papua New Guinea, Vanuatu",
+    "es": "Indonesia, Islas Salomón, Australia, Papúa Nueva Guinea, Vanuatu",
+    "zh": "印度尼西亚、所罗门群岛、澳大利亚、巴布亚新几内亚、瓦努阿图"
+   },
+   "latin": "Diwaitermes kanehirai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/diwaitermes-kanehirai/",
+   "rank": "species",
+   "slug": "diwaitermes-kanehirai",
+   "zh": "凯恩希拉木象白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/diwaitermes/",
+ "slug": "diwaitermes",
+ "version": "2026.11.21",
+ "zh": "木象白蚁属"
+}

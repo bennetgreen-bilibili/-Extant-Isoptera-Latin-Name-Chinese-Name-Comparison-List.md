@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/dihoplotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "dihoplotermes",
+   "latin": "Dihoplotermes",
+   "zh": "双戟白蚁属"
+  },
+  "subfamily": {
+   "id": "termitinae",
+   "latin": "Termitinae",
+   "zh": "白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Dihoplotermes",
+ "members": [
+  {
+   "authorship": "Araujo, 1961",
+   "distribution": {
+    "en": "South America, Brazil, French Guiana, Argentina, Bolivia, Paraguay, Uruguay",
+    "es": "Sudamérica, Brasil, Guayana Francesa, Argentina, Bolivia, Paraguay, Uruguay",
+    "zh": "南美洲、巴西、法属圭亚那、阿根廷、玻利维亚、巴拉圭、乌拉圭"
+   },
+   "latin": "Dihoplotermes inusitatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dihoplotermes-inusitatus/",
+   "rank": "species",
+   "slug": "dihoplotermes-inusitatus",
+   "zh": "非凡双戟白蚁"
+  },
+  {
+   "authorship": "Azevedo, Dambros & Morais, 2019",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Dihoplotermes taurus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dihoplotermes-taurus/",
+   "rank": "species",
+   "slug": "dihoplotermes-taurus",
+   "zh": "公牛双戟白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/dihoplotermes/",
+ "slug": "dihoplotermes",
+ "version": "2026.11.21",
+ "zh": "双戟白蚁属"
+}

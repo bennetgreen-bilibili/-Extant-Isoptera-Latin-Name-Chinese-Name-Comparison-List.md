@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/leucopitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "leucopitermes",
+   "latin": "Leucopitermes",
+   "zh": "白脸白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Leucopitermes",
+ "members": [
+  {
+   "authorship": "Akhtar & Pervez, 1986",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Leucopitermes leucopiformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/leucopitermes-leucopiformis/",
+   "rank": "species",
+   "slug": "leucopitermes-leucopiformis",
+   "zh": "似白脸白脸白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Leucopitermes leucops",
+   "pageUrl": "https://termite-extant-isoptera.org/species/leucopitermes-leucops/",
+   "rank": "species",
+   "slug": "leucopitermes-leucops",
+   "zh": "白脸白脸白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1976",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Leucopitermes paraleucops",
+   "pageUrl": "https://termite-extant-isoptera.org/species/leucopitermes-paraleucops/",
+   "rank": "species",
+   "slug": "leucopitermes-paraleucops",
+   "zh": "近白脸白脸白蚁"
+  },
+  {
+   "authorship": "Gathorne-Hardy, 2004",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Leucopitermes thoi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/leucopitermes-thoi/",
+   "rank": "species",
+   "slug": "leucopitermes-thoi",
+   "zh": "索白脸白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/leucopitermes/",
+ "slug": "leucopitermes",
+ "version": "2026.11.21",
+ "zh": "白脸白蚁属"
+}

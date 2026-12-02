@@ -1,0 +1,85 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/tauritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "tauritermes",
+   "latin": "Tauritermes",
+   "zh": "牛白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Tauritermes",
+ "members": [
+  {
+   "authorship": "Scheffrahn & Vasconcellos, 2020",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Tauritermes bandeirai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tauritermes-bandeirai/",
+   "rank": "species",
+   "slug": "tauritermes-bandeirai",
+   "zh": "班代拉牛白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Argentina, Bolivia",
+    "es": "Brasil, Argentina, Bolivia",
+    "zh": "巴西、阿根廷、玻利维亚"
+   },
+   "latin": "Tauritermes taurocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tauritermes-taurocephalus/",
+   "rank": "species",
+   "slug": "tauritermes-taurocephalus",
+   "zh": "牛头牛白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Paraguay, Argentina, Brazil",
+    "es": "Paraguay, Argentina, Brasil",
+    "zh": "巴拉圭、阿根廷、巴西"
+   },
+   "latin": "Tauritermes triceromegas",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tauritermes-triceromegas/",
+   "rank": "species",
+   "slug": "tauritermes-triceromegas",
+   "zh": "三混气牛白蚁"
+  },
+  {
+   "authorship": "Araujo & Fontes, 1979",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Tauritermes vitulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tauritermes-vitulus/",
+   "rank": "species",
+   "slug": "tauritermes-vitulus",
+   "zh": "公犊牛白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/tauritermes/",
+ "slug": "tauritermes",
+ "version": "2026.11.21",
+ "zh": "牛白蚁属"
+}

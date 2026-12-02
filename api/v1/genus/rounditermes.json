@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/rounditermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "rounditermes",
+   "latin": "Rounditermes",
+   "zh": "胖白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Rounditermes",
+ "members": [
+  {
+   "authorship": "Ensaf, Ponchel & Nel, 2003",
+   "distribution": {
+    "en": "French Guiana",
+    "es": "Guayana Francesa",
+    "zh": "法属圭亚那"
+   },
+   "latin": "Rounditermes dechambrei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rounditermes-dechambrei/",
+   "rank": "species",
+   "slug": "rounditermes-dechambrei",
+   "zh": "德尚布尔胖白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/rounditermes/",
+ "slug": "rounditermes",
+ "version": "2026.11.21",
+ "zh": "胖白蚁属"
+}

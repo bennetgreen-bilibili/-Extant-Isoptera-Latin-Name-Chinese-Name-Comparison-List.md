@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/cyrilliotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "cyrilliotermes",
+   "latin": "Cyrilliotermes",
+   "zh": "壶头白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Cyrilliotermes",
+ "members": [
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "South America, Brazil, Colombia, French Guiana, Suriname, Peru, Ecuador",
+    "es": "Sudamérica, Brasil, Colombia, Guayana Francesa, Surinam, Perú, Ecuador",
+    "zh": "南美洲、巴西、哥伦比亚、法属圭亚那、苏里南、秘鲁、厄瓜多尔"
+   },
+   "latin": "Cyrilliotermes angulariceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cyrilliotermes-angulariceps/",
+   "rank": "species",
+   "slug": "cyrilliotermes-angulariceps",
+   "zh": "角头壶头白蚁"
+  },
+  {
+   "authorship": "Constantino & Carvalho, 2012",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Cyrilliotermes brevidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cyrilliotermes-brevidens/",
+   "rank": "species",
+   "slug": "cyrilliotermes-brevidens",
+   "zh": "短齿壶头白蚁"
+  },
+  {
+   "authorship": "Constantino & Carvalho, 2012",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Cyrilliotermes crassinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cyrilliotermes-crassinasus/",
+   "rank": "species",
+   "slug": "cyrilliotermes-crassinasus",
+   "zh": "粗鼻壶头白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "South America, Brazil",
+    "es": "Sudamérica, Brasil",
+    "zh": "南美洲、巴西"
+   },
+   "latin": "Cyrilliotermes strictinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cyrilliotermes-strictinasus/",
+   "rank": "species",
+   "slug": "cyrilliotermes-strictinasus",
+   "zh": "缩鼻壶头白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/cyrilliotermes/",
+ "slug": "cyrilliotermes",
+ "version": "2026.11.21",
+ "zh": "壶头白蚁属"
+}

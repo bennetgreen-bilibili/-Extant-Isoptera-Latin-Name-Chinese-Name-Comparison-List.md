@@ -1,0 +1,141 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/atlantitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "atlantitermes",
+   "latin": "Atlantitermes",
+   "zh": "阿特拉斯白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 8,
+  "subspecies": 0
+ },
+ "latin": "Atlantitermes",
+ "members": [
+  {
+   "authorship": "Fontes, 1979",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Atlantitermes guarinim",
+   "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-guarinim/",
+   "rank": "species",
+   "slug": "atlantitermes-guarinim",
+   "zh": "好斗阿特拉斯白蚁"
+  },
+  {
+   "authorship": "Fontes, 1979",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Atlantitermes ibitiriguara",
+   "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-ibitiriguara/",
+   "rank": "species",
+   "slug": "atlantitermes-ibitiriguara",
+   "zh": "具锯阿特拉斯白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Nicaragua, Panama",
+    "es": "Nicaragua, Panamá",
+    "zh": "尼加拉瓜、巴拿马"
+   },
+   "latin": "Atlantitermes kirbyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-kirbyi/",
+   "rank": "species",
+   "slug": "atlantitermes-kirbyi",
+   "zh": "柯比阿特拉斯白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Peru, Ecuador, Guyana",
+    "es": "Brasil, Colombia, Guayana Francesa, Perú, Ecuador, Guyana",
+    "zh": "巴西、哥伦比亚、法属圭亚那、秘鲁、厄瓜多尔、圭亚那"
+   },
+   "latin": "Atlantitermes oculatissimus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-oculatissimus/",
+   "rank": "species",
+   "slug": "atlantitermes-oculatissimus",
+   "zh": "巨眼阿特拉斯白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Colombia, Brazil, French Guiana, Bolivia, Ecuador, Guyana, Venezuela",
+    "es": "Colombia, Brasil, Guayana Francesa, Bolivia, Ecuador, Guyana, Venezuela",
+    "zh": "哥伦比亚、巴西、法属圭亚那、玻利维亚、厄瓜多尔、圭亚那、委内瑞拉"
+   },
+   "latin": "Atlantitermes osborni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-osborni/",
+   "rank": "species",
+   "slug": "atlantitermes-osborni",
+   "zh": "奥斯本阿特拉斯白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Guyana, Peru",
+    "es": "Brasil, Guyana, Perú",
+    "zh": "巴西、圭亚那、秘鲁"
+   },
+   "latin": "Atlantitermes raripilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-raripilus/",
+   "rank": "species",
+   "slug": "atlantitermes-raripilus",
+   "zh": "少毛阿特拉斯白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, French Guiana, Trinidad, Guyana, Peru, Venezuela",
+    "es": "Brasil, Guayana Francesa, Trinidad, Guyana, Perú, Venezuela",
+    "zh": "巴西、法属圭亚那、特立尼达、圭亚那、秘鲁、委内瑞拉"
+   },
+   "latin": "Atlantitermes snyderi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-snyderi/",
+   "rank": "species",
+   "slug": "atlantitermes-snyderi",
+   "zh": "斯奈德阿特拉斯白蚁"
+  },
+  {
+   "authorship": "Constantino & DeSouza, 1997",
+   "distribution": {
+    "en": "Brazil, Peru",
+    "es": "Brasil, Perú",
+    "zh": "巴西、秘鲁"
+   },
+   "latin": "Atlantitermes stercophilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-stercophilus/",
+   "rank": "species",
+   "slug": "atlantitermes-stercophilus",
+   "zh": "喜粪阿特拉斯白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/atlantitermes/",
+ "slug": "atlantitermes",
+ "version": "2026.11.21",
+ "zh": "阿特拉斯白蚁属"
+}

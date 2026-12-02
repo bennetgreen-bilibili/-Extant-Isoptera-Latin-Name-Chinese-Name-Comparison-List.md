@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/hirtitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "hirtitermes",
+   "latin": "Hirtitermes",
+   "zh": "多毛白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Hirtitermes",
+ "members": [
+  {
+   "authorship": "Gathorne-Hardy, 2001",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hirtitermes brabazoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hirtitermes-brabazoni/",
+   "rank": "species",
+   "slug": "hirtitermes-brabazoni",
+   "zh": "布拉巴宗多毛白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Hirtitermes hirtiventris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hirtitermes-hirtiventris/",
+   "rank": "species",
+   "slug": "hirtitermes-hirtiventris",
+   "zh": "毛腹多毛白蚁"
+  },
+  {
+   "authorship": "Oshima, 1914",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Hirtitermes spinocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hirtitermes-spinocephalus/",
+   "rank": "species",
+   "slug": "hirtitermes-spinocephalus",
+   "zh": "刺头多毛白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/hirtitermes/",
+ "slug": "hirtitermes",
+ "version": "2026.11.21",
+ "zh": "多毛白蚁属"
+}

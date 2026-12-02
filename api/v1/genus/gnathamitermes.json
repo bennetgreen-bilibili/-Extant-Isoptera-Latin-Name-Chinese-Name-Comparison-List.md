@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/gnathamitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "gnathamitermes",
+   "latin": "Gnathamitermes",
+   "zh": "颚钩白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Gnathamitermes",
+ "members": [
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Central America (Mexico)",
+    "es": "Centroamérica (México)",
+    "zh": "中美洲墨西哥"
+   },
+   "latin": "Gnathamitermes grandis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/gnathamitermes-grandis/",
+   "rank": "species",
+   "slug": "gnathamitermes-grandis",
+   "zh": "大颚钩白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Central America (Mexico)",
+    "es": "Centroamérica (México)",
+    "zh": "中美洲墨西哥"
+   },
+   "latin": "Gnathamitermes nigriceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/gnathamitermes-nigriceps/",
+   "rank": "species",
+   "slug": "gnathamitermes-nigriceps",
+   "zh": "黑头颚钩白蚁"
+  },
+  {
+   "authorship": "Banks, 1920",
+   "distribution": {
+    "en": "United States, Mexico",
+    "es": "Estados Unidos, México",
+    "zh": "美国、墨西哥"
+   },
+   "latin": "Gnathamitermes perplexus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/gnathamitermes-perplexus/",
+   "rank": "species",
+   "slug": "gnathamitermes-perplexus",
+   "zh": "复杂颚钩白蚁"
+  },
+  {
+   "authorship": "Buckley, 1862",
+   "distribution": {
+    "en": "Mexico, United States",
+    "es": "México, Estados Unidos",
+    "zh": "墨西哥、美国"
+   },
+   "latin": "Gnathamitermes tubiformans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/gnathamitermes-tubiformans/",
+   "rank": "species",
+   "slug": "gnathamitermes-tubiformans",
+   "zh": "管形颚钩白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/gnathamitermes/",
+ "slug": "gnathamitermes",
+ "version": "2026.11.21",
+ "zh": "颚钩白蚁属"
+}

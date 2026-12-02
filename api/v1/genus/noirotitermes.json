@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/noirotitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "noirotitermes",
+   "latin": "Noirotitermes",
+   "zh": "努瓦罗白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Noirotitermes",
+ "members": [
+  {
+   "authorship": "Cancello & Myles, 2000",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Noirotitermes noiroti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/noirotitermes-noiroti/",
+   "rank": "species",
+   "slug": "noirotitermes-noiroti",
+   "zh": "努瓦罗努瓦罗白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/noirotitermes/",
+ "slug": "noirotitermes",
+ "version": "2026.11.21",
+ "zh": "努瓦罗白蚁属"
+}

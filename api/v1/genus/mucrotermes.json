@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/mucrotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "mucrotermes",
+   "latin": "Mucrotermes",
+   "zh": "锐尖白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Mucrotermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Old World tropics, Benin, Cameroon, Democratic Republic of the Congo, Ghana, Guinea, Nigeria",
+    "es": "trópicos del Viejo Mundo, Benín, Camerún, República Democrática del Congo, Ghana, Guinea, Nigeria",
+    "zh": "旧热带界、贝宁、喀麦隆、刚果民主共和国、加纳、几内亚、尼日利亚"
+   },
+   "latin": "Mucrotermes heterochilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/mucrotermes-heterochilus/",
+   "rank": "species",
+   "slug": "mucrotermes-heterochilus",
+   "zh": "异唇锐尖白蚁"
+  },
+  {
+   "authorship": "Emerson, 1960",
+   "distribution": {
+    "en": "Old World tropics, Democratic Republic of the Congo",
+    "es": "trópicos del Viejo Mundo, República Democrática del Congo",
+    "zh": "旧热带界、刚果民主共和国"
+   },
+   "latin": "Mucrotermes osborni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/mucrotermes-osborni/",
+   "rank": "species",
+   "slug": "mucrotermes-osborni",
+   "zh": "奥斯本锐尖白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/mucrotermes/",
+ "slug": "mucrotermes",
+ "version": "2026.11.21",
+ "zh": "锐尖白蚁属"
+}

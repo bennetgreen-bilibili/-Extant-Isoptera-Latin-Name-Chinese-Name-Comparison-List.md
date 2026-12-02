@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/triclavitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "triclavitermes",
+   "latin": "Triclavitermes",
+   "zh": "三棒白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Triclavitermes",
+ "members": [
+  {
+   "authorship": "Ferreira, Carvalho & Vasconcellos, 2025",
+   "distribution": {
+    "en": "Brazil, Bahia",
+    "es": "Brasil, Bahía",
+    "zh": "巴西、巴伊亚"
+   },
+   "latin": "Triclavitermes catoleensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/triclavitermes-catoleensis/",
+   "rank": "species",
+   "slug": "triclavitermes-catoleensis",
+   "zh": "卡托莱三棒白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/triclavitermes/",
+ "slug": "triclavitermes",
+ "version": "2026.11.21",
+ "zh": "三棒白蚁属"
+}

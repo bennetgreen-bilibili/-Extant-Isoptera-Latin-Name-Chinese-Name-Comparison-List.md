@@ -1,0 +1,322 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/kalotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "kalotermes",
+   "latin": "Kalotermes",
+   "zh": "木白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 21,
+  "subspecies": 2
+ },
+ "latin": "Kalotermes",
+ "members": [
+  {
+   "authorship": "Sewell & Gay, 1978",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Kalotermes aemulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-aemulus/",
+   "rank": "species",
+   "slug": "kalotermes-aemulus",
+   "zh": "竞争木白蚁"
+  },
+  {
+   "authorship": "Snyder, 1920",
+   "distribution": {
+    "en": "United States, Bermuda",
+    "es": "Estados Unidos, Bermudas",
+    "zh": "美国、百慕大"
+   },
+   "latin": "Kalotermes approximatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-approximatus/",
+   "rank": "species",
+   "slug": "kalotermes-approximatus",
+   "zh": "邻近木白蚁"
+  },
+  {
+   "authorship": "Hill, 1933",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Kalotermes atratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-atratus/",
+   "rank": "species",
+   "slug": "kalotermes-atratus",
+   "zh": "黑色木白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia/New Zealand, Australia, Norfolk Island, New Zealand",
+    "es": "Australia/Nueva Zelanda, Australia, Isla Norfolk, Nueva Zelanda",
+    "zh": "澳大利亚/新西兰、澳大利亚、诺福克岛、新西兰"
+   },
+   "latin": "Kalotermes banksiae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-banksiae/",
+   "rank": "species",
+   "slug": "kalotermes-banksiae",
+   "zh": "山龙眼木白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1897",
+   "distribution": {
+    "en": "New Zealand",
+    "es": "Nueva Zelanda",
+    "zh": "新西兰"
+   },
+   "latin": "Kalotermes brouni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-brouni/",
+   "rank": "species",
+   "slug": "kalotermes-brouni",
+   "zh": "布龙木白蚁"
+  },
+  {
+   "authorship": "Coaton, 1949",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Kalotermes capicola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-capicola/",
+   "rank": "species",
+   "slug": "kalotermes-capicola",
+   "zh": "开普敦木白蚁"
+  },
+  {
+   "authorship": "Gay, 1976",
+   "distribution": {
+    "en": "New Zealand, Australia",
+    "es": "Nueva Zelanda, Australia",
+    "zh": "新西兰、澳大利亚"
+   },
+   "latin": "Kalotermes cognatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-cognatus/",
+   "rank": "species",
+   "slug": "kalotermes-cognatus",
+   "zh": "共生木白蚁"
+  },
+  {
+   "authorship": "Walker, 1853",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Kalotermes convexus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-convexus/",
+   "rank": "species",
+   "slug": "kalotermes-convexus",
+   "zh": "凸木白蚁"
+  },
+  {
+   "authorship": "Grassé, 1938",
+   "distribution": {
+    "en": "Spain",
+    "es": "España",
+    "zh": "西班牙"
+   },
+   "latin": "Kalotermes dispar",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-dispar/",
+   "rank": "species",
+   "slug": "kalotermes-dispar",
+   "zh": "不同木白蚁"
+  },
+  {
+   "authorship": "Fabricius, 1793",
+   "distribution": {
+    "en": "Mediterranean region, Southern Europe, North Africa, West Asia",
+    "es": "región mediterránea, Europa meridional, África del Norte, Asia occidental",
+    "zh": "地中海区、南欧、北非、西亚"
+   },
+   "latin": "Kalotermes flavicollis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-flavicollis/",
+   "rank": "species",
+   "slug": "kalotermes-flavicollis",
+   "zh": "黄颈木白蚁"
+  },
+  {
+   "authorship": "Emerson, 1924",
+   "distribution": {
+    "en": "Chile, Juan Fernández Islands, Peru",
+    "es": "Chile, islas Juan Fernández, Perú",
+    "zh": "智利、胡安费尔南德斯群岛、秘鲁"
+   },
+   "latin": "Kalotermes gracilignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-gracilignathus/",
+   "rank": "species",
+   "slug": "kalotermes-gracilignathus",
+   "zh": "细颚木白蚁"
+  },
+  {
+   "authorship": "Emerson, 1949",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Kalotermes hilli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-hilli/",
+   "rank": "species",
+   "slug": "kalotermes-hilli",
+   "zh": "希尔木白蚁"
+  },
+  {
+   "authorship": "Cachan, 1949",
+   "distribution": {
+    "en": "Madagascar, Comoros",
+    "es": "Madagascar, Comoras",
+    "zh": "马达加斯加、科摩罗"
+   },
+   "latin": "Kalotermes isaloensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-isaloensis/",
+   "rank": "species",
+   "slug": "kalotermes-isaloensis",
+   "zh": "伊萨卢木白蚁"
+  },
+  {
+   "authorship": "Ghesini & Marini, 2013",
+   "distribution": {
+    "en": "central Italy, Tuscany, United States",
+    "es": "central Italy, Toscana, Estados Unidos",
+    "zh": "意大利中部、托斯卡纳、美国"
+   },
+   "latin": "Kalotermes italicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-italicus/",
+   "rank": "species",
+   "slug": "kalotermes-italicus",
+   "zh": "意大利木白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Kalotermes jepsoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-jepsoni/",
+   "rank": "species",
+   "slug": "kalotermes-jepsoni",
+   "zh": "杰普森木白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "latin": "Kalotermes monticola brachycephala",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-monticola-brachycephala/",
+   "rank": "subspecies",
+   "slug": "kalotermes-monticola-brachycephala",
+   "zh": "短头亚种"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "latin": "Kalotermes monticola monticola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-monticola-monticola/",
+   "rank": "subspecies",
+   "slug": "kalotermes-monticola-monticola",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "distribution": {
+    "en": "Algeria, North Africa",
+    "es": "Argelia, África del Norte",
+    "zh": "阿尔及利亚、北非"
+   },
+   "latin": "Kalotermes monticola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-monticola/",
+   "rank": "species",
+   "slug": "kalotermes-monticola",
+   "zh": "山栖木白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Kalotermes pallidinotum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-pallidinotum/",
+   "rank": "species",
+   "slug": "kalotermes-pallidinotum",
+   "zh": "白背木白蚁"
+  },
+  {
+   "authorship": "Ghesini & Marini, 2015",
+   "distribution": {
+    "en": "eastern Mediterranean coast, Levant",
+    "es": "eastern Mediterranean coast, Levante",
+    "zh": "地中海东岸、黎凡特"
+   },
+   "latin": "Kalotermes phoeniciae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-phoeniciae/",
+   "rank": "species",
+   "slug": "kalotermes-phoeniciae",
+   "zh": "腓尼基木白蚁"
+  },
+  {
+   "authorship": "Hill, 1925",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Kalotermes rufinotum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-rufinotum/",
+   "rank": "species",
+   "slug": "kalotermes-rufinotum",
+   "zh": "红背木白蚁"
+  },
+  {
+   "authorship": "Gay, 1977",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Kalotermes serrulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-serrulatus/",
+   "rank": "species",
+   "slug": "kalotermes-serrulatus",
+   "zh": "细锯齿木白蚁"
+  },
+  {
+   "authorship": "Coaton, 1949",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Kalotermes umtatae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-umtatae/",
+   "rank": "species",
+   "slug": "kalotermes-umtatae",
+   "zh": "乌姆塔塔木白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/kalotermes/",
+ "slug": "kalotermes",
+ "version": "2026.11.21",
+ "zh": "木白蚁属"
+}

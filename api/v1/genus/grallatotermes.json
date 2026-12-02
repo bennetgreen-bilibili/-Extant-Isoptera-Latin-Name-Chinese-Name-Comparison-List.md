@@ -1,0 +1,128 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/grallatotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "grallatotermes",
+   "latin": "Grallatotermes",
+   "zh": "高跷白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 7,
+  "subspecies": 0
+ },
+ "latin": "Grallatotermes",
+ "members": [
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Grallatotermes admirabilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/grallatotermes-admirabilus/",
+   "rank": "species",
+   "slug": "grallatotermes-admirabilus",
+   "zh": "奇妙高跷白蚁"
+  },
+  {
+   "authorship": "Harris, 1954",
+   "distribution": {
+    "en": "Mozambique, Tanzania, Kenya",
+    "es": "Mozambique, Tanzania, Kenia",
+    "zh": "莫桑比克、坦桑尼亚、肯尼亚"
+   },
+   "latin": "Grallatotermes africanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/grallatotermes-africanus/",
+   "rank": "species",
+   "slug": "grallatotermes-africanus",
+   "zh": "非洲高跷白蚁"
+  },
+  {
+   "authorship": "Desneux, 1905",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Grallatotermes grallator",
+   "pageUrl": "https://termite-extant-isoptera.org/species/grallatotermes-grallator/",
+   "rank": "species",
+   "slug": "grallatotermes-grallator",
+   "zh": "高跷高跷白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Grallatotermes grallatoriformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/grallatotermes-grallatoriformis/",
+   "rank": "species",
+   "slug": "grallatotermes-grallatoriformis",
+   "zh": "似高跷高跷白蚁"
+  },
+  {
+   "authorship": "Chatterjee & Thapa, 1964",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Grallatotermes niger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/grallatotermes-niger/",
+   "rank": "species",
+   "slug": "grallatotermes-niger",
+   "zh": "黑色高跷白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Grallatotermes splendidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/grallatotermes-splendidus/",
+   "rank": "species",
+   "slug": "grallatotermes-splendidus",
+   "zh": "华美高跷白蚁"
+  },
+  {
+   "authorship": "Kemner, 1931",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Grallatotermes weyeri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/grallatotermes-weyeri/",
+   "rank": "species",
+   "slug": "grallatotermes-weyeri",
+   "zh": "韦耶高跷白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/grallatotermes/",
+ "slug": "grallatotermes",
+ "version": "2026.11.21",
+ "zh": "高跷白蚁属"
+}

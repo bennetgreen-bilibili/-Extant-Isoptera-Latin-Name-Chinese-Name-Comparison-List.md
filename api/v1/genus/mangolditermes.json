@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/mangolditermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "mangolditermes",
+   "latin": "Mangolditermes",
+   "zh": "曼戈尔德白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Mangolditermes",
+ "members": [
+  {
+   "authorship": "Scheffrahn, Carrijo & Castro, 2023",
+   "distribution": {
+    "en": "South America, Colombia, French Guiana, Bolivia, Brazil, Paraguay, Peru, Trinidad and Tobago",
+    "es": "Sudamérica, Colombia, Guayana Francesa, Bolivia, Brasil, Paraguay, Perú, Trinidad y Tobago",
+    "zh": "南美洲、哥伦比亚、法属圭亚那、玻利维亚、巴西、巴拉圭、秘鲁、特立尼达和多巴哥"
+   },
+   "latin": "Mangolditermes curveileum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/mangolditermes-curveileum/",
+   "rank": "species",
+   "slug": "mangolditermes-curveileum",
+   "zh": "曲回曼戈尔德白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/mangolditermes/",
+ "slug": "mangolditermes",
+ "version": "2026.11.21",
+ "zh": "曼戈尔德白蚁属"
+}

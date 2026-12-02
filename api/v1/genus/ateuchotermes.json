@@ -1,0 +1,141 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ateuchotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ateuchotermes",
+   "latin": "Ateuchotermes",
+   "zh": "无锐白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 8,
+  "subspecies": 0
+ },
+ "latin": "Ateuchotermes",
+ "members": [
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Cameroon, Democratic Republic of the Congo, Gabon",
+    "es": "Camerún, República Democrática del Congo, Gabón",
+    "zh": "喀麦隆、刚果民主共和国、加蓬"
+   },
+   "latin": "Ateuchotermes ctenopher",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ateuchotermes-ctenopher/",
+   "rank": "species",
+   "slug": "ateuchotermes-ctenopher",
+   "zh": "梳肠无锐白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Malawi, South Africa, Eswatini",
+    "es": "Malaui, Sudáfrica, Esuatini",
+    "zh": "马拉维、南非、斯威士兰"
+   },
+   "latin": "Ateuchotermes muricatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ateuchotermes-muricatus/",
+   "rank": "species",
+   "slug": "ateuchotermes-muricatus",
+   "zh": "胆怯无锐白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Cameroon, Democratic Republic of the Congo, Kenya, Tanzania, Uganda",
+    "es": "Camerún, República Democrática del Congo, Kenia, Tanzania, Uganda",
+    "zh": "喀麦隆、刚果民主共和国、肯尼亚、坦桑尼亚、乌干达"
+   },
+   "latin": "Ateuchotermes pectinatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ateuchotermes-pectinatus/",
+   "rank": "species",
+   "slug": "ateuchotermes-pectinatus",
+   "zh": "梳痕无锐白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Cameroon, Ethiopia, Kenya, Tanzania",
+    "es": "Camerún, Etiopía, Kenia, Tanzania",
+    "zh": "喀麦隆、埃塞俄比亚、肯尼亚、坦桑尼亚"
+   },
+   "latin": "Ateuchotermes rastratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ateuchotermes-rastratus/",
+   "rank": "species",
+   "slug": "ateuchotermes-rastratus",
+   "zh": "耙痕无锐白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Cameroon, Democratic Republic of the Congo",
+    "es": "Camerún, República Democrática del Congo",
+    "zh": "喀麦隆、刚果民主共和国"
+   },
+   "latin": "Ateuchotermes retifaciens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ateuchotermes-retifaciens/",
+   "rank": "species",
+   "slug": "ateuchotermes-retifaciens",
+   "zh": "刚果无锐白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Cameroon, Congo, Guinea, Nigeria",
+    "es": "Camerún, Congo, Guinea, Nigeria",
+    "zh": "喀麦隆、刚果、几内亚、尼日利亚"
+   },
+   "latin": "Ateuchotermes sentosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ateuchotermes-sentosus/",
+   "rank": "species",
+   "slug": "ateuchotermes-sentosus",
+   "zh": "多刺无锐白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Ateuchotermes spinulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ateuchotermes-spinulatus/",
+   "rank": "species",
+   "slug": "ateuchotermes-spinulatus",
+   "zh": "小刺无锐白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Guinea",
+    "es": "Guinea",
+    "zh": "几内亚"
+   },
+   "latin": "Ateuchotermes tranquillus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ateuchotermes-tranquillus/",
+   "rank": "species",
+   "slug": "ateuchotermes-tranquillus",
+   "zh": "宁静无锐白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ateuchotermes/",
+ "slug": "ateuchotermes",
+ "version": "2026.11.21",
+ "zh": "无锐白蚁属"
+}

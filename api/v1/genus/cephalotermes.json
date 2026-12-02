@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/cephalotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "cephalotermes",
+   "latin": "Cephalotermes",
+   "zh": "头白蚁属"
+  },
+  "subfamily": {
+   "id": "cylindrotermitinae",
+   "latin": "Cylindrotermitinae",
+   "zh": "圆筒白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Cephalotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "Old World tropics, West Africa, Central Africa, Benin, Cameroon, Congo, Democratic Republic of the Congo, Gabon, Guinea, Côte d'Ivoire, Liberia, Nigeria, São Tomé and Príncipe, Tanzania, Uganda",
+    "es": "trópicos del Viejo Mundo, África occidental, África central, Benín, Camerún, Congo, República Democrática del Congo, Gabón, Guinea, Costa de Marfil, Liberia, Nigeria, Santo Tomé y Príncipe, Tanzania, Uganda",
+    "zh": "旧热带界、西非、中非、贝宁、喀麦隆、刚果、刚果民主共和国、加蓬、几内亚、科特迪瓦、利比里亚、尼日利亚、圣多美和普林西比、坦桑尼亚、乌干达"
+   },
+   "latin": "Cephalotermes rectangularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cephalotermes-rectangularis/",
+   "rank": "species",
+   "slug": "cephalotermes-rectangularis",
+   "zh": "直角头白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/cephalotermes/",
+ "slug": "cephalotermes",
+ "version": "2026.11.21",
+ "zh": "头白蚁属"
+}

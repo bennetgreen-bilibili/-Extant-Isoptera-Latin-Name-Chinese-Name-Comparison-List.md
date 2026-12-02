@@ -1,0 +1,1506 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/amitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "amitermes",
+   "latin": "Amitermes",
+   "zh": "弓白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 113,
+  "subspecies": 0
+ },
+ "latin": "Amitermes",
+ "members": [
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes abruptus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-abruptus/",
+   "rank": "species",
+   "slug": "amitermes-abruptus",
+   "zh": "陡额弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes accinctus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-accinctus/",
+   "rank": "species",
+   "slug": "amitermes-accinctus",
+   "zh": "锋颚弓白蚁"
+  },
+  {
+   "authorship": "Sands, 1959",
+   "distribution": {
+    "en": "Ethiopia, Kenya",
+    "es": "Etiopía, Kenia",
+    "zh": "埃塞俄比亚、肯尼亚"
+   },
+   "latin": "Amitermes acinacifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-acinacifer/",
+   "rank": "species",
+   "slug": "amitermes-acinacifer",
+   "zh": "短刀弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes aduncus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-aduncus/",
+   "rank": "species",
+   "slug": "amitermes-aduncus",
+   "zh": "钩颚弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes agrilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-agrilus/",
+   "rank": "species",
+   "slug": "amitermes-agrilus",
+   "zh": "野外弓白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 1999",
+   "distribution": {
+    "en": "Aruba, Colombia, Venezuela",
+    "es": "Aruba, Colombia, Venezuela",
+    "zh": "阿鲁巴、哥伦比亚、委内瑞拉"
+   },
+   "latin": "Amitermes amicki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-amicki/",
+   "rank": "species",
+   "slug": "amitermes-amicki",
+   "zh": "阿米克弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, mainland Southeast Asia, Argentina, Bolivia, Paraguay",
+    "es": "Brasil, Sudeste asiático continental, Argentina, Bolivia, Paraguay",
+    "zh": "巴西、东南亚大陆、阿根廷、玻利维亚、巴拉圭"
+   },
+   "latin": "Amitermes amifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-amifer/",
+   "rank": "species",
+   "slug": "amitermes-amifer",
+   "zh": "弓颚弓白蚁"
+  },
+  {
+   "authorship": "Constantino, 1993",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Amitermes aporema",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-aporema/",
+   "rank": "species",
+   "slug": "amitermes-aporema",
+   "zh": "阿波雷马弓白蚁"
+  },
+  {
+   "authorship": "Roisin, 1990",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Amitermes arboreus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-arboreus/",
+   "rank": "species",
+   "slug": "amitermes-arboreus",
+   "zh": "树栖弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes arcuatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-arcuatus/",
+   "rank": "species",
+   "slug": "amitermes-arcuatus",
+   "zh": "弧颚弓白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "Pakistan, Iran",
+    "es": "Pakistán, Irán",
+    "zh": "巴基斯坦、伊朗"
+   },
+   "latin": "Amitermes baluchistanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-baluchistanicus/",
+   "rank": "species",
+   "slug": "amitermes-baluchistanicus",
+   "zh": "俾路支弓白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2020",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Amitermes bandeirai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-bandeirai/",
+   "rank": "species",
+   "slug": "amitermes-bandeirai",
+   "zh": "班代拉弓白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "Togo",
+    "es": "Togo",
+    "zh": "多哥"
+   },
+   "latin": "Amitermes basidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-basidens/",
+   "rank": "species",
+   "slug": "amitermes-basidens",
+   "zh": "基齿弓白蚁"
+  },
+  {
+   "authorship": "Banks, 1918",
+   "distribution": {
+    "en": "Brazil, Guiana Shield, Amazon region, Central America and Caribbean, Mexico",
+    "es": "Brasil, escudo guayanés, región amazónica, Centroamérica y el Caribe, México",
+    "zh": "巴西、圭亚那地盾、亚马孙地区、中美洲及加勒比、墨西哥"
+   },
+   "latin": "Amitermes beaumonti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-beaumonti/",
+   "rank": "species",
+   "slug": "amitermes-beaumonti",
+   "zh": "博蒙特弓白蚁"
+  },
+  {
+   "authorship": "Desneux, 1906",
+   "distribution": {
+    "en": "South Asia, Iran",
+    "es": "Asia meridional, Irán",
+    "zh": "南亚、伊朗"
+   },
+   "latin": "Amitermes belli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-belli/",
+   "rank": "species",
+   "slug": "amitermes-belli",
+   "zh": "贝尔弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes boreus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-boreus/",
+   "rank": "species",
+   "slug": "amitermes-boreus",
+   "zh": "北方弓白蚁"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Amitermes braunsi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-braunsi/",
+   "rank": "species",
+   "slug": "amitermes-braunsi",
+   "zh": "布劳恩斯弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes calabyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-calabyi/",
+   "rank": "species",
+   "slug": "amitermes-calabyi",
+   "zh": "卡拉比弓白蚁"
+  },
+  {
+   "authorship": "Banks, 1920",
+   "distribution": {
+    "en": "southwestern United States, Mexico",
+    "es": "sudoeste de Estados Unidos, México",
+    "zh": "美国西南部、墨西哥"
+   },
+   "latin": "Amitermes californicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-californicus/",
+   "rank": "species",
+   "slug": "amitermes-californicus",
+   "zh": "加州弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1935",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes capito",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-capito/",
+   "rank": "species",
+   "slug": "amitermes-capito",
+   "zh": "大头弓白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "zh": "美国"
+   },
+   "latin": "Amitermes coachellae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-coachellae/",
+   "rank": "species",
+   "slug": "amitermes-coachellae",
+   "zh": "科切拉弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes colonus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-colonus/",
+   "rank": "species",
+   "slug": "amitermes-colonus",
+   "zh": "小山弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes conformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-conformis/",
+   "rank": "species",
+   "slug": "amitermes-conformis",
+   "zh": "相似弓白蚁"
+  },
+  {
+   "authorship": "Al-Alawy, Abdul-Rassoul & Al-Azawi, 1990",
+   "distribution": {
+    "en": "Iraq, Iran",
+    "es": "Irak, Irán",
+    "zh": "伊拉克、伊朗"
+   },
+   "latin": "Amitermes corpulentus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-corpulentus/",
+   "rank": "species",
+   "slug": "amitermes-corpulentus",
+   "zh": "肥胖弓白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Central America and Caribbean, Mexico",
+    "es": "Centroamérica y el Caribe, México",
+    "zh": "中美洲及加勒比、墨西哥"
+   },
+   "latin": "Amitermes cryptodon",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-cryptodon/",
+   "rank": "species",
+   "slug": "amitermes-cryptodon",
+   "zh": "隐齿弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1922",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes darwini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-darwini/",
+   "rank": "species",
+   "slug": "amitermes-darwini",
+   "zh": "达尔文弓白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "insular Southeast Asia, China, Thailand",
+    "es": "Sudeste asiático insular, China, Tailandia",
+    "zh": "东南亚岛屿、中国、泰国"
+   },
+   "latin": "Amitermes dentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-dentatus/",
+   "rank": "species",
+   "slug": "amitermes-dentatus",
+   "zh": "具齿弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1935",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes dentosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-dentosus/",
+   "rank": "species",
+   "slug": "amitermes-dentosus",
+   "zh": "多齿弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes deplanatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-deplanatus/",
+   "rank": "species",
+   "slug": "amitermes-deplanatus",
+   "zh": "变平弓白蚁"
+  },
+  {
+   "authorship": "Desneux, 1902",
+   "distribution": {
+    "en": "Algeria, Egypt, Libya, Tunisia",
+    "es": "Argelia, Egipto, Libia, Túnez",
+    "zh": "阿尔及利亚、埃及、利比亚、突尼斯"
+   },
+   "latin": "Amitermes desertorum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-desertorum/",
+   "rank": "species",
+   "slug": "amitermes-desertorum",
+   "zh": "遗弃弓白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Mexico, United States",
+    "es": "México, Estados Unidos",
+    "zh": "墨西哥、美国"
+   },
+   "latin": "Amitermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-emersoni/",
+   "rank": "species",
+   "slug": "amitermes-emersoni",
+   "zh": "埃默森弓白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Mexico",
+    "es": "México",
+    "zh": "墨西哥"
+   },
+   "latin": "Amitermes ensifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-ensifer/",
+   "rank": "species",
+   "slug": "amitermes-ensifer",
+   "zh": "剑颚弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1922",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes eucalypti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-eucalypti/",
+   "rank": "species",
+   "slug": "amitermes-eucalypti",
+   "zh": "尤卡尔普特弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "West Africa, Central Africa, East Africa",
+    "es": "África occidental, África central, África oriental",
+    "zh": "西非、中非、东非"
+   },
+   "latin": "Amitermes evuncifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-evuncifer/",
+   "rank": "species",
+   "slug": "amitermes-evuncifer",
+   "zh": "完胜弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1923",
+   "distribution": {
+    "en": "Brazil, Guiana Shield, Venezuela",
+    "es": "Brasil, escudo guayanés, Venezuela",
+    "zh": "巴西、圭亚那地盾、委内瑞拉"
+   },
+   "latin": "Amitermes excellens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-excellens/",
+   "rank": "species",
+   "slug": "amitermes-excellens",
+   "zh": "优秀弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1935",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes exilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-exilis/",
+   "rank": "species",
+   "slug": "amitermes-exilis",
+   "zh": "纤细弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes falcatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-falcatus/",
+   "rank": "species",
+   "slug": "amitermes-falcatus",
+   "zh": "镰颚弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes firmus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-firmus/",
+   "rank": "species",
+   "slug": "amitermes-firmus",
+   "zh": "坚颚弓白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "Amazon region, Central America and Caribbean, Colombia, Venezuela",
+    "es": "región amazónica, Centroamérica y el Caribe, Colombia, Venezuela",
+    "zh": "亚马孙地区、中美洲及加勒比、哥伦比亚、委内瑞拉"
+   },
+   "latin": "Amitermes foreli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-foreli/",
+   "rank": "species",
+   "slug": "amitermes-foreli",
+   "zh": "福雷尔弓白蚁"
+  },
+  {
+   "authorship": "Chhotani, 1988",
+   "distribution": {
+    "en": "Oman, Saudi Arabia, Yemen",
+    "es": "Omán, Arabia Saudita, Yemen",
+    "zh": "阿曼、沙特阿拉伯、也门"
+   },
+   "latin": "Amitermes gallagheri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-gallagheri/",
+   "rank": "species",
+   "slug": "amitermes-gallagheri",
+   "zh": "加拉格尔弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1915",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes germanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-germanus/",
+   "rank": "species",
+   "slug": "amitermes-germanus",
+   "zh": "芽弓白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1912",
+   "distribution": {
+    "en": "Ethiopia",
+    "es": "Etiopía",
+    "zh": "埃塞俄比亚"
+   },
+   "latin": "Amitermes gestroanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-gestroanus/",
+   "rank": "species",
+   "slug": "amitermes-gestroanus",
+   "zh": "客栖弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes gracilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-gracilis/",
+   "rank": "species",
+   "slug": "amitermes-gracilis",
+   "zh": "细瘦弓白蚁"
+  },
+  {
+   "authorship": "Sands, 1992",
+   "distribution": {
+    "en": "West Africa",
+    "es": "África occidental",
+    "zh": "西非"
+   },
+   "latin": "Amitermes guineensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-guineensis/",
+   "rank": "species",
+   "slug": "amitermes-guineensis",
+   "zh": "几内亚弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1909",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes hartmeyeri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-hartmeyeri/",
+   "rank": "species",
+   "slug": "amitermes-hartmeyeri",
+   "zh": "哈特迈耶弓白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "southern Africa, Tanzania",
+    "es": "África austral, Tanzania",
+    "zh": "南部非洲、坦桑尼亚"
+   },
+   "latin": "Amitermes hastatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-hastatus/",
+   "rank": "species",
+   "slug": "amitermes-hastatus",
+   "zh": "长矛弓白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes herbertensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-herbertensis/",
+   "rank": "species",
+   "slug": "amitermes-herbertensis",
+   "zh": "赫伯特弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1906",
+   "distribution": {
+    "en": "Eritrea, Ethiopia",
+    "es": "Eritrea, Etiopía",
+    "zh": "厄立特里亚、埃塞俄比亚"
+   },
+   "latin": "Amitermes heteraspis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-heteraspis/",
+   "rank": "species",
+   "slug": "amitermes-heteraspis",
+   "zh": "火罐弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1909",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes heterognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-heterognathus/",
+   "rank": "species",
+   "slug": "amitermes-heterognathus",
+   "zh": "异颚弓白蚁"
+  },
+  {
+   "authorship": "Sands, 1959",
+   "distribution": {
+    "en": "Malawi, Zambia, Zimbabwe",
+    "es": "Malaui, Zambia, Zimbabue",
+    "zh": "马拉维、赞比亚、津巴布韦"
+   },
+   "latin": "Amitermes importunus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-importunus/",
+   "rank": "species",
+   "slug": "amitermes-importunus",
+   "zh": "粗鲁弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes innoxius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-innoxius/",
+   "rank": "species",
+   "slug": "amitermes-innoxius",
+   "zh": "无害弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes inops",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-inops/",
+   "rank": "species",
+   "slug": "amitermes-inops",
+   "zh": "无助弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes insolitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-insolitus/",
+   "rank": "species",
+   "slug": "amitermes-insolitus",
+   "zh": "异常弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes inspissatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-inspissatus/",
+   "rank": "species",
+   "slug": "amitermes-inspissatus",
+   "zh": "粗颚弓白蚁"
+  },
+  {
+   "authorship": "Ghayourfar, 1999",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Amitermes iranicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-iranicus/",
+   "rank": "species",
+   "slug": "amitermes-iranicus",
+   "zh": "伊朗弓白蚁"
+  },
+  {
+   "authorship": "Sengupta, Rajmohana & Amina, 2022",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Amitermes kavarattiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-kavarattiensis/",
+   "rank": "species",
+   "slug": "amitermes-kavarattiensis",
+   "zh": "卡瓦拉蒂弓白蚁"
+  },
+  {
+   "authorship": "Ghayourfar, 1999",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Amitermes kharrazii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-kharrazii/",
+   "rank": "species",
+   "slug": "amitermes-kharrazii",
+   "zh": "哈尔拉兹弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes lanceolatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-lanceolatus/",
+   "rank": "species",
+   "slug": "amitermes-lanceolatus",
+   "zh": "具矛弓白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes latidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-latidens/",
+   "rank": "species",
+   "slug": "amitermes-latidens",
+   "zh": "宽齿弓白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes lativentris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-lativentris/",
+   "rank": "species",
+   "slug": "amitermes-lativentris",
+   "zh": "宽腹弓白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Amitermes laurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-laurensis/",
+   "rank": "species",
+   "slug": "amitermes-laurensis",
+   "zh": "劳拉弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes leptognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-leptognathus/",
+   "rank": "species",
+   "slug": "amitermes-leptognathus",
+   "zh": "细颚弓白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2020",
+   "distribution": {
+    "en": "southeastern South America",
+    "es": "Sudamérica sudoriental",
+    "zh": "南美东南部"
+   },
+   "latin": "Amitermes lilloi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-lilloi/",
+   "rank": "species",
+   "slug": "amitermes-lilloi",
+   "zh": "利略弓白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Eritrea, Ethiopia, Kenya, Somalia, Tanzania, Uganda, Yemen",
+    "es": "Eritrea, Etiopía, Kenia, Somalia, Tanzania, Uganda, Yemen",
+    "zh": "厄立特里亚、埃塞俄比亚、肯尼亚、索马里、坦桑尼亚、乌干达、也门"
+   },
+   "latin": "Amitermes loennbergianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-loennbergianus/",
+   "rank": "species",
+   "slug": "amitermes-loennbergianus",
+   "zh": "伦伯格弓白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Huchet, 2010",
+   "distribution": {
+    "en": "Peru, Ecuador",
+    "es": "Perú, Ecuador",
+    "zh": "秘鲁、厄瓜多尔"
+   },
+   "latin": "Amitermes lunae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-lunae/",
+   "rank": "species",
+   "slug": "amitermes-lunae",
+   "zh": "卢纳弓白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes meridionalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-meridionalis/",
+   "rank": "species",
+   "slug": "amitermes-meridionalis",
+   "zh": "南方弓白蚁"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "distribution": {
+    "en": "South Africa, Egypt, Ethiopia, Iran, Kenya, Malawi, Saudi Arabia, Sudan, Tanzania, Yemen, Zambia",
+    "es": "Sudáfrica, Egipto, Etiopía, Irán, Kenia, Malaui, Arabia Saudita, Sudán, Tanzania, Yemen, Zambia",
+    "zh": "南非、埃及、埃塞俄比亚、伊朗、肯尼亚、马拉维、沙特阿拉伯、苏丹、坦桑尼亚、也门、赞比亚"
+   },
+   "latin": "Amitermes messinae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-messinae/",
+   "rank": "species",
+   "slug": "amitermes-messinae",
+   "zh": "墨西拿弓白蚁"
+  },
+  {
+   "authorship": "Light, 1932",
+   "distribution": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "zh": "美国"
+   },
+   "latin": "Amitermes minimus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-minimus/",
+   "rank": "species",
+   "slug": "amitermes-minimus",
+   "zh": "最小弓白蚁"
+  },
+  {
+   "authorship": "Sands, 1992",
+   "distribution": {
+    "en": "Zimbabwe",
+    "es": "Zimbabue",
+    "zh": "津巴布韦"
+   },
+   "latin": "Amitermes mitchelli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-mitchelli/",
+   "rank": "species",
+   "slug": "amitermes-mitchelli",
+   "zh": "米切尔弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes modicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-modicus/",
+   "rank": "species",
+   "slug": "amitermes-modicus",
+   "zh": "中等弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1922",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes neogermanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-neogermanus/",
+   "rank": "species",
+   "slug": "amitermes-neogermanus",
+   "zh": "新芽弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1909",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes obeuntis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-obeuntis/",
+   "rank": "species",
+   "slug": "amitermes-obeuntis",
+   "zh": "相会弓白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes obtusidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-obtusidens/",
+   "rank": "species",
+   "slug": "amitermes-obtusidens",
+   "zh": "钝齿弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1969",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes pallidiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-pallidiceps/",
+   "rank": "species",
+   "slug": "amitermes-pallidiceps",
+   "zh": "灰头弓白蚁"
+  },
+  {
+   "authorship": "Light, 1932",
+   "distribution": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "zh": "美国"
+   },
+   "latin": "Amitermes pallidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-pallidus/",
+   "rank": "species",
+   "slug": "amitermes-pallidus",
+   "zh": "苍白弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes pandus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-pandus/",
+   "rank": "species",
+   "slug": "amitermes-pandus",
+   "zh": "弯曲弓白蚁"
+  },
+  {
+   "authorship": "Roisin, 1990",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Amitermes papuanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-papuanus/",
+   "rank": "species",
+   "slug": "amitermes-papuanus",
+   "zh": "巴布亚弓白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1955",
+   "distribution": {
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "zh": "巴基斯坦"
+   },
+   "latin": "Amitermes paradentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-paradentatus/",
+   "rank": "species",
+   "slug": "amitermes-paradentatus",
+   "zh": "似具齿弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes parallelus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-parallelus/",
+   "rank": "species",
+   "slug": "amitermes-parallelus",
+   "zh": "平行弓白蚁"
+  },
+  {
+   "authorship": "Ravan & Akhtar, 1999",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Amitermes paravilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-paravilis/",
+   "rank": "species",
+   "slug": "amitermes-paravilis",
+   "zh": "似讨厌弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes parvidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-parvidens/",
+   "rank": "species",
+   "slug": "amitermes-parvidens",
+   "zh": "小齿弓白蚁"
+  },
+  {
+   "authorship": "Light, 1932",
+   "distribution": {
+    "en": "United States, Mexico",
+    "es": "Estados Unidos, México",
+    "zh": "美国、墨西哥"
+   },
+   "latin": "Amitermes parvulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-parvulus/",
+   "rank": "species",
+   "slug": "amitermes-parvulus",
+   "zh": "幼小弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1922",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes parvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-parvus/",
+   "rank": "species",
+   "slug": "amitermes-parvus",
+   "zh": "微小弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1908",
+   "distribution": {
+    "en": "Botswana",
+    "es": "Botsuana",
+    "zh": "博茨瓦纳"
+   },
+   "latin": "Amitermes paucinervius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-paucinervius/",
+   "rank": "species",
+   "slug": "amitermes-paucinervius",
+   "zh": "寡脉弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes pavidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-pavidus/",
+   "rank": "species",
+   "slug": "amitermes-pavidus",
+   "zh": "胆小弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1909",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes perarmatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-perarmatus/",
+   "rank": "species",
+   "slug": "amitermes-perarmatus",
+   "zh": "全武弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1935",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes perelegans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-perelegans/",
+   "rank": "species",
+   "slug": "amitermes-perelegans",
+   "zh": "真帅弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes perryi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-perryi/",
+   "rank": "species",
+   "slug": "amitermes-perryi",
+   "zh": "佩里弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes procerus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-procerus/",
+   "rank": "species",
+   "slug": "amitermes-procerus",
+   "zh": "长颚弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes quadratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-quadratus/",
+   "rank": "species",
+   "slug": "amitermes-quadratus",
+   "zh": "方头弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes ravus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-ravus/",
+   "rank": "species",
+   "slug": "amitermes-ravus",
+   "zh": "茶色弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes rotundus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-rotundus/",
+   "rank": "species",
+   "slug": "amitermes-rotundus",
+   "zh": "圆腹弓白蚁"
+  },
+  {
+   "authorship": "Ghidini, 1941",
+   "distribution": {
+    "en": "Ethiopia, Kenya, Sudan, Tanzania",
+    "es": "Etiopía, Kenia, Sudán, Tanzania",
+    "zh": "埃塞俄比亚、肯尼亚、苏丹、坦桑尼亚"
+   },
+   "latin": "Amitermes sciangallorum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-sciangallorum/",
+   "rank": "species",
+   "slug": "amitermes-sciangallorum",
+   "zh": "夏安盖洛姆弓白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes scopulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-scopulus/",
+   "rank": "species",
+   "slug": "amitermes-scopulus",
+   "zh": "峭壁弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1908",
+   "distribution": {
+    "en": "Botswana, South Africa",
+    "es": "Botsuana, Sudáfrica",
+    "zh": "博茨瓦纳、南非"
+   },
+   "latin": "Amitermes seminotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-seminotus/",
+   "rank": "species",
+   "slug": "amitermes-seminotus",
+   "zh": "知半弓白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "zh": "美国"
+   },
+   "latin": "Amitermes silvestrianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-silvestrianus/",
+   "rank": "species",
+   "slug": "amitermes-silvestrianus",
+   "zh": "西尔韦斯特里弓白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "zh": "美国"
+   },
+   "latin": "Amitermes snyderi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-snyderi/",
+   "rank": "species",
+   "slug": "amitermes-snyderi",
+   "zh": "斯奈德弓白蚁"
+  },
+  {
+   "authorship": "Harris, 1954",
+   "distribution": {
+    "en": "Middle East / Arabian Peninsula",
+    "es": "Oriente Medio / península arábiga",
+    "zh": "中东/阿拉伯半岛"
+   },
+   "latin": "Amitermes socotrensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-socotrensis/",
+   "rank": "species",
+   "slug": "amitermes-socotrensis",
+   "zh": "索科特拉弓白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1927",
+   "distribution": {
+    "en": "Somalia, Ethiopia, Kenya, Malawi",
+    "es": "Somalia, Etiopía, Kenia, Malaui",
+    "zh": "索马里、埃塞俄比亚、肯尼亚、马拉维"
+   },
+   "latin": "Amitermes somaliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-somaliensis/",
+   "rank": "species",
+   "slug": "amitermes-somaliensis",
+   "zh": "索马里弓白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "West Africa, East Africa, Kenya, Tanzania, Uganda",
+    "es": "África occidental, África oriental, Kenia, Tanzania, Uganda",
+    "zh": "西非、东非、肯尼亚、坦桑尼亚、乌干达"
+   },
+   "latin": "Amitermes spinifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-spinifer/",
+   "rank": "species",
+   "slug": "amitermes-spinifer",
+   "zh": "具刺弓白蚁"
+  },
+  {
+   "authorship": "Harris, 1957",
+   "distribution": {
+    "en": "Guinea, Iran, Kenya, Nigeria, Oman, Saudi Arabia, Sudan, Yemen",
+    "es": "Guinea, Irán, Kenia, Nigeria, Omán, Arabia Saudita, Sudán, Yemen",
+    "zh": "几内亚、伊朗、肯尼亚、尼日利亚、阿曼、沙特阿拉伯、苏丹、也门"
+   },
+   "latin": "Amitermes stephensoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-stephensoni/",
+   "rank": "species",
+   "slug": "amitermes-stephensoni",
+   "zh": "斯蒂芬森弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes subtilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-subtilis/",
+   "rank": "species",
+   "slug": "amitermes-subtilis",
+   "zh": "微型弓白蚁"
+  },
+  {
+   "authorship": "Sands, 1959",
+   "distribution": {
+    "en": "West Africa, Nigeria, Angola, Democratic Republic of the Congo, Malawi, Tanzania, Zambia, Zimbabwe",
+    "es": "África occidental, Nigeria, Angola, República Democrática del Congo, Malaui, Tanzania, Zambia, Zimbabue",
+    "zh": "西非、尼日利亚、安哥拉、刚果民主共和国、马拉维、坦桑尼亚、赞比亚、津巴布韦"
+   },
+   "latin": "Amitermes truncatidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-truncatidens/",
+   "rank": "species",
+   "slug": "amitermes-truncatidens",
+   "zh": "畸齿弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes uncinatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-uncinatus/",
+   "rank": "species",
+   "slug": "amitermes-uncinatus",
+   "zh": "钩刺弓白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1897",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo, Ethiopia, Kenya, Malawi, Rwanda, South Africa, Sudan, Tanzania, Uganda, Zambia",
+    "es": "Angola, República Democrática del Congo, Etiopía, Kenia, Malaui, Ruanda, Sudáfrica, Sudán, Tanzania, Uganda, Zambia",
+    "zh": "安哥拉、刚果民主共和国、埃塞俄比亚、肯尼亚、马拉维、卢旺达、南非、苏丹、坦桑尼亚、乌干达、赞比亚"
+   },
+   "latin": "Amitermes unidentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-unidentatus/",
+   "rank": "species",
+   "slug": "amitermes-unidentatus",
+   "zh": "单齿弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes vicinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-vicinus/",
+   "rank": "species",
+   "slug": "amitermes-vicinus",
+   "zh": "近邻弓白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Middle East / Arabian Peninsula, Afghanistan, Turkmenistan",
+    "es": "Oriente Medio / península arábiga, Afganistán, Turkmenistán",
+    "zh": "中东/阿拉伯半岛、阿富汗、土库曼斯坦"
+   },
+   "latin": "Amitermes vilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-vilis/",
+   "rank": "species",
+   "slug": "amitermes-vilis",
+   "zh": "讨厌弓白蚁"
+  },
+  {
+   "authorship": "Gay, 1968",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes viriosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-viriosus/",
+   "rank": "species",
+   "slug": "amitermes-viriosus",
+   "zh": "强壮弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1935",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes vitiosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-vitiosus/",
+   "rank": "species",
+   "slug": "amitermes-vitiosus",
+   "zh": "凶残弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1929",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes westraliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-westraliensis/",
+   "rank": "species",
+   "slug": "amitermes-westraliensis",
+   "zh": "西澳弓白蚁"
+  },
+  {
+   "authorship": "Desneux, 1906",
+   "distribution": {
+    "en": "United States, Mexico",
+    "es": "Estados Unidos, México",
+    "zh": "美国、墨西哥"
+   },
+   "latin": "Amitermes wheeleri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-wheeleri/",
+   "rank": "species",
+   "slug": "amitermes-wheeleri",
+   "zh": "惠勒弓白蚁"
+  },
+  {
+   "authorship": "Hill, 1935",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Amitermes xylophagus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-xylophagus/",
+   "rank": "species",
+   "slug": "amitermes-xylophagus",
+   "zh": "食木弓白蚁"
+  },
+  {
+   "authorship": "Ghayourfar, 2005",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Amitermes yasujensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-yasujensis/",
+   "rank": "species",
+   "slug": "amitermes-yasujensis",
+   "zh": "亚苏季弓白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/amitermes/",
+ "slug": "amitermes",
+ "version": "2026.11.21",
+ "zh": "弓白蚁属"
+}

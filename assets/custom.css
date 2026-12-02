@@ -519,6 +519,9 @@ body.search-overlay-open{overflow:hidden}
 .ai-byok-list a{color:var(--accent-strong)}
 .ai-byok-note{margin:8px 0 0;padding:6px 9px;border-radius:8px;background:rgba(0,0,0,.035);font-size:.82em;color:var(--muted);line-height:1.6}
 .ai-byok-flag{color:#8a5a1f;background:rgba(138,90,31,.08)}
+.ai-byok-verify{margin-top:9px;padding:7px 10px;border:1px dashed rgba(138,90,31,.45);border-radius:8px;background:rgba(138,90,31,.05);font-size:.8em;line-height:1.6;color:var(--ink)}
+.ai-byok-verify-h{font-weight:700;color:#8a5a1f;margin-bottom:2px}
+.ai-byok-verify-line{margin:2px 0}
 
 /* 状态行与输入区 */
 .ai-byok-status{margin:0;padding:0 16px;min-height:1.25em;font-size:.78em;color:var(--accent-strong);line-height:1.5;background:var(--paper)}

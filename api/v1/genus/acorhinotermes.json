@@ -1,0 +1,72 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/acorhinotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "neoisoptera",
+   "latin": "Neoisoptera",
+   "zh": "新等翅类"
+  },
+  "family": {
+   "id": "rhinotermitidae",
+   "latin": "Rhinotermitidae",
+   "zh": "鼻白蚁科"
+  },
+  "genus": {
+   "id": "acorhinotermes",
+   "latin": "Acorhinotermes",
+   "zh": "尖鼻白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Acorhinotermes",
+ "members": [
+  {
+   "authorship": "Castro & Scheffrahn, 2019",
+   "distribution": {
+    "en": "Colombia, Brazil, Venezuela",
+    "es": "Colombia, Brasil, Venezuela",
+    "zh": "哥伦比亚、巴西、委内瑞拉"
+   },
+   "latin": "Acorhinotermes claritae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/acorhinotermes-claritae/",
+   "rank": "species",
+   "slug": "acorhinotermes-claritae",
+   "zh": "克拉丽塔尖鼻白蚁"
+  },
+  {
+   "authorship": "Castro, 2023",
+   "distribution": {
+    "en": "Colombia (Amazon basin)",
+    "es": "Colombia (cuenca del Amazonas)",
+    "zh": "哥伦比亚（亚马孙）"
+   },
+   "latin": "Acorhinotermes murui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/acorhinotermes-murui/",
+   "rank": "species",
+   "slug": "acorhinotermes-murui",
+   "zh": "穆鲁伊尖鼻白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "South America, French Guiana, Guyana, Colombia, Brazil, Ecuador, Peru, Venezuela",
+    "es": "Sudamérica, Guayana Francesa, Guyana, Colombia, Brasil, Ecuador, Perú, Venezuela",
+    "zh": "南美洲、法属圭亚那、圭亚那、哥伦比亚、巴西、厄瓜多尔、秘鲁、委内瑞拉"
+   },
+   "latin": "Acorhinotermes subfusciceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/acorhinotermes-subfusciceps/",
+   "rank": "species",
+   "slug": "acorhinotermes-subfusciceps",
+   "zh": "棕头尖鼻白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/acorhinotermes/",
+ "slug": "acorhinotermes",
+ "version": "2026.11.21",
+ "zh": "尖鼻白蚁属"
+}

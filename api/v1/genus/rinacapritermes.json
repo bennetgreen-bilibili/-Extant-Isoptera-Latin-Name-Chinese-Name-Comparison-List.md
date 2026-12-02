@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/rinacapritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "rinacapritermes",
+   "latin": "Rinacapritermes",
+   "zh": "丽娜扭白蚁属"
+  },
+  "subfamily": {
+   "id": "mirocapritermitinae",
+   "latin": "Mirocapritermitinae",
+   "zh": "瘤白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Rinacapritermes",
+ "members": [
+  {
+   "authorship": "Amina & Rajmohana, 2022",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Rinacapritermes abundans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rinacapritermes-abundans/",
+   "rank": "species",
+   "slug": "rinacapritermes-abundans",
+   "zh": "丰富丽娜扭白蚁"
+  },
+  {
+   "authorship": "Amina & Rajmohana, 2022",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Rinacapritermes silvius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rinacapritermes-silvius/",
+   "rank": "species",
+   "slug": "rinacapritermes-silvius",
+   "zh": "林栖丽娜扭白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/rinacapritermes/",
+ "slug": "rinacapritermes",
+ "version": "2026.11.21",
+ "zh": "丽娜扭白蚁属"
+}

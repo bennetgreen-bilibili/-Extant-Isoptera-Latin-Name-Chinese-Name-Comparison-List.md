@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/tarditermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "tarditermes",
+   "latin": "Tarditermes",
+   "zh": "慢白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Tarditermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1960",
+   "distribution": {
+    "en": "Congo (Kinshasa), Democratic Republic of the Congo",
+    "es": "Congo (Kinsasa), República Democrática del Congo",
+    "zh": "刚果（金）、刚果民主共和国"
+   },
+   "latin": "Tarditermes contracolor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tarditermes-contracolor/",
+   "rank": "species",
+   "slug": "tarditermes-contracolor",
+   "zh": "反色慢白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/tarditermes/",
+ "slug": "tarditermes",
+ "version": "2026.11.21",
+ "zh": "慢白蚁属"
+}

@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ceylonitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ceylonitermes",
+   "latin": "Ceylonitermes",
+   "zh": "锡兰白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Ceylonitermes",
+ "members": [
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Ceylonitermes escherichi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ceylonitermes-escherichi/",
+   "rank": "species",
+   "slug": "ceylonitermes-escherichi",
+   "zh": "埃舍里希锡兰白蚁"
+  },
+  {
+   "authorship": "Thakur, 1976",
+   "distribution": {
+    "en": "India, Indonesia",
+    "es": "India, Indonesia",
+    "zh": "印度、印度尼西亚"
+   },
+   "latin": "Ceylonitermes indicola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ceylonitermes-indicola/",
+   "rank": "species",
+   "slug": "ceylonitermes-indicola",
+   "zh": "印度锡兰白蚁"
+  },
+  {
+   "authorship": "Basak, Sengupta, Rajmohana & Baraik, 2020",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Ceylonitermes nivedita",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ceylonitermes-nivedita/",
+   "rank": "species",
+   "slug": "ceylonitermes-nivedita",
+   "zh": "尼韦迪塔锡兰白蚁"
+  },
+  {
+   "authorship": "Ipe & Mathew, 2019",
+   "distribution": {
+    "en": "Sri Lanka, India",
+    "es": "Sri Lanka, India",
+    "zh": "斯里兰卡、印度"
+   },
+   "latin": "Ceylonitermes paulosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ceylonitermes-paulosus/",
+   "rank": "species",
+   "slug": "ceylonitermes-paulosus",
+   "zh": "保洛斯锡兰白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ceylonitermes/",
+ "slug": "ceylonitermes",
+ "version": "2026.11.21",
+ "zh": "锡兰白蚁属"
+}

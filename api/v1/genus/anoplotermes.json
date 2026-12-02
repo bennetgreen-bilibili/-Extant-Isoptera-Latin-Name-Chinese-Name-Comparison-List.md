@@ -1,0 +1,336 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/anoplotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "anoplotermes",
+   "latin": "Anoplotermes",
+   "zh": "解甲白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 23,
+  "subspecies": 0
+ },
+ "latin": "Anoplotermes",
+ "members": [
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Brazil, Argentina, Colombia, Paraguay, Peru",
+    "es": "Brasil, Argentina, Colombia, Paraguay, Perú",
+    "zh": "巴西、阿根廷、哥伦比亚、巴拉圭、秘鲁"
+   },
+   "latin": "Anoplotermes ater",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-ater/",
+   "rank": "species",
+   "slug": "anoplotermes-ater",
+   "zh": "暗黑解甲白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 2006",
+   "distribution": {
+    "en": "Bahamas",
+    "es": "Bahamas",
+    "zh": "巴哈马"
+   },
+   "latin": "Anoplotermes bahamensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-bahamensis/",
+   "rank": "species",
+   "slug": "anoplotermes-bahamensis",
+   "zh": "巴哈马解甲白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Guiana Shield, Amazon region, Trinidad and Tobago",
+    "es": "Brasil, escudo guayanés, región amazónica, Trinidad y Tobago",
+    "zh": "巴西、圭亚那地盾、亚马孙地区、特立尼达和多巴哥"
+   },
+   "latin": "Anoplotermes banksi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-banksi/",
+   "rank": "species",
+   "slug": "anoplotermes-banksi",
+   "zh": "班克斯解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Anoplotermes bolivianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-bolivianus/",
+   "rank": "species",
+   "slug": "anoplotermes-bolivianus",
+   "zh": "玻利维亚解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1955",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Anoplotermes brucei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-brucei/",
+   "rank": "species",
+   "slug": "anoplotermes-brucei",
+   "zh": "布鲁斯解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Guiana Shield, Amazon region",
+    "es": "escudo guayanés, región amazónica",
+    "zh": "圭亚那地盾、亚马孙地区"
+   },
+   "latin": "Anoplotermes distans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-distans/",
+   "rank": "species",
+   "slug": "anoplotermes-distans",
+   "zh": "遥远解甲白蚁"
+  },
+  {
+   "authorship": "Hagen, 1860",
+   "distribution": {
+    "en": "Brazil, Mexico, United States",
+    "es": "Brasil, México, Estados Unidos",
+    "zh": "巴西、墨西哥、美国"
+   },
+   "latin": "Anoplotermes fumosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-fumosus/",
+   "rank": "species",
+   "slug": "anoplotermes-fumosus",
+   "zh": "烟色解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1922",
+   "distribution": {
+    "en": "French Guiana, Panama",
+    "es": "Guayana Francesa, Panamá",
+    "zh": "法属圭亚那、巴拿马"
+   },
+   "latin": "Anoplotermes gracilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-gracilis/",
+   "rank": "species",
+   "slug": "anoplotermes-gracilis",
+   "zh": "细瘦解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Anoplotermes grandifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-grandifrons/",
+   "rank": "species",
+   "slug": "anoplotermes-grandifrons",
+   "zh": "大囟解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "Honduras",
+    "es": "Honduras",
+    "zh": "洪都拉斯"
+   },
+   "latin": "Anoplotermes hondurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-hondurensis/",
+   "rank": "species",
+   "slug": "anoplotermes-hondurensis",
+   "zh": "洪都拉斯解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia, Brazil",
+    "es": "Bolivia, Brasil",
+    "zh": "玻利维亚、巴西"
+   },
+   "latin": "Anoplotermes howardi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-howardi/",
+   "rank": "species",
+   "slug": "anoplotermes-howardi",
+   "zh": "霍华德解甲白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 2006",
+   "distribution": {
+    "en": "Bahamas",
+    "es": "Bahamas",
+    "zh": "巴哈马"
+   },
+   "latin": "Anoplotermes inopinatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-inopinatus/",
+   "rank": "species",
+   "slug": "anoplotermes-inopinatus",
+   "zh": "意外解甲白蚁"
+  },
+  {
+   "authorship": "Bourguignon & Roisin, 2010",
+   "distribution": {
+    "en": "Brazil, Guiana Shield, Amazon region, Central America and Caribbean",
+    "es": "Brasil, escudo guayanés, región amazónica, Centroamérica y el Caribe",
+    "zh": "巴西、圭亚那地盾、亚马孙地区、中美洲及加勒比"
+   },
+   "latin": "Anoplotermes janus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-janus/",
+   "rank": "species",
+   "slug": "anoplotermes-janus",
+   "zh": "门神解甲白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Amazon region, southeastern South America, Central America and Caribbean",
+    "es": "Brasil, región amazónica, Sudamérica sudoriental, Centroamérica y el Caribe",
+    "zh": "巴西、亚马孙地区、南美东南部、中美洲及加勒比"
+   },
+   "latin": "Anoplotermes meridianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-meridianus/",
+   "rank": "species",
+   "slug": "anoplotermes-meridianus",
+   "zh": "南方解甲白蚁"
+  },
+  {
+   "authorship": "Müller, 1873",
+   "distribution": {
+    "en": "Brazil, Amazon region",
+    "es": "Brasil, región amazónica",
+    "zh": "巴西、亚马孙地区"
+   },
+   "latin": "Anoplotermes pacificus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-pacificus/",
+   "rank": "species",
+   "slug": "anoplotermes-pacificus",
+   "zh": "太平洋解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1923",
+   "distribution": {
+    "en": "Brazil, Guiana Shield, Amazon region, Central America and Caribbean",
+    "es": "Brasil, escudo guayanés, región amazónica, Centroamérica y el Caribe",
+    "zh": "巴西、圭亚那地盾、亚马孙地区、中美洲及加勒比"
+   },
+   "latin": "Anoplotermes parvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-parvus/",
+   "rank": "species",
+   "slug": "anoplotermes-parvus",
+   "zh": "小解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Anoplotermes punctatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-punctatus/",
+   "rank": "species",
+   "slug": "anoplotermes-punctatus",
+   "zh": "具点解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "zh": "哥斯达黎加"
+   },
+   "latin": "Anoplotermes pyriformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-pyriformis/",
+   "rank": "species",
+   "slug": "anoplotermes-pyriformis",
+   "zh": "梨形解甲白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Anoplotermes rotundus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-rotundus/",
+   "rank": "species",
+   "slug": "anoplotermes-rotundus",
+   "zh": "球形解甲白蚁"
+  },
+  {
+   "authorship": "Banks, 1919",
+   "distribution": {
+    "en": "Cuba",
+    "es": "Cuba",
+    "zh": "古巴"
+   },
+   "latin": "Anoplotermes schwarzi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-schwarzi/",
+   "rank": "species",
+   "slug": "anoplotermes-schwarzi",
+   "zh": "施瓦茨解甲白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Guyana, Venezuela",
+    "es": "Guyana, Venezuela",
+    "zh": "圭亚那、委内瑞拉"
+   },
+   "latin": "Anoplotermes subterraneus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-subterraneus/",
+   "rank": "species",
+   "slug": "anoplotermes-subterraneus",
+   "zh": "地下解甲白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, Carrijo & Castro, 2023",
+   "distribution": {
+    "en": "Ecuador, Brazil, French Guiana, Peru",
+    "es": "Ecuador, Brasil, Guayana Francesa, Perú",
+    "zh": "厄瓜多尔、巴西、法属圭亚那、秘鲁"
+   },
+   "latin": "Anoplotermes susanae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-susanae/",
+   "rank": "species",
+   "slug": "anoplotermes-susanae",
+   "zh": "苏珊解甲白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Brazil, Argentina, Venezuela",
+    "es": "Brasil, Argentina, Venezuela",
+    "zh": "巴西、阿根廷、委内瑞拉"
+   },
+   "latin": "Anoplotermes tenebrosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-tenebrosus/",
+   "rank": "species",
+   "slug": "anoplotermes-tenebrosus",
+   "zh": "黑暗解甲白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/anoplotermes/",
+ "slug": "anoplotermes",
+ "version": "2026.11.21",
+ "zh": "解甲白蚁属"
+}

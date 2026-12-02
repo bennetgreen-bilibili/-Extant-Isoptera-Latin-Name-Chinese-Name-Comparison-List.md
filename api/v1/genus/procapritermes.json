@@ -1,0 +1,206 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/procapritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "procapritermes",
+   "latin": "Procapritermes",
+   "zh": "前扭白蚁属"
+  },
+  "subfamily": {
+   "id": "mirocapritermitinae",
+   "latin": "Mirocapritermitinae",
+   "zh": "瘤白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 13,
+  "subspecies": 0
+ },
+ "latin": "Procapritermes",
+ "members": [
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Procapritermes atypus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-atypus/",
+   "rank": "species",
+   "slug": "procapritermes-atypus",
+   "zh": "地蛛前扭白蚁"
+  },
+  {
+   "authorship": "Chhotani & Ferry, 1995",
+   "distribution": {
+    "en": "India, Kerala",
+    "es": "India, Kerala",
+    "zh": "印度喀拉拉"
+   },
+   "latin": "Procapritermes dakshinae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-dakshinae/",
+   "rank": "species",
+   "slug": "procapritermes-dakshinae",
+   "zh": "戴克夏娜前扭白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh, India",
+    "es": "Bangladés, India",
+    "zh": "孟加拉国、印度"
+   },
+   "latin": "Procapritermes holmgreni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-holmgreni/",
+   "rank": "species",
+   "slug": "procapritermes-holmgreni",
+   "zh": "霍姆格伦前扭白蚁"
+  },
+  {
+   "authorship": "Yu & Ping, 1966",
+   "distribution": {
+    "en": "Guangxi, Yunnan (Yingjiang 870 m), Hainan (Qiongzhong Limuling 350 m, Wuzhi Mountain 700 m), China",
+    "es": "Guangxi, Yunnan (Yingjiang 870 m), Hainan (Qiongzhong Limuling 350 m, Wuzhi Mountain 700 m), China",
+    "zh": "广西、云南（盈江870 m）、海南（琼中黎母岭350 m、五指山700 m）、中国"
+   },
+   "latin": "Procapritermes huananensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-huananensis/",
+   "rank": "species",
+   "slug": "procapritermes-huananensis",
+   "zh": "华南前扭白蚁"
+  },
+  {
+   "authorship": "Chhotani & Ferry, 1995",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Procapritermes keralai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-keralai/",
+   "rank": "species",
+   "slug": "procapritermes-keralai",
+   "zh": "喀拉拉前扭白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Procapritermes longignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-longignathus/",
+   "rank": "species",
+   "slug": "procapritermes-longignathus",
+   "zh": "长颚前扭白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Procapritermes martyni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-martyni/",
+   "rank": "species",
+   "slug": "procapritermes-martyni",
+   "zh": "马丁前扭白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Yunnan (Jinping Mengla 580 m), Indonesia, Malaysia",
+    "es": "Yunnan (Jinping Mengla 580 m), Indonesia, Malasia",
+    "zh": "云南（金平猛喇580 m）、印度尼西亚、马来西亚"
+   },
+   "latin": "Procapritermes minutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-minutus/",
+   "rank": "species",
+   "slug": "procapritermes-minutus",
+   "zh": "小前扭白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Procapritermes neosetiger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-neosetiger/",
+   "rank": "species",
+   "slug": "procapritermes-neosetiger",
+   "zh": "新具毛前扭白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Thailand",
+    "es": "Indonesia, Malasia, Tailandia",
+    "zh": "印度尼西亚、马来西亚、泰国"
+   },
+   "latin": "Procapritermes prosetiger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-prosetiger/",
+   "rank": "species",
+   "slug": "procapritermes-prosetiger",
+   "zh": "似具毛前扭白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Procapritermes sandakanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-sandakanensis/",
+   "rank": "species",
+   "slug": "procapritermes-sandakanensis",
+   "zh": "山打根前扭白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia, Indonesia",
+    "es": "Malasia, Indonesia",
+    "zh": "马来西亚、印度尼西亚"
+   },
+   "latin": "Procapritermes setiger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-setiger/",
+   "rank": "species",
+   "slug": "procapritermes-setiger",
+   "zh": "具毛前扭白蚁"
+  },
+  {
+   "authorship": "Yang, Zhu & Huang, 1995",
+   "distribution": {
+    "en": "Yunnan (Longchuan890 m), China",
+    "es": "Yunnan (Longchuan890 m), China",
+    "zh": "云南（陇川890 m）、中国"
+   },
+   "latin": "Procapritermes zhangfengensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-zhangfengensis/",
+   "rank": "species",
+   "slug": "procapritermes-zhangfengensis",
+   "zh": "章凤前扭白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/procapritermes/",
+ "slug": "procapritermes",
+ "version": "2026.11.21",
+ "zh": "前扭白蚁属"
+}

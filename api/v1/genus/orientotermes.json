@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/orientotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "orientotermes",
+   "latin": "Orientotermes",
+   "zh": "东方白蚁属"
+  },
+  "subfamily": {
+   "id": "protohamitermitinae",
+   "latin": "Protohamitermitinae",
+   "zh": "始钩白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Orientotermes",
+ "members": [
+  {
+   "authorship": "Ahmad, 1976",
+   "distribution": {
+    "en": "Brunei, Malaysia",
+    "es": "Brunéi, Malasia",
+    "zh": "文莱、马来西亚"
+   },
+   "latin": "Orientotermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orientotermes-emersoni/",
+   "rank": "species",
+   "slug": "orientotermes-emersoni",
+   "zh": "埃默森东方白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/orientotermes/",
+ "slug": "orientotermes",
+ "version": "2026.11.21",
+ "zh": "东方白蚁属"
+}

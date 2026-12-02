@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/paracurvitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "paracurvitermes",
+   "latin": "Paracurvitermes",
+   "zh": "近曲白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Paracurvitermes",
+ "members": [
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Brazil, Bolivia",
+    "es": "Brasil, Bolivia",
+    "zh": "巴西、玻利维亚"
+   },
+   "latin": "Paracurvitermes manni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/paracurvitermes-manni/",
+   "rank": "species",
+   "slug": "paracurvitermes-manni",
+   "zh": "曼近曲白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/paracurvitermes/",
+ "slug": "paracurvitermes",
+ "version": "2026.11.21",
+ "zh": "近曲白蚁属"
+}

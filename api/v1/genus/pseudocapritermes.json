@@ -1,0 +1,284 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/pseudocapritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "pseudocapritermes",
+   "latin": "Pseudocapritermes",
+   "zh": "伪扭白蚁属"
+  },
+  "subfamily": {
+   "id": "mirocapritermitinae",
+   "latin": "Mirocapritermitinae",
+   "zh": "瘤白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 19,
+  "subspecies": 0
+ },
+ "latin": "Pseudocapritermes",
+ "members": [
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Pseudocapritermes angustignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-angustignathus/",
+   "rank": "species",
+   "slug": "pseudocapritermes-angustignathus",
+   "zh": "细颚伪扭白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1977",
+   "distribution": {
+    "en": "Bhutan",
+    "es": "Bután",
+    "zh": "不丹"
+   },
+   "latin": "Pseudocapritermes bhutanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-bhutanensis/",
+   "rank": "species",
+   "slug": "pseudocapritermes-bhutanensis",
+   "zh": "不丹伪扭白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Pseudocapritermes fletcheri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-fletcheri/",
+   "rank": "species",
+   "slug": "pseudocapritermes-fletcheri",
+   "zh": "弗莱彻伪扭白蚁"
+  },
+  {
+   "authorship": "Yang, Zhu & Huang, 1992",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Pseudocapritermes jiangchengensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-jiangchengensis/",
+   "rank": "species",
+   "slug": "pseudocapritermes-jiangchengensis",
+   "zh": "江城伪扭白蚁"
+  },
+  {
+   "authorship": "Bose, 1997",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Pseudocapritermes karticki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-karticki/",
+   "rank": "species",
+   "slug": "pseudocapritermes-karticki",
+   "zh": "卡蒂克伪扭白蚁"
+  },
+  {
+   "authorship": "Akhtar & Afzal, 1989",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Pseudocapritermes kemneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-kemneri/",
+   "rank": "species",
+   "slug": "pseudocapritermes-kemneri",
+   "zh": "凯姆勒伪扭白蚁"
+  },
+  {
+   "authorship": "Mathew, 2020",
+   "distribution": {
+    "en": "India, Indonesia",
+    "es": "India, Indonesia",
+    "zh": "印度、印度尼西亚"
+   },
+   "latin": "Pseudocapritermes kunjepu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-kunjepu/",
+   "rank": "species",
+   "slug": "pseudocapritermes-kunjepu",
+   "zh": "昆杰普伪扭白蚁"
+  },
+  {
+   "authorship": "Akhtar & Afzal, 1989",
+   "distribution": {
+    "en": "Pakistan, Malaysia",
+    "es": "Pakistán, Malasia",
+    "zh": "巴基斯坦、马来西亚"
+   },
+   "latin": "Pseudocapritermes megacephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-megacephalus/",
+   "rank": "species",
+   "slug": "pseudocapritermes-megacephalus",
+   "zh": "大头伪扭白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "Yunnan (Jinping Mengla580 m), China",
+    "es": "Yunnan (Jinping Mengla580 m), China",
+    "zh": "云南（金平猛喇580 m）、中国"
+   },
+   "latin": "Pseudocapritermes minutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-minutus/",
+   "rank": "species",
+   "slug": "pseudocapritermes-minutus",
+   "zh": "小伪扭白蚁"
+  },
+  {
+   "authorship": "Rituparna, Baraik & Rajmohana, 2026",
+   "distribution": {
+    "en": "India (West Bengal)",
+    "es": "India (Bengala Occidental)",
+    "zh": "印度（西孟加拉）"
+   },
+   "latin": "Pseudocapritermes novus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-novus/",
+   "rank": "species",
+   "slug": "pseudocapritermes-novus",
+   "zh": "新伪扭白蚁"
+  },
+  {
+   "authorship": "Ahmad & Akhtar, 1981",
+   "distribution": {
+    "en": "Pakistan, India, Indonesia, Malaysia",
+    "es": "Pakistán, India, Indonesia, Malasia",
+    "zh": "巴基斯坦、印度、印度尼西亚、马来西亚"
+   },
+   "latin": "Pseudocapritermes orientalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-orientalis/",
+   "rank": "species",
+   "slug": "pseudocapritermes-orientalis",
+   "zh": "东方伪扭白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Indonesia, Thailand",
+    "es": "Indonesia, Tailandia",
+    "zh": "印度尼西亚、泰国"
+   },
+   "latin": "Pseudocapritermes parasilvaticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-parasilvaticus/",
+   "rank": "species",
+   "slug": "pseudocapritermes-parasilvaticus",
+   "zh": "似森林伪扭白蚁"
+  },
+  {
+   "authorship": "Yang, Zhu & Huang, 1992",
+   "distribution": {
+    "en": "Yunnan (Jianshui1450 m), China",
+    "es": "Yunnan (Jianshui1450 m), China",
+    "zh": "云南（建水1450 m）、中国"
+   },
+   "latin": "Pseudocapritermes planimentus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-planimentus/",
+   "rank": "species",
+   "slug": "pseudocapritermes-planimentus",
+   "zh": "平颏伪扭白蚁"
+  },
+  {
+   "authorship": "Akhtar & Afzal, 1989",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Pseudocapritermes prosilvaticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-prosilvaticus/",
+   "rank": "species",
+   "slug": "pseudocapritermes-prosilvaticus",
+   "zh": "近森林伪扭白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "Yunnan (Jinping Mengla390 m), China",
+    "es": "Yunnan (Jinping Mengla390 m), China",
+    "zh": "云南（金平猛喇390 m）、中国"
+   },
+   "latin": "Pseudocapritermes pseudolaetus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-pseudolaetus/",
+   "rank": "species",
+   "slug": "pseudocapritermes-pseudolaetus",
+   "zh": "隆额伪扭白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Pseudocapritermes silvaticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-silvaticus/",
+   "rank": "species",
+   "slug": "pseudocapritermes-silvaticus",
+   "zh": "森林伪扭白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Pseudocapritermes sinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-sinensis/",
+   "rank": "species",
+   "slug": "pseudocapritermes-sinensis",
+   "zh": "中华伪扭白蚁"
+  },
+  {
+   "authorship": "Light, 1924",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Pseudocapritermes sowerbyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-sowerbyi/",
+   "rank": "species",
+   "slug": "pseudocapritermes-sowerbyi",
+   "zh": "圆囟伪扭白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "India, Bhutan",
+    "es": "India, Bután",
+    "zh": "印度、不丹"
+   },
+   "latin": "Pseudocapritermes tikadari",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-tikadari/",
+   "rank": "species",
+   "slug": "pseudocapritermes-tikadari",
+   "zh": "铁卡达伪扭白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/pseudocapritermes/",
+ "slug": "pseudocapritermes",
+ "version": "2026.11.21",
+ "zh": "伪扭白蚁属"
+}

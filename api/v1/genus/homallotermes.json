@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/homallotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "homallotermes",
+   "latin": "Homallotermes",
+   "zh": "平白蚁属"
+  },
+  "subfamily": {
+   "id": "mirocapritermitinae",
+   "latin": "Mirocapritermitinae",
+   "zh": "瘤白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Homallotermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1972",
+   "distribution": {
+    "en": "Brunei, Indonesia, Malaysia",
+    "es": "Brunéi, Indonesia, Malasia",
+    "zh": "文莱、印度尼西亚、马来西亚"
+   },
+   "latin": "Homallotermes eleanorae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/homallotermes-eleanorae/",
+   "rank": "species",
+   "slug": "homallotermes-eleanorae",
+   "zh": "埃莉诺平白蚁"
+  },
+  {
+   "authorship": "Krishna, 1972",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Homallotermes exiguus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/homallotermes-exiguus/",
+   "rank": "species",
+   "slug": "homallotermes-exiguus",
+   "zh": "微小平白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Homallotermes foraminifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/homallotermes-foraminifer/",
+   "rank": "species",
+   "slug": "homallotermes-foraminifer",
+   "zh": "具孔平白蚁"
+  },
+  {
+   "authorship": "Mathur & Thapa, 1962",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Homallotermes pilosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/homallotermes-pilosus/",
+   "rank": "species",
+   "slug": "homallotermes-pilosus",
+   "zh": "多毛平白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/homallotermes/",
+ "slug": "homallotermes",
+ "version": "2026.11.21",
+ "zh": "平白蚁属"
+}

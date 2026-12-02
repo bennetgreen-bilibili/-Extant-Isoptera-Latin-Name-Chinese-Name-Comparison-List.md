@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/synacanthotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "synacanthotermes",
+   "latin": "Synacanthotermes",
+   "zh": "聚刺白蚁属"
+  },
+  "subfamily": {
+   "id": "macrotermitinae",
+   "latin": "Macrotermitinae",
+   "zh": "大白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Synacanthotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "Central Africa, Cameroon, Central African Republic, Democratic Republic of the Congo",
+    "es": "África central, Camerún, República Centroafricana, República Democrática del Congo",
+    "zh": "中非、喀麦隆、中非共和国、刚果民主共和国"
+   },
+   "latin": "Synacanthotermes heterodon",
+   "pageUrl": "https://termite-extant-isoptera.org/species/synacanthotermes-heterodon/",
+   "rank": "species",
+   "slug": "synacanthotermes-heterodon",
+   "zh": "异齿聚刺白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo, Malawi, Zambia",
+    "es": "Angola, República Democrática del Congo, Malaui, Zambia",
+    "zh": "安哥拉、刚果民主共和国、马拉维、赞比亚"
+   },
+   "latin": "Synacanthotermes trilobatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/synacanthotermes-trilobatus/",
+   "rank": "species",
+   "slug": "synacanthotermes-trilobatus",
+   "zh": "三裂聚刺白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1915",
+   "distribution": {
+    "en": "East Africa, Tanzania, Ethiopia, Kenya",
+    "es": "África oriental, Tanzania, Etiopía, Kenia",
+    "zh": "东非、坦桑尼亚、埃塞俄比亚、肯尼亚"
+   },
+   "latin": "Synacanthotermes zanzibarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/synacanthotermes-zanzibarensis/",
+   "rank": "species",
+   "slug": "synacanthotermes-zanzibarensis",
+   "zh": "桑给巴尔聚刺白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/synacanthotermes/",
+ "slug": "synacanthotermes",
+ "version": "2026.11.21",
+ "zh": "聚刺白蚁属"
+}

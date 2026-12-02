@@ -1,0 +1,349 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/drepanotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "drepanotermes",
+   "latin": "Drepanotermes",
+   "zh": "镰白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 24,
+  "subspecies": 0
+ },
+ "latin": "Drepanotermes",
+ "members": [
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes acicularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-acicularis/",
+   "rank": "species",
+   "slug": "drepanotermes-acicularis",
+   "zh": "细长镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes barretti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-barretti/",
+   "rank": "species",
+   "slug": "drepanotermes-barretti",
+   "zh": "巴雷特镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes basidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-basidens/",
+   "rank": "species",
+   "slug": "drepanotermes-basidens",
+   "zh": "基齿镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes bellator",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-bellator/",
+   "rank": "species",
+   "slug": "drepanotermes-bellator",
+   "zh": "勇士镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes brevis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-brevis/",
+   "rank": "species",
+   "slug": "drepanotermes-brevis",
+   "zh": "短小镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes calabyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-calabyi/",
+   "rank": "species",
+   "slug": "drepanotermes-calabyi",
+   "zh": "卡拉比镰白蚁"
+  },
+  {
+   "authorship": "Hill, 1935",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes clarki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-clarki/",
+   "rank": "species",
+   "slug": "drepanotermes-clarki",
+   "zh": "克拉克镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes columellaris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-columellaris/",
+   "rank": "species",
+   "slug": "drepanotermes-columellaris",
+   "zh": "小柱镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes corax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-corax/",
+   "rank": "species",
+   "slug": "drepanotermes-corax",
+   "zh": "乌黑镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes crassidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-crassidens/",
+   "rank": "species",
+   "slug": "drepanotermes-crassidens",
+   "zh": "厚齿镰白蚁"
+  },
+  {
+   "authorship": "Hill, 1922",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes daliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-daliensis/",
+   "rank": "species",
+   "slug": "drepanotermes-daliensis",
+   "zh": "戴利镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes dibolia",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-dibolia/",
+   "rank": "species",
+   "slug": "drepanotermes-dibolia",
+   "zh": "狄波拉镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes diversicolor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-diversicolor/",
+   "rank": "species",
+   "slug": "drepanotermes-diversicolor",
+   "zh": "多色镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes gayi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-gayi/",
+   "rank": "species",
+   "slug": "drepanotermes-gayi",
+   "zh": "盖伊镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes hamulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-hamulus/",
+   "rank": "species",
+   "slug": "drepanotermes-hamulus",
+   "zh": "小钩镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes hilli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-hilli/",
+   "rank": "species",
+   "slug": "drepanotermes-hilli",
+   "zh": "希尔镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes invasor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-invasor/",
+   "rank": "species",
+   "slug": "drepanotermes-invasor",
+   "zh": "入侵镰白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes magnificus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-magnificus/",
+   "rank": "species",
+   "slug": "drepanotermes-magnificus",
+   "zh": "巨大镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes paradoxus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-paradoxus/",
+   "rank": "species",
+   "slug": "drepanotermes-paradoxus",
+   "zh": "奇异镰白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes perniger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-perniger/",
+   "rank": "species",
+   "slug": "drepanotermes-perniger",
+   "zh": "全黑镰白蚁"
+  },
+  {
+   "authorship": "Watson & Perry, 1981",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes phoenix",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-phoenix/",
+   "rank": "species",
+   "slug": "drepanotermes-phoenix",
+   "zh": "凤凰镰白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes rubriceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-rubriceps/",
+   "rank": "species",
+   "slug": "drepanotermes-rubriceps",
+   "zh": "红头镰白蚁"
+  },
+  {
+   "authorship": "Hill, 1922",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes septentrionalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-septentrionalis/",
+   "rank": "species",
+   "slug": "drepanotermes-septentrionalis",
+   "zh": "北方镰白蚁"
+  },
+  {
+   "authorship": "Hill, 1929",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Drepanotermes tamminensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-tamminensis/",
+   "rank": "species",
+   "slug": "drepanotermes-tamminensis",
+   "zh": "塔明镰白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/drepanotermes/",
+ "slug": "drepanotermes",
+ "version": "2026.11.21",
+ "zh": "镰白蚁属"
+}

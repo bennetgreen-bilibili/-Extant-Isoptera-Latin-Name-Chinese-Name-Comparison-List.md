@@ -1,0 +1,154 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/lepidotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "lepidotermes",
+   "latin": "Lepidotermes",
+   "zh": "鳞白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 9,
+  "subspecies": 0
+ },
+ "latin": "Lepidotermes",
+ "members": [
+  {
+   "authorship": "Uys, 1994",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Lepidotermes amydrus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-amydrus/",
+   "rank": "species",
+   "slug": "lepidotermes-amydrus",
+   "zh": "幽暗鳞白蚁"
+  },
+  {
+   "authorship": "Williams, 1954",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Lepidotermes goliathi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-goliathi/",
+   "rank": "species",
+   "slug": "lepidotermes-goliathi",
+   "zh": "戈利亚特鳞白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Lepidotermes lounsburyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-lounsburyi/",
+   "rank": "species",
+   "slug": "lepidotermes-lounsburyi",
+   "zh": "劳恩斯伯里鳞白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Lepidotermes mtwalumi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-mtwalumi/",
+   "rank": "species",
+   "slug": "lepidotermes-mtwalumi",
+   "zh": "姆图瓦卢米鳞白蚁"
+  },
+  {
+   "authorship": "Williams, 1954",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Lepidotermes planifacies",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-planifacies/",
+   "rank": "species",
+   "slug": "lepidotermes-planifacies",
+   "zh": "扁形鳞白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1914",
+   "distribution": {
+    "en": "southern Africa, Pretoria, South Africa",
+    "es": "África austral, Pretoria, Sudáfrica",
+    "zh": "非洲南部、南非比勒陀利亚"
+   },
+   "latin": "Lepidotermes pretoriensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-pretoriensis/",
+   "rank": "species",
+   "slug": "lepidotermes-pretoriensis",
+   "zh": "比勒陀利亚鳞白蚁"
+  },
+  {
+   "authorship": "Uys, 1994",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Lepidotermes scalenus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-scalenus/",
+   "rank": "species",
+   "slug": "lepidotermes-scalenus",
+   "zh": "斜角肌鳞白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Lepidotermes simplex",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-simplex/",
+   "rank": "species",
+   "slug": "lepidotermes-simplex",
+   "zh": "简单鳞白蚁"
+  },
+  {
+   "authorship": "Uys, 1994",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Lepidotermes vastus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-vastus/",
+   "rank": "species",
+   "slug": "lepidotermes-vastus",
+   "zh": "空闲鳞白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/lepidotermes/",
+ "slug": "lepidotermes",
+ "version": "2026.11.21",
+ "zh": "鳞白蚁属"
+}

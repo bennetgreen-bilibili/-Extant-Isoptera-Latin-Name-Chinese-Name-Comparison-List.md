@@ -1,0 +1,115 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/angularitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "angularitermes",
+   "latin": "Angularitermes",
+   "zh": "棱角白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 6,
+  "subspecies": 0
+ },
+ "latin": "Angularitermes",
+ "members": [
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil, French Guiana, Ecuador",
+    "es": "Brasil, Guayana Francesa, Ecuador",
+    "zh": "巴西、法属圭亚那、厄瓜多尔"
+   },
+   "latin": "Angularitermes clypeatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/angularitermes-clypeatus/",
+   "rank": "species",
+   "slug": "angularitermes-clypeatus",
+   "zh": "大唇棱角白蚁"
+  },
+  {
+   "authorship": "Carrijo, Rocha, Cuezzo & Cancello, 2011",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Angularitermes coninasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/angularitermes-coninasus/",
+   "rank": "species",
+   "slug": "angularitermes-coninasus",
+   "zh": "锥鼻棱角白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia, Guyana, Trinidad and Tobago",
+    "es": "Brasil, Guayana Francesa, Colombia, Guyana, Trinidad y Tobago",
+    "zh": "巴西、法属圭亚那、哥伦比亚、圭亚那、特立尼达和多巴哥"
+   },
+   "latin": "Angularitermes nasutissimus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/angularitermes-nasutissimus/",
+   "rank": "species",
+   "slug": "angularitermes-nasutissimus",
+   "zh": "巨鼻棱角白蚁"
+  },
+  {
+   "authorship": "Araujo, 1970",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Angularitermes orestes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/angularitermes-orestes/",
+   "rank": "species",
+   "slug": "angularitermes-orestes",
+   "zh": "俄瑞斯忒斯棱角白蚁"
+  },
+  {
+   "authorship": "Cancello & Brandão, 1996",
+   "distribution": {
+    "en": "Brazil, Peru",
+    "es": "Brasil, Perú",
+    "zh": "巴西、秘鲁"
+   },
+   "latin": "Angularitermes pinocchio",
+   "pageUrl": "https://termite-extant-isoptera.org/species/angularitermes-pinocchio/",
+   "rank": "species",
+   "slug": "angularitermes-pinocchio",
+   "zh": "松果棱角白蚁"
+  },
+  {
+   "authorship": "Cancello & Brandão, 1996",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Angularitermes tiguassu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/angularitermes-tiguassu/",
+   "rank": "species",
+   "slug": "angularitermes-tiguassu",
+   "zh": "毛鼻棱角白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/angularitermes/",
+ "slug": "angularitermes",
+ "version": "2026.11.21",
+ "zh": "棱角白蚁属"
+}

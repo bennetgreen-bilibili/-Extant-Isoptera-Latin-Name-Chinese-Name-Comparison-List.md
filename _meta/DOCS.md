@@ -28,6 +28,7 @@
 | `_tools/物种介绍选题清单.md` | 按真实搜索需求排的选题清单 |
 | `_tools/新文章模板.md` | 博客文章 front matter 模板（博客 2026-11-26 起封存，见 `_pending_pages/blog/README.md`） |
 | `_tools/manual_fulltext.md` | 待人工获取全文清单（自动生成，勿手改） |
+| `_reports/site-byok-rag-plan.md` | 站内 BYOK 问答（RAG）升级方案：现状盘点、改动清单、待决取舍 |
 | `_reports/library-reading/SOP.md` | 文库阅读与摘录的工作流 |
 | `_reports/library-reading/taxonomy-crosswalk.md` | 分类变更对照表（可读版） |
 | `_reports/library-reading/book-outlines/README.md` | 各书的章节大纲 |

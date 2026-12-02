@@ -1,0 +1,206 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/apicotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "apicotermes",
+   "latin": "Apicotermes",
+   "zh": "尖白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 13,
+  "subspecies": 0
+ },
+ "latin": "Apicotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo",
+    "es": "Angola, República Democrática del Congo",
+    "zh": "安哥拉、刚果民主共和国"
+   },
+   "latin": "Apicotermes angustatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-angustatus/",
+   "rank": "species",
+   "slug": "apicotermes-angustatus",
+   "zh": "狭窄尖白蚁"
+  },
+  {
+   "authorship": "Grassé & Noirot, 1955",
+   "distribution": {
+    "en": "Central African Republic, Congo Basin, Nigeria",
+    "es": "República Centroafricana, cuenca del Congo, Nigeria",
+    "zh": "中非、刚果盆地、尼日利亚"
+   },
+   "latin": "Apicotermes arquieri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-arquieri/",
+   "rank": "species",
+   "slug": "apicotermes-arquieri",
+   "zh": "阿奎尔尖白蚁"
+  },
+  {
+   "authorship": "Emerson, 1953",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Apicotermes desneuxi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-desneuxi/",
+   "rank": "species",
+   "slug": "apicotermes-desneuxi",
+   "zh": "德纳尖白蚁"
+  },
+  {
+   "authorship": "Bouillon, 1966",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo",
+    "es": "Angola, República Democrática del Congo",
+    "zh": "安哥拉、刚果民主共和国"
+   },
+   "latin": "Apicotermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-emersoni/",
+   "rank": "species",
+   "slug": "apicotermes-emersoni",
+   "zh": "埃默森尖白蚁"
+  },
+  {
+   "authorship": "Bouillon, 1966",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo",
+    "es": "Angola, República Democrática del Congo",
+    "zh": "安哥拉、刚果民主共和国"
+   },
+   "latin": "Apicotermes goesswaldi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-goesswaldi/",
+   "rank": "species",
+   "slug": "apicotermes-goesswaldi",
+   "zh": "格斯瓦尔德尖白蚁"
+  },
+  {
+   "authorship": "Emerson, 1956",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo",
+    "es": "Angola, República Democrática del Congo",
+    "zh": "安哥拉、刚果民主共和国"
+   },
+   "latin": "Apicotermes gurgulifex",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-gurgulifex/",
+   "rank": "species",
+   "slug": "apicotermes-gurgulifex",
+   "zh": "喉头尖白蚁"
+  },
+  {
+   "authorship": "Emerson, 1956",
+   "distribution": {
+    "en": "Malawi, Tanzania",
+    "es": "Malaui, Tanzania",
+    "zh": "马拉维、坦桑尼亚"
+   },
+   "latin": "Apicotermes holmgreni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-holmgreni/",
+   "rank": "species",
+   "slug": "apicotermes-holmgreni",
+   "zh": "霍姆格伦尖白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Apicotermes kisantuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-kisantuensis/",
+   "rank": "species",
+   "slug": "apicotermes-kisantuensis",
+   "zh": "基桑图尖白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Angola, Congo, Democratic Republic of the Congo, Tanzania",
+    "es": "Angola, Congo, República Democrática del Congo, Tanzania",
+    "zh": "安哥拉、刚果、刚果民主共和国、坦桑尼亚"
+   },
+   "latin": "Apicotermes lamani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-lamani/",
+   "rank": "species",
+   "slug": "apicotermes-lamani",
+   "zh": "拉曼尖白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Guinea, Nigeria",
+    "es": "Guinea, Nigeria",
+    "zh": "几内亚、尼日利亚"
+   },
+   "latin": "Apicotermes occultus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-occultus/",
+   "rank": "species",
+   "slug": "apicotermes-occultus",
+   "zh": "隐蔽尖白蚁"
+  },
+  {
+   "authorship": "Emerson, 1953",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Apicotermes porifex",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-porifex/",
+   "rank": "species",
+   "slug": "apicotermes-porifex",
+   "zh": "具孔尖白蚁"
+  },
+  {
+   "authorship": "Emerson, 1956",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo",
+    "es": "Angola, República Democrática del Congo",
+    "zh": "安哥拉、刚果民主共和国"
+   },
+   "latin": "Apicotermes rimulifex",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-rimulifex/",
+   "rank": "species",
+   "slug": "apicotermes-rimulifex",
+   "zh": "裂缝尖白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "Mozambique, South Africa, Tanzania, Zimbabwe",
+    "es": "Mozambique, Sudáfrica, Tanzania, Zimbabue",
+    "zh": "莫桑比克、南非、坦桑尼亚、津巴布韦"
+   },
+   "latin": "Apicotermes tragardhi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-tragardhi/",
+   "rank": "species",
+   "slug": "apicotermes-tragardhi",
+   "zh": "特雷高尖白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/apicotermes/",
+ "slug": "apicotermes",
+ "version": "2026.11.21",
+ "zh": "尖白蚁属"
+}

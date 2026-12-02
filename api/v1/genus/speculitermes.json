@@ -1,0 +1,206 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/speculitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "speculitermes",
+   "latin": "Speculitermes",
+   "zh": "稀白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 13,
+  "subspecies": 0
+ },
+ "latin": "Speculitermes",
+ "members": [
+  {
+   "authorship": "He, 1985",
+   "distribution": {
+    "en": "South Asia, India, China",
+    "es": "Asia meridional, India, China",
+    "zh": "南亚、印度、中国"
+   },
+   "latin": "Speculitermes angustigulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-angustigulus/",
+   "rank": "species",
+   "slug": "speculitermes-angustigulus",
+   "zh": "狭颏稀白蚁"
+  },
+  {
+   "authorship": "Chatterjee & Thapa, 1964",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Speculitermes chadaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-chadaensis/",
+   "rank": "species",
+   "slug": "speculitermes-chadaensis",
+   "zh": "查达稀白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Speculitermes cyclops",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-cyclops/",
+   "rank": "species",
+   "slug": "speculitermes-cyclops",
+   "zh": "巨人稀白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "South Asia, Deccan, India",
+    "es": "Asia meridional, Decán, India",
+    "zh": "南亚、印度德干"
+   },
+   "latin": "Speculitermes deccanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-deccanensis/",
+   "rank": "species",
+   "slug": "speculitermes-deccanensis",
+   "zh": "德干稀白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1964",
+   "distribution": {
+    "en": "South Asia, Karnataka, India",
+    "es": "Asia meridional, Karnataka, India",
+    "zh": "南亚、印度卡纳塔克"
+   },
+   "latin": "Speculitermes dharwarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-dharwarensis/",
+   "rank": "species",
+   "slug": "speculitermes-dharwarensis",
+   "zh": "塔尔瓦尔稀白蚁"
+  },
+  {
+   "authorship": "Bose, 1984",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Speculitermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-emersoni/",
+   "rank": "species",
+   "slug": "speculitermes-emersoni",
+   "zh": "埃默森稀白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1964",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Speculitermes goesswaldi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-goesswaldi/",
+   "rank": "species",
+   "slug": "speculitermes-goesswaldi",
+   "zh": "格斯瓦尔德稀白蚁"
+  },
+  {
+   "authorship": "Aiswarya & Amina, 2026",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Speculitermes latalabrum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-latalabrum/",
+   "rank": "species",
+   "slug": "speculitermes-latalabrum",
+   "zh": "宽唇稀白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "southern China, Thailand, Cambodia",
+    "es": "China meridional, Tailandia, Camboya",
+    "zh": "中国南方、泰国、柬埔寨"
+   },
+   "latin": "Speculitermes macrodentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-macrodentatus/",
+   "rank": "species",
+   "slug": "speculitermes-macrodentatus",
+   "zh": "大齿稀白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Speculitermes paivai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-paivai/",
+   "rank": "species",
+   "slug": "speculitermes-paivai",
+   "zh": "派瓦稀白蚁"
+  },
+  {
+   "authorship": "Maiti, 1983",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Speculitermes roonwali",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-roonwali/",
+   "rank": "species",
+   "slug": "speculitermes-roonwali",
+   "zh": "鲁恩沃稀白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "Sri Lanka, India",
+    "es": "Sri Lanka, India",
+    "zh": "斯里兰卡、印度"
+   },
+   "latin": "Speculitermes sinhalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-sinhalensis/",
+   "rank": "species",
+   "slug": "speculitermes-sinhalensis",
+   "zh": "僧伽罗稀白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Speculitermes triangularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/speculitermes-triangularis/",
+   "rank": "species",
+   "slug": "speculitermes-triangularis",
+   "zh": "三角稀白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/speculitermes/",
+ "slug": "speculitermes",
+ "version": "2026.11.21",
+ "zh": "稀白蚁属"
+}

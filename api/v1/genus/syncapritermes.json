@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/syncapritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "syncapritermes",
+   "latin": "Syncapritermes",
+   "zh": "聚扭白蚁属"
+  },
+  "subfamily": {
+   "id": "mirocapritermitinae",
+   "latin": "Mirocapritermitinae",
+   "zh": "瘤白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Syncapritermes",
+ "members": [
+  {
+   "authorship": "John, 1925",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Syncapritermes greeni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syncapritermes-greeni/",
+   "rank": "species",
+   "slug": "syncapritermes-greeni",
+   "zh": "格林聚扭白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/syncapritermes/",
+ "slug": "syncapritermes",
+ "version": "2026.11.21",
+ "zh": "聚扭白蚁属"
+}

@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/australitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "australitermes",
+   "latin": "Australitermes",
+   "zh": "澳大利亚白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Australitermes",
+ "members": [
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Australitermes dilucidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/australitermes-dilucidus/",
+   "rank": "species",
+   "slug": "australitermes-dilucidus",
+   "zh": "清晰澳大利亚白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Australitermes insignitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/australitermes-insignitus/",
+   "rank": "species",
+   "slug": "australitermes-insignitus",
+   "zh": "易辨澳大利亚白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Australitermes perlevis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/australitermes-perlevis/",
+   "rank": "species",
+   "slug": "australitermes-perlevis",
+   "zh": "极轻澳大利亚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/australitermes/",
+ "slug": "australitermes",
+ "version": "2026.11.21",
+ "zh": "澳大利亚白蚁属"
+}

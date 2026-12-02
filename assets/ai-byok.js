@@ -927,12 +927,13 @@
       if (!acc.trim()) acc = T.emptyReply;
       body.innerHTML = formatAnswer(acc);
       attachSources(body, passages, acc);
+      checkAnswer(body, acc, passages);
       history.push({ role: 'assistant', content: acc });
       setStatus('');
     } catch (err) {
       var msg = describeFailure(err);
       if (err && err.name === 'AbortError') {
-        if (acc) { body.innerHTML = formatAnswer(acc); attachSources(body, passages, acc); }
+        if (acc) { body.innerHTML = formatAnswer(acc); attachSources(body, passages, acc); checkAnswer(body, acc, passages); }
         else body.textContent = T.stopped;
       } else {
         body.textContent = msg;
@@ -946,6 +947,79 @@
     } finally {
       asking = false;
     }
+  }
+
+  /* ===== 答案核对（非阻断，追加在模型答案之后） ===== */
+
+  var CHECK_ITALIC = /\*([A-Z][a-z]{2,}) ([a-z]{2,})(?: [a-z]{2,})?\*/g;
+  var CHECK_PAREN = /[（(]([A-Z][a-z]{2,}) ([a-z]{2,})[）)]/g;
+  var CHECK_PAIR = /([\u4e00-\u9fff]{2,12})\s*[（(]\s*\*?([A-Z][a-z]{2,}) ([a-z]{2,})\*?\s*[）)]/g;
+
+  function uniqList(a) {
+    var seen = {}, out = [];
+    a.forEach(function (x) { if (!seen[x]) { seen[x] = 1; out.push(x); } });
+    return out;
+  }
+
+  async function validateAnswer(answer, passages) {
+    var notes = [];
+    var m;
+
+    var bad = [], seenN = {};
+    var reCite = /\[(\d{1,3})\]/g;
+    while ((m = reCite.exec(answer))) {
+      var n = parseInt(m[1], 10);
+      if (seenN[n]) continue;
+      seenN[n] = 1;
+      if (n < 1 || n > passages.length) bad.push('[' + n + ']');
+    }
+    if (bad.length) notes.push(fmt(D.checkCite, { list: bad.join(' ') }));
+
+    var cands = [];
+    CHECK_ITALIC.lastIndex = 0;
+    while ((m = CHECK_ITALIC.exec(answer))) cands.push(m[1] + ' ' + m[2]);
+    CHECK_PAREN.lastIndex = 0;
+    while ((m = CHECK_PAREN.exec(answer))) cands.push(m[1] + ' ' + m[2]);
+
+    var pairs = [];
+    CHECK_PAIR.lastIndex = 0;
+    while ((m = CHECK_PAIR.exec(answer))) pairs.push({ zh: m[1], latin: m[2] + ' ' + m[3] });
+
+    if (!cands.length && !pairs.length) return { notes: notes };
+
+    var map;
+    try { map = await namesMap(); } catch (err) { return { notes: notes }; }
+
+    var unknown = [];
+    uniqList(cands).forEach(function (name) {
+      if (!map[name.toLowerCase()]) unknown.push(name);
+    });
+    if (unknown.length) notes.push(fmt(D.checkName, { list: unknown.slice(0, 6).join('、') }));
+
+    var mism = [];
+    pairs.forEach(function (p) {
+      var byZh = map[p.zh];
+      var byLat = map[p.latin.toLowerCase()];
+      if (byZh && byZh.latin && byLat && byLat.latin &&
+          byZh.latin.toLowerCase() !== byLat.latin.toLowerCase()) {
+        mism.push(p.zh + '（' + p.latin + '）');
+      }
+    });
+    if (mism.length) notes.push(fmt(D.checkPair, { list: uniqList(mism).slice(0, 4).join('、') }));
+
+    return { notes: uniqList(notes) };
+  }
+
+  function checkAnswer(body, answer, passages) {
+    validateAnswer(answer, passages).then(function (res) {
+      if (!res || !res.notes.length) return;
+      var box = el('div', { class: 'ai-byok-verify' });
+      box.appendChild(el('div', { class: 'ai-byok-verify-h' }, D.checkTitle));
+      res.notes.forEach(function (n) {
+        box.appendChild(el('p', { class: 'ai-byok-verify-line' }, n));
+      });
+      body.appendChild(box);
+    }).catch(function () { /* 核对失败不影响答案 */ });
   }
 
   /* ===== 站内数据直答（api/v1，不经过模型） ===== */
@@ -998,8 +1072,13 @@
       globalLine: '全名录现有 {species} 种、{subspecies} 亚种，归入 {genera} 属、{families} 科（{clades} 个演化支）。',
       familyLine: '{family}：{genera} 属、{species} 种。',
       genusLine: '{genus}：{species} 种。',
+      genusFilter: '已按分布筛选：{place}，共 {n} 条记录。',
       source: '来源',
-      lookingUp: '正在查站内记录…'
+      lookingUp: '正在查站内记录…',
+      checkTitle: '自动核对',
+      checkCite: '答案引用了不存在的来源编号：{list}',
+      checkName: '以下学名未能在名录中核对到：{list}',
+      checkPair: '中拉名称可能错位：{list}'
     },
     en: {
       rank: { species: 'species', subspecies: 'subspecies', genus: 'genus', subfamily: 'subfamily', family: 'family', clade: 'clade' },
@@ -1025,8 +1104,13 @@
       globalLine: 'The checklist currently has {species} species and {subspecies} subspecies in {genera} genera, {families} families ({clades} clades).',
       familyLine: '{family}: {genera} genera, {species} species.',
       genusLine: '{genus}: {species} species.',
+      genusFilter: 'Filtered by distribution: {place} — {n} records.',
       source: 'Sources',
-      lookingUp: 'Looking up site records…'
+      lookingUp: 'Looking up site records…',
+      checkTitle: 'Automated checks',
+      checkCite: 'The answer cites source numbers that do not exist: {list}',
+      checkName: 'Names not found in the checklist: {list}',
+      checkPair: 'Chinese/Latin name pairs may be mismatched: {list}'
     },
     es: {
       rank: { species: 'especie', subspecies: 'subespecie', genus: 'género', subfamily: 'subfamilia', family: 'familia', clade: 'clado' },
@@ -1052,12 +1136,172 @@
       globalLine: 'La lista contiene {species} especies y {subspecies} subespecies en {genera} géneros, {families} familias ({clades} clados).',
       familyLine: '{family}: {genera} géneros, {species} especies.',
       genusLine: '{genus}: {species} especies.',
+      genusFilter: 'Filtrado por distribución: {place} — {n} registros.',
       source: 'Fuentes',
-      lookingUp: 'Consultando los registros del sitio…'
+      lookingUp: 'Consultando los registros del sitio…',
+      checkTitle: 'Comprobaciones automáticas',
+      checkCite: 'La respuesta cita fuentes que no existen: {list}',
+      checkName: 'Nombres no encontrados en la lista: {list}',
+      checkPair: 'Pares nombre chino/latino posiblemente mal emparejados: {list}'
     }
   };
 
   var D = DATA_STRINGS[lang] || DATA_STRINGS['zh-CN'];
+
+  // 大洲/区域 → 分布记录里可能出现的地名（中/英/西混排，按“词”匹配，不做子串）。
+  // 词表只用于直答的分布过滤：查询里出现大洲名时，把该大洲的国家/区域词展开再比对。
+  var PLACE_GROUPS = [
+    {
+      label: { 'zh-CN': '非洲', en: 'Africa', es: 'África' },
+      keys: ['非洲', 'africa', 'áfrica', '旧热带界', 'afrotropical'],
+      terms: [
+        '非洲', '西非', '东非', '中非', '南部非洲', '非洲南部', '非洲热带', '撒哈拉', '旧热带界',
+        '阿尔及利亚', '安哥拉', '贝宁', '博茨瓦纳', '布基纳法索', '布隆迪', '喀麦隆', '佛得角',
+        '中非共和国', '乍得', '科摩罗', '刚果民主共和国', '刚果共和国', '刚果', '吉布提', '埃及',
+        '赤道几内亚', '厄立特里亚', '斯威士兰', '埃塞俄比亚', '加蓬', '冈比亚', '加纳', '几内亚比绍',
+        '几内亚', '科特迪瓦', '肯尼亚', '莱索托', '利比里亚', '利比亚', '马达加斯加', '马拉维', '马里',
+        '毛里塔尼亚', '毛里求斯', '摩洛哥', '莫桑比克', '纳米比亚', '尼日尔', '尼日利亚', '卢旺达',
+        '圣多美和普林西比', '塞内加尔', '塞舌尔', '塞拉利昂', '索马里', '南非', '南苏丹', '苏丹',
+        '坦桑尼亚', '多哥', '突尼斯', '乌干达', '赞比亚', '津巴布韦', '留尼汪', '加那利群岛', '马德拉',
+        'algeria', 'angola', 'benin', 'botswana', 'burkina faso', 'burundi', 'cameroon', 'cape verde',
+        'central african republic', 'chad', 'comoros', 'congo', 'djibouti', 'egypt', 'equatorial guinea',
+        'eritrea', 'eswatini', 'swaziland', 'ethiopia', 'gabon', 'gambia', 'ghana', 'guinea-bissau',
+        'guinea', 'ivory coast', 'côte d\'ivoire', 'kenya', 'lesotho', 'liberia', 'libya', 'madagascar',
+        'malawi', 'mali', 'mauritania', 'mauritius', 'morocco', 'mozambique', 'namibia', 'niger',
+        'nigeria', 'rwanda', 'são tomé', 'sao tome', 'senegal', 'seychelles', 'sierra leone', 'somalia',
+        'south africa', 'south sudan', 'sudan', 'tanzania', 'togo', 'tunisia', 'uganda', 'zambia',
+        'zimbabwe', 'west africa', 'east africa', 'central africa', 'southern africa', 'tropical africa',
+        'sahara', 'afrotropical',
+        'áfrica', 'áfrica occidental', 'áfrica oriental', 'áfrica central', 'áfrica austral',
+        'áfrica tropical', 'etiopía', 'kenia', 'sudáfrica', 'camerún', 'zimbabue', 'botsuana',
+        'argelia', 'marruecos', 'egipto', 'sudán', 'libia'
+      ]
+    },
+    {
+      label: { 'zh-CN': '亚洲', en: 'Asia', es: 'Asia' },
+      keys: ['亚洲', 'asia', '东洋界', 'indomalayan'],
+      terms: [
+        '亚洲', '东亚', '南亚', '东南亚', '中亚', '西亚', '东洋界', '西伯利亚',
+        '中国', '台湾', '中国台湾', '香港', '澳门', '日本', '韩国', '朝鲜', '蒙古', '印度',
+        '巴基斯坦', '孟加拉国', '斯里兰卡', '尼泊尔', '不丹', '缅甸', '泰国', '越南', '老挝',
+        '柬埔寨', '马来西亚', '新加坡', '印度尼西亚', '印尼', '文莱', '菲律宾', '东帝汶',
+        '伊朗', '伊拉克', '阿富汗', '沙特阿拉伯', '也门', '阿曼', '阿联酋', '阿拉伯联合酋长国',
+        '卡塔尔', '科威特', '巴林', '以色列', '约旦', '黎巴嫩', '叙利亚', '土耳其',
+        '哈萨克斯坦', '乌兹别克斯坦', '吉尔吉斯斯坦', '塔吉克斯坦', '土库曼斯坦',
+        '格鲁吉亚', '亚美尼亚', '阿塞拜疆',
+        'asia', 'china', 'taiwan', 'hong kong', 'macau', 'macao', 'japan', 'south korea',
+        'north korea', 'mongolia', 'india', 'pakistan', 'bangladesh', 'sri lanka', 'nepal',
+        'bhutan', 'myanmar', 'burma', 'thailand', 'vietnam', 'laos', 'cambodia', 'malaysia',
+        'singapore', 'indonesia', 'brunei', 'philippines', 'timor-leste', 'east timor', 'iran',
+        'iraq', 'afghanistan', 'saudi arabia', 'yemen', 'oman', 'united arab emirates', 'uae',
+        'qatar', 'kuwait', 'bahrain', 'israel', 'jordan', 'lebanon', 'syria', 'turkey',
+        'kazakhstan', 'uzbekistan', 'kyrgyzstan', 'tajikistan', 'turkmenistan', 'georgia',
+        'armenia', 'azerbaijan', 'south asia', 'southeast asia', 'central asia', 'west asia',
+        'east asia', 'siberia', 'indomalayan',
+        'asia', 'china', 'japón', 'india', 'tailandia', 'indonesia', 'malasia', 'filipinas',
+        'vietnam', 'bangladesh', 'pakistán', 'nepal', 'birmania'
+      ]
+    },
+    {
+      label: { 'zh-CN': '南美洲', en: 'South America', es: 'Sudamérica' },
+      keys: ['南美', '南美洲', 'south america', 'sudamérica', 'américa del sur', '新热带界', 'neotropical'],
+      terms: [
+        '南美洲', '南美', '新热带界', '亚马孙', '亚马孙地区', '潘帕斯',
+        '巴西', '阿根廷', '玻利维亚', '秘鲁', '厄瓜多尔', '哥伦比亚', '委内瑞拉', '圭亚那',
+        '法属圭亚那', '苏里南', '巴拉圭', '乌拉圭', '智利', '圭亚那地盾',
+        'brazil', 'argentina', 'bolivia', 'peru', 'ecuador', 'colombia', 'venezuela', 'guyana',
+        'french guiana', 'suriname', 'paraguay', 'uruguay', 'chile', 'south america', 'amazon',
+        'neotropical',
+        'brasil', 'bolivia', 'perú', 'colombia', 'venezuela', 'guayana francesa', 'surinam',
+        'chile', 'sudamérica', 'américa del sur', 'amazonía'
+      ]
+    },
+    {
+      label: { 'zh-CN': '北美洲', en: 'North America', es: 'Norteamérica' },
+      keys: ['北美', '北美洲', 'north america', 'norteamérica', 'américa del norte'],
+      terms: [
+        '北美洲', '北美', '美国', '加拿大', '墨西哥', '阿拉斯加', '夏威夷',
+        'united states', 'usa', 'canada', 'mexico', 'north america', 'alaska', 'hawaii',
+        'estados unidos', 'canadá', 'méxico', 'norteamérica', 'américa del norte'
+      ]
+    },
+    {
+      label: { 'zh-CN': '中美洲与加勒比', en: 'Central America & Caribbean', es: 'Centroamérica y Caribe' },
+      keys: ['中美洲', '加勒比', 'central america', 'caribbean', 'centroamérica', 'caribe'],
+      terms: [
+        '中美洲', '中美洲及加勒比', '加勒比', '危地马拉', '伯利兹', '洪都拉斯', '萨尔瓦多',
+        '尼加拉瓜', '哥斯达黎加', '巴拿马', '古巴', '多米尼加', '海地', '牙买加', '波多黎各',
+        '巴哈马', '特立尼达和多巴哥', '特立尼达', '巴巴多斯', '圣卢西亚', '格林纳达',
+        '安提瓜和巴布达', '圣文森特和格林纳丁斯', '多米尼克', '圣基茨和尼维斯', '开曼群岛',
+        '特克斯和凯科斯群岛', '美属维尔京群岛', '英属维尔京群岛', '安圭拉', '蒙特塞拉特',
+        '阿鲁巴', '库拉索',
+        'guatemala', 'belize', 'honduras', 'el salvador', 'nicaragua', 'costa rica', 'panama',
+        'cuba', 'dominican republic', 'haiti', 'jamaica', 'puerto rico', 'bahamas',
+        'trinidad and tobago', 'trinidad', 'barbados', 'saint lucia', 'grenada',
+        'antigua and barbuda', 'saint vincent', 'dominica', 'saint kitts', 'cayman islands',
+        'turks and caicos', 'british virgin islands', 'us virgin islands', 'anguilla',
+        'montserrat', 'aruba', 'curacao', 'caribbean', 'central america',
+        'belice', 'haití', 'puerto rico', 'trinidad', 'caribe', 'centroamérica'
+      ]
+    },
+    {
+      label: { 'zh-CN': '欧洲', en: 'Europe', es: 'Europa' },
+      keys: ['欧洲', 'europe', 'europa'],
+      terms: [
+        '欧洲', '葡萄牙', '西班牙', '法国', '意大利', '希腊', '英国', '马耳他', '塞浦路斯',
+        '克罗地亚', '斯洛文尼亚', '塞尔维亚', '黑山', '阿尔巴尼亚', '罗马尼亚', '保加利亚',
+        '匈牙利', '奥地利', '德国', '荷兰', '比利时', '瑞士', '波兰', '捷克', '斯洛伐克',
+        '丹麦', '瑞典', '挪威', '芬兰', '俄罗斯', '白俄罗斯', '乌克兰', '摩尔多瓦',
+        '爱沙尼亚', '拉脱维亚', '立陶宛',
+        'europe', 'portugal', 'spain', 'france', 'italy', 'greece', 'united kingdom', 'uk',
+        'england', 'malta', 'cyprus', 'croatia', 'slovenia', 'serbia', 'montenegro', 'albania',
+        'romania', 'bulgaria', 'hungary', 'austria', 'germany', 'netherlands', 'belgium',
+        'switzerland', 'poland', 'czech', 'slovakia', 'denmark', 'sweden', 'norway', 'finland',
+        'russia', 'belarus', 'ukraine', 'moldova', 'estonia', 'latvia', 'lithuania',
+        'europa', 'españa', 'francia', 'italia', 'grecia', 'reino unido', 'chipre', 'croacia',
+        'rumania'
+      ]
+    },
+    {
+      label: { 'zh-CN': '大洋洲', en: 'Oceania', es: 'Oceanía' },
+      keys: ['大洋洲', 'oceania', 'oceanía', '太平洋', 'pacific', 'australasia'],
+      terms: [
+        '大洋洲', '澳大利亚', '新西兰', '巴布亚新几内亚', '斐济', '所罗门群岛', '瓦努阿图',
+        '新喀里多尼亚', '萨摩亚', '汤加', '密克罗尼西亚', '马绍尔群岛', '帕劳', '瑙鲁',
+        '基里巴斯', '图瓦卢', '关岛',
+        'oceania', 'australia', 'new zealand', 'papua new guinea', 'fiji', 'solomon islands',
+        'vanuatu', 'new caledonia', 'samoa', 'tonga', 'micronesia', 'marshall islands',
+        'palau', 'nauru', 'kiribati', 'tuvalu', 'guam',
+        'oceanía', 'nueva zelanda', 'papúa nueva guinea', 'fiyi', 'islas salomón'
+      ]
+    }
+  ];
+
+  function splitDist(d) {
+    var text = ((d && d.zh) || '') + '；' + ((d && d.en) || '') + '；' + ((d && d.es) || '');
+    return text.split(/[、，,;；/·()（）]/).map(function (t) { return t.trim().toLowerCase(); }).filter(Boolean);
+  }
+
+  function matchedPlaceGroups(q) {
+    var lower = String(q || '').toLowerCase();
+    return PLACE_GROUPS.filter(function (g) {
+      return g.keys.some(function (k) { return lower.indexOf(String(k).toLowerCase()) >= 0; });
+    });
+  }
+
+  function distMatchesGroup(tokens, group) {
+    var terms = group.terms;
+    return tokens.some(function (t) {
+      return terms.some(function (term) {
+        var lower = String(term).toLowerCase();
+        if (t === lower) return true;
+        // 中文地名允许前缀（中国云南 → 中国）；拉丁地名只允许“地名 + 空格”前缀，
+        // 避免 guinea 命中 papua new guinea、niger 命中 nigeria 这类词内误判。
+        if (/^[a-z]/.test(lower)) return t.indexOf(lower + ' ') === 0;
+        return t.indexOf(lower) === 0;
+      });
+    });
+  }
 
   function fmt(tpl, vars) {
     return String(tpl).replace(/\{(\w+)\}/g, function (m, k) {
@@ -1193,33 +1437,59 @@
   }
 
   async function genusAnswer(entry, q) {
-    var map = await namesMap();
-    var prefix = String(entry.latin || '').toLowerCase() + ' ';
-    var seen = {};
-    var species = [];
-    Object.keys(map).forEach(function (k) {
-      var v = map[k];
-      if (!v || v.match !== 'accepted' || v.rank !== 'species' || !v.latin) return;
-      if (v.latin.toLowerCase().indexOf(prefix) !== 0) return;
-      if (seen[v.slug]) return;
-      seen[v.slug] = 1;
-      species.push(v);
-    });
-    species.sort(function (a, b) { return a.latin.localeCompare(b.latin); });
+    var meta = null;
+    try { meta = await fetchJson(API + '/genus/' + entry.slug + '.json'); } catch (err) { meta = null; }
+    var members = (meta && meta.members) || [];
+    if (!members.length) {
+      // 旧 API 或网络失败时退回 names.json 前缀检索（只有种名，没有分布）
+      var map = await namesMap();
+      var prefix = String(entry.latin || '').toLowerCase() + ' ';
+      var seen = {};
+      Object.keys(map).forEach(function (k) {
+        var v = map[k];
+        if (!v || v.match !== 'accepted' || v.rank !== 'species' || !v.latin) return;
+        if (v.latin.toLowerCase().indexOf(prefix) !== 0) return;
+        if (seen[v.slug]) return;
+        seen[v.slug] = 1;
+        members.push({ latin: v.latin, zh: v.zh, slug: v.slug, pageUrl: v.page, rank: 'species' });
+      });
+    }
+    members.sort(function (a, b) { return String(a.latin).localeCompare(String(b.latin)); });
+    var groups = matchedPlaceGroups(q);
+    var filtered = members;
+    if (groups.length) {
+      filtered = members.filter(function (m) {
+        var tokens = splitDist(m.distribution || {});
+        return groups.some(function (g) { return distMatchesGroup(tokens, g); });
+      });
+    }
+    var speciesCount = filtered.filter(function (m) { return (m.rank || 'species') === 'species'; }).length;
     var listing = /(有哪些|有什么|哪些|包括|多少种|几种|列出|清单|list|which|how many|cuáles|cuántas|cuántos)/i.test(q);
     var html = titleHtml(entry.zh || '', entry.latin || '', rankLabel('genus'));
-    html += '<p>' + escapeHtml(fmt(D.genusLine, { genus: entry.latin, species: species.length })) + '</p>';
-    if (listing && species.length) {
-      var shown = species.slice(0, 20).map(function (s) {
-        return '<a href="' + escapeHtml(s.page) + '" target="_blank" rel="noopener noreferrer">'
-          + escapeHtml(itemLabel(s.zh, s.latin)) + '</a>';
-      });
-      html += listLinks(shown);
-      if (species.length > 20) html += '<p class="ai-byok-note">' + escapeHtml(fmt(D.listNote, { n: 20 })) + '</p>';
+    html += '<p>' + escapeHtml(fmt(D.genusLine, { genus: entry.latin, species: speciesCount })) + '</p>';
+    if (groups.length) {
+      html += '<p class="ai-byok-note">' + escapeHtml(fmt(D.genusFilter, {
+        place: groups.map(function (g) { return g.label[lang] || g.label['zh-CN']; }).join('、'),
+        n: filtered.length
+      })) + '</p>';
+    }
+    if (listing && filtered.length) {
+      // 不设上限：该属有多少条就列多少条
+      html += listLinks(filtered.map(function (s) {
+        var tag = (s.rank || 'species') === 'subspecies'
+          ? ' <span class="ai-byok-note">' + rankLabel('subspecies') + '</span>' : '';
+        return '<a href="' + escapeHtml(s.pageUrl || entry.page) + '" target="_blank" rel="noopener noreferrer">'
+          + escapeHtml(itemLabel(s.zh, s.latin)) + '</a>' + tag;
+      }));
     }
     html += apiNoteHtml();
     var sources = [{ title: entry.latin || '', url: entry.page }];
-    return { html: html + sourceBox(sources), text: itemLabel(entry.zh, entry.latin) + ' — ' + species.length, sources: sources };
+    if (meta) sources.push({ title: 'API · genus/' + entry.slug + '.json', url: meta.apiUrl || (API + '/genus/' + entry.slug + '.json') });
+    return {
+      html: html + sourceBox(sources),
+      text: itemLabel(entry.zh, entry.latin) + ' — ' + filtered.length,
+      sources: sources
+    };
   }
 
   async function familyAnswer(entry, q) {
@@ -1242,12 +1512,10 @@
     ];
     var html = titleHtml(fam.zh || '', fam.latin || '', rankLabel('family')) + factsHtml(rows);
     if (listing && genera.length) {
-      var shown = genera.slice(0, 20).map(function (g) {
+      html += listLinks(genera.map(function (g) {
         var sp = (g.counts && g.counts.species) || 0;
         return escapeHtml(itemLabel(g.zh, g.latin)) + ' — ' + fmt(D.speciesCount, { n: sp });
-      });
-      html += listLinks(shown);
-      if (genera.length > 20) html += '<p class="ai-byok-note">' + escapeHtml(fmt(D.listNote, { n: 20 })) + '</p>';
+      }));
     }
     html += apiNoteHtml();
     var sources = [{ title: fam.latin || '', url: entry.page }];

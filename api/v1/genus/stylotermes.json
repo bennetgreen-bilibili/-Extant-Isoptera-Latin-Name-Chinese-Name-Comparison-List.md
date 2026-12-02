@@ -1,0 +1,618 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/stylotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "neoisoptera",
+   "latin": "Neoisoptera",
+   "zh": "新等翅类"
+  },
+  "family": {
+   "id": "stylotermitidae",
+   "latin": "Stylotermitidae",
+   "zh": "杆白蚁科"
+  },
+  "genus": {
+   "id": "stylotermes",
+   "latin": "Stylotermes",
+   "zh": "杆白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 45,
+  "subspecies": 0
+ },
+ "latin": "Stylotermes",
+ "members": [
+  {
+   "authorship": "Ping & Liu, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes acrofrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-acrofrons/",
+   "rank": "species",
+   "slug": "stylotermes-acrofrons",
+   "zh": "丘额杆白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "China, Bangladesh",
+    "es": "China, Bangladés",
+    "zh": "中国、孟加拉国"
+   },
+   "latin": "Stylotermes ahmadi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-ahmadi/",
+   "rank": "species",
+   "slug": "stylotermes-ahmadi",
+   "zh": "阿哈默德杆白蚁"
+  },
+  {
+   "authorship": "Ping, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes alpinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-alpinus/",
+   "rank": "species",
+   "slug": "stylotermes-alpinus",
+   "zh": "高山杆白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu & Gong, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes angustignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-angustignathus/",
+   "rank": "species",
+   "slug": "stylotermes-angustignathus",
+   "zh": "细颚杆白蚁"
+  },
+  {
+   "authorship": "Thakur, 1975",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Stylotermes beesoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-beesoni/",
+   "rank": "species",
+   "slug": "stylotermes-beesoni",
+   "zh": "比森杆白蚁"
+  },
+  {
+   "authorship": "Mathur & Chhotani, 1959",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Stylotermes bengalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-bengalensis/",
+   "rank": "species",
+   "slug": "stylotermes-bengalensis",
+   "zh": "西孟加拉杆白蚁"
+  },
+  {
+   "authorship": "Mathur & Thapa, 1963",
+   "distribution": {
+    "en": "China, India",
+    "es": "China, India",
+    "zh": "中国、印度"
+   },
+   "latin": "Stylotermes chakratensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-chakratensis/",
+   "rank": "species",
+   "slug": "stylotermes-chakratensis",
+   "zh": "杰格拉达杆白蚁"
+  },
+  {
+   "authorship": "Fan & Xia, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes changtingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-changtingensis/",
+   "rank": "species",
+   "slug": "stylotermes-changtingensis",
+   "zh": "长汀杆白蚁"
+  },
+  {
+   "authorship": "Gao & Zhu, 1980",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes chengduensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-chengduensis/",
+   "rank": "species",
+   "slug": "stylotermes-chengduensis",
+   "zh": "成都杆白蚁"
+  },
+  {
+   "authorship": "Chen & Ping, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes chongqingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-chongqingensis/",
+   "rank": "species",
+   "slug": "stylotermes-chongqingensis",
+   "zh": "重庆杆白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes choui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-choui/",
+   "rank": "species",
+   "slug": "stylotermes-choui",
+   "zh": "周氏杆白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu & Gong, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes crinis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-crinis/",
+   "rank": "species",
+   "slug": "stylotermes-crinis",
+   "zh": "多毛杆白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes curvatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-curvatus/",
+   "rank": "species",
+   "slug": "stylotermes-curvatus",
+   "zh": "弯颚杆白蚁"
+  },
+  {
+   "authorship": "Thakur, 1975",
+   "distribution": {
+    "en": "China, India",
+    "es": "China, India",
+    "zh": "中国、印度"
+   },
+   "latin": "Stylotermes dunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-dunensis/",
+   "rank": "species",
+   "slug": "stylotermes-dunensis",
+   "zh": "德拉敦杆白蚁"
+  },
+  {
+   "authorship": "Chatterjee & Thakur, 1964",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Stylotermes faveolus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-faveolus/",
+   "rank": "species",
+   "slug": "stylotermes-faveolus",
+   "zh": "凹胸杆白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Stylotermes fletcheri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-fletcheri/",
+   "rank": "species",
+   "slug": "stylotermes-fletcheri",
+   "zh": "弗莱彻杆白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu & Han, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes fontanellus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-fontanellus/",
+   "rank": "species",
+   "slug": "stylotermes-fontanellus",
+   "zh": "长囟杆白蚁"
+  },
+  {
+   "authorship": "Ping & Gong, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes guiyangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-guiyangensis/",
+   "rank": "species",
+   "slug": "stylotermes-guiyangensis",
+   "zh": "贵阳杆白蚁"
+  },
+  {
+   "authorship": "Liang, Wu & Li , 2017",
+   "distribution": {
+    "en": "China (Taiwan)",
+    "es": "China (Taiwán)",
+    "zh": "中国台湾"
+   },
+   "latin": "Stylotermes halumicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-halumicus/",
+   "rank": "species",
+   "slug": "stylotermes-halumicus",
+   "zh": "穿山甲杆白蚁"
+  },
+  {
+   "authorship": "Ping & Liu, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes hanyuanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-hanyuanicus/",
+   "rank": "species",
+   "slug": "stylotermes-hanyuanicus",
+   "zh": "汉源杆白蚁"
+  },
+  {
+   "authorship": "Yu & Ping, 1964",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes inclinatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-inclinatus/",
+   "rank": "species",
+   "slug": "stylotermes-inclinatus",
+   "zh": "倾头杆白蚁"
+  },
+  {
+   "authorship": "Ping & Chen, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes jinyunicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-jinyunicus/",
+   "rank": "species",
+   "slug": "stylotermes-jinyunicus",
+   "zh": "缙云杆白蚁"
+  },
+  {
+   "authorship": "Ping & Liu, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes labralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-labralis/",
+   "rank": "species",
+   "slug": "stylotermes-labralis",
+   "zh": "圆唇杆白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes laticrus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-laticrus/",
+   "rank": "species",
+   "slug": "stylotermes-laticrus",
+   "zh": "阔腿杆白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes latilabrum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-latilabrum/",
+   "rank": "species",
+   "slug": "stylotermes-latilabrum",
+   "zh": "宽唇杆白蚁"
+  },
+  {
+   "authorship": "Yu & Ping, 1964",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes latipedunculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-latipedunculus/",
+   "rank": "species",
+   "slug": "stylotermes-latipedunculus",
+   "zh": "阔颏杆白蚁"
+  },
+  {
+   "authorship": "Ping, 1983",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes lianpingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-lianpingensis/",
+   "rank": "species",
+   "slug": "stylotermes-lianpingensis",
+   "zh": "连平杆白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu & Han, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes longignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-longignathus/",
+   "rank": "species",
+   "slug": "stylotermes-longignathus",
+   "zh": "长颚杆白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1978",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes mecocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-mecocephalus/",
+   "rank": "species",
+   "slug": "stylotermes-mecocephalus",
+   "zh": "长头杆白蚁"
+  },
+  {
+   "authorship": "Yu & Ping, 1964",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes minutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-minutus/",
+   "rank": "species",
+   "slug": "stylotermes-minutus",
+   "zh": "侏儒杆白蚁"
+  },
+  {
+   "authorship": "He & Qiu, 1990",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes mirabilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-mirabilis/",
+   "rank": "species",
+   "slug": "stylotermes-mirabilis",
+   "zh": "颏奇杆白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes orthognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-orthognathus/",
+   "rank": "species",
+   "slug": "stylotermes-orthognathus",
+   "zh": "直颚杆白蚁"
+  },
+  {
+   "authorship": "Maiti, 1975",
+   "distribution": {
+    "en": "China, India",
+    "es": "China, India",
+    "zh": "中国、印度"
+   },
+   "latin": "Stylotermes parabengalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-parabengalensis/",
+   "rank": "species",
+   "slug": "stylotermes-parabengalensis",
+   "zh": "似西孟加拉杆白蚁"
+  },
+  {
+   "authorship": "Chen, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes planifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-planifrons/",
+   "rank": "species",
+   "slug": "stylotermes-planifrons",
+   "zh": "平额杆白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes robustus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-robustus/",
+   "rank": "species",
+   "slug": "stylotermes-robustus",
+   "zh": "宏壮杆白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "India, Brunei, Malaysia",
+    "es": "India, Brunéi, Malasia",
+    "zh": "印度、文莱、马来西亚"
+   },
+   "latin": "Stylotermes roonwali",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-roonwali/",
+   "rank": "species",
+   "slug": "stylotermes-roonwali",
+   "zh": "鲁恩沃杆白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1978",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes setosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-setosus/",
+   "rank": "species",
+   "slug": "stylotermes-setosus",
+   "zh": "刚毛杆白蚁"
+  },
+  {
+   "authorship": "Yu & Ping, 1964",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes sinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-sinensis/",
+   "rank": "species",
+   "slug": "stylotermes-sinensis",
+   "zh": "中华杆白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1993",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes sui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-sui/",
+   "rank": "species",
+   "slug": "stylotermes-sui",
+   "zh": "苏氏杆白蚁"
+  },
+  {
+   "authorship": "Ping & Liu, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes triplanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-triplanus/",
+   "rank": "species",
+   "slug": "stylotermes-triplanus",
+   "zh": "三平杆白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu, Yang, Ji & Ma, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes tsaii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-tsaii/",
+   "rank": "species",
+   "slug": "stylotermes-tsaii",
+   "zh": "蔡氏杆白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1978",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes undulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-undulatus/",
+   "rank": "species",
+   "slug": "stylotermes-undulatus",
+   "zh": "波颚杆白蚁"
+  },
+  {
+   "authorship": "Tsai & Ping, 1978",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes valvules",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-valvules/",
+   "rank": "species",
+   "slug": "stylotermes-valvules",
+   "zh": "短盖杆白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1981",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes wuyinicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-wuyinicus/",
+   "rank": "species",
+   "slug": "stylotermes-wuyinicus",
+   "zh": "武夷杆白蚁"
+  },
+  {
+   "authorship": "Huang & Zhu, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Stylotermes xichangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-xichangensis/",
+   "rank": "species",
+   "slug": "stylotermes-xichangensis",
+   "zh": "西昌杆白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/stylotermes/",
+ "slug": "stylotermes",
+ "version": "2026.11.21",
+ "zh": "杆白蚁属"
+}

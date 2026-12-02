@@ -1,0 +1,102 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ekphysotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ekphysotermes",
+   "latin": "Ekphysotermes",
+   "zh": "瘤突白蚁属"
+  },
+  "subfamily": {
+   "id": "termitinae",
+   "latin": "Termitinae",
+   "zh": "白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 5,
+  "subspecies": 0
+ },
+ "latin": "Ekphysotermes",
+ "members": [
+  {
+   "authorship": "Hill, 1929",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ekphysotermes jarmuranus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ekphysotermes-jarmuranus/",
+   "rank": "species",
+   "slug": "ekphysotermes-jarmuranus",
+   "zh": "贾穆瘤突白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ekphysotermes kalgoorliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ekphysotermes-kalgoorliensis/",
+   "rank": "species",
+   "slug": "ekphysotermes-kalgoorliensis",
+   "zh": "卡尔古利瘤突白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ekphysotermes ocellaris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ekphysotermes-ocellaris/",
+   "rank": "species",
+   "slug": "ekphysotermes-ocellaris",
+   "zh": "眼显瘤突白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ekphysotermes pelatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ekphysotermes-pelatus/",
+   "rank": "species",
+   "slug": "ekphysotermes-pelatus",
+   "zh": "脱皮瘤突白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ekphysotermes percomis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ekphysotermes-percomis/",
+   "rank": "species",
+   "slug": "ekphysotermes-percomis",
+   "zh": "可爱瘤突白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ekphysotermes/",
+ "slug": "ekphysotermes",
+ "version": "2026.11.21",
+ "zh": "瘤突白蚁属"
+}

@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/hyleotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "hyleotermes",
+   "latin": "Hyleotermes",
+   "zh": "森林白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Hyleotermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Guyana, Colombia, Ecuador, French Guiana, Venezuela",
+    "es": "Brasil, Guyana, Colombia, Ecuador, Guayana Francesa, Venezuela",
+    "zh": "巴西、圭亚那、哥伦比亚、厄瓜多尔、法属圭亚那、委内瑞拉"
+   },
+   "latin": "Hyleotermes brevipilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hyleotermes-brevipilus/",
+   "rank": "species",
+   "slug": "hyleotermes-brevipilus",
+   "zh": "短毛森林白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/hyleotermes/",
+ "slug": "hyleotermes",
+ "version": "2026.11.21",
+ "zh": "森林白蚁属"
+}

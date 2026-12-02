@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/muelleritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "muelleritermes",
+   "latin": "Muelleritermes",
+   "zh": "米勒白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Muelleritermes",
+ "members": [
+  {
+   "authorship": "Cancello, Oliveira & Rocha, 2015",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Muelleritermes fritzi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/muelleritermes-fritzi/",
+   "rank": "species",
+   "slug": "muelleritermes-fritzi",
+   "zh": "弗里茨米勒白蚁米勒白蚁"
+  },
+  {
+   "authorship": "Cancello, Oliveira & Rocha, 2015",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Muelleritermes globiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/muelleritermes-globiceps/",
+   "rank": "species",
+   "slug": "muelleritermes-globiceps",
+   "zh": "球头米勒白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/muelleritermes/",
+ "slug": "muelleritermes",
+ "version": "2026.11.21",
+ "zh": "米勒白蚁属"
+}

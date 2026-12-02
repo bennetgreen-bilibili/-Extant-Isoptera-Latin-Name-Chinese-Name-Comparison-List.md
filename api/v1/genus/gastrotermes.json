@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/gastrotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "gastrotermes",
+   "latin": "Gastrotermes",
+   "zh": "胃白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Gastrotermes",
+ "members": [
+  {
+   "authorship": "Scheffrahn, 2020",
+   "distribution": {
+    "en": "West/Central Africa, Cameroon",
+    "es": "África occidental/central, Camerún",
+    "zh": "西非/中非、喀麦隆"
+   },
+   "latin": "Gastrotermes spinatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/gastrotermes-spinatus/",
+   "rank": "species",
+   "slug": "gastrotermes-spinatus",
+   "zh": "多刺胃白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/gastrotermes/",
+ "slug": "gastrotermes",
+ "version": "2026.11.21",
+ "zh": "胃白蚁属"
+}

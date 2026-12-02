@@ -1,0 +1,1736 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/glyptotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "glyptotermes",
+   "latin": "Glyptotermes",
+   "zh": "树白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 131,
+  "subspecies": 0
+ },
+ "latin": "Glyptotermes",
+ "members": [
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Grenada, Trinidad and Tobago, Venezuela",
+    "es": "Granada, Trinidad y Tobago, Venezuela",
+    "zh": "格林纳达、特立尼达和多巴哥、委内瑞拉"
+   },
+   "latin": "Glyptotermes adamsoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-adamsoni/",
+   "rank": "species",
+   "slug": "glyptotermes-adamsoni",
+   "zh": "亚当森树白蚁"
+  },
+  {
+   "authorship": "Wu, Tsai & Li, 2024",
+   "distribution": {
+    "en": "China (Taiwan)",
+    "es": "China (Taiwán)",
+    "zh": "中国台湾"
+   },
+   "latin": "Glyptotermes albofemoralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-albofemoralis/",
+   "rank": "species",
+   "slug": "glyptotermes-albofemoralis",
+   "zh": "白足树白蚁"
+  },
+  {
+   "authorship": "Gardner, 1945",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Glyptotermes almorensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-almorensis/",
+   "rank": "species",
+   "slug": "glyptotermes-almorensis",
+   "zh": "阿尔莫拉树白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, Su & Krecek, 2001",
+   "distribution": {
+    "en": "Saint Lucia, Martinique",
+    "es": "Santa Lucía, Martinica",
+    "zh": "圣卢西亚、马提尼克"
+   },
+   "latin": "Glyptotermes amplus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-amplus/",
+   "rank": "species",
+   "slug": "glyptotermes-amplus",
+   "zh": "大型树白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China (Hainan)",
+    "es": "China (Hainan)",
+    "zh": "中国海南"
+   },
+   "latin": "Glyptotermes angustithorax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-angustithorax/",
+   "rank": "species",
+   "slug": "glyptotermes-angustithorax",
+   "zh": "狭胸树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Costa Rica, Belize, Honduras, Nicaragua, Panama",
+    "es": "Costa Rica, Belice, Honduras, Nicaragua, Panamá",
+    "zh": "哥斯达黎加、伯利兹、洪都拉斯、尼加拉瓜、巴拿马"
+   },
+   "latin": "Glyptotermes angustus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-angustus/",
+   "rank": "species",
+   "slug": "glyptotermes-angustus",
+   "zh": "变狭树白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh",
+    "es": "Bangladés",
+    "zh": "孟加拉国"
+   },
+   "latin": "Glyptotermes arshadi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-arshadi/",
+   "rank": "species",
+   "slug": "glyptotermes-arshadi",
+   "zh": "阿沙德树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "zh": "哥斯达黎加"
+   },
+   "latin": "Glyptotermes asperatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-asperatus/",
+   "rank": "species",
+   "slug": "glyptotermes-asperatus",
+   "zh": "粗糙树白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China (Hainan)",
+    "es": "China (Hainan)",
+    "zh": "中国海南"
+   },
+   "latin": "Glyptotermes baliochilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-baliochilus/",
+   "rank": "species",
+   "slug": "glyptotermes-baliochilus",
+   "zh": "花唇树白蚁"
+  },
+  {
+   "authorship": "Eldridge, 1996",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Glyptotermes barretti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-barretti/",
+   "rank": "species",
+   "slug": "glyptotermes-barretti",
+   "zh": "巴雷特树白蚁"
+  },
+  {
+   "authorship": "Thakur, 1989",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Glyptotermes besarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-besarensis/",
+   "rank": "species",
+   "slug": "glyptotermes-besarensis",
+   "zh": "贝萨树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "Panama, Costa Rica",
+    "es": "Panamá, Costa Rica",
+    "zh": "巴拿马、哥斯达黎加"
+   },
+   "latin": "Glyptotermes bilobatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-bilobatus/",
+   "rank": "species",
+   "slug": "glyptotermes-bilobatus",
+   "zh": "双裂树白蚁"
+  },
+  {
+   "authorship": "Ping & Liu, 1985",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes bimaculifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-bimaculifrons/",
+   "rank": "species",
+   "slug": "glyptotermes-bimaculifrons",
+   "zh": "双斑树白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Glyptotermes borneensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-borneensis/",
+   "rank": "species",
+   "slug": "glyptotermes-borneensis",
+   "zh": "婆罗树白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China (Hainan)",
+    "es": "China (Hainan)",
+    "zh": "中国海南"
+   },
+   "latin": "Glyptotermes brachythorax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-brachythorax/",
+   "rank": "species",
+   "slug": "glyptotermes-brachythorax",
+   "zh": "短胸树白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia, India, Indonesia, Thailand",
+    "es": "Malasia, India, Indonesia, Tailandia",
+    "zh": "马来西亚、印度、印度尼西亚、泰国"
+   },
+   "latin": "Glyptotermes brevicaudatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-brevicaudatus/",
+   "rank": "species",
+   "slug": "glyptotermes-brevicaudatus",
+   "zh": "短尾树白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1897",
+   "distribution": {
+    "en": "Australia, Fiji, New Zealand",
+    "es": "Australia, Fiyi, Nueva Zelanda",
+    "zh": "澳大利亚、斐济、新西兰"
+   },
+   "latin": "Glyptotermes brevicornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-brevicornis/",
+   "rank": "species",
+   "slug": "glyptotermes-brevicornis",
+   "zh": "短角树白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Glyptotermes buttelreepeni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-buttelreepeni/",
+   "rank": "species",
+   "slug": "glyptotermes-buttelreepeni",
+   "zh": "巴特里彭树白蚁"
+  },
+  {
+   "authorship": "Müller, 1873",
+   "distribution": {
+    "en": "Brazil, Paraguay, Argentina",
+    "es": "Brasil, Paraguay, Argentina",
+    "zh": "巴西、巴拉圭、阿根廷"
+   },
+   "latin": "Glyptotermes canellae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-canellae/",
+   "rank": "species",
+   "slug": "glyptotermes-canellae",
+   "zh": "卡内尔树白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Indonesia, India, Malaysia",
+    "es": "Indonesia, India, Malasia",
+    "zh": "印度尼西亚、印度、马来西亚"
+   },
+   "latin": "Glyptotermes caudomunitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-caudomunitus/",
+   "rank": "species",
+   "slug": "glyptotermes-caudomunitus",
+   "zh": "具尾树白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Glyptotermes ceylonicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-ceylonicus/",
+   "rank": "species",
+   "slug": "glyptotermes-ceylonicus",
+   "zh": "锡兰树白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Glyptotermes chapmani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-chapmani/",
+   "rank": "species",
+   "slug": "glyptotermes-chapmani",
+   "zh": "查普曼树白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Glyptotermes chatterjii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-chatterjii/",
+   "rank": "species",
+   "slug": "glyptotermes-chatterjii",
+   "zh": "查特杰树白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Glyptotermes chinpingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-chinpingensis/",
+   "rank": "species",
+   "slug": "glyptotermes-chinpingensis",
+   "zh": "金平树白蚁"
+  },
+  {
+   "authorship": "Amina & Rajmohana, 2016",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Glyptotermes chiraharitae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-chiraharitae/",
+   "rank": "species",
+   "slug": "glyptotermes-chiraharitae",
+   "zh": "常绿树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Glyptotermes concavifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-concavifrons/",
+   "rank": "species",
+   "slug": "glyptotermes-concavifrons",
+   "zh": "凹额树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Costa Rica, Guatemala, Nicaragua, Panama",
+    "es": "Costa Rica, Guatemala, Nicaragua, Panamá",
+    "zh": "哥斯达黎加、危地马拉、尼加拉瓜、巴拿马"
+   },
+   "latin": "Glyptotermes contracticornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-contracticornis/",
+   "rank": "species",
+   "slug": "glyptotermes-contracticornis",
+   "zh": "缩角树白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Glyptotermes coorgensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-coorgensis/",
+   "rank": "species",
+   "slug": "glyptotermes-coorgensis",
+   "zh": "古尔格树白蚁"
+  },
+  {
+   "authorship": "Fan & Xia, 1980",
+   "distribution": {
+    "en": "China (Fujian)",
+    "es": "China (Fujian)",
+    "zh": "中国福建"
+   },
+   "latin": "Glyptotermes curticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-curticeps/",
+   "rank": "species",
+   "slug": "glyptotermes-curticeps",
+   "zh": "短头树白蚁"
+  },
+  {
+   "authorship": "Li & Huang, 1986",
+   "distribution": {
+    "en": "China (Fujian)",
+    "es": "China (Fujian)",
+    "zh": "中国福建"
+   },
+   "latin": "Glyptotermes daiyunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-daiyunensis/",
+   "rank": "species",
+   "slug": "glyptotermes-daiyunensis",
+   "zh": "戴云树白蚁"
+  },
+  {
+   "authorship": "Huang, Zhu, Ping, He, Li & Gao, 2000",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Glyptotermes daweishanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-daweishanensis/",
+   "rank": "species",
+   "slug": "glyptotermes-daweishanensis",
+   "zh": "大围山树白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Glyptotermes dentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-dentatus/",
+   "rank": "species",
+   "slug": "glyptotermes-dentatus",
+   "zh": "具齿树白蚁"
+  },
+  {
+   "authorship": "Bugnion & Popoff, 1910",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Glyptotermes dilatatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-dilatatus/",
+   "rank": "species",
+   "slug": "glyptotermes-dilatatus",
+   "zh": "延伸树白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu, Gong & Han, 1981",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes emei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-emei/",
+   "rank": "species",
+   "slug": "glyptotermes-emei",
+   "zh": "峨嵋树白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1897",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Glyptotermes eucalypti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-eucalypti/",
+   "rank": "species",
+   "slug": "glyptotermes-eucalypti",
+   "zh": "桉树树白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu & Gong, 1981",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes euryceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-euryceps/",
+   "rank": "species",
+   "slug": "glyptotermes-euryceps",
+   "zh": "宽头树白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China (Guizhou)",
+    "es": "China (Guizhou)",
+    "zh": "中国贵州"
+   },
+   "latin": "Glyptotermes ficus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-ficus/",
+   "rank": "species",
+   "slug": "glyptotermes-ficus",
+   "zh": "榕树白蚁"
+  },
+  {
+   "authorship": "Eldridge, 1996",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Glyptotermes finniganensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-finniganensis/",
+   "rank": "species",
+   "slug": "glyptotermes-finniganensis",
+   "zh": "菲尼根树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1958",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Glyptotermes franciae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-franciae/",
+   "rank": "species",
+   "slug": "glyptotermes-franciae",
+   "zh": "弗朗西亚树白蚁"
+  },
+  {
+   "authorship": "Ping, 1983",
+   "distribution": {
+    "en": "China (Fujian), Japan, China (Taiwan)",
+    "es": "China (Fujian), Japón, China (Taiwán)",
+    "zh": "中国福建、日本、中国台湾"
+   },
+   "latin": "Glyptotermes fujianensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-fujianensis/",
+   "rank": "species",
+   "slug": "glyptotermes-fujianensis",
+   "zh": "福建树白蚁"
+  },
+  {
+   "authorship": "Oshima, 1912",
+   "distribution": {
+    "en": "Japan, China (Taiwan)",
+    "es": "Japón, China (Taiwán)",
+    "zh": "日本、中国台湾"
+   },
+   "latin": "Glyptotermes fuscus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-fuscus/",
+   "rank": "species",
+   "slug": "glyptotermes-fuscus",
+   "zh": "黑树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Guam",
+    "es": "Guam",
+    "zh": "关岛"
+   },
+   "latin": "Glyptotermes guamensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-guamensis/",
+   "rank": "species",
+   "slug": "glyptotermes-guamensis",
+   "zh": "关岛树白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Guyana, French Guiana",
+    "es": "Guyana, Guayana Francesa",
+    "zh": "圭亚那、法属圭亚那"
+   },
+   "latin": "Glyptotermes guianaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-guianaensis/",
+   "rank": "species",
+   "slug": "glyptotermes-guianaensis",
+   "zh": "圭亚那树白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China (Guizhou)",
+    "es": "China (Guizhou)",
+    "zh": "中国贵州"
+   },
+   "latin": "Glyptotermes guizhouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-guizhouensis/",
+   "rank": "species",
+   "slug": "glyptotermes-guizhouensis",
+   "zh": "贵州树白蚁"
+  },
+  {
+   "authorship": "Gao, 1984",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes hejiangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-hejiangensis/",
+   "rank": "species",
+   "slug": "glyptotermes-hejiangensis",
+   "zh": "合江树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Glyptotermes hendrickxi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-hendrickxi/",
+   "rank": "species",
+   "slug": "glyptotermes-hendrickxi",
+   "zh": "亨德里克斯树白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu & Han, 1981",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes hesperus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-hesperus/",
+   "rank": "species",
+   "slug": "glyptotermes-hesperus",
+   "zh": "川西树白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2021",
+   "distribution": {
+    "en": "Paraguay",
+    "es": "Paraguay",
+    "zh": "巴拉圭"
+   },
+   "latin": "Glyptotermes hickmani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-hickmani/",
+   "rank": "species",
+   "slug": "glyptotermes-hickmani",
+   "zh": "希克曼树白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Guyana",
+    "es": "Guyana",
+    "zh": "圭亚那"
+   },
+   "latin": "Glyptotermes hospitalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-hospitalis/",
+   "rank": "species",
+   "slug": "glyptotermes-hospitalis",
+   "zh": "客居树白蚁"
+  },
+  {
+   "authorship": "Wilkinson, 1959",
+   "distribution": {
+    "en": "Uganda",
+    "es": "Uganda",
+    "zh": "乌干达"
+   },
+   "latin": "Glyptotermes ignotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-ignotus/",
+   "rank": "species",
+   "slug": "glyptotermes-ignotus",
+   "zh": "忽视树白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "São Tomé and Príncipe",
+    "es": "Santo Tomé y Príncipe",
+    "zh": "圣多美和普林西比"
+   },
+   "latin": "Glyptotermes insulanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-insulanus/",
+   "rank": "species",
+   "slug": "glyptotermes-insulanus",
+   "zh": "岛栖树白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1897",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Glyptotermes iridipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-iridipennis/",
+   "rank": "species",
+   "slug": "glyptotermes-iridipennis",
+   "zh": "虹翅树白蚁"
+  },
+  {
+   "authorship": "Chen & Ping, 1985",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes jinyunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-jinyunensis/",
+   "rank": "species",
+   "slug": "glyptotermes-jinyunensis",
+   "zh": "缙云树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Glyptotermes jurioni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-jurioni/",
+   "rank": "species",
+   "slug": "glyptotermes-jurioni",
+   "zh": "朱里翁树白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Thailand, Malaysia",
+    "es": "Tailandia, Malasia",
+    "zh": "泰国、马来西亚"
+   },
+   "latin": "Glyptotermes kachongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-kachongensis/",
+   "rank": "species",
+   "slug": "glyptotermes-kachongensis",
+   "zh": "卡冲树白蚁"
+  },
+  {
+   "authorship": "Wilkinson, 1954",
+   "distribution": {
+    "en": "Uganda",
+    "es": "Uganda",
+    "zh": "乌干达"
+   },
+   "latin": "Glyptotermes kawandae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-kawandae/",
+   "rank": "species",
+   "slug": "glyptotermes-kawandae",
+   "zh": "卡旺达树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Glyptotermes kirbyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-kirbyi/",
+   "rank": "species",
+   "slug": "glyptotermes-kirbyi",
+   "zh": "柯比树白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Glyptotermes kunakensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-kunakensis/",
+   "rank": "species",
+   "slug": "glyptotermes-kunakensis",
+   "zh": "库纳克树白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Glyptotermes laticaudomunitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-laticaudomunitus/",
+   "rank": "species",
+   "slug": "glyptotermes-laticaudomunitus",
+   "zh": "宽尾树白蚁"
+  },
+  {
+   "authorship": "Gao & Zhu, 1982",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes latignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-latignathus/",
+   "rank": "species",
+   "slug": "glyptotermes-latignathus",
+   "zh": "阔颚树白蚁"
+  },
+  {
+   "authorship": "Fan & Xia, 1980",
+   "distribution": {
+    "en": "China (Guangdong)",
+    "es": "China (Cantón)",
+    "zh": "中国广东"
+   },
+   "latin": "Glyptotermes latithorax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-latithorax/",
+   "rank": "species",
+   "slug": "glyptotermes-latithorax",
+   "zh": "宽胸树白蚁"
+  },
+  {
+   "authorship": "Gao, Zhu & Gong, 1982",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes liangshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-liangshanensis/",
+   "rank": "species",
+   "slug": "glyptotermes-liangshanensis",
+   "zh": "凉山树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1929",
+   "distribution": {
+    "en": "Caribbean, Guatemala",
+    "es": "Caribe, Guatemala",
+    "zh": "加勒比、危地马拉"
+   },
+   "latin": "Glyptotermes liberatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-liberatus/",
+   "rank": "species",
+   "slug": "glyptotermes-liberatus",
+   "zh": "自由树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Marshall Islands, Solomon Islands",
+    "es": "Islas Marshall, Islas Salomón",
+    "zh": "马绍尔群岛、所罗门群岛"
+   },
+   "latin": "Glyptotermes lighti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-lighti/",
+   "rank": "species",
+   "slug": "glyptotermes-lighti",
+   "zh": "莱特树白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China (Hainan)",
+    "es": "China (Hainan)",
+    "zh": "中国海南"
+   },
+   "latin": "Glyptotermes limulingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-limulingensis/",
+   "rank": "species",
+   "slug": "glyptotermes-limulingensis",
+   "zh": "黎母岭树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Glyptotermes longipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-longipennis/",
+   "rank": "species",
+   "slug": "glyptotermes-longipennis",
+   "zh": "长翅树白蚁"
+  },
+  {
+   "authorship": "Gao & Zhu, 1980",
+   "distribution": {
+    "en": "China (Gansu)",
+    "es": "China (Gansu)",
+    "zh": "中国甘肃"
+   },
+   "latin": "Glyptotermes longnanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-longnanensis/",
+   "rank": "species",
+   "slug": "glyptotermes-longnanensis",
+   "zh": "陇南树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Glyptotermes longuisculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-longuisculus/",
+   "rank": "species",
+   "slug": "glyptotermes-longuisculus",
+   "zh": "稍长树白蚁"
+  },
+  {
+   "authorship": "Kemner, 1931",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Glyptotermes luteus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-luteus/",
+   "rank": "species",
+   "slug": "glyptotermes-luteus",
+   "zh": "蜡黄树白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1983",
+   "distribution": {
+    "en": "China (Fujian)",
+    "es": "China (Fujian)",
+    "zh": "中国福建"
+   },
+   "latin": "Glyptotermes maculifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-maculifrons/",
+   "rank": "species",
+   "slug": "glyptotermes-maculifrons",
+   "zh": "麻额树白蚁"
+  },
+  {
+   "authorship": "Ping & Liu, 1985",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes magnioculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-magnioculus/",
+   "rank": "species",
+   "slug": "glyptotermes-magnioculus",
+   "zh": "大眼树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1958",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Glyptotermes magsaysayi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-magsaysayi/",
+   "rank": "species",
+   "slug": "glyptotermes-magsaysayi",
+   "zh": "麦格赛赛树白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China (Hainan)",
+    "es": "China (Hainan)",
+    "zh": "中国海南"
+   },
+   "latin": "Glyptotermes mandibulicinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-mandibulicinus/",
+   "rank": "species",
+   "slug": "glyptotermes-mandibulicinus",
+   "zh": "翘颚树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "zh": "哥斯达黎加"
+   },
+   "latin": "Glyptotermes marlatti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-marlatti/",
+   "rank": "species",
+   "slug": "glyptotermes-marlatti",
+   "zh": "马拉特树白蚁"
+  },
+  {
+   "authorship": "Yashiro & Lo, 2024",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Glyptotermes matsuurai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-matsuurai/",
+   "rank": "species",
+   "slug": "glyptotermes-matsuurai",
+   "zh": "松浦树白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Glyptotermes minutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-minutus/",
+   "rank": "species",
+   "slug": "glyptotermes-minutus",
+   "zh": "较小树白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Glyptotermes montanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-montanus/",
+   "rank": "species",
+   "slug": "glyptotermes-montanus",
+   "zh": "高山树白蚁"
+  },
+  {
+   "authorship": "Li, 1987",
+   "distribution": {
+    "en": "China (Guangdong)",
+    "es": "China (Cantón)",
+    "zh": "中国广东"
+   },
+   "latin": "Glyptotermes nadaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-nadaensis/",
+   "rank": "species",
+   "slug": "glyptotermes-nadaensis",
+   "zh": "那大树白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1973",
+   "distribution": {
+    "en": "Japan, South Korea",
+    "es": "Japón, Corea del Sur",
+    "zh": "日本、韩国"
+   },
+   "latin": "Glyptotermes nakajimai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-nakajimai/",
+   "rank": "species",
+   "slug": "glyptotermes-nakajimai",
+   "zh": "中岛树白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Glyptotermes neoborneensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-neoborneensis/",
+   "rank": "species",
+   "slug": "glyptotermes-neoborneensis",
+   "zh": "新婆罗树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "zh": "哥斯达黎加"
+   },
+   "latin": "Glyptotermes nevermani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-nevermani/",
+   "rank": "species",
+   "slug": "glyptotermes-nevermani",
+   "zh": "内韦曼树白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1981",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Glyptotermes nicobarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-nicobarensis/",
+   "rank": "species",
+   "slug": "glyptotermes-nicobarensis",
+   "zh": "尼科巴树白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Glyptotermes niger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-niger/",
+   "rank": "species",
+   "slug": "glyptotermes-niger",
+   "zh": "黑色树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Glyptotermes nissanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-nissanensis/",
+   "rank": "species",
+   "slug": "glyptotermes-nissanensis",
+   "zh": "尼桑树白蚁"
+  },
+  {
+   "authorship": "Ping & Chen, 1985",
+   "distribution": {
+    "en": "China (Sichuan)",
+    "es": "China (Sichuan)",
+    "zh": "中国四川"
+   },
+   "latin": "Glyptotermes orthognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-orthognathus/",
+   "rank": "species",
+   "slug": "glyptotermes-orthognathus",
+   "zh": "直颚树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Palau, Micronesia",
+    "es": "Palaos, Micronesia",
+    "zh": "帕劳、密克罗尼西亚"
+   },
+   "latin": "Glyptotermes palauensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-palauensis/",
+   "rank": "species",
+   "slug": "glyptotermes-palauensis",
+   "zh": "帕劳树白蚁"
+  },
+  {
+   "authorship": "Thakur, 1989",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Glyptotermes panaitanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-panaitanensis/",
+   "rank": "species",
+   "slug": "glyptotermes-panaitanensis",
+   "zh": "巴拉依丹树白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Glyptotermes paracaudomunitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-paracaudomunitus/",
+   "rank": "species",
+   "slug": "glyptotermes-paracaudomunitus",
+   "zh": "似具尾树白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Glyptotermes paratuberculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-paratuberculatus/",
+   "rank": "species",
+   "slug": "glyptotermes-paratuberculatus",
+   "zh": "似具瘤树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Rwanda, Cameroon, Democratic Republic of the Congo, Uganda",
+    "es": "Ruanda, Camerún, República Democrática del Congo, Uganda",
+    "zh": "卢旺达、喀麦隆、刚果民主共和国、乌干达"
+   },
+   "latin": "Glyptotermes parki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-parki/",
+   "rank": "species",
+   "slug": "glyptotermes-parki",
+   "zh": "帕克树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Caribbean, Venezuela",
+    "es": "Caribe, Venezuela",
+    "zh": "加勒比、委内瑞拉"
+   },
+   "latin": "Glyptotermes parvoculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-parvoculatus/",
+   "rank": "species",
+   "slug": "glyptotermes-parvoculatus",
+   "zh": "小眼树白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1907",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Ghana, Ivory Coast, Uganda",
+    "es": "República Democrática del Congo, Ghana, Costa de Marfil, Uganda",
+    "zh": "刚果民主共和国、加纳、科特迪瓦、乌干达"
+   },
+   "latin": "Glyptotermes parvulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-parvulus/",
+   "rank": "species",
+   "slug": "glyptotermes-parvulus",
+   "zh": "细小树白蚁"
+  },
+  {
+   "authorship": "Fan & Xia, 1980",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Glyptotermes parvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-parvus/",
+   "rank": "species",
+   "slug": "glyptotermes-parvus",
+   "zh": "小树白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Guyana, Venezuela",
+    "es": "Guyana, Venezuela",
+    "zh": "圭亚那、委内瑞拉"
+   },
+   "latin": "Glyptotermes pellucidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-pellucidus/",
+   "rank": "species",
+   "slug": "glyptotermes-pellucidus",
+   "zh": "清晰树白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Guyana, Brazil, French Guiana",
+    "es": "Guyana, Brasil, Guayana Francesa",
+    "zh": "圭亚那、巴西、法属圭亚那"
+   },
+   "latin": "Glyptotermes perparvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-perparvus/",
+   "rank": "species",
+   "slug": "glyptotermes-perparvus",
+   "zh": "极小树白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia, Thailand",
+    "es": "Malasia, Tailandia",
+    "zh": "马来西亚、泰国"
+   },
+   "latin": "Glyptotermes pinangae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-pinangae/",
+   "rank": "species",
+   "slug": "glyptotermes-pinangae",
+   "zh": "槟榔树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "zh": "哥斯达黎加"
+   },
+   "latin": "Glyptotermes planus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-planus/",
+   "rank": "species",
+   "slug": "glyptotermes-planus",
+   "zh": "平扁树白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Cuba, Haiti, Jamaica, U.S. Virgin Islands",
+    "es": "Cuba, Haití, Jamaica, Islas Vírgenes de los Estados Unidos",
+    "zh": "古巴、海地、牙买加、美属维尔京群岛"
+   },
+   "latin": "Glyptotermes posticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-posticus/",
+   "rank": "species",
+   "slug": "glyptotermes-posticus",
+   "zh": "后部树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "Caribbean",
+    "es": "Caribe",
+    "zh": "加勒比"
+   },
+   "latin": "Glyptotermes pubescens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-pubescens/",
+   "rank": "species",
+   "slug": "glyptotermes-pubescens",
+   "zh": "柔毛树白蚁"
+  },
+  {
+   "authorship": "Wilkinson, 1954",
+   "distribution": {
+    "en": "Tanzania",
+    "es": "Tanzania",
+    "zh": "坦桑尼亚"
+   },
+   "latin": "Glyptotermes reticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-reticulatus/",
+   "rank": "species",
+   "slug": "glyptotermes-reticulatus",
+   "zh": "似网树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Panama",
+    "es": "Panamá",
+    "zh": "巴拿马"
+   },
+   "latin": "Glyptotermes rotundifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-rotundifrons/",
+   "rank": "species",
+   "slug": "glyptotermes-rotundifrons",
+   "zh": "圆额树白蚁"
+  },
+  {
+   "authorship": "Matsumura, 1907",
+   "distribution": {
+    "en": "Japan, China (Taiwan)",
+    "es": "Japón, China (Taiwán)",
+    "zh": "日本、中国台湾"
+   },
+   "latin": "Glyptotermes satsumensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-satsumensis/",
+   "rank": "species",
+   "slug": "glyptotermes-satsumensis",
+   "zh": "赤树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Vanuatu",
+    "es": "Vanuatu",
+    "zh": "瓦努阿图"
+   },
+   "latin": "Glyptotermes schmidti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-schmidti/",
+   "rank": "species",
+   "slug": "glyptotermes-schmidti",
+   "zh": "施密德树白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Seychelles",
+    "es": "Seychelles",
+    "zh": "塞舌尔"
+   },
+   "latin": "Glyptotermes scotti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-scotti/",
+   "rank": "species",
+   "slug": "glyptotermes-scotti",
+   "zh": "斯科特树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Honduras, Mexico",
+    "es": "Honduras, México",
+    "zh": "洪都拉斯、墨西哥"
+   },
+   "latin": "Glyptotermes seeversi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-seeversi/",
+   "rank": "species",
+   "slug": "glyptotermes-seeversi",
+   "zh": "西弗斯树白蚁"
+  },
+  {
+   "authorship": "Maiti, 1976",
+   "distribution": {
+    "en": "India, Bangladesh",
+    "es": "India, Bangladés",
+    "zh": "印度、孟加拉国"
+   },
+   "latin": "Glyptotermes sensarmai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-sensarmai/",
+   "rank": "species",
+   "slug": "glyptotermes-sensarmai",
+   "zh": "森萨尔马树白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia, Indonesia",
+    "es": "Malasia, Indonesia",
+    "zh": "马来西亚、印度尼西亚"
+   },
+   "latin": "Glyptotermes sepilokensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-sepilokensis/",
+   "rank": "species",
+   "slug": "glyptotermes-sepilokensis",
+   "zh": "西比洛克树白蚁"
+  },
+  {
+   "authorship": "Huang & Zhang, 1986",
+   "distribution": {
+    "en": "China (Shaanxi)",
+    "es": "China (Shaanxi)",
+    "zh": "中国陕西"
+   },
+   "latin": "Glyptotermes shaanxiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-shaanxiensis/",
+   "rank": "species",
+   "slug": "glyptotermes-shaanxiensis",
+   "zh": "陕西树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Glyptotermes sicki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-sicki/",
+   "rank": "species",
+   "slug": "glyptotermes-sicki",
+   "zh": "西克树白蚁"
+  },
+  {
+   "authorship": "Li, 1987",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Glyptotermes simaoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-simaoensis/",
+   "rank": "species",
+   "slug": "glyptotermes-simaoensis",
+   "zh": "思茅树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Glyptotermes sinomalatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-sinomalatus/",
+   "rank": "species",
+   "slug": "glyptotermes-sinomalatus",
+   "zh": "弯翅树白蚁"
+  },
+  {
+   "authorship": "Ping & Gong, 1986",
+   "distribution": {
+    "en": "China (Guizhou)",
+    "es": "China (Guizhou)",
+    "zh": "中国贵州"
+   },
+   "latin": "Glyptotermes succineus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-succineus/",
+   "rank": "species",
+   "slug": "glyptotermes-succineus",
+   "zh": "琥珀树白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "zh": "哥斯达黎加"
+   },
+   "latin": "Glyptotermes suturis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-suturis/",
+   "rank": "species",
+   "slug": "glyptotermes-suturis",
+   "zh": "缝合树白蚁"
+  },
+  {
+   "authorship": "Bose, 1999",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Glyptotermes taruni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-taruni/",
+   "rank": "species",
+   "slug": "glyptotermes-taruni",
+   "zh": "塔鲁恩树白蚁"
+  },
+  {
+   "authorship": "Hill, 1926",
+   "distribution": {
+    "en": "Fiji",
+    "es": "Fiyi",
+    "zh": "斐济"
+   },
+   "latin": "Glyptotermes taveuniensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-taveuniensis/",
+   "rank": "species",
+   "slug": "glyptotermes-taveuniensis",
+   "zh": "塔韦乌尼树白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh, India",
+    "es": "Bangladés, India",
+    "zh": "孟加拉国、印度"
+   },
+   "latin": "Glyptotermes teknafensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-teknafensis/",
+   "rank": "species",
+   "slug": "glyptotermes-teknafensis",
+   "zh": "代格纳夫树白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1973",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Glyptotermes thailandis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-thailandis/",
+   "rank": "species",
+   "slug": "glyptotermes-thailandis",
+   "zh": "泰国树白蚁"
+  },
+  {
+   "authorship": "Chhotani & Bose, 1985",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Glyptotermes tikaderi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-tikaderi/",
+   "rank": "species",
+   "slug": "glyptotermes-tikaderi",
+   "zh": "铁卡德树白蚁"
+  },
+  {
+   "authorship": "Thakur, 1975",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Glyptotermes tripurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-tripurensis/",
+   "rank": "species",
+   "slug": "glyptotermes-tripurensis",
+   "zh": "特里普拉树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Glyptotermes truncatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-truncatus/",
+   "rank": "species",
+   "slug": "glyptotermes-truncatus",
+   "zh": "伤残树白蚁"
+  },
+  {
+   "authorship": "Huang & Zhu, 1986",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Glyptotermes tsaii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-tsaii/",
+   "rank": "species",
+   "slug": "glyptotermes-tsaii",
+   "zh": "蔡氏树白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1897",
+   "distribution": {
+    "en": "Australia, New Zealand",
+    "es": "Australia, Nueva Zelanda",
+    "zh": "澳大利亚、新西兰"
+   },
+   "latin": "Glyptotermes tuberculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-tuberculatus/",
+   "rank": "species",
+   "slug": "glyptotermes-tuberculatus",
+   "zh": "具瘤树白蚁"
+  },
+  {
+   "authorship": "Krishna & Emerson, 1962",
+   "distribution": {
+    "en": "Caribbean, Guatemala",
+    "es": "Caribe, Guatemala",
+    "zh": "加勒比、危地马拉"
+   },
+   "latin": "Glyptotermes tuberifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-tuberifer/",
+   "rank": "species",
+   "slug": "glyptotermes-tuberifer",
+   "zh": "具疣树白蚁"
+  },
+  {
+   "authorship": "Coaton, 1955",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Kenya, Uganda",
+    "es": "República Democrática del Congo, Kenia, Uganda",
+    "zh": "刚果民主共和国、肯尼亚、乌干达"
+   },
+   "latin": "Glyptotermes ueleensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-ueleensis/",
+   "rank": "species",
+   "slug": "glyptotermes-ueleensis",
+   "zh": "韦莱树白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh, India",
+    "es": "Bangladés, India",
+    "zh": "孟加拉国、印度"
+   },
+   "latin": "Glyptotermes ukhiaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-ukhiaensis/",
+   "rank": "species",
+   "slug": "glyptotermes-ukhiaensis",
+   "zh": "乌吉亚树白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "zh": "哥斯达黎加"
+   },
+   "latin": "Glyptotermes verrucosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-verrucosus/",
+   "rank": "species",
+   "slug": "glyptotermes-verrucosus",
+   "zh": "疣多树白蚁"
+  },
+  {
+   "authorship": "Hill, 1926",
+   "distribution": {
+    "en": "Samoa, Papua New Guinea, French Polynesia, Vanuatu",
+    "es": "Samoa, Papúa Nueva Guinea, Polinesia Francesa, Vanuatu",
+    "zh": "萨摩亚、巴布亚新几内亚、法属波利尼西亚、瓦努阿图"
+   },
+   "latin": "Glyptotermes xantholabrum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-xantholabrum/",
+   "rank": "species",
+   "slug": "glyptotermes-xantholabrum",
+   "zh": "黄唇树白蚁"
+  },
+  {
+   "authorship": "Li & Huang, 1986",
+   "distribution": {
+    "en": "China (Fujian)",
+    "es": "China (Fujian)",
+    "zh": "中国福建"
+   },
+   "latin": "Glyptotermes xiamenensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-xiamenensis/",
+   "rank": "species",
+   "slug": "glyptotermes-xiamenensis",
+   "zh": "厦门树白蚁"
+  },
+  {
+   "authorship": "Li, 1987",
+   "distribution": {
+    "en": "China (Guangdong)",
+    "es": "China (Cantón)",
+    "zh": "中国广东"
+   },
+   "latin": "Glyptotermes yingdeensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-yingdeensis/",
+   "rank": "species",
+   "slug": "glyptotermes-yingdeensis",
+   "zh": "英德树白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China (Hainan)",
+    "es": "China (Hainan)",
+    "zh": "中国海南"
+   },
+   "latin": "Glyptotermes yui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-yui/",
+   "rank": "species",
+   "slug": "glyptotermes-yui",
+   "zh": "尤氏树白蚁"
+  },
+  {
+   "authorship": "Ping, 1984",
+   "distribution": {
+    "en": "China (Fujian)",
+    "es": "China (Fujian)",
+    "zh": "中国福建"
+   },
+   "latin": "Glyptotermes zhaoi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-zhaoi/",
+   "rank": "species",
+   "slug": "glyptotermes-zhaoi",
+   "zh": "赵氏树白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/glyptotermes/",
+ "slug": "glyptotermes",
+ "version": "2026.11.21",
+ "zh": "树白蚁属"
+}

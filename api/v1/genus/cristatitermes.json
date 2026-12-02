@@ -1,0 +1,115 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/cristatitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "cristatitermes",
+   "latin": "Cristatitermes",
+   "zh": "脊突白蚁属"
+  },
+  "subfamily": {
+   "id": "termitinae",
+   "latin": "Termitinae",
+   "zh": "白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 6,
+  "subspecies": 0
+ },
+ "latin": "Cristatitermes",
+ "members": [
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cristatitermes arenicola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cristatitermes-arenicola/",
+   "rank": "species",
+   "slug": "cristatitermes-arenicola",
+   "zh": "沙栖脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cristatitermes barretti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cristatitermes-barretti/",
+   "rank": "species",
+   "slug": "cristatitermes-barretti",
+   "zh": "巴雷特脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cristatitermes carinatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cristatitermes-carinatus/",
+   "rank": "species",
+   "slug": "cristatitermes-carinatus",
+   "zh": "颏突脊突白蚁"
+  },
+  {
+   "authorship": "Hill, 1915",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cristatitermes froggatti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cristatitermes-froggatti/",
+   "rank": "species",
+   "slug": "cristatitermes-froggatti",
+   "zh": "弗洛格特脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cristatitermes pineaformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cristatitermes-pineaformis/",
+   "rank": "species",
+   "slug": "cristatitermes-pineaformis",
+   "zh": "松球脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cristatitermes tutulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cristatitermes-tutulatus/",
+   "rank": "species",
+   "slug": "cristatitermes-tutulatus",
+   "zh": "毛头脊突白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/cristatitermes/",
+ "slug": "cristatitermes",
+ "version": "2026.11.21",
+ "zh": "脊突白蚁属"
+}

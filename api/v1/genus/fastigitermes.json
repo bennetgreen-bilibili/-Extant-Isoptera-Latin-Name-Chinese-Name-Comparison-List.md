@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/fastigitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "fastigitermes",
+   "latin": "Fastigitermes",
+   "zh": "峰白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Fastigitermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1907",
+   "distribution": {
+    "en": "Afrotropics, Angola, Cameroon, Central African Republic, Congo, Democratic Republic of the Congo, Nigeria",
+    "es": "Afrotropical, Angola, Camerún, República Centroafricana, Congo, República Democrática del Congo, Nigeria",
+    "zh": "非洲热带、安哥拉、喀麦隆、中非共和国、刚果、刚果民主共和国、尼日利亚"
+   },
+   "latin": "Fastigitermes jucundus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/fastigitermes-jucundus/",
+   "rank": "species",
+   "slug": "fastigitermes-jucundus",
+   "zh": "可爱峰白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/fastigitermes/",
+ "slug": "fastigitermes",
+ "version": "2026.11.21",
+ "zh": "峰白蚁属"
+}

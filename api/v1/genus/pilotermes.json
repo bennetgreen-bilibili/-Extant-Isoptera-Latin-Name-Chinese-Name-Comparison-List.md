@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/pilotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "pilotermes",
+   "latin": "Pilotermes",
+   "zh": "棘白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Pilotermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1960",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Pilotermes langi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pilotermes-langi/",
+   "rank": "species",
+   "slug": "pilotermes-langi",
+   "zh": "兰棘白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/pilotermes/",
+ "slug": "pilotermes",
+ "version": "2026.11.21",
+ "zh": "棘白蚁属"
+}

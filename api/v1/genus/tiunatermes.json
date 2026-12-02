@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/tiunatermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "tiunatermes",
+   "latin": "Tiunatermes",
+   "zh": "暗鼻白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Tiunatermes",
+ "members": [
+  {
+   "authorship": "Carrijo, Cuezzo & Santos, 2015",
+   "distribution": {
+    "en": "South America, Brazil",
+    "es": "Sudamérica, Brasil",
+    "zh": "南美洲、巴西"
+   },
+   "latin": "Tiunatermes mariuzani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tiunatermes-mariuzani/",
+   "rank": "species",
+   "slug": "tiunatermes-mariuzani",
+   "zh": "马里乌赞暗鼻白蚁"
+  },
+  {
+   "authorship": "Oliveira, 2026",
+   "distribution": {
+    "en": "South America, Brazil",
+    "es": "Sudamérica, Brasil",
+    "zh": "南美洲、巴西"
+   },
+   "latin": "Tiunatermes tapirape",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tiunatermes-tapirape/",
+   "rank": "species",
+   "slug": "tiunatermes-tapirape",
+   "zh": "塔皮拉佩暗鼻白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/tiunatermes/",
+ "slug": "tiunatermes",
+ "version": "2026.11.21",
+ "zh": "暗鼻白蚁属"
+}

@@ -1,0 +1,534 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/hospitalitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "hospitalitermes",
+   "latin": "Hospitalitermes",
+   "zh": "须白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 37,
+  "subspecies": 2
+ },
+ "latin": "Hospitalitermes",
+ "members": [
+  {
+   "authorship": "Morimoto, 1973",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Hospitalitermes asahinai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-asahinai/",
+   "rank": "species",
+   "slug": "hospitalitermes-asahinai",
+   "zh": "朝比奈须白蚁"
+  },
+  {
+   "authorship": "Prashad & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "Cambodia, Thailand, Vietnam, India, Myanmar",
+    "es": "Camboya, Tailandia, Vietnam, India, Myanmar",
+    "zh": "柬埔寨、泰国、越南、印度、缅甸"
+   },
+   "latin": "Hospitalitermes ataramensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-ataramensis/",
+   "rank": "species",
+   "slug": "hospitalitermes-ataramensis",
+   "zh": "阿特兰须白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Thailand, Cambodia, Vietnam, Indonesia, Malaysia, Singapore",
+    "es": "Tailandia, Camboya, Vietnam, Indonesia, Malasia, Singapur",
+    "zh": "泰国、柬埔寨、越南、印度尼西亚、马来西亚、新加坡"
+   },
+   "latin": "Hospitalitermes bicolor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-bicolor/",
+   "rank": "species",
+   "slug": "hospitalitermes-bicolor",
+   "zh": "双色须白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "Myanmar, Thailand",
+    "es": "Myanmar, Tailandia",
+    "zh": "缅甸、泰国"
+   },
+   "latin": "Hospitalitermes birmanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-birmanicus/",
+   "rank": "species",
+   "slug": "hospitalitermes-birmanicus",
+   "zh": "缅甸须白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1956",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Hospitalitermes blairi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-blairi/",
+   "rank": "species",
+   "slug": "hospitalitermes-blairi",
+   "zh": "布莱尔须白蚁"
+  },
+  {
+   "authorship": "Prashad & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "Myanmar",
+    "es": "Myanmar",
+    "zh": "缅甸"
+   },
+   "latin": "Hospitalitermes brevirostratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-brevirostratus/",
+   "rank": "species",
+   "slug": "hospitalitermes-brevirostratus",
+   "zh": "短鼻须白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes butteli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-butteli/",
+   "rank": "species",
+   "slug": "hospitalitermes-butteli",
+   "zh": "巴特须白蚁"
+  },
+  {
+   "authorship": "He & Gao, 1984",
+   "distribution": {
+    "en": "China (Yunnan), Jinghong (Damenglong)",
+    "es": "China (Yunnan), Jinghong (Damenglong)",
+    "zh": "中国云南、景洪大勐龙"
+   },
+   "latin": "Hospitalitermes damenglongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-damenglongensis/",
+   "rank": "species",
+   "slug": "hospitalitermes-damenglongensis",
+   "zh": "大勐龙须白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes diurnus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-diurnus/",
+   "rank": "species",
+   "slug": "hospitalitermes-diurnus",
+   "zh": "日常须白蚁"
+  },
+  {
+   "authorship": "John, 1925",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes ferrugineus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-ferrugineus/",
+   "rank": "species",
+   "slug": "hospitalitermes-ferrugineus",
+   "zh": "铁锈须白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Hospitalitermes flaviventris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-flaviventris/",
+   "rank": "species",
+   "slug": "hospitalitermes-flaviventris",
+   "zh": "黄腹须白蚁"
+  },
+  {
+   "authorship": "Oshima, 1923",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes flavoantennaris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-flavoantennaris/",
+   "rank": "species",
+   "slug": "hospitalitermes-flavoantennaris",
+   "zh": "黄触角须白蚁"
+  },
+  {
+   "authorship": "Ghidini, 1937",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes grassii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-grassii/",
+   "rank": "species",
+   "slug": "hospitalitermes-grassii",
+   "zh": "格拉塞须白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "latin": "Hospitalitermes hospitalis hospitalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-hospitalis-hospitalis/",
+   "rank": "subspecies",
+   "slug": "hospitalitermes-hospitalis-hospitalis",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "latin": "Hospitalitermes hospitalis hospitaloides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-hospitalis-hospitaloides/",
+   "rank": "subspecies",
+   "slug": "hospitalitermes-hospitalis-hospitaloides",
+   "zh": "似寄宿亚种"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Brunei, Indonesia, Malaysia, Philippines, Singapore",
+    "es": "Brunéi, Indonesia, Malasia, Filipinas, Singapur",
+    "zh": "文莱、印度尼西亚、马来西亚、菲律宾、新加坡"
+   },
+   "latin": "Hospitalitermes hospitalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-hospitalis/",
+   "rank": "species",
+   "slug": "hospitalitermes-hospitalis",
+   "zh": "寄宿须白蚁"
+  },
+  {
+   "authorship": "Roonwal & Maiti, 1966",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes irianensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-irianensis/",
+   "rank": "species",
+   "slug": "hospitalitermes-irianensis",
+   "zh": "伊里安查亚须白蚁"
+  },
+  {
+   "authorship": "Akhtar & Akbar, 1986",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes javanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-javanicus/",
+   "rank": "species",
+   "slug": "hospitalitermes-javanicus",
+   "zh": "爪哇须白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "Cambodia, Myanmar, Bangladesh, India, Thailand",
+    "es": "Camboya, Myanmar, Bangladés, India, Tailandia",
+    "zh": "柬埔寨、缅甸、孟加拉国、印度、泰国"
+   },
+   "latin": "Hospitalitermes jepsoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-jepsoni/",
+   "rank": "species",
+   "slug": "hospitalitermes-jepsoni",
+   "zh": "杰普森须白蚁"
+  },
+  {
+   "authorship": "He & Gao, 1984",
+   "distribution": {
+    "en": "China (Yunnan), Jinghong",
+    "es": "China (Yunnan), Jinghong",
+    "zh": "中国云南、景洪"
+   },
+   "latin": "Hospitalitermes jinghongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-jinghongensis/",
+   "rank": "species",
+   "slug": "hospitalitermes-jinghongensis",
+   "zh": "景洪须白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1994",
+   "distribution": {
+    "en": "India (Nicobar Islands)",
+    "es": "India (islas Nicobar)",
+    "zh": "印度尼科巴群岛"
+   },
+   "latin": "Hospitalitermes kali",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-kali/",
+   "rank": "species",
+   "slug": "hospitalitermes-kali",
+   "zh": "卡尔须白蚁"
+  },
+  {
+   "authorship": "Syaukani, Thompson & Yamane, 2011",
+   "distribution": {
+    "en": "Indonesia, Lampung, southern Sumatra",
+    "es": "Indonesia, Lampung, southern Sumatra",
+    "zh": "印度尼西亚、苏门答腊南部楠榜"
+   },
+   "latin": "Hospitalitermes krishnai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-krishnai/",
+   "rank": "species",
+   "slug": "hospitalitermes-krishnai",
+   "zh": "克里希纳须白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes lividiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-lividiceps/",
+   "rank": "species",
+   "slug": "hospitalitermes-lividiceps",
+   "zh": "蓝头须白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Hospitalitermes madrasi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-madrasi/",
+   "rank": "species",
+   "slug": "hospitalitermes-madrasi",
+   "zh": "马德拉斯须白蚁"
+  },
+  {
+   "authorship": "He & Gao, 1984",
+   "distribution": {
+    "en": "Yunnan (Damenglong, Baka), China",
+    "es": "Yunnan (Damenglong, Baka), China",
+    "zh": "云南（大勐龙、巴卡）、中国"
+   },
+   "latin": "Hospitalitermes majusculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-majusculus/",
+   "rank": "species",
+   "slug": "hospitalitermes-majusculus",
+   "zh": "大须白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Malaysia, Indonesia, Singapore, Thailand",
+    "es": "Malasia, Indonesia, Singapur, Tailandia",
+    "zh": "马来西亚、印度尼西亚、新加坡、泰国"
+   },
+   "latin": "Hospitalitermes medioflavus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-medioflavus/",
+   "rank": "species",
+   "slug": "hospitalitermes-medioflavus",
+   "zh": "中黄须白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1947",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes moluccanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-moluccanus/",
+   "rank": "species",
+   "slug": "hospitalitermes-moluccanus",
+   "zh": "摩鹿加须白蚁"
+  },
+  {
+   "authorship": "König, 1779",
+   "distribution": {
+    "en": "Sri Lanka, India",
+    "es": "Sri Lanka, India",
+    "zh": "斯里兰卡、印度"
+   },
+   "latin": "Hospitalitermes monoceros",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-monoceros/",
+   "rank": "species",
+   "slug": "hospitalitermes-monoceros",
+   "zh": "独角须白蚁"
+  },
+  {
+   "authorship": "Ghidini, 1937",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes nemorosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-nemorosus/",
+   "rank": "species",
+   "slug": "hospitalitermes-nemorosus",
+   "zh": "阴凉须白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1994",
+   "distribution": {
+    "en": "India (Nicobar Islands)",
+    "es": "India (islas Nicobar)",
+    "zh": "印度尼科巴群岛"
+   },
+   "latin": "Hospitalitermes nicobarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-nicobarensis/",
+   "rank": "species",
+   "slug": "hospitalitermes-nicobarensis",
+   "zh": "尼科巴须白蚁"
+  },
+  {
+   "authorship": "Syaukani & Thompson, 2016",
+   "distribution": {
+    "en": "Malaysia, Brunei, Indonesia",
+    "es": "Malasia, Brunéi, Indonesia",
+    "zh": "马来西亚、文莱、印度尼西亚"
+   },
+   "latin": "Hospitalitermes nigriantennalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-nigriantennalis/",
+   "rank": "species",
+   "slug": "hospitalitermes-nigriantennalis",
+   "zh": "黑触角须白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1947",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Hospitalitermes papuanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-papuanus/",
+   "rank": "species",
+   "slug": "hospitalitermes-papuanus",
+   "zh": "巴布亚须白蚁"
+  },
+  {
+   "authorship": "Akhtar & Akbar, 1986",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Hospitalitermes paraschmidti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-paraschmidti/",
+   "rank": "species",
+   "slug": "hospitalitermes-paraschmidti",
+   "zh": "似施密德须白蚁"
+  },
+  {
+   "authorship": "Akhtar & Akbar, 1986",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Hospitalitermes proflaviventris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-proflaviventris/",
+   "rank": "species",
+   "slug": "hospitalitermes-proflaviventris",
+   "zh": "似黄腹须白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Hospitalitermes rufus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-rufus/",
+   "rank": "species",
+   "slug": "hospitalitermes-rufus",
+   "zh": "红色须白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1947",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Hospitalitermes schmidti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-schmidti/",
+   "rank": "species",
+   "slug": "hospitalitermes-schmidti",
+   "zh": "施密德须白蚁"
+  },
+  {
+   "authorship": "Syaukani, 2010",
+   "distribution": {
+    "en": "Singapore, Malaysia, Sri Lanka, Myanmar, Thailand, Indonesia, Cambodia, Vietnam, Brunei, China, India, Philippines",
+    "es": "Singapur, Malasia, Sri Lanka, Myanmar, Tailandia, Indonesia, Camboya, Vietnam, Brunéi, China, India, Filipinas",
+    "zh": "新加坡、马来西亚、斯里兰卡、缅甸、泰国、印度尼西亚、柬埔寨、越南、文莱、中国、印度、菲律宾"
+   },
+   "latin": "Hospitalitermes seikii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-seikii/",
+   "rank": "species",
+   "slug": "hospitalitermes-seikii",
+   "zh": "清木须白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Singapore",
+    "es": "Indonesia, Malasia, Singapur",
+    "zh": "印度尼西亚、马来西亚、新加坡"
+   },
+   "latin": "Hospitalitermes sharpi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-sharpi/",
+   "rank": "species",
+   "slug": "hospitalitermes-sharpi",
+   "zh": "夏普须白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Singapore, Malaysia, Indonesia",
+    "es": "Singapur, Malasia, Indonesia",
+    "zh": "新加坡、马来西亚、印度尼西亚"
+   },
+   "latin": "Hospitalitermes umbrinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-umbrinus/",
+   "rank": "species",
+   "slug": "hospitalitermes-umbrinus",
+   "zh": "赭色须白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/hospitalitermes/",
+ "slug": "hospitalitermes",
+ "version": "2026.11.21",
+ "zh": "须白蚁属"
+}

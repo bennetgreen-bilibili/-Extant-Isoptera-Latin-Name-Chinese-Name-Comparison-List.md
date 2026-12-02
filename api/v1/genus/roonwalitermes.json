@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/roonwalitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "roonwalitermes",
+   "latin": "Roonwalitermes",
+   "zh": "鲁恩沃白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Roonwalitermes",
+ "members": [
+  {
+   "authorship": "Bose, 1997",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Roonwalitermes wadhwai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/roonwalitermes-wadhwai/",
+   "rank": "species",
+   "slug": "roonwalitermes-wadhwai",
+   "zh": "沃德瓦鲁恩沃白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/roonwalitermes/",
+ "slug": "roonwalitermes",
+ "version": "2026.11.21",
+ "zh": "鲁恩沃白蚁属"
+}

@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/malagasitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "malagasitermes",
+   "latin": "Malagasitermes",
+   "zh": "马尔加什白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Malagasitermes",
+ "members": [
+  {
+   "authorship": "Cachan, 1949",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Malagasitermes milloti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/malagasitermes-milloti/",
+   "rank": "species",
+   "slug": "malagasitermes-milloti",
+   "zh": "米约马尔加什白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/malagasitermes/",
+ "slug": "malagasitermes",
+ "version": "2026.11.21",
+ "zh": "马尔加什白蚁属"
+}

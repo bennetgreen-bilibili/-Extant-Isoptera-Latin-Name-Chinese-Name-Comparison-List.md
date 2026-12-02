@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/apagotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "apagotermes",
+   "latin": "Apagotermes",
+   "zh": "疲白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Apagotermes",
+ "members": [
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Cameroon, Republic of the Congo, Nigeria",
+    "es": "República Democrática del Congo, Camerún, República del Congo, Nigeria",
+    "zh": "刚果民主共和国、喀麦隆、刚果共和国、尼日利亚"
+   },
+   "latin": "Apagotermes stolidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apagotermes-stolidus/",
+   "rank": "species",
+   "slug": "apagotermes-stolidus",
+   "zh": "愚蠢疲白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/apagotermes/",
+ "slug": "apagotermes",
+ "version": "2026.11.21",
+ "zh": "疲白蚁属"
+}

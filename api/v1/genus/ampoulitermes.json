@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ampoulitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ampoulitermes",
+   "latin": "Ampoulitermes",
+   "zh": "安瓿白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Ampoulitermes",
+ "members": [
+  {
+   "authorship": "Mathur & Thapa, 1962",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Ampoulitermes wynaadensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ampoulitermes-wynaadensis/",
+   "rank": "species",
+   "slug": "ampoulitermes-wynaadensis",
+   "zh": "维纳德安瓿白蚁"
+  },
+  {
+   "authorship": "Joseph & Mathew, 2024",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Ampoulitermes zacharia",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ampoulitermes-zacharia/",
+   "rank": "species",
+   "slug": "ampoulitermes-zacharia",
+   "zh": "扎卡里亚安瓿白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ampoulitermes/",
+ "slug": "ampoulitermes",
+ "version": "2026.11.21",
+ "zh": "安瓿白蚁属"
+}

@@ -1,0 +1,206 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ruptitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ruptitermes",
+   "latin": "Ruptitermes",
+   "zh": "腹爆白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 13,
+  "subspecies": 0
+ },
+ "latin": "Ruptitermes",
+ "members": [
+  {
+   "authorship": "Acioli & Constantino, 2015",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Ruptitermes araujoi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-araujoi/",
+   "rank": "species",
+   "slug": "ruptitermes-araujoi",
+   "zh": "阿劳若腹爆白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil and neighboring South American countries, Colombia, Guyana, French Guiana, Suriname",
+    "es": "Brasil y países vecinos de Sudamérica, Colombia, Guyana, Guayana Francesa, Surinam",
+    "zh": "巴西及邻近南美国家、哥伦比亚、圭亚那、法属圭亚那、苏里南"
+   },
+   "latin": "Ruptitermes arboreus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-arboreus/",
+   "rank": "species",
+   "slug": "ruptitermes-arboreus",
+   "zh": "树栖腹爆白蚁"
+  },
+  {
+   "authorship": "Acioli & Constantino, 2015",
+   "distribution": {
+    "en": "South America, Colombia, Brazil, Panama, Peru",
+    "es": "Sudamérica, Colombia, Brasil, Panamá, Perú",
+    "zh": "南美洲、哥伦比亚、巴西、巴拿马、秘鲁"
+   },
+   "latin": "Ruptitermes atyra",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-atyra/",
+   "rank": "species",
+   "slug": "ruptitermes-atyra",
+   "zh": "硬毛腹爆白蚁"
+  },
+  {
+   "authorship": "Acioli & Constantino, 2015",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Ruptitermes bandeirai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-bandeirai/",
+   "rank": "species",
+   "slug": "ruptitermes-bandeirai",
+   "zh": "班代拉腹爆白蚁"
+  },
+  {
+   "authorship": "Acioli & Constantino, 2015",
+   "distribution": {
+    "en": "South America, French Guiana, Brazil",
+    "es": "Sudamérica, Guayana Francesa, Brasil",
+    "zh": "南美洲、法属圭亚那、巴西"
+   },
+   "latin": "Ruptitermes cangua",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-cangua/",
+   "rank": "species",
+   "slug": "ruptitermes-cangua",
+   "zh": "圆头腹爆白蚁"
+  },
+  {
+   "authorship": "Snyder, 1959",
+   "distribution": {
+    "en": "South America, Brazil, French Guiana, Venezuela, Bolivia, Colombia",
+    "es": "Sudamérica, Brasil, Guayana Francesa, Venezuela, Bolivia, Colombia",
+    "zh": "南美洲、巴西、法属圭亚那、委内瑞拉、玻利维亚、哥伦比亚"
+   },
+   "latin": "Ruptitermes franciscoi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-franciscoi/",
+   "rank": "species",
+   "slug": "ruptitermes-franciscoi",
+   "zh": "弗朗西斯科腹爆白蚁"
+  },
+  {
+   "authorship": "Acioli & Constantino, 2015",
+   "distribution": {
+    "en": "Brazil, Paraguay",
+    "es": "Brasil, Paraguay",
+    "zh": "巴西、巴拉圭"
+   },
+   "latin": "Ruptitermes kaapora",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-kaapora/",
+   "rank": "species",
+   "slug": "ruptitermes-kaapora",
+   "zh": "林栖腹爆白蚁"
+  },
+  {
+   "authorship": "Acioli & Constantino, 2015",
+   "distribution": {
+    "en": "Brazil, Trinidad and Tobago",
+    "es": "Brasil, Trinidad y Tobago",
+    "zh": "巴西、特立尼达和多巴哥"
+   },
+   "latin": "Ruptitermes krishnai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-krishnai/",
+   "rank": "species",
+   "slug": "ruptitermes-krishnai",
+   "zh": "克里希纳腹爆白蚁"
+  },
+  {
+   "authorship": "Acioli & Constantino, 2015",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Ruptitermes maraca",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-maraca/",
+   "rank": "species",
+   "slug": "ruptitermes-maraca",
+   "zh": "马拉卡腹爆白蚁"
+  },
+  {
+   "authorship": "Acioli & Constantino, 2015",
+   "distribution": {
+    "en": "South America, Colombia, Brazil",
+    "es": "Sudamérica, Colombia, Brasil",
+    "zh": "南美洲、哥伦比亚、巴西"
+   },
+   "latin": "Ruptitermes piliceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-piliceps/",
+   "rank": "species",
+   "slug": "ruptitermes-piliceps",
+   "zh": "毛头腹爆白蚁"
+  },
+  {
+   "authorship": "Acioli & Constantino, 2015",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Ruptitermes pitan",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-pitan/",
+   "rank": "species",
+   "slug": "ruptitermes-pitan",
+   "zh": "红头腹爆白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Neotropics, Panama, Brazil, Colombia, Venezuela, Bolivia, Ecuador, Argentina, French Guiana, Paraguay, Peru",
+    "es": "Neotrópico, Panamá, Brasil, Colombia, Venezuela, Bolivia, Ecuador, Argentina, Guayana Francesa, Paraguay, Perú",
+    "zh": "新热带界、巴拿马、巴西、哥伦比亚、委内瑞拉、玻利维亚、厄瓜多尔、阿根廷、法属圭亚那、巴拉圭、秘鲁"
+   },
+   "latin": "Ruptitermes reconditus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-reconditus/",
+   "rank": "species",
+   "slug": "ruptitermes-reconditus",
+   "zh": "隐匿腹爆白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "South America, Brazil, Paraguay, French Guiana, Bolivia",
+    "es": "Sudamérica, Brasil, Paraguay, Guayana Francesa, Bolivia",
+    "zh": "南美洲、巴西、巴拉圭、法属圭亚那、玻利维亚"
+   },
+   "latin": "Ruptitermes xanthochiton",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-xanthochiton/",
+   "rank": "species",
+   "slug": "ruptitermes-xanthochiton",
+   "zh": "黄袍腹爆白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ruptitermes/",
+ "slug": "ruptitermes",
+ "version": "2026.11.21",
+ "zh": "腹爆白蚁属"
+}

@@ -1,0 +1,193 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/amicotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "amicotermes",
+   "latin": "Amicotermes",
+   "zh": "善白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 12,
+  "subspecies": 0
+ },
+ "latin": "Amicotermes",
+ "members": [
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Cameroon",
+    "es": "Camerún",
+    "zh": "喀麦隆"
+   },
+   "latin": "Amicotermes autothysius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-autothysius/",
+   "rank": "species",
+   "slug": "amicotermes-autothysius",
+   "zh": "自爆善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Cameroon",
+    "es": "Camerún",
+    "zh": "喀麦隆"
+   },
+   "latin": "Amicotermes camerunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-camerunensis/",
+   "rank": "species",
+   "slug": "amicotermes-camerunensis",
+   "zh": "喀麦隆善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Congo",
+    "es": "República Democrática del Congo, Congo",
+    "zh": "刚果民主共和国、刚果"
+   },
+   "latin": "Amicotermes congoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-congoensis/",
+   "rank": "species",
+   "slug": "amicotermes-congoensis",
+   "zh": "刚果善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Congo",
+    "es": "Congo",
+    "zh": "刚果"
+   },
+   "latin": "Amicotermes cristatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-cristatus/",
+   "rank": "species",
+   "slug": "amicotermes-cristatus",
+   "zh": "冠毛善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Cameroon",
+    "es": "Camerún",
+    "zh": "喀麦隆"
+   },
+   "latin": "Amicotermes dibogi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-dibogi/",
+   "rank": "species",
+   "slug": "amicotermes-dibogi",
+   "zh": "迪博格善白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Nigeria",
+    "es": "República Democrática del Congo, Nigeria",
+    "zh": "刚果民主共和国、尼日利亚"
+   },
+   "latin": "Amicotermes galenus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-galenus/",
+   "rank": "species",
+   "slug": "amicotermes-galenus",
+   "zh": "盖伦善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Cameroon",
+    "es": "Camerún",
+    "zh": "喀麦隆"
+   },
+   "latin": "Amicotermes gasteruptus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-gasteruptus/",
+   "rank": "species",
+   "slug": "amicotermes-gasteruptus",
+   "zh": "腰肠善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Cameroon, Ivory Coast",
+    "es": "Camerún, Costa de Marfil",
+    "zh": "喀麦隆、科特迪瓦"
+   },
+   "latin": "Amicotermes ivorensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-ivorensis/",
+   "rank": "species",
+   "slug": "amicotermes-ivorensis",
+   "zh": "象牙海岸善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Congo",
+    "es": "Congo",
+    "zh": "刚果"
+   },
+   "latin": "Amicotermes mayombei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-mayombei/",
+   "rank": "species",
+   "slug": "amicotermes-mayombei",
+   "zh": "马永贝善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Cameroon, Mbalmayo, Nigeria",
+    "es": "Camerún, Mbalmayo, Nigeria",
+    "zh": "喀麦隆、姆巴尔马约、尼日利亚"
+   },
+   "latin": "Amicotermes mbalmayoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-mbalmayoensis/",
+   "rank": "species",
+   "slug": "amicotermes-mbalmayoensis",
+   "zh": "姆巴尔马约善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Congo",
+    "es": "Congo",
+    "zh": "刚果"
+   },
+   "latin": "Amicotermes multispinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-multispinus/",
+   "rank": "species",
+   "slug": "amicotermes-multispinus",
+   "zh": "多刺善白蚁"
+  },
+  {
+   "authorship": "Sands, 1999",
+   "distribution": {
+    "en": "Cameroon",
+    "es": "Camerún",
+    "zh": "喀麦隆"
+   },
+   "latin": "Amicotermes spiculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/amicotermes-spiculatus/",
+   "rank": "species",
+   "slug": "amicotermes-spiculatus",
+   "zh": "具针善白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/amicotermes/",
+ "slug": "amicotermes",
+ "version": "2026.11.21",
+ "zh": "善白蚁属"
+}

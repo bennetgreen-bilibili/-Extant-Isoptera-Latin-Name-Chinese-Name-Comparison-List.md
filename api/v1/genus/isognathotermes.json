@@ -1,0 +1,277 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/isognathotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "isognathotermes",
+   "latin": "Isognathotermes",
+   "zh": "等颚白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 16,
+  "subspecies": 4
+ },
+ "latin": "Isognathotermes",
+ "members": [
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "distribution": {
+    "en": "Angola",
+    "es": "Angola",
+    "zh": "安哥拉"
+   },
+   "latin": "Isognathotermes acristatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-acristatus/",
+   "rank": "species",
+   "slug": "isognathotermes-acristatus",
+   "zh": "无冠等颚白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "tropical Africa",
+    "es": "África tropical",
+    "zh": "非洲热带"
+   },
+   "latin": "Isognathotermes bulbifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-bulbifrons/",
+   "rank": "species",
+   "slug": "isognathotermes-bulbifrons",
+   "zh": "球额等颚白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Isognathotermes congoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-congoensis/",
+   "rank": "species",
+   "slug": "isognathotermes-congoensis",
+   "zh": "刚果等颚白蚁"
+  },
+  {
+   "authorship": "Schmitz, 1916",
+   "distribution": {
+    "en": "tropical Africa",
+    "es": "África tropical",
+    "zh": "非洲热带"
+   },
+   "latin": "Isognathotermes finitimus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-finitimus/",
+   "rank": "species",
+   "slug": "isognathotermes-finitimus",
+   "zh": "近邻等颚白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1896",
+   "distribution": {
+    "en": "tropical Africa",
+    "es": "África tropical",
+    "zh": "非洲热带"
+   },
+   "latin": "Isognathotermes fungifaber",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-fungifaber/",
+   "rank": "species",
+   "slug": "isognathotermes-fungifaber",
+   "zh": "菌匠等颚白蚁"
+  },
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Isognathotermes magniplanifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-magniplanifrons/",
+   "rank": "species",
+   "slug": "isognathotermes-magniplanifrons",
+   "zh": "大平额等颚白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1913",
+   "distribution": {
+    "en": "tropical Africa",
+    "es": "África tropical",
+    "zh": "非洲热带"
+   },
+   "latin": "Isognathotermes minitabundus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-minitabundus/",
+   "rank": "species",
+   "slug": "isognathotermes-minitabundus",
+   "zh": "威吓等颚白蚁"
+  },
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "distribution": {
+    "en": "Gabon",
+    "es": "Gabón",
+    "zh": "加蓬"
+   },
+   "latin": "Isognathotermes modicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-modicus/",
+   "rank": "species",
+   "slug": "isognathotermes-modicus",
+   "zh": "中等等颚白蚁"
+  },
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "distribution": {
+    "en": "Congo Republic, Cameroon",
+    "es": "República del Congo, Camerún",
+    "zh": "刚果共和国、喀麦隆"
+   },
+   "latin": "Isognathotermes phallicaecalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-phallicaecalis/",
+   "rank": "species",
+   "slug": "isognathotermes-phallicaecalis",
+   "zh": "阳茎盲囊等颚白蚁"
+  },
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Isognathotermes phalloides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-phalloides/",
+   "rank": "species",
+   "slug": "isognathotermes-phalloides",
+   "zh": "阳茎等颚白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "tropical Africa",
+    "es": "África tropical",
+    "zh": "非洲热带"
+   },
+   "latin": "Isognathotermes planifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-planifrons/",
+   "rank": "species",
+   "slug": "isognathotermes-planifrons",
+   "zh": "平额等颚白蚁"
+  },
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "distribution": {
+    "en": "Angola",
+    "es": "Angola",
+    "zh": "安哥拉"
+   },
+   "latin": "Isognathotermes rectimalatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-rectimalatus/",
+   "rank": "species",
+   "slug": "isognathotermes-rectimalatus",
+   "zh": "直颚等颚白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Cameroon, Democratic Republic of the Congo, Gambia, Guinea, Nigeria, Sudan, Tanzania",
+    "es": "África occidental, Costa de Marfil, Camerún, República Democrática del Congo, Gambia, Guinea, Nigeria, Sudán, Tanzania",
+    "zh": "西非科特迪瓦、喀麦隆、刚果民主共和国、冈比亚、几内亚、尼日利亚、苏丹、坦桑尼亚"
+   },
+   "latin": "Isognathotermes severus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-severus/",
+   "rank": "species",
+   "slug": "isognathotermes-severus",
+   "zh": "严肃等颚白蚁"
+  },
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Isognathotermes similifinitimus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-similifinitimus/",
+   "rank": "species",
+   "slug": "isognathotermes-similifinitimus",
+   "zh": "似近邻等颚白蚁"
+  },
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "latin": "Isognathotermes ugandensis burundii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-ugandensis-burundii/",
+   "rank": "subspecies",
+   "slug": "isognathotermes-ugandensis-burundii",
+   "zh": "布隆迪亚种"
+  },
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "latin": "Isognathotermes ugandensis kenyae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-ugandensis-kenyae/",
+   "rank": "subspecies",
+   "slug": "isognathotermes-ugandensis-kenyae",
+   "zh": "肯尼亚亚种"
+  },
+  {
+   "authorship": "Josens & Deligne, 2025",
+   "latin": "Isognathotermes ugandensis malawii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-ugandensis-malawii/",
+   "rank": "subspecies",
+   "slug": "isognathotermes-ugandensis-malawii",
+   "zh": "马拉维亚种"
+  },
+  {
+   "authorship": "Fuller, 1923",
+   "latin": "Isognathotermes ugandensis ugandensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-ugandensis-ugandensis/",
+   "rank": "subspecies",
+   "slug": "isognathotermes-ugandensis-ugandensis",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Fuller, 1923",
+   "distribution": {
+    "en": "Uganda, Democratic Republic of the Congo, Kenya, Malawi, Rwanda, Tanzania, Zambia",
+    "es": "Uganda, República Democrática del Congo, Kenia, Malaui, Ruanda, Tanzania, Zambia",
+    "zh": "乌干达、刚果民主共和国、肯尼亚、马拉维、卢旺达、坦桑尼亚、赞比亚"
+   },
+   "latin": "Isognathotermes ugandensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-ugandensis/",
+   "rank": "species",
+   "slug": "isognathotermes-ugandensis",
+   "zh": "乌干达等颚白蚁"
+  },
+  {
+   "authorship": "Desneux, 1904",
+   "distribution": {
+    "en": "Cameroon, Democratic Republic of the Congo",
+    "es": "Camerún, República Democrática del Congo",
+    "zh": "喀麦隆、刚果民主共和国"
+   },
+   "latin": "Isognathotermes zenkeri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-zenkeri/",
+   "rank": "species",
+   "slug": "isognathotermes-zenkeri",
+   "zh": "岑克等颚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/isognathotermes/",
+ "slug": "isognathotermes",
+ "version": "2026.11.21",
+ "zh": "等颚白蚁属"
+}

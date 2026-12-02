@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/skatitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "skatitermes",
+   "latin": "Skatitermes",
+   "zh": "洁白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Skatitermes",
+ "members": [
+  {
+   "authorship": "Coaton, 1971",
+   "distribution": {
+    "en": "southern Africa (South Africa)",
+    "es": "África austral (Sudáfrica)",
+    "zh": "非洲南部南非"
+   },
+   "latin": "Skatitermes psammophilus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/skatitermes-psammophilus/",
+   "rank": "species",
+   "slug": "skatitermes-psammophilus",
+   "zh": "喜沙洁白蚁"
+  },
+  {
+   "authorship": "Coaton, 1971",
+   "distribution": {
+    "en": "southern Africa (South Africa)",
+    "es": "África austral (Sudáfrica)",
+    "zh": "非洲南部南非"
+   },
+   "latin": "Skatitermes watti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/skatitermes-watti/",
+   "rank": "species",
+   "slug": "skatitermes-watti",
+   "zh": "瓦特洁白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/skatitermes/",
+ "slug": "skatitermes",
+ "version": "2026.11.21",
+ "zh": "洁白蚁属"
+}

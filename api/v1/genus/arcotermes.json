@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/arcotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "arcotermes",
+   "latin": "Arcotermes",
+   "zh": "弧白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Arcotermes",
+ "members": [
+  {
+   "authorship": "Fan, 1983",
+   "distribution": {
+    "en": "China (Jiangxi)",
+    "es": "China (Jiangxi)",
+    "zh": "中国江西"
+   },
+   "latin": "Arcotermes tubus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/arcotermes-tubus/",
+   "rank": "species",
+   "slug": "arcotermes-tubus",
+   "zh": "管鼻弧白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/arcotermes/",
+ "slug": "arcotermes",
+ "version": "2026.11.21",
+ "zh": "弧白蚁属"
+}

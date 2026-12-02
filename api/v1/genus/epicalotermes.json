@@ -1,0 +1,111 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/epicalotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "epicalotermes",
+   "latin": "Epicalotermes",
+   "zh": "上木白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 6,
+  "subspecies": 0
+ },
+ "latin": "Epicalotermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1918",
+   "distribution": {
+    "en": "Kenya, Eritrea, Ethiopia, Saudi Arabia, Yemen",
+    "es": "Kenia, Eritrea, Etiopía, Arabia Saudita, Yemen",
+    "zh": "肯尼亚、厄立特里亚、埃塞俄比亚、沙特阿拉伯、也门"
+   },
+   "latin": "Epicalotermes aethiopicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/epicalotermes-aethiopicus/",
+   "rank": "species",
+   "slug": "epicalotermes-aethiopicus",
+   "zh": "埃塞俄比亚上木白蚁"
+  },
+  {
+   "authorship": "Wilkinson, 1954",
+   "distribution": {
+    "en": "Kenya, Tanzania",
+    "es": "Kenia, Tanzania",
+    "zh": "肯尼亚、坦桑尼亚"
+   },
+   "latin": "Epicalotermes kempae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/epicalotermes-kempae/",
+   "rank": "species",
+   "slug": "epicalotermes-kempae",
+   "zh": "肯帕上木白蚁"
+  },
+  {
+   "authorship": "Coaton, 1949",
+   "distribution": {
+    "en": "South Africa, Eswatini, Tanzania",
+    "es": "Sudáfrica, Esuatini, Tanzania",
+    "zh": "南非、斯威士兰、坦桑尼亚"
+   },
+   "latin": "Epicalotermes mkuzii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/epicalotermes-mkuzii/",
+   "rank": "species",
+   "slug": "epicalotermes-mkuzii",
+   "zh": "摩库兹上木白蚁"
+  },
+  {
+   "authorship": "Coaton, 1949",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Epicalotermes munroi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/epicalotermes-munroi/",
+   "rank": "species",
+   "slug": "epicalotermes-munroi",
+   "zh": "芒罗上木白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "zh": "巴基斯坦"
+   },
+   "latin": "Epicalotermes pakistanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/epicalotermes-pakistanicus/",
+   "rank": "species",
+   "slug": "epicalotermes-pakistanicus",
+   "zh": "巴基斯坦上木白蚁"
+  },
+  {
+   "authorship": "Krishna, 1962",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Epicalotermes planifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/epicalotermes-planifrons/",
+   "rank": "species",
+   "slug": "epicalotermes-planifrons",
+   "zh": "扁额上木白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/epicalotermes/",
+ "slug": "epicalotermes",
+ "version": "2026.11.21",
+ "zh": "上木白蚁属"
+}

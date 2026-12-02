@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/forficulitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "forficulitermes",
+   "latin": "Forficulitermes",
+   "zh": "剪白蚁属"
+  },
+  "subfamily": {
+   "id": "forficulitermitinae",
+   "latin": "Forficulitermitinae",
+   "zh": "剪白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Forficulitermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1960",
+   "distribution": {
+    "en": "Central Africa, Cameroon",
+    "es": "África central, Camerún",
+    "zh": "中非喀麦隆"
+   },
+   "latin": "Forficulitermes planifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/forficulitermes-planifrons/",
+   "rank": "species",
+   "slug": "forficulitermes-planifrons",
+   "zh": "扁额剪白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/forficulitermes/",
+ "slug": "forficulitermes",
+ "version": "2026.11.21",
+ "zh": "剪白蚁属"
+}

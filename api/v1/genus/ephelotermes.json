@@ -1,0 +1,115 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ephelotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ephelotermes",
+   "latin": "Ephelotermes",
+   "zh": "棒颚白蚁属"
+  },
+  "subfamily": {
+   "id": "termitinae",
+   "latin": "Termitinae",
+   "zh": "白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 6,
+  "subspecies": 0
+ },
+ "latin": "Ephelotermes",
+ "members": [
+  {
+   "authorship": "Hill, 1929",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ephelotermes argutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ephelotermes-argutus/",
+   "rank": "species",
+   "slug": "ephelotermes-argutus",
+   "zh": "清楚棒颚白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Ephelotermes cheeli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ephelotermes-cheeli/",
+   "rank": "species",
+   "slug": "ephelotermes-cheeli",
+   "zh": "奇尔棒颚白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ephelotermes melachoma",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ephelotermes-melachoma/",
+   "rank": "species",
+   "slug": "ephelotermes-melachoma",
+   "zh": "黑垄棒颚白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Ephelotermes paleatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ephelotermes-paleatus/",
+   "rank": "species",
+   "slug": "ephelotermes-paleatus",
+   "zh": "深颏棒颚白蚁"
+  },
+  {
+   "authorship": "Gay, 1971",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ephelotermes persimilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ephelotermes-persimilis/",
+   "rank": "species",
+   "slug": "ephelotermes-persimilis",
+   "zh": "相似棒颚白蚁"
+  },
+  {
+   "authorship": "Hill, 1915",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ephelotermes taylori",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ephelotermes-taylori/",
+   "rank": "species",
+   "slug": "ephelotermes-taylori",
+   "zh": "泰勒棒颚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ephelotermes/",
+ "slug": "ephelotermes",
+ "version": "2026.11.21",
+ "zh": "棒颚白蚁属"
+}

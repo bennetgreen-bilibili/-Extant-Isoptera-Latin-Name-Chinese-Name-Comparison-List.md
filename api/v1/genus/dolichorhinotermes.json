@@ -1,0 +1,124 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/dolichorhinotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "neoisoptera",
+   "latin": "Neoisoptera",
+   "zh": "新等翅类"
+  },
+  "family": {
+   "id": "rhinotermitidae",
+   "latin": "Rhinotermitidae",
+   "zh": "鼻白蚁科"
+  },
+  "genus": {
+   "id": "dolichorhinotermes",
+   "latin": "Dolichorhinotermes",
+   "zh": "狭鼻白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 7,
+  "subspecies": 0
+ },
+ "latin": "Dolichorhinotermes",
+ "members": [
+  {
+   "authorship": "Constantino, 1991",
+   "distribution": {
+    "en": "Brazil, Guyana",
+    "es": "Brasil, Guyana",
+    "zh": "巴西、圭亚那"
+   },
+   "latin": "Dolichorhinotermes japuraensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dolichorhinotermes-japuraensis/",
+   "rank": "species",
+   "slug": "dolichorhinotermes-japuraensis",
+   "zh": "雅普拉狭鼻白蚁"
+  },
+  {
+   "authorship": "Engel & Krishna, 2007",
+   "distribution": {
+    "en": "Bolivia, Ecuador, Peru",
+    "es": "Bolivia, Ecuador, Perú",
+    "zh": "玻利维亚、厄瓜多尔、秘鲁"
+   },
+   "latin": "Dolichorhinotermes lanciarius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dolichorhinotermes-lanciarius/",
+   "rank": "species",
+   "slug": "dolichorhinotermes-lanciarius",
+   "zh": "矛唇狭鼻白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "South America, Brazil, French Guiana, Bolivia",
+    "es": "Sudamérica, Brasil, Guayana Francesa, Bolivia",
+    "zh": "南美洲、巴西、法属圭亚那、玻利维亚"
+   },
+   "latin": "Dolichorhinotermes latilabrum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dolichorhinotermes-latilabrum/",
+   "rank": "species",
+   "slug": "dolichorhinotermes-latilabrum",
+   "zh": "宽唇狭鼻白蚁"
+  },
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "Panama, Colombia",
+    "es": "Panamá, Colombia",
+    "zh": "巴拿马、哥伦比亚"
+   },
+   "latin": "Dolichorhinotermes longidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dolichorhinotermes-longidens/",
+   "rank": "species",
+   "slug": "dolichorhinotermes-longidens",
+   "zh": "长齿狭鼻白蚁"
+  },
+  {
+   "authorship": "Emerson, 1924",
+   "distribution": {
+    "en": "South America, Brazil, Colombia, French Guiana, Ecuador, Guyana, Trinidad and Tobago, Venezuela",
+    "es": "Sudamérica, Brasil, Colombia, Guayana Francesa, Ecuador, Guyana, Trinidad y Tobago, Venezuela",
+    "zh": "南美洲、巴西、哥伦比亚、法属圭亚那、厄瓜多尔、圭亚那、特立尼达和多巴哥、委内瑞拉"
+   },
+   "latin": "Dolichorhinotermes longilabius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dolichorhinotermes-longilabius/",
+   "rank": "species",
+   "slug": "dolichorhinotermes-longilabius",
+   "zh": "长唇狭鼻白蚁"
+  },
+  {
+   "authorship": "Ensaf & Betsch, 2002",
+   "distribution": {
+    "en": "French Guiana",
+    "es": "Guayana Francesa",
+    "zh": "法属圭亚那"
+   },
+   "latin": "Dolichorhinotermes neli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dolichorhinotermes-neli/",
+   "rank": "species",
+   "slug": "dolichorhinotermes-neli",
+   "zh": "内尔狭鼻白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "South America, Guyana, Bolivia, Ecuador, Venezuela",
+    "es": "Sudamérica, Guyana, Bolivia, Ecuador, Venezuela",
+    "zh": "南美洲、圭亚那、玻利维亚、厄瓜多尔、委内瑞拉"
+   },
+   "latin": "Dolichorhinotermes tenebrosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/dolichorhinotermes-tenebrosus/",
+   "rank": "species",
+   "slug": "dolichorhinotermes-tenebrosus",
+   "zh": "暗色狭鼻白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/dolichorhinotermes/",
+ "slug": "dolichorhinotermes",
+ "version": "2026.11.21",
+ "zh": "狭鼻白蚁属"
+}

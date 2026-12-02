@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/labiocapritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "labiocapritermes",
+   "latin": "Labiocapritermes",
+   "zh": "唇扭白蚁属"
+  },
+  "subfamily": {
+   "id": "mirocapritermitinae",
+   "latin": "Mirocapritermitinae",
+   "zh": "瘤白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Labiocapritermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1922",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Labiocapritermes distortus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiocapritermes-distortus/",
+   "rank": "species",
+   "slug": "labiocapritermes-distortus",
+   "zh": "扭曲唇扭白蚁"
+  },
+  {
+   "authorship": "Aiswarya & Sudhikumar, 2026",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Labiocapritermes ghatensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiocapritermes-ghatensis/",
+   "rank": "species",
+   "slug": "labiocapritermes-ghatensis",
+   "zh": "高止唇扭白蚁"
+  },
+  {
+   "authorship": "Amina & Rajmohana, 2025",
+   "distribution": {
+    "en": "India (Kerala)",
+    "es": "India (Kerala)",
+    "zh": "印度（喀拉拉）"
+   },
+   "latin": "Labiocapritermes microcephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiocapritermes-microcephalus/",
+   "rank": "species",
+   "slug": "labiocapritermes-microcephalus",
+   "zh": "小头唇扭白蚁"
+  },
+  {
+   "authorship": "Amina & Rajmohana, 2025",
+   "distribution": {
+    "en": "India (Kerala)",
+    "es": "India (Kerala)",
+    "zh": "印度（喀拉拉）"
+   },
+   "latin": "Labiocapritermes wayanadensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labiocapritermes-wayanadensis/",
+   "rank": "species",
+   "slug": "labiocapritermes-wayanadensis",
+   "zh": "瓦亚纳德唇扭白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/labiocapritermes/",
+ "slug": "labiocapritermes",
+ "version": "2026.11.21",
+ "zh": "唇扭白蚁属"
+}

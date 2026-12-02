@@ -1,0 +1,72 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/microhodotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "teletisoptera",
+   "latin": "Teletisoptera",
+   "zh": "远等翅类"
+  },
+  "family": {
+   "id": "hodotermitidae",
+   "latin": "Hodotermitidae",
+   "zh": "草白蚁科"
+  },
+  "genus": {
+   "id": "microhodotermes",
+   "latin": "Microhodotermes",
+   "zh": "小草白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Microhodotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "Morocco, Algeria",
+    "es": "Marruecos, Argelia",
+    "zh": "摩洛哥、阿尔及利亚"
+   },
+   "latin": "Microhodotermes maroccanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microhodotermes-maroccanus/",
+   "rank": "species",
+   "slug": "microhodotermes-maroccanus",
+   "zh": "摩洛哥小草白蚁"
+  },
+  {
+   "authorship": "Latreille, 1804",
+   "distribution": {
+    "en": "South Africa, Namibia",
+    "es": "Sudáfrica, Namibia",
+    "zh": "南非、纳米比亚"
+   },
+   "latin": "Microhodotermes viator",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microhodotermes-viator/",
+   "rank": "species",
+   "slug": "microhodotermes-viator",
+   "zh": "旅游小草白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1900",
+   "distribution": {
+    "en": "Libya, Egypt, Israel, Tunisia",
+    "es": "Libia, Egipto, Israel, Túnez",
+    "zh": "利比亚、埃及、以色列、突尼斯"
+   },
+   "latin": "Microhodotermes wasmanni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microhodotermes-wasmanni/",
+   "rank": "species",
+   "slug": "microhodotermes-wasmanni",
+   "zh": "沃斯曼小草白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/microhodotermes/",
+ "slug": "microhodotermes",
+ "version": "2026.11.21",
+ "zh": "小草白蚁属"
+}

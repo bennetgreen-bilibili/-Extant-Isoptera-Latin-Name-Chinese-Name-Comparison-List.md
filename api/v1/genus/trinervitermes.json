@@ -1,0 +1,310 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/trinervitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "trinervitermes",
+   "latin": "Trinervitermes",
+   "zh": "三脉白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 21,
+  "subspecies": 0
+ },
+ "latin": "Trinervitermes",
+ "members": [
+  {
+   "authorship": "Harris, 1957",
+   "distribution": {
+    "en": "Saudi Arabia, Yemen",
+    "es": "Arabia Saudita, Yemen",
+    "zh": "沙特阿拉伯、也门"
+   },
+   "latin": "Trinervitermes arabiae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-arabiae/",
+   "rank": "species",
+   "slug": "trinervitermes-arabiae",
+   "zh": "阿拉伯三脉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1905",
+   "distribution": {
+    "en": "Namibia, Republic of the Congo (Brazzaville), Kenya, Democratic Republic of the Congo (Kinshasa), Malawi, Mozambique, Nigeria, Tanzania, Uganda, Zambia, Zimbabwe",
+    "es": "Namibia, República del Congo (Brazavila), Kenia, República Democrática del Congo (Kinsasa), Malaui, Mozambique, Nigeria, Tanzania, Uganda, Zambia, Zimbabue",
+    "zh": "纳米比亚、刚果（布）、肯尼亚、刚果民主共和国、马拉维、莫桑比克、尼日利亚、坦桑尼亚、乌干达、赞比亚、津巴布韦"
+   },
+   "latin": "Trinervitermes bettonianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-bettonianus/",
+   "rank": "species",
+   "slug": "trinervitermes-bettonianus",
+   "zh": "贝顿三脉白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "India, Pakistan, Sri Lanka",
+    "es": "India, Pakistán, Sri Lanka",
+    "zh": "印度、巴基斯坦、斯里兰卡"
+   },
+   "latin": "Trinervitermes biformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-biformis/",
+   "rank": "species",
+   "slug": "trinervitermes-biformis",
+   "zh": "二型三脉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1902",
+   "distribution": {
+    "en": "Eritrea, Democratic Republic of the Congo, Ethiopia, Kenya, Malawi, Namibia, South Africa, Eswatini, Tanzania, Uganda, Zambia, Zimbabwe",
+    "es": "Eritrea, República Democrática del Congo, Etiopía, Kenia, Malaui, Namibia, Sudáfrica, Esuatini, Tanzania, Uganda, Zambia, Zimbabue",
+    "zh": "厄立特里亚、刚果民主共和国、埃塞俄比亚、肯尼亚、马拉维、纳米比亚、南非、斯威士兰、坦桑尼亚、乌干达、赞比亚、津巴布韦"
+   },
+   "latin": "Trinervitermes dispar",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-dispar/",
+   "rank": "species",
+   "slug": "trinervitermes-dispar",
+   "zh": "不同三脉白蚁"
+  },
+  {
+   "authorship": "Bathellier, 1927",
+   "distribution": {
+    "en": "Vietnam",
+    "es": "Vietnam",
+    "zh": "越南"
+   },
+   "latin": "Trinervitermes disparatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-disparatus/",
+   "rank": "species",
+   "slug": "trinervitermes-disparatus",
+   "zh": "分离三脉白蚁"
+  },
+  {
+   "authorship": "Chatterjee & Thakur, 1965",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Trinervitermes fletcheri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-fletcheri/",
+   "rank": "species",
+   "slug": "trinervitermes-fletcheri",
+   "zh": "弗莱彻三脉白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1897",
+   "distribution": {
+    "en": "Côte d'Ivoire, Senegal, Togo, Ghana, Nigeria, Burkina Faso, Democratic Republic of the Congo, Ethiopia, Mali, Mauritania, Sierra Leone, Sudan, Uganda",
+    "es": "Costa de Marfil, Senegal, Togo, Ghana, Nigeria, Burkina Faso, República Democrática del Congo, Etiopía, Malí, Mauritania, Sierra Leona, Sudán, Uganda",
+    "zh": "科特迪瓦、塞内加尔、多哥、加纳、尼日利亚、布基纳法索、刚果民主共和国、埃塞俄比亚、马里、毛里塔尼亚、塞拉利昂、苏丹、乌干达"
+   },
+   "latin": "Trinervitermes geminatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-geminatus/",
+   "rank": "species",
+   "slug": "trinervitermes-geminatus",
+   "zh": "成对三脉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Angola, Burundi, Democratic Republic of the Congo (Kinshasa), Kenya, Rwanda, Tanzania, Uganda, Zambia, Democratic Republic of the Congo (Kinshasa)",
+    "es": "Angola, Burundi, República Democrática del Congo (Kinsasa), Kenia, Ruanda, Tanzania, Uganda, Zambia, República Democrática del Congo (Kinsasa)",
+    "zh": "安哥拉、布隆迪、刚果（金）、肯尼亚、卢旺达、坦桑尼亚、乌干达、赞比亚、刚果民主共和国"
+   },
+   "latin": "Trinervitermes gratiosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-gratiosus/",
+   "rank": "species",
+   "slug": "trinervitermes-gratiosus",
+   "zh": "常见三脉白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Trinervitermes indicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-indicus/",
+   "rank": "species",
+   "slug": "trinervitermes-indicus",
+   "zh": "印度三脉白蚁"
+  },
+  {
+   "authorship": "Mathur & Sen-Sarma, 1959",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Trinervitermes nigrirostris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-nigrirostris/",
+   "rank": "species",
+   "slug": "trinervitermes-nigrirostris",
+   "zh": "黑鼻三脉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "Côte d'Ivoire, Senegal, Togo, Burkina Faso, Nigeria, Central Africa, Democratic Republic of the Congo, Ethiopia, Ghana, Guinea-Bissau, Sierra Leone, Uganda",
+    "es": "Costa de Marfil, Senegal, Togo, Burkina Faso, Nigeria, África central, República Democrática del Congo, Etiopía, Ghana, Guinea-Bisáu, Sierra Leona, Uganda",
+    "zh": "科特迪瓦、塞内加尔、多哥、布基纳法索、尼日利亚、中非、刚果民主共和国、埃塞俄比亚、加纳、几内亚比绍、塞拉利昂、乌干达"
+   },
+   "latin": "Trinervitermes occidentalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-occidentalis/",
+   "rank": "species",
+   "slug": "trinervitermes-occidentalis",
+   "zh": "西部三脉白蚁"
+  },
+  {
+   "authorship": "Trägårdh, 1904",
+   "distribution": {
+    "en": "Côte d'Ivoire, Togo, Burkina Faso, Benin, Central Africa, Chad, Democratic Republic of the Congo, Ethiopia, Ghana, Mali, Nigeria, Senegal, Sudan, Uganda",
+    "es": "Costa de Marfil, Togo, Burkina Faso, Benín, África central, Chad, República Democrática del Congo, Etiopía, Ghana, Malí, Nigeria, Senegal, Sudán, Uganda",
+    "zh": "科特迪瓦、多哥、布基纳法索、贝宁、中非、乍得、刚果民主共和国、埃塞俄比亚、加纳、马里、尼日利亚、塞内加尔、苏丹、乌干达"
+   },
+   "latin": "Trinervitermes oeconomus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-oeconomus/",
+   "rank": "species",
+   "slug": "trinervitermes-oeconomus",
+   "zh": "根三脉白蚁"
+  },
+  {
+   "authorship": "Hagen, 1859",
+   "distribution": {
+    "en": "Sri Lanka, India",
+    "es": "Sri Lanka, India",
+    "zh": "斯里兰卡、印度"
+   },
+   "latin": "Trinervitermes rabidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-rabidus/",
+   "rank": "species",
+   "slug": "trinervitermes-rabidus",
+   "zh": "狂猛三脉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "South Africa, Ethiopia, Malawi, Tanzania, Zimbabwe",
+    "es": "Sudáfrica, Etiopía, Malaui, Tanzania, Zimbabue",
+    "zh": "南非、埃塞俄比亚、马拉维、坦桑尼亚、津巴布韦"
+   },
+   "latin": "Trinervitermes rapulum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-rapulum/",
+   "rank": "species",
+   "slug": "trinervitermes-rapulum",
+   "zh": "蔓菁三脉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Côte d'Ivoire, Angola, Botswana, Central Africa, Republic of the Congo, Democratic Republic of the Congo, Namibia, South Africa, Tanzania, Zambia, Zimbabwe",
+    "es": "Costa de Marfil, Angola, Botsuana, África central, República del Congo, República Democrática del Congo, Namibia, Sudáfrica, Tanzania, Zambia, Zimbabue",
+    "zh": "科特迪瓦、安哥拉、博茨瓦纳、中非、刚果共和国、刚果民主共和国、纳米比亚、南非、坦桑尼亚、赞比亚、津巴布韦"
+   },
+   "latin": "Trinervitermes rhodesiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-rhodesiensis/",
+   "rank": "species",
+   "slug": "trinervitermes-rhodesiensis",
+   "zh": "罗得西亚三脉白蚁"
+  },
+  {
+   "authorship": "Sands, 1965",
+   "distribution": {
+    "en": "Saudi Arabia, Yemen",
+    "es": "Arabia Saudita, Yemen",
+    "zh": "沙特阿拉伯、也门"
+   },
+   "latin": "Trinervitermes saudiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-saudiensis/",
+   "rank": "species",
+   "slug": "trinervitermes-saudiensis",
+   "zh": "沙特三脉白蚁"
+  },
+  {
+   "authorship": "Bose, 1984",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Trinervitermes sensarmai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-sensarmai/",
+   "rank": "species",
+   "slug": "trinervitermes-sensarmai",
+   "zh": "森萨尔马三脉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "Mali",
+    "es": "Malí",
+    "zh": "马里"
+   },
+   "latin": "Trinervitermes sudanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-sudanicus/",
+   "rank": "species",
+   "slug": "trinervitermes-sudanicus",
+   "zh": "苏丹三脉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "Côte d'Ivoire, Senegal, Togo, Burkina Faso, India, Niger, Benin, Eritrea, Ethiopia, Ghana, Guinea, Mali, Nigeria, Sierra Leone, Sudan, Uganda",
+    "es": "Costa de Marfil, Senegal, Togo, Burkina Faso, India, Níger, Benín, Eritrea, Etiopía, Ghana, Guinea, Malí, Nigeria, Sierra Leona, Sudán, Uganda",
+    "zh": "科特迪瓦、塞内加尔、多哥、布基纳法索、印度、尼日尔、贝宁、厄立特里亚、埃塞俄比亚、加纳、几内亚、马里、尼日利亚、塞拉利昂、苏丹、乌干达"
+   },
+   "latin": "Trinervitermes togoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-togoensis/",
+   "rank": "species",
+   "slug": "trinervitermes-togoensis",
+   "zh": "多哥兰三脉白蚁"
+  },
+  {
+   "authorship": "Rambur, 1842",
+   "distribution": {
+    "en": "Senegal, Côte d'Ivoire, Burkina Faso, Nigeria, South Africa, Gambia, Central Africa, Chad, Democratic Republic of the Congo, Ghana, Guinea, Guinea-Bissau, Liberia, Uganda",
+    "es": "Senegal, Costa de Marfil, Burkina Faso, Nigeria, Sudáfrica, Gambia, África central, Chad, República Democrática del Congo, Ghana, Guinea, Guinea-Bisáu, Liberia, Uganda",
+    "zh": "塞内加尔、科特迪瓦、布基纳法索、尼日利亚、南非、冈比亚、中非、乍得、刚果民主共和国、加纳、几内亚、几内亚比绍、利比里亚、乌干达"
+   },
+   "latin": "Trinervitermes trinervius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-trinervius/",
+   "rank": "species",
+   "slug": "trinervitermes-trinervius",
+   "zh": "三脉三脉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "South Africa, Namibia, Democratic Republic of the Congo (Kinshasa), Democratic Republic of the Congo (Kinshasa), Lesotho, Mozambique, Eswatini, Zimbabwe",
+    "es": "Sudáfrica, Namibia, República Democrática del Congo (Kinsasa), República Democrática del Congo (Kinsasa), Lesoto, Mozambique, Esuatini, Zimbabue",
+    "zh": "南非、纳米比亚、刚果（金）、刚果民主共和国、莱索托、莫桑比克、斯威士兰、津巴布韦"
+   },
+   "latin": "Trinervitermes trinervoides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-trinervoides/",
+   "rank": "species",
+   "slug": "trinervitermes-trinervoides",
+   "zh": "似三脉三脉白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/trinervitermes/",
+ "slug": "trinervitermes",
+ "version": "2026.11.21",
+ "zh": "三脉白蚁属"
+}

@@ -1,0 +1,232 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/orthognathotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "orthognathotermes",
+   "latin": "Orthognathotermes",
+   "zh": "直颚白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 15,
+  "subspecies": 0
+ },
+ "latin": "Orthognathotermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1949",
+   "distribution": {
+    "en": "Brazil, Guiana Shield, Bolivia, Paraguay, Peru",
+    "es": "Brasil, escudo guayanés, Bolivia, Paraguay, Perú",
+    "zh": "巴西、圭亚那地盾、玻利维亚、巴拉圭、秘鲁"
+   },
+   "latin": "Orthognathotermes aduncus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-aduncus/",
+   "rank": "species",
+   "slug": "orthognathotermes-aduncus",
+   "zh": "具钩直颚白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Orthognathotermes brevipilosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-brevipilosus/",
+   "rank": "species",
+   "slug": "orthognathotermes-brevipilosus",
+   "zh": "短毛直颚白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil, Guiana Shield",
+    "es": "Brasil, escudo guayanés",
+    "zh": "巴西、圭亚那地盾"
+   },
+   "latin": "Orthognathotermes gibberorum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-gibberorum/",
+   "rank": "species",
+   "slug": "orthognathotermes-gibberorum",
+   "zh": "驼背直颚白蚁"
+  },
+  {
+   "authorship": "Raw & Egler, 1985",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Orthognathotermes heberi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-heberi/",
+   "rank": "species",
+   "slug": "orthognathotermes-heberi",
+   "zh": "希伯直颚白蚁"
+  },
+  {
+   "authorship": "Constantino, 1991",
+   "distribution": {
+    "en": "Brazil, Guiana Shield",
+    "es": "Brasil, escudo guayanés",
+    "zh": "巴西、圭亚那地盾"
+   },
+   "latin": "Orthognathotermes humilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-humilis/",
+   "rank": "species",
+   "slug": "orthognathotermes-humilis",
+   "zh": "小直颚白蚁"
+  },
+  {
+   "authorship": "Araujo, 1977",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Orthognathotermes insignis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-insignis/",
+   "rank": "species",
+   "slug": "orthognathotermes-insignis",
+   "zh": "醒目直颚白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2009",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Orthognathotermes longilamina",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-longilamina/",
+   "rank": "species",
+   "slug": "orthognathotermes-longilamina",
+   "zh": "长刀直颚白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Brazil, Bolivia",
+    "es": "Brasil, Bolivia",
+    "zh": "巴西、玻利维亚"
+   },
+   "latin": "Orthognathotermes macrocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-macrocephalus/",
+   "rank": "species",
+   "slug": "orthognathotermes-macrocephalus",
+   "zh": "大头直颚白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2009",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Orthognathotermes mirim",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-mirim/",
+   "rank": "species",
+   "slug": "orthognathotermes-mirim",
+   "zh": "小兵直颚白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2009",
+   "distribution": {
+    "en": "Brazil, Paraguay",
+    "es": "Brasil, Paraguay",
+    "zh": "巴西、巴拉圭"
+   },
+   "latin": "Orthognathotermes okeyma",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-okeyma/",
+   "rank": "species",
+   "slug": "orthognathotermes-okeyma",
+   "zh": "无巢直颚白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1903",
+   "distribution": {
+    "en": "Brazil, Paraguay",
+    "es": "Brasil, Paraguay",
+    "zh": "巴西、巴拉圭"
+   },
+   "latin": "Orthognathotermes orthognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-orthognathus/",
+   "rank": "species",
+   "slug": "orthognathotermes-orthognathus",
+   "zh": "直颚直颚白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2009",
+   "distribution": {
+    "en": "Brazil, Venezuela",
+    "es": "Brasil, Venezuela",
+    "zh": "巴西、委内瑞拉"
+   },
+   "latin": "Orthognathotermes pilosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-pilosus/",
+   "rank": "species",
+   "slug": "orthognathotermes-pilosus",
+   "zh": "多毛直颚白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2009",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Orthognathotermes tubesauassu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-tubesauassu/",
+   "rank": "species",
+   "slug": "orthognathotermes-tubesauassu",
+   "zh": "大眼直颚白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2009",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Orthognathotermes uncimandibularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-uncimandibularis/",
+   "rank": "species",
+   "slug": "orthognathotermes-uncimandibularis",
+   "zh": "钩颚直颚白蚁"
+  },
+  {
+   "authorship": "Snyder, 1923",
+   "distribution": {
+    "en": "Amazon region, Colombia, Panama",
+    "es": "región amazónica, Colombia, Panamá",
+    "zh": "亚马孙地区、哥伦比亚、巴拿马"
+   },
+   "latin": "Orthognathotermes wheeleri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-wheeleri/",
+   "rank": "species",
+   "slug": "orthognathotermes-wheeleri",
+   "zh": "惠勒直颚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/orthognathotermes/",
+ "slug": "orthognathotermes",
+ "version": "2026.11.21",
+ "zh": "直颚白蚁属"
+}

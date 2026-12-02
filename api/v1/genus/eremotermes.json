@@ -1,0 +1,167 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/eremotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "eremotermes",
+   "latin": "Eremotermes",
+   "zh": "漠白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 10,
+  "subspecies": 0
+ },
+ "latin": "Eremotermes",
+ "members": [
+  {
+   "authorship": "Spaeth, 1964",
+   "distribution": {
+    "en": "Israel",
+    "es": "Israel",
+    "zh": "以色列"
+   },
+   "latin": "Eremotermes arctus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-arctus/",
+   "rank": "species",
+   "slug": "eremotermes-arctus",
+   "zh": "短窄漠白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Eremotermes dehraduni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-dehraduni/",
+   "rank": "species",
+   "slug": "eremotermes-dehraduni",
+   "zh": "德拉敦漠白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India, Pakistan",
+    "es": "India, Pakistán",
+    "zh": "印度、巴基斯坦"
+   },
+   "latin": "Eremotermes fletcheri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-fletcheri/",
+   "rank": "species",
+   "slug": "eremotermes-fletcheri",
+   "zh": "弗莱彻漠白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1911",
+   "distribution": {
+    "en": "Libya, Tunisia",
+    "es": "Libia, Túnez",
+    "zh": "利比亚、突尼斯"
+   },
+   "latin": "Eremotermes indicatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-indicatus/",
+   "rank": "species",
+   "slug": "eremotermes-indicatus",
+   "zh": "指示漠白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Eremotermes madrasicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-madrasicus/",
+   "rank": "species",
+   "slug": "eremotermes-madrasicus",
+   "zh": "马德拉斯漠白蚁"
+  },
+  {
+   "authorship": "Harris, 1960",
+   "distribution": {
+    "en": "Nigeria, Sudan, Yemen",
+    "es": "Nigeria, Sudán, Yemen",
+    "zh": "尼日利亚、苏丹、也门"
+   },
+   "latin": "Eremotermes nanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-nanus/",
+   "rank": "species",
+   "slug": "eremotermes-nanus",
+   "zh": "侏儒漠白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1955",
+   "distribution": {
+    "en": "India, Pakistan",
+    "es": "India, Pakistán",
+    "zh": "印度、巴基斯坦"
+   },
+   "latin": "Eremotermes neoparadoxalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-neoparadoxalis/",
+   "rank": "species",
+   "slug": "eremotermes-neoparadoxalis",
+   "zh": "新奇异漠白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "India, Pakistan",
+    "es": "India, Pakistán",
+    "zh": "印度、巴基斯坦"
+   },
+   "latin": "Eremotermes paradoxalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-paradoxalis/",
+   "rank": "species",
+   "slug": "eremotermes-paradoxalis",
+   "zh": "奇异漠白蚁"
+  },
+  {
+   "authorship": "Thakur, 1989",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Eremotermes sanyuktae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-sanyuktae/",
+   "rank": "species",
+   "slug": "eremotermes-sanyuktae",
+   "zh": "女神漠白蚁"
+  },
+  {
+   "authorship": "Mampouya, Fleck & Nel, 1997",
+   "distribution": {
+    "en": "Senegal",
+    "es": "Senegal",
+    "zh": "塞内加尔"
+   },
+   "latin": "Eremotermes senegalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-senegalensis/",
+   "rank": "species",
+   "slug": "eremotermes-senegalensis",
+   "zh": "塞内加尔漠白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/eremotermes/",
+ "slug": "eremotermes",
+ "version": "2026.11.21",
+ "zh": "漠白蚁属"
+}

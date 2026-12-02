@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/planicapritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "planicapritermes",
+   "latin": "Planicapritermes",
+   "zh": "平扭白蚁属"
+  },
+  "subfamily": {
+   "id": "neocapritermitinae",
+   "latin": "Neocapritermitinae",
+   "zh": "新扭白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Planicapritermes",
+ "members": [
+  {
+   "authorship": "Constantino, 1998",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Planicapritermes longilabrum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/planicapritermes-longilabrum/",
+   "rank": "species",
+   "slug": "planicapritermes-longilabrum",
+   "zh": "长唇平扭白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Guyana, Bolivia, Ecuador, Suriname, Venezuela",
+    "es": "Brasil, Colombia, Guayana Francesa, Guyana, Bolivia, Ecuador, Surinam, Venezuela",
+    "zh": "巴西、哥伦比亚、法属圭亚那、圭亚那、玻利维亚、厄瓜多尔、苏里南、委内瑞拉"
+   },
+   "latin": "Planicapritermes planiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/planicapritermes-planiceps/",
+   "rank": "species",
+   "slug": "planicapritermes-planiceps",
+   "zh": "平头平扭白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/planicapritermes/",
+ "slug": "planicapritermes",
+ "version": "2026.11.21",
+ "zh": "平扭白蚁属"
+}

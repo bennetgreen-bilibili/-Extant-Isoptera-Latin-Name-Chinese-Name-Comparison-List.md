@@ -1,0 +1,336 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/syntermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "syntermes",
+   "latin": "Syntermes",
+   "zh": "聚白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 23,
+  "subspecies": 0
+ },
+ "latin": "Syntermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1945",
+   "distribution": {
+    "en": "Brazil, Peru, Bolivia, Ecuador, French Guiana, Venezuela, Colombia, Suriname, Guyana",
+    "es": "Brasil, Perú, Bolivia, Ecuador, Guayana Francesa, Venezuela, Colombia, Surinam, Guyana",
+    "zh": "巴西、秘鲁、玻利维亚、厄瓜多尔、法属圭亚那、委内瑞拉、哥伦比亚、苏里南、圭亚那"
+   },
+   "latin": "Syntermes aculeosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-aculeosus/",
+   "rank": "species",
+   "slug": "syntermes-aculeosus",
+   "zh": "胸刺聚白蚁"
+  },
+  {
+   "authorship": "Constantino, 1995",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Syntermes barbatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-barbatus/",
+   "rank": "species",
+   "slug": "syntermes-barbatus",
+   "zh": "倒钩聚白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Bolivia, Argentina",
+    "es": "Bolivia, Argentina",
+    "zh": "玻利维亚、阿根廷"
+   },
+   "latin": "Syntermes bolivianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-bolivianus/",
+   "rank": "species",
+   "slug": "syntermes-bolivianus",
+   "zh": "玻利维亚聚白蚁"
+  },
+  {
+   "authorship": "Emerson, 1945",
+   "distribution": {
+    "en": "Colombia, Guyana",
+    "es": "Colombia, Guyana",
+    "zh": "哥伦比亚、圭亚那"
+   },
+   "latin": "Syntermes brevimalatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-brevimalatus/",
+   "rank": "species",
+   "slug": "syntermes-brevimalatus",
+   "zh": "短颚聚白蚁"
+  },
+  {
+   "authorship": "Emerson, 1945",
+   "distribution": {
+    "en": "Brazil, French Guiana, Guyana",
+    "es": "Brasil, Guayana Francesa, Guyana",
+    "zh": "巴西、法属圭亚那、圭亚那"
+   },
+   "latin": "Syntermes calvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-calvus/",
+   "rank": "species",
+   "slug": "syntermes-calvus",
+   "zh": "无毛聚白蚁"
+  },
+  {
+   "authorship": "Constantino, 1995",
+   "distribution": {
+    "en": "Brazil, Bolivia",
+    "es": "Brasil, Bolivia",
+    "zh": "巴西、玻利维亚"
+   },
+   "latin": "Syntermes cearensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-cearensis/",
+   "rank": "species",
+   "slug": "syntermes-cearensis",
+   "zh": "塞阿腊聚白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Colombia, Bolivia, Brazil, Peru, Ecuador",
+    "es": "Colombia, Bolivia, Brasil, Perú, Ecuador",
+    "zh": "哥伦比亚、玻利维亚、巴西、秘鲁、厄瓜多尔"
+   },
+   "latin": "Syntermes chaquimayensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-chaquimayensis/",
+   "rank": "species",
+   "slug": "syntermes-chaquimayensis",
+   "zh": "查基马约聚白蚁"
+  },
+  {
+   "authorship": "Constantino, 1995",
+   "distribution": {
+    "en": "Colombia, Brazil",
+    "es": "Colombia, Brasil",
+    "zh": "哥伦比亚、巴西"
+   },
+   "latin": "Syntermes crassilabrum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-crassilabrum/",
+   "rank": "species",
+   "slug": "syntermes-crassilabrum",
+   "zh": "厚唇聚白蚁"
+  },
+  {
+   "authorship": "Burmeister, 1839",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Syntermes dirus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-dirus/",
+   "rank": "species",
+   "slug": "syntermes-dirus",
+   "zh": "可怕聚白蚁"
+  },
+  {
+   "authorship": "Rambur, 1842",
+   "distribution": {
+    "en": "Brazil, French Guiana, Suriname, Venezuela, Bolivia, Guyana",
+    "es": "Brasil, Guayana Francesa, Surinam, Venezuela, Bolivia, Guyana",
+    "zh": "巴西、法属圭亚那、苏里南、委内瑞拉、玻利维亚、圭亚那"
+   },
+   "latin": "Syntermes grandis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-grandis/",
+   "rank": "species",
+   "slug": "syntermes-grandis",
+   "zh": "大聚白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1945",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Syntermes insidians",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-insidians/",
+   "rank": "species",
+   "slug": "syntermes-insidians",
+   "zh": "隐蔽聚白蚁"
+  },
+  {
+   "authorship": "Constantino, 1995",
+   "distribution": {
+    "en": "Brazil, Colombia",
+    "es": "Brasil, Colombia",
+    "zh": "巴西、哥伦比亚"
+   },
+   "latin": "Syntermes longiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-longiceps/",
+   "rank": "species",
+   "slug": "syntermes-longiceps",
+   "zh": "长头聚白蚁"
+  },
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Syntermes magnoculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-magnoculus/",
+   "rank": "species",
+   "slug": "syntermes-magnoculus",
+   "zh": "大眼聚白蚁"
+  },
+  {
+   "authorship": "Burmeister, 1839",
+   "distribution": {
+    "en": "Brazil, Colombia, Peru, French Guiana, Venezuela, Bolivia, Ecuador, Guyana, Suriname",
+    "es": "Brasil, Colombia, Perú, Guayana Francesa, Venezuela, Bolivia, Ecuador, Guyana, Surinam",
+    "zh": "巴西、哥伦比亚、秘鲁、法属圭亚那、委内瑞拉、玻利维亚、厄瓜多尔、圭亚那、苏里南"
+   },
+   "latin": "Syntermes molestus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-molestus/",
+   "rank": "species",
+   "slug": "syntermes-molestus",
+   "zh": "讨厌聚白蚁"
+  },
+  {
+   "authorship": "Constantino, 1995",
+   "distribution": {
+    "en": "Brazil, Colombia, Argentina, Bolivia, Paraguay",
+    "es": "Brasil, Colombia, Argentina, Bolivia, Paraguay",
+    "zh": "巴西、哥伦比亚、阿根廷、玻利维亚、巴拉圭"
+   },
+   "latin": "Syntermes nanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-nanus/",
+   "rank": "species",
+   "slug": "syntermes-nanus",
+   "zh": "侏儒聚白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Brazil, Paraguay, Argentina, Bolivia",
+    "es": "Brasil, Paraguay, Argentina, Bolivia",
+    "zh": "巴西、巴拉圭、阿根廷、玻利维亚"
+   },
+   "latin": "Syntermes obtusus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-obtusus/",
+   "rank": "species",
+   "slug": "syntermes-obtusus",
+   "zh": "迟钝聚白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1923",
+   "distribution": {
+    "en": "Brazil, Venezuela, Colombia, French Guiana, Guyana",
+    "es": "Brasil, Venezuela, Colombia, Guayana Francesa, Guyana",
+    "zh": "巴西、委内瑞拉、哥伦比亚、法属圭亚那、圭亚那"
+   },
+   "latin": "Syntermes parallelus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-parallelus/",
+   "rank": "species",
+   "slug": "syntermes-parallelus",
+   "zh": "平行聚白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Brazil, Bolivia, Peru",
+    "es": "Brasil, Bolivia, Perú",
+    "zh": "巴西、玻利维亚、秘鲁"
+   },
+   "latin": "Syntermes peruanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-peruanus/",
+   "rank": "species",
+   "slug": "syntermes-peruanus",
+   "zh": "秘鲁聚白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1945",
+   "distribution": {
+    "en": "Brazil, Bolivia",
+    "es": "Brasil, Bolivia",
+    "zh": "巴西、玻利维亚"
+   },
+   "latin": "Syntermes praecellens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-praecellens/",
+   "rank": "species",
+   "slug": "syntermes-praecellens",
+   "zh": "优越聚白蚁"
+  },
+  {
+   "authorship": "Latreille, 1804",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Guyana, Bolivia, Suriname, Peru, Ecuador, Venezuela",
+    "es": "Brasil, Colombia, Guayana Francesa, Guyana, Bolivia, Surinam, Perú, Ecuador, Venezuela",
+    "zh": "巴西、哥伦比亚、法属圭亚那、圭亚那、玻利维亚、苏里南、秘鲁、厄瓜多尔、委内瑞拉"
+   },
+   "latin": "Syntermes spinosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-spinosus/",
+   "rank": "species",
+   "slug": "syntermes-spinosus",
+   "zh": "多刺聚白蚁"
+  },
+  {
+   "authorship": "Constantino, 1995",
+   "distribution": {
+    "en": "Brazil, Colombia",
+    "es": "Brasil, Colombia",
+    "zh": "巴西、哥伦比亚"
+   },
+   "latin": "Syntermes tanygnathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-tanygnathus/",
+   "rank": "species",
+   "slug": "syntermes-tanygnathus",
+   "zh": "长颚聚白蚁"
+  },
+  {
+   "authorship": "Emerson, 1924",
+   "distribution": {
+    "en": "Colombia, French Guiana, Brazil, Guyana, Suriname, Panama, Venezuela",
+    "es": "Colombia, Guayana Francesa, Brasil, Guyana, Surinam, Panamá, Venezuela",
+    "zh": "哥伦比亚、法属圭亚那、巴西、圭亚那、苏里南、巴拿马、委内瑞拉"
+   },
+   "latin": "Syntermes territus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-territus/",
+   "rank": "species",
+   "slug": "syntermes-territus",
+   "zh": "受惊聚白蚁"
+  },
+  {
+   "authorship": "Emerson, 1945",
+   "distribution": {
+    "en": "Brazil, Paraguay",
+    "es": "Brasil, Paraguay",
+    "zh": "巴西、巴拉圭"
+   },
+   "latin": "Syntermes wheeleri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-wheeleri/",
+   "rank": "species",
+   "slug": "syntermes-wheeleri",
+   "zh": "惠勒聚白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/syntermes/",
+ "slug": "syntermes",
+ "version": "2026.11.21",
+ "zh": "聚白蚁属"
+}

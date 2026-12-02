@@ -21,6 +21,10 @@
    "count": 328,
    "url": "https://termite-extant-isoptera.org/data/name-issues.json"
   },
+  "genera": {
+   "count": 326,
+   "urlTemplate": "https://termite-extant-isoptera.org/api/v1/genus/{slug}.json"
+  },
   "names": {
    "entries": 11486,
    "url": "https://termite-extant-isoptera.org/api/v1/names.json"

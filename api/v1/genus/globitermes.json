@@ -1,0 +1,144 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/globitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "globitermes",
+   "latin": "Globitermes",
+   "zh": "球白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 7,
+  "subspecies": 2
+ },
+ "latin": "Globitermes",
+ "members": [
+  {
+   "authorship": "Han, 1987",
+   "distribution": {
+    "en": "Yunnan (Jinghong 500 m), China",
+    "es": "Yunnan (Jinghong 500 m), China",
+    "zh": "云南（景洪 500 m）、中国"
+   },
+   "latin": "Globitermes brachycerastes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-brachycerastes/",
+   "rank": "species",
+   "slug": "globitermes-brachycerastes",
+   "zh": "短角球白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "latin": "Globitermes globosus depilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-globosus-depilis/",
+   "rank": "subspecies",
+   "slug": "globitermes-globosus-depilis",
+   "zh": "无毛亚种"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "latin": "Globitermes globosus globosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-globosus-globosus/",
+   "rank": "subspecies",
+   "slug": "globitermes-globosus-globosus",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Southeast Asian islands, Malay Archipelago",
+    "es": "islas del Sudeste asiático, archipiélago malayo",
+    "zh": "东南亚岛屿、南洋群岛"
+   },
+   "latin": "Globitermes globosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-globosus/",
+   "rank": "species",
+   "slug": "globitermes-globosus",
+   "zh": "球形球白蚁"
+  },
+  {
+   "authorship": "Huang & Zhu, 1990",
+   "distribution": {
+    "en": "Yunnan (Mengla 660 m), China",
+    "es": "Yunnan (Mengla 660 m), China",
+    "zh": "云南（勐腊 660 m）、中国"
+   },
+   "latin": "Globitermes menglaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-menglaensis/",
+   "rank": "species",
+   "slug": "globitermes-menglaensis",
+   "zh": "勐腊球白蚁"
+  },
+  {
+   "authorship": "Zhu & Huang, 1990",
+   "distribution": {
+    "en": "Yunnan (Mengla Mengbang 640 m), China",
+    "es": "Yunnan (Mengla Mengbang 640 m), China",
+    "zh": "云南（勐腊勐棒 640 m）、中国"
+   },
+   "latin": "Globitermes mengpengensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-mengpengensis/",
+   "rank": "species",
+   "slug": "globitermes-mengpengensis",
+   "zh": "勐捧球白蚁"
+  },
+  {
+   "authorship": "Han, 1987",
+   "distribution": {
+    "en": "Yunnan (Jinghong Damenglong), China",
+    "es": "Yunnan (Jinghong Damenglong), China",
+    "zh": "云南（景洪大勐龙）、中国"
+   },
+   "latin": "Globitermes minor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-minor/",
+   "rank": "species",
+   "slug": "globitermes-minor",
+   "zh": "小球白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "mainland Southeast Asia, Indochinese Peninsula, insular Southeast Asia, Malay Archipelago, China",
+    "es": "Sudeste asiático continental, península de Indochina, Sudeste asiático insular, archipiélago malayo, China",
+    "zh": "东南亚大陆、中南半岛、东南亚岛屿、南洋群岛、中国"
+   },
+   "latin": "Globitermes sulphureus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-sulphureus/",
+   "rank": "species",
+   "slug": "globitermes-sulphureus",
+   "zh": "黄球白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Southeast Asian islands, Malay Archipelago",
+    "es": "islas del Sudeste asiático, archipiélago malayo",
+    "zh": "东南亚岛屿、南洋群岛"
+   },
+   "latin": "Globitermes vadaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-vadaensis/",
+   "rank": "species",
+   "slug": "globitermes-vadaensis",
+   "zh": "瓦达球白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/globitermes/",
+ "slug": "globitermes",
+ "version": "2026.11.21",
+ "zh": "球白蚁属"
+}

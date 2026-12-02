@@ -45,7 +45,7 @@
 - `data/termitidae/*.json`（白蚁科 18 亚科，逐亚科文件）
 - `isoptera-data.json`（整棵分类树的单文件版，含模式种、分布、亚种）与 `stats.md` / `en/stats.md` / `es/stats.md`（三语统计页）：由 `_tools/build_taxonomy_data.py` 从 `_data/taxonomy.json` + `_species/` 确定性生成，可 `--check` 校验；`data/index.json` 的计数与文件字节数也由同一脚本维护
 - `search-index.json`（检索索引，供名录索引页与科 / 亚科 / 属页的检索框使用，含名字与产地字段；由 `.github/workflows/build_search_index.py` 从 `_data/taxonomy.json` 与 `_species/` front matter 生成，见下文「站内检索与开源组件」）
-- API：`api/v1/index.json`（版本/许可/端点）、`api/v1/names.json`（名称 → 分类单元查找表，含接受名、异名、中文名、属/科/亚科）、`api/v1/taxonomy.json`（分类层级与计数）、`api/v1/species/<slug>.json`（3089 条物种记录）；由 `_tools/build_api.py` 确定性生成，文档见 `api.md` 三语版
+- API：`api/v1/index.json`（版本/许可/端点）、`api/v1/names.json`（名称 → 分类单元查找表，含接受名、异名、中文名、属/科/亚科）、`api/v1/taxonomy.json`（分类层级与计数）、`api/v1/species/<slug>.json`（3089 条物种记录）、`api/v1/genus/<slug>.json`（326 个属的成员明细，含每条分布）；由 `_tools/build_api.py` 确定性生成，文档见 `api.md` 三语版
 
 ## 归档数据集与 DOI（dataset/）
 - 生成脚本：`.github/workflows/build_dataset.py`（只用标准库，确定性输出，可 `--check`）。产物：
@@ -106,7 +106,7 @@
 - 配置在 `_data/ai_chat.yml`：只有一个开关 `enabled`。**`enabled: false` 即整层停用**——`_layouts/default.html` 不输出气泡按钮与对话窗、不加载脚本，`_includes/ai-chat-block.html` 也不输出 `/search/` 页的入口块，页面不留死按钮。
 - 全站常驻：右下角气泡按钮（`_includes/ai-chat.html`）+ 原生 `<dialog>`；`/search/` 三语页面顶部另有一个入口块（`data-pagefind-ignore`，避免三语同文页面重复进索引）。两处按钮都由 `assets/ai-byok.js` 接管，打开同一个站内对话窗。
 - 运行方式：访客在「设置」里选服务商并填**自己的** API Key。提问时浏览器先调 Pagefind 全站索引取相关页面（`import(base + '/pagefind/pagefind.js')`，与搜索页同一份索引），再按查询词把页面切成段落打分挑选（默认上限 8000 字符 / 10 段），把片段连同问题直接发往所选服务商，流式显示回答，并在回答下按 `[n]` 列出出处。提示词要求只依据片段作答、片段没有就直说，不允许凭常识补充。
-- 站内数据直答（`api/v1`）：名称、属/科清单、统计与物种详情这类问题先走 `directAnswer()`——`names.json`（约 2.9 MB）只在疑似名称/统计问题时懒加载并在内存缓存，命中就按 `index.json` / `taxonomy.json` / `species/<slug>.json` 直接拼回答（零 token、不经过模型），附页面与 API 来源；未命中才回退上面的 Pagefind + 模型流程。名称解析支持中文正名、学名、异名（提示现用名）与歧义条目（列候选）。西语界面下 `distribution` 只有 `zh` / `en` 原文，回退英文并在字段标签注明 `(texto en inglés)`。
+- 站内数据直答（`api/v1`）：名称、属/科清单、统计与物种详情这类问题先走 `directAnswer()`——`names.json`（约 2.9 MB）只在疑似名称/统计问题时懒加载并在内存缓存，命中就按 `index.json` / `taxonomy.json` / `species/<slug>.json` / `genus/<slug>.json` 直接拼回答（零 token、不经过模型），附页面与 API 来源；属级问句按大洲/区域词表过滤分布并列出全部成员，不设条数上限；未命中才回退上面的 Pagefind + 模型流程。名称解析支持中文正名、学名、异名（提示现用名）与歧义条目（列候选）。西语界面下 `distribution` 只有 `zh` / `en` 原文，回退英文并在字段标签注明 `(texto en inglés)`。
 - 服务商适配（`assets/ai-byok.js` 的 `PROVIDERS`）：OpenAI / DeepSeek / OpenRouter / 自建接口走 OpenAI 兼容的 `/chat/completions`；Anthropic 走 `/v1/messages`（带 `anthropic-dangerous-direct-browser-access: true`，浏览器直连的必需头）；Gemini 走 `:streamGenerateContent?alt=sse`（Key 放 `x-goog-api-key` 头）。模型 ID 是自由输入 + 常见值下拉，默认值只作示例；服务商对浏览器直连的 CORS 支持不完整时，状态行会给出可读提示。
 - Key 存储：默认 `sessionStorage`（关标签页失效）；勾选「记住」才写 `localStorage`，可一键清除。Key 不写进 URL，也不上报本站；请求由浏览器直连服务商，本站不中转。
 - 界面文案：`/search/` 入口块与对话窗标题/占位符/加载/失败提示走 `_data/i18n.yml` 的 `ai_chat_*` 六个三语键；对话窗内的设置、消息、来源等细粒度文案内置在 `assets/ai-byok.js` 的 `STRINGS`（三语，按页面 `data-lang` 取用）。

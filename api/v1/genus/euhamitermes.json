@@ -1,0 +1,349 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/euhamitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "euhamitermes",
+   "latin": "Euhamitermes",
+   "zh": "亮白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 24,
+  "subspecies": 0
+ },
+ "latin": "Euhamitermes",
+ "members": [
+  {
+   "authorship": "Chhotani, 1975",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Euhamitermes aruna",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-aruna/",
+   "rank": "species",
+   "slug": "euhamitermes-aruna",
+   "zh": "阿鲁纳亮白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1987",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Euhamitermes bidentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-bidentatus/",
+   "rank": "species",
+   "slug": "euhamitermes-bidentatus",
+   "zh": "双齿亮白蚁"
+  },
+  {
+   "authorship": "Maiti, 1983",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Euhamitermes chhotanii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-chhotanii/",
+   "rank": "species",
+   "slug": "euhamitermes-chhotanii",
+   "zh": "乔塔里亮白蚁"
+  },
+  {
+   "authorship": "Ping & Liu, 1987",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Euhamitermes concavigulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-concavigulus/",
+   "rank": "species",
+   "slug": "euhamitermes-concavigulus",
+   "zh": "匙颏亮白蚁"
+  },
+  {
+   "authorship": "Ping, 1987",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Euhamitermes daweishanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-daweishanensis/",
+   "rank": "species",
+   "slug": "euhamitermes-daweishanensis",
+   "zh": "大围亮白蚁"
+  },
+  {
+   "authorship": "Thakur & Chatterjee, 1974",
+   "distribution": {
+    "en": "India, Andhra Pradesh",
+    "es": "India, Andhra Pradesh",
+    "zh": "印度、安得拉邦"
+   },
+   "latin": "Euhamitermes dentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-dentatus/",
+   "rank": "species",
+   "slug": "euhamitermes-dentatus",
+   "zh": "具齿亮白蚁"
+  },
+  {
+   "authorship": "Gao & Gong, 1985",
+   "distribution": {
+    "en": "China, Guizhou",
+    "es": "China, Guizhou",
+    "zh": "中国、贵州"
+   },
+   "latin": "Euhamitermes guizhouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-guizhouensis/",
+   "rank": "species",
+   "slug": "euhamitermes-guizhouensis",
+   "zh": "贵州亮白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "Southeast Asia, Thailand and southern China",
+    "es": "Sudeste asiático, Tailandia y China meridional",
+    "zh": "东南亚、泰国及中国南方"
+   },
+   "latin": "Euhamitermes hamatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-hamatus/",
+   "rank": "species",
+   "slug": "euhamitermes-hamatus",
+   "zh": "多毛亮白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India, Tamil Nadu",
+    "es": "India, Tamil Nadu",
+    "zh": "印度、泰米尔纳德邦"
+   },
+   "latin": "Euhamitermes indicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-indicus/",
+   "rank": "species",
+   "slug": "euhamitermes-indicus",
+   "zh": "印度亮白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1965",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Euhamitermes kanhaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-kanhaensis/",
+   "rank": "species",
+   "slug": "euhamitermes-kanhaensis",
+   "zh": "甘哈亮白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1965",
+   "distribution": {
+    "en": "Karnataka, India",
+    "es": "Karnataka, India",
+    "zh": "印度卡纳塔克"
+   },
+   "latin": "Euhamitermes karnatakensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-karnatakensis/",
+   "rank": "species",
+   "slug": "euhamitermes-karnatakensis",
+   "zh": "卡纳塔克亮白蚁"
+  },
+  {
+   "authorship": "Snyder, 1933",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Euhamitermes lighti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-lighti/",
+   "rank": "species",
+   "slug": "euhamitermes-lighti",
+   "zh": "莱特亮白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1987",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Euhamitermes melanocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-melanocephalus/",
+   "rank": "species",
+   "slug": "euhamitermes-melanocephalus",
+   "zh": "黑头亮白蚁"
+  },
+  {
+   "authorship": "Zhu & Li, 1987",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Euhamitermes mengdingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-mengdingensis/",
+   "rank": "species",
+   "slug": "euhamitermes-mengdingensis",
+   "zh": "孟定亮白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1987",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Euhamitermes microcephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-microcephalus/",
+   "rank": "species",
+   "slug": "euhamitermes-microcephalus",
+   "zh": "小头亮白蚁"
+  },
+  {
+   "authorship": "Ping & Li, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Euhamitermes quadratceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-quadratceps/",
+   "rank": "species",
+   "slug": "euhamitermes-quadratceps",
+   "zh": "方头亮白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1987",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Euhamitermes retusus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-retusus/",
+   "rank": "species",
+   "slug": "euhamitermes-retusus",
+   "zh": "凹唇亮白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1960",
+   "distribution": {
+    "en": "South Asia, Meghalaya, India",
+    "es": "Asia meridional, Meghalaya, India",
+    "zh": "南亚、印度梅加拉亚"
+   },
+   "latin": "Euhamitermes shillongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-shillongensis/",
+   "rank": "species",
+   "slug": "euhamitermes-shillongensis",
+   "zh": "西隆亮白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1977",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Euhamitermes urbanii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-urbanii/",
+   "rank": "species",
+   "slug": "euhamitermes-urbanii",
+   "zh": "乌尔巴尼亮白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1977",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Euhamitermes wittmeri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-wittmeri/",
+   "rank": "species",
+   "slug": "euhamitermes-wittmeri",
+   "zh": "威特默亮白蚁"
+  },
+  {
+   "authorship": "Ping, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Euhamitermes yui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-yui/",
+   "rank": "species",
+   "slug": "euhamitermes-yui",
+   "zh": "尤氏亮白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1987",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Euhamitermes yunnanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-yunnanensis/",
+   "rank": "species",
+   "slug": "euhamitermes-yunnanensis",
+   "zh": "云南亮白蚁"
+  },
+  {
+   "authorship": "Zhu & Huang, 1987",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Euhamitermes yuntaishanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-yuntaishanensis/",
+   "rank": "species",
+   "slug": "euhamitermes-yuntaishanensis",
+   "zh": "云台山亮白蚁"
+  },
+  {
+   "authorship": "He & Xia, 1983",
+   "distribution": {
+    "en": "China, Zhejiang",
+    "es": "China, Zhejiang",
+    "zh": "中国、浙江"
+   },
+   "latin": "Euhamitermes zhejianensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-zhejianensis/",
+   "rank": "species",
+   "slug": "euhamitermes-zhejianensis",
+   "zh": "浙江亮白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/euhamitermes/",
+ "slug": "euhamitermes",
+ "version": "2026.11.21",
+ "zh": "亮白蚁属"
+}

@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/longustitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "longustitermes",
+   "latin": "Longustitermes",
+   "zh": "长工白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Longustitermes",
+ "members": [
+  {
+   "authorship": "Snyder, 1922",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia, Peru, Bolivia, Costa Rica, Honduras, Panama",
+    "es": "Brasil, Guayana Francesa, Colombia, Perú, Bolivia, Costa Rica, Honduras, Panamá",
+    "zh": "巴西、法属圭亚那、哥伦比亚、秘鲁、玻利维亚、哥斯达黎加、洪都拉斯、巴拿马"
+   },
+   "latin": "Longustitermes manni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/longustitermes-manni/",
+   "rank": "species",
+   "slug": "longustitermes-manni",
+   "zh": "曼长工白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/longustitermes/",
+ "slug": "longustitermes",
+ "version": "2026.11.21",
+ "zh": "长工白蚁属"
+}

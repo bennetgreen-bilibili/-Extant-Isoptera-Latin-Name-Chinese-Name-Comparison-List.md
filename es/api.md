@@ -29,6 +29,7 @@ Acceso JSON de solo lectura al catálogo por nombre, nivel de clasificación o s
 | `/api/v1/names.json` | Tabla nombre a taxón: nombres aceptados, sinónimos, nombres chinos, géneros, familias y subfamilias |
 | `/api/v1/taxonomy.json` | Jerarquía de clados, familias, subfamilias y géneros con recuentos; sin detalle de especies |
 | `/api/v1/species/<slug>.json` | Registro completo de una especie o subespecie; 3089 archivos |
+| `/api/v1/genus/<slug>.json` | Registros de los miembros de un género (especies y subespecies), con su distribución; 326 archivos |
 | `/data/name-issues.json` | Comparación con GBIF, Catalogue of Life y BSF, más decisiones manuales |
 
 El `<slug>` se deriva del nombre científico: género, epíteto específico y epíteto subespecífico unidos por guiones, en minúsculas. Por ejemplo, `Coptotermes formosanus` es `coptotermes-formosanus` y `Zootermopsis nevadensis nevadensis` es `zootermopsis-nevadensis-nevadensis`.
@@ -89,6 +90,18 @@ La tabla incluye dos variantes de escritura: nombre científico con autoría (po
 | `pageUrl`, `apiUrl` | Página legible y dirección de la API |
 
 `reference` es la página de la publicación original; `asPublished` conserva la escritura original del catálogo. `localityAlignment` indica si la localidad tipo del sinónimo coincide con la del nombre aceptado.
+
+## Registros de géneros
+
+`/api/v1/genus/<slug>.json` lista los miembros de un género; el slug es el nombre del género en minúsculas (`Amitermes` → `amitermes`).
+
+| Campo | Descripción |
+| --- | --- |
+| `latin`, `zh`, `slug` | Nombre del género, nombre chino, slug |
+| `classification` | `clade`, `family`, `subfamily`, `genus` |
+| `counts` | Número de especies y subespecies del género |
+| `members` | Array de miembros con `latin`, `zh`, `rank`, `authorship`, `distribution` (solo especies), `slug`, `pageUrl` |
+| `pageUrl`, `apiUrl` | Página del género y URL de la API |
 
 ## Índice de clasificación
 

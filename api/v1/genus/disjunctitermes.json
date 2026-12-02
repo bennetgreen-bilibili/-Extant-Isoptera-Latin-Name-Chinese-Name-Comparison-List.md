@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/disjunctitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "disjunctitermes",
+   "latin": "Disjunctitermes",
+   "zh": "间断白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Disjunctitermes",
+ "members": [
+  {
+   "authorship": "Scheffrahn, 2017",
+   "distribution": {
+    "en": "Brazil, Amazon region, Central America and Caribbean",
+    "es": "Brasil, región amazónica, Centroamérica y el Caribe",
+    "zh": "巴西、亚马孙地区、中美洲及加勒比"
+   },
+   "latin": "Disjunctitermes insularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/disjunctitermes-insularis/",
+   "rank": "species",
+   "slug": "disjunctitermes-insularis",
+   "zh": "岛生间断白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/disjunctitermes/",
+ "slug": "disjunctitermes",
+ "version": "2026.11.21",
+ "zh": "间断白蚁属"
+}

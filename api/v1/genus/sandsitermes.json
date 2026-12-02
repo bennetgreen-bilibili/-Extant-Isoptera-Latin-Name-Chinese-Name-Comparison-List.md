@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/sandsitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "sandsitermes",
+   "latin": "Sandsitermes",
+   "zh": "桑兹白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Sandsitermes",
+ "members": [
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Peru, Brazil, Colombia",
+    "es": "Perú, Brasil, Colombia",
+    "zh": "秘鲁、巴西、哥伦比亚"
+   },
+   "latin": "Sandsitermes robustus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sandsitermes-robustus/",
+   "rank": "species",
+   "slug": "sandsitermes-robustus",
+   "zh": "粗壮桑兹白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/sandsitermes/",
+ "slug": "sandsitermes",
+ "version": "2026.11.21",
+ "zh": "桑兹白蚁属"
+}

@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/diversitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "diversitermes",
+   "latin": "Diversitermes",
+   "zh": "歧白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Diversitermes",
+ "members": [
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Diversitermes aporeticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/diversitermes-aporeticus/",
+   "rank": "species",
+   "slug": "diversitermes-aporeticus",
+   "zh": "怀疑歧白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, Paraguay, Bolivia",
+    "es": "Brasil, Paraguay, Bolivia",
+    "zh": "巴西、巴拉圭、玻利维亚"
+   },
+   "latin": "Diversitermes castaniceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/diversitermes-castaniceps/",
+   "rank": "species",
+   "slug": "diversitermes-castaniceps",
+   "zh": "栗头歧白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Argentina, French Guiana, Bolivia, Paraguay",
+    "es": "Brasil, Argentina, Guayana Francesa, Bolivia, Paraguay",
+    "zh": "巴西、阿根廷、法属圭亚那、玻利维亚、巴拉圭"
+   },
+   "latin": "Diversitermes diversimiles",
+   "pageUrl": "https://termite-extant-isoptera.org/species/diversitermes-diversimiles/",
+   "rank": "species",
+   "slug": "diversitermes-diversimiles",
+   "zh": "多兵歧白蚁"
+  },
+  {
+   "authorship": "Oliveira & Constantino, 2016",
+   "distribution": {
+    "en": "Brazil, Colombia",
+    "es": "Brasil, Colombia",
+    "zh": "巴西、哥伦比亚"
+   },
+   "latin": "Diversitermes tiapuan",
+   "pageUrl": "https://termite-extant-isoptera.org/species/diversitermes-tiapuan/",
+   "rank": "species",
+   "slug": "diversitermes-tiapuan",
+   "zh": "长简鼻歧白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/diversitermes/",
+ "slug": "diversitermes",
+ "version": "2026.11.21",
+ "zh": "歧白蚁属"
+}

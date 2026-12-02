@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/aciculitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "aciculitermes",
+   "latin": "Aciculitermes",
+   "zh": "针白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Aciculitermes",
+ "members": [
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Thailand, Indonesia, Malaysia, Singapore",
+    "es": "Tailandia, Indonesia, Malasia, Singapur",
+    "zh": "泰国、印度尼西亚、马来西亚、新加坡"
+   },
+   "latin": "Aciculitermes aciculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/aciculitermes-aciculatus/",
+   "rank": "species",
+   "slug": "aciculitermes-aciculatus",
+   "zh": "针状针白蚁"
+  },
+  {
+   "authorship": "Krishna, 1965",
+   "distribution": {
+    "en": "China, Myanmar, Thailand",
+    "es": "China, Myanmar, Tailandia",
+    "zh": "中国、缅甸、泰国"
+   },
+   "latin": "Aciculitermes maymyoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/aciculitermes-maymyoensis/",
+   "rank": "species",
+   "slug": "aciculitermes-maymyoensis",
+   "zh": "眉妙针白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/aciculitermes/",
+ "slug": "aciculitermes",
+ "version": "2026.11.21",
+ "zh": "针白蚁属"
+}

@@ -1,0 +1,59 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/glossotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "neoisoptera",
+   "latin": "Neoisoptera",
+   "zh": "新等翅类"
+  },
+  "family": {
+   "id": "serritermitidae",
+   "latin": "Serritermitidae",
+   "zh": "齿白蚁科"
+  },
+  "genus": {
+   "id": "glossotermes",
+   "latin": "Glossotermes",
+   "zh": "舌白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Glossotermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1950",
+   "distribution": {
+    "en": "French Guiana, Guyana",
+    "es": "Guayana Francesa, Guyana",
+    "zh": "法属圭亚那、圭亚那"
+   },
+   "latin": "Glossotermes oculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glossotermes-oculatus/",
+   "rank": "species",
+   "slug": "glossotermes-oculatus",
+   "zh": "眼显舌白蚁"
+  },
+  {
+   "authorship": "Cancello & DeSouza, 2005",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Glossotermes sulcatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/glossotermes-sulcatus/",
+   "rank": "species",
+   "slug": "glossotermes-sulcatus",
+   "zh": "具纹舌白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/glossotermes/",
+ "slug": "glossotermes",
+ "version": "2026.11.21",
+ "zh": "舌白蚁属"
+}

@@ -1,0 +1,128 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/unguitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "unguitermes",
+   "latin": "Unguitermes",
+   "zh": "爪白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 7,
+  "subspecies": 0
+ },
+ "latin": "Unguitermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "tropical Africa",
+    "es": "África tropical",
+    "zh": "非洲热带"
+   },
+   "latin": "Unguitermes acutifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/unguitermes-acutifrons/",
+   "rank": "species",
+   "slug": "unguitermes-acutifrons",
+   "zh": "尖额爪白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Cameroon, Democratic Republic of the Congo, Nigeria",
+    "es": "Camerún, República Democrática del Congo, Nigeria",
+    "zh": "喀麦隆、刚果民主共和国、尼日利亚"
+   },
+   "latin": "Unguitermes bidentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/unguitermes-bidentatus/",
+   "rank": "species",
+   "slug": "unguitermes-bidentatus",
+   "zh": "双齿爪白蚁"
+  },
+  {
+   "authorship": "Harris, 1965",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Unguitermes bouilloni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/unguitermes-bouilloni/",
+   "rank": "species",
+   "slug": "unguitermes-bouilloni",
+   "zh": "布永爪白蚁"
+  },
+  {
+   "authorship": "Ruelle, 1973",
+   "distribution": {
+    "en": "tropical Africa",
+    "es": "África tropical",
+    "zh": "非洲热带"
+   },
+   "latin": "Unguitermes magnus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/unguitermes-magnus/",
+   "rank": "species",
+   "slug": "unguitermes-magnus",
+   "zh": "大爪白蚁"
+  },
+  {
+   "authorship": "Ruelle, 1973",
+   "distribution": {
+    "en": "Zambia",
+    "es": "Zambia",
+    "zh": "赞比亚"
+   },
+   "latin": "Unguitermes proclivifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/unguitermes-proclivifrons/",
+   "rank": "species",
+   "slug": "unguitermes-proclivifrons",
+   "zh": "前斜额爪白蚁"
+  },
+  {
+   "authorship": "Ruelle, 1973",
+   "distribution": {
+    "en": "tropical Africa",
+    "es": "África tropical",
+    "zh": "非洲热带"
+   },
+   "latin": "Unguitermes trispinosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/unguitermes-trispinosus/",
+   "rank": "species",
+   "slug": "unguitermes-trispinosus",
+   "zh": "三针爪白蚁"
+  },
+  {
+   "authorship": "Ruelle, 1973",
+   "distribution": {
+    "en": "Namibia",
+    "es": "Namibia",
+    "zh": "纳米比亚"
+   },
+   "latin": "Unguitermes unidentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/unguitermes-unidentatus/",
+   "rank": "species",
+   "slug": "unguitermes-unidentatus",
+   "zh": "单齿爪白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/unguitermes/",
+ "slug": "unguitermes",
+ "version": "2026.11.21",
+ "zh": "爪白蚁属"
+}

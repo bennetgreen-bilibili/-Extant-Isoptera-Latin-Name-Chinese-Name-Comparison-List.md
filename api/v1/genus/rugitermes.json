@@ -1,0 +1,267 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/rugitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "rugitermes",
+   "latin": "Rugitermes",
+   "zh": "皱白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 18,
+  "subspecies": 0
+ },
+ "latin": "Rugitermes",
+ "members": [
+  {
+   "authorship": "Scheffrahn, 2020",
+   "distribution": {
+    "en": "Peru",
+    "es": "Perú",
+    "zh": "秘鲁"
+   },
+   "latin": "Rugitermes aridus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-aridus/",
+   "rank": "species",
+   "slug": "rugitermes-aridus",
+   "zh": "干皱白蚁"
+  },
+  {
+   "authorship": "Light, 1932",
+   "distribution": {
+    "en": "French Polynesia",
+    "es": "Polinesia Francesa",
+    "zh": "法属波利尼西亚"
+   },
+   "latin": "Rugitermes athertoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-athertoni/",
+   "rank": "species",
+   "slug": "rugitermes-athertoni",
+   "zh": "阿瑟顿皱白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Venezuela, Guyana, Trinidad and Tobago",
+    "es": "Venezuela, Guyana, Trinidad y Tobago",
+    "zh": "委内瑞拉、圭亚那、特立尼达和多巴哥"
+   },
+   "latin": "Rugitermes bicolor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-bicolor/",
+   "rank": "species",
+   "slug": "rugitermes-bicolor",
+   "zh": "双色皱白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Costa Rica",
+    "es": "Costa Rica",
+    "zh": "哥斯达黎加"
+   },
+   "latin": "Rugitermes costaricensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-costaricensis/",
+   "rank": "species",
+   "slug": "rugitermes-costaricensis",
+   "zh": "哥斯达黎加皱白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Guyana, Trinidad and Tobago",
+    "es": "Brasil, Guyana, Trinidad y Tobago",
+    "zh": "巴西、圭亚那、特立尼达和多巴哥"
+   },
+   "latin": "Rugitermes flavicinctus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-flavicinctus/",
+   "rank": "species",
+   "slug": "rugitermes-flavicinctus",
+   "zh": "金黄皱白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Costa Rica, Panama",
+    "es": "Costa Rica, Panamá",
+    "zh": "哥斯达黎加、巴拿马"
+   },
+   "latin": "Rugitermes kirbyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-kirbyi/",
+   "rank": "species",
+   "slug": "rugitermes-kirbyi",
+   "zh": "柯比皱白蚁"
+  },
+  {
+   "authorship": "Snyder, 1957",
+   "distribution": {
+    "en": "Ecuador, Bolivia",
+    "es": "Ecuador, Bolivia",
+    "zh": "厄瓜多尔、玻利维亚"
+   },
+   "latin": "Rugitermes laticollis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-laticollis/",
+   "rank": "species",
+   "slug": "rugitermes-laticollis",
+   "zh": "宽颈皱白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Ecuador, Guyana, Peru, Brazil",
+    "es": "Ecuador, Guyana, Perú, Brasil",
+    "zh": "厄瓜多尔、圭亚那、秘鲁、巴西"
+   },
+   "latin": "Rugitermes magninotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-magninotus/",
+   "rank": "species",
+   "slug": "rugitermes-magninotus",
+   "zh": "大背皱白蚁"
+  },
+  {
+   "authorship": "Oliveira, 1979",
+   "distribution": {
+    "en": "Brazil, Argentina",
+    "es": "Brasil, Argentina",
+    "zh": "巴西、阿根廷"
+   },
+   "latin": "Rugitermes niger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-niger/",
+   "rank": "species",
+   "slug": "rugitermes-niger",
+   "zh": "黑色皱白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Rugitermes nodulosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-nodulosus/",
+   "rank": "species",
+   "slug": "rugitermes-nodulosus",
+   "zh": "结节皱白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Argentina, Uruguay",
+    "es": "Brasil, Argentina, Uruguay",
+    "zh": "巴西、阿根廷、乌拉圭"
+   },
+   "latin": "Rugitermes occidentalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-occidentalis/",
+   "rank": "species",
+   "slug": "rugitermes-occidentalis",
+   "zh": "西部皱白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Panama",
+    "es": "Panamá",
+    "zh": "巴拿马"
+   },
+   "latin": "Rugitermes panamae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-panamae/",
+   "rank": "species",
+   "slug": "rugitermes-panamae",
+   "zh": "巴拿马皱白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2020",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Rugitermes rufus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-rufus/",
+   "rank": "species",
+   "slug": "rugitermes-rufus",
+   "zh": "红色皱白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Brazil, Argentina, Paraguay, Uruguay",
+    "es": "Brasil, Argentina, Paraguay, Uruguay",
+    "zh": "巴西、阿根廷、巴拉圭、乌拉圭"
+   },
+   "latin": "Rugitermes rugosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-rugosus/",
+   "rank": "species",
+   "slug": "rugitermes-rugosus",
+   "zh": "皱纹皱白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2020",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Rugitermes tinto",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-tinto/",
+   "rank": "species",
+   "slug": "rugitermes-tinto",
+   "zh": "咖啡皱白蚁"
+  },
+  {
+   "authorship": "Snyder, 1952",
+   "distribution": {
+    "en": "Costa Rica, Guatemala, Belize, Honduras, Mexico",
+    "es": "Costa Rica, Guatemala, Belice, Honduras, México",
+    "zh": "哥斯达黎加、危地马拉、伯利兹、洪都拉斯、墨西哥"
+   },
+   "latin": "Rugitermes unicolor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-unicolor/",
+   "rank": "species",
+   "slug": "rugitermes-unicolor",
+   "zh": "单色皱白蚁"
+  },
+  {
+   "authorship": "Casalla, Scheffrahn & Korb, 2021",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Rugitermes ursulae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-ursulae/",
+   "rank": "species",
+   "slug": "rugitermes-ursulae",
+   "zh": "小熊皱白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2020",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Rugitermes volcanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-volcanensis/",
+   "rank": "species",
+   "slug": "rugitermes-volcanensis",
+   "zh": "火山皱白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/rugitermes/",
+ "slug": "rugitermes",
+ "version": "2026.11.21",
+ "zh": "皱白蚁属"
+}

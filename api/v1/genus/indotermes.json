@@ -1,0 +1,167 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/indotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "indotermes",
+   "latin": "Indotermes",
+   "zh": "印白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 10,
+  "subspecies": 0
+ },
+ "latin": "Indotermes",
+ "members": [
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Indotermes arshadi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-arshadi/",
+   "rank": "species",
+   "slug": "indotermes-arshadi",
+   "zh": "阿沙德印白蚁"
+  },
+  {
+   "authorship": "Chatterjee & Thakur, 1965",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Indotermes capillosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-capillosus/",
+   "rank": "species",
+   "slug": "indotermes-capillosus",
+   "zh": "多毛印白蚁"
+  },
+  {
+   "authorship": "He & Xia, 1981",
+   "distribution": {
+    "en": "China, Hainan",
+    "es": "China, Hainan",
+    "zh": "中国、海南"
+   },
+   "latin": "Indotermes hainanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-hainanensis/",
+   "rank": "species",
+   "slug": "indotermes-hainanensis",
+   "zh": "海南印白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Indotermes isodentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-isodentatus/",
+   "rank": "species",
+   "slug": "indotermes-isodentatus",
+   "zh": "等齿印白蚁"
+  },
+  {
+   "authorship": "Huang & Zhu, 1984",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Indotermes luxiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-luxiensis/",
+   "rank": "species",
+   "slug": "indotermes-luxiensis",
+   "zh": "潞西印白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1958",
+   "distribution": {
+    "en": "Myanmar, China",
+    "es": "Myanmar, China",
+    "zh": "缅甸、中国"
+   },
+   "latin": "Indotermes maymensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-maymensis/",
+   "rank": "species",
+   "slug": "indotermes-maymensis",
+   "zh": "眉妙印白蚁"
+  },
+  {
+   "authorship": "Tsai & Zhu, 1984",
+   "distribution": {
+    "en": "China, Tibet",
+    "es": "China, Tíbet",
+    "zh": "中国、西藏"
+   },
+   "latin": "Indotermes menggarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-menggarensis/",
+   "rank": "species",
+   "slug": "indotermes-menggarensis",
+   "zh": "勐戛印白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "Oriental region",
+    "es": "región Oriental",
+    "zh": "东洋界"
+   },
+   "latin": "Indotermes rongrensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-rongrensis/",
+   "rank": "species",
+   "slug": "indotermes-rongrensis",
+   "zh": "龙格伦吉里印白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1963",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Indotermes thailandis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-thailandis/",
+   "rank": "species",
+   "slug": "indotermes-thailandis",
+   "zh": "泰国印白蚁"
+  },
+  {
+   "authorship": "He & Xia, 1981",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Indotermes yunnanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-yunnanensis/",
+   "rank": "species",
+   "slug": "indotermes-yunnanensis",
+   "zh": "云南印白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/indotermes/",
+ "slug": "indotermes",
+ "version": "2026.11.21",
+ "zh": "印白蚁属"
+}

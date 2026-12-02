@@ -1,0 +1,479 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/bulbitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "bulbitermes",
+   "latin": "Bulbitermes",
+   "zh": "瓢白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 34,
+  "subspecies": 0
+ },
+ "latin": "Bulbitermes",
+ "members": [
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Bulbitermes borneensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-borneensis/",
+   "rank": "species",
+   "slug": "bulbitermes-borneensis",
+   "zh": "婆罗瓢白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Bulbitermes brevicornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-brevicornis/",
+   "rank": "species",
+   "slug": "bulbitermes-brevicornis",
+   "zh": "短角瓢白蚁"
+  },
+  {
+   "authorship": "Maiti & Saha, 2000",
+   "distribution": {
+    "en": "South Asia, India, Assam",
+    "es": "Asia meridional, India, Assam",
+    "zh": "南亚、印度阿萨姆"
+   },
+   "latin": "Bulbitermes bulbiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-bulbiceps/",
+   "rank": "species",
+   "slug": "bulbitermes-bulbiceps",
+   "zh": "瓢头瓢白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Bulbitermes busuangae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-busuangae/",
+   "rank": "species",
+   "slug": "bulbitermes-busuangae",
+   "zh": "布桑加瓢白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Bulbitermes constricticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-constricticeps/",
+   "rank": "species",
+   "slug": "bulbitermes-constricticeps",
+   "zh": "缩头瓢白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Sumatra, Malaysia",
+    "es": "Sudeste asiático, Indonesia, Sumatra, Malasia",
+    "zh": "东南亚、印度尼西亚苏门答腊、马来西亚"
+   },
+   "latin": "Bulbitermes constrictiformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-constrictiformis/",
+   "rank": "species",
+   "slug": "bulbitermes-constrictiformis",
+   "zh": "类紧缩瓢白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Bulbitermes constrictoides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-constrictoides/",
+   "rank": "species",
+   "slug": "bulbitermes-constrictoides",
+   "zh": "似紧缩瓢白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia, Indonesia",
+    "es": "Sudeste asiático, Malasia, Indonesia",
+    "zh": "东南亚、马来西亚、印度尼西亚"
+   },
+   "latin": "Bulbitermes constrictus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-constrictus/",
+   "rank": "species",
+   "slug": "bulbitermes-constrictus",
+   "zh": "紧缩瓢白蚁"
+  },
+  {
+   "authorship": "Das & Choudhury, 2023",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Malaysia, Singapore, Philippines, Vietnam",
+    "es": "Sudeste asiático, Indonesia, Malasia, Singapur, Filipinas, Vietnam",
+    "zh": "东南亚、印度尼西亚、马来西亚、新加坡、菲律宾、越南"
+   },
+   "latin": "Bulbitermes debadiliporum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-debadiliporum/",
+   "rank": "species",
+   "slug": "bulbitermes-debadiliporum",
+   "zh": "德巴迪利普瓢白蚁"
+  },
+  {
+   "authorship": "Roonwal & Maiti, 1966",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Bulbitermes durianensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-durianensis/",
+   "rank": "species",
+   "slug": "bulbitermes-durianensis",
+   "zh": "榴莲岛瓢白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Malaysia",
+    "es": "Sudeste asiático, Indonesia, Malasia",
+    "zh": "东南亚、印度尼西亚、马来西亚"
+   },
+   "latin": "Bulbitermes flavicans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-flavicans/",
+   "rank": "species",
+   "slug": "bulbitermes-flavicans",
+   "zh": "黄色瓢白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Bulbitermes fulvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-fulvus/",
+   "rank": "species",
+   "slug": "bulbitermes-fulvus",
+   "zh": "栗色瓢白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Bulbitermes gedeensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-gedeensis/",
+   "rank": "species",
+   "slug": "bulbitermes-gedeensis",
+   "zh": "格德瓢白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Singapore, Thailand",
+    "es": "Indonesia, Malasia, Singapur, Tailandia",
+    "zh": "印度尼西亚、马来西亚、新加坡、泰国"
+   },
+   "latin": "Bulbitermes germanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-germanus/",
+   "rank": "species",
+   "slug": "bulbitermes-germanus",
+   "zh": "常见瓢白蚁"
+  },
+  {
+   "authorship": "Akhtar & Pervez, 1986",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Bulbitermes johorensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-johorensis/",
+   "rank": "species",
+   "slug": "bulbitermes-johorensis",
+   "zh": "柔佛瓢白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia, Singapore",
+    "es": "Indonesia, Singapur",
+    "zh": "印度尼西亚、新加坡"
+   },
+   "latin": "Bulbitermes kraepelini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-kraepelini/",
+   "rank": "species",
+   "slug": "bulbitermes-kraepelini",
+   "zh": "克雷珀林瓢白蚁"
+  },
+  {
+   "authorship": "Roonwal & Maiti, 1966",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Bulbitermes lakshmani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-lakshmani/",
+   "rank": "species",
+   "slug": "bulbitermes-lakshmani",
+   "zh": "拉克什曼瓢白蚁"
+  },
+  {
+   "authorship": "Light & Wilson, 1936",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Bulbitermes mariveles",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-mariveles/",
+   "rank": "species",
+   "slug": "bulbitermes-mariveles",
+   "zh": "马里维勒瓢白蚁"
+  },
+  {
+   "authorship": "Oshima, 1916",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Bulbitermes mcgregori",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-mcgregori/",
+   "rank": "species",
+   "slug": "bulbitermes-mcgregori",
+   "zh": "麦格雷戈瓢白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Bulbitermes nasutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-nasutus/",
+   "rank": "species",
+   "slug": "bulbitermes-nasutus",
+   "zh": "大鼻瓢白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Bangladesh, India, Malaysia, Thailand",
+    "es": "Bangladés, India, Malasia, Tailandia",
+    "zh": "孟加拉国、印度、马来西亚、泰国"
+   },
+   "latin": "Bulbitermes parapusillus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-parapusillus/",
+   "rank": "species",
+   "slug": "bulbitermes-parapusillus",
+   "zh": "似极小瓢白蚁"
+  },
+  {
+   "authorship": "John, 1925",
+   "distribution": {
+    "en": "Malaysia, Singapore",
+    "es": "Malasia, Singapur",
+    "zh": "马来西亚、新加坡"
+   },
+   "latin": "Bulbitermes perpusillus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-perpusillus/",
+   "rank": "species",
+   "slug": "bulbitermes-perpusillus",
+   "zh": "近极小瓢白蚁"
+  },
+  {
+   "authorship": "Krishna, 1965",
+   "distribution": {
+    "en": "Vietnam, Myanmar, Thailand",
+    "es": "Vietnam, Myanmar, Tailandia",
+    "zh": "越南、缅甸、泰国"
+   },
+   "latin": "Bulbitermes prabhae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-prabhae/",
+   "rank": "species",
+   "slug": "bulbitermes-prabhae",
+   "zh": "普拉巴瓢白蚁"
+  },
+  {
+   "authorship": "Akhtar & Pervez, 1986",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Bulbitermes pronasutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-pronasutus/",
+   "rank": "species",
+   "slug": "bulbitermes-pronasutus",
+   "zh": "似大鼻瓢白蚁"
+  },
+  {
+   "authorship": "Akhtar & Pervez, 1986",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Bulbitermes prorosae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-prorosae/",
+   "rank": "species",
+   "slug": "bulbitermes-prorosae",
+   "zh": "似罗莎瓢白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Bulbitermes pusillus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-pusillus/",
+   "rank": "species",
+   "slug": "bulbitermes-pusillus",
+   "zh": "极小瓢白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh",
+    "es": "Bangladés",
+    "zh": "孟加拉国"
+   },
+   "latin": "Bulbitermes pyriformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-pyriformis/",
+   "rank": "species",
+   "slug": "bulbitermes-pyriformis",
+   "zh": "梨形瓢白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Bulbitermes rosae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-rosae/",
+   "rank": "species",
+   "slug": "bulbitermes-rosae",
+   "zh": "罗莎瓢白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Bulbitermes salakensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-salakensis/",
+   "rank": "species",
+   "slug": "bulbitermes-salakensis",
+   "zh": "萨拉山瓢白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Bulbitermes sarawakensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-sarawakensis/",
+   "rank": "species",
+   "slug": "bulbitermes-sarawakensis",
+   "zh": "砂拉越瓢白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia, Indonesia",
+    "es": "Sudeste asiático, Malasia, Indonesia",
+    "zh": "东南亚、马来西亚、印度尼西亚"
+   },
+   "latin": "Bulbitermes singaporiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-singaporiensis/",
+   "rank": "species",
+   "slug": "bulbitermes-singaporiensis",
+   "zh": "新加坡瓢白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Malaysia",
+    "es": "Sudeste asiático, Indonesia, Malasia",
+    "zh": "东南亚、印度尼西亚、马来西亚"
+   },
+   "latin": "Bulbitermes subulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-subulatus/",
+   "rank": "species",
+   "slug": "bulbitermes-subulatus",
+   "zh": "似锥瓢白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Singapore, Malaysia",
+    "es": "Singapur, Malasia",
+    "zh": "新加坡、马来西亚"
+   },
+   "latin": "Bulbitermes umasumasensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-umasumasensis/",
+   "rank": "species",
+   "slug": "bulbitermes-umasumasensis",
+   "zh": "乌马斯乌马斯瓢白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Bulbitermes vicinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bulbitermes-vicinus/",
+   "rank": "species",
+   "slug": "bulbitermes-vicinus",
+   "zh": "相似瓢白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/bulbitermes/",
+ "slug": "bulbitermes",
+ "version": "2026.11.21",
+ "zh": "瓢白蚁属"
+}

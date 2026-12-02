@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/mapinguaritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "mapinguaritermes",
+   "latin": "Mapinguaritermes",
+   "zh": "红懒白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Mapinguaritermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Colombia, French Guiana, Guyana, Brazil",
+    "es": "Colombia, Guayana Francesa, Guyana, Brasil",
+    "zh": "哥伦比亚、法属圭亚那、圭亚那、巴西"
+   },
+   "latin": "Mapinguaritermes grandidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/mapinguaritermes-grandidens/",
+   "rank": "species",
+   "slug": "mapinguaritermes-grandidens",
+   "zh": "大齿红懒白蚁"
+  },
+  {
+   "authorship": "Lucena, Cysneiros & Vasconcellos, 2026",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Mapinguaritermes marizalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/mapinguaritermes-marizalensis/",
+   "rank": "species",
+   "slug": "mapinguaritermes-marizalensis",
+   "zh": "马里扎尔红懒白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Peru, Neotropics, Ecuador",
+    "es": "Perú, Neotrópico, Ecuador",
+    "zh": "秘鲁、新热带界、厄瓜多尔"
+   },
+   "latin": "Mapinguaritermes peruanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/mapinguaritermes-peruanus/",
+   "rank": "species",
+   "slug": "mapinguaritermes-peruanus",
+   "zh": "秘鲁红懒白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/mapinguaritermes/",
+ "slug": "mapinguaritermes",
+ "version": "2026.11.21",
+ "zh": "红懒白蚁属"
+}

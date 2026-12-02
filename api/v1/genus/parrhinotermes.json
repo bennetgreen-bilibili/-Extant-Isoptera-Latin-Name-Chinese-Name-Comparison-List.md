@@ -1,0 +1,202 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/parrhinotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "neoisoptera",
+   "latin": "Neoisoptera",
+   "zh": "新等翅类"
+  },
+  "family": {
+   "id": "rhinotermitidae",
+   "latin": "Rhinotermitidae",
+   "zh": "鼻白蚁科"
+  },
+  "genus": {
+   "id": "parrhinotermes",
+   "latin": "Parrhinotermes",
+   "zh": "棒鼻白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 13,
+  "subspecies": 0
+ },
+ "latin": "Parrhinotermes",
+ "members": [
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia, Sarawak, Indonesia",
+    "es": "Malasia, Sarawak, Indonesia",
+    "zh": "马来西亚、沙捞越、印度尼西亚"
+   },
+   "latin": "Parrhinotermes aequalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-aequalis/",
+   "rank": "species",
+   "slug": "parrhinotermes-aequalis",
+   "zh": "相等棒鼻白蚁"
+  },
+  {
+   "authorship": "Bourguignon & Roisin, 2011",
+   "distribution": {
+    "en": "Indonesia, Papua New Guinea",
+    "es": "Indonesia, Papúa Nueva Guinea",
+    "zh": "印度尼西亚、巴布亚新几内亚"
+   },
+   "latin": "Parrhinotermes barbatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-barbatus/",
+   "rank": "species",
+   "slug": "parrhinotermes-barbatus",
+   "zh": "毛颏棒鼻白蚁"
+  },
+  {
+   "authorship": "Harris, 1958",
+   "distribution": {
+    "en": "Indonesia, Papua New Guinea, Solomon Islands",
+    "es": "Indonesia, Papúa Nueva Guinea, Islas Salomón",
+    "zh": "印度尼西亚、巴布亚新几内亚、所罗门群岛"
+   },
+   "latin": "Parrhinotermes browni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-browni/",
+   "rank": "species",
+   "slug": "parrhinotermes-browni",
+   "zh": "布朗棒鼻白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia, Sumatra, Indonesia, Malaysia",
+    "es": "Sudeste asiático, Sumatra, Indonesia, Malasia",
+    "zh": "东南亚、印尼苏门答腊、马来西亚"
+   },
+   "latin": "Parrhinotermes buttelreepeni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-buttelreepeni/",
+   "rank": "species",
+   "slug": "parrhinotermes-buttelreepeni",
+   "zh": "巴特里彭棒鼻白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Parrhinotermes inaequalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-inaequalis/",
+   "rank": "species",
+   "slug": "parrhinotermes-inaequalis",
+   "zh": "不等棒鼻白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1956",
+   "distribution": {
+    "en": "Tibet (Mêdog: Beibeng 800 m, Yarang 1000 m); India (Assam: Khasi Hills 366 m)",
+    "es": "Tíbet (Mêdog: Beibeng 800 m, Yarang 1000 m); India (Assam: Khasi Hills 366 m)",
+    "zh": "西藏（墨脱：背崩800m、亚让1000m）；印度（阿萨姆：卡西山366m）"
+   },
+   "latin": "Parrhinotermes khasii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-khasii/",
+   "rank": "species",
+   "slug": "parrhinotermes-khasii",
+   "zh": "卡西棒鼻白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Thailand, Malaysia",
+    "es": "Tailandia, Malasia",
+    "zh": "泰国、马来西亚"
+   },
+   "latin": "Parrhinotermes microdentiformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-microdentiformis/",
+   "rank": "species",
+   "slug": "parrhinotermes-microdentiformis",
+   "zh": "小齿棒鼻白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Thailand, Malaysia",
+    "es": "Tailandia, Malasia",
+    "zh": "泰国、马来西亚"
+   },
+   "latin": "Parrhinotermes microdentiformisoides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-microdentiformisoides/",
+   "rank": "species",
+   "slug": "parrhinotermes-microdentiformisoides",
+   "zh": "似小齿棒鼻白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Thailand, Indonesia, Malaysia",
+    "es": "Tailandia, Indonesia, Malasia",
+    "zh": "泰国、印度尼西亚、马来西亚"
+   },
+   "latin": "Parrhinotermes minor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-minor/",
+   "rank": "species",
+   "slug": "parrhinotermes-minor",
+   "zh": "小棒鼻白蚁"
+  },
+  {
+   "authorship": "John, 1925",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Parrhinotermes pygmaeus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-pygmaeus/",
+   "rank": "species",
+   "slug": "parrhinotermes-pygmaeus",
+   "zh": "侏儒棒鼻白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Parrhinotermes queenslandicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-queenslandicus/",
+   "rank": "species",
+   "slug": "parrhinotermes-queenslandicus",
+   "zh": "昆士兰棒鼻白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1982",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Parrhinotermes ruiliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-ruiliensis/",
+   "rank": "species",
+   "slug": "parrhinotermes-ruiliensis",
+   "zh": "瑞丽棒鼻白蚁"
+  },
+  {
+   "authorship": "Bose, 1999",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Parrhinotermes shamimi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-shamimi/",
+   "rank": "species",
+   "slug": "parrhinotermes-shamimi",
+   "zh": "沙明棒鼻白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/parrhinotermes/",
+ "slug": "parrhinotermes",
+ "version": "2026.11.21",
+ "zh": "棒鼻白蚁属"
+}

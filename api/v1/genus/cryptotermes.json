@@ -1,0 +1,995 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/cryptotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "cryptotermes",
+   "latin": "Cryptotermes",
+   "zh": "堆砂白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 74,
+  "subspecies": 0
+ },
+ "latin": "Cryptotermes",
+ "members": [
+  {
+   "authorship": "Scheffrahn & Krecek, 1998",
+   "distribution": {
+    "en": "Mexico",
+    "es": "México",
+    "zh": "墨西哥"
+   },
+   "latin": "Cryptotermes abruptus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-abruptus/",
+   "rank": "species",
+   "slug": "cryptotermes-abruptus",
+   "zh": "陡额堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Trinidad and Tobago, Venezuela",
+    "es": "Trinidad y Tobago, Venezuela",
+    "zh": "特立尼达和多巴哥、委内瑞拉"
+   },
+   "latin": "Cryptotermes aequacornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-aequacornis/",
+   "rank": "species",
+   "slug": "cryptotermes-aequacornis",
+   "zh": "等角堆砂白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1915",
+   "distribution": {
+    "en": "New Caledonia, Vanuatu",
+    "es": "Nueva Caledonia, Vanuatu",
+    "zh": "新喀里多尼亚、瓦努阿图"
+   },
+   "latin": "Cryptotermes albipes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-albipes/",
+   "rank": "species",
+   "slug": "cryptotermes-albipes",
+   "zh": "白足堆砂白蚁"
+  },
+  {
+   "authorship": "Gao & Peng, 1983",
+   "distribution": {
+    "en": "Sichuan (Jiang'an)",
+    "es": "Sichuan (Jiang'an)",
+    "zh": "四川（江安）"
+   },
+   "latin": "Cryptotermes angustinotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-angustinotus/",
+   "rank": "species",
+   "slug": "cryptotermes-angustinotus",
+   "zh": "狭背堆砂白蚁"
+  },
+  {
+   "authorship": "Gay & Watson, 1982",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes austrinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-austrinus/",
+   "rank": "species",
+   "slug": "cryptotermes-austrinus",
+   "zh": "澳大利亚堆砂白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "South Asia, India, Sri Lanka, China, Thailand",
+    "es": "Asia meridional, India, Sri Lanka, China, Tailandia",
+    "zh": "南亚、印度、斯里兰卡、中国、泰国"
+   },
+   "latin": "Cryptotermes bengalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-bengalensis/",
+   "rank": "species",
+   "slug": "cryptotermes-bengalensis",
+   "zh": "孟加拉堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 2006",
+   "distribution": {
+    "en": "Bahamas, San Salvador Island",
+    "es": "Bahamas, isla San Salvador",
+    "zh": "巴哈马、圣萨尔瓦多岛"
+   },
+   "latin": "Cryptotermes bracketti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-bracketti/",
+   "rank": "species",
+   "slug": "cryptotermes-bracketti",
+   "zh": "布拉克特堆砂白蚁"
+  },
+  {
+   "authorship": "Walker, 1853",
+   "distribution": {
+    "en": "native to the coasts of Peru and Chile, now pantropical; Canada, Canary Islands (Spain), Egypt, Israel, Italy, Madeira (Portugal), Portugal, Spain, United States",
+    "es": "native to the coasts of Peru and Chile, now pantropical; Canadá, islas Canarias (España), Egipto, Israel, Italia, Madeira (Portugal), Portugal, España, Estados Unidos",
+    "zh": "原产秘鲁智利沿海，现泛热带广布、加拿大、加那利群岛（西班牙）、埃及、以色列、意大利、马德拉群岛（葡萄牙）、葡萄牙、西班牙、美国"
+   },
+   "latin": "Cryptotermes brevis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-brevis/",
+   "rank": "species",
+   "slug": "cryptotermes-brevis",
+   "zh": "麻头堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2021",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Cryptotermes camelus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-camelus/",
+   "rank": "species",
+   "slug": "cryptotermes-camelus",
+   "zh": "骆驼堆砂白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1915",
+   "distribution": {
+    "en": "New Caledonia",
+    "es": "Nueva Caledonia",
+    "zh": "新喀里多尼亚"
+   },
+   "latin": "Cryptotermes canalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-canalensis/",
+   "rank": "species",
+   "slug": "cryptotermes-canalensis",
+   "zh": "卡纳拉堆砂白蚁"
+  },
+  {
+   "authorship": "Banks, 1906",
+   "distribution": {
+    "en": "North America, United States, Mexico, Bahamas, Belize, Cayman Islands, Costa Rica, Cuba, Dominican Republic, Guatemala, Haiti, Jamaica, Panama, Turks and Caicos Islands",
+    "es": "Norteamérica, Estados Unidos, México, Bahamas, Belice, Islas Caimán, Costa Rica, Cuba, República Dominicana, Guatemala, Haití, Jamaica, Panamá, Islas Turcas y Caicos",
+    "zh": "北美、美国、墨西哥、巴哈马、伯利兹、开曼群岛、哥斯达黎加、古巴、多米尼加、危地马拉、海地、牙买加、巴拿马、特克斯和凯科斯群岛"
+   },
+   "latin": "Cryptotermes cavifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-cavifrons/",
+   "rank": "species",
+   "slug": "cryptotermes-cavifrons",
+   "zh": "凹额堆砂白蚁"
+  },
+  {
+   "authorship": "Ranaweera, 1962",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Cryptotermes ceylonicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-ceylonicus/",
+   "rank": "species",
+   "slug": "cryptotermes-ceylonicus",
+   "zh": "锡兰堆砂白蚁"
+  },
+  {
+   "authorship": "Roisin, 2003",
+   "distribution": {
+    "en": "Paraguay, Argentina, Bolivia",
+    "es": "Paraguay, Argentina, Bolivia",
+    "zh": "巴拉圭、阿根廷、玻利维亚"
+   },
+   "latin": "Cryptotermes chacoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-chacoensis/",
+   "rank": "species",
+   "slug": "cryptotermes-chacoensis",
+   "zh": "查科堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 1993",
+   "distribution": {
+    "en": "Dominican Republic",
+    "es": "República Dominicana",
+    "zh": "多米尼加"
+   },
+   "latin": "Cryptotermes chasei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-chasei/",
+   "rank": "species",
+   "slug": "cryptotermes-chasei",
+   "zh": "蔡斯堆砂白蚁"
+  },
+  {
+   "authorship": "Casalla, Scheffrahn & Korb, 2016",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Cryptotermes colombianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-colombianus/",
+   "rank": "species",
+   "slug": "cryptotermes-colombianus",
+   "zh": "哥伦比亚堆砂白蚁"
+  },
+  {
+   "authorship": "Constantino, 2000",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Cryptotermes contognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-contognathus/",
+   "rank": "species",
+   "slug": "cryptotermes-contognathus",
+   "zh": "短颚堆砂白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Cryptotermes crassicornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-crassicornis/",
+   "rank": "species",
+   "slug": "cryptotermes-crassicornis",
+   "zh": "粗角堆砂白蚁"
+  },
+  {
+   "authorship": "Gay & Watson, 1982",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes cristatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-cristatus/",
+   "rank": "species",
+   "slug": "cryptotermes-cristatus",
+   "zh": "高额堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Jamaica",
+    "es": "Jamaica",
+    "zh": "牙买加"
+   },
+   "latin": "Cryptotermes cryptognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-cryptognathus/",
+   "rank": "species",
+   "slug": "cryptotermes-cryptognathus",
+   "zh": "隐颚堆砂白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Guyana, Trinidad and Tobago",
+    "es": "Guyana, Trinidad y Tobago",
+    "zh": "圭亚那、特立尼达和多巴哥"
+   },
+   "latin": "Cryptotermes cubicoceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-cubicoceps/",
+   "rank": "species",
+   "slug": "cryptotermes-cubicoceps",
+   "zh": "方头堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "South America, Venezuela, Colombia, Aruba, Bonaire, Curaçao",
+    "es": "Sudamérica, Venezuela, Colombia, Aruba, Bonaire, Curazao",
+    "zh": "南美洲、委内瑞拉、哥伦比亚、阿鲁巴、博奈尔、库拉索"
+   },
+   "latin": "Cryptotermes cylindroceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-cylindroceps/",
+   "rank": "species",
+   "slug": "cryptotermes-cylindroceps",
+   "zh": "筒头堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Cuba, Bahamas",
+    "es": "Cuba, Bahamas",
+    "zh": "古巴、巴哈马"
+   },
+   "latin": "Cryptotermes cymatofrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-cymatofrons/",
+   "rank": "species",
+   "slug": "cryptotermes-cymatofrons",
+   "zh": "波额堆砂白蚁"
+  },
+  {
+   "authorship": "Light, 1921",
+   "distribution": {
+    "en": "Philippines to Australia, tropics, Indonesia, Malaysia, Hawaii (United States), Papua New Guinea, Sri Lanka",
+    "es": "Filipinas hasta Australia, trópicos, Indonesia, Malasia, Hawái (Estados Unidos), Papúa Nueva Guinea, Sri Lanka",
+    "zh": "菲律宾至澳大利亚、热带、印度尼西亚、马来西亚、夏威夷（美国）、巴布亚新几内亚、斯里兰卡"
+   },
+   "latin": "Cryptotermes cynocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-cynocephalus/",
+   "rank": "species",
+   "slug": "cryptotermes-cynocephalus",
+   "zh": "犬头堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Caribbean, Guadeloupe, Saint Lucia",
+    "es": "Caribe, Guadalupe, Santa Lucía",
+    "zh": "加勒比、瓜德罗普、圣卢西亚"
+   },
+   "latin": "Cryptotermes darlingtonae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-darlingtonae/",
+   "rank": "species",
+   "slug": "cryptotermes-darlingtonae",
+   "zh": "达林顿堆砂白蚁"
+  },
+  {
+   "authorship": "Light, 1935",
+   "distribution": {
+    "en": "Ecuador",
+    "es": "Ecuador",
+    "zh": "厄瓜多尔"
+   },
+   "latin": "Cryptotermes darwini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-darwini/",
+   "rank": "species",
+   "slug": "cryptotermes-darwini",
+   "zh": "达尔文堆砂白蚁"
+  },
+  {
+   "authorship": "Rathore, 1994",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Cryptotermes daulti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-daulti/",
+   "rank": "species",
+   "slug": "cryptotermes-daulti",
+   "zh": "道尔特堆砂白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Cryptotermes declivis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-declivis/",
+   "rank": "species",
+   "slug": "cryptotermes-declivis",
+   "zh": "铲头堆砂白蚁"
+  },
+  {
+   "authorship": "Light, 1932",
+   "distribution": {
+    "en": "French Polynesia",
+    "es": "Polinesia Francesa",
+    "zh": "法属波利尼西亚"
+   },
+   "latin": "Cryptotermes dolei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-dolei/",
+   "rank": "species",
+   "slug": "cryptotermes-dolei",
+   "zh": "多尔堆砂白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Oriental region to Australian region, Southeast Asia, southern China to the Pacific islands, Ecuador, Canada, Costa Rica, Panama, Thursday Island (Australia), Trinidad and Tobago, Tromelin Island (France)",
+    "es": "región Oriental hasta la región Australiana, Sudeste asiático, southern China to the Pacific islands, Ecuador, Canadá, Costa Rica, Panamá, isla Thursday (Australia), Trinidad y Tobago, isla Tromelin (Francia)",
+    "zh": "东洋界至澳洲界、东南亚、中国南部至太平洋岛屿、厄瓜多尔、加拿大、哥斯达黎加、巴拿马、星期四岛（澳大利亚）、特立尼达和多巴哥、特罗梅林岛（法国）"
+   },
+   "latin": "Cryptotermes domesticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-domesticus/",
+   "rank": "species",
+   "slug": "cryptotermes-domesticus",
+   "zh": "截头堆砂白蚁"
+  },
+  {
+   "authorship": "Banks, 1918",
+   "distribution": {
+    "en": "Australia, South Asia, Sri Lanka, India, Indonesia, Malaysia, Brazil, Canada, China, Cocos Island (Costa Rica), Colombia, Costa Rica, Fiji, Guam, Jamaica, Kenya, Kiribati, Madagascar, Marshall Islands, Mauritius, Nicaragua, Nigeria, Oman, Panama, Papua New Guinea, Philippines, Samoa, Solomon Islands, Somalia, Tanzania, Trinidad and Tobago, Uganda",
+    "es": "Australia, Asia meridional, Sri Lanka, India, Indonesia, Malasia, Brasil, Canadá, China, isla del Coco (Costa Rica), Colombia, Costa Rica, Fiyi, Guam, Jamaica, Kenia, Kiribati, Madagascar, Islas Marshall, Mauricio, Nicaragua, Nigeria, Omán, Panamá, Papúa Nueva Guinea, Filipinas, Samoa, Islas Salomón, Somalia, Tanzania, Trinidad y Tobago, Uganda",
+    "zh": "澳大利亚、南亚、斯里兰卡、印度、印度尼西亚、马来西亚、巴西、加拿大、中国、科科斯岛（哥斯达黎加）、哥伦比亚、哥斯达黎加、斐济、关岛、牙买加、肯尼亚、基里巴斯、马达加斯加、马绍尔群岛、毛里求斯、尼加拉瓜、尼日利亚、阿曼、巴拿马、巴布亚新几内亚、菲律宾、萨摩亚、所罗门群岛、索马里、坦桑尼亚、特立尼达和多巴哥、乌干达"
+   },
+   "latin": "Cryptotermes dudleyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-dudleyi/",
+   "rank": "species",
+   "slug": "cryptotermes-dudleyi",
+   "zh": "长颚堆砂白蚁"
+  },
+  {
+   "authorship": "Light, 1935",
+   "distribution": {
+    "en": "Ecuador, Mexico",
+    "es": "Ecuador, México",
+    "zh": "厄瓜多尔、墨西哥"
+   },
+   "latin": "Cryptotermes fatulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-fatulus/",
+   "rank": "species",
+   "slug": "cryptotermes-fatulus",
+   "zh": "简单堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2018",
+   "distribution": {
+    "en": "Honduras",
+    "es": "Honduras",
+    "zh": "洪都拉斯"
+   },
+   "latin": "Cryptotermes garifunae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-garifunae/",
+   "rank": "species",
+   "slug": "cryptotermes-garifunae",
+   "zh": "加利福尼亚堆砂白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes gearyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-gearyi/",
+   "rank": "species",
+   "slug": "cryptotermes-gearyi",
+   "zh": "吉尔里堆砂白蚁"
+  },
+  {
+   "authorship": "Ping, 1987",
+   "distribution": {
+    "en": "China (Hainan)",
+    "es": "China (Hainan)",
+    "zh": "中国海南"
+   },
+   "latin": "Cryptotermes hainanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-hainanensis/",
+   "rank": "species",
+   "slug": "cryptotermes-hainanensis",
+   "zh": "海南堆砂白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1900",
+   "distribution": {
+    "en": "southern Africa, South Africa, Mozambique, West Africa, Cameroon, Nigeria, South America, Brazil, Antigua and Barbuda, Bangladesh, Barbados, Europa Island (France), Guadeloupe, Guyana, India, Peru, Saint Kitts and Nevis, Anguilla, Saint Lucia, Saint Vincent and the Grenadines, Suriname, Trinidad and Tobago, U.S. Virgin Islands",
+    "es": "África austral, Sudáfrica, Mozambique, África occidental, Camerún, Nigeria, Sudamérica, Brasil, Antigua y Barbuda, Bangladés, Barbados, isla Europa (Francia), Guadalupe, Guyana, India, Perú, San Cristóbal y Nieves, Anguila, Santa Lucía, San Vicente y las Granadinas, Surinam, Trinidad y Tobago, Islas Vírgenes de los Estados Unidos",
+    "zh": "非洲南部、南非、莫桑比克、西非、喀麦隆、尼日利亚、南美、巴西、安提瓜和巴布达、孟加拉国、巴巴多斯、欧罗巴岛（法国）、瓜德罗普、圭亚那、印度、秘鲁、圣基茨和尼维斯、安圭拉、圣卢西亚、圣文森特和格林纳丁斯、苏里南、特立尼达和多巴哥、美属维尔京群岛"
+   },
+   "latin": "Cryptotermes havilandi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-havilandi/",
+   "rank": "species",
+   "slug": "cryptotermes-havilandi",
+   "zh": "叶额堆砂白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1987",
+   "distribution": {
+    "en": "Jamaica",
+    "es": "Jamaica",
+    "zh": "牙买加"
+   },
+   "latin": "Cryptotermes hemicyclius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-hemicyclius/",
+   "rank": "species",
+   "slug": "cryptotermes-hemicyclius",
+   "zh": "半圆堆砂白蚁"
+  },
+  {
+   "authorship": "Gay & Watson, 1982",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes hilli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-hilli/",
+   "rank": "species",
+   "slug": "cryptotermes-hilli",
+   "zh": "希尔堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Dominican Republic",
+    "es": "República Dominicana",
+    "zh": "多米尼加"
+   },
+   "latin": "Cryptotermes juliani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-juliani/",
+   "rank": "species",
+   "slug": "cryptotermes-juliani",
+   "zh": "胡利安堆砂白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "Pakistan, Karachi",
+    "es": "Pakistán, Karachi",
+    "zh": "巴基斯坦、卡拉奇"
+   },
+   "latin": "Cryptotermes karachiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-karachiensis/",
+   "rank": "species",
+   "slug": "cryptotermes-karachiensis",
+   "zh": "卡拉奇堆砂白蚁"
+  },
+  {
+   "authorship": "Moszkowski, 1955",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Cryptotermes kirbyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-kirbyi/",
+   "rank": "species",
+   "slug": "cryptotermes-kirbyi",
+   "zh": "柯比堆砂白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1987",
+   "distribution": {
+    "en": "Palau",
+    "es": "Palaos",
+    "zh": "帕劳"
+   },
+   "latin": "Cryptotermes kororensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-kororensis/",
+   "rank": "species",
+   "slug": "cryptotermes-kororensis",
+   "zh": "科罗尔堆砂白蚁"
+  },
+  {
+   "authorship": "Banks, 1918",
+   "distribution": {
+    "en": "Central America, Panama, Honduras, Mexico, Dominican Republic, Haiti, Montserrat, Puerto Rico, Trinidad and Tobago",
+    "es": "Centroamérica, Panamá, Honduras, México, República Dominicana, Haití, Montserrat, Puerto Rico, Trinidad y Tobago",
+    "zh": "中美洲、巴拿马、洪都拉斯、墨西哥、多米尼加、海地、蒙特塞拉特、波多黎各、特立尼达和多巴哥"
+   },
+   "latin": "Cryptotermes longicollis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-longicollis/",
+   "rank": "species",
+   "slug": "cryptotermes-longicollis",
+   "zh": "长颈堆砂白蚁"
+  },
+  {
+   "authorship": "Xia, Gao & Deng, 1983",
+   "distribution": {
+    "en": "China (Guizhou)",
+    "es": "China (Guizhou)",
+    "zh": "中国贵州"
+   },
+   "latin": "Cryptotermes luodianis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-luodianis/",
+   "rank": "species",
+   "slug": "cryptotermes-luodianis",
+   "zh": "罗甸堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Dominican Republic, Colombia",
+    "es": "República Dominicana, Colombia",
+    "zh": "多米尼加、哥伦比亚"
+   },
+   "latin": "Cryptotermes mangoldi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-mangoldi/",
+   "rank": "species",
+   "slug": "cryptotermes-mangoldi",
+   "zh": "曼戈尔德堆砂白蚁"
+  },
+  {
+   "authorship": "Fuller, 1921",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Cryptotermes merwei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-merwei/",
+   "rank": "species",
+   "slug": "cryptotermes-merwei",
+   "zh": "默维堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2025",
+   "distribution": {
+    "en": "French Guiana",
+    "es": "Guayana Francesa",
+    "zh": "法属圭亚那"
+   },
+   "latin": "Cryptotermes mobydicki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-mobydicki/",
+   "rank": "species",
+   "slug": "cryptotermes-mobydicki",
+   "zh": "莫比迪克堆砂白蚁"
+  },
+  {
+   "authorship": "Coaton, 1950",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Cryptotermes naudei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-naudei/",
+   "rank": "species",
+   "slug": "cryptotermes-naudei",
+   "zh": "诺代堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Cayman Islands, Cuba, Jamaica",
+    "es": "Islas Caimán, Cuba, Jamaica",
+    "zh": "开曼群岛、古巴、牙买加"
+   },
+   "latin": "Cryptotermes nitens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-nitens/",
+   "rank": "species",
+   "slug": "cryptotermes-nitens",
+   "zh": "光亮堆砂白蚁"
+  },
+  {
+   "authorship": "Gay & Watson, 1982",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes nitidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-nitidus/",
+   "rank": "species",
+   "slug": "cryptotermes-nitidus",
+   "zh": "亮头堆砂白蚁"
+  },
+  {
+   "authorship": "Rambur, 1842",
+   "distribution": {
+    "en": "Réunion, Mauritius",
+    "es": "Reunión, Mauricio",
+    "zh": "留尼汪、毛里求斯"
+   },
+   "latin": "Cryptotermes pallidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-pallidus/",
+   "rank": "species",
+   "slug": "cryptotermes-pallidus",
+   "zh": "苍白堆砂白蚁"
+  },
+  {
+   "authorship": "Gay & Watson, 1982",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes papulosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-papulosus/",
+   "rank": "species",
+   "slug": "cryptotermes-papulosus",
+   "zh": "丘翅堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Grenada, Trinidad and Tobago",
+    "es": "Granada, Trinidad y Tobago",
+    "zh": "格林纳达、特立尼达和多巴哥"
+   },
+   "latin": "Cryptotermes parvifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-parvifrons/",
+   "rank": "species",
+   "slug": "cryptotermes-parvifrons",
+   "zh": "小额堆砂白蚁"
+  },
+  {
+   "authorship": "Roisin, 2011",
+   "distribution": {
+    "en": "Vanuatu",
+    "es": "Vanuatu",
+    "zh": "瓦努阿图"
+   },
+   "latin": "Cryptotermes penaoru",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-penaoru/",
+   "rank": "species",
+   "slug": "cryptotermes-penaoru",
+   "zh": "佩奥鲁堆砂白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Cryptotermes perforans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-perforans/",
+   "rank": "species",
+   "slug": "cryptotermes-perforans",
+   "zh": "穿孔堆砂白蚁"
+  },
+  {
+   "authorship": "He & Xia, 1983",
+   "distribution": {
+    "en": "Zhejiang (Pingyang)",
+    "es": "Zhejiang (Pingyang)",
+    "zh": "浙江（平阳）"
+   },
+   "latin": "Cryptotermes pingyangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-pingyangensis/",
+   "rank": "species",
+   "slug": "cryptotermes-pingyangensis",
+   "zh": "平阳堆砂白蚁"
+  },
+  {
+   "authorship": "Hill, 1921",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes primus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-primus/",
+   "rank": "species",
+   "slug": "cryptotermes-primus",
+   "zh": "第一堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Vasconcellos, 2023",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Cryptotermes pugnus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-pugnus/",
+   "rank": "species",
+   "slug": "cryptotermes-pugnus",
+   "zh": "拳头堆砂白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1987",
+   "distribution": {
+    "en": "Barbados, Saint Vincent and the Grenadines",
+    "es": "Barbados, San Vicente y las Granadinas",
+    "zh": "巴巴多斯、圣文森特和格林纳丁斯"
+   },
+   "latin": "Cryptotermes pyrodomus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-pyrodomus/",
+   "rank": "species",
+   "slug": "cryptotermes-pyrodomus",
+   "zh": "锅房堆砂白蚁"
+  },
+  {
+   "authorship": "Hill, 1933",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes queenslandis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-queenslandis/",
+   "rank": "species",
+   "slug": "cryptotermes-queenslandis",
+   "zh": "昆士兰堆砂白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1987",
+   "distribution": {
+    "en": "Trinidad and Tobago",
+    "es": "Trinidad y Tobago",
+    "zh": "特立尼达和多巴哥"
+   },
+   "latin": "Cryptotermes rhicnocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-rhicnocephalus/",
+   "rank": "species",
+   "slug": "cryptotermes-rhicnocephalus",
+   "zh": "噱头堆砂白蚁"
+  },
+  {
+   "authorship": "Gay & Watson, 1982",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes riverinae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-riverinae/",
+   "rank": "species",
+   "slug": "cryptotermes-riverinae",
+   "zh": "里弗赖纳堆砂白蚁"
+  },
+  {
+   "authorship": "Chhotani, 1970",
+   "distribution": {
+    "en": "southern India, Kerala, Karnataka",
+    "es": "India meridional, Kerala, Karnataka",
+    "zh": "印度南部、喀拉拉、卡纳塔克"
+   },
+   "latin": "Cryptotermes roonwali",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-roonwali/",
+   "rank": "species",
+   "slug": "cryptotermes-roonwali",
+   "zh": "鲁恩沃堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Caribbean, Dominican Republic, Puerto Rico",
+    "es": "Caribe, República Dominicana, Puerto Rico",
+    "zh": "加勒比、多米尼加、波多黎各"
+   },
+   "latin": "Cryptotermes rotundiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-rotundiceps/",
+   "rank": "species",
+   "slug": "cryptotermes-rotundiceps",
+   "zh": "圆头堆砂白蚁"
+  },
+  {
+   "authorship": "Hill, 1925",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Cryptotermes secundus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-secundus/",
+   "rank": "species",
+   "slug": "cryptotermes-secundus",
+   "zh": "第二堆砂白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1987",
+   "distribution": {
+    "en": "Congo, Democratic Republic of the Congo, Nigeria",
+    "es": "Congo, República Democrática del Congo, Nigeria",
+    "zh": "刚果、刚果民主共和国、尼日利亚"
+   },
+   "latin": "Cryptotermes silvestrii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-silvestrii/",
+   "rank": "species",
+   "slug": "cryptotermes-silvestrii",
+   "zh": "西尔韦斯特里堆砂白蚁"
+  },
+  {
+   "authorship": "Gay & Watson, 1982",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes simulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-simulatus/",
+   "rank": "species",
+   "slug": "cryptotermes-simulatus",
+   "zh": "似昆士兰堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Cayman Islands, Cuba, Dominican Republic",
+    "es": "Islas Caimán, Cuba, República Dominicana",
+    "zh": "开曼群岛、古巴、多米尼加"
+   },
+   "latin": "Cryptotermes spathifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-spathifrons/",
+   "rank": "species",
+   "slug": "cryptotermes-spathifrons",
+   "zh": "剑额堆砂白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia (Sabah)",
+    "es": "Malasia (Sabah)",
+    "zh": "马来西亚沙巴"
+   },
+   "latin": "Cryptotermes sukauensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-sukauensis/",
+   "rank": "species",
+   "slug": "cryptotermes-sukauensis",
+   "zh": "苏高堆砂白蚁"
+  },
+  {
+   "authorship": "Kemner, 1930",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印尼"
+   },
+   "latin": "Cryptotermes sumatrensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-sumatrensis/",
+   "rank": "species",
+   "slug": "cryptotermes-sumatrensis",
+   "zh": "苏门答腊堆砂白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Thailand, Malaysia",
+    "es": "Tailandia, Malasia",
+    "zh": "泰国、马来西亚"
+   },
+   "latin": "Cryptotermes thailandis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-thailandis/",
+   "rank": "species",
+   "slug": "cryptotermes-thailandis",
+   "zh": "泰国堆砂白蚁"
+  },
+  {
+   "authorship": "Gay & Watson, 1982",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Cryptotermes tropicalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-tropicalis/",
+   "rank": "species",
+   "slug": "cryptotermes-tropicalis",
+   "zh": "热带堆砂白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 1999",
+   "distribution": {
+    "en": "Puerto Rico, United States Virgin Islands",
+    "es": "Puerto Rico, Islas Vírgenes de los Estados Unidos",
+    "zh": "波多黎各、美属维尔京群岛"
+   },
+   "latin": "Cryptotermes undulans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-undulans/",
+   "rank": "species",
+   "slug": "cryptotermes-undulans",
+   "zh": "纹头堆砂白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Venezuela",
+    "es": "Venezuela",
+    "zh": "委内瑞拉"
+   },
+   "latin": "Cryptotermes venezolanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-venezolanus/",
+   "rank": "species",
+   "slug": "cryptotermes-venezolanus",
+   "zh": "委内瑞拉堆砂白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "South America, Bolivia, Guyana",
+    "es": "Sudamérica, Bolivia, Guyana",
+    "zh": "南美洲、玻利维亚、圭亚那"
+   },
+   "latin": "Cryptotermes verruculosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-verruculosus/",
+   "rank": "species",
+   "slug": "cryptotermes-verruculosus",
+   "zh": "多疣堆砂白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/cryptotermes/",
+ "slug": "cryptotermes",
+ "version": "2026.11.21",
+ "zh": "堆砂白蚁属"
+}

@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/aparatermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "aparatermes",
+   "latin": "Aparatermes",
+   "zh": "弯肠白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Aparatermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Amazon region, northwestern South America, southeastern South America, Argentina/Paraguay/Uruguay, Bolivia",
+    "es": "región amazónica, noroeste de Sudamérica, Sudamérica sudoriental, Argentina/Paraguay/Uruguay, Bolivia",
+    "zh": "亚马孙地区、南美西北部、南美东南部、阿根廷/巴拉圭/乌拉圭、玻利维亚"
+   },
+   "latin": "Aparatermes abbreviatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/aparatermes-abbreviatus/",
+   "rank": "species",
+   "slug": "aparatermes-abbreviatus",
+   "zh": "缩短弯肠白蚁"
+  },
+  {
+   "authorship": "Burmeister, 1839",
+   "distribution": {
+    "en": "Brazil, Guiana Shield, French Guiana/Guyana/Suriname, Amazon region, Colombia/Peru/Bolivia/Ecuador, southeastern South America, Argentina/Paraguay/Uruguay, Central America and Caribbean",
+    "es": "Brasil, escudo guayanés, Guayana Francesa/Guyana/Surinam, región amazónica, Colombia/Perú/Bolivia/Ecuador, Sudamérica sudoriental, Argentina/Paraguay/Uruguay, Centroamérica y el Caribe",
+    "zh": "巴西、圭亚那地盾、法属圭亚那/圭亚那/苏里南、亚马孙地区、哥伦比亚/秘鲁/玻利维亚/厄瓜多尔、南美东南部、阿根廷/巴拉圭/乌拉圭、中美洲及加勒比"
+   },
+   "latin": "Aparatermes cingulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/aparatermes-cingulatus/",
+   "rank": "species",
+   "slug": "aparatermes-cingulatus",
+   "zh": "环带弯肠白蚁"
+  },
+  {
+   "authorship": "Pinzon & Scheffrahn, 2019",
+   "distribution": {
+    "en": "Brazil, Guiana Shield, French Guiana/Guyana/Suriname, Amazon region, Colombia/Peru/Bolivia/Ecuador, Central America and Caribbean",
+    "es": "Brasil, escudo guayanés, Guayana Francesa/Guyana/Surinam, región amazónica, Colombia/Perú/Bolivia/Ecuador, Centroamérica y el Caribe",
+    "zh": "巴西、圭亚那地盾、法属圭亚那/圭亚那/苏里南、亚马孙地区、哥伦比亚/秘鲁/玻利维亚/厄瓜多尔、中美洲及加勒比"
+   },
+   "latin": "Aparatermes thornatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/aparatermes-thornatus/",
+   "rank": "species",
+   "slug": "aparatermes-thornatus",
+   "zh": "刺棘弯肠白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/aparatermes/",
+ "slug": "aparatermes",
+ "version": "2026.11.21",
+ "zh": "弯肠白蚁属"
+}

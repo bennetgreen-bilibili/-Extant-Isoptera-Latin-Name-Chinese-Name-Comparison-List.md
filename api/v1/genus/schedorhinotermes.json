@@ -1,0 +1,488 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/schedorhinotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "neoisoptera",
+   "latin": "Neoisoptera",
+   "zh": "新等翅类"
+  },
+  "family": {
+   "id": "rhinotermitidae",
+   "latin": "Rhinotermitidae",
+   "zh": "鼻白蚁科"
+  },
+  "genus": {
+   "id": "schedorhinotermes",
+   "latin": "Schedorhinotermes",
+   "zh": "长鼻白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 35,
+  "subspecies": 0
+ },
+ "latin": "Schedorhinotermes",
+ "members": [
+  {
+   "authorship": "Hill, 1933",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Schedorhinotermes actuosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-actuosus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-actuosus",
+   "zh": "活跃长鼻白蚁"
+  },
+  {
+   "authorship": "Oshima, 1920",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Schedorhinotermes bidentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-bidentatus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-bidentatus",
+   "zh": "双齿长鼻白蚁"
+  },
+  {
+   "authorship": "Kemner, 1931",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印尼"
+   },
+   "latin": "Schedorhinotermes brachyceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-brachyceps/",
+   "rank": "species",
+   "slug": "schedorhinotermes-brachyceps",
+   "zh": "短头长鼻白蚁"
+  },
+  {
+   "authorship": "Hill, 1921",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Schedorhinotermes breinli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-breinli/",
+   "rank": "species",
+   "slug": "schedorhinotermes-breinli",
+   "zh": "布赖内尔长鼻白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Sarawak, Malaysia, Indonesia",
+    "es": "Sarawak, Malasia, Indonesia",
+    "zh": "马来西亚沙捞越、印度尼西亚"
+   },
+   "latin": "Schedorhinotermes brevialatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-brevialatus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-brevialatus",
+   "zh": "短翅长鼻白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Schedorhinotermes butteli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-butteli/",
+   "rank": "species",
+   "slug": "schedorhinotermes-butteli",
+   "zh": "巴特尔长鼻白蚁"
+  },
+  {
+   "authorship": "Hill, 1933",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Schedorhinotermes derosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-derosus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-derosus",
+   "zh": "流浪长鼻白蚁"
+  },
+  {
+   "authorship": "Roonwal & Bose, 1970",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Schedorhinotermes eleanorae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-eleanorae/",
+   "rank": "species",
+   "slug": "schedorhinotermes-eleanorae",
+   "zh": "埃莉诺长鼻白蚁"
+  },
+  {
+   "authorship": "Xia & He, 1980",
+   "distribution": {
+    "en": "Yunnan (Simao).",
+    "es": "Yunnan (Simao)",
+    "zh": "云南（思茅）。"
+   },
+   "latin": "Schedorhinotermes fortignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-fortignathus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-fortignathus",
+   "zh": "强颚长鼻白蚁"
+  },
+  {
+   "authorship": "Xia & He, 1980",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Schedorhinotermes ganlanbaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-ganlanbaensis/",
+   "rank": "species",
+   "slug": "schedorhinotermes-ganlanbaensis",
+   "zh": "橄榄坝长鼻白蚁"
+  },
+  {
+   "authorship": "Emerson, 1949",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Schedorhinotermes holmgreni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-holmgreni/",
+   "rank": "species",
+   "slug": "schedorhinotermes-holmgreni",
+   "zh": "霍姆格伦长鼻白蚁"
+  },
+  {
+   "authorship": "Xia & He, 1980",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Schedorhinotermes insolitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-insolitus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-insolitus",
+   "zh": "异盟长鼻白蚁"
+  },
+  {
+   "authorship": "Brauer, 1865",
+   "distribution": {
+    "en": "eastern Australia",
+    "es": "Australia oriental",
+    "zh": "澳大利亚东部"
+   },
+   "latin": "Schedorhinotermes intermedius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-intermedius/",
+   "rank": "species",
+   "slug": "schedorhinotermes-intermedius",
+   "zh": "中间长鼻白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Ghana, Guinea, Nigeria, Sierra Leone, southern Africa, South Africa, Mozambique, Angola, Republic of the Congo (Brazzaville), Democratic Republic of the Congo (Kinshasa), Kenya, Malawi, Namibia, Eswatini, Tanzania, Uganda, Zimbabwe",
+    "es": "África occidental, Costa de Marfil, Ghana, Guinea, Nigeria, Sierra Leona, África austral, Sudáfrica, Mozambique, Angola, República del Congo (Brazavila), República Democrática del Congo (Kinsasa), Kenia, Malaui, Namibia, Esuatini, Tanzania, Uganda, Zimbabue",
+    "zh": "西非、科特迪瓦、加纳、几内亚、尼日利亚、塞拉利昂、非洲南部、南非、莫桑比克、安哥拉、刚果（布）、刚果民主共和国、肯尼亚、马拉维、纳米比亚、斯威士兰、坦桑尼亚、乌干达、津巴布韦"
+   },
+   "latin": "Schedorhinotermes lamanianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-lamanianus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-lamanianus",
+   "zh": "拉曼长鼻白蚁"
+  },
+  {
+   "authorship": "Kemner, 1933",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印尼"
+   },
+   "latin": "Schedorhinotermes leopoldi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-leopoldi/",
+   "rank": "species",
+   "slug": "schedorhinotermes-leopoldi",
+   "zh": "利奥波德长鼻白蚁"
+  },
+  {
+   "authorship": "Brauer, 1866",
+   "distribution": {
+    "en": "India, Indonesia, Malaysia, Palau, Papua New Guinea; introduced: Guam (United States)",
+    "es": "India, Indonesia, Malasia, Palaos, Papúa Nueva Guinea; introducido: Guam (Estados Unidos)",
+    "zh": "印度、印度尼西亚、马来西亚、帕劳、巴布亚新几内亚；引入：关岛（美国）"
+   },
+   "latin": "Schedorhinotermes longirostris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-longirostris/",
+   "rank": "species",
+   "slug": "schedorhinotermes-longirostris",
+   "zh": "长喙长鼻白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Schedorhinotermes magnus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-magnus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-magnus",
+   "zh": "大长鼻白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia, India, Nicobar Islands",
+    "es": "Indonesia, India, islas Nicobar",
+    "zh": "印尼、印度、尼科巴群岛"
+   },
+   "latin": "Schedorhinotermes makassarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-makassarensis/",
+   "rank": "species",
+   "slug": "schedorhinotermes-makassarensis",
+   "zh": "望加锡长鼻白蚁"
+  },
+  {
+   "authorship": "Acda, 2007",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Schedorhinotermes makilingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-makilingensis/",
+   "rank": "species",
+   "slug": "schedorhinotermes-makilingensis",
+   "zh": "马吉岭长鼻白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia, Thailand, Malaysia, Cambodia, Indonesia, Myanmar, Singapore, Vietnam, India",
+    "es": "Sudeste asiático, Tailandia, Malasia, Camboya, Indonesia, Myanmar, Singapur, Vietnam, India",
+    "zh": "东南亚、泰国、马来西亚、柬埔寨、印度尼西亚、缅甸、新加坡、越南、印度"
+   },
+   "latin": "Schedorhinotermes malaccensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-malaccensis/",
+   "rank": "species",
+   "slug": "schedorhinotermes-malaccensis",
+   "zh": "马六甲长鼻白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "distribution to be verified",
+    "es": "distribución por verificar",
+    "zh": "分布待核"
+   },
+   "latin": "Schedorhinotermes maximus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-maximus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-maximus",
+   "zh": "最大长鼻白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Thailand, Malaysia, Cambodia, Singapore, Vietnam, Philippines, China, India",
+    "es": "Sudeste asiático, Indonesia, Tailandia, Malasia, Camboya, Singapur, Vietnam, Filipinas, China, India",
+    "zh": "东南亚、印度尼西亚、泰国、马来西亚、柬埔寨、新加坡、越南、菲律宾、中国、印度"
+   },
+   "latin": "Schedorhinotermes medioobscurus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-medioobscurus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-medioobscurus",
+   "zh": "中暗长鼻白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1994",
+   "distribution": {
+    "en": "India, Nicobar Islands",
+    "es": "India, islas Nicobar",
+    "zh": "印度、尼科巴群岛"
+   },
+   "latin": "Schedorhinotermes nancowriensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-nancowriensis/",
+   "rank": "species",
+   "slug": "schedorhinotermes-nancowriensis",
+   "zh": "楠考里长鼻白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1896",
+   "distribution": {
+    "en": "West Africa, Cameroon, Gabon, Equatorial Guinea, Ghana, Guinea, Guinea-Bissau, Ivory Coast, Nigeria, São Tomé and Príncipe, Sierra Leone, Angola, Central African Republic, Democratic Republic of the Congo, Uganda",
+    "es": "África occidental, Camerún, Gabón, Guinea Ecuatorial, Ghana, Guinea, Guinea-Bisáu, Costa de Marfil, Nigeria, Santo Tomé y Príncipe, Sierra Leona, Angola, República Centroafricana, República Democrática del Congo, Uganda",
+    "zh": "西非、喀麦隆、加蓬、赤道几内亚、加纳、几内亚、几内亚比绍、科特迪瓦、尼日利亚、圣多美和普林西比、塞拉利昂、安哥拉、中非共和国、刚果民主共和国、乌干达"
+   },
+   "latin": "Schedorhinotermes putorius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-putorius/",
+   "rank": "species",
+   "slug": "schedorhinotermes-putorius",
+   "zh": "臭鼬长鼻白蚁"
+  },
+  {
+   "authorship": "Xia & He, 1980",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Schedorhinotermes pyricephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-pyricephalus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-pyricephalus",
+   "zh": "梨头长鼻白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Schedorhinotermes rectangularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-rectangularis/",
+   "rank": "species",
+   "slug": "schedorhinotermes-rectangularis",
+   "zh": "直角长鼻白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1897",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Schedorhinotermes reticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-reticulatus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-reticulatus",
+   "zh": "网状长鼻白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1909",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Schedorhinotermes robustior",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-robustior/",
+   "rank": "species",
+   "slug": "schedorhinotermes-robustior",
+   "zh": "强壮长鼻白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Solomon Islands",
+    "es": "Islas Salomón",
+    "zh": "所罗门群岛"
+   },
+   "latin": "Schedorhinotermes sanctaecrucis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-sanctaecrucis/",
+   "rank": "species",
+   "slug": "schedorhinotermes-sanctaecrucis",
+   "zh": "圣克鲁斯长鼻白蚁"
+  },
+  {
+   "authorship": "Hill, 1933",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Schedorhinotermes seclusus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-seclusus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-seclusus",
+   "zh": "隐遁长鼻白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Solomon Islands",
+    "es": "Islas Salomón",
+    "zh": "所罗门群岛"
+   },
+   "latin": "Schedorhinotermes solomonensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-solomonensis/",
+   "rank": "species",
+   "slug": "schedorhinotermes-solomonensis",
+   "zh": "所罗门长鼻白蚁"
+  },
+  {
+   "authorship": "Oshima, 1923",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Schedorhinotermes tenuis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-tenuis/",
+   "rank": "species",
+   "slug": "schedorhinotermes-tenuis",
+   "zh": "细瘦长鼻白蚁"
+  },
+  {
+   "authorship": "Roonwal & Thakur, 1963",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Schedorhinotermes tiwarii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-tiwarii/",
+   "rank": "species",
+   "slug": "schedorhinotermes-tiwarii",
+   "zh": "蒂瓦里长鼻白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Solomon Islands, Bangladesh, India, Indonesia, Malaysia, Papua New Guinea",
+    "es": "Islas Salomón, Bangladés, India, Indonesia, Malasia, Papúa Nueva Guinea",
+    "zh": "所罗门群岛、孟加拉国、印度、印度尼西亚、马来西亚、巴布亚新几内亚"
+   },
+   "latin": "Schedorhinotermes translucens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-translucens/",
+   "rank": "species",
+   "slug": "schedorhinotermes-translucens",
+   "zh": "透明长鼻白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Schedorhinotermes umbraticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-umbraticus/",
+   "rank": "species",
+   "slug": "schedorhinotermes-umbraticus",
+   "zh": "隐蔽长鼻白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/schedorhinotermes/",
+ "slug": "schedorhinotermes",
+ "version": "2026.11.21",
+ "zh": "长鼻白蚁属"
+}

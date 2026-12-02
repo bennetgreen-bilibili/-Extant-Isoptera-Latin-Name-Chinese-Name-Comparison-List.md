@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/pseudomicrotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "pseudomicrotermes",
+   "latin": "Pseudomicrotermes",
+   "zh": "伪小白蚁属"
+  },
+  "subfamily": {
+   "id": "foraminitermitinae",
+   "latin": "Foraminitermitinae",
+   "zh": "孔白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Pseudomicrotermes",
+ "members": [
+  {
+   "authorship": "Wasmann, 1911",
+   "distribution": {
+    "en": "Cameroon, Democratic Republic of the Congo (Kinshasa), Nigeria, Zimbabwe, Democratic Republic of the Congo (Kinshasa)",
+    "es": "Camerún, República Democrática del Congo (Kinsasa), Nigeria, Zimbabue, República Democrática del Congo (Kinsasa)",
+    "zh": "喀麦隆、刚果（金）、尼日利亚、津巴布韦、刚果民主共和国"
+   },
+   "latin": "Pseudomicrotermes alboniger",
+   "pageUrl": "https://termite-extant-isoptera.org/species/pseudomicrotermes-alboniger/",
+   "rank": "species",
+   "slug": "pseudomicrotermes-alboniger",
+   "zh": "白黑伪小白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/pseudomicrotermes/",
+ "slug": "pseudomicrotermes",
+ "version": "2026.11.21",
+ "zh": "伪小白蚁属"
+}

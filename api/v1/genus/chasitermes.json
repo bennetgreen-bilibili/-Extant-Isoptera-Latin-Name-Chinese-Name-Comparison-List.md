@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/chasitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "chasitermes",
+   "latin": "Chasitermes",
+   "zh": "蔡斯白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Chasitermes",
+ "members": [
+  {
+   "authorship": "Scheffrahn & Carrijo, 2023",
+   "distribution": {
+    "en": "Trinidad and Tobago",
+    "es": "Trinidad y Tobago",
+    "zh": "特立尼达和多巴哥"
+   },
+   "latin": "Chasitermes pax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/chasitermes-pax/",
+   "rank": "species",
+   "slug": "chasitermes-pax",
+   "zh": "和平蔡斯白蚁"
+  },
+  {
+   "authorship": "Almeida-Azevedo, Carrijo, Pinzón-Florián, Morais & Azevedo, 2026",
+   "distribution": {
+    "en": "Amazon Rainforest",
+    "es": "selva amazónica",
+    "zh": "亚马孙雨林"
+   },
+   "latin": "Chasitermes tupan",
+   "pageUrl": "https://termite-extant-isoptera.org/species/chasitermes-tupan/",
+   "rank": "species",
+   "slug": "chasitermes-tupan",
+   "zh": "图潘蔡斯白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/chasitermes/",
+ "slug": "chasitermes",
+ "version": "2026.11.21",
+ "zh": "蔡斯白蚁属"
+}

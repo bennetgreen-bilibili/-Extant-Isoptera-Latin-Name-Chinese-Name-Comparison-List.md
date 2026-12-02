@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/palmitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "palmitermes",
+   "latin": "Palmitermes",
+   "zh": "棕榈白蚁属"
+  },
+  "subfamily": {
+   "id": "termitinae",
+   "latin": "Termitinae",
+   "zh": "白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Palmitermes",
+ "members": [
+  {
+   "authorship": "Hellemans & Roisin, 2017",
+   "distribution": {
+    "en": "Australia, Brazil, French Guiana",
+    "es": "Australia, Brasil, Guayana Francesa",
+    "zh": "澳大利亚、巴西、法属圭亚那"
+   },
+   "latin": "Palmitermes impostor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/palmitermes-impostor/",
+   "rank": "species",
+   "slug": "palmitermes-impostor",
+   "zh": "骗子棕榈白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/palmitermes/",
+ "slug": "palmitermes",
+ "version": "2026.11.21",
+ "zh": "棕榈白蚁属"
+}

@@ -278,6 +278,7 @@ def build() -> tuple[dict[str, str], dict]:
             names.add(genus.get("latin", ""), genus_entry)
             names.add(genus.get("zh", ""), genus_entry)
 
+            genus_members = []
             for species in genus.get("species") or []:
                 slug = slug_from_page_url(species.get("pageUrl", ""))
                 register_slug(slug, species.get("latin", ""))
@@ -341,6 +342,14 @@ def build() -> tuple[dict[str, str], dict]:
                          "authorship": sub.get("authorship", ""), "slug": sub_slug,
                          "pageUrl": sub.get("pageUrl", "")}
                     )
+                    genus_members.append({
+                        "latin": sub.get("latin", ""),
+                        "zh": sub.get("zh", ""),
+                        "rank": "subspecies",
+                        "authorship": sub.get("authorship", ""),
+                        "slug": sub_slug,
+                        "pageUrl": sub.get("pageUrl", ""),
+                    })
 
                 checks = issues_by_slug.get(slug)
                 if checks:
@@ -349,6 +358,15 @@ def build() -> tuple[dict[str, str], dict]:
                 if review:
                     record["authorityReview"] = review
                 files[f"species/{slug}.json"] = dump(record)
+                genus_members.append({
+                    "latin": latin,
+                    "zh": zh,
+                    "rank": "species",
+                    "authorship": authorship,
+                    "distribution": record["distribution"],
+                    "slug": slug,
+                    "pageUrl": species.get("pageUrl", ""),
+                })
 
                 add_accepted_name(
                     latin,
@@ -362,6 +380,24 @@ def build() -> tuple[dict[str, str], dict]:
                                    "page": species.get("pageUrl", "")})
                 for synonym in record["synonyms"]:
                     add_synonym_names(synonym, latin, slug)
+
+            if genus_members:
+                species_total = sum(1 for m in genus_members if m["rank"] == "species")
+                files[f"genus/{genus.get('id', '')}.json"] = dump({
+                    "apiVersion": API_VERSION,
+                    "version": version,
+                    "latin": genus.get("latin", ""),
+                    "zh": genus.get("zh", ""),
+                    "slug": genus.get("id", ""),
+                    "classification": classification(family, genus),
+                    "counts": {
+                        "species": species_total,
+                        "subspecies": len(genus_members) - species_total,
+                    },
+                    "pageUrl": genus_page,
+                    "apiUrl": f"{API_BASE}/genus/{genus.get('id', '')}.json",
+                    "members": genus_members,
+                })
 
     taxonomy = {
         "apiVersion": API_VERSION,
@@ -400,6 +436,7 @@ def build() -> tuple[dict[str, str], dict]:
     }
 
     names_map = names.finalize()
+    genus_count = sum(len(fam["genera"]) for fam in taxonomy["families"])
     species_count = sum(1 for rel in files if rel.startswith("species/"))
     expected = int(counts.get("species", 0)) + int(counts.get("subspecies", 0))
     if species_count != expected:
@@ -429,6 +466,7 @@ def build() -> tuple[dict[str, str], dict]:
             "taxonomy": {"url": f"{API_BASE}/taxonomy.json",
                          "families": len(taxonomy["families"])},
             "species": {"urlTemplate": f"{API_BASE}/species/{{slug}}.json", "count": species_count},
+            "genera": {"urlTemplate": f"{API_BASE}/genus/{{slug}}.json", "count": genus_count},
             "authorityChecks": {"url": f"{SITE}/data/name-issues.json",
                                 "count": len(issues_data.get("issues") or [])},
         },

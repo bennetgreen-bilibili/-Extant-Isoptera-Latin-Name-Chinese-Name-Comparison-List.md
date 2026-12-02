@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/hydrecotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "hydrecotermes",
+   "latin": "Hydrecotermes",
+   "zh": "海德瑞克白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Hydrecotermes",
+ "members": [
+  {
+   "authorship": "Bourguignon & Roisin, 2016",
+   "distribution": {
+    "en": "Colombia, French Guiana, Bolivia, Paraguay, Trinidad and Tobago",
+    "es": "Colombia, Guayana Francesa, Bolivia, Paraguay, Trinidad y Tobago",
+    "zh": "哥伦比亚、法属圭亚那、玻利维亚、巴拉圭、特立尼达和多巴哥"
+   },
+   "latin": "Hydrecotermes arienesho",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hydrecotermes-arienesho/",
+   "rank": "species",
+   "slug": "hydrecotermes-arienesho",
+   "zh": "惊人海德瑞克白蚁"
+  },
+  {
+   "authorship": "Bourguignon & Roisin, 2016",
+   "distribution": {
+    "en": "Colombia, French Guiana, Brazil, Argentina, Bolivia, Panama, Paraguay, Peru, Trinidad and Tobago",
+    "es": "Colombia, Guayana Francesa, Brasil, Argentina, Bolivia, Panamá, Paraguay, Perú, Trinidad y Tobago",
+    "zh": "哥伦比亚、法属圭亚那、巴西、阿根廷、玻利维亚、巴拿马、巴拉圭、秘鲁、特立尼达和多巴哥"
+   },
+   "latin": "Hydrecotermes kawaii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/hydrecotermes-kawaii/",
+   "rank": "species",
+   "slug": "hydrecotermes-kawaii",
+   "zh": "可爱海德瑞克白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/hydrecotermes/",
+ "slug": "hydrecotermes",
+ "version": "2026.11.21",
+ "zh": "海德瑞克白蚁属"
+}

@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ahamitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ahamitermes",
+   "latin": "Ahamitermes",
+   "zh": "无钩白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Ahamitermes",
+ "members": [
+  {
+   "authorship": "Nicholls, 1929",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ahamitermes hillii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahamitermes-hillii/",
+   "rank": "species",
+   "slug": "ahamitermes-hillii",
+   "zh": "希尔无钩白蚁"
+  },
+  {
+   "authorship": "Gay, 1955",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ahamitermes inclusus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahamitermes-inclusus/",
+   "rank": "species",
+   "slug": "ahamitermes-inclusus",
+   "zh": "栖垄无钩白蚁"
+  },
+  {
+   "authorship": "Mjöberg, 1920",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Ahamitermes nidicola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ahamitermes-nidicola/",
+   "rank": "species",
+   "slug": "ahamitermes-nidicola",
+   "zh": "栖巢无钩白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ahamitermes/",
+ "slug": "ahamitermes",
+ "version": "2026.11.21",
+ "zh": "无钩白蚁属"
+}

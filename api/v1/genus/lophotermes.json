@@ -1,0 +1,154 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/lophotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "lophotermes",
+   "latin": "Lophotermes",
+   "zh": "小脊突白蚁属"
+  },
+  "subfamily": {
+   "id": "termitinae",
+   "latin": "Termitinae",
+   "zh": "白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 9,
+  "subspecies": 0
+ },
+ "latin": "Lophotermes",
+ "members": [
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Lophotermes aduncus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-aduncus/",
+   "rank": "species",
+   "slug": "lophotermes-aduncus",
+   "zh": "钩状小脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Lophotermes brevicephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-brevicephalus/",
+   "rank": "species",
+   "slug": "lophotermes-brevicephalus",
+   "zh": "短头小脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Lophotermes crinitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-crinitus/",
+   "rank": "species",
+   "slug": "lophotermes-crinitus",
+   "zh": "多毛小脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Lophotermes leptognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-leptognathus/",
+   "rank": "species",
+   "slug": "lophotermes-leptognathus",
+   "zh": "细颚小脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Lophotermes parvicornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-parvicornis/",
+   "rank": "species",
+   "slug": "lophotermes-parvicornis",
+   "zh": "小角小脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Lophotermes pectinatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-pectinatus/",
+   "rank": "species",
+   "slug": "lophotermes-pectinatus",
+   "zh": "梳状小脊突白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Lophotermes pusillus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-pusillus/",
+   "rank": "species",
+   "slug": "lophotermes-pusillus",
+   "zh": "极小小脊突白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Lophotermes quadratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-quadratus/",
+   "rank": "species",
+   "slug": "lophotermes-quadratus",
+   "zh": "方形小脊突白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Lophotermes septentrionalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-septentrionalis/",
+   "rank": "species",
+   "slug": "lophotermes-septentrionalis",
+   "zh": "北方小脊突白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/lophotermes/",
+ "slug": "lophotermes",
+ "version": "2026.11.21",
+ "zh": "小脊突白蚁属"
+}

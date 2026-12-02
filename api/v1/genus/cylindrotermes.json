@@ -1,0 +1,141 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/cylindrotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "cylindrotermes",
+   "latin": "Cylindrotermes",
+   "zh": "圆筒白蚁属"
+  },
+  "subfamily": {
+   "id": "cylindrotermitinae",
+   "latin": "Cylindrotermitinae",
+   "zh": "圆筒白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 8,
+  "subspecies": 0
+ },
+ "latin": "Cylindrotermes",
+ "members": [
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Neotropics",
+    "es": "Neotrópico",
+    "zh": "新热带界"
+   },
+   "latin": "Cylindrotermes brevipilosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cylindrotermes-brevipilosus/",
+   "rank": "species",
+   "slug": "cylindrotermes-brevipilosus",
+   "zh": "短毛圆筒白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2007",
+   "distribution": {
+    "en": "Neotropics",
+    "es": "Neotrópico",
+    "zh": "新热带界"
+   },
+   "latin": "Cylindrotermes caata",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cylindrotermes-caata/",
+   "rank": "species",
+   "slug": "cylindrotermes-caata",
+   "zh": "骨痂圆筒白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2007",
+   "distribution": {
+    "en": "Neotropics",
+    "es": "Neotrópico",
+    "zh": "新热带界"
+   },
+   "latin": "Cylindrotermes capixaba",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cylindrotermes-capixaba/",
+   "rank": "species",
+   "slug": "cylindrotermes-capixaba",
+   "zh": "卡皮沙巴圆筒白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Neotropics",
+    "es": "Neotrópico",
+    "zh": "新热带界"
+   },
+   "latin": "Cylindrotermes flangiatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cylindrotermes-flangiatus/",
+   "rank": "species",
+   "slug": "cylindrotermes-flangiatus",
+   "zh": "凸缘圆筒白蚁"
+  },
+  {
+   "authorship": "Snyder, 1929",
+   "distribution": {
+    "en": "Neotropics",
+    "es": "Neotrópico",
+    "zh": "新热带界"
+   },
+   "latin": "Cylindrotermes macrognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cylindrotermes-macrognathus/",
+   "rank": "species",
+   "slug": "cylindrotermes-macrognathus",
+   "zh": "长颚圆筒白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Neotropics",
+    "es": "Neotrópico",
+    "zh": "新热带界"
+   },
+   "latin": "Cylindrotermes nordenskioldi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cylindrotermes-nordenskioldi/",
+   "rank": "species",
+   "slug": "cylindrotermes-nordenskioldi",
+   "zh": "努登舍尔德圆筒白蚁"
+  },
+  {
+   "authorship": "Emerson, 1949",
+   "distribution": {
+    "en": "Neotropics",
+    "es": "Neotrópico",
+    "zh": "新热带界"
+   },
+   "latin": "Cylindrotermes parvignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cylindrotermes-parvignathus/",
+   "rank": "species",
+   "slug": "cylindrotermes-parvignathus",
+   "zh": "小颚圆筒白蚁"
+  },
+  {
+   "authorship": "Rocha & Cancello, 2007",
+   "distribution": {
+    "en": "Neotropics",
+    "es": "Neotrópico",
+    "zh": "新热带界"
+   },
+   "latin": "Cylindrotermes sapiranga",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cylindrotermes-sapiranga/",
+   "rank": "species",
+   "slug": "cylindrotermes-sapiranga",
+   "zh": "萨皮兰加圆筒白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/cylindrotermes/",
+ "slug": "cylindrotermes",
+ "version": "2026.11.21",
+ "zh": "圆筒白蚁属"
+}

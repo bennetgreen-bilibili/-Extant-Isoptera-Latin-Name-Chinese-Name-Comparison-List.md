@@ -1,0 +1,79 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/prohamitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "prohamitermes",
+   "latin": "Prohamitermes",
+   "zh": "前钩白蚁属"
+  },
+  "subfamily": {
+   "id": "amitermitinae",
+   "latin": "Amitermitinae",
+   "zh": "弓白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 2
+ },
+ "latin": "Prohamitermes",
+ "members": [
+  {
+   "authorship": "Desneux, 1906",
+   "latin": "Prohamitermes hosei hosei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/prohamitermes-hosei-hosei/",
+   "rank": "subspecies",
+   "slug": "prohamitermes-hosei-hosei",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "latin": "Prohamitermes hosei minor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/prohamitermes-hosei-minor/",
+   "rank": "subspecies",
+   "slug": "prohamitermes-hosei-minor",
+   "zh": "小亚种"
+  },
+  {
+   "authorship": "Desneux, 1906",
+   "distribution": {
+    "en": "Borneo, Indonesia, Malaysia",
+    "es": "Borneo, Indonesia, Malasia",
+    "zh": "婆罗洲、印度尼西亚、马来西亚"
+   },
+   "latin": "Prohamitermes hosei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/prohamitermes-hosei/",
+   "rank": "species",
+   "slug": "prohamitermes-hosei",
+   "zh": "霍斯前钩白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia, Borneo, Singapore, Indonesia",
+    "es": "Malasia, Borneo, Singapur, Indonesia",
+    "zh": "马来西亚、婆罗洲、新加坡、印度尼西亚"
+   },
+   "latin": "Prohamitermes mirabilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/prohamitermes-mirabilis/",
+   "rank": "species",
+   "slug": "prohamitermes-mirabilis",
+   "zh": "奇异前钩白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/prohamitermes/",
+ "slug": "prohamitermes",
+ "version": "2026.11.21",
+ "zh": "前钩白蚁属"
+}

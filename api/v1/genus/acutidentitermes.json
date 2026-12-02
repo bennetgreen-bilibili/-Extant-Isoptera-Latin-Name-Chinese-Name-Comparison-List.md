@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/acutidentitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "acutidentitermes",
+   "latin": "Acutidentitermes",
+   "zh": "尖齿白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Acutidentitermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1959",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Acutidentitermes osborni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/acutidentitermes-osborni/",
+   "rank": "species",
+   "slug": "acutidentitermes-osborni",
+   "zh": "奥斯本尖齿白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/acutidentitermes/",
+ "slug": "acutidentitermes",
+ "version": "2026.11.21",
+ "zh": "尖齿白蚁属"
+}

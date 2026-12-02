@@ -29,6 +29,7 @@ Read-only JSON access to the checklist by name, classification level or slug. Th
 | `/api/v1/names.json` | Name-to-taxon lookup: accepted names, synonyms, Chinese names, genera, families, subfamilies |
 | `/api/v1/taxonomy.json` | Clade, family, subfamily and genus hierarchy with counts; no species detail |
 | `/api/v1/species/<slug>.json` | One species or subspecies record; 3089 files |
+| `/api/v1/genus/<slug>.json` | Member records of one genus (species and subspecies), each with its distribution; 326 files |
 | `/data/name-issues.json` | Name comparisons against GBIF, Catalogue of Life and BSF, plus manual decisions |
 
 `<slug>` is derived from the scientific name: genus, species epithet and subspecies epithet joined by hyphens, all lowercase. For example `Coptotermes formosanus` is `coptotermes-formosanus`, and `Zootermopsis nevadensis nevadensis` is `zootermopsis-nevadensis-nevadensis`.
@@ -89,6 +90,18 @@ The table also carries two spelling variants: scientific name plus authorship (f
 | `pageUrl`, `apiUrl` | Human-readable page and API address |
 
 `reference` is the page in the original publication; `asPublished` preserves the original spelling in the checklist. `localityAlignment` states whether the synonym type locality agrees with the accepted name.
+
+## Genus records
+
+`/api/v1/genus/<slug>.json` lists the members of one genus; the slug is the lowercased genus name (`Amitermes` → `amitermes`).
+
+| Field | Meaning |
+| --- | --- |
+| `latin`, `zh`, `slug` | Genus name, Chinese genus name, slug |
+| `classification` | `clade`, `family`, `subfamily`, `genus` |
+| `counts` | Number of species and subspecies in the genus |
+| `members` | Array of members with `latin`, `zh`, `rank`, `authorship`, `distribution` (species only), `slug`, `pageUrl` |
+| `pageUrl`, `apiUrl` | Genus page and API URL |
 
 ## Classification index
 

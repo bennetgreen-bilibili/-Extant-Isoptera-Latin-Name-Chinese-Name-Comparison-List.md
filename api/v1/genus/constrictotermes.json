@@ -1,0 +1,115 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/constrictotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "constrictotermes",
+   "latin": "Constrictotermes",
+   "zh": "缩白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 6,
+  "subspecies": 0
+ },
+ "latin": "Constrictotermes",
+ "members": [
+  {
+   "authorship": "Ensaf, Nel & Betsch, 2002",
+   "distribution": {
+    "en": "French Guiana",
+    "es": "Guayana Francesa",
+    "zh": "法属圭亚那"
+   },
+   "latin": "Constrictotermes cacaoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/constrictotermes-cacaoensis/",
+   "rank": "species",
+   "slug": "constrictotermes-cacaoensis",
+   "zh": "可可缩白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Brazil, French Guiana, Peru, Colombia, Ecuador, Guyana, Suriname, Bolivia, Venezuela",
+    "es": "Brasil, Guayana Francesa, Perú, Colombia, Ecuador, Guyana, Surinam, Bolivia, Venezuela",
+    "zh": "巴西、法属圭亚那、秘鲁、哥伦比亚、厄瓜多尔、圭亚那、苏里南、玻利维亚、委内瑞拉"
+   },
+   "latin": "Constrictotermes cavifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/constrictotermes-cavifrons/",
+   "rank": "species",
+   "slug": "constrictotermes-cavifrons",
+   "zh": "凹额缩白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Paraguay, Argentina, Bolivia",
+    "es": "Brasil, Paraguay, Argentina, Bolivia",
+    "zh": "巴西、巴拉圭、阿根廷、玻利维亚"
+   },
+   "latin": "Constrictotermes cyphergaster",
+   "pageUrl": "https://termite-extant-isoptera.org/species/constrictotermes-cyphergaster/",
+   "rank": "species",
+   "slug": "constrictotermes-cyphergaster",
+   "zh": "弯肠缩白蚁"
+  },
+  {
+   "authorship": "Krecek, Scheffrahn & Roisin, 1996",
+   "distribution": {
+    "en": "Caribbean, Cuba",
+    "es": "Caribe, Cuba",
+    "zh": "加勒比古巴"
+   },
+   "latin": "Constrictotermes guantanamensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/constrictotermes-guantanamensis/",
+   "rank": "species",
+   "slug": "constrictotermes-guantanamensis",
+   "zh": "关塔那摩缩白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Ecuador, Colombia",
+    "es": "Ecuador, Colombia",
+    "zh": "厄瓜多尔、哥伦比亚"
+   },
+   "latin": "Constrictotermes latinotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/constrictotermes-latinotus/",
+   "rank": "species",
+   "slug": "constrictotermes-latinotus",
+   "zh": "宽背缩白蚁"
+  },
+  {
+   "authorship": "Constantino, 1997",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Constrictotermes rupestris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/constrictotermes-rupestris/",
+   "rank": "species",
+   "slug": "constrictotermes-rupestris",
+   "zh": "红色缩白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/constrictotermes/",
+ "slug": "constrictotermes",
+ "version": "2026.11.21",
+ "zh": "缩白蚁属"
+}

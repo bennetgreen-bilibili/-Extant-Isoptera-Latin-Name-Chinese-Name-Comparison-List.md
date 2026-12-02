@@ -1,0 +1,423 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/incisitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "incisitermes",
+   "latin": "Incisitermes",
+   "zh": "楹白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 30,
+  "subspecies": 0
+ },
+ "latin": "Incisitermes",
+ "members": [
+  {
+   "authorship": "Snyder, 1920",
+   "distribution": {
+    "en": "United States, Mexico",
+    "es": "Estados Unidos, México",
+    "zh": "美国、墨西哥"
+   },
+   "latin": "Incisitermes banksi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-banksi/",
+   "rank": "species",
+   "slug": "incisitermes-banksi",
+   "zh": "班克斯楹白蚁"
+  },
+  {
+   "authorship": "Gay, 1976",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Incisitermes barretti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-barretti/",
+   "rank": "species",
+   "slug": "incisitermes-barretti",
+   "zh": "巴雷特楹白蚁"
+  },
+  {
+   "authorship": "Snyder, 1929",
+   "distribution": {
+    "en": "Bahamas, Puerto Rico, Cuba, Bermuda, Curaçao, Dominican Republic, Trinidad and Tobago, Turks and Caicos Islands, U.S. Virgin Islands",
+    "es": "Bahamas, Puerto Rico, Cuba, Bermudas, Curazao, República Dominicana, Trinidad y Tobago, Islas Turcas y Caicos, Islas Vírgenes de los Estados Unidos",
+    "zh": "巴哈马、波多黎各、古巴、百慕大、库拉索、多米尼加、特立尼达和多巴哥、特克斯和凯科斯群岛、美属维尔京群岛"
+   },
+   "latin": "Incisitermes bequaerti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-bequaerti/",
+   "rank": "species",
+   "slug": "incisitermes-bequaerti",
+   "zh": "贝奎特楹白蚁"
+  },
+  {
+   "authorship": "Roonwal & Verma, 1973",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Incisitermes didwanaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-didwanaensis/",
+   "rank": "species",
+   "slug": "incisitermes-didwanaensis",
+   "zh": "迪德瓦纳楹白蚁"
+  },
+  {
+   "authorship": "Light, 1933",
+   "distribution": {
+    "en": "Mexico",
+    "es": "México",
+    "zh": "墨西哥"
+   },
+   "latin": "Incisitermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-emersoni/",
+   "rank": "species",
+   "slug": "incisitermes-emersoni",
+   "zh": "埃默森楹白蚁"
+  },
+  {
+   "authorship": "Rust, 1979",
+   "distribution": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "zh": "美国"
+   },
+   "latin": "Incisitermes fruticavus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-fruticavus/",
+   "rank": "species",
+   "slug": "incisitermes-fruticavus",
+   "zh": "蛀果楹白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 1994",
+   "distribution": {
+    "en": "Puerto Rico",
+    "es": "Puerto Rico",
+    "zh": "波多黎各"
+   },
+   "latin": "Incisitermes furvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-furvus/",
+   "rank": "species",
+   "slug": "incisitermes-furvus",
+   "zh": "暗黑楹白蚁"
+  },
+  {
+   "authorship": "Banks, 1901",
+   "distribution": {
+    "en": "Ecuador",
+    "es": "Ecuador",
+    "zh": "厄瓜多尔"
+   },
+   "latin": "Incisitermes galapagoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-galapagoensis/",
+   "rank": "species",
+   "slug": "incisitermes-galapagoensis",
+   "zh": "加拉帕戈斯楹白蚁"
+  },
+  {
+   "authorship": "Snyder, 1922",
+   "distribution": {
+    "en": "Central America to Polynesia",
+    "es": "Centroamérica hasta Polinesia",
+    "zh": "中美洲至波利尼西亚"
+   },
+   "latin": "Incisitermes immigrans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-immigrans/",
+   "rank": "species",
+   "slug": "incisitermes-immigrans",
+   "zh": "移境楹白蚁"
+  },
+  {
+   "authorship": "Oshima, 1912",
+   "distribution": {
+    "en": "China (Taiwan)",
+    "es": "China (Taiwán)",
+    "zh": "中国台湾"
+   },
+   "latin": "Incisitermes inamurai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-inamurai/",
+   "rank": "species",
+   "slug": "incisitermes-inamurai",
+   "zh": "稻村楹白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Guadeloupe, Barbados, Montserrat, Antigua and Barbuda, Bahamas, Colombia, Cuba, Dominica, Netherlands Antilles, Puerto Rico, Saint Kitts and Nevis and Anguilla, Saint Lucia, French Saint Martin, Turks and Caicos Islands, Venezuela, British Virgin Islands, U.S. Virgin Islands",
+    "es": "Guadalupe, Barbados, Montserrat, Antigua y Barbuda, Bahamas, Colombia, Cuba, Dominica, Antillas Neerlandesas, Puerto Rico, San Cristóbal y Nieves y Anguila, Santa Lucía, San Martín francés, Islas Turcas y Caicos, Venezuela, Islas Vírgenes Británicas, Islas Vírgenes de los Estados Unidos",
+    "zh": "瓜德罗普、巴巴多斯、蒙特塞拉特、安提瓜和巴布达、巴哈马、哥伦比亚、古巴、多米尼克、荷属安的列斯、波多黎各、圣基茨和尼维斯及安圭拉、圣卢西亚、法属圣马丁、特克斯和凯科斯群岛、委内瑞拉、英属维尔京群岛、美属维尔京群岛"
+   },
+   "latin": "Incisitermes incisus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-incisus/",
+   "rank": "species",
+   "slug": "incisitermes-incisus",
+   "zh": "切割楹白蚁"
+  },
+  {
+   "authorship": "Han, 1982",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Incisitermes laterangularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-laterangularis/",
+   "rank": "species",
+   "slug": "incisitermes-laterangularis",
+   "zh": "侧角楹白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2024",
+   "distribution": {
+    "en": "Belize, Guatemala, Mexico",
+    "es": "Belice, Guatemala, México",
+    "zh": "伯利兹、危地马拉、墨西哥"
+   },
+   "latin": "Incisitermes lisae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-lisae/",
+   "rank": "species",
+   "slug": "incisitermes-lisae",
+   "zh": "莉萨楹白蚁"
+  },
+  {
+   "authorship": "Latreille, 1817",
+   "distribution": {
+    "en": "Mexico, Guatemala, Panama",
+    "es": "México, Guatemala, Panamá",
+    "zh": "墨西哥、危地马拉、巴拿马"
+   },
+   "latin": "Incisitermes marginipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-marginipennis/",
+   "rank": "species",
+   "slug": "incisitermes-marginipennis",
+   "zh": "缘翅楹白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2024",
+   "distribution": {
+    "en": "Colombia, Trinidad and Tobago, Venezuela",
+    "es": "Colombia, Trinidad y Tobago, Venezuela",
+    "zh": "哥伦比亚、特立尼达和多巴哥、委内瑞拉"
+   },
+   "latin": "Incisitermes mariae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-mariae/",
+   "rank": "species",
+   "slug": "incisitermes-mariae",
+   "zh": "玛丽亚楹白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "Northern Mariana Islands",
+    "es": "Islas Marianas del Norte",
+    "zh": "北马里亚纳群岛"
+   },
+   "latin": "Incisitermes marianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-marianus/",
+   "rank": "species",
+   "slug": "incisitermes-marianus",
+   "zh": "马里亚纳楹白蚁"
+  },
+  {
+   "authorship": "Light, 1921",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Incisitermes mcgregori",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-mcgregori/",
+   "rank": "species",
+   "slug": "incisitermes-mcgregori",
+   "zh": "麦格雷戈楹白蚁"
+  },
+  {
+   "authorship": "Emerson, 1943",
+   "distribution": {
+    "en": "United States, Dominican Republic, Bahamas, Cayman Islands, Cuba, Jamaica, Turks and Caicos Islands",
+    "es": "Estados Unidos, República Dominicana, Bahamas, Islas Caimán, Cuba, Jamaica, Islas Turcas y Caicos",
+    "zh": "美国、多米尼加、巴哈马、开曼群岛、古巴、牙买加、特克斯和凯科斯群岛"
+   },
+   "latin": "Incisitermes milleri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-milleri/",
+   "rank": "species",
+   "slug": "incisitermes-milleri",
+   "zh": "米勒楹白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "western United States, northern Mexico; introduced: Canada, China, Hawaii (United States), Italy, Japan",
+    "es": "oeste de Estados Unidos, México septentrional; introducido: Canadá, China, Hawái (Estados Unidos), Italia, Japón",
+    "zh": "美国西部、墨西哥北部；引入：加拿大、中国、夏威夷（美国）、意大利、日本"
+   },
+   "latin": "Incisitermes minor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-minor/",
+   "rank": "species",
+   "slug": "incisitermes-minor",
+   "zh": "小楹白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2014",
+   "distribution": {
+    "en": "Central America",
+    "es": "Centroamérica",
+    "zh": "中美洲"
+   },
+   "latin": "Incisitermes nishimurai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-nishimurai/",
+   "rank": "species",
+   "slug": "incisitermes-nishimurai",
+   "zh": "西村楹白蚁"
+  },
+  {
+   "authorship": "Banks, 1901",
+   "distribution": {
+    "en": "Ecuador",
+    "es": "Ecuador",
+    "zh": "厄瓜多尔"
+   },
+   "latin": "Incisitermes pacificus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-pacificus/",
+   "rank": "species",
+   "slug": "incisitermes-pacificus",
+   "zh": "太平洋楹白蚁"
+  },
+  {
+   "authorship": "Light, 1933",
+   "distribution": {
+    "en": "Mexico, Guatemala, Honduras, Nicaragua",
+    "es": "México, Guatemala, Honduras, Nicaragua",
+    "zh": "墨西哥、危地马拉、洪都拉斯、尼加拉瓜"
+   },
+   "latin": "Incisitermes platycephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-platycephalus/",
+   "rank": "species",
+   "slug": "incisitermes-platycephalus",
+   "zh": "宽头楹白蚁"
+  },
+  {
+   "authorship": "Hill, 1926",
+   "distribution": {
+    "en": "Vanuatu, Australia, Fiji, Marshall Islands, Samoa",
+    "es": "Vanuatu, Australia, Fiyi, Islas Marshall, Samoa",
+    "zh": "瓦努阿图、澳大利亚、斐济、马绍尔群岛、萨摩亚"
+   },
+   "latin": "Incisitermes repandus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-repandus/",
+   "rank": "species",
+   "slug": "incisitermes-repandus",
+   "zh": "转变楹白蚁"
+  },
+  {
+   "authorship": "Hernández, 1994",
+   "distribution": {
+    "en": "Cuba, Bahamas",
+    "es": "Cuba, Bahamas",
+    "zh": "古巴、巴哈马"
+   },
+   "latin": "Incisitermes rhyzophorae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-rhyzophorae/",
+   "rank": "species",
+   "slug": "incisitermes-rhyzophorae",
+   "zh": "红树楹白蚁"
+  },
+  {
+   "authorship": "Banks, 1919",
+   "distribution": {
+    "en": "Mexico, United States, Antigua and Barbuda, Aruba, Bahamas, Belize, Bonaire, Cayman Islands, Colombia, Cuba, Curaçao, Dominica, Dominican Republic, Grenada, French Guadeloupe, Guatemala, Honduras, Jamaica, French Martinique, Nicaragua, Panama, Puerto Rico, Saint Kitts and Nevis and Anguilla, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago, Turks and Caicos Islands, Venezuela",
+    "es": "México, Estados Unidos, Antigua y Barbuda, Aruba, Bahamas, Belice, Bonaire, Islas Caimán, Colombia, Cuba, Curazao, Dominica, República Dominicana, Granada, Guadalupe francesa, Guatemala, Honduras, Jamaica, Martinica francesa, Nicaragua, Panamá, Puerto Rico, San Cristóbal y Nieves y Anguila, Santa Lucía, San Vicente y las Granadinas, Trinidad y Tobago, Islas Turcas y Caicos, Venezuela",
+    "zh": "墨西哥、美国、安提瓜和巴布达、阿鲁巴、巴哈马、伯利兹、博奈尔、开曼群岛、哥伦比亚、古巴、库拉索、多米尼克、多米尼加、格林纳达、法属瓜德罗普、危地马拉、洪都拉斯、牙买加、法属马提尼克、尼加拉瓜、巴拿马、波多黎各、圣基茨和尼维斯及安圭拉、圣卢西亚、圣文森特和格林纳丁斯、特立尼达和多巴哥、特克斯和凯科斯群岛、委内瑞拉"
+   },
+   "latin": "Incisitermes schwarzi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-schwarzi/",
+   "rank": "species",
+   "slug": "incisitermes-schwarzi",
+   "zh": "施瓦茨楹白蚁"
+  },
+  {
+   "authorship": "Snyder & Emerson, 1949",
+   "distribution": {
+    "en": "Mexico, Guatemala",
+    "es": "México, Guatemala",
+    "zh": "墨西哥、危地马拉"
+   },
+   "latin": "Incisitermes seeversi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-seeversi/",
+   "rank": "species",
+   "slug": "incisitermes-seeversi",
+   "zh": "西弗斯楹白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1915",
+   "distribution": {
+    "en": "New Caledonia",
+    "es": "Nueva Caledonia",
+    "zh": "新喀里多尼亚"
+   },
+   "latin": "Incisitermes semilunaris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-semilunaris/",
+   "rank": "species",
+   "slug": "incisitermes-semilunaris",
+   "zh": "半月楹白蚁"
+  },
+  {
+   "authorship": "Light, 1933",
+   "distribution": {
+    "en": "United States, Mexico, Bahamas, Bermuda, Costa Rica, Cuba, Panama, Puerto Rico, Turks and Caicos Islands, British Virgin Islands, U.S. Virgin Islands",
+    "es": "Estados Unidos, México, Bahamas, Bermudas, Costa Rica, Cuba, Panamá, Puerto Rico, Islas Turcas y Caicos, Islas Vírgenes Británicas, Islas Vírgenes de los Estados Unidos",
+    "zh": "美国、墨西哥、巴哈马、百慕大、哥斯达黎加、古巴、巴拿马、波多黎各、特克斯和凯科斯群岛、英属维尔京群岛、美属维尔京群岛"
+   },
+   "latin": "Incisitermes snyderi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-snyderi/",
+   "rank": "species",
+   "slug": "incisitermes-snyderi",
+   "zh": "斯奈德楹白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "unknown",
+    "es": "desconocido",
+    "zh": "不明"
+   },
+   "latin": "Incisitermes solidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-solidus/",
+   "rank": "species",
+   "slug": "incisitermes-solidus",
+   "zh": "坚硬楹白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Incisitermes taylori",
+   "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-taylori/",
+   "rank": "species",
+   "slug": "incisitermes-taylori",
+   "zh": "泰勒楹白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/incisitermes/",
+ "slug": "incisitermes",
+ "version": "2026.11.21",
+ "zh": "楹白蚁属"
+}

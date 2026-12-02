@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/uncitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "uncitermes",
+   "latin": "Uncitermes",
+   "zh": "弯钩白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Uncitermes",
+ "members": [
+  {
+   "authorship": "Carrijo, 2016",
+   "distribution": {
+    "en": "Peru, Ecuador",
+    "es": "Perú, Ecuador",
+    "zh": "秘鲁、厄瓜多尔"
+   },
+   "latin": "Uncitermes almeriae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/uncitermes-almeriae/",
+   "rank": "species",
+   "slug": "uncitermes-almeriae",
+   "zh": "阿尔梅里弯钩白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Guyana, Bolivia, Suriname, Venezuela, Ecuador",
+    "es": "Brasil, Colombia, Guayana Francesa, Guyana, Bolivia, Surinam, Venezuela, Ecuador",
+    "zh": "巴西、哥伦比亚、法属圭亚那、圭亚那、玻利维亚、苏里南、委内瑞拉、厄瓜多尔"
+   },
+   "latin": "Uncitermes teevani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/uncitermes-teevani/",
+   "rank": "species",
+   "slug": "uncitermes-teevani",
+   "zh": "蒂范弯钩白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/uncitermes/",
+ "slug": "uncitermes",
+ "version": "2026.11.21",
+ "zh": "弯钩白蚁属"
+}

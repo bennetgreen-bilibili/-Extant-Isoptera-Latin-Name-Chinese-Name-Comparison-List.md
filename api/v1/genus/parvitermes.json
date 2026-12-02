@@ -1,0 +1,180 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/parvitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "parvitermes",
+   "latin": "Parvitermes",
+   "zh": "微白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 11,
+  "subspecies": 0
+ },
+ "latin": "Parvitermes",
+ "members": [
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "Cuba",
+    "es": "Cuba",
+    "zh": "古巴"
+   },
+   "latin": "Parvitermes aequalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-aequalis/",
+   "rank": "species",
+   "slug": "parvitermes-aequalis",
+   "zh": "类似微白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Haiti, Dominican Republic",
+    "es": "Haití, República Dominicana",
+    "zh": "海地、多米尼加"
+   },
+   "latin": "Parvitermes antillarum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-antillarum/",
+   "rank": "species",
+   "slug": "parvitermes-antillarum",
+   "zh": "安的列斯微白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Cuba, Bahamas",
+    "es": "Cuba, Bahamas",
+    "zh": "古巴、巴哈马"
+   },
+   "latin": "Parvitermes brooksi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-brooksi/",
+   "rank": "species",
+   "slug": "parvitermes-brooksi",
+   "zh": "布鲁克斯微白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Roisin, 1995",
+   "distribution": {
+    "en": "Dominican Republic",
+    "es": "República Dominicana",
+    "zh": "多米尼加"
+   },
+   "latin": "Parvitermes collinsae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-collinsae/",
+   "rank": "species",
+   "slug": "parvitermes-collinsae",
+   "zh": "柯林斯微白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, Roisin & Su, 1998",
+   "distribution": {
+    "en": "Dominican Republic",
+    "es": "República Dominicana",
+    "zh": "多米尼加"
+   },
+   "latin": "Parvitermes dominicanae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-dominicanae/",
+   "rank": "species",
+   "slug": "parvitermes-dominicanae",
+   "zh": "多米尼加微白蚁"
+  },
+  {
+   "authorship": "Banks, 1919",
+   "distribution": {
+    "en": "Dominican Republic, Haiti",
+    "es": "República Dominicana, Haití",
+    "zh": "多米尼加、海地"
+   },
+   "latin": "Parvitermes flaveolus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-flaveolus/",
+   "rank": "species",
+   "slug": "parvitermes-flaveolus",
+   "zh": "微黄微白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2016",
+   "distribution": {
+    "en": "Guatemala, Nicaragua, Honduras",
+    "es": "Guatemala, Nicaragua, Honduras",
+    "zh": "危地马拉、尼加拉瓜、洪都拉斯"
+   },
+   "latin": "Parvitermes mesoamericanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-mesoamericanus/",
+   "rank": "species",
+   "slug": "parvitermes-mesoamericanus",
+   "zh": "中美洲微白蚁"
+  },
+  {
+   "authorship": "Banks, 1919",
+   "distribution": {
+    "en": "Dominican Republic, Haiti",
+    "es": "República Dominicana, Haití",
+    "zh": "多米尼加、海地"
+   },
+   "latin": "Parvitermes pallidiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-pallidiceps/",
+   "rank": "species",
+   "slug": "parvitermes-pallidiceps",
+   "zh": "灰头微白蚁"
+  },
+  {
+   "authorship": "Banks, 1919",
+   "distribution": {
+    "en": "Dominican Republic, Haiti",
+    "es": "República Dominicana, Haití",
+    "zh": "多米尼加、海地"
+   },
+   "latin": "Parvitermes toussainti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-toussainti/",
+   "rank": "species",
+   "slug": "parvitermes-toussainti",
+   "zh": "图森特微白蚁"
+  },
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "Puerto Rico, United States, British Virgin Islands",
+    "es": "Puerto Rico, Estados Unidos, Islas Vírgenes Británicas",
+    "zh": "波多黎各、美国、英属维尔京群岛"
+   },
+   "latin": "Parvitermes wolcotti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-wolcotti/",
+   "rank": "species",
+   "slug": "parvitermes-wolcotti",
+   "zh": "沃尔科特微白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2016",
+   "distribution": {
+    "en": "Guatemala, Mexico, Belize",
+    "es": "Guatemala, México, Belice",
+    "zh": "危地马拉、墨西哥、伯利兹"
+   },
+   "latin": "Parvitermes yucatanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/parvitermes-yucatanus/",
+   "rank": "species",
+   "slug": "parvitermes-yucatanus",
+   "zh": "尤卡坦微白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/parvitermes/",
+ "slug": "parvitermes",
+ "version": "2026.11.21",
+ "zh": "微白蚁属"
+}

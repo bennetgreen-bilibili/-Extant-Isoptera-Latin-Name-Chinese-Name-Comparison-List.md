@@ -1,0 +1,261 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ancistrotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ancistrotermes",
+   "latin": "Ancistrotermes",
+   "zh": "钩白蚁属"
+  },
+  "subfamily": {
+   "id": "macrotermitinae",
+   "latin": "Macrotermitinae",
+   "zh": "大白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 16,
+  "subspecies": 2
+ },
+ "latin": "Ancistrotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Senegal, Benin, Gambia, Cameroon, Central Africa, Democratic Republic of the Congo, Ghana, Guinea, Nigeria, Sierra Leone, Uganda",
+    "es": "África occidental, Costa de Marfil, Senegal, Benín, Gambia, Camerún, África central, República Democrática del Congo, Ghana, Guinea, Nigeria, Sierra Leona, Uganda",
+    "zh": "西非、科特迪瓦、塞内加尔、贝宁、冈比亚、喀麦隆、中非、刚果民主共和国、加纳、几内亚、尼日利亚、塞拉利昂、乌干达"
+   },
+   "latin": "Ancistrotermes cavithorax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-cavithorax/",
+   "rank": "species",
+   "slug": "ancistrotermes-cavithorax",
+   "zh": "凹胸钩白蚁"
+  },
+  {
+   "authorship": "Zhu & Wang, 1991",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Ancistrotermes crassiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-crassiceps/",
+   "rank": "species",
+   "slug": "ancistrotermes-crassiceps",
+   "zh": "厚头钩白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1897",
+   "latin": "Ancistrotermes crucifer crucifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-crucifer-crucifer/",
+   "rank": "subspecies",
+   "slug": "ancistrotermes-crucifer-crucifer",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "latin": "Ancistrotermes crucifer diversana",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-crucifer-diversana/",
+   "rank": "subspecies",
+   "slug": "ancistrotermes-crucifer-diversana",
+   "zh": "相异亚种"
+  },
+  {
+   "authorship": "Sjöstedt, 1897",
+   "distribution": {
+    "en": "Old World tropics, West Africa, Central Africa",
+    "es": "trópicos del Viejo Mundo, África occidental, África central",
+    "zh": "旧热带界、西非、中非"
+   },
+   "latin": "Ancistrotermes crucifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-crucifer/",
+   "rank": "species",
+   "slug": "ancistrotermes-crucifer",
+   "zh": "十字钩白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Ancistrotermes dimorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-dimorphus/",
+   "rank": "species",
+   "slug": "ancistrotermes-dimorphus",
+   "zh": "小头钩白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Ancistrotermes dubius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-dubius/",
+   "rank": "species",
+   "slug": "ancistrotermes-dubius",
+   "zh": "可疑钩白蚁"
+  },
+  {
+   "authorship": "Harris, 1966",
+   "distribution": {
+    "en": "Nigeria, Uganda",
+    "es": "Nigeria, Uganda",
+    "zh": "尼日利亚、乌干达"
+   },
+   "latin": "Ancistrotermes equatorius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-equatorius/",
+   "rank": "species",
+   "slug": "ancistrotermes-equatorius",
+   "zh": "赤道钩白蚁"
+  },
+  {
+   "authorship": "Zhu & Huang, 1991",
+   "distribution": {
+    "en": "Yunnan (Jinghong 500m)",
+    "es": "Yunnan (Jinghong 500m)",
+    "zh": "云南（景洪500m）"
+   },
+   "latin": "Ancistrotermes ganlanbaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-ganlanbaensis/",
+   "rank": "species",
+   "slug": "ancistrotermes-ganlanbaensis",
+   "zh": "橄榄坝钩白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Benin, Gambia, Senegal, Cameroon, Ghana, Guinea, Guinea-Bissau, Nigeria",
+    "es": "África occidental, Costa de Marfil, Benín, Gambia, Senegal, Camerún, Ghana, Guinea, Guinea-Bisáu, Nigeria",
+    "zh": "西非、科特迪瓦、贝宁、冈比亚、塞内加尔、喀麦隆、加纳、几内亚、几内亚比绍、尼日利亚"
+   },
+   "latin": "Ancistrotermes guineensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-guineensis/",
+   "rank": "species",
+   "slug": "ancistrotermes-guineensis",
+   "zh": "几内亚钩白蚁"
+  },
+  {
+   "authorship": "Zhu & Wang, 1991",
+   "distribution": {
+    "en": "Yunnan (Hekou 110m)",
+    "es": "Yunnan (Hekou 110m)",
+    "zh": "云南（河口110m）"
+   },
+   "latin": "Ancistrotermes hekouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-hekouensis/",
+   "rank": "species",
+   "slug": "ancistrotermes-hekouensis",
+   "zh": "河口钩白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "southern Africa, Malawi, South Africa, Zambia, Angola, Central Africa, Democratic Republic of the Congo, Ethiopia, Kenya, Mozambique, Eswatini, Tanzania, Uganda, Zimbabwe",
+    "es": "África austral, Malaui, Sudáfrica, Zambia, Angola, África central, República Democrática del Congo, Etiopía, Kenia, Mozambique, Esuatini, Tanzania, Uganda, Zimbabue",
+    "zh": "非洲南部、马拉维、南非、赞比亚、安哥拉、中非、刚果民主共和国、埃塞俄比亚、肯尼亚、莫桑比克、斯威士兰、坦桑尼亚、乌干达、津巴布韦"
+   },
+   "latin": "Ancistrotermes latinotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-latinotus/",
+   "rank": "species",
+   "slug": "ancistrotermes-latinotus",
+   "zh": "宽背钩白蚁"
+  },
+  {
+   "authorship": "Zhu & Wang, 1991",
+   "distribution": {
+    "en": "Yunnan (Menglian 1020m)",
+    "es": "Yunnan (Menglian 1020m)",
+    "zh": "云南（孟连1020m）"
+   },
+   "latin": "Ancistrotermes menglianensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-menglianensis/",
+   "rank": "species",
+   "slug": "ancistrotermes-menglianensis",
+   "zh": "孟连钩白蚁"
+  },
+  {
+   "authorship": "Harris, 1966",
+   "distribution": {
+    "en": "East Africa, Kenya, Uganda",
+    "es": "África oriental, Kenia, Uganda",
+    "zh": "东非、肯尼亚、乌干达"
+   },
+   "latin": "Ancistrotermes microdens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-microdens/",
+   "rank": "species",
+   "slug": "ancistrotermes-microdens",
+   "zh": "小齿钩白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1955",
+   "distribution": {
+    "en": "South Asia, Southeast Asia, Pakistan, Thailand, Laos, Malaysia, Bangladesh, Cameroon, India, Indonesia, Myanmar, Singapore, Vietnam",
+    "es": "Asia meridional, Sudeste asiático, Pakistán, Tailandia, Laos, Malasia, Bangladés, Camerún, India, Indonesia, Myanmar, Singapur, Vietnam",
+    "zh": "南亚、东南亚、巴基斯坦、泰国、老挝、马来西亚、孟加拉国、喀麦隆、印度、印度尼西亚、缅甸、新加坡、越南"
+   },
+   "latin": "Ancistrotermes pakistanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-pakistanicus/",
+   "rank": "species",
+   "slug": "ancistrotermes-pakistanicus",
+   "zh": "巴基斯坦钩白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Ethiopia, Ghana, Sudan",
+    "es": "República Democrática del Congo, Etiopía, Ghana, Sudán",
+    "zh": "刚果民主共和国、埃塞俄比亚、加纳、苏丹"
+   },
+   "latin": "Ancistrotermes periphrasis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-periphrasis/",
+   "rank": "species",
+   "slug": "ancistrotermes-periphrasis",
+   "zh": "迂回钩白蚁"
+  },
+  {
+   "authorship": "Snyder & Emerson, 1949",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Ancistrotermes wasmanni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-wasmanni/",
+   "rank": "species",
+   "slug": "ancistrotermes-wasmanni",
+   "zh": "沃斯曼钩白蚁"
+  },
+  {
+   "authorship": "Zhu & Huang, 1991",
+   "distribution": {
+    "en": "Yunnan (Mengla, Menglun 600m)",
+    "es": "Yunnan (Mengla, Menglun 600m)",
+    "zh": "云南（勐腊勐仑600m）"
+   },
+   "latin": "Ancistrotermes xiai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-xiai/",
+   "rank": "species",
+   "slug": "ancistrotermes-xiai",
+   "zh": "夏氏钩白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ancistrotermes/",
+ "slug": "ancistrotermes",
+ "version": "2026.11.21",
+ "zh": "钩白蚁属"
+}

@@ -1,0 +1,950 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/microtermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "microtermes",
+   "latin": "Microtermes",
+   "zh": "小白蚁属"
+  },
+  "subfamily": {
+   "id": "macrotermitinae",
+   "latin": "Macrotermitinae",
+   "zh": "大白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 69,
+  "subspecies": 2
+ },
+ "latin": "Microtermes",
+ "members": [
+  {
+   "authorship": "Barnett, Cowie & Wood, 1988",
+   "distribution": {
+    "en": "Ethiopia",
+    "es": "Etiopía",
+    "zh": "埃塞俄比亚"
+   },
+   "latin": "Microtermes aethiopicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-aethiopicus/",
+   "rank": "species",
+   "slug": "microtermes-aethiopicus",
+   "zh": "埃塞俄比亚小白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "distribution to be verified",
+    "es": "distribución por verificar",
+    "zh": "分布待核"
+   },
+   "latin": "Microtermes albinotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-albinotus/",
+   "rank": "species",
+   "slug": "microtermes-albinotus",
+   "zh": "白背小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "southern Africa, South Africa, Cameroon, Democratic Republic of the Congo, Malawi, Tanzania",
+    "es": "África austral, Sudáfrica, Camerún, República Democrática del Congo, Malaui, Tanzania",
+    "zh": "非洲南部、南非、喀麦隆、刚果民主共和国、马拉维、坦桑尼亚"
+   },
+   "latin": "Microtermes albopartitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-albopartitus/",
+   "rank": "species",
+   "slug": "microtermes-albopartitus",
+   "zh": "部白小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1915",
+   "distribution": {
+    "en": "Cameroon, Kenya, Malawi, Tanzania",
+    "es": "Camerún, Kenia, Malaui, Tanzania",
+    "zh": "喀麦隆、肯尼亚、马拉维、坦桑尼亚"
+   },
+   "latin": "Microtermes alluaudanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-alluaudanus/",
+   "rank": "species",
+   "slug": "microtermes-alluaudanus",
+   "zh": "阿留奥德小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "West Africa, Nigeria, Cameroon, Democratic Republic of the Congo, Sudan",
+    "es": "África occidental, Nigeria, Camerún, República Democrática del Congo, Sudán",
+    "zh": "西非、尼日利亚、喀麦隆、刚果民主共和国、苏丹"
+   },
+   "latin": "Microtermes aluco",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-aluco/",
+   "rank": "species",
+   "slug": "microtermes-aluco",
+   "zh": "林鸮小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Kenya",
+    "es": "Kenia",
+    "zh": "肯尼亚"
+   },
+   "latin": "Microtermes baginei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-baginei/",
+   "rank": "species",
+   "slug": "microtermes-baginei",
+   "zh": "巴吉勒小白蚁"
+  },
+  {
+   "authorship": "Rathore, 1989",
+   "distribution": {
+    "en": "South Asia, Rajasthan, India",
+    "es": "Asia meridional, Rajastán, India",
+    "zh": "南亚、印度拉贾斯坦"
+   },
+   "latin": "Microtermes bharatpurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-bharatpurensis/",
+   "rank": "species",
+   "slug": "microtermes-bharatpurensis",
+   "zh": "珀勒德布尔小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Microtermes bouvieri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-bouvieri/",
+   "rank": "species",
+   "slug": "microtermes-bouvieri",
+   "zh": "布维尔小白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Central African Republic, Democratic Republic of the Congo",
+    "es": "República Centroafricana, República Democrática del Congo",
+    "zh": "中非、刚果民主共和国"
+   },
+   "latin": "Microtermes calvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-calvus/",
+   "rank": "species",
+   "slug": "microtermes-calvus",
+   "zh": "无毛小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Kenya",
+    "es": "Kenia",
+    "zh": "肯尼亚"
+   },
+   "latin": "Microtermes cherberensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-cherberensis/",
+   "rank": "species",
+   "slug": "microtermes-cherberensis",
+   "zh": "谢尔贝小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Zambia",
+    "es": "Zambia",
+    "zh": "赞比亚"
+   },
+   "latin": "Microtermes chomaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-chomaensis/",
+   "rank": "species",
+   "slug": "microtermes-chomaensis",
+   "zh": "乔马小白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "latin": "Microtermes congoensis comprehensa",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-congoensis-comprehensa/",
+   "rank": "subspecies",
+   "slug": "microtermes-congoensis-comprehensa",
+   "zh": "捕获亚种"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "latin": "Microtermes congoensis congoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-congoensis-congoensis/",
+   "rank": "subspecies",
+   "slug": "microtermes-congoensis-congoensis",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Central Africa, Nigeria, Cameroon, Democratic Republic of the Congo, Angola",
+    "es": "África central, Nigeria, Camerún, República Democrática del Congo, Angola",
+    "zh": "中非、尼日利亚、喀麦隆、刚果民主共和国、安哥拉"
+   },
+   "latin": "Microtermes congoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-congoensis/",
+   "rank": "species",
+   "slug": "microtermes-congoensis",
+   "zh": "刚果小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Kenya",
+    "es": "Kenia",
+    "zh": "肯尼亚"
+   },
+   "latin": "Microtermes darlingtonae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-darlingtonae/",
+   "rank": "species",
+   "slug": "microtermes-darlingtonae",
+   "zh": "达林顿小白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Cameroon",
+    "es": "Camerún",
+    "zh": "喀麦隆"
+   },
+   "latin": "Microtermes depauperata",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-depauperata/",
+   "rank": "species",
+   "slug": "microtermes-depauperata",
+   "zh": "矮小小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microtermes divellens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-divellens/",
+   "rank": "species",
+   "slug": "microtermes-divellens",
+   "zh": "撕裂小白蚁"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microtermes dubius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-dubius/",
+   "rank": "species",
+   "slug": "microtermes-dubius",
+   "zh": "疑问小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Kenya",
+    "es": "Kenia",
+    "zh": "肯尼亚"
+   },
+   "latin": "Microtermes edwini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-edwini/",
+   "rank": "species",
+   "slug": "microtermes-edwini",
+   "zh": "埃德温小白蚁"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "distribution": {
+    "en": "Mozambique, South Africa, Zambia",
+    "es": "Mozambique, Sudáfrica, Zambia",
+    "zh": "莫桑比克、南非、赞比亚"
+   },
+   "latin": "Microtermes etiolatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-etiolatus/",
+   "rank": "species",
+   "slug": "microtermes-etiolatus",
+   "zh": "苍白小白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "West Africa, Guinea-Bissau and Gulf of Guinea islands, Cameroon, Equatorial Guinea",
+    "es": "África occidental, Guinea-Bisáu y las islas del golfo de Guinea, Camerún, Guinea Ecuatorial",
+    "zh": "西非、几内亚比绍及几内亚湾岛屿、喀麦隆、赤道几内亚"
+   },
+   "latin": "Microtermes feae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-feae/",
+   "rank": "species",
+   "slug": "microtermes-feae",
+   "zh": "菲氏小白蚁"
+  },
+  {
+   "authorship": "Ghidini, 1955",
+   "distribution": {
+    "en": "West Africa, Togo, Gambia",
+    "es": "África occidental, Togo, Gambia",
+    "zh": "西非、多哥、冈比亚"
+   },
+   "latin": "Microtermes grassei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-grassei/",
+   "rank": "species",
+   "slug": "microtermes-grassei",
+   "zh": "格拉塞小白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microtermes havilandi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-havilandi/",
+   "rank": "species",
+   "slug": "microtermes-havilandi",
+   "zh": "哈维兰小白蚁"
+  },
+  {
+   "authorship": "Grassé, 1937",
+   "distribution": {
+    "en": "West Africa, Senegal",
+    "es": "África occidental, Senegal",
+    "zh": "西非、塞内加尔"
+   },
+   "latin": "Microtermes hollandei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-hollandei/",
+   "rank": "species",
+   "slug": "microtermes-hollandei",
+   "zh": "霍兰德小白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "South Asia, Manipur, India",
+    "es": "Asia meridional, Manipur, India",
+    "zh": "南亚、印度曼尼普尔"
+   },
+   "latin": "Microtermes imphalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-imphalensis/",
+   "rank": "species",
+   "slug": "microtermes-imphalensis",
+   "zh": "英帕尔小白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "South Asia, India",
+    "es": "Asia meridional, India",
+    "zh": "南亚、印度"
+   },
+   "latin": "Microtermes incertoides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-incertoides/",
+   "rank": "species",
+   "slug": "microtermes-incertoides",
+   "zh": "似可疑小白蚁"
+  },
+  {
+   "authorship": "Hagen, 1853",
+   "distribution": {
+    "en": "southern Africa, South Africa",
+    "es": "África austral, Sudáfrica",
+    "zh": "非洲南部、南非"
+   },
+   "latin": "Microtermes incertus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-incertus/",
+   "rank": "species",
+   "slug": "microtermes-incertus",
+   "zh": "可疑小白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia",
+    "es": "Sudeste asiático, Indonesia",
+    "zh": "东南亚、印度尼西亚"
+   },
+   "latin": "Microtermes insperatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-insperatus/",
+   "rank": "species",
+   "slug": "microtermes-insperatus",
+   "zh": "未料小白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia",
+    "es": "Sudeste asiático, Indonesia",
+    "zh": "东南亚、印度尼西亚"
+   },
+   "latin": "Microtermes jacobsoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-jacobsoni/",
+   "rank": "species",
+   "slug": "microtermes-jacobsoni",
+   "zh": "雅各布森小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Kenya",
+    "es": "Kenia",
+    "zh": "肯尼亚"
+   },
+   "latin": "Microtermes kairoonae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-kairoonae/",
+   "rank": "species",
+   "slug": "microtermes-kairoonae",
+   "zh": "凯罗娜小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1913",
+   "distribution": {
+    "en": "Central Africa, Democratic Republic of the Congo, Kenya, Malawi, Uganda",
+    "es": "África central, República Democrática del Congo, Kenia, Malaui, Uganda",
+    "zh": "中非、刚果民主共和国、肯尼亚、马拉维、乌干达"
+   },
+   "latin": "Microtermes kasaiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-kasaiensis/",
+   "rank": "species",
+   "slug": "microtermes-kasaiensis",
+   "zh": "开赛小白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1909",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microtermes kauderni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-kauderni/",
+   "rank": "species",
+   "slug": "microtermes-kauderni",
+   "zh": "考登小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "West Africa, Senegal, Burkina Faso, Gambia, Mali",
+    "es": "África occidental, Senegal, Burkina Faso, Gambia, Malí",
+    "zh": "西非、塞内加尔、布基纳法索、冈比亚、马里"
+   },
+   "latin": "Microtermes lepidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-lepidus/",
+   "rank": "species",
+   "slug": "microtermes-lepidus",
+   "zh": "可爱小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Malawi",
+    "es": "Malaui",
+    "zh": "马拉维"
+   },
+   "latin": "Microtermes logani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-logani/",
+   "rank": "species",
+   "slug": "microtermes-logani",
+   "zh": "洛根小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Kenya",
+    "es": "Kenia",
+    "zh": "肯尼亚"
+   },
+   "latin": "Microtermes lokoriensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-lokoriensis/",
+   "rank": "species",
+   "slug": "microtermes-lokoriensis",
+   "zh": "洛科里小白蚁"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "distribution": {
+    "en": "southern Africa, South Africa, Malawi",
+    "es": "África austral, Sudáfrica, Malaui",
+    "zh": "非洲南部、南非、马拉维"
+   },
+   "latin": "Microtermes lounsburyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-lounsburyi/",
+   "rank": "species",
+   "slug": "microtermes-lounsburyi",
+   "zh": "劳恩斯伯里小白蚁"
+  },
+  {
+   "authorship": "Harris, 1954",
+   "distribution": {
+    "en": "Kenya, Malawi, Tanzania, Zambia",
+    "es": "Kenia, Malaui, Tanzania, Zambia",
+    "zh": "肯尼亚、马拉维、坦桑尼亚、赞比亚"
+   },
+   "latin": "Microtermes luteus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-luteus/",
+   "rank": "species",
+   "slug": "microtermes-luteus",
+   "zh": "橘黄小白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Microtermes macronotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-macronotus/",
+   "rank": "species",
+   "slug": "microtermes-macronotus",
+   "zh": "大背小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1915",
+   "distribution": {
+    "en": "Ethiopia, Malawi, Tanzania, Zambia",
+    "es": "Etiopía, Malaui, Tanzania, Zambia",
+    "zh": "埃塞俄比亚、马拉维、坦桑尼亚、赞比亚"
+   },
+   "latin": "Microtermes magnocellus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-magnocellus/",
+   "rank": "species",
+   "slug": "microtermes-magnocellus",
+   "zh": "大单眼小白蚁"
+  },
+  {
+   "authorship": "Krishna, 2013",
+   "distribution": {
+    "en": "Somalia",
+    "es": "Somalia",
+    "zh": "索马里"
+   },
+   "latin": "Microtermes magnoculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-magnoculus/",
+   "rank": "species",
+   "slug": "microtermes-magnoculus",
+   "zh": "大眼小白蚁"
+  },
+  {
+   "authorship": "Huang & Zhu, 1991",
+   "distribution": {
+    "en": "Yunnan, China, Mengla",
+    "es": "Yunnan, China, Mengla",
+    "zh": "中国云南、勐腊"
+   },
+   "latin": "Microtermes mangzhuangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-mangzhuangensis/",
+   "rank": "species",
+   "slug": "microtermes-mangzhuangensis",
+   "zh": "曼庄小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Kenya",
+    "es": "Kenia",
+    "zh": "肯尼亚"
+   },
+   "latin": "Microtermes mariae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-mariae/",
+   "rank": "species",
+   "slug": "microtermes-mariae",
+   "zh": "玛丽亚小白蚁"
+  },
+  {
+   "authorship": "Zhu & Huang, 1991",
+   "distribution": {
+    "en": "Yunnan, China, Menglun",
+    "es": "Yunnan, China, Menglun",
+    "zh": "中国云南、勐仑"
+   },
+   "latin": "Microtermes menglunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-menglunensis/",
+   "rank": "species",
+   "slug": "microtermes-menglunensis",
+   "zh": "勐仑小白蚁"
+  },
+  {
+   "authorship": "Zhu & Huang, 1991",
+   "distribution": {
+    "en": "Yunnan, China, Mengpeng",
+    "es": "Yunnan, China, Mengpeng",
+    "zh": "中国云南、勐捧"
+   },
+   "latin": "Microtermes mengpengensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-mengpengensis/",
+   "rank": "species",
+   "slug": "microtermes-mengpengensis",
+   "zh": "勐捧小白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "(country unknown)",
+    "es": "(país desconocido)",
+    "zh": "(country unknown)"
+   },
+   "latin": "Microtermes microthorax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-microthorax/",
+   "rank": "species",
+   "slug": "microtermes-microthorax",
+   "zh": "小胸小白蚁"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microtermes mokeetsei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-mokeetsei/",
+   "rank": "species",
+   "slug": "microtermes-mokeetsei",
+   "zh": "莫凯特兹小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Kenya",
+    "es": "Kenia",
+    "zh": "肯尼亚"
+   },
+   "latin": "Microtermes mulii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-mulii/",
+   "rank": "species",
+   "slug": "microtermes-mulii",
+   "zh": "穆利小白蚁"
+  },
+  {
+   "authorship": "Desneux, 1906",
+   "distribution": {
+    "en": "South Asia, India, Pakistan, Iran",
+    "es": "Asia meridional, India, Pakistán, Irán",
+    "zh": "南亚、印度、巴基斯坦、伊朗"
+   },
+   "latin": "Microtermes mycophagus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-mycophagus/",
+   "rank": "species",
+   "slug": "microtermes-mycophagus",
+   "zh": "食菌小白蚁"
+  },
+  {
+   "authorship": "Harris, 1964",
+   "distribution": {
+    "en": "Arabian Peninsula, Saudi Arabia, Yemen, Sudan",
+    "es": "península arábiga, Arabia Saudita, Yemen, Sudán",
+    "zh": "阿拉伯半岛、沙特阿拉伯、也门、苏丹"
+   },
+   "latin": "Microtermes najdensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-najdensis/",
+   "rank": "species",
+   "slug": "microtermes-najdensis",
+   "zh": "内志小白蚁"
+  },
+  {
+   "authorship": "Ghidini, 1937",
+   "distribution": {
+    "en": "Ethiopia",
+    "es": "Etiopía",
+    "zh": "埃塞俄比亚"
+   },
+   "latin": "Microtermes neghelliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-neghelliensis/",
+   "rank": "species",
+   "slug": "microtermes-neghelliensis",
+   "zh": "内格豪尔小白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "South Asia, Southeast Asia, India, Pakistan, Thailand, Cambodia, Iran",
+    "es": "Asia meridional, Sudeste asiático, India, Pakistán, Tailandia, Camboya, Irán",
+    "zh": "南亚、东南亚、印度、巴基斯坦、泰国、柬埔寨、伊朗"
+   },
+   "latin": "Microtermes obesi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-obesi/",
+   "rank": "species",
+   "slug": "microtermes-obesi",
+   "zh": "奥贝斯小白蚁"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Microtermes occidentalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-occidentalis/",
+   "rank": "species",
+   "slug": "microtermes-occidentalis",
+   "zh": "西部小白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo, Ethiopia",
+    "es": "Angola, República Democrática del Congo, Etiopía",
+    "zh": "安哥拉、刚果民主共和国、埃塞俄比亚"
+   },
+   "latin": "Microtermes osborni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-osborni/",
+   "rank": "species",
+   "slug": "microtermes-osborni",
+   "zh": "奥斯本小白蚁"
+  },
+  {
+   "authorship": "Harris, 1953",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Microtermes pallidiventris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-pallidiventris/",
+   "rank": "species",
+   "slug": "microtermes-pallidiventris",
+   "zh": "白腹小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "Zambia",
+    "es": "Zambia",
+    "zh": "赞比亚"
+   },
+   "latin": "Microtermes pamelae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-pamelae/",
+   "rank": "species",
+   "slug": "microtermes-pamelae",
+   "zh": "帕梅拉小白蚁"
+  },
+  {
+   "authorship": "Grassé, 1937",
+   "distribution": {
+    "en": "Senegal",
+    "es": "Senegal",
+    "zh": "塞内加尔"
+   },
+   "latin": "Microtermes problematicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-problematicus/",
+   "rank": "species",
+   "slug": "microtermes-problematicus",
+   "zh": "问题小白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "West Africa, Cameroon",
+    "es": "África occidental, Camerún",
+    "zh": "西非、喀麦隆"
+   },
+   "latin": "Microtermes pusillus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-pusillus/",
+   "rank": "species",
+   "slug": "microtermes-pusillus",
+   "zh": "极小小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "East Africa, Tanzania, Chad, Democratic Republic of the Congo",
+    "es": "África oriental, Tanzania, Chad, República Democrática del Congo",
+    "zh": "东非、坦桑尼亚、乍得、刚果民主共和国"
+   },
+   "latin": "Microtermes redenianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-redenianus/",
+   "rank": "species",
+   "slug": "microtermes-redenianus",
+   "zh": "雷登小白蚁"
+  },
+  {
+   "authorship": "Cachan, 1949",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Microtermes sakalava",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-sakalava/",
+   "rank": "species",
+   "slug": "microtermes-sakalava",
+   "zh": "萨卡拉瓦小白蚁"
+  },
+  {
+   "authorship": "Desneux, 1906",
+   "distribution": {
+    "en": "South Asia, Sindh, Pakistan",
+    "es": "Asia meridional, Sind, Pakistán",
+    "zh": "南亚、巴基斯坦信德"
+   },
+   "latin": "Microtermes sindensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-sindensis/",
+   "rank": "species",
+   "slug": "microtermes-sindensis",
+   "zh": "信德小白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Microtermes sjostedti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-sjostedti/",
+   "rank": "species",
+   "slug": "microtermes-sjostedti",
+   "zh": "舍斯泰特小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1912",
+   "distribution": {
+    "en": "East Africa, Somalia",
+    "es": "África oriental, Somalia",
+    "zh": "东非、索马里"
+   },
+   "latin": "Microtermes somaliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-somaliensis/",
+   "rank": "species",
+   "slug": "microtermes-somaliensis",
+   "zh": "索马里小白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Senegal, Gambia, Burkina Faso, Saudi Arabia, Yemen",
+    "es": "África occidental, Costa de Marfil, Senegal, Gambia, Burkina Faso, Arabia Saudita, Yemen",
+    "zh": "西非、科特迪瓦、塞内加尔、冈比亚、布基纳法索、沙特阿拉伯、也门"
+   },
+   "latin": "Microtermes subhyalinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-subhyalinus/",
+   "rank": "species",
+   "slug": "microtermes-subhyalinus",
+   "zh": "近明小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Sudan",
+    "es": "África occidental, Costa de Marfil, Sudán",
+    "zh": "西非、科特迪瓦、苏丹"
+   },
+   "latin": "Microtermes thoracalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-thoracalis/",
+   "rank": "species",
+   "slug": "microtermes-thoracalis",
+   "zh": "胸突小白蚁"
+  },
+  {
+   "authorship": "Grassé, 1937",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Senegal, Togo",
+    "es": "África occidental, Costa de Marfil, Senegal, Togo",
+    "zh": "西非、科特迪瓦、塞内加尔、多哥"
+   },
+   "latin": "Microtermes toumodiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-toumodiensis/",
+   "rank": "species",
+   "slug": "microtermes-toumodiensis",
+   "zh": "图莫迪小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "Old World tropics, East Africa, southern Africa",
+    "es": "trópicos del Viejo Mundo, África oriental, África austral",
+    "zh": "旧热带界、东非、非洲南部"
+   },
+   "latin": "Microtermes tragardhi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-tragardhi/",
+   "rank": "species",
+   "slug": "microtermes-tragardhi",
+   "zh": "特雷高小白蚁"
+  },
+  {
+   "authorship": "Bacchus, 1997",
+   "distribution": {
+    "en": "East Africa, Tsavo, Kenya",
+    "es": "África oriental, Tsavo, Kenia",
+    "zh": "东非、肯尼亚察沃"
+   },
+   "latin": "Microtermes tsavoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-tsavoensis/",
+   "rank": "species",
+   "slug": "microtermes-tsavoensis",
+   "zh": "察沃小白蚁"
+  },
+  {
+   "authorship": "Snyder, 1933",
+   "distribution": {
+    "en": "South Asia, Pakistan, India",
+    "es": "Asia meridional, Pakistán, India",
+    "zh": "南亚、巴基斯坦、印度"
+   },
+   "latin": "Microtermes unicolor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-unicolor/",
+   "rank": "species",
+   "slug": "microtermes-unicolor",
+   "zh": "单色小白蚁"
+  },
+  {
+   "authorship": "Harris, 1958",
+   "distribution": {
+    "en": "Central African Republic, Democratic Republic of the Congo",
+    "es": "República Centroafricana, República Democrática del Congo",
+    "zh": "中非、刚果民主共和国"
+   },
+   "latin": "Microtermes upembae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-upembae/",
+   "rank": "species",
+   "slug": "microtermes-upembae",
+   "zh": "乌彭巴小白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1907",
+   "distribution": {
+    "en": "East Africa, Tanzania, Senegal",
+    "es": "África oriental, Tanzania, Senegal",
+    "zh": "东非、坦桑尼亚、塞内加尔"
+   },
+   "latin": "Microtermes vadschaggae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-vadschaggae/",
+   "rank": "species",
+   "slug": "microtermes-vadschaggae",
+   "zh": "瓦斯查嘎小白蚁"
+  },
+  {
+   "authorship": "Wood, Lamb & Bednarzik, 1986",
+   "distribution": {
+    "en": "Arabian Peninsula, Yemen, Saudi Arabia",
+    "es": "península arábiga, Yemen, Arabia Saudita",
+    "zh": "阿拉伯半岛、也门、沙特阿拉伯"
+   },
+   "latin": "Microtermes yemenensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-yemenensis/",
+   "rank": "species",
+   "slug": "microtermes-yemenensis",
+   "zh": "也门小白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/microtermes/",
+ "slug": "microtermes",
+ "version": "2026.11.21",
+ "zh": "小白蚁属"
+}

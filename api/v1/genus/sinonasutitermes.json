@@ -1,0 +1,180 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/sinonasutitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "sinonasutitermes",
+   "latin": "Sinonasutitermes",
+   "zh": "华象白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 11,
+  "subspecies": 0
+ },
+ "latin": "Sinonasutitermes",
+ "members": [
+  {
+   "authorship": "Ping & Xu, 1991",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes admirabilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-admirabilis/",
+   "rank": "species",
+   "slug": "sinonasutitermes-admirabilis",
+   "zh": "奇异华象白蚁"
+  },
+  {
+   "authorship": "Li, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes dimorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-dimorphus/",
+   "rank": "species",
+   "slug": "sinonasutitermes-dimorphus",
+   "zh": "二型华象白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes erectinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-erectinasus/",
+   "rank": "species",
+   "slug": "sinonasutitermes-erectinasus",
+   "zh": "翘鼻华象白蚁"
+  },
+  {
+   "authorship": "Ping & Huang, 1991",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes guangxiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-guangxiensis/",
+   "rank": "species",
+   "slug": "sinonasutitermes-guangxiensis",
+   "zh": "广西华象白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes hainanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-hainanensis/",
+   "rank": "species",
+   "slug": "sinonasutitermes-hainanensis",
+   "zh": "海南华象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1991",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes mediocris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-mediocris/",
+   "rank": "species",
+   "slug": "sinonasutitermes-mediocris",
+   "zh": "居中华象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1991",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes planinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-planinasus/",
+   "rank": "species",
+   "slug": "sinonasutitermes-planinasus",
+   "zh": "平鼻华象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes platycephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-platycephalus/",
+   "rank": "species",
+   "slug": "sinonasutitermes-platycephalus",
+   "zh": "扁头华象白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1986",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes trimorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-trimorphus/",
+   "rank": "species",
+   "slug": "sinonasutitermes-trimorphus",
+   "zh": "三型华象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1991",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes xiai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-xiai/",
+   "rank": "species",
+   "slug": "sinonasutitermes-xiai",
+   "zh": "夏氏华象白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1991",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Sinonasutitermes yui",
+   "pageUrl": "https://termite-extant-isoptera.org/species/sinonasutitermes-yui/",
+   "rank": "species",
+   "slug": "sinonasutitermes-yui",
+   "zh": "尤氏华象白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/sinonasutitermes/",
+ "slug": "sinonasutitermes",
+ "version": "2026.11.21",
+ "zh": "华象白蚁属"
+}

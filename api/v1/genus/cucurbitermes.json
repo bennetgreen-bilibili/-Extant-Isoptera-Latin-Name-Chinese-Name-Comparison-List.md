@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/cucurbitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "cucurbitermes",
+   "latin": "Cucurbitermes",
+   "zh": "葫白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Cucurbitermes",
+ "members": [
+  {
+   "authorship": "Xu & Dong, 1994",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Cucurbitermes parviceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cucurbitermes-parviceps/",
+   "rank": "species",
+   "slug": "cucurbitermes-parviceps",
+   "zh": "小葫白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1985",
+   "distribution": {
+    "en": "China, Guangdong",
+    "es": "China, Guangdong",
+    "zh": "中国、广东"
+   },
+   "latin": "Cucurbitermes sinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cucurbitermes-sinensis/",
+   "rank": "species",
+   "slug": "cucurbitermes-sinensis",
+   "zh": "中华葫白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1985",
+   "distribution": {
+    "en": "China, Guangdong, Jiangxi, Hunan",
+    "es": "China, Guangdong, Jiangxi, Hunan",
+    "zh": "中国、广东、江西、湖南"
+   },
+   "latin": "Cucurbitermes yingdeensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/cucurbitermes-yingdeensis/",
+   "rank": "species",
+   "slug": "cucurbitermes-yingdeensis",
+   "zh": "英德葫白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/cucurbitermes/",
+ "slug": "cucurbitermes",
+ "version": "2026.11.21",
+ "zh": "葫白蚁属"
+}

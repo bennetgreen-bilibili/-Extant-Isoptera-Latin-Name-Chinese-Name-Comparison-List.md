@@ -1,0 +1,141 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/rhynchotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "rhynchotermes",
+   "latin": "Rhynchotermes",
+   "zh": "喙白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 8,
+  "subspecies": 0
+ },
+ "latin": "Rhynchotermes",
+ "members": [
+  {
+   "authorship": "Constantini & Cancello, 2016",
+   "distribution": {
+    "en": "Colombia, Brazil",
+    "es": "Colombia, Brasil",
+    "zh": "哥伦比亚、巴西"
+   },
+   "latin": "Rhynchotermes amazonensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rhynchotermes-amazonensis/",
+   "rank": "species",
+   "slug": "rhynchotermes-amazonensis",
+   "zh": "亚马孙喙白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2019",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Rhynchotermes armatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rhynchotermes-armatus/",
+   "rank": "species",
+   "slug": "rhynchotermes-armatus",
+   "zh": "武装喙白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2010",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Rhynchotermes bulbinasus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rhynchotermes-bulbinasus/",
+   "rank": "species",
+   "slug": "rhynchotermes-bulbinasus",
+   "zh": "葱鼻喙白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Rhynchotermes diphyes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rhynchotermes-diphyes/",
+   "rank": "species",
+   "slug": "rhynchotermes-diphyes",
+   "zh": "黑白喙白蚁"
+  },
+  {
+   "authorship": "Constantini & Cancello, 2016",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Rhynchotermes matraga",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rhynchotermes-matraga/",
+   "rank": "species",
+   "slug": "rhynchotermes-matraga",
+   "zh": "马特拉加喙白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Bolivia, Paraguay, Argentina, Peru",
+    "es": "Brasil, Bolivia, Paraguay, Argentina, Perú",
+    "zh": "巴西、玻利维亚、巴拉圭、阿根廷、秘鲁"
+   },
+   "latin": "Rhynchotermes nasutissimus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rhynchotermes-nasutissimus/",
+   "rank": "species",
+   "slug": "rhynchotermes-nasutissimus",
+   "zh": "巨鼻喙白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Costa Rica, Panama, Ecuador, Colombia, Belize, Guatemala",
+    "es": "Costa Rica, Panamá, Ecuador, Colombia, Belice, Guatemala",
+    "zh": "哥斯达黎加、巴拿马、厄瓜多尔、哥伦比亚、伯利兹、危地马拉"
+   },
+   "latin": "Rhynchotermes perarmatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rhynchotermes-perarmatus/",
+   "rank": "species",
+   "slug": "rhynchotermes-perarmatus",
+   "zh": "全武喙白蚁"
+  },
+  {
+   "authorship": "Cancello, 1997",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Rhynchotermes piauy",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rhynchotermes-piauy/",
+   "rank": "species",
+   "slug": "rhynchotermes-piauy",
+   "zh": "皮奥伊喙白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/rhynchotermes/",
+ "slug": "rhynchotermes",
+ "version": "2026.11.21",
+ "zh": "喙白蚁属"
+}

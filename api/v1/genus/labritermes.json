@@ -1,0 +1,76 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/labritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "labritermes",
+   "latin": "Labritermes",
+   "zh": "唇白蚁属"
+  },
+  "subfamily": {
+   "id": "foraminitermitinae",
+   "latin": "Foraminitermitinae",
+   "zh": "孔白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 0
+ },
+ "latin": "Labritermes",
+ "members": [
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Labritermes buttelreepeni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labritermes-buttelreepeni/",
+   "rank": "species",
+   "slug": "labritermes-buttelreepeni",
+   "zh": "巴特里彭唇白蚁"
+  },
+  {
+   "authorship": "Krishna & Adams, 1982",
+   "distribution": {
+    "en": "Malaysia, Indonesia, Singapore",
+    "es": "Malasia, Indonesia, Singapur",
+    "zh": "马来西亚、印度尼西亚、新加坡"
+   },
+   "latin": "Labritermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labritermes-emersoni/",
+   "rank": "species",
+   "slug": "labritermes-emersoni",
+   "zh": "埃默森唇白蚁"
+  },
+  {
+   "authorship": "Krishna & Adams, 1982",
+   "distribution": {
+    "en": "Malaysia, Indonesia",
+    "es": "Malasia, Indonesia",
+    "zh": "马来西亚、印度尼西亚"
+   },
+   "latin": "Labritermes kistneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/labritermes-kistneri/",
+   "rank": "species",
+   "slug": "labritermes-kistneri",
+   "zh": "基斯特纳唇白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/labritermes/",
+ "slug": "labritermes",
+ "version": "2026.11.21",
+ "zh": "唇白蚁属"
+}

@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/rustitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "rustitermes",
+   "latin": "Rustitermes",
+   "zh": "拉斯特白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Rustitermes",
+ "members": [
+  {
+   "authorship": "Constantini, Castro & Scheffrahn, 2020",
+   "distribution": {
+    "en": "South America, Colombia, French Guiana, Brazil, Trinidad and Tobago",
+    "es": "Sudamérica, Colombia, Guayana Francesa, Brasil, Trinidad y Tobago",
+    "zh": "南美洲、哥伦比亚、法属圭亚那、巴西、特立尼达和多巴哥"
+   },
+   "latin": "Rustitermes boteroi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/rustitermes-boteroi/",
+   "rank": "species",
+   "slug": "rustitermes-boteroi",
+   "zh": "博特罗拉斯特白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/rustitermes/",
+ "slug": "rustitermes",
+ "version": "2026.11.21",
+ "zh": "拉斯特白蚁属"
+}

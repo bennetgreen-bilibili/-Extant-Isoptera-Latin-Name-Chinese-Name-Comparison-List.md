@@ -1,0 +1,115 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/subulitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "subulitermes",
+   "latin": "Subulitermes",
+   "zh": "锥白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 6,
+  "subspecies": 0
+ },
+ "latin": "Subulitermes",
+ "members": [
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia",
+    "es": "Bolivia",
+    "zh": "玻利维亚"
+   },
+   "latin": "Subulitermes angusticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/subulitermes-angusticeps/",
+   "rank": "species",
+   "slug": "subulitermes-angusticeps",
+   "zh": "窄头锥白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, Venezuela, French Guiana, Colombia, Costa Rica, Trinidad and Tobago, Bolivia, Ecuador, Guyana",
+    "es": "Brasil, Venezuela, Guayana Francesa, Colombia, Costa Rica, Trinidad y Tobago, Bolivia, Ecuador, Guyana",
+    "zh": "巴西、委内瑞拉、法属圭亚那、哥伦比亚、哥斯达黎加、特立尼达和多巴哥、玻利维亚、厄瓜多尔、圭亚那"
+   },
+   "latin": "Subulitermes baileyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/subulitermes-baileyi/",
+   "rank": "species",
+   "slug": "subulitermes-baileyi",
+   "zh": "贝利锥白蚁"
+  },
+  {
+   "authorship": "Constantino, 1991",
+   "distribution": {
+    "en": "Brazil, French Guiana, Colombia",
+    "es": "Brasil, Guayana Francesa, Colombia",
+    "zh": "巴西、法属圭亚那、哥伦比亚"
+   },
+   "latin": "Subulitermes constricticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/subulitermes-constricticeps/",
+   "rank": "species",
+   "slug": "subulitermes-constricticeps",
+   "zh": "缩头锥白蚁"
+  },
+  {
+   "authorship": "Roisin, 1995",
+   "distribution": {
+    "en": "Panama, Costa Rica, Nicaragua",
+    "es": "Panamá, Costa Rica, Nicaragua",
+    "zh": "巴拿马、哥斯达黎加、尼加拉瓜"
+   },
+   "latin": "Subulitermes denisae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/subulitermes-denisae/",
+   "rank": "species",
+   "slug": "subulitermes-denisae",
+   "zh": "丹尼斯锥白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1903",
+   "distribution": {
+    "en": "Brazil, Bolivia, Colombia, Ecuador, Peru, Argentina, Paraguay",
+    "es": "Brasil, Bolivia, Colombia, Ecuador, Perú, Argentina, Paraguay",
+    "zh": "巴西、玻利维亚、哥伦比亚、厄瓜多尔、秘鲁、阿根廷、巴拉圭"
+   },
+   "latin": "Subulitermes microsoma",
+   "pageUrl": "https://termite-extant-isoptera.org/species/subulitermes-microsoma/",
+   "rank": "species",
+   "slug": "subulitermes-microsoma",
+   "zh": "体小锥白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Peru, Ecuador",
+    "es": "Perú, Ecuador",
+    "zh": "秘鲁、厄瓜多尔"
+   },
+   "latin": "Subulitermes thompsonae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/subulitermes-thompsonae/",
+   "rank": "species",
+   "slug": "subulitermes-thompsonae",
+   "zh": "汤普森锥白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/subulitermes/",
+ "slug": "subulitermes",
+ "version": "2026.11.21",
+ "zh": "锥白蚁属"
+}

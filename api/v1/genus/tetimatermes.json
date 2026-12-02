@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/tetimatermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "tetimatermes",
+   "latin": "Tetimatermes",
+   "zh": "足白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Tetimatermes",
+ "members": [
+  {
+   "authorship": "Fontes, 1986",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Tetimatermes oliveirae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/tetimatermes-oliveirae/",
+   "rank": "species",
+   "slug": "tetimatermes-oliveirae",
+   "zh": "橄榄树足白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/tetimatermes/",
+ "slug": "tetimatermes",
+ "version": "2026.11.21",
+ "zh": "足白蚁属"
+}

@@ -1,0 +1,436 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/heterotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "heterotermitidae",
+   "latin": "Heterotermitidae",
+   "zh": "异白蚁科"
+  },
+  "genus": {
+   "id": "heterotermes",
+   "latin": "Heterotermes",
+   "zh": "异白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 31,
+  "subspecies": 0
+ },
+ "latin": "Heterotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Ethiopia, Oman, Saudi Arabia, Sudan, United Arab Emirates, Yemen",
+    "es": "Etiopía, Omán, Arabia Saudita, Sudán, Emiratos Árabes Unidos, Yemen",
+    "zh": "埃塞俄比亚、阿曼、沙特阿拉伯、苏丹、阿联酋、也门"
+   },
+   "latin": "Heterotermes aethiopicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-aethiopicus/",
+   "rank": "species",
+   "slug": "heterotermes-aethiopicus",
+   "zh": "埃塞俄比亚异白蚁"
+  },
+  {
+   "authorship": "Constantino, 2000",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Heterotermes assu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-assu/",
+   "rank": "species",
+   "slug": "heterotermes-assu",
+   "zh": "大异白蚁"
+  },
+  {
+   "authorship": "Snyder, 1920",
+   "distribution": {
+    "en": "southwestern North America, southwestern United States, Mexico",
+    "es": "sudoeste de Norteamérica, sudoeste de Estados Unidos, México",
+    "zh": "北美西南部、美国西南部、墨西哥"
+   },
+   "latin": "Heterotermes aureus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-aureus/",
+   "rank": "species",
+   "slug": "heterotermes-aureus",
+   "zh": "金黄异白蚁"
+  },
+  {
+   "authorship": "Mathur & Chhotani, 1969",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Heterotermes balwanti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-balwanti/",
+   "rank": "species",
+   "slug": "heterotermes-balwanti",
+   "zh": "巴尔万特异白蚁"
+  },
+  {
+   "authorship": "Watson & Miller, 1989",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Heterotermes brevicatena",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-brevicatena/",
+   "rank": "species",
+   "slug": "heterotermes-brevicatena",
+   "zh": "短链异白蚁"
+  },
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "Caribbean, Puerto Rico, Guadeloupe, Bahamas, Panama, United States",
+    "es": "Caribe, Puerto Rico, Guadalupe, Bahamas, Panamá, Estados Unidos",
+    "zh": "加勒比、波多黎各、瓜德罗普、巴哈马、巴拿马、美国"
+   },
+   "latin": "Heterotermes cardini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-cardini/",
+   "rank": "species",
+   "slug": "heterotermes-cardini",
+   "zh": "卡丁异白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Heterotermes ceylonicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-ceylonicus/",
+   "rank": "species",
+   "slug": "heterotermes-ceylonicus",
+   "zh": "锡兰异白蚁"
+  },
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "Caribbean, Puerto Rico, Antigua and Barbuda, Barbados, Mexico, South America, Brazil, Colombia, Belize, Costa Rica, Guatemala, Honduras, Nicaragua, Panama",
+    "es": "Caribe, Puerto Rico, Antigua y Barbuda, Barbados, México, Sudamérica, Brasil, Colombia, Belice, Costa Rica, Guatemala, Honduras, Nicaragua, Panamá",
+    "zh": "加勒比、波多黎各、安提瓜和巴布达、巴巴多斯、墨西哥、南美洲、巴西、哥伦比亚、伯利兹、哥斯达黎加、危地马拉、洪都拉斯、尼加拉瓜、巴拿马"
+   },
+   "latin": "Heterotermes convexinotatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-convexinotatus/",
+   "rank": "species",
+   "slug": "heterotermes-convexinotatus",
+   "zh": "凸背异白蚁"
+  },
+  {
+   "authorship": "Emerson, 1924",
+   "distribution": {
+    "en": "South America, Colombia, French Guiana, Brazil",
+    "es": "Sudamérica, Colombia, Guayana Francesa, Brasil",
+    "zh": "南美洲、哥伦比亚、法属圭亚那、巴西"
+   },
+   "latin": "Heterotermes crinitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-crinitus/",
+   "rank": "species",
+   "slug": "heterotermes-crinitus",
+   "zh": "密毛异白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Heterotermes ferox",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-ferox/",
+   "rank": "species",
+   "slug": "heterotermes-ferox",
+   "zh": "好斗异白蚁"
+  },
+  {
+   "authorship": "Roonwal, 1953",
+   "distribution": {
+    "en": "South Asia, India, Pakistan",
+    "es": "Asia meridional, India, Pakistán",
+    "zh": "南亚、印度、巴基斯坦"
+   },
+   "latin": "Heterotermes gertrudae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-gertrudae/",
+   "rank": "species",
+   "slug": "heterotermes-gertrudae",
+   "zh": "格特鲁德异白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "South Asia, Pakistan, India, Afghanistan, Iran",
+    "es": "Asia meridional, Pakistán, India, Afganistán, Irán",
+    "zh": "南亚、巴基斯坦、印度、阿富汗、伊朗"
+   },
+   "latin": "Heterotermes indicola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-indicola/",
+   "rank": "species",
+   "slug": "heterotermes-indicola",
+   "zh": "印度异白蚁"
+  },
+  {
+   "authorship": "Hill, 1932",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Heterotermes intermedius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-intermedius/",
+   "rank": "species",
+   "slug": "heterotermes-intermedius",
+   "zh": "中间异白蚁"
+  },
+  {
+   "authorship": "Carrijo, 2020",
+   "distribution": {
+    "en": "Argentina, Bolivia, Paraguay",
+    "es": "Argentina, Bolivia, Paraguay",
+    "zh": "阿根廷、玻利维亚、巴拉圭"
+   },
+   "latin": "Heterotermes lauralinearum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-lauralinearum/",
+   "rank": "species",
+   "slug": "heterotermes-lauralinearum",
+   "zh": "劳拉利纳异白蚁"
+  },
+  {
+   "authorship": "Watson & Miller, 1989",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Heterotermes longicatena",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-longicatena/",
+   "rank": "species",
+   "slug": "heterotermes-longicatena",
+   "zh": "长链异白蚁"
+  },
+  {
+   "authorship": "Snyder, 1924",
+   "distribution": {
+    "en": "South America, Brazil, Bolivia",
+    "es": "Sudamérica, Brasil, Bolivia",
+    "zh": "南美洲、巴西、玻利维亚"
+   },
+   "latin": "Heterotermes longiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-longiceps/",
+   "rank": "species",
+   "slug": "heterotermes-longiceps",
+   "zh": "长头异白蚁"
+  },
+  {
+   "authorship": "Light, 1933",
+   "distribution": {
+    "en": "Mexico",
+    "es": "México",
+    "zh": "墨西哥"
+   },
+   "latin": "Heterotermes maculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-maculatus/",
+   "rank": "species",
+   "slug": "heterotermes-maculatus",
+   "zh": "斑点异白蚁"
+  },
+  {
+   "authorship": "Snyder, 1933",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Heterotermes malabaricus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-malabaricus/",
+   "rank": "species",
+   "slug": "heterotermes-malabaricus",
+   "zh": "马拉巴尔异白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Heterotermes occiduus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-occiduus/",
+   "rank": "species",
+   "slug": "heterotermes-occiduus",
+   "zh": "西部异白蚁"
+  },
+  {
+   "authorship": "Chhotani, 1988",
+   "distribution": {
+    "en": "Oman",
+    "es": "Omán",
+    "zh": "阿曼"
+   },
+   "latin": "Heterotermes omanae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-omanae/",
+   "rank": "species",
+   "slug": "heterotermes-omanae",
+   "zh": "阿曼异白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia, Indonesia",
+    "es": "Indonesia, Indonesia",
+    "zh": "印尼、印度尼西亚"
+   },
+   "latin": "Heterotermes pamatatensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-pamatatensis/",
+   "rank": "species",
+   "slug": "heterotermes-pamatatensis",
+   "zh": "帕玛塔塔异白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia, Indonesia, Papua New Guinea",
+    "es": "Australia, Indonesia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、印度尼西亚、巴布亚新几内亚"
+   },
+   "latin": "Heterotermes paradoxus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-paradoxus/",
+   "rank": "species",
+   "slug": "heterotermes-paradoxus",
+   "zh": "奇异异白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1936",
+   "distribution": {
+    "en": "Saint Helena",
+    "es": "Santa Elena",
+    "zh": "圣赫勒拿"
+   },
+   "latin": "Heterotermes perfidus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-perfidus/",
+   "rank": "species",
+   "slug": "heterotermes-perfidus",
+   "zh": "危险异白蚁"
+  },
+  {
+   "authorship": "Light, 1921",
+   "distribution": {
+    "en": "Philippines, Madagascar, Mauritius",
+    "es": "Filipinas, Madagascar, Mauricio",
+    "zh": "菲律宾、马达加斯加、毛里求斯"
+   },
+   "latin": "Heterotermes philippinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-philippinensis/",
+   "rank": "species",
+   "slug": "heterotermes-philippinensis",
+   "zh": "菲律宾异白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1897",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Heterotermes platycephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-platycephalus/",
+   "rank": "species",
+   "slug": "heterotermes-platycephalus",
+   "zh": "宽头异白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "South America, Brazil, Venezuela, Suriname",
+    "es": "Sudamérica, Brasil, Venezuela, Surinam",
+    "zh": "南美洲、巴西、委内瑞拉、苏里南"
+   },
+   "latin": "Heterotermes sulcatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-sulcatus/",
+   "rank": "species",
+   "slug": "heterotermes-sulcatus",
+   "zh": "具沟异白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Heterotermes tenuior",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-tenuior/",
+   "rank": "species",
+   "slug": "heterotermes-tenuior",
+   "zh": "细长异白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Neotropics, South America to Central America, Mexico, Montserrat, United States, Bahamas, Barbados, Cuba, Dominica, Dominican Republic, Grenada, French Guadeloupe, Haiti, Jamaica, French Martinique, Puerto Rico, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago, Turks and Caicos Islands, U.S. Virgin Islands",
+    "es": "Neotrópico, Sudamérica hasta Centroamérica, México, Montserrat, Estados Unidos, Bahamas, Barbados, Cuba, Dominica, República Dominicana, Granada, Guadalupe francesa, Haití, Jamaica, Martinica francesa, Puerto Rico, Santa Lucía, San Vicente y las Granadinas, Trinidad y Tobago, Islas Turcas y Caicos, Islas Vírgenes de los Estados Unidos",
+    "zh": "新热带界、南美至中美洲、墨西哥、蒙特塞拉特、美国、巴哈马、巴巴多斯、古巴、多米尼克、多米尼加共和国、格林纳达、法属瓜德罗普、海地、牙买加、法属马提尼克、波多黎各、圣卢西亚、圣文森特和格林纳丁斯、特立尼达和多巴哥、特克斯和凯科斯群岛、美属维尔京群岛"
+   },
+   "latin": "Heterotermes tenuis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-tenuis/",
+   "rank": "species",
+   "slug": "heterotermes-tenuis",
+   "zh": "细瘦异白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Australia, Papua New Guinea",
+    "es": "Australia, Papúa Nueva Guinea",
+    "zh": "澳大利亚、巴布亚新几内亚"
+   },
+   "latin": "Heterotermes vagus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-vagus/",
+   "rank": "species",
+   "slug": "heterotermes-vagus",
+   "zh": "游荡异白蚁"
+  },
+  {
+   "authorship": "Hill, 1915",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Heterotermes validus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-validus/",
+   "rank": "species",
+   "slug": "heterotermes-validus",
+   "zh": "健壮异白蚁"
+  },
+  {
+   "authorship": "Chhotani & Bose, 1982",
+   "distribution": {
+    "en": "Saudi Arabia",
+    "es": "Arabia Saudita",
+    "zh": "沙特阿拉伯"
+   },
+   "latin": "Heterotermes wittmeri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-wittmeri/",
+   "rank": "species",
+   "slug": "heterotermes-wittmeri",
+   "zh": "威特默异白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/heterotermes/",
+ "slug": "heterotermes",
+ "version": "2026.11.21",
+ "zh": "异白蚁属"
+}

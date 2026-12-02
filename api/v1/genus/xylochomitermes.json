@@ -1,0 +1,115 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/xylochomitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "xylochomitermes",
+   "latin": "Xylochomitermes",
+   "zh": "木堆白蚁属"
+  },
+  "subfamily": {
+   "id": "termitinae",
+   "latin": "Termitinae",
+   "zh": "白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 6,
+  "subspecies": 0
+ },
+ "latin": "Xylochomitermes",
+ "members": [
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Xylochomitermes aspinosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/xylochomitermes-aspinosus/",
+   "rank": "species",
+   "slug": "xylochomitermes-aspinosus",
+   "zh": "无刺木堆白蚁"
+  },
+  {
+   "authorship": "Hill, 1915",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Xylochomitermes melvillensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/xylochomitermes-melvillensis/",
+   "rank": "species",
+   "slug": "xylochomitermes-melvillensis",
+   "zh": "梅尔维尔木堆白蚁"
+  },
+  {
+   "authorship": "Gay, 1971",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Xylochomitermes occidualis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/xylochomitermes-occidualis/",
+   "rank": "species",
+   "slug": "xylochomitermes-occidualis",
+   "zh": "西部木堆白蚁"
+  },
+  {
+   "authorship": "Miller, 1991",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Xylochomitermes punctillus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/xylochomitermes-punctillus/",
+   "rank": "species",
+   "slug": "xylochomitermes-punctillus",
+   "zh": "点囟木堆白蚁"
+  },
+  {
+   "authorship": "Gay, 1971",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Xylochomitermes reductus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/xylochomitermes-reductus/",
+   "rank": "species",
+   "slug": "xylochomitermes-reductus",
+   "zh": "缩小木堆白蚁"
+  },
+  {
+   "authorship": "Gay, 1971",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Xylochomitermes tomentosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/xylochomitermes-tomentosus/",
+   "rank": "species",
+   "slug": "xylochomitermes-tomentosus",
+   "zh": "粗毛木堆白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/xylochomitermes/",
+ "slug": "xylochomitermes",
+ "version": "2026.11.21",
+ "zh": "木堆白蚁属"
+}

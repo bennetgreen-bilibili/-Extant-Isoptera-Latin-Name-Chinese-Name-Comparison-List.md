@@ -1,0 +1,89 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/obtusitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "obtusitermes",
+   "latin": "Obtusitermes",
+   "zh": "钝白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Obtusitermes",
+ "members": [
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Obtusitermes bacchanalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/obtusitermes-bacchanalis/",
+   "rank": "species",
+   "slug": "obtusitermes-bacchanalis",
+   "zh": "酒神钝白蚁"
+  },
+  {
+   "authorship": "Cuezzo & Cancello, 2009",
+   "distribution": {
+    "en": "Venezuela, Panama, Trinidad and Tobago",
+    "es": "Venezuela, Panamá, Trinidad y Tobago",
+    "zh": "委内瑞拉、巴拿马、特立尼达和多巴哥"
+   },
+   "latin": "Obtusitermes formosulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/obtusitermes-formosulus/",
+   "rank": "species",
+   "slug": "obtusitermes-formosulus",
+   "zh": "漂亮钝白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2025",
+   "distribution": {
+    "en": "Panama",
+    "es": "Panamá",
+    "zh": "巴拿马"
+   },
+   "latin": "Obtusitermes monomorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/obtusitermes-monomorphus/",
+   "rank": "species",
+   "slug": "obtusitermes-monomorphus",
+   "zh": "单型钝白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Panama, Costa Rica, Colombia",
+    "es": "Panamá, Costa Rica, Colombia",
+    "zh": "巴拿马、哥斯达黎加、哥伦比亚"
+   },
+   "latin": "Obtusitermes panamae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/obtusitermes-panamae/",
+   "rank": "species",
+   "slug": "obtusitermes-panamae",
+   "zh": "巴拿马钝白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/obtusitermes/",
+ "slug": "obtusitermes",
+ "version": "2026.11.21",
+ "zh": "钝白蚁属"
+}

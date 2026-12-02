@@ -1,0 +1,2691 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/odontotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "odontotermes",
+   "latin": "Odontotermes",
+   "zh": "土白蚁属"
+  },
+  "subfamily": {
+   "id": "macrotermitinae",
+   "latin": "Macrotermitinae",
+   "zh": "大白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 198,
+  "subspecies": 10
+ },
+ "latin": "Odontotermes",
+ "members": [
+  {
+   "authorship": "Grassé, 1947",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Ghana, Guinea",
+    "es": "África occidental, Costa de Marfil, Ghana, Guinea",
+    "zh": "西非科特迪瓦、加纳、几内亚"
+   },
+   "latin": "Odontotermes acutidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-acutidens/",
+   "rank": "species",
+   "slug": "odontotermes-acutidens",
+   "zh": "尖齿土白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "South Asia, India, Bangladesh",
+    "es": "Asia meridional, India, Bangladés",
+    "zh": "南亚印度、孟加拉国"
+   },
+   "latin": "Odontotermes adampurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-adampurensis/",
+   "rank": "species",
+   "slug": "odontotermes-adampurensis",
+   "zh": "阿达姆普尔土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "West Africa, Liberia",
+    "es": "África occidental, Liberia",
+    "zh": "西非利比里亚"
+   },
+   "latin": "Odontotermes agilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-agilis/",
+   "rank": "species",
+   "slug": "odontotermes-agilis",
+   "zh": "快捷土白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Central African Republic, Democratic Republic of the Congo",
+    "es": "República Centroafricana, República Democrática del Congo",
+    "zh": "中非刚果民主共和国"
+   },
+   "latin": "Odontotermes akengeensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-akengeensis/",
+   "rank": "species",
+   "slug": "odontotermes-akengeensis",
+   "zh": "阿肯土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "distribution": {
+    "en": "East Africa, Tanzania, Kenya, Zanzibar",
+    "es": "África oriental, Tanzania, Kenia, Zanzíbar",
+    "zh": "东非坦桑尼亚、肯尼亚、桑给巴尔"
+   },
+   "latin": "Odontotermes amanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-amanicus/",
+   "rank": "species",
+   "slug": "odontotermes-amanicus",
+   "zh": "阿马尼"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "East Africa (Kenya, Tanzania)",
+    "es": "África oriental (Kenia, Tanzania)",
+    "zh": "东非肯尼亚、坦桑尼亚"
+   },
+   "latin": "Odontotermes amaniensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-amaniensis/",
+   "rank": "species",
+   "slug": "odontotermes-amaniensis",
+   "zh": "阿马尼"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "South Asia (India)",
+    "es": "Asia meridional (India)",
+    "zh": "南亚印度"
+   },
+   "latin": "Odontotermes anamallensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-anamallensis/",
+   "rank": "species",
+   "slug": "odontotermes-anamallensis",
+   "zh": "安纳马赖土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "East Africa (Kenya, Ethiopia, Tanzania)",
+    "es": "África oriental (Kenia, Etiopía, Tanzania)",
+    "zh": "东非肯尼亚、埃塞俄比亚、坦桑尼亚"
+   },
+   "latin": "Odontotermes anceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-anceps/",
+   "rank": "species",
+   "slug": "odontotermes-anceps",
+   "zh": "裂头土白蚁"
+  },
+  {
+   "authorship": "Rambur, 1842",
+   "distribution": {
+    "en": "southern Africa (South Africa)",
+    "es": "África austral (Sudáfrica)",
+    "zh": "非洲南部南非"
+   },
+   "latin": "Odontotermes angustatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-angustatus/",
+   "rank": "species",
+   "slug": "odontotermes-angustatus",
+   "zh": "细窄土白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "Southeast Asia, Vietnam, China",
+    "es": "Sudeste asiático, Vietnam, China",
+    "zh": "东南亚越南、中国"
+   },
+   "latin": "Odontotermes angustignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-angustignathus/",
+   "rank": "species",
+   "slug": "odontotermes-angustignathus",
+   "zh": "细颚土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1900",
+   "distribution": {
+    "en": "Old World tropics, Central Africa, East Africa, Democratic Republic of the Congo",
+    "es": "trópicos del Viejo Mundo, África central, África oriental, República Democrática del Congo",
+    "zh": "旧热带界中非、东非、刚果民主共和国"
+   },
+   "latin": "Odontotermes angustipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-angustipennis/",
+   "rank": "species",
+   "slug": "odontotermes-angustipennis",
+   "zh": "窄翅土白蚁"
+  },
+  {
+   "authorship": "Xia & Fan, 1982",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Odontotermes annulicornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-annulicornis/",
+   "rank": "species",
+   "slug": "odontotermes-annulicornis",
+   "zh": "环角土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1905",
+   "distribution": {
+    "en": "East Africa (Kenya, Tanzania)",
+    "es": "África oriental (Kenia, Tanzania)",
+    "zh": "东非肯尼亚、坦桑尼亚"
+   },
+   "latin": "Odontotermes apollo",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-apollo/",
+   "rank": "species",
+   "slug": "odontotermes-apollo",
+   "zh": "阿波罗土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1897",
+   "distribution": {
+    "en": "Central Africa, Cameroon, Togo",
+    "es": "África central, Camerún, Togo",
+    "zh": "中非喀麦隆、多哥"
+   },
+   "latin": "Odontotermes aquaticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-aquaticus/",
+   "rank": "species",
+   "slug": "odontotermes-aquaticus",
+   "zh": "河边土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "South Asia (India, Pakistan, Bangladesh)",
+    "es": "Asia meridional (India, Pakistán, Bangladés)",
+    "zh": "南亚印度、巴基斯坦、孟加拉国"
+   },
+   "latin": "Odontotermes assmuthi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-assmuthi/",
+   "rank": "species",
+   "slug": "odontotermes-assmuthi",
+   "zh": "阿斯穆斯土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "East Africa, Tanzania, Zanzibar",
+    "es": "África oriental, Tanzania, Zanzíbar",
+    "zh": "东非坦桑尼亚桑给巴尔"
+   },
+   "latin": "Odontotermes aurora",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-aurora/",
+   "rank": "species",
+   "slug": "odontotermes-aurora",
+   "zh": "黎明土白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "latin": "Odontotermes badius badius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-badius-badius/",
+   "rank": "subspecies",
+   "slug": "odontotermes-badius-badius",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "latin": "Odontotermes badius littoralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-badius-littoralis/",
+   "rank": "subspecies",
+   "slug": "odontotermes-badius-littoralis",
+   "zh": "海滨亚种"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Old World tropics (West Africa), East Africa, southern Africa",
+    "es": "trópicos del Viejo Mundo (África occidental), África oriental, África austral",
+    "zh": "旧热带界西非、东非、非洲南部"
+   },
+   "latin": "Odontotermes badius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-badius/",
+   "rank": "species",
+   "slug": "odontotermes-badius",
+   "zh": "栗色土白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "South Asia (India)",
+    "es": "Asia meridional (India)",
+    "zh": "南亚印度"
+   },
+   "latin": "Odontotermes bellahunisensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-bellahunisensis/",
+   "rank": "species",
+   "slug": "odontotermes-bellahunisensis",
+   "zh": "贝拉胡尼斯土白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Old World tropics, West Africa, Central Africa, Democratic Republic of the Congo, Ghana",
+    "es": "trópicos del Viejo Mundo, África occidental, África central, República Democrática del Congo, Ghana",
+    "zh": "旧热带界西非、中非、刚果民主共和国、加纳"
+   },
+   "latin": "Odontotermes bequaerti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-bequaerti/",
+   "rank": "species",
+   "slug": "odontotermes-bequaerti",
+   "zh": "贝奎特土白蚁"
+  },
+  {
+   "authorship": "Chatterjee & Thakur, 1967",
+   "distribution": {
+    "en": "South Asia (India)",
+    "es": "Asia meridional (India)",
+    "zh": "南亚印度"
+   },
+   "latin": "Odontotermes bhagwatii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-bhagwatii/",
+   "rank": "species",
+   "slug": "odontotermes-bhagwatii",
+   "zh": "巴格瓦蒂土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia, Malaysia)",
+    "es": "Sudeste asiático (Indonesia, Malasia)",
+    "zh": "东南亚印度尼西亚、马来西亚"
+   },
+   "latin": "Odontotermes billitoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-billitoni/",
+   "rank": "species",
+   "slug": "odontotermes-billitoni",
+   "zh": "利顿土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia)",
+    "es": "Sudeste asiático (Indonesia)",
+    "zh": "东南亚印度尼西亚"
+   },
+   "latin": "Odontotermes boetonensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-boetonensis/",
+   "rank": "species",
+   "slug": "odontotermes-boetonensis",
+   "zh": "博顿土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia)",
+    "es": "Sudeste asiático (Indonesia)",
+    "zh": "东南亚印度尼西亚"
+   },
+   "latin": "Odontotermes bogoriensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-bogoriensis/",
+   "rank": "species",
+   "slug": "odontotermes-bogoriensis",
+   "zh": "茂物土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Odontotermes bomaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-bomaensis/",
+   "rank": "species",
+   "slug": "odontotermes-bomaensis",
+   "zh": "博马土白蚁"
+  },
+  {
+   "authorship": "Ghidini, 1937",
+   "distribution": {
+    "en": "East Africa (Kenya, Ethiopia, Tanzania)",
+    "es": "África oriental (Kenia, Etiopía, Tanzania)",
+    "zh": "东非肯尼亚、埃塞俄比亚、坦桑尼亚"
+   },
+   "latin": "Odontotermes boranicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-boranicus/",
+   "rank": "species",
+   "slug": "odontotermes-boranicus",
+   "zh": "博拉娜土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1912",
+   "distribution": {
+    "en": "East Africa, Ethiopia",
+    "es": "África oriental, Etiopía",
+    "zh": "东非埃塞俄比亚"
+   },
+   "latin": "Odontotermes bottegoanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-bottegoanus/",
+   "rank": "species",
+   "slug": "odontotermes-bottegoanus",
+   "zh": "博泰戈土白蚁"
+  },
+  {
+   "authorship": "Thakur, 1981",
+   "distribution": {
+    "en": "South Asia, India, Nepal",
+    "es": "Asia meridional, India, Nepal",
+    "zh": "南亚印度、尼泊尔"
+   },
+   "latin": "Odontotermes boveni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-boveni/",
+   "rank": "species",
+   "slug": "odontotermes-boveni",
+   "zh": "博韦土白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "South Asia, India, unspecified",
+    "es": "Asia meridional, India, sin especificar",
+    "zh": "南亚印度、未注明"
+   },
+   "latin": "Odontotermes brunneus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-brunneus/",
+   "rank": "species",
+   "slug": "odontotermes-brunneus",
+   "zh": "棕色土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1897",
+   "distribution": {
+    "en": "Central Africa, Gabon, Cameroon, Democratic Republic of the Congo, Equatorial Guinea, Liberia",
+    "es": "África central, Gabón, Camerún, República Democrática del Congo, Guinea Ecuatorial, Liberia",
+    "zh": "中非加蓬、喀麦隆、刚果民主共和国、赤道几内亚、利比里亚"
+   },
+   "latin": "Odontotermes buchholzi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-buchholzi/",
+   "rank": "species",
+   "slug": "odontotermes-buchholzi",
+   "zh": "巴克霍尔兹土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia, Indonesia",
+    "es": "Sudeste asiático, Malasia, Indonesia",
+    "zh": "东南亚马来西亚、印度尼西亚"
+   },
+   "latin": "Odontotermes butteli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-butteli/",
+   "rank": "species",
+   "slug": "odontotermes-butteli",
+   "zh": "巴特土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1897",
+   "distribution": {
+    "en": "southern Africa, South Africa, Tanzania",
+    "es": "África austral, Sudáfrica, Tanzania",
+    "zh": "非洲南部南非、坦桑尼亚"
+   },
+   "latin": "Odontotermes caffrariae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-caffrariae/",
+   "rank": "species",
+   "slug": "odontotermes-caffrariae",
+   "zh": "卡夫拉尼亚土白蚁"
+  },
+  {
+   "authorship": "De Geer, 1778",
+   "distribution": {
+    "en": "Old World tropics, West Africa, southern Africa, South Africa",
+    "es": "trópicos del Viejo Mundo, África occidental, África austral, Sudáfrica",
+    "zh": "旧热带界西非、非洲南部、南非"
+   },
+   "latin": "Odontotermes capensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-capensis/",
+   "rank": "species",
+   "slug": "odontotermes-capensis",
+   "zh": "好望角土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia)",
+    "es": "Sudeste asiático (Indonesia)",
+    "zh": "东南亚印度尼西亚"
+   },
+   "latin": "Odontotermes celebensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-celebensis/",
+   "rank": "species",
+   "slug": "odontotermes-celebensis",
+   "zh": "西里伯斯土白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "South Asia, Sri Lanka, India",
+    "es": "Asia meridional, Sri Lanka, India",
+    "zh": "南亚斯里兰卡、印度"
+   },
+   "latin": "Odontotermes ceylonicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-ceylonicus/",
+   "rank": "species",
+   "slug": "odontotermes-ceylonicus",
+   "zh": "锡兰土白蚁"
+  },
+  {
+   "authorship": "Weidner, 1956",
+   "distribution": {
+    "en": "southern Africa, Angola",
+    "es": "África austral, Angola",
+    "zh": "非洲南部安哥拉"
+   },
+   "latin": "Odontotermes chicapanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-chicapanensis/",
+   "rank": "species",
+   "slug": "odontotermes-chicapanensis",
+   "zh": "希卡帕土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1912",
+   "distribution": {
+    "en": "East Africa, Eritrea, Ethiopia, Somalia, Sudan",
+    "es": "África oriental, Eritrea, Etiopía, Somalia, Sudán",
+    "zh": "东非厄立特里亚、埃塞俄比亚、索马里、苏丹"
+   },
+   "latin": "Odontotermes classicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-classicus/",
+   "rank": "species",
+   "slug": "odontotermes-classicus",
+   "zh": "无产土白蚁"
+  },
+  {
+   "authorship": "Xia & Fan, 1982",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Odontotermes conignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-conignathus/",
+   "rank": "species",
+   "slug": "odontotermes-conignathus",
+   "zh": "锥颚土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Old World tropics, West Africa, East Africa, Democratic Republic of the Congo, Kenya, Tanzania, Uganda",
+    "es": "trópicos del Viejo Mundo, África occidental, África oriental, República Democrática del Congo, Kenia, Tanzania, Uganda",
+    "zh": "旧热带界西非、东非、刚果民主共和国、肯尼亚、坦桑尼亚、乌干达"
+   },
+   "latin": "Odontotermes culturarum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-culturarum/",
+   "rank": "species",
+   "slug": "odontotermes-culturarum",
+   "zh": "栽培土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Singapore",
+    "es": "Indonesia, Malasia, Singapur",
+    "zh": "印度尼西亚、马来西亚、新加坡"
+   },
+   "latin": "Odontotermes denticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-denticulatus/",
+   "rank": "species",
+   "slug": "odontotermes-denticulatus",
+   "zh": "齿小土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Odontotermes diana",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-diana/",
+   "rank": "species",
+   "slug": "odontotermes-diana",
+   "zh": "黛安娜土白蚁"
+  },
+  {
+   "authorship": "Li & Xiao, 1989",
+   "distribution": {
+    "en": "Guangxi (Hexian Huashuichong Nature Reserve), China",
+    "es": "Guangxi (Hexian Huashuichong Nature Reserve), China",
+    "zh": "广西（贺县滑水冲自然保护区）、中国"
+   },
+   "latin": "Odontotermes dimorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-dimorphus/",
+   "rank": "species",
+   "slug": "odontotermes-dimorphus",
+   "zh": "双工土白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India, Nepal",
+    "es": "India, Nepal",
+    "zh": "印度、尼泊尔"
+   },
+   "latin": "Odontotermes distans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-distans/",
+   "rank": "species",
+   "slug": "odontotermes-distans",
+   "zh": "遥远土白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Philippines, Malaysia",
+    "es": "Sudeste asiático, Indonesia, Filipinas, Malasia",
+    "zh": "东南亚印度尼西亚、菲律宾、马来西亚"
+   },
+   "latin": "Odontotermes dives",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-dives/",
+   "rank": "species",
+   "slug": "odontotermes-dives",
+   "zh": "多产土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Southeast Asia, Indonesia, Thailand",
+    "es": "Sudeste asiático, Indonesia, Tailandia",
+    "zh": "东南亚印度尼西亚、泰国"
+   },
+   "latin": "Odontotermes djampeensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-djampeensis/",
+   "rank": "species",
+   "slug": "odontotermes-djampeensis",
+   "zh": "达扎丕土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1912",
+   "distribution": {
+    "en": "East Africa, Ethiopia, Somalia",
+    "es": "África oriental, Etiopía, Somalia",
+    "zh": "东非埃塞俄比亚、索马里"
+   },
+   "latin": "Odontotermes ebeni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-ebeni/",
+   "rank": "species",
+   "slug": "odontotermes-ebeni",
+   "zh": "埃本土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "distribution": {
+    "en": "East Africa (Kenya)",
+    "es": "África oriental (Kenia)",
+    "zh": "东非肯尼亚"
+   },
+   "latin": "Odontotermes egregius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-egregius/",
+   "rank": "species",
+   "slug": "odontotermes-egregius",
+   "zh": "卓越土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "East Africa (Kenya)",
+    "es": "África oriental (Kenia)",
+    "zh": "东非肯尼亚"
+   },
+   "latin": "Odontotermes elgonensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-elgonensis/",
+   "rank": "species",
+   "slug": "odontotermes-elgonensis",
+   "zh": "埃尔贡土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "distribution to be verified",
+    "es": "distribución por verificar",
+    "zh": "分布待核"
+   },
+   "latin": "Odontotermes erodens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-erodens/",
+   "rank": "species",
+   "slug": "odontotermes-erodens",
+   "zh": "缺齿土白蚁"
+  },
+  {
+   "authorship": "Grassé, 1947",
+   "distribution": {
+    "en": "West Africa, Senegal, Togo, Gambia, Niger",
+    "es": "África occidental, Senegal, Togo, Gambia, Níger",
+    "zh": "西非塞内加尔、多哥、冈比亚、尼日尔"
+   },
+   "latin": "Odontotermes erraticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-erraticus/",
+   "rank": "species",
+   "slug": "odontotermes-erraticus",
+   "zh": "游荡土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "South Asia, Southeast Asia, East Asia, India, Sri Lanka, Malaysia, China",
+    "es": "Asia meridional, Sudeste asiático, Asia oriental, India, Sri Lanka, Malasia, China",
+    "zh": "南亚、东南亚、东亚印度、斯里兰卡、马来西亚、中国"
+   },
+   "latin": "Odontotermes escherichi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-escherichi/",
+   "rank": "species",
+   "slug": "odontotermes-escherichi",
+   "zh": "埃舍里希土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "East Africa, Tanzania, Kenya, Ethiopia",
+    "es": "África oriental, Tanzania, Kenia, Etiopía",
+    "zh": "东非坦桑尼亚、肯尼亚、埃塞俄比亚"
+   },
+   "latin": "Odontotermes fallax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-fallax/",
+   "rank": "species",
+   "slug": "odontotermes-fallax",
+   "zh": "欺诈土白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1896",
+   "distribution": {
+    "en": "South Asia, Southeast Asia, India, Thailand, Vietnam, Bangladesh, Bhutan, Myanmar, Nepal, Sri Lanka",
+    "es": "Asia meridional, Sudeste asiático, India, Tailandia, Vietnam, Bangladés, Bután, Myanmar, Nepal, Sri Lanka",
+    "zh": "南亚、东南亚印度、泰国、越南、孟加拉国、不丹、缅甸、尼泊尔、斯里兰卡"
+   },
+   "latin": "Odontotermes feae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-feae/",
+   "rank": "species",
+   "slug": "odontotermes-feae",
+   "zh": "菲氏土白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes feaeoides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-feaeoides/",
+   "rank": "species",
+   "slug": "odontotermes-feaeoides",
+   "zh": "似菲氏土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "Cameroon, Democratic Republic of the Congo, Gabon, Ghana, Nigeria",
+    "es": "Camerún, República Democrática del Congo, Gabón, Ghana, Nigeria",
+    "zh": "喀麦隆、刚果民主共和国、加蓬、加纳、尼日利亚"
+   },
+   "latin": "Odontotermes fidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-fidens/",
+   "rank": "species",
+   "slug": "odontotermes-fidens",
+   "zh": "纤齿土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "West Africa, Burkina Faso, Democratic Republic of the Congo, Malawi, Sudan, Zambia",
+    "es": "África occidental, Burkina Faso, República Democrática del Congo, Malaui, Sudán, Zambia",
+    "zh": "西非布基纳法索、刚果民主共和国、马拉维、苏丹、赞比亚"
+   },
+   "latin": "Odontotermes flammifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-flammifrons/",
+   "rank": "species",
+   "slug": "odontotermes-flammifrons",
+   "zh": "红额土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1914",
+   "distribution": {
+    "en": "Namibia",
+    "es": "Namibia",
+    "zh": "纳米比亚"
+   },
+   "latin": "Odontotermes fockianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-fockianus/",
+   "rank": "species",
+   "slug": "odontotermes-fockianus",
+   "zh": "福克土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1925",
+   "distribution": {
+    "en": "Jiangsu (Zhenjiang), Anhui, Yunnan, China",
+    "es": "Jiangsu (Zhenjiang), Anhui, Yunnan, China",
+    "zh": "江苏（镇江）、安徽、云南、中国"
+   },
+   "latin": "Odontotermes fontanellus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-fontanellus/",
+   "rank": "species",
+   "slug": "odontotermes-fontanellus",
+   "zh": "小囟土白蚁"
+  },
+  {
+   "authorship": "Shiraki, 1909",
+   "distribution": {
+    "en": "Old World tropics, Taiwan, China, China, Macau, China, Hong Kong, China, Japan, Myanmar, Thailand, Vietnam",
+    "es": "trópicos del Viejo Mundo, Taiwán, China, China, Macao, China, Hong Kong, China, Japón, Myanmar, Tailandia, Vietnam",
+    "zh": "旧热带界中国台湾、中国、中国澳门、中国香港、日本、缅甸、泰国、越南"
+   },
+   "latin": "Odontotermes formosanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-formosanus/",
+   "rank": "species",
+   "slug": "odontotermes-formosanus",
+   "zh": "黑翅土白蚁"
+  },
+  {
+   "authorship": "Xia & Fan, 1982",
+   "distribution": {
+    "en": "Yunnan (Damenglong, Ganlanba, Simao), China",
+    "es": "Yunnan (Damenglong, Ganlanba, Simao), China",
+    "zh": "云南（大勐龙、橄榄坝、思茅）、中国"
+   },
+   "latin": "Odontotermes foveafrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-foveafrons/",
+   "rank": "species",
+   "slug": "odontotermes-foveafrons",
+   "zh": "凹额土白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "East Africa, Kenya, Central African Republic, Democratic Republic of the Congo, Uganda",
+    "es": "África oriental, Kenia, República Centroafricana, República Democrática del Congo, Uganda",
+    "zh": "东非肯尼亚、中非共和国、刚果民主共和国、乌干达"
+   },
+   "latin": "Odontotermes fulleri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-fulleri/",
+   "rank": "species",
+   "slug": "odontotermes-fulleri",
+   "zh": "富勒土白蚁"
+  },
+  {
+   "authorship": "Gao & Zhu, 1986",
+   "distribution": {
+    "en": "China (Zhejiang)",
+    "es": "China (Zhejiang)",
+    "zh": "中国浙江"
+   },
+   "latin": "Odontotermes fuyangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-fuyangensis/",
+   "rank": "species",
+   "slug": "odontotermes-fuyangensis",
+   "zh": "富阳土白蚁"
+  },
+  {
+   "authorship": "Bose, 1997",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes ganpati",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-ganpati/",
+   "rank": "species",
+   "slug": "odontotermes-ganpati",
+   "zh": "加帕蒂土白蚁"
+  },
+  {
+   "authorship": "Harris, 1963",
+   "distribution": {
+    "en": "West Africa, Burkina Faso, Democratic Republic of the Congo",
+    "es": "África occidental, Burkina Faso, República Democrática del Congo",
+    "zh": "西非布基纳法索、刚果民主共和国"
+   },
+   "latin": "Odontotermes garambae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-garambae/",
+   "rank": "species",
+   "slug": "odontotermes-garambae",
+   "zh": "加兰巴土白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "South Asia, East Asia, China, India, Bangladesh, Bhutan",
+    "es": "Asia meridional, Asia oriental, China, India, Bangladés, Bután",
+    "zh": "南亚、东亚中国、印度、孟加拉国、不丹"
+   },
+   "latin": "Odontotermes giriensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-giriensis/",
+   "rank": "species",
+   "slug": "odontotermes-giriensis",
+   "zh": "吉里土白蚁"
+  },
+  {
+   "authorship": "Thakur, 1989",
+   "distribution": {
+    "en": "South Asia, Gujarat, India",
+    "es": "Asia meridional, Guyarat, India",
+    "zh": "南亚印度古吉拉特"
+   },
+   "latin": "Odontotermes girnarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-girnarensis/",
+   "rank": "species",
+   "slug": "odontotermes-girnarensis",
+   "zh": "吉尔纳尔土白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "South Asia, India, Pakistan, Sri Lanka",
+    "es": "Asia meridional, India, Pakistán, Sri Lanka",
+    "zh": "南亚印度、巴基斯坦、斯里兰卡"
+   },
+   "latin": "Odontotermes globicola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-globicola/",
+   "rank": "species",
+   "slug": "odontotermes-globicola",
+   "zh": "栖球土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia, Malaysia)",
+    "es": "Sudeste asiático (Indonesia, Malasia)",
+    "zh": "东南亚印度尼西亚、马来西亚"
+   },
+   "latin": "Odontotermes grandiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-grandiceps/",
+   "rank": "species",
+   "slug": "odontotermes-grandiceps",
+   "zh": "大头土白蚁"
+  },
+  {
+   "authorship": "Snyder & Emerson, 1949",
+   "distribution": {
+    "en": "Côte d'Ivoire",
+    "es": "Costa de Marfil",
+    "zh": "科特迪瓦"
+   },
+   "latin": "Odontotermes grassei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-grassei/",
+   "rank": "species",
+   "slug": "odontotermes-grassei",
+   "zh": "格拉塞土白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Yunnan, China, Myanmar, Vietnam",
+    "es": "Yunnan, China, Myanmar, Vietnam",
+    "zh": "中国云南、缅甸、越南"
+   },
+   "latin": "Odontotermes gravelyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-gravelyi/",
+   "rank": "species",
+   "slug": "odontotermes-gravelyi",
+   "zh": "粗颚土白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "China (Guizhou)",
+    "es": "China (Guizhou)",
+    "zh": "中国贵州"
+   },
+   "latin": "Odontotermes guizhouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-guizhouensis/",
+   "rank": "species",
+   "slug": "odontotermes-guizhouensis",
+   "zh": "贵州土白蚁"
+  },
+  {
+   "authorship": "Roonwal & Bose, 1961",
+   "distribution": {
+    "en": "South Asia, Pakistan, India, Bangladesh",
+    "es": "Asia meridional, Pakistán, India, Bangladés",
+    "zh": "南亚巴基斯坦、印度、孟加拉国"
+   },
+   "latin": "Odontotermes guptai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-guptai/",
+   "rank": "species",
+   "slug": "odontotermes-guptai",
+   "zh": "古普塔土白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "South Asia, India, Pakistan",
+    "es": "Asia meridional, India, Pakistán",
+    "zh": "南亚印度、巴基斯坦"
+   },
+   "latin": "Odontotermes gurdaspurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-gurdaspurensis/",
+   "rank": "species",
+   "slug": "odontotermes-gurdaspurensis",
+   "zh": "古达斯普尔土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Odontotermes hageni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-hageni/",
+   "rank": "species",
+   "slug": "odontotermes-hageni",
+   "zh": "哈根土白蚁"
+  },
+  {
+   "authorship": "Light, 1924",
+   "distribution": {
+    "en": "South Asia, Southeast Asia, East Asia, China, Vietnam, Malaysia, Thailand, Cambodia, India, Myanmar",
+    "es": "Asia meridional, Sudeste asiático, Asia oriental, China, Vietnam, Malasia, Tailandia, Camboya, India, Myanmar",
+    "zh": "南亚、东南亚、东亚中国、越南、马来西亚、泰国、柬埔寨、印度、缅甸"
+   },
+   "latin": "Odontotermes hainanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-hainanensis/",
+   "rank": "species",
+   "slug": "odontotermes-hainanensis",
+   "zh": "海南土白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "South Asia, India, Pakistan, Nepal",
+    "es": "Asia meridional, India, Pakistán, Nepal",
+    "zh": "南亚印度、巴基斯坦、尼泊尔"
+   },
+   "latin": "Odontotermes horai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-horai/",
+   "rank": "species",
+   "slug": "odontotermes-horai",
+   "zh": "霍拉土白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "Old World tropics, India, Sri Lanka, Nigeria, Bhutan, Cambodia, Vietnam",
+    "es": "trópicos del Viejo Mundo, India, Sri Lanka, Nigeria, Bután, Camboya, Vietnam",
+    "zh": "旧热带界印度、斯里兰卡、尼日利亚、不丹、柬埔寨、越南"
+   },
+   "latin": "Odontotermes horni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-horni/",
+   "rank": "species",
+   "slug": "odontotermes-horni",
+   "zh": "霍恩土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Odontotermes incisus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-incisus/",
+   "rank": "species",
+   "slug": "odontotermes-incisus",
+   "zh": "刃穴土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Odontotermes indrapurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-indrapurensis/",
+   "rank": "species",
+   "slug": "odontotermes-indrapurensis",
+   "zh": "因德拉普拉土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "southern Africa, Namibia, Angola",
+    "es": "África austral, Namibia, Angola",
+    "zh": "非洲南部纳米比亚、安哥拉"
+   },
+   "latin": "Odontotermes interveniens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-interveniens/",
+   "rank": "species",
+   "slug": "odontotermes-interveniens",
+   "zh": "中间土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "Gabon",
+    "es": "Gabón",
+    "zh": "加蓬"
+   },
+   "latin": "Odontotermes iratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-iratus/",
+   "rank": "species",
+   "slug": "odontotermes-iratus",
+   "zh": "愤怒土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "latin": "Odontotermes javanicus javanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-javanicus-javanicus/",
+   "rank": "subspecies",
+   "slug": "odontotermes-javanicus-javanicus",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "latin": "Odontotermes javanicus nymanni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-javanicus-nymanni/",
+   "rank": "subspecies",
+   "slug": "odontotermes-javanicus-nymanni",
+   "zh": "尼曼亚种"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "Southeast Asia, East Asia, Malaysia, Indonesia, Thailand, China",
+    "es": "Sudeste asiático, Asia oriental, Malasia, Indonesia, Tailandia, China",
+    "zh": "东南亚、东亚马来西亚、印度尼西亚、泰国、中国"
+   },
+   "latin": "Odontotermes javanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-javanicus/",
+   "rank": "species",
+   "slug": "odontotermes-javanicus",
+   "zh": "爪哇土白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "South Asia, India, Bhutan",
+    "es": "Asia meridional, India, Bután",
+    "zh": "南亚印度、不丹"
+   },
+   "latin": "Odontotermes kapuri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-kapuri/",
+   "rank": "species",
+   "slug": "odontotermes-kapuri",
+   "zh": "卡普尔土白蚁"
+  },
+  {
+   "authorship": "John, 1925",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Odontotermes karawajevi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-karawajevi/",
+   "rank": "species",
+   "slug": "odontotermes-karawajevi",
+   "zh": "卡拉瓦土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia)",
+    "es": "Sudeste asiático (Indonesia)",
+    "zh": "东南亚印度尼西亚"
+   },
+   "latin": "Odontotermes karnyi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-karnyi/",
+   "rank": "species",
+   "slug": "odontotermes-karnyi",
+   "zh": "卡尼土白蚁"
+  },
+  {
+   "authorship": "Manzoor & Akhtar, 2005",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Odontotermes kepongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-kepongensis/",
+   "rank": "species",
+   "slug": "odontotermes-kepongensis",
+   "zh": "甲洞土白蚁"
+  },
+  {
+   "authorship": "Fuller, 1923",
+   "distribution": {
+    "en": "East Africa, Kenya, Angola, Sudan, Tanzania, Uganda",
+    "es": "África oriental, Kenia, Angola, Sudán, Tanzania, Uganda",
+    "zh": "东非肯尼亚、安哥拉、苏丹、坦桑尼亚、乌干达"
+   },
+   "latin": "Odontotermes kibarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-kibarensis/",
+   "rank": "species",
+   "slug": "odontotermes-kibarensis",
+   "zh": "基巴拉土白蚁"
+  },
+  {
+   "authorship": "Manzoor & Akhtar, 2005",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Odontotermes kistneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-kistneri/",
+   "rank": "species",
+   "slug": "odontotermes-kistneri",
+   "zh": "基斯特纳土白蚁"
+  },
+  {
+   "authorship": "Desneux, 1906",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Odontotermes koenigi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-koenigi/",
+   "rank": "species",
+   "slug": "odontotermes-koenigi",
+   "zh": "柯尼希土白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1959",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes kulkarni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-kulkarni/",
+   "rank": "species",
+   "slug": "odontotermes-kulkarni",
+   "zh": "库尔坎土白蚁"
+  },
+  {
+   "authorship": "Harris, 1960",
+   "distribution": {
+    "en": "Old World tropics, East Africa, southern Africa, Malawi, Zambia",
+    "es": "trópicos del Viejo Mundo, África oriental, África austral, Malaui, Zambia",
+    "zh": "旧热带界东非、非洲南部、马拉维、赞比亚"
+   },
+   "latin": "Odontotermes lacustris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-lacustris/",
+   "rank": "species",
+   "slug": "odontotermes-lacustris",
+   "zh": "湖泊土白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "latin": "Odontotermes latericius latericius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-latericius-latericius/",
+   "rank": "subspecies",
+   "slug": "odontotermes-latericius-latericius",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Wasmann, 1912",
+   "latin": "Odontotermes latericius media",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-latericius-media/",
+   "rank": "subspecies",
+   "slug": "odontotermes-latericius-media",
+   "zh": "中间亚种"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Old World tropics (West Africa), East Africa, southern Africa",
+    "es": "trópicos del Viejo Mundo (África occidental), África oriental, África austral",
+    "zh": "旧热带界西非、东非、非洲南部"
+   },
+   "latin": "Odontotermes latericius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-latericius/",
+   "rank": "species",
+   "slug": "odontotermes-latericius",
+   "zh": "似砖土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1897",
+   "distribution": {
+    "en": "Central African Republic, Democratic Republic of the Congo",
+    "es": "República Centroafricana, República Democrática del Congo",
+    "zh": "中非刚果民主共和国"
+   },
+   "latin": "Odontotermes latialatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-latialatus/",
+   "rank": "species",
+   "slug": "odontotermes-latialatus",
+   "zh": "宽翅土白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "South Asia (India)",
+    "es": "Asia meridional (India)",
+    "zh": "南亚印度"
+   },
+   "latin": "Odontotermes latigula",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-latigula/",
+   "rank": "species",
+   "slug": "odontotermes-latigula",
+   "zh": "宽颏土白蚁"
+  },
+  {
+   "authorship": "Roonwal & Verma, 1973",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes latiguloides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-latiguloides/",
+   "rank": "species",
+   "slug": "odontotermes-latiguloides",
+   "zh": "拟宽喉土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1930",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia)",
+    "es": "Sudeste asiático (Indonesia)",
+    "zh": "东南亚印度尼西亚"
+   },
+   "latin": "Odontotermes latissimus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-latissimus/",
+   "rank": "species",
+   "slug": "odontotermes-latissimus",
+   "zh": "极宽土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Odontotermes lautus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-lautus/",
+   "rank": "species",
+   "slug": "odontotermes-lautus",
+   "zh": "雅致土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Odontotermes lobintactus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-lobintactus/",
+   "rank": "species",
+   "slug": "odontotermes-lobintactus",
+   "zh": "叶蛩土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "South Asia, Southeast Asia, India, Bangladesh, Malaysia, Thailand",
+    "es": "Asia meridional, Sudeste asiático, India, Bangladés, Malasia, Tailandia",
+    "zh": "南亚、东南亚印度、孟加拉国、马来西亚、泰国"
+   },
+   "latin": "Odontotermes longignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-longignathus/",
+   "rank": "species",
+   "slug": "odontotermes-longignathus",
+   "zh": "长颚土白蚁"
+  },
+  {
+   "authorship": "Roy-Noël, 1969",
+   "distribution": {
+    "en": "West Africa, Senegal",
+    "es": "África occidental, Senegal",
+    "zh": "西非塞内加尔"
+   },
+   "latin": "Odontotermes longigula",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-longigula/",
+   "rank": "species",
+   "slug": "odontotermes-longigula",
+   "zh": "长喉土白蚁"
+  },
+  {
+   "authorship": "Lin, 1981",
+   "distribution": {
+    "en": "Guangxi (Shanglin), China",
+    "es": "Guangxi (Shanglin), China",
+    "zh": "广西（上林）、中国"
+   },
+   "latin": "Odontotermes longzhouensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-longzhouensis/",
+   "rank": "species",
+   "slug": "odontotermes-longzhouensis",
+   "zh": "龙州土白蚁"
+  },
+  {
+   "authorship": "Wang & Li, 1984",
+   "distribution": {
+    "en": "Henan, China",
+    "es": "Henan, China",
+    "zh": "中国河南"
+   },
+   "latin": "Odontotermes luoyangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-luoyangensis/",
+   "rank": "species",
+   "slug": "odontotermes-luoyangensis",
+   "zh": "洛阳土白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Thailand, Vietnam",
+    "es": "Tailandia, Vietnam",
+    "zh": "泰国、越南"
+   },
+   "latin": "Odontotermes maesodensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-maesodensis/",
+   "rank": "species",
+   "slug": "odontotermes-maesodensis",
+   "zh": "湄索德土白蚁"
+  },
+  {
+   "authorship": "Grassé & Noirot, 1950",
+   "distribution": {
+    "en": "West Africa, Nigeria, Burkina Faso, Cameroon, Central African Republic, Chad, Guinea, Sudan",
+    "es": "África occidental, Nigeria, Burkina Faso, Camerún, República Centroafricana, Chad, Guinea, Sudán",
+    "zh": "西非尼日利亚、布基纳法索、喀麦隆、中非共和国、乍得、几内亚、苏丹"
+   },
+   "latin": "Odontotermes magdalenae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-magdalenae/",
+   "rank": "species",
+   "slug": "odontotermes-magdalenae",
+   "zh": "马格达莱纳土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia)",
+    "es": "Sudeste asiático (Indonesia)",
+    "zh": "东南亚印度尼西亚"
+   },
+   "latin": "Odontotermes makassarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-makassarensis/",
+   "rank": "species",
+   "slug": "odontotermes-makassarensis",
+   "zh": "望加锡土白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes malabaricus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-malabaricus/",
+   "rank": "species",
+   "slug": "odontotermes-malabaricus",
+   "zh": "马拉巴尔土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia",
+    "es": "Sudeste asiático, Malasia",
+    "zh": "东南亚马来西亚"
+   },
+   "latin": "Odontotermes malaccensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-malaccensis/",
+   "rank": "species",
+   "slug": "odontotermes-malaccensis",
+   "zh": "马六甲土白蚁"
+  },
+  {
+   "authorship": "Ghidini, 1941",
+   "distribution": {
+    "en": "Ethiopia",
+    "es": "Etiopía",
+    "zh": "埃塞俄比亚"
+   },
+   "latin": "Odontotermes maledictus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-maledictus/",
+   "rank": "species",
+   "slug": "odontotermes-maledictus",
+   "zh": "可恨土白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Central African Republic, Democratic Republic of the Congo",
+    "es": "República Centroafricana, República Democrática del Congo",
+    "zh": "中非刚果民主共和国"
+   },
+   "latin": "Odontotermes malelaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-malelaensis/",
+   "rank": "species",
+   "slug": "odontotermes-malelaensis",
+   "zh": "马雷拉土白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh",
+    "es": "Bangladés",
+    "zh": "孟加拉国"
+   },
+   "latin": "Odontotermes maliki",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-maliki/",
+   "rank": "species",
+   "slug": "odontotermes-maliki",
+   "zh": "马利克土白蚁"
+  },
+  {
+   "authorship": "Manzoor & Akhtar, 2005",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Odontotermes matangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-matangensis/",
+   "rank": "species",
+   "slug": "odontotermes-matangensis",
+   "zh": "马登土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1930",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia)",
+    "es": "Sudeste asiático (Indonesia)",
+    "zh": "东南亚印度尼西亚"
+   },
+   "latin": "Odontotermes maximus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-maximus/",
+   "rank": "species",
+   "slug": "odontotermes-maximus",
+   "zh": "最大土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "East Africa, Kenya, Ethiopia, Malawi, Tanzania",
+    "es": "África oriental, Kenia, Etiopía, Malaui, Tanzania",
+    "zh": "东非肯尼亚、埃塞俄比亚、马拉维、坦桑尼亚"
+   },
+   "latin": "Odontotermes mediocris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-mediocris/",
+   "rank": "species",
+   "slug": "odontotermes-mediocris",
+   "zh": "温和土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Odontotermes menadoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-menadoensis/",
+   "rank": "species",
+   "slug": "odontotermes-menadoensis",
+   "zh": "万鸦东土白蚁"
+  },
+  {
+   "authorship": "Gao & Yang, 1987",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Odontotermes meridionalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-meridionalis/",
+   "rank": "species",
+   "slug": "odontotermes-meridionalis",
+   "zh": "南方土白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "South Asia (India)",
+    "es": "Asia meridional (India)",
+    "zh": "南亚印度"
+   },
+   "latin": "Odontotermes microdentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-microdentatus/",
+   "rank": "species",
+   "slug": "odontotermes-microdentatus",
+   "zh": "小齿土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "East Africa (Tanzania)",
+    "es": "África oriental (Tanzania)",
+    "zh": "东非坦桑尼亚"
+   },
+   "latin": "Odontotermes microps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-microps/",
+   "rank": "species",
+   "slug": "odontotermes-microps",
+   "zh": "小眼土白蚁"
+  },
+  {
+   "authorship": "Amir, 1975",
+   "distribution": {
+    "en": "East Asia, China, Indonesia, Malaysia",
+    "es": "Asia oriental, China, Indonesia, Malasia",
+    "zh": "东亚中国、印度尼西亚、马来西亚"
+   },
+   "latin": "Odontotermes minutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-minutus/",
+   "rank": "species",
+   "slug": "odontotermes-minutus",
+   "zh": "小土白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "Bangladesh, India",
+    "es": "Bangladés, India",
+    "zh": "孟加拉国、印度"
+   },
+   "latin": "Odontotermes mirganjensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-mirganjensis/",
+   "rank": "species",
+   "slug": "odontotermes-mirganjensis",
+   "zh": "米尔甘杰土白蚁"
+  },
+  {
+   "authorship": "Verma & Purohit, 1993",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes mohandi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-mohandi/",
+   "rank": "species",
+   "slug": "odontotermes-mohandi",
+   "zh": "莫汉德土白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "latin": "Odontotermes monodon lujanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-monodon-lujanus/",
+   "rank": "subspecies",
+   "slug": "odontotermes-monodon-lujanus",
+   "zh": "卢扬亚种"
+  },
+  {
+   "authorship": "Gerstäcker, 1891",
+   "latin": "Odontotermes monodon monodon",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-monodon-monodon/",
+   "rank": "subspecies",
+   "slug": "odontotermes-monodon-monodon",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Gerstäcker, 1891",
+   "distribution": {
+    "en": "Kenya, Uganda, Tanzania, Malawi, Mozambique, South Africa, Democratic Republic of the Congo",
+    "es": "Kenia, Uganda, Tanzania, Malaui, Mozambique, Sudáfrica, República Democrática del Congo",
+    "zh": "肯尼亚、乌干达、坦桑尼亚、马拉维、莫桑比克、南非、刚果民主共和国"
+   },
+   "latin": "Odontotermes monodon",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-monodon/",
+   "rank": "species",
+   "slug": "odontotermes-monodon",
+   "zh": "单齿土白蚁"
+  },
+  {
+   "authorship": "Harris, 1960",
+   "distribution": {
+    "en": "East Africa, Kenya, Ethiopia",
+    "es": "África oriental, Kenia, Etiopía",
+    "zh": "东非肯尼亚、埃塞俄比亚"
+   },
+   "latin": "Odontotermes montanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-montanus/",
+   "rank": "species",
+   "slug": "odontotermes-montanus",
+   "zh": "高山土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Old World tropics, West Africa, Central Africa, Democratic Republic of the Congo",
+    "es": "trópicos del Viejo Mundo, África occidental, África central, República Democrática del Congo",
+    "zh": "旧热带界西非、中非、刚果民主共和国"
+   },
+   "latin": "Odontotermes mukimbunginis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-mukimbunginis/",
+   "rank": "species",
+   "slug": "odontotermes-mukimbunginis",
+   "zh": "穆金本古土白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印度尼西亚、马来西亚"
+   },
+   "latin": "Odontotermes neodenticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-neodenticulatus/",
+   "rank": "species",
+   "slug": "odontotermes-neodenticulatus",
+   "zh": "新齿小土白蚁"
+  },
+  {
+   "authorship": "Emerson, 1949",
+   "distribution": {
+    "en": "West Africa, Senegal, Democratic Republic of the Congo, Sudan",
+    "es": "África occidental, Senegal, República Democrática del Congo, Sudán",
+    "zh": "西非塞内加尔、刚果民主共和国、苏丹"
+   },
+   "latin": "Odontotermes nilensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-nilensis/",
+   "rank": "species",
+   "slug": "odontotermes-nilensis",
+   "zh": "尼罗土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "East Africa, Kenya, Angola, Cameroon, Central African Republic, Chad, Democratic Republic of the Congo, Senegal, Uganda",
+    "es": "África oriental, Kenia, Angola, Camerún, República Centroafricana, Chad, República Democrática del Congo, Senegal, Uganda",
+    "zh": "东非肯尼亚、安哥拉、喀麦隆、中非共和国、乍得、刚果民主共和国、塞内加尔、乌干达"
+   },
+   "latin": "Odontotermes nolaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-nolaensis/",
+   "rank": "species",
+   "slug": "odontotermes-nolaensis",
+   "zh": "诺拉土白蚁"
+  },
+  {
+   "authorship": "Rambur, 1842",
+   "distribution": {
+    "en": "South Asia, India, Pakistan, Nepal, Bangladesh, Bhutan, China, Myanmar",
+    "es": "Asia meridional, India, Pakistán, Nepal, Bangladés, Bután, China, Myanmar",
+    "zh": "南亚印度、巴基斯坦、尼泊尔、孟加拉国、不丹、中国、缅甸"
+   },
+   "latin": "Odontotermes obesus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-obesus/",
+   "rank": "species",
+   "slug": "odontotermes-obesus",
+   "zh": "胖身土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia, Thailand, India, Indonesia, Singapore",
+    "es": "Sudeste asiático, Malasia, Tailandia, India, Indonesia, Singapur",
+    "zh": "东南亚马来西亚、泰国、印度、印度尼西亚、新加坡"
+   },
+   "latin": "Odontotermes oblongatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-oblongatus/",
+   "rank": "species",
+   "slug": "odontotermes-oblongatus",
+   "zh": "矩形土白蚁"
+  },
+  {
+   "authorship": "Fuller, 1922",
+   "distribution": {
+    "en": "southern Africa, Namibia",
+    "es": "África austral, Namibia",
+    "zh": "非洲南部纳米比亚"
+   },
+   "latin": "Odontotermes okahandjae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-okahandjae/",
+   "rank": "species",
+   "slug": "odontotermes-okahandjae",
+   "zh": "奥卡汉贾土白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "São Tomé and Príncipe",
+    "es": "Santo Tomé y Príncipe",
+    "zh": "圣多美和普林西比"
+   },
+   "latin": "Odontotermes ostentans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-ostentans/",
+   "rank": "species",
+   "slug": "odontotermes-ostentans",
+   "zh": "显形土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1907",
+   "distribution": {
+    "en": "East Africa, Tanzania, Kenya, Malawi",
+    "es": "África oriental, Tanzania, Kenia, Malaui",
+    "zh": "东非坦桑尼亚、肯尼亚、马拉维"
+   },
+   "latin": "Odontotermes palmquisti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-palmquisti/",
+   "rank": "species",
+   "slug": "odontotermes-palmquisti",
+   "zh": "帕姆奎斯特土白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1947",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Odontotermes paradenticulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-paradenticulatus/",
+   "rank": "species",
+   "slug": "odontotermes-paradenticulatus",
+   "zh": "似齿小土白蚁"
+  },
+  {
+   "authorship": "Chatterjee & Sen-Sarma, 1962",
+   "distribution": {
+    "en": "South Asia, India, Myanmar",
+    "es": "Asia meridional, India, Myanmar",
+    "zh": "南亚印度、缅甸"
+   },
+   "latin": "Odontotermes paralatigula",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-paralatigula/",
+   "rank": "species",
+   "slug": "odontotermes-paralatigula",
+   "zh": "近宽颏土白蚁"
+  },
+  {
+   "authorship": "Thakur, 1989",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes paralatiguloides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-paralatiguloides/",
+   "rank": "species",
+   "slug": "odontotermes-paralatiguloides",
+   "zh": "近似宽颏土白蚁"
+  },
+  {
+   "authorship": "Li, 1986",
+   "distribution": {
+    "en": "Guangdong (Dabu), Hainan (Wuzhi Mountain), China",
+    "es": "Guangdong (Dabu), Hainan (Wuzhi Mountain), China",
+    "zh": "广东（大埔）、海南（五指山）、中国"
+   },
+   "latin": "Odontotermes parallelus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-parallelus/",
+   "rank": "species",
+   "slug": "odontotermes-parallelus",
+   "zh": "平行土白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia, Thailand",
+    "es": "Sudeste asiático, Malasia, Tailandia",
+    "zh": "东南亚马来西亚、泰国"
+   },
+   "latin": "Odontotermes paraoblongatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-paraoblongatus/",
+   "rank": "species",
+   "slug": "odontotermes-paraoblongatus",
+   "zh": "似矩形土白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "South Asia, India, Pakistan, Bangladesh, Bhutan, Myanmar",
+    "es": "Asia meridional, India, Pakistán, Bangladés, Bután, Myanmar",
+    "zh": "南亚印度、巴基斯坦、孟加拉国、不丹、缅甸"
+   },
+   "latin": "Odontotermes parvidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-parvidens/",
+   "rank": "species",
+   "slug": "odontotermes-parvidens",
+   "zh": "微齿土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1913",
+   "distribution": {
+    "en": "Central Africa, Democratic Republic of the Congo, Kenya, Rwanda, Uganda",
+    "es": "África central, República Democrática del Congo, Kenia, Ruanda, Uganda",
+    "zh": "中非刚果民主共和国、肯尼亚、卢旺达、乌干达"
+   },
+   "latin": "Odontotermes patruus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-patruus/",
+   "rank": "species",
+   "slug": "odontotermes-patruus",
+   "zh": "伯伯土白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "West Africa, Côte d'Ivoire, Senegal, Nigeria, Gambia, Ghana, Guinea, Guinea-Bissau",
+    "es": "África occidental, Costa de Marfil, Senegal, Nigeria, Gambia, Ghana, Guinea, Guinea-Bisáu",
+    "zh": "西非科特迪瓦、塞内加尔、尼日利亚、冈比亚、加纳、几内亚、几内亚比绍"
+   },
+   "latin": "Odontotermes pauperans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-pauperans/",
+   "rank": "species",
+   "slug": "odontotermes-pauperans",
+   "zh": "小贫土白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "zh": "巴基斯坦"
+   },
+   "latin": "Odontotermes peshawarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-peshawarensis/",
+   "rank": "species",
+   "slug": "odontotermes-peshawarensis",
+   "zh": "白沙瓦土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo",
+    "es": "Angola, República Democrática del Congo",
+    "zh": "安哥拉、刚果民主共和国"
+   },
+   "latin": "Odontotermes planiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-planiceps/",
+   "rank": "species",
+   "slug": "odontotermes-planiceps",
+   "zh": "扁头土白蚁"
+  },
+  {
+   "authorship": "John, 1926",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Odontotermes praevalens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-praevalens/",
+   "rank": "species",
+   "slug": "odontotermes-praevalens",
+   "zh": "首要土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "South Asia (Sri Lanka)",
+    "es": "Asia meridional (Sri Lanka)",
+    "zh": "南亚斯里兰卡"
+   },
+   "latin": "Odontotermes preliminaris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-preliminaris/",
+   "rank": "species",
+   "slug": "odontotermes-preliminaris",
+   "zh": "初始土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "southern Africa (South Africa)",
+    "es": "África austral (Sudáfrica)",
+    "zh": "非洲南部南非"
+   },
+   "latin": "Odontotermes pretoriensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-pretoriensis/",
+   "rank": "species",
+   "slug": "odontotermes-pretoriensis",
+   "zh": "比勒陀利亚土白蚁"
+  },
+  {
+   "authorship": "Manzoor & Akhtar, 2005",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Odontotermes prewensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-prewensis/",
+   "rank": "species",
+   "slug": "odontotermes-prewensis",
+   "zh": "普鲁士土白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia, Thailand",
+    "es": "Malasia, Tailandia",
+    "zh": "马来西亚、泰国"
+   },
+   "latin": "Odontotermes prodives",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-prodives/",
+   "rank": "species",
+   "slug": "odontotermes-prodives",
+   "zh": "似多产土白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "South Asia (India, Pakistan, Bangladesh)",
+    "es": "Asia meridional (India, Pakistán, Bangladés)",
+    "zh": "南亚印度、巴基斯坦、孟加拉国"
+   },
+   "latin": "Odontotermes profeae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-profeae/",
+   "rank": "species",
+   "slug": "odontotermes-profeae",
+   "zh": "前菲氏土白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Southeast Asia, Cambodia, Vietnam, Bangladesh, India, Thailand",
+    "es": "Sudeste asiático, Camboya, Vietnam, Bangladés, India, Tailandia",
+    "zh": "东南亚柬埔寨、越南、孟加拉国、印度、泰国"
+   },
+   "latin": "Odontotermes proformosanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-proformosanus/",
+   "rank": "species",
+   "slug": "odontotermes-proformosanus",
+   "zh": "原黑翅土白蚁"
+  },
+  {
+   "authorship": "Bose, 1997",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes prolatigula",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-prolatigula/",
+   "rank": "species",
+   "slug": "odontotermes-prolatigula",
+   "zh": "前宽颏土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Odontotermes proximus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-proximus/",
+   "rank": "species",
+   "slug": "odontotermes-proximus",
+   "zh": "最新土白蚁"
+  },
+  {
+   "authorship": "Fan, 1988",
+   "distribution": {
+    "en": "China (Zhejiang)",
+    "es": "China (Zhejiang)",
+    "zh": "中国浙江"
+   },
+   "latin": "Odontotermes pujiangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-pujiangensis/",
+   "rank": "species",
+   "slug": "odontotermes-pujiangensis",
+   "zh": "浦江土白蚁"
+  },
+  {
+   "authorship": "Fan, 1985",
+   "distribution": {
+    "en": "Hainan (Haikou, Qionghai), China",
+    "es": "Hainan (Haikou, Qionghai), China",
+    "zh": "海南（海口琼海）、中国"
+   },
+   "latin": "Odontotermes pyriceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-pyriceps/",
+   "rank": "species",
+   "slug": "odontotermes-pyriceps",
+   "zh": "梨头土白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1988",
+   "distribution": {
+    "en": "Guizhou (Xingyi), China",
+    "es": "Guizhou (Xingyi), China",
+    "zh": "贵州（兴义）、中国"
+   },
+   "latin": "Odontotermes quinquedentatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-quinquedentatus/",
+   "rank": "species",
+   "slug": "odontotermes-quinquedentatus",
+   "zh": "五齿土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "East Africa (Tanzania)",
+    "es": "África oriental (Tanzania)",
+    "zh": "东非坦桑尼亚"
+   },
+   "latin": "Odontotermes ramulosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-ramulosus/",
+   "rank": "species",
+   "slug": "odontotermes-ramulosus",
+   "zh": "支脉土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Angola, Democratic Republic of the Congo, Ethiopia, Côte d'Ivoire, Kenya, Tanzania, Uganda",
+    "es": "Angola, República Democrática del Congo, Etiopía, Costa de Marfil, Kenia, Tanzania, Uganda",
+    "zh": "安哥拉、刚果民主共和国、埃塞俄比亚、科特迪瓦、肯尼亚、坦桑尼亚、乌干达"
+   },
+   "latin": "Odontotermes rectanguloides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-rectanguloides/",
+   "rank": "species",
+   "slug": "odontotermes-rectanguloides",
+   "zh": "似直角土白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1893",
+   "distribution": {
+    "en": "South Asia, India, Sri Lanka, Bangladesh",
+    "es": "Asia meridional, India, Sri Lanka, Bangladés",
+    "zh": "南亚印度、斯里兰卡、孟加拉国"
+   },
+   "latin": "Odontotermes redemanni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-redemanni/",
+   "rank": "species",
+   "slug": "odontotermes-redemanni",
+   "zh": "雷德曼土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1914",
+   "distribution": {
+    "en": "Namibia",
+    "es": "Namibia",
+    "zh": "纳米比亚"
+   },
+   "latin": "Odontotermes rehobothensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-rehobothensis/",
+   "rank": "species",
+   "slug": "odontotermes-rehobothensis",
+   "zh": "雷霍博特土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Congo",
+    "es": "Congo",
+    "zh": "刚果"
+   },
+   "latin": "Odontotermes robustus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-robustus/",
+   "rank": "species",
+   "slug": "odontotermes-robustus",
+   "zh": "粗壮土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Ethiopia",
+    "es": "Etiopía",
+    "zh": "埃塞俄比亚"
+   },
+   "latin": "Odontotermes rothschildianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-rothschildianus/",
+   "rank": "species",
+   "slug": "odontotermes-rothschildianus",
+   "zh": "罗思柴尔德土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "Central Africa, Democratic Republic of the Congo, East Africa, Uganda, Kenya, Tanzania, Somalia",
+    "es": "África central, República Democrática del Congo, África oriental, Uganda, Kenia, Tanzania, Somalia",
+    "zh": "中非刚果民主共和国、东非乌干达、肯尼亚、坦桑尼亚、索马里"
+   },
+   "latin": "Odontotermes salebrifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-salebrifrons/",
+   "rank": "species",
+   "slug": "odontotermes-salebrifrons",
+   "zh": "糙额土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia, Indonesia, Thailand",
+    "es": "Sudeste asiático, Malasia, Indonesia, Tailandia",
+    "zh": "东南亚马来西亚、印度尼西亚、泰国"
+   },
+   "latin": "Odontotermes sarawakensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-sarawakensis/",
+   "rank": "species",
+   "slug": "odontotermes-sarawakensis",
+   "zh": "砂拉越土白蚁"
+  },
+  {
+   "authorship": "Thakur, 1989",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes sasangirensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-sasangirensis/",
+   "rank": "species",
+   "slug": "odontotermes-sasangirensis",
+   "zh": "萨桑吉尔土白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "West Africa, Benin, Democratic Republic of the Congo, Sudan",
+    "es": "África occidental, Benín, República Democrática del Congo, Sudán",
+    "zh": "西非贝宁、刚果民主共和国、苏丹"
+   },
+   "latin": "Odontotermes schmitzi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-schmitzi/",
+   "rank": "species",
+   "slug": "odontotermes-schmitzi",
+   "zh": "施米茨土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1907",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Odontotermes scrutor",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-scrutor/",
+   "rank": "species",
+   "slug": "odontotermes-scrutor",
+   "zh": "探索土白蚁"
+  },
+  {
+   "authorship": "Xia & Fan, 1982",
+   "distribution": {
+    "en": "Sichuan (Bishan), China",
+    "es": "Sichuan (Bishan), China",
+    "zh": "四川（璧山）、中国"
+   },
+   "latin": "Odontotermes sellathorax",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-sellathorax/",
+   "rank": "species",
+   "slug": "odontotermes-sellathorax",
+   "zh": "鞍胸土白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1993",
+   "distribution": {
+    "en": "China (Guangdong)",
+    "es": "China (Cantón)",
+    "zh": "中国广东"
+   },
+   "latin": "Odontotermes shixingensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-shixingensis/",
+   "rank": "species",
+   "slug": "odontotermes-shixingensis",
+   "zh": "始兴土白蚁"
+  },
+  {
+   "authorship": "Thakur & Rathore, 1986",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes sikkimensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-sikkimensis/",
+   "rank": "species",
+   "slug": "odontotermes-sikkimensis",
+   "zh": "锡金土白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Odontotermes silamensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-silamensis/",
+   "rank": "species",
+   "slug": "odontotermes-silamensis",
+   "zh": "锡拉姆土白蚁"
+  },
+  {
+   "authorship": "Harris, 1956",
+   "distribution": {
+    "en": "West Africa, Burkina Faso, Cameroon",
+    "es": "África occidental, Burkina Faso, Camerún",
+    "zh": "西非布基纳法索、喀麦隆"
+   },
+   "latin": "Odontotermes silvaticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-silvaticus/",
+   "rank": "species",
+   "slug": "odontotermes-silvaticus",
+   "zh": "森林土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Odontotermes silvestrii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-silvestrii/",
+   "rank": "species",
+   "slug": "odontotermes-silvestrii",
+   "zh": "西尔韦斯特里土白蚁"
+  },
+  {
+   "authorship": "Oshima, 1923",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Odontotermes simalurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-simalurensis/",
+   "rank": "species",
+   "slug": "odontotermes-simalurensis",
+   "zh": "锡马卢土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "Central Africa, Cameroon, Gabon",
+    "es": "África central, Camerún, Gabón",
+    "zh": "中非喀麦隆、加蓬"
+   },
+   "latin": "Odontotermes simplicidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-simplicidens/",
+   "rank": "species",
+   "slug": "odontotermes-simplicidens",
+   "zh": "简齿土白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Odontotermes sinabangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-sinabangensis/",
+   "rank": "species",
+   "slug": "odontotermes-sinabangensis",
+   "zh": "锡纳邦土白蚁"
+  },
+  {
+   "authorship": "Bose, 1997",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Odontotermes singsiti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-singsiti/",
+   "rank": "species",
+   "slug": "odontotermes-singsiti",
+   "zh": "辛格斯特土白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "latin": "Odontotermes sjostedti evansi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-sjostedti-evansi/",
+   "rank": "subspecies",
+   "slug": "odontotermes-sjostedti-evansi",
+   "zh": "埃文斯亚种"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "latin": "Odontotermes sjostedti sjostedti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-sjostedti-sjostedti/",
+   "rank": "subspecies",
+   "slug": "odontotermes-sjostedti-sjostedti",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Central African Republic, Democratic Republic of the Congo",
+    "es": "República Centroafricana, República Democrática del Congo",
+    "zh": "中非刚果民主共和国"
+   },
+   "latin": "Odontotermes sjostedti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-sjostedti/",
+   "rank": "species",
+   "slug": "odontotermes-sjostedti",
+   "zh": "舍斯泰特土白蚁"
+  },
+  {
+   "authorship": "Fuller, 1924",
+   "distribution": {
+    "en": "Old World tropics, West Africa, East Africa, Democratic Republic of the Congo, Eritrea, Ethiopia, Côte d'Ivoire, Nigeria, Senegal, Sierra Leone, South Africa, Sudan",
+    "es": "trópicos del Viejo Mundo, África occidental, África oriental, República Democrática del Congo, Eritrea, Etiopía, Costa de Marfil, Nigeria, Senegal, Sierra Leona, Sudáfrica, Sudán",
+    "zh": "旧热带界西非、东非、刚果民主共和国、厄立特里亚、埃塞俄比亚、科特迪瓦、尼日利亚、塞内加尔、塞拉利昂、南非、苏丹"
+   },
+   "latin": "Odontotermes smeathmani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-smeathmani/",
+   "rank": "species",
+   "slug": "odontotermes-smeathmani",
+   "zh": "斯米瑟曼土白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Odontotermes snyderi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-snyderi/",
+   "rank": "species",
+   "slug": "odontotermes-snyderi",
+   "zh": "斯奈德土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1927",
+   "distribution": {
+    "en": "East Africa, Somalia, Ethiopia",
+    "es": "África oriental, Somalia, Etiopía",
+    "zh": "东非索马里、埃塞俄比亚"
+   },
+   "latin": "Odontotermes somaliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-somaliensis/",
+   "rank": "species",
+   "slug": "odontotermes-somaliensis",
+   "zh": "索马里土白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Odontotermes stanleyvillensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-stanleyvillensis/",
+   "rank": "species",
+   "slug": "odontotermes-stanleyvillensis",
+   "zh": "斯坦利维尔土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1907",
+   "distribution": {
+    "en": "East Africa (Kenya, Tanzania)",
+    "es": "África oriental (Kenia, Tanzania)",
+    "zh": "东非肯尼亚、坦桑尼亚"
+   },
+   "latin": "Odontotermes stercorivorus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-stercorivorus/",
+   "rank": "species",
+   "slug": "odontotermes-stercorivorus",
+   "zh": "食粪土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Old World tropics, West Africa, East Africa, Ghana, Guinea, Côte d'Ivoire, Nigeria, Senegal, Sudan",
+    "es": "trópicos del Viejo Mundo, África occidental, África oriental, Ghana, Guinea, Costa de Marfil, Nigeria, Senegal, Sudán",
+    "zh": "旧热带界西非、东非、加纳、几内亚、科特迪瓦、尼日利亚、塞内加尔、苏丹"
+   },
+   "latin": "Odontotermes sudanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-sudanensis/",
+   "rank": "species",
+   "slug": "odontotermes-sudanensis",
+   "zh": "苏丹土白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Southeast Asia, Thailand",
+    "es": "Sudeste asiático, Tailandia",
+    "zh": "东南亚泰国"
+   },
+   "latin": "Odontotermes takensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-takensis/",
+   "rank": "species",
+   "slug": "odontotermes-takensis",
+   "zh": "来兴土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "Old World tropics, East Africa, southern Africa, Kenya, Malawi, Tanzania",
+    "es": "trópicos del Viejo Mundo, África oriental, África austral, Kenia, Malaui, Tanzania",
+    "zh": "旧热带界东非、非洲南部、肯尼亚、马拉维、坦桑尼亚"
+   },
+   "latin": "Odontotermes tanganicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-tanganicus/",
+   "rank": "species",
+   "slug": "odontotermes-tanganicus",
+   "zh": "坦噶土白蚁"
+  },
+  {
+   "authorship": "Walker, 1853",
+   "distribution": {
+    "en": "South Asia (Sri Lanka)",
+    "es": "Asia meridional (Sri Lanka)",
+    "zh": "南亚斯里兰卡"
+   },
+   "latin": "Odontotermes taprobanes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-taprobanes/",
+   "rank": "species",
+   "slug": "odontotermes-taprobanes",
+   "zh": "塔普拉班土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1902",
+   "distribution": {
+    "en": "Central Africa, Cameroon, East Africa, Tanzania, Democratic Republic of the Congo, Gabon",
+    "es": "África central, Camerún, África oriental, Tanzania, República Democrática del Congo, Gabón",
+    "zh": "中非喀麦隆、东非坦桑尼亚、刚果民主共和国、加蓬"
+   },
+   "latin": "Odontotermes terricola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-terricola/",
+   "rank": "species",
+   "slug": "odontotermes-terricola",
+   "zh": "地栖土白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "southern Africa (South Africa)",
+    "es": "África austral (Sudáfrica)",
+    "zh": "非洲南部南非"
+   },
+   "latin": "Odontotermes tragardhi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-tragardhi/",
+   "rank": "species",
+   "slug": "odontotermes-tragardhi",
+   "zh": "特雷高土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1902",
+   "distribution": {
+    "en": "southern Africa, South Africa, Botswana, Ethiopia, Kenya, Tanzania, Uganda, Zimbabwe",
+    "es": "África austral, Sudáfrica, Botsuana, Etiopía, Kenia, Tanzania, Uganda, Zimbabue",
+    "zh": "非洲南部南非、博茨瓦纳、埃塞俄比亚、肯尼亚、坦桑尼亚、乌干达、津巴布韦"
+   },
+   "latin": "Odontotermes transvaalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-transvaalensis/",
+   "rank": "species",
+   "slug": "odontotermes-transvaalensis",
+   "zh": "德兰士瓦土白蚁"
+  },
+  {
+   "authorship": "Bose, 1975",
+   "distribution": {
+    "en": "South Asia (India)",
+    "es": "Asia meridional (India)",
+    "zh": "南亚印度"
+   },
+   "latin": "Odontotermes vaishno",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-vaishno/",
+   "rank": "species",
+   "slug": "odontotermes-vaishno",
+   "zh": "瓦伊什诺土白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Old World tropics, West Africa, East Africa, southern Africa, Angola, Namibia, South Africa, Eswatini, Zimbabwe",
+    "es": "trópicos del Viejo Mundo, África occidental, África oriental, África austral, Angola, Namibia, Sudáfrica, Esuatini, Zimbabue",
+    "zh": "旧热带界西非、东非、非洲南部、安哥拉、纳米比亚、南非、斯威士兰、津巴布韦"
+   },
+   "latin": "Odontotermes vulgaris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-vulgaris/",
+   "rank": "species",
+   "slug": "odontotermes-vulgaris",
+   "zh": "常见土白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1902",
+   "distribution": {
+    "en": "South Asia (India)",
+    "es": "Asia meridional (India)",
+    "zh": "南亚印度"
+   },
+   "latin": "Odontotermes wallonensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-wallonensis/",
+   "rank": "species",
+   "slug": "odontotermes-wallonensis",
+   "zh": "瓦隆土白蚁"
+  },
+  {
+   "authorship": "Li, 1986",
+   "distribution": {
+    "en": "China (Hainan)",
+    "es": "China (Hainan)",
+    "zh": "中国海南"
+   },
+   "latin": "Odontotermes wuzhishanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-wuzhishanensis/",
+   "rank": "species",
+   "slug": "odontotermes-wuzhishanensis",
+   "zh": "五指山土白蚁"
+  },
+  {
+   "authorship": "Thakur, 1981",
+   "distribution": {
+    "en": "South Asia (India)",
+    "es": "Asia meridional (India)",
+    "zh": "南亚印度"
+   },
+   "latin": "Odontotermes yadevi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-yadevi/",
+   "rank": "species",
+   "slug": "odontotermes-yadevi",
+   "zh": "亚德维土白蚁"
+  },
+  {
+   "authorship": "Huang & Li, 1988",
+   "distribution": {
+    "en": "China (Fujian)",
+    "es": "China (Fujian)",
+    "zh": "中国福建"
+   },
+   "latin": "Odontotermes yaoi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-yaoi/",
+   "rank": "species",
+   "slug": "odontotermes-yaoi",
+   "zh": "姚氏土白蚁"
+  },
+  {
+   "authorship": "Tsai & Huang, 1981",
+   "distribution": {
+    "en": "Tibet (Medog Yarong 1000m), China",
+    "es": "Tíbet (Medog Yarong 1000m), China",
+    "zh": "西藏（墨脱亚让1000m）、中国"
+   },
+   "latin": "Odontotermes yarangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-yarangensis/",
+   "rank": "species",
+   "slug": "odontotermes-yarangensis",
+   "zh": "亚让土白蚁"
+  },
+  {
+   "authorship": "Tsai & Chen, 1963",
+   "distribution": {
+    "en": "Yunnan, China, Vietnam",
+    "es": "Yunnan, China, Vietnam",
+    "zh": "中国云南、越南"
+   },
+   "latin": "Odontotermes yunnanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-yunnanensis/",
+   "rank": "species",
+   "slug": "odontotermes-yunnanensis",
+   "zh": "云南土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1914",
+   "distribution": {
+    "en": "East Africa, Kenya, Malawi, Mozambique, Tanzania",
+    "es": "África oriental, Kenia, Malaui, Mozambique, Tanzania",
+    "zh": "东非肯尼亚、马拉维、莫桑比克、坦桑尼亚"
+   },
+   "latin": "Odontotermes zambesiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-zambesiensis/",
+   "rank": "species",
+   "slug": "odontotermes-zambesiensis",
+   "zh": "赞比西土白蚁"
+  },
+  {
+   "authorship": "Zhang & Xing, 1992",
+   "distribution": {
+    "en": "China (Shaanxi)",
+    "es": "China (Shaanxi)",
+    "zh": "中国陕西"
+   },
+   "latin": "Odontotermes ziyangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-ziyangensis/",
+   "rank": "species",
+   "slug": "odontotermes-ziyangensis",
+   "zh": "资阳土白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1924",
+   "distribution": {
+    "en": "southern Africa (South Africa)",
+    "es": "África austral (Sudáfrica)",
+    "zh": "非洲南部南非"
+   },
+   "latin": "Odontotermes zulunatalensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-zulunatalensis/",
+   "rank": "species",
+   "slug": "odontotermes-zulunatalensis",
+   "zh": "祖鲁纳塔尔土白蚁"
+  },
+  {
+   "authorship": "Li & Ping, 1982",
+   "distribution": {
+    "en": "China (Guizhou)",
+    "es": "China (Guizhou)",
+    "zh": "中国贵州"
+   },
+   "latin": "Odontotermes zunyiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-zunyiensis/",
+   "rank": "species",
+   "slug": "odontotermes-zunyiensis",
+   "zh": "遵义土白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/odontotermes/",
+ "slug": "odontotermes",
+ "version": "2026.11.21",
+ "zh": "土白蚁属"
+}

@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/apilitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "apilitermes",
+   "latin": "Apilitermes",
+   "zh": "无毛白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Apilitermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1899",
+   "distribution": {
+    "en": "Old World tropics, Congo, Nigeria",
+    "es": "trópicos del Viejo Mundo, Congo, Nigeria",
+    "zh": "旧热带界、刚果、尼日利亚"
+   },
+   "latin": "Apilitermes longiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/apilitermes-longiceps/",
+   "rank": "species",
+   "slug": "apilitermes-longiceps",
+   "zh": "长头无毛白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/apilitermes/",
+ "slug": "apilitermes",
+ "version": "2026.11.21",
+ "zh": "无毛白蚁属"
+}

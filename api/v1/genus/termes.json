@@ -1,0 +1,388 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/termes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "termes",
+   "latin": "Termes",
+   "zh": "白蚁属"
+  },
+  "subfamily": {
+   "id": "termitinae",
+   "latin": "Termitinae",
+   "zh": "白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 27,
+  "subspecies": 0
+ },
+ "latin": "Termes",
+ "members": [
+  {
+   "authorship": "Seabra, 1919",
+   "distribution": {
+    "en": "São Tomé and Príncipe",
+    "es": "Santo Tomé y Príncipe",
+    "zh": "圣多美和普林西比"
+   },
+   "latin": "Termes amaralii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-amaralii/",
+   "rank": "species",
+   "slug": "termes-amaralii",
+   "zh": "阿马拉利白蚁"
+  },
+  {
+   "authorship": "Fontaine, 2026",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Termes atlanticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-atlanticus/",
+   "rank": "species",
+   "slug": "termes-atlanticus",
+   "zh": "大西洋白蚁"
+  },
+  {
+   "authorship": "Bandeira & Cancello, 1992",
+   "distribution": {
+    "en": "Brazil, Colombia, Ecuador, French Guiana, Peru, Venezuela",
+    "es": "Brasil, Colombia, Ecuador, Guayana Francesa, Perú, Venezuela",
+    "zh": "巴西、哥伦比亚、厄瓜多尔、法属圭亚那、秘鲁、委内瑞拉"
+   },
+   "latin": "Termes ayri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-ayri/",
+   "rank": "species",
+   "slug": "termes-ayri",
+   "zh": "艾尔白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1900",
+   "distribution": {
+    "en": "Old World tropics, Cameroon, Nigeria, Democratic Republic of the Congo, Gabon, Guinea, Côte d'Ivoire, Sudan",
+    "es": "trópicos del Viejo Mundo, Camerún, Nigeria, República Democrática del Congo, Gabón, Guinea, Costa de Marfil, Sudán",
+    "zh": "旧热带界、喀麦隆、尼日利亚、刚果民主共和国、加蓬、几内亚、科特迪瓦、苏丹"
+   },
+   "latin": "Termes baculi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-baculi/",
+   "rank": "species",
+   "slug": "termes-baculi",
+   "zh": "巴舍尔白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1909",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Termes baculiformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-baculiformis/",
+   "rank": "species",
+   "slug": "termes-baculiformis",
+   "zh": "似巴舍尔白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "French Guiana, Brazil, Paraguay, Bolivia, Argentina, Peru",
+    "es": "Guayana Francesa, Brasil, Paraguay, Bolivia, Argentina, Perú",
+    "zh": "法属圭亚那、巴西、巴拉圭、玻利维亚、阿根廷、秘鲁"
+   },
+   "latin": "Termes bolivianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-bolivianus/",
+   "rank": "species",
+   "slug": "termes-bolivianus",
+   "zh": "玻利维亚白蚁"
+  },
+  {
+   "authorship": "Coaton & Sheasby, 1978",
+   "distribution": {
+    "en": "Zambia, Zimbabwe",
+    "es": "Zambia, Zimbabue",
+    "zh": "赞比亚、津巴布韦"
+   },
+   "latin": "Termes boultoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-boultoni/",
+   "rank": "species",
+   "slug": "termes-boultoni",
+   "zh": "博尔顿白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Termes brevicornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-brevicornis/",
+   "rank": "species",
+   "slug": "termes-brevicornis",
+   "zh": "短角白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Termes capensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-capensis/",
+   "rank": "species",
+   "slug": "termes-capensis",
+   "zh": "好望角白蚁"
+  },
+  {
+   "authorship": "Fontaine & Roisin, 2026",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Termes chocoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-chocoensis/",
+   "rank": "species",
+   "slug": "termes-chocoensis",
+   "zh": "乔科白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Singapore, Thailand, Vietnam",
+    "es": "Indonesia, Malasia, Singapur, Tailandia, Vietnam",
+    "zh": "印度尼西亚、马来西亚、新加坡、泰国、越南"
+   },
+   "latin": "Termes comis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-comis/",
+   "rank": "species",
+   "slug": "termes-comis",
+   "zh": "友好白蚁"
+  },
+  {
+   "authorship": "Linnaeus, 1758",
+   "distribution": {
+    "en": "Neotropics, Brazil, Colombia, French Guiana, etc., northern South America, Bolivia, Ecuador, Paraguay, Peru, Trinidad and Tobago, Venezuela",
+    "es": "Neotrópico, Brasil, Colombia, Guayana Francesa, etc, norte de Sudamérica, Bolivia, Ecuador, Paraguay, Perú, Trinidad y Tobago, Venezuela",
+    "zh": "新热带界、巴西、哥伦比亚、法属圭亚那等南美北部、玻利维亚、厄瓜多尔、巴拉圭、秘鲁、特立尼达和多巴哥、委内瑞拉"
+   },
+   "latin": "Termes fatalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-fatalis/",
+   "rank": "species",
+   "slug": "termes-fatalis",
+   "zh": "祸根白蚁"
+  },
+  {
+   "authorship": "Banks, 1918",
+   "distribution": {
+    "en": "Neotropics, Central America and the Caribbean, widely distributed in northern South America, Belize, Bolivia, Brazil, Cayman Islands, Colombia, Costa Rica, Cuba, Dominican Republic, Grenada, Guadeloupe (France), Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique (France), Mexico, Montserrat, Netherlands Antilles, Nicaragua, Panama, Puerto Rico, Saint Kitts and Nevis, Anguilla, Saint Lucia, Trinidad and Tobago, Venezuela, U.S. Virgin Islands, introduced: Bahamas",
+    "es": "Neotrópico, Centroamérica y el Caribe, ampliamente distribuida en el norte de Sudamérica, Belice, Bolivia, Brasil, Islas Caimán, Colombia, Costa Rica, Cuba, República Dominicana, Granada, Guadalupe (Francia), Guatemala, Guyana, Haití, Honduras, Jamaica, Martinica (Francia), México, Montserrat, Antillas Neerlandesas, Nicaragua, Panamá, Puerto Rico, San Cristóbal y Nieves, Anguila, Santa Lucía, Trinidad y Tobago, Venezuela, Islas Vírgenes de los Estados Unidos, introducido: Bahamas",
+    "zh": "新热带界、中美洲及加勒比、南美北部广泛分布、伯利兹、玻利维亚、巴西、开曼群岛、哥伦比亚、哥斯达黎加、古巴、多米尼加共和国、格林纳达、瓜德罗普（法）、危地马拉、圭亚那、海地、洪都拉斯、牙买加、马提尼克（法）、墨西哥、蒙特塞拉特、荷属安的列斯、尼加拉瓜、巴拿马、波多黎各、圣基茨和尼维斯、安圭拉、圣卢西亚、特立尼达和多巴哥、委内瑞拉、美属维尔京群岛、引入：巴哈马"
+   },
+   "latin": "Termes hispaniolae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-hispaniolae/",
+   "rank": "species",
+   "slug": "termes-hispaniolae",
+   "zh": "伊斯帕尼奥拉白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1900",
+   "distribution": {
+    "en": "Old World tropics, Democratic Republic of the Congo, Senegal, Cameroon, Gabon, Ghana, Guinea, Côte d'Ivoire, Kenya, Nigeria, Uganda",
+    "es": "trópicos del Viejo Mundo, República Democrática del Congo, Senegal, Camerún, Gabón, Ghana, Guinea, Costa de Marfil, Kenia, Nigeria, Uganda",
+    "zh": "旧热带界、刚果民主共和国、塞内加尔、喀麦隆、加蓬、加纳、几内亚、科特迪瓦、肯尼亚、尼日利亚、乌干达"
+   },
+   "latin": "Termes hospes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-hospes/",
+   "rank": "species",
+   "slug": "termes-hospes",
+   "zh": "宿主白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Guangdong, China, Huayang, Thailand",
+    "es": "Guangdong, China, Huayang, Tailandia",
+    "zh": "中国广东、华阳、泰国"
+   },
+   "latin": "Termes huayangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-huayangensis/",
+   "rank": "species",
+   "slug": "termes-huayangensis",
+   "zh": "怀阳白蚁"
+  },
+  {
+   "authorship": "Fontaine et al., 2025",
+   "distribution": {
+    "en": "French Guiana",
+    "es": "Guayana Francesa",
+    "zh": "法属圭亚那"
+   },
+   "latin": "Termes incognitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-incognitus/",
+   "rank": "species",
+   "slug": "termes-incognitus",
+   "zh": "隐秘白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Vietnam",
+    "es": "Indonesia, Malasia, Vietnam",
+    "zh": "印度尼西亚、马来西亚、越南"
+   },
+   "latin": "Termes laticornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-laticornis/",
+   "rank": "species",
+   "slug": "termes-laticornis",
+   "zh": "宽角白蚁"
+  },
+  {
+   "authorship": "Morimoto, 1973",
+   "distribution": {
+    "en": "Thailand",
+    "es": "Tailandia",
+    "zh": "泰国"
+   },
+   "latin": "Termes major",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-major/",
+   "rank": "species",
+   "slug": "termes-major",
+   "zh": "较大白蚁"
+  },
+  {
+   "authorship": "Snyder, 1934",
+   "distribution": {
+    "en": "Yunnan (Jinghong500 m); Myanmar, China",
+    "es": "Yunnan (Jinghong500 m); Myanmar, China",
+    "zh": "云南（景洪500 m）；缅甸、中国"
+   },
+   "latin": "Termes marjoriae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-marjoriae/",
+   "rank": "species",
+   "slug": "termes-marjoriae",
+   "zh": "钳白蚁"
+  },
+  {
+   "authorship": "Emerson, 1949",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Guyana, Trinidad and Tobago, Venezuela, Peru",
+    "es": "Brasil, Colombia, Guayana Francesa, Guyana, Trinidad y Tobago, Venezuela, Perú",
+    "zh": "巴西、哥伦比亚、法属圭亚那、圭亚那、特立尼达和多巴哥、委内瑞拉、秘鲁"
+   },
+   "latin": "Termes medioculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-medioculatus/",
+   "rank": "species",
+   "slug": "termes-medioculatus",
+   "zh": "中推白蚁"
+  },
+  {
+   "authorship": "Harris, 1960",
+   "distribution": {
+    "en": "Central America, Mexico, Belize, Cayman Islands",
+    "es": "Centroamérica, México, Belice, Islas Caimán",
+    "zh": "中美洲、墨西哥、伯利兹、开曼群岛"
+   },
+   "latin": "Termes melindae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-melindae/",
+   "rank": "species",
+   "slug": "termes-melindae",
+   "zh": "梅林达白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Argentina, Paraguay",
+    "es": "Brasil, Argentina, Paraguay",
+    "zh": "巴西、阿根廷、巴拉圭"
+   },
+   "latin": "Termes nigritus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-nigritus/",
+   "rank": "species",
+   "slug": "termes-nigritus",
+   "zh": "黑色白蚁"
+  },
+  {
+   "authorship": "Snyder, 1923",
+   "distribution": {
+    "en": "Colombia, Panama, Ecuador, Costa Rica, Guatemala, Mexico, Nicaragua, Trinidad and Tobago, Venezuela, United States Virgin Islands",
+    "es": "Colombia, Panamá, Ecuador, Costa Rica, Guatemala, México, Nicaragua, Trinidad y Tobago, Venezuela, Islas Vírgenes de los Estados Unidos",
+    "zh": "哥伦比亚、巴拿马、厄瓜多尔、哥斯达黎加、危地马拉、墨西哥、尼加拉瓜、特立尼达和多巴哥、委内瑞拉、美属维尔京群岛"
+   },
+   "latin": "Termes panamaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-panamaensis/",
+   "rank": "species",
+   "slug": "termes-panamaensis",
+   "zh": "巴拿马白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1914",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Thailand",
+    "es": "Indonesia, Malasia, Tailandia",
+    "zh": "印度尼西亚、马来西亚、泰国"
+   },
+   "latin": "Termes propinquus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-propinquus/",
+   "rank": "species",
+   "slug": "termes-propinquus",
+   "zh": "邻近白蚁"
+  },
+  {
+   "authorship": "Jhering, 1887",
+   "distribution": {
+    "en": "Argentina, Brazil, Paraguay, Uruguay",
+    "es": "Argentina, Brasil, Paraguay, Uruguay",
+    "zh": "阿根廷、巴西、巴拉圭、乌拉圭"
+   },
+   "latin": "Termes riograndensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-riograndensis/",
+   "rank": "species",
+   "slug": "termes-riograndensis",
+   "zh": "里奥格兰德白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Southeast Asia, Thailand, Malaysia, Indonesia, Singapore",
+    "es": "Sudeste asiático, Tailandia, Malasia, Indonesia, Singapur",
+    "zh": "东南亚、泰国、马来西亚、印度尼西亚、新加坡"
+   },
+   "latin": "Termes rostratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-rostratus/",
+   "rank": "species",
+   "slug": "termes-rostratus",
+   "zh": "尖鼻白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "Ghana",
+    "es": "Ghana",
+    "zh": "加纳"
+   },
+   "latin": "Termes splendens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/termes-splendens/",
+   "rank": "species",
+   "slug": "termes-splendens",
+   "zh": "明亮白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/termes/",
+ "slug": "termes",
+ "version": "2026.11.21",
+ "zh": "白蚁属"
+}

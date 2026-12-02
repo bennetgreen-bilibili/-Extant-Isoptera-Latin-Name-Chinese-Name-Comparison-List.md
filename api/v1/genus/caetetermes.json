@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/caetetermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "caetetermes",
+   "latin": "Caetetermes",
+   "zh": "林白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Caetetermes",
+ "members": [
+  {
+   "authorship": "Scheffrahn, 2022",
+   "distribution": {
+    "en": "South America, French Guiana",
+    "es": "Sudamérica, Guayana Francesa",
+    "zh": "南美洲、法属圭亚那"
+   },
+   "latin": "Caetetermes fontesi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/caetetermes-fontesi/",
+   "rank": "species",
+   "slug": "caetetermes-fontesi",
+   "zh": "丰特斯林白蚁"
+  },
+  {
+   "authorship": "Fontes, 1981",
+   "distribution": {
+    "en": "South America, Brazil, Colombia, French Guiana, Ecuador, Guyana",
+    "es": "Sudamérica, Brasil, Colombia, Guayana Francesa, Ecuador, Guyana",
+    "zh": "南美洲、巴西、哥伦比亚、法属圭亚那、厄瓜多尔、圭亚那"
+   },
+   "latin": "Caetetermes taquarussu",
+   "pageUrl": "https://termite-extant-isoptera.org/species/caetetermes-taquarussu/",
+   "rank": "species",
+   "slug": "caetetermes-taquarussu",
+   "zh": "塔夸拉林白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/caetetermes/",
+ "slug": "caetetermes",
+ "version": "2026.11.21",
+ "zh": "林白蚁属"
+}

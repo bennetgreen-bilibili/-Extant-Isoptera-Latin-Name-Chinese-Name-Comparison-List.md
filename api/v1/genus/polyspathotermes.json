@@ -1,0 +1,141 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/polyspathotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "polyspathotermes",
+   "latin": "Polyspathotermes",
+   "zh": "多铲白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 8,
+  "subspecies": 0
+ },
+ "latin": "Polyspathotermes",
+ "members": [
+  {
+   "authorship": "Bouillon & Vincke, 1971",
+   "distribution": {
+    "en": "Rwanda",
+    "es": "Ruanda",
+    "zh": "卢旺达"
+   },
+   "latin": "Polyspathotermes bugeserae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/polyspathotermes-bugeserae/",
+   "rank": "species",
+   "slug": "polyspathotermes-bugeserae",
+   "zh": "布盖塞拉多铲白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "Congo, Democratic Republic of the Congo, Kenya, Malawi, Rwanda, Tanzania, Uganda, Zambia",
+    "es": "Congo, República Democrática del Congo, Kenia, Malaui, Ruanda, Tanzania, Uganda, Zambia",
+    "zh": "刚果、刚果民主共和国、肯尼亚、马拉维、卢旺达、坦桑尼亚、乌干达、赞比亚"
+   },
+   "latin": "Polyspathotermes inclitus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/polyspathotermes-inclitus/",
+   "rank": "species",
+   "slug": "polyspathotermes-inclitus",
+   "zh": "显赫多铲白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Angola, Congo, Democratic Republic of the Congo",
+    "es": "Angola, Congo, República Democrática del Congo",
+    "zh": "安哥拉、刚果、刚果民主共和国"
+   },
+   "latin": "Polyspathotermes intercalatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/polyspathotermes-intercalatus/",
+   "rank": "species",
+   "slug": "polyspathotermes-intercalatus",
+   "zh": "居间多铲白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1927",
+   "distribution": {
+    "en": "Africa, Katanga, Democratic Republic of the Congo, Zambia",
+    "es": "África, Katanga, República Democrática del Congo, Zambia",
+    "zh": "非洲、刚果民主共和国加丹加、赞比亚"
+   },
+   "latin": "Polyspathotermes katangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/polyspathotermes-katangensis/",
+   "rank": "species",
+   "slug": "polyspathotermes-katangensis",
+   "zh": "加丹加多铲白蚁"
+  },
+  {
+   "authorship": "Williams, 1966",
+   "distribution": {
+    "en": "Malawi, Tanzania, Zambia",
+    "es": "Malaui, Tanzania, Zambia",
+    "zh": "马拉维、坦桑尼亚、赞比亚"
+   },
+   "latin": "Polyspathotermes montanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/polyspathotermes-montanus/",
+   "rank": "species",
+   "slug": "polyspathotermes-montanus",
+   "zh": "高山多铲白蚁"
+  },
+  {
+   "authorship": "Harris, 1958",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Malawi, Tanzania, Zambia",
+    "es": "República Democrática del Congo, Malaui, Tanzania, Zambia",
+    "zh": "刚果民主共和国、马拉维、坦桑尼亚、赞比亚"
+   },
+   "latin": "Polyspathotermes oblectatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/polyspathotermes-oblectatus/",
+   "rank": "species",
+   "slug": "polyspathotermes-oblectatus",
+   "zh": "愉悦多铲白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1911",
+   "distribution": {
+    "en": "Cameroon, Democratic Republic of the Congo, Nigeria, Tanzania",
+    "es": "Camerún, República Democrática del Congo, Nigeria, Tanzania",
+    "zh": "喀麦隆、刚果民主共和国、尼日利亚、坦桑尼亚"
+   },
+   "latin": "Polyspathotermes sulcifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/polyspathotermes-sulcifrons/",
+   "rank": "species",
+   "slug": "polyspathotermes-sulcifrons",
+   "zh": "沟额多铲白蚁"
+  },
+  {
+   "authorship": "Williams, 1954",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Guinea, Kenya, Malawi, Tanzania",
+    "es": "República Democrática del Congo, Guinea, Kenia, Malaui, Tanzania",
+    "zh": "刚果民主共和国、几内亚、肯尼亚、马拉维、坦桑尼亚"
+   },
+   "latin": "Polyspathotermes umbratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/polyspathotermes-umbratus/",
+   "rank": "species",
+   "slug": "polyspathotermes-umbratus",
+   "zh": "荫生多铲白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/polyspathotermes/",
+ "slug": "polyspathotermes",
+ "version": "2026.11.21",
+ "zh": "多铲白蚁属"
+}

@@ -1,0 +1,803 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/coptotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "heterotermitidae",
+   "latin": "Heterotermitidae",
+   "zh": "异白蚁科"
+  },
+  "genus": {
+   "id": "coptotermes",
+   "latin": "Coptotermes",
+   "zh": "乳白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 58,
+  "subspecies": 2
+ },
+ "latin": "Coptotermes",
+ "members": [
+  {
+   "authorship": "Froggatt, 1898",
+   "latin": "Coptotermes acinaciformis acinaciformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-acinaciformis-acinaciformis/",
+   "rank": "subspecies",
+   "slug": "coptotermes-acinaciformis-acinaciformis",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Wasmann, 1900",
+   "latin": "Coptotermes acinaciformis raffrayi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-acinaciformis-raffrayi/",
+   "rank": "subspecies",
+   "slug": "coptotermes-acinaciformis-raffrayi",
+   "zh": "拉夫雷亚种"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "Australia, introduced: New Zealand",
+    "es": "Australia, introducido: Nueva Zelanda",
+    "zh": "澳大利亚、引入：新西兰"
+   },
+   "latin": "Coptotermes acinaciformis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-acinaciformis/",
+   "rank": "species",
+   "slug": "coptotermes-acinaciformis",
+   "zh": "短刀乳白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Tanzania, Mozambique, Democratic Republic of the Congo, Ethiopia, Kenya, Malawi, Somalia, South Africa, Zambia, Zimbabwe",
+    "es": "Tanzania, Mozambique, República Democrática del Congo, Etiopía, Kenia, Malaui, Somalia, Sudáfrica, Zambia, Zimbabue",
+    "zh": "坦桑尼亚、莫桑比克、刚果民主共和国、埃塞俄比亚、肯尼亚、马拉维、索马里、南非、赞比亚、津巴布韦"
+   },
+   "latin": "Coptotermes amanii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-amanii/",
+   "rank": "species",
+   "slug": "coptotermes-amanii",
+   "zh": "阿马尼乳白蚁"
+  },
+  {
+   "authorship": "Kemner, 1931",
+   "distribution": {
+    "en": "Maluku Islands, Indonesia",
+    "es": "Islas Molucas, Indonesia",
+    "zh": "印尼马鲁古群岛"
+   },
+   "latin": "Coptotermes amboinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-amboinensis/",
+   "rank": "species",
+   "slug": "coptotermes-amboinensis",
+   "zh": "安汶乳白蚁"
+  },
+  {
+   "authorship": "Xia & He, 1986",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Coptotermes bannaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-bannaensis/",
+   "rank": "species",
+   "slug": "coptotermes-bannaensis",
+   "zh": "版纳乳白蚁"
+  },
+  {
+   "authorship": "Mathur & Chhotani, 1969",
+   "distribution": {
+    "en": "southern India",
+    "es": "India meridional",
+    "zh": "印度南部"
+   },
+   "latin": "Coptotermes beckeri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-beckeri/",
+   "rank": "species",
+   "slug": "coptotermes-beckeri",
+   "zh": "贝克乳白蚁"
+  },
+  {
+   "authorship": "Krishna, 1956",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Coptotermes bentongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-bentongensis/",
+   "rank": "species",
+   "slug": "coptotermes-bentongensis",
+   "zh": "文冬乳白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Java, Indonesia",
+    "es": "Java, Indonesia",
+    "zh": "印尼爪哇"
+   },
+   "latin": "Coptotermes boetonensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-boetonensis/",
+   "rank": "species",
+   "slug": "coptotermes-boetonensis",
+   "zh": "博顿乳白蚁"
+  },
+  {
+   "authorship": "Gay, 1955",
+   "distribution": {
+    "en": "western Australia",
+    "es": "Australia occidental",
+    "zh": "澳大利亚西部"
+   },
+   "latin": "Coptotermes brunneus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-brunneus/",
+   "rank": "species",
+   "slug": "coptotermes-brunneus",
+   "zh": "深棕乳白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "southern India, Sri Lanka, China",
+    "es": "India meridional, Sri Lanka, China",
+    "zh": "印度南部、斯里兰卡、中国"
+   },
+   "latin": "Coptotermes ceylonicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-ceylonicus/",
+   "rank": "species",
+   "slug": "coptotermes-ceylonicus",
+   "zh": "锡兰乳白蚁"
+  },
+  {
+   "authorship": "Huang & Li, 1985",
+   "distribution": {
+    "en": "Anhui, China",
+    "es": "Anhui, China",
+    "zh": "中国安徽"
+   },
+   "latin": "Coptotermes chaoxianensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-chaoxianensis/",
+   "rank": "species",
+   "slug": "coptotermes-chaoxianensis",
+   "zh": "巢县乳白蚁"
+  },
+  {
+   "authorship": "Lee, Evans, Cameron, Ho, Namyatova & Lo, 2017",
+   "distribution": {
+    "en": "southeastern Queensland, Australia",
+    "es": "Queensland sudoriental, Australia",
+    "zh": "澳大利亚昆士兰东南部"
+   },
+   "latin": "Coptotermes cooloola",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-cooloola/",
+   "rank": "species",
+   "slug": "coptotermes-cooloola",
+   "zh": "库鲁拉乳白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "Southeast Asia, Malaysia, Thailand, Indonesia, Myanmar, Singapore, Vietnam; introduced: China, Philippines, South Africa",
+    "es": "Sudeste asiático, Malasia, Tailandia, Indonesia, Myanmar, Singapur, Vietnam; introducido: China, Filipinas, Sudáfrica",
+    "zh": "东南亚、马来西亚、泰国、印度尼西亚、缅甸、新加坡、越南；引入：中国、菲律宾、南非"
+   },
+   "latin": "Coptotermes curvignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-curvignathus/",
+   "rank": "species",
+   "slug": "coptotermes-curvignathus",
+   "zh": "曲颚乳白蚁"
+  },
+  {
+   "authorship": "Zhu, Li & Ma, 1984",
+   "distribution": {
+    "en": "China (Guangdong)",
+    "es": "China (Cantón)",
+    "zh": "中国广东"
+   },
+   "latin": "Coptotermes cyclocoryphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-cyclocoryphus/",
+   "rank": "species",
+   "slug": "coptotermes-cyclocoryphus",
+   "zh": "圆头乳白蚁"
+  },
+  {
+   "authorship": "Xia & He, 1986",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Coptotermes dimorphus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-dimorphus/",
+   "rank": "species",
+   "slug": "coptotermes-dimorphus",
+   "zh": "二型乳白蚁"
+  },
+  {
+   "authorship": "Oshima, 1914",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Coptotermes dobonicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-dobonicus/",
+   "rank": "species",
+   "slug": "coptotermes-dobonicus",
+   "zh": "多波乳白蚁"
+  },
+  {
+   "authorship": "Hill, 1942",
+   "distribution": {
+    "en": "Queensland, Australia",
+    "es": "Queensland, Australia",
+    "zh": "澳大利亚昆士兰"
+   },
+   "latin": "Coptotermes dreghorni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-dreghorni/",
+   "rank": "species",
+   "slug": "coptotermes-dreghorni",
+   "zh": "雷德霍恩乳白蚁"
+  },
+  {
+   "authorship": "Desneux, 1905",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Papua New Guinea",
+    "es": "Indonesia, Malasia, Papúa Nueva Guinea",
+    "zh": "印度尼西亚、马来西亚、巴布亚新几内亚"
+   },
+   "latin": "Coptotermes elisae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-elisae/",
+   "rank": "species",
+   "slug": "coptotermes-elisae",
+   "zh": "瑞明乳白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1953",
+   "distribution": {
+    "en": "India, China, Sri Lanka",
+    "es": "India, China, Sri Lanka",
+    "zh": "印度、中国、斯里兰卡"
+   },
+   "latin": "Coptotermes emersoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-emersoni/",
+   "rank": "species",
+   "slug": "coptotermes-emersoni",
+   "zh": "埃默森乳白蚁"
+  },
+  {
+   "authorship": "Shiraki, 1909",
+   "distribution": {
+    "en": "southern China and Taiwan, native, widely distributed in the tropics and subtropics through the timber trade",
+    "es": "China meridional y Taiwán, nativa, ampliamente distribuida en los trópicos y subtrópicos a través del comercio de madera",
+    "zh": "中国南部及台湾、原产、随木材广布热带亚热带"
+   },
+   "latin": "Coptotermes formosanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-formosanus/",
+   "rank": "species",
+   "slug": "coptotermes-formosanus",
+   "zh": "台湾乳白蚁"
+  },
+  {
+   "authorship": "Hill, 1932",
+   "distribution": {
+    "en": "Australia; introduced: New Zealand",
+    "es": "Australia; introducido: Nueva Zelanda",
+    "zh": "澳大利亚；引入：新西兰"
+   },
+   "latin": "Coptotermes frenchi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-frenchi/",
+   "rank": "species",
+   "slug": "coptotermes-frenchi",
+   "zh": "弗伦奇乳白蚁"
+  },
+  {
+   "authorship": "Walker, 1853",
+   "distribution": {
+    "en": "Australia",
+    "es": "Australia",
+    "zh": "澳大利亚"
+   },
+   "latin": "Coptotermes fumipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-fumipennis/",
+   "rank": "species",
+   "slug": "coptotermes-fumipennis",
+   "zh": "烟翅乳白蚁"
+  },
+  {
+   "authorship": "Bourguignon & Roisin, 2011",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Coptotermes gambrinus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-gambrinus/",
+   "rank": "species",
+   "slug": "coptotermes-gambrinus",
+   "zh": "甘布里努斯乳白蚁"
+  },
+  {
+   "authorship": "Roonwal & Krishna, 1955",
+   "distribution": {
+    "en": "Sri Lanka, Nicobar Islands (India)",
+    "es": "Sri Lanka, islas Nicobar (India)",
+    "zh": "斯里兰卡、尼科巴群岛（印度）"
+   },
+   "latin": "Coptotermes gaurii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-gaurii/",
+   "rank": "species",
+   "slug": "coptotermes-gaurii",
+   "zh": "高瑞乳白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1896",
+   "distribution": {
+    "en": "Southeast Asia (Indonesia, Malaysia, native to the Philippines), Bangladesh, Bhutan, Cambodia, Timor-Leste, Myanmar, Nepal, Oman, Pakistan, Singapore, Sri Lanka, Thailand, Vietnam; widespread in the tropics, introduced to Antigua and Barbuda, Australia, Bahamas, Barbados, Brazil, Cayman Islands, China, Comoros, Cuba, Egypt, Grenada, Guam (United States), Haiti, Hawaii (United States), India, Jamaica, Madagascar, Mauritius, Mexico, Micronesia, Montserrat, New Caledonia (France), Northern Mariana Islands, Paraguay, French Polynesia, Puerto Rico, Réunion (France), Saint Kitts and Nevis and Anguilla, Saint Lucia, Taiwan, Turks and Caicos Islands, United Arab Emirates, United States, British Virgin Islands",
+    "es": "Sudeste asiático (Indonesia, Malasia, nativa de Filipinas), Bangladés, Bután, Camboya, Timor Oriental, Myanmar, Nepal, Omán, Pakistán, Singapur, Sri Lanka, Tailandia, Vietnam; widespread in the tropics, introducido en Antigua y Barbuda, Australia, Bahamas, Barbados, Brasil, Islas Caimán, China, Comoras, Cuba, Egipto, Granada, Guam (Estados Unidos), Haití, Hawái (Estados Unidos), India, Jamaica, Madagascar, Mauricio, México, Micronesia, Montserrat, Nueva Caledonia (Francia), Islas Marianas del Norte, Paraguay, Polinesia Francesa, Puerto Rico, Reunión (Francia), San Cristóbal y Nieves y Anguila, Santa Lucía, Taiwán, Islas Turcas y Caicos, Emiratos Árabes Unidos, Estados Unidos, Islas Vírgenes Británicas",
+    "zh": "东南亚（印度尼西亚、马来西亚、菲律宾原产）、孟加拉国、不丹、柬埔寨、东帝汶、缅甸、尼泊尔、阿曼、巴基斯坦、新加坡、斯里兰卡、泰国、越南；热带区广布，引入安提瓜和巴布达、澳大利亚、巴哈马、巴巴多斯、巴西、开曼群岛、中国、科摩罗、古巴、埃及、格林纳达、关岛（美国）、海地、夏威夷（美国）、印度、牙买加、马达加斯加、毛里求斯、墨西哥、密克罗尼西亚、蒙特塞拉特、新喀里多尼亚（法国）、北马里亚纳群岛、巴拉圭、法属波利尼西亚、波多黎各、留尼汪（法国）、圣基茨和尼维斯及安圭拉、圣卢西亚、台湾、特克斯和凯科斯群岛、阿拉伯联合酋长国、美国、英属维尔京群岛"
+   },
+   "latin": "Coptotermes gestroi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-gestroi/",
+   "rank": "species",
+   "slug": "coptotermes-gestroi",
+   "zh": "格斯特乳白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Solomon Islands, Papua New Guinea, Indonesia",
+    "es": "Islas Salomón, Papúa Nueva Guinea, Indonesia",
+    "zh": "所罗门群岛、巴布亚新几内亚、印度尼西亚"
+   },
+   "latin": "Coptotermes grandiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-grandiceps/",
+   "rank": "species",
+   "slug": "coptotermes-grandiceps",
+   "zh": "庞头乳白蚁"
+  },
+  {
+   "authorship": "Li & Huang, 1985",
+   "distribution": {
+    "en": "China (Fujian)",
+    "es": "China (Fujian)",
+    "zh": "中国福建"
+   },
+   "latin": "Coptotermes grandis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-grandis/",
+   "rank": "species",
+   "slug": "coptotermes-grandis",
+   "zh": "大头乳白蚁"
+  },
+  {
+   "authorship": "Ping, 1985",
+   "distribution": {
+    "en": "China (Guangdong)",
+    "es": "China (Cantón)",
+    "zh": "中国广东"
+   },
+   "latin": "Coptotermes guangdongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-guangdongensis/",
+   "rank": "species",
+   "slug": "coptotermes-guangdongensis",
+   "zh": "广东乳白蚁"
+  },
+  {
+   "authorship": "Li & Huang, 1986",
+   "distribution": {
+    "en": "China (Fujian)",
+    "es": "China (Fujian)",
+    "zh": "中国福建"
+   },
+   "latin": "Coptotermes gulangyuensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-gulangyuensis/",
+   "rank": "species",
+   "slug": "coptotermes-gulangyuensis",
+   "zh": "鼓浪屿乳白蚁"
+  },
+  {
+   "authorship": "Li & Tsai, 1985",
+   "distribution": {
+    "en": "China (Hainan)",
+    "es": "China (Hainan)",
+    "zh": "中国海南"
+   },
+   "latin": "Coptotermes hainanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-hainanensis/",
+   "rank": "species",
+   "slug": "coptotermes-hainanensis",
+   "zh": "海南乳白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "West Africa, Ivory Coast, Senegal, Sierra Leone, Burkina Faso, Ghana, Guinea-Bissau, Nigeria, Oman",
+    "es": "África occidental, Costa de Marfil, Senegal, Sierra Leona, Burkina Faso, Ghana, Guinea-Bisáu, Nigeria, Omán",
+    "zh": "西非、科特迪瓦、塞内加尔、塞拉利昂、布基纳法索、加纳、几内亚比绍、尼日利亚、阿曼"
+   },
+   "latin": "Coptotermes intermedius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-intermedius/",
+   "rank": "species",
+   "slug": "coptotermes-intermedius",
+   "zh": "中间乳白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia, Malaysia, Thailand",
+    "es": "Indonesia, Malasia, Tailandia",
+    "zh": "印度尼西亚、马来西亚、泰国"
+   },
+   "latin": "Coptotermes kalshoveni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-kalshoveni/",
+   "rank": "species",
+   "slug": "coptotermes-kalshoveni",
+   "zh": "卡尔斯霍芬乳白蚁"
+  },
+  {
+   "authorship": "Roonwal & Chhotani, 1962",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Coptotermes kishori",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-kishori/",
+   "rank": "species",
+   "slug": "coptotermes-kishori",
+   "zh": "基绍乳白蚁"
+  },
+  {
+   "authorship": "Froggatt, 1898",
+   "distribution": {
+    "en": "eastern Australia",
+    "es": "Australia oriental",
+    "zh": "澳大利亚东部"
+   },
+   "latin": "Coptotermes lacteus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-lacteus/",
+   "rank": "species",
+   "slug": "coptotermes-lacteus",
+   "zh": "乳色乳白蚁"
+  },
+  {
+   "authorship": "Xia & He, 1986",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Coptotermes longignathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-longignathus/",
+   "rank": "species",
+   "slug": "coptotermes-longignathus",
+   "zh": "长颚乳白蚁"
+  },
+  {
+   "authorship": "Li & Huang, 1985",
+   "distribution": {
+    "en": "China (Guangdong)",
+    "es": "China (Cantón)",
+    "zh": "中国广东"
+   },
+   "latin": "Coptotermes longistriatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-longistriatus/",
+   "rank": "species",
+   "slug": "coptotermes-longistriatus",
+   "zh": "长带乳白蚁"
+  },
+  {
+   "authorship": "Rambur, 1842",
+   "distribution": {
+    "en": "Mauritius",
+    "es": "Mauricio",
+    "zh": "毛里求斯"
+   },
+   "latin": "Coptotermes mauricianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-mauricianus/",
+   "rank": "species",
+   "slug": "coptotermes-mauricianus",
+   "zh": "毛里求斯乳白蚁"
+  },
+  {
+   "authorship": "Gao, Lau & He, 1995",
+   "distribution": {
+    "en": "China (Hong Kong)",
+    "es": "China (Hong Kong)",
+    "zh": "中国香港"
+   },
+   "latin": "Coptotermes melanoistriatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-melanoistriatus/",
+   "rank": "species",
+   "slug": "coptotermes-melanoistriatus",
+   "zh": "黑带乳白蚁"
+  },
+  {
+   "authorship": "Oshima, 1914",
+   "distribution": {
+    "en": "Indonesia (Sulawesi)",
+    "es": "Indonesia (Célebes)",
+    "zh": "印尼苏拉威西"
+   },
+   "latin": "Coptotermes menadoae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-menadoae/",
+   "rank": "species",
+   "slug": "coptotermes-menadoae",
+   "zh": "万鸦东乳白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1909",
+   "distribution": {
+    "en": "western Australia",
+    "es": "Australia occidental",
+    "zh": "澳大利亚西部"
+   },
+   "latin": "Coptotermes michaelseni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-michaelseni/",
+   "rank": "species",
+   "slug": "coptotermes-michaelseni",
+   "zh": "米夏埃尔森乳白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia (Sulawesi)",
+    "es": "Indonesia (Célebes)",
+    "zh": "印尼苏拉威西"
+   },
+   "latin": "Coptotermes minutissimus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-minutissimus/",
+   "rank": "species",
+   "slug": "coptotermes-minutissimus",
+   "zh": "最小乳白蚁"
+  },
+  {
+   "authorship": "Tsai & Li, 1985",
+   "distribution": {
+    "en": "China (Yunnan)",
+    "es": "China (Yunnan)",
+    "zh": "中国云南"
+   },
+   "latin": "Coptotermes monosetosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-monosetosus/",
+   "rank": "species",
+   "slug": "coptotermes-monosetosus",
+   "zh": "单毛乳白蚁"
+  },
+  {
+   "authorship": "Lee, Evans, Cameron, Ho, Namyatova & Lo, 2017",
+   "distribution": {
+    "en": "western Australia",
+    "es": "Australia occidental",
+    "zh": "澳大利亚西部"
+   },
+   "latin": "Coptotermes nanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-nanus/",
+   "rank": "species",
+   "slug": "coptotermes-nanus",
+   "zh": "侏儒乳白蚁"
+  },
+  {
+   "authorship": "Ping & Xu, 1986",
+   "distribution": {
+    "en": "China (Guizhou)",
+    "es": "China (Guizhou)",
+    "zh": "中国贵州"
+   },
+   "latin": "Coptotermes ochraceus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-ochraceus/",
+   "rank": "species",
+   "slug": "coptotermes-ochraceus",
+   "zh": "黄赭乳白蚁"
+  },
+  {
+   "authorship": "Light & Davis, 1929",
+   "distribution": {
+    "en": "Indonesia (Sulawesi)",
+    "es": "Indonesia (Célebes)",
+    "zh": "印尼苏拉威西"
+   },
+   "latin": "Coptotermes oshimai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-oshimai/",
+   "rank": "species",
+   "slug": "coptotermes-oshimai",
+   "zh": "大岛乳白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Solomon Islands, Papua New Guinea",
+    "es": "Islas Salomón, Papúa Nueva Guinea",
+    "zh": "所罗门群岛、巴布亚新几内亚"
+   },
+   "latin": "Coptotermes pamuae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-pamuae/",
+   "rank": "species",
+   "slug": "coptotermes-pamuae",
+   "zh": "帕穆亚乳白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Old World tropics",
+    "es": "trópicos del Viejo Mundo",
+    "zh": "旧热带界"
+   },
+   "latin": "Coptotermes paradoxus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-paradoxus/",
+   "rank": "species",
+   "slug": "coptotermes-paradoxus",
+   "zh": "奇异乳白蚁"
+  },
+  {
+   "authorship": "Kemner, 1934",
+   "distribution": {
+    "en": "Indonesia (Sulawesi)",
+    "es": "Indonesia (Célebes)",
+    "zh": "印尼苏拉威西"
+   },
+   "latin": "Coptotermes peregrinator",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-peregrinator/",
+   "rank": "species",
+   "slug": "coptotermes-peregrinator",
+   "zh": "陌生乳白蚁"
+  },
+  {
+   "authorship": "Ahmad, 1965",
+   "distribution": {
+    "en": "Thailand, Nicobar Islands (India)",
+    "es": "Tailandia, islas Nicobar (India)",
+    "zh": "泰国、尼科巴群岛（印度）"
+   },
+   "latin": "Coptotermes premrasmii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-premrasmii/",
+   "rank": "species",
+   "slug": "coptotermes-premrasmii",
+   "zh": "普雷姆阿斯米乳白蚁"
+  },
+  {
+   "authorship": "Hill, 1927",
+   "distribution": {
+    "en": "Papua New Guinea, Palau",
+    "es": "Papúa Nueva Guinea, Palaos",
+    "zh": "巴布亚新几内亚、帕劳"
+   },
+   "latin": "Coptotermes remotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-remotus/",
+   "rank": "species",
+   "slug": "coptotermes-remotus",
+   "zh": "远方乳白蚁"
+  },
+  {
+   "authorship": "Krishna, 1956",
+   "distribution": {
+    "en": "Malaysia, Indonesia",
+    "es": "Malasia, Indonesia",
+    "zh": "马来西亚、印度尼西亚"
+   },
+   "latin": "Coptotermes sepangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-sepangensis/",
+   "rank": "species",
+   "slug": "coptotermes-sepangensis",
+   "zh": "赛庞乳白蚁"
+  },
+  {
+   "authorship": "Xia & He, 1986",
+   "distribution": {
+    "en": "Shanghai, China",
+    "es": "Shanghai, China",
+    "zh": "中国上海"
+   },
+   "latin": "Coptotermes shanghaiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-shanghaiensis/",
+   "rank": "species",
+   "slug": "coptotermes-shanghaiensis",
+   "zh": "上海乳白蚁"
+  },
+  {
+   "authorship": "Harris, 1968",
+   "distribution": {
+    "en": "Old World tropics",
+    "es": "trópicos del Viejo Mundo",
+    "zh": "旧热带界"
+   },
+   "latin": "Coptotermes silvaticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-silvaticus/",
+   "rank": "species",
+   "slug": "coptotermes-silvaticus",
+   "zh": "森林乳白蚁"
+  },
+  {
+   "authorship": "Oshima, 1923",
+   "distribution": {
+    "en": "Sumatra, Indonesia, Malaysia",
+    "es": "Sumatra, Indonesia, Malasia",
+    "zh": "印尼苏门答腊、马来西亚"
+   },
+   "latin": "Coptotermes sinabangensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-sinabangensis/",
+   "rank": "species",
+   "slug": "coptotermes-sinabangensis",
+   "zh": "锡纳邦乳白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "West Africa, Ivory Coast, Nigeria, Senegal, Angola, Burkina Faso, Cameroon, Democratic Republic of the Congo, Ethiopia, Gambia, Ghana, Guinea, Mozambique, São Tomé and Príncipe, Sierra Leone, Somalia, Sudan, Tanzania, Togo, Uganda; introduced: Guadeloupe (France)",
+    "es": "África occidental, Costa de Marfil, Nigeria, Senegal, Angola, Burkina Faso, Camerún, República Democrática del Congo, Etiopía, Gambia, Ghana, Guinea, Mozambique, Santo Tomé y Príncipe, Sierra Leona, Somalia, Sudán, Tanzania, Togo, Uganda; introducido: Guadalupe (Francia)",
+    "zh": "西非、科特迪瓦、尼日利亚、塞内加尔、安哥拉、布基纳法索、喀麦隆、刚果民主共和国、埃塞俄比亚、冈比亚、加纳、几内亚、莫桑比克、圣多美和普林西比、塞拉利昂、索马里、苏丹、坦桑尼亚、多哥、乌干达；引入：瓜德罗普（法国）"
+   },
+   "latin": "Coptotermes sjostedti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-sjostedti/",
+   "rank": "species",
+   "slug": "coptotermes-sjostedti",
+   "zh": "舍斯泰特乳白蚁"
+  },
+  {
+   "authorship": "Linnaeus, 1758",
+   "distribution": {
+    "en": "Neotropics, Central America to northern South America",
+    "es": "Neotrópico, Centroamérica hasta el norte de Sudamérica",
+    "zh": "新热带界、中美洲至南美北部"
+   },
+   "latin": "Coptotermes testaceus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-testaceus/",
+   "rank": "species",
+   "slug": "coptotermes-testaceus",
+   "zh": "厚壳乳白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Sumatra, Indonesia, Malaysia, Singapore",
+    "es": "Sumatra, Indonesia, Malasia, Singapur",
+    "zh": "印度尼西亚苏门答腊、马来西亚、新加坡"
+   },
+   "latin": "Coptotermes travians",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-travians/",
+   "rank": "species",
+   "slug": "coptotermes-travians",
+   "zh": "南亚乳白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1897",
+   "distribution": {
+    "en": "Madagascar, Seychelles (introduced)",
+    "es": "Madagascar, Seychelles (introduced)",
+    "zh": "马达加斯加、塞舌尔（引入）"
+   },
+   "latin": "Coptotermes truncatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-truncatus/",
+   "rank": "species",
+   "slug": "coptotermes-truncatus",
+   "zh": "伤残乳白蚁"
+  },
+  {
+   "authorship": "Tsai & Li, 1985",
+   "distribution": {
+    "en": "China (Guangdong)",
+    "es": "China (Cantón)",
+    "zh": "中国广东"
+   },
+   "latin": "Coptotermes varicapitatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-varicapitatus/",
+   "rank": "species",
+   "slug": "coptotermes-varicapitatus",
+   "zh": "异头乳白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/coptotermes/",
+ "slug": "coptotermes",
+ "version": "2026.11.21",
+ "zh": "乳白蚁属"
+}

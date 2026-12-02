@@ -1,0 +1,206 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/ternicubitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "ternicubitermes",
+   "latin": "Ternicubitermes",
+   "zh": "三方白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 13,
+  "subspecies": 0
+ },
+ "latin": "Ternicubitermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "Gambia, Guinea-Bissau, Senegal",
+    "es": "Gambia, Guinea-Bisáu, Senegal",
+    "zh": "冈比亚、几内亚比绍、塞内加尔"
+   },
+   "latin": "Ternicubitermes bilobatodes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-bilobatodes/",
+   "rank": "species",
+   "slug": "ternicubitermes-bilobatodes",
+   "zh": "双叶三方白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1913",
+   "distribution": {
+    "en": "Zimbabwe",
+    "es": "Zimbabue",
+    "zh": "津巴布韦"
+   },
+   "latin": "Ternicubitermes breviceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-breviceps/",
+   "rank": "species",
+   "slug": "ternicubitermes-breviceps",
+   "zh": "短头三方白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Ternicubitermes duplex",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-duplex/",
+   "rank": "species",
+   "slug": "ternicubitermes-duplex",
+   "zh": "含糊三方白蚁"
+  },
+  {
+   "authorship": "Williams, 1966",
+   "distribution": {
+    "en": "Tanzania",
+    "es": "Tanzania",
+    "zh": "坦桑尼亚"
+   },
+   "latin": "Ternicubitermes falcifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-falcifer/",
+   "rank": "species",
+   "slug": "ternicubitermes-falcifer",
+   "zh": "具镰三方白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1913",
+   "distribution": {
+    "en": "Kenya, Tanzania, Uganda",
+    "es": "Kenia, Tanzania, Uganda",
+    "zh": "肯尼亚、坦桑尼亚、乌干达"
+   },
+   "latin": "Ternicubitermes glebae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-glebae/",
+   "rank": "species",
+   "slug": "ternicubitermes-glebae",
+   "zh": "土块三方白蚁"
+  },
+  {
+   "authorship": "Williams, 1966",
+   "distribution": {
+    "en": "Tanzania",
+    "es": "Tanzania",
+    "zh": "坦桑尼亚"
+   },
+   "latin": "Ternicubitermes latens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-latens/",
+   "rank": "species",
+   "slug": "ternicubitermes-latens",
+   "zh": "隐藏三方白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Ternicubitermes microduplex",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-microduplex/",
+   "rank": "species",
+   "slug": "ternicubitermes-microduplex",
+   "zh": "小双三方白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1913",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Kenya, Malawi, Tanzania, Zambia",
+    "es": "República Democrática del Congo, Kenia, Malaui, Tanzania, Zambia",
+    "zh": "刚果民主共和国、肯尼亚、马拉维、坦桑尼亚、赞比亚"
+   },
+   "latin": "Ternicubitermes muneris",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-muneris/",
+   "rank": "species",
+   "slug": "ternicubitermes-muneris",
+   "zh": "职司三方白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1913",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Malawi, Tanzania, Zambia, Zimbabwe",
+    "es": "República Democrática del Congo, Malaui, Tanzania, Zambia, Zimbabue",
+    "zh": "刚果民主共和国、马拉维、坦桑尼亚、赞比亚、津巴布韦"
+   },
+   "latin": "Ternicubitermes pallidiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-pallidiceps/",
+   "rank": "species",
+   "slug": "ternicubitermes-pallidiceps",
+   "zh": "灰头三方白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1914",
+   "distribution": {
+    "en": "Ghana, Guinea, Côte d'Ivoire, Nigeria",
+    "es": "Ghana, Guinea, Costa de Marfil, Nigeria",
+    "zh": "加纳、几内亚、科特迪瓦、尼日利亚"
+   },
+   "latin": "Ternicubitermes subcrenulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-subcrenulatus/",
+   "rank": "species",
+   "slug": "ternicubitermes-subcrenulatus",
+   "zh": "微齿三方白蚁"
+  },
+  {
+   "authorship": "Fuller, 1925",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Ternicubitermes undulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-undulatus/",
+   "rank": "species",
+   "slug": "ternicubitermes-undulatus",
+   "zh": "波颚三方白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "Republic of the Congo (Brazzaville), Liberia",
+    "es": "República del Congo (Brazavila), Liberia",
+    "zh": "刚果（布）、利比里亚"
+   },
+   "latin": "Ternicubitermes weissi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-weissi/",
+   "rank": "species",
+   "slug": "ternicubitermes-weissi",
+   "zh": "魏斯三方白蚁"
+  },
+  {
+   "authorship": "Ghidini, 1937",
+   "distribution": {
+    "en": "Ethiopia, Kenya, Tanzania",
+    "es": "Etiopía, Kenia, Tanzania",
+    "zh": "埃塞俄比亚、肯尼亚、坦桑尼亚"
+   },
+   "latin": "Ternicubitermes zavattarii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/ternicubitermes-zavattarii/",
+   "rank": "species",
+   "slug": "ternicubitermes-zavattarii",
+   "zh": "扎瓦塔里三方白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/ternicubitermes/",
+ "slug": "ternicubitermes",
+ "version": "2026.11.21",
+ "zh": "三方白蚁属"
+}

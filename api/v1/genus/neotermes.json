@@ -1,0 +1,1622 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/neotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "neotermes",
+   "latin": "Neotermes",
+   "zh": "新白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 121,
+  "subspecies": 2
+ },
+ "latin": "Neotermes",
+ "members": [
+  {
+   "authorship": "Sjöstedt, 1926",
+   "distribution": {
+    "en": "West Africa, Nigeria, Ghana, Ivory Coast, Democratic Republic of the Congo",
+    "es": "África occidental, Nigeria, Ghana, Costa de Marfil, República Democrática del Congo",
+    "zh": "西非、尼日利亚、加纳、科特迪瓦、刚果民主共和国"
+   },
+   "latin": "Neotermes aburiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-aburiensis/",
+   "rank": "species",
+   "slug": "neotermes-aburiensis",
+   "zh": "阿布里新白蚁"
+  },
+  {
+   "authorship": "Mathews, 1977",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Neotermes acceptus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-acceptus/",
+   "rank": "species",
+   "slug": "neotermes-acceptus",
+   "zh": "宜人新白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh",
+    "es": "Bangladés",
+    "zh": "孟加拉国"
+   },
+   "latin": "Neotermes adampurensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-adampurensis/",
+   "rank": "species",
+   "slug": "neotermes-adampurensis",
+   "zh": "阿达姆普尔新白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1902",
+   "distribution": {
+    "en": "Cameroon, Ghana, Nigeria",
+    "es": "Camerún, Ghana, Nigeria",
+    "zh": "喀麦隆、加纳、尼日利亚"
+   },
+   "latin": "Neotermes agilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-agilis/",
+   "rank": "species",
+   "slug": "neotermes-agilis",
+   "zh": "轻快新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "Yunnan (Hekou)",
+    "es": "Yunnan (Hekou)",
+    "zh": "云南（河口）"
+   },
+   "latin": "Neotermes amplilabralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-amplilabralis/",
+   "rank": "species",
+   "slug": "neotermes-amplilabralis",
+   "zh": "宽唇新白蚁"
+  },
+  {
+   "authorship": "Snyder, 1933",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes andamanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-andamanensis/",
+   "rank": "species",
+   "slug": "neotermes-andamanensis",
+   "zh": "安达曼新白蚁"
+  },
+  {
+   "authorship": "Han, 1984",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Neotermes angustigulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-angustigulus/",
+   "rank": "species",
+   "slug": "neotermes-angustigulus",
+   "zh": "细颏新白蚁"
+  },
+  {
+   "authorship": "Snyder, 1959",
+   "distribution": {
+    "en": "Venezuela",
+    "es": "Venezuela",
+    "zh": "委内瑞拉"
+   },
+   "latin": "Neotermes araguaensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-araguaensis/",
+   "rank": "species",
+   "slug": "neotermes-araguaensis",
+   "zh": "阿拉瓜新白蚁"
+  },
+  {
+   "authorship": "Wilkinson, 1959",
+   "distribution": {
+    "en": "Ethiopia, Kenya",
+    "es": "Etiopía, Kenia",
+    "zh": "埃塞俄比亚、肯尼亚"
+   },
+   "latin": "Neotermes aridus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-aridus/",
+   "rank": "species",
+   "slug": "neotermes-aridus",
+   "zh": "干新白蚁"
+  },
+  {
+   "authorship": "Rosen, 1912",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Neotermes arthurimuelleri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-arthurimuelleri/",
+   "rank": "species",
+   "slug": "neotermes-arthurimuelleri",
+   "zh": "阿图尔米勒新白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "Malaysia, Sarawak, Indonesia, Myanmar",
+    "es": "Malasia, Sarawak, Indonesia, Myanmar",
+    "zh": "马来西亚、沙捞越、印度尼西亚、缅甸"
+   },
+   "latin": "Neotermes artocarpi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-artocarpi/",
+   "rank": "species",
+   "slug": "neotermes-artocarpi",
+   "zh": "阿托卡尔佩新白蚁"
+  },
+  {
+   "authorship": "Maiti & Saha, 2000",
+   "distribution": {
+    "en": "India, Assam",
+    "es": "India, Assam",
+    "zh": "印度、阿萨姆"
+   },
+   "latin": "Neotermes assamensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-assamensis/",
+   "rank": "species",
+   "slug": "neotermes-assamensis",
+   "zh": "阿萨姆新白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "India, Karnataka",
+    "es": "India, Karnataka",
+    "zh": "印度、卡纳塔克"
+   },
+   "latin": "Neotermes assmuthi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-assmuthi/",
+   "rank": "species",
+   "slug": "neotermes-assmuthi",
+   "zh": "阿斯穆斯新白蚁"
+  },
+  {
+   "authorship": "Han, 1984",
+   "distribution": {
+    "en": "Hainan (Lehui)",
+    "es": "Hainan (Lehui)",
+    "zh": "海南（乐会）"
+   },
+   "latin": "Neotermes binovatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-binovatus/",
+   "rank": "species",
+   "slug": "neotermes-binovatus",
+   "zh": "双凹新白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1994",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes blairi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-blairi/",
+   "rank": "species",
+   "slug": "neotermes-blairi",
+   "zh": "布莱尔新白蚁"
+  },
+  {
+   "authorship": "Snyder, 1933",
+   "distribution": {
+    "en": "India, Bhutan",
+    "es": "India, Bután",
+    "zh": "印度、不丹"
+   },
+   "latin": "Neotermes bosei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-bosei/",
+   "rank": "species",
+   "slug": "neotermes-bosei",
+   "zh": "鲍斯新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Neotermes brachynotum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-brachynotum/",
+   "rank": "species",
+   "slug": "neotermes-brachynotum",
+   "zh": "扁胸新白蚁"
+  },
+  {
+   "authorship": "Snyder, 1932",
+   "distribution": {
+    "en": "Costa Rica, Honduras",
+    "es": "Costa Rica, Honduras",
+    "zh": "哥斯达黎加、洪都拉斯"
+   },
+   "latin": "Neotermes brevinotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-brevinotus/",
+   "rank": "species",
+   "slug": "neotermes-brevinotus",
+   "zh": "短背新白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes buxensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-buxensis/",
+   "rank": "species",
+   "slug": "neotermes-buxensis",
+   "zh": "布克萨新白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1900",
+   "distribution": {
+    "en": "Senegal, Cameroon, Nigeria, São Tomé and Príncipe",
+    "es": "Senegal, Camerún, Nigeria, Santo Tomé y Príncipe",
+    "zh": "塞内加尔、喀麦隆、尼日利亚、圣多美和普林西比"
+   },
+   "latin": "Neotermes camerunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-camerunensis/",
+   "rank": "species",
+   "slug": "neotermes-camerunensis",
+   "zh": "喀麦隆新白蚁"
+  },
+  {
+   "authorship": "Burmeister, 1839",
+   "distribution": {
+    "en": "Central America (Panama, Costa Rica, Belize, Guatemala, Honduras, Nicaragua), Caribbean region (Bahamas, Cuba, Barbados, Bermuda, Cayman Islands, Dominica, Dominican Republic, Haiti, Jamaica, Montserrat, Puerto Rico, Trinidad and Tobago, Turks and Caicos Islands), United States, South America (Brazil, Chile, Colombia, French Guiana, Venezuela)",
+    "es": "Centroamérica (Panamá, Costa Rica, Belice, Guatemala, Honduras, Nicaragua), Caribbean region (Bahamas, Cuba, Barbados, Bermudas, Islas Caimán, Dominica, República Dominicana, Haití, Jamaica, Montserrat, Puerto Rico, Trinidad y Tobago, Islas Turcas y Caicos), Estados Unidos, Sudamérica (Brasil, Chile, Colombia, Guayana Francesa, Venezuela)",
+    "zh": "中美洲（巴拿马、哥斯达黎加、伯利兹、危地马拉、洪都拉斯、尼加拉瓜）、加勒比海地区（巴哈马、古巴、巴巴多斯、百慕大、开曼群岛、多米尼克、多米尼加、海地、牙买加、蒙特塞拉特、波多黎各、特立尼达和多巴哥、特克斯和凯科斯群岛）、美国、南美洲（巴西、智利、哥伦比亚、法属圭亚那、委内瑞拉）"
+   },
+   "latin": "Neotermes castaneus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-castaneus/",
+   "rank": "species",
+   "slug": "neotermes-castaneus",
+   "zh": "栗色新白蚁"
+  },
+  {
+   "authorship": "Blanchard, 1851",
+   "distribution": {
+    "en": "Chile",
+    "es": "Chile",
+    "zh": "智利"
+   },
+   "latin": "Neotermes chilensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-chilensis/",
+   "rank": "species",
+   "slug": "neotermes-chilensis",
+   "zh": "智利新白蚁"
+  },
+  {
+   "authorship": "Coaton, 1955",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Neotermes collarti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-collarti/",
+   "rank": "species",
+   "slug": "neotermes-collarti",
+   "zh": "科勒特新白蚁"
+  },
+  {
+   "authorship": "Snyder, 1922",
+   "distribution": {
+    "en": "United States, Guam, Northern Mariana Islands",
+    "es": "Estados Unidos, Guam, Islas Marianas del Norte",
+    "zh": "美国、关岛、北马里亚纳群岛"
+   },
+   "latin": "Neotermes connexus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-connexus/",
+   "rank": "species",
+   "slug": "neotermes-connexus",
+   "zh": "连接新白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2018",
+   "distribution": {
+    "en": "Peru",
+    "es": "Perú",
+    "zh": "秘鲁"
+   },
+   "latin": "Neotermes costaseca",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-costaseca/",
+   "rank": "species",
+   "slug": "neotermes-costaseca",
+   "zh": "干海岸新白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1900",
+   "distribution": {
+    "en": "Tanzania, Uganda",
+    "es": "Tanzania, Uganda",
+    "zh": "坦桑尼亚、乌干达"
+   },
+   "latin": "Neotermes cryptops",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-cryptops/",
+   "rank": "species",
+   "slug": "neotermes-cryptops",
+   "zh": "隐秘新白蚁"
+  },
+  {
+   "authorship": "Snyder, 1922",
+   "distribution": {
+    "en": "Cuba",
+    "es": "Cuba",
+    "zh": "古巴"
+   },
+   "latin": "Neotermes cubanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-cubanus/",
+   "rank": "species",
+   "slug": "neotermes-cubanus",
+   "zh": "古巴新白蚁"
+  },
+  {
+   "authorship": "Kalshoven, 1930",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Neotermes dalbergiae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-dalbergiae/",
+   "rank": "species",
+   "slug": "neotermes-dalbergiae",
+   "zh": "黄檀新白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1904",
+   "distribution": {
+    "en": "Madagascar, Tanzania",
+    "es": "Madagascar, Tanzania",
+    "zh": "马达加斯加、坦桑尼亚"
+   },
+   "latin": "Neotermes desneuxi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-desneuxi/",
+   "rank": "species",
+   "slug": "neotermes-desneuxi",
+   "zh": "德纳新白蚁"
+  },
+  {
+   "authorship": "Bose, 1984",
+   "distribution": {
+    "en": "India, Tamil Nadu",
+    "es": "India, Tamil Nadu",
+    "zh": "印度、泰米尔纳德"
+   },
+   "latin": "Neotermes dhirendrai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-dhirendrai/",
+   "rank": "species",
+   "slug": "neotermes-dhirendrai",
+   "zh": "迪伦德拉新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "Guangdong (Zijin)",
+    "es": "Guangdong (Zijin)",
+    "zh": "广东（紫金）"
+   },
+   "latin": "Neotermes dolichognathus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-dolichognathus/",
+   "rank": "species",
+   "slug": "neotermes-dolichognathus",
+   "zh": "长颚新白蚁"
+  },
+  {
+   "authorship": "Han, 1984",
+   "distribution": {
+    "en": "Yunnan (Mangshi)",
+    "es": "Yunnan (Mangshi)",
+    "zh": "云南（芒市）"
+   },
+   "latin": "Neotermes dubiocalcaratus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-dubiocalcaratus/",
+   "rank": "species",
+   "slug": "neotermes-dubiocalcaratus",
+   "zh": "异距新白蚁"
+  },
+  {
+   "authorship": "Bose, 1984",
+   "distribution": {
+    "en": "India, Karnataka",
+    "es": "India, Karnataka",
+    "zh": "印度、卡纳塔克"
+   },
+   "latin": "Neotermes eleanorae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-eleanorae/",
+   "rank": "species",
+   "slug": "neotermes-eleanorae",
+   "zh": "埃莉诺新白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1918",
+   "distribution": {
+    "en": "Eritrea, Ethiopia",
+    "es": "Eritrea, Etiopía",
+    "zh": "厄立特里亚、埃塞俄比亚"
+   },
+   "latin": "Neotermes erythraeus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-erythraeus/",
+   "rank": "species",
+   "slug": "neotermes-erythraeus",
+   "zh": "微红新白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1910",
+   "distribution": {
+    "en": "Europa Island, Madagascar, Réunion",
+    "es": "isla Europa, Madagascar, Reunión",
+    "zh": "欧罗巴岛、马达加斯加、留尼汪"
+   },
+   "latin": "Neotermes europae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-europae/",
+   "rank": "species",
+   "slug": "neotermes-europae",
+   "zh": "欧罗巴新白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Neotermes ferrugineus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-ferrugineus/",
+   "rank": "species",
+   "slug": "neotermes-ferrugineus",
+   "zh": "锈色新白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Kenya",
+    "es": "Kenia",
+    "zh": "肯尼亚"
+   },
+   "latin": "Neotermes firmus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-firmus/",
+   "rank": "species",
+   "slug": "neotermes-firmus",
+   "zh": "坚固新白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1917",
+   "distribution": {
+    "en": "India, Bangladesh, Sri Lanka",
+    "es": "India, Bangladés, Sri Lanka",
+    "zh": "印度、孟加拉国、斯里兰卡"
+   },
+   "latin": "Neotermes fletcheri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-fletcheri/",
+   "rank": "species",
+   "slug": "neotermes-fletcheri",
+   "zh": "弗莱彻新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Neotermes fovefrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-fovefrons/",
+   "rank": "species",
+   "slug": "neotermes-fovefrons",
+   "zh": "洼额新白蚁"
+  },
+  {
+   "authorship": "Ping, 1983",
+   "distribution": {
+    "en": "China, Fujian, Guangdong, Guangxi",
+    "es": "China, Fujian, Guangdong, Guangxi",
+    "zh": "中国、福建、广东、广西"
+   },
+   "latin": "Neotermes fujianensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-fujianensis/",
+   "rank": "species",
+   "slug": "neotermes-fujianensis",
+   "zh": "福建新白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Argentina, Bolivia, Paraguay",
+    "es": "Brasil, Argentina, Bolivia, Paraguay",
+    "zh": "巴西、阿根廷、玻利维亚、巴拉圭"
+   },
+   "latin": "Neotermes fulvescens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-fulvescens/",
+   "rank": "species",
+   "slug": "neotermes-fulvescens",
+   "zh": "金黄新白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1912",
+   "distribution": {
+    "en": "Equatorial Guinea, Cameroon, Nigeria, São Tomé and Príncipe",
+    "es": "Guinea Ecuatorial, Camerún, Nigeria, Santo Tomé y Príncipe",
+    "zh": "赤道几内亚、喀麦隆、尼日利亚、圣多美和普林西比"
+   },
+   "latin": "Neotermes gestri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-gestri/",
+   "rank": "species",
+   "slug": "neotermes-gestri",
+   "zh": "盖斯特新白蚁"
+  },
+  {
+   "authorship": "Oliveira, 1979",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Neotermes glabriusculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-glabriusculus/",
+   "rank": "species",
+   "slug": "neotermes-glabriusculus",
+   "zh": "光滑新白蚁"
+  },
+  {
+   "authorship": "Ware, Lal & Grimaldi, 2010",
+   "distribution": {
+    "en": "Fiji",
+    "es": "Fiyi",
+    "zh": "斐济"
+   },
+   "latin": "Neotermes gnathoferrum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-gnathoferrum/",
+   "rank": "species",
+   "slug": "neotermes-gnathoferrum",
+   "zh": "铁颚新白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1925",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Neotermes gracilidens",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-gracilidens/",
+   "rank": "species",
+   "slug": "neotermes-gracilidens",
+   "zh": "细齿新白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Neotermes grandis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-grandis/",
+   "rank": "species",
+   "slug": "neotermes-grandis",
+   "zh": "大新白蚁"
+  },
+  {
+   "authorship": "Desneux, 1908",
+   "distribution": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka",
+    "zh": "斯里兰卡"
+   },
+   "latin": "Neotermes greeni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-greeni/",
+   "rank": "species",
+   "slug": "neotermes-greeni",
+   "zh": "格林新白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "South America, Brazil, Argentina",
+    "es": "Sudamérica, Brasil, Argentina",
+    "zh": "南美洲、巴西、阿根廷"
+   },
+   "latin": "Neotermes hirtellus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-hirtellus/",
+   "rank": "species",
+   "slug": "neotermes-hirtellus",
+   "zh": "粗毛新白蚁"
+  },
+  {
+   "authorship": "Banks, 1918",
+   "distribution": {
+    "en": "Central America, Panama, Costa Rica, Guatemala, Mexico, South America, Colombia, Venezuela, Guyana, Caribbean, Grenada, Martinique, Trinidad and Tobago",
+    "es": "Centroamérica, Panamá, Costa Rica, Guatemala, México, Sudamérica, Colombia, Venezuela, Guyana, Caribe, Granada, Martinica, Trinidad y Tobago",
+    "zh": "中美洲、巴拿马、哥斯达黎加、危地马拉、墨西哥、南美洲、哥伦比亚、委内瑞拉、圭亚那、加勒比、格林纳达、马提尼克、特立尼达和多巴哥"
+   },
+   "latin": "Neotermes holmgreni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-holmgreni/",
+   "rank": "species",
+   "slug": "neotermes-holmgreni",
+   "zh": "霍姆格伦新白蚁"
+  },
+  {
+   "authorship": "Han, 1984",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Neotermes humilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-humilis/",
+   "rank": "species",
+   "slug": "neotermes-humilis",
+   "zh": "小新白蚁"
+  },
+  {
+   "authorship": "Walker, 1853",
+   "distribution": {
+    "en": "Australia, New Zealand",
+    "es": "Australia, Nueva Zelanda",
+    "zh": "澳大利亚、新西兰"
+   },
+   "latin": "Neotermes insularis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-insularis/",
+   "rank": "species",
+   "slug": "neotermes-insularis",
+   "zh": "岛生新白蚁"
+  },
+  {
+   "authorship": "Scheffrahn & Krecek, 2003",
+   "distribution": {
+    "en": "Caribbean, Saint Barthélemy, Guadeloupe, Aruba, Barbados, Bonaire, French Saint Martin, U.S. Virgin Islands, Colombia, Venezuela",
+    "es": "Caribe, San Bartolomé, Guadalupe, Aruba, Barbados, Bonaire, San Martín francés, Islas Vírgenes de los Estados Unidos, Colombia, Venezuela",
+    "zh": "加勒比、圣巴泰勒米、瓜德罗普、阿鲁巴、巴巴多斯、博奈尔、法属圣马丁、美属维尔京群岛、哥伦比亚、委内瑞拉"
+   },
+   "latin": "Neotermes intracaulis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-intracaulis/",
+   "rank": "species",
+   "slug": "neotermes-intracaulis",
+   "zh": "茎内新白蚁"
+  },
+  {
+   "authorship": "Banks, 1919",
+   "distribution": {
+    "en": "North America, United States, Mexico, Caribbean, Bahamas, Cuba, Dominican Republic, Trinidad and Tobago, Turks and Caicos Islands, Australia",
+    "es": "Norteamérica, Estados Unidos, México, Caribe, Bahamas, Cuba, República Dominicana, Trinidad y Tobago, Islas Turcas y Caicos, Australia",
+    "zh": "北美、美国、墨西哥、加勒比、巴哈马、古巴、多米尼加、特立尼达和多巴哥、特克斯和凯科斯群岛、澳大利亚"
+   },
+   "latin": "Neotermes jouteli",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-jouteli/",
+   "rank": "species",
+   "slug": "neotermes-jouteli",
+   "zh": "茹泰尔新白蚁"
+  },
+  {
+   "authorship": "Maiti, 1975",
+   "distribution": {
+    "en": "India, West Bengal",
+    "es": "India, Bengala Occidental",
+    "zh": "印度、西孟加拉"
+   },
+   "latin": "Neotermes kalimpongensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-kalimpongensis/",
+   "rank": "species",
+   "slug": "neotermes-kalimpongensis",
+   "zh": "噶伦堡新白蚁"
+  },
+  {
+   "authorship": "Oshima, 1917",
+   "distribution": {
+    "en": "Taiwan, Palau",
+    "es": "Taiwán, Palaos",
+    "zh": "台湾、帕劳"
+   },
+   "latin": "Neotermes kanehirai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-kanehirai/",
+   "rank": "species",
+   "slug": "neotermes-kanehirai",
+   "zh": "凯恩希拉新白蚁"
+  },
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "French Guiana, Guyana",
+    "es": "Guayana Francesa, Guyana",
+    "zh": "法属圭亚那、圭亚那"
+   },
+   "latin": "Neotermes kartaboensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-kartaboensis/",
+   "rank": "species",
+   "slug": "neotermes-kartaboensis",
+   "zh": "卡尔塔波新白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "South Asia, India, Sri Lanka",
+    "es": "Asia meridional, India, Sri Lanka",
+    "zh": "南亚、印度、斯里兰卡"
+   },
+   "latin": "Neotermes kemneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-kemneri/",
+   "rank": "species",
+   "slug": "neotermes-kemneri",
+   "zh": "凯姆勒新白蚁"
+  },
+  {
+   "authorship": "Roonwal & Verma, 1972",
+   "distribution": {
+    "en": "India, Kerala",
+    "es": "India, Kerala",
+    "zh": "印度、喀拉拉"
+   },
+   "latin": "Neotermes keralai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-keralai/",
+   "rank": "species",
+   "slug": "neotermes-keralai",
+   "zh": "喀拉拉新白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印尼"
+   },
+   "latin": "Neotermes ketelensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-ketelensis/",
+   "rank": "species",
+   "slug": "neotermes-ketelensis",
+   "zh": "凯特拉新白蚁"
+  },
+  {
+   "authorship": "Shiraki, 1909",
+   "distribution": {
+    "en": "East Asia, Taiwan, Japan",
+    "es": "Asia oriental, Taiwán, Japón",
+    "zh": "东亚、台湾、日本"
+   },
+   "latin": "Neotermes koshunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-koshunensis/",
+   "rank": "species",
+   "slug": "neotermes-koshunensis",
+   "zh": "恒春新白蚁"
+  },
+  {
+   "authorship": "Bose, 1984",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes krishnai",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-krishnai/",
+   "rank": "species",
+   "slug": "neotermes-krishnai",
+   "zh": "克里希纳新白蚁"
+  },
+  {
+   "authorship": "Oshima, 1920",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Neotermes lagunensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-lagunensis/",
+   "rank": "species",
+   "slug": "neotermes-lagunensis",
+   "zh": "内湖新白蚁"
+  },
+  {
+   "authorship": "Light, 1935",
+   "distribution": {
+    "en": "Costa Rica, Mexico",
+    "es": "Costa Rica, México",
+    "zh": "哥斯达黎加、墨西哥"
+   },
+   "latin": "Neotermes larseni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-larseni/",
+   "rank": "species",
+   "slug": "neotermes-larseni",
+   "zh": "拉森新白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1910",
+   "distribution": {
+    "en": "Seychelles",
+    "es": "Seychelles",
+    "zh": "塞舌尔"
+   },
+   "latin": "Neotermes laticollis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-laticollis/",
+   "rank": "species",
+   "slug": "neotermes-laticollis",
+   "zh": "宽颈新白蚁"
+  },
+  {
+   "authorship": "Coaton, 1955",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Neotermes lepersonneae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-lepersonneae/",
+   "rank": "species",
+   "slug": "neotermes-lepersonneae",
+   "zh": "勒佩索纳新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "China, Hainan, Hong Kong",
+    "es": "China, Hainan, Hong Kong",
+    "zh": "中国、海南、香港"
+   },
+   "latin": "Neotermes longiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-longiceps/",
+   "rank": "species",
+   "slug": "neotermes-longiceps",
+   "zh": "长头新白蚁"
+  },
+  {
+   "authorship": "Kemner, 1930",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印尼"
+   },
+   "latin": "Neotermes longipennis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-longipennis/",
+   "rank": "species",
+   "slug": "neotermes-longipennis",
+   "zh": "长翅新白蚁"
+  },
+  {
+   "authorship": "Wu, Tsai & Li, 2024",
+   "distribution": {
+    "en": "Taiwan, Green Island",
+    "es": "Taiwán, isla Verde",
+    "zh": "台湾、绿岛"
+   },
+   "latin": "Neotermes ludaoensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-ludaoensis/",
+   "rank": "species",
+   "slug": "neotermes-ludaoensis",
+   "zh": "绿岛新白蚁"
+  },
+  {
+   "authorship": "Nickle & Collins, 1989",
+   "distribution": {
+    "en": "Caribbean, Bahamas, Turks and Caicos Islands, United States",
+    "es": "Caribe, Bahamas, Islas Turcas y Caicos, Estados Unidos",
+    "zh": "加勒比、巴哈马、特克斯和凯科斯群岛、美国"
+   },
+   "latin": "Neotermes luykxi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-luykxi/",
+   "rank": "species",
+   "slug": "neotermes-luykxi",
+   "zh": "卢伊克斯新白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Bolivia, Brazil",
+    "es": "Bolivia, Brasil",
+    "zh": "玻利维亚、巴西"
+   },
+   "latin": "Neotermes magnoculus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-magnoculus/",
+   "rank": "species",
+   "slug": "neotermes-magnoculus",
+   "zh": "大眼新白蚁"
+  },
+  {
+   "authorship": "Oshima, 1917",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Neotermes malatensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-malatensis/",
+   "rank": "species",
+   "slug": "neotermes-malatensis",
+   "zh": "马拉蒂新白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes mangiferae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-mangiferae/",
+   "rank": "species",
+   "slug": "neotermes-mangiferae",
+   "zh": "芒果新白蚁"
+  },
+  {
+   "authorship": "Oshima, 1923",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "latin": "Neotermes medius",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-medius/",
+   "rank": "species",
+   "slug": "neotermes-medius",
+   "zh": "中部新白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "latin": "Neotermes megaoculatus lakhimpuri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-megaoculatus-lakhimpuri/",
+   "rank": "subspecies",
+   "slug": "neotermes-megaoculatus-lakhimpuri",
+   "zh": "勒金布尔亚种"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "latin": "Neotermes megaoculatus megaoculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-megaoculatus-megaoculatus/",
+   "rank": "subspecies",
+   "slug": "neotermes-megaoculatus-megaoculatus",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes megaoculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-megaoculatus/",
+   "rank": "species",
+   "slug": "neotermes-megaoculatus",
+   "zh": "巨眼新白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1907",
+   "distribution": {
+    "en": "East/Central Africa, Kenya, Tanzania",
+    "es": "África oriental/central, Kenia, Tanzania",
+    "zh": "东非/中非、肯尼亚、坦桑尼亚"
+   },
+   "latin": "Neotermes meruensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-meruensis/",
+   "rank": "species",
+   "slug": "neotermes-meruensis",
+   "zh": "梅鲁新白蚁"
+  },
+  {
+   "authorship": "Roonwal & Sen-Sarma, 1960",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes microculatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-microculatus/",
+   "rank": "species",
+   "slug": "neotermes-microculatus",
+   "zh": "小眼新白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Neotermes microphthalmus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-microphthalmus/",
+   "rank": "species",
+   "slug": "neotermes-microphthalmus",
+   "zh": "小眸新白蚁"
+  },
+  {
+   "authorship": "Thapa, 1982",
+   "distribution": {
+    "en": "Malaysia",
+    "es": "Malasia",
+    "zh": "马来西亚"
+   },
+   "latin": "Neotermes minutus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-minutus/",
+   "rank": "species",
+   "slug": "neotermes-minutus",
+   "zh": "微小新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "Yunnan (Jinping)",
+    "es": "Yunnan (Jinping)",
+    "zh": "云南（金平）"
+   },
+   "latin": "Neotermes miracapitalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-miracapitalis/",
+   "rank": "species",
+   "slug": "neotermes-miracapitalis",
+   "zh": "奇头新白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Argentina",
+    "es": "Argentina",
+    "zh": "阿根廷"
+   },
+   "latin": "Neotermes modestus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-modestus/",
+   "rank": "species",
+   "slug": "neotermes-modestus",
+   "zh": "适度新白蚁"
+  },
+  {
+   "authorship": "Banks, 1919",
+   "distribution": {
+    "en": "Caribbean, Puerto Rico, Bahamas, Turks and Caicos Islands, Dominican Republic, Haiti, British Virgin Islands, U.S. Virgin Islands, Mexico",
+    "es": "Caribe, Puerto Rico, Bahamas, Islas Turcas y Caicos, República Dominicana, Haití, Islas Vírgenes Británicas, Islas Vírgenes de los Estados Unidos, México",
+    "zh": "加勒比、波多黎各、巴哈马、特克斯和凯科斯群岛、多米尼加、海地、英属维尔京群岛、美属维尔京群岛、墨西哥"
+   },
+   "latin": "Neotermes mona",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-mona/",
+   "rank": "species",
+   "slug": "neotermes-mona",
+   "zh": "莫纳新白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Nigeria",
+    "es": "Nigeria",
+    "zh": "尼日利亚"
+   },
+   "latin": "Neotermes nigeriensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-nigeriensis/",
+   "rank": "species",
+   "slug": "neotermes-nigeriensis",
+   "zh": "尼日利亚新白蚁"
+  },
+  {
+   "authorship": "Thakur, 1978",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes nilamburensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-nilamburensis/",
+   "rank": "species",
+   "slug": "neotermes-nilamburensis",
+   "zh": "尼伦布尔新白蚁"
+  },
+  {
+   "authorship": "Kemner, 1931",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印尼"
+   },
+   "latin": "Neotermes ovatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-ovatus/",
+   "rank": "species",
+   "slug": "neotermes-ovatus",
+   "zh": "卵形新白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1902",
+   "distribution": {
+    "en": "Cameroon, Nigeria, São Tomé and Príncipe",
+    "es": "Camerún, Nigeria, Santo Tomé y Príncipe",
+    "zh": "喀麦隆、尼日利亚、圣多美和普林西比"
+   },
+   "latin": "Neotermes pallidicollis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-pallidicollis/",
+   "rank": "species",
+   "slug": "neotermes-pallidicollis",
+   "zh": "灰颈新白蚁"
+  },
+  {
+   "authorship": "Desneux, 1905",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Neotermes papua",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-papua/",
+   "rank": "species",
+   "slug": "neotermes-papua",
+   "zh": "巴布亚新白蚁"
+  },
+  {
+   "authorship": "Costa-Lima, 1942",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Neotermes paraensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-paraensis/",
+   "rank": "species",
+   "slug": "neotermes-paraensis",
+   "zh": "帕拉新白蚁"
+  },
+  {
+   "authorship": "Sen-Sarma & Thakur, 1975",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes paratensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-paratensis/",
+   "rank": "species",
+   "slug": "neotermes-paratensis",
+   "zh": "帕拉蒂新白蚁"
+  },
+  {
+   "authorship": "Light, 1930",
+   "distribution": {
+    "en": "Philippines",
+    "es": "Filipinas",
+    "zh": "菲律宾"
+   },
+   "latin": "Neotermes parviscutatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-parviscutatus/",
+   "rank": "species",
+   "slug": "neotermes-parviscutatus",
+   "zh": "小盾新白蚁"
+  },
+  {
+   "authorship": "Krecek & Scheffrahn, 2003",
+   "distribution": {
+    "en": "Mexico, Cuba",
+    "es": "México, Cuba",
+    "zh": "墨西哥、古巴"
+   },
+   "latin": "Neotermes phragmosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-phragmosus/",
+   "rank": "species",
+   "slug": "neotermes-phragmosus",
+   "zh": "护穴新白蚁"
+  },
+  {
+   "authorship": "Tan & Peng, 2009",
+   "distribution": {
+    "en": "China",
+    "es": "China",
+    "zh": "中国"
+   },
+   "latin": "Neotermes pingshanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-pingshanensis/",
+   "rank": "species",
+   "slug": "neotermes-pingshanensis",
+   "zh": "屏山新白蚁"
+  },
+  {
+   "authorship": "Krecek & Scheffrahn, 2001",
+   "distribution": {
+    "en": "Dominican Republic",
+    "es": "República Dominicana",
+    "zh": "多米尼加"
+   },
+   "latin": "Neotermes platyfrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-platyfrons/",
+   "rank": "species",
+   "slug": "neotermes-platyfrons",
+   "zh": "宽额新白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1975",
+   "distribution": {
+    "en": "Bangladesh",
+    "es": "Bangladés",
+    "zh": "孟加拉国"
+   },
+   "latin": "Neotermes prosonneratiae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-prosonneratiae/",
+   "rank": "species",
+   "slug": "neotermes-prosonneratiae",
+   "zh": "前海桑新白蚁"
+  },
+  {
+   "authorship": "Hill, 1926",
+   "distribution": {
+    "en": "Cook Islands, Guam, Kiribati, Marshall Islands, Tuvalu",
+    "es": "Islas Cook, Guam, Kiribati, Islas Marshall, Tuvalu",
+    "zh": "库克群岛、关岛、基里巴斯、马绍尔群岛、图瓦卢"
+   },
+   "latin": "Neotermes rainbowi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-rainbowi/",
+   "rank": "species",
+   "slug": "neotermes-rainbowi",
+   "zh": "雷恩鲍新白蚁"
+  },
+  {
+   "authorship": "Maiti & Chakraborty, 1994",
+   "distribution": {
+    "en": "India",
+    "es": "India",
+    "zh": "印度"
+   },
+   "latin": "Neotermes rhizophorae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-rhizophorae/",
+   "rank": "species",
+   "slug": "neotermes-rhizophorae",
+   "zh": "红树新白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1915",
+   "distribution": {
+    "en": "New Caledonia",
+    "es": "Nueva Caledonia",
+    "zh": "新喀里多尼亚"
+   },
+   "latin": "Neotermes rouxi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-rouxi/",
+   "rank": "species",
+   "slug": "neotermes-rouxi",
+   "zh": "鲁新白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印尼"
+   },
+   "latin": "Neotermes saleierensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-saleierensis/",
+   "rank": "species",
+   "slug": "neotermes-saleierensis",
+   "zh": "萨莱尔新白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "Samoa",
+    "es": "Samoa",
+    "zh": "萨摩亚"
+   },
+   "latin": "Neotermes samoanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-samoanus/",
+   "rank": "species",
+   "slug": "neotermes-samoanus",
+   "zh": "萨摩亚新白蚁"
+  },
+  {
+   "authorship": "Snyder, 1925",
+   "distribution": {
+    "en": "Solomon Islands, Vanuatu",
+    "es": "Islas Salomón, Vanuatu",
+    "zh": "所罗门群岛、瓦努阿图"
+   },
+   "latin": "Neotermes sanctaecrucis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sanctaecrucis/",
+   "rank": "species",
+   "slug": "neotermes-sanctaecrucis",
+   "zh": "圣克鲁斯新白蚁"
+  },
+  {
+   "authorship": "Holmgren & Holmgren, 1915",
+   "distribution": {
+    "en": "New Caledonia, Samoa",
+    "es": "Nueva Caledonia, Samoa",
+    "zh": "新喀里多尼亚、萨摩亚"
+   },
+   "latin": "Neotermes sarasini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sarasini/",
+   "rank": "species",
+   "slug": "neotermes-sarasini",
+   "zh": "萨拉赞新白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea",
+    "zh": "巴布亚新几内亚"
+   },
+   "latin": "Neotermes schultzei",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-schultzei/",
+   "rank": "species",
+   "slug": "neotermes-schultzei",
+   "zh": "舒尔茨新白蚁"
+  },
+  {
+   "authorship": "Emerson, 1928",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Neotermes sepulvillus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sepulvillus/",
+   "rank": "species",
+   "slug": "neotermes-sepulvillus",
+   "zh": "缺附垫新白蚁"
+  },
+  {
+   "authorship": "Snyder, 1957",
+   "distribution": {
+    "en": "Panama",
+    "es": "Panamá",
+    "zh": "巴拿马"
+   },
+   "latin": "Neotermes setifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-setifer/",
+   "rank": "species",
+   "slug": "neotermes-setifer",
+   "zh": "刚毛新白蚁"
+  },
+  {
+   "authorship": "Thakur, 1975",
+   "distribution": {
+    "en": "India, Karnataka",
+    "es": "India, Karnataka",
+    "zh": "印度、卡纳塔克"
+   },
+   "latin": "Neotermes shimogensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-shimogensis/",
+   "rank": "species",
+   "slug": "neotermes-shimogensis",
+   "zh": "希莫加新白蚁"
+  },
+  {
+   "authorship": "Light, 1924",
+   "distribution": {
+    "en": "China, Guangdong",
+    "es": "China, Guangdong",
+    "zh": "中国、广东"
+   },
+   "latin": "Neotermes sinensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sinensis/",
+   "rank": "species",
+   "slug": "neotermes-sinensis",
+   "zh": "中华新白蚁"
+  },
+  {
+   "authorship": "Desneux, 1908",
+   "distribution": {
+    "en": "Vanuatu",
+    "es": "Vanuatu",
+    "zh": "瓦努阿图"
+   },
+   "latin": "Neotermes sjostedti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sjostedti/",
+   "rank": "species",
+   "slug": "neotermes-sjostedti",
+   "zh": "舍斯泰特新白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Indonesia",
+    "es": "Indonesia",
+    "zh": "印尼"
+   },
+   "latin": "Neotermes sonneratiae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sonneratiae/",
+   "rank": "species",
+   "slug": "neotermes-sonneratiae",
+   "zh": "海桑新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Neotermes sphenocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sphenocephalus/",
+   "rank": "species",
+   "slug": "neotermes-sphenocephalus",
+   "zh": "楔头新白蚁"
+  },
+  {
+   "authorship": "Yashiro, 2019",
+   "distribution": {
+    "en": "East Asia, Japan, Taiwan",
+    "es": "Asia oriental, Japón, Taiwán",
+    "zh": "东亚、日本、台湾"
+   },
+   "latin": "Neotermes sugioi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sugioi/",
+   "rank": "species",
+   "slug": "neotermes-sugioi",
+   "zh": "杉尾新白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1928",
+   "distribution": {
+    "en": "Ethiopia",
+    "es": "Etiopía",
+    "zh": "埃塞俄比亚"
+   },
+   "latin": "Neotermes superans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-superans/",
+   "rank": "species",
+   "slug": "neotermes-superans",
+   "zh": "充裕新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "China, Guangdong",
+    "es": "China, Guangdong",
+    "zh": "中国、广东"
+   },
+   "latin": "Neotermes taishanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-taishanensis/",
+   "rank": "species",
+   "slug": "neotermes-taishanensis",
+   "zh": "台山新白蚁"
+  },
+  {
+   "authorship": "Dammerman, 1916",
+   "distribution": {
+    "en": "Indonesia, Malaysia",
+    "es": "Indonesia, Malasia",
+    "zh": "印尼、马来西亚"
+   },
+   "latin": "Neotermes tectonae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-tectonae/",
+   "rank": "species",
+   "slug": "neotermes-tectonae",
+   "zh": "柚木新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Neotermes tuberogulus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-tuberogulus/",
+   "rank": "species",
+   "slug": "neotermes-tuberogulus",
+   "zh": "丘颏新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Neotermes undulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-undulatus/",
+   "rank": "species",
+   "slug": "neotermes-undulatus",
+   "zh": "波颚新白蚁"
+  },
+  {
+   "authorship": "Bose, 1984",
+   "distribution": {
+    "en": "India, Tamil Nadu",
+    "es": "India, Tamil Nadu",
+    "zh": "印度、泰米尔纳德"
+   },
+   "latin": "Neotermes venkateshwara",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-venkateshwara/",
+   "rank": "species",
+   "slug": "neotermes-venkateshwara",
+   "zh": "文卡特斯沃拉新白蚁"
+  },
+  {
+   "authorship": "Ranjith & Kalleshwaraswamy, 2022",
+   "distribution": {
+    "en": "India, Karnataka",
+    "es": "India, Karnataka",
+    "zh": "印度、卡纳塔克"
+   },
+   "latin": "Neotermes viraktamathi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-viraktamathi/",
+   "rank": "species",
+   "slug": "neotermes-viraktamathi",
+   "zh": "维拉格塔马蒂新白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1897",
+   "distribution": {
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "zh": "马达加斯加"
+   },
+   "latin": "Neotermes voeltzkowi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-voeltzkowi/",
+   "rank": "species",
+   "slug": "neotermes-voeltzkowi",
+   "zh": "弗尔特科新白蚁"
+  },
+  {
+   "authorship": "Desneux, 1904",
+   "distribution": {
+    "en": "Brazil, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago",
+    "es": "Brasil, Santa Lucía, San Vicente y las Granadinas, Trinidad y Tobago",
+    "zh": "巴西、圣卢西亚、圣文森特和格林纳丁斯、特立尼达和多巴哥"
+   },
+   "latin": "Neotermes wagneri",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-wagneri/",
+   "rank": "species",
+   "slug": "neotermes-wagneri",
+   "zh": "瓦格纳新白蚁"
+  },
+  {
+   "authorship": "Xu & Han, 1985",
+   "distribution": {
+    "en": "China, Yunnan",
+    "es": "China, Yunnan",
+    "zh": "中国、云南"
+   },
+   "latin": "Neotermes yunnanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-yunnanensis/",
+   "rank": "species",
+   "slug": "neotermes-yunnanensis",
+   "zh": "云南新白蚁"
+  },
+  {
+   "authorship": "Oliveira, 1979",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Neotermes zanclus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-zanclus/",
+   "rank": "species",
+   "slug": "neotermes-zanclus",
+   "zh": "镰刀新白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "South Africa",
+    "es": "Sudáfrica",
+    "zh": "南非"
+   },
+   "latin": "Neotermes zuluensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-zuluensis/",
+   "rank": "species",
+   "slug": "neotermes-zuluensis",
+   "zh": "祖鲁新白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/neotermes/",
+ "slug": "neotermes",
+ "version": "2026.11.21",
+ "zh": "新白蚁属"
+}

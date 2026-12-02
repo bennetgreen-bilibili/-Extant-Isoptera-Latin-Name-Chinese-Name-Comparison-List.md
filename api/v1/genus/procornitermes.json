@@ -1,0 +1,102 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/procornitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "procornitermes",
+   "latin": "Procornitermes",
+   "zh": "前角白蚁属"
+  },
+  "subfamily": {
+   "id": "syntermitinae",
+   "latin": "Syntermitinae",
+   "zh": "聚白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 5,
+  "subspecies": 0
+ },
+ "latin": "Procornitermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1952",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Procornitermes araujoi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procornitermes-araujoi/",
+   "rank": "species",
+   "slug": "procornitermes-araujoi",
+   "zh": "阿劳若前角白蚁"
+  },
+  {
+   "authorship": "Müller, 1873",
+   "distribution": {
+    "en": "Brazil, Bolivia, Paraguay, Argentina",
+    "es": "Brasil, Bolivia, Paraguay, Argentina",
+    "zh": "巴西、玻利维亚、巴拉圭、阿根廷"
+   },
+   "latin": "Procornitermes lespesii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procornitermes-lespesii/",
+   "rank": "species",
+   "slug": "procornitermes-lespesii",
+   "zh": "莱佩斯前角白蚁"
+  },
+  {
+   "authorship": "Emerson, 1952",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Procornitermes romani",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procornitermes-romani/",
+   "rank": "species",
+   "slug": "procornitermes-romani",
+   "zh": "罗曼前角白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Argentina, Brazil, Uruguay, Paraguay",
+    "es": "Argentina, Brasil, Uruguay, Paraguay",
+    "zh": "阿根廷、巴西、乌拉圭、巴拉圭"
+   },
+   "latin": "Procornitermes striatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procornitermes-striatus/",
+   "rank": "species",
+   "slug": "procornitermes-striatus",
+   "zh": "具沟前角白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Argentina, Bolivia, Paraguay",
+    "es": "Brasil, Argentina, Bolivia, Paraguay",
+    "zh": "巴西、阿根廷、玻利维亚、巴拉圭"
+   },
+   "latin": "Procornitermes triacifer",
+   "pageUrl": "https://termite-extant-isoptera.org/species/procornitermes-triacifer/",
+   "rank": "species",
+   "slug": "procornitermes-triacifer",
+   "zh": "三尖唇前角白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/procornitermes/",
+ "slug": "procornitermes",
+ "version": "2026.11.21",
+ "zh": "前角白蚁属"
+}

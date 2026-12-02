@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/profastigitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "profastigitermes",
+   "latin": "Profastigitermes",
+   "zh": "前峰白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Profastigitermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1960",
+   "distribution": {
+    "en": "Cameroon, Democratic Republic of the Congo",
+    "es": "Camerún, República Democrática del Congo",
+    "zh": "喀麦隆、刚果民主共和国"
+   },
+   "latin": "Profastigitermes putnami",
+   "pageUrl": "https://termite-extant-isoptera.org/species/profastigitermes-putnami/",
+   "rank": "species",
+   "slug": "profastigitermes-putnami",
+   "zh": "帕特南前峰白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/profastigitermes/",
+ "slug": "profastigitermes",
+ "version": "2026.11.21",
+ "zh": "前峰白蚁属"
+}

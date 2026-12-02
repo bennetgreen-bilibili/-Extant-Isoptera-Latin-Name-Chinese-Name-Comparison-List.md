@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/batillitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "batillitermes",
+   "latin": "Batillitermes",
+   "zh": "铲白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Batillitermes",
+ "members": [
+  {
+   "authorship": "Sands, 1995",
+   "distribution": {
+    "en": "southern Africa, South Africa, Nigeria",
+    "es": "África austral, Sudáfrica, Nigeria",
+    "zh": "非洲南部、南非、尼日利亚"
+   },
+   "latin": "Batillitermes clypeatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/batillitermes-clypeatus/",
+   "rank": "species",
+   "slug": "batillitermes-clypeatus",
+   "zh": "大唇铲白蚁"
+  },
+  {
+   "authorship": "Uys, 1994",
+   "distribution": {
+    "en": "southern Africa, South Africa, Zimbabwe",
+    "es": "África austral, Sudáfrica, Zimbabue",
+    "zh": "非洲南部、南非、津巴布韦"
+   },
+   "latin": "Batillitermes monachus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/batillitermes-monachus/",
+   "rank": "species",
+   "slug": "batillitermes-monachus",
+   "zh": "僧侣铲白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/batillitermes/",
+ "slug": "batillitermes",
+ "version": "2026.11.21",
+ "zh": "铲白蚁属"
+}

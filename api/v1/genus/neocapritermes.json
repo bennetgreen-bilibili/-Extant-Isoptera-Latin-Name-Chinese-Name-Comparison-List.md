@@ -1,0 +1,258 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/neocapritermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "neocapritermes",
+   "latin": "Neocapritermes",
+   "zh": "新扭白蚁属"
+  },
+  "subfamily": {
+   "id": "neocapritermitinae",
+   "latin": "Neocapritermitinae",
+   "zh": "新扭白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 17,
+  "subspecies": 0
+ },
+ "latin": "Neocapritermes",
+ "members": [
+  {
+   "authorship": "Emerson, 1925",
+   "distribution": {
+    "en": "Brazil, French Guiana, Guyana, Suriname, Trinidad and Tobago, Venezuela",
+    "es": "Brasil, Guayana Francesa, Guyana, Surinam, Trinidad y Tobago, Venezuela",
+    "zh": "巴西、法属圭亚那、圭亚那、苏里南、特立尼达和多巴哥、委内瑞拉"
+   },
+   "latin": "Neocapritermes angusticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-angusticeps/",
+   "rank": "species",
+   "slug": "neocapritermes-angusticeps",
+   "zh": "窄头新扭白蚁"
+  },
+  {
+   "authorship": "Krishna & Araujo, 1968",
+   "distribution": {
+    "en": "Brazil, French Guiana",
+    "es": "Brasil, Guayana Francesa",
+    "zh": "巴西、法属圭亚那"
+   },
+   "latin": "Neocapritermes araguaia",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-araguaia/",
+   "rank": "species",
+   "slug": "neocapritermes-araguaia",
+   "zh": "阿拉瓜亚新扭白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1923",
+   "distribution": {
+    "en": "Colombia, Guyana, Brazil, Peru",
+    "es": "Colombia, Guyana, Brasil, Perú",
+    "zh": "哥伦比亚、圭亚那、巴西、秘鲁"
+   },
+   "latin": "Neocapritermes bodkini",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-bodkini/",
+   "rank": "species",
+   "slug": "neocapritermes-bodkini",
+   "zh": "博德金新扭白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Brazil, Colombia, Peru, Venezuela",
+    "es": "Brasil, Colombia, Perú, Venezuela",
+    "zh": "巴西、哥伦比亚、秘鲁、委内瑞拉"
+   },
+   "latin": "Neocapritermes braziliensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-braziliensis/",
+   "rank": "species",
+   "slug": "neocapritermes-braziliensis",
+   "zh": "巴西新扭白蚁"
+  },
+  {
+   "authorship": "Snyder, 1932",
+   "distribution": {
+    "en": "Panama, Costa Rica",
+    "es": "Panamá, Costa Rica",
+    "zh": "巴拿马、哥斯达黎加"
+   },
+   "latin": "Neocapritermes centralis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-centralis/",
+   "rank": "species",
+   "slug": "neocapritermes-centralis",
+   "zh": "中部新扭白蚁"
+  },
+  {
+   "authorship": "Krishna & Araujo, 1968",
+   "distribution": {
+    "en": "French Guiana, Brazil, Guyana",
+    "es": "Guayana Francesa, Brasil, Guyana",
+    "zh": "法属圭亚那、巴西、圭亚那"
+   },
+   "latin": "Neocapritermes guyana",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-guyana/",
+   "rank": "species",
+   "slug": "neocapritermes-guyana",
+   "zh": "圭亚那新扭白蚁"
+  },
+  {
+   "authorship": "Snyder, 1926",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Venezuela",
+    "es": "Brasil, Colombia, Guayana Francesa, Venezuela",
+    "zh": "巴西、哥伦比亚、法属圭亚那、委内瑞拉"
+   },
+   "latin": "Neocapritermes longinotus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-longinotus/",
+   "rank": "species",
+   "slug": "neocapritermes-longinotus",
+   "zh": "长背新扭白蚁"
+  },
+  {
+   "authorship": "Bandeira & Cancello, 1992",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Neocapritermes mirim",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-mirim/",
+   "rank": "species",
+   "slug": "neocapritermes-mirim",
+   "zh": "小型新扭白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Brazil, Argentina, Bolivia, French Guiana, Uruguay, Ecuador, Paraguay, Peru",
+    "es": "Brasil, Argentina, Bolivia, Guayana Francesa, Uruguay, Ecuador, Paraguay, Perú",
+    "zh": "巴西、阿根廷、玻利维亚、法属圭亚那、乌拉圭、厄瓜多尔、巴拉圭、秘鲁"
+   },
+   "latin": "Neocapritermes opacus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-opacus/",
+   "rank": "species",
+   "slug": "neocapritermes-opacus",
+   "zh": "发黑新扭白蚁"
+  },
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Brazil, Paraguay",
+    "es": "Brasil, Paraguay",
+    "zh": "巴西、巴拉圭"
+   },
+   "latin": "Neocapritermes parvus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-parvus/",
+   "rank": "species",
+   "slug": "neocapritermes-parvus",
+   "zh": "微型新扭白蚁"
+  },
+  {
+   "authorship": "Constantino, 1991",
+   "distribution": {
+    "en": "Colombia, Brazil, French Guiana, Ecuador",
+    "es": "Colombia, Brasil, Guayana Francesa, Ecuador",
+    "zh": "哥伦比亚、巴西、法属圭亚那、厄瓜多尔"
+   },
+   "latin": "Neocapritermes pumilis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-pumilis/",
+   "rank": "species",
+   "slug": "neocapritermes-pumilis",
+   "zh": "侏儒新扭白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Brazil, Bolivia, Colombia, French Guiana, Peru",
+    "es": "Brasil, Bolivia, Colombia, Guayana Francesa, Perú",
+    "zh": "巴西、玻利维亚、哥伦比亚、法属圭亚那、秘鲁"
+   },
+   "latin": "Neocapritermes talpa",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-talpa/",
+   "rank": "species",
+   "slug": "neocapritermes-talpa",
+   "zh": "鼹鼠新扭白蚁"
+  },
+  {
+   "authorship": "Krishna & Araujo, 1968",
+   "distribution": {
+    "en": "Colombia, Brazil, Bolivia, Ecuador, Venezuela",
+    "es": "Colombia, Brasil, Bolivia, Ecuador, Venezuela",
+    "zh": "哥伦比亚、巴西、玻利维亚、厄瓜多尔、委内瑞拉"
+   },
+   "latin": "Neocapritermes talpoides",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-talpoides/",
+   "rank": "species",
+   "slug": "neocapritermes-talpoides",
+   "zh": "似鼹鼠新扭白蚁"
+  },
+  {
+   "authorship": "Krishna & Araujo, 1968",
+   "distribution": {
+    "en": "Brazil, Colombia, French Guiana, Guyana, Ecuador, Venezuela, Peru",
+    "es": "Brasil, Colombia, Guayana Francesa, Guyana, Ecuador, Venezuela, Perú",
+    "zh": "巴西、哥伦比亚、法属圭亚那、圭亚那、厄瓜多尔、委内瑞拉、秘鲁"
+   },
+   "latin": "Neocapritermes taracua",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-taracua/",
+   "rank": "species",
+   "slug": "neocapritermes-taracua",
+   "zh": "塔拉夸新扭白蚁"
+  },
+  {
+   "authorship": "Constantino, 1991",
+   "distribution": {
+    "en": "Brazil",
+    "es": "Brasil",
+    "zh": "巴西"
+   },
+   "latin": "Neocapritermes unicornis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-unicornis/",
+   "rank": "species",
+   "slug": "neocapritermes-unicornis",
+   "zh": "独角新扭白蚁"
+  },
+  {
+   "authorship": "Krishna & Araujo, 1968",
+   "distribution": {
+    "en": "Brazil, Colombia, Peru",
+    "es": "Brasil, Colombia, Perú",
+    "zh": "巴西、哥伦比亚、秘鲁"
+   },
+   "latin": "Neocapritermes utiariti",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-utiariti/",
+   "rank": "species",
+   "slug": "neocapritermes-utiariti",
+   "zh": "乌蒂亚里蒂新扭白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1906",
+   "distribution": {
+    "en": "Peru, Brazil, Ecuador",
+    "es": "Perú, Brasil, Ecuador",
+    "zh": "秘鲁、巴西、厄瓜多尔"
+   },
+   "latin": "Neocapritermes villosus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/neocapritermes-villosus/",
+   "rank": "species",
+   "slug": "neocapritermes-villosus",
+   "zh": "密毛新扭白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/neocapritermes/",
+ "slug": "neocapritermes",
+ "version": "2026.11.21",
+ "zh": "新扭白蚁属"
+}

@@ -1,0 +1,241 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/anacanthotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "teletisoptera",
+   "latin": "Teletisoptera",
+   "zh": "远等翅类"
+  },
+  "family": {
+   "id": "hodotermitidae",
+   "latin": "Hodotermitidae",
+   "zh": "草白蚁科"
+  },
+  "genus": {
+   "id": "anacanthotermes",
+   "latin": "Anacanthotermes",
+   "zh": "无刺白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 16,
+  "subspecies": 0
+ },
+ "latin": "Anacanthotermes",
+ "members": [
+  {
+   "authorship": "Jacobson, 1905",
+   "distribution": {
+    "en": "Middle East, Kazakhstan, Uzbekistan, Iran, Turkmenistan",
+    "es": "Oriente Medio, Kazajistán, Uzbekistán, Irán, Turkmenistán",
+    "zh": "中东、哈萨克斯坦、乌兹别克斯坦、伊朗、土库曼斯坦"
+   },
+   "latin": "Anacanthotermes ahngerianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-ahngerianus/",
+   "rank": "species",
+   "slug": "anacanthotermes-ahngerianus",
+   "zh": "安格无刺白蚁"
+  },
+  {
+   "authorship": "Vasiljev, 1911",
+   "distribution": {
+    "en": "Kazakhstan",
+    "es": "Kazajistán",
+    "zh": "哈萨克斯坦"
+   },
+   "latin": "Anacanthotermes baeckmannianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-baeckmannianus/",
+   "rank": "species",
+   "slug": "anacanthotermes-baeckmannianus",
+   "zh": "贝克曼无刺白蚁"
+  },
+  {
+   "authorship": "Akhtar, 1974",
+   "distribution": {
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "zh": "巴基斯坦"
+   },
+   "latin": "Anacanthotermes baluchistanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-baluchistanicus/",
+   "rank": "species",
+   "slug": "anacanthotermes-baluchistanicus",
+   "zh": "俾路支无刺白蚁"
+  },
+  {
+   "authorship": "Ghayourfar, 1998",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Anacanthotermes esmailii",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-esmailii/",
+   "rank": "species",
+   "slug": "anacanthotermes-esmailii",
+   "zh": "艾斯梅尔无刺白蚁"
+  },
+  {
+   "authorship": "Ravan & Akhtar, 1999",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Anacanthotermes gurganiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-gurganiensis/",
+   "rank": "species",
+   "slug": "anacanthotermes-gurganiensis",
+   "zh": "戈尔甘无刺白蚁"
+  },
+  {
+   "authorship": "Ravan & Akhtar, 1993",
+   "distribution": {
+    "en": "Iran",
+    "es": "Irán",
+    "zh": "伊朗"
+   },
+   "latin": "Anacanthotermes iranicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-iranicus/",
+   "rank": "species",
+   "slug": "anacanthotermes-iranicus",
+   "zh": "伊朗无刺白蚁"
+  },
+  {
+   "authorship": "Desneux, 1906",
+   "distribution": {
+    "en": "India, Afghanistan, Iran, Pakistan",
+    "es": "India, Afganistán, Irán, Pakistán",
+    "zh": "印度、阿富汗、伊朗、巴基斯坦"
+   },
+   "latin": "Anacanthotermes macrocephalus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-macrocephalus/",
+   "rank": "species",
+   "slug": "anacanthotermes-macrocephalus",
+   "zh": "大头无刺白蚁"
+  },
+  {
+   "authorship": "Vasiljev, 1911",
+   "distribution": {
+    "en": "Turkmenistan",
+    "es": "Turkmenistán",
+    "zh": "土库曼斯坦"
+   },
+   "latin": "Anacanthotermes murgabicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-murgabicus/",
+   "rank": "species",
+   "slug": "anacanthotermes-murgabicus",
+   "zh": "穆尔加布无刺白蚁"
+  },
+  {
+   "authorship": "Burmeister, 1839",
+   "distribution": {
+    "en": "North Africa to Middle East, Sudan, Egypt, Morocco, Israel, etc., Algeria, Kuwait, Libya, Oman, Qatar, Saudi Arabia, Tunisia, Western Sahara, Yemen",
+    "es": "África del Norte hasta Oriente Medio, Sudán, Egipto, Marruecos, Israel, etc, Argelia, Kuwait, Libia, Omán, Catar, Arabia Saudita, Túnez, Sáhara Occidental, Yemen",
+    "zh": "北非至中东、苏丹、埃及、摩洛哥、以色列等、阿尔及利亚、科威特、利比亚、阿曼、卡塔尔、沙特阿拉伯、突尼斯、西撒哈拉、也门"
+   },
+   "latin": "Anacanthotermes ochraceus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-ochraceus/",
+   "rank": "species",
+   "slug": "anacanthotermes-ochraceus",
+   "zh": "黄赭无刺白蚁"
+  },
+  {
+   "authorship": "Chhotani & Bose, 1982",
+   "distribution": {
+    "en": "Saudi Arabia",
+    "es": "Arabia Saudita",
+    "zh": "沙特阿拉伯"
+   },
+   "latin": "Anacanthotermes saudiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-saudiensis/",
+   "rank": "species",
+   "slug": "anacanthotermes-saudiensis",
+   "zh": "沙特无刺白蚁"
+  },
+  {
+   "authorship": "Al-Alawy, Abdul-Rassoul & Al-Azawi, 1990",
+   "distribution": {
+    "en": "Iraq",
+    "es": "Irak",
+    "zh": "伊拉克"
+   },
+   "latin": "Anacanthotermes sawensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-sawensis/",
+   "rank": "species",
+   "slug": "anacanthotermes-sawensis",
+   "zh": "塞瓦无刺白蚁"
+  },
+  {
+   "authorship": "Jacobson, 1905",
+   "distribution": {
+    "en": "Middle East, Iran, Afghanistan, Turkmenistan",
+    "es": "Oriente Medio, Irán, Afganistán, Turkmenistán",
+    "zh": "中东、伊朗、阿富汗、土库曼斯坦"
+   },
+   "latin": "Anacanthotermes septentrionalis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-septentrionalis/",
+   "rank": "species",
+   "slug": "anacanthotermes-septentrionalis",
+   "zh": "北方无刺白蚁"
+  },
+  {
+   "authorship": "Jacobson, 1905",
+   "distribution": {
+    "en": "Middle East, Uzbekistan, Kazakhstan, Iran, Tajikistan, Turkmenistan",
+    "es": "Oriente Medio, Uzbekistán, Kazajistán, Irán, Tayikistán, Turkmenistán",
+    "zh": "中东、乌兹别克斯坦、哈萨克斯坦、伊朗、塔吉克斯坦、土库曼斯坦"
+   },
+   "latin": "Anacanthotermes turkestanicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-turkestanicus/",
+   "rank": "species",
+   "slug": "anacanthotermes-turkestanicus",
+   "zh": "土耳其斯坦无刺白蚁"
+  },
+  {
+   "authorship": "Navás, 1911",
+   "distribution": {
+    "en": "Middle East, Israel, Jordan, Palestine, Iraq, Saudi Arabia, Turkey",
+    "es": "Oriente Medio, Israel, Jordania, Palestina, Irak, Arabia Saudita, Turquía",
+    "zh": "中东、以色列、约旦、巴勒斯坦、伊拉克、沙特阿拉伯、土耳其"
+   },
+   "latin": "Anacanthotermes ubachi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-ubachi/",
+   "rank": "species",
+   "slug": "anacanthotermes-ubachi",
+   "zh": "乌巴齐无刺白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Middle East, Iran, Afghanistan, Iraq, Kuwait, Pakistan, Saudi Arabia",
+    "es": "Oriente Medio, Irán, Afganistán, Irak, Kuwait, Pakistán, Arabia Saudita",
+    "zh": "中东、伊朗、阿富汗、伊拉克、科威特、巴基斯坦、沙特阿拉伯"
+   },
+   "latin": "Anacanthotermes vagans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-vagans/",
+   "rank": "species",
+   "slug": "anacanthotermes-vagans",
+   "zh": "游荡无刺白蚁"
+  },
+  {
+   "authorship": "König, 1779",
+   "distribution": {
+    "en": "India, Sri Lanka",
+    "es": "India, Sri Lanka",
+    "zh": "印度、斯里兰卡"
+   },
+   "latin": "Anacanthotermes viarum",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-viarum/",
+   "rank": "species",
+   "slug": "anacanthotermes-viarum",
+   "zh": "小径无刺白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/anacanthotermes/",
+ "slug": "anacanthotermes",
+ "version": "2026.11.21",
+ "zh": "无刺白蚁属"
+}

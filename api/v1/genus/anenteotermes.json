@@ -1,0 +1,180 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/anenteotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "anenteotermes",
+   "latin": "Anenteotermes",
+   "zh": "无甲白蚁属"
+  },
+  "subfamily": {
+   "id": "apicotermitinae",
+   "latin": "Apicotermitinae",
+   "zh": "尖白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 11,
+  "subspecies": 0
+ },
+ "latin": "Anenteotermes",
+ "members": [
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Republic of the Congo, Democratic Republic of the Congo",
+    "es": "República del Congo, República Democrática del Congo",
+    "zh": "刚果共和国、刚果民主共和国"
+   },
+   "latin": "Anenteotermes amachetus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-amachetus/",
+   "rank": "species",
+   "slug": "anenteotermes-amachetus",
+   "zh": "无刀无甲白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Cameroon, Gambia, Tanzania",
+    "es": "Camerún, Gambia, Tanzania",
+    "zh": "喀麦隆、冈比亚、坦桑尼亚"
+   },
+   "latin": "Anenteotermes ateuchestes",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-ateuchestes/",
+   "rank": "species",
+   "slug": "anenteotermes-ateuchestes",
+   "zh": "无锐无甲白蚁"
+  },
+  {
+   "authorship": "Scheffrahn, 2018",
+   "distribution": {
+    "en": "Republic of the Congo, Cameroon",
+    "es": "República del Congo, Camerún",
+    "zh": "刚果共和国、喀麦隆"
+   },
+   "latin": "Anenteotermes cherubimi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-cherubimi/",
+   "rank": "species",
+   "slug": "anenteotermes-cherubimi",
+   "zh": "小天使无甲白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Democratic Republic of the Congo",
+    "es": "República Democrática del Congo",
+    "zh": "刚果民主共和国"
+   },
+   "latin": "Anenteotermes cicur",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-cicur/",
+   "rank": "species",
+   "slug": "anenteotermes-cicur",
+   "zh": "温顺无甲白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Republic of the Congo, Democratic Republic of the Congo, Malawi",
+    "es": "República del Congo, República Democrática del Congo, Malaui",
+    "zh": "刚果共和国、刚果民主共和国、马拉维"
+   },
+   "latin": "Anenteotermes cnaphorus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-cnaphorus/",
+   "rank": "species",
+   "slug": "anenteotermes-cnaphorus",
+   "zh": "笨神无甲白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Democratic Republic of the Congo, Uganda, Zambia",
+    "es": "República Democrática del Congo, Uganda, Zambia",
+    "zh": "刚果民主共和国、乌干达、赞比亚"
+   },
+   "latin": "Anenteotermes disluctans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-disluctans/",
+   "rank": "species",
+   "slug": "anenteotermes-disluctans",
+   "zh": "不斗无甲白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Sudan",
+    "es": "Sudán",
+    "zh": "苏丹"
+   },
+   "latin": "Anenteotermes hemerus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-hemerus/",
+   "rank": "species",
+   "slug": "anenteotermes-hemerus",
+   "zh": "肱骨无甲白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Ivory Coast, Nigeria",
+    "es": "Costa de Marfil, Nigeria",
+    "zh": "科特迪瓦、尼日利亚"
+   },
+   "latin": "Anenteotermes improcinctus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-improcinctus/",
+   "rank": "species",
+   "slug": "anenteotermes-improcinctus",
+   "zh": "无备无甲白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "Kenya, Malawi",
+    "es": "Kenia, Malaui",
+    "zh": "肯尼亚、马拉维"
+   },
+   "latin": "Anenteotermes improelatans",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-improelatans/",
+   "rank": "species",
+   "slug": "anenteotermes-improelatans",
+   "zh": "不变无甲白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1911",
+   "distribution": {
+    "en": "Cameroon, Republic of the Congo, Democratic Republic of the Congo",
+    "es": "Camerún, República del Congo, República Democrática del Congo",
+    "zh": "喀麦隆、刚果共和国、刚果民主共和国"
+   },
+   "latin": "Anenteotermes nanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-nanus/",
+   "rank": "species",
+   "slug": "anenteotermes-nanus",
+   "zh": "侏儒无甲白蚁"
+  },
+  {
+   "authorship": "Sands, 1972",
+   "distribution": {
+    "en": "West Africa, Central Africa, Congo Basin",
+    "es": "África occidental, África central, cuenca del Congo",
+    "zh": "西非、中非、刚果盆地"
+   },
+   "latin": "Anenteotermes polyscolus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-polyscolus/",
+   "rank": "species",
+   "slug": "anenteotermes-polyscolus",
+   "zh": "多魁无甲白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/anenteotermes/",
+ "slug": "anenteotermes",
+ "version": "2026.11.21",
+ "zh": "无甲白蚁属"
+}

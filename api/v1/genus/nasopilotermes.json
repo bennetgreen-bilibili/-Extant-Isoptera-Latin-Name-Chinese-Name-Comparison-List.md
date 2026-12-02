@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/nasopilotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "nasopilotermes",
+   "latin": "Nasopilotermes",
+   "zh": "棘象白蚁属"
+  },
+  "subfamily": {
+   "id": "nasutitermitinae",
+   "latin": "Nasutitermitinae",
+   "zh": "象白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Nasopilotermes",
+ "members": [
+  {
+   "authorship": "He, 1988",
+   "distribution": {
+    "en": "China (Jiangxi)",
+    "es": "China (Jiangxi)",
+    "zh": "中国江西"
+   },
+   "latin": "Nasopilotermes jiangxiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/nasopilotermes-jiangxiensis/",
+   "rank": "species",
+   "slug": "nasopilotermes-jiangxiensis",
+   "zh": "江西棘象白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/nasopilotermes/",
+ "slug": "nasopilotermes",
+ "version": "2026.11.21",
+ "zh": "棘象白蚁属"
+}

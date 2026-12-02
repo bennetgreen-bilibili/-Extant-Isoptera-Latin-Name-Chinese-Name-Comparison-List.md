@@ -1,0 +1,46 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/mastotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "isoptera",
+   "latin": "Extant Isoptera",
+   "zh": "现存等翅下目"
+  },
+  "family": {
+   "id": "mastotermitidae",
+   "latin": "Mastotermitidae",
+   "zh": "澳白蚁科"
+  },
+  "genus": {
+   "id": "mastotermes",
+   "latin": "Mastotermes",
+   "zh": "澳白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Mastotermes",
+ "members": [
+  {
+   "authorship": "Froggatt, 1897",
+   "distribution": {
+    "en": "northern Australia, tropical northern region, introduced: Papua New Guinea",
+    "es": "Australia septentrional, tropical northern region, introducido: Papúa Nueva Guinea",
+    "zh": "澳大利亚北部、热带北部地区、引入：巴布亚新几内亚"
+   },
+   "latin": "Mastotermes darwiniensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/mastotermes-darwiniensis/",
+   "rank": "species",
+   "slug": "mastotermes-darwiniensis",
+   "zh": "达尔文澳白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/mastotermes/",
+ "slug": "mastotermes",
+ "version": "2026.11.21",
+ "zh": "澳白蚁属"
+}

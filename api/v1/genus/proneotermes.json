@@ -1,0 +1,85 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/proneotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "proneotermes",
+   "latin": "Proneotermes",
+   "zh": "前新白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 4,
+  "subspecies": 0
+ },
+ "latin": "Proneotermes",
+ "members": [
+  {
+   "authorship": "Silvestri, 1901",
+   "distribution": {
+    "en": "Venezuela",
+    "es": "Venezuela",
+    "zh": "委内瑞拉"
+   },
+   "latin": "Proneotermes latifrons",
+   "pageUrl": "https://termite-extant-isoptera.org/species/proneotermes-latifrons/",
+   "rank": "species",
+   "slug": "proneotermes-latifrons",
+   "zh": "宽额前新白蚁"
+  },
+  {
+   "authorship": "Casalla, Scheffrahn & Korb, 2016",
+   "distribution": {
+    "en": "Colombia",
+    "es": "Colombia",
+    "zh": "哥伦比亚"
+   },
+   "latin": "Proneotermes macondianus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/proneotermes-macondianus/",
+   "rank": "species",
+   "slug": "proneotermes-macondianus",
+   "zh": "马康多前新白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1911",
+   "distribution": {
+    "en": "Costa Rica, Guatemala, Honduras, Panama",
+    "es": "Costa Rica, Guatemala, Honduras, Panamá",
+    "zh": "哥斯达黎加、危地马拉、洪都拉斯、巴拿马"
+   },
+   "latin": "Proneotermes perezi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/proneotermes-perezi/",
+   "rank": "species",
+   "slug": "proneotermes-perezi",
+   "zh": "佩雷斯前新白蚁"
+  },
+  {
+   "authorship": "Jurado-Vargas, Méndez-Montiel, García-Díaz & Cruz-de León, 2025",
+   "distribution": {
+    "en": "Mexico (Michoacán)",
+    "es": "México (Michoacán)",
+    "zh": "墨西哥（米却肯州）"
+   },
+   "latin": "Proneotermes tacicuarensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/proneotermes-tacicuarensis/",
+   "rank": "species",
+   "slug": "proneotermes-tacicuarensis",
+   "zh": "塔西夸罗前新白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/proneotermes/",
+ "slug": "proneotermes",
+ "version": "2026.11.21",
+ "zh": "前新白蚁属"
+}

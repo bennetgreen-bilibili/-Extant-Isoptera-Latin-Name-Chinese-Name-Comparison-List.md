@@ -1,0 +1,88 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/zootermopsis.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "teletisoptera",
+   "latin": "Teletisoptera",
+   "zh": "远等翅类"
+  },
+  "family": {
+   "id": "archotermopsidae",
+   "latin": "Archotermopsidae",
+   "zh": "古白蚁科"
+  },
+  "genus": {
+   "id": "zootermopsis",
+   "latin": "Zootermopsis",
+   "zh": "动白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 3,
+  "subspecies": 2
+ },
+ "latin": "Zootermopsis",
+ "members": [
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "West Coast of North America, United States, British Columbia (Canada), Mexico; introduced: Hawaii (United States)",
+    "es": "costa occidental de Norteamérica, Estados Unidos, Columbia Británica (Canadá), México; introducido: Hawái (Estados Unidos)",
+    "zh": "北美西海岸、美国、加拿大不列颠哥伦比亚、墨西哥；引入：夏威夷（美国）"
+   },
+   "latin": "Zootermopsis angusticollis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/zootermopsis-angusticollis/",
+   "rank": "species",
+   "slug": "zootermopsis-angusticollis",
+   "zh": "狭颈动白蚁"
+  },
+  {
+   "authorship": "Banks, 1906",
+   "distribution": {
+    "en": "southwestern North America, United States, Mexico",
+    "es": "sudoeste de Norteamérica, Estados Unidos, México",
+    "zh": "北美西南部、美国、墨西哥"
+   },
+   "latin": "Zootermopsis laticeps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/zootermopsis-laticeps/",
+   "rank": "species",
+   "slug": "zootermopsis-laticeps",
+   "zh": "宽头动白蚁"
+  },
+  {
+   "authorship": "Hagen, 1874",
+   "latin": "Zootermopsis nevadensis nevadensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/zootermopsis-nevadensis-nevadensis/",
+   "rank": "subspecies",
+   "slug": "zootermopsis-nevadensis-nevadensis",
+   "zh": "指名亚种"
+  },
+  {
+   "authorship": "Haverty & Thorne, 1989",
+   "latin": "Zootermopsis nevadensis nuttingi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/zootermopsis-nevadensis-nuttingi/",
+   "rank": "subspecies",
+   "slug": "zootermopsis-nevadensis-nuttingi",
+   "zh": "纳丁亚种"
+  },
+  {
+   "authorship": "Hagen, 1874",
+   "distribution": {
+    "en": "western North America, western United States, western Canada, Mexico, introduced: Japan",
+    "es": "oeste de Norteamérica, oeste de Estados Unidos, Canadá occidental, México, introducido: Japón",
+    "zh": "北美西部、美国西部、加拿大西部、墨西哥、引入：日本"
+   },
+   "latin": "Zootermopsis nevadensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/zootermopsis-nevadensis/",
+   "rank": "species",
+   "slug": "zootermopsis-nevadensis",
+   "zh": "内华达动白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/zootermopsis/",
+ "slug": "zootermopsis",
+ "version": "2026.11.21",
+ "zh": "动白蚁属"
+}

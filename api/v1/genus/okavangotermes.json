@@ -1,0 +1,63 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/okavangotermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "okavangotermes",
+   "latin": "Okavangotermes",
+   "zh": "奥卡万戈白蚁属"
+  },
+  "subfamily": {
+   "id": "cubitermitinae",
+   "latin": "Cubitermitinae",
+   "zh": "方白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 2,
+  "subspecies": 0
+ },
+ "latin": "Okavangotermes",
+ "members": [
+  {
+   "authorship": "Coaton, 1971",
+   "distribution": {
+    "en": "Angola, Namibia",
+    "es": "Angola, Namibia",
+    "zh": "安哥拉、纳米比亚"
+   },
+   "latin": "Okavangotermes giessi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/okavangotermes-giessi/",
+   "rank": "species",
+   "slug": "okavangotermes-giessi",
+   "zh": "吉斯奥卡万戈白蚁"
+  },
+  {
+   "authorship": "Sands, 1995",
+   "distribution": {
+    "en": "Ghana",
+    "es": "Ghana",
+    "zh": "加纳"
+   },
+   "latin": "Okavangotermes guineensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/okavangotermes-guineensis/",
+   "rank": "species",
+   "slug": "okavangotermes-guineensis",
+   "zh": "几内亚奥卡万戈白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/okavangotermes/",
+ "slug": "okavangotermes",
+ "version": "2026.11.21",
+ "zh": "奥卡万戈白蚁属"
+}

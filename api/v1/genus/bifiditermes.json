@@ -1,0 +1,189 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/bifiditermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "icoisoptera",
+   "latin": "Icoisoptera",
+   "zh": "近等翅类"
+  },
+  "family": {
+   "id": "kalotermitidae",
+   "latin": "Kalotermitidae",
+   "zh": "木白蚁科"
+  },
+  "genus": {
+   "id": "bifiditermes",
+   "latin": "Bifiditermes",
+   "zh": "双裂白蚁属"
+  },
+  "subfamily": null
+ },
+ "counts": {
+  "species": 12,
+  "subspecies": 0
+ },
+ "latin": "Bifiditermes",
+ "members": [
+  {
+   "authorship": "Wilkinson, 1959",
+   "distribution": {
+    "en": "East Africa",
+    "es": "África oriental",
+    "zh": "东非"
+   },
+   "latin": "Bifiditermes angulatus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-angulatus/",
+   "rank": "species",
+   "slug": "bifiditermes-angulatus",
+   "zh": "角状双裂白蚁"
+  },
+  {
+   "authorship": "Gardner, 1945",
+   "distribution": {
+    "en": "India, Pakistan",
+    "es": "India, Pakistán",
+    "zh": "印度、巴基斯坦"
+   },
+   "latin": "Bifiditermes beesoni",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-beesoni/",
+   "rank": "species",
+   "slug": "bifiditermes-beesoni",
+   "zh": "比森双裂白蚁"
+  },
+  {
+   "authorship": "Haviland, 1898",
+   "distribution": {
+    "en": "South Africa, Kenya, Tanzania",
+    "es": "Sudáfrica, Kenia, Tanzania",
+    "zh": "南非、肯尼亚、坦桑尼亚"
+   },
+   "latin": "Bifiditermes durbanensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-durbanensis/",
+   "rank": "species",
+   "slug": "bifiditermes-durbanensis",
+   "zh": "德班双裂白蚁"
+  },
+  {
+   "authorship": "Hagen, 1858",
+   "distribution": {
+    "en": "Australia, New Zealand",
+    "es": "Australia, Nueva Zelanda",
+    "zh": "澳大利亚、新西兰"
+   },
+   "latin": "Bifiditermes improbus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-improbus/",
+   "rank": "species",
+   "slug": "bifiditermes-improbus",
+   "zh": "不诚双裂白蚁"
+  },
+  {
+   "authorship": "Holmgren, 1913",
+   "distribution": {
+    "en": "India, Indonesia, Thailand",
+    "es": "India, Indonesia, Tailandia",
+    "zh": "印度、印度尼西亚、泰国"
+   },
+   "latin": "Bifiditermes indicus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-indicus/",
+   "rank": "species",
+   "slug": "bifiditermes-indicus",
+   "zh": "印度双裂白蚁"
+  },
+  {
+   "authorship": "Sjöstedt, 1915",
+   "distribution": {
+    "en": "Africa",
+    "es": "África",
+    "zh": "非洲"
+   },
+   "latin": "Bifiditermes jeannelanus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-jeannelanus/",
+   "rank": "species",
+   "slug": "bifiditermes-jeannelanus",
+   "zh": "让内尔双裂白蚁"
+  },
+  {
+   "authorship": "Wasmann, 1897",
+   "distribution": {
+    "en": "Madagascar, Comoros",
+    "es": "Madagascar, Comoras",
+    "zh": "马达加斯加、科摩罗"
+   },
+   "latin": "Bifiditermes madagascariensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-madagascariensis/",
+   "rank": "species",
+   "slug": "bifiditermes-madagascariensis",
+   "zh": "马达加斯加双裂白蚁"
+  },
+  {
+   "authorship": "Harris, 1948",
+   "distribution": {
+    "en": "Kenya, Democratic Republic of the Congo, Sudan, Tanzania, Uganda",
+    "es": "Kenia, República Democrática del Congo, Sudán, Tanzania, Uganda",
+    "zh": "肯尼亚、刚果民主共和国、苏丹、坦桑尼亚、乌干达"
+   },
+   "latin": "Bifiditermes mutubae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-mutubae/",
+   "rank": "species",
+   "slug": "bifiditermes-mutubae",
+   "zh": "榕树双裂白蚁"
+  },
+  {
+   "authorship": "Kemner, 1932",
+   "distribution": {
+    "en": "Sri Lanka, India",
+    "es": "Sri Lanka, India",
+    "zh": "斯里兰卡、印度"
+   },
+   "latin": "Bifiditermes pintoi",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-pintoi/",
+   "rank": "species",
+   "slug": "bifiditermes-pintoi",
+   "zh": "平托双裂白蚁"
+  },
+  {
+   "authorship": "Hollande, 1982",
+   "distribution": {
+    "en": "Spain",
+    "es": "España",
+    "zh": "西班牙"
+   },
+   "latin": "Bifiditermes rogierae",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-rogierae/",
+   "rank": "species",
+   "slug": "bifiditermes-rogierae",
+   "zh": "罗吉尔双裂白蚁"
+  },
+  {
+   "authorship": "Coaton, 1949",
+   "distribution": {
+    "en": "Namibia, South Africa, Tanzania, Zambia, Zimbabwe",
+    "es": "Namibia, Sudáfrica, Tanzania, Zambia, Zimbabue",
+    "zh": "纳米比亚、南非、坦桑尼亚、赞比亚、津巴布韦"
+   },
+   "latin": "Bifiditermes sibayiensis",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-sibayiensis/",
+   "rank": "species",
+   "slug": "bifiditermes-sibayiensis",
+   "zh": "斯巴艺双裂白蚁"
+  },
+  {
+   "authorship": "Wilkinson, 1959",
+   "distribution": {
+    "en": "Kenya, Uganda",
+    "es": "Kenia, Uganda",
+    "zh": "肯尼亚、乌干达"
+   },
+   "latin": "Bifiditermes sylvaticus",
+   "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-sylvaticus/",
+   "rank": "species",
+   "slug": "bifiditermes-sylvaticus",
+   "zh": "森林双裂白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/bifiditermes/",
+ "slug": "bifiditermes",
+ "version": "2026.11.21",
+ "zh": "双裂白蚁属"
+}

@@ -1,0 +1,50 @@
+{
+ "apiUrl": "https://termite-extant-isoptera.org/api/v1/genus/protohamitermes.json",
+ "apiVersion": "1",
+ "classification": {
+  "clade": {
+   "id": "geoisoptera",
+   "latin": "Geoisoptera",
+   "zh": "土栖等翅类"
+  },
+  "family": {
+   "id": "termitidae",
+   "latin": "Termitidae",
+   "zh": "白蚁科"
+  },
+  "genus": {
+   "id": "protohamitermes",
+   "latin": "Protohamitermes",
+   "zh": "始钩白蚁属"
+  },
+  "subfamily": {
+   "id": "protohamitermitinae",
+   "latin": "Protohamitermitinae",
+   "zh": "始钩白蚁亚科"
+  }
+ },
+ "counts": {
+  "species": 1,
+  "subspecies": 0
+ },
+ "latin": "Protohamitermes",
+ "members": [
+  {
+   "authorship": "Holmgren, 1912",
+   "distribution": {
+    "en": "Brunei, Indonesia, Malaysia",
+    "es": "Brunéi, Indonesia, Malasia",
+    "zh": "文莱、印度尼西亚、马来西亚"
+   },
+   "latin": "Protohamitermes globiceps",
+   "pageUrl": "https://termite-extant-isoptera.org/species/protohamitermes-globiceps/",
+   "rank": "species",
+   "slug": "protohamitermes-globiceps",
+   "zh": "球头始钩白蚁"
+  }
+ ],
+ "pageUrl": "https://termite-extant-isoptera.org/genus/protohamitermes/",
+ "slug": "protohamitermes",
+ "version": "2026.11.21",
+ "zh": "始钩白蚁属"
+}
