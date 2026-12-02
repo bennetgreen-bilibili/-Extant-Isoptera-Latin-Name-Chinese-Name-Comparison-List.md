@@ -54,7 +54,7 @@
       network: '网络请求失败：可能是服务商不允许浏览器直连（CORS），或接口地址填错。',
       badBase: '接口地址需以 http:// 或 https:// 开头。',
       missing: '请把服务商、模型与 API Key 填齐。',
-      getKey: '获取 API Key', sources: '来源', you: '你', assistant: '助手',
+      sources: '来源', you: '你', assistant: '助手',
       emptyReply: '服务商返回了空回答。', fragments: '站点片段',
       question: '问题', citeNote: '回答只依据上列片段；[n] 为片段编号。'
     },
@@ -78,7 +78,7 @@
       network: 'Network request failed: the provider may not allow direct browser calls (CORS), or the base URL is wrong.',
       badBase: 'The base URL must start with http:// or https://.',
       missing: 'Fill in the provider, model and API key.',
-      getKey: 'Get an API key', sources: 'Sources', you: 'You', assistant: 'Assistant',
+      sources: 'Sources', you: 'You', assistant: 'Assistant',
       emptyReply: 'The provider returned an empty answer.', fragments: 'Excerpts',
       question: 'Question', citeNote: 'Answers use only the excerpts above; [n] is the excerpt number.'
     },
@@ -102,7 +102,7 @@
       network: 'Falló la red: puede que el proveedor no permita llamadas directas desde el navegador (CORS) o que la URL base sea incorrecta.',
       badBase: 'La URL base debe empezar por http:// o https://.',
       missing: 'Complete el proveedor, el modelo y la clave de API.',
-      getKey: 'Obtener una clave', sources: 'Fuentes', you: 'Usted', assistant: 'Asistente',
+      sources: 'Fuentes', you: 'Usted', assistant: 'Asistente',
       emptyReply: 'El proveedor devolvió una respuesta vacía.', fragments: 'Fragmentos',
       question: 'Pregunta', citeNote: 'La respuesta usa solo los fragmentos anteriores; [n] es el número del fragmento.'
     }
@@ -122,31 +122,25 @@
     openai: {
       label: 'OpenAI', kind: 'openai', base: 'https://api.openai.com/v1',
       models: ['gpt-4.1-mini', 'gpt-4o-mini', 'gpt-4o', 'o4-mini'],
-      help: 'https://platform.openai.com/api-keys'
     },
     anthropic: {
       label: 'Anthropic (Claude)', kind: 'anthropic', base: 'https://api.anthropic.com',
       models: ['claude-sonnet-4-5', 'claude-haiku-4-5', 'claude-3-5-haiku-latest'],
-      help: 'https://console.anthropic.com/settings/keys'
     },
     gemini: {
       label: 'Google Gemini', kind: 'gemini', base: 'https://generativelanguage.googleapis.com/v1beta',
       models: ['gemini-2.5-flash', 'gemini-2.5-pro', 'gemini-2.5-flash-lite'],
-      help: 'https://aistudio.google.com/apikey'
     },
     deepseek: {
       label: 'DeepSeek', kind: 'openai', base: 'https://api.deepseek.com',
       models: ['deepseek-chat', 'deepseek-reasoner'],
-      help: 'https://platform.deepseek.com/api_keys'
     },
     openrouter: {
       label: 'OpenRouter', kind: 'openai', base: 'https://openrouter.ai/api/v1',
       models: ['google/gemini-2.5-flash', 'openai/gpt-4.1-mini', 'anthropic/claude-sonnet-4.5'],
-      help: 'https://openrouter.ai/keys'
     },
     custom: {
       label: 'OpenAI-compatible endpoint', kind: 'openai', base: '', models: [],
-      help: ''
     }
   };
   var PROVIDER_ORDER = ['openai', 'anthropic', 'gemini', 'deepseek', 'openrouter', 'custom'];
@@ -266,8 +260,6 @@
     rememberLabel.appendChild(el('span', {}, T.remember));
     row2.appendChild(rememberLabel);
 
-    S.help = el('a', { class: 'ai-byok-help', href: '#', target: '_blank', rel: 'noopener noreferrer' }, T.getKey + ' ↗');
-    S.help.hidden = true;
     S.status = el('p', { class: 'ai-byok-settings-status', role: 'status' }, '');
     S.save = el('button', { class: 'ai-byok-btn ai-byok-btn-primary', type: 'button' }, T.save);
     S.clear = el('button', { class: 'ai-byok-btn', type: 'button' }, T.clear);
@@ -275,7 +267,6 @@
     var actions = el('div', { class: 'ai-byok-settings-actions' });
     actions.appendChild(S.save);
     actions.appendChild(S.clear);
-    actions.appendChild(S.help);
 
     var note = el('p', { class: 'ai-byok-hint' }, T.privacy + ' ' + T.rememberNote);
 
@@ -319,12 +310,6 @@
     S.model.placeholder = p.models[0] || T.modelPh;
     renderModels(id);
     if (!S.model.value.trim() && p.models.length) S.model.value = p.models[0];
-    if (p.help) {
-      S.help.href = p.help;
-      S.help.hidden = false;
-    } else {
-      S.help.hidden = true;
-    }
     S.status.textContent = '';
   }
 
@@ -340,10 +325,6 @@
     S.model.placeholder = (p && p.models[0]) || T.modelPh;
     S.base.placeholder = T.basePh;
     S.key.placeholder = T.keyPh;
-    if (p && p.help) {
-      S.help.href = p.help;
-      S.help.hidden = false;
-    }
   }
 
   function saveSettings() {
