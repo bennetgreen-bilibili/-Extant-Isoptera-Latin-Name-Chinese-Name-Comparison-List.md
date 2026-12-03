@@ -1,7 +1,7 @@
 {
  "latin": "Verrucositermes",
  "zh": "疣白蚁属",
- "fetched_at": "2026-10-30T16:54:52Z",
+ "fetched_at": "2026-12-03T03:07:54Z",
  "papers": [
   {
    "id": "https://openalex.org/W4320928990",
@@ -31,6 +31,30 @@
    "abstract": "",
    "abstract_source": "",
    "abstract_chars": 0,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W7157516456",
+   "openalex_url": "https://openalex.org/W7157516456",
+   "doi": "",
+   "doi_url": "",
+   "title": "Subulitermes branch.",
+   "year": 1960,
+   "date": "1960-01-01",
+   "authors": [
+    "Alfred Edwards Emerson"
+   ],
+   "venue": "American Museum Novitates",
+   "type": "article",
+   "language": "en",
+   "cited_by": 0,
+   "oa_url": "",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "abstract": "\"Four new genera and four new species of nasute termites on the Subulitermes branch of the subfamily Nasutitermitinae of the family Termitidae are described and figured from the rain-forest formation of the Belgian Congo: Verrucositermes, new genus, with V. tuberosus, new species, as the type species, is described from the imago, soldier, and worker castes. Afrosubulitermes, new genus, with A. congoensis, new species, as the type species, is described from the soldier and worker castes. Postsubulitermes, new genus, with P. parviconstrictus, new species, as the type species, is described from the imago, soldier, and worker castes. Tarditermes, new genus, with T. contracolor, new species, as the type species, is described from the imago and soldier castes. Trinervitermes hainesi (Fuller), new combination, is tentatively proposed for the species described by Fuller (1922, p. 115) under the name 'Subulitermes hainesi'\"--P. 19-20.",
+   "abstract_source": "openalex",
+   "abstract_chars": 939,
    "abstract_truncated": false
   }
  ]

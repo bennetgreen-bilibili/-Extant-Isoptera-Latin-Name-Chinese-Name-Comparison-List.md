@@ -1,7 +1,7 @@
 {
  "latin": "Xylochomitermes",
  "zh": "木堆白蚁属",
- "fetched_at": "2026-10-30T16:54:53Z",
+ "fetched_at": "2026-12-03T03:07:56Z",
  "papers": [
   {
    "id": "https://openalex.org/W2162502786",
@@ -22,7 +22,7 @@
    "venue": "Functional Ecology",
    "type": "article",
    "language": "en",
-   "cited_by": 50,
+   "cited_by": 54,
    "oa_url": "",
    "volume": "12",
    "issue": "4",
@@ -30,6 +30,31 @@
    "abstract": "1. Carbon (δ13C) and nitrogen (δ15N) stable isotope ratios of termites (Isoptera) were examined in Darwin, northern Australia. It is suggested that the stable isotope technique, together with phylogenetics, is a useful tool to understand the evolution of functional groups in detritivores. 2. A high δ15N value was observed in the Termes‐Capritermes branch of the subfamily Termitinae and the genus Amitermes, two distinct taxonomic groups that evolved from wood‐feeding to soil‐feeding in Australia. Among eight Termes‐Capritermes branch species, only two species (Xylochomitermes melvillensis and Ephelotermes melachoma) were discernible as wood/soil interface feeders, the remaining six species analysed were soil‐feeders, where the diet preference was identified by using δ15N of workers. 3. The Termes‐Capritermes group in Australia contains both wood/soil interface feeders and soil‐feeders, whereas wood/soil interface feeders in Cameroon are from the Termes‐Capritermes branch while soil‐feeders are from Cubitermes group. The result confirmed that soil‐feeding forms evolved both in Australia and Africa, but from different phylogenetic groups.",
    "abstract_source": "openalex",
    "abstract_chars": 1153,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W2340180128",
+   "openalex_url": "https://openalex.org/W2340180128",
+   "doi": "10.5281/zenodo.15927895",
+   "doi_url": "https://doi.org/10.5281/zenodo.15927895",
+   "title": "Distribution and characteristics of mound-building termites (Isoptera) in Western Australia",
+   "year": 1998,
+   "date": "1998-01-01",
+   "authors": [
+    "Max Abensperg‐Traun",
+    "D H Perry"
+   ],
+   "venue": "Biodiversity Heritage Library (Smithsonian Institution)",
+   "type": "article",
+   "language": "en",
+   "cited_by": 18,
+   "oa_url": "https://www.biodiversitylibrary.org/part/299231",
+   "volume": "81",
+   "issue": "4",
+   "pages": "",
+   "abstract": "We review here observations on mound-building in the Western Australian termite fauna, based on published data and the combined unpublished observations of the authors (M A- T 1987 -1997, D H P 1950s to 1980s). We also examine the extent to which mounds of different species vary in shape and size across their geographic distribution and the major habitats where they build mounds, and give broad guidelines for identification of the mound-builder. Our observations cover all major regions of the State but are least comprehensive for the tropical Kimberley region.A total of 153 described termite species, from 4 families and 26 genera, are known to occur in Western Australia. Of these, at least 21 species (14 % of species) from two families and seven genera build mounds. Nine species (43 %) are obligate mound-builders. Genera with moundbuilders include the rhinotermitid Coptotermes (3 spp), and the termitid genera Amitermes (2 spp), Drepanotermes (6 spp), Microceroternies (2 spp), Nasutitermes (2 spp), Tumulitermes (5 spp) and Xylochomitermes (1 sp). Three mound-building species are widely distributed north and south of the Tropic of Capricorn, seven species are restricted to parts or all of the south-west, three species are largely restricted to the arid centre, four species are largely restricted to the northern half of the State (including the Kimberley), and four species are west-coastal or near west-coastal in distribution. At least five additional species of Amitermes, Macrognathotermes, Microcerotermes (2 spp) and Xylochomitermes may construct mounds in northern-most Western Australia (Kimberley). Mounds range in height from pavement-like mounds barely rising above the soil surface, to mounds reaching over 4 m in the tropics. Materials used for mound-construction vary from almost pure clay to a mixture of sand and clay, soil and faecal material. Abensperg-Traun, Max and Perry, D H. 1998.\" Distribution and characteristics of mound-building termites (Isoptera) in Western Australia.\" Journal of the",
+   "abstract_source": "openalex",
+   "abstract_chars": 2032,
    "abstract_truncated": false
   },
   {
@@ -46,7 +71,7 @@
    "venue": "Invertebrate Taxonomy",
    "type": "article",
    "language": "en",
-   "cited_by": 41,
+   "cited_by": 47,
    "oa_url": "",
    "volume": "4",
    "issue": "6",

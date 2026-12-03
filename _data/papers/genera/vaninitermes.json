@@ -1,7 +1,7 @@
 {
  "latin": "Vaninitermes",
  "zh": "瓦宁白蚁属",
- "fetched_at": "2026-10-30T16:54:52Z",
+ "fetched_at": "2026-12-03T03:07:49Z",
  "papers": [
   {
    "id": "https://openalex.org/W4280547276",
@@ -18,8 +18,8 @@
    "venue": "Zootaxa",
    "type": "article",
    "language": "en",
-   "cited_by": 6,
-   "oa_url": "https://doi.org/10.11646/zootaxa.5138.4.6",
+   "cited_by": 9,
+   "oa_url": "",
    "volume": "5138",
    "issue": "4",
    "pages": "445-463",

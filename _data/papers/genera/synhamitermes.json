@@ -1,7 +1,7 @@
 {
  "latin": "Synhamitermes",
  "zh": "同钩白蚁属",
- "fetched_at": "2026-10-30T16:54:44Z",
+ "fetched_at": "2026-12-03T03:07:21Z",
  "papers": [
   {
    "id": "https://openalex.org/W7219359060",
@@ -18,7 +18,7 @@
    "venue": "Indian Forester",
    "type": "article",
    "language": "en",
-   "cited_by": 0,
+   "cited_by": 2,
    "oa_url": "",
    "volume": "",
    "issue": "",
@@ -44,7 +44,7 @@
    "venue": "Sociobiology",
    "type": "article",
    "language": "en",
-   "cited_by": 6,
+   "cited_by": 8,
    "oa_url": "http://europepmc.org/abstract/AGR/IND23273605",
    "volume": "39",
    "issue": "3",
@@ -68,7 +68,7 @@
    "venue": "Walailak Journal of Science and Technology (WJST)",
    "type": "article",
    "language": "en",
-   "cited_by": 4,
+   "cited_by": 8,
    "oa_url": "https://wjst.wu.ac.th/index.php/wjst/article/download/12708/2198",
    "volume": "18",
    "issue": "14",

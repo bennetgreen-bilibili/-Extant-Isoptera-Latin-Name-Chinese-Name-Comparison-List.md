@@ -1,56 +1,8 @@
 {
  "latin": "Unguitermes",
  "zh": "爪白蚁属",
- "fetched_at": "2026-10-30T16:54:51Z",
+ "fetched_at": "2026-12-03T03:07:47Z",
  "papers": [
-  {
-   "id": "https://openalex.org/W2626165064",
-   "openalex_url": "https://openalex.org/W2626165064",
-   "doi": "",
-   "doi_url": "",
-   "title": "Four new species of Unguitermes Sjostedt from the Ethiopian region (lsoptera, Termitidae)",
-   "year": 1973,
-   "date": "1973-03-24",
-   "authors": [
-    "J. E. Ruelle"
-   ],
-   "venue": "",
-   "type": "article",
-   "language": "en",
-   "cited_by": 0,
-   "oa_url": "",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "abstract": "",
-   "abstract_source": "",
-   "abstract_chars": 0,
-   "abstract_truncated": false
-  },
-  {
-   "id": "https://openalex.org/W7167226608",
-   "openalex_url": "https://openalex.org/W7167226608",
-   "doi": "10.5281/zenodo.21183462",
-   "doi_url": "https://doi.org/10.5281/zenodo.21183462",
-   "title": "Allonychella notabilis Silvestri 1918",
-   "year": 2026,
-   "date": "2026-05-26",
-   "authors": [
-    "GRAEME B. SMITH"
-   ],
-   "venue": "",
-   "type": "article",
-   "language": "en",
-   "cited_by": 0,
-   "oa_url": "http://treatment.plazi.org/id/1C13C956E082FF50FF423418FB38F87D",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "abstract": "Allonychella notabilis Silvestri, 1918 Allonychella notabilis Silvestri 1918a: 336. Type data: paratypes ♂ ♀ (alcohol) MUSA. Type locality: Guinea (as Gallorum Guinea), Camayenne (Conakry). Type host: Unguitermes acutifrons (Silvestri, 1914) (as Procubitermes acutifrons Silv.) [Termitidae]. Distribution. Guinea. Ecology. Termitophile in nest of Unguitermes acutifrons (Silvestri, 1914) [Termitidae].",
-   "abstract_source": "openalex",
-   "abstract_chars": 401,
-   "abstract_truncated": false
-  },
   {
    "id": "https://openalex.org/W4296049835",
    "openalex_url": "https://openalex.org/W4296049835",
@@ -76,6 +28,81 @@
    "abstract": "In Africa, despite their economic and ecological importance, termites are still relatively unknown. Their systematic remains uncertain, the approximate number of species for many biogeographic areas is underestimated, and there is still confusion in the identification of the species for many genera. This study combined morphological traits with morphometric measurements to determine several species collected in Togo and provided head illustrations of soldiers. Termites were sampled within the frame of transects laid in several landscapes inside three different parks including: Fosse aux Lions, Galangashie, and Fazao Malfakassa. Samples were grouped by morphospecies and measurements of part of the body (length and/or width of head, mandible, pronotum, gula, and hind tibia) were conducted. Twelve termite species including Foraminitermescorniferus, Lepidotermes sp., Noditermes cristifrons, Noditermes sp. 1 and Noditermes sp. 2, Promirotermes holmgren infera, Promirotermes sp., Unguitermes sp., Amitermes evuncifer, A. guineensis, A. truncatus, and A. spinifer were separated and pictured. Ten new species were added to the check list of the country, including five unidentified ones. Further studies such as biomolecular analysis should be carried out in order to clarify the status of these unknown species.",
    "abstract_source": "openalex",
    "abstract_chars": 1320,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W2626165064",
+   "openalex_url": "https://openalex.org/W2626165064",
+   "doi": "",
+   "doi_url": "",
+   "title": "Four new species of Unguitermes Sjostedt from the Ethiopian region (lsoptera, Termitidae)",
+   "year": 1973,
+   "date": "1973-03-24",
+   "authors": [
+    "J. E. Ruelle"
+   ],
+   "venue": "",
+   "type": "article",
+   "language": "en",
+   "cited_by": 3,
+   "oa_url": "",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "abstract": "",
+   "abstract_source": "",
+   "abstract_chars": 0,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W2590512568",
+   "openalex_url": "https://openalex.org/W2590512568",
+   "doi": "",
+   "doi_url": "",
+   "title": "Biodiversité et abondance des termites dans la Réserve Forestière de Yoko (Kisangani, République Démocratique du Congo)",
+   "year": 2016,
+   "date": "2016-01-01",
+   "authors": [
+    "Jean Bakondongama Babapene",
+    "Michel Danakibo Wassi",
+    "Jean-Louis Juakaly Mbumba",
+    "François Malaisse"
+   ],
+   "venue": "ORBi (University of Liège)",
+   "type": "article",
+   "language": "fr",
+   "cited_by": 1,
+   "oa_url": "https://orbi.uliege.be/bitstream/2268/206204/1/N%2040-2-4-termites.pdf",
+   "volume": "40",
+   "issue": "2",
+   "pages": "",
+   "abstract": "Ce travail est une contribution à l’étude de la biodiversité et de l’abondance des termites dans la Réserve Forestière de Yoko à Kisangani. Au total six sorties de terrain ont été effectuées au cours d’une période de 3 mois, de mars à mai 2013. Les récoltes des spécimens se sont déroulées dans trois habitats différents, à savoir, la forêt primaire, la forêt secondaire et la jachère. Nous avons utilisé la méthode standardisée proposée par Jones et Eggleton (2000), qui consiste à tracer un transect de 100 m de long et 2 m de large pour un habitat donné. Au total, 497 spécimens de termites ont été récoltés. Ils appartiennent à une famille les Termitidae, 4 sous-familles, à savoir les Termitinae, Macrotermitinae, Amitermitinae, Nasutitermitinae, 24 espèces étant reconnues. Pour comparer la biodiversité, nous avons utilisé la méthode de Ramade (1984) où nous avons calculé les indices de biodiversité ci-après: Indice de Shannon Wienner (H’), Indice d’équitabilité (E) et Indice de Simpson (D). De la comparaison des données des trois micro-habitats, il résulte que la forêt primaire est l’habitat le plus diversifié et que la répartition des termites n’est pas équitable dans les trois micro-habitats. Parmi les espèces citées, Unguitermes acutifrons et Basidentitermes maleaensis sont récoltées et signalées pour la première fois pour la région de Kisangani. Concernant la répartition des espèces, la Réserve Forestière de Yoko héberge, dans le cadre de ce travail, 19 espèces en forêt primaire, 15 espèces en forêt secondaire et 13 espèces en jachère.",
+   "abstract_source": "openalex",
+   "abstract_chars": 1561,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W7167226608",
+   "openalex_url": "https://openalex.org/W7167226608",
+   "doi": "10.5281/zenodo.21183462",
+   "doi_url": "https://doi.org/10.5281/zenodo.21183462",
+   "title": "Allonychella notabilis Silvestri 1918",
+   "year": 2026,
+   "date": "2026-05-26",
+   "authors": [
+    "Graeme B. Smith"
+   ],
+   "venue": "",
+   "type": "article",
+   "language": "en",
+   "cited_by": 0,
+   "oa_url": "http://treatment.plazi.org/id/1C13C956E082FF50FF423418FB38F87D",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "abstract": "Allonychella notabilis Silvestri, 1918 Allonychella notabilis Silvestri 1918a: 336. Type data: paratypes ♂ ♀ (alcohol) MUSA. Type locality: Guinea (as Gallorum Guinea), Camayenne (Conakry). Type host: Unguitermes acutifrons (Silvestri, 1914) (as Procubitermes acutifrons Silv.) [Termitidae]. Distribution. Guinea. Ecology. Termitophile in nest of Unguitermes acutifrons (Silvestri, 1914) [Termitidae].",
+   "abstract_source": "openalex",
+   "abstract_chars": 401,
    "abstract_truncated": false
   }
  ]
