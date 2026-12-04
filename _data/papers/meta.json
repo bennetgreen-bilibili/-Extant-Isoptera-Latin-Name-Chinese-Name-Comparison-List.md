@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-01T22:02:12Z",
+ "generated": "2026-12-04T04:48:40Z",
  "source": "OpenAlex + Crossref",
  "api": "https://api.openalex.org/works",
  "query": "title_and_abstract.search:\"<genus>\" + 白蚁语境限定（title_and_abstract.search:termite|isoptera|…）",
  "per_genus": 12,
  "counts": {
   "genera": 326,
-  "papers": 1460,
-  "with_abstract": 1150,
-  "with_doi": 1136,
+  "papers": 1462,
+  "with_abstract": 1172,
+  "with_doi": 1139,
   "abstract_truncated": 0
  },
  "abstract_policy": "完整摘要缓存；OpenAlex abstract_inverted_index 还原，Crossref JATS 摘要去标签补缺；超过 20000 字符才截断并置 abstract_truncated=true",

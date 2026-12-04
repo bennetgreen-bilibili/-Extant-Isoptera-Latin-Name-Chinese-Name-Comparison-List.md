@@ -1,7 +1,7 @@
 {
  "latin": "Tucupitermes",
  "zh": "黄汁白蚁属",
- "fetched_at": "2026-10-30T16:54:49Z",
+ "fetched_at": "2026-12-03T03:07:42Z",
  "papers": [
   {
    "id": "https://openalex.org/W4410198156",
@@ -10,7 +10,7 @@
    "doi_url": "https://doi.org/10.11646/zootaxa.5633.1.11",
    "title": "Tucupitermes, the largest Apicotermitinae (Isoptera, Termitidae) from the Amazon Rainforest",
    "year": 2025,
-   "date": "2025-05-08",
+   "date": "2025-05-09",
    "authors": [
     "Rayssa ALMEIDA-AZEVEDO",
     "Agno Nonato Serrão Acioli",
@@ -24,8 +24,8 @@
    "venue": "Zootaxa",
    "type": "article",
    "language": "en",
-   "cited_by": 2,
-   "oa_url": "http://publication.plazi.org/id/FFE39D11EF79654BB65E77276C4C8A1D",
+   "cited_by": 4,
+   "oa_url": "",
    "volume": "5633",
    "issue": "1",
    "pages": "186-194",

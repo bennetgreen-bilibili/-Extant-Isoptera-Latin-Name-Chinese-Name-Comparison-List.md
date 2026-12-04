@@ -1,7 +1,7 @@
 {
  "latin": "Triclavitermes",
  "zh": "三棒白蚁属",
- "fetched_at": "2026-10-30T16:54:49Z",
+ "fetched_at": "2026-12-03T03:07:38Z",
  "papers": [
   {
    "id": "https://openalex.org/W4415094256",
@@ -10,7 +10,7 @@
    "doi_url": "https://doi.org/10.11646/zootaxa.5706.3.4",
    "title": "Triclavitermes catoleensis (Termitidae: Apicotermitinae), a new soldierless termite genus and species from the Caatinga dry forest, northeastern Brazil",
    "year": 2025,
-   "date": "2025-10-12",
+   "date": "2025-10-13",
    "authors": [
     "Renan Rodrigues Ferreira",
     "Arthur Carvalho",
@@ -21,8 +21,8 @@
    "venue": "Zootaxa",
    "type": "article",
    "language": "en",
-   "cited_by": 1,
-   "oa_url": "https://doi.org/10.11646/zootaxa.5706.3.4",
+   "cited_by": 2,
+   "oa_url": "",
    "volume": "5706",
    "issue": "3",
    "pages": "383-396",

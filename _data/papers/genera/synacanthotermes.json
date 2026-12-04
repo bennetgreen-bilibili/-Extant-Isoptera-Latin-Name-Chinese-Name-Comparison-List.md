@@ -1,7 +1,7 @@
 {
  "latin": "Synacanthotermes",
  "zh": "聚刺白蚁属",
- "fetched_at": "2026-10-30T16:54:42Z",
+ "fetched_at": "2026-12-03T03:07:20Z",
  "papers": [
   {
    "id": "https://openalex.org/W2106494284",
@@ -21,8 +21,8 @@
    "venue": "Molecular Ecology",
    "type": "article",
    "language": "en",
-   "cited_by": 57,
-   "oa_url": "https://research.wur.nl/en/publications/dating-the-fungus-growing-termites-mutualism-shows-a-mixture-betw",
+   "cited_by": 70,
+   "oa_url": "",
    "volume": "20",
    "issue": "12",
    "pages": "2619-2627",

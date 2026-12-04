@@ -1,7 +1,7 @@
 {
  "latin": "Termitogeton",
  "zh": "寡脉白蚁属",
- "fetched_at": "2026-10-30T16:54:45Z",
+ "fetched_at": "2026-12-03T03:07:28Z",
  "papers": [
   {
    "id": "https://openalex.org/W1995288855",
@@ -10,7 +10,7 @@
    "doi_url": "https://doi.org/10.1007/s10886-014-0515-0",
    "title": "Chemical alarm in the termite Termitogeton planus (Rhinotermitidae)",
    "year": 2014,
-   "date": "2014-10-29",
+   "date": "2014-10-30",
    "authors": [
     "Klára Dolejšová",
     "Jana Krasulová",
@@ -20,7 +20,7 @@
    "venue": "Journal of Chemical Ecology",
    "type": "article",
    "language": "en",
-   "cited_by": 11,
+   "cited_by": 9,
    "oa_url": "",
    "volume": "40",
    "issue": "11-12",
@@ -31,61 +31,11 @@
    "abstract_truncated": false
   },
   {
-   "id": "https://openalex.org/W4402391691",
-   "openalex_url": "https://openalex.org/W4402391691",
-   "doi": "10.1080/21686351.1914.12279551",
-   "doi_url": "https://doi.org/10.1080/21686351.1914.12279551",
-   "title": "Le Termitogeton Umbilicatus Hag. (De Ceylan): [Corrodentia, Termitidae]",
-   "year": 1914,
-   "date": "1914-01-31",
-   "authors": [
-    "Édouard Bugnion"
-   ],
-   "venue": "Annales de la Société entomologique de France (N S )",
-   "type": "article",
-   "language": "fr",
-   "cited_by": 1,
-   "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/21686351.1914.12279551?needAccess=true",
-   "volume": "83",
-   "issue": "1",
-   "pages": "39-47",
-   "abstract": "",
-   "abstract_source": "",
-   "abstract_chars": 0,
-   "abstract_truncated": false
-  },
-  {
-   "id": "https://openalex.org/W1995267690",
-   "openalex_url": "https://openalex.org/W1995267690",
-   "doi": "10.1007/bf01016479",
-   "doi_url": "https://doi.org/10.1007/bf01016479",
-   "title": "Chemical defense secretions of some species of Malaysian rhinotermitidae (Isoptera, Rhinotermitidae)",
-   "year": 1990,
-   "date": "1990-03-01",
-   "authors": [
-    "Cheng Hock Chuah",
-    "S. H. Goh",
-    "Y. P. Tho"
-   ],
-   "venue": "Journal of Chemical Ecology",
-   "type": "article",
-   "language": "en",
-   "cited_by": 15,
-   "oa_url": "",
-   "volume": "16",
-   "issue": "3",
-   "pages": "685-692",
-   "abstract": "",
-   "abstract_source": "",
-   "abstract_chars": 0,
-   "abstract_truncated": false
-  },
-  {
    "id": "https://openalex.org/W1996395795",
    "openalex_url": "https://openalex.org/W1996395795",
    "doi": "10.1002/jmor.10047",
    "doi_url": "https://doi.org/10.1002/jmor.10047",
-   "title": "Caste morphology and development intermitogetonnr.planus(insecta, isoptera, rhinotermitidae)",
+   "title": "Caste morphology and development in termitogeton nr.planus(insecta, isoptera, rhinotermitidae)",
    "year": 2002,
    "date": "2002-10-23",
    "authors": [
@@ -95,7 +45,7 @@
    "venue": "Journal of Morphology",
    "type": "article",
    "language": "en",
-   "cited_by": 43,
+   "cited_by": 48,
    "oa_url": "",
    "volume": "255",
    "issue": "1",
@@ -119,7 +69,7 @@
    "venue": "The Sarawak Museum Journal",
    "type": "article",
    "language": "en",
-   "cited_by": 6,
+   "cited_by": 11,
    "oa_url": "https://museum.sarawak.gov.my/web/attachment/show/?docid=Zkh5VVVYTkpPUjRkSjE3S3F1Y09odz09OjqF-DMghmmaz0gsnAW6j_Ye",
    "volume": "LX",
    "issue": "81",
@@ -127,6 +77,30 @@
    "abstract": "This paper describes Leucopitermes thoi sp. nov. (found in Sumatra, Borneo and Peninsular Malaysia). It also synonomises 21 species and three genera. Schedorhiotermes sarawakensis becomes the junior synonym of S. malaccensis, S. javanicus and tarakanensis are junior synonyms of S. medioobscurus. Termitogeton minor is a junior synonym of T. planus. Prorhinotermes japonicus, krakataui, tibiaoensis, gracilis, tibiaoensiformis, ravani and panaitanensis all become junior synonyms of P. flavus. Odontotermes sundaicus becomes a junior synonym of O. billitoni, and O. mathuri the junior synonym of O. minutus. Termes boneensis and kalumpangensis are both junior synonyms of T. comis, and Pericaritermes papaspeciosus is the junior synonym of P. speciosus. The genus Coxocapritermes becomes the junior synonym of Pseudocapritermes, Malaysiocapritermes the junior synonym of Procapritermes and Snootitermies the junior synonym of Sabahitermes. Malaysiotermes sabahensis, malayanus, lowi and orientalis are all junior synonyms of M. spincephalus and subulioiditermes major is a junior synonym of S. subulioides. This paper also providesa key to the species of the soil-feeding Nasutitermitinae of Sundaland,as well as a checklist of all species found in the region.",
    "abstract_source": "openalex",
    "abstract_chars": 1260,
+   "abstract_truncated": false
+  },
+  {
+   "id": "https://openalex.org/W4402391691",
+   "openalex_url": "https://openalex.org/W4402391691",
+   "doi": "10.1080/21686351.1914.12279551",
+   "doi_url": "https://doi.org/10.1080/21686351.1914.12279551",
+   "title": "Le Termitogeton Umbilicatus Hag. (De Ceylan): [Corrodentia, Termitidae]",
+   "year": 1914,
+   "date": "1914-01-31",
+   "authors": [
+    "Édouard Bugnion"
+   ],
+   "venue": "Annales de la Société entomologique de France (N S )",
+   "type": "article",
+   "language": "fr",
+   "cited_by": 3,
+   "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/21686351.1914.12279551?needAccess=true",
+   "volume": "83",
+   "issue": "1",
+   "pages": "39-47",
+   "abstract": "",
+   "abstract_source": "",
+   "abstract_chars": 0,
    "abstract_truncated": false
   },
   {
@@ -153,7 +127,7 @@
    "oa_url": "https://www.frontiersin.org/articles/10.3389/fevo.2023.1111484/pdf",
    "volume": "11",
    "issue": "",
-   "pages": "",
+   "pages": "1111484",
    "abstract": "Lower termites harbor diverse consortia of symbiotic gut flagellates. Despite numerous evidence for co-cladogenesis, the evolutionary history of these associations remains unclear. Here, we present Retractinymphidae fam. nov., a monogeneric lineage of Trichonymphida from Serritermitidae. Although Retractinympha glossotermitis gen. nov. sp. nov. morphologically resembles members of the genus Pseudotrichonympha, phylogenetic analysis identified it as sister group of the Teranymphidae. We compared morphology and ultrastructure of R. glossotermitis to that of Pseudotrichonympha and other Teranymphidae, including the so-far undescribed Pseudotrichonympha solitaria sp. nov. from Termitogeton planus (Rhinotermitidae). Like all Teranymphidae, R. glossotermitis is a large, elongated flagellate with a bilaterally symmetric rostrum, an anterior, flagella-free operculum, and an internal rostral tube. However, it is readily distinguished by the length of its rostral flagella, which never exceeds that of the postrostral flagella, and its retractable anterior end. Inclusion of the hitherto unstudied Stylotermes halumicus (Stylotermitidae) in our survey of trichonymphid flagellates in Neoisoptera confirmed that the combined presence of Heliconympha and Retractinympha and absence of Pseudotrichonympha is unique to Serritermitidae. The close phylogenetic relatedness of Heliconympha in Serritermitidae to the spirotrichosomid flagellates in Stolotermitidae provides strong support for their acquisition by horizontal transmission.",
    "abstract_source": "openalex",
    "abstract_chars": 1534,
