@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "heading": "新种描述与模式产地",
+   "heading_en": "Description of the new species and its type locality",
+   "heading_es": "Descripción de la nueva especie y su localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1959）研究，畸齿弓白蚁（<i>Amitermes truncatidens</i>）以 1950 年 10 月 22 日采自坦噶尼喀 Nachingwea 的一批标本描述，采集者为 W. V. Harris，采集号 756；正模雌性、配模雄性、形态型兵蚁存英国自然历史博物馆。兵蚁头壳淡黄，上颚略短于头长之半、粗壮而强钩，齿位于中点稍后、横截或斜截，触角 14–15 节。",
+     "text_en": "According to Sands (1959), <i>Amitermes truncatidens</i> is described from a series collected on 22 October 1950 at Nachingwea, Tanganyika, by W. V. Harris under collection No. 756; the female holotype, male allotype and soldier morphotype are in the British Museum (Natural History). The soldier head capsule is pale yellow, the mandibles are slightly shorter than half the head length, stout and strongly hooked, with the tooth just behind the middle, truncate or oblique, and the antennae have 14-15 segments.",
+     "text_es": "Según Sands (1959), <i>Amitermes truncatidens</i> se describe a partir de una serie recolectada el 22 de octubre de 1950 en Nachingwea, Tanganica, por W. V. Harris con el número de colecta 756; el holotipo hembra, el alotipo macho y el morfotipo soldado se conservan en el British Museum (Natural History). La cápsula cefálica del soldado es amarillo pálido, las mandíbulas son algo más cortas que la mitad de la cabeza, robustas y fuertemente ganchudas, con el diente justo por detrás del medio, truncado u oblicuo, y las antenas tienen 14-15 artejos.",
+     "src": [
+      "S0554"
+     ]
+    },
+    {
+     "text": "同一研究记录该种兵蚁头壳长 1.33–1.61 mm、头宽 1.07–1.30 mm、后足胫节长 0.89–1.04 mm，有翅成虫前翅长 9.50–10.00 mm；其分布包括坦噶尼喀、尼亚萨兰、北罗得西亚、南罗得西亚与安哥拉，常见于死木与自建纸板巢，也出现在大白蚁亚科（Macrotermitinae）各属的巢中。该研究认为它与完胜弓白蚁（<i>Amitermes evuncifer</i>）各品级都接近、可能是其南方亚种，区别在于有翅成虫额腺更宽呈卵形、额面有两道浅分叉沟，兵蚁头顶更膨大、上颚齿更横截。",
+     "text_en": "The same study gives the soldier head capsule as 1.33-1.61 mm long and 1.07-1.30 mm wide, the hind tibia as 0.89-1.04 mm long and the alate fore wing as 9.50-10.00 mm; it is recorded from Tanganyika, Nyasaland, Northern and Southern Rhodesia and Angola, mostly from dead wood and its own carton nests, and also from nests of the Macrotermitinae. The study regards it as close to <i>Amitermes evuncifer</i> in every caste and possibly a southern subspecies of it, differing in the broader oval frontal gland and two faint forked grooves on the frons of the alate, and in the more swollen crown and more truncate mandibular tooth of the soldier.",
+     "text_es": "El mismo estudio da para el soldado una cápsula cefálica de 1,33-1,61 mm de largo y 1,07-1,30 mm de ancho, una tibia posterior de 0,89-1,04 mm y un ala anterior de alado de 9,50-10,00 mm; se registra en Tanganica, Nyasaland, Rodesia del Norte y del Sur y Angola, sobre todo en madera muerta y en sus propios nidos de cartón, y también en nidos de Macrotermitinae. El estudio lo considera cercano a <i>Amitermes evuncifer</i> en todas las castas y posiblemente una subespecie meridional de ella, que difiere por la glándula frontal más ancha y ovalada y dos surcos bifurcados tenues en la frente del alado, y por la corona más hinchada y el diente mandibular más truncado del soldado.",
+     "src": [
+      "S0554"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0554",
+   "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+   "url": "https://zenodo.org/api/records/16462997"
+  }
+ ]
+}

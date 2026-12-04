@@ -1,0 +1,43 @@
+{
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "heading": "基名、异名与分布",
+   "heading_en": "Basionym, synonyms and distribution",
+   "heading_es": "Basiónimo, sinónimos y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1959）研究，完胜弓白蚁（<i>Amitermes evuncifer</i>）以 Silvestri 1912 年置于旧属 Hamitermes 的 evuncifer 为基名，模式产地为葡属几内亚 Bolama 的 Rio Cassine；Wasmann 1897 年依据黄金海岸标本以旧属 Termes 记述的 unidentatus 也被归入本种，Silvestri 1914 年建立的变种 heterocera 被视为个体变异而非独立变种。兵蚁前足基节无刺；有翅成虫额腺长卵形、常部分或全部凹陷，且小于单眼。",
+     "text_en": "According to Sands (1959), <i>Amitermes evuncifer</i> takes as its basionym the species described by Silvestri in 1912 in the old genus Hamitermes, with the type locality Rio Cassine, Bolama, Portuguese Guinea; the species recorded by Wasmann in 1897 from Gold Coast material in the old genus Termes is also assigned to it, and the variety heterocera erected by Silvestri in 1914 is treated as individual variation rather than a distinct variety. The soldier has no spines on the anterior coxae; the alate frontal gland is long-oval, often partly or wholly sunken, and smaller than the ocelli.",
+     "text_es": "Según Sands (1959), <i>Amitermes evuncifer</i> tiene como basiónimo la especie descrita por Silvestri en 1912 en el antiguo género Hamitermes, con localidad tipo en Rio Cassine, Bolama, Guinea portuguesa; la especie registrada por Wasmann en 1897 con material de Costa de Oro en el antiguo género Termes también se le asigna, y la variedad heterocera erigida por Silvestri en 1914 se considera variación individual y no una variedad distinta. El soldado carece de espinas en las coxas anteriores; la glándula frontal del alado es ovalada y alargada, a menudo parcial o totalmente hundida, y menor que los ocelos.",
+     "src": [
+      "S0554"
+     ]
+    },
+    {
+     "text": "同一研究记录的分布包括塞拉利昂（Freetown、Bo、Kenema，1958）、加纳（Kumasi 1958；Aburi、Nkawkaw 1955）、尼日利亚（1955–1958 年间 150 余条记录，南起 Lagos 海滩，北至 Maiduguri 外 50 英里）、乌干达（Bugondo 1939；Singo、Kalagala 1949；Moroto 1952；Atura 以北 25 英里 1955）、肯尼亚（Kisumu 1952）、苏丹（Um Kheirein 1927；Kadugli 1952）与厄立特里亚（Gula 1953）。",
+     "text_en": "The distribution recorded in the same study includes Sierra Leone (Freetown, Bo, Kenema, 1958), Ghana (Kumasi 1958; Aburi, Nkawkaw 1955), Nigeria (more than 150 records between 1955 and 1958, from the Lagos beaches south to 50 miles beyond Maiduguri north), Uganda (Bugondo 1939; Singo, Kalagala 1949; Moroto 1952; 25 miles north of Atura 1955), Kenya (Kisumu 1952), Sudan (Um Kheirein 1927; Kadugli 1952) and Eritrea (Gula 1953).",
+     "text_es": "La distribución registrada en el mismo estudio incluye Sierra Leona (Freetown, Bo, Kenema, 1958), Ghana (Kumasi 1958; Aburi, Nkawkaw 1955), Nigeria (más de 150 registros entre 1955 y 1958, desde las playas de Lagos al sur hasta 50 millas más allá de Maiduguri al norte), Uganda (Bugondo 1939; Singo, Kalagala 1949; Moroto 1952; 25 millas al norte de Atura 1955), Kenia (Kisumu 1952), Sudán (Um Kheirein 1927; Kadugli 1952) y Eritrea (Gula 1953).",
+     "src": [
+      "S0554"
+     ]
+    },
+    {
+     "text": "同一研究记录该种最常采自各类死木，但深褐色纸板状（carton）结构与土丘也常见，并常出现于方白蚁属（<i>Cubitermes</i>）、三脉白蚁属（<i>Trinervitermes</i>）、土白蚁属（<i>Odontotermes</i>）与大白蚁属（<i>Macrotermes</i>）的巢中；它与畸齿弓白蚁（<i>Amitermes truncatidens</i>）各品级都接近，有翅成虫以更平滑的额面、兵蚁以更不膨大的头顶相区分。",
+     "text_en": "The same study records the species most often from various kinds of dead wood, but its dark brown carton and earth mounds are also common, and it frequently occurs in the nests of <i>Cubitermes</i>, <i>Trinervitermes</i>, <i>Odontotermes</i> and <i>Macrotermes</i>; it is close to <i>Amitermes truncatidens</i> in every caste, the alate differing in the smoother frons and the soldier in the less swollen crown.",
+     "text_es": "El mismo estudio registra la especie con mayor frecuencia en diversos tipos de madera muerta, pero su cartón pardo oscuro y sus montículos de tierra también son comunes, y aparece a menudo en los nidos de <i>Cubitermes</i>, <i>Trinervitermes</i>, <i>Odontotermes</i> y <i>Macrotermes</i>; es cercana a <i>Amitermes truncatidens</i> en todas las castas, y el alado difiere por la frente más lisa y el soldado por la corona menos hinchada.",
+     "src": [
+      "S0554"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0554",
+   "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+   "url": "https://zenodo.org/api/records/16462997"
+  }
+ ]
+}

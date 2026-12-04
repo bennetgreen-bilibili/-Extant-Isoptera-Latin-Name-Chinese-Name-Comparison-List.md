@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-03",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1936 年的归属处理",
+   "heading_en": "Placement in 1936",
+   "heading_es": "Ubicación en 1936",
+   "paragraphs": [
+    {
+     "text": "根据 Light 与 Wilson（1936）研究，Oshima 置于圆白蚁属（<i>Rotunditermes</i>）的菲律宾种，其工蚁后唇基短，只能置于象白蚁属（<i>Nasutitermes</i>）的狭义亚属（<i>Nasutitermes</i> sen. str.）；Oshima 分别置于锡兰白蚁属（<i>Ceylonitermes</i>）与三脉白蚁属（<i>Trinervitermes</i>）的菲律宾种也作同样处理，因为该研究把 Holmgren 建立的象白蚁类亚属一律按属处理。",
+     "text_en": "According to Light and Wilson (1936), the Philippine species placed by Oshima in <i>Rotunditermes</i> has a worker with a short postclypeus and can only be placed in the restricted subgenus <i>Nasutitermes</i> sen. str.; the Philippine species that Oshima placed in <i>Ceylonitermes</i> and <i>Trinervitermes</i> are treated in the same way, because the study treats all the nasute subgenera established by Holmgren as genera.",
+     "text_es": "Según Light y Wilson (1936), la especie filipina situada por Oshima en <i>Rotunditermes</i> tiene el obrero con postclípeo corto y sólo puede situarse en el subgénero restringido <i>Nasutitermes</i> sen. str.; las especies filipinas que Oshima situó en <i>Ceylonitermes</i> y <i>Trinervitermes</i> reciben el mismo tratamiento, porque el estudio trata todos los subgéneros nasutos establecidos por Holmgren como géneros.",
+     "src": [
+      "S0537"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0537",
+   "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. The Philippine Journal of Science 60(4): 461-520.",
+   "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
   }
  ]
 }

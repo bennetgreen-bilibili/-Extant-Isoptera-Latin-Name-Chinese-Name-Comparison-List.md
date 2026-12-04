@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-03",
  "sections": [
   {
    "heading": "2011 年的修订",
@@ -46,6 +46,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1924 年记述的习性",
+   "heading_en": "Habits recorded in 1924",
+   "heading_es": "Hábitos registrados en 1924",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1924）研究，原鼻白蚁属（<i>Prorhinotermes</i>）的种类似乎并非地下性生活，蛀木时沿木材纹理前进，最硬的木材也会被蛀空；该研究还提到，巴拿马运河区 Gatun 湖形成之后，有些种类似乎只限于湖中的原始岛屿。",
+     "text_en": "According to Snyder (1924), the species of <i>Prorhinotermes</i> do not appear to be subterranean in habit; they tunnel along the grain of the wood they eat, and even the hardest timbers are hollowed out. The study also remarks that, after the formation of Gatun Lake in the Panama Canal Zone, some species appear to be confined to the original islands within the lake.",
+     "text_es": "Según Snyder (1924), las especies de <i>Prorhinotermes</i> no parecen de hábitos subterráneos; perforan siguiendo la veta de la madera que consumen, y hasta las maderas más duras quedan vaciadas. El estudio observa además que, tras la formación del lago Gatún en la Zona del Canal de Panamá, algunas especies parecen quedar restringidas a las islas originales dentro del lago.",
+     "src": [
+      "S0545"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -57,6 +72,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0545",
+   "citation": "Snyder, T. E. 1924. A new Prorhinotermes from Panama. Journal of the Washington Academy of Sciences 14(2): 43-45.",
+   "url": "https://archive.org/details/sim_washington-academy-of-sciences-journal_1924-01-19_14_2"
   }
  ],
  "originals": [

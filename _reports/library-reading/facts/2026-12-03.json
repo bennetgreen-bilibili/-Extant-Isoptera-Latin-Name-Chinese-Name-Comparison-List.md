@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-03",
+ "note": "本轮读到的、未写进页面的可核验事实（按 SOP 留给下一轮继续用）。按单元记，不因 chunk 被扫过就认为该章/该书已读尽。",
+ "units": [
+  {
+   "source_id": "S0554",
+   "title": "A revision of the termites of the genus Amitermes from the Ethiopian region",
+   "locator": "0001-0029.txt：A. messinae 第 653–760 行；A. unidentatus 第 1180–1300 行；A. lönnbergianus 第 600–640 行；SUMMARY 第 1250–1270 行",
+   "facts": [
+    "本种页已写 acinacifer、importunus、evuncifer、hastatus、truncatidens；以下 3 种在站内有页面但本轮未写（页面数按审阅容量控制），下一轮可按同源补写：",
+    "墨西拿弓白蚁（Amitermes messinae）基名 Hamitermes messinae Fuller 1922，模式产地南非德兰士瓦北部 Messina（Limpopo 河），为分布南限；有翅成虫头与前胸背板深乌贼褐，额腺淡、宽卵形、与单眼近等大，前有窄平行淡延伸几乎与额腺等长，触角 15 节，前胸背板前缘中叶有短而明显的凹缘（埃塞俄比亚区其他种包括 A. hastatus 都无此形）；有翅成虫量度 头宽 0.87–1.02、眼 0.21–0.26、前胸背板宽 0.72–0.86、后足胫节 0.89–1.04、前翅 8.80–10.50 mm；兵蚁头长 1.02–1.55、头宽 0.78–1.18、左颚 0.65–0.86 mm，上颚齿约在中点、向后、不突出，前足基节有 1–4 根刺；工蚁前足基节有刺，借此与 A. unidentatus 区分；分布 Kenya（Magadi、Nairobi、Voi、Donyo Sapuk、Marsabit、Meru-Tharaka 路）、Tanganyika（Maswa、Mwakijembe、Korogwe、Handeni、Arusha-Moshi 路、Kihurio、Same、Mgera）、Nyasaland（Lower Shire、Port Herald 以北 17 英里、Bilila、Mpatamanga）、Zanzibar（Paje、Ras Fumba）、Aden（Abyan、Al Sura）；异名 harleyi Harris 1957；旧记录 A. harleyi 与 Eutermes hastatus Sjöstedt 1910（Kilimandjaro-Meru，Kibonoto）。",
+    "单齿弓白蚁（Amitermes unidentatus）基名 Termes unidentatus Wasmann 1897，模式产地桑给巴尔 Bawi Island；异名 elongatus Silvestri 1914、limpopoensis Fuller 1922、meruensis Sjöstedt 1911、macrocephalus Ghidini 1941；有翅成虫量度 头宽 1.04–1.22、眼 0.26–0.32、前胸背板宽 0.86–1.11、后足胫节 1.04–1.33、前翅 8.40–12.0 mm；兵蚁头长 1.13–1.79、头宽 0.96–1.39、左颚 0.66–0.90 mm；兵蚁与工蚁前足基节均无刺；东非最常见、分布最广的种，记录 Uganda、Kenya、Tanganyika、Zanzibar、Ruanda-Urundi、Nyasaland，常筑低矮硬土-纸板混合丘。",
+    "隆氏弓白蚁（Amitermes lönnbergianus）基名 Eutermes lönnbergianus Sjöstedt 1911（肯尼亚 Guaso Nyero 以北），异名 lacertosus Ghidini 1951；有翅成虫此前未描述，额腺位于眼后缘连线之前，为东非唯一如此者。",
+    "其余 5 种只有基名与异名级信息（braunsi Fuller 1922、sciangallorum Ghidini 1941、somaliensis Sjöstedt 1927、spinifer Silvestri 1914、stephensoni Harris 1957），未读到各自的种级描述，下一轮补读。",
+    "文末 SUMMARY：埃塞俄比亚区 13 种、3 新种、4 种首次描述有翅成虫、3 种移出属、17 个种名降为异名；分布按植被带分组的结论已在属页使用。"
+   ]
+  },
+  {
+   "source_id": "S0548",
+   "title": "Notes on Philippine termites, IV",
+   "locator": "part-001.txt 第 1455–1508 行（检索表）、第 1963–2145 行（N. parviscutatus、N. microphthalmus）",
+   "facts": [
+    "检索表已用于两篇种页；另有 3 个种本轮未写：马拉蒂新白蚁（Neotermes malatensis）有翅成虫头宽约 1.5 mm 为检索特征；N. grandis 兵蚁头较宽、上颚更弯、毛多、有眼；N. lagunaensis 兵蚁毛稀、无眼、上唇长大于宽，可能与 N. malatensis 为同种的极端变型。",
+    "马拉蒂新白蚁（Neotermes malatensis）与 N. lagunaensis 的种级描述在 part-001 更后部，本轮未读，下一轮可补。"
+   ]
+  },
+  {
+   "source_id": "S0559",
+   "title": "Descriptions and biology of some North Australian termites",
+   "locator": "0001-0020.txt 第 830–880 行",
+   "facts": [
+    "Coptotermes acinaciformis 的地理变异：Bathurst Is. 与 Moa Is.（Torres Strait）巢群的有翅成虫与任何已描述的大陆种都明显不同；Melville Is. 标本是否同种存疑；新几内亚 Membare 河畔房堆与 Mitchell River 的标本可能另为种；Townsville 系列归本种。",
+    "C. michaelseni 与 C. lacteus 在北澳未被确认；C. acinaciformis 蚁丘外墙为黏土包被紧密嚼碎的木质块，形如拼图。",
+    "以上变异与疑问未写进物种页（页面只取稳定的生物学结论），下一轮若写亚种/地理变异可再用。"
+   ]
+  },
+  {
+   "source_id": "S0537",
+   "title": "The nasute termites of the Philippines",
+   "locator": "part-001.txt 第 5855–5905 行",
+   "facts": [
+    "高跷白蚁属（Grallatotermes）页已有同源 section「1936 年菲律宾的属征」，本轮不重复写；圆白蚁属（Rotunditermes）页无 S0537，已补 1 段。",
+    "同段还提到 Oshima 分别置于锡兰白蚁属（Ceylonitermes）与三脉白蚁属（Trinervitermes）的菲律宾种也因工蚁后唇基短而归入象白蚁属狭义亚属，已写在圆白蚁属页作背景。"
+   ]
+  },
+  {
+   "source_id": "S0075",
+   "title": "Termites of the Belgian Congo and the Cameroon",
+   "locator": "full.txt 第 6035–6060 行",
+   "facts": [
+    "命名史（本轮未写）：Fuller 把亚属名 Macrotermes 提升为属、弃用 Odontotermes 而改用 Termes；Emerson 1925 为 Holmgren 的 Termes 亚属提议 Bellicositermes（模式 M. bellicosus Smeathman）；Sjöstedt 1926 提议 Amplitermes（属级），为 Bellicositermes 异名；Emerson 认为东方与非洲种无足以分亚属/属的差异，本文仍保留亚属。",
+    "生态（本轮未写）：这些白蚁在排泄物上种真菌，巢常成显著景观；Macrotermes s. str. 似限于旧世界雨林，未能大举进入稀树草原，采集区仅 2 种。",
+    "未写原因：/genus/macrotermes/ 已有「属的修订范围与命名沿革」（Ruelle 1970 + Snyder 1949 转引），同段再写会重复；生态句偏概述。"
+   ]
+  },
+  {
+   "source_id": "S0562",
+   "title": "Termites from Indonesia including West Irian",
+   "locator": "full.txt 第 1443–1444、3768–3771、5190–5192 行",
+   "facts": [
+    "候选句只有 3 处：Snyder 1949 与 Krishna & Emerson 1962 的文献行（不可改写为事实），以及 Nasutitermes matangensis matangensiformis 异名 N. djemberensis（名录级，种页未建）。",
+    "本轮未据其写页；若下轮要写，须先读到该种的形态或分布正文。"
+   ]
+  }
+ ]
+}

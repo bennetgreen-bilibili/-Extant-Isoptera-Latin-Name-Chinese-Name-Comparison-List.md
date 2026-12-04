@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "heading": "新种描述与模式产地",
+   "heading_en": "Description of the new species and its type locality",
+   "heading_es": "Descripción de la nueva especie y su localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1959）研究，短刀弓白蚁（<i>Amitermes acinacifer</i>）以 1953 年 3 月 5 日采自肯尼亚 Marsabit 区、Marsabit 镇外 27 英里 Isiolo 路（海拔约 2,000 英尺）的兵蚁与工蚁描述，采集者为 W. A. Sands，采集号 442；正模兵蚁与副模存英国自然历史博物馆。兵蚁上颚延长而几乎直、仅微呈肘状，齿位于上颚基部三分之一处，触角 13–14 节。",
+     "text_en": "According to Sands (1959), <i>Amitermes acinacifer</i> is described from soldiers and workers collected on 5 March 1953 in Marsabit district, Kenya, 27 miles from Marsabit township on the Isiolo Road at about 2,000 ft, by W. A. Sands under collection No. 442; the holotype soldier and paratypes are in the British Museum (Natural History). The soldier mandibles are elongate and almost straight, only slightly elbowed, with the tooth in the basal third, and the antennae have 13-14 segments.",
+     "text_es": "Según Sands (1959), <i>Amitermes acinacifer</i> se describe a partir de soldados y obreros recolectados el 5 de marzo de 1953 en el distrito de Marsabit, Kenia, a 27 millas de la localidad de Marsabit por la carretera de Isiolo, a unos 2.000 pies de altitud, por W. A. Sands con el número de colecta 442; el holotipo soldado y los paratipos se conservan en el British Museum (Natural History). Las mandíbulas del soldado son alargadas y casi rectas, sólo ligeramente acodadas, con el diente en el tercio basal, y las antenas tienen 13-14 artejos.",
+     "src": [
+      "S0554"
+     ]
+    },
+    {
+     "text": "同一研究记录该种兵蚁头壳长 0.93–0.97 mm、头宽 0.76–0.82 mm、后足胫节长 0.70–0.78 mm，前足基节有 3–4 根短粗刺；全部记录来自死木，巢尚未发现。其兵蚁上颚形态与任何已知非洲种都不同，而与澳大利亚的镰白蚁属（<i>Drepanotermes</i>）相似。",
+     "text_en": "The same study gives the soldier head capsule as 0.93-0.97 mm long and 0.76-0.82 mm wide, the hind tibia as 0.70-0.78 mm long, and 3-4 short stout spines on the anterior coxae; all records are from dead wood and no nest has been found. In mandibular form the soldier differs from every other known African species and resembles the Australian genus <i>Drepanotermes</i>.",
+     "text_es": "El mismo estudio da para el soldado una cápsula cefálica de 0,93-0,97 mm de largo y 0,76-0,82 mm de ancho, una tibia posterior de 0,70-0,78 mm y 3-4 espinas cortas y gruesas en las coxas anteriores; todos los registros proceden de madera muerta y no se ha encontrado el nido. Por la forma de las mandíbulas del soldado difiere de todas las demás especies africanas conocidas y se asemeja al género australiano <i>Drepanotermes</i>.",
+     "src": [
+      "S0554"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0554",
+   "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+   "url": "https://zenodo.org/api/records/16462997"
+  }
+ ]
+}

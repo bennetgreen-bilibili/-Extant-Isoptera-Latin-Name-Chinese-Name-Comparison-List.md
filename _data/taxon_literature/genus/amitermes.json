@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-03",
  "sections": [
   {
    "heading": "兵蚁上颚的两组与共栖生物",
@@ -137,6 +137,37 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1959 年埃塞俄比亚区的属级修订",
+   "heading_en": "A genus-level revision of the Ethiopian region, 1959",
+   "heading_es": "Revisión genérica de la región etiópica, 1959",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1959）研究，弓白蚁属（<i>Amitermes</i>）在埃塞俄比亚动物地理区内共 13 种，其中 3 种为新种，4 种的有翅成虫为首次描述；17 个种名被降为异名，另有 3 个原置于本属的种因属于白蚁亚科（Termitinae）而被移出属外，未作异名处理。该研究给出了兵蚁与有翅成虫的检索表，并检视了英国自然历史博物馆所藏的模式材料。",
+     "text_en": "According to Sands (1959), the genus <i>Amitermes</i> comprises 13 species in the Ethiopian zoogeographical region, three of them new to science, and the alate caste of four species is described there for the first time; 17 species-group names are reduced to synonyms, and three species formerly placed in the genus are removed from it, without being synonymized, because they belong to the subfamily Termitinae. The study provides keys to the soldiers and to the alates, and examines type material held in the British Museum (Natural History).",
+     "text_es": "Según Sands (1959), el género <i>Amitermes</i> comprende 13 especies en la región zoogeográfica etiópica, tres de ellas nuevas para la ciencia, y la casta de alados de cuatro especies se describe allí por primera vez; 17 nombres de nivel especie se reducen a sinónimos, y tres especies antes situadas en el género se excluyen de él, sin sinonimizarlas, por pertenecer a la subfamilia Termitinae. El trabajo incluye claves para los soldados y para los alados, y examina material tipo del British Museum (Natural History).",
+     "src": [
+      "S0554"
+     ]
+    },
+    {
+     "text": "同一研究认为，兵蚁上颚的大小、厚度与弯曲程度，以及中齿的发育程度和前足基节刺的有无，在种内虽有变异但仍可用于检索；后唇基、上唇、外咽片、前胸背板后缘的凹刻与触角节数在种间不稳定，不能单独作为鉴别依据；1959 年的这一判断适用于全部 13 种，而 Silvestri 1914 年只把前足基节刺用于本属的种级检索。",
+     "text_en": "The same study holds that the size, thickness and curvature of the soldier mandibles, the development of the median tooth and the presence or absence of spines on the anterior coxae vary within a species yet remain usable in keys, whereas the postclypeus, labrum, gula, the emargination of the posterior margin of the pronotum and the number of antennal segments are unstable between species and cannot be used on their own; the judgement of 1959 applies to all 13 species, whereas Silvestri in 1914 used the anterior coxal spines in a specific key to the genus.",
+     "text_es": "El mismo estudio sostiene que el tamaño, el grosor y la curvatura de las mandíbulas del soldado, el desarrollo del diente medio y la presencia o ausencia de espinas en las coxas anteriores varían dentro de una especie pero siguen siendo utilizables en las claves, mientras que el postclípeo, el labro, la gula, la escotadura del margen posterior del pronoto y el número de artejos antenales son inestables entre especies y no sirven por sí solos; ese criterio de 1959 se aplica a las 13 especies, mientras que Silvestri en 1914 empleó las espinas de las coxas anteriores en una clave específica del género.",
+     "src": [
+      "S0554"
+     ]
+    },
+    {
+     "text": "同一研究指出，属名取自多数种兵蚁的钩状上颚；标本主要来自英国自然历史博物馆「殖民地白蚁研究组」的采集，13 个种各有一幅分布图（图 1）。",
+     "text_en": "The same study notes that the generic name refers to the hooked mandibles of the soldiers of most species; the material came mainly from collections of the Colonial Termite Research Unit held at the British Museum (Natural History), and a distribution map (Text-fig. 1) is given for the 13 species.",
+     "text_es": "El mismo estudio señala que el nombre genérico alude a las mandíbulas ganchudas de los soldados de la mayoría de las especies; el material procede sobre todo de las colecciones de la Colonial Termite Research Unit conservadas en el British Museum (Natural History), y se ofrece un mapa de distribución (Text-fig. 1) para las 13 especies.",
+     "src": [
+      "S0554"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -178,6 +209,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0554",
+   "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+   "url": "https://zenodo.org/api/records/16462997"
   }
  ],
  "originals": [

@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "heading": "1924 年的新种描述",
+   "heading_en": "The new species described in 1924",
+   "heading_es": "La nueva especie descrita en 1924",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1924）研究，莫利诺原鼻白蚁（<i>Prorhinotermes molinoi</i>）以 1923 年 8 月 31 日 J. Zetek 与 I. Molino 在巴拿马运河区大西洋岸 Largo Remo 岛一株潮湿硬木树干中采得的有翅成虫、兵蚁与工蚁描述；同日同岛还在倒伏椰子树皮下采到该种。新种的发表使巴拿马已知白蚁增至 30 种，分隶 18 个属或亚属。",
+     "text_en": "According to Snyder (1924), <i>Prorhinotermes molinoi</i> is described from alates, soldiers and workers taken on 31 August 1923 by J. Zetek and I. Molino in a damp hardwood trunk on Largo Remo Island, on the Atlantic side of the Panama Canal Zone; the species was also taken the same day on the same island beneath the bark of a fallen coconut palm. The new species raised the number of termites known from Panama to 30, in 18 genera or subgenera.",
+     "text_es": "Según Snyder (1924), <i>Prorhinotermes molinoi</i> se describe a partir de alados, soldados y obreros tomados el 31 de agosto de 1923 por J. Zetek e I. Molino en el tronco de una madera dura húmeda en la isla Largo Remo, en la vertiente atlántica de la Zona del Canal de Panamá; la especie también se tomó ese mismo día en la misma isla bajo la corteza de una palmera de coco caída. La nueva especie elevó a 30 el número de termitas conocidas de Panamá, en 18 géneros o subgéneros.",
+     "src": [
+      "S0545"
+     ]
+    },
+    {
+     "text": "同一研究记录有翅成虫连翅长 9.50 mm、头长 1.50 mm、头宽 1.40 mm、前翅长 7.50 mm、复眼直径 0.32 mm、触角 17 或 18 节；兵蚁体长 5.75–6.20 mm、头宽（后部最宽处）1.60–1.65 mm、左颚长 1.15–1.20 mm。其头较萨摩亚的意外原鼻白蚁（<i>Prorhinotermes inopinatus</i>）更大，头与前胸背板较简单原鼻白蚁（<i>Prorhinotermes simplex</i>）更大，翅脉也不同。",
+     "text_en": "The same study gives the alate as 9.50 mm long with wings, with a head 1.50 mm long and 1.40 mm wide, fore wings 7.50 mm long, compound eyes 0.32 mm in diameter and antennae of 17 or 18 segments; the soldier is 5.75-6.20 mm long, with the head 1.60-1.65 mm wide at its widest (posterior) part and the left mandible 1.15-1.20 mm long. Its head is larger than that of the Samoan <i>Prorhinotermes inopinatus</i>, and its head and pronotum are larger than those of the West Indian and Floridan <i>Prorhinotermes simplex</i>, with a different wing venation.",
+     "text_es": "El mismo estudio da para el alado 9,50 mm de largo con alas, con cabeza de 1,50 mm de largo y 1,40 mm de ancho, alas anteriores de 7,50 mm de largo, ojos compuestos de 0,32 mm de diámetro y antenas de 17 o 18 artejos; el soldado mide 5,75-6,20 mm de largo, con la cabeza de 1,60-1,65 mm de ancho en su parte más ancha (posterior) y la mandíbula izquierda de 1,15-1,20 mm. Su cabeza es mayor que la del samoano <i>Prorhinotermes inopinatus</i>, y su cabeza y pronoto son mayores que los del antillano y floridano <i>Prorhinotermes simplex</i>, con una venación alar distinta.",
+     "src": [
+      "S0545"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0545",
+   "citation": "Snyder, T. E. 1924. A new Prorhinotermes from Panama. Journal of the Washington Academy of Sciences 14(2): 43-45.",
+   "url": "https://archive.org/details/sim_washington-academy-of-sciences-journal_1924-01-19_14_2"
+  }
+ ]
+}

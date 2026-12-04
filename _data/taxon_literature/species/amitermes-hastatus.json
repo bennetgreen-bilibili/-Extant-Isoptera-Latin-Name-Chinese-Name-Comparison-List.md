@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "heading": "异名归并与鉴别特征",
+   "heading_en": "Synonymy and diagnostic characters",
+   "heading_es": "Sinonimia y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1959）研究，长矛弓白蚁（<i>Amitermes hastatus</i>）以 Haviland 1898 年置于旧属 Termes 的 hastatus 为基名，模式产地为南非开普省 Port Elisabeth；该研究检视了 Silvestri 1908 年与 1914 年、Fuller 1922 年建立的 11 个名称的模式材料，认为其间呈连续变异，全部降为本种异名。",
+     "text_en": "According to Sands (1959), <i>Amitermes hastatus</i> takes as its basionym the species described by Haviland in 1898 in the old genus Termes, with the type locality Port Elisabeth, Cape Province, South Africa; the study examined type material of 11 names erected by Silvestri in 1908 and 1914 and by Fuller in 1922, found continuous variation among them, and reduced all to synonyms of this species.",
+     "text_es": "Según Sands (1959), <i>Amitermes hastatus</i> tiene como basiónimo la especie descrita por Haviland en 1898 en el antiguo género Termes, con localidad tipo en Port Elisabeth, provincia del Cabo, Sudáfrica; el estudio examinó material tipo de 11 nombres erigidos por Silvestri en 1908 y 1914 y por Fuller en 1922, halló variación continua entre ellos y los redujo todos a sinónimos de esta especie.",
+     "src": [
+      "S0554"
+     ]
+    },
+    {
+     "text": "同一研究指出，工蚁左颚第三缘齿通常不与连接第一缘齿的切缘分开，且前足基节无刺，这一组合可把工蚁与其他种区分；兵蚁同样无前足基节刺。该研究记录南非 Port Elisabeth、Simonstown（1952）与 Elgin Forest（1954）的标本，并指出文献记录多来自南非温带与亚热带，例外是西南非洲与卡拉哈里沙漠边缘的旧名 runconifer。",
+     "text_en": "The same study states that in the worker the third marginal tooth of the left mandible is usually not separated from the cutting edge joining the first marginal tooth, and that the anterior coxae bear no spines, a combination that separates the worker from other species; the soldier likewise has no coxal spines. Specimens from Port Elisabeth, Simonstown (1952) and Elgin Forest (1954) are recorded, and the literature records come mostly from the temperate and subtropical parts of South Africa, the exception being the old name runconifer from South West Africa and the margin of the Kalahari.",
+     "text_es": "El mismo estudio señala que en el obrero el tercer diente marginal de la mandíbula izquierda no suele estar separado del borde cortante que une al primer diente marginal, y que las coxas anteriores no llevan espinas, combinación que separa al obrero de otras especies; el soldado tampoco tiene espinas coxales. Se registran ejemplares de Port Elisabeth, Simonstown (1952) y Elgin Forest (1954), y los registros bibliográficos proceden en su mayoría de las partes templadas y subtropicales de Sudáfrica, con la excepción del antiguo nombre runconifer del África del Sudoeste y del margen del Kalahari.",
+     "src": [
+      "S0554"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0554",
+   "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+   "url": "https://zenodo.org/api/records/16462997"
+  }
+ ]
+}

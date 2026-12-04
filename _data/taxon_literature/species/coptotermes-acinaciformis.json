@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-03",
  "sections": [
   {
    "heading": "巢型与取食",
@@ -46,12 +46,68 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1915 年北领地的蚁丘与习性",
+   "heading_en": "Mounds and habits in the Northern Territory, 1915",
+   "heading_es": "Montículos y hábitos en el Territorio del Norte, 1915",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1915）研究，短刀乳白蚁（<i>Coptotermes acinaciformis</i>）是澳大利亚北领地北部最常见的种，对生长中的林木造成大部分损害，桉树（<i>Eucalyptus</i>）几乎总被侵蛀，但很少侵害栅栏柱与建筑；其蚁丘多为圆顶状，高很少超过 4–5 英尺，偶有 6–8 英尺高的柱状部分自圆顶伸出。",
+     "text_en": "According to Hill (1915), <i>Coptotermes acinaciformis</i> is the commonest species in the northern part of the Northern Territory of Australia and causes most of the damage to growing timber; eucalypts (<i>Eucalyptus</i>) are almost always attacked, but fences and buildings are rarely damaged. Its mounds are mostly dome-shaped and seldom more than 4-5 ft high, occasionally with a columnar portion 6-8 ft high rising from the dome.",
+     "text_es": "Según Hill (1915), <i>Coptotermes acinaciformis</i> es la especie más común en el norte del Territorio del Norte de Australia y causa la mayor parte de los daños al arbolado en pie; los eucaliptos (<i>Eucalyptus</i>) son casi siempre atacados, pero las cercas y los edificios rara vez se dañan. Sus montículos son en su mayoría cupuliformes y rara vez superan 4-5 pies de altura, con ocasionales porciones columnares de 6-8 pies que sobresalen de la cúpula.",
+     "src": [
+      "S0558"
+     ]
+    },
+    {
+     "text": "同一研究记录蚁丘壁由地表细土与砂粒黏结而成，厚 2 英寸（顶部）至 12 英寸（近地面或侧面）；内部木质被嚼碎塑成纸浆状，上部疏松、下部较实，近地面的中层由薄层水平小室构成「育幼室」，蚁后位于距地面约 3 英寸的圆顶小室中，成熟蚁后体长约 18 mm、腹部最宽处 6 mm。",
+     "text_en": "The same study records the mound wall as built of fine soil and sand cemented together, 2 inches thick at the top and 12 inches near the ground or on the sides; inside, the wood is chewed and worked into a papery mass, loose above and more solid below, with a nursery of thin horizontal cells in the middle layer near the ground, and the queen in a domed cell about 3 inches above ground, the mature queen about 18 mm long with an abdomen 6 mm across at its widest.",
+     "text_es": "El mismo estudio registra la pared del montículo construida con suelo fino y arena cementados, de 2 pulgadas de espesor en la parte superior y 12 pulgadas cerca del suelo o en los lados; en el interior la madera está masticada y transformada en una masa papirácea, suelta arriba y más compacta abajo, con una nursery de finas celdas horizontales en la capa media cercana al suelo, y la reina en una celda abovedada a unas 3 pulgadas del suelo; la reina madura mide unos 18 mm de largo y 6 mm de ancho máximo del abdomen.",
+     "src": [
+      "S0558"
+     ]
+    },
+    {
+     "text": "同一研究记录分飞期在 12 月至次年 1 月；兵蚁受扰时从上颚上方的圆孔射出少量乳白色分泌物，可据此与当地其他种区分；该种很少进入建筑，也未见危害栽培植物。",
+     "text_en": "The same study records swarming in December and January; when disturbed, the soldier ejects a small quantity of milky fluid from a round aperture above the mandibles, which distinguishes it at once from other local species; the species rarely enters buildings and has not been seen injuring cultivated plants.",
+     "text_es": "El mismo estudio registra el vuelo nupcial en diciembre y enero; al ser molestado, el soldado expulsa una pequeña cantidad de líquido lechoso por un orificio redondo situado por encima de las mandíbulas, lo que lo distingue de inmediato de las demás especies locales; la especie rara vez entra en edificios y no se la ha visto dañar plantas cultivadas.",
+     "src": [
+      "S0558"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "1922 年补充：补充繁殖蚁",
+   "heading_en": "A supplement of 1922: neoteinic replacement reproductives",
+   "heading_es": "Un suplemento de 1922: reproductores neoténicos de reemplazo",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1922）研究，移走健壮蚁巢中的「原始型」蚁后后，短刀乳白蚁（<i>Coptotermes acinaciformis</i>）会产生补充繁殖蚁（neoteinic queens）替代；北领地、北昆士兰与附近岛屿的巢群标本确认，它是该区域沿海最常见的乳白蚁属（<i>Coptotermes</i>）种类。",
+     "text_en": "According to Hill (1922), if the primary queen is removed from a vigorous nest, <i>Coptotermes acinaciformis</i> produces neoteinic replacement reproductives; nest series from the Northern Territory, northern Queensland and nearby islands confirm that it is the commonest, if not the only, species of <i>Coptotermes</i> in the coastal north of the Territory.",
+     "text_es": "Según Hill (1922), si se extrae la reina primaria de un nido vigoroso, <i>Coptotermes acinaciformis</i> produce reproductores neoténicos de reemplazo; las series de nidos del Territorio del Norte, el norte de Queensland y las islas cercanas confirman que es la especie más común, si no la única, de <i>Coptotermes</i> en el norte costero del Territorio.",
+     "src": [
+      "S0559"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0558",
+   "citation": "Hill, G. F. 1915. Northern Territory Termitidae. Part I. Proceedings of the Linnean Society of New South Wales 40: 83-113.",
+   "url": "https://zenodo.org/api/records/16039570"
+  },
+  {
+   "id": "S0559",
+   "citation": "Hill, G. F. 1922. Descriptions and biology of some North Australian termites. Proceedings of the Linnean Society of New South Wales 47: 142-160.",
+   "url": "https://zenodo.org/api/records/16560358"
   }
  ]
 }

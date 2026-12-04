@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "heading": "1930 年的新种描述",
+   "heading_en": "The new species described in 1930",
+   "heading_es": "La nueva especie descrita en 1930",
+   "paragraphs": [
+    {
+     "text": "根据 Light（1930）研究，小眸新白蚁（<i>Neotermes microphthalmus</i>）的有翅成虫体暗褐色，复眼直径仅 0.41 mm，头宽 1.90 mm，触角 18 或 19 节，第三节与第二节等长、为第四节的两倍且几丁质化较重；该研究未获得兵蚁标本，兵蚁未知。",
+     "text_en": "According to Light (1930), the alate of <i>Neotermes microphthalmus</i> is dark brown, with compound eyes only 0.41 mm in diameter and a head 1.90 mm wide; the antennae have 18 or 19 segments, the third as long as the second, twice the fourth and more heavily chitinized. No soldier was obtained in the study, and the soldier remains unknown.",
+     "text_es": "Según Light (1930), el alado de <i>Neotermes microphthalmus</i> es pardo oscuro, con ojos compuestos de sólo 0,41 mm de diámetro y cabeza de 1,90 mm de ancho; las antenas tienen 18 o 19 artejos, el tercero tan largo como el segundo, el doble del cuarto y más esclerotizado. En el estudio no se obtuvo soldado, y el soldado sigue siendo desconocido.",
+     "src": [
+      "S0548"
+     ]
+    },
+    {
+     "text": "同一研究记录有翅成虫连翅长 17.0 mm、体长 8.0 mm、前胸背板长 1.00 mm、宽 2.07 mm、后翅长 14.1 mm、宽 4.1 mm；模式产地为内格罗斯岛 Dumaguete 上方的 Horns of Negros，采集号 102，J. W. Chapman 于 1918 年 4 月 24 日在海拔 100 m 处采得。",
+     "text_en": "The same study gives the alate as 17.0 mm long with wings and 8.0 mm in body length, with a pronotum 1.00 mm long and 2.07 mm wide and hind wings 14.1 mm long and 4.1 mm wide; the type locality is the Horns of Negros above Dumaguete, collection No. 102, taken by J. W. Chapman on 24 April 1918 at an elevation of 100 m.",
+     "text_es": "El mismo estudio da para el alado 17,0 mm de largo con alas y 8,0 mm de longitud corporal, con pronoto de 1,00 mm de largo y 2,07 mm de ancho y alas posteriores de 14,1 mm de largo y 4,1 mm de ancho; la localidad tipo son los Horns of Negros, sobre Dumaguete, colecta núm. 102, obtenida por J. W. Chapman el 24 de abril de 1918 a 100 m de altitud.",
+     "src": [
+      "S0548"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0548",
+   "citation": "Light, S. F. 1930. Notes on Philippine termites, IV. The Philippine Journal of Science 42(1): 1-55.",
+   "url": "https://archive.org/details/philippinejourna0042unse"
+  }
+ ]
+}

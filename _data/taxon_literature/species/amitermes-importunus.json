@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "heading": "新种、模式产地与共栖习性",
+   "heading_en": "The new species, its type locality and commensal habits",
+   "heading_es": "La nueva especie, su localidad tipo y sus hábitos comensales",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1959）研究，粗鲁弓白蚁（<i>Amitermes importunus</i>）以 1953 年 9 月 18 日采自尼亚萨兰中央省、Kasungu 外 33 英里 Lilongwe 路的一批标本描述，采集者为 W. A. Sands 与 W. Wilkinson，采集号 N. 470；正模兵蚁与副模存英国自然历史博物馆。兵蚁触角 14 节，头顶背面轮廓较直，上颚细长、强钩状，齿位于中点或略后、突出而直立。",
+     "text_en": "According to Sands (1959), <i>Amitermes importunus</i> is described from a series collected on 18 September 1953 in Central Province, Nyasaland, 33 miles from Kasungu on the Lilongwe Road, by W. A. Sands and W. Wilkinson under collection No. N. 470; the holotype soldier and paratypes are in the British Museum (Natural History). The soldier antennae have 14 segments, the dorsal profile of the head is rather straight, and the mandibles are slender and strongly hooked, with the tooth at or slightly behind the middle, prominent and erect.",
+     "text_es": "Según Sands (1959), <i>Amitermes importunus</i> se describe a partir de una serie recolectada el 18 de septiembre de 1953 en la Provincia Central de Nyasaland, a 33 millas de Kasungu por la carretera de Lilongwe, por W. A. Sands y W. Wilkinson con el número de colecta N. 470; el holotipo soldado y los paratipos se conservan en el British Museum (Natural History). Las antenas del soldado tienen 14 artejos, el perfil dorsal de la cabeza es bastante recto y las mandíbulas son esbeltas y fuertemente ganchudas, con el diente en el medio o algo por detrás, prominente y erecto.",
+     "src": [
+      "S0554"
+     ]
+    },
+    {
+     "text": "同一研究记录其兵蚁头壳长 1.04–1.61 mm、头宽 0.90–1.16 mm、后足胫节长 0.89–1.04 mm；全部记录来自方白蚁属（<i>Cubitermes</i>）、土白蚁属（<i>Odontotermes</i>）与大白蚁属（<i>Macrotermes</i>）的巢，其中方白蚁属的巢最常见。这种完全共栖的习性，与同域分布、居死木并自建巢的畸齿弓白蚁（<i>Amitermes truncatidens</i>）正相反。",
+     "text_en": "The same study gives the soldier head capsule as 1.04-1.61 mm long and 0.90-1.16 mm wide, with a hind tibia 0.89-1.04 mm long; every record comes from nests of <i>Cubitermes</i>, <i>Odontotermes</i> and <i>Macrotermes</i>, most often those of <i>Cubitermes</i>. This wholly commensal habit is the opposite of that of the sympatric <i>Amitermes truncatidens</i>, which lives in dead wood and builds its own nest.",
+     "text_es": "El mismo estudio da para el soldado una cápsula cefálica de 1,04-1,61 mm de largo y 0,90-1,16 mm de ancho, con una tibia posterior de 0,89-1,04 mm; todos los registros proceden de nidos de <i>Cubitermes</i>, <i>Odontotermes</i> y <i>Macrotermes</i>, con mayor frecuencia de los de <i>Cubitermes</i>. Este hábito totalmente comensal es el opuesto al de la simpátrica <i>Amitermes truncatidens</i>, que vive en madera muerta y construye su propio nido.",
+     "src": [
+      "S0554"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0554",
+   "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+   "url": "https://zenodo.org/api/records/16462997"
+  }
+ ]
+}

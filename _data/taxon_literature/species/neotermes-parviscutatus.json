@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "heading": "1930 年的新种描述",
+   "heading_en": "The new species described in 1930",
+   "heading_es": "La nueva especie descrita en 1930",
+   "paragraphs": [
+    {
+     "text": "根据 Light（1930）研究，小盾新白蚁（<i>Neotermes parviscutatus</i>）的有翅成虫体长 11–12 mm、头宽 2.16 mm，体暗红褐色；前胸背板前缘宽凹、前侧角突出、后侧角深退，后缘近直而中央微凹，外侧四分之一似向前折。",
+     "text_en": "According to Light (1930), the alate of <i>Neotermes parviscutatus</i> is 11-12 mm long with a head 2.16 mm wide and is dark reddish brown; the pronotum is broadly concave in front, with prominent anterior corners and deeply receding posterior corners, the posterior margin nearly straight and slightly concave at the middle, and the outer quarter appearing folded forward.",
+     "text_es": "Según Light (1930), el alado de <i>Neotermes parviscutatus</i> mide 11-12 mm de largo, con cabeza de 2,16 mm de ancho, y es de color pardo rojizo oscuro; el pronoto es anchamente cóncavo por delante, con ángulos anteriores prominentes y ángulos posteriores muy retraídos, el margen posterior casi recto y ligeramente cóncavo en el medio, y el cuarto externo aparece plegado hacia delante.",
+     "src": [
+      "S0548"
+     ]
+    },
+    {
+     "text": "同一研究记录兵蚁触角 12 节、前胸背板很小且远窄于头，头长连上颚 3.55 mm、头宽 1.93 mm、前胸背板长 0.63 mm、宽 1.62 mm；模式产地为内格罗斯岛 Dumaguete 后方山地，采集号 564 与 567，J. W. Chapman 与 S. F. Light 于 1921 年 5 月 9 日采自一个树桩，同一树桩的其他部分还采到树白蚁属（<i>Glyptotermes</i>）与异白蚁属（<i>Heterotermes</i>）的群体。",
+     "text_en": "The same study records the soldier with 12 antennal segments and a very small pronotum much narrower than the head, the head 3.55 mm long including the mandibles and 1.93 mm wide, the pronotum 0.63 mm long and 1.62 mm wide; the type locality is the mountains behind Dumaguete, Negros, collections Nos. 564 and 567, taken from a tree stump on 9 May 1921 by J. W. Chapman and S. F. Light, other parts of the same stump yielding colonies of <i>Glyptotermes</i> and <i>Heterotermes</i>.",
+     "text_es": "El mismo estudio registra el soldado con 12 artejos antenales y un pronoto muy pequeño, mucho más estrecho que la cabeza, con la cabeza de 3,55 mm de largo incluidas las mandíbulas y 1,93 mm de ancho, y el pronoto de 0,63 mm de largo y 1,62 mm de ancho; la localidad tipo son las montañas detrás de Dumaguete, Negros, colectas núms. 564 y 567, obtenidas de un tocón el 9 de mayo de 1921 por J. W. Chapman y S. F. Light, mientras otras partes del mismo tocón rindieron colonias de <i>Glyptotermes</i> y <i>Heterotermes</i>.",
+     "src": [
+      "S0548"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0548",
+   "citation": "Light, S. F. 1930. Notes on Philippine termites, IV. The Philippine Journal of Science 42(1): 1-55.",
+   "url": "https://archive.org/details/philippinejourna0042unse"
+  }
+ ]
+}

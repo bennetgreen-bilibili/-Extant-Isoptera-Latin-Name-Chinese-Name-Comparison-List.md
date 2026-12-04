@@ -3,7 +3,7 @@
     "version": 1,
     "count": 812,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-02T21:06:44+08:00",
+    "updated": "2026-12-04T19:41:55+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -33539,7 +33539,7 @@
       "file_path": "_unpublished/文库/The-nasute-termites-of-the-Philippines",
       "chars": 337817,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-12-02T21:06:44+08:00",
+      "accessed": "2026-12-04T19:41:55+08:00",
       "notes": "全文存于 _unpublished/文库/The-nasute-termites-of-the-Philippines（337817 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "The-nasute-termites-of-the-Philippines",
@@ -33588,6 +33588,7 @@
         "_data/taxon_literature/genus/grallatotermes.json",
         "_data/taxon_literature/genus/lacessititermes.json",
         "_data/taxon_literature/genus/nasutitermes.json",
+        "_data/taxon_literature/genus/rotunditermes.json",
         "_data/taxon_literature/species/cryptotermes-cubicoceps.json",
         "_data/taxon_literature/species/cryptotermes-verruculosus.json",
         "_data/taxon_literature/species/glyptotermes-pellucidus.json",
@@ -33610,6 +33611,11 @@
           "quote": "NASUTITERMES LATUS, new species. Alate.—Unknown. Soldier.—Head chestnut; rostrum proximally dark smoky, distally reddish; antennae shading from light red at base to yellow at tip; tergites and nota smoky brown, pronotum darkest; sterna very pale brown; other parts yellowish. … rostrum short, blunt, relatively narrow at base; rostral hump low but distinct; head broad … antennal foveolae exposed in dorsal view … Antennae of thirteen segments; segments IV and V shortest, subequal; III longer. Abdomen relatively short and broad, somewhat humped.",
           "locator": "p. 495",
           "note": "据以撰写 _data/morphology_species/nasutitermes/nasutitermes-latus.json"
+        },
+        {
+          "quote": "Nasutitermes sen. str. This holds for the species variously",
+          "locator": "p. 518, subgeneric assignment",
+          "note": "支撑：象白蚁类亚属处理与圆白蚁属的归属"
         }
       ],
       "id": "S0537"
@@ -34285,7 +34291,7 @@
       "file_path": "_unpublished/文库/A-new-Prorhinotermes-from-Panama",
       "chars": 58586,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-04T19:41:55+08:00",
       "notes": "全文存于 _unpublished/文库/A-new-Prorhinotermes-from-Panama（58586 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "A-new-Prorhinotermes-from-Panama",
@@ -34311,13 +34317,20 @@
       "publisher": "Journal of the Washington Academy of Sciences 14(2): 43–45",
       "url": "https://archive.org/details/sim_washington-academy-of-sciences-journal_1924-01-19_14_2",
       "used_in": [
-        "_data/morphology_species/prorhinotermes/prorhinotermes-molinoi.json"
+        "_data/morphology_species/prorhinotermes/prorhinotermes-molinoi.json",
+        "_data/taxon_literature/genus/prorhinotermes.json",
+        "_data/taxon_literature/species/prorhinotermes-molinoi.json"
       ],
       "evidence": [
         {
           "quote": "Prorhinotermes molinoi, new species. Winged adult.—Head greyish-brown, darker than P. simplex Hagen … Antennae yellow-brown, 17 or 18 segments … Length of entire winged adult: 9.50 mm. Length of entire dealated adult: 5.0-5.5 mm. Length of head: 1.50 mm … Soldier.—Head yellow-brown, slightly darker anteriorly, much broader posteriorly than anteriorly … Length of entire soldier: 5.75-6.20 mm. Length of head with mandibles: 2.90-3.00 mm.",
           "locator": "pp. 43–45",
           "note": "据以撰写 _data/morphology_species/prorhinotermes/prorhinotermes-molinoi.json"
+        },
+        {
+          "quote": "Prorhinotermes molinoi, new species.",
+          "locator": "p. 43, Prorhinotermes molinoi",
+          "note": "支撑：莫利诺原鼻白蚁新种与属的习性记述"
         }
       ],
       "id": "S0545"
@@ -34579,7 +34592,7 @@
       "file_path": "_unpublished/文库/Philippine-Termites,-IV",
       "chars": 1309503,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T20:48:19+08:00",
+      "accessed": "2026-12-04T19:41:55+08:00",
       "notes": "全文存于 _unpublished/文库/Philippine-Termites,-IV（1309503 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Philippine-Termites,-IV",
@@ -34669,7 +34682,9 @@
         "_data/morphology_species/grallatotermes/grallatotermes-admirabilus.json",
         "_data/morphology_species/neotermes/neotermes-grandis.json",
         "_data/morphology_species/neotermes/neotermes-malatensis.json",
-        "_data/morphology_species/neotermes/neotermes-parviscutatus.json"
+        "_data/morphology_species/neotermes/neotermes-parviscutatus.json",
+        "_data/taxon_literature/species/neotermes-microphthalmus.json",
+        "_data/taxon_literature/species/neotermes-parviscutatus.json"
       ],
       "evidence": [
         {
@@ -34711,6 +34726,11 @@
           "quote": "Second  form  queen  of  Neotermes  malatensis  {Oshima), — No. \n483,  Bulacan,  Bulacan  Province,  Luzon ;  collected  by  Tansinsin, \n5-IV-21.     \"In  an  orange  tree.\" \n\nGeneral  color,  above,  yellow  with  a  brownish  tinge,  below, \nlighter.  Head,  pronotum,  ai^d  other  dorsal  selerites  distinctly \nchitinized.  Eye  large,  distinct,  projecting,  quite  unpigmented, \na  tiny  white  spot  above  eye.  Antennse  mutilated,  but  basal \nportion  as  in  nymph.  Median  longitudinal  light  line  and  de- \npression on  thoracic  nota  distinct;  small  wing  buds;  abdomen \nshort;  otherwise  as  in  nymph  of  species.",
           "locator": "Neotermes malatensis，Second form queen 段，p. 27",
           "note": "支撑：第二型蚁后采集记录（No. 483，Bulacan，1921-IV-5，橙树）与体色、复眼、翅芽等描述。"
+        },
+        {
+          "quote": "11 to 12 millimeters long; head 2.16 millimeters wide; dark red-brown; thorax red-brown,",
+          "locator": "p. 44, Neotermes parviscutatus, alate",
+          "note": "支撑：小盾新白蚁、小眸新白蚁 1930 年新种描述"
         }
       ],
       "id": "S0548",
@@ -35314,7 +35334,7 @@
       "file_path": "_unpublished/文库/A-revision-of-the-termites-of-the-genus-Amitermes-from-the-Ethiopian-region-(Iso",
       "chars": 94547,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-04T19:41:55+08:00",
       "notes": "全文存于 _unpublished/文库/A-revision-of-the-termites-of-the-genus-Amitermes-from-the-Ethiopian-region-(Iso（29 页，94547 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "A-revision-of-the-termites-of-the-genus-Amitermes-from-the-Ethiopian-region-(Iso",
@@ -35344,7 +35364,13 @@
         "_data/morphology_species/amitermes/amitermes-braunsi.json",
         "_data/morphology_species/amitermes/amitermes-evuncifer.json",
         "_data/morphology_species/amitermes/amitermes-hastatus.json",
-        "_data/morphology_species/amitermes/amitermes-importunus.json"
+        "_data/morphology_species/amitermes/amitermes-importunus.json",
+        "_data/taxon_literature/genus/amitermes.json",
+        "_data/taxon_literature/species/amitermes-acinacifer.json",
+        "_data/taxon_literature/species/amitermes-evuncifer.json",
+        "_data/taxon_literature/species/amitermes-hastatus.json",
+        "_data/taxon_literature/species/amitermes-importunus.json",
+        "_data/taxon_literature/species/amitermes-truncatidens.json"
       ],
       "evidence": [
         {
@@ -35426,6 +35452,11 @@
           "quote": "Range in mm. Mean Length of head capsule I-O4-1-61 1°42 Greatest width of head . ‘ : 0:90-1:16 1-08 Width of head at base of mandibles . 0:75-0:89 0-82 Depth of head ; : 0-77-1:00 o-9gI Length of left mandible . 0+ 68-0 -86 0:77 Length of pronotum 0+32-0°43 0-39 Width of pronotum 0:61-0°75 0:69 Length of hind tibia 089-1 -04 0-96",
           "locator": "p. 140, soldier measurements",
           "note": "支撑：兵蚁量度"
+        },
+        {
+          "quote": "Amitermes is represented by 13 species in the entire Ethiopian zoogeographical region,",
+          "locator": "p. 155, Summary",
+          "note": "支撑：弓白蚁属 1959 年埃塞俄比亚区修订（13 种）及 5 个种页的种级描述"
         }
       ],
       "id": "S0554",
@@ -35699,7 +35730,7 @@
       "file_path": "_unpublished/文库/Northern-Territory-Termitidae.-Part-I",
       "chars": 84214,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-04T19:41:55+08:00",
       "notes": "全文存于 _unpublished/文库/Northern-Territory-Termitidae.-Part-I（32 页，84214 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Northern-Territory-Termitidae.-Part-i",
@@ -35726,7 +35757,8 @@
       "doi": "10.5962/bhl.part.18865",
       "used_in": [
         "_data/morphology_species/ephelotermes/ephelotermes-taylori.json",
-        "_data/morphology_species/heterotermes/heterotermes-validus.json"
+        "_data/morphology_species/heterotermes/heterotermes-validus.json",
+        "_data/taxon_literature/species/coptotermes-acinaciformis.json"
       ],
       "evidence": [
         {
@@ -35748,6 +35780,11 @@
           "quote": "COPRITERMES TaYLORI, Sp.nOV. Winged form not known. Neoteinic queen. — Head, thorax, and chitinous plates of abdo- men light yellow; legs and antennae paler; rest of body creamy- 96 NORTHERN TERRITORY TSBMITID^^, i., white. Length, 5 mm. Head rounded behind; forehead con- cave; eyes circular, projecting from the sides of the head, finely faceted; ocelli round, in line with the front margin of the eyes; clypeus large, convex, arcuate behind, rounded on the side, divided longitudinally by a suture which extends across the con- cave forehead, front margin rounded, depressed, divided from the posterior portion by a deep lateral suture. Labrum large, projecting beyond the jaws, broadest behind, narrowing to the bluntly pointed apex. Antennae hairy, 15-jointed, short, slender, springing from a circular cleft in front of the eyes; 1st joint long, slightly turbinate; 2nd one-half the length of first, cylindrical; 3rd very small; 4th to 10th larger, coalesced; 11th, 12th, 13th increasing in size; 14th longer, nearly cylindrical; 15th elongate- oval, slightly stalked, longer than 14th.",
           "locator": "pp. 95–98",
           "note": ""
+        },
+        {
+          "quote": "rarely found on wet lands or on hill-sides. Few attain a height of more than four or five feet, but occasionally one sees a straight",
+          "locator": "p. 93, mound height",
+          "note": "支撑：短刀乳白蚁北领地蚁丘高度与形态"
         }
       ],
       "id": "S0558",
@@ -35761,7 +35798,7 @@
       "file_path": "_unpublished/文库/Descriptions-and-biology-of-some-North-Australian-termites",
       "chars": 61090,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-04T19:41:55+08:00",
       "notes": "全文存于 _unpublished/文库/Descriptions-and-biology-of-some-North-Australian-termites（20 页，61090 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Descriptions-and-biology-of-some-North-Australian-termites",
@@ -35787,7 +35824,8 @@
       "publisher": "Proceedings of the Linnean Society of New South Wales 47: 142-160",
       "url": "https://zenodo.org/api/records/16560358",
       "used_in": [
-        "_data/morphology_species/amitermes/amitermes-germanus.json"
+        "_data/morphology_species/amitermes/amitermes-germanus.json",
+        "_data/taxon_literature/species/coptotermes-acinaciformis.json"
       ],
       "evidence": [
         {
@@ -35809,6 +35847,11 @@
           "quote": "Measurements : Length: with wings 12.5—13.0 mm.; without wings 6.5—7.0. Head: long 1.50; wide 1.08; deep 0.47. Antennae (15- 16-jointed) 1.88. Fronotum: long .61; wide .98. Wings: fore, long 10.00, wide 2.63; hind, long 9.50, wide 2.77. Tibia iu, long 1.17. Abdomen, wide 1.41.",
           "locator": "p. 158, measurements",
           "note": "支撑：量度"
+        },
+        {
+          "quote": "but I may add that later investigations show that neoteinic queens are produced",
+          "locator": "p. 157, Coptotermes acinaciformis",
+          "note": "支撑：短刀乳白蚁的补充繁殖蚁与地理变异"
         }
       ],
       "id": "S0559"

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "created": "2026-11-11",
- "updated": "2026-12-02T21:07:04+08:00",
+ "updated": "2026-12-04T19:42:17+08:00",
  "notes": "每轮 20 个阅读单元（15 个文库 chunk + 5 条仅摘要记录）。扫描产出候选后由 _tools/library_scan.py mark --date 登记；只有草稿获用户批准并落盘后，才把该轮 reading_passes 记为完成。",
  "quota": {
   "total": 20,
@@ -185,8 +185,8 @@
    ]
   },
   "abstract:S0010": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:09:39+08:00",
+   "reads": 7,
+   "last_read": "2026-12-04T19:42:17+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -216,13 +216,18 @@
     {
      "date": "2026-11-25",
      "focus": "ecology",
+     "source_id": "S0010"
+    },
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
      "source_id": "S0010"
     }
    ]
   },
   "abstract:S0011": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:09:39+08:00",
+   "reads": 7,
+   "last_read": "2026-12-04T19:42:17+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -252,13 +257,18 @@
     {
      "date": "2026-11-25",
      "focus": "ecology",
+     "source_id": "S0011"
+    },
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
      "source_id": "S0011"
     }
    ]
   },
   "abstract:S0012": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:09:39+08:00",
+   "reads": 7,
+   "last_read": "2026-12-04T19:42:17+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -288,13 +298,18 @@
     {
      "date": "2026-11-25",
      "focus": "ecology",
+     "source_id": "S0012"
+    },
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
      "source_id": "S0012"
     }
    ]
   },
   "abstract:S0098": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:09:39+08:00",
+   "reads": 7,
+   "last_read": "2026-12-04T19:42:17+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -324,6 +339,11 @@
     {
      "date": "2026-11-25",
      "focus": "ecology",
+     "source_id": "S0098"
+    },
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
      "source_id": "S0098"
     }
    ]
@@ -905,8 +925,8 @@
    ]
   },
   "abstract:S0144": {
-   "reads": 6,
-   "last_read": "2026-11-26T20:09:39+08:00",
+   "reads": 7,
+   "last_read": "2026-12-04T19:42:17+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -936,6 +956,11 @@
     {
      "date": "2026-11-25",
      "focus": "ecology",
+     "source_id": "S0144"
+    },
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
      "source_id": "S0144"
     }
    ]
@@ -5196,6 +5221,171 @@
      "date": "2026-12-02",
      "focus": "taxonomy",
      "source_id": "S0537"
+    }
+   ]
+  },
+  "Isoptera-of-New-Guinea-collected-by-L.-Biró::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0538"
+    }
+   ]
+  },
+  "Termiti-raccolte-da-L.-Fea-alla-Guinea-Portoghese-e-alle-isole-S.-Thomé,-Annobon::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0539"
+    }
+   ]
+  },
+  "Neue-afrikanische-Termiten-im-schwedischen-Reichsmuseum::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0540"
+    }
+   ]
+  },
+  "Über-Termiten-aus-dem-inneren-Kongo,-Rhodesia-und-Deutsch-Ostafrika::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0517"
+    }
+   ]
+  },
+  "A-new-Rugitermes-from-Guatemala::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0544"
+    }
+   ]
+  },
+  "A-new-Prorhinotermes-from-Panama::full": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0545"
+    }
+   ]
+  },
+  "Termites-of-the-Belgian-Congo-and-the-Cameroon::full": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0075"
+    }
+   ]
+  },
+  "Philippine-Termites,-IV::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0548"
+    }
+   ]
+  },
+  "The-Nasute-Termites-of-the-Philippines::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0549"
+    }
+   ]
+  },
+  "A-revision-of-the-termites-of-the-genus-Amitermes-from-the-Ethiopian-region-(Iso::0001-0029": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0554"
+    }
+   ]
+  },
+  "Species-novae-insectorum-termitophilorum-ex-America-Meridionali::0001-0014": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0557"
+    }
+   ]
+  },
+  "Northern-Territory-Termitidae.-Part-I::0001-0032": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0558"
+    }
+   ]
+  },
+  "Descriptions-and-biology-of-some-North-Australian-termites::0001-0020": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0559"
+    }
+   ]
+  },
+  "The-Fauna-of-India-and-the-Adjacent-Countries-Isoptera-(Termites),-Volume-I::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": null
+    }
+   ]
+  },
+  "Termites-from-Indonesia-including-West-Irian::full": {
+   "reads": 1,
+   "last_read": "2026-12-04T19:42:17+08:00",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "focus": "taxonomy",
+     "source_id": "S0562"
     }
    ]
   }
