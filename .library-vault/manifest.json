@@ -1,0 +1,71 @@
+{
+  "format": "dsh-library-vault/1",
+  "created": "2026-11-16T05:48:36+0000",
+  "cipher": "aes-256-ctr+hmac-sha256",
+  "kdf": {
+    "alg": "scrypt",
+    "salt": "5362ef159e34655b64a9d301286de526",
+    "iv": "4e65506062d82127fa3742adc982beef",
+    "n": 16384,
+    "r": 8,
+    "p": 1,
+    "dklen": 64
+  },
+  "mac": "6f12c406fa2ef66fd435f19e175a7e9ead2caf8846f5f447859b7f57f9a5ef75",
+  "plain": {
+    "file": "library.tar.gz",
+    "bytes": 176582380,
+    "sha256": "36417df9bbe36fcbb6d3eb32f9afc2c339257a5f7e319bd9b2e27984205464c1"
+  },
+  "ciphertext": {
+    "bytes": 176582380,
+    "sha256": "61738a209d8f6abf7e1e317932f7e836a72eb68756989c964cf863d5b741435b"
+  },
+  "parts": [
+    {
+      "name": "part-000.bin",
+      "bytes": 24000000,
+      "sha256": "40977d583041dcd942202ea6dc55d1d717ad123aeaa28d49044816903ad0fffc"
+    },
+    {
+      "name": "part-001.bin",
+      "bytes": 24000000,
+      "sha256": "303298b0ea4e3515b3f22504d9b5e6b32bc4c05ad5857a21bfdbe684e125960e"
+    },
+    {
+      "name": "part-002.bin",
+      "bytes": 24000000,
+      "sha256": "4be324a48e7103a94d2ce79a9b1b94ff3238160e9b9363a4de75b4f315ba0288"
+    },
+    {
+      "name": "part-003.bin",
+      "bytes": 24000000,
+      "sha256": "cca4d024c0b444c2a3c72d03422b02b6a00516d021f19b8ce6a92883c55f31d4"
+    },
+    {
+      "name": "part-004.bin",
+      "bytes": 24000000,
+      "sha256": "64ab262c8934432f8761f3575a12e04dd83e733549b4780c1e33efca1819f2d3"
+    },
+    {
+      "name": "part-005.bin",
+      "bytes": 24000000,
+      "sha256": "52cdc45ffa67ae63016a30629d355ea6e85cceda492ef6bb4d61d0ee40bd39c0"
+    },
+    {
+      "name": "part-006.bin",
+      "bytes": 24000000,
+      "sha256": "c17214681f1a626090164d442a1d393bee8372069f441c63f3d8a7c955102309"
+    },
+    {
+      "name": "part-007.bin",
+      "bytes": 8582380,
+      "sha256": "1723204df07971bc650e5bb4e541e2f49ba60fbca0b879b3af29450340c61f77"
+    }
+  ],
+  "stats": {
+    "files": 690,
+    "source_bytes": 176582380
+  },
+  "note": "密钥不进仓库。解包见 .library-vault/README.md；口令丢失 = 备份报废。"
+}
