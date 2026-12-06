@@ -34,7 +34,7 @@ def parse_args():
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--model", required=True, help="HF 权重目录或仓库名（不是 GGUF）")
     ap.add_argument("--train", required=True, type=Path)
-    ap.add_argument("--val", default="", type=Path)
+    ap.add_argument("--val", default=None, type=Path)
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--tasks", default="writing", choices=["writing", "translation"],
                     help="只影响 target modules 与 batch 默认值")
@@ -47,6 +47,11 @@ def parse_args():
     ap.add_argument("--batch", type=int, default=1)
     ap.add_argument("--grad-acc", type=int, default=16)
     ap.add_argument("--no-4bit", action="store_true", help="关量化（需要 ≥24GB 显存）")
+    ap.add_argument("--limit", type=int, default=0, help="只用前 N 条训练（冒烟用）")
+    ap.add_argument("--prepare", action="store_true",
+                    help="走 PEFT 标准 prepare（会把 lm_head 等转 fp32，8GB 卡会 OOM）")
+    ap.add_argument("--drop-vision", action="store_true", help="删掉视觉塔省 ~0.2GB（纯文本训练）")
+    ap.add_argument("--resume", default=None, help="从某个 checkpoint 目录续训")
     ap.add_argument("--dry-run", action="store_true", help="只统计数据和截断，不加载模型")
     return ap.parse_args()
 
@@ -75,12 +80,16 @@ def build_example(row, tokenizer, max_len):
     import torch  # noqa: F401  (仅确保运行环境可用)
 
     msgs = row["messages"]
-    p_ids = tokenizer.apply_chat_template(msgs[:-1], tokenize=True,
-                                          add_generation_prompt=True)
-    f_ids = tokenizer.apply_chat_template(msgs, tokenize=True,
-                                          add_generation_prompt=False)
+    text = tokenizer.apply_chat_template(msgs, tokenize=False,
+                                         add_generation_prompt=False)
+    marker = "<|im_start|>assistant\n"
+    cut = text.rfind(marker)
+    if cut < 0:
+        raise SystemExit(f"chat template 找不到 assistant 标记：{row.get('meta')}")
+    p_ids = tokenizer(text[: cut + len(marker)], add_special_tokens=False).input_ids
+    f_ids = tokenizer(text, add_special_tokens=False).input_ids
     if f_ids[: len(p_ids)] != p_ids:
-        raise SystemExit(f"chat template 不一致，无法定位答案区间：{row.get('meta')}")
+        raise SystemExit(f"chat template 前缀不一致：{row.get('meta')}")
     labels = [-100] * len(p_ids) + f_ids[len(p_ids):]
     ids = list(f_ids)
     if len(ids) > max_len:
@@ -113,6 +122,8 @@ def main() -> int:
     args = parse_args()
     rows = load_rows(args.train)
     rows_val = load_rows(args.val) if args.val else []
+    if args.limit:
+        rows = rows[: args.limit]
 
     if args.dry_run:
         ans = [len(answer_text(r)) for r in rows]
@@ -153,8 +164,18 @@ def main() -> int:
     model = AutoModelForImageTextToText.from_pretrained(
         args.model, quantization_config=qcfg, torch_dtype=torch.bfloat16,
         device_map={"": 0}, trust_remote_code=True)
-    model = prepare_model_for_kbit_training(model)
-    model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+    if args.drop_vision and hasattr(getattr(model, "model", None), "visual"):
+        del model.model.visual
+        torch.cuda.empty_cache()
+    if args.prepare:
+        from peft import prepare_model_for_kbit_training
+        model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True)
+        model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+    else:
+        # 8GB 卡省内存：不把未量化参数转 fp32（lm_head/embed 太大会 OOM）
+        model.config.use_cache = False
+        model.enable_input_require_grads()
+        model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
 
     lora = LoraConfig(
         r=args.r, lora_alpha=args.alpha, lora_dropout=args.dropout,
@@ -165,15 +186,31 @@ def main() -> int:
     model = get_peft_model(model, lora)
     model.print_trainable_parameters()
 
-    targs = TrainingArguments(
+    import inspect as _inspect
+    from transformers import TrainerCallback
+
+    class Cleanup(TrainerCallback):
+        def on_step_end(self, args_, state, control, **kw):
+            if state.global_step % 20 == 0:
+                torch.cuda.empty_cache()
+
+    steps = max(1, len(rows) * args.epochs // max(1, args.batch * args.grad_acc))
+    kw = dict(
         output_dir=str(args.out), per_device_train_batch_size=args.batch,
         gradient_accumulation_steps=args.grad_acc, learning_rate=args.lr,
         num_train_epochs=args.epochs, lr_scheduler_type="cosine",
-        warmup_ratio=0.03, logging_steps=10, save_strategy="epoch",
-        bf16=True, optim="paged_adamw_8bit", gradient_checkpointing=True,
+        warmup_steps=max(1, int(steps * 0.03)), logging_steps=5,
+        save_strategy="steps", save_steps=250, save_total_limit=2,
+        bf16=torch.cuda.is_bf16_supported(),
+        optim="paged_adamw_8bit", gradient_checkpointing=True,
         max_grad_norm=0.3, report_to="none", remove_unused_columns=False,
-        dataloader_num_workers=0, save_total_limit=2,
+        dataloader_num_workers=0, logging_first_step=True,
     )
+    _sig = set(_inspect.signature(TrainingArguments.__init__).parameters)
+    dropped = [k for k in kw if k not in _sig]
+    if dropped:
+        print("TrainingArguments 忽略该版本不支持的参数：", dropped)
+    targs = TrainingArguments(**{k: v for k, v in kw.items() if k in _sig})
 
     class Tiny(Trainer):
         def __init__(self, *a, pad_id=0, **kw):
@@ -191,7 +228,7 @@ def main() -> int:
         data_collator=lambda b: collate(b, tok.pad_token_id),
         processing_class=tok,
     )
-    trainer.train()
+    trainer.train(resume_from_checkpoint=args.resume)
     trainer.save_model(str(args.out))
     tok.save_pretrained(str(args.out))
     print(f"适配器已保存：{args.out}")

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-04",
+  "note": "本轮读到的、未写进页面的可核验事实（按 SOP 留给下一轮继续用）。按单元记，不因 chunk 被扫过就认为该章/该书已读尽。",
+  "units": [
+    {
+      "source_id": "S0575",
+      "title": "Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea",
+      "locator": "0001-0049.txt：C. pamuae 第 464–506 行（pp. 66–67）；P. browni 第 738–801 行（pp. 74–76）；H. paradoxus 第 635–709 行；Prorhinotermes 属 1286–1314 行；Termitogeton 属 1385–1427 行",
+      "facts": [
+        "帕穆亚乳白蚁（Coptotermes pamuae）副模兵蚁 San Cristobal: Pamua, Solomon Is., viii.1916 (W.M. Mann) AMNH；有翅成虫未知；兵蚁中型、头长卵形、约 30 根毛，囟窄朝前、上方不可见，触角 13 节偶 14 节，前胸背板短窄、约 40 根毛；量度（1 副模 + 4 群 12 头）HLF 1.28（1.11–1.27）、HLL 1.70（1.58–1.79）、HW 1.12（1.00–1.10）、PL 0.41（0.31–0.44）、PW 0.79（0.63–0.74）、MPW 0.37（0.28–0.32）、T3L 0.82（0.92–1.08）mm；与庞头乳白蚁（Coptotermes grandiceps）近缘且分界不净，以更小的兵蚁、毛更少的前胸背板、弯曲较弱的上颚区分；分布仅见于巴布亚新几内亚南部（Fly 稀树草原与 Port Moresby 一带）。",
+        "布朗棒鼻白蚁（Parrhinotermes browni）副模兵蚁与工蚁 Solomon Is.: Guadalcanal, Gold Ridge, 22.iii.1955 (E.S. Brown) BMNH 1957-137；有翅成虫 6 头 TBL 5.76–6.34、HLC 1.04–1.18、HWE 1.19–1.26、PL 0.47–0.65、PW 0.90–0.95、FWL 8.34–8.93、ED 0.27–0.36 mm，触角 17 节；兵蚁头矩形、边微圆、约 50 根小毛 + 10 根大毛，上唇长及上颚端、端部圆刷，后颏仅上部有毛（与毛颏棒鼻白蚁 Parrhinotermes barbatus 后颏全被毛相反），触角 13 节；量度 6 头模式群 + 13 群 39 头 HLC 1.13–1.19（1.01–1.33）、HLL 1.56–1.64（1.40–1.79）、HW 0.90–0.94（0.86–1.05）、PW 0.52–0.56（0.51–0.68）、RML 0.69–0.73（0.64–0.78）、MPW 0.27–0.31（0.27–0.34）、mPW 0.16–0.18（0.16–0.22）、T3L 0.75–0.81（0.70–0.89）mm；分布：模式产 Solomon Is.，巴布亚新几内亚北部与鸟颈区常见；客虫 Parrhinopsenius 4 种与 Schedolimulus latus（Bourguignon et al. 2007）。",
+        "奇异异白蚁（Heterotermes paradoxus）基名 Termes paradoxus Froggatt 1898: 728，本轮未立页；Heterotermes 属征与分布见属页（563–580 行）：模式种 Heterotermes platycephalus Froggatt, 1897，单模；兵蚁头长窄矩形，上唇短至中等（约为上颚之半），上颚军刀状，左上颚基部一齿与若干锯齿、右颚无基齿与锯齿，触角 13–18 节；分布从湿润森林到荒漠边缘，本文将其分布延伸至新几内亚南部。",
+        "意外原鼻白蚁（Prorhinotermes inopinatus）补充：同型 Tonga: Niua Fo'ou (B. Friedlander) AMNH；兵蚁量度（同型 + 32 群 94 头）HLC 1.79（1.39–1.85）、HLL 2.02（1.65–2.16）、HW 1.10（1.13–1.53）、PL 0.56（0.45–0.69）、PW 1.17（0.86–1.24）、RML 1.22（0.95–1.40）、MPW 0.51（0.37–0.57）、T3L 1.40（1.02–1.48）mm；有翅成虫（2 群 12 头）TBL 4.38–6.72、FWL 6.67–8.42 mm，ED 0.24–0.37；分布另见澳洲北部（Gay & Barrett 1983）、Solomons、Santa Cruz、Fiji、Samoa、Ellice、Mariana（Hill 1942）与 Vanuatu（Roisin et al. 2011）；标本含 Bunapas 1981（有补充繁殖蚁）、Nubia 1983/1986（一群 2 头初型蚁后 + 1 头补充雄）、Laing I. 1985/1989（海岸原木，有有翅成虫）、Markham road 1962（Pandanus 林缘枯立木）、Kaimana 石灰岩丘死木。",
+        "寡脉白蚁属（Termitogeton）模式种订正（pp. 91–92）：Snyder 1949 以 Termes umbilicatus Hagen, 1858 为模式种有误；Desneux 1904a 明确依平坦寡脉白蚁（Termitogeton planus）建立亚属，仅一次提到 umbilicatus 并称 planus「可能为其异名」，依《国际动物命名法规》67.2.5 条属存疑纳入、不能作模式种，故该属建立时为单型、T. planus 自动为模式种。属征：有翅成虫密毛、头后宽前窄、囟极窄居中、眼小、触角 10–15 节、前胸背板极小（约为头宽之半）、翅无中脉与径脉（Krishna 1970）；兵蚁密毛、头心形背腹扁、触角 13–15 节、上唇近三角、上颚长无缘齿、前胸背板为头宽之半。"
+      ]
+    },
+    {
+      "source_id": "S0585",
+      "title": "Australian termites (Isoptera). Notes on Stolotermes, Calotermes, and Coptotermes",
+      "locator": "full.txt：Stolotermes 种检索与名录约第 700–760 行；Coptotermes 部分约第 980–1200 行",
+      "facts": [
+        "昆士兰胄白蚁（Stolotermes queenslandicus）与维多利亚胄白蚁（Stolotermes victoriensis）的比较特征：触角多 2 节、上唇较短、体色更浅、上颚更细、头部刻纹不同；模式产地北昆士兰。同属已知种：红头胄白蚁（Stolotermes ruficeps，新西兰）、棕角胄白蚁（Stolotermes brunneicornis，塔斯马尼亚）、澳大利亚胄白蚁（Stolotermes australicus，北昆士兰）、S. victoriensis（维多利亚）；昆士兰 Mt. Tambourine 另有未描述种（A. M. Lea 采）。",
+        "短刀乳白蚁（Coptotermes acinaciformis）在维多利亚是分布最广的乳白蚁，Hill 检查的约 180 群中约 90 群属此种，群体间形态变异大，是 C. lacteus 记录的主要混淆来源；乳色乳白蚁（Coptotermes lacteus）同型系列来自 Shoalhaven, NSW，有翅成虫连翅长 15.00–15.50、去翅 6.50–7.00、头宽 1.25 mm，前翅 11.25–11.75×3.13–3.24 mm；兵蚁全长 3.50–3.90、头连上颚 1.93–2.10、头宽 1.08–1.14 mm、触角 15–16 节。",
+        "胄白蚁属（Stolotermes）在维多利亚的生态记录：维多利亚胄白蚁在 Ferntree Gully、Gembrook 山地溪边腐木中，群体小、分散在数英尺长的狭缝状坑道；1925-02-02 一巢含 1 头初型蚁后、16 头短翅雄、50 头有翅成虫、6 头兵蚁、12 头初型若虫与约 200 头幼蚁；Barrington Tops, NSW（1925-01，H. J. Carter 采腐木）标本比模式系列大。"
+      ]
+    },
+    {
+      "source_id": "S0563",
+      "title": "Termite fauna (Isoptera) of the Andaman and Nicobar Islands, Indian Ocean",
+      "locator": "part-001.txt：Neotermes blairi 第 1194–1604 行；Neotermes rhizophorae 第 1605–2030 行；Schedorhinotermes nancowriensis 第 3650–4100 行；Hospitalitermes blairi 第 573 行名录、428–444 行历史",
+      "facts": [
+        "布莱尔新白蚁（Neotermes blairi）为安达曼群岛新种，模式产地 South Andaman，体型较东方区已知种小，与红树新白蚁（Neotermes rhizophorae）近缘。",
+        "红树新白蚁（Neotermes rhizophorae）为安达曼群岛新种，标本采自红树（Rhizophora）枯部与树桩，与 N. blairi 近缘。",
+        "楠考里长鼻白蚁（Schedorhinotermes nancowriensis）为尼科巴群岛楠考里岛新种，大、小兵蚁与工蚁均有描述。",
+        "布莱尔须白蚁（Hospitalitermes blairi）由 Roonwal & Sen-Sarma 1956 据 South Andaman 的 Port Blair 标本描述；同文记录马唐须白蚁（Nasutitermes matangensis）于 Kamorta（尼科巴群岛）。"
+      ]
+    }
+  ]
+}

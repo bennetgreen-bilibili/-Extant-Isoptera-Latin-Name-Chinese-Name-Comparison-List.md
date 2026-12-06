@@ -72,6 +72,37 @@ def chat(base_url: str, model: str, messages: list[dict], temperature: float,
     return txt
 
 
+def tidy(text: str) -> str:
+    """把 markdown 斜体改成站点统一的 <i>；顺带收拾重复的「据摘要」。"""
+    text = re.sub(r"\*\*([^*\n]{1,120})\*\*", r"<b>\1</b>", text)
+    text = re.sub(r"\*([^*\n]{1,120})\*", r"<i>\1</i>", text)
+    text = re.sub(r"(据摘要)[，,、]?\s*(据摘要)", r"\1", text)
+    return text.strip()
+
+
+def surname(a: str) -> str:
+    """从 'Thomas Bourguignon' / 'Josens G.' / 'Sayyari, E.' 里取姓。"""
+    a = a.split(",")[0] if "," in a else a
+    toks = [t for t in re.split(r"[\s]+", a.strip()) if t]
+    toks = [t for t in toks
+            if not re.fullmatch(r"[A-Z](\.|-?[A-Z])*\.?", t)]
+    return toks[-1].strip(".") if toks else ""
+
+
+def author_warnings(text: str, src_blob: str, allowed: set[str],
+                    cap: int = 6) -> list[str]:
+    """「姓 等（年份）」既不在参考窗口、也不是被引文献作者 → 可能张冠李戴。"""
+    out = []
+    for m in re.finditer(r"([A-Z][A-Za-z\-]{2,})\s*等?\s*[（(]?\s*(\d{4})", text):
+        surname, year = m.group(1), m.group(2)
+        if surname in src_blob or surname in allowed:
+            continue
+        out.append(f"{surname}（{year}）未在参考原文出现")
+        if len(out) >= cap:
+            break
+    return out
+
+
 def run_checker(draft_path: Path) -> tuple[list[str], int]:
     p = subprocess.run([sys.executable, str(CHECKER), "--file", str(draft_path)],
                        capture_output=True, text=True, encoding="utf-8")
@@ -145,8 +176,8 @@ def main() -> int:
                 msgs[1]["content"] += (
                     "\n\n上一稿未通过结构校验，问题：\n" + hints[(key, si, pi)] +
                     "\n请修正后重写这一段，不要输出解释。")
-            gen[(key, si, pi)] = chat(args.endpoint, args.model, msgs, args.temperature,
-                                      args.max_tokens, args.think)
+            gen[(key, si, pi)] = tidy(chat(args.endpoint, args.model, msgs,
+                                           args.temperature, args.max_tokens, args.think))
             print(f"  [{n}/{len(subset)}] {key} [{si}][{pi}] {len(gen[(key, si, pi)])} 字 "
                   f"窗口 {len(wins)} 段 / {sum(len(w['text']) for w in wins)} 字  "
                   f"{time.time()-t0:.0f}s")
@@ -227,6 +258,28 @@ def main() -> int:
         draft_path.write_text(json.dumps(draft, ensure_ascii=False, indent=1), encoding="utf-8")
         lines, _ = run_checker(draft_path)
 
+    # 后处理提示：作者/年份是否出现在参考窗口里
+    author_notes: list[str] = []
+    seen_notes: set[str] = set()
+    for key, si, pi, heading, brief, src in jobs:
+        txt = (draft.get(key, {}).get("sections") or [{}])[si].get("paragraphs", [{}])[pi].get("text", "")
+        if not txt:
+            continue
+        _, wins = C.build_write_messages(key, tax, heading, brief, src, sources, cache,
+                                         args.width, args.max_total, brief=brief)
+        blob = "\n".join(w["text"] for w in wins)
+        allowed = set()
+        for sid in src:
+            for a in (sources.get(sid) or {}).get("authors") or []:
+                sn = surname(a)
+                if sn:
+                    allowed.add(sn)
+        for w in author_warnings(txt, blob, allowed):
+            note = f"`{key}` {w}"
+            if note not in seen_notes:
+                seen_notes.add(note)
+                author_notes.append(note)
+
     total_err = sum(1 for ln in lines if ln.startswith("ERROR") and not zh_only(ln))
     zh_err = sum(1 for ln in lines if ln.startswith("ERROR") and zh_only(ln))
     total_warn = sum(1 for ln in lines if ln.startswith("WARN"))
@@ -241,6 +294,10 @@ def main() -> int:
         "## 校验明细",
         "",
     ] + [f"- `{ln}`" for ln in bullets[:80]] + [
+        "",
+        f"## 后处理（斜体统一 {sum(1 for k in draft for sec in draft[k]['sections'] for p in sec['paragraphs'] if '<i>' in (p.get('text') or ''))} 段用了 <i>）",
+        "",
+    ] + ([f"- {n}" for n in author_notes[:40]] or ["- 作者/年份均可回溯到参考窗口"]) + [
         "",
         "草稿只落在本目录，未写入 `_data/`、未提交。人工审过后再走正式替换。",
     ]

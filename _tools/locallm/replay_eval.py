@@ -88,6 +88,36 @@ def reference_of(sources: dict, used: set[str]) -> list[dict]:
     return out
 
 
+def make_local_gen(args):
+    import torch
+    from transformers import AutoTokenizer, AutoModelForImageTextToText, BitsAndBytesConfig
+    tok = AutoTokenizer.from_pretrained(args.local_model, trust_remote_code=True)
+    qc = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
+                            bnb_4bit_use_double_quant=True,
+                            bnb_4bit_compute_dtype=torch.bfloat16)
+    model = AutoModelForImageTextToText.from_pretrained(
+        args.local_model, quantization_config=qc, device_map="cuda:0",
+        trust_remote_code=True)
+    if args.adapter:
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, args.adapter)
+    model.eval()
+
+    def gen(messages):
+        text = tok.apply_chat_template(messages, tokenize=False,
+                                       add_generation_prompt=True,
+                                       enable_thinking=False)
+        ids = tok(text, return_tensors="pt", add_special_tokens=False).to("cuda")
+        with torch.no_grad():
+            out = model.generate(**ids, max_new_tokens=args.max_tokens,
+                                 do_sample=args.temperature > 0,
+                                 temperature=max(args.temperature, 1e-5),
+                                 pad_token_id=tok.pad_token_id or tok.eos_token_id)
+        return tok.decode(out[0][ids["input_ids"].shape[1]:],
+                          skip_special_tokens=True).strip()
+    return gen
+
+
 def latest_review() -> Path:
     dirs = [p.parent for p in C.ROOT.glob("_tmp/review/*/draft.json")]
     if not dirs:
@@ -101,6 +131,8 @@ def main() -> int:
     ap.add_argument("--review", default="", help="草稿目录；默认取最近一轮")
     ap.add_argument("--endpoint", default="", help="OpenAI 兼容 base URL，如 http://127.0.0.1:8000/v1")
     ap.add_argument("--model", default="qwen3.5-9b")
+    ap.add_argument("--local-model", default="", help="本地模型目录（4-bit 加载，替代 --endpoint）")
+    ap.add_argument("--adapter", default="", help="LoRA 适配器目录（配合 --local-model）")
     ap.add_argument("--limit", type=int, default=0, help="只评测前 N 段（冒烟）")
     ap.add_argument("--only-page", default="", help="只评测某个页面 key")
     ap.add_argument("--temperature", type=float, default=0.2)
@@ -139,7 +171,8 @@ def main() -> int:
     if args.limit:
         jobs = jobs[: args.limit]
 
-    dry = args.dry_run or (not args.endpoint and args.baseline != "copy")
+    dry = args.dry_run or (not args.endpoint and not args.local_model
+                           and args.baseline != "copy")
     print(f"回放 {tag}：{len(draft)} 页，{len(jobs)} 段"
           + ("（dry-run）" if dry else ""))
 
@@ -177,14 +210,18 @@ def main() -> int:
         for key, si, pi, ref, src_ids, heading in jobs:
             gen_text[(key, si, pi)] = ref
     else:
+        if args.local_model:
+            gen_fn = make_local_gen(args)
+        else:
+            def gen_fn(msgs):
+                return chat(args.endpoint, args.model, msgs,
+                            args.temperature, args.max_tokens,
+                            "none" if args.no_think else "")
         fails = 0
         t0 = time.time()
         for n, (key, si, pi, ref, src_ids, heading) in enumerate(jobs, 1):
             try:
-                gen_text[(key, si, pi)] = chat(
-                    args.endpoint, args.model, prompts[n - 1],
-                    args.temperature, args.max_tokens,
-                    "none" if args.no_think else "")
+                gen_text[(key, si, pi)] = gen_fn(prompts[n - 1])
                 fails = 0
             except (urllib.error.URLError, TimeoutError, KeyError, json.JSONDecodeError) as e:
                 fails += 1
@@ -277,7 +314,10 @@ def main() -> int:
                     f"提示 {warn} 条") if errs else (f"错误 0；提示 {warn}")
 
     (out_dir / "metrics.json").write_text(json.dumps({
-        "review": tag, "model": args.model if args.baseline != "copy" else "copy",
+        "review": tag,
+        "model": ("copy" if args.baseline == "copy" else
+                  (f"{Path(args.local_model).name}+{Path(args.adapter).name}"
+                   if args.local_model else args.model)),
         "paras": len(rows), "summary": summary, "by_page": page_rows,
         "checker": {"errors_writing": errs_w, "errors_zh_only": len(zh_only),
                     "warn": warn, "tail": check_out.strip().splitlines()[-3:]},
@@ -285,7 +325,7 @@ def main() -> int:
     }, ensure_ascii=False, indent=1), encoding="utf-8")
 
     lines = [f"# 回放评测 {tag}", "",
-             f"- 模型：`{args.model if args.baseline != 'copy' else 'copy'}`，段落 {len(rows)}，页 {len(pages_out)}",
+             f"- 模型：`{'copy' if args.baseline == 'copy' else (Path(args.local_model).name + ('+' + Path(args.adapter).name if args.adapter else '') if args.local_model else args.model)}`，段落 {len(rows)}，页 {len(pages_out)}",
              f"- 平均：数字召回 {summary['num_recall']:.2f}，不支持数字 {summary['num_unsupported']:.2f}，"
              f"学名召回 {summary['latin_recall']:.2f}，不支持学名 {summary['latin_unsupported']:.2f}，"
              f"F1 {summary['f1']:.2f}，长度比 {summary['len_ratio']:.2f}，空段 {summary['empty']:.0%}",

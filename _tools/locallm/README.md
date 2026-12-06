@@ -44,6 +44,11 @@ python _tools/locallm/replay_eval.py --dry-run --review _tmp/review/2026-12-01
 python _tools/locallm/replay_eval.py --review _tmp/review/2026-12-01 \
   --endpoint http://127.0.0.1:11434/v1 --model qwen3.5:9b --no-think
 
+# 本地 transformer 模型（4-bit 加载，可挂 LoRA）；不走 --endpoint
+python _tools/locallm/replay_eval.py --review _tmp/review/2026-12-01 \
+  --local-model E:\\locallm\\models\\Qwen3.5-4B \
+  --adapter E:\\locallm\\adapters\\writer-4b
+
 # 指标口径自检：用金标准代替生成，F1 应为 1.0
 python _tools/locallm/replay_eval.py --baseline copy --review _tmp/review/2026-12-01
 ```
@@ -61,9 +66,16 @@ python _tools/locallm/replay_eval.py --baseline copy --review _tmp/review/2026-1
 | copy 自检 | 1.00 | 1.00 | 0% | 1.00 |
 | 旧提示词 | 0.42 | 0.44 | 18% | 0.25 |
 | 加严提示词（作者只许照抄/保留定位符/`<i>`） | 0.53 | 0.50 | 15% | 0.28 |
+| 4B 基座（同提示词，11.9–27 s/段） | 0.51 | 0.44 | 15% | 0.26 |
+| **4B + writer LoRA（988 条，1 epoch）** | 0.32 | 0.36 | 24% | 0.27 |
 
 加严提示词只涨了一点，且**没有修掉** markdown 斜体 `*...*` 与作者张冠李戴
 （Bourguignon 2008 被写成 Thomas 等）——这正是要监督信号去学的地方。
+
+**2026-12-03 本机 4B 训练实测**：格式学到位了（草稿里 `<i>` 74 处、`*` 0 处、正文不再出现
+Thomas 张冠李戴），但数字/学名召回从 0.51/0.44 掉到 0.32/0.36，长度比 1.31→0.66（写得过短）。
+说明 4B 的容量在「学风格」和「保知识」之间只能二选一：**LoRA 修格式有效，但不能拿来替代
+9B 写稿**。要同时做到，得在 ≥24GB 上训 9B，或把 4B 只当「格式改写器」二次加工 9B 的稿子。
 
 > 评测是 **oracle 检索**：窗口由金标准段落定位，不是让模型自己检索；它衡量「给对材料时
 > 写得像不像」，不等于端到端轮次效果。
@@ -114,6 +126,13 @@ HuggingFace 不可达。9B 的 bf16 权重约 18 GB，4-bit 也要 7–8 GB，�
 激活必然 OOM——**本地训练 9B 不可行**，不要在 8 GB 卡上硬试。需要 ≥16 GB（推荐 24 GB）
 显存、约 25 GB 磁盘、能访问 HF/ModelScope 的机器。
 
+**4B 可以在 8 GB 上训**（2026-12-03 实测）：权重放 `E:\locallm`（C 盘不够），装 CUDA 版
+torch，模型走 ModelScope。4-bit 加载 3.1 GB；512 token 1.4 s/步、576 token 1.5 s/步、
+768 token 3.65 s/步；988 条 1 epoch 约 25 分钟。注意：
+`PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True` + 每 20 步 `empty_cache()`，否则训到
+~60% 会碎片化 OOM；`USE_HUB_KERNELS=NO` 绕过 kernels-community 联网校验；`--drop-vision`
+省 0.2 GB；不要用 `prepare_model_for_kbit_training`（会把 2 GB 的 embed/lm_head 转 fp32，直接 OOM）。
+
 ```bash
 # 写作适配器（数据已在 _tmp/locallm/data）
 python _tools/locallm/train_lora.py \
@@ -150,13 +169,15 @@ python _tools/locallm/train_lora.py --model x --train ... --out /tmp/x --dry-run
 3. 三语：先用 `--translate` 或强模型补齐，再整体过 checker；
 4. 产物仍是 `_tmp/review/YYYY-MM-DD/` 里的草稿，人工审阅后走原有 Phase B，**不自动提交**。
 
-**定时任务还没有改**（训练未完成前不替换主流程，避免每晚交不出三语草稿）。
-确认要试时，把下面这段追加到定时任务提示词末尾即可，不删任何现有条款：
+**已接入（2026-12-03）**：定时任务提示词末尾追加了「附加试验：本地 9B 对照」一节，主流程不动，只是多跑一次对照：
 
-> 12. **附加试验（不阻塞主流程）**：若本轮已生成 1–2 段的规划（含三语 heading 与 `src`），
-> 另存为 `_tmp/review/<date>/plan-local.json`（`text` 留空），运行
-> `python _tools/locallm/daily_reading.py --skeleton ... --out _tmp/review/<date>/local --limit 2`；
-> 产物只用于人工对比，不并入 `draft.md`/`status.json`，失败也不影响主任务。
+> **附加试验：本地 9B 对照（不阻塞主流程）**：主流程 `draft.json` 通过 `check_taxon_literature.py` 之后，另跑
+> `python _tools/locallm/daily_reading.py --skeleton _tmp/review/YYYY-MM-DD/draft.json --overwrite --out _tmp/review/YYYY-MM-DD/local9b`，
+> 把 `local9b/report.md` 的写作错误数、提示数、作者告警条数抄进 `notes.md` 的「本地 9B 对照」小节。
+> 脚本失败或超过 20 分钟就跳过并记一行原因；不得用本地草稿覆盖 `draft.json`，不得因此阻塞交付或提交。
+
+对照产物只在 `_tmp/review/YYYY-MM-DD/local9b/`（`draft.json`、`report.md`、`checker.log`），晚上整轮约 6 分钟（29 段 × 约 12 s，Ollama 9B、`--no-think`）。
+要停掉：从任务提示词里删掉这一节即可，其他条款不用动。
 
 ## 6. 边界与注意
 
