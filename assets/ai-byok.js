@@ -1695,16 +1695,12 @@
       })) + '</p>';
     }
     if (listing && filtered.length) {
-      var shown = filtered.slice(0, 30);
-      html += listLinks(shown.map(function (s) {
+      html += listLinks(filtered.map(function (s) {
         var tag = (s.rank || 'species') === 'subspecies'
           ? ' <span class="ai-byok-note">' + rankLabel('subspecies') + '</span>' : '';
         return '<a href="' + escapeHtml(s.pageUrl || entry.page) + '" target="_blank" rel="noopener noreferrer">'
           + escapeHtml(itemLabel(s.zh, s.latin)) + '</a>' + tag;
       }));
-      if (filtered.length > shown.length) {
-        html += '<p class="ai-byok-note">' + escapeHtml(fmt(D.listNote, { n: shown.length })) + '</p>';
-      }
     }
     html += apiNoteHtml();
     var sources = [{ title: entry.latin || '', url: entry.page }];
@@ -1849,12 +1845,13 @@
       entries = entries.filter(function (e) { return e.s === hit.slug; });
     } else if (hit && (hit.rank === 'genus' || hit.rank === 'family')) {
       var genus = String(hit.latin || '').toLowerCase();
-      entries = entries.filter(function (e) { return String(e.g || '').toLowerCase() === genus; });
+      var byGenus = entries.filter(function (e) { return String(e.g || '').toLowerCase() === genus; });
+      if (byGenus.length) entries = byGenus;
     }
     // 去掉分类名、特性名和问句词后若还有限定语，按原文过滤；过滤后为空就交回检索。
     var residue = norm(q);
     var names = [hit && hit.zh, hit && hit.latin, hit && hit.key];
-    if (hit && hit.zh) names.push(hit.zh.replace(/[属科]$/, ''));
+    if (hit && hit.zh) names.push(hit.zh.replace(/(?:亚科|亚属|属|科)$/, ''));
     if (hit && hit.latin) names.push(String(hit.latin).split(' ')[0]);
     names.forEach(function (name) {
       if (name) residue = residue.split(norm(name)).join(' ');
@@ -1896,18 +1893,14 @@
       var src = [{ title: 'API · species/' + one.s + '.json', url: API + '/species/' + one.s + '.json' }];
       return { html: head + body + sourceBox(src), text: label + ' — ' + (one.l || ''), sources: src };
     }
-    var shown = entries.slice(0, 30);
     var html = '<p class="ai-byok-direct-title"><strong>' + escapeHtml(label) + '</strong> '
       + '<span class="ai-byok-tag">' + escapeHtml(D.traitGenus) + '</span></p>'
       + '<p>' + escapeHtml(fmt(D.traitLead, { trait: label, n: entries.length })) + '</p>'
-      + listLinks(shown.map(function (e) {
+      + listLinks(entries.map(function (e) {
         var tag = e.b === 'genus' ? ' <span class="ai-byok-note">' + escapeHtml(D.traitGenus) + '</span>' : '';
         return '<a href="' + escapeHtml((hit && hit.rank === 'species' && hit.page) || (API.replace('/api/v1', '') + '/species/' + e.s + '/')) + '" target="_blank" rel="noopener noreferrer">'
           + escapeHtml(itemLabel(e.z, e.l)) + '</a>' + tag;
       }));
-    if (entries.length > shown.length) {
-      html += '<p class="ai-byok-note">' + escapeHtml(fmt(D.listNote, { n: shown.length })) + '</p>';
-    }
     html += '<p class="ai-byok-note">' + escapeHtml(D.traitNote) + '</p>';
     var source = [{ title: 'API · morphology/' + trait + '.json', url: API + '/morphology/' + trait + '.json' }];
     return {
