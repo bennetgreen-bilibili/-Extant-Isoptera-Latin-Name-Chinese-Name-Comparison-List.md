@@ -1577,8 +1577,8 @@
     if (traitOf(q)) return true;
     return /[A-Z][a-z]+ [a-z]{2,}/.test(q)
       || /[a-z]{4,} \([a-z]{3,}\)/.test(q)
-      || /(属|科|亚科|亚种|分布|产地|模式|异名|命名|分类|多少|几个|哪些|一共|总共|名录|统计|学名|形态|特征)/.test(q)
-      || /(how many|list|species|genus|family|distribution|type locality|synonym|especies|género|familia|distribución|sinónimo|cuánt)/i.test(q);
+      || /(属|科|亚科|亚种|分布|产地|模式|异名|命名|分类|多少|几个|哪些|一共|总共|名录|统计|学名|形态|特征|介绍|简介|资料|信息|什么样|是什么|属于|多大|尺寸|量度|大小|多长)/.test(q)
+      || /(how many|list|species|genus|family|distribution|type locality|synonym|look like|how big|how large|tell me|morpholog|description|especies|género|familia|distribución|sinónimo|cuánt|háblame|qué es|cómo es|cuánto mide|tamaño|información|describe)/i.test(q);
   }
 
   function resolveName(q, map) {
@@ -1652,7 +1652,10 @@
     return html + '</ol></div>';
   }
 
-  function speciesHtml(sp, slug) {
+  var DETAIL_INTENT = /(介绍|简介|是什么|什么样|长什么样|资料|信息|介绍下|说说|讲讲|describe|what is|about|what does|look like|how big|how large|tell me|information|morpholog|looks? like|属于哪|哪个科|什么科|分类|归在|有多大|多大|尺寸|量度|大小|多长|谁命名|命名人|命名者|发表者|命名|háblame|hablame|qué es|que es|cómo es|como es|cuánto mide|cuanto mide|tamaño|información|informacion|a qué familia|a que familia|familia pertenece)/i;
+  var SIZE_INTENT = /(多大|尺寸|量度|大小|多长|size|length|medidas|tamaño)/i;
+
+  function speciesHtml(sp, slug, opts) {
     var cls = sp.classification || {};
     var path = [cls.family, cls.subfamily, cls.genus].filter(function (x) {
       return x && (x.zh || x.latin);
@@ -1686,7 +1689,7 @@
       rows.push([fmt(D.subList, { n: sp.subspecies.length }), sub.join(sep)]);
     }
     if (sp.isTypeSpecies) rows.push([D.typeSpecies, '✓']);
-    if (sp.morphology && sp.morphology.castes) {
+    if (sp.morphology && sp.morphology.castes && !(opts && opts.size)) {
       ['soldier', 'worker', 'alate', 'nymph'].forEach(function (caste) {
         var bucket = sp.morphology.castes[caste];
         if (!bucket) return;
@@ -1697,6 +1700,16 @@
           parts.push('<span class="ai-byok-latin">' + escapeHtml(label) + '：</span>' + escapeHtml(bucket[key].slice(0, 2).join('')));
         });
         if (parts.length) rows.push([(D.castes && D.castes[caste]) || caste, parts.join('<br>')]);
+      });
+    }
+    if (opts && opts.size && sp.morphology && sp.morphology.castes) {
+      ['soldier', 'worker', 'alate', 'nymph'].forEach(function (caste) {
+        var bucket = sp.morphology.castes[caste];
+        if (!bucket || !bucket.measurements || !bucket.measurements.length) return;
+        rows.push([
+          ((D.castes && D.castes[caste]) || caste) + ' · ' + ((D.traits && D.traits.measurements) || '量度'),
+          escapeHtml(bucket.measurements.slice(0, 2).join(''))
+        ]);
       });
     }
     var html = titleHtml(sp.zh || '', sp.latin || '', rankLabel(sp.rank || 'species'))
@@ -1711,9 +1724,9 @@
     };
   }
 
-  async function speciesAnswer(entry) {
+  async function speciesAnswer(entry, q) {
     var sp = await fetchJson(API + '/species/' + entry.slug + '.json');
-    return speciesHtml(sp, entry.slug);
+    return speciesHtml(sp, entry.slug, { size: SIZE_INTENT.test(q || '') });
   }
 
   function listLinks(items) {
@@ -1789,7 +1802,9 @@
     var speciesTotal = genera.reduce(function (n, g) {
       return n + ((g.counts && g.counts.species) || 0);
     }, 0);
-    var listing = /(有哪些|有什么|哪些|包括|多少属|几个属|列出|清单|list|which|how many|cuáles|cuántos)/i.test(q);
+    var listing = /(有哪些|有什么|哪些|包括|包含|含有|都有|多少属|几个属|列出|清单|list|which|how many|cuáles|cuántos)/i.test(q);
+    // 「包含哪些亚科」只问亚科时不再附全属清单（亚科已在上面的行里）。
+    if (/亚科/.test(q) && !/属/.test(q.replace(/亚科/g, ''))) listing = false;
     var rows = [
       [D.subfamilies, (fam.subfamilies || []).map(function (s) {
         return escapeHtml(lang === 'zh-CN' ? (s.zh || s.latin || '') : (s.latin || s.zh || ''));
@@ -1854,7 +1869,7 @@
     return { html: html + sourceBox([{ title: 'names.json', url: API + '/names.json' }]), text: key, sources: [] };
   }
 
-  var PURE_STOP = /(有哪些|有什么|是哪些|哪些|包括|多少种|多少属|多少|几种|几个|列出|清单|名录|成员|亚种|物种|种|亚科|科|属|一共|总共|全部|所有|的|了吗|吗|呢|请问|请|告诉我|查询|检索|是|有|在|和|与|或|及|以及|分布|产地|模式产地|异名|学名|分类|系统|作者|发表|文献|什么|介绍|简介)/g;
+  var PURE_STOP = /(有哪些|有什么|是哪些|哪些|包括|包含|含有|都有|属于|归于|算作|归入|分属|下辖|多少种|多少属|多少|几种|几个|列出|清单|名录|成员|亚种|物种|种|亚科|科|属|一共|总共|全部|所有|的|了吗|吗|呢|请问|请|告诉我|查询|检索|是|有|在|和|与|或|及|以及|分布|产地|模式产地|异名|学名|分类|系统|作者|发表|文献|什么|介绍|简介)/g;
 
   function residueQuery(q, names) {
     var r = norm(q);
@@ -2050,15 +2065,16 @@
       var e = hit.entry;
       if ((e.rank === 'genus' || e.rank === 'family')
         && /(什么目|哪个目|什么纲|什么门|什么界|总科|order|class|phylum|kingdom)/i.test(q)) return null;
-      var listing = /(有哪些|有什么|哪些|包括|多少种|几种|列出|清单|list|which|how many|cuáles|cuántas|cuántos)/i.test(q);
-      // 属/科清单只回答「纯清单」问题；带形态、图、习性等限定词时交给检索，
+      var listing = /(有哪些|有什么|哪些|包括|包含|含有|都有|多少种|几种|列出|清单|list|which|how many|cuáles|cuántas|cuántos)/i.test(q);
+      // 物种详情问法（介绍/长什么样/所属科/多大/命名人）直接下发；其余带限定词的清单问题交给检索，
       // 否则会把限定条件吞掉，直接把全属列出来。
+      var detail = (e.rank === 'species' || e.rank === 'subspecies') && DETAIL_INTENT.test(q) && !trait;
       if ((e.rank === 'genus' || e.rank === 'family') && listing && !pureGroupListing(q, e)) return null;
-      if ((e.rank === 'species' || e.rank === 'subspecies') && !pureSpeciesQuery(q, e)) return null;
+      if ((e.rank === 'species' || e.rank === 'subspecies') && !detail && !pureSpeciesQuery(q, e)) return null;
       try {
         if (e.match === 'ambiguous') return await ambiguousAnswer(hit.key, e, map);
         if (e.match === 'synonym') return await synonymAnswer(e);
-        if (e.rank === 'species' || e.rank === 'subspecies') return await speciesAnswer(e);
+        if (e.rank === 'species' || e.rank === 'subspecies') return await speciesAnswer(e, q);
         if (e.rank === 'genus') return await genusAnswer(e, q);
         if (e.rank === 'family') return await familyAnswer(e, q);
       } catch (err) {
