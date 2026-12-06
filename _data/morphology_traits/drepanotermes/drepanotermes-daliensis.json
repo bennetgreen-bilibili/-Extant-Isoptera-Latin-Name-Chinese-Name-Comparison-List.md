@@ -1,0 +1,63 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角很长而细，19 或 20 节，稀 18 节；",
+    "触角长 3.666 mm；"
+   ],
+   "color": [
+    "触角、下颚须与足赭黄褐色。"
+   ],
+   "fontanelle": [
+    "囟很不明显。"
+   ],
+   "head": [
+    "头深 1.475 mm；"
+   ],
+   "labrum": [
+    "上唇大、凸，两侧圆而端部钝圆。"
+   ],
+   "legs": [
+    "足长而细，胫节内侧有较长而粗的缘毛；",
+    "跗节前 3 节很短，第 4 节很长；",
+    "胫节距式 3:2:2。",
+    "前、中、后足胫节长 1.410、1.457、2.115 mm。"
+   ],
+   "mandibles": [
+    "头面前部、唇基、前胸前部与上颚稍浅，唇基黄色；",
+    "头很大，后部最宽，向前略收窄至上颚基部；",
+    "上颚很长而细，镰刀状，各具一大角状齿，齿近基部、远离端部，方向略朝前。",
+    "上颚长 1.551 mm；"
+   ],
+   "measurements": [
+    "量度：头连上颚长 3.290—3.807 mm；",
+    "上颚长 1.551 mm；",
+    "头深 1.475 mm；",
+    "头宽 1.645 mm；",
+    "触角长 3.666 mm；",
+    "前胸背板长 0.658 mm、宽 1.128 mm；"
+   ],
+   "pilosity": [
+    "中胫端部上侧有 2 根短粗刚毛，后胫无；"
+   ],
+   "pronotum": [
+    "头面前部、唇基、前胸前部与上颚稍浅，唇基黄色；",
+    "前胸背板与前种相似，但前半较窄。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头近黑色、上颚很长而弯曲，触角 19—20 节；",
+  "与 D. perniger 相比头更深（1.475 mm 对 1.034 mm）、上颚略短（1.551 mm 对 1.598 mm），从前胸背板前半较窄、头面暗色可与之区分。"
+ ],
+ "genus": "drepanotermes",
+ "latin": "Drepanotermes daliensis",
+ "source": {
+  "citation": "On some Australian termites of the genera Drepanotermes, Hamitermes and Leucotermes (1922) ［Zenodo 镜像：10.5281/zenodo.16157381］",
+  "id": "S0273",
+  "locator": "新种描述「Drepanotermes daliensis, 新种」，SOLDIER 段与量度表"
+ },
+ "status": "ok",
+ "zh": "戴利镰白蚁"
+}

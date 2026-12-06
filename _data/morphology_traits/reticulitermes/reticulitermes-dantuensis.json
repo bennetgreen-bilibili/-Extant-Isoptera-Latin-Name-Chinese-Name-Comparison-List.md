@@ -1,0 +1,15 @@
+{
+ "basis": "species",
+ "castes": {},
+ "diagnosis": [
+  "原书属名字母残缺，作 Reticuliter mes，实即散白蚁属 Reticulitermes，与本站现用属名相同。"
+ ],
+ "genus": "reticulitermes",
+ "latin": "Reticulitermes dantuensis",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 165 号条目）"
+ },
+ "status": "no_source",
+ "zh": "丹徒散白蚁"
+}

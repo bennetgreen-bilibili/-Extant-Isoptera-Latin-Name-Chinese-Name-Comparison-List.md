@@ -1,0 +1,42 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "measurements": [
+    "量度（模式群体）：连翅长 12.75—14.00 mm，不连翅长 6.60—8.00 mm，头长（至上唇端）1.50—1.70 mm，头长（至额唇基缝）0.73—0.84 mm，头宽 1.34—1.40 mm，复眼最大直径 0.33 mm，单眼长 0.11—0.14 mm，前胸背板长 0.66—0.73 mm、宽 1.23—1.36 mm，前翅长 10.75—11.25 mm、宽 3.00—3.30 mm。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 15 节；"
+   ],
+   "color": [
+    "变异较大的种，头暗橙色。"
+   ],
+   "head": [
+    "上颚通常中等短粗，明显短于头壳；"
+   ],
+   "mandibles": [
+    "上颚通常中等短粗，明显短于头壳；",
+    "上颚齿略近基部而远于端部，不呈明显的钩状（昆士兰部分系列中全部或部分个体上颚较窄）。"
+   ],
+   "measurements": [
+    "量度（模式群体）：全长 4.50—4.60 mm，头长（含上颚）2.18—2.25 mm，头长（至额唇基缝）1.06—1.28 mm，头长（至上唇端）1.58—1.72 mm，头宽 1.10—1.18 mm，后颏宽 0.29—0.33 mm，前胸背板长 0.36—0.44 mm、宽 0.73—0.81 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫与多齿弓白蚁（A. dentosus）和达尔文弓白蚁（A. darwini）最近缘；",
+  "较前者典型个体明显为大且触角多 1 节，较后者稍大且触角通常多 1 节。",
+  "兵蚁较达尔文弓白蚁小、色暗，上颚较短而相对粗壮。"
+ ],
+ "genus": "amitermes",
+ "latin": "Amitermes vitiosus",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Hamitermes (Hamitermes) vitiosus Hill（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "凶残弓白蚁"
+}

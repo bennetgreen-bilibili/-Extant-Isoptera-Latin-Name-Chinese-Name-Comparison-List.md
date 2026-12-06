@@ -31,6 +31,39 @@
  },
  "isTypeSpecies": false,
  "latin": "Cristatitermes froggatti",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "legs": [
+     "后足胫节长 0.78 mm。"
+    ],
+    "measurements": [
+     "素材包只给出模式群体一只兵蚁的补充量度：头长（至额突顶端）1.15 mm；",
+     "头宽 0.90 mm；",
+     "前胸背板长 0.23 mm；",
+     "前胸背板宽 0.47 mm；"
+    ],
+    "pronotum": [
+     "前胸背板长 0.23 mm；",
+     "前胸背板宽 0.47 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文附注：模式标本的蚁后（queen）记载触角 13 节，但末端节缺失，实际节数无法确定。",
+   "产地北领地 Darwin。"
+  ],
+  "genus": "cristatitermes",
+  "latin": "Cristatitermes froggatti",
+  "source": {
+   "citation": "Hill, Termites from the Australian Region, Memoirs of the National Museum of Victoria 7: 99—100",
+   "id": "S0760",
+   "locator": "Mirotermes froggatti 条目，p. 99"
+  },
+  "status": "ok",
+  "zh": "弗洛格特脊突白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cristatitermes-froggatti/",
  "rank": "species",
  "subspecies": [],

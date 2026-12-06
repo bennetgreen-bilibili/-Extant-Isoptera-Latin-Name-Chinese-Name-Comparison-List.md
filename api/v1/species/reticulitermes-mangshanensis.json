@@ -27,6 +27,49 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes mangshanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五至十七节，第四节最短。"
+    ],
+    "color": [
+     "兵蚁头部、上唇、触角与前胸背板均为黄色，头后部及前胸背板后半色泽较淡，上颚褐色而带红，胸部与腹部淡黄泛白。"
+    ],
+    "fontanelle": [
+     "囟处于额峰之后的凹陷中，形如一枚小褐点。"
+    ],
+    "head": [
+     "头形似长梯形兼卵圆形，最宽处位于头后接近两后侧缘转弯之处；",
+     "额平或微隆，不高出后头背面；"
+    ],
+    "labrum": [
+     "上唇舌状，透明区缺失或很短，顶端圆钝。"
+    ],
+    "mandibles": [
+     "上颚较为细直，左上颚长度为头最宽处的零点八五至零点九三倍，末端稍弯。"
+    ],
+    "pilosity": [
+     "头部疏生刚毛，上唇的端毛与侧端毛显著，胸腹部背板刚毛较多。"
+    ],
+    "pronotum": [
+     "前胸背板前缘中央凹缘较宽且深，后缘中央的凹缘较浅。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书将该种置于蔡白蚁属 Tsaitermes，现归入散白蚁属 Reticulitermes。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes mangshanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 214 号条目）"
+  },
+  "status": "ok",
+  "zh": "莽山散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-mangshanensis/",
  "rank": "species",
  "subspecies": [],

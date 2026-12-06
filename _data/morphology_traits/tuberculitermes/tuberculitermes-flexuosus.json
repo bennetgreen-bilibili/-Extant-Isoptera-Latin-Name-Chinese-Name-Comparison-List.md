@@ -1,0 +1,38 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头后缘两侧各有一近齿状突起；",
+    "上颚与头壳等长，直，末端钩状弯转。"
+   ],
+   "labrum": [
+    "上唇远长于宽；"
+   ],
+   "mandibles": [
+    "上颚与头壳等长，直，末端钩状弯转。"
+   ]
+  },
+  "worker": {
+   "mandibles": [
+    "有翅成虫—工蚁的右上颚第二缘齿消失；"
+   ],
+   "wings": [
+    "有翅成虫—工蚁的右上颚第二缘齿消失；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头前部延伸成大而显著的鼻状突，头呈长方形；",
+  "Proboscitermes 头两侧圆。"
+ ],
+ "genus": "tuberculitermes",
+ "latin": "Tuberculitermes flexuosus",
+ "source": {
+  "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4).",
+  "id": "S0033",
+  "locator": "p. 108（Untergattungen 检索表 ee 项）"
+ },
+ "status": "ok",
+ "zh": "弯曲小瘤白蚁"
+}

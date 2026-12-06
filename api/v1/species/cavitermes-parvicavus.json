@@ -31,6 +31,37 @@
  },
  "isTypeSpecies": false,
  "latin": "Cavitermes parvicavus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "head": [
+     "头形与 Mirotermes 其他亚属差异很大；",
+     "上颚明显长于头壳，形状与功能似 Mirotermes s. str.；"
+    ],
+    "legs": [
+     "胫节距 2:2:2。"
+    ],
+    "mandibles": [
+     "上颚明显长于头壳，形状与功能似 Mirotermes s. str.；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁额部沿额具脊、前面凹陷（属名由此而来）；",
+   "头形与 Mirotermes 其他亚属差别很大，但上颚形状与适应方式仍与 Mirotermes s. str. 相似。",
+   "Constantino（1999）兵蚁检索表以额突宽、前面凹、上颚明显长于头壳、胫节距 2:2:2 的组合鉴别。"
+  ],
+  "genus": "cavitermes",
+  "latin": "Cavitermes parvicavus",
+  "source": {
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6: 291–459.",
+   "id": "S0083",
+   "locator": "p. 442（Subgenus Cavitermes 一节）"
+  },
+  "status": "ok",
+  "zh": "小腔腔白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cavitermes-parvicavus/",
  "rank": "species",
  "subspecies": [],

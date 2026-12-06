@@ -31,6 +31,41 @@
  },
  "isTypeSpecies": true,
  "latin": "Mangolditermes curveileum",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "worker": {
+    "antennae": [
+     "触角色淡，14 节（2<3≅4<5）。"
+    ],
+    "color": [
+     "触角色淡，14 节（2<3≅4<5）。"
+    ],
+    "fontanelle": [
+     "囟卵形，边界模糊；"
+    ],
+    "head": [
+     "头壳背表面侧视微凹；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "肠瓣无武装（与 Hydrecotermes、Rustitermes 相同），但左视 P1 极长、呈 S 形弯曲，可与后二者区分。",
+   "与 Aparatermes 相比：中肠舌伸长（后者短）、具尖端的鳞片位于瓣垫近端（后者位于瓣垫中部）、前胫节相对膨大。",
+   "与同样肠瓣无武装的 Anoplotermes 相比：中肠舌腹视无白色球状中肠结节，瓣垫呈梯形并在基部截形（后者匙形）。",
+   "与 Disjunctitermes 相比：体型更大（最大头宽 >0.75 mm，后者 <0.7 mm），瓣垫更宽（后者窄而显细长），鳞片仅自中部向前部清晰（后者遍布整个瓣垫）。",
+   "与 Tonsuritermes 相比：工蚁囟不特别突出。"
+  ],
+  "genus": "mangolditermes",
+  "latin": "Mangolditermes curveileum",
+  "source": {
+   "citation": "Carrijo T.F., Castro D., Wang M., Constantini J.P., Bourguignon T., Cancello E.M., Roisin Y. & Scheffrahn R.H. 2023. Diminishing the taxonomic gap in the neotropical soldierless termites: descriptions of four new genera and a new Anoplotermes species (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1167: 317–352. doi 10.3897/zookeys.1167.100001",
+   "id": "S0027",
+   "locator": "章节 Mangolditermes gen. nov.（Diagnosis / Description / Comparison and remarks）；文章 pp. 317–352"
+  },
+  "status": "ok",
+  "zh": "曲回曼戈尔德白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/mangolditermes-curveileum/",
  "rank": "species",
  "subspecies": [],

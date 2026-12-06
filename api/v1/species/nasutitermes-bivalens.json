@@ -31,6 +31,82 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes bivalens",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角与足浅铁锈褐，前胸背板前缘褐色，背、腹板浅铁锈褐。",
+     "触角 14 节：第 2 节与第 3 节等长，第 4 节极略短。",
+     "触角 12 或 13 节。"
+    ],
+    "color": [
+     "大兵蚁：头壳黑褐色，鼻端较淡；",
+     "小兵蚁：色与毛被同大兵蚁；"
+    ],
+    "head": [
+     "头仅在鼻基与头顶有几根刚毛；",
+     "头宽卵形，鼻锥状；",
+     "额部轮廓明显凹入，头顶与鼻形成明显夹角。",
+     "头卵形，鼻锥状，头顶与鼻处于同一平面，鼻基有弱隆起；"
+    ],
+    "measurements": [
+     "头宽卵形，鼻锥状；",
+     "量度：体长 4.5—5 mm；",
+     "头长 1.4—1.45 mm（频率最峰亦在此）；",
+     "头宽 0.80—0.95 mm（频率最峰 0.90—0.95 mm）。",
+     "量度：体长 3—4 mm；",
+     "头长 1.2—1.35 mm（频率最峰 1.20—1.25 mm）；",
+     "头宽 0.70—0.75 mm。"
+    ],
+    "pilosity": [
+     "头仅在鼻基与头顶有几根刚毛；",
+     "腹部背板光滑，仅有后缘刚毛列；",
+     "腹板短毛与后缘刚毛。",
+     "小兵蚁：色与毛被同大兵蚁；"
+    ],
+    "pronotum": [
+     "触角与足浅铁锈褐，前胸背板前缘褐色，背、腹板浅铁锈褐。",
+     "前胸背板强鞍状，前缘几与后叶成直角上翘且不凹入。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "头褐色，头壳缝、颊、横带前缘、触角基斑、触角与上颌基部脏黄色。",
+     "触角相当短，14 节：第 2 节等于其后两节之和，第 5 节略长于第 4 节。"
+    ],
+    "head": [
+     "头褐色，头壳缝、颊、横带前缘、触角基斑、触角与上颌基部脏黄色。",
+     "头宽，四角卵形，向前略宽；"
+    ],
+    "measurements": [
+     "头宽，四角卵形，向前略宽；"
+    ],
+    "pilosity": [
+     "头刚毛相当稀疏；",
+     "腹部板短毛，背板后缘刚毛列不太明显，腹板刚毛较粗。"
+    ],
+    "pronotum": [
+     "前胸背板鞍状，以钝角上翘，前缘极弱凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁具两个明确的大小类群（大兵蚁体长 4.5—5 mm、头长 1.4—1.45 mm，小兵蚁体长 3—4 mm、头长 1.2—1.35 mm）；",
+   "两型头壳侧影不同：大兵蚁额部明显凹入，头顶与鼻成明显夹角；",
+   "小兵蚁头顶与鼻处于同一平面，仅鼻基微隆。",
+   "Holmgren 认为本种即 Silvestri 所记 E. Rippertii 的“大小两类兵蚁”型。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes bivalens",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+   "id": "S0607",
+   "locator": "pp. 221–222"
+  },
+  "status": "ok",
+  "zh": "二价象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bivalens/",
  "rank": "species",
  "subspecies": [],

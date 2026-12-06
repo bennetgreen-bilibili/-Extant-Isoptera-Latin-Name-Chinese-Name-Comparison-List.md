@@ -1,0 +1,41 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节；",
+    "大型兵蚁头壳宽阔，触角后方略收缩，两侧向前收窄；",
+    "小型兵蚁头壳狭长，触角后方收缩显著。"
+   ],
+   "head": [
+    "大型兵蚁头壳宽阔，触角后方略收缩，两侧向前收窄；",
+    "小型兵蚁头壳狭长，触角后方收缩显著。"
+   ],
+   "legs": [
+    "胫节距 2:2:2。"
+   ],
+   "mandibles": [
+    "上颚具明显齿突；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "工蚁触角 14 节，第 4 节很短且未硬化；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "亚马逊落叶层中生活的一属，属名取自 Ticuna 语 ngau'ra（落叶）。",
+  "兵蚁与工蚁均为二型，有翅成虫至今未知。",
+  "原作者指出本属与 Tenuirostritermes、Diversitermes、Velocitermes 所构成的类群有许多相似之处，尤近后二属。"
+ ],
+ "genus": "ngauratermes",
+ "latin": "Ngauratermes arue",
+ "source": {
+  "citation": "Constantino, R. & Acioli, A. N. S. 2009. Ngauratermes arue, new genus and species of nasute termite (Isoptera: Termitidae) from the Amazon. Zootaxa 2239: 22–30.",
+  "id": "S0096",
+  "locator": "pp. 23–26（属级 treatment）"
+ },
+ "status": "ok",
+ "zh": "小凋落白蚁"
+}

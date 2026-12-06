@@ -1,0 +1,71 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "小型种，头暗褐，胸与腹为较淡的褐，触角 13 节。",
+    "触角节较长较淡；",
+    "触角第 1 节长而细；"
+   ],
+   "color": [
+    "小型种，头暗褐，胸与腹为较淡的褐，触角 13 节。",
+    "鼻突很细，较窄，端半较基半色淡；"
+   ],
+   "head": [
+    "与 E. mareebensis 很近，区别为：头略大、收缩较轻，侧面观背面凹；"
+   ],
+   "mandibles": [
+    "上颚无尖齿。"
+   ],
+   "measurements": [
+    "量度：体长 2.86—3.48 mm；",
+    "头长（至鼻突端）1.39—1.46 mm；",
+    "头宽 0.59—0.62 mm；",
+    "前胸背板宽 0.36 mm。"
+   ],
+   "pronotum": [
+    "前胸背板宽 0.36 mm。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节；"
+   ],
+   "color": [
+    "头背面为一致的暗褐，缝很清楚；"
+   ],
+   "head": [
+    "头背面为一致的暗褐，缝很清楚；"
+   ],
+   "measurements": [
+    "量度：体长 4.00 mm；",
+    "头长（至上唇端）1.39 mm；",
+    "头长（至额唇基缝）0.80 mm；",
+    "头宽 1.06 mm；",
+    "前胸背板宽 0.60 mm。"
+   ],
+   "pronotum": [
+    "后唇基、前胸背板与腹部背板略淡。",
+    "前胸背板宽 0.60 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "小型种，头暗褐，胸与腹为较淡的褐，触角 13 节。",
+  "与 E. mareebensis 很近，区别为：头略大、收缩较轻，侧面观背面凹；",
+  "鼻突很细，较窄，端半较基半色淡；",
+  "触角节较长较淡；",
+  "胸与腹部背板较深。",
+  "上颚无尖齿。",
+  "有翅成虫原文未记载。"
+ ],
+ "genus": "tumulitermes",
+ "latin": "Tumulitermes nichollsi",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Eutermes nichollsi sp. nov.（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "尼科尔斯冢白蚁"
+}

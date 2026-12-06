@@ -1,0 +1,61 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节长于第 2 节，第 4 节短于第 2 节。"
+   ],
+   "color": [
+    "头黄褐至锈黄，额突锈褐；",
+    "腹节板弱锈褐着色，其余淡稻草黄；"
+   ],
+   "head": [
+    "头黄褐至锈黄，额突锈褐；"
+   ],
+   "measurements": [
+    "体长 3.8 mm，头长 1.62 mm，头宽 0.88 mm，额突长 0.66 mm。"
+   ],
+   "pilosity": [
+    "头具数根较长刚毛，并密被显微级刚毛或小刺；",
+    "额突端部被短刚毛；",
+    "背板被短伏毛，板后缘具数根长刚毛；",
+    "腹面毛被较强、刚毛更多。"
+   ],
+   "pronotum": [
+    "前胸背板前缘上升；"
+   ]
+  },
+  "worker": {
+   "color": [
+    "头锈黄或锈褐，头缝色浅而窄，横缝不平；"
+   ],
+   "fontanelle": [
+    "额（图版 X1b）具大的卵形囟孔；"
+   ],
+   "mandibles": [
+    "右上颚基齿略向后，前缘具小齿；"
+   ],
+   "measurements": [
+    "体长 3.9 mm，头长 1.08 mm，头宽 0.9 mm。"
+   ],
+   "pilosity": [
+    "头被细毛并具少量长刚毛；",
+    "腹板被细毛，背面与腹面（尤其腹面）的板后缘均具少量长刚毛。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "该种为原始林栖居者；",
+  "筑锥形（糖块状）巢。",
+  "产地：玻利维亚查科 Creveaux（Nordenskiöld 1902 年采）。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes longirostratus",
+ "source": {
+  "citation": "Holmgren N. 1906. Studien über südamerikanische Termiten. Zoologische Jahrbücher, Abteilung für Systematik, Geographie und Biologie der Thiere 23: 521–676.",
+  "id": "S0525",
+  "locator": "pp. 598–599"
+ },
+ "status": "ok",
+ "zh": "喙长象白蚁"
+}

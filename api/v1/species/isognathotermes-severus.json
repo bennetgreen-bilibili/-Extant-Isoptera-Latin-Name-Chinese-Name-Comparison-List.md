@@ -52,6 +52,86 @@
  },
  "isTypeSpecies": false,
  "latin": "Isognathotermes severus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "体淡赭色，头赭色至铁锈色，上颚近黑色，腹部因肠内容物呈灰色斑。"
+    ],
+    "head": [
+     "头长约较宽大 1/4，凸度良好，前部在腺体开口上方呈凸圆形，两侧在后部略收狭。",
+     "上颚较头长短于 1/4，较直，仅端部略弯。"
+    ],
+    "labrum": [
+     "上唇近梯形，前缘深而宽凹，前角为较宽的三角形。"
+    ],
+    "legs": [
+     "后足胫节 1.75 mm。",
+     "第一对足基节外侧具 2—3 根极短刺，转节具 2—3 根极短刺，胫节内缘具 4—5 根短刺及常规端距。"
+    ],
+    "mandibles": [
+     "上颚长 2.2 mm；",
+     "上颚较头长短于 1/4，较直，仅端部略弯。"
+    ],
+    "measurements": [
+     "体长 9.5 mm；",
+     "头长 3 mm、宽 2.1 mm；",
+     "上颚长 2.2 mm；",
+     "头长约较宽大 1/4，凸度良好，前部在腺体开口上方呈凸圆形，两侧在后部略收狭。"
+    ],
+    "pronotum": [
+     "前胸背板前叶后缘中部略凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "体禾秆色，头淡黄白色，唇基膨胀良好。"
+    ],
+    "legs": [
+     "后足胫节 1.43 mm。",
+     "第一对足基节外侧具 3 根粗刺，转节 5—6 根，胫节内缘 9—6 根刺（另加常规端距）；",
+     "第二对足胫节内缘 5—6 根刺，近端外侧 2 根略粗的刺及常规内刺。"
+    ],
+    "measurements": [
+     "体长 6.5 mm；",
+     "头宽 1.56 mm；"
+    ],
+    "pronotum": [
+     "前胸背板前叶后缘中部不凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "蚁后：体长 22 mm，腹部宽 4.5 mm；",
+   "头长 1.46 mm、宽 1.36 mm；",
+   "复眼长径 0.45 mm；",
+   "后足胫节 2.08 mm。",
+   "头与胸部栗色至近黑色；",
+   "前胸背板栗色至近黑色，中、后胸背板栗色；",
+   "足下面淡红色；",
+   "腹部乳白色，侧板具红色斑点，背板栗色，腹板中央大部分赭色。",
+   "复眼较大而突出；",
+   "单眼与复眼的距离小于单眼长径；",
+   "额区在单眼处略内凹；",
+   "囟孔小，其周围额区颜色相似；"
+  ],
+  "genus": "isognathotermes",
+  "latin": "Isognathotermes severus",
+  "source": {
+   "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1-146. https://archive.org/details/bollettinodellab9191415rscufo",
+   "id": "S0534",
+   "locator": "p. 92"
+  },
+  "status": "ok",
+  "zh": "严肃等颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-severus/",
  "rank": "species",
  "subspecies": [],

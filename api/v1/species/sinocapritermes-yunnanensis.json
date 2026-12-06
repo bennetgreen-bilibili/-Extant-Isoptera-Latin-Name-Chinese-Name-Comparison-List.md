@@ -31,6 +31,70 @@
  },
  "isTypeSpecies": false,
  "latin": "Sinocapritermes yunnanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十三至十六节。"
+    ],
+    "fontanelle": [
+     "额区成斜坡，或稍见陡峻，囟呈点状；"
+    ],
+    "head": [
+     "头部为长方形，两侧缘近于平行，背缘颇平；",
+     "前胸背板马鞍形，宽度小于头部。"
+    ],
+    "labrum": [
+     "上唇长宽相近，有的标本稍长或稍短，前缘平直，两前侧角短而尖；"
+    ],
+    "legs": [
+     "端距为三比二比二，跗节四节。"
+    ],
+    "mandibles": [
+     "上颚左右极不对称：左颚末端钝，或向内侧弯转，顶端略平，不成钩，内切缘中部微凹；"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，宽度小于头部。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角十四节，第二至第四节近等长，第五节以上渐长。"
+    ],
+    "color": [
+     "头壳黄褐，上颚黑褐，上唇黄白，触角淡黄褐而节间稍淡；",
+     "胸腹及足淡黄白。"
+    ],
+    "head": [
+     "头壳短长方形，头阔指数零点六八至零点七零，两侧近平行，后侧角宽圆，后缘平直或浅凹向前，头中缝长约当头壳的三分之一；",
+     "侧视头背缘由额顶缓缓后倾，额高起，额坡约四十度，额面中央稍低凹。"
+    ],
+    "legs": [
+     "胫节距式二比二比二。"
+    ],
+    "mandibles": [
+     "两上颚近等长而不对称：左上颚端部呈圆钩状，钩后膨扩成条块，侧视内缘直而中央浅凹，自中段向前后弱扭转，略呈S形；",
+     "右上颚刀剑状，颚端略似钩。"
+    ],
+    "postmentum": [
+     "后颏棍棒状，腰区在中点之后，长为宽的二点四至三点零倍。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，前后缘中央无明显凹切。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "sinocapritermes",
+  "latin": "Sinocapritermes yunnanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 370 号条目）"
+  },
+  "status": "ok",
+  "zh": "滇华扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/sinocapritermes-yunnanensis/",
  "rank": "species",
  "subspecies": [],

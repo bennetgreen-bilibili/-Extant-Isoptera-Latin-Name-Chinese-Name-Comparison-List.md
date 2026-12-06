@@ -27,6 +27,99 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes mangoldi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 13—16 节，多 15 或 16 节，节式多变，常为 2>3<4=5。"
+    ],
+    "color": [
+     "体色暗淡的淡黄褐。",
+     "头黄褐，两复眼之间具一淡褐横带；",
+     "前胸背板黄褐，白色中线与横带或有或无。",
+     "腹背板淡黄褐至淡褐；",
+     "上唇淡黄褐；",
+     "腿节黄白，足端部淡黄褐；"
+    ],
+    "eyes": [
+     "复眼中等大，近卵形。",
+     "单眼中等大，卵形，几与复眼相接。"
+    ],
+    "head": [
+     "头近方形，头盖缝几不发育。",
+     "前胸背板近方形，宽明显小于头宽（连眼）；"
+    ],
+    "labrum": [
+     "上唇淡黄褐；"
+    ],
+    "legs": [
+     "腿节黄白，足端部淡黄褐；",
+     "具爪垫（arolia）。"
+    ],
+    "pronotum": [
+     "前胸背板近方形，宽明显小于头宽（连眼）；"
+    ],
+    "wings": [
+     "翅鳞上的山形（chevron）斑不明显。",
+     "前翅径脉、径分脉（含第一分支）与翅基半部前缘淡褐，径分脉远端分支与前缘很淡褐至近白，翅膜透明。",
+     "前翅径脉在距翅基 1/3 处与前缘汇合；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 11—13 节，多为 12 节，节式多变。"
+    ],
+    "color": [
+     "头背面前 1/3 几近黑色，向后 2/3 渐为铁锈橙；",
+     "上颚深栗褐。",
+     "前胸背板前缘具铁锈色内突与边，其余部分呈对比明显的白色。"
+    ],
+    "eyes": [
+     "复眼小或很小，但通常可辨。"
+    ],
+    "head": [
+     "头背面前 1/3 几近黑色，向后 2/3 渐为铁锈橙；",
+     "头壳背观额盾前、后缘具明显缺刻；",
+     "头顶中部具小而浅的凹。",
+     "额盾粗壮，中部最宽，具中缺刻，后部与头顶分界明显，后方中部呈方形尖突。",
+     "侧面观额面与头顶面成 90°。",
+     "与 C. undulans 最近，后者头壳刻纹更深、更细，额盾较窄且多皱。"
+    ],
+    "labrum": [
+     "上唇短，基部近方形，端部略膨大而钝，有时两侧微凹。"
+    ],
+    "mandibles": [
+     "上颚深栗褐。",
+     "上颚中等长，基部略隆起并明显成角，端部短而呈镰状，侧面观几水平；",
+     "两上颚第一缘齿均明显。"
+    ],
+    "pronotum": [
+     "前胸背板宽，盾形；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头部背面前 1/3 几近黑色，向后 2/3 渐变为铁锈橙；",
+   "额盾粗壮、中部最宽、具中缺刻，后缘中部呈方形尖突，与本属多数种以圆钝后缘者不同；",
+   "触角 11—13 节，多为 12 节。",
+   "有翅成虫触角 13—16 节，多为 15 或 16 节，节式为 2>3<4=5；",
+   "前胸背板近方形，明显窄于头宽（连眼）。",
+   "与 C. undulans 最近，后者头壳刻纹更深更细、额盾较窄且多皱。",
+   "本种为多米尼加共和国最常见的地方种堆砂白蚁（118 份本土 Cryptotermes 样本中占 75 份），呈北部与东部沿海的广泛分布；",
+   "与 C. rotundiceps 异域分布。",
+   "模式产地为多米尼加共和国拉阿尔塔格拉西亚省 Club Mediterraneo 以西 0.5 km。"
+  ],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes mangoldi",
+  "source": {
+   "citation": "Scheffrahn, R. H.; Křeček, J. 1999. Termites of the Genus Cryptotermes Banks (Isoptera: Kalotermitidae) from the West Indies. https://digitalcommons.unl.edu/insectamundi/333",
+   "id": "S0703",
+   "locator": "pp. 152-154 / pdf/insectamundi-13-cryptotermes-westindies.pdf（表 27、28）"
+  },
+  "status": "ok",
+  "zh": "曼戈尔德堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-mangoldi/",
  "rank": "species",
  "subspecies": [],

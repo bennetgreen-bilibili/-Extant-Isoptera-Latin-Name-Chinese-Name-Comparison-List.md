@@ -1,0 +1,17 @@
+{
+ "basis": "genus",
+ "castes": {},
+ "diagnosis": [
+  "兵蚁头前部延伸成非常大而显著的鼻状突，头两侧圆；",
+  "Tuberculitermes 同样有大的鼻状突但头呈长方形，Orthotermes 无鼻状突、头两侧平直。"
+ ],
+ "genus": "proboscitermes",
+ "latin": "Proboscitermes mcgrewi",
+ "source": {
+  "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
+  "id": "S0075",
+  "locator": "p. 419（兵蚁检索表）"
+ },
+ "status": "no_source",
+ "zh": "麦克格鲁象鼻白蚁"
+}

@@ -1,0 +1,19 @@
+{
+ "basis": "genus",
+ "castes": {
+  "worker": {}
+ },
+ "diagnosis": [
+  "本属工蚁肠瓣为基本型（basic EVA），一级垫呈纺锤形或大致长方形。",
+  "原文将本属对应 clade V 及 Josens & Deligne (2019) 的 muneris 与 bilobatodes 两型。"
+ ],
+ "genus": "ternicubitermes",
+ "latin": "Ternicubitermes falcifer",
+ "source": {
+  "citation": "Hellemans, S.; Deligne, J.; Roisin, Y.; Josens, G. 2021. Phylogeny and revision of the “Cubitermes complex” termites (Termitidae: Cubitermitinae). Systematic Entomology 46(1): 224–238. DOI: 10.1111/syen.12458",
+  "id": "S0073",
+  "locator": "接受稿 p. 16–17，行 367–368，「Diagnosis」（正式版页码不同）；接受稿 p. 17，行 373–374，「Etymology」（正式版页码不同）；接受稿 p. 17，行 375–376，「Comments」（正式版页码不同）"
+ },
+ "status": "ok",
+ "zh": "具镰三方白蚁"
+}

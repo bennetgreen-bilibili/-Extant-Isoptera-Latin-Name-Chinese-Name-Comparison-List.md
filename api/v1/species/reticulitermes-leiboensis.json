@@ -27,6 +27,44 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes leiboensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五至十六节。"
+    ],
+    "color": [
+     "头黄褐色而较深，上颚紫褐色，头壳被毛适中。"
+    ],
+    "head": [
+     "头壳长方形，头阔指数零点六零至零点六四，两侧近平行，中后段稍扩，后缘宽圆。",
+     "上颚长当头壳长的零点五七至零点六一倍，当头宽的零点九一至零点九七倍。"
+    ],
+    "labrum": [
+     "上唇宽舌状，唇端宽圆，端毛、亚端毛与侧端毛均较长。"
+    ],
+    "mandibles": [
+     "上颚较直，颚端尖细稍弯；"
+    ],
+    "postmentum": [
+     "后颏的宽区大致落在前段五分之一的位置，其前侧边近于梯形并向后扩展，中部略微凹入；"
+    ],
+    "pronotum": [
+     "前胸背板似肾形，宽约为长的一点五至一点六倍，前后缘均似两宽弧相交，中央凹切前深于后，中区毛约三十根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes leiboensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 126 号条目）"
+  },
+  "status": "ok",
+  "zh": "雷波散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-leiboensis/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Cucurbitermes sinensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "正面观鼻基与触角窝处收缩，两收缩之间微凸，形似葫芦；",
+     "触角窝后强烈凸起，两侧圆形，后缘稍平。",
+     "触角十四节，第三节长于第二节，第二节几等于第四节。"
+    ],
+    "color": [
+     "头淡褐至深褐，象鼻色深于头，触角、前胸背板前半与腹背板褐色，足淡白。",
+     "体有大小二态，小兵色泽与无毛情形均似大兵，头与象鼻色较浅，触角十三节，第三节二倍长于第二节。"
+    ],
+    "fontanelle": [
+     "象鼻瘦长而呈管状，鼻端囟孔似一透明点，侧观鼻端与后头约在同一水平，中间略凹。"
+    ],
+    "legs": [
+     "端距二比二比二，跗节四节。"
+    ],
+    "mandibles": [
+     "上颚钝凸，无尖刺。"
+    ],
+    "pronotum": [
+     "前胸背板前半直立翘起，与后半相交成直角，前缘中央凹刻明显，后缘则不明显。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cucurbitermes",
+  "latin": "Cucurbitermes sinensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 394 号条目）"
+  },
+  "status": "ok",
+  "zh": "中华葫白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cucurbitermes-sinensis/",
  "rank": "species",
  "subspecies": [],

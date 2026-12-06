@@ -27,6 +27,81 @@
  },
  "isTypeSpecies": false,
  "latin": "Heterotermes tenuior",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 2 节长于第 3 节，其余向端部渐大。"
+    ],
+    "color": [
+     "雄虫体长 5 mm，细长，上方暗褐（umbrinous），下方浅，足与触角淡色。",
+     "4 个模糊的浅色斑点连成一条几乎与单眼同高的弧线。"
+    ],
+    "eyes": [
+     "单眼靠近复眼；",
+     "4 个模糊的浅色斑点连成一条几乎与单眼同高的弧线。"
+    ],
+    "fontanelle": [
+     "囟很不明显；"
+    ],
+    "labrum": [
+     "上唇基几乎不突出。"
+    ],
+    "legs": [
+     "后足不达腹端。"
+    ],
+    "measurements": [
+     "雄虫体长 5 mm，细长，上方暗褐（umbrinous），下方浅，足与触角淡色。",
+     "翅长 6.5 mm、宽 1.6 mm，被毛；"
+    ],
+    "pilosity": [
+     "腹细长、被毛；"
+    ],
+    "pronotum": [
+     "前胸背板前缘略呈双叶，两侧缘迅速收敛，后缘隐约成叶；"
+    ],
+    "wings": [
+     "前翅残茎远大于后翅残茎，但互不重叠。",
+     "淡中脉位于亚中脉与亚前缘脉之间，直行不分枝达翅端；",
+     "近亚前缘脉末端处亚中脉纤弱并达翅端，发出约 11 条分支。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13 节，第 2 节或长于或短于第 3 节。"
+    ],
+    "color": [
+     "上颚深色，头赭黄色，胸与腹乳白色。"
+    ],
+    "labrum": [
+     "上唇披针形、尖锐，伸达上颚中部。"
+    ],
+    "mandibles": [
+     "上唇披针形、尖锐，伸达上颚中部。"
+    ],
+    "measurements": [
+     "体长 4 mm；",
+     "头长 1.3 mm、宽 0.8 mm，侧面观凸出于触角基部之上。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文以 Termes tenuior 新种发表（后归入 Heterotermes）。",
+   "有翅成虫体细长，上体暗褐、下方色淡；",
+   "翅长 6.5 mm，宽 1.6 mm，被毛，中脉位于亚中脉与亚前缘脉之间并直达翅端、不分枝；",
+   "兵蚁体长 4 mm，头赭黄色、上颚深色，触角 13 节。"
+  ],
+  "genus": "heterotermes",
+  "latin": "Heterotermes tenuior",
+  "source": {
+   "citation": "Haviland, G. D. 1898. Observations on termites; with descriptions of new species. Journal of the Linnean Society of London, Zoology 26: 358-442.",
+   "id": "S0555",
+   "locator": "pp. 398-399 (Termes tenuior, 新种)"
+  },
+  "status": "ok",
+  "zh": "细长异白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-tenuior/",
  "rank": "species",
  "subspecies": [],

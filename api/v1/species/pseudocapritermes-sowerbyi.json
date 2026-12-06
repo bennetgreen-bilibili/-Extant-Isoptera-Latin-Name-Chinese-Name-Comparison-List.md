@@ -31,6 +31,49 @@
  },
  "isTypeSpecies": false,
  "latin": "Pseudocapritermes sowerbyi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十五节，第三节稍短于第二、第四节。"
+    ],
+    "color": [
+     "头棕褐，胸腹棕黄，翅棕黄而脉纹棕褐；",
+     "后唇基略隆起，后缘稍向后弯，长度约为宽度的三分之一，颜色浅于头顶。"
+    ],
+    "eyes": [
+     "单眼椭圆，雄虫单眼与复眼的距离约当一个单眼之宽，雌虫则短于自身宽度。"
+    ],
+    "fontanelle": [
+     "囟大，表面隆起，位于头顶中央。"
+    ],
+    "head": [
+     "头呈宽卵形。",
+     "后唇基略隆起，后缘稍向后弯，长度约为宽度的三分之一，颜色浅于头顶。",
+     "囟大，表面隆起，位于头顶中央。"
+    ],
+    "pronotum": [
+     "前胸背板呈元宝形，前缘中部直，侧角秃钝并略向前侧方突出，前缘与后缘中央的缺刻都不明显。"
+    ],
+    "wings": [
+     "头与体密被短毛，翅面亦生均匀短毛。",
+     "前翅鳞大于后翅鳞。",
+     "前翅径分脉伸达翅尖而无分支，中脉于肩缝处独立伸出，走向距肘脉较距径分脉为近，后端分三、四支达翅尖，肘脉约有十分支；",
+     "后翅中脉于肩缝处与径分脉合并伸出，此后分离。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "pseudocapritermes",
+  "latin": "Pseudocapritermes sowerbyi",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 388 号条目）"
+  },
+  "status": "ok",
+  "zh": "圆囟伪扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-sowerbyi/",
  "rank": "species",
  "subspecies": [],

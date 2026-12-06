@@ -31,6 +31,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes fulleri",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15—16 节，通常 16 节，此时第 4 节稍短于第 3 节，第 3 节短于第 2 节。",
+     "触角基后方的眼点不可见或极不明显。"
+    ],
+    "mandibles": [
+     "上颚闭合时上唇不达左上颚的齿。"
+    ],
+    "measurements": [
+     "量度（mm）：头长 2.73—2.79，头宽 1.28—1.35，前胸背板长 0.48—0.51，前胸背板宽 0.93—0.96，胫节长 0.96，左上颚长 1.12。"
+    ],
+    "pronotum": [
+     "前胸背板前缘深凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "T. stercorivorus 头长比例更大；",
+   "T. scrutor 上颚齿不明显且颚端弯曲较小；",
+   "T. badius 体型大得多。"
+  ],
+  "genus": "odontotermes",
+  "latin": "Odontotermes fulleri",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57 (Article VII). file: _unpublished/文库/Termites-of-the-Belgian-Congo-and-the-Cameroon/part-001.txt",
+   "id": "S0075",
+   "locator": "p. 465（Text Fig. 26）"
+  },
+  "status": "ok",
+  "zh": "富勒土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-fulleri/",
  "rank": "species",
  "subspecies": [],

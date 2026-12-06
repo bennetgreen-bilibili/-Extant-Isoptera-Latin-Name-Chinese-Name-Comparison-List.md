@@ -31,6 +31,96 @@
  },
  "isTypeSpecies": false,
  "latin": "Thoracotermes lusingensis",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角长，16 节，向端部加粗，第 3、4 节小。"
+    ],
+    "eyes": [
+     "复眼很大，强烈凸出；",
+     "单眼与复眼相距约其直径。",
+     "前胸背板半月形，与不连复眼的头等宽。"
+    ],
+    "head": [
+     "头宽卵形，宽大于长。"
+    ],
+    "mandibles": [
+     "上颚第 1 齿长于其后的齿。"
+    ],
+    "measurements": [
+     "头宽卵形，宽大于长。"
+    ],
+    "pronotum": [
+     "前胸背板半月形，与不连复眼的头等宽。"
+    ],
+    "wings": [
+     "后翅色深，脉序与前翅很不相同：前翅中脉在端部三分之一处三分；",
+     "后翅另有两条附加横脉，第一条较强，于翅中部斜向后行并汇入中脉，第二条在翅端四分之一处自径分脉发出、行向翅端并再与径分脉汇合，围成一个长椭圆形区。",
+     "两对翅的肘脉相似，具 11—12 个分支。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 15 节，第 3 节小。"
+    ],
+    "color": [
+     "唇基基部平，具白色端部。",
+     "前胸背板短而很宽，颜色比体其余部分深。"
+    ],
+    "labrum": [
+     "上唇舌形，长大于宽，前缘钝尖，具一条宽的纵沟或槽，前部覆有刚毛。"
+    ],
+    "legs": [
+     "前足胫节 3 个端刺，中、后足胫节各 2 个。"
+    ],
+    "mandibles": [
+     "上颚具典型的 Termes 式齿。"
+    ],
+    "pilosity": [
+     "上唇舌形，长大于宽，前缘钝尖，具一条宽的纵沟或槽，前部覆有刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板短而很宽，颜色比体其余部分深。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "头宽卵形，在触角着生处最宽。",
+     "触角 15 节，第 3 节长宽相等。"
+    ],
+    "head": [
+     "头宽卵形，在触角着生处最宽。"
+    ],
+    "labrum": [
+     "上唇宽大于长。"
+    ],
+    "mandibles": [
+     "上颚第 1 齿远大于第 2 齿。"
+    ],
+    "pronotum": [
+     "前胸背板小。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "单型属，仅 Thoracotermes macrothorax (Sjöst.) 一种，产喀麦隆与刚果。",
+   "在 Holmgren 的属检索表中，以「刺突存在」配合「前胸背板很宽、较平、黄色」与近缘属区分。",
+   "有翅成虫触角 16 节，向端部加粗，第 3、4 节小；",
+   "兵蚁头呈四角形，额腺孔大而直立、围以毛环，上唇舌形，触角 15 节；",
+   "工蚁触角亦 15 节，上颚第 1 齿远大于第 2 齿。"
+  ],
+  "genus": "thoracotermes",
+  "latin": "Thoracotermes lusingensis",
+  "source": {
+   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
+   "id": "S0033",
+   "locator": "pp. 98—99（archive.org 项 biostor-184513 页面图像）"
+  },
+  "status": "ok",
+  "zh": "卢森加胸白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/thoracotermes-lusingensis/",
  "rank": "species",
  "subspecies": [],

@@ -27,6 +27,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes longipennis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十六至十七节。"
+    ],
+    "color": [
+     "头壳淡栗褐，上唇、后唇基、后颏与腿节均近黄褐，前胸背板及胫节淡黄褐，触角棕褐。"
+    ],
+    "eyes": [
+     "复眼近圆，突出率百分之四，短径约与复眼至头下缘的距离相等。",
+     "单眼长圆形，短径大于单复眼间距。"
+    ],
+    "fontanelle": [
+     "头壳圆形而稍长，囟呈点状，距额前缘零点四八毫米。"
+    ],
+    "head": [
+     "头壳圆形而稍长，囟呈点状，距额前缘零点四八毫米。",
+     "侧面观头顶略微拱起，后唇基前缘明显突起，几乎与头顶齐平，且高于单眼。"
+    ],
+    "measurements": [
+     "前翅长七点三四至七点八毫米，宽一点八三至二点一七毫米；",
+     "后翅长六点七三至七点三四毫米，宽一点七五至一点九九毫米；"
+    ],
+    "pronotum": [
+     "前胸背板宽约为长的一点四三倍，前缘中央有宽V形的显著凹入，后缘接近平直，凹入不明显。"
+    ],
+    "wings": [
+     "前翅Cu脉约十四支。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名印作 Reticuliter mes，系 Reticulitermes 之讹拼，现归入散白蚁属 Reticulitermes。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes longipennis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 181 号条目）"
+  },
+  "status": "ok",
+  "zh": "长翅散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-longipennis/",
  "rank": "species",
  "subspecies": [],

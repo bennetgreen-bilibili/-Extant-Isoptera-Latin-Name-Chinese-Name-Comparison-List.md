@@ -31,6 +31,89 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes luzonicus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，第 3、4 节长于第 2 节；",
+     "触角 13 节，第 3 节几与第 2 节等长。"
+    ],
+    "color": [
+     "（原文置于 Eutermes 属的 Grallatotermes 亚属，有大小两型）大型兵蚁：头深褐；"
+    ],
+    "head": [
+     "（原文置于 Eutermes 属的 Grallatotermes 亚属，有大小两型）大型兵蚁：头深褐；",
+     "象鼻圆锥形，其前表面与头前表面连成一条弧线，基部背面略膨大；"
+    ],
+    "mandibles": [
+     "上颚端部短；"
+    ],
+    "measurements": [
+     "量度：体长 4.00 mm；",
+     "头连象鼻长 1.78—1.81 mm；",
+     "头长（不含上颚）1.06 mm；",
+     "头宽 1.16—1.22 mm；",
+     "前胸背板宽 0.56 mm。",
+     "量度：体长 3.50 mm；",
+     "头长（不含象鼻）1.00 mm；",
+     "头宽 1.00 mm；",
+     "前胸背板宽 0.50 mm；"
+    ],
+    "pilosity": [
+     "腹背板密被细毛，后 2—3 节背板后缘有较长的刺毛。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前缘中央略凹，后缘圆。",
+     "前胸背板宽 0.56 mm。",
+     "前胸背板宽 0.50 mm；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节，第 3 节长于第 2 节，第 4 节短于第 3 节；",
+     "触角 14 节，第 2 节与第 3 节等长，第 4 节远短于第 3 节；"
+    ],
+    "color": [
+     "大型工蚁：头栗褐，刺毛稀疏；",
+     "小型工蚁：头深褐，横带明显较浅；"
+    ],
+    "head": [
+     "头方形，后缘圆；",
+     "小型工蚁：头深褐，横带明显较浅；"
+    ],
+    "measurements": [
+     "量度：体长 5.00 mm；",
+     "头宽 1.25 mm；",
+     "前胸背板宽 0.78 mm。",
+     "量度：头宽 0.94 mm；",
+     "前胸背板宽 0.44 mm（体长一项原件数字残缺，未列）。"
+    ],
+    "pilosity": [
+     "腹背板被细毛，后部有较长毛。",
+     "头粗糙被毛，腹背板密被细毛，后缘有一列刺毛；"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前缘二叶状。",
+     "前胸背板宽 0.78 mm。",
+     "前胸背板鞍形，前后缘圆，中央不凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "产地：吕宋岛 Los Baños，Baker 教授采集。",
+   "有翅成虫未知。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes luzonicus",
+  "source": {
+   "citation": "Oshima M. 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8(3): 553–585.",
+   "id": "S0570",
+   "locator": "pp. 581–582"
+  },
+  "status": "ok",
+  "zh": "吕宋象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-luzonicus/",
  "rank": "species",
  "subspecies": [],

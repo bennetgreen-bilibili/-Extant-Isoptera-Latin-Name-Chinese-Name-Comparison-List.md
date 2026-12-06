@@ -31,6 +31,108 @@
  },
  "isTypeSpecies": false,
  "latin": "Tumulitermes apiocephalus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角、腹部与足较头与前胸背板略淡；",
+     "触角 15 节；"
+    ],
+    "color": [
+     "体小、近黑色，翅烟色；"
+    ],
+    "eyes": [
+     "头小、光滑，具中等密度的毛，复眼之后呈半球形；",
+     "单眼极小，与复眼远离。",
+     "复眼最大径 0.29—0.33 mm；",
+     "单眼长 0.10 mm；"
+    ],
+    "fontanelle": [
+     "囟小、极不明显；"
+    ],
+    "legs": [
+     "胫节端部与跗节淡色。"
+    ],
+    "measurements": [
+     "量度：带翅体长 9.30—10.30 mm；",
+     "去翅体长 5.50—6.50 mm；",
+     "头长（至上唇端）1.28—1.35 mm；",
+     "头长（至额唇基缝）0.62—0.69 mm；",
+     "头宽 1.08—1.15 mm；",
+     "复眼最大径 0.29—0.33 mm；",
+     "单眼长 0.10 mm；",
+     "前胸背板长 0.47—0.54 mm；",
+     "前胸背板宽 0.99—1.02 mm；",
+     "前翅长 7.25—8.00 mm；",
+     "前翅宽 2.00—2.20 mm。"
+    ],
+    "pronotum": [
+     "触角、腹部与足较头与前胸背板略淡；",
+     "前胸背板具中等密度的毛，短而宽，前缘明显隆起，前侧角窄。",
+     "前胸背板长 0.47—0.54 mm；",
+     "前胸背板宽 0.99—1.02 mm；"
+    ],
+    "wings": [
+     "前翅宽 2.00—2.20 mm。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13 节；"
+    ],
+    "color": [
+     "触角、前胸背板前缘与腹部背板淡褐色。"
+    ],
+    "head": [
+     "头背观长卵形，向较粗的鼻突均匀收窄；",
+     "头侧面观浅，背缘中部凸；",
+     "鼻突长约头壳的 2/3。"
+    ],
+    "mandibles": [
+     "上颚无尖齿。"
+    ],
+    "measurements": [
+     "量度：体长 3.60—3.80 mm；",
+     "头长（至鼻突端）1.32—1.40 mm；",
+     "头宽 0.62—0.65 mm；",
+     "前胸背板宽 0.42 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.42 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "头暗橙色，后唇基淡橙黄。"
+    ],
+    "measurements": [
+     "量度：体长 4.50—4.80 mm；",
+     "头长（至上唇端）1.30 mm；",
+     "头长（至额唇基缝）0.77—0.84 mm；",
+     "头宽 1.10—1.20 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫体小、近黑色，翅烟色，带翅体长 9.30—10.30 mm，可据明显较小的体型、较淡的后唇基与不同形状的前胸背板与 E. tumuli 区分；",
+   "兵蚁头卵形、鼻突长，腹部背板具色素，可与其他易混种区分，其头不如 E. comatus 圆、鼻突更细、头侧面背缘中部更拱。",
+   "蚁后：体长 13.00 mm；",
+   "腹部宽 4.00 mm。"
+  ],
+  "genus": "tumulitermes",
+  "latin": "Tumulitermes apiocephalus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes apiocephalus Silvestri（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "蜂头冢白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-apiocephalus/",
  "rank": "species",
  "subspecies": [],

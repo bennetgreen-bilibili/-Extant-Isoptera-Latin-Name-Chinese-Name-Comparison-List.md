@@ -31,6 +31,77 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes insperatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "头壳淡黄，囟腺区白色、较头壳淡；"
+    ],
+    "eyes": [
+     "复眼与单眼缺。"
+    ],
+    "head": [
+     "头壳淡黄，囟腺区白色、较头壳淡；",
+     "额、后唇基、上颚基部与上唇黄色，较头壳深；",
+     "其余部位较头壳淡。",
+     "头壳与胸部毛稀疏；",
+     "头壳宽近圆，几与宽等长；",
+     "长约头壳的 3/4；",
+     "头长（至上颚侧基）0.75—0.90／0.85；"
+    ],
+    "labrum": [
+     "额、后唇基、上颚基部与上唇黄色，较头壳深；",
+     "上唇近三角形，基部两侧近平行，向前收成尖；"
+    ],
+    "legs": [
+     "足短，股节细，前足胫节短而掘土式；",
+     "胫节距 3:2:2。",
+     "跗节 4 节。"
+    ],
+    "mandibles": [
+     "上颚薄，端部强钩状；",
+     "头连上颚长 1.38—1.55／1.43；",
+     "头长（至上颚侧基）0.75—0.90／0.85；",
+     "上颚长 左 0.58—0.63／0.60、右 0.58—0.63／0.60；"
+    ],
+    "measurements": [
+     "体长约 3.80—4.25 mm。",
+     "尾须 2 节，长约 0.13 mm。",
+     "量度（3 头兵蚁，范围／均值，mm）：体长约 3.80—4.25／4.00；"
+    ],
+    "pilosity": [
+     "腹部中度被毛，各背板后缘一列毛。",
+     "腹近柱状、被毛。"
+    ],
+    "postmentum": [
+     "后颏最小中长 0.48—0.55／0.51；",
+     "后颏最大宽 0.35—0.45／0.41；"
+    ],
+    "pronotum": [
+     "前胸背板鞍状；",
+     "中胸背板略窄于前胸背板，后缘近直、中央弱凹。",
+     "后胸背板宽于前胸背板，后缘弱凸。",
+     "前胸背板长 0.35—0.43／0.38；",
+     "前胸背板最大宽 0.58—0.63／0.60；",
+     "前胸背板指数 0.67—0.74／0.70。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes insperatus",
+  "source": {
+   "citation": "Thakur, M. L. et al., 1992, Termite Fauna of Krakatau and Associated Islands, Treubia 30(3)",
+   "id": "S0576",
+   "locator": "pp. 289–290（(b) Description 1. SOLDIER；Table 22）"
+  },
+  "status": "ok",
+  "zh": "未料小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-insperatus/",
  "rank": "species",
  "subspecies": [],

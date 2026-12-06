@@ -1,0 +1,29 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角十二节，第二节最短，第三节长于第二节，第三、四节近于相等。"
+   ],
+   "color": [
+    "小型兵蚁体色与大型相同。"
+   ],
+   "head": [
+    "头圆而稍长，长过于宽；",
+    "鼻作粗圆锥状，短于头长，侧面观平伸向前，端部明显低于头顶，鼻基稍拱起，鼻与头的夹角约一百零五度。"
+   ],
+   "pronotum": [
+    "前胸背板前后缘均近平直。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "sinonasutitermes",
+ "latin": "Sinonasutitermes planinasus",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 446 号条目）"
+ },
+ "status": "ok",
+ "zh": "平鼻华象白蚁"
+}

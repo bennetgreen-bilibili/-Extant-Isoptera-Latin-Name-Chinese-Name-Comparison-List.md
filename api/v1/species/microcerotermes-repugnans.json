@@ -31,6 +31,69 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes repugnans",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角短粗，13 节，第 3 节明显最短最窄，第 4、5 节等长、念珠状。"
+    ],
+    "head": [
+     "头前部最深，呈桑福德褐；",
+     "头略呈长形，两侧圆，后方圆，具稀疏中等大淡红刚毛，后唇基上最多。"
+    ],
+    "labrum": [
+     "前唇基透明，上唇橙黄，上颚暗红褐近黑，其余为乳白。",
+     "上唇大而宽，端部有数根大刚毛。"
+    ],
+    "mandibles": [
+     "前唇基透明，上唇橙黄，上颚暗红褐近黑，其余为乳白。",
+     "上颚比较短粗，除基部外向端部有细齿，每侧上颚基部各有一明显齿。"
+    ],
+    "measurements": [
+     "体长 4.00 mm。"
+    ],
+    "pilosity": [
+     "头略呈长形，两侧圆，后方圆，具稀疏中等大淡红刚毛，后唇基上最多。",
+     "上唇大而宽，端部有数根大刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板窄，前缘抬高、前方圆、不凹，前侧角相当突出，后缘宽圆而无凹，具稀疏中等长粗毛，前侧角附近每侧有一长毛；",
+     "中胸背板略窄于前胸背板，后缘较不圆，具稀疏中等粗毛缘。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角短粗，13 节，第 3 节最短最窄。"
+    ],
+    "color": [
+     "头淡黄褐，上颚关节处有暗红斑点，其余近白色。"
+    ],
+    "head": [
+     "头近半球形，后唇基之后扁平；"
+    ],
+    "labrum": [
+     "上唇大、隆起，中部最宽，前方圆。"
+    ],
+    "measurements": [
+     "量度：体长 3.64、头长（至额唇基缝）0.68、前胸背板宽 0.40 mm。"
+    ],
+    "pronotum": [
+     "前胸背板似兵蚁而毛更淡更细；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes repugnans",
+  "source": {
+   "citation": "Hill, G. F.; 1927. Termites from the Australian region.—Part I. Memoirs of the National Museum, Melbourne 7: 5-120.",
+   "id": "S0491",
+   "locator": "p. 37—38"
+  },
+  "status": "ok",
+  "zh": "抵抗锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-repugnans/",
  "rank": "species",
  "subspecies": [],

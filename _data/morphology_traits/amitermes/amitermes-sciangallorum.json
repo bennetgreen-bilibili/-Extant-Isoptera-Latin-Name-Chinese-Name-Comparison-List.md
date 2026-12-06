@@ -1,0 +1,55 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3、4 节约等长，短于第 5 节；"
+   ],
+   "head": [
+    "头壳侧面观自囟至后头连续弯曲，头顶均匀弧弯。",
+    "头壳散布刚毛。",
+    "上颚基处头宽 0.68—0.72；"
+   ],
+   "legs": [
+    "前足基节前表面有 3—5 枚刺聚成一组；",
+    "后足胫节长 0.70—0.75。"
+   ],
+   "mandibles": [
+    "上颚细长，自基部附近至端部均匀、轻微弯曲；",
+    "上颚基处头宽 0.68—0.72；",
+    "左上颚长 0.72—0.78；"
+   ],
+   "measurements": [
+    "量度（mm）：头长 1.04—1.07；"
+   ],
+   "pilosity": [
+    "头壳散布刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘完整或微凹，前叶大。",
+    "前胸背板长 0.36；",
+    "前胸背板宽 0.54；"
+   ]
+  },
+  "worker": {
+   "mandibles": [
+    "左上颚第 3 缘齿通常略突出于其与第 1 缘齿之间的切缘之外。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁大小与体色似 A. spinifer，但上颚形状不同：上颚细长，自基部附近至端部均匀、轻微弯曲，齿明显位于中央之后，突出、直立、等边三角形。",
+  "头侧面观与 A. acinacifer 相似，可能与之近缘。",
+  "有翅成虫原文记未见（Unknown）。",
+  "工蚁后唇基比 A. spinifer 略更膨大，左上颚第 3 缘齿通常略突出于其与第 1 缘齿之间的切缘之外。"
+ ],
+ "genus": "amitermes",
+ "latin": "Amitermes sciangallorum",
+ "source": {
+  "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+  "id": "S0554",
+  "locator": "pp. 146—147（Amitermes sciangallorum Ghidini）"
+ },
+ "status": "ok",
+ "zh": "夏安盖洛姆弓白蚁"
+}

@@ -1,0 +1,43 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "fontanelle": [
+    "囟前端明显分叉；"
+   ],
+   "legs": [
+    "胫节距 2:2:2。"
+   ],
+   "measurements": [
+    "后唇基长远大于其宽之半（长 0.22 mm、宽 0.32 mm）；"
+   ],
+   "pilosity": [
+    "头与前胸背板密生刚毛与短毛；",
+    "腹部背板两侧具短毛与少数刚毛、近成边缘列；"
+   ],
+   "pronotum": [
+    "头与前胸背板密生刚毛与短毛；",
+    "前胸背板两侧扁平圆、不如 Australitermes 与 Macrosubulitermes 那样向后收拢；"
+   ]
+  },
+  "soldier": {
+   "mandibles": [
+    "上颚无端尖。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "左颚指数 0.68（有翅成虫）；",
+  "兵蚁二型——Subulitermes 支系其余各属兵蚁均为单型；",
+  "兵蚁上颚无端尖。"
+ ],
+ "genus": "occultitermes",
+ "latin": "Occultitermes aridus",
+ "source": {
+  "citation": "Emerson, A. E. 1960. New genera of termites related to Subulitermes from the Oriental, Malagasy, and Australian regions (Isoptera, Termitidae, Nasutitermitinae). American Museum Novitates 1986: 1-28.",
+  "id": "S0081",
+  "locator": "p. 18"
+ },
+ "status": "ok",
+ "zh": "干燥隐白蚁"
+}

@@ -1,0 +1,29 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "fontanelle": [
+    "头顶在囟孔开口上方的隆起更向前伸；"
+   ],
+   "head": [
+    "头顶在囟孔开口上方的隆起更向前伸；"
+   ],
+   "postmentum": [
+    "与 Profastigitermes 相比，后颏的后向突出物比例大得多，末端为单一而相当尖锐的后指刺。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头前部覆盖上颚基部，与 Basidentitermes（不覆盖）相反；",
+  "Emerson（1928）把 M. jucundus 暂作 Mirotermes 的亚属，并同意 Sjöstedt 为它另立 Fastigitermes。"
+ ],
+ "genus": "fastigitermes",
+ "latin": "Fastigitermes jucundus",
+ "source": {
+  "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
+  "id": "S0075",
+  "locator": "p. 419（兵蚁检索表）"
+ },
+ "status": "ok",
+ "zh": "可爱峰白蚁"
+}

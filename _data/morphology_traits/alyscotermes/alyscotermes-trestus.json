@@ -1,0 +1,45 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "头壳暗栗褐色，单眼上方极深；",
+    "囟点椭圆形，平坦、微隆起或中部下凹，表面略粗糙，略小于单眼，栗褐色；",
+    "中斑圆形或短椭圆形，略显，微凹，栗褐色，半圆形；",
+    "触角深棕褐色。",
+    "前胸背板及中、后胸背板栗褐色，横缝明显；",
+    "股节深棕褐色，胫节较淡，跗节黄褐色。",
+    "腹部背板与背侧气门栗褐色，腹板与腹侧气门褐色，腹板中部黄褐色；",
+    "尾须淡黄褐色。"
+   ],
+   "eyes": [
+    "单眼小，与复眼间距为其自身最小直径或略多；"
+   ],
+   "head": [
+    "头壳后缘不甚均匀圆，略呈波状；"
+   ],
+   "pilosity": [
+    "头壳毛被褐色，粗毡状，被许多不均匀伸出的刚毛所掩盖。"
+   ]
+  },
+  "worker": {
+   "color": [
+    "头壳黄色，毛被稀疏、散布，橙色。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "鉴别特征已与 A. kilimandjaricus 对比讨论。",
+  "工蚁肠瓣附属物发育不对称，可能代表向 Anaorotermes 式瓣膜发展的早期阶段；",
+  "工蚁腹部在部分标本中显出开裂迹象。"
+ ],
+ "genus": "alyscotermes",
+ "latin": "Alyscotermes trestus",
+ "source": {
+  "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+  "id": "S0005",
+  "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+ },
+ "status": "ok",
+ "zh": "懦夫逃白蚁"
+}

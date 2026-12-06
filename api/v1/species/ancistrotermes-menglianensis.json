@@ -31,6 +31,44 @@
  },
  "isTypeSpecies": false,
  "latin": "Ancistrotermes menglianensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六节，第四节最短。"
+    ],
+    "color": [
+     "小兵蚁的头部与体色浅于大兵蚁，各部形态均与大兵蚁相似。"
+    ],
+    "head": [
+     "小兵蚁的头部与体色浅于大兵蚁，各部形态均与大兵蚁相似。"
+    ],
+    "labrum": [
+     "上唇舌形，端部钝圆；"
+    ],
+    "mandibles": [
+     "两上颚近中部各有一枚微小缘齿，基齿内缘各有一枚细齿；",
+     "右上颚的细齿之后，间或另有一枚微尖突；"
+    ],
+    "postmentum": [
+     "后颏中部最宽。"
+    ],
+    "pronotum": [
+     "前胸背板前缘中央凹入，后缘近平直。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "ancistrotermes",
+  "latin": "Ancistrotermes menglianensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 349 号条目）"
+  },
+  "status": "ok",
+  "zh": "孟连钩白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ancistrotermes-menglianensis/",
  "rank": "species",
  "subspecies": [],

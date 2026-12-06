@@ -1,0 +1,59 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "较小的种，头暗橙，触角 13 或 14 个长节。",
+    "触角通常 14 节；",
+    "一侧或两侧触角的第 3、4 节常或多或少紧密愈合，或合为一节而几与第 1 节等长（后者即成为 13 节触角）。"
+   ],
+   "color": [
+    "与 E. hastilis 很近，区别为：体较大，头色调略深、更收缩，背观中部更凹，鼻突长、粗壮得多并向上翘。"
+   ],
+   "head": [
+    "与 E. hastilis 很近，区别为：体较大，头色调略深、更收缩，背观中部更凹，鼻突长、粗壮得多并向上翘。"
+   ],
+   "mandibles": [
+    "上颚通常具尖齿。"
+   ],
+   "measurements": [
+    "量度：体长 4.25—4.60 mm；",
+    "头长（至鼻突端）1.45 mm；",
+    "头宽 0.74—0.80 mm；",
+    "前胸背板宽 0.55 mm。"
+   ],
+   "pronotum": [
+    "前胸背板宽 0.55 mm。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "如 E. hastilis 的工蚁，唯触角如兵蚁。"
+   ],
+   "measurements": [
+    "量度：体长 5.00—5.50 mm；",
+    "头长（至上唇端）1.72—1.76 mm；",
+    "头长（至额唇基缝）0.95—1.00 mm；",
+    "头宽 1.28—1.32 mm；",
+    "前胸背板宽 0.77—0.80 mm。"
+   ],
+   "pronotum": [
+    "前胸背板宽 0.77—0.80 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "较小的种，头暗橙，触角 13 或 14 个长节。",
+  "与 E. hastilis 很近，区别为：体较大，头色调略深、更收缩，背观中部更凹，鼻突长、粗壮得多并向上翘。",
+  "有翅成虫原文未记载。"
+ ],
+ "genus": "tumulitermes",
+ "latin": "Tumulitermes dalbiensis",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Eutermes dalbiensis sp. nov.（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "多尔比冢白蚁"
+}

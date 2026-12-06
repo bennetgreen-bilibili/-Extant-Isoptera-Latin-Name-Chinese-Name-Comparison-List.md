@@ -31,6 +31,75 @@
  },
  "isTypeSpecies": false,
  "latin": "Ibitermes curupira",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角第II、III、V节近等长，第IV节稍短于第V节，第VI—XIV节稍长且稍粗。"
+    ],
+    "color": [
+     "头囊黄至淡黄褐色，在鼻基与后唇基附近稍深；",
+     "鼻、后唇基与上颚基部褐至黄褐色，鼻稍深；",
+     "上唇带褐色；",
+     "上颚（基部除外）深红褐至褐色，端部更深，几近黑色。"
+    ],
+    "head": [
+     "头部刚毛如图。",
+     "头宽1.90—2.00；",
+     "头高（不含鼻与后颏）1.36—1.47；",
+     "指数：头至鼻端/头宽1.61—1.70；",
+     "头至后唇基端/头宽1.16—1.18；"
+    ],
+    "labrum": [
+     "上唇带褐色；"
+    ],
+    "legs": [
+     "前足基节外侧无隆起。",
+     "后足胫节长1.43—1.48。"
+    ],
+    "mandibles": [
+     "鼻长约等于头囊（不含后唇基）之半，不达上颚端部，不向上翘。",
+     "头至上颚侧基长2.33—2.40；"
+    ],
+    "measurements": [
+     "量度（mm，模式群体8只兵蚁）：头至鼻端长3.23；",
+     "头宽1.90—2.00；",
+     "指数：头至鼻端/头宽1.61—1.70；",
+     "头至后唇基端/头宽1.16—1.18；"
+    ],
+    "pilosity": [
+     "头部刚毛如图。",
+     "前胸背板前缘具6—8根长刚毛，后缘近端部8—10根，盘面5—6根；",
+     "中胸与后胸背板后缘具长刚毛；",
+     "后胸背板盘面有数根长刚毛；",
+     "腹背板与腹板具多数长刚毛，大致排成3列横排；",
+     "各腹板后半部部分刚毛较长，直立但指向前方。"
+    ],
+    "postmentum": [
+     "头高（不含鼻与后颏）1.36—1.47；"
+    ],
+    "pronotum": [
+     "前胸背板前缘具6—8根长刚毛，后缘近端部8—10根，盘面5—6根；",
+     "前胸背板前缘中部深凹，后缘凸，仅中部近直。",
+     "前胸背板宽1.20；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "模式材料：正模兵蚁、7只副模兵蚁及工蚁，藏于作者采集品（编号0313）；",
+   "巴西米纳斯吉拉斯州 Itabira，1983年1月14日，M. A. Drumond 采，得自 Companhia Vale do Rio Doce 的湿地松（Pinus elliotti）人工林内一土丘。"
+  ],
+  "genus": "ibitermes",
+  "latin": "Ibitermes curupira",
+  "source": {
+   "citation": "Revista brasileira de Zoologia 3(1), 1985（来源标识 new-genera-and-new-species-of-nasutitermitinae-1985）",
+   "id": "S0754",
+   "locator": "Ibitermes curupira, sp. n.（Soldier、Measurements、Type material，pp. 19-20）"
+  },
+  "status": "ok",
+  "zh": "长毛地球白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ibitermes-curupira/",
  "rank": "species",
  "subspecies": [],

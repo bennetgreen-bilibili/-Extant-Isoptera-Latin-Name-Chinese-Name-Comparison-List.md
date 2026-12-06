@@ -1,0 +1,69 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "头深褐色，前胸背板褐色至深褐，背片褐色至淡褐，腹片黄色，足与翅鳞淡褐色。"
+   ],
+   "eyes": [
+    "复眼小，与头下缘的距离等于单眼的最大直径。",
+    "单眼背面观肾形、狭；",
+    "侧面观近三角形，与复眼的距离小于其最小直径。"
+   ],
+   "fontanelle": [
+    "囟门宽而大。"
+   ],
+   "head": [
+    "头壳被短毛，腹面较少，散布刚毛。"
+   ],
+   "labrum": [
+    "上唇刚毛不成列。"
+   ],
+   "pilosity": [
+    "头壳被短毛，腹面较少，散布刚毛。",
+    "上唇刚毛不成列。",
+    "前胸背板密被刚毛与短毛；"
+   ],
+   "pronotum": [
+    "前胸背板密被刚毛与短毛；"
+   ]
+  },
+  "soldier": {
+   "head": [
+    "背面观头侧向前略收敛。",
+    "头壳有短毛与稀疏刚毛，背面散布微小毛。"
+   ],
+   "mandibles": [
+    "上颚第二型，中部有齿状突。"
+   ],
+   "pilosity": [
+    "头壳有短毛与稀疏刚毛，背面散布微小毛。",
+    "后颏有刚毛与短毛。",
+    "前胸背板表面有短毛、边缘有刚毛；",
+    "中胸背板与后胸背板后缘有刚毛；",
+    "腹部背片密被短毛与刚毛，腹片有短毛、后缘有刚毛。"
+   ],
+   "postmentum": [
+    "后颏有刚毛与短毛。"
+   ],
+   "pronotum": [
+    "前胸背板表面有短毛、边缘有刚毛；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫以侧面观单眼近三角形、囟门大的组合区别于本属其他种；",
+  "最相似的是 O. heberi 与 O. longilamina，区别在单眼距复眼较远。",
+  "兵蚁头壳大于 O. brevipilosus、O. longilamina、O. macrocephalus 与 O. okeyma，头侧向前略收敛，而 O. gibberorum、O. heberi 与 O. orthognathus 头侧平行；",
+  "与 O. uncimandibularis 的区别是后者左颚端部成强钩。"
+ ],
+ "genus": "orthognathotermes",
+ "latin": "Orthognathotermes insignis",
+ "source": {
+  "citation": "Rocha M. M.; Cancello E. M. 2009. Revision of the Neotropical termite genus Orthognathotermes Holmgren (Isoptera: Termitidae: Termitinae). 10.11646/zootaxa.2280.1.1",
+  "id": "S0228",
+  "locator": "p. 9–10（treatment 6213689）"
+ },
+ "status": "ok",
+ "zh": "醒目直颚白蚁"
+}

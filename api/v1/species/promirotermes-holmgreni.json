@@ -31,6 +31,62 @@
  },
  "isTypeSpecies": true,
  "latin": "Promirotermes holmgreni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 3 节较第 2 节约长 1/4，第 4 节与第 2 节近等长。",
+     "触角长 2.50；"
+    ],
+    "head": [
+     "头长 1.45、头宽 1.20；"
+    ],
+    "labrum": [
+     "上唇（图版 LXXIX，3）前缘深而宽地凹入，两侧微凸；"
+    ],
+    "legs": [
+     "后足胫节 1.30。"
+    ],
+    "mandibles": [
+     "上颚长 1.82；"
+    ],
+    "measurements": [
+     "量度（毫米）：体长 5.5；",
+     "头长 1.45、头宽 1.20；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角长 1.56；",
+     "触角第 2 节较第 3 节约长 1/4，第 3 节较第 4 节约长 1/4。"
+    ],
+    "head": [
+     "头长 0.95、头宽 1.04；"
+    ],
+    "legs": [
+     "后足胫节 1.04。"
+    ],
+    "measurements": [
+     "量度（毫米）：体长 5.2；",
+     "头长 0.95、头宽 1.04；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本变种（var. redundans）兵蚁较本种模式型略大，原文未列出模式型量度；",
+   "上唇前缘深而宽地凹入，两侧微凸，触角 14 节。"
+  ],
+  "genus": "promirotermes",
+  "latin": "Promirotermes holmgreni",
+  "source": {
+   "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+   "id": "S0534",
+   "locator": "p. 133（bollettinodellab9191415rscufo）"
+  },
+  "status": "ok",
+  "zh": "霍姆格伦前奇白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/promirotermes-holmgreni/",
  "rank": "species",
  "subspecies": [

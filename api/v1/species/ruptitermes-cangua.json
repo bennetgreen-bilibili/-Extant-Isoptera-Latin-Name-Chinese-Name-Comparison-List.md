@@ -71,6 +71,69 @@
  },
  "isTypeSpecies": false,
  "latin": "Ruptitermes cangua",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "eyes": [
+     "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；"
+    ],
+    "fontanelle": [
+     "囟椭圆至圆形，通常明显；"
+    ],
+    "head": [
+     "头背面观短宽而圆，密被短毛与散生刚毛；"
+    ],
+    "legs": [
+     "各胫节 2 端距；"
+    ],
+    "pilosity": [
+     "头背面观短宽而圆，密被短毛与散生刚毛；"
+    ],
+    "wings": [
+     "翅面均匀覆 2–4 臂的不规则微鳞；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "头宽而圆，通常骨化强、色深；",
+     "囟椭圆至圆、大小与颜色多变、通常明显；"
+    ],
+    "fontanelle": [
+     "囟椭圆至圆、大小与颜色多变、通常明显；"
+    ],
+    "head": [
+     "头宽而圆，通常骨化强、色深；"
+    ],
+    "legs": [
+     "前胫节具 1–2 列不规则刺状刚毛，多数种前足基节有弯曲或椭圆形的刺列。"
+    ],
+    "mandibles": [
+     "左上颚端齿（A）短于第一缘齿（M1），M1 与 M3 之间恒有缺刻；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "工蚁腹部前部具一对发达的球形破裂腺（dehiscent glands），可占腹部体积的 1/3，通常呈白色团块状而易于识别；",
+   "该腺为本属独有的共有衍征，其他白蚁属均无。",
+   "有翅成虫大于多数新热带 Apicotermitinae，与 Aparatermes 以后唇基中线两端不凹陷区分。"
+  ],
+  "genus": "ruptitermes",
+  "latin": "Ruptitermes cangua",
+  "source": {
+   "citation": "Acioli A. N. S.; Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032: 451-492. https://doi.org/10.11646/zootaxa.4032.5.1",
+   "id": "S0076",
+   "locator": "Description › Imago（p. 454）；Description › Worker（p. 454）；Description › Gut morphology（p. 454–455）"
+  },
+  "status": "ok",
+  "zh": "圆头腹爆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ruptitermes-cangua/",
  "rank": "species",
  "subspecies": [],

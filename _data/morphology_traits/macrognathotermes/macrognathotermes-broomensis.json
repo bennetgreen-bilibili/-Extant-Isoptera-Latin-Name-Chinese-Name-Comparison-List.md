@@ -1,0 +1,47 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节；"
+   ],
+   "head": [
+    "头长（连上颚）4.20（Mjöberg）；",
+    "头长（不连上颚）1.73（Mjöberg）；",
+    "头长（至额瘤端）1.61；",
+    "头宽 1.21；"
+   ],
+   "labrum": [
+    "上唇长，两侧平行，前侧角延伸成发达的尖。"
+   ],
+   "mandibles": [
+    "上颚甚长而细。",
+    "头长（连上颚）4.20（Mjöberg）；",
+    "头长（不连上颚）1.73（Mjöberg）；"
+   ],
+   "measurements": [
+    "量度：全长 7.00（Mjöberg）；",
+    "头长（至额瘤端）1.61；",
+    "头宽 1.21；"
+   ],
+   "pronotum": [
+    "前胸背板长 0.36；",
+    "前胸背板宽 0.73。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原文（Hill 1942）沿用 1920 年 Mjöberg 的 Mirotermes broomensis，模式产地西澳布鲁姆，有翅成虫未记载。",
+  "兵蚁为大形种，头短、宽、两侧平行，上颚甚长而细；",
+  "与 M. quadratus 最近缘，可依其长而分节的触角以及更粗、更上翘的中瘤区分。"
+ ],
+ "genus": "macrognathotermes",
+ "latin": "Macrognathotermes broomensis",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Mirotermes (Mirotermes) broomens is Mjoberg（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "布鲁姆长颚白蚁"
+}

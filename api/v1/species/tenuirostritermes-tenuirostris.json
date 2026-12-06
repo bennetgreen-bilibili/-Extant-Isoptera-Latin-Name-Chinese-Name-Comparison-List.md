@@ -31,6 +31,55 @@
  },
  "isTypeSpecies": true,
  "latin": "Tenuirostritermes tenuirostris",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 3 节略短于第 2 节的两倍。"
+    ],
+    "color": [
+     "头红褐、圆形，背面强烈隆起。"
+    ],
+    "measurements": [
+     "体长约 4 mm。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角长，13 节，第 3 节长至少为第 2 节的两倍。"
+    ],
+    "color": [
+     "头红褐色，象鼻略深，多少呈梨形；"
+    ],
+    "head": [
+     "侧面观时象鼻与头前部膨大处成一直线，与头后部构成明显的角。"
+    ],
+    "measurements": [
+     "全长约 3.4 mm；",
+     "头长（连象鼻）约 1.5 mm。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶垂直上举、边缘完整，后叶强烈收窄。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文以 Termes tenuirostris 新种 发表。",
+   "产地：墨西哥 Jalisco 州（Diguet 1900 采，标签记「在乔木上筑巢」）；",
+   "另 Orizaba（Bilimek 采，维也纳博物馆）。",
+   "原文强调兵蚁头形为该种的特征。"
+  ],
+  "genus": "tenuirostritermes",
+  "latin": "Tenuirostritermes tenuirostris",
+  "source": {
+   "citation": "Desneux, J. 1904. Trois termites nouveaux. Annales de la Société Entomologique de Belgique 48: 286—289.",
+   "id": "S0617",
+   "locator": "pp. 287—288"
+  },
+  "status": "ok",
+  "zh": "薄嘴薄嘴白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tenuirostritermes-tenuirostris/",
  "rank": "species",
  "subspecies": [],

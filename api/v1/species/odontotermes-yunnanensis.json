@@ -31,6 +31,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes yunnanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头部赤褐色；",
+     "前胸背板、腹部背板、触角与翅均为黄褐色；",
+     "后唇基、上颚基部以及腹部腹面呈暗黄色；"
+    ],
+    "head": [
+     "头部赤褐色；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角十七节，第二节长于第三节，末节尖端狭窄。"
+    ],
+    "labrum": [
+     "上唇为舌形，其侧缘在前端急剧向内凹入而成大曲折，致使唇端形成一块向前突出的部分，唇缘排列一列长毛，唇尖伸过上颚的齿。"
+    ],
+    "mandibles": [
+     "上颚内缘具弱齿；",
+     "上唇为舌形，其侧缘在前端急剧向内凹入而成大曲折，致使唇端形成一块向前突出的部分，唇缘排列一列长毛，唇尖伸过上颚的齿。"
+    ],
+    "pronotum": [
+     "前胸背板明显窄于头，前中部隆起，前缘与后缘的中央均有缺刻。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "头近圆形，触角十八节，第二节稍长于第三节，前胸背板马鞍形。"
+    ],
+    "head": [
+     "头近圆形，触角十八节，第二节稍长于第三节，前胸背板马鞍形。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes yunnanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 281 号条目）"
+  },
+  "status": "ok",
+  "zh": "云南土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-yunnanensis/",
  "rank": "species",
  "subspecies": [],

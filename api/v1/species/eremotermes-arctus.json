@@ -31,6 +31,68 @@
  },
  "isTypeSpecies": false,
  "latin": "Eremotermes arctus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "fontanelle": [
+     "头如 Mirotermes，短柱状，具一明显、圆钝的额突，额突之下为相当大的囟孔；",
+     "头被毛，囟周围毛较密；",
+     "囟腺很大，向后伸达颈后。"
+    ],
+    "labrum": [
+     "上唇三角形（不似 Mirotermes 的二裂）。"
+    ],
+    "legs": [
+     "胫节 2 端距；"
+    ],
+    "mandibles": [
+     "上颚长杆状，端部仅微内弯，左右对称；",
+     "上颚基部很长，与其余部分等长；"
+    ],
+    "pilosity": [
+     "头被毛，囟周围毛较密；"
+    ],
+    "pronotum": [
+     "前胸背板鞍形。"
+    ],
+    "wings": [
+     "腹部很粗、几近球形，腹侧如膨大的袋状翅伸出；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角相对短、节密，14 节；"
+    ],
+    "mandibles": [
+     "上颚第一齿略大于第二齿；"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，腹部相当粗。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫未知（仅知若虫）。",
+   "兵蚁头形如 Mirotermes，短柱状，具一明显而圆的额突，其下为相当大的囟孔；",
+   "上唇三角形而非二裂；",
+   "上颚长杆状、对称，中部具 1 枚内向并微后指的锐齿；",
+   "触角 14 节；",
+   "前胸背板鞍形，腹部很粗、近球形，足短，胫节 2 端距。"
+  ],
+  "genus": "eremotermes",
+  "latin": "Eremotermes arctus",
+  "source": {
+   "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
+   "id": "S0033",
+   "locator": "pp. 95–96（Gattung Eremotermes；Imago unbekannt、Soldat、Arbeiter）"
+  },
+  "status": "ok",
+  "zh": "短窄漠白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/eremotermes-arctus/",
  "rank": "species",
  "subspecies": [],

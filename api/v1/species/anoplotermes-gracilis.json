@@ -31,6 +31,81 @@
  },
  "isTypeSpecies": false,
  "latin": "Anoplotermes gracilis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角黄褐、细、15 节、被毛；"
+    ],
+    "color": [
+     "后唇基黄褐，宽过其长的两倍，突出，被毛。",
+     "前胸背板黄褐，略宽于长，不宽于头，前缘最宽，前后缘直，两侧向后成角下斜，前区有暗褐斑纹，侧缘具长毛。",
+     "中胸背板与后胸背板暗褐，具长毛，后缘凹。",
+     "腹部各背板暗褐，密被短、长的金黄毛。",
+     "足黄褐、细、颇长。"
+    ],
+    "eyes": [
+     "头暗褐，以复眼处最宽，宽于前胸背板，后部圆，长大于宽，密被长的金黄毛；",
+     "复眼黑、大、近圆，很靠近头下缘，距头前缘与后缘均小于一个复眼直径。",
+     "单眼大、长、深陷（上缘突出），与复眼的距离小于其短径，与复眼成斜置。",
+     "头宽（于复眼）0.65—0.75；",
+     "复眼径 0.202—0.207；"
+    ],
+    "head": [
+     "头长（至上唇端）0.90—1.0；",
+     "头宽（于复眼）0.65—0.75；"
+    ],
+    "labrum": [
+     "上唇黄、长、近三角形，端部圆，被毛，伸达上颚端部。",
+     "头长（至上唇端）0.90—1.0；"
+    ],
+    "legs": [
+     "后足胫节长 0.800；"
+    ],
+    "mandibles": [
+     "上唇黄、长、近三角形，端部圆，被毛，伸达上颚端部。"
+    ],
+    "measurements": [
+     "翅暗，边缘具纤毛，长 8.5 mm；",
+     "量度（mm）：有翅成虫全长 9.5—11；",
+     "前翅长 10.5；"
+    ],
+    "pilosity": [
+     "后唇基黄褐，宽过其长的两倍，突出，被毛。",
+     "触角黄褐、细、15 节、被毛；"
+    ],
+    "pronotum": [
+     "头暗褐，以复眼处最宽，宽于前胸背板，后部圆，长大于宽，密被长的金黄毛；",
+     "前胸背板长 0.402—0.500；",
+     "前胸背板宽 0.65（卷曲）；"
+    ],
+    "wings": [
+     "翅暗，边缘具纤毛，长 8.5 mm；",
+     "脱翅成虫全长 5.5—6.5；",
+     "前翅长 10.5；",
+     "翅鳞长 0.500；",
+     "前翅宽 2.65。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "比 A. ater 色浅、体短。",
+   "后唇基宽过其长的两倍且突出，A. ater 的宽达其长的三倍且完全不突出；",
+   "复眼不如 A. ater 突出；",
+   "上颚不如 A. fumosus 长（A. ater 上颚颇长，但也不如 fumosus 长）；",
+   "头不如 A. ater 宽，腹部比 ater 窄、不若其粗壮。"
+  ],
+  "genus": "anoplotermes",
+  "latin": "Anoplotermes gracilis",
+  "source": {
+   "citation": "Snyder T. E. 1922. New termites from Hawaii, Central and South America and the Antilles. Proceedings of the United States National Museum 61(2441): 1–32. https://doi.org/10.5479/si.00963801.61-2441.1",
+   "id": "S0620",
+   "locator": "pp. 28—29"
+  },
+  "status": "ok",
+  "zh": "细瘦解甲白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-gracilis/",
  "rank": "species",
  "subspecies": [],

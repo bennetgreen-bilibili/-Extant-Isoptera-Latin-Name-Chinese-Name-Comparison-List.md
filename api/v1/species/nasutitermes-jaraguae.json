@@ -31,6 +31,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes jaraguae",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头壳橙黄色，鼻带褐；"
+    ],
+    "head": [
+     "头壳橙黄色，鼻带褐；",
+     "头卵形，鼻相当窄、相对较长；"
+    ],
+    "measurements": [
+     "量度：体长 3.5 mm；",
+     "头长 1.35—1.55 mm（频率最峰可能在 1.45—1.50 mm）；",
+     "头宽 0.75—0.90 mm（频率最峰 0.85—0.90 mm）。"
+    ],
+    "pilosity": [
+     "头仅稀疏被刚毛；",
+     "腹部背板在显微镜下可见微毛，并具后缘刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板强鞍状，前缘不凹入。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头顶板与横带栗褐色，头壳缝白色；"
+    ],
+    "measurements": [
+     "量度：体长约 3.5 mm；",
+     "头长约 1.33 mm（头宽 OCR 模糊，未录）。"
+    ],
+    "pilosity": [
+     "头稀被刚毛，腹部背板被毛较密并具不明显的后缘刚毛列。"
+    ],
+    "pronotum": [
+     "前胸背板强鞍状，前缘明显凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "小型种，兵蚁体长仅 3.5 mm、头长 1.35—1.55 mm；",
+   "头壳橙黄色、鼻带褐，足体仅有稀疏刚毛；",
+   "头卵形，鼻相当窄且较长，额轮廓仅在鼻基有极弱隆起；",
+   "觖角 13 节（第 3 节略长于第 2 节，第 4 节短于第 2 节）。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes jaraguae",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+   "id": "S0607",
+   "locator": "pp. 268–269"
+  },
+  "status": "ok",
+  "zh": "哈拉瓜象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-jaraguae/",
  "rank": "species",
  "subspecies": [],

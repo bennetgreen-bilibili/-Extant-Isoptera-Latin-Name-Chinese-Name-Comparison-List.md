@@ -1,0 +1,62 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "囟点不规则的卵形，几近退化，远小于单眼，平或微凹，淡色或黄褐；",
+    "后唇基淡黄褐，上唇淡黄；",
+    "额纹淡黄褐，平的弯月形；",
+    "前胸背板淡褐，中、后胸背板淡黄褐，横缝几缺；",
+    "腹部背板与背气门淡褐，腹板与腹气门甚淡的褐，腹板中部与尾须淡黄。"
+   ],
+   "eyes": [
+    "头壳褐，单眼上方不更深；",
+    "单眼与复眼均大，几相接触，最大间距小于其最小直径的四分之一；"
+   ],
+   "fontanelle": [
+    "中斑卵形，平，大小几与囟点相等，较头壳略浅；"
+   ],
+   "head": [
+    "头壳褐，单眼上方不更深；",
+    "中斑卵形，平，大小几与囟点相等，较头壳略浅；",
+    "头壳后缘均匀圆；",
+    "头壳毛被甚淡的褐，毛层均匀，具散布的伸出毛。"
+   ],
+   "legs": [
+    "腿节淡黄，胫节与跗节黄白。"
+   ],
+   "mandibles": [
+    "上颚端齿短，La/Li 0.53–0.55，Ra/Ri 0.75–0.77；"
+   ],
+   "pilosity": [
+    "头壳毛被甚淡的褐，毛层均匀，具散布的伸出毛。"
+   ]
+  },
+  "worker": {
+   "color": [
+    "头壳淡黄，毛被黄色，稀疏。"
+   ],
+   "legs": [
+    "前足胫节几乎不粗，Ti/Tw 5.10，第三端距长约其余两距的三分之一。"
+   ],
+   "mandibles": [
+    "上颚端齿短，La/L1 0.53，Ra/Ri 0.68；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与前面的 A. ctenopher、A. muricatus、A. pectinatus、A. rastratus 的比较已见于各自描述。",
+  "本种有翅成虫以特大的复眼与单眼而易于识别，并以此区别于其余三种，即 A. sentosus、A. spinulatus 与 A. tranquillus；",
+  "工蚁活瓣装置具极长的钩刺，也足以与之清楚区分。",
+  "即便 A. spinulatus 亦具细长刺，此处仍不致混淆，因其上颚端齿更长，且左颚副缘齿离开磨盆突。"
+ ],
+ "genus": "ateuchotermes",
+ "latin": "Ateuchotermes retifaciens",
+ "source": {
+  "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+  "id": "S0005",
+  "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+ },
+ "status": "ok",
+ "zh": "刚果无锐白蚁"
+}

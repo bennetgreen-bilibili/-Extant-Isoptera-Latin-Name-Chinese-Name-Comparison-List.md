@@ -31,6 +31,67 @@
  },
  "isTypeSpecies": true,
  "latin": "Acholotermes tithasus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头壳深棕褐色，单眼上方较深；",
+     "囟点小、圆形、平坦，不足单眼大小的五分之一，淡褐色；",
+     "后唇基深棕褐色，上唇黄褐色；",
+     "额面斑为平坦的新月形，颜色同头壳；",
+     "前胸背板深棕褐色，中、后胸背板褐色，中胸背板上无横缝，后胸背板上横缝弱；",
+     "股节与胫节淡黄褐色，跗节黄色。",
+     "腹部背板褐色，背侧气门较淡，腹板两侧黄褐色、腹侧气门较淡，中部黄色；"
+    ],
+    "eyes": [
+     "单眼较小，与复眼间距略大于其自身最小直径；"
+    ],
+    "fontanelle": [
+     "中斑为囟点两倍大，平坦，颜色同头壳；"
+    ],
+    "head": [
+     "中斑为囟点两倍大，平坦，颜色同头壳；",
+     "额面斑为平坦的新月形，颜色同头壳；",
+     "头壳后缘微拱，非均匀圆；",
+     "头壳毛被不均匀，不形成毡状。"
+    ],
+    "legs": [
+     "前胫节第三端距几乎与其余两距等长。"
+    ],
+    "mandibles": [
+     "上颚端齿甚长，端齿与第一缘齿之比左侧 0.91–1.04、右侧 1.33–1.45；"
+    ],
+    "pilosity": [
+     "头壳毛被不均匀，不形成毡状。"
+    ]
+   },
+   "worker": {
+    "head": [
+     "头壳与毛被黄色。"
+    ],
+    "legs": [
+     "前胫节中度膨大，T1/Tw 3.92，第三端距约为其余两距长度的三分之二。"
+    ],
+    "mandibles": [
+     "上颚端齿甚长，左颚端齿与第一缘齿之比 1.07，右颚 1.29；"
+    ],
+    "pilosity": [
+     "头壳与毛被黄色。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "acholotermes",
+  "latin": "Acholotermes tithasus",
+  "source": {
+   "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0005",
+   "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+  },
+  "status": "ok",
+  "zh": "体大顺白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/acholotermes-tithasus/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,86 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角长 1.40 mm；"
+   ],
+   "color": [
+    "有翅成虫：体栗色，头黑栗，腹红栗，翅淡烟色。"
+   ],
+   "legs": [
+    "后足胫节长 1.10 mm。"
+   ],
+   "measurements": [
+    "量度：连翅体长 9.5 mm，去翅 5.8 mm；",
+    "头长 0.80 mm、宽 0.70 mm；",
+    "眼纵径 0.26 mm；",
+    "触角长 1.40 mm；",
+    "前翅长 7.7 mm、宽 2.2 mm；"
+   ],
+   "wings": [
+    "有翅成虫：体栗色，头黑栗，腹红栗，翅淡烟色。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节比第 4 节稍长。",
+    "触角长 1.30 mm；"
+   ],
+   "color": [
+    "兵蚁：体草黄，头淡赭白，鼻砖红，腹部因肠内容物而呈草黄。"
+   ],
+   "legs": [
+    "后足胫节长 0.68 mm。"
+   ],
+   "measurements": [
+    "量度：体长 3.5 mm；",
+    "头长（连鼻）1.37 mm；",
+    "头宽 0.65 mm；",
+    "触角长 1.30 mm；"
+   ],
+   "pronotum": [
+    "前胸背板前叶发达，前缘中央略凹。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "头近圆形，触角第 1—6 节见图。",
+    "触角长 1.04 mm；"
+   ],
+   "color": [
+    "工蚁：体草黄，头乳白，腹部因肠内容物而呈灰色。"
+   ],
+   "head": [
+    "头近圆形，触角第 1—6 节见图。"
+   ],
+   "legs": [
+    "后足胫节长 0.71 mm。"
+   ],
+   "measurements": [
+    "量度：体长 3.4 mm；",
+    "头宽 0.70 mm；",
+    "触角长 1.04 mm；"
+   ],
+   "pronotum": [
+    "前胸背板前叶发达，前缘中央不凹或几不凹。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫体栗色，头黑栗，腹红栗，翅淡烟色；",
+  "兵蚁体草黄，头淡赭白，鼻砖红，触角 13 节，第 3 节比第 4 节稍长；",
+  "前胸背板前叶发达，前缘中央略凹。",
+  "本种为小真白蚁属 Eutermellus 的模式种。",
+  "产地：费尔南多波岛 Basilé，海拔 400—600 m，6 月 5 日采。"
+ ],
+ "genus": "eutermellus",
+ "latin": "Eutermellus convergens",
+ "source": {
+  "citation": "Silvestri, F. 1912. Termiti raccolte da L. Fea alla Guinea Portoghese e alle isole S. Thomé, Annobon, Principe e Fernando Poo. Annali del Museo Civico di Storia Naturale di Genova (3) 5: 211–255.",
+  "id": "S0539",
+  "locator": "p. 245"
+ },
+ "status": "ok",
+ "zh": "收敛小真白蚁"
+}

@@ -27,6 +27,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes holmgreni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 17 节，第 2 节大于第 3 节，第 3 节与第 4 节等长。"
+    ],
+    "color": [
+     "前胸背板与头同色，约与头等宽。",
+     "翅黄褐、透明；",
+     "腹背板黄色。"
+    ],
+    "eyes": [
+     "复眼大，距头下缘略小于其宽度（0.19 mm）；",
+     "单眼很靠近复眼，卵形。"
+    ],
+    "measurements": [
+     "复眼大，距头下缘略小于其宽度（0.19 mm）；"
+    ],
+    "pilosity": [
+     "头红黄，短，宽卵形，具若干相当长的刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板与头同色，约与头等宽。"
+    ],
+    "wings": [
+     "翅黄褐、透明；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes holmgreni",
+  "source": {
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica (New York Zoological Society) 6(4): 291—459.",
+   "id": "S0083",
+   "locator": "pp. 319—320（图 25 d、e）"
+  },
+  "status": "ok",
+  "zh": "霍姆格伦新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-holmgreni/",
  "rank": "species",
  "subspecies": [],

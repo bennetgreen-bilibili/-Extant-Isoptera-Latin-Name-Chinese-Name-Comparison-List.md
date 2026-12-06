@@ -1,0 +1,52 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "小型至中型，触角 14 节；",
+    "与新几内亚 Nasutitermes 的有翅成虫相比，触角节数（14）似乎是唯一稳定的鉴别特征。"
+   ],
+   "wings": [
+    "与新几内亚 Nasutitermes 的有翅成虫相比，触角节数（14）似乎是唯一稳定的鉴别特征。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "头壳触角后无缢缩；",
+    "触角 12 节；"
+   ],
+   "color": [
+    "所辖 2 种均为橙色。"
+   ],
+   "head": [
+    "头壳触角后无缢缩；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节；"
+   ],
+   "color": [
+    "大型工蚁体色随龄期变化；"
+   ],
+   "mandibles": [
+    "上颚与 Nasutitermes 很相似，左颚指数 0.38–0.53。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "新几内亚特有属，含 2 种。",
+  "兵蚁为小型至中型象白蚁，形态近 Nasutitermes，但头壳触角后无缢缩、触角 12 节、上颚具尖；",
+  "有翅成虫触角 14 节，是与新几内亚 Nasutitermes 唯一稳定的区别；",
+  "工蚁二型，肠型可作鉴别。"
+ ],
+ "genus": "niuginitermes",
+ "latin": "Niuginitermes variratae",
+ "source": {
+  "citation": "Roisin, Y.; Pasteels, J. M. 1996. The nasute termites (Isoptera: Nasutitermitinae) of Papua New Guinea. Invertebrate Taxonomy 10: 507–616.",
+  "id": "S0049",
+  "locator": "Genus Niuginitermes gen. nov. 节"
+ },
+ "status": "ok",
+ "zh": "瓦里拉塔新几内亚白蚁"
+}

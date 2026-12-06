@@ -27,6 +27,73 @@
  },
  "isTypeSpecies": false,
  "latin": "Heterotermes brevicatena",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角一般 15–19 节；",
+     "触角一般 18 节（偶 17）；"
+    ],
+    "eyes": [
+     "复眼小而平；",
+     "单眼位于头前方、眼前；",
+     "复眼平，眼前方有小单眼。"
+    ],
+    "head": [
+     "头近卵形，前部窄于后部；",
+     "单眼位于头前方、眼前；",
+     "种级（H. paradoxus）：头略伸长、具数百根毛；"
+    ],
+    "pronotum": [
+     "前胸背板伸长、窄于头。",
+     "前胸背板伸长、中等宽；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13–18 节。",
+     "触角一般 13 节；"
+    ],
+    "head": [
+     "头长而窄、呈矩形；"
+    ],
+    "labrum": [
+     "上唇短至中等，约为上颚长的一半；",
+     "上唇伸长、端部尖锐；"
+    ],
+    "mandibles": [
+     "上唇短至中等，约为上颚长的一半；",
+     "上颚剑形，端部微弯；",
+     "左上颚基部具一齿及若干锯齿；",
+     "右上颚基部无齿与锯齿；",
+     "上颚端部微弯。"
+    ],
+    "measurements": [
+     "头长而窄、呈矩形；"
+    ],
+    "postmentum": [
+     "后颏略窄、无毛；"
+    ],
+    "pronotum": [
+     "前胸背板短而窄，约具 50 根毛；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本属以如下组合与其他鼻白蚁亚科成员相区别：兵蚁头长而窄、呈矩形，上颚剑形、端部微弯，左上颚基部具一齿及若干锯齿，右上颚基部无齿也无锯齿；",
+   "有翅成虫头近卵形、前部窄于后部，单眼位于头前方、复眼之前，触角一般 15–19 节，前胸背板伸长而窄于头。"
+  ],
+  "genus": "heterotermes",
+  "latin": "Heterotermes brevicatena",
+  "source": {
+   "citation": "Roisin, Y.; Bourguignon, T. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys 148: 55–103. https://doi.org/10.3897/zookeys.148.1826",
+   "id": "S0038",
+   "locator": "Genus Heterotermes: Diagnosis; species accounts of H. vagus and H. paradoxus"
+  },
+  "status": "ok",
+  "zh": "短链异白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-brevicatena/",
  "rank": "species",
  "subspecies": [],

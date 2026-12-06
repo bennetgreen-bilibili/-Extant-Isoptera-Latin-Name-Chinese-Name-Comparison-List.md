@@ -1,0 +1,66 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，基节长与宽均为第 2 节的两倍，第 3 节较短、向基部渐细，第 4 节最短，第 5 节起渐长，末端两节长为宽的两倍；"
+   ],
+   "color": [
+    "体型小，腹部深色，头淡黄色。"
+   ],
+   "mandibles": [
+    "上颚很短且强烈弯曲，基部很宽，具一大而宽的钝三角形中齿；"
+   ],
+   "measurements": [
+    "量度：体长连上颚 4 mm；",
+    "头长连上颚 1.65 mm；",
+    "头长不连上颚 1.41 mm；",
+    "头宽 0.95 mm；",
+    "前胸背板长 0.3 mm、宽 0.59 mm；",
+    "腹宽 1.4 mm。"
+   ],
+   "pilosity": [
+    "头小，后缘与两侧圆，顶端凸，前方略向下倾，疏生毛；"
+   ],
+   "pronotum": [
+    "前胸背板前缘成脊，两侧圆；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 4 节最短，第 6 节起渐长，第 12、13 节近等，第 15 节长为宽的两倍；"
+   ],
+   "color": [
+    "体窄、细长，白色，头淡黄色。",
+    "腹部细长、白色。"
+   ],
+   "mandibles": [
+    "上颚三角形，齿式与 A. obtusidens 相似；"
+   ],
+   "measurements": [
+    "量度：体长 3.7 mm；",
+    "头长 1.00 mm；",
+    "头宽 0.91 mm；",
+    "前胸背板长 0.39 mm、宽 0.49 mm；",
+    "腹宽 1.22 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘成脊，两侧向基部急剧变窄；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "触角 14 节与上颚的特殊形状使之易于识别；",
+  "与西澳的 A. heterognathus 相近，但触角仅 14 节，齿的位置与形状不同。",
+  "标本于 11 月采于南昆士兰 Christmas Creek。"
+ ],
+ "genus": "amitermes",
+ "latin": "Amitermes latidens",
+ "source": {
+  "citation": "Mjöberg E. 1920. Results of Dr. E. Mjöberg's Swedish scientific expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15): 1–128. https://doi.org/10.5962/bhl.part.790",
+  "id": "S0596",
+  "locator": "pp. 88–89"
+ },
+ "status": "ok",
+ "zh": "宽齿弓白蚁"
+}

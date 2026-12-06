@@ -27,6 +27,89 @@
  },
  "isTypeSpecies": false,
  "latin": "Rugitermes bicolor",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角黄色（第 9 节后断），第 2、3、4 节约等长。"
+    ],
+    "color": [
+     "蚁后：头黑色或极深褐；",
+     "触角黄色（第 9 节后断），第 2、3、4 节约等长。",
+     "上唇淡黄，唇基色浅。",
+     "腹部背板与腹板黄色。"
+    ],
+    "eyes": [
+     "单眼较小，距眼 0.08 mm。"
+    ],
+    "legs": [
+     "基节、腿节及胫节上部深色，胫节下部淡黄。"
+    ],
+    "measurements": [
+     "眼小，距头下缘 0.26 mm；",
+     "单眼较小，距眼 0.08 mm。",
+     "原文量度表行名在扫描文本中残缺，数值无法逐一对应，故此处未列。"
+    ],
+    "pronotum": [
+     "前胸背板黄色，与头、翅鳞对比强烈；",
+     "翅鳞极深褐，与前胸背板对比明显。"
+    ],
+    "wings": [
+     "前胸背板黄色，与头、翅鳞对比强烈；",
+     "翅鳞极深褐，与前胸背板对比明显。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14—17 节；"
+    ],
+    "color": [
+     "头黄褐，前部较后部深；",
+     "眼上方有一小白色斑点，可能为退化单眼。",
+     "前胸背板黄色，与头后部同色；"
+    ],
+    "eyes": [
+     "眼上方有一小白色斑点，可能为退化单眼。"
+    ],
+    "head": [
+     "头黄褐，前部较后部深；"
+    ],
+    "legs": [
+     "后足胫节长 1.28—1.35 mm。"
+    ],
+    "mandibles": [
+     "上颚黑色，左上颚具数个较小的齿，右上颚齿明显。"
+    ],
+    "measurements": [
+     "量度：全长 8.86—10.99 mm；",
+     "头长 3.78—4.25 mm；",
+     "头宽 1.80—2.07 mm；",
+     "前胸背板宽 1.67—2.15 mm；"
+    ],
+    "pilosity": [
+     "前部密布刚毛，向后渐稀；"
+    ],
+    "pronotum": [
+     "前胸背板宽 1.67—2.15 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "前胸背板黄色，与黑色头及深色翅鳞对比强烈，种名即由此而来；",
+   "兵蚁头宽 1.80—2.07 mm，明显大于同属 K. magninotus（1.38—1.48 mm）与 K. flavicinctus（1.19—1.35 mm）；",
+   "胫节上部与腿节同色，仅近跗节的下部明显较浅，可与这两种区分。"
+  ],
+  "genus": "rugitermes",
+  "latin": "Rugitermes bicolor",
+  "source": {
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6: 291–459.",
+   "id": "S0083",
+   "locator": "pp. 320–322"
+  },
+  "status": "ok",
+  "zh": "双色皱白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-bicolor/",
  "rank": "species",
  "subspecies": [],

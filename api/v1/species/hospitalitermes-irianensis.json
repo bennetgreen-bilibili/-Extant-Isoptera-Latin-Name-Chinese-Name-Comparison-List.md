@@ -31,6 +31,67 @@
  },
  "isTypeSpecies": false,
  "latin": "Hospitalitermes irianensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头壳（不含象鼻）几呈梨形，触角基后方收缩；",
+     "触角窝后方两侧各具一对亚卵形的白色斑点。"
+    ],
+    "color": [
+     "头部与胸部：头壳红褐色；",
+     "象鼻褐色、中部较深、端部较浅；",
+     "触角红褐色、向端部渐浅。",
+     "胸节背板与腿节淡褐色，腹背板黄褐色；",
+     "触角窝后方两侧各具一对亚卵形的白色斑点。",
+     "第 1 节最长，圆柱形且比其余各节色深；",
+     "前唇基白色、略呈新月形且远宽于……（本节在扫描窗口外截断）。"
+    ],
+    "fontanelle": [
+     "囟腺与囟管显著。"
+    ],
+    "head": [
+     "头部与胸部：头壳红褐色；",
+     "头壳（不含象鼻）几呈梨形，触角基后方收缩；",
+     "除头顶一对刚毛外无毛；",
+     "侧面观头后部上翘，具明显的后隆起（隆起 0.47—0.52 mm）；",
+     "象鼻几呈近圆柱形，短而细，长度等于头壳长之半；"
+    ],
+    "labrum": [
+     "上唇片状，宽大于长；"
+    ],
+    "measurements": [
+     "全长（连象鼻）约 4.1—4.8 mm。",
+     "长略大于宽（头长不连象鼻 1.20—1.26 mm，头最宽 1.10—1.15 mm）；",
+     "侧面观头后部上翘，具明显的后隆起（隆起 0.47—0.52 mm）；"
+    ],
+    "pilosity": [
+     "疏被毛，后部少数背板具若干刚毛。",
+     "除头顶一对刚毛外无毛；",
+     "端部前方具数根刚毛；",
+     "触角极长，14 节，各节细长，均被颇密的毛并具少数长刚毛与许多短刚毛，端部各节毛较密；",
+     "端部中部具数根刚毛；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头壳（不含象鼻）几呈梨形，触角基后方明显收缩；",
+   "头后方向上翘起，形成显著的后隆起（0.47—0.52 mm）；",
+   "象鼻短而细，约与头壳长之半等长，侧面上翘，无鼻瘤；",
+   "触角 14 节，第 1 节最长、圆柱形且色深，第 2 节最小。",
+   "有翅成虫未知。"
+  ],
+  "genus": "hospitalitermes",
+  "latin": "Hospitalitermes irianensis",
+  "source": {
+   "citation": "Roonwal, M. L. & Maiti, P. K. Termites from Indonesia. Treubia 27(1).",
+   "id": "S0562",
+   "locator": "第 31 种 Hospitalitermes irianensis（Termites-from-Indonesia-including-West-Irian，分卷文本）"
+  },
+  "status": "ok",
+  "zh": "伊里安查亚须白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-irianensis/",
  "rank": "species",
  "subspecies": [],

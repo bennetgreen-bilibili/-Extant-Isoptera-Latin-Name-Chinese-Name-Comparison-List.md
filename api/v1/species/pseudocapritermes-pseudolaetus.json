@@ -31,6 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Pseudocapritermes pseudolaetus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四节，第三、第四节相等，短于第二节。"
+    ],
+    "color": [
+     "上颚褐黑，触角黄色，腹部白色；"
+    ],
+    "fontanelle": [
+     "囟位于峰的前坡面近峰顶处。"
+    ],
+    "head": [
+     "头呈筒形，背面观长方形，两侧平行，后缘略作弓形弯曲。",
+     "头前端五分之一处中央隆起成尖峰，峰顶之后头背成不明显的坡面而逐渐低落；",
+     "峰顶以前为四十五度坡面达于头前端，坡面中央有一纵形凹槽。"
+    ],
+    "labrum": [
+     "上唇长宽约相等，左前侧角作针状伸出，右前侧角尖锐而不成针状；"
+    ],
+    "mandibles": [
+     "上颚略短于头长，右上颚较左上颚短而直，前端尖锐；"
+    ],
+    "postmentum": [
+     "后颏向腹面明显鼓出，后段狭，中点以前逐渐放宽，前端最宽。"
+    ],
+    "pronotum": [
+     "前胸背板隆起部与后部大小相当，前缘中央略凹下。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "pseudocapritermes",
+  "latin": "Pseudocapritermes pseudolaetus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 386 号条目）"
+  },
+  "status": "ok",
+  "zh": "隆额伪扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-pseudolaetus/",
  "rank": "species",
  "subspecies": [],

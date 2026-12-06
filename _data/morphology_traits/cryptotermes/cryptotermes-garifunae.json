@@ -1,0 +1,75 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "复眼暗灰，占头顶至颊缘距离的 2/5，椭圆形，触角窝处边缘平直。",
+    "触角节式 2>3<4<5。"
+   ],
+   "color": [
+    "脱翅雄虫：头与背板浅黄褐。",
+    "足很浅的黄，与腹板同色。"
+   ],
+   "eyes": [
+    "单眼中等大、透明、接触复眼，卵形，背缘有一尖细的须状突。"
+   ],
+   "head": [
+    "复眼暗灰，占头顶至颊缘距离的 2/5，椭圆形，触角窝处边缘平直。",
+    "前胸背板宽大于长，明显窄于复眼处头宽；"
+   ],
+   "pronotum": [
+    "前胸背板宽大于长，明显窄于复眼处头宽；"
+   ],
+   "wings": [
+    "脱翅雄虫：头与背板浅黄褐。",
+    "前翅翅鳞上的山形纹略深于中胸背板。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "颊角小而钝，端部与触角窝前缘齐平。",
+    "触角 11 节，节式为 2>3=4<5。"
+   ],
+   "color": [
+    "背观呈红褐至暗铁锈褐的斑驳色，与角质皱褶厚度相应。",
+    "上颚与额同色。",
+    "前胸背板前缘黄褐，其余黄。"
+   ],
+   "head": [
+    "头侧观自颈缘透明渐变至额缘暗铁锈褐；",
+    "头壳背观立方形，两侧几乎平行，直至额缘向前突出；",
+    "头壳侧观背缘自额缘至后头呈弱「S」形。",
+    "额缘粗壮、隆起，中央缺刻与头顶中央凹相连；"
+   ],
+   "labrum": [
+    "上唇短，端部上翘。"
+   ],
+   "mandibles": [
+    "上颚与额同色。",
+    "上颚短、有棱角，弯约 120°，具细皱褶，齿系弱。",
+    "左上颚长 0.57 mm（检索表数值）。"
+   ],
+   "measurements": [
+    "左上颚长 0.57 mm（检索表数值）。"
+   ],
+   "pronotum": [
+    "前胸背板前缘黄褐，其余黄。",
+    "前胸背板前缘具弱而不规则的波状缺刻，前侧角近方形，侧缘与后缘连成均匀圆形轮廓。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "新世界 Cryptotermes 中，脱翅有翅成虫以本种、C. fatulus 与 C. undulans 最小，而本种色泽较另两种更浅黄。",
+  "兵蚁为新世界最小者之一，仅 C. fatulus 大小相近，但后者头壳无皱褶。",
+  "在 Scheffrahn & Křeček（1999）检索表中本种落在第 10 对，与 C. darlingtonae 相近，区别为：颊角钝、端部与触角窝前缘齐平（darlingtonae 颊角前伸、仅略退于额角之后），左上颚长 0.57 mm（darlingtonae 0.68—0.75 mm）。"
+ ],
+ "genus": "cryptotermes",
+ "latin": "Cryptotermes garifunae",
+ "source": {
+  "citation": "Scheffrahn R. H. 2018. A new Cryptotermes (Blattodea (Isoptera): Kalotermitidae) from Honduras and known distribution of New World Cryptotermes species. Florida Entomologist 101(4): 657–662.",
+  "id": "S0500",
+  "locator": "pp. 657—661（Plazi 处理页；原文表 2、表 3 的量度未随处理页给出）"
+ },
+ "status": "ok",
+ "zh": "加利福尼亚堆砂白蚁"
+}

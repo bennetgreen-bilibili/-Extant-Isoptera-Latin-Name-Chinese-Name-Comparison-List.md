@@ -1,0 +1,22 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "兵蚁头部橘黄，上颚红褐而基部稍淡，触角、胸部、腹部背板与足灰黄，体被稀疏毛。"
+   ],
+   "head": [
+    "兵蚁头部橘黄，上颚红褐而基部稍淡，触角、胸部、腹部背板与足灰黄，体被稀疏毛。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "neotermes",
+ "latin": "Neotermes dolichognathus",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 52 号条目）"
+ },
+ "status": "ok",
+ "zh": "长颚新白蚁"
+}

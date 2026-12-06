@@ -1,0 +1,36 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "measurements": [
+    "量度：体长 5 毫米（2 法分）；",
+    "翅展 24 毫米（12 法分）。"
+   ],
+   "wings": [
+    "翅展 24 毫米（12 法分）。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "属 Eutermes 类群，形态与色泽最近 T. opacus。",
+  "全身漆黑、有毛、具光泽，体几呈线状，腹面革黄色；",
+  "头几呈椭圆形、远长于宽，头顶压低，前部革黄色，与胸部等宽；",
+  "单眼紧贴复眼；",
+  "上颚端部黑色；",
+  "触角革黄色，略长于头，各节近等长；",
+  "前胸背板几为长的两倍宽，前缘凹、后缘凸、两侧略凸；",
+  "腹呈棒状，腹面黄色，略长且宽于胸部；",
+  "足革黄色，胫节深于腿节；",
+  "跗节第 4 节几为前面各节的两倍长；",
+  "翅褐色，长于体两倍余，翅脉褐色，缘室无横脉，亚前缘脉与中脉间有大量不明显的横脉，中脉分叉，亚中脉具 12 个分支。"
+ ],
+ "genus": "coptotermes",
+ "latin": "Coptotermes fumipennis",
+ "source": {
+  "citation": "Hagen H. A. 1858. Monographie der Termiten. Linnaea Entomologica 12.",
+  "id": "S0609",
+  "locator": "pp. 209–210 / Monographie-der-Termiten"
+ },
+ "status": "ok",
+ "zh": "烟翅乳白蚁"
+}

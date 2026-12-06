@@ -1,0 +1,46 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "eyes": [
+    "复眼与单眼中等大。"
+   ],
+   "pilosity": [
+    "前胸背板背视半圆形，具数百根刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板背视半圆形，具数百根刚毛。"
+   ]
+  },
+  "worker": {
+   "color": [
+    "活体白色，酒精中变红。"
+   ],
+   "head": [
+    "头壳密布许多小刚毛；"
+   ],
+   "legs": [
+    "前足基节具数根与跗距同大的刺；",
+    "前胫节略膨大。"
+   ],
+   "measurements": [
+    "大型，头宽约 1 mm。"
+   ],
+   "pilosity": [
+    "头壳密布许多小刚毛；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "工蚁在酒精中变红，前足基节（forecoxa）具若干与跗距等大的长而粗的刺——据此可与全部南美无兵蚁白蚁区别。"
+ ],
+ "genus": "rubeotermes",
+ "latin": "Rubeotermes jheringi",
+ "source": {
+  "citation": "Bourguignon T.; Roisin Y. 2016. Towards a revision of the Neotropical soldierless termites (Isoptera: Termitidae): redescription of the genus Grigiotermes Mathews and description of five new genera. Zoological Journal of the Linnean Society 176(1): 15–35. doi 10.1111/zoj.12305",
+  "id": "S0054",
+  "locator": "Rubeotermes Bourguignon & Roisin, gen. nov. (genus treatment, pp. 27–30)"
+ },
+ "status": "ok",
+ "zh": "耶林变红白蚁"
+}

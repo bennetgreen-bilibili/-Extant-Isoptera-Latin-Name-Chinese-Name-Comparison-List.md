@@ -1,0 +1,40 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角11—12节（1>2<3=4）。"
+   ],
+   "legs": [
+    "后胫节通常短于头最大宽。"
+   ],
+   "mandibles": [
+    "上颚端部短而很窄。"
+   ],
+   "pilosity": [
+    "前胸背板前叶边缘具少数较长刚毛（0.10 mm）。"
+   ],
+   "pronotum": [
+    "前胸背板前叶边缘具少数较长刚毛（0.10 mm）。"
+   ]
+  },
+  "worker": {
+   "mandibles": [
+    "上颚磨板具约七条脊，磨板无背凹；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁与工蚁均与 P. mesoamericanus 相似，仅下列特征不同。",
+  "兵蚁头连象鼻长 1.28—1.46 mm，最大头宽 0.66—0.78 mm，前胸背板宽 0.34—0.44 mm，后胫节长 0.58—0.76 mm。"
+ ],
+ "genus": "parvitermes",
+ "latin": "Parvitermes yucatanus",
+ "source": {
+  "citation": "Scheffrahn R. H. 2016. Parvitermes (Isoptera, Termitidae, Nasutitermitinae) in Central America: Two new termite species and reassignment of Nasutitermes mexicanus. 10.3897/zookeys.617.10040",
+  "id": "S0106",
+  "locator": "条目（Parvitermes-(Isoptera,-Termitidae,-Nasutitermitinae)-in-Central-America-Two-new-）"
+ },
+ "status": "ok",
+ "zh": "尤卡坦微白蚁"
+}

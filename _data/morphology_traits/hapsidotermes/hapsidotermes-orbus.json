@@ -1,0 +1,58 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节；"
+   ],
+   "eyes": [
+    "复眼小，不显著突出。",
+    "单眼宽卵形（长 0.10 mm），距复眼约其短径。",
+    "囟线状，无次裂，约与单眼等长。"
+   ],
+   "fontanelle": [
+    "囟线状，无次裂，约与单眼等长。"
+   ],
+   "mandibles": [
+    "上颚同 M. kalgoorliensis（原书组合）。"
+   ],
+   "measurements": [
+    "后唇基长稍小于宽之半（0.18 mm × 0.47 mm）。",
+    "量度：连翅长 10.00 mm，不连翅长 5.00—5.25 mm，头长（至上唇端）1.00—1.17 mm，头长（至额唇基缝）0.62—0.65 mm，头宽 0.91—0.99 mm，复眼最大直径 0.25 mm，单眼长 0.10 mm，前胸背板长 0.58 mm、宽 0.82—0.88 mm，前翅长 8.40—8.60 mm、宽 2.16—2.20 mm。"
+   ],
+   "pronotum": [
+    "前胸背板窄于头，前缘凹，后缘微波状。"
+   ],
+   "wings": [
+    "前翅残柄稍大于后翅残柄。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "head": [
+    "与北方小脊突白蚁最近缘，头形相近，但上唇小而窄、前侧角弱；"
+   ],
+   "labrum": [
+    "与北方小脊突白蚁最近缘，头形相近，但上唇小而窄、前侧角弱；"
+   ],
+   "measurements": [
+    "量度：头长（至额瘤端）1.90 mm，头宽 1.24 mm，前胸背板长 0.33 mm、宽 0.84 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫粗看与 M. sunteri（原书组合）相似，但背面稍暗、腹面明显较暗，复眼通常较小，前胸背板小得多且形状不同。",
+  "兵蚁与北方小脊突白蚁（Lophotermes septentrionalis）最近缘，主要区别为上唇小而窄、前侧角不发达。"
+ ],
+ "genus": "hapsidotermes",
+ "latin": "Hapsidotermes orbus",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Mirotermes (Mirotermes) orbus Hill（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "孤儿络白蚁"
+}

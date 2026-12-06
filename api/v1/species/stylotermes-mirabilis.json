@@ -27,6 +27,49 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes mirabilis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四节。"
+    ],
+    "fontanelle": [
+     "囟呈小圆点状，略微隆起。"
+    ],
+    "head": [
+     "头褐黄，前胸背板暗黄。",
+     "头部生短毛，以前部略密。",
+     "头壳长方形，两侧缘平行，后缘宽圆。"
+    ],
+    "labrum": [
+     "上唇为宽舌形，最宽处在中点之前，宽度大于长度。"
+    ],
+    "mandibles": [
+     "上颚粗壮而直，颚端稍弯，颚基的峰状隆起不显。"
+    ],
+    "pilosity": [
+     "前胸背板肾形，宽度约为中长的两倍，前缘以宽V形深凹，两侧缘与后缘连成宽阔的弧形，后缘中央微凹，中区生毛约十根。"
+    ],
+    "postmentum": [
+     "后颏的腰区狭长，后颏长度约为其宽度的二点八至二点九倍，约为腰区最狭处的七点四七至七点五八倍。"
+    ],
+    "pronotum": [
+     "头褐黄，前胸背板暗黄。",
+     "前胸背板肾形，宽度约为中长的两倍，前缘以宽V形深凹，两侧缘与后缘连成宽阔的弧形，后缘中央微凹，中区生毛约十根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes mirabilis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 239 号条目）"
+  },
+  "status": "ok",
+  "zh": "颏奇杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-mirabilis/",
  "rank": "species",
  "subspecies": [],

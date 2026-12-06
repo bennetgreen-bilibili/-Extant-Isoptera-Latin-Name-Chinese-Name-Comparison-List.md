@@ -1,0 +1,54 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角细，第 3 节仅略长于第 2 节；",
+    "触角远长于 C. flaveolus；"
+   ],
+   "color": [
+    "头淡黄褐，象鼻比体其余部分更褐；",
+    "腹背较暗褐，腹面与足淡。",
+    "头色较 C. toussainti 淡、较 C. flaveolus 深；"
+   ],
+   "head": [
+    "头淡黄褐，象鼻比体其余部分更褐；",
+    "头梨形，头顶不如常例圆，中部以下微收缩；",
+    "头色较 C. toussainti 淡、较 C. flaveolus 深；"
+   ],
+   "measurements": [
+    "体长 3.2 mm，头长 1.4 mm。"
+   ],
+   "pilosity": [
+    "各部位被细毛，毛多极短而少数较长；",
+    "足与体被细毛。"
+   ],
+   "pronotum": [
+    "前胸背板前部带褐；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头淡黄褐，象鼻比体其余部分更褐；",
+  "前胸背板前部带褐；",
+  "腹背较暗褐；",
+  "腹面与足淡。",
+  "头梨形，头顶不如常例那样圆，中部以下微收缩；",
+  "象鼻长而细，各部位被细毛，毛大多极短而少数较长；",
+  "触角细，第 3 节仅略长于第 2 节；",
+  "足与体被细毛。",
+  "体长 3.2 mm，头长 1.4 mm。",
+  "因头微收缩而与 C. toussainti、C. flaveolus 相近，但象鼻远较二者长而细；",
+  "头色比 C. toussainti 淡、比 C. flaveolus 深；",
+  "头毛比 C. toussainti 更细，触角远长于 C. flaveolus；"
+ ],
+ "genus": "caribitermes",
+ "latin": "Caribitermes discolor",
+ "source": {
+  "citation": "Banks, N. 1919. Antillean Isoptera. https://www.biodiversitylibrary.org/item/95203",
+  "id": "S0704",
+  "locator": "p. 489 / 文库 Antillean-Isoptera/full.txt"
+ },
+ "status": "ok",
+ "zh": "异色加勒比白蚁"
+}

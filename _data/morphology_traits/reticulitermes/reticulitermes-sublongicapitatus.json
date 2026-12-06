@@ -1,0 +1,37 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "上颚强壮，末端弯曲厉害，触角十四至十五节。"
+   ],
+   "color": [
+    "兵蚁头部黄褐色，头壳特别长，两侧边接近平行。"
+   ],
+   "head": [
+    "兵蚁头部黄褐色，头壳特别长，两侧边接近平行。"
+   ],
+   "labrum": [
+    "上唇矛形，唇端钝圆，生有两根端毛。"
+   ],
+   "mandibles": [
+    "上颚强壮，末端弯曲厉害，触角十四至十五节。"
+   ],
+   "pilosity": [
+    "前胸背板前缘中央的凹入较深，后缘接近平直，中区约有长刚毛八根。"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央的凹入较深，后缘接近平直，中区约有长刚毛八根。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "reticulitermes",
+ "latin": "Reticulitermes sublongicapitatus",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 209 号条目）"
+ },
+ "status": "ok",
+ "zh": "似长头散白蚁"
+}

@@ -27,6 +27,58 @@
  },
  "isTypeSpecies": true,
  "latin": "Proneotermes perezi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角第三节大于第二节与第四节且已骨化。",
+     "触角节数 12±0.9（11—14）。"
+    ],
+    "color": [
+     "额面深色几近黑色，向头顶渐变为铁锈橙至橙黄。",
+     "眼点无色素。"
+    ],
+    "head": [
+     "前胸背板宽几与头宽相等。",
+     "头长至额角 2.23±0.09（2.10—2.35）；",
+     "头宽最大 1.52±0.09（1.30—1.65）；",
+     "头高不含后颏 1.24±0.08（1.10—1.40）；"
+    ],
+    "legs": [
+     "腿节粗、短而壮。",
+     "胫节距式 3:3:3。"
+    ],
+    "mandibles": [
+     "上颚向上弯，齿系强，左上颚大于右上颚；",
+     "左上颚长（颚端至腹关节）1.28±0.08（1.15—1.40）；"
+    ],
+    "measurements": [
+     "量度（10 头，单位 mm，均值±标准差，范围）：头长至上颚端 3.36±0.23（3.05—3.80）；",
+     "头长至额角 2.23±0.09（2.10—2.35）；",
+     "头宽最大 1.52±0.09（1.30—1.65）；"
+    ],
+    "postmentum": [
+     "头高不含后颏 1.24±0.08（1.10—1.40）；"
+    ],
+    "pronotum": [
+     "前胸背板宽几与头宽相等。",
+     "前胸背板最大宽 1.46±0.13（1.20—1.55）；",
+     "前胸背板最大长 0.90±0.08（0.80—1.00）；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "proneotermes",
+  "latin": "Proneotermes perezi",
+  "source": {
+   "citation": "Casalla R., Scheffrahn R. H. & Korb J. 2016. Proneotermes macondianus, a new drywood termite from Colombia and expanded distribution of Proneotermes in the Neotropics (Isoptera, Kalotermitidae). ZooKeys 623: 43–60.",
+   "id": "S0348",
+   "locator": "pp. 55—56（兵蚁重描述与表 7 量度）"
+  },
+  "status": "ok",
+  "zh": "佩雷斯前新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/proneotermes-perezi/",
  "rank": "species",
  "subspecies": [],

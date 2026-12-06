@@ -1,0 +1,36 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "头壳浅橙黄色。"
+   ],
+   "head": [
+    "头壳浅橙黄色。"
+   ],
+   "mandibles": [
+    "上颚长 0.75 mm；"
+   ],
+   "measurements": [
+    "头长（含上颚）2.06 mm；",
+    "头长（不含上颚）1.54 mm；",
+    "上颚长 0.75 mm；",
+    "头宽 0.78 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头壳浅橙黄色。",
+  "头长（含上颚）2.06 mm、头长（不含上颚）1.54 mm、上颚长 0.75 mm、头宽 0.78 mm。",
+  "与 Microcerotermes zuluensis 最近。"
+ ],
+ "genus": "microcerotermes",
+ "latin": "Microcerotermes elegans",
+ "source": {
+  "citation": "Roonwal M. L. and Chhotani O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. https://archive.org/details/dli.zoological.fi.026",
+  "id": "S0561",
+  "locator": "pp. 54–55"
+ },
+ "status": "ok",
+ "zh": "苗条锯白蚁"
+}

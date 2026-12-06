@@ -31,6 +31,64 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes magnocellus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，第三节小于第四节，第四节小于第二节。",
+     "触角长 1.05 mm；"
+    ],
+    "color": [
+     "头黄色，密被短毛；",
+     "上颚深红褐色，基部黄色。"
+    ],
+    "head": [
+     "头黄色，密被短毛；"
+    ],
+    "labrum": [
+     "上唇长，明显超过上颚长度之半。"
+    ],
+    "legs": [
+     "前足胫节膨大。",
+     "后胫节长 0.58 mm；"
+    ],
+    "mandibles": [
+     "上唇长，明显超过上颚长度之半。",
+     "左上颚长 0.56 mm。"
+    ],
+    "measurements": [
+     "头长 1.22–1.27 mm；",
+     "头宽 0.64–0.73 mm；",
+     "触角长 1.05 mm；",
+     "前胸背板长 0.33 mm、宽 0.47–0.50 mm；",
+     "后胫节长 0.58 mm；",
+     "左上颚长 0.56 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前缘深凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫单眼较大，距复眼仅其直径的六分之一；",
+   "M. lounsburyi 较小而近缘；",
+   "M. vadschaggae 单眼较小；",
+   "M. thoracalis 单眼较小，前胸背板后部两侧较直。",
+   "兵蚁与 M. subhyalinus 的变种 depauperata 略近，但后者触角十二节；",
+   "M. subhyalinus 的头比例上较短；",
+   "M. pusillus 触角十二节。"
+  ],
+  "genus": "microtermes",
+  "latin": "Microtermes magnocellus",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "大单眼小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-magnocellus/",
  "rank": "species",
  "subspecies": [],

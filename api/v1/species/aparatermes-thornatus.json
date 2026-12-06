@@ -71,6 +71,25 @@
  },
  "isTypeSpecies": false,
  "latin": "Aparatermes thornatus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "worker": {}
+  },
+  "diagnosis": [
+   "新热带无兵蚁类（Apicotermitinae）中的一枝，以工蚁肠瓣的组合特征界定：垫间角质无鳞片、肠瓣座（EVS）三叶——2023 年工蚁检索表第 14 对即以此组合直接检向本属。",
+   "肠瓣（EVA）武装为分布于各垫中央部的小刺或尖鳞，垫的后部无鳞片。"
+  ],
+  "genus": "aparatermes",
+  "latin": "Aparatermes thornatus",
+  "source": {
+   "citation": "Carrijo T. F.; Castro D.; Wang M.; Constantini J. P.; Bourguignon T.; Cancello E. M.; Scheffrahn R. H. 2023. Diminishing the taxonomic gap in the neotropical soldierless termites: descriptions of four new genera and a new Anoplotermes species (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1167: 317-352. https://doi.org/10.3897/zookeys.1167.100001",
+   "id": "S0027",
+   "locator": "Key to neotropical Apicotermitinae genera based on the worker caste, couplet 14 (Aparatermes 分支)；Key to neotropical Apicotermitinae genera based on the worker caste, couplet 12；Comparison and remarks (Mangolditermes)"
+  },
+  "status": "ok",
+  "zh": "刺棘弯肠白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/aparatermes-thornatus/",
  "rank": "species",
  "subspecies": [],

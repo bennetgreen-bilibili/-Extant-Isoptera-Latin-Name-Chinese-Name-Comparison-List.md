@@ -31,6 +31,37 @@
  },
  "isTypeSpecies": false,
  "latin": "Ereymatermes panamensis",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头壳卵形，触角基后方略有收缩；",
+     "触角 12 节；"
+    ],
+    "head": [
+     "头壳卵形，触角基后方略有收缩；"
+    ],
+    "legs": [
+     "胫节距 2:2:2。"
+    ]
+   },
+   "worker": {}
+  },
+  "diagnosis": [
+   "新热带区特有的 nasute 属。",
+   "据后出文献，本属是一个界定较为清楚的属，其属义可由兵蚁、工蚁与有翅成虫三个品级共同识别。"
+  ],
+  "genus": "ereymatermes",
+  "latin": "Ereymatermes panamensis",
+  "source": {
+   "citation": "Cancello, E. M. & Cuezzo, C. 2007. A new species of Ereymatermes Constantino (Isoptera, Termitidae, Nasutitermitinae) from the northeastern Atlantic Forest, Brazil. Papéis Avulsos de Zoologia 47(23): 283–288.",
+   "id": "S0098",
+   "locator": "p. 283（摘要）；p. 284（属级界定、兵蚁）；p. 285（工蚁）"
+  },
+  "status": "ok",
+  "zh": "巴拿马无名白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ereymatermes-panamensis/",
  "rank": "species",
  "subspecies": [],

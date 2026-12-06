@@ -31,6 +31,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Anoplotermes fumosus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "Snyder 复核模式标本（雌，M.C.Z. 模式号 218，产墨西哥 Vera Cruz）所记：体较 ater 大，暗褐色，上颚较长；",
+     "后唇基较头部色浅，突出、外突，宽为长之两倍，分两叶，较 ater 更明显；"
+    ],
+    "eyes": [
+     "单眼与眼的距离约等于其直径；",
+     "囟为头盖缝基部、单眼后方中央的不显斑点，位置较 ater 更靠前；"
+    ],
+    "fontanelle": [
+     "囟为头盖缝基部、单眼后方中央的不显斑点，位置较 ater 更靠前；"
+    ],
+    "head": [
+     "后唇基较头部色浅，突出、外突，宽为长之两倍，分两叶，较 ater 更明显；"
+    ],
+    "labrum": [
+     "上颚略伸过上唇之外；"
+    ],
+    "mandibles": [
+     "上颚略伸过上唇之外；",
+     "左上颚长 0.6—0.7 mm。"
+    ],
+    "measurements": [
+     "左上颚长 0.6—0.7 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "单眼与眼的距离略小于单眼直径，后唇基宽为长之两倍（检索表第 5 项）；",
+   "体较 ater 大、上颚较长，后唇基比 ater 更突出，上颚略伸过上唇。"
+  ],
+  "genus": "anoplotermes",
+  "latin": "Anoplotermes fumosus",
+  "source": {
+   "citation": "Snyder, T. E. 1924. Descriptions of new species and hitherto unknown castes of termites from America and Hawaii. Proceedings of the United States National Museum 64 (6): 43 pp.",
+   "id": "S0560",
+   "locator": "pp. 36—37（A. fumosus, female, type No. 218, M.C.Z.）"
+  },
+  "status": "ok",
+  "zh": "烟色解甲白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-fumosus/",
  "rank": "species",
  "subspecies": [],

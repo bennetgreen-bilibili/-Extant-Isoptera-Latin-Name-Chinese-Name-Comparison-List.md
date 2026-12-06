@@ -31,6 +31,80 @@
  },
  "isTypeSpecies": false,
  "latin": "Procapritermes zhangfengensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十四至十五节。"
+    ],
+    "eyes": [
+     "复眼椭圆形，单眼卵形，与复眼分开；"
+    ],
+    "fontanelle": [
+     "囟通常长而窄，作裂缝状；"
+    ],
+    "head": [
+     "头宽卵形，前端稍狭，密被长短毛；"
+    ],
+    "mandibles": [
+     "左上颚齿端较短，稍大于或几等于第一缘齿，第一缘齿大于第二缘齿；",
+     "右上颚第一缘齿的后缘较长。"
+    ],
+    "measurements": [
+     "头宽卵形，前端稍狭，密被长短毛；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角十四节，第二、三节等长，第四节最短；"
+    ],
+    "color": [
+     "头棕黄，上颚棕褐，触角、胸与足淡黄，上唇白色，腹部乳白；"
+    ],
+    "fontanelle": [
+     "额峰微隆起，自囟至后唇基明显凹陷，侧面观呈一凹槽。"
+    ],
+    "head": [
+     "头壳长方形，长大于宽，两侧中部微突，侧面观较厚；",
+     "头中缝线明显，近于头壳长度的四分之一；"
+    ],
+    "labrum": [
+     "上唇端部与中部分别有长刚毛四根和短毛三至四根；",
+     "上唇前部收缩，前缘凹入，两侧角成长尖状突出。"
+    ],
+    "legs": [
+     "足端距二比二比二，跗节四节。"
+    ],
+    "mandibles": [
+     "左上颚稍扭曲，顶端向右弯成钩；",
+     "右上颚细长，作杆状，中部之前向下弯。"
+    ],
+    "pilosity": [
+     "上唇端部与中部分别有长刚毛四根和短毛三至四根；"
+    ],
+    "postmentum": [
+     "后颏前端有四根长毛。",
+     "后颏前部最宽，两侧中点之后收狭。"
+    ],
+    "pronotum": [
+     "前胸背板周缘长毛较多；",
+     "前胸背板呈马鞍形，前缘上翘，后缘中部稍下倾，前后缘中央均不显凹缺。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书将该种置于马扭白蚁属 Malaysiocapritermes，现归入前扭白蚁属 Procapritermes。"
+  ],
+  "genus": "procapritermes",
+  "latin": "Procapritermes zhangfengensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 355 号条目）"
+  },
+  "status": "ok",
+  "zh": "章凤前扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-zhangfengensis/",
  "rank": "species",
  "subspecies": [],

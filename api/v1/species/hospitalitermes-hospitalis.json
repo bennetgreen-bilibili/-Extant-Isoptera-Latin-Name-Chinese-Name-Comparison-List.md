@@ -31,6 +31,103 @@
  },
  "isTypeSpecies": true,
  "latin": "Hospitalitermes hospitalis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节长于第 2 节或第 4 节。"
+    ],
+    "color": [
+     "栗褐色，腹部腹板除两侧外为深褐（umbrinous），胫节与触角深褐。",
+     "翅长 14 mm，深褐；",
+     "亚前缘脉粗且深褐，其后缘有一黄色斑；"
+    ],
+    "eyes": [
+     "单眼与复眼相距不足一个直径。",
+     "囟孔小于一个单眼。"
+    ],
+    "fontanelle": [
+     "囟孔小于一个单眼。"
+    ],
+    "labrum": [
+     "上唇基（epistoma）微凸而突出。"
+    ],
+    "legs": [
+     "后足远超过腹部。"
+    ],
+    "measurements": [
+     "雄虫体长 9 mm；"
+    ],
+    "pronotum": [
+     "前胸背板长过其宽之半，前缘直，前侧角下压而圆，后侧缘直。"
+    ],
+    "wings": [
+     "前翅芽略大于后翅芽。",
+     "翅长 14 mm，深褐；",
+     "中脉近于亚中脉并与之平行，向端部渐淡，在翅端三分之一处消失；",
+     "亚中脉具 14 支，达翅端但极淡。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角长 3.5 mm，14 节，第 3 节长为第 2 节的三倍，其余各节向端部渐短。"
+    ],
+    "color": [
+     "头与胸部深栗褐色，腹部淡黄白（isabelline）。"
+    ],
+    "head": [
+     "象鼻细，其前面与头前面连成明显的弧线。"
+    ],
+    "legs": [
+     "后足股节超出腹部不多。"
+    ],
+    "measurements": [
+     "体长 4 mm。",
+     "头宽 1 mm。",
+     "触角长 3.5 mm，14 节，第 3 节长为第 2 节的三倍，其余各节向端部渐短。"
+    ],
+    "postmentum": [
+     "后颏长不及宽。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶隆起不多。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 16 节。"
+    ],
+    "color": [
+     "深褐，头黑色。"
+    ],
+    "legs": [
+     "后足股节达第 8 腹节。"
+    ],
+    "measurements": [
+     "体长 4 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "蚁后腹部长达 20 mm；",
+   "次生几丁化强而界限分明；",
+   "腹部侧膜具微小色素点与毛。",
+   "巢一般筑于 T. comis 巢的中央，入口大，位于巢的上部。",
+   "分布：婆罗洲（砂拉越）、马来半岛（新加坡）。",
+   "模式标本编号 No. 304。",
+   "图中形态见 Pl. 25. figs. 83–86。"
+  ],
+  "genus": "hospitalitermes",
+  "latin": "Hospitalitermes hospitalis",
+  "source": {
+   "citation": "Haviland G. D. 1898. Observations on Termites; with Descriptions of new Species. Journal of the Linnean Society of London, Zoology 26: 308–440. https://doi.org/10.1111/j.1096-3642.1898.tb00405.x",
+   "id": "S0555",
+   "locator": "pp. 437–438"
+  },
+  "status": "ok",
+  "zh": "寄宿须白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-hospitalis/",
  "rank": "species",
  "subspecies": [

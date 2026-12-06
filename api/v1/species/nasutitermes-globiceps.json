@@ -31,6 +31,69 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes globiceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "背板褐色，腹板铁锈黄至铁锈褐。"
+    ],
+    "head": [
+     "头壳沥青褐，鼻端较淡；"
+    ],
+    "measurements": [
+     "量度（10 头）：头长 1.85—1.95 mm（多数 1.90—1.95 mm）；",
+     "头宽 1.39—1.64 mm。"
+    ],
+    "pilosity": [
+     "头仅在鼻基有刚毛；",
+     "腹部背板较密被短硬毛，带或不带后缘刚毛列；",
+     "腹板毛较长，并具后缘刚毛列。"
+    ],
+    "pronotum": [
+     "前胸背板鞍状相当强，前缘几不凹入。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头褐色，头壳缝、额痕、横带前缘、颊、后尘一、觖角与口器黄色；",
+     "腹部背板褐色，腹板白黄色。"
+    ],
+    "head": [
+     "头褐色，头壳缝、额痕、横带前缘、颊、后尘一、觖角与口器黄色；",
+     "头宽卵形（近四角圆钝）；",
+     "头壳缝极明显；"
+    ],
+    "measurements": [
+     "头宽卵形（近四角圆钝）；",
+     "量度：体长 6—6.5 mm；",
+     "头宽约 1.46 mm（头长数字 OCR 模糊，未录）。"
+    ],
+    "pilosity": [
+     "头被毛较密，毛相对短；",
+     "腹部背板被毛较密但无后缘刚毛列，腹板具刚毛列。"
+    ],
+    "pronotum": [
+     "前胸背板鞍状不强，前缘极弱波状。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头大而厚，从上面观为正圆形，鼻相对短而粗、锥状；",
+   "额轮廓几为直线，仅在鼻基有一弱隆起；",
+   "与委内瑞拉的 E. Meinerti 最近，但体型显著较大、鼻更粗更短；",
+   "有翅成虫未知。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes globiceps",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+   "id": "S0607",
+   "locator": "pp. 253–254"
+  },
+  "status": "ok",
+  "zh": "球头象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-globiceps/",
  "rank": "species",
  "subspecies": [],

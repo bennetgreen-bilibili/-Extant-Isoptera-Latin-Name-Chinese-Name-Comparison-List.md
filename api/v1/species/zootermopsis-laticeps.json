@@ -27,6 +27,58 @@
  },
  "isTypeSpecies": false,
  "latin": "Zootermopsis laticeps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "复眼远比狭颈动白蚁为大，其前缘伸达触角窝。"
+    ],
+    "eyes": [
+     "复眼远比狭颈动白蚁为大，其前缘伸达触角窝。"
+    ],
+    "wings": [
+     "翅的前缘带远比狭颈动白蚁色淡，但翅脉构造与后者相似。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角约 22 节。"
+    ],
+    "color": [
+     "体亮红褐色，前部最深；",
+     "前胸背板红黄色；",
+     "腹部与足淡黄色，触角黄褐色。"
+    ],
+    "head": [
+     "整体与狭颈动白蚁（angusticollis）相似，但头宽得多，尤以后部为甚；"
+    ],
+    "mandibles": [
+     "上颚黑而发亮；"
+    ],
+    "measurements": [
+     "整体与狭颈动白蚁（angusticollis）相似，但头宽得多，尤以后部为甚；"
+    ],
+    "pronotum": [
+     "前胸背板红黄色；",
+     "头部后方宽度为前胸背板的两倍，前胸背板本身并不更宽；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "模式产地美国亚利桑那州 Florence 与 Douglas，8 月由 Snow 与 Biederman 采得数头。",
+   "原文以 Termopsis 属名发表，现归 Zootermopsis。"
+  ],
+  "genus": "zootermopsis",
+  "latin": "Zootermopsis laticeps",
+  "source": {
+   "citation": "Banks, N.; 1906. Two new Termites. Entomological News 17(9): 336-337.",
+   "id": "S0608",
+   "locator": "p. 337"
+  },
+  "status": "ok",
+  "zh": "宽头动白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/zootermopsis-laticeps/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,32 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "labrum": [
+    "上唇前侧角微小、细、基部窄；"
+   ],
+   "pilosity": [
+    "头被毛中等，额面前倾明显；"
+   ],
+   "pronotum": [
+    "前胸背板前叶微凸、具弱缺刻；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "东方区检索表第 9–10 对：头中等被毛、额面前倾 → 上唇前侧角微小细弱、基部窄，前胸背板前叶微凸、具弱缺刻，触角 14 节。",
+  "与 Rinacapritermes 以上唇前侧角长而粗壮、基部宽，前胸背板前叶强凸而无缺刻，触角 15 节区分。"
+ ],
+ "genus": "indocapritermes",
+ "latin": "Indocapritermes aruni",
+ "source": {
+  "citation": "Amina P. P.; Poovoli A.; Rajmohana K.; Dinesh K. P.; Asha G. 2022. Integrative taxonomic studies on Rinacapritermes Amina & Rajmohana, n. gen. (Blattodea: Isoptera: Termitidae) with two new species from India. Zoosystema 44 (3): 109-124. doi 10.5252/zoosystema2022v44a3",
+  "id": "S0029",
+  "locator": "Key to the soldiers of genera under Pericapritermes-group found in the Oriental region, couplet 9；Key to the soldiers of genera under Pericapritermes-group found in the Oriental region, couplet 10 (Indocapritermes 分支)；Key to the soldiers of genera under Pericapritermes-group found in the Oriental region, couplet 3（本属落在该分支）"
+ },
+ "status": "ok",
+ "zh": "阿伦印扭白蚁"
+}

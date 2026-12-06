@@ -1,0 +1,27 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 11 节；"
+   ],
+   "head": [
+    "与 Sinqasapatermes 的差别在于刚毛式与兵蚁头壳形状。"
+   ],
+   "pilosity": [
+    "与 Sinqasapatermes 的差别在于刚毛式与兵蚁头壳形状。"
+   ]
+  },
+  "worker": {}
+ },
+ "diagnosis": [],
+ "genus": "paraconvexitermes",
+ "latin": "Paraconvexitermes junceus",
+ "source": {
+  "citation": "Cuezzo, C. & Nickle, D. A. 2011. A new genus and species of termites (Isoptera, Termitidae, Nasutitermitinae) from the rainforest of northern Peru. ZooKeys 159: 1–9.",
+  "id": "S0057",
+  "locator": "兵蚁、工蚁比较段"
+ },
+ "status": "ok",
+ "zh": "细长近凸白蚁"
+}

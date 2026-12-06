@@ -31,6 +31,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Lophotermes brevicephalus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "measurements": [
+     "原文仅描述雄虫（1 头脱翅雄虫），未附形态记述，仅有量度：去翅体长 4.82 mm、头长（至上唇端）1.01 mm、头长（至唇基额缝）0.59 mm、含复眼头宽 0.92 mm、复眼最大直径 0.27 mm、单眼最大长 0.12 mm、前胸背板长 0.52 mm、前胸背板宽 0.81 mm。"
+    ]
+   },
+   "soldier": {
+    "measurements": [
+     "兵蚁（8 头、1 个群体）量度：头长（至额突端）1.50–1.65 mm、头长（至颊前侧角）1.36–1.45 mm、头深（含后颏）0.75–0.83 mm、头深（不含后颏）0.96–1.01 mm、头最大宽 1.04–1.09 mm、前胸背板宽 0.55–0.60 mm、左上颚长 1.85–1.96 mm、后颏最小宽 0.23–0.25 mm、两侧瘤端间距 0.81–0.91 mm。"
+    ]
+   },
+   "worker": {
+    "measurements": [
+     "量度：工蚁头宽 0.802–0.845 mm（10 头、1 个群体）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与钩状小脊突白蚁（L. aduncus）及 L. pectinatus 近缘：兵蚁上颚较长，后颏明显向下突出，可与前者区别；",
+   "体型较小、头较短，可与后者区别。",
+   "侧瘤十分发达、呈角状，额突刚毛稀疏。"
+  ],
+  "genus": "lophotermes",
+  "latin": "Lophotermes brevicephalus",
+  "source": {
+   "citation": "Bourguignon T.; Leponce M.; Roisin Y. 2008. Revision of the Termitinae with snapping soldiers (Isoptera: Termitidae) from New Guinea. Zootaxa 1769: 1–34.",
+   "id": "S0329",
+   "locator": "p. 12–13（描述、鉴别要点）；TABLE 8（有翅雄虫量度）、TABLE 9（兵蚁量度）；TABLE 18（工蚁头宽，p. 26）"
+  },
+  "status": "ok",
+  "zh": "短头小脊突白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/lophotermes-brevicephalus/",
  "rank": "species",
  "subspecies": [],

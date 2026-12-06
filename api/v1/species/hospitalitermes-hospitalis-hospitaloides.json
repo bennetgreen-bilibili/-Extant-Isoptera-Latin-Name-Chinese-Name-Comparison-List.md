@@ -25,6 +25,36 @@
   }
  },
  "latin": "Hospitalitermes hospitalis hospitaloides",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "measurements": [
+     "量度：体长约 4 mm；",
+     "头长（含鼻）1.86 mm；",
+     "头宽 1.18 mm；",
+     "前胸背板宽 0.65 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.65 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁与主型 Hospitalitermes hospitalis 极相似：鼻略长，腹部背面远较腹面深暗。",
+   "工蚁与主型无区别。",
+   "有翅成虫未知。"
+  ],
+  "genus": "hospitalitermes",
+  "latin": "Hospitalitermes hospitalis hospitaloides",
+  "source": {
+   "citation": "Holmgren N. 1913. Termitenstudien 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskaps-Akademiens Handlingar 50(2): 1—276.",
+   "id": "S0089",
+   "locator": "p. 213 (E. hospitalis f. hospitaloides)"
+  },
+  "status": "ok",
+  "zh": "似寄宿亚种"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-hospitalis-hospitaloides/",
  "parent": {
   "latin": "Hospitalitermes hospitalis",

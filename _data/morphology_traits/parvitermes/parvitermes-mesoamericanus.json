@@ -1,0 +1,73 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "头壳在触角窝后几乎不收缢，中部最宽。",
+    "触角12节（1>2<3=4）。"
+   ],
+   "color": [
+    "头壳与前胸背板淡橙褐色，象鼻色较深。"
+   ],
+   "head": [
+    "背观头壳（不含象鼻）卵形；",
+    "象鼻长约与其余头壳的2/3相等；",
+    "头壳在触角窝后几乎不收缢，中部最宽。",
+    "侧观头顶几成一平面；",
+    "头顶与头壳腹缘向前收敛。",
+    "侧观象鼻锥形，直接在头顶平面之下方向前突出。"
+   ],
+   "legs": [
+    "后胫节长约等于或短于头最大宽。"
+   ],
+   "mandibles": [
+    "上颚端部短而很窄。"
+   ],
+   "measurements": [
+    "各背板具3—4根长（0.13 mm）刚毛及数十根显微（0.05 mm）刚毛。"
+   ],
+   "pilosity": [
+    "头具许多小刚毛、一些中等刚毛及少数较长刚毛；",
+    "象鼻上刚毛小而多。",
+    "前胸背板具散布的显微刚毛（0.05 mm）；",
+    "各背板具3—4根长（0.13 mm）刚毛及数十根显微（0.05 mm）刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板具散布的显微刚毛（0.05 mm）；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "体、触角与足透明。",
+    "触角12—13节。"
+   ],
+   "color": [
+    "头壳很淡的黄色，具两处略深的黄橙色背侧斑；",
+    "前胸背板很淡的黄色；"
+   ],
+   "head": [
+    "头壳具散布的短、中等及少数较长刚毛。"
+   ],
+   "mandibles": [
+    "上颚磨板具约八条脊，磨板有浅背凹；"
+   ],
+   "pilosity": [
+    "头壳具散布的短、中等及少数较长刚毛。",
+    "腹部具许多短刚毛与较长刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板很淡的黄色；"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "parvitermes",
+ "latin": "Parvitermes mesoamericanus",
+ "source": {
+  "citation": "Scheffrahn R. H. 2016. Parvitermes (Isoptera, Termitidae, Nasutitermitinae) in Central America: Two new termite species and reassignment of Nasutitermes mexicanus. 10.3897/zookeys.617.10040",
+  "id": "S0106",
+  "locator": "条目（Parvitermes-(Isoptera,-Termitidae,-Nasutitermitinae)-in-Central-America-Two-new-）"
+ },
+ "status": "ok",
+ "zh": "中美洲微白蚁"
+}

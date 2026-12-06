@@ -31,6 +31,77 @@
  },
  "isTypeSpecies": false,
  "latin": "Atlantitermes snyderi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角色较深，14 节，第 2 节略大于第 3 节，第 3 节约等于第 4 节。"
+    ],
+    "color": [
+     "头深褐、卵形；",
+     "触角色较深，14 节，第 2 节略大于第 3 节，第 3 节约等于第 4 节。",
+     "翅深烟色，中脉与肘脉之间有一浅色条纹。"
+    ],
+    "eyes": [
+     "复眼相当大而突出，靠近头下缘。",
+     "单眼比例上相当大，与复眼的距离小于其直径的三分之一。"
+    ],
+    "head": [
+     "头深褐、卵形；"
+    ],
+    "pilosity": [
+     "被毛与少数刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板几与头同深，后缘不凹，侧缘与角均圆。",
+     "腹背板约与前胸背板同深。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 11 节，第 2、3、4 节约等。"
+    ],
+    "color": [
+     "腹部呈肠内容物的颜色；"
+    ],
+    "head": [
+     "头黄色，背面观卵形，触角基部后方有很轻微的缢缩，自象鼻基部至头顶的侧面轮廓大致凸、中部有轻微凹陷；",
+     "覆小毛，象鼻基部与头顶有少数较长的刚毛。"
+    ],
+    "mandibles": [
+     "上颚无尖点。"
+    ],
+    "pilosity": [
+     "覆小毛，象鼻基部与头顶有少数较长的刚毛。",
+     "腹背板后缘有一列刚毛，并覆相当长的毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫量度（mm）：含翅体长 7.00—8.00；",
+   "不含翅体长 3.50—4.50；",
+   "头长 0.76—0.80；",
+   "头宽 0.67—0.70；",
+   "触角长 1.33；",
+   "复眼直径 0.23；",
+   "前胸背板长 0.37—0.40、宽 0.50—0.53；",
+   "后足胫节长 0.83；",
+   "前翅长 6.56、宽 1.83。",
+   "兵蚁量度（mm）：体长 2.50—2.80；",
+   "头长 0.90—0.93；",
+   "头宽 0.40—0.43；"
+  ],
+  "genus": "atlantitermes",
+  "latin": "Atlantitermes snyderi",
+  "source": {
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica (New York Zoological Society) 6(4): 291—459.",
+   "id": "S0083",
+   "locator": "pp. 405—407（图 68）"
+  },
+  "status": "ok",
+  "zh": "斯奈德阿特拉斯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-snyderi/",
  "rank": "species",
  "subspecies": [],

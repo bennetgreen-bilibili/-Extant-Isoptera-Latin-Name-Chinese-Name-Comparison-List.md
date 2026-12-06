@@ -31,6 +31,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Tumulitermes subaquilus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节；"
+    ],
+    "color": [
+     "小型的暗褐种，触角暗褐，头两侧与鼻突基半最深，鼻突端半暗铁锈色，胸浅褐，腿节与腹部背板较深，跗节与腹面白色。"
+    ],
+    "measurements": [
+     "量度：体长 3.50 mm；",
+     "头长（至鼻突端）1.36 mm；",
+     "头宽 0.66 mm；",
+     "前胸背板宽 0.37 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.37 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "头主要褐色，较兵蚁腹部略深，中缝与横缝很清楚，后唇基草黄色。"
+    ],
+    "measurements": [
+     "量度：体长 4.25 mm；",
+     "头长（至上唇端）1.48 mm；",
+     "头长（至额唇基缝）0.85 mm；",
+     "头宽 1.14 mm；",
+     "前胸背板宽 0.62 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.62 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "小型的暗褐种，触角暗褐，头两侧与鼻突基半最深，鼻突端半暗铁锈色，胸浅褐，腿节与腹部背板较深，跗节与腹面白色。",
+   "兵蚁头小、卵形、明显收缩，鼻突细，略长于头其余部分的 3/5；",
+   "触角 13 节，第 4 节全体最短最窄。",
+   "与 E. curtus 的比较原文记「See E. curtus」。",
+   "有翅成虫原文未记载。"
+  ],
+  "genus": "tumulitermes",
+  "latin": "Tumulitermes subaquilus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes subaquilus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "稍暗冢白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-subaquilus/",
  "rank": "species",
  "subspecies": [],

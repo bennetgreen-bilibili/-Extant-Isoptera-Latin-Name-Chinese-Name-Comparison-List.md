@@ -31,6 +31,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Euhamitermes melanocephalus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四节，第三节稍长于第二节；"
+    ],
+    "color": [
+     "头深褐而带黑，富光泽，密被短柔毛，前缘与上颚黑褐，胸腹淡灰黄。"
+    ],
+    "head": [
+     "头长方形而略短，两侧缘平行，前缘稍凹，后缘近平；"
+    ],
+    "labrum": [
+     "上唇半圆形，唇端微凹；"
+    ],
+    "mandibles": [
+     "上颚钩状，两颚各有一大钝齿位于颚端三分之一处或稍后，颚基上方各具一微齿；"
+    ],
+    "measurements": [
+     "头长方形而略短，两侧缘平行，前缘稍凹，后缘近平；",
+     "后颏棍棒状，腰狭零点二五至零点二八毫米；"
+    ],
+    "postmentum": [
+     "后颏棍棒状，腰狭零点二五至零点二八毫米；"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，后缘中央稍凹并低陷。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "euhamitermes",
+  "latin": "Euhamitermes melanocephalus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 322 号条目）"
+  },
+  "status": "ok",
+  "zh": "黑头亮白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-melanocephalus/",
  "rank": "species",
  "subspecies": [],

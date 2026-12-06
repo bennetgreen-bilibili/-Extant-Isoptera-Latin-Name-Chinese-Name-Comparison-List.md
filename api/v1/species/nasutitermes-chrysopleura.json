@@ -31,6 +31,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes chrysopleura",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 13 节（原文记作 13?"
+    ],
+    "color": [
+     "头、胸、腹背面深褐，身体两侧密生金黄色绒毛；",
+     "足与触角淡黄白色，不带褐色；",
+     "腹板淡褐，中央稍浅；"
+    ],
+    "measurements": [
+     "翅在本标本中缺失，故脉相与量度均无从记述。"
+    ],
+    "wings": [
+     "有翅成虫（雌）：体扁平；",
+     "翅在本标本中缺失，故脉相与量度均无从记述。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫与 E. latifrons 最近，但身体两侧（雌性）有金黄色长绒毛，足与触角淡黄白色，腹板淡褐色可以区别。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes chrysopleura",
+  "source": {
+   "citation": "Sjöstedt, Y. 1897. Neue Termiten aus West-Afrika (Vorläufige Mittheilung). Entomologisk Tidskrift 18(3): 123–126.",
+   "id": "S0536",
+   "locator": "p. 126"
+  },
+  "status": "ok",
+  "zh": "金纹象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-chrysopleura/",
  "rank": "species",
  "subspecies": [],

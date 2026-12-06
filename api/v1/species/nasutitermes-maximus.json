@@ -31,6 +31,73 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes maximus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节：第 3 节长于第 2 节；"
+    ],
+    "color": [
+     "头亮黑褐色，象鼻色较浅；",
+     "前胸背板褐色；"
+    ],
+    "head": [
+     "头在鼻基、头顶与两侧有刚毛；",
+     "头宽卵形，象鼻粗而相当长；"
+    ],
+    "measurements": [
+     "体长 4.5—5 mm，头长 1.9—2.05 mm（频数峰 1.95—2 mm），头宽 1.15—1.3 mm（均值 1.25 mm，量 10 头）。",
+     "头宽卵形，象鼻粗而相当长；"
+    ],
+    "pilosity": [
+     "头在鼻基、头顶与两侧有刚毛；",
+     "腹部背板光滑，仅一列后缘刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板褐色；",
+     "前胸背板呈相当深的鞍形，前缘明显凹入。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "头缝、矢状缝延长处的一小斑、唇基、颊、触角与口器白至白黄色；",
+     "触角 15 节：第 3 节等于第 2 节；"
+    ],
+    "color": [
+     "头板与横带褐色；",
+     "头缝、矢状缝延长处的一小斑、唇基、颊、触角与口器白至白黄色；",
+     "其余体白黄色。"
+    ],
+    "fontanelle": [
+     "囟孔界限不清，长三角形；"
+    ],
+    "measurements": [
+     "体长 5.5—6 mm，头长 1.54 mm。"
+    ],
+    "pilosity": [
+     "头被极细毛；",
+     "腹部背板细毛，常具一列不明显后缘刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板强鞍形，前缘明显凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "模式产地秘鲁 Chaquimayo。",
+   "原文图 40 为兵蚁头部的背面与侧面。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes maximus",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Zoologischen Museum in Berlin 5(1): 1—324.",
+   "id": "S0607",
+   "locator": "pp. 259—260, Fig. 40"
+  },
+  "status": "ok",
+  "zh": "最大象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-maximus/",
  "rank": "species",
  "subspecies": [],

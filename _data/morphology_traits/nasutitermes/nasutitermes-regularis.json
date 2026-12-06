@@ -1,0 +1,81 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 14 节，第 3 节很短。"
+   ],
+   "color": [
+    "体长 6.5 mm，背面深栗色，腹面赭褐色。",
+    "翅长 8.5 mm，烟色；"
+   ],
+   "eyes": [
+    "单眼与复眼相距一个眼径。"
+   ],
+   "head": [
+    "头卵形，被毛。"
+   ],
+   "legs": [
+    "后足不达腹部末端。"
+   ],
+   "measurements": [
+    "体长 6.5 mm，背面深栗色，腹面赭褐色。",
+    "前胸背板宽 1.2 mm，近半月形，前侧角圆，略下凹。"
+   ],
+   "pilosity": [
+    "头卵形，被毛。"
+   ],
+   "pronotum": [
+    "前胸背板宽 1.2 mm，近半月形，前侧角圆，略下凹。"
+   ],
+   "wings": [
+    "翅长 8.5 mm，烟色；",
+    "中脉细，较亚前缘脉更近亚中脉，达翅端并分出 2—3 支；",
+    "亚中脉达距翅端约 1/10 处，具约 10 条分支。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 2 节长于第 3 节，第 3 节长于第 4 节。"
+   ],
+   "legs": [
+    "后足超过腹部。"
+   ],
+   "measurements": [
+    "体长 4 mm。",
+    "头宽 1.0 mm，赭色（ochraceous）。"
+   ],
+   "postmentum": [
+    "后颏长等于宽。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前部短但抬得很高。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节。"
+   ],
+   "color": [
+    "头淡黄白色。"
+   ],
+   "measurements": [
+    "体长 6 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "雌性：第 7 腹节腹板长为宽之半，后缘均匀圆。",
+  "产地：婆罗洲（Sarawak）。",
+  "模式号 279。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes regularis",
+ "source": {
+  "citation": "Haviland G. D. 1898. Observations on termites; with descriptions of new species. Journal of the Linnean Society of London, Zoology 26: 358–442.",
+  "id": "S0546",
+  "locator": "p. 420, pl. 25, figs. 73–75"
+ },
+ "status": "ok",
+ "zh": "规律象白蚁"
+}

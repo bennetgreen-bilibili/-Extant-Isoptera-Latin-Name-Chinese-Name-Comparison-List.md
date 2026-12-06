@@ -31,6 +31,61 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes importunus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2 与第 5 节约等长并略长于第 4 节，第 3 节长为第 4 节的 2 倍。"
+    ],
+    "color": [
+     "头壳淡黄，有时前部与两侧稍深；",
+     "上颚淡褐至栗褐，基部黄褐；",
+     "其余部分黄白（腹部因肠内容物透出而显色）。"
+    ],
+    "head": [
+     "头壳淡黄，有时前部与两侧稍深；",
+     "头背面观明显长于宽，两侧直或凸，由近平行至明显向前收敛；",
+     "侧面观头顶在囟上方的轻微隆起与向后头较锐的弯曲之间近直或弱波状。"
+    ],
+    "legs": [
+     "足不明显被毛，前足基节无刺，同位仅 1—2 根毛。",
+     "量度：头长 1.04—1.61，头最宽 0.90—1.16，上颚基宽 0.75—0.89，头厚 0.77—1.00，左上颚长 0.68—0.86，前胸背板长 0.32—0.43、宽 0.61—0.75，后足胫节长 0.89—1.04。"
+    ],
+    "mandibles": [
+     "上颚细，略长于头之半，强烈钩状；",
+     "量度：头长 1.04—1.61，头最宽 0.90—1.16，上颚基宽 0.75—0.89，头厚 0.77—1.00，左上颚长 0.68—0.86，前胸背板长 0.32—0.43、宽 0.61—0.75，后足胫节长 0.89—1.04。"
+    ],
+    "pilosity": [
+     "足不明显被毛，前足基节无刺，同位仅 1—2 根毛。"
+    ],
+    "pronotum": [
+     "前胸背板前缘完整或弱凹。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "左上颚第 3 缘齿通常略突出于其与第 1 缘齿之间的切缘之外；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "新种（新种），有翅成虫未知。",
+   "兵蚁头背面观明显长于宽，两侧由近平行至明显向前收敛；",
+   "上颚细，略长于头之半，强烈钩状，齿位于中部或略后；",
+   "前足基节无刺（同位仅 1—2 根毛）。",
+   "与 A. hastatus 的区别在于兵蚁上颚齿较不突出、前胸背板前叶形状不同。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes importunus",
+  "source": {
+   "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+   "id": "S0554",
+   "locator": "pp. 139-141 (Amitermes importunus 新种)"
+  },
+  "status": "ok",
+  "zh": "粗鲁弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-importunus/",
  "rank": "species",
  "subspecies": [],

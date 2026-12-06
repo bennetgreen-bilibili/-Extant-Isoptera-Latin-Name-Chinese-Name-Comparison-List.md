@@ -31,6 +31,69 @@
  },
  "isTypeSpecies": false,
  "latin": "Astalotermes eumenus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "色彩或因已知唯一巢系长期保存而褪去。",
+     "头壳黄褐色，单眼上方不加深；",
+     "中斑大小与形状似囟点，与头同色；",
+     "后唇基淡黄褐色，上唇黄色；",
+     "额斑为不明显的平坦新月形，与头同色；",
+     "前胸背板与中、后胸背板淡黄褐色，中、后胸背板缺横缝；",
+     "腹节背板与背气门淡黄褐色；",
+     "头壳毛被黄褐色，致密而不均，不成毡状。"
+    ],
+    "eyes": [
+     "单眼中等大小，与复眼间距小于其自身最小直径的五分之二；"
+    ],
+    "fontanelle": [
+     "囟点椭圆形，平坦，退化，较头色稍淡；",
+     "中斑大小与形状似囟点，与头同色；"
+    ],
+    "head": [
+     "囟点椭圆形，平坦，退化，较头色稍淡；",
+     "头壳后缘均匀圆形；"
+    ],
+    "legs": [
+     "股节黄色，胫节与跗节更淡。",
+     "前胫节第三端距仅略小于另两距。"
+    ],
+    "mandibles": [
+     "上颚端齿颇长，La/Li 0.69–0.79，Ra/Ri 0.85–0.89；"
+    ]
+   },
+   "worker": {
+    "color": [
+     "前胫节中度膨大，Ti/Ty 3.88，第三端距色淡，约为另两距长度之半。"
+    ],
+    "legs": [
+     "前胫节中度膨大，Ti/Ty 3.88，第三端距色淡，约为另两距长度之半。"
+    ],
+    "mandibles": [
+     "上颚端齿长，La/Li 0.86，Ra/Ri 1.00；"
+    ],
+    "pilosity": [
+     "头壳及其毛被黄色，毛被极稀疏。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与种组 I 其余成员 A. amicus、A. benignus、A. comis 及 A. concilians 的比较见各该种的描述；",
+   "本种在属内的位置另有讨论。",
+   "工蚁腹部是否开裂，在本种尚不确定。"
+  ],
+  "genus": "astalotermes",
+  "latin": "Astalotermes eumenus",
+  "source": {
+   "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0005",
+   "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+  },
+  "status": "ok",
+  "zh": "蜾蠃无利器白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/astalotermes-eumenus/",
  "rank": "species",
  "subspecies": [],

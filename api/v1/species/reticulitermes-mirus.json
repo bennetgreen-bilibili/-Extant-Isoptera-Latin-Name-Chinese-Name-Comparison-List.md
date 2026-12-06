@@ -27,6 +27,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes mirus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角已断，触角窝的盖片向上翘起，呈短盖状。"
+    ],
+    "head": [
+     "头褐黄，上颚赤褐，头壳毛被稀疏。",
+     "头壳长方形，头阔指数约零点五七，两侧接近平行，后半段稍形狭窄，后缘宽而圆。",
+     "上颚粗壮，末端相当弯曲，具颚基峰，其长度约为头壳长的零点五二倍，约为头宽的零点九二倍。"
+    ],
+    "labrum": [
+     "上唇宽舌形，末端宽圆，端毛与亚端毛俱备，侧端毛萎缩细小。"
+    ],
+    "postmentum": [
+     "后颏腰区狭长，腰缩指数零点三五，后颏长为腰狭处的九点五倍。"
+    ],
+    "pronotum": [
+     "前胸背板宽约为长的一点五五倍，前缘接近平直而中央的凹刻明显，后侧角连同后缘圆成宽弧，后缘中央也有凹刻，中区毛丰厚而密集。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名印作 Reticuliter mes，系 Reticulitermes 之讹拼，现归入散白蚁属 Reticulitermes。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes mirus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 184 号条目）"
+  },
+  "status": "ok",
+  "zh": "陌宽散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-mirus/",
  "rank": "species",
  "subspecies": [],

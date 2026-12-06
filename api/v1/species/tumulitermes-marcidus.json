@@ -31,6 +31,76 @@
  },
  "isTypeSpecies": false,
  "latin": "Tumulitermes marcidus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角通常 14 节；"
+    ],
+    "color": [
+     "头除横过前 1/3 的淡色宽带与后缘外为浅红木色，鼻突红木色，触角橙黄。"
+    ],
+    "head": [
+     "头后半部半球形，前部收窄并收缩；",
+     "鼻突长，约为头壳的 3/4，较窄，宽度略有变异；"
+    ],
+    "mandibles": [
+     "上颚通常无尖齿。"
+    ],
+    "measurements": [
+     "量度：体长 3.50—3.80 mm；",
+     "头长（至鼻突端）1.51—1.65 mm；",
+     "头宽 0.79—0.88 mm；",
+     "前胸背板宽 0.48—0.51 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.48—0.51 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "头具 4 条宽而暗的赭褐色纵纹，每条向两侧渐为浅褐，头顶浅褐。"
+    ],
+    "measurements": [
+     "量度：体长 3.90—4.75 mm；",
+     "头长（至上唇端）1.65 mm；",
+     "头长（至额唇基缝）0.88 mm；",
+     "头宽 1.21 mm；",
+     "前胸背板宽 0.74 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.74 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁中型，头（除前 1/3 的淡色宽带与后缘外）为浅红木色，鼻突红木色，触角橙黄；",
+   "头后半部半球形，前部收窄并收缩；",
+   "鼻突长、约为头壳的 3/4，较窄而宽度略有变异；",
+   "上颚通常无尖齿；",
+   "触角通常 14 节，有时 13 节。",
+   "兵蚁似 E. pulleinei 两型中较大者，区别主要在头色与鼻突、触角的形态；",
+   "E. pulleinei 触角 13 节，而本种 13 节为例外。",
+   "蚁后中型、很暗的褐（几乎黑），与 E. hastilis 很近，区别为体更暗（尤其后唇基、触角与上唇）、后唇基较短、触角分节不同。",
+   "有翅成虫原文未记载。",
+   "蚁后：中型、很暗的褐（几乎黑）的种。",
+   "与 E. hastilis 很近，区别为体更暗（尤其后唇基、触角与上唇）、后唇基较短、触角分节不同。",
+   "触角（残缺）第 2、3 节约等长；"
+  ],
+  "genus": "tumulitermes",
+  "latin": "Tumulitermes marcidus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes marcidus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "凋零冢白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-marcidus/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,72 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 16 或 17 节。"
+   ],
+   "eyes": [
+    "单眼大、不触及复眼。"
+   ],
+   "fontanelle": [
+    "囟板骨化、无可见开口。"
+   ],
+   "legs": [
+    "胫节距式 3:2:2（仅 N. bodkini 为 2:2:2）；",
+    "中足胫节无棘或具 1、2 至数枚棘。"
+   ],
+   "mandibles": [
+    "上颚见图 1：左上颚端齿小，第 1+2 缘齿愈合后的后缘长，第 3 缘齿发达；",
+    "右上颚第 2 缘齿后缘直。"
+   ],
+   "pilosity": [
+    "头通常无密毛被，少数种被短毛及两种大小的少数刚毛；",
+    "前胸背板毛被较密。"
+   ],
+   "pronotum": [
+    "前胸背板毛被较密。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 15 或 16 节，少数种第 5–16 节延长。"
+   ],
+   "color": [
+    "前足基节有深色骨化的纵脊，脊上具一列棘。"
+   ],
+   "fontanelle": [
+    "囟小（bodkini 较大）、圆形，自囟向后至头后缘有 1 条明显的线；"
+   ],
+   "labrum": [
+    "上唇不对称，向右偏以适应左上颚的变形；"
+   ],
+   "legs": [
+    "胫节距式 3:2:2（bodkini 2:2:2）；",
+    "中足胫节有或无小外棘。",
+    "前足基节有深色骨化的纵脊，脊上具一列棘。"
+   ],
+   "mandibles": [
+    "上唇不对称，向右偏以适应左上颚的变形；",
+    "上颚不对称：左上颚基部相当发达、外侧基部侧视具脊与凹，近基 1/3 处中度或强烈弯曲，再波状延伸至膨大的端部，近基部有 1 齿状突起，嵌入右上颚相应凹口；",
+    "右上颚较直而短。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形、前叶上翘。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "新热带 Termitinae 类群：兵蚁具显著不对称、可弹射（snapping）的上颚，额无“鼻”状或圆锥状水平突起，前额无额腺；",
+  "头不扁，后缘均匀圆（仅 N. bodkini 后缘中部微凹）。",
+  "与平扭白蚁属 Planicapritermes 近缘，二者被 Ahmad（1950）视为 Termitinae 中工蚁—有翅成虫上颚最原始的类群（端齿小、右上颚第 2 缘齿后缘直），分在 Capritermes 支之前的独立支。"
+ ],
+ "genus": "neocapritermes",
+ "latin": "Neocapritermes talpoides",
+ "source": {
+  "citation": "Krishna K.; Araujo R. L. 1968. A revision of the neotropical termite genus Neocapritermes (Isoptera, Termitidae, Termitinae). Bulletin of the American Museum of Natural History 138: 85–130.",
+  "id": "S0061",
+  "locator": "pp. 88–89（Imago 与 Soldier 属级诊断；工蚁上颚见图 1）"
+ },
+ "status": "ok",
+ "zh": "似鼹鼠新扭白蚁"
+}

@@ -27,6 +27,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes daiyunensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十节，右侧第三节几乎与第二节等长，左侧第三节明显短小。"
+    ],
+    "color": [
+     "兵蚁头部与前胸背板红褐，前额和上颚黑褐，触角、足与腹部赤黄；"
+    ],
+    "head": [
+     "头部毛极少，上唇前缘与前胸背板周缘生有稀疏的长刚毛。",
+     "头部长方形，由前向后逐渐扩大，在头后最宽，后缘稍平；"
+    ],
+    "labrum": [
+     "头部毛极少，上唇前缘与前胸背板周缘生有稀疏的长刚毛。",
+     "上唇前缘圆钝。"
+    ],
+    "legs": [
+     "后足腿节明显膨大，宽度超过长度的一半。"
+    ],
+    "postmentum": [
+     "后颏前半部宽大，腰部靠近后端处最窄，最宽处约为最窄处的两倍。"
+    ],
+    "pronotum": [
+     "前胸背板像一块横放的长方形，中部拱起，两侧弧出，前缘宽而浅凹，后缘中央浅凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes daiyunensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 18 号条目）"
+  },
+  "status": "ok",
+  "zh": "戴云树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-daiyunensis/",
  "rank": "species",
  "subspecies": [],

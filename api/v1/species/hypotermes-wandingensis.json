@@ -31,6 +31,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Hypotermes wandingensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六节，第四节最短，第二节约为第四节的二倍。"
+    ],
+    "color": [
+     "头黄褐，上颚赤褐，上唇黄褐，触角黄褐并微带烟色，前胸背板浅黄，腹部与足乳白。"
+    ],
+    "head": [
+     "头部散生较长的毛，上唇自端部至基部纵列八对毛。",
+     "头近卵圆形，最宽处在中部稍后；"
+    ],
+    "labrum": [
+     "头部散生较长的毛，上唇自端部至基部纵列八对毛。"
+    ],
+    "mandibles": [
+     "左上颚具三枚缘齿，右上颚在中部后方有细锯齿；",
+     "两上颚基部各有一枚小尖突。"
+    ],
+    "postmentum": [
+     "后颏甚为隆起，其长约为宽的一点五倍。"
+    ],
+    "pronotum": [
+     "前胸背板前部略翘起，两侧宽圆，前缘与后缘中央均凹入。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "hypotermes",
+  "latin": "Hypotermes wandingensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 287 号条目）"
+  },
+  "status": "ok",
+  "zh": "畹町地白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hypotermes-wandingensis/",
  "rank": "species",
  "subspecies": [],

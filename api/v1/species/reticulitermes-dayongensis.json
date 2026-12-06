@@ -27,6 +27,44 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes dayongensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六节。"
+    ],
+    "color": [
+     "头淡黄褐色，上颚紫褐色，头壳被毛适中。"
+    ],
+    "head": [
+     "头壳长方形，头阔指数零点六零至零点六二，两侧平行，后缘宽而圆。",
+     "上颚长当头壳长的零点五七至零点五九倍，当头宽的零点九八至一点零零倍。"
+    ],
+    "labrum": [
+     "上唇尖矛形，末端透明区呈针状尖出，端毛和亚端毛兼具。"
+    ],
+    "mandibles": [
+     "上颚强壮，颚端较弯，颚基峰可见；"
+    ],
+    "postmentum": [
+     "后颏宽区位于前段六分之一处，前侧边近梯形后扩，腰区细长，两侧平行，腰缩指数零点二八至零点三一。"
+    ],
+    "pronotum": [
+     "前胸背板近梯形，宽约为长的一点六二至一点六八倍，前后缘近平直，前缘中央凹入深于后缘，中区毛四至六根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes dayongensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 114 号条目）"
+  },
+  "status": "ok",
+  "zh": "大庸散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-dayongensis/",
  "rank": "species",
  "subspecies": [],

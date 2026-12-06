@@ -27,6 +27,75 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes kachongensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头延长、两侧平行，触角之后略收狭；",
+     "触角 12 节；"
+    ],
+    "color": [
+     "头淡红褐，后唇基附近略深；",
+     "上颚外侧四分之三深褐、基部红褐；"
+    ],
+    "eyes": [
+     "复眼发白、卵形、不明显。"
+    ],
+    "head": [
+     "头淡红褐，后唇基附近略深；",
+     "头宽 1.17、1.20；"
+    ],
+    "labrum": [
+     "上唇小、两侧平行，前缘宽圆。"
+    ],
+    "mandibles": [
+     "上颚外侧基部有数根短毛；",
+     "左上颚具 3 个缘齿，第 1 缘齿的前切缘短于后切缘，后切缘长于第 2 缘齿的前切缘；",
+     "右上颚具 2 个缘齿。",
+     "左上颚长 0.95、—；",
+     "左上颚第 1 缘齿自端齿尖起的距离 0.25、—；",
+     "右上颚长 0.95、1.00；",
+     "右上颚第 1 缘齿自端齿尖起的距离 0.40、0.45；"
+    ],
+    "measurements": [
+     "量度（毫米，正模与副模两头兵蚁分别为）：头长至上颚侧基 1.85、1.75；",
+     "头宽 1.17、1.20；"
+    ],
+    "pilosity": [
+     "头具散布的刚毛；",
+     "额具数根短刚毛；",
+     "前胸背板沿侧缘具数根刚毛，盘区有少数散布的刚毛。"
+    ],
+    "postmentum": [
+     "后颏延长、平，最狭处在基部三分之一。",
+     "后颏长 1.25、1.25；",
+     "后颏最大宽 0.35、0.35；",
+     "后颏最小宽 0.17、0.17；"
+    ],
+    "pronotum": [
+     "前胸背板黄；",
+     "前胸背板较头窄；",
+     "前胸背板长 0.50、0.47；",
+     "前胸背板宽 1.07、1.05。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与西爪哇的 Glyptotermes concavifrons Krishna et Emerson 及苏门答腊的 G. kirbyi Krishna et Emerson 极近。",
+   "与 G. concavifrons 的区别为：上颚较短、端部弯曲较小，头与前胸背板较窄。",
+   "G. kirbyi 的头明显较长、上颚端部弯曲更大、前胸背板较宽。"
+  ],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes kachongensis",
+  "source": {
+   "citation": "Ahmad M. 1965. Termites (Isoptera) of Thailand. Bulletin of the American Museum of Natural History 131: 1–113.",
+   "id": "S0713",
+   "locator": "pp. 14–15 / Termites-(Isoptera)-of-Thailand"
+  },
+  "status": "ok",
+  "zh": "卡冲树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-kachongensis/",
  "rank": "species",
  "subspecies": [],

@@ -27,6 +27,61 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes bengalensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 11—15 节。"
+    ],
+    "color": [
+     "头壳一般深褐色，前部几乎黑色；"
+    ],
+    "mandibles": [
+     "上颚短、粗壮、三角形，明显隆起，每颚具 2 个弱至明显的边缘齿。"
+    ],
+    "measurements": [
+     "体全长 3.8—6.2 mm；",
+     "头最大宽 1.08—1.37 mm。",
+     "前胸背板略窄于至略宽于头：长 0.70—0.90 mm，宽 1.00—1.30 mm。"
+    ],
+    "pilosity": [
+     "腹部被毛，长圆形。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 12—14 节。"
+    ],
+    "color": [
+     "头与体淡黄，疏被毛。"
+    ],
+    "head": [
+     "头壳近圆形。"
+    ],
+    "measurements": [
+     "体全长 4.4—6.0 mm。",
+     "前胸背板窄于头壳：长 0.53—0.66 mm，宽 0.97—1.00 mm。"
+    ],
+    "pilosity": [
+     "头与体淡黄，疏被毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头壳一般深褐、前部几乎黑色，短厚、额面平截（phragmotic），眼小但存在，触角 11—15 节，上颚短粗、三角形、明显隆起，每颚具 2 个弱至明显的边缘齿，体全长 3.8—6.2 mm。",
+   "假工蚁头与体淡黄，头壳近圆形，具眼斑，触角 12—14 节，体全长 4.4—6.0 mm。"
+  ],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes bengalensis",
+  "source": {
+   "citation": "Rathore N. S. & Tak N. Insecta: Isoptera (Termites). In: State Fauna Series 8: Fauna of Gujarat. Zoological Survey of India.",
+   "id": "S0739",
+   "locator": "第 2 种 Cryptotermes bengalensis 条目"
+  },
+  "status": "ok",
+  "zh": "孟加拉堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-bengalensis/",
  "rank": "species",
  "subspecies": [],

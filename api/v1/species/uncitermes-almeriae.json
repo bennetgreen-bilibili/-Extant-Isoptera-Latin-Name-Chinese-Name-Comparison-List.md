@@ -71,6 +71,75 @@
  },
  "isTypeSpecies": false,
  "latin": "Uncitermes almeriae",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节，相对长度式 1>2>3=4<5。"
+    ],
+    "head": [
+     "头壳背视圆。",
+     "鼻突背缘与头顶边缘不分界，随枕缘一同弧曲。",
+     "范围（均值））：头长 1.30—1.40（1.35），鼻长 1.43—1.58（1.50），左上颚长 0.93—1.00（0.96），头宽 1.35—1.43（1.38），前胸背板宽 0.80—0.88（0.84），后足胫节长 1.68—1.80（1.74）。"
+    ],
+    "labrum": [
+     "上唇圆，前缘透明，无明显端尖。"
+    ],
+    "legs": [
+     "胫节距式 2:2:2。",
+     "范围（均值））：头长 1.30—1.40（1.35），鼻长 1.43—1.58（1.50），左上颚长 0.93—1.00（0.96），头宽 1.35—1.43（1.38），前胸背板宽 0.80—0.88（0.84），后足胫节长 1.68—1.80（1.74）。"
+    ],
+    "mandibles": [
+     "上颚对称、刺穿型、钩状；",
+     "闭合时背视两上颚几乎完全重叠。"
+    ],
+    "measurements": [
+     "量度（3 巢 6 头兵蚁，mm；"
+    ],
+    "pilosity": [
+     "头壳密被短刚毛并疏生长刚毛；",
+     "鼻突多短刚毛，端部环生短刚毛。",
+     "前胸背板边缘生长、短刚毛，侧缘较密，前叶有若干短刚毛。",
+     "中、后胸背板后缘生长、短刚毛；",
+     "腹背板与腹板完全覆以浓密长刚毛。",
+     "足多长、短刚毛，胫节内面有粗刚毛。"
+    ],
+    "postmentum": [
+     "后颏近长方形。"
+    ],
+    "pronotum": [
+     "前胸背板前叶长于后叶。"
+    ]
+   },
+   "worker": {
+    "head": [
+     "范围（均值））：头长 0.75—1.00（0.94），头宽 1.13—1.30（1.21），后足胫节长 1.33—1.50（1.43）。"
+    ],
+    "legs": [
+     "范围（均值））：头长 0.75—1.00（0.94），头宽 1.13—1.30（1.21），后足胫节长 1.33—1.50（1.43）。"
+    ],
+    "measurements": [
+     "量度（3 巢 12 头工蚁，mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头壳与额管密被短刚毛；",
+   "同属 U. teevani 头壳仅有稀疏长刚毛、额管裸露无毛，可据以区分。",
+   "属征为兵蚁上颚强烈外弯，前、中、后胸背板边缘无刺，前足基节无突起。",
+   "有翅成虫未见。"
+  ],
+  "genus": "uncitermes",
+  "latin": "Uncitermes almeriae",
+  "source": {
+   "citation": "Tiago F. Carrijo, Joice Paulo Constantini, Rudolf H. Scheffrahn 2016. Uncitermes almeriae, a new termite species from Amazonia (Isoptera, Termitidae, Syntermitinae). https://doi.org/10.3897/zookeys.595.8626",
+   "id": "S0502",
+   "locator": "条目（10.3897-zookeys.595.8626）"
+  },
+  "status": "ok",
+  "zh": "阿尔梅里弯钩白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/uncitermes-almeriae/",
  "rank": "species",
  "subspecies": [],

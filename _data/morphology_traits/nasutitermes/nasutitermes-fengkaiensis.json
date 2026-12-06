@@ -1,0 +1,34 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角十一至十二节，均为第三节长于第二节、第二节长于第四节，第四节短小。"
+   ],
+   "color": [
+    "兵蚁头部淡黄，象鼻淡褐，触角与足淡黄。"
+   ],
+   "mandibles": [
+    "上颚具尖刺，刺或长或短小；"
+   ],
+   "pronotum": [
+    "前胸背板前、后缘均无明显凹刻。"
+   ]
+  },
+  "worker": {
+   "mandibles": [
+    "工蚁左上颚端齿与第一缘齿大小几乎相等，缘齿之间的切边平直；",
+    "右上颚端齿稍小于或几等于第一缘齿，第二缘齿的位置较靠近第一缘齿。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes fengkaiensis",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 413 号条目）"
+ },
+ "status": "ok",
+ "zh": "封开象白蚁"
+}

@@ -31,6 +31,70 @@
  },
  "isTypeSpecies": false,
  "latin": "Coatitermes mazaruniensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 3 节与第 2 节等长，第 4 节短于第 3 节。"
+    ],
+    "color": [
+     "头深褐，卵形；"
+    ],
+    "eyes": [
+     "复眼相当大而突出，距头下缘较近。",
+     "单眼相当大，距复眼小于其宽度的 1/3。"
+    ],
+    "head": [
+     "头深褐，卵形；",
+     "后唇基比头略浅，中线模糊。",
+     "前胸背板比头略浅，两侧与后缘较直，角较尖。",
+     "腹部背板比头略浅。"
+    ],
+    "measurements": [
+     "量度（mm）：体长连翅 6.95—7.20、体长不连翅 5.50—6.00、头长 0.87—0.97、头宽 0.77—0.85、触角长 1.43、复眼径 0.27—0.29、前胸背板长 0.41—0.43、前胸背板宽 0.63—0.68、后足胫节长 0.93—1.06、前翅长 6.20—6.73、前翅宽 1.80—1.83。"
+    ],
+    "pronotum": [
+     "前胸背板比头略浅，两侧与后缘较直，角较尖。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头黄色，自上面观卵形，触角基部处略有收窄；",
+     "触角 11 节，第 2 节与第 4 节等长，第 3 节略长于第 2 节。"
+    ],
+    "color": [
+     "象鼻褐色，与头的反差不如 N. kartaboensis 明显；",
+     "腹部呈肠内容物之色；"
+    ],
+    "head": [
+     "头黄色，自上面观卵形，触角基部处略有收窄；",
+     "象鼻褐色，与头的反差不如 N. kartaboensis 明显；"
+    ],
+    "measurements": [
+     "量度（mm）：体全长 3.30—3.50、头长 1.00—1.07、头宽 0.54—0.57、触角长 1.00、前胸背板宽 0.33、后足胫节长 0.56—0.60。"
+    ],
+    "pilosity": [
+     "头上另有数根较长的刚毛。",
+     "背板被相当长的毛，后缘具一列刚毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁象鼻褐色，与头的反差不如 N. kartaboensis 明显，鼻基较粗、锥状，被短毛，短于头上的长毛。",
+   "与 N. kartaboensis 的兵蚁极难区分；",
+   "有翅成虫则以翅明显较短为别（前翅长 6.20—6.73 mm，N. kartaboensis 7.70—7.87 mm），且体长连翅 6.95—7.20 mm。"
+  ],
+  "genus": "coatitermes",
+  "latin": "Coatitermes mazaruniensis",
+  "source": {
+   "citation": "Emerson A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica. Scientific Contributions of the New York Zoological Society 6: 291–459.",
+   "id": "S0530",
+   "locator": "pp. 411—412"
+  },
+  "status": "ok",
+  "zh": "马扎鲁尼凸鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coatitermes-mazaruniensis/",
  "rank": "species",
  "subspecies": [],

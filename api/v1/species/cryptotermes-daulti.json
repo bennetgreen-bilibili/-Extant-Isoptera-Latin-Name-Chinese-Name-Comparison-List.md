@@ -27,6 +27,56 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes daulti",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "单眼较宽，最小直径 0.07—0.09 mm，与触角相距颇远（单眼—触角最小距 0.17—0.20 mm）。",
+     "触角 14 节。"
+    ],
+    "color": [
+     "头与体淡褐。",
+     "背面具很弱的头盖缝，有时完全不显，但在复眼高度或稍上方的背中线有一清晰的白色 V 形斑。"
+    ],
+    "eyes": [
+     "背面具很弱的头盖缝，有时完全不显，但在复眼高度或稍上方的背中线有一清晰的白色 V 形斑。",
+     "单眼较宽，最小直径 0.07—0.09 mm，与触角相距颇远（单眼—触角最小距 0.17—0.20 mm）。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 10—13 节。"
+    ],
+    "color": [
+     "头后部红褐，额部几乎黑色。"
+    ],
+    "eyes": [
+     "囟与单眼缺，但两侧各具一枚卵形眼斑。"
+    ],
+    "fontanelle": [
+     "囟与单眼缺，但两侧各具一枚卵形眼斑。"
+    ],
+    "head": [
+     "头壳近长方形，短、厚，前部平截；",
+     "头顶在额脊之后具一浅中凹，两侧各具 2 个瘤状突起；"
+    ],
+    "pilosity": [
+     "头疏被毛，体中等被毛。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes daulti",
+  "source": {
+   "citation": "Rathore N. S. & Tak N. Insecta: Isoptera (Termites). In: State Fauna Series 8: Fauna of Gujarat. Zoological Survey of India.",
+   "id": "S0739",
+   "locator": "第 3 种 Cryptotermes daulti 条目"
+  },
+  "status": "ok",
+  "zh": "道尔特堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-daulti/",
  "rank": "species",
  "subspecies": [],

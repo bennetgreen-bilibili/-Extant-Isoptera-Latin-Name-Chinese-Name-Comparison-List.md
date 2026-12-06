@@ -31,6 +31,82 @@
  },
  "isTypeSpecies": false,
  "latin": "Astratotermes mansuetus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角甚淡的黄褐。"
+    ],
+    "color": [
+     "中斑圆形，小于囟点之半，微隆，褐色；",
+     "额纹明显，平，半圆形，褐色；",
+     "触角甚淡的黄褐。",
+     "前胸背板与中、后胸背板褐，横向深色缝存在但不明显；",
+     "腹部背板淡褐，背气门更浅，腹板黄褐，腹气门淡；"
+    ],
+    "eyes": [
+     "头壳深褐，单眼上方较深；",
+     "囟点略小于单眼，圆形，平，淡黄褐；",
+     "单眼中等，与复眼间距约等于其最小直径；"
+    ],
+    "fontanelle": [
+     "囟点略小于单眼，圆形，平，淡黄褐；",
+     "中斑圆形，小于囟点之半，微隆，褐色；"
+    ],
+    "head": [
+     "头壳深褐，单眼上方较深；",
+     "头壳后缘不十分均匀圆，眼后略呈波状；",
+     "头壳毛被淡褐，颇均匀，几成毛层，并具较长的伸出毛。"
+    ],
+    "labrum": [
+     "后唇基褐，上唇黄；"
+    ],
+    "legs": [
+     "腿节淡黄褐，胫节更浅，跗节黄白。"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.59，Ra/Ri 0.76；"
+    ],
+    "pilosity": [
+     "头壳毛被淡褐，颇均匀，几成毛层，并具较长的伸出毛。"
+    ],
+    "pronotum": [
+     "前胸背板与中、后胸背板褐，横向深色缝存在但不明显；"
+    ]
+   },
+   "worker": {
+    "head": [
+     "头壳黄白，毛被极稀，淡黄而不显；"
+    ],
+    "legs": [
+     "前足胫节几乎不粗，Ti/Tw 4.96，第三端距小而清晰存在，并未退化。"
+    ],
+    "mandibles": [
+     "上颚端齿颇短，La/Li 0.66，Ra/Ri 0.85；"
+    ],
+    "pilosity": [
+     "头壳黄白，毛被极稀，淡黄而不显；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 A. aneristus、A. apocnetus 和 A. hilarus 的比较已作过。",
+   "A. pacatus 的有翅成虫以复眼与单眼大著称。",
+   "工蚁与前者的区别在于前足胫节甚细、上颚端齿较短、活瓣座两叶且偏背侧。",
+   "A. prosenus 两品级端齿均较长，工蚁前足胫节更细，活瓣座的颈较短。",
+   "现有少数工蚁标本中未见腹部开裂的迹象。"
+  ],
+  "genus": "astratotermes",
+  "latin": "Astratotermes mansuetus",
+  "source": {
+   "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0005",
+   "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+  },
+  "status": "ok",
+  "zh": "驯服无刃白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/astratotermes-mansuetus/",
  "rank": "species",
  "subspecies": [],

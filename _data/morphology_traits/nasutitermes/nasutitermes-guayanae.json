@@ -1,0 +1,58 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "头壳暗褐色，光泽不强；",
+    "前胸背板前缘褐色；",
+    "腹部背板铁锈黄褐至铁锈黄，腹板与足铁锈黄至稻草黄。"
+   ],
+   "head": [
+    "额与头顶稀被长刚毛，头侧亦有刚毛。"
+   ],
+   "measurements": [
+    "量度：体长 3.67 mm；",
+    "头长 1.65—1.85 mm（频率最峰 1.79—1.80 mm）；",
+    "头宽 0.95—1.19 mm。"
+   ],
+   "pilosity": [
+    "额与头顶稀被长刚毛，头侧亦有刚毛。",
+    "腹部背板光滑，后缘具一排突立刚毛，腹板另密被短毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘褐色；",
+    "前胸背板后缘拱起较弱，前缘不凹入。"
+   ]
+  },
+  "worker": {
+   "color": [
+    "头顶面暗褐色，头壳缝、横带前角、觖角周围、觖角、后尘一、上唇与上颌基部白黄色，体余白黄至铁锈黄。"
+   ],
+   "head": [
+    "头形如常，头壳缝极明显；"
+   ],
+   "pilosity": [
+    "头与胸部刚毛极稀，腹部背板稀、腹板较密，两者均具后缘刚毛列。"
+   ],
+   "pronotum": [
+    "前胸背板前、后叶几与其余部分等高。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "为一小型种；",
+  "兵蚁体长 3.67 mm，头长 1.65—1.85 mm，鼻长且锥形；",
+  "头壳暗褐色、不太光亮，鼻端与触角周围较淡；",
+  "额侧仅疏被长刚毛；",
+  "与下一种 E. 15-articulatus（后者头宽 1.55—1.65 mm）相比体型更小。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes guayanae",
+ "source": {
+  "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+  "id": "S0607",
+  "locator": "pp. 354–355"
+ },
+ "status": "ok",
+ "zh": "圭亚那象白蚁"
+}

@@ -1,0 +1,68 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "eyes": [
+    "复眼最大直径 0.27；",
+    "单眼长 0.09；"
+   ],
+   "head": [
+    "头长（至上唇端）1.13；",
+    "头长（至额唇基缝）0.55；",
+    "头宽 0.97—1.08；"
+   ],
+   "labrum": [
+    "头长（至上唇端）1.13；"
+   ],
+   "measurements": [
+    "量度（mm）：连翅体长 11.25—12.25；",
+    "去翅体长 5.75—6.00；",
+    "头长（至额唇基缝）0.55；",
+    "头宽 0.97—1.08；",
+    "前翅长 8.90—8.96；"
+   ],
+   "pronotum": [
+    "与 H. nidicola 极近缘，可以显著更宽的前胸背板区别（图 274）。",
+    "前胸背板长 0.73—0.80；",
+    "前胸背板宽 1.02—1.21；"
+   ],
+   "wings": [
+    "去翅体长 5.75—6.00；",
+    "前翅长 8.90—8.96；",
+    "前翅宽 2.70。"
+   ]
+  },
+  "soldier": {
+   "head": [
+    "以以下特征与 H. nidicola 区别：后唇基两叶较短而更圆，上唇明显更窄且更尖，头的前背缘中部更隆起（图 275）。",
+    "头长（至额唇基缝）1.10—1.21；",
+    "头宽 0.82—0.93；"
+   ],
+   "labrum": [
+    "以以下特征与 H. nidicola 区别：后唇基两叶较短而更圆，上唇明显更窄且更尖，头的前背缘中部更隆起（图 275）。"
+   ],
+   "mandibles": [
+    "头连上颚长 1.85—2.20；"
+   ],
+   "measurements": [
+    "量度（mm）：体长 4.20—5.50；",
+    "头长（至额唇基缝）1.10—1.21；",
+    "头宽 0.82—0.93；"
+   ],
+   "pronotum": [
+    "前胸背板长 0.33—0.40；",
+    "前胸背板宽 0.71—0.80。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "ahamitermes",
+ "latin": "Ahamitermes hillii",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Hamitermes (Ahamitermes) hilli (Nicholls)（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "希尔无钩白蚁"
+}

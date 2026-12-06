@@ -1,0 +1,21 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头淡黄，上颚紫褐，头壳毛被适中。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原书属名印作 Reticuliter mes，系 Reticulitermes 之讹拼，现归入散白蚁属 Reticulitermes。"
+ ],
+ "genus": "reticulitermes",
+ "latin": "Reticulitermes wugongensis",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 194 号条目）"
+ },
+ "status": "ok",
+ "zh": "武宫散白蚁"
+}

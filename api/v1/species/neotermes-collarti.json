@@ -27,6 +27,76 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes collarti",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "前唇基白，上唇金黄，触角褐黄。",
+     "触角 18 节；"
+    ],
+    "color": [
+     "头深褐，远深于体余部且与之形成对比。",
+     "中、后胸背板前部乳黄、后部渐变为褐黄，各具一条黑色中线，自前缘起至后缘约四分之三处消失。",
+     "背板黄褐，腹板较浅的褐黄。",
+     "股节黄，胫节深褐，胫端刺更深；",
+     "翅膜略带浅褐；",
+     "自前缘至中脉的各脉均深褐，肘脉无色。"
+    ],
+    "eyes": [
+     "复眼黑，单眼白。",
+     "背面观头在复眼后方呈半圆形。",
+     "单眼近卵形，与复眼上缘相接，长径 0.27；",
+     "复眼发达，背面观明显凸出头廓，轮廓近圆形而前缘平，长径 0.62。"
+    ],
+    "head": [
+     "头深褐，远深于体余部且与之形成对比。",
+     "前胸背板肾形，横向拱起，宽于含复眼的头宽（2.10 对 1.95）；"
+    ],
+    "labrum": [
+     "前唇基白，上唇金黄，触角褐黄。",
+     "上唇两侧张开，圆入具 3 个面的前缘。"
+    ],
+    "legs": [
+     "股节黄，胫节深褐，胫端刺更深；",
+     "跗节较胫节色浅，跗爪端部深褐。",
+     "前、中、后足胫端刺各 3 枚。"
+    ],
+    "pilosity": [
+     "头与体疏被硬刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板褐黄。",
+     "前胸背板肾形，横向拱起，宽于含复眼的头宽（2.10 对 1.95）；"
+    ],
+    "wings": [
+     "翅膜略带浅褐；",
+     "翅膜具网纹；",
+     "前翅各脉在翅缝处独立伸出；",
+     "径脉不分枝，于翅近端半部并入前缘；",
+     "中脉单一，伸至翅端；",
+     "肘脉具数目不定的单一或分叉分支伸向内缘，近翅缝处清晰，翅远端半部退化。",
+     "后翅径脉与肘脉在翅缝处独立伸出，径分脉与中脉具共同柄直至翅近端三分之一；",
+     "径脉长，于翅远端半部并入前缘，单一或具 1 条伸向前缘的分支；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "仅一头雌性有翅成虫：体长（含折起的翅）21.1 mm，不含翅 11.8 mm，翅展 35.4 mm，前翅至翅缝长 15.5—15.7 mm、宽 4.62—4.66 mm，含复眼头宽 1.95 mm，复眼径 0.62 mm，前胸背板沿中线长 1.17 mm、宽 2.10 mm。",
+   "与 N. aburiensis、N. gestri 的量度对比见表 2：collarti 明显大于 aburiensis（后者前翅 11.75 mm、含翅体长 14.5 mm、不含翅 8.75 mm、头宽 1.6—1.65 mm）。",
+   "标本为 Collart 采自刚果民主共和国 Kawa 森林（Lake Albert），Tervuren 博物馆藏。",
+   "模式产地同 aburiensis 的采集地一带。"
+  ],
+  "genus": "neotermes",
+  "latin": "Neotermes collarti",
+  "source": {
+   "citation": "Coaton, W. G. H. 1955. New Isoptera from Belgian Congo (with redescriptions of some named species). Journal of the Entomological Society of Southern Africa 18(2): 108—120.",
+   "id": "S0613",
+   "locator": "pp. 113—115（图 1 A—C；表 2）"
+  },
+  "status": "ok",
+  "zh": "科勒特新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-collarti/",
  "rank": "species",
  "subspecies": [],

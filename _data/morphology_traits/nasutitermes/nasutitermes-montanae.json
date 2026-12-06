@@ -1,0 +1,53 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "唇基、上唇、上颚与触角（第 1 节略深）锈黄；",
+    "触角器官明显；",
+    "触角 16 节：第 3 节远短于第 2 节，且等于第 4 节，第 4 节更宽、近圆形；"
+   ],
+   "color": [
+    "头暗褐色、光亮；",
+    "腹部背板暗褐、无光泽，腹板中部带黄、两侧灰褐。"
+   ],
+   "eyes": [
+    "复眼大而突出；",
+    "单眼靠近复眼；"
+   ],
+   "fontanelle": [
+    "囟孔很小、三角形；",
+    "囟孔前有一横线状肌痕；"
+   ],
+   "head": [
+    "前胸背板（远）窄于去复眼的头宽，长于其宽度之半；"
+   ],
+   "labrum": [
+    "唇基、上唇、上颚与触角（第 1 节略深）锈黄；"
+   ],
+   "pilosity": [
+    "翅膜被细毛。"
+   ],
+   "pronotum": [
+    "前胸背板（远）窄于去复眼的头宽，长于其宽度之半；"
+   ],
+   "wings": [
+    "翅膜被细毛。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原文仅描述有翅成虫，未记载兵蚁与工蚁。",
+  "连翅体长、头长与头宽三项数值在 OCR 文本中均被打散，无法确认，故不列。",
+  "模式产地苏里南 Montana（Holmgren 采集）。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes montanae",
+ "source": {
+  "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Zoologischen Museum in Berlin 5(1): 1—324.",
+  "id": "S0607",
+  "locator": "pp. 292—293, Fig. 63"
+ },
+ "status": "ok",
+ "zh": "大山象白蚁"
+}

@@ -1,0 +1,76 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 20 节。"
+   ],
+   "eyes": [
+    "复眼小，小于头宽的 1/4；"
+   ],
+   "fontanelle": [
+    "囟圆而中等大。"
+   ],
+   "head": [
+    "复眼小，小于头宽的 1/4；",
+    "头壳有少量散布刚毛；"
+   ],
+   "pilosity": [
+    "头壳有少量散布刚毛；",
+    "后唇基具 6—8 根刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板前角成角并具尖突；"
+   ],
+   "wings": [
+    "翅短，中脉与肘脉端部明显。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 19 或 20 节。"
+   ],
+   "head": [
+    "头壳短至中等延长，两侧向前收缩；"
+   ],
+   "labrum": [
+    "上唇短，长与宽近等；"
+   ],
+   "postmentum": [
+    "后颏不收缩。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 20 节。"
+   ],
+   "fontanelle": [
+    "囟圆而相对小。"
+   ],
+   "head": [
+    "大型工蚁：头壳与后唇基有许多直立刚毛；"
+   ],
+   "mandibles": [
+    "上颚臼齿板较窄，基部凹口略大于 90°。"
+   ],
+   "pilosity": [
+    "大型工蚁：头壳与后唇基有许多直立刚毛；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫与 S. dirus、S. cearensis、S. aculeosus、S. chaquimayensis、S. tanygnathus 相似，与其中某些难以区分：S. dirus、S. cearensis、S. aculeosus 头部毛更短（S. aculeosus 囟更大、前胸背板不同）；",
+  "S. tanygnathus 触角 21 节；",
+  "S. chaquimayensis 见该种比较。",
+  "该种为森林种，在亚马逊地区似很常见，巢由 Emerson (1938) 描述。"
+ ],
+ "genus": "syntermes",
+ "latin": "Syntermes spinosus",
+ "source": {
+  "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+  "id": "S0163",
+  "locator": "p. 499-501"
+ },
+ "status": "ok",
+ "zh": "多刺聚白蚁"
+}

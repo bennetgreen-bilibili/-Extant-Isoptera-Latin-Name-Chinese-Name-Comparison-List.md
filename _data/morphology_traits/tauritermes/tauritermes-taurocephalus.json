@@ -1,0 +1,52 @@
+{
+ "basis": "species",
+ "castes": {
+  "nymph": {
+   "mandibles": [
+    "上颚与 Cryptotermes 属相同：左上颚基部第一加第二缘齿小于第三缘齿（图 57）；",
+    "右上颚第二缘齿后缘明显长于磨板（图 57）。"
+   ],
+   "wings": [
+    "前翅芽的中脉弱、未硬化，行于径分脉与肘脉之间直至翅端。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角窝前上方与下方均无角状突；",
+    "触角脊略隆起而圆；",
+    "触角 10—11 节；"
+   ],
+   "color": [
+    "前部深色并具刻纹；",
+    "复眼明显、无色素。"
+   ],
+   "eyes": [
+    "复眼明显、无色素。"
+   ],
+   "head": [
+    "额与头顶之间有一条极模糊的脊，不若 Procryptotermes 属那样锐利。",
+    "前缘隆起并覆盖头后部，深凹、波状、具锯齿。"
+   ],
+   "legs": [
+    "腿节不膨大。",
+    "胫节距 3:3:3。"
+   ],
+   "mandibles": [
+    "上颚细长，基部隆起显著。"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽；"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "tauritermes",
+ "latin": "Tauritermes taurocephalus",
+ "source": {
+  "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae. Bulletin of the American Museum of Natural History 122: 307–408（bulletin-american-museum-natural-history-122-307-408）",
+  "id": "S0728",
+  "locator": "条目"
+ },
+ "status": "ok",
+ "zh": "牛头牛白蚁"
+}

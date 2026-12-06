@@ -27,6 +27,95 @@
  },
  "isTypeSpecies": false,
  "latin": "Heterotermes philippinensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角、上唇与腹部较淡；",
+     "触角 17 节，被稀疏短毛，第 2、4、5 节近等长，第 3 节几乎为第 2 节之半。"
+    ],
+    "color": [
+     "头部淡黄色；"
+    ],
+    "eyes": [
+     "头毛中等，略长于宽，最宽处在复眼后方，向后收窄。",
+     "复眼小，近圆形，小眼面明显，位于头侧缘稍后，与头下缘的距离等于复眼直径之半。",
+     "复眼直径 0.26；"
+    ],
+    "head": [
+     "额腺孔小，位于唇基缝与头后缘之间约中点。",
+     "头宽 0.80；"
+    ],
+    "labrum": [
+     "触角、上唇与腹部较淡；",
+     "上唇长等于宽，端部钝圆，具 2—3 根短刚毛。",
+     "头连上唇长 1.10—1.12；"
+    ],
+    "measurements": [
+     "量度（mm）：翅长 9.10；",
+     "去翅体长 3.50—4.00；",
+     "头宽 0.80；",
+     "前翅长 7.80；"
+    ],
+    "pilosity": [
+     "上唇长等于宽，端部钝圆，具 2—3 根短刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板宽略大于长，略窄于头，最宽处在前面，前缘中部凹入，后缘近圆形。",
+     "中、后胸背板较前胸背板窄。",
+     "翅鳞与前胸背板等长；",
+     "前胸背板宽 0.74；"
+    ],
+    "wings": [
+     "翅鳞与前胸背板等长；",
+     "中脉位于翅中部附近，但较接近肘脉而非亚前缘脉。",
+     "去翅体长 3.50—4.00；",
+     "前翅长 7.80；",
+     "前翅宽 1.90。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角折断（未能计数）；"
+    ],
+    "color": [
+     "头部栗褐色；",
+     "上颚黑褐色。"
+    ],
+    "head": [
+     "头部与前胸背板毛稀疏，腹部毛较密。",
+     "头近长方形，侧缘弱外凸，后缘圆。"
+    ],
+    "labrum": [
+     "上唇、上颚基部与前胸背板较淡；",
+     "上唇披针形，具透明针状突。"
+    ],
+    "mandibles": [
+     "上唇、上颚基部与前胸背板较淡；",
+     "上颚近于平直，端部钩曲极弱。",
+     "后颏与上颚等长，最宽处在近端缘稍下，侧角明显突出，腰部在后 1/3。"
+    ],
+    "postmentum": [
+     "后颏与上颚等长，最宽处在近端缘稍下，侧角明显突出，腰部在后 1/3。"
+    ],
+    "pronotum": [
+     "头部与前胸背板毛稀疏，腹部毛较密。",
+     "前胸背板较头窄，前缘凸，具明显中位缺刻，后缘弱外凸。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "heterotermes",
+  "latin": "Heterotermes philippinensis",
+  "source": {
+   "citation": "Maiti, A taxonomic monograph on the world species of Termites (Memoirs of the Zoological Survey of India)",
+   "id": "S0720",
+   "locator": "条目"
+  },
+  "status": "ok",
+  "zh": "菲律宾异白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-philippinensis/",
  "rank": "species",
  "subspecies": [],

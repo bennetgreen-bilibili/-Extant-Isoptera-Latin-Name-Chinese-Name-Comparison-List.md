@@ -1,0 +1,45 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "（原文仅记蚁后）体色较 Eutermes major 浅；"
+   ],
+   "measurements": [
+    "体长与头长、头宽数值在 OCR 中被打散，不列。"
+   ],
+   "pronotum": [
+    "前胸背板后缘深凹；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "与 Eutermes major 的兵蚁几乎完全相似，但触角 13 节：第 3 节远长于第 2 节，却不及两倍长；"
+   ],
+   "color": [
+    "头与象鼻的褐色较浅。"
+   ],
+   "head": [
+    "头后部的沟几乎仅存痕迹。"
+   ],
+   "measurements": [
+    "头长 1.7—1.95 mm（频数峰原文排作「1.5—1.35」，显系 OCR 损坏，故不列）；",
+    "头宽 1.05—1.3 mm。"
+   ]
+  },
+  "worker": {}
+ },
+ "diagnosis": [
+  "原文以 Eutermes 13-articulatus 新种 发表（种名即「十三节」之意），图 37 为蚁后头部。",
+  "模式产地未见原文明确记载。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes tredecimarticulatus",
+ "source": {
+  "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Zoologischen Museum in Berlin 5(1): 1—324.",
+  "id": "S0607",
+  "locator": "pp. 256—257, Fig. 37"
+ },
+ "status": "ok",
+ "zh": "十三节象白蚁"
+}

@@ -27,6 +27,75 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes dentatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 11 节；"
+    ],
+    "eyes": [
+     "单眼与复眼相接；"
+    ],
+    "measurements": [
+     "（以下照引 Haviland 1898 第 375 页原记）雌性体长 4.5 mm；",
+     "翅长 4.3 mm、宽 1.1 mm；"
+    ],
+    "pronotum": [
+     "前胸背板肾形；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 10 节，另有一枚第 11 节的痕迹。"
+    ],
+    "color": [
+     "上颚红褐、向端部变黑；",
+     "体前胸背板带黄，其余发白并透出灰色肠内容物。"
+    ],
+    "head": [
+     "（原文注明可能为小型兵蚁）头黄红、前部染褐；",
+     "头近四方形，长几为宽的两倍，近圆柱形；"
+    ],
+    "labrum": [
+     "上唇伸过上颚之半；"
+    ],
+    "mandibles": [
+     "上颚红褐、向端部变黑；",
+     "上唇伸过上颚之半；",
+     "上颚相当短而强壮；"
+    ],
+    "measurements": [
+     "量度（mm）：体长 5、头连上颚长 2.00、头不连上颚长 1.67、头宽 0.91、前胸背板宽 0.84、前胸背板长 0.48。"
+    ],
+    "pilosity": [
+     "毛被极稀疏。"
+    ],
+    "pronotum": [
+     "体前胸背板带黄，其余发白并透出灰色肠内容物。",
+     "前胸背板约与头等宽，前缘强凹，两侧仅略向后收，后缘中部略凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头近四方形、几为长的两倍（原文作「长几为宽的两倍」）、近圆柱形，额部强烈下倾而呈双叶；",
+   "上唇伸过上颚之半；",
+   "上颚相当短而强壮；",
+   "触角 10 节，另有一枚第 11 节的痕迹。",
+   "前胸背板约与头等宽，前缘强凹，两侧仅略向后收，后缘中部略凹。",
+   "Holmgren 指出 G. hozawai 与本种最近。",
+   "另有一对带翅芽的幼体：很长而窄，褐色肠内容物透出体壁。"
+  ],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes dentatus",
+  "source": {
+   "citation": "Holmgren N. F. 1913. Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskaps-Akademiens Handlingar 50(2): 1–276. [in German]",
+   "id": "S0609",
+   "locator": "pp. 51—52"
+  },
+  "status": "ok",
+  "zh": "具齿树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-dentatus/",
  "rank": "species",
  "subspecies": [],

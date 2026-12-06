@@ -52,6 +52,65 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes llinquipatensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "颜色与刚毛同 E. chaquimayensis。"
+    ],
+    "eyes": [
+     "复眼中等大，略向背方位移；",
+     "单眼正圆、强突出，较贴近复眼；"
+    ],
+    "head": [
+     "头壳缝弱可见；"
+    ],
+    "measurements": [
+     "量度：头长 1.64 mm；",
+     "自横带前缘至后头 0.96 mm（体长与头宽数字 OCR 模糊，未录）。"
+    ],
+    "pilosity": [
+     "颜色与刚毛同 E. chaquimayensis。"
+    ],
+    "pronotum": [
+     "前胸背板前缘平直、中央弱缺刻，长为其宽的一半；"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "头壳黄褐色，前胸背板前缘带褐；",
+     "体弱黄褐色，觖角带黄，足白至稻草黄。"
+    ],
+    "measurements": [
+     "量度：体长约 4 mm；",
+     "头长 1.33 mm；",
+     "头宽 0.74 mm。"
+    ],
+    "pilosity": [
+     "头密被极细毛，并在鼻基与头顶有较长刚毛；",
+     "腹部背板有细毛，后缘有较长刚毛，腹板另被长毛。"
+    ],
+    "pronotum": [
+     "前胸背板鞍状不强，前缘不凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "小形种：兵蚁头长仅 1.33 mm、头宽 0.74 mm，体长约 4 mm；",
+   "鼻极粗且相对很长，额轮廓完全直；",
+   "有翅成虫头近正圆，复眼中等大、略向背方位移，单眼强突出。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes llinquipatensis",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+   "id": "S0607",
+   "locator": "pp. 224–225"
+  },
+  "status": "ok",
+  "zh": "林奎帕塔象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-llinquipatensis/",
  "rank": "species",
  "subspecies": [],

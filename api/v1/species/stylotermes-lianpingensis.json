@@ -27,6 +27,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes lianpingensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四至十五节，第一节大于第三节。"
+    ],
+    "color": [
+     "兵蚁头部深褐色带红，前胸背板较淡，腹部淡黄色，头壳被毛较疏，前胸背板中区毛约二十根。"
+    ],
+    "fontanelle": [
+     "头壳近长方形，两侧在前方稍狭，囟稍突起，复眼稍鼓，上唇半圆形。"
+    ],
+    "head": [
+     "头壳近长方形，两侧在前方稍狭，囟稍突起，复眼稍鼓，上唇半圆形。"
+    ],
+    "mandibles": [
+     "上颚末端稍弯；",
+     "左上颚内缘光滑，近中部下方有一小齿，右上颚近后方三分之一处也有一小齿，颚基峰不明显。"
+    ],
+    "pronotum": [
+     "前胸背板前缘呈宽V形凹口，后缘中央浅凹入，中纵线清楚。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes lianpingensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 236 号条目）"
+  },
+  "status": "ok",
+  "zh": "连平杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-lianpingensis/",
  "rank": "species",
  "subspecies": [],

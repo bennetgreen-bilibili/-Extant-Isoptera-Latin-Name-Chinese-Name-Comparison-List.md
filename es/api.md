@@ -30,6 +30,7 @@ Acceso JSON de solo lectura al catálogo por nombre, nivel de clasificación o s
 | `/api/v1/taxonomy.json` | Jerarquía de clados, familias, subfamilias y géneros con recuentos; sin detalle de especies |
 | `/api/v1/species/<slug>.json` | Registro completo de una especie o subespecie; 3089 archivos |
 | `/api/v1/genus/<slug>.json` | Registros de los miembros de un género (especies y subespecies), con su distribución; 326 archivos |
+| `/api/v1/morphology/<trait>.json` | Especies por rasgo morfológico (13 rasgos), con frases textuales y `b` (`species` / `genus`) |
 | `/data/name-issues.json` | Comparación con GBIF, Catalogue of Life y BSF, más decisiones manuales |
 
 El `<slug>` se deriva del nombre científico: género, epíteto específico y epíteto subespecífico unidos por guiones, en minúsculas. Por ejemplo, `Coptotermes formosanus` es `coptotermes-formosanus` y `Zootermopsis nevadensis nevadensis` es `zootermopsis-nevadensis-nevadensis`.
@@ -82,6 +83,7 @@ La tabla incluye dos variantes de escritura: nombre científico con autoría (po
 | `typeLocality` | Localidad tipo |
 | `classification` | `clade`, `family`, `subfamily`, `genus`, cada uno con `id`, `latin` y `zh`; `subfamily` es `null` si falta |
 | `distribution` | Distribución en `zh`, `en` y `es`; solo especies. `es` traduce los nombres de lugares con `_data/place_names_es.yml`; el resto del texto se mantiene en inglés |
+| `morphology` | Morfología estructurada: `basis` (`species` / `genus`), `status`, `castes` (soldado/obrera/alada/ninfa → frases textuales por rasgo), `diagnosis`, `source`; objeto vacío si no hay fuente |
 | `synonyms` | Matriz con `asPublished`, `name`, `authorship`, `reference`, `note`, `typeLocality`, `localityAlignment` |
 | `subspecies` | Matriz de subespecies; solo especies |
 | `parent` | `latin`, `zh`, `slug` de la especie parental; solo subespecies |

@@ -1,0 +1,59 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 15 节。"
+   ],
+   "head": [
+    "头壳背视近长方形、宽阔，前侧角圆、无瘤状突；",
+    "后颏棒状，长度超过头长之半，后部收窄成腰。"
+   ],
+   "labrum": [
+    "上唇不膨大、不对称，前缘近直，具宽基、粗壮而长的前侧突（刺状突）。"
+   ],
+   "legs": [
+    "足端距 3:2:2（前胫节背距有时不明显），跗节 4 节。"
+   ],
+   "postmentum": [
+    "后颏棒状，长度超过头长之半，后部收窄成腰。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形：前叶隆起、较后叶窄小，前缘凸，后缘近直，前后缘均无缺刻。",
+    "中胸与后胸背板窄于前胸背板。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "头壳背视近圆形，最宽处在触角基部；",
+    "触角 14–15 节；"
+   ],
+   "fontanelle": [
+    "囟板半透明、圆形；"
+   ],
+   "head": [
+    "头壳背视近圆形，最宽处在触角基部；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁触角 15 节（Indocapritermes 为 14 节）；",
+  "上唇前缘近直，具宽基、粗壮而长的前侧突（后者上唇侧突窄基、短而细）。",
+  "左内颚相对头长略长而细、末端不宽阔圆钝（后者较短粗、末端宽圆）；",
+  "右内颚端刃尖而上指（后者不太尖、近直）。",
+  "前胸背板前叶略隆起、前缘强凸而无缺刻（后者前叶不隆起、前缘微凸至近直、具弱中缺刻）；",
+  "后缘近直、不凹入（后者微凸、末端微凹）。",
+  "工蚁触角 14–15 节（后者 13–14 节）；",
+  "左磨板腹面可见小齿状突（后者无）。",
+  "消化道无马氏管结节、P1 短管状，与 Pericapritermes 类群一致，故归入该群（尽管其兵蚁触角为 15 节而非该类群常见的 14 节）。"
+ ],
+ "genus": "rinacapritermes",
+ "latin": "Rinacapritermes silvius",
+ "source": {
+  "citation": "Amina P., Rajmohana K., Dinesh K.P. & Asha G. 2022. Integrative taxonomic studies on Rinacapritermes Amina & Rajmohana, n. gen. (Blattodea: Isoptera: Termitidae: Termitinae) with two new species from India. Zoosystema 44(3): 109–124. https://doi.org/10.5252/zoosystema2022v44a3",
+  "id": "S0029",
+  "locator": "pp. 111–112（Morphological diagnosis / Description / Remarks）"
+ },
+ "status": "ok",
+ "zh": "林栖丽娜扭白蚁"
+}

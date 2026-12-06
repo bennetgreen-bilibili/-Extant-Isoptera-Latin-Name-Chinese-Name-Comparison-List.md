@@ -27,6 +27,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes planimentus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十七节。"
+    ],
+    "head": [
+     "头部淡黄，上颚赤褐，头壳毛被稀疏。",
+     "头壳长方形，头阔指数零点五八至零点六一，两侧近于平行，后段稍见放宽，后缘略呈弧形外凸。",
+     "上颚较直，颚端弯曲颇甚而弯端甚短，颚基峰存在，颚中段以下增粗，长度为零点五四至零点五七头壳长、零点九一至零点九七头宽。"
+    ],
+    "labrum": [
+     "上唇为尖矛状，末端半透明区作短针形，端毛与亚端毛俱在。"
+    ],
+    "postmentum": [
+     "后颏最宽处在前段七分之一至六分之一之间，前侧缘近于平行而后略张，腰区细长、两边平行，腰缩指数零点二七至零点三一。"
+    ],
+    "pronotum": [
+     "前胸背板略似梯形，宽约及长的一点五六至一点六六倍，前后缘近乎平直，前缘中央的V形凹刻甚浅，中区长毛四至六根。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名字母残缺，作 Reticuliter mes，实即散白蚁属 Reticulitermes，与本站现用属名相同。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes planimentus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 143 号条目）"
+  },
+  "status": "ok",
+  "zh": "平颏散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-planimentus/",
  "rank": "species",
  "subspecies": [],

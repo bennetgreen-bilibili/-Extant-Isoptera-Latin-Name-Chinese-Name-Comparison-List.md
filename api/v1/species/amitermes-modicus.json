@@ -31,6 +31,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes modicus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "antennae": [
+     "触角通常 14 节；",
+     "在 15 节的触角中，第 3 节很短并与第 4 节紧密愈合；"
+    ],
+    "color": [
+     "小型的种，头淡黄色，上颚短粗，中部附近具一倒钩状齿。",
+     "上颚强弯，齿几乎与上唇端部在同一线上，基部三分之一橙黄色，端部三分之二铁锈色。"
+    ],
+    "head": [
+     "头较长而深，两侧微圆，中部最宽，后部宽圆，毛很少而较长。"
+    ],
+    "labrum": [
+     "上唇钝圆锥形，长稍短于基部宽。"
+    ],
+    "measurements": [
+     "量度：全长 4.25—4.60 mm，头长（含上颚）1.68—1.83 mm，头长（至额唇基缝）1.06—1.13 mm，头宽 0.99—1.06 mm，前胸背板长 0.29—0.31 mm、宽 0.64—0.73 mm。"
+    ],
+    "postmentum": [
+     "后颏宽（0.33）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与食木弓白蚁（A. xylophagus）的区别在于头向前收窄更多，且触角通常少一节；",
+   "与新芽弓白蚁（A. neogermanus）的区别在于头短得多、上颚也较短。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes modicus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Hamitermes (Hamitermes) modicus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "中等弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-modicus/",
  "rank": "species",
  "subspecies": [],

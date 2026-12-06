@@ -1,0 +1,46 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 12 节，第 3 节与第 4 节等长，第 2 节较长；"
+   ],
+   "color": [
+    "头黄色，卵形、近长方形，两侧略圆，密被相当长的毛；"
+   ],
+   "head": [
+    "头黄色，卵形、近长方形，两侧略圆，密被相当长的毛；"
+   ],
+   "labrum": [
+    "上唇长度超过上颚长之半；"
+   ],
+   "mandibles": [
+    "上唇长度超过上颚长之半；"
+   ],
+   "measurements": [
+    "量度（mm）：头长 1.27—1.29，头宽 0.63—0.67，前胸背板长 0.28、宽 0.42，后足胫节长 0.51，左上颚长 0.50。"
+   ],
+   "pronotum": [
+    "前胸背板前缘明显凹缺。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 12 节，第 3 节有分裂的迹象；"
+   ],
+   "measurements": [
+    "头宽 0.72—0.78 mm，后足胫节长 0.44 mm。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "microtermes",
+ "latin": "Microtermes pusillus",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+  "id": "S0075",
+  "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+ },
+ "status": "ok",
+ "zh": "极小小白蚁"
+}

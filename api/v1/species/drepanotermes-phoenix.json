@@ -31,6 +31,77 @@
  },
  "isTypeSpecies": false,
  "latin": "Drepanotermes phoenix",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 17 节，节伸长；"
+    ],
+    "color": [
+     "体色多少较深。",
+     "眼后有浅色眼斑。",
+     "前胸背板略窄于头，同色；"
+    ],
+    "head": [
+     "头长方形，平凸；"
+    ],
+    "labrum": [
+     "上唇卵形，略尖。"
+    ],
+    "mandibles": [
+     "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。"
+    ],
+    "measurements": [
+     "头长方形，平凸；"
+    ],
+    "pronotum": [
+     "前胸背板略窄于头，同色；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角后具浅色眼斑。",
+     "触角 18 节，第 2 节长等于第 3、4 节之和，第 3 节明显长于第 4 节，第 5 节略长于第 3 节。"
+    ],
+    "color": [
+     "与兵蚁同大或稍大，体色相同，足长。",
+     "触角后具浅色眼斑。",
+     "后唇基很大、隆起，边缘浅色；",
+     "上唇宽大于长，色浅。"
+    ],
+    "eyes": [
+     "单眼有痕迹。"
+    ],
+    "fontanelle": [
+     "囟非常明显；"
+    ],
+    "labrum": [
+     "上唇宽大于长，色浅。"
+    ],
+    "pronotum": [
+     "前胸背板远较头窄。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "体型相对较大；",
+   "有翅成虫未知。",
+   "兵蚁头长方形、平凸，后唇基二叶状，上唇卵形而略尖，上颚很长、强烈镰状弯曲且细，几在中部具 1 枚垂直于内缘的长而斜截的齿；",
+   "触角 17 节；",
+   "前胫 3 端距。",
+   "工蚁头大、宽卵形，囟与矢状缝很显著，后唇基很大而隆起，触角 18 节。"
+  ],
+  "genus": "drepanotermes",
+  "latin": "Drepanotermes phoenix",
+  "source": {
+   "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
+   "id": "S0033",
+   "locator": "pp. 89–90（Untergattung Drepanotermes；Imago unbekannt、Soldat、Arbeiter）"
+  },
+  "status": "ok",
+  "zh": "凤凰镰白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-phoenix/",
  "rank": "species",
  "subspecies": [],

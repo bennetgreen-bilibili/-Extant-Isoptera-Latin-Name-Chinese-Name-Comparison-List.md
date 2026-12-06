@@ -21,6 +21,26 @@
   "subfamily": null
  },
  "latin": "Zootermopsis nevadensis nuttingi",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角多于 20 节；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "zootermopsis",
+  "latin": "Zootermopsis nevadensis nuttingi",
+  "source": {
+   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
+   "id": "S0101",
+   "locator": "couplet 2, pp. 4–11"
+  },
+  "status": "ok",
+  "zh": "纳丁亚种"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/zootermopsis-nevadensis-nuttingi/",
  "parent": {
   "latin": "Zootermopsis nevadensis",

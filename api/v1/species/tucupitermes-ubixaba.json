@@ -52,6 +52,65 @@
  },
  "isTypeSpecies": true,
  "latin": "Tucupitermes ubixaba",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "worker": {
+    "antennae": [
+     "触角 13 节，I<II，III 短于其余各节。"
+    ],
+    "color": [
+     "头壳深黄，具向顶区汇合的深色纵肌痕；"
+    ],
+    "head": [
+     "头壳深黄，具向顶区汇合的深色纵肌痕；",
+     "后唇基小、略膨，刚毛与头壳者同大；",
+     "前胸背板宽于头宽之半，边缘多刚毛；"
+    ],
+    "labrum": [
+     "上唇凸，长于后唇基与唇基之和，刚毛较粗。"
+    ],
+    "legs": [
+     "胫节较腿节色浅，前表面多不规则刺；",
+     "前足基节前面具一列明显的刺状刚毛。"
+    ],
+    "mandibles": [
+     "上颚粗壮：左上颚端齿短于 M1+2；"
+    ],
+    "measurements": [
+     "量度：种级（Table 1，20 头工蚁）。"
+    ],
+    "pilosity": [
+     "头壳刚毛少、大小不一，后区无刚毛；",
+     "后唇基小、略膨，刚毛与头壳者同大；",
+     "上唇凸，长于后唇基与唇基之和，刚毛较粗。",
+     "中、后胸背板侧缘与后缘具刚毛。",
+     "前足基节前面具一列明显的刺状刚毛。",
+     "腹部半透明，背板与腹板被许多大小不一的刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板宽于头宽之半，边缘多刚毛；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "左上颚切缘长为端齿至 M1+2 距离的 2 倍；",
+   "stomodeal valve 长为 crop 的 2 倍；",
+   "Malpighian ampullae 发达，右腹视与背视均可见；",
+   "mesenteric tongue 长而略呈球状，达腹部中线；",
+   "P1 与 P3 的连接在任何体视下均不可见，仅见一小的双叶 seating。",
+   "为该亚科目前已知体型最大者（文题即称 the largest Apicotermitinae）。"
+  ],
+  "genus": "tucupitermes",
+  "latin": "Tucupitermes ubixaba",
+  "source": {
+   "citation": "Almeida-Azevedo R.; Acioli A. N. S.; Heleodoro R.; Morais J. W.; Brown G. G.; Kille P.; Cunha L.; Azevedo R. A. 2025. Tucupitermes, the largest Apicotermitinae (Isoptera, Termitidae) from the Amazon Rainforest. Zootaxa 5633(1): 186–194. doi 10.11646/zootaxa.5633.1.11",
+   "id": "S0055",
+   "locator": "Tucupitermes gen. nov. — Description: Imago / Genus Diagnosis / Genus Description (Worker) / Digestive tube（Zootaxa 5633: 187–191）"
+  },
+  "status": "ok",
+  "zh": "乌比沙巴黄汁白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tucupitermes-ubixaba/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,77 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes microps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 19 节，基节最大，与第二节均呈圆柱形，第三节最短，其余各节稍大而较圆。"
+    ],
+    "color": [
+     "体暗褐，头稍深；",
+     "腹面淡褐黄，两侧较深；",
+     "口器、下颚须与足较腹面稍深，余与腹面同色；",
+     "腹部两侧及节间膜白色。",
+     "唇基小，较额色淡，微膨，中央具一暗色纵线；"
+    ],
+    "eyes": [
+     "自上颚端至颈后之长等于两复眼端间距；",
+     "单眼前内侧具一点状凹。",
+     "复眼甚小，突出不明显。",
+     "单眼近圆，与复眼相距其直径或更远。"
+    ],
+    "fontanelle": [
+     "头平，无囟点，有时具一圆点状微隆的痕迹；"
+    ],
+    "head": [
+     "前胸背板较连眼头宽窄约四分之一，半圆形；"
+    ],
+    "labrum": [
+     "上唇舌形，短。"
+    ],
+    "legs": [
+     "股节与胫节分别长约 2.2 与 2.4 mm。"
+    ],
+    "mandibles": [
+     "自上颚端至颈后之长等于两复眼端间距；"
+    ],
+    "measurements": [
+     "股节与胫节分别长约 2.2 与 2.4 mm。",
+     "翅展 43—44 mm；",
+     "连翅体长 23 mm；",
+     "翅长 21 mm，宽 5.5 mm；",
+     "体连头长 12 mm。"
+    ],
+    "pilosity": [
+     "全体尤其前胸背板密被细毛。"
+    ],
+    "postmentum": [
+     "口器、下颚须与足较腹面稍深，余与腹面同色；"
+    ],
+    "pronotum": [
+     "前胸背板较连眼头宽窄约四分之一，半圆形；",
+     "全体尤其前胸背板密被细毛。"
+    ],
+    "wings": [
+     "前翅中脉与亚中脉平行而近，向外仅微分歧；",
+     "中脉在末三分之一分叉，以约六条脉达翅下端；",
+     "后翅中脉自亚前缘脉近翅鳞处分出。",
+     "翅展 43—44 mm；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes microps",
+  "source": {
+   "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. https://archive.org/details/bub_gb_nyUqAAAAYAAJ",
+   "id": "S0118",
+   "locator": "条目（Monographie-der-Termiten-Afrikas）"
+  },
+  "status": "ok",
+  "zh": "小眼土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-microps/",
  "rank": "species",
  "subspecies": [],

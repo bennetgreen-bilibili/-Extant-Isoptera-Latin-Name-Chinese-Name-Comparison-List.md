@@ -31,6 +31,60 @@
  },
  "isTypeSpecies": false,
  "latin": "Macrotermes hainanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十七节，第三节为第二节的一点五至二倍；",
+     "小兵头、上唇与触角橙黄，上颚红褐；",
+     "触角十七节，第三节几等于第二节；"
+    ],
+    "color": [
+     "大兵头红棕，上颚黑褐，触角与前胸背板褐黄，中、后胸及腹淡褐黄，足黄白；",
+     "囟在中部稍前，为褐色小点；"
+    ],
+    "fontanelle": [
+     "囟在中部稍前，为褐色小点；"
+    ],
+    "head": [
+     "头近长方形，中部最宽，后缘平直；",
+     "头近长方形而后缘近平；"
+    ],
+    "labrum": [
+     "上唇两侧约十根长刚毛，后唇基三至四根，胸腹背板仅疏毛。",
+     "上唇椭圆，透明端三角形而顶尖；",
+     "小兵头、上唇与触角橙黄，上颚红褐；",
+     "上唇两侧八至十根刚毛；"
+    ],
+    "mandibles": [
+     "上颚粗壮，顶端内弯，左上颚基部数缺刻；",
+     "上颚细长较直；"
+    ],
+    "pilosity": [
+     "上唇两侧约十根长刚毛，后唇基三至四根，胸腹背板仅疏毛。",
+     "上唇两侧八至十根刚毛；"
+    ],
+    "postmentum": [
+     "后颏长，前部收缩，腰部之前最宽，以下平行而前缘最狭。"
+    ],
+    "pronotum": [
+     "前胸背板最宽，前后缘凹刻明显；",
+     "前胸前侧角圆钝，中、后胸侧角尖锐。",
+     "前胸背板前侧角宽叶形。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "macrotermes",
+  "latin": "Macrotermes hainanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 302 号条目）"
+  },
+  "status": "ok",
+  "zh": "海南大白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-hainanensis/",
  "rank": "species",
  "subspecies": [],

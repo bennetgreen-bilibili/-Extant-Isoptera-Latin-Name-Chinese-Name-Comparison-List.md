@@ -31,6 +31,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Niuginitermes liklik",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12 节，第 3 节最细；"
+    ],
+    "color": [
+     "头壳橙色，鼻突色较深；"
+    ],
+    "head": [
+     "头侧与后缘略扁；",
+     "鼻突基部具 4 根长刚毛，头顶 4 根，两侧各 2 根、位于侧方，并散布多数短毛。"
+    ],
+    "pilosity": [
+     "鼻突基部具 4 根长刚毛，头顶 4 根，两侧各 2 根、位于侧方，并散布多数短毛。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "大型工蚁左颚指数 0.45，上颚齿式、肠瓣（EVA）结构与肠道构型均与属征吻合。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "种级鉴定依据兵蚁与工蚁的形态组合。",
+   "兵蚁单型，头壳橙色、鼻突色较深，头侧与后缘略扁；",
+   "触角 12 节，第 3 节最细；",
+   "鼻突基部 4 根长刚毛，头顶 4 根，两侧各 2 根并位于侧方，另有散布的短毛。",
+   "工蚁二型，大型工蚁左颚指数 0.45。"
+  ],
+  "genus": "niuginitermes",
+  "latin": "Niuginitermes liklik",
+  "source": {
+   "citation": "Jose Emmanuel I. De Luna; Nan‐Yao Su; Rudolf H. Scheffrahn 2026. Jose Emmanuel I. De Luna; Nan‐Yao Su; Rudolf H. Scheffrahn 2026. A new record for Niuginitermes liklik Roisin & Pasteels, 1996 (Isoptera, Termitidae, Nasutitermitinae) from the Philippines. 10.15560/22.5.840. 10.15560/22.5.840",
+   "id": "S0477",
+   "locator": "条目（Jose Emmanuel I. De Luna、Nan‐Yao Su、Rudolf H. Scheffrahn 2026）"
+  },
+  "status": "ok",
+  "zh": "小新几内亚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/niuginitermes-liklik/",
  "rank": "species",
  "subspecies": [],

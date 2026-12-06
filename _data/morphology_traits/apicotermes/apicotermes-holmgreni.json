@@ -1,0 +1,27 @@
+{
+ "basis": "species",
+ "castes": {},
+ "diagnosis": [
+  "以蚁后形态定名：头与前胸背板褐黑，头、胸、腹的毛与刚毛基部有浅色小点；",
+  "后唇基有一条中纵黑线；",
+  "前胸背板具宽的 Y 形沟，沟的分支同前胸背板色、中干深色。",
+  "头顶有许多长刚毛与大量短毛，但不形成明显的毛垫。",
+  "与 A. trägårdhi 最近，与 A. arquieri 较远（后者头面较光亮、头与后唇基较宽）。",
+  "蚁后（morphotype，图 5）：头与前胸背板褐黑，头、胸、腹的刚毛与毛基部有浅色小点；",
+  "后唇基有一条中纵深色线。",
+  "前胸背板具宽的 Y 形沟，沟的分支与前胸背板同色，中干深色。",
+  "腹背板褐色；",
+  "腹板褐色，前部有一白斑。",
+  "前胸背板与翅芽有许多长刚毛及短毛。",
+  "背板与腹板两侧有中等长的刚毛，中部有散布的短刚毛与毛，这些毛向后延伸覆盖在每节背板后缘的白色部分上。"
+ ],
+ "genus": "apicotermes",
+ "latin": "Apicotermes holmgreni",
+ "source": {
+  "citation": "Emerson A. E. 1956. Ethospecies, ethotypes, taxonomy, and evolution of Apicotermes and Allognathotermes (Isoptera, Termitidae). American Museum Novitates No. 1771: 1–31.",
+  "id": "S0707",
+  "locator": "pp. 12–13 / Ethospecies,-ethotypes,-taxonomy,-and-evolution-of-Apicotermes-and-Allognathoter"
+ },
+ "status": "no_source",
+ "zh": "霍姆格伦尖白蚁"
+}

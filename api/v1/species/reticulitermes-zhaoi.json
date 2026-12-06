@@ -27,6 +27,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes zhaoi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五至十六节。"
+    ],
+    "color": [
+     "头黄褐，上颚褐色带红，胸部与腹部淡黄。"
+    ],
+    "head": [
+     "头壳长方形，头阔指数零点五三至零点五九，两侧平行。",
+     "上颚末端弯出较长，左颚长不及头宽，但长于头壳之半，缺颚基峰。",
+     "后颏较长，长约为腰狭的八至十倍，腰狭与头宽之比约为一比六至七，腰缩指数零点三一至零点三七。"
+    ],
+    "labrum": [
+     "上唇尖矛状，长约为宽的一点二四倍，末端尖圆，生两根长端毛，亚端毛细微，多数缺侧端毛。"
+    ],
+    "pilosity": [
+     "前胸背板宽约为长的一点五倍，前后缘几乎平直，前缘中央有V形浅凹，后缘中央微凹，两侧缘稍向后斜，中区长刚毛近四十根。"
+    ],
+    "postmentum": [
+     "后颏较长，长约为腰狭的八至十倍，腰狭与头宽之比约为一比六至七，腰缩指数零点三一至零点三七。"
+    ],
+    "pronotum": [
+     "前胸背板宽约为长的一点五倍，前后缘几乎平直，前缘中央有V形浅凹，后缘中央微凹，两侧缘稍向后斜，中区长刚毛近四十根。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名印作 Reticuliter mes，系 Reticulitermes 之讹拼，现归入散白蚁属 Reticulitermes。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes zhaoi",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 199 号条目）"
+  },
+  "status": "ok",
+  "zh": "赵氏散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-zhaoi/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,76 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节。"
+   ],
+   "color": [
+    "体黄褐色，头部、前胸背板与腹部背片色较深，腹面较浅。",
+    "翅透明，仅前缘及其翅脉带黄褐色；"
+   ],
+   "eyes": [
+    "复眼较大，单眼小、斜向前方；"
+   ],
+   "head": [
+    "头卵形，明显长大于宽；"
+   ],
+   "measurements": [
+    "带翅体长 10.30–11.00 mm，前翅连鳞片长 9.20–9.60 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘明显凹入，后缘圆，中央近平直。"
+   ],
+   "wings": [
+    "翅透明，仅前缘及其翅脉带黄褐色；",
+    "前翅径分脉具 7 条前支，中脉在翅中部外方与径分脉相接，肘脉约 14 支；",
+    "后翅径分脉仅 3 条前支。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 12 节。"
+   ],
+   "color": [
+    "头壳前部深黑色、后部黄褐色；",
+    "上颚黑色，触角与下颚须浅黄褐色。"
+   ],
+   "head": [
+    "头近方形，略宽于高；"
+   ],
+   "legs": [
+    "前足胫节端部 3 距，第三距小而光滑。"
+   ],
+   "measurements": [
+    "体长 3.50–4.50 mm，头连上颚长 1.62–1.66 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘上翘，前缘角状深凹，后缘直。"
+   ]
+  },
+  "worker": {
+   "color": [
+    "体白色，上颚端部褐色。"
+   ],
+   "mandibles": [
+    "右颚内缘具两个小钝齿，基部的位于上颚中部。"
+   ],
+   "measurements": [
+    "体长与头宽随发育阶段变异较大。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "本种有翅成虫体型明显大于同属的家白蚁（Cryptotermes domesticus），带翅体长 10.30–11.00 mm；",
+  "兵蚁头连上颚长 1.62–1.66 mm、体长 3.50–4.50 mm，上颚亦较家白蚁为长。"
+ ],
+ "genus": "cryptotermes",
+ "latin": "Cryptotermes sumatrensis",
+ "source": {
+  "citation": "Kemner N. A. 1930. Fauna Sumatrensis (Bijdrage No. 66). TERMITIDAE. https://www.biodiversitylibrary.org/part/66372",
+  "id": "S0487",
+  "locator": "pp. 301-305"
+ },
+ "status": "ok",
+ "zh": "苏门答腊堆砂白蚁"
+}

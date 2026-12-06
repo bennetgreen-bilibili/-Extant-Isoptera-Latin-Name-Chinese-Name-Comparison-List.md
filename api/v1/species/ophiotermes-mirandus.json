@@ -31,6 +31,105 @@
  },
  "isTypeSpecies": false,
  "latin": "Ophiotermes mirandus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 16 节，第 3 节最小；"
+    ],
+    "color": [
+     "额部与头近同色，大，后缘强弯、前缘截形；",
+     "翅黑褐、脉明显；",
+     "腹板一色、污黄。"
+    ],
+    "eyes": [
+     "单眼近圆，与眼相距约一复眼径；"
+    ],
+    "head": [
+     "头卵形，向前收窄，中央具一小点；",
+     "额部与头近同色，大，后缘强弯、前缘截形；",
+     "头长约较两眼尖间的宽长 1/3；"
+    ],
+    "mandibles": [
+     "左上颚第 1 齿极大；"
+    ],
+    "measurements": [
+     "头长约较两眼尖间的宽长 1/3；",
+     "量度：翅长 10—11 mm、宽 3.1—3.35 mm；",
+     "体连头长 6—8 mm；",
+     "体长连翅 12—13 mm；",
+     "翅展 23—24 mm。"
+    ],
+    "pronotum": [
+     "前胸背板半圆形，后缘内凹、前缘微隆、中部不凹；",
+     "前胸背板窄于头，前叶极短。"
+    ],
+    "wings": [
+     "翅黑褐、脉明显；",
+     "翅展 23—24 mm。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "头淡黄，短矩形；",
+     "上颚长而窄、近棒状、微呈 S 形，内缘中部之上加厚，端部内弯，基部淡黄、向外渐转红黑，约与头等长；"
+    ],
+    "head": [
+     "头淡黄，短矩形；",
+     "前胸背板小，宽约等于头宽，前叶短于后叶。"
+    ],
+    "labrum": [
+     "上唇略长于宽，前缘深凹，长约上颚长的 1/3；"
+    ],
+    "mandibles": [
+     "上唇略长于宽，前缘深凹，长约上颚长的 1/3；",
+     "上颚长而窄、近棒状、微呈 S 形，内缘中部之上加厚，端部内弯，基部淡黄、向外渐转红黑，约与头等长；",
+     "头连上颚 3.5—3.9 mm。"
+    ],
+    "measurements": [
+     "体长连头 7 mm；",
+     "头连上颚 3.5—3.9 mm。"
+    ],
+    "pilosity": [
+     "额斜截、上缘隆起，额腺窝密被毛；"
+    ],
+    "pronotum": [
+     "前胸背板小，宽约等于头宽，前叶短于后叶。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "头淡黄，额囊大；"
+    ],
+    "head": [
+     "头淡黄，额囊大；"
+    ],
+    "mandibles": [
+     "上颚第 1 齿大；"
+    ],
+    "pronotum": [
+     "前胸背板鞍形。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "ophiotermes",
+  "latin": "Ophiotermes mirandus",
+  "source": {
+   "citation": "Sjöstedt Y. 1911. Zur Termitenfauna Kongos. Entomologisk Tidskrift 32: 137–170. https://archive.org/details/entomologisktids3132191011ento",
+   "id": "S0535",
+   "locator": "p. 162—165（Zur-Termitenfauna-Kongos）"
+  },
+  "status": "ok",
+  "zh": "惊奇蛇白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ophiotermes-mirandus/",
  "rank": "species",
  "subspecies": [],

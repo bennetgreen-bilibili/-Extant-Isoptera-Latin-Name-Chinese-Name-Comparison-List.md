@@ -30,6 +30,7 @@ single_lang: true
 | `/api/v1/taxonomy.json` | 支系 → 科 → 亚科 / 属的层级与计数，不含种级明细 |
 | `/api/v1/species/<slug>.json` | 单个种或亚种的完整记录，共 3089 个 |
 | `/api/v1/genus/<slug>.json` | 单个属的成员明细（种与亚种），含每条的分布，共 326 个 |
+| `/api/v1/morphology/<trait>.json` | 按形态特性索引的物种清单（13 个特性），每条含逐字句子与 `b`（species / genus） |
 | `/data/name-issues.json` | 与 GBIF、Catalogue of Life、BSF 的名称对照及人工裁定 |
 
 `<slug>` 由学名生成：属名、种加词、亚种加词依次用连字符连接，全部小写。例如 `Coptotermes formosanus` 对应 `coptotermes-formosanus`，`Zootermopsis nevadensis nevadensis` 对应 `zootermopsis-nevadensis-nevadensis`。
@@ -82,6 +83,7 @@ def normalize(name):
 | `typeLocality` | 模式产地 |
 | `classification` | `clade`、`family`、`subfamily`、`genus` 四级，每级含 `id`、`latin`、`zh`；无亚科时 `subfamily` 为 `null` |
 | `distribution` | `zh`、`en`、`es` 三种文字的分布；仅种级有。`es` 的地名按 `_data/place_names_es.yml` 换成西语，其余词句保留英文原文 |
+| `morphology` | 结构化形态特征：`basis`（`species` / `genus`）、`status`、`castes`（兵蚁/工蚁/有翅成虫/若虫 → 头部、触角等逐字句子）、`diagnosis`、`source`；无来源时为空对象 |
 | `synonyms` | 异名数组，含 `asPublished`、`name`、`authorship`、`reference`、`note`、`typeLocality`、`localityAlignment` |
 | `subspecies` | 亚种数组，仅种级有 |
 | `parent` | 所属种的 `latin`、`zh`、`slug`；仅亚种有 |

@@ -1,0 +1,21 @@
+{
+ "basis": "species",
+ "castes": {},
+ "diagnosis": [
+  "兵蚁上颚自缘齿至端部的上、下表面具细颗粒，在适当光线下近端部与近缘齿处可见细条纹，符合 Lepidotermes 属征。",
+  "左颚磨板上的齿状突前伸程度不及 L. goliathi，但比 Nitiditermes berghei 更前伸。",
+  "上唇中部凹陷不及 N. berghei 深，两侧尖亦不及其尖锐。",
+  "兵蚁后颏侧面观不规则，额部侧面观较陡。",
+  "有翅成虫—工蚁左上颚自端部至第一缘齿的距离，约等于第一缘齿尖至第三缘齿尖的距离；",
+  "作者据此认为本种可能属于一个接近 Fastigitermes 的新属。"
+ ],
+ "genus": "lepidotermes",
+ "latin": "Lepidotermes planifacies",
+ "source": {
+  "citation": "Emerson 1960, New Termitinae from the Ethiopian Region, American Museum Novitates 1988",
+  "id": "S0100",
+  "locator": "条目"
+ },
+ "status": "no_source",
+ "zh": "扁形鳞白蚁"
+}

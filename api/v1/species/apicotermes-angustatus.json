@@ -31,6 +31,90 @@
  },
  "isTypeSpecies": false,
  "latin": "Apicotermes angustatus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "color": [
+     "翅面尤其基部暗色、细点状；"
+    ],
+    "measurements": [
+     "前翅长 12.5 mm。"
+    ],
+    "wings": [
+     "前翅：前缘与径分脉之间的区在基部异常宽；",
+     "中脉自翅鳞独立发出，具 6–8 支；",
+     "肘脉约 14 条密列脉，均达翅后缘，其中内侧 8–9 条略被遮盖；",
+     "后翅：径脉较前翅者短；",
+     "中脉在内 1/3 具较粗的前副脉，向翅端或后缘发出 4–5 支；",
+     "其余同前翅。",
+     "翅面尤其基部暗色、细点状；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 3 节约为第 2 节之半，第 4 节略短于第 2 节。"
+    ],
+    "color": [
+     "前胸背板淡黄硬化，较头窄，浅鞍形，前叶大，前、后缘微凹。",
+     "腹部可见深色肠内容物；"
+    ],
+    "fontanelle": [
+     "囟小但明显，周围无毛。"
+    ],
+    "labrum": [
+     "上唇较宽、舌形，具一短、圆、白色、被毛的端部。"
+    ],
+    "legs": [
+     "前足基节具一前向的齿状突起。"
+    ],
+    "mandibles": [
+     "上颚短而很强壮，端部相当强地内弯；",
+     "左颚端部与中部具 3 个齿瘤，最外者最大，约位于上颚端部的中段；"
+    ],
+    "pilosity": [
+     "上唇较宽、舌形，具一短、圆、白色、被毛的端部。"
+    ],
+    "pronotum": [
+     "前胸背板淡黄硬化，较头窄，浅鞍形，前叶大，前、后缘微凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节，第 3 节短；"
+    ],
+    "color": [
+     "头（很）宽，近圆形，色浅；"
+    ],
+    "fontanelle": [
+     "囟板约在头中部；"
+    ],
+    "mandibles": [
+     "上颚第一齿大于第二齿，但不大；"
+    ],
+    "pronotum": [
+     "前胸背板前叶很大，鞍形；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫在原文中仅翅可知：前翅前缘与径分脉之间基部异常宽，径脉甚发达并发出 1–2 条前支，中脉 6–8 支，肘脉约 14 条密列脉。",
+   "兵蚁头延长、长方形，长约宽的 1.5 倍，额平并略呈三角形凹陷，囟小、明显、周围无毛；",
+   "上颚短而很强壮；",
+   "触角 14 节；",
+   "前足基节具前向的齿状突起。",
+   "工蚁头很宽、近圆形、色浅，后唇基基片很大而强隆起，触角 15 节，前足基节具大的齿状突起。"
+  ],
+  "genus": "apicotermes",
+  "latin": "Apicotermes angustatus",
+  "source": {
+   "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
+   "id": "S0033",
+   "locator": "pp. 104–105（Gattung Apicotermes n. g.；Imago、Soldat、Arbeiter）"
+  },
+  "status": "ok",
+  "zh": "狭窄尖白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/apicotermes-angustatus/",
  "rank": "species",
  "subspecies": [],

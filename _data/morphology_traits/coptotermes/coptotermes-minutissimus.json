@@ -1,0 +1,47 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 2 节长于第 3 节，第 3 节短于第 4 节。"
+   ],
+   "color": [
+    "头淡黄褐色，上颚外缘褐色；"
+   ],
+   "fontanelle": [
+    "囟（fontanelle）管状，较小，其开口外缘不外突。"
+   ],
+   "labrum": [
+    "上唇端部明亮渐尖。"
+   ],
+   "pilosity": [
+    "各腹背板后缘具一行长刚毛，其余毛不规则。"
+   ],
+   "postmentum": [
+    "后颏收窄不强烈，前部小而宽。"
+   ],
+   "pronotum": [
+    "前胸背板长大于宽之半，弱鞍形，边缘拱起并具一浅中缺。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "本种迄今仅知兵蚁；",
+  "其前胸背板略呈鞍形（saddle-shaped），此特征使其区别于巴布亚区（Papuan region）所有其他乳白蚁属（Coptotermes）种类。",
+  "量度（兵蚁，mm）：头长（含上颚）1.80—1.85；",
+  "头长（不含上颚）1.13—1.22；",
+  "头宽 0.99—1.02；",
+  "前胸背板宽 0.59—0.63；",
+  "前胸背板长 0.31—0.35。",
+  "模式标本已不可查（原文 Types: Not traceable）。"
+ ],
+ "genus": "coptotermes",
+ "latin": "Coptotermes minutissimus",
+ "source": {
+  "citation": "Memoirs of the Zoological Survey of India（乳白蚁属 Coptotermes 条目，据 Kemner 1934 描述）",
+  "id": "S0720",
+  "locator": "条目"
+ },
+ "status": "ok",
+ "zh": "最小乳白蚁"
+}

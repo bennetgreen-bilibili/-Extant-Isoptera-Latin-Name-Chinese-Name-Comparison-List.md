@@ -30,6 +30,7 @@ Read-only JSON access to the checklist by name, classification level or slug. Th
 | `/api/v1/taxonomy.json` | Clade, family, subfamily and genus hierarchy with counts; no species detail |
 | `/api/v1/species/<slug>.json` | One species or subspecies record; 3089 files |
 | `/api/v1/genus/<slug>.json` | Member records of one genus (species and subspecies), each with its distribution; 326 files |
+| `/api/v1/morphology/<trait>.json` | Species listed by morphology trait (13 traits), each with verbatim sentences and `b` (`species` / `genus`) |
 | `/data/name-issues.json` | Name comparisons against GBIF, Catalogue of Life and BSF, plus manual decisions |
 
 `<slug>` is derived from the scientific name: genus, species epithet and subspecies epithet joined by hyphens, all lowercase. For example `Coptotermes formosanus` is `coptotermes-formosanus`, and `Zootermopsis nevadensis nevadensis` is `zootermopsis-nevadensis-nevadensis`.
@@ -82,6 +83,7 @@ The table also carries two spelling variants: scientific name plus authorship (f
 | `typeLocality` | Type locality |
 | `classification` | `clade`, `family`, `subfamily`, `genus`, each with `id`, `latin` and `zh`; `subfamily` is `null` when absent |
 | `distribution` | Distribution in `zh`, `en` and `es`; species only. `es` localizes place names via `_data/place_names_es.yml`; other words stay in English |
+| `morphology` | Structured morphology: `basis` (`species` / `genus`), `status`, `castes` (soldier/worker/alate/nymph → verbatim sentences by trait), `diagnosis`, `source`; an empty object when no source exists |
 | `synonyms` | Array with `asPublished`, `name`, `authorship`, `reference`, `note`, `typeLocality`, `localityAlignment` |
 | `subspecies` | Array of subspecies; species only |
 | `parent` | `latin`, `zh`, `slug` of the parent species; subspecies only |

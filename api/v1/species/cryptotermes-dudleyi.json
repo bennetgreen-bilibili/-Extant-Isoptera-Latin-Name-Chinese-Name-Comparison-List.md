@@ -27,6 +27,29 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes dudleyi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "eyes": [
+     "有翅成虫的单眼较发达，其短径与单眼至触角窝的距离大体相当，二者近于等长。",
+     "复眼位置偏低，复眼下缘至头壳下缘的间距等于复眼直径，或略小于该直径。"
+    ],
+    "mandibles": [
+     "上颚轮廓近方形，左右两颚各生二枚缘齿。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes dudleyi",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 5 号条目）"
+  },
+  "status": "ok",
+  "zh": "长颚堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-dudleyi/",
  "rank": "species",
  "subspecies": [],

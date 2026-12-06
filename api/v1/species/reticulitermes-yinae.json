@@ -27,6 +27,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes yinae",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十七节。"
+    ],
+    "head": [
+     "头部黄褐，上颚赤褐，头壳具毛。",
+     "头壳长方形，头阔指数零点五八至零点六零，两侧近于平行，后段稍放宽，后缘中段平直，后侧角宽圆。",
+     "上颚粗壮，颚端弯曲颇甚，颚基峰明显，长度为零点五五至零点五七头壳长、零点九二至零点九八头宽。"
+    ],
+    "labrum": [
+     "上唇尖矛状，末端半透明区为乳头状小尖突，端毛存在，亚端毛几乎不能察见。"
+    ],
+    "postmentum": [
+     "后颏宽区在前段七分之一至六分之一之间，前侧边近梯形并向后张，腰区狭长、两边平行，腰缩指数零点三二至零点三七。"
+    ],
+    "pronotum": [
+     "前胸背板近梯形，宽为长的一点六六至一点六九倍，前后缘近平直，前缘中央有V形凹刻，后缘中央凹入不显，中区长毛约六根。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名字母残缺，作 Reticuliter mes，实即散白蚁属 Reticulitermes，与本站现用属名相同。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes yinae",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 154 号条目）"
+  },
+  "status": "ok",
+  "zh": "尹氏散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-yinae/",
  "rank": "species",
  "subspecies": [],

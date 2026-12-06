@@ -31,6 +31,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Embiratermes heterotypus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "legs": [
+     "前足基节腹缘具突起。"
+    ],
+    "mandibles": [
+     "上颚穿刺型、末端锐尖；",
+     "缘齿位于上颚近端 1/3，为可辨认的缘齿（近中部或近基部）；"
+    ]
+   },
+   "worker": {}
+  },
+  "diagnosis": [
+   "兵蚁上颚穿刺型、末端锐尖；",
+   "缘齿位于上颚长度近端 1/3，或近中部、近基部；",
+   "唇基不膨大；",
+   "头背面观延长、近长方形，头基部长通常大于宽；",
+   "前足基节腹缘具突起。",
+   "工蚁中肠舌直，不达 P1 的膨大部；",
+   "肠瓣段短而宽，位于腹部中点。",
+   "有翅成虫左颚指数 0.7–1.1。"
+  ],
+  "genus": "embiratermes",
+  "latin": "Embiratermes heterotypus",
+  "source": {
+   "citation": "Rocha M. M.; Cancello E. M. 2022. Updated taxonomy of Syntermitinae (Blattodea: Isoptera, Termitidae), with the description of three new genera. Zootaxa 5138: 445-463. https://doi.org/10.11646/zootaxa.5138.4.6",
+   "id": "S0068",
+   "locator": "Comparisons with other genera of Syntermitinae（Biratermes 属征比较）；Comparisons with other genera of Syntermitinae（Bandeiratermes 属征比较）"
+  },
+  "status": "ok",
+  "zh": "异型生白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/embiratermes-heterotypus/",
  "rank": "species",
  "subspecies": [],

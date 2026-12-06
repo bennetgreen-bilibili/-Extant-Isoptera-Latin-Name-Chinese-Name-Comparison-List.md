@@ -27,6 +27,59 @@
  },
  "isTypeSpecies": false,
  "latin": "Coptotermes gambrinus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角一般 15 节；"
+    ],
+    "head": [
+     "头后部宽约为前部（上颚基部处）的两倍，约 10 根刚毛；",
+     "头长连上颚（HLL）1.22—1.48；",
+     "头宽（HW）0.82—0.98；"
+    ],
+    "legs": [
+     "后足胫节长（T3L）0.75—0.88。"
+    ],
+    "mandibles": [
+     "头后部宽约为前部（上颚基部处）的两倍，约 10 根刚毛；",
+     "上颚甚短，端部几乎不弯曲。",
+     "头长连上颚（HLL）1.22—1.48；",
+     "右上颚长（RML）0.56—0.74；"
+    ],
+    "measurements": [
+     "量度（mm，10 群体 30 头）：头长至额腺（HLF）0.92—1.07；",
+     "头宽（HW）0.82—0.98；"
+    ],
+    "pilosity": [
+     "前胸背板约 15 根刚毛，前部略大于后部；"
+    ],
+    "postmentum": [
+     "后颏宽（MPW）0.23—0.36；"
+    ],
+    "pronotum": [
+     "前胸背板约 15 根刚毛，前部略大于后部；",
+     "前胸背板长（PL）0.27—0.41；",
+     "前胸背板宽（PW）0.50—0.70；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 Coptotermes remotus 近缘，上颚端部更短、弯曲更弱，易于区分。",
+   "分布于新几内亚东部与新不列颠岛；",
+   "种名纪念佛兰德斯传说人物 Gambrinus。"
+  ],
+  "genus": "coptotermes",
+  "latin": "Coptotermes gambrinus",
+  "source": {
+   "citation": "Bourguignon T.; Roisin Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys 148: 55–103. https://doi.org/10.3897/zookeys.148.1826",
+   "id": "S0038",
+   "locator": "p. 67"
+  },
+  "status": "ok",
+  "zh": "甘布里努斯乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-gambrinus/",
  "rank": "species",
  "subspecies": [],

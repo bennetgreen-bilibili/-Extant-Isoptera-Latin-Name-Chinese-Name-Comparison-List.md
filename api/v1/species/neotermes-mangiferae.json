@@ -27,6 +27,42 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes mangiferae",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13—16 节，第 3 节与第 2 节近等长，第 4 节最短；"
+    ],
+    "color": [
+     "头壳褐色，身体淡黄色（黄白色）。"
+    ],
+    "mandibles": [
+     "上颚短而粗壮，长度短于至略长于头长（不含上颚）的一半；"
+    ],
+    "measurements": [
+     "头壳近长方形，宽 2.3—2.52 mm，约为头长（不含上颚，2.9—3.33 mm）的 3/4；",
+     "体长约 10—10.5 mm。"
+    ],
+    "postmentum": [
+     "后颏长，棒状，棒部二裂；"
+    ],
+    "pronotum": [
+     "前胸背板近长方形，与头等宽，前缘宽凹，后缘近直。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes mangiferae",
+  "source": {
+   "citation": "Chhotani, O. B. Termite pests and their control. Zoological Survey of India, Technical Monograph No. 4.（素材包来源串 dli.zoological.tcm.004）",
+   "id": "S0741",
+   "locator": "pp. 16—17（图 2E）"
+  },
+  "status": "ok",
+  "zh": "芒果新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-mangiferae/",
  "rank": "species",
  "subspecies": [],

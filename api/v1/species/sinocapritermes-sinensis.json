@@ -31,6 +31,43 @@
  },
  "isTypeSpecies": true,
  "latin": "Sinocapritermes sinensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十三节，已断，第二至第四节近等长且均较短，第五节以上逐节加长。"
+    ],
+    "color": [
+     "头壳深褐，上唇褐色，触角褐色而节间稍淡，额腺孔淡黄褐；",
+     "前胸背板深褐，腹部背板与足淡褐，头壳及前胸背板密被短毛。"
+    ],
+    "eyes": [
+     "复眼圆形，突出率约百分之十六；",
+     "单眼卵圆，单复眼间距稍大于单眼短径而小于其长径。"
+    ],
+    "head": [
+     "头壳卵圆形，额腺孔狭小，作椭圆形。"
+    ],
+    "legs": [
+     "胫节距式为二比二比二，跗节四节。"
+    ],
+    "pronotum": [
+     "前胸背板深褐，腹部背板与足淡褐，头壳及前胸背板密被短毛。",
+     "前胸背板扁平，前缘由弧形浅凹处稍稍抬起，前缘与后缘中央均无缺刻。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "sinocapritermes",
+  "latin": "Sinocapritermes sinensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 364 号条目）"
+  },
+  "status": "ok",
+  "zh": "中华华扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/sinocapritermes-sinensis/",
  "rank": "species",
  "subspecies": [],

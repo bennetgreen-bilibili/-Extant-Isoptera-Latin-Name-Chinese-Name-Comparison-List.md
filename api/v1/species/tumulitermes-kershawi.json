@@ -31,6 +31,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Tumulitermes kershawi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "很小的种，与 E. petilus 很近，与该种的小型相比：体较大，头更收缩，鼻突略粗，头与鼻突一致的橙红色，触角深得多且节长得多。",
+     "触角 12 节，偶 13 节；"
+    ],
+    "color": [
+     "很小的种，与 E. petilus 很近，与该种的小型相比：体较大，头更收缩，鼻突略粗，头与鼻突一致的橙红色，触角深得多且节长得多。"
+    ],
+    "mandibles": [
+     "上颚具或不具尖齿。"
+    ],
+    "measurements": [
+     "量度：体长 2.80—3.00 mm；",
+     "头长（至鼻突端）1.30—1.35 mm；",
+     "头宽 0.55—0.59 mm；",
+     "前胸背板宽 0.35—0.40 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.35—0.40 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "measurements": [
+     "量度：体长 3.50—4.00 mm；",
+     "头长（至上唇端）1.43—1.60 mm；",
+     "头长（至额唇基缝）0.75—0.88 mm；",
+     "头宽 1.17—1.28 mm；",
+     "前胸背板宽 0.58—0.70 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.58—0.70 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "很小的种，与 E. petilus 很近，与该种的小型相比：体较大，头更收缩，鼻突略粗，头与鼻突一致的橙红色，触角深得多且节长得多。",
+   "兵蚁触角 12 节、偶 13 节，上颚具或不具尖齿。",
+   "工蚁与 E. petilus 很相似，触角 15 节。",
+   "有翅成虫原文未记载。"
+  ],
+  "genus": "tumulitermes",
+  "latin": "Tumulitermes kershawi",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes kershawi sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "克肖冢白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-kershawi/",
  "rank": "species",
  "subspecies": [],

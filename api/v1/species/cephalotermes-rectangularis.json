@@ -31,6 +31,93 @@
  },
  "isTypeSpecies": true,
  "latin": "Cephalotermes rectangularis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 1 节很大，第 3 节小。"
+    ],
+    "color": [
+     "蚁后腹部两侧呈疣状、似皱褶、色素弱。"
+    ],
+    "eyes": [
+     "复眼中等大，相当平；",
+     "单眼中等大，略向侧方，与复眼相距几乎不超过其较大的直径。"
+    ],
+    "head": [
+     "头卵形，向前略收窄。"
+    ],
+    "labrum": [
+     "上唇宽大于长。"
+    ],
+    "mandibles": [
+     "上颚基节小；",
+     "上颚为 Termes 式，左上颚基齿弱发育。"
+    ],
+    "measurements": [
+     "前胸背板仅比头略狭，头宽 0.79 mm、前胸背板宽 0.7 mm。"
+    ],
+    "wings": [
+     "前翅鳞明显长于后翅鳞，翅面具小刺。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角细长，12 节，第 3 节较第 2 节短而狭，且略短于第 4 节。"
+    ],
+    "head": [
+     "头呈矩形，扁圆筒形。"
+    ],
+    "labrum": [
+     "上唇四角形，前角圆。"
+    ],
+    "legs": [
+     "前足胫节 3 个端刺，中、后足胫节各 2 个。"
+    ],
+    "mandibles": [
+     "上颚短而粗壮，基部大；",
+     "左上颚基部有一小齿，右上颚基部主要呈圆形。"
+    ],
+    "pronotum": [
+     "前胸背板相当小，鞍形，前叶相当短。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节，第 3 节远短于、狭于第 2 节，且明显短于第 4 节。"
+    ],
+    "head": [
+     "头卵形，相当厚，扁平隆起；"
+    ],
+    "labrum": [
+     "上唇小，强倾斜，中部宽于基部。"
+    ],
+    "mandibles": [
+     "上颚为变型的 Termes 型（Hamitermes 型）。"
+    ],
+    "pronotum": [
+     "前胸背板短，远狭于头，鞍形，前叶几乎与后部等长。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "单型属，仅 Cephalotermes rectangularis (Sjöst.) 一种，产喀麦隆与刚果。",
+   "兵蚁头呈矩形、扁圆筒状，无眼，触角 12 节；",
+   "工蚁上颚为变型的 Termes 型（Hamitermes 型），触角 13 节；",
+   "有翅成虫触角 14 节，第 1 节很大而第 3 节小，翅具刺，雌虫无渗出毛。",
+   "Holmgren 的原始描述以蚁后（脱翅个体）为依据，并指出据其头、胸大小推断，有翅成虫本身应当相当小。"
+  ],
+  "genus": "cephalotermes",
+  "latin": "Cephalotermes rectangularis",
+  "source": {
+   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
+   "id": "S0033",
+   "locator": "pp. 84—85（archive.org 项 biostor-184513 页面图像）"
+  },
+  "status": "ok",
+  "zh": "直角头白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cephalotermes-rectangularis/",
  "rank": "species",
  "subspecies": [],

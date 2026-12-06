@@ -1,0 +1,74 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角第 3 节与第 4 节等长，第 2 节大于第 3、第 4 节。"
+   ],
+   "color": [
+    "头卵形，褐色；",
+    "围绕颇不明显的额腺孔有一大块浅色区；",
+    "后唇基颇短，较头色浅，具中纵线。"
+   ],
+   "eyes": [
+    "复眼不大，距头下缘颇近。"
+   ],
+   "head": [
+    "头卵形，褐色；",
+    "头后部有一中纵暗线。",
+    "后唇基颇短，较头色浅，具中纵线。"
+   ],
+   "measurements": [
+    "单眼中等大小，宽 0.267 mm，长 0.32 mm，距复眼 0.28 mm。",
+    "量度（mm）：头长 3.15，头宽 2.71，复眼直径 0.67，前胸背板长 1.22，前胸背板宽 2.45，后足胫节长 2.54，蚁后体长 71.00，蚁后腹宽 11.00。"
+   ],
+   "pilosity": [
+    "头被刚毛与毛；"
+   ],
+   "pronotum": [
+    "前胸背板较头稍浅，两侧略圆并强烈向后收狭；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角第 3 节短于第 4 节，第 4 节与第 2 节等长。",
+    "复眼表现为触角基后方的黑点。"
+   ],
+   "color": [
+    "头红黄色，矩形；"
+   ],
+   "eyes": [
+    "复眼表现为触角基后方的黑点。"
+   ],
+   "mandibles": [
+    "上颚比例上短。"
+   ],
+   "measurements": [
+    "量度（mm）：头长 5.25，头宽 2.40，前胸背板长 0.79，前胸背板宽 1.66，后足胫节长 1.84，左上颚长 1.65。"
+   ],
+   "pronotum": [
+    "前胸背板前缘与后缘均凹入，后缘的凹入较前缘更深。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁：T. anceps 上颚较短；",
+  "T. badius 头宽比例更大、上颚更长；",
+  "T. patruus 较小；",
+  "T. mukimbunginis 头长比例较小；",
+  "T. monodon 头较短而宽。",
+  "蚁后：T. apollo 较大；",
+  "T. diana 单眼距复眼大于其自身长度；",
+  "T. latialatus 同模标本单眼距复眼 0.13 mm；",
+  "T. buchholzi 单眼距复眼 0.11 mm。"
+ ],
+ "genus": "odontotermes",
+ "latin": "Odontotermes culturarum",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57 (Article VII). file: _unpublished/文库/Termites-of-the-Belgian-Congo-and-the-Cameroon/part-001.txt",
+  "id": "S0075",
+  "locator": "pp. 460—462（Text Fig. 21）"
+ },
+ "status": "ok",
+ "zh": "栽培土白蚁"
+}

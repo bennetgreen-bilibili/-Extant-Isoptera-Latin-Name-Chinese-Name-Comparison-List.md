@@ -31,6 +31,67 @@
  },
  "isTypeSpecies": false,
  "latin": "Anenteotermes ateuchestes",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头壳深棕褐色，单眼上方较深；",
+     "后唇基褐色，上唇黄褐色；",
+     "额面斑为平坦的褐色新月形；",
+     "触角淡褐色。",
+     "前胸背板褐色，中、后胸背板淡褐色，横缝发育弱；",
+     "股节淡黄褐色，胫节与跗节黄色。",
+     "腹部背板与腹板淡褐色，腹板中部黄白色，背、腹侧气门色淡；",
+     "头壳毛被短、密、不均匀，黄褐色，不形成毡状。"
+    ],
+    "eyes": [
+     "囟点椭圆形、平坦，约为单眼大小的一半，黄色而显著；",
+     "单眼中等大小，与复眼的间距约为其自身最小直径的三分之二；"
+    ],
+    "fontanelle": [
+     "囟点椭圆形、平坦，约为单眼大小的一半，黄色而显著；",
+     "中斑短椭圆形，平或微隆起，小于囟点，颜色同头壳；"
+    ],
+    "head": [
+     "中斑短椭圆形，平或微隆起，小于囟点，颜色同头壳；",
+     "头壳后缘均匀地圆；"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.54；"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头壳黄白色，毛被细、短而相当多，淡黄色。",
+     "前胫节几乎不膨大，Ti/Tw 4.59，第三端距约为其余两距长度的一半，色淡而不易见。"
+    ],
+    "legs": [
+     "前胫节几乎不膨大，Ti/Tw 4.59，第三端距约为其余两距长度的一半，色淡而不易见。"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.49；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本种与 A. nanus 相近，但体形明显更小、上颚端齿更长、囟点不明显。",
+   "有翅成虫中右颚第一缘齿较短是这一类群常用的区分特征，但该齿比第二缘齿更易磨耗，磨耗后的 A. polyscolus 大标本可与本种十分相似；",
+   "本种头壳毛被不均匀、不形成毡状，而 A. polyscolus 在其大部分分布区内毛被十分均匀。",
+   "工蚁肠瓣具刺的装置可将 A. cnaphorus、A. nanus 与 A. polyscolus 区分开；",
+   "A. improelatans 体形更大而混合段较短，A. hemerus 体形大得多，A. improcinctus 体形较小而端齿更长，A. cicur 头壳刚毛更显著；",
+   "A. disluctans 除前胫节略更膨大外难以区分。"
+  ],
+  "genus": "anenteotermes",
+  "latin": "Anenteotermes ateuchestes",
+  "source": {
+   "citation": "Sands W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0074",
+   "locator": "条目（The-soldierless-termites-of-Africa-(Isoptera-Termitidae)）"
+  },
+  "status": "ok",
+  "zh": "无锐无甲白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/anenteotermes-ateuchestes/",
  "rank": "species",
  "subspecies": [],

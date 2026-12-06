@@ -71,6 +71,31 @@
  },
  "isTypeSpecies": true,
  "latin": "Gastrotermes spinatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "worker": {
+    "pronotum": [
+     "头、前胸背板与腹部密被数百根长至很长的毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "缺 mixed segment、P1 很短、EVS 大而呈三叶，据此归入 Apicotermes 群。",
+   "与 Labidotermes 亚群其他属不同：本属 EVS 内壁具小型直立刺，P3a 开口处列有粗壮刺。",
+   "有翅成虫未知；",
+   "兵蚁未知（原文记 Soldier. Unknown, but may exist）。"
+  ],
+  "genus": "gastrotermes",
+  "latin": "Gastrotermes spinatus",
+  "source": {
+   "citation": "Scheffrahn R. H. 2020. Gastrotermes spinatus gen. n. 新种, an African soil-feeding termite described from the worker caste (Isoptera, Termitidae, Apicotermitidae). Zootaxa 4789(1): 291–296. doi:10.11646/zootaxa.4789.1.12",
+   "id": "S0065",
+   "locator": "p. 291（Gastrotermes gen. nov.：Description / Diagnosis）"
+  },
+  "status": "ok",
+  "zh": "多刺胃白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/gastrotermes-spinatus/",
  "rank": "species",
  "subspecies": [],

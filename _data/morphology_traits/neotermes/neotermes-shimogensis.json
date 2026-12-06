@@ -1,0 +1,64 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "前唇基梯形、半透明、白色。"
+   ],
+   "legs": [
+    "跗节 4 节。"
+   ],
+   "mandibles": [
+    "上颚短而粗壮，外侧基部显著隆起；",
+    "左上颚 5 枚缘齿，第 1、2 枚较大；",
+    "右上颚 2 枚大缘齿，位于中部。"
+   ],
+   "measurements": [
+    "略长于头长之半（颚长 1.75—1.93 mm，颚长／头长指数 0.51—0.56）。",
+    "柄形成长而相当宽的腰（最大宽 0.75—0.80 mm，腰宽 0.33—0.38 mm）。",
+    "前胸背板近方形，略窄于头，宽为长的 2 倍余（宽 2.23—2.35 mm）；"
+   ],
+   "postmentum": [
+    "后颏长，棒状；"
+   ],
+   "pronotum": [
+    "前胸背板近方形，略窄于头，宽为长的 2 倍余（宽 2.23—2.35 mm）；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 16—18 节。"
+   ],
+   "color": [
+    "假工蚁（pseudoworker）：头壳淡黄至黄色；",
+    "胸部与腹部乳白色。",
+    "复眼退化，白色。",
+    "前唇基白色，梯形。"
+   ],
+   "eyes": [
+    "复眼退化，白色。"
+   ],
+   "labrum": [
+    "上唇近方形，几与宽等长。"
+   ],
+   "mandibles": [
+    "上颚为典型新白蚁式。"
+   ],
+   "measurements": [
+    "不连翅体长 6.5—8.0 mm。",
+    "头壳近圆形，两侧略直，宽大于长（头长至颚基 1.40—1.50 mm，宽 1.63—1.70 mm）。",
+    "前胸背板近长方形，窄于头（长 0.73—0.88 mm，宽 1.43—1.50 mm）；"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "neotermes",
+ "latin": "Neotermes shimogensis",
+ "source": {
+  "citation": "Roonwal M. L., Chhotani O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. Zoological Survey of India, Calcutta.",
+  "id": "S0561",
+  "locator": "pp. 270—271（dli.zoological.fi.026；图 148）"
+ },
+ "status": "ok",
+ "zh": "希莫加新白蚁"
+}

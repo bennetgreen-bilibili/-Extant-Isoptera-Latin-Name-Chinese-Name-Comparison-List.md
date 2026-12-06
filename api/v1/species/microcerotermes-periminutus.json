@@ -31,6 +31,46 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes periminutus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十二节，第二节最短，第三节稍长于第二节。"
+    ],
+    "color": [
+     "头壳淡黄，上唇与触角颜色更浅，上颚黄褐带红；"
+    ],
+    "head": [
+     "头壳长方形，两侧平行，后缘略向外突出；",
+     "额部平坦，头背缘亦平。",
+     "左上颚长度约与头宽相等；"
+    ],
+    "mandibles": [
+     "上颚军刀状，短而粗，端部稍弯；",
+     "左上颚长度约与头宽相等；"
+    ],
+    "pilosity": [
+     "全身被毛十分稀疏。"
+    ],
+    "postmentum": [
+     "后颏明显凸出，宽区靠近前缘，腰区接近后缘。"
+    ],
+    "pronotum": [
+     "前胸背板的前后缘都近乎平直。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes periminutus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 254 号条目）"
+  },
+  "status": "ok",
+  "zh": "微锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-periminutus/",
  "rank": "species",
  "subspecies": [],

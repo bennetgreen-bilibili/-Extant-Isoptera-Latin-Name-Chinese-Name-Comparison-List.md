@@ -31,6 +31,72 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes roboratus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角淡奶油色；",
+     "触角13节，第3节约为第2节的一倍半，有时似在分节；"
+    ],
+    "color": [
+     "头壳黄红色；",
+     "喙红色，基部与头色相混；",
+     "触角淡奶油色；",
+     "足与腹部奶油色；",
+     "前胸背板淡黄，前部红黄。"
+    ],
+    "head": [
+     "头壳黄红色；",
+     "头顶1对较长毛（有时缺）、喙基1对、喙端1对；",
+     "头壳几为圆形；",
+     "喙长/头长指数0.542-0.625；"
+    ],
+    "mandibles": [
+     "上颚退化，各具一显著刺状突。"
+    ],
+    "measurements": [
+     "体长4.00-4.30 mm。",
+     "宽几等于去喙长（连喙长1.85-2.00，去喙长1.20-1.25，宽1.20-1.28 mm）；",
+     "喙长0.65-0.75 mm；",
+     "喙长/头长指数0.542-0.625；",
+     "前胸背板鞍形（长0.25-0.30，宽0.58-0.60 mm）；"
+    ],
+    "pronotum": [
+     "前胸背板淡黄，前部红黄。",
+     "前胸背板仅前缘有短毛；",
+     "前胸背板鞍形（长0.25-0.30，宽0.58-0.60 mm）；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角与足榛色。",
+     "触角14节；"
+    ],
+    "color": [
+     "未见标本，据原记载：头红褐，体禾草黄；",
+     "触角与足榛色。"
+    ],
+    "measurements": [
+     "体长4.40 mm。",
+     "头稍宽于长（头宽1.45 mm）。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶中部弱凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes roboratus",
+  "source": {
+   "citation": "Chhotani O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume II (Family Termitidae). https://archive.org/details/dli.zoological.fi.027",
+   "id": "S0104",
+   "locator": "条目 304（p. 668）"
+  },
+  "status": "ok",
+  "zh": "强壮象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-roboratus/",
  "rank": "species",
  "subspecies": [],

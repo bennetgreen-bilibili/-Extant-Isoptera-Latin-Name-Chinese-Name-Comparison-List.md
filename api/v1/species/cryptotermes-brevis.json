@@ -27,6 +27,56 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes brevis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 16—18 节，第 2 节约等于第 3 或第 4 节。"
+    ],
+    "color": [
+     "头中等红褐，两侧与前部较浅，卵形，被短毛。",
+     "前胸背板与头同色，窄于头，两侧下压而圆，后缘微凹，被短毛。",
+     "前缘与径脉褐色，径脉具多数副脉；",
+     "腹部与头同色，被短毛。"
+    ],
+    "eyes": [
+     "复眼中等大，同巢个体形状自近三角形至圆形不等，其下缘距头下缘约复眼直径的三分之二。",
+     "单眼中等大，与复眼相接。"
+    ],
+    "measurements": [
+     "量度：连翅体长 10.59—11.76 mm，不连翅 5.00—5.88 mm，头长 1.23—1.35 mm，头宽 1.05—1.12 mm，触角长 1.76—1.93 mm，复眼径 0.11—0.13 mm，前胸背板长 0.59—0.65 mm、宽 0.94—1.00 mm，后足胫节长 0.90 mm，前翅长 8.65—8.74 mm、宽 2.23—2.35 mm。"
+    ],
+    "pronotum": [
+     "前胸背板与头同色，窄于头，两侧下压而圆，后缘微凹，被短毛。"
+    ],
+    "wings": [
+     "中脉在距翅端约四分之一翅长处并入径脉；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫连翅体长 10.59—11.76 mm，不连翅 5.00—5.88 mm；",
+   "头中等红褐，两侧与前部较浅；",
+   "触角 16—18 节；",
+   "前胸背板窄于头；",
+   "前翅长 8.65—8.74 mm、宽 2.23—2.35 mm，肘脉具 11—17 条分支。",
+   "与 K. brevicollis 相比远小；",
+   "与 K. dudleyi 相比略小，其余描述极近；",
+   "K. cavifrons 更小，且触角 15 节；",
+   "K. infumatus 的肘脉向上弯、在近翅端处与径脉相接；",
+   "本种与 K. pseudobrevis 的描述吻合，可能为同种。"
+  ],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes brevis",
+  "source": {
+   "citation": "Emerson A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6(4): 291–459.",
+   "id": "S0530",
+   "locator": "p. 327"
+  },
+  "status": "ok",
+  "zh": "麻头堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-brevis/",
  "rank": "species",
  "subspecies": [],

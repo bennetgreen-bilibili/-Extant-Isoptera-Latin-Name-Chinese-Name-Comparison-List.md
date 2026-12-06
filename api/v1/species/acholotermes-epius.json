@@ -31,6 +31,76 @@
  },
  "isTypeSpecies": false,
  "latin": "Acholotermes epius",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "后唇基乌贼褐，上唇黄褐；",
+     "前胸背板与中、后胸背板乌贼褐，横向深色缝明显；",
+     "腹板两侧褐，中部淡黄褐，腹气门乌贼褐；",
+     "尾须淡黄褐。"
+    ],
+    "eyes": [
+     "头壳深乌贼褐，单眼上方较深；",
+     "囟点小，约为单眼之半，微凹，短卵形，褐色；",
+     "单眼中等，与复眼间距为其最小直径的略小于一半至三分之二；"
+    ],
+    "fontanelle": [
+     "囟点小，约为单眼之半，微凹，短卵形，褐色；"
+    ],
+    "head": [
+     "头壳深乌贼褐，单眼上方较深；",
+     "头壳后缘略呈波状，不十分均匀圆；",
+     "头壳毛被乌贼褐，粗糙、不匀，不构成毛层。"
+    ],
+    "labrum": [
+     "后唇基乌贼褐，上唇黄褐；"
+    ],
+    "legs": [
+     "腿节黄褐，胫节较浅，跗节黄。",
+     "前足胫节第三端距退化，长为其余两距的五分之一或更短；"
+    ],
+    "mandibles": [
+     "上颚端齿颇长，La/Lj 0.68–0.76，Ra/Ri 0.92–0.99；"
+    ],
+    "pilosity": [
+     "头壳毛被乌贼褐，粗糙、不匀，不构成毛层。"
+    ],
+    "pronotum": [
+     "前胸背板与中、后胸背板乌贼褐，横向深色缝明显；"
+    ]
+   },
+   "worker": {
+    "legs": [
+     "前足胫节几乎不粗，Ti/Tw 5.25–5.30，第三距退化，长为其余两距的四分之一或更短。"
+    ],
+    "mandibles": [
+     "上颚端齿长，La/Li 0.81–0.82，Ra/Rn 0.97–1.00；"
+    ],
+    "pilosity": [
+     "头壳与毛被淡黄，刚毛稀疏。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 A. chirotus 的比较已见于该种讨论。",
+   "体型与 A. tithasus 约略相同，但后唇基在有翅成虫与工蚁两品级均膨起得多，单眼亦更靠近复眼。",
+   "本种是本属中工蚁具中肠与后肠重叠、且细的前足胫节第三端距退化的唯一一种。",
+   "有翅成虫此特征略有疑问：模式系列中第三端距退化，而另一对看似同种的有翅成虫则发育完全。",
+   "A. imbellis 的有翅成虫以极小的囟点、更长的上颚端齿与更宽的中后胸背板区分。",
+   "本种工蚁腹部似有可能开裂，但并不十分确定。"
+  ],
+  "genus": "acholotermes",
+  "latin": "Acholotermes epius",
+  "source": {
+   "citation": "Sands W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0074",
+   "locator": "条目（The-soldierless-termites-of-Africa-(Isoptera-Termitidae)）"
+  },
+  "status": "ok",
+  "zh": "椭囟顺白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/acholotermes-epius/",
  "rank": "species",
  "subspecies": [],

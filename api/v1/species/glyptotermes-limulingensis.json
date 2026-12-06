@@ -27,6 +27,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes limulingensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角斑近圆形，比单眼大。",
+     "触角八节，第三节最短，向末端逐渐增大，Y 缝的前臂隐约可见。"
+    ],
+    "color": [
+     "有翅成虫头部深褐黄，触角淡黄，复眼黑褐，单眼、触角斑与下颚须黄褐，前胸背板黄褐，翅脉深褐黄，翅膜上散布褐黄色斑点，足淡黄褐。"
+    ],
+    "eyes": [
+     "复眼长圆形，其短径稍大于复眼至头下缘的间距；",
+     "单眼近似圆三角形，靠近复眼却不与之相连；",
+     "触角斑近圆形，比单眼大。"
+    ],
+    "pronotum": [
+     "前胸背板狭于头连复眼之宽，扁方形，前缘中央稍凹入，两侧缘略向后斜，后缘接近平直而中央浅凹，后侧角宽圆，中纵线可见，翅面布满小疣点。"
+    ],
+    "wings": [
+     "前胸背板狭于头连复眼之宽，扁方形，前缘中央稍凹入，两侧缘略向后斜，后缘接近平直而中央浅凹，后侧角宽圆，中纵线可见，翅面布满小疣点。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes limulingensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 31 号条目）"
+  },
+  "status": "ok",
+  "zh": "黎母岭树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-limulingensis/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,62 @@
  },
  "isTypeSpecies": true,
  "latin": "Verrucositermes tuberosus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "color": [
+     "囟为淡色条纹，向后渐细并略凹陷；"
+    ],
+    "eyes": [
+     "复眼略突出于头侧，边缘下切；"
+    ],
+    "fontanelle": [
+     "囟为淡色条纹，向后渐细并略凹陷；"
+    ],
+    "head": [
+     "复眼略突出于头侧，边缘下切；"
+    ],
+    "pilosity": [
+     "头毛细密均匀，杂少数较粗刚毛；"
+    ],
+    "pronotum": [
+     "前胸背板两侧向后收窄，长小于宽的 2/3。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 12–13 节，第 III–IX 或 X 节内侧各具 3 个疣突。"
+    ],
+    "head": [
+     "头壳在鼻基强烈膨大、中部急剧缢缩，密布不规则小疣突，鼻基与前叶最密。"
+    ],
+    "labrum": [
+     "上唇前缘波状。"
+    ],
+    "mandibles": [
+     "退化上颚无端突，但轮廓具棱角；"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "左上颚端齿长于第 1 缘齿，二者间距大于第 1 至第 3 缘齿间距（左颚指数 1.36）；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "Emerson 指出，其兵蚁头壳与触角上的众多显著疣突在已知象白蚁类中独一无二，依结构与位置推测为嗅觉感器。"
+  ],
+  "genus": "verrucositermes",
+  "latin": "Verrucositermes tuberosus",
+  "source": {
+   "citation": "Sands, W. A. 1965. A revision of the termite subfamily Nasutitermitinae (Isoptera, Termitidae) from the Ethiopian Region. Bulletin of the British Museum (Natural History), Entomology, Supplement 4. London: Trustees of the British Museum (Natural History).",
+   "id": "S0047",
+   "locator": "pp. 156–157（Imago、Soldier、Worker 属征及讨论）"
+  },
+  "status": "ok",
+  "zh": "多疣疣白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/verrucositermes-tuberosus/",
  "rank": "species",
  "subspecies": [],

@@ -27,6 +27,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes testudineus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四至十六节。"
+    ],
+    "color": [
+     "兵蚁头部黄色，胸部与腹部淡黄，全身稀被短毛。"
+    ],
+    "head": [
+     "头壳长方形，两侧接近平行，额峰隆起。"
+    ],
+    "labrum": [
+     "上唇形似六角形的龟甲，唇端半透明区作宽三角形，端毛、侧端毛与亚端毛合计六根且长度约略相等，唇脊毛四根相当长。"
+    ],
+    "mandibles": [
+     "上颚末端稍弯，外缘基部的峰很小。"
+    ],
+    "postmentum": [
+     "后颏的狭区比较宽。"
+    ],
+    "pronotum": [
+     "前胸背板前缘与后缘的凹入都较深，中区毛在二十根以上。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes testudineus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 210 号条目）"
+  },
+  "status": "ok",
+  "zh": "龟唇散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-testudineus/",
  "rank": "species",
  "subspecies": [],

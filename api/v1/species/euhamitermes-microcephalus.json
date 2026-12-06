@@ -31,6 +31,72 @@
  },
  "isTypeSpecies": false,
  "latin": "Euhamitermes microcephalus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十五节，第三节最短；"
+    ],
+    "eyes": [
+     "复眼亚圆形，长径约为其至头下缘间距的五至六倍；",
+     "单眼扁圆，长径约为单复眼间距的三倍余；",
+     "触角斑圆形而与头壳同色，位于单眼之前而小于单眼；"
+    ],
+    "fontanelle": [
+     "囟椭圆而低凹，囟前有淡色小圆点；"
+    ],
+    "head": [
+     "头褐，胸腹背板褐或稍淡，翅鳞褐；",
+     "头壳与前胸背板密被短柔毛并散生长刚毛。"
+    ],
+    "labrum": [
+     "上唇半圆形；"
+    ],
+    "pronotum": [
+     "头壳与前胸背板密被短柔毛并散生长刚毛。",
+     "前胸背板前缘平直，后缘中央平直或稍凹。"
+    ],
+    "wings": [
+     "头褐，胸腹背板褐或稍淡，翅鳞褐；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头黄褐而密被短柔毛，上颚端褐而带红，触角与胸腹黄白。",
+     "触角十四节，第二节长于第三节；"
+    ],
+    "head": [
+     "头黄褐而密被短柔毛，上颚端褐而带红，触角与胸腹黄白。",
+     "头方形带圆，两侧缘中段稍扩出，前缘平直，后缘宽圆；"
+    ],
+    "labrum": [
+     "上唇近方形，唇端平直或微凹；"
+    ],
+    "mandibles": [
+     "上颚钩状，两颚各有一大钝齿位于颚端三分之一处或偏前，颚基上方各具一微尖齿；"
+    ],
+    "measurements": [
+     "后颏腰狭零点二七至零点三六毫米，腰区不显；"
+    ],
+    "postmentum": [
+     "后颏腰狭零点二七至零点三六毫米，腰区不显；"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，后缘中央平直或凹向前。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "euhamitermes",
+  "latin": "Euhamitermes microcephalus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 324 号条目）"
+  },
+  "status": "ok",
+  "zh": "小头亮白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-microcephalus/",
  "rank": "species",
  "subspecies": [],

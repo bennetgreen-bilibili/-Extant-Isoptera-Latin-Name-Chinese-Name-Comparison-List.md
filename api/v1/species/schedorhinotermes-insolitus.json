@@ -27,6 +27,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Schedorhinotermes insolitus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "囟明显，位于额前部两触角窝之中央，孔口圆形，前部深凹成纵沟伸达后唇基并延至唇端。",
+     "触角十七节，第2与第4节近等长，均短于第3节。"
+    ],
+    "color": [
+     "兵蚁大兵头部姜黄色，触角、前胸背板与腹部背板均淡黄。"
+    ],
+    "fontanelle": [
+     "囟明显，位于额前部两触角窝之中央，孔口圆形，前部深凹成纵沟伸达后唇基并延至唇端。"
+    ],
+    "head": [
+     "侧观头背缘在中点之前略凹，后部略隆。"
+    ],
+    "labrum": [
+     "上唇略短宽，最宽处在两侧近后部而呈六边形，端部有横条状透明区，其前缘中央凹入较深，背面中央纵沟明显；"
+    ],
+    "legs": [
+     "足胫节较细长，距式三比二比二，跗节四节。"
+    ],
+    "mandibles": [
+     "上颚较粗壮，端部内弯，外侧缘近基部微膨，左上颚内缘两枚缘齿，右上颚一枚，第1缘齿狭而尖，第2缘齿几近消失仅呈微波状突。"
+    ],
+    "pilosity": [
+     "头部被毛稀少，前胸与中、后胸背板沿边缘疏生毛，腹部各节后缘毛较密。"
+    ],
+    "postmentum": [
+     "后颏较狭长，最宽处背面呈球形鼓起，腰部近中。"
+    ],
+    "pronotum": [
+     "前胸背板前缘中部呈宽圆弧形突出，中央无凹刻，后缘中央凹口明显，宽与中胸背板相仿而稍狭于后胸背板；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "schedorhinotermes",
+  "latin": "Schedorhinotermes insolitus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 74 号条目）"
+  },
+  "status": "ok",
+  "zh": "异盟长鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-insolitus/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,113 @@
  },
  "isTypeSpecies": false,
  "latin": "Drepanotermes tamminensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角与足浅黄褐；",
+     "触角 16—17 节（多为 17 节）；",
+     "触角长 2.54 mm；"
+    ],
+    "color": [
+     "头、前胸背板与翅主脉深褐色；",
+     "触角与足浅黄褐；",
+     "侧板与背板褐色、比头浅；",
+     "腹板黄色，气门处染深褐；",
+     "后唇基黄褐、两侧染深褐。"
+    ],
+    "eyes": [
+     "复眼很小而突出；",
+     "单眼与复眼远隔；",
+     "复眼 0.24×0.288 mm；",
+     "复眼至单眼 0.160 mm；",
+     "复眼至头下缘 0.144 mm；",
+     "单眼长径 0.160 mm；"
+    ],
+    "fontanelle": [
+     "囟很大，宽卵形。"
+    ],
+    "legs": [
+     "后足胫节长 1.86 mm。"
+    ],
+    "measurements": [
+     "量度：体长 10.00—20.00 mm；",
+     "无翅体长 9.00 mm；",
+     "头长至上唇端 1.98 mm；",
+     "头长至额唇基缝 1.05 mm；",
+     "头宽 1.60 mm；",
+     "触角长 2.54 mm；",
+     "复眼 0.24×0.288 mm；",
+     "复眼至头下缘 0.144 mm；",
+     "单眼长径 0.160 mm；",
+     "前胸背板长 0.93 mm、宽 1.48—1.55 mm；",
+     "前翅长 16.00 mm、宽 4.27 mm；",
+     "后翅长 15.00 mm、宽 4.52 mm；"
+    ],
+    "pilosity": [
+     "头被许多小刚毛，前部最宽，向后略收窄；",
+     "前胸背板毛被似头，略窄于头，前缘近直，前侧角宽圆，后缘宽圆、中部有模糊缺刻；",
+     "翅大，各脉很清晰，最前两条脉呈刚毛状。",
+     "足长而细，具多数小刚毛。",
+     "腹被中等密的小刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板毛被似头，略窄于头，前缘近直，前侧角宽圆，后缘宽圆、中部有模糊缺刻；"
+    ],
+    "wings": [
+     "翅大，各脉很清晰，最前两条脉呈刚毛状。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头、触角与前胸背板深橙黄色；",
+     "触角 16 节（极少 17 节）；"
+    ],
+    "color": [
+     "足与腹节背板浅土色；",
+     "前唇基前缘带白色；",
+     "上颚红木色。"
+    ],
+    "head": [
+     "头长卵形，刚毛很少；",
+     "后颏长而窄，中部宽约为头的四分之一强。"
+    ],
+    "labrum": [
+     "上唇柠檬黄；"
+    ],
+    "legs": [
+     "爪与刺小而细。"
+    ],
+    "mandibles": [
+     "上颚红木色。",
+     "上颚长而细，各有一宽齿约位于中部，左上颚的齿大于右上颚；"
+    ],
+    "pilosity": [
+     "头长卵形，刚毛很少；",
+     "前胸背板小，刚毛很少且粗、多集中于边缘附近，仅前三分之一有散布的刚毛；",
+     "足长而细，刚毛稀少；"
+    ],
+    "postmentum": [
+     "后颏长而窄，中部宽约为头的四分之一强。"
+    ],
+    "pronotum": [
+     "头、触角与前胸背板深橙黄色；",
+     "中胸背板约与前胸背板等宽，后缘波状；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "drepanotermes",
+  "latin": "Drepanotermes tamminensis",
+  "source": {
+   "citation": "Notes on Australian termites (Isoptera). Descriptions of new species (1929) ［Zenodo 镜像：10.5281/zenodo.16129917］",
+   "id": "S0599",
+   "locator": "新种描述「Hamitermes (Drepanotermes) tamminensis, 新种」，Imago 与 Soldier 段及量度"
+  },
+  "status": "ok",
+  "zh": "塔明镰白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-tamminensis/",
  "rank": "species",
  "subspecies": [],

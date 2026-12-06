@@ -31,6 +31,63 @@
  },
  "isTypeSpecies": false,
  "latin": "Ekphysotermes percomis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角远端各节较短；",
+     "触角 15 节；"
+    ],
+    "eyes": [
+     "与 M. ocellaris 之别为：头、复眼与单眼更小；",
+     "单眼大、宽卵形。",
+     "复眼最大直径 0.36；",
+     "单眼长 0.18；"
+    ],
+    "head": [
+     "头长（至上唇端）1.17；",
+     "头长（至额唇基缝）0.62；",
+     "头宽 1.13；"
+    ],
+    "labrum": [
+     "头长（至上唇端）1.17；"
+    ],
+    "mandibles": [
+     "上颚同 M. kalgoorliensis。"
+    ],
+    "measurements": [
+     "量度（mm）：连翅体长 10.70—10.75；",
+     "去翅体长 5.50—6.00；",
+     "头长（至额唇基缝）0.62；",
+     "头宽 1.13；",
+     "前翅长 8.25；"
+    ],
+    "pronotum": [
+     "前胸背板更窄且形状不同（比较图 320、307、321）；",
+     "前胸背板长 0.65；",
+     "前胸背板宽 1.06；"
+    ],
+    "wings": [
+     "中脉行于翅前三分之一，不分叉；",
+     "肘脉很靠近中脉，行于翅中部，具 9 条分支，其中常有 2—3 条分叉。",
+     "去翅体长 5.50—6.00；",
+     "前翅长 8.25；",
+     "前翅宽 2.50。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "ekphysotermes",
+  "latin": "Ekphysotermes percomis",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Mirotermes (Mirotermes) percomis sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "可爱瘤突白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ekphysotermes-percomis/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,33 @@
  },
  "isTypeSpecies": false,
  "latin": "Pericapritermes semarangi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "worker": {
+    "antennae": [
+     "头卵形，最宽处在触角窝稍后。",
+     "触角十四节，第二节等于第三与第四节之和。"
+    ],
+    "head": [
+     "头卵形，最宽处在触角窝稍后。",
+     "头顶中部较高，其前及其后各有一小块浅洼。"
+    ],
+    "pronotum": [
+     "前胸背板前部呈半圆形，隆起甚高。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "pericapritermes",
+  "latin": "Pericapritermes semarangi",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 379 号条目）"
+  },
+  "status": "ok",
+  "zh": "三宝近扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pericapritermes-semarangi/",
  "rank": "species",
  "subspecies": [],

@@ -27,6 +27,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes bimaculifrons",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "复眼较大，它到触角窝的距离比自身短径小。",
+     "触角十二至十三节，第三节最短。"
+    ],
+    "color": [
+     "兵蚁头顶褐色而泛红，额面褐中带紫，头后缘黄褐；",
+     "上唇褐色，触角黄色，上颚黑褐；",
+     "前胸背板黄褐，周缘色深，腹部与足淡褐。",
+     "从前面看，额顶下方有两个光滑的淡色圆斑，形状像一副眼镜，Y 缝清晰。"
+    ],
+    "eyes": [
+     "头作圆柱状，最宽处在复眼两侧，颚基一带最狭，中段两侧略微内收，后缘宽而圆。",
+     "复眼较大，它到触角窝的距离比自身短径小。"
+    ],
+    "head": [
+     "兵蚁头顶褐色而泛红，额面褐中带紫，头后缘黄褐；",
+     "侧面观额顶的背侧角向外突出，额坡约七十度，头背缘接近直线。",
+     "上颚末端弯曲，侧面观颚端向前下方倾斜，左颚长度不到头壳的一半，颚基峰明显。"
+    ],
+    "labrum": [
+     "上唇端部扁圆；"
+    ],
+    "mandibles": [
+     "上颚末端弯曲，侧面观颚端向前下方倾斜，左颚长度不到头壳的一半，颚基峰明显。"
+    ],
+    "postmentum": [
+     "后颏长为其腰宽的六点七至七点九倍，最宽处位于前三分之一，腰区落在后三分之一。"
+    ],
+    "pronotum": [
+     "前胸背板比头狭，前缘近平直而中央有浅切口，后缘亦较平，中央的缺刻较深。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes bimaculifrons",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 14 号条目）"
+  },
+  "status": "ok",
+  "zh": "双斑树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-bimaculifrons/",
  "rank": "species",
  "subspecies": [],

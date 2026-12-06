@@ -31,6 +31,105 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes carnarvonensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节；",
+     "第 2 与第 5 节约等长，为全触角最短者，或第 5 节稍短于第 2 节；"
+    ],
+    "color": [
+     "体形较大的褐色种，翅长、褐色，前缘带黄色。",
+     "头部深栗褐色；",
+     "腹部中背板黄褐色，中胸和后胸前半部及足较淡；",
+     "腹部背板淡黄褐色。"
+    ],
+    "eyes": [
+     "复眼大，具透明缘。",
+     "复眼最大直径 0.58—0.60；",
+     "单眼长 0.15—0.17；"
+    ],
+    "head": [
+     "头长（至唇基前缘）1.76—1.83；",
+     "头长（至额唇基缝）1.02—1.17；",
+     "头宽 1.57—1.61；"
+    ],
+    "mandibles": [
+     "上颚第 2 齿约与第 1 齿等长，但稍宽。"
+    ],
+    "measurements": [
+     "量度：具翅长 19.50—20.00；",
+     "头长（至唇基前缘）1.76—1.83；",
+     "头长（至额唇基缝）1.02—1.17；",
+     "头宽 1.57—1.61；",
+     "前翅长 15.50；"
+    ],
+    "pronotum": [
+     "后唇基、前胸背板、翅芽及腹部背板侧缘稍淡；",
+     "前胸背板长、前胸背板宽与前翅宽 OCR 数字残缺，未能辨读。"
+    ],
+    "wings": [
+     "后唇基、前胸背板、翅芽及腹部背板侧缘稍淡；",
+     "量度：具翅长 19.50—20.00；",
+     "去翅长 8.00—9.00；",
+     "前翅长 15.50；"
+    ]
+   },
+   "soldier": {
+    "head": [
+     "头长（至喙端）1.87—1.90；",
+     "头宽一项 OCR 作「lho !"
+    ],
+    "measurements": [
+     "量度：全长 4.10—4.20；",
+     "头长（至喙端）1.87—1.90；",
+     "头宽一项 OCR 作「lho !"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.58；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "头部大部分淡栗褐色，头顶两侧各具两条相当明显的纵线，最内侧一对最短、最不明显；",
+     "后唇基淡黄褐色。"
+    ],
+    "head": [
+     "头部大部分淡栗褐色，头顶两侧各具两条相当明显的纵线，最内侧一对最短、最不明显；",
+     "头长（至唇基前缘）1.78—1.83；",
+     "头宽 1.57；",
+     "头长（至额唇基缝）OCR 作「i°o§ 1,10」，数字残缺不可辨。"
+    ],
+    "measurements": [
+     "量度：全长 5.00—5.50；",
+     "头长（至唇基前缘）1.78—1.83；",
+     "头宽 1.57；",
+     "头长（至额唇基缝）OCR 作「i°o§ 1,10」，数字残缺不可辨。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.84—0.88；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文（Hill 1942）以 Eutermes carnarvonensis 为名发表，模式产地在昆士兰卡那封岭（Carnarvon Range）。",
+   "有翅成虫体形较大、褐色，翅长而呈褐色、前缘黄色，可与 E. exitiosus 区分；",
+   "兵蚁则无可靠特征与 E. exitiosus 的兵蚁区分。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes carnarvonensis",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes carnarvonensis sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "卡那封象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-carnarvonensis/",
  "rank": "species",
  "subspecies": [],

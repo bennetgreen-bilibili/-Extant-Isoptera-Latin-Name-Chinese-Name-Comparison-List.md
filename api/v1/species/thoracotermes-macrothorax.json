@@ -31,6 +31,61 @@
  },
  "isTypeSpecies": true,
  "latin": "Thoracotermes macrothorax",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节，第 3 节短于第 4 节，第 4 节短于第 2 节。",
+     "触角长 2.57 mm；"
+    ],
+    "color": [
+     "头红黄色，前部较后部略深；"
+    ],
+    "fontanelle": [
+     "囟点附近有一小簇毛。"
+    ],
+    "labrum": [
+     "上唇舌形，端部圆，具多数长毛。"
+    ],
+    "legs": [
+     "后胫节长 1.90 mm；"
+    ],
+    "mandibles": [
+     "左上颚长 1.08 mm。"
+    ],
+    "measurements": [
+     "体全长 9.00–10.00 mm；",
+     "头长（连上颚）4.70–4.80 mm；",
+     "头长（不连上颚）3.80 mm；",
+     "头宽 2.78 mm；",
+     "触角长 2.57 mm；",
+     "前胸背板长 0.85 mm、宽 2.35 mm；",
+     "后胫节长 1.90 mm；",
+     "左上颚长 1.08 mm。"
+    ],
+    "pilosity": [
+     "腹节背板平滑，无明显的毛或刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板明显宽阔，两侧具平坦的延伸部；",
+     "中胸背板远窄于前胸背板。",
+     "后胸背板宽于中胸背板，但远窄于前胸背板。",
+     "与 T. brevinotus 的区别在于前胸背板的形状；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "thoracotermes",
+  "latin": "Thoracotermes macrothorax",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "大胸胸白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/thoracotermes-macrothorax/",
  "rank": "species",
  "subspecies": [],

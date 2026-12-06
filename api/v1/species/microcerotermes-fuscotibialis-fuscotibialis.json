@@ -25,6 +25,75 @@
   }
  },
  "latin": "Microcerotermes fuscotibialis fuscotibialis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角第三节小，第四节略短于第二节。"
+    ],
+    "color": [
+     "头淡黄褐，略呈长方形，两侧直而平行。",
+     "囟点小，与头同色。",
+     "后唇基较头色淡，具一中线。"
+    ],
+    "eyes": [
+     "复眼中等大小，不突出，位于头下缘附近。",
+     "单眼颇小，与复眼距离小于其自身宽度。",
+     "复眼直径 0.32 mm；"
+    ],
+    "fontanelle": [
+     "囟点小，与头同色。"
+    ],
+    "head": [
+     "头淡黄褐，略呈长方形，两侧直而平行。",
+     "后唇基较头色淡，具一中线。",
+     "前胸背板较头色稍淡，后缘凹入，其宽几与连眼头宽相等。"
+    ],
+    "legs": [
+     "后足胫节长 1.11 mm。"
+    ],
+    "measurements": [
+     "头长 1.23 mm，宽 1.10 mm；",
+     "复眼直径 0.32 mm；",
+     "前胸背板长 0.60 mm，宽 0.99 mm；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13 节，第三节最小，几与第二节等长，第四节较第三节宽而长。"
+    ],
+    "color": [
+     "上颚红褐，粗壮，齿刻较粗且不规则。"
+    ],
+    "legs": [
+     "后足胫节长 0.90—1.00 mm；"
+    ],
+    "mandibles": [
+     "上颚红褐，粗壮，齿刻较粗且不规则。",
+     "左上颚长 1.20 mm。"
+    ],
+    "measurements": [
+     "头连上颚长 2.89—3.00 mm，头宽 1.10—1.15 mm，触角长 1.67 mm；",
+     "前胸背板长 0.33 mm，宽 0.72—0.75 mm；",
+     "左上颚长 1.20 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前缘微凹或完全不凹，缺刻有时为一块透明物所充填。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes fuscotibialis fuscotibialis",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "指名亚种"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-fuscotibialis-fuscotibialis/",
  "parent": {
   "latin": "Microcerotermes fuscotibialis",

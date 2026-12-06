@@ -27,6 +27,84 @@
  },
  "isTypeSpecies": false,
  "latin": "Parrhinotermes queenslandicus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角第 2 节短于第 1 节之半，仅稍长于第 3 节。"
+    ],
+    "color": [
+     "头淡褐、毛少，前部较淡；",
+     "上唇、足与腹面暗黄；"
+    ],
+    "eyes": [
+     "复眼很大（0.36 × 0.36 mm），单眼较大（长 0.14 mm），宽卵形。"
+    ],
+    "fontanelle": [
+     "囟小、球形，自囟至后唇基有一浅沟。"
+    ],
+    "head": [
+     "头淡褐、毛少，前部较淡；",
+     "头宽 1.10；"
+    ],
+    "labrum": [
+     "上唇、足与腹面暗黄；"
+    ],
+    "measurements": [
+     "复眼很大（0.36 × 0.36 mm），单眼较大（长 0.14 mm），宽卵形。",
+     "量度（mm）：头至下唇端 1.06；",
+     "头宽 1.10；"
+    ],
+    "pronotum": [
+     "前胸背板与翅芽较足稍深。",
+     "前胸背板平坦，窄于头，宽远大于长，前缘弓形，前侧角与两侧圆；",
+     "前胸背板长 0.47；",
+     "前胸背板宽 0.88。"
+    ],
+    "wings": [
+     "前胸背板与翅芽较足稍深。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13 节，第 2 节短于第 3 或第 4 节。"
+    ],
+    "color": [
+     "头草黄色，长大于宽，两侧略圆并向前稍收狭，最宽处在囟与后缘之间。"
+    ],
+    "fontanelle": [
+     "囟小、圆形、很明显。"
+    ],
+    "labrum": [
+     "上唇长约逾其基宽的四分之一，几达上颚端。"
+    ],
+    "mandibles": [
+     "上唇长约逾其基宽的四分之一，几达上颚端。",
+     "上颚左颚端齿与右颚之齿相对。"
+    ],
+    "measurements": [
+     "（兵蚁量度见原文表 51）"
+    ],
+    "pronotum": [
+     "前胸背板前缘凸、中部微凹；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫复眼很大（0.36 × 0.36 mm），单眼较大（长 0.14 mm）、宽卵形，囟小、球形，自囟至后唇基有一浅沟；",
+   "兵蚁头草黄色、长大于宽，触角 13 节，上唇长约逾其基宽的四分之一。"
+  ],
+  "genus": "parrhinotermes",
+  "latin": "Parrhinotermes queenslandicus",
+  "source": {
+   "citation": "Maiti, Memoirs of the Zoological Survey of India: A taxonomic monograph on the world species of termites",
+   "id": "S0720",
+   "locator": "条目"
+  },
+  "status": "ok",
+  "zh": "昆士兰棒鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/parrhinotermes-queenslandicus/",
  "rank": "species",
  "subspecies": [],

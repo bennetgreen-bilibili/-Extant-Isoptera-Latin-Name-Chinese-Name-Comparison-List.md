@@ -27,6 +27,121 @@
  },
  "isTypeSpecies": false,
  "latin": "Termitogeton umbilicatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角较深，褐色；",
+     "触角 15 节；"
+    ],
+    "color": [
+     "触角较深，褐色；",
+     "前胸背板边缘、足与腹部腹面较淡，淡黄色；",
+     "翅灰灰色，缘脉褐色。"
+    ],
+    "eyes": [
+     "复眼中等大小，略突出。",
+     "单眼卵形，位于复眼附近。"
+    ],
+    "measurements": [
+     "体长含翅 8.0 mm，不含翅 3.5 mm。"
+    ],
+    "pilosity": [
+     "体厚被细毛。"
+    ],
+    "pronotum": [
+     "前胸背板小，窄于头；"
+    ],
+    "wings": [
+     "翅长为宽的 3 倍；",
+     "翅鳞很小，三角形。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14—15 节；"
+    ],
+    "color": [
+     "上颚淡红褐色，基部较淡；",
+     "触角淡黄色。"
+    ],
+    "eyes": [
+     "复眼与单眼缺。"
+    ],
+    "head": [
+     "头壳、前胸背板、体与足淡金黄至红黄色；"
+    ],
+    "labrum": [
+     "上唇叶形，向一短的透明端尖细；"
+    ],
+    "legs": [
+     "所查标本前足胫节背距不明显。"
+    ],
+    "mandibles": [
+     "上颚颇粗，剑形，前端强烈内弯；"
+    ],
+    "measurements": [
+     "体长 4.50—5.0 mm。",
+     "头长（至上颚基部）1.5—1.55 mm，最大头宽 1.44—1.55 mm。",
+     "长远大于宽（长 0.65 mm，宽 0.35 mm）。",
+     "长 0.95—0.98 mm；",
+     "后颏棍棒形，具长而极窄的腰（长 1.25 mm，最大宽 0.43—0.45 mm，腰处宽 0.10—0.13 mm）。",
+     "后缘圆（长 0.40—0.45 mm，宽 0.65 mm）。"
+    ],
+    "pilosity": [
+     "头与体密被毛。",
+     "后唇基亚梯形，被毛；"
+    ],
+    "pronotum": [
+     "头壳、前胸背板、体与足淡金黄至红黄色；",
+     "前胸背板平，近三角形，扇形；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "头淡黄白色；"
+    ],
+    "head": [
+     "头近三角形，头壳近方形，平，后部宽；"
+    ],
+    "labrum": [
+     "上唇穹顶形。"
+    ],
+    "mandibles": [
+     "上颚同属征。"
+    ],
+    "measurements": [
+     "体长 3.5—3.9 mm。",
+     "宽略大于头长（至上颚基部）（长 0.65—0.73 mm，宽 0.75—0.95 mm）。",
+     "前胸背板同兵蚁，但前突较弱（长 0.23—0.26 mm，宽 0.38—0.53 mm）。"
+    ],
+    "pilosity": [
+     "头与体厚被毛。",
+     "后唇基平，短，被毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫（据文献）前胸背板小，前缘中部向前突出成尖而锐的脐状突（umbilicate），侧角尖；",
+   "体含翅长 8.0 mm，不含翅 3.5 mm。",
+   "兵蚁体长 4.50—5.0 mm，头长（至上颚基部）1.5—1.55 mm，前胸背板前缘强烈而尖锐地前突、无缺刻；",
+   "后颏有长而极窄的腰。",
+   "工蚁体长 3.5—3.9 mm。"
+  ],
+  "genus": "termitogeton",
+  "latin": "Termitogeton umbilicatus",
+  "source": {
+   "citation": "Roonwal & Chhotani 1989, Fauna of India: Isoptera",
+   "id": "S0561",
+   "locator": "条目"
+  },
+  "status": "ok",
+  "zh": "中凹寡脉白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/termitogeton-umbilicatus/",
  "rank": "species",
  "subspecies": [],

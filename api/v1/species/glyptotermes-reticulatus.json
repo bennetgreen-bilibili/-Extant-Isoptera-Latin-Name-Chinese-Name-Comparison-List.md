@@ -27,6 +27,49 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes reticulatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 10 节，略扁平；"
+    ],
+    "color": [
+     "体色黄灰，略凸。",
+     "单眼斑淡色、延长。",
+     "前唇基淡黄；",
+     "上唇淡褐、舌状。",
+     "上颚黑色，可见部分如图。",
+     "前胸背板黄色，略窄于头；",
+     "中、后胸背板淡黄；",
+     "足黄色、粗壮；",
+     "腹部淡黄，刚毛与背板带褐色。"
+    ],
+    "eyes": [
+     "单眼斑淡色、延长。"
+    ],
+    "labrum": [
+     "上唇淡褐、舌状。"
+    ],
+    "mandibles": [
+     "上颚黑色，可见部分如图。"
+    ],
+    "pronotum": [
+     "前胸背板黄色，略窄于头；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes reticulatus",
+  "source": {
+   "citation": "Wilkinson, W., 1954, Three new species of Kalotermitidae (Isoptera), Proceedings of the Royal Entomological Society of London (B) 23(5–6)",
+   "id": "S0743",
+   "locator": "Glyptotermes reticulatus sp. n. 条目（图注后描述段）"
+  },
+  "status": "ok",
+  "zh": "似网树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-reticulatus/",
  "rank": "species",
  "subspecies": [],

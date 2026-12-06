@@ -27,6 +27,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes tianpingshanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五节。"
+    ],
+    "head": [
+     "头部淡黄褐，上颚赤褐，头壳毛被适度。",
+     "头壳长方形，头阔指数零点六四至零点六七，两侧近于平行，后缘大体平直，额区平坦。",
+     "上颚较直，仅颚端略弯，长度为零点六零头壳长、零点九三至零点九四头宽。"
+    ],
+    "labrum": [
+     "上唇舌状，末端钝圆，端毛、亚端毛及侧端毛齐备。"
+    ],
+    "postmentum": [
+     "后颏最宽处在前段五分之一，前侧缘近梯形并向后扩展，腰区细长、两侧平行，腰缩指数零点三一至零点三三。"
+    ],
+    "pronotum": [
+     "前胸背板梯形，前后缘近于平直，前缘中央有浅凹刻，后缘中央的凹入不明显，中区毛约三十根。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名字母残缺，作 Reticuliter mes，实即散白蚁属 Reticulitermes，与本站现用属名相同。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes tianpingshanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 150 号条目）"
+  },
+  "status": "ok",
+  "zh": "天平山散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-tianpingshanensis/",
  "rank": "species",
  "subspecies": [],

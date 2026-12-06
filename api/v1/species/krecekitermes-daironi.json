@@ -31,6 +31,47 @@
  },
  "isTypeSpecies": true,
  "latin": "Krecekitermes daironi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 或 15 节（节式 2>3<4≈5<6）。"
+    ],
+    "head": [
+     "头壳背表面侧视凹陷；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角色淡，13 或 14 节（2>3<4<5）；"
+    ],
+    "color": [
+     "触角色淡，13 或 14 节（2>3<4<5）；"
+    ],
+    "head": [
+     "头壳背表面侧视微凹；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "新热带 Apicotermitinae 中具破裂器官（dehiscent organs）的类群之一，与 Dissimulitermes、Ruptitermes 共有此结构。",
+   "与 Dissimulitermes 的区别：肠瓣座（EVS）三叶状（后者管状），肠瓣武装仅由棘刺构成、无硬化板（后者具硬化板）。",
+   "与 Ruptitermes 的区别：肠瓣有武装（后者肠瓣无武装，仅 R. bandeirai 为例外，且该种体型远大于本属、刺仅集中于 3 个瓣垫）。",
+   "属级检索表给出的组合为「肠瓣座三叶、肠瓣武装垫上刺少于 13 枚」。",
+   "破裂器官充满嗉囊前方的血腔；",
+   "中肠与 P1 的交界清楚，但混合段短。"
+  ],
+  "genus": "krecekitermes",
+  "latin": "Krecekitermes daironi",
+  "source": {
+   "citation": "Carrijo T.F., Castro D., Wang M., Constantini J.P., Bourguignon T., Cancello E.M., Roisin Y. & Scheffrahn R.H. 2023. Diminishing the taxonomic gap in the neotropical soldierless termites: descriptions of four new genera and a new Anoplotermes species (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1167: 317–352. doi 10.3897/zookeys.1167.100001",
+   "id": "S0027",
+   "locator": "章节 Krecekitermes gen. nov.（Diagnosis / Description）；文章 pp. 317–352"
+  },
+  "status": "ok",
+  "zh": "戴龙克雷切克白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/krecekitermes-daironi/",
  "rank": "species",
  "subspecies": [],

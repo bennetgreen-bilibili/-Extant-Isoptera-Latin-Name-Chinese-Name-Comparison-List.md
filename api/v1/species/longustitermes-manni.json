@@ -31,6 +31,26 @@
  },
  "isTypeSpecies": true,
  "latin": "Longustitermes manni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "worker": {}
+  },
+  "diagnosis": [
+   "工蚁肠瓣座（EVS）三叶，据此与肠瓣座管状的 Hirsutitermes 分开；",
+   "肠瓣武装为覆盖垫间角质的连续花环状结构，由数百枚细小薄刺组成。",
+   "体型较 Hirsutitermes 小。"
+  ],
+  "genus": "longustitermes",
+  "latin": "Longustitermes manni",
+  "source": {
+   "citation": "Carrijo T. F.; Castro D.; Wang M.; Constantini J. P.; Bourguignon T.; Cancello E. M.; Scheffrahn R. H. 2023. Diminishing the taxonomic gap in the neotropical soldierless termites: descriptions of four new genera and a new Anoplotermes species (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1167: 317-352. doi 10.3897/zookeys.1167.100001",
+   "id": "S0027",
+   "locator": "Key to neotropical Apicotermitinae genera based on the worker caste, couplet 15；Key to neotropical Apicotermitinae genera based on the worker caste, couplet 16 (Longustitermes 分支)；Comparison and remarks (Hirsutitermes)"
+  },
+  "status": "ok",
+  "zh": "曼长工白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/longustitermes-manni/",
  "rank": "species",
  "subspecies": [],

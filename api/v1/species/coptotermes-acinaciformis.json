@@ -27,6 +27,95 @@
  },
  "isTypeSpecies": false,
  "latin": "Coptotermes acinaciformis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 18—21 节，多为 19 节（模式系列记 17 节，属例外）。",
+     "Banks 岛群体的触角节数最多、眼径最大。"
+    ],
+    "eyes": [
+     "眼径 0.340—0.408，多为 0.340；",
+     "单眼 0.102—0.136（另记 0.119—0.187）；",
+     "Banks 岛群体的触角节数最多、眼径最大。"
+    ],
+    "head": [
+     "头长至上唇端 1.36—1.48；",
+     "头长至额唇基缝 0.91—1.02；",
+     "头宽 1.19—1.31；"
+    ],
+    "labrum": [
+     "头长至上唇端 1.36—1.48；"
+    ],
+    "legs": [
+     "后足胫节长 0.97—1.25；"
+    ],
+    "measurements": [
+     "12 个群体（含全品级）量度（mm）：体长连翅 11.50—13.00；",
+     "头长至额唇基缝 0.91—1.02；",
+     "头宽 1.19—1.31；",
+     "前翅长 8.75—9.50，多为 9.25；"
+    ],
+    "pronotum": [
+     "前胸背板长 0.68—0.85，多为 0.74；",
+     "前胸背板宽 1.14—1.22，多为 1.14；"
+    ],
+    "wings": [
+     "不连翅 6.00—7.00；",
+     "前翅长 8.75—9.50，多为 9.25；",
+     "前翅宽 2.73—3.00，多为 2.85；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 15—17 节，多为 16 节（模式系列记 18 节）。",
+     "同一巢内个体差异小，不同巢的兵蚁与工蚁在体型及触角节数上常有变异，并被作者视为地理宗（local races）。"
+    ],
+    "head": [
+     "头长连上颚 2.28—2.73，常约 2.50；",
+     "头长至上唇端 1.76—2.16，常约 1.88；",
+     "头长至额开口 1.31—1.53，常约 1.42；",
+     "头宽 1.14—1.19（原文另记上限 1.88，疑误）；"
+    ],
+    "labrum": [
+     "头长至上唇端 1.76—2.16，常约 1.88；"
+    ],
+    "legs": [
+     "后足胫节长 0.91—1.10，常约 1.02；"
+    ],
+    "mandibles": [
+     "头长连上颚 2.28—2.73，常约 2.50；"
+    ],
+    "measurements": [
+     "量度（mm）：体长 5.00—5.30；",
+     "头长至额开口 1.31—1.53，常约 1.42；",
+     "头宽 1.14—1.19（原文另记上限 1.88，疑误）；"
+    ],
+    "postmentum": [
+     "后颏最窄处宽 0.204—0.272，常约 0.255；"
+    ],
+    "pronotum": [
+     "前胸背板长 0.45—0.53，常约 0.50；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "分布：澳大利亚广布（据 90 余巢标本，含北昆士兰、北领地及邻近岛屿）。",
+   "巢具黏土外壳，内有紧密的木质碎屑团，形似拼图；",
+   "为对活立木危害最重的白蚁，多地桉树几乎无不受害。",
+   "与 C. lacteus 的区别见该种条目。"
+  ],
+  "genus": "coptotermes",
+  "latin": "Coptotermes acinaciformis",
+  "source": {
+   "citation": "Hill G.F. 1926. Australian termites (Isoptera). Notes on Stolotermes, Calotermes, and Coptotermes, with descriptions of new species. Proceedings of the Royal Society of Victoria 38: 192–214.",
+   "id": "S0585",
+   "locator": "pp. 205–207"
+  },
+  "status": "ok",
+  "zh": "短刀乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-acinaciformis/",
  "rank": "species",
  "subspecies": [

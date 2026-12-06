@@ -31,6 +31,44 @@
  },
  "isTypeSpecies": false,
  "latin": "Furculitermes hendrickxi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节。"
+    ],
+    "head": [
+     "头顶侧面观平或微凸，额突之后无凹；"
+    ],
+    "labrum": [
+     "上唇外缘微凸，侧叶较短。"
+    ],
+    "mandibles": [
+     "上颚外缘较均匀凸出。"
+    ],
+    "measurements": [
+     "原文表 6 列 17 项量度，数值在 OCR 中全毁，见注。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁体型与比例接近 F. winifredae，区别在上唇形状（图 9A、9G），尤以上唇侧叶自基部起的长度为著；",
+   "F. cubitalis 上颚更弯折（图 10C），且头顶侧面观凹。",
+   "正模兵蚁 1 头：Camp Putnam（1°24′N，28°36′E），Epulu 河，比属刚果，1948 年 5 月 12 日；",
+   "采于树上近地面一个旧封口的 Cubitermes 巢内，与 Crenetermes、Noditermes、Pericapritermes 同巢。",
+   "种名纪念 M. F. L. Hendrickx。"
+  ],
+  "genus": "furculitermes",
+  "latin": "Furculitermes hendrickxi",
+  "source": {
+   "citation": "Emerson A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988.",
+   "id": "S0100",
+   "locator": "p. 25–26（sixnewgenerater1988emer）"
+  },
+  "status": "ok",
+  "zh": "亨德里克斯叉白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/furculitermes-hendrickxi/",
  "rank": "species",
  "subspecies": [],

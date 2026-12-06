@@ -31,6 +31,57 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes eucalypti",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，长而细，基节长而粗，第 2 节不那么宽、长约仅为其半，第 3 节明显较长、端部比基部宽、长为第 4 节的 2 倍，第 4 节最短，第 5 节远长于第 4 节而短于第 3 节，第 6—12 节约长为宽的 2 倍，第 13 节伸长、端部圆；"
+    ],
+    "color": [
+     "大兵蚁（Text Figs. 18 c、26 b、c）：头比较小、红褐，额部有一条横贯的栗色宽带、中央被一条浅色细线宽宽地隔断，口部略深；",
+     "各节浅褐、基端较浅。"
+    ],
+    "head": [
+     "头后缘与两侧圆，向短而颇粗壮的象鼻急收；"
+    ],
+    "measurements": [
+     "量度：体长 3.2 mm，头长 1.36 mm，象鼻长 0.51 mm，象鼻基部宽 0.19 mm，头宽 0.82 mm，前胸背板长 0.21 mm、宽 0.48 mm，腹部宽 0.84 mm。",
+     "量度：体长 1.27 mm（原文如此，按头长 0.82 mm 比例疑为 3.27 之误），头长 0.82 mm，象鼻长 0.48 mm，象鼻基部宽 0.17 mm，前胸背板长 0.23 mm、宽 0.42 mm，腹部宽 0.6 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角第 3 节很小，短于第 2 节与第 4 节；"
+    ],
+    "color": [
+     "头有光泽，后半部具较深的红褐色斑块，在触角之前收窄；"
+    ],
+    "measurements": [
+     "量度：体长 5 mm，头长 1.66 mm，头宽 1.27 mm，前胸背板长 0.29 mm、宽 0.68 mm，腹部宽 1.48 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁分大小两型，形态相同。",
+   "头比较小、红褐（rufous），额部有一条横贯的栗色宽带、中央被一条浅色细线宽宽地隔断，口部略深；",
+   "头后缘与两侧圆，向短而颇粗壮的象鼻急收；",
+   "触角 13 节，长而细，第 3 节明显较长、端部比基部宽，长为第 4 节的 2 倍，第 5 节远长于第 4 节而短于第 3 节。",
+   "工蚁头有光泽，后半部具较深的红褐色斑块，触角 15 节，第 3 节很小。",
+   "模式产地为澳大利亚西北部的 Kimberley 地区，采于桉树（gum trees）树皮下。",
+   "本种似不筑规则的巢，而以一种黏土状物质封面其坑道与管道。",
+   "兵蚁两型在大小上差异明显（体长 3.2 mm 与 1.27 mm），但头形一致。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes eucalypti",
+  "source": {
+   "citation": "Mjöberg, E. 1920. Results of Dr E. Mjöberg's Swedish scientific expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15): 1–128.",
+   "id": "S0113",
+   "locator": "pp. 54—55"
+  },
+  "status": "ok",
+  "zh": "桉树象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-eucalypti/",
  "rank": "species",
  "subspecies": [],

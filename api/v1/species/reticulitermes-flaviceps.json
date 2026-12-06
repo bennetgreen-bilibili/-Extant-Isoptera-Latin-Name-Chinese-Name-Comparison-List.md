@@ -27,6 +27,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes flaviceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六节。"
+    ],
+    "head": [
+     "头部黄褐，上颚紫褐，头壳毛被较稀。",
+     "头壳长方形，头阔指数零点六零至零点七一，两侧近于平行，向后稍放，后缘宽圆。",
+     "上颚呈军刀状，颚体较直，右颚端几乎不弯，左颚端稍弯，长度为零点五九头壳长、零点九三头宽。"
+    ],
+    "labrum": [
+     "上唇矛状，末端由狭圆过渡为尖圆，端毛、亚端毛与侧端毛均具。"
+    ],
+    "postmentum": [
+     "后颏宽区在前段五分之一，前侧边近梯形，腰区较宽而两边近宽弧形，腰缩指数零点三六至零点四四。"
+    ],
+    "pronotum": [
+     "前胸背板宽约及长的一点五七倍，前缘由两宽弧相交并于中央浅凹，后缘近平直而中央稍凹，两侧缘似倒梯形，中区毛二十余根。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名字母残缺，作 Reticuliter mes，实即散白蚁属 Reticulitermes，与本站现用属名相同。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes flaviceps",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 167 号条目）"
+  },
+  "status": "ok",
+  "zh": "黄胸散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-flaviceps/",
  "rank": "species",
  "subspecies": [],

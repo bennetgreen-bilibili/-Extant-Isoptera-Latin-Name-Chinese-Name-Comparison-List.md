@@ -21,6 +21,93 @@
   "subfamily": null
  },
  "latin": "Coptotermes acinaciformis raffrayi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 17—20 节。"
+    ],
+    "eyes": [
+     "单眼最大径 0.11—0.16 mm；",
+     "复眼最大径 0.29—0.36；",
+     "单眼最大径 0.11—0.16；"
+    ],
+    "head": [
+     "头长至上颚侧基 1.06—1.17；",
+     "头宽含眼 1.31—1.43；"
+    ],
+    "mandibles": [
+     "头长至上颚侧基 1.06—1.17；"
+    ],
+    "measurements": [
+     "单眼最大径 0.11—0.16 mm；",
+     "量度（mm）：连翅体长 11.73—14.00；",
+     "去翅体长 6.25—8.00；",
+     "头宽含眼 1.31—1.43；",
+     "前翅长 9.25—9.50；"
+    ],
+    "pronotum": [
+     "前胸背板窄于头或几与头等宽，前缘微凹、后缘弱中凹；",
+     "前胸背板长 0.77—0.84，宽 1.32—1.43；"
+    ],
+    "wings": [
+     "翅与指名亚种极相似，有时毛更多。",
+     "去翅体长 6.25—8.00；",
+     "前翅长 9.25—9.50；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头近矩形，两侧与后缘弱凸，触角窝上方具极弱收缩，长大于宽、前部明显收窄；",
+     "触角 16 节。"
+    ],
+    "color": [
+     "头浅至深褐、前部较淡，其余部分较淡。"
+    ],
+    "fontanelle": [
+     "囟小，开口具几丁质环，位于后唇基后缘稍下。"
+    ],
+    "head": [
+     "头近矩形，两侧与后缘弱凸，触角窝上方具极弱收缩，长大于宽、前部明显收窄；",
+     "头前缘宽 0.84—0.99；"
+    ],
+    "mandibles": [
+     "上颚长 1.03—1.10；"
+    ],
+    "measurements": [
+     "量度（mm）：头长至上颚侧基 1.50—1.79；"
+    ],
+    "pilosity": [
+     "头与前胸背板疏生毛，腹尤其后半部密生毛。"
+    ],
+    "postmentum": [
+     "后颏中长 1.00，最大宽 0.42，腰部宽 0.21—0.32；"
+    ],
+    "pronotum": [
+     "前胸背板长 0.48—0.61，宽 0.91—1.12；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与指名亚种 C. acinaciformis acinaciformis 最近，翅脉与体色几乎相同；",
+   "兵蚁头近矩形、长大于宽、前部明显收窄，囟小、开口具几丁质环，位于后唇基后缘稍下。",
+   "Maiti（2006）据有翅成虫单眼较小（0.11—0.16 mm）与翅毛较多、兵蚁头长与后颏更长（头长 1.50—1.79 mm）区分二者。",
+   "正模为兵蚁，存 Wasmann 采集品；",
+   "有翅成虫与工蚁形态模存墨尔本国立博物馆。",
+   "分布：澳大利亚西澳大利亚州多处（Hill, 1942）。",
+   "本篇正文的种名拼作 reffrayi。"
+  ],
+  "genus": "coptotermes",
+  "latin": "Coptotermes acinaciformis raffrayi",
+  "source": {
+   "citation": "Maiti, P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1-272.",
+   "id": "S0720",
+   "locator": "pp. 34-35；Table 7 (Imago), Table 26 (Soldier)；archive.org dli.zoological.memoirs.020.04 (全文)"
+  },
+  "status": "ok",
+  "zh": "拉夫雷亚种"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-acinaciformis-raffrayi/",
  "parent": {
   "latin": "Coptotermes acinaciformis",

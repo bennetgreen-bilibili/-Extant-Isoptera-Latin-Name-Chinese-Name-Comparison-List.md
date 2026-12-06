@@ -1,0 +1,21 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "mandibles": [
+    "头连上颚长 1.93、去上颚长 1.52、头宽 0.68、上颚长 0.88 mm；",
+    "上颚相对极长。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "microcerotermes",
+ "latin": "Microcerotermes longimalatus",
+ "source": {
+  "citation": "Sjöstedt, Y.; 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53-55.",
+  "id": "S0516",
+  "locator": "p. 55"
+ },
+ "status": "ok",
+ "zh": "长腭锯白蚁"
+}

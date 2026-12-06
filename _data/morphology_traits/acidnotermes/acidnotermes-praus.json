@@ -1,0 +1,45 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "legs": [
+    "前胫节具 3 枚端距，第三距发达，约为另两距的 2/3。"
+   ],
+   "mandibles": [
+    "上颚端齿短，La/Li 0.50–0.56，Ra/Ri 0.62–0.71；"
+   ],
+   "measurements": [
+    "甚小，W 0.57–0.66 mm。"
+   ]
+  },
+  "worker": {
+   "legs": [
+    "前胫节中等膨大，Ti/Tw 3.46–3.94，具 3 枚端距，第三距几与另两距等大。"
+   ],
+   "mandibles": [
+    "上颚端齿短，La/Li 0.48–0.54，Ra/Ri 0.60–0.68；"
+   ],
+   "measurements": [
+    "甚小，W 0.48–0.57 mm。"
+   ],
+   "wings": [
+    "右颚比例似有翅成虫而摩板更大。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "体型小，配合上颚形态可与所有其他属区分。",
+  "与无利器白蚁属（Astalotermes）近缘，尤近 A. comis；",
+  "但左颚副缘齿的位置及工蚁明显较短的肠管均近似较原始类群，数值分类也把它分得很开。",
+  "体型仅与 Anenteotermes nanus 重叠，但后者两品级上颚均不同，工蚁具长混合段与具刺肠瓣。"
+ ],
+ "genus": "acidnotermes",
+ "latin": "Acidnotermes praus",
+ "source": {
+  "citation": "Sands W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology Supplement 18: 1–244. doi 10.5962/p.192782.",
+  "id": "S0005",
+  "locator": "pp. 44–46"
+ },
+ "status": "ok",
+ "zh": "短肠虚白蚁"
+}

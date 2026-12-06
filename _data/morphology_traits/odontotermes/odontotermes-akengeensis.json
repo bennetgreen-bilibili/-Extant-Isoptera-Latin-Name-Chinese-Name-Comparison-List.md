@@ -1,0 +1,52 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角第 3 节长于第 4 节而短于第 2 节；",
+    "触角基后方有黑色眼点；"
+   ],
+   "color": [
+    "大型兵蚁：头红黄色，两侧几乎平直而平行；",
+    "触角基后方有黑色眼点；",
+    "上颚深红褐色，基部色较浅；"
+   ],
+   "labrum": [
+    "上唇具数根长刚毛，上颚闭合时上唇伸达左上颚的齿；"
+   ],
+   "mandibles": [
+    "上唇具数根长刚毛，上颚闭合时上唇伸达左上颚的齿；"
+   ],
+   "measurements": [
+    "量度（mm）：头长 3.20—3.21，头宽 1.51，前胸背板长 0.58—0.61，前胸背板宽 0.96，后足胫节长 1.19，左上颚长 1.12。",
+    "头长 2.90，头宽 1.28，前胸背板宽 0.87，后足胫节长 1.12，左上颚长 0.96 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘明显凹入。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 17 节；"
+   ],
+   "measurements": [
+    "头宽 1.45 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 T. pauperans Silvestri 极近，但头两侧更平行、前部收狭不如后者明显、上唇可伸达左上颚的齿。",
+  "Silvestri 曾检查本种标本，认为它只是 T. stercorivorus 的一个变种；",
+  "但 T. stercorivorus 头两侧弯曲更强。",
+  "T. tanganicus 的同模兵蚁明显更大，不过 Silvestri 采集品中同瓶内有一头兵蚁与本种接近甚至相同，原作者认为那应是标本混装之误。"
+ ],
+ "genus": "odontotermes",
+ "latin": "Odontotermes akengeensis",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57 (Article VII). file: _unpublished/文库/Termites-of-the-Belgian-Congo-and-the-Cameroon/part-001.txt",
+  "id": "S0075",
+  "locator": "p. 464（Text Fig. 25）"
+ },
+ "status": "ok",
+ "zh": "阿肯土白蚁"
+}

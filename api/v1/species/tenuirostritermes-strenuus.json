@@ -31,6 +31,38 @@
  },
  "isTypeSpecies": false,
  "latin": "Tenuirostritermes strenuus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 11–12 节；",
+     "头壳在触角窝后哑铃状缢缩；"
+    ],
+    "head": [
+     "头壳在触角窝后哑铃状缢缩；",
+     "头侧轮廓在凹陷之前远长于其后；"
+    ],
+    "mandibles": [
+     "上颚具端突；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁单一型，上颚具端突，头壳在触角窝后呈哑铃状缢缩，鼻窄圆柱形，触角 11–12 节，头侧轮廓在凹陷之前远长于其后（Tafel III, Fig. 26）。",
+   "与 Constrictotermes 的区别在于凹陷前头侧轮廓远长于后（后者仅稍长），与 Cephalotermes 的区别在于鼻窄而不呈长粗锥形。",
+   "Holmgren 认为本属是 Velocitermes 向 Constrictotermes 过渡的中间环节：其兵蚁相当于 Velocitermes 的大兵蚁（亦即 Diversitermes 的中兵蚁），小型兵蚁已消失。"
+  ],
+  "genus": "tenuirostritermes",
+  "latin": "Tenuirostritermes strenuus",
+  "source": {
+   "citation": "Holmgren, N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Termitidae, Isoptera. Kungliga Svenska Vetenskapsakademiens Handlingar, 48(4): 59–62, 68–72.",
+   "id": "S0033",
+   "locator": "p. 61（兵蚁检索表 dd/e/f），p. 71（系统学讨论）"
+  },
+  "status": "ok",
+  "zh": "活跃薄嘴白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tenuirostritermes-strenuus/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,20 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "mandibles": [
+    "头红褐色，长而窄：头连上颚长 2.13、去上颚长 1.53、头宽 0.80、上颚长 0.72—0.75 mm。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "microcerotermes",
+ "latin": "Microcerotermes macacoensis",
+ "source": {
+  "citation": "Sjöstedt, Y.; 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53-55.",
+  "id": "S0516",
+  "locator": "p. 55"
+ },
+ "status": "ok",
+ "zh": "马卡古锯白蚁"
+}

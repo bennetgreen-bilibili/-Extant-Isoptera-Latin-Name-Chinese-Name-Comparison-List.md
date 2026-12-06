@@ -1,0 +1,21 @@
+{
+ "basis": "species",
+ "castes": {},
+ "diagnosis": [
+  "为 Ancistrotermes crucifer 的一个变种（var. diversana），与典型型的区别在复眼较短（oculis minus longis）；",
+  "兵蚁与工蚁与典型型相同，作者未另作描述。",
+  "蚁后：体长 27 毫米；",
+  "头长 1.50、头宽 1.30 毫米；",
+  "复眼长径 0.45 毫米；",
+  "腹部宽 7 毫米。"
+ ],
+ "genus": "ancistrotermes",
+ "latin": "Ancistrotermes crucifer diversana",
+ "source": {
+  "citation": "Silvestri 1914, Bollettino del Laboratorio di Zoologia Generale e Agraria di Portici 9",
+  "id": "S0534",
+  "locator": "条目"
+ },
+ "status": "no_source",
+ "zh": "相异亚种"
+}

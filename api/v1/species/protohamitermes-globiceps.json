@@ -31,6 +31,73 @@
  },
  "isTypeSpecies": true,
  "latin": "Protohamitermes globiceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 3 节小。"
+    ],
+    "color": [
+     "额腺孔位于头中部之后，大，暗色。"
+    ],
+    "eyes": [
+     "复眼中等大，相当强凸；",
+     "单眼相对小，与复眼相距超过一个眼径。"
+    ],
+    "mandibles": [
+     "左上颚为 Leucotermes 式齿系，基节之前有 4 枚齿；",
+     "右上颚只有 3 个前齿，其中端齿远短于其余各齿。"
+    ],
+    "pilosity": [
+     "褐色，被厚毛，翅相当短、被毛。"
+    ],
+    "pronotum": [
+     "前胸背板狭于头；"
+    ],
+    "wings": [
+     "褐色，被厚毛，翅相当短、被毛。",
+     "前翅鳞略大于后翅鳞；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节，相当粗，第 3 节短于第 2 节，第 4 节长于第 3 节。"
+    ],
+    "color": [
+     "额腺孔大，有时呈暗色。"
+    ],
+    "head": [
+     "头圆形，有时甚至宽大于长，厚，中部略下陷。"
+    ],
+    "mandibles": [
+     "上颚基节大，上颚同有翅成虫。"
+    ],
+    "pilosity": [
+     "被毛密而具刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板短，鞍形，前缘不凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "单型属，仅 globiceps 一种，产婆罗洲砂拉越（Sarawak）。",
+   "左上颚为 Leucotermes 式齿系（基节之前有 4 枚齿），Holmgren 据此把本属归入 Hamitermes 支系，并认为它在该支系中位置相当原始。",
+   "有翅成虫褐色、被厚毛，翅相当短且被毛；",
+   "触角 14 节；",
+   "工蚁触角 13 节。"
+  ],
+  "genus": "protohamitermes",
+  "latin": "Protohamitermes globiceps",
+  "source": {
+   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
+   "id": "S0033",
+   "locator": "pp. 77—78（archive.org 项 biostor-184513 页面图像）"
+  },
+  "status": "ok",
+  "zh": "球头始钩白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/protohamitermes-globiceps/",
  "rank": "species",
  "subspecies": [],

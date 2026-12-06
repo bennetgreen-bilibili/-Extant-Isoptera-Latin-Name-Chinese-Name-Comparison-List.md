@@ -31,6 +31,42 @@
  },
  "isTypeSpecies": false,
  "latin": "Spinitermes nigrostomus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "head": [
+     "头后缘无齿状突起。",
+     "同表相邻的 Tuberculitermes 亚属则头后缘两侧各有一个近乎齿状的突起、上唇远长于宽、上颚与头等长而直、端部呈钩状反折，可与之区分。"
+    ],
+    "labrum": [
+     "上唇宽大于长。",
+     "同表相邻的 Tuberculitermes 亚属则头后缘两侧各有一个近乎齿状的突起、上唇远长于宽、上颚与头等长而直、端部呈钩状反折，可与之区分。"
+    ],
+    "mandibles": [
+     "上颚远短于头，相当粗壮，略呈刀状弯曲（图版 IV 图 7）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "Holmgren 1912 将其作为 Mirotermes 的一个亚属处理（Mirotermes (Spinitermes)），并注明「仅分布于南美」，含 4 种：brevicornutus (Desn.) Silv.（马托格罗索、巴拉圭）、gracilis Holmgr.（秘鲁）、nigrostomus Holmgr.（玻利维亚）、trispinosus (Bates) Wasm.（库亚巴、亚马孙）。",
+   "原文只在一份属下亚属检索表中给出一行特征，未另作独立描述；",
+   "有翅成虫与工蚁在该书中未涉及。",
+   "其兵蚁的识别组合为：额突大、呈突起状，两侧各有一明显的瘤突或突起；",
+   "头后缘无齿状突起；",
+   "上唇宽大于长；",
+   "上颚远短于头，相当粗壮，略呈刀状弯曲。"
+  ],
+  "genus": "spinitermes",
+  "latin": "Spinitermes nigrostomus",
+  "source": {
+   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
+   "id": "S0033",
+   "locator": "pp. 108—109（archive.org 项 biostor-184513 页面图像）"
+  },
+  "status": "ok",
+  "zh": "黑嘴针刺白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/spinitermes-nigrostomus/",
  "rank": "species",
  "subspecies": [],

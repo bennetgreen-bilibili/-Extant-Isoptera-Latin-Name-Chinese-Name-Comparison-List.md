@@ -31,6 +31,38 @@
  },
  "isTypeSpecies": true,
  "latin": "Eleanoritermes borneensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 11 节；"
+    ],
+    "mandibles": [
+     "上颚无齿（无尖点）。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 12 节；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "单种属（Eleanoritermes borneensis Ahmad，婆罗洲）。",
+   "与 Niuginitermes 相似，但肠瓣位置更靠前、其上 3 个隆起仅具少数小棘而弱武装；",
+   "马氏管彼此紧邻插入。"
+  ],
+  "genus": "eleanoritermes",
+  "latin": "Eleanoritermes borneensis",
+  "source": {
+   "citation": "Roisin, Y.; Pasteels, J. M. 1996. The nasute termites (Isoptera: Nasutitermitinae) of Papua New Guinea. Invertebrate Taxonomy 10: 507–616.",
+   "id": "S0049",
+   "locator": "p. 579"
+  },
+  "status": "ok",
+  "zh": "婆罗埃莉诺白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/eleanoritermes-borneensis/",
  "rank": "species",
  "subspecies": [],

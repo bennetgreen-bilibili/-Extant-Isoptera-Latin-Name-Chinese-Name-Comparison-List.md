@@ -27,6 +27,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes maculifrons",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "胸、腹背板周缘与触角各节散生短毛，头壳被毛尤少。",
+     "触角九至十一节，第二节或第三节最短。"
+    ],
+    "color": [
+     "兵蚁体色以褐为主而带红调，额区偏紫褐，上颚紫褐更深，上唇、触角与前唇基黄褐；",
+     "后颏与头壳同色而前段深、后段浅，前胸背板黄褐且前缘转深，腹部淡褐，第十腹节背板又呈黄褐。"
+    ],
+    "head": [
+     "胸、腹背板周缘与触角各节散生短毛，头壳被毛尤少。",
+     "头壳圆柱状，高略小于宽，两侧向后方稍扩展，后缘宽圆；",
+     "后颏短宽，后缘略弓而中部平直，侧面观其前半与头壳腹缘明显分离。"
+    ],
+    "labrum": [
+     "上唇近方形，端缘平直；"
+    ],
+    "mandibles": [
+     "上颚较短，左右各具缘齿四枚，左侧末枚与右侧第三、四枚仅为微突起。"
+    ],
+    "postmentum": [
+     "后颏短宽，后缘略弓而中部平直，侧面观其前半与头壳腹缘明显分离。"
+    ],
+    "pronotum": [
+     "前胸背板前缘浅凹，后缘中央微凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes maculifrons",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 33 号条目）"
+  },
+  "status": "ok",
+  "zh": "麻额树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-maculifrons/",
  "rank": "species",
  "subspecies": [],

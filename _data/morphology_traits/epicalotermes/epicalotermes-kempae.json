@@ -1,0 +1,67 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 14–19 节；"
+   ],
+   "eyes": [
+    "眼径 0.35–0.55 mm，单眼始终接触复眼；"
+   ],
+   "mandibles": [
+    "左上颚第三缘齿前缘长度超过第一、二缘齿后缘的 1.5 倍，第一、二缘齿基部短于第三缘齿；",
+    "右上颚臼板短于第二缘齿后缘；"
+   ],
+   "pronotum": [
+    "前胸背板略窄于头或近等宽，前缘凹；"
+   ],
+   "wings": [
+    "翅透明，覆透明乳突；",
+    "中脉与肘脉在翅缝后共柄；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角窝下方颊区凹；",
+    "触角窝背缘明显隆起，背面呈小管状；",
+    "触角 10–13 节，第三节深色、棒状、最长；"
+   ],
+   "color": [
+    "眼大、着色；",
+    "触角 10–13 节，第三节深色、棒状、最长；"
+   ],
+   "head": [
+    "头长而宽，背腹扁，两侧向前收；"
+   ],
+   "labrum": [
+    "上唇近长方形，宽大于长，前缘凸，中央具小突；"
+   ],
+   "legs": [
+    "腿节不膨大。"
+   ],
+   "mandibles": [
+    "上颚长而强，自基瘤附近向端部强烈弯曲；"
+   ],
+   "measurements": [
+    "头长而宽，背腹扁，两侧向前收；"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽或稍窄，横拱、近长方形，前缘略隆起、深角状凹，两侧较直；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "依上颚特征归入 Procryptotermes–Cryptotermes 支；",
+  "与 Kalotermes 的区别是左上颚第三缘齿前缘长于第一、二缘齿后缘，体较大、眼小得多，前翅中脉与肘脉共柄，爪间突缺；",
+  "兵蚁头较大、背腹扁，眼着色，上颚长而强、近端部强烈弯曲。"
+ ],
+ "genus": "epicalotermes",
+ "latin": "Epicalotermes kempae",
+ "source": {
+  "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
+  "id": "S0021",
+  "locator": "pp. 374–376"
+ },
+ "status": "ok",
+ "zh": "肯帕上木白蚁"
+}

@@ -1,0 +1,26 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "以此接近 Microcerotermes edentatus，但后者的头颜色更浅、更窄。"
+   ],
+   "mandibles": [
+    "区别在于上颚无齿。"
+   ],
+   "measurements": [
+    "量度：头连上颚长 3.1 mm，头宽 1.1 mm。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "microcerotermes",
+ "latin": "Microcerotermes transiens",
+ "source": {
+  "citation": "Rosen, K. von (1912) Neue Termiten aus der zoologischen Staatssamlung in München sowie einigen anderen Sammlungen. Zoologischer Anzeiger 39, 221–232.",
+  "id": "S0521",
+  "locator": "p. 227"
+ },
+ "status": "ok",
+ "zh": "经过锯白蚁"
+}

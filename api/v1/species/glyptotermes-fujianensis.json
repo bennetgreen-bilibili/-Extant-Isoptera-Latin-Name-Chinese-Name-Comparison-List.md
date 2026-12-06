@@ -27,6 +27,46 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes fujianensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角九节，第二节最短。"
+    ],
+    "color": [
+     "兵蚁头壳淡黄褐，额区黄褐，上颚深褐带红，上唇、前唇基与触角白色，前胸背板与后头同色，腹部淡黄；",
+     "后颏短而宽，边缘颜色稍深，后缘宽圆。"
+    ],
+    "head": [
+     "上颚较短，左颚长度不到头壳的一半。"
+    ],
+    "labrum": [
+     "上唇近圆形。"
+    ],
+    "mandibles": [
+     "上颚较短，左颚长度不到头壳的一半。"
+    ],
+    "postmentum": [
+     "后颏短而宽，边缘颜色稍深，后缘宽圆。"
+    ],
+    "pronotum": [
+     "前胸背板前缘浅凹，后缘中央微凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书学名中的属名拼作 Glyptotermese，现用 Glyptotermes，归入树白蚁属。"
+  ],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes fujianensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 24 号条目）"
+  },
+  "status": "ok",
+  "zh": "福建树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-fujianensis/",
  "rank": "species",
  "subspecies": [],

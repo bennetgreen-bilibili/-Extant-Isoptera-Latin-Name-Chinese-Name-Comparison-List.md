@@ -27,6 +27,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Incisitermes inamurai",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五节，基节柱形，中部较狭，第二节与第四节等长，第三节倒圆锥形，前端显著增粗；"
+    ],
+    "color": [
+     "头部黄褐，上唇、触角与前胸背板黄，上颚漆黑，基部褐色。"
+    ],
+    "eyes": [
+     "复眼痕迹明显。"
+    ],
+    "head": [
+     "头长方形，背缘稍隆起。"
+    ],
+    "labrum": [
+     "上唇极短，前缘方形，宽为长的两倍。"
+    ],
+    "legs": [
+     "胫节三枚端齿，其中二枚朝下，一枚朝外。"
+    ],
+    "mandibles": [
+     "上颚外缘方形，端部向内弯；",
+     "左上颚三齿，前面二齿尖锐，第三齿宽，齿顶分为二叶，第二、第三齿的基部之间有一小型齿状突；",
+     "右上颚二齿，粗壮，呈三角形。"
+    ],
+    "measurements": [
+     "头长方形，背缘稍隆起。"
+    ],
+    "pronotum": [
+     "前胸背板四边形，宽于头，前缘强烈向后凹，后缘近直而中部略内凹，侧缘弓形，后侧角宽圆，前侧角方形。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书将该种置于木白蚁属 Kalotermes，学名作 Kalotermes inamurae，现归入楹白蚁属 Incisitermes。"
+  ],
+  "genus": "incisitermes",
+  "latin": "Incisitermes inamurai",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 10 号条目）"
+  },
+  "status": "ok",
+  "zh": "稻村楹白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-inamurai/",
  "rank": "species",
  "subspecies": [],

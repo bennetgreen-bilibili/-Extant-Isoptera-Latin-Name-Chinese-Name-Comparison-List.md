@@ -31,6 +31,75 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes escherichi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 16 节；"
+    ],
+    "color": [
+     "头黄色，上颚褐色、基部黄色，触角颜色均一、端部不加深。"
+    ],
+    "head": [
+     "头部毛很稀疏，仅具细毛；"
+    ],
+    "mandibles": [
+     "头卵形，前部略收窄，中度强烈拱起（含上颚长 1.7–1.82、不含上颚长 0.98–1.17、宽 0.98–1.10 mm）。",
+     "上颚镰刀状、内弯；",
+     "右颚有一小齿，位置较左颚齿略靠后。"
+    ],
+    "measurements": [
+     "体长 3.0–3.5 mm。",
+     "左颚（长 0.67 mm）在端部三分之一起点处有一尖齿（齿距 0.15 mm）；",
+     "后颏中度强烈拱起，长略大于宽，中部最宽（长 0.70、宽 0.49 mm）。",
+     "窄于头（长 0.39、宽 0.72–0.80 mm），前、后缘均弱凹。"
+    ],
+    "pilosity": [
+     "头部毛很稀疏，仅具细毛；"
+    ],
+    "postmentum": [
+     "后颏中度强烈拱起，长略大于宽，中部最宽（长 0.70、宽 0.49 mm）。"
+    ],
+    "pronotum": [
+     "前胸背板略呈马鞍形，前叶大；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角长，17 节；"
+    ],
+    "color": [
+     "头淡黄，体白色。"
+    ],
+    "head": [
+     "头部毛略多，其余毛被同兵蚁。",
+     "头后部圆，两侧向前略张开；"
+    ],
+    "measurements": [
+     "体长 3.0 mm。",
+     "长大于宽，平缓拱起（长 1.48、宽 1.24 mm）。",
+     "前胸背板马鞍形，前叶大，前、后缘均很弱地凹入（宽 0.65 mm）。"
+    ],
+    "pilosity": [
+     "头部毛略多，其余毛被同兵蚁。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，前叶大，前、后缘均很弱地凹入（宽 0.65 mm）。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes escherichi",
+  "source": {
+   "citation": "Chhotani O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume II (Family Termitidae). https://archive.org/details/dli.zoological.fi.027",
+   "id": "S0104",
+   "locator": "条目 234（p. 470）"
+  },
+  "status": "ok",
+  "zh": "埃舍里希土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-escherichi/",
  "rank": "species",
  "subspecies": [],

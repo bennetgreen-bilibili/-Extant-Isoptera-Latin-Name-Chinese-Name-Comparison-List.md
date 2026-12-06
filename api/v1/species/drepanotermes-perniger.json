@@ -31,6 +31,56 @@
  },
  "isTypeSpecies": true,
  "latin": "Drepanotermes perniger",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角长 3.666 mm；"
+    ],
+    "color": [
+     "典型为深色头型；"
+    ],
+    "head": [
+     "Mjöberg 指出各地标本在头色、大小与头形上差异颇大，但未找到可作为分种依据的稳定特征；",
+     "Hill 则认为头色深浅不同的兵蚁所对应的有翅成虫存在明显种级差异，不能合并。",
+     "头深 1.034 mm；"
+    ],
+    "legs": [
+     "前、中、后足胫节长 1.457、1.363、2.303 mm。"
+    ],
+    "mandibles": [
+     "上颚很长，上颚上的齿宽而突出。",
+     "与 D. rubriceps 的区别（据 Mjöberg 检索）在于上颚甚长、齿宽而突出，而 rubriceps 上颚较短、齿呈三角形。",
+     "上颚长 1.598 mm；"
+    ],
+    "measurements": [
+     "量度（与 D. daliensis 并列）：头连上颚长 3.196 mm；",
+     "上颚长 1.598 mm；",
+     "头深 1.034 mm；",
+     "头宽 1.598 mm；",
+     "触角长 3.666 mm；",
+     "前胸背板长 0.564 mm、宽 1.081 mm；"
+    ],
+    "wings": [
+     "Hill 则认为头色深浅不同的兵蚁所对应的有翅成虫存在明显种级差异，不能合并。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁上颚甚长、齿宽而突出，头较浅（深 1.034 mm，约为 D. daliensis 的三分之二）；",
+   "前胸背板较窄（宽 1.081 mm）。"
+  ],
+  "genus": "drepanotermes",
+  "latin": "Drepanotermes perniger",
+  "source": {
+   "citation": "On some Australian termites of the genera Drepanotermes, Hamitermes and Leucotermes (1922) ［Zenodo 镜像：10.5281/zenodo.16157381］",
+   "id": "S0273",
+   "locator": "「Drepanotermes perniger, Frogg.」比较与讨论段，以及 daliensis 描述中的并列量度表"
+  },
+  "status": "ok",
+  "zh": "全黑镰白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-perniger/",
  "rank": "species",
  "subspecies": [],

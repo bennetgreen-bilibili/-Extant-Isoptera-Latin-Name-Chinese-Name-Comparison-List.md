@@ -31,6 +31,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes ravus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "head": [
+     "头较深，头顶较圆；"
+    ],
+    "labrum": [
+     "上唇较短较窄；"
+    ],
+    "mandibles": [
+     "上颚与达尔文弓白蚁形状相似，但颚齿略呈倒钩状。"
+    ],
+    "measurements": [
+     "后颏通常明显较宽：极小个体最狭处宽 0.33 mm，普通与大形个体约 0.40 mm；",
+     "达尔文弓白蚁后颏最大宽度为 0.33 mm。",
+     "量度（模式群体中最小与最大个体）：全长 4.00—5.50 mm，头长（含上颚）1.98—2.49 mm，头长（至额唇基缝）1.02—1.39 mm，头长（至上唇端）1.14—1.90 mm，头宽 1.04—1.39 mm，前胸背板长 0.33—0.42 mm、宽 0.62—0.84 mm。"
+    ],
+    "postmentum": [
+     "达尔文弓白蚁后颏最大宽度为 0.33 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与达尔文弓白蚁（A. darwini）最近缘；",
+   "区别在于头较深、头顶更圆，上唇较短较窄，上颚形状相似但颚齿略呈倒钩状，后颏通常明显较宽。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes ravus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Hamitermes (Hamitermes) ravus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "茶色弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-ravus/",
  "rank": "species",
  "subspecies": [],

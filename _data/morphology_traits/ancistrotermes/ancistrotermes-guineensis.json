@@ -1,0 +1,42 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头长 1.18—1.36（1.26）、0.91；",
+    "头宽 1.14—1.23（1.15）、0.82—0.86（0.84）；"
+   ],
+   "legs": [
+    "后足胫节长 1.00—1.14（1.04）、0.86—0.91（0.90）。"
+   ],
+   "mandibles": [
+    "原文表，加纳与尼日利亚标本，括号内为均值）：头连上颚长 大兵蚁 1.82—2.09（1.93）、小兵蚁 1.50—1.54（1.52）；",
+    "左上颚长 0.68—0.82（0.77）、0.68—0.77（0.73）；"
+   ],
+   "measurements": [
+    "量度（mm；",
+    "头长 1.18—1.36（1.26）、0.91；",
+    "头宽 1.14—1.23（1.15）、0.82—0.86（0.84）；",
+    "原文指出这批标本比葡萄牙几内亚与象牙海岸记载的数值（头宽 1.26 mm）略小。"
+   ],
+   "pronotum": [
+    "前胸背板宽 0.82—0.91（0.87）、0.64—0.68（0.67）；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原为 A. crucifer 的亚种（Silvestri 1912），后由 Grassé 提升为种。",
+  "据 Silvestri，与 A. crucifer 的区别在于大兵蚁上颚较短；",
+  "据 Grassé，大兵蚁头更呈长方形、上颚端部弯曲更强。",
+  "检索表中以「头两侧压缩、向前收窄、后部略平，上颚直而端部内弯、右上颚无基距」与 A. crucifer（头卵形、上颚粗壮且每颚具中位缘齿、右上颚有退化的基距）区分。"
+ ],
+ "genus": "ancistrotermes",
+ "latin": "Ancistrotermes guineensis",
+ "source": {
+  "citation": "Harris W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18(1): 1–20.",
+  "id": "S0610",
+  "locator": "pp. 14—15"
+ },
+ "status": "ok",
+ "zh": "几内亚钩白蚁"
+}

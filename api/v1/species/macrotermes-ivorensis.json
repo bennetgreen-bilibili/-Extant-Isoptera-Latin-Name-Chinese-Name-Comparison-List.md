@@ -31,6 +31,99 @@
  },
  "isTypeSpecies": false,
  "latin": "Macrotermes ivorensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "Ruelle 直接迻译 Grassé 与 Noirot（1951: 336）的原描述：头部暗红褐；"
+    ],
+    "eyes": [
+     "单眼圆形、突出，单眼至复眼的距离等于单眼直径。"
+    ],
+    "fontanelle": [
+     "囟小而明显。"
+    ],
+    "head": [
+     "Ruelle 直接迻译 Grassé 与 Noirot（1951: 336）的原描述：头部暗红褐；"
+    ],
+    "measurements": [
+     "量度：头宽（跨复眼）3.7 mm，复眼直径 1.0 mm，单眼直径 0.45 mm，前胸背板宽 3.52 mm，后足胫节长 4.4 mm；",
+     "尼日利亚哈科特港的一头雄有翅成虫相应数值为 3.41、0.98、0.41、3.18、4.0 mm。"
+    ],
+    "pronotum": [
+     "前胸背板中度鞍状，形状近三角形，前缘平直、中央有很浅的凹刻。"
+    ],
+    "wings": [
+     "尼日利亚哈科特港的一头雄有翅成虫相应数值为 3.41、0.98、0.41、3.18、4.0 mm。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 17 节，第 1、3 节各为第 2 节的 2 倍。",
+     "触角 17 节、很长，向后超出后胸背板后缘至少 3 节；"
+    ],
+    "color": [
+     "大型兵蚁（据 Grassé 与 Noirot 原描述，量度为 Ruelle 补测，9 号，4 地）：头壳红色；",
+     "上颚黑色、基部带红；",
+     "上唇红色、端部透明、无毛；",
+     "胸部背板暗褐、中部较浅。",
+     "小型兵蚁（据 Grassé 与 Noirot 原描述，量度为 Ruelle 补测，11 号，5 地）：整体红褐，头部更红；",
+     "胸、腹部背板褐色；"
+    ],
+    "head": [
+     "大型兵蚁（据 Grassé 与 Noirot 原描述，量度为 Ruelle 补测，9 号，4 地）：头壳红色；",
+     "头背面观两侧明显向前收窄，后角圆。",
+     "小型兵蚁（据 Grassé 与 Noirot 原描述，量度为 Ruelle 补测，11 号，5 地）：整体红褐，头部更红；"
+    ],
+    "labrum": [
+     "上唇红色、端部透明、无毛；",
+     "上唇三角形、细长，基部略收窄，透明端明显；"
+    ],
+    "mandibles": [
+     "上颚黑色、基部带红；",
+     "上颚粗壮，左上颚比右颚粗。",
+     "上颚长而细、几乎直；"
+    ],
+    "measurements": [
+     "量度：头长 5.09—5.68（均 5.39）mm，头宽 4.34—4.89（均 4.63）mm，头深含后颏 2.68—3.12（均 2.90）mm，左上颚长 2.99—3.25（均 3.12）mm，后足胫节长 4.05—4.64（均 4.33）mm，前胸背板最大长 1.64—1.95（均 1.77）mm，前胸背板最大宽 2.95—3.55（均 3.21）mm。",
+     "量度：头长 2.05—2.50（均 2.21）mm，头宽 1.46—1.86（均 1.65）mm，头深含后颏 1.18—1.32（均 1.25）mm，后颏长 1.36 与 1.41 mm（2 号），后颏最大宽 0.59 与 0.62 mm（同上），左上颚长 1.59—1.84（均 1.68）mm，后足胫节长 3.21—3.55（均 3.35）mm，前胸背板最大长 0.91—1.03（均 0.96）mm，前胸背板最大宽 1.32—1.59（均 1.43）mm。"
+    ],
+    "postmentum": [
+     "后颏中区显著变窄。",
+     "后颏中区收缩不多；"
+    ],
+    "pronotum": [
+     "前胸背板梯形，前、后缘中央略凹。",
+     "前胸背板近六边形，侧角几乎不圆；"
+    ]
+   },
+   "worker": {
+    "measurements": [
+     "大型工蚁比 M. muelleri 与 M. nobilis 者小：头宽 2.21—2.67 mm，平均 2.47 mm（17 号，4 地）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "森林型种类，体型中等偏小。",
+   "大型兵蚁头背面观两侧明显向前收窄、后角圆，后颏中区显著变窄；",
+   "上颚粗壮、左上颚比右颚粗；",
+   "触角 17 节，第 1、3 节各为第 2 节的 2 倍。",
+   "小型兵蚁头部狭卵形，囟不明显，上颚长而细、几乎直，触角很长，向后超出后胸背板后缘至少 3 节；",
+   "前胸背板近六边形，侧角几乎不圆。",
+   "兵蚁头壳刚毛明显多于 M. muelleri，大型兵蚁通常浅于 M. nobilis；",
+   "小型兵蚁头比 M. muelleri 更厚、更不狭长，侧视后颏前三分之一更向下背离头壳、后颏本身比例上更宽。"
+  ],
+  "genus": "macrotermes",
+  "latin": "Macrotermes ivorensis",
+  "source": {
+   "citation": "Ruelle, J. E. 1970. A revision of the termites of the genus Macrotermes from the Ethiopian region (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology 24: 365–444.",
+   "id": "S0462",
+   "locator": "pp. 391—393"
+  },
+  "status": "ok",
+  "zh": "象牙海岸大白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-ivorensis/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,40 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "背面观头侧向前略收敛。",
+    "头壳表面疏布刚毛，腹面短毛较密，表面有微小毛。"
+   ],
+   "mandibles": [
+    "上颚第二型，近端半部有齿状突。"
+   ],
+   "pilosity": [
+    "头壳表面疏布刚毛，腹面短毛较密，表面有微小毛。",
+    "后颏表面刚毛与短毛较密。",
+    "前胸背板前缘与后缘有刚毛；",
+    "中胸背板与后胸背板后缘有刚毛；",
+    "腹部背片与腹片密被刚毛。"
+   ],
+   "postmentum": [
+    "后颏表面刚毛与短毛较密。"
+   ],
+   "pronotum": [
+    "前胸背板前缘与后缘有刚毛；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁上颚第二型，头壳短于 O. gibberorum、O. heberi、O. insignis、O. orthognathus 与 O. uncimandibularis；",
+  "与其他种的区别是短毛仅密集于头壳腹面，且无刚毛。"
+ ],
+ "genus": "orthognathotermes",
+ "latin": "Orthognathotermes brevipilosus",
+ "source": {
+  "citation": "Rocha M. M.; Cancello E. M. 2009. Revision of the Neotropical termite genus Orthognathotermes Holmgren (Isoptera: Termitidae: Termitinae). 10.11646/zootaxa.2280.1.1",
+  "id": "S0228",
+  "locator": "p. 6（treatment 6213681）"
+ },
+ "status": "ok",
+ "zh": "短毛直颚白蚁"
+}

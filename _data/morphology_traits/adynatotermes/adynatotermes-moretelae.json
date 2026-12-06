@@ -1,0 +1,42 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "legs": [
+    "前胫节具 3 枚端距，第三距发达，几与另两距等大。"
+   ],
+   "mandibles": [
+    "上颚端齿短，La/Li 0.51–0.57，Ra/Ri 0.73–0.87；"
+   ],
+   "measurements": [
+    "大型，W 1.14–1.21 mm。"
+   ]
+  },
+  "worker": {
+   "legs": [
+    "前胫节弱膨大，Ti/Tw 4.13–4.54，具 3 枚端距，第三距约为另两距之半。"
+   ],
+   "mandibles": [
+    "上颚端齿短，La/Li 0.53–0.60，Ra/Ri 0.75–0.82；"
+   ],
+   "measurements": [
+    "大型，W 0.85–0.90 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "单型属，主要依肠瓣座的独特发育与无利器白蚁属（Astalotermes）分开；",
+  "多元相似性分析中与 A. empodius、A. aganus、A. mitis 接近，仅凭若干潜向量值可区分。",
+  "与虚白蚁属（Acidnotermes）相似之处在于左颚副缘齿几乎未露出摩突；",
+  "工蚁肠管较多数 Astalotermes 为短。"
+ ],
+ "genus": "adynatotermes",
+ "latin": "Adynatotermes moretelae",
+ "source": {
+  "citation": "Sands W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology Supplement 18: 1–244. doi 10.5962/p.192782.",
+  "id": "S0005",
+  "locator": "pp. 102–104"
+ },
+ "status": "ok",
+ "zh": "莫特拉弱白蚁"
+}

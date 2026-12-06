@@ -1,0 +1,48 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角自基部淡红渐至端部黄色；",
+    "头宽，在触角着生处最宽；",
+    "触角窝在背面可见；",
+    "触角 13 节，第 4、5 节最短且近等长，第 3 节较长。"
+   ],
+   "color": [
+    "兵蚁：头栗色；",
+    "鼻基部暗烟色、端部淡红；",
+    "触角自基部淡红渐至端部黄色；",
+    "腹板极淡褐；",
+    "其余部分淡黄。"
+   ],
+   "head": [
+    "头宽，在触角着生处最宽；"
+   ],
+   "measurements": [
+    "量度：原文测量表在扫描中损坏，未列数值。"
+   ],
+   "pilosity": [
+    "头上有 3—4 根分散的长细毛。"
+   ],
+   "pronotum": [
+    "背板与背片烟褐，前胸背板最深；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁与 N. luzonicus、N. simulans 近似，但头整体更宽、头前部宽平，以致触角窝在背面可见；",
+  "鼻较短、基部较狭、端部较尖，头较高，鼻隆较低，腹部短而厚。",
+  "与 N. javanicus 的差别同 N. simulans 与后者的差别。",
+  "有翅成虫：未知。",
+  "分布与生物学：仅一次采集（Sir J. Brooke Point，Palawan，E. H. Taylor 采），得自腐木，其余习性不明。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes latus",
+ "source": {
+  "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
+  "id": "S0537",
+  "locator": "p. 495"
+ },
+ "status": "ok",
+ "zh": "宽阔象白蚁"
+}

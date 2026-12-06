@@ -31,6 +31,108 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes bugnioni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 3 节最小。"
+    ],
+    "color": [
+     "翅淡褐色而带烟色。",
+     "前缘具 1–3 行刺状乳突，后缘一行，膜面有深褐色非星状与星状微星。"
+    ],
+    "eyes": [
+     "复眼近圆形，最大直径 0.22 mm；",
+     "单眼卵形，最大直径 0.09 mm；",
+     "紧靠复眼，眼与单眼的间距为 0.02–0.04 mm。"
+    ],
+    "fontanelle": [
+     "囟板卵形，略隆起。"
+    ],
+    "head": [
+     "后唇基、前胸背板与腹部背板较头色淡；"
+    ],
+    "measurements": [
+     "不连翅体长 4.0–5.58 mm。",
+     "头壳近方形，两侧近乎平行，至上颚基部长 0.65–0.70 mm，连复眼宽 0.79–0.86 mm；",
+     "复眼近圆形，最大直径 0.22 mm；",
+     "单眼卵形，最大直径 0.09 mm；",
+     "前胸背板平，梯形，长 0.37–0.44 mm，宽 0.57–0.67 mm；",
+     "前翅长 6.2–6.9 mm，后翅长 5.9–6.2 mm。"
+    ],
+    "pilosity": [
+     "头与体密生毛。"
+    ],
+    "pronotum": [
+     "后唇基、前胸背板与腹部背板较头色淡；"
+    ],
+    "wings": [
+     "翅膜及前、后缘有少数毛；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角与上唇远较头色淡；",
+     "触角 13 节；"
+    ],
+    "color": [
+     "头壳深褐色；",
+     "上颚深褐色而带红色；",
+     "体余部淡黄色。"
+    ],
+    "fontanelle": [
+     "囟点微小，痕迹不明显。"
+    ],
+    "head": [
+     "触角与上唇远较头色淡；"
+    ],
+    "measurements": [
+     "体全长 4.9–5.60 mm。",
+     "头壳近长方形，两侧几乎平行，至上颚基部长 1.30–1.63 mm，最大宽 0.85–0.92 mm。",
+     "上唇两侧平直，前缘圆，宽阔地收狭，长 0.20 mm，宽 0.25 mm。",
+     "上颚短、厚，具细锯齿，长 0.80 mm，略长于头长之半，上颚长与头长之比为 0.53–0.61；",
+     "后颏棒状，腰部位于后四分之一，长 0.87–0.92 mm，最大宽 0.30–0.32 mm，腰部宽 0.20–0.22 mm。",
+     "前缘具弱凹缺，后缘平直，长 0.30–0.32 mm，宽 0.55–0.61 mm。"
+    ],
+    "pilosity": [
+     "头疏生毛，体毛较多。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节，第 3 节最小。"
+    ],
+    "color": [
+     "头壳淡褐色，体余部淡黄色。"
+    ],
+    "fontanelle": [
+     "囟点不明显。"
+    ],
+    "measurements": [
+     "体全长 3.0–4.7 mm。",
+     "头壳近方形，至上颚基部长 0.56–0.87 mm，最大宽 0.70–0.87 mm。",
+     "前缘具弱凹缺，后缘中部微凹，长 0.22–0.26 mm，宽 0.45–0.52 mm。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes bugnioni",
+  "source": {
+   "citation": "Chhotani O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume II (Family Termitidae). https://archive.org/details/dli.zoological.fi.027",
+   "id": "S0104",
+   "locator": "条目 140（p. 158）"
+  },
+  "status": "ok",
+  "zh": "布格尼恩锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-bugnioni/",
  "rank": "species",
  "subspecies": [],

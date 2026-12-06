@@ -31,6 +31,75 @@
  },
  "isTypeSpecies": true,
  "latin": "Labritermes buttelreepeni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，第 3 节略长于第 2 节。"
+    ],
+    "fontanelle": [
+     "囟沟比 aequalis 略清晰。"
+    ],
+    "labrum": [
+     "上唇比 aequalis 略长，不明显。"
+    ],
+    "mandibles": [
+     "上颚不像 aequalis 与 inaequalis 那样呈膝状弯曲，只强烈弯曲；",
+     "其端部远短于上颚全长之半。",
+     "左上颚 2 枚中齿几乎等大（aequalis 外侧齿远大于内侧齿）；",
+     "右上颚中齿小（aequalis 很大）。"
+    ],
+    "measurements": [
+     "量度：体长 3.25 mm；",
+     "头长（双上颚合拢）1.56 mm；",
+     "头长（不含上颚）1.10 mm；",
+     "头宽 0.91 mm；",
+     "前胸背板宽 0.53 mm。"
+    ],
+    "pilosity": [
+     "大小、形状与色几与 Parrhinotermes aequalis 完全一致，但毛被略密而更近刚毛状、毛更长。"
+    ],
+    "pronotum": [
+     "前胸背板前缘略上翘，前后缘均略凹入。",
+     "前胸背板宽 0.53 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角第 3 节与第 2 节等长或略短（aequalis 第 3 节略长于第 2 节）。"
+    ],
+    "measurements": [
+     "量度（本种 / aequalis）：体长 3.3—3.5 mm / 3.4—3.5 mm；",
+     "头宽 1.03 mm / 0.87—0.95 mm；",
+     "前胸背板宽 0.57 mm / 0.46—0.49 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "另有ergatoid 生殖型（工蚁状生殖个体）一对：两性均色浅、体型较小，但雌体腹部明显鼓胀；",
+   "胸部节宽而扁，最像兵蚁的胸节；",
+   "头为工蚁式头，具囟腺与极小的浅色复眼，无单眼；",
+   "横带与口器如具翅成虫。",
+   "触角雄 13 节、雌 14 节，雄第 3 节略长于第 2 节、雌相反。",
+   "前胸背板前缘弱凹。",
+   "量度：体长雄 3.5 mm、雌 9.5 mm；",
+   "头宽 0.99 mm；",
+   "前胸背板宽 0.65 mm；",
+   "雌腹部宽 2.28 mm。",
+   "产地：Malacca 的 Taiping、Maxwell's Hill；",
+   "苏门答腊 Bandar Baroe（1912 年 6 月 1 日，与 ergatoid 生殖型同采）。"
+  ],
+  "genus": "labritermes",
+  "latin": "Labritermes buttelreepeni",
+  "source": {
+   "citation": "Holmgren N. 1914. Termiten aus Sumatra, Java, Malacca und Ceylon. Wissenschaftliche Ergebnisse einer Forschungsreise nach Ostindien, III. Zoologische Jahrbücher, Abteilung für Systematik, Geographie und Biologie der Tiere.（兵蚁、工蚁、ergatoid 生殖型）；Krishna K., Adams C. 1982. Labritermes Holmgren (Isoptera: Termitidae: Termitinae): redescription of the genus and its type species. American Museum Novitates 2735: 1–16.（有翅成虫）",
+   "id": "S0591",
+   "locator": "pp. 238–240 / pp. 5–7, Tables 1–2"
+  },
+  "status": "ok",
+  "zh": "巴特里彭唇白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/labritermes-buttelreepeni/",
  "rank": "species",
  "subspecies": [],

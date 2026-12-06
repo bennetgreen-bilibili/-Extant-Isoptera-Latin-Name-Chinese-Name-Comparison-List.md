@@ -1,0 +1,26 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "pilosity": [
+    "头面散布刚毛，囟孔开口周围有一大束长毛，上唇前缘附近与后颏前缘各有少数刚毛；"
+   ],
+   "postmentum": [
+    "后颏自下方收狭，位于后缘中部前约四分之一处的双尖突，其两尖之间前面观有一微凹的脊。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "头顶在囟孔开口之上、略偏后者为圆驼峰（Fastigitermes 的驼峰更向前伸）；",
+  "后颏自下方收狭，最窄处为一显著的双尖突，而 Fastigitermes 的相应突出物为单一而尖锐的后指刺。"
+ ],
+ "genus": "profastigitermes",
+ "latin": "Profastigitermes putnami",
+ "source": {
+  "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–24.",
+  "id": "S0100",
+  "locator": "p. 41（Profastigitermes 兵蚁）"
+ },
+ "status": "ok",
+ "zh": "帕特南前峰白蚁"
+}

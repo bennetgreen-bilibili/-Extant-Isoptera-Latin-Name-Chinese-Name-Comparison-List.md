@@ -31,6 +31,93 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes acajutlae",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角器官明显。",
+     "触角 15 节：第 2 节略短于第 3 节，与第 4 节等长。"
+    ],
+    "color": [
+     "头壳黑褐色，后尘一、上唇、上颌基部与触角铁锈黄色，触角基节较深；",
+     "胸背板铁锈黄色，翅灰黄色，腹部背板褐色，腹板黄色、两侧带褐。"
+    ],
+    "eyes": [
+     "头宽卵形，复眼大且相当突出，单眼距离复眼仅略远。"
+    ],
+    "measurements": [
+     "量度：体长（连翅）17 mm；",
+     "头长 1.94 mm；",
+     "头宽 1.71 mm；",
+     "自横带前缘至后头 1.15 mm。"
+    ],
+    "pilosity": [
+     "头面相当光泽，刚毛不密；"
+    ],
+    "pronotum": [
+     "前胸背板近梯形，侧缘圆钝，后缘中央弱凹；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角相当长，13 节：第 3 节几达第 2 节的两倍，第 4 节略长于第 2 节。"
+    ],
+    "color": [
+     "头壳黑褐色，鼻端较淡；",
+     "触角黄褐至铁锈黄，体余铁锈黄色。",
+     "头密被突立粗长刚毛，腹部板密被深色突立长毛。"
+    ],
+    "measurements": [
+     "量度：体长 5 mm；",
+     "头长 1.75—1.90 mm；",
+     "头宽 1.20—1.39 mm。"
+    ],
+    "pilosity": [
+     "头密被突立粗长刚毛，腹部板密被深色突立长毛。"
+    ],
+    "pronotum": [
+     "前胸背板前缘凹入，前侧叶仅微上翘。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节：第 3 节长于第 2 节，第 2 节与第 4 节等长，第 5 节略长于第 4 节。"
+    ],
+    "color": [
+     "头顶板褐色，横带中部后方亦褐，其余部分多为铁锈黄；",
+     "体铁锈黄色（偏白）。"
+    ],
+    "head": [
+     "头顶板褐色，横带中部后方亦褐，其余部分多为铁锈黄；"
+    ],
+    "measurements": [
+     "体长 5—5.5 mm（头部量度 OCR 模糊，未录）。"
+    ],
+    "pilosity": [
+     "头密被刚毛，腹部密被深色刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板前缘深凹，鞍状不强。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "体形中等偏大（有翅成虫连翅 17 mm，兵蚁体长 5 mm）；",
+   "成虫复眼大且相当突出，单眼距离复眼不远，额痕短且呈裂缝状，矢状缝特别明显；",
+   "兵蚁头壳密被粗长刚毛，鼻较短且呈锥状，额轮廓微凹；",
+   "与头色淡的 E. macrocephalus（Silvestri）极近。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes acajutlae",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+   "id": "S0607",
+   "locator": "pp. 262–263"
+  },
+  "status": "ok",
+  "zh": "阿卡胡特拉象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-acajutlae/",
  "rank": "species",
  "subspecies": [],

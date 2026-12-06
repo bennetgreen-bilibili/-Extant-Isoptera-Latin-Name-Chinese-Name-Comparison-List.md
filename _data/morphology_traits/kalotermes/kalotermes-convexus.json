@@ -1,0 +1,61 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 12—14 节。"
+   ],
+   "color": [
+    "小型、无毛、深褐色，前胸背板比头略深，前唇基带白色，上唇柠檬黄，翅浅褐色。",
+    "翅浅褐色，脉序多变异；"
+   ],
+   "eyes": [
+    "复眼小（径 0.22 × 0.25）。",
+    "单眼小，靠近复眼但不接触。"
+   ],
+   "head": [
+    "头长（至上唇端）1.21；",
+    "头长（至额唇基缝）0.80—0.91；",
+    "头宽 0.95—1.00；"
+   ],
+   "labrum": [
+    "头长（至上唇端）1.21；"
+   ],
+   "measurements": [
+    "量度（mm）：连翅体长 8.00；",
+    "去翅体长 4.40—5.75；",
+    "头长（至额唇基缝）0.80—0.91；",
+    "头宽 0.95—1.00；",
+    "前翅长 6.75；"
+   ],
+   "pronotum": [
+    "前胸背板（图 52）大，显著宽于头，拱起不明显，前缘强烈凹，两侧中部明显加宽，后缘宽而相当深地凹，边缘具印痕，仅有稀疏极短的毛。",
+    "前胸背板长 0.58—0.66；",
+    "前胸背板宽 1.10—1.13；"
+   ],
+   "wings": [
+    "前翅亚前缘脉约与翅在缝处的宽度等长；",
+    "中脉大体与径分脉平行至翅端，距径分脉较距肘脉为近，或在翅中部之前或之后与径分脉相接；",
+    "肘脉几乎与中脉平行，行经翅中部略上或略下，或在翅端之前与径分脉相接。",
+    "去翅体长 4.40—5.75；",
+    "前翅长 6.75；",
+    "前翅宽 1.90。"
+   ]
+  },
+  "soldier": {
+   "measurements": [
+    "原文标「Soldier (undescribed)」：塔斯马尼亚曾采到两种未鉴定的 Calotermes 兵蚁，目前无法判定其中是否有属于本种者，故无兵蚁形态描述与量度。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "kalotermes",
+ "latin": "Kalotermes convexus",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Calotermes (subgen. ?) convexus (Walker)（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "凸木白蚁"
+}

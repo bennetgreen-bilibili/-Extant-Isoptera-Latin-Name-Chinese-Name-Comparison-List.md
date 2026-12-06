@@ -31,6 +31,44 @@
  },
  "isTypeSpecies": false,
  "latin": "Euchilotermes quadriceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节，第 1 节与第 2、3、4 节之和等长；"
+    ],
+    "color": [
+     "头淡黄色，触角与上唇色浅，上颚深色。"
+    ],
+    "head": [
+     "头前部额腺开口附近有一大的圆形突起。"
+    ],
+    "labrum": [
+     "上唇很大，末端具两个大的圆形叶。"
+    ],
+    "mandibles": [
+     "上颚长而细，略向内弯；",
+     "每侧上颚近基部有一齿。"
+    ],
+    "measurements": [
+     "量度（mm）：头至鼻端长 1.50，头至触角基长 1.16，头宽 1.33，触角长 1.89，前胸背板长 0.30、宽 0.67，后足胫节长 1.00，左上颚长（不精确）1.67。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "上颚在 M. tensus 与 M. acutidens 中更弯，这两种的头比例上更长，且前方不如此收窄。"
+  ],
+  "genus": "euchilotermes",
+  "latin": "Euchilotermes quadriceps",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "方头真唇白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/euchilotermes-quadriceps/",
  "rank": "species",
  "subspecies": [],

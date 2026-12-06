@@ -1,0 +1,23 @@
+{
+ "basis": "species",
+ "castes": {
+  "worker": {
+   "legs": [
+    "前胫节具长的“勺状”凹槽（scooped out excavation，见 Fontes 1986）。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "在 2023 年新热带无兵蚁类工蚁检索表中，本属以“前胫节具长勺状凹槽”单独成对（第 2 对），不再向下分支；",
+  "其余特征与近缘属重叠。"
+ ],
+ "genus": "tetimatermes",
+ "latin": "Tetimatermes oliveirae",
+ "source": {
+  "citation": "Carrijo T. F.; Castro D.; Wang M.; Constantini J. P.; Bourguignon T.; Cancello E. M.; Scheffrahn R. H. 2023. Diminishing the taxonomic gap in the neotropical soldierless termites: descriptions of four new genera and a new Anoplotermes species (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1167: 317-352. doi 10.3897/zookeys.1167.100001",
+  "id": "S0027",
+  "locator": "Key to neotropical Apicotermitinae genera based on the worker caste, couplet 2 (Tetimatermes 分支)"
+ },
+ "status": "ok",
+ "zh": "橄榄树足白蚁"
+}

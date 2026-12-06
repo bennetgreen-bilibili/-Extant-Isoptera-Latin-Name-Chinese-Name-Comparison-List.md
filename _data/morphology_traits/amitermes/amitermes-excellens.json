@@ -1,0 +1,44 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节比第 2 节短约一半、比第 4 节短约 1/3，第 4 节略长于第 5 节。"
+   ],
+   "color": [
+    "体色：头与后唇基砖红色，口器与第 10 腹节背板淡红，腹板两侧褐色，其余表面淡乳白色，足淡红，翅褐色。"
+   ],
+   "eyes": [
+    "头略长于宽、宽于复眼间距，背面被短毛与更短的密毛；",
+    "复眼较大、凸、突出；",
+    "单眼小，与复眼的距离略小于单眼纵径；",
+    "前胸背板略窄于头（连复眼），前缘中央不凹入。"
+   ],
+   "fontanelle": [
+    "囟大、近卵形、略长于宽；"
+   ],
+   "head": [
+    "头略长于宽、宽于复眼间距，背面被短毛与更短的密毛；"
+   ],
+   "pronotum": [
+    "前胸背板略窄于头（连复眼），前缘中央不凹入。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原文以 Hamitermes excellens 新种发表。",
+  "有翅成虫头略长于宽、宽于两复眼间距，头顶具短毛，囟大、近卵形，略长于宽；",
+  "后唇基明显鼓起且多毛，其半部约长于宽 1/4；",
+  "复眼较大、凸出，单眼小；",
+  "触角 15 节。"
+ ],
+ "genus": "amitermes",
+ "latin": "Amitermes excellens",
+ "source": {
+  "citation": "Silvestri, F. 1923. Descriptiones Termitum in Anglorum Guiana repertorum. Zoologica: scientific contributions of the New York Zoological Society 3(16): 307-321.",
+  "id": "S0556",
+  "locator": "pp. 309-311 (Hamitermes excellens 新种)"
+ },
+ "status": "ok",
+ "zh": "优秀弓白蚁"
+}

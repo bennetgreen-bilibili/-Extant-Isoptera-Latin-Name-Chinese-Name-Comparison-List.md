@@ -31,6 +31,101 @@
  },
  "isTypeSpecies": true,
  "latin": "Prohamitermes mirabilis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头栗褐，后唇基与触角黄色；",
+     "前胸背板与腹背板较浅的褐色；"
+    ],
+    "eyes": [
+     "复眼大而平；",
+     "单眼相对小，与复眼的距离小于其短径；"
+    ],
+    "fontanelle": [
+     "囟点凹陷，位于头中部略后；"
+    ],
+    "head": [
+     "头略呈长椭圆形，向前收窄；"
+    ],
+    "measurements": [
+     "量度：体长连翅 10 mm，去翅 5.5 mm，前翅 8.5 mm，头宽 0.95 mm，前胸背板宽 0.91 mm、长 0.46 mm。"
+    ],
+    "pilosity": [
+     "被毛密，翅（据 Haviland）被毛。"
+    ],
+    "pronotum": [
+     "前胸背板与腹背板较浅的褐色；",
+     "前胸背板前缘有不明显的凹缺，后缘弱凹；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节，相当长，第 3 节长于第 2 节，第 4 节短于第 2 节；"
+    ],
+    "fontanelle": [
+     "囟点在头中部之后；"
+    ],
+    "head": [
+     "头黄至褐黄，上颚向端部呈褐色，体白黄。",
+     "头卵形，向前略收窄；",
+     "上颚短于其余头长，镰刀状，相对窄，基部具本属典型齿列；"
+    ],
+    "labrum": [
+     "上唇三角形、端部尖；"
+    ],
+    "mandibles": [
+     "头黄至褐黄，上颚向端部呈褐色，体白黄。",
+     "上颚短于其余头长，镰刀状，相对窄，基部具本属典型齿列；"
+    ],
+    "measurements": [
+     "量度：体长 5.5 mm，头长 1.22 mm，前胸背板宽 0.65 mm。"
+    ],
+    "pilosity": [
+     "头具稀疏刚毛；",
+     "腹背板仅有一列后缘刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板前叶大、直立、三角形，中部略凹缺。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节，第 2 节与第 3 节等长，第 4 节稍短。"
+    ],
+    "fontanelle": [
+     "囟点稍偏后；"
+    ],
+    "head": [
+     "头呈圆五边形；"
+    ],
+    "measurements": [
+     "量度：前胸背板宽 0.61 mm。"
+    ],
+    "pilosity": [
+     "头白黄，具数根刚毛；",
+     "腹背板疏被刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板强烈马鞍形，前缘凹缺很浅。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "后蚁体侧无色素，具稀疏渗出毛与很细的纵皱；",
+   "体长 14—18 mm，腹部宽 4 mm。"
+  ],
+  "genus": "prohamitermes",
+  "latin": "Prohamitermes mirabilis",
+  "source": {
+   "citation": "Holmgren N., Termitenstudien（Kungl. Svenska Vetenskapsakademiens Handlingar 50）",
+   "id": "S0089",
+   "locator": "条目"
+  },
+  "status": "ok",
+  "zh": "奇异前钩白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/prohamitermes-mirabilis/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,68 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "（有翅若虫）触角 15 节。"
+   ],
+   "eyes": [
+    "复眼不很大。",
+    "单眼与复眼的距离较远。"
+   ],
+   "pronotum": [
+    "前胸背板后缘明显凹入。"
+   ],
+   "wings": [
+    "（有翅若虫）触角 15 节。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角除基部附近外黄色，14 节，第 3 节短于第 2 节，第 2 节约与第 4 节等长。",
+    "触角长 1.93 mm；"
+   ],
+   "color": [
+    "头暗红褐色，宽，球形；",
+    "触角除基部附近外黄色，14 节，第 3 节短于第 2 节，第 2 节约与第 4 节等长。",
+    "象鼻与头其余部分约同色，中等长与粗，除端部外无毛。"
+   ],
+   "legs": [
+    "后足胫节长 1.28—1.32 mm。"
+   ],
+   "measurements": [
+    "量度：体长 4.00—5.00 mm；",
+    "头长 1.64—1.80 mm；",
+    "头宽 1.16—1.25 mm；",
+    "触角长 1.93 mm；",
+    "前胸背板宽 0.55—0.61 mm；"
+   ],
+   "pilosity": [
+    "被毛（比 Armitermes acajutlae 的毛短），并可见较长刚毛——象鼻基部 4 根，头顶 4 根。",
+    "前胸背板暗褐，前缘有长刚毛与短毛，略凹入。",
+    "腹背板暗褐，密被毛，边缘有一列刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板暗褐，前缘有长刚毛与短毛，略凹入。",
+    "前胸背板宽 0.55—0.61 mm；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 N. pilifrons (Holmgren) 相比：后者腹部颜色更浅、触角 13 节、平均更小；",
+  "与 N. arenarius (Bates) 相比：后者头部毛更少；",
+  "与 N. acajutlae (Holmgren) 相比：后者腹背板黄色且象鼻有少量毛。",
+  "模式产地：英属圭亚那 Kartabo；",
+  "仅知模式产地。",
+  "描述依据作者在同一无后群落中采得的众多兵蚁与有翅若虫；",
+  "模式标本为兵蚁。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes wheeleri",
+ "source": {
+  "citation": "Emerson A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica (New York Zoological Society) 6(4): 291–459.",
+  "id": "S0083",
+  "locator": "pp. 391–392"
+ },
+ "status": "ok",
+ "zh": "惠勒象白蚁"
+}

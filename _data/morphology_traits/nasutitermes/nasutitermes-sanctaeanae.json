@@ -1,0 +1,59 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角与体板锈黄；",
+    "触角 13 节：第 3 节为第 2 节的一倍半长；"
+   ],
+   "measurements": [
+    "体长与头长、头宽数值在原文排印中被 OCR 损坏（仅记量 3 头），故不列。"
+   ],
+   "pilosity": [
+    "头仅具数根刚毛；",
+    "腹部背板光滑，仅有后缘刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板前部略染褐。",
+    "前胸背板呈不深的鞍形，前缘明显凹入。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "头缝、颊、触角与口器亮锈黄至白黄色。",
+    "触角 14 节：第 3 节长于第 2 节但不到两倍；"
+   ],
+   "color": [
+    "头板与横带亮褐色；",
+    "唇基白黄色；",
+    "头缝、颊、触角与口器亮锈黄至白黄色。"
+   ],
+   "fontanelle": [
+    "囟孔界限不清、长形；"
+   ],
+   "measurements": [
+    "工蚁体长 5 mm、头长 1.81 mm、头宽 1.08 mm。"
+   ],
+   "pilosity": [
+    "头几乎仅被显微毛，另有数根较长刚毛；",
+    "腹部背板被很短的细毛，并有后缘刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板呈相当深的鞍形，前缘凹入。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原文以 Eutermes Sanctae-Anae 新种 发表，异名 Eutermes arenarius subsp. proximus var. a Silvestri。",
+  "模式产地阿根廷 Misiones 的 S. Ana（Silvestri 采）。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes sanctaeanae",
+ "source": {
+  "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Zoologischen Museum in Berlin 5(1): 1—324.",
+  "id": "S0607",
+  "locator": "pp. 246—247"
+ },
+ "status": "ok",
+ "zh": "圣安娜象白蚁"
+}

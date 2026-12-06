@@ -31,6 +31,81 @@
  },
  "isTypeSpecies": false,
  "latin": "Atlantitermes oculatissimus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 3 节略长于第 2 节，第 4 节短于第 2 节。"
+    ],
+    "color": [
+     "头深褐、卵形；",
+     "前胸背板与后唇基同色，两侧略显角状，前角较尖，后缘近于平直。",
+     "翅深烟色，中脉与肘脉之间有一浅色条纹。",
+     "腹背板约与前胸背板同色。"
+    ],
+    "eyes": [
+     "复眼很大而突出，很靠近头下缘。",
+     "单眼很大而突出，很靠近复眼。"
+    ],
+    "head": [
+     "头深褐、卵形；",
+     "后唇基较头略浅，中缝不明显。"
+    ],
+    "pilosity": [
+     "被相当长的毛和少数长刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板与后唇基同色，两侧略显角状，前角较尖，后缘近于平直。",
+     "腹背板约与前胸背板同色。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头黄色，背面观卵形，触角基部后方有一明显缢缩，侧面轮廓中部有浅凹陷、总体较平直；",
+     "触角 12 节，第 3 节小于第 2 节，第 2 节等于第 4 节。"
+    ],
+    "color": [
+     "象鼻褐色，中等长而细，侧面观略向上翘；",
+     "腹部呈肠内容物的颜色；"
+    ],
+    "head": [
+     "头黄色，背面观卵形，触角基部后方有一明显缢缩，侧面轮廓中部有浅凹陷、总体较平直；",
+     "象鼻基部有 4 根刚毛、头顶 2 根，无短毛。"
+    ],
+    "mandibles": [
+     "上颚无尖点。"
+    ],
+    "pilosity": [
+     "象鼻基部有 4 根刚毛、头顶 2 根，无短毛。",
+     "腹背板后缘有一列刚毛，表面散布少数不显眼的微小毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫量度（mm）：含翅体长 9.50—10.00；",
+   "不含翅体长 5.00—6.00；",
+   "头长 1.00—1.03；",
+   "头宽 0.90；",
+   "触角长 1.80；",
+   "复眼直径 0.33；",
+   "前胸背板长 0.50、宽 0.73；",
+   "后足胫节长 1.20—1.23；",
+   "前翅长 8.50、宽 2.50。",
+   "兵蚁量度（mm）：体长 3.00—3.30；",
+   "头长 1.13—1.16；",
+   "头宽 0.57；"
+  ],
+  "genus": "atlantitermes",
+  "latin": "Atlantitermes oculatissimus",
+  "source": {
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica (New York Zoological Society) 6(4): 291—459.",
+   "id": "S0083",
+   "locator": "pp. 400—402（图 65）"
+  },
+  "status": "ok",
+  "zh": "巨眼阿特拉斯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/atlantitermes-oculatissimus/",
  "rank": "species",
  "subspecies": [],

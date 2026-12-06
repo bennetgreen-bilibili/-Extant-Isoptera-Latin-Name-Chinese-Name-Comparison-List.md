@@ -31,6 +31,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes hartmeyeri",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "小型的种，头赭色、宽卵形、深。"
+    ],
+    "head": [
+     "上颚铁锈色，长约一头壳长的三分之一，外缘近直，端部微内弯，中部具一长而尖、指向前方的大齿。"
+    ],
+    "mandibles": [
+     "上颚铁锈色，长约一头壳长的三分之一，外缘近直，端部微内弯，中部具一长而尖、指向前方的大齿。"
+    ],
+    "measurements": [
+     "量度：全长 3.50—3.75 mm，头长（上颚于齿处交叉，含上颚）1.46 mm，头长（至额唇基缝）1.10 mm，头宽（0.91）1.10 mm，前胸背板长 0.29 mm、宽 0.64 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与近缘的全武弓白蚁（A. perarmatus）和异颚弓白蚁（A. heterognathus）显然易于区分。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes hartmeyeri",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Hamitermes (Hamitermes) hartmeyeri (Silvestri)（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "哈特迈耶弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-hartmeyeri/",
  "rank": "species",
  "subspecies": [],

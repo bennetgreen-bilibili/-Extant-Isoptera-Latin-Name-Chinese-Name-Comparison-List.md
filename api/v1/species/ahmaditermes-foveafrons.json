@@ -31,6 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Ahmaditermes foveafrons",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十三节，第四节最短，第三节稍长于第二节；",
+     "小型体色与毛序同大型，头梨形，后缘中央凹入，鼻稍翘，触角十三节，前胸背板几平，腹部橄榄形。"
+    ],
+    "head": [
+     "大型头似葫芦形，后部甚宽，后缘中央稍凹，鼻上翘，鼻基隆起的程度不显，额部稍凹，头顶稍鼓起，上颚端齿不显；"
+    ],
+    "mandibles": [
+     "大型头似葫芦形，后部甚宽，后缘中央稍凹，鼻上翘，鼻基隆起的程度不显，额部稍凹，头顶稍鼓起，上颚端齿不显；"
+    ],
+    "pronotum": [
+     "前胸背板前部直立而短于后部，前缘中央稍凹，后缘近平直；",
+     "小型体色与毛序同大型，头梨形，后缘中央凹入，鼻稍翘，触角十三节，前胸背板几平，腹部橄榄形。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "头圆而带方，触角之后最宽，T形缝可见；",
+     "触角十四节，第四节最短。"
+    ],
+    "color": [
+     "小型工蚁头淡黄棕，腹部与足黄色。"
+    ],
+    "head": [
+     "头圆而带方，触角之后最宽，T形缝可见；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "ahmaditermes",
+  "latin": "Ahmaditermes foveafrons",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 465 号条目）"
+  },
+  "status": "ok",
+  "zh": "凹额钝颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-foveafrons/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,87 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节很短。"
+   ],
+   "eyes": [
+    "单眼接近复眼。"
+   ],
+   "fontanelle": [
+    "囟孔窄而不明。"
+   ],
+   "legs": [
+    "后足不达腹端。"
+   ],
+   "measurements": [
+    "雄虫体长 5 mm，细长，深褐（fuliginous），足与触角较淡。",
+    "翅长 6.5 mm，具毛；"
+   ],
+   "pronotum": [
+    "前胸背板前缘几直，后缘呈叶状。"
+   ],
+   "wings": [
+    "前翅芽略大于后翅芽。",
+    "翅长 6.5 mm，具毛；",
+    "中脉极靠近亚中脉，达翅端，分出二至三支；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 2、3 节等长，第 4 节较长，其后各节与第 4 节等长。"
+   ],
+   "color": [
+    "上唇小、白色，具两个微小而尖的、向外分开的侧叶。"
+   ],
+   "labrum": [
+    "上唇小、白色，具两个微小而尖的、向外分开的侧叶。"
+   ],
+   "legs": [
+    "后足超过腹部。"
+   ],
+   "mandibles": [
+    "上颚长 1.3 mm，扁平、透明、弯折，左上颚弯折更甚，基部一半呈弓形。"
+   ],
+   "measurements": [
+    "体长 4 mm。",
+    "头长 1.2 mm、宽 1 mm，淡黄白色（ochroleucous），在触角基部水平稍上方有一微小的中位孔（foramen）。"
+   ],
+   "postmentum": [
+    "后颏长椭圆形，宽度均一。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前叶短但隆起很高。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节。"
+   ],
+   "color": [
+    "腹部卵形，因肠内容物而色深。"
+   ],
+   "measurements": [
+    "体长 3.5 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "雌虫第 7 腹节腹板长不及宽之半；",
+  "腹部侧膜具小而散布的色素点。",
+  "分布：马来半岛（霹雳）；",
+  "婆罗洲（砂拉越）。",
+  "模式标本编号 No. 114。",
+  "图中形态见 Pl. 25. figs. 65–68。",
+  "该种为「以 Termes foraminifer 为模式」的类群的模式种。"
+ ],
+ "genus": "homallotermes",
+ "latin": "Homallotermes foraminifer",
+ "source": {
+  "citation": "Haviland G. D. 1898. Observations on Termites; with Descriptions of new Species. Journal of the Linnean Society of London, Zoology 26: 308–440. https://doi.org/10.1111/j.1096-3642.1898.tb00405.x",
+  "id": "S0555",
+  "locator": "pp. 420–421"
+ },
+ "status": "ok",
+ "zh": "具孔平白蚁"
+}

@@ -31,6 +31,70 @@
  },
  "isTypeSpecies": false,
  "latin": "Tumulitermes curtus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12 或 13 节，通常 13 节；"
+    ],
+    "color": [
+     "鼻突基部较头顶深，端部红色，触角黄褐，足与腹部腹板灰褐，胸与腹部背板赭褐（明显较头淡、较足深）。"
+    ],
+    "mandibles": [
+     "上颚无尖齿。"
+    ],
+    "measurements": [
+     "量度：体长 2.58 mm；",
+     "头长（至鼻突端）1.10—1.17 mm；",
+     "头宽 0.60—0.66 mm；",
+     "前胸背板宽 0.40—0.44 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前叶具少数大毛，后叶毛更少更小。",
+     "前胸背板宽 0.40—0.44 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "头背面暗褐，两侧白色并染有褐色，缝很清楚；",
+     "后唇基淡黄褐；"
+    ],
+    "measurements": [
+     "量度：体长 2.75—3.00 mm；",
+     "头长（至上唇端）1.24—1.29 mm；",
+     "头长（至额唇基缝）0.58—0.62 mm；",
+     "头宽 0.96 mm；",
+     "前胸背板宽 0.47—0.50 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.47—0.50 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "很小的种，头很暗的褐，胸与腹为较淡的褐。",
+   "兵蚁头最宽处在后 1/3，由此向鼻突基部收窄，鼻突短而粗；",
+   "触角 12 或 13 节，通常 13 节；",
+   "上颚无尖齿。",
+   "与 E. mareebensis 可据头与触角的形状以及深得多的胸、腹区分；",
+   "E. nichollsi 体色相似，但鼻突细、触角节长；",
+   "E. subaquilus 体稍大、鼻突相对更细、头与腹较淡而触角远较深，其工蚁也较本种工蚁大、头远较淡、胸腹不着色而触角远较深。",
+   "有翅成虫原文未记载。"
+  ],
+  "genus": "tumulitermes",
+  "latin": "Tumulitermes curtus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes curtus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "缩短冢白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-curtus/",
  "rank": "species",
  "subspecies": [],

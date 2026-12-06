@@ -1,0 +1,56 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角一般 13 节，有时 14 节；"
+   ],
+   "head": [
+    "括号内为 4 群体 12 头）：头长至额腺（HLF）1.28（1.11—1.27）；",
+    "头长连上颚（HLL）1.70（1.58—1.79）；",
+    "头宽（HW）1.12（1.00—1.10）；"
+   ],
+   "legs": [
+    "后足胫节长（T3L）0.82（0.92—1.08）。"
+   ],
+   "mandibles": [
+    "上颚延长，端部略弯曲。",
+    "头长连上颚（HLL）1.70（1.58—1.79）；",
+    "右上颚长（RML）0.77（0.89—0.98）；"
+   ],
+   "measurements": [
+    "量度（mm，副模 1 头；",
+    "括号内为 4 群体 12 头）：头长至额腺（HLF）1.28（1.11—1.27）；",
+    "头宽（HW）1.12（1.00—1.10）；"
+   ],
+   "pilosity": [
+    "头延长，卵形，后部略宽于前部，约 30 根刚毛；",
+    "前胸背板短而窄，约 40 根刚毛；"
+   ],
+   "postmentum": [
+    "后颏宽（MPW）0.37（0.28—0.32）；"
+   ],
+   "pronotum": [
+    "前胸背板短而窄，约 40 根刚毛；",
+    "前胸背板长（PL）0.41（0.31—0.44）；",
+    "前胸背板宽（PW）0.79（0.63—0.74）；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 Coptotermes grandiceps 近缘、分离不完善；",
+  "主要区别为兵蚁体型较小、前胸背板毛较少、上颚弯曲较弱。",
+  "部分个体无法明确归种。",
+  "模式产地为所罗门群岛 San Cristobal 的 Pamua；",
+  "在巴布亚新几内亚仅见于南部 Fly 草原与莫尔斯比港地区。"
+ ],
+ "genus": "coptotermes",
+ "latin": "Coptotermes pamuae",
+ "source": {
+  "citation": "Bourguignon T.; Roisin Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys 148: 55–103. https://doi.org/10.3897/zookeys.148.1826",
+  "id": "S0038",
+  "locator": "p. 65"
+ },
+ "status": "ok",
+ "zh": "帕穆亚乳白蚁"
+}

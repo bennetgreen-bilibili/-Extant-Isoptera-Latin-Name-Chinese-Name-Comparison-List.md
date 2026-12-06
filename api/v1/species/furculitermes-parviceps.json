@@ -31,6 +31,66 @@
  },
  "isTypeSpecies": false,
  "latin": "Furculitermes parviceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 或 15 节。"
+    ],
+    "head": [
+     "头部自上方观，两侧向前仅略收窄；",
+     "头顶侧面观微凹。",
+     "正模，括注模式群落副模范围）：连上颚头长 3.69（仅正模）；",
+     "至颚基头长 1.76（1.70—1.91）；",
+     "至额突端头长 1.68（1.65—1.77）；",
+     "头宽 1.57（1.49—1.59）；"
+    ],
+    "labrum": [
+     "上唇短，侧叶张开而较狭，两侧缘微曲。",
+     "上唇中长 0.18（0.18—0.20）；",
+     "上唇侧叶自基部长 0.79（0.84—0.90）；"
+    ],
+    "legs": [
+     "后足胫节长正模不可读，副模 1.19—1.35。"
+    ],
+    "mandibles": [
+     "上颚外缘相当均匀地外凸，肘状折转极不明显。",
+     "正模，括注模式群落副模范围）：连上颚头长 3.69（仅正模）；",
+     "左上颚长 1.98（1.88—2.06）；",
+     "左上颚自齿至端长 1.08（1.04—1.09）；"
+    ],
+    "measurements": [
+     "量度（毫米；",
+     "至颚基头长 1.76（1.70—1.91）；",
+     "至额突端头长 1.68（1.65—1.77）；",
+     "头宽 1.57（1.49—1.59）；"
+    ],
+    "postmentum": [
+     "头厚含后颏 1.22（1.18—1.30）；",
+     "后颏中长 0.87（0.83—0.92）；",
+     "后颏最大宽 0.46（0.45—0.50）；",
+     "后颏最小宽 0.33（0.32—0.36）；"
+    ],
+    "pronotum": [
+     "前胸背板前缘具明显缺刻。",
+     "前胸背板长 0.37（0.35—0.39）、宽 0.80（0.77—0.84）；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与同属其他已知种的区别在于上唇的大小，以及上唇侧叶张开、两侧缘相对平缓弯曲。"
+  ],
+  "genus": "furculitermes",
+  "latin": "Furculitermes parviceps",
+  "source": {
+   "citation": "Emerson A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988. https://archive.org/details/sixnewgenerater1988emer",
+   "id": "S0100",
+   "locator": "pp. 31—32，Furculitermes parviceps 条目，表 11"
+  },
+  "status": "ok",
+  "zh": "小头叉白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/furculitermes-parviceps/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,52 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes colonus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "antennae": [
+     "上唇与触角橙黄色；",
+     "触角 15 节；"
+    ],
+    "color": [
+     "头淡黄色至橙黄色；",
+     "上颚铁锈色，基部橙黄色。"
+    ],
+    "head": [
+     "头卵形，中部最宽，毛很少。",
+     "上颚略短于头壳长；"
+    ],
+    "labrum": [
+     "上唇与触角橙黄色；",
+     "齿几乎与上唇端部在同一线上。",
+     "上唇基半两侧近平行，端半收窄至钝尖的端部。"
+    ],
+    "mandibles": [
+     "中等大小的种，上颚较长、微弯；",
+     "上颚齿短、三角形，位于上颚基部附近。",
+     "上颚略短于头壳长；"
+    ],
+    "measurements": [
+     "量度：全长 5.15—5.25 mm，头长（含上颚）2.20—2.34 mm，头长（至额唇基缝）1.17—1.28 mm，头长（至上唇端）1.65—1.72 mm，头宽 1.10—1.15 mm，前胸背板长 0.34—0.38 mm、宽 0.67—0.69 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "上颚齿的位置与形状与多齿弓白蚁（A. dentosus）相似，但两者的体色与头形颇不相同；",
+   "本种为一十分独特的种，无近缘种。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes colonus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Hamitermes (Hamitermes) colonus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "小山弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-colonus/",
  "rank": "species",
  "subspecies": [],

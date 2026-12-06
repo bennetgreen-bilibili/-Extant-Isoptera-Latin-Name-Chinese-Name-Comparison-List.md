@@ -1,0 +1,45 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角窝在背面观不可见；",
+    "触角 13 节，略短于头连喙长；"
+   ],
+   "color": [
+    "体很淡的黄褐；",
+    "其余部分淡黄。"
+   ],
+   "head": [
+    "头前方明显收狭；",
+    "头长（不含喙）1.02、0.91、0.99；",
+    "头高 0.60、0.60、0.67；",
+    "头宽 0.90、0.84、0.99；"
+   ],
+   "legs": [
+    "前足胫节长 0.78；"
+   ],
+   "measurements": [
+    "量度（毫米及指数，采自模式采集 No. 1183、棉兰老 Cotabato 省的兵蚁）：头连喙长 1.47、1.39、1.53；",
+    "头长（不含喙）1.02、0.91、0.99；",
+    "头宽 0.90、0.84、0.99；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 Eutermes (E.) javanicus Holmgren 最近，区别在于体型明显较大、颜色较深。",
+  "兵蚁喙峰突出，基处略收缩；",
+  "头前方明显收狭；",
+  "背面观看不到触角窝；",
+  "头具 3—4 根明显的毛。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes simulans",
+ "source": {
+  "citation": "Light S. F. & Wilson F. J. 1936. The nasute termites of the Philippines. The Philippine Journal of Science 60: 461–520.",
+  "id": "S0537",
+  "locator": "pp. 493–494 / The-nasute-termites-of-the-Philippines"
+ },
+ "status": "ok",
+ "zh": "模仿象白蚁"
+}

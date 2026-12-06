@@ -31,6 +31,55 @@
  },
  "isTypeSpecies": false,
  "latin": "Trinervitermes bettonianus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角基部位于头中部之前；",
+     "触角 13 节，第三节通常为第四节长的两倍；",
+     "小型兵蚁：触角 12 节，第三节约与第四节等长，第二节较小。"
+    ],
+    "color": [
+     "大型兵蚁：头红黄色；"
+    ],
+    "head": [
+     "头后无纵沟。"
+    ],
+    "legs": [
+     "后胫节长 1.44 mm。",
+     "后胫节长 1.27–1.38 mm。"
+    ],
+    "measurements": [
+     "头长 2.33–2.58 mm；",
+     "头宽 1.40–1.44 mm；",
+     "前胸背板长 0.28 mm、宽 0.67 mm；",
+     "后胫节长 1.44 mm。",
+     "头长 1.67–1.78 mm；",
+     "头宽 0.72–0.84 mm；",
+     "后胫节长 1.27–1.38 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前缘具明显凹缺。",
+     "前胸背板前缘明显凹缺。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与亚种 sulciceps 的区别在于头后无纵沟、鼻较短；",
+   "N. ruficeps 与 N. gemellus 型 kalaharicus 体型较小。",
+   "Emerson 仔细比较本种与 N. brutus 的 合模标本后认为两者同物异名，因为体型差异在同一群体内即可见，合模标本小型兵蚁的前胸背板前缘亦无差别。"
+  ],
+  "genus": "trinervitermes",
+  "latin": "Trinervitermes bettonianus",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "贝顿三脉白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-bettonianus/",
  "rank": "species",
  "subspecies": [],

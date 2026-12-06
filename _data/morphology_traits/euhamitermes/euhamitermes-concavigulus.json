@@ -1,0 +1,38 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角十四节，第二节略长于第三节；"
+   ],
+   "head": [
+    "头淡黄而短毛稍密，上颚端赤褐，胸腹黄白。"
+   ],
+   "labrum": [
+    "上唇梯形而端凹入；"
+   ],
+   "mandibles": [
+    "头淡黄而短毛稍密，上颚端赤褐，胸腹黄白。",
+    "上颚钩状，中部之前各有一大齿而齿尖斜向前，颚基上缺小尖齿；"
+   ],
+   "measurements": [
+    "后颏腰狭零点二五至零点二八毫米，前段呈心形凹陷如匙；"
+   ],
+   "postmentum": [
+    "后颏腰狭零点二五至零点二八毫米，前段呈心形凹陷如匙；"
+   ],
+   "pronotum": [
+    "前胸背板马鞍状，后缘中央凹入并低陷。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "euhamitermes",
+ "latin": "Euhamitermes concavigulus",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 319 号条目）"
+ },
+ "status": "ok",
+ "zh": "匙颏亮白蚁"
+}

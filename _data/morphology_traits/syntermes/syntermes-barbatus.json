@@ -1,0 +1,51 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角节数原文残缺。"
+   ],
+   "head": [
+    "头壳短，两侧平行；",
+    "不去上颚的头长与头宽近等；",
+    "头后缘明显呈三叶状，且不规则地粗皱。"
+   ],
+   "labrum": [
+    "上唇短，长与宽近等；"
+   ],
+   "measurements": [
+    "不去上颚的头长与头宽近等；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 20 节；"
+   ],
+   "head": [
+    "大型工蚁：头部稀疏地被直立刚毛；"
+   ],
+   "mandibles": [
+    "上颚在唯一可得标本上保存不佳；"
+   ],
+   "measurements": [
+    "量度：头长 2.85 mm，头最大宽 3.40 mm，囟长 0.17 mm，前胸背板宽 2.25 mm，后胸背板宽 2.25 mm，后足胫节长 4.75 mm。"
+   ],
+   "pilosity": [
+    "大型工蚁：头部稀疏地被直立刚毛；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁上颚短、毛被稠密、头前部具皱褶、胸背刺短，与同属其它种明显不同；",
+  "后肠仅与 S. praecellens 相似。"
+ ],
+ "genus": "syntermes",
+ "latin": "Syntermes barbatus",
+ "source": {
+  "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+  "id": "S0163",
+  "locator": "p. 471-472"
+ },
+ "status": "ok",
+ "zh": "倒钩聚白蚁"
+}

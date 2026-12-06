@@ -31,6 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes mengpengensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五节的个体，第三节最短；"
+    ],
+    "color": [
+     "头部淡黄或深黄，上颚赤褐而基部三分之一为黄色，上唇淡黄，触角乳白，前胸背板、腹部与足淡黄至近乳白。",
+     "小兵蚁体色与头色均浅于大兵蚁，体形较小，各部形态近似大兵蚁。"
+    ],
+    "head": [
+     "头部密被细短毛，并散生长毛；",
+     "头近圆形或近卵圆形，中部最宽；",
+     "前胸背板狭于头宽，前后缘中央内凹。"
+    ],
+    "labrum": [
+     "上唇有一对端毛，两侧纵列六对至数根长毛；",
+     "上唇舌形，端部钝圆。"
+    ],
+    "mandibles": [
+     "上颚前端细而内弯，内缘中段有一枚极小的齿粒，或不明显。"
+    ],
+    "postmentum": [
+     "后颏隆起，中部宽弧出。"
+    ],
+    "pronotum": [
+     "前胸背板周缘疏生长毛。",
+     "前胸背板狭于头宽，前后缘中央内凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes mengpengensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 344 号条目）"
+  },
+  "status": "ok",
+  "zh": "勐捧小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-mengpengensis/",
  "rank": "species",
  "subspecies": [],

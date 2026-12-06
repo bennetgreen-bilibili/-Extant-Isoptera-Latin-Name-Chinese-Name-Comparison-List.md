@@ -31,6 +31,32 @@
  },
  "isTypeSpecies": false,
  "latin": "Astalotermes brevior",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "体色同 f. obscurus，但较其更小。"
+    ],
+    "fontanelle": [
+     "囟点状或裂隙状，相当深地下凹。"
+    ],
+    "measurements": [
+     "量度：连翅体长 10—10.5 mm，去翅体长 6 mm，前翅长 9 mm、宽 2.2 mm，头长 1.22 mm，头宽 1.06 mm，前胸背板宽 0.94 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "astalotermes",
+  "latin": "Astalotermes brevior",
+  "source": {
+   "citation": "Holmgren, N.; 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321-366. https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366",
+   "id": "S0566",
+   "locator": "p. 357"
+  },
+  "status": "ok",
+  "zh": "短小无利器白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/astalotermes-brevior/",
  "rank": "species",
  "subspecies": [],

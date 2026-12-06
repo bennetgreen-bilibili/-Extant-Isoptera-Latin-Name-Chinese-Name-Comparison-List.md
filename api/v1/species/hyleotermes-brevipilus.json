@@ -31,6 +31,84 @@
  },
  "isTypeSpecies": true,
  "latin": "Hyleotermes brevipilus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "单眼大、椭圆形，约与触角窝等大；",
+     "触角 15 节；"
+    ],
+    "eyes": [
+     "复眼大、略卵形；",
+     "单眼大、椭圆形，约与触角窝等大；"
+    ],
+    "fontanelle": [
+     "囟显著、裂隙状；"
+    ],
+    "mandibles": [
+     "内颚齿式与工蚁 2 型相似；"
+    ],
+    "pronotum": [
+     "前胸背板背视梯形，前、后缘近直；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 12 节；"
+    ],
+    "head": [
+     "背视头壳长大于宽，无缢缩；",
+     "头壳、足与胸部骨片密被短而较粗的毛；"
+    ],
+    "labrum": [
+     "上唇宽大于长，前缘圆、侧缘平行，前角圆；"
+    ],
+    "legs": [
+     "前足基节锥形，不形成脊，前表面无隆突；"
+    ],
+    "pronotum": [
+     "前胸背板前叶与后叶同等发达，其间成钝角；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节；"
+    ],
+    "fontanelle": [
+     "两型囟均位于头壳后半、色淡，侧视微凹；"
+    ],
+    "head": [
+     "1 型左内颚 M3 与磨区隆起之间的间隙窄，头壳色较深、近梯形，前胸背板较窄且前叶大于后叶；",
+     "2 型间隙宽，头壳色略浅、两侧较凸，前胸背板较宽、前后叶近等大。",
+     "两型囟均位于头壳后半、色淡，侧视微凹；"
+    ],
+    "pronotum": [
+     "1 型左内颚 M3 与磨区隆起之间的间隙窄，头壳色较深、近梯形，前胸背板较窄且前叶大于后叶；",
+     "2 型间隙宽，头壳色略浅、两侧较凸，前胸背板较宽、前后叶近等大。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头壳背视卵形，具长的圆柱形鼻，无缢缩、无长刚毛，被显微毛；",
+   "工蚁轻微二型，混合段很短；",
+   "肠瓣具 6 个大小不等的瓣垫，每瓣垫着生数枚至数十枚窄刺，刺生于锥形基座上。",
+   "兵蚁在体型小、色淡黄、鼻圆柱形上与 Ereymatermes、Subulitermes 最近；",
+   "三者中仅 H. brevipilus、S. constricticeps、S. microsoma 的头壳无长刚毛，而后两者明显更小（头宽约 0.6 mm）。",
+   "工蚁肠瓣具鉴别意义，与 Ereymatermes、Subulitermes 不同。",
+   "与 Nasutitermes s. str. 的区别：后者肠瓣武装具尖鳞并向后拖成鳞列、磨板窄直且脊发达、各内颚端齿短而缘齿较大、混合段很长、肠瓣未硬化而仅有微刺；",
+   "此外 Nasutitermes s. str. 雌性工蚁明显大于雄性。"
+  ],
+  "genus": "hyleotermes",
+  "latin": "Hyleotermes brevipilus",
+  "source": {
+   "citation": "Cuezzo C., Scheffrahn R.H. & Constantino R. 2022. Revised systematic position of Nasutitermes brevipilus Emerson, 1925 (Isoptera: Termitidae: Nasutitermitinae) and the designation of Hyleotermes gen. nov. Zootaxa 5195(1): 73–86. doi 10.11646/zootaxa.5195.1.4",
+   "id": "S0031",
+   "locator": "p. 78（Hyleotermes gen. nov.: Diagnosis / Description）"
+  },
+  "status": "ok",
+  "zh": "短毛森林白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hyleotermes-brevipilus/",
  "rank": "species",
  "subspecies": [],

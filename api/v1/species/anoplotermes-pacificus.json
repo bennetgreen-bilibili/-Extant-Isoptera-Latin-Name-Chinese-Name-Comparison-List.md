@@ -31,6 +31,93 @@
  },
  "isTypeSpecies": true,
  "latin": "Anoplotermes pacificus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节长约为第 2 节的二分之一或更短，第 4 节较第 3 节稍长。",
+     "触角长 2,1；"
+    ],
+    "color": [
+     "头与背烟黑色，腹栗色，中部饰稻草色横带，宽窄不一。"
+    ],
+    "eyes": [
+     "单眼距眼稍远。"
+    ],
+    "head": [
+     "头宽 1,3；"
+    ],
+    "legs": [
+     "足胫节下方具少数单列小刺，末端具 2 根粗壮刺。"
+    ],
+    "measurements": [
+     "量度（毫米）：体长（连翅）16,5；",
+     "体长 8,5；",
+     "头宽 1,3；"
+    ],
+    "pilosity": [
+     "尾须极短，2 节，第 2 节锥状，具长刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板宽为长的两倍，前角圆，后部宽圆。",
+     "前胸背板长 0,7、宽 1,4；"
+    ],
+    "wings": [
+     "翅面具极小的三角形刺及少数散毛。",
+     "前翅中脉具 2-4 小脉，亚中脉 9 小脉。",
+     "前翅长 14、后翅长 13,5。"
+    ]
+   },
+   "nymph": {
+    "antennae": [
+     "触角 15 节。"
+    ],
+    "color": [
+     "体苍白，眼黑色。"
+    ],
+    "measurements": [
+     "量度（毫米）：体长 8,5；"
+    ],
+    "wings": [
+     "翅芽长 1,4。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节，第 3 节短于第 2 节。"
+    ],
+    "color": [
+     "头与前胸背板稻草色，腹部因食物而或多或少呈灰色。"
+    ],
+    "measurements": [
+     "量度：原文此行 OCR 作 \"Lons;"
+    ],
+    "pronotum": [
+     "前胸背板前缘半圆形。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "蚁后：体长 25；",
+   "腹宽 5,5（毫米）。",
+   "幼虫：全体苍白，被短毛；",
+   "触角 12 节，第 3 节裸、与第 2 节等长；",
+   "体长 1,1（毫米）。",
+   "分布：巴拉圭 Tacurù Pucù、Villa Encarnacion、Villa Rica；",
+   "阿根廷 S. Ana（Misiones）。",
+   "本属兵蚁缺（Miles — Abest）。"
+  ],
+  "genus": "anoplotermes",
+  "latin": "Anoplotermes pacificus",
+  "source": {
+   "citation": "Silvestri F. 1903. Termitidi e termitofili dell'America meridionale. Redia 1.",
+   "id": "S0766",
+   "locator": "p. 96（redia11903isti）"
+  },
+  "status": "ok",
+  "zh": "太平洋解甲白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-pacificus/",
  "rank": "species",
  "subspecies": [],

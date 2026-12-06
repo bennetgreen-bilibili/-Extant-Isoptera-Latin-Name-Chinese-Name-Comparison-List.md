@@ -1,0 +1,108 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 16 节，第 2 节约为第 3 节的两倍大，第 4 节大于第 3 节、圆。"
+   ],
+   "color": [
+    "头与前胸背板上面褐色，中、后胸背板淡锈褐，腹板同色，足锈黄。"
+   ],
+   "eyes": [
+    "单眼距复眼相当近，大、斜置、卵形；",
+    "囟孔前两侧各 2 个小的圆形淡斑，单眼前方两侧各 1 个大的横置卵形淡斑；"
+   ],
+   "fontanelle": [
+    "额具沟，有清晰囟孔与细横沟；",
+    "囟孔前两侧各 2 个小的圆形淡斑，单眼前方两侧各 1 个大的横置卵形淡斑；"
+   ],
+   "mandibles": [
+    "上颚基齿前有 3 齿；"
+   ],
+   "measurements": [
+    "（原文置于 Eutermes 属）连翅体长 16 mm；",
+    "去翅体长 8 mm；",
+    "头长 1.26 mm，头宽 1.3 mm；",
+    "前翅长 14 mm，后翅长 13 mm。"
+   ],
+   "pilosity": [
+    "腹板密被毛。"
+   ],
+   "pronotum": [
+    "前胸背板平，前缘微凹，侧角圆，后缘弓形，宽约为长的两倍，具细中线。"
+   ],
+   "wings": [
+    "头、胸及翅的缘脉被较密长毛；",
+    "翅密被短毛；",
+    "前翅中脉通常简单，亚中脉具 12—13 分支，其中内侧 6 支增粗；",
+    "后翅中脉简单，亚中脉具 12—15 分支，其中内侧 6—7 支增粗。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角锈黄或锈褐；",
+    "头自上面观几呈圆形，触角后方有弱缢；",
+    "触角 13 节；"
+   ],
+   "color": [
+    "足多少呈草黄；"
+   ],
+   "head": [
+    "头黄色，具少数相当长的刚毛；",
+    "额突宽度均匀，并非头的直接延长，与头分界相当明显。"
+   ],
+   "measurements": [
+    "体长 3.15—4.5 mm；",
+    "头长 1.8 mm；",
+    "头宽 1.26 mm；",
+    "额突长 0.7 mm。"
+   ],
+   "pilosity": [
+    "头黄色，具少数相当长的刚毛；",
+    "胸、腹节具散生毛或刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前缘上升相当强。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "最宽处在触角之前，该处头侧强烈扁平，并急转向下收敛至上颚基部；",
+    "触角 14 节，第 2 节长于第 3 节，第 3 节有假分节而呈 2 节状，第 4 节短，第 5 节长于第 4 节。"
+   ],
+   "head": [
+    "最宽处在触角之前，该处头侧强烈扁平，并急转向下收敛至上颚基部；"
+   ],
+   "mandibles": [
+    "右上颚有 2 枚端齿、1 枚靠近端齿的中齿（其后缘长）与 1 枚双刃基齿；",
+    "左上颚有 2 枚端齿、1 枚较小的中齿与 1 枚大、宽、圆而锐利的基齿。"
+   ],
+   "measurements": [
+    "体长 4 mm；",
+    "头长 1.2 mm；",
+    "头宽 0.9 mm。"
+   ],
+   "pilosity": [
+    "头与胸具少数刚毛，腹部毛较多。"
+   ],
+   "pronotum": [
+    "前胸背板前缘上升强。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "蚁后体长 18 mm，腹部宽 6.5 mm。",
+  "与 Eutermes arenarius 近缘；",
+  "Holmgren 指出 E. diversimiles Silvestri 的 3 个兵蚁型中最大者与 E. rotundiceps 相似，且 E. vetox 与 E. rotundiceps、E. arenarius 通过 E. diversimiles 相联系。",
+  "产地：玻利维亚（Tuiche，Prov. de Caupolican）。"
+ ],
+ "genus": "rotunditermes",
+ "latin": "Rotunditermes rotundiceps",
+ "source": {
+  "citation": "Holmgren N. 1906. Studien über südamerikanische Termiten. Zoologische Jahrbücher, Abteilung für Systematik, Ökologie und Geographie der Tiere 23: 521–676.",
+  "id": "S0525",
+  "locator": "pp. 591–593"
+ },
+ "status": "ok",
+ "zh": "圆头圆白蚁"
+}

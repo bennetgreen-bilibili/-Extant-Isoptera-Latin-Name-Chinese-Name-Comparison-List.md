@@ -25,6 +25,11 @@
    "count": 326,
    "urlTemplate": "https://termite-extant-isoptera.org/api/v1/genus/{slug}.json"
   },
+  "morphologyTraits": {
+   "note": "b=species 为种级记录；b=genus 为该属的属级描述，不能直接当作该种的自有特征。",
+   "traits": 13,
+   "urlTemplate": "https://termite-extant-isoptera.org/api/v1/morphology/{trait}.json"
+  },
   "names": {
    "entries": 11486,
    "url": "https://termite-extant-isoptera.org/api/v1/names.json"

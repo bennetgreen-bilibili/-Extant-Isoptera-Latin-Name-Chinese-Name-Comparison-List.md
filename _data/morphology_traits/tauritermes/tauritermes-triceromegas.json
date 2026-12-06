@@ -1,0 +1,53 @@
+{
+ "basis": "genus",
+ "castes": {
+  "nymph": {
+   "mandibles": [
+    "上颚似 Cryptotermes；",
+    "左上颚第一、二缘齿基部小于第三缘齿；",
+    "右上颚第二缘齿后缘明显长于臼板；"
+   ],
+   "wings": [
+    "前翅芽中脉弱、未骨化，位于径分脉与肘脉之间直至翅端。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角窝上、下均无角状突；",
+    "触角脊略隆、圆；",
+    "触角 10–11 节，第三节宽于、长于第二节；"
+   ],
+   "color": [
+    "前部深色、具刻纹；",
+    "眼明显、无色；"
+   ],
+   "head": [
+    "额与头顶间有很弱的脊，不如 Procryptotermes 锐；",
+    "前胸背板与头等宽，前缘隆起、覆盖头后部，深凹、波状、锯齿状；"
+   ],
+   "legs": [
+    "腿节不膨大。"
+   ],
+   "mandibles": [
+    "上颚细，基瘤明显；"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽，前缘隆起、覆盖头后部，深凹、波状、锯齿状；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫未知；",
+  "若虫翅芽脉与上颚显示与 Incisitermes、Marginitermes、Allotermes 近缘；",
+  "兵蚁额具两个明显隆起、隆起间凹，前胸背板前缘锯齿状，可与上述属区别。"
+ ],
+ "genus": "tauritermes",
+ "latin": "Tauritermes triceromegas",
+ "source": {
+  "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
+  "id": "S0021",
+  "locator": "pp. 362–363"
+ },
+ "status": "ok",
+ "zh": "三混气牛白蚁"
+}

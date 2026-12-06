@@ -1,0 +1,71 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 12 节，第 2 节比第 3 节长 2/5，第 4 节比第 3 节稍长、比第 5 节稍短。",
+    "触角长 1.30 mm；"
+   ],
+   "color": [
+    "兵蚁：头黄铁锈色，鼻向前逐渐砖红，胸淡赭白，腹草黄、因肠内容物而呈榛色。"
+   ],
+   "legs": [
+    "前足与工蚁者相似（胫节外刺有时不明显或无）。",
+    "后足胫节长 0.65 mm。"
+   ],
+   "measurements": [
+    "量度：体长 3.6 mm；",
+    "头长 1.42 mm；",
+    "头宽 0.78 mm；",
+    "鼻长 0.85 mm；",
+    "触角长 1.30 mm；"
+   ],
+   "pronotum": [
+    "前胸背板前叶前缘中央略凹。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角第 3 节比第 4 节稍长，第 5 节比第 4 节稍长；",
+    "触角长 1.10 mm；"
+   ],
+   "color": [
+    "工蚁：体草黄，头赭色，腹部因肠内容物而呈灰色。"
+   ],
+   "legs": [
+    "后足胫节长 0.54 mm。"
+   ],
+   "mandibles": [
+    "上颚外齿较长。"
+   ],
+   "measurements": [
+    "量度：体长 4 mm；",
+    "头长 0.72—0.85 mm；",
+    "头宽 0.85—0.90 mm；",
+    "触角长 1.10 mm；"
+   ],
+   "pronotum": [
+    "前胸背板前叶前缘中央不凹或几不凹。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头比宽稍长，额中央宽、相当凸并逐渐过渡为鼻，鼻在近端处稍狭；",
+  "触角 12 节，第 2 节比第 3 节长 2/5，第 4 节比第 3 节稍长、比第 5 节稍短。",
+  "工蚁上颚外齿较长，是本种与近缘种区别的关键。",
+  "若虫：体淡赭白，眼黑；",
+  "头形与 M. giffardii 若虫相似，触角 15 节，第 3 节短、与第 4 节不能很好分开；",
+  "体长 6 mm，翅芽长 1 mm。",
+  "产地：法属几内亚马穆；",
+  "巢位于树干基部腐殖土中约 10 cm 深处。"
+ ],
+ "genus": "mimeutermes",
+ "latin": "Mimeutermes sorex",
+ "source": {
+  "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell’Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della Reale Scuola Superiore d’Agricoltura in Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "p. 50"
+ },
+ "status": "ok",
+ "zh": "吻长仿白蚁"
+}

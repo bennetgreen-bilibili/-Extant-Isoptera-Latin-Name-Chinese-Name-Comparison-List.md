@@ -31,6 +31,71 @@
  },
  "isTypeSpecies": false,
  "latin": "Euhamitermes yunnanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十五节，第三节最短，触角斑云状；"
+    ],
+    "color": [
+     "头深褐，胸腹背面褐，翅膜白而翅脉浅褐；"
+    ],
+    "eyes": [
+     "复眼亚圆形，长径约为其至头下缘间距的四至五倍；",
+     "单眼长径约为单复眼间距的两倍；"
+    ],
+    "fontanelle": [
+     "囟椭圆而低凹，囟前有一群淡色小斑；"
+    ],
+    "labrum": [
+     "上唇半圆形；"
+    ],
+    "pronotum": [
+     "头与前胸背板密被柔毛。",
+     "前胸背板前缘近平，两侧缘急斜向后，后缘凸出而中央浅凹。"
+    ],
+    "wings": [
+     "头深褐，胸腹背面褐，翅膜白而翅脉浅褐；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角十四节，第三节稍长于第二节；"
+    ],
+    "color": [
+     "头黄褐而密被短柔毛，上颚紫褐，胸腹淡黄。"
+    ],
+    "head": [
+     "头近梯形，两侧缘稍向后斜，最宽处在颚基侧，前后缘近平；"
+    ],
+    "labrum": [
+     "上唇半圆形；"
+    ],
+    "mandibles": [
+     "上颚钩状，两颚各有一大钝齿位于颚端三分之一处之后；"
+    ],
+    "measurements": [
+     "后颏棍棒状，腰狭零点二五至零点二八毫米；"
+    ],
+    "postmentum": [
+     "后颏棍棒状，腰狭零点二五至零点二八毫米；"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，后缘中央浅凹并低陷。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "euhamitermes",
+  "latin": "Euhamitermes yunnanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 328 号条目）"
+  },
+  "status": "ok",
+  "zh": "云南亮白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-yunnanensis/",
  "rank": "species",
  "subspecies": [],

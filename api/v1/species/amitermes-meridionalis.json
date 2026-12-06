@@ -31,6 +31,85 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes meridionalis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角各节基部色浅；",
+     "触角 15 节：第 1 节极大、自头侧生出，第 2 节长宽均约为其一半，第 3 节极短，第 4—11 节念珠状，第 12—14 节具柄、较大而端部截形，第 15 节长卵形；"
+    ],
+    "color": [
+     "头亮黄色，上颚端部暗铁锈色；",
+     "触角各节基部色浅；",
+     "胸部淡黄，其余部分白色；",
+     "额部圆，缀数根长毛，两侧各有一淡红色斑点；"
+    ],
+    "head": [
+     "触角 15 节：第 1 节极大、自头侧生出，第 2 节长宽均约为其一半，第 3 节极短，第 4—11 节念珠状，第 12—14 节具柄、较大而端部截形，第 15 节长卵形；"
+    ],
+    "labrum": [
+     "上唇宽，端部圆，伸达上颚中部；"
+    ],
+    "legs": [
+     "足细长，胫节短、具 2 根长基刺；",
+     "跗节长，末节大，爪细；"
+    ],
+    "mandibles": [
+     "头球形，略长于宽，后缘圆，两侧向上颚基部倾斜，顶部拱凸；",
+     "上唇宽，端部圆，伸达上颚中部；",
+     "上颚镰刀状，端部相互交叠，自端部至基部约三分之一处内缘平滑，该处深凹，向基部又复变宽；"
+    ],
+    "measurements": [
+     "体长约 2.5 线（约 5.3 mm）。"
+    ],
+    "pilosity": [
+     "腹部长卵形、末端尖，密被细毛；"
+    ],
+    "postmentum": [
+     "下颚须细长。"
+    ],
+    "pronotum": [
+     "前胸背板窄于头，前缘微凹，两侧与端部圆；"
+    ]
+   },
+   "worker": {
+    "color": [
+     "全体白色、半透明；",
+     "唇基中央纵分为两圆叶，外缘各有一淡红色斑点；"
+    ],
+    "head": [
+     "头宽而拱凸，后缘圆，长大于宽；"
+    ],
+    "labrum": [
+     "上唇大，前缘圆；"
+    ],
+    "mandibles": [
+     "上颚小，端部具 2 枚粗壮尖齿，自下齿向颚中央一角状齿渐细，基部宽；"
+    ],
+    "measurements": [
+     "体长约 3 线（约 6.4 mm）。",
+     "头宽而拱凸，后缘圆，长大于宽；"
+    ],
+    "pronotum": [
+     "前胸背板小，前缘截形，两侧向后缘倾斜；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫：原文记「Winged form unknown」。",
+   "Froggatt 在此文将本种置于 Termes 属，后归入 Amitermes。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes meridionalis",
+  "source": {
+   "citation": "Froggatt W.W. 1898. Australian Termitidae. Part III. Proceedings of the Linnean Society of New South Wales 22: 721–758. https://doi.org/10.5962/bhl.part.12741",
+   "id": "S0488",
+   "locator": "pp. 726–727"
+  },
+  "status": "ok",
+  "zh": "南方弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-meridionalis/",
  "rank": "species",
  "subspecies": [],

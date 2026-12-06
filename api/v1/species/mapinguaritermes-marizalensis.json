@@ -71,6 +71,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Mapinguaritermes marizalensis",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "head": [
+     "头背视卵形；"
+    ],
+    "labrum": [
+     "上唇近五边形，前缘透明而无明显的尖；"
+    ],
+    "postmentum": [
+     "后颏两侧凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "fontanelle": [
+     "囟椭圆、很不明显；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "工蚁砂囊第一级垫饰有发达的刺，原文称其为本属在系统发育分析中的共衍征（synapomorphy）。"
+  ],
+  "genus": "mapinguaritermes",
+  "latin": "Mapinguaritermes marizalensis",
+  "source": {
+   "citation": "Rocha, M. M.; Cancello, E. M.; Carrijo, T. F. 2012. Neotropical termites: revision of Armitermes Wasmann (Isoptera, Termitidae, Syntermitinae) and phylogeny of the Syntermitinae. Systematic Entomology 37(4): 793–827. DOI: 10.1111/j.1365-3113.2012.00645.x",
+   "id": "S0072",
+   "locator": "p. 825，「Comparisons」段；p. 825，「Soldier」段；p. 825，「Worker」段"
+  },
+  "status": "ok",
+  "zh": "马里扎尔红懒白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/mapinguaritermes-marizalensis/",
  "rank": "species",
  "subspecies": [],

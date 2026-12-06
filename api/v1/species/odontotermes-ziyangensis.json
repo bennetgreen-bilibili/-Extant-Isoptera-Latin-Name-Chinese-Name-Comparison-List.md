@@ -31,6 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes ziyangensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六至十七节，多为十七节，第三、四、五节较短，第三、四节之和稍短于第二节，第四、五节之和等于或稍长于第二节，末节端部尖直而稍长。"
+    ],
+    "color": [
+     "头黄褐，胸、腹及足淡黄；"
+    ],
+    "head": [
+     "头卵圆形，长大于宽，后缘圆弧。"
+    ],
+    "labrum": [
+     "上唇舌状，伸达上颚中段，两侧弧形、中间高起，端毛与侧毛明显且等长，亚端毛之后两侧各五枚直毛，规则排列于唇侧。"
+    ],
+    "mandibles": [
+     "左上颚内缘前端三分之一处有一大缘齿，基部有一向上的齿突；",
+     "右上颚前端三分之二处内缘有一细小齿突。",
+     "上唇舌状，伸达上颚中段，两侧弧形、中间高起，端毛与侧毛明显且等长，亚端毛之后两侧各五枚直毛，规则排列于唇侧。"
+    ],
+    "pilosity": [
+     "头面散布小毛，胸、腹部毛被密集。"
+    ],
+    "postmentum": [
+     "后颏短粗，突出于头腹面，前窄后宽，两侧近平行。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，前缘中央凹陷明显深于后缘，周边具毛。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes ziyangensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 282 号条目）"
+  },
+  "status": "ok",
+  "zh": "资阳土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-ziyangensis/",
  "rank": "species",
  "subspecies": [],

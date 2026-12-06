@@ -27,6 +27,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Coptotermes kalshoveni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13—14 节。"
+    ],
+    "head": [
+     "头近圆形，明显向前收窄，额宽与头最大宽之比 0.50—0.55（0.52）；"
+    ],
+    "mandibles": [
+     "上颚弱内弯，左上颚长与头长之比 0.57—0.63（0.59）。",
+     "左上颚长 0.61—0.74（0.65）；"
+    ],
+    "measurements": [
+     "量度（mm，三系列共 11 只兵蚁）：头长至唇基 1.04—1.20（1.10）；"
+    ],
+    "postmentum": [
+     "后颏生数根长毛。",
+     "后颏最狭处位于后缘至最宽点距离约三分之一处。",
+     "后颏长 0.61—0.70（0.65）；",
+     "后颏宽 0.29—0.34（0.31）。"
+    ],
+    "pronotum": [
+     "头与前胸背板毛稀疏；",
+     "前胸背板长 0.35—0.40（0.37）；",
+     "前胸背板宽 0.60—0.73（0.65）；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "分布：泰国南部、马来半岛、苏门答腊、婆罗洲、爪哇；",
+   "仅记录于克拉地峡以南。",
+   "可与 C. gestroi 的小个体区别：头更圆且向前强烈收窄，后颏最狭处近后端。"
+  ],
+  "genus": "coptotermes",
+  "latin": "Coptotermes kalshoveni",
+  "source": {
+   "citation": "Takematsu Y.; Vongkaluang C. 2012. A taxonomic review of the Rhinotermitidae (Isoptera) of Thailand. Journal of Natural History 46: 1079–1109. https://doi.org/10.1080/00222933.2011.651653",
+   "id": "S0255",
+   "locator": "pp. 1088–1089"
+  },
+  "status": "ok",
+  "zh": "卡尔斯霍芬乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-kalshoveni/",
  "rank": "species",
  "subspecies": [],

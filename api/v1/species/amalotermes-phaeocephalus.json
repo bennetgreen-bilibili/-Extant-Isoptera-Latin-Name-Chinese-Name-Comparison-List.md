@@ -31,6 +31,47 @@
  },
  "isTypeSpecies": true,
  "latin": "Amalotermes phaeocephalus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "legs": [
+     "前胫节具 3 枚端距，但第三距退化，部分标本中几乎消失。"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.38–0.48，Ra/Ri 0.56–0.65；"
+    ],
+    "measurements": [
+     "中型，W 0.81–0.90 mm。"
+    ]
+   },
+   "worker": {
+    "legs": [
+     "前胫节细长，Ti/Tw 6.14–6.43，具 3 枚端距，但第三距退化、多数标本中几乎消失。"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.41–0.51，Ra/Ri 0.53–0.66；"
+    ],
+    "measurements": [
+     "中型，W 0.74–0.79 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "单型属，性状组合奇特，兼有被视为原始与特化的特征，难以并入任何已知属；",
+   "常规结论亦为多元分析所证实。",
+   "肠瓣刺与逃白蚁属（Alyscotermes）略似，但本属工蚁头小、褐色，肠瓣刺几呈辐射对称。"
+  ],
+  "genus": "amalotermes",
+  "latin": "Amalotermes phaeocephalus",
+  "source": {
+   "citation": "Sands W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology Supplement 18: 1–244. doi 10.5962/p.192782.",
+   "id": "S0005",
+   "locator": "pp. 47–50"
+  },
+  "status": "ok",
+  "zh": "暗头软白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amalotermes-phaeocephalus/",
  "rank": "species",
  "subspecies": [],

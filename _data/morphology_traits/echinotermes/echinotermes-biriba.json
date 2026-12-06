@@ -1,0 +1,22 @@
+{
+ "basis": "species",
+ "castes": {
+  "worker": {
+   "color": [
+    "头与触角淡黄，前胸背板淡黄，足透明。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "嗉囊（crop）异常大，肠瓣由 6 个球形栉状垫组成、末端呈带刺球状，这一组合在 Apicotermitinae 各属中独一无二。"
+ ],
+ "genus": "echinotermes",
+ "latin": "Echinotermes biriba",
+ "source": {
+  "citation": "Castro D., Scheffrahn R. H., Carrijo T. F. 2018. Echinotermes biriba, a new genus and species of soldierless termite from the Colombian and Peruvian Amazon (Termitidae, Apicotermitinae). ZooKeys 748: 21–30. doi:10.3897/zookeys.748.24253",
+  "id": "S0063",
+  "locator": "pp. 23–24（Systematics / Echinotermes gen. n.；Diagnosis 在 p. 24）"
+ },
+ "status": "ok",
+ "zh": "比里巴多刺白蚁"
+}

@@ -31,6 +31,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes choui",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "兵蚁头部褐中带黄，鼻赤褐，触角褐黄；",
+     "触角十三至十四节，第三节长于第二节，第四节较短；"
+    ],
+    "color": [
+     "前胸背板前部褐色，中、后胸背板、腹部与足淡黄褐，腹板色泽稍深。"
+    ],
+    "head": [
+     "兵蚁头部褐中带黄，鼻赤褐，触角褐黄；",
+     "头圆形，最宽处在中部附近，后缘中央近乎平直。",
+     "鼻作圆锥形，基部宽约为中段宽的两倍，长约当头长的三分之二；",
+     "侧面观鼻平直前伸，其轴与头底缘近于平行，鼻基峰隐约可辨，后头略向后延伸。",
+     "后足腿节伸过腹部中点，后胫长约当头长的一点一三倍、头宽的一点二三倍。"
+    ],
+    "legs": [
+     "后足腿节伸过腹部中点，后胫长约当头长的一点一三倍、头宽的一点二三倍。"
+    ],
+    "mandibles": [
+     "上颚端刺细长而尖，右上颚基颚齿板约有七条沟。"
+    ],
+    "measurements": [
+     "鼻作圆锥形，基部宽约为中段宽的两倍，长约当头长的三分之二；"
+    ],
+    "postmentum": [
+     "后颏六角形，前后两侧边微凹。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，宽约为长的二点四倍，前缘中央微凹或近平直，后缘近于平直。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes choui",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 407 号条目）"
+  },
+  "status": "ok",
+  "zh": "周氏象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-choui/",
  "rank": "species",
  "subspecies": [],

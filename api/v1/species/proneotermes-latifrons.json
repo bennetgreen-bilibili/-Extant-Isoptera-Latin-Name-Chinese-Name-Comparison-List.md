@@ -27,6 +27,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Proneotermes latifrons",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角第 1–3 节较深。",
+     "触角窝突出，第 3 节较长且骨化，触角 11 节。"
+    ],
+    "color": [
+     "后唇基边缘白色；",
+     "上颚前部黑色、隆起处红褐；",
+     "腹视后颏栗褐，前缘白。",
+     "眼斑明显、无色。"
+    ],
+    "head": [
+     "头背视额区深暗、具光泽，自铁橙渐变至顶区橙黄；",
+     "头侧视暗铁橙，向颊区转橙；",
+     "头近方形，两侧微收，后缘圆。",
+     "额区宽而长，约占头长至后唇基的 2/5；"
+    ],
+    "labrum": [
+     "上唇短，近方形。"
+    ],
+    "mandibles": [
+     "上颚强壮，向内弯约 45–50°。",
+     "量度：头连上颚长 2.65–3.35、连额角 1.10–2.25；",
+     "左上颚长 1.00–1.10；"
+    ],
+    "measurements": [
+     "额区宽而长，约占头长至后唇基的 2/5；",
+     "量度：头连上颚长 2.65–3.35、连额角 1.10–2.25；",
+     "体长 6.80–8.80。"
+    ],
+    "postmentum": [
+     "腹视后颏栗褐，前缘白。",
+     "后颏前部极宽。",
+     "头最大宽 1.15–1.60、去后颏高 1.00–1.50；"
+    ],
+    "pronotum": [
+     "前胸背板透明，边缘骨化。",
+     "前胸背板约与头等宽，前缘内凹。",
+     "前胸背板最大宽 1.20–1.65、最大长 0.70–0.95；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "proneotermes",
+  "latin": "Proneotermes latifrons",
+  "source": {
+   "citation": "Robin Casalla; Rudolf H. Scheffrahn; Judith Korb 2016. Proneotermes macondianus, a new drywood termite from Colombia and expanded distribution of Proneotermes in the Neotropics (Isoptera, Kalotermitidae). 10.3897/zookeys.623.9677",
+   "id": "S0348",
+   "locator": "条目（Scheffrahn et al. 2016, ZooKeys 623）"
+  },
+  "status": "ok",
+  "zh": "宽额前新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/proneotermes-latifrons/",
  "rank": "species",
  "subspecies": [],

@@ -27,6 +27,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes longicephalus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "上颚短，呈钩状，触角十四节。"
+    ],
+    "color": [
+     "兵蚁头部淡黄褐色，胸部与腹部为淡黄白色，头壳上的毛稀疏而腹部毛稍密。"
+    ],
+    "head": [
+     "头壳呈长方形，两侧边接近平行，中段稍稍收窄，后侧角宽阔而圆。"
+    ],
+    "labrum": [
+     "额峰明显隆起，上唇作矛形。"
+    ],
+    "mandibles": [
+     "上颚短，呈钩状，触角十四节。"
+    ],
+    "postmentum": [
+     "后颏前宽区为五角形，腰部细窄。"
+    ],
+    "pronotum": [
+     "前胸背板前缘中央切入很深，后缘仅浅凹，中区毛细小，数目约八根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes longicephalus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 207 号条目）"
+  },
+  "status": "ok",
+  "zh": "长头散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-longicephalus/",
  "rank": "species",
  "subspecies": [],

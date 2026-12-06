@@ -31,6 +31,46 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes guizhouensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "兵蚁头部橙黄，象鼻赤褐，触角亦橙黄；",
+     "触角十三节，第二、四节较短。"
+    ],
+    "color": [
+     "胸、腹部背板与足淡黄，前胸背板前半部褐色。"
+    ],
+    "head": [
+     "兵蚁头部橙黄，象鼻赤褐，触角亦橙黄；",
+     "头部近于光裸，鼻端生数枚长毛，鼻的前半段被若干短毛；",
+     "头近圆形，长稍大于宽，连鼻之长约为头宽的一点七倍，最宽处在中点之后，后缘稍圆出。",
+     "鼻为圆管状，基部稍粗，长约当头长的五分之三以上；",
+     "侧面观鼻向前平伸，头背缘自鼻基之后向头顶隆起，头顶突出于鼻端之上，上颚端刺伸出。"
+    ],
+    "legs": [
+     "胫节距二比二比二，跗节四节。"
+    ],
+    "measurements": [
+     "鼻为圆管状，基部稍粗，长约当头长的五分之三以上；"
+    ],
+    "pronotum": [
+     "前胸背板周缘有少许微毛，腹部背板疏被短微毛，后缘之间列有四行纵毛，第八、九节背板后缘各有八根毛，腹板之毛较粗长。",
+     "前胸背板马鞍形，宽为长的两倍有余，后缘中央微凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes guizhouensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 419 号条目）"
+  },
+  "status": "ok",
+  "zh": "贵州象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-guizhouensis/",
  "rank": "species",
  "subspecies": [],

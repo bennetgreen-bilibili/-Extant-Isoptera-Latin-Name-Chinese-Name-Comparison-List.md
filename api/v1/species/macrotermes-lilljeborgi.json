@@ -31,6 +31,58 @@
  },
  "isTypeSpecies": true,
  "latin": "Macrotermes lilljeborgi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 17 节，第 2 节很短，第 4 节约为第 2 节长的两倍，第 3 节长于第 4 节；",
+     "小型兵蚁触角 17 节，第 3 节与第 4 节等长；"
+    ],
+    "color": [
+     "大型兵蚁头黑色，前方明显收窄；",
+     "上唇黑色，端部有一长而尖的透明端突；",
+     "前胸背板比头浅、边缘深色，前缘凹缺，两侧向后收拢，后缘略凹；",
+     "前胸背板中央有一或多或少较浅的斑，但浅色斑的排列不构成 M. gabonensis 那样的十字；",
+     "腹部背板与腹板同色。",
+     "中胸背板比例上比 M. gabonensis 宽，头色更深。"
+    ],
+    "fontanelle": [
+     "囟不明显，仅表现为头中央的一处凹陷；"
+    ],
+    "head": [
+     "中胸背板比例上比 M. gabonensis 宽，头色更深。",
+     "头长 5.44，头宽 2.60，前胸背板长 1.30、宽 2.00，后足胫节长 4.49，左上颚长 2.60。"
+    ],
+    "labrum": [
+     "上唇黑色，端部有一长而尖的透明端突；"
+    ],
+    "legs": [
+     "头长 5.44，头宽 2.60，前胸背板长 1.30、宽 2.00，后足胫节长 4.49，左上颚长 2.60。"
+    ],
+    "mandibles": [
+     "上颚黑色，前部无齿，右上颚明显比左上颚宽；"
+    ],
+    "measurements": [
+     "量度（mm）：头长 10.28，头宽 5.67，触角长 6.74，前胸背板长 1.77、宽 3.55，后足胫节长 5.32，左上颚长 4.14；"
+    ],
+    "pronotum": [
+     "前胸背板比头浅、边缘深色，前缘凹缺，两侧向后收拢，后缘略凹；",
+     "前胸背板中央有一或多或少较浅的斑，但浅色斑的排列不构成 M. gabonensis 那样的十字；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "macrotermes",
+  "latin": "Macrotermes lilljeborgi",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "利勒伯格大白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-lilljeborgi/",
  "rank": "species",
  "subspecies": [],

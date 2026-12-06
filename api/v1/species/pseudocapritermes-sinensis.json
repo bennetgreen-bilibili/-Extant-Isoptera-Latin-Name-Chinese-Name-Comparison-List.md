@@ -31,6 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Pseudocapritermes sinensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四节。"
+    ],
+    "color": [
+     "头壳淡黄，上颚黑褐而左侧深于右，上唇前半淡黄、后半转白，触角黄褐，胸腹与足淡黄。"
+    ],
+    "head": [
+     "头壳毛稀疏，额面有几根长毛，额腺孔前生一对交叉短毛。",
+     "头壳长方形，头阔指数零点五六至零点五九，两侧近平行而中段略外扩，后缘宽圆，中缝清晰，长约当头壳之半。",
+     "侧观额坡约五十度，额腺孔处稍凹，孔上额顶略突，头背缘由额顶以二十度斜坡向后倾。",
+     "左上颚端部弯成钩，钩后颚体稍膨扩，再后呈带状，自颚基向上向右作S形扭转，其长约为头宽的一点五倍；"
+    ],
+    "labrum": [
+     "上唇作条状，长约当宽的两倍。"
+    ],
+    "mandibles": [
+     "两上颚明显不对称而近等长；",
+     "左上颚端部弯成钩，钩后颚体稍膨扩，再后呈带状，自颚基向上向右作S形扭转，其长约为头宽的一点五倍；",
+     "右上颚扁片状，前段四分之一处斜尖出。"
+    ],
+    "postmentum": [
+     "后颏棍棒状，腰区收缩指数零点四六至零点五零。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "pseudocapritermes",
+  "latin": "Pseudocapritermes sinensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 387 号条目）"
+  },
+  "status": "ok",
+  "zh": "中华伪扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-sinensis/",
  "rank": "species",
  "subspecies": [],

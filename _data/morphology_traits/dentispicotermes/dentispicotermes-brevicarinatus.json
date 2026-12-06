@@ -1,0 +1,29 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "head": [
+    "额突的形态（浅/陡、三角/狭梯形、后缘与头顶平面的夹角）为种间鉴别特征。"
+   ],
+   "mandibles": [
+    "上颚细长、弹射式；",
+    "多数种上颚具边缘齿（唯 D. brevicarinatus 无边缘齿）；",
+    "末端钩约占上颚全长的 1/7（多数种）或约 1/3（D. pantanalis）；"
+   ]
+  },
+  "worker": {}
+ },
+ "diagnosis": [
+  "兵蚁具细长、弹射式（snapping）的上颚，头部有圆锥形头额突起（cephalic projection，即额突），并具发达的大型黄色下唇腺、向后延伸深入腹部；",
+  "属土食性，工蚁肠瓣盔甲（enteric valve armature，EVA）具高度鉴别性。"
+ ],
+ "genus": "dentispicotermes",
+ "latin": "Dentispicotermes brevicarinatus",
+ "source": {
+  "citation": "Scheffrahn, R. H. 2024. Dentispicotermes trapezia (Isoptera: Termitidae: Amitermitinae), a new termite species from the Pantanal-Chaco Region of South America. Zootaxa 5536(3): 447–453. doi:10.11646/zootaxa.5536.3.4",
+  "id": "S0102",
+  "locator": "pp. 447–448"
+ },
+ "status": "ok",
+ "zh": "短脊齿尖白蚁"
+}

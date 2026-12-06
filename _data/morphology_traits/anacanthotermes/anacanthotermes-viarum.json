@@ -1,0 +1,51 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "eyes": [
+    "头宽（连复眼）3.20—3.40；",
+    "复眼最大直径 0.68—0.73；"
+   ],
+   "head": [
+    "头长至颚基 2.70—3.10；",
+    "头宽（连复眼）3.20—3.40；"
+   ],
+   "measurements": [
+    "量度（7 号）：体长（连翅）27.00—31.50；",
+    "体长（去翅）14.70—15.50；",
+    "头长至颚基 2.70—3.10；"
+   ],
+   "pronotum": [
+    "前胸背板最大长 1.60—1.80，最大宽 2.70—3.10；"
+   ],
+   "wings": [
+    "体长（去翅）14.70—15.50；",
+    "前翅连翅鳞长 22.80—23.50；",
+    "后翅连翅鳞长 22.20—23.00 mm。"
+   ]
+  },
+  "soldier": {
+   "head": [
+    "头长至颚基 3.80—4.20；"
+   ],
+   "measurements": [
+    "量度（10 号）：体长 13.30—15.10；",
+    "头长至颚基 3.80—4.20；",
+    "前胸背板最大长 1.40—1.80，最大宽 2.80—3.20 mm。"
+   ],
+   "pronotum": [
+    "前胸背板最大长 1.40—1.80，最大宽 2.80—3.20 mm。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "anacanthotermes",
+ "latin": "Anacanthotermes viarum",
+ "source": {
+  "citation": "Bose, G. Termite fauna of southern India. Records of the Zoological Survey of India, Occasional Paper No. 49.",
+  "id": "S0735",
+  "locator": "pp. 73—74（图 55、56）"
+ },
+ "status": "ok",
+ "zh": "小径无刺白蚁"
+}

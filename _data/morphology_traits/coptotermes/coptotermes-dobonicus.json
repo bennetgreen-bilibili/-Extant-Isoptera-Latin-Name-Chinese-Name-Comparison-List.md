@@ -1,0 +1,66 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 17 节，第 3 节短于第 2 节；"
+   ],
+   "color": [
+    "头淡黄，上颚褐，腹部白色；"
+   ],
+   "fontanelle": [
+    "囟孔开口朝前并略向下倾；"
+   ],
+   "head": [
+    "头卵形，稍扁；",
+    "头长（连上颚）2.69；",
+    "头长（不连上颚）1.66；"
+   ],
+   "labrum": [
+    "上唇舌状，末端为透明三角形，伸过上颚中部；"
+   ],
+   "mandibles": [
+    "上唇舌状，末端为透明三角形，伸过上颚中部；",
+    "上颚剑状，末端为内弯的刺状尖；",
+    "头长（连上颚）2.69；",
+    "头长（不连上颚）1.66；"
+   ],
+   "measurements": [
+    "量度（mm）：体长 6.00；"
+   ],
+   "pilosity": [
+    "头疏生毛，腹部背板密被细毛。"
+   ],
+   "pronotum": [
+    "前胸背板宽，前缘与后缘中部均凹入。",
+    "前胸背板宽 1.06。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 16 节，第 2 节与第 3 节等长；"
+   ],
+   "color": [
+    "头与腹部白色；"
+   ],
+   "pronotum": [
+    "前胸背板前缘中部微凹，后缘圆。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "模式产地：Dobo（阿鲁群岛 Arue 岛，荷属新几内亚），Kanehira 1913 年 5 月 6 日采。",
+  "原文注明有翅成虫未知。",
+  "与 Coptotermes curvignathus 近缘：本种兵蚁头更长、触角 17 节（后者 14—16 节）；",
+  "工蚁触角 16 节、第 2 节与第 3 节等长（后者 15 节、第 2 节远长于第 3 节）。"
+ ],
+ "genus": "coptotermes",
+ "latin": "Coptotermes dobonicus",
+ "source": {
+  "citation": "Oshima M. 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8: 553–585.",
+  "id": "S0570",
+  "locator": "条目（Notes-on-a-collection-of-termites-from-the-East-Indian-Archipelago）p. 554–555"
+ },
+ "status": "ok",
+ "zh": "多波乳白蚁"
+}

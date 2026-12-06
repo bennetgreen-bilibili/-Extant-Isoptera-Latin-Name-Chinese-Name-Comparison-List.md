@@ -1,0 +1,68 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "头前部（上颚上基与触角基前方）突出较弱，侧面轮廓较平而凹度小；",
+    "触角断缺，前 5 节的相对比例同 D. furcatidens；"
+   ],
+   "color": [
+    "描述以与同属两种的比较给出：体色与毛被近于 D. furcatidens；"
+   ],
+   "head": [
+    "头前部（上颚上基与触角基前方）突出较弱，侧面轮廓较平而凹度小；",
+    "头宽 2.11；"
+   ],
+   "labrum": [
+    "上唇宽 0.71；"
+   ],
+   "legs": [
+    "前足基节与胫节距、刺同 D. jurioni。",
+    "后足胫节长 1.65。"
+   ],
+   "mandibles": [
+    "上颚基部略粗、齿式相同，唯正模标本上颚端部折断；",
+    "左上颚长 1.47；"
+   ],
+   "measurements": [
+    "量度（正模兵蚁，毫米）：头长至上颚侧基 2.74；",
+    "头宽 2.11；"
+   ],
+   "pilosity": [
+    "描述以与同属两种的比较给出：体色与毛被近于 D. furcatidens；"
+   ],
+   "postmentum": [
+    "后颏最宽处与最狭处均较宽，缢缩明显，后区无横脊横沟；",
+    "后颏长 1.52；",
+    "后颏最大宽 0.89；",
+    "后颏最小宽 0.54；"
+   ],
+   "pronotum": [
+    "前胸背板近 D. furcatidens，前缘切凹略锐；",
+    "前胸背板长 0.79；",
+    "前胸背板宽 1.44；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 D. furcatidens（Sjöstedt）副模兵蚁直接对比：本种体色与毛被与之相近；",
+  "头上颚上基处与触角基前方的突出较弱，侧面轮廓较平、凹度较小；",
+  "头部前端的凹陷不似 D. jurioni 那样锐。",
+  "后颏（postmentum）最宽处与最狭处均宽于 D. furcatidens 与 D. jurioni；",
+  "后颏侧面轮廓中部凸度略小于 D. furcatidens，且后区无横脊或横沟；",
+  "后颏的缢缩明显较 D. jurioni 深。",
+  "上颚基部略粗于 D. furcatidens，齿式相似；",
+  "前胸背板近于 D. furcatidens，前缘切凹略较 D. jurioni 锐。",
+  "前足基节形状与毛被似 D. jurioni；",
+  "胫节距与刺似上述两种。"
+ ],
+ "genus": "duplidentitermes",
+ "latin": "Duplidentitermes latimentonis",
+ "source": {
+  "citation": "Emerson A. E. 1959. The African Termite Genera Firmitermes, Hoplognathotermes, Acutidentitermes, Duplidentitermes, and Heimitermes (Termitidae, Termitinae). American Museum Novitates No. 1947.",
+  "id": "S0034",
+  "locator": "pp. 33–34 / emerson-1959-african-genera"
+ },
+ "status": "ok",
+ "zh": "宽颏双齿白蚁"
+}

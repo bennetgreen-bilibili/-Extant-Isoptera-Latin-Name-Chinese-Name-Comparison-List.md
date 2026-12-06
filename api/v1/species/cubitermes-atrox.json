@@ -31,6 +31,68 @@
  },
  "isTypeSpecies": false,
  "latin": "Cubitermes atrox",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "较前一种小，黑色，各腹节边缘浅色（白色）；",
+     "翅平覆于背上，黑色；",
+     "各足均为浅土色。",
+     "拉丁原描述：近黑色，腹节边缘浅色，触角与足土色，翅烟色，前缘脉黑色，单眼位于下方，中央具一点状凹。",
+     "Fabricius 另行描述（Termes arda）：黑色，腹节端部浅色，足浅色。"
+    ],
+    "eyes": [
+     "Hagen 说明其本人未见本种有翅成虫，并据 Smeathman 原图指出其单眼大、距复眼远。"
+    ],
+    "wings": [
+     "翅平覆于背上，黑色；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角念珠状、土色，与头等长；"
+    ],
+    "color": [
+     "原文据 Smeathman 图与描述记为 puppa militans（兵蚁型若虫）：头极大、土色，前方隆起呈驼峰状，后方卵形、钝而延伸；",
+     "上颚前伸、分叉、黑色；",
+     "触角念珠状、土色，与头等长；",
+     "胸部小，腹部卵形，灰铅色；"
+    ],
+    "mandibles": [
+     "上颚前伸、分叉、黑色；"
+    ],
+    "measurements": [
+     "量度：体长（据原始图）8—13 毫米。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "原文记为 larva operaria（工蚁型幼虫）：头浅色，触角念珠状，无眼（盲），上颚短且具齿；"
+    ],
+    "color": [
+     "胸与腹卵形，灰铅色；",
+     "足浅色（据 Entom. syst. 作土色）。"
+    ],
+    "mandibles": [
+     "原文记为 larva operaria（工蚁型幼虫）：头浅色，触角念珠状，无眼（盲），上颚短且具齿；"
+    ],
+    "measurements": [
+     "量度：体长 5 毫米。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cubitermes",
+  "latin": "Cubitermes atrox",
+  "source": {
+   "citation": "Hagen H. A. 1858. Monographie der Termiten. Linnaea Entomologica 12: 1–342.",
+   "id": "S0609",
+   "locator": "pp. 214–215 / Monographie-der-Termiten"
+  },
+  "status": "ok",
+  "zh": "凶猛方白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cubitermes-atrox/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,69 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "A、B、C 三头）：头长 1.36（A）、1.35（B）、1.32（C）；",
+    "头宽 1.02（A）、1.04（B）；",
+    "最小头宽 0.96（A）、0.96（B）；"
+   ],
+   "mandibles": [
+    "上颚长 0.86（A）、0.90（B）、0.86（C）；",
+    "头—上颚指数 0.63（A）、0.67（B）、0.65（C）；"
+   ],
+   "measurements": [
+    "本种发表时因时间与篇幅所限，仅给出鉴别特征与兵蚁、工蚁的量度，未作完整形态描述。",
+    "兵蚁量度（毫米；",
+    "A、B、C 三头）：头长 1.36（A）、1.35（B）、1.32（C）；",
+    "头宽 1.02（A）、1.04（B）；",
+    "最小头宽 0.96（A）、0.96（B）；"
+   ],
+   "postmentum": [
+    "后颏长 0.68（A）、0.66（B）；",
+    "最大后颏宽 0.35（A）、0.33（B）；",
+    "最小后颏宽 0.34（A）、0.34（B）、0.34（C）；",
+    "后颏收缩指数 0.94（A）、1.03（B）、1.00（C）。"
+   ],
+   "pronotum": [
+    "前胸背板宽 0.66（A）、0.66（B）；"
+   ]
+  },
+  "worker": {
+   "head": [
+    "A、B、C 三头）：头长 0.83（A）、0.84（C）；",
+    "头宽 1.00（C）；"
+   ],
+   "measurements": [
+    "工蚁量度（毫米；",
+    "A、B、C 三头）：头长 0.83（A）、0.84（C）；",
+    "头宽 1.00（C）；"
+   ],
+   "pronotum": [
+    "前胸背板宽 0.60（A）、0.68（B）、0.68（C）。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫未见记述。",
+  "兵蚁属 wheeleri 种组，大型，头宽 1 毫米以上；",
+  "头近方形，头收缩指数约 0.95；",
+  "头相对高度比 A. wheeleri 低得多；",
+  "额不陡斜，面积较小，毛也较少；",
+  "上颚自齿的高度处开始内折，随即骤然强烈内弯；",
+  "凹口深但短而呈角状；",
+  "左基部突起内面平直；",
+  "齿不突出，锐利，指向基部；",
+  "后颏几乎不收窄。",
+  "腹部在活体上长而细（保存时收缩很强），腹内物质暗，污灰至黑色；",
+  "头圆形，黄色；"
+ ],
+ "genus": "amitermes",
+ "latin": "Amitermes coachellae",
+ "source": {
+  "citation": "Light, S. F. 1930. The California species of the genus Amitermes Silvestri (Isoptera). University of California Publications in Entomology 5 (9): 173-214. https://archive.org/details/in.ernet.dli.2015.25454",
+  "id": "S0716",
+  "locator": "pp. 200—202, 'Amitermes coachellae new species'"
+ },
+ "status": "ok",
+ "zh": "科切拉弓白蚁"
+}

@@ -52,6 +52,72 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes pilosus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角褐色，13—14 节，各节向端部渐长渐宽，被长毛；"
+    ],
+    "color": [
+     "象鼻较浅（红褐），梨形，侧面观近直，鼻基部隆起、隆起之后凹陷；",
+     "触角褐色，13—14 节，各节向端部渐长渐宽，被长毛；",
+     "前胸背板栗褐、鞍形；",
+     "足褐色、细长，被长毛。",
+     "腹节背板深栗褐，每节背板基部一列长毛并密被较短毛；"
+    ],
+    "head": [
+     "两列长毛，一列位于鼻基部，一列位于头顶。"
+    ],
+    "legs": [
+     "后足胫节长 1.35 mm；"
+    ],
+    "mandibles": [
+     "上颚端部尖锐。"
+    ],
+    "measurements": [
+     "量度：兵蚁全长 3.80—4.00 mm；",
+     "头连鼻长 1.55—1.65 mm；",
+     "头长（去鼻，至前缘）1.00—1.05 mm；",
+     "鼻长 0.60 mm；",
+     "前胸背板长 0.20—0.25 mm；",
+     "头宽 0.95—1.05 mm；",
+     "前胸背板宽 0.60 mm。"
+    ],
+    "pronotum": [
+     "前胸背板栗褐、鞍形；",
+     "前胸背板长 0.20—0.25 mm；",
+     "前胸背板宽 0.60 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14—15 节；"
+    ],
+    "fontanelle": [
+     "头深色、漆黑，具一条连接囟与头盖缝的透明中纵线，被长毛与密短毛；"
+    ],
+    "head": [
+     "头深色、漆黑，具一条连接囟与头盖缝的透明中纵线，被长毛与密短毛；"
+    ],
+    "measurements": [
+     "量度：工蚁全长 4.70—5.02 mm（平均 4.70 mm）；",
+     "头长 1.40—1.65 mm；",
+     "头宽 1.25—1.85 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes pilosus",
+  "source": {
+   "citation": "Snyder T. E. Termites from the Amazon Basin. American Museum Novitates (BHL part 5756), N. (N.) pilosus 新种描述.",
+   "id": "S0604",
+   "locator": "pp. 80—81"
+  },
+  "status": "ok",
+  "zh": "多毛象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-pilosus/",
  "rank": "species",
  "subspecies": [],

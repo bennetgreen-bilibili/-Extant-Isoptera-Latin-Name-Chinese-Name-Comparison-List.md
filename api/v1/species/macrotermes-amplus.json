@@ -31,6 +31,37 @@
  },
  "isTypeSpecies": false,
  "latin": "Macrotermes amplus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角长 7 mm，向后弯折时仅略微超过后颈，或恰好达后颈；"
+    ],
+    "color": [
+     "大型兵蚁：头与上颚黑色，头下侧浅褐色；",
+     "腹部背面深褐色，腹面浅黄褐色。"
+    ],
+    "legs": [
+     "量度：全长 16、头连上颚 9、后足胫节 5 mm。"
+    ],
+    "measurements": [
+     "触角长 7 mm，向后弯折时仅略微超过后颈，或恰好达后颈；",
+     "量度：全长 16、头连上颚 9、后足胫节 5 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "macrotermes",
+  "latin": "Macrotermes amplus",
+  "source": {
+   "citation": "Sjöstedt Y. 1899. Neue afrikanische Termiten. Entomologische Nachrichten 25(3): 34–39.",
+   "id": "S0527",
+   "locator": "p. 35"
+  },
+  "status": "ok",
+  "zh": "体大大白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-amplus/",
  "rank": "species",
  "subspecies": [],

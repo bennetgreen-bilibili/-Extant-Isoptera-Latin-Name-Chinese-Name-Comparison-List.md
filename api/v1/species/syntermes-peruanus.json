@@ -31,6 +31,60 @@
  },
  "isTypeSpecies": false,
  "latin": "Syntermes peruanus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 20 节。"
+    ],
+    "eyes": [
+     "复眼中等大，大于头宽的 1/4；"
+    ],
+    "fontanelle": [
+     "囟略呈三角形并延长。"
+    ],
+    "head": [
+     "复眼中等大，大于头宽的 1/4；",
+     "头壳有许多长毛（副模有翅成虫的毛多已脱落）；"
+    ],
+    "pronotum": [
+     "前胸背板前角中等成角。",
+     "前胸背板外缘与表面多毛；"
+    ],
+    "wings": [
+     "头壳有许多长毛（副模有翅成虫的毛多已脱落）；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角节数见原文。"
+    ],
+    "head": [
+     "头壳短，头长与头宽近等；",
+     "头后缘圆或弱三叶状。"
+    ],
+    "labrum": [
+     "上唇短，长与宽近等；"
+    ]
+   },
+   "worker": {}
+  },
+  "diagnosis": [
+   "因可用材料极为有限，原文认为难以给出可靠的鉴别；",
+   "有翅成虫似 S. wheeleri 但更小；",
+   "兵蚁与 S. bolivianus 相比体型更大、缘齿按比例更大。"
+  ],
+  "genus": "syntermes",
+  "latin": "Syntermes peruanus",
+  "source": {
+   "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+   "id": "S0163",
+   "locator": "p. 496-497"
+  },
+  "status": "ok",
+  "zh": "秘鲁聚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-peruanus/",
  "rank": "species",
  "subspecies": [],

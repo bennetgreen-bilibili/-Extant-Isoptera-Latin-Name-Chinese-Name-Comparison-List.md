@@ -31,6 +31,63 @@
  },
  "isTypeSpecies": false,
  "latin": "Adaiphrotermes scapheutes",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "仅知蜂后，体色可能已褪；",
+     "头壳黄褐色，单眼上方褐色；",
+     "囟点几乎消失，极小，椭圆形，平坦，褐色；",
+     "中斑大于囟点，为单眼直径的三分之一，平坦，黄褐色；",
+     "后唇基淡黄褐色，上唇黄色；",
+     "额面斑为不明显的新月形，平坦，淡黄褐色；",
+     "前胸背板及中、后胸背板淡黄褐色，中胸缝缺，后胸缝存在；",
+     "足、股节与胫节黄色，跗节黄白色。",
+     "腹部背板淡黄褐色，背侧气门较深，黄褐色；",
+     "腹板两侧黄色、中部较淡，腹侧气门淡黄褐色，尾须黄白色。"
+    ],
+    "eyes": [
+     "单眼中等大小，与复眼间距为其自身最小直径的三分之二；"
+    ],
+    "fontanelle": [
+     "囟点几乎消失，极小，椭圆形，平坦，褐色；"
+    ],
+    "head": [
+     "头壳后缘均匀圆；",
+     "头壳毛被不均匀，不形成毡状，黄色。"
+    ],
+    "legs": [
+     "足、股节与胫节黄色，跗节黄白色。"
+    ],
+    "pilosity": [
+     "头壳毛被不均匀，不形成毡状，黄色。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头壳淡黄色，毛被细、短、相当多，黄色。"
+    ],
+    "legs": [
+     "前胫节强烈膨大，T1/Tw 3.08。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本种的分布可能与 A. choanensis 重叠，有翅成虫以后唇基后缘呈波状、囟点不明显与之区别；",
+   "工蚁上颚不同，前胫节膨大更强。",
+   "与 A. cuniculator 的比较写在该种的讨论中。"
+  ],
+  "genus": "adaiphrotermes",
+  "latin": "Adaiphrotermes scapheutes",
+  "source": {
+   "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0005",
+   "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+  },
+  "status": "ok",
+  "zh": "中凹和白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/adaiphrotermes-scapheutes/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,83 @@
  },
  "isTypeSpecies": false,
  "latin": "Lacessititermes albipes",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节略大于第 2 节；"
+    ],
+    "color": [
+     "深栗色，足暗黑褐色，跗节与触角端部几节色淡。",
+     "翅长 14 mm，暗褐色；"
+    ],
+    "eyes": [
+     "单眼与复眼相距半个直径；"
+    ],
+    "legs": [
+     "后足伸达腹端；"
+    ],
+    "measurements": [
+     "雄性体长 8.5 mm；",
+     "蚁后腹部体长 14 mm，背板强烈拱起，次生几丁质化少，侧表皮具微细色素点与毛。"
+    ],
+    "pronotum": [
+     "前胸背板长约为宽之半，前缘平直，前角钝圆，后侧缘近直；"
+    ],
+    "wings": [
+     "前翅芽略大于后翅芽。",
+     "中脉远较近于亚中脉，末端极细，发出二至三分支并达翅端；",
+     "亚中脉具 9 条分支，止于距翅端五分之一处。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 3 节长于第 2 节，第 7 节最长、长约当宽的三倍。"
+    ],
+    "color": [
+     "背面黑色，腹面暗黑褐色，触角端部若干节、胫节与跗节白色。"
+    ],
+    "head": [
+     "喙较大，其前表面与头前表面成明显折角；"
+    ],
+    "legs": [
+     "后足腿节超出腹端；"
+    ],
+    "mandibles": [
+     "退化上颚清晰可见；"
+    ],
+    "measurements": [
+     "体长 4 mm；",
+     "头宽 0.8 mm。"
+    ],
+    "postmentum": [
+     "后颏几与宽等长。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶短、隆起甚微；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "体长 5 mm，暗黑褐色，头近栗色；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "lacessititermes",
+  "latin": "Lacessititermes albipes",
+  "source": {
+   "citation": "Haviland, G. D.; 1898. Observations on termites; with descriptions of new species. Journal of the Linnean Society of London (Zoology) 26: 358-442. https://archive.org/details/zoological-journal-of-the-linnean-society_1898_26",
+   "id": "S0546",
+   "locator": "p. 435—436"
+  },
+  "status": "ok",
+  "zh": "白足怒白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/lacessititermes-albipes/",
  "rank": "species",
  "subspecies": [],

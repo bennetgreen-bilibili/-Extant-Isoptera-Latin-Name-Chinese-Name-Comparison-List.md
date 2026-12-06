@@ -1,0 +1,45 @@
+{
+ "basis": "species",
+ "castes": {
+  "worker": {
+   "antennae": [
+    "触角 13 节（第 1 节 > 第 2 节，第 3 节短于其余各节）。"
+   ],
+   "color": [
+    "外部形态：头壳淡黄色，散布稀疏短毛；",
+    "囟门显著、卵形、白色；",
+    "胸部淡黄色，前、中、后胸背板边缘各具一列长毛；"
+   ],
+   "fontanelle": [
+    "囟门显著、卵形、白色；"
+   ],
+   "head": [
+    "上唇凸，被毛较头壳更粗；"
+   ],
+   "labrum": [
+    "上唇凸，被毛较头壳更粗；"
+   ],
+   "legs": [
+    "胫节与腿节细长、宽度均一；"
+   ],
+   "measurements": [
+    "量度（工蚁，mm，n=30，均值在括号内）：头宽 0.68–0.90（0.80）、头长 0.75–0.85（0.83）、后胫长 0.73–0.85（0.78）、前胸背板宽 0.43–0.48（0.46）、前胫宽/长比 0.24–0.36（0.30）。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "无兵蚁（soldierless）。",
+  "工蚁后肠第一肛节（P1）极长，在腹部末端盘绕成螺旋，沿体轴完成一整圈后于右侧连入第三肛节（P3）（腹面观）；",
+  "肠瓣座不分叶、漏斗状；",
+  "肠瓣无刺，但六枚对称瓣近端中央区各具朝向 P1 的棘——这一「棘朝向 P1」的特征使之区别于同样无刺肠瓣的 Mangolditermes 与 Tucupitermes。"
+ ],
+ "genus": "spiralitermes",
+ "latin": "Spiralitermes jurupari",
+ "source": {
+  "citation": "Almeida-Azevedo R.; Rocha M.; de Morais J. W.; de Azevedo R. A. 2026. Spiralitermes jurupari, a New Genus and Species of Soldierless Termites (Blattodea: Termitidae) From the Amazon Rainforest. Austral Entomology 65: e70084.",
+  "id": "S0117",
+  "locator": "pp. 3–5"
+ },
+ "status": "ok",
+ "zh": "尤鲁帕里螺旋白蚁"
+}

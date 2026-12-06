@@ -1,0 +1,55 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "eyes": [
+    "复眼半球形、侧观椭圆，接近但不触头下缘与单眼；"
+   ],
+   "fontanelle": [
+    "囟不明显，呈头背面的小裂缝；"
+   ],
+   "head": [
+    "囟不明显，呈头背面的小裂缝；"
+   ],
+   "legs": [
+    "胫节距式 3:2:2。"
+   ],
+   "pronotum": [
+    "前胸背板近梯形，前侧角圆；"
+   ]
+  },
+  "soldier": {
+   "labrum": [
+    "上唇近长方形；"
+   ],
+   "legs": [
+    "胫节距式 3:2:2。"
+   ],
+   "mandibles": [
+    "上颚延长，近端 1/3 处肘弯；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14–15 节；"
+   ],
+   "mandibles": [
+    "上颚端齿远较缘齿发达，缘齿端部可辨。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁上颚延长，近端 1/3 处肘弯，远端 2/3 内缘为锯齿刃并具基部突齿，磨板与磨突在基部可见；",
+  "头囊背面观近长方形，具特征性额突，额腺开口位于头突末端、朝前。",
+  "有翅成虫复眼半球形、囟为小裂缝。"
+ ],
+ "genus": "genuotermes",
+ "latin": "Genuotermes spinifer",
+ "source": {
+  "citation": "Rocha M. M. 2013. Redescription of the enigmatic genus Genuotermes Emerson (Isoptera, Termitidae, Termitinae). ZooKeys 340: 107-117. doi 10.3897/zookeys.340.6131",
+  "id": "S0079",
+  "locator": "Description › Soldier（p. 109）；Description › Worker（p. 109）；Description › Digestive tube（p. 109）"
+ },
+ "status": "ok",
+ "zh": "具脊膝白蚁"
+}

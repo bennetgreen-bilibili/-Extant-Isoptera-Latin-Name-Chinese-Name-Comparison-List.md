@@ -31,6 +31,44 @@
  },
  "isTypeSpecies": true,
  "latin": "Ahamitermes nidicola",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "体白色，头与胸部各节淡黄色，上颚红褐色。",
+     "后唇基基部很短，黄色，端部白色；",
+     "触角淡黄色，基节极粗，第2节长与宽均约为基节之半，第3节极短、仅约为第2节之半长，第4节与第2节等长，第5节明显宽于第4节而长约相等，第5节以后逐渐变长，仅端部各节长可达宽的两倍，细长，端部圆；",
+     "腹部白色，两侧圆。"
+    ],
+    "labrum": [
+     "上唇大而宽，两侧渐狭，端部圆，具毛；"
+    ],
+    "legs": [
+     "足较短，股节颇粗，跗节细长；"
+    ],
+    "mandibles": [
+     "上颚极短而粗壮，基部宽阔，弯曲，几无任何齿，仅左颚内缘有两枚极微小、几乎不可见的齿；"
+    ],
+    "measurements": [
+     "体连上颚长 4.4 mm，头连上颚长 1.56 mm，头宽 0.87 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽，前缘仅微隆脊，两侧圆，向基部渐狭；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "ahamitermes",
+  "latin": "Ahamitermes nidicola",
+  "source": {
+   "citation": "Mjöberg, E. 1920. Arkiv for zoologi. Band 12 (1920). https://archive.org/details/arkivfrzoologi12kung",
+   "id": "S0113",
+   "locator": "条目（Arkiv-for-zoologi.-Band-12-(1920)）"
+  },
+  "status": "ok",
+  "zh": "栖巢无钩白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ahamitermes-nidicola/",
  "rank": "species",
  "subspecies": [],

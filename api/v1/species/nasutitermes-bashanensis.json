@@ -31,6 +31,34 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes bashanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头部与触角均呈褐色，象鼻以及前胸背板前缘的颜色也较深，腹部各节色泽浅淡。",
+     "体形与大型兵蚁相似，只是色泽稍浅；"
+    ],
+    "mandibles": [
+     "上颚短小，齿突不明显。"
+    ],
+    "pronotum": [
+     "前胸背板的前缘中央几乎不见凹陷，后缘中央则微凹入；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书置于奇象白蚁属 Mironasutitermes，现归入象白蚁属 Nasutitermes。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes bashanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 451 号条目）"
+  },
+  "status": "ok",
+  "zh": "巴山象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-bashanensis/",
  "rank": "species",
  "subspecies": [],

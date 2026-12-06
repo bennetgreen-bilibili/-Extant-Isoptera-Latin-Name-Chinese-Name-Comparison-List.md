@@ -31,6 +31,59 @@
  },
  "isTypeSpecies": false,
  "latin": "Drepanotermes clarki",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "wings": [
+     "原文记「Not known」，本种有翅成虫未见记载。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头暗红木色，前胸背板与触角略浅；",
+     "触角 17 节；"
+    ],
+    "color": [
+     "体色与总体外观与 H. rubriceps var. opacus 很相似，但以颚齿锐尖、具倒刺状齿而易区别。"
+    ],
+    "head": [
+     "头长（至额唇基缝）1.50；",
+     "头长（至上唇端）1.96；",
+     "头宽 1.55—1.61；"
+    ],
+    "labrum": [
+     "上唇相对小，相当尖。",
+     "头长（至上唇端）1.96；"
+    ],
+    "mandibles": [
+     "体色与总体外观与 H. rubriceps var. opacus 很相似，但以颚齿锐尖、具倒刺状齿而易区别。",
+     "头连上颚长（上颚于齿处交叉）2.77；"
+    ],
+    "measurements": [
+     "量度（mm）：体长 6.00；",
+     "头长（至额唇基缝）1.50；",
+     "头宽 1.55—1.61；"
+    ],
+    "pronotum": [
+     "头暗红木色，前胸背板与触角略浅；",
+     "足与腹部背板比前胸背板浅。",
+     "前胸背板长 0.44—0.47；",
+     "前胸背板宽 0.92—0.96。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "drepanotermes",
+  "latin": "Drepanotermes clarki",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Hamitermes (Drepanotermes) clarki Hill（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "克拉克镰白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-clarki/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,83 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes mexicanus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头壳在触角窝后方略收缩，最宽处在后 1/3。",
+     "触角 13 节（1>2<3>4）。"
+    ],
+    "head": [
+     "头壳与前胸背板浅橙褐色，鼻较深。",
+     "背观头壳（不含鼻）轮廓近梯形；",
+     "鼻长约等于头壳其余部分的 2/3；",
+     "头壳在触角窝后方略收缩，最宽处在后 1/3。",
+     "侧观头顶在中点附近略有凹陷，鼻基处另有第二个浅凹；",
+     "头顶平面与头壳腹缘平行。",
+     "侧观鼻狭锥形，与头顶平面成约 5° 角上翘。",
+     "头宽 0.80—0.92；"
+    ],
+    "legs": [
+     "后足胫节长于头宽。",
+     "后足胫节长 0.89—0.96（均值 0.92）。"
+    ],
+    "measurements": [
+     "前胸背板散生显微毛（0.03 mm）；",
+     "各腹背板具 3—4 根长毛（0.1 mm）与数十根显微毛（0.03 mm）。",
+     "量度（mm）：头长（至鼻端）1.34—1.52（均值 1.43）；",
+     "头宽 0.80—0.92；"
+    ],
+    "pronotum": [
+     "头壳与前胸背板浅橙褐色，鼻较深。",
+     "前胸背板散生显微毛（0.03 mm）；",
+     "前胸背板宽 0.42—0.46（均值 0.45）；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "体、触角与足透明。",
+     "触角 12 节。"
+    ],
+    "color": [
+     "头壳淡黄色，两侧背方各有一略深的黄橙色斑；",
+     "前胸背板淡黄色；"
+    ],
+    "head": [
+     "头壳散生短毛与中等长的毛。",
+     "头宽 0.88—1.06；"
+    ],
+    "legs": [
+     "后足胫节长 0.72—0.94。"
+    ],
+    "mandibles": [
+     "上颚磨板具约 8 条脊，磨板有明显背凹口；"
+    ],
+    "measurements": [
+     "量度（mm）：头长（至后唇基端）0.80—1.06（均值 0.93）；",
+     "头宽 0.88—1.06；"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.40—0.55；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 P. mesoamericanus 相比：兵蚁鼻略上翘，头最宽处在后 1/3，头顶无散生的长毛；",
+   "工蚁 P1 较短且位置更靠背侧，肠瓣刺较细而更弯，头顶毛较短；",
+   "两个品级的后足胫节均较 P. mesoamericanus 为长。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes mexicanus",
+  "source": {
+   "citation": "Scheffrahn R. H. 2016. Parvitermes (Isoptera, Termitidae, Nasutitermitinae) in Central America: Two new termite species and reassignment of Nasutitermes mexicanus. https://doi.org/10.3897/zookeys.617.10040",
+   "id": "S0106",
+   "locator": "条目（Parvitermes-(Isoptera,-Termitidae,-Nasutitermitinae)-in-Central-America-Two-new-）"
+  },
+  "status": "ok",
+  "zh": "墨西哥象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mexicanus/",
  "rank": "species",
  "subspecies": [],

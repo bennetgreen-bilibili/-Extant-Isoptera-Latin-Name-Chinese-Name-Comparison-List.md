@@ -27,6 +27,91 @@
  },
  "isTypeSpecies": false,
  "latin": "Stolotermes victoriensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "（后足见 Fig. 6，触角基部节见 Fig. 7。"
+    ],
+    "color": [
+     "体色淡栗，前唇基膜质；",
+     "腹部颜色较浅，背中线有褐色斑纹。"
+    ],
+    "legs": [
+     "（后足见 Fig. 6，触角基部节见 Fig. 7。"
+    ]
+   },
+   "nymph": {
+    "antennae": [
+     "可区分数个发育阶段：(1) 幼虫，长 3.05，触角 11 节，第 2、3 节愈合，无复眼与翅芽；",
+     "(2) 幼虫，长 5.00—5.50，触角 12 节，第 2、3 节愈合，复眼刚可见、微具色素，无翅芽；",
+     "(4) 若虫，长 6.50，触角 15 节，第 3、4 节愈合，复眼黑色，翅芽明显可见、刚毛状。"
+    ],
+    "color": [
+     "(3) 若虫，长 6.00，触角 13 节，第 3、4、5 节紧密愈合，复眼很不明显、色素比 (2) 略多，翅芽很小、乳白色；"
+    ],
+    "wings": [
+     "可区分数个发育阶段：(1) 幼虫，长 3.05，触角 11 节，第 2、3 节愈合，无复眼与翅芽；",
+     "(2) 幼虫，长 5.00—5.50，触角 12 节，第 2、3 节愈合，复眼刚可见、微具色素，无翅芽；",
+     "(4) 若虫，长 6.50，触角 15 节，第 3、4 节愈合，复眼黑色，翅芽明显可见、刚毛状。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "复眼小而不明显，位于触角窝旁。",
+     "触角（Fig. 11）折断，多于 14 节，第 3 节最短，有时第 3、4 节近等长，第 5—10 节依次变长而细。"
+    ],
+    "color": [
+     "Y 形缝明显，具少数红色刚毛。"
+    ],
+    "eyes": [
+     "复眼小而不明显，位于触角窝旁。"
+    ],
+    "head": [
+     "后颏（Fig. 10）极长，中部窄，约为头宽的十分之一。"
+    ],
+    "labrum": [
+     "上唇大，长大于宽，端部平截。"
+    ],
+    "legs": [
+     "胫节刺 3:3:2。"
+    ],
+    "mandibles": [
+     "上颚极长，左上颚具两枚宽齿与一枚窄齿，右上颚具两枚宽齿。"
+    ],
+    "measurements": [
+     "量度：头长（自基部至上唇端）2.444、2.670、2.773；",
+     "头长（自基部至上颚端）3.290、3.290、3.570 mm。"
+    ],
+    "pilosity": [
+     "Y 形缝明显，具少数红色刚毛。"
+    ],
+    "postmentum": [
+     "后颏（Fig. 10）极长，中部窄，约为头宽的十分之一。"
+    ],
+    "pronotum": [
+     "前胸背板与有翅成虫相同，但具稀少、中等粗的红色刚毛。"
+    ],
+    "wings": [
+     "前胸背板与有翅成虫相同，但具稀少、中等粗的红色刚毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "显然与 Stolotermes brunneicornis 近缘，区别在于头无明显的中缝、两眼之间无中央的假单眼状斑点，触角也明显不同；",
+   "连翅体长上，Hagen 所记的 St. brunneicornis 比本种长 2 mm。"
+  ],
+  "genus": "stolotermes",
+  "latin": "Stolotermes victoriensis",
+  "source": {
+   "citation": "Hill, G. F. New and rare Australian termites, with notes on their biology.（素材包页眉；页 436—437；素材包未含卷期与出版年，来源串 16031265_bhlpart14032.pdf 未给出年份，故不填）",
+   "id": "S0694",
+   "locator": "pp. 436—437（Figs. 6—11）"
+  },
+  "status": "ok",
+  "zh": "维多利亚胄白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stolotermes-victoriensis/",
  "rank": "species",
  "subspecies": [],

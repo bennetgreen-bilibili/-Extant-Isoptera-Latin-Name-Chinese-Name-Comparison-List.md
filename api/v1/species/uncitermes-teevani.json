@@ -82,6 +82,42 @@
  },
  "isTypeSpecies": true,
  "latin": "Uncitermes teevani",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "labrum": [
+     "上唇圆，前缘透明而无明显的尖；"
+    ],
+    "postmentum": [
+     "后颏近长方形。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节。"
+    ],
+    "fontanelle": [
+     "囟椭圆、不明显；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁上颚钩状，前、中、后胸背板边缘无一行短粗刺，前足基节无龙骨状突起与粗刚毛，可据此与 Armitermes 区分。"
+  ],
+  "genus": "uncitermes",
+  "latin": "Uncitermes teevani",
+  "source": {
+   "citation": "Rocha, M. M.; Cancello, E. M.; Carrijo, T. F. 2012. Neotropical termites: revision of Armitermes Wasmann (Isoptera, Termitidae, Syntermitinae) and phylogeny of the Syntermitinae. Systematic Entomology 37(4): 793–827. DOI: 10.1111/j.1365-3113.2012.00645.x",
+   "id": "S0072",
+   "locator": "p. 821，「Soldier」段；p. 821，「Worker」段；p. 822，「Comparisons」段"
+  },
+  "status": "ok",
+  "zh": "蒂范弯钩白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/uncitermes-teevani/",
  "rank": "species",
  "subspecies": [],

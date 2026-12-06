@@ -27,6 +27,29 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes havilandi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "eyes": [
+     "单眼与触角窝之间的距离，比单眼自身的直径稍大，二者相比略见宽余。",
+     "复眼位置偏上，其下缘与头壳下缘之间留有明显间隔，这段距离约为复眼直径的一半。"
+    ],
+    "wings": [
+     "有翅成虫仅少数特征见于记载。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes havilandi",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 7 号条目）"
+  },
+  "status": "ok",
+  "zh": "叶额堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-havilandi/",
  "rank": "species",
  "subspecies": [],

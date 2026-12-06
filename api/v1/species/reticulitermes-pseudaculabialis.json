@@ -27,6 +27,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes pseudaculabialis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十七至十八节。"
+    ],
+    "color": [
+     "头壳黑褐，前胸背板亦黑褐，上唇、后唇基与触角淡黑褐，胫节及跗节棕黄。"
+    ],
+    "eyes": [
+     "头壳长圆形，复眼较小，其最大直径稍大于复眼至头下缘的间距。",
+     "单眼近圆形，直径略大于单眼与复眼之间的间距。"
+    ],
+    "head": [
+     "头顶缓缓拱起，后唇基突起，位置低于头顶而高于单眼。"
+    ],
+    "pronotum": [
+     "前胸背板前缘平直，前缘中央的凹刻不及后缘中央宽而深。"
+    ],
+    "wings": [
+     "翅狭长，肘脉具九至十一分支。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角十七至十八节。"
+    ],
+    "head": [
+     "头部淡黄褐，上颚紫褐，头壳毛被较稀。",
+     "头壳长方形，头阔指数零点六零，两侧近平行，后缘中段平直，后侧角宽圆。",
+     "上颚短壮，颚端弯曲颇甚，颚基峰可见，长度为零点五零头壳长、零点八零至零点八四头宽。"
+    ],
+    "labrum": [
+     "上唇矛状，末端作三角形，端毛与亚端毛存在，侧端毛细而短。"
+    ],
+    "postmentum": [
+     "后颏最宽处在前段五分之一，前侧缘似梯形而后扩，中段稍凹，腰区狭长、两侧近平行，腰缩指数零点三九至零点四一。"
+    ],
+    "pronotum": [
+     "前胸背板略呈梯形，宽约及长的一点五六倍，前缘为宽V形浅凹，后缘中央稍凹，中区毛二十余根。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名字母残缺，作 Reticuliter mes，实即散白蚁属 Reticulitermes，与本站现用属名相同。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes pseudaculabialis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 144 号条目）"
+  },
+  "status": "ok",
+  "zh": "拟尖唇散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-pseudaculabialis/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,78 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "头壳暗褐，后唇基与头同色。",
+    "腹部均匀被淡色短毛。"
+   ],
+   "eyes": [
+    "单眼大、卵形，几与复眼相接；"
+   ],
+   "head": [
+    "头宽（连复眼）大于头长（至后唇基后缘）；",
+    "前胸背板宽等于头宽（连复眼）；"
+   ],
+   "mandibles": [
+    "上颚同工蚁。"
+   ],
+   "measurements": [
+    "头宽（连复眼）大于头长（至后唇基后缘）；"
+   ],
+   "pronotum": [
+    "前胸背板宽等于头宽（连复眼）；"
+   ],
+   "wings": [
+    "翅密布微小星状乳突，并具多数短毛。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角基后方具弱缢；",
+    "触角 14 节，第 3 节仅略长于第 2 节；"
+   ],
+   "color": [
+    "各上颚磨区远端具一块淡色透明几丁质斑。"
+   ],
+   "mandibles": [
+    "上颚退化，各具一片短的、无齿的 blade 残迹；",
+    "各上颚磨区远端具一块淡色透明几丁质斑。"
+   ],
+   "pronotum": [
+    "前胸背板鞍状。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节，第 3 节与第 2 节等长。"
+   ],
+   "color": [
+    "囟板三角形、白色、几位于中央。"
+   ],
+   "fontanelle": [
+    "囟板三角形、白色、几位于中央。"
+   ],
+   "head": [
+    "头宽卵形，颅缝显著。"
+   ],
+   "mandibles": [
+    "左上颚具 1 端齿与 2 缘齿，端齿与第 1 缘齿等长、不短于之，左颚指数 0.35，端齿与第 1 缘齿间角约 45°；",
+    "右上颚亦具 1 端齿与 2 缘齿，端齿与第 1 缘齿等长；",
+    "磨区大，与上颚其余部分等长（指数 1.0），强锯齿状。"
+   ],
+   "measurements": [
+    "头宽卵形，颅缝显著。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "grallatotermes",
+ "latin": "Grallatotermes africanus",
+ "source": {
+  "citation": "Journal of the Bombay Natural History Society 63(1), 1966（journalofbombay631966bomb）",
+  "id": "S0744",
+  "locator": "pp. 130–131（Description：Imago / Soldier / Worker）"
+ },
+ "status": "ok",
+ "zh": "非洲高跷白蚁"
+}

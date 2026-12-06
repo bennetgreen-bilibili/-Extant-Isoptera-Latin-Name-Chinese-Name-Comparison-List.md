@@ -31,6 +31,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes fontanellus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十七节，第三节最小，第四节稍大于第三节，第五节略小于第四节，末节呈长卵形。"
+    ],
+    "color": [
+     "头棕黄，上颚上半深褐、基部色较浅，上唇浅棕，触角略淡于头，胸、腹与足黄色。"
+    ],
+    "head": [
+     "头部毛被稀疏，有少许长毛；",
+     "头宽卵形，两侧缘几乎平行，后部稍宽，后缘宽弧形。"
+    ],
+    "labrum": [
+     "上唇舌状，前部稍窄，端部钝圆。"
+    ],
+    "mandibles": [
+     "上颚粗壮，左上颚端部内弯，其齿位于端部三分之一处，齿尖朝向内前方；",
+     "右上颚在端部三分之一偏后处有一枚小齿，近基部约四分之一处另有一枚明显小齿。"
+    ],
+    "measurements": [
+     "头宽卵形，两侧缘几乎平行，后部稍宽，后缘宽弧形。"
+    ],
+    "pilosity": [
+     "头部毛被稀疏，有少许长毛；"
+    ],
+    "postmentum": [
+     "后颏前缘有数枚对称的长毛或短毛；",
+     "后颏近长方形，长约为宽的一点五倍，最宽处近后端。"
+    ],
+    "pronotum": [
+     "前胸背板有稀疏短毛，腹部背板毛长而密。",
+     "前胸背板马鞍形，前、后缘中央均有明显凹刻。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes fontanellus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 262 号条目）"
+  },
+  "status": "ok",
+  "zh": "小囟土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-fontanellus/",
  "rank": "species",
  "subspecies": [],

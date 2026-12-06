@@ -1,0 +1,26 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "fontanelle": [
+    "囟横宽，囟腺大；"
+   ],
+   "pilosity": [
+    "头被毛稀疏，额面缓倾。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "以“囟横宽、囟腺大”与囟小而圆的 Pericapritermes、Oriencapritermes、Syncapritermes 分开（第 11 对）；",
+  "头被毛稀疏、额面缓倾（上位特征）。"
+ ],
+ "genus": "krishnacapritermes",
+ "latin": "Krishnacapritermes manikandan",
+ "source": {
+  "citation": "Amina P. P.; Poovoli A.; Rajmohana K.; Dinesh K. P.; Asha G. 2022. Integrative taxonomic studies on Rinacapritermes Amina & Rajmohana, n. gen. (Blattodea: Isoptera: Termitidae) with two new species from India. Zoosystema 44 (3): 109-124. https://doi.org/10.5252/zoosystema2022v44a3",
+  "id": "S0029",
+  "locator": "Key to the soldiers of genera under Pericapritermes-group found in the Oriental region, couplet 11 (Krishnacapritermes 分支)；Key to the soldiers of genera under Pericapritermes-group found in the Oriental region, couplet 9（本属落在该分支）"
+ },
+ "status": "ok",
+ "zh": "马尼坎丹克里希纳扭白蚁"
+}

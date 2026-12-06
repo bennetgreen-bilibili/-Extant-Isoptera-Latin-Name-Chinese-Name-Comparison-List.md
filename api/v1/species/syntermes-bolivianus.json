@@ -31,6 +31,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Syntermes bolivianus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 19 节。"
+    ],
+    "head": [
+     "头长与头宽近等，两侧近乎平行而微凸，后缘近圆。"
+    ],
+    "labrum": [
+     "上唇短，长与宽近等，侧角约成直角，中叶短。"
+    ],
+    "mandibles": [
+     "上颚弯曲、中等延长，端部微钩；",
+     "左上颚第一缘齿位于中部，小，不甚超出端部切缘；",
+     "右上颚第一缘齿小而明显，其前缘与端部切缘的夹角为钝角；",
+     "左上颚端部切缘明显呈 S 形，在 M1 之前形成一缺口；",
+     "右上颚端部切缘均匀弯曲。"
+    ],
+    "measurements": [
+     "头长与头宽近等，两侧近乎平行而微凸，后缘近圆。"
+    ],
+    "postmentum": [
+     "后颏不收缩，后部两侧近乎平行。"
+    ],
+    "pronotum": [
+     "前胸背板前缘微凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 20 节；"
+    ],
+    "fontanelle": [
+     "大型工蚁：囟圆，中等大，凸；"
+    ],
+    "mandibles": [
+     "上颚与 S. wheeleri 相似，臼齿区宽。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "以体型相对小、额管甚短、两上颚缘齿均弱、胸背刺中等发达为特征；",
+   "最相似的兵蚁是 S. peruanus，后者体型更大，左上颚缘齿更大。"
+  ],
+  "genus": "syntermes",
+  "latin": "Syntermes bolivianus",
+  "source": {
+   "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+   "id": "S0163",
+   "locator": "p. 472-473"
+  },
+  "status": "ok",
+  "zh": "玻利维亚聚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-bolivianus/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,27 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头（自上视）显著向头前部收窄；",
+    "头顶侧面观微凹；"
+   ],
+   "postmentum": [
+    "后颏（postmentum）侧面观均匀凸出。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁上颚呈肘状弯曲的程度较浅，且较长；",
+  "头侧面轮廓与 F. soyeri 相似，但上唇中部明显更长。"
+ ],
+ "genus": "furculitermes",
+ "latin": "Furculitermes longilabius",
+ "source": {
+  "citation": "Emerson, A. E. 1960. American Museum Novitates, No. 1988: 30-33 (new Termitinae).",
+  "id": "S0100",
+  "locator": "pp. 31-32"
+ },
+ "status": "ok",
+ "zh": "长唇叉白蚁"
+}

@@ -27,6 +27,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes bilobatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12—13 节，第 3 节短于第 2 或第 4 节；",
+     "触角为 13 节者，第 4 节短于第 2 节（12 节者第 4 与第 2 近等长）。"
+    ],
+    "color": [
+     "头淡黄色，前部（黄褐色）较深；",
+     "上颚深褐色（piceous）而宽；",
+     "前胸背板色泽与头相近，前缘凹、后缘浅凹，后缘略呈锯齿状，边缘具长毛。",
+     "腹背板白色，各节基部有一列长毛。"
+    ],
+    "legs": [
+     "后足胫节长 0.95 mm；"
+    ],
+    "mandibles": [
+     "左上颚近端部具两尖齿，近中部具一齿；",
+     "右上颚近基部具两较大的齿。",
+     "头连上颚长 3.50 mm；",
+     "头去上颚长 2.40 mm；",
+     "左上颚长 1.10 mm；"
+    ],
+    "measurements": [
+     "量度：兵蚁全长 8.00—9.00 mm；",
+     "头连上颚长 3.50 mm；",
+     "头去上颚长 2.40 mm；",
+     "左上颚长 1.10 mm；",
+     "前胸背板长 0.80 mm；",
+     "头宽 1.50—1.60 mm；",
+     "前胸背板宽 1.50—1.60 mm。"
+    ],
+    "pronotum": [
+     "前胸背板色泽与头相近，前缘凹、后缘浅凹，后缘略呈锯齿状，边缘具长毛。",
+     "前胸背板长 0.80 mm；",
+     "前胸背板宽 1.50—1.60 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "头前部两个隆起的叶是本种的鉴别特征。",
+   "与 marlatti Snyder 相比，本种色泽较浅、体型较大、触角节数较多、头叶更为突出。",
+   "模式产地 Hamburg Farm（哥斯达黎加），据 3 头兵蚁（与若虫同采）描述，1933 年 5 月 1 日由 F. Nevermann 采于模式产地的干木中；",
+   "全模（cotypes）存美国国家博物馆，编号 50213。"
+  ],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes bilobatus",
+  "source": {
+   "citation": "Snyder T. E. 1934. Two New Termites from Costa Rica. Proceedings of the Biological Society of Washington 47: 95-96.",
+   "id": "S0753",
+   "locator": "条目 Kalotermes (Glyptotermes) bilobatus, n. sp.，p. 95-96"
+  },
+  "status": "ok",
+  "zh": "双裂树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-bilobatus/",
  "rank": "species",
  "subspecies": [],

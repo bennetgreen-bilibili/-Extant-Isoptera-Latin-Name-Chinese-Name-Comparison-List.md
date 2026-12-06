@@ -1,0 +1,39 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节（第 3 节长于第 2 或第 4 节，但不及第 2 节两倍，异于 N. dorix）；"
+   ],
+   "color": [
+    "头红黄褐色、鼻色更深；",
+    "胸与头近同色；"
+   ],
+   "head": [
+    "头顶具两根毛；",
+    "胸与头近同色；"
+   ],
+   "mandibles": [
+    "上颚具极小的点、几乎不可辨；",
+    "N. tenebricus 头更长、上颚无点。"
+   ],
+   "measurements": [
+    "量度（mm）：头长 1.39–1.47、头宽 0.78、前胸背板 0.18×0.44、后足胫节 1.10。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头红黄褐色、中部显著缢缩，鼻（nasus）色更深；",
+  "上颚具极小的点、几乎不可辨；",
+  "鼻与头顶光滑。"
+ ],
+ "genus": "coarctotermes",
+ "latin": "Coarctotermes nasonovi",
+ "source": {
+  "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
+  "id": "S0075",
+  "locator": "pp. 495–496"
+ },
+ "status": "ok",
+ "zh": "纳索诺夫缩狭白蚁"
+}

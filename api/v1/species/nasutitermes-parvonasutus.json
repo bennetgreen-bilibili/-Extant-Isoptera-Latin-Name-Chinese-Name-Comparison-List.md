@@ -31,6 +31,76 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes parvonasutus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十五节，第三节最小，第二节较小，第四、六节近于等长。"
+    ],
+    "color": [
+     "有翅成虫头部褐色，触角、上唇与后唇基黄色；",
+     "前胸背板浅于头色，并具黄色 T 形斑；",
+     "中、后胸前部黄色而後部褐色；",
+     "腹部背方褐色，腹面略黄；",
+     "翅半透明，淡黑褐，翅脉颜色较深。"
+    ],
+    "eyes": [
+     "复眼小而圆，单眼卵形，单、复眼距约等于单眼长度；"
+    ],
+    "fontanelle": [
+     "头作宽卵形，顶部中央有凹坑，囟小而呈裂隙状。"
+    ],
+    "pilosity": [
+     "头与前胸背板均密被毛。"
+    ],
+    "pronotum": [
+     "头与前胸背板均密被毛。",
+     "前胸背板狭于头，宽为长的一点五倍，前缘近平直而略高起，后缘中部有切刻。"
+    ],
+    "wings": [
+     "翅半透明，淡黑褐，翅脉颜色较深。",
+     "前翅中脉无分支或具一至三个分支，位置靠近肘脉，肘脉有八至十条斜分支；",
+     "后翅中脉在肩缝之后自径分脉分出，其余同前翅。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "兵蚁触角中有一节分裂得不彻底，因而形成较长的节。"
+    ],
+    "pronotum": [
+     "前胸背板前、后两半部宽度几乎相等，前部直立或微微向后倾，前缘中央没有缺刻。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角十四节，第四节最短，第二、三节约等长。"
+    ],
+    "color": [
+     "工蚁头部黄色，腹部近于白色。",
+     "头作卵形，顶部平，背面有淡色 T 形纹；"
+    ],
+    "head": [
+     "头部有少许短毛，腹部背面密生短毛，腹面亦有短毛，每节后端排成一列长毛。"
+    ],
+    "measurements": [
+     "全长四点七二至五毫米，后唇基略隆起，长约为宽的三分之一。"
+    ],
+    "pronotum": [
+     "前胸背板前部直立，前缘中央有深凹刻。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes parvonasutus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 429 号条目）"
+  },
+  "status": "ok",
+  "zh": "小象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-parvonasutus/",
  "rank": "species",
  "subspecies": [],

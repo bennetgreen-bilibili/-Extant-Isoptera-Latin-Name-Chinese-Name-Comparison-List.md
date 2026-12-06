@@ -31,6 +31,31 @@
  },
  "isTypeSpecies": false,
  "latin": "Oriensubulitermes kemneri",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "mandibles": [
+     "上颚无端尖。"
+    ]
+   },
+   "worker": {}
+  },
+  "diagnosis": [
+   "左颚指数 1.06（工蚁-若虫）；",
+   "左颚第 3 缘齿不明显、右颚第 2 缘齿几乎完全退化，以此区别于东洋区 Subulitermes 支系所有其它属；",
+   "兵蚁上颚无端尖。"
+  ],
+  "genus": "oriensubulitermes",
+  "latin": "Oriensubulitermes kemneri",
+  "source": {
+   "citation": "Emerson, A. E. 1960. New genera of termites related to Subulitermes from the Oriental, Malagasy, and Australian regions (Isoptera, Termitidae, Nasutitermitinae). American Museum Novitates 1986: 1-28.",
+   "id": "S0081",
+   "locator": "p. 14"
+  },
+  "status": "ok",
+  "zh": "凯姆勒东锥白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/oriensubulitermes-kemneri/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,83 @@
  },
  "isTypeSpecies": false,
  "latin": "Syntermes parallelus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 19 节。"
+    ],
+    "eyes": [
+     "复眼小，小于头宽的 1/4；"
+    ],
+    "head": [
+     "复眼小，小于头宽的 1/4；",
+     "头壳有少量散布的短刚毛；"
+    ],
+    "pilosity": [
+     "头壳有少量散布的短刚毛；"
+    ],
+    "pronotum": [
+     "前胸背板前角成角并具尖突；"
+    ],
+    "wings": [
+     "翅短，中脉与肘脉端部明显。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 19 节。"
+    ],
+    "head": [
+     "头壳延长，两侧平行；"
+    ],
+    "labrum": [
+     "上唇短，长与宽近等；"
+    ],
+    "mandibles": [
+     "上颚延长而直，仅端部微钩；",
+     "左上颚第一缘齿近基部且小，不甚超出端部切缘；",
+     "右上颚第一缘齿甚小且靠近基部；",
+     "左上颚端部切缘均匀弯曲，仅 M1 前有缺口；",
+     "右上颚端部切缘平直，仅端部弯曲。"
+    ],
+    "postmentum": [
+     "后颏不收缩，后部两侧近平行。"
+    ],
+    "pronotum": [
+     "前胸背板前缘微凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 19 节。"
+    ],
+    "head": [
+     "大型工蚁：头壳有少量散布刚毛；"
+    ],
+    "mandibles": [
+     "上颚与 S. longiceps 相似，臼齿板窄；"
+    ],
+    "pilosity": [
+     "大型工蚁：头壳有少量散布刚毛；",
+     "后唇基 4 根刚毛；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "鉴别特征见 S. longiceps 下的比较：有翅成虫与 S. longiceps 共有体型小、前胸背板前角尖锐、复眼小、后唇基 2 根短刚毛、翅深色等特征组合。"
+  ],
+  "genus": "syntermes",
+  "latin": "Syntermes parallelus",
+  "source": {
+   "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+   "id": "S0163",
+   "locator": "p. 494-496"
+  },
+  "status": "ok",
+  "zh": "平行聚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-parallelus/",
  "rank": "species",
  "subspecies": [],

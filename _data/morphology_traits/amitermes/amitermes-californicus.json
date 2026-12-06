@@ -1,0 +1,51 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "背观头壳橙黄色；",
+    "若充满分泌物，头腺呈浅黄色，约占头壳面积之半。",
+    "上颚自颚片端部至缘齿呈暗红褐色，基部粗壮，侧瘤突弱。"
+   ],
+   "head": [
+    "背观头壳橙黄色；",
+    "若充满分泌物，头腺呈浅黄色，约占头壳面积之半。",
+    "侧观头壳卵形、膨大；",
+    "亚颏突出，与头壳腹缘平行。",
+    "头壳背缘有数十根长毛，额腺孔周围更密。",
+    "头长（至后唇基）1.16—1.49（1.32）；"
+   ],
+   "labrum": [
+    "上唇锥形，与后唇基界限分明。"
+   ],
+   "mandibles": [
+    "左颚缘齿内基至上颚缘距 0.14—0.19（0.17）；",
+    "左缘齿宽至上颚缘 0.21—0.28（0.24）；",
+    "左颚缘齿外基至上颚缘距 0.12—0.18（0.15）。"
+   ],
+   "measurements": [
+    "量度（mm，最大—最小，均值）：头宽 0.93—1.18（1.07）；",
+    "头长（至后唇基）1.16—1.49（1.32）；"
+   ],
+   "pronotum": [
+    "前胸背板前叶略长于后叶，前胸背板边缘具长毛。",
+    "前胸背板宽 0.56—0.70（0.64）；"
+   ]
+  },
+  "worker": {}
+ },
+ "diagnosis": [
+  "兵蚁在新北区弓白蚁属中最近似 A. wheeleri（= A. floridensis）：上颚基部、颚片与缘齿在各方面都更大、更粗壮；",
+  "兵蚁体型略大，头壳更呈方形。",
+  "工蚁与 A. wheeleri 的工蚁只能凭体型较大、肠瓣（EVA）较长区分。"
+ ],
+ "genus": "amitermes",
+ "latin": "Amitermes californicus",
+ "source": {
+  "citation": "Scheffrahn R. H. 2022. Amitermes californicus Banks, 1920 (Isoptera, Termitidae, Termitinae) resurrected after ninety years of synonymy and A. floridensis Scheffrahn, 1989 synonymized into A. wheeleri (Desneux, 1906). https://doi.org/10.11646/zootaxa.5128.4.7",
+  "id": "S0434",
+  "locator": "条目（Amitermes-californicus-Banks,-1920-(Isoptera,-Termitidae,-Termitinae)-resurrecte）"
+ },
+ "status": "ok",
+ "zh": "加州弓白蚁"
+}

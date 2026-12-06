@@ -31,6 +31,31 @@
  },
  "isTypeSpecies": false,
  "latin": "Globitermes brachycerastes",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角各节着生较多短毛，并夹有稀疏长毛；"
+    ],
+    "color": [
+     "头橘黄，上颚红褐而基部略淡，胸部与腹部背板比头色浅。"
+    ],
+    "head": [
+     "头部的毛很少，仅有若干长毛；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "globitermes",
+  "latin": "Globitermes brachycerastes",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 337 号条目）"
+  },
+  "status": "ok",
+  "zh": "短角球白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-brachycerastes/",
  "rank": "species",
  "subspecies": [],

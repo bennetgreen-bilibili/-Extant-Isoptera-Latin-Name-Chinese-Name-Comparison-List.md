@@ -1,0 +1,44 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 17 节，第 3 节短于第 4 节。"
+   ],
+   "color": [
+    "头褐黄，胸淡黄，翅芽黄，腹部背板淡褐并两侧各具一白斑。"
+   ],
+   "head": [
+    "头宽 1.03；"
+   ],
+   "mandibles": [
+    "上颚属 Parrhinotermes 型。"
+   ],
+   "measurements": [
+    "量度（mm）：体长 8.00；",
+    "头宽 1.03；"
+   ],
+   "pilosity": [
+    "头、胸、腹被毛较密。"
+   ],
+   "pronotum": [
+    "前胸背板窄于头，宽为长的两倍。",
+    "前胸背板宽 0.87。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "体中偏小：有翅成虫（据新生王后）体长 8.00 mm，头宽 1.03 mm，前胸背板宽 0.87 mm；",
+  "触角 17 节，第 3 节短于第 4 节；",
+  "兵蚁原文记「Not studied」。"
+ ],
+ "genus": "parrhinotermes",
+ "latin": "Parrhinotermes pygmaeus",
+ "source": {
+  "citation": "Maiti, Memoirs of the Zoological Survey of India: A taxonomic monograph on the world species of termites",
+  "id": "S0720",
+  "locator": "条目"
+ },
+ "status": "ok",
+ "zh": "侏儒棒鼻白蚁"
+}

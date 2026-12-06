@@ -1,0 +1,27 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头顶具多数长刚毛，长度不一。"
+   ],
+   "pilosity": [
+    "头顶具多数长刚毛，长度不一。"
+   ]
+  },
+  "worker": {}
+ },
+ "diagnosis": [
+  "头顶具多数长短不一的长刚毛，以此与头顶仅 0-6 根长刚毛、另有多数微毛的 Subulitermes 区分；",
+  "工蚁左颚第 1+2 缘齿与第 3 缘齿之间的切缘呈波状，且第 3 缘齿与磨突之间的裂隙较 Atlantitermes 等明显更宽。"
+ ],
+ "genus": "araujotermes",
+ "latin": "Araujotermes nanus",
+ "source": {
+  "citation": "Constantino, R. 1999. Chave ilustrada para identificacao dos generos de cupins (Insecta: Isoptera) que ocorrem no Brasil. Papeis Avulsos de Zoologia 40(25): 387-448.",
+  "id": "S0048",
+  "locator": "p. 415"
+ },
+ "status": "ok",
+ "zh": "侏儒阿劳若白蚁"
+}

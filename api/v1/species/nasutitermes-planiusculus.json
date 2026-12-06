@@ -31,6 +31,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes planiusculus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头连鼻略似“由”字的轮廓，两侧缘自触角窝之后圆鼓而出，最宽处在中点之前，中段向后近乎平行，后缘平直；",
+     "触角十一至十三节，具十三节者第四节最短，第二、三节近于等长。"
+    ],
+    "color": [
+     "兵蚁头部灰黄带褐，象鼻赤褐，触角黄褐，胸、腹部与足淡黄褐，前胸背板前半部颜色较深。"
+    ],
+    "head": [
+     "头面稀疏被有细微之毛，鼻端有少许短毛并杂以数枚长毛，鼻基与头顶后方各具一对长毛；",
+     "鼻为粗短圆锥状，侧面观平直伸出，头顶高于鼻端，鼻基不隆起，后头顶圆拱而起。"
+    ],
+    "legs": [
+     "后足胫节距二比二比二，跗节四节。"
+    ],
+    "mandibles": [
+     "上颚无端刺。"
+    ],
+    "pronotum": [
+     "前胸背板前缘排成一列短毛，腹部背板的毛约成四行排列，其间夹有四纵列长毛。",
+     "前胸背板马鞍形，前缘中央浅凹，后缘宽圆。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes planiusculus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 430 号条目）"
+  },
+  "status": "ok",
+  "zh": "平圆象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-planiusculus/",
  "rank": "species",
  "subspecies": [],

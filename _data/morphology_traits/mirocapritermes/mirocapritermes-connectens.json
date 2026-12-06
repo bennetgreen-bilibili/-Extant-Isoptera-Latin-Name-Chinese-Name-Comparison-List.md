@@ -1,0 +1,38 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 2 节与第 3、4 节之和等长；"
+   ],
+   "color": [
+    "头淡黄色，被相当浓厚的短毛，圆柱形，额倾斜；"
+   ],
+   "head": [
+    "头长（含上颚）2.01，头长（不含上颚）1.03，头宽 0.68；"
+   ],
+   "labrum": [
+    "上唇长方形，具长的前侧突；"
+   ],
+   "mandibles": [
+    "上颚不对称；"
+   ],
+   "measurements": [
+    "头长（含上颚）2.01，头长（不含上颚）1.03，头宽 0.68；"
+   ],
+   "pronotum": [
+    "前胸背板宽 0.41。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "mirocapritermes",
+ "latin": "Mirocapritermes connectens",
+ "source": {
+  "citation": "Ahmad 1958, Biologia: Indomalayan Termites",
+  "id": "S0727",
+  "locator": "条目"
+ },
+ "status": "ok",
+ "zh": "连接瘤白蚁"
+}

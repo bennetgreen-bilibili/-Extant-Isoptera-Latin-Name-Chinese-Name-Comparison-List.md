@@ -31,6 +31,72 @@
  },
  "isTypeSpecies": false,
  "latin": "Astalotermes empodius",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "囟点短椭圆形，为单眼之半或更小，下陷，黄白色至褐色；",
+     "中斑短椭圆形，极微隆起，与囟点等大，深乌贼褐色；",
+     "后唇基褐色至乌贼褐色，上唇黄褐色；",
+     "额斑明显，半圆形，下陷，褐色；",
+     "前胸背板与中、后胸背板乌贼褐色，横向深色缝仅在后胸背板明显，中胸背板者弱或缺；",
+     "股节褐色，胫节黄褐色，跗节黄色。",
+     "腹节背板乌贼褐色；",
+     "背气门淡褐色；",
+     "腹板两侧褐色，中部较淡，腹气门淡褐色；",
+     "尾须淡黄色。"
+    ],
+    "eyes": [
+     "头壳深乌贼褐色，单眼上方极深；",
+     "单眼中等大小，与复眼间距为其最小直径的三分之二或更多；"
+    ],
+    "fontanelle": [
+     "中斑短椭圆形，极微隆起，与囟点等大，深乌贼褐色；"
+    ],
+    "head": [
+     "头壳深乌贼褐色，单眼上方极深；",
+     "头壳后缘均匀圆形；",
+     "头壳毛被致密、褐色、不均，不成毡状。"
+    ],
+    "legs": [
+     "前胫节第三端距明显，几与另两距等大。"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.46–0.48，Ra/Rj 0.62–0.70；"
+    ],
+    "pilosity": [
+     "头壳毛被致密、褐色、不均，不成毡状。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头壳黄白色，毛被淡黄色，稀疏而不显。"
+    ],
+    "legs": [
+     "前胫节几乎不膨大，Ti/Ty 4.33–4.73，第三端距小，但长于另两距的四分之一，并非退化。"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.50–0.53，Ra/Ri 0.75–0.76；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "体型远大于 Group I 各种，不致混淆；",
+   "与 Group II 各种的比较见各该种之下。",
+   "Group III 中唯 A. brevior 可能与本种相混：后者有翅成虫后唇基中缝始终明显，两品级上颚齿比例不同，工蚁肠瓣基座分裂亦弱。",
+   "A. empodius 工蚁腹部是否开裂，尚不清楚。"
+  ],
+  "genus": "astalotermes",
+  "latin": "Astalotermes empodius",
+  "source": {
+   "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0005",
+   "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+  },
+  "status": "ok",
+  "zh": "棘头无利器白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/astalotermes-empodius/",
  "rank": "species",
  "subspecies": [],

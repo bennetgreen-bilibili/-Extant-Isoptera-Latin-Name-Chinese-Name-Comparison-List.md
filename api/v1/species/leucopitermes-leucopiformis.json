@@ -31,6 +31,49 @@
  },
  "isTypeSpecies": false,
  "latin": "Leucopitermes leucopiformis",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角基部之后头侧有一小而明显的缩窄；"
+    ],
+    "head": [
+     "额突与头顶具极短微毛（不如 Malagasitermes milloti 长而密）；",
+     "头侧轮廓凸出，头后部不如 Malagasitermes 高而宽；",
+     "触角基部之后头侧有一小而明显的缩窄；"
+    ],
+    "mandibles": [
+     "上颚有或无端尖；"
+    ],
+    "pilosity": [
+     "腹部背板具短毛与刚毛（短于 Malagasitermes）；"
+    ],
+    "pronotum": [
+     "前胸背板前缘微凹，背板侧轮廓前后段之间夹角近直角。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "两上颚端齿仅略大于第 1 缘齿；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "左颚指数 0.56（工蚁）；",
+   "兵蚁上颚有或无端尖；",
+   "是 Emerson 1960 视为东洋区 Subulitermes 支系中最原始的属，可能与其澳大利亚的 Occasitermes、马达加斯加的 Malagasitermes 同源。"
+  ],
+  "genus": "leucopitermes",
+  "latin": "Leucopitermes leucopiformis",
+  "source": {
+   "citation": "Emerson, A. E. 1960. New genera of termites related to Subulitermes from the Oriental, Malagasy, and Australian regions (Isoptera, Termitidae, Nasutitermitinae). American Museum Novitates 1986: 1-28.",
+   "id": "S0081",
+   "locator": "pp. 8-9"
+  },
+  "status": "ok",
+  "zh": "似白脸白脸白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/leucopitermes-leucopiformis/",
  "rank": "species",
  "subspecies": [],

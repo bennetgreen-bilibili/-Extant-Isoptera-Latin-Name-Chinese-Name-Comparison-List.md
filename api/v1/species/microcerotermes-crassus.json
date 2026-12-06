@@ -31,6 +31,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes crassus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十三节，第三节最短，略短于第二节。"
+    ],
+    "color": [
+     "头壳栗褐，深浅不一，额部颜色较深；"
+    ],
+    "head": [
+     "头壳上散布长毛。",
+     "头壳长方形，两侧平行，后缘近乎平直。",
+     "从侧面看，额峰稍高于头后缘。"
+    ],
+    "labrum": [
+     "上唇钟形，唇端稍突出。"
+    ],
+    "mandibles": [
+     "上颚体近棒状，稍粗，颚端尖细且弯曲明显；"
+    ],
+    "postmentum": [
+     "后颏中段凸出，腰区位于中段之后。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，前缘切入明显，后缘平直。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名印作 Mierocerotermes，系 Microcerotermes 之拼写讹误，现用属名与此一致。"
+  ],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes crassus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 252 号条目）"
+  },
+  "status": "ok",
+  "zh": "大锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-crassus/",
  "rank": "species",
  "subspecies": [],

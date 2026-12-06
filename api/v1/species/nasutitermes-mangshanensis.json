@@ -31,6 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes mangshanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "兵蚁头部、触角以及前胸背板的翘起部分淡黄，象鼻褐黄，胸、腹背板与足乳白。",
+     "触角十一至十二节，多数为十一节；"
+    ],
+    "head": [
+     "兵蚁头部、触角以及前胸背板的翘起部分淡黄，象鼻褐黄，胸、腹背板与足乳白。",
+     "头近圆形，长稍大于宽，两侧圆，后缘呈圆弧状伸出。"
+    ],
+    "legs": [
+     "胫节距二比二比二，跗节四节。"
+    ],
+    "mandibles": [
+     "上颚钝，无尖刺。"
+    ],
+    "pilosity": [
+     "头与胸部背板极少生毛，腹部背板则有较多长毛。"
+    ],
+    "pronotum": [
+     "前胸背板前半部直立翘起，前、后缘均无明显凹刻。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "工蚁左上颚端齿与第一缘齿相等，缘齿之间的切边平直；",
+     "右上颚端齿亦等于第一缘齿，其第二缘齿的位置接近第一缘齿。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes mangshanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 423 号条目）"
+  },
+  "status": "ok",
+  "zh": "莽山象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mangshanensis/",
  "rank": "species",
  "subspecies": [],

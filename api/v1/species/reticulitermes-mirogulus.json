@@ -27,6 +27,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes mirogulus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角共十七节。"
+    ],
+    "color": [
+     "头壳褐黄色，前胸背板黄色，胫节浅黄。"
+    ],
+    "eyes": [
+     "复眼近圆形，其短径大于复眼至头下缘的间距；",
+     "单眼椭圆形，长径约为单、复眼间距的两倍。"
+    ],
+    "head": [
+     "头壳近圆形，额区稍凹，头背缘稍隆起。"
+    ],
+    "pronotum": [
+     "前胸背板前端中部略向内凹，后端中部则具清楚的凹口。"
+    ],
+    "wings": [
+     "前翅形狭而长，其长度约当宽度的三点五倍，肘脉分出十至十一支。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes mirogulus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 134 号条目）"
+  },
+  "status": "ok",
+  "zh": "奇颏散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-mirogulus/",
  "rank": "species",
  "subspecies": [],

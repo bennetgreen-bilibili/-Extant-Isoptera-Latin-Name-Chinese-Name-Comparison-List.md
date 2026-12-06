@@ -31,6 +31,88 @@
  },
  "isTypeSpecies": true,
  "latin": "Duplidentitermes furcatidens",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 17 节；"
+    ],
+    "eyes": [
+     "复眼径 0.36/0.34；",
+     "复眼距下缘 0.09/0.10；",
+     "单眼长 0.17/0.18、宽 0.12/0.14；",
+     "单眼距复眼 0.13/0.15；"
+    ],
+    "head": [
+     "头宽 1.53/1.61；"
+    ],
+    "legs": [
+     "后足胫节长 1.69/1.74；"
+    ],
+    "measurements": [
+     "量度（原文 Table 6，雄/雌，mm）：头连上唇长 1.76/1.88；",
+     "头宽 1.53/1.61；"
+    ],
+    "pronotum": [
+     "前胸背板长 0.70/0.79、宽 1.29/1.47；"
+    ],
+    "wings": [
+     "前翅自翅缝长 13.91/15.98、宽 3.69/4.23。"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "胸部与腹部较头色浅。"
+    ],
+    "head": [
+     "头黄，上颚外半红褐；",
+     "胸部与腹部较头色浅。",
+     "头宽 2.07；"
+    ],
+    "labrum": [
+     "上唇前半散布多数刚毛。",
+     "上唇宽 0.67；"
+    ],
+    "legs": [
+     "后足胫节长 1.71。"
+    ],
+    "mandibles": [
+     "头黄，上颚外半红褐；",
+     "左上颚长 1.47；",
+     "左上颚端至第 1 缘齿 0.38；",
+     "右上颚端至第 1 缘齿 0.50；"
+    ],
+    "measurements": [
+     "量度（原文 Table 7，副模，mm）：头长至颚基 2.66；",
+     "头宽 2.07；"
+    ],
+    "pilosity": [
+     "头与前胸背板具多数稀疏刚毛，头无与之成对比的短毛；",
+     "上唇前半散布多数刚毛。",
+     "副模后颏除前部近缘每侧 3 根刚毛外裸露。"
+    ],
+    "postmentum": [
+     "副模后颏除前部近缘每侧 3 根刚毛外裸露。",
+     "后颏长 1.64，最大宽 0.80，最小宽 0.45；"
+    ],
+    "pronotum": [
+     "头与前胸背板具多数稀疏刚毛，头无与之成对比的短毛；",
+     "前胸背板长 0.78、宽 1.36；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "duplidentitermes",
+  "latin": "Duplidentitermes furcatidens",
+  "source": {
+   "citation": "Emerson A. E. 1959. The African termite genera Firmitermes, Hoplognathotermes, Acutidentitermes, Duplidentitermes, and Heimitermes (Termitidae, Termitinae). American Museum Novitates 1947: 1–43.",
+   "id": "S0034",
+   "locator": "p. 29—32（emerson-1959-african-genera）"
+  },
+  "status": "ok",
+  "zh": "叉齿双齿白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/duplidentitermes-furcatidens/",
  "rank": "species",
  "subspecies": [],

@@ -27,6 +27,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes daweishanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角九至十节。"
+    ],
+    "color": [
+     "兵蚁头后部与前胸背板呈黄与咖啡的混合色，由头后向前颜色转深，额部黑色；",
+     "触角黄色，腹部与足白色；",
+     "头前端八分之一处的背面有两个明显而并列的黑色瘤，再向前是一道接近九十度的陡面，向下连到唇基。"
+    ],
+    "head": [
+     "头呈圆筒形，长大于宽，后端比前端粗；",
+     "从头部前端八分之二处起，向前的背面与两侧出现凹凸不平的皱纹；",
+     "头前端八分之一处的背面有两个明显而并列的黑色瘤，再向前是一道接近九十度的陡面，向下连到唇基。"
+    ],
+    "mandibles": [
+     "上颚短、宽而直，前端尖锐并微微弯曲。"
+    ],
+    "pronotum": [
+     "前胸背板约与头等宽，不隆起，整个前缘呈弓形后凹，后缘较直。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes daweishanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 19 号条目）"
+  },
+  "status": "ok",
+  "zh": "大围山树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-daweishanensis/",
  "rank": "species",
  "subspecies": [],

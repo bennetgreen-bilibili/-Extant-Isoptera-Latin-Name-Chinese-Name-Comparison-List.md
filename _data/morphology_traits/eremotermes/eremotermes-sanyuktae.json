@@ -1,0 +1,67 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 1 节较长，第 3 节最短，端节棍棒状。"
+   ],
+   "color": [
+    "头壳深稻草色。"
+   ],
+   "head": [
+    "头壳深稻草色。",
+    "头壳近长方形；"
+   ],
+   "legs": [
+    "足被毛，跗节 4 节；",
+    "胫节距 3:2:2。"
+   ],
+   "mandibles": [
+    "体连上颚长 3.00—3.05 mm。",
+    "头连上颚长 1.85—1.93 mm，不连上颚长 1.00—1.03 mm。",
+    "上颚粗壮，向前渐细，端部强烈内弯；"
+   ],
+   "measurements": [
+    "体连上颚长 3.00—3.05 mm。",
+    "头连上颚长 1.85—1.93 mm，不连上颚长 1.00—1.03 mm。",
+    "上唇舌状，长 0.13—0.15 mm、宽 0.18—0.20 mm，前缘尖，具数根长、短毛。"
+   ],
+   "pilosity": [
+    "足被毛，跗节 4 节；"
+   ],
+   "pronotum": [
+    "前胸背板鞍状；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "head": [
+    "大型工蚁：头壳淡黄，体黄白、被毛。"
+   ],
+   "legs": [
+    "足短而细，胫节距 3:2:2，跗节 4 节。"
+   ],
+   "measurements": [
+    "体长 3.50—3.64 mm。"
+   ],
+   "pilosity": [
+    "大型工蚁：头壳淡黄，体黄白、被毛。"
+   ],
+   "pronotum": [
+    "前胸背板鞍状；"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "eremotermes",
+ "latin": "Eremotermes sanyuktae",
+ "source": {
+  "citation": "State Fauna Series 8: Fauna of Gujarat, Insecta: Isoptera（Zoological Survey of India；dli.zoological.sfs.043）",
+  "id": "S0739",
+  "locator": "Eremotermes sanyuktae 条目，Diagnostic characters"
+ },
+ "status": "ok",
+ "zh": "女神漠白蚁"
+}

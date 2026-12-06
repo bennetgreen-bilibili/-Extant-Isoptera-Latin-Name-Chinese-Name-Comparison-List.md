@@ -31,6 +31,63 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes subtibialis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角多数 13 节，第 2 节短，第 3 节长于第 2 节，第 4 节近等于或短于第 2 节；"
+    ],
+    "color": [
+     "头黄色，象鼻赤棕，基部渐淡，触角近头色，前胸背板前部略深，胸及腹、足浅黄色。"
+    ],
+    "head": [
+     "头几光裸，略具微细毛，后头顶具 2 根长毛，鼻端部有密短毛，卤孔鼻端有 4 根长毛。",
+     "头近圆形，鼻似细锥状，侧观无明显隆起，与头顶连成直线；",
+     "头长连象鼻 1.71—1.78（1.76）；",
+     "头长不连象鼻 1.00—1.03（1.02）；",
+     "头宽 1.03—1.09（1.05）；",
+     "头高（不连后颏）0.69—0.78（0.72）；"
+    ],
+    "legs": [
+     "后足胫节长 1.03—1.08（1.06）。"
+    ],
+    "mandibles": [
+     "上颚各具 1 短刺。"
+    ],
+    "measurements": [
+     "量度（mm，括号内为平均值）：体长（至鼻端）3.84—4.66（4.26）；",
+     "头长连象鼻 1.71—1.78（1.76）；",
+     "头长不连象鼻 1.00—1.03（1.02）；",
+     "头宽 1.03—1.09（1.05）；"
+    ],
+    "pilosity": [
+     "头几光裸，略具微细毛，后头顶具 2 根长毛，鼻端部有密短毛，卤孔鼻端有 4 根长毛。"
+    ],
+    "postmentum": [
+     "头高（不连后颏）0.69—0.78（0.72）；"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，前、后缘中央凹缺不显。",
+     "前胸背板中长 0.22—0.25（0.23）；",
+     "前胸背板宽 0.50—0.52（0.51）；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "分布：江西信丰。",
+   "原始描述见 Fan 1983, Contributions from the Shanghai Institute of Entomology 3: 208—209。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes subtibialis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》，科学出版社，2000。",
+   "id": "S0003",
+   "locator": "卷 17，种 434"
+  },
+  "status": "ok",
+  "zh": "亚径象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-subtibialis/",
  "rank": "species",
  "subspecies": [],

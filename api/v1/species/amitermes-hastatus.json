@@ -31,6 +31,44 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes hastatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "对 Haviland 原描述须作补充：触角可为 14 或 15 节；"
+    ],
+    "eyes": [
+     "量度：头宽（连复眼）0.95—1.16，复眼最大直径 0.23—0.29，单眼长 0.07—0.10、宽 0.10—0.14，单眼至复眼距 0.03—0.08，前胸背板宽 0.76—1.04、长 0.44—0.64，后足胫节长 0.93—1.25，前翅长 8.00—12.6。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13—15 节。"
+    ],
+    "fontanelle": [
+     "侧面观上表面平坦，或仅在囟上方折褶与后头之间略弯、随后均匀弯向后头。"
+    ],
+    "head": [
+     "头壳背面观长大于宽，由圆角长方形至宽卵形，向前变窄；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文作 Termes hastatus Haviland, 1898（南非开普省 Port Elizabeth）。",
+   "Sands 修订时把 Hamitermes runconifer、atlanticus、capicola、gunni、kellyi、kenhardti、libertatis、londonensis、murraysburgi、schoombiensis、zuurbergi 等一并归为异名。",
+   "有翅成虫触角 14 或 15 节，体型变异幅度较原描述大。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes hastatus",
+  "source": {
+   "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+   "id": "S0554",
+   "locator": "pp. 137-139 (Amitermes hastatus (Haviland))"
+  },
+  "status": "ok",
+  "zh": "长矛弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-hastatus/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,114 @@
  },
  "isTypeSpecies": false,
  "latin": "Hospitalitermes umbrinus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角除基节外浅色；",
+     "触角 15 节，第 3 节不及第 2 节的两倍长，第 4 节略长于第 2 节。"
+    ],
+    "color": [
+     "体黑褐色，头前部略浅。",
+     "触角除基节外浅色；",
+     "胸部各背板浅于腹部背板，腹板中部宽阔地呈淡黄色；",
+     "股节淡褐色；",
+     "径分脉很强，其下方具一条淡黄色的「亚前缘线」；"
+    ],
+    "eyes": [
+     "复眼中等大，颇强烈突出。",
+     "单眼中等大，与复眼的距离约等于其直径，内缘相当强烈地隆起。",
+     "囟很大，黄白色，大于单眼。"
+    ],
+    "fontanelle": [
+     "囟很大，黄白色，大于单眼。"
+    ],
+    "head": [
+     "头宽卵形，向前收窄。"
+    ],
+    "legs": [
+     "胫节与跗节浅色。"
+    ],
+    "measurements": [
+     "头宽卵形，向前收窄。",
+     "量度：前翅长 13.5—14，头长 1.82。"
+    ],
+    "pilosity": [
+     "头无毛，腹部毛极稀疏，翅则被毛颇密。"
+    ],
+    "pronotum": [
+     "前胸背板具 T 形斑与两个肩斑；",
+     "前胸背板大，梯形，远长于其宽度之半，后缘微凹；"
+    ],
+    "wings": [
+     "头无毛，腹部毛极稀疏，翅则被毛颇密。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角除基节外浅色。",
+     "头自上视作圆三角形，于触角处加宽；",
+     "额部在触角基后方凹陷。",
+     "触角长 4，14 节，第 3 节几为第 2 节长的 3 倍。"
+    ],
+    "color": [
+     "头黑色，鼻（额突）浅色。",
+     "触角除基节外浅色。",
+     "体板褐色，腹部腹板则浅得多；",
+     "股节淡褐色；"
+    ],
+    "legs": [
+     "胫节与跗节浅色。"
+    ],
+    "measurements": [
+     "量度：头宽 1.18，前胸背板宽 0.68。"
+    ],
+    "pronotum": [
+     "前胸背板扁鞍形，前缘不凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角除基节外浅色。",
+     "触角 15 节，第 3 节略长于第 2 节。"
+    ],
+    "color": [
+     "触角除基节外浅色。",
+     "体背面褐色，腹部下方浅得多；"
+    ],
+    "fontanelle": [
+     "囟不清楚，其周围及横带前部凹陷；"
+    ],
+    "legs": [
+     "胫节与跗节浅色。"
+    ],
+    "measurements": [
+     "量度：头宽 0.84—0.99，前胸背板宽 0.53—0.65。"
+    ],
+    "pilosity": [
+     "毛被与兵蚁相同。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前缘不凹；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "蚁后：体长 22；",
+   "次生几丁化构造大；",
+   "腹板具色素。"
+  ],
+  "genus": "hospitalitermes",
+  "latin": "Hospitalitermes umbrinus",
+  "source": {
+   "citation": "Holmgren N. Termitenstudien. Kungliga Svenska Vetenskapsakademiens Handlingar, ser. 3, 50(2): 200–212. archive.org: kunglsvenskavete50kung",
+   "id": "S0089",
+   "locator": "pp. 200–212（Eutermes (Hospitalitermes) umbrinus 条）"
+  },
+  "status": "ok",
+  "zh": "赭色须白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-umbrinus/",
  "rank": "species",
  "subspecies": [],

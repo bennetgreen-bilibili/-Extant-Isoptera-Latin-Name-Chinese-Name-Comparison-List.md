@@ -27,6 +27,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes acrofrons",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十三至十四节，第一节稍大于第三节，而第三节约为第二节三倍。"
+    ],
+    "color": [
+     "兵蚁头部深黄褐色。"
+    ],
+    "eyes": [
+     "复眼微微鼓起。"
+    ],
+    "fontanelle": [
+     "头壳为卵圆式长方形，囟突起似小丘。"
+    ],
+    "head": [
+     "头壳为卵圆式长方形，囟突起似小丘。",
+     "左上颚约头壳零点六六倍，长度与头宽约略相等。"
+    ],
+    "labrum": [
+     "上唇半圆形。"
+    ],
+    "legs": [
+     "后足腿长为腿宽两点四至两点六倍。"
+    ],
+    "mandibles": [
+     "上颚末端较直而尖，颚基峰适中；"
+    ],
+    "pronotum": [
+     "前胸背板前缘作宽V形凹，后缘走成直线，中凹率百分之十二至十九，中区毛三十余根，中线清楚。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes acrofrons",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 218 号条目）"
+  },
+  "status": "ok",
+  "zh": "丘额杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-acrofrons/",
  "rank": "species",
  "subspecies": [],

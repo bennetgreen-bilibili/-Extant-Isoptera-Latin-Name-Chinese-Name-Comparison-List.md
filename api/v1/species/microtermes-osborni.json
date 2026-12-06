@@ -31,6 +31,67 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes osborni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节与第 4 节等长，第 2 节略长。",
+     "触角长 2.00 mm；"
+    ],
+    "color": [
+     "头褐色，每根毛在头面留下一个小浅色点；",
+     "囟点与头同色，不明显，长形。",
+     "眼前标本的复眼色素不深，或与保存状况有关。",
+     "后唇基颇长，较头色浅；",
+     "前胸背板较头色浅，中部具浅色 Y 形斑纹；"
+    ],
+    "eyes": [
+     "复眼中等大小，距头下缘颇近；",
+     "眼前标本的复眼色素不深，或与保存状况有关。",
+     "单眼中等大小，朝向外侧；",
+     "距复眼小于其宽度。",
+     "复眼直径 0.38 mm；"
+    ],
+    "fontanelle": [
+     "囟点与头同色，不明显，长形。"
+    ],
+    "head": [
+     "后唇基颇长，较头色浅；"
+    ],
+    "legs": [
+     "后胫节长 1.33 mm；"
+    ],
+    "measurements": [
+     "体连翅长 14.00 mm；",
+     "体长（去翅）8.00 mm；",
+     "头长 1.47 mm；",
+     "头宽 1.27 mm；",
+     "触角长 2.00 mm；",
+     "复眼直径 0.38 mm；",
+     "前胸背板长 0.66 mm、宽 1.20 mm；",
+     "后胫节长 1.33 mm；",
+     "前翅长 12.00 mm、宽 3.10 mm。"
+    ],
+    "pronotum": [
+     "腹节背板较前胸背板略浅。"
+    ],
+    "wings": [
+     "体连翅长 14.00 mm；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes osborni",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "奥斯本小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-osborni/",
  "rank": "species",
  "subspecies": [],

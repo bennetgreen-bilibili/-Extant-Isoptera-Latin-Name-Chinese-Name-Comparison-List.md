@@ -31,6 +31,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes exilis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "头与上颚基部赭橙色；",
+     "上颚铁锈色。"
+    ],
+    "head": [
+     "头宽卵形，中部最宽。"
+    ],
+    "labrum": [
+     "上唇长大于宽，收窄至相当尖的圆锥状端部，遮盖住上颚齿；"
+    ],
+    "mandibles": [
+     "头与上颚基部赭橙色；",
+     "上颚铁锈色。",
+     "上唇长大于宽，收窄至相当尖的圆锥状端部，遮盖住上颚齿；",
+     "上颚很长而细，至近端部几乎直，端部微弯，基部附近具一小钝齿，齿的后缘直，与头轴成直角。"
+    ],
+    "measurements": [
+     "头宽卵形，中部最宽。",
+     "量度：全长 5.25 mm，头长（含上颚）2.44 mm，头长（至额唇基缝）1.13 mm，头长（至上唇端）1.62 mm，上颚长（自外关节起）1.22 mm，头宽 1.14 mm，前胸背板长 0.37 mm、宽 0.74 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "以很长的上颚、细弱而近直的上颚，以及位于各上颚基部附近的短钝齿与所有其他种相区别；",
+   "哈特迈耶弓白蚁（A. hartmeyeri）的上颚亦长而仅微弯，但其齿较大、较尖、指向前方，并位于上颚中部。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes exilis",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Hamitermes (Hamitermes) exilis Hill（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "纤细弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-exilis/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,74 @@
  },
  "isTypeSpecies": true,
  "latin": "Orthotermes depressifrons",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，第 1 节近为第 3 节长的两倍，第 4 节较第 3 节略长、较第 5 节几乎不短。",
+     "触角长 1.20；"
+    ],
+    "color": [
+     "头黄褐铁锈色，上颚黑色。"
+    ],
+    "head": [
+     "头长 1.50、头宽 0.78；"
+    ],
+    "legs": [
+     "足：第一对足（图版 LXXIII 图 5）基节外缘具 3 根刺，胫节内缘具 2—3 根刺状毛及另一些毛；",
+     "第二对足（图版 LXXIII 图 6）胫节具粗壮的外刺。",
+     "后足胫节 0.65。"
+    ],
+    "mandibles": [
+     "上颚长 0.87；"
+    ],
+    "measurements": [
+     "量度（毫米）：体长 3.9；",
+     "头长 1.50、头宽 0.78；"
+    ],
+    "pronotum": [
+     "前胸背板前叶后缘不凹入。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节：第 1 节较第 2 节约长 1/4，第 2 节为第 3 节长的两倍，第 4 节较第 3 节近长 1/4 并与第 5 节近等。",
+     "触角长 0.92；"
+    ],
+    "color": [
+     "体秆黄色，头黄白色，腹部因含食物而呈灰色。"
+    ],
+    "head": [
+     "头长 0.65、头宽 0.68；"
+    ],
+    "legs": [
+     "后足胫节 0.52。"
+    ],
+    "measurements": [
+     "量度（毫米）：体长 3.2；",
+     "头长 0.65、头宽 0.68；"
+    ],
+    "pronotum": [
+     "前胸背板前叶不凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "属征（Orthotermes 新属）：兵蚁头形可与 Basidentitermes 相区别——额面中部有横压痕、前缘深凹；",
+   "另与 Pericapritermes 新属、Ceratotermes 新属并列于检索表。",
+   "本种兵蚁以额面横压低、前胸背板前叶后缘不凹入、第一对足基节外缘具 3 根刺为特征。"
+  ],
+  "genus": "orthotermes",
+  "latin": "Orthotermes depressifrons",
+  "source": {
+   "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9. https://archive.org/details/bollettinodellab9191415rscufo",
+   "id": "S0534",
+   "locator": "pp. 124–125 / Contribuzione-alla-conoscenza-dei-Termitidi-e-Termitofili-dell’Africa-occidental"
+  },
+  "status": "ok",
+  "zh": "陷额直白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/orthotermes-depressifrons/",
  "rank": "species",
  "subspecies": [],

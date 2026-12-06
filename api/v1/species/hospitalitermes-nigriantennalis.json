@@ -71,6 +71,75 @@
  },
  "isTypeSpecies": false,
  "latin": "Hospitalitermes nigriantennalis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角一致黑色，与头壳反差明显；",
+     "头壳背视在触角窝之后强烈收窄，除鼻突外的前部明显小于后部；",
+     "触角 14 节，第 3 节长于第 4 节，第 4、5 节近等长，第 6—14 节依次渐短。"
+    ],
+    "color": [
+     "头壳浅褐至橙色，头顶黄，鼻突深褐（基部较浅、端部较深）；",
+     "腹部背板金黄橙色至浅褐；",
+     "基节黑褐，股节与胫节浅褐至深褐。"
+    ],
+    "head": [
+     "触角一致黑色，与头壳反差明显；",
+     "前胸背板背视较头壳深；",
+     "头壳背视在触角窝之后强烈收窄，除鼻突外的前部明显小于后部；",
+     "头壳侧面观（含鼻突）背缘弱凹，后部相当发达。",
+     "鼻突背视长于受容头壳之半，基部远宽于端部。",
+     "正模／范围）：头长含鼻突 1.72／1.64—1.72，头长不含鼻突 1.18／1.01—1.19，鼻突长 0.65／0.63—0.65，鼻突指数 0.55／0.60—0.61，前部最大头宽 0.58／0.55—0.60，后部最大头宽 1.06／1.00—1.07，头壳最大高（不含后颏）0.82／0.75—0.82，前胸背板长 0.37／0.32—0.37，前胸背板宽 0.62／0.56—0.63。"
+    ],
+    "measurements": [
+     "量度（8 巢 20 头兵蚁，mm；"
+    ],
+    "pronotum": [
+     "前胸背板背视较头壳深；",
+     "前胸背板背视前缘中央中度凹入，后缘圆弧状凸出。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角深褐至黑。",
+     "触角 15 节，第 3 节长于第 4 节，第 4 节略短于第 5 节，第 6—15 节依次渐长。"
+    ],
+    "color": [
+     "大工蚁：头壳深褐至黑色；",
+     "额腺孔褐至深褐；",
+     "上唇浅褐至深褐；",
+     "唇基黑褐至黑；",
+     "前唇基深褐；",
+     "触角深褐至黑。"
+    ],
+    "mandibles": [
+     "左上颚：端齿明显短于第 1 缘齿；",
+     "右上颚：第 1 缘齿前缘下弯；"
+    ],
+    "measurements": [
+     "工蚁量度原文未给。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头壳浅褐至橙色，头顶黄、鼻突深褐，触角及下颚须、下唇须黑色，与浅色头壳形成鲜明对照；",
+   "印度-马来亚与澳-马来亚亚区的其他 Hospitalitermes 兵蚁头壳与触角同为黑色，无此反差。",
+   "头壳后缘中央另具一微小凹口，背视头壳的后部与中央部延长，其他近缘种较短而圆；",
+   "侧视头壳背缘（含鼻突）弱凹。",
+   "有翅成虫未见。"
+  ],
+  "genus": "hospitalitermes",
+  "latin": "Hospitalitermes nigriantennalis",
+  "source": {
+   "citation": "2016. A new species of open-air processional column termite, Hospitalitermes nigriantennalis 新种 (Termitidae), from Borneo. https://doi.org/10.3897/zookeys.554.6306",
+   "id": "S0504",
+   "locator": "条目（10.3897-zookeys.554.6306）"
+  },
+  "status": "ok",
+  "zh": "黑触角须白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-nigriantennalis/",
  "rank": "species",
  "subspecies": [],

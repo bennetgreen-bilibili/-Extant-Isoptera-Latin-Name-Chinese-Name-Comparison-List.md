@@ -1,0 +1,47 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "fontanelle": [
+    "囟几成三角形；"
+   ],
+   "legs": [
+    "前胫节具 3 枚端距，第三距发达。"
+   ],
+   "mandibles": [
+    "上颚端齿短，La/Li 0.49–0.51，Ra/Ri 0.75–0.81；"
+   ],
+   "measurements": [
+    "大型，W 1.11–1.13 mm。"
+   ],
+   "pilosity": [
+    "头毛被浓密而不规则，不形成毡状。"
+   ]
+  },
+  "worker": {
+   "legs": [
+    "前胫节细长，Ti/Tw 5.89，具 3 枚端距，第三距小于另两距但不退化。"
+   ],
+   "mandibles": [
+    "上颚端齿短，La/Li 0.53，Ra/Ri 0.80；"
+   ],
+   "measurements": [
+    "大型，W 0.88 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫以浓密不规则、不形成毡状的头毛被区别于裸锐白蚁属（Ateuchotermes）与谐白蚁属（Aderitotermes），并以形状奇特、几成三角形的囟区别于逃白蚁属、无利器白蚁属与无刃白蚁属；",
+  "善白蚁属（Amicotermes）端齿更长。",
+  "工蚁肠瓣结构独特，Sands 认为无需比较。"
+ ],
+ "genus": "anaorotermes",
+ "latin": "Anaorotermes echinocolon",
+ "source": {
+  "citation": "Sands W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology Supplement 18: 1–244. doi 10.5962/p.192782.",
+  "id": "S0005",
+  "locator": "pp. 184–186"
+ },
+ "status": "ok",
+ "zh": "海胆肠无戟白蚁"
+}

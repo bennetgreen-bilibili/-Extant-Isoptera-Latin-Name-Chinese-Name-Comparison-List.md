@@ -31,6 +31,56 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes hejiangensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十三至十四节，十三节者第四节最短、第二节次之，十四节者第三节最短。"
+    ],
+    "color": [
+     "兵蚁头部橙黄，象鼻赤褐，近基部三分之一处渐渐变淡，触角色泽近于头部，前胸背板淡褐而前部较深，腹部与足淡黄。"
+    ],
+    "head": [
+     "头部几乎没有毛，象鼻末端有少许细毛并杂以数根较长的毛，前胸背板前缘的短毛较多。",
+     "侧面观头背缘后部稍隆，鼻向上翘；"
+    ],
+    "mandibles": [
+     "上颚具尖刺。"
+    ],
+    "pronotum": [
+     "头部几乎没有毛，象鼻末端有少许细毛并杂以数根较长的毛，前胸背板前缘的短毛较多。",
+     "前胸背板马鞍形，宽为长的两倍，前、后缘中央均稍凹入。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角十五至十六节，十五节者第三节最细短，十六节者第三节短于第四节而与第二节等长。"
+    ],
+    "color": [
+     "工蚁头部黄褐，背面 T 形缝明显，触角、胸腹背板与足淡黄褐。"
+    ],
+    "head": [
+     "头近圆形，后缘宽弧形。"
+    ],
+    "mandibles": [
+     "左上颚端齿后缘稍短于第一缘齿前缘，右上颚第一缘齿前缘明显短于第二缘齿后缘。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，前半部直立，前缘中央明显内凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes hejiangensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 420 号条目）"
+  },
+  "status": "ok",
+  "zh": "合江象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-hejiangensis/",
  "rank": "species",
  "subspecies": [],

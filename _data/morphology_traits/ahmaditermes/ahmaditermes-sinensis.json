@@ -1,0 +1,22 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "小兵蚁体色较大兵蚁为浅，体形相仿，而头较小且窄，触角十二节。"
+   ],
+   "head": [
+    "小兵蚁体色较大兵蚁为浅，体形相仿，而头较小且窄，触角十二节。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "ahmaditermes",
+ "latin": "Ahmaditermes sinensis",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 472 号条目）"
+ },
+ "status": "ok",
+ "zh": "中国钝颚白蚁"
+}

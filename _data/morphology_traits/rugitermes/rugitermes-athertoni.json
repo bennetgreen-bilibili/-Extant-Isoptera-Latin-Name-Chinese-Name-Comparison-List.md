@@ -1,0 +1,66 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15–20 节；"
+   ],
+   "color": [
+    "通常深褐色，部分种前胸背板淡黄；",
+    "翅膜密布小疣状色素乳突；"
+   ],
+   "eyes": [
+    "眼小，径 0.29–0.43 mm，单眼不接触复眼，距眼 0.04–0.07 mm；"
+   ],
+   "legs": [
+    "爪间突存在。"
+   ],
+   "mandibles": [
+    "上颚似 Kalotermes；"
+   ],
+   "measurements": [
+    "眼小，径 0.29–0.43 mm，单眼不接触复眼，距眼 0.04–0.07 mm；"
+   ],
+   "pronotum": [
+    "前胸背板宽于头；"
+   ],
+   "wings": [
+    "翅膜密布小疣状色素乳突；",
+    "各主脉在翅缝处独立伸出；",
+    "中脉骨化强，与径分脉在距翅缝 1/5–1/10 处汇合，缝后不久向上弯；",
+    "后翅中脉缺；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "背侧触角脊向中央延伸，在前部形成明显脊；",
+    "触角 12–18 节，第三节始终长于第二节，棒状；"
+   ],
+   "head": [
+    "头长而窄，两侧平行；"
+   ],
+   "mandibles": [
+    "上颚短而粗，外缘均匀圆，具或不具基瘤；"
+   ],
+   "measurements": [
+    "头长而窄，两侧平行；"
+   ],
+   "pronotum": [
+    "前胸背板窄于、等于或宽于头，前缘浅凹或角状；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫前翅中脉短、骨化，且在近翅缝处即与径分脉汇合，后翅中脉缺，可区别于本科其他属；",
+  "兵蚁似 Neotermes，但触角第三节棒状、始终长于第二节，触角窝前内侧有明显脊。"
+ ],
+ "genus": "rugitermes",
+ "latin": "Rugitermes athertoni",
+ "source": {
+  "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
+  "id": "S0021",
+  "locator": "pp. 326–328"
+ },
+ "status": "ok",
+ "zh": "阿瑟顿皱白蚁"
+}

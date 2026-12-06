@@ -1,0 +1,41 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 14 节，第 3 节长于相邻各节。"
+   ],
+   "mandibles": [
+    "上颚第 1 齿与第 2 齿等大；"
+   ]
+  },
+  "soldier": {
+   "legs": [
+    "前足基节各具一个齿状突起。"
+   ],
+   "mandibles": [
+    "上颚相当粗壮，极强弯曲，中部具一枚四角形齿；"
+   ]
+  },
+  "worker": {
+   "mandibles": [
+    "上颚第 1 齿与第 2 齿等长。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "Holmgren 1912 以 Armitermes 的亚属（Rhynchotermes n. subg.）建立，当时只含 nasutissimus 一种（Mato Grosso、巴拉圭、玻利维亚）。",
+  "与同属其它亚属的区别在检索表中给出：有翅成虫上颚第 1 齿与第 2 齿等大，触角 14 节，第 3 节长于相邻各节；",
+  "兵蚁上颚相当粗壮、极强弯曲，中部有一枚四角形齿，基部很发达并具锐利的磨区角，「鼻」（额管）很长，前足基节各有一齿状突起；",
+  "工蚁上颚第 1 齿与第 2 齿等长。"
+ ],
+ "genus": "rhynchotermes",
+ "latin": "Rhynchotermes amazonensis",
+ "source": {
+  "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
+  "id": "S0033",
+  "locator": "p. 55（archive.org 项 biostor-184513 页面图像）"
+ },
+ "status": "ok",
+ "zh": "亚马孙喙白蚁"
+}

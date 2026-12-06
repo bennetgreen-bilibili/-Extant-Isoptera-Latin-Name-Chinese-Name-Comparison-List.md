@@ -31,6 +31,34 @@
  },
  "isTypeSpecies": false,
  "latin": "Hypotermes meiziensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角共十六节，其中第四节最短，第二节的长度约当第四节的二倍；"
+    ],
+    "mandibles": [
+     "上颚自中部向下可见锯齿状的缺刻，基部稍有内弯；"
+    ],
+    "postmentum": [
+     "后颏以中部为最宽处；"
+    ],
+    "pronotum": [
+     "前胸背板前叶在中部狭缩，前缘与后缘的中央均向内凹入。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "hypotermes",
+  "latin": "Hypotermes meiziensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 285 号条目）"
+  },
+  "status": "ok",
+  "zh": "梅子地白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hypotermes-meiziensis/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,77 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节略长于第 2、4 节且端部较球状；"
+   ],
+   "color": [
+    "触角端节浅色、基节深色；",
+    "前胸背板深色部分与头同色（S. microsoma 前胸背板较浅）；",
+    "腹板两侧具深色斑、中部浅色；"
+   ],
+   "eyes": [
+    "头顶在单眼之间较平缓隆起；",
+    "头侧轮廓强拱、最高点在单眼之上；",
+    "囟为浅色狭缝、前端分叉、短于单眼；"
+   ],
+   "fontanelle": [
+    "囟为浅色狭缝、前端分叉、短于单眼；"
+   ],
+   "head": [
+    "头顶在单眼之间较平缓隆起；",
+    "头侧轮廓强拱、最高点在单眼之上；"
+   ],
+   "legs": [
+    "胫节与腿节端部较腿节中部深；",
+    "胫节距 2:2:2。"
+   ],
+   "measurements": [
+    "后唇基长短于其宽之半（0.20-0.22 × 0.47 mm）；"
+   ],
+   "pronotum": [
+    "前胸背板深色部分与头同色（S. microsoma 前胸背板较浅）；",
+    "前胸背板侧缘向后收拢；"
+   ],
+   "wings": [
+    "翅较 S. microsoma 深（刻点更密）；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 12 节（perlevis），第 2、3、4 节近等长；"
+   ],
+   "head": [
+    "鼻基与头顶具 8 根刚毛；",
+    "头较 S. microsoma 大、后部更宽更球状；",
+    "头长/头宽比 1.49-1.63（perlevis）或 1.71（greavesi）；"
+   ],
+   "legs": [
+    "前足胫节近等宽于腿节、略显肿胀；"
+   ],
+   "mandibles": [
+    "上颚无端尖；"
+   ],
+   "measurements": [
+    "头长/头宽比 1.49-1.63（perlevis）或 1.71（greavesi）；"
+   ],
+   "pilosity": [
+    "鼻基与头顶具 8 根刚毛；",
+    "腹部背板毛较密、仅略短于边缘刚毛；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫左颚指数 1.07（Subulitermes microsoma 1.29-1.33）；",
+  "兵蚁头较 S. microsoma 大、后部更宽更球状，头长/头宽比 1.49-1.71（S. microsoma 2.27）。"
+ ],
+ "genus": "macrosubulitermes",
+ "latin": "Macrosubulitermes greavesi",
+ "source": {
+  "citation": "Emerson, A. E. 1960. New genera of termites related to Subulitermes from the Oriental, Malagasy, and Australian regions (Isoptera, Termitidae, Nasutitermitinae). American Museum Novitates 1986: 1-28.",
+  "id": "S0081",
+  "locator": "pp. 19-22"
+ },
+ "status": "ok",
+ "zh": "格里夫斯大锥白蚁"
+}

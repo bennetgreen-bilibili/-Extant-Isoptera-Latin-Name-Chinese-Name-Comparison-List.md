@@ -1,0 +1,48 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节：第 3 节略长于第 2 节；"
+   ],
+   "color": [
+    "唇基基片与口器、前胸背板、中胸与后胸背板后半部浅灰黄褐色；",
+    "腹部背面褐色，腹面草黄并具褐色侧斑；",
+    "翅具黄色「亚前缘纹」，烟色。"
+   ],
+   "eyes": [
+    "复眼相当大；",
+    "单眼中等，紧靠复眼；"
+   ],
+   "fontanelle": [
+    "囟孔不明显，头在囟孔周围凹陷；"
+   ],
+   "head": [
+    "头宽卵形，向前变窄；"
+   ],
+   "measurements": [
+    "头宽卵形，向前变窄；",
+    "连翅体长 16 mm，去翅 8.5 mm；",
+    "前翅长 13.1 mm、宽 3.38 mm；",
+    "头宽 1.68 mm；",
+    "前胸背板宽 1.36 mm、长 0.76 mm。"
+   ],
+   "pronotum": [
+    "前胸背板窄于头，近半圆形，前缘近直，前角强圆，后缘明显内凹；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原文明确记兵蚁与工蚁未知（Soldaten und Arbeiter unbekannt）。",
+  "产地：新赫布里底 Ambrym，1911 年 6 月。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes novarumhebridarum",
+ "source": {
+  "citation": "Holmgren, N.; Holmgren, K. 1915. Termiten aus Neu-Caledonien und den benachbarten Inselgruppen. Nova Caledonia, Forschungen in Neu-Caledonien und auf den Loyalty-Inseln, pp. 91—93.",
+  "id": "S0523",
+  "locator": "pp. 92—93, Fig."
+ },
+ "status": "ok",
+ "zh": "新赫布里底象白蚁"
+}

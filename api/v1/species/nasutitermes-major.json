@@ -31,6 +31,91 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes major",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角第 2 节略长于第 3 节，第 3 节与第 4 节等长。"
+    ],
+    "color": [
+     "头沥青褐色，颜面黄色，两侧被短毛。"
+    ],
+    "eyes": [
+     "复眼相当大。",
+     "横缝两侧止于单眼。"
+    ],
+    "fontanelle": [
+     "囟孔小、缝状，位于头缝汇合处；",
+     "额带在囟孔前方有一小的三角形浅斑，前部两侧各有一大的卵形浅斑。"
+    ],
+    "measurements": [
+     "体长（连翅）28 mm，宽 6 mm；",
+     "头长 1.87 mm，头宽 1.56 mm。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2 节略短于第 3 节，第 4 节与第 3 节等长但更粗。"
+    ],
+    "color": [
+     "头沥青褐色，额突中部有一浅色横带；",
+     "前胸背板锈褐色；",
+     "胸部其余部分、口器、腹部与足锈黄色。"
+    ],
+    "head": [
+     "头顶与额具单根刚毛。"
+    ],
+    "measurements": [
+     "体长 4.7 mm，头长 1.9 mm，头宽 1.26 mm。"
+    ],
+    "pilosity": [
+     "头顶与额具单根刚毛。",
+     "胸部光滑或具数根刚毛；",
+     "腹背板有时后缘具少量长刚毛，一般完全光滑；",
+     "腹板除长刚毛外尚有短毛被。"
+    ],
+    "pronotum": [
+     "前胸背板锈褐色；",
+     "前胸背板鞍形，前缘上升相当强。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 16 节，第 2 节短于第 3 节，第 4 节与第 2 节等长。",
+     "触角 16 节，第 3 节明显短于第 2 节，第 2 节与第 4 节等长。"
+    ],
+    "color": [
+     "头后上部浅沥青褐色、被短毛，头前部锈褐色；"
+    ],
+    "head": [
+     "头后上部浅沥青褐色、被短毛，头前部锈褐色；"
+    ],
+    "measurements": [
+     "大型工蚁：体长 5.9 mm，头长 1.6 mm，头宽 1.44 mm。",
+     "小型工蚁：体长 4.3 mm，头长 1.26 mm，头宽 1.1 mm；"
+    ],
+    "pilosity": [
+     "胸部与腹部背板除少量长刚毛外尚有短毛；",
+     "腹板毛被相当密并具多数刚毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "模式产地：秘鲁 Carabaya 省 Chaquimayo。",
+   "变型 1：头更大、色更浅，额突上的浅色横带不明显；",
+   "变型 2：略小于主型。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes major",
+  "source": {
+   "citation": "Holmgren N. 1906. Studien über südamerikanische Termiten. Zoologische Jahrbücher, Abteilung für Systematik, Geographie und Biologie der Thiere 23: 521–676.",
+   "id": "S0525",
+   "locator": "pp. 578–580"
+  },
+  "status": "ok",
+  "zh": "大型象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-major/",
  "rank": "species",
  "subspecies": [],

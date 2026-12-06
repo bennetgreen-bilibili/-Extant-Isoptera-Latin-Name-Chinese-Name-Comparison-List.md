@@ -67,6 +67,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Proneotermes macondianus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角第 3 节膨大并硬化，节式 2<3>4=5=6，共 11 节。"
+    ],
+    "color": [
+     "头背面观后唇基几乎黑色，向额缘转为铁锈橙，枕部黄色。",
+     "眼斑明显，无色素。",
+     "前胸背板黄色，前缘褐色。"
+    ],
+    "head": [
+     "背面观头形长，两侧平行，额宽而浅，额缘微弱。",
+     "侧面观额在头顶之下约成 43 度角。",
+     "额与头顶的皱褶退化。"
+    ],
+    "mandibles": [
+     "上颚端部相对颚片纵轴弯曲约 60–65 度，齿列显著，具圆而突出的颚瘤：左瘤大于右瘤。"
+    ],
+    "postmentum": [
+     "后颏中部略收缩，呈杯状。"
+    ],
+    "pronotum": [
+     "前胸背板与头等宽；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "proneotermes",
+  "latin": "Proneotermes macondianus",
+  "source": {
+   "citation": "Robin Casalla; Rudolf H. Scheffrahn; Judith Korb 2016. Proneotermes macondianus, a new drywood termite from Colombia and expanded distribution of Proneotermes in the Neotropics (Isoptera, Kalotermitidae). 10.3897/zookeys.623.9677",
+   "id": "S0348",
+   "locator": "条目（10.3897-zookeys.623.9677）"
+  },
+  "status": "ok",
+  "zh": "马康多前新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/proneotermes-macondianus/",
  "rank": "species",
  "subspecies": [],

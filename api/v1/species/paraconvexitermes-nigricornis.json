@@ -31,6 +31,62 @@
  },
  "isTypeSpecies": true,
  "latin": "Paraconvexitermes nigricornis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 11 节；"
+    ],
+    "color": [
+     "头草黄色，额突（鼻）暗红褐色，被细毛，并有若干长刚毛；",
+     "胸部节间边缘具长毛，淡白黄色；",
+     "腹部节片具毛，腹面后缘有若干长刚毛，灰白色并带小白斑，透出灰褐色肠内容物。"
+    ],
+    "head": [
+     "头圆卵形，具锥状额突；",
+     "腹部比头略宽，前部最宽。"
+    ],
+    "measurements": [
+     "量度：体长 3.9 mm，头长 1.35 mm，头宽 0.81 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前缘短而上翘。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "头圆五边形，最宽处在触角之前；",
+     "触角 13 节，第 3 节很小，第 2 节约等于第 3、4 节之和或略短。"
+    ],
+    "color": [
+     "头浅黄白色，体灰白色，腹部透出灰褐色肠内容物。"
+    ],
+    "head": [
+     "头圆五边形，最宽处在触角之前；"
+    ],
+    "labrum": [
+     "上唇短而相当宽；"
+    ],
+    "measurements": [
+     "量度：体长 4 mm，头长 0.9 mm，头宽 0.72 mm。"
+    ],
+    "pilosity": [
+     "头、胸与腹节片具毛，头和腹面节片另有一些长刚毛。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "paraconvexitermes",
+  "latin": "Paraconvexitermes nigricornis",
+  "source": {
+   "citation": "Holmgren, N.F. (1906) Studien über südamerikanische Termiten. Zoologische Jahrbücher, Abteilung für Systematik, Ökologie und Geographie der Tiere, 23(5), 521–676.",
+   "id": "S0525",
+   "locator": "p. 599—601"
+  },
+  "status": "ok",
+  "zh": "黑角近凸白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/paraconvexitermes-nigricornis/",
  "rank": "species",
  "subspecies": [],

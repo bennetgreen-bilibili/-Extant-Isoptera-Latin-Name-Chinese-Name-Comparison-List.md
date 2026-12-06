@@ -1,0 +1,55 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "头淡黄褐色，象鼻颜色较深（淡栗褐色）。",
+    "上唇黄褐色，端部宽圆，被长毛。",
+    "上颚红褐色，基部黄色，细长，比 albidus 者宽，弯曲强但不若 albidus 之甚；",
+    "触角黄褐色，标本已断，第 2 节短，略长于第 1 节之半。",
+    "前胸背板黄色，边缘较深，鞍形，密被长毛。",
+    "足白色带黄，被细毛。",
+    "腹部污灰白色带黄，背板毛密，但短于前胸背板者，也比 albidus 者相对更短。"
+   ],
+   "head": [
+    "头近基部最宽，向前仅略变窄，背面不凸，后缘圆；"
+   ],
+   "mandibles": [
+    "象鼻不伸达上颚末端，向端部渐细，末端截平并具短毛，比 albidus Hagen 者更粗。"
+   ],
+   "pilosity": [
+    "足白色带黄，被细毛。"
+   ],
+   "postmentum": [
+    "后颏长，中部较宽。"
+   ],
+   "pronotum": [
+    "前胸背板黄色，边缘较深，鞍形，密被长毛。",
+    "腹部污灰白色带黄，背板毛密，但短于前胸背板者，也比 albidus 者相对更短。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 albidus Hagen 相比：象鼻更粗、上颚更宽而弯曲较弱、头部腹面后颏较长且中部较宽、腹部背板毛相对更短；",
+  "头毛比 percutiens Emerson 者更少，向前的收窄也更明显。",
+  "量度：兵蚁体长 5.60 mm；",
+  "头连上颚长 2.50 mm；",
+  "头连象鼻长 2.10 mm；",
+  "头长（至前缘）1.50 mm；",
+  "象鼻长 0.70 mm；",
+  "左上颚长 1.10 mm；",
+  "前胸背板长 0.35 mm；",
+  "后足胫节长 1.20 mm；",
+  "头宽（最宽处）1.35 mm；",
+  "前胸背板宽 0.70 mm。"
+ ],
+ "genus": "embiratermes",
+ "latin": "Embiratermes benjamini",
+ "source": {
+  "citation": "Snyder T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921-1922. Proceedings of the U.S. National Museum 68(14): 1–77. https://doi.org/10.5281/zenodo.13675881",
+  "id": "S0604",
+  "locator": "pp. 21–22"
+ },
+ "status": "ok",
+ "zh": "本杰明生白蚁"
+}

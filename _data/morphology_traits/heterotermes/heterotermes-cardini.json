@@ -1,0 +1,60 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角淡黄，17 节，被短毛，各节大小形状有变化；"
+   ],
+   "color": [
+    "触角淡黄，17 节，被短毛，各节大小形状有变化；",
+    "复眼黑色、非圆形、略突出；",
+    "前胸背板颜色与头同，近心形，前缘中部凹入，后缘略凹，具长毛与短毛。",
+    "足淡黄、细长。"
+   ],
+   "eyes": [
+    "头淡黄褐，复眼之间较深，后部较淡；",
+    "近椭圆形，最宽处在复眼，后部圆；",
+    "囟为复眼后一条线上的淡色、微隆的圆点。",
+    "复眼黑色、非圆形、略突出；",
+    "单眼有或无，与复眼的距离约等于单眼短径。"
+   ],
+   "fontanelle": [
+    "囟为复眼后一条线上的淡色、微隆的圆点。"
+   ],
+   "head": [
+    "头淡黄褐，复眼之间较深，后部较淡；",
+    "与头侧缘的距离小于（或等于）其长径。"
+   ],
+   "labrum": [
+    "上唇与后唇基同 L. convexinotatus。"
+   ],
+   "pronotum": [
+    "前胸背板颜色与头同，近心形，前缘中部凹入，后缘略凹，具长毛与短毛。"
+   ],
+   "wings": [
+    "中胸背板被翅鳞覆盖。",
+    "翅烟色，前缘脉黄色，翅缘具缘毛，翅面点状，表面毛少。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "新种（原文作 Leucotermes cardini，后归 Heterotermes）。",
+  "模式产地巴哈马安德罗斯岛，古巴亦有记录。",
+  "有翅成虫头淡黄褐，复眼之间较深；",
+  "触角 17 节；",
+  "复眼黑色、非圆、略突出；",
+  "上唇与后唇基同 L. convexinotatus；",
+  "前胸背板近心形，前缘中部凹入，后缘略凹；",
+  "中胸与后胸背板后缘不凹，中胸背板被翅鳞覆盖。",
+  "兵蚁头部毛较 convexinotatus 多。"
+ ],
+ "genus": "heterotermes",
+ "latin": "Heterotermes cardini",
+ "source": {
+  "citation": "Snyder, T. E. 1924. Descriptions of new species and hitherto unknown castes of termites from America and Hawaii. Proceedings of the United States National Museum 64 (art. 6).",
+  "id": "S0560",
+  "locator": "pp. 17-18 (LEUCOTERMES CARDINI, new species, winged adult)"
+ },
+ "status": "ok",
+ "zh": "卡丁异白蚁"
+}

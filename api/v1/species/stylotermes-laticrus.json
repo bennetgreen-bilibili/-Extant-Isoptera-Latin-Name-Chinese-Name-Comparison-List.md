@@ -27,6 +27,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes laticrus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十三至十四节，第一节稍大于第三节，第三节约为第二节的三倍。"
+    ],
+    "color": [
+     "兵蚁头部栗褐色带红，前胸背板栗褐色，腹部淡栗褐色。"
+    ],
+    "fontanelle": [
+     "头壳长方形，囟平坦，几乎没有突起。"
+    ],
+    "head": [
+     "头壳长方形，囟平坦，几乎没有突起。",
+     "左上颚约为头壳长的零点六七倍、头最宽的零点一零五倍；"
+    ],
+    "labrum": [
+     "上唇半圆形。"
+    ],
+    "mandibles": [
+     "上颚末端较弯并稍稍翘起；",
+     "左上颚约为头壳长的零点六七倍、头最宽的零点一零五倍；"
+    ],
+    "pronotum": [
+     "前胸背板前缘作宽V形凹入，中央呈U形切入，后缘中央浅凹，中线隐约可见。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes laticrus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 233 号条目）"
+  },
+  "status": "ok",
+  "zh": "阔腿杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-laticrus/",
  "rank": "species",
  "subspecies": [],

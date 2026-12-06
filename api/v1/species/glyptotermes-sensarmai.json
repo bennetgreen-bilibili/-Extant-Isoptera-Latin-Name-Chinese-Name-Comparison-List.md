@@ -27,6 +27,93 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes sensarmai",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 11—12 节；"
+    ],
+    "color": [
+     "头壳褐，前方深褐、后方较浅；",
+     "上颚黑褐，后方深褐；",
+     "腹乳白色，第 10 背板褐、高度硬化。"
+    ],
+    "head": [
+     "头壳褐，前方深褐、后方较浅；",
+     "前胸背板略浅于头后部；",
+     "头壳近矩形，长约宽的 1.5 倍；",
+     "前胸背板平，近矩形，仅略窄于头壳；"
+    ],
+    "labrum": [
+     "上唇近方形，前方圆，前部与体部有毛。"
+    ],
+    "legs": [
+     "端部胫节刺式 3:3:3；",
+     "跗节 4 节。"
+    ],
+    "mandibles": [
+     "左上颚具 3 枚缘齿，第 1、2 枚小而彼此靠近，第 3 枚较大，与第 2 枚之间为圆凹的缘，位于中部；",
+     "右上颚具 2 枚较明显的缘齿，位于基半部。"
+    ],
+    "measurements": [
+     "体长 5.0—7.0 mm。",
+     "至颚基长 1.34—1.58 mm、宽 1.04—1.13 mm；",
+     "眼卵形，长 0.10—0.13 mm、宽 0.07—0.09 mm，白色，距触角为其短径之距。",
+     "上颚厚而短，约为头长之半，长 0.65—0.78 mm；",
+     "长 0.90—1.17 mm、最大宽 0.35—0.43 mm、腰宽 0.16—0.20 mm。",
+     "长 0.50—0.63 mm、宽 0.90—1.13 mm；"
+    ],
+    "pilosity": [
+     "头与体疏被毛。",
+     "腹部长形、疏被毛；"
+    ],
+    "postmentum": [
+     "后颏棍棒状，腰位于后半部，腰宽小于最大宽之半至约一半；"
+    ],
+    "pronotum": [
+     "前胸背板略浅于头后部；",
+     "前胸背板平，近矩形，仅略窄于头壳；",
+     "中、后胸背板短于前胸背板，后缘弱凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 10—11 节。"
+    ],
+    "color": [
+     "拟工蚁：头与体乳白色，疏被毛。"
+    ],
+    "labrum": [
+     "上唇宽舌状。"
+    ],
+    "mandibles": [
+     "上颚为典型树白蚁型，各具 1 枚端齿与 2 枚缘齿。"
+    ],
+    "measurements": [
+     "体长 5.0—6.0 mm。",
+     "头壳近圆形，至颚基长 0.90—1.03 mm、宽 0.92—1.00 mm。",
+     "前胸背板平、近矩形，长 0.53—0.61 mm、宽 0.96—1.03 mm，与头等宽或略宽；"
+    ],
+    "pilosity": [
+     "拟工蚁：头与体乳白色，疏被毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "模式产地为印度西孟加拉邦科奇比哈尔县卡格里巴里森林（Khagribari Forest，26°20′N，89°35′E），仅知分布于该地。",
+   "有翅成虫未知。"
+  ],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes sensarmai",
+  "source": {
+   "citation": "Roonwal, M. L.; Chhotani, O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I.",
+   "id": "S0561",
+   "locator": "pp. 313-315 / 文库 The-Fauna-of-India...-(Termites),-Volume-I/part-003.txt"
+  },
+  "status": "ok",
+  "zh": "森萨尔马树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-sensarmai/",
  "rank": "species",
  "subspecies": [],

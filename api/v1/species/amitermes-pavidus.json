@@ -31,6 +31,59 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes pavidus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "小型的淡褐色种，复眼较大，单眼与囟均大，后唇基黄色。"
+    ],
+    "eyes": [
+     "单眼很大，几与长等宽，靠近复眼。"
+    ],
+    "fontanelle": [
+     "囟宽卵形，具线状延长。"
+    ],
+    "measurements": [
+     "量度：连翅长 10.50—11.00 mm，不连翅长 5.50—6.25 mm，头长（至上唇端）1.10—1.17 mm，头长（至额唇基缝）0.56—0.66 mm，头宽 1.00—1.08 mm，复眼最大直径 0.29—0.31 mm，单眼长 0.14 mm，前胸背板长 0.47—0.51 mm、宽 0.84—0.88 mm，前翅长 8.50 mm、宽 2.20 mm。"
+    ],
+    "pronotum": [
+     "前胸背板明显窄于头，前缘近直，前侧角圆，后缘宽而微凹。"
+    ],
+    "wings": [
+     "两翅径脉近消失；",
+     "前翅中脉具 2 或 3 支；",
+     "肘脉经过翅中部，具 9—11 支。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "与劳拉弓白蚁（A. laurensis）最近缘，区别之一是触角 13 节。",
+     "触角第 2 节的长与宽仅略大于第 3 节；"
+    ],
+    "measurements": [
+     "量度：全长 4.50—5.00 mm，头长（上颚于齿处交叉，含上颚）1.87 mm，头长（至额唇基缝）1.21—1.32 mm，头长（至上唇端）1.65—1.75 mm，头宽 1.13—1.17 mm，前胸背板长 0.36 mm、宽 0.73 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫与相会弓白蚁（A. obeuntis）及真帅弓白蚁（A. perelegans）最近缘；",
+   "与前者相比体形较小、触角少 1—2 节，与后者相比体形较大、体色较淡且触角少 1 节。",
+   "兵蚁与劳拉弓白蚁（A. laurensis）最近缘，区别在于触角 13 节。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes pavidus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Hamitermes (Hamitermes) pavidus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "胆小弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-pavidus/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,97 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节很小，第 2 节等于第 4 节。",
+    "触角长 1.78 mm；"
+   ],
+   "color": [
+    "头中深红褐色；",
+    "囟点缝状，浅色。",
+    "后唇基比头略浅，具窄的深色中线。"
+   ],
+   "eyes": [
+    "复眼中等大。",
+    "单眼长 0.14 mm，卵形，朝向侧方，距复眼 1.10 mm。",
+    "复眼直径 0.31 mm；"
+   ],
+   "fontanelle": [
+    "囟点缝状，浅色。"
+   ],
+   "head": [
+    "后唇基比头略浅，具窄的深色中线。",
+    "前胸背板比头略浅，后缘相当深凹。"
+   ],
+   "legs": [
+    "后胫节长 1.16 mm；"
+   ],
+   "measurements": [
+    "单眼长 0.14 mm，卵形，朝向侧方，距复眼 1.10 mm。",
+    "头长 1.22 mm；",
+    "头宽 1.19 mm；",
+    "触角长 1.78 mm；",
+    "复眼直径 0.31 mm；",
+    "前胸背板长 0.59 mm、宽 1.05 mm；",
+    "后胫节长 1.16 mm；",
+    "蚁后体长 20.00 mm，腹部宽 3.50 mm。"
+   ],
+   "pronotum": [
+    "前胸背板比头略浅，后缘相当深凹。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3 节长于第 2 节，第 2 节等于第 4 节。",
+    "触角长 2.20 mm；"
+   ],
+   "color": [
+    "头淡黄色，矩形，两侧相当直而平行。"
+   ],
+   "labrum": [
+    "上唇分叉，两尖点的间距不一定如图那样宽。"
+   ],
+   "legs": [
+    "后胫节长 1.00 mm；"
+   ],
+   "mandibles": [
+    "上颚略呈肘状而非均匀弯曲，每枚近基部有一齿。",
+    "头连上颚长 3.26 mm；",
+    "左上颚长 1.71 mm。"
+   ],
+   "measurements": [
+    "头连上颚长 3.26 mm；",
+    "头宽 1.37 mm；",
+    "触角长 2.20 mm；",
+    "前胸背板长 0.31 mm、宽 0.70 mm；",
+    "后胫节长 1.00 mm；",
+    "左上颚长 1.71 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘极弱凹。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节；"
+   ],
+   "legs": [
+    "后胫节长 1.00 mm。"
+   ],
+   "measurements": [
+    "头宽 0.94 mm；",
+    "后胫节长 1.00 mm。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "procubitermes",
+ "latin": "Procubitermes niapuensis",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+  "id": "S0075",
+  "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+ },
+ "status": "ok",
+ "zh": "尼亚普原方白蚁"
+}

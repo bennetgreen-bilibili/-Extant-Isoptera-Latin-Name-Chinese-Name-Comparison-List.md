@@ -31,6 +31,57 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes orthonasus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十二节，第二、三节约等长，第二节较粗。"
+    ],
+    "head": [
+     "头长胜于宽，前部收窄，向后渐渐放宽，最宽处在末端，其长度与鼻长相当。",
+     "鼻细如管，侧观略向上翘，基部稍稍抬起，头顶后端很高，与鼻相连处线条起伏如波。"
+    ],
+    "mandibles": [
+     "上颚前侧端生一根长刺，刺端常有一枚朝内的齿。"
+    ],
+    "measurements": [
+     "头长胜于宽，前部收窄，向后渐渐放宽，最宽处在末端，其长度与鼻长相当。"
+    ],
+    "pronotum": [
+     "前胸背板前部竖起而略后倾。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头黄色，腹部淡黄而杂有白色条纹；"
+    ],
+    "head": [
+     "头呈卵圆形，前窄后宽，近后头三分之一处最宽，后缘作弧状圆出而中间稍平。"
+    ],
+    "legs": [
+     "端距二比二比二，跗节四节。"
+    ],
+    "mandibles": [
+     "左上颚端齿明显大于第一缘齿，第二缘齿退化并与第一缘齿后切边合并，第三缘齿极小，其前切边与第一缘齿后切边交成锐角。"
+    ],
+    "pilosity": [
+     "体被毛均匀，头部具短毛与少量长刚毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书记作歧颚白蚁属 Havilanditermes，站内现归入象白蚁属 Nasutitermes，属名已有变动。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes orthonasus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 397 号条目）"
+  },
+  "status": "ok",
+  "zh": "直鼻象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-orthonasus/",
  "rank": "species",
  "subspecies": [],

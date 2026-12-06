@@ -31,6 +31,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Promirotermes orthoceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 3 节很长（0.22—0.32 mm），第 2 节与第 4 节约等长。"
+    ],
+    "color": [
+     "头黄色，前方明显收窄，两侧颇平直。",
+     "上颚长而细，黑色，适于弹击。"
+    ],
+    "head": [
+     "头黄色，前方明显收窄，两侧颇平直。"
+    ],
+    "labrum": [
+     "上唇前缘凹，末端成两个尖点。"
+    ],
+    "mandibles": [
+     "上颚长而细，黑色，适于弹击。"
+    ],
+    "measurements": [
+     "触角 14 节，第 3 节很长（0.22—0.32 mm），第 2 节与第 4 节约等长。",
+     "量度（mm）：头连上颚长 3.00—3.10，头宽 1.10—1.17，触角长 2.20，前胸背板长 0.27、宽 0.55，后足胫节长 1.27，左上颚长 1.77—1.84。"
+    ],
+    "pronotum": [
+     "前胸背板前缘微凹缺。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "前胸背板前缘在 M. bellicosi 中深凹；",
+   "M. gracilipes 体型更大，头侧不如本种平直；",
+   "M. holmgreni 的额突更隆起，头侧也不平直。"
+  ],
+  "genus": "promirotermes",
+  "latin": "Promirotermes orthoceps",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "直头前奇白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/promirotermes-orthoceps/",
  "rank": "species",
  "subspecies": [],

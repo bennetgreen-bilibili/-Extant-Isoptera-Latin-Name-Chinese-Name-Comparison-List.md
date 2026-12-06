@@ -31,6 +31,64 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes gracilirostris",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12 节，第 3 节比第 2 节稍长或近等长，但更细；"
+    ],
+    "color": [
+     "头赭色、淡黄褐，长约 1.5 mm，宽不及 0.9 mm，后方圆，前方收窄，鼻长而细，与头前面在同一平面上。",
+     "腹部延长的卵形，背板淡赭色。"
+    ],
+    "measurements": [
+     "兵蚁（鼻兵）：体长达鼻端 3—3.5 mm。",
+     "头赭色、淡黄褐，长约 1.5 mm，宽不及 0.9 mm，后方圆，前方收窄，鼻长而细，与头前面在同一平面上。"
+    ],
+    "pronotum": [
+     "前胸背板远窄于头，鞍形，前部短而高，边缘近完整。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角短，14 节，第 2 节比第 3 节长，第 3 节短；"
+    ],
+    "color": [
+     "腹部因肠内容物而呈灰色。"
+    ],
+    "head": [
+     "头淡赭白、圆。"
+    ],
+    "mandibles": [
+     "上颚第一齿不比其后各齿大。"
+    ],
+    "measurements": [
+     "工蚁：体长 3.5—4 mm。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，比头窄。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头赭色、淡黄褐，长约 1.5 mm、宽不及 0.9 mm，后方圆、前方收窄，鼻长而细，与头前面在同一平面；",
+   "前胸背板远窄于头，鞍形，前部短而高、边缘近完整；",
+   "腹部延长的卵形，背板淡赭色，无针突。",
+   "与澳大利亚的 T. magnus 体色、大小相似，但后者触角 14 节、长得多，第 4 节与第 3 节近等长，有翅成虫翅宽得多。",
+   "产地：新几内亚 Friedrich-Wilhelmshafen，1901 年 1 月采。",
+   "原文将其归入 Haviland 的 regulus 组。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes gracilirostris",
+  "source": {
+   "citation": "Desneux, J. 1905. Isoptera of New Guinea collected by L. Biró. Annales Historico-Naturales Musei Nationalis Hungarici 3: 367–377.",
+   "id": "S0538",
+   "locator": "pp. 376–377"
+  },
+  "status": "ok",
+  "zh": "细嘴象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-gracilirostris/",
  "rank": "species",
  "subspecies": [],

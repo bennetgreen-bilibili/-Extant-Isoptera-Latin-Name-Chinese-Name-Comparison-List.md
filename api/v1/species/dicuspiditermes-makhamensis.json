@@ -31,6 +31,67 @@
  },
  "isTypeSpecies": false,
  "latin": "Dicuspiditermes makhamensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角黄带褐；",
+     "触角 14 节，第 3 节长于第 2 节、与第 4 节等长。"
+    ],
+    "color": [
+     "头黄色，前侧角带褐；",
+     "左上颚深褐，右上颚浅红褐；"
+    ],
+    "fontanelle": [
+     "囟小、圆形；"
+    ],
+    "head": [
+     "头黄色，前侧角带褐；",
+     "头长、近长方形，两侧微凸，前侧角突出成明显的瘤状突；"
+    ],
+    "labrum": [
+     "头有少数散生刚毛，上唇凹处中央有 3 根短毛，前胸背板毛稀疏。",
+     "上唇前缘深而宽地凹入，前侧角延伸成长而尖的突起，每个前侧突基部另有一小而明显的突起。"
+    ],
+    "mandibles": [
+     "左上颚深褐，右上颚浅红褐；",
+     "上颚不对称：左颚中部弯曲，弯前内缘浅凹，端部呈喙状内弯，端下有 1 小齿；"
+    ],
+    "measurements": [
+     "头长、近长方形，两侧微凸，前侧角突出成明显的瘤状突；"
+    ],
+    "postmentum": [
+     "后颏延长，长为最宽处宽的 3—4 倍，前部宽几为腰宽的两倍。"
+    ],
+    "pronotum": [
+     "头有少数散生刚毛，上唇凹处中央有 3 根短毛，前胸背板毛稀疏。",
+     "前胸背板鞍形，宽为长的两倍；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "蚁后：头深褐，后唇基略浅，上唇乳白，触角褐，前胸背板略浅于头。",
+   "头密被短毛并散生长刚毛，后唇基毛略稀，上唇有少数毛，前胸背板多短毛与较少的散生刚毛。",
+   "头近圆形，囟不显。",
+   "复眼圆、突出，与头下缘相距其短径的四分之一；",
+   "单眼较显、宽卵形，与复眼相距其短径；",
+   "后唇基宽为长的两倍，中央线弱。",
+   "上唇宽穹顶状。",
+   "触角不全，第 2 节略长于第 3 节，第 3 节与第 4 节近等长。",
+   "前胸背板略窄于头，宽约为长的两倍；",
+   "前缘平直、不凹，两侧凸、最凸处略过中部，后缘极明显凹入。"
+  ],
+  "genus": "dicuspiditermes",
+  "latin": "Dicuspiditermes makhamensis",
+  "source": {
+   "citation": "Ahmad, M.; 1965. Termites (Isoptera) of Thailand. Bulletin of the American Museum of Natural History 131: 1-113. https://archive.org/details/bulletin-american-museum-natural-history-131-001-113",
+   "id": "S0565",
+   "locator": "p. 100—102"
+  },
+  "status": "ok",
+  "zh": "玛堪突扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-makhamensis/",
  "rank": "species",
  "subspecies": [],

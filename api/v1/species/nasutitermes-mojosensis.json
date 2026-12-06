@@ -31,6 +31,84 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes mojosensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "（原文仅记蚁后）与 Eutermes chaquimayensis 很相似，体色相同，头被相当密的白毛，大小相同；"
+    ],
+    "pronotum": [
+     "后头可能略长，前胸背板略宽。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头褐色，触角周围与鼻端较浅；",
+     "触角、足与其余体锈黄色。",
+     "触角 13 节：第 3 节长于第 2 节；"
+    ],
+    "color": [
+     "触角、足与其余体锈黄色。"
+    ],
+    "head": [
+     "头褐色，触角周围与鼻端较浅；",
+     "头在鼻基与头顶有数根刚毛；"
+    ],
+    "measurements": [
+     "体长 3—3.5 mm；",
+     "头长频数峰 1.40—1.45 mm（原文排印的区间数字被 OCR 损坏作「1.55—1.55」，故只取频数峰）；",
+     "头宽 0.75—0.95 mm（量 51 头）。"
+    ],
+    "pilosity": [
+     "头在鼻基与头顶有数根刚毛；",
+     "腹部背板几乎完全光滑，具一列后缘刚毛，腹板另有毛。"
+    ],
+    "pronotum": [
+     "前胸背板前部几乎成直角上翘，前缘不凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "横带前角、唇基、上颚基部、上唇与触角周围锈黄；",
+     "头宽卵形，在触角高度最宽；",
+     "触角 14 节：第 3 节约等于第 2 节或略长；"
+    ],
+    "color": [
+     "矢状缝白色；"
+    ],
+    "fontanelle": [
+     "囟孔长三角形；"
+    ],
+    "head": [
+     "头宽卵形，在触角高度最宽；"
+    ],
+    "labrum": [
+     "横带前角、唇基、上颚基部、上唇与触角周围锈黄；"
+    ],
+    "mandibles": [
+     "唇基基片短而隆起相当强，隆起部分不达中等大小的上颚髁。"
+    ],
+    "pilosity": [
+     "头被极细毛；",
+     "腹部背板有毛，具少数长后缘刚毛（背板上的刚毛短）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文以 Eutermes mojosensis 新种 发表，图 20 为蚁后头部与兵蚁头部；",
+   "该种是本属中兵蚁头长、头宽变异曲线被逐头测量的类群之一（51 头）。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes mojosensis",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Zoologischen Museum in Berlin 5(1): 1—324.",
+   "id": "S0607",
+   "locator": "pp. 230—232, Fig. 20"
+  },
+  "status": "ok",
+  "zh": "莫霍斯象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-mojosensis/",
  "rank": "species",
  "subspecies": [],

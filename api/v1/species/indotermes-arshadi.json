@@ -31,6 +31,72 @@
  },
  "isTypeSpecies": false,
  "latin": "Indotermes arshadi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14—15 节（15 节时第 2 节长为第 3 节的两倍）。"
+    ],
+    "color": [
+     "头与体褐色，带红或烟色色调；",
+     "腹部端部淡黄色，一条白色纵纹自前胸背板伸至第 9 腹背板。"
+    ],
+    "eyes": [
+     "复眼与单眼缺。"
+    ],
+    "head": [
+     "头部密被短毛，并有少量长刚毛；"
+    ],
+    "labrum": [
+     "上唇有数根略长的毛。",
+     "上唇小，舌形，长略大于宽。"
+    ],
+    "legs": [
+     "足跗节 3 节；",
+     "胫节端距式 2:2:2。"
+    ],
+    "mandibles": [
+     "上颚粗壮，短于头（长 1.51—1.68 mm），基部有数根细微的毛；"
+    ],
+    "measurements": [
+     "头近长方形（头长（length to base of mandibles）2.72—2.91 mm，最大头宽 2.66—2.93 mm），大而厚重，强烈下口式，两侧微凸；",
+     "上颚粗壮，短于头（长 1.51—1.68 mm），基部有数根细微的毛；",
+     "后颏短（长 1.12—1.27 mm），棍棒形，端部三分之一处膨大。",
+     "前胸背板多毛，远小于头（长 0.69—0.77、宽 1.06—1.18 mm），强烈鞍形，前叶远长于后叶；"
+    ],
+    "pilosity": [
+     "头部密被短毛，并有少量长刚毛；",
+     "后唇基被毛与头相同；"
+    ],
+    "postmentum": [
+     "后颏短（长 1.12—1.27 mm），棍棒形，端部三分之一处膨大。"
+    ],
+    "pronotum": [
+     "前胸背板多毛，远小于头（长 0.69—0.77、宽 1.06—1.18 mm），强烈鞍形，前叶远长于后叶；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头部近长方形，粗大厚重，强烈下口式；",
+   "无复眼与单眼；",
+   "触角 14—15 节；",
+   "前胸背板强烈鞍形，前叶远长于后叶，前缘凸出、无中缺；",
+   "跗节 3 节，胫节端距式 2:2:2。",
+   "有翅成虫与工蚁原文均记为未知。",
+   "原文记有翅成虫（Imago）与工蚁（Worker）均为未知；",
+   "模式产地孟加拉国 Adampur。"
+  ],
+  "genus": "indotermes",
+  "latin": "Indotermes arshadi",
+  "source": {
+   "citation": "Roonwal & Chhotani 1989, Fauna of India: Isoptera",
+   "id": "S0561",
+   "locator": "条目"
+  },
+  "status": "ok",
+  "zh": "阿沙德印白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/indotermes-arshadi/",
  "rank": "species",
  "subspecies": [],

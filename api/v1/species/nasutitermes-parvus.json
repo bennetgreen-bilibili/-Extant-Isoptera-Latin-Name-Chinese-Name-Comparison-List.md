@@ -31,6 +31,54 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes parvus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 11 节。"
+    ],
+    "color": [
+     "头灰烟黄褐；",
+     "腹背板着色极淡。"
+    ],
+    "head": [
+     "头前方凹陷；",
+     "头长（不含喙）0.76；",
+     "头高 0.48；",
+     "头宽 0.69；"
+    ],
+    "legs": [
+     "前足胫节长 0.54；"
+    ],
+    "mandibles": [
+     "上颚游离部退化。"
+    ],
+    "measurements": [
+     "体型很小，体长不足 3 毫米。",
+     "量度（毫米及指数，采自模式采集 No. 314、和乐岛的一头典型兵蚁）：头连喙长 1.20；",
+     "头长（不含喙）0.76；",
+     "头宽 0.69；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "体型很小，体长不足 3 毫米；",
+   "头形特殊——喙峰突出、头前方凹陷，喙基明显收窄，喙基两侧各有一个前端尖的明显突起；",
+   "上颚游离部退化；",
+   "触角 11 节。",
+   "以此可与菲律宾其他种乃至作者所知的本属其他种区分。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes parvus",
+  "source": {
+   "citation": "Light S. F. & Wilson F. J. 1936. The nasute termites of the Philippines. The Philippine Journal of Science 60: 461–520.",
+   "id": "S0537",
+   "locator": "pp. 504–505 / The-nasute-termites-of-the-Philippines"
+  },
+  "status": "ok",
+  "zh": "微象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-parvus/",
  "rank": "species",
  "subspecies": [],

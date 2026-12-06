@@ -1,0 +1,45 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角与前胸背板褐色；",
+    "触角 13 节，较 G. admirabilus 短，稍长于头连鼻；",
+    "触角第 3 节长 0.20；"
+   ],
+   "color": [
+    "头黑色带深紫光泽至深红木色；",
+    "其余背板淡褐；",
+    "腹板与足黄褐。"
+   ],
+   "head": [
+    "头长（不含鼻）1.33；"
+   ],
+   "mandibles": [
+    "上颚刺状，端部中央稍下方仅余一微弱齿痕。"
+   ],
+   "measurements": [
+    "量度（mm；",
+    "头长（不含鼻）1.33；"
+   ],
+   "pronotum": [
+    "触角与前胸背板褐色；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 G. admirabilus 的区别：鼻背面轮廓凹度较小而不呈波状；",
+  "触角 13 节且较短；",
+  "上颚仅余微弱齿痕；",
+  "体壁几丁化较弱、腹部细长而不呈驼背状。"
+ ],
+ "genus": "grallatotermes",
+ "latin": "Grallatotermes splendidus",
+ "source": {
+  "citation": "Light S. F. & Wilson F. J. 1936. The Nasute Termites of the Philippines. The Philippine Journal of Science 60(4): 461-520. https://archive.org/details/philippine-journal-of-science_1936-08_60_4",
+  "id": "S0549",
+  "locator": "pp. 461—462（Text fig. 6）；pp. 478—479（量度表）"
+ },
+ "status": "ok",
+ "zh": "华美高跷白蚁"
+}

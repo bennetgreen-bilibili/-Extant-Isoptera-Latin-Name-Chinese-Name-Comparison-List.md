@@ -31,6 +31,79 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes gracilis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12 节，第 2 节与第 3 节等长，第 4 节远长于第 3 节；"
+    ],
+    "color": [
+     "头与触角暗黄，象鼻红褐；",
+     "腹部与足禾草色。"
+    ],
+    "head": [
+     "头圆形，象鼻细长圆锥形，其前表面与头顶同一平面；"
+    ],
+    "mandibles": [
+     "上颚端部尖，退化。"
+    ],
+    "measurements": [
+     "量度：全长 3.00—3.50 mm；",
+     "头连象鼻长 1.59 mm；",
+     "头长（不含象鼻）0.84 mm；",
+     "头宽 0.93 mm；",
+     "前胸背板宽 0.47 mm。"
+    ],
+    "pilosity": [
+     "腹部背板仅有显微细毛，间以少量刺毛。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前缘双叶。",
+     "前胸背板宽 0.47 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角与足黄白。",
+     "触角 14 节，第 2 节最长，约为第 4 节的两倍，第 4 节短于第 3 节；"
+    ],
+    "color": [
+     "头圆形，背缝明显、色白；"
+    ],
+    "head": [
+     "头圆形，背缝明显、色白；"
+    ],
+    "measurements": [
+     "量度：头长 3.00 mm；",
+     "头宽 1.03 mm；",
+     "前胸背板宽 0.56 mm。"
+    ],
+    "pilosity": [
+     "头与腹部毛被与兵蚁相同。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前缘双叶。",
+     "前胸背板宽 0.56 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头圆形，具细长圆锥形象鼻，象鼻前表面与头顶在同一平面；",
+   "触角 12 节，第 2 节与第 3 节等长，第 4 节远长于第 3 节；",
+   "前胸背板鞍形，前缘浅双叶。",
+   "工蚁头圆形，背缝明显、色白，唇基基部明显膨大，触角 14 节。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes gracilis",
+  "source": {
+   "citation": "Oshima, M. 1916. A collection of termites from the Philippine Islands. Philippine Journal of Science, Section D, 11: 351–367.",
+   "id": "S0531",
+   "locator": "pp. 362–363"
+  },
+  "status": "ok",
+  "zh": "细瘦象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-gracilis/",
  "rank": "species",
  "subspecies": [],

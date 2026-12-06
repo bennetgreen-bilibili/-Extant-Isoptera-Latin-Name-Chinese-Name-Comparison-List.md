@@ -31,6 +31,72 @@
  },
  "isTypeSpecies": true,
  "latin": "Armitermes armiger",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "上颚第 1 齿大于第 2 齿，或与之等长，后者触角为 14 节；",
+     "触角 14—15 节，在前一种情形下第 3 节远长于其余各节，在后一种情形下则短于第 2 节。"
+    ],
+    "eyes": [
+     "复眼大小多变；",
+     "单眼大小与位置不一。"
+    ],
+    "mandibles": [
+     "上颚第 1 齿大于第 2 齿，或与之等长，后者触角为 14 节；"
+    ],
+    "wings": [
+     "与 Cornitermes 的有翅成虫差别很小，头平均较小，体型也略小。",
+     "胸部和翅如 Cornitermes，但翅上第 1 肘脉支明显比后续各支粗壮；",
+     "翅膜有时具弱刻点。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13—14 节。"
+    ],
+    "labrum": [
+     "上唇短而相对宽。"
+    ],
+    "mandibles": [
+     "上颚常很强地弯曲；"
+    ],
+    "pronotum": [
+     "前胸背板通常比 Cornitermes 更呈鞍形，前叶常较短，其余同该属。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14—15 节。"
+    ],
+    "color": [
+     "头小，与身体其余部分同色，多少呈五边形圆钝。"
+    ],
+    "mandibles": [
+     "上颚第 1 齿几乎总是长于第 2 齿。"
+    ],
+    "pronotum": [
+     "前胸背板同兵蚁。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫与 Cornitermes 的差别很小，只是头和体型平均略小，触角 14—15 节；",
+   "兵蚁的头呈梨形，向前拉成或短或长的锥状额管，额腺孔位于管的端部，额腺很大，触角 13—14 节，前胸背板比 Cornitermes 更呈鞍形、前叶常较短。",
+   "工蚁体色浅，头小。",
+   "Holmgren 1912 把本属分为 Armitermes s. str.、Curvitermes 与 Rhynchotermes 三个亚属。"
+  ],
+  "genus": "armitermes",
+  "latin": "Armitermes armiger",
+  "source": {
+   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
+   "id": "S0033",
+   "locator": "pp. 53—54（archive.org 项 biostor-184513 页面图像）"
+  },
+  "status": "ok",
+  "zh": "具戟戟白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/armitermes-armiger/",
  "rank": "species",
  "subspecies": [],

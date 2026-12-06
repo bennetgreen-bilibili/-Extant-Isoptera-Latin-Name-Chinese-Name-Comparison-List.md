@@ -31,6 +31,108 @@
  },
  "isTypeSpecies": true,
  "latin": "Occultitermes occultus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "已知最小的澳洲种，体色淡。",
+     "头部栗色，后唇基黏土色，上唇淡橙黄，胸部与腹部稍淡于头，腹面、足与翅赭黄褐色。"
+    ],
+    "eyes": [
+     "单眼小、窄，与复眼相距很远（Fig. 144）。",
+     "单眼长 0.07；"
+    ],
+    "fontanelle": [
+     "囟点通常长而窄，前方隐约分叉。"
+    ],
+    "mandibles": [
+     "上颚（Fig. 145）顶齿明显长于其后的齿。"
+    ],
+    "measurements": [
+     "量度（原文该段 OCR 严重残缺，仅能辨出）：头长（至额唇基缝）0.47；",
+     "前翅长 6.75；"
+    ],
+    "pilosity": [
+     "前胸背板密被毛，前缘微波状，后缘明显波状。"
+    ],
+    "pronotum": [
+     "前胸背板密被毛，前缘微波状，后缘明显波状。",
+     "前胸背板长 0.31—0.37；",
+     "前胸背板宽 0.58—0.66；"
+    ],
+    "wings": [
+     "前翅长 6.75；",
+     "前翅宽 1.65—1.75；",
+     "具翅长、去翅长与头长（至上唇端）等项数字未能辨读。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "大形（原文首次描述）：与 E. dilucidus 最近缘，区别在于触角仅 11 节；",
+     "触角 12 节；",
+     "第 3 节较第 2 节短得多且较窄，为全触角最小者；"
+    ],
+    "color": [
+     "头部淡黄色，喙色稍深，触角、胸部与足淡麦秆色。"
+    ],
+    "head": [
+     "头（Figs. 148、149）很小，头顶具少数长毛，喙上具许多较短的毛，两侧与后部宽圆，最宽处在中部，向前明显收窄后又稍加宽至喙，背面侧视明显凸，喙约为头其余部分长的三分之二强，端部五分之四呈圆柱形。",
+     "头长（至喙端）1.43／0.91—0.99；",
+     "头宽 0.84／0.55；"
+    ],
+    "measurements": [
+     "量度（大形／小形）：全长 3.75／2.30—2.60；",
+     "头长（至喙端）1.43／0.91—0.99；",
+     "头宽 0.84／0.55；"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.44／0.29—0.33。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节；"
+    ],
+    "color": [
+     "头部淡黄色，前胸背板与足色更淡。"
+    ],
+    "head": [
+     "头长（至上唇端）0.73—0.75；",
+     "头长（至额唇基缝）0.40；",
+     "头宽 0.55—0.58；"
+    ],
+    "labrum": [
+     "头长（至上唇端）0.73—0.75；"
+    ],
+    "measurements": [
+     "量度：全长 2.20—2.38；",
+     "头长（至额唇基缝）0.40；",
+     "头宽 0.55—0.58；"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.33—0.35。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文（Hill 1942）沿用 Hill 1927 年以 Mirotermes occultus 描述的组合，模式产地北领地 Koolpinyah。",
+   "有翅成虫为已知最小的澳洲白蚁，体色淡；",
+   "兵蚁（原文首次描述）小形亦为最小的澳洲种，最近 E. perlevis。"
+  ],
+  "genus": "occultitermes",
+  "latin": "Occultitermes occultus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes occultus (Hill)（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "藏隐白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/occultitermes-occultus/",
  "rank": "species",
  "subspecies": [],

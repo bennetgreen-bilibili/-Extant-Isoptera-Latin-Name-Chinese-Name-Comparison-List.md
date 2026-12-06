@@ -1,0 +1,65 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角基节突出；",
+    "触角 13 节，各节延长，第 3 节与第 1 节等长，且超过第 2 节的两倍长，第 4 节短于第 3 节之半并与第 5 节等长；"
+   ],
+   "color": [
+    "腹背板灰色，腹板灰黄。"
+   ],
+   "head": [
+    "头宽卵形，短；",
+    "喙粗壮而显著延长，其前表面与头前表面形成明显弧线；"
+   ],
+   "measurements": [
+    "头宽卵形，短；",
+    "量度：头连喙长 2.19 毫米；",
+    "去喙头长 1.22 毫米；",
+    "前胸背板宽 0.53 毫米。"
+   ],
+   "pronotum": [
+    "头与前胸背板褐黄；",
+    "前胸背板马鞍形，前缘中央凹入；",
+    "前胸背板宽 0.53 毫米。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 3 节短于第 2 节的两倍长，第 4 节短于第 2、5 节；"
+   ],
+   "fontanelle": [
+    "囟点三角形；"
+   ],
+   "head": [
+    "头壳缝明显、发白；"
+   ],
+   "labrum": [
+    "上唇密被微毛。"
+   ],
+   "measurements": [
+    "量度：前胸背板宽 0.69 毫米。"
+   ],
+   "pilosity": [
+    "体色与毛被似兵蚁，前胸背板稍浅；"
+   ],
+   "pronotum": [
+    "体色与毛被似兵蚁，前胸背板稍浅；",
+    "前胸背板马鞍形，前缘中央几乎不凹。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "本种最近的近缘种为 Eutermes (Hirtitermes) hirtiventris Holmgren，但本种兵蚁头壳密被刺状毛，而后者头壳裸净。"
+ ],
+ "genus": "hirtitermes",
+ "latin": "Hirtitermes spinocephalus",
+ "source": {
+  "citation": "Oshima M. 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8(3): 553–585.",
+  "id": "S0570",
+  "locator": "pp. 574–575 / Notes-on-a-collection-of-termites-from-the-East-Indian-Archipelago"
+ },
+ "status": "ok",
+ "zh": "刺头多毛白蚁"
+}

@@ -1,0 +1,62 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角相当短，12 节；"
+   ],
+   "color": [
+    "头浅黄色，鼻褐色；",
+    "体污白色，透出肠内容物。"
+   ],
+   "mandibles": [
+    "上颚无端piece。"
+   ],
+   "measurements": [
+    "量度：体长 2.3 mm；",
+    "头连鼻 1.46 mm，不连鼻 0.84 mm；",
+    "头宽 0.8 mm；",
+    "前胸背板宽 0.41 mm。"
+   ],
+   "pilosity": [
+    "头疏被显微细毛，另有若干较长刚毛；",
+    "腹板毛较长，并有一列后缘刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前缘不凹入。",
+    "前胸背板宽 0.41 mm。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节，第 2 节长等于第 3、4 节之和，第 3 节最短，与第 4 节分界不完全。"
+   ],
+   "color": [
+    "头白黄色，具黄色头盖板；",
+    "体色如兵蚁。"
+   ],
+   "fontanelle": [
+    "囟位于中部稍后；"
+   ],
+   "measurements": [
+    "量度：体长 2.5 mm；",
+    "头宽 0.87 mm；",
+    "前胸背板宽 0.45 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘不凹。",
+    "前胸背板宽 0.45 mm。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "leucopitermes",
+ "latin": "Leucopitermes leucops",
+ "source": {
+  "citation": "Holmgren, N.F. (1914) Wissenschaftliche Ergebnisse einer Forschungsreise nach Ostindien, ausgeführt im Auftrage der Kgl. Preuss. Akademie der Wissenschaften zu Berlin von H. v. Buttel-Reepen. III. Termiten aus Sumatra, Java, Malacca und Ceylon. Zoologische Jahrbücher, Abteilung für Systematik, Ökologie und Geographie der Tiere, 36(2-3), 229–290.",
+  "id": "S0524",
+  "locator": "p. 252—253"
+ },
+ "status": "ok",
+ "zh": "白脸白脸白蚁"
+}

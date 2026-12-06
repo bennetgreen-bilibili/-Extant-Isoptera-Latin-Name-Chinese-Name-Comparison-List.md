@@ -1,0 +1,44 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "体色淡褐，触角 14 节，翅不着色，足淡褐至深褐色。"
+   ],
+   "measurements": [
+    "平均去翅体长 3.93 mm ± 0.24，平均体连翅长 7.08 mm ± 0.29，平均前翅长 5.43 mm ± 0.21，平均后翅长 5.32 mm ± 0.30。"
+   ]
+  },
+  "soldier": {
+   "color": [
+    "头壳黄色，上颚深褐色至黑色；",
+    "体色淡黄至白色。"
+   ],
+   "head": [
+    "头壳长方形，通常长大于宽；"
+   ],
+   "mandibles": [
+    "上颚弯曲角：smac1 = 10.7° ± 2.21，smac2 = 27.27° ± 2.65。"
+   ],
+   "measurements": [
+    "平均头长 1.41 mm ± 0.13，平均头宽 0.78 mm ± 0.05，头长与头宽之比 1.793 ± 0.09。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头壳小，平均头长（至头壳侧缘）1.407 mm，平均头宽 0.78 mm，头长与头宽之比 1.793。",
+  "有翅成虫体色淡褐，翅不着色，体连翅长平均 7.080 mm，去翅体长平均 3.93 mm。",
+  "分飞期估计为 2 月至 5 月，与 R. flavipes（11 月至次年 4 月）、R. virginicus 与 R. malletei（均 5 月有记录）部分重叠。",
+  "分布于美国东南部的大西洋沿岸平原林地与南岸平原土壤区，模式产地为佐治亚州 McIntosh 县 Sapelo 岛；",
+  "在皮德蒙特土壤区多次采样未发现。"
+ ],
+ "genus": "reticulitermes",
+ "latin": "Reticulitermes nelsonae",
+ "source": {
+  "citation": "Lim, S. Y.; Forschler, B. T.; 2012. Reticulitermes nelsonae, a New Species of Subterranean Termite (Rhinotermitidae) from the Southeastern United States. Insects 3(1): 62-90. DOI 10.3390/insects3010062",
+  "id": "S0513",
+  "locator": "§4.1 鉴别、§4.2 描述（Systematics 节）"
+ },
+ "status": "ok",
+ "zh": "纳尔逊散白蚁"
+}

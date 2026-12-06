@@ -1,0 +1,46 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {},
+  "soldier": {
+   "antennae": [
+    "头壳自上观呈梨形，前 1/3 处收缩，触角窝之后侧观凸出；",
+    "触角 11 节，节式 2<3>4≤5；"
+   ],
+   "color": [
+    "头壳红褐色，象鼻颜色更深；"
+   ],
+   "head": [
+    "头壳自上观呈梨形，前 1/3 处收缩，触角窝之后侧观凸出；"
+   ],
+   "mandibles": [
+    "上颚具小齿突。"
+   ],
+   "pilosity": [
+    "头顶刚毛数目种间不同：O. monomorphus 仅 6 根长刚毛，O. panamae 与 O. formosulus 则为多数散生的长、短刚毛。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 12 节；"
+   ],
+   "measurements": [
+    "肠瓣骨化部很长、管状，两圈之间隔以近 1 mm 的平滑角质。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁单型，是该属的命名由来。",
+  "兵蚁触角少于 13 节。",
+  "后肠构造在等翅目中独一无二：P1 经一条很长、管状的 P2 与 P3 相连，P2 弯转约 180°，两端骨化皆弱。"
+ ],
+ "genus": "obtusitermes",
+ "latin": "Obtusitermes bacchanalis",
+ "source": {
+  "citation": "Scheffrahn, R. H., Roisin, Y., Wang, C., Bourguignon, T. & Hellemans, S. 2025. Obtusitermes monomorphus, a new termite species (Blattodea: Termitidae: Nasutitermitinae) from Panama. Zootaxa 5583(3): 567–578.",
+  "id": "S0097",
+  "locator": "pp. 572–574（种级 treatment，含属级比较）"
+ },
+ "status": "ok",
+ "zh": "酒神钝白蚁"
+}

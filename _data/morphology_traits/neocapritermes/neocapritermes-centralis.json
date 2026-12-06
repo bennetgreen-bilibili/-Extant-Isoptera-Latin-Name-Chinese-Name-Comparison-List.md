@@ -1,0 +1,54 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 15—16 节，与 C. (N.) donginotus Snyder 者大致相同。"
+   ],
+   "color": [
+    "头淡黄至淡黄褐，具明显的深色纵中线；",
+    "上唇与头同色，微呈三叶状，中部略收窄。",
+    "前胸背板白而带黄，前缘色较深、明显凹入，散布长毛；"
+   ],
+   "head": [
+    "头后部较宽，散布颇长的毛。",
+    "头前部宽 1.1；",
+    "头后部宽 1.2；"
+   ],
+   "labrum": [
+    "上唇与头同色，微呈三叶状，中部略收窄。"
+   ],
+   "legs": [
+    "后足胫节长 0.8；"
+   ],
+   "mandibles": [
+    "上颚漆黑，扭曲；",
+    "左上颚长于右上颚。",
+    "头连上颚长 3.5—3.6；",
+    "头不连上颚长 2.0；",
+    "左上颚长 1.6；"
+   ],
+   "measurements": [
+    "量度（mm）：兵蚁全体长 6.75；"
+   ],
+   "postmentum": [
+    "后颏细长，中部不比前端窄多少。"
+   ],
+   "pronotum": [
+    "前胸背板白而带黄，前缘色较深、明显凹入，散布长毛；",
+    "前胸背板长 0.7；",
+    "前胸背板宽 0.7。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "neocapritermes",
+ "latin": "Neocapritermes centralis",
+ "source": {
+  "citation": "Snyder T. E. 1932. Two new termites from Costa Rica. Proceedings of the Entomological Society of Washington 34: 98–100. https://archive.org/details/biostor-84334",
+  "id": "S0683",
+  "locator": "p. 99—100（Two-new-termites-from-Costa-Rica）"
+ },
+ "status": "ok",
+ "zh": "中部新扭白蚁"
+}

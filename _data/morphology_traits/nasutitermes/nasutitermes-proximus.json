@@ -1,0 +1,27 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节略长于第 2 节，其余各节延长。"
+   ],
+   "measurements": [
+    "体长 4.3 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原文以 Eutermes arenarius subsp. proximus 发表，原始描述为简短拉丁鉴别，仅记上述两项；",
+  "产地巴西 Coxipó。",
+  "Holmgren 1910 曾将它作为独立种重新描述并给出检索表位置（p. 249）。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes proximus",
+ "source": {
+  "citation": "Silvestri, F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia comparata della R. Università di Torino 16(389).",
+  "id": "S0092",
+  "locator": "p. 7 (nr. 50)"
+ },
+ "status": "ok",
+ "zh": "最新象白蚁"
+}

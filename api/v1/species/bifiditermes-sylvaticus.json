@@ -27,6 +27,71 @@
  },
  "isTypeSpecies": false,
  "latin": "Bifiditermes sylvaticus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15–20 节；"
+    ],
+    "color": [
+     "浅褐至深褐色；",
+     "翅透明、略具虹彩，通常覆无色乳突，少数具色素；"
+    ],
+    "eyes": [
+     "眼径 0.37–0.64 mm，单眼通常接触复眼；"
+    ],
+    "mandibles": [
+     "左上颚第三缘齿前缘明显长于第一、二缘齿后缘（不超过 1.5 倍）；",
+     "右上颚臼板明显小于第二缘齿后缘；"
+    ],
+    "pronotum": [
+     "前胸背板与头等宽或稍宽；"
+    ],
+    "wings": [
+     "中脉与肘脉在翅缝后共柄；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 10–18 节，第三节最长、棒状；"
+    ],
+    "color": [
+     "眼大，着色或无色；"
+    ],
+    "head": [
+     "头长而厚，两侧直、平行；"
+    ],
+    "legs": [
+     "腿节不膨大。"
+    ],
+    "mandibles": [
+     "上颚长，外侧几乎直，近端部弯曲，具基瘤，齿式多变；"
+    ],
+    "measurements": [
+     "头长而厚，两侧直、平行；"
+    ],
+    "pronotum": [
+     "前胸背板横拱，前缘深凹或宽凹，两侧圆；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 Epicalotermes、Bicornitermes 近缘；",
+   "有翅成虫左上颚第三缘齿前缘较 Epicalotermes 短；",
+   "兵蚁头较厚，上颚弯曲不如 Epicalotermes 强；",
+   "Bicornitermes 兵蚁头更短、更截形，上颚短，前胸背板前缘具锯齿。"
+  ],
+  "genus": "bifiditermes",
+  "latin": "Bifiditermes sylvaticus",
+  "source": {
+   "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
+   "id": "S0021",
+   "locator": "pp. 366–368"
+  },
+  "status": "ok",
+  "zh": "森林双裂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/bifiditermes-sylvaticus/",
  "rank": "species",
  "subspecies": [],

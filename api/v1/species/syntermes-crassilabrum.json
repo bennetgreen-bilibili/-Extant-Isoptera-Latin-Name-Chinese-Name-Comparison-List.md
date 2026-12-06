@@ -31,6 +31,39 @@
  },
  "isTypeSpecies": false,
  "latin": "Syntermes crassilabrum",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 19—20 节。"
+    ],
+    "head": [
+     "头壳延长，两侧向前微收缩或近平行；",
+     "头后缘近圆。"
+    ],
+    "labrum": [
+     "上唇大而肉质，长大于宽，角圆；"
+    ],
+    "postmentum": [
+     "后颏不收缩。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "最相似的兵蚁是 S. brevimalatus，后者上颚更短、头更延长、头部与胸部毛更少、两上颚缘齿更小。",
+   "本种兵蚁的显著特征是上唇大而肉质。"
+  ],
+  "genus": "syntermes",
+  "latin": "Syntermes crassilabrum",
+  "source": {
+   "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+   "id": "S0163",
+   "locator": "p. 478"
+  },
+  "status": "ok",
+  "zh": "厚唇聚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-crassilabrum/",
  "rank": "species",
  "subspecies": [],

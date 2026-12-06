@@ -31,6 +31,67 @@
  },
  "isTypeSpecies": true,
  "latin": "Ekphysotermes kalgoorliensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "翅暗烟色，径脉很短；"
+    ],
+    "eyes": [
+     "大型种，以大的复眼与单眼（图 318）及头、胸、腹部很短而密的毛为显著特征。",
+     "整体外观与 M. jarmuranus 相似，但以体型更大、复眼与单眼更大、囟更宽、触角分节不同及无长毛而易区别。",
+     "复眼与单眼很大且突出；",
+     "单眼长不比宽大多少（0.17 × 0.20）。",
+     "复眼最大直径 0.44；",
+     "单眼长 0.20—0.22；"
+    ],
+    "head": [
+     "头长（至上唇端）1.32—1.39；",
+     "头长（至额唇基缝）0.73—0.80；",
+     "头宽 1.35；"
+    ],
+    "labrum": [
+     "头长（至上唇端）1.32—1.39；"
+    ],
+    "mandibles": [
+     "上颚如图 319。"
+    ],
+    "measurements": [
+     "量度（mm）：去翅体长 5.50—6.00；",
+     "头长（至额唇基缝）0.73—0.80；",
+     "头宽 1.35；",
+     "前翅长 8.90—9.60；",
+     "连翅体长原文 OCR 作「-±2.00」，数字残缺，未强行转录。"
+    ],
+    "pronotum": [
+     "前胸背板很大，约与头等宽，明显宽大于长，前方明显凹，前侧角窄，两侧收窄至波状后缘。",
+     "前胸背板长 0.69—0.73；",
+     "前胸背板宽 1.32—1.35；"
+    ],
+    "wings": [
+     "翅暗烟色，径脉很短；",
+     "中脉行于翅中部以上，不分叉，很靠近肘脉。",
+     "前翅长 8.90—9.60；",
+     "前翅宽 2.65—2.90。",
+     "连翅体长原文 OCR 作「-±2.00」，数字残缺，未强行转录。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "ekphysotermes",
+  "latin": "Ekphysotermes kalgoorliensis",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Mirotermes (Mirotermes) kalgoorliensis sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "卡尔古利瘤突白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ekphysotermes-kalgoorliensis/",
  "rank": "species",
  "subspecies": [],

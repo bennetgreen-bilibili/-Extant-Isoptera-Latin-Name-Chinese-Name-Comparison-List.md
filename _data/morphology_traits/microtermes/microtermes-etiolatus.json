@@ -1,0 +1,51 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3、4 节最短且近等长，第 1、2、5 节近等长。"
+   ],
+   "color": [
+    "头壳橙黄至橙色，刚毛基部散布许多微小的淡色刻点；",
+    "中斑、前唇基与触角淡黄色，触角前两节较深、两侧褐色；",
+    "后唇基、上唇、体与足黄色；"
+   ],
+   "eyes": [
+    "复眼上方刚毛多，眼后少，均不超出复眼隆起；",
+    "头盖缝的分叉不接触单眼，主干不完整。",
+    "复眼与单眼卵形，单眼不接触复眼；"
+   ],
+   "head": [
+    "前胸背板明显比头壳浅。",
+    "头壳后缘弧形、均匀圆；"
+   ],
+   "labrum": [
+    "后唇基、上唇、体与足黄色；",
+    "上唇长小于宽；"
+   ],
+   "measurements": [
+    "翅超出体后，约为体长的…（原文此处数字残缺）。"
+   ],
+   "pilosity": [
+    "前胸背板刚毛多，无淡色十字纹，前缘与后缘微凹；"
+   ],
+   "pronotum": [
+    "前胸背板明显比头壳浅。",
+    "前胸背板刚毛多，无淡色十字纹，前缘与后缘微凹；"
+   ],
+   "wings": [
+    "翅超出体后，约为体长的…（原文此处数字残缺）。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "microtermes",
+ "latin": "Microtermes etiolatus",
+ "source": {
+  "citation": "Microtermes in East Africa (Isoptera: Termitidae: Macrotermitinae) (1997) ［Zenodo 镜像：10.5281/zenodo.16060443］",
+  "id": "S0647",
+  "locator": "种级描述节「Microtermes etiolatus Fuller」，IMAGO 段（全文 pp. 123–171）"
+ },
+ "status": "ok",
+ "zh": "苍白小白蚁"
+}

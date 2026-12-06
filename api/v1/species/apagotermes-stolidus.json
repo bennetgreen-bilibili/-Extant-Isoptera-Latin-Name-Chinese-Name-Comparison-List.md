@@ -31,6 +31,49 @@
  },
  "isTypeSpecies": true,
  "latin": "Apagotermes stolidus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "eyes": [
+     "单眼靠近复眼。"
+    ],
+    "legs": [
+     "前胫节具 3 枚端距，第三距几与另两距等大。"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.55，Ra/Ri 0.67–0.71；"
+    ],
+    "measurements": [
+     "小型，W 0.74 mm。"
+    ]
+   },
+   "worker": {
+    "legs": [
+     "前胫节中等膨大，Ti/Tw 3.84，具 3 枚端距，第三距约为另两距之半。"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.52，Ra/Ri 0.67；"
+    ],
+    "measurements": [
+     "甚小，W 0.58 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "体型小，可与许多属区分，包括工蚁肠瓣表面相似的善白蚁属（Amicotermes）。",
+   "有翅成虫与 Astratotermes obstructus 相似，但后者后唇基稍长、中后胸背板更宽、单眼更近复眼。"
+  ],
+  "genus": "apagotermes",
+  "latin": "Apagotermes stolidus",
+  "source": {
+   "citation": "Sands W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology Supplement 18: 1–244. doi 10.5962/p.192782.",
+   "id": "S0005",
+   "locator": "pp. 155–156"
+  },
+  "status": "ok",
+  "zh": "愚蠢疲白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/apagotermes-stolidus/",
  "rank": "species",
  "subspecies": [],

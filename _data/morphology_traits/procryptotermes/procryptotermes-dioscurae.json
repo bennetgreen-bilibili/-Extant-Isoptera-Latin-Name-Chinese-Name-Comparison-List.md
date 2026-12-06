@@ -1,0 +1,67 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 16–18 节；"
+   ],
+   "color": [
+    "红褐至褐色；"
+   ],
+   "eyes": [
+    "眼小，径 0.34–0.39 mm，单眼接触复眼；"
+   ],
+   "legs": [
+    "爪间突存在。"
+   ],
+   "mandibles": [
+    "左上颚第一、二缘齿基部远小于第三缘齿，第三缘齿前缘约为第一、二缘齿后缘的 1.5 倍；",
+    "右上颚臼板明显短于第二缘齿后缘；"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽或更宽；"
+   ],
+   "wings": [
+    "径分脉 4–5 支，第一支约在翅长 1/3 处；",
+    "中脉弱、未骨化，在翅近端一半位于径分脉与肘脉之间，约在翅中部或更后弯向径分脉；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "头前侧具两对角状突：一对位于唇基侧缘附近、触角窝前，另一对由颏下侧向前下延伸；",
+    "触角 11–16 节，第三节通常长棒状、长于第二节，P. rapae 第三节短于第二节；"
+   ],
+   "head": [
+    "头长，两侧几乎平行；",
+    "额与头顶间有明显脊，P. fryeri 及少数种脊中央有浅 U 形缺刻，部分种脊较弱或缺；",
+    "头前侧具两对角状突：一对位于唇基侧缘附近、触角窝前，另一对由颏下侧向前下延伸；"
+   ],
+   "legs": [
+    "腿节不膨大。"
+   ],
+   "mandibles": [
+    "上颚长 1.28–1.58 mm，基部厚、具瘤，多数种有齿，P. fryeri 无齿；"
+   ],
+   "measurements": [
+    "头长，两侧几乎平行；",
+    "上颚长 1.28–1.58 mm，基部厚、具瘤，多数种有齿，P. fryeri 无齿；"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽，明显横拱，前缘浅凹或深凹；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫与 Cryptotermes 各方面相似；",
+  "兵蚁上颚较长、头额盾状程度较低，前胸背板前缘平直、不呈锯齿状。"
+ ],
+ "genus": "procryptotermes",
+ "latin": "Procryptotermes dioscurae",
+ "source": {
+  "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
+  "id": "S0021",
+  "locator": "pp. 376–378"
+ },
+ "status": "ok",
+ "zh": "迪奥斯屈阿前砂白蚁"
+}

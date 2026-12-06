@@ -31,6 +31,57 @@
  },
  "isTypeSpecies": true,
  "latin": "Aciculitermes aciculatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12 节，第 3 节短于第 2 节。"
+    ],
+    "color": [
+     "头宽 0.8 mm，淡黄白色（ochroleucous）。"
+    ],
+    "legs": [
+     "后足不达腹端。"
+    ],
+    "measurements": [
+     "体长 3.5 mm，细长。",
+     "头宽 0.8 mm，淡黄白色（ochroleucous）。"
+    ],
+    "postmentum": [
+     "后颏长几等于宽。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶隆起但极短。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "color": [
+     "头淡黄白色。"
+    ],
+    "measurements": [
+     "体长 4 mm，细长。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "若虫触角 14 节。",
+   "分布：婆罗洲（砂拉越）。",
+   "模式标本编号 No. 447。"
+  ],
+  "genus": "aciculitermes",
+  "latin": "Aciculitermes aciculatus",
+  "source": {
+   "citation": "Haviland G. D. 1898. Observations on Termites; with Descriptions of new Species. Journal of the Linnean Society of London, Zoology 26: 308–440. https://doi.org/10.1111/j.1096-3642.1898.tb00405.x",
+   "id": "S0555",
+   "locator": "p. 426"
+  },
+  "status": "ok",
+  "zh": "针状针白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/aciculitermes-aciculatus/",
  "rank": "species",
  "subspecies": [],

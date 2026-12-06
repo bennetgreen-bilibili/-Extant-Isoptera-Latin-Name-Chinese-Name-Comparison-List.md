@@ -27,6 +27,97 @@
  },
  "isTypeSpecies": false,
  "latin": "Heterotermes indicola",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角、下唇、腹部背板较淡。",
+     "触角 16—18 节，第 3 与第 4 节几等长。"
+    ],
+    "color": [
+     "头与胸部草黄至浅褐；"
+    ],
+    "eyes": [
+     "单眼极小、点状，与复眼相距为其长径的两倍。"
+    ],
+    "fontanelle": [
+     "囟小、点状、圆形。"
+    ],
+    "head": [
+     "头近方形，两侧弱圆，后缘较强圆。",
+     "前胸背板梯形，窄于含眼头宽，前缘与后缘几乎直，仅弱内凹。"
+    ],
+    "labrum": [
+     "上唇与上颚属 Heterotermes 型。"
+    ],
+    "mandibles": [
+     "上唇与上颚属 Heterotermes 型。"
+    ],
+    "pilosity": [
+     "头与前胸背板疏被毛，腹部被毛中等。",
+     "翅弱被毛，脉序属 Heterotermes 型。"
+    ],
+    "pronotum": [
+     "前胸背板梯形，窄于含眼头宽，前缘与后缘几乎直，仅弱内凹。"
+    ],
+    "wings": [
+     "翅弱被毛，脉序属 Heterotermes 型。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14—16 节（一般为 15 节），第 3 节变异，或短于或长于第 2 节，与第 4 节等长或更长。"
+    ],
+    "color": [
+     "头淡黄至褐黄。",
+     "囟不明显，具褐色管；",
+     "囟腺区淡黄。"
+    ],
+    "fontanelle": [
+     "囟不明显，具褐色管；",
+     "囟腺区淡黄。"
+    ],
+    "head": [
+     "头淡黄至褐黄。",
+     "头长方形，明显长于宽；"
+    ],
+    "labrum": [
+     "上唇披针形，端部具透明刺状尖。"
+    ],
+    "mandibles": [
+     "上颚长、剑状，外缘较直，端部弱内弯。"
+    ],
+    "measurements": [
+     "头长方形，明显长于宽；"
+    ],
+    "pilosity": [
+     "头与前胸背板具少数长毛与若干短毛，腹部被毛较密。"
+    ],
+    "postmentum": [
+     "后颏棒状，较长，最宽处在棒部。"
+    ],
+    "pronotum": [
+     "头与前胸背板具少数长毛与若干短毛，腹部被毛较密。",
+     "前胸背板近梯形，前缘中部弱凹；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫头与胸部草黄至浅褐，前胸背板梯形、窄于含眼头宽，翅弱被毛；",
+   "兵蚁头长方形、明显长于宽，后缘圆，上颚长而呈剑状，触角 14—16 节（多为 15 节）。",
+   "原文正文未给量度，量度另见原文表 14、15。"
+  ],
+  "genus": "heterotermes",
+  "latin": "Heterotermes indicola",
+  "source": {
+   "citation": "Mukherjee et al., Memoirs of the Zoological Survey of India: Termite (Isoptera) fauna of the Himalaya",
+   "id": "S0670",
+   "locator": "条目"
+  },
+  "status": "ok",
+  "zh": "印度异白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-indicola/",
  "rank": "species",
  "subspecies": [],

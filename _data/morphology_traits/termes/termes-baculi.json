@@ -1,0 +1,65 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "触角略伸过上颚端部，淡黄，具浅色环纹，14 节，向端部逐渐变长；"
+   ],
+   "head": [
+    "头长方形，背面观两侧直、角圆，红黄；",
+    "上颚比头略长，向下弯，外侧三分之一处稍宽，基部宽而上方凹陷；"
+   ],
+   "labrum": [
+    "上唇长方形，前角具小而尖的突起。"
+   ],
+   "mandibles": [
+    "上颚形状特殊，狭、棒状，无齿，背面观几直，通常交叉，位于舌端之前；",
+    "上颚比头略长，向下弯，外侧三分之一处稍宽，基部宽而上方凹陷；"
+   ],
+   "measurements": [
+    "头长方形，背面观两侧直、角圆，红黄；"
+   ],
+   "pilosity": [
+    "额向前上方伸出一个很尖的、被毛的尖突。"
+   ],
+   "pronotum": [
+    "前胸背板比头窄，前缘中部微凹；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "头有一条细白线，自中部伸至触角窝与后头。",
+    "触角 14 节，第 3、4 节约等长，短于相邻各节。"
+   ],
+   "color": [
+    "头小，淡黄；",
+    "上唇之后的额部白色；"
+   ],
+   "labrum": [
+    "上唇之后的额部白色；"
+   ],
+   "mandibles": [
+    "右上颚第一齿明显，但比第二齿大不多；",
+    "左上颚第一齿仅略大，第三齿成一小尖突出，第四齿约与第一齿等大而端部圆。"
+   ],
+   "measurements": [
+    "体长形，酒精中极透明；"
+   ],
+   "pronotum": [
+    "前胸背板前缘成平缓的弧，中部不凹。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁与工蚁曾在腐烂木材中与 Eutermes fuscotibialis 的兵蚁、工蚁一同出现。"
+ ],
+ "genus": "termes",
+ "latin": "Termes baculi",
+ "source": {
+  "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. https://archive.org/details/bub_gb_nyUqAAAAYAAJ",
+  "id": "S0118",
+  "locator": "条目（Monographie-der-Termiten-Afrikas）"
+ },
+ "status": "ok",
+ "zh": "巴舍尔白蚁"
+}

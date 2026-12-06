@@ -1,0 +1,46 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 17 节，第 3 节短于第 4 节，第 4 节短于第 2 节。",
+    "复眼退化为触角基后方的黑点。"
+   ],
+   "color": [
+    "头大，红黄色；",
+    "上颚除基部附近外黑色；"
+   ],
+   "eyes": [
+    "复眼退化为触角基后方的黑点。"
+   ],
+   "mandibles": [
+    "上颚除基部附近外黑色；",
+    "齿式与 T. schmitzi 很相似，但上颚较细。"
+   ],
+   "measurements": [
+    "量度（mm）：头连上颚长 6.21，头至下唇端长 4.25，头宽 2.89，触角长 2.45，前胸背板长 0.97，前胸背板宽 1.92，后足胫节长 2.27，左上颚长 1.84。"
+   ],
+   "pilosity": [
+    "前部疏生数根刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘与后缘均凹入。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 T. schmitzi 近缘，但头两侧更圆、上颚更细；",
+  "T. rectanguloides 体型较小；",
+  "T. badius 头稍宽且两侧向前收狭更明显；",
+  "T. monodon 同模标本的头宽比例更大、上颚更粗。"
+ ],
+ "genus": "odontotermes",
+ "latin": "Odontotermes bequaerti",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57 (Article VII). file: _unpublished/文库/Termites-of-the-Belgian-Congo-and-the-Cameroon/part-001.txt",
+  "id": "S0075",
+  "locator": "p. 454（Text Fig. 16）"
+ },
+ "status": "ok",
+ "zh": "贝奎特土白蚁"
+}

@@ -31,6 +31,58 @@
  },
  "isTypeSpecies": true,
  "latin": "Chasitermes pax",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "worker": {
+    "antennae": [
+     "触角 14 节（节序 2>3≈4<5）。"
+    ],
+    "color": [
+     "头壳与触角淡黄色；"
+    ],
+    "head": [
+     "侧视头壳背面微凸，后唇基中度隆起。"
+    ],
+    "legs": [
+     "前足胫节中度膨大，后半部有约十余根粗壮后侧刚毛，侧面与前表面兼有细长和较短刚毛。",
+     "后足胫节长 0.67—0.77；",
+     "前足胫节长 0.53—0.67、宽 0.12—0.18；",
+     "前足胫节宽长比 0.21—0.30。"
+    ],
+    "mandibles": [
+     "上颚端齿很突出；",
+     "左上颚 M1 呈三角形，短于端齿；",
+     "右上颚端齿与左者等长但更窄，M1 与 M2 等长。"
+    ],
+    "measurements": [
+     "量度（mm，10 头工蚁）：头长至两侧上颚基 0.70—0.77；"
+    ],
+    "pilosity": [
+     "头被约 50 根较长的（0.1 mm）刚毛及少数短刚毛；",
+     "前胸背板约 20 根长刚毛，主要集中在边缘，另有少数短毛。",
+     "前足胫节中度膨大，后半部有约十余根粗壮后侧刚毛，侧面与前表面兼有细长和较短刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板约 20 根长刚毛，主要集中在边缘，另有少数短毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "肠瓣盔具未硬化的长方形垫、肠瓣座有管状延伸、中肠舌显著呈球形，这三项性状的组合在 Apicotermitinae 各属中为 C. pax 独有。",
+   "已知仅工蚁，有翅成虫未知；",
+   "现仅知于特立尼达北部山脉，工蚁在石块下采集，肠内食物为土壤有机质。"
+  ],
+  "genus": "chasitermes",
+  "latin": "Chasitermes pax",
+  "source": {
+   "citation": "Scheffrahn R.H. & Carrijo T.F. 2023. Chasitermes pax, a new genus and species of soldierless termite (Termitidae, Apicotermitinae) from the island of Trinidad. ZooKeys 1139: 127-136.",
+   "id": "S0062",
+   "locator": "pp. 129-133（Figs 1-4，Table 1）"
+  },
+  "status": "ok",
+  "zh": "和平蔡斯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/chasitermes-pax/",
  "rank": "species",
  "subspecies": [],

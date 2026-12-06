@@ -1,0 +1,53 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角淡黄，12—13 节；",
+    "触角长 1.61—1.93 mm；"
+   ],
+   "color": [
+    "头红褐，侧面轮廓平直，象鼻基部有很轻微的隆起；",
+    "触角淡黄，12—13 节；",
+    "前缘带褐色。"
+   ],
+   "head": [
+    "通常在象鼻基部有 4 根刚毛，头顶 2 根。"
+   ],
+   "legs": [
+    "后足胫节长 1.25—1.35 mm。"
+   ],
+   "measurements": [
+    "量度：全长 4.00—4.20 mm；",
+    "头长 1.48—1.70 mm；",
+    "头宽 0.80—1.00 mm；",
+    "触角长 1.61—1.93 mm；",
+    "前胸背板宽 0.38—0.55 mm；"
+   ],
+   "pilosity": [
+    "通常在象鼻基部有 4 根刚毛，头顶 2 根。",
+    "前胸背板具少量刚毛和许多短毛；",
+    "背板覆长毛，边缘另有较长的刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板具少量刚毛和许多短毛；",
+    "前胸背板宽 0.38—0.55 mm；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 N. surinamensis 接近，但头比例上更窄、象鼻略粗、体型小得多；",
+  "与 N. hubbardi 的区别在于头部没有微毛。",
+  "触角 12—13 节，13 节时第 3 节长于第 4 节，第 4 节略长于第 2 节；",
+  "象鼻色深于头，比例上很大而粗厚。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes comstockae",
+ "source": {
+  "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6: 291–459.",
+  "id": "S0083",
+  "locator": "pp. 390–391"
+ },
+ "status": "ok",
+ "zh": "科姆斯托克象白蚁"
+}

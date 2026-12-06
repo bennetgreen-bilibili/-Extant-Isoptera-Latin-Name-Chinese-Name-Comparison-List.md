@@ -27,6 +27,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Incisitermes galapagoensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "口器、触角、足与腹面较浅；"
+    ],
+    "color": [
+     "前胸背板远宽于长，略窄于头，后缘圆，背面中央有一条浅色线。"
+    ],
+    "eyes": [
+     "头相当宽，复眼位于中点之前，单眼存在。"
+    ],
+    "measurements": [
+     "翅远比体长，相当宽，端部尖；"
+    ],
+    "pronotum": [
+     "前胸背板远宽于长，略窄于头，后缘圆，背面中央有一条浅色线。"
+    ],
+    "wings": [
+     "翅近透明，亚前缘脉及其分支褐，前缘区略染暗。",
+     "翅远比体长，相当宽，端部尖；",
+     "亚前缘脉直到翅中点之后才分枝；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "量度：含翅体长 9.5 mm，体长 5 mm。",
+   "采集：Wenman 岛，12 月，数头。",
+   "原文只描述有翅成虫；",
+   "作者在 Termitidae 一节开头说明该岛所采两种白蚁均与已知种不同，并指出中美洲区系了解更充分后可能发现这两种亦分布于该区。"
+  ],
+  "genus": "incisitermes",
+  "latin": "Incisitermes galapagoensis",
+  "source": {
+   "citation": "Banks, N. 1901. Papers from the Hopkins Stanford Galapagos Expedition, 1898—1899. V. Entomological results (5). Thysanura and Termitidae. Proceedings of the Washington Academy of Sciences 3: 541—556.",
+   "id": "S0654",
+   "locator": "pp. 544—545（Calotermes galapagoensis 新种），图 55、56（p. 545）"
+  },
+  "status": "ok",
+  "zh": "加拉帕戈斯楹白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-galapagoensis/",
  "rank": "species",
  "subspecies": [],

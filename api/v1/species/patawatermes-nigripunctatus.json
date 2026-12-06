@@ -82,6 +82,59 @@
  },
  "isTypeSpecies": false,
  "latin": "Patawatermes nigripunctatus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "color": [
+     "硬化部位深褐，密布数千根微小刚毛。"
+    ],
+    "eyes": [
+     "复眼与单眼大。",
+     "fontanelle 小至中等，位于复眼前缘水平。"
+    ],
+    "head": [
+     "头壳具约 100 根稀疏长刚毛。"
+    ],
+    "pilosity": [
+     "硬化部位深褐，密布数千根微小刚毛。",
+     "头壳具约 100 根稀疏长刚毛。",
+     "前胸背板伸长，具数十根长刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板伸长，具数十根长刚毛。"
+    ]
+   },
+   "worker": {
+    "legs": [
+     "上颚与前胫节形态见原文图 5C、5D。"
+    ],
+    "mandibles": [
+     "上颚与前胫节形态见原文图 5C、5D。"
+    ],
+    "measurements": [
+     "中至大型，头宽 0.69–1.1 mm（属级量度）。"
+    ],
+    "pilosity": [
+     "头壳淡黄、圆，散布微小刚毛与约 100 根长刚毛；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 Grigiotermes 很相似，但可由工蚁肠瓣 armature 的形状清楚区分；",
+   "此外工蚁 P1 虽膨大，程度不及 Grigiotermes。",
+   "同一批形态标准（体壁、上颚、消化道与肠瓣）也可将本属与其余南美无兵蚁白蚁属区分。"
+  ],
+  "genus": "patawatermes",
+  "latin": "Patawatermes nigripunctatus",
+  "source": {
+   "citation": "Bourguignon T.; Roisin Y. 2016. Towards a revision of the Neotropical soldierless termites (Isoptera: Termitidae): redescription of the genus Grigiotermes Mathews and description of five new genera. Zoological Journal of the Linnean Society 176(1): 15–35. https://doi.org/10.1111/zoj.12305",
+   "id": "S0054",
+   "locator": "Patawatermes Bourguignon & Roisin, gen. nov. (genus treatment, pp. 23–26 per journal pagination; treatment text read from Zenodo deposit)"
+  },
+  "status": "ok",
+  "zh": "黑点帕塔瓦白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/patawatermes-nigripunctatus/",
  "rank": "species",
  "subspecies": [],

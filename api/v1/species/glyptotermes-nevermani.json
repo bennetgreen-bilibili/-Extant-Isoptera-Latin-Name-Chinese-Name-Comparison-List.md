@@ -27,6 +27,57 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes nevermani",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角浅黄（基部较深），10—12 节，通常 11 节，各节向端部变长变宽（楔形），具长毛；"
+    ],
+    "color": [
+     "头浅黄，前部较深（黄褐），长大于宽，柱状，后方仅略宽于前方；",
+     "上颚深红褐、端部漆黑，宽，向端部收窄、尖且内弯；",
+     "前胸背板黄色（边缘较深），前缘宽而浅凹，后缘近直，前角高，两侧向后成角变窄；",
+     "前胸腹板突黄色。",
+     "足白色带黄，股节膨大，具长毛。"
+    ],
+    "mandibles": [
+     "上颚深红褐、端部漆黑，宽，向端部收窄、尖且内弯；",
+     "左上颚近端部具一枚尖缘齿，前部具一具尖端的磨齿及较宽的磨面；",
+     "右上颚中部具尖齿，磨面近似 K. (G.) —— Snyder。"
+    ],
+    "postmentum": [
+     "后颏长，中部宽约为前部最宽处之半。"
+    ],
+    "pronotum": [
+     "前胸背板黄色（边缘较深），前缘宽而浅凹，后缘近直，前角高，两侧向后成角变窄；",
+     "前胸腹板突黄色。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "量度：整个兵蚁长 5—6.25 mm；",
+   "含颚头长 2.5—2.7 mm；",
+   "去颚头长（至前缘）1.8—1.9 mm；",
+   "左上颚长 0.95 mm；",
+   "前胸背板长 0.6—0.7 mm；",
+   "后足胫节长 0.9 mm；",
+   "头宽（背面）前部 1.2 mm、后部 1.25 mm；",
+   "头中部高 1.2 mm；",
+   "前胸背板宽 1—1.05 mm。",
+   "模式产地哥斯达黎加 Irazú 火山西坡，海拔 1500 m；",
+   "据 3 头兵蚁与若虫描述，有翅成虫未知。"
+  ],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes nevermani",
+  "source": {
+   "citation": "Journal of the Washington Academy of Sciences, 16 (1926)",
+   "id": "S0742",
+   "locator": "Kalotermes (Glyptotermes) nevermani, new species 条目"
+  },
+  "status": "ok",
+  "zh": "内韦曼树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-nevermani/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,91 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节短于第 2 节而与第 4 节等长。"
+   ],
+   "eyes": [
+    "复眼相当大，平凸，不突出；",
+    "单眼与额面同高（内缘不隆起），与复眼距离小于其直径；"
+   ],
+   "fontanelle": [
+    "囟明显，相当靠后。"
+   ],
+   "labrum": [
+    "上唇中部宽于基部，无几丁质横带。"
+   ],
+   "legs": [
+    "胫节第 3 端距退化。"
+   ],
+   "mandibles": [
+    "上颚具 Termes 式武装，基部不过度突出。"
+   ],
+   "pronotum": [
+    "前胸背板小，鞍形极弱，前缘直；"
+   ],
+   "wings": [
+    "前翅鳞略长于后翅鳞；",
+    "前翅中脉直接自翅鳞发出，后翅中脉自径分脉发出。",
+    "去翅个体不大于兵蚁；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3 节仅微长于第 2 节，第 2 节略长于第 4 节。"
+   ],
+   "fontanelle": [
+    "囟极弱，约在头中部；"
+   ],
+   "head": [
+    "头卵形，向前微收窄，平凸，向前至上唇处变平；"
+   ],
+   "labrum": [
+    "头卵形，向前微收窄，平凸，向前至上唇处变平；",
+    "上唇近三角形，无透明端尖。"
+   ],
+   "mandibles": [
+    "上颚镰状弯曲，锐尖，基部大，中部相当短，端部长，其基部略呈齿状加宽；"
+   ],
+   "pronotum": [
+    "前胸背板相当小，鞍形很强（几成直角）上折，前叶与后部等长；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "头卵形，在触角处最宽；",
+    "触角 14 节，第 2 节与第 3 节等长并略长于第 4 节。"
+   ],
+   "fontanelle": [
+    "囟相当靠后。"
+   ],
+   "head": [
+    "头卵形，在触角处最宽；"
+   ],
+   "mandibles": [
+    "左上颚具齿的内缘缩短，磨区强度突出，约如 Hamitermes。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形强，前叶长于后部。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫与兵蚁、工蚁均知。",
+  "有翅成虫头宽卵形，复眼大而平凸、不突出，单眼与额面同高，囟明显而相当靠后，后唇基基片远短于其宽度之半；",
+  "触角 15 节。",
+  "兵蚁头卵形、向前微收窄，无眼，囟极弱，上唇近三角形而无透明端尖，上颚镰状弯曲、中部每侧具 2 个小齿，亚颏中部强烈驼峰状隆起；",
+  "触角 14 节；",
+  "前胫 3 距、中后胫各 2 距。",
+  "工蚁后唇基基片透镜状、相当强隆起，触角 14 节。"
+ ],
+ "genus": "prohamitermes",
+ "latin": "Prohamitermes hosei hosei",
+ "source": {
+  "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
+  "id": "S0033",
+  "locator": "pp. 78–79（Gattung Prohamitermes n. g.；Imago、Soldat、Arbeiter）"
+ },
+ "status": "ok",
+ "zh": "指名亚种"
+}

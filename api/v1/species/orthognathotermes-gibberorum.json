@@ -31,6 +31,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Orthognathotermes gibberorum",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "head": [
+     "背面观头侧平行。",
+     "头壳表面被密集短毛层。"
+    ],
+    "mandibles": [
+     "上颚第二型，中部有齿状突。"
+    ],
+    "pilosity": [
+     "后颏有刚毛与稀疏短毛。",
+     "前胸背板前缘与后缘有刚毛，表面散布短毛；",
+     "中胸背板与后胸背板后缘有刚毛；",
+     "腹部背片与腹片密被刚毛，后缘有些直立刚毛。"
+    ],
+    "postmentum": [
+     "后颏有刚毛与稀疏短毛。"
+    ],
+    "pronotum": [
+     "前胸背板前缘与后缘有刚毛，表面散布短毛；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁上颚第二型，与其他同型种的区别是整个头壳表面的短毛层更密。",
+   "与 O. heberi 很接近，头背方两处隆起在同巢个体间有变化。"
+  ],
+  "genus": "orthognathotermes",
+  "latin": "Orthognathotermes gibberorum",
+  "source": {
+   "citation": "Rocha M. M.; Cancello E. M. 2009. Revision of the Neotropical termite genus Orthognathotermes Holmgren (Isoptera: Termitidae: Termitinae). 10.11646/zootaxa.2280.1.1",
+   "id": "S0228",
+   "locator": "p. 7（treatment 6213683）"
+  },
+  "status": "ok",
+  "zh": "驼背直颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-gibberorum/",
  "rank": "species",
  "subspecies": [],

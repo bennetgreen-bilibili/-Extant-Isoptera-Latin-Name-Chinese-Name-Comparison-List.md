@@ -1,0 +1,52 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 17 节。"
+   ],
+   "eyes": [
+    "单眼大，与复眼很靠近。"
+   ],
+   "mandibles": [
+    "上颚第 1 齿大于第 2 齿。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13—15 节。"
+   ],
+   "labrum": [
+    "上唇长，具界限清晰的透明端部。"
+   ],
+   "mandibles": [
+    "左上颚中部至多 2 齿。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14—15（16）节。"
+   ],
+   "mandibles": [
+    "上颚第 1 齿长于第 2 齿。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "Holmgren 1912 以新亚属名义在 Cornitermes 属下建立 Labiotermes。",
+  "有翅成虫复眼大，单眼大而紧靠复眼，触角 17 节，上颚第 1 齿大于第 2 齿；",
+  "兵蚁额管相对短，上唇长、端部透明且界限清晰，触角 13—15 节，左上颚中部至多 2 齿；",
+  "工蚁触角 14—15（16）节，上颚第 1 齿长于第 2 齿。",
+  "原文再分两群：一群兵蚁触角 15 节、左上颚有 2 枚中齿、右上颚基齿与中齿分离；",
+  "另一群有翅成虫未知、兵蚁触角 13 节、左上颚无中齿、右上颚基齿与中齿融合。"
+ ],
+ "genus": "labiotermes",
+ "latin": "Labiotermes guasu",
+ "source": {
+  "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
+  "id": "S0033",
+  "locator": "p. 50（archive.org 项 biostor-184513 页面图像）"
+ },
+ "status": "ok",
+ "zh": "大厚唇白蚁"
+}

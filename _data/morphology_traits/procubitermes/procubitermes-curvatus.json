@@ -1,0 +1,95 @@
+{
+ "basis": "species",
+ "castes": {
+  "nymph": {
+   "antennae": [
+    "触角 15 节，第 2 节约为第 3 节的两倍长；"
+   ],
+   "color": [
+    "草黄色，复眼色素少。"
+   ],
+   "legs": [
+    "第 2 对足胫节的外端刺细尖。"
+   ],
+   "measurements": [
+    "量度：体长 7 毫米，翅芽 0.94 毫米。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 2 节略长于第 3 节，第 3 节比第 4 节长 0.5 倍，第 5 节几比第 4 节长 0.5 倍。",
+    "触角长 2.15；"
+   ],
+   "color": [
+    "体草黄色，头赭色，上颚除基部外黑色（腹部因肠内食物而显色）。"
+   ],
+   "head": [
+    "头略长于宽，粗厚，前方近乎垂直截断；",
+    "头长 1.75，头宽 1.38；"
+   ],
+   "labrum": [
+    "上唇近方形，前缘中部宽圆，两侧角短而突出、较狭、锐。"
+   ],
+   "legs": [
+    "足毛少，第 2 对足胫节外端刺颇长而粗壮。",
+    "后足胫节 1.04。"
+   ],
+   "mandibles": [
+    "上颚略长于头，渐细，弯曲不大，端部锐。",
+    "上颚长 1.56；"
+   ],
+   "measurements": [
+    "量度（毫米）：体长 6；",
+    "头长 1.75，头宽 1.38；"
+   ],
+   "pronotum": [
+    "前胸背板前叶中缘深凹。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 2 节略长于第 3 节；",
+    "触角长 1.54；"
+   ],
+   "color": [
+    "体草黄色，头乳白色，腹部因食物内容呈灰色。"
+   ],
+   "head": [
+    "头宽 1.04；"
+   ],
+   "legs": [
+    "后足胫节 0.91。"
+   ],
+   "measurements": [
+    "量度（毫米）：体长 5.5；",
+    "头宽 1.04；"
+   ],
+   "pronotum": [
+    "前胸背板前叶中缘浅凹。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "本种以体型较大、有翅成虫（蚁后）中胸与后胸后角呈锐角、兵蚁上颚较短而与他种区分。",
+  "另记一变种（var. sinuosa，据 Ibadan 标本）：兵蚁上颚稍长、弯曲稍小，上唇前缘切凹更深，头前部深浅不一；",
+  "Kakoulima 所采标本体略大，兵蚁头锈色而前部多少变暗。",
+  "蚁后（Regina）：体栗色，头栗色，唇基橙栗色，腹板带浅褐色、前部乳白，膜片乳白，侧板具红色小点。",
+  "头的小窗（囟）部分环绕颅顶、颜色较浅；",
+  "唇基相当膨大；",
+  "复眼相当大而明显突出；",
+  "单眼与复眼之间的距离小于单眼长径。",
+  "模式标本触角不完全，第 2 节约为第 3 节的两倍长，第 3 节较狭、略短于第 4 节。",
+  "前胸背板后缘浅波状；",
+  "中胸与后胸向后方渐略收狭，后缘凹入较深，后角锐。",
+  "足具刚毛，第 2 对足的外端刺稍粗壮。"
+ ],
+ "genus": "procubitermes",
+ "latin": "Procubitermes curvatus",
+ "source": {
+  "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9. https://archive.org/details/bollettinodellab9191415rscufo",
+  "id": "S0534",
+  "locator": "pp. 109–111 / Contribuzione-alla-conoscenza-dei-Termitidi-e-Termitofili-dell’Africa-occidentale"
+ },
+ "status": "ok",
+ "zh": "弯曲原方白蚁"
+}

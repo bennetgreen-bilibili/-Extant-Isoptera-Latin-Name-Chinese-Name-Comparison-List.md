@@ -1,0 +1,27 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "wings": [
+    "前翅径分脉高度合并，相邻的上分支间距窄；",
+    "前翅肩缝（humeral suture）呈明显的弧状凸出，较 Blattotermes 更弯；",
+    "后翅臀叶发达。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "翅脉层面的属级特征：前翅径分脉合并程度高、相邻上分支间距窄；",
+  "前翅肩缝（humeral suture）较 Blattotermes 更弯、更凸；",
+  "后翅具发达的臀叶，原文称臀叶为本属及其近缘属的特征；",
+  "径分脉紧凑，中脉更靠近径分脉而远离前肘脉，据此可把仅有翅的标本归入本属。"
+ ],
+ "genus": "mastotermes",
+ "latin": "Mastotermes darwiniensis",
+ "source": {
+  "citation": "Emerson, A. E. 1965. A review of the Mastotermitidae (Isoptera), including a new fossil genus from Brazil. American Museum Novitates 2236: 1–46.",
+  "id": "S0039",
+  "locator": "pp. 10, 24–25, 31–32"
+ },
+ "status": "ok",
+ "zh": "达尔文澳白蚁"
+}

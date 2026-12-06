@@ -31,6 +31,95 @@
  },
  "isTypeSpecies": false,
  "latin": "Noditermes wasambaricus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 6 节约与第 2 节等长，第 5、3、4 节较短，一般按此顺序依次变短，第 3 与第 5 节有时等长。"
+    ],
+    "fontanelle": [
+     "额部在囟的上方向前突出的程度有变化，额面略向后倾。"
+    ],
+    "head": [
+     "（额…）几乎可见至头的两侧；",
+     "头长 1.32／1.19—1.39；",
+     "头宽 —／1.13—1.25；"
+    ],
+    "labrum": [
+     "上唇前缘凹入，凹入深度略大于其长度之半，两叉的端部圆。"
+    ],
+    "legs": [
+     "后足胫节长 0.85／0.85—0.95 mm。"
+    ],
+    "mandibles": [
+     "上颚细，大部分长度上近于平直，左上颚基部一半的弯曲略大于右上颚，两颚端部都轻微内弯且尖；",
+     "左上颚基部附近的齿扁平，大于右上颚相应的齿（后者为钝尖）；",
+     "右上颚的磨区前部圆，左上颚的磨区略向前伸，前角呈二尖，小的下尖为锐尖。",
+     "量度（形态模／范围，10 号兵蚁，采自 6 个群体）：头连上颚长 2.87／2.63—3.00；",
+     "左上颚长 1.63／1.46—1.65；"
+    ],
+    "measurements": [
+     "量度（形态模／范围，10 号兵蚁，采自 6 个群体）：头连上颚长 2.87／2.63—3.00；",
+     "头长 1.32／1.19—1.39；",
+     "头宽 —／1.13—1.25；"
+    ],
+    "postmentum": [
+     "后颏（gulamentum）自下方观向后仅略收狭；"
+    ],
+    "pronotum": [
+     "前胸背板前缘中央凹入。",
+     "前胸背板宽 0.58／0.55—0.58；",
+     "前胸背板长 0.22／0.22—0.29；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节，第 6 节约与第 2 节等长或略短于第 2 节，第 5、3、4 节较短并按此顺序依次变短。"
+    ],
+    "color": [
+     "头淡黄色，触角乳白色，或基部乳白、向端部渐变为淡黄色，足与身体其余部分乳白色。"
+    ],
+    "head": [
+     "后唇基长约为宽的 2/3，明显膨胀，侧面观其上缘与头壳相接处的外角约为直角；",
+     "头宽 0.87／0.83—0.91；"
+    ],
+    "legs": [
+     "后足胫节长 0.73／0.69—0.81 mm。"
+    ],
+    "mandibles": [
+     "左上颚长 0.47／0.46—0.55；"
+    ],
+    "measurements": [
+     "量度（形态模／范围，10 号标本，采自 6 个群体）：头长 0.77／0.75—0.81；",
+     "头宽 0.87／0.83—0.91；"
+    ],
+    "pronotum": [
+     "前胸背板前缘完整（不凹）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫：Noditermes cristifrons (Wasmann) 的囟呈点状、后唇基与头同色；",
+   "N. curvatus (Silvestri) 的前胸背板相对较短，仅略大于其宽度的一半；",
+   "N. lamanianus (Sjöstedt) 的浅色囟区窄得多，单眼较圆、离复眼稍远。",
+   "兵蚁：与 N. indoensis Sjöstedt 最接近，但后者头相对较长、上面凹陷，上颚相对稍长；",
+   "N. aburiensis (Sjöstedt) 与 N. curvatus 兵蚁上颚弯曲更强且相对较短（约与头等长），后颏结节仅为一个小突起；",
+   "N. sinuosus (Silvestri) 兵蚁上颚弯曲更强、仅约与头等长，后颏结节为圆形瘤状；",
+   "N. cristifrons 兵蚁头相对较长、上面凹陷，上颚弯曲更强；",
+   "N. lamanianus 兵蚁上颚弯曲更强且相对稍短。",
+   "此外，上述各种兵蚁的额部均不在囟的上方向前突出。"
+  ],
+  "genus": "noditermes",
+  "latin": "Noditermes wasambaricus",
+  "source": {
+   "citation": "Williams, R. M. C. 1954. New East African Termitinae (Isoptera).（页眉：Mr. R. M. C. Williams on new East African Termitinae (Isoptera)；素材包 source 串 systematic-entomology_1954_23）",
+   "id": "S0743",
+   "locator": "pp. 226—227（Fic. 5 图注，Imago A—E、Soldier F—K）"
+  },
+  "status": "ok",
+  "zh": "瓦森巴拉节白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/noditermes-wasambaricus/",
  "rank": "species",
  "subspecies": [],

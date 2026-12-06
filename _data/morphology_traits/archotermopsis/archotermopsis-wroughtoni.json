@@ -1,0 +1,43 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头壳显著三叶状，向前收窄。",
+    "头宽 3.57—3.85（3.69）；"
+   ],
+   "mandibles": [
+    "Table 5，Ahmad 1955 测值，括注为均值）：头含上颚长 6.37—7.00（6.89）；",
+    "头去上颚长 3.85—4.06（3.94）；"
+   ],
+   "measurements": [
+    "量度（mm；",
+    "头宽 3.57—3.85（3.69）；"
+   ],
+   "postmentum": [
+    "后颏（гуламентум）长 2.52—2.94（2.79）；",
+    "后颏宽 1.05—1.12（1.10）；"
+   ],
+   "pronotum": [
+    "前胸背板据图可自横梯形至几近卵形。",
+    "前胸背板长 1.47—1.54（1.49）；",
+    "前胸背板宽 2.38—2.66（2.51）。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头壳显著三叶状、向前收窄；",
+  "同属 A. deodarae 的头壳向前不收窄，仅中部明显向 pronotum 一方拉长。",
+  "前胸背板自横梯形至几近卵形；",
+  "A. deodarae 的则明显呈六边形、两侧边拉长。"
+ ],
+ "genus": "archotermopsis",
+ "latin": "Archotermopsis wroughtoni",
+ "source": {
+  "citation": "Беляева Н. В. 2004. Новый вид термитов рода Archotermopsis Desneux из Северного Вьетнама (Isoptera, Hodotermitidae, Termopsinae). ",
+  "id": "S0463",
+  "locator": "条目（belyaeva-2004-archotermopsis-kuznetsovi）"
+ },
+ "status": "ok",
+ "zh": "罗夫顿古白蚁"
+}

@@ -1,0 +1,69 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角节数不明。"
+   ],
+   "eyes": [
+    "复眼直径 0.35—0.36 毫米。",
+    "单眼与复眼相接。"
+   ],
+   "legs": [
+    "胫节距 3:3:3。",
+    "跗爪间突缺。"
+   ],
+   "mandibles": [
+    "上颚同 Cryptotermes 属：左上颚第一与第二缘齿合并部的基部远小于第三缘齿；",
+    "右上颚第二缘齿后缘较磨板（molar plate）长（图 50）。"
+   ],
+   "measurements": [
+    "复眼直径 0.35—0.36 毫米。"
+   ],
+   "pronotum": [
+    "前胸背板稍窄于头，或与头等宽。"
+   ],
+   "wings": [
+    "若虫翅芽的中脉弱，行于径分脉与肘脉之间直至翅端。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "腹面颊部（genae）延长，在触角窝下方及前方形成微弱的角状突。",
+    "触角 10—12 节，第 3 节色较深、硬化较重、长且呈棒状。"
+   ],
+   "color": [
+    "复眼清楚，某些种具色素。",
+    "触角 10—12 节，第 3 节色较深、硬化较重、长且呈棒状。"
+   ],
+   "eyes": [
+    "复眼清楚，某些种具色素。"
+   ],
+   "head": [
+    "额与头顶之间无脊；"
+   ],
+   "legs": [
+    "胫节距 3:3:3。"
+   ],
+   "mandibles": [
+    "上颚长，具显著的基部隆起；"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 Incisitermes 属相比：有翅成虫翅脉相似，但跗爪间突（arolium）恒缺，左上颚第一与第二缘齿合并部的后缘远小于第三缘齿；",
+  "兵蚁于触角窝下方及前方有微弱的角状突，头不背腹扁平，上颚细长，股节不膨大。"
+ ],
+ "genus": "allotermes",
+ "latin": "Allotermes paradoxus",
+ "source": {
+  "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 307—408. https://archive.org/details/bulletin-american-museum-natural-history-122-307-408",
+  "id": "S0728",
+  "locator": "条目"
+ },
+ "status": "ok",
+ "zh": "奇异奇白蚁"
+}

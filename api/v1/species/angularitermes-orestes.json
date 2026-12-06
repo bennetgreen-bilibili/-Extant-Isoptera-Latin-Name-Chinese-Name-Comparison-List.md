@@ -31,6 +31,27 @@
  },
  "isTypeSpecies": false,
  "latin": "Angularitermes orestes",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "worker": {
+    "mandibles": [
+     "左上颚：端齿后缘强烈凹入；",
+     "右上颚：端齿后缘强烈凹入；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "angularitermes",
+  "latin": "Angularitermes orestes",
+  "source": {
+   "citation": "NasuteMandibles1987 — Revista brasileira de Zoologia 3(8), 1987：Morphology of the mandibles of the neotropical soil-feeding nasutes",
+   "id": "S0087",
+   "locator": "V.1.b Group 2（figs. 55、57）；V.2（左颚指数）"
+  },
+  "status": "ok",
+  "zh": "俄瑞斯忒斯棱角白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/angularitermes-orestes/",
  "rank": "species",
  "subspecies": [],

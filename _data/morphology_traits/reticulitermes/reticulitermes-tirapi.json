@@ -1,0 +1,33 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头长（至上颚基）1.80—2.20；",
+    "（头部与前胸背板背面观见 Fig. 15，副模。"
+   ],
+   "mandibles": [
+    "头长（至上颚基）1.80—2.20；"
+   ],
+   "measurements": [
+    "量度（5 号）：体长 6.10—6.65；",
+    "前胸背板最大宽 0.80—0.85 mm。"
+   ],
+   "pronotum": [
+    "前胸背板长 0.43—0.52；",
+    "前胸背板最大宽 0.80—0.85 mm。",
+    "（头部与前胸背板背面观见 Fig. 15，副模。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "reticulitermes",
+ "latin": "Reticulitermes tirapi",
+ "source": {
+  "citation": "Bose, G. Termites of North-eastern India.（页眉 BOSE : Termites of North eastern India；Records of the Zoological Survey of India, Occasional Paper No. 171，p. 54；素材包未含出版年，故不填）",
+  "id": "S0648",
+  "locator": "p. 54（第 10 条量度表与 Fig. 15 图注）"
+ },
+ "status": "ok",
+ "zh": "特拉普散白蚁"
+}

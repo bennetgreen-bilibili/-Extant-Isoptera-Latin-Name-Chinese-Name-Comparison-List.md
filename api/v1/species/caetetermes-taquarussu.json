@@ -31,6 +31,43 @@
  },
  "isTypeSpecies": true,
  "latin": "Caetetermes taquarussu",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头壳在触角后急剧收缩，后部球状；"
+    ],
+    "head": [
+     "头壳在触角后急剧收缩，后部球状；"
+    ],
+    "mandibles": [
+     "上颚无端尖，端部有一明显但边界不锐的薄角质斑。"
+    ]
+   },
+   "worker": {
+    "legs": [
+     "足长但短于兵蚁，前足基节外侧有弱隆起。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头在触角后急剧收缩、后部球状，鼻长圆柱形且基部不特别加粗；",
+   "后唇基倾斜，背面观清晰可见；",
+   "上颚无端尖，端部有一明显但边界不锐的薄角质斑。",
+   "工蚁左颚指数 0.49，端齿短于 M1+2，M1+2 切缘波状并以锐缺刻与 M3 相隔；",
+   "足长但短于兵蚁，前足基节外侧有弱隆起（兵蚁为明显隆起）。"
+  ],
+  "genus": "caetetermes",
+  "latin": "Caetetermes taquarussu",
+  "source": {
+   "citation": "Fontes, L. R. 1981. Caetetermes taquarussu, a new genus and species of Ecuadorian nasute (Isoptera, Termitidae, Nasutitermitinae). Revista Brasileira de Entomologia 25(2): 135-140.",
+   "id": "S0085",
+   "locator": "pp. 135-137"
+  },
+  "status": "ok",
+  "zh": "塔夸拉林白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/caetetermes-taquarussu/",
  "rank": "species",
  "subspecies": [],

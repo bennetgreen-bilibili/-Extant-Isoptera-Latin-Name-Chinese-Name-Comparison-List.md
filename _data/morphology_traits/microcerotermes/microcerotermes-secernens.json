@@ -1,0 +1,67 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，末两节超出上颚；"
+   ],
+   "color": [
+    "头黄色，前部红黄色，上颚褐黑而基部黄红；",
+    "触角节淡黄、基部白色；",
+    "足与前胸背板边缘黄白色，腹部发白。",
+    "囟位于额最前三分之一末端，呈浅色斑点，无隆起边缘。"
+   ],
+   "fontanelle": [
+    "与 Microcerotermes parvus 的兵蚁在大小与颜色上相似，区别为上颚齿更强、前胸背板前缘明显具缺刻、具囟。",
+    "囟的形态与 Microcerotermes libericus 相近。",
+    "额自囟区向前略隆起，随后均匀而平缓地向前倾斜下降；",
+    "囟位于额最前三分之一末端，呈浅色斑点，无隆起边缘。"
+   ],
+   "head": [
+    "头长形，两侧平行，后角圆；"
+   ],
+   "labrum": [
+    "上唇宽大于长，五边形，各角圆弧状。"
+   ],
+   "mandibles": [
+    "与 Microcerotermes parvus 的兵蚁在大小与颜色上相似，区别为上颚齿更强、前胸背板前缘明显具缺刻、具囟。",
+    "上颚强状，侧面观直，背面观外缘强弯；",
+    "触角 13 节，末两节超出上颚；"
+   ],
+   "measurements": [
+    "量度：体长（连上颚）4.5 mm，头连上颚 2.1 mm，头不连上颚 1.4 mm，头宽 0.8 mm，上颚（连基部）0.94 mm。",
+    "头长形，两侧平行，后角圆；",
+    "后胫长 0.67 mm。"
+   ],
+   "pilosity": [
+    "足疏生刚毛；"
+   ],
+   "pronotum": [
+    "足与前胸背板边缘黄白色，腹部发白。",
+    "前胸背板前叶窄而短，中央明显具缺刻。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节；"
+   ],
+   "color": [
+    "头淡黄、前部较深，腹部肠内容物呈红灰色透出；"
+   ],
+   "measurements": [
+    "较大者体长 3.5 mm，较小者 3 mm；",
+    "后胫长 0.6 mm。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "microcerotermes",
+ "latin": "Microcerotermes secernens",
+ "source": {
+  "citation": "Schmitz, H. (1917) Drei neue Termiten vom belgischen Kongo. Tijdschrift voor Entomologie, 60, 225–231.",
+  "id": "S0522",
+  "locator": "p. 225—227"
+ },
+ "status": "ok",
+ "zh": "切割锯白蚁"
+}

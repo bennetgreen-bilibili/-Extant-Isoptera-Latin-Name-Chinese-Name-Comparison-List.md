@@ -31,6 +31,58 @@
  },
  "isTypeSpecies": false,
  "latin": "Trinervitermes saudiensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角15节，第2、4、5节约等长，第3、6节约等长且略长于上述各节。"
+    ],
+    "color": [
+     "体色因陈旧干燥标本褪色而不能确定，推测与 T. rapulum 相似。",
+     "腹部第5腹板前缘的浅色“臭腺”斑小；"
+    ],
+    "eyes": [
+     "囟明显，Y 形，侧臂长，几达单眼的一半距离，细但在其他种中终止的位置略膨大；",
+     "单眼中等大小，与眼的距离大于其自身最小直径之半、直至大于其四分之三；"
+    ],
+    "fontanelle": [
+     "囟明显，Y 形，侧臂长，几达单眼的一半距离，细但在其他种中终止的位置略膨大；",
+     "额部在囟之前有两个分叉的凹陷，或二者相连；"
+    ],
+    "head": [
+     "头壳后缘在眼后小于半圆形，紧接眼后微呈波状；",
+     "眼很短，卵形，相对自身直径中度突出，相对头宽则小，头宽与眼长之比 3.5—3.9；",
+     "头顶毛被长短不一，不形成“毡”或“垫”。"
+    ],
+    "mandibles": [
+     "右上颚臼齿板有 7—8 条脊；"
+    ],
+    "measurements": [
+     "眼很短，卵形，相对自身直径中度突出，相对头宽则小，头宽与眼长之比 3.5—3.9；",
+     "量度（1地10头标本）：头宽（含眼）1.61—1.76 mm（平均1.66），眼最大直径0.43—0.48 mm（0.46），单眼0.16—0.18×0.20—0.25 mm（0.17×0.22），单眼至眼0.10—0.13 mm（0.11），前胸背板宽1.38—1.61 mm（1.48），前胸背板长0.84—0.94 mm（0.90），后足胫节长2.04—2.24 mm（2.17），前翅长15.50—16.30 mm（15.73）。"
+    ],
+    "pilosity": [
+     "头顶毛被长短不一，不形成“毡”或“垫”。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 T. dispar、T. rapulum 的区别是眼相对更小、单眼离眼更远、尾须更短；",
+   "除尾须外，同样的性状可与 T. togoensis、T. occidentalis 区分。",
+   "囟的侧臂向两侧宽展，除某些 T. trinervoides 外不同于任何其他 Trinervitermes。",
+   "本种仅知有翅成虫，兵蚁不明。"
+  ],
+  "genus": "trinervitermes",
+  "latin": "Trinervitermes saudiensis",
+  "source": {
+   "citation": "Sands W.A. 1965. A revision of the termite subfamily Nasutitermitinae (Isoptera, Termitidae) from the Ethiopian region. Bulletin of the British Museum (Natural History), Entomology, Supplement.",
+   "id": "S0047",
+   "locator": "Trinervitermes 属修订，T. saudiensis 一节"
+  },
+  "status": "ok",
+  "zh": "沙特三脉白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/trinervitermes-saudiensis/",
  "rank": "species",
  "subspecies": [],

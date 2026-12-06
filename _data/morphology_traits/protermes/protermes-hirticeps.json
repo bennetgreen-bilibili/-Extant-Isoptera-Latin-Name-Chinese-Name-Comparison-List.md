@@ -1,0 +1,33 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3 节有时有分裂的迹象，第 2 节通常几乎与第 3、4 节之和等长；"
+   ],
+   "labrum": [
+    "上唇长，端部圆；"
+   ],
+   "measurements": [
+    "量度（mm）：头长 1.83，头宽 1.05，前胸背板长 0.50、宽 0.83，后足胫节长 0.90，左上颚长 0.63。"
+   ],
+   "pilosity": [
+    "头被毛与刚毛，黄色；",
+    "明显大于 P. prorepens，头比例上更宽且被毛与刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板前缘凹缺。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "protermes",
+ "latin": "Protermes hirticeps",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+  "id": "S0075",
+  "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+ },
+ "status": "ok",
+ "zh": "毛头前白蚁"
+}

@@ -31,6 +31,99 @@
  },
  "isTypeSpecies": false,
  "latin": "Procubitermes wasmanni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节略短于第 4 节，第 4 节短于第 2 节。",
+     "触角长 1.55 mm；"
+    ],
+    "color": [
+     "头深红褐色，每根毛着生处有浅色细点；",
+     "囟点缝状，浅色。",
+     "前胸背板与后唇基同色，后缘凹。",
+     "翅烟色，各脉均明显。"
+    ],
+    "eyes": [
+     "复眼中等大，不甚突出。",
+     "单眼长 0.12 mm，卵形，距复眼 0.05 mm。",
+     "复眼直径 0.30 mm；"
+    ],
+    "fontanelle": [
+     "囟点缝状，浅色。"
+    ],
+    "head": [
+     "后唇基比头略浅，中线极淡。"
+    ],
+    "legs": [
+     "后胫节长 0.95 mm；"
+    ],
+    "measurements": [
+     "单眼长 0.12 mm，卵形，距复眼 0.05 mm。",
+     "体连翅长 11.50 mm；",
+     "体长（去翅）7.30—7.70 mm；",
+     "头长 1.15 mm；",
+     "头宽 1.06 mm；",
+     "触角长 1.55 mm；",
+     "复眼直径 0.30 mm；",
+     "前胸背板长 0.51 mm、宽 0.89 mm；",
+     "后胫节长 0.95 mm；",
+     "前翅长 9.86 mm、宽 2.25 mm。"
+    ],
+    "pronotum": [
+     "前胸背板与后唇基同色，后缘凹。"
+    ],
+    "wings": [
+     "翅烟色，各脉均明显。",
+     "体连翅长 11.50 mm；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角长 2.00 mm；"
+    ],
+    "color": [
+     "头红黄色，额部略深；"
+    ],
+    "head": [
+     "头矩形，短，两侧直而平行；"
+    ],
+    "labrum": [
+     "上唇刻入相当深，具两个略尖的突起。"
+    ],
+    "legs": [
+     "后胫节长 0.89 mm；"
+    ],
+    "mandibles": [
+     "上颚弯曲不甚强，各具一个小基齿。",
+     "头连上颚长 2.60 mm；",
+     "左上颚长 1.50 mm。"
+    ],
+    "measurements": [
+     "头连上颚长 2.60 mm；",
+     "头宽 1.10 mm；",
+     "触角长 2.00 mm；",
+     "前胸背板长 0.25 mm、宽 0.55 mm；",
+     "后胫节长 0.89 mm；",
+     "左上颚长 1.50 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前缘略凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "procubitermes",
+  "latin": "Procubitermes wasmanni",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "沃斯曼原方白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/procubitermes-wasmanni/",
  "rank": "species",
  "subspecies": [],

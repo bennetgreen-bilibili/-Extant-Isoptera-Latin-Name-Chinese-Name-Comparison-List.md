@@ -31,6 +31,86 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes pujiangensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十七节，第三节最小，第四节方形而大于第三节，第五节略小于第四节、几等于第三节，其后逐节稍增大，末节卵形。"
+    ],
+    "color": [
+     "头棕黄，上颚紫褐，颚基部近头色，触角色浅于头，胸、腹及附肢均黄。"
+    ],
+    "head": [
+     "头部稀有长毛，角后毛每侧一枚且较长；",
+     "头宽卵形，两侧几乎平行，后部微宽出。"
+    ],
+    "labrum": [
+     "上唇宽舌状。"
+    ],
+    "mandibles": [
+     "上颚粗壮，颚端较弯；",
+     "左上颚的齿呈三角形，位于内缘近前端三分之一处，齿尖向前，颚基前凹口内另有一细齿；",
+     "右上颚在左上颚齿相应稍后处一小齿，基部及稍前各一微小齿。"
+    ],
+    "measurements": [
+     "头宽卵形，两侧几乎平行，后部微宽出。"
+    ],
+    "pilosity": [
+     "前胸背板周缘及后部有较多长刚毛。"
+    ],
+    "postmentum": [
+     "后颏前后段散布稀疏长毛；",
+     "后颏长几近于宽的二倍，最宽处近后端。"
+    ],
+    "pronotum": [
+     "前胸背板周缘及后部有较多长刚毛。",
+     "前胸背板马鞍形，前后两叶几乎等长；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角十七至十八节，十七节者第三节最短，十八节者第四节最短，第二节长约等于第三、四节之和。"
+    ],
+    "color": [
+     "体黄白，头色略深呈灰黄；"
+    ],
+    "fontanelle": [
+     "囟在头顶中央，为小圆形浅凹而不明显。"
+    ],
+    "head": [
+     "体黄白，头色略深呈灰黄；",
+     "头顶刚毛中等长而较密，头后及两侧毛被较稀。",
+     "头近方形，扁平，侧缘较直，后侧角宽圆并与后缘连成宽弧形。",
+     "囟在头顶中央，为小圆形浅凹而不明显。"
+    ],
+    "legs": [
+     "后足胫节短于头宽。"
+    ],
+    "mandibles": [
+     "左上颚端齿略短于第一缘齿，第二缘齿退化而甚宽矮，第三、四缘齿较短；",
+     "右上颚端齿与第一缘齿几等大而稍短，第二缘齿宽短；"
+    ],
+    "pilosity": [
+     "头顶刚毛中等长而较密，头后及两侧毛被较稀。"
+    ],
+    "pronotum": [
+     "前胸背板呈马鞍状，前叶稍长过后叶；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书学名因排版断行被拆作 Odontotermespujiangen sis，实即 Odontotermes pujiangensis，属名并未改变。"
+  ],
+  "genus": "odontotermes",
+  "latin": "Odontotermes pujiangensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 272 号条目）"
+  },
+  "status": "ok",
+  "zh": "浦江土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-pujiangensis/",
  "rank": "species",
  "subspecies": [],

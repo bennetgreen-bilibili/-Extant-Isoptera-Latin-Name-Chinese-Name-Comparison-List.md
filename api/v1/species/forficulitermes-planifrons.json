@@ -31,6 +31,42 @@
  },
  "isTypeSpecies": true,
  "latin": "Forficulitermes planifrons",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "head": [
+     "头部自背面观近方形，两侧近乎直或微凸，额与头顶较近缘类群为平；"
+    ],
+    "labrum": [
+     "上唇前端具两枚侧尖角及明显凸中叶；"
+    ],
+    "mandibles": [
+     "上颚为咬切式、较直而细长、末端不成钩；",
+     "左上颚基部具一小锐齿，其后为一深而小的角状弯曲、末端成棘状突起。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "上颚似 Basidentitermes 附近的较原始类群；",
+     "右上颚具明显的第二缘齿。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁上唇具两枚侧尖角与一明显凸出的中叶，据此与 Basidentitermes、Proboscitermes、Orthotermes、Profastigitermes、Fastigitermes 近缘；",
+   "是自 Basidentitermes 附近分出的小型奇异类群。"
+  ],
+  "genus": "forficulitermes",
+  "latin": "Forficulitermes planifrons",
+  "source": {
+   "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–49. Forficulitermes pp. 44–47.",
+   "id": "S0100",
+   "locator": "pp. 44–47"
+  },
+  "status": "ok",
+  "zh": "扁额剪白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/forficulitermes-planifrons/",
  "rank": "species",
  "subspecies": [],

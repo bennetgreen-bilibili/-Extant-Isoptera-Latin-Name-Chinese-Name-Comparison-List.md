@@ -1,0 +1,22 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "兵蚁头部黄褐，触角色泽稍淡，胸、腹部及足淡黄白，前胸背板前缘褐色。"
+   ],
+   "head": [
+    "头部近于光裸，象鼻末端生有四枚长毛与数根短毛，头顶后方具二枚长毛，腹部背板之间列有四行纵毛。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes curtinasus",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 409 号条目）"
+ },
+ "status": "ok",
+ "zh": "短鼻象白蚁"
+}

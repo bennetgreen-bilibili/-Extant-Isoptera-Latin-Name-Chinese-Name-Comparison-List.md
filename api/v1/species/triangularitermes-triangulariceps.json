@@ -31,6 +31,35 @@
  },
  "isTypeSpecies": true,
  "latin": "Triangularitermes triangulariceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "腿与触角较长；"
+    ],
+    "head": [
+     "头壳上短毛稀少。"
+    ],
+    "legs": [
+     "腿与触角较长；"
+    ]
+   },
+   "worker": {}
+  },
+  "diagnosis": [
+   "与 Ngauratermes 大型兵蚁在体型、色泽、头壳形状、13 节触角与上颚具明显齿突诸点相似，且分布同区。"
+  ],
+  "genus": "triangularitermes",
+  "latin": "Triangularitermes triangulariceps",
+  "source": {
+   "citation": "Constantino, R. & Acioli, A. N. S. 2009. Ngauratermes arue, new genus and species of nasute termite (Isoptera: Termitidae) from the Amazon. Zootaxa 2239: 22–30.",
+   "id": "S0096",
+   "locator": "p. 25（Triangularitermes 比较段，转引 Mathews 1977）"
+  },
+  "status": "ok",
+  "zh": "三角头三角白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/triangularitermes-triangulariceps/",
  "rank": "species",
  "subspecies": [],

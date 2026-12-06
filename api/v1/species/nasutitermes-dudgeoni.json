@@ -31,6 +31,34 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes dudgeoni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十三节，第三节或长于或短于第二节，但长于第四节，第二与第五节长度约略相等。"
+    ],
+    "color": [
+     "兵蚁头部黄褐，象鼻浅黄褐。"
+    ],
+    "mandibles": [
+     "上颚具尖刺。"
+    ],
+    "pronotum": [
+     "前胸背板较小，马鞍形，前半部直立，后缘圆出，前、后缘中央均凹入。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes dudgeoni",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 411 号条目）"
+  },
+  "status": "ok",
+  "zh": "香港象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-dudgeoni/",
  "rank": "species",
  "subspecies": [],

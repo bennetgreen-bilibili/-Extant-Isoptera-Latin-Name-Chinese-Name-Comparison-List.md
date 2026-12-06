@@ -1,0 +1,32 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "翅透明，微带黄褐色；"
+   ],
+   "eyes": [
+    "单眼短卵形，与复眼相距约其长径的 5/6；"
+   ],
+   "measurements": [
+    "量度：翅展 68 mm，前翅长 32 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘全缘（无凹缺）；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "模式产地：英属东非（Lindblom 采），模式标本存斯德哥尔摩博物馆。",
+  "原文记与 Odontotermes badius、O. transvaalensis 最近。"
+ ],
+ "genus": "odontotermes",
+ "latin": "Odontotermes egregius",
+ "source": {
+  "citation": "Sjöstedt Y. 1925. Neue Termiten aus Afrika und Madagaskar (Vorläufige Mitteilung). Konowia 4: 53–55.",
+  "id": "S0516",
+  "locator": "条目（1925）p. 53"
+ },
+ "status": "ok",
+ "zh": "卓越土白蚁"
+}

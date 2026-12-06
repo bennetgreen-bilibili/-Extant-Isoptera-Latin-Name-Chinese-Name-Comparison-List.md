@@ -31,6 +31,102 @@
  },
  "isTypeSpecies": false,
  "latin": "Termes comis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节短，第 2 节与第 4 节近等长。"
+    ],
+    "color": [
+     "体长 4 mm，伊莎贝尔黄褐色，腹面较浅，头较深。",
+     "翅长 6.5 mm，伊莎贝尔黄色；"
+    ],
+    "eyes": [
+     "单眼几与大型复眼接触。"
+    ],
+    "fontanelle": [
+     "小窗（囟）极小。"
+    ],
+    "measurements": [
+     "体长 4 mm，伊莎贝尔黄褐色，腹面较浅，头较深。"
+    ],
+    "pronotum": [
+     "前胸背板前缘直，前侧角圆，后侧缘收拢，后缘短。"
+    ],
+    "wings": [
+     "前翅芽仅略大于后翅芽。",
+     "翅长 6.5 mm，伊莎贝尔黄色；",
+     "中脉较亚中脉更近于亚前缘脉，直至翅端不分枝；",
+     "亚中脉几达翅端，具 12—14 条分支。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2 节略长于第 3、4 节。"
+    ],
+    "color": [
+     "上唇小，白色，向上弯曲朝向角突，具两个微小、尖锐、张开的叶。",
+     "腹部长卵形，因肠内容物而着色。"
+    ],
+    "head": [
+     "头前方具一角状突（象鼻），长约 0.5 mm，其下缘微凸。"
+    ],
+    "labrum": [
+     "上唇小，白色，向上弯曲朝向角突，具两个微小、尖锐、张开的叶。"
+    ],
+    "legs": [
+     "后足几达腹部末端。"
+    ],
+    "mandibles": [
+     "上颚长 1.3 mm，刚毛状，基部略向上，随后略向下弯。"
+    ],
+    "measurements": [
+     "体长 5 mm。",
+     "头长 1.5 mm、宽 0.9 mm，淡黄白色（ochroleucous）；",
+     "头前方具一角状突（象鼻），长约 0.5 mm，其下缘微凸。"
+    ],
+    "pilosity": [
+     "上颚长 1.3 mm，刚毛状，基部略向上，随后略向下弯。"
+    ],
+    "postmentum": [
+     "后颏（gula）端部宽为基部的两倍。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶突出、呈鞍形。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "color": [
+     "头小，浅色。",
+     "腹部长卵形，因肠内容物而呈黑色。"
+    ],
+    "measurements": [
+     "体长 3.5 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "雌性（蚁后）：第 7 腹节腹板长为其宽之半，后缘凸。",
+   "蚁后腹部可达 18 mm 长；",
+   "侧膜具模糊、色淡的瘤突。",
+   "产地：婆罗洲（Sarawak）、马来半岛（Singapore）。",
+   "模式号 305。",
+   "本种巢几乎总是与 Termes umbrinus 的巢伴生，包围后者。"
+  ],
+  "genus": "termes",
+  "latin": "Termes comis",
+  "source": {
+   "citation": "Haviland G. D. 1898. Observations on termites; with descriptions of new species. Journal of the Linnean Society of London, Zoology 26: 358–442.",
+   "id": "S0546",
+   "locator": "pp. 417–418, pl. 25, figs. 61–64"
+  },
+  "status": "ok",
+  "zh": "友好白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/termes-comis/",
  "rank": "species",
  "subspecies": [],

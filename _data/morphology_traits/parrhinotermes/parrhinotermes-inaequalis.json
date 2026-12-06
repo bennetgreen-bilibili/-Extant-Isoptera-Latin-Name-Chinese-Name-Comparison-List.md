@@ -1,0 +1,68 @@
+{
+ "basis": "species",
+ "castes": {
+  "nymph": {
+   "antennae": [
+    "触角 16 节，第 2 节长、第 3 节短。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节长于第 2 节。"
+   ],
+   "labrum": [
+    "上唇宽，近方形，端部白色，几达上颚端部。"
+   ],
+   "legs": [
+    "后足股节几达腹部端部。"
+   ],
+   "mandibles": [
+    "上唇宽，近方形，端部白色，几达上颚端部。",
+    "上颚长 0.6 mm，基部宽、端部为窄而具缺刻的刺尖；"
+   ],
+   "measurements": [
+    "体长 4 mm。",
+    "头长 1.4 mm、宽 1.2 mm，近心形，扁平，砖红色；",
+    "上颚长 0.6 mm，基部宽、端部为窄而具缺刻的刺尖；",
+    "前胸背板宽 0.7 mm，前缘凸，两侧锐圆，后缘均匀圆。"
+   ],
+   "postmentum": [
+    "后颏窄，最窄处在基部三分之一末端，随后变宽。"
+   ],
+   "pronotum": [
+    "前胸背板宽 0.7 mm，前缘凸，两侧锐圆，后缘均匀圆。",
+    "后胸背板与前胸背板等宽，中胸背板略窄。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节，第 2 节长。"
+   ],
+   "color": [
+    "头浅黄白色。"
+   ],
+   "legs": [
+    "后足不达腹部末端。"
+   ],
+   "measurements": [
+    "体长 4 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头长 1.4 mm、宽 1.2 mm，近心形、扁平、砖红色（latericious）；",
+  "唇基上方有小孔，自孔向唇基端延伸浅沟。",
+  "上颚长 0.6 mm：左颚宽基部终于一枚大的宽披针形前指齿，与刺尖之间隔以深隙，大齿基部另有一小齿；",
+  "右颚宽基部骤然终止，与刺尖之间没有隔隙——此点与 P. aequalis 右颚亦具隔隙不同。",
+  "前胸背板宽 0.7 mm，后缘均匀圆。"
+ ],
+ "genus": "parrhinotermes",
+ "latin": "Parrhinotermes inaequalis",
+ "source": {
+  "citation": "Haviland G. D. 1898. Observations on termites; with descriptions of new species. Journal of the Linnean Society of London (Zoology) 26: 358–442, pls 23–26.",
+  "id": "S0546",
+  "locator": "pp. 396—397"
+ },
+ "status": "ok",
+ "zh": "不等棒鼻白蚁"
+}

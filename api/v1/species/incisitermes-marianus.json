@@ -27,6 +27,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Incisitermes marianus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角窝明显凹陷。",
+     "触角 16 节，第 3 节约与第 2 节等长、略长于第 4 节。"
+    ],
+    "color": [
+     "（干标本）浅栗褐，腹面锈褐，翅灰。"
+    ],
+    "eyes": [
+     "复眼相当大、平。",
+     "单眼相当小，几乎触及复眼。"
+    ],
+    "head": [
+     "头长卵形，相当厚。"
+    ],
+    "measurements": [
+     "头长卵形，相当厚。"
+    ],
+    "pilosity": [
+     "头与前胸背板有少数长刚毛。"
+    ],
+    "pronotum": [
+     "头与前胸背板有少数长刚毛。",
+     "前胸背板宽于头，有细缘，前缘凹、几呈半月形，后缘近直；"
+    ],
+    "wings": [
+     "（干标本）浅栗褐，腹面锈褐，翅灰。",
+     "前翅鳞前缘弧状明显。",
+     "亚前缘脉发达，伸达翅的三分之一；",
+     "径分脉有 6—7 条相当长的前分支，第一条几乎在翅的第一三分之一处发出；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "量度（mm）：含翅体长 15.00；",
+   "不含翅体长 8.00；",
+   "前翅长 12.00、宽 3.40；",
+   "头长 2.17；",
+   "头宽 1.71；",
+   "前胸背板宽 1.94。",
+   "产地马里亚纳群岛。",
+   "原文只描述有翅成虫（干标本），作者说明因标本干制，颜色记载不完全可靠。"
+  ],
+  "genus": "incisitermes",
+  "latin": "Incisitermes marianus",
+  "source": {
+   "citation": "Holmgren, N. F. 1912. Neue Termiten aus dem Deutschen Entomologischen Museum. Entomologische Mitteilungen 1(9): 280—282.",
+   "id": "S0653",
+   "locator": "pp. 281—282（Calotermes marianus nov. spec.）"
+  },
+  "status": "ok",
+  "zh": "马里亚纳楹白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-marianus/",
  "rank": "species",
  "subspecies": [],

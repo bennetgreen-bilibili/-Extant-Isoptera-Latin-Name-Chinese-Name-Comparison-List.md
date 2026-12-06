@@ -31,6 +31,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Agnathotermes crassinasus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 11-12 节；"
+    ],
+    "head": [
+     "头顶仅 2-3 根长刚毛，另有多数微毛。"
+    ],
+    "mandibles": [
+     "上颚无端尖；"
+    ],
+    "pilosity": [
+     "头顶仅 2-3 根长刚毛，另有多数微毛。"
+    ]
+   },
+   "worker": {}
+  },
+  "diagnosis": [
+   "兵蚁上颚无端尖，鼻短而呈圆锥形；",
+   "触角 11-12 节；",
+   "头顶仅 2-3 根长刚毛，另有多数微毛，长刚毛数目少于 Coatitermes。",
+   "工蚁左颚第 1+2 缘齿与第 3 缘齿之间的切缘不呈波状。"
+  ],
+  "genus": "agnathotermes",
+  "latin": "Agnathotermes crassinasus",
+  "source": {
+   "citation": "Snyder, T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921-1922. Proceedings of the United States National Museum 68.",
+   "id": "S0082",
+   "locator": "pp. 41-42"
+  },
+  "status": "ok",
+  "zh": "粗鼻无颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/agnathotermes-crassinasus/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,115 @@
  },
  "isTypeSpecies": false,
  "latin": "Prohamitermes hosei",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 16 节，第 2、3 节近等长、细长，长于第 4 节。"
+    ],
+    "color": [
+     "体背黑褐、被毛较强，腹面浅。",
+     "翅较大，略带黄褐；"
+    ],
+    "eyes": [
+     "复眼较小而突出，圆形；",
+     "单眼卵形，与复眼的距离小于其自身长度。"
+    ],
+    "fontanelle": [
+     "囟存在但很小。"
+    ],
+    "head": [
+     "头卵形，向前三角形收窄，上面近于平。",
+     "前胸背板比含复眼的头略窄，后部略收，前缘直，两侧多少圆，后缘缺刻较宽。"
+    ],
+    "mandibles": [
+     "上颚前两齿近等长。"
+    ],
+    "measurements": [
+     "体长 7—7.5 毫米；"
+    ],
+    "pilosity": [
+     "体背黑褐、被毛较强，腹面浅。"
+    ],
+    "pronotum": [
+     "前胸背板比含复眼的头略窄，后部略收，前缘直，两侧多少圆，后缘缺刻较宽。"
+    ],
+    "wings": [
+     "翅较大，略带黄褐；",
+     "中脉近直，距肘脉较径脉近，达翅端，具 1 支或无分支；",
+     "前翅（不含翅鳞）13.6×3.9 毫米。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角长，15 节，第 2、3、4 节近等长。"
+    ],
+    "color": [
+     "体稻草黄至浅锈黄。"
+    ],
+    "fontanelle": [
+     "囟小，位于头中部稍后。"
+    ],
+    "head": [
+     "头褐黄，上颚褐；",
+     "头宽，圆角方形，向前明显收窄，略长于宽。",
+     "连上颚头长 2.85；",
+     "不连上颚头长 2.09；",
+     "头宽 1.82；"
+    ],
+    "labrum": [
+     "上唇圆舌形。"
+    ],
+    "mandibles": [
+     "头褐黄，上颚褐；",
+     "上颚强弯、尖、宽，具典型齿。",
+     "连上颚头长 2.85；",
+     "不连上颚头长 2.09；"
+    ],
+    "measurements": [
+     "头宽，圆角方形，向前明显收窄，略长于宽。",
+     "量度（毫米）：体长 7—7.6；",
+     "头宽 1.82；"
+    ],
+    "pilosity": [
+     "头具数根刚毛；",
+     "腹部背板后缘有短刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板前叶大、直立、三角形，前缘中部明显凹缺。",
+     "前胸背板宽 1.14。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角比兵蚁的短，15 节，第 2、3 节近等长。"
+    ],
+    "color": [
+     "头浅灰褐，圆，唇基片很凸出。"
+    ],
+    "measurements": [
+     "体长 5—6 毫米。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶颇大、直立上举。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "分布：Sarawak（Hose 采）。",
+   "图版 VIII 图 14 为兵蚁。"
+  ],
+  "genus": "prohamitermes",
+  "latin": "Prohamitermes hosei",
+  "source": {
+   "citation": "Holmgren N. 1913. Termitenstudien 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskapsakademiens Handlingar 50(2).",
+   "id": "S0089",
+   "locator": "p. 220–221（biostor-244353）"
+  },
+  "status": "ok",
+  "zh": "霍斯前钩白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/prohamitermes-hosei/",
  "rank": "species",
  "subspecies": [

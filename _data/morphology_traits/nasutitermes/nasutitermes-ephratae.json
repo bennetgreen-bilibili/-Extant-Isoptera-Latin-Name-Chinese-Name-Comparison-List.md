@@ -1,0 +1,58 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角第 3 节与第 2 节等长或几不可察地略长，第 4 节与第 3 节等长或略短。"
+   ],
+   "eyes": [
+    "描述主要以与 E. chaquimayensis 的对比给出：头部毛被不如后者密而长，复眼更大、更突出；"
+   ],
+   "head": [
+    "描述主要以与 E. chaquimayensis 的对比给出：头部毛被不如后者密而长，复眼更大、更突出；"
+   ],
+   "measurements": [
+    "量度：体长（连翅）12.5—13.0 mm；",
+    "头长 1.66 mm；",
+    "头宽 1.44 mm；",
+    "自横带前缘至后头 1.0 mm。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "头壳缝、后尘一、上唇、上颌基部、触角周围、触角与体余稻黄至铁锈黄。",
+    "触角 14 节：第 3 节与第 2 节等长，第 4 节远短，第 5 节略长于第 4 节。"
+   ],
+   "color": [
+    "头褐色，略有光泽；"
+   ],
+   "head": [
+    "头褐色，略有光泽；"
+   ],
+   "measurements": [
+    "量度：体长 4.5 mm；",
+    "头长 1.03 mm；",
+    "头宽 0.86 mm。"
+   ],
+   "pilosity": [
+    "头稀被刚毛，腹部背板被毛较密并在后缘有较长刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘不凹入。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 E. chaquimayensis 极近，区别在于头部毛被较稀且毛较短、复眼更大且更突出，触角第 3 节与第 2 节几等长或仅略长（后者第 3 节远长于第 2 节）；",
+  "头宽较大（1.44 mm），横带前角略突出。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes ephratae",
+ "source": {
+  "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+  "id": "S0607",
+  "locator": "pp. 223–224"
+ },
+ "status": "ok",
+ "zh": "埃夫拉塔象白蚁"
+}

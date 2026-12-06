@@ -31,6 +31,86 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes projectus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角较腹部稍淡；",
+     "头部侧面（Fig. 213）在触角着生处之上微凸；",
+     "触角长而细，14 节；"
+    ],
+    "color": [
+     "体小，头长而窄、栗褐色，胸部与腹部色素深。",
+     "头部后方最淡，具白色中线伸至后胸背板；",
+     "喙端部三分之一或更少为暗铁锈色；",
+     "足淡黄褐色。"
+    ],
+    "head": [
+     "头部后方最淡，具白色中线伸至后胸背板；",
+     "头部侧面（Fig. 213）在触角着生处之上微凸；",
+     "喙长，约为整个头长的八分之三，端部稍升高。",
+     "头长（至喙端）1.70—1.72；",
+     "头宽 0.82—0.88；"
+    ],
+    "mandibles": [
+     "上颚具长尖。"
+    ],
+    "measurements": [
+     "喙长，约为整个头长的八分之三，端部稍升高。",
+     "量度：全长 3.50（原文作「3.50 ?",
+     "头长（至喙端）1.70—1.72；",
+     "头宽 0.82—0.88；"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.45—0.47。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角长，15 节；"
+    ],
+    "color": [
+     "头部前半主要暗栗褐色；",
+     "后半铁锈色，两侧各具三条模糊褐纹；",
+     "缝甚明显、带白色；",
+     "后唇基暗铁锈色而带褐色；",
+     "触角淡灰褐色；",
+     "胸部与腹部背板暗栗褐色，转节稍淡；",
+     "足淡黄褐色。"
+    ],
+    "head": [
+     "头长（至唇基前缘）1.46—1.57；",
+     "头长（至额唇基缝）0.85—0.99；",
+     "头宽 1.24—1.28；"
+    ],
+    "measurements": [
+     "量度：全长 4.00—4.75；",
+     "头长（至唇基前缘）1.46—1.57；",
+     "头长（至额唇基缝）0.85—0.99；",
+     "头宽 1.24—1.28；"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.68—0.75。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文（Hill 1942）以 Eutermes projectus 为名发表，模式产地新南威尔士尤斯顿（Euston）。",
+   "有翅成虫原文未记载。",
+   "兵蚁体小，头长而窄、栗褐色；",
+   "工蚁头部前半暗栗褐色、后半铁锈色，两侧各具三条模糊褐纹。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes projectus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes projectus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "喷射象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-projectus/",
  "rank": "species",
  "subspecies": [],

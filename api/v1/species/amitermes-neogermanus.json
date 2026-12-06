@@ -31,6 +31,100 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes neogermanus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角铁黄色，比头深；",
+     "触角 15 节，长而细；",
+     "触角长 2.03 mm；"
+    ],
+    "color": [
+     "头与上颚基部橙色，上颚端部锈色；",
+     "其余部分淡麦秆色。"
+    ],
+    "head": [
+     "触角铁黄色，比头深；"
+    ],
+    "labrum": [
+     "上唇长几等于宽，前缘圆。"
+    ],
+    "legs": [
+     "足中等细长，与前庭相近，前足胫节下侧端半部有一列长而粗的毛。",
+     "胫节长（前/中/后）0.92/0.84/1.17 mm。"
+    ],
+    "mandibles": [
+     "头与上颚基部橙色，上颚端部锈色；",
+     "头连上颚（图 22）长为宽的两倍，后缘与两侧圆。",
+     "上颚很长，镰刀形，中部之前有一尖锐钩状齿。",
+     "上颚长 1 mm；"
+    ],
+    "measurements": [
+     "量度：体长 5.5 mm；",
+     "头长连上颚 2.16 mm；",
+     "头宽 1.17 mm；",
+     "上颚长 1 mm；",
+     "触角长 2.03 mm；",
+     "胸腹长 3.5 mm；",
+     "前胸背板长 0.42 mm、宽 0.7 mm；",
+     "胫节长（前/中/后）0.92/0.84/1.17 mm。"
+    ],
+    "pronotum": [
+     "前胸背板形状如 A. perplexus，生散生的长红毛。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角向端部色深得多；",
+     "触角 15 节；",
+     "触角长 1.41 mm；"
+    ],
+    "color": [
+     "头与胸淡麦秆色；",
+     "触角向端部色深得多；",
+     "其余部分近白色，被红毛。"
+    ],
+    "head": [
+     "头后缘圆，两侧比常见者更直。"
+    ],
+    "labrum": [
+     "上唇大，基部比中部窄。"
+    ],
+    "legs": [
+     "胫节长（前/中/后）0.86/0.7/1 mm；"
+    ],
+    "measurements": [
+     "量度：体长 5.25 mm；",
+     "头长连上颚 1.5 mm；",
+     "头宽 1.12 mm；",
+     "触角长 1.41 mm；",
+     "胸腹长 3.76 mm；",
+     "前胸背板长 0.37 mm、宽 0.84 mm；",
+     "胫节长（前/中/后）0.86/0.7/1 mm；",
+     "腹宽 1.8 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前部圆而上翘，前侧角圆，后缘圆而微凹，生长短不一的红毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与北领地的 A. germanus 最近缘，区别在于体型大得多、上唇更大更圆、唇基更大且形状不同；",
+   "两种触角分节相似，上颚除大小外相似。",
+   "模式标本为 1 只兵蚁、大量若虫与工蚁（酒精保存）及 9 只兵蚁与 9 只工蚁（卡片），模式系列存南澳大利亚博物馆，副模在作者处。",
+   "分布：南澳大利亚 Lofty 山地、Gawler、Angaston。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes neogermanus",
+  "source": {
+   "citation": "Hill G.F. 1922. On some Australian termites of the genera Drepanotermes, Hamitermes and Leucotermes. Bulletin of Entomological Research 12(4): 363–399. https://doi.org/10.1017/s0007485300045041",
+   "id": "S0273",
+   "locator": "pp. 390–391"
+  },
+  "status": "ok",
+  "zh": "新芽弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-neogermanus/",
  "rank": "species",
  "subspecies": [],

@@ -27,6 +27,38 @@
  },
  "isTypeSpecies": false,
  "latin": "Coptotermes truncatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节：第 2 节约与第 3 节等长但明显更粗，第 4 节略短于第 3 节。",
+     "横带上的触角斑相当明显；",
+     "触角窝位于头侧，自上方被略为隆起的触角脊遮盖。",
+     "触角前方的头两侧平行延伸，以容纳上颚的外侧关节突。"
+    ],
+    "mandibles": [
+     "唇基区因额管的发育在中部被极度压缩，因而很短，但向两侧略向后延伸至上颚关节处；",
+     "触角前方的头两侧平行延伸，以容纳上颚的外侧关节突。"
+    ],
+    "measurements": [
+     "兵蚁体长 4—6 mm，变化较大，可分出两种体型的兵蚁，但两者之间别无其他差异。",
+     "头连上颚长约 2.3 mm，或为 1.9—2 mm；",
+     "头宽 1.2 mm（原文按 Sjöstedt 的平均值记作体长 5、头连上颚 2、头宽 1.2 mm）。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "coptotermes",
+  "latin": "Coptotermes truncatus",
+  "source": {
+   "citation": "Holmgren, N. 1910. Madagassische Termiten gesammelt von Walter Kaudern. Arkiv för Zoologi 5(13): 1-28.",
+   "id": "S0722",
+   "locator": "p. 2—3（Coptotermes truncatus 一节）"
+  },
+  "status": "ok",
+  "zh": "伤残乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-truncatus/",
  "rank": "species",
  "subspecies": [],

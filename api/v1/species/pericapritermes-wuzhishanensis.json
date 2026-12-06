@@ -31,6 +31,75 @@
  },
  "isTypeSpecies": false,
  "latin": "Pericapritermes wuzhishanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角十五节，柄节最粗长，第三节最短小。"
+    ],
+    "color": [
+     "头部褐色，后唇基、触角、胸腹背板与翅淡褐，复眼黑，前唇基白，囟黄白；"
+    ],
+    "eyes": [
+     "单眼椭圆，凸起不明显，其与复眼的间距小于单眼自身的短径；",
+     "复眼大而强凸，至头下缘的距离小于单复眼间距。"
+    ],
+    "fontanelle": [
+     "囟颇大，形如前端收窄而后端浑圆的长卵形，前侧各有一条隐约可辨的V形分叉线，囟面微陷而不隆起。"
+    ],
+    "head": [
+     "头部、中胸背板、翅鳞与腹部背板生有较多长短毛。",
+     "头呈宽卵圆形，中部最宽，向两端收窄。"
+    ],
+    "mandibles": [
+     "左上颚具四齿，端齿最长而尖出，第三缘齿仅存一小点。"
+    ],
+    "pronotum": [
+     "前胸背板前缘几平直，后缘微凹，T形斑不显。"
+    ],
+    "wings": [
+     "头部、中胸背板、翅鳞与腹部背板生有较多长短毛。",
+     "前翅鳞大于后翅鳞。",
+     "前翅中脉于肩缝处独立伸出而较近肘脉，后具五至六支；",
+     "后翅中脉由径分脉基伸出，后具四支。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角十四节。"
+    ],
+    "head": [
+     "头长方形，两侧稍平行，额部不凸起或稍隆。"
+    ],
+    "labrum": [
+     "上唇通常长大于宽，前缘凹口浅而平。"
+    ],
+    "legs": [
+     "胫节距式三比二比二。"
+    ],
+    "mandibles": [
+     "上颚不对称，左上颚扭曲，顶端狭，向内弯曲成钩；",
+     "右上颚较直，略似刀剑，尖端稍向内，少数向前或向外弯，与左上颚差异较大。"
+    ],
+    "measurements": [
+     "头长方形，两侧稍平行，额部不凸起或稍隆。"
+    ],
+    "pronotum": [
+     "前胸背板狭于头，呈马鞍状。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "pericapritermes",
+  "latin": "Pericapritermes wuzhishanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 381 号条目）"
+  },
+  "status": "ok",
+  "zh": "五指山近扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pericapritermes-wuzhishanensis/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,52 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes rotundus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12 节，约为头连喙长的七分之五，第 2、3 节近等。"
+    ],
+    "color": [
+     "腹背板淡黄、几丁化极轻。"
+    ],
+    "head": [
+     "头前方凹陷；",
+     "头长（不含喙）0.96；",
+     "头高 0.66；",
+     "头宽 1.02；"
+    ],
+    "legs": [
+     "前足胫节长 0.72；"
+    ],
+    "mandibles": [
+     "左上颚见图 18 c。"
+    ],
+    "measurements": [
+     "量度（毫米及指数，采自模式采集 No. 1154、棉兰老 Cotabato 的一头典型兵蚁）：头连喙长 1.62；",
+     "头长（不含喙）0.96；",
+     "头宽 1.02；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "头淡黄、喙淡红、腹背板淡黄且几丁化极轻；",
+   "背观轮廓凹（虽有轻微喙峰）；",
+   "头前方凹陷；",
+   "喙端部略上翘；",
+   "触角 12 节，第 2、3 节近等。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes rotundus",
+  "source": {
+   "citation": "Light S. F. & Wilson F. J. 1936. The nasute termites of the Philippines. The Philippine Journal of Science 60: 461–520.",
+   "id": "S0537",
+   "locator": "pp. 504–505 / The-nasute-termites-of-the-Philippines"
+  },
+  "status": "ok",
+  "zh": "球形象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-rotundus/",
  "rank": "species",
  "subspecies": [],

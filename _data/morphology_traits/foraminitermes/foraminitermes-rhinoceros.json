@@ -1,0 +1,39 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头宽 1.86—1.95；",
+    "头高 1.59—1.65；"
+   ],
+   "legs": [
+    "后足胫节长 1.43—1.58 mm。"
+   ],
+   "mandibles": [
+    "左上颚长 1.07—1.09；"
+   ],
+   "measurements": [
+    "量度（4 号标本：副模、Imatong 山、乌干达、坦噶尼喀）：头长至颚侧基 2.38—2.63；",
+    "头宽 1.86—1.95；"
+   ],
+   "postmentum": [
+    "后颏长 1.52—1.76，最大宽 0.60—0.68，最小宽 0.32—0.34；"
+   ],
+   "pronotum": [
+    "前胸背板最大长 0.60—0.68，宽 1.26—1.37；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁与 Foraminitermes coatoni、F. harrisi 的区别在于头部的额突更突出，且整体体型更大。"
+ ],
+ "genus": "foraminitermes",
+ "latin": "Foraminitermes rhinoceros",
+ "source": {
+  "citation": "Krishna, K. 1963. The African genus Foraminitermes Holmgren (Isoptera, Termitidae, Amitermitinae). American Museum Novitates 2161: 1—39.",
+  "id": "S0740",
+  "locator": "p. 13（兵蚁量度表与比较）、p. 14（模式产地与分布）"
+ },
+ "status": "ok",
+ "zh": "犀牛孔白蚁"
+}

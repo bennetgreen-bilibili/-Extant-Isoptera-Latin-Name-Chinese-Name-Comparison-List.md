@@ -27,6 +27,66 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes clypeatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 17 节（16 节加柄节）。"
+    ],
+    "color": [
+     "体色浅红褐至暗红褐。",
+     "后唇基色深且明显突出，侧面观呈楔形，顶端接近直角。",
+     "胫节深色，向端部渐变为浅色，色变中点约在胫节长度之半；",
+     "跗节有色素，不透明。"
+    ],
+    "eyes": [
+     "复眼较小，周围环绕一圈比例上较宽的骨片；",
+     "单眼距复眼不足其自身直径。"
+    ],
+    "head": [
+     "头部刚毛较本属其他种略稀疏。"
+    ],
+    "legs": [
+     "跗节有色素，不透明。"
+    ],
+    "pilosity": [
+     "头部刚毛较本属其他种略稀疏。"
+    ]
+   },
+   "soldier": {
+    "measurements": [
+     "量度上亦有细微差别，但作者认为除体型外均不足以作为种级依据。"
+    ],
+    "wings": [
+     "由于兵蚁标本与有翅成虫并非同群，作者以「形态型」（morphotype）方式将其归入大唇散白蚁。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫有 3 项可与本属其他种区分：后唇基突出、胫节颜色渐变、复眼周围骨片比例上较宽。",
+   "后唇基在黄胸散白蚁、黑胸散白蚁、家白蚁类群等均不突出，仅圣通散白蚁（lucifugus var. santonensis）突出但程度不及大唇散白蚁；",
+   "眼周骨片在其余各种均窄。",
+   "有翅成虫量度（mm，n=10）：去翅体长 4.22—5.09，均值 4.33；",
+   "头长（至侧突）0.84—0.94，均值 0.89；",
+   "头宽 0.88—0.98，均值 0.93；",
+   "复眼最大径 0.17—0.21，均值 0.20；",
+   "单眼至复眼距离 0.02—0.07，均值 0.03；",
+   "前胸背板宽 0.74—0.80，均值 0.76；",
+   "前胸背板长 0.41—0.50，均值 0.45；",
+   "唇基长 0.21—0.26，均值 0.24；",
+   "后唇基长 0.17—0.20，均值 0.19；"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes clypeatus",
+  "source": {
+   "citation": "Lash, J. W.; 1952. A new species of Reticulitermes (Isoptera) from Jerusalem, Palestine. American Museum Novitates 1575: 1-7.",
+   "id": "S0567",
+   "locator": "p. 1-2, 4-5"
+  },
+  "status": "ok",
+  "zh": "大唇散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-clypeatus/",
  "rank": "species",
  "subspecies": [],

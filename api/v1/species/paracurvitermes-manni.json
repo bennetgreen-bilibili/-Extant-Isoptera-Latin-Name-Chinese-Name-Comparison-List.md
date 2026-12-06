@@ -31,6 +31,33 @@
  },
  "isTypeSpecies": true,
  "latin": "Paracurvitermes manni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "mandibles": [
+     "上颚穿刺型，明显弯曲；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁体型较小；",
+   "头囊较宽，圆或近方形，头基部长约等于宽；",
+   "额管发达、圆锥形且较短；",
+   "上颚穿刺型、明显弯曲，较 Acangaobitermes 更长、弯度较小并具三角形齿，基部附近有显著缘齿。",
+   "有翅成虫左颚指数约 2.0。"
+  ],
+  "genus": "paracurvitermes",
+  "latin": "Paracurvitermes manni",
+  "source": {
+   "citation": "Rocha M. M.; Cancello E. M. 2022. Updated taxonomy of Syntermitinae (Blattodea: Isoptera, Termitidae), with the description of three new genera. Zootaxa 5138: 445-463. doi 10.11646/zootaxa.5138.4.6",
+   "id": "S0068",
+   "locator": "Comparisons with other genera of Syntermitinae（Biratermes 属征比较）"
+  },
+  "status": "ok",
+  "zh": "曼近曲白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/paracurvitermes-manni/",
  "rank": "species",
  "subspecies": [],

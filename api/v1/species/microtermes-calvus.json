@@ -31,6 +31,60 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes calvus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节，第三节与第四节等长，小于第二节。",
+     "触角长 1.57 mm；"
+    ],
+    "color": [
+     "头卵形，黄色；"
+    ],
+    "head": [
+     "头卵形，黄色；",
+     "毛与刚毛几乎缺失，仅头顶有一、二根。",
+     "前胸背板较头色浅；"
+    ],
+    "legs": [
+     "后胫节长 0.95 mm；"
+    ],
+    "mandibles": [
+     "左上颚内缘略呈锯齿状。",
+     "右上颚内缘具两枚微小的齿，一在中部之前，一靠近基部球状突起。",
+     "左上颚长 0.73 mm。"
+    ],
+    "measurements": [
+     "头长 2.07 mm；",
+     "头宽 1.10 mm；",
+     "触角长 1.57 mm；",
+     "前胸背板长 0.50 mm、宽 0.87 mm；",
+     "后胫节长 0.95 mm；",
+     "左上颚长 0.73 mm。"
+    ],
+    "pilosity": [
+     "毛与刚毛几乎缺失，仅头顶有一、二根。",
+     "腹节背板具多数刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板较头色浅；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与眼前各已知种的区别在于头面完全无毛与刚毛、体型较大以及上颚的齿式。"
+  ],
+  "genus": "microtermes",
+  "latin": "Microtermes calvus",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "无毛小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-calvus/",
  "rank": "species",
  "subspecies": [],

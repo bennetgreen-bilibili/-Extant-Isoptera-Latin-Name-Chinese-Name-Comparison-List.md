@@ -1,0 +1,77 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节长于第 2 节；"
+   ],
+   "color": [
+    "上部栗色，头深栗色，触角、足与腹部下方黄褐色。"
+   ],
+   "eyes": [
+    "单眼与复眼相距一个直径；"
+   ],
+   "measurements": [
+    "蚁后腹部体长 12 mm，背板强烈拱起（尤以基部为甚），次生几丁质化少，腹部侧表皮具微细色素点与毛。"
+   ],
+   "pronotum": [
+    "前胸背板长约为宽之半，前缘近直而略抬升，前侧角圆、略下弯，后侧角近直；"
+   ],
+   "wings": [
+    "前翅芽大于后翅芽。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角长 3 mm、14 节，第 3 节长为第 2 节的两倍，此后各节渐长，第 8 节长约为宽的三倍。"
+   ],
+   "color": [
+    "头黑色，胸与腹暗黑褐色，跗节浅色，部分个体（可能为幼体）腹部呈浅黄褐色。"
+   ],
+   "head": [
+    "喙大，其前表面与头前表面构成明显曲线；"
+   ],
+   "legs": [
+    "后足腿节超出腹端；"
+   ],
+   "mandibles": [
+    "退化上颚清晰可见；"
+   ],
+   "measurements": [
+    "体长 4 mm；",
+    "头宽 0.8 mm。",
+    "触角长 3 mm、14 节，第 3 节长为第 2 节的两倍，此后各节渐长，第 8 节长约为宽的三倍。"
+   ],
+   "postmentum": [
+    "后颏长不及宽之半。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前叶短、隆起甚微；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节；"
+   ],
+   "color": [
+    "头栗色，胸与腹暗褐色；"
+   ],
+   "legs": [
+    "后足超出腹端；"
+   ],
+   "measurements": [
+    "体长 5 mm；"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "lacessititermes",
+ "latin": "Lacessititermes lacessitus",
+ "source": {
+  "citation": "Haviland, G. D.; 1898. Observations on termites; with descriptions of new species. Journal of the Linnean Society of London (Zoology) 26: 358-442. https://archive.org/details/zoological-journal-of-the-linnean-society_1898_26",
+  "id": "S0546",
+  "locator": "p. 433"
+ },
+ "status": "ok",
+ "zh": "紧张怒白蚁"
+}

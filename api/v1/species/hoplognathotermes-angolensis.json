@@ -31,6 +31,63 @@
  },
  "isTypeSpecies": false,
  "latin": "Hoplognathotermes angolensis",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节。"
+    ],
+    "color": [
+     "端距 3:2:2，中胫无深色外刺。"
+    ],
+    "labrum": [
+     "上唇侧缘圆，侧角之后两侧直而平行，端部圆钝。"
+    ],
+    "legs": [
+     "前足基节无强刺，仅有少量细刚毛，不构成特殊排列；",
+     "前足基节亦较长，简单，纵脊钝而未特化，剖面直或平凸，自端部延伸至基节约 1/3–1/2，脊与内缘之间凸。",
+     "腿节细，中部近等粗。"
+    ],
+    "mandibles": [
+     "左右上颚各具 1 枚位于中点之前的显著、大、前指的缘齿；",
+     "左颚齿具长的基切缘（与 Firmitermes 不同）。"
+    ],
+    "pilosity": [
+     "头面仅在额腺开口附近有极少数相当短的散生刚毛；",
+     "前足基节无强刺，仅有少量细刚毛，不构成特殊排列；",
+     "前 4 腹背板具短毛或刚毛，后部背板与腹板另有短毛。"
+    ],
+    "postmentum": [
+     "后颏大，中度缢缩，剖面微凸。"
+    ],
+    "pronotum": [
+     "前胸背板前叶较大，前缘中央凹陷浅而不明显。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "两上颚端齿仅略大于第一缘齿；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫未知。",
+   "兵蚁头大、两侧直而平行，额腺区剖面平或微凹，头面仅额腺开口附近有极少数短刚毛、后颏近裸；",
+   "左右上颚各具 1 枚位于中点之前的显著前指大缘齿，左颚齿具长基切缘；",
+   "足与前足基节均较 Duplidentitermes 长；",
+   "端距 3:2:2，中胫无深色外刺。"
+  ],
+  "genus": "hoplognathotermes",
+  "latin": "Hoplognathotermes angolensis",
+  "source": {
+   "citation": "Emerson A. E. 1959. The African termite genera Firmitermes, Hoplognathotermes, Acutidentitermes, Duplidentitermes, and Heimitermes (Termitidae, Termitinae). American Museum Novitates 1947: 1–43.",
+   "id": "S0034",
+   "locator": "p. 13（Imago 未知）、pp. 13–15（Soldier、Worker）"
+  },
+  "status": "ok",
+  "zh": "安哥拉锐颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hoplognathotermes-angolensis/",
  "rank": "species",
  "subspecies": [],

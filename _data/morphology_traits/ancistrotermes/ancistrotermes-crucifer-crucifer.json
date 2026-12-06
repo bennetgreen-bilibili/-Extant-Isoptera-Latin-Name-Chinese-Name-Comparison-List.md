@@ -1,0 +1,51 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14—15 节；",
+    "小型兵蚁：触角 14 节。"
+   ],
+   "head": [
+    "大型兵蚁：头壳疏布细刚毛。"
+   ],
+   "legs": [
+    "后足胫节长 0.97—1.05 mm；",
+    "后足胫节长 0.83 mm；"
+   ],
+   "mandibles": [
+    "上颚端部强弯曲。",
+    "左上颚长 0.80 mm。",
+    "左上颚长 0.67 mm。"
+   ],
+   "measurements": [
+    "头长 1.89 mm，头宽 1.10—1.20 mm；",
+    "前胸背板中部长 0.50 mm，全长 0.60 mm，前胸背板宽 0.72—0.78 mm；",
+    "左上颚长 0.80 mm。",
+    "头长 1.44 mm，头宽 0.78 mm；",
+    "前胸背板中部长 0.33 mm，前胸背板宽 0.58 mm；",
+    "左上颚长 0.67 mm。"
+   ],
+   "pilosity": [
+    "大型兵蚁：头壳疏布细刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘深切入。",
+    "前胸背板中部长 0.33 mm，前胸背板宽 0.58 mm；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "较 A. latinotus 稍小。",
+  "与 A. guineensis 相比体型较小，头两侧较不直，上颚端部弯曲较弱，前胸背板前缘切口较浅。"
+ ],
+ "genus": "ancistrotermes",
+ "latin": "Ancistrotermes crucifer crucifer",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+  "id": "S0075",
+  "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+ },
+ "status": "ok",
+ "zh": "指名亚种"
+}

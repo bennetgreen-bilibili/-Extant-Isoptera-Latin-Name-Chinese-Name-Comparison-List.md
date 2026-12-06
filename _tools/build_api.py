@@ -83,6 +83,27 @@ def read_json(path: Path):
         return json.load(fh)
 
 
+TRAITS_DIR = ROOT / "_data" / "morphology_traits"
+
+
+def load_traits() -> dict:
+    """按 slug 读取形态特征记录（_tools/morphology/build_traits.py 生成）。"""
+    cache = getattr(load_traits, "_cache", None)
+    if cache is not None:
+        return cache
+    out = {}
+    if TRAITS_DIR.is_dir():
+        for path in TRAITS_DIR.glob("*/*.json"):
+            try:
+                record = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            if record.get("status") == "ok":
+                out[path.stem] = record
+    load_traits._cache = out
+    return out
+
+
 def dump(obj) -> str:
     return json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
 
@@ -159,6 +180,7 @@ def build() -> tuple[dict[str, str], dict]:
     tax = read_json(TAXONOMY_JSON)
     meta = read_json(METADATA_JSON)
     issues_data = read_json(NAME_ISSUES_JSON)
+    traits = load_traits()
 
     version = tax.get("version") or meta.get("version") or ""
     date_modified = tax.get("dateModified") or ""
@@ -301,6 +323,7 @@ def build() -> tuple[dict[str, str], dict]:
                         # es：地名逐段换成西语，其余保持英文原文（见 _tools/build_distribution_es.py）
                         "es": translate_distribution(species.get("distributionEn", "")),
                     },
+                    "morphology": traits.get(slug) or {},
                     "synonyms": synonyms_by_page.get(species.get("pageUrl", ""), []),
                     "subspecies": [],
                     "pageUrl": species.get("pageUrl", ""),
@@ -320,6 +343,7 @@ def build() -> tuple[dict[str, str], dict]:
                         "typeLocality": sub.get("typeLocality", ""),
                         "classification": classification(family, genus),
                         "parent": {"latin": latin, "zh": zh, "slug": slug},
+                        "morphology": traits.get(sub_slug) or {},
                         "synonyms": synonyms_by_page.get(sub.get("pageUrl", ""), []),
                         "pageUrl": sub.get("pageUrl", ""),
                         "apiUrl": f"{API_BASE}/species/{sub_slug}.json",
@@ -469,6 +493,9 @@ def build() -> tuple[dict[str, str], dict]:
             "genera": {"urlTemplate": f"{API_BASE}/genus/{{slug}}.json", "count": genus_count},
             "authorityChecks": {"url": f"{SITE}/data/name-issues.json",
                                 "count": len(issues_data.get("issues") or [])},
+            "morphologyTraits": {"urlTemplate": f"{API_BASE}/morphology/{{trait}}.json",
+                                 "traits": 13,
+                                 "note": "b=species 为种级记录；b=genus 为该属的属级描述，不能直接当作该种的自有特征。"},
         },
         "matching": {
             "normalization": "Unicode NFKC, trim, collapse whitespace, lowercase",
@@ -486,6 +513,10 @@ def build() -> tuple[dict[str, str], dict]:
         },
     }
 
+    # 形态特征索引由 build_traits.py 的产物派生，与 API 同批写出，避免 --write 清理时丢失。
+    from morphology.build_trait_index import collect as collect_traits, render as render_traits
+
+    files.update(render_traits(collect_traits()))
     files["names.json"] = dump(names_map)
     files["taxonomy.json"] = dump(taxonomy)
     files["index.json"] = dump(index)

@@ -27,6 +27,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes kartaboensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 18 节，第 2、3、4 节等长。"
+    ],
+    "color": [
+     "腹部黄褐，背板具多数刚毛。"
+    ],
+    "eyes": [
+     "复眼较大，距头下缘约为其直径的三分之一（0.29 mm）；",
+     "单眼中等大，与复眼相接。"
+    ],
+    "head": [
+     "头黄褐，具多数刚毛；"
+    ],
+    "legs": [
+     "爪间具爪垫。"
+    ],
+    "measurements": [
+     "复眼较大，距头下缘约为其直径的三分之一（0.29 mm）；"
+    ],
+    "pilosity": [
+     "头黄褐，具多数刚毛；",
+     "前胸背板黄褐，具多数刚毛，宽于头；",
+     "腹部黄褐，背板具多数刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板黄褐，具多数刚毛，宽于头；"
+    ],
+    "wings": [
+     "翅透明，近前缘的翅脉褐色；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes kartaboensis",
+  "source": {
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica (New York Zoological Society) 6(4): 291—459.",
+   "id": "S0083",
+   "locator": "pp. 317—319（图 25 a—c）"
+  },
+  "status": "ok",
+  "zh": "卡尔塔波新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-kartaboensis/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,38 @@
  },
  "isTypeSpecies": true,
  "latin": "Amitermes amifer",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角第 3 节很小，比第 2 节短一半以上，第 4 节与第 5 节约等长。"
+    ],
+    "measurements": [
+     "体长（连翅）10.5 mm，去翅体长 5.6 mm。"
+    ],
+    "pronotum": [
+     "前胸背板略宽于长，前角圆，后部收窄，中央具凹口。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "属征：头具囟（fenestra）；",
+   "触角 15 节；",
+   "兵蚁上颚镰刀形，触角 13—14 节；",
+   "前胸背板中央前部上翘。",
+   "本种兵蚁原文未另作描述，条目内容据新种的有翅成虫描述。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes amifer",
+  "source": {
+   "citation": "Silvestri, F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia comparata della R. Università di Torino 16(389): 1-8.",
+   "id": "S0551",
+   "locator": "p. 3, no. 17"
+  },
+  "status": "ok",
+  "zh": "弓颚弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-amifer/",
  "rank": "species",
  "subspecies": [],

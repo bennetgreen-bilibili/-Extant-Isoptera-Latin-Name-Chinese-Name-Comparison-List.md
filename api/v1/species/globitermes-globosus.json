@@ -31,6 +31,119 @@
  },
  "isTypeSpecies": true,
  "latin": "Globitermes globosus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "后唇基基片、触角与体背面其余部分较浅；",
+     "触角 15 节，第 2 节等于第 3+4 节，第 3 节很短。"
+    ],
+    "color": [
+     "头与前胸背板深栗褐色；",
+     "胫节带褐色；"
+    ],
+    "eyes": [
+     "复眼中等大，突出不多；",
+     "单眼相当小，与复眼的距离几不超过其直径；"
+    ],
+    "fontanelle": [
+     "囟孔不明显，位于中部稍后；"
+    ],
+    "head": [
+     "头宽卵形，向前变窄；"
+    ],
+    "legs": [
+     "胫节带褐色；"
+    ],
+    "measurements": [
+     "头宽卵形，向前变窄；"
+    ],
+    "pronotum": [
+     "前胸背板前缘极弱凹入，后缘略凹；"
+    ],
+    "wings": [
+     "翅在径分脉与中脉之间无脉；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 15 节，第 2 节在大型兵蚁中等于第 3+4 节、在小型者中略短；"
+    ],
+    "color": [
+     "头褐黄色，上颚褐色，体白色。"
+    ],
+    "fontanelle": [
+     "囟孔约在头中部，不明显，具囟孔板；"
+    ],
+    "head": [
+     "头宽大于长，几成正圆形，厚；"
+    ],
+    "labrum": [
+     "上唇略呈三角形、端尖、短；"
+    ],
+    "mandibles": [
+     "上颚弯曲很强，长而细，中部之后具一向后的长齿；",
+     "小型兵蚁的上颚比大型者更长更细；"
+    ],
+    "measurements": [
+     "头宽大于长，几成正圆形，厚；"
+    ],
+    "pilosity": [
+     "头具数根刚毛；"
+    ],
+    "postmentum": [
+     "后颏（Submentum）前部如突起般强烈膨大。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形、不凹入；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节，同兵蚁；"
+    ],
+    "color": [
+     "头黄色，体白色。"
+    ],
+    "fontanelle": [
+     "囟孔约在头中部；"
+    ],
+    "head": [
+     "头略呈五边形而圆；"
+    ],
+    "pilosity": [
+     "头与体被毛相当密。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前缘不凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "量度（mm）。",
+   "有翅成虫：连翅长 9；",
+   "去翅体长 5.6；",
+   "前翅长 7—7.6；",
+   "头长 1.4；",
+   "头宽 0.99；",
+   "前胸背板宽 0.8、长 0.46。",
+   "兵蚁（大型／小型）：体长 3.5／3.2；",
+   "头连上颚长 1.52／1.41；",
+   "去上颚头长 0.8／0.66；",
+   "头宽 0.95／0.76；",
+   "前胸背板宽 0.61／0.49。"
+  ],
+  "genus": "globitermes",
+  "latin": "Globitermes globosus",
+  "source": {
+   "citation": "Holmgren N. 1913. Termitenstudien 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskapsakademiens Handlingar 50(2): 1–276.",
+   "id": "S0089",
+   "locator": "pp. 229–230, Taf. VIII, Fig. 17"
+  },
+  "status": "ok",
+  "zh": "球形球白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/globitermes-globosus/",
  "rank": "species",
  "subspecies": [

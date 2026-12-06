@@ -1,0 +1,40 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头长（至上唇端）1.60—1.70；",
+    "头长（至颚基）1.18—1.30；",
+    "原文未给出体色、头形、上颚齿式与毛被的描述。"
+   ],
+   "labrum": [
+    "头长（至上唇端）1.60—1.70；"
+   ],
+   "mandibles": [
+    "上颚长 0.65—0.75；",
+    "原文未给出体色、头形、上颚齿式与毛被的描述。"
+   ],
+   "measurements": [
+    "Bose 1999 对阿鲁纳恰尔邦 5 头兵蚁的量度（mm）：体全长约 3.5—3.75；",
+    "头长（至颚基）1.18—1.30；"
+   ],
+   "pronotum": [
+    "前胸背板长 0.34—0.47、最大宽 0.65—0.70。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "印度东北部该属仅 2 种，有翅成虫均未知，检索表以兵蚁体型分开：本种头长（至颚基）1.26 mm、头最大宽 1.08 mm、前胸背板宽 0.72 mm；",
+  "P. shamimi 分别为 0.95—0.98、0.85、0.50—0.53 mm。",
+  "Bose 所查阿鲁纳恰尔邦标本的上颚长 0.65—0.75 mm、前胸背板长 0.34—0.47 mm，均大于 P. shamimi（上颚 0.63 mm，前胸背板长 0.28 mm）。"
+ ],
+ "genus": "parrhinotermes",
+ "latin": "Parrhinotermes khasii",
+ "source": {
+  "citation": "Bose G. 1999. Termite fauna of north eastern India. Records of the Zoological Survey of India, Miscellaneous Publication, Occasional Paper 171: 1–148.",
+  "id": "S0648",
+  "locator": "pp. 54—56"
+ },
+ "status": "ok",
+ "zh": "卡西棒鼻白蚁"
+}

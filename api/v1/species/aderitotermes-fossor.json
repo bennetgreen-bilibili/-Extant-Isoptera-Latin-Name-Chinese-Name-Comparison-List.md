@@ -31,6 +31,70 @@
  },
  "isTypeSpecies": true,
  "latin": "Aderitotermes fossor",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头壳深棕褐色，或向栗褐色带红色，单眼上方较深，深色区有时呈向囟点延伸的条纹；",
+     "后唇基褐色，上唇黄褐色；",
+     "额面斑为发育弱而平坦的新月形，颜色同头壳或略淡；",
+     "触角淡黄褐色。",
+     "前胸背板深棕褐色，中、后胸背板褐色；",
+     "股节淡黄褐色，胫节与跗节较淡。",
+     "腹部背板褐色，背侧气门暗深棕褐色，腹板淡褐色、中部黄色，腹侧气门褐色；"
+    ],
+    "eyes": [
+     "囟点圆形，平坦，约为单眼大小的一半，黄白色，极明显；",
+     "单眼中等大小，与复眼间距为其自身最小直径的一半或更多；"
+    ],
+    "fontanelle": [
+     "囟点圆形，平坦，约为单眼大小的一半，黄白色，极明显；",
+     "中斑椭圆形，平坦，小于囟点，颜色同头壳；"
+    ],
+    "head": [
+     "中斑椭圆形，平坦，小于囟点，颜色同头壳；",
+     "额面斑为发育弱而平坦的新月形，颜色同头壳或略淡；",
+     "头壳后缘均匀圆；"
+    ],
+    "legs": [
+     "股节淡黄褐色，胫节与跗节较淡。"
+    ],
+    "mandibles": [
+     "上颚与背板量度的复合比值 L1/M.N 1.50–2.05。"
+    ],
+    "measurements": [
+     "上颚与背板量度的复合比值 L1/M.N 1.50–2.05。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头壳黄白色，毛被淡黄色，极稀疏。"
+    ],
+    "legs": [
+     "前胫节稍膨大，T1/Tw 4.21–4.62。"
+    ],
+    "mandibles": [
+     "上颚端齿短，La/Li 0.60–0.64，Ra/Ri 0.78–0.88。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本种被选作 Aderitotermes 的模式种：虽与其他属明显不同，但上颚端齿较短、肠瓣仅具刺，为该属中最原始者。",
+   "就此而言与 Amicotermes 有显著相似，Acholotermes 中亦有密集的微小刺缘；",
+   "后两属的端齿更长，但肠瓣座位相似；",
+   "在 A. epius 中该座位有转向背位的趋势，并伴随中肠与后肠重叠部的伸长。"
+  ],
+  "genus": "aderitotermes",
+  "latin": "Aderitotermes fossor",
+  "source": {
+   "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0005",
+   "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+  },
+  "status": "ok",
+  "zh": "挖掘谐白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/aderitotermes-fossor/",
  "rank": "species",
  "subspecies": [],

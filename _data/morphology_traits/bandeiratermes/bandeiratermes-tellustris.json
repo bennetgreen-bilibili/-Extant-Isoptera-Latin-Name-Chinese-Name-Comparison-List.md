@@ -1,0 +1,31 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头长形，长方形至近长方形，向前略收窄，侧缘与后缘微凸，后侧角宽圆。"
+   ],
+   "measurements": [
+    "头长形，长方形至近长方形，向前略收窄，侧缘与后缘微凸，后侧角宽圆。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "肠瓣（P2）由三条近等大的锥形脊构成，脊上覆弯曲的刺；",
+  "P3 以峡部与 P4 相连，峡部近端（subapically）插入。"
+ ],
+ "genus": "bandeiratermes",
+ "latin": "Bandeiratermes tellustris",
+ "source": {
+  "citation": "Rocha, M. M.; Cancello, E. M. 2022. Updated taxonomy of Syntermitinae (Blattodea: Isoptera, Termitidae), with the description of three new genera. Zootaxa 5138(4): 445–463. DOI: 10.11646/zootaxa.5138.4.6",
+  "id": "S0068",
+  "locator": "p. 456–458，「Digestive tube」段；p. 456–458，「Soldier」段；p. 456–458，「Worker」段"
+ },
+ "status": "ok",
+ "zh": "大地班代拉白蚁"
+}

@@ -31,6 +31,65 @@
  },
  "isTypeSpecies": false,
  "latin": "Labritermes emersoni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角12节，第2、3、4节约等长，其余各节较长。"
+    ],
+    "color": [
+     "头淡黄色，上颚周围的前缘褐色；",
+     "后唇基黄褐色；",
+     "触角白色至淡黄色；",
+     "上颚亮褐色，基部渐浅至黄褐色；",
+     "上唇淡褐色，具白色透明中叶；",
+     "前胸背板淡黄色。"
+    ],
+    "fontanelle": [
+     "囟点小，圆形。"
+    ],
+    "labrum": [
+     "上唇具三种长度的刚毛，最长约 0.15 mm。",
+     "上唇扩大，具新月形透明叶；"
+    ],
+    "mandibles": [
+     "上颚长约头之半。",
+     "左上颚外缘较右上颚者直，但向端部缓弯；",
+     "右上颚外缘自基部至端部急弯，内缘背侧平；"
+    ],
+    "measurements": [
+     "头长 1.04 mm，头最大宽 0.65 mm，右上颚长 0.55 mm，左上颚长 0.60 mm。"
+    ],
+    "pilosity": [
+     "头与后颏颇密被短刚毛与毛；",
+     "前胸背板具少数刚毛与毛；",
+     "上唇具三种长度的刚毛，最长约 0.15 mm。"
+    ],
+    "postmentum": [
+     "头与后颏颇密被短刚毛与毛；",
+     "后颏前部卵形，向后收窄至最小宽又复变宽，收缩指数 0.50—0.56。"
+    ],
+    "pronotum": [
+     "前胸背板具少数刚毛与毛；",
+     "前胸背板宽约头之半，前叶具浅中裂。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁与 L. kistneri 颇相似，但头较小、上颚较小、上唇基部较窄；",
+   "与 L. buttel-reepeni 的区别在头侧较圆（后者几呈平行）以及左上颚弯曲更急。"
+  ],
+  "genus": "labritermes",
+  "latin": "Labritermes emersoni",
+  "source": {
+   "citation": "Krishna, Kumar; Adams, Cheryl Lynn 1982. The Oriental termite genus Labritermes Holmgren (Isoptera, Termitidae, Termitinae). https://digitallibrary.amnh.org/handle/2246/5290",
+   "id": "S0115",
+   "locator": "条目（The-Oriental-termite-genus-Labritermes-Holmgren-(Isoptera,-Termitidae,-Termitina）"
+  },
+  "status": "ok",
+  "zh": "埃默森唇白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/labritermes-emersoni/",
  "rank": "species",
  "subspecies": [],

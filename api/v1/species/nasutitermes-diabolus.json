@@ -31,6 +31,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes diabolus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "鼻状突不比头顶或触角基部周围的区域浅，但比鼻基稍浅；",
+     "触角 13 节，第 3 节长于第 2 节，第 2 节长于第 4 节；"
+    ],
+    "color": [
+     "头深红褐色；"
+    ],
+    "head": [
+     "鼻状突不比头顶或触角基部周围的区域浅，但比鼻基稍浅；",
+     "自鼻端至头顶的连线略凹；",
+     "合模式头略宽（0.97—1.00 mm），其余特征很接近。"
+    ],
+    "mandibles": [
+     "上颚具明显的尖；"
+    ],
+    "measurements": [
+     "量度（mm）：头长 1.67—1.78，头宽 0.95—0.97，触角长 1.55，前胸背板长 0.17、宽 0.47—0.48，后足胫节长 1.10—1.13。",
+     "合模式头略宽（0.97—1.00 mm），其余特征很接近。"
+    ],
+    "pronotum": [
+     "前胸背板前缘极浅地凹缺。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes diabolus",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+   "id": "S0075",
+   "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+  },
+  "status": "ok",
+  "zh": "魔鬼象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-diabolus/",
  "rank": "species",
  "subspecies": [],

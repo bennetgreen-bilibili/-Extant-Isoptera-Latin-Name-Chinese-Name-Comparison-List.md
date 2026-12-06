@@ -31,6 +31,76 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes itapocuensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头壳浅栗褐色，横带前方更淡；",
+     "后尘一铁锈黄，觖角略深的铁锈色；",
+     "胸背板黄色，边缘带褐；",
+     "腹部背板褐色，腹板黄色。"
+    ],
+    "eyes": [
+     "复眼中等大，（相当）突出；",
+     "单眼中等大，距复眼不远；",
+     "前胸背板与头（去复眼）等宽，长于其半宽，前缘平直、中央小缺刻，后缘中央略凹。"
+    ],
+    "measurements": [
+     "量度：头长 1.40—1.46 mm；",
+     "自横带前缘至后头 1.12 mm（体长与头宽原文数字 OCR 碎损，未录）。"
+    ],
+    "pilosity": [
+     "头与胸部刚毛相当稀，腹部板被毛较密，翅膜被细毛。"
+    ],
+    "pronotum": [
+     "前胸背板与头（去复眼）等宽，长于其半宽，前缘平直、中央小缺刻，后缘中央略凹。"
+    ],
+    "wings": [
+     "翅灰黄色，靠近径分脉下方有明显的柠檬黄条纹，该条纹在翅中部之前即与径分脉分离；",
+     "中脉靠近肘脉，在翅中部之后分出 2—3 条较长分枝；"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "头黄色，鼻带褐；",
+     "体稻草黄，板片略深。"
+    ],
+    "head": [
+     "头黄色，鼻带褐；",
+     "头宽卵形，鼻正常；",
+     "头宽原文数字 OCR 碎损，未录。"
+    ],
+    "measurements": [
+     "头宽卵形，鼻正常；",
+     "量度：体长 3.5—4 mm；",
+     "头长 1.45—1.95 mm，频率双峰分别在 1.55—1.60 mm 与 1.75—1.80 mm；",
+     "头宽原文数字 OCR 碎损，未录。"
+    ],
+    "pilosity": [
+     "头仅有几根刚毛；",
+     "腹部背板不被毛，仅具后缘刚毛列。"
+    ],
+    "pronotum": [
+     "前胸背板深鞍状，前缘不凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫头壳浅栗褐色，横带前方变淡，横带处肌肉着生痕呈两个大黄斑，在额痕前方中线处相接；",
+   "翅面灰黄色，在径分脉 sector 下方有一条明显柠檬黄纹（副前缘脉纹）；",
+   "兵蚁头长分布呈两个频率峰（1.55—1.60 与 1.75—1.80 mm），提示兵蚁二型。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes itapocuensis",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+   "id": "S0607",
+   "locator": "pp. 278–279"
+  },
+  "status": "ok",
+  "zh": "伊塔波库象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-itapocuensis/",
  "rank": "species",
  "subspecies": [],

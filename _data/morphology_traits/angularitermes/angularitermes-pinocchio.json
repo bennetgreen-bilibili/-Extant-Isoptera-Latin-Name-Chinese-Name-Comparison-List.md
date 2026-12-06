@@ -1,0 +1,41 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "color": [
+    "头深褐色，疏生长毛；"
+   ],
+   "head": [
+    "头部卵形，后缘在眼后自背面观呈棱角状。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3 节为第 2 节的 1.5 倍，第 4 节等于或略长于第 3 节；"
+   ],
+   "color": [
+    "头黄褐色，触角后收缩，密被刚毛；"
+   ],
+   "head": [
+    "鼻色较头深，自头部收缩处至端部密被短毛，极粗大、长，基部厚。"
+   ],
+   "mandibles": [
+    "上颚具长端尖，左颚基部有一极小的显微齿，右颚基部无齿；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁鼻相对头部极大，为 Emerson 所知鼻白蚁兵蚁中鼻部最发达者；",
+  "上颚具长端尖，左颚基部有一极小的显微齿，右颚基部无齿。",
+  "有翅成虫头后缘在眼后自背面观呈棱角状。"
+ ],
+ "genus": "angularitermes",
+ "latin": "Angularitermes pinocchio",
+ "source": {
+  "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6(4).",
+  "id": "S0083",
+  "locator": "pp. 419-420"
+ },
+ "status": "ok",
+ "zh": "松果棱角白蚁"
+}

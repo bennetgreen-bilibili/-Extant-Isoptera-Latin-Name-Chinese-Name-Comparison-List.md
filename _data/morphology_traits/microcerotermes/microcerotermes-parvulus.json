@@ -1,0 +1,36 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "measurements": [
+    "翅展 12 mm，连翅体长 7.5 mm，翅长 5.5 mm、翅宽 1.45 mm，体连头长 4—4.5 mm。"
+   ]
+  },
+  "soldier": {
+   "measurements": [
+    "体长 4 mm，头连上颚长 1.7—1.8 mm，头宽 0.65 mm。"
+   ]
+  },
+  "worker": {
+   "measurements": [
+    "体长 3—3.5 mm，头宽 0.55 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 Eutermes parvus Haviland 近缘，区别在于整体较小；",
+  "原文即以此为唯一鉴别特征。",
+  "模式产地刚果 Mukimbungu。",
+  "1904 年 10 月 29 日采得 39 只有翅成虫、58 头兵蚁、220 头工蚁；",
+  "同年 10 月 1 日 41 有翅、12 兵、204 工，11 月 12 日 44 有翅、21 兵、85 工，11 月 4 日 42 有翅、6 兵、10 工。"
+ ],
+ "genus": "microcerotermes",
+ "latin": "Microcerotermes parvulus",
+ "source": {
+  "citation": "Sjöstedt, Y.; 1911. Zur Termitenfauna Kongos. Entomologisk Tidskrift 32: 137-170.",
+  "id": "S0535",
+  "locator": "p. 159-160"
+ },
+ "status": "ok",
+ "zh": "细小锯白蚁"
+}

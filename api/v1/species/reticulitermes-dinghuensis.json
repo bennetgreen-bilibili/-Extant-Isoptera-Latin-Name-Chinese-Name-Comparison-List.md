@@ -27,6 +27,44 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes dinghuensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五至十六节，少数个体十七节，以第三节最短。"
+    ],
+    "color": [
+     "兵蚁头部淡黄色，上颚深褐色，胸部亦淡黄而腹部色泽更浅，全体疏生短毛。"
+    ],
+    "head": [
+     "头壳长方形，两侧平行，后缘较为平直，额峰向上隆起。",
+     "上颚比较短粗，长度多不超过头宽，末端内缘弯曲程度较大，外缘顶点高出末端尖点。"
+    ],
+    "labrum": [
+     "上唇钝矛状，末端半透明区狭小而圆突，两根端毛显著，侧端毛则缺如。"
+    ],
+    "mandibles": [
+     "上颚比较短粗，长度多不超过头宽，末端内缘弯曲程度较大，外缘顶点高出末端尖点。"
+    ],
+    "postmentum": [
+     "后颏细长，最宽处达到最狭处三倍以上，侧面观察时整段均露在头下缘之外。"
+    ],
+    "pronotum": [
+     "前胸背板中区有毛三十余根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes dinghuensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 205 号条目）"
+  },
+  "status": "ok",
+  "zh": "鼎湖散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-dinghuensis/",
  "rank": "species",
  "subspecies": [],

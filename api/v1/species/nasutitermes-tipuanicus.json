@@ -31,6 +31,60 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes tipuanicus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角可能为 13 节：基节短于其后两节之和；"
+    ],
+    "color": [
+     "与 Eutermes pluriarticulatus 很相似，体色、毛被与大小大致相同，但象鼻相对更粗。"
+    ],
+    "head": [
+     "象鼻上缘与头后部处在同一平面上。"
+    ],
+    "measurements": [
+     "体长 4—4.5 mm；",
+     "头长 1.75 mm（头宽数值被 OCR 打散，不列）。"
+    ],
+    "pilosity": [
+     "与 Eutermes pluriarticulatus 很相似，体色、毛被与大小大致相同，但象鼻相对更粗。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "头缝、唇基、上唇、上颚基部、触角周围、触角及其余体白至白黄色。",
+     "触角 14 节：第 3 节长于第 2 节；"
+    ],
+    "fontanelle": [
+     "囟孔不明显；"
+    ],
+    "measurements": [
+     "体长 6 mm（头长与头宽被 OCR 打散，不列）。"
+    ],
+    "pilosity": [
+     "腹部背板毛相当密，并具后缘刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板中部仅很弱凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "模式产地玻利维亚 Tipuani；",
+   "模式标本藏汉堡博物馆。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes tipuanicus",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Zoologischen Museum in Berlin 5(1): 1—324.",
+   "id": "S0607",
+   "locator": "p. 281"
+  },
+  "status": "ok",
+  "zh": "蒂普阿尼象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tipuanicus/",
  "rank": "species",
  "subspecies": [],

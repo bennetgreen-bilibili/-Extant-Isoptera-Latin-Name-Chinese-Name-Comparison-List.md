@@ -27,6 +27,69 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes hypsofrons",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "复眼至触角窝的间距约为单眼至触角窝间距的一半。",
+     "触角十七至十八节。"
+    ],
+    "color": [
+     "全体栗褐，前胸背板黄色，前半部有褐色云纹，后颏栗褐而中央现一黄点，胫节与跗节淡黄，通身覆金色柔毛。"
+    ],
+    "eyes": [
+     "复眼短径稍大于复眼至头下缘的距离，突出率百分之三至六。",
+     "单眼长径略大于单复眼间距。",
+     "复眼至触角窝的间距约为单眼至触角窝间距的一半。"
+    ],
+    "head": [
+     "头壳近似卵圆形，头顶略微下凹，囟微微突起，后唇基稍隆起但低于头顶。"
+    ],
+    "pronotum": [
+     "前胸背板宽约为长的一点四五至一点五九倍，后缘中凹比前缘更深，中区毛长而密，六十根以上。"
+    ],
+    "wings": [
+     "前翅Cu脉约有十三支，后翅约十二支。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角十六至十七节。"
+    ],
+    "color": [
+     "头呈黄色，胸部与腹部淡黄，胸腹部的毛较为浓密。"
+    ],
+    "head": [
+     "头壳长方形，头阔指数零点五一至零点五五，两侧缘平行，中段略微内凹。",
+     "上颚较短而粗壮，长度为头宽的零点八九至零点九七倍，为头壳长的零点四六至零点五二倍。"
+    ],
+    "labrum": [
+     "上唇作圆矛状，长约为宽的一至一点二二倍，末端半透明区宽而圆；"
+    ],
+    "measurements": [
+     "后颏狭区在不同群体之间差别较大，宽度为零点一四至零点一九毫米，腰缩指数零点二七至零点三六。"
+    ],
+    "postmentum": [
+     "后颏狭区在不同群体之间差别较大，宽度为零点一四至零点一九毫米，腰缩指数零点二七至零点三六。"
+    ],
+    "pronotum": [
+     "前胸背板宽约为长的一点五四至一点六七倍，前缘与后缘的凹入都较深，中凹率百分之十一至二十，中区毛在三十根以上。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名印作 Reticuliter mes，系 Reticulitermes 之讹拼，现归入散白蚁属 Reticulitermes。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes hypsofrons",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 176 号条目）"
+  },
+  "status": "ok",
+  "zh": "高额散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-hypsofrons/",
  "rank": "species",
  "subspecies": [],

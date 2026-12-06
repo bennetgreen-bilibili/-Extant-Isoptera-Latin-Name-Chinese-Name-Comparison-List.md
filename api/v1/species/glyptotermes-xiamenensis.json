@@ -27,6 +27,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes xiamenensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "兵蚁头部、上唇与前胸背板赤黄，前额与上颚红褐，触角、足及腹部黄。",
+     "触角十节，第三节短小。"
+    ],
+    "head": [
+     "兵蚁头部、上唇与前胸背板赤黄，前额与上颚红褐，触角、足及腹部黄。",
+     "头壳长方形，较粗短，两侧略平行，前额左右稍隆起而中间微低凹。"
+    ],
+    "labrum": [
+     "上唇长圆形，前缘圆钝，长宽几乎相等。"
+    ],
+    "mandibles": [
+     "上颚粗短，左上颚三枚缘齿，右上颚二枚。"
+    ],
+    "pilosity": [
+     "头部毛少，上唇和前胸背板刚毛较多，腹部背板有稀疏长刚毛。"
+    ],
+    "postmentum": [
+     "后颏以中部偏前处最宽，前缘及腰部收缩处最窄，最宽处不及最窄处的两倍。"
+    ],
+    "pronotum": [
+     "前胸背板形似展翅的蝶，前缘为宽凹缘，后缘微凹。"
+    ],
+    "wings": [
+     "前胸背板形似展翅的蝶，前缘为宽凹缘，后缘微凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes xiamenensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 44 号条目）"
+  },
+  "status": "ok",
+  "zh": "厦门树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-xiamenensis/",
  "rank": "species",
  "subspecies": [],

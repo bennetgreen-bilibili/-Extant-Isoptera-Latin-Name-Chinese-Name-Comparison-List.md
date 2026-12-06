@@ -1,0 +1,22 @@
+{
+ "basis": "species",
+ "castes": {
+  "worker": {
+   "mandibles": [
+    "工蚁上颚的端齿与第一缘齿大小几乎相等，左颚各缘齿之间的切边平直；",
+    "上颚齿板表面约有六条凹沟。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原书将该种置于近瓢白蚁属 Peribulbitermes，本站现归入钝颚白蚁属 Ahmaditermes。"
+ ],
+ "genus": "ahmaditermes",
+ "latin": "Ahmaditermes dinghuensis",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 399 号条目）"
+ },
+ "status": "ok",
+ "zh": "鼎湖钝颚白蚁"
+}

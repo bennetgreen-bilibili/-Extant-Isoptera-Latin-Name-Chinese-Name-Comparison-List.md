@@ -1,0 +1,62 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 13–19 节；"
+   ],
+   "color": [
+    "通常深褐色；"
+   ],
+   "eyes": [
+    "单眼接触复眼或距眼 0.01–0.04 mm；"
+   ],
+   "legs": [
+    "跗节距式 3:3:3；",
+    "中足胫节外侧有一深色刺，略短于端距；",
+    "爪间突存在。"
+   ],
+   "mandibles": [
+    "上颚似 Kalotermes；"
+   ],
+   "measurements": [
+    "眼通常小，径 0.25–0.50 mm；"
+   ],
+   "pronotum": [
+    "前胸背板宽于头；"
+   ],
+   "wings": [
+    "各主脉在翅缝处独立伸出；",
+    "径分脉 7–8 支，第一支距翅缝约翅长 1/5；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 11–18 节，第三节不特化、骨化不强，长于或短于第四节；"
+   ],
+   "color": [
+    "眼多无色，P. pishinensis 略着色；"
+   ],
+   "legs": [
+    "跗节距式 3:3:3；",
+    "中足胫节外侧近端距处有一额外刺。"
+   ],
+   "pronotum": [
+    "前胸背板窄于、等于或宽于头，前缘宽而浅凹或角状；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫与兵蚁的中足胫节外侧、近端距处均有一刺，可与 Neotermes 及其他属区别；",
+  "翅脉似 Neotermes，但中脉骨化较弱。"
+ ],
+ "genus": "postelectrotermes",
+ "latin": "Postelectrotermes zabuliensis",
+ "source": {
+  "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
+  "id": "S0021",
+  "locator": "pp. 320–321"
+ },
+ "status": "ok",
+ "zh": "扎布尔后琥珀白蚁"
+}

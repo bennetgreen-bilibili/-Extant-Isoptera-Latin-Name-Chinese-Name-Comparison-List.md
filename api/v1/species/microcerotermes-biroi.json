@@ -31,6 +31,66 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes biroi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "labrum": [
+     "头自基至上唇端长 1.14—1.19 mm；"
+    ],
+    "measurements": [
+     "有翅长 5.50—6.50 mm；",
+     "头自基至上唇端长 1.14—1.19 mm；",
+     "头自基至额唇基缝长 0.91 mm；",
+     "头宽 0.93—0.96 mm；",
+     "前胸背板长 0.39—0.47 mm、宽 0.74—0.85 mm；",
+     "前翅长 6.75—7.75 mm、宽 1.99—2.00 mm；",
+     "后翅长 6.25—7.50 mm、宽 1.93—2.16 mm；",
+     "复眼径一般为 0.255 × 0.255 mm，偶为 0.289 × 0.289 mm。"
+    ],
+    "wings": [
+     "Collingwood Bay）有有翅成虫，两批在各细节上一致，后者经 Holmgren 教授检视认为归本种无误。",
+     "有翅长 5.50—6.50 mm；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "与 Desneux 原描述相符，唯一例外是触角第 3 节在几乎所有标本中明显短于、且几总是明显窄于第 4、第 5 节（原描述记该节一般略长于或略宽于第 2 节，或与之近等）。",
+     "少数个体触角似为 14 节，第 3 节或多或少完全分为两节，其基节小、短于第 2 节；"
+    ],
+    "legs": [
+     "后足胫节长 0.85 mm。"
+    ],
+    "mandibles": [
+     "头含上颚长 2.62—2.90 mm；"
+    ],
+    "measurements": [
+     "全长 5.25—6.50 mm；",
+     "头含上颚长 2.62—2.90 mm；",
+     "头自基至额唇基缝长 1.70 mm；",
+     "头宽 1.08—1.19 mm；",
+     "前胸背板长 0.30—0.39 mm、宽 0.68—0.74 mm；"
+    ]
+   },
+   "worker": {
+    "measurements": [
+     "大型个体全长 4.85—5.15 mm，小型个体全长 4.00—4.27 mm；",
+     "头长 1.32 mm；",
+     "头宽大型 1.08 mm、小型 0.90 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes biroi",
+  "source": {
+   "citation": "Hill G. F. 1927. Termites from the Australian Region. Part I. https://archive.org/details/memoirsnational7natia",
+   "id": "S0491",
+   "locator": "条目（hill-1927-termites-australian-region-1）"
+  },
+  "status": "ok",
+  "zh": "比罗锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-biroi/",
  "rank": "species",
  "subspecies": [],

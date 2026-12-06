@@ -1,0 +1,57 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角黄褐，13 节，被短毛：第 1 节长、圆柱形、粗；"
+   ],
+   "color": [
+    "头浅栗褐，象鼻色较深（端部除外），部分个体（未成熟？",
+    "）头呈草黄色；",
+    "触角黄褐，13 节，被短毛：第 1 节长、圆柱形、粗；",
+    "中胸与后胸背板同色，比 incisus 更长。",
+    "腹部被长金黄色毛。",
+    "足淡黄、长而细。"
+   ],
+   "head": [
+    "头深缢缩，头与象鼻形状与 Constrictotermes incisus 相似，但头与体更长、更宽、更厚；",
+    "头的毛与刚毛同 C. incisus。"
+   ],
+   "legs": [
+    "后足胫节长 0.808—1.10 mm；"
+   ],
+   "measurements": [
+    "量度：兵蚁全长 3.25—3.85 mm；",
+    "头连象鼻长 1.40—1.50 mm；",
+    "头长（不连象鼻）0.75—1.0 mm；",
+    "象鼻长 0.45—0.50 mm；",
+    "腹与胸合计长 2.10—2.70 mm；",
+    "前胸背板长 0.105—0.107 mm；",
+    "头宽 0.60—0.64 mm。"
+   ],
+   "pilosity": [
+    "头的毛与刚毛同 C. incisus。",
+    "前胸背板浅黄褐、鞍形、宽于长，比 incisus 更长，前区被短毛，前缘与侧缘有少数长刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板浅黄褐、鞍形、宽于长，比 incisus 更长，前区被短毛，前缘与侧缘有少数长刚毛。",
+    "前胸背板长 0.105—0.107 mm；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原文以 Constrictotermes (Tenuirostritermes) briciae 发表。",
+  "模式产地英属洪都拉斯（Belize）；",
+  "模式标本 USNM No. 24575。",
+  "原文指出本种与 incisus 一样只知一种兵蚁型。"
+ ],
+ "genus": "tenuirostritermes",
+ "latin": "Tenuirostritermes briciae",
+ "source": {
+  "citation": "Snyder, T. E. 1922. New termites from Hawaii, Central and South America and the Antilles. Proceedings of the United States National Museum 61(2441): 1—32. DOI 10.5479/si.00963801.61-2441.1.",
+  "id": "S0589",
+  "locator": "pp. 24—25, Pl. 3 figs. 12—13"
+ },
+ "status": "ok",
+ "zh": "布瑞西亚薄嘴白蚁"
+}

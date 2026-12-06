@@ -27,6 +27,72 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes translucens",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "囟呈点状并微微隆起，触角十九至二十节。"
+    ],
+    "color": [
+     "有翅成虫全体棕褐色，前胸背板黄色，翅淡褐色。"
+    ],
+    "fontanelle": [
+     "囟呈点状并微微隆起，触角十九至二十节。"
+    ],
+    "head": [
+     "头部前狭后宽，略呈卵圆形，头阔指数约零点八零，头指数约零点七零；",
+     "额峰平或微隆，并不高出后头背面，额间浅洼下陷；"
+    ],
+    "labrum": [
+     "上颚较为平直，上唇舌状。"
+    ],
+    "legs": [
+     "跗节四节，端距式为三比二比二。"
+    ],
+    "mandibles": [
+     "上颚较为平直，上唇舌状。"
+    ],
+    "wings": [
+     "前翅鳞大于后翅鳞，两者相距较远，翅鳞上密生刚毛，中脉的分支较多。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角十五至十六节。"
+    ],
+    "color": [
+     "兵蚁头部黄色，触角淡黄，上颚棕褐色，胸部与腹部淡黄白色。"
+    ],
+    "head": [
+     "头壳长方形，两侧接近平行，额部平坦。",
+     "后颏较细，最狭处与头宽之比约为一比九。"
+    ],
+    "labrum": [
+     "上唇略似卵形，唇端透明区稍长，作三角形，端毛、侧端毛与亚端毛俱全。"
+    ],
+    "mandibles": [
+     "上颚稍细长，末端较为平直。"
+    ],
+    "postmentum": [
+     "后颏较细，最狭处与头宽之比约为一比九。"
+    ],
+    "pronotum": [
+     "前胸背板前缘两侧作弧形，中央凹入，两侧缘缓缓斜向后方，后缘中间浅凹；",
+     "胸部各背板中区的毛数为前胸二十余根、中胸约十根、后胸不足十根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes translucens",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 211 号条目）"
+  },
+  "status": "ok",
+  "zh": "端明散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-translucens/",
  "rank": "species",
  "subspecies": [],

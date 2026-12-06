@@ -1,0 +1,35 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "翅黑褐色，具暗色烟晕，翅面因而显得较暗。",
+    "本种与两个近缘种最为相近：与其中一种相比，本种体形较小，翅的暗色烟晕更明显。",
+    "本种的翅色也较淡。"
+   ],
+   "eyes": [
+    "与另两种近缘种相比，本种以翅的深色以及单眼与复眼的间距几乎超过其直径之长而不同。"
+   ],
+   "measurements": [
+    "翅展65–70 mm，体连翅长35–38 mm，翅长29–32 mm，体连头长19 mm。"
+   ],
+   "pronotum": [
+    "与另一种相比，本种体形较小、颜色略淡，更明显的是前胸背板中部缺一圆形凹窝——该近缘种前胸背板前缘中部明显凹缺，而本种中部完全不凹；"
+   ],
+   "wings": [
+    "本种与两个近缘种最为相近：与其中一种相比，本种体形较小，翅的暗色烟晕更明显。",
+    "本种的翅色也较淡。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "macrotermes",
+ "latin": "Macrotermes gratus",
+ "source": {
+  "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. https://archive.org/details/bub_gb_nyUqAAAAYAAJ",
+  "id": "S0118",
+  "locator": "条目（Monographie-der-Termiten-Afrikas）"
+ },
+ "status": "ok",
+ "zh": "可爱大白蚁"
+}

@@ -31,6 +31,56 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes braunsi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节短于第 4 节，第 4 与第 5 节约等长。"
+    ],
+    "color": [
+     "雌虫：体色因陈旧标本褪色不能确定。"
+    ],
+    "eyes": [
+     "囟与单眼等大或更大，向前有窄的浅色延伸，部分凹陷或近于平坦，中心明显位于连结两复眼后缘的线之后；",
+     "复眼约与后唇基等长；",
+     "单眼大、宽、卵形，与复眼距离略小于其自身宽度；",
+     "前胸背板窄于头（连复眼），前缘直，两侧宽圆，向后收敛至波状后缘。",
+     "量度：头宽（连复眼）1.00，复眼最大直径 0.24，单眼 0.09×0.13，单眼至复眼距 0.07—0.08，前胸背板宽 0.78、长 0.47，后足胫节长 0.97—1.00，前翅长 9.6。"
+    ],
+    "fontanelle": [
+     "雄虫除囟稍大外与雌虫同。"
+    ],
+    "head": [
+     "头后缘几呈半圆形；"
+    ],
+    "pronotum": [
+     "前胸背板窄于头（连复眼），前缘直，两侧宽圆，向后收敛至波状后缘。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "左上颚第 3 缘齿突出于其与第 1 缘齿之间的切缘之外。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫：头后缘几呈半圆形；",
+   "囟与单眼等大或更大，向前延伸成窄浅带，部分凹陷或近平，其中心明显位于两复眼后缘连线之后；",
+   "复眼与后唇基约等长；",
+   "单眼大而宽、卵形，与复眼的间距略小于其自身宽度；",
+   "后唇基略长于宽之半，鼓起，前缘直，后缘均匀凸。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes braunsi",
+  "source": {
+   "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
+   "id": "S0554",
+   "locator": "pp. 134-136 (Amitermes braunsi Fuller)"
+  },
+  "status": "ok",
+  "zh": "布劳恩斯弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-braunsi/",
  "rank": "species",
  "subspecies": [],

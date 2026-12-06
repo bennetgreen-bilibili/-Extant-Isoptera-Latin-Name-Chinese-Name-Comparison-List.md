@@ -31,6 +31,31 @@
  },
  "isTypeSpecies": false,
  "latin": "Cyranotermes karipuna",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "head": [
+     "头壳背视狭窄、卵形；",
+     "检索表中本属与头壳甚宽圆、额管近圆柱形且基部窄的 Anhangatermes 互为对应条目。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头壳狭、卵形，额管锥形且基部粗；",
+   "与之相对，Anhangatermes 头壳甚宽而圆、额管近圆柱状且基部窄。",
+   "该对比即 Neotropical 兵蚁检索表中本属所处的位置。"
+  ],
+  "genus": "cyranotermes",
+  "latin": "Cyranotermes karipuna",
+  "source": {
+   "citation": "Constantino R. 1999. Chave ilustrada para identificação dos gêneros de cupins (Insecta: Isoptera) que ocorrem no Brasil. Papéis Avulsos de Zoologia 40(25): 387–448. https://doi.org/10.11606/0031-1049.1997.40.p387-448",
+   "id": "S0048",
+   "locator": "Chave para soldados, casal 14（p. 387–448）；图 101–102"
+  },
+  "status": "ok",
+  "zh": "卡日普纳巨鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cyranotermes-karipuna/",
  "rank": "species",
  "subspecies": [],

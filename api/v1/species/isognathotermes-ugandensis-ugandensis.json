@@ -84,6 +84,60 @@
   }
  },
  "latin": "Isognathotermes ugandensis ugandensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "体色、刚毛与结构基本同 I. ugandensis 种级描述（头壳 C6—C8，额腺孔与头壳近同色，前胸背板 C5—C7，翅透明带褐灰，背板 C6—C7；"
+    ],
+    "eyes": [
+     "复眼卵形、单眼短至中等卵形，触角 16 节，上唇穹顶状，左上颚端齿中至小且比第一缘齿突出、缘齿 3 枚，右上颚缘齿 2 枚，前胸背板平直至极弱鞍形，前足基节具脊，翅 R1 与缘脉愈合、Rs 单一、M 与 Cu 分别具 2—5 与 9—12 分支）。",
+     "本亚种有翅成虫明显为四亚种中最小，复眼相对最宽（PCA 中“ugug”）。"
+    ],
+    "head": [
+     "体色、刚毛与结构基本同 I. ugandensis 种级描述（头壳 C6—C8，额腺孔与头壳近同色，前胸背板 C5—C7，翅透明带褐灰，背板 C6—C7；"
+    ],
+    "mandibles": [
+     "复眼卵形、单眼短至中等卵形，触角 16 节，上唇穹顶状，左上颚端齿中至小且比第一缘齿突出、缘齿 3 枚，右上颚缘齿 2 枚，前胸背板平直至极弱鞍形，前足基节具脊，翅 R1 与缘脉愈合、Rs 单一、M 与 Cu 分别具 2—5 与 9—12 分支）。"
+    ],
+    "measurements": [
+     "本亚种有翅成虫量度（Table 17，n=45，含 14 头原 I. antennalis 标本）：IEyD 0.40—0.57 mm，IHdW 1.57—1.74 mm，IOcD 0.15—0.23 mm，IPnW 1.22—1.60 mm，前翅长（IWgL） 13.6—18.1 mm，IEyD/IHdW = 0.25—0.34。"
+    ],
+    "pilosity": [
+     "头壳密毡短细毛并具显著刚毛，前足基节脊上 7—12 根强刚毛，胫节 15—30 刺、端距 3/2/2；"
+    ],
+    "wings": [
+     "本亚种有翅成虫明显为四亚种中最小，复眼相对最宽（PCA 中“ugug”）。",
+     "原定为 I. antennalis 的标本因产地邻近、有翅成虫形态相似而并入本亚种（PCA 中“ugxx”）；"
+    ]
+   },
+   "soldier": {
+    "measurements": [
+     "原文未对本亚种单独描述，形态见 I. ugandensis 种级描述：头壳一般明显膨大，左上颚微弯至近直、明显较右上颚弯度小（SMlc/右上颚长（SMrc） = 0.68—1.02），头长（SHdL） 2.73—3.72 mm、头宽（SHdW） 1.86—2.37 mm、左上颚腹面长（SMlL） 2.15—2.74 mm、上颚小弯曲 左上颚长（SMlc） 0.12—0.27 mm（全种量度，Table 16）；"
+    ]
+   },
+   "worker": {
+    "measurements": [
+     "头宽 WHdW 1.11—1.42 mm、肠瓣原垫平均长 0.62—0.85 mm、宽 0.06—0.12 mm、副垫平均长 0.55—0.73 mm、宽 0.30—0.45 mm、奇数原垫伸长指数 5.57—12.1（全种量度，Table 16）；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁与工蚁不能把本亚种与其余三个亚种区分开；",
+   "有翅成虫与布隆迪亚种（I. u. burundii）接近，平均为四亚种中最小、复眼相对最宽（主成分分析中记为“ugug”），故 IEyD/IHdW 比值最高，为 0.25—0.34（其余三个亚种为 0.23—0.28）。",
+   "有翅成虫量度（Table 17，n=45，含 14 头原 I. antennalis 标本）：复眼大径 IEyD 0.40—0.57 mm，含复眼头宽 IHdW 1.57—1.74 mm，左上颚端齿至第一缘齿距 IMlAmD 0.19—0.25 mm，单眼大径 IOcD 0.15—0.23 mm，后唇基宽 IPcW 0.68—0.86 mm，前胸背板宽（IPnW） 1.22—1.60 mm，后足胫骨长 IT3L 1.47—2.31 mm，左前翅至缝长（IWgL） 13.6—18.1 mm，IMlAmD/IMlmmD = 1.10—1.64。"
+  ],
+  "genus": "isognathotermes",
+  "latin": "Isognathotermes ugandensis ugandensis",
+  "source": {
+   "citation": "Josens G., Deligne J., Harry M., Roy V., Akama P. D., Coulibaly T., Dosso K., Goergen G., Hasson M., Kasangiji A Kasangiji P., Kifukieto C., Le Ru B., Loko L. E. Y., Ndiaye A. B., Roisin Y., Sion N. 2025. An integrative revision of the genus Isognathotermes (Termitidae: Cubitermitinae) with description of seven new species and four new subspecies. https://doi.org/10.5852/ejt.2025.1024.3099",
+   "id": "S0025",
+   "locator": "条目（An-integrative-revision-of-the-genus-Isognathotermes-(Termitidae-Cubitermitinae)）"
+  },
+  "status": "ok",
+  "zh": "指名亚种"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/isognathotermes-ugandensis-ugandensis/",
  "parent": {
   "latin": "Isognathotermes ugandensis",

@@ -52,6 +52,89 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes celebensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 17 节，第 2 节长等于第 3、4 节之和；"
+    ],
+    "color": [
+     "头黄，上颚褐色而基部较浅，腹部草黄；"
+    ],
+    "head": [
+     "头长（连上颚）2.84—3.06；",
+     "头长（不连上颚）1.72—1.88；",
+     "头宽 1.50—1.66；"
+    ],
+    "labrum": [
+     "上唇舌状，末端尖，不达上颚中部；"
+    ],
+    "mandibles": [
+     "上唇舌状，末端尖，不达上颚中部；",
+     "上颚剑状，末端为内弯的刺状尖，左上颚在切缘近中部具一锐齿，右上颚同一位置具一退化的齿；",
+     "头长（连上颚）2.84—3.06；",
+     "头长（不连上颚）1.72—1.88；"
+    ],
+    "measurements": [
+     "量度（mm）：体长 6.80；",
+     "头宽 1.50—1.66；"
+    ],
+    "pilosity": [
+     "头疏生毛，腹部背板密被毛。"
+    ],
+    "postmentum": [
+     "后颏长方形，长为宽的 3 倍，向前略收窄；"
+    ],
+    "pronotum": [
+     "前胸背板窄于头，鞍形，前后缘中部均凹入，前缘呈二叶并抬起。",
+     "前胸背板宽 1.00—1.13，长 0.59—0.72。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 17 节，第 2 节略长于第 3 节；",
+     "小型工蚁：触角 17 节，第 2 节长等于第 3、4 节之和；"
+    ],
+    "color": [
+     "大型工蚁：头黄，腹部白色；"
+    ],
+    "fontanelle": [
+     "囟孔不明显；"
+    ],
+    "head": [
+     "大型工蚁：头黄，腹部白色；",
+     "头宽 1.47；",
+     "头宽 1.00；"
+    ],
+    "measurements": [
+     "量度（mm）：体长 4.50；",
+     "头宽 1.47；",
+     "量度（mm）：体长 4.00；",
+     "头宽 1.00；"
+    ],
+    "pronotum": [
+     "前胸背板前缘呈二叶、略抬起。",
+     "前胸背板宽 0.84。",
+     "前胸背板前缘中部微凹。",
+     "前胸背板宽 0.69。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "产地：西里伯斯 Maros（1913 年 3 月 25 日）、Menado（1913 年 5 月 19 日）、Peer 岛（日期不详），均为 Kanehira 采。",
+   "原文注明有翅成虫未知，并记本种兵蚁头壳尺寸变异很大，但居间类型存在，无法划分两个品级。"
+  ],
+  "genus": "odontotermes",
+  "latin": "Odontotermes celebensis",
+  "source": {
+   "citation": "Oshima M. 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8: 553–585.",
+   "id": "S0570",
+   "locator": "条目（Notes-on-a-collection-of-termites-from-the-East-Indian-Archipelago）p. 572–574"
+  },
+  "status": "ok",
+  "zh": "西里伯斯土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-celebensis/",
  "rank": "species",
  "subspecies": [],

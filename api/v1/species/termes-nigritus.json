@@ -31,6 +31,103 @@
  },
  "isTypeSpecies": false,
  "latin": "Termes nigritus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 2 节长于第 3 节，第 3 节等于第 4 节。",
+     "触角长 1.66 mm；"
+    ],
+    "color": [
+     "头暗褐色，卵形；",
+     "翅暗烟色，脉明显。"
+    ],
+    "eyes": [
+     "复眼中等大，不突出，距头下缘不很近；",
+     "单眼小，与复眼相距约等于其宽度或略远。",
+     "复眼直径 0.25 mm；"
+    ],
+    "fontanelle": [
+     "囟孔缝状，相当小；"
+    ],
+    "legs": [
+     "后足胫节长 1.13—1.17 mm；"
+    ],
+    "measurements": [
+     "量度：连翅长 8.50—9.00 mm；",
+     "去翅体长 5.00—5.50 mm；",
+     "头长 1.07—1.10 mm；",
+     "头宽 0.83—0.90 mm；",
+     "触角长 1.66 mm；",
+     "复眼直径 0.25 mm；",
+     "前胸背板长 0.50 mm、宽 0.71—0.80 mm；",
+     "前翅长 6.56—7.26 mm、宽 1.86—2.16 mm；",
+     "蚁后体长 21 mm，腹部宽 4 mm。"
+    ],
+    "pilosity": [
+     "被短毛与较长刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板比头稍浅，侧缘圆，与后缘连成一条近乎均匀的曲线。"
+    ],
+    "wings": [
+     "翅暗烟色，脉明显。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2 节等于第 3 节，第 4 节略短。",
+     "触角长 2.23 mm；"
+    ],
+    "color": [
+     "头暗黄色，两侧直而平行，前部略宽于后部，稀疏被长刚毛。",
+     "腹部与肠内容同色。"
+    ],
+    "labrum": [
+     "上唇的缺刻比 Mirotermes hispaniolae 浅。",
+     "象鼻相当短，不达上唇末端，但比 M. hispaniolae 略尖。"
+    ],
+    "legs": [
+     "后足胫节长 0.83—0.87 mm；"
+    ],
+    "mandibles": [
+     "左上颚长 1.67 mm。"
+    ],
+    "measurements": [
+     "量度：头连象鼻长 1.35—1.70 mm；",
+     "头宽 0.77—1.00 mm；",
+     "触角长 2.23 mm；",
+     "前胸背板宽 0.63 mm；",
+     "左上颚长 1.67 mm。"
+    ],
+    "pilosity": [
+     "腹背板被毛，毛长为缘刚毛的 1/3—1/2；"
+    ],
+    "pronotum": [
+     "前胸背板浅，前缘不凹。",
+     "前胸背板宽 0.63 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 M. hispaniolae 近缘，区别为体更小、象鼻更尖、腹部毛被不同。",
+   "模式产地：巴西 Coxipó（Cuiabá）。",
+   "新产地：英属圭亚那 Kartabo。",
+   "分布：巴拉圭、巴西、英属圭亚那。",
+   "Emerson 注明其鉴定不确定，仅与 Holmgren 1912 的颚齿图及 Silvestri 的描述相当吻合。",
+   "Emerson 依据 Kartabo 10 个群落的众多有翅成虫、蚁王、蚁后与兵蚁作描述。"
+  ],
+  "genus": "termes",
+  "latin": "Termes nigritus",
+  "source": {
+   "citation": "Emerson A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica (New York Zoological Society) 6(4): 291–459.",
+   "id": "S0083",
+   "locator": "pp. 435–437"
+  },
+  "status": "ok",
+  "zh": "黑色白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/termes-nigritus/",
  "rank": "species",
  "subspecies": [],

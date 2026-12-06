@@ -1,0 +1,29 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节；",
+    "触角第 3 节等于或长于第 4 节；"
+   ],
+   "mandibles": [
+    "上颚尖部具一枚明显的齿；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁二型，这一点在检索表中被特别标出（同群其余各属多为单型）；",
+  "鼻相对狭锥形，触角 14 节，头常缢缩，上颚尖部仅具一枚明显的齿，触角第 3 节等于或长于第 4 节。",
+  "Lacessititermes 第 3 节短于第 4 节且为单型；",
+  "Hospitalitermes 单型且上颚尖部无齿。"
+ ],
+ "genus": "longipeditermes",
+ "latin": "Longipeditermes kistneri",
+ "source": {
+  "citation": "Holmgren N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
+  "id": "S0033",
+  "locator": "p. 60（Imagines 检索表 aa 项后附注）；p. 62（Soldaten 检索表 B/bb/bb/c）；p. 65（亚属名录第 16 亚属）"
+ },
+ "status": "ok",
+ "zh": "基斯特纳长足白蚁"
+}

@@ -116,6 +116,10 @@ jobs:
       - name: Build Spanish distribution names
         run: python _tools/build_distribution_es.py
 
+      # 结构化形态特征（_data/morphology_traits/）：逐字句子，供 API 物种记录与站内 AI 检索。
+      - name: Build structured morphology traits
+        run: python _tools/morphology/build_traits.py --write
+
       # API v1 静态 JSON（api/v1/）：读 dataset/data/* 与 _data/name_issues.json，
       # 必须排在 build_dataset 与 build_name_issues 之后、Jekyll 之前。
       - name: Build API v1 JSON

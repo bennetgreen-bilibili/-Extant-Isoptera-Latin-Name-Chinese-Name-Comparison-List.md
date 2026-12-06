@@ -1,0 +1,83 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节仅稍大于第 2 节。"
+   ],
+   "color": [
+    "有翅成虫（雄）：体长 9 mm，煤黑色（fuliginous），中胸背板、后胸背板及体下方呈赭褐色（umbrinous）。",
+    "翅长 22 mm，煤黑色；",
+    "王后腹部可达 18 mm，次生硬化明显，腹部侧面的角质层有众多小色素点与毛。"
+   ],
+   "eyes": [
+    "单眼与眼相距一个单眼径。",
+    "囟（fenestra）大而明显，大小如一个单眼。"
+   ],
+   "fontanelle": [
+    "囟（fenestra）大而明显，大小如一个单眼。"
+   ],
+   "measurements": [
+    "有翅成虫（雄）：体长 9 mm，煤黑色（fuliginous），中胸背板、后胸背板及体下方呈赭褐色（umbrinous）。",
+    "前胸背板宽 1.5 mm，近三角形，角圆。",
+    "王后腹部可达 18 mm，次生硬化明显，腹部侧面的角质层有众多小色素点与毛。"
+   ],
+   "pronotum": [
+    "前胸背板宽 1.5 mm，近三角形，角圆。"
+   ],
+   "wings": [
+    "翅长 22 mm，煤黑色；",
+    "中脉靠近并平行于亚中脉，细，达翅端，在端半部发出数支；",
+    "亚中脉发出 8 支，达距翅端 1/3 处。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 2、3 节近等长且远小于第 4 节，第 6 节卵形。"
+   ],
+   "color": [
+    "头宽 1.5 mm，黄褐色（fulvous）。",
+    "前胸、中胸、后胸背板黄褐，腹部背板煤黑色、拱起。"
+   ],
+   "legs": [
+    "后足腿节达腹部第 7 节。"
+   ],
+   "measurements": [
+    "兵蚁：体长 5.55 mm。",
+    "头宽 1.5 mm，黄褐色（fulvous）。"
+   ],
+   "postmentum": [
+    "后颏长不及宽。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，隆起的前部很短。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节。"
+   ],
+   "color": [
+    "头近栗色，腹部背板煤黑色。"
+   ],
+   "measurements": [
+    "工蚁：体长 6 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "产地：婆罗洲（沙捞越），模式标本 No. 427。",
+  "同文另记本种所代表的亚属（Section，以 Termes atripennis 为模式）的鉴别：雄虫长 5—10 mm，触角 15—17 节，唇基凸而显著，前翅芽稍大于后翅芽，翅中脉远较近亚中脉而远离亚前缘脉，腹瘤缺；",
+  "兵蚁长 3—5 mm，头近橙色，鼻粗壮，触角 14 节、第 6 节卵形，上颚退化，后颏长不及宽，前胸背板鞍形、前叶短而很高，后足腿节达腹部第 7 节，腹瘤缺；",
+  "工蚁长 3.5 mm，头淡色，触角 13 节，唇基凸，腹部卵形、因肠内容物而色深。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes atripennis",
+ "source": {
+  "citation": "Haviland, G. D. 1898. Observations on termites; with descriptions of new species. Journal of the Linnean Society of London (Zoology) 26: 358–442.",
+  "id": "S0546",
+  "locator": "pp. 423–424"
+ },
+ "status": "ok",
+ "zh": "黑翅象白蚁"
+}

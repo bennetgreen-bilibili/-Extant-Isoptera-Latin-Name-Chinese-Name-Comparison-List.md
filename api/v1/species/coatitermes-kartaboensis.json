@@ -31,6 +31,80 @@
  },
  "isTypeSpecies": false,
  "latin": "Coatitermes kartaboensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 2 节与第 3 节等长，第 4 节短于第 3 节。"
+    ],
+    "color": [
+     "头深褐，卵形；",
+     "翅烟色，明显大于 N. mazaruniensis。",
+     "腹部背板约与前胸背板同色。"
+    ],
+    "eyes": [
+     "复眼相当大而突出，距头下缘较近。",
+     "单眼中等，通常距复眼略大于其宽度。"
+    ],
+    "head": [
+     "头深褐，卵形；",
+     "后唇基比头略浅，中线模糊或缺失。",
+     "前胸背板比头略浅，两侧略圆，后缘近直，前角较尖。"
+    ],
+    "measurements": [
+     "量度（mm）：体长不连翅 5.00—6.00、头长 0.93—0.97、头宽 0.83—0.85、触角长 1.43—1.47、复眼径 0.27—0.29、前胸背板长 0.46—0.47、前胸背板宽 0.70—0.73、后足胫节长 1.03—1.07、前翅长 7.70—7.87、前翅宽 2.26—2.33。"
+    ],
+    "pronotum": [
+     "前胸背板比头略浅，两侧略圆，后缘近直，前角较尖。",
+     "腹部背板约与前胸背板同色。"
+    ],
+    "wings": [
+     "翅烟色，明显大于 N. mazaruniensis。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头黄色，自上面观卵形，触角基部之后有很轻微的收窄；",
+     "触角 11 节，第 2 节与第 4 节等长，第 3 节略长于第 2 节。"
+    ],
+    "color": [
+     "象鼻深褐色，与头其余部分的反差大于 N. mazaruniensis；",
+     "前胸背板浅色。",
+     "腹部呈肠内容物之色；"
+    ],
+    "head": [
+     "头黄色，自上面观卵形，触角基部之后有很轻微的收窄；"
+    ],
+    "measurements": [
+     "量度（mm）：体全长 3.30—3.50、头长 1.07、头宽 0.55—0.57、触角长 0.93、前胸背板宽 0.36、后足胫节长 0.53—0.57。"
+    ],
+    "pilosity": [
+     "头被相当长的毛与少量更长的刚毛。",
+     "背板被相当长的毛，后缘有一列刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板浅色。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头自上面观卵形，触角基部之后略有收窄；",
+   "象鼻深褐色，与头其余部分的反差大于 N. mazaruniensis，鼻基较粗、锥状。",
+   "与 N. nigricornis 近缘但体型远小，且头在触角基部之后有轻微收窄（N. nigricornis 无）；",
+   "与 N. mazaruniensis 的兵蚁几乎无法区分，仅本种象鼻色略深。",
+   "有翅成虫与 N. mazaruniensis 相比前胸背板略大、翅明显更长（前翅长 7.70—7.87 mm，后者 6.20—6.73 mm）。"
+  ],
+  "genus": "coatitermes",
+  "latin": "Coatitermes kartaboensis",
+  "source": {
+   "citation": "Emerson A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica. Scientific Contributions of the New York Zoological Society 6: 291–459.",
+   "id": "S0530",
+   "locator": "pp. 409—411"
+  },
+  "status": "ok",
+  "zh": "卡尔塔波凸鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coatitermes-kartaboensis/",
  "rank": "species",
  "subspecies": [],

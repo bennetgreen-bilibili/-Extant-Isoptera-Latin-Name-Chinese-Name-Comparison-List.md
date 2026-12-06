@@ -27,6 +27,155 @@
  },
  "isTypeSpecies": false,
  "latin": "Heterotermes ceylonicus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "翅细弱、带白色。"
+    ],
+    "eyes": [
+     "复眼小、卵形（0.20-0.23 × 0.17-0.20 mm），弱突出；",
+     "单眼很小、卵形（长 0.05-0.08 mm），距复眼相当于其长径。"
+    ],
+    "fontanelle": [
+     "囟点微小，位于头顶中部。"
+    ],
+    "head": [
+     "头壳近方形，两侧平行；",
+     "囟点微小，位于头顶中部。"
+    ],
+    "mandibles": [
+     "上颚为典型异白蚁型。"
+    ],
+    "measurements": [
+     "体长（含翅）约 9.5-10.01 mm，不含翅 4.5-6.0 mm。",
+     "宽 0.80-0.85 mm，至上颚基之长 0.80-0.90 mm。",
+     "复眼小、卵形（0.20-0.23 × 0.17-0.20 mm），弱突出；",
+     "长 0.45-0.53 mm、宽 0.68-0.70 mm；",
+     "前翅长 7.5-8.0 mm；",
+     "后翅长 7.0 mm；",
+     "尾须 2 节，长 0.88 mm。",
+     "雄性针突单节，长 0.05 mm。"
+    ],
+    "pilosity": [
+     "头与体密被毛，其间杂有长刚毛；",
+     "腹部长、密被毛；"
+    ],
+    "pronotum": [
+     "前胸背板梯形；"
+    ],
+    "wings": [
+     "翅毛弱，密被微刺。",
+     "翅细弱、带白色。",
+     "后翅长 7.0 mm；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节；",
+     "触角 13-14 节。"
+    ],
+    "color": [
+     "大型兵蚁：头壳黄至黄褐；",
+     "后唇基被毛，与额同色，以弱线与额分开。"
+    ],
+    "eyes": [
+     "复眼与单眼缺。"
+    ],
+    "fontanelle": [
+     "囟点微小、圆形，开口于头顶前三分之一处一小管的末端。"
+    ],
+    "head": [
+     "大型兵蚁：头壳黄至黄褐；",
+     "头壳近长方形、圆柱状；",
+     "囟点微小、圆形，开口于头顶前三分之一处一小管的末端。",
+     "长约为无上颚头长之半至略小于 2/3；"
+    ],
+    "labrum": [
+     "上唇近三角形，端部锐尖，达上颚的 2/3。"
+    ],
+    "legs": [
+     "胫节端距 3:2:2；",
+     "跗节 4 节。"
+    ],
+    "mandibles": [
+     "上唇近三角形，端部锐尖，达上颚的 2/3。",
+     "上颚长（0.80-0.85 mm），剑状；",
+     "长约为无上颚头长之半至略小于 2/3；",
+     "左上颚基部具一大突起，基部一半具 4 个齿突；",
+     "右上颚宽基部具 1-2 个弱齿突。"
+    ],
+    "measurements": [
+     "体长约 4.5-6.0 mm。",
+     "远长于宽，至上颚基之长 1.38-1.69 mm，约为宽（0.85-1.0 mm）的 1.5 倍余；",
+     "上颚长（0.80-0.85 mm），剑状；",
+     "长 0.80-1.25 mm、最大宽 0.35-0.45 mm、腰部宽 0.15-0.20 mm。",
+     "长 0.38-0.50 mm、宽 0.63-0.75 mm；",
+     "体长 3.0-4.0 mm，至上颚基头长 1.23 mm、头宽 0.80 mm、前胸背板宽 0.57 mm。"
+    ],
+    "pilosity": [
+     "后唇基被毛，与额同色，以弱线与额分开。"
+    ],
+    "postmentum": [
+     "后颏长、棒状；"
+    ],
+    "pronotum": [
+     "前胸背板平、近肾形；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13-14 节；"
+    ],
+    "color": [
+     "头壳淡黄至带黄；"
+    ],
+    "eyes": [
+     "复眼与单眼缺。"
+    ],
+    "fontanelle": [
+     "囟点不明显。"
+    ],
+    "head": [
+     "头壳淡黄至带黄；",
+     "头壳近方形，宽约等于至上颚基之长；"
+    ],
+    "mandibles": [
+     "头壳近方形，宽约等于至上颚基之长；",
+     "上颚同有翅成虫。"
+    ],
+    "measurements": [
+     "体长约 3.00-5.00 mm。",
+     "至上颚基之长 0.80 mm、宽 0.80-0.85 mm。"
+    ],
+    "pilosity": [
+     "头与体被毛较密。"
+    ],
+    "pronotum": [
+     "前胸背板同兵蚁，但前缘具一深的中凹。"
+    ],
+    "wings": [
+     "上颚同有翅成虫。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "分布：广布于斯里兰卡。"
+  ],
+  "genus": "heterotermes",
+  "latin": "Heterotermes ceylonicus",
+  "source": {
+   "citation": "Roonwal M. L. and Chhotani O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. Zoological Survey of India, Calcutta. https://archive.org/details/dli.zoological.fi.026",
+   "id": "S0561",
+   "locator": "pp. 480-483（Figs 250-251；dli.zoological.fi.026）"
+  },
+  "status": "ok",
+  "zh": "锡兰异白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-ceylonicus/",
  "rank": "species",
  "subspecies": [],

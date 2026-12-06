@@ -31,6 +31,63 @@
  },
  "isTypeSpecies": false,
  "latin": "Tumulitermes pulleinei",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "大型：与 E. marcidus 相似，区别为头色较淡（暗橙红）、鼻突较短、触角 13 节、第 4 节全体最短并与第 5 节愈合；",
+     "触角 12 节；"
+    ],
+    "head": [
+     "大型：与 E. marcidus 相似，区别为头色较淡（暗橙红）、鼻突较短、触角 13 节、第 4 节全体最短并与第 5 节愈合；",
+     "鼻突约为整个头壳长的 3/8。",
+     "鼻突约为整个头长的 2/3。"
+    ],
+    "measurements": [
+     "鼻突约为整个头长的 2/3。",
+     "量度（同型标本）：大型 体长 3.00 mm，头长（至鼻突端）1.54 mm，头宽 0.84 mm，前胸背板宽 0.51 mm；",
+     "小型 体长 2.67 mm，头长（至鼻突端）1.17、1.21 mm，头宽 0.49、0.51 mm，前胸背板宽 0.34、0.36 mm。",
+     "Mjöberg 原量度：大型 体长 3.00 mm、头长 1.37 mm、鼻突长 0.53 mm、鼻突基部宽 0.15 mm、头宽 0.70 mm、前胸背板长 0.25 mm、前胸背板宽 0.49 mm、腹宽 0.67 mm；",
+     "小型 体长 2.80 mm、头长 1.06 mm、鼻突长 0.48 mm、鼻突基部宽 0.13 mm、头宽 0.51 mm、前胸背板长 0.13 mm、前胸背板宽 0.32 mm、腹宽 0.65 mm。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "据原文摘录：头背面具淡红黄色斑块，每侧被一条淡色中线分开；",
+     "唇基基部白色、凸，基部与两侧圆；",
+     "触角 14 节，淡黄色，第 3 节较长，第 4 节很短（长仅为宽之半），第 5 节及以后较细。"
+    ],
+    "measurements": [
+     "量度：体长 3.8 mm；",
+     "头长 1.52 mm；",
+     "头宽 0.99 mm；",
+     "前胸背板长 0.25 mm；",
+     "前胸背板宽 0.68 mm；",
+     "腹宽 1.29 mm。"
+    ],
+    "pronotum": [
+     "前胸背板长 0.25 mm；",
+     "前胸背板宽 0.68 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁分大型与小型。",
+   "大型与 E. marcidus 相似，区别为头色较淡（暗橙红）、鼻突较短、触角 13 节、第 4 节全体最短并与第 5 节愈合，鼻突约为整个头壳长的 3/8。",
+   "小型很小，头相对长而窄、中部明显收缩，触角 12 节，鼻突约为整个头长的 2/3。",
+   "有翅成虫原文未记载。"
+  ],
+  "genus": "tumulitermes",
+  "latin": "Tumulitermes pulleinei",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes pulleinei Mjoberg（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "普雷勒冢白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-pulleinei/",
  "rank": "species",
  "subspecies": [],

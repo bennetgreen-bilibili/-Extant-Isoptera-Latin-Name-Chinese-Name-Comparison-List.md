@@ -1,0 +1,65 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 21 节。"
+   ],
+   "eyes": [
+    "复眼小，小于头宽的 1/4；"
+   ],
+   "fontanelle": [
+    "囟圆而中等大。"
+   ],
+   "head": [
+    "复眼小，小于头宽的 1/4；",
+    "头壳有少量散布毛；"
+   ],
+   "pronotum": [
+    "前胸背板前角成角并具尖突；",
+    "前胸背板外缘多毛。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 20—21 节。"
+   ],
+   "head": [
+    "头壳短，头长与头宽近等，两侧向前收缩；",
+    "头后缘明显三叶状。"
+   ],
+   "labrum": [
+    "上唇短并明显呈三叶状；",
+    "上唇侧角呈锐角；"
+   ],
+   "postmentum": [
+    "后颏相对短。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 20—21 节。"
+   ],
+   "head": [
+    "大型工蚁：头壳大，有散布的直立毛；"
+   ],
+   "mandibles": [
+    "上颚与 S. dirus 相似，臼齿板较窄，基部凹口略大于 90°。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫与 S. spinosus 很相似，但后者触角仅 20 节。",
+  "兵蚁很独特：头短、后缘明显三叶状、上颚甚长而缘齿退化、胸背刺发达、后足相对长。",
+  "分布似限于西亚马逊的一个小区域。"
+ ],
+ "genus": "syntermes",
+ "latin": "Syntermes tanygnathus",
+ "source": {
+  "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+  "id": "S0163",
+  "locator": "p. 501-503"
+ },
+ "status": "ok",
+ "zh": "长颚聚白蚁"
+}

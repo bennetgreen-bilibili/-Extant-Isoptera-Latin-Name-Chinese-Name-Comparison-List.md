@@ -1,0 +1,37 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "labrum": [
+    "上唇最大长 0.19—0.20，最大宽 0.26—0.32；"
+   ],
+   "mandibles": [
+    "左上颚长 1.48—1.58；"
+   ],
+   "measurements": [
+    "量度（mm，3 头兵蚁）：头长（至上颚侧基）2.10—2.38；"
+   ],
+   "postmentum": [
+    "后颏最大长 1.30—1.40，最大宽 0.42—0.45，最小宽 0.21—0.24；"
+   ],
+   "pronotum": [
+    "前胸背板长 0.32—0.34，宽 0.72—0.80。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "材料：南安达曼 Chidyatapu（Mundapahar）1 瓶，内 3 头兵蚁与数头工蚁，1979 年 1 月 10 日 P. K. Maiti 等采，采集记录作「原木下」。",
+  "原文记该种在湿润林地表原木下活动，既不钻入木材，也不向邻近土壤扩展。",
+  "分布：南安达曼；",
+  "此外为印度尼西亚（爪哇 Bogor、西爪哇、Peutjang 岛）、马来半岛（Malacca）。"
+ ],
+ "genus": "pericapritermes",
+ "latin": "Pericapritermes buitenzorgi",
+ "source": {
+  "citation": "Maiti P. K.; Chakraborty S. K. 1994. Termite fauna (Isoptera) of the Andaman and Nicobar Islands, Indian Ocean. Records of the Zoological Survey of India, Occasional Paper 167.",
+  "id": "S0563",
+  "locator": "条目（Termite-fauna-(Isoptera)-of-the-Andaman-and-Nicobar-Islands,-Indian-Ocean）p. 76"
+ },
+ "status": "ok",
+ "zh": "比特恩佐格近扭白蚁"
+}

@@ -1,0 +1,27 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "color": [
+    "头形如图 83-84，黄褐色；"
+   ],
+   "head": [
+    "鼻与头顶具大量极短毛。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头形如图 83-84，黄褐色；",
+  "鼻与头顶密布极短的毛；",
+  "后肠第一段（PI）在右侧体壁观（em vista lateral direita）下形成明显的肠环，多生于潮湿草地。"
+ ],
+ "genus": "cortaritermes",
+ "latin": "Cortaritermes fulviceps",
+ "source": {
+  "citation": "Constantino, R. 1999. Chave ilustrada para identificacao dos generos de cupins (Insecta: Isoptera) que ocorrem no Brasil. Papeis Avulsos de Zoologia 40(25): 387-448.",
+  "id": "S0048",
+  "locator": "p. 414"
+ },
+ "status": "ok",
+ "zh": "栗头利颚白蚁"
+}

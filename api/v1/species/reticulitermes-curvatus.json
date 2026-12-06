@@ -27,6 +27,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes curvatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角由十五节组成。"
+    ],
+    "color": [
+     "兵蚁头壳淡黄褐色，上颚呈紫褐色，头面着毛极为稀少。"
+    ],
+    "head": [
+     "头壳作长方形，两侧缘互相平行，中段略微收窄，后缘走成直线。"
+    ],
+    "labrum": [
+     "上唇钝矛形，末端窄而圆，端毛、亚端毛与细短的侧端毛均具备。"
+    ],
+    "mandibles": [
+     "上颚短而粗壮，末端弯曲很强；"
+    ],
+    "postmentum": [
+     "后颏的前宽区位于前六分之一处，腰区狭长，两侧平行。"
+    ],
+    "pronotum": [
+     "前胸背板前缘与后缘都接近平直，前缘的凹口比后缘更宽也更深，两侧缘近乎直伸并缓缓向后收窄。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes curvatus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 204 号条目）"
+  },
+  "status": "ok",
+  "zh": "弯颚散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-curvatus/",
  "rank": "species",
  "subspecies": [],

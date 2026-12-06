@@ -27,6 +27,55 @@
  },
  "isTypeSpecies": false,
  "latin": "Coptotermes longistriatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "兵蚁头部、上唇、触角与前胸背板均黄，触角堤脊与囟管褐黄，上颚红棕而基部黄褐。",
+     "囟孔至触角窝之间有一根或缺；",
+     "触角十五节，第3与第4节几相等而第3节稍小。"
+    ],
+    "color": [
+     "背面观自前胸背板后半部至腹部背板末端，中线处具一条明显的白色长带。"
+    ],
+    "fontanelle": [
+     "囟孔两侧各两根刚毛，个别标本一侧仅一根；",
+     "囟孔至触角窝之间有一根或缺；",
+     "背观不见孔口，囟口呈前狭后宽的三角形。"
+    ],
+    "head": [
+     "头呈前狭后宽的卵形，后面三分之一处最宽，两后侧角与后缘稍圆出。"
+    ],
+    "labrum": [
+     "上唇长大于宽，前面收缩部分较短，几可伸达两颚闭合时的中部；"
+    ],
+    "mandibles": [
+     "上颚粗壮而较短直，顶端微弯；"
+    ],
+    "pilosity": [
+     "囟孔两侧各两根刚毛，个别标本一侧仅一根；",
+     "头部刚毛很少，前胸背板周缘有稀疏数根，中区亦分散数根，腹部背板有较稠密的长刚毛且后缘排列成行。"
+    ],
+    "postmentum": [
+     "后颏腰部明显位于后端。"
+    ],
+    "pronotum": [
+     "背面观自前胸背板后半部至腹部背板末端，中线处具一条明显的白色长带。",
+     "前胸背板前缘稍平直或成不明显微凹缘，后缘微凹入。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "coptotermes",
+  "latin": "Coptotermes longistriatus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 92 号条目）"
+  },
+  "status": "ok",
+  "zh": "长带乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-longistriatus/",
  "rank": "species",
  "subspecies": [],

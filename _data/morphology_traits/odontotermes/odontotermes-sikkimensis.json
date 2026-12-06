@@ -1,0 +1,49 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 15—16 节，第 2 节约为第 3 节的一倍半长；"
+   ],
+   "color": [
+    "头、触角黄至黄褐，色泽均匀；",
+    "前胸背板与体草黄，远淡于头。"
+   ],
+   "head": [
+    "头宽卵形，最宽处在后三分之一。",
+    "上颚镰刀形，短，长略逾头长之半，先端弱内弯；",
+    "前胸背板鞍形，明显窄于头宽；"
+   ],
+   "labrum": [
+    "上唇舌形，具毛。"
+   ],
+   "mandibles": [
+    "上颚镰刀形，短，长略逾头长之半，先端弱内弯；",
+    "左上颚具一显著锐齿，位于端部三分之一的上缘附近。"
+   ],
+   "measurements": [
+    "头宽卵形，最宽处在后三分之一。"
+   ],
+   "postmentum": [
+    "后颏近长方形，两侧明显拱起，于前四分之一处骤收；"
+   ],
+   "pronotum": [
+    "前胸背板与体草黄，远淡于头。",
+    "前胸背板鞍形，明显窄于头宽；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 O. boveni 极近，可依兵蚁头较窄区分（原文 Remarks）。",
+  "有翅成虫未知。"
+ ],
+ "genus": "odontotermes",
+ "latin": "Odontotermes sikkimensis",
+ "source": {
+  "citation": "Mukherjee et al., Memoirs of the Zoological Survey of India: Termite (Isoptera) fauna of the Himalaya",
+  "id": "S0670",
+  "locator": "条目"
+ },
+ "status": "ok",
+ "zh": "锡金土白蚁"
+}

@@ -27,6 +27,56 @@
  },
  "isTypeSpecies": false,
  "latin": "Coptotermes sinabangensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节，第 3 节最窄，短于第 2 节、长于第 4 节。"
+    ],
+    "fontanelle": [
+     "囟较大，后部弱消失，几乎触及后唇基。"
+    ],
+    "head": [
+     "头草黄，疏被毛，其余体部更淡。",
+     "头宽梨形，最大宽几为前端宽的一倍半。"
+    ],
+    "labrum": [
+     "上唇长圆顶状，端部透明、略尖，端部内弯；"
+    ],
+    "measurements": [
+     "头宽梨形，最大宽几为前端宽的一倍半。",
+     "（量度见原文表 21）"
+    ],
+    "pilosity": [
+     "头草黄，疏被毛，其余体部更淡。",
+     "前胸背板远窄于头、被毛较密，具宽中凹，两侧外弯，前缘有 4—5 根立毛，后缘具浅中凹。"
+    ],
+    "postmentum": [
+     "后颏瓶状，最窄宽几为最大宽之半，位于后三分之一处。"
+    ],
+    "pronotum": [
+     "前胸背板远窄于头、被毛较密，具宽中凹，两侧外弯，前缘有 4—5 根立毛，后缘具浅中凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫未知。",
+   "兵蚁头宽梨形，最大宽几为前端宽的一倍半；",
+   "触角 15 节，第 3 节最窄，短于第 2 节、长于第 4 节；",
+   "后颏瓶状，最窄宽几为最大宽之半。",
+   "原文指出其兵蚁形态接近 C. lacteus，但头背无波状起伏。"
+  ],
+  "genus": "coptotermes",
+  "latin": "Coptotermes sinabangensis",
+  "source": {
+   "citation": "Maiti, Memoirs of the Zoological Survey of India: A taxonomic monograph on the world species of termites",
+   "id": "S0720",
+   "locator": "条目"
+  },
+  "status": "ok",
+  "zh": "锡纳邦乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-sinabangensis/",
  "rank": "species",
  "subspecies": [],

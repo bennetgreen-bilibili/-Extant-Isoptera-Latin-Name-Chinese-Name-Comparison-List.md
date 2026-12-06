@@ -1,0 +1,33 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角十四节，第二节长于第四节，第三节长于第二节。"
+   ],
+   "head": [
+    "兵蚁头形介于圆形与方形之间，最宽处在触角窝一带，头背淡色 T 形斑明显。"
+   ],
+   "pronotum": [
+    "前胸背板前半部直立，与后半部大小相等，前缘中央凹陷。"
+   ]
+  },
+  "worker": {
+   "head": [
+    "工蚁头部深黄，毛被稀疏，腹部淡黄白。"
+   ],
+   "pilosity": [
+    "工蚁头部深黄，毛被稀疏，腹部淡黄白。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes grandinasus",
+ "source": {
+  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+  "locator": "（原书第 418 号条目）"
+ },
+ "status": "ok",
+ "zh": "大鼻象白蚁"
+}

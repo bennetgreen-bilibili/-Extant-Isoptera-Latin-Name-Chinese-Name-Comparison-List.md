@@ -31,6 +31,82 @@
  },
  "isTypeSpecies": true,
  "latin": "Procapritermes setiger",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 2 节长于第 3 节；"
+    ],
+    "color": [
+     "体长 4.5 mm，上方暗黑褐色，中胸、后胸背板及腹面淡暗褐色。",
+     "单眼内下缘附近有一对淡色斑点。"
+    ],
+    "eyes": [
+     "单眼与复眼相距不足一个直径；",
+     "单眼内下缘附近有一对淡色斑点。"
+    ],
+    "measurements": [
+     "蚁后腹部体长 20 mm，腹部侧表皮具色素点。"
+    ],
+    "pronotum": [
+     "前胸背板前缘平直、后缘具明显叶状突；"
+    ],
+    "wings": [
+     "前翅芽略大于后翅芽。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2 节与第 3 节近等长，第 4 节较短，此后渐长至第 8 节（长几为宽两倍），再向端节渐短。"
+    ],
+    "color": [
+     "上唇小、白色，具两个微小而尖的分叉叶。"
+    ],
+    "labrum": [
+     "上唇小、白色，具两个微小而尖的分叉叶。"
+    ],
+    "legs": [
+     "后足远超出腹端；"
+    ],
+    "mandibles": [
+     "上颚长 1.8 mm，细长如鬃（setiform），基部略向上向内，随后略向下弯。"
+    ],
+    "measurements": [
+     "体长 5 mm；",
+     "头长 1.5 mm、宽 0.8 mm，淡黄白色。",
+     "上颚长 1.8 mm，细长如鬃（setiform），基部略向上向内，随后略向下弯。"
+    ],
+    "postmentum": [
+     "后颏细长，向端部渐宽。"
+    ],
+    "pronotum": [
+     "前胸背板短鞍形，前叶短而隆起。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "腹长卵形，背板微拱，颜色随肠内容物。"
+    ],
+    "measurements": [
+     "体长 3 mm；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "procapritermes",
+  "latin": "Procapritermes setiger",
+  "source": {
+   "citation": "Haviland, G. D.; 1898. Observations on termites; with descriptions of new species. Journal of the Linnean Society of London (Zoology) 26: 358-442. https://archive.org/details/zoological-journal-of-the-linnean-society_1898_26",
+   "id": "S0546",
+   "locator": "p. 415"
+  },
+  "status": "ok",
+  "zh": "具毛前扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-setiger/",
  "rank": "species",
  "subspecies": [],

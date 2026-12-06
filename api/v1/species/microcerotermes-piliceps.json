@@ -31,6 +31,74 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes piliceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "眼点（原文作 Bye pot，疑为 Eye spot 之 OCR 误）明显，位于触角窝所在凹陷的下缘。"
+    ],
+    "color": [
+     "头壳栗色（红褐色）；",
+     "上唇淡黄褐色，宽大于长，前部近三角形，具长毛。",
+     "上颚深红褐色（基部较浅），呈弓形或军刀形；",
+     "触角黄至淡黄褐色，13 节；",
+     "前胸背板淡黄褐色，鞍形，前、后缘中央浅圆凹；",
+     "足带黄色，细长，具长毛。",
+     "腹部带黄色；"
+    ],
+    "fontanelle": [
+     "囟（fontanelle）透明、小而明显、隆起、近椭圆形，位于额缝起点处。"
+    ],
+    "head": [
+     "头长不及头宽的 2 倍，圆柱形，两侧平行（中部微凹）；",
+     "头壳密被相当长的刚毛。",
+     "头高（中部） 1 mm；"
+    ],
+    "legs": [
+     "后足胫节长 0.9 mm；"
+    ],
+    "mandibles": [
+     "上颚基部宽，向端部收窄成尖并在端部内弯，基部 2/3 的内缘具不规则粗齿。",
+     "左上颚长 1.25 mm；"
+    ],
+    "measurements": [
+     "头长不及头宽的 2 倍，圆柱形，两侧平行（中部微凹）；",
+     "左颚“弓”深 0.6 mm（自内缘至连接颚尖与基部的直线）；",
+     "量度：兵蚁全长 5.3 mm（原文注“疑标本皱缩”）；",
+     "头长（含上颚） 2.7 mm；",
+     "头长（不含上颚，至前缘） 1.9 mm；",
+     "左上颚长 1.25 mm；",
+     "前胸背板长 0.3 mm；",
+     "头宽（后部） 1.2 mm；",
+     "头宽（前部） 1 mm；",
+     "头高（中部） 1 mm；",
+     "前胸背板宽 0.75 mm。"
+    ],
+    "pilosity": [
+     "头壳密被相当长的刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板长 0.3 mm；",
+     "前胸背板宽 0.75 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本种以兵蚁头壳密被粗长刚毛为显著特征。",
+   "与婆罗洲的 M. serrula Desneux 相比，本种兵蚁体形较大、头壳毛被更密（M. serrula 兵蚁体小、头壳毛被较稀疏）；",
+   "与Barkuda Island的 M. annandalei Silvestri 相比，本种头壳毛被亦更密。"
+  ],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes piliceps",
+  "source": {
+   "citation": "Journal of the Washington Academy of Sciences 15(19): 443-444, 1925 (Microcerotermes piliceps, new species).",
+   "id": "S0761",
+   "locator": "pp. 443-444"
+  },
+  "status": "ok",
+  "zh": "毛头锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-piliceps/",
  "rank": "species",
  "subspecies": [],

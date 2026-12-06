@@ -31,6 +31,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes foreli",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角向端部各节明显变长，倒数第 4 节长为宽的 2 倍或更多，末节长为宽的 4 倍、长于前一节。"
+    ],
+    "color": [
+     "体白色，头白黄色。"
+    ],
+    "labrum": [
+     "上唇卵形，不达上颚中部，长仅略大于宽，向端部变窄并尖。"
+    ],
+    "mandibles": [
+     "头连上颚长 2.5 mm。",
+     "上颚长约为头之半，端部漆黑，粗壮，强烈弯曲，各在上颚中部之前具一齿。",
+     "上唇卵形，不达上颚中部，长仅略大于宽，向端部变窄并尖。"
+    ],
+    "measurements": [
+     "体长 6—6.5 mm；",
+     "头连上颚长 2.5 mm。"
+    ],
+    "pronotum": [
+     "前胸背板小，几被头遮盖，较头窄一倍以上，横置。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁体长 6—6.5 mm，头连上颚长 2.5 mm；",
+   "全体白色，头白黄色；",
+   "头大、球形、强烈凸起，后部强烈圆，前部收窄，长略大于宽；",
+   "额无刺，前部具沟；",
+   "上颚约为头长之半，端部漆黑、强壮、强烈弯曲，各于中部之前具一枚齿。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes foreli",
+  "source": {
+   "citation": "Wasmann, E. 1902. Species novae insectorum termitophilorum ex America Meridionali. Tijdschrift voor Entomologie 45: 95-107.",
+   "id": "S0557",
+   "locator": "pp. 106-107 (Amitermes Foreli 新种)"
+  },
+  "status": "ok",
+  "zh": "福雷尔弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-foreli/",
  "rank": "species",
  "subspecies": [],

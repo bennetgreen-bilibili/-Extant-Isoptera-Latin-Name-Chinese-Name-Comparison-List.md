@@ -31,6 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes tiantongensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十二至十三节，第二节或第四节最短。"
+    ],
+    "color": [
+     "头浅黄褐，象鼻赤褐，触角褐，胸、腹与足白而带淡褐。"
+    ],
+    "head": [
+     "头近梨形，长胜于宽，最宽处在头后三分之一；",
+     "头连同象鼻的长度约为头宽的两倍。",
+     "象鼻为圆管状，自侧面看水平前伸，鼻基略隆起，头顶高过鼻端。"
+    ],
+    "legs": [
+     "后足胫节长于头宽。"
+    ],
+    "mandibles": [
+     "上颚具端刺。"
+    ],
+    "measurements": [
+     "头连同象鼻的长度约为头宽的两倍。"
+    ],
+    "pilosity": [
+     "头面覆细毛，并杂数根长毛，鼻端密生短毛。"
+    ],
+    "pronotum": [
+     "前胸背板的宽约为长的二点六倍，前后缘中央均近平直。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes tiantongensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 436 号条目）"
+  },
+  "status": "ok",
+  "zh": "天童象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-tiantongensis/",
  "rank": "species",
  "subspecies": [],

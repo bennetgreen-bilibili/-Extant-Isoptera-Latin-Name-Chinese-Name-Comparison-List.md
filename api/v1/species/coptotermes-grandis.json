@@ -27,6 +27,52 @@
  },
  "isTypeSpecies": false,
  "latin": "Coptotermes grandis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五节，第3节稍小。"
+    ],
+    "color": [
+     "头部深黄，触角堤脊与囟管褐色，触角与上唇黄褐，上颚棕褐而基部褐红，胸部黄，腹部淡黄。"
+    ],
+    "fontanelle": [
+     "囟孔两侧多数各两根刚毛，触角窝至囟孔间多数一根，少数一侧有一根而另一侧缺；",
+     "囟呈短管延出，背观不见孔口，囟孔近圆形。"
+    ],
+    "head": [
+     "头部仅有数根分散短刚毛，上唇顶端两根，中区偶有一至两根；",
+     "头呈前狭后宽卵形，近基部最宽，两后侧角圆，后缘几近平直。"
+    ],
+    "labrum": [
+     "头部仅有数根分散短刚毛，上唇顶端两根，中区偶有一至两根；",
+     "上唇长于宽，自前面三分之一处开始变狭，顶端最小而不尖，可伸达两颚闭合时的中部。"
+    ],
+    "mandibles": [
+     "上颚粗大，顶端较弯；"
+    ],
+    "pilosity": [
+     "前胸背板周缘疏生细长刚毛，中区散布数根短刚毛，腹部背板长刚毛多。"
+    ],
+    "postmentum": [
+     "后颏较长，腰部最狭处在最宽处与后缘之间，腰宽几等于前缘。"
+    ],
+    "pronotum": [
+     "前胸背板前缘中部为宽凹缘，后缘微切入。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "coptotermes",
+  "latin": "Coptotermes grandis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 85 号条目）"
+  },
+  "status": "ok",
+  "zh": "大头乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-grandis/",
  "rank": "species",
  "subspecies": [],

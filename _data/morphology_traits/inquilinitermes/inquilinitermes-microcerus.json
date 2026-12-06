@@ -1,0 +1,17 @@
+{
+ "basis": "genus",
+ "castes": {},
+ "diagnosis": [
+  "兵蚁额突圆钝，胫节距 2:2:2，且只见于 Constrictotermes 巢中；",
+  "Termes 的额突呈锥状、胫节距 3:3:2。"
+ ],
+ "genus": "inquilinitermes",
+ "latin": "Inquilinitermes microcerus",
+ "source": {
+  "citation": "Constantino, R. 1999. Chave ilustrada para identificação dos gêneros de cupins (Insecta: Isoptera) que ocorrem no Brasil. Papéis Avulsos de Zoologia 40(25): 387–448.",
+  "id": "S0048",
+  "locator": "p. 418（兵蚁检索表）"
+ },
+ "status": "no_source",
+ "zh": "小角客白蚁"
+}

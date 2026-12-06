@@ -1,0 +1,56 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "头壳褐色，胸部与腹部板铁锈褐至铁锈黄。"
+   ],
+   "head": [
+    "头壳褐色，胸部与腹部板铁锈褐至铁锈黄。",
+    "头宽卵形，鼻大小正常；"
+   ],
+   "measurements": [
+    "头宽卵形，鼻大小正常；",
+    "量度：体长 4.0 mm；",
+    "头长 1.61—1.79 mm；",
+    "头宽 0.94—1.04 mm。"
+   ],
+   "pilosity": [
+    "头光滑，仅有几根刚毛；",
+    "腹部背板至多在显微镜下可见微毛，并具明显的后缘刚毛列。"
+   ],
+   "pronotum": [
+    "前胸背板强鞍状，前缘不凹入。"
+   ]
+  },
+  "worker": {
+   "color": [
+    "头褐色，头壳缝、后尘一、颊、觖角、口器与体余白色。"
+   ],
+   "head": [
+    "头褐色，头壳缝、后尘一、颊、觖角、口器与体余白色。"
+   ],
+   "pilosity": [
+    "头刚毛极稀，腹部背板刚毛稀，具后缘刚毛列。"
+   ],
+   "pronotum": [
+    "前胸背板强鞍状。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁体长 4.0 mm，头长 1.61—1.79 mm，头宽 0.94—1.04 mm（n=3）；",
+  "头壳光滑，仅有几根刚毛；",
+  "额部极弱弧形下陷，鼻基无隆起；",
+  "觖角 14 节且各节显得延长，为本种得名之由。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes longiarticulatus",
+ "source": {
+  "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+  "id": "S0607",
+  "locator": "pp. 249–250"
+ },
+ "status": "ok",
+ "zh": "显长象白蚁"
+}

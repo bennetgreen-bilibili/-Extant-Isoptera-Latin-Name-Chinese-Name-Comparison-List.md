@@ -1,0 +1,58 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，略伸过鼻端；"
+   ],
+   "head": [
+    "头壳宽而圆；",
+    "前胸背板宽约为头宽之半；",
+    "头几乎光裸，仅头顶少数刚毛与鼻端毛。"
+   ],
+   "labrum": [
+    "上唇短，背面观不可见；"
+   ],
+   "mandibles": [
+    "退化上颚无端尖；"
+   ],
+   "pilosity": [
+    "头几乎光裸，仅头顶少数刚毛与鼻端毛。"
+   ],
+   "pronotum": [
+    "前胸背板宽约为头宽之半；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节；"
+   ],
+   "head": [
+    "头壳圆，最宽处在头前部；",
+    "头部刚毛少；"
+   ],
+   "mandibles": [
+    "上颚端齿发达，内缘凹；"
+   ],
+   "pilosity": [
+    "头部刚毛少；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头壳宽圆而鼻呈圆锥柱状、长而细；",
+  "上唇短，背面观不可见；",
+  "触角 13 节，稍伸过鼻端；",
+  "前胸背板宽约为头宽之半。",
+  "工蚁单型，左颚磨突大而圆、无脊，右颚第 3 缘齿几近消失。"
+ ],
+ "genus": "anhangatermes",
+ "latin": "Anhangatermes eurycephalus",
+ "source": {
+  "citation": "Constantino, R. 1990. Anhangatermes macarthuri, a new genus and species of soil-feeding nasute termite from Amapa, Brazil (Isoptera, Termitidae, Nasutitermitinae). Goeldiana Zoologia 3.",
+  "id": "S0088",
+  "locator": "pp. 2-3"
+ },
+ "status": "ok",
+ "zh": "宽头魔白蚁"
+}

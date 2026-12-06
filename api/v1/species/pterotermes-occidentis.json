@@ -27,6 +27,69 @@
  },
  "isTypeSpecies": true,
  "latin": "Pterotermes occidentis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 20–21 节；"
+    ],
+    "eyes": [
+     "眼大，径 0.68–0.71 mm，单眼接触复眼；"
+    ],
+    "legs": [
+     "爪间突始终缺。"
+    ],
+    "mandibles": [
+     "左上颚第一、二缘齿基部与第三缘齿等长，后缘与第三缘齿前缘等长；",
+     "右上颚第二缘齿后缘与臼板等长；"
+    ],
+    "pronotum": [
+     "前胸背板与头等宽；"
+    ],
+    "wings": [
+     "前翅亚前缘脉长、不分枝；",
+     "径分脉 5–6 支，第一支约在翅长 1/4 处；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角窝前下方、上颚侧基附近有角状突；",
+     "触角 17 节，第三节长于第二、第四节；"
+    ],
+    "head": [
+     "额自头近中部向前逐渐下倾；",
+     "前胸背板宽于头，略呈鞍形，前缘深凹、覆盖头后部，前侧角隆起；"
+    ],
+    "mandibles": [
+     "触角窝前下方、上颚侧基附近有角状突；",
+     "上颚长而粗，具齿，基瘤明显；"
+    ],
+    "postmentum": [
+     "后颏基部具骨化隆起；"
+    ],
+    "pronotum": [
+     "前胸背板宽于头，略呈鞍形，前缘深凹、覆盖头后部，前侧角隆起；"
+    ],
+    "wings": [
+     "中、后胸具明显翅芽；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫与 Incisitermes、Marginitermes 近缘，但眼大（径 0.68–0.71 mm）、触角 20–21 节可区别；",
+   "兵蚁为科内最大，眼着色，前胸背板近鞍形，后颏基部具骨化隆起。"
+  ],
+  "genus": "pterotermes",
+  "latin": "Pterotermes occidentis",
+  "source": {
+   "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
+   "id": "S0021",
+   "locator": "pp. 351–353"
+  },
+  "status": "ok",
+  "zh": "西部翅白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pterotermes-occidentis/",
  "rank": "species",
  "subspecies": [],

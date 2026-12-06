@@ -31,6 +31,60 @@
  },
  "isTypeSpecies": false,
  "latin": "Macrotermes barneyi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "体色与形态均与土垅大白蚁十分相似，区别在于头与前胸背板较为短狭。"
+    ],
+    "pronotum": [
+     "体色与形态均与土垅大白蚁十分相似，区别在于头与前胸背板较为短狭。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角十七节，第三节长于或等于第二节，触角窝后下方有淡色眼点。",
+     "触角十七节，第二节长于或等于第三节；"
+    ],
+    "color": [
+     "大兵头深黄，腹部色较淡，上颚黑色；",
+     "小兵体形显著为小，体色亦略浅；"
+    ],
+    "fontanelle": [
+     "囟很小，位于头中点附近；",
+     "头背面相当平，自囟处渐向前下方倾斜。"
+    ],
+    "head": [
+     "头长方形，最宽处在后部或中部，仅前端略狭窄；",
+     "头背面相当平，自囟处渐向前下方倾斜。",
+     "头卵形，侧缘比大兵更弯曲，后侧角圆；"
+    ],
+    "labrum": [
+     "上颚镰刀形，上唇舌状，端部有透明三角块；"
+    ],
+    "mandibles": [
+     "上颚镰刀形，上唇舌状，端部有透明三角块；",
+     "上颚相对更长，显得细长而直；"
+    ],
+    "measurements": [
+     "头长方形，最宽处在后部或中部，仅前端略狭窄；"
+    ],
+    "pronotum": [
+     "头与前胸背板有少数直立毛，腹部背面毛少而腹面毛较多。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "macrotermes",
+  "latin": "Macrotermes barneyi",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 295 号条目）"
+  },
+  "status": "ok",
+  "zh": "黄翅大白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-barneyi/",
  "rank": "species",
  "subspecies": [],

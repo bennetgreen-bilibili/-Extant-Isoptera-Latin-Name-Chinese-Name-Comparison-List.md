@@ -1,0 +1,60 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3 节略长于第 2 节，第 4 节最短。"
+   ],
+   "eyes": [
+    "眼与单眼缺。"
+   ],
+   "fontanelle": [
+    "囟腺大而显著。"
+   ],
+   "head": [
+    "头壳金黄，上颚基部及两侧带红色；",
+    "中缝不伸达头长之半。",
+    "囟点小、横向，位于距头后缘约四分之三头长处；"
+   ],
+   "labrum": [
+    "上唇不对称，前侧角延伸成尖突，前缘内曲（长 0.33，宽 0.30）。"
+   ],
+   "legs": [
+    "胫节端距 3:2:2，前足胫节背距弱；",
+    "跗节 4 节。"
+   ],
+   "mandibles": [
+    "头壳金黄，上颚基部及两侧带红色；",
+    "头壳近长方形，两侧微凸，宽约为至上颚基部长的三分之二（连上颚长 3.8，至上颚基部长 2.18，最大宽 1.40，宽与长之比 0.64）；",
+    "上颚不对称，略短于头（左 2.10，右 2.03，左上颚长与头长之比 0.96）。",
+    "左上颚基半部弱弯并内曲，端部具一显著内曲的喙，喙下方部分强烈隆起，内缘近直。",
+    "右上颚刀状，端部尖、弱内曲。"
+   ],
+   "measurements": [
+    "中缝不伸达头长之半。"
+   ],
+   "pilosity": [
+    "头与体密被毛。",
+    "后唇基与额无明显分界、被毛；",
+    "腹部长形、被毛，尾须短，2 节。"
+   ],
+   "postmentum": [
+    "后颏短，棍棒状，腰近后缘并弱内曲（长 0.83，最大宽 0.43，腰宽 0.35）。"
+   ],
+   "pronotum": [
+    "前胸背板马鞍形，前缘中部具凹，后缘中部弱内曲（长 0.43，宽 0.83）；",
+    "中胸背板窄于前胸背板，后胸背板与前胸背板等宽，二者后缘中部均具凹。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "pseudocapritermes",
+ "latin": "Pseudocapritermes bhutanensis",
+ "source": {
+  "citation": "Chhotani O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume II (Family Termitidae). https://archive.org/details/dli.zoological.fi.027",
+  "id": "S0104",
+  "locator": "条目 212（p. 376）"
+ },
+ "status": "ok",
+ "zh": "不丹伪扭白蚁"
+}

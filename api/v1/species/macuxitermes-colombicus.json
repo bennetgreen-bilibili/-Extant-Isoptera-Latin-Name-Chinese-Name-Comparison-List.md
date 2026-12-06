@@ -71,6 +71,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Macuxitermes colombicus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角黄色、15 节（第 I 节最长、第 III 节最短）；"
+    ],
+    "color": [
+     "触角黄色、15 节（第 I 节最长、第 III 节最短）；",
+     "胸部背板边缘具成列深色短齿状刺。"
+    ],
+    "fontanelle": [
+     "头前部收窄为粗壮锥形象鼻，鼻端远超上颚末端，末端具圆形囟而无刚毛；"
+    ],
+    "head": [
+     "头前部收窄为粗壮锥形象鼻，鼻端远超上颚末端，末端具圆形囟而无刚毛；"
+    ],
+    "mandibles": [
+     "上颚强内弯，静止时末端指向两侧且不上翘，各具一枚位于中部的尖缘齿；"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "上颚三枚缘齿均清晰可见，磨板无脊；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁二型（小型兵蚁仅见于 M. triceratops）。",
+   "主兵头囊均匀圆，或具背隆起、中线两侧各一前突，表面满布微颗粒；",
+   "头前部收狭为粗壮的锥形象鼻，鼻端远超上颚末端；",
+   "上颚强内弯，静止时末端指向两侧且不上翘，各具一枚位于中部的尖缘齿；",
+   "触角 15 节。"
+  ],
+  "genus": "macuxitermes",
+  "latin": "Macuxitermes colombicus",
+  "source": {
+   "citation": "Postle A. C.; Scheffrahn R. H. 2016. A new termite (Isoptera, Termitidae, Syntermitinae, Macuxitermes) from Colombia. ZooKeys 587: 21-35. https://doi.org/10.3897/zookeys.587.7557",
+   "id": "S0078",
+   "locator": "Taxonomic treatment › Macuxitermes › Description；Taxonomic treatment › Macuxitermes › Description › Worker, Addenda；Taxonomic treatment › Macuxitermes › Description › Major soldier"
+  },
+  "status": "ok",
+  "zh": "哥伦比亚马库希白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macuxitermes-colombicus/",
  "rank": "species",
  "subspecies": [],

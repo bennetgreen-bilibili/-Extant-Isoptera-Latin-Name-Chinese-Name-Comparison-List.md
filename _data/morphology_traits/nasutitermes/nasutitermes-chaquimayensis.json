@@ -1,0 +1,69 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "头壳深褐色，横带前部较淡；",
+    "后尘一、颊、上颌基部、上唇与觖角铁锈黄色；",
+    "腹部背板浅褐，腹板更淡、中部铁锈黄；",
+    "翅带黄（灰黄）色。"
+   ],
+   "eyes": [
+    "复眼中等大；",
+    "单眼相当大，与复眼的距离小于其直径；"
+   ],
+   "labrum": [
+    "后尘一、颊、上颌基部、上唇与觖角铁锈黄色；"
+   ],
+   "measurements": [
+    "量度：体长（连翅）14 mm，去翅 8 mm；",
+    "头宽 1.50 mm；",
+    "自横带前缘至后头 1.1 mm（头长数字 OCR 模糊，未录）。"
+   ],
+   "pilosity": [
+    "头与体密被刚毛，仅后头无毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘平直、中央小缺刻，前角下降、圆钝，侧缘向后强收窄，后角圆钝，后缘中央多少明显凹入。"
+   ],
+   "wings": [
+    "翅带黄（灰黄）色。"
+   ]
+  },
+  "soldier": {
+   "color": [
+    "头壳（栗）褐色，觖角周围铁锈红褐色，鼻端红褐；",
+    "前胸背板前缘与中、后胸背板后缘褐色。"
+   ],
+   "head": [
+    "头在鼻基与头顶有刚毛；"
+   ],
+   "measurements": [
+    "量度：体长 4—4.5 mm；",
+    "头长 1.4—1.7 mm。"
+   ],
+   "pilosity": [
+    "头在鼻基与头顶有刚毛；",
+    "腹部背板几乎完全光滑，带后缘刚毛列，腹板另被毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘与中、后胸背板后缘褐色。",
+    "前胸背板短，前叶以角度上翘，前缘不凹入。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫体长（连翅）14 mm、去翅 8 mm，头宽 1.50 mm；",
+  "兵蚁体长 4—4.5 mm、头长 1.40—1.70 mm，头壳栗褐色、鼻红褐色，额轮廓直线、鼻基隆起明显；",
+  "作者强调本种与E. peruanus、E. bolivianus、E. mojosensis 等极近，可能仅为同一种的亚种。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes chaquimayensis",
+ "source": {
+  "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+  "id": "S0607",
+  "locator": "pp. 228–230"
+ },
+ "status": "ok",
+ "zh": "查基马约象白蚁"
+}

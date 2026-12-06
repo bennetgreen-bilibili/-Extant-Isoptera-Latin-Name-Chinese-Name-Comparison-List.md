@@ -27,6 +27,71 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes ancyleus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "复眼至触角窝的间距约为单眼至触角窝间距之半，触角十五节，已断。"
+    ],
+    "color": [
+     "脱翅成虫体部褐色，前胸背板、后颏与足腿节均为淡褐，胫节与跗节淡黄。"
+    ],
+    "eyes": [
+     "单眼长径零点一毫米，单复眼间距零点零五毫米；"
+    ],
+    "head": [
+     "头壳长方形，头顶拱出，囟呈点状而微微突起；",
+     "侧观后唇基稍稍隆起，低于头顶。"
+    ],
+    "legs": [
+     "脱翅成虫体部褐色，前胸背板、后颏与足腿节均为淡褐，胫节与跗节淡黄。"
+    ],
+    "measurements": [
+     "体长不连翅五点七毫米，头连复眼宽一点一二毫米，头不连复眼宽一点零四毫米，复眼长径零点二七毫米，复眼至头下缘间距零点一五毫米；",
+     "单眼长径零点一毫米，单复眼间距零点零五毫米；",
+     "前胸背板宽零点九二毫米、长零点六一毫米，后胫长一点一四毫米。"
+    ],
+    "pronotum": [
+     "前胸背板中线几乎不可见，中区长毛二十余根。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "上颚末端弯出如钩，触角十四至十五节。"
+    ],
+    "head": [
+     "头壳长方形，两侧平行，额峰稍稍隆起。"
+    ],
+    "labrum": [
+     "上唇舌形，生有端毛。"
+    ],
+    "mandibles": [
+     "上颚末端弯出如钩，触角十四至十五节。"
+    ],
+    "pilosity": [
+     "前胸背板宽约为长的一点四至一点六倍，前缘中央凹入较深，后缘中央浅浅凹入，两侧缘急剧向后斜，中区长刚毛约二十根。"
+    ],
+    "postmentum": [
+     "后颏细狭，与后颏长之比约为一比九至十一。"
+    ],
+    "pronotum": [
+     "前胸背板宽约为长的一点四至一点六倍，前缘中央凹入较深，后缘中央浅浅凹入，两侧缘急剧向后斜，中区长刚毛约二十根。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名印作 Rer icu，系 Reticulitermes 的残缺拼写，现归入散白蚁属 Reticulitermes。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes ancyleus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 200 号条目）"
+  },
+  "status": "ok",
+  "zh": "钩颚散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-ancyleus/",
  "rank": "species",
  "subspecies": [],

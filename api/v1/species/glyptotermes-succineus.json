@@ -27,6 +27,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes succineus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "侧面观额背角稍隆，额坡约四十五度，额面呈V形浅凹，中央有数条浅纵纹，Y形缝隐约，复眼可见，其与触角窝的距离小于眼的横径。",
+     "触角十二节。"
+    ],
+    "color": [
+     "兵蚁头壳呈琥珀般的褐色，上颚黑褐，上唇、触角与眼点褐，前胸背板黄褐，腹部淡黄褐，第十腹背板后半部几丁质化较强而色深，足与头壳同为褐色或稍浅。",
+     "前胸背板窄于头，前缘浅凹而中央微缺切，两侧缘缓缓斜向后，后缘中央稍向前凹，中线色淡而下凹。"
+    ],
+    "eyes": [
+     "侧面观额背角稍隆，额坡约四十五度，额面呈V形浅凹，中央有数条浅纵纹，Y形缝隐约，复眼可见，其与触角窝的距离小于眼的横径。"
+    ],
+    "head": [
+     "头壳长圆柱形，两侧平行，后侧角宽圆；"
+    ],
+    "labrum": [
+     "上唇略作短圆形，唇端平；"
+    ],
+    "mandibles": [
+     "上颚短壮而末端较弯，左上颚短于头壳之半。"
+    ],
+    "postmentum": [
+     "后颏长为腰狭处的六至七倍，宽区在前方三分之一，呈梯形，颏前部两侧微向内凹，前缘后方低陷并具数条横纹；"
+    ],
+    "pronotum": [
+     "前胸背板窄于头，前缘浅凹而中央微缺切，两侧缘缓缓斜向后，后缘中央稍向前凹，中线色淡而下凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes succineus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 42 号条目）"
+  },
+  "status": "ok",
+  "zh": "琥珀树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-succineus/",
  "rank": "species",
  "subspecies": [],

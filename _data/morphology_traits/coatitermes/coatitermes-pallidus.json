@@ -1,0 +1,39 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角浅黄，11 节，被短柔毛；"
+   ],
+   "measurements": [
+    "量度：体全长 2.45—2.75 mm，头连鼻长 1.00 mm，鼻长 0.40 mm，前胸背板长 0.10 mm、宽 0.30 mm，后足胫节长 0.47 mm。"
+   ],
+   "pronotum": [
+    "前胸背板白而带黄，鞍形，长约等于其宽的三分之一，边缘具长毛。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁体全长 2.45—2.75 mm，在凸鼻白蚁类中属小型。",
+  "头浅黄禾秆色，象鼻红褐，与头色明显有别；",
+  "头背面轮廓凸，最宽处在后部，后缘圆，向前渐窄；",
+  "象鼻圆锥状、粗壮；",
+  "头被密长毛，象鼻被密短毛；",
+  "上颚退化，无尖锐的端部。",
+  "与 N. nigricornis、N. convexifrons 相比体更小、头更窄，而 convexifrons 头上没有密长刚毛；",
+  "与 N. kartaboensis 相比色更浅、头更宽；",
+  "与 N. manni 相比色更浅、头更窄，manni 头上同样没有密长刚毛；",
+  "与 N. mazaruniensis 相比色更浅、头更宽、象鼻更粗，且 mazaruniensis 头前部（至前缘）的长度大于本种。",
+  "模式产地玻利维亚 Ivón，1922 年 2 月 W. M. Mann 采得大批兵蚁与工蚁；",
+  "另在 Cachuela Esperanza（Beni River）3 月采到标本。"
+ ],
+ "genus": "coatitermes",
+ "latin": "Coatitermes pallidus",
+ "source": {
+  "citation": "Snyder T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921–1922. Proceedings of the United States National Museum 68(14): 1–76.",
+  "id": "S0082",
+  "locator": "p. 34"
+ },
+ "status": "ok",
+ "zh": "苍白凸鼻白蚁"
+}

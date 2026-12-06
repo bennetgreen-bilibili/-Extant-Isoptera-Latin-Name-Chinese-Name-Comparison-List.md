@@ -1,0 +1,34 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，有时 15 节；"
+   ],
+   "head": [
+    "上颚粗壮，长度超过头壳；"
+   ],
+   "labrum": [
+    "上唇通常大；"
+   ],
+   "mandibles": [
+    "上颚粗壮，长度超过头壳；"
+   ]
+  },
+  "worker": {}
+ },
+ "diagnosis": [
+  "兵蚁额突与侧瘤发达，上颚一般粗壮且长于头壳，触角 14 节（少数 15 节），上唇通常大，端距式 3:2:2 或 2:2:2。",
+  "工蚁单态，左颚指数大于 1.5、常大于 2.0；",
+  "后肠 P3 分为较小的后段与较大的前段。"
+ ],
+ "genus": "lophotermes",
+ "latin": "Lophotermes pectinatus",
+ "source": {
+  "citation": "Bourguignon T.; Leponce M.; Roisin Y. 2008. Revision of the Termitinae with snapping soldiers (Isoptera: Termitidae) from New Guinea. Zootaxa 1769: 1–34.",
+  "id": "S0107",
+  "locator": "p. 11"
+ },
+ "status": "ok",
+ "zh": "梳状小脊突白蚁"
+}

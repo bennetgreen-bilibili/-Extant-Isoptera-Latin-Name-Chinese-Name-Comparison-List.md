@@ -27,6 +27,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes grandis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六至十七节。"
+    ],
+    "head": [
+     "头部棕黄，上颚紫褐，头壳毛被稀疏。",
+     "头壳长方形，头阔指数零点五七至零点六二，两侧在中后段稍见宽展，后缘宽圆。",
+     "上颚粗壮，末端弯曲强烈，颚基峰突出明显，长度为零点五二至零点五三头壳长、零点八八至零点九零头宽。"
+    ],
+    "labrum": [
+     "上唇舌状，末端宽圆，端毛与亚端毛存在，侧端毛或有或无。"
+    ],
+    "postmentum": [
+     "后颏宽区位于前段五分之一，腰区两边平行，腰缩指数零点三二至零点四一五。"
+    ],
+    "pronotum": [
+     "前胸背板宽约及长的一点五一至一点六七倍，前缘平直，四角宽圆，前后缘中央都有明显凹刻，中区长毛可达五十根以上。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书属名字母残缺，作 Reticuliter mes，实即散白蚁属 Reticulitermes，与本站现用属名相同。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes grandis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 170 号条目）"
+  },
+  "status": "ok",
+  "zh": "大头散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-grandis/",
  "rank": "species",
  "subspecies": [],

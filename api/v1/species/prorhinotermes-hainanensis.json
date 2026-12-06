@@ -27,6 +27,52 @@
  },
  "isTypeSpecies": false,
  "latin": "Prorhinotermes hainanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十七至二十节，第2或第4节较短，复眼大而外鼓。"
+    ],
+    "color": [
+     "兵蚁头壳橙黄，上颚紫褐而略透光，颚基黄褐，上唇淡黄而后半带褐，触角淡黄褐且各节端部稍淡，前唇基、额腺孔与复眼近淡黄白，胸腹及足淡黄褐。"
+    ],
+    "eyes": [
+     "触角十七至二十节，第2或第4节较短，复眼大而外鼓。"
+    ],
+    "head": [
+     "头壳轮廓近梯形，两侧向后渐扩，后缘宽圆突出，最宽处接近头后侧角。",
+     "额腺孔圆形，居头前段五分之二之前，孔前纵沟宽约当孔径两倍；",
+     "侧观孔后缘明显隆起，孔后头顶中线平直，孔前额坡与后唇基约成三十度角。"
+    ],
+    "labrum": [
+     "上唇舌状，侧缘半透明，末端平截或微凹，两根端毛前伸；"
+    ],
+    "mandibles": [
+     "上颚如军刀，末端尖细而微弯，具颚基峰，内缘颇直、近乎光滑。"
+    ],
+    "pilosity": [
+     "体表毛被稀疏，前胸背板周缘毛分散，中区两根。"
+    ],
+    "postmentum": [
+     "后颏宽区在前段五分之一，前半两侧缘近平行而后扩张，颏面中央呈弧形浅凹，腰在中段之后。"
+    ],
+    "pronotum": [
+     "体表毛被稀疏，前胸背板周缘毛分散，中区两根。",
+     "前胸背板肾形，前缘中央为宽V形浅凹，侧缘近平行，后侧角宽圆，后缘近平直而周缘上翘，中胸背板略宽于后胸背板。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "prorhinotermes",
+  "latin": "Prorhinotermes hainanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 66 号条目）"
+  },
+  "status": "ok",
+  "zh": "海南原鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/prorhinotermes-hainanensis/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Diversitermes aporeticus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角节伸长程度一般。"
+    ],
+    "color": [
+     "唇基约与半宽等长，或略短而强烈隆起、横卵形、淡黄色，有时深色；"
+    ],
+    "eyes": [
+     "复眼中等大（原文的检索表把它与 Rotunditermes 的极大眼对置，该分支另记复眼向头侧上方隆起、前胸背板相对大）；"
+    ],
+    "mandibles": [
+     "上颚第一齿约与第二齿等长；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13 节。"
+    ],
+    "head": [
+     "中型与小型兵：头壳或多或少明显呈哑铃状缢缩；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "最醒目的特征是兵蚁三型：大型兵的鼻狭细、鼻基凹陷弱；",
+   "中型与小型兵的头壳多少呈哑铃状缢缩；",
+   "触角 13 节；",
+   "两个小型兵型的足相当长。",
+   "同群中 Velocitermes 为二型（相当于本属的中、小型），Trinervitermes 二型或罕为三型但其上颚无尖部；",
+   "定型的三种兵型仍是本属最醒目的标志。",
+   "有翅成虫以眼中等大、上颚第一齿约与第二齿等长、唇基约与半宽等长，与 Rotunditermes（眼极大）区分。"
+  ],
+  "genus": "diversitermes",
+  "latin": "Diversitermes aporeticus",
+  "source": {
+   "citation": "Holmgren N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
+   "id": "S0033",
+   "locator": "p. 60（Imagines 检索表 bb/e/dd）；p. 61（Soldaten 检索表 aaa/b/e）；p. 64（亚属名录第 9 亚属）"
+  },
+  "status": "ok",
+  "zh": "怀疑歧白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/diversitermes-aporeticus/",
  "rank": "species",
  "subspecies": [],

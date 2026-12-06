@@ -52,6 +52,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Cortaritermes intermedius",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头淡黄褐，鼻稍深，前胸背板与触角淡黄；"
+    ],
+    "measurements": [
+     "头长 1.35 mm。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头上部两侧具惯有的大暗斑，颜色不如 N. morio 深，每斑上有自顶向下延伸的隐约斜线；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头略长于宽，鼻相当长；",
+   "头前面约有 10 根直立的较长毛，头侧近顶处每侧 2 根，鼻基附近一排 4 根，较低处每侧 1 根；",
+   "腹部毛极短、几乎不可见，但后缘有较长的刚毛。",
+   "触角中等长，第 3 节明显长于第 2 节，但不到第 2 节的两倍长，第 4 节短于第 2 节。",
+   "工蚁头上部两侧具惯有的大暗斑，颜色不如 N. morio 深。"
+  ],
+  "genus": "cortaritermes",
+  "latin": "Cortaritermes intermedius",
+  "source": {
+   "citation": "Banks N. 1919. Antillean Isoptera. Bulletin of the Museum of Comparative Zoology at Harvard College 62: 475–489. https://www.biodiversitylibrary.org/partpdf/93317",
+   "id": "S0673",
+   "locator": "p. 485"
+  },
+  "status": "ok",
+  "zh": "中间利颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cortaritermes-intermedius/",
  "rank": "species",
  "subspecies": [],

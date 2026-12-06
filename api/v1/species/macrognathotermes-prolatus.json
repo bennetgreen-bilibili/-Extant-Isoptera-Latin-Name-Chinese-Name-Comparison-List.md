@@ -31,6 +31,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Macrognathotermes prolatus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "head": [
+     "后颏仅略低于头壳下缘突出；"
+    ],
+    "mandibles": [
+     "上颚极长而细；"
+    ],
+    "postmentum": [
+     "后颏仅略低于头壳下缘突出；"
+    ]
+   },
+   "worker": {}
+  },
+  "diagnosis": [
+   "兵蚁额突发达，侧瘤通常存在、有时退化或缺失；",
+   "上颚甚长而细；",
+   "后颏仅略突出于头壳下缘；",
+   "触角 14 节；",
+   "端距 2:2:2。",
+   "工蚁单态，左颚指数大于 1.5、常大于 2.0；",
+   "肠瓣垫大小交替、略不对称、密布小刺；",
+   "后肠 P1 膨大，P3 分为等大的后段与前段。"
+  ],
+  "genus": "macrognathotermes",
+  "latin": "Macrognathotermes prolatus",
+  "source": {
+   "citation": "Bourguignon T.; Leponce M.; Roisin Y. 2008. Revision of the Termitinae with snapping soldiers (Isoptera: Termitidae) from New Guinea. Zootaxa 1769: 1–34.",
+   "id": "S0107",
+   "locator": "p. 13"
+  },
+  "status": "ok",
+  "zh": "极长长颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macrognathotermes-prolatus/",
  "rank": "species",
  "subspecies": [],

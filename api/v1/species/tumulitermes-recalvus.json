@@ -31,6 +31,84 @@
  },
  "isTypeSpecies": false,
  "latin": "Tumulitermes recalvus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "大型：中等大的种，头与触角第 1 节浅红褐，触角其余部分赭褐；",
+     "头背面在侧面观几乎直，仅在触角着生处之上略凸。",
+     "触角通常 13 节；",
+     "有的标本第 3 与第 4 节、以及第 5 与第 6 节紧密愈合，形成 12 节触角；",
+     "另一些标本正常的第 3 长节或多或少再分，形成可视为 14 节的触角。",
+     "小型：色同大型，但头长而窄、明显收缩（图 216、217），鼻突窄，触角 12 节。",
+     "触角第 2 节全体最短；"
+    ],
+    "color": [
+     "胸与腹深着色（赭褐），腹部腹板与腿节略淡；"
+    ],
+    "head": [
+     "鼻突中等长而粗，略小于整个头长的 2/5，基部宽度有变异；",
+     "头背面在侧面观几乎直，仅在触角着生处之上略凸。",
+     "小型：色同大型，但头长而窄、明显收缩（图 216、217），鼻突窄，触角 12 节。"
+    ],
+    "legs": [
+     "胸与腹深着色（赭褐），腹部腹板与腿节略淡；",
+     "胫节与跗节白色。"
+    ],
+    "mandibles": [
+     "上颚无尖齿。",
+     "上颚具发达尖齿。"
+    ],
+    "measurements": [
+     "鼻突中等长而粗，略小于整个头长的 2/5，基部宽度有变异；",
+     "量度：大型 体长 4.50 mm，头长（至鼻突端）1.90 mm，头宽 1.11—1.13 mm，前胸背板宽 0.55—0.56 mm；",
+     "小型 体长 3.20 mm，头长（至鼻突端）1.32 mm，头宽 0.52—0.55 mm，前胸背板宽 0.36—0.38 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "color": [
+     "头主要赭褐，缝很清楚，中缝两侧各有一条宽的淡色线。",
+     "后唇基草黄色。"
+    ],
+    "measurements": [
+     "量度：体长 4.20—4.25 mm；",
+     "头长（至上唇端）1.39 mm；",
+     "头长（至额唇基缝）0.73—0.77 mm；",
+     "头宽 1.13—1.17 mm；",
+     "前胸背板宽 0.58—0.62 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.58—0.62 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁分大型与小型。",
+   "大型中等大，头与触角第 1 节浅红褐，触角其余部分赭褐，胸与腹深着色；",
+   "头背观形状有变异，通常中部最宽；",
+   "鼻突中等长而粗、略小于整个头长的 2/5；",
+   "触角通常 13 节，第 4 节全体最短，上颚无尖齿。",
+   "与 E. tumuli 相比色较淡、鼻突较粗、头形不同。",
+   "小型头长而窄、明显收缩，鼻突窄，触角 12 节，上颚具发达尖齿；",
+   "与 E. pulleinei 相比色深得多、触角分节不同；",
+   "与 E. curtus 相比头淡得多、触角节较长；",
+   "与 E. nichollsi 相比头淡得多、触角少一节。",
+   "有翅成虫原文未记载。"
+  ],
+  "genus": "tumulitermes",
+  "latin": "Tumulitermes recalvus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes recalvus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "无毛冢白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tumulitermes-recalvus/",
  "rank": "species",
  "subspecies": [],

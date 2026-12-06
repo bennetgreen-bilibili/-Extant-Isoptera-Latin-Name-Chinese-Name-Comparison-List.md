@@ -31,6 +31,65 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes philippinensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角与前胸背板前缘淡色；",
+     "触角 13 节，第 3 节最短。"
+    ],
+    "color": [
+     "头前部黄褐（testaceous），后部色较浅；"
+    ],
+    "head": [
+     "头部毛稀疏；",
+     "头略呈长方形；",
+     "头长至上颚侧基 1.72—1.86（均 1.79）；",
+     "头宽 1.17—1.26（均 1.22）；"
+    ],
+    "labrum": [
+     "上唇末端尖，两侧角明显。"
+    ],
+    "mandibles": [
+     "上颚军刀形，末端宽圆而弯，锯齿不明显，仅后半具数个缺刻。",
+     "头长至上颚侧基 1.72—1.86（均 1.79）；"
+    ],
+    "measurements": [
+     "量度（mm，n=9—10）：头长连上颚 2.79—2.97；",
+     "头宽 1.17—1.26（均 1.22）；"
+    ],
+    "pilosity": [
+     "后部腹背板具长刚毛。"
+    ],
+    "postmentum": [
+     "后颏前半具微毛；",
+     "后颏形状如图。",
+     "后颏长 1.16—1.26（均 1.20）；",
+     "后颏宽 0.31—0.36（均 0.35）；"
+    ],
+    "pronotum": [
+     "触角与前胸背板前缘淡色；",
+     "前胸背板宽约为长的两倍，前缘凸，中部微凹，侧角圆。",
+     "前胸背板长 0.34—0.37（均 0.36）；",
+     "前胸背板宽 0.68—0.72（均 0.70）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与菲律宾的 Microcerotermes losbanosensis 相比，头明显更长且更宽、上颚弯曲较弱、前胸背板侧角更明显；",
+   "与爪哇的 M. depokensis 近缘，可依头前部更宽、上颚锯齿更不明显、前胸背板角更明显区分。"
+  ],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes philippinensis",
+  "source": {
+   "citation": "dli.ernet.28272 (1947). New Termites, p. 7",
+   "id": "S0755",
+   "locator": "p. 7「Microcerotermes philippinensis, new species」（含图 7 与量度表）"
+  },
+  "status": "ok",
+  "zh": "菲律宾锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-philippinensis/",
  "rank": "species",
  "subspecies": [],

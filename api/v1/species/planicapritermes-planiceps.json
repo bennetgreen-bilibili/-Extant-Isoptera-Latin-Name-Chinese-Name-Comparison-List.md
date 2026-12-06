@@ -31,6 +31,63 @@
  },
  "isTypeSpecies": true,
  "latin": "Planicapritermes planiceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "fontanelle": [
+     "囟门小而圆；"
+    ],
+    "labrum": [
+     "上唇不对称，弯曲或包绕上颚基部，舌状，两侧向前收敛成钝尖。"
+    ],
+    "legs": [
+     "胫节距式 2:2:2。",
+     "中胫节特化，无刺。"
+    ],
+    "mandibles": [
+     "上唇不对称，弯曲或包绕上颚基部，舌状，两侧向前收敛成钝尖。",
+     "上颚不对称：左上颚中部强烈弯曲，基部粗厚，外区具脊与凹，前区匙形，末端钝，内基缘齿长，第 3 缘齿发达；",
+     "右上颚平直，第 2 缘齿后缘直，第 1、2 缘齿间呈锐角。"
+    ],
+    "pilosity": [
+     "头与前胸背板中等密度刚毛。"
+    ],
+    "pronotum": [
+     "头与前胸背板中等密度刚毛。",
+     "前胸背板远窄于头，前叶微上翘。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "上颚如图 46。",
+     "左上颚端齿小，第 1+2 缘齿融合体的后缘长，第 3 缘齿发达；",
+     "右上颚第 2 缘齿后缘直，第 1、2 缘齿间呈锐角。",
+     "有翅成虫—工蚁上颚与 Neocapritermes 相同。"
+    ],
+    "wings": [
+     "有翅成虫—工蚁上颚与 Neocapritermes 相同。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本属与 Neocapritermes 最近缘、可能由其后裔衍生。",
+   "两者有翅成虫—工蚁上颚相同；",
+   "但 Neocapritermes 兵蚁头较厚，后缘均匀圆或中部微凹（本属头甚扁、后缘明显三叶），触角 15—16 节（本属 14 节），前胸背板明显鞍形、前叶明显上翘。"
+  ],
+  "genus": "planicapritermes",
+  "latin": "Planicapritermes planiceps",
+  "source": {
+   "citation": "Krishna K., 1968, Bulletin of the American Museum of Natural History 138(5): 263—323",
+   "id": "S0746",
+   "locator": "Planicapritermes（模式种 planiceps）属级描述, p. 317—318"
+  },
+  "status": "ok",
+  "zh": "平头平扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/planicapritermes-planiceps/",
  "rank": "species",
  "subspecies": [],

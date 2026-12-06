@@ -31,6 +31,58 @@
  },
  "isTypeSpecies": true,
  "latin": "Adaiphrotermes cuniculator",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头壳暗深棕褐色，单眼上方较深；",
+     "囟点小或退化，圆形，微凹，由明显且色淡至模糊，颜色同头壳；",
+     "中斑暗深棕褐色，椭圆形，平坦，等于或大于囟点；",
+     "后唇基深棕褐色，上唇黄褐色；",
+     "额面斑不明显，平坦，颜色同头壳；",
+     "触角淡褐色。",
+     "前胸背板深棕褐色，中、后胸背板淡褐色，无暗色缝；",
+     "足、股节与胫节淡褐色，跗节黄白色。",
+     "腹部背板深棕褐色，背侧气门黄白色；",
+     "腹板两侧褐色、中部极淡，腹侧气门同背侧，尾须黄白色。"
+    ],
+    "eyes": [
+     "单眼中等大小，与复眼间距约为其自身最小直径的三分之二；"
+    ],
+    "head": [
+     "额面斑不明显，平坦，颜色同头壳；",
+     "头壳后缘略不均匀圆；"
+    ],
+    "pilosity": [
+     "头壳毛被不均匀，具许多长刚毛，不形成毡状，褐色。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头壳黄白色，刚毛细短，黄色。"
+    ],
+    "legs": [
+     "前胫节强烈膨大，T1/Tw 3.33–3.70。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫通常可以以不明显的囟点与平坦的中斑与 A. choanensis 区分；",
+   "工蚁则以明显较短的混合肠段为最显著特征。",
+   "另一种 A. scapheutes 的有翅成虫后唇基后缘呈波状，囟点几乎消失；",
+   "其工蚁混合肠段长，与 A. choanensis 相似，但肠瓣座位具短颈与三个明确的叶，后唇基膨大较弱，前胫节膨大较强。"
+  ],
+  "genus": "adaiphrotermes",
+  "latin": "Adaiphrotermes cuniculator",
+  "source": {
+   "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0005",
+   "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+  },
+  "status": "ok",
+  "zh": "灵动和白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/adaiphrotermes-cuniculator/",
  "rank": "species",
  "subspecies": [],

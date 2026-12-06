@@ -1,0 +1,83 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 14—19 节。"
+   ],
+   "eyes": [
+    "眼径 0.35—0.55 mm。",
+    "单眼始终接触眼。"
+   ],
+   "legs": [
+    "胫节端距 3:3:3。"
+   ],
+   "mandibles": [
+    "左上颚第 3 缘齿的前缘长于第 1 与第 2 缘齿后缘之和的 1.5 倍以上，第 1 与第 2 缘齿基部短于第 3 缘齿。",
+    "右上颚磨板短于第 2 缘齿后缘。"
+   ],
+   "measurements": [
+    "眼径 0.35—0.55 mm。"
+   ],
+   "pronotum": [
+    "前胸背板略窄于头或几与头等宽；"
+   ],
+   "wings": [
+    "翅膜透明，覆有透明乳突；",
+    "前翅前缘脉、亚前缘脉、径脉与径分脉发达并硬化，于翅缝处独立发出；",
+    "径分脉向翅前缘具 5—9 支；",
+    "中脉与肘脉弱而未硬化，在翅缝以外由共同干发出，中脉单一或分叉，行于径分脉与肘脉之间。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角窝下方的颊区凹陷；",
+    "触角窝背缘甚显著，背面呈小管状。",
+    "触角 10—13 节；"
+   ],
+   "color": [
+    "眼大，具色素。",
+    "第 3 节深色，棍棒状，最长。"
+   ],
+   "head": [
+    "头长而宽，背腹扁平；",
+    "额前倾，倾斜平缓，自头长之半处开始；"
+   ],
+   "labrum": [
+    "上唇近长方形，宽于长，前缘凸，中部具一小的前突。"
+   ],
+   "legs": [
+    "腿节不膨大。",
+    "胫节端距 3:3:3。"
+   ],
+   "mandibles": [
+    "上颚长而粗壮，自基部隆起附近向端部强烈弯曲，基部外侧有明显隆起。"
+   ],
+   "measurements": [
+    "头长而宽，背腹扁平；",
+    "额前倾，倾斜平缓，自头长之半处开始；"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽或略窄，横向拱起，近长方形；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "本属由 Silvestri (1918) 以 E. aethiopicus 为模式种建立；",
+  "Snyder (1949) 曾将其降为 Kalotermes 的异名，Krishna (1961) 依据有翅成虫上颚特征恢复其属级地位，置于 Procryptotermes—Cryptotermes 一支。",
+  "与 Kalotermes 的区别：有翅成虫左上颚第 3 缘齿前缘长于第 1 与第 2 缘齿后缘之和；",
+  "有翅成虫体较大而眼远较小；",
+  "前翅中脉与肘脉在翅缝以外由共同干发出；",
+  "无爪间突（arolium）；",
+  "兵蚁头较大且背腹扁平，眼具色素，上颚长、粗壮且向端部强烈弯曲。"
+ ],
+ "genus": "epicalotermes",
+ "latin": "Epicalotermes aethiopicus",
+ "source": {
+  "citation": "Krishna 1961, A Generic Revision and Phylogenetic Study of the Family Kalotermitidae, Bulletin of the American Museum of Natural History 122",
+  "id": "S0728",
+  "locator": "条目"
+ },
+ "status": "ok",
+ "zh": "埃塞俄比亚上木白蚁"
+}

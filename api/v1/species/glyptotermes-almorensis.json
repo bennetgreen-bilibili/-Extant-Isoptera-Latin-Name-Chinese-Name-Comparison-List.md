@@ -27,6 +27,71 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes almorensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 12 节，第 3 节短于第 2 节；"
+    ],
+    "color": [
+     "头壳与体上面栗褐，腹板较浅。",
+     "翅暗褐，具瘤突。"
+    ],
+    "eyes": [
+     "复眼小、近圆形，直径 0.23—0.25 mm；",
+     "单眼卵形，一般与复眼相接，有时微分离；",
+     "前胸背板近长方形，窄于连复眼的头，前缘弱内凹，后缘近直；"
+    ],
+    "head": [
+     "头壳与体上面栗褐，腹板较浅。"
+    ],
+    "measurements": [
+     "头壳近圆形，宽（0.90—0.97 mm）与头长（至上颚基，0.90—0.97 mm）近等；",
+     "复眼小、近圆形，直径 0.23—0.25 mm；",
+     "量度：体连翅长约 7—8 mm，去翅体长约 4.4—5.4 mm。"
+    ],
+    "pronotum": [
+     "前胸背板近长方形，窄于连复眼的头，前缘弱内凹，后缘近直；"
+    ],
+    "wings": [
+     "翅暗褐，具瘤突。"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "体浅黄褐，末腹节背板较深。"
+    ],
+    "head": [
+     "后颏长、棒状，略短于头长（去上颚）之半；"
+    ],
+    "labrum": [
+     "上唇宽舌状；"
+    ],
+    "mandibles": [
+     "上颚短粗，短于头长（去上颚）之半，左上颚具 3 枚、右上颚具 2 枚缘齿；",
+     "后颏长、棒状，略短于头长（去上颚）之半；"
+    ],
+    "measurements": [
+     "头壳近长方形，长（1.43—1.73 mm）约为宽（1.07—1.13 mm）的 1.5 倍；",
+     "量度：体全长约 4.8—5.7 mm。"
+    ],
+    "pronotum": [
+     "前胸背板近长方形，略窄于头至与头等宽，前缘内凹、中部弱具缺刻，后缘近直。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes almorensis",
+  "source": {
+   "citation": "Zoological Survey of India, Technical Monograph No. 4（印度白蚁专著）, Glyptotermes 属部分.",
+   "id": "S0741",
+   "locator": "第 9 种 Glyptotermes almorensis 条目, pp. 19—20"
+  },
+  "status": "ok",
+  "zh": "阿尔莫拉树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-almorensis/",
  "rank": "species",
  "subspecies": [],

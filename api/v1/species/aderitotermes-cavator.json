@@ -31,6 +31,61 @@
  },
  "isTypeSpecies": false,
  "latin": "Aderitotermes cavator",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头壳暗深棕褐色，单眼上方较深，深色区有时呈向囟点渐细的条纹延伸；",
+     "囟点圆形或极短的椭圆形，平坦或微凹，小于单眼，黄白色至黄褐色，明显；",
+     "中斑圆形，平坦，小于囟点，深棕褐色；",
+     "后唇基褐色，上唇黄褐色；",
+     "额面斑为平坦的褐色新月形；",
+     "触角黄褐色。",
+     "前胸背板深棕褐色，中、后胸背板褐色；",
+     "股节淡黄褐色，胫节黄色，跗节较淡。",
+     "腹部背板深棕褐色，背侧气门较淡，腹板褐色、中部黄色，腹侧气门淡褐色；",
+     "尾须淡黄色。"
+    ],
+    "eyes": [
+     "单眼相当大，与复眼间距为其自身最小直径的一半或更多；"
+    ],
+    "head": [
+     "头壳后缘通常略呈波状、不甚均匀圆，部分标本均匀圆；"
+    ],
+    "mandibles": [
+     "上颚与背板量度的复合比值 L1/M.N 1.26–1.52。"
+    ],
+    "measurements": [
+     "上颚与背板量度的复合比值 L1/M.N 1.26–1.52。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头壳黄白色，毛被淡黄色，极稀疏。"
+    ],
+    "legs": [
+     "前胫节几乎不膨大，T1/Tw 5.08–5.31。"
+    ],
+    "mandibles": [
+     "上颚端齿较长，La/Li 0.64–0.79，Ra/Ri 0.88–1.00。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本种为已描述的两种中较特化者，第三种已知种的形态介于本种与属模式种 A. fossor 之间。",
+   "上颚端齿较长、肠瓣具翼片状附属物为其特征。"
+  ],
+  "genus": "aderitotermes",
+  "latin": "Aderitotermes cavator",
+  "source": {
+   "citation": "Sands W.A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). 10.5962/p.192782",
+   "id": "S0005",
+   "locator": "条目（Sands-1972-Soldierless-Termites-of-Africa）"
+  },
+  "status": "ok",
+  "zh": "中空谐白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/aderitotermes-cavator/",
  "rank": "species",
  "subspecies": [],

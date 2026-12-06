@@ -27,6 +27,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes guiyangensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四节，第三节强烈几丁化，明显粗于第二节，长度约为第二节两倍。",
+     "触角窝盖片强烈几丁化，未盖及头侧缘。",
+     "复眼淡黄，其与触角窝的间距大致等于短径。"
+    ],
+    "color": [
+     "兵蚁头部深黄褐色，上颚紫褐而颚基深褐带红，上唇与前胸背板黄褐，足淡黄而胫节较深。"
+    ],
+    "eyes": [
+     "复眼淡黄，其与触角窝的间距大致等于短径。"
+    ],
+    "fontanelle": [
+     "头壳长方形，囟孔明显但没有突起。"
+    ],
+    "head": [
+     "头壳长方形，囟孔明显但没有突起。",
+     "触角窝盖片强烈几丁化，未盖及头侧缘。"
+    ],
+    "labrum": [
+     "上唇似扁方形，唇端前侧圆出而中央平直。"
+    ],
+    "pronotum": [
+     "头壳与前胸背板上的刚毛较多，前胸背板中区长毛约三十根。",
+     "前胸背板前缘中央V形切入，两侧缘急斜向后收，后缘接近平直而中央几乎不凹，中线可见。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes guiyangensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 228 号条目）"
+  },
+  "status": "ok",
+  "zh": "贵阳杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-guiyangensis/",
  "rank": "species",
  "subspecies": [],

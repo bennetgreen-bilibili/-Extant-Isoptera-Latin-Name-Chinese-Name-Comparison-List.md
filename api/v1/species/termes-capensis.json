@@ -31,6 +31,68 @@
  },
  "isTypeSpecies": false,
  "latin": "Termes capensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "翅半透明，带灰色，前缘脉带褐；"
+    ],
+    "eyes": [
+     "复眼很小，故复眼与头下缘之间的脊较宽，其宽度约等于单眼直径。",
+     "前胸背板与含复眼的头等宽，半圆形。"
+    ],
+    "fontanelle": [
+     "头圆，略长于宽，中部微凹，无囟点或囟点很不明显；"
+    ],
+    "labrum": [
+     "上唇小，狭横卵形，前缘平截，后缘弯，略膨胀，仅比额稍浅；"
+    ],
+    "legs": [
+     "足污黄，胫节明显较暗。"
+    ],
+    "pronotum": [
+     "前胸背板与含复眼的头等宽，半圆形。"
+    ],
+    "wings": [
+     "翅半透明，带灰色，前缘脉带褐；",
+     "前翅的中脉与亚中脉在翅基本身即已合并；",
+     "翅下缘弱呈 S 形弯曲。",
+     "翅展 50–53，连翅体长 27–29，翅长 25，翅宽 6，体连头 12–13。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角与头等长。",
+     "触角仅十一节，但可能系绘图有误。"
+    ],
+    "color": [
+     "依 De Geer 图与 Hagen 描述：乳白色，干后棕黄而头色较深；"
+    ],
+    "eyes": [
+     "头很大，卵形、角质，无复眼；"
+    ],
+    "mandibles": [
+     "上颚镰刀状，短于头，交叉；"
+    ],
+    "measurements": [
+     "体长 6，头几呈球形，胸部扁而远狭于头；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫曾在略具树林的地带成群自土中飞出，同时有大量互相咬斗的兵蚁出现。"
+  ],
+  "genus": "termes",
+  "latin": "Termes capensis",
+  "source": {
+   "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. https://archive.org/details/bub_gb_nyUqAAAAYAAJ",
+   "id": "S0118",
+   "locator": "条目（Monographie-der-Termiten-Afrikas）"
+  },
+  "status": "ok",
+  "zh": "好望角白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/termes-capensis/",
  "rank": "species",
  "subspecies": [],

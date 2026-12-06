@@ -27,6 +27,71 @@
  },
  "isTypeSpecies": false,
  "latin": "Incisitermes pacificus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "淡黄褐，腹面较浅，足与触角亦浅；"
+    ],
+    "color": [
+     "淡黄褐，腹面较浅，足与触角亦浅；"
+    ],
+    "eyes": [
+     "头不很大，复眼约位于中部，单眼存在。"
+    ],
+    "measurements": [
+     "翅不比体长得多，中等宽；"
+    ],
+    "pronotum": [
+     "前胸背板宽近于长的两倍，前缘凹，与头等宽。",
+     "中胸与后胸远长于前胸背板，且与头等宽。"
+    ],
+    "wings": [
+     "翅透明，前缘脉与亚前缘脉及其分支褐。",
+     "翅不比体长得多，中等宽；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "身体其余部分、足与触角淡黄。",
+     "触角细，约与头宽等长，14 节，第 3 节明显长于其余各节且颜色较深。"
+    ],
+    "color": [
+     "头栗色，前部较后部深；",
+     "身体其余部分、足与触角淡黄。"
+    ],
+    "head": [
+     "头长约为宽的 1.33 倍，两侧微凸，前后等宽，背面略扁，近前缘处中部上方微凹。",
+     "触角细，约与头宽等长，14 节，第 3 节明显长于其余各节且颜色较深。"
+    ],
+    "mandibles": [
+     "上颚粗大，近端部有两枚小齿、向基部有一枚较大的齿，基部外侧有一隆起。"
+    ],
+    "measurements": [
+     "头长约为宽的 1.33 倍，两侧微凸，前后等宽，背面略扁，近前缘处中部上方微凹。"
+    ],
+    "pronotum": [
+     "前胸背板明显宽大于长，与中胸、后胸之和等大；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "量度：有翅成虫含翅体长 11 mm、体长 8 mm；",
+   "兵蚁体长 12 mm。",
+   "采集：Albemarle 岛 12 月与 2 月、Narboro 岛 1 月，多号标本；",
+   "部分兵蚁明显较小、头略短。"
+  ],
+  "genus": "incisitermes",
+  "latin": "Incisitermes pacificus",
+  "source": {
+   "citation": "Banks, N. 1901. Papers from the Hopkins Stanford Galapagos Expedition, 1898—1899. V. Entomological results (5). Thysanura and Termitidae. Proceedings of the Washington Academy of Sciences 3: 541—556.",
+   "id": "S0654",
+   "locator": "pp. 545—546（Calotermes pacificus 新种），图 57（p. 545）"
+  },
+  "status": "ok",
+  "zh": "太平洋楹白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-pacificus/",
  "rank": "species",
  "subspecies": [],

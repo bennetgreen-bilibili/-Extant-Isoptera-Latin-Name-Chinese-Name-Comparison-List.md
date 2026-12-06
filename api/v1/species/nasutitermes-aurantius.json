@@ -52,6 +52,120 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes aurantius",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，节序公式 2>3<4=5，第 3 节最狭。"
+    ],
+    "color": [
+     "前胸背板与头同色；"
+    ],
+    "eyes": [
+     "单眼透明，距眼缘超过一个直径。",
+     "单眼最大径 0.10、0.11；"
+    ],
+    "fontanelle": [
+     "囟为一条狭缝。"
+    ],
+    "head": [
+     "有翅成虫（雌性未知）：头顶深褐，颊部较浅；"
+    ],
+    "measurements": [
+     "量度（mm，n=2，雄性）：头长（至唇基端部）1.23、1.28；",
+     "连翅体长 11.36、11.64。"
+    ],
+    "pronotum": [
+     "前胸背板与头同色；",
+     "前胸背板最大长 0.56、0.59；",
+     "前胸背板最大宽 0.94、0.95；"
+    ],
+    "wings": [
+     "有翅成虫（雌性未知）：头顶深褐，颊部较浅；",
+     "右前翅自翅缝长 9.37、9.94；",
+     "连翅体长 11.36、11.64。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角窝后方微缢。",
+     "侧面观头在触角窝之上及其后方微凸。",
+     "触角 13 节，节序公式 2<3>4<5。"
+    ],
+    "color": [
+     "兵蚁（单型）：头部橙黄色带褐色调，鼻较深。"
+    ],
+    "head": [
+     "背面观头近三角形，两侧向鼻部较陡地收窄；",
+     "头顶凸起顶部附近有 4 根长刚毛，头顶后 1/3 附近有 2 根长刚毛。",
+     "后颏约占头高总高的 1/4，侧面观在头顶凹陷对侧成浅凸。",
+     "头长（至鼻基）0.91（0.86—0.94）；"
+    ],
+    "legs": [
+     "后足胫节长 0.86（0.86—0.91）。"
+    ],
+    "mandibles": [
+     "上颚具显著尖突。"
+    ],
+    "measurements": [
+     "量度（mm，n=10，括号内为范围）：头长 1.53（1.46—1.58）；",
+     "头长（至鼻基）0.91（0.86—0.94）；"
+    ],
+    "pilosity": [
+     "头顶凸起顶部附近有 4 根长刚毛，头顶后 1/3 附近有 2 根长刚毛。",
+     "鼻狭锥形，端部有显著刚毛；",
+     "背叶边缘有数根长刚毛与大量极短刚毛。",
+     "腹背板后缘有数根长刚毛，内部有许多短刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板具浅叶，呈 120° 角；",
+     "前胸背板宽 0.44（0.40—0.49）；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "大工蚁触角 14 节，小工蚁 13 节；"
+    ],
+    "color": [
+     "工蚁（二型）：头壳淡黄或淡橙色；",
+     "脑部白色显著，具由囟刻出的切口。"
+    ],
+    "fontanelle": [
+     "囟透明、大、卵形；",
+     "脑部白色显著，具由囟刻出的切口。"
+    ],
+    "head": [
+     "头顶在唇基后具凹陷；"
+    ],
+    "mandibles": [
+     "大、小两型的上颚齿式（木食型）及第 3 缘齿与臼突之间的间隙相似；",
+     "左上颚切缘平直；"
+    ],
+    "measurements": [
+     "头宽（mm，每型 n=10）：大工蚁 1.04（原文排作「99—1.04」，按上下文应为 0.99—1.04）；"
+    ],
+    "pilosity": [
+     "约 80 根长短不一的刚毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁在中美洲象白蚁属各种中以其体型小、头壳橙黄色而独特。",
+   "在南美象白蚁属中，本种兵蚁在体型与体色上最接近 Nasutitermes jaraguae（Holmgren, 1910），但鼻部比例更长、更细。",
+   "工蚁的肠瓣（EVA）在美洲热带象白蚁属中独一无二：远端垫区硬化、卵形、具颗粒并具刺。",
+   "有翅成虫按头宽计是中美洲象白蚁属中最小的一种。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes aurantius",
+  "source": {
+   "citation": "Scheffrahn, R. H.; Wang, M.; Bourguignon, T.; Rocha, M. M.; Cancello, E. M.; Roisin, Y.; Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177. https://doi.org/10.3897/zookeys.1256.158192",
+   "id": "S0511",
+   "locator": "pp. 166–169"
+  },
+  "status": "ok",
+  "zh": "橙黄象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-aurantius/",
  "rank": "species",
  "subspecies": [],

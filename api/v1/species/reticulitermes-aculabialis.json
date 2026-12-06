@@ -27,6 +27,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes aculabialis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六至十七节。"
+    ],
+    "color": [
+     "兵蚁头黄褐，上颚深褐，头壳毛被稀疏。"
+    ],
+    "head": [
+     "兵蚁头黄褐，上颚深褐，头壳毛被稀疏。",
+     "头壳长方形，头阔指数零点六二至零点六六，两侧近平行而中段稍显外扩，头壳后缘稍稍向外突出。",
+     "颚长约为头壳长的零点六零倍，约当头宽的零点九三倍。"
+    ],
+    "labrum": [
+     "上唇呈尖矛形，其端部的透明区指针状伸出，长度约零点零四六毫米，端毛长，亚端毛与侧端毛短细。"
+    ],
+    "mandibles": [
+     "上颚长而强壮，颚端颇弯，颚基峰可见；"
+    ],
+    "measurements": [
+     "上唇呈尖矛形，其端部的透明区指针状伸出，长度约零点零四六毫米，端毛长，亚端毛与侧端毛短细。"
+    ],
+    "postmentum": [
+     "后颏宽区位于前段五分之一，前侧边梯形后扩，中段稍凹，腰区细长而两侧近平行，腰缩指数零点二八至零点三一。"
+    ],
+    "pronotum": [
+     "前胸背板肾形，宽为长的一点六六倍，前缘呈宽V形浅凹，两侧连同后缘成宽弧形，后缘中央稍凹，前缘宽约为后缘的两倍有余，中区长毛约两根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes aculabialis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 101 号条目）"
+  },
+  "status": "ok",
+  "zh": "尖唇散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-aculabialis/",
  "rank": "species",
  "subspecies": [],

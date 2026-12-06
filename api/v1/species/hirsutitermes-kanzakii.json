@@ -31,6 +31,75 @@
  },
  "isTypeSpecies": true,
  "latin": "Hirsutitermes kanzakii",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角窝上方有两个明显卵形斑。",
+     "触角 12 节，节式 2>3<4≈5。"
+    ],
+    "eyes": [
+     "fontanelle 明显、心形，位于复眼后缘所在假想线附近、卵形斑（= 上唇中肌）之后。"
+    ],
+    "head": [
+     "侧视头壳呈很平缓的弧线。"
+    ],
+    "labrum": [
+     "fontanelle 明显、心形，位于复眼后缘所在假想线附近、卵形斑（= 上唇中肌）之后。"
+    ],
+    "pronotum": [
+     "前胸背板中缝明显，前缘隆起。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角节半透明白；",
+     "触角 14 节，节式 2>3=4<5。"
+    ],
+    "head": [
+     "单型，中型（体与头的大小自中型至大型）。",
+     "头壳淡黄，密布长毛与稀疏、稍大的刚毛，侧视背面平。"
+    ],
+    "legs": [
+     "前足基节与前腿节具中等大小的刺；",
+     "前胫节中度膨大，密被大小不一的刺与刚毛。"
+    ],
+    "mandibles": [
+     "左上颚端齿较 M1+2 突出；"
+    ],
+    "measurements": [
+     "量度：种级（Table 2）。"
+    ],
+    "pilosity": [
+     "头壳淡黄，密布长毛与稀疏、稍大的刚毛，侧视背面平。",
+     "前胸背板具很长刚毛，尤以前、后叶中部为多；",
+     "背板与腹板表面具短毛、后缘具长刚毛。",
+     "前胫节中度膨大，密被大小不一的刺与刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板具很长刚毛，尤以前、后叶中部为多；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "肠瓣 armature 的后缘具数百根细刺；",
+   "肠瓣 seating（EVS）管状、三叶而长；",
+   "mesenteric tongue 长但不膨大。",
+   "与 Longustitermes 最近：本属的刺较其更长更细，cushion 前部呈梨形（后者更圆；",
+   "原文此句表述为 the anterior portion of the cushions is more rounded in the latter than pyriform in the former）；",
+   "Longustitermes 体型更小，EVS 为三叶状而非管状。"
+  ],
+  "genus": "hirsutitermes",
+  "latin": "Hirsutitermes kanzakii",
+  "source": {
+   "citation": "Carrijo T. F.; Castro D.; Wang M.; Constantini J. P.; Bourguignon T.; Cancello E. M.; Roisin Y.; Scheffrahn R. H. 2023. Diminishing the taxonomic gap in the neotropical soldierless termites: descriptions of four new genera and a new Anoplotermes species (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1167: 317–352. doi 10.3897/zookeys.1167.100001",
+   "id": "S0027",
+   "locator": "Hirsutitermes gen. nov. — Diagnosis; Description: Imago / Worker; Comparison and remarks（ZooKeys 1167: 317–352）"
+  },
+  "status": "ok",
+  "zh": "神崎毛糙白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hirsutitermes-kanzakii/",
  "rank": "species",
  "subspecies": [],

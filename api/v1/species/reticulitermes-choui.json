@@ -27,6 +27,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes choui",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六节，第3节最短。"
+    ],
+    "color": [
+     "兵蚁头淡黄褐而额区稍深，上颚褐中带红、颚基黄褐，上唇黄褐，前胸背板与足淡黄白，头壳毛被稀疏。",
+     "囟点之后有一条淡黄色U形头缝伸达眼斑处，将额区明显分开；"
+    ],
+    "eyes": [
+     "复眼与单眼点均可辨。"
+    ],
+    "head": [
+     "头壳长方形，头阔指数零点六一至零点六四，两侧平行，后侧角宽圆，后缘中央近平直。",
+     "颚长约为头壳长的零点五二至零点五六倍，约当头宽的零点八五至零点九零倍。"
+    ],
+    "labrum": [
+     "上唇作矛形，唇端钝而圆，生有端毛和亚端毛，侧端毛退化或缺失。"
+    ],
+    "mandibles": [
+     "上颚强健，末端弯曲较著，颚基的峰突清楚可见，右上颚内缘在中点以后留有细小的齿痕；"
+    ],
+    "postmentum": [
+     "后颏宽区在前段五分之一，腰区宽长而两侧近平行，腰缩指数零点三九至零点四三。"
+    ],
+    "pronotum": [
+     "前胸背板宽为长的一点五零至一点七零倍，前缘由两宽弧相交而成，后缘中央凹入甚浅，中区毛约十余根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes choui",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 107 号条目）"
+  },
+  "status": "ok",
+  "zh": "周氏散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-choui/",
  "rank": "species",
  "subspecies": [],

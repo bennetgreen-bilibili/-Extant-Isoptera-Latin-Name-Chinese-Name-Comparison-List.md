@@ -31,6 +31,50 @@
  },
  "isTypeSpecies": true,
  "latin": "Asagarotermes coronatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "eyes": [
+     "单眼较近复眼；"
+    ],
+    "legs": [
+     "前胫节具 3 枚端距，第三距几与另两距等大。"
+    ],
+    "mandibles": [
+     "上颚端齿较长，La/Li 0.78–0.80，Ra/Ri 1.09–1.18；"
+    ],
+    "measurements": [
+     "中型，W 1.03–1.10 mm。"
+    ]
+   },
+   "worker": {
+    "legs": [
+     "前胫节弱膨大，Ti/Tw 4.40–4.49，具 3 枚端距，第三距约为另两距之半。"
+    ],
+    "mandibles": [
+     "上颚端齿甚长，La/Li 0.96–0.99，Ra/Ri 1.11–1.16；"
+    ],
+    "measurements": [
+     "大型，W 0.85–0.88 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫的中、后胸缢缩狭，检索时最近无甲白蚁属（Anenteotermes）与无利器白蚁属第 I 群。",
+   "端齿长度与雅白蚁属（Aganotermes）、善白蚁属（Amicotermes）相当，但后两者左颚副缘齿清离摩突、单眼较近复眼、后唇基更膨。",
+   "工蚁肠瓣内垫除一条具刺的骨化冠带外无其他刺，为该属独有。"
+  ],
+  "genus": "asagarotermes",
+  "latin": "Asagarotermes coronatus",
+  "source": {
+   "citation": "Sands W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology Supplement 18: 1–244. doi 10.5962/p.192782.",
+   "id": "S0005",
+   "locator": "pp. 187–189"
+  },
+  "status": "ok",
+  "zh": "冠毛无剑白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/asagarotermes-coronatus/",
  "rank": "species",
  "subspecies": [],

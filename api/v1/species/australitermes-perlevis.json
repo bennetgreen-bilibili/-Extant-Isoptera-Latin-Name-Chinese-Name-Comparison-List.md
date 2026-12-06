@@ -31,6 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Australitermes perlevis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角短，12 节；",
+     "第 2 节约为第 1 节长之半且窄得多，为全触角最短最窄者；"
+    ],
+    "color": [
+     "头部淡橙色，后部与前胸背板稍淡，喙红橙色。"
+    ],
+    "head": [
+     "中等体形种，头宽圆、喙甚细，与小形的 E. occultus 相似但大得多。",
+     "头长（至喙端）1.54—1.61；",
+     "头宽 0.99—1.02；"
+    ],
+    "measurements": [
+     "中等体形种，头宽圆、喙甚细，与小形的 E. occultus 相似但大得多。",
+     "量度：全长 4.00；",
+     "头长（至喙端）1.54—1.61；",
+     "头宽 0.99—1.02；"
+    ],
+    "pronotum": [
+     "前胸背板宽 0.44。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文（Hill 1942）以 Eutermes perlevis 为名发表，模式产地北领地达尔文以南 34 英里（34 mile Siding），有翅成虫与工蚁均未记载。",
+   "兵蚁为中等体形种，头宽而两侧明显圆、背部侧视微凸，喙甚细；",
+   "与小形的 E. occultus 相似但大得多。"
+  ],
+  "genus": "australitermes",
+  "latin": "Australitermes perlevis",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Eutermes perlevis sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "极轻澳大利亚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/australitermes-perlevis/",
  "rank": "species",
  "subspecies": [],

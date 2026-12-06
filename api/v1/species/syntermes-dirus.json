@@ -31,6 +31,69 @@
  },
  "isTypeSpecies": true,
  "latin": "Syntermes dirus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 20 节。"
+    ],
+    "color": [
+     "翅深色而相对短；"
+    ],
+    "eyes": [
+     "复眼小，小于去复眼头宽的 1/4；"
+    ],
+    "head": [
+     "头壳有散布的极短毛，有时几乎不可见；"
+    ],
+    "pronotum": [
+     "前胸背板前角成角状并具尖突；",
+     "前胸背板外缘多毛，表面仅有少量散毛；"
+    ],
+    "wings": [
+     "翅深色而相对短；"
+    ]
+   },
+   "soldier": {
+    "head": [
+     "头壳短，头长与头宽近等；",
+     "头后缘近圆或弱三叶状。"
+    ],
+    "labrum": [
+     "上唇短，长与宽近等。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 20 节。"
+    ],
+    "head": [
+     "工蚁：头壳覆有众多短而直的刚毛；"
+    ],
+    "mandibles": [
+     "上颚臼齿板较窄，基部凹口成钝角。"
+    ],
+    "pilosity": [
+     "工蚁：头壳覆有众多短而直的刚毛；",
+     "后唇基约有 12 根刚毛；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫与 S. cearensis 无法区分，与 S. aculeosus、S. spinosus、S. chaquimayensis、S. tanygnathus 很相似；",
+   "S. cearensis 前胸背板更宽、囟更大，S. spinosus 与 S. chaquimayensis 头部毛更长更多，S. tanygnathus 见该种下比较。"
+  ],
+  "genus": "syntermes",
+  "latin": "Syntermes dirus",
+  "source": {
+   "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+   "id": "S0163",
+   "locator": "p. 478-481"
+  },
+  "status": "ok",
+  "zh": "可怕聚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-dirus/",
  "rank": "species",
  "subspecies": [],

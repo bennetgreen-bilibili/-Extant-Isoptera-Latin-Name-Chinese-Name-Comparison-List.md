@@ -31,6 +31,98 @@
  },
  "isTypeSpecies": false,
  "latin": "Convexitermes manni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 4 节稍大于第 2 节，第 3 节大于第 4 节。"
+    ],
+    "color": [
+     "头暗褐、卵形。",
+     "翅烟色，中脉与肘脉之间有一条浅色条纹，翅膜被毛并具色素点。",
+     "腹部背板约与前胸背板同色。"
+    ],
+    "eyes": [
+     "囟呈缝状，长于单眼，端部分叉。",
+     "单眼相当大，与眼的距离约为其宽度的 1/4。",
+     "复眼径 0.26—0.27；"
+    ],
+    "fontanelle": [
+     "囟呈缝状，长于单眼，端部分叉。"
+    ],
+    "head": [
+     "头长 0.93—1.00；",
+     "头宽 0.83—0.87；"
+    ],
+    "legs": [
+     "后足胫节长 1.07；"
+    ],
+    "measurements": [
+     "量度（mm）：连翅长 9.00—9.25；",
+     "头长 0.93—1.00；",
+     "头宽 0.83—0.87；",
+     "前翅长 6.83—7.50；"
+    ],
+    "pilosity": [
+     "头被毛并有少数长刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板较头稍浅；",
+     "腹部背板约与前胸背板同色。",
+     "前胸背板长 0.40—0.46；",
+     "前胸背板宽 0.67—0.74；"
+    ],
+    "wings": [
+     "去翅长 5.00—6.00；",
+     "前翅长 6.83—7.50；",
+     "前翅宽 1.93—2.10。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 11 节，第 3 节稍长于第 2 节，第 4 节约与第 2 节等长。"
+    ],
+    "color": [
+     "头黄色，自上方观除鼻部外几近圆形，后缘有一浅沟，侧视轮廓凸。",
+     "鼻部褐色、较头深，被短毛，较 N. convexifrons 细。",
+     "前胸背板色淡，前缘凹缺。",
+     "腹部呈肠内容物的颜色；"
+    ],
+    "head": [
+     "头黄色，自上方观除鼻部外几近圆形，后缘有一浅沟，侧视轮廓凸。",
+     "头被很短的毛，头顶有 2 根较长的刚毛；",
+     "鼻部褐色、较头深，被短毛，较 N. convexifrons 细。"
+    ],
+    "pilosity": [
+     "头被很短的毛，头顶有 2 根较长的刚毛；",
+     "鼻基部的刚毛或有或无。",
+     "背板被短毛，无缘刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板色淡，前缘凹缺。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁极近 N. convexifrons（Holmgren），区别为鼻部更细。",
+   "检索表中本种被归入「兵蚁头顶自鼻端至头顶的侧视轮廓凸」一支，且为较大种，兵蚁头长 1.73—1.83 mm、触角 13 节。",
+   "模式产地英属圭亚那 Kartabo；",
+   "分布仅知模式产地。",
+   "正模为兵蚁，形态模为有翅成虫；",
+   "描述基于作者在 Kartabo 六个不同群体中采得的许多兵蚁与有翅成虫。",
+   "种名纪念美国国家博物馆的 Wm. M. Mann。"
+  ],
+  "genus": "convexitermes",
+  "latin": "Convexitermes manni",
+  "source": {
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica (New York Zoological Society) 6(4): 291-459.",
+   "id": "S0083",
+   "locator": "pp. 412-414；Fig. 72；archive.org zoologica-nyzs_1925_6_4 (全文)"
+  },
+  "status": "ok",
+  "zh": "曼凸白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/convexitermes-manni/",
  "rank": "species",
  "subspecies": [],

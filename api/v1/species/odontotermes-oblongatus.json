@@ -31,6 +31,61 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes oblongatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角16节，第2节略长于第3节，第4节最短。"
+    ],
+    "color": [
+     "头黄色，带红调；",
+     "上颚深褐，基部较浅；",
+     "触角淡褐、颜色均一；",
+     "前胸背板黄色。"
+    ],
+    "head": [
+     "头黄色，带红调；",
+     "头呈长方形；"
+    ],
+    "labrum": [
+     "上唇两侧缘及端部有一列刚毛；",
+     "上唇长大于宽，两侧平行，端部狭圆；"
+    ],
+    "mandibles": [
+     "上颚深褐，基部较浅；",
+     "上颚粗壮而厚，端部弯曲，左上颚近中部之前具一发达的侧向齿，右上颚近中部具一不明显的齿突。"
+    ],
+    "measurements": [
+     "10头兵蚁量度：头长（至上颚基侧）1.82—1.89（平均1.86）mm，头宽（上颚基侧）0.96—1.01（0.99）mm，触角脊后侧端处头宽1.14—1.22（1.19）mm，头最大宽1.19—1.30（1.24）mm，左上颚长0.88—0.93（0.91）mm，左上颚齿距端0.33—0.36（0.35）mm，后颏长1.17—1.30（1.22）mm，后颏宽0.45—0.52（0.49）mm，前胸背板长0.52—0.57（0.53）mm，前胸背板宽0.85—0.93（0.90）mm。"
+    ],
+    "pilosity": [
+     "上唇两侧缘及端部有一列刚毛；",
+     "后颏前部有两对刚毛；",
+     "前胸背板边缘与盘面散生刚毛。"
+    ],
+    "postmentum": [
+     "后颏前部有两对刚毛；",
+     "后颏延长，长约为宽的2.5倍，两侧平行，最宽处在端部四分之一；"
+    ],
+    "pronotum": [
+     "前胸背板黄色。",
+     "前胸背板边缘与盘面散生刚毛。",
+     "前胸背板长大于宽之半，前缘凸、中央具不明显缺刻，后缘中央微凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes oblongatus",
+  "source": {
+   "citation": "Ahmad M. 1965. Termites (Isoptera) of Thailand. Bulletin of the American Museum of Natural History 131: 1-113. https://archive.org/details/bulletin-american-museum-natural-history-131-001-113",
+   "id": "S0565",
+   "locator": "pp. 48-49（Fig. 44）"
+  },
+  "status": "ok",
+  "zh": "矩形土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-oblongatus/",
  "rank": "species",
  "subspecies": [],

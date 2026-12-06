@@ -1,0 +1,57 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "与后者之别为：头更大，复眼更大，囟披针形，触角 16 节；",
+    "触角第 1 节通常深色；"
+   ],
+   "color": [
+    "触角第 1 节通常深色；"
+   ],
+   "eyes": [
+    "复眼最大直径 0.38—0.40；",
+    "单眼长 0.18；"
+   ],
+   "fontanelle": [
+    "与后者之别为：头更大，复眼更大，囟披针形，触角 16 节；"
+   ],
+   "head": [
+    "头长（至上唇端）1.21—1.24；",
+    "头长（至额唇基缝）0.64—0.66；",
+    "头宽 1.17—1.21；"
+   ],
+   "labrum": [
+    "头长（至上唇端）1.21—1.24；"
+   ],
+   "measurements": [
+    "量度（mm）：连翅体长 10.25；",
+    "去翅体长 5.00—5.30；",
+    "头长（至额唇基缝）0.64—0.66；",
+    "头宽 1.17—1.21；",
+    "前翅长 8.00—8.30；"
+   ],
+   "pronotum": [
+    "前胸背板更宽；",
+    "前胸背板长 0.55—0.66；",
+    "前胸背板宽 1.10—1.17；"
+   ],
+   "wings": [
+    "翅与腹部背板多更深。",
+    "去翅体长 5.00—5.30；",
+    "前翅长 8.00—8.30；",
+    "前翅宽 2.30—2.60。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "ekphysotermes",
+ "latin": "Ekphysotermes pelatus",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Mirotermes (Mirotermes) pelatus sp. nov.（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "脱皮瘤突白蚁"
+}

@@ -27,6 +27,82 @@
  },
  "isTypeSpecies": false,
  "latin": "Calcaritermes colei",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "上颚基部与触角窝下方之间有腹颊的角状突。",
+     "触角 11—12 节，第 2 节长于第 4 节；"
+    ],
+    "color": [
+     "头黄褐、前部近黑；",
+     "中胸与后胸背板浅褐；",
+     "腹节板灰白至黄褐。"
+    ],
+    "head": [
+     "头黄褐、前部近黑；",
+     "头宽 1.16／1.13—1.20／1.17；",
+     "头高 1.13／1.13／1.13；"
+    ],
+    "legs": [
+     "前足黄褐，中足与后足淡黄；",
+     "后足胫节长 0.60／0.60—0.62／0.61。"
+    ],
+    "mandibles": [
+     "上颚、前胸背板褐；",
+     "上颚基部与触角窝下方之间有腹颊的角状突。",
+     "上颚短、外缘近平直；",
+     "左上颚有 3 个缘齿，第 1、2 齿相互靠近，第 2、3 齿之间切缘凹；",
+     "右上颚 2 个缘齿，第 1 缘齿尖距端齿尖 0.21 mm。",
+     "左上颚长 0.60／0.60—0.62／0.60；"
+    ],
+    "measurements": [
+     "右上颚 2 个缘齿，第 1 缘齿尖距端齿尖 0.21 mm。",
+     "量度（mm，正模／4 头范围／均值）：头长至上颚侧基 1.58／1.54—1.58／1.57；",
+     "头宽 1.16／1.13—1.20／1.17；"
+    ],
+    "pilosity": [
+     "头有少数散生刚毛；",
+     "前胸背板沿边缘与盘面有刚毛。"
+    ],
+    "postmentum": [
+     "后颏形状见图，收缩指数 0.73—0.82。",
+     "后颏最大宽 0.39／0.39—0.41／0.41；",
+     "后颏最小宽 0.32／0.30—0.32／0.32；",
+     "后颏长 0.94／0.94—0.96／0.95；"
+    ],
+    "pronotum": [
+     "上颚、前胸背板褐；",
+     "前胸背板沿边缘与盘面有刚毛。",
+     "前胸背板略宽于头，前缘凹，后缘凹缺，后侧缘圆或近平直。",
+     "前胸背板中长 0.47／0.43—0.47／0.46；",
+     "前胸背板最大长 0.69／0.66—0.69／0.68；",
+     "前胸背板宽 1.20／1.20—1.22／1.20；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁与 C. snyderi 最近：后者头较宽、额部侧面观大于垂直、额叶间凹为 U 形且更深、上颚外基具小隆起。",
+   "C. emarginicollis 各项量度均大得多、额叶间凹更深更宽；",
+   "C. nearcticus 头较宽、叶间凹为宽 V 形且浅；",
+   "C. parvinotus 各项量度均小得多、叶间凹更浅。",
+   "本种额叶间为深 V 形凹、上颚外缘近平直。",
+   "有翅成虫未知。",
+   "模式产地墨西哥圣路易斯波托西州 El Naranjo 上方（北纬 22°10′，西经 101°00′），R. M. Cole 1942-08-01 采（no. 11A），正模与副模兵蚁及若虫。",
+   "种名纪念 R. M. Cole。",
+   "原文表 1 后颏长一行作「0,940.96」，按 0.94—0.96 录。"
+  ],
+  "genus": "calcaritermes",
+  "latin": "Calcaritermes colei",
+  "source": {
+   "citation": "Krishna, K. 1962. New species and a hitherto undescribed imago caste of the genus Calcaritermes Snyder (Isoptera, Kalotermitidae). American Museum Novitates 2098.",
+   "id": "S0717",
+   "locator": "pp. 2-3；Table 1 (Soldier)；archive.org newspecieshithe2098kris (全文)"
+  },
+  "status": "ok",
+  "zh": "科尔距白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/calcaritermes-colei/",
  "rank": "species",
  "subspecies": [],

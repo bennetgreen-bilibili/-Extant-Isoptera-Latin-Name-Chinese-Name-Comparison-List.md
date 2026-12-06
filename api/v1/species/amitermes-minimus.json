@@ -31,6 +31,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Amitermes minimus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "eyes": [
+     "单眼长径 0.09；",
+     "单眼短径 0.06；"
+    ],
+    "head": [
+     "头壳长 0.75；",
+     "过眼头宽 0.90；"
+    ],
+    "labrum": [
+     "头连上唇全长 1.08；"
+    ],
+    "measurements": [
+     "一只典型（干制）个体量度（毫米）：连翅长 7.50；",
+     "前翅长 6.00；",
+     "过眼头宽 0.90；"
+    ],
+    "pronotum": [
+     "前胸背板长 0.48；",
+     "前胸背板宽 0.78。"
+    ],
+    "wings": [
+     "前翅长 6.00；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本种以体小得名：工蚁头宽不足 0.8 毫米，有翅成虫头宽约与工蚁相当，兵蚁头宽不足 0.9 毫米；",
+   "有翅成虫连翅仅约 8.5 毫米长。",
+   "1932 年原作者将其从 A. wheeleri 中分出：正模文献中先前归入 A. wheeleri 的得克萨斯（布朗斯维尔、圣安东尼奥）标本与有翅成虫均属本种。",
+   "本种不在离地之上营造覆盖通道，但会在地面或埋于地下的木材外建造坚硬、结壳、常覆沙的廊道，与其他亚属种类相同。",
+   "它比其他加州弓白蚁属种类更倾向于侵害立木，包括栅栏柱与杆木，是当地该属中唯一会深入木材内部、因而最可能具有经济意义的种类。",
+   "原文另指出，Snyder 所报「A. wheeleri 造成严重危害」须待厘清 Banks 该名下究竟为哪一种之后方能成立。"
+  ],
+  "genus": "amitermes",
+  "latin": "Amitermes minimus",
+  "source": {
+   "citation": "Light, S. F. 1932. Contribution toward a revision of the American species of Amitermes Silvestri (Isoptera). University of California Publications in Entomology 5 (17): 355-414. https://archive.org/details/in.ernet.dli.2015.25454",
+   "id": "S0716",
+   "locator": "pp. 377—378, 'Amitermes minimus 新种'"
+  },
+  "status": "ok",
+  "zh": "最小弓白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/amitermes-minimus/",
  "rank": "species",
  "subspecies": [],

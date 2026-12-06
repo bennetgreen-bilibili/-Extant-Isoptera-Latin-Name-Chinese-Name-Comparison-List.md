@@ -1,0 +1,29 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "eyes": [
+    "单眼中等大小。"
+   ]
+  },
+  "worker": {
+   "pilosity": [
+    "头被约 100 根长刚毛。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 P. nigripunctatus 的区别在于肠瓣附属物刺更少、更粗壮且方向不一致。",
+  "原文将 Grigiotermes bequaerti (Snyder & Emerson, 1949) 作为本种异名（syn. nov.）。",
+  "模式标本：Anoplotermes turricola Silvestri, 1901 的工蚁与有翅成虫合模，巴西 Cuyabá，藏 AMNH。"
+ ],
+ "genus": "patawatermes",
+ "latin": "Patawatermes turricola",
+ "source": {
+  "citation": "Bourguignon T.; Scheffrahn R.H.; Nagy Z.T.; Sonet G.; Host B.; Roisin Y. 2016. Towards a revision of the Neotropical soldierless termites (Isoptera: Termitidae): redescription of the genus Anoplotermes and description of Longustitermes, gen. nov. Zoological Journal of the Linnean Society 176: 758–820. https://doi.org/10.1111/zoj.12305",
+  "id": "S0054",
+  "locator": "pp. 788–790"
+ },
+ "status": "ok",
+ "zh": "土栖帕塔瓦白蚁"
+}

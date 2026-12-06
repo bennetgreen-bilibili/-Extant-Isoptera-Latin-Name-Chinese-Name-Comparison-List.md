@@ -1239,6 +1239,15 @@
       genusFilter: '已按分布筛选：{place}，共 {n} 条记录。',
       source: '来源',
       lookingUp: '正在查站内记录…',
+      castes: { soldier: '兵蚁', worker: '工蚁', alate: '有翅成虫', nymph: '若虫' },
+      traits: {
+        head: '头部', fontanelle: '囟', antennae: '触角', labrum: '上唇', mandibles: '上颚',
+        postmentum: '后颏', pronotum: '前胸背板', legs: '足', wings: '翅', eyes: '眼',
+        pilosity: '毛被', color: '颜色', measurements: '量度'
+      },
+      traitLead: '站内形态记录提到「{trait}」的物种共 {n} 个：',
+      traitGenus: '属征',
+      traitNote: '标「属征」的条目来自属级描述，不能直接当作该种的自有特征；列表只覆盖站内已有的形态文本，不代表野外全部物种。',
       checkTitle: '自动核对',
       checkCite: '答案引用了不存在的来源编号：{list}',
       checkName: '以下学名未能在名录中核对到：{list}',
@@ -1271,6 +1280,15 @@
       genusFilter: 'Filtered by distribution: {place} — {n} records.',
       source: 'Sources',
       lookingUp: 'Looking up site records…',
+      castes: { soldier: 'soldier', worker: 'worker', alate: 'alate', nymph: 'nymph' },
+      traits: {
+        head: 'head', fontanelle: 'fontanelle', antennae: 'antennae', labrum: 'labrum',
+        mandibles: 'mandibles', postmentum: 'postmentum', pronotum: 'pronotum', legs: 'legs',
+        wings: 'wings', eyes: 'eyes', pilosity: 'pilosity', color: 'colour', measurements: 'measurements'
+      },
+      traitLead: 'Site morphology records mentioning “{trait}”: {n} taxa.',
+      traitGenus: 'genus-level',
+      traitNote: 'Entries marked “genus-level” come from the genus description and are not necessarily a feature of that species. The list covers only morphology text already on the site, not every species in the field.',
       checkTitle: 'Automated checks',
       checkCite: 'The answer cites source numbers that do not exist: {list}',
       checkName: 'Names not found in the checklist: {list}',
@@ -1303,6 +1321,15 @@
       genusFilter: 'Filtrado por distribución: {place} — {n} registros.',
       source: 'Fuentes',
       lookingUp: 'Consultando los registros del sitio…',
+      castes: { soldier: 'soldado', worker: 'obrera', alate: 'alada', nymph: 'ninfa' },
+      traits: {
+        head: 'cabeza', fontanelle: 'fontanela', antennae: 'antenas', labrum: 'labro',
+        mandibles: 'mandíbulas', postmentum: 'postmentón', pronotum: 'pronoto', legs: 'patas',
+        wings: 'alas', eyes: 'ojos', pilosity: 'pilosidad', color: 'color', measurements: 'medidas'
+      },
+      traitLead: 'Registros morfológicos del sitio que mencionan «{trait}»: {n} taxones.',
+      traitGenus: 'nivel de género',
+      traitNote: 'Las entradas marcadas «nivel de género» proceden de la descripción del género y no son necesariamente un rasgo de esa especie. La lista solo cubre el texto morfológico ya presente en el sitio, no todas las especies.',
       checkTitle: 'Comprobaciones automáticas',
       checkCite: 'La respuesta cita fuentes que no existen: {list}',
       checkName: 'Nombres no encontrados en la lista: {list}',
@@ -1483,7 +1510,7 @@
   function dataQuery(q) {
     return /[A-Z][a-z]+ [a-z]{2,}/.test(q)
       || /[a-z]{4,} \([a-z]{3,}\)/.test(q)
-      || /(属|科|亚科|亚种|分布|产地|模式|异名|命名|分类|多少|几个|哪些|一共|总共|名录|统计|学名)/.test(q)
+      || /(属|科|亚科|亚种|分布|产地|模式|异名|命名|分类|多少|几个|哪些|一共|总共|名录|统计|学名|形态|特征)/.test(q)
       || /(how many|list|species|genus|family|distribution|type locality|synonym|especies|género|familia|distribución|sinónimo|cuánt)/i.test(q);
   }
 
@@ -1592,6 +1619,19 @@
       rows.push([fmt(D.subList, { n: sp.subspecies.length }), sub.join(sep)]);
     }
     if (sp.isTypeSpecies) rows.push([D.typeSpecies, '✓']);
+    if (sp.morphology && sp.morphology.castes) {
+      ['soldier', 'worker', 'alate', 'nymph'].forEach(function (caste) {
+        var bucket = sp.morphology.castes[caste];
+        if (!bucket) return;
+        var parts = [];
+        Object.keys(bucket).forEach(function (key) {
+          if (!bucket[key] || !bucket[key].length) return;
+          var label = (D.traits && D.traits[key]) || key;
+          parts.push('<span class="ai-byok-latin">' + escapeHtml(label) + '：</span>' + escapeHtml(bucket[key].slice(0, 2).join('')));
+        });
+        if (parts.length) rows.push([(D.castes && D.castes[caste]) || caste, parts.join('<br>')]);
+      });
+    }
     var html = titleHtml(sp.zh || '', sp.latin || '', rankLabel(sp.rank || 'species'))
       + factsHtml(rows) + apiNoteHtml();
     var sources = [];
@@ -1783,11 +1823,112 @@
     return r.length === 0;
   }
 
+  var TRAIT_WORDS = [
+    ['前胸背板', 'pronotum'], ['后颏', 'postmentum'], ['上唇', 'labrum'], ['上颚', 'mandibles'],
+    ['大颚', 'mandibles'], ['触角', 'antennae'], ['复眼', 'eyes'], ['单眼', 'eyes'],
+    ['胫节', 'legs'], ['跗节', 'legs'], ['毛被', 'pilosity'], ['体色', 'color'],
+    ['颜色', 'color'], ['量度', 'measurements'], ['头部', 'head'], ['囟', 'fontanelle'],
+    ['pronotum', 'pronotum'], ['antenna', 'antennae'], ['mandible', 'mandibles'],
+    ['labrum', 'labrum'], ['fontanelle', 'fontanelle'], ['postmentum', 'postmentum'],
+    ['pilosity', 'pilosity'], ['measurement', 'measurements'], ['pronoto', 'pronotum'],
+    ['antenas', 'antennae'], ['mandíbulas', 'mandibles'], ['fontanela', 'fontanelle']
+  ];
+
+  function traitOf(q) {
+    var text = String(q || '').toLowerCase();
+    for (var i = 0; i < TRAIT_WORDS.length; i++) {
+      if (text.indexOf(TRAIT_WORDS[i][0]) >= 0) return TRAIT_WORDS[i][1];
+    }
+    return '';
+  }
+
+  async function traitAnswer(q, trait, hit) {
+    var payload = await fetchJson(API + '/morphology/' + trait + '.json');
+    var entries = payload.entries || [];
+    if (hit && hit.rank === 'species') {
+      entries = entries.filter(function (e) { return e.s === hit.slug; });
+    } else if (hit && (hit.rank === 'genus' || hit.rank === 'family')) {
+      var genus = String(hit.latin || '').toLowerCase();
+      entries = entries.filter(function (e) { return String(e.g || '').toLowerCase() === genus; });
+    }
+    // 去掉分类名、特性名和问句词后若还有限定语，按原文过滤；过滤后为空就交回检索。
+    var residue = norm(q);
+    var names = [hit && hit.zh, hit && hit.latin, hit && hit.key];
+    if (hit && hit.zh) names.push(hit.zh.replace(/[属科]$/, ''));
+    if (hit && hit.latin) names.push(String(hit.latin).split(' ')[0]);
+    names.forEach(function (name) {
+      if (name) residue = residue.split(norm(name)).join(' ');
+    });
+    TRAIT_WORDS.forEach(function (pair) { residue = residue.split(pair[0]).join(' '); });
+    residue = residue.replace(/(哪些|有什么|有没有|有|记录|提及|提到|记载|形态|特征|描述|物种|种类|哪些种|的|了|吗|呢|which|what|species|recorded|mentioned|cited|described|trait|character|feature|especies|cuáles|registros|mencionan|descrito|rasgo)/gi, ' ')
+      .replace(/\s+/g, ' ').trim();
+    if (residue.length >= 2) {
+      var needle = norm(residue);
+      var narrowed = entries.filter(function (e) { return norm(e.t).indexOf(needle) >= 0; });
+      if (!narrowed.length) return null;
+      entries = narrowed;
+    }
+    if (!entries.length) return null;
+    var label = (D.traits && D.traits[trait]) || trait;
+    if (hit && hit.rank === 'species' && entries.length) {
+      var one = entries[0];
+      var factRows = [];
+      var byCaste = {};
+      ['soldier', 'worker', 'alate', 'nymph'].forEach(function (caste) { byCaste[caste] = []; });
+      // 记录只有合并后的句子，按来源记录里的 caste 标记逐条读取。
+      try {
+        var rec = await fetchJson(API + '/species/' + one.s + '.json');
+        var morph = (rec && rec.morphology) || {};
+        Object.keys(morph.castes || {}).forEach(function (caste) {
+          var lines = ((morph.castes[caste] || {})[trait] || []);
+          if (lines.length) {
+            byCaste[caste] = lines.slice(0, 2).map(function (line) { return escapeHtml(line); });
+          }
+        });
+      } catch (err) { }
+      Object.keys(byCaste).forEach(function (caste) {
+        if (byCaste[caste].length) {
+          factRows.push([(D.castes && D.castes[caste]) || caste, byCaste[caste].join('<br>')]);
+        }
+      });
+      var head = titleHtml(one.z || '', one.l || '', rankLabel('species'));
+      var body = factsHtml(factRows) + '<p class="ai-byok-note">' + escapeHtml(D.traitNote) + '</p>';
+      var src = [{ title: 'API · species/' + one.s + '.json', url: API + '/species/' + one.s + '.json' }];
+      return { html: head + body + sourceBox(src), text: label + ' — ' + (one.l || ''), sources: src };
+    }
+    var shown = entries.slice(0, 30);
+    var html = '<p class="ai-byok-direct-title"><strong>' + escapeHtml(label) + '</strong> '
+      + '<span class="ai-byok-tag">' + escapeHtml(D.traitGenus) + '</span></p>'
+      + '<p>' + escapeHtml(fmt(D.traitLead, { trait: label, n: entries.length })) + '</p>'
+      + listLinks(shown.map(function (e) {
+        var tag = e.b === 'genus' ? ' <span class="ai-byok-note">' + escapeHtml(D.traitGenus) + '</span>' : '';
+        return '<a href="' + escapeHtml((hit && hit.rank === 'species' && hit.page) || (API.replace('/api/v1', '') + '/species/' + e.s + '/')) + '" target="_blank" rel="noopener noreferrer">'
+          + escapeHtml(itemLabel(e.z, e.l)) + '</a>' + tag;
+      }));
+    if (entries.length > shown.length) {
+      html += '<p class="ai-byok-note">' + escapeHtml(fmt(D.listNote, { n: shown.length })) + '</p>';
+    }
+    html += '<p class="ai-byok-note">' + escapeHtml(D.traitNote) + '</p>';
+    var source = [{ title: 'API · morphology/' + trait + '.json', url: API + '/morphology/' + trait + '.json' }];
+    return {
+      html: html + sourceBox(source),
+      text: label + ' — ' + entries.length,
+      sources: source
+    };
+  }
+
   async function directAnswer(q) {
     if (!dataQuery(q)) return null;
     var map;
     try { map = await namesMap(); } catch (err) { return null; }
     var hit = resolveName(q, map);
+    var trait = traitOf(q);
+    if (trait && /(哪些|有什么|有没有|有.{0,8}记录|提及|提到|记载|形态|特征|描述|which|what|recorded|mentioned|cited|cuáles|registros|mencionan)/i.test(q)) {
+      try {
+        var tr = await traitAnswer(q, trait, hit && hit.entry);
+        if (tr) return tr;
+      } catch (err) { }
+    }
     if (hit) {
       var e = hit.entry;
       if ((e.rank === 'genus' || e.rank === 'family')

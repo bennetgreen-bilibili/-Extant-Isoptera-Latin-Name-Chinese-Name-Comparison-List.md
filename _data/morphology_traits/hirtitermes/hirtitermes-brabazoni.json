@@ -1,0 +1,29 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "color": [
+    "头与鼻被硬毛，褐色；"
+   ],
+   "mandibles": [
+    "左上颚基部具两枚明显的齿；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁属 Constrictus 群，兵型单一：鼻大、粗、锥形，鼻基凹陷大；",
+  "左上颚基部具两枚明显的齿；",
+  "被毛硬而呈褐色；",
+  "触角节伸长。",
+  "与 Eutermes s. str. 的对比正在于此——后者鼻基凹陷小或无，上颚基部从无齿，被毛不硬，触角节多数正常。"
+ ],
+ "genus": "hirtitermes",
+ "latin": "Hirtitermes brabazoni",
+ "source": {
+  "citation": "Holmgren N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
+  "id": "S0033",
+  "locator": "p. 60（Soldaten 检索表 A 群说明及 a/b 支）；p. 62（亚属名录第 1 亚属）"
+ },
+ "status": "ok",
+ "zh": "布拉巴宗多毛白蚁"
+}

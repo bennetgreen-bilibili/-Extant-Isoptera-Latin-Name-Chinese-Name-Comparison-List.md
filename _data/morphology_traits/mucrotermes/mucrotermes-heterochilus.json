@@ -1,0 +1,24 @@
+{
+ "basis": "species",
+ "castes": {},
+ "diagnosis": [
+  "兵蚁（据采自达荷美 Segboroué 的一副模兵蚁与 Mucrotermes osborni 比较）：体型较小，头宽 1.10 mm；",
+  "后颏后部的隆起更为显著；",
+  "上唇前缘的凹陷更深；",
+  "上唇两侧的尖角更锐利，尖角之后的侧缘凹陷也更深；",
+  "各上颚的肘部距基部相对更远；",
+  "前胸背板前缘的凹陷较浅。",
+  "其兵蚁上颚（尤其是基部）、头部的一般形状、每个触角基后方的小隆起、头顶的倾斜度、额腺开口的位置与毛被、下颚须的比例，都指示它与 M. osborni 近缘；",
+  "工蚁上颚也与 M. osborni 接近，只是各上颚的端齿比例略大。",
+  "该种原被归入 Procubitermes 属。"
+ ],
+ "genus": "mucrotermes",
+ "latin": "Mucrotermes heterochilus",
+ "source": {
+  "citation": "Emerson 1960, American Museum Novitates No. 1988 (New Termitinae)",
+  "id": "S0100",
+  "locator": "条目"
+ },
+ "status": "no_source",
+ "zh": "异唇锐尖白蚁"
+}

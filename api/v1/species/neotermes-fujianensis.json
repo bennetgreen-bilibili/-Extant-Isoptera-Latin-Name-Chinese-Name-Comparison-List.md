@@ -27,6 +27,46 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes fujianensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角第三节长于第二节，第四节又稍长于第二节。"
+    ],
+    "color": [
+     "兵蚁头壳淡黄褐，上颚黑褐，胸部与腹部黄白。"
+    ],
+    "head": [
+     "头壳长方形，两侧平行，后缘宽圆，额区浅凹，Y形缝不显。",
+     "前胸背板稍窄于头壳，前、后缘均浅凹，两侧缘圆出。"
+    ],
+    "labrum": [
+     "上唇端缘平直，前侧角稍圆。"
+    ],
+    "mandibles": [
+     "上颚长而壮，颚基峰突出；",
+     "左上颚五枚缘齿，第一枚宽钝，第二与第五枚呈三角形而较大，第三、四枚短钝而小；",
+     "右上颚二枚缘齿，甚大。"
+    ],
+    "postmentum": [
+     "后颏棍棒状，前缘平直，前宽区无叶缺，腰部收缩明显而狭。"
+    ],
+    "pronotum": [
+     "前胸背板稍窄于头壳，前、后缘均浅凹，两侧缘圆出。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes fujianensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 54 号条目）"
+  },
+  "status": "ok",
+  "zh": "福建新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-fujianensis/",
  "rank": "species",
  "subspecies": [],

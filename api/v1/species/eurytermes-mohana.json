@@ -31,6 +31,82 @@
  },
  "isTypeSpecies": false,
  "latin": "Eurytermes mohana",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节远短于第 2 节并略短于第 4 节（或 14 节，此时第 3 节与第 2 节等长）。"
+    ],
+    "eyes": [
+     "复眼小，强烈突出；",
+     "单眼较小，与复眼相距约其直径，内缘略隆起。"
+    ],
+    "fontanelle": [
+     "囟明显，很靠后，故中部横带相当长。"
+    ],
+    "head": [
+     "头近圆形，向前直线收窄；"
+    ],
+    "labrum": [
+     "上唇中部几不宽于基部，无几丁质横带。"
+    ],
+    "mandibles": [
+     "上颚具 Termes 式武装，基部不很发达。"
+    ],
+    "pronotum": [
+     "前胸背板较头窄、小，前缘直、仅微上折；"
+    ],
+    "wings": [
+     "前翅鳞仅略长于后翅鳞；",
+     "前翅中脉直接自翅鳞发出（异常时自径分脉），后翅中脉自径分脉发出；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角很细，14 节，第 2 节仅略长于第 5 节。"
+    ],
+    "fontanelle": [
+     "囟几乎不显；"
+    ],
+    "head": [
+     "前胸背板几不达头宽之半，具大的前叶。"
+    ],
+    "labrum": [
+     "上唇三角形，相当短，无透明端尖。"
+    ],
+    "mandibles": [
+     "上颚相当短而粗壮；",
+     "右上颚具 1 枚略钝的齿。"
+    ],
+    "pronotum": [
+     "前胸背板几不达头宽之半，具大的前叶。"
+    ]
+   },
+   "worker": {
+    "head": [
+     "头卵形，长几不逾宽，凸；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫头近圆形、向前直线收窄，额相当强隆起，复眼小而强烈突出，囟明显而很靠后（故中部横带相当长）；",
+   "触角 15 节（或 14 节），第 3 节明显短于第 2 节。",
+   "兵蚁头粗、长方形，无眼，头缝不可见，囟几不显；",
+   "上唇三角形，上颚相当短而粗壮，左颚中点之前具 1 枚大而强壮的前指齿；",
+   "触角很细，14 节。",
+   "工蚁头卵形、长几不逾宽。"
+  ],
+  "genus": "eurytermes",
+  "latin": "Eurytermes mohana",
+  "source": {
+   "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
+   "id": "S0033",
+   "locator": "pp. 82–83（Gattung Eurytermes；Imago、Soldat、Arbeiter）"
+  },
+  "status": "ok",
+  "zh": "莫罕娜宽白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/eurytermes-mohana/",
  "rank": "species",
  "subspecies": [],

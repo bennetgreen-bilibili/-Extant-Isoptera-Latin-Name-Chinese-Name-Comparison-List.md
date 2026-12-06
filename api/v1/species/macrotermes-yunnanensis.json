@@ -31,6 +31,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Macrotermes yunnanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十七节，第三节最长而约为第二节两倍。",
+     "触角十六节，第三节最长；"
+    ],
+    "color": [
+     "大兵头红褐，上颚黑褐而基部略淡，触角红褐，胸与腹部背板黄褐。",
+     "小兵头浅红褐，上颚深红褐，触角浅黄褐；"
+    ],
+    "head": [
+     "头近梯形，最宽处在近头之后部，后缘稍宽圆；",
+     "头近梯形而后缘近宽圆；"
+    ],
+    "labrum": [
+     "上唇舌形，近基部最宽，透明区顶端较尖；",
+     "上唇舌形而背部稍拱；"
+    ],
+    "mandibles": [
+     "上颚粗壮而端弯，左上颚内缘近基部有缺刻、近中点细齿不显；",
+     "上颚较细长，端尖细而明显内弯，左上颚内缘基部具切刻；"
+    ],
+    "postmentum": [
+     "后颏较狭长，腰部两侧近平行而近基部稍宽；",
+     "后颏近长方形；"
+    ],
+    "pronotum": [
+     "前胸背板与中、后胸近等宽，宽约为长的两倍，前后缘中央均凹入，侧叶狭圆。",
+     "前胸背板最宽，后缘中央明显凹入。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "macrotermes",
+  "latin": "Macrotermes yunnanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 316 号条目）"
+  },
+  "status": "ok",
+  "zh": "云南大白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-yunnanensis/",
  "rank": "species",
  "subspecies": [],

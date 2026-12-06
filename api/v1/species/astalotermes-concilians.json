@@ -31,6 +31,77 @@
  },
  "isTypeSpecies": true,
  "latin": "Astalotermes concilians",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角长 1.56 mm；",
+     "触角 15 节，第 2 节长几为第 3 节的 2 倍，第 3—5 节近等长。"
+    ],
+    "color": [
+     "体栗色，头近黑色，唇基红褐色，前胸背板具一几不可辨的十字形斑，腹板中央较狭处呈污乳白色，翅淡烟色至榛色，前缘脉淡黄褐色。"
+    ],
+    "eyes": [
+     "复眼长径 0.24 mm；",
+     "复眼较小，不甚突出；",
+     "单眼小，与复眼相距较远；",
+     "前胸背板较头连复眼之宽小约 1/4，后缘略凹；"
+    ],
+    "fontanelle": [
+     "囟孔小，卵形，较周围额区略淡；"
+    ],
+    "legs": [
+     "后足胫节 0.90 mm。"
+    ],
+    "measurements": [
+     "有翅雌虫：连翅体长 10 mm，去翅体长 6 mm；",
+     "头长 0.80 mm、宽 0.70 mm；",
+     "复眼长径 0.24 mm；",
+     "触角长 1.56 mm；",
+     "前翅长 8.5 mm、宽 2.15 mm；",
+     "雄虫：连翅体长 9 mm，去翅体长 5.8 mm；",
+     "前翅长 8 mm。"
+    ],
+    "pronotum": [
+     "前胸背板较头连复眼之宽小约 1/4，后缘略凹；"
+    ],
+    "wings": [
+     "翅面除脉上的毛外具稀疏毛，并有 3—4 射的小疣突。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角长 1.20 mm；",
+     "触角 14 节，第 2 节长于第 3 节，第 3 节几不长于第 4 节，第 5 节略短于第 4 节。"
+    ],
+    "color": [
+     "体白禾秆色，头乳黄色，腹部因肠内容物呈灰色。"
+    ],
+    "legs": [
+     "后足胫节 0.61 mm。"
+    ],
+    "measurements": [
+     "体长 3.3 mm；",
+     "头长 0.69 mm、宽 0.73 mm；",
+     "触角长 1.20 mm；"
+    ],
+    "pronotum": [
+     "前胸背板前叶圆形。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "astalotermes",
+  "latin": "Astalotermes concilians",
+  "source": {
+   "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1-146. https://archive.org/details/bollettinodellab9191415rscufo",
+   "id": "S0534",
+   "locator": "p. 58"
+  },
+  "status": "ok",
+  "zh": "团结无利器白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/astalotermes-concilians/",
  "rank": "species",
  "subspecies": [],

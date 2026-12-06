@@ -31,6 +31,97 @@
  },
  "isTypeSpecies": true,
  "latin": "Euchilotermes tensus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角长 1.82 mm；",
+     "触角 15 节；"
+    ],
+    "color": [
+     "体淡黄白色，头赭黄色至铁锈色，上颚除基部外黑色，上唇大部分呈禾秆色，腹部因肠内容物呈灰色斑。"
+    ],
+    "fontanelle": [
+     "囟孔上方伸出一粗厚、凸起、被短毛的突起，直达上颚基部水平；"
+    ],
+    "head": [
+     "头长约较宽大 4/5，近矩形；",
+     "上颚长与头宽近相等，较粗壮，端部弯曲。"
+    ],
+    "labrum": [
+     "上唇大，略超过上颚端部，前缘宽而深凹，前角略收狭。"
+    ],
+    "legs": [
+     "后足胫节 1.17 mm。",
+     "胫节端部除端刺外具数根短刺状毛；"
+    ],
+    "mandibles": [
+     "上颚长 1.38 mm；",
+     "囟孔上方伸出一粗厚、凸起、被短毛的突起，直达上颚基部水平；",
+     "上唇大，略超过上颚端部，前缘宽而深凹，前角略收狭。",
+     "上颚长与头宽近相等，较粗壮，端部弯曲。"
+    ],
+    "measurements": [
+     "体长 5 mm；",
+     "头（不含上颚）长 2.08 mm、宽 1.32 mm；",
+     "上颚长 1.38 mm；",
+     "触角长 1.82 mm；",
+     "头长约较宽大 4/5，近矩形；"
+    ],
+    "pronotum": [
+     "前胸背板前叶后缘中部略凹；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角长 1.38 mm；",
+     "触角 15 节；"
+    ],
+    "color": [
+     "体乳白色，头淡黄白色，腹部因肠内容物几乎全为黑灰色。"
+    ],
+    "head": [
+     "头略宽于长；"
+    ],
+    "legs": [
+     "后足胫节 0.92 mm。",
+     "胫节内缘端部具少数刺状毛，第二对足胫节外侧刺粗壮。"
+    ],
+    "measurements": [
+     "体长 5 mm；",
+     "头宽 1 mm；",
+     "触角长 1.38 mm；"
+    ],
+    "pronotum": [
+     "前胸背板前叶后缘中部不凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "蚁后：体长 12 mm，腹部宽 4 mm；",
+   "头长 0.94 mm、宽（复眼间）0.91 mm；",
+   "复眼长径 0.24 mm；",
+   "后足胫节 1.17 mm。",
+   "体淡乳白色，侧板具红色斑点；",
+   "头栗色，唇基淡黄褐色，胸部背板与腹背板黄褐色，足淡黄褐色，腹板淡黄褐色。",
+   "第 1—3 腹板各具一小型乳白色中央斑，不达后缘；",
+   "第 4 腹板前部具一横向乳白色斑；",
+   "第 5 腹板近同色；",
+   "第 6 腹板具一近乳白色的中央斑。",
+   "头长与复眼间宽近相等，被短毛；",
+   "囟孔较大，卵形，其周围额区颜色不较淡；"
+  ],
+  "genus": "euchilotermes",
+  "latin": "Euchilotermes tensus",
+  "source": {
+   "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1-146. https://archive.org/details/bollettinodellab9191415rscufo",
+   "id": "S0534",
+   "locator": "p. 86"
+  },
+  "status": "ok",
+  "zh": "拉长真唇白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/euchilotermes-tensus/",
  "rank": "species",
  "subspecies": [

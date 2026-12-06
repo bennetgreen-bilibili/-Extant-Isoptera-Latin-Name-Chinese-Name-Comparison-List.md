@@ -31,6 +31,99 @@
  },
  "isTypeSpecies": true,
  "latin": "Ibitermes inflatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2 节长于第 3、4、5 节，后三节几等长；"
+    ],
+    "color": [
+     "头壳黄色至黄褐色；",
+     "触角第 1、2 节黄色，余节黄褐色；",
+     "后唇基淡褐色；",
+     "鼻突基部与上颚黄褐色，鼻突中部褐色，端部乌贼褐；",
+     "前胸背板黄白色；",
+     "其余体部白色。"
+    ],
+    "head": [
+     "头壳略延长，两侧凸、中部略膨，后缘微凸；"
+    ],
+    "labrum": [
+     "后颏与上唇黄色；",
+     "上唇向下，背面观被后唇基遮蔽；"
+    ],
+    "legs": [
+     "胫节距 2:2:2。",
+     "前足基节外侧无突起。"
+    ],
+    "mandibles": [
+     "鼻突圆锥形，端部明显伸越上颚端部，侧面观略向上翘；",
+     "上颚粗壮，无缘齿，向内、向下弯曲；"
+    ],
+    "measurements": [
+     "量度：头长（至鼻突端）2.66–2.88 mm，鼻突长 0.91–1.08 mm，头长（至上颚基部）1.65–1.79 mm，头宽 1.50–1.67 mm，头高 1.16–1.23 mm，前胸背板宽 0.94–1.02 mm，后足胫节长 1.25–1.35 mm。"
+    ],
+    "pilosity": [
+     "后唇基具 4 根刚毛，端部 2 根、两侧各 1 根。",
+     "前胸背板前缘 10–14 根刚毛，后缘 3–6 根，表面 25–30 根。",
+     "中、后胸背板后缘具刚毛。",
+     "腹背板与腹板前后缘具刚毛，表面多毛，多数向后。"
+    ],
+    "postmentum": [
+     "后颏与上唇黄色；",
+     "后颏中等延长，两侧凸；"
+    ],
+    "pronotum": [
+     "前胸背板黄白色；",
+     "前胸背板前缘 10–14 根刚毛，后缘 3–6 根，表面 25–30 根。",
+     "前胸背板前缘中部凹入，后缘中部微凸。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "头与触角黄白色；",
+     "触角 14 节，第 2 节长于第 3、4 节；"
+    ],
+    "color": [
+     "头与触角黄白色；"
+    ],
+    "fontanelle": [
+     "头后部与两侧约 7–10 根刚毛，囟点周围 6–15 根短毛。"
+    ],
+    "head": [
+     "头后部与两侧约 7–10 根刚毛，囟点周围 6–15 根短毛。"
+    ],
+    "mandibles": [
+     "左上颚指数 1.1。"
+    ],
+    "pilosity": [
+     "后唇基约 4 根刚毛，前缘 2 根、中部 2 根，并有少量毛。",
+     "前胸背板前缘 2–4 根刚毛，后缘 2–4 根，表面散布短至长毛。",
+     "中、后胸背板后缘具长毛至刚毛。",
+     "腹部毛序同兵蚁。"
+    ],
+    "pronotum": [
+     "前胸背板前缘 2–4 根刚毛，后缘 2–4 根，表面散布短至长毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁鼻突明显伸越上颚端部，头壳两侧明显凸出、中部膨大，可与其他 Ibitermes 种区分。",
+   "体型大于 I. tellustris 而小于 I. curupira。",
+   "I. curupira 兵蚁前胸背板前缘与表面刚毛较少，头侧仅弱凸；",
+   "I. tellustris 兵蚁后唇基不膨大，头部刚毛更多，头侧近平行。"
+  ],
+  "genus": "ibitermes",
+  "latin": "Ibitermes inflatus",
+  "source": {
+   "citation": "Alexandre Vasconcellos 2002. Alexandre Vasconcellos 2002. A new species of Ibitermes (Isoptera, Termitidae) from the Atlantic forest, northeastern Brazil. 10.1590/s0073-47212002000200005. 10.1590/s0073-47212002000200005",
+   "id": "S0475",
+   "locator": "条目（Alexandre Vasconcellos 2002）"
+  },
+  "status": "ok",
+  "zh": "高唇基地球白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ibitermes-inflatus/",
  "rank": "species",
  "subspecies": [],

@@ -27,6 +27,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes sui",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十一至十二节，基节与第三节长度相近，第二节最短；",
+     "触角窝盖片不能遮及头两侧缘。"
+    ],
+    "color": [
+     "头棕褐，额区色更深，上颚黑褐，前胸背板淡黄褐，腹部与足白中带黄。"
+    ],
+    "fontanelle": [
+     "囟孔向头顶突出，形似火山口。"
+    ],
+    "head": [
+     "头壳被毛适中。",
+     "头壳长方形，两侧接近平行，后缘宽圆。",
+     "囟孔向头顶突出，形似火山口。"
+    ],
+    "labrum": [
+     "上唇前半为半圆形，唇端平直，唇缘的毛长而较多。"
+    ],
+    "mandibles": [
+     "上颚军刀状，粗壮，颚端稍弯。",
+     "左上颚内缘中点下方留有一枚小齿的痕迹，右上颚内缘对应处有二枚小齿痕，两颚基部均具大形齿突与凹口。"
+    ],
+    "pilosity": [
+     "头壳被毛适中。"
+    ],
+    "pronotum": [
+     "前胸背板宽度为长度的一点九至二点零倍，前缘宽凹，中央呈U形，中线可见，后缘半圆形，中区的长毛约二十根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes sui",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 245 号条目）"
+  },
+  "status": "ok",
+  "zh": "苏氏杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-sui/",
  "rank": "species",
  "subspecies": [],

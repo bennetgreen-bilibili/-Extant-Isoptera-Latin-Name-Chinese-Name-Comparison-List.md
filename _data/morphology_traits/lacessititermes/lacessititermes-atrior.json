@@ -1,0 +1,97 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 2、3、4 节约等长。"
+   ],
+   "color": [
+    "头暗褐色，后唇基较浅；",
+    "前胸背板褐色，中胸与后胸背板较浅；",
+    "腹板（雄）与背板同色；",
+    "翅带褐色，亚前缘纹褐黄色。"
+   ],
+   "eyes": [
+    "复眼中等大，强烈凸出；",
+    "单眼与复眼的间距等于单眼短径，单眼内缘强烈隆起；"
+   ],
+   "fontanelle": [
+    "囟很窄，呈裂缝状；"
+   ],
+   "head": [
+    "头宽卵形，向前收窄；"
+   ],
+   "legs": [
+    "腿节与胫节均褐色，跗节浅色；"
+   ],
+   "measurements": [
+    "头宽卵形，向前收窄；"
+   ],
+   "pilosity": [
+    "头仅具少数刚毛；",
+    "腹节背板密被毛；"
+   ],
+   "pronotum": [
+    "前胸背板褐色，中胸与后胸背板较浅；",
+    "前胸背板毛较密；",
+    "前胸背板小，向后强烈收窄，前缘不凹入；"
+   ],
+   "wings": [
+    "翅上密生短毛。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3 节长不及第 2 节的两倍，第 4 节略长于第 3 节。"
+   ],
+   "color": [
+    "黑褐色，鼻黑色，头略深于身体其余部分，触角周围稍浅，跗节带黄色。"
+   ],
+   "head": [
+    "头背面观呈圆三角形；"
+   ],
+   "pronotum": [
+    "前胸背板小，前缘不凹入。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节，第 2、3、4 节约等长；"
+   ],
+   "color": [
+    "头褐色，身体背面浅褐色，腹面黄褐色；"
+   ],
+   "fontanelle": [
+    "囟明显，长形；"
+   ],
+   "head": [
+    "头略呈五角形而圆；"
+   ],
+   "legs": [
+    "胫节略浅于腿节，跗节带黄色。"
+   ],
+   "pilosity": [
+    "头具少数短刚毛，腹节背板后缘具一列短刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板短，鞍形，前缘不凹入。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "量度（mm）。",
+  "有翅成虫：连翅体长 15，去翅体长 8—9，前翅长 12，头宽 1.62，前胸背板宽 1.29、长 0.76。",
+  "兵蚁：体长 4.5，头连鼻长 1.80，头长（无鼻）0.87，头宽 1.14，前胸背板宽 0.57。",
+  "工蚁：体长 4—4.5，前胸背板宽 0.65。",
+  "分布：婆罗洲 Bukit Timah、爪哇。"
+ ],
+ "genus": "lacessititermes",
+ "latin": "Lacessititermes atrior",
+ "source": {
+  "citation": "Holmgren, N. F.; 1913. Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskapsakademiens Handlingar 50(2): 1-276.",
+  "id": "S0609",
+  "locator": "p. 204-205"
+ },
+ "status": "ok",
+ "zh": "暗黑怒白蚁"
+}

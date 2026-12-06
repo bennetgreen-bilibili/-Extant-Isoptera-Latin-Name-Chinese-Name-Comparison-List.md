@@ -31,6 +31,75 @@
  },
  "isTypeSpecies": false,
  "latin": "Orthognathotermes aduncus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头褐色，前胸背板与背片淡褐色，腹片黄色，足与翅鳞淡褐色。"
+    ],
+    "eyes": [
+     "复眼大，与头下缘的距离小于单眼的最大直径。",
+     "单眼背面观半圆形；",
+     "侧面观椭圆形，与复眼相接。"
+    ],
+    "fontanelle": [
+     "囟门宽，中等大小。"
+    ],
+    "head": [
+     "头壳被短毛，背面有刚毛。"
+    ],
+    "labrum": [
+     "上唇刚毛排成两列。"
+    ],
+    "pilosity": [
+     "头壳被短毛，背面有刚毛。",
+     "上唇刚毛排成两列。",
+     "前胸背板有刚毛与短毛，主要分布在边缘；",
+     "中胸背板与后胸背板被密集刚毛，集中在中央与后缘。"
+    ],
+    "pronotum": [
+     "前胸背板有刚毛与短毛，主要分布在边缘；"
+    ]
+   },
+   "soldier": {
+    "head": [
+     "背面观头侧平行。",
+     "头壳疏布刚毛，短毛在腹面较密，各表面散布微小毛。"
+    ],
+    "mandibles": [
+     "上颚第一型，近端半部有齿状突。"
+    ],
+    "pilosity": [
+     "头壳疏布刚毛，短毛在腹面较密，各表面散布微小毛。",
+     "后颏有刚毛与短毛。",
+     "前胸背板表面有刚毛与短毛；",
+     "腹部背片与腹片密被短毛，腹片后缘有刚毛。"
+    ],
+    "postmentum": [
+     "后颏有刚毛与短毛。"
+    ],
+    "pronotum": [
+     "前胸背板表面有刚毛与短毛；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫以单眼大、囟门与复眼的组合区别于本属其他种；",
+   "最相似的是 O. wheeleri，区别在上唇刚毛分散、单眼更突出且不与复眼相接。",
+   "兵蚁上颚第一型、背面观头侧平行，体型大于 O. mirim 与 O. pilosus；",
+   "与 O. humilis 的区别是兵蚁较小，与 O. tubesauassu 的区别是侧缘突起较宽、基部不收缩，与 O. wheeleri 的区别是无单眼斑。"
+  ],
+  "genus": "orthognathotermes",
+  "latin": "Orthognathotermes aduncus",
+  "source": {
+   "citation": "Rocha M. M.; Cancello E. M. 2009. Revision of the Neotropical termite genus Orthognathotermes Holmgren (Isoptera: Termitidae: Termitinae). 10.11646/zootaxa.2280.1.1",
+   "id": "S0228",
+   "locator": "p. 5–6（treatment 6213679）"
+  },
+  "status": "ok",
+  "zh": "具钩直颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/orthognathotermes-aduncus/",
  "rank": "species",
  "subspecies": [],

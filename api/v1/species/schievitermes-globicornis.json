@@ -31,6 +31,61 @@
  },
  "isTypeSpecies": true,
  "latin": "Schievitermes globicornis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "antennae": [
+     "触角 13 节，末节超过左颚端部；"
+    ],
+    "head": [
+     "头壳亚方形、角圆，长约宽的 2 倍，具约 100 根刚毛。",
+     "上颚约与头壳等长，较粗，属弹击型；"
+    ],
+    "labrum": [
+     "上唇两侧近平行，前缘波状、中部凸，具少数长刚毛，前角圆。"
+    ],
+    "mandibles": [
+     "上颚约与头壳等长，较粗，属弹击型；"
+    ],
+    "pilosity": [
+     "头壳亚方形、角圆，长约宽的 2 倍，具约 100 根刚毛。",
+     "上唇两侧近平行，前缘波状、中部凸，具少数长刚毛，前角圆。"
+    ]
+   },
+   "worker": {
+    "head": [
+     "头壳白色，具多数刚毛。"
+    ],
+    "mandibles": [
+     "上颚属食木型：左颚 A–M1+2 间距约为 M1+2–M3 间距之半；"
+    ],
+    "pilosity": [
+     "头壳白色，具多数刚毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁在新热带弹击类（snappers）中因无额突（frontal projection）而区别于 Termes、Inquilinitermes、Cavitermes、Palmitermes、Dihoplotermes 与 Cornicapritermes；",
+   "Planicapritermes 头壳扁、上颚强不对称；",
+   "与 Crepititermes 的区别为上颚更粗、具轻微但明显的不对称，且触角第 3 节球状；",
+   "Neocapritermes 各种体型更大（头宽 >1 mm）、触角 15–16 节（本属 13 节），上颚不对称程度总是更强。",
+   "工蚁上颚属食木型，端齿与前缘齿间距短、磨脊发达；",
+   "消化道与 Planicapritermes 相似，但 mixed segment 的 mesenteric 部分端部双叶为本属特征；",
+   "Neocapritermes 亦具二个 mesenteric 叶，但 mixed segment 更短、叶更大且相距更远。",
+   "P3 内角质分化介于 Neocapritermes（长刺与丝状物）与 Planicapritermes（微小刺）之间。"
+  ],
+  "genus": "schievitermes",
+  "latin": "Schievitermes globicornis",
+  "source": {
+   "citation": "Roisin Y. 2022. Schievitermes globicornis, a new genus and species of Termitinae (Blattodea, Termitidae) from French Guiana. ZooKeys 1125: 103–114. doi 10.3897/zookeys.1125.91124",
+   "id": "S0058",
+   "locator": "Schievitermes gen. nov. — Description: Imago / Soldier / Worker; Diagnosis: Soldier / Worker（ZooKeys 1125: 103–114）"
+  },
+  "status": "ok",
+  "zh": "球角不对称白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/schievitermes-globicornis/",
  "rank": "species",
  "subspecies": [],

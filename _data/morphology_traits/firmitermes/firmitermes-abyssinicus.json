@@ -1,0 +1,57 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "mandibles": [
+    "两上颚端齿较 Hoplognathotermes 与 Acutidentitermes 工蚁者更小、更细，且更靠近第一缘齿；",
+    "左上颚端齿与第一缘齿的夹角较锐；",
+    "左上颚第三缘齿与磨板之间的凹脊下有 2 个小突起，其间的缘凹入（Acutidentitermes 在基磨板下只有 1 个突起）；",
+    "右上颚第一缘齿在与端齿相接的角附近有退化的副齿痕迹；",
+    "右上颚基板上缘的凹入弱于 Acutidentitermes。"
+   ]
+  },
+  "soldier": {
+   "fontanelle": [
+    "囟小而不显。"
+   ],
+   "head": [
+    "头形与 Hoplognathotermes 无属级差别，前部较平，无显著脊或瘤突；"
+   ],
+   "labrum": [
+    "上唇比例上宽如 H. subterraneus，但边缘较圆，无后者或 A. osborni 的侧角与尖突。"
+   ],
+   "legs": [
+    "前足基节无突起，纵脊相当圆钝，不如 H. subterraneus 锐而长；"
+   ],
+   "mandibles": [
+    "上颚基部比例短粗，外缘相当强凸，端部与基部分界处无 Hoplognathotermes 或 Acutidentitermes 那样的角状缺刻；",
+    "模式标本齿基已断，齿形不可知，但右上颚端缘与齿之间的小缺刻示其夹角近于 H. subterraneus 而不同于 A. osborni 较锐的角；"
+   ],
+   "pilosity": [
+    "头面、头顶、两侧及后颏散布多数短毛与刚毛，而 Hoplognathotermes subterraneus 与 Acutidentitermes osborni 头面刚毛极少、后颏近于无毛。",
+    "前足基节端部平凸段的剖面可见 3–4 根刚毛，基部锐凸段的剖面有少量刚毛与短毛，纵脊圆钝，转动基节时可见若干极短毛。"
+   ],
+   "postmentum": [
+    "头面、头顶、两侧及后颏散布多数短毛与刚毛，而 Hoplognathotermes subterraneus 与 Acutidentitermes osborni 头面刚毛极少、后颏近于无毛。",
+    "后颏中部缢缩、两侧相当凹（略深于 Hoplognathotermes），全长具一系列不明显的横皱；",
+    "而 H. subterraneus 仅后部有横皱，A. osborni 后颏呈球状且无横皱。"
+   ],
+   "pronotum": [
+    "前胸背板较 H. subterraneus 小而窄，前叶同样大，前缘中凹同样小而浅；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁与 Hoplognathotermes 近缘，头形无属级差别，但头面、后颏及前足基节的毛被远较丰富，后颏全长具横皱，上唇宽而圆、无侧角与尖突，上颚基部短粗；",
+  "有翅成虫仅凭暂定归属的“Eutermes” tripolitanus 描述，其左上颚第三缘齿的比例远大于任何已知的原始白蚁亚科或弓白蚁亚科属。"
+ ],
+ "genus": "firmitermes",
+ "latin": "Firmitermes abyssinicus",
+ "source": {
+  "citation": "Emerson A. E. 1959. The African termite genera Firmitermes, Hoplognathotermes, Acutidentitermes, Duplidentitermes, and Heimitermes (Termitidae, Termitinae). American Museum Novitates 1947: 1–43.",
+  "id": "S0034",
+  "locator": "pp. 4–6（Imago、Soldier 两节；p. 4 起为 Imago，p. 4 末至 p. 6 为 Soldier）"
+ },
+ "status": "ok",
+ "zh": "阿比西尼亚坚白蚁"
+}

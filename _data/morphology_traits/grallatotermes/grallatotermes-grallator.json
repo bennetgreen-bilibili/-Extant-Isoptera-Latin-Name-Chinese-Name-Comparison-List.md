@@ -1,0 +1,56 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "头自背面观梨形，具短毛，长（至喙基）略大于最大宽，触角基后方具浅缢。",
+    "触角 13 节，第 3 节长于第 2 节。"
+   ],
+   "color": [
+    "头壳与触角略带暗红褐，胸部背板褐色，腹部背板淡褐、边缘较深。"
+   ],
+   "legs": [
+    "足相对体长而言很长，后足股节伸达腹部末端之外，胫节距 2:2:2。"
+   ],
+   "mandibles": [
+    "上颚退化，各具一片短的 blade 残迹（「points」与「lateral spinous process」），左上颚 blade 残迹端部具一明显齿，右上颚无齿。"
+   ],
+   "pronotum": [
+    "前胸背板鞍状。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "color": [
+    "头褐色，触角、上唇与前胸背板较头淡，后唇基与额同色。"
+   ],
+   "fontanelle": [
+    "头近卵形，宽几与长等，颅缝显著，囟板近卵形、几位于中央。"
+   ],
+   "head": [
+    "头褐色，触角、上唇与前胸背板较头淡，后唇基与额同色。",
+    "头近卵形，宽几与长等，颅缝显著，囟板近卵形、几位于中央。"
+   ],
+   "mandibles": [
+    "左上颚具 1 端齿与 2 缘齿，端齿明显短于第 1 缘齿（相距 0.02 mm），左颚指数 0.25，端齿与第 1 缘齿间角约 45°；",
+    "右上颚亦具 1 端齿与 2 缘齿；",
+    "磨区大，几与上颚其余部分等长（指数 0.95），表面凸、锯齿状。"
+   ],
+   "measurements": [
+    "左上颚具 1 端齿与 2 缘齿，端齿明显短于第 1 缘齿（相距 0.02 mm），左颚指数 0.25，端齿与第 1 缘齿间角约 45°；"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "grallatotermes",
+ "latin": "Grallatotermes grallator",
+ "source": {
+  "citation": "Journal of the Bombay Natural History Society 63(1), 1966（journalofbombay631966bomb）",
+  "id": "S0744",
+  "locator": "pp. 170–171（Description：Soldier / Worker）"
+ },
+ "status": "ok",
+ "zh": "高跷高跷白蚁"
+}

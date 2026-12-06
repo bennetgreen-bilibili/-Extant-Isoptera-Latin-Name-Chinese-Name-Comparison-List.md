@@ -1,0 +1,64 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 1 节很粗，第 3 节短于并窄于第 2 节，第 4 节与第 2 节等长；"
+   ],
+   "color": [
+    "头黄色，上颚褐色，腹部白色。"
+   ],
+   "head": [
+    "头略呈长方形而延长，四角圆，背面略拱，前方平截；"
+   ],
+   "labrum": [
+    "上唇短而宽，舌状；"
+   ],
+   "mandibles": [
+    "上颚细长，军刀状，端部强烈内弯成刺状，咀嚼缘具细锯齿；"
+   ],
+   "pilosity": [
+    "头部刚毛极稀疏，腹节背板仅被显微细毛。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前缘与后缘均圆。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节，第 3 节极小，长为第 2 节之半，第 4 节长于第 3 节；"
+   ],
+   "color": [
+    "头淡黄色，腹部白色。"
+   ],
+   "head": [
+    "头宽卵形，略长于宽；"
+   ],
+   "measurements": [
+    "头宽卵形，略长于宽；"
+   ],
+   "pilosity": [
+    "头部被中等刚毛，腹节背板密生细毛。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前缘中央微凹。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "量度（mm）。",
+  "兵蚁：体长 5.50，头连上颚长 2.56—2.66，头长（无上颚）1.66—1.72，前胸背板长 0.66。",
+  "工蚁：头宽 0.94，前胸背板宽 0.58。",
+  "有翅成虫未描述。",
+  "模式产地菲律宾吕宋岛洛斯巴尼奥斯（Los-Banos），Baker 教授采集。"
+ ],
+ "genus": "microcerotermes",
+ "latin": "Microcerotermes losbanosensis",
+ "source": {
+  "citation": "Oshima, M.; 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8: 553-585.",
+  "id": "S0570",
+  "locator": "p. 583-584"
+ },
+ "status": "ok",
+ "zh": "洛斯巴尼奥斯锯白蚁"
+}

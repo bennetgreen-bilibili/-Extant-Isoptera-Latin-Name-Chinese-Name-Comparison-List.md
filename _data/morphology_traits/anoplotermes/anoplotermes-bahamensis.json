@@ -1,0 +1,61 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角恒 15 节，第 3 节通常远短于相邻节；"
+   ],
+   "eyes": [
+    "头很宽，通常密被毛，复眼小而突出；",
+    "单眼中等大，与复眼的距离不一；"
+   ],
+   "fontanelle": [
+    "囟或很靠后，或位于头中部；"
+   ],
+   "legs": [
+    "胫节 2 端距；"
+   ],
+   "mandibles": [
+    "上颚具 1 枚大端齿，略延长；"
+   ],
+   "pilosity": [
+    "头很宽，通常密被毛，复眼小而突出；",
+    "翅暗色、被毛并具刺，脉序如 Eutermes；"
+   ],
+   "pronotum": [
+    "前胸背板如 Eutermes；"
+   ],
+   "wings": [
+    "翅暗色、被毛并具刺，脉序如 Eutermes；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角恒 14 节，第 3 节多短于相邻节；"
+   ],
+   "color": [
+    "头多色浅，囟不明显。"
+   ],
+   "fontanelle": [
+    "头多色浅，囟不明显。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁完全缺。",
+  "有翅成虫头很宽、通常密被毛，复眼小而突出，囟位于很后或头中部；",
+  "触角恒为 15 节，第 3 节短得多；",
+  "翅暗色、被毛并具刺；",
+  "胫节 2 端距。",
+  "工蚁似 Eutermes 工蚁，后唇基强隆起，触角恒为 14 节，头多色浅、囟不明显。"
+ ],
+ "genus": "anoplotermes",
+ "latin": "Anoplotermes bahamensis",
+ "source": {
+  "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
+  "id": "S0033",
+  "locator": "pp. 73–74（Gattung Anoplotermes；Imago、Soldat、Arbeiter）"
+ },
+ "status": "ok",
+ "zh": "巴哈马解甲白蚁"
+}

@@ -27,6 +27,67 @@
  },
  "isTypeSpecies": false,
  "latin": "Heterotermes convexinotatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角淡黄褐，17 节，被短毛，各节大小形状有变化；"
+    ],
+    "color": [
+     "被颇密的淡黄色长刚毛与短毛。",
+     "触角淡黄褐，17 节，被短毛，各节大小形状有变化；",
+     "复眼黑色，非圆形，不很突出隆起；",
+     "上唇淡黄，长大于宽，近中部最宽，略呈舌形，前方宽圆，端部被长毛。",
+     "后唇基淡黄，突出鼓起如 tenuis，宽逾长的 3 倍；"
+    ],
+    "eyes": [
+     "头黄褐，复眼之间较深，后部较淡，不如 L. tenuis Hagen 深；",
+     "近椭圆形，最宽处在复眼，较 tenuis 窄，后部圆；",
+     "囟不如 tenuis 大，为复眼后一条线上的淡色、微隆的圆点。",
+     "复眼黑色，非圆形，不很突出隆起；",
+     "单眼有或无；",
+     "存在时为长形，与复眼的距离约等于其短径。"
+    ],
+    "fontanelle": [
+     "囟不如 tenuis 大，为复眼后一条线上的淡色、微隆的圆点。"
+    ],
+    "head": [
+     "头黄褐，复眼之间较深，后部较淡，不如 L. tenuis Hagen 深；",
+     "与头侧缘的距离小于其长径。",
+     "前胸背板颜色与头同，近心形，宽大于长，但不如头宽，后缘不凹，前缘中部凹入；"
+    ],
+    "labrum": [
+     "上唇淡黄，长大于宽，近中部最宽，略呈舌形，前方宽圆，端部被长毛。"
+    ],
+    "pilosity": [
+     "表面与边缘具长刚毛和短毛。"
+    ],
+    "pronotum": [
+     "前胸背板颜色与头同，近心形，宽大于长，但不如头宽，后缘不凹，前缘中部凹入；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "新种（原文作 Leucotermes convexinotatus，后归 Heterotermes）。",
+   "模式产地巴拿马科隆。",
+   "有翅成虫体色较 L. tenuis 淡；",
+   "头近椭圆形，最宽处位于复眼、较 tenuis 窄；",
+   "囟不如 tenuis 大，为复眼后一线上的淡色、微隆的圆点；",
+   "触角 17 节；",
+   "后唇基显著凸起，宽逾长的 3 倍，后缘明显凸、与头缘之间凹入较 tenuis 深；",
+   "前胸背板近心形，前缘中部凹入，后缘不凹。"
+  ],
+  "genus": "heterotermes",
+  "latin": "Heterotermes convexinotatus",
+  "source": {
+   "citation": "Snyder, T. E. 1924. Descriptions of new species and hitherto unknown castes of termites from America and Hawaii. Proceedings of the United States National Museum 64 (art. 6).",
+   "id": "S0560",
+   "locator": "p. 16 (LEUCOTERMES CONVEXINOTATUS, new species, winged adult)"
+  },
+  "status": "ok",
+  "zh": "凸背异白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/heterotermes-convexinotatus/",
  "rank": "species",
  "subspecies": [],

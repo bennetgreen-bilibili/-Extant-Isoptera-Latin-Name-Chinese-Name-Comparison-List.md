@@ -1,0 +1,63 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节：第 3 节长于第 2 节；"
+   ],
+   "color": [
+    "与 Eutermes major 很相似，但体色略深。"
+   ],
+   "measurements": [
+    "体长 2.9—4 mm；",
+    "头长 1.68—1.76 mm；",
+    "头宽 1.1—1.22 mm（量 5 头）。"
+   ],
+   "pilosity": [
+    "腹部背板被细而相当密的毛，前后各有一横列刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板前缘不凹。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "囟孔、横缝、横带中部与前部、触角周围、触角、唇基、上唇与上颚基部锈黄；",
+    "触角 14 或 15 节（14 节：第 2 节等于第 3 节；"
+   ],
+   "color": [
+    "头红褐（栗褐），相当光亮；",
+    "其余体红黄色；"
+   ],
+   "fontanelle": [
+    "囟孔长三角形；"
+   ],
+   "head": [
+    "头前部被细毛；"
+   ],
+   "measurements": [
+    "工蚁体长 5 mm、头长 1.64 mm。"
+   ],
+   "pilosity": [
+    "头前部被细毛；",
+    "背板后缘有或无刚毛列，腹板总有后缘刚毛列。"
+   ],
+   "pronotum": [
+    "前胸背板前缘（很）明显凹入。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "模式产地玻利维亚 Tatarenda（Nordenskiöld 采）。",
+  "原文图 32 为兵蚁头部的背面与侧面。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes tatarendae",
+ "source": {
+  "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Zoologischen Museum in Berlin 5(1): 1—324.",
+  "id": "S0607",
+  "locator": "pp. 250—251, Fig. 32"
+ },
+ "status": "ok",
+ "zh": "塔塔恩达象白蚁"
+}

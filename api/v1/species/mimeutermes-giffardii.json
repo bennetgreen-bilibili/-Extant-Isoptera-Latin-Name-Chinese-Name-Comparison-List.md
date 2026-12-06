@@ -31,6 +31,106 @@
  },
  "isTypeSpecies": true,
  "latin": "Mimeutermes giffardii",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 3 节比第 2 节长约 1/3，并显出一条不明显、不完整的分界；",
+     "另一标本一侧触角 14 节、另一侧 15 节，第 3 节较狭且比第 2 节短，第 4 节比第 3 节长约两倍，比第 5 节稍长；",
+     "采自 Aburi 的标本触角 15 节，第 3 节比第 2、第 4 节都短。",
+     "触角长 1.5 mm；"
+    ],
+    "color": [
+     "有翅成虫（♀）：头黑色至栗色，胸栗色，腹部背面淡栗，腹面粉栗，中央淡赭黄；"
+    ],
+    "head": [
+     "头背面有多数短毛、密集成簇的刻点，并有若干相当长的毛。"
+    ],
+    "legs": [
+     "后足胫节长 0.85 mm。"
+    ],
+    "measurements": [
+     "量度：体长 5 mm；",
+     "头长 0.78 mm；",
+     "头宽 0.71 mm；",
+     "眼纵径 0.52 mm；",
+     "触角长 1.5 mm；"
+    ],
+    "wings": [
+     "翅在本模式标本中缺失。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 12 节，第 3 节比第 2 节稍短，第 4 节与第 2 节近等长、比第 5 节仅略短。",
+     "触角长 1.20 mm；"
+    ],
+    "color": [
+     "兵蚁：体草黄，头赭褐至铁锈色、或砖褐至铁锈色，鼻砖红至栗红，腹部因肠内容物而呈灰色。"
+    ],
+    "legs": [
+     "前足胫节下方具较短毛，外刺不明显或无；",
+     "中足胫节外侧有 2 根或少数刺（或刺状毛）；",
+     "后足胫节端部有相当多短而粗壮的刺状毛及 2—4 根外侧刺。",
+     "后足胫节长 0.54 mm。"
+    ],
+    "measurements": [
+     "量度：体长 3.5 mm；",
+     "头长 1.33 mm；",
+     "头宽 0.75 mm；",
+     "鼻长 0.78 mm；",
+     "触角长 1.20 mm；"
+    ],
+    "pronotum": [
+     "前胸背板前叶前缘中央略凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节，第 2 节比第 3 节狭而长两倍，第 4 节比第 3 节长约 1.3 倍，第 5 节与第 4 节近等长。",
+     "触角长 1.10 mm；"
+    ],
+    "color": [
+     "工蚁：体草黄，头乳白，腹部因肠内容物而呈灰色。"
+    ],
+    "head": [
+     "头背有极短毛、较短毛与短毛；"
+    ],
+    "legs": [
+     "后足胫节长 0.55 mm。"
+    ],
+    "measurements": [
+     "量度：体长 3.5 mm；",
+     "头长 0.65 mm；",
+     "头宽 0.72 mm；",
+     "触角长 1.10 mm；"
+    ],
+    "pronotum": [
+     "前胸背板前叶前缘中央微凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫头黑色至栗色，胸栗色，腹部背面淡栗、腹面粉栗至淡赭，中央部分淡赭黄；",
+   "触角 14 节，第 3 节比第 2 节长约 1/3 且有一条不明显、不完整的分界。",
+   "兵蚁头为蛇纹色，鼻砖红至栗红，触角 12 节，第 3 节比第 2 节略短——12 节触角是它与同属 M. sorex 等种区分的重要特征。",
+   "产地与习性：法属几内亚 Camayenne（模式产地）、黄金海岸 Aburi；",
+   "Aburi 标本体型稍大，兵蚁头砖红、鼻栗红。",
+   "巢见于深约 10 cm 的腐殖土中，由小巢室与相互连通的坑道组成；",
+   "在 Conakry 一例中，其巢与 Procubitermes acutifrons、Pericapritermes urgens var. confinis 的巢混杂。",
+   "兵蚁数量多，约每 20—30 头工蚁有 1 头。"
+  ],
+  "genus": "mimeutermes",
+  "latin": "Mimeutermes giffardii",
+  "source": {
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell’Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della Reale Scuola Superiore d’Agricoltura in Portici 9: 1–146.",
+   "id": "S0534",
+   "locator": "p. 48"
+  },
+  "status": "ok",
+  "zh": "吉法德仿白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/mimeutermes-giffardii/",
  "rank": "species",
  "subspecies": [],

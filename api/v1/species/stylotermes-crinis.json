@@ -27,6 +27,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes crinis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十三节，第二节最短小，第三节粗长。",
+     "触角窝盖呈半月形并略上翘。"
+    ],
+    "color": [
+     "兵蚁头部赤黄色，前端略深，上颚近黑色，前胸背板淡黄褐而前缘略深。"
+    ],
+    "fontanelle": [
+     "囟细小，呈凹入的点状，侧观囟区平或微隆。"
+    ],
+    "head": [
+     "头壳作长方形，两侧缘似宽波状，后缘几乎平直，后侧角宽圆，头中点之后略收狭。"
+    ],
+    "labrum": [
+     "上唇半圆形，前缘弧形外凸。"
+    ],
+    "legs": [
+     "腿节粗大，胫节细长。"
+    ],
+    "mandibles": [
+     "上颚作军刀形，端部内弯，外缘基部略呈波状，内缘中点后方有一枚钝圆小齿。"
+    ],
+    "pilosity": [
+     "头中部与前部多长刚毛；"
+    ],
+    "postmentum": [
+     "后颏细长，最宽处在近前端五分之一，颏前两侧波形凹入，侧观略弓出于头下缘。"
+    ],
+    "pronotum": [
+     "前胸背板扁平而作肾形，前缘宽V形，前侧角圆，后缘微后凸，中央略有缺刻，中纵线极不明显，面上还有长毛与短茸毛。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes crinis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 225 号条目）"
+  },
+  "status": "ok",
+  "zh": "多毛杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-crinis/",
  "rank": "species",
  "subspecies": [],

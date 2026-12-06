@@ -1,0 +1,45 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "颊角退化为触角窝前方的小突起。",
+    "触角念珠状，10 至 12 节，节式 2>3=4=5<6。"
+   ],
+   "color": [
+    "头背面观额缘与前角极深，前头顶的四分之三几为黑栗色，向栗褐色过渡，后部转为铁锈橙至淡黄色；",
+    "侧面观前背区几乎黑色，向下陡变为栗褐色，至眼斑与后头孔下方转为淡黄色。",
+    "上颚栗褐色。",
+    "前胸背板前缘栗褐色，后缘淡黄色。",
+    "前唇基白色；"
+   ],
+   "head": [
+    "头背面观前端骤然截断；",
+    "头顶具宽阔的条纹与数条粗壮的波状起伏；",
+    "前胸背板前缘略切入，略窄于头壳。"
+   ],
+   "labrum": [
+    "上唇短，透明，舌形。"
+   ],
+   "legs": [
+    "各胫节端部具三枚距，节式 3:3:3。"
+   ],
+   "mandibles": [
+    "上颚短，呈驼峰状，略向前弯，右上颚端位于左上颚端之下，前面观时两端均位于上唇之下。"
+   ],
+   "pronotum": [
+    "前胸背板前缘略切入，略窄于头壳。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "cryptotermes",
+ "latin": "Cryptotermes colombianus",
+ "source": {
+  "citation": "Robin Casalla; Rudolf H. Scheffrahn; Judith Korb 2016. Cryptotermes colombianus a new drywood termite and distribution record of Cryptotermes in Colombia. 10.3897/zookeys.596.9080",
+  "id": "S0251",
+  "locator": "条目（10.3897-zookeys.596.9080）"
+ },
+ "status": "ok",
+ "zh": "哥伦比亚堆砂白蚁"
+}

@@ -1,0 +1,27 @@
+{
+ "basis": "species",
+ "castes": {},
+ "diagnosis": [
+  "有翅成虫（蚁后）：深栗褐色；",
+  "后唇基淡黄褐色，触角乳黄；",
+  "前部腹板中部较浅。",
+  "头几无毛，腹背板被细毛。",
+  "头宽卵形，向前略收窄；",
+  "复眼较小、略突出；",
+  "单眼中等大，与复眼相距略超过其直径；",
+  "囟明显、点状，位于头中部之前，囟前有一浅色点；",
+  "横带两侧各有一条横向浅线与一个明显的触角斑；",
+  "头中部与前部相当强烈地下凹。",
+  "后唇基长约当其宽之半，相当强烈地隆起，后缘强凸、前缘平直；",
+  "上颚第 1 齿远长于第 2 齿；"
+ ],
+ "genus": "cubitermes",
+ "latin": "Cubitermes zuluensis",
+ "source": {
+  "citation": "Holmgren, N.; 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321-366. https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366",
+  "id": "S0566",
+  "locator": "p. 354—355"
+ },
+ "status": "no_source",
+ "zh": "祖鲁方白蚁"
+}

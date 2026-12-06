@@ -31,6 +31,39 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes garoensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "兵蚁头部棕黄，象鼻暗棕，触角淡棕，上颚带黄褐而尖端棕黑；"
+    ],
+    "color": [
+     "胸、腹部背面棕色，足淡棕黄。"
+    ],
+    "head": [
+     "兵蚁头部棕黄，象鼻暗棕，触角淡棕，上颚带黄褐而尖端棕黑；",
+     "头背面至少具毛三对，胸部有数根短毛，腹部兼具长短毛，鼻端亦生短毛。",
+     "头后部稍狭，前缘平直，后缘中央微微弓起。"
+    ],
+    "legs": [
+     "胫节距二比二比二，跗节四节。"
+    ],
+    "pronotum": [
+     "前胸背板比头为窄，形如马鞍，其前缘仅在中部略有凹陷，后缘近乎平直。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes garoensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 417 号条目）"
+  },
+  "status": "ok",
+  "zh": "山地象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-garoensis/",
  "rank": "species",
  "subspecies": [],

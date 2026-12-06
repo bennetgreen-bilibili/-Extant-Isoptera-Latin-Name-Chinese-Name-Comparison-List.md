@@ -1,0 +1,60 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 2 节长于第 3 节，第 3 节长于第 4 节，第 4 节以后近等长。"
+   ],
+   "color": [
+    "上唇小，白色，具微小、张开、尖锐的叶。",
+    "腹部长卵形，因肠内容物而着色。"
+   ],
+   "labrum": [
+    "上唇小，白色，具微小、张开、尖锐的叶。"
+   ],
+   "legs": [
+    "后足几达腹部末端。"
+   ],
+   "mandibles": [
+    "上颚长 1.8 mm，刚毛状，基部略向上，随后略向下弯。"
+   ],
+   "measurements": [
+    "体长 6 mm。",
+    "头长 1.8 mm、宽 1.3 mm，橙黄色；"
+   ],
+   "pilosity": [
+    "上颚长 1.8 mm，刚毛状，基部略向上，随后略向下弯。"
+   ],
+   "postmentum": [
+    "后颏基部窄，向端部几加宽至两倍。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "color": [
+    "头淡黄白色。"
+   ],
+   "measurements": [
+    "体长 4 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "产地：婆罗洲（Sarawak）。",
+  "模式号 231。"
+ ],
+ "genus": "termes",
+ "latin": "Termes laticornis",
+ "source": {
+  "citation": "Haviland G. D. 1898. Observations on termites; with descriptions of new species. Journal of the Linnean Society of London, Zoology 26: 358–442.",
+  "id": "S0546",
+  "locator": "p. 418"
+ },
+ "status": "ok",
+ "zh": "宽角白蚁"
+}

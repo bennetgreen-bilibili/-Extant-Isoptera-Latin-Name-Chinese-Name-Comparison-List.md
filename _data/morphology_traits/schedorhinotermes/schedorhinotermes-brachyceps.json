@@ -1,0 +1,51 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 16 节，第 3 节稍长于第 2 节，第 4 节较短。",
+    "触角 15 节，第 2 节长于第 3 节；"
+   ],
+   "color": [
+    "大兵蚁：头黄至黄褐，无毛，几与基宽等长或稍宽于长。"
+   ],
+   "fontanelle": [
+    "囟点显著，圆形，具向前延伸至下唇先端的囟沟。"
+   ],
+   "head": [
+    "大兵蚁：头黄至黄褐，无毛，几与基宽等长或稍宽于长。",
+    "前胸背板窄于头宽，前缘外凸，后缘中部具凹缺。",
+    "小兵蚁：头黄，上颚色深；"
+   ],
+   "labrum": [
+    "上唇基部宽，先端收窄并呈二叶状，具微毛，缘下有几根直立毛。"
+   ],
+   "mandibles": [
+    "上颚短而粗壮，左上颚具 2 枚钝齿，右上颚具 1 枚略尖的齿。",
+    "小兵蚁：头黄，上颚色深；",
+    "上颚细长，先端齿尖。"
+   ],
+   "pronotum": [
+    "前胸背板窄于头宽，前缘外凸，后缘中部具凹缺。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "量度（据 Kemner 1931；",
+  "大兵蚁／小兵蚁）：体长 4.80—5.00／3.50—3.65 mm；",
+  "头长连上颚 2.10—2.12／1.31—1.34 mm；",
+  "头长不连上颚 1.31—1.34／0.77—0.81 mm；",
+  "头宽 1.34—1.38／0.70 mm；",
+  "前胸背板宽 0.74／0.48 mm；",
+  "前胸背板长 0.42／0.38 mm。"
+ ],
+ "genus": "schedorhinotermes",
+ "latin": "Schedorhinotermes brachyceps",
+ "source": {
+  "citation": "Maiti, Memoirs of the Zoological Survey of India: A taxonomic monograph on the world species of Termites",
+  "id": "S0720",
+  "locator": "条目"
+ },
+ "status": "ok",
+ "zh": "短头长鼻白蚁"
+}

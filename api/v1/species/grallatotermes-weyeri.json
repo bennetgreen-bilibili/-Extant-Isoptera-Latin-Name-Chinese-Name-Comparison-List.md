@@ -31,6 +31,58 @@
  },
  "isTypeSpecies": false,
  "latin": "Grallatotermes weyeri",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "color": [
+     "囟淡色，略呈 T 形。"
+    ],
+    "fontanelle": [
+     "囟淡色，略呈 T 形。"
+    ],
+    "mandibles": [
+     "左上颚端齿略短于第 1 缘齿，二者间距约为第 1–3 缘齿间距的四分之一（左颚指数约 25）；",
+     "右上颚端齿与第 1 缘齿近等长，第 1 缘齿的后切缘短于第 2 缘齿者且不覆盖第 2 缘齿前缘（表面的重叠埋于平滑发亮的愈合面内）；"
+    ],
+    "pilosity": [
+     "头部毛被稀疏、细而均匀，仅少数较显著的刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板几无隆起的前缘。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头壳在触角后方微缢缩；"
+    ],
+    "head": [
+     "头壳在触角后方微缢缩；",
+     "刚毛仅鼻端 4 根，以及后唇基与头顶两侧成对排列者。"
+    ],
+    "mandibles": [
+     "退化上颚具尖。"
+    ],
+    "pilosity": [
+     "刚毛仅鼻端 4 根，以及后唇基与头顶两侧成对排列者。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "Sands 视其有翅成虫上颚为非洲种类的唯一组合：左上颚切缘在第一与第三缘齿之间具深缺刻，右上颚臼板具 13–14 条脊且表面轮廓无明显不规则。",
+   "缺刻一项与 Fulleritermes、Leptomyxotermes 共有，但本属臼板脊数最多（Fulleritermes 7–9 条并在臼板前缘近基部有凹缺，Leptomyxotermes 6–7 条且复眼、单眼极大）。",
+   "兵蚁单型，鼻粗但仅弱锥形、端部急剧收尖，头在触角后方微缢缩，刚毛仅限鼻端 4 根与后唇基、头顶的成对毛。"
+  ],
+  "genus": "grallatotermes",
+  "latin": "Grallatotermes weyeri",
+  "source": {
+   "citation": "Sands W.A. 1965. A revision of the termite subfamily Nasutitermitinae (Isoptera, Termitidae) from the Ethiopian Region. Bulletin of the British Museum (Natural History), Entomology, Supplement 4: 1–172. https://doi.org/10.5962/p.193228",
+   "id": "S0047",
+   "locator": "p. 55（Genus Grallatotermes Holmgren：Imago / Soldier；Remarks）"
+  },
+  "status": "ok",
+  "zh": "韦耶高跷白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/grallatotermes-weyeri/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,43 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头长1.50 / 1.36—1.40 / 1.50—1.64；",
+    "头宽1.35 / 1.18—1.30 / 1.32—1.54；"
+   ],
+   "legs": [
+    "后足胫节长1.32 / 1.09—1.28 / 1.28—1.36。"
+   ],
+   "mandibles": [
+    "正模 / 3只 / 11只）：头连上颚长2.50 / 2.23—2.36 / 2.50—2.73；",
+    "左上颚长1.04 / 0.95—1.04 / 1.00—1.14；"
+   ],
+   "measurements": [
+    "量度（mm；",
+    "头长1.50 / 1.36—1.40 / 1.50—1.64；",
+    "头宽1.35 / 1.18—1.30 / 1.32—1.54；"
+   ],
+   "pronotum": [
+    "前胸背板显著鞍形；",
+    "前胸背板宽1.09 / 0.91—1.00 / （11只系列该值 OCR 不可读）；",
+    "前胸背板长0.59 / 0.54 / 0.59—0.68；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫在有亚前缘分支的类群中最近于 O. latericius (Hav.)，区别为单眼距复眼近得多，复眼外缘至头壳边缘的距离小于单眼短径；",
+  "前胸背板T形斑不明显，前翅较长。",
+  "兵蚁与 O. latericius 及 O. vulgaris (Hav.) 的区别为上颚较细，右上颚无明显的齿，左上颚之内齿位于内缘中部。",
+  "O. interveniens Sjöst. 的兵蚁相似，但其有翅成虫描述者体形小得多（前翅18 mm），单眼距复眼的距离大于单眼长径。"
+ ],
+ "genus": "odontotermes",
+ "latin": "Odontotermes lacustris",
+ "source": {
+  "citation": "Harris W. V. 1960.（题名未见，页眉作「W. V. Harris on East African Termites」）Proceedings of the Royal Entomological Society of London (B) 29(1-2): 20. [来源标识 systematic-entomology_1960-03-04_29_part-1-2]",
+  "id": "S0758",
+  "locator": "Odontotermes lacustris sp. n.（Fig. 2 说明与量度表，p. 20）"
+ },
+ "status": "ok",
+ "zh": "湖泊土白蚁"
+}

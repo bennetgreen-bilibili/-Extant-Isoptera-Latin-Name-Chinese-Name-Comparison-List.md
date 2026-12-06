@@ -31,6 +31,68 @@
  },
  "isTypeSpecies": false,
  "latin": "Synhamitermes labioangulatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节；"
+    ],
+    "color": [
+     "头深黄至浅褐，体黄白。"
+    ],
+    "head": [
+     "头深黄至浅褐，体黄白。"
+    ],
+    "labrum": [
+     "上唇五边形，基部很宽，具少量长毛。"
+    ],
+    "mandibles": [
+     "上颚粗壮，端部强内弯，每颚中部具一大而尖锐、略上指的齿。"
+    ],
+    "measurements": [
+     "体长 4.15—4.25 mm。",
+     "头近方形，略长于宽（长 1.0—1.06 mm，宽 0.88—0.91 mm），触角基部处最宽。",
+     "前胸背板鞍形，长 0.32—0.34 mm、宽 0.50—0.64 mm，具浅中缺；"
+    ],
+    "postmentum": [
+     "后颏膨大、无毛。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节；"
+    ],
+    "eyes": [
+     "眼与单眼缺。"
+    ],
+    "mandibles": [
+     "头与前胸背板黄白，上颚内缘深褐。",
+     "上颚近方形，左上颚具端齿与 2 枚缘齿，右上颚具端齿与 2 枚缘齿。"
+    ],
+    "measurements": [
+     "体长 3.25—3.37 mm。",
+     "头近方形，宽大于长，至上颚侧基的头长 0.75—0.81 mm、宽 0.81—0.86 mm。",
+     "上唇短，长 0.22—0.25 mm、宽 0.20—0.22 mm，外缘具少量小毛。",
+     "宽 0.50—0.55 mm、长 0.25—0.28 mm。"
+    ],
+    "pronotum": [
+     "头与前胸背板黄白，上颚内缘深褐。",
+     "前胸背板鞍形；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "synhamitermes",
+  "latin": "Synhamitermes labioangulatus",
+  "source": {
+   "citation": "Rathore & Tak, State Fauna Series 8: Fauna of Gujarat — Insecta: Isoptera (Termites), Zoological Survey of India（archive.org dli.zoological.sfs.043）",
+   "id": "S0739",
+   "locator": "第 15 种 Synhamitermes labioangulatus（p. 56）"
+  },
+  "status": "ok",
+  "zh": "角唇同钩白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/synhamitermes-labioangulatus/",
  "rank": "species",
  "subspecies": [],

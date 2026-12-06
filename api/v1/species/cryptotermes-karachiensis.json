@@ -27,6 +27,89 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes karachiensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角第 2、3 节近等长，第 4 节短于第 2 节。"
+    ],
+    "color": [
+     "头与前胸背板淡红褐；"
+    ],
+    "eyes": [
+     "复眼微突，长卵形（最大直径 0.33—0.36 mm）。",
+     "单眼卵形（长 0.13—0.15 mm，宽 0.09—0.11 mm），几与复眼相接。"
+    ],
+    "head": [
+     "头壳近长方形，两侧近平行；"
+    ],
+    "labrum": [
+     "上唇宽大于长，两侧向后收，前侧角圆而凸，前缘弱凸。"
+    ],
+    "legs": [
+     "胫节距 3:3:3；",
+     "跗节 4 节。"
+    ],
+    "measurements": [
+     "头长（至上颚基部）0.95—0.97 mm，头宽 1.00—1.01 mm；",
+     "复眼微突，长卵形（最大直径 0.33—0.36 mm）。",
+     "单眼卵形（长 0.13—0.15 mm，宽 0.09—0.11 mm），几与复眼相接。",
+     "前胸背板近长方形（长 0.59 mm，宽 0.98—1.01 mm），几与头等宽；"
+    ],
+    "pilosity": [
+     "头疏被毛，前胸背板边缘及体上具少数刚毛与短毛。"
+    ],
+    "pronotum": [
+     "头与前胸背板淡红褐；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 10—13 节，第 3 节最短。"
+    ],
+    "color": [
+     "头深褐，向前渐深，至额脊附近几呈黑色；",
+     "上唇黄褐，上颚深红褐；",
+     "前胸背板黄褐，前部稍深；",
+     "腹背板淡褐。"
+    ],
+    "head": [
+     "头壳短，近长方形，强烈额突（phragmotic），长几等于宽；",
+     "额脊显著，中央具缺刻，微上翘并覆于头顶之上；",
+     "头顶在额脊之后强凹；"
+    ],
+    "labrum": [
+     "上唇舌形，两侧近平行，收为圆钝先端。"
+    ],
+    "mandibles": [
+     "上颚短，具明显基瘤，齿退化。"
+    ],
+    "measurements": [
+     "头长（至上颚基部）1.19—1.31 mm，头宽 1.26—1.38 mm；",
+     "复眼半透明，长 0.11—0.15 mm，宽 0.04—0.09 mm。",
+     "前胸背板近长方形（长 0.61—0.74 mm，宽 1.23—1.44 mm），稍窄于头；"
+    ],
+    "pilosity": [
+     "前胸背板边缘及体上具刚毛与短毛。"
+    ],
+    "pronotum": [
+     "前胸背板黄褐，前部稍深；",
+     "前胸背板边缘及体上具刚毛与短毛。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes karachiensis",
+  "source": {
+   "citation": "Roonwal & Chhotani 1989, Fauna of India: Isoptera",
+   "id": "S0561",
+   "locator": "条目"
+  },
+  "status": "ok",
+  "zh": "卡拉奇堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-karachiensis/",
  "rank": "species",
  "subspecies": [],

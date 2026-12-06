@@ -31,6 +31,55 @@
  },
  "isTypeSpecies": true,
  "latin": "Noirotitermes noiroti",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，节序 1>2>6>5=4>3。"
+    ],
+    "eyes": [
+     "复眼圆形、中等大小；",
+     "单眼大而明显。"
+    ],
+    "fontanelle": [
+     "头褐，额部具半圆形淡色斑，囟点椭圆、亦淡，蜕裂线淡。"
+    ],
+    "head": [
+     "头褐，额部具半圆形淡色斑，囟点椭圆、亦淡，蜕裂线淡。"
+    ],
+    "mandibles": [
+     "上颚端齿大，左 M3 远短于 M1；"
+    ],
+    "wings": [
+     "翅面微刻纹几乎缺失，仅前部近端具细点。"
+    ]
+   },
+   "soldier": {
+    "head": [
+     "头后部具四个角状的显著突起，两侧凸、前半略收缢；"
+    ],
+    "mandibles": [
+     "上颚穿刺型；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头后部具四个角状显著突起，两侧凸、前半略收缢；",
+   "头囊形状极为独特，头表具特征性微刻纹；",
+   "上颚穿刺型；",
+   "有翅成虫左颚指数 1.5，触角 15 节，节序 1>2>6>5=4>3。"
+  ],
+  "genus": "noirotitermes",
+  "latin": "Noirotitermes noiroti",
+  "source": {
+   "citation": "Constantino R. 2012. Description of the imago of Noirotitermes noiroti Cancello & Myles 2000 (Isoptera: Termitidae: Syntermitinae), with new records. Zootaxa 3174: 65-68. doi 10.11646/zootaxa.3174.1.7",
+   "id": "S0077",
+   "locator": "Imago（p. 66）；Imago（p. 66–67）"
+  },
+  "status": "ok",
+  "zh": "努瓦罗努瓦罗白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/noirotitermes-noiroti/",
  "rank": "species",
  "subspecies": [],

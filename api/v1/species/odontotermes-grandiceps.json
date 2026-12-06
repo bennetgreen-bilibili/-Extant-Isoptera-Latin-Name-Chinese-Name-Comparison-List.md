@@ -31,6 +31,89 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes grandiceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角节较粗，触角较短；"
+    ],
+    "eyes": [
+     "复眼相对较小；",
+     "单眼与复眼前缘的距离约等于单眼的长径。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角脊颇强烈收敛；",
+     "触角 17 节，第 3 节远短于第 2 节、不明显短于第 4 节，第 5 节与第 3 节等长。"
+    ],
+    "color": [
+     "头（黄）褐色、色深，身体麦秆黄至锈黄。"
+    ],
+    "head": [
+     "头宽卵形，后部强圆，向前呈弧形收窄，颇隆起；",
+     "头宽 2.18；"
+    ],
+    "labrum": [
+     "上唇三角形、尖锐，约伸达上颚齿；"
+    ],
+    "mandibles": [
+     "上唇三角形、尖锐，约伸达上颚齿；",
+     "上颚相对短，镰刀状弯曲；",
+     "左上颚的中齿位于颚基部三分之一处；",
+     "右上颚无明显齿，基部不明显，具残齿（很不明显）；",
+     "头连上颚 3.61；",
+     "头不连上颚 2.51；"
+    ],
+    "measurements": [
+     "头宽卵形，后部强圆，向前呈弧形收窄，颇隆起；",
+     "量度（mm）：体长 7.5—8；",
+     "头宽 2.18；"
+    ],
+    "pilosity": [
+     "头仅有数根刚毛；",
+     "腹部背板毛较细而具刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前缘与后缘均凹缺。",
+     "前胸背板宽 1.48。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 17—18 节，第 2 节约与第 3、4 节之和等长，第 3 节略长于第 4 节。"
+    ],
+    "color": [
+     "头红黄色，身体浅麦秆黄；"
+    ],
+    "measurements": [
+     "量度（mm）：大工蚁体长 3.7、头宽 1.56—1.60、前胸背板宽 0.87；",
+     "小工蚁体长 3.5、头宽 1.06、前胸背板宽 0.76。"
+    ],
+    "pilosity": [
+     "毛被同 O. javanicus 或可能稍密。"
+    ],
+    "pronotum": [
+     "前胸背板前缘略凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本种与 O. dives 极近；",
+   "有翅成虫主要区别在体形更大、颜色较深、翅较长，故与 O. javanicus 的有翅成虫易于区分。",
+   "兵蚁与工蚁很像 O. javanicus，但平均更大、色更深。"
+  ],
+  "genus": "odontotermes",
+  "latin": "Odontotermes grandiceps",
+  "source": {
+   "citation": "Holmgren N., Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region（Kungl. Svenska Vetenskapsakademiens Handlingar, Bd 50, No. 2）",
+   "id": "S0089",
+   "locator": "条目"
+  },
+  "status": "ok",
+  "zh": "大头土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-grandiceps/",
  "rank": "species",
  "subspecies": [],

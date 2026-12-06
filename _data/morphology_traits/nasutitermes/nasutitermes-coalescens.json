@@ -1,0 +1,51 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "与 E. kimberleyensis Mjöb. 同大、外观相同，但头形不同，颜色更偏橙红，象鼻基部更宽更粗壮，触角不及其长而更细，第 3、4 节大多愈合。",
+    "触角长而细，但各节不似 E. kimberleyensis 那样宽而长；"
+   ],
+   "color": [
+    "头红橙色，后部宽而圆，向象鼻急收；",
+    "其后各节约长为宽的 2 倍，颜色比 E. kimberleyensis 略深；"
+   ],
+   "head": [
+    "与 E. kimberleyensis Mjöb. 同大、外观相同，但头形不同，颜色更偏橙红，象鼻基部更宽更粗壮，触角不及其长而更细，第 3、4 节大多愈合。"
+   ],
+   "measurements": [
+    "量度：体长 4 mm，头长 1.44 mm，象鼻长 0.56 mm，象鼻基部宽 0.25 mm，前胸背板长 0.29 mm、宽 0.53 mm，腹部宽 0.82 mm。"
+   ],
+   "pronotum": [
+    "前胸背板略宽；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "15 节触角的各节略长、颜色更浅。"
+   ],
+   "color": [
+    "15 节触角的各节略长、颜色更浅。"
+   ],
+   "measurements": [
+    "量度：体长 5 mm，头长 1.62 mm，头宽 1.37 mm，前胸背板长 0.42 mm、宽 0.8 mm，腹部宽 1.5 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁体型与 E. kimberleyensis 相近，但头形不同、颜色更偏橙红，象鼻基部更宽更粗壮，触角较短而更细，第 3、4 节大多愈合。",
+  "头红橙色，后部宽而圆，向象鼻急收；",
+  "触角长而细，第 3 节明显短而窄并大多与第 4 节愈合。",
+  "工蚁与 E. kimberleyensis 的工蚁很相似，但头上表面更偏红橙，15 节触角的各节略长、颜色更浅。",
+  "模式产地为西澳大利亚西南部的 Mundaring，1911 年 8 月采于树皮下。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes coalescens",
+ "source": {
+  "citation": "Mjöberg, E. 1920. Results of Dr E. Mjöberg's Swedish scientific expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15): 1–128.",
+  "id": "S0113",
+  "locator": "pp. 51—52"
+ },
+ "status": "ok",
+ "zh": "团结象白蚁"
+}

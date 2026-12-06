@@ -27,6 +27,81 @@
  },
  "isTypeSpecies": false,
  "latin": "Porotermes adamsoni",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角长而细，15—18 节。"
+    ],
+    "color": [
+     "中型浅褐色种，头比胸、腹与足深，翅脉与足同色，翅膜较浅、明显呈网纹。"
+    ],
+    "eyes": [
+     "复眼相对小（最大径约 0.40—0.50）。"
+    ],
+    "head": [
+     "头长（至上唇端）1.82—2.36；",
+     "头宽 1.67—1.96；"
+    ],
+    "labrum": [
+     "头长（至上唇端）1.82—2.36；"
+    ],
+    "legs": [
+     "胫距多变：前足 3 枚、中足 3 或 4 枚、后足 2、3 或 4 枚。"
+    ],
+    "measurements": [
+     "量度（mm）：连翅体长 14.25—17.75；",
+     "去翅体长 8.00—11.00；",
+     "头宽 1.67—1.96；"
+    ],
+    "pronotum": [
+     "前胸背板肾形，约与头等宽，长约与宽之半相等。",
+     "前胸背板长 0.74—0.92；",
+     "前胸背板宽 1.40—1.92。"
+    ],
+    "wings": [
+     "中脉行经翅前三分之一，具数支；",
+     "去翅体长 8.00—11.00；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 15—18 节。"
+    ],
+    "head": [
+     "上颚黑色、很粗壮，约为头长的三分之一。",
+     "头宽 1.82—4.00；"
+    ],
+    "legs": [
+     "前足胫节 3 枚距，中足 2、3 或 4 枚，后足 2 或 3 枚。"
+    ],
+    "mandibles": [
+     "上颚黑色、很粗壮，约为头长的三分之一。",
+     "头连上颚长 3.36—7.00；"
+    ],
+    "measurements": [
+     "量度（mm）：体长 9.50—15.00；",
+     "头宽 1.82—4.00；"
+    ],
+    "pronotum": [
+     "前胸背板宽于头之半，长约与宽之半相等，多少呈半圆形。",
+     "前胸背板长 0.74—1.53；",
+     "前胸背板宽 1.20—2.90。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "porotermes",
+  "latin": "Porotermes adamsoni",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Porotermes adamsoni (Froggatt)（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "亚当森洞白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/porotermes-adamsoni/",
  "rank": "species",
  "subspecies": [],

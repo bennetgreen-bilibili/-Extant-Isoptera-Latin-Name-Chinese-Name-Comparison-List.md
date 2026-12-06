@@ -27,6 +27,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes labralis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四至十五节，第一节稍大于第三节，第三节约为第二节三倍。"
+    ],
+    "color": [
+     "兵蚁头部褐色带红，前胸背板较淡，腹部淡褐黄。"
+    ],
+    "fontanelle": [
+     "头壳长方形，囟稍突起。"
+    ],
+    "head": [
+     "头壳长方形，囟稍突起。"
+    ],
+    "labrum": [
+     "上唇近似圆形，长度略大于宽度；"
+    ],
+    "mandibles": [
+     "上颚弯曲较明显。"
+    ],
+    "pronotum": [
+     "前胸背板前缘V形凹入，中央呈U形切入，后缘中央浅凹，中线可见。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes labralis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 232 号条目）"
+  },
+  "status": "ok",
+  "zh": "圆唇杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-labralis/",
  "rank": "species",
  "subspecies": [],

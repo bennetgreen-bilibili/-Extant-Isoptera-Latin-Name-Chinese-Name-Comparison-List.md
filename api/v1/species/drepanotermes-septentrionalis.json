@@ -31,6 +31,79 @@
  },
  "isTypeSpecies": false,
  "latin": "Drepanotermes septentrionalis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "上唇、下颚须、触角与足浅褐（buckthorn brown），前唇基更浅；",
+     "触角 18 节；"
+    ],
+    "color": [
+     "头红褐（bay），唇基暗褐；",
+     "胸部与腹节背板红褐；",
+     "腹面均匀赭黄褐；",
+     "翅深褐、第二脉之后微带黄色。",
+     "前唇基黄色、膜质，前缘略尖。",
+     "单眼与唇基之间的小深凹色浅；"
+    ],
+    "eyes": [
+     "复眼小、圆形（直径 0.376 mm）、突出；",
+     "单眼宽卵形，与复眼远隔；",
+     "单眼与唇基之间的小深凹色浅；",
+     "囟宽卵形，约与单眼同大、同形，向前有短的模糊延伸。",
+     "头（含复眼）宽 1.78 mm；"
+    ],
+    "fontanelle": [
+     "囟宽卵形，约与单眼同大、同形，向前有短的模糊延伸。"
+    ],
+    "labrum": [
+     "上唇、下颚须、触角与足浅褐（buckthorn brown），前唇基更浅；",
+     "上唇中等大，两侧隆起，前缘圆。"
+    ],
+    "mandibles": [
+     "头连上颚长 2.06 mm；"
+    ],
+    "measurements": [
+     "复眼小、圆形（直径 0.376 mm）、突出；",
+     "量度：含翅体长 15 mm，无翅体长 8 mm；",
+     "头连上颚长 2.06 mm；",
+     "头（含复眼）宽 1.78 mm；",
+     "前胸背板长 1.03 mm、宽 1.22 mm；",
+     "前翅长 13 mm、宽 3.25 mm；",
+     "后翅长 12.5 mm、宽 3.5 mm；",
+     "腹宽 1.73—1.92 mm。"
+    ],
+    "pilosity": [
+     "胸部两侧较圆，毛被与前种相似。"
+    ],
+    "wings": [
+     "翅缘具缘毛，膜面多毛；",
+     "前缘脉与径脉分离良好，径脉很暗，在翅端附近以数条模糊的脉与前缘脉相连；",
+     "前翅中脉在翅鳞内自径脉分出，后翅中脉在上缝之外、更近肘脉处自分出；",
+     "中脉与肘脉的分支很不规则，前后翅不同。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "与 D. silvestrii 很相似，区别在于上唇更大、端部更圆，唇基较短、两侧刺状突起较弱，触角节数相同（17 或 18 节）但基部各节大小与形状明显不同。"
+    ],
+    "labrum": [
+     "与 D. silvestrii 很相似，区别在于上唇更大、端部更圆，唇基较短、两侧刺状突起较弱，触角节数相同（17 或 18 节）但基部各节大小与形状明显不同。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "drepanotermes",
+  "latin": "Drepanotermes septentrionalis",
+  "source": {
+   "citation": "On some Australian termites of the genera Drepanotermes, Hamitermes and Leucotermes (1922) ［Zenodo 镜像：10.5281/zenodo.16157381］",
+   "id": "S0273",
+   "locator": "新种描述「Drepanotermes septentrionalis, 新种」，IMAGO 段与量度、SOLDIER 段（部分）"
+  },
+  "status": "ok",
+  "zh": "北方镰白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/drepanotermes-septentrionalis/",
  "rank": "species",
  "subspecies": [],

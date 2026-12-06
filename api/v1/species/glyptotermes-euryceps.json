@@ -27,6 +27,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes euryceps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "淡色眼点位于头两侧触角窝的后方。",
+     "触角十二节，第三、四节分裂不完全。"
+    ],
+    "color": [
+     "兵蚁头部棕黄，头前区颜色略深，上唇褐黄，前胸背板呈淡黄褐、比后头稍深，中胸与后胸背板及腹部淡黄，腿节、胫节与跗节淡黄；",
+     "淡色眼点位于头两侧触角窝的后方。"
+    ],
+    "head": [
+     "头部散生少许毛，后头区几乎没有毛。",
+     "头近长方形，两侧缘成宽弧，最宽处在中点稍后，后侧角与后缘连成半圆，靠近前端两侧稍收狭。"
+    ],
+    "mandibles": [
+     "上颚粗壮：左颚四枚缘齿，第一、二枚彼此靠近；"
+    ],
+    "postmentum": [
+     "后颏前部扩展，后部细狭，呈棒锤形。"
+    ],
+    "pronotum": [
+     "前胸背板明显狭于头，前缘呈凹弧，前侧角狭圆并略向前伸，侧缘近直、向后收拢并弯向腹方，后缘狭而接近平直，后侧角宽圆。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes euryceps",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 21 号条目）"
+  },
+  "status": "ok",
+  "zh": "宽头树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-euryceps/",
  "rank": "species",
  "subspecies": [],

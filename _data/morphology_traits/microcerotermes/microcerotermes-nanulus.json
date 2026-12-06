@@ -1,0 +1,23 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "mandibles": [
+    "与 Microcerotermes parvulus 最接近，但体型更小：头连上颚长 1.55—1.66、头宽 0.65—0.68、上颚长 0.55—0.61 mm。"
+   ],
+   "measurements": [
+    "与 Microcerotermes parvulus 最接近，但体型更小：头连上颚长 1.55—1.66、头宽 0.65—0.68、上颚长 0.55—0.61 mm。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "microcerotermes",
+ "latin": "Microcerotermes nanulus",
+ "source": {
+  "citation": "Sjöstedt, Y.; 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53-55.",
+  "id": "S0516",
+  "locator": "p. 54"
+ },
+ "status": "ok",
+ "zh": "短小锯白蚁"
+}

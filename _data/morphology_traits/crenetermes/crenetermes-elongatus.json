@@ -1,0 +1,100 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 16 节，第 3 节短。"
+   ],
+   "eyes": [
+    "复眼小，突出。",
+    "单眼与复眼相距约其直径。"
+   ],
+   "head": [
+    "头宽约等于长。",
+    "因唇基基部展开，头的颚部显得短。"
+   ],
+   "legs": [
+    "前足胫节 3 个端刺，中、后足胫节各 2 个。"
+   ],
+   "mandibles": [
+    "上颚第 1 齿大。"
+   ],
+   "measurements": [
+    "头宽约等于长。"
+   ],
+   "wings": [
+    "翅色深，翅膜具细密小刺点（原文作 »punktiert«）。",
+    "前翅中脉自翅鳞之后独立伸出。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 15 节，第 3 节短。"
+   ],
+   "head": [
+    "头长大于宽，四角形，向前略收窄，相当隆起，前缘斜截。"
+   ],
+   "labrum": [
+    "上唇近方形，向外略变宽，强烈具沟；"
+   ],
+   "legs": [
+    "胫节刺式同有翅成虫。"
+   ],
+   "mandibles": [
+    "上颚与 Thoracotermes 相同。"
+   ],
+   "measurements": [
+    "头长大于宽，四角形，向前略收窄，相当隆起，前缘斜截。"
+   ],
+   "pilosity": [
+    "额腺孔位于倾斜额部的边缘，相当小，但密被毛环绕。"
+   ],
+   "pronotum": [
+    "前胸背板深鞍形，小。"
+   ],
+   "wings": [
+    "胫节刺式同有翅成虫。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节，第 3 节短。"
+   ],
+   "color": [
+    "全体呈白色。"
+   ],
+   "head": [
+    "头长大于宽。"
+   ],
+   "legs": [
+    "胫节刺式与刺突情况同前（无刺突）。"
+   ],
+   "mandibles": [
+    "上颚具大的端齿。"
+   ],
+   "measurements": [
+    "头长大于宽。"
+   ],
+   "pronotum": [
+    "前胸背板深鞍形。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "单型属，仅 Crenetermes albotarsalis (Sjöst.) 一种，产喀麦隆与刚果；",
+  "异名包括 Eutermes albotarsalis Sjöst. 与文献中的 Suleitermes Wasm.（未刊名）。",
+  "有翅成虫头近方形、触角 16 节且第 3 节短；",
+  "兵蚁头矩形、长大于宽，上唇近方形且强烈具沟，上颚与 Thoracotermes 同型，触角 15 节；",
+  "工蚁全体白色，头长大于宽，上颚具大端齿。",
+  "Holmgren 指出本属属 Mirotermes 系，但兵蚁上颚为 Termes 式齿、额腺孔外露而不位于额隆之下，与 Mirotermes 各亚属及 Thoracotermes 均不同。"
+ ],
+ "genus": "crenetermes",
+ "latin": "Crenetermes elongatus",
+ "source": {
+  "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
+  "id": "S0033",
+  "locator": "p. 101（archive.org 项 biostor-184513 页面图像）"
+ },
+ "status": "ok",
+ "zh": "细长刻痕白蚁"
+}

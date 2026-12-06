@@ -1,0 +1,43 @@
+{
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "eyes": [
+    "头顶在单眼之间平缓均匀地凸起；",
+    "复眼较平、中等大小，距头下缘略小于其直径的三分之一。"
+   ],
+   "fontanelle": [
+    "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
+    "囟孔长形，位于头面短窄的凹窝内；"
+   ],
+   "head": [
+    "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
+    "头顶在单眼之间平缓均匀地凸起；"
+   ]
+  },
+  "soldier": {
+   "fontanelle": [
+    "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
+   ],
+   "mandibles": [
+    "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
+   ]
+  },
+  "worker": {
+   "mandibles": [
+    "上颚与 Cubitermes、Procubitermes、Noditermes、Lepidotermes、Mucrotermes 相似；",
+    "左上颚端部到第一缘齿末端的距离大于第一缘齿末端到第三缘齿末端的距离。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "nitiditermes",
+ "latin": "Nitiditermes anatruncatus",
+ "source": {
+  "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–24.",
+  "id": "S0100",
+  "locator": "pp. 3–4（Nitiditermes 有翅成虫）"
+ },
+ "status": "ok",
+ "zh": "反截净白蚁"
+}

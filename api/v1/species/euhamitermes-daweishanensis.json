@@ -31,6 +31,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Euhamitermes daweishanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头淡黄褐而密被短柔毛，上颚褐而带红，触角白黄，胸腹白黄。",
+     "触角十四节，第三节稍长于第二节；"
+    ],
+    "head": [
+     "头淡黄褐而密被短柔毛，上颚褐而带红，触角白黄，胸腹白黄。",
+     "头方而带圆，两侧稍鼓出，前缘浅凹，后缘宽圆；"
+    ],
+    "labrum": [
+     "上唇梯形而端稍直；"
+    ],
+    "mandibles": [
+     "上颚钩状，左上颚长稍过头壳之半而不及头最宽的三分之二，两颚各有一大钝齿位于颚端三分之一处或偏前，颚基上方各具一微尖齿；"
+    ],
+    "measurements": [
+     "后颏棍棒状，腰狭零点三三毫米；"
+    ],
+    "postmentum": [
+     "后颏棍棒状，腰狭零点三三毫米；"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，后缘中央稍凹并低陷。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "euhamitermes",
+  "latin": "Euhamitermes daweishanensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 320 号条目）"
+  },
+  "status": "ok",
+  "zh": "大围亮白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/euhamitermes-daweishanensis/",
  "rank": "species",
  "subspecies": [],

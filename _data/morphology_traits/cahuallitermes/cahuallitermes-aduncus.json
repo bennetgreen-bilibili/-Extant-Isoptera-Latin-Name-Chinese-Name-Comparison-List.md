@@ -1,0 +1,33 @@
+{
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "labrum": [
+    "上唇具发达的透明端；"
+   ],
+   "mandibles": [
+    "上颚片状，切缘较直、缘齿发达，第一缘齿之前有切刻。"
+   ],
+   "postmentum": [
+    "后颏侧缘凸、表面细皱。"
+   ]
+  },
+  "worker": {}
+ },
+ "diagnosis": [
+  "兵蚁上颚片状（laminar），第一缘齿之前具切刻；",
+  "后颏细皱、侧缘凸；",
+  "上唇具发达的透明端；",
+  "体型较大（与 Acangaobitermes 比较时语）。",
+  "分布于墨西哥、伯利兹与洪都拉斯。"
+ ],
+ "genus": "cahuallitermes",
+ "latin": "Cahuallitermes aduncus",
+ "source": {
+  "citation": "Rocha M. M.; Cancello E. M. 2022. Updated taxonomy of Syntermitinae (Blattodea: Isoptera, Termitidae), with the description of three new genera. Zootaxa 5138: 445-463. https://doi.org/10.11646/zootaxa.5138.4.6",
+  "id": "S0068",
+  "locator": "Comparisons with other genera of Syntermitinae（Biratermes 属征比较）"
+ },
+ "status": "ok",
+ "zh": "具钩弃白蚁"
+}

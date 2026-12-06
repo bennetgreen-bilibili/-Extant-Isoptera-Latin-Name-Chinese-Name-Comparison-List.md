@@ -31,6 +31,74 @@
  },
  "isTypeSpecies": false,
  "latin": "Procapritermes sandakanensis",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，向末端明显加粗，末节顶端具一尖状附器。"
+    ],
+    "eyes": [
+     "复眼相对小。",
+     "单眼与复眼相距几乎不超过其直径。"
+    ],
+    "head": [
+     "头宽卵形，向前收窄。"
+    ],
+    "mandibles": [
+     "上颚第 1 齿大。"
+    ],
+    "measurements": [
+     "头宽卵形，向前收窄。"
+    ],
+    "wings": [
+     "翅膜具小点（刺）。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 3 节长于第 2 节，约与第 4 节等长。"
+    ],
+    "labrum": [
+     "上唇远长于宽，或左右对称，或明显偏向右侧。"
+    ],
+    "mandibles": [
+     "唇基基部很窄，以大的上颚基节为界。",
+     "上颚细杆状而不对称，左上颚基部外缘相当强地凹入；"
+    ],
+    "pronotum": [
+     "前胸背板小，鞍形。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "mandibles": [
+     "上颚具大端齿。"
+    ],
+    "pronotum": [
+     "前胸背板小，鞍形。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "Holmgren 1912 建立的新属，含 3 种，均产婆罗洲：Procapritermes atypus（新种）、P. minutus (Hav.)、P. setiger (Hav.)。",
+   "有翅成虫触角 14 节、向端部明显加粗，末节顶端有一尖状附器；",
+   "兵蚁头长矩形、无额突，上颚呈细杆状而不对称，其弯曲与 Capritermes 同型但极弱，基节之上有一锐而强的齿；",
+   "工蚁头相当小、宽卵形，上颚具大端齿，触角 14 节。",
+   "原文指出本属实为由 Mirotermes 的 Protocapritermes 亚属稍加分化而成的属。"
+  ],
+  "genus": "procapritermes",
+  "latin": "Procapritermes sandakanensis",
+  "source": {
+   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
+   "id": "S0033",
+   "locator": "p. 113（archive.org 项 biostor-184513 页面图像）"
+  },
+  "status": "ok",
+  "zh": "山打根前扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/procapritermes-sandakanensis/",
  "rank": "species",
  "subspecies": [],

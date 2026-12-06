@@ -31,6 +31,64 @@
  },
  "isTypeSpecies": false,
  "latin": "Hospitalitermes papuanus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头顶、触角、颚须（palpi）、胸腹背板及足褐；",
+     "触角 14 节，第 3 节略短于第 4 节。"
+    ],
+    "color": [
+     "头除头顶外深褐；",
+     "喙端、腹部腹面、转节、胫节关节浅褐。",
+     "前胸背板宽近于其长的 1.5 倍，中部有浅色纵纹延至中、后胸背板；"
+    ],
+    "head": [
+     "头除头顶外深褐；",
+     "头顶、触角、颚须（palpi）、胸腹背板及足褐；",
+     "头部刚毛少量：头顶 2 根，喙基 2 根，喙上 1—2 根；",
+     "头后部宽卵形；",
+     "10 头，范围／均值）：连喙头长 1.80—1.98／1.93；",
+     "头宽 1.17—1.25／1.22；"
+    ],
+    "legs": [
+     "喙端、腹部腹面、转节、胫节关节浅褐。"
+    ],
+    "measurements": [
+     "量度（毫米；",
+     "10 头，范围／均值）：连喙头长 1.80—1.98／1.93；",
+     "头宽 1.17—1.25／1.22；"
+    ],
+    "pilosity": [
+     "背板刚毛细小而分散；",
+     "腹板刚毛长，以后侧为多。"
+    ],
+    "pronotum": [
+     "前胸背板宽近于其长的 1.5 倍，中部有浅色纵纹延至中、后胸背板；",
+     "前胸背板角圆。",
+     "前胸背板长 0.40—0.44／0.42；",
+     "前胸背板宽 0.64—0.70／0.68。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与菲律宾的 H. luzonensis 最近；",
+   "区别为喙略粗、喙突（rostral hump）较不明显、头后部较宽。",
+   "模式产地：Strickland River，巴布亚，1928 年 7 月 31 日，数头兵蚁与工蚁（C. E. Pemberton）。",
+   "图 4：A 头背面，B 前胸背板，C 头侧面。",
+   "原文只描述兵蚁，未描述工蚁与有翅成虫。"
+  ],
+  "genus": "hospitalitermes",
+  "latin": "Hospitalitermes papuanus",
+  "source": {
+   "citation": "New Termites. American Museum Novitates 1344 (15 April 1947).",
+   "id": "S0755",
+   "locator": "p. 4–5（dli.ernet.28272）"
+  },
+  "status": "ok",
+  "zh": "巴布亚须白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-papuanus/",
  "rank": "species",
  "subspecies": [],

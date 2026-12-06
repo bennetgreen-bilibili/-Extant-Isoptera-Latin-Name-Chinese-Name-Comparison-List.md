@@ -1,0 +1,56 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角第 3 节最小；"
+   ],
+   "color": [
+    "囟由一个小卵形前孔与一个小的、分离的、球状近黑色后部组成（不像西澳种那样为一条细长的缝）；"
+   ],
+   "eyes": [
+    "单眼较小、距复眼较远；",
+    "复眼最大直径 0.29—0.32；",
+    "单眼长 0.12—0.13；"
+   ],
+   "fontanelle": [
+    "囟由一个小卵形前孔与一个小的、分离的、球状近黑色后部组成（不像西澳种那样为一条细长的缝）；"
+   ],
+   "head": [
+    "头长（至上唇端）原文 OCR 残缺，未能转录；",
+    "头长（至额唇基缝）0.57—0.66；",
+    "头宽 1.13—1.24；"
+   ],
+   "labrum": [
+    "头长（至上唇端）原文 OCR 残缺，未能转录；"
+   ],
+   "measurements": [
+    "量度（mm）：连翅体长 11.00—11.50；",
+    "去翅体长 6.00—6.50；",
+    "头长（至额唇基缝）0.57—0.66；",
+    "头宽 1.13—1.24；",
+    "前翅长 9.00—9.50；"
+   ],
+   "pronotum": [
+    "前胸背板（图 298）较窄而较长，中、后胸背板后缘较窄且明显更深地凹缺。",
+    "前胸背板长 0.75—0.84；",
+    "前胸背板宽 1.13—1.28；"
+   ],
+   "wings": [
+    "去翅体长 6.00—6.50；",
+    "前翅长 9.00—9.50；",
+    "前翅宽 2.70。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "invasitermes",
+ "latin": "Invasitermes insitivus",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Mirotermes (Mirotermes) insitivus Hill（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "候补闯白蚁"
+}

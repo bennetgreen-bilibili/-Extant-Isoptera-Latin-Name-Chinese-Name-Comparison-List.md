@@ -1,0 +1,40 @@
+{
+ "basis": "species",
+ "castes": {
+  "worker": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "head": [
+    "头壳淡黄，被约 100 根长短不一的刚毛；"
+   ],
+   "legs": [
+    "前胫节强烈膨大，长约为其最宽处（中部）的 3 倍。"
+   ],
+   "mandibles": [
+    "左上颚端齿与第一缘齿分离远、均长，明显超出第三缘齿与磨突所成的连线；"
+   ],
+   "measurements": [
+    "量度：种级（Table 2，11 个群体各 12 头工蚁；",
+    "正模头宽 0.64 mm）。"
+   ],
+   "pilosity": [
+    "头壳淡黄，被约 100 根长短不一的刚毛；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "新热带 apicotermitine 中，与 Anoplotermes banksi、A. pacificus 及 Hydrecotermes spp. 一样具强烈膨大的前胫节（fore tibia），且肠瓣（enteric valve）无刺、无硬化。",
+  "与 A. banksi 最近，但可由左上颚的附属（第四）缘齿、更大的肠瓣 seating 与更平截的 P2 末端与之区分；",
+  "Hydrecotermes 无球形的 mesenteric tongue。"
+ ],
+ "genus": "disjunctitermes",
+ "latin": "Disjunctitermes insularis",
+ "source": {
+  "citation": "Scheffrahn R. H.; Carrijo T. F.; Postle A. C.; Tonini F. 2017. Disjunctitermes insularis, a new soldierless termite genus and species (Isoptera, Termitidae, Apicotermitinae) from Guadeloupe and Peru. ZooKeys 665: 71–84. doi 10.3897/zookeys.665.11599",
+  "id": "S0052",
+  "locator": "Disjunctitermes gen. n. — Diagnosis; Imago; Worker（ZooKeys 665: 71–84）"
+ },
+ "status": "ok",
+ "zh": "岛生间断白蚁"
+}

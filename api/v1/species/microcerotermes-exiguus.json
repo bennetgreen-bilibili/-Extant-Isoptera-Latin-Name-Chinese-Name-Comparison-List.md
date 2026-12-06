@@ -31,6 +31,63 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes exiguus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "口器、触角与足浅褐色，触角环节较浅、足膝部较深；",
+     "触角与头等长，13 节，粗壮，向端部渐粗；"
+    ],
+    "color": [
+     "漆黑色至黑褐色；",
+     "触角褐色，具浅色环纹；",
+     "足褐色，膝部深色；",
+     "腹部褐色，腹面端部与基部中央呈浅色带；",
+     "翅不透明，灰白色，前缘脉黑色。",
+     "头与前胸背板具光泽、黑色；",
+     "口器、触角与足浅褐色，触角环节较浅、足膝部较深；",
+     "体褐色，腹面端部与基部中央有一浅色纵纹；",
+     "翅暗、灰白，缘脉黑色。"
+    ],
+    "eyes": [
+     "单眼小，与复眼靠近；",
+     "复眼突出较少，单眼同 T. debilis。"
+    ],
+    "measurements": [
+     "量度：连翅体长 6.5 毫米；",
+     "体长 3 毫米；",
+     "翅展 11 毫米。"
+    ],
+    "pronotum": [
+     "前胸背板小而圆。",
+     "头与前胸背板具光泽、黑色；",
+     "前胸背板形同 T. debilis，但扁平，前缘几乎不向上卷，前角不下压；"
+    ],
+    "wings": [
+     "翅暗、灰白，缘脉黑色。",
+     "翅同 T. debilis，中脉在端部三分之一处分叉，亚中脉约具 7 支。",
+     "翅展 11 毫米。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原记为 Termes exiguus。",
+   "形状与体色极似 T. debilis，但体型小得多；",
+   "头拱起更甚、更长，额中央有一小突点；",
+   "宽阔的前缘不向下压，而是作显著的半圆形切凹；",
+   "复眼突出程度较小，单眼与 T. debilis 相同。"
+  ],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes exiguus",
+  "source": {
+   "citation": "Hagen H. A. 1858. Monographie der Termiten. Linnaea Entomologica 12: 1–342.",
+   "id": "S0609",
+   "locator": "pp. 208–209 / Monographie-der-Termiten"
+  },
+  "status": "ok",
+  "zh": "微小锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-exiguus/",
  "rank": "species",
  "subspecies": [],

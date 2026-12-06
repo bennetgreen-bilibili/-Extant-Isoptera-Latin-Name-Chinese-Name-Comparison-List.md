@@ -31,6 +31,60 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes hirticeps",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "鼻明显短于自触角基后缘起算的头壳其余部分，鼻锥角 11—15 度；",
+     "触角 13 节，III 与 V 近等，IV 短于这两节但略长于 II。"
+    ],
+    "color": [
+     "头壳橙色，鼻铁红橙色；",
+     "前胸背板、触角与腹部背板橙黄色，腹板与足黄色。"
+    ],
+    "head": [
+     "头壳正面观几为圆形，鼻锥形；",
+     "侧观波状，鼻基有明显隆起，其后迅速抬高并圆滑地过渡到头后部；",
+     "鼻明显短于自触角基后缘起算的头壳其余部分，鼻锥角 11—15 度；",
+     "头宽 0.95—1.03（平均 0.99）；",
+     "头壳深 0.65—0.70（平均 0.68）；"
+    ],
+    "legs": [
+     "后足胫节长 1.25—1.38（平均 1.30）。"
+    ],
+    "measurements": [
+     "量度（10 头，自模式群随机取样，mm）：头长（至鼻端）1.53—1.63（平均 1.57）；",
+     "头宽 0.95—1.03（平均 0.99）；"
+    ],
+    "pilosity": [
+     "全身与头壳（含鼻）遍布黄色长刚毛，但后颊板上的刚毛仅限于前缘；",
+     "头壳与鼻上的刚毛散乱分布，鼻端没有集中的短小刚毛；",
+     "前胸背板前缘有一排显著长刚毛；",
+     "腹板后缘的刚毛比其他腹部刚毛长。"
+    ],
+    "pronotum": [
+     "前胸背板前缘有一排显著长刚毛；",
+     "前胸背板宽 0.50—0.53（平均 0.51）；",
+     "前胸背板长 0.20—0.23（平均 0.21）；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "体躯与头壳（含鼻）遍布黄色长刚毛，在瑞典西部区系的 Nasutitermes 中独一无二；",
+   "与南美的 N. nigriceps 极难区分，仅颜色更淡；",
+   "N. macrocephalus 体更大、兵蚁后颊板具散生刚毛。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes hirticeps",
+  "source": {
+   "citation": "Sands, W. A. 1965. A revision of the termite subfamily Nasutitermitinae (Isoptera, Termitidae) from the Ethiopian Region. Bulletin of the British Museum (Natural History), Entomology 4: 1–172.",
+   "id": "S0047",
+   "locator": "pp. 36–37"
+  },
+  "status": "ok",
+  "zh": "毛头象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-hirticeps/",
  "rank": "species",
  "subspecies": [],

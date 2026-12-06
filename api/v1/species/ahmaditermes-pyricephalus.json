@@ -31,6 +31,46 @@
  },
  "isTypeSpecies": true,
  "latin": "Ahmaditermes pyricephalus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头梨形，两侧后缘向外凸出，触角窝处略低凹，后缘中央内凹；",
+     "触角十三节，第三节略长于第二节。"
+    ],
+    "color": [
+     "头黄褐，象鼻色较头稍深，呈淡褐红，触角淡褐，前胸背板黄色，足与腹部黄白。"
+    ],
+    "head": [
+     "头毛稀疏而多细毛，头后半部及鼻基稍后各有长毛两枚，鼻上被微毛，鼻端有少量长毛；"
+    ],
+    "legs": [
+     "胫节距为二比二比二，跗节四节。"
+    ],
+    "mandibles": [
+     "象鼻作柱形，上颚无刺。"
+    ],
+    "pilosity": [
+     "头毛稀疏而多细毛，头后半部及鼻基稍后各有长毛两枚，鼻上被微毛，鼻端有少量长毛；",
+     "前胸背板周缘疏生细毛，中区无毛。"
+    ],
+    "pronotum": [
+     "前胸背板周缘疏生细毛，中区无毛。",
+     "前胸背板马鞍状，前缘中央具凹刻，后缘拱起。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "ahmaditermes",
+  "latin": "Ahmaditermes pyricephalus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 470 号条目）"
+  },
+  "status": "ok",
+  "zh": "梨头钝颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-pyricephalus/",
  "rank": "species",
  "subspecies": [],

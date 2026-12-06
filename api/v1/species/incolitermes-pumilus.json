@@ -31,6 +31,79 @@
  },
  "isTypeSpecies": true,
  "latin": "Incolitermes pumilus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "nymph": {
+    "color": [
+     "末龄前期的若虫复眼部分色素；"
+    ],
+    "eyes": [
+     "末龄前期的若虫复眼部分色素；"
+    ],
+    "mandibles": [
+     "上颚如 Fig. 279；"
+    ],
+    "pronotum": [
+     "前胸背板半球形，形状与 H. nidicola、H. hilli 同阶段的明显不同。"
+    ],
+    "wings": [
+     "翅芽长约 0.66；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角与足具较多长弯毛。",
+     "触角超出上颚端部约其长度之半；"
+    ],
+    "color": [
+     "远小于、色淡于 H. nidicola。",
+     "前胸背板与头的大部分淡黄色，头顶乳白，上颚端部淡铁锈色、基部渐呈暗橙色。"
+    ],
+    "fontanelle": [
+     "囟点很不明显。"
+    ],
+    "head": [
+     "头长（连上颚）1.13—1.24；",
+     "头长（至额唇基缝）0.69；",
+     "头长（至上唇端）0.97—0.99；",
+     "头宽 0.62—0.66；"
+    ],
+    "labrum": [
+     "上唇短、宽、强烈凸，宽略大于长，两侧稍窄，前方很宽圆，具稀疏长毛。",
+     "头长（至上唇端）0.97—0.99；"
+    ],
+    "mandibles": [
+     "上颚无齿的迹象，长约头囊之半，基部在外面彼此相距很远。",
+     "触角超出上颚端部约其长度之半；",
+     "头长（连上颚）1.13—1.24；"
+    ],
+    "measurements": [
+     "量度：全长 3.60；",
+     "头长（至额唇基缝）0.69；",
+     "头宽 0.62—0.66；"
+    ],
+    "pronotum": [
+     "前胸背板宽大于长两倍余，稍窄于头，近平，前缘微凸，后缘微凹。",
+     "前胸背板长 0.22—0.24；",
+     "前胸背板宽 0.50。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原文（Hill 1942）以 Hamitermes (Ahamitermes) pumilus 为名发表，仅知模式系列（2 头兵蚁、1 头短翅新补充生殖蚁，以及许多工蚁与若虫），采自新南威尔士 Mt Lindsay（近昆士兰边界）一株活铁皮桉（Eucalyptus paniculata）干内 Coptotermes acinaciformis 大巢的育幼室与其他坑道。",
+   "兵蚁远小于、色淡于 H. nidicola。"
+  ],
+  "genus": "incolitermes",
+  "latin": "Incolitermes pumilus",
+  "source": {
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+   "id": "S0114",
+   "locator": "条目 Hamitermes (Ahamitermes) pumilus sp. nov.（Hill 1942）"
+  },
+  "status": "ok",
+  "zh": "侏儒子民白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/incolitermes-pumilus/",
  "rank": "species",
  "subspecies": [],

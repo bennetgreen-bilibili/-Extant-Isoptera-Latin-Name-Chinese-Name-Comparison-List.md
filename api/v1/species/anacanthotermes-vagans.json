@@ -27,6 +27,121 @@
  },
  "isTypeSpecies": false,
  "latin": "Anacanthotermes vagans",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角与上唇淡黄；",
+     "单眼为圆形、相当大的黄斑，明显高出头面（Weidner 释为「触角斑」）。",
+     "触角细，短于头，24—27 节，多为 25 节；",
+     "第 1 节最长，第 2 节长宽相等，第 3 节最小、环状（但在 26 节触角中第 3 节长于第 4 节）。"
+    ],
+    "color": [
+     "头与胸红褐色，腹面与足较淡；",
+     "缘脉域的脉红黄色。",
+     "复眼黑色，发达，前缘直、后缘圆，最大径 0.47—0.59 mm。"
+    ],
+    "eyes": [
+     "头大、圆，复眼附近略收窄；",
+     "颅缝清晰，缝前无横沟，但两复眼之间区域呈不规则浅皱；",
+     "复眼黑色，发达，前缘直、后缘圆，最大径 0.47—0.59 mm。",
+     "单眼为圆形、相当大的黄斑，明显高出头面（Weidner 释为「触角斑」）。"
+    ],
+    "labrum": [
+     "触角与上唇淡黄；",
+     "上唇圆，几近圆形。"
+    ],
+    "measurements": [
+     "有翅全长 24—26 mm，去翅长 11—13 mm，翅展约 42 mm。",
+     "长至上颚基 2.37—2.54 mm，最大宽 2.8—3.07 mm。",
+     "前胸背板窄于头（宽 2.05—2.33 mm），宽约为长之 2 倍；",
+     "前翅长 20—23 mm、宽 4.2—4.8 mm，Sc 短；"
+    ],
+    "pronotum": [
+     "前胸背板窄于头（宽 2.05—2.33 mm），宽约为长之 2 倍；"
+    ],
+    "wings": [
+     "翅灰黄、不透明；",
+     "有翅全长 24—26 mm，去翅长 11—13 mm，翅展约 42 mm。",
+     "翅长而窄，具网纹。",
+     "后翅几同前翅，具弱 anal。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角、上唇与前胸背板红黄色；",
+     "单眼小而圆，高出头面（Weidner 释为「触角斑」）。",
+     "触角细，短于头；",
+     "节数不明（Weidner 图示为一断触角，22 节）。"
+    ],
+    "color": [
+     "头红褐色，平滑，有数毛；",
+     "其余黄白色。"
+    ],
+    "eyes": [
+     "复眼黑、明显，但小于有翅成虫；",
+     "单眼小而圆，高出头面（Weidner 释为「触角斑」）。"
+    ],
+    "labrum": [
+     "触角、上唇与前胸背板红黄色；",
+     "上唇大，近长方形，向后收窄。"
+    ],
+    "mandibles": [
+     "全长含上颚约 14 mm，体型变异大。",
+     "上颚大，直，但近端部内曲并尖（左颚长 2.5 mm）；"
+    ],
+    "measurements": [
+     "全长含上颚约 14 mm，体型变异大。",
+     "头近长方形，后缘圆（含上颚长 4.6—6.5 mm，至上颚基 2.44—2.91 mm，最大宽 2.50—3.78 mm）；",
+     "上颚大，直，但近端部内曲并尖（左颚长 2.5 mm）；"
+    ],
+    "postmentum": [
+     "后颏带状，两侧近平行、仅极弱内曲（与 A. macrocephalus 等不同）。"
+    ],
+    "pronotum": [
+     "前胸背板略窄于头，弱鞍形（前端上翘）；"
+    ],
+    "wings": [
+     "复眼黑、明显，但小于有翅成虫；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 24—25 节。"
+    ],
+    "color": [
+     "其余淡红黄色；"
+    ],
+    "eyes": [
+     "复眼与上颚较深。",
+     "单眼小，为暗斑。"
+    ],
+    "head": [
+     "头圆，几近卵形。"
+    ],
+    "mandibles": [
+     "复眼与上颚较深。"
+    ],
+    "measurements": [
+     "全长 6—10 mm。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，被一条横沟分为两半。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "anacanthotermes",
+  "latin": "Anacanthotermes vagans",
+  "source": {
+   "citation": "Roonwal M. L., Bose G. 1988. The Harvester Termites (Anacanthotermes) of the Indian Region. Identity, Distribution and Biology (Isoptera, Hodotermitidae). https://archive.org/details/dli.zoological.occpapers.111",
+   "id": "S0105",
+   "locator": "条目（The-Harvester-Termites-(Anacanthotermes)-of-the-Indian-Region.-Identity,-Distrib）"
+  },
+  "status": "ok",
+  "zh": "游荡无刺白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/anacanthotermes-vagans/",
  "rank": "species",
  "subspecies": [],

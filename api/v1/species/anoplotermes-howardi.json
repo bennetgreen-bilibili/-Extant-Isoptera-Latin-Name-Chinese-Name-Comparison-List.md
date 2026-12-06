@@ -31,6 +31,65 @@
  },
  "isTypeSpecies": false,
  "latin": "Anoplotermes howardi",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "去翅雄虫：头深栗褐色，宽大于长（后缘至后唇基基），被密长毛及短毛。",
+     "后唇基深栗褐色、略浅于头，宽过长的两倍，双叶、突出，被长毛。",
+     "上颚黄褐色、端部栗色、延长。",
+     "触角黄褐色，15 节，向端部渐长渐宽，被长毛；",
+     "前胸背板深栗褐色、略浅于头，鞍形，两侧呈角状圆地收向后缘，被长毛。",
+     "腹背板深栗褐色，具隐约气门斑与密长毛；"
+    ],
+    "eyes": [
+     "复眼黑色、不圆、大而突出，紧邻头侧缘。",
+     "单眼透明、近卵形，与复眼间距等于其短径，上缘突出，与复眼成角。",
+     "复眼长径 0.85 mm；"
+    ],
+    "fontanelle": [
+     "囟不显，为头顶凹中的大椭圆形板。"
+    ],
+    "head": [
+     "囟不显，为头顶凹中的大椭圆形板。",
+     "复眼黑色、不圆、大而突出，紧邻头侧缘。"
+    ],
+    "legs": [
+     "后足胫节长 1.60 mm；"
+    ],
+    "mandibles": [
+     "左上颚长 0.80 mm；"
+    ],
+    "measurements": [
+     "量度：去翅雄体长 9.50 mm；",
+     "头长（至上唇端）1.60 mm；",
+     "左上颚长 0.80 mm；",
+     "前胸背板长 0.75 mm、宽 1.80 mm；",
+     "复眼长径 0.85 mm；",
+     "头宽（眼间）1.45 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 A. grandifrons 近缘，区别在于后者囟显著、前胸背板更大、中后胸背板后缘凹入更宽而圆；",
+   "本种前胸背板较 grandifrons 短，两侧向后的圆缩不及其宽缓；",
+   "中、后胸背板后缘角状凹入，而 grandifrons 为宽圆凹入。",
+   "模式产地玻利维亚 Rosario；",
+   "描述基于 1921 年 11 月 W. M. Mann 在模式产地采得的三头去翅雄虫。",
+   "种名献给美国农业部昆虫局局长 L. O. Howard。",
+   "正模去翅雄虫，USNM Cat. No. 27666。"
+  ],
+  "genus": "anoplotermes",
+  "latin": "Anoplotermes howardi",
+  "source": {
+   "citation": "Snyder, T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921-1922.",
+   "id": "S0082",
+   "locator": "pp. 51-52 / 文库 Termites-collected-on-the-Mulford.../source/proceedingsofuni681927unit.txt"
+  },
+  "status": "ok",
+  "zh": "霍华德解甲白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-howardi/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,78 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 12—13 节，第 3 节略长于第 2 节，第 4 节明显短于第 3 节。"
+   ],
+   "color": [
+    "头黄，鼻带褐色；",
+    "腹部背板极浅的淡褐至铁锈黄。"
+   ],
+   "head": [
+    "头黄，鼻带褐色；",
+    "头宽卵形，向前略收窄；"
+   ],
+   "measurements": [
+    "头宽卵形，向前略收窄；",
+    "量度：体长 2.5—3 mm；",
+    "头连鼻 1.25 mm；",
+    "头不连鼻 0.65 mm；",
+    "头宽 0.72 mm；",
+    "前胸背板宽 0.38 mm。"
+   ],
+   "pilosity": [
+    "头薄被显微毛，并有数根较长的刚毛；",
+    "腹部背板被细的近显微毛，并在后缘另有较长的刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板鞍状，前缘不凹入。",
+    "前胸背板宽 0.38 mm。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 2 节与第 3 节等长，第 4 节短于第 3 节。"
+   ],
+   "color": [
+    "头片黄褐，体乳白。"
+   ],
+   "fontanelle": [
+    "囟孔不明显；"
+   ],
+   "head": [
+    "头略呈五边形、角圆；"
+   ],
+   "legs": [
+    "分布：爪哇 Tjompea。"
+   ],
+   "measurements": [
+    "量度：体长 3.5—4 mm；",
+    "头宽 0.91 mm；",
+    "前胸背板宽 0.49 mm。"
+   ],
+   "pilosity": [
+    "头与腹部背板被细毛。"
+   ],
+   "pronotum": [
+    "前胸背板鞍状，前缘不凹入。",
+    "前胸背板宽 0.49 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫未见描述。",
+  "兵蚁体长 2.5—3 mm，头连鼻长 1.25 mm、头宽 0.72 mm、前胸背板宽 0.38 mm；",
+  "工蚁体长 3.5—4 mm、头宽 0.91 mm、前胸背板宽 0.49 mm。",
+  "兵蚁头宽卵形、向前略收窄，鼻中等长而呈锥状，额轮廓在鼻基处有一弱的横脊，触角 12—13 节而第 4 节明显短于第 3 节。"
+ ],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes javanicus",
+ "source": {
+  "citation": "Holmgren, N. 1913. Termitenstudien 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskapsakademiens Handlingar 50(2): 1–276. https://archive.org/details/biostor-244353",
+  "id": "S0089",
+  "locator": "pp. 175–176（兵蚁、工蚁）；p. 162（兵蚁检索表）"
+ },
+ "status": "ok",
+ "zh": "爪哇象白蚁"
+}

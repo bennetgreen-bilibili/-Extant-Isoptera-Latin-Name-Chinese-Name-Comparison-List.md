@@ -31,6 +31,65 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes macronotus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "后唇基、触角、前胸背板、中胸背板与后胸背板前部、足与体腹面黄色；",
+     "触角节数原描述未载明；"
+    ],
+    "color": [
+     "头淡褐色，前部略浅；",
+     "其余体部淡褐色；",
+     "翅略带黄色。",
+     "囟点不明显，为淡色斑。"
+    ],
+    "eyes": [
+     "复眼中等大，向外突出。",
+     "单眼中等大；",
+     "与复眼相距其直径的一半。"
+    ],
+    "fontanelle": [
+     "囟点不明显，为淡色斑。"
+    ],
+    "measurements": [
+     "体长含翅17.0 mm，不含翅10.0 mm。",
+     "头长卵形，向前收窄（至上唇端1.6 mm，宽1.48 mm）。",
+     "前侧角呈角状（长0.95 mm，宽1.44 mm）。",
+     "前翅长14.0 mm。"
+    ],
+    "pilosity": [
+     "被毛中等浓密；"
+    ],
+    "pronotum": [
+     "后唇基、触角、前胸背板、中胸背板与后胸背板前部、足与体腹面黄色；",
+     "前胸背板很大，前部与中部强烈凸，中部明显凹；"
+    ],
+    "wings": [
+     "翅略带黄色。",
+     "翅近端部有少量毛。",
+     "前翅中脉自翅鳞处分出，端三分之一处有2-3个分支；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫体较大，头壳长卵形且向前收窄；",
+   "前胸背板很大，前部与中部强烈凸，中部明显凹，前侧角呈角状；",
+   "后唇基大而强烈隆起，长约其宽的一半；",
+   "中胸背板后缘凹口深于后胸背板；",
+   "前翅中脉自翅鳞处分出，端三分之一有2-3个分支。"
+  ],
+  "genus": "microtermes",
+  "latin": "Microtermes macronotus",
+  "source": {
+   "citation": "Chhotani O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume II (Family Termitidae). https://archive.org/details/dli.zoological.fi.027",
+   "id": "S0104",
+   "locator": "条目 274（p. 580）"
+  },
+  "status": "ok",
+  "zh": "大背小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-macronotus/",
  "rank": "species",
  "subspecies": [],

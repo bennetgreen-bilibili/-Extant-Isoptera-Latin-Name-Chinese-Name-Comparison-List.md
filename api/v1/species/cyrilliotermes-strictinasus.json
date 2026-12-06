@@ -31,6 +31,32 @@
  },
  "isTypeSpecies": false,
  "latin": "Cyrilliotermes strictinasus",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "mandibles": [
+     "上颚具磨板、磨突与缘齿（与工蚁上颚相似），端齿退化。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁额管皱褶、具不规则横脊，端部呈环状（doughnut-shaped）；",
+   "多数种额管长而圆柱形，C. crassinasus 为宽锥形。",
+   "上颚“异常”，具磨板、磨突与缘齿，端齿退化（Curvitermes 为鱼钩状）。",
+   "有翅成虫左颚指数约 2.0。"
+  ],
+  "genus": "cyrilliotermes",
+  "latin": "Cyrilliotermes strictinasus",
+  "source": {
+   "citation": "Rocha M. M.; Cancello E. M. 2022. Updated taxonomy of Syntermitinae (Blattodea: Isoptera, Termitidae), with the description of three new genera. Zootaxa 5138: 445-463. https://doi.org/10.11646/zootaxa.5138.4.6",
+   "id": "S0068",
+   "locator": "Comparisons with other genera of Syntermitinae（Biratermes 属征比较）"
+  },
+  "status": "ok",
+  "zh": "缩鼻壶头白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cyrilliotermes-strictinasus/",
  "rank": "species",
  "subspecies": [],

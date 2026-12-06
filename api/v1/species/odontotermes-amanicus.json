@@ -31,6 +31,34 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes amanicus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 17 节。"
+    ],
+    "head": [
+     "与 Odontotermes monodon 相似，但头较窄、更呈矩形。"
+    ],
+    "measurements": [
+     "量度（mm）：头长（连上颚）5.31；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "模式产地：坦桑尼亚 Usambara 山地 Amani，模式标本存斯德哥尔摩博物馆。"
+  ],
+  "genus": "odontotermes",
+  "latin": "Odontotermes amanicus",
+  "source": {
+   "citation": "Sjöstedt Y. 1925. Neue Termiten aus Afrika und Madagaskar (Vorläufige Mitteilung). Konowia 4: 53–55.",
+   "id": "S0516",
+   "locator": "条目（1925）p. 54"
+  },
+  "status": "ok",
+  "zh": "阿马尼"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-amanicus/",
  "rank": "species",
  "subspecies": [],

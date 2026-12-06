@@ -31,6 +31,104 @@
  },
  "isTypeSpecies": false,
  "latin": "Macrotermes natalensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "体形、色泽与触角等则似 T. bellicosus。"
+    ],
+    "color": [
+     "体形、色泽与触角等则似 T. bellicosus。"
+    ],
+    "measurements": [
+     "凡能以同批兵蚁确认为本种者，翅展均为 70—72 mm。",
+     "翅展 70—72 mm；",
+     "连翅体长 41—42 mm；",
+     "翅长 31—35 mm；",
+     "体连头长 19—20 mm。"
+    ],
+    "wings": [
+     "翅较长，且较等宽；",
+     "凡能以同批兵蚁确认为本种者，翅展均为 70—72 mm。",
+     "翅展 70—72 mm；",
+     "翅长 31—35 mm；"
+    ]
+   },
+   "nymph": {
+    "measurements": [
+     "连头体长约 10 mm。"
+    ],
+    "wings": [
+     "现有两头不同龄期的若虫：一头翅芽很小而窄，另一头翅芽长 3 mm 而宽得多；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 17 节，基节最粗，第二节短，第三节长于相邻各节，其余约等长，向后弯时不达颈后；",
+     "头比例较窄，上颚较小而细，触角较长，向后弯时略过颈后；",
+     "触角 17 节，基节最粗，第二、三节等长，中部各节略大；"
+    ],
+    "color": [
+     "唇基平截，两侧以深褐为界；",
+     "上唇卵形，前部具一柔软白色三角形附属物；",
+     "体、胸与足淡黄褐；"
+    ],
+    "labrum": [
+     "上唇卵形，前部具一柔软白色三角形附属物；"
+    ],
+    "legs": [
+     "后足胫节略长于股节；",
+     "跗节末节长为其余各节之和的两倍。"
+    ],
+    "mandibles": [
+     "上颚黑色，基部宽，左上颚基部具一齿，颚颇短，镰刀状，端部内曲较著；",
+     "头比例较窄，上颚较小而细，触角较长，向后弯时略过颈后；"
+    ],
+    "measurements": [
+     "全长 10—12 mm，头连上颚约 7 mm，上颚逾 2.1 mm。",
+     "全长 8 mm，头连上颚 4.1 mm，上颚 1.6 mm，胸 2 mm，触角 3 mm。"
+    ],
+    "pronotum": [
+     "前胸背板较头窄约四分之一，横卵形，前缘明显凹缺，两侧部略上卷、凹陷、颇尖而圆，后侧略弯，后缘中部内凹、角圆；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "最初所见标本触角均为 17 节，而现有标本为 18 节，似因第三节分裂；",
+     "触角 17 节；"
+    ],
+    "color": [
+     "头色较深或淡黄红。",
+     "体色有时较浅，头部尤然。"
+    ],
+    "head": [
+     "体色有时较浅，头部尤然。"
+    ],
+    "mandibles": [
+     "头平，自上颚起呈圆角方形，后部颇宽，两侧略扁；"
+    ],
+    "measurements": [
+     "长 7 mm，头宽 2.2 mm 以上。",
+     "长 5—6 mm，头宽 1.7—2 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "蚁后：似 T. bellicosus 的蚁后；",
+   "腹部两侧白色，无暗斑；",
+   "最大标本腹部长约 90 mm，宽 25 mm。"
+  ],
+  "genus": "macrotermes",
+  "latin": "Macrotermes natalensis",
+  "source": {
+   "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. https://archive.org/details/bub_gb_nyUqAAAAYAAJ",
+   "id": "S0118",
+   "locator": "条目（Monographie-der-Termiten-Afrikas）"
+  },
+  "status": "ok",
+  "zh": "纳塔尔大白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-natalensis/",
  "rank": "species",
  "subspecies": [],

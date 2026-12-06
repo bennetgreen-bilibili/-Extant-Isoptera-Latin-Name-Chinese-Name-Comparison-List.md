@@ -31,6 +31,54 @@
  },
  "isTypeSpecies": true,
  "latin": "Ourissotermes giblinorum",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节（节式 2>3<4<5<6）；"
+    ],
+    "eyes": [
+     "头部在单眼上方微凹；",
+     "复眼与单眼近圆形；"
+    ],
+    "fontanelle": [
+     "囟极小或不显著；"
+    ],
+    "head": [
+     "头部在单眼上方微凹；"
+    ],
+    "pronotum": [
+     "前胸背板侧缘伸长且圆滑。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "head": [
+     "头壳背表面侧视前部微凸；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "肠瓣武装为 6 组栉状（pectinate）刺束，每束具 4–6 列刺：近 P3 的远端为较长的刺，向后递减，另有较小的齿状刺；",
+   "瓣垫近端（近 P1 处）具 1 枚小齿状刺；",
+   "肠瓣直接插入 P3，不具分化出的肠瓣座（EVS）。",
+   "据此与 Patawatermes（肠瓣座呈管状延长、外部清晰可见）和 Echinotermes（肠瓣座三叶）区分。",
+   "消化道外部形态与 Hydrecotermes 相似，但后者肠瓣无武装。",
+   "属名源自肠瓣武装形似海胆（葡萄牙语 ouriço）。"
+  ],
+  "genus": "ourissotermes",
+  "latin": "Ourissotermes giblinorum",
+  "source": {
+   "citation": "Carrijo T.F., Castro D., Wang M., Constantini J.P., Bourguignon T., Cancello E.M., Roisin Y. & Scheffrahn R.H. 2023. Diminishing the taxonomic gap in the neotropical soldierless termites: descriptions of four new genera and a new Anoplotermes species (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1167: 317–352. doi 10.3897/zookeys.1167.100001",
+   "id": "S0027",
+   "locator": "章节 Ourissotermes gen. nov.（Diagnosis / Description / Comparison and remarks）；文章 pp. 317–352"
+  },
+  "status": "ok",
+  "zh": "吉布林海胆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ourissotermes-giblinorum/",
  "rank": "species",
  "subspecies": [],

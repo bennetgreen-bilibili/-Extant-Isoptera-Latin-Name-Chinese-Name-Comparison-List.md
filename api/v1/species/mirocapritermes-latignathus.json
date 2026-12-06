@@ -31,6 +31,74 @@
  },
  "isTypeSpecies": false,
  "latin": "Mirocapritermes latignathus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2 节与第 3 节等长，略短于第 5 节，第 4 节最短。"
+    ],
+    "color": [
+     "头红褐色，后部稍浅；",
+     "上唇乳白色，边缘透明；",
+     "上颚深褐色；",
+     "触角淡褐色，各节端部透明；",
+     "前胸背板黄色，带褐色色调。"
+    ],
+    "head": [
+     "头被多数长短毛，额突的毛较头壳其余部分更密；",
+     "头长方形，额突自侧面观宽圆。",
+     "上颚不对称、宽阔，短于头壳（量至额突端）；",
+     "头宽 0.96、0.91；",
+     "头高 0.85、0.80；"
+    ],
+    "labrum": [
+     "上唇乳白色，边缘透明；",
+     "上唇端部具 2 根毛；",
+     "上唇长远大于宽，前缘浅凹，前侧角延伸成中等长的突。"
+    ],
+    "mandibles": [
+     "上颚不对称、宽阔，短于头壳（量至额突端）；",
+     "左上颚中部强烈弯曲，端部钝尖、微具钩；",
+     "右上颚刀状，端部变窄而尖，不具钩，略长于左上颚。",
+     "左上颚长 1.06、0.98；",
+     "右上颚长 1.10、1.04；"
+    ],
+    "measurements": [
+     "头长方形，额突自侧面观宽圆。",
+     "量度（毫米，正模、副模两兵蚁依次列）：头长（至额突端）1.30、1.22；",
+     "头宽 0.96、0.91；"
+    ],
+    "postmentum": [
+     "后颏长为其最大宽的 1.5 倍，腰部仅微弱显示。",
+     "后颏长 0.65、0.65；",
+     "后颏最大宽 0.27、0.27；",
+     "后颏最小宽 0.18、0.18；"
+    ],
+    "pronotum": [
+     "前胸背板的毛较头为少。",
+     "前胸背板前缘凸、中央微凹，后缘中央不凹。",
+     "前胸背板长 0.23、0.23；",
+     "前胸背板宽 0.57、0.55。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与 Mirocapritermes connectens 的区别为：上颚相对较短而宽、体型较大、触角第 2 节较短。",
+   "M. valeriae 体型更大，上唇前缘较直，左上颚端部的钩更强。",
+   "M. concaveus 的上唇凹入更深更宽，上颚更长更细，左上颚端部的钩更强。",
+   "M. prewensis 的上唇与后颏形状不同，上颚更细，量度更大。"
+  ],
+  "genus": "mirocapritermes",
+  "latin": "Mirocapritermes latignathus",
+  "source": {
+   "citation": "Ahmad M. 1965. Termites (Isoptera) of Thailand. Bulletin of the American Museum of Natural History 131(1): 1–114.",
+   "id": "S0565",
+   "locator": "pp. 96–97（bulletin-american-museum-natural-history-131-001-113）"
+  },
+  "status": "ok",
+  "zh": "宽颚瘤白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/mirocapritermes-latignathus/",
  "rank": "species",
  "subspecies": [],

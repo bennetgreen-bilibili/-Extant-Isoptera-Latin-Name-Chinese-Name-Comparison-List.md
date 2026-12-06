@@ -31,6 +31,69 @@
  },
  "isTypeSpecies": false,
  "latin": "Hospitalitermes rufus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角长 2.5 mm，14 节，第 3 节长为第 2 节的两倍以上；"
+    ],
+    "color": [
+     "头淡黄褐色（testaceous），头顶较深，胸部近淡黄褐；",
+     "腹部深褐（fuliginous），胫节淡黄褐（ochraceous）。"
+    ],
+    "head": [
+     "象鼻细，其前面与头前面连成明显弧线。"
+    ],
+    "legs": [
+     "后足超过腹部。"
+    ],
+    "mandibles": [
+     "退化上颚清晰可见。"
+    ],
+    "measurements": [
+     "体长 3.5 mm。",
+     "头宽 1 mm。",
+     "触角长 2.5 mm，14 节，第 3 节长为第 2 节的两倍以上；"
+    ],
+    "postmentum": [
+     "后颏长不及宽。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶短，隆起不多。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角长 2.5 mm，15 节。"
+    ],
+    "color": [
+     "头与胸部淡黄褐至栗色（testaceo-castaneous）；",
+     "足深褐（umbrinous）。"
+    ],
+    "legs": [
+     "后足股节达第 8 腹节。"
+    ],
+    "measurements": [
+     "体长 3.5 mm。",
+     "触角长 2.5 mm，15 节。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "分布：马来半岛（霹雳）。",
+   "模式标本编号 No. 115。"
+  ],
+  "genus": "hospitalitermes",
+  "latin": "Hospitalitermes rufus",
+  "source": {
+   "citation": "Haviland G. D. 1898. Observations on Termites; with Descriptions of new Species. Journal of the Linnean Society of London, Zoology 26: 308–440. https://doi.org/10.1111/j.1096-3642.1898.tb00405.x",
+   "id": "S0555",
+   "locator": "pp. 438–439"
+  },
+  "status": "ok",
+  "zh": "红色须白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-rufus/",
  "rank": "species",
  "subspecies": [],

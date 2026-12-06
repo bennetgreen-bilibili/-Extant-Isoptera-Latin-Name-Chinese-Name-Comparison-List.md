@@ -31,6 +31,66 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes coxipoensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头壳深褐色，鼻端较淡；"
+    ],
+    "head": [
+     "头宽卵形，鼻锥状；"
+    ],
+    "measurements": [
+     "头宽卵形，鼻锥状；",
+     "量度：体长约 4 mm（头长、头宽原文数字 OCR 碎损，未录）。"
+    ],
+    "pilosity": [
+     "头仅有几根刚毛；",
+     "腹部背板光滑，具一排后缘刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板深鞍状，前缘不凹入。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头顶板连同横带褐色，后尘一较淡；",
+     "头壳缝、觖角、颊、口器与体余白黄色。"
+    ],
+    "head": [
+     "头顶板连同横带褐色，后尘一较淡；",
+     "头壳缝、觖角、颊、口器与体余白黄色。",
+     "头宽卵形，头壳缝明显且等宽；"
+    ],
+    "measurements": [
+     "量度：体长 4.5 mm；",
+     "头长 1.53 mm；",
+     "头宽 1.20 mm。"
+    ],
+    "pilosity": [
+     "腹部背板亦仅微毛，具一排后缘刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板深鞍状，前缘极少凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁体长仅约 4 mm，头壳深褐色、鼻端较淡，头仅有几根刚毛；",
+   "觖角长，13 节；",
+   "工蚁头长 1.53 mm、头宽 1.20 mm，体长 4.5 mm，为较小的种。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes coxipoensis",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+   "id": "S0607",
+   "locator": "pp. 248–249"
+  },
+  "status": "ok",
+  "zh": "科西波象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-coxipoensis/",
  "rank": "species",
  "subspecies": [],

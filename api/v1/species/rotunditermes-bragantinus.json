@@ -31,6 +31,69 @@
  },
  "isTypeSpecies": false,
  "latin": "Rotunditermes bragantinus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，毛较多：第 1 节长、粗、圆柱形；"
+    ],
+    "color": [
+     "（原文置于 Nasutitermes 属）头淡褐；",
+     "象鼻色较深，端部较浅；"
+    ],
+    "fontanelle": [
+     "囟管与囟腺可见。"
+    ],
+    "head": [
+     "（原文置于 Nasutitermes 属）头淡褐；"
+    ],
+    "labrum": [
+     "上唇发白半透明，带状，宽约为长的两倍，前缘凸，前侧角圆。"
+    ],
+    "legs": [
+     "足长而细，除跗节被多数毛与粗刺外毛中等。",
+     "胫节端距式 2∶2∶2。",
+     "跗节 4 节，末端具一对爪，无爪间突。"
+    ],
+    "mandibles": [
+     "上颚端部自上面不可见。",
+     "上颚小、退化，各具一侧生无齿刺状突。"
+    ],
+    "measurements": [
+     "连象鼻体长 3.2—3.4 mm。",
+     "头长 1.53—1.63 mm 大于最大宽 0.95—1.00 mm。",
+     "尾须短（长 0.09 mm），2 节，有毛。",
+     "量度见表（Roonwal 与 Rathore 表 2 第 4、5 栏）。"
+    ],
+    "postmentum": [
+     "后颏近梯形，略宽于长，前端较窄，毛较多，前后缘均近直。"
+    ],
+    "pronotum": [
+     "前胸背板强烈鞍形，宽大于长，两缘有少量长毛与短毛；",
+     "中胸背板窄于前胸背板，后胸背板与前胸背板约等宽，两者后缘均凸、中央无缺刻。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫与工蚁未知。",
+   "模式标本：正模兵蚁（Z. S. I. Reg. No. 17/H11）存印度动物学调查所（加尔各答）；",
+   "副模 2 头兵蚁存圣保罗大学动物学博物馆，另 2 头（及 3 头破损）兵蚁与 5 张各部玻片存 Z. S. I.。",
+   "模式产地与分布：仅知模式产地巴西帕拉州 Bragantina 地区（Tube No. 20，Fd. Coll. No. 8；",
+   "9 头兵蚁，E. Sefer 1956 年采）。",
+   "与 N. major 相近，区别为体较小（体长 4.4—5.1 mm，此为工蚁比较文字）、头荚淡褐、囟孔不清、前胸背板弱鞍形。",
+   "属名后经组合为 Rotunditermes bragantinus。"
+  ],
+  "genus": "rotunditermes",
+  "latin": "Rotunditermes bragantinus",
+  "source": {
+   "citation": "Roonwal M. L., Rathore N. S. 1976. Termites from the Amazon basin, Brazil, with new records and two new Nasutitermes. Records of the Zoological Survey of India.",
+   "id": "S0588",
+   "locator": "pp. 178–180"
+  },
+  "status": "ok",
+  "zh": "布拉干提纳圆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/rotunditermes-bragantinus/",
  "rank": "species",
  "subspecies": [],

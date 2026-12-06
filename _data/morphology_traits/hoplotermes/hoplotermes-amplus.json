@@ -1,0 +1,28 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "上颚粗壮、短于头宽；",
+    "上颚基部起于头部前侧角附近、内缘光滑。"
+   ],
+   "mandibles": [
+    "上颚粗壮、短于头宽；",
+    "上颚基部起于头部前侧角附近、内缘光滑。"
+   ],
+   "measurements": [
+    "头宽大于 1.8 mm；"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "hoplotermes",
+ "latin": "Hoplotermes amplus",
+ "source": {
+  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
+  "id": "S0101",
+  "locator": "couplets 23 & 24, pp. 10–11"
+ },
+ "status": "ok",
+ "zh": "广泛武白蚁"
+}

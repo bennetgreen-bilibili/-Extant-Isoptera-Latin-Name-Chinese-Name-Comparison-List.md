@@ -1,0 +1,74 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角与前胸淡金褐色；",
+    "触角13节；"
+   ],
+   "color": [
+    "头壳金黄色；",
+    "象鼻淡红褐色，端部较深，末端透明；",
+    "腹部淡黄色。"
+   ],
+   "head": [
+    "头壳金黄色；",
+    "头壳近圆形，略宽于长；",
+    "象鼻长与头长之比 0.67—0.76。"
+   ],
+   "mandibles": [
+    "上颚退化，无刺状突起。"
+   ],
+   "measurements": [
+    "体长 3.3—3.5 mm。",
+    "连象鼻长 1.55—1.63，不连象鼻长 0.89—0.95，最大宽 0.95—1.05 mm；",
+    "象鼻长，锥形，长 0.62—0.68 mm；",
+    "象鼻长与头长之比 0.67—0.76。",
+    "长与最大宽约相等（长 0.30—0.33，最大宽 0.30—0.35 mm）。",
+    "前胸背板小，鞍形（长 0.20—0.25，宽 0.48—0.50 mm）。"
+   ],
+   "postmentum": [
+    "后颏近矩形；"
+   ],
+   "pronotum": [
+    "触角与前胸淡金褐色；",
+    "前胸背板小，鞍形（长 0.20—0.25，宽 0.48—0.50 mm）。",
+    "中胸背板与前胸背板等宽，后胸背板较宽。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角14节；"
+   ],
+   "color": [
+    "大型工蚁：头壳、触角与上唇黄褐色；",
+    "胸部与足淡黄色；",
+    "腹部淡乳白色。"
+   ],
+   "head": [
+    "头近圆形，宽大于长（至上颚基部长 0.95—1.05，最大宽 1.08—1.15 mm）。"
+   ],
+   "mandibles": [
+    "头近圆形，宽大于长（至上颚基部长 0.95—1.05，最大宽 1.08—1.15 mm）。"
+   ],
+   "measurements": [
+    "体长 3.4—4.1 mm。",
+    "前胸背板鞍形（长 0.27—0.30，宽 0.52—0.55 mm）。",
+    "小型工蚁：同大型工蚁但整体较小，体长 2.8—3.0 mm，头至上颚基部长 0.80—0.81 mm，头最大宽 0.92—0.93 mm，前胸背板长 0.13—0.15 mm、宽 0.33—0.35 mm。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形（长 0.27—0.30，宽 0.52—0.55 mm）。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "nasutitermes",
+ "latin": "Nasutitermes vishnu",
+ "source": {
+  "citation": "Chhotani O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume II (Family Termitidae). https://archive.org/details/dli.zoological.fi.027",
+  "id": "S0104",
+  "locator": "条目（The-Fauna-of-India-and-the-Adjacent-Countries-Isoptera-(Termites),-Volume-II-(Fa）"
+ },
+ "status": "ok",
+ "zh": "维什鲁象白蚁"
+}

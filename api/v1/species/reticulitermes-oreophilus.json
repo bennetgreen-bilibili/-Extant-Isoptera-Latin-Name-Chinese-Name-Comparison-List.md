@@ -27,6 +27,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes oreophilus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五节，第三节最短。"
+    ],
+    "color": [
+     "兵蚁头部淡黄色，上唇与触角色泽更浅，上颚褐红色，胸部与腹部黄色。"
+    ],
+    "labrum": [
+     "上唇的端毛与侧端毛明显，亚端毛短小。"
+    ],
+    "mandibles": [
+     "上颚稍细长，左上颚长度为头最宽的零点九一倍、头壳长的零点六六倍，末端尖细且直。"
+    ],
+    "pronotum": [
+     "前胸背板中区的毛细弱而稀疏，仅有十根左右。",
+     "前胸背板前缘作宽阔的凹缘，后缘中央凹入较深，宽度约为长度的一点六三倍，中凹率为百分之二十二。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原书将该种置于蔡白蚁属 Tsaitermes，现归入散白蚁属 Reticulitermes。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes oreophilus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 216 号条目）"
+  },
+  "status": "ok",
+  "zh": "喜山散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-oreophilus/",
  "rank": "species",
  "subspecies": [],

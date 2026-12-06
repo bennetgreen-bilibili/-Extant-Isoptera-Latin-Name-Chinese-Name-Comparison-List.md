@@ -27,6 +27,46 @@
  },
  "isTypeSpecies": false,
  "latin": "Rugitermes rugosus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "口器、触角与跗节淡黄，胫节与触角第 1 节浅褐；",
+     "触角 16 节（是否完整不明），同 nodulosus。"
+    ],
+    "legs": [
+     "口器、触角与跗节淡黄，胫节与触角第 1 节浅褐；"
+    ],
+    "measurements": [
+     "量度：连翅长 10 mm，体长 7 mm，翅展 16 mm。"
+    ],
+    "pronotum": [
+     "前胸背板略宽于头，无光泽、具细刻纹，前角圆得更多；",
+     "两侧曲线使前胸背板向后略变宽。"
+    ],
+    "wings": [
+     "翅同 C. nodulosus 但更暗。",
+     "翅与脉序同 nodulosus，但更为粗壮明显。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫漆黑、与 C. nodulosus 极相似但翅色更深。",
+   "区别在于：头比 nodulosus 稍粗壮、无光泽、具细颗粒状刻纹，前缘压痕更强；",
+   "前胸背板略宽于头、亦无光泽而具细刻纹，前角更圆，两侧曲线使前胸背板向后略变宽；",
+   "雌虫第 6 腹板强烈增大。"
+  ],
+  "genus": "rugitermes",
+  "latin": "Rugitermes rugosus",
+  "source": {
+   "citation": "Hagen, H. A. 1858. Monographie der Termiten. Linnaea Entomologica 12: 1–342.",
+   "id": "S0609",
+   "locator": "p. 63"
+  },
+  "status": "ok",
+  "zh": "皱纹皱白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/rugitermes-rugosus/",
  "rank": "species",
  "subspecies": [],

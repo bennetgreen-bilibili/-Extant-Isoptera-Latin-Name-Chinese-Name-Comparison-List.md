@@ -52,6 +52,63 @@
  },
  "isTypeSpecies": false,
  "latin": "Tiunatermes tapirape",
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节；"
+    ],
+    "head": [
+     "背视头壳宽阔、无缢缩；"
+    ],
+    "labrum": [
+     "上唇宽大于长，前缘圆、侧缘平行、前角圆；"
+    ],
+    "legs": [
+     "前足基节锥形，不形成脊，前表面无隆突；"
+    ],
+    "pronotum": [
+     "前胸背板前叶与后叶同等发达，其间成 90° 角；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节；"
+    ],
+    "fontanelle": [
+     "囟卵形，位于头壳后 1/3；",
+     "头壳表面在囟处不下凹（侧视同一平面）；"
+    ],
+    "head": [
+     "头壳背视近梯形、后缘圆；",
+     "囟卵形，位于头壳后 1/3；",
+     "头壳表面在囟处不下凹（侧视同一平面）；"
+    ],
+    "pronotum": [
+     "前胸背板前叶较后叶发达，前缘圆、不凹入；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁与 Anhangatermes、Cyranotermes 共有 13 节触角、头连鼻长大于 1.90 mm、鼻较长、头壳毛被稀疏；",
+   "与 Anhangatermes 还共有宽大于长的宽阔头形、内颚具明显外缘、鼻端具多数短毛。",
+   "与 Anhangatermes 的区别为：鼻锥形（后者圆柱形）、前足基节前表面无隆突（后者有）、腹部骨片强烈硬化、腹背板覆瓦状（后者骨片未硬化、可透见肠管盘曲、腹背板不覆瓦状）。",
+   "属级检索表（Constantino 2002 增补）即以「鼻锥形；",
+   "前足基节无隆突；",
+   "腹部骨片硬化；",
+   "腹背板覆瓦状」导向本属。"
+  ],
+  "genus": "tiunatermes",
+  "latin": "Tiunatermes tapirape",
+  "source": {
+   "citation": "Carrijo T.F., Cuezzo C. & Santos R.G. 2015. Tiunatermes mariuzani gen. nov. et sp. nov., a new nasute termite from the Brazilian savannah (Isoptera: Termitidae). Austral Entomology 54: 358–365. https://doi.org/10.1111/aen.12137",
+   "id": "S0032",
+   "locator": "pp. 359–360（Genus Tiunatermes gen. nov.: Description / Comparisons）"
+  },
+  "status": "ok",
+  "zh": "塔皮拉佩暗鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/tiunatermes-tapirape/",
  "rank": "species",
  "subspecies": [],

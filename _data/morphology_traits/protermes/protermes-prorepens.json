@@ -1,0 +1,29 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3、4 节很小且等长，第 2 节与第 3、4 节之和等长。"
+   ],
+   "measurements": [
+    "量度（mm）：头长 1.50—1.63，头宽 0.77—0.87，前胸背板长 0.36、宽 0.53—0.63，后足胫节长 0.61—0.73，左上颚长 0.47—0.57。"
+   ],
+   "pilosity": [
+    "被极少量刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘略凹缺。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "protermes",
+ "latin": "Protermes prorepens",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+  "id": "S0075",
+  "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+ },
+ "status": "ok",
+ "zh": "前匍前白蚁"
+}

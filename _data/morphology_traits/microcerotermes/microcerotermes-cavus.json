@@ -1,0 +1,67 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "eyes": [
+    "复眼最大直径 0.22；",
+    "单眼长 0.07；"
+   ],
+   "head": [
+    "头长（至上唇端）0.88—0.91；",
+    "头长（至额唇基缝）0.51—0.55；",
+    "头宽 0.77—0.80；"
+   ],
+   "labrum": [
+    "头长（至上唇端）0.88—0.91；"
+   ],
+   "measurements": [
+    "该批与 M. leai 仅量度不同。",
+    "量度（mm，据该可疑系列）：连翅体长 6.30—7.25；",
+    "去翅体长 4.25—5.25；",
+    "头长（至额唇基缝）0.51—0.55；",
+    "头宽 0.77—0.80；",
+    "前翅长 5.00—5.45；"
+   ],
+   "pronotum": [
+    "前胸背板长 0.36；",
+    "前胸背板宽 0.58；"
+   ],
+   "wings": [
+    "原文称本种有翅成虫无确切标本（Authentic examples of this caste are not known），仅 Wagga Wagga 一批只含兵蚁与工蚁的系列可能属于本种；",
+    "去翅体长 4.25—5.25；",
+    "前翅长 5.00—5.45；",
+    "前翅宽 1.36。"
+   ]
+  },
+  "soldier": {
+   "head": [
+    "头长（至唇基缝）1.39／1.43—1.54；",
+    "头宽 0.84／0.84—0.86；"
+   ],
+   "mandibles": [
+    "比前者小且上颚更细，比后者大且上颚更粗；",
+    "头连上颚长 2.49／2.60—2.78；"
+   ],
+   "measurements": [
+    "量度（mm；",
+    "原文分 Tamworth／Griffith 两列）：体长 4.75／5.40—6.10；",
+    "头长（至唇基缝）1.39／1.43—1.54；",
+    "头宽 0.84／0.84—0.86；"
+   ],
+   "pronotum": [
+    "前胸背板长 0.27／0.29；",
+    "前胸背板宽 0.55／0.60—0.62。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "microcerotermes",
+ "latin": "Microcerotermes cavus",
+ "source": {
+  "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. https://nla.gov.au/nla.obj-911352544",
+  "id": "S0114",
+  "locator": "条目 Microcerotermes cavus sp. nov.（Hill 1942）"
+ },
+ "status": "ok",
+ "zh": "凿洞锯白蚁"
+}

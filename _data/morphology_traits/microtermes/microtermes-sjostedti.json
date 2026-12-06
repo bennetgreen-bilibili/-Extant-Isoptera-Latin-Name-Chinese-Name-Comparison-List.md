@@ -1,0 +1,51 @@
+{
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 15 节，第 3 节小于第 4 节，第 4 节小于第 2 节。",
+    "触角长 1.33 mm；"
+   ],
+   "color": [
+    "头宽卵形，黄色；"
+   ],
+   "head": [
+    "头宽卵形，黄色；"
+   ],
+   "labrum": [
+    "上唇相当长，超过上颚长度之半。"
+   ],
+   "legs": [
+    "后胫节长 0.93 mm；"
+   ],
+   "mandibles": [
+    "上唇相当长，超过上颚长度之半。",
+    "上颚细长，端部弯曲；",
+    "左上颚内缘光滑；",
+    "右上颚内缘有两个齿的微弱迹象，一在中部之外，一近基部结节。",
+    "左上颚长 0.73 mm。"
+   ],
+   "measurements": [
+    "头长 1.63 mm；",
+    "头宽 0.97 mm；",
+    "触角长 1.33 mm；",
+    "前胸背板中部（长）0.43 mm、全长 0.50 mm、宽 0.73 mm；",
+    "后胫节长 0.93 mm；",
+    "左上颚长 0.73 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘凹，后缘略凹。"
+   ]
+  }
+ },
+ "diagnosis": [],
+ "genus": "microtermes",
+ "latin": "Microtermes sjostedti",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. https://hdl.handle.net/2246/852",
+  "id": "S0075",
+  "locator": "条目（Termites-of-the-Belgian-Congo-and-the-Cameroon）"
+ },
+ "status": "ok",
+ "zh": "舍斯泰特小白蚁"
+}

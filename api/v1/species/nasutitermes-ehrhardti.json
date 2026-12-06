@@ -31,6 +31,72 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes ehrhardti",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头壳浅栗褐色，后尘一、觖角、上唇与上颌基部稻草黄色，胸背板灰褐色；",
+     "腹部背板褐色，腹板浅铁锈黄。"
+    ],
+    "eyes": [
+     "复眼大且突出；",
+     "单眼相当大，跟复眼仅略有距离；"
+    ],
+    "head": [
+     "头壳缝弱可见；"
+    ],
+    "measurements": [
+     "量度：体长 21 mm；",
+     "体宽 6 mm；",
+     "头长 1.65 mm；",
+     "自横带前缘至后头 1.15 mm（头宽数字 OCR 模糊，未录）。"
+    ],
+    "pilosity": [
+     "头刚毛不密，体余刚毛较密。"
+    ],
+    "pronotum": [
+     "前胸背板长为其宽的一半，前缘平直，后缘中央凹入。"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "头壳铁锈黄色，鼻端较深；",
+     "体背面黄至铁锈黄至浅褐，腹面与足较淡。"
+    ],
+    "head": [
+     "头壳铁锈黄色，鼻端较深；",
+     "头在鼻基与头顶有几根刚毛；",
+     "鼻背与头顶轮廓成一直线。"
+    ],
+    "measurements": [
+     "（本种兵蚁量度在原文中为对比式描写，未给独立数值，故不录。"
+    ],
+    "pilosity": [
+     "头在鼻基与头顶有几根刚毛；",
+     "腹部背板密被极细毛，板后缘有较长刚毛；"
+    ],
+    "pronotum": [
+     "前胸背板鞍状。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "Holmgren 1910 将其作为 E. Rippertii 的一个形式（forma Ehrhardti）描述；",
+   "今视为独立种。",
+   "有翅成虫体长 21 mm、体宽 6 mm、头长 1.65 mm，觖角 16 节；",
+   "兵蚁头铁锈黄、鼻端较深，觖角 13 或常为 14 节。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes ehrhardti",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+   "id": "S0607",
+   "locator": "pp. 276–277"
+  },
+  "status": "ok",
+  "zh": "埃尔哈特象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-ehrhardti/",
  "rank": "species",
  "subspecies": [],

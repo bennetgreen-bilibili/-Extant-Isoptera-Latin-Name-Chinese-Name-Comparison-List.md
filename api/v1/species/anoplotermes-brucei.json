@@ -31,6 +31,72 @@
  },
  "isTypeSpecies": false,
  "latin": "Anoplotermes brucei",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角黄褐，15 节，第 3 节短。"
+    ],
+    "color": [
+     "雌虫：头深栗褐，密被长毛。",
+     "眼黑色，近圆形，突出；",
+     "后唇基浅栗褐，分两叶，突出，被长毛。",
+     "触角黄褐，15 节，第 3 节短。",
+     "腹部背板栗褐，被长毛。"
+    ],
+    "eyes": [
+     "单眼近椭圆形，上缘突出，与眼的距离略小于其长径。"
+    ],
+    "fontanelle": [
+     "囟透明，圆形。"
+    ],
+    "head": [
+     "雌虫：头深栗褐，密被长毛。",
+     "前胸背板较头略浅，鞍形，两侧圆滑过渡至后缘，密被长毛。",
+     "头长（至上唇端）1.70；",
+     "头宽（眼处）1.40；"
+    ],
+    "labrum": [
+     "头长（至上唇端）1.70；"
+    ],
+    "legs": [
+     "后足胫节长 1.50；"
+    ],
+    "measurements": [
+     "量度（mm）：有翅成虫全长 14.00；",
+     "前翅长 12.00；",
+     "头宽（眼处）1.40；"
+    ],
+    "pronotum": [
+     "前胸背板较头略浅，鞍形，两侧圆滑过渡至后缘，密被长毛。",
+     "前胸背板长（至前角）0.80；",
+     "前胸背板宽 1.40；"
+    ],
+    "wings": [
+     "前翅中脉较近肘脉而远于亚前缘脉，具 2 条分支达翅端；",
+     "肘脉具 10 条支脉达翅下缘，宽度占翅之半。",
+     "脱翅成虫长 7.50；",
+     "前翅长 12.00；",
+     "前翅宽 3.00。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫较 A. pacificus 小，囟（透明）较小，单眼较大且距眼较近；",
+   "与 A. pacificus 在检索表中位置相近。",
+   "Snyder 1926 曾将此虫误定为 A. pacificus。"
+  ],
+  "genus": "anoplotermes",
+  "latin": "Anoplotermes brucei",
+  "source": {
+   "citation": "Snyder, T. E. 1955. Anoplotermes brucei, new species, from Bolivia (Isoptera, Termitidae). Proceedings of the Entomological Society of Washington 57 (6): 299-300. https://archive.org/details/biostor-99270",
+   "id": "S0706",
+   "locator": "pp. 299—300"
+  },
+  "status": "ok",
+  "zh": "布鲁斯解甲白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/anoplotermes-brucei/",
  "rank": "species",
  "subspecies": [],

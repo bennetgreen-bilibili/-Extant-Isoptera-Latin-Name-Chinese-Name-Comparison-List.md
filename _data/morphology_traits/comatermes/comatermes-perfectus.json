@@ -1,0 +1,50 @@
+{
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 14 节；"
+   ],
+   "eyes": [
+    "眼小，径 0.29–0.31 mm，单眼接触复眼；"
+   ],
+   "legs": [
+    "爪间突存在。"
+   ],
+   "mandibles": [
+    "左上颚第一、二缘齿后缘与第三缘齿前缘等长；"
+   ],
+   "pronotum": [
+    "头和前胸背板具极长、细、略波状的毛；",
+    "前胸背板宽于头；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13–14 节，第三节不特化，与第二节等长；"
+   ],
+   "head": [
+    "上颚强，相对头长较短；"
+   ],
+   "mandibles": [
+    "上颚强，相对头长较短；"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽，前缘浅而宽凹；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫翅脉似 Paraneotermes 与 Ceratokalotermes，但头和前胸背板具极长、细而略波状的毛；",
+  "兵蚁与 Ceratokalotermes 的区别是后者头前背面有两个明显叶、前胸背板前缘隆起且深凹，与 Paraneotermes 的区别是后者上颚短而强。"
+ ],
+ "genus": "comatermes",
+ "latin": "Comatermes perfectus",
+ "source": {
+  "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
+  "id": "S0021",
+  "locator": "pp. 341–343"
+ },
+ "status": "ok",
+ "zh": "完美毛白蚁"
+}

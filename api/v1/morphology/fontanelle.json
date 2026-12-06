@@ -1,0 +1,9736 @@
+{
+ "apiVersion": "1",
+ "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
+ "count": 863,
+ "dateModified": "2026-11-21",
+ "entries": [
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "acholotermes",
+   "l": "Acholotermes chirotus",
+   "s": "acholotermes-chirotus",
+   "t": "中斑大小与形状同囟点，颜色与头壳相同；",
+   "z": "短小顺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "acholotermes",
+   "l": "Acholotermes epius",
+   "s": "acholotermes-epius",
+   "t": "囟点小，约为单眼之半，微凹，短卵形，褐色；",
+   "z": "椭囟顺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "acholotermes",
+   "l": "Acholotermes imbellis",
+   "s": "acholotermes-imbellis",
+   "t": "囟点退化、微小，圆形，平坦或微凹，颜色同头壳；中斑椭圆形、微隆起，大于囟点，颜色亦同头壳；",
+   "z": "和平顺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "acholotermes",
+   "l": "Acholotermes tithasus",
+   "s": "acholotermes-tithasus",
+   "t": "中斑为囟点两倍大，平坦，颜色同头壳；",
+   "z": "体大顺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "acorhinotermes",
+   "l": "Acorhinotermes claritae",
+   "s": "acorhinotermes-claritae",
+   "t": "囟点位于上唇基部五分之一处。",
+   "z": "克拉丽塔尖鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "acutidentitermes",
+   "l": "Acutidentitermes osborni",
+   "s": "acutidentitermes-osborni",
+   "t": "头硕大，两侧微凸而近平行，囟较小。",
+   "z": "奥斯本尖齿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "adaiphrotermes",
+   "l": "Adaiphrotermes scapheutes",
+   "s": "adaiphrotermes-scapheutes",
+   "t": "囟点几乎消失，极小，椭圆形，平坦，褐色；",
+   "z": "中凹和白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "aderitotermes",
+   "l": "Aderitotermes fossor",
+   "s": "aderitotermes-fossor",
+   "t": "囟点圆形，平坦，约为单眼大小的一半，黄白色，极明显；中斑椭圆形，平坦，小于囟点，颜色同头壳；",
+   "z": "挖掘谐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "afrosubulitermes",
+   "l": "Afrosubulitermes congoensis",
+   "s": "afrosubulitermes-congoensis",
+   "t": "囟表现为一条细长的窄脊，仅侧光下可见于高度磨光的头壳上，其前方有淡色椭圆斑。",
+   "z": "刚果非锥白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "ahmaditermes",
+   "l": "Ahmaditermes deltocephalus",
+   "s": "ahmaditermes-deltocephalus",
+   "t": "后唇基隆起，长不及宽之半，T纹将头分为三块，囟位于纵横纹的联结处，在头顶中央，T纹之前有数条纵浅沟。",
+   "z": "角头钝颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ahmaditermes",
+   "l": "Ahmaditermes emersoni",
+   "s": "ahmaditermes-emersoni",
+   "t": "囟腺与腺管明显。",
+   "z": "埃默森钝颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ahmaditermes",
+   "l": "Ahmaditermes perisinuosus",
+   "s": "ahmaditermes-perisinuosus",
+   "t": "囟呈狭长裂缝状，侧观其后缘中部低陷；",
+   "z": "近丘额钝颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ahmaditermes",
+   "l": "Ahmaditermes pingnanensis",
+   "s": "ahmaditermes-pingnanensis",
+   "t": "囟居于两复眼之间，呈淡色 Y 形斑。",
+   "z": "屏南钝颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ahmaditermes",
+   "l": "Ahmaditermes sikkimensis",
+   "s": "ahmaditermes-sikkimensis",
+   "t": "囟腺及其管明显。",
+   "z": "锡金钝颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "alyscotermes",
+   "l": "Alyscotermes kilimandjaricus",
+   "s": "alyscotermes-kilimandjaricus",
+   "t": "囟点宽至稍长的卵形，平坦，中部具脊或稍隆起，小于至明显大于单眼，橙黄至深褐；中斑平坦或稍隆起，卵形，小于囟点，颜色同头壳或稍淡；",
+   "z": "乞力马扎罗逃白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "amicotermes",
+   "l": "Amicotermes congoensis",
+   "s": "amicotermes-congoensis",
+   "t": "囟门存在，呈淡斑或浅凹，或缺如。",
+   "z": "刚果善白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "amicotermes",
+   "l": "Amicotermes cristatus",
+   "s": "amicotermes-cristatus",
+   "t": "囟门存在，呈淡斑或浅凹，或缺如。",
+   "z": "冠毛善白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amicotermes",
+   "l": "Amicotermes galenus",
+   "s": "amicotermes-galenus",
+   "t": "中斑圆形，平坦，略小于囟点，颜色同头壳；",
+   "z": "盖伦善白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "amicotermes",
+   "l": "Amicotermes gasteruptus",
+   "s": "amicotermes-gasteruptus",
+   "t": "囟门存在，呈淡斑或缺如。",
+   "z": "腰肠善白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "amicotermes",
+   "l": "Amicotermes ivorensis",
+   "s": "amicotermes-ivorensis",
+   "t": "囟门存在，呈淡斑或浅凹。",
+   "z": "象牙海岸善白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes acinacifer",
+   "s": "amitermes-acinacifer",
+   "t": "侧面观自囟至后头连续弯曲，前方弯曲较浅。",
+   "z": "短刀弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes baluchistanicus",
+   "s": "amitermes-baluchistanicus",
+   "t": "囟点位于前部；",
+   "z": "俾路支弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes beaumonti",
+   "s": "amitermes-beaumonti",
+   "t": "囟不明显，为两复眼之间凹陷中的一条线状裂缝。",
+   "z": "博蒙特弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes belli",
+   "s": "amitermes-belli",
+   "t": "囟点横形，位于前部、后唇基之后不远处；囟点周围略凹。囟点小，前部具卵形延伸。",
+   "z": "贝尔弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes braunsi",
+   "s": "amitermes-braunsi",
+   "t": "雄虫除囟稍大外与雌虫同。",
+   "z": "布劳恩斯弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes darwini",
+   "s": "amitermes-darwini",
+   "t": "头在侧面自囟至后头连续弯曲，前部弯曲较浅；",
+   "z": "达尔文弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes dentosus",
+   "s": "amitermes-dentosus",
+   "t": "囟披针形，具线状延长。",
+   "z": "多齿弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes emersoni",
+   "s": "amitermes-emersoni",
+   "t": "囟突起小，上生一密丛大小不等的淡红色毛。",
+   "z": "埃默森弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes evuncifer",
+   "s": "amitermes-evuncifer",
+   "t": "在 Sjöstedt 描述之外补充：囟长卵形，常部分或完全凹陷，小于单眼；",
+   "z": "完胜弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes excellens",
+   "s": "amitermes-excellens",
+   "t": "囟大、近卵形、略长于宽；",
+   "z": "优秀弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes germanus",
+   "s": "amitermes-germanus",
+   "t": "囟大、长卵形。",
+   "z": "芽弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes hastatus",
+   "s": "amitermes-hastatus",
+   "t": "侧面观上表面平坦，或仅在囟上方折褶与后头之间略弯、随后均匀弯向后头。",
+   "z": "长矛弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes messinae",
+   "s": "amitermes-messinae",
+   "t": "侧面观自囟至后头连续弯曲，前方弯曲较浅。头壳散布较长刚毛，囟附近较密。囟淡色，宽椭圆形，约与单眼等大，微凹，其前方伸出狭窄、两侧平行的淡色延伸区，几乎与囟其余部分等长；",
+   "z": "墨西拿弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes pallidus",
+   "s": "amitermes-pallidus",
+   "t": "囟大，白色显著，宽卵形至三角形；",
+   "z": "苍白弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes paradentatus",
+   "s": "amitermes-paradentatus",
+   "t": "囟点位置靠前，额突弱，具多数毛。",
+   "z": "似具齿弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes parvulus",
+   "s": "amitermes-parvulus",
+   "t": "囟很小，窄卵形，后方略尖；肌肉印痕不显，斜行印痕约自囟前线末端与头壳前缘的中途才可见。",
+   "z": "幼小弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes pavidus",
+   "s": "amitermes-pavidus",
+   "t": "囟宽卵形，具线状延长。",
+   "z": "胆小弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes perelegans",
+   "s": "amitermes-perelegans",
+   "t": "囟大，具小的长卵形延长。",
+   "z": "真帅弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes silvestrianus",
+   "s": "amitermes-silvestrianus",
+   "t": "头相对低平，囟区无 A. emersoni 那样的突起。",
+   "z": "西尔韦斯特里弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes snyderi",
+   "s": "amitermes-snyderi",
+   "t": "头自侧缘与后缘向上隆起成高的穹顶状中央区，前四分之一以约 45° 的角向下倾斜，仅中央由低而斜、略不规则的囟突所标示；红毛散布，囟突区尤其囟孔周围毛多而大。",
+   "z": "斯奈德弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes somaliensis",
+   "s": "amitermes-somaliensis",
+   "t": "囟淡色，宽椭圆形至近圆形，略小于单眼，弱凹；",
+   "z": "索马里弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes spinifer",
+   "s": "amitermes-spinifer",
+   "t": "囟小于单眼，极弱下凹，其前方伸出很小的淡色延伸区，两侧各有一条短、浅、分叉的沟；",
+   "z": "具刺弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes truncatidens",
+   "s": "amitermes-truncatidens",
+   "t": "侧面观自囟至后头连续弯曲，前方较浅。头壳除囟周围外几无毛。囟椭圆形，前端有狭窄小淡色延伸区，微凹；额部有两条自囟延伸区近腹端分出的浅色小沟；",
+   "z": "畸齿弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes unidentatus",
+   "s": "amitermes-unidentatus",
+   "t": "侧面观自囟至后头连续弯曲，前方弯曲较浅。",
+   "z": "单齿弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "ampoulitermes",
+   "l": "Ampoulitermes wynaadensis",
+   "s": "ampoulitermes-wynaadensis",
+   "t": "囟腺小，具一细管通至喙端。囟板长形，半透明白色。",
+   "z": "维纳德安瓿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anacanthotermes",
+   "l": "Anacanthotermes macrocephalus",
+   "s": "anacanthotermes-macrocephalus",
+   "t": "颅缝存在，囟点缺。",
+   "z": "大头无刺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anaorotermes",
+   "l": "Anaorotermes echinocolon",
+   "s": "anaorotermes-echinocolon",
+   "t": "囟几成三角形；",
+   "z": "海胆肠无戟白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ancistrotermes",
+   "l": "Ancistrotermes pakistanicus",
+   "s": "ancistrotermes-pakistanicus",
+   "t": "囟微小，仅隐约可见。",
+   "z": "巴基斯坦钩白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anenteotermes",
+   "l": "Anenteotermes amachetus",
+   "s": "anenteotermes-amachetus",
+   "t": "中斑圆形，小于囟点，平坦，颜色同头壳；",
+   "z": "无刀无甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anenteotermes",
+   "l": "Anenteotermes ateuchestes",
+   "s": "anenteotermes-ateuchestes",
+   "t": "囟点椭圆形、平坦，约为单眼大小的一半，黄色而显著；中斑短椭圆形，平或微隆起，小于囟点，颜色同头壳；",
+   "z": "无锐无甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anenteotermes",
+   "l": "Anenteotermes cnaphorus",
+   "s": "anenteotermes-cnaphorus",
+   "t": "囟点长椭圆形，轮廓不整，不甚明显，被刚毛覆盖，与单眼等大或略小，微凹，褐色；",
+   "z": "笨神无甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anenteotermes",
+   "l": "Anenteotermes disluctans",
+   "s": "anenteotermes-disluctans",
+   "t": "囟点约为单眼长度的一半，颇窄的椭圆形，平坦或微凹，黄色；中斑短椭圆形，小于囟点，平坦，颜色同头壳；",
+   "z": "不斗无甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anenteotermes",
+   "l": "Anenteotermes hemerus",
+   "s": "anenteotermes-hemerus",
+   "t": "囟点短椭圆形，约为单眼的一半，微凹，褐色；中斑椭圆形，平坦，小于囟点，颜色同头壳；",
+   "z": "肱骨无甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anenteotermes",
+   "l": "Anenteotermes improcinctus",
+   "s": "anenteotermes-improcinctus",
+   "t": "囟点很小，长椭圆形，平坦或微凹，褐色，部分标本中几近消失；",
+   "z": "无备无甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anenteotermes",
+   "l": "Anenteotermes improelatans",
+   "s": "anenteotermes-improelatans",
+   "t": "囟点退化，平坦，呈微小椭圆斑，较头色稍淡；中斑圆形平坦，略大于囟点，与头同色；",
+   "z": "不变无甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anenteotermes",
+   "l": "Anenteotermes nanus",
+   "s": "anenteotermes-nanus",
+   "t": "囟点微小、椭圆形、平坦，较头色稍淡；中斑椭圆形，与囟点约等大，着于小突起上而略隆起，与头同色；",
+   "z": "侏儒无甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anenteotermes",
+   "l": "Anenteotermes polyscolus",
+   "s": "anenteotermes-polyscolus",
+   "t": "头壳乌贼褐色，囟点上方较深；囟点椭圆形至长椭圆形，略小于单眼，略凹陷，黄色；中斑椭圆形，平坦，小于囟点，与头同色；",
+   "z": "多魁无甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "angulitermes",
+   "l": "Angulitermes acutus",
+   "s": "angulitermes-acutus",
+   "t": "囟点位于额突下方，囟腺大而显著。囟点不明显。",
+   "z": "锋利角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "angulitermes",
+   "l": "Angulitermes akhorisainensis",
+   "s": "angulitermes-akhorisainensis",
+   "t": "囟板小，纵向，缝状。",
+   "z": "艾豪瑞赛恩角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "angulitermes",
+   "l": "Angulitermes ceylonicus",
+   "s": "angulitermes-ceylonicus",
+   "t": "囟点位于额突内缘基部，横列，大。头缝与囟点很不明显。",
+   "z": "锡兰角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "angulitermes",
+   "l": "Angulitermes dehraensis",
+   "s": "angulitermes-dehraensis",
+   "t": "囟板半透明白色，圆形。囟板长，线状，裂缝状；囟点周围头顶略凹。",
+   "z": "德拉敦角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "angulitermes",
+   "l": "Angulitermes fletcheri",
+   "s": "angulitermes-fletcheri",
+   "t": "囟板淡色，圆形，半透明。",
+   "z": "弗莱彻角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "angulitermes",
+   "l": "Angulitermes jodhpurensis",
+   "s": "angulitermes-jodhpurensis",
+   "t": "囟点不明显。囟板细小、圆形，位于头顶中央。",
+   "z": "焦特布尔角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "angulitermes",
+   "l": "Angulitermes nepalensis",
+   "s": "angulitermes-nepalensis",
+   "t": "囟位于额突下方，突出，被毛较头部稀疏，囟腺大而明显。",
+   "z": "尼泊尔角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "angulitermes",
+   "l": "Angulitermes obtusus",
+   "s": "angulitermes-obtusus",
+   "t": "囟点位于额突下方，囟腺大。囟板小，卵形。",
+   "z": "迟钝角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "angulitermes",
+   "l": "Angulitermes truncatus",
+   "s": "angulitermes-truncatus",
+   "t": "额突基方有被毛的囟凹。",
+   "z": "伤残角白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes bahamensis",
+   "s": "anoplotermes-bahamensis",
+   "t": "头多色浅，囟不明显。囟或很靠后，或位于头中部；",
+   "z": "巴哈马解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes banksi",
+   "s": "anoplotermes-banksi",
+   "t": "囟小而明显。",
+   "z": "班克斯解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes bolivianus",
+   "s": "anoplotermes-bolivianus",
+   "t": "囟透明、显著，为头顶上的近椭圆形裂口。",
+   "z": "玻利维亚解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes brucei",
+   "s": "anoplotermes-brucei",
+   "t": "囟透明，圆形。",
+   "z": "布鲁斯解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes fumosus",
+   "s": "anoplotermes-fumosus",
+   "t": "囟为头盖缝基部、单眼后方中央的不显斑点，位置较 ater 更靠前；",
+   "z": "烟色解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes hondurensis",
+   "s": "anoplotermes-hondurensis",
+   "t": "囟为眼间宽凹中的不显斑点。",
+   "z": "洪都拉斯解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes howardi",
+   "s": "anoplotermes-howardi",
+   "t": "囟不显，为头顶凹中的大椭圆形板。",
+   "z": "霍华德解甲白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes inopinatus",
+   "s": "anoplotermes-inopinatus",
+   "t": "头多色浅，囟不明显。囟或很靠后，或位于头中部；",
+   "z": "意外解甲白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes janus",
+   "s": "anoplotermes-janus",
+   "t": "头多色浅，囟不明显。囟或很靠后，或位于头中部；",
+   "z": "门神解甲白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes meridianus",
+   "s": "anoplotermes-meridianus",
+   "t": "头多色浅，囟不明显。囟或很靠后，或位于头中部；",
+   "z": "南方解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes parvus",
+   "s": "anoplotermes-parvus",
+   "t": "囟小而不清，位于凹陷内的线状斑，较 A. gracilis 更近头后缘。",
+   "z": "小解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes pyriformis",
+   "s": "anoplotermes-pyriformis",
+   "t": "囟大、透明、梨形，略小于单眼；",
+   "z": "梨形解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes rotundus",
+   "s": "anoplotermes-rotundus",
+   "t": "囟为头顶橙色边缘凹陷中透明、圆形、显著隆起的斑点，略小于一个单眼。",
+   "z": "球形解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes subterraneus",
+   "s": "anoplotermes-subterraneus",
+   "t": "囟约与单眼同大，白色而显著。",
+   "z": "地下解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes susanae",
+   "s": "anoplotermes-susanae",
+   "t": "囟卵形，很小。",
+   "z": "苏珊解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anoplotermes",
+   "l": "Anoplotermes tenebrosus",
+   "s": "anoplotermes-tenebrosus",
+   "t": "囟为小型黄色隆起；",
+   "z": "黑暗解甲白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes angustatus",
+   "s": "apicotermes-angustatus",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "狭窄尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes arquieri",
+   "s": "apicotermes-arquieri",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "阿奎尔尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes desneuxi",
+   "s": "apicotermes-desneuxi",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "德纳尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes emersoni",
+   "s": "apicotermes-emersoni",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "埃默森尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes goesswaldi",
+   "s": "apicotermes-goesswaldi",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "格斯瓦尔德尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes kisantuensis",
+   "s": "apicotermes-kisantuensis",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "基桑图尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes lamani",
+   "s": "apicotermes-lamani",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "拉曼尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes occultus",
+   "s": "apicotermes-occultus",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "隐蔽尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes porifex",
+   "s": "apicotermes-porifex",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "具孔尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes rimulifex",
+   "s": "apicotermes-rimulifex",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "裂缝尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes tragardhi",
+   "s": "apicotermes-tragardhi",
+   "t": "囟小但明显，周围无毛。囟板约在头中部；",
+   "z": "特雷高尖白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "araujotermes",
+   "l": "Araujotermes parvellus",
+   "s": "araujotermes-parvellus",
+   "t": "囟（fontanelle）呈缝状，约与单眼等长，末端分叉；",
+   "z": "长毛阿劳若白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes acholus",
+   "s": "astalotermes-acholus",
+   "t": "头壳深乌贼褐色，囟点上方极深。",
+   "z": "阿彻鲁斯无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes benignus",
+   "s": "astalotermes-benignus",
+   "t": "囟点小，褐色，长椭圆形，中部有弱脊，向前伸入一中沟而穿过中斑；",
+   "z": "仁慈无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes brevior",
+   "s": "astalotermes-brevior",
+   "t": "囟点状或裂隙状，相当深地下凹。",
+   "z": "短小无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes comis",
+   "s": "astalotermes-comis",
+   "t": "囟点小，椭圆形，平坦，不明显，与头同色；中斑长椭圆形，大小约与囟点相当，亦与头同色；",
+   "z": "友好无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes concilians",
+   "s": "astalotermes-concilians",
+   "t": "囟孔小，卵形，较周围额区略淡；",
+   "z": "团结无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes empodius",
+   "s": "astalotermes-empodius",
+   "t": "中斑短椭圆形，极微隆起，与囟点等大，深乌贼褐色；",
+   "z": "棘头无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes eumenus",
+   "s": "astalotermes-eumenus",
+   "t": "囟点椭圆形，平坦，退化，较头色稍淡；中斑大小与形状似囟点，与头同色；",
+   "z": "蜾蠃无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes hapalus",
+   "s": "astalotermes-hapalus",
+   "t": "中斑近圆形，平坦，与囟点等大，褐色；",
+   "z": "哈帕勒斯无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes ignavus",
+   "s": "astalotermes-ignavus",
+   "t": "囟点几与单眼等大，长椭圆形，平坦或略下陷，褐色；",
+   "z": "懒惰无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes impedians",
+   "s": "astalotermes-impedians",
+   "t": "中斑椭圆形，平坦，小于囟点，褐色；",
+   "z": "慢行无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes irrixosus",
+   "s": "astalotermes-irrixosus",
+   "t": "中斑椭圆形，平坦，与囟点等大或稍小，颜色同头壳；",
+   "z": "和平无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes mitis",
+   "s": "astalotermes-mitis",
+   "t": "中斑圆形，平坦，小于囟点，乌贼褐色；",
+   "z": "温和无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes murcus",
+   "s": "astalotermes-murcus",
+   "t": "囟点椭圆形，轮廓不清，约为单眼之半，平或微凹，色同头壳；中斑圆形、平，稍小于囟点，同色；",
+   "z": "懦弱无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes obstructus",
+   "s": "astalotermes-obstructus",
+   "t": "囟点长椭圆形，略短于单眼，微凹，褐色；",
+   "z": "阻碍无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astalotermes",
+   "l": "Astalotermes quietus",
+   "s": "astalotermes-quietus",
+   "t": "中斑圆形至长椭圆，退化至略小于囟点，平或微隆，色同头壳。",
+   "z": "宁静无利器白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astratotermes",
+   "l": "Astratotermes aneristus",
+   "s": "astratotermes-aneristus",
+   "t": "囟点仅略小于单眼，长椭圆，微隆，黄褐；中斑椭圆，约为囟点之半，微隆，色同头壳；",
+   "z": "赞比亚无刃白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astratotermes",
+   "l": "Astratotermes apocnetus",
+   "s": "astratotermes-apocnetus",
+   "t": "囟点小于单眼之半，略呈不规则椭圆，微凹或中部成脊，深栗褐；中斑与囟点等大，微隆或近于平，短椭圆，色同头壳；",
+   "z": "小凶无刃白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astratotermes",
+   "l": "Astratotermes hilarus",
+   "s": "astratotermes-hilarus",
+   "t": "囟点几与单眼等大，微隆，短椭圆，褐色；",
+   "z": "高兴无刃白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astratotermes",
+   "l": "Astratotermes mansuetus",
+   "s": "astratotermes-mansuetus",
+   "t": "囟点略小于单眼，圆形，平，淡黄褐；中斑圆形，小于囟点之半，微隆，褐色；",
+   "z": "驯服无刃白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astratotermes",
+   "l": "Astratotermes pacatus",
+   "s": "astratotermes-pacatus",
+   "t": "囟点中等大小，但小于单眼之半，椭圆，平，淡褐；",
+   "z": "平静无刃白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "astratotermes",
+   "l": "Astratotermes prosenus",
+   "s": "astratotermes-prosenus",
+   "t": "囟点颇大，略小于单眼，圆形或略宽于长，轮廓有时不规整，平或微凹，黄白至淡黄褐；中斑圆形，平，小于囟点，褐色；",
+   "z": "大型无刃白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ateuchotermes",
+   "l": "Ateuchotermes ctenopher",
+   "s": "ateuchotermes-ctenopher",
+   "t": "囟点小于单眼之半，大致圆形，轮廓不清，平或微凹，淡黄褐；",
+   "z": "梳肠无锐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ateuchotermes",
+   "l": "Ateuchotermes muricatus",
+   "s": "ateuchotermes-muricatus",
+   "t": "中斑圆形，平坦，小于囟点，略淡于头壳；",
+   "z": "胆怯无锐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ateuchotermes",
+   "l": "Ateuchotermes pectinatus",
+   "s": "ateuchotermes-pectinatus",
+   "t": "囟点远小于单眼，圆形至短卵形，轮廓不清，平或微凹，色同头壳；中斑圆形或宽卵形，平或微隆，与囟点等大或略大，色同头壳；",
+   "z": "梳痕无锐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ateuchotermes",
+   "l": "Ateuchotermes rastratus",
+   "s": "ateuchotermes-rastratus",
+   "t": "囟点大致圆形，微凹，远小于单眼，淡黄褐；中斑圆形，平，小于囟点，色同头壳；",
+   "z": "耙痕无锐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ateuchotermes",
+   "l": "Ateuchotermes retifaciens",
+   "s": "ateuchotermes-retifaciens",
+   "t": "中斑卵形，平，大小几与囟点相等，较头壳略浅；",
+   "z": "刚果无锐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ateuchotermes",
+   "l": "Ateuchotermes sentosus",
+   "s": "ateuchotermes-sentosus",
+   "t": "囟点约为单眼之半，不规则的短卵形，平，褐色；中斑短卵形，平，小于囟点，色同头壳；",
+   "z": "多刺无锐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ateuchotermes",
+   "l": "Ateuchotermes spinulatus",
+   "s": "ateuchotermes-spinulatus",
+   "t": "囟点大致圆形而有呈三角形的倾向，微凹，小于单眼之半，黄褐；中斑圆形，平，略小于囟点，色同头壳；",
+   "z": "小刺无锐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ateuchotermes",
+   "l": "Ateuchotermes tranquillus",
+   "s": "ateuchotermes-tranquillus",
+   "t": "囟点短卵形，平或微凹，有时几与单眼等大，较头壳略浅；中斑短卵形，远小于囟点，平或微隆，色同头壳；",
+   "z": "宁静无锐白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "atlantitermes",
+   "l": "Atlantitermes guarinim",
+   "s": "atlantitermes-guarinim",
+   "t": "囟长形，前端分叉；",
+   "z": "好斗阿特拉斯白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "atlantitermes",
+   "l": "Atlantitermes ibitiriguara",
+   "s": "atlantitermes-ibitiriguara",
+   "t": "囟长形，前端分叉；",
+   "z": "具锯阿特拉斯白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "atlantitermes",
+   "l": "Atlantitermes kirbyi",
+   "s": "atlantitermes-kirbyi",
+   "t": "囟长形，前端分叉；",
+   "z": "柯比阿特拉斯白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "atlantitermes",
+   "l": "Atlantitermes stercophilus",
+   "s": "atlantitermes-stercophilus",
+   "t": "囟长形，前端分叉；",
+   "z": "喜粪阿特拉斯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "australitermes",
+   "l": "Australitermes dilucidus",
+   "s": "australitermes-dilucidus",
+   "t": "囟点长，狭卵形，末端无明显分叉。",
+   "z": "清晰澳大利亚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "australitermes",
+   "l": "Australitermes insignitus",
+   "s": "australitermes-insignitus",
+   "t": "囟点小、线状。",
+   "z": "易辨澳大利亚白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "basidentitermes",
+   "l": "Basidentitermes amicus",
+   "s": "basidentitermes-amicus",
+   "t": "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。",
+   "z": "友善基齿白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "basidentitermes",
+   "l": "Basidentitermes aurivillii",
+   "s": "basidentitermes-aurivillii",
+   "t": "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。",
+   "z": "奥里维尔基齿白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "basidentitermes",
+   "l": "Basidentitermes demoulini",
+   "s": "basidentitermes-demoulini",
+   "t": "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。",
+   "z": "德穆兰基齿白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "basidentitermes",
+   "l": "Basidentitermes mactus",
+   "s": "basidentitermes-mactus",
+   "t": "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。",
+   "z": "荣耀基齿白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "basidentitermes",
+   "l": "Basidentitermes mactus mactus",
+   "s": "basidentitermes-mactus-mactus",
+   "t": "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。",
+   "z": "指名亚种"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "basidentitermes",
+   "l": "Basidentitermes mactus supera",
+   "s": "basidentitermes-mactus-supera",
+   "t": "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。",
+   "z": "上亚种"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "basidentitermes",
+   "l": "Basidentitermes potens",
+   "s": "basidentitermes-potens",
+   "t": "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。",
+   "z": "强壮基齿白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "basidentitermes",
+   "l": "Basidentitermes trilobatus",
+   "s": "basidentitermes-trilobatus",
+   "t": "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。",
+   "z": "三裂基齿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "baucaliotermes",
+   "l": "Baucaliotermes hainesi",
+   "s": "baucaliotermes-hainesi",
+   "t": "囟在两性形状不同：一型小、淡色、呈不规则 Y 形，另一型呈梯形、侧臂自前角伸出且末端略膨大；两性囟后方均有一平滑浅凹区，色泽与头壳其余部分相同。",
+   "z": "海恩斯细颈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "bulbitermes",
+   "l": "Bulbitermes borneensis",
+   "s": "bulbitermes-borneensis",
+   "t": "囟（fenestra）颇不明显。",
+   "z": "婆罗瓢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "bulbitermes",
+   "l": "Bulbitermes debadiliporum",
+   "s": "bulbitermes-debadiliporum",
+   "t": "囟腺与腺管可见。囟板显著、卵形；",
+   "z": "德巴迪利普瓢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "bulbitermes",
+   "l": "Bulbitermes gedeensis",
+   "s": "bulbitermes-gedeensis",
+   "t": "囟腺与囟管明显。",
+   "z": "格德瓢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "bulbitermes",
+   "l": "Bulbitermes parapusillus",
+   "s": "bulbitermes-parapusillus",
+   "t": "囟板椭圆形、突出。囟板显著而大，宽椭圆形，前缘内凹，前侧角尖。",
+   "z": "似极小瓢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "bulbitermes",
+   "l": "Bulbitermes prabhae",
+   "s": "bulbitermes-prabhae",
+   "t": "囟板显著，大于单眼，其前方具 4 个点状小斑。",
+   "z": "普拉巴瓢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "bulbitermes",
+   "l": "Bulbitermes sarawakensis",
+   "s": "bulbitermes-sarawakensis",
+   "t": "囟孔大而长。",
+   "z": "砂拉越瓢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cavitermes",
+   "l": "Cavitermes tuberosus",
+   "s": "cavitermes-tuberosus",
+   "t": "囟小而不明显。",
+   "z": "肉瘤腔白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ceylonitermellus",
+   "l": "Ceylonitermellus hantanae",
+   "s": "ceylonitermellus-hantanae",
+   "t": "囟板发亮，位于头中央。囟点大而清晰，长椭圆形。",
+   "z": "汉塔娜小锡兰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ceylonitermellus",
+   "l": "Ceylonitermellus kotuae",
+   "s": "ceylonitermellus-kotuae",
+   "t": "囟点近白色，长圆形，前部略加宽，前缘在横缝水平呈 V 形凹。",
+   "z": "科图瓦小锡兰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "ceylonitermellus",
+   "l": "Ceylonitermellus sahyadriensis",
+   "s": "ceylonitermellus-sahyadriensis",
+   "t": "额缝与囟点均不清楚，上唇淡黄。",
+   "z": "萨亚德里小锡兰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "ceylonitermes",
+   "l": "Ceylonitermes escherichi",
+   "s": "ceylonitermes-escherichi",
+   "t": "囟板弱，三角形。",
+   "z": "埃舍里希锡兰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "ceylonitermes",
+   "l": "Ceylonitermes indicola",
+   "s": "ceylonitermes-indicola",
+   "t": "囟板小，近白色。",
+   "z": "印度锡兰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "constrictotermes",
+   "l": "Constrictotermes cavifrons",
+   "s": "constrictotermes-cavifrons",
+   "t": "囟呈缝状，端部分叉，与单眼等长。",
+   "z": "凹额缩白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "convexitermes",
+   "l": "Convexitermes manni",
+   "s": "convexitermes-manni",
+   "t": "囟呈缝状，长于单眼，端部分叉。",
+   "z": "曼凸白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes acinaciformis acinaciformis",
+   "s": "coptotermes-acinaciformis-acinaciformis",
+   "t": "囟小、开口具几丁质环，几乎位于后唇基后缘；",
+   "z": "指名亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes acinaciformis raffrayi",
+   "s": "coptotermes-acinaciformis-raffrayi",
+   "t": "囟小，开口具几丁质环，位于后唇基后缘稍下。",
+   "z": "拉夫雷亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes amanii",
+   "s": "coptotermes-amanii",
+   "t": "囟大，几乎位于上唇基部；囟极小、圆形、微凸，约与复眼下缘同一水平；",
+   "z": "阿马尼乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes boetonensis",
+   "s": "coptotermes-boetonensis",
+   "t": "囟开口小（0.13 mm），具几丁质环、不凸出；",
+   "z": "博顿乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes ceylonicus",
+   "s": "coptotermes-ceylonicus",
+   "t": "头黄褐，囟区更浅；囟开口恰位于后唇基后缘之后；",
+   "z": "锡兰乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes cyclocoryphus",
+   "s": "coptotermes-cyclocoryphus",
+   "t": "囟毛多为左右各两根，偶有一侧三根或一根。圆型头背呈圆形，前端稍收，囟脊梯形，囟口半圆而后仰，侧观成拱形；长型头背作长圆形，较圆型者狭长而侧观较高，上唇较长，后颏窄长、最窄处在基部五分之二，囟较窄而高。",
+   "z": "圆头乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes dimorphus",
+   "s": "coptotermes-dimorphus",
+   "t": "头部仅少数长毛，囟孔一对毛，上唇仅一对端毛；囟孔内缘近半圆，侧观上端略后倾；",
+   "z": "二型乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes dobonicus",
+   "s": "coptotermes-dobonicus",
+   "t": "囟孔开口朝前并略向下倾；",
+   "z": "多波乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes dreghorni",
+   "s": "coptotermes-dreghorni",
+   "t": "头长（至囟点）1.39—1.54；",
+   "z": "雷德霍恩乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes emersoni",
+   "s": "coptotermes-emersoni",
+   "t": "头仅在囟两侧各有一根毛；囟开口卵形，恰位于后唇基之后；",
+   "z": "埃默森乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes formosanus",
+   "s": "coptotermes-formosanus",
+   "t": "囟孔上窄下宽呈卵圆形，大而显著，位于头前端一个微突的短管上，朝向前方。",
+   "z": "台湾乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes frenchi",
+   "s": "coptotermes-frenchi",
+   "t": "头长卵形、前部明显收窄，囟相当大、具明显的几丁质边缘；囟白、缝状，几位于中部；",
+   "z": "弗伦奇乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes grandis",
+   "s": "coptotermes-grandis",
+   "t": "囟孔两侧多数各两根刚毛，触角窝至囟孔间多数一根，少数一侧有一根而另一侧缺；囟呈短管延出，背观不见孔口，囟孔近圆形。",
+   "z": "大头乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes guangdongensis",
+   "s": "coptotermes-guangdongensis",
+   "t": "囟孔侧缘毛两对，前胸背板中区毛约十根。",
+   "z": "广东乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes gulangyuensis",
+   "s": "coptotermes-gulangyuensis",
+   "t": "囟孔椭圆形，呈短管凸出，背观不见孔口，侧观稍近垂直。",
+   "z": "鼓浪屿乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes hainanensis",
+   "s": "coptotermes-hainanensis",
+   "t": "头部毛被稀疏，囟孔两对毛，囟孔与触角窝之间有毛，上唇有端毛与亚端毛，中区毛一般可见两对，前胸背板毛较稀疏。囟孔内缘近三角形，其高略短于宽，侧观顶部略后倾；",
+   "z": "海南乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes kishori",
+   "s": "coptotermes-kishori",
+   "t": "囟开口圆形、具角质环，几位于上颚基部水平；",
+   "z": "基绍乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes longistriatus",
+   "s": "coptotermes-longistriatus",
+   "t": "囟孔两侧各两根刚毛，个别标本一侧仅一根；囟孔至触角窝之间有一根或缺；背观不见孔口，囟口呈前狭后宽的三角形。",
+   "z": "长带乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes melanoistriatus",
+   "s": "coptotermes-melanoistriatus",
+   "t": "头部与胸部背面毛少，囟孔两侧各两根毛，囟孔与触角窝之间各一根，上唇端部有一对端毛与一对亚端毛，中区一对，腹部背缘散布少许短毛。囟孔近圆形。",
+   "z": "黑带乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes michaelseni",
+   "s": "coptotermes-michaelseni",
+   "t": "囟开口较小，具领状边缘并向后外翻；囟极小、微凸，几位于中部；",
+   "z": "米夏埃尔森乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes minutissimus",
+   "s": "coptotermes-minutissimus",
+   "t": "囟（fontanelle）管状，较小，其开口外缘不外突。",
+   "z": "最小乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes monosetosus",
+   "s": "coptotermes-monosetosus",
+   "t": "囟孔两侧多数各一根刚毛，个别一侧缺；囟管较短，背观可见孔口，囟口近椭圆形。",
+   "z": "单毛乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes ochraceus",
+   "s": "coptotermes-ochraceus",
+   "t": "头被毛稀疏，囟孔毛 2 对，前胸背板中区长毛不足 10 根。",
+   "z": "黄赭乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes sepangensis",
+   "s": "coptotermes-sepangensis",
+   "t": "囟孔位于头前部，为圆形几丁质开孔，周围略隆起。",
+   "z": "赛庞乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes shanghaiensis",
+   "s": "coptotermes-shanghaiensis",
+   "t": "囟孔内缘呈三角形，其底部宽与高近相等，侧观口缘几乎垂直。",
+   "z": "上海乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes sinabangensis",
+   "s": "coptotermes-sinabangensis",
+   "t": "囟较大，后部弱消失，几乎触及后唇基。",
+   "z": "锡纳邦乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes travians",
+   "s": "coptotermes-travians",
+   "t": "上唇基上方有一宽的隆起，止于一个大的囟孔。",
+   "z": "南亚乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes varicapitatus",
+   "s": "coptotermes-varicapitatus",
+   "t": "囟孔两侧各两根明显刚毛，触角窝至囟孔间多数一根，头部几乎无毛，中区有分散短刚毛，腹部背板毛较长而较密。囟管呈短管延出，背观不见孔口，囟口近三角形。",
+   "z": "异头乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cornicapritermes",
+   "l": "Cornicapritermes mucronatus",
+   "s": "cornicapritermes-mucronatus",
+   "t": "额部锥状突前指，远超上颚基部，端部略上翘，端前下方有一小瘤，似为囟孔开口。",
+   "z": "尖锐角扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "crenetermes",
+   "l": "Crenetermes albotarsalis",
+   "s": "crenetermes-albotarsalis",
+   "t": "前方有一被细毛围绕的囟点凹；头略具毛，稍长于宽，向前的颚部三角形延长，中等大小，略扁，具一很小的长形囟点凹，凹前有一小突起；",
+   "z": "白跗刻痕白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "crepititermes",
+   "l": "Crepititermes verruculosus",
+   "s": "crepititermes-verruculosus",
+   "t": "囟略深于头壳其余部分、不显著；",
+   "z": "多疣响白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes daulti",
+   "s": "cryptotermes-daulti",
+   "t": "囟与单眼缺，但两侧各具一枚卵形眼斑。",
+   "z": "道尔特堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cubitermes",
+   "l": "Cubitermes pretorianus",
+   "s": "cubitermes-pretorianus",
+   "t": "头长约较宽大 1/4，后角圆形，两侧近平行，额部在囟孔上方略呈圆形隆起；",
+   "z": "比勒陀利亚方白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cubitermes",
+   "l": "Cubitermes tenuiceps",
+   "s": "cubitermes-tenuiceps",
+   "t": "囟位于一大凹腔内，腔大，四周环生密集刚毛；",
+   "z": "细头方白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cucurbitermes",
+   "l": "Cucurbitermes sinensis",
+   "s": "cucurbitermes-sinensis",
+   "t": "象鼻瘦长而呈管状，鼻端囟孔似一透明点，侧观鼻端与后头约在同一水平，中间略凹。",
+   "z": "中华葫白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cylindrotermes",
+   "l": "Cylindrotermes caata",
+   "s": "cylindrotermes-caata",
+   "t": "囟椭圆形、大、略突出，位于复眼后半部的高度。",
+   "z": "骨痂圆筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cylindrotermes",
+   "l": "Cylindrotermes flangiatus",
+   "s": "cylindrotermes-flangiatus",
+   "t": "囟卵形、中等大小、突出，位于复眼后半部的高度。",
+   "z": "凸缘圆筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cylindrotermes",
+   "l": "Cylindrotermes nordenskioldi",
+   "s": "cylindrotermes-nordenskioldi",
+   "t": "囟点小而圆，颜色较头壳稍浅。",
+   "z": "努登舍尔德圆筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cylindrotermes",
+   "l": "Cylindrotermes parvignathus",
+   "s": "cylindrotermes-parvignathus",
+   "t": "囟椭圆形、小、不突出，位于复眼后缘连线的高度。",
+   "z": "小颚圆筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes achankovili",
+   "s": "dicuspiditermes-achankovili",
+   "t": "囟点横置，位于额部倾斜的基部；枕囟距 1.92–2.00 mm；囟板圆形，直径 0.075–0.10 mm。囟板大、卵形、似单眼，最小直径 0.10 mm；囟点周围头背不凹陷。",
+   "z": "阿坚柯维尔突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes boseae",
+   "s": "dicuspiditermes-boseae",
+   "t": "头壳黄色，后部及囟点周围略浅；囟点横置，位于自后缘约 4/5 头长处。囟板小、卵形、凹陷，长 0.05–0.075 mm。",
+   "z": "鲍斯突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes cornutella",
+   "s": "dicuspiditermes-cornutella",
+   "t": "囟点小，位于额坡前部。",
+   "z": "小角突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes gravelyi",
+   "s": "dicuspiditermes-gravelyi",
+   "t": "囟腺较大，延伸至稍过头部中央。囟点周围不凹陷；",
+   "z": "格雷夫利突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes hutsoni",
+   "s": "dicuspiditermes-hutsoni",
+   "t": "囟点小，穿刺状。头阔卵形、扁平，囟点甚显著，形成底平的卵形凹坑。",
+   "z": "赫特森突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes incola",
+   "s": "dicuspiditermes-incola",
+   "t": "囟点横置，位于额坡上距后缘约 4/5 头长处。囟点区稍凹陷。囟板卵形至圆形，直径 0.10-0.17 mm。囟板半透明，长而窄，长 0.075-0.10 mm。",
+   "z": "栖息突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes laetus",
+   "s": "dicuspiditermes-laetus",
+   "t": "囟位于峰突与上唇之间的中点后方；囟呈长圆形；",
+   "z": "明亮突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes makhamensis",
+   "s": "dicuspiditermes-makhamensis",
+   "t": "囟小、圆形；",
+   "z": "玛堪突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes obtusus",
+   "s": "dicuspiditermes-obtusus",
+   "t": "囟点横置，位于额面倾斜基部。囟片圆至卵形，为半透明斑，径 0.05–0.07 mm。囟片狭呈缝状，半透明，长 0.05–0.06 mm。",
+   "z": "迟钝突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes sisiri",
+   "s": "dicuspiditermes-sisiri",
+   "t": "头壳黄色，囟点周围发白；囟点横置、几丁质化，位于额面倾斜的前部，距后缘约为头长的 5/6 处。",
+   "z": "西西尔突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "dihoplotermes",
+   "l": "Dihoplotermes inusitatus",
+   "s": "dihoplotermes-inusitatus",
+   "t": "头在囟周围略凹；囟延长呈梨形，略长于单眼宽度。",
+   "z": "非凡双戟白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "dolichorhinotermes",
+   "l": "Dolichorhinotermes longilabius",
+   "s": "dolichorhinotermes-longilabius",
+   "t": "囟小，位于两单眼连线上。囟前方有数条向后下方倾斜的深色皱纹。",
+   "z": "长唇狭鼻白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes acicularis",
+   "s": "drepanotermes-acicularis",
+   "t": "囟非常明显；",
+   "z": "细长镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes barretti",
+   "s": "drepanotermes-barretti",
+   "t": "囟非常明显；",
+   "z": "巴雷特镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes basidens",
+   "s": "drepanotermes-basidens",
+   "t": "囟非常明显；",
+   "z": "基齿镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes bellator",
+   "s": "drepanotermes-bellator",
+   "t": "囟非常明显；",
+   "z": "勇士镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes brevis",
+   "s": "drepanotermes-brevis",
+   "t": "囟非常明显；",
+   "z": "短小镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes calabyi",
+   "s": "drepanotermes-calabyi",
+   "t": "囟非常明显；",
+   "z": "卡拉比镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes columellaris",
+   "s": "drepanotermes-columellaris",
+   "t": "囟非常明显；",
+   "z": "小柱镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes corax",
+   "s": "drepanotermes-corax",
+   "t": "囟非常明显；",
+   "z": "乌黑镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes crassidens",
+   "s": "drepanotermes-crassidens",
+   "t": "囟非常明显；",
+   "z": "厚齿镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes daliensis",
+   "s": "drepanotermes-daliensis",
+   "t": "囟很不明显。",
+   "z": "戴利镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes dibolia",
+   "s": "drepanotermes-dibolia",
+   "t": "囟非常明显；",
+   "z": "狄波拉镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes diversicolor",
+   "s": "drepanotermes-diversicolor",
+   "t": "囟非常明显；",
+   "z": "多色镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes gayi",
+   "s": "drepanotermes-gayi",
+   "t": "囟非常明显；",
+   "z": "盖伊镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes hamulus",
+   "s": "drepanotermes-hamulus",
+   "t": "囟非常明显；",
+   "z": "小钩镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes hilli",
+   "s": "drepanotermes-hilli",
+   "t": "囟非常明显；",
+   "z": "希尔镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes invasor",
+   "s": "drepanotermes-invasor",
+   "t": "囟非常明显；",
+   "z": "入侵镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes magnificus",
+   "s": "drepanotermes-magnificus",
+   "t": "囟非常明显；",
+   "z": "巨大镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes paradoxus",
+   "s": "drepanotermes-paradoxus",
+   "t": "囟非常明显；",
+   "z": "奇异镰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes phoenix",
+   "s": "drepanotermes-phoenix",
+   "t": "囟非常明显；",
+   "z": "凤凰镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes rubriceps",
+   "s": "drepanotermes-rubriceps",
+   "t": "囟很小，披针形，前端分叉。",
+   "z": "红头镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes septentrionalis",
+   "s": "drepanotermes-septentrionalis",
+   "t": "囟宽卵形，约与单眼同大、同形，向前有短的模糊延伸。",
+   "z": "北方镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes tamminensis",
+   "s": "drepanotermes-tamminensis",
+   "t": "囟很大，宽卵形。",
+   "z": "塔明镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ekphysotermes",
+   "l": "Ekphysotermes pelatus",
+   "s": "ekphysotermes-pelatus",
+   "t": "与后者之别为：头更大，复眼更大，囟披针形，触角 16 节；",
+   "z": "脱皮瘤突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "engelitermes",
+   "l": "Engelitermes zambo",
+   "s": "engelitermes-zambo",
+   "t": "侧视额面在囟附近隆起并呈波状起伏；囟小、几乎不可辨；囟小、圆形，位于两单眼之间；头前侧方在囟前具两片新月形斑。",
+   "z": "赞博恩格尔白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "eremotermes",
+   "l": "Eremotermes arctus",
+   "s": "eremotermes-arctus",
+   "t": "头如 Mirotermes，短柱状，具一明显、圆钝的额突，额突之下为相当大的囟孔；头被毛，囟周围毛较密；囟腺很大，向后伸达颈后。",
+   "z": "短窄漠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "eremotermes",
+   "l": "Eremotermes dehraduni",
+   "s": "eremotermes-dehraduni",
+   "t": "囟点位于额突之下，显著，具几丁质环；后头至囟点距离 0.80 mm；囟片显著、小、狭长，半透明，位于中央略偏后。",
+   "z": "德拉敦漠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "eremotermes",
+   "l": "Eremotermes fletcheri",
+   "s": "eremotermes-fletcheri",
+   "t": "囟点圆形、显著，位于额面倾斜的起点；囟腺大而长，后头至囟点距离 0.85 mm。囟点不明显。囟片稍长，发白，位于中央。",
+   "z": "弗莱彻漠白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "eremotermes",
+   "l": "Eremotermes indicatus",
+   "s": "eremotermes-indicatus",
+   "t": "头如 Mirotermes，短柱状，具一明显、圆钝的额突，额突之下为相当大的囟孔；头被毛，囟周围毛较密；囟腺很大，向后伸达颈后。",
+   "z": "指示漠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "eremotermes",
+   "l": "Eremotermes madrasicus",
+   "s": "eremotermes-madrasicus",
+   "t": "囟点显著，位于额面倾斜的起点，后头至囟点距离 0.75–0.80 mm；囟腺大而显著。囟点不明显。",
+   "z": "马德拉斯漠白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "eremotermes",
+   "l": "Eremotermes nanus",
+   "s": "eremotermes-nanus",
+   "t": "头如 Mirotermes，短柱状，具一明显、圆钝的额突，额突之下为相当大的囟孔；头被毛，囟周围毛较密；囟腺很大，向后伸达颈后。",
+   "z": "侏儒漠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "eremotermes",
+   "l": "Eremotermes neoparadoxalis",
+   "s": "eremotermes-neoparadoxalis",
+   "t": "囟点明显，位于额面倾斜起始处，后头至囟点距 0.60–0.75 mm。囟点不明显。囟板长，白色。",
+   "z": "新奇异漠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "eremotermes",
+   "l": "Eremotermes paradoxalis",
+   "s": "eremotermes-paradoxalis",
+   "t": "囟点显著，位于额突之下；囟腺大，呈长形至纺锤形。囟板稍长，白色，位于中央。",
+   "z": "奇异漠白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "eremotermes",
+   "l": "Eremotermes senegalensis",
+   "s": "eremotermes-senegalensis",
+   "t": "头如 Mirotermes，短柱状，具一明显、圆钝的额突，额突之下为相当大的囟孔；头被毛，囟周围毛较密；囟腺很大，向后伸达颈后。",
+   "z": "塞内加尔漠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "euchilotermes",
+   "l": "Euchilotermes tensus",
+   "s": "euchilotermes-tensus",
+   "t": "囟孔上方伸出一粗厚、凸起、被短毛的突起，直达上颚基部水平；",
+   "z": "拉长真唇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "euchilotermes",
+   "l": "Euchilotermes tensus tensus",
+   "s": "euchilotermes-tensus-tensus",
+   "t": "囟孔上方突起粗厚、凸起，达上颚基部水平；",
+   "z": "指名亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes dentatus",
+   "s": "euhamitermes-dentatus",
+   "t": "囟点不明显。囟板白色，透明，呈圆形斑，直径 0.10 mm，位于背中部。",
+   "z": "具齿亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes guizhouensis",
+   "s": "euhamitermes-guizhouensis",
+   "t": "额区微凹，囟小点状而明显，约在近端部三分之一处；",
+   "z": "贵州亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes hamatus",
+   "s": "euhamitermes-hamatus",
+   "t": "囟点不明显。囟点小，圆形，透明，位于中央。",
+   "z": "多毛亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes indicus",
+   "s": "euhamitermes-indicus",
+   "t": "囟点不明显。",
+   "z": "印度亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes kanhaensis",
+   "s": "euhamitermes-kanhaensis",
+   "t": "囟点与头盖缝不明显。囟点不明显。囟点小，圆形。",
+   "z": "甘哈亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes karnatakensis",
+   "s": "euhamitermes-karnatakensis",
+   "t": "囟点不明显。",
+   "z": "卡纳塔克亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes lighti",
+   "s": "euhamitermes-lighti",
+   "t": "囟点不明显。囟板不明显，但具一透明圆形小斑，直径 0.05 mm。囟板小，卵形，最大直径 0.08 mm。",
+   "z": "莱特亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes microcephalus",
+   "s": "euhamitermes-microcephalus",
+   "t": "囟椭圆而低凹，囟前有淡色小圆点；",
+   "z": "小头亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes quadratceps",
+   "s": "euhamitermes-quadratceps",
+   "t": "囟点状而微突；囟椭圆，囟前无淡色圆斑；",
+   "z": "方头亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes urbanii",
+   "s": "euhamitermes-urbanii",
+   "t": "囟板周围微凹；囟板前方有一微小浅色隆起斑，两单眼前方各一卵形斑。囟板卵形，颇大（长 0.13，宽 0.09–0.10 mm），凹陷。",
+   "z": "乌尔巴尼亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes wittmeri",
+   "s": "euhamitermes-wittmeri",
+   "t": "囟板周围凹陷；囟板前方有一微小浅色斑，两单眼上方各一模糊卵形斑。囟板小，凹陷，半透明，圆至卵形（0.05–0.07 × 0.04–0.05 mm）。",
+   "z": "威特默亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes yunnanensis",
+   "s": "euhamitermes-yunnanensis",
+   "t": "囟椭圆而低凹，囟前有一群淡色小斑；",
+   "z": "云南亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "eurytermes",
+   "l": "Eurytermes assmuthi",
+   "s": "eurytermes-assmuthi",
+   "t": "囟点小（直径 0.03 mm），白色，半透明，斑点状，位于头顶背方。囟点小，圆形，白色斑点状（直径 0.05 mm），位于头顶背方中部稍后。",
+   "z": "阿斯穆斯宽白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "eurytermes",
+   "l": "Eurytermes assmuthi assmuthi",
+   "s": "eurytermes-assmuthi-assmuthi",
+   "t": "囟点小，直径 0.03 mm，白色半透明，呈斑点状，位于头顶背方。囟点小，圆形，白色斑点状，直径 0.05 mm，位于头顶背方中部稍后。",
+   "z": "指名亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "eurytermes",
+   "l": "Eurytermes boveni",
+   "s": "eurytermes-boveni",
+   "t": "囟点不显，无眼与单眼。囟点半透明，圆形，位于头顶背方中部（直径 0.10–0.13 mm）。囟点小，圆形，白色点状，位于头顶背方中部（直径 0.03–0.06 mm）。",
+   "z": "博文宽白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "eurytermes",
+   "l": "Eurytermes buddha",
+   "s": "eurytermes-buddha",
+   "t": "囟点白色，半透明，长形，位于背方中部。",
+   "z": "大佛宽白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "eurytermes",
+   "l": "Eurytermes ceylonicus",
+   "s": "eurytermes-ceylonicus",
+   "t": "囟点大，卵形，似单眼（最大直径 0.15，最小直径 0.10 mm），位于头顶背方中部。",
+   "z": "锡兰宽白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "eurytermes",
+   "l": "Eurytermes mohana",
+   "s": "eurytermes-mohana",
+   "t": "囟几乎不显；囟明显，很靠后，故中部横带相当长。",
+   "z": "莫罕娜宽白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "eurytermes",
+   "l": "Eurytermes topslipensis",
+   "s": "eurytermes-topslipensis",
+   "t": "囟圆而小，径 0.07。",
+   "z": "托普斯利普宽白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "eutermellus",
+   "l": "Eutermellus bipartitus",
+   "s": "eutermellus-bipartitus",
+   "t": "头淡黄，无囟点，光滑有光泽，具少量长毛；",
+   "z": "两段小真白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "fastigitermes",
+   "l": "Fastigitermes jucundus",
+   "s": "fastigitermes-jucundus",
+   "t": "头顶在囟孔开口上方的隆起更向前伸；",
+   "z": "可爱峰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "firmitermes",
+   "l": "Firmitermes abyssinicus",
+   "s": "firmitermes-abyssinicus",
+   "t": "囟小而不显。",
+   "z": "阿比西尼亚坚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "fulleritermes",
+   "l": "Fulleritermes tenebricus",
+   "s": "fulleritermes-tenebricus",
+   "t": "头囟窗与有翅成虫者相似但较小，唇基稍膨胀；",
+   "z": "阴暗富勒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "furculitermes",
+   "l": "Furculitermes brevimalatus",
+   "s": "furculitermes-brevimalatus",
+   "t": "头宽卵形、表面平滑，仅囟孔周围有细微刻纹；囟孔长形，位于头面一短窄凹窝内；",
+   "z": "短颚叉白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "furculitermes",
+   "l": "Furculitermes cubitalis",
+   "s": "furculitermes-cubitalis",
+   "t": "头宽卵形、表面平滑，仅囟孔周围有细微刻纹；囟孔长形，位于头面一短窄凹窝内；",
+   "z": "急弯叉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "genuotermes",
+   "l": "Genuotermes spinifer",
+   "s": "genuotermes-spinifer",
+   "t": "囟不明显，呈头背面的小裂缝；",
+   "z": "具脊膝白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "globitermes",
+   "l": "Globitermes globosus",
+   "s": "globitermes-globosus",
+   "t": "囟孔约在头中部，不明显，具囟孔板；囟孔约在头中部；囟孔不明显，位于中部稍后；",
+   "z": "球形球白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "globitermes",
+   "l": "Globitermes minor",
+   "s": "globitermes-minor",
+   "t": "头近圆形，囟小但可见，囟的前方有一个小斑；",
+   "z": "小球白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes besarensis",
+   "s": "glyptotermes-besarensis",
+   "t": "囟门与单眼缺；",
+   "z": "贝萨树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "grallatotermes",
+   "l": "Grallatotermes africanus",
+   "s": "grallatotermes-africanus",
+   "t": "囟板三角形、白色、几位于中央。",
+   "z": "非洲高跷白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "grallatotermes",
+   "l": "Grallatotermes grallator",
+   "s": "grallatotermes-grallator",
+   "t": "头近卵形，宽几与长等，颅缝显著，囟板近卵形、几位于中央。",
+   "z": "高跷高跷白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "grallatotermes",
+   "l": "Grallatotermes grallatoriformis",
+   "s": "grallatotermes-grallatoriformis",
+   "t": "囟板小，卵形。",
+   "z": "似高跷高跷白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "grallatotermes",
+   "l": "Grallatotermes niger",
+   "s": "grallatotermes-niger",
+   "t": "囟板 V 形，白色。",
+   "z": "黑色高跷白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "grallatotermes",
+   "l": "Grallatotermes weyeri",
+   "s": "grallatotermes-weyeri",
+   "t": "囟淡色，略呈 T 形。",
+   "z": "韦耶高跷白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "grigiotermes",
+   "l": "Grigiotermes hageni",
+   "s": "grigiotermes-hageni",
+   "t": "囟小、几不可见；囟小至中等，位于复眼水平；",
+   "z": "哈根灰白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "grigiotermes",
+   "l": "Grigiotermes piassava",
+   "s": "grigiotermes-piassava",
+   "t": "囟小、几不可见；囟小至中等，位于复眼水平；",
+   "z": "皮亚萨瓦灰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "hapsidotermes",
+   "l": "Hapsidotermes harrisi",
+   "s": "hapsidotermes-harrisi",
+   "t": "囟为很窄的条纹状黄斑，其正前方另有小圆形黄斑；",
+   "z": "哈里斯络白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "hapsidotermes",
+   "l": "Hapsidotermes orbus",
+   "s": "hapsidotermes-orbus",
+   "t": "囟线状，无次裂，约与单眼等长。",
+   "z": "孤儿络白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "heimitermes",
+   "l": "Heimitermes laticeps",
+   "s": "heimitermes-laticeps",
+   "t": "头厚而硕大，具分散刚毛，额部与两侧较密，囟附近有少数短毛；",
+   "z": "宽头埃姆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "hesperotermes",
+   "l": "Hesperotermes infrequens",
+   "s": "hesperotermes-infrequens",
+   "t": "囟线状，具次裂，长于单眼。",
+   "z": "罕见西澳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes balwanti",
+   "s": "heterotermes-balwanti",
+   "t": "囟极小，通入一褐色小管，位于中纵沟基部。",
+   "z": "巴尔万特异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes cardini",
+   "s": "heterotermes-cardini",
+   "t": "囟为复眼后一条线上的淡色、微隆的圆点。",
+   "z": "卡丁异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes ceylonicus",
+   "s": "heterotermes-ceylonicus",
+   "t": "囟点微小、圆形，开口于头顶前三分之一处一小管的末端。囟点不明显。囟点微小，位于头顶中部。",
+   "z": "锡兰异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes convexinotatus",
+   "s": "heterotermes-convexinotatus",
+   "t": "囟不如 tenuis 大，为复眼后一条线上的淡色、微隆的圆点。",
+   "z": "凸背异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes ferox",
+   "s": "heterotermes-ferox",
+   "t": "囟点甚小但相当明显，与复眼后缘成一线。",
+   "z": "好斗异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes gertrudae",
+   "s": "heterotermes-gertrudae",
+   "t": "囟极小、圆形。",
+   "z": "格特鲁德异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes indicola",
+   "s": "heterotermes-indicola",
+   "t": "囟不明显，具褐色管；囟腺区淡黄。囟小、点状、圆形。",
+   "z": "印度异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes platycephalus",
+   "s": "heterotermes-platycephalus",
+   "t": "头（Fig. 74）两侧近平行，有时后部稍窄，囟点区微凹，前背突明显。囟点不很明显。囟点小，圆形，中度明显。",
+   "z": "宽头异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes tenuior",
+   "s": "heterotermes-tenuior",
+   "t": "囟很不明显；",
+   "z": "细长异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "hirtitermes",
+   "l": "Hirtitermes spinocephalus",
+   "s": "hirtitermes-spinocephalus",
+   "t": "囟点三角形；",
+   "z": "刺头多毛白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "hodotermes",
+   "l": "Hodotermes mossambicus",
+   "s": "hodotermes-mossambicus",
+   "t": "头大、略圆、方形或短矩形，浅或深黄红色，无囟腔；",
+   "z": "莫桑比克草白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "homallotermes",
+   "l": "Homallotermes foraminifer",
+   "s": "homallotermes-foraminifer",
+   "t": "囟孔窄而不明。",
+   "z": "具孔平白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "homallotermes",
+   "l": "Homallotermes pilosus",
+   "s": "homallotermes-pilosus",
+   "t": "囟位于额倾斜基部的一浅凹内，微小、圆形。囟微小，点状。",
+   "z": "多毛平白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "hoplognathotermes",
+   "l": "Hoplognathotermes subterraneus",
+   "s": "hoplognathotermes-subterraneus",
+   "t": "头大、厚，比宽长约 1/4，后角宽圆，向上至囟点相当凸，前方近平，下方凸，囟点极小。头近圆形，背有少数（4+4）毛，囟窗淡色、相当大而圆，唇基强烈膨胀、比宽长一半，具中毛与两根前毛。",
+   "z": "土栖锐颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes ataramensis",
+   "s": "hospitalitermes-ataramensis",
+   "t": "囟板长形，半透明白色。",
+   "z": "阿特兰须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes blairi",
+   "s": "hospitalitermes-blairi",
+   "t": "囟管与囟腺显著。囟板近卵形或略长，半透明。",
+   "z": "布莱尔须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes damenglongensis",
+   "s": "hospitalitermes-damenglongensis",
+   "t": "头顶具Y形缝线，囟明显，作圆点状。",
+   "z": "大勐龙须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes hospitalis",
+   "s": "hospitalitermes-hospitalis",
+   "t": "囟孔小于一个单眼。",
+   "z": "寄宿须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes irianensis",
+   "s": "hospitalitermes-irianensis",
+   "t": "囟腺与囟管显著。",
+   "z": "伊里安查亚须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes jepsoni",
+   "s": "hospitalitermes-jepsoni",
+   "t": "囟板白色、半透明、长形。",
+   "z": "杰普森须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes kali",
+   "s": "hospitalitermes-kali",
+   "t": "囟腺与囟管不明显。囟点为一块白色半透明、窄长的板所覆盖，位于两额缝交汇处、稍凹。囟点同大型工蚁。",
+   "z": "卡尔须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes madrasi",
+   "s": "hospitalitermes-madrasi",
+   "t": "囟板长形、带白色。",
+   "z": "马德拉斯须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes monoceros",
+   "s": "hospitalitermes-monoceros",
+   "t": "囟板稍长、白色。囟板长形、乳白色。",
+   "z": "独角须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes nicobarensis",
+   "s": "hospitalitermes-nicobarensis",
+   "t": "囟腺不明显。囟门为一白色半透明狭长片覆盖，位于两额缝交会处中央，微凹。头近方形、略宽于长，Y 缝显著，囟门同大型工蚁；",
+   "z": "尼科巴须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes umbrinus",
+   "s": "hospitalitermes-umbrinus",
+   "t": "囟不清楚，其周围及横带前部凹陷；囟很大，黄白色，大于单眼。",
+   "z": "赭色须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "hyleotermes",
+   "l": "Hyleotermes brevipilus",
+   "s": "hyleotermes-brevipilus",
+   "t": "两型囟均位于头壳后半、色淡，侧视微凹；囟显著、裂隙状；",
+   "z": "短毛森林白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "hypotermes",
+   "l": "Hypotermes makhamensis",
+   "s": "hypotermes-makhamensis",
+   "t": "囟明显，宽卵形，位于单眼（眼点）水平之下。",
+   "z": "玛堪地白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "hypotermes",
+   "l": "Hypotermes obscuriceps",
+   "s": "hypotermes-obscuriceps",
+   "t": "囟点小而圆、带白色，不隆起。",
+   "z": "暗头地白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "hypotermes",
+   "l": "Hypotermes winifredi",
+   "s": "hypotermes-winifredi",
+   "t": "囟点小而圆，为带白色斑点（直径 0.08 mm）。",
+   "z": "威尼弗雷德地白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "hypotermes",
+   "l": "Hypotermes xenotermitis",
+   "s": "hypotermes-xenotermitis",
+   "t": "囟板小、圆形、半透明，仅在强光下可见。囟点微小、圆形，不隆起。",
+   "z": "氙地白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "hypotermes",
+   "l": "Hypotermes yingjiangensis",
+   "s": "hypotermes-yingjiangensis",
+   "t": "头两侧平行或前部狭窄，额部平坦，囟呈点状；头宽卵形，囟明显而略高起，单眼颇大；",
+   "z": "盈江地白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "ibitermes",
+   "l": "Ibitermes inflatus",
+   "s": "ibitermes-inflatus",
+   "t": "头后部与两侧约 7–10 根刚毛，囟点周围 6–15 根短毛。",
+   "z": "高唇基地球白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "incolitermes",
+   "l": "Incolitermes pumilus",
+   "s": "incolitermes-pumilus",
+   "t": "囟点很不明显。",
+   "z": "侏儒子民白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "indotermes",
+   "l": "Indotermes isodentatus",
+   "s": "indotermes-isodentatus",
+   "t": "囟是大形圆坑，位于头顶正中。",
+   "z": "等齿印白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "indotermes",
+   "l": "Indotermes menggarensis",
+   "s": "indotermes-menggarensis",
+   "t": "囟明显，位置稍近后端；",
+   "z": "勐戛印白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "indotermes",
+   "l": "Indotermes yunnanensis",
+   "s": "indotermes-yunnanensis",
+   "t": "复眼很小，囟明显；",
+   "z": "云南印白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "invasitermes",
+   "l": "Invasitermes insitivus",
+   "s": "invasitermes-insitivus",
+   "t": "囟由一个小卵形前孔与一个小的、分离的、球状近黑色后部组成（不像西澳种那样为一条细长的缝）；",
+   "z": "候补闯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "isognathotermes",
+   "l": "Isognathotermes minitabundus",
+   "s": "isognathotermes-minitabundus",
+   "t": "囟腔大、裸露、方圆，具刚毛环；该种介于 Isognathotermes fungifaber 与 I. zenkeri 之间，区别于二者的是上颚几乎直、仅端部内弯，以及囟腔如同 fungifaber 那样敞开（额顶不隆起突出）；",
+   "z": "威吓等颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "jugositermes",
+   "l": "Jugositermes tuberculatus",
+   "s": "jugositermes-tuberculatus",
+   "t": "囟腺开口仅呈一点状，位于中线略前；",
+   "z": "具瘤岗白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "krishnacapritermes",
+   "l": "Krishnacapritermes dineshan",
+   "s": "krishnacapritermes-dineshan",
+   "t": "囟横宽，囟腺大；",
+   "z": "迪内尚克里希纳扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "krishnacapritermes",
+   "l": "Krishnacapritermes maitii",
+   "s": "krishnacapritermes-maitii",
+   "t": "囟点横置，位于前方；囟腺大，延伸超过头中部。囟板卵形，标记不明显。头壳近圆形，囟点周围凹陷；囟板大、卵形，略大于单眼，比头壳稍深。",
+   "z": "迈蒂克里希纳扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "krishnacapritermes",
+   "l": "Krishnacapritermes manikandan",
+   "s": "krishnacapritermes-manikandan",
+   "t": "囟横宽，囟腺大；",
+   "z": "马尼坎丹克里希纳扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "krishnacapritermes",
+   "l": "Krishnacapritermes thakuri",
+   "s": "krishnacapritermes-thakuri",
+   "t": "囟点横置，位于额坡倾斜处；后头至囟点距离与头长之比 0.78；",
+   "z": "塔库尔克里希纳扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "labiocapritermes",
+   "l": "Labiocapritermes distortus",
+   "s": "labiocapritermes-distortus",
+   "t": "囟点微小，位于额坡基部（囟点至头后缘距离 1.10-1.33 mm，囟点距离与至上颚基部头长之比 0.71-0.76）。囟板较大、半透明，直径 0.09-0.10 mm。囟点小、点状、半透明。",
+   "z": "扭曲唇扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "labiocapritermes",
+   "l": "Labiocapritermes ghatensis",
+   "s": "labiocapritermes-ghatensis",
+   "t": "侧面观额部平缓下倾，囟小，囟腺亦小。",
+   "z": "高止唇扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "labiocapritermes",
+   "l": "Labiocapritermes microcephalus",
+   "s": "labiocapritermes-microcephalus",
+   "t": "侧面观额部平缓下倾，囟小，囟腺亦小。",
+   "z": "小头唇扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "labiocapritermes",
+   "l": "Labiocapritermes wayanadensis",
+   "s": "labiocapritermes-wayanadensis",
+   "t": "侧面观额部平缓下倾，囟小，囟腺亦小。",
+   "z": "瓦亚纳德唇扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "labiotermes",
+   "l": "Labiotermes brevilabius",
+   "s": "labiotermes-brevilabius",
+   "t": "囟点不显，呈缝状并下凹，长约为宽的 4—5 倍。",
+   "z": "短唇厚唇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "labiotermes",
+   "l": "Labiotermes labralis",
+   "s": "labiotermes-labralis",
+   "t": "囟孔色浅，明显，三角形。",
+   "z": "细唇厚唇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "labritermes",
+   "l": "Labritermes buttelreepeni",
+   "s": "labritermes-buttelreepeni",
+   "t": "囟沟比 aequalis 略清晰。",
+   "z": "巴特里彭唇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "labritermes",
+   "l": "Labritermes emersoni",
+   "s": "labritermes-emersoni",
+   "t": "囟点小，圆形。",
+   "z": "埃默森唇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes atrior",
+   "s": "lacessititermes-atrior",
+   "t": "囟明显，长形；囟很窄，呈裂缝状；",
+   "z": "暗黑怒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes batavus",
+   "s": "lacessititermes-batavus",
+   "t": "囟不明显，裂隙状。",
+   "z": "荷兰怒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes cuphus",
+   "s": "lacessititermes-cuphus",
+   "t": "囟不明显，裂隙状。",
+   "z": "驼身怒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes holmgreni",
+   "s": "lacessititermes-holmgreni",
+   "t": "头形如原图 3a，囟所在中央区明显下陷；囟宽过单眼之半。",
+   "z": "霍姆格伦怒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes jacobsoni",
+   "s": "lacessititermes-jacobsoni",
+   "t": "各型头均卵形、长大于宽，囟明显、长过于宽的两倍；大工蚁的囟界限很清楚，小工蚁的界限线弥散。囟呈一亮纹，周围有数条极弱的同心线，其前有一道弱脊状隆起。",
+   "z": "雅各布森怒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes kolapisensis",
+   "s": "lacessititermes-kolapisensis",
+   "t": "囟不明显，裂隙状。",
+   "z": "戈拉皮斯怒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes lacessitiformis",
+   "s": "lacessititermes-lacessitiformis",
+   "t": "囟呈裂缝状，外围一圈细卵形线，略隆起；",
+   "z": "似紧张怒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes longinasus",
+   "s": "lacessititermes-longinasus",
+   "t": "囟不明显，裂隙状。",
+   "z": "长鼻怒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes palawanensis",
+   "s": "lacessititermes-palawanensis",
+   "t": "囟窄，呈裂缝状，囟周围区域仅略微下陷。",
+   "z": "巴拉望怒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes ransoneti",
+   "s": "lacessititermes-ransoneti",
+   "t": "区别在中胸背板后方突起圆钝而非角状，中胸与后胸背板的切口很弱，卵形略隆起的囟周围下凹较强。",
+   "z": "兰森埃特怒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes saraiensis",
+   "s": "lacessititermes-saraiensis",
+   "t": "囟不明显，裂隙状。",
+   "z": "萨赖怒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes thailandicus",
+   "s": "lacessititermes-thailandicus",
+   "t": "囟不明显，裂隙状。",
+   "z": "泰国怒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "lacessititermes",
+   "l": "Lacessititermes yamanei",
+   "s": "lacessititermes-yamanei",
+   "t": "囟不明显，裂隙状。",
+   "z": "山根怒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "leptomyxotermes",
+   "l": "Leptomyxotermes doriae",
+   "s": "leptomyxotermes-doriae",
+   "t": "囟裂隙状，前方不明确分叉。",
+   "z": "多利亚薄喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "leucopitermes",
+   "l": "Leucopitermes leucops",
+   "s": "leucopitermes-leucops",
+   "t": "囟位于中部稍后；",
+   "z": "白脸白脸白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes quadratus",
+   "s": "lophotermes-quadratus",
+   "t": "囟小、卵形，具次延长。在次囟前缘与额斑前缘之间具两条淡色斜线纹。",
+   "z": "方形小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "macrognathotermes",
+   "l": "Macrognathotermes sunteri",
+   "s": "macrognathotermes-sunteri",
+   "t": "囟点周围具许多金黄色毛。囟点线状、窄，单眼长大于囟点。",
+   "z": "森特长颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "macrosubulitermes",
+   "l": "Macrosubulitermes greavesi",
+   "s": "macrosubulitermes-greavesi",
+   "t": "囟为浅色狭缝、前端分叉、短于单眼；",
+   "z": "格里夫斯大锥白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes acrocephalus",
+   "s": "macrotermes-acrocephalus",
+   "t": "侧观头背缘呈丘状拱起，囟位于高点之后，后颏突出；小兵体色略淡，头亚长方形，囟在中点之后，上唇较狭；",
+   "z": "隆头大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes aleemi",
+   "s": "macrotermes-aleemi",
+   "t": "囟点点状、圆形，位于头中部稍后。囟点为圆形透明斑（直径 0.15 mm）。",
+   "z": "阿利姆大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes annandalei",
+   "s": "macrotermes-annandalei",
+   "t": "后颏狭长并弯向腹方，囟细小。",
+   "z": "土垄大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes barneyi",
+   "s": "macrotermes-barneyi",
+   "t": "囟很小，位于头中点附近；头背面相当平，自囟处渐向前下方倾斜。",
+   "z": "黄翅大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes bellicosus",
+   "s": "macrotermes-bellicosus",
+   "t": "额平，不在囟周围凹陷；囟明显，位于一个小隆起的顶端，其前方没有中脊（与 M. natalensis 相反）。",
+   "z": "勇猛大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes carbonarius",
+   "s": "macrotermes-carbonarius",
+   "t": "囟点几乎不可辨，其前有两个凹陷点；头顶微凹，中央有突出的囟点。",
+   "z": "炭色大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes chaiglomi",
+   "s": "macrotermes-chaiglomi",
+   "t": "头毛极稀：后唇基前缘一对刚毛，囟之后略远处另一对；囟微小、圆形，位于中部略前。",
+   "z": "蔡格洛姆大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes chebalingensis",
+   "s": "macrotermes-chebalingensis",
+   "t": "囟呈点状，位于头中点之前，侧观头背缘在囟处高高拱起，额区平坦而稍凹，头底缘与后颏后段明显凸出。",
+   "z": "车八岭大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes choui",
+   "s": "macrotermes-choui",
+   "t": "头亚梯形，长约为宽的一点三倍，后缘近平直，囟在中点；",
+   "z": "周氏大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes constrictus",
+   "s": "macrotermes-constrictus",
+   "t": "头亚长方形，长约为宽的一点二至一点三倍，后侧角宽圆，囟在中点；侧观头背缘在囟处稍拱，后颏稍突出。",
+   "z": "缢颏大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes convulsionarius",
+   "s": "macrotermes-convulsionarius",
+   "t": "囟点小、圆形，位于头中部。囟点圆而大。囟点小，极微隆起。",
+   "z": "震撼大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes declivatus",
+   "s": "macrotermes-declivatus",
+   "t": "囟小而圆，位于前半部；",
+   "z": "箕头大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes denticulatus",
+   "s": "macrotermes-denticulatus",
+   "t": "囟居头之中部偏前。头卵圆形，中部最宽，上颚细长近直，上唇舌状而透明端圆钝，囟与眼俱不显；",
+   "z": "细齿大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes falciger",
+   "s": "macrotermes-falciger",
+   "t": "囟区凹陷，背面观马蹄形或 U 形；囟明显，周围有短毛，前方接一条明显中脊。",
+   "z": "镰刀大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes gilvus",
+   "s": "macrotermes-gilvus",
+   "t": "囟点小、微小、圆形，位于头中部稍前。囟点微小、圆形，位于头中部。囟点小、稍隆起，位于头背中部。",
+   "z": "暗黄大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes guangxiensis",
+   "s": "macrotermes-guangxiensis",
+   "t": "囟近中央，点状凹入，眼点小而清晰；囟在背面中央，圆形突出；",
+   "z": "广西大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes hainanensis",
+   "s": "macrotermes-hainanensis",
+   "t": "囟在中部稍前，为褐色小点；",
+   "z": "海南大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes herus",
+   "s": "macrotermes-herus",
+   "t": "囟不很突出但宽，位置相当靠后（约在头长 35% 处），其前方接一条中脊。囟明显，其前方有一条弱脊；囟突出，围以短毛，其前方接一条小而圆的纵脊。",
+   "z": "优势大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes hopini",
+   "s": "macrotermes-hopini",
+   "t": "囟点微小、圆形，位于头中部。囟板小、近横卵形、半透明，长 0.13 mm。",
+   "z": "和平大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes incisus",
+   "s": "macrotermes-incisus",
+   "t": "囟红色小点，眼在触角窝后下方；",
+   "z": "凹缘大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes ivorensis",
+   "s": "macrotermes-ivorensis",
+   "t": "囟小而明显。",
+   "z": "象牙海岸大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes jinghongensis",
+   "s": "macrotermes-jinghongensis",
+   "t": "囟在中点，侧观背缘与后颏均微拱；",
+   "z": "景洪大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes khajuriai",
+   "s": "macrotermes-khajuriai",
+   "t": "囟点微小、圆形，具褐色几丁质环，通向一小管，位于头中部稍前。囟点同大型兵蚁而更小，位于头中部之后。背面前囟点处稍隆起、其后凹陷。囟板圆形（直径 0.08 mm），位于中部稍后。",
+   "z": "哈贾瑞大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes lilljeborgi",
+   "s": "macrotermes-lilljeborgi",
+   "t": "囟不明显，仅表现为头中央的一处凹陷；",
+   "z": "利勒伯格大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes longiceps",
+   "s": "macrotermes-longiceps",
+   "t": "囟在中部稍前，为小褐圆点；囟与眼皆不显。",
+   "z": "长头大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes luokengensis",
+   "s": "macrotermes-luokengensis",
+   "t": "囟细小而尚明显，位于头顶中央；囟细小，位于头顶中央。",
+   "z": "罗坑大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes maesodensis",
+   "s": "macrotermes-maesodensis",
+   "t": "囟点微小、圆形，位于头近中部。囟点微小、点状，位于中部稍后。",
+   "z": "湄索德大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes malaccensis",
+   "s": "macrotermes-malaccensis",
+   "t": "囟点微小、圆形，位于头前半部。囟点微小、圆形，位于前半部。",
+   "z": "马六甲大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes meidoensis",
+   "s": "macrotermes-meidoensis",
+   "t": "囟点状居背面中央；囟扁圆，居头顶中央；",
+   "z": "梅多大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes menglongensis",
+   "s": "macrotermes-menglongensis",
+   "t": "头近卵圆形，囟在头中央，眼不显，侧观背缘略拱而颏突出；",
+   "z": "勐龙大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes nobilis",
+   "s": "macrotermes-nobilis",
+   "t": "自此向唇基有一十分明显的凹，凹中部具一圆形的隆起，起于小的、隆起的囟点；",
+   "z": "闻名大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes planicapitatus",
+   "s": "macrotermes-planicapitatus",
+   "t": "囟点状居背中点之前；囟在背中点稍后；",
+   "z": "平头大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes serrulatus",
+   "s": "macrotermes-serrulatus",
+   "t": "囟点小、圆形，位于头中部。囟点小、圆形、透明。",
+   "z": "细锯齿大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes subhyalinus",
+   "s": "macrotermes-subhyalinus",
+   "t": "头部背面观呈长方形，向前略收窄，自囟至两侧上颚关节处各有 1 条沟；囟通常明显，有时突出，其前方有一条弱中脊；头部背面观在囟周围有明显的半圆形凹陷；囟突出，围以短毛，其前方有一条窄中脊通向前唇基；",
+   "z": "近明大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes trapezoides",
+   "s": "macrotermes-trapezoides",
+   "t": "囟在中点之前，侧观头背缘与后颏均近扁，囟点处稍拱；头梯形，长约为宽的一点二至一点三倍，囟在中点前，后颏强突出；",
+   "z": "梯头大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes trimorphus",
+   "s": "macrotermes-trimorphus",
+   "t": "囟在中部稍前，点状不显。囟在中央稍前，呈淡白色三角形凹坑；",
+   "z": "三型大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes ukuzii",
+   "s": "macrotermes-ukuzii",
+   "t": "额区具明确凹陷，倾向延成狭三角形并越过囟，故部分标本囟位于浅沟中；囟相当明显、略隆起，其两侧与前方有一对小型而清晰的隆起小点；凹陷内自唇基前缘至囟约一半处有一低三角形隆起，被一条横皱分为两半。囟两侧及前方的成对隆起小点与大型兵蚁相同；",
+   "z": "乌库兹大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes zhejiangensis",
+   "s": "macrotermes-zhejiangensis",
+   "t": "囟在中点，侧观背缘于囟点处拱起，后颏稍突出于头底缘；囟在中点稍后；囟点状突起，居复眼后缘中央；",
+   "z": "浙江大白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "macuxitermes",
+   "l": "Macuxitermes colombicus",
+   "s": "macuxitermes-colombicus",
+   "t": "头前部收窄为粗壮锥形象鼻，鼻端远超上颚末端，末端具圆形囟而无刚毛；",
+   "z": "哥伦比亚马库希白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "macuxitermes",
+   "l": "Macuxitermes triceratops",
+   "s": "macuxitermes-triceratops",
+   "t": "头前部收窄为粗壮锥形象鼻，鼻端远超上颚末端，末端具圆形囟而无刚毛；",
+   "z": "三角马库希白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "mangolditermes",
+   "l": "Mangolditermes curveileum",
+   "s": "mangolditermes-curveileum",
+   "t": "囟卵形，边界模糊；",
+   "z": "曲回曼戈尔德白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "mapinguaritermes",
+   "l": "Mapinguaritermes marizalensis",
+   "s": "mapinguaritermes-marizalensis",
+   "t": "囟椭圆、很不明显；",
+   "z": "马里扎尔红懒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "mapinguaritermes",
+   "l": "Mapinguaritermes peruanus",
+   "s": "mapinguaritermes-peruanus",
+   "t": "囟椭圆、很不明显；",
+   "z": "秘鲁红懒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes annandalei",
+   "s": "microcerotermes-annandalei",
+   "t": "囟点微小，位于头前约 1/3 处。囟点不明显。囟板小，烟黄，位于中央。",
+   "z": "安嫩代尔锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes arboreus",
+   "s": "microcerotermes-arboreus",
+   "t": "囟小于单眼，有时颇不显著。",
+   "z": "树栖锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes beesoni",
+   "s": "microcerotermes-beesoni",
+   "t": "囟点微小，位于前三分之一处。囟点不明显。囟板近圆形，黄色。",
+   "z": "比森锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes biswanathae",
+   "s": "microcerotermes-biswanathae",
+   "t": "囟很小，位于头中部略上方。",
+   "z": "比斯瓦那塔锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes bugnioni",
+   "s": "microcerotermes-bugnioni",
+   "t": "囟点微小，痕迹不明显。囟点不明显。囟板卵形，略隆起。",
+   "z": "布格尼恩锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes cameroni",
+   "s": "microcerotermes-cameroni",
+   "t": "囟点微小，位于头前约三分之一处。囟点不可见。囟板小，模糊。",
+   "z": "卡梅伦锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes danieli",
+   "s": "microcerotermes-danieli",
+   "t": "囟点小而清楚，位于头背面之前三分之一处。",
+   "z": "丹尼尔锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes fletcheri",
+   "s": "microcerotermes-fletcheri",
+   "t": "囟点微小，位于头前 1/3 处。囟点不明显。囟板小，圆形。",
+   "z": "弗莱彻锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes fuscotibialis",
+   "s": "microcerotermes-fuscotibialis",
+   "t": "囟点小，与头同色；",
+   "z": "棕胫锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes fuscotibialis fuscotibialis",
+   "s": "microcerotermes-fuscotibialis-fuscotibialis",
+   "t": "囟点小，与头同色。",
+   "z": "指名亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes ganeshi",
+   "s": "microcerotermes-ganeshi",
+   "t": "囟小，圆形，位于头前约 1/4 处。",
+   "z": "加内什锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes greeni",
+   "s": "microcerotermes-greeni",
+   "t": "囟点不明显。",
+   "z": "格林锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes heimi",
+   "s": "microcerotermes-heimi",
+   "t": "囟点不明显。",
+   "z": "埃姆锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes kudremukhae",
+   "s": "microcerotermes-kudremukhae",
+   "t": "囟点不明显。",
+   "z": "库德雷穆克锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes labioangulatus",
+   "s": "microcerotermes-labioangulatus",
+   "t": "囟点不明显。",
+   "z": "角唇锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes lateralis",
+   "s": "microcerotermes-lateralis",
+   "t": "头中部具一明显、浅色的小囟点凹；头卵形，向前略收缩，扁，微凹，中部具一很小的点状囟点；",
+   "z": "侧移锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes laxmi",
+   "s": "microcerotermes-laxmi",
+   "t": "囟点不明显。",
+   "z": "拉克西米锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes longignathus",
+   "s": "microcerotermes-longignathus",
+   "t": "囟板小，圆形。",
+   "z": "长颚锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes marilimbus",
+   "s": "microcerotermes-marilimbus",
+   "t": "囟小，丫缝不清楚。",
+   "z": "海角锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes minor",
+   "s": "microcerotermes-minor",
+   "t": "囟点微小，圆形，呈白色斑点，位于头壳前三分之一处。囟点微小，强光下可见。",
+   "z": "小型锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes nicobarensis",
+   "s": "microcerotermes-nicobarensis",
+   "t": "囟点不明显。囟点微小但明显，位于头背中部。",
+   "z": "尼科巴锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes pakistanicus",
+   "s": "microcerotermes-pakistanicus",
+   "t": "囟点不明显。囟板为小型圆形半透明斑点。",
+   "z": "巴基斯坦锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes palestinensis",
+   "s": "microcerotermes-palestinensis",
+   "t": "囟点不明显。Y缝与囟点不明显。",
+   "z": "巴勒斯坦锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes papuanus",
+   "s": "microcerotermes-papuanus",
+   "t": "囟相当不明显；",
+   "z": "巴布亚锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes paracelebensis",
+   "s": "microcerotermes-paracelebensis",
+   "t": "囟小、圆形，近头中央。",
+   "z": "似西里伯斯锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes piliceps",
+   "s": "microcerotermes-piliceps",
+   "t": "囟（fontanelle）透明、小而明显、隆起、近椭圆形，位于额缝起点处。",
+   "z": "毛头锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes raja",
+   "s": "microcerotermes-raja",
+   "t": "囟点不明显。囟点微小，不易见。",
+   "z": "拉贾锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes rambanensis",
+   "s": "microcerotermes-rambanensis",
+   "t": "囟点微小，圆形，位于约前 1/3 处。囟板为小的圆形斑点，位于中部。",
+   "z": "拉姆班锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes remotus",
+   "s": "microcerotermes-remotus",
+   "t": "囟呈小点状，头中缝隐约可见。",
+   "z": "天涯锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes rhombinidus",
+   "s": "microcerotermes-rhombinidus",
+   "t": "囟小，中缝可见。",
+   "z": "菱巢锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes secernens",
+   "s": "microcerotermes-secernens",
+   "t": "与 Microcerotermes parvus 的兵蚁在大小与颜色上相似，区别为上颚齿更强、前胸背板前缘明显具缺刻、具囟。囟的形态与 Microcerotermes libericus 相近。额自囟区向前略隆起，随后均匀而平缓地向前倾斜下降；囟位于额最前三分之一末端，呈浅色斑点，无隆起边缘。",
+   "z": "切割锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes sikorae",
+   "s": "microcerotermes-sikorae",
+   "t": "额平，囟点几不突出、周围不凹。",
+   "z": "西科拉锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes strunckii",
+   "s": "microcerotermes-strunckii",
+   "t": "头近卵形，无囟；",
+   "z": "斯特伦基锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes subtilis",
+   "s": "microcerotermes-subtilis",
+   "t": "在头长前 1/4 处有一凹陷的囟点，其下发出两条分叉的纵沟，逐渐加深，直达额前缘两角，止于上颚基部上方；",
+   "z": "瘦长锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes tenuignathus",
+   "s": "microcerotermes-tenuignathus",
+   "t": "囟点不明显。",
+   "z": "细颚锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes albopartitus",
+   "s": "microtermes-albopartitus",
+   "t": "头顶在囟周围微凹或不凹；自囟附近向前伸出一条低的中脊；",
+   "z": "部白小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes alluaudanus",
+   "s": "microtermes-alluaudanus",
+   "t": "头顶在囟区有数条脊；",
+   "z": "阿留奥德小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes baginei",
+   "s": "microtermes-baginei",
+   "t": "头顶在囟区微凹或不凹；囟为小圆孔，位于约复眼中部连线之后；",
+   "z": "巴吉勒小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes imphalensis",
+   "s": "microtermes-imphalensis",
+   "t": "囟点周围微凹，复眼之间隆起；囟点微小，圆形，白色，点状。",
+   "z": "英帕尔小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes incertus",
+   "s": "microtermes-incertus",
+   "t": "囟小，点状。",
+   "z": "可疑小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes jacobsoni",
+   "s": "microtermes-jacobsoni",
+   "t": "头形、头缝、囟、唇基、触角同 M. pallidus；",
+   "z": "雅各布森小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes macronotus",
+   "s": "microtermes-macronotus",
+   "t": "囟点不明显，为淡色斑。",
+   "z": "大背小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes mycophagus",
+   "s": "microtermes-mycophagus",
+   "t": "囟点透明，近圆形，为小斑（直径0.08 mm）。",
+   "z": "食菌小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes obesi",
+   "s": "microtermes-obesi",
+   "t": "囟点为小型圆形白斑。",
+   "z": "奥贝斯小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes osborni",
+   "s": "microtermes-osborni",
+   "t": "囟点与头同色，不明显，长形。",
+   "z": "奥斯本小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes sindensis",
+   "s": "microtermes-sindensis",
+   "t": "囟点不明显。",
+   "z": "信德小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes unicolor",
+   "s": "microtermes-unicolor",
+   "t": "囟点为小圆形白斑。",
+   "z": "单色小白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "mimeutermes",
+   "l": "Mimeutermes binghami",
+   "s": "mimeutermes-binghami",
+   "t": "鼻粗锥形，基部与头壳的渐细相接，囟较大。",
+   "z": "宾厄姆仿白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "mimeutermes",
+   "l": "Mimeutermes clypeatus",
+   "s": "mimeutermes-clypeatus",
+   "t": "鼻粗锥形，基部与头壳的渐细相接，囟较大。",
+   "z": "大唇仿白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "mimeutermes",
+   "l": "Mimeutermes majusculus",
+   "s": "mimeutermes-majusculus",
+   "t": "鼻粗锥形，基部与头壳的渐细相接，囟较大。",
+   "z": "稍大仿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "mirocapritermes",
+   "l": "Mirocapritermes jiangchengensis",
+   "s": "mirocapritermes-jiangchengensis",
+   "t": "囟小而窄，作裂缝状。",
+   "z": "江城瘤白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "mirocapritermes",
+   "l": "Mirocapritermes snyderi",
+   "s": "mirocapritermes-snyderi",
+   "t": "囟点位额突下方。",
+   "z": "斯奈德瘤白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "mucrotermes",
+   "l": "Mucrotermes osborni",
+   "s": "mucrotermes-osborni",
+   "t": "头顶与两侧有少数散生刚毛与短毛，囟孔开口附近有极少数短毛；",
+   "z": "奥斯本锐尖白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "muelleritermes",
+   "l": "Muelleritermes fritzi",
+   "s": "muelleritermes-fritzi",
+   "t": "头圆，触角 14 节，后唇基不膨大，囟不显。",
+   "z": "弗里茨米勒白蚁米勒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "muelleritermes",
+   "l": "Muelleritermes globiceps",
+   "s": "muelleritermes-globiceps",
+   "t": "头圆，触角 14 节，后唇基不膨大，囟不显。",
+   "z": "球头米勒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes acutus",
+   "s": "nasutitermes-acutus",
+   "t": "囟孔裂缝状；",
+   "z": "尖锐象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes anamalaiensis",
+   "s": "nasutitermes-anamalaiensis",
+   "t": "囟板长，近白色。",
+   "z": "安纳马莱象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes atripennis",
+   "s": "nasutitermes-atripennis",
+   "t": "囟（fenestra）大而明显，大小如一个单眼。",
+   "z": "黑翅象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes aurantius",
+   "s": "nasutitermes-aurantius",
+   "t": "囟透明、大、卵形；脑部白色显著，具由囟刻出的切口。囟为一条狭缝。",
+   "z": "橙黄象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes brunneus",
+   "s": "nasutitermes-brunneus",
+   "t": "囟板稍长，半透明。囟板狭长，半透明。",
+   "z": "棕色象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes celebensis",
+   "s": "nasutitermes-celebensis",
+   "t": "头五边形，头缝与囟孔很显著，额凹陷；囟孔小，多少三角形或裂缝状；",
+   "z": "西里伯斯象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes ceylonicus",
+   "s": "nasutitermes-ceylonicus",
+   "t": "囟板白色，半透明，略长，长 0.13 mm。囟板长 0.11–0.14 mm，窄，半透明。",
+   "z": "锡兰象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes chapmani",
+   "s": "nasutitermes-chapmani",
+   "t": "囟突出，狭三角形，向前张开，长约等于单眼短径的 3/4。",
+   "z": "查普曼象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes cherraensis",
+   "s": "nasutitermes-cherraensis",
+   "t": "囟板近卵形。",
+   "z": "乞拉象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes chhotanii",
+   "s": "nasutitermes-chhotanii",
+   "t": "囟管在部分头壳与象鼻中显著。囟板椭圆形，半透明。",
+   "z": "乔塔里象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes communis",
+   "s": "nasutitermes-communis",
+   "t": "囟淡色而细长，位于头顶正中。",
+   "z": "圆头象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes crassicornis",
+   "s": "nasutitermes-crassicornis",
+   "t": "囟板半透明，稍长。",
+   "z": "厚角象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes crassus",
+   "s": "nasutitermes-crassus",
+   "t": "头栗褐带灰调，有透明斑纹，自囟至颅缝有一条中纵线。",
+   "z": "粗颚象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes devrayi",
+   "s": "nasutitermes-devrayi",
+   "t": "囟腺与囟管明显。头近方形、略宽于长，两侧向前微张，后缘近圆，Y 形缝明显，囟板白色、半透明、位于中央。",
+   "z": "德沃瑞象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes dixoni",
+   "s": "nasutitermes-dixoni",
+   "t": "囟点常不明显。",
+   "z": "迪克森象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes dunensis",
+   "s": "nasutitermes-dunensis",
+   "t": "囟片长，V形，白色，窄。",
+   "z": "德拉敦象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes elegantulus",
+   "s": "nasutitermes-elegantulus",
+   "t": "中央无点状囟穴，额扁平；",
+   "z": "小雅象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes fletcheri",
+   "s": "nasutitermes-fletcheri",
+   "t": "囟板稍长，半透明。囟板长，钝 Y 形（长 0.15 mm）。",
+   "z": "弗莱彻象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes fumigatus",
+   "s": "nasutitermes-fumigatus",
+   "t": "囟点大、甚明显、延长，后方变窄、前方变宽。",
+   "z": "烟色象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes gaigei",
+   "s": "nasutitermes-gaigei",
+   "t": "囟较大而明显，端部分叉。",
+   "z": "盖格象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes haddoensis",
+   "s": "nasutitermes-haddoensis",
+   "t": "囟腺与囟管显著。囟板白色、半透明，位于近中部。",
+   "z": "哈多象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes indicola",
+   "s": "nasutitermes-indicola",
+   "t": "头壳褐色，囟腺区略淡；囟板稍长，半透明。囟板近白色，狭长，长 0.10—0.13 mm。",
+   "z": "印度象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes jalpaigurensis",
+   "s": "nasutitermes-jalpaigurensis",
+   "t": "囟板狭长，半透明。",
+   "z": "杰尔拜古里象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes javanicus",
+   "s": "nasutitermes-javanicus",
+   "t": "囟孔不明显；",
+   "z": "爪哇象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes kali",
+   "s": "nasutitermes-kali",
+   "t": "囟板长，近卵形，显著。",
+   "z": "卡尔象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes kinoshitai",
+   "s": "nasutitermes-kinoshitai",
+   "t": "囟卵形，相当大。",
+   "z": "木下象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes krishna",
+   "s": "nasutitermes-krishna",
+   "t": "囟板三角形延长，半透明。",
+   "z": "克里希纳象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes lacustris",
+   "s": "nasutitermes-lacustris",
+   "t": "囟板稍长，半透明。囟板长而狭，半透明。",
+   "z": "湖泊象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes longinasus",
+   "s": "nasutitermes-longinasus",
+   "t": "囟孔相当明显；",
+   "z": "鼻长象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes longirostratus",
+   "s": "nasutitermes-longirostratus",
+   "t": "额（图版 X1b）具大的卵形囟孔；",
+   "z": "喙长象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes longirostris",
+   "s": "nasutitermes-longirostris",
+   "t": "囟孔相当大；小型工蚁：头缝与囟孔不明显；",
+   "z": "长喙象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes longirostris longirostris",
+   "s": "nasutitermes-longirostris-longirostris",
+   "t": "头缝与囟孔在小工蚁中不明显；",
+   "z": "指名亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "nymph"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes lujae",
+   "s": "nasutitermes-lujae",
+   "t": "额具一长形白色囟孔窝；",
+   "z": "卢哈象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes major",
+   "s": "nasutitermes-major",
+   "t": "囟孔小、缝状，位于头缝汇合处；额带在囟孔前方有一小的三角形浅斑，前部两侧各有一大的卵形浅斑。",
+   "z": "大型象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes matangensis",
+   "s": "nasutitermes-matangensis",
+   "t": "囟腺区较浅；囟点狭长卵形。囟板稍长，半透明，狭。",
+   "z": "马登象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes matangensis matangensis",
+   "s": "nasutitermes-matangensis-matangensis",
+   "t": "囟腺区色淡；囟点长卵形。囟点区长形，半透明，窄。",
+   "z": "指名亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes maximus",
+   "s": "nasutitermes-maximus",
+   "t": "囟孔界限不清，长三角形；",
+   "z": "最大象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes meridianus",
+   "s": "nasutitermes-meridianus",
+   "t": "囟小、不显（在 N. luzonicus 中则常多变）。",
+   "z": "南方象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes minimus",
+   "s": "nasutitermes-minimus",
+   "t": "头圆形，囟孔略长；囟孔界限不清；囟孔大、三角形；",
+   "z": "最小象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes minor",
+   "s": "nasutitermes-minor",
+   "t": "头无囟孔，头缝明显、色浅；",
+   "z": "小型象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes mojosensis",
+   "s": "nasutitermes-mojosensis",
+   "t": "囟孔长三角形；",
+   "z": "莫霍斯象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes montanae",
+   "s": "nasutitermes-montanae",
+   "t": "囟孔很小、三角形；囟孔前有一横线状肌痕；",
+   "z": "大山象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes nordenskioldi",
+   "s": "nasutitermes-nordenskioldi",
+   "t": "囟孔长形，与矢状缝界限不清；",
+   "z": "努登舍尔德象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes novarumhebridarum",
+   "s": "nasutitermes-novarumhebridarum",
+   "t": "囟孔不明显，头在囟孔周围凹陷；",
+   "z": "新赫布里底象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes octopilis",
+   "s": "nasutitermes-octopilis",
+   "t": "囟孔小、三角形。",
+   "z": "八毛象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes oculatus",
+   "s": "nasutitermes-oculatus",
+   "t": "囟板大，近卵形，白色，不若印度其他种之为狭长。囟板大，卵形，白色。",
+   "z": "眼显象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes ovipennis",
+   "s": "nasutitermes-ovipennis",
+   "t": "囟孔小，缝状或点状，位于头中部稍前；",
+   "z": "椭圆翅象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes panayensis",
+   "s": "nasutitermes-panayensis",
+   "t": "囟门短，近三角形，明显短于 N. luzonicus 者；",
+   "z": "班乃象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes parvonasutus",
+   "s": "nasutitermes-parvonasutus",
+   "t": "头作宽卵形，顶部中央有凹坑，囟小而呈裂隙状。",
+   "z": "小象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes peruanus",
+   "s": "nasutitermes-peruanus",
+   "t": "囟孔不明显，长三角形；",
+   "z": "秘鲁象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes pilosus",
+   "s": "nasutitermes-pilosus",
+   "t": "头深色、漆黑，具一条连接囟与头盖缝的透明中纵线，被长毛与密短毛；",
+   "z": "多毛象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes pluvialis",
+   "s": "nasutitermes-pluvialis",
+   "t": "囟孔呈额中央一条窄白纹；",
+   "z": "招雨象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes sanctaeanae",
+   "s": "nasutitermes-sanctaeanae",
+   "t": "囟孔界限不清、长形；",
+   "z": "圣安娜象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes schoutedeni",
+   "s": "nasutitermes-schoutedeni",
+   "t": "囟小、淡，前方弱分叉；",
+   "z": "斯考特登象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes shangchengensis",
+   "s": "nasutitermes-shangchengensis",
+   "t": "头近圆形，最宽处在中部稍后，后缘微凹，具明显的纵缝线，囟管自头中部伸达鼻端。",
+   "z": "商城象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes surinamensis",
+   "s": "nasutitermes-surinamensis",
+   "t": "囟孔小而短，端部分叉。",
+   "z": "苏里南象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes takasagoensis",
+   "s": "nasutitermes-takasagoensis",
+   "t": "头近圆形，囟小，作裂缝状，位于头中央，四周略下陷。头形介于方与圆之间，囟位于T形缝交点之后；",
+   "z": "高砂象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes tandoni",
+   "s": "nasutitermes-tandoni",
+   "t": "囟板卵形（长0.20-0.25，宽0.07-0.075 mm）。",
+   "z": "坦登象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes tatarendae",
+   "s": "nasutitermes-tatarendae",
+   "t": "囟孔长三角形；",
+   "z": "塔塔恩达象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes thanensis",
+   "s": "nasutitermes-thanensis",
+   "t": "头壳褐色，囟腺较浅；囟板近卵形，大，带白色。",
+   "z": "塔诺象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes tibetanus",
+   "s": "nasutitermes-tibetanus",
+   "t": "鼻尖细而不上翘，鼻基略隆起，囟管清楚，伸至头的前中部。",
+   "z": "西藏象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes timoriensis",
+   "s": "nasutitermes-timoriensis",
+   "t": "头缝与囟孔很清楚；",
+   "z": "帝汶象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes tipuanicus",
+   "s": "nasutitermes-tipuanicus",
+   "t": "囟孔不明显；",
+   "z": "蒂普阿尼象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes torresi",
+   "s": "nasutitermes-torresi",
+   "t": "囟点小，但通常明显，前方分叉。",
+   "z": "托里斯象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes triloki",
+   "s": "nasutitermes-triloki",
+   "t": "囟点狭长，半透明。",
+   "z": "特里洛克象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes tungsalangensis",
+   "s": "nasutitermes-tungsalangensis",
+   "t": "囟孔呈透镜状。",
+   "z": "通沙朗象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes vallis",
+   "s": "nasutitermes-vallis",
+   "t": "囟为卵形并具端叉，后唇基隆起，宽为长的三至四倍。",
+   "z": "山谷象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes angusticeps",
+   "s": "neocapritermes-angusticeps",
+   "t": "背视顶部平直，在囟前下斜，后方圆；囟极小，不位于凹内。",
+   "z": "窄头新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes bodkini",
+   "s": "neocapritermes-bodkini",
+   "t": "囟比头略深，大而圆。",
+   "z": "博德金新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes braziliensis",
+   "s": "neocapritermes-braziliensis",
+   "t": "囟点极小，位于浅凹中。头侧面在囟点板周围略凹，单眼前方倾斜；",
+   "z": "巴西新扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes guyana",
+   "s": "neocapritermes-guyana",
+   "t": "囟小（bodkini 较大）、圆形，自囟向后至头后缘有 1 条明显的线；囟板骨化、无可见开口。",
+   "z": "圭亚那新扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes mirim",
+   "s": "neocapritermes-mirim",
+   "t": "囟小（bodkini 较大）、圆形，自囟向后至头后缘有 1 条明显的线；囟板骨化、无可见开口。",
+   "z": "小型新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes parvus",
+   "s": "neocapritermes-parvus",
+   "t": "囟小，圆形，几不可见。",
+   "z": "微型新扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes pumilis",
+   "s": "neocapritermes-pumilis",
+   "t": "囟小（bodkini 较大）、圆形，自囟向后至头后缘有 1 条明显的线；囟板骨化、无可见开口。",
+   "z": "侏儒新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes talpa",
+   "s": "neocapritermes-talpa",
+   "t": "囟极小，位于一个很小的凹内。",
+   "z": "鼹鼠新扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes talpoides",
+   "s": "neocapritermes-talpoides",
+   "t": "囟小（bodkini 较大）、圆形，自囟向后至头后缘有 1 条明显的线；囟板骨化、无可见开口。",
+   "z": "似鼹鼠新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes taracua",
+   "s": "neocapritermes-taracua",
+   "t": "囟很小，位于极浅的凹内。",
+   "z": "塔拉夸新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes unicornis",
+   "s": "neocapritermes-unicornis",
+   "t": "囟小、圆形。",
+   "z": "独角新扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes utiariti",
+   "s": "neocapritermes-utiariti",
+   "t": "囟小（bodkini 较大）、圆形，自囟向后至头后缘有 1 条明显的线；囟板骨化、无可见开口。",
+   "z": "乌蒂亚里蒂新扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes aemulus",
+   "s": "nitiditermes-aemulus",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "竞争净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes anatruncatus",
+   "s": "nitiditermes-anatruncatus",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "反截净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes berghei",
+   "s": "nitiditermes-berghei",
+   "t": "囟与头同色。",
+   "z": "伯格净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes curtatus",
+   "s": "nitiditermes-curtatus",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "短缩净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes fulvus",
+   "s": "nitiditermes-fulvus",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "栗色净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes niokoloensis",
+   "s": "nitiditermes-niokoloensis",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "尼奥科洛净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes oculatus",
+   "s": "nitiditermes-oculatus",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "眼显净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes proximatus",
+   "s": "nitiditermes-proximatus",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "近净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes sankurensis",
+   "s": "nitiditermes-sankurensis",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "桑库鲁净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes schereri",
+   "s": "nitiditermes-schereri",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "谢勒净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes sierraleonicus",
+   "s": "nitiditermes-sierraleonicus",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "塞拉利昂净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes testaceus",
+   "s": "nitiditermes-testaceus",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "厚壳净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes truncatoides",
+   "s": "nitiditermes-truncatoides",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "拟伤残净白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes truncatus",
+   "s": "nitiditermes-truncatus",
+   "t": "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；囟孔长形，位于头面短窄的凹窝内；",
+   "z": "伤残净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "noditermes",
+   "l": "Noditermes wasambaricus",
+   "s": "noditermes-wasambaricus",
+   "t": "额部在囟的上方向前突出的程度有变化，额面略向后倾。",
+   "z": "瓦森巴拉节白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "noirotitermes",
+   "l": "Noirotitermes noiroti",
+   "s": "noirotitermes-noiroti",
+   "t": "头褐，额部具半圆形淡色斑，囟点椭圆、亦淡，蜕裂线淡。",
+   "z": "努瓦罗努瓦罗白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "obtusitermes",
+   "l": "Obtusitermes formosulus",
+   "s": "obtusitermes-formosulus",
+   "t": "囟门区微凹；",
+   "z": "漂亮钝白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "occasitermes",
+   "l": "Occasitermes watsoni",
+   "s": "occasitermes-watsoni",
+   "t": "囟约位于头中部；",
+   "z": "沃森西部白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "occultitermes",
+   "l": "Occultitermes aridus",
+   "s": "occultitermes-aridus",
+   "t": "囟前端明显分叉；",
+   "z": "干燥隐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "occultitermes",
+   "l": "Occultitermes occultus",
+   "s": "occultitermes-occultus",
+   "t": "囟点通常长而窄，前方隐约分叉。",
+   "z": "藏隐白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes anamallensis",
+   "s": "odontotermes-anamallensis",
+   "t": "囟点板为头中央的一小块白色半透明圆斑。",
+   "z": "安纳马赖土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes angustignathus",
+   "s": "odontotermes-angustignathus",
+   "t": "囟位于头前部约五分之一处，极不明显。头顶正中的囟为一白色圆坑，十分醒目；",
+   "z": "细颚土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes assmuthi",
+   "s": "odontotermes-assmuthi",
+   "t": "囟点微小，囟点周围较淡。",
+   "z": "阿斯穆斯土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes bellahunisensis",
+   "s": "odontotermes-bellahunisensis",
+   "t": "囟点小，位于头中央。",
+   "z": "贝拉胡尼斯土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes bhagwatii",
+   "s": "odontotermes-bhagwatii",
+   "t": "囟点微小、点状、略隆起，其周围及前方一小片区域较浅。",
+   "z": "巴格瓦蒂土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes brunneus",
+   "s": "odontotermes-brunneus",
+   "t": "囟点微小、略隆起。",
+   "z": "棕色土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes celebensis",
+   "s": "odontotermes-celebensis",
+   "t": "囟孔不明显；",
+   "z": "西里伯斯土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes ceylonicus",
+   "s": "odontotermes-ceylonicus",
+   "t": "囟点微小、点状、略隆起。",
+   "z": "锡兰土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes distans",
+   "s": "odontotermes-distans",
+   "t": "囟点微小、略隆起。",
+   "z": "遥远土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes feae",
+   "s": "odontotermes-feae",
+   "t": "囟点板小而圆。囟点小、略隆出于头面，位于背中线中部。",
+   "z": "菲氏土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes globicola",
+   "s": "odontotermes-globicola",
+   "t": "囟点小、略隆起，其前方另有一小而近卵形的隆起斑。",
+   "z": "栖球土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes gravelyi",
+   "s": "odontotermes-gravelyi",
+   "t": "头顶平坦，囟为锥形小突起。",
+   "z": "粗颚土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes guptai",
+   "s": "odontotermes-guptai",
+   "t": "囟点小、圆形。",
+   "z": "古普塔土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes gurdaspurensis",
+   "s": "odontotermes-gurdaspurensis",
+   "t": "囟点微小，圆形，隆起。",
+   "z": "古达斯普尔土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes hainanensis",
+   "s": "odontotermes-hainanensis",
+   "t": "囟位于头顶中央，为小圆形凹坑；",
+   "z": "海南土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes horai",
+   "s": "odontotermes-horai",
+   "t": "囟点微小，位于中部。",
+   "z": "霍拉土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes horni",
+   "s": "odontotermes-horni",
+   "t": "囟点板小而圆。囟点明显、小、环状，其周围略凹陷。",
+   "z": "霍恩土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes javanicus",
+   "s": "odontotermes-javanicus",
+   "t": "囟点不可见。囟点周围为一浅色区，点状、隆起。",
+   "z": "爪哇土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes kapuri",
+   "s": "odontotermes-kapuri",
+   "t": "囟点不明显。",
+   "z": "卡普尔土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes koenigi",
+   "s": "odontotermes-koenigi",
+   "t": "囟点略隆起，周围环绕较浅的色区。",
+   "z": "柯尼希土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes latigula",
+   "s": "odontotermes-latigula",
+   "t": "囟板浅黄褐；囟板小，近卵形。",
+   "z": "宽颏土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes luoyangensis",
+   "s": "odontotermes-luoyangensis",
+   "t": "囟在头背中央，小锥状突起不显；",
+   "z": "洛阳土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes makassarensis",
+   "s": "odontotermes-makassarensis",
+   "t": "头壳金黄至黄褐，囟腺区明显较浅；",
+   "z": "望加锡土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes malabaricus",
+   "s": "odontotermes-malabaricus",
+   "t": "囟门不明显。",
+   "z": "马拉巴尔土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes microdentatus",
+   "s": "odontotermes-microdentatus",
+   "t": "囟点微小、点状、隆起，周围环绕较浅色区。",
+   "z": "小齿土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes microps",
+   "s": "odontotermes-microps",
+   "t": "头平，无囟点，有时具一圆点状微隆的痕迹；",
+   "z": "小眼土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes paralatigula",
+   "s": "odontotermes-paralatigula",
+   "t": "囟板半透明，呈卵形至圆形斑。",
+   "z": "近宽颏土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes parvidens",
+   "s": "odontotermes-parvidens",
+   "t": "囟点小、点状、微隆起，其周围稍凹陷且色浅。",
+   "z": "微齿土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes preliminaris",
+   "s": "odontotermes-preliminaris",
+   "t": "触角、后唇基、囟点周围及足锈黄色；囟点不隆起，圆形，敞开，近白色。",
+   "z": "初始土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes proformosanus",
+   "s": "odontotermes-proformosanus",
+   "t": "囟点小、圆形，位于单眼水平稍后。",
+   "z": "原黑翅土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes pujiangensis",
+   "s": "odontotermes-pujiangensis",
+   "t": "囟在头顶中央，为小圆形浅凹而不明显。",
+   "z": "浦江土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes pyriceps",
+   "s": "odontotermes-pyriceps",
+   "t": "囟小呈粒状突起，位于复眼后缘连线的中央；",
+   "z": "梨头土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes redemanni",
+   "s": "odontotermes-redemanni",
+   "t": "囟点微小、圆形、微隆起，其周围平或微凹，不较浅。",
+   "z": "雷德曼土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes schmitzi",
+   "s": "odontotermes-schmitzi",
+   "t": "囟为额中央的一个小点。",
+   "z": "施米茨土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes simplicidens",
+   "s": "odontotermes-simplicidens",
+   "t": "工蚁可由其特有的囟点构造立即与其他各种的工蚁区分：头中部具一十分明显的凹，凹底以一圈卵形环结束，环内部分略隆起，并具一条沿头纵轴走的脊；",
+   "z": "简齿土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes singsiti",
+   "s": "odontotermes-singsiti",
+   "t": "囟板圆形，位于背中部。",
+   "z": "辛格斯特土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes taprobanes",
+   "s": "odontotermes-taprobanes",
+   "t": "囟点微小，隆起。",
+   "z": "塔普拉班土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes terricola",
+   "s": "odontotermes-terricola",
+   "t": "囟为头中央一个颇不显眼的小点。",
+   "z": "地栖土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes wallonensis",
+   "s": "odontotermes-wallonensis",
+   "t": "囟点极小、圆形、微隆起。",
+   "z": "瓦隆土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes yaoi",
+   "s": "odontotermes-yaoi",
+   "t": "头卵圆形而扁，前端明显收缩并渐成一倾斜面，长大于宽，最宽处在中部，后缘圆弧，囟不显。",
+   "z": "姚氏土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "onkotermes",
+   "l": "Onkotermes corochus",
+   "s": "onkotermes-corochus",
+   "t": "背面观，囟前方的额腺区明显较浅，呈白黄色。在额部（囟之前），两侧各有一个小而明显的疣状突起，从正面观头时易于辨认。",
+   "z": "瘤额倒钩白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "ophiotermes",
+   "l": "Ophiotermes gracilis",
+   "s": "ophiotermes-gracilis",
+   "t": "囟孔开口与 Cubitermes 亚属相似；",
+   "z": "细瘦蛇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ophiotermes",
+   "l": "Ophiotermes grandilabius",
+   "s": "ophiotermes-grandilabius",
+   "t": "囟点上方的突起比 M. quadriceps 的小。",
+   "z": "大唇蛇白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "ophiotermes",
+   "l": "Ophiotermes mandibularis",
+   "s": "ophiotermes-mandibularis",
+   "t": "囟孔开口与 Cubitermes 亚属相似；",
+   "z": "显颚蛇白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "ophiotermes",
+   "l": "Ophiotermes receptus",
+   "s": "ophiotermes-receptus",
+   "t": "囟孔开口与 Cubitermes 亚属相似；",
+   "z": "接受蛇白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "ophiotermes",
+   "l": "Ophiotermes shabaensis",
+   "s": "ophiotermes-shabaensis",
+   "t": "囟孔开口与 Cubitermes 亚属相似；",
+   "z": "沙巴蛇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "oriencapritermes",
+   "l": "Oriencapritermes kluangensis",
+   "s": "oriencapritermes-kluangensis",
+   "t": "囟小、圆形，囟腺小；",
+   "z": "居銮东扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "orthognathotermes",
+   "l": "Orthognathotermes aduncus",
+   "s": "orthognathotermes-aduncus",
+   "t": "囟门宽，中等大小。",
+   "z": "具钩直颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "orthognathotermes",
+   "l": "Orthognathotermes heberi",
+   "s": "orthognathotermes-heberi",
+   "t": "囟门宽，中等大小。",
+   "z": "希伯直颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "orthognathotermes",
+   "l": "Orthognathotermes insignis",
+   "s": "orthognathotermes-insignis",
+   "t": "囟门宽而大。",
+   "z": "醒目直颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "orthognathotermes",
+   "l": "Orthognathotermes mirim",
+   "s": "orthognathotermes-mirim",
+   "t": "囟门狭而小。",
+   "z": "小兵直颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "orthognathotermes",
+   "l": "Orthognathotermes okeyma",
+   "s": "orthognathotermes-okeyma",
+   "t": "囟门狭而小。",
+   "z": "无巢直颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "orthognathotermes",
+   "l": "Orthognathotermes tubesauassu",
+   "s": "orthognathotermes-tubesauassu",
+   "t": "囟门宽而小。",
+   "z": "大眼直颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "orthognathotermes",
+   "l": "Orthognathotermes wheeleri",
+   "s": "orthognathotermes-wheeleri",
+   "t": "囟门宽，中等大小。",
+   "z": "惠勒直颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ourissotermes",
+   "l": "Ourissotermes giblinorum",
+   "s": "ourissotermes-giblinorum",
+   "t": "囟极小或不显著；",
+   "z": "吉布林海胆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "paracapritermes",
+   "l": "Paracapritermes kraepelinii",
+   "s": "paracapritermes-kraepelinii",
+   "t": "囟有变异，通常披针形，有时向前延长或模糊分叉。",
+   "z": "克雷珀林旁扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "paracapritermes",
+   "l": "Paracapritermes primus",
+   "s": "paracapritermes-primus",
+   "t": "自上而观头时囟被额突遮住。囟裂状，向前延为一条模糊的次生裂。",
+   "z": "第一旁扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "parrhinotermes",
+   "l": "Parrhinotermes minor",
+   "s": "parrhinotermes-minor",
+   "t": "囟点同属内他种。",
+   "z": "小棒鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "parrhinotermes",
+   "l": "Parrhinotermes queenslandicus",
+   "s": "parrhinotermes-queenslandicus",
+   "t": "囟小、圆形、很明显。囟小、球形，自囟至后唇基有一浅沟。",
+   "z": "昆士兰棒鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "parrhinotermes",
+   "l": "Parrhinotermes ruiliensis",
+   "s": "parrhinotermes-ruiliensis",
+   "t": "头背平坦，无隆起额峰，散生小刚毛数枚，不少个体在囟后有两枚排列整齐的小毛。囟细小、卵圆形而前端尖，位于头部前方四分之一处，其前有纵行窄沟直达上唇，沟两侧略高起成堤，沟前方稍扩大；囟腺粗大而不成纺锤状。囟前窄沟越过上唇基部并纵贯其间，直至透明区基部。",
+   "z": "瑞丽棒鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "parrhinotermes",
+   "l": "Parrhinotermes shamimi",
+   "s": "parrhinotermes-shamimi",
+   "t": "囟小、位于中央，自囟至上唇端有一沟；",
+   "z": "沙明棒鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes assamensis",
+   "s": "pericapritermes-assamensis",
+   "t": "中缝存在，不伸达囟点。囟点微小、圆形，位于头背端部约五分之一处。囟板卵形，呈白色斑点。",
+   "z": "阿萨姆近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes beibengensis",
+   "s": "pericapritermes-beibengensis",
+   "t": "头背后部中缝明显，伸达囟处；囟细小如针点。囟微隆，色白，位于头中点之后。",
+   "z": "背崩近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes ceylonicus",
+   "s": "pericapritermes-ceylonicus",
+   "t": "囟门不明显但存在。囟门卵形，中等大。",
+   "z": "锡兰近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes dunensis",
+   "s": "pericapritermes-dunensis",
+   "t": "中缝几达囟。囟小，位于头长 4/5 处；头至囟长 1.95–2.10。囟前具一白色线状斑。囟片大，卵形（长 0.08–0.12，宽 0.05）。",
+   "z": "德拉敦近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes durga",
+   "s": "pericapritermes-durga",
+   "t": "中缝呈暗线，位于囟点与头后缘之间。囟板大，卵形，呈白色斑点（径 0.13-0.16）。",
+   "z": "杜尔加近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes fuscotibialis",
+   "s": "pericapritermes-fuscotibialis",
+   "t": "囟略隆起、白色，位于头中点之后。",
+   "z": "灰胫近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes gutianensis",
+   "s": "pericapritermes-gutianensis",
+   "t": "头部中缝线褐红，伸达囟之后方；囟呈小点状。囟长卵形，前端两侧有短分叉，其上方另有一白色小圆点，极为显眼。",
+   "z": "古田近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes latignathus",
+   "s": "pericapritermes-latignathus",
+   "t": "头部长方形，前部稍窄，后缘微凸，囟小而成圆点；中缝线伸至囟位稍后。囟白色，椭圆而凹下，位于头背中点，大小与复眼相近。",
+   "z": "多毛近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes pallidipes",
+   "s": "pericapritermes-pallidipes",
+   "t": "头几乎不暗于体，密被细毛，宽约等于两复眼尖端之间的距离，头顶很微凹，无囟点或仅有几乎不可辨的囟点；",
+   "z": "灰足近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes parvus",
+   "s": "pericapritermes-parvus",
+   "t": "头在囟上方垂直升起，与 Discupiditermes 相似。",
+   "z": "小型近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes planiusculus",
+   "s": "pericapritermes-planiusculus",
+   "t": "侧观头背缘平直，额部作约三十度的斜坡，囟处微突。",
+   "z": "平扁近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes schultzei",
+   "s": "pericapritermes-schultzei",
+   "t": "囟小，点状。",
+   "z": "舒尔茨近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes topslipensis",
+   "s": "pericapritermes-topslipensis",
+   "t": "囟点微小，位于自头后缘起约五分之四处。囟板小而圆（径 0.10），强光下可见。",
+   "z": "托普斯利普近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes wuzhishanensis",
+   "s": "pericapritermes-wuzhishanensis",
+   "t": "囟颇大，形如前端收窄而后端浑圆的长卵形，前侧各有一条隐约可辨的V形分叉线，囟面微陷而不隆起。",
+   "z": "五指山近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "pilotermes",
+   "l": "Pilotermes langi",
+   "s": "pilotermes-langi",
+   "t": "囟小而卵形，长略小于或约等于单眼长之半，略低于周围头面。囟长雄 0.06—0.08、雌 0.08；",
+   "z": "兰棘白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "planicapritermes",
+   "l": "Planicapritermes planiceps",
+   "s": "planicapritermes-planiceps",
+   "t": "囟门小而圆；",
+   "z": "平头平扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "polyspathotermes",
+   "l": "Polyspathotermes sulcifrons",
+   "s": "polyspathotermes-sulcifrons",
+   "t": "额平凹，有一大而具隆起边缘的圆形囟孔窝，窝前有一强纵脊。",
+   "z": "沟额多铲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "postsubulitermes",
+   "l": "Postsubulitermes parviconstrictus",
+   "s": "postsubulitermes-parviconstrictus",
+   "t": "囟淡褐、长形、端部分叉，位于头顶浅凹中。",
+   "z": "微缩后锥白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "procapritermes",
+   "l": "Procapritermes atypus",
+   "s": "procapritermes-atypus",
+   "t": "囟位于倾斜面上，横向，周围有数根刚毛，囟腺小；囟位于头中部，大，略呈泡状鼓起或下陷；",
+   "z": "地蛛前扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "procapritermes",
+   "l": "Procapritermes dakshinae",
+   "s": "procapritermes-dakshinae",
+   "t": "囟小，圆形，接一褐色细管；",
+   "z": "戴克夏娜前扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "procapritermes",
+   "l": "Procapritermes holmgreni",
+   "s": "procapritermes-holmgreni",
+   "t": "囟点横向，位于额斜面前缘稍下，边缘褐色。囟板小、卵形，中部具半透明斑。头近圆形，囟板区凹陷，连眼宽大于长（至上颚基部长 0.70-0.80，连眼宽 1.06-1.10）。囟板小而窄，呈缝状至卵形（长 0.07-0.09，宽 0.03-0.04）。",
+   "z": "霍姆格伦前扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "procapritermes",
+   "l": "Procapritermes keralai",
+   "s": "procapritermes-keralai",
+   "t": "囟横置，边缘几丁质化；囟板不明显。",
+   "z": "喀拉拉前扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "procapritermes",
+   "l": "Procapritermes zhangfengensis",
+   "s": "procapritermes-zhangfengensis",
+   "t": "额峰微隆起，自囟至后唇基明显凹陷，侧面观呈一凹槽。囟通常长而窄，作裂缝状；",
+   "z": "章凤前扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "procornitermes",
+   "l": "Procornitermes araujoi",
+   "s": "procornitermes-araujoi",
+   "t": "囟片大，卵形，略下凹。",
+   "z": "阿劳若前角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "procornitermes",
+   "l": "Procornitermes lespesii",
+   "s": "procornitermes-lespesii",
+   "t": "囟片与头部同色或略浅；囟片略突出于头面，略小于或约等于单眼。",
+   "z": "莱佩斯前角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "procornitermes",
+   "l": "Procornitermes striatus",
+   "s": "procornitermes-striatus",
+   "t": "囟片凹陷成小点状或小的卵形片，可小于或大于单眼。",
+   "z": "具沟前角白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "procubitermes",
+   "l": "Procubitermes aburiensis",
+   "s": "procubitermes-aburiensis",
+   "t": "囟门小而白、前方有三处肌肉着生痕；",
+   "z": "阿布里原方白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "procubitermes",
+   "l": "Procubitermes arboricola",
+   "s": "procubitermes-arboricola",
+   "t": "侧面观额横截，表面有几处不平，中央具囟点；头小、圆，向前略呈三角形伸出，微凹，具明显的小囟点；",
+   "z": "树栖原方白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "procubitermes",
+   "l": "Procubitermes niapuensis",
+   "s": "procubitermes-niapuensis",
+   "t": "囟点缝状，浅色。",
+   "z": "尼亚普原方白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "procubitermes",
+   "l": "Procubitermes sinuosus",
+   "s": "procubitermes-sinuosus",
+   "t": "囟门小而白、前方有三处肌肉着生痕；",
+   "z": "扭曲原方白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "procubitermes",
+   "l": "Procubitermes sjostedti",
+   "s": "procubitermes-sjostedti",
+   "t": "囟门小而白、前方有三处肌肉着生痕；",
+   "z": "舍斯泰特原方白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "procubitermes",
+   "l": "Procubitermes ueleensis",
+   "s": "procubitermes-ueleensis",
+   "t": "囟门小而白、前方有三处肌肉着生痕；",
+   "z": "韦莱原方白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "procubitermes",
+   "l": "Procubitermes undulans",
+   "s": "procubitermes-undulans",
+   "t": "囟小、白色，囟前有三个肌痕。",
+   "z": "波纹原方白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "procubitermes",
+   "l": "Procubitermes wasmanni",
+   "s": "procubitermes-wasmanni",
+   "t": "囟点缝状，浅色。",
+   "z": "沃斯曼原方白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "prohamitermes",
+   "l": "Prohamitermes hosei",
+   "s": "prohamitermes-hosei",
+   "t": "囟小，位于头中部稍后。囟存在但很小。",
+   "z": "霍斯前钩白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "prohamitermes",
+   "l": "Prohamitermes hosei hosei",
+   "s": "prohamitermes-hosei-hosei",
+   "t": "囟极弱，约在头中部；囟相当靠后。囟明显，相当靠后。",
+   "z": "指名亚种"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "prohamitermes",
+   "l": "Prohamitermes hosei minor",
+   "s": "prohamitermes-hosei-minor",
+   "t": "囟极弱，约在头中部；囟相当靠后。囟明显，相当靠后。",
+   "z": "小亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "prohamitermes",
+   "l": "Prohamitermes mirabilis",
+   "s": "prohamitermes-mirabilis",
+   "t": "囟点在头中部之后；囟点稍偏后；囟点凹陷，位于头中部略后；",
+   "z": "奇异前钩白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "promirotermes",
+   "l": "Promirotermes gracilipes",
+   "s": "promirotermes-gracilipes",
+   "t": "囟位于其下，被刚毛覆盖。额在通过两单眼的假想线前后稍扁平，具点状囟；",
+   "z": "细足前奇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "prorhinotermes",
+   "l": "Prorhinotermes molinoi",
+   "s": "prorhinotermes-molinoi",
+   "t": "囟为透明的明显斑点，位于眼斑中线所在的一线；囟明显、透明、近卵形斑点，位于单眼后缘一线。",
+   "z": "莫利诺原鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "prorhinotermes",
+   "l": "Prorhinotermes simplex",
+   "s": "prorhinotermes-simplex",
+   "t": "头顶有一浅压痕，其中、两眼之间的中央有一小囟（呈开放的圆孔）。",
+   "z": "简单原鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "protermes",
+   "l": "Protermes minimus",
+   "s": "protermes-minimus",
+   "t": "囟呈缝状，不明显（P. mwekerae 中也几不可见）。",
+   "z": "最小前白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "protermes",
+   "l": "Protermes mwekerae",
+   "s": "protermes-mwekerae",
+   "t": "头壳背面观宽矩形，两侧平直至微凸，囟不可见；",
+   "z": "穆维盖拉前白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "psammotermes",
+   "l": "Psammotermes hybostoma",
+   "s": "psammotermes-hybostoma",
+   "t": "中部凹陷，凹中央有一个圆形小孔（囟），孔缘黑褐、非常明显；自囟至触角第 1 节内缘的假想连线中点，两侧各有一个常略深色的小隆起。头卵形、前部收狭、略扁，两眼之间有一个明显突出的点（囟点）；",
+   "z": "弯嘴沙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "psammotermes",
+   "l": "Psammotermes rajasthanicus",
+   "s": "psammotermes-rajasthanicus",
+   "t": "囟明显、圆形，位于中点稍远侧。",
+   "z": "拉贾斯坦沙白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudacanthotermes",
+   "l": "Pseudacanthotermes curticeps",
+   "s": "pseudacanthotermes-curticeps",
+   "t": "囟门周围具短毛、前方具一棘；",
+   "z": "短头伪刺白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudacanthotermes",
+   "l": "Pseudacanthotermes grandiceps",
+   "s": "pseudacanthotermes-grandiceps",
+   "t": "囟门周围具短毛、前方具一棘；",
+   "z": "大头伪刺白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudacanthotermes",
+   "l": "Pseudacanthotermes harrisensis",
+   "s": "pseudacanthotermes-harrisensis",
+   "t": "囟门周围具短毛、前方具一棘；",
+   "z": "哈里斯伪刺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudacanthotermes",
+   "l": "Pseudacanthotermes militaris",
+   "s": "pseudacanthotermes-militaris",
+   "t": "囟点为一个小而不显眼的点。",
+   "z": "好斗伪刺白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudacanthotermes",
+   "l": "Pseudacanthotermes militaris laticeps",
+   "s": "pseudacanthotermes-militaris-laticeps",
+   "t": "囟门周围具短毛、前方具一棘；",
+   "z": "宽头亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudacanthotermes",
+   "l": "Pseudacanthotermes militaris militaris",
+   "s": "pseudacanthotermes-militaris-militaris",
+   "t": "囟点为一个小而不显眼的点。",
+   "z": "指名亚种"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudacanthotermes",
+   "l": "Pseudacanthotermes piceus",
+   "s": "pseudacanthotermes-piceus",
+   "t": "囟门周围具短毛、前方具一棘；",
+   "z": "柏油伪刺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudacanthotermes",
+   "l": "Pseudacanthotermes spiniger",
+   "s": "pseudacanthotermes-spiniger",
+   "t": "囟点周围有短毛，其前方有一刺。",
+   "z": "具刺伪刺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes bhutanensis",
+   "s": "pseudocapritermes-bhutanensis",
+   "t": "囟腺大而显著。",
+   "z": "不丹伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes fletcheri",
+   "s": "pseudocapritermes-fletcheri",
+   "t": "头壳淡黄，囟腺区乳白；囟点小，位于额突之下；囟腺大小有变化。囟板卵形至近圆形。",
+   "z": "弗莱彻伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes karticki",
+   "s": "pseudocapritermes-karticki",
+   "t": "囟板圆、半透明（径 0.13）。",
+   "z": "卡蒂克伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes minutus",
+   "s": "pseudocapritermes-minutus",
+   "t": "囟位于坡面上部。",
+   "z": "小伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes parasilvaticus",
+   "s": "pseudocapritermes-parasilvaticus",
+   "t": "囟板显著隆起，卵形；",
+   "z": "似森林伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes planimentus",
+   "s": "pseudocapritermes-planimentus",
+   "t": "中缝线自后缘前伸越过头壳中点，囟呈孔状，后缘骨化而带褐色。侧观额峰不隆起，坡面平缓，囟孔之后成钝脊延向两侧角。",
+   "z": "平颏伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes pseudolaetus",
+   "s": "pseudocapritermes-pseudolaetus",
+   "t": "囟位于峰的前坡面近峰顶处。",
+   "z": "隆额伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes sowerbyi",
+   "s": "pseudocapritermes-sowerbyi",
+   "t": "囟大，表面隆起，位于头顶中央。",
+   "z": "圆囟伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes tikadari",
+   "s": "pseudocapritermes-tikadari",
+   "t": "囟横裂状，通入小管与大腺，位于前部（距后缘 1.80–2.03）。囟片大，半透明、圆形（径 0.12–0.14）。",
+   "z": "铁卡达伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes affinis",
+   "s": "reticulitermes-affinis",
+   "t": "头壳近圆形，长稍大于宽，囟作点状，距额缘零点五一至零点五二毫米。",
+   "z": "肖若散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes ampliceps",
+   "s": "reticulitermes-ampliceps",
+   "t": "有翅成虫头壳近圆形，囟点黄色，距额前缘零点四八。",
+   "z": "扩头散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes assamensis",
+   "s": "reticulitermes-assamensis",
+   "t": "头壳圆形而略带方形，囟作点状。",
+   "z": "突额散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes bitumulus",
+   "s": "reticulitermes-bitumulus",
+   "t": "背面观察，两峰突起如瘤，中间以浅沟相连并通囟孔。",
+   "z": "双峰散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes chinensis",
+   "s": "reticulitermes-chinensis",
+   "t": "头壳圆形，囟呈点状，距额前缘零点五零毫米。",
+   "z": "黑胸散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes citrinus",
+   "s": "reticulitermes-citrinus",
+   "t": "囟为淡黄点状，微突起。",
+   "z": "柠黄散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes conus",
+   "s": "reticulitermes-conus",
+   "t": "头壳圆形，囟点状，距额前缘零点五零。",
+   "z": "锥颚散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes croceus",
+   "s": "reticulitermes-croceus",
+   "t": "侧面观额峰几乎没有隆起，囟之后有浅纹。",
+   "z": "深黄散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes cymbidii",
+   "s": "reticulitermes-cymbidii",
+   "t": "头壳近圆形，前侧角近方形，囟作点状，距额前缘约零点四八毫米。",
+   "z": "幽兰散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes dabieshanensis",
+   "s": "reticulitermes-dabieshanensis",
+   "t": "头壳近圆形，囟点状，距额前缘零点五一。",
+   "z": "大别山散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes fukienensis",
+   "s": "reticulitermes-fukienensis",
+   "t": "头壳长圆形，囟作点状，距额前缘零点五一毫米。",
+   "z": "花胸散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes ganga",
+   "s": "reticulitermes-ganga",
+   "t": "枕-囟距（自头后缘量起）1.08；枕-囟指数 0.697；",
+   "z": "恒湖散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes guangzhouensis",
+   "s": "reticulitermes-guangzhouensis",
+   "t": "头壳圆形而稍长，囟作点状，距额前缘约零点四八毫米。",
+   "z": "广州散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes gulinensis",
+   "s": "reticulitermes-gulinensis",
+   "t": "头壳轮廓近圆，囟呈小点状，与额前缘相距零点五九毫米。",
+   "z": "古蔺散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes hainanensis",
+   "s": "reticulitermes-hainanensis",
+   "t": "头壳近圆形，囟点状，距额前缘零点五三至零点五八毫米。",
+   "z": "海南散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes huapingensis",
+   "s": "reticulitermes-huapingensis",
+   "t": "头壳作长圆形，囟为点状，与额前缘相距零点五六毫米。",
+   "z": "花坪散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes hunanensis",
+   "s": "reticulitermes-hunanensis",
+   "t": "头壳近圆形，囟点状，距额前缘零点四八毫米。",
+   "z": "湖南散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes jiangchengensis",
+   "s": "reticulitermes-jiangchengensis",
+   "t": "头壳长圆形，囟呈点状，距额前缘零点五三毫米。",
+   "z": "江城散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes labralis",
+   "s": "reticulitermes-labralis",
+   "t": "头壳圆形，囟点状，距额缘约零点四八毫米。",
+   "z": "圆唇散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes leptomandibularis",
+   "s": "reticulitermes-leptomandibularis",
+   "t": "头壳近圆形，囟点状，距额前缘约零点四八毫米。",
+   "z": "细颚散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes lii",
+   "s": "reticulitermes-lii",
+   "t": "头壳圆中带方，囟为点状，距额前缘约零点四八毫米。",
+   "z": "李氏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes longigulus",
+   "s": "reticulitermes-longigulus",
+   "t": "头壳圆中带方，囟呈点状，距额前缘约零点四八毫米。",
+   "z": "长颏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes longipennis",
+   "s": "reticulitermes-longipennis",
+   "t": "头壳圆形而稍长，囟呈点状，距额前缘零点四八毫米。",
+   "z": "长翅散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes mangshanensis",
+   "s": "reticulitermes-mangshanensis",
+   "t": "囟处于额峰之后的凹陷中，形如一枚小褐点。",
+   "z": "莽山散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes parvus",
+   "s": "reticulitermes-parvus",
+   "t": "头壳长圆形，囟点状，距额缘零点三九至零点四一毫米；",
+   "z": "小散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes pingjiangensis",
+   "s": "reticulitermes-pingjiangensis",
+   "t": "头壳近圆，长稍大于宽，额区较平，囟呈点状，距额缘零点三五毫米，中缝模糊；",
+   "z": "平江散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes saraswati",
+   "s": "reticulitermes-saraswati",
+   "t": "囟小、圆形，位于额部隆起部分的基部。",
+   "z": "萨拉斯瓦特散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes speratus",
+   "s": "reticulitermes-speratus",
+   "t": "头壳圆形而稍短，囟呈小点状，距额前缘零点五一至零点五三毫米。",
+   "z": "栖北散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes speratus speratus",
+   "s": "reticulitermes-speratus-speratus",
+   "t": "囟小点状，距额前缘 0.51—0.53 mm；",
+   "z": "指名亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes sylvestris",
+   "s": "reticulitermes-sylvestris",
+   "t": "囟呈点状，高度与后唇基相同。",
+   "z": "林海散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes translucens",
+   "s": "reticulitermes-translucens",
+   "t": "囟呈点状并微微隆起，触角十九至二十节。",
+   "z": "端明散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes tricolorus",
+   "s": "reticulitermes-tricolorus",
+   "t": "囟小而突起。",
+   "z": "三色散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes yingdeensis",
+   "s": "reticulitermes-yingdeensis",
+   "t": "额峰微隆，不高于后头背面，峰后至囟附近稍凹，囟小而圆。",
+   "z": "英德散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes yizhangensis",
+   "s": "reticulitermes-yizhangensis",
+   "t": "头壳圆形而稍长，囟呈点状，距额缘零点四七与零点五四，头中缝看不出来。",
+   "z": "宜章散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "rhadinotermes",
+   "l": "Rhadinotermes coarctatus",
+   "s": "rhadinotermes-coarctatus",
+   "t": "囟极窄、裂缝状，前方几不分叉（雌性更明显），较头色稍淡至明显淡。",
+   "z": "压缩锥形白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "rhinotermes",
+   "l": "Rhinotermes manni",
+   "s": "rhinotermes-manni",
+   "t": "囟点小，具一沟自开口通至上唇。囟点伸出一短截形管，指向唇基深沟。角（唇基）由自囟点发出的 V 形沟勾出轮廓，长而宽，具中沟。囟点半透明，小，圆，开口位置甚靠前。",
+   "z": "曼鼻白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "rinacapritermes",
+   "l": "Rinacapritermes abundans",
+   "s": "rinacapritermes-abundans",
+   "t": "囟板半透明、圆形；",
+   "z": "丰富丽娜扭白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "rinacapritermes",
+   "l": "Rinacapritermes silvius",
+   "s": "rinacapritermes-silvius",
+   "t": "囟板半透明、圆形；",
+   "z": "林栖丽娜扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "rotunditermes",
+   "l": "Rotunditermes bragantinus",
+   "s": "rotunditermes-bragantinus",
+   "t": "囟管与囟腺可见。",
+   "z": "布拉干提纳圆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "rotunditermes",
+   "l": "Rotunditermes rotundiceps",
+   "s": "rotunditermes-rotundiceps",
+   "t": "额具沟，有清晰囟孔与细横沟；囟孔前两侧各 2 个小的圆形淡斑，单眼前方两侧各 1 个大的横置卵形淡斑；",
+   "z": "圆头圆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes araujoi",
+   "s": "ruptitermes-araujoi",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "阿劳若腹爆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes arboreus",
+   "s": "ruptitermes-arboreus",
+   "t": "囟孔与头同色，大而圆，与 A. silvestrii 的相似。",
+   "z": "树栖腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes atyra",
+   "s": "ruptitermes-atyra",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "硬毛腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes bandeirai",
+   "s": "ruptitermes-bandeirai",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "班代拉腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes cangua",
+   "s": "ruptitermes-cangua",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "圆头腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes franciscoi",
+   "s": "ruptitermes-franciscoi",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "弗朗西斯科腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes kaapora",
+   "s": "ruptitermes-kaapora",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "林栖腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes krishnai",
+   "s": "ruptitermes-krishnai",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "克里希纳腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes maraca",
+   "s": "ruptitermes-maraca",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "马拉卡腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes piliceps",
+   "s": "ruptitermes-piliceps",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "毛头腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes pitan",
+   "s": "ruptitermes-pitan",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "红头腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes reconditus",
+   "s": "ruptitermes-reconditus",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "隐匿腹爆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "ruptitermes",
+   "l": "Ruptitermes xanthochiton",
+   "s": "ruptitermes-xanthochiton",
+   "t": "囟椭圆至圆、大小与颜色多变、通常明显；囟椭圆至圆形，通常明显；",
+   "z": "黄袍腹爆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "rustitermes",
+   "l": "Rustitermes boteroi",
+   "s": "rustitermes-boteroi",
+   "t": "两性囟均不显著，囟区凹陷，中斑略显。",
+   "z": "博特罗拉斯特白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes actuosus",
+   "s": "schedorhinotermes-actuosus",
+   "t": "头长（至囟点后缘）1.77—1.96／0.91—1.00；",
+   "z": "活跃长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes brachyceps",
+   "s": "schedorhinotermes-brachyceps",
+   "t": "囟点显著，圆形，具向前延伸至下唇先端的囟沟。",
+   "z": "短头长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes breinli",
+   "s": "schedorhinotermes-breinli",
+   "t": "后唇基大，中央有一道自囟伸至上唇端的深沟。头小，后部与两侧圆，背腹扁平，背面中部凹陷、囟周微皱，毛被稀疏。囟大、圆形。",
+   "z": "布赖内尔长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes derosus",
+   "s": "schedorhinotermes-derosus",
+   "t": "头长（至囟点后缘）1.66—1.77／1.11；",
+   "z": "流浪长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes fortignathus",
+   "s": "schedorhinotermes-fortignathus",
+   "t": "囟圆形，位于两触角窝中央之后，孔口前颏面凹呈纵沟、伸达唇基；囟圆形，孔口前方颏面凹呈一条浅纵沟、伸达唇基，位于两触角窝之间的中央；",
+   "z": "强颚长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes ganlanbaensis",
+   "s": "schedorhinotermes-ganlanbaensis",
+   "t": "囟明显、圆形，位于额部两触角窝中点之前，孔口后部平滑无皱，前方凹成纵沟伸达唇基并延至唇端。",
+   "z": "橄榄坝长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes insolitus",
+   "s": "schedorhinotermes-insolitus",
+   "t": "囟明显，位于额前部两触角窝之中央，孔口圆形，前部深凹成纵沟伸达后唇基并延至唇端。",
+   "z": "异盟长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes intermedius",
+   "s": "schedorhinotermes-intermedius",
+   "t": "头长（至囟点后缘）1.28—1.59／0.80—0.92；",
+   "z": "中间长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes magnus",
+   "s": "schedorhinotermes-magnus",
+   "t": "囟明显，位于两触角窝中点略后方，其前纵沟直通上唇端，前缘有一列细毛。",
+   "z": "大长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes medioobscurus",
+   "s": "schedorhinotermes-medioobscurus",
+   "t": "囟圆形，前方有沟。囟圆形，有向前沟。",
+   "z": "中暗长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes nancowriensis",
+   "s": "schedorhinotermes-nancowriensis",
+   "t": "囟孔圆而明显，位于额唇基缝稍下（距 0.20 mm）；额面有一条窄浅沟自囟伸至上唇端，在额唇基缝处最宽而清晰。前缘外弯，中央有囟沟。囟孔小而圆，位于额唇基缝稍下（距 0.07 mm），开口朝后，有窄沟自额伸至上唇端并向前渐宽。后唇基宽大于长、被毛，有中央囟沟。无囟、眼与单眼。",
+   "z": "楠考里长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes pyricephalus",
+   "s": "schedorhinotermes-pyricephalus",
+   "t": "囟位于头中部。",
+   "z": "梨头长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes rectangularis",
+   "s": "schedorhinotermes-rectangularis",
+   "t": "囟圆形，并有一条沟向前唇基延伸。囟极小、圆形，其前沟宽于囟。",
+   "z": "直角长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes reticulatus",
+   "s": "schedorhinotermes-reticulatus",
+   "t": "头长（至囟点后缘）1.15—1.33／0.86—1.02；",
+   "z": "网状长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes solomonensis",
+   "s": "schedorhinotermes-solomonensis",
+   "t": "囟透明、圆形、明显，开口平，位于连接两触角窝的连线上；自囟至上唇端有一浅沟，向前变宽，其边缘比头色深；囟透明、圆形，位于两触角之间的连线上，自此至上唇端有一深沟；",
+   "z": "所罗门长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "scheffrahnitermes",
+   "l": "Scheffrahnitermes ubuntu",
+   "s": "scheffrahnitermes-ubuntu",
+   "t": "囟门大而显著。囟门显著、近圆形，中型斑明显；",
+   "z": "乌班图谢弗拉恩白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "silvestritermes",
+   "l": "Silvestritermes almirsateri",
+   "s": "silvestritermes-almirsateri",
+   "t": "囟椭圆但极不显（S. lanei 除外）；",
+   "z": "阿尔米尔萨特尔西尔韦斯特里白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "silvestritermes",
+   "l": "Silvestritermes duende",
+   "s": "silvestritermes-duende",
+   "t": "囟椭圆但极不显（S. lanei 除外）；",
+   "z": "精灵西尔韦斯特里白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "silvestritermes",
+   "l": "Silvestritermes euamignathus",
+   "s": "silvestritermes-euamignathus",
+   "t": "囟椭圆但极不显（S. lanei 除外）；",
+   "z": "真弓颚西尔韦斯特里白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "silvestritermes",
+   "l": "Silvestritermes gnomus",
+   "s": "silvestritermes-gnomus",
+   "t": "囟椭圆但极不显（S. lanei 除外）；",
+   "z": "标记西尔韦斯特里白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "silvestritermes",
+   "l": "Silvestritermes heyeri",
+   "s": "silvestritermes-heyeri",
+   "t": "囟椭圆但极不显（S. lanei 除外）；",
+   "z": "海耶尔西尔韦斯特里白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "silvestritermes",
+   "l": "Silvestritermes lanei",
+   "s": "silvestritermes-lanei",
+   "t": "囟椭圆但极不显（S. lanei 除外）；",
+   "z": "莱恩西尔韦斯特里白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "sinocapritermes",
+   "l": "Sinocapritermes albipennis",
+   "s": "sinocapritermes-albipennis",
+   "t": "囟位于头前部的六分之一处，处在一小块低浅的坑内。头顶在两眼之间有一块明显浅凹的盆地，囟即位于盆地中央，作长圆形。",
+   "z": "白翅华扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "sinocapritermes",
+   "l": "Sinocapritermes mushae",
+   "s": "sinocapritermes-mushae",
+   "t": "囟如小凹坑，位于前端五分之一处，囟前有一凹槽伸至后唇基。",
+   "z": "台湾华扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "sinocapritermes",
+   "l": "Sinocapritermes sinicus",
+   "s": "sinocapritermes-sinicus",
+   "t": "头被稀疏长毛，前额囟孔四周毛较多，上唇通常有长刚毛六至八根，前胸背板前后缘长毛亦多，后颏少毛，仅前端偶有几根长短毛。囟居头前额正中，自囟至后唇基明显凹陷，侧看成一条纵槽。",
+   "z": "中国华扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "sinocapritermes",
+   "l": "Sinocapritermes songtaoensis",
+   "s": "sinocapritermes-songtaoensis",
+   "t": "囟居凹坡上方，呈圆点状，中缝线明显而居后部，约当头长的三分之一。",
+   "z": "松桃华扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "sinocapritermes",
+   "l": "Sinocapritermes vicinus",
+   "s": "sinocapritermes-vicinus",
+   "t": "囟长圆形，中等大小，位于两复眼之间头顶浅凹的中央。",
+   "z": "川华扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "sinocapritermes",
+   "l": "Sinocapritermes xiushanensis",
+   "s": "sinocapritermes-xiushanensis",
+   "t": "囟孔管状，位于凹坡上方，中缝线短，不及头长之半。",
+   "z": "秀山华扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "sinocapritermes",
+   "l": "Sinocapritermes yunnanensis",
+   "s": "sinocapritermes-yunnanensis",
+   "t": "额区成斜坡，或稍见陡峻，囟呈点状；",
+   "z": "滇华扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "sinonasutitermes",
+   "l": "Sinonasutitermes dimorphus",
+   "s": "sinonasutitermes-dimorphus",
+   "t": "头近圆形，囟大，长卵形，前侧各有分叉；",
+   "z": "二型华象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "sinonasutitermes",
+   "l": "Sinonasutitermes erectinasus",
+   "s": "sinonasutitermes-erectinasus",
+   "t": "囟恰在T形缝交点的后方，作圆形小凹坑。囟位于两复眼之间，带淡色Y形斑。",
+   "z": "翘鼻华象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "sinonasutitermes",
+   "l": "Sinonasutitermes xiai",
+   "s": "sinonasutitermes-xiai",
+   "t": "囟长圆形，前侧分为两叉。",
+   "z": "夏氏华象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "sinonasutitermes",
+   "l": "Sinonasutitermes yui",
+   "s": "sinonasutitermes-yui",
+   "t": "头宽圆，最宽处靠近前部即颚基，囟在T形缝交点之后；中型体色略浅，头形与囟位同大型，触角十四节。小型体色更浅，头形与囟位与中型相似，触角十四节。囟长圆形，前侧两分叉明显，囟前有不明显的小圆斑。",
+   "z": "尤氏华象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "speculitermes",
+   "l": "Speculitermes angustigulus",
+   "s": "speculitermes-angustigulus",
+   "t": "囟清楚，位置偏后；",
+   "z": "狭颏稀白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "speculitermes",
+   "l": "Speculitermes dharwarensis",
+   "s": "speculitermes-dharwarensis",
+   "t": "头近圆形（至上颚基部之长 1.17、含复眼宽 1.50 mm），背面在囟板（中背斑）周围略凹陷。",
+   "z": "塔尔瓦尔稀白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "speculitermes",
+   "l": "Speculitermes emersoni",
+   "s": "speculitermes-emersoni",
+   "t": "囟板或中背斑较头淡得多；囟板或中背斑大，近圆形，隆起，径 0.17–0.19 mm。",
+   "z": "埃默森稀白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "sphaerotermes",
+   "l": "Sphaerotermes sphaerothorax",
+   "s": "sphaerotermes-sphaerothorax",
+   "t": "囟门居头中央、小而不可辨；囟门圆点状浅色、较小；",
+   "z": "圆胸圆球白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "spiralitermes",
+   "l": "Spiralitermes jurupari",
+   "s": "spiralitermes-jurupari",
+   "t": "囟门显著、卵形、白色；",
+   "z": "尤鲁帕里螺旋白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes acrofrons",
+   "s": "stylotermes-acrofrons",
+   "t": "头壳为卵圆式长方形，囟突起似小丘。",
+   "z": "丘额杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes ahmadi",
+   "s": "stylotermes-ahmadi",
+   "t": "囟点小、圆形，位于头中部稍前。",
+   "z": "阿哈默德杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes alpinus",
+   "s": "stylotermes-alpinus",
+   "t": "头壳接近长方形，前方稍狭，囟突起。",
+   "z": "高山杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes angustignathus",
+   "s": "stylotermes-angustignathus",
+   "t": "头壳长方形，囟为小圆点，一般不高出额顶面；",
+   "z": "细颚杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes beesoni",
+   "s": "stylotermes-beesoni",
+   "t": "囟点小、椭圆形、白色，位于头前 1/3。囟点小、椭圆形，几位于头中央。",
+   "z": "比森杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes bengalensis",
+   "s": "stylotermes-bengalensis",
+   "t": "囟点微小、圆形、略隆起，位于头前 1/3，可见小的囟腺。囟点不明显。",
+   "z": "西孟加拉杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes chakratensis",
+   "s": "stylotermes-chakratensis",
+   "t": "囟点微小、圆形，位于头前 1/3，后头至囟点距 2.18 mm。囟点小，位于头中央。",
+   "z": "杰格拉达杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes changtingensis",
+   "s": "stylotermes-changtingensis",
+   "t": "囟为小圆点状，位于头壳前方四分之一处，周缘呈丘状隆起。囟为小点状，位于头顶中央。",
+   "z": "长汀杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes chengduensis",
+   "s": "stylotermes-chengduensis",
+   "t": "囟小，呈圆点状，孔径零点零三毫米，位于头前方四分之一处。",
+   "z": "成都杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes chongqingensis",
+   "s": "stylotermes-chongqingensis",
+   "t": "头壳近长方形，前方稍狭，既宽且厚，囟比较突起。",
+   "z": "重庆杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes choui",
+   "s": "stylotermes-choui",
+   "t": "头壳长方形，囟比较突起，复眼稍稍鼓起，上唇半圆形。头壳接近圆形，头盖缝隐约可见，囟前有V形凸纹。",
+   "z": "周氏杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes crinis",
+   "s": "stylotermes-crinis",
+   "t": "囟细小，呈凹入的点状，侧观囟区平或微隆。",
+   "z": "多毛杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes curvatus",
+   "s": "stylotermes-curvatus",
+   "t": "头壳长方形，囟孔明显但几乎没有突起。",
+   "z": "弯颚杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes dunensis",
+   "s": "stylotermes-dunensis",
+   "t": "囟点微小，位于头前 1/3。囟点微小、圆形，位于头中部稍后。",
+   "z": "德拉敦杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes faveolus",
+   "s": "stylotermes-faveolus",
+   "t": "囟点卵形、小，位于头中部稍前。囟点微小，位于头中央。",
+   "z": "凹胸杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes fletcheri",
+   "s": "stylotermes-fletcheri",
+   "t": "囟点微小、圆形，位于头前 1/3，具小囟腺；后头至囟点距 1.70 mm。",
+   "z": "弗莱彻杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes fontanellus",
+   "s": "stylotermes-fontanellus",
+   "t": "囟细小，呈长圆点状，囟区几乎不隆起。",
+   "z": "长囟杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes guiyangensis",
+   "s": "stylotermes-guiyangensis",
+   "t": "头壳长方形，囟孔明显但没有突起。",
+   "z": "贵阳杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes inclinatus",
+   "s": "stylotermes-inclinatus",
+   "t": "囟小，呈孔状且平坦，距额缘零点六二毫米。",
+   "z": "倾头杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes jinyunicus",
+   "s": "stylotermes-jinyunicus",
+   "t": "有翅成虫头壳近似圆形，头盖缝与囟都不清楚，囟前有数条川形纵纹。",
+   "z": "缙云杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes labralis",
+   "s": "stylotermes-labralis",
+   "t": "头壳长方形，囟稍突起。",
+   "z": "圆唇杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes laticrus",
+   "s": "stylotermes-laticrus",
+   "t": "头壳长方形，囟平坦，几乎没有突起。",
+   "z": "阔腿杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes latilabrum",
+   "s": "stylotermes-latilabrum",
+   "t": "囟小，呈点状，距额前缘零点六二毫米，作小丘状隆起。",
+   "z": "宽唇杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes latipedunculus",
+   "s": "stylotermes-latipedunculus",
+   "t": "囟小，呈平坦的孔状，距额缘零点七三毫米。",
+   "z": "阔颏杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes lianpingensis",
+   "s": "stylotermes-lianpingensis",
+   "t": "头壳近长方形，两侧在前方稍狭，囟稍突起，复眼稍鼓，上唇半圆形。",
+   "z": "连平杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes mecocephalus",
+   "s": "stylotermes-mecocephalus",
+   "t": "囟孔很小，孔径约零点零三毫米。",
+   "z": "长头杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes mirabilis",
+   "s": "stylotermes-mirabilis",
+   "t": "囟呈小圆点状，略微隆起。",
+   "z": "颏奇杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes orthognathus",
+   "s": "stylotermes-orthognathus",
+   "t": "头壳为长方形，囟孔清楚，但几乎不高出表面。",
+   "z": "直颚杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes parabengalensis",
+   "s": "stylotermes-parabengalensis",
+   "t": "囟点微小、略隆起，位于后头缝交点稍后。",
+   "z": "似西孟加拉杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes planifrons",
+   "s": "stylotermes-planifrons",
+   "t": "囟平坦，几乎不隆起。",
+   "z": "平额杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes robustus",
+   "s": "stylotermes-robustus",
+   "t": "囟平坦，几乎不突起。",
+   "z": "宏壮杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes setosus",
+   "s": "stylotermes-setosus",
+   "t": "囟在前额中央，形如小圆点，侧观明显隆起。",
+   "z": "刚毛杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes sinensis",
+   "s": "stylotermes-sinensis",
+   "t": "囟小，其前方有纵纹。",
+   "z": "中华杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes sui",
+   "s": "stylotermes-sui",
+   "t": "囟孔向头顶突出，形似火山口。",
+   "z": "苏氏杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes triplanus",
+   "s": "stylotermes-triplanus",
+   "t": "头壳长方形，囟孔大，但隆起不高。",
+   "z": "三平杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes valvules",
+   "s": "stylotermes-valvules",
+   "t": "囟孔直径约零点零六毫米，从侧面看像一座小丘，高出额顶面。",
+   "z": "短盖杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes wuyinicus",
+   "s": "stylotermes-wuyinicus",
+   "t": "囟稍有突起。囟色淡而下凹，其前方有数条川字形纵纹。",
+   "z": "武夷杆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "subulitermes",
+   "l": "Subulitermes angusticeps",
+   "s": "subulitermes-angusticeps",
+   "t": "囟约在头中部；",
+   "z": "窄头锥白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "subulitermes",
+   "l": "Subulitermes baileyi",
+   "s": "subulitermes-baileyi",
+   "t": "囟孔很小，呈裂隙状，末端分叉。",
+   "z": "贝利锥白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "subulitermes",
+   "l": "Subulitermes constricticeps",
+   "s": "subulitermes-constricticeps",
+   "t": "囟约在头中部；",
+   "z": "缩头锥白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "subulitermes",
+   "l": "Subulitermes denisae",
+   "s": "subulitermes-denisae",
+   "t": "囟约在头中部；",
+   "z": "丹尼斯锥白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "subulitermes",
+   "l": "Subulitermes microsoma",
+   "s": "subulitermes-microsoma",
+   "t": "囟约在头中部；",
+   "z": "体小锥白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "subulitermes",
+   "l": "Subulitermes thompsonae",
+   "s": "subulitermes-thompsonae",
+   "t": "囟约在头中部；",
+   "z": "汤普森锥白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "syncapritermes",
+   "l": "Syncapritermes greeni",
+   "s": "syncapritermes-greeni",
+   "t": "囟小、圆形，囟腺小。",
+   "z": "格林聚扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "synhamitermes",
+   "l": "Synhamitermes quadriceps",
+   "s": "synhamitermes-quadriceps",
+   "t": "囟小，近圆形，位于头中部稍后。",
+   "z": "方头同钩白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes bolivianus",
+   "s": "syntermes-bolivianus",
+   "t": "大型工蚁：囟圆，中等大，凸；",
+   "z": "玻利维亚聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes cearensis",
+   "s": "syntermes-cearensis",
+   "t": "囟 0.34—0.45；",
+   "z": "塞阿腊聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes grandis",
+   "s": "syntermes-grandis",
+   "t": "囟小并略延长。囟圆，小至中等。",
+   "z": "大聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes insidians",
+   "s": "syntermes-insidians",
+   "t": "囟小并略延长。",
+   "z": "隐蔽聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes magnoculus",
+   "s": "syntermes-magnoculus",
+   "t": "囟略延长并相对小。囟圆而相对小。",
+   "z": "大眼聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes molestus",
+   "s": "syntermes-molestus",
+   "t": "囟圆而相对大。",
+   "z": "讨厌聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes nanus",
+   "s": "syntermes-nanus",
+   "t": "囟小并略延长。",
+   "z": "侏儒聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes obtusus",
+   "s": "syntermes-obtusus",
+   "t": "囟大，略呈三角形。",
+   "z": "迟钝聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes peruanus",
+   "s": "syntermes-peruanus",
+   "t": "囟略呈三角形并延长。",
+   "z": "秘鲁聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes spinosus",
+   "s": "syntermes-spinosus",
+   "t": "囟圆而相对小。囟圆而中等大。",
+   "z": "多刺聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes tanygnathus",
+   "s": "syntermes-tanygnathus",
+   "t": "囟圆而中等大。",
+   "z": "长颚聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes territus",
+   "s": "syntermes-territus",
+   "t": "囟圆而相对小。",
+   "z": "受惊聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "syntermes",
+   "l": "Syntermes wheeleri",
+   "s": "syntermes-wheeleri",
+   "t": "囟略延长并中等大。囟略延长，有时近三角形。",
+   "z": "惠勒聚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "tarditermes",
+   "l": "Tarditermes contracolor",
+   "s": "tarditermes-contracolor",
+   "t": "囟为头中部一小而淡的圆斑；",
+   "z": "反色慢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "termes",
+   "l": "Termes capensis",
+   "s": "termes-capensis",
+   "t": "头圆，略长于宽，中部微凹，无囟点或囟点很不明显；",
+   "z": "好望角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "termes",
+   "l": "Termes comis",
+   "s": "termes-comis",
+   "t": "小窗（囟）极小。",
+   "z": "友好白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "termes",
+   "l": "Termes hispaniolae",
+   "s": "termes-hispaniolae",
+   "t": "囟孔缝状，相当小。",
+   "z": "伊斯帕尼奥拉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "termes",
+   "l": "Termes hospes",
+   "s": "termes-hospes",
+   "t": "头宽 0.7，中央有一个很明显的囟点小窝；",
+   "z": "宿主白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "termes",
+   "l": "Termes huayangensis",
+   "s": "termes-huayangensis",
+   "t": "囟孔明显，卵形，白色。",
+   "z": "怀阳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "termes",
+   "l": "Termes marjoriae",
+   "s": "termes-marjoriae",
+   "t": "囟位于头顶中央，作纵条形凹斑；",
+   "z": "钳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "termes",
+   "l": "Termes nigritus",
+   "s": "termes-nigritus",
+   "t": "囟孔缝状，相当小；",
+   "z": "黑色白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "termitogeton",
+   "l": "Termitogeton planus",
+   "s": "termitogeton-planus",
+   "t": "囟不明显，位于宽大的头顶附近。",
+   "z": "平坦寡脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "thoracotermes",
+   "l": "Thoracotermes brevinotus",
+   "s": "thoracotermes-brevinotus",
+   "t": "头比宽长约 1/4，向上至囟点厚、凸，后角宽圆，前方略收窄；",
+   "z": "短背胸白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "thoracotermes",
+   "l": "Thoracotermes macrothorax",
+   "s": "thoracotermes-macrothorax",
+   "t": "囟点附近有一小簇毛。",
+   "z": "大胸胸白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "tiunatermes",
+   "l": "Tiunatermes mariuzani",
+   "s": "tiunatermes-mariuzani",
+   "t": "囟卵形，位于头壳后 1/3；头壳表面在囟处不下凹（侧视同一平面）；",
+   "z": "马里乌赞暗鼻白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "tiunatermes",
+   "l": "Tiunatermes tapirape",
+   "s": "tiunatermes-tapirape",
+   "t": "囟卵形，位于头壳后 1/3；头壳表面在囟处不下凹（侧视同一平面）；",
+   "z": "塔皮拉佩暗鼻白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "tonsuritermes",
+   "l": "Tonsuritermes mathewsi",
+   "s": "tonsuritermes-mathewsi",
+   "t": "两额斑与囟之间另有两个较小的三角形斑。",
+   "z": "马修斯奇囟白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "tonsuritermes",
+   "l": "Tonsuritermes tucki",
+   "s": "tonsuritermes-tucki",
+   "t": "两额斑与囟之间另有两个较小的三角形斑。",
+   "z": "塔克奇囟白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "triclavitermes",
+   "l": "Triclavitermes catoleensis",
+   "s": "triclavitermes-catoleensis",
+   "t": "头侧视微凸，后唇基区膨大，囟不可见；",
+   "z": "卡托莱三棒白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes arabiae",
+   "s": "trinervitermes-arabiae",
+   "t": "囟淡色、裂缝状，前方分叉至近三角形，两臂端部膨大或渐细。",
+   "z": "阿拉伯三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes biformis",
+   "s": "trinervitermes-biformis",
+   "t": "大型兵蚁：头暗金黄至褐色，囟腺区较淡；囟板卵形、发白色。囟板周围中部略凹；囟板一般 Y 形，有时三角形，半透明。",
+   "z": "二型三脉白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes dispar",
+   "s": "trinervitermes-dispar",
+   "t": "囟淡色、裂缝状，前方分叉至近三角形，两臂端部膨大或渐细。",
+   "z": "不同三脉白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes disparatus",
+   "s": "trinervitermes-disparatus",
+   "t": "囟淡色、裂缝状，前方分叉至近三角形，两臂端部膨大或渐细。",
+   "z": "分离三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes fletcheri",
+   "s": "trinervitermes-fletcheri",
+   "t": "囟板近三角形，白色、半透明。",
+   "z": "弗莱彻三脉白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes geminatus",
+   "s": "trinervitermes-geminatus",
+   "t": "囟淡色、裂缝状，前方分叉至近三角形，两臂端部膨大或渐细。",
+   "z": "成对三脉白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes gratiosus",
+   "s": "trinervitermes-gratiosus",
+   "t": "囟淡色、裂缝状，前方分叉至近三角形，两臂端部膨大或渐细。",
+   "z": "常见三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes indicus",
+   "s": "trinervitermes-indicus",
+   "t": "大型兵蚁：头壳褐色，囟腺区稍淡；",
+   "z": "印度三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes nigrirostris",
+   "s": "trinervitermes-nigrirostris",
+   "t": "囟板长、半透明。囟板小、V 形、乳白色。",
+   "z": "黑鼻三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes occidentalis",
+   "s": "trinervitermes-occidentalis",
+   "t": "囟大，径 0.05—0.10 mm。囟 Y 形，常在后部微凹，长 2—4 倍于宽，侧臂短或极短、有时端部加宽；额在囟前有 2 个小的分叉凹陷；",
+   "z": "西部三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes oeconomus",
+   "s": "trinervitermes-oeconomus",
+   "t": "囟明显，通常 Y 形，侧臂端部略膨大。",
+   "z": "根三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes rabidus",
+   "s": "trinervitermes-rabidus",
+   "t": "囟腺区较淡；囟板近三角形，半透明。囟板半透明，V 形（Holmgren 1913b 记为三角形）。",
+   "z": "狂猛三脉白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes rapulum",
+   "s": "trinervitermes-rapulum",
+   "t": "囟淡色、裂缝状，前方分叉至近三角形，两臂端部膨大或渐细。",
+   "z": "蔓菁三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes rhodesiensis",
+   "s": "trinervitermes-rhodesiensis",
+   "t": "囟明显，通常为细长的 Y 形，侧臂常（但非总是）端部膨大，长度常大于侧臂基部宽的两倍；",
+   "z": "罗得西亚三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes saudiensis",
+   "s": "trinervitermes-saudiensis",
+   "t": "囟明显，Y 形，侧臂长，几达单眼的一半距离，细但在其他种中终止的位置略膨大；额部在囟之前有两个分叉的凹陷，或二者相连；",
+   "z": "沙特三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes sensarmai",
+   "s": "trinervitermes-sensarmai",
+   "t": "囟板半透明、卵形。",
+   "z": "森萨尔马三脉白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes sudanicus",
+   "s": "trinervitermes-sudanicus",
+   "t": "囟淡色、裂缝状，前方分叉至近三角形，两臂端部膨大或渐细。",
+   "z": "苏丹三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes togoensis",
+   "s": "trinervitermes-togoensis",
+   "t": "囟小，浅于头色，短 Y 形或倒 A 形，其前或后有时有小凹陷，或后部被较暗的角质部分遮盖，侧臂端部常膨大；",
+   "z": "多哥兰三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes trinervius",
+   "s": "trinervitermes-trinervius",
+   "t": "头略长于宽，额上有一凹陷并向口部方向分为两支，中央有一个黄色小囟点斑；",
+   "z": "三脉三脉白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes trinervoides",
+   "s": "trinervitermes-trinervoides",
+   "t": "囟淡色、裂缝状，前方分叉至近三角形，两臂端部膨大或渐细。",
+   "z": "似三脉三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "tumulitermes",
+   "l": "Tumulitermes apiocephalus",
+   "s": "tumulitermes-apiocephalus",
+   "t": "囟小、极不明显；",
+   "z": "蜂头冢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "tumulitermes",
+   "l": "Tumulitermes hastilis",
+   "s": "tumulitermes-hastilis",
+   "t": "囟小于单眼，前部分叉。",
+   "z": "甘蔗冢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "tumulitermes",
+   "l": "Tumulitermes tumuli",
+   "s": "tumulitermes-tumuli",
+   "t": "囟约与单眼等长，后部窄、前部宽。",
+   "z": "土垄冢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "tumulitermes",
+   "l": "Tumulitermes westraliensis",
+   "s": "tumulitermes-westraliensis",
+   "t": "囟小，通常不清晰，约与单眼等长，前部加宽。",
+   "z": "西澳冢白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "uncitermes",
+   "l": "Uncitermes teevani",
+   "s": "uncitermes-teevani",
+   "t": "囟椭圆、不明显；",
+   "z": "蒂范弯钩白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "velocitermes",
+   "l": "Velocitermes beebei",
+   "s": "velocitermes-beebei",
+   "t": "囟白色、缝状，不及单眼长。",
+   "z": "毕比快白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "verrucositermes",
+   "l": "Verrucositermes hirtus",
+   "s": "verrucositermes-hirtus",
+   "t": "囟为淡色条纹，向后渐细并略凹陷；",
+   "z": "多毛疣白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "verrucositermes",
+   "l": "Verrucositermes tuberosus",
+   "s": "verrucositermes-tuberosus",
+   "t": "囟为淡色条纹，向后渐细并略凹陷；",
+   "z": "多疣疣白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "xiaitermes",
+   "l": "Xiaitermes yinxianensis",
+   "s": "xiaitermes-yinxianensis",
+   "t": "头略作稍宽的圆形，最宽处在触角窝之后，囟圆形而下凹，位于 T 缝交叉点正后方，后唇基隆起；囟小，多呈长形并分叉；",
+   "z": "鄞县夏氏白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes melvillensis",
+   "s": "xylochomitermes-melvillensis",
+   "t": "囟长而窄，位于头基与唇基额缝的中点；",
+   "z": "梅尔维尔木堆白蚁"
+  }
+ ],
+ "label": "囟",
+ "note": "b=species 为种级记录；b=genus 为该属的属级描述，不能直接当作该种的自有特征。",
+ "trait": "fontanelle",
+ "version": "2026.11.21"
+}

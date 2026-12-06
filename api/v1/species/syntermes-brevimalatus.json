@@ -31,6 +31,65 @@
  },
  "isTypeSpecies": false,
  "latin": "Syntermes brevimalatus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 19 节。"
+    ],
+    "head": [
+     "头后缘圆或弱三叶状；",
+     "头壳背面仅唇基区有约 8 根短刚毛，上颚基部无毛；"
+    ],
+    "labrum": [
+     "上唇短，长与宽近等，侧角几成直角，中叶短。"
+    ],
+    "mandibles": [
+     "上颚短而粗壮，基部强烈膨大，端部微钩，两上颚均在中部附近具发达的第一缘齿，齿与端部切缘的夹角为钝角，两上颚端部切缘均匀弯曲。",
+     "头壳背面仅唇基区有约 8 根短刚毛，上颚基部无毛；"
+    ],
+    "pilosity": [
+     "后颏前角有 2 根直立刚毛及少量散毛；",
+     "前胸背板仅有数根刚毛。"
+    ],
+    "postmentum": [
+     "后颏不收缩，后部两侧近乎平行。",
+     "后颏前角有 2 根直立刚毛及少量散毛；",
+     "后颏仅后部略收缩。"
+    ],
+    "pronotum": [
+     "前胸背板前缘明显凹入，后缘近直；",
+     "前胸背板侧角尖锐但不呈锥状刺。",
+     "前胸背板仅有数根刚毛。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 20 节；"
+    ],
+    "mandibles": [
+     "上颚臼齿板甚窄。"
+    ],
+    "pilosity": [
+     "大型工蚁：后唇基具 4 根刚毛；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头延长、两侧平行，上颚甚短而粗壮，胸背刺弱，头部与胸部大部无毛；",
+   "最相似的兵蚁为 S. barbatus（毛稠密、上颚强烈钩曲）与 S. crassilabrum（上颚更长、上唇大而肉质、头部毛更多）。"
+  ],
+  "genus": "syntermes",
+  "latin": "Syntermes brevimalatus",
+  "source": {
+   "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+   "id": "S0163",
+   "locator": "p. 473-474"
+  },
+  "status": "ok",
+  "zh": "短颚聚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-brevimalatus/",
  "rank": "species",
  "subspecies": [],

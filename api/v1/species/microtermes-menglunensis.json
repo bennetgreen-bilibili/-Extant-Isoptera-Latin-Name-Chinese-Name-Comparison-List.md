@@ -31,6 +31,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes menglunensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四节，第四节最短。"
+    ],
+    "color": [
+     "头部黄色，上颚赤褐而基段三分之一与头同色，上唇黄色微带棕，触角微黄，前胸背板淡黄褐，腹部与足淡黄。"
+    ],
+    "head": [
+     "头部密生细短毛，上唇有一对端毛，自唇端至中部纵列六对长短毛；"
+    ],
+    "labrum": [
+     "头部密生细短毛，上唇有一对端毛，自唇端至中部纵列六对长短毛；",
+     "上唇矛形，端部唇沿透明。"
+    ],
+    "mandibles": [
+     "上颚粗直，前端稍细而内弯；",
+     "左上颚基齿宽圆，凹缘前方有一枚微齿；",
+     "右上颚基齿略小于左上颚者，其前方有两个波状突起。"
+    ],
+    "postmentum": [
+     "后颏隆起，前方三分之一处最宽。"
+    ],
+    "pronotum": [
+     "前胸背板周缘与背面疏生长短毛。",
+     "前胸背板似马鞍状，前半部略翘起，前后缘中央均凹入。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes menglunensis",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 343 号条目）"
+  },
+  "status": "ok",
+  "zh": "勐仑小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-menglunensis/",
  "rank": "species",
  "subspecies": [],

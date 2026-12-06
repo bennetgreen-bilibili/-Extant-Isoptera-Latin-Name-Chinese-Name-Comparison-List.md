@@ -27,6 +27,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes robustus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十五至十六节，第一节稍大于第三节，第三节约为第二节的两倍。"
+    ],
+    "color": [
+     "头壳栗褐而带红，前胸背板栗褐，腹部淡褐黄。"
+    ],
+    "fontanelle": [
+     "囟平坦，几乎不突起。"
+    ],
+    "head": [
+     "头壳呈长方形，光泽较强。"
+    ],
+    "labrum": [
+     "上唇接近方形。"
+    ],
+    "mandibles": [
+     "上颚端部略弯，下颚内颚叶缘毛九根。"
+    ],
+    "pronotum": [
+     "前胸背板前缘以宽V形凹入，中央又作U形切入，后缘中央接近平直，中凹率百分之二十一至百分之二十四，中线隐约可见。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes robustus",
+  "source": {
+   "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
+   "locator": "（原书第 242 号条目）"
+  },
+  "status": "ok",
+  "zh": "宏壮杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-robustus/",
  "rank": "species",
  "subspecies": [],

@@ -31,6 +31,70 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes aduncus",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头壳浅栗褐色，光滑、具光泽；",
+     "象鼻端部深栗褐色，细长、圆锥形且粗壮，端部下弯，呈鹰喙状，被长毛。",
+     "触角黄褐色，13 节，被长毛；",
+     "前胸背板黄色，前部黄褐色，鞍形，前缘凹入，被长毛。",
+     "足淡黄色，略带褐色，细长，被长毛。",
+     "腹部背板黄色、略带褐色，背板基部各具一列长毛，背板上另有较短的密长毛；"
+    ],
+    "head": [
+     "侧面轮廓几呈直线，仅在象鼻基部微凸、头顶具一凹陷；",
+     "头顶平坦，在中线两侧分为两个膨大的颊部（侧叶），头侧缘略不对称；",
+     "头壳宽梨形。"
+    ],
+    "legs": [
+     "后足胫节长 1.70 mm；"
+    ],
+    "mandibles": [
+     "上颚具细长而尖锐的端部。"
+    ],
+    "measurements": [
+     "量度：兵蚁全长 4.40—4.65 mm；",
+     "头连象鼻长 2.10—2.15 mm；",
+     "头长（去象鼻，至前缘）1.30 mm；",
+     "象鼻长 0.80 mm；",
+     "前胸背板长 0.30 mm；",
+     "头宽 1.30—1.45 mm；",
+     "前胸背板宽 0.75 mm。"
+    ],
+    "pronotum": [
+     "前胸背板长 0.30 mm；",
+     "前胸背板宽 0.75 mm。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "头壳栗褐色，呈 T 形，中线与额腺孔之间具一透明斑。",
+     "触角浅黄褐色，14 节。"
+    ],
+    "measurements": [
+     "量度：工蚁全长 5.50—6.00 mm；",
+     "头长 2.25 mm；",
+     "头宽 1.80 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头较 N. (N.) surinamensis Holmgren 更长、更宽，头毛较少，象鼻更粗壮；",
+   "与 N. (N.) maximus Holmgren 的区别在于象鼻更粗壮、呈鹰喙状下弯，腹部背板毛浓密，而头毛较少。",
+   "工蚁属「大型工蚁」组（与 maximus、surinamensis 同组）。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes aduncus",
+  "source": {
+   "citation": "Snyder T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921–1922. Proceedings of the United States National Museum 68(14): 1–76.",
+   "id": "S0082",
+   "locator": "pp. 26–27"
+  },
+  "status": "ok",
+  "zh": "弯曲象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-aduncus/",
  "rank": "species",
  "subspecies": [],

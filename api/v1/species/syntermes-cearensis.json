@@ -31,6 +31,58 @@
  },
  "isTypeSpecies": false,
  "latin": "Syntermes cearensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "eyes": [
+     "去复眼头宽 3.05；"
+    ],
+    "fontanelle": [
+     "囟 0.34—0.45；"
+    ],
+    "head": [
+     "去复眼头宽 3.05；"
+    ],
+    "measurements": [
+     "量度（1 个群体 2 头有翅成虫，mm）：头长 2.60—2.65；"
+    ],
+    "pronotum": [
+     "前胸背板长 2.00—2.15；",
+     "前胸背板宽 3.65—3.85。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 20 节。"
+    ],
+    "head": [
+     "头壳略延长，两侧近乎平行；",
+     "头后缘近圆；"
+    ],
+    "labrum": [
+     "上唇短，长与宽近等；",
+     "上唇侧角呈钝角；"
+    ],
+    "postmentum": [
+     "后颏不收缩，后部两侧近平行。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫与 S. dirus 难以区分；",
+   "兵蚁明显比 S. dirus 小、毛被较少，头两侧更平直而平行。"
+  ],
+  "genus": "syntermes",
+  "latin": "Syntermes cearensis",
+  "source": {
+   "citation": "Constantino, R. 1995. Revision of the Neotropical termite genus Syntermes Holmgren (Isoptera: Termitidae). University of Kansas Science Bulletin 55(13): 455-518.",
+   "id": "S0163",
+   "locator": "p. 475-478"
+  },
+  "status": "ok",
+  "zh": "塞阿腊聚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/syntermes-cearensis/",
  "rank": "species",
  "subspecies": [],

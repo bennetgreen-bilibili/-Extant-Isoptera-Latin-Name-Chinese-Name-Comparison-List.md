@@ -31,6 +31,68 @@
  },
  "isTypeSpecies": false,
  "latin": "Lacessititermes palawanensis",
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "（脱翅个体）通体暗褐色；",
+     "头黑褐色，后唇基浅褐色，触角黄色，前胸背板锈黄褐色。"
+    ],
+    "eyes": [
+     "单眼与复眼的间距大于其长径、小于其短径的两倍；"
+    ],
+    "fontanelle": [
+     "囟窄，呈裂缝状，囟周围区域仅略微下陷。"
+    ],
+    "measurements": [
+     "两眼间距 1.22 mm；",
+     "跨复眼头宽 1.80 mm。"
+    ],
+    "pronotum": [
+     "前胸背板后缘完整（不凹）；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "背板、腹节背板与触角第 1 节暗烟褐色；",
+     "基节、腿节与触角周围头部区域锈褐色；",
+     "触角第 2 节明显短于第 3 节；"
+    ],
+    "color": [
+     "背板、腹节背板与触角第 1 节暗烟褐色；",
+     "胫节、跗节与触角远端一半很浅的黄褐色；",
+     "鼻与头同色，或端部有一不明显的浅色区，鼻较细。"
+    ],
+    "head": [
+     "基节、腿节与触角周围头部区域锈褐色；",
+     "头较短，头—鼻指数约 0.70；"
+    ],
+    "legs": [
+     "胫节、跗节与触角远端一半很浅的黄褐色；"
+    ],
+    "measurements": [
+     "头长 1.75—1.85 mm，头宽约 1 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "量度（mm）。",
+   "脱翅蚁后：头长 2.16，头鞘长 1.50，跨复眼头宽 1.83，单眼长径 0.20，囟长 0.11，复眼径 0.45，两眼内缘间距 1.43，触角第 1 节长 0.24、第 2 节 0.15、第 3 节 0.22，前胸背板长 0.81、宽 0.50。",
+   "兵蚁：头长 1.62，鼻长 0.57，头宽 1.02，前胸背板宽 0.58、长 0.26，后足胫节长 2.15，头—鼻指数 0.50。",
+   "该种仅知一个群体，1923 年由 E. H. Taylor 采于巴拉望岛 Iwahig 附近的 Thumb Peak，分布在海拔 4500 英尺以下，在灌木或藤本上筑小而极轻的纸质巢；",
+   "巢上巢下均无覆盖的通道，结合其长腿与深色体色，推测为外出觅食的种类。"
+  ],
+  "genus": "lacessititermes",
+  "latin": "Lacessititermes palawanensis",
+  "source": {
+   "citation": "Light, S. F.; Wilson, F. J.; 1936. The nasute termites of the Philippines. The Philippine Journal of Science 60(4): 461-520.",
+   "id": "S0537",
+   "locator": "p. 467-469"
+  },
+  "status": "ok",
+  "zh": "巴拉望怒白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/lacessititermes-palawanensis/",
  "rank": "species",
  "subspecies": [],
