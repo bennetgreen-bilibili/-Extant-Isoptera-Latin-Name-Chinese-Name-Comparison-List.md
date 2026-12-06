@@ -108,12 +108,12 @@
 - 运行方式：访客在「设置」里选服务商并填**自己的** API Key。提问时浏览器先调 Pagefind 全站索引取相关页面（`import(base + '/pagefind/pagefind.js')`，与搜索页同一份索引），再按查询词把页面切成段落打分挑选（默认上限 8000 字符 / 10 段），把片段连同问题直接发往所选服务商，流式显示回答，并在回答下按 `[n]` 列出出处。提示词要求只依据片段作答、片段没有就直说，不允许凭常识补充。
 - 站内数据直答（`api/v1`）：名称、属/科清单、统计与物种详情这类问题先走 `directAnswer()`——`names.json`（约 2.9 MB）只在疑似名称/统计问题时懒加载并在内存缓存，命中就按 `index.json` / `taxonomy.json` / `species/<slug>.json` / `genus/<slug>.json` 直接拼回答（零 token、不经过模型），附页面与 API 来源；属级问句按大洲/区域词表过滤分布，列出全部成员并链到属页；问题里带形态、图、习性等限定词时不下发全属清单，转回检索流程；未命中的才回退上面的 Pagefind + 模型流程；直答是纯数据渲染，即使没有填 Key 也能使用，只有回退到模型那一步才要求配置。名称解析支持中文正名、学名、异名（提示现用名）与歧义条目（列候选）。西语界面的 `distribution` 取站点生成的 `_data/distribution_es.json`（地名西语化，未收录片段保留英文；API 字段 `distribution.es` 同一来源）。
 - 先拆解再检索：回退到模型流程时，先用同一把 Key 让模型把问题规划成 3–5 条检索式（中文名、拉丁名、英文术语混排）并判断需要哪类站内数据，并行跑 Pagefind 后按 URL 合并去重；命中片段少于 2 条时带着“哪些检索式没找到东西”再问一轮，最多重试一次；规划失败或没配 Key 时自动回退到本地同义词扩展（名称解析 + 去掉疑问词），不额外消耗额度。规划这一步是一次短的非流式请求，最终回答仍是流式。
-- 形态特征直答：全物种的结构化形态记录在 `_data/morphology_traits/`（按兵蚁 / 工蚁 / 有翅成虫 / 若虫 × 13 类特性归档，句子逐字取自现有形态描述；没有来源的物种留空，不生成、不翻译）。它同时进入 API 物种记录的 `morphology` 字段与 `api/v1/morphology/<trait>.json`；问「哪些…前胸背板…」这类问题时先查特性索引，按属过滤，列出全部符合条目，并逐条标注「种级 / 属征」——属征只说明该属，不能当作该种的自有特征。
+- 形态特征直答：全物种的结构化形态记录在 `_data/morphology_traits/`（按兵蚁 / 工蚁 / 有翅成虫 / 若虫 × 13 类特性归档，句子逐字取自现有形态描述；没有来源的物种留空，不生成、不翻译）。它同时进入 API 物种记录的 `morphology` 字段与 `api/v1/morphology/<trait>.json`；问「哪些…前胸背板…」这类问题时先查特性索引，问句带限定语（如「前缘凹陷」）时按物种形态全文逐条匹配，命中就列原文句，不命中直接说明该范围内没有该描述；无限定语时列出全部符合条目，并逐条标注「种级 / 属征」——属征只说明该属，不能当作该种的自有特征。
 - 服务商适配（`assets/ai-byok.js` 的 `PROVIDERS`）：OpenAI / DeepSeek / OpenRouter / 自建接口走 OpenAI 兼容的 `/chat/completions`；Anthropic 走 `/v1/messages`（带 `anthropic-dangerous-direct-browser-access: true`，浏览器直连的必需头）；Gemini 走 `:streamGenerateContent?alt=sse`（Key 放 `x-goog-api-key` 头）。模型 ID 是自由输入 + 常见值下拉，默认值只作示例；服务商对浏览器直连的 CORS 支持不完整时，状态行会给出可读提示。
 - Key 存储：默认 `sessionStorage`（关标签页失效）；勾选「记住」才写 `localStorage`，可一键清除。Key 不写进 URL，也不上报本站；请求由浏览器直连服务商，本站不中转。
 - 界面文案：`/search/` 入口块与对话窗标题/占位符/加载/失败提示走 `_data/i18n.yml` 的 `ai_chat_*` 六个三语键；对话窗内的设置、消息、来源等细粒度文案内置在 `assets/ai-byok.js` 的 `STRINGS`（三语，按页面 `data-lang` 取用）。
 - 隐私边界：本地 Pagefind 查询全程在浏览器内；AI 层只把**检索到的站点片段 + 问题**发往访客自己选择的服务商，不经过本站服务器，也不发送全站内容。`search.md` / `en/search.md` / `es/search.md` 与 `llms.txt` 的措辞已按这条边界改写，改动时三语加 `llms.txt` 要一起改。
-- 对话历史只存在当前页面的内存里（最多 6 条），刷新即清空；没有服务端存储。
+- 对话记录存在浏览器 `localStorage`（最近 60 条，含回答中的来源与引用；密钥不在此列），刷新后自动恢复，头部「清空对话记录」可删除；发给模型的是最近 6 条上下文。没有服务端存储。
 
 ### 6. 搜索词回流（GoatCounter 事件，无 Cookie）
 - 名录检索框（`assets/search.js`）与全文搜索页（`assets/search-page.js`）在用户停手 1.5 秒、词长 ≥ 2 时上报一次 GoatCounter 事件（`path=/list?q=…` / `/search?q=…`, `event: true`），同词每次会话只报一次。

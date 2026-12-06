@@ -41,7 +41,7 @@
       basePh: 'https://…（本地代理可用 http://localhost）',
       remember: '在这台设备上记住 API Key',
       rememberNote: '勾选后写入 localStorage，关掉浏览器仍在；不勾选只存在当前标签页，关闭即失效。',
-      save: '保存设置', clear: '清除已保存的 Key', saved: '设置已保存。', cleared: '已清除保存的 API Key。',
+      save: '保存设置', clear: '清除已保存的 Key', clearThread: '清空对话记录', saved: '设置已保存。', cleared: '已清除保存的 API Key。',
       needKey: '尚未配置 API Key。',
       privacy: 'API Key 只保存在本浏览器，请求从浏览器直接发往你选择的服务商；本站不中转、不记录。',
       welcome: '我会先检索本站，再依据检索到的段落回答，并附来源链接。试试「乳白蚁属有哪些种」或某个拉丁学名。',
@@ -68,7 +68,7 @@
       basePh: 'https://… (http://localhost works for a local proxy)',
       remember: 'Remember the API key on this device',
       rememberNote: 'Stored in localStorage when checked; otherwise it lives only in this tab and is gone when the tab closes.',
-      save: 'Save settings', clear: 'Forget the saved key', saved: 'Settings saved.', cleared: 'Saved API key removed.',
+      save: 'Save settings', clear: 'Forget the saved key', clearThread: 'Clear chat history', saved: 'Settings saved.', cleared: 'Saved API key removed.',
       needKey: 'No API key configured yet.',
       privacy: 'Your API key stays in this browser and requests go straight to the provider you choose; this site neither relays nor logs them.',
       welcome: 'I search this site first, then answer only from the passages found and link every source. Try “which Coptotermes species are recorded here” or a Latin name.',
@@ -95,7 +95,7 @@
       basePh: 'https://… (http://localhost sirve para un proxy local)',
       remember: 'Recordar la clave en este dispositivo',
       rememberNote: 'Se guarda en localStorage si lo marca; si no, solo vive en esta pestaña y desaparece al cerrarla.',
-      save: 'Guardar ajustes', clear: 'Olvidar la clave guardada', saved: 'Ajustes guardados.', cleared: 'Clave de API guardada eliminada.',
+      save: 'Guardar ajustes', clear: 'Olvidar la clave guardada', clearThread: 'Borrar el historial', saved: 'Ajustes guardados.', cleared: 'Clave de API guardada eliminada.',
       needKey: 'Aún no hay clave de API.',
       privacy: 'Su clave de API se queda en este navegador y las peticiones van directamente al proveedor que elija; este sitio no las retransmite ni las registra.',
       welcome: 'Primero busco en este sitio y respondo solo con los fragmentos encontrados, con enlaces a las fuentes. Pruebe «qué especies de Coptotermes hay aquí» o un nombre latino.',
@@ -170,6 +170,45 @@
   var asking = false;
   var controller = null;
   var history = [];
+
+  var THREAD_KEY = 'aiByok.thread.v1';
+  var threadLog = loadThreadLog();
+
+  function loadThreadLog() {
+    try {
+      var raw = localStorage.getItem(THREAD_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr.slice(-60) : [];
+    } catch (err) {
+      return [];
+    }
+  }
+
+  function saveThreadLog() {
+    try { localStorage.setItem(THREAD_KEY, JSON.stringify(threadLog.slice(-60))); } catch (err) { }
+  }
+
+  function pushLog(role, text, html) {
+    var h = (html && String(html).length <= 200000) ? String(html) : '';
+    threadLog.push({ r: role, t: String(text || '').slice(0, 4000), h: h });
+    saveThreadLog();
+  }
+
+  function restoreThread() {
+    if (!threadLog.length) return;
+    threadLog.forEach(function (m) {
+      if (m.r === 'u') {
+        addMessage('user', m.t);
+      } else {
+        var body = addMessage('assistant', '');
+        if (m.h) body.innerHTML = m.h;
+        else body.textContent = m.t;
+      }
+    });
+    history = threadLog.slice(-MAX_HISTORY * 2).map(function (m) {
+      return { role: m.r === 'u' ? 'user' : 'assistant', content: m.t };
+    });
+  }
 
   /* ===== 小工具 ===== */
   function el(tag, attrs, text) {
@@ -366,6 +405,18 @@
 
   /* ===== 头部按钮与页脚 ===== */
   function buildChrome() {
+    var clearBtn = el('button', {
+      type: 'button', class: 'ai-byok-icon', 'data-ai-byok-clear-thread': '',
+      title: T.clearThread, 'aria-label': T.clearThread
+    }, '⌫');
+    clearBtn.addEventListener('click', function () {
+      threadLog = [];
+      saveThreadLog();
+      history = [];
+      thread.innerHTML = '';
+      addMessage('assistant', cfg ? T.welcome : T.needKey);
+    });
+    headActions.appendChild(clearBtn);
     var gear = el('button', {
       type: 'button', class: 'ai-byok-icon', 'data-ai-byok-settings': '',
       'aria-expanded': 'false', title: T.settings, 'aria-label': T.settings
@@ -1013,6 +1064,7 @@
     asking = true;
     try {
     addMessage('user', q);
+    pushLog('u', q);
     history.push({ role: 'user', content: q });
     if (history.length > MAX_HISTORY * 2) history = history.slice(-MAX_HISTORY * 2);
 
@@ -1022,6 +1074,7 @@
     if (direct) {
       var dbody = addMessage('assistant', '');
       dbody.innerHTML = direct.html;
+      pushLog('a', direct.text || '', direct.html);
       setStatus('');
       history.push({ role: 'assistant', content: direct.text || '' });
       scrollThread();
@@ -1051,6 +1104,7 @@
     } catch (e) {
       setStatus('');
       addMessage('assistant', T.noIndex);
+      pushLog('a', T.noIndex);
       return;
     }
     if (passages.length < 2 && !(plan.queries.length === 1 && plan.queries[0] === q)) {
@@ -1069,6 +1123,7 @@
     if (!passages.length) {
       setStatus('');
       addMessage('assistant', T.noHits);
+      pushLog('a', T.noHits);
       return;
     }
 
@@ -1092,6 +1147,7 @@
       body.innerHTML = formatAnswer(acc);
       attachSources(body, passages, acc);
       checkAnswer(body, acc, passages);
+      pushLog('a', acc, body.innerHTML);
       history.push({ role: 'assistant', content: acc });
       setStatus('');
     } catch (err) {
@@ -1102,6 +1158,7 @@
       } else {
         body.textContent = msg;
       }
+      pushLog('a', body.textContent || msg);
       setStatus('');
     } finally {
       controller = null;
@@ -1248,6 +1305,9 @@
       traitLead: '站内形态记录提到「{trait}」的物种共 {n} 个：',
       traitGenus: '属征',
       traitNote: '标「属征」的条目来自属级描述，不能直接当作该种的自有特征；列表只覆盖站内已有的形态文本，不代表野外全部物种。',
+      traitHit: '找到 {n} 个物种的「{trait}」记录提到「{q}」：',
+      traitMiss: '站点已收录的「{trait}」描述中，没有找到「{q}」；范围内共有 {n} 条该特性记录。',
+      traitPage: '打开该分类单元的页面',
       checkTitle: '自动核对',
       checkCite: '答案引用了不存在的来源编号：{list}',
       checkName: '以下学名未能在名录中核对到：{list}',
@@ -1289,6 +1349,9 @@
       traitLead: 'Site morphology records mentioning “{trait}”: {n} taxa.',
       traitGenus: 'genus-level',
       traitNote: 'Entries marked “genus-level” come from the genus description and are not necessarily a feature of that species. The list covers only morphology text already on the site, not every species in the field.',
+      traitHit: 'Species whose {trait} record mentions “{q}”: {n}',
+      traitMiss: 'No {trait} description on the site mentions “{q}”; {n} records of this trait exist in scope.',
+      traitPage: 'Open the taxon page',
       checkTitle: 'Automated checks',
       checkCite: 'The answer cites source numbers that do not exist: {list}',
       checkName: 'Names not found in the checklist: {list}',
@@ -1330,6 +1393,9 @@
       traitLead: 'Registros morfológicos del sitio que mencionan «{trait}»: {n} taxones.',
       traitGenus: 'nivel de género',
       traitNote: 'Las entradas marcadas «nivel de género» proceden de la descripción del género y no son necesariamente un rasgo de esa especie. La lista solo cubre el texto morfológico ya presente en el sitio, no todas las especies.',
+      traitHit: 'Especies cuyo registro de {trait} menciona «{q}»: {n}',
+      traitMiss: 'Ninguna descripción de {trait} del sitio menciona «{q}»; en el ámbito hay {n} registros de este rasgo.',
+      traitPage: 'Abrir la página del taxón',
       checkTitle: 'Comprobaciones automáticas',
       checkCite: 'La respuesta cita fuentes que no existen: {list}',
       checkName: 'Nombres no encontrados en la lista: {list}',
@@ -1508,6 +1574,7 @@
   }
 
   function dataQuery(q) {
+    if (traitOf(q)) return true;
     return /[A-Z][a-z]+ [a-z]{2,}/.test(q)
       || /[a-z]{4,} \([a-z]{3,}\)/.test(q)
       || /(属|科|亚科|亚种|分布|产地|模式|异名|命名|分类|多少|几个|哪些|一共|总共|名录|统计|学名|形态|特征)/.test(q)
@@ -1838,17 +1905,77 @@
     return '';
   }
 
+  function traitSentences(rec, trait) {
+    var out = [];
+    var morph = (rec && rec.morphology) || {};
+    var castes = morph.castes || {};
+    Object.keys(castes).forEach(function (c) {
+      (castes[c][trait] || []).forEach(function (line) { if (line) out.push(line); });
+    });
+    (morph.diagnosis || []).forEach(function (line) { if (line) out.push(line); });
+    return out;
+  }
+
+  function residueGrams(r) {
+    var out = [];
+    var run = '';
+    for (var i = 0; i < r.length; i++) {
+      var c = r[i];
+      if (/[\u4e00-\u9fff]/.test(c)) { run += c; }
+      else { run = ''; }
+      if (run.length >= 2) out.push(run.slice(-2));
+    }
+    return out;
+  }
+
+  function traitMatchHtml(trait, residue, matches) {
+    var label = (D.traits && D.traits[trait]) || trait;
+    var html = '<p class="ai-byok-direct-title"><strong>' + escapeHtml(label) + '</strong> '
+      + '<span class="ai-byok-tag">' + escapeHtml(residue) + '</span></p>'
+      + '<p>' + escapeHtml(fmt(D.traitHit, { trait: label, q: residue, n: matches.length })) + '</p>'
+      + '<ul class="ai-byok-list">';
+    matches.forEach(function (m) {
+      var e = m.e;
+      html += '<li><a href="' + escapeHtml(API.replace('/api/v1', '') + '/species/' + e.s + '/') + '" target="_blank" rel="noopener noreferrer">'
+        + escapeHtml(itemLabel(e.z, e.l)) + '</a>'
+        + (e.b === 'genus' ? ' <span class="ai-byok-note">' + escapeHtml(D.traitGenus) + '</span>' : '')
+        + '<div class="ai-byok-note">' + m.sents.slice(0, 3).map(escapeHtml).join('<br>') + '</div></li>';
+    });
+    html += '</ul><p class="ai-byok-note">' + escapeHtml(D.traitNote) + '</p>';
+    var source = [{ title: 'API · morphology/' + trait + '.json', url: API + '/morphology/' + trait + '.json' }];
+    return { html: html + sourceBox(source), text: label + ' — ' + residue + ' — ' + matches.length, sources: source };
+  }
+
+  function traitMissHtml(trait, residue, entries, hit) {
+    var label = (D.traits && D.traits[trait]) || trait;
+    var html = '<p class="ai-byok-direct-title"><strong>' + escapeHtml(label) + '</strong> '
+      + '<span class="ai-byok-tag">' + escapeHtml(residue) + '</span></p>'
+      + '<p>' + escapeHtml(fmt(D.traitMiss, { trait: label, q: residue, n: entries.length })) + '</p>';
+    if (hit && hit.page) {
+      html += '<p><a href="' + escapeHtml(hit.page) + '" target="_blank" rel="noopener noreferrer">'
+        + escapeHtml(D.traitPage) + '</a></p>';
+    }
+    html += '<p class="ai-byok-note">' + escapeHtml(D.traitNote) + '</p>';
+    var source = [{ title: 'API · morphology/' + trait + '.json', url: API + '/morphology/' + trait + '.json' }];
+    return { html: html + sourceBox(source), text: label + ' — ' + residue + ' — ' + entries.length, sources: source };
+  }
+
   async function traitAnswer(q, trait, hit) {
     var payload = await fetchJson(API + '/morphology/' + trait + '.json');
-    var entries = payload.entries || [];
+    var all = payload.entries || [];
+    var entries = all.slice();
+    var scoped = false;
     if (hit && hit.rank === 'species') {
-      entries = entries.filter(function (e) { return e.s === hit.slug; });
+      entries = all.filter(function (e) { return e.s === hit.slug; });
+      scoped = true;
     } else if (hit && (hit.rank === 'genus' || hit.rank === 'family')) {
       var genus = String(hit.latin || '').toLowerCase();
-      var byGenus = entries.filter(function (e) { return String(e.g || '').toLowerCase() === genus; });
-      if (byGenus.length) entries = byGenus;
+      var byGenus = all.filter(function (e) { return String(e.g || '').toLowerCase() === genus; });
+      if (byGenus.length) { entries = byGenus; scoped = true; }
     }
-    // 去掉分类名、特性名和问句词后若还有限定语，按原文过滤；过滤后为空就交回检索。
+    if (!entries.length) return null;
+    var label = (D.traits && D.traits[trait]) || trait;
+
     var residue = norm(q);
     var names = [hit && hit.zh, hit && hit.latin, hit && hit.key];
     if (hit && hit.zh) names.push(hit.zh.replace(/(?:亚科|亚属|属|科)$/, ''));
@@ -1859,46 +1986,43 @@
     TRAIT_WORDS.forEach(function (pair) { residue = residue.split(pair[0]).join(' '); });
     residue = residue.replace(/(哪些|有什么|有没有|有|记录|提及|提到|记载|形态|特征|描述|物种|种类|哪些种|的|了|吗|呢|which|what|species|recorded|mentioned|cited|described|trait|character|feature|especies|cuáles|registros|mencionan|descrito|rasgo)/gi, ' ')
       .replace(/\s+/g, ' ').trim();
+
     if (residue.length >= 2) {
       var needle = norm(residue);
-      var narrowed = entries.filter(function (e) { return norm(e.t).indexOf(needle) >= 0; });
-      if (!narrowed.length) return null;
-      entries = narrowed;
-    }
-    if (!entries.length) return null;
-    var label = (D.traits && D.traits[trait]) || trait;
-    if (hit && hit.rank === 'species' && entries.length) {
-      var one = entries[0];
-      var factRows = [];
-      var byCaste = {};
-      ['soldier', 'worker', 'alate', 'nymph'].forEach(function (caste) { byCaste[caste] = []; });
-      // 记录只有合并后的句子，按来源记录里的 caste 标记逐条读取。
-      try {
-        var rec = await fetchJson(API + '/species/' + one.s + '.json');
-        var morph = (rec && rec.morphology) || {};
-        Object.keys(morph.castes || {}).forEach(function (caste) {
-          var lines = ((morph.castes[caste] || {})[trait] || []);
-          if (lines.length) {
-            byCaste[caste] = lines.slice(0, 2).map(function (line) { return escapeHtml(line); });
-          }
+      var grams = residueGrams(needle);
+      var candidates = entries;
+      if (entries.length > 80) {
+        candidates = entries.filter(function (e) {
+          var nt = norm(e.t);
+          return nt.indexOf(needle) >= 0 || (grams.length > 1 && grams.every(function (g) { return nt.indexOf(g) >= 0; }));
         });
-      } catch (err) { }
-      Object.keys(byCaste).forEach(function (caste) {
-        if (byCaste[caste].length) {
-          factRows.push([(D.castes && D.castes[caste]) || caste, byCaste[caste].join('<br>')]);
-        }
-      });
-      var head = titleHtml(one.z || '', one.l || '', rankLabel('species'));
-      var body = factsHtml(factRows) + '<p class="ai-byok-note">' + escapeHtml(D.traitNote) + '</p>';
-      var src = [{ title: 'API · species/' + one.s + '.json', url: API + '/species/' + one.s + '.json' }];
-      return { html: head + body + sourceBox(src), text: label + ' — ' + (one.l || ''), sources: src };
+      }
+      var pool = candidates.slice(0, 80);
+      var matches = [];
+      for (var i = 0; i < pool.length; i++) {
+        var e = pool[i];
+        var sents = [];
+        try {
+          sents = traitSentences(await fetchJson(API + '/species/' + e.s + '.json'), trait);
+        } catch (err) { sents = []; }
+        var hitSents = sents.filter(function (x) {
+          var nx = norm(x);
+          if (nx.indexOf(needle) >= 0) return true;
+          return grams.length > 1 && grams.every(function (g) { return nx.indexOf(g) >= 0; });
+        });
+        if (hitSents.length) matches.push({ e: e, sents: hitSents });
+      }
+      if (matches.length) return traitMatchHtml(trait, residue, matches);
+      if (scoped) return traitMissHtml(trait, residue, entries, hit);
+      return null;
     }
+
     var html = '<p class="ai-byok-direct-title"><strong>' + escapeHtml(label) + '</strong> '
       + '<span class="ai-byok-tag">' + escapeHtml(D.traitGenus) + '</span></p>'
       + '<p>' + escapeHtml(fmt(D.traitLead, { trait: label, n: entries.length })) + '</p>'
       + listLinks(entries.map(function (e) {
         var tag = e.b === 'genus' ? ' <span class="ai-byok-note">' + escapeHtml(D.traitGenus) + '</span>' : '';
-        return '<a href="' + escapeHtml((hit && hit.rank === 'species' && hit.page) || (API.replace('/api/v1', '') + '/species/' + e.s + '/')) + '" target="_blank" rel="noopener noreferrer">'
+        return '<a href="' + escapeHtml(API.replace('/api/v1', '') + '/species/' + e.s + '/') + '" target="_blank" rel="noopener noreferrer">'
           + escapeHtml(itemLabel(e.z, e.l)) + '</a>' + tag;
       }));
     html += '<p class="ai-byok-note">' + escapeHtml(D.traitNote) + '</p>';
@@ -1916,7 +2040,7 @@
     try { map = await namesMap(); } catch (err) { return null; }
     var hit = resolveName(q, map);
     var trait = traitOf(q);
-    if (trait && /(哪些|有什么|有没有|有.{0,8}记录|提及|提到|记载|形态|特征|描述|which|what|recorded|mentioned|cited|cuáles|registros|mencionan)/i.test(q)) {
+    if (trait && !/(分布|产地|模式产地|异名|命名|分类|作者|文献|distribution|locality|synonym|author|classification)/i.test(q)) {
       try {
         var tr = await traitAnswer(q, trait, hit && hit.entry);
         if (tr) return tr;
@@ -1949,6 +2073,7 @@
 
   /* ===== 启动 ===== */
   buildChrome();
+  restoreThread();
   buildSettings();
   autosize();
   setStatus(cfg ? '' : T.needKey);
