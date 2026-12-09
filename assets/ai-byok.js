@@ -1120,10 +1120,14 @@
     try {
       passages = await retrieveMany(plan.queries);
     } catch (e) {
-      setStatus('');
-      addMessage('assistant', T.noIndex);
-      pushLog('a', T.noIndex);
-      return;
+      // 索引不可用但直答已拿到站内记录时，仍可让模型依据记录作答。
+      if (!direct) {
+        setStatus('');
+        addMessage('assistant', T.noIndex);
+        pushLog('a', T.noIndex);
+        return;
+      }
+      passages = [];
     }
     if (passages.length < 2 && !(plan.queries.length === 1 && plan.queries[0] === q)) {
       setStatus(T.planRetry);
