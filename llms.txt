@@ -11,7 +11,7 @@
 - [首页（简介 + 页面导航）](https://termite-extant-isoptera.org/)
 - [名录索引（分类框架说明 + 按科浏览 + 支系—科两层入口；逐条名录在科／亚科／属页面，科页与属页标题下方内嵌 GBIF 1° 网格分布图，页末附 77 条参考文献的 DOI / GB/T 7714 / APA 7 / Vancouver / BibTeX / RIS / CSL-JSON 增强视图）](https://termite-extant-isoptera.org/list/)
 - [基础知识（形态篇）：品级、头部、胸部与翅足、腹部、兵蚁、内部器官的中文名、拉丁/英文名与识别要点，末附命名、异名对照与文献出处](https://termite-extant-isoptera.org/basics/morphology/)
-- [全文搜索（全站检索：名录、物种页、统计与数据；中/英/西三语，支持繁体与拼音；本地全文索引的查询不出浏览器，另有自带 API Key 的 AI 问答：先在站内检索，再把相关片段与问题直接发往读者自选的服务商）](https://termite-extant-isoptera.org/search/)
+- [全文搜索（全站检索：名录、物种页、统计与数据；中/英/西三语，支持繁体与拼音；本地全文索引的查询不出浏览器，另有自带 API Key 的 AI 问答：先在站内检索，再把站内片段／记录与问题直接发往读者自选的服务商）](https://termite-extant-isoptera.org/search/)
 - [文献检索（按拉丁名 / 中文名 / 关键词查 OpenAlex + Crossref，自动合并次异名，显示摘要，摘要可机器翻译成中文 / English / Español（中英互译时学名与术语按本站名录/术语表校正），导出 GB/T 7714 / BibTeX / RIS）](https://termite-extant-isoptera.org/papers/)
 - [统计（各阶元物种数统计表：科/亚科/属）](https://termite-extant-isoptera.org/stats/)
 - [数据（机器可读结构化数据 JSON，按支系/科/亚科拆分，逐文件可访问）](https://termite-extant-isoptera.org/data/)
@@ -64,7 +64,7 @@
 - [文献缓存 papers-index.json（323 个属的论文元数据 + 完整摘要；/papers/ 断网兜底）](https://termite-extant-isoptera.org/papers-index.json)
 - [命名差异清单 data/name-issues.json（三类问题、外部记录链接、匹配置信度）](https://termite-extant-isoptera.org/data/name-issues.json)
 - 程序化访问与订阅（固定路径，均在站点根下）：feed.xml（Atom）、feed.json（JSON Feed）、changelog.atom（版本记录 Atom）、opensearch.xml（浏览器搜索描述文档，检索地址 /search/?q=…）、sitemap.txt（全站 URL 清单）
-- 站内任意页面可按 Ctrl/⌘+K（或点导航里的搜索按钮）打开全局搜索浮层，索引由 Pagefind 在构建时生成、查询全部在浏览器本地完成；每个页面右下角还有一个「AI 问答」气泡，/search/ 页顶部的入口也指向它。该功能不依赖本站服务器：读者在对话窗里填自己选择的服务商（OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter 或任意 OpenAI 兼容接口）与自己付费的 API Key，提问时浏览器先检索本站 Pagefind 索引、挑出相关段落，再把片段与问题直接发往该服务商生成回答，并附来源页链接；回退到模型时，问题会先被拆成多条检索式并行检索，结果不足时换词重试一轮。名称、属/科清单、统计与物种详情这类问题会先查站内 api/v1/ 的静态 JSON 直接作答（不经过模型，附 API 与页面来源），其余问题才走检索 + 模型。物种记录的 `morphology` 字段与 `/api/v1/morphology/<trait>.json` 提供逐字的形态特征句（按品级与特性归档；无来源则留空，不生成）。API Key 只保存在读者浏览器（默认本次会话，可选记住），本站不中转、不记录；回答只允许依据检索到的片段，片段里没有的会直说。
+- 站内任意页面可按 Ctrl/⌘+K（或点导航里的搜索按钮）打开全局搜索浮层，索引由 Pagefind 在构建时生成、查询全部在浏览器本地完成；每个页面右下角还有一个「AI 问答」气泡，/search/ 页顶部的入口也指向它。该功能不依赖本站服务器：读者在对话窗里填自己选择的服务商（OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter 或任意 OpenAI 兼容接口）与自己付费的 API Key，提问时浏览器先检索本站 Pagefind 索引、挑出相关段落，再把片段、站内记录与问题直接发往该服务商生成回答，并附来源页链接；回退到模型时，问题会先被拆成多条检索式并行检索，结果不足时换词重试一轮。名称、属/科清单、统计与物种详情这类问题会先查站内 api/v1/ 的静态 JSON；填了 Key 时这些记录作为权威片段交给模型综合成自然语言回答，没有 Key 时才直接显示模板（不经过模型，附 API 与页面来源）；其余问题走检索 + 模型。物种记录的 `morphology` 字段与 `/api/v1/morphology/<trait>.json` 提供逐字的形态特征句（按品级与特性归档；无来源则留空，不生成）。API Key 只保存在读者浏览器（默认本次会话，可选记住），本站不中转、不记录；回答只允许依据检索到的片段与站内记录，材料里没有的会直说。
 
 ## 归档数据集（带 DOI）
 - 全部 3089 条记录已打包为可引用归档数据集（逐条 CSV / 分类树 JSON / 次异名长表 / 参考文献表 + DataCite 4.6 元数据 + CC BY 4.0 许可），见「数据」页的「归档数据集与 DOI」一节：https://termite-extant-isoptera.org/data/

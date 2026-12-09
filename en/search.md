@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Full-site search
-description: "Full-text search across the checklist, 3089 species pages, statistics and data: Chinese (traditional too), Latin names and pinyin. Local queries stay in the browser; the optional AI chat takes your own API key, searches this site first and sends the passages and your question straight to the provider you choose (this site does not relay them)."
+description: "Full-text search across the checklist, 3089 species pages, statistics and data: Chinese (traditional too), Latin names and pinyin. Local queries stay in the browser; the optional AI chat takes your own API key, searches this site first and sends the passages, the site records and your question straight to the provider you choose (this site does not relay them)."
 lang: en
 author: 班奈特格林
 date: 2026-10-17
