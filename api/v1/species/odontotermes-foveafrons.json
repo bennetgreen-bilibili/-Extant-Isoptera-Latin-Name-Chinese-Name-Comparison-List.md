@@ -31,7 +31,56 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes foveafrons",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角后每侧2—3枚短毛；",
+     "触角15—16节；"
+    ],
+    "color": [
+     "该种兵蚁体型细小，头棕黄，上颚紫褐，上唇色略深于头，触角淡黄，胸腹及附肢黄色。"
+    ],
+    "head": [
+     "头部毛被较密并杂细短毛：唇基具1对长毛紧靠前缘，表面散生短毛；",
+     "额前端多有半圆形浅凹，凹口与唇基相接，侧视额面与头顶成角。"
+    ],
+    "labrum": [
+     "上唇端毛、侧端毛很长，亚端毛发达，两侧缘4—5枚；",
+     "上唇宽阔，唇端宽圆，两侧向后渐阔，后部最宽。"
+    ],
+    "legs": [
+     "前足胫节较膨大，后足胫节短于头宽。"
+    ],
+    "mandibles": [
+     "上颚略粗壮，顶端长而弯曲，左上颚齿位于前端1/3处、较大、齿尖向前，齿前内缘偶有小凹口；",
+     "右上颚齿微小，明显低于左上颚。"
+    ],
+    "pilosity": [
+     "头部毛被较密并杂细短毛：唇基具1对长毛紧靠前缘，表面散生短毛；",
+     "腹部被毛较密。"
+    ],
+    "postmentum": [
+     "后颏面毛多，周缘疏布长毛；",
+     "后颏短宽，前缘平，最宽在后部，后缘稍凹，颏面光滑。"
+    ],
+    "pronotum": [
+     "前胸背板前缘凹刻较大，后缘中央凹刻稍浅；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes foveafrons",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 264 号条目（501-600.txt 第 1464 行）"
+  },
+  "status": "ok",
+  "zh": "凹额土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-foveafrons/",
  "rank": "species",
  "subspecies": [],

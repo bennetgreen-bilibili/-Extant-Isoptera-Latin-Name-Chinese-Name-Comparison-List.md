@@ -27,7 +27,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes sinensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六节，窝脊发达蔽第一节，第三节倒锥状略长于第二节，第四节最短，其后渐长。"
+    ],
+    "color": [
+     "头部深褐而颊呈黄褐，后颏色泽居中。",
+     "触角基淡褐余浅黄，上唇及上颚基部显黄褐或赤褐，末端转黑褐，体表覆稀疏柔毛。"
+    ],
+    "eyes": [
+     "复眼椭圆凸起半透明白，单眼缺。"
+    ],
+    "head": [
+     "头长近矩形，侧缘平直，前额前端倾斜具纵沟伸至中线。"
+    ],
+    "labrum": [
+     "上唇突起近方形宽大，边缘平行前圆后平。"
+    ],
+    "legs": [
+     "足短细，胫节距式三比三比三，跗节四节。"
+    ],
+    "mandibles": [
+     "上颚短厚，基部稍隆起呈直形端部弯曲，左侧五齿右侧两齿且更长。"
+    ],
+    "measurements": [
+     "头长近矩形，侧缘平直，前额前端倾斜具纵沟伸至中线。"
+    ],
+    "pronotum": [
+     "前胸背板近方形角圆，宽与头相当，背缘直线前端微凸，前缘凹陷未达中部。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes sinensis",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 60 号条目（201-300.txt 第 1369 行）"
+  },
+  "status": "ok",
+  "zh": "中华新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sinensis/",
  "rank": "species",
  "subspecies": [],

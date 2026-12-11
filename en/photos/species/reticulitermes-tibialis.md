@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: heterotermitidae
 last_modified_at: 2026-10-30
 permalink: "/en/species/reticulitermes-tibialis/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "reticulitermes-tibialis"
 photo_latin: "Reticulitermes tibialis"

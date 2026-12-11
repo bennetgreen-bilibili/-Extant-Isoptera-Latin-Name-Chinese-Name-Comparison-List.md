@@ -1,0 +1,73 @@
+{
+ "book_n": "318",
+ "book_name": "双齿亮白蚊 Euhamitermes bidentatus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.49–1.53",
+     "mean": "1.51"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.02–1.04",
+     "mean": "1.03"
+    },
+    {
+     "key": "head_width_behind_antennae",
+     "value": "1.21–1.25",
+     "mean": "1.23"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.47–0.48",
+     "mean": "0.47"
+    },
+    {
+     "key": "head_width",
+     "value": "1.22–1.27",
+     "mean": "1.25"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.34",
+     "mean": "0.34"
+    },
+    {
+     "key": "head_height",
+     "value": "0.98–1.10",
+     "mean": "1.04"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.39–0.41",
+     "mean": "0.40"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.81–0.82",
+     "mean": "0.81"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.61–0.65",
+     "mean": "0.63"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.99",
+     "mean": "0.99"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 1309,
+   "unit": "mm"
+  }
+ ]
+}

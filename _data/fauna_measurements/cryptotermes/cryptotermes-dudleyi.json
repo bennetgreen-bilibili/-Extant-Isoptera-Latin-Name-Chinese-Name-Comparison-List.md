@@ -1,0 +1,43 @@
+{
+ "book_n": "5",
+ "book_name": "长额堆砂白蚊 Cryptotermes dudleyi",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "长颚堆砂白蚁2个兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.15",
+     "mean": "2.15"
+    },
+    {
+     "key": "head_height",
+     "value": "1.04",
+     "mean": "1.04"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.66–0.74",
+     "mean": "0.70"
+    },
+    {
+     "key": "head_width",
+     "value": "1.18–1.33",
+     "mean": "1.26"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.18–1.33",
+     "mean": "1.26"
+    }
+   ],
+   "src_file": "101-200.txt",
+   "src_line": 1240,
+   "unit": "mm"
+  }
+ ]
+}

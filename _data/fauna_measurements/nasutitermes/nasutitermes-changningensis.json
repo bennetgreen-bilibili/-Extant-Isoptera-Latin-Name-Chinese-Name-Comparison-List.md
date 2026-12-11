@@ -1,0 +1,90 @@
+{
+ "book_n": "452",
+ "book_name": "长宁奇象白蚊 Mironasutitermes changningensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "长宁奇象白蚊兵\t蚊量度(mm)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.96",
+     "mean": "1.96"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "1.128",
+     "mean": "1.128"
+    },
+    {
+     "key": "head_width",
+     "value": "1.248",
+     "mean": "1.248"
+    },
+    {
+     "key": "head_height",
+     "value": "0.96",
+     "mean": "0.96"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.62",
+     "mean": "0.62"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.32",
+     "mean": "1.32"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1249,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "长宁奇象白蚊兵\t蚊量度(mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.75–1.81",
+     "mean": "1.77"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "0.90–1.01",
+     "mean": "0.96"
+    },
+    {
+     "key": "head_width",
+     "value": "1.05–1.12",
+     "mean": "1.08"
+    },
+    {
+     "key": "head_height",
+     "value": "0.80–0.86",
+     "mean": "0.84"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.46–0.55",
+     "mean": "0.50"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.18–1.22",
+     "mean": "1.20"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1249,
+   "unit": "mm"
+  }
+ ]
+}

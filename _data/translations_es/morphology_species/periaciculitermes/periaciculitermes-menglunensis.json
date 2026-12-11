@@ -1,0 +1,20 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza y el escutelo del pronoto presentan tonos amarillos a amarillo pálido, siendo más claro especialmente en la parte posterior de la cabeza; el probóscide es marrón mientras que los tarsos son de un amarillo pálido blanquecino. La cabeza está cubierta de pelos muy cortos acompañados de algunos pelos largos; su contorno es ovalado, estrecha por delante y ancha por detrás, con la máxima anchura situada en el tercio posterior y el margen posterior formando una curva cóncava convexa. En vista lateral se observa una protuberancia tumiforme en la unión del margen posterior de la base del probóscide con la cabeza; el probóscide es recto, delgado y tubular; las mandíbulas son redondeadas y prominentes, sin espinas. Las antenas tienen doce segmentos, siendo los segundos, terceros y cuarto casi de igual longitud. El escutelo del pronoto tiene la mitad anterior erguida y levantada, con una incisión poco marcada en el centro de los bordes anterior y posterior. Los estigmas tibiales están dispuestos en una relación de dos a dos a dos; el tarso está compuesto por cuatro segmentos."
+    },
+    {
+      "label": "Obrero",
+      "text": "En el termitero de Menglun, la longitud del diente apical del maxilar izquierdo es aproximadamente igual a la del primer diente marginal; en el maxilar derecho, el segundo diente marginal está adyacente al primero y presenta seis surcos esculturales. Los bordes de corte entre los dientes marginales convergen formando ángulos agudos o presentan una superficie ligeramente ondulada y plana; el tercer diente marginal es extremadamente pequeño, mientras que el segundo diente marginal está degenerado y se fusiona con el borde de corte posterior al primero."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 398"
+    }
+  ]
+}

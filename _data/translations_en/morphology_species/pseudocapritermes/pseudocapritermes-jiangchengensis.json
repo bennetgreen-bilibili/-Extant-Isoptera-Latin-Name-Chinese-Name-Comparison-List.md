@@ -1,0 +1,16 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The soldier exhibits a pale yellow head and light brown-yellow antennae, with dark brown mandibles where the right one is reddish-brown. The body is predominantly whitish-yellow. Sparse hair covers most of the body, while specific tufts exist on the clypeus, subgenual area, and antennal segments. The head is rectangular with nearly parallel sides, a raised median suture, and rounded posterior angles. The clypeus is longer than wide, slightly tapered at the anterior corners, and features a straight or wavy anterior margin. The mandibles are highly asymmetrical; the left mandible curves sharply upward and twists inward to form a hook near ninety degrees, while the right remains flat. The postclypeus is cup-shaped with distinct dimensions. The pronotum displays a saddle shape with a vertical anterior leaf relative to the posterior one."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 382"
+    }
+  ]
+}

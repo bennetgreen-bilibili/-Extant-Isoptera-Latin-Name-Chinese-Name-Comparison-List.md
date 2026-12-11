@@ -1,0 +1,63 @@
+{
+ "book_n": "265",
+ "book_name": "富阳土白蚁 Odontotermes fuyangensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "富阳土白蚁兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.37–1.40",
+     "mean": null
+    },
+    {
+     "key": "head_width_mandible_base",
+     "value": "0.68–0.72",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.08–1.10",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "0.86–0.87",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.78–0.80",
+     "mean": null
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.46–0.47",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.70–0.71",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.92–0.98",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.51",
+     "mean": "0.51"
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 1490,
+   "unit": "mm"
+  }
+ ]
+}

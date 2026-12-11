@@ -1,13 +1,32 @@
 {
  "basis": "species",
- "castes": {},
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角十四至十五节，第一节长约为第二节近两倍。"
+   ],
+   "color": [
+    "兵蚁头部褐红，前胸背板褐色而腹部淡褐；"
+   ],
+   "fontanelle": [
+    "头壳呈长方形且囟部微隆，上唇近方形，上颚末端弯曲显著，下颚内颚下缘具九根毛。"
+   ],
+   "head": [
+    "头壳呈长方形且囟部微隆，上唇近方形，上颚末端弯曲显著，下颚内颚下缘具九根毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央凹陷明显，后缘浅凹，中线清晰，中区分布毛发约三十根。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "stylotermes",
  "latin": "Stylotermes hanyuanicus",
  "source": {
-  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
-  "locator": "（原书第 229 号条目）"
+  "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+  "id": "S0003",
+  "locator": "第 229 号条目（501-600.txt 第 673 行）"
  },
- "status": "no_source",
+ "status": "ok",
  "zh": "汉源杆白蚁"
 }

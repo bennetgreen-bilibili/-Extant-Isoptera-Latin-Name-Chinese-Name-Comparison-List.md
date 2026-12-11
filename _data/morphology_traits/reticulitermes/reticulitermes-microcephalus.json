@@ -1,15 +1,35 @@
 {
  "basis": "species",
- "castes": {},
- "diagnosis": [
-  "原书属名印作 Reticuliter mes，系 Reticulitermes 之讹拼，现归入散白蚁属 Reticulitermes。"
- ],
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角十四节。"
+   ],
+   "color": [
+    "头部呈淡黄色，上颚赤褐色，头壳表面疏毛且整体长方形。"
+   ],
+   "head": [
+    "上颚细窄末端尖细微弯，长度约等于头宽或为头壳长零点六四倍。"
+   ],
+   "labrum": [
+    "额峰显著隆起，上唇具矛状特征，唇端三角形并具端毛而缺侧端毛。"
+   ],
+   "postmentum": [
+    "后颏宽区始于前段五分之一处，前侧边近梯形，中部稍凹，两侧近平行，腰缩指数零点三八。"
+   ],
+   "pronotum": [
+    "前胸背板近似肾形，宽约为长一点六七倍；"
+   ]
+  }
+ },
+ "diagnosis": [],
  "genus": "reticulitermes",
  "latin": "Reticulitermes microcephalus",
  "source": {
-  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
-  "locator": "（原书第 182 号条目）"
+  "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+  "id": "S0003",
+  "locator": "第 182 号条目（401-500.txt 第 1314 行）"
  },
- "status": "no_source",
+ "status": "ok",
  "zh": "小头散白蚁"
 }

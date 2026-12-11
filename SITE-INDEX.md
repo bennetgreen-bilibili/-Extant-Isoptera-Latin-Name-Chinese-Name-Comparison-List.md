@@ -86,7 +86,8 @@
 这里只记三条判断：
 
 - **源**（可改）：`taxonomy.json`、`list_index_blocks.json`、`i18n.yml`、`translation_glossary.yml`、`fauna_*.json`、
-  `taxonomy_images.json`、`phylogeny.json`、`name_issue_reviews.json`、`fulltext_hosts.json`、`ai_chat.yml`、`analytics.yml`，
+  `taxonomy_images.json`、`phylogeny.json`、`name_issue_reviews.json`、`fulltext_hosts.json`、`ai_chat.yml`、`analytics.yml`、
+  `name_aliases.json`，
   以及 14 个分片目录（`taxon_prose/`、`translations_en|es/`、`etymology/`、`genus_sources/`、`taxon_literature/`、
   `morphology_*`、`fauna_*` 等）。
 - **派生**（勿手改）：`species_by_*`、`name_issues.json`、`changelog.json`、`photo_taxa.json`、`subfamily_maps.json`、
@@ -99,7 +100,7 @@
 
 `list.md`、`en/list.md`、`es/list.md`、`en/list/sections.md`、`es/list/sections.md`、
 `family/*.md`、`subfamily/*.md`、`genus/*.md`、`en/` 与 `es/` 下的全部分类页与物种页、
-`photos/**`、`stats.md`、`en/stats.md`、`es/stats.md`、`isoptera-data.json`、`data/*.json`、
+`photos/**`（图集页带 `noindex: true`、`sitemap: false`，不进 sitemap.txt / sitemap.xml / 分片，也不参与索引）、`stats.md`、`en/stats.md`、`es/stats.md`、`isoptera-data.json`、`data/*.json`、
 `search-index.json`、`sitemap.txt`、`sitemap-core.xml`、`changelog.md`、`changelog.atom`、`name-issues.md`、
 `api/v1/`（索引、名称查找表、分类索引、物种记录、属成员记录）、
 `dataset/data/*`、`dataset/datapackage.json`、`dataset/datacite-metadata.xml`、`dataset/CHECKSUMS.sha256`、
@@ -136,9 +137,9 @@
 | 种 / 亚种 / 记录合计 | 3021 / 68 / 3089 |
 | 物种页 `_species/*.md` | 3089 |
 | 科页 / 亚科页 / 属页（中文） | 13 / 18 / 326 |
-| `_data/` 顶层文件 | 29 |
-| `_data/` 分片目录（数据集 / 分片文件） | 15 / 12262 |
-| `build_*.py` 脚本（`_tools/` + `.github/workflows/`） | 24 |
+| `_data/` 顶层文件 | 30 |
+| `_data/` 分片目录（数据集 / 分片文件） | 15 / 12546 |
+| `build_*.py` 脚本（`_tools/` + `.github/workflows/`） | 25 |
 | 说明文档（`_tools/*.md` / `_reports/**/*.md`） | 15 / 19 |
 
 > 数字由 `_tools/build_ai_index.py --write` 从 `_data/taxonomy.json`、`_species/`、各页面目录与文件系统直接统计，改完数据请重跑 `_tools/regen_all.sh`。

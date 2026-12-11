@@ -31,7 +31,36 @@
  },
  "isTypeSpecies": false,
  "latin": "Ahmaditermes sichuanensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角共十三节，第一节长于第二节，第三节最长，第四节短于第二节且最细，第三节长约第四节两倍有余。"
+    ],
+    "color": [
+     "该物种头部呈现橙黄色调，象鼻区域转为褐黄，触角及前胸背板多呈土黄色，其中前胸背板前端色泽较深，腹部整体显黄。"
+    ],
+    "head": [
+     "头部轮廓似梨形，触角窝后方稍窄后扩展，头后缘中部微凹，象鼻长度逾头部一半，侧视时鼻部略向上翘，鼻基微隆，上颚前侧角无刺。"
+    ],
+    "pronotum": [
+     "头毛分布稀疏，后头区仅存二至四根长毛，象鼻处毛发相对密集，鼻端具多数短毛，前胸背板周缘亦见稀疏短毛。",
+     "前胸背板呈马鞍形，前端较小并上翘，前缘中央微凹，腹部形态粗长。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "ahmaditermes",
+  "latin": "Ahmaditermes sichuanensis",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 471 号条目（901-989.txt 第 172 行）"
+  },
+  "status": "ok",
+  "zh": "四川钝颚白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ahmaditermes-sichuanensis/",
  "rank": "species",
  "subspecies": [],

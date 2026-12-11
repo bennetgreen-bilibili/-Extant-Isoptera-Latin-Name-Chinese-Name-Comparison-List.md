@@ -1,0 +1,105 @@
+{
+ "book_n": "357",
+ "book_name": "白翅华扭白蚁 Sinicapritermes albipennis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "白翅华扭白蚁兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "8.43",
+     "mean": "8.43"
+    },
+    {
+     "key": "head_length_with_mandibles",
+     "value": "4.86",
+     "mean": "4.86"
+    },
+    {
+     "key": "head_length_without_mandibles",
+     "value": "2.44",
+     "mean": "2.44"
+    },
+    {
+     "key": "head_width",
+     "value": "1.61",
+     "mean": "1.61"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.18",
+     "mean": "0.18"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.33",
+     "mean": "0.33"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.92",
+     "mean": "0.92"
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 656,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "白翅华扭白蚁有翅成虫量度(m m)",
+   "label_en": "Alate measurements",
+   "label_es": "Medidas de alado",
+   "label_zh": "有翅成虫量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "13.78",
+     "mean": "13.78"
+    },
+    {
+     "key": "body_length_without_wings",
+     "value": "8.35",
+     "mean": "8.35"
+    },
+    {
+     "key": "wing_length",
+     "value": "12.21",
+     "mean": "12.21"
+    },
+    {
+     "key": "head_width_with_eyes",
+     "value": "1.14",
+     "mean": "1.14"
+    },
+    {
+     "key": "ocellus_length",
+     "value": "0.15",
+     "mean": "0.15"
+    },
+    {
+     "key": "ocellus_eye_distance",
+     "value": "0.61",
+     "mean": "0.61"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "13.34",
+     "mean": "13.34"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "8.27",
+     "mean": "8.27"
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 660,
+   "unit": "mm"
+  }
+ ]
+}

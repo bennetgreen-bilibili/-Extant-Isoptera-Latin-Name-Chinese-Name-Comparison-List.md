@@ -1,0 +1,38 @@
+{
+ "book_n": "391",
+ "book_name": "大须白蚊 Hospitalitermes majusculus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "大须白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "pronotum_length",
+     "value": "0.432–0.456",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.72–0.792",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "1.32–1.44",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "2.592–2.70",
+     "mean": null
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 1445,
+   "unit": "mm"
+  }
+ ]
+}

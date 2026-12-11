@@ -1,0 +1,63 @@
+{
+ "book_n": "272",
+ "book_name": "浦江土白蚁 Odontotermespujiangensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "浦江土白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.72–1.94",
+     "mean": "1.84"
+    },
+    {
+     "key": "head_width",
+     "value": "0.86–0.95",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.41–1.56",
+     "mean": "1.50"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.12–1.25",
+     "mean": "1.18"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.65",
+     "mean": "0.65"
+    },
+    {
+     "key": "head_height",
+     "value": "0.91–1.06",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.66–0.69",
+     "mean": "0.68"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.97–1.12",
+     "mean": "1.03"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.41–1.53",
+     "mean": "1.46"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 74,
+   "unit": "mm"
+  }
+ ]
+}

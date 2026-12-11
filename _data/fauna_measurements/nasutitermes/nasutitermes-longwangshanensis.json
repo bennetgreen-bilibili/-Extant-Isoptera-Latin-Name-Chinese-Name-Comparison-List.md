@@ -1,0 +1,48 @@
+{
+ "book_n": "455",
+ "book_name": "龙王山奇象白蚁 Mironasutitermes longwangshanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "龙王山奇象白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.91–2.06",
+     "mean": "2.01"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "1.10–1.20",
+     "mean": "1.14"
+    },
+    {
+     "key": "head_width",
+     "value": "1.19–1.29",
+     "mean": "1.25"
+    },
+    {
+     "key": "head_height",
+     "value": "0.94–1.02",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.65–0.74",
+     "mean": "0.70"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.32–1.52",
+     "mean": "1.46"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1321,
+   "unit": "mm"
+  }
+ ]
+}

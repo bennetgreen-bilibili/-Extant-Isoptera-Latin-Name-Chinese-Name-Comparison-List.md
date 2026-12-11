@@ -1,0 +1,53 @@
+{
+ "book_n": "412",
+ "book_name": "鹰鼻象白蚊 Nasutitermes falciformis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "度鼻象白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.38–1.72",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.74–1.04",
+     "mean": null
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.70–0.80",
+     "mean": null
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.18–0.23",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.37–0.56",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "0.51–0.66",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.74–1.10",
+     "mean": "0.96"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 472,
+   "unit": "mm"
+  }
+ ]
+}

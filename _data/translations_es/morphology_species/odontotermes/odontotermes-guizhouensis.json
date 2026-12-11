@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Este casta presenta un tamaño corporal robusto; la cabeza es de color marrón con toques amarillos, las antenas son amarillo-marrones, las mandíbulas son púrpura-marrones y más claras en la base, mientras que el tórax, el abdomen y las patas son amarillo-marrones. El pelaje de la cabeza es extremadamente escaso; el labro y la frente tienen pelos cortos; hay 1-2 pares de pelos detrás de los ojos compuestos; los pelos laterales terminales del labro superior son largos y los subterminales son cortos; hay 4 pares de pelos en el margen del labro; ocasionalmente se observan 2 pares de pelos cortos en la parte dorsal del labro, delante del labro basal; hay varios pares de pelos largos en el borde anterior del mentón posterior y en la cara; la placa escutelar del pronoto tiene una distribución dispersa de pelos largos en su zona central. La cabeza es ovoide ancha, con un índice de anchura de 0.79-0.84, siendo la máxima anchura cerca del centro, aproximadamente 1.6—1.7 veces el ancho de la base de las mandíbulas; el borde posterior de la cabeza es redondeado; el labro superior se extiende en forma de lengua hasta el punto medio de las mandíbulas superiores. Las mandíbulas son en forma de hoz, finas y curvas en el extremo; la mandíbula superior izquierda mide aproximadamente la mitad de la longitud de la cabeza, generalmente menor que 2/3 del ancho máximo de la cabeza; a unos 1/3 de la sección anterior hay una punta dental dirigida lateralmente formando un ángulo recto con el borde interno; delante de la hendidura basal de la mandíbula hay una pequeña marca dental; tanto en el punto medio anterior del borde interno de la mandíbula superior derecha como delante de la base de la mandíbula hay una pequeña marca dental. Las antenas tienen 17 segmentos, siendo el tercer segmento el más corto. El mentón posterior mide aproximadamente 1.6—1.7 veces su ancho; la sección anterior es similar a un trapecio en los primeros 1/4; las dos secciones medias son casi paralelas entre sí; el borde anterior es más ancho que más de la mitad del ancho máximo del mentón posterior; visto desde el lado, la sección media está ligeramente arqueada. La placa escutelar del pronoto tiene forma de silla de montar, con una hendidura poco profunda en el centro de los bordes anterior y posterior; su ancho es aproximadamente 1.6 veces su longitud; la placa escutelar del mesonoto tiene una hendidura poco profunda en el centro del borde posterior; la placa escutelar del metanoto tiene un borde posterior casi recto. La tibia del tarso posterior es más corta que el ancho de la cabeza."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 268"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "book_n": "456",
+ "book_name": "麻城奇象白蚁 Mironasutitermes machengensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "麻城奇象白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "1.97–2.04",
+     "mean": "2.00"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.78–0.85",
+     "mean": "0.82"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.18–1.31",
+     "mean": "1.23"
+    },
+    {
+     "key": "head_height",
+     "value": "0.76–0.83",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.24–0.28",
+     "mean": "0.27"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.59–0.66",
+     "mean": "0.64"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.35–1.59",
+     "mean": "1.46"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1336,
+   "unit": "mm"
+  }
+ ]
+}

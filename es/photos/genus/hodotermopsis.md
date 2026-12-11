@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: hodotermopsidae
 last_modified_at: 2026-10-30
 permalink: "/es/genus/hodotermopsis/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: genus
 photo_id: "hodotermopsis"
 photo_latin: "Hodotermopsis"

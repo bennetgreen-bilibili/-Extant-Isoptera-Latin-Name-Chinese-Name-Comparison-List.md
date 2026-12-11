@@ -1,0 +1,98 @@
+{
+ "book_n": "68",
+ "book_name": "奇丽原鼻白蚁 Prorhinotermes spectabilis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "postmentum_length",
+     "value": "1.00",
+     "mean": "1.00"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.51",
+     "mean": "1.51"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.45",
+     "mean": "0.45"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.26–1.30",
+     "mean": "1.28"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.25",
+     "mean": "0.25"
+    },
+    {
+     "key": "head_width_mandible_base",
+     "value": "0.80–0.83",
+     "mean": "0.81"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.50–0.51",
+     "mean": "0.51"
+    },
+    {
+     "key": "head_height",
+     "value": "0.77–0.80",
+     "mean": "0.79"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.55–0.56",
+     "mean": "0.56"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.01–1.06",
+     "mean": "1.04"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.30",
+     "mean": "0.30"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "0.96–1.00",
+     "mean": "0.98"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.30",
+     "mean": "0.30"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "0.96",
+     "mean": "0.96"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.05–1.06",
+     "mean": "1.06"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.16",
+     "mean": "1.16"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 99,
+   "unit": "mm"
+  }
+ ]
+}

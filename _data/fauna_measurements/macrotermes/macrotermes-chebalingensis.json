@@ -1,0 +1,83 @@
+{
+ "book_n": "296",
+ "book_name": "车八岭大白蚁 Macrotermes chebalingensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "车八岭大白蚁大、小兵蚁量度 ( mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "3.81",
+     "mean": "3.81"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.64",
+     "mean": "0.64"
+    },
+    {
+     "key": "head_max_width",
+     "value": "3.10",
+     "mean": "3.10"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "1.02",
+     "mean": "1.02"
+    },
+    {
+     "key": "head_width_mandible_base",
+     "value": "1.83",
+     "mean": "1.83"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "2.01",
+     "mean": "2.01"
+    },
+    {
+     "key": "head_height",
+     "value": "1.95",
+     "mean": "1.95"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "1.53",
+     "mean": "1.53"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.90",
+     "mean": "1.90"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "1.71",
+     "mean": "1.71"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "2.42",
+     "mean": "2.42"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "2.68",
+     "mean": "2.68"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.82",
+     "mean": "0.82"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 592,
+   "unit": "mm"
+  }
+ ]
+}

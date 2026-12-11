@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "El soldado presenta un color naranja rojizo en la cabeza; esta es alargada y casi rectangular con lados paralelos, mostrando una relación ancho-largo entre 0.56 y 0.61; el extremo anterior es ligeramente más ancho y posee ángulos anterolaterales, mientras que el margen posterior es recto y visible la sutura Y; el frons está ligeramente inclinado con una depresión central suave, y los compuestos son apenas discernibles. Las mandíbulas son de color marrón oscuro en la base, ligeramente más claras allí; la mandíbula izquierda supera la mitad de la longitud de la cabeza, su borde interno posee cinco dientes: el primero y segundo son largos y casi iguales, el tercero y cuarto son cortos y afilados con una hendidura profunda entre ellos, y existe una hendidura suave entre el cuarto y quinto; la mandíbula derecha tiene solo dos dientes en el borde interno, siendo el diente terminal y el primero de longitud casi igual con un margen ondulado. Las antenas tienen 12 a 14 segmentos, siendo el tercero notablemente más largo que el segundo y el cuarto. El labro superior es gris amarillento, ancho y aplanado, casi trapezoidal; el labio superior es rectangular con un borde anterior ancho y redondeado, y pelos dorsales prominentes; en la base del labio inferior hay varias cerdas largas hacia adelante. El tórax y el abdomen son de color gris amarillento, cubiertos por setas escasas. Vista lateralmente, el margen dorsal es recto; la región anterocinética posterior ocupa aproximadamente un tercio de la longitud total; el margen lateral tiene una leve depresión en el medio que divide la estructura en dos lóbulos anterior y posterior, siendo el segmento medio más estrecho con lados paralelos y una base ligeramente más ancha. El pronoto es ligeramente más ancho que la cabeza, casi rectangular, con un borde anterior ancho y suavemente cóncavo, bordes laterales casi paralelos o casi redondeados, y un borde posterior ligeramente convexo con una pequeña depresión central."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 58"
+    }
+  ]
+}

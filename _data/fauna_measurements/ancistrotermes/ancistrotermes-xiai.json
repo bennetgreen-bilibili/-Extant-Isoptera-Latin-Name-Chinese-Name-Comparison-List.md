@@ -1,0 +1,130 @@
+{
+ "book_n": "350",
+ "book_name": "夏氏钩白蚁 Ancistrotermesxiai",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "夏氏钩白蚊大、小兵蚊量度〔mn〕",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.48–4.86",
+     "mean": "4.67"
+    },
+    {
+     "key": "head_length_with_mandibles",
+     "value": "1.68–1.74",
+     "mean": "1.71"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.07–1.13",
+     "mean": "1.10"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.00–1.07",
+     "mean": "1.04"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.74–0.77",
+     "mean": "0.76"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.29",
+     "mean": "0.29"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.32",
+     "mean": "0.32"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.65–0.68",
+     "mean": "0.67"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.52",
+     "mean": "0.52"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.74–0.77",
+     "mean": "0.76"
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 459,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "夏氏钩白蚊大、小兵蚊量度〔mn〕",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "3.79–4.48",
+     "mean": "4.16"
+    },
+    {
+     "key": "head_length_with_mandibles",
+     "value": "1.45–1.58",
+     "mean": "1.51"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "0.90–1.00",
+     "mean": "0.93"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.87–0.94",
+     "mean": "0.90"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.68–0.71",
+     "mean": "0.70"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.29–0.32",
+     "mean": "0.30"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.26–0.32",
+     "mean": "0.30"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.55–0.58",
+     "mean": "0.56"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.40–0.45",
+     "mean": "0.43"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.65–0.68",
+     "mean": "0.66"
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 459,
+   "unit": "mm"
+  }
+ ]
+}

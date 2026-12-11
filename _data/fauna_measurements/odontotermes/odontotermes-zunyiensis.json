@@ -1,0 +1,58 @@
+{
+ "book_n": "283",
+ "book_name": "遵义土白蚁 Odontotermes zunyiensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "遵义土白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.61–2.85",
+     "mean": "2.71"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.41–0.57",
+     "mean": "0.50"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.60–0.77",
+     "mean": "0.70"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.41–1.56",
+     "mean": "1.49"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.12–1.20",
+     "mean": "1.16"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.96–1.06",
+     "mean": "1.01"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.50–0.60",
+     "mean": "0.55"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.94–1.04",
+     "mean": "1.01"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 280,
+   "unit": "mm"
+  }
+ ]
+}

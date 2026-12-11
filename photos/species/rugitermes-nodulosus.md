@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: kalotermitidae
 last_modified_at: 2026-10-30
 permalink: "/species/rugitermes-nodulosus/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "rugitermes-nodulosus"
 photo_latin: "Rugitermes nodulosus"

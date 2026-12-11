@@ -1,0 +1,78 @@
+{
+ "book_n": "14",
+ "book_name": "双斑树白蚁 Glyptotermes bimaculifrons",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "双斑树白蚁兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.83",
+     "mean": "2.83"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.32",
+     "mean": "1.32"
+    },
+    {
+     "key": "head_height",
+     "value": "1.19",
+     "mean": "1.19"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.19",
+     "mean": "0.19"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.41",
+     "mean": "0.41"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.92",
+     "mean": "0.92"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.47",
+     "mean": "1.47"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.48",
+     "mean": "0.48"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.22",
+     "mean": "0.22"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.63",
+     "mean": "0.63"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.25",
+     "mean": "1.25"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.95",
+     "mean": "0.95"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 213,
+   "unit": "mm"
+  }
+ ]
+}

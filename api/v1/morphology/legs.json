@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1022,
+ "count": 1031,
  "dateModified": "2026-11-21",
  "entries": [
   {
@@ -2645,6 +2645,17 @@
    "s": "coptotermes-acinaciformis",
    "t": "后足胫节长 0.91—1.10，常约 1.02；后足胫节长 0.97—1.25；",
    "z": "短刀乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes bannaensis",
+   "s": "coptotermes-bannaensis",
+   "t": "胫节距排列模式为三比二比二。",
+   "z": "版纳乳白蚁"
   },
   {
    "b": "species",
@@ -5436,6 +5447,18 @@
     "worker"
    ],
    "g": "hospitalitermes",
+   "l": "Hospitalitermes jinghongensis",
+   "s": "hospitalitermes-jinghongensis",
+   "t": "胸腹背板黄褐，腿节褐、胫节暗黄。腹部细长，后足腿节超腹端，胫节纤细，距列 2:2:2，跗节 4 节。后足腿节未逾腹端，胫节细长，距列排列二比二比二，跗节由四节构成。",
+   "z": "景洪须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "hospitalitermes",
    "l": "Hospitalitermes kali",
    "s": "hospitalitermes-kali",
    "t": "胫节端距式 2:2:2；跗节 4 节。后足股节长 1.80（1.70-1.86）；基节与腿节淡褐；胫节与跗节淡黄；",
@@ -5462,6 +5485,17 @@
    "s": "hospitalitermes-madrasi",
    "t": "胫节与跗节禾秆色；后足胫节长 2.35-2.40 mm。",
    "z": "马德拉斯须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes majusculus",
+   "s": "hospitalitermes-majusculus",
+   "t": "胫节距式 2:2:2，跗节 4 节。",
+   "z": "大须白蚁"
   },
   {
    "b": "species",
@@ -8270,6 +8304,17 @@
     "soldier"
    ],
    "g": "neotermes",
+   "l": "Neotermes sinensis",
+   "s": "neotermes-sinensis",
+   "t": "足短细，胫节距式三比三比三，跗节四节。",
+   "z": "中华新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
    "l": "Neotermes venkateshwara",
    "s": "neotermes-venkateshwara",
    "t": "胫节端距 3:3:3；跗节 4 节。",
@@ -8395,6 +8440,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes foveafrons",
+   "s": "odontotermes-foveafrons",
+   "t": "前足胫节较膨大，后足胫节短于头宽。",
+   "z": "凹额土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes giriensis",
    "s": "odontotermes-giriensis",
    "t": "足瘦长，胫节端刺三比二比二。",
@@ -8410,6 +8466,17 @@
    "s": "odontotermes-girnarensis",
    "t": "胫节端距式 3:2:2；跗节 4 节。",
    "z": "吉尔纳尔土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes guizhouensis",
+   "s": "odontotermes-guizhouensis",
+   "t": "后足胫节长不及头宽。",
+   "z": "贵州土白蚁"
   },
   {
    "b": "species",
@@ -8746,6 +8813,17 @@
    "s": "patawatermes-nigripunctatus",
    "t": "上颚与前胫节形态见原文图 5C、5D。",
    "z": "黑点帕塔瓦白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "periaciculitermes",
+   "l": "Periaciculitermes menglunensis",
+   "s": "periaciculitermes-menglunensis",
+   "t": "胫节距排列为二比二比二，跗节由四节构成。",
+   "z": "勐仑近针白蚁"
   },
   {
    "b": "species",
@@ -10543,6 +10621,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "sinocapritermes",
+   "l": "Sinocapritermes planifrons",
+   "s": "sinocapritermes-planifrons",
+   "t": "足部胫距式为 2:2:2，跗节由四节构成。",
+   "z": "平额华扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "sinocapritermes",
@@ -11049,6 +11138,17 @@
    "s": "stylotermes-valvules",
    "t": "腿节粗壮膨大，胫节细长。",
    "z": "短盖杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes xichangensis",
+   "s": "stylotermes-xichangensis",
+   "t": "尾须 1—2 节，跗节 3—4 节。",
+   "z": "西昌杆白蚁"
   },
   {
    "b": "species",

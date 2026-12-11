@@ -1,0 +1,53 @@
+{
+ "book_n": "369",
+ "book_name": "秀山华扭白蚁 Sinocapritermes xiushanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "秀山华扭白蚁兵蚁测量 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "postmentum_max_width",
+     "value": "0.432–0.48",
+     "mean": null
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.192–0.216",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "1.368–1.392",
+     "mean": null
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.428–0.432",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.722–1.92",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.768–0.84",
+     "mean": null
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.84–1.128",
+     "mean": null
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 915,
+   "unit": "mm"
+  }
+ ]
+}

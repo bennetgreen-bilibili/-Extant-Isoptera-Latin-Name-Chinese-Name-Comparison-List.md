@@ -1,0 +1,48 @@
+{
+ "book_n": "415",
+ "book_name": "尖鼻象白蚁 Nasutitermes gardneri",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "尖鼻象白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.62–5.00",
+     "mean": "4.81"
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.77",
+     "mean": "0.77"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.84–1.88",
+     "mean": "1.86"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.81",
+     "mean": "1.81"
+    },
+    {
+     "key": "head_width",
+     "value": "1.09–1.13",
+     "mean": "1.11"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.27",
+     "mean": "1.27"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 515,
+   "unit": "mm"
+  }
+ ]
+}

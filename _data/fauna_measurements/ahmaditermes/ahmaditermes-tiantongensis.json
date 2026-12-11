@@ -1,0 +1,100 @@
+{
+ "book_n": "475",
+ "book_name": "天童钝颚白蚁 Ahmaditermes tiantongensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "天童钝领白蚁兵蚊量度( mm}",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "1.63–1.73",
+     "mean": "1.69"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.52–0.60",
+     "mean": "0.57"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.01–1.04",
+     "mean": "1.03"
+    },
+    {
+     "key": "head_height",
+     "value": "0.69–0.73",
+     "mean": "0.70"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.21–0.25",
+     "mean": "0.23"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.53–0.55",
+     "mean": "0.54"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.21–1.31",
+     "mean": "1.28"
+    }
+   ],
+   "src_file": "901-989.txt",
+   "src_line": 241,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "天童钝领白蚁兵蚊量度( mm}",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "1.45–1.61",
+     "mean": "1.53"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.48–0.61",
+     "mean": "0.54"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.85–0.97",
+     "mean": "0.90"
+    },
+    {
+     "key": "head_height",
+     "value": "0.57–0.67",
+     "mean": "0.61"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.16–0.21",
+     "mean": "0.17"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.42–0.52",
+     "mean": "0.46"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.97–1.12",
+     "mean": "1.05"
+    }
+   ],
+   "src_file": "901-989.txt",
+   "src_line": 241,
+   "unit": "mm"
+  }
+ ]
+}

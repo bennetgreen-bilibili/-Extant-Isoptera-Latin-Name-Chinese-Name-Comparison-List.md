@@ -1,0 +1,58 @@
+{
+ "book_n": "142",
+ "book_name": "平额散白蚁 Reticulitermes planifrons",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "postmentum_width",
+     "value": "0.45–0.48",
+     "mean": "0.46"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.20–1.27",
+     "mean": "1.24"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.14–0.16",
+     "mean": "0.15"
+    },
+    {
+     "key": "head_height",
+     "value": "0.60–0.66",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.63",
+     "mean": "0.63"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.39–0.52",
+     "mean": "0.46"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.02–1.13",
+     "mean": "1.07"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.41–1.52",
+     "mean": "1.49"
+    }
+   ],
+   "src_file": "401-500.txt",
+   "src_line": 405,
+   "unit": "mm"
+  }
+ ]
+}

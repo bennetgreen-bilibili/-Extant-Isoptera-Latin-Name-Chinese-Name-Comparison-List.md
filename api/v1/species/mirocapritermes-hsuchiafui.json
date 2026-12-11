@@ -31,7 +31,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Mirocapritermes hsuchiafui",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四节，第一节最长，长度几乎等于第二、三及四节总和，其中第二节与第三节等长。"
+    ],
+    "color": [
+     "该个体头部呈现淡黄色调，颚基部连同后颏色泽较深，额突后方区域显污白色且中央纵缝不明。",
+     "上唇呈乳白色，上颚则为紫褐色。"
+    ],
+    "head": [
+     "头部近长方形，额区向前突出，侧面观之额突末端圆润，额腺孔位于其下方；"
+    ],
+    "mandibles": [
+     "左上颚自基部至顶端约五分之处向上中度弯曲并偏向左侧扭曲，随后逐渐转正；",
+     "右上颚短于左上颚，后颏最宽处偏向前方。"
+    ],
+    "pilosity": [
+     "体表密被细毛，头额突边缘具较多刚毛并混杂粗毛。"
+    ],
+    "pronotum": [
+     "前胸背板呈马鞍状，前后缘均为弧形，后缘中部微向内凹陷。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "mirocapritermes",
+  "latin": "Mirocapritermes hsuchiafui",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 352 号条目（701-800.txt 第 504 行）"
+  },
+  "status": "ok",
+  "zh": "云南瘤白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/mirocapritermes-hsuchiafui/",
  "rank": "species",
  "subspecies": [],

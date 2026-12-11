@@ -1,0 +1,78 @@
+{
+ "book_n": "121",
+ "book_name": "湖北散白蚊 Reticulitermes",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度( mn)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.76–1.84",
+     "mean": "1.80"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.43–0.46",
+     "mean": "0.43"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.06–1.15",
+     "mean": "1.11"
+    },
+    {
+     "key": "head_height",
+     "value": "0.90–0.94",
+     "mean": "0.92"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.47–0.51",
+     "mean": "0.49"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.40–0.46",
+     "mean": "0.43"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.42–0.46",
+     "mean": "0.44"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.34–0.38",
+     "mean": "0.36"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.72–0.79",
+     "mean": "0.76"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.90–0.99",
+     "mean": "0.95"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.84–0.90",
+     "mean": "0.87"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.17–1.30",
+     "mean": "1.24"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 1451,
+   "unit": "mm"
+  }
+ ]
+}

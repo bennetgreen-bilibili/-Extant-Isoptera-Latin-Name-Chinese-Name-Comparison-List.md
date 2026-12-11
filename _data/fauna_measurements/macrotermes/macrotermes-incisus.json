@@ -1,0 +1,88 @@
+{
+ "book_n": "303",
+ "book_name": "凹缘大白蚁 Macroterme",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "凹缘大白蚁兵蚁体部量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_mandibles",
+     "value": "5.46",
+     "mean": "5.46"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "4.01",
+     "mean": "4.01"
+    },
+    {
+     "key": "head_max_width",
+     "value": "3.14",
+     "mean": "3.14"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.93",
+     "mean": "1.93"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.888",
+     "mean": "0.888"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.696",
+     "mean": "0.696"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "2.328",
+     "mean": "2.328"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.888",
+     "mean": "0.888"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.696",
+     "mean": "0.696"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "1.18",
+     "mean": "1.18"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "2.016",
+     "mean": "2.016"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "2.728",
+     "mean": "2.728"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "1.872",
+     "mean": "1.872"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "2.688",
+     "mean": "2.688"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 818,
+   "unit": "mm"
+  }
+ ]
+}

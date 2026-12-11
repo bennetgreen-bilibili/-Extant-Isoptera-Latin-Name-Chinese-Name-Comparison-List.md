@@ -1,0 +1,33 @@
+{
+ "book_n": "354",
+ "book_name": "华南马扭白蚁 Malaysiocapritermes huananensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "华南马扭白蚊兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_mandibles",
+     "value": "2.99–3.50",
+     "mean": "3.31"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.54–1.70",
+     "mean": "1.63"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.97–1.10",
+     "mean": "1.06"
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 569,
+   "unit": "mm"
+  }
+ ]
+}

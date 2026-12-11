@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza es de color amarillo pardo, con la mitad posterior ligeramente teñida de gris ceniciento; el labro superior presenta en su extremo una hilera longitudinal de siete pares de pelos que son amarillos, y las antenas también son amarillas, compuestas por diecisiete segmentos, siendo el tercero el más corto y el segundo aproximadamente el doble de largo. Las mandíbulas son rojizas pardas; la izquierda posee tres dientes marginales con el tercer diente curvado hacia adentro en su ápice, mientras que la derecha tiene una pequeña protuberancia basal junto a una profunda concavidad en el margen interno, presentando un contorno global casi elíptico. El labio es de forma obtusa y linguliforme, con longitud y anchura equivalentes y convexidades arqueadas en ambos lados. En la parte superior de la cabeza solo quedan algunos pelos largos; el mentón posterior es robusto y ligeramente arqueado. La placa dorsal del pronoto es de color amarillo pardo claro, con la mitad anterior ligeramente levantada y una elevación media longitudinal; presenta una profunda concavidad en forma de V en el centro del borde anterior y también una concavidad en el borde posterior. El abdomen y las patas son de color amarillo claro."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 284"
+    }
+  ]
+}

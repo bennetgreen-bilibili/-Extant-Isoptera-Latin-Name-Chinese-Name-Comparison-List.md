@@ -1,0 +1,20 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "El individuo presenta un color pardo amarillento claro en la cabeza, densamente cubierta de pelos cortos y suaves; las mandíbulas son pardas en el ápice; el tórax y el abdomen son blancos con tonos amarillentos. La cabeza es casi trapecial, con los márgenes laterales ligeramente inclinados hacia atrás, el margen anterior recto y el posterior amplio y redondeado. El labro es semicircular. Las mandíbulas son ganchoformes; cada una posee un gran diente obtuso ubicado en la tercera parte terminal o ligeramente antes, además de un pequeño diente por encima de la base mandibular. La antena tiene 14 segmentos, siendo el tercero ligeramente más largo que el segundo. El submentón es en forma de bastón y la cintura mide 0,32 mm de ancho. El escutelo del pronoto tiene forma de silla de montar, con una ligera concavidad central en el margen posterior. El adulto alado presenta la cabeza parda, el tórax y el abdomen dorsal de color pardo amarillento claro, y la cabeza junto con el escutelo del pronoto densamente cubiertos de pelos suaves. La cabeza es aplanada y redondeada; el occipite es ovalado y ligeramente hundido, precedido por una pequeña mancha de color claro en forma de flor de cerezo. Los compuestos oculares son más redondos, con un diámetro aproximadamente 2,5 veces la distancia hasta el margen inferior de la cabeza. Los ocelos son subcirculares; su diámetro es casi igual a la distancia entre los ojos simples y compuestos. El labro es semicircular, el labio posterior es trapecial y su longitud es aproximadamente la mitad de su ancho. La antena tiene 15 segmentos, siendo el tercero el más corto; la mancha antennal es mayor que el ocelo. El escutelo del pronoto es amplio, con el margen anterior relativamente plano, los lados casi paralelos y el margen posterior convexo con una ligera concavidad central hacia adelante."
+    },
+    {
+      "label": "Alado",
+      "text": "La cabeza de los adultos es de color marrón, mientras que el dorso del tórax y el abdomen son de un marrón pálido; la cabeza y el pronoto están densamente cubiertos de pelos suaves. Su forma es aplanada y redondeada; la región frontal (frons) es ovalada y ligeramente hundida, presentando una pequeña mancha de color claro con patrón de flor de cerezo en la parte anterior; los compuestos oculares son relativamente redondos, con un diámetro aproximadamente 2.5 veces la distancia hasta el borde inferior de la cabeza; los ocelos son subcirculares y su diámetro es casi igual a la distancia entre ellos y los ojos compuestos. El labro es semicircular; la base del labio posterior tiene forma trapezoidal, con una longitud aproximadamente la mitad de su ancho. Las antenas tienen quince segmentos, siendo el tercero el más corto; la mancha (probablemente refiriéndose a un área pigmentada o estructura específica) es mayor que los ocelos. El pronoto es amplio, con el borde anterior relativamente recto, lados casi paralelos y borde posterior convexo con una ligera concavidad central hacia adelante."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 327"
+    }
+  ]
+}

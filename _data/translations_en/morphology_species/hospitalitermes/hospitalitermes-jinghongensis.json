@@ -1,0 +1,20 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Soldiers are uniformly reddish-brown; the anterior part of the head is slightly lighter, the rostrum matches the head color, while antennae and mouthparts are darker than the head. The dorsal plates of the thorax and abdomen are yellowish-brown; femora are brown and tibiae are dark yellow. Two hairs are present on the posterior area of the vertex, four hairs at the apex of the rostrum, and the abdomen is densely hairy. The head is pear-shaped with length greater than width; viewed from above it is narrow anteriorly and rounded posteriorly, slightly constricted near the antennae, with a nearly straight posterior margin; viewed from the side, the upper margin is rounded in its posterior segment, and the rostral base is depressed. The rostrum is slender, approximately half the head length, and upturned at the apex. Mandibles are short and stout. Antennae consist of 14 segments; segment 3 is about 2.5 times the length of segment 2, segment 4 is slightly shorter than segment 3 and nearly equal in length to segment 1. The pronotum is saddle-shaped with a straight anterior margin that is slightly concave centrally, and a posterior margin that is broad and wavy, also slightly concave. The abdomen is slender; the hind femora extend beyond the abdominal apex, tibiae are slender, spur formula 2:2:2, and tarsi have 4 segments."
+    },
+    {
+      "label": "Worker",
+      "text": "The head is dark yellow posteriorly and lighter anteriorly, with the dorsal plates of the thorax and abdomen being even paler than the head. The dorsal plates of the head, thorax, and abdomen bear sparse hairs; the clypeus possesses three pairs of long hairs and three pairs of short hairs, while the ventral plates of the abdomen are densely hairy. Body size is medium; the head is broadly oval with a wide anterior end and a rounded posterior end, its width exceeding the length from the base of the mandibles. The postmentum is elevated, with a straight anterior margin and a broad, arcuate posterior margin approximately half as long as it is wide; the median longitudinal groove is distinct, the Y-suture is evident, the frontal foramen is small, and the frons is deeply depressed with a broad concave surface. The first marginal tooth of the left mandible has a posterior margin curved in an S-shape and terminates shorter than the anterior margin. The antenna consists of fifteen segments; the third segment is twice as long as the second and slightly exceeds the fourth. The pronotum is saddle-shaped, with pre- and post-scutellar lobes of equal length; the anterior margin is broadly arcuate with a slight central depression, while the posterior margin is broader with a shallower central depression. The tibia of the hind leg does not extend beyond the abdominal apex, the tarsi are slender, the spur row is arranged 2:2:2, and the tarsus comprises four segments."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 390"
+    }
+  ]
+}

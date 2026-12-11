@@ -1,0 +1,80 @@
+{
+ "book_n": "446",
+ "book_name": "平鼻华象白蚁 Sinonasutitermes planinastus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "平鼻华象白蚁兵蚁量度(mm}",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "2.15–2.17",
+     "mean": null
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.94–0.96",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.26–1.29",
+     "mean": null
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.76–0.80",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.52–1.56",
+     "mean": null
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1088,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "平鼻华象白蚁兵蚁量度(mm}",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "1.84–1.97",
+     "mean": "1.92"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.83–0.90",
+     "mean": "0.87"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.97–1.07",
+     "mean": "1.04"
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.66–0.69",
+     "mean": "0.67"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.35–1.45",
+     "mean": "1.42"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1088,
+   "unit": "mm"
+  }
+ ]
+}

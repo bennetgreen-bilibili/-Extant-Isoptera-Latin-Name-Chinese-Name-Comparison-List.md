@@ -27,7 +27,70 @@
  },
  "isTypeSpecies": true,
  "latin": "Coptotermes gestroi",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "头部深色，使面部两处浅色的触角斑（antennal spots）形成明显对比，而台湾乳白蚁的触角斑几乎不可见。"
+    ],
+    "color": [
+     "头部、前胸背板与腹部背面深褐色；",
+     "台湾乳白蚁通体为较浅的黄褐或橙褐色。",
+     "头部深色，使面部两处浅色的触角斑（antennal spots）形成明显对比，而台湾乳白蚁的触角斑几乎不可见。"
+    ],
+    "measurements": [
+     "连翅体长约 13—14 mm，头最大宽约 1.4 mm，均略小于台湾乳白蚁（连翅 14—15 mm、头最大宽 1.5 mm）。"
+    ],
+    "wings": [
+     "翅毛较台湾乳白蚁略短。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14—15 节，第 2 节长于第 3 节，第 3、4 节几相等。"
+    ],
+    "color": [
+     "兵蚁：头部深黄色，上唇褐黄色，上颚红褐色，触角淡褐色，前胸背板淡褐色且浅于头色，足与腹部淡色。"
+    ],
+    "fontanelle": [
+     "头部有散生刚毛，囟孔两侧各具一根明显刚毛，触角窝至囟孔间无毛，唇端有 2 枚毛，后颏前缘有 1 对毛、其后再 1 对，前胸背板有一些毛。",
+     "囟孔宽卵形、近圆形，背观能见孔口；"
+    ],
+    "head": [
+     "头长卵圆形，长大于宽，中部最宽；"
+    ],
+    "labrum": [
+     "上唇窄尖形，长大于宽，尖端透明；"
+    ],
+    "mandibles": [
+     "上颚端中度弯曲；"
+    ],
+    "measurements": [
+     "头长卵圆形，长大于宽，中部最宽；"
+    ],
+    "pilosity": [
+     "头部有散生刚毛，囟孔两侧各具一根明显刚毛，触角窝至囟孔间无毛，唇端有 2 枚毛，后颏前缘有 1 对毛、其后再 1 对，前胸背板有一些毛。"
+    ],
+    "postmentum": [
+     "后颏长，约为其最宽部的 2.5 倍，前部宽约为后部的 1.5 倍，最宽部与后缘间呈腰形；"
+    ],
+    "pronotum": [
+     "前胸背板宽超过其长的 2 倍，前缘明显凹入，后缘中部内压，侧缘宽圆。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "coptotermes",
+  "latin": "Coptotermes gestroi",
+  "source": {
+   "citation": "Scheffrahn, R. H., and N.-Y. Su. Asian subterranean termite, Coptotermes gestroi (=havilandi) (Wasmann) (Insecta: Blattodea: Rhinotermitidae). UF/IFAS Featured Creatures, EENY128. https://ask.ifas.ufl.edu/publication/IN285",
+   "id": "S0814",
+   "locator": "Description and Identification — alate paragraph"
+  },
+  "status": "ok",
+  "zh": "格斯特乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-gestroi/",
  "rank": "species",
  "subspecies": [],

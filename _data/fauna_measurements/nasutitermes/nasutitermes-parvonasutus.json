@@ -1,0 +1,100 @@
+{
+ "book_n": "429",
+ "book_name": "小象白蚊 Nasutitermes parvonasutus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "小象白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.05–4.44",
+     "mean": "4.22"
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.59–0.65",
+     "mean": "0.62"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.54–1.70",
+     "mean": "1.61"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.45–0.47",
+     "mean": "0.46"
+    },
+    {
+     "key": "head_width",
+     "value": "0.84–0.97",
+     "mean": "0.91"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.95–1.04",
+     "mean": "1.00"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 726,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "小象白蚊有翅成虫量度",
+   "label_en": "Alate measurements",
+   "label_es": "Medidas de alado",
+   "label_zh": "有翅成虫量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "12.00–13.00",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.53–0.60",
+     "mean": null
+    },
+    {
+     "key": "body_length_without_wings",
+     "value": "6.00–7.00",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.93–1.00",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "1.08–1.15",
+     "mean": null
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.30–0.37",
+     "mean": null
+    },
+    {
+     "key": "forewing_length",
+     "value": "9.70–10.30",
+     "mean": null
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.40–0.43",
+     "mean": null
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 732,
+   "unit": "mm"
+  }
+ ]
+}

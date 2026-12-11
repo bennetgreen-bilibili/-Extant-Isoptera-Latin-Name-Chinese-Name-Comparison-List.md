@@ -1,0 +1,115 @@
+{
+ "book_n": "463",
+ "book_name": "角头钝颚白蚁 Ahmaditermes deltocephalus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "角头钝颚白蚁兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.21–4.36",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.17",
+     "mean": "0.17"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.53–1.64",
+     "mean": null
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "1.03–1.14",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.50–0.58",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.03–1.08",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "0.97–1.11",
+     "mean": null
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1497,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "角头钝颚白蚊有翅成虫量度( mm)",
+   "label_en": "Alate measurements",
+   "label_es": "Medidas de alado",
+   "label_zh": "有翅成虫量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "16.08–16.43",
+     "mean": null
+    },
+    {
+     "key": "ocellus_width",
+     "value": "0.14–0.17",
+     "mean": null
+    },
+    {
+     "key": "body_length_without_wings",
+     "value": "7.28–8.64",
+     "mean": null
+    },
+    {
+     "key": "ocellus_eye_distance",
+     "value": "0.08–0.11",
+     "mean": null
+    },
+    {
+     "key": "wing_length",
+     "value": "14.29–14.50",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.67–0.72",
+     "mean": null
+    },
+    {
+     "key": "head_width_with_eyes",
+     "value": "1.33–1.39",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.11–1.28",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.64–1.75",
+     "mean": null
+    },
+    {
+     "key": "ocellus_length",
+     "value": "0.17–0.22",
+     "mean": null
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1505,
+   "unit": "mm"
+  }
+ ]
+}

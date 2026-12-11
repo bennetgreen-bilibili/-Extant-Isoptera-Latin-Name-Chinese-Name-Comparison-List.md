@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza es de color marrón con manchas amarillas; las mandíbulas son púrpura-marrón, mientras que el labro y las antenas son amarillos. El pronoto es ligeramente más claro que la cabeza, y el abdomen junto con las patas son de un amarillo pálido. La cabeza presenta una forma cilíndrica alargada; los lados se ensanchan gradualmente desde adelante hacia atrás, siendo los ángulos posteriores laterales anchos y redondeados. Vista de perfil, el lóbulo frontal dorsal está ligeramente elevado, la pendiente frontal es de aproximadamente 45 grados, la superficie frontal presenta una depresión en forma de V y la sutura Y es apenas visible. Los compuestos oculares están ligeramente protruidos; la distancia entre ellos y las fosas antenales es aproximadamente igual al diámetro transversal. El labro es corto y cuadrado; las mandíbulas terminan con una ligera curvatura, siendo la mandíbula izquierda superior aproximadamente la mitad de la longitud de la cabeza. Las antenas están compuestas por once a doce segmentos. La región submentoniana posterior tiene una parte anterior similar a un trapecio, ubicada en el tercio anterior, ligeramente abultada hacia afuera en ambos lados y con varias líneas transversales. La región del tálamo se encuentra detrás del medio del cuerpo; los lados se extienden paralelamente hacia atrás y el borde posterior se curva convexamente hacia atrás. El pronoto es más estrecho que la cabeza; su borde anterior está levemente excavado, con una pequeña muesca central, mientras que los lados y el borde posterior forman un arco ancho, y también se observa una ligera incisión en el centro del borde posterior."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 25"
+    }
+  ]
+}

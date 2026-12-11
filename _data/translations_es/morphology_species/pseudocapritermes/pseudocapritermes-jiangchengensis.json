@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "El soldado presenta una cabeza de color amarillo pálido y antenas de tono marrón-amarillo claro, con mandíbulas de color marrón oscuro donde la derecha es de color rojizo-marrón. El cuerpo es predominantemente amarillento blanquecino. Unos pocos pelos cubren la mayor parte del cuerpo, mientras que existen mechones específicos en el clípeo, la zona subgenal y los segmentos antenales. La cabeza es rectangular con lados casi paralelos, una sutura mediana elevada y ángulos posteriores redondeados. El clípeo es más largo que ancho, ligeramente estrechado en las esquinas anteriores y presenta un margen anterior recto o ondulado. Las mandíbulas son altamente asimétricas; la mandíbula izquierda se curva bruscamente hacia arriba y gira hacia adentro para formar un gancho cercano a los noventa grados, mientras que la derecha permanece plana. El postclípeo tiene forma de copa con dimensiones distintas. El pronoto muestra una forma de silla de montar con una hoja anterior vertical relativa a la posterior."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 382"
+    }
+  ]
+}

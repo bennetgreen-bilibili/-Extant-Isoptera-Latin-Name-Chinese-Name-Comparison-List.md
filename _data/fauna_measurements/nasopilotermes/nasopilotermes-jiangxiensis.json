@@ -1,0 +1,48 @@
+{
+ "book_n": "402",
+ "book_name": "江西棘白蚊 Pilotermes jiangxiensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "西棘白蚁大、小兵蚁量度",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_width",
+     "value": "1.37–1.51",
+     "mean": null
+    },
+    {
+     "key": "nasus_length",
+     "value": "1.15–1.27",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "1.03–1.20",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.24–0.29",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.58–0.70",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.32–1.44",
+     "mean": null
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 280,
+   "unit": "mm"
+  }
+ ]
+}

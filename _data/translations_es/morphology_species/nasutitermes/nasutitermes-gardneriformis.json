@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza es de forma piriforme, con un ancho ligeramente mayor o igual a la longitud; su superficie está cubierta por pelos cortos y dispersos, intercalados con algunas cerdas largas. El probóscide presenta una estructura tubular y se curva ligeramente hacia arriba en vista lateral; la base es de color más claro mientras que el ápice es blanquecino lechoso, posee un pico basal notable, y los lados terminales son aplanados y carecen de espinas. Las antenas generalmente constan de trece segmentos, siendo el tercero el más largo y el cuarto el más corto; en algunos individuos con catorce segmentos, esta relación se invierte. El pronoto es pequeño y de forma de silla de montar, con la mitad anterior casi vertical y más corta que la posterior, presentando una leve concavidad en el centro del margen posterior. Los tergitos abdominales son de color marrón, las patas amarillas, y el coloración general muestra un gradiente desde el ocre amarillento de la cabeza hasta el pardo rojizo del probóscide."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 416"
+    }
+  ]
+}

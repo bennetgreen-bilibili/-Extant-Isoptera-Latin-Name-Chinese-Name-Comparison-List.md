@@ -1,0 +1,16 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The soldier caste exhibits an orange-red head with a grayish-yellow clypeus and dark brown mandibles. The body is covered in sparse hairs, while antennae, thorax, and legs are grayish-yellow. The head is elongated and nearly rectangular with parallel lateral margins, featuring anterior lateral angles and a visible Y-seam. Mandibles are robust with five teeth on the left inner margin and two on the right. The pronotum is slightly wider than the head."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 58"
+    }
+  ]
+}

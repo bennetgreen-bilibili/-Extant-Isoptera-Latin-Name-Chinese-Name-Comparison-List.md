@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeza de color amarillento pálido, con mandíbulas de tono negro-marrón; el escapo cefálico presenta una cobertura pilosa moderada y un contorno casi rectangular, con un índice de anchura cefálica de 0.60-0.64, siendo los lados casi paralelos y el margen posterior ligeramente arqueado. La cresta frontal está levemente elevada acompañada de una fosa intermedia; el labro es agudo y similar a una lanza, con una zona semitransparente en el ápice que forma un ángulo agudo o tiene forma papilar, portando pelos terminales, subterminales y lateroterminales, siendo algunos de estos últimos largos e incluso extremadamente finos. Las mandíbulas son robustas y presentan una curvatura grande en su extremo, con una longitud aproximada de 0.51-0.57 veces el escapo cefálico, equivalente a 0.82-0.93 veces la anchura cefálica. Antenas de dieciséis artículos. La región submental posterior se sitúa en la sexta parte anterior del segmento; su borde anterolateral es casi trapezoidal y se expande hacia atrás, con una leve concavidad en el segmento medio, una zona lumbar estrecha y paralela, y un índice de contracción lateral de 0.29-0.33. El pronoto presenta forma trapecial aplanada, siendo su anchura 1.66-1.75 veces su longitud; el borde anterior es casi recto con una escotadura central, los lados se estrechan rápidamente hacia atrás y el borde posterior es casi recto, portando aproximadamente seis pelos en la zona media."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 133"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La casta soldado presenta un color marrón-rojizo en la cabeza y el abdomen, con el pronoto mostrando un tono marrón. La cápsula cefálica es rectangular, caracterizada por un clípeo ligeramente protruyente y un labro de forma cuadrada. Las mandíbulas están notablemente curvadas en el ápice, mientras que el margen interno del submentum porta nueve setas. Las antenas constan de catorce a quince segmentos, siendo el primer segmento casi el doble de largo que el segundo. El pronoto muestra una depresión central distintiva a lo largo del margen anterior y una concavidad poco profunda en el centro del borde posterior, con una línea media clara y aproximadamente treinta pelos distribuidos por el área medial."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 229"
+    }
+  ]
+}

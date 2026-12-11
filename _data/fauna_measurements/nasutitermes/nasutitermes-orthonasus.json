@@ -1,0 +1,53 @@
+{
+ "book_n": "397",
+ "book_name": "直鼻歧颚白蚊 Havilanditermes orthonasus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "直鼻歧颚白蚊大兵蚁、小兵蚁量度(m m)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.93–5.36",
+     "mean": null
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "2.19–2.33",
+     "mean": null
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "1.17–1.22",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "1.22–1.31",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.19",
+     "mean": "0.19"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.53",
+     "mean": "0.53"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.19",
+     "mean": "1.19"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 164,
+   "unit": "mm"
+  }
+ ]
+}

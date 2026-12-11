@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 809,
+ "count": 811,
  "dateModified": "2026-11-21",
  "entries": [
   {
@@ -1616,6 +1616,17 @@
    "s": "coptotermes-fumipennis",
    "t": "翅展 24 毫米（12 法分）。",
    "z": "烟翅乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes gestroi",
+   "s": "coptotermes-gestroi",
+   "t": "翅毛较台湾乳白蚁略短。",
+   "z": "格斯特乳白蚁"
   },
   {
    "b": "species",
@@ -8301,6 +8312,17 @@
    "s": "stylotermes-wuyinicus",
    "t": "身体深褐，翅膜淡灰白。前后翅肘脉约有十七个分支。",
    "z": "武夷杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes xichangensis",
+   "s": "stylotermes-xichangensis",
+   "t": "前翅鳞稍大于后翅鳞，两翅鳞分开，径脉退化或缺。",
+   "z": "西昌杆白蚁"
   },
   {
    "b": "species",

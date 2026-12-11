@@ -1,13 +1,13 @@
 {
  "alate": "",
- "biology": "寄主记录为马尾松。",
+ "biology": "该物种寄主植物为马尾松（Pinus nuassomiana）。",
  "book_n": 182,
  "book_name": "小头散白蚁 Reticulitermes",
  "book_ref": "（原书第 182 号条目）",
- "distribution": "广东海丰与广西。",
- "en": "The available account gives no soldier or alate description for this species; only the host and the localities are recorded. Material was taken from Masson pine in Haifeng, Guangdong, and the species is also known from Guangxi. Morphological characters therefore cannot be summarised, and the taxon rests solely on its original description within Reticulitermes, a genus of subterranean termites whose soldiers have a rectangular head, stout mandibles and a slender postmentum.",
+ "distribution": "分布于广东海丰、广西等地。",
+ "en": "The head is pale yellow with reddish-brown mandibles and sparsely haired integument. The head capsule is rectangular with a cephalic index of 0.62–0.63, featuring nearly parallel sides that slightly widen posteriorly with a rounded posterior margin. A prominent frontal carina is present. The labrum is lanceolate with a triangular apex bearing terminal setae but lacking lateral apical hairs. Mandibles are slender and slightly curved at the apex, measuring approximately 0.64 of head length or equal to head width. The antenna consists of fourteen segments. The postmental plate's wide zone lies at one-fifth of its anterior segment, with a trapezoidal anterior margin, slightly concave mid-section, parallel sides, and a waist contraction index of 0.38. The pronotum is reniform, roughly 1.67 times wider than long, with a shallow central anterior emargination, broad arcuate lateral and posterior margins, a nearly straight central posterior margin, and approximately thirty hairs in the median zone.",
  "nymph": "",
- "soldier": "",
+ "soldier": "头部呈现淡黄色调，上颚则为赤褐色，头壳表面覆有稀疏毛发且整体呈长方形。其头阔指数范围在 0.62 到 0.63 之间，两侧形态近乎平行并略微向后延展，后缘宽阔圆润。额峰显著隆起，上唇具有矛状特征，唇端为三角形，具备端毛但缺失侧端毛。上颚细窄且末端尖细微弯，长度约为头壳长的 0.64 倍或等同于头宽。触角由 14 节组成。后颏宽区起始于前段五分之一位置，该区域前侧边接近梯形，中部稍显凹陷，两侧近乎平行，腰缩指数为 0.38。前胸背板形状近似肾形，宽度约为长度的 1.67 倍，前缘中央凹陷较浅且宽阔，两侧与后缘共同构成宽大的弧形，后缘中央基本平直，中区毛发数量约为三十根。",
  "taxonomy_note": "原书属名印作 Reticuliter mes，系 Reticulitermes 之讹拼，现归入散白蚁属 Reticulitermes。",
  "worker": ""
 }

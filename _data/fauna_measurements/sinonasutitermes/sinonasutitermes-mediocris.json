@@ -1,0 +1,100 @@
+{
+ "book_n": "445",
+ "book_name": "居中华象白蚁 Sinonasutitermes mediocris",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "居中华象白蚁兵蚊量度(mm)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "2.08–2.18",
+     "mean": "2.13"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.77–0.87",
+     "mean": "0.85"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.42",
+     "mean": "0.42"
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.78–0.87",
+     "mean": "0.84"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.25–0.27",
+     "mean": "0.26"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.55–0.62",
+     "mean": "0.59"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.56–1.66",
+     "mean": "1.62"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1066,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "居中华象白蚁兵蚊量度(mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "1.83–2.01",
+     "mean": "1.93"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.76–0.87",
+     "mean": "0.81"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.00–1.14",
+     "mean": "1.07"
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.66–0.73",
+     "mean": "0.70"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.17–0.21",
+     "mean": "0.20"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.48–0.55",
+     "mean": "0.52"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.31–1.42",
+     "mean": "1.39"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1066,
+   "unit": "mm"
+  }
+ ]
+}

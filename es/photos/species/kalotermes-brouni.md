@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: kalotermitidae
 last_modified_at: 2026-10-30
 permalink: "/es/species/kalotermes-brouni/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "kalotermes-brouni"
 photo_latin: "Kalotermes brouni"

@@ -1,0 +1,43 @@
+{
+ "book_n": "427",
+ "book_name": "钝颚象白蚁 Nasutitermes obtusimandibulus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "钝颚象白蚁兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.76",
+     "mean": "1.76"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.04",
+     "mean": "1.04"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.26",
+     "mean": "0.26"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.57",
+     "mean": "0.57"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.50",
+     "mean": "1.50"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 694,
+   "unit": "mm"
+  }
+ ]
+}

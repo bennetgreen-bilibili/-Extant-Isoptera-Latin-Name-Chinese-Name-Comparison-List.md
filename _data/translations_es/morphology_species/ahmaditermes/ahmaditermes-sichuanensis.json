@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza de esta especie presenta un tono naranja-amarillento, mientras que la región del probóscide se torna marrón-amarillento; los antenas y el pronoto son mayormente de color ocre, siendo más oscuro en el extremo anterior del pronoto, y el abdomen muestra un color amarillo generalizado. La distribución de los pelos capilares en la cabeza es escasa; en la región post-cefalica solo persisten dos a cuatro pelos largos, mientras que en la zona del probóscide la densidad de pelos es relativa, con numerosos pelos cortos en la punta nasal; también se observan pelos cortos dispersos alrededor del margen del pronoto. El contorno cefálico es piriforme; detrás de las fosas antenales se estrecha ligeramente antes de expandirse nuevamente; el borde posterior de la cabeza presenta una leve concavidad en su centro; la longitud del probóscide excede la mitad de la longitud de la cabeza; vista lateralmente, la parte nasal se curva ligeramente hacia arriba, con una base nasal levemente abultada; el ángulo anterolateral de las mandíbulas carece de espinas. Las antenas constan de trece segmentos; el primer segmento es más largo que el segundo, el tercer segmento es el más largo, el cuarto segmento es más corto que el segundo y el más delgado; la longitud del tercer segmento es más del doble que la del cuarto. El pronoto tiene forma de silla de montar, con un extremo anterior más pequeño y curvado hacia arriba, presentando una leve concavidad en el centro del borde anterior; el abdomen muestra una morfología gruesa y alargada."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 471"
+    }
+  ]
+}

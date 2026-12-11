@@ -1,0 +1,63 @@
+{
+ "book_n": "345",
+ "book_name": "厚头钩白蚁 Anc istrotermes",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "厚头钩白蚁大、小兵蚁量度",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.73–5.24",
+     "mean": null
+    },
+    {
+     "key": "head_length_with_mandibles",
+     "value": "1.61–1.81",
+     "mean": null
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.03–1.13",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.03–1.08",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.74–0.77",
+     "mean": null
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.34–0.38",
+     "mean": null
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.65–0.71",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.48–0.53",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.74–0.79",
+     "mean": null
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 334,
+   "unit": "mm"
+  }
+ ]
+}

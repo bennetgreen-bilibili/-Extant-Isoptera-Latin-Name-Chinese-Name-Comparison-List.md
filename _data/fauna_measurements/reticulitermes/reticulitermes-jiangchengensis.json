@@ -1,0 +1,125 @@
+{
+ "book_n": "177",
+ "book_name": "江城散白蚁 Reticulitermes",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.26–2.42",
+     "mean": "2.36"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.54–0.55",
+     "mean": "0.55"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.26–1.32",
+     "mean": "1.29"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.16–0.19",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "1.13–1.18",
+     "mean": "1.14"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.64",
+     "mean": "0.64"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.35–0.45",
+     "mean": "0.40"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.54–0.56",
+     "mean": "0.55"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.35–0.45",
+     "mean": "0.40"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.97–1.00",
+     "mean": "0.98"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.06–1.21",
+     "mean": "1.15"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.05–1.12",
+     "mean": "1.08"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.55–1.91",
+     "mean": "1.61"
+    }
+   ],
+   "src_file": "401-500.txt",
+   "src_line": 1196,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "成虫量度",
+   "label_en": "Imago measurements",
+   "label_es": "Medidas de imago",
+   "label_zh": "成虫量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "0.07–0.08",
+     "mean": null
+    },
+    {
+     "key": "head_length_labrum_tip",
+     "value": "0.07–0.08",
+     "mean": null
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "0.19–0.23",
+     "mean": null
+    },
+    {
+     "key": "head_width_with_eyes",
+     "value": "0.64–0.66",
+     "mean": "0.65"
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "0.77–0.84",
+     "mean": null
+    },
+    {
+     "key": "ocellus_length",
+     "value": "1.23–1.47",
+     "mean": null
+    }
+   ],
+   "src_file": "401-500.txt",
+   "src_line": 1207,
+   "unit": "mm"
+  }
+ ]
+}

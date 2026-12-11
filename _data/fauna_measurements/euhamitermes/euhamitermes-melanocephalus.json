@@ -1,0 +1,73 @@
+{
+ "book_n": "322",
+ "book_name": "黑头亮白蚁 Euhamitermes melanocephalus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.81–1.86",
+     "mean": "1.83"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.27",
+     "mean": "1.27"
+    },
+    {
+     "key": "head_width_behind_antennae",
+     "value": "1.33–1.35",
+     "mean": "1.34"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.51",
+     "mean": "0.51"
+    },
+    {
+     "key": "head_width",
+     "value": "1.35",
+     "mean": "1.35"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.28–0.31",
+     "mean": "0.30"
+    },
+    {
+     "key": "head_height",
+     "value": "1.15–1.22",
+     "mean": "1.19"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.47–0.48",
+     "mean": "0.47"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.76",
+     "mean": "0.76"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.32–0.33",
+     "mean": "0.33"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.10",
+     "mean": "1.10"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 1394,
+   "unit": "mm"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "book_n": "234",
+ "book_name": "宽唇杆白蚁 Stylotermes latilabrum",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "宽唇杆白蚁兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.89–3.00",
+     "mean": "2.95"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.41–0.44",
+     "mean": "0.42"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.15",
+     "mean": "0.15"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.10",
+     "mean": "1.10"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.41–0.44",
+     "mean": "0.42"
+    },
+    {
+     "key": "head_height",
+     "value": "0.86",
+     "mean": "0.86"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.28",
+     "mean": "0.28"
+    },
+    {
+     "key": "hind_femur_length",
+     "value": "0.82",
+     "mean": "0.82"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.36",
+     "mean": "0.36"
+    },
+    {
+     "key": "hind_femur_width",
+     "value": "0.37",
+     "mean": "0.37"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.26",
+     "mean": "1.26"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.72",
+     "mean": "0.72"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.39",
+     "mean": "1.39"
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 790,
+   "unit": "mm"
+  }
+ ]
+}

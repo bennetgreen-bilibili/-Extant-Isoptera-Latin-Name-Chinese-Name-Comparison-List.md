@@ -1,0 +1,58 @@
+{
+ "book_n": "85",
+ "book_name": "大头乳白蚁 Coptotermes",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "大头乳白蚁兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.68–1.87",
+     "mean": "1.77"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.46–0.54",
+     "mean": "0.50"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.33–1.54",
+     "mean": "1.44"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.50–0.61",
+     "mean": "0.56"
+    },
+    {
+     "key": "head_height",
+     "value": "1.00–1.14",
+     "mean": "1.07"
+    },
+    {
+     "key": "pronotum_max_width",
+     "value": "0.96–1.14",
+     "mean": "1.06"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.04–1.14",
+     "mean": "1.08"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.18–1.32",
+     "mean": "1.26"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 615,
+   "unit": "mm"
+  }
+ ]
+}

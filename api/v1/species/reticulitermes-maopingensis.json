@@ -27,7 +27,42 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes maopingensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十六节。"
+    ],
+    "color": [
+     "头部淡黄，上颚黑褐；"
+    ],
+    "head": [
+     "头壳覆毛适中，轮廓近长方形，头阔指数 0.60-0.64，两侧几平行而后缘微弧。",
+     "上颚粗壮且末端大弯，长约为头壳 0.51-0.57 倍亦即头宽 0.82-0.93 倍。"
+    ],
+    "labrum": [
+     "额峰微隆伴间凹，上唇尖锐似矛，端部半透明区呈锐角或乳头状，具端、亚端及侧端毛，部分侧端毛较长甚或极细。"
+    ],
+    "postmentum": [
+     "后颏宽区居前段约六分之一处，前侧边近梯形并向后扩展，中段微凹，腰区狭长平行，两侧收缩指数 0.29-0.33。"
+    ],
+    "pronotum": [
+     "前胸背板呈扁梯形，宽为长 1.66-1.75 倍，前缘近平直而中具凹刻，两侧急向后收，后缘近平直，中区毛约六根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes maopingensis",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 133 号条目（401-500.txt 第 225 行）"
+  },
+  "status": "ok",
+  "zh": "毛坪散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-maopingensis/",
  "rank": "species",
  "subspecies": [],

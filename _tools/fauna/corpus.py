@@ -45,7 +45,9 @@ def parse_head(text):
     return zh, latin
 
 CASTES = ["兵蚁", "有翅成虫", "工蚁", "若虫", "幼蚁"]
-MARK = re.compile(r"(兵蚁|有翅成虫|工蚁|若虫|幼蚁|分布|寄主|生物学特性|生物学|异名|量度)")
+MARK = re.compile(r"(兵\s*蚁|兵蚊|有翅成\s*虫|工\s*蚁|工蚊|若\s*虫|幼\s*蚁|幼蚁|"
+                  r"分布|寄主|生物学特性|生物学|异名|量度)")
+CANON = {"兵蚊": "兵蚁", "工蚊": "工蚁", "有翅成虫": "有翅成虫"}
 entries = []
 for k, (n, start) in enumerate(heads):
     end = heads[k+1][1] if k+1 < len(heads) else min(start+9000, len(raw))
@@ -58,7 +60,9 @@ for k, (n, start) in enumerate(heads):
     marks = [(m.start(), m.group(1)) for m in MARK.finditer(text)]
     for j, (pos, name) in enumerate(marks):
         stop = marks[j+1][0] if j+1 < len(marks) else len(text)
-        buckets.setdefault(name, []).append(text[pos+len(name):stop])
+        key = CANON.get(re.sub(r"\s+", "", name), re.sub(r"\s+", "", name))
+        key = key.replace("兵蚊", "兵蚁").replace("工蚊", "工蚁")
+        buckets.setdefault(key, []).append(text[pos+len(name):stop])
     def join(key, lim=None):
         v = " ".join(buckets.get(key, []))
         v = re.sub(r"\s+", " ", v).strip()

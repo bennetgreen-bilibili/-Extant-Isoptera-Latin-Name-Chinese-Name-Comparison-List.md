@@ -1,0 +1,20 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The individual has a pale yellowish-brown head densely covered with short, soft hairs; the mandibles are brown at the apex; the thorax and abdomen are white with yellow tints. The head is nearly trapezoidal, with lateral margins slightly sloping backward, a straight anterior margin, and a broadly rounded posterior margin. The labrum is semicircular. The mandibles are hook-shaped, each bearing one large blunt tooth located at approximately the apical 1/3 or slightly anterior to it, plus a minute tooth above the mandibular base. The antennae consist of 14 segments, with segment 3 slightly longer than segment 2. The postmentum is club-shaped; waist width is 0.32 mm. The pronotum is saddle-shaped with a slight central emargination at the posterior margin. In elytraless adults, the head is brownish, and the dorsal surfaces of the thorax and abdomen are pale brownish; both the head and pronotum are densely covered with soft hairs. The head is flattened and circular, with an oval, lowly depressed frontal area preceded by a pale梅花-shaped (plum blossom-shaped) small spot. The compound eyes are relatively round, with a diameter approximately 2.5 times the distance to the lower margin of the head. The ocelli are subcircular, with their diameter nearly equal to the interocellar distance. The labrum is semicircular; the postclypeus is trapezoidal, with length about half its width. The antennae consist of 15 segments, with segment 3 being the shortest; the antennal club is larger than the ocelli. The pronotum is broad, with a relatively flat anterior margin, sides nearly parallel, and a posterior margin that is convex with a slight anterior concavity at the center."
+    },
+    {
+      "label": "Alate",
+      "text": "The adult head is brown, while the dorsal surfaces of the thorax and abdomen are pale brown; the head and pronotum are densely covered with fine hairs. The body shape is flattened and oval; the frontal area is oval and depressed, featuring a pale梅花-shaped (plum blossom-shaped) small spot anteriorly; the compound eyes are relatively round, with a diameter approximately 2.5 times the distance to the lower margin of the head; the ocelli are sub-circular, with their diameter nearly equal to the interocular distance. The labrum is semi-circular; the postclypeus is trapezoidal, with a length approximately half its width. The antennae consist of fifteen segments, with the third segment being the shortest; the spot (macula) is larger than the ocelli. The pronotum is broad, with a relatively straight anterior margin, sides that are nearly parallel, and a posterior margin that is convex with a slight anterior concavity at the center."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 327"
+    }
+  ]
+}

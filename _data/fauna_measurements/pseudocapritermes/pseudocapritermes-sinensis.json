@@ -1,0 +1,140 @@
+{
+ "book_n": "387",
+ "book_name": "中华钩扭白蚊 Pseudocapritermes sinensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "中华钩扭白蚊兵蚁测量度(m m)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.29–2.39",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "1.10–1.15",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.33–1.38",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "2.04–2.15",
+     "mean": null
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.15–1.22",
+     "mean": null
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.36–0.38",
+     "mean": null
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.17–0.18",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.36–0.38",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.74–0.76",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.25–1.28",
+     "mean": null
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 1334,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "中华钩扭白蚊有翅成虫量度(m m)",
+   "label_en": "Alate measurements",
+   "label_es": "Medidas de alado",
+   "label_zh": "有翅成虫量度",
+   "rows": [
+    {
+     "key": "body_length_with_wings",
+     "value": "11.15",
+     "mean": "11.15"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "0.84",
+     "mean": "0.84"
+    },
+    {
+     "key": "head_width_with_eyes",
+     "value": "1.17",
+     "mean": "1.17"
+    },
+    {
+     "key": "head_width",
+     "value": "0.97",
+     "mean": "0.97"
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "0.33",
+     "mean": "0.33"
+    },
+    {
+     "key": "ocellus_long_diameter",
+     "value": "0.20",
+     "mean": "0.20"
+    },
+    {
+     "key": "ocellus_short_diameter",
+     "value": "0.12",
+     "mean": "0.12"
+    },
+    {
+     "key": "ocellus_eye_distance",
+     "value": "0.06",
+     "mean": "0.06"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.54",
+     "mean": "0.54"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.95",
+     "mean": "0.95"
+    },
+    {
+     "key": "forewing_scale_length",
+     "value": "0.56",
+     "mean": "0.56"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.30",
+     "mean": "1.30"
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 1347,
+   "unit": "mm"
+  }
+ ]
+}

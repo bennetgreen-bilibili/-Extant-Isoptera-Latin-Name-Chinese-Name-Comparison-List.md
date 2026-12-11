@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza presenta un tono marrón amarillento; las mandíbulas superiores son de color negro-marrón, mientras que las inferiores son amarillas y blancas con un tinte pardo claro. Las antenas y los pelos de la región frontal muestran un color pardo claro, siendo los segmentos de tonalidad más clara. El tórax y el abdomen tienen una coloración amarillo pálido, mientras que las patas son relativamente más oscuras. La cápsula cefálica está densamente cubierta de pelos; delante de los poros glandulares frontales se observan claramente pelos cortos entrelazados; la placa prosternal anterior posee en sus bordes anterior y posterior más de veinte setas cada uno. El contorno cefálico es rectangular, con un índice de anchura de 0,63 a 0,64; los lados son casi paralelos, el borde posterior es redondeado y la sutura media longitudinal se extiende por más de la mitad de su longitud; vista lateralmente aparece ligeramente aplanada, con el dorso levemente arqueado y el centro recto; el ángulo del frente es aproximadamente de 200°. El labio superior es grueso y ligeramente ancho; el extremo anterior está inclinado hacia la derecha y termina en una profunda concavidad en forma de U, con las puntas anterolaterales extendidas. Las mandíbulas superiores izquierda y derecha tienen longitudes similares pero son asimétricas: la izquierda presenta una torsión leve en forma de S, con el extremo ganchudo y engrosado detrás del gancho; la derecha posee una cabeza curva en forma de espada y un proceso basal. Las antenas tienen catorce segmentos; el segundo segmento es el más corto, el tercero el más largo, y el cuarto ligeramente más largo que el segundo. El mento posterior es de forma bastón, ubicado después del tercio medio del cuerpo; su índice de contracción es de 0,45 a 0,54, y su longitud es aproximadamente 2,2 a 2,6 veces su anchura. La placa prosternal anterior parece una silla de montar, sin depresión en el centro del borde anterior, y con solo una leve hendidura en el borde posterior. El patrón de distancia tibial es 2:2:2, y los tarsos están formados por cuatro segmentos."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 363"
+    }
+  ]
+}

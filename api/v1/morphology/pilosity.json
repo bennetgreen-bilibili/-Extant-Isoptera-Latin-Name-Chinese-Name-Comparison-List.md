@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1071,
+ "count": 1082,
  "dateModified": "2026-11-21",
  "entries": [
   {
@@ -2547,6 +2547,17 @@
     "soldier"
    ],
    "g": "coptotermes",
+   "l": "Coptotermes bannaensis",
+   "s": "coptotermes-bannaensis",
+   "t": "前胸背板周缘稀疏长毛，腹部被毛密呈行排且后缘较长。",
+   "z": "版纳乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
    "l": "Coptotermes beckeri",
    "s": "coptotermes-beckeri",
    "t": "腹密生毛，后缘有一列毛。",
@@ -2676,6 +2687,17 @@
    "s": "coptotermes-gaurii",
    "t": "头具少数直立毛，窗孔两侧各 2 根小刚毛；两侧基部近平行，后向短而透明的端部收敛，端部附近有 2 根长刚毛。腹部密被毛；头密被毛，腹背板具密而不规则的毛。",
    "z": "高瑞乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes gestroi",
+   "s": "coptotermes-gestroi",
+   "t": "头部有散生刚毛，囟孔两侧各具一根明显刚毛，触角窝至囟孔间无毛，唇端有 2 枚毛，后颏前缘有 1 对毛、其后再 1 对，前胸背板有一些毛。",
+   "z": "格斯特乳白蚁"
   },
   {
    "b": "species",
@@ -4710,6 +4732,17 @@
     "soldier"
    ],
    "g": "glyptotermes",
+   "l": "Glyptotermes yingdeensis",
+   "s": "glyptotermes-yingdeensis",
+   "t": "上唇半圆且宽大于长，顶端弯曲并带刚毛，左侧内缘三齿，右侧二齿。",
+   "z": "英德树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
    "l": "Glyptotermes zhaoi",
    "s": "glyptotermes-zhaoi",
    "t": "前胸背板、足及腹部背板淡黄，全身被毛稀疏。",
@@ -5021,6 +5054,18 @@
    "s": "hospitalitermes-jepsoni",
    "t": "头与体背面稀疏被微毛，腹面密被毛。",
    "z": "杰普森须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes jinghongensis",
+   "s": "hospitalitermes-jinghongensis",
+   "t": "头顶后区具 2 毛，象鼻端部具 4 毛，腹部被毛密。头胸腹背板生有稀疏毛发，上唇具三对长毛及三对短毛，腹部腹板被毛浓密。",
+   "z": "景洪须白蚁"
   },
   {
    "b": "species",
@@ -6836,6 +6881,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "mirocapritermes",
+   "l": "Mirocapritermes hsuchiafui",
+   "s": "mirocapritermes-hsuchiafui",
+   "t": "体表密被细毛，头额突边缘具较多刚毛并混杂粗毛。",
+   "z": "云南瘤白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -7683,6 +7739,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes medoensis",
+   "s": "nasutitermes-medoensis",
+   "t": "头背面几近裸露，偶见二至四枚刚毛，部分具分枝；",
+   "z": "墨脱象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker",
     "alate"
@@ -8514,6 +8581,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes longiceps",
+   "s": "neotermes-longiceps",
+   "t": "胸腹及足部均为灰黄色，体表覆有稀疏刚毛。",
+   "z": "长头新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "neotermes",
@@ -8863,6 +8941,17 @@
    "s": "odontotermes-formosanus",
    "t": "头部毛被稀疏，胸、腹部的毛较密。",
    "z": "黑翅土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes foveafrons",
+   "s": "odontotermes-foveafrons",
+   "t": "头部毛被较密并杂细短毛：唇基具1对长毛紧靠前缘，表面散生短毛；腹部被毛较密。",
+   "z": "凹额土白蚁"
   },
   {
    "b": "species",
@@ -10356,6 +10445,17 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes aurantius",
+   "s": "reticulitermes-aurantius",
+   "t": "头壳被毛稀疏且形长方形，阔指数介于 0.55 至 0.58 间，两侧平行后缘宽圆。",
+   "z": "橙黄散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes castanus",
    "s": "reticulitermes-castanus",
    "t": "前胸背板宽约及长的一点六倍，前缘中央凹入较后缘深，两侧缘缓缓向后斜，中区长刚毛约五十根。",
@@ -10483,6 +10583,17 @@
    "s": "reticulitermes-planifrons",
    "t": "头部橘黄，胸部与腹部淡黄，体表毛被稀疏。",
    "z": "平额散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes qingdaoensis",
+   "s": "reticulitermes-qingdaoensis",
+   "t": "头壳疏覆细毛，轮廓修长且两侧近平行或微后展，后缘与侧角衔接处成宽阔圆弧。",
+   "z": "青岛散白蚁"
   },
   {
    "b": "species",
@@ -11098,6 +11209,17 @@
    "s": "sinocapritermes-magnus",
    "t": "头壳被毛适中，额面较丰，额腺孔前有两对交叉的短刚毛；前胸背板前后缘各有二十余根刚毛。",
    "z": "大华扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "sinocapritermes",
+   "l": "Sinocapritermes planifrons",
+   "s": "sinocapritermes-planifrons",
+   "t": "前胸背板前后缘各具二十余根刚毛。",
+   "z": "平额华扭白蚁"
   },
   {
    "b": "species",

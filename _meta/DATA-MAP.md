@@ -3,7 +3,7 @@
 > 从 `SITE-INDEX.md` 拆出：只在**改数据内容**或**判断某个数据文件能不能手改**时读这一页。
 > 定位页面、改标题、看连带关系的入口仍是 `SITE-INDEX.md`；生成链与校验在 `_meta/PIPELINE.md`。
 
-`_data/` 是站点数据的唯一来源层：26 个顶层文件 + 14 个分片目录。14 个大 JSON 已按「一阶元一档」
+`_data/` 是站点数据的唯一来源层：27 个顶层文件 + 14 个分片目录。14 个大 JSON 已按「一阶元一档」
 拆成 `_data/<数据集>/` 分片目录（聚合文件已删除）；布局、读取方式与「改数据改哪个文件」的定位方法
 见 §5 与 `_tools/data_shards.md`。
 
@@ -32,6 +32,7 @@
 | `name_issue_reviews.json` | 命名差异的人工裁定 / 复核标记 | 看板的「已复核」状态 |
 | `fulltext_hosts.json` | OA 全文抓取的主机放行清单 | `fetch_fulltext.py` |
 | `ai_chat.yml` | AI 问答（访客自带 API Key）总开关 `enabled` | 全站右下角气泡、`/search/` 入口块与 `assets/ai-byok.js` |
+| `name_aliases.json` | 中文俗名 → 接受种 slug（种子表；全量由 `_tools/build_name_aliases.py` 从 Wikidata 生成；含歧义备注） | AI 问答俗名解析、`api/v1/name_aliases.json` |
 | `place_names_es.yml` | 分布文本的英文地名 → 西班牙语对照（手工维护，逐段精确匹配） | `build_distribution_es.py`；es 物种页与 API `distribution.es` |
 | `occurrence_exclusions.json` | 经核验不成立的 GBIF 出现记录（occ key + 证据 + 剔除理由，手工维护；含种级 `slug` 与属级 `genus_id` 两类） | `build_occurrence_geojson.py` 聚合时跳过；`_tools/apply_geo_exclusions.py` 用同一张表对已提交的四层地图做减法 |
 | `analytics.yml` | GoatCounter 统计配置（`count_url` 置空即停用） | 全站页脚 |

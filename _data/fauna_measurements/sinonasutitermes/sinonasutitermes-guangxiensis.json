@@ -1,0 +1,100 @@
+{
+ "book_n": "443",
+ "book_name": "广西华象白蚊 Sinonasutitermes guangxiensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "广西华象白蚁兵蚁量度(mm)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "2.42",
+     "mean": "2.42"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.90",
+     "mean": "0.90"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.56",
+     "mean": "1.56"
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "1.02",
+     "mean": "1.02"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.31",
+     "mean": "0.31"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.76",
+     "mean": "0.76"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.94",
+     "mean": "1.94"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1025,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "广西华象白蚁兵蚁量度(mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "1.80–2.08",
+     "mean": "1.96"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.76–0.90",
+     "mean": "0.83"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.00–1.18",
+     "mean": "1.12"
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.69–0.80",
+     "mean": "0.75"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.18–0.21",
+     "mean": "0.20"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.48–0.55",
+     "mean": "0.52"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.28–1.59",
+     "mean": "1.45"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1025,
+   "unit": "mm"
+  }
+ ]
+}

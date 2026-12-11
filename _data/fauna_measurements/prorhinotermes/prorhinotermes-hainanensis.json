@@ -1,0 +1,93 @@
+{
+ "book_n": "66",
+ "book_name": "海南原鼻白蚁 Prorhinotermes hainanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.37–2.63",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.26–1.52",
+     "mean": null
+    },
+    {
+     "key": "head_width_mandible_base",
+     "value": "0.79–0.93",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "0.81–0.96",
+     "mean": null
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.24–0.30",
+     "mean": null
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.26–0.31",
+     "mean": null
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.95–1.20",
+     "mean": null
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.37–0.46",
+     "mean": null
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.24–0.26",
+     "mean": null
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.50–0.68",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.54–0.74",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.06–1.30",
+     "mean": null
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "0.96–1.15",
+     "mean": null
+    },
+    {
+     "key": "metanotum_width",
+     "value": "0.90–1.11",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.16–1.38",
+     "mean": null
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 52,
+   "unit": "mm"
+  }
+ ]
+}

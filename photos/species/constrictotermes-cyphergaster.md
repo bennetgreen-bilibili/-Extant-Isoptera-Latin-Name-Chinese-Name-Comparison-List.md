@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: termitidae
 last_modified_at: 2026-10-30
 permalink: "/species/constrictotermes-cyphergaster/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "constrictotermes-cyphergaster"
 photo_latin: "Constrictotermes cyphergaster"

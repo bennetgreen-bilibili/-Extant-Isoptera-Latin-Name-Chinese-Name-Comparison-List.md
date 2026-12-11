@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: termitidae
 last_modified_at: 2026-10-30
 permalink: "/en/species/velocitermes-heteropterus/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "velocitermes-heteropterus"
 photo_latin: "Velocitermes heteropterus"

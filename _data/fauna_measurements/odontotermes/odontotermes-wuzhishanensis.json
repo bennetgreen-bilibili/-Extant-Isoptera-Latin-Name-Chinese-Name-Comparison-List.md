@@ -1,0 +1,48 @@
+{
+ "book_n": "278",
+ "book_name": "五指山土白蚊 Odontotermes wuzhishanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "五指山土白蚁兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.75–1.87",
+     "mean": "1.82"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.13–1.20",
+     "mean": "1.15"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.47–1.58",
+     "mean": "1.54"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.10–1.17",
+     "mean": "1.14"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.60–0.65",
+     "mean": "0.63"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.13–1.19",
+     "mean": "1.15"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 192,
+   "unit": "mm"
+  }
+ ]
+}

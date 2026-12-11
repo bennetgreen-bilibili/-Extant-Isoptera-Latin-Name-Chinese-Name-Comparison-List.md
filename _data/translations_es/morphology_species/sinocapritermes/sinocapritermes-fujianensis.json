@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "El escapo cefálico del soldado de *Reticulitermes fujianensis* es de color amarillo pálido, mientras que las mandíbulas son de color pardopúrpura; el labro presenta un tono amarillento blanquecino, y la antena junto con el tórax, el abdomen y las patas también son de color amarillo pálido. La cabeza está densamente cubierta de pelos, siendo especialmente abundantes en la superficie frontal; delante de los orificios glandulares frontales se encuentra un par de pelos cortos cruzados; los pelos del lóbulo dorsal del labro son relativamente largos y abundantes, y el margen del escuto prosternal también presenta pelos notables y alargados."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 358"
+    }
+  ]
+}

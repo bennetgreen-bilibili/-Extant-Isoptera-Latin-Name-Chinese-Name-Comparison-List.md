@@ -1,0 +1,120 @@
+{
+ "book_n": "23",
+ "book_name": "黑树白蚁 Glyptotermesfuscus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "黑树白蚊兵蚁的量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "7.00–7.50",
+     "mean": "7.25"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.20",
+     "mean": "0.20"
+    },
+    {
+     "key": "head_length_with_mandibles",
+     "value": "2.61–2.88",
+     "mean": "2.75"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.52",
+     "mean": "0.52"
+    },
+    {
+     "key": "head_length_without_mandibles",
+     "value": "1.90–2.05",
+     "mean": "1.97"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.13",
+     "mean": "1.13"
+    },
+    {
+     "key": "head_width",
+     "value": "1.11–1.16",
+     "mean": "1.14"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.68",
+     "mean": "0.68"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.47–0.50",
+     "mean": "0.48"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 424,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "黑树白蚁有翅成虫的量度",
+   "label_en": "Alate measurements",
+   "label_es": "Medidas de alado",
+   "label_zh": "有翅成虫量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "7.50–8.00",
+     "mean": "7.77"
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "0.24–0.25",
+     "mean": "0.25"
+    },
+    {
+     "key": "body_length_without_wings",
+     "value": "4.88–5.44",
+     "mean": "5.10"
+    },
+    {
+     "key": "ocellus_length",
+     "value": "0.09–0.10",
+     "mean": "0.09"
+    },
+    {
+     "key": "wing_length",
+     "value": "5.80–6.20",
+     "mean": "6.00"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.54",
+     "mean": "0.54"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.00–1.02",
+     "mean": "1.01"
+    },
+    {
+     "key": "head_width",
+     "value": "1.00–1.02",
+     "mean": "1.01"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.70–0.77",
+     "mean": "0.73"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 434,
+   "unit": "mm"
+  }
+ ]
+}

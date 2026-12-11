@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: stolotermitidae
 last_modified_at: 2026-10-30
 permalink: "/species/stolotermes-victoriensis/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "stolotermes-victoriensis"
 photo_latin: "Stolotermes victoriensis"

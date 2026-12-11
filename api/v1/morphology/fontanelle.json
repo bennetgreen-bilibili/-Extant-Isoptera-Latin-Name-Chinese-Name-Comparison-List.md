@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 863,
+ "count": 874,
  "dateModified": "2026-11-21",
  "entries": [
   {
@@ -1743,6 +1743,17 @@
     "soldier"
    ],
    "g": "coptotermes",
+   "l": "Coptotermes bannaensis",
+   "s": "coptotermes-bannaensis",
+   "t": "囟孔近椭圆，高短于宽，侧面观近垂直，其内仅一对毛；触角窝与囟间无毛，上唇端具毛缺亚端毛，偶见微短毛而无中区毛。",
+   "z": "版纳乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
    "l": "Coptotermes boetonensis",
    "s": "coptotermes-boetonensis",
    "t": "囟开口小（0.13 mm），具几丁质环、不凸出；",
@@ -1836,6 +1847,17 @@
    "s": "coptotermes-frenchi",
    "t": "头长卵形、前部明显收窄，囟相当大、具明显的几丁质边缘；囟白、缝状，几位于中部；",
    "z": "弗伦奇乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes gestroi",
+   "s": "coptotermes-gestroi",
+   "t": "头部有散生刚毛，囟孔两侧各具一根明显刚毛，触角窝至囟孔间无毛，唇端有 2 枚毛，后颏前缘有 1 对毛、其后再 1 对，前胸背板有一些毛。囟孔宽卵形、近圆形，背观能见孔口；",
+   "z": "格斯特乳白蚁"
   },
   {
    "b": "species",
@@ -2803,6 +2825,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes yui",
+   "s": "euhamitermes-yui",
+   "t": "头扁圆形，囟卵形低凹，前有淡色梅花状小斑。其形扁圆，囟部卵形且低凹，前方具淡色梅花状小斑；",
+   "z": "尤氏亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "euhamitermes",
@@ -3358,6 +3392,17 @@
   {
    "b": "species",
    "c": [
+    "worker"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes jinghongensis",
+   "s": "hospitalitermes-jinghongensis",
+   "t": "后唇基隆起，前缘平直，后缘宽阔呈圆弧状且长约宽半，中央纵沟清晰，Y 缝明显，囟孔小，额区凹陷深而凹面广。",
+   "z": "景洪须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -3377,6 +3422,17 @@
    "s": "hospitalitermes-madrasi",
    "t": "囟板长形、带白色。",
    "z": "马德拉斯须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes majusculus",
+   "s": "hospitalitermes-majusculus",
+   "t": "后唇基显著隆起，后缘向后弓出，中央纵沟明显，头顶具 Y 缝，囟小、近圆形，位于 Y 缝前缘，额区下凹；",
+   "z": "大须白蚁"
   },
   {
    "b": "species",
@@ -5077,6 +5133,17 @@
    "s": "nasutitermes-brunneus",
    "t": "囟板稍长，半透明。囟板狭长，半透明。",
    "z": "棕色象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes bulbus",
+   "s": "nasutitermes-bulbus",
+   "t": "颜面漆黑并生细毛，囟管显著并向头顶延伸。",
+   "z": "胖头象白蚁"
   },
   {
    "b": "species",
@@ -6911,6 +6978,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes hepuensis",
+   "s": "pericapritermes-hepuensis",
+   "t": "囟微呈点状，位于前端三分之一并略前倾，其前至唇基间存浅洼。",
+   "z": "合浦近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -7458,6 +7536,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes jiangchengensis",
+   "s": "pseudocapritermes-jiangchengensis",
+   "t": "囟孔状，后缘骨化呈棕褐，孔前至唇基有浅槽。",
+   "z": "江城伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "pseudocapritermes",
@@ -7565,6 +7654,17 @@
    "s": "reticulitermes-assamensis",
    "t": "头壳圆形而略带方形，囟作点状。",
    "z": "突额散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes aurantius",
+   "s": "reticulitermes-aurantius",
+   "t": "侧面观额峰隆起，背面视呈单峰状，峰顶近宽平，峰后坡中央具浅沟连囟孔。",
+   "z": "橙黄散白蚁"
   },
   {
    "b": "species",
@@ -8776,6 +8876,17 @@
     "soldier"
    ],
    "g": "stylotermes",
+   "l": "Stylotermes hanyuanicus",
+   "s": "stylotermes-hanyuanicus",
+   "t": "头壳呈长方形且囟部微隆，上唇近方形，上颚末端弯曲显著，下颚内颚下缘具九根毛。",
+   "z": "汉源杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
    "l": "Stylotermes inclinatus",
    "s": "stylotermes-inclinatus",
    "t": "囟小，呈孔状且平坦，距额缘零点六二毫米。",
@@ -8979,6 +9090,18 @@
    "s": "stylotermes-wuyinicus",
    "t": "囟稍有突起。囟色淡而下凹，其前方有数条川字形纵纹。",
    "z": "武夷杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes xichangensis",
+   "s": "stylotermes-xichangensis",
+   "t": "后唇基大且隆起，囟明显。额腺孔多不清晰，后唇基较大隆起但低于额，前缘平直，囟部明显。",
+   "z": "西昌杆白蚁"
   },
   {
    "b": "genus",

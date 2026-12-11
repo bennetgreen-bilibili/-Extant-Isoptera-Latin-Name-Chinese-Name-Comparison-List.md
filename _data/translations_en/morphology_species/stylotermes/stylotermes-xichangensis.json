@@ -1,0 +1,20 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The genus *Neotermes* has a rectangular and quite thick head capsule with indistinct frontal pores. The posterior margin of the postclypeus is convex; the labrum is large with a rounded or straight apical margin; mandibles are long sickle-shaped or saber-shaped, with the outer margin of the mandibular base often concave and the inner margin serrate. Antennae have 12–13 segments. The pronotum is saddle-shaped and much narrower than the head; abdominal spines are poorly developed. The left upper mandible bears only 1–2 marginal teeth. Forewing scales are slightly larger than hindwing scales, with both wing scales separated; radial veins are reduced or absent. The postclypeus is large and convex, with a distinct frontal fontanelle. Cerci have 1–2 segments, and tarsi have 3–4 segments. The head capsule is ovoid with parallel sides; compound eyes are small and protruding, ocelli located slightly distant from the compound eyes; frontal gland pores are mostly indistinct. The pronotum is very small and much narrower than the head; the posterior part of the mesoscutum is wider than the postscutellum. The wing membrane ranges from pale brown to dark brown, densely covered with short hairs, radial veins absent or reduced, median vein near the cubital vein. Males possess abdominal spines, and tibial spurs are arranged 3:2:2."
+    },
+    {
+      "label": "Alate",
+      "text": "The head capsule is ovoid with parallel sides laterally; compound eyes are small and prominent, while ocelli are minute and widely spaced from the compound eyes; frontal gland pores are mostly indistinct; the postclypeus is large and convex but lower than the clypeus, with a straight anterior margin; the fontanelle is distinct. The left mandible bears only one or two marginal teeth; antennae consist of thirteen to fourteen segments; the pronotum is narrower than the head; the posterior portion of the mesoscutum is wider than that of the metanotum; cerci are one- or two-segmented; tarsi have three or four segments. Fore and hind wing scales are separated, with the former slightly larger than the latter; the hyaline membrane ranges from pale brown to dark brown and is densely covered with short hairs; radial veins are reduced or absent; the median vein approaches the cubital vein. The male alate possesses abdominal spines, and the ratio of tibial spurs on the legs is three to two to two."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 251"
+    }
+  ]
+}

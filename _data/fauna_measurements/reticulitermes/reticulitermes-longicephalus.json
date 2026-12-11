@@ -1,0 +1,58 @@
+{
+ "book_n": "207",
+ "book_name": "长头散白蚁 Reticulitermes",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.07",
+     "mean": "2.07"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.06",
+     "mean": "0.06"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.89–0.93",
+     "mean": "0.91"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.37–0.41",
+     "mean": "0.39"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.96",
+     "mean": "0.96"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.68–0.72",
+     "mean": "0.70"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.37",
+     "mean": "0.37"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.75",
+     "mean": "0.75"
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 187,
+   "unit": "mm"
+  }
+ ]
+}

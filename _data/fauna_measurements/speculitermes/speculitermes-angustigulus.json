@@ -1,0 +1,73 @@
+{
+ "book_n": "331",
+ "book_name": "狭颏稀白蚁 Speculitermes angustigulus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "狭频稀白蚊兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_mandibles",
+     "value": "2.50–2.625",
+     "mean": null
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.40",
+     "mean": "0.40"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.70",
+     "mean": "1.70"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.175–1.25",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.20–1.225",
+     "mean": null
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.175–0.20",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "0.975–1.00",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.07",
+     "mean": "1.07"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.625",
+     "mean": "0.625"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.325",
+     "mean": "0.325"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.05",
+     "mean": "1.05"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 1630,
+   "unit": "mm"
+  }
+ ]
+}

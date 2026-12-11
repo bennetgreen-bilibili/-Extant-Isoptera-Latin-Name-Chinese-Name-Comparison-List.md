@@ -27,7 +27,73 @@
  },
  "isTypeSpecies": false,
  "latin": "Stylotermes xichangensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "左上颚仅有一二枚缘齿，触角十三四节，前胸背板狭小甚于头部，中胸背板后部宽于后胸，尾须一二节，跗节三四节。"
+    ],
+    "color": [
+     "前后翅鳞片分离且前者略大于后者，翅膜淡褐至深褐色密被短毛，径脉退化或缺失，中脉近肘脉。"
+    ],
+    "eyes": [
+     "头壳呈卵圆形且两侧平行，复眼较小而凸出，单眼微小并与复眼间距较远；"
+    ],
+    "fontanelle": [
+     "额腺孔多不清晰，后唇基较大隆起但低于额，前缘平直，囟部明显。"
+    ],
+    "head": [
+     "左上颚仅有一二枚缘齿，触角十三四节，前胸背板狭小甚于头部，中胸背板后部宽于后胸，尾须一二节，跗节三四节。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 12—13 节。"
+    ],
+    "color": [
+     "翅膜淡褐至深褐色，密被短毛，径脉缺或退化，中脉近肘脉。"
+    ],
+    "eyes": [
+     "复眼小凸出，单眼小距复眼稍远；"
+    ],
+    "fontanelle": [
+     "后唇基大且隆起，囟明显。"
+    ],
+    "head": [
+     "锯白蚁属头壳长方形且颇厚，额孔不清。",
+     "头壳卵圆形，两侧平行；"
+    ],
+    "labrum": [
+     "后唇基后缘凸起，上唇大且端部圆或平直；"
+    ],
+    "legs": [
+     "尾须 1—2 节，跗节 3—4 节。"
+    ],
+    "mandibles": [
+     "上颚呈长镰刀状或军刀状，颚基外缘多凹陷，内缘具锯齿。",
+     "左上颚仅具 1—2 枚缘齿。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，甚狭于头；",
+     "前胸背板小甚狭于头，中胸背板后部宽于后胸背板。"
+    ],
+    "wings": [
+     "前翅鳞稍大于后翅鳞，两翅鳞分开，径脉退化或缺。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "stylotermes",
+  "latin": "Stylotermes xichangensis",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 251 号条目（501-600.txt 第 1134 行）"
+  },
+  "status": "ok",
+  "zh": "西昌杆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/stylotermes-xichangensis/",
  "rank": "species",
  "subspecies": [],

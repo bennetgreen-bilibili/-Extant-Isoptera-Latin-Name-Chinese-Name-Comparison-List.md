@@ -1,0 +1,83 @@
+{
+ "book_n": "37",
+ "book_name": "直颚树白蚁 Glyptotermes orthognathus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "直颚树白蚁兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.26",
+     "mean": "2.26"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.09",
+     "mean": "1.09"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.98",
+     "mean": "0.98"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.37",
+     "mean": "0.37"
+    },
+    {
+     "key": "head_height",
+     "value": "0.95",
+     "mean": "0.95"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.17",
+     "mean": "0.17"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.20",
+     "mean": "0.20"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.45",
+     "mean": "0.45"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.28",
+     "mean": "0.28"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.88",
+     "mean": "0.88"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.82",
+     "mean": "0.82"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.59",
+     "mean": "0.59"
+    },
+    {
+     "key": "right_mandible_length",
+     "value": "0.75",
+     "mean": "0.75"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 771,
+   "unit": "mm"
+  }
+ ]
+}

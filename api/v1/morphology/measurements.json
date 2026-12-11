@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1468,
+ "count": 1474,
  "dateModified": "2026-11-21",
  "entries": [
   {
@@ -3070,6 +3070,18 @@
     "alate"
    ],
    "g": "coptotermes",
+   "l": "Coptotermes gestroi",
+   "s": "coptotermes-gestroi",
+   "t": "头长卵圆形，长大于宽，中部最宽；连翅体长约 13—14 mm，头最大宽约 1.4 mm，均略小于台湾乳白蚁（连翅 14—15 mm、头最大宽 1.5 mm）。",
+   "z": "格斯特乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "coptotermes",
    "l": "Coptotermes grandiceps",
    "s": "coptotermes-grandiceps",
    "t": "量度（mm，C. obiratus 正模；括号内为 9 群体 27 头）：头长至额腺（HLF）1.53 [1.52]（1.21—1.44）；头宽（HW）1.38 [1.31]（1.17—1.33）；量度（mm，同一群体 6 头）：体长（TBL）6.08—7.55；头长至唇基（HLC）1.19—1.27；头宽含眼（HWE）1.33—1.41；前翅长（FWL）9.97—10.61；",
@@ -5095,6 +5107,17 @@
     "soldier"
    ],
    "g": "euhamitermes",
+   "l": "Euhamitermes yui",
+   "s": "euhamitermes-yui",
+   "t": "后颏棍棒状，腰宽 0.32mm。",
+   "z": "尤氏亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "euhamitermes",
    "l": "Euhamitermes yunnanensis",
    "s": "euhamitermes-yunnanensis",
    "t": "后颏棍棒状，腰狭零点二五至零点二八毫米；",
@@ -6971,6 +6994,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes jinghongensis",
+   "s": "hospitalitermes-jinghongensis",
+   "t": "象鼻细长约为头长之半，端部上翘。",
+   "z": "景洪须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -7003,6 +7037,17 @@
    "s": "hospitalitermes-madrasi",
    "t": "体长 5.00-5.30 mm。头壳梨形，触角后方强烈缢缩：含喙头长 1.75-1.85 mm，不含喙 1.20-1.30 mm，最大宽 1.20-1.35 mm，缢缩处宽 0.80-0.90 mm，头缢缩指数（缢缩处宽与最大宽之比）0.66-0.72；后方强烈突出，后突长 0.40-0.60 mm，头突出指数（后突长与头长之比）0.30-0.45；",
    "z": "马德拉斯须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes majusculus",
+   "s": "hospitalitermes-majusculus",
+   "t": "头长至上唇端 1.27—1.39 mm，头宽 1.13—1.20 mm，前胸背板宽 0.72—0.74 mm。",
+   "z": "大须白蚁"
   },
   {
    "b": "species",
@@ -12285,6 +12330,17 @@
     "soldier"
    ],
    "g": "neotermes",
+   "l": "Neotermes sinensis",
+   "s": "neotermes-sinensis",
+   "t": "头长近矩形，侧缘平直，前额前端倾斜具纵沟伸至中线。",
+   "z": "中华新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
    "l": "Neotermes venkateshwara",
    "s": "neotermes-venkateshwara",
    "t": "体全长 9.2—9.8 mm。头宽约为头长（至上颚基部）的 2/3（头长 3.15—3.30、头宽 2.08—2.20 mm）；眼椭圆形，半透明，长 0.20—0.28 mm，位于距触角约其自身长度处。上颚短，外缘近基部有显著隆起，端部狭而明显内弯（长 1.75—1.80 mm；正中长 2.26—2.40、最大宽 0.78—0.84、腰宽 0.28—0.30 mm。",
@@ -13658,6 +13714,17 @@
    "s": "pericapritermes-gloveri",
    "t": "量度（mm，5只平均）：头连上颚长3.73—3.94（3.86）；头宽1.25—1.28（1.26）；",
    "z": "格洛弗近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes hepuensis",
+   "s": "pericapritermes-hepuensis",
+   "t": "纵缝清晰，由后向前达头长三分之二处；",
+   "z": "合浦近扭白蚁"
   },
   {
    "b": "species",

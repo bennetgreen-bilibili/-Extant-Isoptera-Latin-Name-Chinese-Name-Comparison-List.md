@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza es de color amarillo pardo pálido, mientras que las mandíbulas son de color marrón rojizo. El pronoto aparece naranja-amarillo y el abdomen amarillo. La cápsula cefálica es rectangular con un índice de ancho de aproximadamente 0,68, ligeramente expandida en el medio de los lados y redondeada posteriormente. Una prominente cresta frontal se eleva sobre la cabeza. El labro tiene forma de lanza obtusa con una punta redondeada transparente que porta pelos apicales pero carece de puntas laterales. Las mandíbulas son finas y rectas en el ápice, midiendo aproximadamente 0,60 veces la longitud cefálica y 0,89 veces el ancho cefálico. Las antenas constan de catorce a quince segmentos. El submentón es corto y ancho con un índice de reducción de cintura alrededor de 0,41. El pronoto es notablemente más estrecho que la cabeza con márgenes anterior y posterior rectos; el margen anterior presenta una incisión profunda y ancha mientras que el margen posterior es más superficial."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 165"
+    }
+  ]
+}

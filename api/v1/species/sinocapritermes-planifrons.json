@@ -31,7 +31,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Sinocapritermes planifrons",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十四节，第二节最短、第三节最长，第四节略长于第二节。"
+    ],
+    "color": [
+     "头部呈褐黄色泽，上颚黑褐而下颚黄白泛淡褐，触角与额区毛发皆显淡褐，各节色泽较浅。",
+     "胸腹部色调淡黄，足部相对深暗。"
+    ],
+    "head": [
+     "头壳覆毛密集，额腺孔前交错短毛显著；",
+     "头部轮廓长方，宽阔度指数 0.63 至 0.64，两侧近平行，后缘圆润且正中纵缝延伸逾半长；"
+    ],
+    "labrum": [
+     "上唇厚实略宽，前端右倾末端呈 U 形深凹，前侧尖端前伸。"
+    ],
+    "legs": [
+     "足部胫距式为 2:2:2，跗节由四节构成。"
+    ],
+    "mandibles": [
+     "左右上颚长度相近但不对称：左侧微呈 S 形扭转，端部钩状且钩后膨大；"
+    ],
+    "pilosity": [
+     "前胸背板前后缘各具二十余根刚毛。"
+    ],
+    "postmentum": [
+     "后颏棍棒状，腰位中段之后，收缩指数 0.45 至 0.54，长度约为宽度 2.2 至 2.6 倍。"
+    ],
+    "pronotum": [
+     "前胸背板前后缘各具二十余根刚毛。",
+     "前胸背板似马鞍，前缘中央无凹陷，后缘仅微下陷。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "sinocapritermes",
+  "latin": "Sinocapritermes planifrons",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 363 号条目（701-800.txt 第 762 行）"
+  },
+  "status": "ok",
+  "zh": "平额华扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/sinocapritermes-planifrons/",
  "rank": "species",
  "subspecies": [],

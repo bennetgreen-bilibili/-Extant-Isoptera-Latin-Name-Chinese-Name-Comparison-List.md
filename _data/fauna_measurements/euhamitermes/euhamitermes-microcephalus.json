@@ -1,0 +1,125 @@
+{
+ "book_n": "324",
+ "book_name": "小头亮白蚁 Euhamitermes microcephalus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.38",
+     "mean": "1.38"
+    },
+    {
+     "key": "head_width_behind_antennae",
+     "value": "1.10",
+     "mean": "1.10"
+    },
+    {
+     "key": "head_width",
+     "value": "1.12",
+     "mean": "1.12"
+    },
+    {
+     "key": "head_height",
+     "value": "0.94",
+     "mean": "0.94"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.79",
+     "mean": "0.79"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.89",
+     "mean": "0.89"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.41",
+     "mean": "0.41"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.33",
+     "mean": "0.33"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.41",
+     "mean": "0.41"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.64",
+     "mean": "0.64"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.84",
+     "mean": "0.84"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 1431,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "成虫量度",
+   "label_en": "Imago measurements",
+   "label_es": "Medidas de imago",
+   "label_zh": "成虫量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "0.82–0.87",
+     "mean": null
+    },
+    {
+     "key": "ocellus_long_diameter",
+     "value": "0.18",
+     "mean": "0.18"
+    },
+    {
+     "key": "ocellus_short_diameter",
+     "value": "0.13–0.15",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "1.07–1.12",
+     "mean": null
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "1.04",
+     "mean": "1.04"
+    },
+    {
+     "key": "eye_short_diameter",
+     "value": "0.31",
+     "mean": "0.31"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.04–1.10",
+     "mean": null
+    },
+    {
+     "key": "eye_head_lower_margin",
+     "value": "0.05–0.07",
+     "mean": null
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 1445,
+   "unit": "mm"
+  }
+ ]
+}

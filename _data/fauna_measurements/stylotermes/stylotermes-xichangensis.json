@@ -1,0 +1,93 @@
+{
+ "book_n": "251",
+ "book_name": "西昌杆白蚁 Stylotermes xichangensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "西昌杆白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "6.15–6.72",
+     "mean": "6.44"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.72–1.86",
+     "mean": "1.74"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "3.86–4.15",
+     "mean": null
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.57–0.72",
+     "mean": null
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.21–0.29",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "1.54–1.72",
+     "mean": "1.59"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.86–0.93",
+     "mean": "0.87"
+    },
+    {
+     "key": "head_height",
+     "value": "1.29",
+     "mean": "1.29"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.43–1.55",
+     "mean": "1.49"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.53–1.72",
+     "mean": "1.61"
+    },
+    {
+     "key": "hind_femur_length",
+     "value": "1.14–1.29",
+     "mean": "1.17"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.39–0.43",
+     "mean": "0.41"
+    },
+    {
+     "key": "hind_femur_width",
+     "value": "0.53–0.57",
+     "mean": "0.55"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.43",
+     "mean": "0.43"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.14",
+     "mean": "1.14"
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 1140,
+   "unit": "mm"
+  }
+ ]
+}

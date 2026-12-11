@@ -1,0 +1,60 @@
+{
+ "book_n": "476",
+ "book_name": "祥云钝颚白蚁 Ahmaditermes xiangyunensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "祥云钝频白蚁兵蚊量度(mm)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_width",
+     "value": "0.95–1.05",
+     "mean": "0.99"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.51–0.56",
+     "mean": "0.55"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.03–1.14",
+     "mean": "1.08"
+    }
+   ],
+   "src_file": "901-989.txt",
+   "src_line": 262,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "祥云钝频白蚁兵蚊量度(mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_width",
+     "value": "0.86–0.95",
+     "mean": "0.90"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.45–0.51",
+     "mean": "0.48"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.00–1.08",
+     "mean": "1.03"
+    }
+   ],
+   "src_file": "901-989.txt",
+   "src_line": 262,
+   "unit": "mm"
+  }
+ ]
+}

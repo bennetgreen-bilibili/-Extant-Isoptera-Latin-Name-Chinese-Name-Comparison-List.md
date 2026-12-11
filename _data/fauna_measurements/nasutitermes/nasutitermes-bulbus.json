@@ -1,0 +1,58 @@
+{
+ "book_n": "406",
+ "book_name": "胖头象白蚁 Nasutitermesbulbus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "胖头象白蚁兵蚁( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.72–5.15",
+     "mean": "5.00"
+    },
+    {
+     "key": "head_width",
+     "value": "1.18–1.29",
+     "mean": "1.25"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.96–2.14",
+     "mean": "2.03"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.21–0.29",
+     "mean": "0.25"
+    },
+    {
+     "key": "nasus_length",
+     "value": "1.04–1.11",
+     "mean": "1.07"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.54–0.57",
+     "mean": "0.54"
+    },
+    {
+     "key": "head_height",
+     "value": "0.79–0.86",
+     "mean": "0.82"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.18–1.29",
+     "mean": "1.21"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 377,
+   "unit": "mm"
+  }
+ ]
+}

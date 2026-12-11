@@ -1,0 +1,150 @@
+{
+ "book_n": "316",
+ "book_name": "云南大白蚁 Macrotermes yunnanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "云南大白蚁兵蚁量度 ( mm)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "5.50–5.60",
+     "mean": "5.55"
+    },
+    {
+     "key": "head_width_mandible_base",
+     "value": "2.99",
+     "mean": "2.99"
+    },
+    {
+     "key": "head_width",
+     "value": "3.89–3.99",
+     "mean": "3.94"
+    },
+    {
+     "key": "head_max_width",
+     "value": "4.65–4.69",
+     "mean": "4.67"
+    },
+    {
+     "key": "head_height",
+     "value": "2.84",
+     "mean": "2.84"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "2.79–2.84",
+     "mean": "2.82"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "1.25",
+     "mean": "1.25"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.85–0.90",
+     "mean": "0.87"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "1.40",
+     "mean": "1.40"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "2.79–2.84",
+     "mean": "2.82"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "2.80–2.84",
+     "mean": "2.82"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "4.14–4.20",
+     "mean": "4.17"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 1242,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "云南大白蚁兵蚁量度 ( mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "3.29–3.39",
+     "mean": "3.34"
+    },
+    {
+     "key": "head_width_mandible_base",
+     "value": "1.50–1.55",
+     "mean": "1.53"
+    },
+    {
+     "key": "head_width",
+     "value": "2.15–2.20",
+     "mean": "2.17"
+    },
+    {
+     "key": "head_max_width",
+     "value": "2.55–2.59",
+     "mean": "2.57"
+    },
+    {
+     "key": "head_height",
+     "value": "1.70–1.75",
+     "mean": "1.73"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.85–1.90",
+     "mean": "1.88"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.80–0.85",
+     "mean": "0.83"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.60",
+     "mean": "0.60"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "1.00",
+     "mean": "1.00"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "1.45–1.50",
+     "mean": "1.48"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "1.60–1.65",
+     "mean": "1.63"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "2.94",
+     "mean": "2.94"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 1242,
+   "unit": "mm"
+  }
+ ]
+}

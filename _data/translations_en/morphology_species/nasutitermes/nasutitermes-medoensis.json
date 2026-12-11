@@ -1,0 +1,16 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The soldier caste exhibits a pear-shaped head where width slightly exceeds length, with the widest point at the middle and a rounded posterior margin. Coloration consists of a yellowish-brown head and a slightly darker dorsal abdominal terga. The dorsal surface of the head is nearly glabrous, occasionally bearing two to four setae that may be branched; the clypeal apex possesses sparse short hairs, while the pronotum carries small hairs and the abdominal sterna bear fine short setae. The labrum is sub-rectangular with a straight anterior margin lacking projection. Mandibles are block-like and asymmetrical, typically featuring one triangular apical tooth on the outer corner or sometimes absent, with deeply sclerotized inner surfaces. The antenna comprises twelve segments where the second segment is shorter than the third but nearly equal to the fourth. The pronotum assumes a saddle shape."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 424"
+    }
+  ]
+}

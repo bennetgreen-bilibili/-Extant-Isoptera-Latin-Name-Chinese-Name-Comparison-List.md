@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: hodotermitidae
 last_modified_at: 2026-10-30
 permalink: "/es/species/hodotermes-mossambicus/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "hodotermes-mossambicus"
 photo_latin: "Hodotermes mossambicus"

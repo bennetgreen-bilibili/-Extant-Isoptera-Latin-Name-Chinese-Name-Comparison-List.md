@@ -1,0 +1,68 @@
+{
+ "book_n": "190",
+ "book_name": "毛头散白蚁 Reticulitermes",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.30–1.43",
+     "mean": "1.36"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.87–0.92",
+     "mean": "0.89"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.14–0.15",
+     "mean": "0.15"
+    },
+    {
+     "key": "head_height",
+     "value": "0.42–0.46",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.44",
+     "mean": "0.44"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.28",
+     "mean": "0.28"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.64–0.71",
+     "mean": "0.67"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.89",
+     "mean": "0.89"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.64–0.74",
+     "mean": "0.69"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.97–1.12",
+     "mean": "1.01"
+    }
+   ],
+   "src_file": "401-500.txt",
+   "src_line": 1503,
+   "unit": "mm"
+  }
+ ]
+}

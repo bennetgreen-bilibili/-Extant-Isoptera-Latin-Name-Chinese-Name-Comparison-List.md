@@ -1,0 +1,16 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The soldier caste exhibits a brownish-red head and abdomen, with the pronotum displaying a brown hue. The head capsule is rectangular in shape, featuring a slightly protruding clypeus and a square-like labrum. The mandibles are notably curved at the apex, while the inner margin of the submentum bears nine setae. Antennae consist of fourteen to fifteen segments, where the first segment is nearly twice as long as the second. The pronotum shows a distinct central depression along the anterior margin and a shallow concavity centrally on the posterior edge, with a clear midline and approximately thirty hairs distributed across the medial area."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 229"
+    }
+  ]
+}

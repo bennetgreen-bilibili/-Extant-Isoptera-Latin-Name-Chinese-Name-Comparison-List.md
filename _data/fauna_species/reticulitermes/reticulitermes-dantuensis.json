@@ -1,13 +1,13 @@
 {
  "alate": "",
- "biology": "寄主记录为松木伐桩 Pinus massoniana。",
+ "biology": "已知寄主植物为松木伐桩，具体物种为马尾松。",
  "book_n": 165,
  "book_name": "丹徒散白蚁 Reticulitermes",
  "book_ref": "（原书第 165 号条目）",
- "distribution": "江苏丹徒、句容、常州与无锡。",
- "en": "The account of this species retains only a figure caption; the soldier and alate descriptions are not preserved in the source, so no morphological summary can be offered.",
+ "distribution": "分布于江苏省的丹徒、句容、常州及无锡等地。",
+ "en": "The head is pale yellowish-brown, while the mandibles are reddish-brown. The pronotum appears orange-yellow and the abdomen yellow. The head capsule is rectangular with a width index of approximately 0.68, slightly expanded in the middle of the sides and rounded posteriorly. A prominent frontal peak rises on the head. The labrum is bluntly spear-shaped with a rounded transparent tip bearing apical hairs but lacking lateral tips. Mandibles are fine and straight at the apex, measuring about 0.60 times the head length and 0.89 times the head width. Antennae consist of fourteen to fifteen segments. The submentum is short and wide with a waist reduction index around 0.41. The pronotum is distinctly narrower than the head with straight anterior and posterior margins; the anterior margin features a deep, wide incision while the posterior margin is shallower.",
  "nymph": "",
- "soldier": "",
+ "soldier": "该兵蚁头部呈淡黄褐色，上颚则为赤褐色，触角结构清晰。前胸背板显示为橙黄色，腹部通体黄色。头壳形态长方形，阔指数约为 0.68，两侧中段稍向外扩展，后缘宽圆。额峰显著隆起。上唇钝矛状，透明端微圆并具端毛，缺失侧端毛。上颚末端细直，长度约为头壳长的 0.60 倍及头宽的 0.89 倍。触角节数介于十四至十五节之间。后颏较短且宽，腰缩指数约 0.41。前胸背板明显窄于头部，前后缘平直，前缘凹刻宽深，后缘较浅。",
  "taxonomy_note": "原书属名字母残缺，作 Reticuliter mes，实即散白蚁属 Reticulitermes，与本站现用属名相同。",
  "worker": ""
 }

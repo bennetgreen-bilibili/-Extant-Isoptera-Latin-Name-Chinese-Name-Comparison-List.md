@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza tiene una forma cilíndrica con lados casi paralelos y un borde posterior amplio y redondeado; vista de perfil, el ángulo dorsal del frons carece de proyecciones, la superficie frontal presenta una depresión suave con suturas en forma de Y apenas visibles, la pendiente del frons es de aproximadamente 45 grados y el margen dorsal de la cabeza es recto en su segmento medio mientras que los compuestos están ligeramente convexos. El labro superior tiene un ápice redondeado que cubre menos de la mitad de la longitud de las mandíbulas, estas últimas son delgadas y rectas en su extremo, siendo la izquierda más larga que la media de la cápsula cefálica; el antena consta de diez a once segmentos, siendo el segundo el más corto y el tercero más largo o ligeramente más largo. La parte más ancha del mento posterior se encuentra en la primera tercera parte anterior, mientras que la región de la cintura está ubicada después de la cuarta parte posterior. El pronoto es más estrecho que la cabeza, con un borde anterior formando una depresión en forma de V amplia; los bordes laterales y posteriores forman juntos un arco ancho, y el borde posterior tiene una incisión profunda en su centro, siendo los dos ángulos anterolaterales ligeramente asimétricos. En cuanto al color corporal, la cabeza es de tonos amarillo-marrón con una superficie frontal más clara, las mandíbulas son púrpura-marrones mientras que el labro superior y las antenas son de un amarillo-pardo claro; el pronoto y el abdomen son de un amarillo-pálido, los tarsos son amarillos y los fémures y tibias coinciden con el color del abdomen."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 37"
+    }
+  ]
+}

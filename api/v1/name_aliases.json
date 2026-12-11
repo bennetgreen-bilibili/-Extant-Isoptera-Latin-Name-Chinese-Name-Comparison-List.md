@@ -1,0 +1,44 @@
+{
+ "aliases": {
+  "台湾家白蚁": {
+   "lang": "zh",
+   "latin": "Coptotermes formosanus",
+   "slug": "coptotermes-formosanus",
+   "zh": "台湾乳白蚁"
+  },
+  "家白蚁": {
+   "lang": "zh",
+   "latin": "Coptotermes formosanus",
+   "slug": "coptotermes-formosanus",
+   "zh": "台湾乳白蚁"
+  },
+  "家白蟻": {
+   "lang": "zh",
+   "latin": "Coptotermes formosanus",
+   "slug": "coptotermes-formosanus",
+   "zh": "台湾乳白蚁"
+  },
+  "格斯特家白蚁": {
+   "lang": "zh",
+   "latin": "Coptotermes gestroi",
+   "slug": "coptotermes-gestroi",
+   "zh": "格斯特乳白蚁"
+  },
+  "格斯特家白蟻": {
+   "lang": "zh",
+   "latin": "Coptotermes gestroi",
+   "slug": "coptotermes-gestroi",
+   "zh": "格斯特乳白蚁"
+  },
+  "臺灣家白蟻": {
+   "lang": "zh",
+   "latin": "Coptotermes formosanus",
+   "slug": "coptotermes-formosanus",
+   "zh": "台湾乳白蚁"
+  }
+ },
+ "count": 6,
+ "generated": "2026-12-11",
+ "note": "别名只收站内名录里真实存在的种；同一别名对应多个种时须在 note 里写明（当前种子表未发现歧义）。",
+ "source": "种子：GBIF vernacularNames（S0815 Coptotermes formosanus、S0816 Coptotermes gestroi）经繁简转换；扩充：Wikidata SPARQL（P225 + rdfs:label/skos:altLabel）。家白蚁的原名说明见 _data/taxon_literature/species/coptotermes-formosanus.json（S0001）。"
+}

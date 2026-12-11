@@ -1,13 +1,13 @@
 {
  "alate": "",
- "biology": "寄主为榕树。",
+ "biology": "该物种寄主植物为榕树（Ficus microcarpa L.f.）。",
  "book_n": 25,
  "book_name": "贵州树白蚊 Glyptotermes guizhouensis",
  "book_ref": "（原书第 25 号条目）",
- "distribution": "贵州榕江。",
- "en": "No soldier or alate description is available in the source account, which records the species only from Rongjiang, Guizhou, where it was taken from Ficus microcarpa. The taxon therefore cannot be characterised morphologically here beyond its placement in the genus Glyptotermes, whose soldiers have a cylindrical head, short stout mandibles and a flattened pronotum narrower than the head.",
+ "distribution": "分布于贵州省榕江县。",
+ "en": "The soldier caste exhibits a brown head with yellowish tones, while the mandibles display a purplish-brown hue. The upper lip and antennae are yellow, contrasting with the slightly paler pronotum relative to the head. Abdominal segments and legs share a pale yellow coloration. The head is elongated and cylindrical, gradually widening from anterior to posterior sides, featuring rounded posterior angles. In lateral view, the frons angle rises gently, forming a V-shaped depression with a visible Y-suture. Compound eyes are slightly protruding, spaced approximately one transverse diameter from antennal sockets. The upper lip is short and square, whereas mandibles curve slightly at the apex; the left mandible reaches half head length. Antennae consist of eleven to twelve segments. The postclypeus presents a trapezoidal anterior region located within the front third, with lateral margins gently flaring outward and bearing transverse striae. The mesosoma extends parallel from mid-body rearward, terminating in a convex posterior margin.",
  "nymph": "",
- "soldier": "",
+ "soldier": "头部呈褐色并杂有黄色，上颚显现紫褐色泽，上唇与触角则为黄色，前胸背板颜色较头部略浅，腹部及足部呈现淡黄。头部具长圆柱形态，两侧由前向后逐渐加宽，后侧角宽阔且圆钝。侧面观察时，额背角轻微隆起，额坡角度约为四十五度，额面呈 V 形低洼，Y 缝隐约可见。复眼略显突起，其与触角窝间距约等于横径。上唇短而方形，上颚末端微弯，左上颚长度约为头部长度一半。触角由十一至十二节组成。后颏阔区前部似梯形，位于前方三分之一处，颏前部两侧微向外鼓出并具数条横纹。腰部区域位于中点后，两侧平行向后延伸，后缘凸向后弯。前胸背板宽度小于头部，前缘浅凹入，中央微缺切，两侧与后缘连接成宽的弧形，后缘中部也略见缺刻。",
  "taxonomy_note": "",
  "worker": ""
 }

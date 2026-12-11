@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeza parduzada, con el área circundante a la fosa antenal de color más oscuro; mandíbulas marrón rojizo oscuro, antenas más claras que la cabeza y con la base más oscura que el ápice. Escudo pronotal amarillo pálido; meso- y metanotum, abdomen y patas amarillos. La parte dorsal de la cabeza es rectangular, estrechándose gradualmente hacia atrás en la mitad central, mientras que los márgenes laterales posteriores son anchos y arqueados. Las suturas longitudinales son claras, extendiéndose desde atrás hacia adelante hasta dos tercios de la longitud cefálica; el foramen es ligeramente puntiforme, ubicado en el tercio anterior e inclinado ligeramente hacia adelante, con una depresión poco profunda entre su extremo anterior y el labro. La mandíbula izquierda superior está fuertemente curvada, doblándose marcadamente hacia la derecha cerca del ápice y apuntando hacia adentro; su margen posterior es ligeramente cóncavo y el ápice es redondeado y saliente. La mandíbula derecha superior es menos curva y más corta que la izquierda. El labio superior es aproximadamente cuadrado e inclinado hacia afuera a la derecha, con un borde anterior ligeramente cóncavo, una superficie central plana y dos ángulos laterales prominentes. Las antenas tienen entre trece y catorce artículos (generalmente catorce); el primer artículo posee un anillo membranoso pálido en su base. En el caso de catorce artículos, el cuarto es el más corto; los segundos y terceros son casi iguales en longitud y ligeramente más largos que el cuarto. En el caso de trece artículos, los segundos y terceros son los más cortos, mientras que el cuarto es el más largo pero más corto que la suma de los dos anteriores. El escudo pronotal tiene forma de silla de montar, siendo corto y ancho aproximadamente dos tercios a tres cuartas partes del ancho cefálico, con una ligera concavidad central en ambos bordes anterior y posterior."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 374"
+    }
+  ]
+}

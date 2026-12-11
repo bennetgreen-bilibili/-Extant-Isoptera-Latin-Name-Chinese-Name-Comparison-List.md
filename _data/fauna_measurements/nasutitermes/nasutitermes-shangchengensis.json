@@ -1,0 +1,75 @@
+{
+ "book_n": "458",
+ "book_name": "商城奇象白蚁 Mironasutitermes shangchengensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "商城奇象白蚊兵蚁量度 (mm)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "0.02–1.94",
+     "mean": "0.98"
+    },
+    {
+     "key": "head_width",
+     "value": "1.144–1.209",
+     "mean": "1.188"
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.741–0.78",
+     "mean": "0.767"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.559–0.624",
+     "mean": "0.592"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.292–1.458",
+     "mean": "1.368"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1386,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "商城奇象白蚊兵蚁量度 (mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_width",
+     "value": "0.988–1.105",
+     "mean": "1.037"
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.611–0.663",
+     "mean": "0.645"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.481–0.52",
+     "mean": "0.504"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.044–1.134",
+     "mean": "1.091"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1386,
+   "unit": "mm"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The head is pale yellow with reddish-brown mandibles and sparsely haired integument. The head capsule is rectangular with a cephalic index of 0.62–0.63, featuring nearly parallel sides that slightly widen posteriorly with a rounded posterior margin. A prominent frontal carina is present. The labrum is lanceolate with a triangular apex bearing terminal setae but lacking lateral apical hairs. Mandibles are slender and slightly curved at the apex, measuring approximately 0.64 of head length or equal to head width. The antenna consists of fourteen segments. The postmental plate's wide zone lies at one-fifth of its anterior segment, with a trapezoidal anterior margin, slightly concave mid-section, parallel sides, and a waist contraction index of 0.38. The pronotum is reniform, roughly 1.67 times wider than long, with a shallow central anterior emargination, broad arcuate lateral and posterior margins, a nearly straight central posterior margin, and approximately thirty hairs in the median zone."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 182"
+    }
+  ]
+}

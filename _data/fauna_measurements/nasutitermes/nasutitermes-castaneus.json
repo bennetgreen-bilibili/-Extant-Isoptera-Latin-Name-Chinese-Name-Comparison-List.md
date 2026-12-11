@@ -1,0 +1,48 @@
+{
+ "book_n": "414",
+ "book_name": "栗色象白蚁 Nasutitermesfulvus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "栗色象白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "3.57–4.14",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.19",
+     "mean": "0.19"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.47–1.56",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.43–0.47",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.15–1.22",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "0.72–0.87",
+     "mean": null
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 502,
+   "unit": "mm"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "El género *Nasutitermes* presenta un caparazón cefálico rectangular y bastante grueso, con el orificio frontal poco definido. El margen posterior del labio superior está elevado; el labio superior es grande y su ápice redondeado o recto; las mandíbulas tienen forma de hoz larga o de sable, con el margen externo de la base generalmente excavado y el interno dentado. Las antenas poseen 12–13 segmentos. El escuto prosternal tiene forma de silla de montar y es muy estrecho que la cabeza; los estigmas abdominales están poco desarrollados. La mandíbula superior izquierda solo presenta 1–2 dientes marginales. Las escamas del ala anterior son ligeramente mayores que las del ala posterior, ambas separadas; la vena radial está ausente o degenerada. El labio superior es grande y elevado, con el foramen claramente visible. Los cerdas abdominales tienen 1–2 segmentos y los tarsos 3–4 segmentos. El caparazón cefálico es ovalado, paralelo en los lados; los compuestos son pequeños y prominentes, los ocelos están ligeramente más distantes que los compuestos; los poros de las glándulas frontales suelen ser indistintos. El escuto prosternal es muy pequeño y estrecho que la cabeza; el mesoescuto es más ancho en su parte posterior que el metascuto. La membrana alar va desde un marrón pálido hasta un marrón oscuro, densamente cubierta de pelos cortos; la vena radial está ausente o degenerada, y la vena media se acerca a la vena cubital. El macho posee estigmas abdominales y los tarsofémures tienen espinas en proporción 3:2:2."
+    },
+    {
+      "label": "Alado",
+      "text": "El caparazón cefálico es ovalado con lados paralelos; los compuestos son pequeños y prominentes, mientras que los simples son minúsculos y distantes de los compuestos; las glándulas frontales suelen ser poco claras, el labio posterior está mayormente elevado pero por debajo del frente, su borde anterior es recto y la región frontal (ocelo) es evidente. El maxilar izquierdo superior posee solo uno o dos dientes marginales; las antenas tienen trece o catorce artículos; el escutelo protóraxico es estrecho comparado con la cabeza, el mesonoto tiene su parte posterior más ancha que el pronoto, los cerci tienen uno o dos segmentos y los tarsos tres o cuatro. Las escamas de las alas anteriores y posteriores están separadas siendo la primera ligeramente mayor que la segunda; la membrana alar es de color pardo claro a oscuro densamente cubierta de pelos cortos, la nervadura radial está degenerada o ausente y la nervadura media se acerca a la cubital. La reina obrera posee espinas abdominales y la proporción entre los dientes del tibia es de tres a dos a dos."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 251"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The soldier caste possesses a pear-shaped head where width exceeds length, featuring a flattened posterior margin and a slight median concavity. The clypeus is black with fine hairs at the apex, while the frontal notch is prominent and extends to the middle of the head. The labrum is wider than long with an anterior margin arching forward; the mandibles are blocky and curved, generally lacking denticles on the outer angle though exceptions occur. The antenna consists of thirteen segments, where the second segment nearly equals the fourth in length, and the fourth exceeds the third. The pronotum is saddle-shaped with deep sclerotization, while the abdomen displays sparse fine hairs and a pale coloration contrasting with the yellowish-brown head and black clypeus."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 406"
+    }
+  ]
+}

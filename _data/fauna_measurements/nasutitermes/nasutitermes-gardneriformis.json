@@ -1,0 +1,48 @@
+{
+ "book_n": "416",
+ "book_name": "若尖象白蚊 Nasutitermes gardneriformis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "若尖象白蚊兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.88–2.05",
+     "mean": null
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "0.95–1.08",
+     "mean": null
+    },
+    {
+     "key": "head_height_without_gula",
+     "value": "0.72–0.84",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "1.10–1.21",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.50–0.56",
+     "mean": "0.53"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.26–1.37",
+     "mean": null
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 530,
+   "unit": "mm"
+  }
+ ]
+}

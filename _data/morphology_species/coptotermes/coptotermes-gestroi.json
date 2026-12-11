@@ -1,0 +1,26 @@
+{
+  "zh_name": "格斯特乳白蚁",
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "兵蚁：头部深黄色，上唇褐黄色，上颚红褐色，触角淡褐色，前胸背板淡褐色且浅于头色，足与腹部淡色。头部有散生刚毛，囟孔两侧各具一根明显刚毛，触角窝至囟孔间无毛，唇端有 2 枚毛，后颏前缘有 1 对毛、其后再 1 对，前胸背板有一些毛。头长卵圆形，长大于宽，中部最宽；囟孔宽卵形、近圆形，背观能见孔口；上唇窄尖形，长大于宽，尖端透明；上颚端中度弯曲；后颏长，约为其最宽部的 2.5 倍，前部宽约为后部的 1.5 倍，最宽部与后缘间呈腰形；触角 14—15 节，第 2 节长于第 3 节，第 3、4 节几相等。前胸背板宽超过其长的 2 倍，前缘明显凹入，后缘中部内压，侧缘宽圆。"
+    },
+    {
+      "label": "有翅成虫",
+      "text": "连翅体长约 13—14 mm，头最大宽约 1.4 mm，均略小于台湾乳白蚁（连翅 14—15 mm、头最大宽 1.5 mm）。头部、前胸背板与腹部背面深褐色；台湾乳白蚁通体为较浅的黄褐或橙褐色。头部深色，使面部两处浅色的触角斑（antennal spots）形成明显对比，而台湾乳白蚁的触角斑几乎不可见。翅毛较台湾乳白蚁略短。"
+    }
+  ],
+  "note": "据 Scheffrahn & Su（UF/IFAS Featured Creatures, EENY128）改写；原文英文；该文为鉴定性推广出版物，非原始描述。兵蚁段据《中国动物志·昆虫纲 第十七卷 等翅目》第 84 号条目改写。",
+  "sources": [
+    {
+      "id": "S0814",
+      "citation": "Scheffrahn, R. H., and N.-Y. Su. Asian subterranean termite, Coptotermes gestroi (=havilandi) (Wasmann) (Insecta: Blattodea: Rhinotermitidae). UF/IFAS Featured Creatures, EENY128. https://ask.ifas.ufl.edu/publication/IN285",
+      "locator": "Description and Identification — alate paragraph"
+    },
+    {
+      "id": "S0003",
+      "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+      "locator": "第 84 号条目（301-400.txt 第 593—605 行）"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+ "book_n": "76",
+ "book_name": "梨头长鼻白蚁 Schdorhinotermespyricephalus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "梨头长鼻白蚁兵蚁量度 ( ram)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "6.50–7.80",
+     "mean": "7.23"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.25–2.42",
+     "mean": "2.31"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.77–0.85",
+     "mean": "0.80"
+    },
+    {
+     "key": "head_width",
+     "value": "2.15–2.45",
+     "mean": "2.28"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.35–1.60",
+     "mean": "1.42"
+    },
+    {
+     "key": "head_height",
+     "value": "1.32–1.52",
+     "mean": "1.42"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "1.30–1.45",
+     "mean": "1.36"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.30–1.50",
+     "mean": "1.39"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "1.35–1.50",
+     "mean": "1.40"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.42–1.62",
+     "mean": "1.54"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.97–2.25",
+     "mean": "2.06"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 341,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "梨头长鼻白蚁兵蚁量度 ( ram)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "3.50–4.20",
+     "mean": "3.86"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.12–1.15",
+     "mean": "1.14"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.45–0.50",
+     "mean": "0.47"
+    },
+    {
+     "key": "head_width",
+     "value": "0.95",
+     "mean": "0.95"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.75–0.82",
+     "mean": "0.77"
+    },
+    {
+     "key": "head_height",
+     "value": "0.75",
+     "mean": "0.75"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "0.77–0.87",
+     "mean": "0.80"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "0.82–0.90",
+     "mean": "0.86"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.62–0.70",
+     "mean": "0.66"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.97–1.27",
+     "mean": "1.17"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 341,
+   "unit": "mm"
+  }
+ ]
+}

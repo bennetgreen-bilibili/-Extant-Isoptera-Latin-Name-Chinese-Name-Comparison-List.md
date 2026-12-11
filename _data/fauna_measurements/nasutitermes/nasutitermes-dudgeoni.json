@@ -1,0 +1,43 @@
+{
+ "book_n": "411",
+ "book_name": "香港象白蚊 Nasutitermes dudgeoni",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "香港象白蚊兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "1.31",
+     "mean": "1.31"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.45",
+     "mean": "0.45"
+    },
+    {
+     "key": "head_width",
+     "value": "0.75–0.77",
+     "mean": "0.76"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.87–0.88",
+     "mean": "0.88"
+    },
+    {
+     "key": "head_height",
+     "value": "0.55–0.61",
+     "mean": "0.58"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 459,
+   "unit": "mm"
+  }
+ ]
+}

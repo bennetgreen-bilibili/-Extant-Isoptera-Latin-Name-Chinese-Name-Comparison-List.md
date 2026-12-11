@@ -1,0 +1,48 @@
+{
+ "book_n": "7",
+ "book_name": "叶额堆砂白蚊 Cryptotermes havilandi",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "叶额堆砂白蚊10个兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.55–1.73",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "0.96–1.11",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.52–0.67",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.59–0.67",
+     "mean": "0.59"
+    },
+    {
+     "key": "head_width",
+     "value": "1.11–1.18",
+     "mean": "1.11"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.04–1.11",
+     "mean": "1.11"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 25,
+   "unit": "mm"
+  }
+ ]
+}

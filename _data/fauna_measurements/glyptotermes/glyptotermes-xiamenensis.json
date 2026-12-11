@@ -1,0 +1,63 @@
+{
+ "book_n": "44",
+ "book_name": "厦门树白蚁 Glyptotermes xiamenensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "厦门树白蚁兵蚁的量度 ( mn)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_mandibles",
+     "value": "1.21–1.75",
+     "mean": "1.72"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.33",
+     "mean": "0.33"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.21–1.25",
+     "mean": "1.22"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.20–0.23",
+     "mean": "0.22"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.9–0.94",
+     "mean": "0.92"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.33–0.42",
+     "mean": "0.38"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.58–0.61",
+     "mean": "0.59"
+    },
+    {
+     "key": "pronotum_max_width",
+     "value": "0.88–0.92",
+     "mean": "0.89"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.72",
+     "mean": "0.72"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 965,
+   "unit": "mm"
+  }
+ ]
+}

@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: termitidae
 last_modified_at: 2026-10-30
 permalink: "/species/constrictotermes-rupestris/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "constrictotermes-rupestris"
 photo_latin: "Constrictotermes rupestris"

@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza es de color amarillo pardo; las mandíbulas son rojizas y el cuerpo presenta una cobertura pilosa escasa. El caparazón cefálico tiene forma casi rectangular, con un ancho que oscila entre 0·53 y 0·57; los lados son básicamente paralelos, la región posterior se estrecha ligeramente tras las antenas, el margen posterior es casi recto en el centro y los ángulos posterolaterales son amplios y redondeados. La cresta frontal está notablemente elevada y la depresión interfrontal es extremadamente superficial. El labro tiene forma casi lingual, con un ápice obtuso provisto de pelos terminales y subterminales; los pelos laterosubterminales son finos y cortos. Las mandíbulas presentan una curvatura apical pronunciada, una cresta basal clara y miden aproximadamente entre 0·50 y 0·54 veces el ancho del caparazón cefálico, equivalente a entre 0·90 y 0·94 veces el ancho de la cabeza. El número de segmentos antenales es de dieciséis a dieciocho. La zona submentoniana posterior se sitúa en la quinta parte anterior; su margen anterolateral es paralelo y luego se expande bruscamente, mientras que la región esternal es estrecha y larga con lados paralelos, y el índice de reducción esternal oscila entre 0·32 y 0·35. El escutelo del pronoto tiene forma trapezoidal; su ancho es entre 1·53 y 1·69 veces su longitud, posee una incisión en forma de V en el centro del margen anterior, una depresión superficial en el centro del margen posterior y aproximadamente veinte pelos en la zona media."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 157"
+    }
+  ]
+}

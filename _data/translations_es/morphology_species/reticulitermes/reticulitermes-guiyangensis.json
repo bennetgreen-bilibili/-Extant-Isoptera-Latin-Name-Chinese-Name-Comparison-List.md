@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "El capó de la cabeza es de color amarillo pardo y presenta una cobertura pilosa moderada; su contorno general es rectangular con lados paralelos, siendo el margen posterior casi recto en el centro. El lóbulo frontal está ligeramente elevado, formando una depresión en forma de V suave entre los dos lóbulos; el extremo del labro superior posee una apícula triangular transparente, bordeado por pelos terminales y subterminales densos a lo largo de todo su margen, además de varias cerdas largas en la parte dorsal. Las mandíbulas son robustas y curvas, con un prominente proceso cónico en la base, cuya longitud es aproximadamente el 56 al 57% de la longitud del capó cefálico. El antena está compuesta por dieciséis segmentos. La zona submentoniana posterior se ubica a una quinta parte desde el segmento anterior; su borde anterolateral se expande hacia atrás en forma trapezoidal, mientras que la región media es estrecha y presenta lados paralelos. El pronoto es casi reniforme, con un ancho aproximadamente 1,58 veces mayor que su longitud; el margen anterior posee dos grandes arcos laterales y una escotadura en forma de V central, siendo la incisión central del margen posterior muy notable, con una cantidad de pelo en la zona media de entre ocho y diez cerdas."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 119"
+    }
+  ]
+}

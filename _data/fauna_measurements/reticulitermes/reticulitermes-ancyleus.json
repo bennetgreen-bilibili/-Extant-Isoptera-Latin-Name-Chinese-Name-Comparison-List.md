@@ -1,0 +1,78 @@
+{
+ "book_n": "200",
+ "book_name": "钩颚散白蚁 Rer icu",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.33–1.53",
+     "mean": "1.46"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.32–0.33",
+     "mean": "0.33"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.82–0.88",
+     "mean": "0.85"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.10–0.11",
+     "mean": "0.10"
+    },
+    {
+     "key": "head_height",
+     "value": "0.41–0.43",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.41",
+     "mean": "0.41"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.28–0.31",
+     "mean": "0.29"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.33–0.38",
+     "mean": "0.35"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.25–0.28",
+     "mean": "0.26"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.61–0.64",
+     "mean": "0.63"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.79–0.82",
+     "mean": "0.81"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.92–1.13",
+     "mean": "1.04"
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 47,
+   "unit": "mm"
+  }
+ ]
+}

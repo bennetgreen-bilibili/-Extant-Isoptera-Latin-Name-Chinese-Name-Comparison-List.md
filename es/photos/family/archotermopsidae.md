@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: archotermopsidae
 last_modified_at: 2026-10-30
 permalink: "/es/family/archotermopsidae/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: family
 photo_id: "archotermopsidae"
 photo_latin: "Archotermopsidae"

@@ -1,0 +1,16 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The soldier caste exhibits a brown head with yellowish tones, while the mandibles display a purplish-brown hue. The upper lip and antennae are yellow, contrasting with the slightly paler pronotum relative to the head. Abdominal segments and legs share a pale yellow coloration. The head is elongated and cylindrical, gradually widening from anterior to posterior sides, featuring rounded posterior angles. In lateral view, the frons angle rises gently, forming a V-shaped depression with a visible Y-suture. Compound eyes are slightly protruding, spaced approximately one transverse diameter from antennal sockets. The upper lip is short and square, whereas mandibles curve slightly at the apex; the left mandible reaches half head length. Antennae consist of eleven to twelve segments. The postclypeus presents a trapezoidal anterior region located within the front third, with lateral margins gently flaring outward and bearing transverse striae. The mesosoma extends parallel from mid-body rearward, terminating in a convex posterior margin."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 25"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+ "book_n": "17",
+ "book_name": "短头树白蚁 Glyptotermes curticeps",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "短头树白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "5.40",
+     "mean": "5.40"
+    },
+    {
+     "key": "head_height",
+     "value": "0.81–0.87",
+     "mean": "0.84"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.69–0.75",
+     "mean": "0.72"
+    },
+    {
+     "key": "head_width",
+     "value": "0.95–0.98",
+     "mean": "0.96"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.22–0.25",
+     "mean": "0.23"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.22",
+     "mean": "0.22"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.94–0.95",
+     "mean": "0.94"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.81–0.87",
+     "mean": "0.84"
+    },
+    {
+     "key": "hind_femur_length",
+     "value": "0.56–0.62",
+     "mean": "0.59"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.37–0.41",
+     "mean": "0.39"
+    },
+    {
+     "key": "hind_femur_width",
+     "value": "0.31",
+     "mean": "0.31"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.30",
+     "mean": "0.30"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.62",
+     "mean": "0.62"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.50–0.53",
+     "mean": "0.51"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 298,
+   "unit": "mm"
+  }
+ ]
+}

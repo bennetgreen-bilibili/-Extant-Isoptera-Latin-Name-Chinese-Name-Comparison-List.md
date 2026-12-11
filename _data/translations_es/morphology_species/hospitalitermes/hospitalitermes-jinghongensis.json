@@ -1,0 +1,20 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Los soldados son uniformemente de color rojizo-marrón; la parte anterior de la cabeza es ligeramente más clara, el rostro coincide con el color de la cabeza, mientras que las antenas y los apéndices bucales son más oscuros que la cabeza. Las placas dorsales del tórax y el abdomen son de color amarillo-marrón; los fémures son marrones y las tíbias son de amarillo oscuro. Están presentes dos pelos en la zona posterior del vértice, cuatro pelos en el ápice del rostro, y el abdomen está densamente peludo. La cabeza tiene forma de pera con una longitud mayor que el ancho; vista desde arriba es estrecha anteriormente y redondeada posteriormente, ligeramente estrangulada cerca de las antenas, con un margen posterior casi recto; vista desde el lado, el margen superior es redondeado en su segmento posterior, y la base del rostro está deprimida. El rostro es delgado, aproximadamente la mitad de la longitud de la cabeza, y curvado hacia arriba en el ápice. Las mandíbulas son cortas y robustas. Las antenas constan de 14 segmentos; el segmento 3 es aproximadamente 2,5 veces la longitud del segmento 2, el segmento 4 es ligeramente más corto que el segmento 3 y casi igual en longitud al segmento 1. El pronoto tiene forma de silla con un margen anterior recto que es ligeramente cóncavo centralmente, y un margen posterior amplio y ondulado, también ligeramente cóncavo. El abdomen es delgado; los fémures posteriores se extienden más allá del ápice abdominal, las tíbias son delgadas, la fórmula de espinas es 2:2:2, y los tarsos tienen 4 segmentos."
+    },
+    {
+      "label": "Obrero",
+      "text": "La cabeza de la obrera presenta un tono amarillo oscuro en la región posterior y más claro en la anterior; los escutelos torácicos y abdominales son aún más pálidos que la cabeza. Los escutelos cefalotóraco-abdominales están cubiertos por una cobertura pilosa escasa; el labro posee tres pares de pelos largos y tres pares de pelos cortos, mientras que los esternitos abdominales presentan una densa indumentaria pilosa. El tamaño corporal es mediano; la cabeza tiene forma ovoide amplia con el extremo anterior ancho y el posterior arqueado, siendo su anchura mayor que la longitud hasta la base de las mandíbulas. El lobo labial está elevado, con un borde anterior recto, un borde posterior amplio y arqueado que mide aproximadamente la mitad de su anchura, una surco longitudinal central claramente definido, suturas Y evidentes, un foramen frontal pequeño y una región frons con una depresión profunda y amplia. El primer diente del margen del lobo superior de la mandíbula izquierda presenta una curvatura en forma de S en su borde posterior, siendo más corto que el anterior. La antena consta de quince segmentos; el tercer segmento es dos veces más largo que el segundo y se extiende ligeramente más allá del cuarto. El escutelo protórax tiene forma de silla de montar, con lóbulos anteriores y posteriores de igual longitud, un borde anterior amplio y arqueado con una leve depresión central, y un borde posterior más ancho con una depresión central menos profunda. La tibia del metatarso posterior no alcanza el extremo abdominal; la tibia es delgada, la serie de espinas distales está dispuesta en un patrón 2-2-2, y el tarso se compone de cuatro segmentos."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 390"
+    }
+  ]
+}

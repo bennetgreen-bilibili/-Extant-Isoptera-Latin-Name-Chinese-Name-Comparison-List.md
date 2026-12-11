@@ -1,0 +1,145 @@
+{
+ "book_n": "301",
+ "book_name": "广西大白蚁 Macrotermes guangxiensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "广西大白蚁大、小兵蚁量度 ( mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "4.74–5.20",
+     "mean": null
+    },
+    {
+     "key": "head_width_mandible_base",
+     "value": "2.25–2.50",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "3.14–3.49",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "3.74–4.09",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "2.40–2.64",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "2.50–2.69",
+     "mean": null
+    },
+    {
+     "key": "postmentum_length",
+     "value": "3.14–3.39",
+     "mean": null
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "1.00–1.05",
+     "mean": null
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.75–0.90",
+     "mean": null
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "1.25–1.30",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "2.45–2.65",
+     "mean": null
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "2.20–2.75",
+     "mean": null
+    },
+    {
+     "key": "metanotum_width",
+     "value": "2.25–2.75",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "3.09–3.49",
+     "mean": null
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 736,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "广西大白蚁有翅成虫量度",
+   "label_en": "Alate measurements",
+   "label_es": "Medidas de alado",
+   "label_zh": "有翅成虫量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.05",
+     "mean": "2.05"
+    },
+    {
+     "key": "head_width",
+     "value": "2.64–2.74",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "1.10–1.25",
+     "mean": "1.16"
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "0.80–0.90",
+     "mean": "0.85"
+    },
+    {
+     "key": "eye_short_diameter",
+     "value": "0.65–0.75",
+     "mean": "0.67"
+    },
+    {
+     "key": "ocellus_long_diameter",
+     "value": "0.40",
+     "mean": "0.40"
+    },
+    {
+     "key": "ocellus_short_diameter",
+     "value": "0.30",
+     "mean": "0.30"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "1.35",
+     "mean": "1.35"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "2.35–2.45",
+     "mean": "2.38"
+    }
+   ],
+   "src_file": "601-700.txt",
+   "src_line": 759,
+   "unit": "mm"
+  }
+ ]
+}

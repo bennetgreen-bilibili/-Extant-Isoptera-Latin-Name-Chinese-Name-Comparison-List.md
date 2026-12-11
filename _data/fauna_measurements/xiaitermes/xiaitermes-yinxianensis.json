@@ -1,0 +1,90 @@
+{
+ "book_n": "404",
+ "book_name": "鄞县夏氏白蚁 Xiaitermes yinxianensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "鄙县夏氏白蚁9头大兵蚁、4头小兵蚊量度 (mm)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.96–2.10",
+     "mean": "2.03"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "1.10–1.25",
+     "mean": "1.16"
+    },
+    {
+     "key": "head_width",
+     "value": "1.24–1.45",
+     "mean": "1.41"
+    },
+    {
+     "key": "head_height",
+     "value": "0.95–1.06",
+     "mean": "1.03"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.67–0.76",
+     "mean": "0.72"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.50–1.70",
+     "mean": "1.61"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 329,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "鄙县夏氏白蚁9头大兵蚁、4头小兵蚊量度 (mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.84–1.92",
+     "mean": "1.89"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "0.95–1.05",
+     "mean": "1.02"
+    },
+    {
+     "key": "head_width",
+     "value": "1.14–1.20",
+     "mean": "1.17"
+    },
+    {
+     "key": "head_height",
+     "value": "0.85–0.90",
+     "mean": "0.87"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.58–0.61",
+     "mean": "0.60"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.20–1.35",
+     "mean": "1.28"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 329,
+   "unit": "mm"
+  }
+ ]
+}

@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: termitidae
 last_modified_at: 2026-10-30
 permalink: "/species/syntermes-territus/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "syntermes-territus"
 photo_latin: "Syntermes territus"

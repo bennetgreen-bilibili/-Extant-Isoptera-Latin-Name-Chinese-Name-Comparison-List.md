@@ -1,0 +1,68 @@
+{
+ "book_n": "217",
+ "book_name": "英德蔡白蚁 Tsaitermes yingdeensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "英德蔡白蚁兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "6.58–7.15",
+     "mean": "7.15"
+    },
+    {
+     "key": "right_mandible_length",
+     "value": "1.23–1.29",
+     "mean": "1.25"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "3.02–3.20",
+     "mean": "3.20"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.32–1.42",
+     "mean": "1.42"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.43–0.50",
+     "mean": "0.50"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.18–0.21",
+     "mean": "0.19"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.40–1.46",
+     "mean": "1.46"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.53–0.57",
+     "mean": "0.57"
+    },
+    {
+     "key": "head_height",
+     "value": "1.07–1.10",
+     "mean": "1.07"
+    },
+    {
+     "key": "pronotum_max_width",
+     "value": "0.96–1.07",
+     "mean": "1.07"
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 411,
+   "unit": "mm"
+  }
+ ]
+}

@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: heterotermitidae
 last_modified_at: 2026-10-30
 permalink: "/species/reticulitermes-lucifugus/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "reticulitermes-lucifugus"
 photo_latin: "Reticulitermes lucifugus"

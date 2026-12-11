@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: heterotermitidae
 last_modified_at: 2026-10-30
 permalink: "/en/species/coptotermes-gestroi/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "coptotermes-gestroi"
 photo_latin: "Coptotermes gestroi"

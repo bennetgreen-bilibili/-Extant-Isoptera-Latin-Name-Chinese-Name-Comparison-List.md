@@ -12,25 +12,25 @@
 {%- if page.lang == 'en' or page.lang == 'es' -%}{%- assign fz = fauna_tr -%}{%- endif -%}
 {%- assign _fz = fz.soldier | append: fz.alate | append: fz.worker | append: fz.nymph -%}
 {%- assign fauna_en_abstract = '' -%}
-{%- if page.lang == 'en' and fauna_zh.en -%}{%- assign fauna_en_abstract = fauna_zh.en -%}{%- endif -%}
+{%- if page.lang == 'en' and fauna_zh.en.size > 0 -%}{%- assign fauna_en_abstract = fauna_zh.en -%}{%- endif -%}
 {%- if _fz != '' or fauna_en_abstract != '' -%}
 <section class="species-fauna" lang="{% if page.lang == 'en' %}en{% elsif page.lang == 'es' %}es{% else %}zh-CN{% endif %}">
   <h2>{% if page.lang == 'en' %}Recorded in <i>Fauna Sinica</i>{% elsif page.lang == 'es' %}Registrado en <i>Fauna Sinica</i>{% else %}《中国动物志》记载{% endif %}</h2>
   {%- if _fz != '' %}
   <h3>{% if page.lang == 'en' %}Morphology{% elsif page.lang == 'es' %}Morfología{% else %}形态描述{% endif %}</h3>
-  {%- if fz.soldier %}
+  {%- if fz.soldier.size > 0 %}
   <h4>{% if page.lang == 'en' %}Soldier{% elsif page.lang == 'es' %}Soldado{% else %}兵蚁{% endif %}</h4>
   <p>{{ fz.soldier }}</p>
   {%- endif %}
-  {%- if fz.alate %}
+  {%- if fz.alate.size > 0 %}
   <h4>{% if page.lang == 'en' %}Alate{% elsif page.lang == 'es' %}Alado{% else %}有翅成虫{% endif %}</h4>
   <p>{{ fz.alate }}</p>
   {%- endif %}
-  {%- if fz.worker %}
+  {%- if fz.worker.size > 0 %}
   <h4>{% if page.lang == 'en' %}Worker{% elsif page.lang == 'es' %}Obrera{% else %}工蚁{% endif %}</h4>
   <p>{{ fz.worker }}</p>
   {%- endif %}
-  {%- if fz.nymph %}
+  {%- if fz.nymph.size > 0 %}
   <h4>{% if page.lang == 'en' %}Nymph{% elsif page.lang == 'es' %}Ninfa{% else %}若虫{% endif %}</h4>
   <p>{{ fz.nymph }}</p>
   {%- endif %}
@@ -41,17 +41,17 @@
   <div class="fauna-en"><p>{{ fauna_en_abstract }}</p></div>
   {%- endif %}
 
-  {%- if fz.biology %}
+  {%- if fz.biology.size > 0 %}
   <h3>{% if page.lang == 'en' %}Biology{% elsif page.lang == 'es' %}Biología{% else %}生物学{% endif %}</h3>
   <p>{{ fz.biology }}</p>
   {%- endif %}
 
-  {%- if fz.distribution %}
+  {%- if fz.distribution.size > 0 %}
   <h3>{% if page.lang == 'en' %}Distribution and locality{% elsif page.lang == 'es' %}Distribución y localidad{% else %}分布与产地{% endif %}</h3>
   <p>{{ fz.distribution }}</p>
   {%- endif %}
 
-  {%- if fz.taxonomy_note %}
+  {%- if fz.taxonomy_note.size > 0 %}
   <h3>{% if page.lang == 'en' %}Taxonomic notes{% elsif page.lang == 'es' %}Notas taxonómicas{% else %}分类说明{% endif %}</h3>
   <p>{{ fz.taxonomy_note }}</p>
   {%- endif %}

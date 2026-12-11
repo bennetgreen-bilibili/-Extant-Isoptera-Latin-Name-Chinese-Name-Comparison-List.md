@@ -1,0 +1,48 @@
+{
+ "book_n": "431",
+ "book_name": "庆界象白蚁 Nasutitermes qingjiensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "庆界象白蚊兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "3.80–4.20",
+     "mean": "4.00"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.50–0.60",
+     "mean": "0.55"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.80–1.90",
+     "mean": "1.85"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "0.80–0.90",
+     "mean": "0.85"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.00–1.10",
+     "mean": "1.05"
+    },
+    {
+     "key": "head_width",
+     "value": "1.00–1.20",
+     "mean": "1.10"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 769,
+   "unit": "mm"
+  }
+ ]
+}

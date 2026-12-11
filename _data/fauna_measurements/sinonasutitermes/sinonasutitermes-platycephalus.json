@@ -1,0 +1,90 @@
+{
+ "book_n": "447",
+ "book_name": "扁头华象白蚊 Sinonasutitermes platycephalus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "扁头华象白蚁兵蚁量度( mm}",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_height",
+     "value": "0.84–0.94",
+     "mean": "0.91"
+    },
+    {
+     "key": "nasus_length",
+     "value": "1.09–1.14",
+     "mean": "1.11"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.25–0.29",
+     "mean": "0.26"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.56–0.64",
+     "mean": "0.62"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.58–1.73",
+     "mean": "1.67"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.15–2.26",
+     "mean": "1.61"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1110,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "扁头华象白蚁兵蚁量度( mm}",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_height",
+     "value": "0.74–0.79",
+     "mean": "0.77"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.94–1.04",
+     "mean": "0.99"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.24–0.25",
+     "mean": "0.25"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.50–0.54",
+     "mean": "0.52"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.48–1.62",
+     "mean": "1.51"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.00–1.99",
+     "mean": "1.38"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1110,
+   "unit": "mm"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza es de color rojizo-marrón; las mandíbulas son negro-marrones, mientras que el resto de la estructura, incluyendo las antenas, el pronoto y el labro, presenta un tono amarillo-rojizo; las patas y los tergitos abdominales son de un amarillo pálido. La forma de la cabeza es rectangular, estrechándose gradualmente desde la mitad hacia atrás, con un borde posterior recto y una leve elevación en forma de V acompañada de una depresión superficial en la intersección del frente y el vértice. En el centro del frons hay una cresta transversal; a cada lado de esta se encuentra una cresta prominente; la línea de sutura en forma de Y es claramente visible, y en la región post-cefálica hay dos estrías longitudinales marrones evidentes. El labio superior es semicircular, más ancho que largo, con el ápice curvado y provisto de setas; el margen interno izquierdo posee tres dientes y el derecho dos. Las antenas tienen entre trece y catorce segmentos; el tercer segmento es corto. La mandíbula inferior posterior (post-mandíbula) es ancha en el extremo anterior y estrecha en el posterior, alcanzando más del doble de su ancho máximo en la zona más amplia. El pronoto tiene un ancho aproximadamente igual o ligeramente menor que el ancho de la cabeza; el borde anterior es amplio y excavado, mientras que el borde posterior es ligeramente arqueado con una superficie plana en el centro sin escotadura; la superficie está cubierta dispersamente por pelos de longitudes variables, siendo especialmente escasos en la zona central."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 45"
+    }
+  ]
+}

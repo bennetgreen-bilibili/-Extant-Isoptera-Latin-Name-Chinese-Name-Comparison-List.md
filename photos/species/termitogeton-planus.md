@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: termitogetonidae
 last_modified_at: 2026-10-30
 permalink: "/species/termitogeton-planus/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "termitogeton-planus"
 photo_latin: "Termitogeton planus"

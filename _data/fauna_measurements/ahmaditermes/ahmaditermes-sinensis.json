@@ -1,0 +1,110 @@
+{
+ "book_n": "472",
+ "book_name": "中国钝颚白蚁 Ahmaditermes sinensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "中国钝额白蚊兵蚁量度( mm)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "3.43–4.43",
+     "mean": "4.15"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.54–1.64",
+     "mean": "1.57"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.71–0.75",
+     "mean": "0.71"
+    },
+    {
+     "key": "head_height",
+     "value": "0.57–0.64",
+     "mean": "0.61"
+    },
+    {
+     "key": "head_width",
+     "value": "0.93–1.00",
+     "mean": "0.96"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.14–0.18",
+     "mean": "0.14"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.46–0.54",
+     "mean": "0.50"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.93–1.00",
+     "mean": "0.96"
+    }
+   ],
+   "src_file": "901-989.txt",
+   "src_line": 192,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "中国钝额白蚊兵蚁量度( mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "3.29–3.58",
+     "mean": "3.43"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.36–1.43",
+     "mean": "1.39"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.68",
+     "mean": "0.68"
+    },
+    {
+     "key": "head_height",
+     "value": "0.54",
+     "mean": "0.54"
+    },
+    {
+     "key": "head_width",
+     "value": "0.71–0.79",
+     "mean": "0.79"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.11",
+     "mean": "0.11"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.36–0.39",
+     "mean": "0.39"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.71–0.75",
+     "mean": "0.75"
+    }
+   ],
+   "src_file": "901-989.txt",
+   "src_line": 192,
+   "unit": "mm"
+  }
+ ]
+}

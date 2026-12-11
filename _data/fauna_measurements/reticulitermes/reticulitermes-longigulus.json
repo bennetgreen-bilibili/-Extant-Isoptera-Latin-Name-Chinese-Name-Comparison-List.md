@@ -1,0 +1,140 @@
+{
+ "book_n": "180",
+ "book_name": "长须散白蚁 Reticulitermes longigulus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.82–1.91",
+     "mean": "1.88"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.46–0.48",
+     "mean": "0.48"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.05–1.10",
+     "mean": "1.08"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.18–0.20",
+     "mean": "0.18"
+    },
+    {
+     "key": "head_height",
+     "value": "0.94–0.97",
+     "mean": "0.95"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.51–0.55",
+     "mean": "0.54"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.35–0.43",
+     "mean": "0.40"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.44–0.48",
+     "mean": "0.46"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.33–0.36",
+     "mean": "0.34"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.79–0.84",
+     "mean": "0.81"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.95–1.05",
+     "mean": "1.03"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.90–0.96",
+     "mean": "0.94"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.33–1.42",
+     "mean": "1.38"
+    }
+   ],
+   "src_file": "401-500.txt",
+   "src_line": 1265,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "成虫量度(mm) (雌雄各2)",
+   "label_en": "Imago measurements",
+   "label_es": "Medidas de imago",
+   "label_zh": "成虫量度",
+   "rows": [
+    {
+     "key": "body_length_with_wings",
+     "value": "9.94–10.44",
+     "mean": null
+    },
+    {
+     "key": "ocellus_length",
+     "value": "0.05–0.07",
+     "mean": null
+    },
+    {
+     "key": "body_length",
+     "value": "5.76–6.82",
+     "mean": null
+    },
+    {
+     "key": "head_length_labrum_tip",
+     "value": "1.35–1.43",
+     "mean": null
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "0.95–1.05",
+     "mean": null
+    },
+    {
+     "key": "head_width_with_eyes",
+     "value": "1.02–1.07",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "0.97–1.02",
+     "mean": null
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "0.20–0.23",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.15–1.24",
+     "mean": null
+    }
+   ],
+   "src_file": "401-500.txt",
+   "src_line": 1277,
+   "unit": "mm"
+  }
+ ]
+}

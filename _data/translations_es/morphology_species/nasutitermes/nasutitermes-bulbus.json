@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza de esta subespecie es en forma de pera, más ancha que larga; la mitad posterior es ligeramente plana y el centro presenta una leve concavidad. La cara es negra y cubierta de pelos finos; el foramen frontal es notable y se extiende hacia la parte superior de la cabeza. El labro superior es más ancho que largo, con el borde anterior arqueado en el centro; las mandíbulas son curvas y el ángulo externo usualmente carece de espinas dentadas, aunque ocasionalmente se observan excepciones. Las antenas tienen trece segmentos; el segundo segmento tiene una longitud aproximada al cuarto, mientras que este último es mayor que el tercero. El pronoto presenta forma de silla de montar y está fuertemente esclerificado. Los tergitos y esternitos del abdomen están dispersamente cubiertos de pelos finos; el color general es más pálido, con la cabeza de tonos amarillo-marrón y una región nasal negra, mientras que el borde anterior del pronoto es de color negro-marrón."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 406"
+    }
+  ]
+}

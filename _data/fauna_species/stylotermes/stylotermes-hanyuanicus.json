@@ -1,13 +1,13 @@
 {
  "alate": "",
- "biology": "标本采自油桐树。",
+ "biology": "该物种寄主植物为油桐树（Vermicia fordii）。",
  "book_n": 229,
  "book_name": "汉源杆白蚁 Stylotermes hanyuanicus",
  "book_ref": "（原书第 229 号条目）",
- "distribution": "四川汉源。",
- "en": "The available account gives no morphological description for this species; only the name, a locality in Sichuan and the host plant are recorded, together with figure references not reproduced here. No soldier or alate characters are therefore asserted. The entry is retained to document the name and its recorded occurrence within Stylotermes, and the morphological fields are deliberately left empty rather than supplied from other species.",
+ "distribution": "分布于四川省汉源县地区。",
+ "en": "The soldier caste exhibits a brownish-red head and abdomen, with the pronotum displaying a brown hue. The head capsule is rectangular in shape, featuring a slightly protruding clypeus and a square-like labrum. The mandibles are notably curved at the apex, while the inner margin of the submentum bears nine setae. Antennae consist of fourteen to fifteen segments, where the first segment is nearly twice as long as the second. The pronotum shows a distinct central depression along the anterior margin and a shallow concavity centrally on the posterior edge, with a clear midline and approximately thirty hairs distributed across the medial area.",
  "nymph": "",
- "soldier": "",
+ "soldier": "兵蚁头部呈褐红色，前胸背板为褐色，腹部则显淡褐色。头壳形态长方形，囟部微隆起。上唇近似方形结构。上颚末端弯曲度较大，下颚内颚下缘具毛九根。触角共十四至十五节，第一节长度约为第二节的近两倍。前胸背板前缘中央凹陷处陷洼明显，后缘中央呈浅凹状，中线清晰可辨，中区分布毛发约三十根。",
  "taxonomy_note": "",
  "worker": ""
 }

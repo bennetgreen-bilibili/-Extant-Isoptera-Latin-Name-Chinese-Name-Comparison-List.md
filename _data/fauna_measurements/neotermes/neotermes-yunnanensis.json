@@ -1,0 +1,83 @@
+{
+ "book_n": "65",
+ "book_name": "云南新白蚁 Neotermes yunnanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "云南新白蚁兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "postmentum_max_width",
+     "value": "0.79",
+     "mean": "0.79"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "3.27",
+     "mean": "3.27"
+    },
+    {
+     "key": "head_max_width",
+     "value": "2.12",
+     "mean": "2.12"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "1.11",
+     "mean": "1.11"
+    },
+    {
+     "key": "head_height",
+     "value": "1.68",
+     "mean": "1.68"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.91",
+     "mean": "0.91"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.33",
+     "mean": "0.33"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "2.32",
+     "mean": "2.32"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.49",
+     "mean": "0.49"
+    },
+    {
+     "key": "hind_femur_length",
+     "value": "1.38",
+     "mean": "1.38"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.75",
+     "mean": "1.75"
+    },
+    {
+     "key": "hind_femur_width",
+     "value": "0.54",
+     "mean": "0.54"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.53",
+     "mean": "1.53"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 1507,
+   "unit": "mm"
+  }
+ ]
+}

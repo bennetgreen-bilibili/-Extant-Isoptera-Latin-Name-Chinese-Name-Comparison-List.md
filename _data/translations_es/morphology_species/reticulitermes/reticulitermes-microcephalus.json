@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza es de color amarillo pálido; las mandíbulas son de color rojizo-marrón. La superficie del caparazón cefálico presenta una pubescencia escasa y tiene forma rectangular en conjunto. El índice de anchura cefálica oscila entre 0,62 y 0,63; los lados son casi paralelos y se extienden ligeramente hacia atrás, con un borde posterior amplio y redondeado. La cresta frontal está prominentemente elevada; el labro presenta una característica en forma de lanza, su extremo es triangular y posee pelos terminales pero carece de pelos latero-terminales. Las mandíbulas son delgadas y estrechas, con el ápice fino y ligeramente curvado; su longitud es aproximadamente igual al ancho cefálico o 0,64 veces la longitud del caparazón cefálico. Antenas de 14 segmentos. La zona amplia del submentón comienza en la quinta parte del segmento anterior; el borde anterolateral es casi trapezoidal, ligeramente cóncavo en el medio, con lados casi paralelos y un índice de contracción de la cintura de 0,38. El pronoto es aproximadamente reniforme; su ancho es unas 1,67 veces mayor que su longitud; la depresión central del borde anterior es poco profunda y amplia, mientras que los lados junto con el borde posterior forman un arco amplio; el borde posterior es básicamente recto en el centro, con unos 30 pelos en la zona media."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 182"
+    }
+  ]
+}

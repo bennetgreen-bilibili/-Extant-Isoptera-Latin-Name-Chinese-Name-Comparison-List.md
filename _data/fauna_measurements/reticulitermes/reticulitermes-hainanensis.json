@@ -1,0 +1,160 @@
+{
+ "book_n": "120",
+ "book_name": "海南散白蚁 Reticulitermes",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.21–2.47",
+     "mean": "2.40"
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.53–0.59",
+     "mean": "0.57"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.43–1.53",
+     "mean": "1.46"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.15–0.19",
+     "mean": "0.17"
+    },
+    {
+     "key": "head_height",
+     "value": "1.11–1.25",
+     "mean": "1.14"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.66–0.72",
+     "mean": "0.68"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.55–0.62",
+     "mean": "0.59"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.58–0.68",
+     "mean": "0.61"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.43–0.47",
+     "mean": "0.45"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.05–1.25",
+     "mean": "1.11"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.33–1.41",
+     "mean": "1.37"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.19–1.30",
+     "mean": "1.24"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.77–1.93",
+     "mean": "1.83"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 1427,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "成虫量度( mm)",
+   "label_en": "Imago measurements",
+   "label_es": "Medidas de imago",
+   "label_zh": "成虫量度",
+   "rows": [
+    {
+     "key": "body_length_with_wings",
+     "value": "11.01–11.72",
+     "mean": null
+    },
+    {
+     "key": "body_length",
+     "value": "7.72–8.00",
+     "mean": null
+    },
+    {
+     "key": "ocellus_eye_distance",
+     "value": "0.04–0.06",
+     "mean": null
+    },
+    {
+     "key": "head_length_labrum_tip",
+     "value": "1.43–1.57",
+     "mean": null
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.05–1.15",
+     "mean": null
+    },
+    {
+     "key": "eye_head_lower_margin",
+     "value": "0.18–0.23",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.66–0.69",
+     "mean": null
+    },
+    {
+     "key": "head_width_with_eyes",
+     "value": "1.25–1.35",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.01–1.07",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "1.07–1.14",
+     "mean": null
+    },
+    {
+     "key": "forewing_scale_length",
+     "value": "0.88–0.94",
+     "mean": null
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "0.18–0.28",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.39–1.52",
+     "mean": null
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 1436,
+   "unit": "mm"
+  }
+ ]
+}

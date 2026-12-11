@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: kalotermitidae
 last_modified_at: 2026-10-30
 permalink: "/species/cryptotermes-brevis/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "cryptotermes-brevis"
 photo_latin: "Cryptotermes brevis"

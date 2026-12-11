@@ -1,13 +1,13 @@
 {
  "alate": "",
- "biology": "寄主记录为黄葛树（Ficus lacor）。",
+ "biology": "该物种寄主植物为黄葛树（Ficus lacor Buch.-Ham.）。",
  "book_n": 37,
  "book_name": "直颚树白蚁 Glyptotermes orthognathus",
  "book_ref": "（原书第 37 号条目）",
- "distribution": "四川（达县）、重庆。",
- "en": "No soldier or alate description could be recovered from the source text for this species; only the distribution (Daxian in Sichuan and Chongqing) and the host tree Ficus lacor are recorded. Any morphological summary would therefore be unsupported by the original account, and none is offered here.",
+ "distribution": "分布于四川达县及重庆地区。",
+ "en": "The soldier caste of the straight-jawed tree termite exhibits a cylindrical head with nearly parallel sides and a broadly rounded posterior margin. The frontal surface is slightly concave, showing a distinct Y-suture and an approximately forty-five-degree front slope. The mandibles are dark purplish-brown, surpassing half the head length on the left side, while the clypeus is rounded and incompletely covering the mandibles. The antennae consist of ten to eleven segments, with the second segment being the shortest. The pronotum is narrower than the head, featuring a wide V-shaped anterior emargination and a deep central notch on the posterior margin. Coloration ranges from yellowish-brown on the head to pale yellowish-white on the thorax and abdomen.",
  "nymph": "",
- "soldier": "",
+ "soldier": "头部呈圆柱状，两侧近乎平行，后缘宽阔且圆钝。侧面观察时，额顶背侧角无明显突起，额面呈现浅凹状，Y 形缝合线隐约可见，额坡角度约为四十五度，头背缘中段较平直，复眼略微突出。上唇端部圆润，仅覆盖上颚不到一半长度；上颚末端细直，左侧上颚长度超过头壳长的一半，触角由十至十一节组成，第二节最短，第三节较长或略长于第二节。后颏最宽处位于前三分之一部位，腰部区域处于后四分之一之后。前胸背板窄于头部，前缘呈宽阔 V 形浅凹陷，侧缘与后缘共同构成宽弧形，后缘中央具有深缺刻，两前侧角稍显不对称。体色方面，头部黄褐色，额面较淡，上颚紫褐色，上唇、触角为淡黄褐色，前胸背板及腹部呈淡黄白色，足部腿节与胫节同腹部颜色，跗节则为黄色。",
  "taxonomy_note": "",
  "worker": ""
 }

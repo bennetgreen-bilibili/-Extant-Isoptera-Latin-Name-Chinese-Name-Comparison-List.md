@@ -31,7 +31,30 @@
  },
  "isTypeSpecies": false,
  "latin": "Hypotermes bawanensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头部呈黄褐色，后半部略染烟色，上唇末端至唇基纵列七对毛发且显黄色，触角亦为黄色，其上十七节中第三节最短，第二节长约其两倍。",
+     "头顶仅存少量长毛，后颏粗壮微弧，前胸背板浅黄褐，前半略翘起伴中线隆起，前缘中央呈 V 形深凹，后缘同样具凹陷，腹部及足部皆显浅黄色。"
+    ],
+    "mandibles": [
+     "上颚赤褐，左上者具三缘齿而第三齿尖内弯，右上者基部有小尖突并伴内缘深凹，整体轮廓近椭圆，唇部钝舌状长宽相当且两侧弧形外凸。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "hypotermes",
+  "latin": "Hypotermes bawanensis",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 284 号条目（601-700.txt 第 306 行）"
+  },
+  "status": "ok",
+  "zh": "坝湾地白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hypotermes-bawanensis/",
  "rank": "species",
  "subspecies": [],

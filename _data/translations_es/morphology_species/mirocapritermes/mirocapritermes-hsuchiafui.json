@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "El individuo presenta un tono amarillento pálido en la cabeza; la base de las mandíbulas y el mento posterior son de color más oscuro, mientras que la región detrás del lóbulo frontal es de blanco sucio con una sutura longitudinal central indistinta. El labro es de color blanco lechoso y las mandíbulas son de púrpura marrón. El cuerpo está densamente cubierto de pelos finos; el margen del lóbulo frontal posee numerosos setas mezcladas con pelos gruesos. La cabeza tiene forma casi rectangular, con la región frontal proyectada hacia adelante; vista lateralmente, el extremo del lóbulo frontal es redondeado y los poros glandulares frontales se encuentran por debajo de él. Las antenas tienen catorce segmentos, siendo el primero el más largo, con una longitud casi igual a la suma de los segundos, terceros y cuartos segmentos, donde el segundo y tercer segmentos son de igual longitud. La mandíbula izquierda superior se curva moderadamente hacia arriba desde la base hasta aproximadamente la quinta parte de su altura, desviándose hacia la izquierda antes de enderezarse gradualmente; la mandíbula derecha superior es más corta que la izquierda, y la zona más ancha del mento posterior está desplazada hacia adelante. El escutelo del pronoto tiene forma de silla de montar, con bordes anterior y posterior arqueados, presentando una leve concavidad en el centro del borde posterior."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 352"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "book_n": "362",
+ "book_name": "小华扭白蚁 Sinocapritermesparvulus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "小华扭白蚊兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_mandibles",
+     "value": "2.50–2.68",
+     "mean": "2.57"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.15–1.21",
+     "mean": "1.18"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.20–0.25",
+     "mean": "0.23"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.60–0.68",
+     "mean": "0.65"
+    }
+   ],
+   "src_file": "701-800.txt",
+   "src_line": 753,
+   "unit": "mm"
+  }
+ ]
+}

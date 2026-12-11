@@ -1,0 +1,132 @@
+{
+ "book_n": "440",
+ "book_name": "奇异华象白蚁 Sinonasutitermes admirabilis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "奇异华象白蚁兵蚁量度( mm}",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "2.28",
+     "mean": "2.28"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.86",
+     "mean": "0.86"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.45",
+     "mean": "1.45"
+    },
+    {
+     "key": "head_height",
+     "value": "0.87",
+     "mean": "0.87"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.35",
+     "mean": "0.35"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.87",
+     "mean": "1.87"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 942,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "奇异华象白蚁兵蚁量度( mm}",
+   "label_en": "Medium soldier measurements",
+   "label_es": "Medidas de soldado mediano",
+   "label_zh": "中兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "2.04–2.14",
+     "mean": "2.10"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.83–0.87",
+     "mean": "0.85"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.28–1.36",
+     "mean": "1.33"
+    },
+    {
+     "key": "head_height",
+     "value": "0.78–0.83",
+     "mean": "0.80"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.28–0.29",
+     "mean": "0.29"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.59–1.70",
+     "mean": "1.65"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 942,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "奇异华象白蚁兵蚁量度( mm}",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "1.85–1.90",
+     "mean": "1.89"
+    },
+    {
+     "key": "nasus_length",
+     "value": "0.81–0.85",
+     "mean": "0.84"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.93–1.07",
+     "mean": "1.00"
+    },
+    {
+     "key": "head_height",
+     "value": "0.64–0.66",
+     "mean": "0.65"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.21–0.22",
+     "mean": "0.22"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.35–1.42",
+     "mean": "1.40"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 942,
+   "unit": "mm"
+  }
+ ]
+}

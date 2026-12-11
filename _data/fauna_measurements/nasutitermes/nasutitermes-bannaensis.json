@@ -1,0 +1,48 @@
+{
+ "book_n": "405",
+ "book_name": "版纳象白蚁 Nasutitermes bannaensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "版纳象白蚊兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.80–1.84",
+     "mean": "1.83"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.26–0.28",
+     "mean": "0.27"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "1.10–1.18",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.13–1.19",
+     "mean": "1.15"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.53–0.57",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.36–1.45",
+     "mean": null
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 366,
+   "unit": "mm"
+  }
+ ]
+}

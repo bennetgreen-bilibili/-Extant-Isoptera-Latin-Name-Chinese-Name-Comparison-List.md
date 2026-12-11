@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeza de color marrón oscuro con las mánibus de tono amarillo-marrón; el tórax posterior presenta una coloración intermedia. Las antenas son de base marrón claro y resto amarillento pálido; el labro superior y la base de las mandíbulas muestran tonos amarillo-marrón o rojizo-marrón, oscureciéndose a negro-marrón en el ápice; el cuerpo está cubierto por pelos finos y dispersos. La cabeza tiene forma casi rectangular con márgenes laterales rectos; la frente anterior se inclina hacia adelante y posee una surco longitudinal que se extiende hasta la línea media. Los compuestos son elípticos, convexos y semitransparentes blancos; los ocelos están ausentes. Las antenas tienen dieciséis segmentos; el primer segmento está cubierto por un lóbulo desarrollado en forma de cuña, el tercer segmento es cónico invertido y ligeramente más largo que el segundo, el cuarto segmento es el más corto, y los siguientes aumentan progresivamente de longitud. El labro superior presenta una protuberancia casi cuadrada y ancha, con bordes paralelos, redondeados anteriormente y planos posteriormente. Las mandíbulas son cortas y gruesas; la base está ligeramente elevada en forma recta y el extremo es curvado; el lado izquierdo tiene cinco dientes mientras que el derecho tiene dos dientes y es más largo. El maxilar posterior es de forma bastón, proyectándose hacia adelante; visto lateralmente se divide en dos lóbulos anterior y posterior. La placa dorsal del pronoto es casi cuadrada con ángulos redondeados; su ancho equivale al de la cabeza; el borde dorsal es recto con una leve convexidad en el extremo anterior, y el borde anterior está hundido sin llegar hasta la mitad. Las patas son cortas y delgadas; los tibias presentan un patrón de espinas 3:3:3; los tarsos tienen cuatro segmentos."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 60"
+    }
+  ]
+}

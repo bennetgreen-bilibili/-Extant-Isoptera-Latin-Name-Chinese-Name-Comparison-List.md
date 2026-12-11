@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: termitidae
 last_modified_at: 2026-10-30
 permalink: "/es/species/amitermes-eucalypti/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: species
 photo_id: "amitermes-eucalypti"
 photo_latin: "Amitermes eucalypti"

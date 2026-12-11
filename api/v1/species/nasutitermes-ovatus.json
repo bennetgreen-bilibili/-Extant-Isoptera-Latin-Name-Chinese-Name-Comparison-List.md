@@ -31,7 +31,38 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes ovatus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角十二节，第三节略长于第二节，第二与第四节长度相近。",
+     "体色方面，头部及触角棕黄，鼻区赤褐且基部较浅。"
+    ],
+    "head": [
+     "头部近卵圆形，纵长逾宽，后缘中部最宽且圆润或微平。",
+     "侧面观之，鼻管与头顶基本平行于下唇边缘，显著延长呈管状。",
+     "体色方面，头部及触角棕黄，鼻区赤褐且基部较浅。"
+    ],
+    "mandibles": [
+     "上颚前端具尖刺。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍状，前后分界成直角，缘无凹刻，前部深其余黄。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes ovatus",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 428 号条目（801-900.txt 第 702 行）"
+  },
+  "status": "ok",
+  "zh": "卵头象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-ovatus/",
  "rank": "species",
  "subspecies": [],

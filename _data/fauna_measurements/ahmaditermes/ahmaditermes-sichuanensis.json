@@ -1,0 +1,43 @@
+{
+ "book_n": "471",
+ "book_name": "四川钝颚白蚊 Ahmaditermes sichuanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "四川钝颚白蚊兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.52–1.62",
+     "mean": null
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "0.91–0.97",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.37–0.47",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.87–0.97",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "0.82–0.90",
+     "mean": "0.85"
+    }
+   ],
+   "src_file": "901-989.txt",
+   "src_line": 179,
+   "unit": "mm"
+  }
+ ]
+}

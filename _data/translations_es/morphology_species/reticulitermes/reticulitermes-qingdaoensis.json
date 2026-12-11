@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza presenta un tinte amarillo-marrón, mientras que las mandíbulas muestran tonalidades marrón-rojizas. El escapo capite está cubierto esparsamente de pelos finos; su contorno es alargado y los lados son casi paralelos o ligeramente divergentes hacia atrás, formando un arco amplio en la unión del margen posterior con los ángulos laterales. La región frontal se eleva ligeramente, alcanzando una altura aproximadamente igual al margen posterior, con una leve concavidad detrás del ápice. El labro es corto y aguzado como una lanza, terminando en un lóbulo estrecho y redondeado que sobresale; además de los pelos terminales notables, el subápice posee pelos muy finos, sin formar grupos pilosos en el resto de la superficie. Las mandíbulas son robustas y fuertes, con el ápice claramente curvado y una estructura en forma de cresta bien definida en la base. El antena está compuesto por dieciséis segmentos. La región submentoniana ancha se ubica en la quinta parte del segmento anterior, con transiciones arqueadas a ambos lados de la cintura. El pronoto presenta depresiones centrales significativas en los márgenes anterior y posterior; sus lados se inclinan abruptamente hacia atrás, y la zona de la sutura media carece de pelos largos."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 208"
+    }
+  ]
+}

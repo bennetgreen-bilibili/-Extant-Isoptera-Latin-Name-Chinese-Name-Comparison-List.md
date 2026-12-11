@@ -1,0 +1,16 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The head is yellowish-brown while the mandibles are reddish-brown, covered with sparse hairs. The head capsule is roughly rectangular with a width index ranging from 0.53 to 0.57; its sides are nearly parallel and slightly narrower posterior to the antennae, featuring a straight median posterior margin and broadly rounded posterolateral angles. The frontal peak is prominent with very shallow interfrontal sulci. The labrum is tongue-shaped with a blunt apex bearing apical and subapical hairs, alongside shorter lateral marginal hairs. Mandibles are relatively curved at the tip with visible basal peaks, measuring 0.50 to 0.54 times head length or 0.90 to 0.94 times head width. The antennae consist of 16 to 18 segments. The submentum's wide area lies within the anterior fifth, parallel before abruptly expanding, with a narrow waist region showing indices between 0.32 and 0.35. The pronotum is trapezoidal, wider than long by a factor of 1.53 to 1.69, featuring a central V-shaped emargination anteriorly and shallow median posterior concavity, bearing approximately twenty hairs in the middle zone."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 157"
+    }
+  ]
+}

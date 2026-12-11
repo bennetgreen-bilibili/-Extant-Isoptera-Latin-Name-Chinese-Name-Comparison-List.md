@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La casta soldado presenta una cabeza de color naranja-amarillo con mandíbulas marrones que muestran un tinte rojizo y ligera transparencia. El pronoto y las patas son de amarillo pálido, mientras que la cápsula cefálica está escasamente cubierta de pelos. Morfológicamente, la cabeza es rectangular con lados paralelos y un margen posterior redondeado. En vista lateral, el surco frontal es prominente; dorsalmente forma una sola cresta con una cima casi plana y una hendidura poco profunda que se conecta con la fontanela frontal detrás de la cresta. El labro es lanceolado con un ápice estrecho y redondeado que porta pelos apicales y subapicales, pero carece de setas latero-apicales. Las mandíbulas son delgadas y ligeramente rectas en el extremo, siendo la mandíbula izquierda de 0.50 a 0.62 veces la longitud cefálica o de 0.89 a 1.05 veces el ancho cefálico. Las antenas constan de dieciséis a diecisiete segmentos. La placa postmental es estrecha y alargada, aproximadamente ocho a once veces el ancho de la cintura, con un índice de contracción de la cintura entre 0.30 y 0.40. El ancho del pronoto oscila entre 1.40 y 1.66 veces su longitud, presentando un margen anterior en forma de V poco profunda con una incisión central distintiva y lados que se inclinan pronunciadamente hacia el posterior. Existe una concavidad notable en el centro del margen posterior, portando más de treinta pelos largos en la región media."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 160"
+    }
+  ]
+}

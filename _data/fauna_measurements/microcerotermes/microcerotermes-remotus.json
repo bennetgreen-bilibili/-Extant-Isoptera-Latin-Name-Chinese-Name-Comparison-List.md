@@ -1,0 +1,68 @@
+{
+ "book_n": "255",
+ "book_name": "天涯锯白蚊 Microcerotermes remotus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "大、小兵蚁量度",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.48–1.75",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.87–1.00",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "0.80–0.90",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.10–1.28",
+     "mean": null
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.84–1.00",
+     "mean": null
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.32–0.35",
+     "mean": null
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.20–0.24",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.32–0.38",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.60–0.68",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.72–0.85",
+     "mean": null
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 1278,
+   "unit": "mm"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "book_n": "256",
+ "book_name": "菱巢锯白蚁 Microcerotermes rhombinidus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_max_width",
+     "value": "0.72–0.84",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "0.63–0.75",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.71–0.76",
+     "mean": null
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.69–0.85",
+     "mean": null
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.28–0.31",
+     "mean": null
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.18–0.21",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.26–0.32",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.44–0.52",
+     "mean": null
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.56–0.66",
+     "mean": null
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 1304,
+   "unit": "mm"
+  }
+ ]
+}

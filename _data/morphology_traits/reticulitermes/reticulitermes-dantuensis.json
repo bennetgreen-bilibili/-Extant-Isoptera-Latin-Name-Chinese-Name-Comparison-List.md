@@ -1,15 +1,34 @@
 {
  "basis": "species",
- "castes": {},
- "diagnosis": [
-  "原书属名字母残缺，作 Reticuliter mes，实即散白蚁属 Reticulitermes，与本站现用属名相同。"
- ],
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角结构清晰共十四至十五节；"
+   ],
+   "color": [
+    "此兵蚁头壳呈淡黄褐色且形态长方形，阔指数约 0.68，两侧中段向外扩展而后至后缘宽圆，额峰显著隆起；",
+    "腹部通体黄色；"
+   ],
+   "head": [
+    "上颚赤褐色且末端细直，其长度约为头壳长的 0.60 倍及头宽的 0.89 倍，具端毛而缺侧端毛，状似钝矛并透明微圆；",
+    "前胸背板橙黄色、明显窄于头部，前后缘平直且前缘凹刻宽深后缘较浅；"
+   ],
+   "postmentum": [
+    "后颏较短宽，腰缩指数约 0.41。"
+   ],
+   "pronotum": [
+    "前胸背板橙黄色、明显窄于头部，前后缘平直且前缘凹刻宽深后缘较浅；"
+   ]
+  }
+ },
+ "diagnosis": [],
  "genus": "reticulitermes",
  "latin": "Reticulitermes dantuensis",
  "source": {
-  "citation": "《中国动物志·昆虫纲 第十七卷 等翅目》（黄复生等，2000）",
-  "locator": "（原书第 165 号条目）"
+  "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+  "id": "S0003",
+  "locator": "第 165 号条目（401-500.txt 第 881 行）"
  },
- "status": "no_source",
+ "status": "ok",
  "zh": "丹徒散白蚁"
 }

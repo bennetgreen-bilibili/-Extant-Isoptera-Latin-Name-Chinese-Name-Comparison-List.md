@@ -1,0 +1,90 @@
+{
+ "book_n": "457",
+ "book_name": "祁门奇象白蚊 Mironasutitermes qimenensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "祁门奇象白蚊大小兵蚊量度( mm)",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "2.00–2.04",
+     "mean": "2.02"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "1.17–1.25",
+     "mean": "1.21"
+    },
+    {
+     "key": "head_width",
+     "value": "1.30–1.32",
+     "mean": "1.31"
+    },
+    {
+     "key": "head_height",
+     "value": "0.81",
+     "mean": "0.81"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.70–0.74",
+     "mean": "0.72"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.55",
+     "mean": "1.55"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1366,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "祁门奇象白蚊大小兵蚊量度( mm)",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.84–1.88",
+     "mean": "1.86"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "1.00–1.05",
+     "mean": "1.02"
+    },
+    {
+     "key": "head_width",
+     "value": "1.10–1.14",
+     "mean": "1.12"
+    },
+    {
+     "key": "head_height",
+     "value": "0.60–0.70",
+     "mean": "0.67"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.57–0.60",
+     "mean": "0.59"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.15–1.30",
+     "mean": "1.23"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1366,
+   "unit": "mm"
+  }
+ ]
+}

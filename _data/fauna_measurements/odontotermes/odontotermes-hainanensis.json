@@ -1,0 +1,95 @@
+{
+ "book_n": "269",
+ "book_name": "海南土白蚁 Odontotermes hainanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "海南土白蚁兵蚁量度( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.13–1.37",
+     "mean": null
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.50–0.57",
+     "mean": null
+    },
+    {
+     "key": "head_width",
+     "value": "0.95–1.17",
+     "mean": null
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.43–0.51",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "0.77–0.84",
+     "mean": null
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.68–0.91",
+     "mean": null
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 1565,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "海南土白蚊有翅成虫量度( mm)",
+   "label_en": "Alate measurements",
+   "label_es": "Medidas de alado",
+   "label_zh": "有翅成虫量度",
+   "rows": [
+    {
+     "key": "body_length_with_wings",
+     "value": "25.00",
+     "mean": "25.00"
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "0.45–0.52",
+     "mean": null
+    },
+    {
+     "key": "body_length_without_wings",
+     "value": "12.50",
+     "mean": "12.50"
+    },
+    {
+     "key": "ocellus_long_diameter",
+     "value": "0.20–0.25",
+     "mean": null
+    },
+    {
+     "key": "wing_length",
+     "value": "21.00",
+     "mean": "21.00"
+    },
+    {
+     "key": "ocellus_eye_distance",
+     "value": "0.31–0.34",
+     "mean": null
+    },
+    {
+     "key": "head_width_with_eyes",
+     "value": "2.27–2.33",
+     "mean": null
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 1570,
+   "unit": "mm"
+  }
+ ]
+}

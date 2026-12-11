@@ -1,0 +1,16 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The head is pale yellowish-brown, while the mandibles are reddish-brown. The pronotum appears orange-yellow and the abdomen yellow. The head capsule is rectangular with a width index of approximately 0.68, slightly expanded in the middle of the sides and rounded posteriorly. A prominent frontal peak rises on the head. The labrum is bluntly spear-shaped with a rounded transparent tip bearing apical hairs but lacking lateral tips. Mandibles are fine and straight at the apex, measuring about 0.60 times the head length and 0.89 times the head width. Antennae consist of fourteen to fifteen segments. The submentum is short and wide with a waist reduction index around 0.41. The pronotum is distinctly narrower than the head with straight anterior and posterior margins; the anterior margin features a deep, wide incision while the posterior margin is shallower."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 165"
+    }
+  ]
+}

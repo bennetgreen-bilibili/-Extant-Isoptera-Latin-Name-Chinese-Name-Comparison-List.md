@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La cabeza es subovada, más larga que ancha; su margen posterior es el más ancho en la zona media y redondeado o ligeramente plano. En vista lateral, la trompa es paralela al borde del labio inferior y se extiende notablemente formando un tubo. Las antenas tienen doce segmentos; el tercer segmento es ligeramente más largo que el segundo, mientras que los segundos y cuartos son de longitud similar. Las mandíbulas presentan una espina aguda en su extremo anterior. En cuanto al color corporal, la cabeza y las antenas son marrón amarillento, la región nasal es rojiza-marrón con una base más clara. El pronoto tiene forma de silla de montar, con límites anteriores y posteriores formando ángulos rectos; el margen carece de escotaduras, siendo la parte anterior oscura y el resto amarilla. El abdomen es delgado."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 428"
+    }
+  ]
+}

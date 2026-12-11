@@ -1,0 +1,105 @@
+{
+ "book_n": "6",
+ "book_name": "海南堆砂白蚁 Cryptotermes hainanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "海南堆砂白蚁兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.61–1.66",
+     "mean": null
+    },
+    {
+     "key": "head_height",
+     "value": "0.72–0.74",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.60–0.64",
+     "mean": null
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.61–0.66",
+     "mean": "0.63"
+    },
+    {
+     "key": "head_width",
+     "value": "1.10–1.15",
+     "mean": "1.12"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.02–1.13",
+     "mean": "1.06"
+    }
+   ],
+   "src_file": "101-200.txt",
+   "src_line": 1257,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "海南堆砂白蚁4个有翅成虫量度 ( mm)",
+   "label_en": "Alate measurements",
+   "label_es": "Medidas de alado",
+   "label_zh": "有翅成虫量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "0.89–0.94",
+     "mean": null
+    },
+    {
+     "key": "eye_short_diameter",
+     "value": "0.26–0.28",
+     "mean": null
+    },
+    {
+     "key": "ocellus_long_diameter",
+     "value": "0.27",
+     "mean": "0.27"
+    },
+    {
+     "key": "head_width_with_eyes",
+     "value": "0.96–0.99",
+     "mean": "0.98"
+    },
+    {
+     "key": "ocellus_short_diameter",
+     "value": "0.06–0.07",
+     "mean": "0.06"
+    },
+    {
+     "key": "head_width",
+     "value": "0.84–0.87",
+     "mean": null
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.56–0.60",
+     "mean": "0.58"
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "0.30–0.32",
+     "mean": "0.31"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.94–0.99",
+     "mean": "0.96"
+    }
+   ],
+   "src_file": "101-200.txt",
+   "src_line": 1264,
+   "unit": "mm"
+  }
+ ]
+}

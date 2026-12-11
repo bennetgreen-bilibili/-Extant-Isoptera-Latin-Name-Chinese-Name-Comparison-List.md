@@ -1,0 +1,170 @@
+{
+ "book_n": "73",
+ "book_name": "橄榄坝长鼻白蚊 Schdorhinotermes ganlanbaensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "橄榄坝长鼻白蚁兵蚁量度 (mm}",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.30–4.40",
+     "mean": "4.35"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.05",
+     "mean": "1.05"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.45–0.47",
+     "mean": "0.46"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.57–1.60",
+     "mean": "1.58"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.30",
+     "mean": "0.30"
+    },
+    {
+     "key": "head_width_mandible_base",
+     "value": "1.05",
+     "mean": "1.05"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.60",
+     "mean": "0.60"
+    },
+    {
+     "key": "head_width",
+     "value": "1.42",
+     "mean": "1.42"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.87",
+     "mean": "0.87"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "0.85–0.90",
+     "mean": "0.87"
+    },
+    {
+     "key": "head_height",
+     "value": "0.95–0.97",
+     "mean": "0.96"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "0.90–0.92",
+     "mean": "0.91"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.02",
+     "mean": "1.02"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.30–1.32",
+     "mean": "1.31"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 272,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "橄榄坝长鼻白蚁兵蚁量度 (mm}",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "2.00–3.70",
+     "mean": "2.85"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.50–0.57",
+     "mean": "0.56"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.30–0.32",
+     "mean": "0.31"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "0.85–0.92",
+     "mean": "0.88"
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.27",
+     "mean": "0.27"
+    },
+    {
+     "key": "head_width_mandible_base",
+     "value": "0.55–0.57",
+     "mean": "0.56"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.41–0.42",
+     "mean": "0.42"
+    },
+    {
+     "key": "head_width",
+     "value": "0.75–0.92",
+     "mean": "0.83"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.57–0.62",
+     "mean": "0.60"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "0.55–0.60",
+     "mean": "0.57"
+    },
+    {
+     "key": "head_height",
+     "value": "0.57–0.60",
+     "mean": "0.58"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "0.60–0.62",
+     "mean": "0.61"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.60–0.72",
+     "mean": "0.66"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.95",
+     "mean": "0.95"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 272,
+   "unit": "mm"
+  }
+ ]
+}

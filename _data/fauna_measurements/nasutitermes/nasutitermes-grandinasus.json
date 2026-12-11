@@ -1,0 +1,53 @@
+{
+ "book_n": "418",
+ "book_name": "大鼻象白蚊 Nasutitermes grandinasus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "大鼻象白蚁兵蚁量度",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.22–5.00",
+     "mean": "4.67"
+    },
+    {
+     "key": "head_height",
+     "value": "0.70–0.80",
+     "mean": "0.76"
+    },
+    {
+     "key": "head_length_with_nasus",
+     "value": "1.88–2.04",
+     "mean": "1.95"
+    },
+    {
+     "key": "head_length_without_nasus",
+     "value": "1.00–1.09",
+     "mean": "1.05"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.50",
+     "mean": "0.50"
+    },
+    {
+     "key": "head_width",
+     "value": "1.02–1.11",
+     "mean": "1.06"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.40–1.55",
+     "mean": "1.45"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 552,
+   "unit": "mm"
+  }
+ ]
+}

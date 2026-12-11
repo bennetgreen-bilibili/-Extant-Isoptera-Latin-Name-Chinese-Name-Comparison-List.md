@@ -31,7 +31,36 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes gardneriformis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角通常由十三节组成，其中第三节最长、第四节最短；"
+    ],
+    "color": [
+     "象鼻具管状结构且侧视微向上翘，基部色泽较淡而末端乳白，基峰显著，侧端秃钝无尖刺。",
+     "腹部背板为褐色，足部黄色，整体色泽自头部的黄褐色渐变至象鼻的赤褐色。"
+    ],
+    "head": [
+     "头部呈梨形，其宽度略大于或等于长度，表面覆有稀疏短毛并夹杂数根长毛。"
+    ],
+    "pronotum": [
+     "前胸背板短小呈马鞍形，前半部近直立且短于后部，后缘中部微凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes gardneriformis",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 416 号条目（801-900.txt 第 522 行）"
+  },
+  "status": "ok",
+  "zh": "若尖象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-gardneriformis/",
  "rank": "species",
  "subspecies": [],

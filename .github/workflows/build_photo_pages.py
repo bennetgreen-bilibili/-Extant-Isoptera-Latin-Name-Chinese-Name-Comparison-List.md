@@ -26,6 +26,12 @@ Inputs (all committed):
     _data/taxonomy.json        family / subfamily / genus names and parents
     _species/*.md              front matter (slug, latin, zh, rank, genus_id, family_id)
 
+Every generated page carries `noindex: true` and `sitemap: false` (see
+front_matter()): the pages stay crawlable and linked from the taxon pages, so a
+reader can still open the full set, but they are kept out of search indexes and
+out of sitemap.txt / sitemap.xml / the shards.  This keeps the crawl budget on
+the species and list pages instead of 900+ thin photo-set pages.
+
 Output pages are rendered by _layouts/photos.html; the photo grids themselves come
 from _includes/species-gallery.html (species) and _includes/taxon-photos.html
 (genus / subfamily / family). Deterministic: sorted keys, LF endings, fixed
@@ -149,7 +155,11 @@ def front_matter(lang, prefix, title, description, permalink, family_id, extra,
              "lang: " + lang, "single_lang: true", "author: 班奈特格林",
              "family_id: " + family_id,
              "last_modified_at: " + LAST_MODIFIED,
-             "permalink: " + js(prefix + permalink), "sitemap: true"]
+             "permalink: " + js(prefix + permalink),
+             # 图集页只是「全部照片」：不进索引、不进 sitemap，把抓取配额留给
+             # 物种页与名录页。不要用 robots 拦——拦了 Google 读不到 noindex，
+             # 也读不到页内的 <img>；图集页仍可从物种页的「全部图片」链接进入。
+             "noindex: true", "sitemap: false"]
     for key, value in extra:
         lines.append("%s: %s" % (key, value))
     if image:

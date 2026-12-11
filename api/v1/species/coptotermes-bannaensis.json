@@ -27,7 +27,58 @@
  },
  "isTypeSpecies": false,
  "latin": "Coptotermes bannaensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角窝与囟间无毛，上唇端具毛缺亚端毛，偶见微短毛而无中区毛。",
+     "触角共十六至十七节，多为一十七节，第二节略长于第四节但短于第三节。"
+    ],
+    "color": [
+     "头部呈浅褐黄色，其上颚深褐；",
+     "前胸背板色较头浅，中后胸及腹部乳白，足部浅黄。"
+    ],
+    "fontanelle": [
+     "囟孔近椭圆，高短于宽，侧面观近垂直，其内仅一对毛；",
+     "触角窝与囟间无毛，上唇端具毛缺亚端毛，偶见微短毛而无中区毛。"
+    ],
+    "head": [
+     "头形椭圆，后缘宽圆，侧视背缘中部微凹，后颏腹缘波状且较宽，最宽处前内凹，表面平坦中央有小圆凹窝而中部最狭。"
+    ],
+    "labrum": [
+     "上唇宽矛状，最宽处偏后，顶端尖锐透明区呈三角。"
+    ],
+    "legs": [
+     "胫节距排列模式为三比二比二。"
+    ],
+    "mandibles": [
+     "上颚粗壮末端弯曲较短，基部外缘波状突出；"
+    ],
+    "pilosity": [
+     "前胸背板周缘稀疏长毛，腹部被毛密呈行排且后缘较长。"
+    ],
+    "postmentum": [
+     "头形椭圆，后缘宽圆，侧视背缘中部微凹，后颏腹缘波状且较宽，最宽处前内凹，表面平坦中央有小圆凹窝而中部最狭。"
+    ],
+    "pronotum": [
+     "前胸背板色较头浅，中后胸及腹部乳白，足部浅黄。",
+     "前胸背板周缘稀疏长毛，腹部被毛密呈行排且后缘较长。",
+     "前胸背板较宽，侧缘钝角突出，前缘中部突起，中央凹口宽深而后缘中央凹浅。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "coptotermes",
+  "latin": "Coptotermes bannaensis",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 77 号条目（301-400.txt 第 374 行）"
+  },
+  "status": "ok",
+  "zh": "版纳乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-bannaensis/",
  "rank": "species",
  "subspecies": [],

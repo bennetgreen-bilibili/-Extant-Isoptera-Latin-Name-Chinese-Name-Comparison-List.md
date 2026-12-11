@@ -30,6 +30,10 @@
    "traits": 13,
    "urlTemplate": "https://termite-extant-isoptera.org/api/v1/morphology/{trait}.json"
   },
+  "nameAliases": {
+   "entries": 6,
+   "url": "https://termite-extant-isoptera.org/api/v1/name_aliases.json"
+  },
   "names": {
    "entries": 11486,
    "url": "https://termite-extant-isoptera.org/api/v1/names.json"

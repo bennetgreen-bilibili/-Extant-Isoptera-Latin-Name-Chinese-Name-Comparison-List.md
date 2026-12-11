@@ -1,0 +1,145 @@
+{
+ "book_n": "40",
+ "book_name": "陕西树白蚊 Glyptotermes shaanxiensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "陕西树白蚁兵蚁测定",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.00–6.01",
+     "mean": "5.15"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.93–1.29",
+     "mean": "1.20"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.36–0.44",
+     "mean": "0.39"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.43–2.43",
+     "mean": "1.75"
+    },
+    {
+     "key": "head_max_width",
+     "value": "0.91–1.11",
+     "mean": "1.01"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.43–0.57",
+     "mean": "0.53"
+    },
+    {
+     "key": "head_height",
+     "value": "0.86–1.04",
+     "mean": "0.94"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.72–1.04",
+     "mean": "0.90"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.79–0.93",
+     "mean": "0.87"
+    },
+    {
+     "key": "hind_femur_length",
+     "value": "0.57–0.79",
+     "mean": "0.66"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.17–0.22",
+     "mean": "0.20"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.28–0.34",
+     "mean": "0.28"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 852,
+   "unit": "mm"
+  },
+  {
+   "caste": "alate",
+   "heading": "陕西树白蚁长翅成虫测定",
+   "label_en": "Macropterous alate measurements",
+   "label_es": "Medidas de alado macróptero",
+   "label_zh": "长翅成虫量度",
+   "rows": [
+    {
+     "key": "body_length_without_wings",
+     "value": "4.53–5.28",
+     "mean": "4.89"
+    },
+    {
+     "key": "ocellus_long_diameter",
+     "value": "0.05–0.10",
+     "mean": "0.08"
+    },
+    {
+     "key": "ocellus_eye_distance",
+     "value": "0.02–0.03",
+     "mean": "0.025"
+    },
+    {
+     "key": "head_width",
+     "value": "0.90–1.03",
+     "mean": null
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.45–0.52",
+     "mean": "0.50"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.91–0.99",
+     "mean": "0.94"
+    },
+    {
+     "key": "eye_long_diameter",
+     "value": "0.25–0.29",
+     "mean": "0.27"
+    },
+    {
+     "key": "hind_femur_length",
+     "value": "0.58–0.65",
+     "mean": "0.62"
+    },
+    {
+     "key": "hind_femur_width",
+     "value": "0.20–0.24",
+     "mean": "0.23"
+    },
+    {
+     "key": "eye_head_lower_margin",
+     "value": "0.18–0.25",
+     "mean": "0.20"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.72–0.81",
+     "mean": "0.77"
+    }
+   ],
+   "src_file": "201-300.txt",
+   "src_line": 863,
+   "unit": "mm"
+  }
+ ]
+}

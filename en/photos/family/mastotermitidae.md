@@ -8,7 +8,8 @@ author: 班奈特格林
 family_id: mastotermitidae
 last_modified_at: 2026-10-30
 permalink: "/en/family/mastotermitidae/photos/"
-sitemap: true
+noindex: true
+sitemap: false
 photo_kind: family
 photo_id: "mastotermitidae"
 photo_latin: "Mastotermitidae"

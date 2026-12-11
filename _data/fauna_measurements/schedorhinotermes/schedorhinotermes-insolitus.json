@@ -1,0 +1,145 @@
+{
+ "book_n": "74",
+ "book_name": "异盟长鼻白蚁 Schdorhinotermes insolitus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "异盟长鼻白蚁兵蚁量度〔mm〕",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "7.00–8.50",
+     "mean": "7.52"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.57–0.60",
+     "mean": "0.58"
+    },
+    {
+     "key": "head_length_mandible_base",
+     "value": "2.20–2.25",
+     "mean": "2.22"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.75–0.77",
+     "mean": "0.76"
+    },
+    {
+     "key": "head_width",
+     "value": "2.07–2.17",
+     "mean": "2.11"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.35–1.40",
+     "mean": "1.36"
+    },
+    {
+     "key": "head_height",
+     "value": "1.30–1.32",
+     "mean": "1.31"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "1.35–1.40",
+     "mean": null
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.45–1.50",
+     "mean": "1.46"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "1.40–1.47",
+     "mean": "1.41"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.47–1.55",
+     "mean": "1.50"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.95–2.07",
+     "mean": "2.01"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 293,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "异盟长鼻白蚁兵蚁量度〔mm〕",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "body_length",
+     "value": "4.10–5.60",
+     "mean": "4.62"
+    },
+    {
+     "key": "postmentum_max_width",
+     "value": "0.40–0.42",
+     "mean": "0.41"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.52–0.55",
+     "mean": "0.53"
+    },
+    {
+     "key": "head_width",
+     "value": "0.95–1.12",
+     "mean": "1.06"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.80–0.85",
+     "mean": "0.83"
+    },
+    {
+     "key": "head_height",
+     "value": "0.77–0.82",
+     "mean": "0.80"
+    },
+    {
+     "key": "mesonotum_width",
+     "value": "0.82–0.90",
+     "mean": "0.86"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "0.87–0.92",
+     "mean": "0.88"
+    },
+    {
+     "key": "metanotum_width",
+     "value": "0.87–0.95",
+     "mean": "0.90"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "0.75–0.80",
+     "mean": "0.78"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.4–1.45",
+     "mean": "1.41"
+    }
+   ],
+   "src_file": "301-400.txt",
+   "src_line": 293,
+   "unit": "mm"
+  }
+ ]
+}

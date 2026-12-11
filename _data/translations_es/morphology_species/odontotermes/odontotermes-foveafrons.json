@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La casta de soldados de O. foveafrons se caracteriza por un tamaño corporal pequeño con cabeza de color marrón amarillento y mandíbulas de tono púrpura-marrón. Los dos quintos basales de las mandíbulas y el labro son ligeramente más oscuros que la cabeza, mientras que las antenas son de amarillo pálido; el tórax, el abdomen y los apéndices son amarillos. La cabeza presenta una pubescencia densa mezclada con pelos cortos finos. El clípeo posee un par de pelos largos cerca de su margen anterior, con pelos cortos dispersos en la superficie; está presente un par de lóbulos anteclípeales detrás de las antenas. Las setas labrales terminales y sublaterales están alargadas, mientras que los márgenes laterales llevan aproximadamente cuatro a cinco pelos. El área subgenual tiene abundantes pelos faciales con pocos pelos largos alrededor del margen. La cabeza es corta y casi cuadrada con esquinas redondeadas lateralmente, más ancha en la mitad de su longitud y con un margen posterior ligeramente recto. El labro es amplio con un ápice ancho-redondeado que se ensancha posteriormente. Las mandíbulas son robustas, típicamente largas y curvadas apicalmente; el diente mandibular izquierdo es grande y está ubicado anteriormente, mientras que el diente derecho es minúsculo y situado mucho más abajo. Existe una depresión semicircular poco profunda en la punta frontal conectada al clípeo. El postmento es corto y ancho con un margen anterior plano y lados ampliamente arqueados, más ancho posteriormente. Las antenas consisten en quince a dieciséis segmentos; en especímenes de dieciséis segmentos, el segundo segmento es más largo que el tercero, y el cuarto es mínimo."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 264"
+    }
+  ]
+}

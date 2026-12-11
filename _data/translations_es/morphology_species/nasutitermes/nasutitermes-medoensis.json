@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "El contorno de la cabeza es aproximadamente piriforme, con un ancho que supera ligeramente la longitud; la parte más ancha se encuentra en el medio y el margen posterior es redondeado y liso. La coloración corporal es generalizada de marrón amarillento, siendo el escutelo del abdomen ligeramente más oscuro. El vértice cefálico está casi desnudo, con ocasionalmente dos a cuatro cerdas, algunas ramificadas; la punta del rostro presenta cerdas cortas y dispersas; el pronoto está cubierto de pequeñas cerdas, mientras que los tergitos y esternitos abdominales están recubiertos de cerdas finas y cortas. En el aparato bucal, el labio superior es casi rectangular con un borde anterior recto y no protruyente; las mandíbulas son masivas y asimétricas lateralmente, frecuentemente portando en el ángulo externo una espina terminal triangular o ausente ocasionalmente, con la superficie interna fuertemente esclerificada. Las antenas tienen doce segmentos, siendo el segundo más corto que el tercero y de longitud comparable al cuarto. El pronoto tiene forma de silla de montar, y los tergitos abdominales también presentan cierto grado de esclerificación."
+    }
+  ],
+  "note": "Adaptado de la descripción china reescrita de Fauna Sinica (Insecta: Isoptera, vol. 17); véase la fuente citada.",
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 424"
+    }
+  ]
+}

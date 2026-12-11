@@ -1,0 +1,83 @@
+{
+ "book_n": "249",
+ "book_name": "短盖杆白蚁 Stylotermes valvulus",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "短盖杆白蚁兵蚁量度 ( mm)",
+   "label_en": "Soldier measurements",
+   "label_es": "Medidas de soldado",
+   "label_zh": "兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_mandible_base",
+     "value": "1.94–2.24",
+     "mean": null
+    },
+    {
+     "key": "postmentum_width",
+     "value": "0.50–0.55",
+     "mean": null
+    },
+    {
+     "key": "postmentum_min_width",
+     "value": "0.19–0.20",
+     "mean": null
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.36–1.41",
+     "mean": "1.38"
+    },
+    {
+     "key": "pronotum_mid_length",
+     "value": "0.58–0.64",
+     "mean": "0.61"
+    },
+    {
+     "key": "head_height",
+     "value": "1.11–1.14",
+     "mean": "1.12"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "1.19–1.27",
+     "mean": "1.22"
+    },
+    {
+     "key": "labrum_length",
+     "value": "0.22–0.34",
+     "mean": "0.30"
+    },
+    {
+     "key": "labrum_width",
+     "value": "0.39–0.40",
+     "mean": "0.40"
+    },
+    {
+     "key": "hind_femur_width",
+     "value": "0.44–0.47",
+     "mean": "0.46"
+    },
+    {
+     "key": "left_mandible_length",
+     "value": "1.50–1.57",
+     "mean": "1.54"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "0.97–1.11",
+     "mean": "1.06"
+    },
+    {
+     "key": "postmentum_length",
+     "value": "1.60–1.66",
+     "mean": "1.62"
+    }
+   ],
+   "src_file": "501-600.txt",
+   "src_line": 1094,
+   "unit": "mm"
+  }
+ ]
+}

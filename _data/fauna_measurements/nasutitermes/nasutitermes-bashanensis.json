@@ -1,0 +1,80 @@
+{
+ "book_n": "451",
+ "book_name": "巴山奇象白蚁 Mironasutitermes bashanensis",
+ "tables": [
+  {
+   "caste": "soldier",
+   "heading": "巴山奇象白蚊兵蚊量度(mm}",
+   "label_en": "Major soldier measurements",
+   "label_es": "Medidas de soldado mayor",
+   "label_zh": "大兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "1.93–2.18",
+     "mean": "1.95"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.28–1.35",
+     "mean": "1.31"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.22–0.38",
+     "mean": "0.30"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.63–0.79",
+     "mean": "0.73"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.44–1.54",
+     "mean": "1.48"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1225,
+   "unit": "mm"
+  },
+  {
+   "caste": "soldier",
+   "heading": "巴山奇象白蚊兵蚊量度(mm}",
+   "label_en": "Minor soldier measurements",
+   "label_es": "Medidas de soldado menor",
+   "label_zh": "小兵蚁量度",
+   "rows": [
+    {
+     "key": "head_length_nasal_tip",
+     "value": "1.81–1.93",
+     "mean": "1.88"
+    },
+    {
+     "key": "head_max_width",
+     "value": "1.09–1.18",
+     "mean": "1.12"
+    },
+    {
+     "key": "pronotum_length",
+     "value": "0.19–0.24",
+     "mean": "0.21"
+    },
+    {
+     "key": "pronotum_width",
+     "value": "0.54–0.60",
+     "mean": "0.59"
+    },
+    {
+     "key": "hind_tibia_length",
+     "value": "1.16–1.29",
+     "mean": "1.19"
+    }
+   ],
+   "src_file": "801-900.txt",
+   "src_line": 1225,
+   "unit": "mm"
+  }
+ ]
+}

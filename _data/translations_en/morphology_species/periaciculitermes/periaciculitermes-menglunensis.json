@@ -1,0 +1,20 @@
+{
+  "note": "Paraphrased from the Fauna Sinica (Insecta: Isoptera, vol. 17) entry; see the source cited below.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "The head and pronotum are yellow to pale yellow in coloration, with the posterior part of the head being even paler; the rostrum is brownish while the tarsi are pale yellow-white. The head bears short microsetae accompanied by a few long setae, has an oval outline that is narrower anteriorly and wider posteriorly, with maximum width located in the posterior third, and a posterior margin that is arcuate and convex. In lateral view, a tumid elevation is visible at the connection between the base of the rostrum and the head; the rostrum is straight, slender, and tubular; the mandibles are bluntly rounded and protruding without spines. The antennae consist of twelve segments, with the second through fourth segments being nearly equal in length. The pronotum is erect and upturned in its anterior half, lacking a distinct concave impression at the center of both anterior and posterior margins. The tibiae bear a row of spines arranged 2:2:2, and the tarsi are composed of four segments."
+    },
+    {
+      "label": "Worker",
+      "text": "In the left mandible of *Neocapritermes menglunensis*, the length of the apical tooth is approximately equal to that of the first marginal tooth; in the right mandible, the second marginal tooth is adjacent to the first marginal tooth and bears six carinae. The cutting edges between the marginal teeth converge at an acute angle or are slightly undulating and flat; the third marginal tooth is extremely minute, while the second marginal tooth is reduced and fused with the posterior cutting edge of the first marginal tooth."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0003",
+      "citation": "Huang F.-S., Zhu S.-M., Ping Z.-M. et al. 2000. Fauna Sinica, Insecta vol. 17, Isoptera.",
+      "locator": "entry no. 398"
+    }
+  ]
+}

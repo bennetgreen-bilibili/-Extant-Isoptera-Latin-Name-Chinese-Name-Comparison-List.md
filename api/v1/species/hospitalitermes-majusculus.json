@@ -31,7 +31,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Hospitalitermes majusculus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 15 节，第 3 节约为第 2 节长的两倍。",
+     "小型兵蚁体较小、色较浅，触角 15 节，第 3 节约为第 2 节的 1.5 倍；"
+    ],
+    "color": [
+     "头黑褐色，前部略浅，触角同头色，胸、腹部背板浅于头色，胫节黄褐色；",
+     "小型兵蚁体较小、色较浅，触角 15 节，第 3 节约为第 2 节的 1.5 倍；"
+    ],
+    "fontanelle": [
+     "后唇基显著隆起，后缘向后弓出，中央纵沟明显，头顶具 Y 缝，囟小、近圆形，位于 Y 缝前缘，额区下凹；"
+    ],
+    "head": [
+     "头部毛被稀少，上唇表面具数对毛，胸、腹部背板毛短而稀，腹板毛长而密。",
+     "头近矩形，背面观前端较宽、后端较狭，后缘宽圆，头宽略大于头长（至上颚基）；",
+     "后唇基显著隆起，后缘向后弓出，中央纵沟明显，头顶具 Y 缝，囟小、近圆形，位于 Y 缝前缘，额区下凹；"
+    ],
+    "labrum": [
+     "头部毛被稀少，上唇表面具数对毛，胸、腹部背板毛短而稀，腹板毛长而密。"
+    ],
+    "legs": [
+     "胫节距式 2:2:2，跗节 4 节。"
+    ],
+    "measurements": [
+     "头长至上唇端 1.27—1.39 mm，头宽 1.13—1.20 mm，前胸背板宽 0.72—0.74 mm。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，前叶狭于后叶，前缘圆弧，后缘较平直；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "hospitalitermes",
+  "latin": "Hospitalitermes majusculus",
+  "source": {
+   "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
+   "id": "S0003",
+   "locator": "第 391 号条目（801-900.txt 第 372—389 行）"
+  },
+  "status": "ok",
+  "zh": "大须白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hospitalitermes-majusculus/",
  "rank": "species",
  "subspecies": [],

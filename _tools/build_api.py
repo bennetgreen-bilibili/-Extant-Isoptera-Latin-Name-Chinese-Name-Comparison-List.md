@@ -5,6 +5,7 @@
 产物（全部确定性，重复运行零字节变化）：
   api/v1/index.json             版本、许可、引用格式、端点清单、匹配语义
   api/v1/names.json             规范化名称 → 接受名 / 异名 / 中文名 / 属 / 科 的查找表
+  api/v1/name_aliases.json      俗名 → 学名（种子表，全量由 _tools/build_name_aliases.py 生成）
   api/v1/taxonomy.json          支系 → 科 → 亚科 / 属 的层级与计数（不含种级明细）
   api/v1/species/<slug>.json    3,089 个种与亚种的完整记录（分类、分布、异名、外部对照）
 
@@ -517,6 +518,15 @@ def build() -> tuple[dict[str, str], dict]:
     from morphology.build_trait_index import collect as collect_traits, render as render_traits
 
     files.update(render_traits(collect_traits()))
+    alias_path = ROOT / "_data" / "name_aliases.json"
+    if alias_path.is_file():
+        alias_data = read_json(alias_path)
+        files["name_aliases.json"] = dump(alias_data)
+        index["endpoints"]["nameAliases"] = {
+            "url": f"{API_BASE}/name_aliases.json",
+            "entries": len(alias_data.get("aliases") or {}),
+        }
+
     files["names.json"] = dump(names_map)
     files["taxonomy.json"] = dump(taxonomy)
     files["index.json"] = dump(index)
