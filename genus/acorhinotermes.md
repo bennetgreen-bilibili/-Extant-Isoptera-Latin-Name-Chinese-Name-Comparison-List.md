@@ -7,7 +7,7 @@ single_lang: true
 author: 班奈特格林
 family_id: rhinotermitidae
 genus_id: acorhinotermes
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-11
 permalink: /genus/acorhinotermes/
 sitemap: true
 has_map: true

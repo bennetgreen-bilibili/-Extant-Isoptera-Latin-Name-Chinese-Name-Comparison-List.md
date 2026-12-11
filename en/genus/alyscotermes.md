@@ -8,7 +8,7 @@ author: 班奈特格林
 family_id: termitidae
 subfamily_id: apicotermitinae
 genus_id: alyscotermes
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-11
 permalink: /en/genus/alyscotermes/
 sitemap: true
 has_map: true

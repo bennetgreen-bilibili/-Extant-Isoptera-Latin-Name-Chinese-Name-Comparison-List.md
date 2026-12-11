@@ -1,6 +1,6 @@
 **中文**
 
-现存等翅下目（Isoptera，白蚁）全部现生类群的拉丁学名—中文正名对照名录，2026.11.21 版。收录 6 支系 · 13 科 · 18 亚科 · 326 属 · 3021 种 · 68 亚种，共 **3089 条分类单元记录**，另附 704 条次异名。
+现存等翅下目（Isoptera，白蚁）全部现生类群的拉丁学名—中文正名对照名录，2026.12.11 版（数据截至 2026-11-21）。收录 6 支系 · 13 科 · 18 亚科 · 326 属 · 3021 种 · 68 亚种，共 **3089 条分类单元记录**，另附 704 条次异名。
 
 每条记录含：拉丁学名（属名 + 种加词 [+ 亚种加词]）及命名人与年份；**中文正名**；分类等级与母种（亚种）；完整分类位置（科—亚科—属，中拉双语）；模式种标记、模式产地、分布（中/英）；次异名及其模式产地；以及项目网站上对应物种页的永久链接。数据以逐条 CSV（Darwin Core 风格，20 列）、完整分类树 JSON、次异名长表、科/亚科计数表、Frictionless Data Package 描述（含字段字典）与 DataCite 4.6 元数据提供，并附全部文件的 SHA-256 校验和。
 
@@ -10,7 +10,7 @@
 
 本数据集为分类学名录汇编，供检索、对照、翻译与生物多样性信息学使用；**不构成任何命名行为（no nomenclatural act）**，新分类单元与命名修订请以正式发表文献为准。
 
-**许可**：CC BY 4.0。**引用**：班奈特格林 (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.11.21 正式版）》[Data set]. Zenodo. https://doi.org/10.5281/zenodo.25093898（概念 DOI / 全部版本：https://doi.org/10.5281/zenodo.23646835）
+**许可**：CC BY 4.0。**引用**：班奈特格林 (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.12.11 正式版）》[Data set]. Zenodo. https://doi.org/10.5281/zenodo.25093898（概念 DOI / 全部版本：https://doi.org/10.5281/zenodo.23646835）
 
 **链接**：[项目网站](https://termite-extant-isoptera.org/) ｜ [源码仓库](https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md) ｜ [数据集说明](https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/blob/main/dataset/README.md)
 
@@ -28,6 +28,6 @@ Each record gives the scientific name with authorship and year; the Chinese stan
 
 The dataset is a taxonomic compilation for look-up, cross-checking, translation and biodiversity informatics. It makes **no nomenclatural act**; new taxa and nomenclatural changes must be cited from the original publications.
 
-**License**: CC BY 4.0. **Cite as**: Bennet Green (2026). Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.11.21) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25093898 (concept DOI for all versions: https://doi.org/10.5281/zenodo.23646835)
+**License**: CC BY 4.0. **Cite as**: Bennet Green (2026). Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.12.11) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25093898 (concept DOI for all versions: https://doi.org/10.5281/zenodo.23646835)
 
 **Links**: [Project website](https://termite-extant-isoptera.org/) | [Source repository](https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md) | [Dataset documentation](https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/blob/main/dataset/README.md)

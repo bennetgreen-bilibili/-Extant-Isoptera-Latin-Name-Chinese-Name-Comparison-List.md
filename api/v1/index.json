@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "citation": "班奈特格林. 现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.11.21 正式版）. Zenodo. https://doi.org/10.5281/zenodo.23646836",
+ "citation": "班奈特格林. 现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.12.11 正式版）. Zenodo. https://doi.org/10.5281/zenodo.25093898",
  "counts": {
   "clades": 6,
   "families": 13,
@@ -10,7 +10,7 @@
   "subfamilies": 18,
   "subspecies": 68
  },
- "dateModified": "2026-11-21",
+ "dateModified": "2026-12-11",
  "docs": {
   "en": "https://termite-extant-isoptera.org/en/api/",
   "es": "https://termite-extant-isoptera.org/es/api/",
@@ -67,5 +67,5 @@
   }
  },
  "name": "extant-isoptera-api",
- "version": "2026.11.21"
+ "version": "2026.12.11"
 }

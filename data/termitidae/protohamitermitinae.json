@@ -2,7 +2,7 @@
  "@context": "https://schema.org",
  "@type": "Dataset",
  "name": "始钩白蚁亚科 Protohamitermitinae",
- "version": "2026.11.21",
+ "version": "2026.12.11",
  "isPartOf": {
   "@id": "https://termite-extant-isoptera.org/data/index.json",
   "family": {

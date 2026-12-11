@@ -8,7 +8,7 @@ author: 班奈特格林
 family_id: termitidae
 subfamily_id: cubitermitinae
 genus_id: nitiditermes
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-11
 permalink: /es/genus/nitiditermes/
 sitemap: true
 has_map: true

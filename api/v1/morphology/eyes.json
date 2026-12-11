@@ -2,7 +2,7 @@
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
  "count": 1155,
- "dateModified": "2026-11-21",
+ "dateModified": "2026-12-11",
  "entries": [
   {
    "b": "species",
@@ -12868,5 +12868,5 @@
  "label": "眼",
  "note": "b=species 为种级记录；b=genus 为该属的属级描述，不能直接当作该种的自有特征。",
  "trait": "eyes",
- "version": "2026.11.21"
+ "version": "2026.12.11"
 }

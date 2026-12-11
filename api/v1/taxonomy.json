@@ -46,7 +46,7 @@
   "subfamilies": 18,
   "subspecies": 68
  },
- "dateModified": "2026-11-21",
+ "dateModified": "2026-12-11",
  "families": [
   {
    "cladeId": "isoptera",
@@ -3843,5 +3843,5 @@
    "zh": "白蚁科"
   }
  ],
- "version": "2026.11.21"
+ "version": "2026.12.11"
 }
