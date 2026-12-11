@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-11",
  "sections": [
   {
    "heading": "西非五种的取食与共存",
@@ -91,6 +91,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1913 年的属级状况与量度变异",
+   "heading_en": "The genus in 1913 and measurement variation",
+   "heading_es": "El género en 1913 y la variación de medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），三脉白蚁属（<i>Trinervitermes</i>）当时只作亚属使用，是非洲最难处理的类群之一：Sjöstedt 新近描述的 5 个种彼此差异很小，而 Ivar Trägårdh 在纳塔尔与祖鲁兰采到的 6 种中，一种与成对三脉白蚁（<i>Trinervitermes geminatus</i>）相符，另一种与不同三脉白蚁（<i>Trinervitermes dispar</i>）近缘，甚至可能同种。他测量该属兵蚁后指出头量度在种内变异极大：一个大型兵蚁头长 2.09–2.43 mm，头高最大值与最小值之差甚至大于所引 0.85 mm 与 0.66 mm 之差，因而质疑 Sjöstedt 以 0.5 mm 与 0.49 mm 头高分界区分物种。",
+     "text_en": "According to Holmgren (1913), <i>Trinervitermes</i> was then used only as a subgenus and was one of the most difficult groups in Africa: the five species recently described by Sjöstedt differ very little from one another, and among the six species collected by Ivar Trägårdh in Natal and Zululand one matched <i>Trinervitermes geminatus</i> while another was close to, and possibly identical with, <i>Trinervitermes dispar</i>. Measuring soldiers of the genus, he found head dimensions highly variable within a species: a large soldier had a head length of 2.09-2.43 mm, and the difference between the largest and smallest head height even exceeded the cited difference between 0.85 mm and 0.66 mm, which led him to question Sjöstedt's use of 0.5 mm and 0.49 mm head-height limits to separate species.",
+     "text_es": "Según Holmgren (1913), <i>Trinervitermes</i> se usaba entonces solo como subgénero y era uno de los grupos más difíciles de África: las cinco especies descritas poco antes por Sjöstedt difieren muy poco entre sí, y entre las seis especies recolectadas por Ivar Trägårdh en Natal y Zululandia una coincidía con <i>Trinervitermes geminatus</i> y otra era afín, y quizá idéntica, a <i>Trinervitermes dispar</i>. Al medir soldados del género comprobó que las dimensiones de la cabeza varían mucho dentro de una especie: un soldado grande tenía una cabeza de 2,09-2,43 mm de longitud, y la diferencia entre la mayor y la menor altura de la cabeza superaba incluso la diferencia citada entre 0,85 mm y 0,66 mm, por lo que cuestionó el uso por Sjöstedt de límites de 0,5 mm y 0,49 mm de altura de cabeza para separar especies.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -107,6 +122,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
   }
  ],
  "originals": []

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "heading": "检索表中的鉴别特征",
+   "heading_en": "Diagnostic characters in the key",
+   "heading_es": "Caracteres diagnósticos en la clave",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913）的同一检索表，白背小白蚁（<i>Microtermes albinotus</i>）触角 15 节，单眼几乎触及复眼，前胸背板仅略窄于头部，头宽 1.18–1.25 mm，以此与近缘种区分；该种为原文新描述，鉴别特征以检索表形式给出。",
+     "text_en": "In the same key by Holmgren (1913), <i>Microtermes albinotus</i> is distinguished from its relatives by 15-segmented antennae, ocelli almost touching the eyes and a pronotum only slightly narrower than the head, with a head width of 1.18-1.25 mm. The species is newly described in the paper, its diagnostic characters being presented in the key.",
+     "text_es": "En la misma clave de Holmgren (1913), <i>Microtermes albinotus</i> se distingue de sus afines por las antenas de 15 segmentos, los ocelos casi en contacto con los ojos y un pronoto solo algo más estrecho que la cabeza, con una anchura de cabeza de 1,18-1,25 mm. La especie se describe como nueva en el trabajo, con sus caracteres diagnósticos presentados en la clave.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  }
+ ]
+}

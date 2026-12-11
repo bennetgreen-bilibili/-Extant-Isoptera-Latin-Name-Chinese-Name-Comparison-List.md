@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-11",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1913 年的属级整理",
+   "heading_en": "The genus in 1913",
+   "heading_es": "El género en 1913",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913）对纳塔尔与祖鲁兰标本的整理，沙白蚁属（<i>Psammotermes</i>）在祖鲁兰的 Lake Sibayi 与 Mseleni 有兵蚁和工蚁采集记录；他把弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）的旧组合 <i>Termes fuscofemoralis</i> 移入沙白蚁属（<i>Psammotermes</i>），这一归属他已在《Termitenstudien II》中论证，并经 Sjöstedt（1911）确认。文中还把 <i>Proleucotermes</i> 列为沙白蚁属（<i>Psammotermes</i>）的异名，并批评 Sjöstedt 另立的属征只提到次要特征、遗漏了更重要的性状。",
+     "text_en": "According to Holmgren (1913), material of <i>Psammotermes</i> was collected at Lake Sibayi and Mseleni in Zululand; he transferred <i>Psammotermes hybostoma</i>, originally described as <i>Termes fuscofemoralis</i>, into the genus, a placement he had argued for in Termitenstudien II and which Sjöstedt (1911) confirmed. The paper also lists <i>Proleucotermes</i> as a synonym of <i>Psammotermes</i> and criticises Sjöstedt's separate genus diagnosis for mentioning only secondary characters and omitting more important ones.",
+     "text_es": "Según Holmgren (1913), se recolectaron ejemplares de <i>Psammotermes</i> en Lake Sibayi y Mseleni, en Zululandia; transfirió <i>Psammotermes hybostoma</i>, descrita originalmente como <i>Termes fuscofemoralis</i>, al género, una adscripción que ya había defendido en Termitenstudien II y que Sjöstedt (1911) confirmó. El trabajo también cita <i>Proleucotermes</i> como sinónimo de <i>Psammotermes</i> y critica la diagnosis genérica de Sjöstedt por mencionar solo caracteres secundarios y omitir otros más importantes.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
   }
  ]
 }

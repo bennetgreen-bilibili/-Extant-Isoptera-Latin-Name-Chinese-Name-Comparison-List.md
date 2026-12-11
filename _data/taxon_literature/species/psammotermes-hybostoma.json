@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-11",
  "sections": [
   {
    "heading": "品级体系与干旱适应",
@@ -115,6 +115,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "移入沙白蚁属",
+   "heading_en": "Transfer to Psammotermes",
+   "heading_es": "Transferencia a Psammotermes",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）的旧组合 <i>Termes fuscofemoralis</i> 被他移入沙白蚁属（<i>Psammotermes</i>），祖鲁兰的 Lake Sibayi 与 Mseleni 有兵蚁和工蚁采集记录；这一归属他已在《Termitenstudien II》中论证，并经 Sjöstedt（1911）确认。本站现置于沙白蚁科（Psammotermitidae）沙白蚁属（<i>Psammotermes</i>）。",
+     "text_en": "According to Holmgren (1913), <i>Psammotermes hybostoma</i>, originally described as <i>Termes fuscofemoralis</i>, was transferred by him to <i>Psammotermes</i>, with soldiers and workers recorded from Lake Sibayi and Mseleni in Zululand; he had argued for this placement in Termitenstudien II, and Sjöstedt (1911) confirmed it. The site now places the species in Psammotermitidae, <i>Psammotermes</i>.",
+     "text_es": "Según Holmgren (1913), <i>Psammotermes hybostoma</i>, descrita originalmente como <i>Termes fuscofemoralis</i>, fue transferida por él a <i>Psammotermes</i>, con soldados y obreras registrados en Lake Sibayi y Mseleni, en Zululandia; ya había defendido esta adscripción en Termitenstudien II y Sjöstedt (1911) la confirmó. El sitio sitúa ahora la especie en Psammotermitidae, <i>Psammotermes</i>.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -141,6 +156,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
   }
  ],
  "originals": []

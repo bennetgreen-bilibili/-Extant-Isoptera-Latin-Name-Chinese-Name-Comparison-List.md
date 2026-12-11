@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-11",
  "sections": [
   {
    "heading": "婚飞时间与地点",
@@ -107,6 +107,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "工蚁体级与兵蚁量度",
+   "heading_en": "Worker castes and soldier measurements",
+   "heading_es": "Castas de obreras y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），莫桑比克草白蚁（<i>Hodotermes mossambicus</i>）在祖鲁兰的 Kvambonambi、Hlabisa、Mfolosi 与 Mkosi 有丰富的兵蚁和工蚁材料；工蚁体型变化很大，材料提示至少存在 4 个工蚁体级，因缺幼期阶段而无法判断其个体发育过程。兵蚁头连上颚 5.62–7.79 mm，头宽最大 4.86 mm；祖鲁兰一件体型很小的兵蚁触角 23 节，上颚较大兵蚁窄，构成该种的最小量度。",
+     "text_en": "According to Holmgren (1913), plentiful soldiers and workers of <i>Hodotermes mossambicus</i> were collected at Kvambonambi, Hlabisa, Mfolosi and Mkosi in Zululand; the workers vary greatly in size, and the material suggests at least four worker size classes, though the absence of immature stages prevented a reconstruction of their development. Soldier head with mandibles is 5.62-7.79 mm and head width reaches 4.86 mm; a very small soldier from Zululand has 23-segmented antennae and narrower mandibles than the large soldiers, and provides the minimum measurements for the species.",
+     "text_es": "Según Holmgren (1913), se recolectaron abundantes soldados y obreras de <i>Hodotermes mossambicus</i> en Kvambonambi, Hlabisa, Mfolosi y Mkosi, en Zululandia; las obreras varían mucho de tamaño y el material sugiere al menos cuatro clases de tamaño, aunque la ausencia de estados inmaduros impidió reconstruir su desarrollo. La cabeza del soldado con mandíbulas mide 5,62-7,79 mm y su anchura alcanza 4,86 mm; un soldado muy pequeño de Zululandia tiene antenas de 23 segmentos y mandíbulas más estrechas que los soldados grandes, y aporta las medidas mínimas de la especie.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -118,6 +133,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
   }
  ],
  "originals": []

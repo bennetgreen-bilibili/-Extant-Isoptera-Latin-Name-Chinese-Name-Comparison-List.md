@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "heading": "与近缘种的混淆",
+   "heading_en": "Confusion with a close relative",
+   "heading_es": "Confusión con una especie afín",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），不同三脉白蚁（<i>Trinervitermes dispar</i>）是祖鲁兰三脉白蚁属（<i>Trinervitermes</i>）材料中的 6 种之一；他指出其中一种与不同三脉白蚁（<i>Trinervitermes dispar</i>）近缘，甚至可能与之同种，但现有材料不足以判定。",
+     "text_en": "According to Holmgren (1913), <i>Trinervitermes dispar</i> is one of the six species in the Zululand material of <i>Trinervitermes</i>; he noted that one of them is close to <i>Trinervitermes dispar</i>, possibly even identical with it, but that the available material was insufficient to decide.",
+     "text_es": "Según Holmgren (1913), <i>Trinervitermes dispar</i> es una de las seis especies del material de <i>Trinervitermes</i> de Zululandia; señaló que una de ellas es afín a <i>Trinervitermes dispar</i>, quizá incluso idéntica, pero que el material disponible no permitía decidirlo.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-11",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属的建立与奇齿白蚁属的归并",
+   "heading_en": "Establishment of the genus and the status of Allodontermes",
+   "heading_es": "Creación del género y situación de Allodontermes",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），前白蚁属（<i>Protermes</i>）由他以白蚁属（<i>Termes</i>）的前匍前白蚁（<i>Protermes prorepens</i>）为模式种建立。舒尔茨奇齿白蚁（<i>Allodontermes schultzei</i>）也归入该属，构成一个相当独特的亚属，他在原稿中称之为 <i>Prototermes</i>；Silvestri 新近为舒尔茨奇齿白蚁（<i>Allodontermes schultzei</i>）及其近缘种建立白蚁属（<i>Termes</i>）的亚属 <i>Allodontermes</i>。Holmgren 认为 <i>Allodontermes</i> 作白蚁属（<i>Termes</i>）的亚属不能成立，但可作前白蚁属（<i>Protermes</i>）的亚属；本站现把奇齿白蚁属（<i>Allodontermes</i>）作为独立属，置于白蚁科（Termitidae）大白蚁亚科（Macrotermitinae）。",
+     "text_en": "According to Holmgren (1913), <i>Protermes</i> was established with <i>Protermes prorepens</i>, then placed in <i>Termes</i>, as its type species. <i>Allodontermes schultzei</i> was also included in the genus as a rather distinctive subgenus, which he called <i>Prototermes</i> in his manuscript; Silvestri had recently established the subgenus <i>Allodontermes</i> of <i>Termes</i> for <i>Allodontermes schultzei</i> and its close relatives. Holmgren held that <i>Allodontermes</i> cannot stand as a subgenus of <i>Termes</i> but can be a subgenus of <i>Protermes</i>; the site now treats <i>Allodontermes</i> as a separate genus in Termitidae, Macrotermitinae.",
+     "text_es": "Según Holmgren (1913), <i>Protermes</i> fue creado con <i>Protermes prorepens</i>, entonces situada en <i>Termes</i>, como especie tipo. <i>Allodontermes schultzei</i> también se incluyó en el género como un subgénero bastante peculiar, que él llamó <i>Prototermes</i> en su manuscrito; Silvestri había creado poco antes el subgénero <i>Allodontermes</i> de <i>Termes</i> para <i>Allodontermes schultzei</i> y sus especies afines. Holmgren consideró que <i>Allodontermes</i> no puede mantenerse como subgénero de <i>Termes</i>, pero sí como subgénero de <i>Protermes</i>; el sitio lo trata ahora como género independiente en Termitidae, Macrotermitinae.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
   }
  ]
 }

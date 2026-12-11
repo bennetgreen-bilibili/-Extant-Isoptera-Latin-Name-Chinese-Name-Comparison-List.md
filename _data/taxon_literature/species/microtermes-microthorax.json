@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "heading": "检索表中的鉴别特征",
+   "heading_en": "Diagnostic characters in the key",
+   "heading_es": "Caracteres diagnósticos en la clave",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913）的非洲小白蚁属（<i>Microtermes</i>）有翅成虫检索表，小胸小白蚁（<i>Microtermes microthorax</i>）以触角 15 节、单眼几乎触及复眼、前胸背板明显窄于头部与近缘种区分；检索表给出的头宽为 1.14–1.42 mm。该种为原文新描述，鉴别特征以检索表形式给出。",
+     "text_en": "According to Holmgren's (1913) key to the imagos of African <i>Microtermes</i>, <i>Microtermes microthorax</i> is distinguished from its relatives by 15-segmented antennae, ocelli almost touching the eyes, and a pronotum distinctly narrower than the head; the key gives a head width of 1.14-1.42 mm. The species is newly described in the paper, its diagnostic characters being presented in the key.",
+     "text_es": "Según la clave de imagos de <i>Microtermes</i> africanos de Holmgren (1913), <i>Microtermes microthorax</i> se distingue de sus afines por las antenas de 15 segmentos, los ocelos casi en contacto con los ojos y un pronoto claramente más estrecho que la cabeza; la clave indica una anchura de cabeza de 1,14-1,42 mm. La especie se describe como nueva en el trabajo, con sus caracteres diagnósticos presentados en la clave.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-11",
  "sections": [
   {
    "heading": "有翅成虫的低占比",
@@ -30,12 +30,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "祖鲁兰材料的核对",
+   "heading_en": "Verification of the Zululand material",
+   "heading_es": "Verificación del material de Zululandia",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），成对三脉白蚁（<i>Trinervitermes geminatus</i>）是 Ivar Trägårdh 1905 年在纳塔尔与祖鲁兰采到的三脉白蚁属（<i>Trinervitermes</i>）6 种之一；Holmgren 把其中一种与成对三脉白蚁（<i>Trinervitermes geminatus</i>）的既有描述核对后认为相符。",
+     "text_en": "According to Holmgren (1913), <i>Trinervitermes geminatus</i> is one of the six species of <i>Trinervitermes</i> collected by Ivar Trägårdh in Natal and Zululand in 1905; Holmgren compared one of them with the existing description of <i>Trinervitermes geminatus</i> and found it to agree.",
+     "text_es": "Según Holmgren (1913), <i>Trinervitermes geminatus</i> es una de las seis especies de <i>Trinervitermes</i> recolectadas por Ivar Trägårdh en Natal y Zululandia en 1905; Holmgren comparó uno de los ejemplares con la descripción existente de <i>Trinervitermes geminatus</i> y lo halló coincidente.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
   }
  ]
 }

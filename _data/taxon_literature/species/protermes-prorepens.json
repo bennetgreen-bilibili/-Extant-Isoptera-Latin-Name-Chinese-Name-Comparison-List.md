@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "heading": "模式种与分类沿革",
+   "heading_en": "Type species and nomenclatural history",
+   "heading_es": "Especie tipo e historia nomenclatural",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），前白蚁属（<i>Protermes</i>）以旧组合 <i>Termes prorepens</i>（今前匍前白蚁 <i>Protermes prorepens</i>）为模式种建立；该属当时还收入舒尔茨奇齿白蚁（<i>Allodontermes schultzei</i>），作为一个相当独特的亚属。本站现把前匍前白蚁（<i>Protermes prorepens</i>）置于白蚁科（Termitidae）大白蚁亚科（Macrotermitinae）前白蚁属（<i>Protermes</i>）。",
+     "text_en": "According to Holmgren (1913), <i>Protermes</i> was established with <i>Termes prorepens</i>, now <i>Protermes prorepens</i>, as its type species; the genus then also included <i>Allodontermes schultzei</i> as a rather distinctive subgenus. The site now places <i>Protermes prorepens</i> in Termitidae, Macrotermitinae, <i>Protermes</i>.",
+     "text_es": "Según Holmgren (1913), <i>Protermes</i> fue creado con <i>Termes prorepens</i>, hoy <i>Protermes prorepens</i>, como especie tipo; el género incluía entonces también a <i>Allodontermes schultzei</i> como un subgénero bastante peculiar. El sitio sitúa ahora <i>Protermes prorepens</i> en Termitidae, Macrotermitinae, <i>Protermes</i>.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  }
+ ]
+}

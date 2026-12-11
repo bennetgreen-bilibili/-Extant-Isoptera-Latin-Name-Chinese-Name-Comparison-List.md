@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "heading": "兵蚁形态与量度",
+   "heading_en": "Soldier morphology and measurements",
+   "heading_es": "Morfología y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），祖鲁新白蚁（<i>Neotermes zuluensis</i>）以兵蚁建立，有翅成虫当时未知。兵蚁头部淡黄色、前部较深，矩形而前方略收窄，显著长于宽，略扁而呈圆柱状；触角 15–16 节，左上颚端部短而强内弯、中段具 5 枚明显齿，右上颚具 2 枚大齿。兵蚁体长 10–11 mm，头连上颚 5.28 mm，头宽 2.39 mm，前胸背板宽 2.24 mm。",
+     "text_en": "According to Holmgren (1913), <i>Neotermes zuluensis</i> was described from soldiers, the imago being unknown at the time. The soldier head is yellowish, darker towards the front, rectangular and slightly narrowed anteriorly, distinctly longer than wide and somewhat flattened-cylindrical; the antennae have 15-16 segments, the left mandible has a short, strongly incurved apical part with five distinct teeth in its middle section, and the right mandible has two large teeth. Body length is 10-11 mm, head with mandibles 5.28 mm, head width 2.39 mm and pronotum width 2.24 mm.",
+     "text_es": "Según Holmgren (1913), <i>Neotermes zuluensis</i> se describió a partir de soldados, ya que el imago era desconocido entonces. La cabeza del soldado es amarillenta, más oscura hacia delante, rectangular y algo estrechada en la parte anterior, claramente más larga que ancha y algo aplanada y cilíndrica; las antenas tienen 15-16 segmentos, la mandíbula izquierda presenta una parte apical corta y muy curvada con cinco dientes distintos en su sección media, y la mandíbula derecha dos dientes grandes. La longitud del cuerpo es de 10-11 mm, la cabeza con mandíbulas 5,28 mm, la anchura de la cabeza 2,39 mm y la del pronoto 2,24 mm.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "模式产地与分类位置",
+   "heading_en": "Type locality and systematic position",
+   "heading_es": "Localidad tipo y posición sistemática",
+   "paragraphs": [
+    {
+     "text": "该种的模式产地为祖鲁兰的 Lake Sibayi；1913 年发表时，新白蚁属（<i>Neotermes</i>）被处理为木白蚁属（<i>Kalotermes</i>）的亚属，因此其旧组合为 <i>Calotermes</i> (<i>Neotermes</i>) <i>zuluensis</i>（祖鲁新白蚁）。本站现按木白蚁科（Kalotermitidae）新白蚁属（<i>Neotermes</i>）处理。",
+     "text_en": "The type locality is Lake Sibayi in Zululand. When the species was described in 1913, <i>Neotermes</i> was treated as a subgenus of <i>Kalotermes</i>, so the species was originally placed as <i>Calotermes</i> (<i>Neotermes</i>) <i>zuluensis</i>. The site now treats it in <i>Neotermes</i> (Kalotermitidae).",
+     "text_es": "La localidad tipo es Lake Sibayi, en Zululandia. Cuando se describió en 1913, <i>Neotermes</i> se trataba como subgénero de <i>Kalotermes</i>, por lo que la especie se situó originalmente como <i>Calotermes</i> (<i>Neotermes</i>) <i>zuluensis</i>. El sitio la trata ahora en <i>Neotermes</i> (Kalotermitidae).",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  }
+ ]
+}

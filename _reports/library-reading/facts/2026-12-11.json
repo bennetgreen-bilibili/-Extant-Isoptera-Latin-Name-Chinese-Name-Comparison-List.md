@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "note": "本轮（S0566 Holmgren 1913）读到、但因站内无对应页面或量度不可用而未写进页面的可核验事实；按单元记，留给下一轮。",
+  "units": [
+    {
+      "source_id": "S0566",
+      "title": "Termiten aus Natal und dem Zululande",
+      "locator": "full.txt 第 285–460 行（Odontotermes 部分）；第 462–520 行（Microtermes incertus 对比）；第 209–284 行（Termes）",
+      "facts": [
+        "Odontotermes destructor：有翅成虫已知，兵蚁此前未知；兵蚁似 Odontotermes vulgaris 而更小，头方卵形、前部明显收窄，左上颚端部三分之一基部具短距状齿、内侧波状细齿，右上颚中部具退化中齿，触角 16（或 17）节；体长 4.5–6 mm，头连上颚 2.22–2.55 mm；采集地 Natal: Stanford Hill、Estcourt，Zululand: Mkosi、Mseleni；较大标本来自不同群体，可能是近 Odontotermes vulgaris 的独立种，暂归本种。站内无 Odontotermes destructor 页面，未写。",
+        "Odontotermes tragardhi：蚁后与 Odontotermes vulgaris 几乎无别，Holmgren 认为可能是 vulgaris 的一个族；产地 Natal: Sweatwater、Stanford Hill、Estcourt。站内无该种页面，未写。",
+        "Termes parvus：原文新种，产地 Zululand，量度数字在 OCR 中损坏（缺小数与单位），不可用，未写。",
+        "Microtermes incertus (Hagen)：模式标本来自莫桑比克，存柏林博物馆；较 Microtermes havlandi 更小——头长 1.29 vs 1.56 mm、头宽 1.03 vs 1.33 mm、前胸背板宽 1.06 vs 1.25 mm。站内无这两个种的页面，未写。",
+        "Microtermes 检索表所列非洲种（M. albinotus、M. microthorax 之外）仅给触角节数与头宽区间，属名录级信息，未改写成分布或形态结论。",
+        "Trinervitermes 于 1913 年已知兵蚁的种：gemellus、dispar、rapulum、terricola、economus、geminatus、trinervius、Segelli；仅有翅成虫者：mitis、modilis；Sjöstedt 新近描述的 5 种：bettonianus、rhodesiensis、brutus、tchadensis、pius。名录级，未逐种立页。",
+        "Hodotermes mossambicus 祖鲁兰小兵蚁触角 23 节、上颚较大兵蚁窄，为种内最小量度；该条已并入物种页，此处仅记来源。"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-11",
  "sections": [
   {
    "heading": "巢壁穿孔与环形廊道",
@@ -69,6 +69,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属的建立与模式种",
+   "heading_en": "Establishment and type species",
+   "heading_es": "Creación y especie tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），尖白蚁属（<i>Apicotermes</i>）由他以特雷高尖白蚁（<i>Apicotermes tragardhi</i>）为模式种建立，当时置于 <i>Miro-Capritermes</i> 系之中，有翅成虫、兵蚁和工蚁同时描述。有翅成虫黑色，触角 16 节，前翅长 12.5 mm，去翅体长 9 mm，径分脉与中脉之间呈网状，中脉具 5–6 支、肘脉具 12–16 支；兵蚁触角 14 节，左上颚具 3 个齿突。本站现置于白蚁科（Termitidae）尖白蚁亚科（Apicotermitinae）尖白蚁属（<i>Apicotermes</i>）。",
+     "text_en": "According to Holmgren (1913), <i>Apicotermes</i> was established with <i>Apicotermes tragardhi</i> as its type species and placed in the <i>Miro-Capritermes</i> series; imago, soldier and worker were described together. The imago is black with 16-segmented antennae, the forewing is 12.5 mm long and the body without wings 9 mm, the radial sector and media are connected by a network, the media has 5-6 branches and the cubitus 12-16; the soldier has 14-segmented antennae and three teeth on the left mandible. The site now places the genus in Termitidae, Apicotermitinae.",
+     "text_es": "Según Holmgren (1913), <i>Apicotermes</i> fue creado con <i>Apicotermes tragardhi</i> como especie tipo y situado en la serie <i>Miro-Capritermes</i>; se describieron juntos el imago, el soldado y la obrera. El imago es negro, con antenas de 16 segmentos; el ala anterior mide 12,5 mm y el cuerpo sin alas 9 mm; el sector radial y la media están unidos por una red, la media tiene 5-6 ramas y el cubitus 12-16; el soldado tiene antenas de 14 segmentos y tres dientes en la mandíbula izquierda. El sitio sitúa ahora el género en Termitidae, Apicotermitinae.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -86,6 +101,11 @@
    "id": "S0377",
    "citation": "Heyde, A.; Guo, L.; Jost, C.; Theraulaz, G.; Mahadevan, L. 2021. Self-organized biotectonics of termite nests. Proceedings of the National Academy of Sciences.",
    "url": "https://doi.org/10.1073/pnas.2006985118"
+  },
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "heading": "据年轻蚁后描述的新种",
+   "heading_en": "A new species based on a queen",
+   "heading_es": "Una especie nueva basada en una reina",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），祖鲁方白蚁（<i>Cubitermes zuluensis</i>）仅据一份采自东祖鲁兰的年轻蚁后描述，原文把标本列在有翅成虫（蚁后）项下；当时方白蚁属（<i>Cubitermes</i>）被处理为 <i>Mirotermes</i> 的亚属，故其旧组合为 <i>Mirotermes</i> (<i>Cubitermes</i>) <i>zuluensis</i>（祖鲁方白蚁）。蚁后体长 13.5 mm，头长 1.52 mm、头宽 1.37 mm，体深栗褐色，触角淡黄白色，单眼距复眼略大于其直径，前胸背板后缘宽而明显凹入；原文指出该种与双裂方白蚁（<i>Cubitermes bilobatus</i>）近缘。本站现置于白蚁科（Termitidae）方白蚁亚科（Cubitermitinae）方白蚁属（<i>Cubitermes</i>）。",
+     "text_en": "According to Holmgren (1913), <i>Cubitermes zuluensis</i> was described from a single young queen collected in eastern Zululand; the original places the specimen under the imago (queen). At the time <i>Cubitermes</i> was treated as a subgenus of <i>Mirotermes</i>, so the old combination is <i>Mirotermes</i> (<i>Cubitermes</i>) <i>zuluensis</i>. The queen is 13.5 mm long, with head 1.52 mm long and 1.37 mm wide, dark chestnut brown, antennae pale yellowish white, ocelli slightly more than their diameter from the eyes, and the posterior margin of the pronotum broad and distinctly emarginate; the original notes that the species is close to <i>Cubitermes bilobatus</i>. It is now placed in Termitidae, Cubitermitinae, <i>Cubitermes</i>.",
+     "text_es": "Según Holmgren (1913), <i>Cubitermes zuluensis</i> se describió a partir de una única reina joven colectada en el este de Zululandia; el original sitúa el ejemplar entre los imagos (reina). En aquel momento <i>Cubitermes</i> se trataba como subgénero de <i>Mirotermes</i>, por lo que la combinación antigua es <i>Mirotermes</i> (<i>Cubitermes</i>) <i>zuluensis</i>. La reina mide 13.5 mm de longitud, con cabeza de 1.52 mm de largo y 1.37 mm de ancho, de color marrón castaño oscuro, antenas blanco amarillentas, ocelos a algo más de su diámetro de los ojos y margen posterior del pronoto ancho y claramente escotado; el original señala que la especie es cercana a <i>Cubitermes bilobatus</i>. Se sitúa ahora en Termitidae, Cubitermitinae, <i>Cubitermes</i>.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  }
+ ]
+}

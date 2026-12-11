@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "heading": "祖鲁兰的采集记录与当时归属",
+   "heading_en": "Records from Zululand and former placement",
+   "heading_es": "Registros de Zululandia y adscripción original",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），舒尔茨奇齿白蚁（<i>Allodontermes schultzei</i>）在祖鲁兰 Somkele 以及白 Mfolozi 与黑 Mfolozi 交汇处有兵蚁和工蚁采集记录；他当时把该种置于前白蚁属（<i>Protermes</i>）之下，作为一个相当独特的亚属，并指出 Silvestri 新立的 <i>Allodontermes</i> 不宜作白蚁属（<i>Termes</i>）的亚属，可作前白蚁属（<i>Protermes</i>）的亚属。本站现把舒尔茨奇齿白蚁（<i>Allodontermes schultzei</i>）置于白蚁科（Termitidae）大白蚁亚科（Macrotermitinae）奇齿白蚁属（<i>Allodontermes</i>）。",
+     "text_en": "According to Holmgren (1913), <i>Allodontermes schultzei</i> was collected at Somkele in Zululand and at the junction of the White and Black Mfolozi, where soldiers and workers were taken; he placed the species in <i>Protermes</i> as a rather distinctive subgenus and argued that the recently established <i>Allodontermes</i> cannot stand as a subgenus of <i>Termes</i> but can be a subgenus of <i>Protermes</i>. The site now places <i>Allodontermes schultzei</i> in Termitidae, Macrotermitinae, <i>Allodontermes</i>.",
+     "text_es": "Según Holmgren (1913), <i>Allodontermes schultzei</i> se recolectó en Somkele, en Zululandia, y en la confluencia del Mfolozi blanco y el negro, donde se tomaron soldados y obreras; situó la especie en <i>Protermes</i> como un subgénero bastante peculiar y sostuvo que el recién creado <i>Allodontermes</i> no puede mantenerse como subgénero de <i>Termes</i>, pero sí como subgénero de <i>Protermes</i>. El sitio sitúa ahora <i>Allodontermes schultzei</i> en Termitidae, Macrotermitinae, <i>Allodontermes</i>.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  }
+ ]
+}

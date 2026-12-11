@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "heading": "采集记录与近缘比较",
+   "heading_en": "Collection record and comparison with a close relative",
+   "heading_es": "Registro de colecta y comparación con una especie cercana",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），双裂方白蚁（<i>Cubitermes bilobatus</i>）在纳塔尔 Estcourt 有兵蚁和工蚁采集记录；1913 年该种被置于 <i>Mirotermes</i> 的亚属方白蚁属（<i>Cubitermes</i>）之下，旧组合为 <i>Mirotermes</i> (<i>Cubitermes</i>) <i>bilobatus</i>。他在描述祖鲁方白蚁（<i>Cubitermes zuluensis</i>）时指出该新种与本种很相似，但体形明显更大、头更大、上颚弯曲更强而更粗壮、上唇齿更长且更分开。本站现置于白蚁科（Termitidae）方白蚁亚科（Cubitermitinae）方白蚁属（<i>Cubitermes</i>）。",
+     "text_en": "According to Holmgren (1913), <i>Cubitermes bilobatus</i> is recorded from Estcourt, Natal, on the basis of soldiers and workers; in 1913 the species was placed in <i>Mirotermes</i>, subgenus <i>Cubitermes</i>, so its old combination is <i>Mirotermes</i> (<i>Cubitermes</i>) <i>bilobatus</i>. In describing <i>Cubitermes zuluensis</i> he noted that the new species is very similar to <i>Cubitermes bilobatus</i> but distinctly larger, with a larger head, more strongly curved and stouter mandibles, and longer, more divergent labral teeth. The species is now placed in Termitidae, Cubitermitinae, <i>Cubitermes</i>.",
+     "text_es": "Según Holmgren (1913), <i>Cubitermes bilobatus</i> está registrada en Estcourt, Natal, a partir de soldados y obreros; en 1913 la especie se situaba en <i>Mirotermes</i>, subgénero <i>Cubitermes</i>, por lo que su combinación antigua es <i>Mirotermes</i> (<i>Cubitermes</i>) <i>bilobatus</i>. Al describir <i>Cubitermes zuluensis</i> señaló que la nueva especie es muy similar a <i>Cubitermes bilobatus</i>, pero claramente mayor, con cabeza mayor, mandíbulas más curvadas y robustas, y dientes del labro más largos y más divergentes. La especie se sitúa ahora en Termitidae, Cubitermitinae, <i>Cubitermes</i>.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  }
+ ]
+}

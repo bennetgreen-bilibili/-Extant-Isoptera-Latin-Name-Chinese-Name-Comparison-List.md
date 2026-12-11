@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-12-11",
  "sections": [
   {
    "heading": "巢的发现与原始位置",
@@ -16,6 +16,36 @@
      "text_es": "<i>Apicotermes tragardhi</i> fue descrita por Holmgren en 1913 a partir de material del Sandveld del distrito de Ubombo, en el norte de Zululandia, y su nido permaneció desconocido durante mucho tiempo. Según Coaton (1962), el nido no se recolectó hasta 1955, cerca de Mbazwane, en el distrito de Ubombo, y fue descrito por Schmidt en 1958; posteriormente se confirmó que la especie es una de las más primitivas de <i>Apicotermes</i>, tanto por su morfología como por el tipo de nido que construye. Según el resumen, Schmidt (1958) consideraba los nidos subterráneos del género un material único para estudiar la evolución de la conducta de construcción, pues estos ejemplos específicos de cada especie de \"conducta congelada\" revelan más sobre la filogenia de las especies que los caracteres morfológicos de las termitas que los construyen y habitan."
     }
    ]
+  },
+  {
+   "heading": "模式产地与有翅成虫",
+   "heading_en": "Type locality and imago",
+   "heading_es": "Localidad tipo e imago",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913），特雷高尖白蚁（<i>Apicotermes tragardhi</i>）为尖白蚁属（<i>Apicotermes</i>）的模式种，标本由 Ivar Trägårdh 于 1905 年采自祖鲁兰 Mkosi。有翅成虫黑色，头部密布微毛，触角 16 节，体长（去翅）9 mm、前翅长 12.5 mm，前翅径分脉与中脉之间呈网状，中脉 5–6 支、肘脉 12–16 支。",
+     "text_en": "According to Holmgren (1913), <i>Apicotermes tragardhi</i> is the type species of <i>Apicotermes</i>, collected by Ivar Trägårdh in 1905 at Mkosi in Zululand. The imago is black, the head densely covered with fine hairs, the antennae have 16 segments, the body without wings is 9 mm and the forewing 12.5 mm long; the radial sector and media are connected by a network, the media has 5-6 branches and the cubitus 12-16.",
+     "text_es": "Según Holmgren (1913), <i>Apicotermes tragardhi</i> es la especie tipo de <i>Apicotermes</i>, recolectada por Ivar Trägårdh en 1905 en Mkosi, Zululandia. El imago es negro, la cabeza está densamente cubierta de pelos finos, las antenas tienen 16 segmentos, el cuerpo sin alas mide 9 mm y el ala anterior 12,5 mm; el sector radial y la media están unidos por una red, la media tiene 5-6 ramas y el cubitus 12-16.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁与工蚁",
+   "heading_en": "Soldier and worker",
+   "heading_es": "Soldado y obrera",
+   "paragraphs": [
+    {
+     "text": "兵蚁头部黄色至红黄色、前部较深，长形四方形、约 1.5 倍长于宽，触角 14 节；左上颚端部与中段具 3 个齿突（外侧最大），右上颚中部具 2 个小齿突。兵蚁头宽 2.05 mm、去上颚头长 2.85 mm，前胸背板宽 1.3 mm。工蚁头近圆形、触角 15 节，体长约 6 mm，前足基节具一齿状突。",
+     "text_en": "The soldier head is yellow to reddish yellow, darker towards the front, elongated-rectangular and about 1.5 times longer than wide, with 14-segmented antennae; the left mandible has three tooth-like projections at its apex and middle (the outer one largest), and the right mandible has two small teeth in its middle. The soldier head is 2.05 mm wide and 2.85 mm long without mandibles, and the pronotum is 1.3 mm wide. The worker head is nearly circular, the antennae have 15 segments, the body is about 6 mm long, and the fore coxa bears a tooth-like projection.",
+     "text_es": "La cabeza del soldado es amarilla a amarillo rojiza, más oscura hacia delante, alargada y rectangular, unas 1,5 veces más larga que ancha, con antenas de 14 segmentos; la mandíbula izquierda tiene tres salientes dentiformes en el ápice y la parte media (el externo es el mayor), y la derecha dos dientes pequeños en la parte media. La cabeza del soldado mide 2,05 mm de ancho y 2,85 mm de largo sin mandíbulas, y el pronoto 1,3 mm de ancho. La cabeza de la obrera es casi circular, las antenas tienen 15 segmentos, el cuerpo mide unos 6 mm y la coxa anterior lleva un saliente dentiforme.",
+     "src": [
+      "S0566"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -28,6 +58,11 @@
    "id": "S0337",
    "citation": "Schmidt, R. S. 1958. The nest of Apicotermes trägårdhi (Isoptera). New evidence on the evolution of nest-building. Behaviour 12(1–2).",
    "url": "https://doi.org/10.1163/156853957x00083"
+  },
+  {
+   "id": "S0566",
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
+   "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
   }
  ]
 }
