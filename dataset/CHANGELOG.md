@@ -14,6 +14,7 @@
 - **首页新增「交流与文献补充」**：QQ 群 952218784（班奈特格林的主巢）与邮箱 `Termite-Extant-Isoptera@protonmail.com`，征集能补充名录的文献（新阶元、学名变动与异名、模式产地、分布记录、中文正名旧译）。
 - **计数不变**：13 科、18 亚科、326 属、3021 种、68 亚种（3089 条物种记录），与 2026.10.30 版一致；本版补描述与来源，不改分类主体。
 - **归档文件**：`downloads/isoptera-checklist-v2026.11.21.zip`；Darwin Core Archive 为 `downloads/isoptera-checklist-v2026.11.21-dwca.zip`。数据许可 CC BY 4.0。
+- **归档包结构调整（2026-12-11）**：本版归档不再附 `data/isoptera-references.csv`（77 条书目；站点 `/list/` 页仍保留）；主表 `isoptera-checklist.csv` 与计数表 `isoptera-counts.csv` 删除 `clade` / `cladeZh` 列——支系层层嵌套（Extant Isoptera → Euisoptera → Teletisoptera → Icoisoptera → Neoisoptera → Geoisoptera），逐条只写最深一支会漏上级、全写又冗长，支系框架改由 `isoptera-taxonomy.json`（树）与 DwC-A 的 `higherClassification` 表达。
 
 ## 2026.10.30 — 异名补录与命名差异判定修订
 

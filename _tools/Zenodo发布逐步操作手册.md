@@ -3,9 +3,9 @@
 > 这是"照着做"的操作单：每一步都有可勾选框、可直接复制的值和"怎么判断成功"。
 > 讲"为什么这样做、有哪几条路"的是同目录的《数据集DOI与归档发布指南.md》；本文件只讲"手怎么动"。
 >
-> **2026-11-21 更新**：仓库内数据/站点版本已升到 **2026.11.21**（种级形态描述补全、来源存档扩容与数据分片），归档包为 `downloads/isoptera-checklist-v2026.11.21.zip`，**尚未上传 Zenodo**；下面记录区的 DOI、字节数、MD5 仍指已发布的 2026.10.17 版，等新版用 Zenodo「New version」上传后再回填。
+> **2026-12-11 更新**：仓库内数据/站点版本为 **2026.11.21**，本版相对已发布的 2026.10.17 是「数据升级 + 元数据回填 + 结构精简」：新增 3 属、18 种、4 亚种，异名表加 `localitySource`/`localityCounts` 两列，版本 DOI 已回填为 `10.5281/zenodo.25093898`；归档包精简为 **11 个文件**（去掉 `data/isoptera-references.csv`），主表与计数表去掉 `clade`/`cladeZh` 列（支系框架保留在分类树 JSON 与 DwC-A）。归档包 `downloads/isoptera-checklist-v2026.11.21.zip`，**479,907 字节，MD5 `8f2c18bd8fbcc1317cd67f1adc5f863c`**，**尚未在 Zenodo 上传**。下面记录区的 DOI、字节数、MD5 仍指已发布的 2026.10.17 版，新版发布会按 7.5 回填。
 >
-> **当前状态（2026-10-26 核对：已发布）**
+> **已发布的上一版（2026.10.17，仅作回填参照）**
 > - ✅ **记录已发布**：<https://zenodo.org/records/23646836>（2026-10-25 发布，DataCite 状态 findable）
 > - 版本 DOI `10.5281/zenodo.23646836`；概念 DOI `10.5281/zenodo.23646835`
 > - 归档包：`downloads/isoptera-checklist-v2026.10.17.zip`，**485,846 字节**，12 个文件（线上已发布的是 485,678 字节，需按 6.1 替换一次）
@@ -39,10 +39,10 @@ python .github/workflows/build_dataset.py --check
 **成功的标志**是最后四行：
 
 ```text
-记录 3068 条（种 3004，亚种 64）；属 323；科 13；亚科 18；支系 6
-次异名 699 条；参考文献 77 条（含 DOI 46 条）
-数据文件合计 3069496 字节；归档包 downloads/isoptera-checklist-v2026.11.21.zip 490933 字节；产物 13 个
-ok: 全部 13 个产物与生成结果一致
+记录 3089 条（种 3021，亚种 68）；属 326；科 13；亚科 18；支系 6
+次异名 704 条
+数据文件合计 2970075 字节；归档包 downloads/isoptera-checklist-v2026.11.21.zip 479907 字节；产物 12 个
+ok: 全部 12 个产物与生成结果一致
 ```
 
 如果报 `error: 以下产物已过期`，先运行 `--write` 再继续——**不要拿过期的 zip 去上传**。
@@ -64,25 +64,24 @@ ok: 全部 13 个产物与生成结果一致
 ## 2. 第 1 遍上传（先不发布）
 
 - [ ] 右上角 **＋** → **New upload**
-- [ ] **Upload files** → 选 `downloads/isoptera-checklist-v2026.10.17.zip`（485,678 字节）
+- [ ] **Upload files** → 选 `downloads/isoptera-checklist-v2026.11.21.zip`（479,907 字节）
 - [ ] 等进度条走完（485 KB，很快）
 
 **只传这一个文件就够了。** 它是"一键下载"的完整包，里面是：
 
 ```text
 isoptera-checklist-2026.11.21/
-  README.md            10,785 B   归档说明（来源/方法/字段/限制/引用）
-  LICENSE               1,913 B   CC BY 4.0
-  CITATION.cff          1,757 B   机器可读引用（含 doi: 一行）
-  CHANGELOG.md          9,746 B
-  CHECKSUMS.sha256        717 B
-  datapackage.json     10,830 B   字段字典（Frictionless 格式）
-  datacite-metadata.xml 6,304 B   DataCite 4.6 元数据（第 3 行就是 DOI）
-  data/isoptera-checklist.csv     1,751,504 B  3068 行 × 22 列
-  data/isoptera-taxonomy.json     1,713,587 B  完整分类树
-  data/isoptera-synonyms.csv        170,670 B  次异名长表
-  data/isoptera-references.csv       14,186 B  77 条文献
-  data/isoptera-counts.csv            2,215 B  科/亚科/属/种计数
+  README.md            15,965 B   归档说明（来源/方法/字段/限制/引用）
+  LICENSE               1,900 B   CC BY 4.0
+  CITATION.cff          1,662 B   机器可读引用（含 doi: 一行）
+  CHANGELOG.md         31,269 B
+  CHECKSUMS.sha256        622 B
+  datapackage.json      9,963 B   字段字典（Frictionless 格式）
+  datacite-metadata.xml 6,210 B   DataCite 4.6 元数据（第 3 行就是 DOI）
+  data/isoptera-checklist.csv     1,289,621 B  3089 行 × 20 列
+  data/isoptera-taxonomy.json     1,530,367 B  完整分类树
+  data/isoptera-synonyms.csv        148,261 B  次异名长表
+  data/isoptera-counts.csv            1,826 B  科/亚科/属/种计数
 ```
 
 **不要**上传：整个仓库、`_tmp/`、任何临时文件。数据集 DOI 只对"数据"负责；站点是它的文档，在 Related works 里指向站点就够了。
@@ -133,10 +132,16 @@ Checklist of extant Isoptera (termites): Latin scientific names with Chinese sta
 Zenodo 描述支持 HTML，下面的 `<p>` 会正常渲染。把下面代码块**整段**粘进去：
 
 ```html
-<p>A checklist of all extant lineages of Isoptera (termites): Latin scientific names paired with Chinese standard names. It covers 13 families, 18 subfamilies, 323 genera, 3004 species and 64 subspecies (3068 taxon records). Each record gives the scientific name, authorship, Chinese name, rank (species/subspecies), full classification (clade-family-subfamily-genus, in Latin and Chinese), type-species flag, type locality, distribution (Chinese and English), and synonyms with their type localities. The data are provided as a structured JSON taxonomy tree, a flat one-row-per-taxon CSV, a long-format synonym table, and a reference list of 77 cited works (DOIs where available). The dataset is a taxonomic compilation for look-up, cross-checking, translation and biodiversity informatics. It makes no nomenclatural act; new taxa and nomenclatural changes must be cited from the original publications.</p>
-<p>现存等翅下目（Isoptera，白蚁）全部现生类群的拉丁学名—中文正名对照名录。收录 13 科、18 亚科、323 属、3004 种、64 亚种，共 3068 条分类单元记录。每条记录含：拉丁学名、命名人与年份、中文正名、分类等级（种/亚种）、所属支系—科—亚科—属（中拉双名）、模式种标记、模式产地、分布（中/英）、次异名及其模式产地。数据同时以结构化 JSON 分类树、逐条 CSV 与次异名长表三种形式提供，并附 77 篇参考文献清单（有 DOI 者随条目给出）。本数据集为分类学名录汇编，供检索、对照、翻译与生物多样性信息学使用；不构成任何命名行为（no nomenclatural act），新分类单元与命名修订请以正式发表文献为准。</p>
-<p><strong>项目网站 / Project website:</strong> <a href="https://termite-extant-isoptera.org/">https://termite-extant-isoptera.org/</a></p>
-<p><strong>源码仓库 / Source repository:</strong> <a href="https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md">https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md</a></p>
+<p>现存等翅下目（Isoptera，白蚁）全部现生类群的拉丁学名—中文正名对照名录，2026.11.21 版。收录 6 支系 · 13 科 · 18 亚科 · 326 属 · 3021 种 · 68 亚种，共 3089 条分类单元记录，另附 704 条次异名。每条记录含：拉丁学名（属名 + 种加词 [+ 亚种加词]）及命名人与年份；<strong>中文正名</strong>；分类等级与母种（亚种）；完整分类位置（科—亚科—属，中拉双语）；模式种标记、模式产地、分布（中/英）；次异名及其模式产地；以及项目网站上对应物种页的永久链接。数据以逐条 CSV（Darwin Core 风格，20 列）、完整分类树 JSON、次异名长表、科/亚科计数表、Frictionless Data Package 描述（含字段字典）与 DataCite 4.6 元数据提供，并附全部文件的 SHA-256 校验和。</p>
+<p><strong>本版更新（相对已发布的 2026.10.17 版）</strong>：新增 3 个属（<em>Ekueitermes</em> 肠棘白蚁属、<em>Spiralitermes</em> 螺旋白蚁属、<em>Scheffrahnitermes</em> 谢弗拉恩白蚁属，均隶尖白蚁亚科）、18 个新种与 4 个新亚种；<em>Isognathotermes</em> 属整合修订，<em>Amitermes californicus</em> 恢复为有效种，<em>Xiaitermes tiantaiensis</em> 降为 <em>X. yinxianensis</em> 次异名，3 对异名正式并入接受名；分类单元记录 3071 → 3089（种 3008 → 3021、亚种 63 → 68、属 323 → 326）；次异名表新增 <code>localitySource</code> 与 <code>localityCounts</code> 两列。归档包不再附参考文献清单（书目仍见站点 <a href="https://termite-extant-isoptera.org/list/">/list/</a> 页末），主表与计数表不再单列支系（支系框架见分类树 JSON 与 DwC-A 的 higherClassification）。</p>
+<p><strong>数据来源与方法</strong>：分类框架以 Krishna 等《Treatise on the Isoptera of the world》(2013) 与 Hellemans 等 (2024, <em>Nature Communications</em> 15:6724) 为主；属、种、异名与分布信息参考 termitologia.net、GBIF、Catalogue of Life、Blattodea Species File 以及《中国动物志》《白蚁学》等资料。中文正名由编者拟定或沿用既有译名，正式使用前建议核对原始文献。全部文件由仓库内生成脚本 <code>build_dataset.py</code> 生成（仅用 Python 标准库、确定性输出、支持 <code>--check</code> 校验），可由仓库源码完全重建。</p>
+<p>本数据集为分类学名录汇编，供检索、对照、翻译与生物多样性信息学使用；<strong>不构成任何命名行为（no nomenclatural act）</strong>，新分类单元与命名修订请以正式发表文献为准。</p>
+<p>A checklist of all extant lineages of Isoptera (termites): Latin scientific names paired with Chinese standard names, version 2026.11.21. It covers 6 clades, 13 families, 18 subfamilies, 326 genera, 3021 species and 68 subspecies (3089 taxon records), together with 704 synonyms. Each record gives the scientific name with authorship and year; the Chinese standard name; rank and parent species (for subspecies); the full classification (family–subfamily–genus, in Latin and Chinese); type-species flag; type locality; distribution (Chinese/English); synonyms with their type localities; and a permanent link to the corresponding species page on the project website. Data are provided as a flat one-row-per-taxon CSV (Darwin Core-style, 20 columns), a complete taxonomy tree in JSON, a long-format synonym table, family/subfamily counts, a Frictionless Data Package descriptor and DataCite 4.6 metadata, plus SHA-256 checksums for all files.</p>
+<p><strong>Changes in this version (since the published 2026.10.17 release)</strong>: 3 new genera (<em>Ekueitermes</em>, <em>Spiralitermes</em>, <em>Scheffrahnitermes</em>, all Apicotermitinae), 18 new species and 4 new subspecies; <em>Isognathotermes</em> revised; <em>Amitermes californicus</em> restored as valid; <em>Xiaitermes tiantaiensis</em> placed as a synonym of <em>X. yinxianensis</em>; 3 synonym pairs formally merged; taxon records 3071 → 3089 (species 3008 → 3021, subspecies 63 → 68, genera 323 → 326); the synonym table gained <code>localitySource</code> and <code>localityCounts</code> columns. The archive no longer carries a reference list (the bibliography remains at the end of the site's <a href="https://termite-extant-isoptera.org/list/">/list/</a> page), and the flat tables no longer carry a separate clade column (the clade framework is in the taxonomy-tree JSON and the DwC-A higherClassification).</p>
+<p><strong>Provenance and methods</strong>: the classification follows Krishna et al. (2013, <em>Treatise on the Isoptera of the world</em>) and Hellemans et al. (2024, <em>Nature Communications</em> 15:6724); genera, species, synonyms and distributions were cross-checked against termitologia.net, GBIF, Catalogue of Life and the Blattodea Species File. Chinese names are compiled or adapted by the author; check the original literature before formal use. All files are generated deterministically from the repository by <code>build_dataset.py</code> (standard library only; <code>--check</code> verifies reproducibility).</p>
+<p>The dataset is a taxonomic compilation for look-up, cross-checking, translation and biodiversity informatics; it makes <strong>no nomenclatural act</strong>; new taxa and nomenclatural changes must be cited from the original publications.</p>
+<p><strong>License</strong>: CC BY 4.0. <strong>Cite as</strong>: Bennet Green (2026). Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.11.21) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25093898 (concept DOI for all versions: https://doi.org/10.5281/zenodo.23646835)</p>
+<p><strong>项目网站 / Project website:</strong> <a href="https://termite-extant-isoptera.org/">https://termite-extant-isoptera.org/</a>　<strong>源码仓库 / Source repository:</strong> <a href="https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md">https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md</a></p>
 ```
 
 **为什么这么写**：第一段是数据集内容与字段清单（检索命中靠它），第二段是中文（中文库检索与中文读者），第三、四段把站点与仓库挂上（形成"数据集 ↔ 站点"双向关联）。
@@ -271,10 +276,10 @@ Select-String -Path dataset/README.md -Pattern "10.5281"
 
 ```powershell
 python .github/workflows/build_dataset.py --check
-Get-Item downloads/isoptera-checklist-v2026.10.17.zip | Select-Object Length,LastWriteTime
+Get-Item downloads/isoptera-checklist-v2026.11.21.zip | Select-Object Length,LastWriteTime
 ```
 
-`--check` 必须通过；zip 字节数会变（可能仍是 485,678，也可能差几十字节，取决于 DOI 长度），**以 `LastWriteTime` 是刚才为准**。
+`--check` 必须通过；zip 字节数会变，**以 `LastWriteTime` 是刚才为准**（2026.11.21 精简版为 479,907 字节，MD5 `8f2c18bd8fbcc1317cd67f1adc5f863c`）。
 
 ### 5.5 在 Zenodo 草稿里替换文件
 

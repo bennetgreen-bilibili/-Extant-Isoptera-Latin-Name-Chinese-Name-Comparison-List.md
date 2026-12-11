@@ -26,4 +26,4 @@
 
 ## 第三方内容
 
-- 分类框架与异名信息整理自 Krishna et al. (2013)、Hellemans et al. (2024) 等 77 篇文献及 termitologia.net、GBIF、《中国动物志》《白蚁学》等资料，详见 `data/isoptera-references.csv` 与 README 的「编制方法与数据来源」。
+- 分类框架与异名信息整理自 Krishna et al. (2013)、Hellemans et al. (2024) 等文献及 termitologia.net、GBIF、《中国动物志》《白蚁学》等资料，详见 README 的「编制方法与数据来源」。

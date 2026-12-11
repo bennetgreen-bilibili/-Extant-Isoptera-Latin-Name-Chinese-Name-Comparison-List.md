@@ -2,18 +2,16 @@
 """构建带 DOI 的归档数据集包 dataset/（Zenodo / ScienceDB / GBIF 上传与站内下载用）。
 
 数据集从仓库现有来源生成，不引入任何外部数据：
-  _species/*.md            3071 个物种/亚种页的 front matter（拉丁学名、中文正名、命名人年份、
+  _species/*.md            3089 个物种/亚种页的 front matter（拉丁学名、中文正名、命名人年份、
                            模式产地、分布中英、次异名及其模式产地、分类层级）
   data/index.json          支系—科—亚科 的层级与排序（数据集沿用站点的分类顺序）
   dataset/metadata.json    标题、描述、作者、关键词、许可、相关标识符、DOI 等元数据（唯一来源）
-  <名录单文件>.md           文末 77 条参考文献（含 DOI）
 
 生成（全部确定性输出，重复运行零改动）：
-  dataset/data/isoptera-checklist.csv     逐条分类单元表（3071 行，Darwin Core 风格列名）
+  dataset/data/isoptera-checklist.csv     逐条分类单元表（3089 行，Darwin Core 风格列名）
   dataset/data/isoptera-taxonomy.json     完整分类树（支系→科→亚科→属→种/亚种，含计数）
   dataset/data/isoptera-synonyms.csv      次异名长表
   dataset/data/isoptera-counts.csv        科/亚科级分类单元计数
-  dataset/data/isoptera-references.csv    参考文献（含 DOI）
   dataset/datapackage.json                Frictionless Data Package 描述（含字段字典）
   dataset/datacite-metadata.xml           DataCite Metadata Schema 4.6 记录
   dataset/CITATION.cff、仓库根 CITATION.cff Citation File Format（GitHub「Cite this repository」）
@@ -78,8 +76,6 @@ CHECKLIST_FIELDS = [
     ("subfamilyZh", "string", "亚科（中文）。Subfamily in Chinese."),
     ("family", "string", "科（拉丁）。Family."),
     ("familyZh", "string", "科（中文）。Family in Chinese."),
-    ("clade", "string", "所属支系（拉丁）。Clade."),
-    ("cladeZh", "string", "所属支系（中文）。Clade in Chinese."),
     ("vernacularName", "string", "中文正名（Darwin Core vernacularName）。Chinese standard name."),
     ("isTypeSpecies", "string", "是否为该属模式种：yes / no。Whether the taxon is its genus type species."),
     ("typeLocality", "string", "模式产地，沿用原始数据写法。Type locality as recorded."),
@@ -101,14 +97,7 @@ SYNONYM_FIELDS = [
     ("localityCounts", "string", "接受名下「次异名条数 / 模式产地条数」，形如 names=10;localities=12；两者相等才逐条对齐。"),
 ]
 
-REFERENCE_FIELDS = [
-    ("referenceID", "integer", "名录正文中的文献编号。Reference number used in the checklist."),
-    ("citation", "string", "文献著录（已去除 doi 字段）。Full citation without the DOI."),
-    ("doi", "string", "DOI；无 DOI 时为空白。DOI, empty when unavailable."),
-]
-
 COUNTS_FIELDS = [
-    ("clade", "string", "支系（拉丁）。Clade."),
     ("family", "string", "科（拉丁）。Family."),
     ("familyZh", "string", "科（中文）。Family in Chinese."),
     ("subfamily", "string", "亚科（拉丁；科级汇总行为空）。Subfamily."),
@@ -256,48 +245,6 @@ def load_tree() -> tuple:
     if not clades or not families:
         sys.exit("error: data/index.json 的 tree 结构不完整")
     return clades, families
-
-
-def load_references() -> list:
-    matches = sorted(ROOT.glob(LIST_MD_PATTERN))
-    if not matches:
-        sys.exit(f"error: 找不到名录单文件（匹配 {LIST_MD_PATTERN}）")
-    lines = matches[0].read_text(encoding="utf-8").splitlines()
-    try:
-        start = next(i for i, line in enumerate(lines) if line.strip() == "## 参考文献")
-    except StopIteration:
-        sys.exit(f"error: {matches[0].name} 中未找到「## 参考文献」")
-    entries = []
-    current = None
-    for line in lines[start + 1:]:
-        m = re.match(r"^\s{0,3}(\d{1,3})\.\s+(.*)$", line)
-        if m:
-            if current:
-                entries.append(current)
-            current = {"id": int(m.group(1)), "text": m.group(2).strip()}
-        elif current is not None and line.strip():
-            current["text"] += " " + line.strip()
-        elif current is not None and not line.strip():
-            entries.append(current)
-            current = None
-    if current:
-        entries.append(current)
-    if not entries:
-        sys.exit("error: 参考文献解析结果为空")
-
-    for entry in entries:
-        text = re.sub(r"\s+", " ", entry["text"]).strip()
-        doi = ""
-        m = re.search(r"10\.\d{4,9}/\S+", text)
-        if m:
-            doi = m.group(0).rstrip(".,;:")
-            # SICI 型 DOI 自身含分号（…2.0.CO;2），\S+ 会在分号处截断，按原文补全
-            sici = re.match(r"^\s*(\d+)\.?\s*$", text[m.end():])
-            if sici and doi.upper().endswith(".CO"):
-                doi = f"{doi};{sici.group(1)}"
-        entry["doi"] = doi
-        entry["citation"] = re.split(r"\sdoi:\s", text)[0].strip()
-    return entries
 
 
 # ---------------------------------------------------------------- 组装数据
@@ -493,7 +440,6 @@ def datapackage(meta: dict, file_stats: list, counts: dict) -> dict:
     field_sets = {
         "isoptera-checklist.csv": CHECKLIST_FIELDS,
         "isoptera-synonyms.csv": SYNONYM_FIELDS,
-        "isoptera-references.csv": REFERENCE_FIELDS,
         "isoptera-counts.csv": COUNTS_FIELDS,
     }
     resources = []
@@ -700,7 +646,7 @@ def sha256(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def render_readme_auto(meta: dict, counts: dict, file_stats: list, hashes: dict, references: list, notes: list) -> str:
+def render_readme_auto(meta: dict, counts: dict, file_stats: list, hashes: dict, notes: list) -> str:
     lines = [
         AUTO_BEGIN,
         "## 文件清单 Files",
@@ -710,13 +656,11 @@ def render_readme_auto(meta: dict, counts: dict, file_stats: list, hashes: dict,
     ]
     for path, description, rows, size in file_stats:
         lines.append(f"| {BT}{path}{BT} | {description} | {rows if rows else '—'} | {size} | {BT}{hashes[path][:16]}…{BT} |")
-    with_doi = sum(1 for reference in references if reference["doi"])
     lines += [
         "",
         f"统计 Counts：{counts['clades']} 支系 · {counts['families']} 科 · {counts['subfamilies']} 亚科 · "
         f"{counts['genera']} 属 · {counts['species']} 种 · {counts['subspecies']} 亚种，"
-        f"合计 {counts['species'] + counts['subspecies']} 条分类单元记录（每条均含中文正名）；"
-        f"参考文献 {len(references)} 条，其中 {with_doi} 条带 DOI。",
+        f"合计 {counts['species'] + counts['subspecies']} 条分类单元记录（每条均含中文正名）。",
         "",
         f"版本 Version：{meta['version']}　生成 Generator：.github/workflows/build_dataset.py（可由仓库来源完全重建）　"
         "本区块由脚本自动生成，请勿手工编辑；标记外的手写内容不受影响。",
@@ -814,7 +758,6 @@ def main() -> int:
     site_url = meta["siteUrl"].rstrip("/")
     taxa = load_species(site_url)
     clades, families = load_tree()
-    references = load_references()
 
     warnings = []
     tree_orphans = [taxon for taxon in taxa if taxon.family_id not in {node["id"] for node, _ in families}]
@@ -846,8 +789,6 @@ def main() -> int:
             taxon.subfamily_zh,
             taxon.family_latin,
             taxon.family_zh,
-            taxon.clade_latin,
-            taxon.clade_zh,
             taxon.zh,
             yes_no(taxon.is_type_species),
             taxon.type_locality,
@@ -886,15 +827,12 @@ def main() -> int:
             synonym_rows.append([taxon.page_url, taxon.latin, name, locality, status, source, counts_cell])
 
     counts_rows = []
-    clade_latin = {clade["id"]: clade["latin"] for clade in clades}
-    family_clade = {family["id"]: family["cladeId"] for family in tree["families"]}
     for family in tree["families"]:
         genera = family["genera"]
         family_species = sum(genus["counts"]["species"] for genus in genera)
         family_subspecies = sum(genus["counts"]["subspecies"] for genus in genera)
         counts_rows.append(
             [
-                clade_latin.get(family_clade[family["id"]], ""),
                 family["latin"],
                 family["zh"],
                 "",
@@ -911,8 +849,7 @@ def main() -> int:
             sub_subspecies = sum(genus["counts"]["subspecies"] for genus in sub_genera)
             counts_rows.append(
                 [
-                    clade_latin.get(family_clade[family["id"]], ""),
-                    family["latin"],
+                        family["latin"],
                     family["zh"],
                     sub["latin"],
                     sub["zh"],
@@ -923,14 +860,11 @@ def main() -> int:
                 ]
             )
 
-    reference_rows = [[reference["id"], reference["citation"], reference["doi"]] for reference in references]
-
     data_files = {
         "data/isoptera-checklist.csv": csv_bytes([field[0] for field in CHECKLIST_FIELDS], checklist_rows),
         "data/isoptera-taxonomy.json": (json.dumps(tree, ensure_ascii=False, indent=1) + "\n").encode("utf-8"),
         "data/isoptera-synonyms.csv": csv_bytes([field[0] for field in SYNONYM_FIELDS], synonym_rows),
         "data/isoptera-counts.csv": csv_bytes([field[0] for field in COUNTS_FIELDS], counts_rows),
-        "data/isoptera-references.csv": csv_bytes([field[0] for field in REFERENCE_FIELDS], reference_rows),
     }
     data_bytes = sum(len(content) for content in data_files.values())
 
@@ -939,7 +873,6 @@ def main() -> int:
         ("data/isoptera-taxonomy.json", "完整分类树（支系—科—亚科—属—种/亚种，含各级计数与页面链接）", counts["species"] + counts["subspecies"], len(data_files["data/isoptera-taxonomy.json"])),
         ("data/isoptera-synonyms.csv", "次异名长表（一行一次异名，含其模式产地）", len(synonym_rows), len(data_files["data/isoptera-synonyms.csv"])),
         ("data/isoptera-counts.csv", "科/亚科级分类单元计数", len(counts_rows), len(data_files["data/isoptera-counts.csv"])),
-        ("data/isoptera-references.csv", "参考文献清单（有 DOI 者随条目给出）", len(reference_rows), len(data_files["data/isoptera-references.csv"])),
     ]
     hashes = {path: sha256(content) for path, content in data_files.items()}
 
@@ -966,7 +899,7 @@ def main() -> int:
         notes.append("计数与 metadata.json 的 expectedCounts 不一致，已按实际数据生成")
     readme = README_PATH.read_text(encoding="utf-8")
     readme = replace_block(
-        readme, AUTO_BEGIN, AUTO_END, render_readme_auto(meta, counts, file_stats, hashes, references, notes), README_PATH.name
+        readme, AUTO_BEGIN, AUTO_END, render_readme_auto(meta, counts, file_stats, hashes, notes), README_PATH.name
     )
     readme = replace_block(readme, DOI_BEGIN, DOI_END, render_doi_block(meta), README_PATH.name)
     new_readme = readme.encode("utf-8")
@@ -986,12 +919,11 @@ def main() -> int:
     outputs[ROOT / "CITATION.cff"] = meta_files["CITATION.cff"]
     outputs[ROOT / ".zenodo.json"] = zenodo_json(meta).encode("utf-8")
 
-    with_doi = sum(1 for reference in references if reference["doi"])
     print(
         f"记录 {len(records)} 条（种 {counts['species']}，亚种 {counts['subspecies']}）；属 {counts['genera']}；"
         f"科 {counts['families']}；亚科 {counts['subfamilies']}；支系 {counts['clades']}"
     )
-    print(f"次异名 {len(synonym_rows)} 条；参考文献 {len(references)} 条（含 DOI {with_doi} 条）")
+    print(f"次异名 {len(synonym_rows)} 条")
     print(f"数据文件合计 {data_bytes} 字节；归档包 {zip_path} {len(zip_bytes)} 字节；产物 {len(outputs)} 个")
     for warning in warnings:
         print(f"warn: {warning}", file=sys.stderr)

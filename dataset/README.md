@@ -2,7 +2,7 @@
 
 **Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names — archived dataset**
 
-**版本 Version**：2026.10.30　·　**记录 Records**：3089 条（3021 种 + 68 亚种）　·　**许可 License**：CC BY 4.0　·　**语言 Languages**：中文 · English
+**版本 Version**：2026.11.21　·　**记录 Records**：3089 条（3021 种 + 68 亚种）　·　**许可 License**：CC BY 4.0　·　**语言 Languages**：中文 · English
 
 <!-- DOI:BEGIN -->
 **DOI**：[10.5281/zenodo.25093898](https://doi.org/10.5281/zenodo.25093898)（概念 DOI / 全部版本：10.5281/zenodo.23646835）
@@ -38,12 +38,11 @@
 
 - 拉丁学名（属名 + 种加词 [+ 亚种加词]）与命名人、年份；
 - **中文正名**（本数据集的核心增值内容）；
-- 分类等级（species / subspecies）、母种（亚种）与完整分类位置（支系—科—亚科—属，中拉双语）；
+- 分类等级（species / subspecies）、母种（亚种）与完整分类位置（科—亚科—属，中拉双语）；
 - 模式种标记、模式产地、分布（中文 / 英文）；
 - 次异名及其模式产地（单独长表）；
 - 指向项目网站上对应物种页的永久链接。
 
-配套提供 **77 条参考文献**（带 DOI 者随条目给出，见 `data/isoptera-references.csv`），便于核对名录所依据的分类学与生物学文献。
 
 ## 数据集内容 Contents
 
@@ -56,13 +55,12 @@
 
 | 文件 File | 内容 Content | 记录数 Rows | 字节 Bytes | SHA-256 |
 |---|---|---|---|---|
-| `data/isoptera-checklist.csv` | 逐条分类单元表（Darwin Core 风格列名；含中文正名、模式产地、分布、次异名） | 3089 | 1374253 | `f974b978a851963b…` |
-| `data/isoptera-taxonomy.json` | 完整分类树（支系—科—亚科—属—种/亚种，含各级计数与页面链接） | 3089 | 1530448 | `4ecd2b29f9c6d1fd…` |
+| `data/isoptera-checklist.csv` | 逐条分类单元表（Darwin Core 风格列名；含中文正名、模式产地、分布、次异名） | 3089 | 1289621 | `4937a3f3ded1a405…` |
+| `data/isoptera-taxonomy.json` | 完整分类树（支系—科—亚科—属—种/亚种，含各级计数与页面链接） | 3089 | 1530367 | `068eb8e44d214650…` |
 | `data/isoptera-synonyms.csv` | 次异名长表（一行一次异名，含其模式产地） | 704 | 148261 | `b8f4c57b9de98ff2…` |
-| `data/isoptera-counts.csv` | 科/亚科级分类单元计数 | 31 | 2216 | `98771ea03f265251…` |
-| `data/isoptera-references.csv` | 参考文献清单（有 DOI 者随条目给出） | 77 | 14186 | `ae7befd446eaac7b…` |
+| `data/isoptera-counts.csv` | 科/亚科级分类单元计数 | 31 | 1826 | `b0a75ba7877006a4…` |
 
-统计 Counts：6 支系 · 13 科 · 18 亚科 · 326 属 · 3021 种 · 68 亚种，合计 3089 条分类单元记录（每条均含中文正名）；参考文献 77 条，其中 46 条带 DOI。
+统计 Counts：6 支系 · 13 科 · 18 亚科 · 326 属 · 3021 种 · 68 亚种，合计 3089 条分类单元记录（每条均含中文正名）。
 
 版本 Version：2026.11.21　生成 Generator：.github/workflows/build_dataset.py（可由仓库来源完全重建）　本区块由脚本自动生成，请勿手工编辑；标记外的手写内容不受影响。
 <!-- AUTO:END -->
@@ -77,7 +75,7 @@
 
 ## 编制方法与数据来源 Provenance and methods
 
-分类框架以 Krishna 等《Treatise on the Isoptera of the world》(2013) 与 Hellemans 等 (2024, *Nature Communications* 15:6724) 的现生类群分类为主，属、种与异名信息参考 termitologia.net、GBIF、《中国动物志》《白蚁学》等资料以及文末 77 篇文献。
+分类框架以 Krishna 等《Treatise on the Isoptera of the world》(2013) 与 Hellemans 等 (2024, *Nature Communications* 15:6724) 的现生类群分类为主，属、种与异名信息参考 termitologia.net、GBIF、《中国动物志》《白蚁学》等资料。
 
 - **拉丁学名与异名**：沿用上述文献与数据库的写法，未作分类学修订。
 - **中文正名**：由编者拟定或沿用既有译名。中文名不是命名法规管的学名，不同作者可能有不同译法；正式使用（如论文、报告、科普）前建议对照原始文献或与作者确认。
@@ -96,8 +94,8 @@
 | scientificName / authorship | 拉丁学名 / 命名人与年份 |
 | taxonRank | species 或 subspecies |
 | parentNameUsage | 亚种所属的种 |
-| genus / subfamily / family / clade | 分类位置（拉丁） |
-| genusZh / subfamilyZh / familyZh / cladeZh | 分类位置（中文） |
+| genus / subfamily / family | 分类位置（拉丁） |
+| genusZh / subfamilyZh / familyZh | 分类位置（中文） |
 | vernacularName | 中文正名 |
 | isTypeSpecies | 是否模式种（yes / no） |
 | typeLocality | 模式产地 |
@@ -110,7 +108,7 @@
 - CSV：UTF-8（**无 BOM**）、RFC 4180 换行（CRLF）、逗号分隔、首行表头。用 Excel 打开如中文乱码，请用「数据 → 从文本/CSV」并指定 UTF-8。
 - JSON：UTF-8，`indent=1`，`ensure_ascii=False`（中文可读）。
 - XML：DataCite Metadata Schema 4.6，可直接参考其字段在 DataCite / Zenodo / ScienceDB 等平台录入元数据。
-- 归档包 `isoptera-checklist-v2026.10.30.zip`：本目录全部文件的确定性打包（固定时间戳，重跑字节一致）。
+- 归档包 `isoptera-checklist-v2026.11.21.zip`：本目录全部文件的确定性打包（固定时间戳，重跑字节一致）。
 
 读取示例：
 
@@ -124,7 +122,7 @@
 
 ## Darwin Core Archive（DwC-A）
 
-`dwca/` 是同一套数据按 **Darwin Core Archive** 组织的版本，供 GBIF Data Validator、IPT、`python-dwca-reader`、R 包 `finch` 等工具直接读取；打包好的归档包在 `downloads/isoptera-checklist-v2026.10.30-dwca.zip`，四个文件都在 zip 根目录。
+`dwca/` 是同一套数据按 **Darwin Core Archive** 组织的版本，供 GBIF Data Validator、IPT、`python-dwca-reader`、R 包 `finch` 等工具直接读取；打包好的归档包在 `downloads/isoptera-checklist-v2026.11.21-dwca.zip`，四个文件都在 zip 根目录。
 
 | 文件 File | 作用 Role |
 |---|---|
@@ -186,7 +184,7 @@ DwC-A 依赖上一步产出的 `data/isoptera-taxonomy.json` 与 `data/isoptera-
 
 ## English summary
 
-This package is the citable, archived version of the "Extant Isoptera checklist: Latin scientific names with Chinese standard names" project. It covers all extant termite lineages — 13 families, 18 subfamilies, 326 genera, 3021 species and 68 subspecies (3089 taxon records) — and provides, for every record, the scientific name with authorship, the Chinese standard name, rank, full classification (clade, family, subfamily, genus; Latin and Chinese), type-species flag, type locality, distribution in Chinese and English, and synonyms with their type localities. A separate long table lists all synonyms, and 77 cited references are included with DOIs where available.
+This package is the citable, archived version of the "Extant Isoptera checklist: Latin scientific names with Chinese standard names" project. It covers all extant termite lineages — 13 families, 18 subfamilies, 326 genera, 3021 species and 68 subspecies (3089 taxon records) — and provides, for every record, the scientific name with authorship, the Chinese standard name, rank, full classification (family, subfamily, genus; Latin and Chinese), type-species flag, type locality, distribution in Chinese and English, and synonyms with their type localities. A separate long table lists all synonyms.
 
 Files: one row per taxon (`isoptera-checklist.csv`), a full taxonomy tree (`isoptera-taxonomy.json`), a synonym table, family/subfamily counts, and the reference list. Formats are documented in `datapackage.json`; the DataCite 4.6 record is in `datacite-metadata.xml`. The same content is also provided as a Darwin Core Archive (`dwca/` and `downloads/*-dwca.zip`) with a Taxon core, a VernacularName extension for the Chinese names, and EML metadata, so it can be read by GBIF tools without conversion. Everything is regenerated deterministically from the project repository, so the deposit can be rebuilt and audited.
 
