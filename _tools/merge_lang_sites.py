@@ -11,7 +11,8 @@
    （按 `<loc>` 去重、按 URL 排序，输出确定），其余 XML 原样不动。
 3. **体检**：每份切片的页面数量级、语言目录归属（zh 里不许出现 `en/`、`es/`），
    合并后总页数是否与预期相符 —— 任何一条不满足都当失败处理，
-   而不是把半套站点发上线。
+   而不是把半套站点发上线。`sitemap.xml` 的 URL 数与 `sitemap.txt` 比对（容差 50）：
+   `/photos/` 的图集页自 2026-12-11 起带 `sitemap: false`，已从两边一并移出，不再用固定下限。
 
 `_posts`、`downloads/` 与 `assets/` 是三份切片共用的源（`blog.md` 用 `site.posts`、
 `download.md` 用 `site.static_files`、模板用 `assets/` 下的样式与图标），所以每份产物里
@@ -135,7 +136,8 @@ def main() -> int:
     ap.add_argument("--min-pages", type=int, default=10500,
                     help="合并后 index.html 总数的合格下限（本机小样本调试时可调小）")
     ap.add_argument("--min-urls", type=int, default=10500,
-                    help="合并后 sitemap.xml URL 数的合格下限（本机小样本调试时可调小）")
+                    help="sitemap.txt 不存在时 sitemap.xml URL 数的合格下限"
+                         "（存在时与 sitemap.txt 自动比对，不用这个值）")
     ap.add_argument("--min-lang-pages", type=int, default=2000,
                     help="每一份切片各自的 index.html 下限（防某一语言整份漏构建；小样本调试时可调小）")
     args = ap.parse_args()
@@ -215,8 +217,17 @@ def main() -> int:
         problems.append(
             f"合并后只有 {html_total} 个 index.html（下限 {args.min_pages}，预期 11,300 上下）——有语言整份缺失？"
         )
-    if n_urls < args.min_urls:
-        problems.append(f"sitemap.xml 只有 {n_urls} 条 URL（下限 {args.min_urls}，预期 11,300 上下）")
+    # sitemap.txt 是生成链的源头（build_sitemap_txt.py），sitemap.xml 应当与它一致。
+    # /photos/ 图集页 2026-12-11 起 sitemap: false，两边一起减了 921 条，所以不再用固定下限。
+    sitemap_txt = REPO / "sitemap.txt"
+    if sitemap_txt.exists():
+        expected_urls = sum(1 for line in sitemap_txt.read_text(encoding="utf-8").splitlines() if line.strip())
+        if abs(n_urls - expected_urls) > 50:
+            problems.append(
+                f"sitemap.xml 有 {n_urls} 条 URL，与 sitemap.txt 的 {expected_urls} 条不一致（容差 50）"
+            )
+    elif n_urls < args.min_urls:
+        problems.append(f"sitemap.xml 只有 {n_urls} 条 URL（下限 {args.min_urls}）")
     if conflicts:
         problems.append(
             f"{len(conflicts)} 个文件被两份切片重复渲染且内容不同（切片该排除没排除，"
