@@ -5,15 +5,15 @@
 **版本 Version**：2026.10.30　·　**记录 Records**：3089 条（3021 种 + 68 亚种）　·　**许可 License**：CC BY 4.0　·　**语言 Languages**：中文 · English
 
 <!-- DOI:BEGIN -->
-**DOI**：[10.5281/zenodo.23646836](https://doi.org/10.5281/zenodo.23646836)（概念 DOI / 全部版本：10.5281/zenodo.23646835）
+**DOI**：[10.5281/zenodo.25093898](https://doi.org/10.5281/zenodo.25093898)（概念 DOI / 全部版本：10.5281/zenodo.23646835）
 
 **引用格式 Citation（中文 / APA 7）**
 
-> 班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.11.21 正式版）》(版本 2026.11.21) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23646836
+> 班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.11.21 正式版）》(版本 2026.11.21) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25093898
 
 **Citation (English, APA 7)**
 
-> Bennet Green. (2026). Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.11.21) (Version 2026.11.21) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23646836
+> Bennet Green. (2026). Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.11.21) (Version 2026.11.21) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25093898
 
 **BibTeX**
 
@@ -24,8 +24,8 @@
   year      = {2026},
   version   = {2026.11.21},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23646836},
-  url       = {https://doi.org/10.5281/zenodo.23646836}
+  doi       = {10.5281/zenodo.25093898},
+  url       = {https://doi.org/10.5281/zenodo.25093898}
 }
 ```
 <!-- DOI:END -->

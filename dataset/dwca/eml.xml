@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- 用 GBIF Metadata Profile（EML 2.1.1 派生）。发布方与联系人来自 dataset/metadata.json 的 eml 区块；邮箱 / ORCID 留空时不出现在这里，GBIF Data Validator 会提示补全。 -->
-<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/terms/" packageId="doi:10.5281/zenodo.23646836" scope="system" system="https://doi.org" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.1/eml.xsd" xml:lang="en">
+<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/terms/" packageId="doi:10.5281/zenodo.25093898" scope="system" system="https://doi.org" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.1/eml.xsd" xml:lang="en">
   <dataset>
-    <alternateIdentifier>https://doi.org/10.5281/zenodo.23646836</alternateIdentifier>
+    <alternateIdentifier>https://doi.org/10.5281/zenodo.25093898</alternateIdentifier>
     <title xml:lang="en">Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.11.21)</title>
     <title xml:lang="zh">现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.11.21 正式版）</title>
     <creator>

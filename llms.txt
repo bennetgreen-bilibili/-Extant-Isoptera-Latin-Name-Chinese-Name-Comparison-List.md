@@ -69,7 +69,7 @@
 ## 归档数据集（带 DOI）
 - 全部 3089 条记录已打包为可引用归档数据集（逐条 CSV / 分类树 JSON / 次异名长表 / 参考文献表 + DataCite 4.6 元数据 + CC BY 4.0 许可），见「数据」页的「归档数据集与 DOI」一节：https://termite-extant-isoptera.org/data/
 - 归档包直接下载：https://termite-extant-isoptera.org/downloads/isoptera-checklist-v2026.11.21.zip
-- 版本 DOI：10.5281/zenodo.23646836（2026.10.17 已发布版；2026.11.21 版待发布后回填）；概念 DOI（全部版本）：10.5281/zenodo.23646835；APA 引用格式见上述数据页；数据集说明（来源 / 方法 / 字段 / 限制 / 引用）：https://termite-extant-isoptera.org/dataset/README.md
+- 版本 DOI：10.5281/zenodo.25093898（2026.11.21 版）；概念 DOI（全部版本）：10.5281/zenodo.23646835；APA 引用格式见上述数据页；数据集说明（来源 / 方法 / 字段 / 限制 / 引用）：https://termite-extant-isoptera.org/dataset/README.md
 - 引用数据集时优先使用 DOI；引用具体物种条目时请同时注明站点物种页 URL 与所用版本号。
 
 ## 外部数据库与一致性核对（物种页）
