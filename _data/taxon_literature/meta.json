@@ -29,20 +29,18 @@
    ]
   }
  },
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "last_batch": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "round": "library",
-  "pages": 649,
-  "batch_pages": 13,
+  "pages": 659,
+  "batch_pages": 14,
   "units": 20,
   "sources": [
-   "S0537",
-   "S0545",
-   "S0548",
-   "S0554",
-   "S0558",
-   "S0559"
+   "S0563",
+   "S0567",
+   "S0575",
+   "S0585"
   ]
  },
  "languages": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-04",
  "sections": [
   {
    "heading": "形态与分布",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "模式种指定的订正",
+   "heading_en": "Correction of the type-species designation",
+   "heading_es": "Corrección de la designación de la especie tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）的订正，寡脉白蚁属（<i>Termitogeton</i>）由 Desneux 于 1904 年以 <i>Termes</i> 的亚属名义建立，模式种为 <i>Termes planus</i>，单模。Snyder（1949）曾以 <i>Termes umbilicatus</i> 为模式种，但 Desneux 原文明确依据 <i>Termes planus</i> 建立该亚属，对 <i>Termes umbilicatus</i> 仅称「可能为其异名」；依《国际动物命名法规》第 67.2.5 条，存疑纳入的种不能作模式种，故该属建立时为单型属，<i>Termes planus</i> 自动成为模式种。",
+     "text_en": "According to the correction by Bourguignon and Roisin (2011), the genus <i>Termitogeton</i> was established by Desneux in 1904 as a subgenus of Termes, with <i>Termes planus</i> as its single included species and type species. Snyder (1949) had cited <i>Termes umbilicatus</i> as the type species, but Desneux explicitly based the subgenus on <i>Termes planus</i> and mentioned <i>Termes umbilicatus</i> only as a probable synonym; under Article 67.2.5 of the International Code of Zoological Nomenclature a doubtfully included species cannot serve as type species, so the genus was monotypic when established and <i>Termes planus</i> is automatically the type species.",
+     "text_es": "Según la corrección de Bourguignon y Roisin (2011), el género <i>Termitogeton</i> fue establecido por Desneux en 1904 como subgénero de Termes, con <i>Termes planus</i> como única especie incluida y especie tipo. Snyder (1949) había citado <i>Termes umbilicatus</i> como especie tipo, pero Desneux basó explícitamente el subgénero en <i>Termes planus</i> y mencionó <i>Termes umbilicatus</i> solo como probable sinónimo; conforme al artículo 67.2.5 del Código Internacional de Nomenclatura Zoológica, una especie incluida con duda no puede servir de especie tipo, por lo que el género era monotípico al establecerse y <i>Termes planus</i> es automáticamente la especie tipo.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
   }
  ]
 }

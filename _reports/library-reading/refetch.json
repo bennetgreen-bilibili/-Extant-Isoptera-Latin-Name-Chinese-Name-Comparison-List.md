@@ -14,6 +14,94 @@
       "status": "done",
       "resolved": "2026-11-13",
       "resolution": "用本机 Tesseract（C:\\Program Files\\Tesseract-OCR\\tesseract.exe）+ PyMuPDF 300 dpi 逐页 OCR，11 页、42539 字符；library-add --file PDF --text OCR --no-copy 合并回 S0205，file_path=_unpublished/文库/Ultrastructure-of-the-frontal-gland-in-Prorhinotermes-simplex-(Isoptera-Rhinoter（full.txt）；旧的乱码目录 10.14411-eje.2004.020 已删除、manifest 条目已去掉。"
+    },
+    {
+      "id": "S0577",
+      "title": "A new termite species (Isoptera: Termitidae: Termitinae: Amitermes) and first record of a Subterranean Termite from the Coastal Desert of South America",
+      "doi": "10.11646/zootaxa.2328.1.3",
+      "url": "",
+      "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
+      "requested": "2026-12-04",
+      "requested_by": "user (m00487 批准)",
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "S0578",
+      "title": "<i>AMITERMES PALLIDICEPS</i>, A NEW NAME FOR <i>A. PALLIDUS</i> GAY (ISOPTERA: TERMITIDAE)",
+      "doi": "10.1111/j.1440-6055.1969.tb00740.x",
+      "url": "",
+      "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
+      "requested": "2026-12-04",
+      "requested_by": "user (m00487 批准)",
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "S0582",
+      "title": "A revision of the Nearctic termites",
+      "doi": "10.5479/si.03629236.108.i",
+      "url": "",
+      "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
+      "requested": "2026-12-04",
+      "requested_by": "user (m00487 批准)",
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "S0583",
+      "title": "_tmp\\fleet_06/pdf\\amitermes-latidens-oa0.pdf",
+      "doi": "10.11646/zootaxa.5821.3.6",
+      "url": "",
+      "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
+      "requested": "2026-12-04",
+      "requested_by": "user (m00487 批准)",
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "S0584",
+      "title": "A single endemic and three exotic species of the termite genus Coptotermes (Isoptera, Rhinotermitidae) in the New World",
+      "doi": "10.3897/asp.73.e31811",
+      "url": "https://doi.org/10.3897/asp.73.e31811",
+      "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
+      "requested": "2026-12-04",
+      "requested_by": "user (m00487 批准)",
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "S0533",
+      "title": "Australian Termitidae. Part III",
+      "doi": "",
+      "url": "https://archive.org/details/proceedingsoflin22linn",
+      "reason": "文库存档 chunk 实为 Hill《Termites from the Australian Region. Part I》，与记录（Froggatt 1898 Australian Termitidae Part III）不符；无 DOI，需按 BHL/archive.org 标题重抓",
+      "requested": "2026-12-04",
+      "requested_by": "user (m00487 批准)",
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "S0576",
+      "title": "Termite Fauna of Krakatau and Associated Islands, Sunda Straits, Indonesia",
+      "doi": "",
+      "url": "https://archive.org/details/treubia-v30i3-635",
+      "reason": "文库存档 chunk 实为期刊 REVIEWS 栏两篇书评，与记录（Krakatau 白蚁志）不符；无 DOI，需按标题重抓",
+      "requested": "2026-12-04",
+      "requested_by": "user (m00487 批准)",
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "S0581",
+      "title": "Dolichorhinotermes neli n. sp., nouvelle espèce pour la science et Cornicapritermes mucronatus Emerson, 1950, nouvelle espèce de Termite pour la Guyane française (Isopt., Rhinotermitidae et Termitidae)",
+      "doi": "10.3406/bsef.2002.16870",
+      "url": "",
+      "reason": "文库存档 chunk 实为 Pinzón-Florián 2022 Check List 18(5) 关于 Dolichorhinotermes lanciarius 的哥伦比亚新记录，与记录（D. neli n. sp., 2002）不符",
+      "requested": "2026-12-04",
+      "requested_by": "user (m00487 批准)",
+      "attempts": 0,
+      "status": "pending"
     }
   ]
 }

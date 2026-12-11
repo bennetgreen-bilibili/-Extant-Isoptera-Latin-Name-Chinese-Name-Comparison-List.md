@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "新种的模式标本",
+   "heading_en": "Type material of the new species",
+   "heading_es": "Material tipo de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）的描述，甘布里努斯乳白蚁（<i>Coptotermes gambrinus</i>）以 1 头兵蚁为正模，采自巴布亚新几内亚莫罗贝省 Bulolo 一株南洋杉科植物 <i>Araucaria hunsteinii</i> 的树桩，采集时间为 1987 年 5 月 22 日，标本编号 4PNGT1077；副模包括同群兵蚁与工蚁，以及 Mount Susu、McAdam 国家公园、Hatzfeldthafen、Kokoda、Popondetta、Sirinumu 坝、Brown River 与新不列颠岛 Warengoi 的标本。",
+     "text_en": "According to the description by Bourguignon and Roisin (2011), <i>Coptotermes gambrinus</i> has a single soldier as holotype, collected from the stump of an <i>Araucaria hunsteinii</i> tree (Araucariaceae) at Bulolo, Morobe Province, Papua New Guinea, on 22 May 1987, specimen number 4PNGT1077; the paratypes include soldiers and workers from the same colony and specimens from Mount Susu, McAdam National Park, Hatzfeldthafen, Kokoda, Popondetta, Sirinumu Dam, Brown River and Warengoi on New Britain.",
+     "text_es": "Según la descripción de Bourguignon y Roisin (2011), <i>Coptotermes gambrinus</i> tiene un único soldado como holotipo, recolectado en el tocón de un árbol de <i>Araucaria hunsteinii</i> (Araucariaceae) en Bulolo, provincia de Morobe, Papúa Nueva Guinea, el 22 de mayo de 1987, número de ejemplar 4PNGT1077; los paratipos incluyen soldados y obreros de la misma colonia y ejemplares de Mount Susu, el parque nacional McAdam, Hatzfeldthafen, Kokoda, Popondetta, la presa de Sirinumu, Brown River y Warengoi en Nueva Bretaña.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "鉴别特征、量度与分布",
+   "heading_en": "Diagnosis, measurements and distribution",
+   "heading_es": "Diagnosis, medidas y distribución",
+   "paragraphs": [
+    {
+     "text": "兵蚁体型小，头前部（与上颚同一水平）的宽度约为后部之半，约 10 根毛，触角 15 节，上颚极短、端部几乎不弯，前胸背板约 15 根毛；作者测量 10 群 30 头兵蚁，头长（至囟孔）0.92～1.07 mm、头宽 0.82～0.98 mm。该种与远方乳白蚁（<i>Coptotermes remotus</i>）近缘，以更短、端部更不弯的上颚与之区分，分布限于新几内亚东部与新不列颠岛；种名取自佛兰德传说中的人物 Gambrinus。",
+     "text_en": "Soldiers are small, the anterior part of the head (at the level of the mandibles) being about half as wide as the posterior part, with about 10 setae, the antennae with 15 articles, the mandibles very short and almost straight at the tip, and the pronotum with about 15 setae; the authors measured 30 soldiers from 10 colonies, with head length to fontanelle 0.92–1.07 mm and head width 0.82–0.98 mm. The species is allied to <i>Coptotermes remotus</i>, from which it differs by the shorter mandibles with an almost straight tip, and it is known only from eastern New Guinea and New Britain; the specific name refers to Gambrinus of Flemish legend.",
+     "text_es": "Los soldados son pequeños, la parte anterior de la cabeza (al nivel de las mandíbulas) mide aproximadamente la mitad de ancho que la posterior, con unas 10 setas, las antenas tienen 15 artejos, las mandíbulas son muy cortas y casi rectas en el ápice, y el pronoto lleva unas 15 setas; los autores midieron 30 soldados de 10 colonias, con longitud de la cabeza hasta la fontanela de 0,92–1,07 mm y anchura de 0,82–0,98 mm. La especie es afín a <i>Coptotermes remotus</i>, de la que difiere por las mandíbulas más cortas y de ápice casi recto, y solo se conoce del este de Nueva Guinea y de Nueva Bretaña; el nombre específico alude a Gambrinus, personaje de la leyenda flamenca.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
+  }
+ ]
+}

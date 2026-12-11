@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "异名修订",
+   "heading_en": "Synonymic revision",
+   "heading_es": "Revisión sinonímica",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）的修订，庞头乳白蚁（<i>Coptotermes grandiceps</i>）由 Snyder 于 1925 年描述；作者把 Hill 于 1927 年描述的乳白蚁属（<i>Coptotermes</i>）旧异名 <i>Coptotermes obiratus</i> 作新异名并入，理由是 Hill（1942）已指出两者的兵蚁无法区分。同一修订确认 <i>Coptotermes solomonensis</i> 与 <i>Coptotermes froggatti</i> 两个旧异名早已由 Hill（1942）归入本种，其中 Hill 于 1927 年再次使用 <i>Coptotermes solomonensis</i> 一名指称不同标本，构成初级同名。",
+     "text_en": "According to the revision by Bourguignon and Roisin (2011), <i>Coptotermes grandiceps</i> was described by Snyder in 1925; the authors synonymised the old name <i>Coptotermes obiratus</i>, described by Hill in 1927 in the genus <i>Coptotermes</i>, because Hill (1942) had already shown that the soldiers of the two nominal species cannot be distinguished. The same revision confirmed that the two old synonyms <i>Coptotermes solomonensis</i> and <i>Coptotermes froggatti</i> had long been assigned to this species by Hill (1942), and that Hill reused the name <i>Coptotermes solomonensis</i> in 1927 for different specimens, creating a primary homonym.",
+     "text_es": "Según la revisión de Bourguignon y Roisin (2011), <i>Coptotermes grandiceps</i> fue descrita por Snyder en 1925; los autores sinonimizaron el nombre antiguo <i>Coptotermes obiratus</i>, descrito por Hill en 1927 en el género <i>Coptotermes</i>, porque Hill (1942) ya había mostrado que los soldados de ambas especies nominales no se pueden distinguir. La misma revisión confirmó que los dos sinónimos antiguos <i>Coptotermes solomonensis</i> y <i>Coptotermes froggatti</i> habían sido asignados a esta especie por Hill (1942), y que Hill reutilizó el nombre <i>Coptotermes solomonensis</i> en 1927 para ejemplares distintos, creando un homónimo primario.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁量度与分布",
+   "heading_en": "Soldier measurements and distribution",
+   "heading_es": "Medidas del soldado y distribución",
+   "paragraphs": [
+    {
+     "text": "兵蚁头长而后部宽、前部狭，囟孔窄、从上方不可见，触角 15 节，前胸背板宽、约 60 根毛，上颚长、端部弯曲；作者测量 9 群 27 头兵蚁，头长（连上颚）1.89～2.20 mm、头宽 1.17～1.33 mm。该种模式产地在所罗门群岛，在新几内亚仅见于岛南部与巴布亚半岛，与帕穆亚乳白蚁（<i>Coptotermes pamuae</i>）近缘，但兵蚁更大、上颚更弯。",
+     "text_en": "The soldier head is elongate, broad posteriorly and narrow anteriorly, the fontanelle narrow and not visible from above, the antennae with 15 articles, the pronotum broad and bearing about 60 setae, and the mandibles long and curved at the tip; the authors measured 27 soldiers from nine colonies, with head length including mandibles 1.89–2.20 mm and head width 1.17–1.33 mm. The type locality is in the Solomon Islands, and in New Guinea the species is known only from the south of the island and the Papuan Peninsula; it is allied to <i>Coptotermes pamuae</i> but has larger soldiers with more curved mandibles.",
+     "text_es": "La cabeza del soldado es alargada, ancha en la parte posterior y estrecha en la anterior, la fontanela es estrecha y no visible desde arriba, las antenas tienen 15 artejos, el pronoto es ancho y lleva unas 60 setas, y las mandíbulas son largas y curvadas en el ápice; los autores midieron 27 soldados de nueve colonias, con longitud de la cabeza con mandíbulas de 1,89–2,20 mm y anchura de la cabeza de 1,17–1,33 mm. La localidad tipo está en las islas Salomón y en Nueva Guinea la especie solo se conoce del sur de la isla y de la península de Papúa; es afín a <i>Coptotermes pamuae</i> pero tiene soldados mayores y mandíbulas más curvadas.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "异名修订与模式标本",
+   "heading_en": "Synonymic revision and type material",
+   "heading_es": "Revisión sinonímica y material tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）的修订，游荡异白蚁（<i>Heterotermes vagus</i>）由 Hill 于 1927 年以 <i>Leucotermes vagus</i> 为名描述，模式产地为澳大利亚北领地的达尔文，选模兵蚁于 1914 年 8 月 1 日由 G. E. Hill 采得；Hill 在同文中描述的 <i>Leucotermes venustus</i> 经作者比对模式系列后作新异名并入，因为除唇基大小与触角节数之外未见任何形态差异。",
+     "text_en": "According to the revision by Bourguignon and Roisin (2011), <i>Heterotermes vagus</i> was described by Hill in 1927 as <i>Leucotermes vagus</i>, with the type locality at Darwin, Northern Territory, Australia, and the lectotype soldier collected on 1 August 1914 by G. E. Hill; <i>Leucotermes venustus</i>, described by Hill in the same paper, was synonymised after the authors compared the type series, since no morphological difference was found apart from clypeal size and antennal article number.",
+     "text_es": "Según la revisión de Bourguignon y Roisin (2011), <i>Heterotermes vagus</i> fue descrita por Hill en 1927 como <i>Leucotermes vagus</i>, con localidad tipo en Darwin, Territorio del Norte, Australia, y el soldado lectotipo recolectado el 1 de agosto de 1914 por G. E. Hill; <i>Leucotermes venustus</i>, descrita por Hill en el mismo trabajo, fue sinonimizada tras comparar los autores las series tipo, ya que no se halló ninguna diferencia morfológica aparte del tamaño del clípeo y del número de artejos antenales.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁特征与新几内亚记录",
+   "heading_en": "Soldier characters and the New Guinea record",
+   "heading_es": "Caracteres del soldado y el registro de Nueva Guinea",
+   "paragraphs": [
+    {
+     "text": "兵蚁体型小，头长、前部有明显的隆起并密被短毛，上唇长而端部尖，触角一般 13 节；选模兵蚁头长 1.32 mm、头宽 0.80 mm、前胸背板宽 0.55 mm。该种原知分布于澳大利亚最北部的昆士兰与北领地，2011 年首次在新几内亚南部的 Morehead 与 Lake Murray 采到，异白蚁属（<i>Heterotermes</i>）的分布因此延伸至该岛南部。",
+     "text_en": "Soldiers are small, with an elongate head bearing a distinct hump anteriorly and densely covered with short setae, a long labrum pointed at the tip and antennae usually with 13 articles; the lectotype soldier has head length 1.32 mm, head width 0.80 mm and pronotal width 0.55 mm. The species was previously known from the northernmost parts of Queensland and the Northern Territory in Australia, and was first collected in New Guinea in 2011 at Morehead and Lake Murray in the south of the island, extending the range of the genus <i>Heterotermes</i> to southern New Guinea.",
+     "text_es": "Los soldados son pequeños, con la cabeza alargada y provista de una joroba anterior bien marcada, densamente cubierta de setas cortas, el labro largo y puntiagudo en el ápice y las antenas generalmente con 13 artejos; el soldado lectotipo tiene longitud de la cabeza de 1,32 mm, anchura de 0,80 mm y anchura del pronoto de 0,55 mm. La especie se conocía de las partes más septentrionales de Queensland y del Territorio del Norte de Australia, y se recolectó por primera vez en Nueva Guinea en 2011 en Morehead y Lake Murray, en el sur de la isla, lo que amplía el área del género <i>Heterotermes</i> hasta el sur de Nueva Guinea.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
+  }
+ ]
+}

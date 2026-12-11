@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "模式产地与兵蚁特征",
+   "heading_en": "Type locality and soldier characters",
+   "heading_es": "Localidad tipo y caracteres del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）的修订，远方乳白蚁（<i>Coptotermes remotus</i>）由 Hill 于 1927 年描述，模式产地为新爱尔兰岛的 Kavieng，1923 年 10 月 4 日由 H. G. Wallace 采得。兵蚁体型小，头略长于宽、约 20 根毛，囟孔朝前、从上方不可见，触角一般 14 节，上颚端部极度弯曲，前胸背板前宽后窄、约 50 根毛。",
+     "text_en": "According to the revision by Bourguignon and Roisin (2011), <i>Coptotermes remotus</i> was described by Hill in 1927, with the type locality at Kavieng on New Ireland, the specimen collected on 4 October 1923 by H. G. Wallace. Soldiers are small, with a head slightly longer than wide and about 20 setae, the fontanelle directed forwards and not visible from above, the antennae usually with 14 articles, the mandibles extremely curved at the tip, and the pronotum wider anteriorly than posteriorly and bearing about 50 setae.",
+     "text_es": "Según la revisión de Bourguignon y Roisin (2011), <i>Coptotermes remotus</i> fue descrita por Hill en 1927, con localidad tipo en Kavieng, isla de Nueva Irlanda, ejemplar recolectado el 4 de octubre de 1923 por H. G. Wallace. Los soldados son pequeños, con la cabeza algo más larga que ancha y unas 20 setas, la fontanela dirigida hacia delante y no visible desde arriba, las antenas generalmente con 14 artejos, las mandíbulas extremadamente curvadas en el ápice y el pronoto más ancho en la parte anterior que en la posterior, con unas 50 setas.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "量度与近缘种",
+   "heading_en": "Measurements and allied species",
+   "heading_es": "Medidas y especies afines",
+   "paragraphs": [
+    {
+     "text": "作者测量 24 群 72 头兵蚁，头长（连上颚）1.01～1.29 mm、头宽 0.83～1.11 mm、前胸背板宽 0.59～0.78 mm；该种沿分布区体型有变异，但未见可稳定分种的形态特征。它与乳色乳白蚁（<i>Coptotermes lacteus</i>）最为相似，作者并指出马来半岛的两种同属近缘种在同一地区难以区分、疑为彼此的同物异名。",
+     "text_en": "The authors measured 72 soldiers from 24 colonies: head length with mandibles 1.01–1.29 mm, head width 0.83–1.11 mm and pronotal width 0.59–0.78 mm; body size varies across the range but no character was found that consistently separates species. It most closely resembles <i>Coptotermes lacteus</i>, and the authors noted that two allied species of the same genus on the Malay Peninsula are difficult to separate where they co-occur and may be synonyms of one another.",
+     "text_es": "Los autores midieron 72 soldados de 24 colonias: longitud de la cabeza con mandíbulas 1,01–1,29 mm, anchura de la cabeza 0,83–1,11 mm y anchura del pronoto 0,59–0,78 mm; el tamaño varía a lo largo del área pero no se halló ningún carácter que separe las especies de forma constante. Se parece más a <i>Coptotermes lacteus</i>, y los autores señalaron que dos especies afines del mismo género en la península de Malaca son difíciles de separar donde coexisten y podrían ser sinónimos entre sí.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-04",
  "sections": [
   {
    "heading": "腹板腺与后腹板腺",
@@ -23,12 +23,47 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "巢群组成与生境",
+   "heading_en": "Colony composition and habitat",
+   "heading_es": "Composición de la colonia y hábitat",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1926）的记述，维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）在维多利亚州 Ferntree Gully 与 Gembrook 的山地溪边腐木中生活，群体很小，个体分散在数英尺长的狭缝状坑道内，兵蚁数量少。1925 年 2 月 2 日采得的一群含 1 头初型蚁后、16 头短翅型雄虫、50 头有翅成虫、6 头兵蚁、12 头初型若虫以及约 200 头幼蚁与二型若虫；新南威尔士州 Barrington Tops 的腐木中也有采集记录。",
+     "text_en": "According to the account by Hill (1926), <i>Stolotermes victoriensis</i> lives in rotten logs beside mountain streams in the Ferntree Gully and Gembrook districts of Victoria, where colonies are small and the individuals are scattered through several feet of narrow, slit-like galleries, with few soldiers. A colony taken on 2 February 1925 contained one first-form queen, 16 adult brachypterous males, 50 alate imagoes, six soldiers, 12 first-form nymphs and about 200 larvae and second-form nymphs; the species has also been collected in rotten logs at Barrington Tops, New South Wales.",
+     "text_es": "Según el relato de Hill (1926), <i>Stolotermes victoriensis</i> vive en troncos podridos junto a arroyos de montaña en los distritos de Ferntree Gully y Gembrook, Victoria, donde las colonias son pequeñas y los individuos se dispersan por varios pies de galerías estrechas y semejantes a rendijas, con pocos soldados. Una colonia recolectada el 2 de febrero de 1925 contenía una reina de primera forma, 16 machos braquípteros adultos, 50 imágenes alados, seis soldados, 12 ninfas de primera forma y unos 200 individuos entre larvas y ninfas de segunda forma; la especie también se ha recolectado en troncos podridos en Barrington Tops, Nueva Gales del Sur.",
+     "src": [
+      "S0585"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "量度与近缘种",
+   "heading_en": "Measurements and allied species",
+   "heading_es": "Medidas y especies afines",
+   "paragraphs": [
+    {
+     "text": "新南威尔士标本的体型大于模式系列：兵蚁全长 11.00 mm、头连上颚长 4.27 mm、头宽 2.10 mm、后颏最窄处宽 0.238 mm；有翅成虫头长 1.31 mm、头宽 1.14 mm、复眼 0.272×0.289 mm。作者指出该兵蚁已接近昆士兰胄白蚁（<i>Stolotermes queenslandicus</i>）的大小，但后者触角多 2 节、上唇较短、体色更浅、上颚更细且头部刻纹不同。",
+     "text_en": "Specimens from New South Wales are larger than the type series: soldiers measure 11.00 mm in total length, 4.27 mm in head length with mandibles, 2.10 mm in head width and 0.238 mm in width of the gula at its narrowest; alates have head length 1.31 mm, head width 1.14 mm and eyes 0.272 × 0.289 mm. The author noted that this soldier approaches the size of <i>Stolotermes queenslandicus</i>, but that the latter has two more antennal articles, a shorter labrum, paler colour, more slender mandibles and a differently sculptured head.",
+     "text_es": "Los ejemplares de Nueva Gales del Sur son mayores que la serie tipo: los soldados miden 11,00 mm de longitud total, 4,27 mm de longitud de la cabeza con mandíbulas, 2,10 mm de anchura de la cabeza y 0,238 mm de anchura de la gula en su parte más estrecha; los alados tienen longitud de la cabeza de 1,31 mm, anchura de 1,14 mm y ojos de 0,272 × 0,289 mm. El autor señaló que este soldado se acerca al tamaño de <i>Stolotermes queenslandicus</i>, pero que esta última tiene dos artejos antenales más, el labro más corto, coloración más clara, mandíbulas más delgadas y la cabeza con escultura diferente.",
+     "src": [
+      "S0585"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0585",
+   "citation": "Hill, G. F. 1926. Australian termites (Isoptera). Notes on Stolotermes, Calotermes, and Coptotermes, with descriptions of new species. Proceedings of the Royal Society of Victoria, 38 (N.S.).",
+   "url": "https://archive.org/details/biostor-258710"
   }
  ]
 }

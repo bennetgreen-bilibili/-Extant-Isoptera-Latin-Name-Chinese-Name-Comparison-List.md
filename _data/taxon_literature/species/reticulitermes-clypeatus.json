@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "新种的模式标本",
+   "heading_en": "Type material of the new species",
+   "heading_es": "Material tipo de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Lash（1952）的描述，大唇散白蚁（<i>Reticulitermes clypeatus</i>）的模式产地在耶路撒冷，正模有翅成虫于 1943 年 5 月 16 日由 J. Wahrman 采得，另有 1947 年 1 月 30 日采自同一地区的兵蚁、工蚁与若虫；模式标本存于美国自然历史博物馆的 Emerson 标本收藏。",
+     "text_en": "According to the description by Lash (1952), the type locality of <i>Reticulitermes clypeatus</i> is Jerusalem; the holotype alate was collected on 16 May 1943 by J. Wahrman, and soldiers, workers and nymphs were collected in the same area on 30 January 1947; the type material is deposited in the Emerson collection of the American Museum of Natural History.",
+     "text_es": "Según la descripción de Lash (1952), la localidad tipo de <i>Reticulitermes clypeatus</i> es Jerusalén; el alado holotipo fue recolectado el 16 de mayo de 1943 por J. Wahrman, y se recolectaron soldados, obreros y ninfas en la misma zona el 30 de enero de 1947; el material tipo se conserva en la colección Emerson del Museo Americano de Historia Natural.",
+     "src": [
+      "S0567"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "鉴别特征与量度",
+   "heading_en": "Diagnostic characters and measurements",
+   "heading_es": "Caracteres diagnósticos y medidas",
+   "paragraphs": [
+    {
+     "text": "有翅成虫体色浅红褐至暗红褐，后唇基暗色、明显突出成楔形且顶角近直角，触角 17 节，胫节自基部向端部由深变浅、渐变中点约在胫节一半；10 头有翅成虫体长（去翅）4.22～5.09 mm、头宽 0.88～0.98 mm、前胸背板宽 0.74～0.80 mm、复眼最大径 0.17～0.21 mm。作者将其与欧洲、北美与东亚的 11 种散白蚁（<i>Reticulitermes</i>）比较，认为凭体型即可与本属欧洲种类区分；兵蚁未与有翅成虫同巢采到，只能凭体型作形态型关联。",
+     "text_en": "Alates are light reddish brown to dark reddish brown, with the postclypeus dark, distinctly projecting and wedge-shaped with an almost right-angled apex, 17 antennal articles, and tibiae grading from dark at the base to pale at the tip with the transition about mid-length; ten alates measure 4.22–5.09 mm in body length without wings, 0.88–0.98 mm in head width, 0.74–0.80 mm in pronotal width and 0.17–0.21 mm in maximum eye diameter. The author compared the species with 11 species of <i>Reticulitermes</i> from Europe, North America and East Asia and considered body size sufficient to separate it from the European species of the genus; soldiers were not collected in the same nest as alates and could only be associated by body size.",
+     "text_es": "Los alados son de color pardo rojizo claro a pardo rojizo oscuro, con el postclípeo oscuro, claramente prominente y en forma de cuña con el ápice casi en ángulo recto, 17 artejos antenales, y tibias que pasan de oscuras en la base a claras en el ápice, con la transición hacia la mitad de su longitud; diez alados miden 4,22–5,09 mm de longitud corporal sin alas, 0,88–0,98 mm de anchura de la cabeza, 0,74–0,80 mm de anchura del pronoto y 0,17–0,21 mm de diámetro máximo del ojo. El autor comparó la especie con 11 especies de <i>Reticulitermes</i> de Europa, Norteamérica y Asia oriental y consideró que el tamaño corporal basta para separarla de las especies europeas del género; los soldados no se recolectaron en el mismo nido que los alados y solo pudieron asociarse por el tamaño corporal.",
+     "src": [
+      "S0567"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0567",
+   "citation": "Lash, J. W. 1952. A new species of Reticulitermes (Isoptera) from Jerusalem, Palestine. American Museum Novitates, 1575.",
+   "url": "https://archive.org/details/newspeciesretic1575lash"
+  }
+ ]
+}

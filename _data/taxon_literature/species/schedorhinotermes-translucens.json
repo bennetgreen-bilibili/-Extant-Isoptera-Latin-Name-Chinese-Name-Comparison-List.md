@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "异名修订",
+   "heading_en": "Synonymic revision",
+   "heading_es": "Revisión sinonímica",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）的修订，透明长鼻白蚁（<i>Schedorhinotermes translucens</i>）由 Haviland 于 1898 年描述，同型标本含各品级，采自沙捞越古晋（Kuching）。作者把 Holmgren 于 1911 年仅据有翅成虫描述的长鼻白蚁属（<i>Schedorhinotermes</i>）旧异名 <i>Schedorhinotermes celebensis</i> 作新异名并入，因为两者有翅成虫形态一致、难以区分；又把 Snyder 于 1925 年据所罗门群岛标本描述的 <i>Schedorhinotermes marjoriae</i> 并入，因为其据以区分的大型兵蚁上颚差异远小于新几内亚标本的种内变异。",
+     "text_en": "According to the revision by Bourguignon and Roisin (2011), <i>Schedorhinotermes translucens</i> was described by Haviland in 1898, with syntypes of all castes collected at Kuching, Sarawak. The authors synonymised the old name <i>Schedorhinotermes celebensis</i>, described by Holmgren in 1911 on the basis of alates only in the genus <i>Schedorhinotermes</i>, because the alates of the two nominal species are morphologically identical and cannot be separated; they also synonymised <i>Schedorhinotermes marjoriae</i>, described by Snyder in 1925 from Solomon Islands material, because the differences in the mandibles of the major soldiers used to separate it are far smaller than the intraspecific variation found among New Guinean specimens.",
+     "text_es": "Según la revisión de Bourguignon y Roisin (2011), <i>Schedorhinotermes translucens</i> fue descrita por Haviland en 1898, con sintipos de todas las castas recolectados en Kuching, Sarawak. Los autores sinonimizaron el nombre antiguo <i>Schedorhinotermes celebensis</i>, descrito por Holmgren en 1911 a partir de alados únicamente en el género <i>Schedorhinotermes</i>, porque los alados de ambas especies nominales son morfológicamente idénticos y no se pueden separar; también sinonimizaron <i>Schedorhinotermes marjoriae</i>, descrita por Snyder en 1925 con material de las islas Salomón, porque las diferencias en las mandíbulas de los soldados mayores usadas para separarla son mucho menores que la variación intraespecífica hallada en los ejemplares de Nueva Guinea.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁形态、分布与客虫",
+   "heading_en": "Soldier morphology, distribution and termitophiles",
+   "heading_es": "Morfología del soldado, distribución y termitófilos",
+   "paragraphs": [
+    {
+     "text": "大型兵蚁头略长于宽、约 30 根毛，触角 16 节，前胸背板、中胸与后胸及腹部密被毛，左上颚第一附齿略长于第二；作者测量 29 群 87 头大型兵蚁，头长（至侧基）1.45～2.10 mm、头宽 1.32～1.84 mm。该种在新几内亚的稀树草原与森林中广布，文献记录有 Sattelberg、Kola、Aitape 与 Meervlakte；巢内曾采到客虫 <i>Myrmedonota termitophila</i> 及长鼻白蚁客虫属（<i>Schedolimulus</i>）的 3 种甲虫。",
+     "text_en": "Major soldiers have a head slightly longer than wide with about 30 setae, antennae with 16 articles, and a pronotum, mesonotum, metanotum and abdomen densely covered with setae, the first subsidiary tooth of the left mandible being slightly longer than the second; the authors measured 87 major soldiers from 29 colonies, with head length to lateral base 1.45–2.10 mm and head width 1.32–1.84 mm. The species is widespread in the savannas and forests of New Guinea, with literature records from Sattelberg, Kola, Aitape and Meervlakte; the termitophile <i>Myrmedonota termitophila</i> and three beetle species of the termitophilous genus <i>Schedolimulus</i> were collected in its nests.",
+     "text_es": "Los soldados mayores tienen la cabeza algo más larga que ancha, con unas 30 setas, antenas de 16 artejos, y pronoto, mesonoto, metanoto y abdomen densamente cubiertos de setas, siendo el primer diente subsidiario de la mandíbula izquierda algo más largo que el segundo; los autores midieron 87 soldados mayores de 29 colonias, con longitud de la cabeza hasta la base lateral de 1,45–2,10 mm y anchura de 1,32–1,84 mm. La especie está ampliamente distribuida en las sabanas y selvas de Nueva Guinea, con registros bibliográficos de Sattelberg, Kola, Aitape y Meervlakte; en sus nidos se recolectaron el termitófilo <i>Myrmedonota termitophila</i> y tres especies de escarabajos del género termitófilo <i>Schedolimulus</i>.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
+  }
+ ]
+}

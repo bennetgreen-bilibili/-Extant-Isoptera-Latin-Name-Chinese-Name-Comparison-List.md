@@ -1,0 +1,57 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "模式产地与兵蚁形态",
+   "heading_en": "Type locality and soldier morphology",
+   "heading_es": "Localidad tipo y morfología del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）的修订，平坦寡脉白蚁（<i>Termitogeton planus</i>）由 Haviland 于 1898 年以 <i>Termes planus</i> 为名描述，同型标本采自沙捞越的 Santubong，1894 年 9 月 16 日由 G. D. Haviland 采得。兵蚁全身密被小毛，头呈心形、背腹扁平，上唇长、端部尖、基部窄而端部三分之一最宽，前胸背板约为头宽之半、中部前伸，上颚短、无缘齿。",
+     "text_en": "According to the revision by Bourguignon and Roisin (2011), <i>Termitogeton planus</i> was described by Haviland in 1898 as <i>Termes planus</i>, the syntypes collected at Santubong, Sarawak, on 16 September 1894 by G. D. Haviland. Soldiers are densely covered with small setae, the head is heart-shaped and dorsoventrally flattened, the labrum is long and pointed at the tip, narrow at the base and widest in its apical third, the pronotum is about half as wide as the head and projects forwards medially, and the mandibles are short and lack marginal teeth.",
+     "text_es": "Según la revisión de Bourguignon y Roisin (2011), <i>Termitogeton planus</i> fue descrita por Haviland en 1898 como <i>Termes planus</i>, con sintipos recolectados en Santubong, Sarawak, el 16 de septiembre de 1894 por G. D. Haviland. Los soldados están densamente cubiertos de setas pequeñas, la cabeza es cordiforme y aplanada dorsoventralmente, el labro es largo y puntiagudo en el ápice, estrecho en la base y más ancho en su tercio apical, el pronoto mide aproximadamente la mitad de la anchura de la cabeza y se proyecta hacia delante en la parte media, y las mandíbulas son cortas y sin dientes marginales.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "量度",
+   "heading_en": "Measurements",
+   "heading_es": "Medidas",
+   "paragraphs": [
+    {
+     "text": "作者测量 8 群 32 头兵蚁，头长 1.10～1.37 mm、头宽 1.12～1.48 mm、后足胫节长 0.51～0.65 mm；有翅成虫极小，体长 3.19～3.94 mm，头宽 0.85～0.93 mm，触角 9～15 节。",
+     "text_en": "The authors measured 32 soldiers from eight colonies: head length 1.10–1.37 mm, head width 1.12–1.48 mm and hind tibia length 0.51–0.65 mm; the alates are very small, 3.19–3.94 mm in body length and 0.85–0.93 mm in head width, with 9 to 15 antennal articles.",
+     "text_es": "Los autores midieron 32 soldados de ocho colonias: longitud de la cabeza 1,10–1,37 mm, anchura de la cabeza 1,12–1,48 mm y longitud de la tibia posterior 0,51–0,65 mm; los alados son muy pequeños, de 3,19–3,94 mm de longitud corporal y 0,85–0,93 mm de anchura de la cabeza, con 9 a 15 artejos antenales.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新几内亚的分布与巢内品级",
+   "heading_en": "Distribution and caste composition in New Guinea",
+   "heading_es": "Distribución y composición de castas en Nueva Guinea",
+   "paragraphs": [
+    {
+     "text": "平坦寡脉白蚁在新几内亚仅见于鸟颈地区（印尼巴布亚西部），标本多取自地面或枯立木中的大块硬红木原木；其中一群含蚁后与补充繁殖蚁，另一群含大群有翅成虫、若虫与 1 头补充繁殖蚁，说明该种可在同一原木内完成分飞前的发育。该种原描述于沙捞越，另知分布于沙巴与马来半岛。",
+     "text_en": "In New Guinea <i>Termitogeton planus</i> is known only from the Bird's Neck region of western Indonesian Papua, where specimens were mostly taken in large logs of hard red wood lying on the ground or in standing dead trees; one colony contained a queen and neotenic reproductives, and another a large brood of alates, nymphs and one neotenic reproductive, indicating that the species can complete its pre-dispersal development within a single log. The species was originally described from Sarawak and is also known from Sabah and the Malay Peninsula.",
+     "text_es": "En Nueva Guinea <i>Termitogeton planus</i> solo se conoce de la región del Cuello de Pájaro, en el oeste de Papúa indonesia, donde los ejemplares se obtuvieron sobre todo en grandes troncos de madera roja dura en el suelo o en árboles muertos en pie; una colonia contenía una reina y reproductores neoténicos, y otra una gran cría de alados, ninfas y un reproductor neoténico, lo que indica que la especie puede completar su desarrollo previo a la dispersión dentro de un solo tronco. La especie se describió originalmente de Sarawak y también se conoce de Sabah y de la península de Malaca.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
+  }
+ ]
+}

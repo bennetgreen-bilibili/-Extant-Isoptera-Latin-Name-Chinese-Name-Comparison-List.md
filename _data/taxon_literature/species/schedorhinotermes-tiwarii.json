@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "描述与模式产地",
+   "heading_en": "Description and type locality",
+   "heading_es": "Descripción y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Maiti 与 Chakraborty（1994）的整理，蒂瓦里长鼻白蚁（<i>Schedorhinotermes tiwarii</i>）由 Roonwal 与 Thakur 于 1963 年据南安达曼 Chouldhari 的标本描述，同时描述了大型兵蚁、小型兵蚁与工蚁。",
+     "text_en": "According to the survey by Maiti and Chakraborty (1994), <i>Schedorhinotermes tiwarii</i> was described by Roonwal and Thakur in 1963 from material collected at Chouldhari, South Andaman, together with descriptions of the major soldier, the minor soldier and the worker.",
+     "text_es": "Según el estudio de Maiti y Chakraborty (1994), <i>Schedorhinotermes tiwarii</i> fue descrita por Roonwal y Thakur en 1963 a partir de material recolectado en Chouldhari, Andamán del Sur, junto con la descripción del soldado mayor, el soldado menor y el obrero.",
+     "src": [
+      "S0563"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "量度与分布",
+   "heading_en": "Measurements and distribution",
+   "heading_es": "Medidas y distribución",
+   "paragraphs": [
+    {
+     "text": "大型兵蚁头长（至侧基）1.68～1.72 mm、头宽 1.53～1.63 mm、左上颚长 1.00～1.04 mm，触角 16 节；小型兵蚁头宽 0.76～0.86 mm、左上颚长 0.58～0.64 mm，触角 15 节。该种分布于南安达曼（含 Rutland 岛）、中安达曼、北安达曼（Smith 岛）与小安达曼，标本多采自树桩、腐朽原木与倒木的树皮下。",
+     "text_en": "Major soldiers have head length to lateral base 1.68–1.72 mm, head width 1.53–1.63 mm and left mandible length 1.00–1.04 mm, with 16 antennal articles; minor soldiers have head width 0.76–0.86 mm and left mandible length 0.58–0.64 mm, with 15 antennal articles. The species occurs on South Andaman (including Rutland Island), Middle Andaman, North Andaman (Smith Island) and Little Andaman, with specimens mostly taken from stumps, decayed logs and under the bark of fallen trees.",
+     "text_es": "Los soldados mayores tienen longitud de la cabeza hasta la base lateral de 1,68–1,72 mm, anchura de la cabeza de 1,53–1,63 mm y longitud de la mandíbula izquierda de 1,00–1,04 mm, con 16 artejos antenales; los soldados menores tienen anchura de la cabeza de 0,76–0,86 mm y longitud de la mandíbula izquierda de 0,58–0,64 mm, con 15 artejos antenales. La especie se distribuye por Andamán del Sur (incluida la isla Rutland), Andamán Medio, Andamán del Norte (isla Smith) y Pequeño Andamán, con ejemplares recolectados sobre todo en tocones, troncos descompuestos y bajo la corteza de árboles caídos.",
+     "src": [
+      "S0563"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0563",
+   "citation": "Maiti, P. K. & Chakraborty, S. K. 1994. Termite fauna (Isoptera) of the Andaman and Nicobar Islands, Indian Ocean. Records of the Zoological Survey of India, Occasional Paper No. 167: 1–125.",
+   "url": "https://archive.org/details/dli.zoological.occpapers.167"
+  }
+ ]
+}

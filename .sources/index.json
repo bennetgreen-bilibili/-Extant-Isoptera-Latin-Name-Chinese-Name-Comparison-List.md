@@ -3,7 +3,7 @@
     "version": 1,
     "count": 812,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-04T19:41:55+08:00",
+    "updated": "2026-12-11T19:35:00+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -36473,7 +36473,7 @@
       "file_path": "_unpublished/文库/Termite-fauna-(Isoptera)-of-the-Andaman-and-Nicobar-Islands,-Indian-Ocean",
       "chars": 237615,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T20:48:19+08:00",
+      "accessed": "2026-12-04T20:00:00+08:00",
       "notes": "全文存于 _unpublished/文库/Termite-fauna-(Isoptera)-of-the-Andaman-and-Nicobar-Islands,-Indian-Ocean（237615 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Termite-fauna-(Isoptera)-of-the-Andaman-and-Nicobar-Islands,-Indian-Ocean",
@@ -36517,7 +36517,9 @@
         "_data/morphology_species/nasutitermes/nasutitermes-devrayi.json",
         "_data/morphology_species/neotermes/neotermes-blairi.json",
         "_data/morphology_species/neotermes/neotermes-rhizophorae.json",
-        "_data/morphology_species/schedorhinotermes/schedorhinotermes-nancowriensis.json"
+        "_data/morphology_species/schedorhinotermes/schedorhinotermes-nancowriensis.json",
+        "_data/taxon_literature/species/neotermes-andamanensis.json",
+        "_data/taxon_literature/species/schedorhinotermes-tiwarii.json"
       ],
       "evidence": [
         {
@@ -37144,7 +37146,7 @@
       "file_path": "_unpublished/文库/A-new-species-of-Reticulitermes-(Isoptera)-from-Jerusalem,-Palestine",
       "chars": 9664,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-04T20:00:00+08:00",
       "notes": "全文存于 _unpublished/文库/A-new-species-of-Reticulitermes-(Isoptera)-from-Jerusalem,-Palestine（9664 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "A-new-species-of-Reticulitermes-(Isoptera)-from-Jerusalem,-Palestine",
@@ -37170,7 +37172,8 @@
       "publisher": "American Museum Novitates 1575",
       "url": "https://archive.org/details/newspeciesretic1575lash",
       "used_in": [
-        "_data/morphology_species/reticulitermes/reticulitermes-clypeatus.json"
+        "_data/morphology_species/reticulitermes/reticulitermes-clypeatus.json",
+        "_data/taxon_literature/species/reticulitermes-clypeatus.json"
       ],
       "evidence": [
         {
@@ -37691,7 +37694,7 @@
       "file_path": "_unpublished/文库/Revision-of-the-termite-family-Rhinotermitidae-(Isoptera)-in-New-Guinea",
       "chars": 119960,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T05:54:00+08:00",
+      "accessed": "2026-12-04T20:00:00+08:00",
       "notes": "全文存于 _unpublished/文库/Revision-of-the-termite-family-Rhinotermitidae-(Isoptera)-in-New-Guinea（49 页，119960 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Revision-of-the-termite-family-Rhinotermitidae-(Isoptera)-in-New-Guinea",
@@ -37723,7 +37726,17 @@
         "_data/morphology_species/schedorhinotermes/schedorhinotermes-longirostris.json",
         "_data/morphology_species/schedorhinotermes/schedorhinotermes-malaccensis.json",
         "_data/morphology_species/schedorhinotermes/schedorhinotermes-seclusus.json",
-        "_data/morphology_species/schedorhinotermes/schedorhinotermes-translucens.json"
+        "_data/morphology_species/schedorhinotermes/schedorhinotermes-translucens.json",
+        "_data/taxon_literature/genus/coptotermes.json",
+        "_data/taxon_literature/genus/termitogeton.json",
+        "_data/taxon_literature/species/coptotermes-elisae.json",
+        "_data/taxon_literature/species/coptotermes-gambrinus.json",
+        "_data/taxon_literature/species/coptotermes-grandiceps.json",
+        "_data/taxon_literature/species/coptotermes-remotus.json",
+        "_data/taxon_literature/species/heterotermes-vagus.json",
+        "_data/taxon_literature/species/parrhinotermes-barbatus.json",
+        "_data/taxon_literature/species/schedorhinotermes-translucens.json",
+        "_data/taxon_literature/species/termitogeton-planus.json"
       ],
       "evidence": [
         {
@@ -38175,7 +38188,7 @@
       "file_path": "_unpublished/文库/Australian-termites-(Isoptera).-Notes-on-Stolotermes,-Calotermes,-and-Coptoterme",
       "chars": 52161,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-04T20:00:00+08:00",
       "notes": "全文存于 _unpublished/文库/Australian-termites-(Isoptera).-Notes-on-Stolotermes,-Calotermes,-and-Coptoterme（52161 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Australian-termites-(Isoptera).-Notes-on-Stolotermes,-Calotermes,-and-Coptoterme",
@@ -38198,7 +38211,8 @@
       "url": "https://archive.org/details/biostor-258710",
       "used_in": [
         "_data/morphology_species/coptotermes/coptotermes-acinaciformis.json",
-        "_data/morphology_species/coptotermes/coptotermes-lacteus.json"
+        "_data/morphology_species/coptotermes/coptotermes-lacteus.json",
+        "_data/taxon_literature/species/stolotermes-victoriensis.json"
       ],
       "evidence": [
         {

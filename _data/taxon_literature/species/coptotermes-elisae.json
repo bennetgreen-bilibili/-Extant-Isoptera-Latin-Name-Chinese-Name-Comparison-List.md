@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-04",
  "sections": [
   {
    "heading": "与台湾乳白蚁的系统位置",
@@ -23,6 +23,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "模式标本与异名",
+   "heading_en": "Type material and synonymy",
+   "heading_es": "Material tipo y sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）核对模式标本的结果，瑞明乳白蚁（<i>Coptotermes elisae</i>）由 Desneux 于 1905 年以 <i>Termes (Coptotermes) Elisae</i> 为名描述，模式产地为巴布亚新几内亚莫罗贝省（Morobe）的 Simbang，1898 年 9 月 12 日由 L. Bird 采得，模式系列只有有翅成虫。Holmgren 于 1911 年描述的乳白蚁属（<i>Coptotermes</i>）旧异名 <i>Coptotermes hyaloapex</i>，经 Gay（1963）比对后并入本种。",
+     "text_en": "According to the examination of type material by Bourguignon and Roisin (2011), <i>Coptotermes elisae</i> was described by Desneux in 1905 as <i>Termes (Coptotermes) Elisae</i>, with the type locality at Simbang, Morobe Province, Papua New Guinea, the specimen collected on 12 September 1898 by L. Bird; the type series consists of alates only. The old synonym <i>Coptotermes hyaloapex</i>, described by Holmgren in 1911 in the genus <i>Coptotermes</i>, was synonymised with this species after comparison by Gay (1963).",
+     "text_es": "Según el examen del material tipo realizado por Bourguignon y Roisin (2011), <i>Coptotermes elisae</i> fue descrita por Desneux en 1905 como <i>Termes (Coptotermes) Elisae</i>, con localidad tipo en Simbang, provincia de Morobe, Papúa Nueva Guinea, ejemplar recolectado el 12 de septiembre de 1898 por L. Bird; la serie tipo consta únicamente de alados. El sinónimo antiguo <i>Coptotermes hyaloapex</i>, descrito por Holmgren en 1911 en el género <i>Coptotermes</i>, fue sinonimizado con esta especie tras la comparación de Gay (1963).",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁形态与量度",
+   "heading_en": "Soldier morphology and measurements",
+   "heading_es": "Morfología y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "兵蚁头部大而圆，囟孔开口从上方清晰可见，上颚强烈弯曲，前胸背板长、约 70 根毛，触角一般 16 节。作者测量 33 群 99 头兵蚁，头长（至囟孔）1.11～1.47 mm、头宽 1.21～1.54 mm、后足胫节长 1.05～1.34 mm；凭这组特征可与新几内亚其他乳白蚁属（<i>Coptotermes</i>）种类区分。",
+     "text_en": "The soldier head is large and rounded, the fontanelle opening is clearly visible from above, the mandibles are strongly curved, the pronotum is elongate and bears about 70 setae, and the antennae usually have 16 articles. The authors measured 99 soldiers from 33 colonies: head length to fontanelle 1.11–1.47 mm, head width 1.21–1.54 mm and hind tibia length 1.05–1.34 mm; these characters separate the species from the other New Guinean species of <i>Coptotermes</i>.",
+     "text_es": "La cabeza del soldado es grande y redondeada, la abertura de la fontanela es claramente visible desde arriba, las mandíbulas están fuertemente curvadas, el pronoto es alargado y lleva unas 70 setas, y las antenas suelen tener 16 artejos. Los autores midieron 99 soldados de 33 colonias: longitud de la cabeza hasta la fontanela 1,11–1,47 mm, anchura de la cabeza 1,21–1,54 mm y longitud de la tibia posterior 1,05–1,34 mm; estos caracteres separan la especie de las demás especies de <i>Coptotermes</i> de Nueva Guinea.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分布、筑巢与客虫",
+   "heading_en": "Distribution, nesting and termitophiles",
+   "heading_es": "Distribución, nidificación y termitófilos",
+   "paragraphs": [
+    {
+     "text": "瑞明乳白蚁（<i>Coptotermes elisae</i>）在新几内亚的森林中广布，并见于新爱尔兰岛；文献记录包括 Holmgren（1911）所记的 Bukaua 与 Gay（1963）所记的 Popondetta，Gathorne-Hardy（2004）认为其分布自马来半岛延伸至巽他区。标本记录显示它可在倒伏的刺桐属（<i>Erythrina</i>）树内筑巢、在活树上修筑覆盖坑道并进入心材，Laing 岛、Manam 岛与 Bulolo 的南洋杉属（<i>Araucaria</i>）林内均有采集；一种隐翅虫客虫 <i>Coptophysa obesa</i> 见于 Sogeri 的巢群。",
+     "text_en": "<i>Coptotermes elisae</i> is widespread in the forests of New Guinea and also occurs on New Ireland; literature records include Bukaua (Holmgren 1911) and Popondetta (Gay 1963), and Gathorne-Hardy (2004) considered its range to extend from the Malay Peninsula through the Sunda region. Specimen records show that it nests inside fallen <i>Erythrina</i> trees, builds covered runways on living trees and penetrates the heartwood, and it has been collected on Laing Island, Manam Island and in <i>Araucaria</i> stands at Bulolo; the staphylinid termitophile <i>Coptophysa obesa</i> was found in a colony at Sogeri.",
+     "text_es": "<i>Coptotermes elisae</i> está ampliamente distribuida en las selvas de Nueva Guinea y también aparece en la isla de Nueva Irlanda; los registros bibliográficos incluyen Bukaua (Holmgren 1911) y Popondetta (Gay 1963), y Gathorne-Hardy (2004) consideró que su área se extiende desde la península de Malaca hasta la región de la Sonda. Los registros de ejemplares muestran que anida dentro de árboles caídos de <i>Erythrina</i>, construye galerías cubiertas sobre árboles vivos y penetra en el duramen, y se ha recolectado en la isla Laing, la isla Manam y en rodales de <i>Araucaria</i> en Bulolo; el estafilinido termitófilo <i>Coptophysa obesa</i> se halló en una colonia de Sogeri.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +75,11 @@
    "id": "S0368",
    "citation": "Bourguignon, T.; Lo, N.; Šobotník, J.; Sillam-Dussès, D.; Roisin, Y.; Evans, T. A. 2016. Oceanic dispersal, vicariance and human introduction shaped the modern distribution of the termites Reticulitermes, Heterotermes and Coptotermes. Proceedings of the Royal Society B.",
    "url": "https://doi.org/10.1098/rspb.2016.0179"
+  },
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
   }
  ]
 }

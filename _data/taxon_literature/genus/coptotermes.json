@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-04",
  "sections": [
   {
    "heading": "现行科位与兵蚁特征",
@@ -277,6 +277,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "2011 年修订的属征",
+   "heading_en": "Generic characters in the 2011 revision",
+   "heading_es": "Caracteres genéricos en la revisión de 2011",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）对新几内亚鼻白蚁科的修订，乳白蚁属（<i>Coptotermes</i>）兵蚁头部呈梨形，位于头前部的囟孔极大并开口朝前，能分泌乳白色液体；上唇为短三角形，上颚狭长、端部弯曲，右上颚无缘齿与锯齿，左上颚基部有一齿与若干锯齿，触角 12～16 节。该修订沿用单模属的界定（模式种由 Wasmann 于 1896 年指定），当时乳白蚁属置于鼻白蚁科（广义），现归入异白蚁科（Heterotermitidae）。",
+     "text_en": "According to the revision of the Rhinotermitidae of New Guinea by Bourguignon and Roisin (2011), soldiers of the genus <i>Coptotermes</i> have a pear-shaped head with a very large fontanelle opening anteriorly and directed forwards, capable of exuding a milky fluid; the labrum is short and triangular, the mandibles slender and curved at the tip, the right mandible without marginal teeth or serrations, the left mandible with one tooth and several serrations at the base, and the antennae have 12 to 16 articles. The revision retained the concept of a monotypic genus (type species designated by Wasmann in 1896); at that time <i>Coptotermes</i> was placed in the Rhinotermitidae in the broad sense, whereas it is now assigned to the Heterotermitidae.",
+     "text_es": "Según la revisión de los Rhinotermitidae de Nueva Guinea de Bourguignon y Roisin (2011), los soldados del género <i>Coptotermes</i> tienen la cabeza piriforme, con una fontanela muy grande situada en la parte anterior y dirigida hacia delante, capaz de exudar un líquido lechoso; el labro es corto y triangular, las mandíbulas son estrechas y curvas en el ápice, la mandíbula derecha carece de dientes marginales y de denticulaciones, la mandíbula izquierda presenta un diente y varias denticulaciones en la base, y las antenas tienen de 12 a 16 artejos. La revisión mantuvo el concepto de género monotípico (especie tipo designada por Wasmann en 1896); en aquel momento <i>Coptotermes</i> se situaba en Rhinotermitidae en sentido amplio, mientras que hoy se asigna a Heterotermitidae.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新几内亚的种数与生态位",
+   "heading_en": "Species number and ecological range in New Guinea",
+   "heading_es": "Número de especies y ámbito ecológico en Nueva Guinea",
+   "paragraphs": [
+    {
+     "text": "同一修订在巴布亚新几内亚及邻近岛屿共记录乳白蚁属（<i>Coptotermes</i>）5 种，其中甘布里努斯乳白蚁（<i>Coptotermes gambrinus</i>）为新种；修订前该岛乳白蚁属仅知瑞明乳白蚁（<i>Coptotermes elisae</i>）与当时置于该属的 <i>Coptotermes obiratus</i> 2 种。乳白蚁属分布于所有热带与亚热带地区，从热带雨林到干旱的稀树草原与荒漠均有记录，巢多筑于原木、活树心材或地下，其中台湾乳白蚁（<i>Coptotermes formosanus</i>）是重要的建筑害虫。",
+     "text_en": "The same revision recorded five species of <i>Coptotermes</i> in Papua New Guinea and adjacent islands, among them the new species <i>Coptotermes gambrinus</i>; before the revision only two species of the genus were known from the island, <i>Coptotermes elisae</i> and <i>Coptotermes obiratus</i>, the latter then placed in this genus. <i>Coptotermes</i> occurs throughout the tropical and subtropical regions, from rainforest to dry savanna and desert, nesting mostly in logs, in the heartwood of living trees or underground, and <i>Coptotermes formosanus</i> is a major pest of buildings.",
+     "text_es": "La misma revisión registró cinco especies de <i>Coptotermes</i> en Papúa Nueva Guinea y las islas vecinas, entre ellas la especie nueva <i>Coptotermes gambrinus</i>; antes de la revisión solo se conocían de la isla dos especies del género, <i>Coptotermes elisae</i> y <i>Coptotermes obiratus</i>, esta última situada entonces en este género. <i>Coptotermes</i> se distribuye por todas las regiones tropicales y subtropicales, desde la selva tropical hasta la sabana seca y el desierto, y anida sobre todo en troncos caídos, en el duramen de árboles vivos o bajo tierra; <i>Coptotermes formosanus</i> es una plaga importante de edificios.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -313,6 +343,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
   }
  ],
  "originals": [

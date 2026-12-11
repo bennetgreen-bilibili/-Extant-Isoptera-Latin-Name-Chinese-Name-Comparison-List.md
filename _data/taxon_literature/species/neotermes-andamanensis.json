@@ -1,0 +1,57 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "分类沿革与模式产地",
+   "heading_en": "Taxonomic history and type locality",
+   "heading_es": "Historia taxonómica y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Maiti 与 Chakraborty（1994）对安达曼与尼科巴群岛白蚁区系的整理，安达曼新白蚁（<i>Neotermes andamanensis</i>）由 Snyder 于 1933 年以 <i>Kalotermes (Neotermes) andamanensis</i> 为名描述，模式产地为北安达曼岛；兵蚁品级直到 Bose（1980）才首次得到描述。",
+     "text_en": "According to the survey of the termite fauna of the Andaman and Nicobar Islands by Maiti and Chakraborty (1994), <i>Neotermes andamanensis</i> was described by Snyder in 1933 as <i>Kalotermes (Neotermes) andamanensis</i>, with the type locality on North Andaman Island; the soldier caste was described for the first time only by Bose (1980).",
+     "text_es": "Según el estudio de la fauna de termitas de las islas Andamán y Nicobar de Maiti y Chakraborty (1994), <i>Neotermes andamanensis</i> fue descrita por Snyder en 1933 como <i>Kalotermes (Neotermes) andamanensis</i>, con localidad tipo en la isla Andamán del Norte; la casta de soldado fue descrita por primera vez solo por Bose (1980).",
+     "src": [
+      "S0563"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态与量度",
+   "heading_en": "Morphology and measurements",
+   "heading_es": "Morfología y medidas",
+   "paragraphs": [
+    {
+     "text": "兵蚁头长（至侧基）2.58～3.26 mm、头宽 2.02～2.42 mm、左上颚长 1.58～1.84 mm、后颏中长 1.96～2.43 mm，触角 12～15 节；有翅成虫头宽（含眼）1.68～1.76 mm、复眼最大径 0.53～0.62 mm、前胸背板宽 1.68～1.91 mm，触角 17～19 节。作者指出该种在头形、上颚齿、后颏与前胸背板上变异很大，孤立岛屿的种群尤其明显，但同一巢内即可并存这些变异，故仍视为种内波动而非另立新种。",
+     "text_en": "Soldiers have head length to lateral base 2.58–3.26 mm, head width 2.02–2.42 mm, left mandible length 1.58–1.84 mm and postmental length 1.96–2.43 mm, with 12 to 15 antennal articles; alates have head width including eyes 1.68–1.76 mm, maximum eye diameter 0.53–0.62 mm and pronotal width 1.68–1.91 mm, with 17 to 19 antennal articles. The authors noted that the species varies greatly in head shape, mandibular teeth, postmentum and pronotum, especially in populations of isolated islands, but that these variants coexist within a single nest and are therefore treated as intraspecific variation rather than as separate species.",
+     "text_es": "Los soldados tienen longitud de la cabeza hasta la base lateral de 2,58–3,26 mm, anchura de la cabeza de 2,02–2,42 mm, longitud de la mandíbula izquierda de 1,58–1,84 mm y longitud postmental de 1,96–2,43 mm, con 12 a 15 artejos antenales; los alados tienen anchura de la cabeza con ojos de 1,68–1,76 mm, diámetro máximo del ojo de 0,53–0,62 mm y anchura del pronoto de 1,68–1,91 mm, con 17 a 19 artejos antenales. Los autores señalaron que la especie varía mucho en la forma de la cabeza, los dientes mandibulares, el postmentón y el pronoto, sobre todo en poblaciones de islas aisladas, pero que estas variantes coexisten dentro de un mismo nido y por ello se consideran variación intraespecífica y no especies distintas.",
+     "src": [
+      "S0563"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分布与采集生境",
+   "heading_en": "Distribution and collecting habitats",
+   "heading_es": "Distribución y hábitats de recolección",
+   "paragraphs": [
+    {
+     "text": "该种分布于南安达曼、中安达曼、北安达曼、小安达曼与尼科巴群岛的楠考里岛，标本采自芒果、榕树、雨树与红树属（<i>Rhizophora</i>）等活树的枯枝、伤口，或原木与树桩的边材与心材。",
+     "text_en": "The species occurs on South Andaman, Middle Andaman, North Andaman, Little Andaman and Nancowry in the Nicobar Islands, with specimens taken from dead branches and wounds of living mango, <i>Ficus</i>, rain tree and <i>Rhizophora</i> trees, or from the sapwood and heartwood of logs and stumps.",
+     "text_es": "La especie se distribuye por Andamán del Sur, Andamán Medio, Andamán del Norte, Pequeño Andamán y Nancowry, en las islas Nicobar, con ejemplares recolectados en ramas muertas y heridas de árboles vivos de mango, <i>Ficus</i>, árbol de la lluvia y <i>Rhizophora</i>, o en la albura y el duramen de troncos y tocones.",
+     "src": [
+      "S0563"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0563",
+   "citation": "Maiti, P. K. & Chakraborty, S. K. 1994. Termite fauna (Isoptera) of the Andaman and Nicobar Islands, Indian Ocean. Records of the Zoological Survey of India, Occasional Paper No. 167: 1–125.",
+   "url": "https://archive.org/details/dli.zoological.occpapers.167"
+  }
+ ]
+}

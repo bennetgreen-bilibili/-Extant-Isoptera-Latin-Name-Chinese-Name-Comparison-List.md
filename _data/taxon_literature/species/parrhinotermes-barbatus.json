@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-04",
+ "sections": [
+  {
+   "heading": "新种的模式标本与鉴别",
+   "heading_en": "Type material and diagnosis of the new species",
+   "heading_es": "Material tipo y diagnosis de la nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Bourguignon 与 Roisin（2011）的描述，毛颏棒鼻白蚁（<i>Parrhinotermes barbatus</i>）的正模兵蚁采自巴布亚新几内亚南高地省 Lake Kutubu，采集时间为 1988 年 10 月 11 日，标本编号 4PNGT1285。兵蚁后颏自基部至上部完全被毛，是它与布朗棒鼻白蚁（<i>Parrhinotermes browni</i>）及澳大利亚的同属种区分开的特征；种名取自拉丁语 barba（须），即指这一被毛特征。",
+     "text_en": "According to the description by Bourguignon and Roisin (2011), the holotype soldier of <i>Parrhinotermes barbatus</i> was collected at Lake Kutubu, Southern Highlands Province, Papua New Guinea, on 11 October 1988, specimen number 4PNGT1285. The postmentum of the soldier is entirely covered with setae from base to apex, which separates the species from <i>Parrhinotermes browni</i> and from the Australian congeners; the specific name derives from the Latin barba (beard), referring to this pilosity.",
+     "text_es": "Según la descripción de Bourguignon y Roisin (2011), el soldado holotipo de <i>Parrhinotermes barbatus</i> fue recolectado en el lago Kutubu, provincia de Southern Highlands, Papúa Nueva Guinea, el 11 de octubre de 1988, número de ejemplar 4PNGT1285. El postmentón del soldado está completamente cubierto de setas desde la base hasta el ápice, lo que separa la especie de <i>Parrhinotermes browni</i> y de sus congéneres australianos; el nombre específico deriva del latín barba (barba), en alusión a esta pilosidad.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "量度、分布与客虫",
+   "heading_en": "Measurements, distribution and termitophiles",
+   "heading_es": "Medidas, distribución y termitófilos",
+   "paragraphs": [
+    {
+     "text": "作者测量 10 群 30 头兵蚁，头长（至侧基）1.11～1.33 mm、头宽 0.95～1.12 mm、后颏中长 0.66～0.79 mm；有翅成虫体长 5.23～6.02 mm，触角 17 节。该种在新几内亚南部的森林中常见，在印尼巴布亚仅有一次记录；其巢内曾采到棒鼻白蚁客虫属（<i>Parrhinopsenius</i>）的 4 种甲虫，这些甲虫此前被误定为澳大利亚同属种的客虫。",
+     "text_en": "The authors measured 30 soldiers from 10 colonies: head length to lateral base 1.11–1.33 mm, head width 0.95–1.12 mm and postmental length 0.66–0.79 mm; alates measure 5.23–6.02 mm in body length and have 17 antennal articles. The species is common in the forests of southern New Guinea and has been recorded only once in Indonesian Papua; four beetle species of the termitophilous genus <i>Parrhinopsenius</i> were collected in its nests, having previously been misidentified as guests of an Australian congener.",
+     "text_es": "Los autores midieron 30 soldados de 10 colonias: longitud de la cabeza hasta la base lateral 1,11–1,33 mm, anchura de la cabeza 0,95–1,12 mm y longitud postmental 0,66–0,79 mm; los alados miden 5,23–6,02 mm de longitud corporal y tienen 17 artejos antenales. La especie es común en las selvas del sur de Nueva Guinea y solo se ha registrado una vez en Papúa indonesia; en sus nidos se recolectaron cuatro especies de escarabajos del género termitófilo <i>Parrhinopsenius</i>, antes identificadas erróneamente como huéspedes de un congénere australiano.",
+     "src": [
+      "S0575"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0575",
+   "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
+   "url": "https://doi.org/10.3897/zookeys.148.1826"
+  }
+ ]
+}
