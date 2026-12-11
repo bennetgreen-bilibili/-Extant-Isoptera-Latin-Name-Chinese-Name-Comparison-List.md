@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 815,
+    "count": 818,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-11T20:52:11+08:00",
+    "updated": "2026-12-11T23:45:11+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -50452,6 +50452,139 @@
       "accessed": "2026-12-11T20:45:12+08:00",
       "canonical_key": "url:https://api.gbif.org/v1/species/2007381/vernacularNames",
       "id": "S0816"
+    },
+    {
+      "title": "https___termite-extant-isoptera.org_-Coverage-2026-12-11",
+      "source_type": "dataset",
+      "reliability": "official",
+      "retrieved_via": "用户提供的 GSC 覆盖率（Coverage）导出 zip，解压到 _tmp/gsc-coverage-2026-12-11/",
+      "file_path": "_tmp/gsc-coverage-2026-12-11/严重问题.csv",
+      "year": 2026,
+      "lang": "zh",
+      "license": "unknown",
+      "used_in": [
+        "_reports/搜索表现优化方案-2026-11-29.md"
+      ],
+      "notes": "Google Search Console 覆盖率报告导出，数据窗口 2026-11-11..2026-12-07。已知网址 11,345 = 已编入索引 2,136 + 未编入索引 9,209（= 已发现未编入 9,166 + 已抓未编 24 + 重定向 14 + 404 2 + noindex 2 + 软 404 1）。仅含聚合表，不含 URL 明细；明细见 Coverage-Drilldown 导出。",
+      "evidence": [
+        {
+          "quote": "原因,来源,验证,网页",
+          "locator": "严重问题.csv 第 1 行（表头）",
+          "note": "确认导出字段为原因/来源/验证/网页（数量）"
+        },
+        {
+          "quote": "已抓取 - 尚未编入索引,Google 系统,失败,24",
+          "locator": "严重问题.csv 第 3 行",
+          "note": "支撑：已抓取-尚未编入索引 24 个 URL"
+        },
+        {
+          "quote": "已发现 - 尚未编入索引,Google 系统,已开始,9166",
+          "locator": "严重问题.csv 第 7 行",
+          "note": "支撑：已发现-尚未编入索引 9,166 个 URL，是当前抓取瓶颈"
+        },
+        {
+          "quote": "2026-12-05,9209,2136,144",
+          "locator": "图表.csv 第 26 行",
+          "note": "支撑：12-05 快照 未编入 9,209 / 已编入 2,136 / 展示 144"
+        }
+      ],
+      "accessed": "2026-12-11T22:58:55+08:00",
+      "body_sha256": "1f48a18afebf05845f4698ca5f2b389c5572d87454e1724d8d8f42c7f0277ff0",
+      "chars": 217,
+      "canonical_key": "file:_tmp/gsc-coverage-2026-12-11/严重问题.csv@1f48a18afebf05845f4698ca5f2b389c5572d87454e1724d8d8f42c7f0277ff0",
+      "id": "S0817"
+    },
+    {
+      "title": "https___termite-extant-isoptera.org_-Coverage-Drilldown-2026-12-11",
+      "source_type": "dataset",
+      "reliability": "official",
+      "retrieved_via": "用户提供的 GSC 覆盖率钻取（Drilldown）导出 zip，解压到 _tmp/gsc-drilldown-2026-12-11/",
+      "file_path": "_tmp/gsc-drilldown-2026-12-11/问题.csv",
+      "year": 2026,
+      "lang": "zh",
+      "license": "unknown",
+      "used_in": [
+        "_reports/搜索表现优化方案-2026-11-29.md"
+      ],
+      "notes": "对「已抓取-尚未编入索引」24 个 URL 的逐条钻取（地址 + 上次抓取日期）。构成：assets/geo/*.geojson 12 条、?q=/?syn= 站点检索 URL 8 条、feed.xml/changelog.atom 2 条、/en/api/ 1 条、物种页 /en/species/odontotermes-feaeoides/ 1 条。含空格的 URL 在 CSV 里以引号跨行包裹，原文保留。",
+      "evidence": [
+        {
+          "quote": "网址,上次抓取日期",
+          "locator": "问题.csv 第 1 行（表头）",
+          "note": "确认导出字段为地址/上次抓取日期"
+        },
+        {
+          "quote": "https://termite-extant-isoptera.org/en/species/odontotermes-feaeoides/,2026-12-09",
+          "locator": "问题.csv 第 2 行",
+          "note": "24 条里唯一真正被抓又未收录的内容页"
+        },
+        {
+          "quote": "https://termite-extant-isoptera.org/en/api/,2026-12-08",
+          "locator": "问题.csv 第 3 行",
+          "note": "API 文档页被抓未收，属非内容页"
+        },
+        {
+          "quote": "https://termite-extant-isoptera.org/assets/geo/genus/globitermes.geojson,2026-11-23",
+          "locator": "问题.csv 第 8 行",
+          "note": "12 条地图 geojson 数据文件之一"
+        },
+        {
+          "quote": "https://termite-extant-isoptera.org/feed.xml,2026-11-13",
+          "locator": "问题.csv 第 32 行",
+          "note": "Atom feed 被抓未收"
+        },
+        {
+          "quote": "https://termite-extant-isoptera.org/changelog.atom,2026-11-12",
+          "locator": "问题.csv 第 33 行",
+          "note": "changelog.atom 被抓未收"
+        }
+      ],
+      "accessed": "2026-12-11T22:58:55+08:00",
+      "body_sha256": "feac781021f7bfcf569e1c4e041204e85b17e9ef5ee553951b1a79f96f8d23d8",
+      "chars": 2110,
+      "canonical_key": "file:_tmp/gsc-drilldown-2026-12-11/问题.csv@feac781021f7bfcf569e1c4e041204e85b17e9ef5ee553951b1a79f96f8d23d8",
+      "id": "S0818"
+    },
+    {
+      "title": "Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.12.11)",
+      "source_type": "dataset",
+      "reliability": "official",
+      "doi": "10.5281/zenodo.25093898",
+      "url": "https://zenodo.org/records/25093898",
+      "year": 2026,
+      "publisher": "Zenodo (CERN)",
+      "lang": "en",
+      "license": "cc-by-4.0",
+      "retrieved_via": "web_fetch（Zenodo REST API /api/records/25093898）",
+      "evidence": [
+        {
+          "quote": "\"conceptrecid\": \"23646835\", \"id\": 25093898, \"conceptdoi\": \"10.5281/zenodo.23646835\", \"doi\": \"10.5281/zenodo.25093898\"",
+          "locator": "REST JSON 顶层字段",
+          "note": "支撑：本站数据集 2026.12.11 版已发布，版本 DOI 25093898、概念 DOI 23646835"
+        },
+        {
+          "quote": "\"title\": \"Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names (version 2026.12.11)\", \"doi\": \"10.5281/zenodo.25093898\", \"publication_date\": \"2026-12-11\"",
+          "locator": "REST JSON metadata 段",
+          "note": "支撑：发布标题与版本号、发布日期为 2026-12-11"
+        },
+        {
+          "quote": "\"key\": \"isoptera-checklist-v2026.12.11.zip\", \"size\": 479931, \"checksum\": \"md5:0cf1a116616190a371ebe18ecae155b1\"",
+          "locator": "REST JSON files[0]",
+          "note": "支撑：线上归档包与仓库 downloads/isoptera-checklist-v2026.12.11.zip 逐字节一致（479,931 B，MD5 0cf1a116…）"
+        },
+        {
+          "quote": "\"status\": \"published\", \"state\": \"done\", \"submitted\": true",
+          "locator": "REST JSON 顶层字段",
+          "note": "支撑：记录已正式发布（非草稿）"
+        }
+      ],
+      "used_in": [
+        "_tools/Zenodo发布逐步操作手册.md",
+        "dataset/metadata.json"
+      ],
+      "accessed": "2026-12-11T23:45:11+08:00",
+      "canonical_key": "doi:10.5281/zenodo.25093898",
+      "id": "S0819"
     }
   ]
 }

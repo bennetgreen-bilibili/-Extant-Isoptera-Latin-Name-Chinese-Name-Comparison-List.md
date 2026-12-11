@@ -3,26 +3,35 @@
 > 这是"照着做"的操作单：每一步都有可勾选框、可直接复制的值和"怎么判断成功"。
 > 讲"为什么这样做、有哪几条路"的是同目录的《数据集DOI与归档发布指南.md》；本文件只讲"手怎么动"。
 >
-> **2026-12-11 更新**：仓库内数据/站点版本为 **2026.12.11**（数据截至 2026-11-21，2026-12-11 打包），本版相对已发布的 2026.10.17 是「数据升级 + 元数据回填 + 结构精简」：新增 3 属、18 种、4 亚种，异名表加 `localitySource`/`localityCounts` 两列，版本 DOI 已回填为 `10.5281/zenodo.25093898`；归档包精简为 **11 个文件**（去掉 `data/isoptera-references.csv`），主表与计数表去掉 `clade`/`cladeZh` 列（支系框架保留在分类树 JSON 与 DwC-A）。归档包 `downloads/isoptera-checklist-v2026.12.11.zip`，**479,931 字节，MD5 `0cf1a116616190a371ebe18ecae155b1`**，**尚未在 Zenodo 上传**。下面记录区的 DOI、字节数、MD5 仍指已发布的 2026.10.17 版，新版发布会按 7.5 回填。
+> **2026-12-11 更新**：仓库内数据/站点版本为 **2026.12.11**（数据截至 2026-11-21，2026-12-11 打包），本版相对已发布的 2026.10.17 是「数据升级 + 元数据回填 + 结构精简」：新增 3 属、18 种、4 亚种，异名表加 `localitySource`/`localityCounts` 两列，版本 DOI 已回填为 `10.5281/zenodo.25093898`；归档包精简为 **11 个文件**（去掉 `data/isoptera-references.csv`），主表与计数表去掉 `clade`/`cladeZh` 列（支系框架保留在分类树 JSON 与 DwC-A）。归档包 `downloads/isoptera-checklist-v2026.12.11.zip`，**479,931 字节，MD5 `0cf1a116616190a371ebe18ecae155b1`**。
 >
-> **已发布的上一版（2026.10.17，仅作回填参照）**
+> **本版已发布（2026-12-11）**
+> - ✅ **记录已发布**：<https://zenodo.org/records/25093898>（创建 2026-12-11T15:28:26Z，Zenodo API `status: published`，版本序 3/3 `is_last`）
+> - 版本 DOI `10.5281/zenodo.25093898`；概念 DOI `10.5281/zenodo.23646835`
+> - 线上归档包与仓库同文件逐字节一致：`isoptera-checklist-v2026.12.11.zip`，479,931 B，`md5:0cf1a116616190a371ebe18ecae155b1`
+> - 站点版本/DOI 已回填并 push 到 main（`4e8292a61`），Pages 部署后按 7.5 验收
+> - 遗留：发布描述英文段误留 `version 2026.11.21` 两处——文件已锁定不能换，需在 record 页 **Edit** 改元数据 Description（仓库内 `_tools/Zenodo新版描述-2026.12.11.md` 已改正）
+>
+> **更早的已发布版本（2026.10.17，仅作历史参照；其 zip 已不在仓库中）**
 > - ✅ **记录已发布**：<https://zenodo.org/records/23646836>（2026-10-25 发布，DataCite 状态 findable）
 > - 版本 DOI `10.5281/zenodo.23646836`；概念 DOI `10.5281/zenodo.23646835`
 > - 归档包：`downloads/isoptera-checklist-v2026.10.17.zip`，**485,846 字节**，12 个文件（线上已发布的是 485,678 字节，需按 6.1 替换一次）
-> - 站点：`_config.yml` 与 `dataset/metadata.json` 的版本/概念 DOI 已回填并重新生成（push 后按 7.5 验收）
-> - 剩余：Zenodo 替换归档文件（6.1）→ push → 7.5 验收 → 第 8 节曝光动作
+> - 站点：版本/概念 DOI 当时已回填（该版已完成 7.5 验收）
 > - 预计耗时：账号 5 分钟 + 填表 15 分钟 + 回填 10 分钟（第一次做）；以后发新版 20 分钟
 
 ## 记录区（边做边填，填完这一版就齐了）
 
 | 项目 | 值 |
 |---|---|
-| Zenodo record 网址 | <https://zenodo.org/records/23646836> |
-| **版本 DOI**（version DOI） | 10.5281/zenodo.23646836 |
+| Zenodo record 网址 | <https://zenodo.org/records/25093898> |
+| **版本 DOI**（version DOI） | 10.5281/zenodo.25093898 |
 | **概念 DOI**（concept DOI，全部版本） | 10.5281/zenodo.23646835 |
-| 实际发布日期 | 2026-10-25（publication_date 元数据仍写 2026-10-17） |
-| 归档包字节数 | 485,846（2026-10-26 重打包；首版上传为 485,678） |
-| 归档包 MD5 | 9ab772314d2712b5aad9e6adf9ed2d66 |
+| 实际发布日期 | 2026-12-11（publication_date 2026-12-11；record 创建 2026-12-11T15:28:26Z） |
+| 归档包字节数 | 479,931 |
+| 归档包 MD5 | 0cf1a116616190a371ebe18ecae155b1 |
+| 线上文件 | `isoptera-checklist-v2026.12.11.zip`（Zenodo 校验和 `md5:0cf1a116616190a371ebe18ecae155b1`） |
+
+**上一版（2026.10.17，历史参照）**：record <https://zenodo.org/records/23646836>，版本 DOI `10.5281/zenodo.23646836`，归档包 485,846 B / MD5 `9ab772314d2712b5aad9e6adf9ed2d66`。
 
 ---
 
@@ -404,11 +413,22 @@ $sp   = (Invoke-WebRequest "${u}species/acangaobitermes-krishnai/" -UseBasicPars
 "物种页页脚有 DOI     : " + ($sp -match '10\.5281/zenodo')
 ```
 
-- [ ] `/data/` 页出现"归档数据集与 DOI"区块，里面有 DOI 链接与 APA 引用
-- [ ] 任意物种页页脚出现 DOI 链接（全站 3086 页共用 `_layouts/default.html`）
-- [ ] 首页源码里有 JSON-LD `"identifier"` 且含 DOI
-- [ ] `/data/` 的 `<head>` 里有 `<link rel="cite-as" href="https://doi.org/10.5281/zenodo.XXXXXXXX">`
-- [ ] 归档包链接能下载，且下载后 `README.md` 里是真 DOI
+- [x] `/data/` 页出现"归档数据集与 DOI"区块，里面有 DOI 链接与 APA 引用
+- [x] 任意物种页页脚出现 DOI 链接（全站页面共用 `_layouts/default.html`）
+- [x] 首页源码里有 JSON-LD `"identifier"` 且含 DOI
+- [x] `/data/` 的 `<head>` 里有 `<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25093898">`
+- [x] 归档包链接能下载，且下载后 `README.md` 里是真 DOI
+
+**2026-12-11 实测（版本 2026.12.11 / DOI 10.5281/zenodo.25093898，部署于 2026-12-11T15:52Z）**
+
+| 项 | 实测 |
+|---|---|
+| `/data/` 页 | 有 `2026.12.11`、DOI `25093898`、`rel="cite-as"`、APA `doi.org/10.5281`；旧 DOI `23646836` 已不出现 |
+| 归档链接 | `/downloads/isoptera-checklist-v2026.12.11.zip` → HTTP 200，`Content-Length: 479931` |
+| 旧包 | `/downloads/isoptera-checklist-v2026.11.21.zip` → 404（文件已删） |
+| 首页 | 有 JSON-LD `"identifier"` 且含 `25093898` |
+| 物种页 | 页脚出现 DOI `10.5281/zenodo.25093898` |
+| DOI 解析 | `doi.org/10.5281/zenodo.25093898` 解析到 <https://zenodo.org/records/25093898>（本机 403/Cloudflare 挑战，以 Zenodo API `status: published` + 站点 cite-as 为准） |
 
 > 物种页路径规则是 `/species/<文件名>/`（`_config.yml` 里 `permalink: /species/:name/`），例如上面的 `/species/acangaobitermes-krishnai/`；随便换一个物种页看页脚也一样，不必逐个试。
 

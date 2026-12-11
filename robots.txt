@@ -11,6 +11,17 @@
 User-agent: *
 Allow: /
 
+# 抓取配额的止损（2026-12-11，依据 GSC 覆盖率钻取 24 条「已抓取-尚未编入索引」）：
+#   12 条是地图 geojson、8 条是 ?q=/?syn= 站内检索、2 条是 feed——这些不是页面，永远不会被编入索引，
+#   但 Googlebot 渲染地图页时会顺带抓 geojson、读 <head> 里的 feed，白耗配额。
+#   参数页的源头已在 2026-11-29 堵住（静态链接改用 data-*），这几条规则让重抓也停下。
+#   下面为 AI 爬虫单列的 User-agent 组不受本组规则约束（命中的专属组优先于 *）。
+Disallow: /assets/geo/
+Disallow: /*?q=
+Disallow: /*?syn=
+Disallow: /feed.xml
+Disallow: /changelog.atom
+
 # AI / LLM 爬虫
 User-agent: GPTBot
 Allow: /
