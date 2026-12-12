@@ -237,7 +237,7 @@
 {%- endif -%}
 {%- if page.lang_fallback_zh -%}{%- assign url_zh = page.lang_fallback_zh -%}{%- endif -%}
 
-<header class="hero" data-pagefind-ignore>
+<header class="hero{% unless path_no_lang == '/' %} hero-compact{% endunless %}" data-pagefind-ignore>
   <div class="container hero-inner">
     <div class="hero-top">
       <a class="hero-brand" href="{{ site.base_url }}{{ LANGP }}/">{{ T.brand }} <span class="hero-brand-sub">{{ T.brand_sub }}</span></a>
@@ -255,17 +255,14 @@
       </div>
     </div>
     {% if path_no_lang == '/' %}
-    <h1 class="hero-title">
-      <span class="hero-title-main" lang="{{ hero_title_main_lang }}">{{ hero_title_main }}</span>
-      <span class="hero-title-alt" lang="{{ hero_title_alt_lang }}">{{ hero_title_alt }}</span>
-    </h1>
-    {% else %}
-    <div class="hero-title">
-      <span class="hero-title-main" lang="{{ hero_title_main_lang }}">{{ hero_title_main }}</span>
-      <span class="hero-title-alt" lang="{{ hero_title_alt_lang }}">{{ hero_title_alt }}</span>
+    <div class="hero-main">
+      <h1 class="hero-title">
+        <span class="hero-title-main" lang="{{ hero_title_main_lang }}">{{ hero_title_main }}</span>
+        <span class="hero-title-alt" lang="{{ hero_title_alt_lang }}">{{ hero_title_alt }}</span>
+      </h1>
+      <p class="hero-sub">{{ T.hero_sub }}</p>
     </div>
     {% endif %}
-    <p class="hero-sub">{{ T.hero_sub }}</p>
   </div>
 </header>
 
@@ -275,7 +272,6 @@
     <a href="{{ site.base_url }}{{ LANGP }}/" class="nav-link{% if path_no_lang == '/' %} active{% endif %}">{{ T.nav_home }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/list/" class="nav-link{% if page.url contains '/list' %} active{% endif %}">{{ T.nav_list }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/basics/" class="nav-link{% if page.url contains '/basics' %} active{% endif %}">{{ T.nav_basics }}</a>
-    <a href="{{ site.base_url }}{{ LANGP }}/search/" class="nav-link{% if page.url contains '/search' %} active{% endif %}">{{ T.nav_search }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/papers/" class="nav-link{% if page.url contains '/papers' %} active{% endif %}">{{ T.nav_papers }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/stats/" class="nav-link{% if page.url contains '/stats' %} active{% endif %}">{{ T.nav_stats }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/data/" class="nav-link{% if page.url contains '/data' %} active{% endif %}">{{ T.nav_data }}</a>

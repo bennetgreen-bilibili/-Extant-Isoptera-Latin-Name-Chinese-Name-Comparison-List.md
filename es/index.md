@@ -178,44 +178,50 @@ permalink: /es/
 }
 </script>
 
-<p><strong>Lista de termitas</strong> — isópteros actuales: <strong>13 familias, 326 géneros, 3021 especies y 68 subespecies</strong> con nombres latinos y chinos, marcas de especie tipo, distribución y referencias. Compilada por Bennet Green (班奈特格林), versión definitiva del {{ site.dataset.version | replace: '.', '-' }}; de uso libre citando al autor.</p>
-
-## Acerca de
-
-> Fuente: compilada por 班奈特格林 (Bennet Green, bilibili); obra personal, de uso libre citando al autor.
-> Abarca 13 familias, 326 géneros, 3021 especies y 68 subespecies; `*` marca la especie tipo; (N) es el número de referencia.
-> Fuentes principales: 《白蚁学》 (Termitology), 《世界白蚁中文名录》 (World Termite Chinese-Name List), 《中国动物志》 (Fauna Sinica), [termitologia.net](https://www.termitologia.net/), [organismnames.com](http://organismnames.com/query.htm), [GBIF](https://www.gbif.org/); el resto de las referencias se lista al final del listado.
-
-**Autor**: 班奈特格林 (Bennet Green, bilibili)　**Versión**: {{ site.dataset.version }} (definitiva)　**Licencia**: uso libre citando al autor (equivalente a CC BY 4.0; los derechos de las ilustraciones pertenecen a sus fotógrafos y siguen la atribución y licencia indicadas en cada figura).
-
-**Citación sugerida** (APA):
-{% if site.dataset.doi %}> 班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) (Versión {{ site.dataset.version }}) [Data set]. {{ site.dataset.publisher }}. https://doi.org/{{ site.dataset.doi }}{% else %}> 班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) ({{ site.dataset.version }}). https://termite-extant-isoptera.org/es/{% endif %}
-
-{% if site.dataset.doi %}<p class="doi-line"><strong>DOI del conjunto de datos</strong>: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a> (DOI de versión){% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a> (DOI de concepto, apunta siempre a la última versión){% endif %} · <a href="{{ site.base_url }}/es/data/">Datos y documentación de campos</a></p>{% endif %}
-
-## Contacto y aportes bibliográficos
-
-**Grupo de QQ**: «班奈特格林的主巢» (el nido principal de Bennet Green), <code>952218784</code>: busca el número en QQ para entrar.
-
-**Correo**: <a href="mailto:Termite-Extant-Isoptera@protonmail.com">Termite-Extant-Isoptera@protonmail.com</a>
-
-Al sitio le gustaría reunir más bibliografía que permita ampliar la lista: taxones nuevos o que falten, cambios de nombre y sinonimias, localidades tipo, registros de distribución y traducciones antiguas del nombre chino con su procedencia, todo sirve. Basta con indicar autores, año, revista o libro y DOI o páginas cuando los tengas; las correcciones que encajen pasan a la lista y al historial de versiones. Cuéntalo en el grupo, mándalo por correo o deja un mensaje en el [libro de visitas](https://termite-extant-isoptera.org/es/guestbook/).
+<section class="count-ledger" aria-label="Alcance del listado">
+  <div class="count-item"><span class="count-num">13</span><span class="count-label">Familias</span></div>
+  <div class="count-item"><span class="count-num">18</span><span class="count-label">Subfamilias</span></div>
+  <div class="count-item"><span class="count-num">326</span><span class="count-label">Géneros</span></div>
+  <div class="count-item"><span class="count-num">3,021</span><span class="count-label">Especies</span></div>
+  <div class="count-item"><span class="count-num">68</span><span class="count-label">Subespecies</span></div>
+  <div class="count-actions">
+    <a class="action-primary" href="{{ site.base_url }}/es/list/">Ver listado</a>
+    <a href="{{ site.base_url }}/es/search/">Buscar</a>
+  </div>
+</section>
 
 ## Páginas
 
-<ul>
-  <li><a href="https://termite-extant-isoptera.org/es/list/"><strong>Listado</strong></a> — el listado completo (clado–familia–subfamilia–género–especie), con un mapa de distribución de GBIF bajo cada título de familia y género y la vista enriquecida de las 77 referencias con DOI al final.</li>
-  <li><a href="https://termite-extant-isoptera.org/es/search/"><strong>Búsqueda</strong></a> — búsqueda en todo el sitio: listado, las 3089 páginas de especies, estadísticas y datos.</li>
-  <li><a href="{{ site.base_url }}/es/papers/"><strong>Bibliografía</strong></a> — búsqueda bibliográfica en OpenAlex y Crossref por nombre científico, nombre chino o palabra clave, integrando sinónimos y exportación a GB/T 7714 / BibTeX / RIS.</li>
-  <li><a href="https://termite-extant-isoptera.org/es/stats/"><strong>Estadísticas</strong></a> — número de especies por rango (familia/subfamilia/género).</li>
-  <li><a href="https://termite-extant-isoptera.org/es/data/"><strong>Datos</strong></a> — datos estructurados legibles por máquina (JSON, divididos por taxón, cada archivo accesible).</li>
-  <li><a href="{{ site.base_url }}/es/api/"><strong>API v1</strong></a> — puntos finales JSON estáticos de solo lectura (búsqueda de nombres, índice taxonómico, 3089 registros de especies; CORS habilitado, sin clave).</li>
-  <li><a href="https://termite-extant-isoptera.org/es/download/"><strong>Descargas</strong></a> — archivos de la carpeta downloads/, listados automáticamente.</li>
-  <li><a href="https://termite-extant-isoptera.org/es/guestbook/"><strong>Libro de visitas</strong></a> — deja un mensaje (con tu cuenta de GitHub).</li>
-  <li><a href="{{ site.base_url }}/es/basics/"><strong>Fundamentos</strong></a> — índice: morfología (cápsula cefálica, fontanela, mandíbulas, alas, tarsos, placas abdominales y órganos internos, con nombres latinos y una nota sobre nombres alternativos).</li>
-  <li><a href="{{ site.base_url }}/es/list/name-issues/"><strong>Discrepancias de nombres</strong></a> — filas que requieren revisión tras el cotejo con GBIF / Catalogue of Life / Blattodea Species File, filtrables por tipo, fuente y palabra clave.</li>
-  <li><a href="{{ site.base_url }}/es/changelog/"><strong>Historial de versiones</strong></a> — cambios de cada versión (fecha de publicación); suscripción por <a href="{{ site.base_url }}/changelog.atom">Atom</a>.</li>
+<ul class="directory-list">
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/list/"><div class="dir-head"><span class="dir-name">Listado</span><span class="dir-meta">/es/list/</span></div><p class="dir-desc">El listado completo (clado–familia–subfamilia–género–especie), con un mapa de distribución de GBIF bajo cada título de familia y género y la vista enriquecida de las 77 referencias con DOI al final.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/search/"><div class="dir-head"><span class="dir-name">Búsqueda</span><span class="dir-meta">/es/search/</span></div><p class="dir-desc">Búsqueda en todo el sitio: listado, las 3089 páginas de especies, estadísticas y datos.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/papers/"><div class="dir-head"><span class="dir-name">Bibliografía</span><span class="dir-meta">/es/papers/</span></div><p class="dir-desc">Búsqueda bibliográfica en OpenAlex y Crossref por nombre científico, nombre chino o palabra clave, integrando sinónimos y exportación a GB/T 7714 / BibTeX / RIS.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/basics/"><div class="dir-head"><span class="dir-name">Fundamentos</span><span class="dir-meta">/es/basics/</span></div><p class="dir-desc">Índice de morfología: cápsula cefálica, fontanela, mandíbulas, alas, tarsos, placas abdominales y órganos internos, con nombres latinos y una nota sobre nombres alternativos.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/stats/"><div class="dir-head"><span class="dir-name">Estadísticas</span><span class="dir-meta">/es/stats/</span></div><p class="dir-desc">Número de especies por rango taxonómico (familia, subfamilia, género).</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/data/"><div class="dir-head"><span class="dir-name">Datos</span><span class="dir-meta">/es/data/</span></div><p class="dir-desc">Datos estructurados legibles por máquina (JSON, divididos por taxón) y conjunto de datos archivado con DOI.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/api/"><div class="dir-head"><span class="dir-name">API v1</span><span class="dir-meta">/es/api/</span></div><p class="dir-desc">Puntos finales JSON estáticos de solo lectura (búsqueda de nombres, índice taxonómico, 3089 registros de especies; CORS habilitado, sin clave).</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/download/"><div class="dir-head"><span class="dir-name">Descargas</span><span class="dir-meta">/es/download/</span></div><p class="dir-desc">Descarga directa de tablas CSV, paquetes archivados ZIP, Darwin Core Archive y cotejos externos.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/list/name-issues/"><div class="dir-head"><span class="dir-name">Discrepancias de nombres</span><span class="dir-meta">/es/list/name-issues/</span></div><p class="dir-desc">Filas que requieren revisión tras el cotejo con GBIF / Catalogue of Life / Blattodea Species File, filtrables por tipo, fuente y palabra clave.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/changelog/"><div class="dir-head"><span class="dir-name">Historial de versiones</span><span class="dir-meta">/es/changelog/</span></div><p class="dir-desc">Cambios de cada versión (fecha de publicación), archivos y suscripción Atom.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/guestbook/"><div class="dir-head"><span class="dir-name">Libro de visitas</span><span class="dir-meta">/es/guestbook/</span></div><p class="dir-desc">Deja un mensaje (con tu cuenta de GitHub).</p></a></li>
 </ul>
+
+<section class="colophon-grid" aria-label="Acerca de y contacto">
+  <div class="colophon-col">
+    <h2>Acerca de y citación</h2>
+    <p>Compilada por <strong>班奈特格林 (Bennet Green, bilibili)</strong>; obra personal, de uso libre citando al autor (equivalente a CC BY 4.0; los derechos de las ilustraciones pertenecen a sus fotógrafos). Versión actual: <strong>{{ site.dataset.version }} (definitiva)</strong>; <code>*</code> marca la especie tipo, (N) es el número de referencia.</p>
+    <p>Fuentes principales: 《白蚁学》 (Termitology), 《世界白蚁中文名录》 (World Termite Chinese-Name List), 《中国动物志》 (Fauna Sinica), <a href="https://www.termitologia.net/">termitologia.net</a>, <a href="http://organismnames.com/query.htm">organismnames.com</a>, <a href="https://www.gbif.org/">GBIF</a>; el resto de las referencias se lista al final del listado.</p>
+    <blockquote>{% if site.dataset.doi %}班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) (Versión {{ site.dataset.version }}) [Data set]. {{ site.dataset.publisher }}. https://doi.org/{{ site.dataset.doi }}{% else %}班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) ({{ site.dataset.version }}). https://termite-extant-isoptera.org/es/{% endif %}</blockquote>
+    {% if site.dataset.doi %}<p class="doi-line"><strong>DOI del conjunto de datos</strong>: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a> (DOI de versión){% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a> (DOI de concepto, apunta siempre a la última versión){% endif %} · <a href="{{ site.base_url }}/es/data/">Datos y documentación de campos</a></p>{% endif %}
+  </div>
+  <div class="colophon-col">
+    <h2>Contacto y aportes bibliográficos</h2>
+    <p>Se agradece bibliografía que amplíe la lista: taxones nuevos o que falten, cambios de nombre y sinonimias, localidades tipo, registros de distribución y traducciones antiguas del nombre chino con su procedencia. Indica autores, año, revista o libro y DOI o páginas cuando los tengas.</p>
+    <p><strong>Grupo de QQ</strong>: «班奈特格林的主巢» (el nido principal de Bennet Green), <code>952218784</code></p>
+    <p><strong>Correo</strong>: <a href="mailto:Termite-Extant-Isoptera@protonmail.com">Termite-Extant-Isoptera@protonmail.com</a></p>
+    <p>También puedes dejar un mensaje en el <a href="{{ site.base_url }}/es/guestbook/">libro de visitas</a> o suscribirte por <a href="{{ site.base_url }}/changelog.atom">Atom</a>.</p>
+  </div>
+</section>
 
 <script type="application/ld+json">
 {

@@ -179,44 +179,50 @@ permalink: /
 }
 </script>
 
-<p>白蚁名录 · 现生等翅下目：<strong>13 科、326 属、3021 种、68 亚种</strong>的拉丁学名—中文正名对照，含模式种标记、分布信息与参考文献。作者班奈特格林，{{ site.dataset.version | replace: '.', '-' }} 正式版，注明作者可免费引用。</p>
-
-## 简介
-
-> 出处：bilibili: 班奈特格林 编，个人制作，免费发布，注明作者可随意参考使用。
-> 共收录 13 科、326 属、3021 种、68 亚种；`*` 模式种；(N) 为文末参考文献编号。
-> 主要参考：《白蚁学》《世界白蚁中文名录》《中国动物志》[termitologia.net](https://www.termitologia.net/)、[organismnames.com](http://organismnames.com/query.htm)、[GBIF](https://www.gbif.org/)、其他参考文献见名录末尾。
-
-**作者**：班奈特格林（bilibili）　**版本**：{{ site.dataset.version }} 正式版　**许可**：免费发布，注明作者可随意参考使用（等效 CC BY 4.0；插图版权归各摄影师，按各图署名与许可使用）。
-
-**建议引用格式**（APA）：
-{% if site.dataset.doi %}> 班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》({{ site.dataset.version }} 版) [Data set]. {{ site.dataset.publisher }}. https://doi.org/{{ site.dataset.doi }}{% else %}> 班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》(2026.10.17 正式版). https://termite-extant-isoptera.org/{% endif %}
-
-{% if site.dataset.doi %}<p class="doi-line"><strong>数据集 DOI</strong>：<a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a>（版本 DOI）{% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a>（概念 DOI，始终指向最新版）{% endif %} · <a href="{{ site.base_url }}/data/">数据与字段说明</a></p>{% endif %}
-
-## 交流与文献补充
-
-**QQ 群**：「班奈特格林的主巢」<code>952218784</code>，在 QQ 里搜索群号就能加入。
-
-**邮箱**：<a href="mailto:Termite-Extant-Isoptera@protonmail.com">Termite-Extant-Isoptera@protonmail.com</a>
-
-本站想多收集一些能补充名录的文献：新发表或漏掉的分类阶元、学名变动与异名、模式产地、分布记录、中文正名的旧译和出处都行。发的时候顺手带上作者、年份、刊物或书名、DOI 或页码即可，能用的补正会写进名录和版本记录。群里说一声、发邮件，或者去[留言板](https://termite-extant-isoptera.org/guestbook/)留言。
+<section class="count-ledger" aria-label="名录规模">
+  <div class="count-item"><span class="count-num">13</span><span class="count-label">科</span></div>
+  <div class="count-item"><span class="count-num">18</span><span class="count-label">亚科</span></div>
+  <div class="count-item"><span class="count-num">326</span><span class="count-label">属</span></div>
+  <div class="count-item"><span class="count-num">3,021</span><span class="count-label">种</span></div>
+  <div class="count-item"><span class="count-num">68</span><span class="count-label">亚种</span></div>
+  <div class="count-actions">
+    <a class="action-primary" href="{{ site.base_url }}/list/">进入名录</a>
+    <a href="{{ site.base_url }}/search/">全文搜索</a>
+  </div>
+</section>
 
 ## 页面导航
 
-<ul>
-  <li><a href="https://termite-extant-isoptera.org/list/"><strong>名录</strong></a> — 全部类群对照名录（支系—科—亚科—属—种），每个科/属标题下方内嵌 GBIF 分布图。</li>
-  <li><a href="https://termite-extant-isoptera.org/search/"><strong>全文搜索</strong></a> — 全站检索：名录、3089 个物种页、统计与数据（支持繁体与拼音）。</li>
-  <li><a href="{{ site.base_url }}/papers/"><strong>文献检索</strong></a> — 按拉丁学名、中文名或关键词检索 OpenAlex 与 Crossref 文献，自动合并次异名并支持导出 GB/T 7714 / BibTeX / RIS。</li>
-  <li><a href="https://termite-extant-isoptera.org/stats/"><strong>统计</strong></a> — 各阶元（科/亚科/属/种）物种数统计表。</li>
-  <li><a href="https://termite-extant-isoptera.org/data/"><strong>数据</strong></a> — 机器可读结构化数据（JSON，按类群拆分，逐文件可访问）。</li>
-  <li><a href="{{ site.base_url }}/api/"><strong>API v1</strong></a> — 只读静态 JSON 接口（名称查找、分类索引、3089 条物种记录，支持跨域、无需密钥）。</li>
-  <li><a href="https://termite-extant-isoptera.org/download/"><strong>下载</strong></a> — 下载区文件（随 downloads/ 文件夹自动更新）。</li>
-  <li><a href="https://termite-extant-isoptera.org/guestbook/"><strong>留言</strong></a> — 留言板（需 GitHub 账号登录）。</li>
-  <li><a href="{{ site.base_url }}/basics/"><strong>基础知识</strong></a> — 索引：形态篇（头壳、囟、上颚、翅、跗节、腹板、尾须与内部器官的术语与识别要点，附命名与异名对照），术语口径与名录及各科属页的形态描述一致。</li>
-  <li><a href="{{ site.base_url }}/list/name-issues/"><strong>命名差异</strong></a> — 本站名与 GBIF / Catalogue of Life / Blattodea Species File 的对照中需要人工核对的条目，可按类型、来源、关键词筛选。</li>
-  <li><a href="{{ site.base_url }}/changelog/"><strong>版本记录</strong></a> — 每个版本（发布日期）的变更清单，可订阅 <a href="{{ site.base_url }}/changelog.atom">Atom</a>。</li>
+<ul class="directory-list">
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/list/"><div class="dir-head"><span class="dir-name">名录</span><span class="dir-meta">/list/</span></div><p class="dir-desc">全部类群对照名录（支系—科—亚科—属—种），每个科/属标题下方内嵌 GBIF 分布图，页末附 77 条参考文献与 DOI。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/search/"><div class="dir-head"><span class="dir-name">全文搜索</span><span class="dir-meta">/search/</span></div><p class="dir-desc">全站检索：名录、3089 个物种页、统计与数据（支持繁体与拼音）。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/papers/"><div class="dir-head"><span class="dir-name">文献检索</span><span class="dir-meta">/papers/</span></div><p class="dir-desc">按拉丁学名、中文名或关键词检索 OpenAlex 与 Crossref 文献，自动合并次异名并支持导出 GB/T 7714 / BibTeX / RIS。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/basics/"><div class="dir-head"><span class="dir-name">基础知识</span><span class="dir-meta">/basics/</span></div><p class="dir-desc">形态篇（头壳、囟、上颚、翅、跗节、腹板、尾须与内部器官的术语与识别要点，附命名与异名对照），术语口径与全站一致。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/stats/"><div class="dir-head"><span class="dir-name">统计</span><span class="dir-meta">/stats/</span></div><p class="dir-desc">各阶元（科 / 亚科 / 属 / 种）物种数统计表。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/data/"><div class="dir-head"><span class="dir-name">数据</span><span class="dir-meta">/data/</span></div><p class="dir-desc">机器可读结构化数据（JSON，按类群拆分，逐文件可访问）与带 DOI 的归档数据集。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/api/"><div class="dir-head"><span class="dir-name">API v1</span><span class="dir-meta">/api/</span></div><p class="dir-desc">只读静态 JSON 接口（名称查找、分类索引、3089 条物种记录，支持跨域、无需密钥）。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/download/"><div class="dir-head"><span class="dir-name">下载</span><span class="dir-meta">/download/</span></div><p class="dir-desc">名录 CSV、归档包 ZIP、Darwin Core Archive 与外部权威库对照表直接下载。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/list/name-issues/"><div class="dir-head"><span class="dir-name">命名差异</span><span class="dir-meta">/list/name-issues/</span></div><p class="dir-desc">本站名与 GBIF / Catalogue of Life / Blattodea Species File 的对照中需要人工核对的条目，可按类型、来源、关键词筛选。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/changelog/"><div class="dir-head"><span class="dir-name">版本记录</span><span class="dir-meta">/changelog/</span></div><p class="dir-desc">每个版本（发布日期）的变更清单，附归档包与 Atom 订阅。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/guestbook/"><div class="dir-head"><span class="dir-name">留言</span><span class="dir-meta">/guestbook/</span></div><p class="dir-desc">留言板（需 GitHub 账号登录）。</p></a></li>
 </ul>
+
+<section class="colophon-grid" aria-label="简介与联系">
+  <div class="colophon-col">
+    <h2>简介与引用</h2>
+    <p>出处：<strong>班奈特格林（bilibili）</strong>编纂，个人制作，免费发布（等效 CC BY 4.0，注明作者可随意参考使用；插图版权归各摄影师）。当前版本：<strong>{{ site.dataset.version }} 正式版</strong>；<code>*</code> 为模式种，(N) 为文末参考文献编号。</p>
+    <p>主要参考：《白蚁学》《世界白蚁中文名录》《中国动物志》、<a href="https://www.termitologia.net/">termitologia.net</a>、<a href="http://organismnames.com/query.htm">organismnames.com</a>、<a href="https://www.gbif.org/">GBIF</a>；其他参考文献见名录末尾。</p>
+    <blockquote>{% if site.dataset.doi %}班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》({{ site.dataset.version }} 版) [Data set]. {{ site.dataset.publisher }}. https://doi.org/{{ site.dataset.doi }}{% else %}班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》({{ site.dataset.version }} 正式版). https://termite-extant-isoptera.org/{% endif %}</blockquote>
+    {% if site.dataset.doi %}<p class="doi-line"><strong>数据集 DOI</strong>：<a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a>（版本 DOI）{% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a>（概念 DOI，始终指向最新版）{% endif %} · <a href="{{ site.base_url }}/data/">数据与字段说明</a></p>{% endif %}
+  </div>
+  <div class="colophon-col">
+    <h2>交流与文献补充</h2>
+    <p>欢迎补充新发表或漏掉的分类阶元、学名变动与异名、模式产地、分布记录、中文正名的旧译和出处。发的时候顺手带上作者、年份、刊物或书名、DOI 或页码即可，能用的补正会写进名录和版本记录。</p>
+    <p><strong>QQ 群</strong>：「班奈特格林的主巢」<code>952218784</code>（在 QQ 搜索群号加入）</p>
+    <p><strong>邮箱</strong>：<a href="mailto:Termite-Extant-Isoptera@protonmail.com">Termite-Extant-Isoptera@protonmail.com</a></p>
+    <p>也可以直接在<a href="{{ site.base_url }}/guestbook/">留言板</a>留言，或订阅 <a href="{{ site.base_url }}/changelog.atom">Atom 版本记录</a>。</p>
+  </div>
+</section>
 
 
 <script type="application/ld+json">
