@@ -1,0 +1,20 @@
+{
+  "genus_id": "patawatermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0054"
+  ],
+  "notes": {
+    "zh-CN": "与 Grigiotermes 很相似，但可由工蚁肠瓣 armature 的形状清楚区分；此外工蚁 P1 虽膨大，程度不及 Grigiotermes。同一批形态标准（体壁、上颚、消化道与肠瓣）也可将本属与其余南美无兵蚁白蚁属区分。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
+}

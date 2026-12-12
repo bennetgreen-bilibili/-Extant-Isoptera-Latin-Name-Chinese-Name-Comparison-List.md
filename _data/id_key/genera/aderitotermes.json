@@ -1,0 +1,35 @@
+{
+  "genus_id": "aderitotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "有翅成虫以显著的囟、极短细匀的银色头毛被与大形相结合而易于识别；同域仅有 Astratotermes prosenus 表面相似，但后者更大且毛被不匀。工蚁的长混合段区别于多数其他属；具同类特征的另有和白蚁属（Adaiphrotermes），但后者中肠末端膨大，本属不膨大。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  }
+}

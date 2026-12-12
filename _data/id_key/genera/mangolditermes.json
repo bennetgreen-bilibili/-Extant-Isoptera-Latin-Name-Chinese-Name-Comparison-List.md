@@ -1,0 +1,23 @@
+{
+  "genus_id": "mangolditermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0027"
+  ],
+  "notes": {
+    "zh-CN": "肠瓣无武装（与 Hydrecotermes、Rustitermes 相同），但左视 P1 极长、呈 S 形弯曲，可与后二者区分。与 Aparatermes 相比：中肠舌伸长（后者短）、具尖端的鳞片位于瓣垫近端（后者位于瓣垫中部）、前胫节相对膨大。与同样肠瓣无武装的 Anoplotermes 相比：中肠舌腹视无白色球状中…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ]
+  }
+}

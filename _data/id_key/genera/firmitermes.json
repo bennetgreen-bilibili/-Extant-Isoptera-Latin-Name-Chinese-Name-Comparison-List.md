@@ -1,0 +1,20 @@
+{
+  "genus_id": "firmitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0034"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁与 Hoplognathotermes 近缘，头形无属级差别，但头面、后颏及前足基节的毛被远较丰富，后颏全长具横皱，上唇宽而圆、无侧角与尖突，上颚基部短粗；有翅成虫仅凭暂定归属的“Eutermes” tripolitanus 描述，其左上颚第三缘齿的比例远大于任何已知的原始白蚁亚科或弓白蚁亚科属。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "genus_id": "euhamitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头壳介于长方形与方形之间；上颚粗短，强弯如钩，内缘中段一枚小齿；前胸背板强马鞍状；端距三比二比二，跗节四节，兵蚁不易采获。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
+}

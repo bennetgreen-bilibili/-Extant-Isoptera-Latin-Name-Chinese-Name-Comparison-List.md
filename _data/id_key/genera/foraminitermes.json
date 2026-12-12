@@ -1,0 +1,27 @@
+{
+  "genus_id": "foraminitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "foraminitermitinae",
+  "status": "verified",
+  "sources": [
+    "S0033",
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "孔白蚁属（非洲）；有翅成虫囟位于短圆锥突顶端、触角 15 节；工蚁与有翅成虫为食土型（端齿延长、臼板横脊消失）。",
+    "en": "Afrotropical; alate fontanelle on a short conical projection, 15 antennal seg.; worker soil-feeding with elongated apical tooth and smooth molar plate.",
+    "es": "Afrotropical; fontanela del alado en proyección cónica corta, 15 seg.; obrera geófaga sin crestas molares."
+  },
+  "traits": {
+    "a_fontanelle_cone": [
+      "short_conical_projection"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ],
+    "w_molar_ridges": [
+      "smooth_soil_feeder"
+    ]
+  }
+}

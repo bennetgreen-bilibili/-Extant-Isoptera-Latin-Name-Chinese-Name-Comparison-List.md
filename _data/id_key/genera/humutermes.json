@@ -1,0 +1,29 @@
+{
+  "genus_id": "humutermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0054"
+  ],
+  "notes": {
+    "zh-CN": "工蚁 mixed segment 伸长，其内侧端部膨大成白色球形的 mesenteric diverticulum；此特征与 Anoplotermes sensu stricto 共有，可与其余南美无兵蚁白蚁属区分。与 Anoplotermes s.s. 的主要区别在肠瓣：本属肠瓣由 6 个 pad 组成，各具 10–…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  }
+}

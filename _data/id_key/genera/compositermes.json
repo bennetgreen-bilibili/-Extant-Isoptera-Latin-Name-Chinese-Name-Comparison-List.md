@@ -1,0 +1,23 @@
+{
+  "genus_id": "compositermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0064"
+  ],
+  "notes": {
+    "zh-CN": "工蚁肠瓣垫显著增大、EVS 呈长管状、S/P3 交界处具一圈硬化栉状小铲（约 15–20 枚），这一组合在全体白蚁工蚁中仅见。有翅成虫未知。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ]
+  }
+}

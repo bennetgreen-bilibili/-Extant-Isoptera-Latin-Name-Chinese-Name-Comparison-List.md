@@ -1,0 +1,20 @@
+{
+  "genus_id": "chasitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0062"
+  ],
+  "notes": {
+    "zh-CN": "以下三特征组合使本属区别于所有 Apicotermitinae 属：EVA 垫不硬化而呈长方形、EVS 具管状延伸、mesenteric tongue 球形突出。目前仅知工蚁，有翅成虫未知。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
+}

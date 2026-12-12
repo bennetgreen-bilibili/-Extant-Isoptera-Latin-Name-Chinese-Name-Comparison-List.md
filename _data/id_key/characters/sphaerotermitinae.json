@@ -1,0 +1,62 @@
+{
+  "module_id": "sphaerotermitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "sphaerotermitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "圆球白蚁亚科（Sphaerotermitinae）属级确认性状",
+    "en": "Sphaerotermitinae — Diagnostic Characters",
+    "es": "Sphaerotermitinae — Caracteres diagnósticos"
+  },
+  "groups": [
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "antennae",
+      "caste": "soldier",
+      "zh-CN": "触角与足",
+      "en": "Antennae & legs",
+      "es": "Antenas y patas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_mandibles_asym_base",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁上颚弯曲与基锯齿",
+        "en": "Soldier mandible curvature & basal serration",
+        "es": "Curvatura mandibular y aserrado basal"
+      },
+      "states": [
+        {
+          "id": "left_stronger_serrate_right_smooth",
+          "zh-CN": "左颚弯曲远强于右颚且近基部具锯齿与钝齿，右颚光滑",
+          "en": "Left strongly bent with basal serrations + blunt tooth; right smooth",
+          "es": "Izquierda muy curvada con sierras basales; derecha lisa"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    }
+  ]
+}

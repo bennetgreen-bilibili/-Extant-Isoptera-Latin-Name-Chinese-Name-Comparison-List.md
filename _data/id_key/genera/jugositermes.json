@@ -1,0 +1,27 @@
+{
+  "genus_id": "jugositermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0075"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额面陡斜（约 45°），触角基部上方具两条明显脊，触角基部嵌于沟的一端；左上颚具小齿；两上颚均短而极宽，明显宽于近缘的 Apicotermes 与 Allognathotermes；囟腺开口存在，但仅呈一点状、不明显；上唇极小；头两侧平行；触角 15 节；前足胫节末端 3 刺，中、后足胫节末端 2 刺；跗爪间无爪间…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

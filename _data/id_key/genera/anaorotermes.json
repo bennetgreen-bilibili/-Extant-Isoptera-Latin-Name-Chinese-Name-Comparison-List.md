@@ -1,0 +1,35 @@
+{
+  "genus_id": "anaorotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "有翅成虫以浓密不规则、不形成毡状的头毛被区别于裸锐白蚁属（Ateuchotermes）与谐白蚁属（Aderitotermes），并以形状奇特、几成三角形的囟区别于逃白蚁属、无利器白蚁属与无刃白蚁属；善白蚁属（Amicotermes）端齿更长。工蚁肠瓣结构独特，Sands 认为无需比较。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  }
+}

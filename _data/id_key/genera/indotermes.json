@@ -1,0 +1,26 @@
+{
+  "genus_id": "indotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头壳粗壮呈宽筒状，两侧缘近乎平行，两上颚各具一枚缘齿，后颏宽短而平；有翅成虫的单眼与复眼均小，囟点偏后，前翅中脉自径分脉分出，跗节仅三节。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "s_mandible_teeth": [
+      "single_tooth"
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
+    ]
+  }
+}

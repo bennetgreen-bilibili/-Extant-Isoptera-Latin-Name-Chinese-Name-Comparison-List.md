@@ -1,0 +1,27 @@
+{
+  "genus_id": "duplidentitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0034"
+  ],
+  "notes": {
+    "zh-CN": "与 Hoplognathotermes、Allognathotermes 近缘；兵蚁左右上颚各具 1 枚大型双尖齿，是与近缘属最显著的差别；触角 13–14 节；前足腿节短粗、中部等粗；前足基节锐脊上具 9–11 根成列的显著刚毛。有翅成虫与工蚁上颚亦具相应特征。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "s_head_shape": [
+      "ovoid_rounded"
+    ],
+    "s_antennal_count": [
+      13,
+      14
+    ]
+  }
+}

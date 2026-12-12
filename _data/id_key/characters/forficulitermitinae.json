@@ -1,0 +1,62 @@
+{
+  "module_id": "forficulitermitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "forficulitermitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "剪白蚁亚科（Forficulitermitinae）属级确认性状",
+    "en": "Forficulitermitinae — Diagnostic Characters",
+    "es": "Forficulitermitinae — Caracteres diagnósticos"
+  },
+  "groups": [
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_labrum_trilobed",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁上唇与额纵脊",
+        "en": "Soldier labrum & frontal ridges",
+        "es": "Labro y crestas frontales del soldado"
+      },
+      "states": [
+        {
+          "id": "two_lateral_points_median_lobe",
+          "zh-CN": "上唇具两枚侧尖角与明显凸中叶；额腺凹前方两侧各具两扁平纵脊",
+          "en": "Labrum with 2 lateral points + convex median lobe; paired frontal ridges",
+          "es": "Labro con 2 puntas laterales y lóbulo medio convexo"
+        }
+      ]
+    },
+    {
+      "id": "s_mandibles_biting",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁咬切上颚",
+        "en": "Soldier biting mandibles",
+        "es": "Mandíbulas mordedoras"
+      },
+      "states": [
+        {
+          "id": "straight_slender_left_spine",
+          "zh-CN": "较直细长不成钩，左颚基部具小锐齿及棘状突",
+          "en": "Straight slender, not hooked, left basal tooth + spine",
+          "es": "Rectas finas sin gancho, diente y espina basal izquierda"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "genus_id": "acidnotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "体型小，配合上颚形态可与所有其他属区分。与无利器白蚁属（Astalotermes）近缘，尤近 A. comis；但左颚副缘齿的位置及工蚁明显较短的肠管均近似较原始类群，数值分类也把它分得很开。体型仅与 Anenteotermes nanus 重叠，但后者两品级上颚均不同，工蚁具长混合段与具刺肠瓣。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "weak_or_unarmed"
+    ],
+    "w_mixed_segment": [
+      "simple_transverse"
+    ]
+  }
+}

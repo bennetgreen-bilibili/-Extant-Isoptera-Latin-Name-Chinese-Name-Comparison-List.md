@@ -1,0 +1,23 @@
+{
+  "genus_id": "heimitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0034"
+  ],
+  "notes": {
+    "zh-CN": "有翅成虫未知。兵蚁头厚而硕大，两侧直、平行或平凸，后唇基基部与额腺开口之间有明显而较深的凹窝；后颏最宽处在下颚基部之后，向后收缢；上颚短粗、端部微钩，每颚在中点稍前有 1 枚小齿；前胸背板侧缘与后缘外张，前缘宽而均匀微凸、无中凹；前足基节锐纵脊具长而显著的乳头状突；端距 2:2:2，前胫外上表面有白色圆斑。工蚁上颚端齿…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  }
+}

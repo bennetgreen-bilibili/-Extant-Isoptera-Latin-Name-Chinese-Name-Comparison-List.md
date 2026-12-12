@@ -1,0 +1,26 @@
+{
+  "genus_id": "cylindrotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "cylindrotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0022"
+  ],
+  "notes": {
+    "zh-CN": "圆筒白蚁属（新热带）；兵蚁头长矩形、上唇五边形、上颚对称弯曲各具 1 齿、端距 3:2:2；有翅成虫触角 11–13 节。",
+    "en": "Neotropical; soldier elongate rectangular head, pentagonal labrum, symmetric curved mandibles with 1 tooth each, spurs 3:2:2; alate 11–13 seg.",
+    "es": "Neotropical; soldado con labro pentagonal, mandíbulas simétricas con 1 diente cada una, espolones 3:2:2; alado 11–13 seg."
+  },
+  "traits": {
+    "s_mandible_teeth": [
+      "single_tooth_each"
+    ],
+    "s_labrum_shape": [
+      "pentagonal"
+    ],
+    "a_antennal_count": [
+      11,
+      13
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "module_id": "engelitermitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "engelitermitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "恩格尔白蚁亚科（Engelitermitinae）属级确认性状",
+    "en": "Engelitermitinae — Diagnostic Characters",
+    "es": "Engelitermitinae — Caracteres diagnósticos"
+  },
+  "groups": [
+    {
+      "id": "antennae",
+      "caste": "soldier",
+      "zh-CN": "触角与足",
+      "en": "Antennae & legs",
+      "es": "Antenas y patas"
+    },
+    {
+      "id": "worker_m",
+      "caste": "worker",
+      "zh-CN": "工蚁上颚与消化道",
+      "en": "Worker mandibles & gut",
+      "es": "Mandíbulas e intestino de obrera"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_white_gut_spurs",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "antennae",
+      "label": {
+        "zh-CN": "消化道食渣与胫距式",
+        "en": "White-gutted abdomen & tibial spurs",
+        "es": "Abdomen sin residuos y espolones"
+      },
+      "states": [
+        {
+          "id": "white_gut_2_2_2",
+          "zh-CN": "消化道无固体食渣（white-gutted），端距 2:2:2，触角 12 节",
+          "en": "White-gutted abdomen, tibial spurs 2:2:2, 12 antennal seg.",
+          "es": "Sin residuos sólidos en intestino, espolones 2:2:2, 12 seg."
+        }
+      ]
+    },
+    {
+      "id": "w_enteric_valve",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_m",
+      "label": {
+        "zh-CN": "工蚁食土上颚与肠瓣",
+        "en": "Worker soil-feeding mandibles & enteric valve",
+        "es": "Mandíbulas geófagas y válvula entérica"
+      },
+      "states": [
+        {
+          "id": "wide_gap_single_spine",
+          "zh-CN": "端齿宽、与第一缘齿远隔、磨区无脊；肠瓣 6 光滑瓣垫各具 1 小刺",
+          "en": "Wide apical-M1 gap, smooth molar; 6 smooth valve cushions with 1 spine each",
+          "es": "Amplia brecha apical-M1, válvula con 6 cojines con 1 espina"
+        }
+      ]
+    }
+  ]
+}

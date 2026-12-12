@@ -1,0 +1,29 @@
+{
+  "genus_id": "schievitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "neocapritermitinae",
+  "status": "verified",
+  "sources": [
+    "S0058"
+  ],
+  "notes": {
+    "zh-CN": "不对称白蚁属（新热带）；兵蚁较小、头亚方形、弹击上颚轻微但明显不对称且两颚端钩约 60°、触角 13 节且第 3 节明显球状。",
+    "en": "Neotropical; smaller soldier, subquadrate head, weakly asymmetric snapping mandibles hooked ~60°, 13 seg. with distinctly globular 3rd segment.",
+    "es": "Neotropical; soldado menor, cabeza subcuadrada, mandíbulas ligeramente asimétricas, 13 seg. con 3.º globoso."
+  },
+  "traits": {
+    "s_head_flatness_hind": [
+      "subquadrate_small"
+    ],
+    "s_mandible_asymmetry": [
+      "weakly_asymmetric_hooked"
+    ],
+    "s_antennal_seg3": [
+      "globular_seg3_13seg"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  }
+}

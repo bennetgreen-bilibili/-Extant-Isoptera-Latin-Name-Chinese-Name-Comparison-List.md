@@ -1,0 +1,23 @@
+{
+  "genus_id": "rustitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0028"
+  ],
+  "notes": {
+    "zh-CN": "肠瓣具 6 个略不对称的瓣垫，每瓣垫形成中央囊袋，其鳞片小于瓣垫之间的鳞片；每瓣垫约 60–80 枚鳞片，基部宽、端部窄；瓣垫后部截形，具 35–50 枚长方形鳞片，自中部向端部排列并逐渐加密。与消化道盘曲相似的 Hydrecotermes 的区别：本属工蚁前胫节内缘具粗刚毛（后者无）。与肠瓣、肠管可能相似的 Apar…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ]
+  }
+}

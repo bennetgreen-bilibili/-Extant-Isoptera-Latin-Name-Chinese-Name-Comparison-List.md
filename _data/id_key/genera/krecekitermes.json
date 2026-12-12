@@ -1,0 +1,30 @@
+{
+  "genus_id": "krecekitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0027"
+  ],
+  "notes": {
+    "zh-CN": "新热带 Apicotermitinae 中具破裂器官（dehiscent organs）的类群之一，与 Dissimulitermes、Ruptitermes 共有此结构。与 Dissimulitermes 的区别：肠瓣座（EVS）三叶状（后者管状），肠瓣武装仅由棘刺构成、无硬化板（后者具硬化板）。与 Ruptiter…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ],
+    "a_antennal_count": [
+      14,
+      15
+    ]
+  }
+}

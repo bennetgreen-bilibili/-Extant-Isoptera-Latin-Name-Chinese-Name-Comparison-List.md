@@ -1,0 +1,24 @@
+{
+  "genus_id": "triclavitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0071"
+  ],
+  "notes": {
+    "zh-CN": "肠瓣座（EVS）在肠瓣（EV）插入处形成清晰的环，其后为 P3 的一段短管；中肠舌腹面有白色球形的中肠结节；肠瓣具三块半球形硬化板。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

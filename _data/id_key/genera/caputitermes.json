@@ -1,0 +1,23 @@
+{
+  "genus_id": "caputitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0051"
+  ],
+  "notes": {
+    "zh-CN": "以工蚁二型（major worker 与 minor worker）为首要属征；中肠与第一 proctodeal 节（P1）交界平直，无 mixed segment；磨板与磨突（molar prominence）区具毛与鳞状纹理；gizzard（肌胃）不发达；P1 内壁密被指向肠瓣的短壮刺；P3 在接入 P2 前形成 …"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_mandible_apical": [
+      "long"
+    ]
+  }
+}

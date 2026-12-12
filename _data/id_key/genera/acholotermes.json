@@ -1,0 +1,32 @@
+{
+  "genus_id": "acholotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "两品级的上颚端齿均长，Sands 以此为顺白蚁属区别于多数其他属的主要特征。四个种中三个形态紧凑、共性多；第四个种 A. epius 混合段较长、前胫第三距退化，与无甲白蚁属（Anenteotermes）和无利器白蚁属（Astalotermes）某些种相近，数值分类中亦聚在一起。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "long"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  }
+}

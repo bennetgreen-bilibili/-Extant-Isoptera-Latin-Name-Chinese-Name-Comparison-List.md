@@ -1,0 +1,21 @@
+{
+  "genus_id": "aparatermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0027",
+    "S0028"
+  ],
+  "notes": {
+    "zh-CN": "新热带无兵蚁类（Apicotermitinae）中的一枝，以工蚁肠瓣的组合特征界定：垫间角质无鳞片、肠瓣座（EVS）三叶——2023 年工蚁检索表第 14 对即以此组合直接检向本属。肠瓣（EVA）武装为分布于各垫中央部的小刺或尖鳞，垫的后部无鳞片。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
+}

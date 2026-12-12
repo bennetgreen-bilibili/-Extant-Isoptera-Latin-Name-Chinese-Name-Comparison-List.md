@@ -1,0 +1,33 @@
+{
+  "genus_id": "disjunctitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0052"
+  ],
+  "notes": {
+    "zh-CN": "新热带 apicotermitine 中，与 Anoplotermes banksi、A. pacificus 及 Hydrecotermes spp. 一样具强烈膨大的前胫节（fore tibia），且肠瓣（enteric valve）无刺、无硬化。与 A. banksi 最近，但可由左上颚的附属（第四）缘齿、更大的…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "strongly_inflated"
+    ],
+    "w_mandible_apical": [
+      "long"
+    ],
+    "w_enteric_valve_armature": [
+      "weak_or_unarmed"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

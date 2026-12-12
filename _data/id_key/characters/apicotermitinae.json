@@ -1,0 +1,361 @@
+{
+  "module_id": "apicotermitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "尖白蚁亚科（Apicotermitinae）分属专业性状",
+    "en": "Apicotermitinae — Generic Diagnostic Characters",
+    "es": "Apicotermitinae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "w_caste_legs",
+      "caste": "worker",
+      "zh-CN": "工蚁体态、前胫节与距式",
+      "en": "Worker habitus, fore tibia & spurs",
+      "es": "Obrera: hábito, tibia anterior y espolones"
+    },
+    {
+      "id": "w_mandibles",
+      "caste": "worker",
+      "zh-CN": "工蚁上颚齿式",
+      "en": "Worker mandibular dentition",
+      "es": "Dentición mandibular de la obrera"
+    },
+    {
+      "id": "w_gut",
+      "caste": "worker",
+      "zh-CN": "工蚁消化道与肠瓣",
+      "en": "Worker gut & enteric valve",
+      "es": "Intestino y válvula entérica de la obrera"
+    },
+    {
+      "id": "s_caste",
+      "caste": "soldier",
+      "zh-CN": "兵蚁存在与头颚形态",
+      "en": "Soldier presence, head & mandibles",
+      "es": "Presencia, cabeza y mandíbulas del soldado"
+    },
+    {
+      "id": "a_head",
+      "caste": "alate",
+      "zh-CN": "有翅成虫触角、单眼与翅",
+      "en": "Alate antennae, ocelli & wings",
+      "es": "Antenas, ocelos y alas del alado"
+    }
+  ],
+  "characters": [
+    {
+      "id": "w_soldier_caste",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "w_caste_legs",
+      "label": {
+        "zh-CN": "同巢兵蚁有无",
+        "en": "Soldier caste presence in colony",
+        "es": "Presencia de casta soldado"
+      },
+      "states": [
+        {
+          "id": "soldierless",
+          "zh-CN": "无兵蚁类群（仅有工蚁与有翅成虫）",
+          "en": "Soldierless (worker & alate only)",
+          "es": "Sin soldados"
+        },
+        {
+          "id": "soldiered",
+          "zh-CN": "具兵蚁类群",
+          "en": "Soldier caste present",
+          "es": "Con casta soldado"
+        }
+      ]
+    },
+    {
+      "id": "w_fore_tibia",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "w_caste_legs",
+      "label": {
+        "zh-CN": "工蚁前足胫节膨大程度",
+        "en": "Worker fore tibia inflation",
+        "es": "Engrosamiento de la tibia anterior"
+      },
+      "states": [
+        {
+          "id": "strongly_inflated",
+          "zh-CN": "强烈或明显膨大（粗短掘土型）",
+          "en": "Strongly / distinctly inflated",
+          "es": "Fuertemente engrosada"
+        },
+        {
+          "id": "moderately_inflated",
+          "zh-CN": "中等或弱膨大",
+          "en": "Moderately or weakly inflated",
+          "es": "Moderada o levemente engrosada"
+        },
+        {
+          "id": "slender",
+          "zh-CN": "细长、不膨大",
+          "en": "Slender, not inflated",
+          "es": "Delgada, no engrosada"
+        }
+      ]
+    },
+    {
+      "id": "w_tibial_spurs",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "w_caste_legs",
+      "label": {
+        "zh-CN": "工蚁胫节端距式",
+        "en": "Worker tibial spur formula",
+        "es": "Fórmula de espolones tibiales"
+      },
+      "states": [
+        {
+          "id": "2_2_2",
+          "zh-CN": "2:2:2（前胫 2 端距）",
+          "en": "2:2:2",
+          "es": "2:2:2"
+        },
+        {
+          "id": "3_2_2",
+          "zh-CN": "3:2:2（前胫 3 端距）",
+          "en": "3:2:2",
+          "es": "3:2:2"
+        }
+      ]
+    },
+    {
+      "id": "w_mandible_apical",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "w_mandibles",
+      "label": {
+        "zh-CN": "工蚁上颚端齿长度",
+        "en": "Worker mandible apical tooth length",
+        "es": "Longitud del diente apical mandibular"
+      },
+      "states": [
+        {
+          "id": "short",
+          "zh-CN": "端齿短（短于或近等于第一缘齿）",
+          "en": "Short (shorter than or subequal to M1+2)",
+          "es": "Corto (menor o subigual a M1+2)"
+        },
+        {
+          "id": "long",
+          "zh-CN": "端齿长（明显长于第一缘齿）",
+          "en": "Long (distinctly longer than M1+2)",
+          "es": "Largo (claramente mayor que M1+2)"
+        }
+      ]
+    },
+    {
+      "id": "w_enteric_valve_armature",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "w_gut",
+      "label": {
+        "zh-CN": "工蚁肠瓣（P2）刺与骨化",
+        "en": "Worker enteric valve (P2) armature",
+        "es": "Armadura de la válvula entérica (P2)"
+      },
+      "states": [
+        {
+          "id": "spiny_sclerotized",
+          "zh-CN": "具明显棘刺、强骨化垫或锯齿鳞片",
+          "en": "Distinctly spiny / strongly sclerotized",
+          "es": "Con espinas / fuertemente esclerotizada"
+        },
+        {
+          "id": "weak_or_unarmed",
+          "zh-CN": "无刺或仅具弱鳞片 / 简单膜质",
+          "en": "Unarmed or weak scales only",
+          "es": "Sin espinas o escamas débiles"
+        }
+      ]
+    },
+    {
+      "id": "w_mixed_segment",
+      "caste": "worker",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "w_gut",
+      "label": {
+        "zh-CN": "工蚁中肠—后肠接合（混合段）",
+        "en": "Worker mesenteron–proctodeum junction",
+        "es": "Unión mesenterio–proctodeo"
+      },
+      "states": [
+        {
+          "id": "simple_transverse",
+          "zh-CN": "简单横直 / 无重叠（缺混合段）",
+          "en": "Simple transverse / no overlap (no mixed segment)",
+          "es": "Simple transversal sin solapamiento"
+        },
+        {
+          "id": "mixed_or_overlapping",
+          "zh-CN": "具混合段或明显重叠",
+          "en": "Mixed segment / distinct overlap present",
+          "es": "Con segmento mixto o solapamiento"
+        }
+      ]
+    },
+    {
+      "id": "w_antennal_count",
+      "caste": "worker",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "w_caste_legs",
+      "label": {
+        "zh-CN": "工蚁触角节数",
+        "en": "Worker antennal segments",
+        "es": "Segmentos antenales de la obrera"
+      }
+    },
+    {
+      "id": "s_presence",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_caste",
+      "label": {
+        "zh-CN": "兵蚁品级有无",
+        "en": "Soldier caste",
+        "es": "Casta soldado"
+      },
+      "states": [
+        {
+          "id": "present",
+          "zh-CN": "具兵蚁",
+          "en": "Present",
+          "es": "Presente"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "无兵蚁（请切换「工蚁/拟工蚁」鉴定）",
+          "en": "Absent (switch to Worker tab)",
+          "es": "Ausente (use pestaña Obrera)"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_teeth",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_caste",
+      "label": {
+        "zh-CN": "兵蚁上颚内缘齿",
+        "en": "Soldier mandibular teeth",
+        "es": "Dientes mandibulares del soldado"
+      },
+      "states": [
+        {
+          "id": "single_tooth",
+          "zh-CN": "各具 1 枚明显齿",
+          "en": "1 distinct tooth per mandible",
+          "es": "1 diente por mandíbula"
+        },
+        {
+          "id": "multi_or_serrate",
+          "zh-CN": "具 2 枚以上齿或锯齿",
+          "en": "2+ teeth or serrate",
+          "es": "2+ dientes o aserradas"
+        },
+        {
+          "id": "smooth_weak",
+          "zh-CN": "光滑无齿或极弱小齿",
+          "en": "Smooth or minute denticle",
+          "es": "Lisas o diente diminuto"
+        }
+      ]
+    },
+    {
+      "id": "s_head_shape",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "s_caste",
+      "label": {
+        "zh-CN": "兵蚁头壳轮廓",
+        "en": "Soldier head shape",
+        "es": "Forma de la cabeza del soldado"
+      },
+      "states": [
+        {
+          "id": "rectangular_elongate",
+          "zh-CN": "长方形 / 圆筒形",
+          "en": "Rectangular / cylindrical",
+          "es": "Rectangular / cilíndrica"
+        },
+        {
+          "id": "ovoid_rounded",
+          "zh-CN": "卵形 / 梨形 / 近圆",
+          "en": "Ovoid / pear-shaped / rounded",
+          "es": "Ovoide / redondeada"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "s_caste",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "a_ocellus_eye",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "a_head",
+      "label": {
+        "zh-CN": "有翅成虫单眼与复眼位置",
+        "en": "Alate ocellus–eye distance",
+        "es": "Posición ocelo–ojo"
+      },
+      "states": [
+        {
+          "id": "touching_close",
+          "zh-CN": "相接或极近复眼",
+          "en": "Touching or very close to eye",
+          "es": "Tocando o muy cerca del ojo"
+        },
+        {
+          "id": "separated",
+          "zh-CN": "与复眼明显分离",
+          "en": "Clearly separated from eye",
+          "es": "Claramente separado del ojo"
+        }
+      ]
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "a_head",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    }
+  ]
+}

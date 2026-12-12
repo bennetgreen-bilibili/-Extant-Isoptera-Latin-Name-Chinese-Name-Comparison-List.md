@@ -1,0 +1,31 @@
+{
+  "genus_id": "scheffrahnitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0119"
+  ],
+  "notes": {
+    "zh-CN": "单种属（Scheffrahnitermes ubuntu），无兵蚁（Apicotermitinae 亚科）。肠瓣座（EVS）独一无二：内部具两枚大小不等的骨化带棘板（棘朝向 P3）、板间亦具棘，外部在 P1–P3 连接处形成一个小囊（较大的一板正嵌入囊内）；工蚁经酒精保存后体色转红。与 Grigiotermes、Dis…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_antennal_count": [
+      12,
+      14
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "genus_id": "eurytermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "有翅成虫头近圆形、向前直线收窄，额相当强隆起，复眼小而强烈突出，囟明显而很靠后（故中部横带相当长）；触角 15 节（或 14 节），第 3 节明显短于第 2 节。兵蚁头粗、长方形，无眼，头缝不可见，囟几不显；上唇三角形，上颚相当短而粗壮，左颚中点之前具 1 枚大而强壮的前指齿；触角很细，14 节。工蚁头卵形、长几不逾宽…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

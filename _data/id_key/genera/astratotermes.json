@@ -1,0 +1,32 @@
+{
+  "genus_id": "astratotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "部分种与无利器白蚁属（Astalotermes）相近，属征中唯一能明确区分二者的是肠瓣内垫具小刺。其余性状（有翅成虫与工蚁上颚、囟、工蚁肠管长度、混合段发育）变异很大，Sands 据此推测两属都可能是人为集合。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  }
+}

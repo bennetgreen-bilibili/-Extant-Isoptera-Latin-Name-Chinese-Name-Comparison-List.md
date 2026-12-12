@@ -1,0 +1,23 @@
+{
+  "genus_id": "hydrecotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0054"
+  ],
+  "notes": {
+    "zh-CN": "形态上最接近 Grigiotermes 与 Patawatermes，但工蚁更小、肠瓣无硬化 armature，可与之区分；与其他新热带无兵蚁白蚁的差别在于 P1 膨大、腹部粗短、肠瓣垫卵形且无刺。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_enteric_valve_armature": [
+      "weak_or_unarmed"
+    ]
+  }
+}

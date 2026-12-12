@@ -1,0 +1,36 @@
+{
+  "genus_id": "pseudomicrotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "foraminitermitinae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "伪小白蚁属（非洲刚果）；兵蚁头长矩形、上唇披针形长逾宽两倍、上颚刀状弯曲、尾须异常长、触角 13–14 节；有翅成虫极小、触角 16 节。",
+    "en": "Congo; soldier rectangular head, lanceolate labrum (>2× longer than wide), blade-like mandibles, exceptionally long cerci, 13–14 seg.; minute alate, 16 seg.",
+    "es": "Congo; soldado con labro lanceolado, cercos excepcionalmente largos, 13–14 seg.; alado diminuto, 16 seg."
+  },
+  "traits": {
+    "s_labrum_shape": [
+      "lanceolate_long"
+    ],
+    "s_mandibles": [
+      "blade_curved_3_sharp"
+    ],
+    "s_cerci": [
+      "exceptionally_long"
+    ],
+    "s_antennal_count": [
+      13,
+      14
+    ],
+    "a_fontanelle_cone": [
+      "minute_flat"
+    ],
+    "a_antennal_count": [
+      16,
+      16
+    ]
+  }
+}

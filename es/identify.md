@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Clave de identificación interactiva — Matriz morfológica jerárquica
-description: "Clave interactiva de identificación de especímenes para Isoptera actuales (termitas): selector jerárquico de taxones, grupos anatómicos plegables, recomendación por ganancia de información, tolerancia a discrepancias, prioridad geográfica suave y morfometría por especie. Cubre las 12 familias no-Termitidae (46 géneros, 877 especies/subespecies)."
+description: "Clave interactiva de identificación de especímenes para Isoptera actuales (termitas): selector jerárquico de taxones, grupos anatómicos plegables, recomendación por ganancia de información, tolerancia a discrepancias, prioridad geográfica suave y morfometría por especie. Cubre las 12 familias no-Termitidae y 8 subfamilias de Termitidae (126 géneros, 1161 especies/subespecies)."
 lang: es
 author: 班奈特格林
 date: 2026-12-12

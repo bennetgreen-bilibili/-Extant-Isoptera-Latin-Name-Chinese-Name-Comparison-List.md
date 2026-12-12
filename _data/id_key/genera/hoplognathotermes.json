@@ -1,0 +1,30 @@
+{
+  "genus_id": "hoplognathotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0034"
+  ],
+  "notes": {
+    "zh-CN": "有翅成虫未知。兵蚁头大、两侧直而平行，额腺区剖面平或微凹，头面仅额腺开口附近有极少数短刚毛、后颏近裸；左右上颚各具 1 枚位于中点之前的显著前指大缘齿，左颚齿具长基切缘；足与前足基节均较 Duplidentitermes 长；端距 3:2:2，中胫无深色外刺。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "long"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

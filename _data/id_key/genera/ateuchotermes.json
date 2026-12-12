@@ -1,0 +1,32 @@
+{
+  "genus_id": "ateuchotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "工蚁肠瓣结构为全群最复杂、也最易识别：第 1 位内垫延长并钩出瓣口进入瓣座，其刺触及座壁，某一种在座上形成骨化杯以承接。全部种的腹部均明显易裂（dehiscent），Sands 设想易破裂的肠管可能是腹部自裂防御机制的附属。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ]
+  }
+}

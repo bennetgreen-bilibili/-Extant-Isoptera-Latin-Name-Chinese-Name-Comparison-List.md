@@ -1,0 +1,27 @@
+{
+  "genus_id": "acutidentitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0034"
+  ],
+  "notes": {
+    "zh-CN": "与 Hoplognathotermes 近缘而兵蚁可别：头部硕大、两侧微凸而近平行；后颏更呈球状，侧缘重叠遮蔽侧缝；后唇基与额之间的缝远不明显；上唇具较锐的侧尖与中尖；上颚前指齿更长、更尖、更前指；前胸背板前叶更大更长，前缘中凹更深更宽；前足腿节相对长而细。有翅成虫未知。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "genus_id": "ourissotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0027"
+  ],
+  "notes": {
+    "zh-CN": "肠瓣武装为 6 组栉状（pectinate）刺束，每束具 4–6 列刺：近 P3 的远端为较长的刺，向后递减，另有较小的齿状刺；瓣垫近端（近 P1 处）具 1 枚小齿状刺；肠瓣直接插入 P3，不具分化出的肠瓣座（EVS）。据此与 Patawatermes（肠瓣座呈管状延长、外部清晰可见）和 Echinotermes（肠…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

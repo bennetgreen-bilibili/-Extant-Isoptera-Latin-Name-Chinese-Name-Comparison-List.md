@@ -1,0 +1,29 @@
+{
+  "genus_id": "planicapritermes",
+  "family_id": "termitidae",
+  "subfamily_id": "neocapritermitinae",
+  "status": "verified",
+  "sources": [
+    "S0067"
+  ],
+  "notes": {
+    "zh-CN": "平扭白蚁属（新热带）；兵蚁头极扁且后缘三叶、强不对称弹射上颚、触角 14 节、端距 2:2:2。",
+    "en": "Neotropical; soldier head extremely flat with trilobed hind margin, strongly asymmetric snapping mandibles, 14 seg., spurs 2:2:2.",
+    "es": "Neotropical; soldado cabeza muy aplanada con margen posterior trilobulado, 14 seg., espolones 2:2:2."
+  },
+  "traits": {
+    "s_head_flatness_hind": [
+      "extremely_flat_trilobed"
+    ],
+    "s_mandible_asymmetry": [
+      "strongly_asymmetric_twisted"
+    ],
+    "s_antennal_seg3": [
+      "spurs_2_2_2_14seg"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

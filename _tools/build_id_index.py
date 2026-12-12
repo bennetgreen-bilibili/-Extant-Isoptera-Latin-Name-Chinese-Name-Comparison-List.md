@@ -310,12 +310,11 @@ def build_all() -> dict[Path, str]:
         family_id = mod_doc.get("family_id")
         subfamily_id = mod_doc.get("subfamily_id")
 
-        # Select genera belonging to this module
-        target_genera = [
-            g for g in taxonomy.get("genera", [])
-            if (family_id and g.get("family") == family_id)
-            or (subfamily_id and g.get("subfamily") == subfamily_id)
-        ]
+        # Select genera belonging to this module (subfamily_id takes precedence over family_id)
+        if subfamily_id:
+            target_genera = [g for g in taxonomy.get("genera", []) if g.get("subfamily") == subfamily_id]
+        else:
+            target_genera = [g for g in taxonomy.get("genera", []) if family_id and g.get("family") == family_id]
         target_genera.sort(key=lambda x: x["latin"])
 
         genera_rows = []

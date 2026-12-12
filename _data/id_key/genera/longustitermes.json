@@ -1,0 +1,20 @@
+{
+  "genus_id": "longustitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0027"
+  ],
+  "notes": {
+    "zh-CN": "工蚁肠瓣座（EVS）三叶，据此与肠瓣座管状的 Hirsutitermes 分开；肠瓣武装为覆盖垫间角质的连续花环状结构，由数百枚细小薄刺组成。体型较 Hirsutitermes 小。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
+}

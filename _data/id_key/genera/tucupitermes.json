@@ -1,0 +1,27 @@
+{
+  "genus_id": "tucupitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0055"
+  ],
+  "notes": {
+    "zh-CN": "左上颚切缘长为端齿至 M1+2 距离的 2 倍；stomodeal valve 长为 crop 的 2 倍；Malpighian ampullae 发达，右腹视与背视均可见；mesenteric tongue 长而略呈球状，达腹部中线；P1 与 P3 的连接在任何体视下均不可见，仅见一小的双叶 seating。为该亚科…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_antennal_count": [
+      13,
+      13
+    ]
+  }
+}

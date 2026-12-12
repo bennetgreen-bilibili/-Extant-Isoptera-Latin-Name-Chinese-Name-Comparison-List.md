@@ -1,0 +1,20 @@
+{
+  "genus_id": "echinotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0063"
+  ],
+  "notes": {
+    "zh-CN": "嗉囊（crop）异常大，肠瓣由 6 个球形栉状垫组成、末端呈带刺球状，这一组合在 Apicotermitinae 各属中独一无二。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "genus_id": "apicotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "有翅成虫在原文中仅翅可知：前翅前缘与径分脉之间基部异常宽，径脉甚发达并发出 1–2 条前支，中脉 6–8 支，肘脉约 14 条密列脉。兵蚁头延长、长方形，长约宽的 1.5 倍，额平并略呈三角形凹陷，囟小、明显、周围无毛；上颚短而很强壮；触角 14 节；前足基节具前向的齿状突起。工蚁头很宽、近圆形、色浅，后唇基基片很大而…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

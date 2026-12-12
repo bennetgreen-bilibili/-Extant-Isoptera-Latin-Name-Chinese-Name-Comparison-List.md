@@ -1,0 +1,206 @@
+{
+  "module_id": "foraminitermitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "foraminitermitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "孔白蚁亚科（Foraminitermitinae）分属专业性状",
+    "en": "Foraminitermitinae — Generic Diagnostic Characters",
+    "es": "Foraminitermitinae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "antennae",
+      "caste": "soldier",
+      "zh-CN": "触角与足",
+      "en": "Antennae & legs",
+      "es": "Antenas y patas"
+    },
+    {
+      "id": "head_a",
+      "caste": "alate",
+      "zh-CN": "头部、囟与翅",
+      "en": "Head, fontanelle & wings",
+      "es": "Cabeza, fontanela y alas"
+    },
+    {
+      "id": "antennae_a",
+      "caste": "alate",
+      "zh-CN": "触角节数",
+      "en": "Antennae",
+      "es": "Antenas"
+    },
+    {
+      "id": "worker_m",
+      "caste": "worker",
+      "zh-CN": "工蚁上颚与消化道",
+      "en": "Worker mandibles & gut",
+      "es": "Mandíbulas e intestino de obrera"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_labrum_shape",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁上唇形态",
+        "en": "Soldier labrum shape",
+        "es": "Forma del labro del soldado"
+      },
+      "states": [
+        {
+          "id": "huge_wide_asym",
+          "zh-CN": "极大而宽、不对称上翘、宽透明端",
+          "en": "Huge, wider than long, asymmetric upturned, broad hyaline tip",
+          "es": "Muy grande y ancho, asimétrico con ápice hialino"
+        },
+        {
+          "id": "lanceolate_long",
+          "zh-CN": "披针形，长逾宽两倍，小透明端",
+          "en": "Lanceolate, >2× longer than wide, small hyaline tip",
+          "es": "Lanceolado, >2× más largo que ancho"
+        }
+      ]
+    },
+    {
+      "id": "s_mandibles",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁上颚形态",
+        "en": "Soldier mandibles",
+        "es": "Mandíbulas del soldado"
+      },
+      "states": [
+        {
+          "id": "asym_serrate_left",
+          "zh-CN": "强弯不对称，左颚锯齿+4渐大齿，右颚具细锯齿窄沟",
+          "en": "Strongly curved asymmetric; left serrate + 4 teeth",
+          "es": "Asimétricas curvas; izquierda aserrada + 4 dientes"
+        },
+        {
+          "id": "blade_curved_3_sharp",
+          "zh-CN": "刀状弯曲，左颚二叶基齿+中部3锐齿",
+          "en": "Blade-like curved, left bilobed basal + 3 sharp medial teeth",
+          "es": "Curvadas en hoja con 3 dientes agudos"
+        }
+      ]
+    },
+    {
+      "id": "s_cerci",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "antennae",
+      "label": {
+        "zh-CN": "兵蚁尾须长度",
+        "en": "Soldier cerci length",
+        "es": "Longitud de los cercos"
+      },
+      "states": [
+        {
+          "id": "exceptionally_long",
+          "zh-CN": "异常长",
+          "en": "Exceptionally long",
+          "es": "Excepcionalmente largos"
+        },
+        {
+          "id": "normal_short",
+          "zh-CN": "正常/短",
+          "en": "Normal / short",
+          "es": "Normales / cortos"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "a_fontanelle_cone",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head_a",
+      "label": {
+        "zh-CN": "有翅成虫囟形态",
+        "en": "Alate fontanelle form",
+        "es": "Forma de la fontanela del alado"
+      },
+      "states": [
+        {
+          "id": "short_conical_projection",
+          "zh-CN": "位于短而明显的圆锥突顶端",
+          "en": "On top of a short distinct conical projection",
+          "es": "Sobre una corta proyección cónica"
+        },
+        {
+          "id": "minute_flat",
+          "zh-CN": "极小平坦或靠后暗点",
+          "en": "Minute flat or posterior dark spot",
+          "es": "Diminuta plana o punto posterior"
+        }
+      ]
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_a",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    },
+    {
+      "id": "w_molar_ridges",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_m",
+      "label": {
+        "zh-CN": "工蚁臼板横脊",
+        "en": "Worker molar plate ridges",
+        "es": "Crestas de la placa molar de la obrera"
+      },
+      "states": [
+        {
+          "id": "ridged_4_5",
+          "zh-CN": "臼板具 4–5 条明显研磨脊，端齿短",
+          "en": "Molar plate with 4–5 ridges, short apical tooth",
+          "es": "Placa molar con 4–5 crestas"
+        },
+        {
+          "id": "smooth_soil_feeder",
+          "zh-CN": "食土型：端齿延长、臼板横脊消失",
+          "en": "Soil-feeding: elongated apical tooth, ridges absent",
+          "es": "Geófago: diente apical alargado sin crestas"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "genus_id": "grigiotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0054",
+    "S0027"
+  ],
+  "notes": {
+    "zh-CN": "工蚁体型大（头宽超过 0.9 mm），前肠 P1 极宽，食物团在其中呈可见的蛇形路径，据此与南美其他无兵蚁属区分。与 Patawatermes 近缘，但肠瓣具 6 块具刺的骨化板。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ]
+  }
+}

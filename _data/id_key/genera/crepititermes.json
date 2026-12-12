@@ -1,0 +1,23 @@
+{
+  "genus_id": "crepititermes",
+  "family_id": "termitidae",
+  "subfamily_id": "crepititermitinae",
+  "status": "verified",
+  "sources": [
+    "S0083"
+  ],
+  "notes": {
+    "zh-CN": "响白蚁亚科唯一属；兵蚁额部平坦无额突、上颚细长弹射式、上唇具 2 尖、触角 13 节。",
+    "en": "Sole genus of Crepititermitinae; soldier flat frons, slender snapping mandibles, bicuspid labrum, 13 antennal seg.",
+    "es": "Único género de Crepititermitinae; soldado con frente plana, mandíbulas chasqueadoras y 13 seg. antenales."
+  },
+  "traits": {
+    "s_frons_snapping": [
+      "flat_frons_snapping"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  }
+}

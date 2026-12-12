@@ -1,0 +1,29 @@
+{
+  "genus_id": "alyscotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "工蚁肠瓣内垫的刺列构成本属最显著的识别特征：第 3、4 位的刺显著并突出瓣口，通常约 100 倍放大即可在酒精标本上看到。仅软白蚁属（Amalotermes）肠瓣具类似刺，但后者工蚁头小、褐色，且刺几呈辐射对称。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ]
+  }
+}

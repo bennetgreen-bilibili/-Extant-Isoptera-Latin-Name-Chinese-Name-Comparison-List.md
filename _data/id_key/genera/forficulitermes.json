@@ -1,0 +1,22 @@
+{
+  "genus_id": "forficulitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "forficulitermitinae",
+  "status": "verified",
+  "sources": [
+    "S0100"
+  ],
+  "notes": {
+    "zh-CN": "剪白蚁亚科唯一属（非洲）；兵蚁上唇具两枚侧尖角与明显凸中叶、额腺凹前方两侧各具两扁平纵脊、上颚细长较直不成钩。",
+    "en": "Sole genus of Forficulitermitinae (Africa); soldier labrum with 2 lateral points + convex median lobe, paired frontal ridges, straight slender biting mandibles.",
+    "es": "Único género de Forficulitermitinae (África); soldado con labro trilobulado y mandíbulas finas rectas."
+  },
+  "traits": {
+    "s_labrum_trilobed": [
+      "two_lateral_points_median_lobe"
+    ],
+    "s_mandibles_biting": [
+      "straight_slender_left_spine"
+    ]
+  }
+}

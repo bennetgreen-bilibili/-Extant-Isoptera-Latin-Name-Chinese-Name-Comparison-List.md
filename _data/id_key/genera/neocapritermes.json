@@ -1,0 +1,29 @@
+{
+  "genus_id": "neocapritermes",
+  "family_id": "termitidae",
+  "subfamily_id": "neocapritermitinae",
+  "status": "verified",
+  "sources": [
+    "S0061"
+  ],
+  "notes": {
+    "zh-CN": "新扭白蚁属（新热带）；兵蚁头不扁后缘圆、强不对称弹射上颚、触角 15–16 节、端距多为 3:2:2、前足基节具骨化棘脊。",
+    "en": "Neotropical; soldier head not flat, hind margin rounded, strongly twisted asymmetric snapping mandibles, 15–16 seg., spurs mostly 3:2:2, spined fore coxa ridge.",
+    "es": "Neotropical; soldado cabeza no aplanada, mandíbulas muy asimétricas, 15–16 seg., espolones 3:2:2."
+  },
+  "traits": {
+    "s_head_flatness_hind": [
+      "thick_rounded"
+    ],
+    "s_mandible_asymmetry": [
+      "strongly_asymmetric_twisted"
+    ],
+    "s_antennal_seg3": [
+      "spurs_3_2_2_15_16seg"
+    ],
+    "s_antennal_count": [
+      15,
+      16
+    ]
+  }
+}

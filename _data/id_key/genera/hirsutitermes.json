@@ -1,0 +1,31 @@
+{
+  "genus_id": "hirsutitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0027"
+  ],
+  "notes": {
+    "zh-CN": "肠瓣 armature 的后缘具数百根细刺；肠瓣 seating（EVS）管状、三叶而长；mesenteric tongue 长但不膨大。与 Longustitermes 最近：本属的刺较其更长更细，cushion 前部呈梨形（后者更圆；原文此句表述为 the anterior portion of the cushi…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      12,
+      12
+    ]
+  }
+}

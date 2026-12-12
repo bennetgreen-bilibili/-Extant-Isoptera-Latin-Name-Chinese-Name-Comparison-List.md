@@ -1,0 +1,32 @@
+{
+  "genus_id": "adynatotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "单型属，主要依肠瓣座的独特发育与无利器白蚁属（Astalotermes）分开；多元相似性分析中与 A. empodius、A. aganus、A. mitis 接近，仅凭若干潜向量值可区分。与虚白蚁属（Acidnotermes）相似之处在于左颚副缘齿几乎未露出摩突；工蚁肠管较多数 Astalotermes 为短。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "weak_or_unarmed"
+    ]
+  }
+}

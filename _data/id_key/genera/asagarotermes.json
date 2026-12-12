@@ -1,0 +1,35 @@
+{
+  "genus_id": "asagarotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "有翅成虫的中、后胸缢缩狭，检索时最近无甲白蚁属（Anenteotermes）与无利器白蚁属第 I 群。端齿长度与雅白蚁属（Aganotermes）、善白蚁属（Amicotermes）相当，但后两者左颚副缘齿清离摩突、单眼较近复眼、后唇基更膨。工蚁肠瓣内垫除一条具刺的骨化冠带外无其他刺，为该属独有。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "long"
+    ],
+    "w_enteric_valve_armature": [
+      "weak_or_unarmed"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  }
+}

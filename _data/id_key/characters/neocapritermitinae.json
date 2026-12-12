@@ -1,0 +1,139 @@
+{
+  "module_id": "neocapritermitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "neocapritermitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "新扭白蚁亚科（Neocapritermitinae）分属专业性状",
+    "en": "Neocapritermitinae — Generic Diagnostic Characters",
+    "es": "Neocapritermitinae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "head",
+      "caste": "soldier",
+      "zh-CN": "头壳与额部",
+      "en": "Head & frons",
+      "es": "Cabeza y frente"
+    },
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "antennae",
+      "caste": "soldier",
+      "zh-CN": "触角与足",
+      "en": "Antennae & legs",
+      "es": "Antenas y patas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_head_flatness_hind",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "兵蚁头扁平度与后缘",
+        "en": "Soldier head flatness & hind margin",
+        "es": "Aplanamiento cefálico y margen posterior"
+      },
+      "states": [
+        {
+          "id": "thick_rounded",
+          "zh-CN": "头不扁，后缘均匀圆（头宽常 >1 mm）",
+          "en": "Head not flattened, hind margin evenly rounded",
+          "es": "Cabeza no aplanada, margen posterior redondeado"
+        },
+        {
+          "id": "extremely_flat_trilobed",
+          "zh-CN": "头极扁、向前收拢，后缘三叶",
+          "en": "Head extremely flat, narrowing anteriorly, hind margin trilobed",
+          "es": "Cabeza muy aplanada, margen posterior trilobulado"
+        },
+        {
+          "id": "subquadrate_small",
+          "zh-CN": "头亚方形圆角、长约宽 2 倍（体型较小）",
+          "en": "Subquadrate rounded corners, ~2× longer than wide, smaller",
+          "es": "Subcuadrada con ángulos redondeados, menor tamaño"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_asymmetry",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁弹击上颚不对称程度",
+        "en": "Soldier snapping mandible asymmetry",
+        "es": "Asimetría mandibular"
+      },
+      "states": [
+        {
+          "id": "strongly_asymmetric_twisted",
+          "zh-CN": "强不对称：左颚中部强弯扭曲、端膨大或匙形，右颚直",
+          "en": "Strongly asymmetric: left strongly twisted, right straight",
+          "es": "Muy asimétricas: izquierda muy torcida, derecha recta"
+        },
+        {
+          "id": "weakly_asymmetric_hooked",
+          "zh-CN": "轻微但明显不对称，两颚较粗、端部内钩约 60°",
+          "en": "Weakly but distinctly asymmetric, both tips hooked ~60°",
+          "es": "Ligeramente asimétricas, ambos ápices ganchudos ~60°"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_seg3",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "antennae",
+      "label": {
+        "zh-CN": "兵蚁触角第 3 节与端距式",
+        "en": "Soldier 3rd antennal segment & tibial spurs",
+        "es": "3.er segmento antenal y espolones"
+      },
+      "states": [
+        {
+          "id": "globular_seg3_13seg",
+          "zh-CN": "触角 13 节，第 3 节明显球状（宽于其余各节）",
+          "en": "13 segments, 3rd segment distinctly globular",
+          "es": "13 segmentos, 3.º claramente globoso"
+        },
+        {
+          "id": "spurs_2_2_2_14seg",
+          "zh-CN": "触角 14 节，端距 2:2:2，中足胫节无棘",
+          "en": "14 segments, spurs 2:2:2, mid tibia without spines",
+          "es": "14 segmentos, espolones 2:2:2"
+        },
+        {
+          "id": "spurs_3_2_2_15_16seg",
+          "zh-CN": "触角 15–16 节，端距多为 3:2:2（偶 2:2:2），前足基节具骨化棘脊",
+          "en": "15–16 segments, spurs mostly 3:2:2, fore coxa with spined ridge",
+          "es": "15–16 segmentos, espolones 3:2:2"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    }
+  ]
+}

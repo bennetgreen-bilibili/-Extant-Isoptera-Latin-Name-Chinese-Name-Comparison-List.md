@@ -1,0 +1,30 @@
+{
+  "genus_id": "ekueitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0053"
+  ],
+  "notes": {
+    "zh-CN": "mixed segment 的 mesenteric tongue 短而不膨大；P1 很短；肠瓣 armature（EVA）由 6 个锥形 cushion 组成，各覆 18–25 个具缨缘的多边形鳞片（每 cushion 4–15 枚），cushion 远端具 7–17 根硬化刺、呈掌状（palmate）排列；肠瓣 s…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "strongly_inflated"
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

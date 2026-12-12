@@ -1,0 +1,32 @@
+{
+  "genus_id": "apagotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "体型小，可与许多属区分，包括工蚁肠瓣表面相似的善白蚁属（Amicotermes）。有翅成虫与 Astratotermes obstructus 相似，但后者后唇基稍长、中后胸背板更宽、单眼更近复眼。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ]
+  }
+}

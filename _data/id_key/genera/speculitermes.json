@@ -1,0 +1,23 @@
+{
+  "genus_id": "speculitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头近长方形，两侧稍平行；上颚粗壮，基部宽大，内缘中部各一枚明显齿尖；触角十四节；前胸背板马鞍状，跗节四节，尾须二节。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
+    ]
+  }
+}

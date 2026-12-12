@@ -1,0 +1,35 @@
+{
+  "genus_id": "astalotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "Sands 视其为处于原始与特化类群之间的过渡性大属，属征变异幅度很大，有翅成虫与数属重叠，故属级界限部分依赖肠管。工蚁中肠与后肠的重叠短，据此区别于和白蚁属（Adaiphrotermes）、无甲白蚁属（Anenteotermes）与谐白蚁属（Aderitotermes）；肠瓣内垫无刺、表面具鳞片。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "weak_or_unarmed"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "genus_id": "gastrotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0065"
+  ],
+  "notes": {
+    "zh-CN": "缺 mixed segment、P1 很短、EVS 大而呈三叶，据此归入 Apicotermes 群。与 Labidotermes 亚群其他属不同：本属 EVS 内壁具小型直立刺，P3a 开口处列有粗壮刺。有翅成虫未知；兵蚁未知（原文记 Soldier. Unknown, but may exist）。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
+}

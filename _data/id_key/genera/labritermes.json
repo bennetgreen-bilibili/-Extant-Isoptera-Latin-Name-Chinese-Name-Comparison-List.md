@@ -1,0 +1,35 @@
+{
+  "genus_id": "labritermes",
+  "family_id": "termitidae",
+  "subfamily_id": "foraminitermitinae",
+  "status": "verified",
+  "sources": [
+    "S0115"
+  ],
+  "notes": {
+    "zh-CN": "唇白蚁属（东南亚）；兵蚁上唇极大而宽且不对称上翘具宽透明端、上颚强弯不对称、触角 12 节、端距 3:2:2；工蚁臼板具 4–5 条研磨脊。",
+    "en": "Oriental; soldier huge asymmetric upturned labrum with broad hyaline tip, asymmetric curved mandibles, 12 antennal seg., spurs 3:2:2; worker molar with 4–5 ridges.",
+    "es": "Oriental; soldado con labro enorme asimétrico, mandíbulas curvas asimétricas, 12 seg.; obrera con 4–5 crestas molares."
+  },
+  "traits": {
+    "s_labrum_shape": [
+      "huge_wide_asym"
+    ],
+    "s_mandibles": [
+      "asym_serrate_left"
+    ],
+    "s_cerci": [
+      "normal_short"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "a_fontanelle_cone": [
+      "minute_flat"
+    ],
+    "w_molar_ridges": [
+      "ridged_4_5"
+    ]
+  }
+}

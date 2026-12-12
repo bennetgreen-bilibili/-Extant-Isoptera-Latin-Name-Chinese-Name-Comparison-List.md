@@ -1,0 +1,32 @@
+{
+  "genus_id": "adaiphrotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "前胫节仅 2 枚端距；非洲无其他属完全缺第三端距，故本属最易识别。工蚁肠管具白色中肠“球”，即使不剖开腹部也可辨认；工蚁腹部不裂开。具长混合段的另有谐白蚁属（Aderitotermes）与无甲白蚁属（Anenteotermes），但后两者中肠末端不膨大。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "weak_or_unarmed"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  }
+}

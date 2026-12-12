@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Interactive Identification Key — Layered Multi-access Matrix
-description: "Specimen-based interactive identification key for extant Isoptera (termites): hierarchical taxon scope picker, collapsible anatomical character groups, information-gain next-step ranking, mismatch tolerance, soft geographic priors, and species-level morphometric drill-down. Covers all 12 non-Termitidae families (46 genera, 877 species/subspecies)."
+description: "Specimen-based interactive identification key for extant Isoptera (termites): hierarchical taxon scope picker, collapsible anatomical character groups, information-gain next-step ranking, mismatch tolerance, soft geographic priors, and species-level morphometric drill-down. Covers all 12 non-Termitidae families plus 8 Termitidae subfamilies (126 genera, 1,161 species/subspecies)."
 lang: en
 author: 班奈特格林
 date: 2026-12-12

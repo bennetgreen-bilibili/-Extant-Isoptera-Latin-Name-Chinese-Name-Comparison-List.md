@@ -1,0 +1,41 @@
+{
+  "genus_id": "ruptitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0076",
+    "S0027"
+  ],
+  "notes": {
+    "zh-CN": "工蚁腹部前部具一对发达的球形破裂腺（dehiscent glands），可占腹部体积的 1/3，通常呈白色团块状而易于识别；该腺为本属独有的共有衍征，其他白蚁属均无。有翅成虫大于多数新热带 Apicotermitinae，与 Aparatermes 以后唇基中线两端不凹陷区分。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "weak_or_unarmed"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "a_ocellus_eye": [
+      "separated"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

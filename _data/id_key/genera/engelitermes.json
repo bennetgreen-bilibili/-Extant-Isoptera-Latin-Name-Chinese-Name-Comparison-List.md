@@ -1,0 +1,22 @@
+{
+  "genus_id": "engelitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "engelitermitinae",
+  "status": "verified",
+  "sources": [
+    "S0030"
+  ],
+  "notes": {
+    "zh-CN": "恩格尔白蚁亚科唯一属（非洲）；兵蚁消化道无固体食渣（white-gutted）、端距 2:2:2、触角 12 节；工蚁食土型，肠瓣 6 光滑瓣垫各具 1 小刺。",
+    "en": "Sole genus of Engelitermitinae (Africa); white-gutted soldier, spurs 2:2:2, 12 seg.; soil-feeding worker with unique 6 smooth valve cushions bearing 1 spine each.",
+    "es": "Único género de Engelitermitinae (África); soldado sin residuos intestinales, espolones 2:2:2; obrera geófaga."
+  },
+  "traits": {
+    "s_white_gut_spurs": [
+      "white_gut_2_2_2"
+    ],
+    "w_enteric_valve": [
+      "wide_gap_single_spine"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "genus_id": "anoplotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁完全缺。有翅成虫头很宽、通常密被毛，复眼小而突出，囟位于很后或头中部；触角恒为 15 节，第 3 节短得多；翅暗色、被毛并具刺；胫节 2 端距。工蚁似 Eutermes 工蚁，后唇基强隆起，触角恒为 14 节，头多色浅、囟不明显。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
+}

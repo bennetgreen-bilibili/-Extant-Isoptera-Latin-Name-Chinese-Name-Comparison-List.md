@@ -1,0 +1,20 @@
+{
+  "genus_id": "allognathotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0034"
+  ],
+  "notes": {
+    "zh-CN": "与 Hoplognathotermes、Duplidentitermes 近缘。兵蚁上颚的齿较二者不显著，但左颚具 2 枚分离较开的齿，似与 Duplidentitermes 的双尖齿同源；前足基节脊与 Duplidentitermes 很相似，仅因向内侧微弯延伸而略更明显；前足腿节短粗，与 Duplidentiter…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "s_presence": [
+      "present"
+    ]
+  }
+}

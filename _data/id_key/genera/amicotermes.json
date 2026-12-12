@@ -1,0 +1,29 @@
+{
+  "genus_id": "amicotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "复眼比例小，W/E 约 4.5；其他属种均在 4.2 以下，多数低于 4.0。前足基节及余腿强具刚毛，胫端与股基在折叠时具相对的互锁刚毛，为唯一具此特征的属。工蚁肠瓣内垫多刺，瓣膜壁并具细刺缨。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "long"
+    ]
+  }
+}

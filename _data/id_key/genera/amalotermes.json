@@ -1,0 +1,32 @@
+{
+  "genus_id": "amalotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0005"
+  ],
+  "notes": {
+    "zh-CN": "单型属，性状组合奇特，兼有被视为原始与特化的特征，难以并入任何已知属；常规结论亦为多元分析所证实。肠瓣刺与逃白蚁属（Alyscotermes）略似，但本属工蚁头小、褐色，肠瓣刺几呈辐射对称。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "genus_id": "amplucrutermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0054"
+  ],
+  "notes": {
+    "zh-CN": "新热带无兵蚁白蚁（Anoplotermes 群）中，可凭强烈膨大的前胫节与肠瓣结构区别于其他所有已知属：前胫节外形近似 Tetimatermes，但凹陷较浅、近端无腺体构造；肠瓣由约 100 枚鳞片与约 15 根弱硬化端刺组成，同样具鉴别价值。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_fore_tibia": [
+      "strongly_inflated"
+    ]
+  }
+}

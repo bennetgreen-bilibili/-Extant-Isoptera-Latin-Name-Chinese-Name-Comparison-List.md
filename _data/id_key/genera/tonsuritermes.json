@@ -1,0 +1,24 @@
+{
+  "genus_id": "tonsuritermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0070"
+  ],
+  "notes": {
+    "zh-CN": "工蚁与有翅成虫的囟极大，背视占头宽直径的 1/4 至 3/4；前足胫节内面具两列刺状刚毛。"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

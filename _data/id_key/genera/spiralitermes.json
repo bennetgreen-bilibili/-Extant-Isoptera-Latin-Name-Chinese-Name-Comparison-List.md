@@ -1,0 +1,30 @@
+{
+  "genus_id": "spiralitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "apicotermitinae",
+  "status": "verified",
+  "sources": [
+    "S0117"
+  ],
+  "notes": {
+    "zh-CN": "无兵蚁（soldierless）。工蚁后肠第一肛节（P1）极长，在腹部末端盘绕成螺旋，沿体轴完成一整圈后于右侧连入第三肛节（P3）（腹面观）；肠瓣座不分叶、漏斗状；肠瓣无刺，但六枚对称瓣近端中央区各具朝向 P1 的棘——这一「棘朝向 P1」的特征使之区别于同样无刺肠瓣的 Mangolditermes 与 Tucupit…"
+  },
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "s_presence": [
+      "absent"
+    ],
+    "w_mandible_apical": [
+      "short"
+    ],
+    "w_enteric_valve_armature": [
+      "weak_or_unarmed"
+    ],
+    "w_antennal_count": [
+      13,
+      13
+    ]
+  }
+}
