@@ -227,7 +227,6 @@ def load_genus_summary(genus_id: str, fauna_genera: dict) -> dict[str, str]:
 
 def build_all() -> dict[Path, str]:
     taxonomy = load_json(ROOT / "_data" / "taxonomy.json")
-    fauna_keys = load_json(ROOT / "_data" / "fauna_keys.json")
     fauna_genera = load_json(ROOT / "_data" / "fauna_genera.json")
     measure_terms = load_json(ROOT / "_data" / "fauna_measure_terms.json")
     geo_adj = load_json(ID_KEY_DIR / "geo_adjacency.json")
@@ -364,6 +363,7 @@ def build_all() -> dict[Path, str]:
             "subfamily_id": subfamily_id,
             "version": mod_doc.get("version", "1.0"),
             "title": mod_doc.get("title", {}),
+            "groups": mod_doc.get("groups", []),
             "characters": mod_doc.get("characters", []),
             "genera_count": len(genera_rows),
             "encoded_count": encoded_count,
@@ -384,39 +384,39 @@ def build_all() -> dict[Path, str]:
             "file": f"data/id-modules/{mod_id}.json",
         })
 
-    # Flatten dichotomous keys from fauna_keys.json with scope metadata
-    dichotomous_keys = []
-    for path_key, block in sorted(fauna_keys.items()):
-        scope = "isoptera"
-        if path_key.startswith("/family/"):
-            scope = path_key.strip("/").split("/")[-1]
-        for idx, k in enumerate(block.get("keys", [])):
-            dichotomous_keys.append({
-                "id": f"{scope}-{idx}",
-                "scope": scope,
-                "source_page": path_key,
-                "title": k.get("title", ""),
-                "caste": k.get("caste", ""),
-                "couplets": k.get("couplets", []),
-            })
+    # Build hierarchical taxonomy tree (families -> subfamilies) for scope picker
+    mod_by_family = {m["family_id"]: m["id"] for m in modules_meta if m.get("family_id") and not m.get("subfamily_id")}
+    mod_by_subfamily = {m["subfamily_id"]: m["id"] for m in modules_meta if m.get("subfamily_id")}
+    subfams_by_family: dict[str, list[dict]] = {}
+    for sf in taxonomy.get("subfamilies", []):
+        fid = sf.get("family")
+        if not fid:
+            continue
+        subfams_by_family.setdefault(fid, []).append({
+            "id": sf["id"],
+            "latin": sf["latin"],
+            "zh": sf["zh"],
+            "genera_count": sum(1 for g in genera_by_id.values() if g.get("subfamily") == sf["id"]),
+            "module_id": mod_by_subfamily.get(sf["id"]),
+        })
 
-    families_meta = [
+    taxonomy_tree = [
         {
             "id": f["id"],
             "latin": f["latin"],
             "zh": f["zh"],
             "genera_count": sum(1 for g in genera_by_id.values() if g.get("family") == f["id"]),
-            "has_module": any(m["family_id"] == f["id"] for m in modules_meta),
+            "module_id": mod_by_family.get(f["id"]),
+            "subfamilies": subfams_by_family.get(f["id"], []),
         }
         for f in taxonomy.get("families", [])
     ]
 
     core_bundle = {
-        "version": "1.0",
+        "version": "2.0",
         "modules": modules_meta,
-        "families": families_meta,
+        "taxonomy_tree": taxonomy_tree,
         "geo": geo_adj,
-        "dichotomous_keys": dichotomous_keys,
         "measure_terms": measure_terms,
     }
     outputs[OUT_CORE] = (

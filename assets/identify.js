@@ -1,4 +1,4 @@
-/* ===== 标本鉴定检索器 · assets/identify.js ===== */
+/* ===== 标本鉴定检索器 v2 · 层级展开与智能收敛 · assets/identify.js ===== */
 (function () {
   "use strict";
 
@@ -11,42 +11,43 @@
 
   const UI = {
     "zh-CN": {
-      tabMatrix: "多入口矩阵（属 → 种）",
-      tabDkey: "交互式二叉检索表",
-      moduleLabel: "起始类群模块",
-      casteLabel: "标本品级",
-      casteSoldier: "兵蚁（Soldier）",
-      casteAlate: "有翅成虫（Alate）",
-      casteBoth: "兵蚁 + 有翅成虫联合",
-      realmLabel: "采集地 · 动物地理界",
-      realmAny: "不限地理界",
-      provinceLabel: "采集地 · 中国省级（可选）",
-      provinceAny: "不限省份",
-      geoModeLabel: "地理权重策略",
-      geoSoft: "轻加权（默认，不排除新纪录）",
-      geoPure: "纯形态（地理权重 = 0）",
-      geoStrict: "仅限已知分布区",
-      tolLabel: "形态容错上限",
-      tol0: "严格（0 冲突）",
-      tol1: "允许 ≤ 1 处冲突",
-      tol2: "允许 ≤ 2 处冲突",
-      btnReset: "重置条件",
-      btnShare: "复制鉴定链接",
-      copied: "已复制链接",
-      charsTitle: "诊断性状",
-      sortLayer: "分层（L1→L2）",
-      sortGain: "区分度优先",
-      layer1: "L1 · 科内大类初筛",
-      layer2: "L2 · 属级精细诊断",
-      highPower: "高区分",
+      scopeLabel: "范围",
+      scopeTitle: "选择起始分类单元（按科 → 亚科展开）",
+      scopePending: "待录入",
+      casteSoldier: "兵蚁",
+      casteAlate: "有翅成虫",
+      casteBoth: "联合",
+      geoLabel: "采集地",
+      geoAny: "不限",
+      geoTitle: "采集地与权重策略",
+      geoRealm: "动物地理界",
+      geoRealmAny: "不限地理界",
+      geoProv: "中国省级（可选）",
+      geoProvAny: "不限省份",
+      geoPolicy: "地理权重策略",
+      geoSoft: "轻加权（默认 · 绝不排除新纪录）",
+      geoPure: "纯形态排序（地理权重 = 0）",
+      geoStrict: "仅显示已知分布区类群",
+      tolLabel: "容错",
+      tol0: "0 冲突",
+      tol1: "≤ 1 冲突",
+      tol2: "≤ 2 冲突",
+      btnReset: "重置",
+      btnShare: "分享链接",
+      copied: "已复制",
+      recTitle: "推荐下一步（区分度最高）",
+      recDone: "剩余候选已高度收敛，可展开右侧鉴别要点或进入种级核验。",
+      groupsTitle: "按解剖部位展开",
+      groupSelected: "已选",
+      groupActive: "项可区分",
+      mutedDrawer: "已收敛 / 当前无区分力",
+      inputPlaceholder: "实测值",
       clear: "清除",
-      inputPlaceholder: "输入实测值",
-      matchedGenera: "候选属",
+      candidates: "候选属",
       strictMatch: "严格吻合",
       btnCompare: "并排对比",
-      compareHint: "勾选 2–6 个属可并排对比差异",
-      compareDiffOnly: "仅显示差异性状",
-      compareAll: "显示全部性状",
+      compareDiffOnly: "仅看差异项",
+      compareAll: "查看全部性状",
       close: "关闭",
       geoIn: "本区已记录",
       geoNear: "邻近区 / 具扩散纪录",
@@ -55,120 +56,110 @@
       diagMatch: "吻合",
       diagUnknown: "未收录",
       diagConflict: "冲突",
-      btnSpecies: "种级核验（L3）",
+      speciesUnit: "种",
+      btnSpecies: "种级",
       btnGenusPage: "属页",
-      speciesCount: "种",
-      speciesSearch: "按学名 / 中文名 / 分布 / 形态词过滤",
-      speciesLoading: "正在加载该属物种与量度数据…",
-      speciesShowing: "显示物种",
-      speciesMeasTol: "量度容差 ±5%（区间命中）",
-      dkeySelect: "选择检索表",
-      dkeyReset: "从第 1 对重来",
-      dkeyCouplet: "第 {n} 对",
-      dkeyTrail: "已选路径",
-      dkeyJumpBack: "退回此处",
-      dkeyReached: "抵达分类单元",
-      dkeyToMatrix: "在多入口矩阵中核验",
-      dkeyKaloNote: "注：木白蚁科世界分属二叉表依据较早体系（未含 Longicaputermes、Roisinitermes 等新立属）；完整 23 属请配合多入口矩阵使用。",
+      backToGenera: "返回属级候选",
+      speciesSearch: "按学名 / 中文名 / 分布 / 形态关键词过滤…",
+      speciesLoading: "正在加载物种与实测量度…",
+      speciesMeasMore: "展开更多量度",
+      speciesMeasLess: "收起次要量度",
+      speciesMeasHint: "输入实测值自动按 ±5% 变异容差匹配（未录入该量度的物种保留）",
       loadErr: "数据加载失败，请刷新重试。"
     },
     en: {
-      tabMatrix: "Multi-access Matrix (Genus → Species)",
-      tabDkey: "Interactive Dichotomous Keys",
-      moduleLabel: "Starting Taxon Module",
-      casteLabel: "Specimen Caste",
+      scopeLabel: "Scope",
+      scopeTitle: "Select starting taxon (Family → Subfamily)",
+      scopePending: "Pending",
       casteSoldier: "Soldier",
-      casteAlate: "Alate (Imago)",
-      casteBoth: "Soldier + Alate combined",
-      realmLabel: "Locality · Zoogeographic Realm",
-      realmAny: "Any realm",
-      provinceLabel: "Locality · China Province (opt.)",
-      provinceAny: "Any province",
-      geoModeLabel: "Geographic Weighting",
-      geoSoft: "Soft prior (default, keeps new records)",
+      casteAlate: "Alate",
+      casteBoth: "Both",
+      geoLabel: "Locality",
+      geoAny: "Any",
+      geoTitle: "Locality & Geographic Weighting",
+      geoRealm: "Zoogeographic realm",
+      geoRealmAny: "Any realm",
+      geoProv: "China province (optional)",
+      geoProvAny: "Any province",
+      geoPolicy: "Weighting strategy",
+      geoSoft: "Soft prior (default · keeps new records)",
       geoPure: "Morphology only (geo weight = 0)",
       geoStrict: "Known range only",
-      tolLabel: "Mismatch Tolerance",
-      tol0: "Strict (0 conflicts)",
-      tol1: "Allow ≤ 1 conflict",
-      tol2: "Allow ≤ 2 conflicts",
+      tolLabel: "Tolerance",
+      tol0: "0 conflicts",
+      tol1: "≤ 1 conflict",
+      tol2: "≤ 2 conflicts",
       btnReset: "Reset",
-      btnShare: "Copy link",
+      btnShare: "Share link",
       copied: "Copied",
-      charsTitle: "Diagnostic Characters",
-      sortLayer: "By Layer (L1→L2)",
-      sortGain: "Best Split First",
-      layer1: "L1 · Macro-grouping",
-      layer2: "L2 · Fine Generic Separation",
-      highPower: "Top split",
+      recTitle: "Recommended next step",
+      recDone: "Candidates converged; inspect diagnoses or drill down to species.",
+      groupsTitle: "Browse by anatomy",
+      groupSelected: "sel",
+      groupActive: "active",
+      mutedDrawer: "Converged / non-discriminating",
+      inputPlaceholder: "Value",
       clear: "Clear",
-      inputPlaceholder: "Measured value",
-      matchedGenera: "Candidate genera",
-      strictMatch: "Exact match",
-      btnCompare: "Side-by-side Diff",
-      compareHint: "Select 2–6 genera to compare differences",
+      candidates: "Candidate genera",
+      strictMatch: "Exact",
+      btnCompare: "Compare",
       compareDiffOnly: "Differences only",
       compareAll: "All characters",
       close: "Close",
       geoIn: "Recorded in area",
       geoNear: "Adjacent / tramp dispersal",
-      geoOut: "Outside known range · check new record",
+      geoOut: "Outside known range · possible new record",
       statusUnencoded: "Unencoded",
-      diagMatch: "Match",
-      diagUnknown: "Unrecorded",
-      diagConflict: "Conflict",
-      btnSpecies: "Species (L3)",
+      diagMatch: "match",
+      diagUnknown: "unrecorded",
+      diagConflict: "conflict",
+      speciesUnit: "spp.",
+      btnSpecies: "Species",
       btnGenusPage: "Genus page",
-      speciesCount: "spp.",
-      speciesSearch: "Filter by name, distribution, or morphology",
+      backToGenera: "Back to genera",
+      speciesSearch: "Filter by name, distribution, or morphology…",
       speciesLoading: "Loading species & morphometrics…",
-      speciesShowing: "Showing species",
-      speciesMeasTol: "Morphometric tolerance ±5%",
-      dkeySelect: "Select dichotomous key",
-      dkeyReset: "Restart from couplet 1",
-      dkeyCouplet: "Couplet {n}",
-      dkeyTrail: "Decision path",
-      dkeyJumpBack: "Back here",
-      dkeyReached: "Reached taxon",
-      dkeyToMatrix: "Verify in matrix",
-      dkeyKaloNote: "Note: The world Kalotermitidae dichotomous key follows an older treatment (excluding newer genera such as Longicaputermes and Roisinitermes); use the matrix for all 23 extant genera.",
+      speciesMeasMore: "More measurements",
+      speciesMeasLess: "Fewer measurements",
+      speciesMeasHint: "Measured values match with ±5% tolerance (unmeasured species retained)",
       loadErr: "Failed to load identification data."
     },
     es: {
-      tabMatrix: "Matriz multiacceso (Género → Especie)",
-      tabDkey: "Claves dicotómicas interactivas",
-      moduleLabel: "Módulo taxonómico inicial",
-      casteLabel: "Casta del espécimen",
+      scopeLabel: "Ámbito",
+      scopeTitle: "Seleccionar taxón inicial (Familia → Subfamilia)",
+      scopePending: "Pendiente",
       casteSoldier: "Soldado",
-      casteAlate: "Alado (Imago)",
-      casteBoth: "Soldado + Alado",
-      realmLabel: "Localidad · Región zoogeográfica",
-      realmAny: "Cualquier región",
-      provinceLabel: "Localidad · Provincia de China (opc.)",
-      provinceAny: "Cualquier provincia",
-      geoModeLabel: "Ponderación geográfica",
+      casteAlate: "Alado",
+      casteBoth: "Ambos",
+      geoLabel: "Localidad",
+      geoAny: "Cualquiera",
+      geoTitle: "Localidad y ponderación geográfica",
+      geoRealm: "Región zoogeográfica",
+      geoRealmAny: "Cualquier región",
+      geoProv: "Provincia de China (opcional)",
+      geoProvAny: "Cualquier provincia",
+      geoPolicy: "Estrategia geográfica",
       geoSoft: "Prior suave (no excluye nuevos registros)",
       geoPure: "Solo morfología (peso = 0)",
       geoStrict: "Solo distribución conocida",
-      tolLabel: "Tolerancia a discrepancias",
-      tol0: "Estricto (0 conflictos)",
-      tol1: "Permitir ≤ 1 conflicto",
-      tol2: "Permitir ≤ 2 conflictos",
+      tolLabel: "Tolerancia",
+      tol0: "0 conflictos",
+      tol1: "≤ 1 conflicto",
+      tol2: "≤ 2 conflictos",
       btnReset: "Reiniciar",
-      btnShare: "Copiar enlace",
+      btnShare: "Compartir",
       copied: "Copiado",
-      charsTitle: "Caracteres diagnósticos",
-      sortLayer: "Por nivel (L1→L2)",
-      sortGain: "Mayor separación",
-      layer1: "L1 · Agrupación inicial",
-      layer2: "L2 · Separación fina de géneros",
-      highPower: "Clave",
+      recTitle: "Siguiente paso recomendado",
+      recDone: "Candidatos convergidos; revise diagnósticos o baje a especies.",
+      groupsTitle: "Explorar por anatomía",
+      groupSelected: "sel.",
+      groupActive: "activos",
+      mutedDrawer: "Convergidos / sin poder discriminante",
+      inputPlaceholder: "Valor",
       clear: "Limpiar",
-      inputPlaceholder: "Valor medido",
-      matchedGenera: "Géneros candidatos",
-      strictMatch: "Coincidencia exacta",
+      candidates: "Géneros candidatos",
+      strictMatch: "Exactos",
       btnCompare: "Comparar",
-      compareHint: "Seleccione 2–6 géneros para comparar",
       compareDiffOnly: "Solo diferencias",
       compareAll: "Todos los caracteres",
       close: "Cerrar",
@@ -176,24 +167,18 @@
       geoNear: "Adyacente / dispersión antrópica",
       geoOut: "Fuera del rango conocido · posible nuevo registro",
       statusUnencoded: "Sin codificar",
-      diagMatch: "Coincide",
-      diagUnknown: "Sin datos",
-      diagConflict: "Conflicto",
-      btnSpecies: "Especies (L3)",
-      btnGenusPage: "Página del género",
-      speciesCount: "spp.",
-      speciesSearch: "Filtrar por nombre, distribución o morfología",
+      diagMatch: "coinciden",
+      diagUnknown: "sin datos",
+      diagConflict: "conflicto",
+      speciesUnit: "spp.",
+      btnSpecies: "Especies",
+      btnGenusPage: "Género",
+      backToGenera: "Volver a géneros",
+      speciesSearch: "Filtrar por nombre, distribución o morfología…",
       speciesLoading: "Cargando especies y morfometría…",
-      speciesShowing: "Especies mostradas",
-      speciesMeasTol: "Tolerancia morfométrica ±5%",
-      dkeySelect: "Seleccionar clave dicotómica",
-      dkeyReset: "Reiniciar desde dilema 1",
-      dkeyCouplet: "Dilema {n}",
-      dkeyTrail: "Ruta seguida",
-      dkeyJumpBack: "Volver aquí",
-      dkeyReached: "Taxón alcanzado",
-      dkeyToMatrix: "Verificar en matriz",
-      dkeyKaloNote: "Nota: La clave dicotómica mundial de Kalotermitidae sigue un tratamiento previo (sin géneros recientes como Longicaputermes o Roisinitermes); use la matriz para los 23 géneros actuales.",
+      speciesMeasMore: "Más medidas",
+      speciesMeasLess: "Menos medidas",
+      speciesMeasHint: "Los valores medidos usan tolerancia ±5% (especies sin datos se conservan)",
       loadErr: "No se pudieron cargar los datos."
     }
   };
@@ -214,72 +199,64 @@
   }
 
   const state = {
-    tab: "matrix", // matrix | dkey
     moduleId: "kalotermitidae",
     caste: "soldier", // soldier | alate | both
     realm: "",
     province: "",
     geoMode: "soft", // soft | pure | strict
     tolerance: 0,
-    charSort: "layer", // layer | gain
     selected: {}, // { charId: stateId | number }
+    openPopover: null, // null | 'scope' | 'geo' | 'tol'
+    expandedFamilies: { termitidae: true },
+    openGroups: {}, // { groupId: true }
+    mutedOpen: false,
+    expandedGenera: {}, // { genusId: true } when list is compact (>8)
     compareIds: [],
     compareOpen: false,
     compareDiffOnly: true,
     speciesGenusId: null,
     speciesQuery: "",
-    speciesMeas: {}, // { measureKey: number }
-    dkeyId: null,
-    dkeyCouplet: 1,
-    dkeyTrail: [],
-    dkeyLeaf: null
+    speciesMeas: {},
+    speciesMeasExpanded: false
   };
 
   let CORE = null;
-  let MODULES_CACHE = {};
-  let SPECIES_CACHE = {};
+  const MODULES_CACHE = {};
+  const SPECIES_CACHE = {};
 
   function parseHash() {
     const h = (location.hash || "").replace(/^#/, "");
     if (!h) return;
     const p = new URLSearchParams(h);
-    if (p.get("tab") === "dkey" || p.get("tab") === "matrix") state.tab = p.get("tab");
     if (p.get("mod")) state.moduleId = p.get("mod");
     if (["soldier", "alate", "both"].includes(p.get("caste"))) state.caste = p.get("caste");
     if (p.get("realm")) state.realm = p.get("realm");
     if (p.get("prov")) state.province = p.get("prov");
     if (["soft", "pure", "strict"].includes(p.get("geo"))) state.geoMode = p.get("geo");
     if (p.get("tol") !== null && ["0", "1", "2"].includes(p.get("tol"))) state.tolerance = Number(p.get("tol"));
-    if (p.get("dkey")) state.dkeyId = p.get("dkey");
+    if (p.get("sp")) state.speciesGenusId = p.get("sp");
     const sel = p.get("sel");
     if (sel) {
-      try {
-        state.selected = JSON.parse(sel);
-      } catch (_) {}
+      try { state.selected = JSON.parse(sel); } catch (_) {}
     }
   }
 
   function writeHash() {
     const p = new URLSearchParams();
-    p.set("tab", state.tab);
     p.set("mod", state.moduleId);
     p.set("caste", state.caste);
     if (state.realm) p.set("realm", state.realm);
     if (state.province) p.set("prov", state.province);
     if (state.geoMode !== "soft") p.set("geo", state.geoMode);
     if (state.tolerance !== 0) p.set("tol", String(state.tolerance));
-    if (state.dkeyId && state.tab === "dkey") p.set("dkey", state.dkeyId);
+    if (state.speciesGenusId) p.set("sp", state.speciesGenusId);
     if (Object.keys(state.selected).length) p.set("sel", JSON.stringify(state.selected));
     const next = "#" + p.toString();
-    if (location.hash !== next) {
-      history.replaceState(null, "", next);
-    }
+    if (location.hash !== next) history.replaceState(null, "", next);
   }
 
   function evalGeo(genus) {
-    if (!state.realm && !state.province) {
-      return { status: "none", score: 0 };
-    }
+    if (!state.realm && !state.province) return { status: "none", score: 0 };
     const realms = genus.realms || [];
     const provs = genus.provinces || [];
     const geo = CORE.geo || {};
@@ -293,12 +270,10 @@
       const pInfo = provMap[state.province];
       const adjProvs = (pInfo && pInfo.adjacent) || [];
       if (adjProvs.some(ap => provs.includes(ap))) return { status: "near", score: 0.08 };
-      const pRealm = pInfo && pInfo.realm;
-      if (pRealm && realms.includes(pRealm)) return { status: "near", score: 0.06 };
+      if (pInfo && pInfo.realm && realms.includes(pInfo.realm)) return { status: "near", score: 0.06 };
       if (genus.tramp) return { status: "near", score: 0.04 };
       return { status: "out", score: 0 };
     }
-
     if (state.realm) {
       if (realms.includes(state.realm)) return { status: "in", score: 0.15 };
       const rInfo = realmMap[state.realm];
@@ -332,7 +307,7 @@
       return val !== "" && val !== null && val !== undefined;
     });
 
-    const evaluated = [];
+    const out = [];
     for (const g of mod.genera) {
       const geo = evalGeo(g);
       if (state.geoMode === "strict" && geo.status === "out") continue;
@@ -340,7 +315,6 @@
       let matched = 0;
       let unknowns = 0;
       const conflicts = [];
-
       for (const [cid, val] of activeSel) {
         const c = charById[cid];
         const res = testTrait(c, (g.traits || {})[cid], val);
@@ -348,37 +322,32 @@
         else if (res === "unknown") unknowns++;
         else conflicts.push({ charDef: c, selected: val, recorded: (g.traits || {})[cid] });
       }
-
       if (conflicts.length > state.tolerance) continue;
 
-      const geoScore = state.geoMode === "soft" ? geo.score : 0;
-      evaluated.push({
+      out.push({
         genus: g,
         matched,
         unknowns,
         conflicts,
         geo,
-        geoScore
+        geoScore: state.geoMode === "soft" ? geo.score : 0
       });
     }
 
-    evaluated.sort((a, b) => {
+    out.sort((a, b) => {
       if (a.conflicts.length !== b.conflicts.length) return a.conflicts.length - b.conflicts.length;
       if (b.matched !== a.matched) return b.matched - a.matched;
       if (b.geoScore !== a.geoScore) return b.geoScore - a.geoScore;
       if (a.unknowns !== b.unknowns) return a.unknowns - b.unknowns;
       return a.genus.latin.localeCompare(b.genus.latin);
     });
-    return evaluated;
+    return out;
   }
 
-  // 计算对当前严格吻合候选集的信息增益（香农熵）
   function computeGain(charDef, strictGenera) {
     if (strictGenera.length <= 1) return 0;
     if (charDef.type === "numeric") {
-      const vals = strictGenera
-        .map(x => (x.genus.traits || {})[charDef.id])
-        .filter(Boolean);
+      const vals = strictGenera.map(x => (x.genus.traits || {})[charDef.id]).filter(Boolean);
       if (vals.length < 2) return 0;
       const uniq = new Set(vals.map(v => v.join("-")));
       return uniq.size > 1 ? Math.log2(uniq.size) * (vals.length / strictGenera.length) : 0;
@@ -389,15 +358,13 @@
       const arr = (item.genus.traits || {})[charDef.id];
       if (!arr || !arr.length) continue;
       known++;
-      for (const st of arr) {
-        counts[st] = (counts[st] || 0) + 1;
-      }
+      for (const st of arr) counts[st] = (counts[st] || 0) + 1;
     }
     if (known < 2) return 0;
     const vals = Object.values(counts);
     if (vals.length <= 1) return 0;
-    // 若所有已知属都有同一个状态，则无区分度
-    if (vals.some(v => v === known) && vals.length === 1) return 0;
+    // 若存在某个状态覆盖所有已知属且没有其他切分价值
+    if (vals.every(v => v === known)) return 0;
     const total = vals.reduce((s, v) => s + v, 0);
     let entropy = 0;
     for (const v of vals) {
@@ -418,268 +385,313 @@
     return (Array.isArray(val) ? val : [val]).map(id => map[id] || id).join(" / ");
   }
 
-  function renderTopbar(mod) {
-    const realms = (CORE.geo && CORE.geo.realms) || [];
-    const provs = (CORE.geo && CORE.geo.china_provinces) || [];
-    const modOpts = CORE.modules.map(m =>
-      `<option value="${esc(m.id)}"${m.id === state.moduleId ? " selected" : ""}>${esc(tr(m.title))} (${m.encoded_count}/${m.genera_count})</option>`
-    ).join("");
-
-    return `
-      <section class="id-topbar">
-        <div class="id-mode-row">
-          <div class="id-tabs" role="tablist">
-            <button type="button" class="id-tab${state.tab === "matrix" ? " is-active" : ""}" data-tab="matrix">${esc(T.tabMatrix)}</button>
-            <button type="button" class="id-tab${state.tab === "dkey" ? " is-active" : ""}" data-tab="dkey">${esc(T.tabDkey)}</button>
-          </div>
-          <div class="id-actions">
-            <button type="button" class="id-btn" id="id-btn-reset">${esc(T.btnReset)}</button>
-            <button type="button" class="id-btn" id="id-btn-share">${esc(T.btnShare)}</button>
-          </div>
-        </div>
-        ${state.tab === "matrix" ? `
-        <div class="id-controls-grid">
-          <div class="id-field">
-            <label for="id-sel-module">${esc(T.moduleLabel)}</label>
-            <select id="id-sel-module">${modOpts}</select>
-          </div>
-          <div class="id-field">
-            <label for="id-sel-caste">${esc(T.casteLabel)}</label>
-            <select id="id-sel-caste">
-              <option value="soldier"${state.caste === "soldier" ? " selected" : ""}>${esc(T.casteSoldier)}</option>
-              <option value="alate"${state.caste === "alate" ? " selected" : ""}>${esc(T.casteAlate)}</option>
-              <option value="both"${state.caste === "both" ? " selected" : ""}>${esc(T.casteBoth)}</option>
-            </select>
-          </div>
-          <div class="id-field">
-            <label for="id-sel-realm">${esc(T.realmLabel)}</label>
-            <select id="id-sel-realm">
-              <option value="">${esc(T.realmAny)}</option>
-              ${realms.map(r => `<option value="${esc(r.id)}"${state.realm === r.id ? " selected" : ""}>${esc(tr(r))}</option>`).join("")}
-            </select>
-          </div>
-          <div class="id-field">
-            <label for="id-sel-prov">${esc(T.provinceLabel)}</label>
-            <select id="id-sel-prov">
-              <option value="">${esc(T.provinceAny)}</option>
-              ${provs.map(p => `<option value="${esc(p.id)}"${state.province === p.id ? " selected" : ""}>${esc(tr(p))}</option>`).join("")}
-            </select>
-          </div>
-          <div class="id-field">
-            <label for="id-sel-geomode">${esc(T.geoModeLabel)}</label>
-            <select id="id-sel-geomode">
-              <option value="soft"${state.geoMode === "soft" ? " selected" : ""}>${esc(T.geoSoft)}</option>
-              <option value="pure"${state.geoMode === "pure" ? " selected" : ""}>${esc(T.geoPure)}</option>
-              <option value="strict"${state.geoMode === "strict" ? " selected" : ""}>${esc(T.geoStrict)}</option>
-            </select>
-          </div>
-          <div class="id-field">
-            <label for="id-sel-tol">${esc(T.tolLabel)}</label>
-            <select id="id-sel-tol">
-              <option value="0"${state.tolerance === 0 ? " selected" : ""}>${esc(T.tol0)}</option>
-              <option value="1"${state.tolerance === 1 ? " selected" : ""}>${esc(T.tol1)}</option>
-              <option value="2"${state.tolerance === 2 ? " selected" : ""}>${esc(T.tol2)}</option>
-            </select>
-          </div>
-        </div>` : ""}
-      </section>
-    `;
+  function geoSummaryText() {
+    const geo = CORE.geo || {};
+    if (state.province) {
+      const pr = (geo.china_provinces || []).find(x => x.id === state.province);
+      return pr ? tr(pr) : state.province;
+    }
+    if (state.realm) {
+      const r = (geo.realms || []).find(x => x.id === state.realm);
+      return r ? tr(r).split("（")[0] : state.realm;
+    }
+    return T.geoAny;
   }
 
-  function renderCharCard(c, strictGenera, gain) {
-    const curVal = state.selected[c.id];
-    const isSel = curVal !== undefined && curVal !== "";
-    const lowPower = !isSel && strictGenera.length > 1 && gain < 0.05;
-
-    let bodyHtml = "";
-    if (c.type === "numeric") {
-      bodyHtml = `
-        <div class="id-num-row">
-          <input type="number" data-num-char="${esc(c.id)}" min="${c.min ?? ""}" max="${c.max ?? ""}" step="${c.step ?? "any"}" value="${isSel ? esc(curVal) : ""}" placeholder="${esc(T.inputPlaceholder)}">
-          <span class="id-badge">${esc(tr(c.unit))}</span>
-          ${isSel ? `<button type="button" class="id-clear-mini" data-clear-char="${esc(c.id)}">${esc(T.clear)}</button>` : ""}
-        </div>`;
-    } else {
-      bodyHtml = `<div class="id-states">` + (c.states || []).map(st => {
-        const active = curVal === st.id;
-        // 计算在当前严格吻合集中，若选该状态将保留多少属（含未收录）
-        let cnt = 0;
-        for (const item of strictGenera) {
-          const r = testTrait(c, (item.genus.traits || {})[c.id], st.id);
-          if (r === "match") cnt++;
-        }
-        return `
-          <button type="button" class="id-state-btn${active ? " is-active" : ""}" data-char="${esc(c.id)}" data-state="${esc(st.id)}">
-            <span>${esc(tr(st))}</span>
-            <span class="id-state-count">${cnt}</span>
-          </button>`;
-      }).join("") + `</div>`;
-    }
-
+  function renderScopePopover() {
+    const tree = CORE.taxonomy_tree || [];
     return `
-      <div class="id-char-card${isSel ? " is-selected" : ""}${lowPower ? " is-low-power" : ""}">
-        <div class="id-char-head">
-          <span class="id-char-name">${esc(tr(c.label))}</span>
-          <span class="id-char-meta">
-            ${gain >= 0.7 && !isSel ? `<span class="id-badge id-badge-accent">${esc(T.highPower)}</span>` : ""}
-            <span class="id-badge">${esc(c.layer || "L2")}</span>
-          </span>
-        </div>
-        ${c.help ? `<p class="id-char-help">${esc(tr(c.help))}</p>` : ""}
-        ${bodyHtml}
+      <div class="id-popover" data-popover="scope">
+        <div class="id-popover-title">${esc(T.scopeTitle)}</div>
+        <ul class="id-tree-list">
+          ${tree.map(fam => {
+            const hasSub = fam.subfamilies && fam.subfamilies.length > 0;
+            const exp = !!state.expandedFamilies[fam.id];
+            const isAct = fam.module_id && fam.module_id === state.moduleId;
+            const clickable = !!fam.module_id;
+            const label = LANG === "zh-CN" ? `${fam.zh} <i>${fam.latin}</i>` : `<i>${fam.latin}</i>`;
+            return `
+              <li>
+                <div class="id-tree-row${clickable ? " is-clickable" : " is-disabled"}${isAct ? " is-active" : ""}" ${clickable ? `data-pick-module="${esc(fam.module_id)}"` : ""}>
+                  <span>
+                    ${hasSub ? `<button type="button" class="id-tree-toggle" data-toggle-fam="${esc(fam.id)}">${exp ? "▾" : "▸"}</button>` : `<span style="display:inline-block;width:1rem;"></span>`}
+                    ${label}
+                  </span>
+                  <span class="id-tree-meta">${fam.genera_count} ${clickable ? "" : `· ${esc(T.scopePending)}`}</span>
+                </div>
+                ${hasSub && exp ? `
+                  <ul class="id-tree-sub">
+                    ${fam.subfamilies.map(sf => {
+                      const sfClick = !!sf.module_id;
+                      const sfAct = sf.module_id && sf.module_id === state.moduleId;
+                      const sfLbl = LANG === "zh-CN" ? `${sf.zh} <i>${sf.latin}</i>` : `<i>${sf.latin}</i>`;
+                      return `
+                        <li class="id-tree-row${sfClick ? " is-clickable" : " is-disabled"}${sfAct ? " is-active" : ""}" ${sfClick ? `data-pick-module="${esc(sf.module_id)}"` : ""}>
+                          <span>${sfLbl}</span>
+                          <span class="id-tree-meta">${sf.genera_count} ${sfClick ? "" : `· ${esc(T.scopePending)}`}</span>
+                        </li>`;
+                    }).join("")}
+                  </ul>` : ""}
+              </li>`;
+          }).join("")}
+        </ul>
       </div>`;
   }
 
-  function renderMatrixView(mod) {
-    const evaluated = evaluateGenera(mod);
-    const strictGenera = evaluated.filter(e => e.conflicts.length === 0);
+  function renderGeoPopover() {
+    const realms = (CORE.geo && CORE.geo.realms) || [];
+    const provs = (CORE.geo && CORE.geo.china_provinces) || [];
+    return `
+      <div class="id-popover" data-popover="geo">
+        <div class="id-popover-title">${esc(T.geoTitle)}</div>
+        <div class="id-geo-section">
+          <div class="id-popover-title" style="margin-bottom:0.25rem;">${esc(T.geoRealm)}</div>
+          <select id="id-pop-realm">
+            <option value="">${esc(T.geoRealmAny)}</option>
+            ${realms.map(r => `<option value="${esc(r.id)}"${state.realm === r.id ? " selected" : ""}>${esc(tr(r))}</option>`).join("")}
+          </select>
+        </div>
+        <div class="id-geo-section">
+          <div class="id-popover-title" style="margin-bottom:0.25rem;">${esc(T.geoProv)}</div>
+          <select id="id-pop-prov">
+            <option value="">${esc(T.geoProvAny)}</option>
+            ${provs.map(p => `<option value="${esc(p.id)}"${state.province === p.id ? " selected" : ""}>${esc(tr(p))}</option>`).join("")}
+          </select>
+        </div>
+        <div class="id-geo-section">
+          <div class="id-popover-title" style="margin-bottom:0.25rem;">${esc(T.geoPolicy)}</div>
+          <div class="id-radio-stack">
+            <label class="id-radio-item"><input type="radio" name="id-geomode" value="soft"${state.geoMode === "soft" ? " checked" : ""}><span>${esc(T.geoSoft)}</span></label>
+            <label class="id-radio-item"><input type="radio" name="id-geomode" value="pure"${state.geoMode === "pure" ? " checked" : ""}><span>${esc(T.geoPure)}</span></label>
+            <label class="id-radio-item"><input type="radio" name="id-geomode" value="strict"${state.geoMode === "strict" ? " checked" : ""}><span>${esc(T.geoStrict)}</span></label>
+          </div>
+        </div>
+      </div>`;
+  }
 
+  function renderTolPopover() {
+    return `
+      <div class="id-popover" data-popover="tol" style="min-width:200px;">
+        <div class="id-popover-title">${esc(T.tolLabel)}</div>
+        <div class="id-radio-stack">
+          <label class="id-radio-item"><input type="radio" name="id-tol" value="0"${state.tolerance === 0 ? " checked" : ""}><span>${esc(T.tol0)}</span></label>
+          <label class="id-radio-item"><input type="radio" name="id-tol" value="1"${state.tolerance === 1 ? " checked" : ""}><span>${esc(T.tol1)}</span></label>
+          <label class="id-radio-item"><input type="radio" name="id-tol" value="2"${state.tolerance === 2 ? " checked" : ""}><span>${esc(T.tol2)}</span></label>
+        </div>
+      </div>`;
+  }
+
+  function renderTopBar(mod) {
+    const tolText = state.tolerance === 0 ? T.tol0 : state.tolerance === 1 ? T.tol1 : T.tol2;
+    const modShort = tr(mod.title).split("—")[0].split("分属")[0].trim();
+    return `
+      <header class="id-bar">
+        <div class="id-bar-left">
+          <div class="id-pop-wrap">
+            <button type="button" class="id-trigger${state.openPopover === "scope" ? " is-open" : ""}" data-open-pop="scope">
+              <span class="id-trigger-label">${esc(T.scopeLabel)}</span>
+              <span class="id-trigger-val">${esc(modShort)} (${mod.genera_count})</span>
+              <span class="id-caret">▾</span>
+            </button>
+            ${state.openPopover === "scope" ? renderScopePopover() : ""}
+          </div>
+
+          <div class="id-seg" role="group" aria-label="Caste">
+            <button type="button" class="id-seg-btn${state.caste === "soldier" ? " is-active" : ""}" data-caste="soldier">${esc(T.casteSoldier)}</button>
+            <button type="button" class="id-seg-btn${state.caste === "alate" ? " is-active" : ""}" data-caste="alate">${esc(T.casteAlate)}</button>
+            <button type="button" class="id-seg-btn${state.caste === "both" ? " is-active" : ""}" data-caste="both">${esc(T.casteBoth)}</button>
+          </div>
+
+          <div class="id-pop-wrap">
+            <button type="button" class="id-trigger${state.openPopover === "geo" ? " is-open" : ""}" data-open-pop="geo">
+              <span class="id-trigger-label">${esc(T.geoLabel)}</span>
+              <span class="id-trigger-val">${esc(geoSummaryText())}</span>
+              <span class="id-caret">▾</span>
+            </button>
+            ${state.openPopover === "geo" ? renderGeoPopover() : ""}
+          </div>
+
+          <div class="id-pop-wrap">
+            <button type="button" class="id-trigger${state.openPopover === "tol" ? " is-open" : ""}" data-open-pop="tol">
+              <span class="id-trigger-label">${esc(T.tolLabel)}</span>
+              <span class="id-trigger-val">${esc(tolText)}</span>
+              <span class="id-caret">▾</span>
+            </button>
+            ${state.openPopover === "tol" ? renderTolPopover() : ""}
+          </div>
+        </div>
+
+        <div class="id-bar-right">
+          <button type="button" class="id-ghost-btn" id="id-btn-reset">${esc(T.btnReset)}</button>
+          <button type="button" class="id-outline-btn" id="id-btn-share">${esc(T.btnShare)}</button>
+        </div>
+      </header>`;
+  }
+
+  function renderActiveChips(mod) {
+    const charById = {};
+    mod.characters.forEach(c => { charById[c.id] = c; });
+    const entries = Object.entries(state.selected).filter(([cid, val]) => {
+      const c = charById[cid];
+      return c && val !== "" && val !== undefined && (state.caste === "both" || c.caste === state.caste);
+    });
+    if (!entries.length) return "";
+    return `
+      <div class="id-active-bar">
+        ${entries.map(([cid, val]) => {
+          const c = charById[cid];
+          const vText = c.type === "numeric" ? `${val} ${tr(c.unit)}` : formatTraitValue(c, [val]);
+          return `<span class="id-chip">${esc(tr(c.label))}：<strong>${esc(vText)}</strong><button type="button" data-clear-char="${esc(cid)}" aria-label="${esc(T.clear)}">×</button></span>`;
+        }).join("")}
+      </div>`;
+  }
+
+  function renderTraitControl(c, strictGenera) {
+    const curVal = state.selected[c.id];
+    const isSel = curVal !== undefined && curVal !== "";
+    let ctrl = "";
+    if (c.type === "numeric") {
+      ctrl = `
+        <div class="id-num-wrap">
+          <input type="number" data-num-char="${esc(c.id)}" min="${c.min ?? ""}" max="${c.max ?? ""}" step="${c.step ?? "any"}" value="${isSel ? esc(curVal) : ""}" placeholder="${esc(T.inputPlaceholder)}">
+          <span class="id-unit">${esc(tr(c.unit))}</span>
+          ${isSel ? `<button type="button" class="id-ghost-btn" data-clear-char="${esc(c.id)}">${esc(T.clear)}</button>` : ""}
+        </div>`;
+    } else {
+      ctrl = `<div class="id-opts">` + (c.states || []).map(st => {
+        const active = curVal === st.id;
+        let cnt = 0;
+        for (const item of strictGenera) {
+          if (testTrait(c, (item.genus.traits || {})[c.id], st.id) === "match") cnt++;
+        }
+        return `
+          <button type="button" class="id-opt${active ? " is-active" : ""}${cnt === 0 ? " is-zero" : ""}" data-char="${esc(c.id)}" data-state="${esc(st.id)}">
+            <span>${esc(tr(st))}</span>
+            <span class="id-opt-cnt">${cnt}</span>
+          </button>`;
+      }).join("") + `</div>`;
+    }
+    return `
+      <div class="id-trait">
+        <div class="id-trait-head">
+          <span class="id-trait-name">${esc(tr(c.label))}</span>
+        </div>
+        ${c.help ? `<p class="id-trait-help">${esc(tr(c.help))}</p>` : ""}
+        ${ctrl}
+      </div>`;
+  }
+
+  function renderSidebar(mod, strictGenera) {
     const visibleChars = mod.characters.filter(c => state.caste === "both" || c.caste === state.caste);
     const gains = {};
     visibleChars.forEach(c => { gains[c.id] = computeGain(c, strictGenera); });
 
-    let charsHtml = "";
-    if (state.charSort === "gain") {
-      const sorted = [...visibleChars].sort((a, b) => {
-        const sa = state.selected[a.id] !== undefined ? 1 : 0;
-        const sb = state.selected[b.id] !== undefined ? 1 : 0;
-        if (sa !== sb) return sb - sa;
-        return (gains[b.id] || 0) - (gains[a.id] || 0);
-      });
-      charsHtml = sorted.map(c => renderCharCard(c, strictGenera, gains[c.id])).join("");
-    } else {
-      const l1 = visibleChars.filter(c => c.layer === "L1");
-      const l2 = visibleChars.filter(c => c.layer !== "L1");
-      if (l1.length) {
-        charsHtml += `<div class="id-layer-title">${esc(T.layer1)}</div>` +
-          l1.map(c => renderCharCard(c, strictGenera, gains[c.id])).join("");
-      }
-      if (l2.length) {
-        charsHtml += `<div class="id-layer-title">${esc(T.layer2)}</div>` +
-          l2.map(c => renderCharCard(c, strictGenera, gains[c.id])).join("");
+    // Top-2 推荐下一步（未选择且有区分力，优先 L1）
+    const recChars = visibleChars
+      .filter(c => state.selected[c.id] === undefined && gains[c.id] >= 0.15)
+      .sort((a, b) => {
+        const bonusA = a.layer === "L1" ? 0.25 : 0;
+        const bonusB = b.layer === "L1" ? 0.25 : 0;
+        return (gains[b.id] + bonusB) - (gains[a.id] + bonusA);
+      })
+      .slice(0, 2);
+
+    const recIds = new Set(recChars.map(c => c.id));
+
+    // 分离有区分力/已选性状 vs 已收敛（零区分力且未选）性状
+    const activeChars = [];
+    const mutedChars = [];
+    for (const c of visibleChars) {
+      const isSel = state.selected[c.id] !== undefined;
+      if (!isSel && strictGenera.length > 0 && gains[c.id] < 0.05) {
+        mutedChars.push(c);
+      } else {
+        activeChars.push(c);
       }
     }
 
-    // 已选条件 chips
-    const charById = {};
-    mod.characters.forEach(c => { charById[c.id] = c; });
-    const chipsHtml = Object.entries(state.selected)
-      .filter(([cid, val]) => charById[cid] && val !== "" && val !== undefined)
-      .map(([cid, val]) => {
-        const c = charById[cid];
-        const vText = c.type === "numeric" ? `${val} ${tr(c.unit)}` : formatTraitValue(c, [val]);
-        return `<span class="id-chip">${esc(tr(c.label))}: ${esc(vText)} <button type="button" data-clear-char="${esc(cid)}" aria-label="${esc(T.clear)}">×</button></span>`;
-      }).join("");
+    // 按解剖部位分组
+    const groups = (mod.groups || []).filter(g => state.caste === "both" || g.caste === state.caste);
+    const byGroup = {};
+    for (const c of activeChars) {
+      const gid = c.group || "_other";
+      (byGroup[gid] = byGroup[gid] || []).push(c);
+    }
 
-    // 候选卡片
-    const cardsHtml = evaluated.map(item => {
-      const g = item.genus;
-      const checked = state.compareIds.includes(g.id);
-      let geoBadge = "";
-      if (item.geo.status === "in") geoBadge = `<span class="id-badge id-badge-accent">${esc(T.geoIn)}</span>`;
-      else if (item.geo.status === "near") geoBadge = `<span class="id-badge id-badge-warn">${esc(T.geoNear)}</span>`;
-      else if (item.geo.status === "out") geoBadge = `<span class="id-badge id-badge-danger">${esc(T.geoOut)}</span>`;
-
-      const conflictHtml = item.conflicts.length ? `
-        <ul class="id-conflict-list">
-          ${item.conflicts.map(cf =>
-            `<li>${esc(tr(cf.charDef.label))}: ${esc(formatTraitValue(cf.charDef, cf.recorded))}</li>`
-          ).join("")}
-        </ul>` : "";
-
-      const noteText = tr(g.notes) || tr(g.summary);
+    const accordionHtml = groups.map(grp => {
+      const list = byGroup[grp.id] || [];
+      if (!list.length) return "";
+      const selCnt = list.filter(c => state.selected[c.id] !== undefined).length;
+      const isOpen = !!state.openGroups[grp.id];
       return `
-        <article class="id-taxon-card${item.conflicts.length ? " has-conflict" : ""}">
-          <div class="id-taxon-head">
-            <h3 class="id-taxon-title">
-              <a href="${esc(BASE + LANGP)}/genus/${esc(g.id)}/"><span class="id-taxon-latin">${esc(g.latin)}</span></a>
-              <span class="id-taxon-zh">${esc(g.zh)}</span>
-            </h3>
-            <label class="id-compare-check">
-              <input type="checkbox" data-compare="${esc(g.id)}"${checked ? " checked" : ""}> ${esc(T.btnCompare)}
-            </label>
-          </div>
-          <div class="id-diag-row">
-            <span class="id-badge">${g.species_count} ${esc(T.speciesCount)}</span>
-            ${g.status === "unencoded" ? `<span class="id-badge id-badge-warn">${esc(T.statusUnencoded)}</span>` : ""}
-            ${item.matched > 0 ? `<span class="id-badge id-badge-accent">✓ ${esc(T.diagMatch)} ${item.matched}</span>` : ""}
-            ${item.unknowns > 0 ? `<span class="id-badge">? ${esc(T.diagUnknown)} ${item.unknowns}</span>` : ""}
-            ${item.conflicts.length > 0 ? `<span class="id-badge id-badge-danger">✗ ${esc(T.diagConflict)} ${item.conflicts.length}</span>` : ""}
-            ${geoBadge}
-          </div>
-          ${noteText ? `<p class="id-taxon-note">${esc(noteText)}</p>` : ""}
-          ${conflictHtml}
-          <div class="id-taxon-foot">
-            <button type="button" class="id-btn" data-open-species="${esc(g.id)}">${esc(T.btnSpecies)} (${g.species_count})</button>
-            <a class="id-btn" href="${esc(BASE + LANGP)}/genus/${esc(g.id)}/">${esc(T.btnGenusPage)} →</a>
-          </div>
-        </article>`;
+        <div class="id-group${isOpen ? " is-open" : ""}">
+          <button type="button" class="id-group-btn" data-toggle-group="${esc(grp.id)}">
+            <span class="id-group-title">
+              <span class="id-group-arrow">▸</span>
+              <span>${esc(tr(grp))}</span>
+            </span>
+            <span class="id-group-meta">
+              ${selCnt ? `<strong>${esc(T.groupSelected)} ${selCnt}</strong> · ` : ""}${list.length} ${esc(T.groupActive)}
+            </span>
+          </button>
+          ${isOpen ? `<div class="id-group-body">${list.map(c => renderTraitControl(c, strictGenera)).join("")}</div>` : ""}
+        </div>`;
     }).join("");
 
-    const diffHtml = state.compareOpen && state.compareIds.length >= 2 ? renderCompareWorkbench(mod) : "";
-    const spHtml = state.speciesGenusId ? renderSpeciesWorkbench(state.speciesGenusId) : "";
-
     return `
-      <div class="id-workspace">
-        <aside class="id-chars-panel">
-          <div class="id-panel-head">
-            <h2>${esc(T.charsTitle)}</h2>
-            <div class="id-sort-pills">
-              <button type="button" class="id-pill${state.charSort === "layer" ? " is-active" : ""}" data-char-sort="layer">${esc(T.sortLayer)}</button>
-              <button type="button" class="id-pill${state.charSort === "gain" ? " is-active" : ""}" data-char-sort="gain">${esc(T.sortGain)}</button>
-            </div>
+      <aside class="id-sidebar">
+        <div class="id-recommend">
+          <div class="id-section-kicker"><span>★ ${esc(T.recTitle)}</span></div>
+          ${recChars.length
+            ? recChars.map(c => renderTraitControl(c, strictGenera)).join("")
+            : `<p class="id-trait-help">${esc(T.recDone)}</p>`}
+        </div>
+
+        <div>
+          <div class="id-section-kicker" style="margin-bottom:0.45rem;color:var(--muted);">
+            <span>${esc(T.groupsTitle)}</span>
           </div>
-          ${charsHtml}
-        </aside>
-        <section class="id-results-panel">
-          <div class="id-status-bar">
-            <div>
-              <strong>${esc(T.matchedGenera)}: ${evaluated.length} / ${mod.genera_count}</strong>
-              <span class="id-badge id-badge-accent">${esc(T.strictMatch)}: ${strictGenera.length}</span>
-            </div>
-            <div>
-              <button type="button" class="id-btn${state.compareIds.length >= 2 ? " id-btn-primary" : ""}" id="id-btn-open-compare"${state.compareIds.length < 2 ? " disabled" : ""}>
-                ${esc(T.btnCompare)} (${state.compareIds.length})
-              </button>
-            </div>
-          </div>
-          ${chipsHtml ? `<div class="id-selected-chips">${chipsHtml}</div>` : ""}
-          ${diffHtml}
-          ${spHtml}
-          <div class="id-cards">${cardsHtml}</div>
-        </section>
-      </div>`;
+          <div class="id-accordion">${accordionHtml}</div>
+        </div>
+
+        ${mutedChars.length ? `
+          <div class="id-muted-drawer">
+            <button type="button" class="id-muted-toggle" id="id-toggle-muted">
+              <span>${state.mutedOpen ? "▾" : "▸"}</span>
+              <span>${esc(T.mutedDrawer)} (${mutedChars.length})</span>
+            </button>
+            ${state.mutedOpen ? `<div class="id-muted-list">${mutedChars.map(c => renderTraitControl(c, strictGenera)).join("")}</div>` : ""}
+          </div>` : ""}
+      </aside>`;
   }
 
-  function renderCompareWorkbench(mod) {
+  function renderCompareBox(mod) {
     const gMap = {};
     mod.genera.forEach(g => { gMap[g.id] = g; });
     const cols = state.compareIds.map(id => gMap[id]).filter(Boolean);
     if (cols.length < 2) return "";
-
     const chars = mod.characters.filter(c => state.caste === "both" || c.caste === state.caste);
     const rows = chars.map(c => {
       const vals = cols.map(g => formatTraitValue(c, (g.traits || {})[c.id]));
       const nonEmpty = vals.filter(v => v !== "—");
-      const isDiff = new Set(nonEmpty).size > 1;
-      return { c, vals, isDiff };
+      return { c, vals, isDiff: new Set(nonEmpty).size > 1 };
     }).filter(r => !state.compareDiffOnly || r.isDiff);
 
     return `
-      <section class="id-workbench">
-        <div class="id-workbench-head">
-          <h3>${esc(T.btnCompare)} (${cols.map(g => g.latin).join(" vs ")})</h3>
-          <div class="id-actions">
-            <button type="button" class="id-btn" id="id-btn-toggle-diff">${esc(state.compareDiffOnly ? T.compareAll : T.compareDiffOnly)}</button>
-            <button type="button" class="id-btn" id="id-btn-close-compare">${esc(T.close)}</button>
+      <section class="id-diff-box">
+        <div class="id-diff-head">
+          <h3>${cols.map(g => `<i>${esc(g.latin)}</i>`).join(" · ")}</h3>
+          <div class="id-bar-right">
+            <button type="button" class="id-outline-btn" id="id-btn-toggle-diff">${esc(state.compareDiffOnly ? T.compareAll : T.compareDiffOnly)}</button>
+            <button type="button" class="id-ghost-btn" id="id-btn-close-compare">${esc(T.close)}</button>
           </div>
         </div>
         <div class="id-diff-wrap">
           <table class="id-diff-table">
             <thead>
               <tr>
-                <th>${esc(T.charsTitle)}</th>
-                ${cols.map(g => `<th><i>${esc(g.latin)}</i><br><small>${esc(g.zh)}</small></th>`).join("")}
+                <th></th>
+                ${cols.map(g => `<th><i>${esc(g.latin)}</i><br><small style="color:var(--muted);font-weight:400;">${esc(g.zh)}</small></th>`).join("")}
               </tr>
             </thead>
             <tbody>
@@ -694,32 +706,29 @@
       </section>`;
   }
 
-  function renderSpeciesWorkbench(genusId) {
-    const bundle = SPECIES_CACHE[genusId];
+  function renderSpeciesDrilldown(mod) {
+    const gid = state.speciesGenusId;
+    const bundle = SPECIES_CACHE[gid];
+    const modShort = tr(mod.title).split("—")[0].split("分属")[0].trim();
+
     if (!bundle) {
       return `
-        <section class="id-workbench">
-          <div class="id-workbench-head">
-            <h3>${esc(T.btnSpecies)}: ${esc(genusId)}</h3>
-            <button type="button" class="id-btn" id="id-btn-close-species">${esc(T.close)}</button>
-          </div>
-          <p>${esc(T.speciesLoading)}</p>
-        </section>`;
+        <div class="id-breadcrumb">
+          <button type="button" id="id-back-genera">← ${esc(T.backToGenera)}</button>
+          <span>›</span>
+          <span><i>${esc(gid)}</i></span>
+        </div>
+        <div class="id-loading">${esc(T.speciesLoading)}</div>`;
     }
 
     const activeCaste = state.caste === "alate" ? "alate" : "soldier";
-    // 收集该属在该品级下实际存在的常见测量项
     const measCounts = {};
     for (const sp of bundle.species) {
       const m = (sp.measurements || {})[activeCaste] || {};
-      for (const k of Object.keys(m)) {
-        measCounts[k] = (measCounts[k] || 0) + 1;
-      }
+      for (const k of Object.keys(m)) measCounts[k] = (measCounts[k] || 0) + 1;
     }
-    const topMeasKeys = Object.entries(measCounts)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 6)
-      .map(x => x[0]);
+    const allMeasKeys = Object.entries(measCounts).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+    const shownMeasKeys = state.speciesMeasExpanded ? allMeasKeys.slice(0, 10) : allMeasKeys.slice(0, 4);
 
     const q = (state.speciesQuery || "").trim().toLowerCase();
     const filtered = bundle.species.filter(sp => {
@@ -729,7 +738,6 @@
         ].join(" ").toLowerCase();
         if (!hay.includes(q)) return false;
       }
-      // 数值量度容差 ±5% 过滤（缺该量度数据的物种保留，不误杀）
       for (const [mk, rawVal] of Object.entries(state.speciesMeas)) {
         if (rawVal === "" || rawVal === undefined) continue;
         const v = Number(rawVal);
@@ -743,115 +751,118 @@
     });
 
     const termMap = CORE.measure_terms || {};
-    const measInputs = topMeasKeys.map(k => {
-      const tm = termMap[k] || {};
-      const label = (LANG === "en" ? tm.en : LANG === "es" ? tm.es : tm.zh) || k;
-      const unit = tm.kind === "mm" ? "mm" : "";
-      const val = state.speciesMeas[k] ?? "";
+    return `
+      <div class="id-breadcrumb">
+        <button type="button" id="id-back-genera">← ${esc(modShort)}</button>
+        <span>›</span>
+        <span><strong><i>${esc(bundle.latin)}</i> ${esc(bundle.zh)}</strong> (${filtered.length} / ${bundle.species_count} ${esc(T.speciesUnit)})</span>
+      </div>
+
+      <div class="id-sp-toolbar">
+        <input type="search" class="id-sp-search" id="id-sp-query" value="${esc(state.speciesQuery)}" placeholder="${esc(T.speciesSearch)}">
+        ${shownMeasKeys.length ? `
+          <div class="id-sp-meas-grid">
+            ${shownMeasKeys.map(k => {
+              const tm = termMap[k] || {};
+              const label = (LANG === "en" ? tm.en : LANG === "es" ? tm.es : tm.zh) || k;
+              const unit = tm.kind === "mm" ? "mm" : "";
+              return `
+                <div class="id-sp-meas-field">
+                  <label>${esc(label)} ${unit ? `(${unit})` : ""}</label>
+                  <input type="number" step="0.01" data-sp-meas="${esc(k)}" value="${esc(state.speciesMeas[k] ?? "")}" placeholder="${esc(T.inputPlaceholder)}">
+                </div>`;
+            }).join("")}
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;">
+            <span class="id-trait-help">${esc(T.speciesMeasHint)}</span>
+            ${allMeasKeys.length > 4 ? `<button type="button" class="id-ghost-btn" id="id-toggle-sp-meas">${esc(state.speciesMeasExpanded ? T.speciesMeasLess : T.speciesMeasMore)} (${allMeasKeys.length})</button>` : ""}
+          </div>` : ""}
+      </div>
+
+      <div class="id-sp-rows">
+        ${filtered.slice(0, 100).map(sp => {
+          const m = (sp.measurements || {})[activeCaste] || {};
+          const mStr = allMeasKeys.filter(k => m[k]).slice(0, 5).map(k => {
+            const tm = termMap[k] || {};
+            const lbl = (LANG === "en" ? tm.en : LANG === "es" ? tm.es : tm.zh) || k;
+            return `${lbl} ${m[k][0]}–${m[k][1]}`;
+          }).join(" · ");
+          const snip = (sp.snippets || {})[activeCaste] || (sp.snippets || {}).diagnosis || "";
+          const dist = LANG === "zh-CN" ? (sp.dist_zh || sp.dist_en) : (sp.dist_en || sp.dist_zh);
+          return `
+            <article class="id-sp-row">
+              <div class="id-entry-top">
+                <a class="id-latin" style="font-size:1rem;" href="${esc(BASE + LANGP)}/species/${esc(sp.slug)}/">${esc(sp.latin)}</a>
+                <span class="id-zh">${esc(sp.zh)}</span>
+              </div>
+              ${dist ? `<div class="id-trait-help">${esc(dist.slice(0, 150))}</div>` : ""}
+              ${mStr ? `<div class="id-sp-meas-line">${esc(mStr)}</div>` : ""}
+              ${snip ? `<p class="id-entry-note">${esc(snip.slice(0, 200))}</p>` : ""}
+            </article>`;
+        }).join("")}
+      </div>`;
+  }
+
+  function renderMain(mod, evaluated, strictGenera) {
+    if (state.speciesGenusId) {
+      return `<section class="id-main">${renderSpeciesDrilldown(mod)}</section>`;
+    }
+
+    const compactMode = evaluated.length > 8;
+    const diffHtml = state.compareOpen && state.compareIds.length >= 2 ? renderCompareBox(mod) : "";
+
+    const rowsHtml = evaluated.map(item => {
+      const g = item.genus;
+      const checked = state.compareIds.includes(g.id);
+      const showDetail = !compactMode || !!state.expandedGenera[g.id] || item.conflicts.length > 0;
+      const noteText = tr(g.notes) || tr(g.summary);
+
+      const dots = [];
+      if (g.status === "unencoded") dots.push(`<span class="id-dot id-dot-warn">${esc(T.statusUnencoded)}</span>`);
+      if (item.matched > 0) dots.push(`<span class="id-dot id-dot-ok">${item.matched} ${esc(T.diagMatch)}</span>`);
+      if (item.unknowns > 0) dots.push(`<span class="id-dot">${item.unknowns} ${esc(T.diagUnknown)}</span>`);
+      if (item.conflicts.length > 0) dots.push(`<span class="id-dot id-dot-danger">${item.conflicts.length} ${esc(T.diagConflict)}</span>`);
+      if (item.geo.status === "in") dots.push(`<span class="id-dot id-dot-ok">${esc(T.geoIn)}</span>`);
+      else if (item.geo.status === "near") dots.push(`<span class="id-dot id-dot-warn">${esc(T.geoNear)}</span>`);
+      else if (item.geo.status === "out") dots.push(`<span class="id-dot id-dot-danger">${esc(T.geoOut)}</span>`);
+
+      const conflictHtml = item.conflicts.length ? `
+        <ul class="id-conflict-note">
+          ${item.conflicts.map(cf => `<li>${esc(tr(cf.charDef.label))}：${esc(formatTraitValue(cf.charDef, cf.recorded))}</li>`).join("")}
+        </ul>` : "";
+
       return `
-        <div class="id-field">
-          <label>${esc(label)} ${unit ? `(${unit})` : ""}</label>
-          <input type="number" step="0.01" data-sp-meas="${esc(k)}" value="${esc(val)}" placeholder="${esc(T.inputPlaceholder)}">
-        </div>`;
+        <article class="id-entry${item.conflicts.length ? " has-conflict" : ""}">
+          <div class="id-entry-top">
+            <div class="id-entry-name" data-toggle-genus="${esc(g.id)}">
+              <a class="id-latin" href="${esc(BASE + LANGP)}/genus/${esc(g.id)}/" onclick="event.stopPropagation()">${esc(g.latin)}</a>
+              <span class="id-zh">${esc(g.zh)}</span>
+              <span class="id-sp-cnt">${g.species_count} ${esc(T.speciesUnit)}</span>
+            </div>
+            <div class="id-entry-actions">
+              <label class="id-cmp-label"><input type="checkbox" data-compare="${esc(g.id)}"${checked ? " checked" : ""}> ${esc(T.btnCompare)}</label>
+              <button type="button" class="id-outline-btn" data-open-species="${esc(g.id)}">${esc(T.btnSpecies)} →</button>
+            </div>
+          </div>
+          ${dots.length ? `<div class="id-diag-line">${dots.join("")}</div>` : ""}
+          ${showDetail && noteText ? `<p class="id-entry-note">${esc(noteText)}</p>` : ""}
+          ${conflictHtml}
+        </article>`;
     }).join("");
 
     return `
-      <section class="id-workbench">
-        <div class="id-workbench-head">
-          <h3><i>${esc(bundle.latin)}</i> ${esc(bundle.zh)} — ${esc(T.speciesShowing)} ${filtered.length} / ${bundle.species_count}</h3>
-          <button type="button" class="id-btn" id="id-btn-close-species">${esc(T.close)}</button>
-        </div>
-        <div class="id-sp-filters">
-          <div class="id-field" style="grid-column: 1 / -1;">
-            <label>${esc(T.speciesSearch)}</label>
-            <input type="search" id="id-sp-query" value="${esc(state.speciesQuery)}" placeholder="${esc(T.speciesSearch)}">
+      <section class="id-main">
+        <div class="id-main-head">
+          <div class="id-main-count">
+            ${esc(T.candidates)} <strong>${evaluated.length}</strong> / ${mod.genera_count}
+            <span class="id-main-sub">${esc(T.strictMatch)} ${strictGenera.length}</span>
           </div>
-          ${measInputs}
+          <button type="button" class="id-outline-btn${state.compareIds.length >= 2 ? " is-primary" : ""}" id="id-btn-open-compare"${state.compareIds.length < 2 ? " disabled" : ""}>
+            ${esc(T.btnCompare)} (${state.compareIds.length})
+          </button>
         </div>
-        ${topMeasKeys.length ? `<p class="id-char-help">${esc(T.speciesMeasTol)}</p>` : ""}
-        <div class="id-sp-list">
-          ${filtered.slice(0, 80).map(sp => {
-            const m = (sp.measurements || {})[activeCaste] || {};
-            const mSummary = topMeasKeys.filter(k => m[k]).slice(0, 4).map(k => {
-              const tm = termMap[k] || {};
-              const lbl = (LANG === "en" ? tm.en : LANG === "es" ? tm.es : tm.zh) || k;
-              return `${lbl}: ${m[k][0]}–${m[k][1]}`;
-            }).join(" · ");
-            const snip = (sp.snippets || {})[activeCaste] || (sp.snippets || {}).diagnosis || "";
-            const dist = LANG === "zh-CN" ? (sp.dist_zh || sp.dist_en) : (sp.dist_en || sp.dist_zh);
-            return `
-              <div class="id-sp-card">
-                <a href="${esc(BASE + LANGP)}/species/${esc(sp.slug)}/"><i>${esc(sp.latin)}</i> ${esc(sp.zh)}</a>
-                ${dist ? `<div class="id-char-help" style="margin:0;">${esc(dist.slice(0, 120))}</div>` : ""}
-                ${mSummary ? `<div class="id-sp-meas">${esc(mSummary)}</div>` : ""}
-                ${snip ? `<div class="id-taxon-note">${esc(snip.slice(0, 160))}</div>` : ""}
-              </div>`;
-          }).join("")}
-        </div>
-      </section>`;
-  }
-
-  function renderDkeyView() {
-    const keys = CORE.dichotomous_keys || [];
-    if (!state.dkeyId && keys.length) {
-      const kalo = keys.find(k => k.scope === "kalotermitidae") || keys[0];
-      state.dkeyId = kalo.id;
-    }
-    const activeKey = keys.find(k => k.id === state.dkeyId) || keys[0];
-    if (!activeKey) return "";
-
-    const coupletMap = {};
-    (activeKey.couplets || []).forEach(c => { coupletMap[c.n] = c; });
-    const cur = coupletMap[state.dkeyCouplet];
-
-    const selectorHtml = keys.map(k =>
-      `<button type="button" class="id-btn${k.id === activeKey.id ? " id-btn-primary" : ""}" data-select-dkey="${esc(k.id)}">${esc(k.title)}（${esc(k.caste)}）</button>`
-    ).join("");
-
-    const trailHtml = state.dkeyTrail.length ? `
-      <div class="id-dkey-trail">
-        <strong>${esc(T.dkeyTrail)}</strong>
-        ${state.dkeyTrail.map((step, i) => `
-          <div class="id-dkey-step">
-            <span>${i + 1}. [${esc(T.dkeyCouplet.replace("{n}", step.n))}] ${esc(step.text)}</span>
-            <button type="button" class="id-clear-mini" data-dkey-back="${i}">${esc(T.dkeyJumpBack)}</button>
-          </div>`).join("")}
-      </div>` : "";
-
-    let bodyHtml = "";
-    if (state.dkeyLeaf) {
-      const lf = state.dkeyLeaf;
-      bodyHtml = `
-        <div class="id-dkey-leaf">
-          <strong>${esc(T.dkeyReached)}</strong>
-          <div><i>${esc(lf.latin)}</i> ${esc(lf.zh || "")}</div>
-          <div class="id-actions">
-            ${lf.url ? `<a class="id-btn id-btn-primary" href="${esc(BASE + LANGP + lf.url)}">${esc(lf.latin)} →</a>` : ""}
-            <button type="button" class="id-btn" id="id-dkey-to-matrix">${esc(T.dkeyToMatrix)}</button>
-            <button type="button" class="id-btn" id="id-dkey-restart">${esc(T.dkeyReset)}</button>
-          </div>
-        </div>`;
-    } else if (cur) {
-      bodyHtml = `
-        <div><strong>${esc(T.dkeyCouplet.replace("{n}", cur.n))}</strong></div>
-        <div class="id-dkey-leads">
-          ${(cur.leads || []).map((ld, idx) => `
-            <button type="button" class="id-dkey-lead" data-dkey-lead="${idx}">
-              <span>${esc(ld.t)}</span>
-              <span class="id-badge">${ld.leaf ? `→ ${esc(ld.leaf.latin)} ${esc(ld.leaf.zh || "")}` : `→ ${esc(T.dkeyCouplet.replace("{n}", ld.to))}`}</span>
-            </button>`).join("")}
-        </div>`;
-    }
-
-    return `
-      <section class="id-dkey-panel">
-        <div>
-          <label class="id-layer-title" style="display:block;margin-top:0;">${esc(T.dkeySelect)}</label>
-          <div class="id-dkey-selector">${selectorHtml}</div>
-        </div>
-        ${activeKey.scope === "kalotermitidae" ? `<div class="id-dkey-notice">${esc(T.dkeyKaloNote)}</div>` : ""}
-        ${trailHtml}
-        ${bodyHtml}
+        ${diffHtml}
+        <div class="id-list">${rowsHtml}</div>
       </section>`;
   }
 
@@ -859,18 +870,78 @@
     const mod = MODULES_CACHE[state.moduleId];
     if (!CORE || !mod) return;
     writeHash();
-    root.innerHTML = renderTopbar(mod) + (state.tab === "matrix" ? renderMatrixView(mod) : renderDkeyView());
-    bindEvents(mod);
+    const evaluated = evaluateGenera(mod);
+    const strictGenera = evaluated.filter(e => e.conflicts.length === 0);
+
+    root.innerHTML =
+      renderTopBar(mod) +
+      renderActiveChips(mod) +
+      `<div class="id-split">${renderSidebar(mod, strictGenera)}${renderMain(mod, evaluated, strictGenera)}</div>`;
+    bindEvents();
   }
 
-  function bindEvents(mod) {
-    root.querySelectorAll("[data-tab]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        state.tab = btn.dataset.tab;
+  function bindEvents() {
+    // Popover toggles
+    root.querySelectorAll("[data-open-pop]").forEach(btn => {
+      btn.addEventListener("click", e => {
+        e.stopPropagation();
+        const k = btn.dataset.openPop;
+        state.openPopover = state.openPopover === k ? null : k;
         render();
       });
     });
 
+    root.querySelectorAll(".id-popover").forEach(pop => {
+      pop.addEventListener("click", e => e.stopPropagation());
+    });
+
+    root.querySelectorAll("[data-toggle-fam]").forEach(btn => {
+      btn.addEventListener("click", e => {
+        e.stopPropagation();
+        const fid = btn.dataset.toggleFam;
+        state.expandedFamilies[fid] = !state.expandedFamilies[fid];
+        render();
+      });
+    });
+
+    root.querySelectorAll("[data-pick-module]").forEach(el => {
+      el.addEventListener("click", () => {
+        const mid = el.dataset.pickModule;
+        state.openPopover = null;
+        if (mid && mid !== state.moduleId) {
+          state.moduleId = mid;
+          state.selected = {};
+          state.speciesGenusId = null;
+          state.compareIds = [];
+          state.compareOpen = false;
+          loadModule(mid);
+        } else {
+          render();
+        }
+      });
+    });
+
+    // Caste segmented buttons
+    root.querySelectorAll("[data-caste]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.caste = btn.dataset.caste;
+        render();
+      });
+    });
+
+    // Geo popover inputs
+    const realmSel = document.getElementById("id-pop-realm");
+    if (realmSel) realmSel.addEventListener("change", () => { state.realm = realmSel.value; state.province = ""; render(); });
+    const provSel = document.getElementById("id-pop-prov");
+    if (provSel) provSel.addEventListener("change", () => { state.province = provSel.value; if (provSel.value) state.realm = ""; render(); });
+    root.querySelectorAll('input[name="id-geomode"]').forEach(r => {
+      r.addEventListener("change", () => { state.geoMode = r.value; render(); });
+    });
+    root.querySelectorAll('input[name="id-tol"]').forEach(r => {
+      r.addEventListener("change", () => { state.tolerance = Number(r.value); state.openPopover = null; render(); });
+    });
+
+    // Reset & share
     const resetBtn = document.getElementById("id-btn-reset");
     if (resetBtn) {
       resetBtn.addEventListener("click", () => {
@@ -878,13 +949,10 @@
         state.compareIds = [];
         state.compareOpen = false;
         state.speciesGenusId = null;
-        state.dkeyCouplet = 1;
-        state.dkeyTrail = [];
-        state.dkeyLeaf = null;
+        state.openPopover = null;
         render();
       });
     }
-
     const shareBtn = document.getElementById("id-btn-share");
     if (shareBtn) {
       shareBtn.addEventListener("click", () => {
@@ -892,30 +960,24 @@
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(location.href).then(() => {
             shareBtn.textContent = T.copied;
-            setTimeout(() => { shareBtn.textContent = T.btnShare; }, 1600);
+            setTimeout(() => { shareBtn.textContent = T.btnShare; }, 1500);
           }).catch(() => {});
         }
       });
     }
 
-    const bindSel = (id, fn) => {
-      const el = document.getElementById(id);
-      if (el) el.addEventListener("change", () => { fn(el.value); render(); });
-    };
-    bindSel("id-sel-module", v => { state.moduleId = v; state.selected = {}; loadModule(v); });
-    bindSel("id-sel-caste", v => { state.caste = v; });
-    bindSel("id-sel-realm", v => { state.realm = v; state.province = ""; });
-    bindSel("id-sel-prov", v => { state.province = v; if (v) state.realm = ""; });
-    bindSel("id-sel-geomode", v => { state.geoMode = v; });
-    bindSel("id-sel-tol", v => { state.tolerance = Number(v); });
-
-    root.querySelectorAll("[data-char-sort]").forEach(btn => {
+    // Sidebar accordion & muted drawer
+    root.querySelectorAll("[data-toggle-group]").forEach(btn => {
       btn.addEventListener("click", () => {
-        state.charSort = btn.dataset.charSort;
+        const gid = btn.dataset.toggleGroup;
+        state.openGroups[gid] = !state.openGroups[gid];
         render();
       });
     });
+    const mutedBtn = document.getElementById("id-toggle-muted");
+    if (mutedBtn) mutedBtn.addEventListener("click", () => { state.mutedOpen = !state.mutedOpen; render(); });
 
+    // Trait selection
     root.querySelectorAll("[data-char][data-state]").forEach(btn => {
       btn.addEventListener("click", () => {
         const cid = btn.dataset.char;
@@ -925,7 +987,6 @@
         render();
       });
     });
-
     root.querySelectorAll("[data-num-char]").forEach(inp => {
       inp.addEventListener("change", () => {
         const cid = inp.dataset.numChar;
@@ -934,7 +995,6 @@
         render();
       });
     });
-
     root.querySelectorAll("[data-clear-char]").forEach(btn => {
       btn.addEventListener("click", () => {
         delete state.selected[btn.dataset.clearChar];
@@ -942,6 +1002,14 @@
       });
     });
 
+    // Genus row expand & compare
+    root.querySelectorAll("[data-toggle-genus]").forEach(el => {
+      el.addEventListener("click", () => {
+        const gid = el.dataset.toggleGenus;
+        state.expandedGenera[gid] = !state.expandedGenera[gid];
+        render();
+      });
+    });
     root.querySelectorAll("[data-compare]").forEach(chk => {
       chk.addEventListener("change", () => {
         const gid = chk.dataset.compare;
@@ -954,7 +1022,6 @@
         render();
       });
     });
-
     const openCmp = document.getElementById("id-btn-open-compare");
     if (openCmp) openCmp.addEventListener("click", () => { state.compareOpen = !state.compareOpen; render(); });
     const closeCmp = document.getElementById("id-btn-close-compare");
@@ -962,19 +1029,22 @@
     const togDiff = document.getElementById("id-btn-toggle-diff");
     if (togDiff) togDiff.addEventListener("click", () => { state.compareDiffOnly = !state.compareDiffOnly; render(); });
 
+    // Species drilldown
     root.querySelectorAll("[data-open-species]").forEach(btn => {
       btn.addEventListener("click", () => {
         const gid = btn.dataset.openSpecies;
         state.speciesGenusId = gid;
         state.speciesQuery = "";
         state.speciesMeas = {};
+        state.speciesMeasExpanded = false;
         render();
         loadSpecies(gid);
       });
     });
-
-    const closeSp = document.getElementById("id-btn-close-species");
-    if (closeSp) closeSp.addEventListener("click", () => { state.speciesGenusId = null; render(); });
+    const backBtn = document.getElementById("id-back-genera");
+    if (backBtn) backBtn.addEventListener("click", () => { state.speciesGenusId = null; render(); });
+    const togSpMeas = document.getElementById("id-toggle-sp-meas");
+    if (togSpMeas) togSpMeas.addEventListener("click", () => { state.speciesMeasExpanded = !state.speciesMeasExpanded; render(); });
 
     const spQ = document.getElementById("id-sp-query");
     if (spQ) {
@@ -986,7 +1056,6 @@
         if (nextEl) { nextEl.focus(); nextEl.setSelectionRange(pos, pos); }
       });
     }
-
     root.querySelectorAll("[data-sp-meas]").forEach(inp => {
       inp.addEventListener("change", () => {
         const mk = inp.dataset.spMeas;
@@ -995,65 +1064,14 @@
         render();
       });
     });
-
-    // 二叉检索表事件
-    root.querySelectorAll("[data-select-dkey]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        state.dkeyId = btn.dataset.selectDkey;
-        state.dkeyCouplet = 1;
-        state.dkeyTrail = [];
-        state.dkeyLeaf = null;
-        render();
-      });
-    });
-
-    root.querySelectorAll("[data-dkey-lead]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const activeKey = (CORE.dichotomous_keys || []).find(k => k.id === state.dkeyId);
-        if (!activeKey) return;
-        const cur = (activeKey.couplets || []).find(c => c.n === state.dkeyCouplet);
-        if (!cur) return;
-        const ld = cur.leads[Number(btn.dataset.dkeyLead)];
-        if (!ld) return;
-        state.dkeyTrail.push({ n: cur.n, text: ld.t });
-        if (ld.leaf) {
-          state.dkeyLeaf = ld.leaf;
-        } else if (ld.to) {
-          state.dkeyCouplet = ld.to;
-        }
-        render();
-      });
-    });
-
-    root.querySelectorAll("[data-dkey-back]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const idx = Number(btn.dataset.dkeyBack);
-        const step = state.dkeyTrail[idx];
-        state.dkeyTrail = state.dkeyTrail.slice(0, idx);
-        state.dkeyCouplet = step ? step.n : 1;
-        state.dkeyLeaf = null;
-        render();
-      });
-    });
-
-    const dkeyRestart = document.getElementById("id-dkey-restart");
-    if (dkeyRestart) {
-      dkeyRestart.addEventListener("click", () => {
-        state.dkeyCouplet = 1;
-        state.dkeyTrail = [];
-        state.dkeyLeaf = null;
-        render();
-      });
-    }
-
-    const dkeyToMat = document.getElementById("id-dkey-to-matrix");
-    if (dkeyToMat) {
-      dkeyToMat.addEventListener("click", () => {
-        state.tab = "matrix";
-        render();
-      });
-    }
   }
+
+  document.addEventListener("click", () => {
+    if (state.openPopover) {
+      state.openPopover = null;
+      render();
+    }
+  });
 
   async function loadModule(modId) {
     if (MODULES_CACHE[modId]) {
@@ -1066,6 +1084,7 @@
     const res = await fetch(`${BASE}/${meta.file}`);
     MODULES_CACHE[meta.id] = await res.json();
     render();
+    if (state.speciesGenusId) loadSpecies(state.speciesGenusId);
   }
 
   async function loadSpecies(genusId) {
@@ -1086,7 +1105,7 @@
       const res = await fetch(`${BASE}/data/id-core.json`);
       CORE = await res.json();
       await loadModule(state.moduleId);
-    } catch (e) {
+    } catch (_) {
       root.innerHTML = `<div class="id-loading">${esc(T.loadErr)}</div>`;
     }
   }

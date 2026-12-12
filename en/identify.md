@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Interactive Identification Key — Multi-access Matrix & Dichotomous Keys
-description: "Specimen-based interactive identification key for extant Isoptera (termites): layered caste-specific diagnostic matrices (soldier and alate), information-gain character ranking, mismatch tolerance, soft geographic priors, interactive dichotomous keys, and species-level morphometric comparison. Pilot covers Kalotermitidae (23 genera, 480 species)."
+title: Interactive Identification Key — Layered Multi-access Matrix
+description: "Specimen-based interactive identification key for extant Isoptera (termites): hierarchical taxon scope picker, collapsible anatomical character groups, information-gain next-step ranking, mismatch tolerance, soft geographic priors, and species-level morphometric drill-down. Pilot covers Kalotermitidae (23 genera, 480 species)."
 lang: en
 author: 班奈特格林
 date: 2026-12-12

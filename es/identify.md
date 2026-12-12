@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Clave de identificación interactiva — Matriz multiacceso y claves dicotómicas
-description: "Clave interactiva de identificación de especímenes para Isoptera actuales (termitas): matrices diagnósticas por casta (soldado y alado), ordenación por ganancia de información, tolerancia a discrepancias, prioridad geográfica suave, claves dicotómicas interactivas y comparación morfométrica a nivel de especie. Piloto: Kalotermitidae (23 géneros, 480 especies)."
+title: Clave de identificación interactiva — Matriz morfológica jerárquica
+description: "Clave interactiva de identificación de especímenes para Isoptera actuales (termitas): selector jerárquico de taxones, grupos anatómicos plegables, recomendación por ganancia de información, tolerancia a discrepancias, prioridad geográfica suave y morfometría por especie. Piloto: Kalotermitidae (23 géneros, 480 especies)."
 lang: es
 author: 班奈特格林
 date: 2026-12-12
