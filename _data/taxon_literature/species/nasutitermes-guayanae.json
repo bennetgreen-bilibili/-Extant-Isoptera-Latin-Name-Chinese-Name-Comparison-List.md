@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-12",
+ "sections": [
+  {
+   "heading": "巴西首次记录与异名",
+   "heading_en": "First record from Brazil and synonymy",
+   "heading_es": "Primer registro en Brasil y sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 与 Rathore（1976），圭亚那象白蚁（<i>Nasutitermes guayanae</i>）由 Holmgren 1910 年据上苏里南标本以 <i>Eutermes guayanae</i> 为名描述，同文描述的 <i>Eutermes grandis</i>（模式产地秘鲁 Chaquimayo）为其异名；该种此前仅知于圭亚那、苏里南与秘鲁，Roonwal 与 Rathore 据 E. Sefer 1956 年在帕拉州布拉干提纳采的 4 管标本首次记录于巴西。所采标本小于模式：兵蚁体长 3.26–3.47 mm（模式 3.67 mm），头长 1.42–1.68 mm（模式 1.65–1.85 mm），工蚁体长 2.8–3.16 mm（模式 5.0 mm）。已知有翅成虫、兵蚁与工蚁，巢由 Emerson（1938）描述。",
+     "text_en": "According to Roonwal and Rathore (1976), <i>Nasutitermes guayanae</i> was described by Holmgren in 1910 as <i>Eutermes guayanae</i> from Upper Surinam material, with <i>Eutermes grandis</i> (type locality Chaquimayo, Peru), described in the same work, as its synonym; the species was previously known only from Guyana, Surinam and Peru, and Roonwal and Rathore recorded it from Brazil for the first time on the basis of four tubes collected by E. Sefer in the Região Bragantina, Pará, in 1956. The specimens are smaller than the types: soldiers measure 3.26–3.47 mm in total length (types 3.67 mm) and 1.42–1.68 mm in head length (types 1.65–1.85 mm), and workers 2.8–3.16 mm (types 5.0 mm). Winged adults, soldiers and workers are known, and the nest was described by Emerson (1938).",
+     "text_es": "Según Roonwal y Rathore (1976), <i>Nasutitermes guayanae</i> fue descrita por Holmgren en 1910 como <i>Eutermes guayanae</i> a partir de material del alto Surinam, con <i>Eutermes grandis</i> (localidad tipo Chaquimayo, Perú), descrita en la misma obra, como sinónimo; la especie solo se conocía antes de Guyana, Surinam y Perú, y Roonwal y Rathore la registraron por primera vez en Brasil a partir de cuatro tubos recolectados por E. Sefer en la Região Bragantina (Pará) en 1956. Los ejemplares son menores que los tipos: los soldados miden 3,26–3,47 mm de longitud total (tipos 3,67 mm) y 1,42–1,68 mm de longitud de cabeza (tipos 1,65–1,85 mm), y las obreras 2,8–3,16 mm (tipos 5,0 mm). Se conocen adultos alados, soldados y obreras, y el nido fue descrito por Emerson (1938).",
+     "src": [
+      "S0588"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0588",
+   "citation": "Roonwal, M. L.; Rathore, N. S. 1976. Termites from the Amazon basin, Brazil, with new records and two new Nasutitermes. Records of the Zoological Survey of India: 163–184.",
+   "url": "https://archive.org/details/rzsi-161407-111196"
+  }
+ ]
+}

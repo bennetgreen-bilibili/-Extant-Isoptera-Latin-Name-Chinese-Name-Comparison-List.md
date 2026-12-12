@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "蒸气处理中的前兵蚁-若蚁",
@@ -30,12 +30,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "夏威夷「山地型」的分类地位",
+   "heading_en": "Taxonomic status of the Hawaiian \"mountain form\"",
+   "heading_es": "Estatus taxonómico de la \"forma de montaña\" de Hawái",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1922），连接新白蚁（<i>Neotermes connexus</i>）以夏威夷的「山地型」白蚁为模式建立，有翅成虫采自海拔 915 m 处（3 月），Olaa 海拔 800 m 处（5 月）亦有；该型此前被文献记作 <i>Calotermes castaneus</i> Burmeister。其有翅成虫因翅脉属新白蚁属（<i>Neotermes</i>），兵蚁却因腿节膨大、触角第 3 节增大且几丁质深色而属木白蚁属（<i>Kalotermes</i>），Snyder 因此视之为两属之间的「缺失环节」，种名 connexus 即取此意。它是真正的森林昆虫，仅见于山地森林的腐木或活木，各岛均有，为夏威夷特有种；同域的木白蚁属（<i>Kalotermes</i>）另一种则被认为外来。",
+     "text_en": "According to Snyder (1922), <i>Neotermes connexus</i> was established on the Hawaiian \"mountain form\", with winged adults collected at 915 m in March and also at Olaa at 800 m in May; this form had previously been recorded in the literature as <i>Calotermes castaneus</i> Burmeister. Its winged adult is a <i>Neotermes</i> in wing venation, but its soldier is a <i>Kalotermes</i> in having swollen femora and an enlarged, deeply chitinised third antennal segment, so Snyder regarded it as the \"missing link\" between the two genera, which the specific name connexus reflects. It is a true forest insect, confined to decaying or sometimes living wood in mountain forests, occurring on all the islands and endemic to Hawaii; the other, sympatric <i>Kalotermes</i> species is considered introduced.",
+     "text_es": "Según Snyder (1922), <i>Neotermes connexus</i> se estableció sobre la \"forma de montaña\" de Hawái, con adultos alados recolectados a 915 m en marzo y también en Olaa a 800 m en mayo; esta forma se había citado antes en la literatura como <i>Calotermes castaneus</i> Burmeister. Su adulto alado es un <i>Neotermes</i> por la venación del ala, pero su soldado es un <i>Kalotermes</i> por los fémures hinchados y el tercer artejo antenal agrandado y fuertemente quitinizado, por lo que Snyder lo consideró el \"eslabón perdido\" entre ambos géneros, lo que refleja el nombre específico connexus. Es un verdadero insecto forestal, limitado a madera en descomposición o a veces viva en bosques de montaña, presente en todas las islas y endémico de Hawái; la otra especie simpátrica de <i>Kalotermes</i> se considera introducida.",
+     "src": [
+      "S0589"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0589",
+   "citation": "Snyder, T. E. 1922. New termites from Hawaii, Central and South America, and the Antilles. Proceedings of the United States National Museum 61(20): 1–32.",
+   "url": "https://archive.org/details/biostor-70207"
   }
  ],
  "originals": [

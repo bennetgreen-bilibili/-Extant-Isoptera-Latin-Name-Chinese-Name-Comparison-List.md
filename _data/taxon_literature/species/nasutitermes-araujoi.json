@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-12",
+ "sections": [
+  {
+   "heading": "新种的描述与巢",
+   "heading_en": "Description of the new species and its nest",
+   "heading_es": "Descripción de la nueva especie y su nido",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 与 Rathore（1976），阿劳若象白蚁（<i>Nasutitermes araujoi</i>）以 1957 年 8 月 2 日 M. L. Roonwal 在帕拉州 Belterra 橡胶树（<i>Hevea</i>）上采得的 1 个巢为模式材料，据兵蚁、工蚁与若虫描述，种名纪念巴西白蚁学家 R. L. Araujo；至 1976 年仅知模式产地。兵蚁体长（至上颚端）3.7–5.1 mm，头连喙 1.63–1.84 mm、宽 1.26–1.37 mm，触角 13 节；与秘鲁的同属种相比，本种喙较短而宽、触角 13 节（对 14 节）、第 3 节短于第 2 节（对长于第 2 节），工蚁二型（对单型）、触角 14 节（对 15 节）。在橡胶园中几乎每第 20 株树的干上 2–3 m 分叉处有巢；巢为黑色多孔木质纸板状不规则圆块，表面皱褶，一般约 45×60 cm，树干上有 1–2 cm 宽的波状黑色土质通道通向地面。",
+     "text_en": "According to Roonwal and Rathore (1976), <i>Nasutitermes araujoi</i> was based on a single nest collected by M. L. Roonwal on 2 August 1957 on a rubber tree (<i>Hevea</i>) at Belterra, Pará, and was described from soldiers, workers and nymphs; the species is named after the Brazilian termitologist R. L. Araujo and was known only from its type locality in 1976. Soldiers measure 3.7–5.1 mm in total length to the tip of the mandibles, with head plus rostrum 1.63–1.84 mm long and 1.26–1.37 mm wide and 13 antennal segments; compared with the Peruvian congener, the rostrum is shorter and wider, the antennae have 13 segments (versus 14), segment 3 is shorter than segment 2 (versus longer), and the workers are dimorphic (versus monomorphic) with 14 antennal segments (versus 15). In the rubber plantation almost every twentieth tree carried a nest in the fork 2–3 m above the ground; the nest is an irregularly roundish mass of black, porous wood carton with a wrinkled surface, about 45 × 60 cm on average, and flat wavy runways 1–2 cm wide of black earthy material run from the ground up the trunk.",
+     "text_es": "Según Roonwal y Rathore (1976), <i>Nasutitermes araujoi</i> se basó en un único nido recolectado por M. L. Roonwal el 2 de agosto de 1957 en un árbol de caucho (<i>Hevea</i>) en Belterra (Pará) y se describió a partir de soldados, obreras y ninfas; la especie está dedicada al termitólogo brasileño R. L. Araujo y en 1976 solo se conocía de su localidad tipo. Los soldados miden 3,7–5,1 mm de longitud total hasta la punta de las mandíbulas, con cabeza más rostro de 1,63–1,84 mm de largo y 1,26–1,37 mm de ancho y 13 artejos antenales; en comparación con el congénere peruano, el rostro es más corto y ancho, las antenas tienen 13 artejos (frente a 14), el artejo 3 es más corto que el 2 (frente a más largo), y las obreras son dimorfas (frente a monomorfas) con 14 artejos antenales (frente a 15). En la plantación de caucho casi uno de cada veinte árboles tenía un nido en la horquilla a 2–3 m del suelo; el nido es una masa irregularmente redondeada de cartón de madera negro y poroso con superficie rugosa, de unos 45 × 60 cm por término medio, y por el tronco ascienden galerías onduladas de material terroso negro de 1–2 cm de ancho.",
+     "src": [
+      "S0588"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0588",
+   "citation": "Roonwal, M. L.; Rathore, N. S. 1976. Termites from the Amazon basin, Brazil, with new records and two new Nasutitermes. Records of the Zoological Survey of India: 163–184.",
+   "url": "https://archive.org/details/rzsi-161407-111196"
+  }
+ ]
+}

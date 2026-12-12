@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "北澳稀树草原的群落组成",
@@ -315,6 +315,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1976 年亚马逊盆地的两新种",
+   "heading_en": "Two new species from the Amazon basin, 1976",
+   "heading_es": "Dos especies nuevas de la cuenca del Amazonas, 1976",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 与 Rathore（1976）对亚马逊盆地白蚁的整理，象白蚁属（<i>Nasutitermes</i>）在帕拉州 Belterra 与布拉干提纳（Região Bragantina）各描述 1 个新种：阿劳若象白蚁（<i>Nasutitermes araujoi</i>）与当时置于象白蚁属（<i>Nasutitermes</i>）的 <i>Nasutitermes bragantinus</i>（本站现置于圆白蚁属（<i>Rotunditermes</i>））；前者模式产地 Belterra，据兵蚁、工蚁与若虫描述，后者模式产地布拉干提纳，仅据兵蚁描述。该研究还首次在巴西记录圭亚那象白蚁（<i>Nasutitermes guayanae</i>），此前该种仅知于圭亚那、苏里南与秘鲁；作者据此预期它分布于巴西东北与秘鲁之间的亚马逊盆地。",
+     "text_en": "According to Roonwal and Rathore's (1976) account of termites from the Amazon basin, two new species of <i>Nasutitermes</i> were described, one from Belterra and one from the Região Bragantina, Pará: <i>Nasutitermes araujoi</i> and <i>Nasutitermes bragantinus</i>, the latter now placed in <i>Rotunditermes</i>; the first has its type locality at Belterra and was described from soldiers, workers and nymphs, the second has its type locality in the Região Bragantina and was described from soldiers only. The study also recorded <i>Nasutitermes guayanae</i> from Brazil for the first time, a species previously known only from Guyana, Surinam and Peru; the authors therefore expected it to occur in the Amazon basin between north-eastern Brazil and Peru.",
+     "text_es": "Según el estudio de Roonwal y Rathore (1976) sobre las termitas de la cuenca del Amazonas, se describieron dos especies nuevas de <i>Nasutitermes</i>, una de Belterra y otra de la Região Bragantina (Pará): <i>Nasutitermes araujoi</i> y <i>Nasutitermes bragantinus</i>, esta última situada actualmente en <i>Rotunditermes</i>; la primera tiene su localidad tipo en Belterra y se describió a partir de soldados, obreras y ninfas, y la segunda tiene su localidad tipo en la Região Bragantina y se describió solo a partir de soldados. El estudio también registró <i>Nasutitermes guayanae</i> por primera vez en Brasil, especie conocida antes solo de Guyana, Surinam y Perú; los autores por ello esperaban que ocurriera en la cuenca del Amazonas entre el noreste de Brasil y Perú.",
+     "src": [
+      "S0588"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -361,6 +376,11 @@
    "id": "S0537",
    "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
    "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
+  },
+  {
+   "id": "S0588",
+   "citation": "Roonwal, M. L.; Rathore, N. S. 1976. Termites from the Amazon basin, Brazil, with new records and two new Nasutitermes. Records of the Zoological Survey of India: 163–184.",
+   "url": "https://archive.org/details/rzsi-161407-111196"
   }
  ]
 }

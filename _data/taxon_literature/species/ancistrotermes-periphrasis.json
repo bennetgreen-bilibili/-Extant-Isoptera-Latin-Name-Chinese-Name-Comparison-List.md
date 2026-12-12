@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-12",
+ "sections": [
+  {
+   "heading": "命名与模式产地",
+   "heading_en": "Nomenclature and type locality",
+   "heading_es": "Nomenclatura y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966），迂回钩白蚁（<i>Ancistrotermes periphrasis</i>）由 Sjöstedt 1924 年据苏丹标本描述；1966 年的属级修订把它列为钩白蚁属（<i>Ancistrotermes</i>）当时已知的 5 个种之一，修订后该属共处理 8 种。",
+     "text_en": "According to Harris (1966), <i>Ancistrotermes periphrasis</i> was described by Sjöstedt in 1924 from Sudan; the 1966 revision of the genus listed it as one of the five species of <i>Ancistrotermes</i> then known, and treated eight species in all.",
+     "text_es": "Según Harris (1966), <i>Ancistrotermes periphrasis</i> fue descrita por Sjöstedt en 1924 a partir de material de Sudán; la revisión del género de 1966 la incluyó entre las cinco especies de <i>Ancistrotermes</i> entonces conocidas y trató ocho especies en total.",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0610",
+   "citation": "Harris, W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18: 1–20.",
+   "url": "https://archive.org/details/biostor-113626"
+  }
+ ]
+}

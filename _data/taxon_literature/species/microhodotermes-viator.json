@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-11",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "蚁丘密度与降雨、植被生产力的关系",
@@ -15,6 +15,29 @@
    ],
    "heading_en": "Mound density in relation to rainfall and vegetative productivity",
    "heading_es": "Densidad de montículos en relación con la precipitación y la productividad vegetal"
+  },
+  {
+   "heading": "卡拉哈里与纳马兰的品级量度",
+   "heading_en": "Caste measurements from the Kalahari and Namaland",
+   "heading_es": "Medidas de las castas del Kalahari y Namaland",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri 对 Schultze 在卡拉哈里与纳马兰采集的 Termitidae 的研究（意大利文），旅游小草白蚁（<i>Microhodotermes viator</i>，文中作 <i>Hodotermes viator</i>）在 Klein-Namaland 的 Steinkopf 采到卵、各龄幼虫、大、中、小工蚁、兵蚁、大量若虫、6 头未成熟有翅成虫与 3 头蚁后；卵长约 1 mm、宽 0.45 mm，1 龄幼虫白色无眼、触角 11 节、体长 1.8 mm，2 龄体长 2.5 mm、触角 12 节，3 龄体长 3 mm、触角 13 节。大工蚁体长 10 mm、头宽 3 mm、触角 29 节；中工蚁 7 mm、2.7 mm、27 节；小工蚁 6 mm、2 mm、27 节。大兵蚁体长 12 mm、头连上颚 6 mm、宽 3.9 mm；中兵蚁 10 mm、4.6 mm、2.95 mm；小兵蚁 8.5 mm、4 mm、2.5 mm；蚁后体长 24 mm、宽 5 mm。",
+     "text_en": "According to Silvestri's study of the Termitidae collected by Schultze in the Kalahari and Namaland (in Italian), <i>Microhodotermes viator</i> (cited there as <i>Hodotermes viator</i>) was represented at Steinkopf, Klein-Namaland, by eggs, larvae of several instars, major, intermediate and minor workers, soldiers, numerous nymphs, six immature winged adults and three queens; the egg is about 1 mm long and 0.45 mm wide, the first-instar larva is white and eyeless with 11 antennal segments and a body length of 1.8 mm, the second instar measures 2.5 mm with 12 segments and the third 3 mm with 13. Major workers measure 10 mm in body length with a head width of 3 mm and 29 antennal segments, intermediate workers 7 mm, 2.7 mm and 27 segments, and minor workers 6 mm, 2 mm and 27 segments. Major soldiers measure 12 mm in body length with head plus mandibles 6 mm and width 3.9 mm, intermediate soldiers 10 mm, 4.6 mm and 2.95 mm, and minor soldiers 8.5 mm, 4 mm and 2.5 mm; the queen measures 24 mm long and 5 mm wide.",
+     "text_es": "Según el estudio de Silvestri sobre los Termitidae recolectados por Schultze en el Kalahari y Namaland (en italiano), <i>Microhodotermes viator</i> (citada allí como <i>Hodotermes viator</i>) estaba representada en Steinkopf, Klein-Namaland, por huevos, larvas de varios estadios, obreras mayores, intermedias y menores, soldados, numerosas ninfas, seis adultos alados inmaduros y tres reinas; el huevo mide unos 1 mm de largo y 0,45 mm de ancho, la larva de primer estadio es blanca y sin ojos, con 11 artejos antenales y 1,8 mm de longitud, la de segundo estadio mide 2,5 mm con 12 artejos y la de tercero 3 mm con 13. Las obreras mayores miden 10 mm de longitud corporal, 3 mm de anchura de cabeza y tienen 29 artejos antenales; las intermedias 7 mm, 2,7 mm y 27 artejos; las menores 6 mm, 2 mm y 27 artejos. Los soldados mayores miden 12 mm de longitud corporal, 6 mm de cabeza con mandíbulas y 3,9 mm de anchura; los intermedios 10 mm, 4,6 mm y 2,95 mm; los menores 8,5 mm, 4 mm y 2,5 mm; la reina mide 24 mm de largo y 5 mm de ancho.",
+     "src": [
+      "S0605"
+     ]
+    },
+    {
+     "text": "Silvestri 认为 Sjöstedt 1900 年据体型差异建立的 <i>Hodotermes aurivillii</i> 只是该种的大型个体，应作异名；Lüderitzbucht 1904 年 1–2 月另采到多头工蚁与 1 头兵蚁。",
+     "text_en": "Silvestri considered <i>Hodotermes aurivillii</i>, established by Sjöstedt in 1900 on size differences, to be based merely on large individuals of this species and therefore a synonym; at Lüderitzbucht, in January–February 1904, many workers and one soldier were also collected.",
+     "text_es": "Silvestri consideró que <i>Hodotermes aurivillii</i>, establecida por Sjöstedt en 1900 por diferencias de tamaño, se basaba solo en individuos grandes de esta especie y debía por tanto considerarse sinónimo; en Lüderitzbucht, en enero–febrero de 1904, se recolectaron además muchas obreras y un soldado.",
+     "src": [
+      "S0605"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +45,11 @@
    "id": "S0156",
    "citation": "Picker, M. D.; Hoffman, M. T.; Leverton, B. 2006. Density of Microhodotermes viator (Hodotermitidae) mounds in southern Africa in relation to rainfall and vegetative productivity gradients. Journal of Zoology.",
    "doi": "10.1111/j.1469-7998.2006.00189.x"
+  },
+  {
+   "id": "S0605",
+   "citation": "Silvestri, F. B. Archiptera (I.). Termitidae. In: Schultze, L., Kalahari and Namaland collections. DOI 10.5281/zenodo.16465618.",
+   "url": "https://zenodo.org/records/16465618"
   }
  ]
 }

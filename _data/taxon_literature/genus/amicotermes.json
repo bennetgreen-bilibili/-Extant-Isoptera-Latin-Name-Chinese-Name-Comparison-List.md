@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-12",
+ "sections": [
+  {
+   "heading": "无兵蚁属的修订与土壤动物区系意义",
+   "heading_en": "Revision of the soldierless genus and its role in the soil fauna",
+   "heading_es": "Revisión del género sin soldados y su papel en la fauna del suelo",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1999）对善白蚁属（<i>Amicotermes</i>）的修订，该属隶于白蚁科（Termitidae）无兵蚁亚科（Apicotermitinae），是热带非洲土壤动物区系的重要成分，取食土壤或根，部分在土壤、木材与凋落物交界活动；在森林与稀树草原中数量与多样性都高，占土壤生物活生物量的显著部分，并参与土壤翻动、通气与水分下渗。修订前非洲已知无兵蚁白蚁 60 种、16 属（Sands 1972），善白蚁属（<i>Amicotermes</i>）仅 1 种，产刚果南部；本册描述 11 个新种，使该属记录种数达 12 种。该属被优先处理，是因为其肠瓣具刺与微刺，在这一难以处理的类群中提供了较好的种级分类性状。新种除 2 例外均采自喀麦隆 Mbalmayo 森林保护区与刚果 Mayombe 的雨林或退化林，最后 1 个新种来自科特迪瓦上几内亚森林；作者认为该属可能仅限于雨林。",
+     "text_en": "According to Sands's (1999) revision of <i>Amicotermes</i>, the genus belongs to the Apicotermitinae (Termitidae) and is an important component of the soil fauna of tropical Africa, feeding on soil or roots, some species at the soil/wood/litter interface; it is abundant and diverse in forest and savanna, accounts for a significant part of the live biomass of soil organisms and contributes to soil turnover, aeration and water penetration. Before the revision, 60 species in 16 genera of soldierless termites were known from Africa (Sands 1972), and <i>Amicotermes</i> was represented by a single species from southern Congo; the present work describes 11 new species, bringing the genus to 12 recorded species. The genus was treated first because its enteric valve bears spines and spicules that provide useful species-level characters in an otherwise difficult group. Apart from two exceptions, the new species were collected in rain forest or degraded derivatives in the Mbalmayo Forest Reserve, Cameroon, and at Mayombe, Congo, and the last new species came from the Upper Guinean Forest in Ivory Coast; the author considered the genus probably confined to rain forest.",
+     "text_es": "Según la revisión de <i>Amicotermes</i> de Sands (1999), el género pertenece a Apicotermitinae (Termitidae) y es un componente importante de la fauna del suelo del África tropical, pues se alimenta de suelo o raíces, y algunas especies viven en la interfaz suelo/madera/hojarasca; es abundante y diverso en bosques y sabanas, representa una parte significativa de la biomasa viva de los organismos del suelo y contribuye a la remoción, aireación e infiltración del agua. Antes de la revisión se conocían de África 60 especies de termitas sin soldados en 16 géneros (Sands 1972), y <i>Amicotermes</i> estaba representado por una sola especie del sur del Congo; esta obra describe 11 especies nuevas, elevando el género a 12 especies registradas. El género se trató primero porque su válvula entérica posee espinas y espículas que ofrecen buenos caracteres específicos en un grupo por lo demás difícil. Salvo dos excepciones, las especies nuevas se recolectaron en selva o en sus derivados degradados en la Reserva Forestal de Mbalmayo (Camerún) y en Mayombe (Congo), y la última especie nueva procede del Bosque de Guinea Superior en Costa de Marfil; el autor consideró que el género probablemente está confinado a la selva.",
+     "src": [
+      "S0606"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0606",
+   "citation": "Sands, W. A. 1999. A review of the soldierless African termite genus Amicotermes Sands 1972 (Isoptera, Termitidae, Apicotermitinae). Bulletin of the Natural History Museum, London (Entomology) 68(2): 145–193.",
+   "url": "https://doi.org/10.5281/zenodo.16460268"
+  }
+ ]
+}

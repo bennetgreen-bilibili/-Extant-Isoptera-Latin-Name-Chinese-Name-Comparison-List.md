@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "巢室的空间格局",
@@ -30,17 +30,52 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属征与分布",
+   "heading_en": "Genus diagnosis and distribution",
+   "heading_es": "Diagnosis del género y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966）对钩白蚁属（<i>Ancistrotermes</i>）的修订，该属隶于白蚁科（Termitidae）大白蚁亚科（Macrotermitinae），分布于撒哈拉以南非洲与热带亚洲，见于北纬 13° 至南纬 23°、海拔 1,600 m 以下的稀树草原林地；在草原内的廊道林常见，在郁闭雨林与半荒漠灌丛少见。有翅成虫头宽含眼 1.58–1.86 mm、前翅长 15–20 mm、触角 17 节（土白蚁属（<i>Odontotermes</i>）19 节、小白蚁属（<i>Microtermes</i>）15 或 16 节）；兵蚁二型，大兵蚁头连上颚 1.50–2.40 mm、触角 15 节，小兵蚁 1.14–1.90 mm、触角 14 或 15 节；工蚁亦二型，大工蚁头宽 1.4–1.6 mm，小工蚁 0.8–1.0 mm。该属是非洲大面积土壤大型动物区系的重要成分，并因危害幼树（尤以桉属（<i>Eucalyptus</i>））、茶园与建筑木材而有经济意义；宽背钩白蚁（<i>Ancistrotermes latinotus</i>）与东非、南非的米扬博（miombo）林地关系密切。",
+     "text_en": "According to Harris's (1966) revision of <i>Ancistrotermes</i>, the genus belongs to the Macrotermitinae (Termitidae) and occurs in sub-Saharan Africa and tropical Asia, in savanna woodlands between 13° N and 23° S at elevations below 1,600 m; it is common in gallery forests within the savanna but uncommon in closed-canopy rain forest and in semi-desert thorn bush. The imago has a head width including eyes of 1.58–1.86 mm, a fore-wing length of 15–20 mm and 17 antennal segments (19 in <i>Odontotermes</i>, 15 or 16 in <i>Microtermes</i>); the soldiers are dimorphic, major soldiers measuring 1.50–2.40 mm in head plus mandibles with 15 antennal segments and minor soldiers 1.14–1.90 mm with 14 or 15 segments; the workers are also dimorphic, major workers with a head width of 1.4–1.6 mm and minor workers 0.8–1.0 mm. The genus is a significant component of the soil macrofauna over large parts of Africa and is of economic importance through damage to young trees (especially <i>Eucalyptus</i>), tea plantations and construction timber; <i>Ancistrotermes latinotus</i> is closely associated with the miombo woodlands of eastern and southern Africa.",
+     "text_es": "Según la revisión de <i>Ancistrotermes</i> de Harris (1966), el género pertenece a Macrotermitinae (Termitidae) y se distribuye por el África subsahariana y el Asia tropical, en sabanas arboladas entre 13° N y 23° S, por debajo de 1.600 m de altitud; es común en los bosques de galería de la sabana pero escaso en la selva de dosel cerrado y en el matorral espinoso semidesértico. El imago tiene una anchura de cabeza con ojos de 1,58–1,86 mm, un ala anterior de 15–20 mm y 17 artejos antenales (19 en <i>Odontotermes</i>, 15 o 16 en <i>Microtermes</i>); los soldados son dimorfos, con soldados mayores de 1,50–2,40 mm (cabeza con mandíbulas) y 15 artejos antenales, y soldados menores de 1,14–1,90 mm con 14 o 15 artejos; las obreras también son dimorfas, con una anchura de cabeza de 1,4–1,6 mm en las mayores y 0,8–1,0 mm en las menores. El género es un componente importante de la macrofauna del suelo en gran parte de África y tiene importancia económica por los daños a árboles jóvenes (especialmente <i>Eucalyptus</i>), a las plantaciones de té y a la madera de construcción; <i>Ancistrotermes latinotus</i> está estrechamente asociada a los bosques de miombo del este y el sur de África.",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "1966 年的属级修订",
+   "heading_en": "The genus revised in 1966",
+   "heading_es": "El género revisado en 1966",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966），Silvestri 1912 年以亚属名 <i>Termes (Ancistrotermes)</i> 发表该属，1914 年提升为属，当时包括 2 种西非白蚁：十字钩白蚁（<i>Ancistrotermes crucifer</i>）与凹胸钩白蚁（<i>Ancistrotermes cavithorax</i>）；此后陆续加入宽背钩白蚁（<i>Ancistrotermes latinotus</i>，刚果东南与安哥拉）、几内亚钩白蚁（<i>Ancistrotermes guineensis</i>，葡属几内亚）与迂回钩白蚁（<i>Ancistrotermes periphrasis</i>，苏丹）。他把 <i>Ancistrotermes lembomboensis</i> Fuller, 1922（斯威士兰、德兰士瓦与莫桑比克）与 <i>Ancistrotermes amphidon</i> Sjöstedt, 1926（加纳）归入异名，并描述 2 个东非新种，共处理 8 种。",
+     "text_en": "According to Harris (1966), Silvestri published the genus in 1912 as the subgenus <i>Termes (Ancistrotermes)</i> and raised it to genus rank in 1914, initially for two West African termites, <i>Ancistrotermes crucifer</i> and <i>Ancistrotermes cavithorax</i>; <i>Ancistrotermes latinotus</i> (south-eastern Congo and Angola), <i>Ancistrotermes guineensis</i> (Portuguese Guinea) and <i>Ancistrotermes periphrasis</i> (Sudan) were added later. He placed <i>Ancistrotermes lembomboensis</i> Fuller, 1922 (Swaziland, Transvaal and Mozambique) and <i>Ancistrotermes amphidon</i> Sjöstedt, 1926 (Ghana) in synonymy and described two new East African species, treating eight species in all.",
+     "text_es": "Según Harris (1966), Silvestri publicó el género en 1912 como subgénero <i>Termes (Ancistrotermes)</i> y lo elevó a rango de género en 1914, inicialmente para dos termitas de África occidental, <i>Ancistrotermes crucifer</i> y <i>Ancistrotermes cavithorax</i>; más tarde se añadieron <i>Ancistrotermes latinotus</i> (sureste del Congo y Angola), <i>Ancistrotermes guineensis</i> (Guinea portuguesa) y <i>Ancistrotermes periphrasis</i> (Sudán). Situó <i>Ancistrotermes lembomboensis</i> Fuller, 1922 (Suazilandia, Transvaal y Mozambique) y <i>Ancistrotermes amphidon</i> Sjöstedt, 1926 (Ghana) en sinonimia y describió dos especies nuevas de África oriental, tratando ocho especies en total.",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
   }
  ],
  "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
   {
    "id": "S0193",
    "citation": "Bigger, M. 1966. The biology and control of termites damaging field crops in Tanganyika. Bulletin of Entomological Research.",
    "doi": "10.1017/S0007485300056509"
   },
   {
-   "id": "S0001",
-   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+   "id": "S0610",
+   "citation": "Harris, W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18: 1–20.",
+   "url": "https://archive.org/details/biostor-113626"
   }
  ],
  "originals": []

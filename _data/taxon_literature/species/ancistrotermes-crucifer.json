@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-12",
+ "sections": [
+  {
+   "heading": "命名、产地与生物学",
+   "heading_en": "Nomenclature, localities and biology",
+   "heading_es": "Nomenclatura, localidades y biología",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966），十字钩白蚁（<i>Ancistrotermes crucifer</i>）由 Sjöstedt 1897 年据塞拉利昂与喀麦隆（Abo、Mungo）的有翅成虫描述，1900 年补充各品级，但当时检查的兵蚁与工蚁仅来自安哥拉 Malanga；Silvestri 1914 年才首次给出西非兵蚁的记述。该种分布于西非与刚果的稀树草原与林地，南达安哥拉米扬博林地的北界，在加纳与尼日利亚也筑巢于大白蚁属（<i>Macrotermes</i>）、方白蚁属（<i>Cubitermes</i>）与三脉白蚁属（<i>Trinervitermes</i>）等其他白蚁的蚁丘壁内。地下巢由直径约 2 英寸的球形巢室与通道组成，巢室内有菌圃。",
+     "text_en": "According to Harris (1966), <i>Ancistrotermes crucifer</i> was described by Sjöstedt in 1897 from winged adults from Sierra Leone and Cameroon (Abo and Mungo), with all castes described in 1900, although the soldiers and workers then examined came only from Malanga, Angola; the first account of West African soldiers was given by Silvestri in 1914. The species occurs throughout the savannas and woodlands of West Africa and the Congo, south to the northern limit of the miombo woodland in Angola, and in Ghana and Nigeria it also nests in the walls of mounds built by other termites such as <i>Macrotermes</i>, <i>Cubitermes</i> and <i>Trinervitermes</i>. Its subterranean nest system consists of roughly spherical chambers about 2 inches in diameter connected by galleries, the chambers containing fungus combs.",
+     "text_es": "Según Harris (1966), <i>Ancistrotermes crucifer</i> fue descrita por Sjöstedt en 1897 a partir de adultos alados de Sierra Leona y Camerún (Abo y Mungo), con todas las castas descritas en 1900, aunque los soldados y obreras examinados entonces procedían solo de Malanga (Angola); el primer relato de soldados de África occidental lo dio Silvestri en 1914. La especie habita las sabanas y bosques de África occidental y el Congo, hasta el límite norte del bosque de miombo en Angola, y en Ghana y Nigeria también anida en las paredes de montículos construidos por otras termitas como <i>Macrotermes</i>, <i>Cubitermes</i> y <i>Trinervitermes</i>. Su sistema de nidos subterráneos consta de cámaras aproximadamente esféricas de unas 2 pulgadas de diámetro unidas por galerías, que contienen panales de hongos.",
+     "src": [
+      "S0610"
+     ]
+    },
+    {
+     "text": "工蚁在死树桩与活树干上筑覆盖通道觅食死木，常危害花生与桉树（<i>Eucalyptus</i>）幼树，在加纳还危害石梓属（<i>Gmelina</i>）与柚木幼树；安哥拉 Dundo 的有翅成虫于 8 月 18 时羽飞，刚果东南 Upemba 国家公园在 10 月。大兵蚁头连上颚 1.82–2.05 mm、小兵蚁 1.23–1.46 mm；有翅成虫头宽含眼 1.68–1.77 mm、前翅长 15–16 mm。",
+     "text_en": "The workers build covered runways on dead tree stumps and on the trunks of living trees in search of dead wood, and commonly damage groundnuts and young <i>Eucalyptus</i> trees; in Ghana they also attack saplings of <i>Gmelina</i> and teak. Winged adults were recorded swarming at Dundo, Angola, at 18:00 in August and in Upemba National Park, south-eastern Congo, in October. Major soldiers measure 1.82–2.05 mm and minor soldiers 1.23–1.46 mm in head plus mandibles; the imago has a head width including eyes of 1.68–1.77 mm and a fore-wing length of 15–16 mm.",
+     "text_es": "Las obreras construyen galerías cubiertas sobre tocones muertos y troncos de árboles vivos en busca de madera muerta, y dañan con frecuencia los cacahuetes y los árboles jóvenes de <i>Eucalyptus</i>; en Ghana también atacan brinzales de <i>Gmelina</i> y teca. Se registraron enjambres de adultos alados en Dundo (Angola) a las 18:00 en agosto y en el Parque Nacional de Upemba, sureste del Congo, en octubre. Los soldados mayores miden 1,82–2,05 mm y los menores 1,23–1,46 mm (cabeza con mandíbulas); el imago tiene una anchura de cabeza con ojos de 1,68–1,77 mm y un ala anterior de 15–16 mm.",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0610",
+   "citation": "Harris, W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18: 1–20.",
+   "url": "https://archive.org/details/biostor-113626"
+  }
+ ]
+}

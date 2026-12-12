@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "模式产地与北方种的区分",
+   "heading_en": "Type locality and separation from the northern species",
+   "heading_es": "Localidad tipo y separación de la especie septentrional",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1922），红头镰白蚁（<i>Drepanotermes rubriceps</i>）由 Froggatt 1897 年以 <i>Termes rubriceps</i> 为名描述，模式产地为中澳 McKinley Ranges。Hill 1915 年把达尔文（北领地）的 1 头脱翅有翅成虫定作该种（由 Froggatt 据兵蚁与工蚁鉴定），后来在同地采到完整标本；他又检查了中澳 Tennant's Creek 与 Leigh Creek 的一系列有翅成虫、兵蚁与工蚁，认为属该种。比较达尔文与中澳的有翅成虫后，他认为两者是明显不同的种，但兵蚁结构差异极小，中澳标本头色明显较浅、触角结构有小差异；北方种因此另立为 <i>Drepanotermes septentrionalis</i>。该种有翅成虫体长连翅 21–22 mm、去翅 11 mm，头连上颚 2.35 mm，前翅 18.3 mm，触角 16 节；兵蚁头连上颚 2.82 mm，触角 17–18 节。",
+     "text_en": "According to Hill (1922), <i>Drepanotermes rubriceps</i> was described by Froggatt in 1897 as <i>Termes rubriceps</i>, with its type locality in the McKinley Ranges, Central Australia. Hill (1915) identified a dealated winged adult from Darwin (Northern Territory) as this species, the determination having been made by Froggatt from soldiers and workers, and a perfect specimen was later obtained at the same locality; he also examined a series of winged adults, soldiers and workers from Tennant's Creek and Leigh Creek, Central Australia, which he referred to the species. Comparing the winged adults from Darwin with those from Central Australia, he found them to be two clearly distinct species, although the soldiers differ hardly at all structurally, the Central Australian specimens having distinctly paler heads and small differences in antennal structure; the northern species was therefore described as <i>Drepanotermes septentrionalis</i>. The winged adult of this species measures 21–22 mm with wings and 11 mm without, with head plus mandibles 2.35 mm, fore-wing 18.3 mm and 16 antennal segments; the soldier has head plus mandibles 2.82 mm and 17–18 antennal segments.",
+     "text_es": "Según Hill (1922), <i>Drepanotermes rubriceps</i> fue descrita por Froggatt en 1897 como <i>Termes rubriceps</i>, con su localidad tipo en las McKinley Ranges, Australia Central. Hill (1915) identificó un adulto alado dealado de Darwin (Territorio del Norte) como esta especie, determinación realizada por Froggatt a partir de soldados y obreras, y más tarde se obtuvo un ejemplar perfecto en la misma localidad; también examinó una serie de adultos alados, soldados y obreras de Tennant's Creek y Leigh Creek (Australia Central), que refirió a la especie. Al comparar los adultos alados de Darwin con los de Australia Central, encontró que eran dos especies claramente distintas, aunque los soldados apenas difieren estructuralmente, con los ejemplares de Australia Central de cabeza claramente más pálida y pequeñas diferencias en la estructura antenal; la especie septentrional se describió por ello como <i>Drepanotermes septentrionalis</i>. El adulto alado de esta especie mide 21–22 mm con alas y 11 mm sin ellas, con cabeza más mandíbulas de 2,35 mm, ala anterior de 18,3 mm y 16 artejos antenales; el soldado tiene cabeza más mandíbulas de 2,82 mm y 17–18 artejos antenales.",
+     "src": [
+      "S0553"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0190",
    "citation": "J. A. L. Watson; D H Perry 1981 The Australian harvester temites of the genus Drepanotermes (Isoptera : Termitinae). Australian Journal of Zoology Supplementary Series.",
    "doi": "10.1071/ajzs078"
+  },
+  {
+   "id": "S0553",
+   "citation": "Hill, G. F. 1922. On some Australian termites of the genera Drepanotermes, Hamitermes and Leucotermes. Bulletin of Entomological Research 12: 363–399.",
+   "url": "https://doi.org/10.5281/zenodo.16157381"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "乍得甘蔗园的危害与药剂防治",
@@ -38,17 +38,37 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "命名与模式产地",
+   "heading_en": "Nomenclature and type locality",
+   "heading_es": "Nomenclatura y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966），几内亚钩白蚁（<i>Ancistrotermes guineensis</i>）由 Silvestri 1912 年据葡属几内亚（今几内亚比绍）标本描述；1966 年的属级修订把它列为钩白蚁属（<i>Ancistrotermes</i>）当时已知的 5 个种之一，修订后该属共处理 8 种。",
+     "text_en": "According to Harris (1966), <i>Ancistrotermes guineensis</i> was described by Silvestri in 1912 from Portuguese Guinea (now Guinea-Bissau); the 1966 revision of the genus listed it as one of the five species of <i>Ancistrotermes</i> then known, and treated eight species in all.",
+     "text_es": "Según Harris (1966), <i>Ancistrotermes guineensis</i> fue descrita por Silvestri en 1912 a partir de material de Guinea portuguesa (actual Guinea-Bisáu); la revisión del género de 1966 la incluyó entre las cinco especies de <i>Ancistrotermes</i> entonces conocidas y trató ocho especies en total.",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
   }
  ],
  "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
   {
    "id": "S0256",
    "citation": "Corinne Rouland-Lefèvre; Mora, P. 2002. Control of Ancistrotermes guineensis Silvestri (Termitidae: Macrotermitinae), a pest of sugarcane in Chad. International Journal of Pest Management.",
    "doi": "10.1080/09670870110094387"
   },
   {
-   "id": "S0001",
-   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+   "id": "S0610",
+   "citation": "Harris, W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18: 1–20.",
+   "url": "https://archive.org/details/biostor-113626"
   }
  ],
  "originals": [

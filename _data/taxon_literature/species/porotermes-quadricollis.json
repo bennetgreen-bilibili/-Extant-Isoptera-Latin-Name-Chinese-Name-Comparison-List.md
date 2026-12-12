@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "分布南界与温度",
@@ -15,6 +15,21 @@
      "text_es": "Según Scheffrahn et al. (2015), <i>Porotermes quadricollis</i> alcanza unos 48,9°S en la provincia de Magallanes, Chile, el límite meridional de la distribución de las termitas; su localidad en Puerto Aysén, Chile, tiene una temperatura media anual de unos 8 °C, mientras que solo <i>Zootermopsis</i> y <i>Reticulitermes</i> viven en climas con temperaturas medias anuales de 4–6 °C."
     }
    ]
+  },
+  {
+   "heading": "智利分布",
+   "heading_en": "Distribution in Chile",
+   "heading_es": "Distribución en Chile",
+   "paragraphs": [
+    {
+     "text": "根据 Mjöberg（1920），方颈洞白蚁（<i>Porotermes quadricollis</i>）分布于智利，是洞白蚁属（<i>Porotermes</i>）当时已知 5 个种中唯一产于南美洲的种；其余 4 种分别产于南非、新南威尔士、塔斯马尼亚与维多利亚。",
+     "text_en": "According to Mjöberg (1920), <i>Porotermes quadricollis</i> occurs in Chile and was the only South American species among the five then known in <i>Porotermes</i>; the other four occurred in South Africa, New South Wales, Tasmania and Victoria respectively.",
+     "text_es": "Según Mjöberg (1920), <i>Porotermes quadricollis</i> se distribuye por Chile y era la única especie sudamericana entre las cinco entonces conocidas de <i>Porotermes</i>; las otras cuatro se distribuían por Sudáfrica, Nueva Gales del Sur, Tasmania y Victoria, respectivamente.",
+     "src": [
+      "S0586"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0247",
    "citation": "Scheffrahn, R. H. 2015. Global elevational, latitudinal, and climatic limits for termites and the redescription of Rugitermes laticollis Snyder (Isoptera: Kalotermitidae) from the Andean Highlands. Universidade Estadual de Feira de Santana.",
    "doi": "10.13102/sociobiology.v62i3.793"
+  },
+  {
+   "id": "S0586",
+   "citation": "Mjöberg, E. 1920. Results of Dr E. Mjöberg's Swedish scientific expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15).",
+   "url": "https://archive.org/details/biostor-105562"
   }
  ]
 }

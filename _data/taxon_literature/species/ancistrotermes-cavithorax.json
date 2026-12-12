@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "兵蚁的萜类防御分泌物",
@@ -30,17 +30,37 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革与异名",
+   "heading_en": "Taxonomic history and synonymy",
+   "heading_es": "Historia taxonómica y sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966），凹胸钩白蚁（<i>Ancistrotermes cavithorax</i>）最初由 Sjöstedt 1899 年以白蚁属（<i>Termes</i>）的 <i>Termes cavithorax</i> 为名，据喀麦隆 Victoria 的兵蚁描述，1900 年补充描述；1913 年 Holmgren 将其移入小白蚁属（<i>Microtermes</i>），1914 年 Sjöstedt 又记作 <i>Termes (Microtermes) cavithorax</i>，1926 年归入钩白蚁属（<i>Ancistrotermes</i>）。Harris 把 Sjöstedt 1926 年据加纳兵蚁描述的 <i>Ancistrotermes amphidon</i> 定为该种异名，认为它只是各品级体型较大的一批个体；有翅成虫 1926 年据加纳标本描述，现已知头宽含眼 1.59–1.77 mm、前翅长 15.0–16.0 mm，大兵蚁头连上颚 1.50–1.82 mm、小兵蚁 1.14–1.36 mm。Wasmann 1911 年把刚果 Sankuru 的标本记作该种，后由 Emerson 与 Snyder 在 Snyder（1949）中指定为新种 <i>Ancistrotermes wasmanni</i>。",
+     "text_en": "According to Harris (1966), <i>Ancistrotermes cavithorax</i> was first described by Sjöstedt in 1899 as <i>Termes cavithorax</i> from soldiers collected at Victoria, Cameroon, and described in greater detail in 1900; Holmgren transferred it to <i>Microtermes</i> in 1913, Sjöstedt recorded it as <i>Termes (Microtermes) cavithorax</i> in 1914 and it was placed in <i>Ancistrotermes</i> in 1926. Harris synonymised <i>Ancistrotermes amphidon</i>, described by Sjöstedt in 1926 from Ghanaian soldiers, regarding it as a series of individuals larger in all castes; the imago was described from Ghana in 1926 and measures 1.59–1.77 mm in head width including eyes and 15.0–16.0 mm in fore-wing length, while major soldiers measure 1.50–1.82 mm and minor soldiers 1.14–1.36 mm in head plus mandibles. Wasmann (1911) identified material from Sankuru, Congo, as this species, and it was later designated the new species <i>Ancistrotermes wasmanni</i> by Emerson and Snyder in Snyder (1949).",
+     "text_es": "Según Harris (1966), <i>Ancistrotermes cavithorax</i> fue descrita por primera vez por Sjöstedt en 1899 como <i>Termes cavithorax</i> a partir de soldados de Victoria (Camerún) y descrita con más detalle en 1900; Holmgren la transfirió a <i>Microtermes</i> en 1913, Sjöstedt la citó como <i>Termes (Microtermes) cavithorax</i> en 1914 y fue situada en <i>Ancistrotermes</i> en 1926. Harris sinonimizó <i>Ancistrotermes amphidon</i>, descrita por Sjöstedt en 1926 a partir de soldados de Ghana, considerándola una serie de individuos de todas las castas de mayor tamaño; el imago fue descrito de Ghana en 1926 y mide 1,59–1,77 mm de anchura de cabeza con ojos y 15,0–16,0 mm de ala anterior, mientras que los soldados mayores miden 1,50–1,82 mm y los menores 1,14–1,36 mm (cabeza con mandíbulas). Wasmann (1911) identificó material de Sankuru (Congo) como esta especie, y más tarde Emerson y Snyder lo designaron como la especie nueva <i>Ancistrotermes wasmanni</i> en Snyder (1949).",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
   }
  ],
  "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
   {
    "id": "S0216",
    "citation": "Baker, R.; Briner, P. H.; Evans, D. A. 1978. Chemical defence in the termite Ancistrotermes cavithorax: ancistrodial and ancistrofuran. Journal of the Chemical Society, Chemical Communications 1978: 410–411.",
    "doi": "10.1039/c39780000410"
   },
   {
-   "id": "S0001",
-   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+   "id": "S0610",
+   "citation": "Harris, W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18: 1–20.",
+   "url": "https://archive.org/details/biostor-113626"
   }
  ],
  "originals": []

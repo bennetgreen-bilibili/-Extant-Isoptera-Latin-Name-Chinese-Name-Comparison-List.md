@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "研究记述",
@@ -15,6 +15,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革与异名",
+   "heading_en": "Taxonomic history and synonymy",
+   "heading_es": "Historia taxonómica y sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966），宽背钩白蚁（<i>Ancistrotermes latinotus</i>）由 Holmgren 1912 年据刚果西南 Luapula 的兵蚁以小白蚁属（<i>Microtermes</i>）的 <i>Microtermes latinotus</i> 为名描述，1913 年补充有翅成虫；Silvestri 1914 年将其移入钩白蚁属（<i>Ancistrotermes</i>）。Fuller 1922 年据斯威士兰、德兰士瓦与莫桑比克标本描述的 <i>Ancistrotermes lembomboensis</i> 被 Harris 归入异名，原因是 Fuller 误解了 Silvestri 的有翅成虫单眼量度。模式产地为刚果东南 Luapula（Duchessa d'Aosta）；有翅成虫头宽含眼 1.72–1.86 mm、前翅长 16.0–20.0 mm，大兵蚁头连上颚 1.82–2.27 mm、小兵蚁 1.68–1.90 mm。",
+     "text_en": "According to Harris (1966), <i>Ancistrotermes latinotus</i> was described by Holmgren in 1912 as <i>Microtermes latinotus</i> from soldiers from Luapula, south-western Congo, with the imago added in 1913; Silvestri transferred it to <i>Ancistrotermes</i> in 1914. <i>Ancistrotermes lembomboensis</i>, described by Fuller in 1922 from Swaziland, Transvaal and Mozambique, was synonymised by Harris because Fuller had misinterpreted Silvestri's measurements of the imago ocellus. The type locality is Luapula (Duchessa d'Aosta), south-eastern Congo; the imago has a head width including eyes of 1.72–1.86 mm and a fore-wing length of 16.0–20.0 mm, major soldiers measure 1.82–2.27 mm and minor soldiers 1.68–1.90 mm in head plus mandibles.",
+     "text_es": "Según Harris (1966), <i>Ancistrotermes latinotus</i> fue descrita por Holmgren en 1912 como <i>Microtermes latinotus</i> a partir de soldados de Luapula, suroeste del Congo, con el imago añadido en 1913; Silvestri la transfirió a <i>Ancistrotermes</i> en 1914. <i>Ancistrotermes lembomboensis</i>, descrita por Fuller en 1922 a partir de material de Suazilandia, Transvaal y Mozambique, fue sinonimizada por Harris porque Fuller había interpretado mal las medidas del ocelo del imago de Silvestri. La localidad tipo es Luapula (Duchessa d'Aosta), sureste del Congo; el imago tiene una anchura de cabeza con ojos de 1,72–1,86 mm y un ala anterior de 16,0–20,0 mm, los soldados mayores miden 1,82–2,27 mm y los menores 1,68–1,90 mm (cabeza con mandíbulas).",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "生态与羽飞",
+   "heading_en": "Ecology and swarming",
+   "heading_es": "Ecología y enjambrazón",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966），该种主要分布于赤道以南，与短盖豆属（<i>Brachystegia</i>）等组成的米扬博林地结合；在坦噶尼喀东北与邻接的肯尼亚，植被多为较干旱的灌丛，它只出现在较高地的孤立米扬博斑块中。巢为大致球形、直径 2–3 英寸的巢室疏松聚集体，内有卷曲的菌圃；巢见于林地中大白蚁属（<i>Macrotermes</i>）与伪刺白蚁属（<i>Pseudacanthotermes</i>）蚁丘的外壁，也见于米扬博内开阔草地的方白蚁属（<i>Cubitermes</i>）与三脉白蚁属（<i>Trinervitermes</i>）蚁丘。工蚁取食倒木与枝条，在树干上筑覆盖通道，危害桉树（<i>Eucalyptus</i>）幼苗、茶树与棉花；兵蚁有类似香茅属（<i>Cymbopogon</i>）的微弱气味。羽飞见于 15 时至日落之间、以 17–18 时为主，发生在雨季（坦噶尼喀东部 10 月至 4 月）。",
+     "text_en": "According to Harris (1966), the species occurs mainly south of the equator, in association with miombo woodland dominated by <i>Brachystegia</i>; in north-eastern Tanganyika and adjacent Kenya, where the vegetation is mostly drier thicket, it is found only in isolated patches of miombo on higher ground. The nest is a loose agglomeration of interconnected roughly spherical chambers 2–3 inches in diameter containing convoluted fungus combs; nests occur in the outer walls of mounds built in woodland by <i>Macrotermes</i> and <i>Pseudacanthotermes</i>, and in open grasslands within the miombo in mounds of <i>Cubitermes</i> and <i>Trinervitermes</i>. Workers feed on fallen logs and branches and build covered runways on tree trunks, damaging <i>Eucalyptus</i> seedlings, tea bushes and cotton; the soldiers have a faint odour resembling that of <i>Cymbopogon</i> grass. Swarming occurs between 15:00 and sunset, mainly between 17:00 and 18:00, during the rainy season (October to April in eastern Tanganyika).",
+     "text_es": "Según Harris (1966), la especie se distribuye principalmente al sur del ecuador, asociada al bosque de miombo dominado por <i>Brachystegia</i>; en el noreste de Tanganica y la Kenya adyacente, donde la vegetación es en general un matorral más seco, solo aparece en manchas aisladas de miombo en terrenos elevados. El nido es una aglomeración laxa de cámaras interconectadas más o menos esféricas de 2–3 pulgadas de diámetro con panales de hongos convolutos; los nidos se encuentran en las paredes externas de montículos construidos en el bosque por <i>Macrotermes</i> y <i>Pseudacanthotermes</i>, y en praderas abiertas dentro del miombo en montículos de <i>Cubitermes</i> y <i>Trinervitermes</i>. Las obreras se alimentan de troncos y ramas caídos y construyen galerías cubiertas sobre los troncos, dañando brinzales de <i>Eucalyptus</i>, arbustos de té y algodón; los soldados tienen un olor tenue parecido al de la hierba <i>Cymbopogon</i>. El enjambrazón ocurre entre las 15:00 y el atardecer, principalmente entre las 17:00 y las 18:00, durante la estación lluviosa (octubre a abril en el este de Tanganica).",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,11 @@
    "id": "S0193",
    "citation": "M. Bigger 1966 The biology and control of termites damaging field crops in Tanganyika. Bulletin of Entomological Research.",
    "doi": "10.1017/s0007485300056509"
+  },
+  {
+   "id": "S0610",
+   "citation": "Harris, W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18: 1–20.",
+   "url": "https://archive.org/details/biostor-113626"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "塔斯马尼亚桉树林中的危害",
@@ -76,17 +76,37 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新南威尔士分布",
+   "heading_en": "Distribution in New South Wales",
+   "heading_es": "Distribución en Nueva Gales del Sur",
+   "paragraphs": [
+    {
+     "text": "根据 Mjöberg（1920），亚当森洞白蚁（<i>Porotermes adamsoni</i>）分布于新南威尔士，是洞白蚁属（<i>Porotermes</i>）当时已知 5 个种之一；该属其余种分别产于智利、南非、塔斯马尼亚与维多利亚，每地各 1 种。",
+     "text_en": "According to Mjöberg (1920), <i>Porotermes adamsoni</i> occurs in New South Wales and was one of the five species of <i>Porotermes</i> then known; the other species occurred in Chile, South Africa, Tasmania and Victoria, one in each.",
+     "text_es": "Según Mjöberg (1920), <i>Porotermes adamsoni</i> se distribuye por Nueva Gales del Sur y era una de las cinco especies de <i>Porotermes</i> entonces conocidas; las demás se distribuían por Chile, Sudáfrica, Tasmania y Victoria, una en cada una.",
+     "src": [
+      "S0586"
+     ]
+    }
+   ]
   }
  ],
  "references": [
+  {
+   "id": "S0001",
+   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
   {
    "id": "S0295",
    "citation": "Elliott, H. J.; Bashford, R. 1984. Incidence and effects of the dampwood termite, Porotermes adamsoni,in two Tasmanian east coast eucalypt forests. Australian Forestry.",
    "doi": "10.1080/00049158.1984.10675973"
   },
   {
-   "id": "S0001",
-   "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+   "id": "S0586",
+   "citation": "Mjöberg, E. 1920. Results of Dr E. Mjöberg's Swedish scientific expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15).",
+   "url": "https://archive.org/details/biostor-105562"
   }
  ],
  "originals": []

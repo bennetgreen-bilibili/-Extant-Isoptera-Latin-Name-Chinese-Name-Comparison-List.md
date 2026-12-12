@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "分类沿革",
@@ -46,6 +46,21 @@
      "text_es": "Según Holt y Coventry (1988), tras la tala del bosque del norte de Queensland y su conversión en pastizales de <i>Urochloa</i>, <i>Drepanotermes perniger</i> no fue recolectada en el muestreo, y los autores atribuyeron su ausencia a la falta de alimento aceptable en el pastizal (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "兵蚁变异与 Mjöberg 的记录",
+   "heading_en": "Soldier variation and Mjöberg's record",
+   "heading_es": "Variación de los soldados y el registro de Mjöberg",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1922），全黑镰白蚁（<i>Drepanotermes perniger</i>）的兵蚁在不同产地间颜色、大小与头形差异相当大；Mjöberg（1920）检查后未找到可把北昆士兰与金伯利（Kimberley）的浅色头型与典型深色头型分开的稳定特征。Hill 不同意把两者合并：他指出兵蚁头部相似而不同种的有翅成虫差异明显，若 Mjöberg 描述的有翅成虫确与浅色头兵蚁同巢，则很可能属于另一种。Hill 检查了南澳大利亚博物馆采自西澳 Beverley、中澳 Moorella 与 Leigh Creek 的兵蚁与工蚁，确认与该种副型一致；他未检查金伯利标本，也未检查昆士兰的深色头型。",
+     "text_en": "According to Hill (1922), soldiers of <i>Drepanotermes perniger</i> vary considerably in colour, size and head shape between localities; after examining them, Mjöberg (1920) found no constant characters separating the pale-headed forms of North Queensland and Kimberley from the typical dark-headed form. Hill disagreed with their union: he noted that soldier heads are similar in species whose winged adults differ markedly, and that if Mjöberg's winged adults were indeed associated with pale-headed soldiers they probably belong to another species. Hill examined soldiers and workers from Beverley (Western Australia), Moorella and Leigh Creek (Central Australia) in the South Australian Museum and confirmed that they agree with co-types of the species; he had not examined Kimberley material, nor dark-headed forms from Queensland.",
+     "text_es": "Según Hill (1922), los soldados de <i>Drepanotermes perniger</i> varían considerablemente en color, tamaño y forma de la cabeza entre localidades; tras examinarlos, Mjöberg (1920) no encontró caracteres constantes que separaran las formas de cabeza pálida del norte de Queensland y Kimberley de la forma típica de cabeza oscura. Hill no aceptó su unión: señaló que las cabezas de los soldados son similares en especies cuyos adultos alados difieren marcadamente, y que si los adultos alados de Mjöberg estaban realmente asociados a soldados de cabeza pálida, probablemente pertenecen a otra especie. Hill examinó soldados y obreras de Beverley (Australia Occidental), Moorella y Leigh Creek (Australia Central) en el Museo de Australia del Sur y confirmó que coinciden con los cotipos de la especie; no había examinado material de Kimberley ni formas de cabeza oscura de Queensland.",
+     "src": [
+      "S0553"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -68,6 +83,11 @@
    "id": "S0272",
    "citation": "Holt, J.; Coventry, R. J. 1988. The effects of tree clearing and pasture establishment on a population of mound‐building termites (Isoptera) in North Queensland. Australian Journal of Ecology.",
    "doi": "10.1111/j.1442-9993.1988.tb00980.x"
+  },
+  {
+   "id": "S0553",
+   "citation": "Hill, G. F. 1922. On some Australian termites of the genera Drepanotermes, Hamitermes and Leucotermes. Bulletin of Entomological Research 12: 363–399.",
+   "url": "https://doi.org/10.5281/zenodo.16157381"
   }
  ]
 }

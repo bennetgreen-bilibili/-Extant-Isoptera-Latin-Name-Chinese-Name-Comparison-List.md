@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "巢型与取食",
@@ -92,12 +92,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "北澳的巢与危害",
+   "heading_en": "Nests and damage in northern Australia",
+   "heading_es": "Nidos y daños en el norte de Australia",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1922），短刀乳白蚁（<i>Coptotermes acinaciformis</i>）在澳大利亚北部沿海地区是乳白蚁属（<i>Coptotermes</i>）常见乃至唯一的种：Hill 检查了北昆士兰、北领地与邻近岛屿的大量巢系，并与该种的副型兵蚁与有翅成虫比较；Froggatt 此前也把北领地标本鉴定为该种。巢有黏土质外壳，内为紧密的碎木物质，塑成复杂的镶嵌状结构；该种是对立木危害最严重的白蚁，许多地方很少有桉树（<i>Eucalyptus</i>）不受侵害。蚁巢中的第一型（真）蚁后若被移走，会产出补充生殖蚁替代。",
+     "text_en": "According to Hill (1922), <i>Coptotermes acinaciformis</i> is the common, if not the only, species of <i>Coptotermes</i> in the northern coastal region of the Northern Territory, Australia: Hill examined numerous nest series from North Queensland, the Northern Territory and adjacent islands and compared them with co-type soldiers and winged adults of the species; Froggatt had also identified Northern Territory specimens as this species. The mound has a clayey outer wall enclosing a compact mass of comminuted woody material moulded into a complicated jigsaw-like structure; the species is the most destructive of all to standing timber, and in many places few eucalypts (<i>Eucalyptus</i>) escape attack. If the first-form (true) queen is removed from a prosperous nest, supplementary reproductives are produced to replace her.",
+     "text_es": "Según Hill (1922), <i>Coptotermes acinaciformis</i> es la especie común, si no la única, de <i>Coptotermes</i> en la región costera septentrional del Territorio del Norte (Australia): Hill examinó numerosas series de nidos del norte de Queensland, del Territorio del Norte y de islas adyacentes y las comparó con soldados y adultos alados cotipos de la especie; Froggatt también había identificado ejemplares del Territorio del Norte como esta especie. El montículo tiene una pared externa arcillosa que encierra una masa compacta de material leñoso triturado, moldeada en una estructura compleja semejante a un rompecabezas; la especie es la más destructiva para la madera en pie, y en muchos lugares pocos eucaliptos (<i>Eucalyptus</i>) escapan al ataque. Si se retira la reina de primera forma (verdadera) de un nido próspero, se producen reproductores suplementarios que la sustituyen.",
+     "src": [
+      "S0552"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0552",
+   "citation": "Hill, G. F. 1922. Descriptions and biology of some North Australian termites. Proceedings of the Linnean Society of New South Wales 47: 142–160.",
+   "url": "https://doi.org/10.5281/zenodo.16560358"
   },
   {
    "id": "S0558",

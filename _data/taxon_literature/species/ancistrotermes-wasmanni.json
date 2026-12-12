@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-12",
+ "sections": [
+  {
+   "heading": "命名沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966），Wasmann 1911 年把刚果 Sankuru 的标本记作凹胸钩白蚁（<i>Ancistrotermes cavithorax</i>）；这批材料后由 Emerson 与 Snyder 在 Snyder（1949）中指定为新种沃斯曼钩白蚁（<i>Ancistrotermes wasmanni</i>）。",
+     "text_en": "According to Harris (1966), Wasmann (1911) identified material from Sankuru, Congo, as <i>Ancistrotermes cavithorax</i>; this material was later designated the new species <i>Ancistrotermes wasmanni</i> by Emerson and Snyder in Snyder (1949).",
+     "text_es": "Según Harris (1966), Wasmann (1911) identificó material de Sankuru (Congo) como <i>Ancistrotermes cavithorax</i>; este material fue designado más tarde como la especie nueva <i>Ancistrotermes wasmanni</i> por Emerson y Snyder en Snyder (1949).",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0610",
+   "citation": "Harris, W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18: 1–20.",
+   "url": "https://archive.org/details/biostor-113626"
+  }
+ ]
+}

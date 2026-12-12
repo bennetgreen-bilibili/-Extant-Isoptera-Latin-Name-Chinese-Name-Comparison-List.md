@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-12",
+ "sections": [
+  {
+   "heading": "北方镰白蚁的建立",
+   "heading_en": "Establishment of the northern species",
+   "heading_es": "Establecimiento de la especie septentrional",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1922），北方镰白蚁（<i>Drepanotermes septentrionalis</i>）以 Hill 1915 年误定为 <i>Termes rubriceps</i> 的达尔文材料建立：有翅成虫最初据 1914 年 1 月 11 日采得的 1 头脱翅雌虫描述，1922 年又据 1918 年 2 月 3 日同地采得的完整雌虫重描述。有翅成虫连翅体长 15 mm、去翅 8 mm、头连上颚 2.06 mm、前翅 13 mm、触角 18 节；兵蚁与同属近缘种相似，但上唇较大而端部较圆、触角 17–18 节且基部各节形状不同。Hill 根据对达尔文—凯瑟琳铁路两侧 60 英里范围内的长期观察，确信这类白蚁不筑蚁丘，而生活在漫延的地下通道中。",
+     "text_en": "According to Hill (1922), <i>Drepanotermes septentrionalis</i> was established on Darwin material misidentified by Hill in 1915 as <i>Termes rubriceps</i>: the winged adult was first described from a dealated female taken on 11 January 1914 and redescribed in 1922 from a perfect female taken at the same locality on 3 February 1918. The winged adult measures 15 mm with wings and 8 mm without, with head plus mandibles 2.06 mm, fore-wing 13 mm and 18 antennal segments; the soldier resembles that of related congeners but has a larger, more rounded labrum and 17–18 antennal segments with differently shaped basal joints. From long observation on both sides of the Darwin–Katherine Railway within 60 miles of the coast, Hill was convinced that these termites do not build mounds but live in rambling underground galleries.",
+     "text_es": "Según Hill (1922), <i>Drepanotermes septentrionalis</i> se estableció sobre material de Darwin que Hill había identificado erróneamente en 1915 como <i>Termes rubriceps</i>: el adulto alado se describió primero a partir de una hembra dealada recolectada el 11 de enero de 1914 y se redescribió en 1922 a partir de una hembra perfecta recolectada en la misma localidad el 3 de febrero de 1918. El adulto alado mide 15 mm con alas y 8 mm sin ellas, con cabeza más mandíbulas de 2,06 mm, ala anterior de 13 mm y 18 artejos antenales; el soldado se parece al de congéneres relacionados pero tiene el labro mayor y más redondeado y 17–18 artejos antenales con artejos basales de forma distinta. A partir de largas observaciones a ambos lados del ferrocarril Darwin–Katherine en un radio de 60 millas de la costa, Hill se convenció de que estas termitas no construyen montículos sino que viven en galerías subterráneas ramificadas.",
+     "src": [
+      "S0553"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0553",
+   "citation": "Hill, G. F. 1922. On some Australian termites of the genera Drepanotermes, Hamitermes and Leucotermes. Bulletin of Entomological Research 12: 363–399.",
+   "url": "https://doi.org/10.5281/zenodo.16157381"
+  }
+ ]
+}

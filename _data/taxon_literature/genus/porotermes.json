@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-12",
  "sections": [
   {
    "heading": "分类与分布",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1920 年记录的五种分布",
+   "heading_en": "The five known species in 1920",
+   "heading_es": "Las cinco especies conocidas en 1920",
+   "paragraphs": [
+    {
+     "text": "根据 Mjöberg（1920），洞白蚁属（<i>Porotermes</i>）当时已知 5 种，分布异常分散：方颈洞白蚁（<i>Porotermes quadricollis</i>）在智利，亚当森洞白蚁（<i>Porotermes adamsoni</i>）在新南威尔士，另有 1 种在南非、1 种在塔斯马尼亚、1 种在维多利亚，每地各 1 种。Mjöberg 认为它们是一个古老类群残存的分子，其分化中心仍未知，只有发现更多原始类型才能说明该属的真正起源；他并提醒不能以现生属种的分布直接推断类群的分化中心。",
+     "text_en": "According to Mjöberg (1920), five species of <i>Porotermes</i> were then known, with a remarkably disjunct distribution: <i>Porotermes quadricollis</i> in Chile, <i>Porotermes adamsoni</i> in New South Wales, and one species each in South Africa, Tasmania and Victoria. Mjöberg regarded them as the last surviving remnants of an ancient group whose centre of development was still unknown, and held that only the discovery of further primitive forms could reveal the true origin of the genus; he also warned that the present distribution of genera and species cannot be used directly to infer the centre of development of a group.",
+     "text_es": "Según Mjöberg (1920), se conocían entonces cinco especies de <i>Porotermes</i>, con una distribución muy disyunta: <i>Porotermes quadricollis</i> en Chile, <i>Porotermes adamsoni</i> en Nueva Gales del Sur y una especie en Sudáfrica, otra en Tasmania y otra en Victoria. Mjöberg las consideraba los últimos restos de un grupo antiguo cuyo centro de desarrollo seguía siendo desconocido, y sostenía que solo el descubrimiento de nuevas formas primitivas podría revelar el verdadero origen del género; también advertía que la distribución actual de géneros y especies no permite inferir directamente el centro de desarrollo de un grupo.",
+     "src": [
+      "S0586"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0586",
+   "citation": "Mjöberg, E. 1920. Results of Dr E. Mjöberg's Swedish scientific expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15).",
+   "url": "https://archive.org/details/biostor-105562"
   }
  ]
 }
