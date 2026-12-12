@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Download
-description: "Download area: checklist CSV, JSON structured data, reference lists and other files, auto-listed from the repository downloads/ folder with sizes and dates."
+description: "Download area: extant termite checklist CSV, archived dataset ZIPs, Darwin Core Archive, authority cross-reference and name-issues tables under CC BY 4.0, with descriptions, formats and dates."
 lang: en
 author: 班奈特格林 (Bennet Green)
 permalink: /en/download/
@@ -9,24 +9,40 @@ permalink: /en/download/
 
 # Download
 
-<p>This page automatically lists every file in the <code>downloads/</code> folder for direct download. Whatever the site owner places into the repository's <code>downloads/</code> folder will appear here automatically — no page edits needed.</p>
+<p>Checklist tables and versioned archives (CC BY 4.0, free to use with attribution). Current dataset version: <strong>{{ site.dataset.version }}</strong>{% if site.dataset.doi %} · DOI: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a>{% endif %}.</p>
 
-{% assign downloads = site.static_files | where_exp: "f", "f.path contains '/downloads/'" %}
-{% assign downloads = downloads | sort: "name" %}
+{% assign downloads = site.static_files | where_exp: "f", "f.path contains '/downloads/'" | sort: "name" %}
 
 {% if downloads.size > 0 %}
-<p><strong>{{ downloads.size }}</strong> file(s) available:</p>
 <table class="stats-table">
-<thead><tr><th>File</th><th>Format</th></tr></thead>
+<thead><tr><th>File</th><th>Contents</th><th>Format</th><th>Updated</th></tr></thead>
 <tbody>
 {% for f in downloads %}
+  {%- assign note = '' -%}
+  {%- if f.name contains '-dwca.zip' -%}
+    {%- assign note = 'Darwin Core Archive (GBIF / biodiversity portal compatible)' -%}
+  {%- elsif f.name contains 'isoptera-checklist-v' and f.name contains site.dataset.version -%}
+    {%- assign note = 'Current full archive (CSV, JSON, synonyms, references, DataCite metadata)' -%}
+  {%- elsif f.name contains 'isoptera-checklist-v' -%}
+    {%- assign note = 'Previous version archive' -%}
+  {%- elsif f.name == 'isoptera-authority-crossref.csv' -%}
+    {%- assign note = 'Per-taxon cross-reference against GBIF, Catalogue of Life, Wikidata and BSF' -%}
+  {%- elsif f.name == 'isoptera-name-issues.csv' -%}
+    {%- assign note = 'Name discrepancies and review list' -%}
+  {%- elsif f.name == 'isoptera-synonym-pairs.csv' -%}
+    {%- assign note = 'Pairwise mapping between site names and external accepted names' -%}
+  {%- elsif f.extname == '.csv' -%}
+    {%- assign note = 'Full Latin–Chinese checklist table' -%}
+  {%- endif -%}
   <tr>
-    <td><a href="https://termite-extant-isoptera.org{{ f.path }}" download>{{ f.name }}</a></td>
+    <td><a href="{{ site.base_url }}{{ f.path }}" download>{{ f.name }}</a></td>
+    <td>{{ note }}</td>
     <td class="num">{{ f.extname | remove_first: '.' | upcase }}</td>
+    <td class="num">{{ f.modified_time | date: "%Y-%m-%d" }}</td>
   </tr>
 {% endfor %}
 </tbody>
 </table>
 {% else %}
-<p>No files in the download area yet. The site owner can drop files into the <code>downloads/</code> folder and download links will appear here automatically.</p>
+<p>No files are currently available for download.</p>
 {% endif %}

@@ -28829,7 +28829,6 @@
         "_includes/ai-chat-block.html",
         "_includes/ai-chat.html",
         "_layouts/default.html",
-        "assets/ai-chat.js",
         "assets/custom.css",
         "dataset/CHANGELOG.md",
         "en/search.md",

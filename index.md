@@ -5,12 +5,10 @@ description: "白蚁名录：现生等翅下目 13 科、18 亚科、326 属、3
 lang: zh-CN
 author: 班奈特格林
 date: 2026-10-17
-version: 2026.11.21
+version: 2026.12.11
 keywords: [白蚁, 等翅目, Isoptera, 学名, 中文名, 名录, 分类, Termitidae]
 permalink: /
 ---
-
-<meta name="google-site-verification" content="UgTDesQYwnBYDDIKYr9N0H_3YSh8tM3mSk5cgCieZkw" />
 
 <script type="application/ld+json">
 {
@@ -20,7 +18,7 @@ permalink: /
 {% if site.dataset.doi %} "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "{{ site.dataset.doi }}" },
  "sameAs": "https://doi.org/{{ site.dataset.doi }}",
 {% endif %}
- "name": "现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.11.21）",
+ "name": "现存等翅下目（白蚁）拉丁学名—中文正名对照名录（{{ site.dataset.version }}）",
  "alternateName": "Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List",
  "description": "现存等翅下目（白蚁）现生类群对照名录：13 科、326 属、3021 种、68 亚种。数据按支系/科/亚科拆分，入口 data/index.json 含完整分类树。",
  "url": "https://termite-extant-isoptera.org/",
@@ -30,9 +28,9 @@ permalink: /
  },
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "inLanguage": "zh-CN",
- "version": "2026.11.21",
+ "version": "{{ site.dataset.version }}",
  "datePublished": "2026-10-13",
- "dateModified": "2026-11-21",
+ "dateModified": "{{ site.dataset.version | replace: '.', '-' }}",
  "distribution": [
   {
    "@type": "DataDownload",
@@ -181,7 +179,7 @@ permalink: /
 }
 </script>
 
-<p>白蚁名录 · 现生等翅下目：<strong>13 科、326 属、3021 种、68 亚种</strong>的拉丁学名—中文正名对照，含模式种标记、分布信息与参考文献。作者班奈特格林，2026-11-21 正式版，注明作者可免费引用。</p>
+<p>白蚁名录 · 现生等翅下目：<strong>13 科、326 属、3021 种、68 亚种</strong>的拉丁学名—中文正名对照，含模式种标记、分布信息与参考文献。作者班奈特格林，{{ site.dataset.version | replace: '.', '-' }} 正式版，注明作者可免费引用。</p>
 
 ## 简介
 
@@ -189,7 +187,7 @@ permalink: /
 > 共收录 13 科、326 属、3021 种、68 亚种；`*` 模式种；(N) 为文末参考文献编号。
 > 主要参考：《白蚁学》《世界白蚁中文名录》《中国动物志》[termitologia.net](https://www.termitologia.net/)、[organismnames.com](http://organismnames.com/query.htm)、[GBIF](https://www.gbif.org/)、其他参考文献见名录末尾。
 
-**作者**：班奈特格林（bilibili）　**版本**：2026.11.21 正式版　**许可**：免费发布，注明作者可随意参考使用（等效 CC BY 4.0；插图版权归各摄影师，按各图署名与许可使用）。
+**作者**：班奈特格林（bilibili）　**版本**：{{ site.dataset.version }} 正式版　**许可**：免费发布，注明作者可随意参考使用（等效 CC BY 4.0；插图版权归各摄影师，按各图署名与许可使用）。
 
 **建议引用格式**（APA）：
 {% if site.dataset.doi %}> 班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》({{ site.dataset.version }} 版) [Data set]. {{ site.dataset.publisher }}. https://doi.org/{{ site.dataset.doi }}{% else %}> 班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》(2026.10.17 正式版). https://termite-extant-isoptera.org/{% endif %}
@@ -207,10 +205,12 @@ permalink: /
 ## 页面导航
 
 <ul>
-  <li><a href="https://termite-extant-isoptera.org/list/"><strong>名录</strong></a> — 全部类群对照名录（支系—科—亚科—属—种），每个科/属标题下方内嵌 GBIF 分布图。</li></li>
+  <li><a href="https://termite-extant-isoptera.org/list/"><strong>名录</strong></a> — 全部类群对照名录（支系—科—亚科—属—种），每个科/属标题下方内嵌 GBIF 分布图。</li>
   <li><a href="https://termite-extant-isoptera.org/search/"><strong>全文搜索</strong></a> — 全站检索：名录、3089 个物种页、统计与数据（支持繁体与拼音）。</li>
+  <li><a href="{{ site.base_url }}/papers/"><strong>文献检索</strong></a> — 按拉丁学名、中文名或关键词检索 OpenAlex 与 Crossref 文献，自动合并次异名并支持导出 GB/T 7714 / BibTeX / RIS。</li>
   <li><a href="https://termite-extant-isoptera.org/stats/"><strong>统计</strong></a> — 各阶元（科/亚科/属/种）物种数统计表。</li>
   <li><a href="https://termite-extant-isoptera.org/data/"><strong>数据</strong></a> — 机器可读结构化数据（JSON，按类群拆分，逐文件可访问）。</li>
+  <li><a href="{{ site.base_url }}/api/"><strong>API v1</strong></a> — 只读静态 JSON 接口（名称查找、分类索引、3089 条物种记录，支持跨域、无需密钥）。</li>
   <li><a href="https://termite-extant-isoptera.org/download/"><strong>下载</strong></a> — 下载区文件（随 downloads/ 文件夹自动更新）。</li>
   <li><a href="https://termite-extant-isoptera.org/guestbook/"><strong>留言</strong></a> — 留言板（需 GitHub 账号登录）。</li>
   <li><a href="{{ site.base_url }}/basics/"><strong>基础知识</strong></a> — 索引：形态篇（头壳、囟、上颚、翅、跗节、腹板、尾须与内部器官的术语与识别要点，附命名与异名对照），术语口径与名录及各科属页的形态描述一致。</li>

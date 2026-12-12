@@ -17,7 +17,8 @@
     es: { syn:'sinónimo junior', pinyin:'pinyin', trad:'tradicional', empty:'Sin resultados', hint:'Buscar en todo el sitio' }
   };
   var T = TEXT[LANG] || TEXT.zh;
-  var SEARCH_PAGE = BASE + (LANG === 'en' ? '/en' : LANG === 'es' ? '/es' : '') + '/search/';
+  var LANG_PREFIX = (LANG === 'en' ? '/en' : LANG === 'es' ? '/es' : '');
+  var SEARCH_PAGE = BASE + LANG_PREFIX + '/search/';
 
   function rank(r){ return (LANG==='en') ? (RANK[r]||r) : (LANG==='es' ? (RANK_ES[r]||r) : r); }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
@@ -43,8 +44,8 @@
     var html = '';
     for (var i=0;i<list.length;i++){
       var r = list[i], e = r.e;
-      var href = (e.p && (e.r === '种' || e.r === '亚种')) ? (BASE + '/species/' + encodeURIComponent(e.p) + '/')
-        : (e.u ? BASE + e.u : (LIST + '#' + e.h));
+      var href = (e.p && (e.r === '种' || e.r === '亚种')) ? (BASE + LANG_PREFIX + '/species/' + encodeURIComponent(e.p) + '/')
+        : (e.u ? BASE + LANG_PREFIX + e.u : (LIST + '#' + e.h));
       html += '<li><a href="'+href+'"><span class="rank">'+esc(rank(e.r))+'</span>'+esc(e.z)+' <span class="latin">'+esc(e.l)+'</span>'+(e.f ? ' <span class="fam">· '+esc(e.f)+'</span>' : '')+hint(r.via)+'</a></li>';
     }
     results.innerHTML = html;

@@ -5,19 +5,19 @@ description: "Lista de termitas: 3.021 especies y 68 subespecies actuales de is�
 lang: es
 author: 班奈特格林 (Bennet Green)
 date: 2026-10-17
-version: 2026.11.21
+version: 2026.12.11
 keywords: [termitas, Isoptera, listado, nombres científicos, nombres chinos, taxonomía, Termitidae]
 permalink: /es/
 ---
-
-<meta name="google-site-verification" content="UgTDesQYwnBYDDIKYr9N0H_3YSh8tM3mSk5cgCieZkw" />
 
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "Dataset",
  "@id": "https://termite-extant-isoptera.org/#dataset",
- "name": "Isópteros actuales (termitas): lista comparativa de nombres latinos y chinos (2026.11.21)",
+{% if site.dataset.doi %} "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "{{ site.dataset.doi }}" },
+ "sameAs": "https://doi.org/{{ site.dataset.doi }}",
+{% endif %} "name": "Isópteros actuales (termitas): lista comparativa de nombres latinos y chinos ({{ site.dataset.version }})",
  "alternateName": "Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List",
  "description": "Lista comparativa de nombres latinos y chinos de los isópteros (termitas) actuales: 13 familias, 326 géneros, 3021 especies y 68 subespecies. Datos divididos por clado/familia/subfamilia; el punto de entrada data/index.json contiene el árbol taxonómico completo.",
  "url": "https://termite-extant-isoptera.org/es/",
@@ -27,9 +27,9 @@ permalink: /es/
  },
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "inLanguage": "es",
- "version": "2026.11.21",
+ "version": "{{ site.dataset.version }}",
  "datePublished": "2026-10-13",
- "dateModified": "2026-11-21",
+ "dateModified": "{{ site.dataset.version | replace: '.', '-' }}",
  "distribution": [
   {
    "@type": "DataDownload",
@@ -178,7 +178,7 @@ permalink: /es/
 }
 </script>
 
-<p><strong>Lista de termitas</strong> — isópteros actuales: <strong>13 familias, 326 géneros, 3021 especies y 68 subespecies</strong> con nombres latinos y chinos, marcas de especie tipo, distribución y referencias. Compilada por Bennet Green (班奈特格林), versión definitiva del 2026-11-21; de uso libre citando al autor.</p>
+<p><strong>Lista de termitas</strong> — isópteros actuales: <strong>13 familias, 326 géneros, 3021 especies y 68 subespecies</strong> con nombres latinos y chinos, marcas de especie tipo, distribución y referencias. Compilada por Bennet Green (班奈特格林), versión definitiva del {{ site.dataset.version | replace: '.', '-' }}; de uso libre citando al autor.</p>
 
 ## Acerca de
 
@@ -186,10 +186,12 @@ permalink: /es/
 > Abarca 13 familias, 326 géneros, 3021 especies y 68 subespecies; `*` marca la especie tipo; (N) es el número de referencia.
 > Fuentes principales: 《白蚁学》 (Termitology), 《世界白蚁中文名录》 (World Termite Chinese-Name List), 《中国动物志》 (Fauna Sinica), [termitologia.net](https://www.termitologia.net/), [organismnames.com](http://organismnames.com/query.htm), [GBIF](https://www.gbif.org/); el resto de las referencias se lista al final del listado.
 
-**Autor**: 班奈特格林 (Bennet Green, bilibili)　**Versión**: 2026.11.21 (definitiva)　**Licencia**: uso libre citando al autor (equivalente a CC BY 4.0; los derechos de las ilustraciones pertenecen a sus fotógrafos y siguen la atribución y licencia indicadas en cada figura).
+**Autor**: 班奈特格林 (Bennet Green, bilibili)　**Versión**: {{ site.dataset.version }} (definitiva)　**Licencia**: uso libre citando al autor (equivalente a CC BY 4.0; los derechos de las ilustraciones pertenecen a sus fotógrafos y siguen la atribución y licencia indicadas en cada figura).
 
 **Citación sugerida** (APA):
-> 班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》(Extant Isoptera Latin–Chinese Name Comparison List) (2026.11.21). https://termite-extant-isoptera.org/es/
+{% if site.dataset.doi %}> 班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) (Versión {{ site.dataset.version }}) [Data set]. {{ site.dataset.publisher }}. https://doi.org/{{ site.dataset.doi }}{% else %}> 班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) ({{ site.dataset.version }}). https://termite-extant-isoptera.org/es/{% endif %}
+
+{% if site.dataset.doi %}<p class="doi-line"><strong>DOI del conjunto de datos</strong>: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a> (DOI de versión){% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a> (DOI de concepto, apunta siempre a la última versión){% endif %} · <a href="{{ site.base_url }}/es/data/">Datos y documentación de campos</a></p>{% endif %}
 
 ## Contacto y aportes bibliográficos
 
@@ -202,13 +204,15 @@ Al sitio le gustaría reunir más bibliografía que permita ampliar la lista: ta
 ## Páginas
 
 <ul>
-  <li><a href="https://termite-extant-isoptera.org/es/list/"><strong>Listado</strong></a> — el listado completo (clado–familia–subfamilia–género–especie), con un mapa de distribución de GBIF bajo cada título de familia y género y la vista enriquecida de las 77 referencias con DOI al final.</li></li>
+  <li><a href="https://termite-extant-isoptera.org/es/list/"><strong>Listado</strong></a> — el listado completo (clado–familia–subfamilia–género–especie), con un mapa de distribución de GBIF bajo cada título de familia y género y la vista enriquecida de las 77 referencias con DOI al final.</li>
   <li><a href="https://termite-extant-isoptera.org/es/search/"><strong>Búsqueda</strong></a> — búsqueda en todo el sitio: listado, las 3089 páginas de especies, estadísticas y datos.</li>
+  <li><a href="{{ site.base_url }}/es/papers/"><strong>Bibliografía</strong></a> — búsqueda bibliográfica en OpenAlex y Crossref por nombre científico, nombre chino o palabra clave, integrando sinónimos y exportación a GB/T 7714 / BibTeX / RIS.</li>
   <li><a href="https://termite-extant-isoptera.org/es/stats/"><strong>Estadísticas</strong></a> — número de especies por rango (familia/subfamilia/género).</li>
   <li><a href="https://termite-extant-isoptera.org/es/data/"><strong>Datos</strong></a> — datos estructurados legibles por máquina (JSON, divididos por taxón, cada archivo accesible).</li>
+  <li><a href="{{ site.base_url }}/es/api/"><strong>API v1</strong></a> — puntos finales JSON estáticos de solo lectura (búsqueda de nombres, índice taxonómico, 3089 registros de especies; CORS habilitado, sin clave).</li>
   <li><a href="https://termite-extant-isoptera.org/es/download/"><strong>Descargas</strong></a> — archivos de la carpeta downloads/, listados automáticamente.</li>
   <li><a href="https://termite-extant-isoptera.org/es/guestbook/"><strong>Libro de visitas</strong></a> — deja un mensaje (con tu cuenta de GitHub).</li>
-  <li><a href="{{ site.base_url }}/es/basics/"><strong>Fundamentos</strong></a> — índice: morfología (cápsula cefálica, fontanela, mandíbulas, alas, tarzos, placas abdominales y órganos internos, con nombres latinos y una nota sobre nombres alternativos).</li>
+  <li><a href="{{ site.base_url }}/es/basics/"><strong>Fundamentos</strong></a> — índice: morfología (cápsula cefálica, fontanela, mandíbulas, alas, tarsos, placas abdominales y órganos internos, con nombres latinos y una nota sobre nombres alternativos).</li>
   <li><a href="{{ site.base_url }}/es/list/name-issues/"><strong>Discrepancias de nombres</strong></a> — filas que requieren revisión tras el cotejo con GBIF / Catalogue of Life / Blattodea Species File, filtrables por tipo, fuente y palabra clave.</li>
   <li><a href="{{ site.base_url }}/es/changelog/"><strong>Historial de versiones</strong></a> — cambios de cada versión (fecha de publicación); suscripción por <a href="{{ site.base_url }}/changelog.atom">Atom</a>.</li>
 </ul>

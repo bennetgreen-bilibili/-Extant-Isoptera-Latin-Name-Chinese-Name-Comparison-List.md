@@ -13,48 +13,32 @@ Allow: /
 
 # 抓取配额的止损（2026-12-11，依据 GSC 覆盖率钻取 24 条「已抓取-尚未编入索引」）：
 #   12 条是地图 geojson、8 条是 ?q=/?syn= 站内检索、2 条是 feed——这些不是页面，永远不会被编入索引，
-#   但 Googlebot 渲染地图页时会顺带抓 geojson、读 <head> 里的 feed，白耗配额。
+#   但爬虫渲染地图页时会顺带抓 geojson、读 <head> 里的 feed，白耗配额。
 #   参数页的源头已在 2026-11-29 堵住（静态链接改用 data-*），这几条规则让重抓也停下。
-#   下面为 AI 爬虫单列的 User-agent 组不受本组规则约束（命中的专属组优先于 *）。
+#   Bingbot 不再单列，直接继承 * 组；下方 AI 爬虫专属组同样继承这组 Disallow，避免按 RFC 9309 覆盖 * 组。
 Disallow: /assets/geo/
 Disallow: /*?q=
 Disallow: /*?syn=
 Disallow: /feed.xml
 Disallow: /changelog.atom
 
-# AI / LLM 爬虫
+# AI / LLM 爬虫（允许抓正文，但同样跳过非页面资源与参数检索页）
 User-agent: GPTBot
-Allow: /
-
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
-
 User-agent: Claude-Web
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: Google-Extended
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
 User-agent: Applebot-Extended
-Allow: /
-
 User-agent: cohere-ai
-Allow: /
-
 User-agent: CCBot
 Allow: /
+Disallow: /assets/geo/
+Disallow: /*?q=
+Disallow: /*?syn=
+Disallow: /feed.xml
+Disallow: /changelog.atom
 
 # 核心 sitemap 排在第一：只含三语的首页、名录索引与科/亚科/属聚合页（约 1,000 条），
 # 新域名抓取配额有限时，先在 Search Console 提交这一份，等这批页稳定收录再提交下面整份。

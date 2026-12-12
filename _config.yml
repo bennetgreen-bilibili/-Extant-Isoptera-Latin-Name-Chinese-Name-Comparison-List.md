@@ -9,7 +9,7 @@ title_zh: 白蚁名录 — 现生等翅下目
 title_en: Termite Checklist — Extant Isoptera
 title_es: Lista de termitas — Isópteros actuales
 description: >-
-  双语（中文/English）
+  三语（中文/English/Español）
   现存等翅下目（白蚁）现生类群对照名录：13 科、18 亚科、326 属、3021 种、68 亚种。
   提供名录检索、各阶元物种数统计，并按类群拆分的结构化数据（JSON-LD）。
 # 各语言兜底 meta description（150–160 字，Bing 建议的描述长度）。
@@ -60,7 +60,7 @@ defaults:
       path: ""
     values:
       # 全站统一的数据版本日期：sitemap.xml 的 <lastmod> 与结构化为 dateModified 用
-      last_modified_at: 2026-11-21
+      last_modified_at: 2026-12-11
   # ---------------------------------------------------------------------------
   # sitemap.xml 收录范围（与 sitemap.txt 对齐）
   # GitHub Pages 的默认插件会把「没有 front matter 的 Markdown / HTML」也渲染成页面

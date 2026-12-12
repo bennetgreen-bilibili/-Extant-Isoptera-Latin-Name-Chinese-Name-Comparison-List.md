@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" id="theme-color-meta" content="#1f4d38">
+<meta name="google-site-verification" content="UgTDesQYwnBYDDIKYr9N0H_3YSh8tM3mSk5cgCieZkw">
 {%- comment -%}
   站点图标（favicon）：Google 搜索结果左侧的小方块只认页面 <head> 里声明出来的图标，
   没有声明就在结果里显示灰色地球（图标文件本身放在根目录也没用）。所以这里必须显式写全：
@@ -347,8 +348,8 @@
 {% endif %}{% if is_list_page %}<script src="{{ site.base_url }}/assets/references.js?v={{ AV['references.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}{% if is_papers_page %}<script src="{{ site.base_url }}/assets/papers.js?v={{ AV['papers.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}
-<script src="{{ site.base_url }}/assets/search.js?v={{ AV['search.js'] | default: AV_FALLBACK }}"></script>
-<script src="{{ site.base_url }}/assets/site.js?v={{ AV['site.js'] | default: AV_FALLBACK }}"></script>
+{% if is_list_page %}<script src="{{ site.base_url }}/assets/search.js?v={{ AV['search.js'] | default: AV_FALLBACK }}" defer></script>
+{% endif %}<script src="{{ site.base_url }}/assets/site.js?v={{ AV['site.js'] | default: AV_FALLBACK }}" defer></script>
 {%- comment -%}
   访问统计（GoatCounter，开源无 Cookie）：_data/analytics.yml 的 count_url / script_src；
   对应官方片段 <script data-goatcounter="…" async src="//gc.zgo.at/count.js">。

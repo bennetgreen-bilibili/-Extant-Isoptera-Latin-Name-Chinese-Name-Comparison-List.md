@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Descargas
-description: "Zona de descargas: CSV del listado, datos JSON, listas de referencias y otros archivos, listados automáticamente desde la carpeta downloads/ del repositorio."
+description: "Zona de descargas: CSV del listado de termitas actuales, paquetes archivados ZIP, Darwin Core Archive, cotejo con bases externas y tabla de discrepancias bajo CC BY 4.0, con descripción, formato y fecha."
 lang: es
 author: 班奈特格林 (Bennet Green)
 permalink: /es/download/
@@ -9,24 +9,40 @@ permalink: /es/download/
 
 # Descargas
 
-<p>Esta página lista automáticamente todos los archivos de la carpeta <code>downloads/</code> para descargarlos directamente. Lo que el autor coloque en la carpeta <code>downloads/</code> del repositorio aparecerá aquí automáticamente, sin necesidad de editar la página.</p>
+<p>Tablas del listado y paquetes archivados (CC BY 4.0, de uso libre citando al autor). Versión actual del conjunto de datos: <strong>{{ site.dataset.version }}</strong>{% if site.dataset.doi %} · DOI: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a>{% endif %}.</p>
 
-{% assign downloads = site.static_files | where_exp: "f", "f.path contains '/downloads/'" %}
-{% assign downloads = downloads | sort: "name" %}
+{% assign downloads = site.static_files | where_exp: "f", "f.path contains '/downloads/'" | sort: "name" %}
 
 {% if downloads.size > 0 %}
-<p><strong>{{ downloads.size }}</strong> archivo(s) disponible(s):</p>
 <table class="stats-table">
-<thead><tr><th>Archivo</th><th>Formato</th></tr></thead>
+<thead><tr><th>Archivo</th><th>Contenido</th><th>Formato</th><th>Fecha</th></tr></thead>
 <tbody>
 {% for f in downloads %}
+  {%- assign note = '' -%}
+  {%- if f.name contains '-dwca.zip' -%}
+    {%- assign note = 'Darwin Core Archive (compatible con GBIF y portales de biodiversidad)' -%}
+  {%- elsif f.name contains 'isoptera-checklist-v' and f.name contains site.dataset.version -%}
+    {%- assign note = 'Archivo completo actual (CSV, JSON, sinónimos, referencias, metadatos DataCite)' -%}
+  {%- elsif f.name contains 'isoptera-checklist-v' -%}
+    {%- assign note = 'Archivo de versión anterior' -%}
+  {%- elsif f.name == 'isoptera-authority-crossref.csv' -%}
+    {%- assign note = 'Cotejo por taxón con GBIF, Catalogue of Life, Wikidata y BSF' -%}
+  {%- elsif f.name == 'isoptera-name-issues.csv' -%}
+    {%- assign note = 'Discrepancias de nomenclatura y lista de revisión' -%}
+  {%- elsif f.name == 'isoptera-synonym-pairs.csv' -%}
+    {%- assign note = 'Correspondencia por pares entre nombres del sitio y nombres aceptados externos' -%}
+  {%- elsif f.extname == '.csv' -%}
+    {%- assign note = 'Tabla completa de nombres latinos y chinos' -%}
+  {%- endif -%}
   <tr>
-    <td><a href="https://termite-extant-isoptera.org{{ f.path }}" download>{{ f.name }}</a></td>
+    <td><a href="{{ site.base_url }}{{ f.path }}" download>{{ f.name }}</a></td>
+    <td>{{ note }}</td>
     <td class="num">{{ f.extname | remove_first: '.' | upcase }}</td>
+    <td class="num">{{ f.modified_time | date: "%Y-%m-%d" }}</td>
   </tr>
 {% endfor %}
 </tbody>
 </table>
 {% else %}
-<p>Todavía no hay archivos en la zona de descargas. El autor puede añadir archivos a la carpeta <code>downloads/</code> y los enlaces de descarga aparecerán aquí automáticamente.</p>
+<p>Actualmente no hay archivos disponibles para descargar.</p>
 {% endif %}

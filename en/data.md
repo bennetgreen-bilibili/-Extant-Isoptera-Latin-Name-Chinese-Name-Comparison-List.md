@@ -16,11 +16,11 @@ permalink: /en/data/
 
 ## Archived dataset &amp; DOI
 
-<p>All checklist records are also packaged as a citable archived dataset (<strong>3,071 records</strong>: one-row-per-taxon CSV, taxonomy JSON, synonym table, reference list, plus a DataCite 4.6 record and a CC BY 4.0 license). Download:
+<p>All checklist records are also packaged as a citable archived dataset (<strong>3,089 records</strong>: one-row-per-taxon CSV, taxonomy JSON, synonym table, reference list, plus a DataCite 4.6 record and a CC BY 4.0 license). Download:
 <a href="{{ site.base_url }}/{{ site.dataset.archive_file }}"><code>{{ site.dataset.archive_file }}</code></a>.</p>
 
 <ul>
-  <li><a href="{{ site.base_url }}/dataset/data/isoptera-checklist.csv"><code>dataset/data/isoptera-checklist.csv</code></a> — 3,071 taxon records (Chinese name, type locality, distribution, synonyms)</li>
+  <li><a href="{{ site.base_url }}/dataset/data/isoptera-checklist.csv"><code>dataset/data/isoptera-checklist.csv</code></a> — 3,089 taxon records (Chinese name, type locality, distribution, synonyms)</li>
   <li><a href="{{ site.base_url }}/dataset/data/isoptera-taxonomy.json"><code>dataset/data/isoptera-taxonomy.json</code></a> — full taxonomy tree (clade–family–subfamily–genus–species/subspecies)</li>
   <li><a href="{{ site.base_url }}/dataset/data/isoptera-synonyms.csv"><code>dataset/data/isoptera-synonyms.csv</code></a> — synonym table with type localities and alignment status</li>
   <li><a href="{{ site.base_url }}/dataset/data/isoptera-counts.csv"><code>dataset/data/isoptera-counts.csv</code></a> — counts by family/subfamily</li>
