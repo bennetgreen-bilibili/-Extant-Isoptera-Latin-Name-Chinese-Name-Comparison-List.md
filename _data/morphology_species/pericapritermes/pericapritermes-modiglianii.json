@@ -1,0 +1,21 @@
+{
+ "zh_name": "莫迪利亚尼近扭白蚁",
+ "sections": [
+  {
+   "label": "兵蚁",
+   "text": "体淡黄白色，头赭黄色、前端带砖红色，上颚黑色；头两侧近平行、背面宽拱，囟极小、头腺小；上唇短、长宽近等，左侧基部微凸、右侧微凹，前缘近直、前侧角尖而微突出；触角 14 节，第 3 节比第 2 节长近 1/3、近为第 4 节的 2 倍；前胸背板前叶前缘中央微凹；中足胫节外缘具 2 枚细长端刺。量度：体长 6.0 mm，头长 2.10 mm，头宽 1.21 mm，左上颚长 1.62 mm，触角长 1.80 mm，后足胫节长 1.18 mm。"
+  },
+  {
+   "label": "工蚁",
+   "text": "体淡黄白色，腹部因肠道内容物呈灰色；头略宽于长，囟较大、草黄色，后唇基明显隆起；触角 14 节，第 3 节与第 2 节等长且略长于第 4 节；前胸背板前叶前缘圆。量度：体长 3.6 mm，头长 0.95 mm，头宽 1.04 mm，触角长 1.70 mm，后足胫节长 1.30 mm。"
+  }
+ ],
+ "note": "据 Silvestri (1922) 原始新种拉丁文描述（兵蚁与工蚁，原定名 Capritermes modiglianii）改写。",
+ "sources": [
+  {
+   "id": "S0823",
+   "citation": "Silvestri F. 1922. Descriptions of some Indo-Malayan species of Capritermes (Termitidae). Records of the Indian Museum 24: 535–546.",
+   "locator": "pp. 545–546 / full.txt (as Capritermes modiglianii)"
+  }
+ ]
+}

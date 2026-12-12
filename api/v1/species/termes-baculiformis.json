@@ -32,95 +32,66 @@
  "isTypeSpecies": false,
  "latin": "Termes baculiformis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
     "antennae": [
-     "触角 19 节，第 3 节长于第 2 节。"
+     "触角 15 节、褐色具淡环（第 2 节约等于第 4 节，第 3 节显著较小）；"
+    ],
+    "color": [
+     "体背暗色，头黑褐色、较小、宽卵圆形，复眼小而突出，单眼卵圆形、距复眼约 1 倍长轴长；",
+     "触角 15 节、褐色具淡环（第 2 节约等于第 4 节，第 3 节显著较小）；",
+     "前胸背板前缘微凹、后缘明显凹入，背面具纵沟与显著的浅色 T 形斑纹；",
+     "中、后胸背板色浅于前胸背板、后缘均呈深弧形凹入；",
+     "腹背板褐色、腹板黄白色两侧具灰褐斑。"
     ],
     "eyes": [
-     "复眼常略突出，或强突出。",
-     "单眼与复眼多少分离，相当大，内缘略隆起，故略向侧方。"
+     "体背暗色，头黑褐色、较小、宽卵圆形，复眼小而突出，单眼卵圆形、距复眼约 1 倍长轴长；"
     ],
-    "labrum": [
-     "上唇长大于宽，具几丁质横带。"
+    "fontanelle": [
+     "囟清晰、向前伸成短窄沟状；"
     ],
-    "legs": [
-     "前足胫节有 3 个端刺，中、后足胫节各 2 个。"
-    ],
-    "mandibles": [
-     "上颚为 Termes 式齿系。"
+    "measurements": [
+     "量度：体长连翅 11 mm，不连翅 5 mm，头长 1.3 mm，连眼头宽 1.14 mm。"
     ],
     "pronotum": [
-     "前胸背板较狭较短。"
+     "前胸背板前缘微凹、后缘明显凹入，背面具纵沟与显著的浅色 T 形斑纹；",
+     "中、后胸背板色浅于前胸背板、后缘均呈深弧形凹入；"
     ],
     "wings": [
-     "径脉略伸出翅鳞之外；",
-     "前翅中脉与翅鳞分离，后翅中脉起自径分脉基部。"
+     "前翅中脉靠近肘脉并于外 1/3 处分出 5 支脉，肘脉 9 支脉；"
     ]
    },
    "soldier": {
-    "antennae": [
-     "触角 17 节，第 3 节长于第 2 节。"
+    "color": [
+     "头草黄色、前端微褐（M. baculi 为橙红色）。"
     ],
-    "eyes": [
-     "额腺孔与额腺始终存在，复眼始终以明亮斑点示意。"
-    ],
-    "head": [
-     "前胸背板狭于头宽，前部略强上翘，前、后缘多少明显凹入。"
-    ],
-    "labrum": [
-     "上唇最宽处在中部或其前方，具发育良好的透明端部。"
-    ],
-    "legs": [
-     "前足胫节 3 个端刺，中、后足胫节各 2 个。"
-    ],
-    "mandibles": [
-     "上颚长度多少不等，镰刀状弯曲；",
-     "左上颚基部有三处缺刻并具明显基齿，右上颚除基齿外无齿。"
-    ],
-    "pronotum": [
-     "前胸背板狭于头宽，前部略强上翘，前、后缘多少明显凹入。"
+    "measurements": [
+     "量度：头长至上唇端 1.65 mm，头宽 0.9 mm。"
     ]
    },
    "worker": {
-    "antennae": [
-     "复眼在触角后方呈明显的亮斑。",
-     "触角 17—20 节，第 3 节大小不定。"
-    ],
     "color": [
-     "额腺孔极明显，圆形，白色。"
+     "头白色、前端略带黄，疏生刚毛；"
     ],
-    "eyes": [
-     "复眼在触角后方呈明显的亮斑。"
+    "fontanelle": [
+     "囟点位于后唇基后缘与后头中央。"
     ],
-    "head": [
-     "头呈不明显的五边形，圆钝；"
+    "measurements": [
+     "量度：头长 0.9 mm，头宽 0.77 mm。"
     ],
-    "labrum": [
-     "上唇长大于宽，具几丁质横带。"
-    ],
-    "mandibles": [
-     "上颚为 Termes 式。"
-    ],
-    "pronotum": [
-     "前胸背板鞍形，远狭于头。"
+    "pilosity": [
+     "头白色、前端略带黄，疏生刚毛；"
     ]
    }
   },
-  "diagnosis": [
-   "Holmgren 1912 的 Termes 是广义属，含 Macrotermes 与 Termes s. str. 两个亚属，二者以有翅成虫前胸背板的大小区分：背板大而宽者为 Macrotermes，背板较狭而短者为 Termes s. str.（s. str. 即今日的 Termes）。",
-   "注意：广义属兵蚁与工蚁的「大、小两型」是 Macrotermes（大白蚁属）的特征，狭义的 Termes s. str.（即今日的 Termes）兵蚁、工蚁均单型。",
-   "Termes s. str. 的共同特征：兵蚁上颚为镰刀状，左上颚基部有三处缺刻并具明显基齿；",
-   "有翅成虫触角 19 节，第 3 节长于第 2 节；",
-   "前足胫节 3 个端刺，中、后足胫节各 2 个。"
-  ],
+  "diagnosis": [],
   "genus": "termes",
   "latin": "Termes baculiformis",
   "source": {
-   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
-   "id": "S0033",
-   "locator": "pp. 28—29（archive.org 项 biostor-184513 页面图像）"
+   "citation": "Holmgren N. 1909. Madagassische Termiten gesammelt von Valter Kaudern. Arkiv för Zoologi 5(13): 1–24.",
+   "id": "S0828",
+   "locator": "pp. 12–15 / full.txt (as Mirotermes baculiformis)"
   },
   "status": "ok",
   "zh": "似巴舍尔白蚁"

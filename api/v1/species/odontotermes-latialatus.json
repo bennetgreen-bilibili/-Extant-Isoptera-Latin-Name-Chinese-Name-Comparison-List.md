@@ -31,7 +31,42 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes latialatus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 19 节；"
+    ],
+    "color": [
+     "体黑褐色，腹背暗褐色、腹面黄褐色，口器及全足一色污褐色；",
+     "翅不透明灰暗、深褐阴影、前缘脉褐色（较 O. capensis 翅更短宽、端更圆）；"
+    ],
+    "eyes": [
+     "单眼靠近复眼；"
+    ],
+    "measurements": [
+     "量度：体长连翅 25–27 mm，体长 12–14 mm，翅展（44–）46–48 mm，翅长 21.5–23.5 mm、宽 6.0–6.5 mm。"
+    ],
+    "pronotum": [
+     "前胸背板半圆形、后缘微凹。"
+    ],
+    "wings": [
+     "翅不透明灰暗、深褐阴影、前缘脉褐色（较 O. capensis 翅更短宽、端更圆）；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes latialatus",
+  "source": {
+   "citation": "Sjöstedt Y. 1897. Neue Termiten aus Westafrika (Vorläufige Mittheilung). Entomologisk Tidskrift 18(2): 123–126.",
+   "id": "S0824",
+   "locator": "p. 124 / full.txt (as Termes latialatus)"
+  },
+  "status": "ok",
+  "zh": "宽翅土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-latialatus/",
  "rank": "species",
  "subspecies": [],

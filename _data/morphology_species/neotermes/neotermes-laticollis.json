@@ -1,0 +1,21 @@
+{
+ "zh_name": "宽颈新白蚁",
+ "sections": [
+  {
+   "label": "兵蚁",
+   "text": "头黄褐色、前端略深，上颚基部褐色、其余黑色，体草黄色；头大、两侧微圆；复眼小而退化；触角 16 节，第 3 节略长于第 2 节且色深于其余各节，第 4 节略短于第 2 节；上颚粗壮、均匀弯曲，左上颚端内侧具 5 枚较小齿，右上颚中部具 1 枚大三角形齿及 1 枚粗壮基齿；前胸背板显著宽于头，长远短于宽之半，前缘角状凹入，后缘近直；爪及胫距褐色。量度：体长 12–13 mm，头宽 3.0 mm，上颚长 2.0 mm。"
+  },
+  {
+   "label": "有翅成虫",
+   "text": "黄红褐色，腹部具淡色环带，腹面淡黄白色，翅灰褐色、前缘脉色深；头较厚、宽卵圆形，复眼中大略偏背侧，单眼较大且紧贴复眼；触角 20–21 节（第 2、3 节等长，第 4 节显著较短）；前胸背板显著宽于连眼头宽，前缘宽凹、后缘凸且中央微凹；前翅径分脉向前缘分出 6 支脉，中脉粗壮、与径分脉平行直达翅端并以 12–14 条短横脉相连；跗节具发达爪间垫（onychium）。量度：体长连翅 19 mm，不连翅 12–13 mm，头长（连上唇）2.4 mm，头宽 2.1 mm。"
+  }
+ ],
+ "note": "据 Holmgren (1910) 原始新种描述（有翅成虫与兵蚁，原定名 Calotermes laticollis）改写。",
+ "sources": [
+  {
+   "id": "S0822",
+   "citation": "Holmgren N. 1910. The Percy Sladen Trust Expedition to the Indian Ocean in 1905. No. VIII. — Isoptera. Transactions of the Linnean Society of London, Zoology (2) 14(1): 135–148.",
+   "locator": "pp. 137–139 / full.txt (as Calotermes laticollis)"
+  }
+ ]
+}

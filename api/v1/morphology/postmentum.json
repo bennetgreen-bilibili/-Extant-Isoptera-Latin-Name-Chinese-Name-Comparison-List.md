@@ -692,17 +692,6 @@
     "soldier"
    ],
    "g": "coptotermes",
-   "l": "Coptotermes acinaciformis raffrayi",
-   "s": "coptotermes-acinaciformis-raffrayi",
-   "t": "后颏中长 1.00，最大宽 0.42，腰部宽 0.21—0.32；",
-   "z": "拉夫雷亚种"
-  },
-  {
-   "b": "species",
-   "c": [
-    "soldier"
-   ],
-   "g": "coptotermes",
    "l": "Coptotermes amanii",
    "s": "coptotermes-amanii",
    "t": "后颏棒状、长而窄，前部生少数短毛，前三分之一最宽、后三分之一最窄，最大宽约为最窄宽的一倍半。后颏中长 0.70—0.73，最大宽 0.37—0.39，腰部宽 0.25—0.26；",
@@ -3782,14 +3771,14 @@
    "z": "扭曲唇扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "labiocapritermes",
    "l": "Labiocapritermes ghatensis",
    "s": "labiocapritermes-ghatensis",
-   "t": "后颏棒状，腰部明显收窄。",
+   "t": "后颏短棒状、后缘最狭；",
    "z": "高止唇扭白蚁"
   },
   {
@@ -4277,14 +4266,14 @@
    "z": "浙江大白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "mapinguaritermes",
    "l": "Mapinguaritermes marizalensis",
    "s": "mapinguaritermes-marizalensis",
-   "t": "后颏两侧凹。",
+   "t": "后颏两侧凹、侧缘波状；",
    "z": "马里扎尔红懒白蚁"
   },
   {
@@ -4594,6 +4583,17 @@
    "s": "microtermes-kairoonae",
    "t": "后颏与颊同头色；后颏短而宽。",
    "z": "凯罗娜小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes kauderni",
+   "s": "microtermes-kauderni",
+   "t": "后颏具密集平行横纹呈细粒状；",
+   "z": "考登小白蚁"
   },
   {
    "b": "species",

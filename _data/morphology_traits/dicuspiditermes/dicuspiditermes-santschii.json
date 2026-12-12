@@ -1,10 +1,77 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 14 节，第 3 节比第 2 节长 1/4、近为第 4 节的 2 倍；"
+   ],
+   "color": [
+    "体栗褐色，腹板中央淡黄白色，翅烟褐色；"
+   ],
+   "eyes": [
+    "复眼较大突出，单眼距复眼略小于单眼横径；"
+   ],
+   "fontanelle": [
+    "头略长于眼间宽，囟较大、卵圆形、暗色，后唇基微隆；"
+   ],
+   "head": [
+    "头略长于眼间宽，囟较大、卵圆形、暗色，后唇基微隆；",
+    "前胸背板较连眼头宽狭约 1/8，两侧向后收束；"
+   ],
+   "measurements": [
+    "量度：体长连翅 11 mm，不连翅 6 mm，头长 0.91 mm，眼间头宽 0.82 mm，复眼长径 0.32 mm，触角长 1.70 mm，前翅长 9.5 mm、宽 2.3 mm，后足胫节长 1.05 mm。"
+   ],
+   "pronotum": [
+    "前胸背板较连眼头宽狭约 1/8，两侧向后收束；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3 节略长于第 2 节且比第 4 节长约 1/3；"
+   ],
+   "color": [
+    "体乳白色，头淡黄白色，上颚黑色；"
+   ],
+   "fontanelle": [
+    "头长为宽的 2 倍、两侧平行，背面几平直至囟处向前倾斜，囟极小、头腺小；"
+   ],
+   "labrum": [
+    "上唇（不计前突）长宽相等，前侧角强烈伸长呈突，前缘波状凹入；"
+   ],
+   "legs": [
+    "中足胫节外缘具 2 枚细长端刺。"
+   ],
+   "mandibles": [
+    "右上颚略长于左上颚（较头短约 1/4）；"
+   ],
+   "measurements": [
+    "量度：体长 5.0 mm，头长 2.08 mm，头宽 1.04 mm，左上颚长 1.50 mm，触角长 2.0 mm，后足胫节长 0.90 mm。"
+   ],
+   "pronotum": [
+    "前胸背板较头狭约 1/3，前叶前缘微凹；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 3 节较第 2 节短近 1/3、略长于第 4 节。"
+   ],
+   "color": [
+    "体乳白色，头淡黄白色，腹部因内容物呈灰色；",
+    "头略宽于长，囟圆形草黄色，后唇基明显隆起；"
+   ],
+   "measurements": [
+    "量度：体长 3.4 mm，头长 0.88 mm，头宽 0.96 mm，触角长 1.30 mm，后足胫节长 0.78 mm。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "dicuspiditermes",
  "latin": "Dicuspiditermes santschii",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Silvestri F. 1922. Descriptions of some Indo-Malayan species of Capritermes (Termitidae). Records of the Indian Museum 24: 535–546.",
+  "id": "S0823",
+  "locator": "pp. 538–541 / full.txt (as Capritermes santschii)"
+ },
+ "status": "ok",
  "zh": "桑特斯基突扭白蚁"
 }

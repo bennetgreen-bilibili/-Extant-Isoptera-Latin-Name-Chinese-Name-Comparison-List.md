@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1047,
+ "count": 1050,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -2649,6 +2649,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes acinaciformis raffrayi",
+   "s": "coptotermes-acinaciformis-raffrayi",
+   "t": "翅面密被短毛，胫节距 3:2:2。",
+   "z": "拉夫雷亚种"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "coptotermes",
@@ -3670,6 +3681,17 @@
    "s": "dicuspiditermes-obtusus",
    "t": "前足背距甚微小，有时不明显。",
    "z": "迟钝突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes santschii",
+   "s": "dicuspiditermes-santschii",
+   "t": "中足胫节外缘具 2 枚细长端刺。",
+   "z": "桑特斯基突扭白蚁"
   },
   {
    "b": "species",
@@ -5835,6 +5857,18 @@
    "s": "incisitermes-minor",
    "t": "前胸背板平宽，腿节不肥厚；端距式三比三比三，跗节四节。",
    "z": "小楹白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "incisitermes",
+   "l": "Incisitermes repandus",
+   "s": "incisitermes-repandus",
+   "t": "足短粗，胫节距 3:3:3。前翅径分脉具约 6 支脉，胫节距 3:3:3。",
+   "z": "转变楹白蚁"
   },
   {
    "b": "species",
@@ -8325,6 +8359,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes laticollis",
+   "s": "neotermes-laticollis",
+   "t": "爪及胫距褐色。跗节具发达爪间垫（onychium）。",
+   "z": "宽颈新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "neotermes",
@@ -9047,6 +9093,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes modiglianii",
+   "s": "pericapritermes-modiglianii",
+   "t": "中足胫节外缘具 2 枚细长端刺。",
+   "z": "莫迪利亚尼近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "pericapritermes",
@@ -9203,18 +9260,6 @@
    "s": "postelectrotermes-longiceps",
    "t": "跗节距式 3:3:3；中足胫节外侧近端距处有一额外刺。中足胫节外侧有一深色刺，略短于端距；爪间突存在。",
    "z": "长头后琥珀白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "postelectrotermes",
-   "l": "Postelectrotermes longus",
-   "s": "postelectrotermes-longus",
-   "t": "跗节距式 3:3:3；中足胫节外侧近端距处有一额外刺。中足胫节外侧有一深色刺，略短于端距；爪间突存在。",
-   "z": "长后琥珀白蚁"
   },
   {
    "b": "species",
@@ -9475,15 +9520,14 @@
    "z": "具镰前砂白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "procryptotermes",
    "l": "Procryptotermes fryeri",
    "s": "procryptotermes-fryeri",
-   "t": "腿节不膨大。爪间突存在。",
+   "t": "胫节端距 3:3:3。",
    "z": "弗赖尔前砂白蚁"
   },
   {
@@ -11458,18 +11502,6 @@
    "s": "termes-ayri",
    "t": "前足胫节 3 个端刺，中、后足胫节各 2 个。前足胫节有 3 个端刺，中、后足胫节各 2 个。",
    "z": "艾尔白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "termes",
-   "l": "Termes baculiformis",
-   "s": "termes-baculiformis",
-   "t": "前足胫节 3 个端刺，中、后足胫节各 2 个。前足胫节有 3 个端刺，中、后足胫节各 2 个。",
-   "z": "似巴舍尔白蚁"
   },
   {
    "b": "genus",

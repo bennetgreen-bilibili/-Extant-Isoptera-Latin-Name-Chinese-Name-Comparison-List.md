@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1094,
+ "count": 1097,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -2506,17 +2506,6 @@
    "s": "coptotermes-acinaciformis-acinaciformis",
    "t": "头草黄、疏生毛；头与前胸背板中等生毛，翅与腹密生毛。",
    "z": "指名亚种"
-  },
-  {
-   "b": "species",
-   "c": [
-    "soldier"
-   ],
-   "g": "coptotermes",
-   "l": "Coptotermes acinaciformis raffrayi",
-   "s": "coptotermes-acinaciformis-raffrayi",
-   "t": "头与前胸背板疏生毛，腹尤其后半部密生毛。",
-   "z": "拉夫雷亚种"
   },
   {
    "b": "species",
@@ -5708,6 +5697,17 @@
   {
    "b": "species",
    "c": [
+    "worker"
+   ],
+   "g": "labiocapritermes",
+   "l": "Labiocapritermes ghatensis",
+   "s": "labiocapritermes-ghatensis",
+   "t": "头白至乳白色，腹部透明可透见肠内容物，头与体密被毛；上唇穹顶状被毛（0.12–0.17 × 0.24–0.30 mm）；",
+   "z": "高止唇扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -6084,6 +6084,17 @@
    "s": "mapinguaritermes-grandidens",
    "t": "头面通常有 6—10 根刚毛。前胸背板前缘黄色，边缘有长刚毛。",
    "z": "大齿红懒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "mapinguaritermes",
+   "l": "Mapinguaritermes marizalensis",
+   "s": "mapinguaritermes-marizalensis",
+   "t": "前胸背板侧叶显著突出呈角状，前叶被稀疏长刚毛；腹背板被多枚长刚毛。",
+   "z": "马里扎尔红懒白蚁"
   },
   {
    "b": "species",
@@ -6859,6 +6870,18 @@
    "s": "microtermes-kairoonae",
    "t": "头面刚毛极多，排列规则而对称；上唇舌状，前三分之一有 3 对刚毛，端部一对长，后方各对很短、不足长对之半。前足基节上的一根大刚毛不呈刺状。",
    "z": "凯罗娜小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes kauderni",
+   "s": "microtermes-kauderni",
+   "t": "头长方形、四角圆、较扁平，疏生毛，额向前缓倾；上唇较大、基部两侧近平行、端钝或圆尖、具数根粗刚毛；头革黄色、圆形，最宽处位于触角处，被短刚毛，头缝较清晰；",
+   "z": "考登小白蚁"
   },
   {
    "b": "species",
@@ -12106,6 +12129,17 @@
    "s": "termes-baculi",
    "t": "额向前上方伸出一个很尖的、被毛的尖突。",
    "z": "巴舍尔白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "termes",
+   "l": "Termes baculiformis",
+   "s": "termes-baculiformis",
+   "t": "头白色、前端略带黄，疏生刚毛；",
+   "z": "似巴舍尔白蚁"
   },
   {
    "b": "species",

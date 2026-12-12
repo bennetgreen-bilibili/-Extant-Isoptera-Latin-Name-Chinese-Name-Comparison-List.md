@@ -1,32 +1,41 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
+  "alate": {
+   "antennae": [
+    "触角褐色具白环、15 节（基节最大、第 3 节最小）；"
+   ],
+   "color": [
+    "体背暗褐色，前胸背板及头更暗；",
+    "腹板褐色（略浅于背板），中央具窄白色纵线；",
+    "触角褐色具白环、15 节（基节最大、第 3 节最小）；",
+    "须白色，足浅褐色、跗节稍淡；",
+    "翅烟褐色微带红，脉清晰，中脉在中部附近分叉；"
+   ],
    "fontanelle": [
-    "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。"
-   ],
-   "head": [
-    "上颚略长于头壳，作军刀状；"
-   ],
-   "labrum": [
-    "上唇前缘在两侧角尖之间呈凸圆的弧形；"
+    "头小而平，中央凹陷并具小纵裂状囟；"
    ],
    "mandibles": [
-    "上颚略长于头壳，作军刀状；"
+    "上颚第 1 齿极大；"
+   ],
+   "measurements": [
+    "量度：体长连翅 14 mm，体长 7 mm，翅展 25 mm，翅长 11.3 mm、宽 3.0 mm。"
+   ],
+   "pronotum": [
+    "前胸背板半圆形，前缘抬起平直、后缘微凹；"
+   ],
+   "wings": [
+    "翅烟褐色微带红，脉清晰，中脉在中部附近分叉；"
    ]
   }
  },
- "diagnosis": [
-  "兵蚁头前部不覆盖上颚基部；",
-  "Emerson（1928）的埃塞俄比亚兵蚁检索表即以此与 Fastigitermes 分开，后者头前部覆盖上颚基部。",
-  "本亚属已知地点很少，分布（Map 20）因而难以说明。"
- ],
+ "diagnosis": [],
  "genus": "basidentitermes",
  "latin": "Basidentitermes aurivillii",
  "source": {
-  "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-  "id": "S0075",
-  "locator": "p. 419（兵蚁检索表）"
+  "citation": "Sjöstedt Y. 1897. Neue Termiten aus Westafrika (Vorläufige Mittheilung). Entomologisk Tidskrift 18(2): 123–126.",
+  "id": "S0824",
+  "locator": "p. 125 / full.txt (as Eutermes Aurivillii)"
  },
  "status": "ok",
  "zh": "奥里维尔基齿白蚁"

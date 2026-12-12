@@ -28,63 +28,43 @@
  "isTypeSpecies": false,
  "latin": "Postelectrotermes longus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "alate": {
-    "antennae": [
-     "触角 13–19 节；"
-    ],
-    "color": [
-     "通常深褐色；"
-    ],
-    "eyes": [
-     "单眼接触复眼或距眼 0.01–0.04 mm；"
-    ],
-    "legs": [
-     "跗节距式 3:3:3；",
-     "中足胫节外侧有一深色刺，略短于端距；",
-     "爪间突存在。"
-    ],
-    "mandibles": [
-     "上颚似 Kalotermes；"
-    ],
-    "measurements": [
-     "眼通常小，径 0.25–0.50 mm；"
-    ],
-    "pronotum": [
-     "前胸背板宽于头；"
-    ],
-    "wings": [
-     "各主脉在翅缝处独立伸出；",
-     "径分脉 7–8 支，第一支距翅缝约翅长 1/5；"
-    ]
-   },
    "soldier": {
     "antennae": [
-     "触角 11–18 节，第三节不特化、骨化不强，长于或短于第四节；"
+     "触角第 2 节略长且粗于第 3 节，第 3 节短、基部收细，第 4 节约等于第 3 节但略宽；"
     ],
     "color": [
-     "眼多无色，P. pishinensis 略着色；"
+     "头黄褐色、前端微深，上颚黑色，体草黄色；"
     ],
-    "legs": [
-     "跗节距式 3:3:3；",
-     "中足胫节外侧近端距处有一额外刺。"
+    "eyes": [
+     "额颇陡倾，前角近直角，复眼极小，头缝清晰；"
+    ],
+    "head": [
+     "头细长、两侧平行，连上颚长近为头宽的 3 倍，高近等于宽；"
+    ],
+    "labrum": [
+     "唇基梯形，上唇宽舌状端钝；"
+    ],
+    "mandibles": [
+     "头细长、两侧平行，连上颚长近为头宽的 3 倍，高近等于宽；",
+     "上颚较短而粗壮，左上颚中点前方具 2 枚明显齿（后齿呈阶状伸展）及大刃状基齿，右上颚中部或略后具 1 枚极强壮齿及粗壮基齿；"
+    ],
+    "measurements": [
+     "量度：体长 8.0 mm，头长（连上颚）3.7 mm，头宽 1.4 mm，头高 1.2 mm。"
     ],
     "pronotum": [
-     "前胸背板窄于、等于或宽于头，前缘宽而浅凹或角状；"
+     "前胸背板略宽于头、横拱，长略大于宽之半，前缘钝角状凹入，后缘微凹；"
     ]
    }
   },
-  "diagnosis": [
-   "有翅成虫与兵蚁的中足胫节外侧、近端距处均有一刺，可与 Neotermes 及其他属区别；",
-   "翅脉似 Neotermes，但中脉骨化较弱。"
-  ],
+  "diagnosis": [],
   "genus": "postelectrotermes",
   "latin": "Postelectrotermes longus",
   "source": {
-   "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
-   "id": "S0021",
-   "locator": "pp. 320–321"
+   "citation": "Holmgren N. 1910. The Percy Sladen Trust Expedition to the Indian Ocean in 1905. No. VIII. — Isoptera. Transactions of the Linnean Society of London, Zoology (2) 14(1): 135–148.",
+   "id": "S0822",
+   "locator": "pp. 142–143 / full.txt (as Calotermes (Glyptotermes?) longus)"
   },
   "status": "ok",
   "zh": "长后琥珀白蚁"

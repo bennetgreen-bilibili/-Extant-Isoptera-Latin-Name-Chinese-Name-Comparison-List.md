@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1972,
+ "count": 1977,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -3640,14 +3640,14 @@
    "z": "友善基齿白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "alate"
    ],
    "g": "basidentitermes",
    "l": "Basidentitermes aurivillii",
    "s": "basidentitermes-aurivillii",
-   "t": "上颚略长于头壳，作军刀状；",
+   "t": "上颚第 1 齿极大；",
    "z": "奥里维尔基齿白蚁"
   },
   {
@@ -4792,18 +4792,6 @@
    "s": "coptotermes-acinaciformis-acinaciformis",
    "t": "上颚长 1.14；头长至上颚侧基 0.90—0.95；",
    "z": "指名亚种"
-  },
-  {
-   "b": "species",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "coptotermes",
-   "l": "Coptotermes acinaciformis raffrayi",
-   "s": "coptotermes-acinaciformis-raffrayi",
-   "t": "上颚长 1.03—1.10；头长至上颚侧基 1.06—1.17；",
-   "z": "拉夫雷亚种"
   },
   {
    "b": "species",
@@ -6561,6 +6549,17 @@
    "s": "dicuspiditermes-punjabensis",
    "t": "上颚各具 2 枚缘齿。",
    "z": "旁遮普突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes santschii",
+   "s": "dicuspiditermes-santschii",
+   "t": "右上颚略长于左上颚（较头短约 1/4）；",
+   "z": "桑特斯基突扭白蚁"
   },
   {
    "b": "species",
@@ -8959,6 +8958,17 @@
     "soldier"
    ],
    "g": "glyptotermes",
+   "l": "Glyptotermes scotti",
+   "s": "glyptotermes-scotti",
+   "t": "上颚短而粗壮，左上颚中点略前方具 2 枚极弱钝齿及 1 枚粗壮基齿，右上颚中部具 1 枚较小钝齿及其后 1 枚极弱齿；",
+   "z": "斯科特树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
    "l": "Glyptotermes seeversi",
    "s": "glyptotermes-seeversi",
    "t": "上颚暗红褐；上颚短而粗壮，外缘几近平直；左上颚具 3 枚极小的缘齿，形似细齿列，第一齿最大；右上颚具 2 枚缘齿，第一缘齿尖距端齿尖 0.35 mm。",
@@ -10257,6 +10267,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "incisitermes",
+   "l": "Incisitermes repandus",
+   "s": "incisitermes-repandus",
+   "t": "头两侧平行、后缘宽圆，额微凹，侧观头较浅且上颚明显上弯；上颚极粗壮，右上颚中部具 2 枚短齿，左上颚近端具 2 齿及 1 枚大齿；",
+   "z": "转变楹白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -10710,7 +10731,7 @@
    "z": "扭曲唇扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
     "worker"
@@ -10718,7 +10739,7 @@
    "g": "labiocapritermes",
    "l": "Labiocapritermes ghatensis",
    "s": "labiocapritermes-ghatensis",
-   "t": "上颚强烈不对称并短于头长：左上颚中部强烈扭转，末端无喙或钩；右上颚刀片状，明显短于左上颚，端部钝。上颚各具一端齿与二缘齿，端齿大；左上颚第 1、2 缘齿后缘长，第 3 缘齿极度退化；右上颚第 2 缘齿小而突出，后缘弱内凹；工蚁上颚结构指示本属为取食组 III 的腐殖质／富有机质土壤取食者。",
+   "t": "上颚不对称，左上颚中部强扭转、端钝，右上颚短、刀片状且内缘内凹；左上颚第 1+2 缘齿后缘长、第 3 缘齿退化，右上颚第 2 缘齿发达且端下弯。",
    "z": "高止唇扭白蚁"
   },
   {
@@ -11656,6 +11677,18 @@
    "s": "mapinguaritermes-grandidens",
    "t": "左上颚中部有一大而强的三角形齿，略向上指；右上颚与之相似。左上颚长 1.22 mm。",
    "z": "大齿红懒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "mapinguaritermes",
+   "l": "Mapinguaritermes marizalensis",
+   "s": "mapinguaritermes-marizalensis",
+   "t": "额管圆锥形，侧观短于头壳全长之半，背观短于静息状态的上颚，额管基半部具稀疏毛；上颚对称、较粗壮，端齿强壮且强拱曲，缘齿发达；左上颚端齿大于或等于 M1+2，M3 宽约当 M1+2 之半，右上颚 M2 约为 M1 的 1/3，臼齿突与臼齿板均凸；",
+   "z": "马里扎尔红懒白蚁"
   },
   {
    "b": "genus",
@@ -12687,6 +12720,17 @@
    "s": "microtermes-kairoonae",
    "t": "上颚端部微内弯，弯曲度 0.03 mm。",
    "z": "凯罗娜小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes kauderni",
+   "s": "microtermes-kauderni",
+   "t": "上颚大部近直、端内弯，内缘具细锯齿且左右各具 1 枚较明显的大齿；",
+   "z": "考登小白蚁"
   },
   {
    "b": "species",
@@ -14843,6 +14887,17 @@
     "soldier"
    ],
    "g": "neotermes",
+   "l": "Neotermes laticollis",
+   "s": "neotermes-laticollis",
+   "t": "上颚粗壮、均匀弯曲，左上颚端内侧具 5 枚较小齿，右上颚中部具 1 枚大三角形齿及 1 枚粗壮基齿；",
+   "z": "宽颈新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
    "l": "Neotermes longiceps",
    "s": "neotermes-longiceps",
    "t": "上颚暗褐基部稍淡，左上颚长度逾头半，内缘具五齿，第一二齿较长近等长，第三四齿短而尖锐间有深凹，第四五齿间存浅凹；右上颚内缘仅两齿，端齿与第一齿间呈波状且近等长。",
@@ -15832,6 +15887,17 @@
    "s": "odontotermes-kapuri",
    "t": "两侧向前强烈收窄（上颚基部宽/最大宽指数 0.625）。",
    "z": "卡普尔土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes kibarensis",
+   "s": "odontotermes-kibarensis",
+   "t": "上颚黑色、基部带红，短而粗壮（约为头长之半），左上颚阶状齿的齿缘与端齿内缘成直角，右上颚齿缘向后斜倾。",
+   "z": "基巴拉土白蚁"
   },
   {
    "b": "species",
@@ -17309,14 +17375,14 @@
    "z": "长头后琥珀白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier"
    ],
    "g": "postelectrotermes",
    "l": "Postelectrotermes longus",
    "s": "postelectrotermes-longus",
-   "t": "上颚似 Kalotermes；",
+   "t": "头细长、两侧平行，连上颚长近为头宽的 3 倍，高近等于宽；上颚较短而粗壮，左上颚中点前方具 2 枚明显齿（后齿呈阶状伸展）及大刃状基齿，右上颚中部或略后具 1 枚极强壮齿及粗壮基齿；",
    "z": "长后琥珀白蚁"
   },
   {
@@ -17693,15 +17759,14 @@
    "z": "具镰前砂白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "alate"
+    "soldier"
    ],
    "g": "procryptotermes",
    "l": "Procryptotermes fryeri",
    "s": "procryptotermes-fryeri",
-   "t": "上颚长 1.28–1.58 mm，基部厚、具瘤，多数种有齿，P. fryeri 无齿；左上颚第一、二缘齿基部远小于第三缘齿，第三缘齿前缘约为第一、二缘齿后缘的 1.5 倍；右上颚臼板明显短于第二缘齿后缘；",
+   "t": "上颚长、近直、端内弯，外基部显著膨隆，仅基部具弱齿；",
    "z": "弗赖尔前砂白蚁"
   },
   {
@@ -21503,19 +21568,6 @@
    "s": "termes-baculi",
    "t": "上颚形状特殊，狭、棒状，无齿，背面观几直，通常交叉，位于舌端之前；上颚比头略长，向下弯，外侧三分之一处稍宽，基部宽而上方凹陷；右上颚第一齿明显，但比第二齿大不多；左上颚第一齿仅略大，第三齿成一小尖突出，第四齿约与第一齿等大而端部圆。",
    "z": "巴舍尔白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker",
-    "alate"
-   ],
-   "g": "termes",
-   "l": "Termes baculiformis",
-   "s": "termes-baculiformis",
-   "t": "上颚长度多少不等，镰刀状弯曲；左上颚基部有三处缺刻并具明显基齿，右上颚除基齿外无齿。上颚为 Termes 式。上颚为 Termes 式齿系。",
-   "z": "似巴舍尔白蚁"
   },
   {
    "b": "genus",

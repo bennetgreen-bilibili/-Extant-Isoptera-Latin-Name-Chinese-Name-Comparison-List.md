@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 872,
+ "count": 875,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1469,14 +1469,14 @@
    "z": "友善基齿白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "alate"
    ],
    "g": "basidentitermes",
    "l": "Basidentitermes aurivillii",
    "s": "basidentitermes-aurivillii",
-   "t": "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。",
+   "t": "头小而平，中央凹陷并具小纵裂状囟；",
    "z": "奥里维尔基齿白蚁"
   },
   {
@@ -1727,12 +1727,13 @@
   {
    "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "coptotermes",
    "l": "Coptotermes acinaciformis raffrayi",
    "s": "coptotermes-acinaciformis-raffrayi",
-   "t": "囟小，开口具几丁质环，位于后唇基后缘稍下。",
+   "t": "囟口大，下缘紧贴唇基后缘；头大而圆、略狭于前胸背板，囟极小圆形；",
    "z": "拉夫雷亚种"
   },
   {
@@ -2287,6 +2288,18 @@
    "s": "dicuspiditermes-obtusus",
    "t": "囟点横置，位于额面倾斜基部。囟片圆至卵形，为半透明斑，径 0.05–0.07 mm。囟片狭呈缝状，半透明，长 0.05–0.06 mm。",
    "z": "迟钝突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes santschii",
+   "s": "dicuspiditermes-santschii",
+   "t": "头长为宽的 2 倍、两侧平行，背面几平直至囟处向前倾斜，囟极小、头腺小；头略长于眼间宽，囟较大、卵圆形、暗色，后唇基微隆；",
+   "z": "桑特斯基突扭白蚁"
   },
   {
    "b": "species",
@@ -3680,17 +3693,6 @@
     "soldier"
    ],
    "g": "labiocapritermes",
-   "l": "Labiocapritermes ghatensis",
-   "s": "labiocapritermes-ghatensis",
-   "t": "侧面观额部平缓下倾，囟小，囟腺亦小。",
-   "z": "高止唇扭白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "labiocapritermes",
    "l": "Labiocapritermes microcephalus",
    "s": "labiocapritermes-microcephalus",
    "t": "侧面观额部平缓下倾，囟小，囟腺亦小。",
@@ -4414,17 +4416,6 @@
     "worker"
    ],
    "g": "mapinguaritermes",
-   "l": "Mapinguaritermes marizalensis",
-   "s": "mapinguaritermes-marizalensis",
-   "t": "囟椭圆、很不明显；",
-   "z": "马里扎尔红懒白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "mapinguaritermes",
    "l": "Mapinguaritermes peruanus",
    "s": "mapinguaritermes-peruanus",
    "t": "囟椭圆、很不明显；",
@@ -4921,6 +4912,17 @@
    "s": "microtermes-jacobsoni",
    "t": "头形、头缝、囟、唇基、触角同 M. pallidus；",
    "z": "雅各布森小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes kauderni",
+   "s": "microtermes-kauderni",
+   "t": "囟口不明显，额腺颇发达；",
+   "z": "考登小白蚁"
   },
   {
    "b": "species",
@@ -6215,6 +6217,17 @@
     "alate"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes aquaticus",
+   "s": "odontotermes-aquaticus",
+   "t": "头微凹陷、具小突起状囟点；",
+   "z": "河边土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes assmuthi",
    "s": "odontotermes-assmuthi",
    "t": "囟点微小，囟点周围较淡。",
@@ -6980,6 +6993,17 @@
    "s": "pericapritermes-latignathus",
    "t": "头部长方形，前部稍窄，后缘微凸，囟小而成圆点；中缝线伸至囟位稍后。囟白色，椭圆而凹下，位于头背中点，大小与复眼相近。",
    "z": "多毛近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes modiglianii",
+   "s": "pericapritermes-modiglianii",
+   "t": "头两侧近平行、背面宽拱，囟极小、头腺小；",
+   "z": "莫迪利亚尼近扭白蚁"
   },
   {
    "b": "species",
@@ -9342,6 +9366,18 @@
    "s": "tarditermes-contracolor",
    "t": "囟为头中部一小而淡的圆斑；",
    "z": "反色慢白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "termes",
+   "l": "Termes baculiformis",
+   "s": "termes-baculiformis",
+   "t": "囟点位于后唇基后缘与后头中央。囟清晰、向前伸成短窄沟状；",
+   "z": "似巴舍尔白蚁"
   },
   {
    "b": "species",

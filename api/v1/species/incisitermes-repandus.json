@@ -27,7 +27,75 @@
  },
  "isTypeSpecies": false,
  "latin": "Incisitermes repandus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 17–18 节（第 3 节约等于第 2 节，第 4 节远短于第 3 节）；"
+    ],
+    "color": [
+     "头、胸及腹基浅褐色，翅鳞及腹端色深（榛褐色），翅透明、翅脉肉桂褐色；"
+    ],
+    "eyes": [
+     "复眼大、近三角形、极突出（0.46 × 0.46 mm），单眼大（0.136 × 0.170 mm）极近复眼；"
+    ],
+    "head": [
+     "头后宽圆、额中部两侧各具一明显凹陷；"
+    ],
+    "legs": [
+     "前翅径分脉具约 6 支脉，胫节距 3:3:3。"
+    ],
+    "measurements": [
+     "量度：体长连翅 15.00 mm，不连翅 8.00–8.50 mm，头长（至唇基额缝）1.42 mm，头宽 1.62 mm，前胸背板长 1.19–1.31 mm、宽 1.82 mm，前翅 11.5 × 3.13 mm，后翅 11.0 × 3.19 mm，后足胫节长 1.33 mm。"
+    ],
+    "pronotum": [
+     "前胸背板极大、宽于头、前缘深凹；"
+    ],
+    "wings": [
+     "前翅径分脉具约 6 支脉，胫节距 3:3:3。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13–15 节，第 3 节深色棒状、长近为第 2 节的 2 倍；"
+    ],
+    "color": [
+     "头焦赭色，上唇及触角赭黄褐色，上颚黑色（基部深栗色），前胸背板、足及腹部土黄色；",
+     "触角 13–15 节，第 3 节深色棒状、长近为第 2 节的 2 倍；"
+    ],
+    "head": [
+     "头两侧平行、后缘宽圆，额微凹，侧观头较浅且上颚明显上弯；"
+    ],
+    "labrum": [
+     "上唇短宽、前缘宽圆；"
+    ],
+    "legs": [
+     "足短粗，胫节距 3:3:3。"
+    ],
+    "mandibles": [
+     "头两侧平行、后缘宽圆，额微凹，侧观头较浅且上颚明显上弯；",
+     "上颚极粗壮，右上颚中部具 2 枚短齿，左上颚近端具 2 齿及 1 枚大齿；"
+    ],
+    "measurements": [
+     "量度：体全长 10.00–13.50 mm，头连上颚长 3.85–5.15 mm，头长（不连上颚）2.50–3.60 mm，头宽 1.70–2.33 mm，头高 1.25–1.70 mm，后颏最狭宽 0.28–0.50 mm，前胸背板最大长 1.08–1.70 mm（中长 0.90–1.50 mm）、宽 1.75–2.45 mm，后足胫节长 0.96–1.36 mm。"
+    ],
+    "pronotum": [
+     "前胸背板略宽于头，前缘深钝角状凹入，两侧向后明显收窄；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "incisitermes",
+  "latin": "Incisitermes repandus",
+  "source": {
+   "citation": "Hill G. F. 1927. Isoptera: Family Termitidae. Insects of Samoa and other Samoan terrestrial Arthropoda, Part VII, Fasc. 1: 1–18.",
+   "id": "S0830",
+   "locator": "pp. 6–9 / full.txt (as Calotermes (Calotermes) repandus)"
+  },
+  "status": "ok",
+  "zh": "转变楹白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-repandus/",
  "rank": "species",
  "subspecies": [],

@@ -1,10 +1,59 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节（第 2 节略长于第 3 节，第 3 节微长于或等于第 4 节）；"
+   ],
+   "color": [
+    "头浅橙红色（前端几不加深），上颚基部黄色、端部沥青褐色，余体淡草黄至白色；"
+   ],
+   "fontanelle": [
+    "囟口不明显，额腺颇发达；"
+   ],
+   "head": [
+    "头长方形、四角圆、较扁平，疏生毛，额向前缓倾；"
+   ],
+   "labrum": [
+    "上唇较大、基部两侧近平行、端钝或圆尖、具数根粗刚毛；"
+   ],
+   "mandibles": [
+    "上颚大部近直、端内弯，内缘具细锯齿且左右各具 1 枚较明显的大齿；"
+   ],
+   "measurements": [
+    "量度：头长 2.16 mm，头宽 1.0 mm。"
+   ],
+   "pilosity": [
+    "头长方形、四角圆、较扁平，疏生毛，额向前缓倾；",
+    "上唇较大、基部两侧近平行、端钝或圆尖、具数根粗刚毛；"
+   ],
+   "postmentum": [
+    "后颏具密集平行横纹呈细粒状；"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央明显凹入、后缘微凹。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "头革黄色、圆形，最宽处位于触角处，被短刚毛，头缝较清晰；"
+   ],
+   "labrum": [
+    "上唇宽舌状、强下倾而拱起、端区透明；"
+   ],
+   "pilosity": [
+    "头革黄色、圆形，最宽处位于触角处，被短刚毛，头缝较清晰；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "microtermes",
  "latin": "Microtermes kauderni",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren N. 1909. Madagassische Termiten gesammelt von Valter Kaudern. Arkiv för Zoologi 5(13): 1–24.",
+  "id": "S0828",
+  "locator": "pp. 5–7 / full.txt"
+ },
+ "status": "ok",
  "zh": "考登小白蚁"
 }

@@ -1,0 +1,17 @@
+{
+ "zh_name": "河边土白蚁",
+ "sections": [
+  {
+   "label": "有翅成虫",
+   "text": "体背黄红色、头稍暗，触角、须、口器、全足及体腹面白色略带黄；翅红褐色、前缘脉色深；头微凹陷、具小突起状囟点；单眼远离复眼；触角 19 节；前胸背板心形、中央具白色 T 形斑纹。量度：体长连翅 22 mm，体长 11–12 mm，翅展 39.5–40 mm，翅长 17–18 mm、宽 4–5 mm。"
+  }
+ ],
+ "note": "据 Sjöstedt (1897) 原始新种有翅成虫拉丁文描述（原定名 Termes aquaticus）改写。",
+ "sources": [
+  {
+   "id": "S0824",
+   "citation": "Sjöstedt Y. 1897. Neue Termiten aus Westafrika (Vorläufige Mittheilung). Entomologisk Tidskrift 18(2): 123–126.",
+   "locator": "p. 124 / full.txt (as Termes aquaticus)"
+  }
+ ]
+}

@@ -1,10 +1,62 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 12 节、向外增粗（第 12 节最长，第 11 节最粗）；"
+   ],
+   "color": [
+    "深褐色、腹面色浅，上唇黄色，翅褐色具近黑色前缘脉、密布褐色微瘤并具虹彩；"
+   ],
+   "eyes": [
+    "头厚、背观圆角长方形，复眼较小而平，单眼小且近复眼；"
+   ],
+   "measurements": [
+    "量度：体长连翅 8.0–8.2 mm，不连翅 5.0 mm，头长 1.0 mm，头宽 0.9 mm。"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽，前缘宽凹、两侧向后略收束；"
+   ],
+   "wings": [
+    "翅较短，径分脉与中脉平行且均无侧支脉。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角约 11 节（第 1 节长等于第 2–4 节之和，第 2 节等于第 4 节，第 3 节最短）；"
+   ],
+   "color": [
+    "头黄褐色、前端略深，上颚红褐色、端黑色，体草黄色；"
+   ],
+   "eyes": [
+    "复眼极小退化；"
+   ],
+   "head": [
+    "头长方形近圆柱状，两侧微圆、后角强圆，额陡倾，头缝清晰；"
+   ],
+   "labrum": [
+    "上唇强圆、中部最宽；"
+   ],
+   "mandibles": [
+    "上颚短而粗壮，左上颚中点略前方具 2 枚极弱钝齿及 1 枚粗壮基齿，右上颚中部具 1 枚较小钝齿及其后 1 枚极弱齿；"
+   ],
+   "measurements": [
+    "头长方形近圆柱状，两侧微圆、后角强圆，额陡倾，头缝清晰；",
+    "量度：体长 7.0 mm，头连上颚长 2.0 mm，头宽 1.0 mm。"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽、长为宽之半，前缘宽凹、后缘中央微凹。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "glyptotermes",
  "latin": "Glyptotermes scotti",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren N. 1910. The Percy Sladen Trust Expedition to the Indian Ocean in 1905. No. VIII. — Isoptera. Transactions of the Linnean Society of London, Zoology (2) 14(1): 135–148.",
+  "id": "S0822",
+  "locator": "pp. 140–142 / full.txt (as Calotermes (Glyptotermes) scotti)"
+ },
+ "status": "ok",
  "zh": "斯科特树白蚁"
 }

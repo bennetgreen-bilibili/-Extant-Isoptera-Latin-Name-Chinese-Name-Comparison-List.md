@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2073,
+ "count": 2077,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -3149,17 +3149,6 @@
     "soldier"
    ],
    "g": "basidentitermes",
-   "l": "Basidentitermes aurivillii",
-   "s": "basidentitermes-aurivillii",
-   "t": "上颚略长于头壳，作军刀状；",
-   "z": "奥里维尔基齿白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "basidentitermes",
    "l": "Basidentitermes demoulini",
    "s": "basidentitermes-demoulini",
    "t": "上颚略长于头壳，作军刀状；",
@@ -4378,18 +4367,6 @@
    "s": "coptotermes-acinaciformis-acinaciformis",
    "t": "头草黄、疏生毛；头矩形卵形、略长于宽，两侧近平行，自中部起向前后渐窄；头前缘宽 0.80—0.90；头近圆形、背面略拱，后侧缘微圆；头长至上颚侧基 0.90—0.95；头宽含眼 1.28—1.35；",
    "z": "指名亚种"
-  },
-  {
-   "b": "species",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "coptotermes",
-   "l": "Coptotermes acinaciformis raffrayi",
-   "s": "coptotermes-acinaciformis-raffrayi",
-   "t": "头近矩形，两侧与后缘弱凸，触角窝上方具极弱收缩，长大于宽、前部明显收窄；头前缘宽 0.84—0.99；头长至上颚侧基 1.06—1.17；头宽含眼 1.31—1.43；",
-   "z": "拉夫雷亚种"
   },
   {
    "b": "species",
@@ -6194,6 +6171,17 @@
    "s": "dicuspiditermes-punjabensis",
    "t": "前胸背板与腹部背面较头略淡，腹部腹板更淡。头部具丰富的短毛与长毛。头壳近圆形；",
    "z": "旁遮普突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes santschii",
+   "s": "dicuspiditermes-santschii",
+   "t": "头略长于眼间宽，囟较大、卵圆形、暗色，后唇基微隆；前胸背板较连眼头宽狭约 1/8，两侧向后收束；",
+   "z": "桑特斯基突扭白蚁"
   },
   {
    "b": "species",
@@ -8613,6 +8601,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes scotti",
+   "s": "glyptotermes-scotti",
+   "t": "头长方形近圆柱状，两侧微圆、后角强圆，额陡倾，头缝清晰；",
+   "z": "斯科特树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -10060,6 +10059,18 @@
     "alate"
    ],
    "g": "incisitermes",
+   "l": "Incisitermes repandus",
+   "s": "incisitermes-repandus",
+   "t": "头两侧平行、后缘宽圆，额微凹，侧观头较浅且上颚明显上弯；头后宽圆、额中部两侧各具一明显凹陷；",
+   "z": "转变楹白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "incisitermes",
    "l": "Incisitermes rhyzophorae",
    "s": "incisitermes-rhyzophorae",
    "t": "头长大于宽，两侧近于平行。头长为宽的 1.3 倍；",
@@ -10558,15 +10569,14 @@
    "z": "扭曲唇扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "worker"
+    "soldier"
    ],
    "g": "labiocapritermes",
    "l": "Labiocapritermes ghatensis",
    "s": "labiocapritermes-ghatensis",
-   "t": "头壳亚矩形，无额突；头壳 Y 形缝的中臂在同一种乃至同一群体内都有清晰、模糊或不显的变异，作者因此未将其作为种级特征。头壳背面观近圆形；",
+   "t": "头壳近长方形、两侧近平行，侧观额微倾，中缝伸达头长（不连上颚）的 3/4，囟小位于额前；",
    "z": "高止唇扭白蚁"
   },
   {
@@ -11455,14 +11465,14 @@
    "z": "曲回曼戈尔德白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "mapinguaritermes",
    "l": "Mapinguaritermes marizalensis",
    "s": "mapinguaritermes-marizalensis",
-   "t": "头背视卵形；",
+   "t": "额管圆锥形，侧观短于头壳全长之半，背观短于静息状态的上颚，额管基半部具稀疏毛；",
    "z": "马里扎尔红懒白蚁"
   },
   {
@@ -12534,6 +12544,17 @@
    "s": "microtermes-kairoonae",
    "t": "后颏与颊同头色；头壳短卵形，两侧向前收窄，后部明显更宽；",
    "z": "凯罗娜小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes kauderni",
+   "s": "microtermes-kauderni",
+   "t": "头长方形、四角圆、较扁平，疏生毛，额向前缓倾；",
+   "z": "考登小白蚁"
   },
   {
    "b": "species",
@@ -15386,6 +15407,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes laticollis",
+   "s": "neotermes-laticollis",
+   "t": "前胸背板显著宽于连眼头宽，前缘宽凹、后缘凸且中央微凹；",
+   "z": "宽颈新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "neotermes",
@@ -16446,6 +16478,17 @@
    "s": "odontotermes-kapuri",
    "t": "头部与胸部毛中等，腹部毛较密，各背板后缘有一列毛、其前方另有少量不规则排列的毛。头壳宽卵形，长大于宽（头长至上颚基部 1.38–1.60、最大宽 1.30–1.38 mm）；头部与体毛较密。头壳近圆形，宽大于至上颚基部的头长（头长至上颚基部 1.45–1.60、最大宽 1.58–1.75 mm）。",
    "z": "卡普尔土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes kibarensis",
+   "s": "odontotermes-kibarensis",
+   "t": "头扁凸镜状，背观长卵圆形、向前明显收窄；",
+   "z": "基巴拉土白蚁"
   },
   {
    "b": "species",
@@ -17861,6 +17904,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "postelectrotermes",
+   "l": "Postelectrotermes longus",
+   "s": "postelectrotermes-longus",
+   "t": "头细长、两侧平行，连上颚长近为头宽的 3 倍，高近等于宽；",
+   "z": "长后琥珀白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker",
     "alate"
@@ -18167,14 +18221,15 @@
    "z": "具镰前砂白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "procryptotermes",
    "l": "Procryptotermes fryeri",
    "s": "procryptotermes-fryeri",
-   "t": "头长，两侧几乎平行；额与头顶间有明显脊，P. fryeri 及少数种脊中央有浅 U 形缺刻，部分种脊较弱或缺；头前侧具两对角状突：一对位于唇基侧缘附近、触角窝前，另一对由颏下侧向前下延伸；",
+   "t": "头长方形、后角圆、后缘直，眼退化；侧观头前部斜截，头顶前部具向前展宽的纵沟；触角脊前角与头侧在颚髁外方均强烈前突呈角状突；前胸背板与连眼头宽等宽，前缘浅凹，后缘中央微凹；",
    "z": "弗赖尔前砂白蚁"
   },
   {
@@ -22785,18 +22840,6 @@
    "s": "termes-baculi",
    "t": "头长方形，背面观两侧直、角圆，红黄；上颚比头略长，向下弯，外侧三分之一处稍宽，基部宽而上方凹陷；",
    "z": "巴舍尔白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker"
-   ],
-   "g": "termes",
-   "l": "Termes baculiformis",
-   "s": "termes-baculiformis",
-   "t": "前胸背板狭于头宽，前部略强上翘，前、后缘多少明显凹入。头呈不明显的五边形，圆钝；",
-   "z": "似巴舍尔白蚁"
   },
   {
    "b": "genus",

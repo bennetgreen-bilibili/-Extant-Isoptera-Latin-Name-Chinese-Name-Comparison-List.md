@@ -1,10 +1,37 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 19 节；"
+   ],
+   "color": [
+    "体背黄红色、头稍暗，触角、须、口器、全足及体腹面白色略带黄；",
+    "翅红褐色、前缘脉色深；",
+    "前胸背板心形、中央具白色 T 形斑纹。"
+   ],
+   "eyes": [
+    "单眼远离复眼；"
+   ],
+   "fontanelle": [
+    "头微凹陷、具小突起状囟点；"
+   ],
+   "measurements": [
+    "量度：体长连翅 22 mm，体长 11–12 mm，翅展 39.5–40 mm，翅长 17–18 mm、宽 4–5 mm。"
+   ],
+   "pronotum": [
+    "前胸背板心形、中央具白色 T 形斑纹。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes aquaticus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1897. Neue Termiten aus Westafrika (Vorläufige Mittheilung). Entomologisk Tidskrift 18(2): 123–126.",
+  "id": "S0824",
+  "locator": "p. 124 / full.txt (as Termes aquaticus)"
+ },
+ "status": "ok",
  "zh": "河边土白蚁"
 }

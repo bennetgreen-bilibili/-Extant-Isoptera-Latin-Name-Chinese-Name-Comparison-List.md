@@ -1,10 +1,32 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 17 节，第 3、5 节短而狭（第 5 节略长于第 3 节，第 4 节约等于第 6 节）；"
+   ],
+   "color": [
+    "头红黄色，具小而清晰的黑色眼点，体乳黄色；"
+   ],
+   "head": [
+    "头扁凸镜状，背观长卵圆形、向前明显收窄；"
+   ],
+   "mandibles": [
+    "上颚黑色、基部带红，短而粗壮（约为头长之半），左上颚阶状齿的齿缘与端齿内缘成直角，右上颚齿缘向后斜倾。"
+   ],
+   "measurements": [
+    "量度：头连上颚长 4.2–4.4 mm，头长（不连上颚）2.9–3.1 mm，头宽 2.40–2.45 mm，上颚长 1.4–1.5 mm。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes kibarensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Fuller C. 1923. XVI.—Two new termites from Uganda. Annals and Magazine of Natural History (9) 11(62): 191–192.",
+  "id": "S0829",
+  "locator": "p. 192 / full.txt (as Termes (Odontotermes) kibarensis)"
+ },
+ "status": "ok",
  "zh": "基巴拉土白蚁"
 }

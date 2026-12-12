@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 820,
+    "count": 829,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-12T16:04:27+08:00",
+    "updated": "2026-12-12T21:02:53+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -51047,6 +51047,463 @@
         }
       ],
       "id": "S0821"
+    },
+    {
+      "title": "The Percy Sladen Trust Expedition to the Indian Ocean in 1905. No. VIII. — Isoptera",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "url:https://archive.org/details/biostor-184507",
+      "file_path": "_unpublished/文库/The-Percy-Sladen-Trust-Expedition-to-the-Indian-Ocean-in-1905.-No.-VIII.-—-Isopt",
+      "chars": 38455,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-12T20:48:48+08:00",
+      "notes": "全文存于 _unpublished/文库/The-Percy-Sladen-Trust-Expedition-to-the-Indian-Ocean-in-1905.-No.-VIII.-—-Isopt（38455 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "The-Percy-Sladen-Trust-Expedition-to-the-Indian-Ocean-in-1905.-No.-VIII.-—-Isopt",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-12T16:14:33",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/The-Percy-Sladen-Trust-Expedition-to-the-Indian-Ocean-in-1905.-No.-VIII.-—-Isopt/full.txt",
+            "chars": 38455,
+            "paragraphs": 910,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\oa_pdfs\\biostor-184507.txt",
+            "sha256": "d29c99378b88533e4c120e82869cf6f777ed105b22ccd4cbd1935ea3316c72ef",
+            "bytes": 38611
+          }
+        ]
+      },
+      "authors": [
+        "Holmgren N."
+      ],
+      "year": 1910,
+      "lang": "de",
+      "url": "https://archive.org/details/biostor-184507",
+      "used_in": [
+        "_data/morphology_species/glyptotermes/glyptotermes-scotti.json",
+        "_data/morphology_species/neotermes/neotermes-laticollis.json",
+        "_data/morphology_species/postelectrotermes/postelectrotermes-longus.json",
+        "_data/morphology_species/procryptotermes/procryptotermes-fryeri.json"
+      ],
+      "evidence": [
+        {
+          "quote": "1. Calotermes laticollis, n. sp. Imago : Gelb-rotbraun. ... Antennen 20—21-gliedrig. ... Pronotum bedeutend breiter als der Kopf ... Länge mit Flügeln 19mm. ohne Flügeln 12—13 mm. ... Breite des Kopfes 2,1 mm. Soldat. Kopf gelbbraun ... Antennen 16-gliedrig; 3. Glied ein wenig länger als 2., dunkler als die übrigen Glieder. ... Pronotum (bedeutend) breiter als der Kopf ... Körperlänge 12 — 13 mm. ... Breite des Kopfes 3 mm. Länge der Mandibeln 2 mm.",
+          "locator": "pp. 137–139 / full.txt (as Calotermes laticollis)",
+          "note": "支撑：宽颈新白蚁有翅成虫与兵蚁原始描述及量度"
+        },
+        {
+          "quote": "2. Calotermes (Procryptotermes) fryeri, n. sp. Imago : Hell graubraun. ... Antennen 16-gliedrig. ... Die Mediana vereint sich, bogenförmig, mit dem radius sector in dessen äusserer Hälfte. ... Körperlänge mit Flügeln 9 — 10 mm. ohne Flügel 5 — 6 mm. ... Soldat. Kopf gelbbraun, vorn dunkler; Oberkiefer pechschwarz. ... Antennen sehr kurz, 10-gliedrig. 3. Glied mehr als doppelt so lang wie 2., basal schmal, apical stark aufgetrieben ... Länge des Körpers 6 mm. Kopfes mit Mandibeln 3 mm. ohne Mandibeln 1,8 mm. Breite des Kopfes 1,24 mm.",
+          "locator": "pp. 139–140 / full.txt (as Calotermes (Procryptotermes) fryeri)",
+          "note": "支撑：弗赖尔前砂白蚁有翅成虫与兵蚁原始描述及量度"
+        },
+        {
+          "quote": "3. Calotermes (Glyptotermes) scotti, n. sp. Imago. Dunkelbraun ... Antennen 12-gliedrig ... Radius sector und mediana parallel ohne Seitenästen. ... Länge mit Flügeln 8—8,2 mm. ohne Flügel 5 mm. ... Breite 0,9 mm. Soldat. Kopf gelbbraun ... Kopf rectangulär, beinahe cylindrisch ... Stirn ziemlich stark geneigt. ... Antennen 11 (?)-gliedrig. ... Mandibeln kurz, kräftig. ... Länge des Körpers 7 mm. Kopfes mit Mandibeln 2,0 mm. Breite des Kopfes 1 mm.",
+          "locator": "pp. 140–142 / full.txt (as Calotermes (Glyptotermes) scotti)",
+          "note": "支撑：斯科特树白蚁有翅成虫与兵蚁原始描述及量度"
+        },
+        {
+          "quote": "4. Calotermes (Glyptotermes?) longus, n. sp. Soldat. Kopf gelbbraun ... Mandibeln schwarz ... Kopf lang, parallelseitig, mit den Mandibeln beinahe dreimal länger als breit, beinahe so hoch wie breit. ... Mandibeln relativ kurz, aber kräftig. ... Pronotum einwenig breiter als der Kopf ... Länge des Körpers 8 mm. Kopfes 3,7 mm. Breite des Kopfes 1,4 mm. Höhe des Kopfes 1,2 mm.",
+          "locator": "pp. 142–143 / full.txt (as Calotermes (Glyptotermes?) longus)",
+          "note": "支撑：长后琥珀白蚁兵蚁原始描述及量度"
+        }
+      ],
+      "id": "S0822"
+    },
+    {
+      "title": "Descriptions of some Indo-Malayan species of Capritermes (Termitidae)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "url:https://archive.org/details/records-indian-museum-24-535-546",
+      "file_path": "_unpublished/文库/Descriptions-of-some-Indo-Malayan-species-of-Capritermes-(Termitidae)",
+      "chars": 21796,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-12T20:48:48+08:00",
+      "notes": "全文存于 _unpublished/文库/Descriptions-of-some-Indo-Malayan-species-of-Capritermes-(Termitidae)（21796 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Descriptions-of-some-Indo-Malayan-species-of-Capritermes-(Termitidae)",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-12T16:14:33",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/Descriptions-of-some-Indo-Malayan-species-of-Capritermes-(Termitidae)/full.txt",
+            "chars": 21796,
+            "paragraphs": 602,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\oa_pdfs\\records-indian-museum-24-535-546.txt",
+            "sha256": "d07bc72a0de1212bd826bac4f920a3a4ac4a8e60e0cb7cbcc0bd0bc587ce870c",
+            "bytes": 21822
+          }
+        ]
+      },
+      "authors": [
+        "Silvestri F."
+      ],
+      "year": 1922,
+      "lang": "en",
+      "url": "https://archive.org/details/records-indian-museum-24-535-546",
+      "used_in": [
+        "_data/morphology_species/dicuspiditermes/dicuspiditermes-santschii.json",
+        "_data/morphology_species/pericapritermes/pericapritermes-modiglianii.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Capritermes santschii, sp. nov. Femina alata. Corpus castaneum ... antennis 14-articulatis ... Long. corp. cum alis mm 11, sine alis 6 ... alae anticae 9.5, ejusdem lat. 2.3, long. tibiae III, 1.05. Miles. Corpus cremeum capite ochroleuco, mandibulis nigris. Caput duplo longius quam latius lateribus parallelis ... antennis 14-articulatis ... Long. corp. mm. 5, long. capitis 2.08, ejusdem lat. 1.04, long. mandibulae laevae 1.50, antennarum 2, tibiae III, 0.90. Operarius. ... Long. corp. mm. 3.4, long. capitis 0.88, ejusdem lat. 0.96.",
+          "locator": "pp. 538–541 / full.txt (as Capritermes santschii)",
+          "note": "支撑：桑特斯基突扭白蚁有翅成虫、兵蚁与工蚁原始描述及量度"
+        },
+        {
+          "quote": "Capritermes modiglianii, sp. nov. Miles. Corpus ochroleucum capite ochraceo antice latericio conspurcato, mandibulis nigris. Caput ... lateribus subparallelis supra latissime convexum ... labro brevi subaeque longum atque latum ... margine antico subrecto, angulis anticis acutis parum productis ... antennis 14-articulatis ... Long. corp. mm. 6, long. capitis 2.10, ejusdem lat. 1.21, long. mandibulae laevae 1.62, antennarum 1.80, tibiae III, 1.18. Operarius. ... antennis 14-articulatis ... Long. corp. mm. 3.6, long. capitis 0.95, ejusdem lat. 1.04, long. antennarum 1.70, tibiae III, 1.30.",
+          "locator": "pp. 545–546 / full.txt (as Capritermes modiglianii)",
+          "note": "支撑：莫迪利亚尼近扭白蚁兵蚁与工蚁原始描述及量度"
+        }
+      ],
+      "id": "S0823"
+    },
+    {
+      "title": "Neue Termiten aus Westafrika (Vorläufige Mittheilung)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "url:https://archive.org/details/entomologisk-tidskrift-18-2-123-126",
+      "file_path": "_unpublished/文库/Neue-Termiten-aus-Westafrika-(Vorläufige-Mittheilung)",
+      "chars": 6505,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-12T20:48:48+08:00",
+      "notes": "全文存于 _unpublished/文库/Neue-Termiten-aus-Westafrika-(Vorläufige-Mittheilung)（6505 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Neue-Termiten-aus-Westafrika-(Vorläufige-Mittheilung)",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-12T16:14:33",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/Neue-Termiten-aus-Westafrika-(Vorläufige-Mittheilung)/full.txt",
+            "chars": 6505,
+            "paragraphs": 197,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\oa_pdfs\\entomologisk-tidskrift-18-2-123-126.txt",
+            "sha256": "217cf297f89c47076c9862fd68530eb7d5f67821874853b584e23b2c44881c58",
+            "bytes": 6577
+          }
+        ]
+      },
+      "authors": [
+        "Sjöstedt Y."
+      ],
+      "year": 1897,
+      "lang": "de",
+      "url": "https://archive.org/details/entomologisk-tidskrift-18-2-123-126",
+      "used_in": [
+        "_data/morphology_species/basidentitermes/basidentitermes-aurivillii.json",
+        "_data/morphology_species/odontotermes/odontotermes-aquaticus.json",
+        "_data/morphology_species/odontotermes/odontotermes-latialatus.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Termes aquaticus n. sp. Imago alata: supra flavescente-rufa, capite obscuriore; antennis, palpis, ore, pedibus totis corporeque subtus albis, paulo in flavidum vergentibus; alis rufescente-rufo adumbratis ... capite paulo excavato, puncto prominulo; prothorace cordato, medio T-albido ornato; antennis 19-articulatis; ocellis distantibus. Long. c. alis 22, corp. 11—12, expl. alar. 39,5—40, long. alae 17—18, lat. alae 4—5 mm.",
+          "locator": "p. 124 / full.txt (as Termes aquaticus)",
+          "note": "支撑：河边土白蚁有翅成虫原始描述及量度"
+        },
+        {
+          "quote": "Termes latialatus n. sp. ... Imago alata: nigro-brunnea, segmentis abdominis supra fusco-brunneis; abdomine subtus flavescente-brunneo; ore pedibusque totis sordide brunneis; alis opacis, cinereis, valde brunnescente-fusco adumbratis ... capite parvo, plano, carina mediana longitudinali parva; antennis 19-articulatis ... prothorace semicirculari, postice paulo incurvato; ocellis approximatis. Long. c. alis 25—27, corp. 12—14, expl. alar. (44-)46—48, long. alae 21,5—23,5, lat. alae 6—6,5 mm.",
+          "locator": "p. 124 / full.txt (as Termes latialatus)",
+          "note": "支撑：宽翅土白蚁有翅成虫原始描述及量度"
+        },
+        {
+          "quote": "Eutermes Aurivillii n. sp. Imago alata: supra fusco-brunnea, prothorace capite obscurioribus; alis fuliginosis ... mediana ad medium se findente; segmentis ventralibus totis brunneis ... medio linea longitudinali angusta alba ornatis; antennis brunneis, albo-annulatis, 15-articulatis ... tertio minimo ... capite parvo, plano, medio concavato foramineque longitudinali parvo ... prothorace semicirculari ... Long. c. alis 14, corp. 7, expl. alar. 25, long. alae 11,3, lat. alae 3 mm.",
+          "locator": "p. 125 / full.txt (as Eutermes Aurivillii)",
+          "note": "支撑：奥里维尔基齿白蚁有翅成虫原始描述及量度"
+        }
+      ],
+      "id": "S0824"
+    },
+    {
+      "title": "Two new termite species (Blattodea: Termitidae: Apicotermitinae and Mirocapritermitinae) from the Western Ghats, India — Treatment: Labiocapritermes ghatensis",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.11646/zootaxa.5787.1.6",
+      "file_path": "_unpublished/文库/Two-new-termite-species-(Blattodea-Termitidae-Apicotermitinae-and-Mirocapritermi",
+      "chars": 7305,
+      "retrieved_via": "文库（xml-text）",
+      "accessed": "2026-12-12T20:51:34+08:00",
+      "notes": "全文存于 _unpublished/文库/Two-new-termite-species-(Blattodea-Termitidae-Apicotermitinae-and-Mirocapritermi（7305 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Two-new-termite-species-(Blattodea-Termitidae-Apicotermitinae-and-Mirocapritermi",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-12T20:50:41",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/Two-new-termite-species-(Blattodea-Termitidae-Apicotermitinae-and-Mirocapritermi/full.txt",
+            "chars": 7305,
+            "paragraphs": 302,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\oa_pdfs\\plazi_labiocapritermes-ghatensis.xml",
+            "sha256": "71ea8eba36584c9b9e1f16fe97dc6f4f7c3624fceb00ae098620d44e91c97134",
+            "bytes": 7313
+          }
+        ]
+      },
+      "authors": [
+        "Aiswarya P. M.",
+        "Amina P.",
+        "Sudhikumar A. V."
+      ],
+      "year": 2026,
+      "lang": "en",
+      "doi": "10.11646/zootaxa.5787.1.6",
+      "url": "https://treatment.plazi.org/id/8E7987FA461CFFE408CCFF6CA062FD4D",
+      "used_in": [
+        "_data/morphology_species/labiocapritermes/labiocapritermes-ghatensis.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Labiocapritermes ghatensis Aiswarya and Sudhikumar sp. nov. ... Soldier - Head capsule subrectangular with subparallel sides ... median suture 3/4 of head length without mandibles. ... Antennae with fourteen articles; article two longer than three; article four shortest. ... Labrum strongly asymmetrical; swollen with anteriorly incurved margin ... Pronotum saddle shaped, lacking notches at both anterior and posterior margins ... Table 2: Head length to the base of mandibles 1.36-1.40, Maximum head width 0.91-0.94, Labrum length 0.28-0.35, Labrum width 0.20-0.25, Length of mandible Left 0.81-0.96, Pronotum width 0.52-0.57.",
+          "locator": "pp. 127–142 / Table 2 / full.txt (Plazi 8E7987FA461CFFE408CCFF6CA062FD4D)",
+          "note": "支撑：高止唇扭白蚁兵蚁与工蚁原始描述及表 2 量度"
+        }
+      ],
+      "id": "S0825"
+    },
+    {
+      "title": "Mapinguaritermes marizalensis, a new species of Syntermitinae (Blattodea, Termitidae) from Brazilian Amazon",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.11646/zootaxa.5814.4.3",
+      "file_path": "_unpublished/文库/Mapinguaritermes-marizalensis,-a-new-species-of-Syntermitinae-(Blattodea,-Termit",
+      "chars": 9093,
+      "retrieved_via": "文库（xml-text）",
+      "accessed": "2026-12-12T20:51:35+08:00",
+      "notes": "全文存于 _unpublished/文库/Mapinguaritermes-marizalensis,-a-new-species-of-Syntermitinae-(Blattodea,-Termit（9093 字符），抽取：xml-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Mapinguaritermes-marizalensis,-a-new-species-of-Syntermitinae-(Blattodea,-Termit",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-12T20:50:41",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/Mapinguaritermes-marizalensis,-a-new-species-of-Syntermitinae-(Blattodea,-Termit/full.txt",
+            "chars": 9093,
+            "paragraphs": 258,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\oa_pdfs\\plazi_mapinguaritermes-marizalensis.xml",
+            "sha256": "db761524963f8a9cb4a400a651f3d6f76fbec8f488fa7f0533d7bc50a61fde11",
+            "bytes": 9173
+          }
+        ]
+      },
+      "authors": [
+        "Lucena E. F.",
+        "Cysneiros G.",
+        "Figueiredo R. E. C. R.",
+        "Rocha M. M.",
+        "Haugaasen T.",
+        "Peres C. A.",
+        "Vasconcellos A."
+      ],
+      "year": 2026,
+      "lang": "en",
+      "doi": "10.11646/zootaxa.5814.4.3",
+      "url": "https://treatment.plazi.org/id/A31B7A0D437BD83649FEFC8DF2395DFE",
+      "used_in": [
+        "_data/morphology_species/mapinguaritermes/mapinguaritermes-marizalensis.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Mapinguaritermes marizalensis Lucena, Cysneiros & Vasconcellos, sp. nov. ... Soldier ... Monomorphic. ... Frontal tube conical, in lateral view, less than half of total head capsule length. ... Antennae with 14 articles, 2<3>4=5. ... Mandibles symmetrical; apical teeth robust and strongly arched ... Measurements (in millimeters) were taken from 10 soldiers: LHR: 3.54–4.06 (mean: 3.82); LFT: 1.39–1.79 (mean: 1.65); LHLBM: 2.62–2.79 (mean 2.69); WHmax: 2.36–2.62 (mean 2.52); WP: 1.23–1.38 (mean 1.29). Worker ... Antennae with 14 articles. ... Measurements (40 workers): LHLBM: 1.00–1.12; WHmax: 1.21–1.36; LhT: 1.26–1.45.",
+          "locator": "pp. 498–512 / full.txt (Plazi A31B7A0D437BD83649FEFC8DF2395DFE)",
+          "note": "支撑：马里扎尔红懒白蚁兵蚁与工蚁原始描述及量度"
+        }
+      ],
+      "id": "S0826"
+    },
+    {
+      "title": "Coptotermes raffrayi Wasman (fam. Termitidae)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "url:https://archive.org/details/biostor-54884",
+      "file_path": "_unpublished/文库/Coptotermes-raffrayi-Wasman-(fam.-Termitidae)",
+      "chars": 11207,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-12T20:51:35+08:00",
+      "notes": "全文存于 _unpublished/文库/Coptotermes-raffrayi-Wasman-(fam.-Termitidae)（11207 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Coptotermes-raffrayi-Wasman-(fam.-Termitidae)",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-12T20:50:42",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/Coptotermes-raffrayi-Wasman-(fam.-Termitidae)/full.txt",
+            "chars": 11207,
+            "paragraphs": 295,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\oa_pdfs\\ia_hill_1921_raffrayi.txt",
+            "sha256": "6b327ede2bb2c66e48d01d576e2e72a65c74a68922c28913df7af7b9609f7dd8",
+            "bytes": 11302
+          }
+        ]
+      },
+      "authors": [
+        "Hill G. F."
+      ],
+      "year": 1921,
+      "lang": "en",
+      "url": "https://archive.org/details/biostor-54884",
+      "used_in": [
+        "_data/morphology_species/coptotermes/coptotermes-acinaciformis-raffrayi.json"
+      ],
+      "evidence": [
+        {
+          "quote": "COPTOTERMES RAFFRAYI Wasman. Imago. ... Head, thorax and tergites 2—7 of abdomen dark chestnut ... Antennae ... 19- or 20-jointed ... Eyes large, circular (0.352 diam.) ... tibial spurs 3:2:2. ... Length with wings: male 11.75—12.75; female 12.50—13.50. ... Head: at and including eyes, wide 1.316—1.410 ... Prothorax: long 0.846—0.893; wide 1.363—1.457. Soldier ... Frontal opening large ... Antennae ... 15- or 16-jointed. 3rd joint smallest ... Total length 5.5. ... Head: from posterior margin of clypeus to base, long 1.60; wide 1.316—1.360 ... Mandibles: left, long 1.128—1.175.",
+          "locator": "pp. 263–267 / full.txt (as Coptotermes raffrayi)",
+          "note": "支撑：澳大利亚乳白蚁拉夫雷亚种有翅成虫与兵蚁形态描述及量度"
+        }
+      ],
+      "id": "S0827"
+    },
+    {
+      "title": "Madagassische Termiten gesammelt von Valter Kaudern",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "url:https://archive.org/details/biostor-184509",
+      "file_path": "_unpublished/文库/Madagassische-Termiten-gesammelt-von-Valter-Kaudern",
+      "chars": 45287,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-12T21:02:53+08:00",
+      "notes": "全文存于 _unpublished/文库/Madagassische-Termiten-gesammelt-von-Valter-Kaudern（45287 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Madagassische-Termiten-gesammelt-von-Valter-Kaudern",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-12T21:01:32",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/Madagassische-Termiten-gesammelt-von-Valter-Kaudern/full.txt",
+            "chars": 45287,
+            "paragraphs": 1152,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\oa_pdfs2\\biostor-184509.txt",
+            "sha256": "a24e744aedf391fa8d32c3eb6abe1800bdda42f1851091173b534900bc213471",
+            "bytes": 46024
+          }
+        ]
+      },
+      "authors": [
+        "Holmgren N."
+      ],
+      "year": 1909,
+      "lang": "de",
+      "url": "https://archive.org/details/biostor-184509",
+      "used_in": [
+        "_data/morphology_species/microtermes/microtermes-kauderni.json",
+        "_data/morphology_species/termes/termes-baculiformis.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Microtermes? kauderni n. sp. Soldat. Kopf hell rotgelb, vorn kaum dunkler. Kiefer basal gelb, apikal pechbraun. ... Länge des Kopfes 2,16 mm., Breite des Kopfes 1 mm. Kopf rektangulär mit abgerundeten Ecken ... Antennen 14-gliedrig. ... Mandibeln grösstenteils beinahe gerade, an der Spitze nach innen bogenförmig gekrümmt. ... Prothorax vorn in der Mitte deutlich ausgeschnitten.",
+          "locator": "pp. 5–7 / full.txt",
+          "note": "支撑：考登小白蚁兵蚁与工蚁原始描述及量度"
+        },
+        {
+          "quote": "Mirotermes baculiformis n. sp. Imago. ... Kopf ziemlich klein, schwarzbraun ... Antennen 15-gliedrig ... Pronotum ... Die ganze Zeichnung hat das Aussehen eines T. ... Länge des Körpers 5 mm., mit Flügeln 11 mm. Länge des Kopfes 1,3 mm., Breite mit Augen 1,14. Soldat. ... Kopf ... strohgelb mit einwenig gebräunter Kopfspitze. Länge des Kopfes bis Oberlippenspitze 1,65 mm., Breite 0,9 mm. Arbeiter. ... Länge des Kopfes 0,9 mm., Breite 0,77 mm.",
+          "locator": "pp. 12–15 / full.txt (as Mirotermes baculiformis)",
+          "note": "支撑：似巴舍尔白蚁有翅成虫、兵蚁与工蚁原始描述及量度"
+        }
+      ],
+      "id": "S0828"
+    },
+    {
+      "title": "XVI.—Two new termites from Uganda",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "url:https://archive.org/details/biostor-291256",
+      "file_path": "_unpublished/文库/XVI.—Two-new-termites-from-Uganda",
+      "chars": 4491,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-12T21:02:53+08:00",
+      "notes": "全文存于 _unpublished/文库/XVI.—Two-new-termites-from-Uganda（4491 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "XVI.—Two-new-termites-from-Uganda",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-12T21:01:33",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/XVI.—Two-new-termites-from-Uganda/full.txt",
+            "chars": 4491,
+            "paragraphs": 110,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\oa_pdfs2\\biostor-291256.txt",
+            "sha256": "42ac18ab427dd82182b6c01112f3aa2694008766a0eabaa907736009cb06bc7c",
+            "bytes": 4512
+          }
+        ]
+      },
+      "authors": [
+        "Fuller C."
+      ],
+      "year": 1923,
+      "lang": "en",
+      "url": "https://archive.org/details/biostor-291256",
+      "used_in": [
+        "_data/morphology_species/odontotermes/odontotermes-kibarensis.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Termes (Odontotermes) kibarensis, sp. n. Soldier. Head reddish yellow, with small but distinct black eye-spots; body creamy yellow. Head flatly lenticular; from above elongate-oval, narrowing plainly to cephalic margin ... Y-shaped median carina ... antennae 17-jointed ... Mandibles black with reddish bases, short and robust, about half the head length ... Measurements: Head with mandibles, 4.2 to 4.4 mm.; without, 2.9 to 3.1 mm.; head width, 2.4 to 2.45 mm.; mandibles, 1.4 to 1.5 mm.",
+          "locator": "p. 192 / full.txt (as Termes (Odontotermes) kibarensis)",
+          "note": "支撑：基巴拉土白蚁兵蚁原始描述及量度"
+        }
+      ],
+      "id": "S0829"
+    },
+    {
+      "title": "Isoptera: Family Termitidae (Insects of Samoa, Part VII, Fasc. 1)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "url:https://archive.org/details/biostor-131720",
+      "file_path": "_unpublished/文库/Isoptera-Family-Termitidae-(Insects-of-Samoa,-Part-VII,-Fasc.-1)",
+      "chars": 37494,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-12T21:02:53+08:00",
+      "notes": "全文存于 _unpublished/文库/Isoptera-Family-Termitidae-(Insects-of-Samoa,-Part-VII,-Fasc.-1)（37494 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Isoptera-Family-Termitidae-(Insects-of-Samoa,-Part-VII,-Fasc.-1)",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-12T21:01:33",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/Isoptera-Family-Termitidae-(Insects-of-Samoa,-Part-VII,-Fasc.-1)/full.txt",
+            "chars": 37494,
+            "paragraphs": 1168,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\oa_pdfs2\\biostor-131720.txt",
+            "sha256": "667eb1213a401a67bf88e0556da4b7c8675860f33a4615ad6df0ad2d4d804c0b",
+            "bytes": 37746
+          }
+        ]
+      },
+      "authors": [
+        "Hill G. F."
+      ],
+      "year": 1927,
+      "lang": "en",
+      "url": "https://archive.org/details/biostor-131720",
+      "used_in": [
+        "_data/morphology_species/incisitermes/incisitermes-repandus.json"
+      ],
+      "evidence": [
+        {
+          "quote": "2. Calotermes (Calotermes) repandus Hill. Imago ... Eyes sub-triangular, large (0.46x0.46) ... Antennae 17- to 18-jointed ... Length with wings 15.00, without wings 8.00-8.50, Head wide 1.62, Pronotum wide 1.82, Fore wings 11.5 x 3.13. Soldier ... viewed from the side the head is shallow and the mandibles distinctly bent upwards. ... Antennae 13- to 15-jointed ... 3rd nearly twice as long as 2nd, dark in colour, clavate ... tibial spurs 3:3:3. Total length 10.00-13.50, Head with mandibles 3.85-5.15, without 2.50-3.60, wide 1.70-2.33, Pronotum wide 1.75-2.45.",
+          "locator": "pp. 6–9 / full.txt (as Calotermes (Calotermes) repandus)",
+          "note": "支撑：转变楹白蚁有翅成虫与兵蚁完整描述及量度"
+        }
+      ],
+      "id": "S0830"
     }
   ]
 }
