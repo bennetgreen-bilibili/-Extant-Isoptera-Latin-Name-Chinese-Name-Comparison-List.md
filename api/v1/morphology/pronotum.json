@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1872,
+ "count": 1907,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -390,6 +390,17 @@
    "s": "allognathotermes-aburiensis",
    "t": "前胸背板前缘中凹宽而不尖，两峰相距较远，凹入角约 135°。",
    "z": "阿布里异颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "allognathotermes",
+   "l": "Allognathotermes hypogeus",
+   "s": "allognathotermes-hypogeus",
+   "t": "前胸背板前叶前缘中央深凹；",
+   "z": "地下异颚白蚁"
   },
   {
    "b": "genus",
@@ -1907,15 +1918,14 @@
    "z": "拉曼尖白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "worker"
+    "soldier"
    ],
    "g": "apicotermes",
    "l": "Apicotermes occultus",
    "s": "apicotermes-occultus",
-   "t": "前胸背板淡黄硬化，较头窄，浅鞍形，前叶大，前、后缘微凹。前胸背板前叶很大，鞍形；",
+   "t": "前胸背板前叶前缘中央几无或不显凹刻；",
    "z": "隐蔽尖白蚁"
   },
   {
@@ -3616,6 +3626,17 @@
     "soldier"
    ],
    "g": "coptotermes",
+   "l": "Coptotermes intermedius",
+   "s": "coptotermes-intermedius",
+   "t": "前胸背板前缘中央呈较深的角状凹入，表面具较多较长刚毛；",
+   "z": "中间乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
    "l": "Coptotermes kalshoveni",
    "s": "coptotermes-kalshoveni",
    "t": "头与前胸背板毛稀疏；前胸背板长 0.35—0.40（0.37）；前胸背板宽 0.60—0.73（0.65）；",
@@ -3643,6 +3664,17 @@
    "s": "coptotermes-lacteus",
    "t": "前胸背板长 0.40—0.45、宽 0.80—0.85；前胸背板长 0.74、宽 1.08—1.14；",
    "z": "乳色乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes longignathus",
+   "s": "coptotermes-longignathus",
+   "t": "前胸背板较宽，前缘中央凹口明显，后缘几平直；",
+   "z": "长颚乳白蚁"
   },
   {
    "b": "species",
@@ -4246,6 +4278,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes dolei",
+   "s": "cryptotermes-dolei",
+   "t": "前胸背板与头同色，具或不具淡 T 形斑；前胸背板具中缝，窄于头连复眼最宽处，前缘宽而浅凹，侧缘凸，后缘凹入；",
+   "z": "多尔堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -4342,6 +4385,28 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes kirbyi",
+   "s": "cryptotermes-kirbyi",
+   "t": "前胸背板通常窄于头连复眼最宽处，前缘宽而浅凹，侧缘凸，后缘微凹。",
+   "z": "柯比堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes kororensis",
+   "s": "cryptotermes-kororensis",
+   "t": "前胸背板与腹背板浅于头色；前胸背板具中缝，前缘深 V 形凹入，侧缘圆，后缘中等凹入，周缘具少数长毛；",
+   "z": "科罗尔堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "cryptotermes",
@@ -4377,6 +4442,28 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes merwei",
+   "s": "cryptotermes-merwei",
+   "t": "上唇与前胸背板黄色；前胸背板具中缝，宽等于、宽于或窄于头连复眼宽，前缘宽而浅凹，侧缘凸，后侧角宽圆，后缘微内弯。",
+   "z": "默维堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes naudei",
+   "s": "cryptotermes-naudei",
+   "t": "前胸背板前缘微凹，两侧微凸至近平行，后缘微凹；",
+   "z": "诺代堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -4385,6 +4472,17 @@
    "s": "cryptotermes-nitens",
    "t": "前胸背板前缘铁锈色，其余胸部（含足）与腹部黄至橙黄。前胸背板相对长而窄。触角与前胸背板淡黄褐。前胸背板近方形，宽与头宽（连眼）近等；",
    "z": "光亮堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes pallidus",
+   "s": "cryptotermes-pallidus",
+   "t": "前胸背板宽于头、向后变宽，前缘微凹，前后侧角圆，后缘中央微缺刻，周缘疏生长短毛。",
+   "z": "苍白堆砂白蚁"
   },
   {
    "b": "species",
@@ -4520,10 +4618,32 @@
     "alate"
    ],
    "g": "cryptotermes",
+   "l": "Cryptotermes silvestrii",
+   "s": "cryptotermes-silvestrii",
+   "t": "腹背板与前胸背板同色或略深，腹板浅于背板；前胸、中胸与后胸背板均具中缝；前胸背板前缘弱至中等凹入，侧缘微凸，后缘微凹。",
+   "z": "西尔韦斯特里堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
    "l": "Cryptotermes spathifrons",
    "s": "cryptotermes-spathifrons",
    "t": "前胸背板与腹背板淡黄。前胸背板较窄或明显窄于头宽（连眼）；古巴有翅成虫前胸背板宽大于长，小开曼岛者近方形。",
    "z": "剑额堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes sukauensis",
+   "s": "cryptotermes-sukauensis",
+   "t": "前胸背板窄于头，前缘具细锯齿并呈宽 V 形，前侧角狭圆。",
+   "z": "苏高堆砂白蚁"
   },
   {
    "b": "species",
@@ -4784,6 +4904,18 @@
    "s": "cylindrotermes-parvignathus",
    "t": "前胸背板短毛少，刚毛主要沿边缘；前胸背板被连续短毛层与若干散生刚毛；",
    "z": "小颚圆筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "cyranotermes",
+   "l": "Cyranotermes caete",
+   "s": "cyranotermes-caete",
+   "t": "前胸背板前叶圆、前缘中央几无凹刻；前胸背板略具凹刻。",
+   "z": "卡埃特巨鼻白蚁"
   },
   {
    "b": "species",
@@ -5581,7 +5713,7 @@
    "z": "弗莱彻漠白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
     "worker"
@@ -5589,7 +5721,7 @@
    "g": "eremotermes",
    "l": "Eremotermes indicatus",
    "s": "eremotermes-indicatus",
-   "t": "前胸背板鞍形。前胸背板鞍形，腹部相当粗。",
+   "t": "前胸背板前叶发达且上翘，前缘无凹刻。前胸背板前叶中央微具浅缺刻。",
    "z": "指示漠白蚁"
   },
   {
@@ -6279,6 +6411,17 @@
     "soldier"
    ],
    "g": "furculitermes",
+   "l": "Furculitermes brevimalatus",
+   "s": "furculitermes-brevimalatus",
+   "t": "前胸背板前缘具小缺刻。",
+   "z": "短颚叉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "furculitermes",
    "l": "Furculitermes parviceps",
    "s": "furculitermes-parviceps",
    "t": "前胸背板前缘具明显缺刻。前胸背板长 0.37（0.35—0.39）、宽 0.80（0.77—0.84）；",
@@ -6546,6 +6689,17 @@
    "s": "glyptotermes-brevicornis",
    "t": "前胸背板约与头等宽，边缘具窄印痕，前缘深而宽地凹。前胸背板长 0.66／0.40—0.66／0.56—0.84；前胸背板宽 1.17／0.93—1.32／1.21—1.68。前胸背板约与头等宽，前缘凹，两侧圆，两侧与后缘具明显印痕。前胸背板长 0.58／0.58—0.66／0.69—0.80；前胸背板宽 0.91—0.95／1.06—1.24／1.17—1.43。",
    "z": "短角树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes canellae",
+   "s": "glyptotermes-canellae",
+   "t": "前胸背板宽超长 2 倍，前、后缘均匀弯曲近平行；",
+   "z": "卡内尔树白蚁"
   },
   {
    "b": "species",
@@ -8284,6 +8438,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes moluccanus",
+   "s": "hospitalitermes-moluccanus",
+   "t": "前胸背板宽略大于长的 1.5 倍，前缘凸出，侧角圆。",
+   "z": "摩鹿加须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "hospitalitermes",
@@ -9089,6 +9254,17 @@
    "s": "kalotermes-rufinotum",
    "t": "前胸背板通常比头略窄，前缘微凹，两侧近于平行，后侧角圆，后缘微波状。前胸背板长（0.44）／0.55—0.77／0.69；前胸背板宽（0.84）／0.95—1.24／1.15。前胸背板大，宽于头，宽大于长，前缘微凹，两侧圆，后侧角斜，后缘明显波状，疏被短细毛。前胸背板长 0.66—0.77；前胸背板宽 1.21—1.24；",
    "z": "红背木白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "kaudernitermes",
+   "l": "Kaudernitermes kaudernianus",
+   "s": "kaudernitermes-kaudernianus",
+   "t": "前胸背板前叶扁弧形、中央无缺刻、色远深于后叶；",
+   "z": "考登考登白蚁"
   },
   {
    "b": "species",
@@ -9969,6 +10145,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "macuxitermes",
+   "l": "Macuxitermes colombicus",
+   "s": "macuxitermes-colombicus",
+   "t": "前胸背板狭于头，前叶陡立，前、中、后胸背板侧缘具多数短而深色的齿状刺；前胸背板前叶以 >80° 角陡立，前、中、后胸背板侧缘具多数深色锯齿状刺；",
+   "z": "哥伦比亚马库希白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "malagasitermes",
@@ -10023,6 +10211,28 @@
    "s": "marginitermes-hubbardi",
    "t": "前胸背板与头等宽，前缘深凹，前侧角不规则锯齿状，两侧均匀圆、无中央缺刻；前胸背板略窄于头；",
    "z": "哈伯德边白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "megagnathotermes",
+   "l": "Megagnathotermes notandus",
+   "s": "megagnathotermes-notandus",
+   "t": "前胸背板前叶前缘中央略凹；",
+   "z": "标记大颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes acerbus",
+   "s": "microcerotermes-acerbus",
+   "t": "前胸背板前缘略凹。",
+   "z": "粗鲁锯白蚁"
   },
   {
    "b": "species",
@@ -10212,6 +10422,18 @@
    "s": "microcerotermes-distinctus",
    "t": "前胸背板长 0.31—0.36；前胸背板宽 0.58—0.66。前胸背板长 0.40—0.45；前胸背板宽 0.73；",
    "z": "易识锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes dolichognathus",
+   "s": "microcerotermes-dolichognathus",
+   "t": "前胸背板前叶中央略凹；前胸背板前叶中央微凹。",
+   "z": "狭颚锯白蚁"
   },
   {
    "b": "species",
@@ -10458,6 +10680,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes masaiaticus",
+   "s": "microcerotermes-masaiaticus",
+   "t": "前胸背板窄于头连复眼宽（10:13），前缘直，两侧微弯收束至几无凹刻的后缘。",
+   "z": "马赛亚特锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -10489,6 +10722,17 @@
    "s": "microcerotermes-nanus",
    "t": "前胸背板刚毛极多，窄于头，前缘波状并微向上翘，前侧角圆，两侧斜向后缘，后缘宽而微波状；",
    "z": "侏儒锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes nemoralis",
+   "s": "microcerotermes-nemoralis",
+   "t": "前胸背板窄于头连复眼宽（10:13），前缘微凹，侧缘圆、向宽凹的后缘收束。",
+   "z": "树林锯白蚁"
   },
   {
    "b": "species",
@@ -11351,6 +11595,17 @@
     "soldier"
    ],
    "g": "mirocapritermes",
+   "l": "Mirocapritermes concaveus",
+   "s": "mirocapritermes-concaveus",
+   "t": "前胸背板小、马鞍形，前缘中央有缺刻，后缘均匀圆凸无凹刻。",
+   "z": "凹瘤白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "mirocapritermes",
    "l": "Mirocapritermes connectens",
    "s": "mirocapritermes-connectens",
    "t": "前胸背板宽 0.41。",
@@ -11903,6 +12158,17 @@
    "s": "nasutitermes-dixoni",
    "t": "前胸背板宽 0.48—0.58。前胸背板宽 0.62—0.66。前胸背板长 0.51—0.59；前胸背板宽 0.90—1.00；",
    "z": "迪克森象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes dolichorhinos",
+   "s": "nasutitermes-dolichorhinos",
+   "t": "前胸背板马鞍状，宽约为长的 2 倍多，前后缘中央无凹刻；",
+   "z": "长鼻象白蚁"
   },
   {
    "b": "species",
@@ -13452,15 +13718,14 @@
    "z": "中部新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "alate"
+    "soldier"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes guyana",
    "s": "neocapritermes-guyana",
-   "t": "前胸背板鞍形、前叶上翘。前胸背板毛被较密。",
+   "t": "前胸背板窄于头，宽为头宽的 0.52 倍。",
    "z": "圭亚那新扭白蚁"
   },
   {
@@ -13510,15 +13775,14 @@
    "z": "微型新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "alate"
+    "soldier"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes pumilis",
    "s": "neocapritermes-pumilis",
-   "t": "前胸背板鞍形、前叶上翘。前胸背板毛被较密。",
+   "t": "前胸背板前缘深凹刻，后缘圆；",
    "z": "侏儒新扭白蚁"
   },
   {
@@ -13531,18 +13795,6 @@
    "s": "neocapritermes-talpa",
    "t": "前胸背板宽等于头宽的 0.6，前叶与后叶成 45 度角；后胸背板略宽于前胸背板，远端有横向中凹，两侧与近半呈拱形，后缘宽、浅而均匀地凹入。",
    "z": "鼹鼠新扭白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "neocapritermes",
-   "l": "Neocapritermes talpoides",
-   "s": "neocapritermes-talpoides",
-   "t": "前胸背板鞍形、前叶上翘。前胸背板毛被较密。",
-   "z": "似鼹鼠新扭白蚁"
   },
   {
    "b": "species",
@@ -13568,15 +13820,14 @@
    "z": "独角新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "alate"
+    "soldier"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes utiariti",
    "s": "neocapritermes-utiariti",
-   "t": "前胸背板鞍形、前叶上翘。前胸背板毛被较密。",
+   "t": "前胸背板前叶具较多两类刚毛，前侧角毛丛更显著；",
    "z": "乌蒂亚里蒂新扭白蚁"
   },
   {
@@ -13936,6 +14187,18 @@
    "b": "species",
    "c": [
     "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes gestri",
+   "s": "neotermes-gestri",
+   "t": "前胸背板横长方形、四角宽圆、前缘微凹、后缘近直；前胸背板横长方形、后角宽圆；",
+   "z": "盖斯特新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
     "nymph"
    ],
    "g": "neotermes",
@@ -14166,6 +14429,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes nigeriensis",
+   "s": "neotermes-nigeriensis",
+   "t": "前胸背板领状、红黄色（远浅于头），前缘宽浅凹入且窄翻起，后缘宽截平，前角近直角而圆、后角钝圆；",
+   "z": "尼日利亚新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "neotermes",
@@ -14381,6 +14655,17 @@
    "s": "nitiditermes-orthognathus",
    "t": "前胸背板前缘凹入。前胸背板长 0.44 mm；前胸背板宽 0.89 mm；",
    "z": "直颚净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes sierraleonicus",
+   "s": "nitiditermes-sierraleonicus",
+   "t": "前胸背板马鞍形，宽略超头宽之半，前叶远窄短于后叶且中央浅凹刻；",
+   "z": "塞拉利昂净白蚁"
   },
   {
    "b": "species",
@@ -14652,6 +14937,17 @@
    "s": "odontotermes-culturarum",
    "t": "前胸背板前缘与后缘均凹入，后缘的凹入较前缘更深。前胸背板较头稍浅，两侧略圆并强烈向后收狭；",
    "z": "栽培土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes diana",
+   "s": "odontotermes-diana",
+   "t": "头及前胸背板密被毛；前胸背板半卵圆形，宽为长的 2 倍、略狭于连眼头宽，前叶上翘且前缘全缘无缺刻，后缘稍平且微凹；",
+   "z": "黛安娜土白蚁"
   },
   {
    "b": "species",
@@ -15722,6 +16018,17 @@
    "z": "陷额直白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "orthotermes",
+   "l": "Orthotermes mansuetus",
+   "s": "orthotermes-mansuetus",
+   "t": "前胸背板小，宽不及头宽之半，前叶小。",
+   "z": "顺从直白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "alate"
@@ -15986,6 +16293,17 @@
    "s": "pericapritermes-ceylonicus",
    "t": "前胸背板弱鞍形；前胸背板鞍形，前缘无缺刻；前胸背板较头部略浅；腹节颜色同前胸背板，前部腹板中部较浅。",
    "z": "锡兰近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes dumicola",
+   "s": "pericapritermes-dumicola",
+   "t": "前胸背板马鞍形，前后叶成锐角上折、侧叶下弯，前缘中央具明显小缺刻，后缘轻度凹入。",
+   "z": "栖丛近扭白蚁"
   },
   {
    "b": "species",
@@ -16255,14 +16573,15 @@
    "z": "扁头洞白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "porotermes",
    "l": "Porotermes quadricollis",
    "s": "porotermes-quadricollis",
-   "t": "前胸背板宽约为头宽的 1.5 倍。",
+   "t": "前胸背板短宽，前缘略凹，前角尖，两侧斜截，后角宽圆。前胸背板近长方形，宽近为长的 2 倍，后角圆；",
    "z": "方颈洞白蚁"
   },
   {
@@ -16301,15 +16620,14 @@
    "z": "二齿后琥珀白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "postelectrotermes",
    "l": "Postelectrotermes castaneiceps",
    "s": "postelectrotermes-castaneiceps",
-   "t": "前胸背板窄于、等于或宽于头，前缘宽而浅凹或角状；前胸背板宽于头；",
+   "t": "前胸背板宽于头（约宽 1/5），横长方形卵圆，前缘明显心形凹入，后缘宽弓且中央微凹；",
    "z": "栗头后琥珀白蚁"
   },
   {
@@ -17280,17 +17598,6 @@
    "z": "球头始钩白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "psammotermes",
-   "l": "Psammotermes allocerus",
-   "s": "psammotermes-allocerus",
-   "t": "前胸背板前缘无叶状突；",
-   "z": "奇白沙白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -17408,15 +17715,14 @@
    "z": "指名亚种"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "pseudacanthotermes",
    "l": "Pseudacanthotermes piceus",
    "s": "pseudacanthotermes-piceus",
-   "t": "前胸背板前缘具两枚大棘、两侧尖锐向后收拢。前胸背板前缘中部凹、两侧平直向后收拢、后缘宽凹；",
+   "t": "前胸背板方形、宽大于长、向后收窄，前缘中央深凹刻，后缘宽截而微凹；",
    "z": "柏油伪刺白蚁"
   },
   {
@@ -17916,6 +18222,17 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes emei",
+   "s": "reticulitermes-emei",
+   "t": "前胸背板宽约为长的 1.56–1.66 倍，前缘呈两宽弧状、中央凹入略深，后缘近平直，中区毛不足 20 根。",
+   "z": "峨嵋散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes fengduensis",
    "s": "reticulitermes-fengduensis",
    "t": "前胸背板元宝状，宽约为长的一点六倍，前缘由两宽弧相交，后缘近平直，中区长毛约六根。",
@@ -17943,6 +18260,18 @@
    "s": "reticulitermes-fukienensis",
    "t": "前胸背板宽约及长的一点四六至一点五九倍，前缘近于平直，后缘中央浅凹，中区毛约四十根。前胸背板宽为长的一点四四至一点四八倍，前缘近平直，后缘中央浅凹。",
    "z": "花胸散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes fulvimarginalis",
+   "s": "reticulitermes-fulvimarginalis",
+   "t": "前胸背板梯形，宽为长的 1.51–1.63 倍，前缘中央凹入明显，中区长毛约 12 根。前胸背板宽约为长的 1.48 倍，前缘与后缘中央均呈 V 形凹入；",
+   "z": "褐缘散白蚁"
   },
   {
    "b": "species",
@@ -18179,6 +18508,18 @@
     "alate"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes leptogulus",
+   "s": "reticulitermes-leptogulus",
+   "t": "前胸背板宽约为长的 1.45–1.54 倍，前后缘凹入较深（中凹率 10%–22%），中区毛约 20 根。前胸背板宽约为长的 1.45–1.61 倍，中线可见，前后缘凹入较深（中凹率 11%–16%），中区毛 40 根以上；",
+   "z": "细颏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes leptomandibularis",
    "s": "reticulitermes-leptomandibularis",
    "t": "前胸背板梯形，宽约为长的一点五六至一点六一倍，前后缘近平直，中央均具浅凹刻，中区毛约六根。前胸背板梯形，宽为长的一点四七至一点五八倍，前缘平直，中央浅缺切，后缘中央作叉形切刻。",
@@ -18206,6 +18547,17 @@
    "s": "reticulitermes-lii",
    "t": "前胸背板宽约为长的一点四五至一点五八倍，前缘有宽V形的浅凹，后缘中央稍稍凹入，中区毛约三十根。前胸背板前缘略上翘，由两段宽弧组成，中央为浅U形凹切，后缘中央有浅的切入，其宽约为长的一点四六至一点五二倍。",
    "z": "李氏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes lingulatus",
+   "s": "reticulitermes-lingulatus",
+   "t": "前胸背板宽约为长的 1.6 倍，前后缘中央浅凹入，两侧缘缓向后斜。",
+   "z": "舌唇散白蚁"
   },
   {
    "b": "species",
@@ -18514,10 +18866,32 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes qingjiangensis",
+   "s": "reticulitermes-qingjiangensis",
+   "t": "前胸背板近肾形，宽约为长的 1.63 倍，前缘近平直、中央凹刻较深，两侧缘宽弧形斜向后缘，后缘凹入甚浅，中区毛细、长毛约 4 根。",
+   "z": "清江散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes rectis",
    "s": "reticulitermes-rectis",
    "t": "前胸背板梯形，宽为长的一点五至一点六倍，前后缘皆近于平直，前缘中央浅切入，后缘几乎不见凹入，中区毛约十六根。",
    "z": "直缘散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes rusti",
+   "s": "reticulitermes-rusti",
+   "t": "前胸背板前缘与后缘中央均具凹刻。",
+   "z": "鲁斯特散白蚁"
   },
   {
    "b": "species",
@@ -21177,16 +21551,15 @@
    "z": "邻近白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
-    "worker",
     "alate"
    ],
    "g": "termes",
    "l": "Termes riograndensis",
    "s": "termes-riograndensis",
-   "t": "前胸背板狭于头宽，前部略强上翘，前、后缘多少明显凹入。前胸背板鞍形，远狭于头。前胸背板较狭较短。",
+   "t": "前胸背板前部略上翘、前缘圆，后缘宽圆；前胸背板近半圆形，略宽于长。",
    "z": "里奥格兰德白蚁"
   },
   {
@@ -21332,6 +21705,17 @@
    "s": "trinervitermes-biformis",
    "t": "前胸背板边缘被微毛；前胸背板强烈马鞍形，前缘中部弱凹缺。上颚与前胸背板同大型兵蚁。前胸背板与足褐色带红，同头部；",
    "z": "二型三脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "trinervitermes",
+   "l": "Trinervitermes geminatus",
+   "s": "trinervitermes-geminatus",
+   "t": "前胸背板橙黄至褐色；",
+   "z": "成对三脉白蚁"
   },
   {
    "b": "species",

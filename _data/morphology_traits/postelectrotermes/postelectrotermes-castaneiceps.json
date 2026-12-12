@@ -1,61 +1,41 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "alate": {
    "antennae": [
-    "触角 13–19 节；"
+    "触角 15 节，基节长等于第 2、3 节之和，第 4 节最小；"
    ],
    "color": [
-    "通常深褐色；"
+    "头栗褐色（红褐色），胸腹部近黑色（腹面稍浅、中央色淡），足暗色且各足胫节具宽暗色环带，中、后足腿节及胫节基端白色；"
    ],
    "eyes": [
-    "单眼接触复眼或距眼 0.01–0.04 mm；"
+    "复眼小，直径短于颊宽；",
+    "单眼圆形，与复眼微分离；"
+   ],
+   "head": [
+    "头卵圆形、向前收窄、较扁，额略平且具 2 条短平行纵沟；"
    ],
    "legs": [
-    "跗节距式 3:3:3；",
-    "中足胫节外侧有一深色刺，略短于端距；",
-    "爪间突存在。"
-   ],
-   "mandibles": [
-    "上颚似 Kalotermes；"
+    "前、后足胫节具 3 距，中足胫节具 4 距（含外缘副刺）。"
    ],
    "measurements": [
-    "眼通常小，径 0.25–0.50 mm；"
+    "量度：翅展 16.5 mm，体长连翅 10.0 mm，体长 6.0 mm，前翅长 7.0 mm、宽 1.90 mm。"
    ],
    "pronotum": [
-    "前胸背板宽于头；"
+    "前胸背板宽于头（约宽 1/5），横长方形卵圆，前缘明显心形凹入，后缘宽弓且中央微凹；"
    ],
    "wings": [
-    "各主脉在翅缝处独立伸出；",
-    "径分脉 7–8 支，第一支距翅缝约翅长 1/5；"
-   ]
-  },
-  "soldier": {
-   "antennae": [
-    "触角 11–18 节，第三节不特化、骨化不强，长于或短于第四节；"
-   ],
-   "color": [
-    "眼多无色，P. pishinensis 略着色；"
-   ],
-   "legs": [
-    "跗节距式 3:3:3；",
-    "中足胫节外侧近端距处有一额外刺。"
-   ],
-   "pronotum": [
-    "前胸背板窄于、等于或宽于头，前缘宽而浅凹或角状；"
+    "前翅中脉如前缘脉般粗壮；"
    ]
   }
  },
- "diagnosis": [
-  "有翅成虫与兵蚁的中足胫节外侧、近端距处均有一刺，可与 Neotermes 及其他属区别；",
-  "翅脉似 Neotermes，但中脉骨化较弱。"
- ],
+ "diagnosis": [],
  "genus": "postelectrotermes",
  "latin": "Postelectrotermes castaneiceps",
  "source": {
-  "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
-  "id": "S0021",
-  "locator": "pp. 320–321"
+  "citation": "Sjöstedt Y. 1914. Termiten aus Madagaskar eingesammelt von Herrn Dr. W. Kaudern 1911–1912. Arkiv för Zoologi 8(27): 1–18.",
+  "id": "S0821",
+  "locator": "pp. 4–5 / full.txt (as Calotermes castaneiceps)"
  },
  "status": "ok",
  "zh": "栗头后琥珀白蚁"

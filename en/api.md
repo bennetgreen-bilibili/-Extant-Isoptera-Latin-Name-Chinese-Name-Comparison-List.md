@@ -5,7 +5,7 @@ description: "Read the extant Isoptera checklist by Latin name, Chinese name, sy
 lang: en
 author: 班奈特格林
 date: 2026-11-26
-version: 2026.11.21
+version: 2026.12.11
 keywords: [termites, Isoptera, API, JSON, taxonomy, nomenclature]
 permalink: /en/api/
 single_lang: true
@@ -16,7 +16,7 @@ single_lang: true
 Read-only JSON access to the checklist by name, classification level or slug. The files are generated at build time and served directly by GitHub Pages; no application server is involved.
 
 - Base URL: `https://termite-extant-isoptera.org/api/v1/`
-- Version: `2026.11.21`, the same as the checklist data
+- Version: `{{ site.dataset.version }}`, the same as the checklist data
 - License: CC BY 4.0; citation below
 - Authentication: none. Responses carry `Access-Control-Allow-Origin: *`, so browsers can read them cross-origin
 - Caching: GitHub Pages CDN, `Cache-Control: max-age=600`
@@ -112,7 +112,7 @@ The table also carries two spelling variants: scientific name plus authorship (f
 ```json
 {
   "apiVersion": "1",
-  "version": "2026.11.21",
+  "version": "2026.12.11",
   "counts": {"clades": 6, "families": 13, "subfamilies": 18, "genera": 326, "species": 3021, "subspecies": 68},
   "clades": [{"id": "isoptera", "latin": "Extant Isoptera", "zh": "现存等翅下目", "parentId": ""}],
   "families": [

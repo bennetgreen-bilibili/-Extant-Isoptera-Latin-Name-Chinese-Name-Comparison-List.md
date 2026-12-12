@@ -1,10 +1,47 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角残缺（仅存 7 节，第 1 节长为第 2 节 2 倍，第 2、3 节等长）；"
+   ],
+   "color": [
+    "头黄褐色或橙黄色、前部较淡，额部 V 形斑极弱；",
+    "唇基黄白色；"
+   ],
+   "eyes": [
+    "复眼与单眼卵形，单眼紧邻复眼；"
+   ],
+   "head": [
+    "前胸背板与腹背板浅于头色；",
+    "头壳后缘均匀圆弧形，被毛中等，头缝微弱至明显；"
+   ],
+   "labrum": [
+    "上唇具 2 根长毛及少数短毛。"
+   ],
+   "legs": [
+    "上唇、触角与足黄色，胫节与跗节略浅于腿节（检视标本缺翅）。"
+   ],
+   "measurements": [
+    "量度（1 头）：头长至上颚侧基 0.96 mm，头连复眼最宽 0.96 mm，复眼径 0.30 × 0.26 mm，单眼径 0.13 × 0.07 mm，前胸背板长 0.70 mm（中长 0.57 mm）、宽 0.94 mm，后足胫节长 0.85 mm。"
+   ],
+   "pilosity": [
+    "头壳后缘均匀圆弧形，被毛中等，头缝微弱至明显；"
+   ],
+   "pronotum": [
+    "前胸背板与腹背板浅于头色；",
+    "前胸背板具中缝，前缘深 V 形凹入，侧缘圆，后缘中等凹入，周缘具少数长毛；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "cryptotermes",
  "latin": "Cryptotermes kororensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Bacchus S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7: 1–91.",
+  "id": "S0724",
+  "locator": "p. 61 / 0001-0097.txt"
+ },
+ "status": "ok",
  "zh": "科罗尔堆砂白蚁"
 }

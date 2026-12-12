@@ -27,7 +27,72 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes leptogulus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 17 节。"
+    ],
+    "color": [
+     "体及前胸背板黑褐色，胫节和跗节黄色。"
+    ],
+    "eyes": [
+     "复眼短径大于复眼至头下缘距，复眼突出率 3%–7%；",
+     "单眼长径大于单复眼间距；"
+    ],
+    "fontanelle": [
+     "囟点状突出；"
+    ],
+    "head": [
+     "头壳长圆形，头顶较平，后唇基隆起、侧观高与头顶平；"
+    ],
+    "measurements": [
+     "量度：体长连翅 7.72–8.46 mm，体长 4.82–6.10 mm，头长至上颚基 0.87–0.93 mm，头连复眼宽 0.91–0.97 mm，前胸背板宽 0.71–0.77 mm，前翅鳞长 0.58–0.63 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽约为长的 1.45–1.61 倍，中线可见，前后缘凹入较深（中凹率 11%–16%），中区毛 40 根以上；"
+    ],
+    "wings": [
+     "前后翅 Cu 脉各约 11 分支。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14–15 节；"
+    ],
+    "color": [
+     "头黄色，上颚褐色带红，胸腹淡黄色，全体被毛稀疏。"
+    ],
+    "head": [
+     "头壳长方形，头阔指数 0.57–0.63，两侧后方微扩出，额平；",
+     "上颚较细、颚端稍弯、外缘基峰不明显，长为头宽的 0.89–0.96 倍、头壳长的 0.53–0.57 倍；"
+    ],
+    "labrum": [
+     "上唇钝矛状，长约为宽的 1.03–1.30 倍，唇端半透明区狭圆出，端毛和侧端毛明显、亚端毛很短；"
+    ],
+    "measurements": [
+     "量度：头长至上颚基 1.59–1.68 mm（均 1.64 mm），头最宽 0.93–1.03 mm（均 0.97 mm），左上颚长 0.88–0.93 mm，后颏长 1.13–1.22 mm，前胸背板宽 0.68–0.75 mm，后足胫节长 0.77–0.88 mm。"
+    ],
+    "postmentum": [
+     "后颏甚细，腰缩指数 0.27–0.31。"
+    ],
+    "pronotum": [
+     "前胸背板宽约为长的 1.45–1.54 倍，前后缘凹入较深（中凹率 10%–22%），中区毛约 20 根。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes leptogulus",
+  "source": {
+   "citation": "黄复生等. 2000. 中国动物志·昆虫纲 第十七卷 等翅目. 北京: 科学出版社.",
+   "id": "S0003",
+   "locator": "条目 128 / 401-500.txt"
+  },
+  "status": "ok",
+  "zh": "细颏散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-leptogulus/",
  "rank": "species",
  "subspecies": [],

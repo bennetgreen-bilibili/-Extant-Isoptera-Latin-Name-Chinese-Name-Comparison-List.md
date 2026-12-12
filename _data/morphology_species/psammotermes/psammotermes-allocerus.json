@@ -1,0 +1,21 @@
+{
+ "zh_name": "奇白沙白蚁",
+ "sections": [
+  {
+   "label": "大兵蚁",
+   "text": "体乳白色，头淡黄白色，上唇、上颚大部及触角黄褐色至铁锈色，上颚端部黑褐色；头近方形、略长于宽（2 : 1.9）、扁平，具极小圆形囟；触角 13 节（偶 12 节），向前伸出超过上颚端，向端部渐细，第 2 节为第 3 节长之半，第 3 节长于第 4 节；上唇大，长约当上颚之半，前端窄三角形具数毛，后部显著膨阔；上颚粗壮，右上颚内缘具 3 齿（第 1 齿最大呈三角形，第 3 齿极小），左上颚具 4 枚较发达的齿；前胸背板大、微凸，前、后缘中央略凹；胫节距 3:2:2。量度：体长 10 mm，头长（不连上颚）2.0 mm，头宽 1.9 mm，上颚长 1.7 mm，触角长 2.80 mm，后足胫节长 0.88 mm。"
+  },
+  {
+   "label": "小兵蚁",
+   "text": "头长略大于宽；上唇前端略宽于后部，端呈三角形；上颚较短小但形态近大兵蚁；触角念珠状、向端部不渐细，13 节（偶 14 节），第 3 节最长最粗；前胸背板宽近为长的 2 倍，形似大兵蚁。量度：体长 5 mm，头长（不连上颚）1.45 mm，头宽 1.22 mm，上颚长 1.14 mm，触角长 1.35 mm，后足胫节长 0.72 mm。"
+  }
+ ],
+ "note": "据 Silvestri (1908) 原始拉丁文描述（大兵蚁与小兵蚁）改写。",
+ "sources": [
+  {
+   "id": "S0605",
+   "citation": "Silvestri F. 1908. B. Archiptera (I.). Termitidae. In: Schultze L., Forschungsreise im westlichen und zentralen Südafrika, Denkschriften der Medizinisch-Naturwissenschaftlichen Gesellschaft zu Jena 13: 71–82.",
+   "locator": "pp. 73–74 / 0001-0024.txt"
+  }
+ ]
+}

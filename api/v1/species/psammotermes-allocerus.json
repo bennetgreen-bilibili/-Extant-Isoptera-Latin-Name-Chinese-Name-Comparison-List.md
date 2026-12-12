@@ -27,48 +27,7 @@
  },
  "isTypeSpecies": false,
  "latin": "Psammotermes allocerus",
- "morphology": {
-  "basis": "genus",
-  "castes": {
-   "soldier": {
-    "antennae": [
-     "触角节数较多；"
-    ],
-    "labrum": [
-     "上唇大、宽，端部尖，无透明唇缘；"
-    ],
-    "mandibles": [
-     "上颚弯曲，两颚中部均粗锯齿；",
-     "左上颚基部无内沟；"
-    ],
-    "pronotum": [
-     "前胸背板前缘无叶状突；"
-    ]
-   }
-  },
-  "diagnosis": [
-   "与舌白蚁属（Glossotermes）对比可勾出本属兵蚁特征：头与体具多数长毛；",
-   "上颚更弯，两颚中部均粗锯齿；",
-   "左上颚基部无内沟，颚的基段比例更大而端段更小；",
-   "后唇基与前额之间的缝不明显；",
-   "上唇大而宽、无横列浅色带、端部更尖且无透明唇缘；",
-   "后颏最窄处相对更宽；",
-   "眼点不明显；",
-   "触角节数更多；",
-   "前胸背板前缘无叶状突；",
-   "端距式 3:2:2。",
-   "原文据此认为本属兵蚁在上颚、触角与端距式上更为原始。"
-  ],
-  "genus": "psammotermes",
-  "latin": "Psammotermes allocerus",
-  "source": {
-   "citation": "Emerson, A. E. 1950. Five new genera of termites from South America and Madagascar (Isoptera, Rhinotermitidae, Termitidae). American Museum Novitates 1444: 1–16.",
-   "id": "S0040",
-   "locator": "p. 4"
-  },
-  "status": "ok",
-  "zh": "奇白沙白蚁"
- },
+ "morphology": {},
  "pageUrl": "https://termite-extant-isoptera.org/species/psammotermes-allocerus/",
  "rank": "species",
  "subspecies": [],

@@ -27,7 +27,44 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes nigeriensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角似 17 节（基 3 节柱状，其后近球形）；"
+    ],
+    "color": [
+     "头深红褐色（栗褐色），近圆方形，具少数散生毛，额凹而不平；",
+     "前胸背板领状、红黄色（远浅于头），前缘宽浅凹入且窄翻起，后缘宽截平，前角近直角而圆、后角钝圆；",
+     "足一色褐黄色。"
+    ],
+    "eyes": [
+     "复眼中大近圆形、前缘略平；",
+     "单眼圆形，距复眼不足单眼直径之半；"
+    ],
+    "measurements": [
+     "量度：翅展 33 mm，体长连翅 19 mm，体长 11 mm，前翅（不连翅鳞）长 14.5 mm、宽 4.0 mm。"
+    ],
+    "pronotum": [
+     "前胸背板领状、红黄色（远浅于头），前缘宽浅凹入且窄翻起，后缘宽截平，前角近直角而圆、后角钝圆；"
+    ],
+    "wings": [
+     "翅透明带黄褐色，翅膜具微粒，前翅中脉粗壮且紧邻并平行于亚前缘脉（径分脉）直达翅端，亚前缘脉向前缘分出 7 支脉，肘脉约 15 支脉；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes nigeriensis",
+  "source": {
+   "citation": "Sjöstedt Y. 1911. Neue Ost- und Westafrikanische Termiten. Entomologisk Tidskrift 32(3–4): 173–188.",
+   "id": "S0655",
+   "locator": "pp. 181–182 / full.txt (as Calotermes nigeriensis)"
+  },
+  "status": "ok",
+  "zh": "尼日利亚新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-nigeriensis/",
  "rank": "species",
  "subspecies": [],

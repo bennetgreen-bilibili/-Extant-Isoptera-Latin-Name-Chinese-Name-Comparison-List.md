@@ -5,12 +5,12 @@ description: "Índice taxonómico de Isoptera actuales: 6 clados, 13 familias, 1
 lang: es
 author: 班奈特格林 (Bennet Green)
 date: 2026-10-17
-version: 2026.11.21
+version: 2026.12.11
 keywords: [termitas, Isoptera, índice, familias, géneros, especies, taxonomía, Termitidae]
 permalink: /es/list/
 ---
 
-# Isópteros actuales (termitas) — índice taxonómico (2026.11.21)
+# Isópteros actuales (termitas) — índice taxonómico (2026.12.11)
 
 ## Marco taxonómico
 
@@ -545,7 +545,7 @@ Por encima del nivel de familia hay varios clados sin rango, anidados unos en ot
 
 <h2 id="isoptera" class="clade-h clade-lvl-1">Extant Isoptera</h2>
 
-<p class="clade-count clade-lvl-1">13 familia · 18 subfamilia · 326 género · 3021 especie · 68 subespecie en total (incluidos los clados subordinados)</p>
+<p class="clade-count clade-lvl-1">13 familias · 18 subfamilias · 326 géneros · 3021 especies · 68 subespecies en total (incluidos los clados subordinados)</p>
 <p class="clade-sub clade-lvl-1">Se divide en <a href="#euisoptera">Euisoptera</a> (abajo). Las familias asignadas directamente a él se listan a continuación:</p>
 
 <ul class="taxon-list clade-lvl-1">
@@ -554,49 +554,49 @@ Por encima del nivel de familia hay varios clados sin rango, anidados unos en ot
 
 <h3 id="euisoptera" class="clade-h clade-lvl-2">Euisoptera</h3>
 
-<p class="clade-count clade-lvl-2">12 familia · 18 subfamilia · 325 género · 3020 especie · 68 subespecie en total (incluidos los clados subordinados)</p>
+<p class="clade-count clade-lvl-2">12 familias · 18 subfamilias · 325 géneros · 3020 especies · 68 subespecies en total (incluidos los clados subordinados)</p>
 <p class="clade-sub clade-lvl-2">Este clado no contiene familias propias; se divide en <a href="#teletisoptera">Teletisoptera</a> y <a href="#icoisoptera">Icoisoptera</a> (abajo).</p>
 
 <h4 id="teletisoptera" class="clade-h clade-lvl-3">Teletisoptera</h4>
 
-<p class="clade-count clade-lvl-3">4 familia · 8 género · 37 especie · 2 subespecie</p>
+<p class="clade-count clade-lvl-3">4 familias · 8 géneros · 37 especies · 2 subespecies</p>
 
 <ul class="taxon-list clade-lvl-3">
-<li><a href="{{ site.base_url }}/es/family/archotermopsidae/"><i>Archotermopsidae</i> 古白蚁科</a> <span class="taxon-count">2 género · 5 especie · 2 subespecie</span></li>
-<li><a href="{{ site.base_url }}/es/family/hodotermitidae/"><i>Hodotermitidae</i> 草白蚁科</a> <span class="taxon-count">3 género · 21 especie</span></li>
+<li><a href="{{ site.base_url }}/es/family/archotermopsidae/"><i>Archotermopsidae</i> 古白蚁科</a> <span class="taxon-count">2 géneros · 5 especies · 2 subespecies</span></li>
+<li><a href="{{ site.base_url }}/es/family/hodotermitidae/"><i>Hodotermitidae</i> 草白蚁科</a> <span class="taxon-count">3 géneros · 21 especies</span></li>
 <li><a href="{{ site.base_url }}/es/family/hodotermopsidae/"><i>Hodotermopsidae</i> 原白蚁科</a> <span class="taxon-count">1 género · 1 especie</span></li>
-<li><a href="{{ site.base_url }}/es/family/stolotermitidae/"><i>Stolotermitidae</i> 胄白蚁科</a> <span class="taxon-count">2 género · 10 especie</span></li>
+<li><a href="{{ site.base_url }}/es/family/stolotermitidae/"><i>Stolotermitidae</i> 胄白蚁科</a> <span class="taxon-count">2 géneros · 10 especies</span></li>
 </ul>
 
 <h4 id="icoisoptera" class="clade-h clade-lvl-3">Icoisoptera</h4>
 
-<p class="clade-count clade-lvl-3">8 familia · 18 subfamilia · 317 género · 2983 especie · 66 subespecie en total (incluidos los clados subordinados)</p>
+<p class="clade-count clade-lvl-3">8 familias · 18 subfamilias · 317 géneros · 2983 especies · 66 subespecies en total (incluidos los clados subordinados)</p>
 <p class="clade-sub clade-lvl-3">Se divide en <a href="#neoisoptera">Neoisoptera</a> (abajo). Las familias asignadas directamente a él se listan a continuación:</p>
 
 <ul class="taxon-list clade-lvl-3">
-<li><a href="{{ site.base_url }}/es/family/kalotermitidae/"><i>Kalotermitidae</i> 木白蚁科</a> <span class="taxon-count">23 género · 480 especie · 4 subespecie</span></li>
+<li><a href="{{ site.base_url }}/es/family/kalotermitidae/"><i>Kalotermitidae</i> 木白蚁科</a> <span class="taxon-count">23 géneros · 480 especies · 4 subespecies</span></li>
 </ul>
 
 <h5 id="neoisoptera" class="clade-h clade-lvl-4">Neoisoptera</h5>
 
-<p class="clade-count clade-lvl-4">7 familia · 18 subfamilia · 294 género · 2503 especie · 62 subespecie en total (incluidos los clados subordinados)</p>
+<p class="clade-count clade-lvl-4">7 familias · 18 subfamilias · 294 géneros · 2503 especies · 62 subespecies en total (incluidos los clados subordinados)</p>
 <p class="clade-sub clade-lvl-4">Se divide en <a href="#geoisoptera">Geoisoptera</a> (abajo). Las familias asignadas directamente a él se listan a continuación:</p>
 
 <ul class="taxon-list clade-lvl-4">
-<li><a href="{{ site.base_url }}/es/family/psammotermitidae/"><i>Psammotermitidae</i> 沙白蚁科</a> <span class="taxon-count">2 género · 18 especie</span></li>
-<li><a href="{{ site.base_url }}/es/family/rhinotermitidae/"><i>Rhinotermitidae</i> 鼻白蚁科</a> <span class="taxon-count">5 género · 62 especie</span></li>
-<li><a href="{{ site.base_url }}/es/family/serritermitidae/"><i>Serritermitidae</i> 齿白蚁科</a> <span class="taxon-count">2 género · 3 especie</span></li>
-<li><a href="{{ site.base_url }}/es/family/stylotermitidae/"><i>Stylotermitidae</i> 杆白蚁科</a> <span class="taxon-count">1 género · 45 especie</span></li>
-<li><a href="{{ site.base_url }}/es/family/termitogetonidae/"><i>Termitogetonidae</i> 寡脉白蚁科</a> <span class="taxon-count">1 género · 2 especie</span></li>
+<li><a href="{{ site.base_url }}/es/family/psammotermitidae/"><i>Psammotermitidae</i> 沙白蚁科</a> <span class="taxon-count">2 géneros · 18 especies</span></li>
+<li><a href="{{ site.base_url }}/es/family/rhinotermitidae/"><i>Rhinotermitidae</i> 鼻白蚁科</a> <span class="taxon-count">5 géneros · 62 especies</span></li>
+<li><a href="{{ site.base_url }}/es/family/serritermitidae/"><i>Serritermitidae</i> 齿白蚁科</a> <span class="taxon-count">2 géneros · 3 especies</span></li>
+<li><a href="{{ site.base_url }}/es/family/stylotermitidae/"><i>Stylotermitidae</i> 杆白蚁科</a> <span class="taxon-count">1 género · 45 especies</span></li>
+<li><a href="{{ site.base_url }}/es/family/termitogetonidae/"><i>Termitogetonidae</i> 寡脉白蚁科</a> <span class="taxon-count">1 género · 2 especies</span></li>
 </ul>
 
 <h6 id="geoisoptera" class="clade-h clade-lvl-5">Geoisoptera</h6>
 
-<p class="clade-count clade-lvl-5">2 familia · 18 subfamilia · 283 género · 2373 especie · 62 subespecie</p>
+<p class="clade-count clade-lvl-5">2 familias · 18 subfamilias · 283 géneros · 2373 especies · 62 subespecies</p>
 
 <ul class="taxon-list clade-lvl-5">
-<li><a href="{{ site.base_url }}/es/family/heterotermitidae/"><i>Heterotermitidae</i> 异白蚁科</a> <span class="taxon-count">3 género · 229 especie · 8 subespecie</span></li>
-<li><a href="{{ site.base_url }}/es/family/termitidae/"><i>Termitidae</i> 白蚁科</a> <span class="taxon-count">280 género · 2144 especie · 54 subespecie</span></li>
+<li><a href="{{ site.base_url }}/es/family/heterotermitidae/"><i>Heterotermitidae</i> 异白蚁科</a> <span class="taxon-count">3 géneros · 229 especies · 8 subespecies</span></li>
+<li><a href="{{ site.base_url }}/es/family/termitidae/"><i>Termitidae</i> 白蚁科</a> <span class="taxon-count">280 géneros · 2144 especies · 54 subespecies</span></li>
 </ul>
 
 <p>Cada página de familia incluye su propio texto en español; la colección completa de los textos de familias y subfamilias está en <a href="{{ site.base_url }}/es/list/sections/">textos en español</a>.</p>

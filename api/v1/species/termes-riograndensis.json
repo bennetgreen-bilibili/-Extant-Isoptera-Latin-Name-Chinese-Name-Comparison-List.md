@@ -53,95 +53,68 @@
  "isTypeSpecies": false,
  "latin": "Termes riograndensis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
     "antennae": [
-     "触角 19 节，第 3 节长于第 2 节。"
+     "触角 15 节，第 3 节约为第 2 节长的 1/3，第 4 节为第 3 节长的 2 倍且近等于第 5 节；"
     ],
-    "eyes": [
-     "复眼常略突出，或强突出。",
-     "单眼与复眼多少分离，相当大，内缘略隆起，故略向侧方。"
+    "color": [
+     "头及前胸背板黄褐色，额中央具一大圆形铁锈色斑，余体赭铁锈色，翅浅土黄色；"
     ],
-    "labrum": [
-     "上唇长大于宽，具几丁质横带。"
-    ],
-    "legs": [
-     "前足胫节有 3 个端刺，中、后足胫节各 2 个。"
-    ],
-    "mandibles": [
-     "上颚为 Termes 式齿系。"
+    "measurements": [
+     "量度：体长连翅 10 mm，不连翅 5 mm，头宽 0.8 mm，触角长 1.5 mm，前胸背板长 0.5 mm、宽 0.8 mm，前翅长 8.3 mm，后翅长 8.0 mm。"
     ],
     "pronotum": [
-     "前胸背板较狭较短。"
-    ],
-    "wings": [
-     "径脉略伸出翅鳞之外；",
-     "前翅中脉与翅鳞分离，后翅中脉起自径分脉基部。"
+     "前胸背板近半圆形，略宽于长。"
     ]
    },
    "soldier": {
     "antennae": [
-     "触角 17 节，第 3 节长于第 2 节。"
+     "触角 14 节，第 3 节略短于第 2 节，第 4 节短于第 3 节；"
     ],
-    "eyes": [
-     "额腺孔与额腺始终存在，复眼始终以明亮斑点示意。"
-    ],
-    "head": [
-     "前胸背板狭于头宽，前部略强上翘，前、后缘多少明显凹入。"
+    "color": [
+     "头淡黄白色，上颚黑色，余体草黄色；"
     ],
     "labrum": [
-     "上唇最宽处在中部或其前方，具发育良好的透明端部。"
+     "上唇较长，前侧角尖锐且强烈前伸；"
     ],
     "legs": [
-     "前足胫节 3 个端刺，中、后足胫节各 2 个。"
+     "胫节具 3 枚端距。"
     ],
     "mandibles": [
-     "上颚长度多少不等，镰刀状弯曲；",
-     "左上颚基部有三处缺刻并具明显基齿，右上颚除基齿外无齿。"
+     "上颚细长、无齿、向下拱曲，端尖并反弯；"
+    ],
+    "measurements": [
+     "头两侧平行，额中央向前伸出较长的圆锥形被毛额突（长 0.55 mm）；",
+     "量度：体长 4.5 mm，头长 1.6 mm，头宽 1.1 mm，上颚长 1.8 mm，额突长 0.55 mm。"
+    ],
+    "pilosity": [
+     "头两侧平行，额中央向前伸出较长的圆锥形被毛额突（长 0.55 mm）；"
     ],
     "pronotum": [
-     "前胸背板狭于头宽，前部略强上翘，前、后缘多少明显凹入。"
+     "前胸背板前部略上翘、前缘圆，后缘宽圆；"
     ]
    },
    "worker": {
     "antennae": [
-     "复眼在触角后方呈明显的亮斑。",
-     "触角 17—20 节，第 3 节大小不定。"
+     "触角 14 节，第 3 节略短于第 2 节之半且近等于第 4 节。"
     ],
     "color": [
-     "额腺孔极明显，圆形，白色。"
+     "头淡黄白色，余体草黄色，腹部因肠道内容物呈灰斑状；"
     ],
-    "eyes": [
-     "复眼在触角后方呈明显的亮斑。"
-    ],
-    "head": [
-     "头呈不明显的五边形，圆钝；"
-    ],
-    "labrum": [
-     "上唇长大于宽，具几丁质横带。"
-    ],
-    "mandibles": [
-     "上颚为 Termes 式。"
-    ],
-    "pronotum": [
-     "前胸背板鞍形，远狭于头。"
+    "measurements": [
+     "量度：体长 4.0 mm，头宽 1.0 mm，腹宽 1.53 mm。"
     ]
    }
   },
-  "diagnosis": [
-   "Holmgren 1912 的 Termes 是广义属，含 Macrotermes 与 Termes s. str. 两个亚属，二者以有翅成虫前胸背板的大小区分：背板大而宽者为 Macrotermes，背板较狭而短者为 Termes s. str.（s. str. 即今日的 Termes）。",
-   "注意：广义属兵蚁与工蚁的「大、小两型」是 Macrotermes（大白蚁属）的特征，狭义的 Termes s. str.（即今日的 Termes）兵蚁、工蚁均单型。",
-   "Termes s. str. 的共同特征：兵蚁上颚为镰刀状，左上颚基部有三处缺刻并具明显基齿；",
-   "有翅成虫触角 19 节，第 3 节长于第 2 节；",
-   "前足胫节 3 个端刺，中、后足胫节各 2 个。"
-  ],
+  "diagnosis": [],
   "genus": "termes",
   "latin": "Termes riograndensis",
   "source": {
-   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
-   "id": "S0033",
-   "locator": "pp. 28—29（archive.org 项 biostor-184513 页面图像）"
+   "citation": "Silvestri F. 1903. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'America meridionale. Redia 1: 1–234.",
+   "id": "S0766",
+   "locator": "pp. 66–67 / part-001.txt (as Mirotermes saltans)"
   },
   "status": "ok",
   "zh": "里奥格兰德白蚁"

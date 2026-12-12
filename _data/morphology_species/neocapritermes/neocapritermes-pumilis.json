@@ -1,0 +1,21 @@
+{
+ "zh_name": "侏儒新扭白蚁",
+ "sections": [
+  {
+   "label": "兵蚁",
+   "text": "头橙色，前胸背板及足黄色，腹部淡黄色；头长形，两侧直而平行，触角后方略收缩，头顶及两侧具多数短刚毛；上唇短，前缘近直、中央具 1 根刚毛；上颚强烈弯曲并扭转，左上颚端钝，右上颚侧观纤细；触角 15 节，第 1 节最长，第 2 节长于第 3 节，第 4、5 节最短；前胸背板前缘深凹刻，后缘圆；后胸背板后缘中央具浅缺刻；中足胫节外缘具 2–3 枚刺，胫节距 3:2:2。"
+  },
+  {
+   "label": "工蚁",
+   "text": "头黄白色，足及腹部近白色；头圆形，头顶具 6 根刚毛；后唇基中度隆起、无毛；上唇具 6 根中等长刚毛；腹部细长；中足胫节外缘具 2 枚刺。"
+  }
+ ],
+ "note": "据 Constantino (1991) 原始新种描述（兵蚁与工蚁）改写。",
+ "sources": [
+  {
+   "id": "S0745",
+   "citation": "Constantino R. 1991. Notes on Neocapritermes Holmgren, with description of two new species from the Amazon Basin (Isoptera, Termitidae, Termitinae). Goeldiana Zoologia 7: 1–13.",
+   "locator": "pp. 2–3 / full.txt"
+  }
+ ]
+}

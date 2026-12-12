@@ -31,7 +31,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes diana",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 19 节，第 3 节最小，第 2 节柱状约等于第 3、4 节之和，第 4、5 节等大；"
+    ],
+    "color": [
+     "头、胸及腹背黑褐色，触角、口器及足褐黄色（胫节稍暗），腹板暗褐色（雄虫中央宽淡、雌虫中央窄淡）；",
+     "后唇基小、微隆起、色几与额同、前缘内凹；"
+    ],
+    "eyes": [
+     "复眼小近圆形（径为单眼 2 倍）；",
+     "单眼短卵圆形，距复眼超 1 倍单眼径；"
+    ],
+    "head": [
+     "头近圆形、短卵圆（长较连眼头宽长约 1/12）；",
+     "前胸背板半卵圆形，宽为长的 2 倍、略狭于连眼头宽，前叶上翘且前缘全缘无缺刻，后缘稍平且微凹；"
+    ],
+    "measurements": [
+     "量度：翅展 48–51 mm，体长连翅 26–29 mm，体长 11.5–12.0 mm，翅长 23–24 mm、宽 5.8–6.0 mm。"
+    ],
+    "pilosity": [
+     "头及前胸背板密被毛；"
+    ],
+    "pronotum": [
+     "头及前胸背板密被毛；",
+     "前胸背板半卵圆形，宽为长的 2 倍、略狭于连眼头宽，前叶上翘且前缘全缘无缺刻，后缘稍平且微凹；"
+    ],
+    "wings": [
+     "翅狭长（长为宽 4 倍）、深红褐色，前翅中脉与肘脉在翅基合生。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes diana",
+  "source": {
+   "citation": "Sjöstedt Y. 1911. Neue Ost- und Westafrikanische Termiten. Entomologisk Tidskrift 32(3–4): 173–188.",
+   "id": "S0655",
+   "locator": "pp. 184–185 / full.txt (as Termes diana)"
+  },
+  "status": "ok",
+  "zh": "黛安娜土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-diana/",
  "rank": "species",
  "subspecies": [],

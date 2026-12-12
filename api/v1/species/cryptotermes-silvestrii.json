@@ -27,7 +27,56 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes silvestrii",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 12–16 节，第 1 节长为第 2 节 2 倍，第 2、3 节近等，第 4、5 节等长。"
+    ],
+    "color": [
+     "头壳黄褐色至近红褐色，前部色较淡；",
+     "唇基淡黄色；",
+     "触角黄色且各节同色；",
+     "前胸背板黄色或近头后部色；",
+     "腹背板与前胸背板同色或略深，腹板浅于背板；",
+     "翅透明，前缘脉与径脉色较深。"
+    ],
+    "eyes": [
+     "复眼与单眼卵形，单眼紧邻或接触复眼；"
+    ],
+    "head": [
+     "头后缘均匀圆弧形，头缝微弱至明显；"
+    ],
+    "legs": [
+     "胫节与跗节略深于腿节；",
+     "具爪间垫（arolium）。"
+    ],
+    "measurements": [
+     "量度（16 头）：头长至上颚侧基 0.89–0.94 mm（均 0.90 mm），头连复眼最宽 0.94–1.00 mm（均 0.97 mm），复眼最大径 0.27–0.33 mm，单眼最大径 0.09–0.11 mm。"
+    ],
+    "pronotum": [
+     "腹背板与前胸背板同色或略深，腹板浅于背板；",
+     "前胸、中胸与后胸背板均具中缝；",
+     "前胸背板前缘弱至中等凹入，侧缘微凸，后缘微凹。"
+    ],
+    "wings": [
+     "翅透明，前缘脉与径脉色较深。",
+     "前翅前缘脉、径脉与径分脉骨化，径分脉向前缘具 5 条前支，中脉在翅中部以外并入径分脉；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes silvestrii",
+  "source": {
+   "citation": "Bacchus S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7: 1–91.",
+   "id": "S0724",
+   "locator": "0001-0097.txt (pos 274964)"
+  },
+  "status": "ok",
+  "zh": "西尔韦斯特里堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-silvestrii/",
  "rank": "species",
  "subspecies": [],

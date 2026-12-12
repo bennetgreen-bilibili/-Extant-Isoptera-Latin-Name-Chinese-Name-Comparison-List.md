@@ -1,0 +1,17 @@
+{
+ "zh_name": "成对三脉白蚁",
+ "sections": [
+  {
+   "label": "有翅成虫",
+   "text": "头壳、额中央与头顶褐色至深栗褐色，头顶具 3 条发散的黄褐色条纹；后唇基、上唇、额前部、触角及复眼周缘色较淡（橙黄至黄褐色）；触角橙黄至橙色；前胸背板橙黄至褐色；足黄至黄褐色；腹背板气门周围褐至栗褐色、侧缘色明显较淡；翅半透明极淡黄褐至褐色，径分脉后方翅膜具黄至橙色条纹。复眼后方头后缘远小于半圆形，紧接复眼后微内弯；囟明显、浅于头色，呈 V 形或倒 A 形，侧臂端常膨大，后部常被色略浅于头的表皮部分遮盖（含遮盖部总长约等于侧臂基宽 2 倍）；复眼卵形，相对自身直径中等突出、相对头宽中等大小。"
+  }
+ ],
+ "note": "据 Sands (1965) 埃塞俄比亚区象白蚁亚科修订专著中的有翅成虫描述改写。",
+ "sources": [
+  {
+   "id": "S0047",
+   "citation": "Sands W. A. 1965. A revision of the termite subfamily Nasutitermitinae (Isoptera, Termitidae) from the Ethiopian Region. Bulletin of the British Museum (Natural History), Entomology, Supplement 4: 1–172.",
+   "locator": "0001-0173.txt (pos 286894)"
+  }
+ ]
+}

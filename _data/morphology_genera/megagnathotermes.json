@@ -1,0 +1,25 @@
+{
+ "zh_name": "大颚白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "近缘于 Apilitermes Holmgren，但凭兵蚁头部特征及工蚁上颚可明确区分。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头大，连上颚长于其余体长，头长略大于头宽，两侧微凸；额部在囟上方圆隆微膨大；囟较大，距唇基不远，周缘具多根刚毛；头腺较大；上唇短，宽略大于长，前缘浅凹；上颚与头等长，自基部至端部前直行，端部渐细并微弯，具基齿及基部凹口，其余内缘无齿；触角 15 节。前胸背板明显窄于头，前叶宽而短、向上翘起。胫节距式 3:2:2，中足胫节另具 2 枚外后侧端刺。腹刺极短。"
+  },
+  {
+   "label": "工蚁",
+   "text": "头近圆形，唇基强烈膨大、宽大于长；触角 15 节；前胸背板前叶较大；足与腹部与兵蚁相似。"
+  }
+ ],
+ "note": "据 Silvestri (1914) 原始拉丁文属级描述（GEN. Megagnathotermes nov.）译写；原件 OCR 中前胸背板与唇基比例分数符号模糊，已按原文定性表述处理。",
+ "sources": [
+  {
+   "id": "S0534",
+   "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+   "locator": "pp. 80–81 / part-001.txt"
+  }
+ ]
+}

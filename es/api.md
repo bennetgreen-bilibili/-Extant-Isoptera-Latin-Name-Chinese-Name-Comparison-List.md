@@ -5,7 +5,7 @@ description: "Consulta el catálogo de Isoptera extant por nombre latino, nombre
 lang: es
 author: 班奈特格林
 date: 2026-11-26
-version: 2026.11.21
+version: 2026.12.11
 keywords: [termitas, Isoptera, API, JSON, taxonomía, nomenclatura]
 permalink: /es/api/
 single_lang: true
@@ -16,7 +16,7 @@ single_lang: true
 Acceso JSON de solo lectura al catálogo por nombre, nivel de clasificación o slug. Los archivos se generan durante la compilación y GitHub Pages los sirve directamente; no hay servidor de aplicaciones.
 
 - URL base: `https://termite-extant-isoptera.org/api/v1/`
-- Versión: `2026.11.21`, la misma del catálogo
+- Versión: `{{ site.dataset.version }}`, la misma del catálogo
 - Licencia: CC BY 4.0; cita más abajo
 - Autenticación: ninguna. Las respuestas incluyen `Access-Control-Allow-Origin: *`, de modo que el navegador puede leerlas entre dominios
 - Caché: CDN de GitHub Pages, `Cache-Control: max-age=600`
@@ -112,7 +112,7 @@ La tabla incluye dos variantes de escritura: nombre científico con autoría (po
 ```json
 {
   "apiVersion": "1",
-  "version": "2026.11.21",
+  "version": "2026.12.11",
   "counts": {"clades": 6, "families": 13, "subfamilies": 18, "genera": 326, "species": 3021, "subspecies": 68},
   "clades": [{"id": "isoptera", "latin": "Extant Isoptera", "zh": "现存等翅下目", "parentId": ""}],
   "families": [

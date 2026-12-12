@@ -32,85 +32,46 @@
  "isTypeSpecies": false,
  "latin": "Apicotermes occultus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "alate": {
-    "color": [
-     "翅面尤其基部暗色、细点状；"
-    ],
-    "measurements": [
-     "前翅长 12.5 mm。"
-    ],
-    "wings": [
-     "前翅：前缘与径分脉之间的区在基部异常宽；",
-     "中脉自翅鳞独立发出，具 6–8 支；",
-     "肘脉约 14 条密列脉，均达翅后缘，其中内侧 8–9 条略被遮盖；",
-     "后翅：径脉较前翅者短；",
-     "中脉在内 1/3 具较粗的前副脉，向翅端或后缘发出 4–5 支；",
-     "其余同前翅。",
-     "翅面尤其基部暗色、细点状；"
-    ]
-   },
    "soldier": {
     "antennae": [
-     "触角 14 节，第 3 节约为第 2 节之半，第 4 节略短于第 2 节。"
+     "触角 14 节，第 2 节略超第 3 节 2 倍，第 5 节长于第 4 节。"
     ],
     "color": [
-     "前胸背板淡黄硬化，较头窄，浅鞍形，前叶大，前、后缘微凹。",
-     "腹部可见深色肠内容物；"
+     "体赭黄色，头赭铁锈色，上颚端部黑色。"
     ],
     "fontanelle": [
-     "囟小但明显，周围无毛。"
+     "头长大于宽，略厚，两侧近平行，后角宽圆，背面微凸并自极小的囟处向前倾斜；"
+    ],
+    "head": [
+     "头长大于宽，略厚，两侧近平行，后角宽圆，背面微凸并自极小的囟处向前倾斜；",
+     "上颚短而粗壮、短于头宽，端部微细而微弯；"
     ],
     "labrum": [
-     "上唇较宽、舌形，具一短、圆、白色、被毛的端部。"
+     "上唇大部近三角形，长与基宽近等，端部增厚并具多数短毛；"
     ],
     "legs": [
-     "前足基节具一前向的齿状突起。"
+     "前足基节外侧近基部伸出宽扁短突，胫节腹面具较多短刺状毛及发达端距；"
     ],
     "mandibles": [
-     "上颚短而很强壮，端部相当强地内弯；",
-     "左颚端部与中部具 3 个齿瘤，最外者最大，约位于上颚端部的中段；"
+     "上颚短而粗壮、短于头宽，端部微细而微弯；"
     ],
-    "pilosity": [
-     "上唇较宽、舌形，具一短、圆、白色、被毛的端部。"
-    ],
-    "pronotum": [
-     "前胸背板淡黄硬化，较头窄，浅鞍形，前叶大，前、后缘微凹。"
-    ]
-   },
-   "worker": {
-    "antennae": [
-     "触角 15 节，第 3 节短；"
-    ],
-    "color": [
-     "头（很）宽，近圆形，色浅；"
-    ],
-    "fontanelle": [
-     "囟板约在头中部；"
-    ],
-    "mandibles": [
-     "上颚第一齿大于第二齿，但不大；"
+    "measurements": [
+     "量度：体长 10.0 mm，头长 3.4 mm，头宽 2.25 mm，上颚长 1.56 mm，触角长 2.20 mm。"
     ],
     "pronotum": [
-     "前胸背板前叶很大，鞍形；"
+     "前胸背板前叶前缘中央几无或不显凹刻；"
     ]
    }
   },
-  "diagnosis": [
-   "有翅成虫在原文中仅翅可知：前翅前缘与径分脉之间基部异常宽，径脉甚发达并发出 1–2 条前支，中脉 6–8 支，肘脉约 14 条密列脉。",
-   "兵蚁头延长、长方形，长约宽的 1.5 倍，额平并略呈三角形凹陷，囟小、明显、周围无毛；",
-   "上颚短而很强壮；",
-   "触角 14 节；",
-   "前足基节具前向的齿状突起。",
-   "工蚁头很宽、近圆形、色浅，后唇基基片很大而强隆起，触角 15 节，前足基节具大的齿状突起。"
-  ],
+  "diagnosis": [],
   "genus": "apicotermes",
   "latin": "Apicotermes occultus",
   "source": {
-   "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
-   "id": "S0033",
-   "locator": "pp. 104–105（Gattung Apicotermes n. g.；Imago、Soldat、Arbeiter）"
+   "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+   "id": "S0534",
+   "locator": "p. 30 / part-001.txt (pos 53147)"
   },
   "status": "ok",
   "zh": "隐蔽尖白蚁"

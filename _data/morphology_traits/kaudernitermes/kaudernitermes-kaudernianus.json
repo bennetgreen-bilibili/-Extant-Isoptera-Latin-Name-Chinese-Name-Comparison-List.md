@@ -1,10 +1,36 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，基节长约等于第 2、3 节之和，第 3 节远长于邻节并向基部略细，第 4 节最短，中段各节长约为宽的 2 倍；"
+   ],
+   "color": [
+    "头橙红色，象鼻几不同色（略深）；",
+    "前胸背板前叶扁弧形、中央无缺刻、色远深于后叶；",
+    "足浅褐黄色；",
+    "腹部背板褐色、远深于腹板。"
+   ],
+   "head": [
+    "象鼻直、与头顶不完全在同一直线上，侧观鼻后与头顶交界处略具缢缩；",
+    "背观头卵圆形、向前明显收窄；"
+   ],
+   "measurements": [
+    "量度：体长 4.0 mm，头长（连鼻）1.46 mm，头宽 0.85 mm，头高 0.60 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前叶扁弧形、中央无缺刻、色远深于后叶；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "kaudernitermes",
  "latin": "Kaudernitermes kaudernianus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1914. Termiten aus Madagaskar eingesammelt von Herrn Dr. W. Kaudern 1911–1912. Arkiv för Zoologi 8(27): 1–18.",
+  "id": "S0821",
+  "locator": "pp. 13–14 / full.txt (as Eutermes kaudernianus)"
+ },
+ "status": "ok",
  "zh": "考登考登白蚁"
 }

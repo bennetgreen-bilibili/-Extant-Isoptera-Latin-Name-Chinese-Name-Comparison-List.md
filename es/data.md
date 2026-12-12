@@ -5,7 +5,7 @@ description: "Datos JSON legibles por máquina: data/index.json contiene el árb
 lang: es
 author: 班奈特格林 (Bennet Green)
 date: 2026-10-17
-version: 2026.11.21
+version: 2026.12.11
 keywords: [termitas, Isoptera, datos estructurados, JSON, listado, taxonomía, Termitidae]
 permalink: /es/data/
 ---
@@ -44,42 +44,43 @@ permalink: /es/data/
 <ul>
   <li><a href="{{ site.base_url }}/data/mastotermitidae.json"><strong>Mastotermitidae</strong></a> — 1 género · 1 especie</li>
   <li><a href="{{ site.base_url }}/data/teletisoptera.json"><strong>Teletisoptera</strong> (Archotermopsidae / Hodotermitidae / Hodotermopsidae / Stolotermitidae)</a> — 4 familias · 8 géneros · 37 especies</li>
-  <li><a href="{{ site.base_url }}/data/kalotermitidae.json"><strong>Kalotermitidae</strong></a> — 23 géneros · 479 especies</li>
-  <li><a href="{{ site.base_url }}/data/neoisoptera-excl-termitidae.json"><strong>Neoisoptera excl. Termitidae</strong> (Psammotermitidae / Rhinotermitidae / Serritermitidae / Stylotermitidae / Termitogetonidae / Heterotermitidae)</a> — 6 familias · 14 géneros · 358 especies</li>
+  <li><a href="{{ site.base_url }}/data/kalotermitidae.json"><strong>Kalotermitidae</strong></a> — 23 géneros · 480 especies</li>
+  <li><a href="{{ site.base_url }}/data/neoisoptera-excl-termitidae.json"><strong>Neoisoptera excl. Termitidae</strong> (Psammotermitidae / Rhinotermitidae / Serritermitidae / Stylotermitidae / Termitogetonidae / Heterotermitidae)</a> — 6 familias · 14 géneros · 359 especies</li>
 </ul>
 
 ## Termitidae (18 subfamilias, un archivo por subfamilia)
 
 <ul>
-  <li><a href="{{ site.base_url }}/data/termitidae/amitermitinae.json">Amitermitinae</a> — 14 géneros · 193 especies</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/apicotermitinae.json">Apicotermitinae</a> — 65 géneros · 237 especies</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/amitermitinae.json">Amitermitinae</a> — 14 géneros · 194 especies</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/apicotermitinae.json">Apicotermitinae</a> — 68 géneros · 241 especies</li>
   <li><a href="{{ site.base_url }}/data/termitidae/crepititermitinae.json">Crepititermitinae</a> — 1 género · 1 especie</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/cubitermitinae.json">Cubitermitinae</a> — 28 géneros · 142 especies</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/cubitermitinae.json">Cubitermitinae</a> — 28 géneros · 149 especies</li>
   <li><a href="{{ site.base_url }}/data/termitidae/cylindrotermitinae.json">Cylindrotermitinae</a> — 2 géneros · 9 especies</li>
   <li><a href="{{ site.base_url }}/data/termitidae/engelitermitinae.json">Engelitermitinae</a> — 1 género · 1 especie</li>
   <li><a href="{{ site.base_url }}/data/termitidae/foraminitermitinae.json">Foraminitermitinae</a> — 3 géneros · 10 especies</li>
   <li><a href="{{ site.base_url }}/data/termitidae/forficulitermitinae.json">Forficulitermitinae</a> — 1 género · 1 especie</li>
   <li><a href="{{ site.base_url }}/data/termitidae/macrotermitinae.json">Macrotermitinae</a> — 12 géneros · 373 especies</li>
   <li><a href="{{ site.base_url }}/data/termitidae/microcerotermitinae.json">Microcerotermitinae</a> — 2 géneros · 150 especies</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/mirocapritermitinae.json">Mirocapritermitinae</a> — 14 géneros · 132 especies</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/nasutitermitinae.json">Nasutitermitinae</a> — 81 géneros · 607 especies</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/mirocapritermitinae.json">Mirocapritermitinae</a> — 14 géneros · 135 especies</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/nasutitermitinae.json">Nasutitermitinae</a> — 81 géneros · 606 especies</li>
   <li><a href="{{ site.base_url }}/data/termitidae/neocapritermitinae.json">Neocapritermitinae</a> — 3 géneros · 20 especies</li>
   <li><a href="{{ site.base_url }}/data/termitidae/promirotermitinae.json">Promirotermitinae</a> — 2 géneros · 39 especies</li>
   <li><a href="{{ site.base_url }}/data/termitidae/protohamitermitinae.json">Protohamitermitinae</a> — 2 géneros · 2 especies</li>
   <li><a href="{{ site.base_url }}/data/termitidae/sphaerotermitinae.json">Sphaerotermitinae</a> — 1 género · 1 especie</li>
   <li><a href="{{ site.base_url }}/data/termitidae/syntermitinae.json">Syntermitinae</a> — 22 géneros · 105 especies</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/termitinae.json">Termitinae</a> — 23 géneros · 106 especies</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/termitinae.json">Termitinae</a> — 23 géneros · 107 especies</li>
 </ul>
 
 ## Índice de búsqueda y acceso programático
 
 <ul>
   <li><a href="{{ site.base_url }}/search-index.json"><code>search-index.json</code></a> — índice de búsqueda del listado (pinyin / chino tradicional / sinónimos, con el campo de familia; generado por <code>build_search_index.py</code>)</li>
-  <li><a href="{{ site.base_url }}/api/"><strong>API v1</strong></a> &mdash; JSON de solo lectura: <a href="{{ site.base_url }}/api/v1/names.json"><code>api/v1/names.json</code></a> contiene 11.486 claves de nombres (nombres científicos, nombres chinos, sinónimos, géneros y familias, con <code>match</code> y candidatos ambiguos), <a href="{{ site.base_url }}/api/v1/species/coptotermes-formosanus.json"><code>api/v1/species/&lt;slug&gt;.json</code></a> devuelve un registro de especie o subespecie; los endpoints y campos están en la <a href="{{ site.base_url }}/api/">documentación de la API</a>, y <a href="{{ site.base_url }}/api/v1/index.json"><code>index.json</code></a> es la lista de endpoints legible por máquina.</li>
+  <li><a href="{{ site.base_url }}/es/api/"><strong>API v1</strong></a> &mdash; JSON de solo lectura: <a href="{{ site.base_url }}/api/v1/names.json"><code>api/v1/names.json</code></a> contiene 11.486 claves de nombres (nombres científicos, nombres chinos, sinónimos, géneros y familias, con <code>match</code> y candidatos ambiguos), <a href="{{ site.base_url }}/api/v1/species/coptotermes-formosanus.json"><code>api/v1/species/&lt;slug&gt;.json</code></a> devuelve un registro de especie o subespecie; los endpoints y campos están en la <a href="{{ site.base_url }}/es/api/">documentación de la API</a>, y <a href="{{ site.base_url }}/api/v1/index.json"><code>index.json</code></a> es la lista de endpoints legible por máquina.</li>
   <li><a href="{{ site.base_url }}/data/name-issues.json"><code>data/name-issues.json</code></a> — discrepancias de nombres y cola de revisión (tipo de incidencia, enlaces a registros externos, confianza del cotejo; <code>synonym_pairs</code> da, par a par, la relación entre nuestro nombre y el nombre aceptado que indica la base externa (sinónimo / diferencia de combinación), la dirección del nombre receptor (externo / nuestro / indeterminada), el veredicto de cada base y el estado de registro; <code>species_authority</code> alimenta la consulta en las páginas de especie; también en <a href="{{ site.base_url }}/downloads/isoptera-name-issues.csv">CSV</a> y en una <a href="{{ site.base_url }}/downloads/isoptera-synonym-pairs.csv">tabla por pares</a>)</li>
   <li><a href="{{ site.base_url }}/sitemap.txt">sitemap.txt</a> — todas las URL del sitio, una por línea</li>
   <li>Suscripción: <a href="{{ site.base_url }}/feed.xml">feed.xml (Atom)</a> · <a href="{{ site.base_url }}/feed.json">feed.json (JSON Feed)</a> · <a href="{{ site.base_url }}/changelog.atom">changelog.atom (historial de versiones)</a></li>
   <li>Descubrimiento de búsqueda: <a href="{{ site.base_url }}/opensearch.xml">opensearch.xml</a> (añadir el sitio como buscador del navegador; URL de consulta <code>/search/?q=…</code>)</li>
+</ul>
 
 <h2 id="authority">Cotejo con bases de datos externas</h2>
 
@@ -96,6 +97,4 @@ Caché actual (consultada el {{ A.meta.generated | slice: 0, 10 }}): de <strong>
   <li>Catálogo mundial: Blattodea Species File (<a href="https://cockroach.speciesfile.org">cockroach.speciesfile.org</a>, que absorbió el antiguo Isoptera Species File){% if site.data.bsf_links %}{% assign B = site.data.bsf_links.meta.counts %} &mdash; <strong>{{ B.valid }}</strong> nombres válidos y <strong>{{ B.synonym }}</strong> sinónimos emparejados automáticamente; <strong>{{ B.ambiguous }}</strong> dudosos y <strong>{{ B.missing }}</strong> no encontrados.{% endif %}</li>
   <li>Datos estructurados: las páginas de especie emiten JSON-LD schema.org <code>Taxon</code> + <code>BreadcrumbList</code> con <code>sameAs</code> a estos registros y <code>isPartOf</code> al Dataset del sitio.</li>
   <li><a href="{{ site.base_url }}/data/references.json"><code>data/references.json</code></a> &mdash; datos enriquecidos con Crossref de las 77 referencias (DOI, campos de Crossref, citas GB/T 7714 / APA / Vancouver, BibTeX / RIS / CSL-JSON).</li>
-</ul>
-
 </ul>

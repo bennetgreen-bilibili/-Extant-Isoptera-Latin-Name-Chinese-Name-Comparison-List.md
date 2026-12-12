@@ -27,7 +27,54 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes dolei",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角端部各节色深于基部 4 节；",
+     "触角 13 节，第 1 节长于第 2 节，第 2、3 节等长。"
+    ],
+    "color": [
+     "头壳黄褐色至橙黄色，前部色较淡，额部具或不具较淡的 V 形斑，各触角窝上方具圆形白斑；",
+     "唇基淡黄至黄色；",
+     "触角端部各节色深于基部 4 节；",
+     "前胸背板与头同色，具或不具淡 T 形斑；",
+     "翅淡黄褐色，前缘脉与径脉色较深。"
+    ],
+    "eyes": [
+     "复眼卵形，单眼近卵形且与复眼相接；",
+     "前胸背板具中缝，窄于头连复眼最宽处，前缘宽而浅凹，侧缘凸，后缘凹入；"
+    ],
+    "head": [
+     "头后缘均匀圆弧形，缺头缝；"
+    ],
+    "legs": [
+     "具爪间垫（arolium）。"
+    ],
+    "measurements": [
+     "量度（8 头）：头长至上颚侧基 0.85–0.91 mm（均 0.90 mm），头连复眼最宽 0.92–0.97 mm（均 0.95 mm），复眼最大径 0.28–0.33 mm，侧单眼最大径 0.10–0.13 mm。"
+    ],
+    "pronotum": [
+     "前胸背板与头同色，具或不具淡 T 形斑；",
+     "前胸背板具中缝，窄于头连复眼最宽处，前缘宽而浅凹，侧缘凸，后缘凹入；"
+    ],
+    "wings": [
+     "前翅前缘脉、径脉与径分脉骨化，径分脉向前缘具 5 条不分叉斜支，中脉在翅中部以外并入径分脉；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes dolei",
+  "source": {
+   "citation": "Bacchus S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7: 1–91.",
+   "id": "S0724",
+   "locator": "p. 49 / 0001-0097.txt"
+  },
+  "status": "ok",
+  "zh": "多尔堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-dolei/",
  "rank": "species",
  "subspecies": [],

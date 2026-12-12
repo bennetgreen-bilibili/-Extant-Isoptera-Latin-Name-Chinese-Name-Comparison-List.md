@@ -5,7 +5,7 @@ description: "机器可读的 JSON 结构化数据：入口 data/index.json 给�
 lang: zh-CN
 author: 班奈特格林
 date: 2026-10-17
-version: 2026.11.21
+version: 2026.12.11
 keywords: [白蚁, 等翅目, Isoptera, 结构化数据, JSON, 名录, 分类, Termitidae]
 permalink: /data/
 ---
@@ -44,31 +44,31 @@ permalink: /data/
 <ul>
   <li><a href="{{ site.base_url }}/data/mastotermitidae.json"><strong>澳白蚁科</strong> Mastotermitidae</a> — 1 属 · 1 种</li>
   <li><a href="{{ site.base_url }}/data/teletisoptera.json"><strong>远等翅类</strong> Teletisoptera（古白蚁科 / 草白蚁科 / 原白蚁科 / 胄白蚁科）</a> — 4 科 · 8 属 · 37 种</li>
-  <li><a href="{{ site.base_url }}/data/kalotermitidae.json"><strong>木白蚁科</strong> Kalotermitidae</a> — 23 属 · 479 种</li>
-  <li><a href="{{ site.base_url }}/data/neoisoptera-excl-termitidae.json"><strong>新等翅类（除白蚁科）</strong> Neoisoptera excl. Termitidae（沙白蚁科 / 鼻白蚁科 / 齿白蚁科 / 杆白蚁科 / 寡脉白蚁科 / 异白蚁科）</a> — 6 科 · 14 属 · 358 种</li>
+  <li><a href="{{ site.base_url }}/data/kalotermitidae.json"><strong>木白蚁科</strong> Kalotermitidae</a> — 23 属 · 480 种</li>
+  <li><a href="{{ site.base_url }}/data/neoisoptera-excl-termitidae.json"><strong>新等翅类（除白蚁科）</strong> Neoisoptera excl. Termitidae（沙白蚁科 / 鼻白蚁科 / 齿白蚁科 / 杆白蚁科 / 寡脉白蚁科 / 异白蚁科）</a> — 6 科 · 14 属 · 359 种</li>
 </ul>
 
 ## 白蚁科 Termitidae（18 亚科 · 逐亚科文件）
 
 <ul>
-  <li><a href="{{ site.base_url }}/data/termitidae/amitermitinae.json">弓白蚁亚科 Amitermitinae</a> — 14 属 · 193 种</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/apicotermitinae.json">尖白蚁亚科 Apicotermitinae</a> — 65 属 · 237 种</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/amitermitinae.json">弓白蚁亚科 Amitermitinae</a> — 14 属 · 194 种</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/apicotermitinae.json">尖白蚁亚科 Apicotermitinae</a> — 68 属 · 241 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/crepititermitinae.json">响白蚁亚科 Crepititermitinae</a> — 1 属 · 1 种</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/cubitermitinae.json">方白蚁亚科 Cubitermitinae</a> — 28 属 · 142 种</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/cubitermitinae.json">方白蚁亚科 Cubitermitinae</a> — 28 属 · 149 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/cylindrotermitinae.json">圆筒白蚁亚科 Cylindrotermitinae</a> — 2 属 · 9 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/engelitermitinae.json">恩格尔白蚁亚科 Engelitermitinae</a> — 1 属 · 1 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/foraminitermitinae.json">孔白蚁亚科 Foraminitermitinae</a> — 3 属 · 10 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/forficulitermitinae.json">剪白蚁亚科 Forficulitermitinae</a> — 1 属 · 1 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/macrotermitinae.json">大白蚁亚科 Macrotermitinae</a> — 12 属 · 373 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/microcerotermitinae.json">锯白蚁亚科 Microcerotermitinae</a> — 2 属 · 150 种</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/mirocapritermitinae.json">瘤白蚁亚科 Mirocapritermitinae</a> — 14 属 · 132 种</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/nasutitermitinae.json">象白蚁亚科 Nasutitermitinae</a> — 81 属 · 607 种</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/mirocapritermitinae.json">瘤白蚁亚科 Mirocapritermitinae</a> — 14 属 · 135 种</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/nasutitermitinae.json">象白蚁亚科 Nasutitermitinae</a> — 81 属 · 606 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/neocapritermitinae.json">新扭白蚁亚科 Neocapritermitinae</a> — 3 属 · 20 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/promirotermitinae.json">前奇白蚁亚科 Promirotermitinae</a> — 2 属 · 39 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/protohamitermitinae.json">始钩白蚁亚科 Protohamitermitinae</a> — 2 属 · 2 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/sphaerotermitinae.json">圆球白蚁亚科 Sphaerotermitinae</a> — 1 属 · 1 种</li>
   <li><a href="{{ site.base_url }}/data/termitidae/syntermitinae.json">聚白蚁亚科 Syntermitinae</a> — 22 属 · 105 种</li>
-  <li><a href="{{ site.base_url }}/data/termitidae/termitinae.json">白蚁亚科 Termitinae</a> — 23 属 · 106 种</li>
+  <li><a href="{{ site.base_url }}/data/termitidae/termitinae.json">白蚁亚科 Termitinae</a> — 23 属 · 107 种</li>
 </ul>
 
 ## 检索索引与程序化访问
@@ -80,6 +80,7 @@ permalink: /data/
   <li><a href="{{ site.base_url }}/sitemap.txt">sitemap.txt</a> — 全站 URL 清单（每行一个绝对 URL）</li>
   <li>订阅：<a href="{{ site.base_url }}/feed.xml">feed.xml（Atom）</a> · <a href="{{ site.base_url }}/feed.json">feed.json（JSON Feed）</a> · <a href="{{ site.base_url }}/changelog.atom">changelog.atom（版本记录）</a></li>
   <li>搜索发现：<a href="{{ site.base_url }}/opensearch.xml">opensearch.xml</a>（浏览器可把本站加为搜索引擎；检索地址 <code>/search/?q=…</code>）</li>
+</ul>
 
 <h2 id="authority">外部权威库对照</h2>
 
@@ -96,6 +97,4 @@ permalink: /data/
   <li>世界名录对照：Blattodea Species File（<a href="https://cockroach.speciesfile.org">cockroach.speciesfile.org</a>，已并入原 Isoptera Species File，由 TaxonWorks / TaxonPages 构建）{% if site.data.bsf_links %}{% assign B = site.data.bsf_links.meta.counts %}——已自动匹配 <strong>{{ B.valid }}</strong> 个有效名、<strong>{{ B.synonym }}</strong> 个异名，待人工核对或未收录 <strong>{{ B.ambiguous }}</strong> / <strong>{{ B.missing }}</strong> 个；物种页上自动匹配的条目标注「自动匹配」，人工核对后才标「已人工核对」，核对流程见仓库 <code>_tools/bsf对照/操作说明.md</code>{% endif %}</li>
   <li>结构化数据：物种页另有 schema.org <code>Taxon</code> + <code>BreadcrumbList</code> JSON-LD，<code>sameAs</code> 指向上述外部库条目，并通过 <code>isPartOf</code> 关联本站 Dataset 实体。</li>
   <li><a href="{{ site.base_url }}/data/references.json"><code>data/references.json</code></a> — 77 条参考文献的 Crossref 增强数据（DOI、Crossref 书目字段、GB/T 7714 式 / APA / Vancouver 引用、BibTeX / RIS / CSL-JSON）。</li>
-</ul>
-
 </ul>

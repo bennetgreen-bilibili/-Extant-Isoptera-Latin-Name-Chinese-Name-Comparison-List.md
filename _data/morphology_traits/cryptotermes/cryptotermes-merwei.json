@@ -1,10 +1,51 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 13–17 节，第 3 节等于或略长于第 2 节。"
+   ],
+   "color": [
+    "头淡黄褐色、黄褐色至橙黄色，前部较淡，额中央常具较淡 V 形斑，前侧角附近各具一圆斑；",
+    "唇基黄白色；",
+    "触角淡黄褐色且各节同色；",
+    "腹背板淡黄褐色；",
+    "翅明显染褐色，前部翅脉色较深。"
+   ],
+   "eyes": [
+    "复眼近圆形，单眼近或接触复眼；",
+    "前胸背板具中缝，宽等于、宽于或窄于头连复眼宽，前缘宽而浅凹，侧缘凸，后侧角宽圆，后缘微内弯。"
+   ],
+   "head": [
+    "头后缘均匀圆弧形，长明显大于宽，头缝微弱至明显；"
+   ],
+   "labrum": [
+    "上唇与前胸背板黄色；"
+   ],
+   "legs": [
+    "具爪间垫（arolium）。"
+   ],
+   "measurements": [
+    "量度（24 头）：头长至上颚侧基 0.91–1.04 mm（均 1.01 mm），头连复眼最宽 0.93–1.16 mm（均 1.10 mm），复眼最大径 0.26–0.36 mm，单眼最大径 0.07–0.13 mm。"
+   ],
+   "pronotum": [
+    "上唇与前胸背板黄色；",
+    "前胸背板具中缝，宽等于、宽于或窄于头连复眼宽，前缘宽而浅凹，侧缘凸，后侧角宽圆，后缘微内弯。"
+   ],
+   "wings": [
+    "翅明显染褐色，前部翅脉色较深。",
+    "前翅前缘脉、径脉与径分脉骨化，径分脉向前缘具 5–8 条简单或分叉支，中脉在翅远半部上弯并入径分脉；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "cryptotermes",
  "latin": "Cryptotermes merwei",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Bacchus S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7: 1–91.",
+  "id": "S0724",
+  "locator": "0001-0097.txt (pos 223584)"
+ },
+ "status": "ok",
  "zh": "默维堆砂白蚁"
 }

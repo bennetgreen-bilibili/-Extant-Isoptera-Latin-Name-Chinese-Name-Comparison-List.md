@@ -31,7 +31,61 @@
  },
  "isTypeSpecies": false,
  "latin": "Pericapritermes dumicola",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2、4 节等长（第 4 节较细），第 5 节长于第 3 节；"
+    ],
+    "color": [
+     "头黄色并具褐色中纵线，上颚深褐色，上唇淡黄色，触角褐色；",
+     "前胸背板黄色、周缘色较深；",
+     "腹部与足淡黄色、被多数粗褐色毛。"
+    ],
+    "head": [
+     "头长方形，长为宽的 2 倍，向前略宽，后缘平圆；"
+    ],
+    "labrum": [
+     "上唇仅微不对称，前缘平直、前角尖，两侧前半直或微凸、后半向较窄的前唇基收束；"
+    ],
+    "mandibles": [
+     "上颚大而粗壮，左上颚中部向上折曲、端圆，右上颚扁平、端尖。"
+    ],
+    "measurements": [
+     "头长方形，长为宽的 2 倍，向前略宽，后缘平圆；",
+     "量度（5 头）：头连上颚长 4.45–4.63 mm（正模 4.60 mm），头长 2.73–2.82 mm，头宽 1.40–1.46 mm，左上颚长 1.82–1.91 mm，前胸背板宽 0.86–0.95 mm、长 0.41–0.45 mm，后足胫节长 1.28–1.32 mm。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，前后叶成锐角上折、侧叶下弯，前缘中央具明显小缺刻，后缘轻度凹入。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节，第 2、3、4 节均较小；"
+    ],
+    "color": [
+     "小型而色淡；"
+    ],
+    "head": [
+     "头卵形，后唇基小而穹隆；"
+    ],
+    "measurements": [
+     "头宽约 2.09 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "pericapritermes",
+  "latin": "Pericapritermes dumicola",
+  "source": {
+   "citation": "Proceedings of the Royal Entomological Society of London, Series B: Taxonomy, Vol. 23 (1954).",
+   "id": "S0743",
+   "locator": "part-002.txt (pos 113014)"
+  },
+  "status": "ok",
+  "zh": "栖丛近扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pericapritermes-dumicola/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,13 @@
+{
+ "note": "Adapted from the original soldier and worker description and 14-soldier measurements in Cancello (1987).",
+ "sections": [
+  {
+   "label": "Soldier",
+   "text": "Monomorphic. Head capsule whitish yellow to yellow (paler posteriorly), nasus paler proximally grading to pale brown or dark brown at tip, antennae darker than head and paler than nasus, abdomen very pale and translucent (showing digestive tube); head slightly elongated in dorsal view, wider posteriorly than at antennal level; in profile hind margin circular with a depression before a hump leading to the straight conical nasus (tip very slightly bent downward); head surface rugose and hairless, nasus rugose with 4 bristles and a few very short hairs at tip; labrum short and wide, not three-lobed, with 2 bristles; mandibles vestigial; antennae 13-segmented (3rd longest); pronotum anterior lobe rounded, barely or not emarginate; tibiae with 7–10 spines, tibial spurs 2:2:2. Measurements (n = 14): head length to tip of nasus 1.84–2.03 mm, head length to lower base of nasus 0.81–0.90 mm, head width 0.65–0.75 mm (0.56–0.62 mm at antennae), nasus base width 0.25–0.31 mm, pronotum width 0.44–0.52 mm, hind tibia length 1.19–1.31 mm."
+  },
+  {
+   "label": "Worker",
+   "text": "Monomorphic. Paler than soldier (head, antennae, pronotum, and legs yellowish white; abdomen very pale and translucent); head rounded with scattered long bristles and very short hairs; antennae 13–14-segmented (1st longest, 2nd–4th subequal, 5th and following longer); pronotum slightly emarginate."
+  }
+ ]
+}

@@ -1,34 +1,47 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "alate": {
-   "mandibles": [
-    "右上颚第二缘齿退化为一小丘，与 Duplidentitermes 相同。"
-   ]
-  },
   "soldier": {
+   "antennae": [
+    "触角 14 节，第 2 节长于第 3 节，第 4 节长于第 3 节，第 5 节略长于第 4 节。"
+   ],
+   "color": [
+    "体污赭黄色，头赭铁锈色或栗褐色、前部色更深，上颚除基部外黑色。"
+   ],
+   "fontanelle": [
+    "头厚，长大于宽，两侧近平行，后角圆，背面微凸，囟极小、周缘具极短刚毛且几乎不隆起；"
+   ],
+   "head": [
+    "上颚短于头宽且颇粗壮，端部微细而微弯、尖端较锐；"
+   ],
+   "labrum": [
+    "上唇短、除横方形基部外近三角形，端部前具约 14 根刚毛；"
+   ],
    "legs": [
-    "前足基节纵脊很似 Duplidentitermes，仅因有一微弯的内向延伸而略更明显。",
-    "前足腿节短粗，与 Duplidentitermes 同；"
+    "前足基节外缘中部具宽短瘤突，前足胫节外端距较短而内端距粗长，中后足胫节距粗壮；"
    ],
    "mandibles": [
-    "上颚的齿较 Hoplognathotermes 与 Duplidentitermes 不显著，但左颚具 2 枚分离较开的齿，似与 Duplidentitermes 左颚的双尖齿同源。"
+    "上颚短于头宽且颇粗壮，端部微细而微弯、尖端较锐；"
+   ],
+   "measurements": [
+    "量度：体长 8.2 mm，头长 3.0 mm，头宽 2.2 mm，上颚长 1.38 mm，触角长 1.95 mm，前胸背板宽 1.17 mm。"
+   ],
+   "pilosity": [
+    "头厚，长大于宽，两侧近平行，后角圆，背面微凸，囟极小、周缘具极短刚毛且几乎不隆起；",
+    "上唇短、除横方形基部外近三角形，端部前具约 14 根刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板前叶前缘中央深凹；"
    ]
   }
  },
- "diagnosis": [
-  "与 Hoplognathotermes、Duplidentitermes 近缘。",
-  "兵蚁上颚的齿较二者不显著，但左颚具 2 枚分离较开的齿，似与 Duplidentitermes 的双尖齿同源；",
-  "前足基节脊与 Duplidentitermes 很相似，仅因向内侧微弯延伸而略更明显；",
-  "前足腿节短粗，与 Duplidentitermes 同，而明显不同于 Firmitermes、Hoplognathotermes 与 Acutidentitermes 细长的前足腿节。",
-  "有翅成虫右上颚第二缘齿退化为小丘。"
- ],
+ "diagnosis": [],
  "genus": "allognathotermes",
  "latin": "Allognathotermes hypogeus",
  "source": {
-  "citation": "Emerson A. E. 1959. The African termite genera Firmitermes, Hoplognathotermes, Acutidentitermes, Duplidentitermes, and Heimitermes (Termitidae, Termitinae). American Museum Novitates 1947: 1–43.",
-  "id": "S0034",
-  "locator": "pp. 25–27（Duplidentitermes 属征中的对比段落）"
+  "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "part-001.txt (pos 59040)"
  },
  "status": "ok",
  "zh": "地下异颚白蚁"

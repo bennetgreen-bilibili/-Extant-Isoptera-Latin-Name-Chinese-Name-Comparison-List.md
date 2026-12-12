@@ -1,0 +1,21 @@
+{
+ "zh_name": "指示漠白蚁",
+ "sections": [
+  {
+   "label": "兵蚁",
+   "text": "体淡黄白至乳白色，头赭黄色，上颚端半部黑色；头略长于宽，额部在头腺开口上方微隆并向下倾斜，头腺较大；上颚略长于头，渐细，端微弯，内缘中点略前方具 1 枚极小的尖齿；触角 14 节；上唇较长，前端略收窄而圆；前胸背板前叶发达且上翘，前缘无凹刻。量度：体长 4.5 mm，头连上颚长 2.14 mm，头宽 0.74 mm，上颚长 1.20 mm，触角长 1.30 mm，后足胫节长 0.76 mm。"
+  },
+  {
+   "label": "工蚁",
+   "text": "体草黄色，头淡黄白色，腹部因肠道内容物呈灰斑状；头略宽于长，后唇基大而隆起；触角 14 节，第 4 节略短于或等于第 3 节；前胸背板前叶中央微具浅缺刻。量度：体长 4.0 mm，头长 0.78 mm，头宽 0.83 mm，触角长 1.30 mm，后足胫节长 0.68 mm。"
+  }
+ ],
+ "note": "据 Silvestri (1911) 原始属（模式种）及种拉丁文描述改写。",
+ "sources": [
+  {
+   "id": "S0688",
+   "citation": "Silvestri F. 1911. Nuove Termiti della Tunisia. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 6: 105–109.",
+   "locator": "pp. 108–109 / 0001-0006.txt"
+  }
+ ]
+}

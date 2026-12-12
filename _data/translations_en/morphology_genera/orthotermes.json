@@ -1,0 +1,17 @@
+{
+ "note": "Translated and adapted from the original Latin genus description (GEN. Orthotermes nov.) in Silvestri (1914); minor OCR letter errors in the Latin text (e.g. coneava, calearibus) were read against standard morphology terms.",
+ "sections": [
+  {
+   "label": "Diagnostic characters",
+   "text": "Closely related to Basidentitermes Holmgren, but clearly distinguished by the shape of the soldier head."
+  },
+  {
+   "label": "Soldier",
+   "text": "Head almost twice as long as wide, rectangular, rather convex above; frons anteriorly slightly elevated at the level of the antennae with a median concave depression, truncated almost perpendicularly a short distance from the depression; fontanelle rather large, opening at the middle of the posterior face of the depression and surrounded by fairly numerous setae; frontal gland rather large; labrum longer than wide, subrectangular, anterior angles narrowed and somewhat produced; mandibles slightly longer than head width, rather robust, gradually slightly attenuated, distal portion gently curved; left mandible with a rather long, robust, acute basal tooth and a deep prebasal notch (forming a prebasal tooth); right mandible with a rounded basal angle and a very small prebasal notch; antennae 13-segmented, first segment slightly elongate (about one-third longer than its apical width). Pronotum small, less than half as wide as head, anterior lobe small. Outer margin of fore coxa armed with several spines; tibial spur formula 3:2:2, middle tibia also armed with 2 robust outer distal spines slightly separated from each other. Abdominal styli not evident."
+  },
+  {
+   "label": "Worker",
+   "text": "Head subcircular with a few dorsal setae; clypeus well inflated, each half about as long as wide with a short submedian dorsal seta; antennae 15-segmented; legs similar to those of the soldier; styli minute, tuberculiform."
+  }
+ ]
+}

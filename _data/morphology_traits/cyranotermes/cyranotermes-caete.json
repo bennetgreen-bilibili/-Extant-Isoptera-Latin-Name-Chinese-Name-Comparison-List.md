@@ -1,24 +1,60 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
+   "antennae": [
+    "背观头壳略长，后部宽于触角处；",
+    "触角 13 节（第 3 节最长）；"
+   ],
+   "color": [
+    "头壳淡黄白至黄色（后部较淡），象鼻基部色淡、向端部渐深至淡褐至深褐色，触角深于头、浅于鼻，腹部极淡半透明（可透见消化道）；"
+   ],
    "head": [
-    "头壳背视狭窄、卵形；",
-    "检索表中本属与头壳甚宽圆、额管近圆柱形且基部窄的 Anhangatermes 互为对应条目。"
+    "背观头壳略长，后部宽于触角处；",
+    "侧观头后缘圆形，鼻基前具一凹陷与隆突，象鼻圆锥形、端极微下弯；",
+    "头壳与象鼻表面粗糙，头壳光裸无毛，象鼻端具 4 根刚毛及少数极短毛；"
+   ],
+   "labrum": [
+    "上唇短宽非三叶状，具 2 根刚毛；"
+   ],
+   "legs": [
+    "胫节具 7–10 枚刺，胫节距 2:2:2。"
+   ],
+   "measurements": [
+    "量度（n = 14）：侧观头连鼻长 1.84–2.03 mm，头长至鼻下基 0.81–0.90 mm，头宽 0.65–0.75 mm（触角处宽 0.56–0.62 mm），鼻基宽 0.25–0.31 mm，前胸背板宽 0.44–0.52 mm，后足胫节长 1.19–1.31 mm。"
+   ],
+   "pilosity": [
+    "上唇短宽非三叶状，具 2 根刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板前叶圆、前缘中央几无凹刻；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13–14 节（第 1 节最长，第 2–4 节近等长，第 5 节及以后较长）；"
+   ],
+   "color": [
+    "色较兵蚁更淡（头、触角、前胸背板及足黄白色，腹部极淡半透明）；"
+   ],
+   "head": [
+    "头圆形，具稀疏长刚毛与极短毛；"
+   ],
+   "pilosity": [
+    "头圆形，具稀疏长刚毛与极短毛；"
+   ],
+   "pronotum": [
+    "前胸背板略具凹刻。"
    ]
   }
  },
- "diagnosis": [
-  "兵蚁头壳狭、卵形，额管锥形且基部粗；",
-  "与之相对，Anhangatermes 头壳甚宽而圆、额管近圆柱状且基部窄。",
-  "该对比即 Neotropical 兵蚁检索表中本属所处的位置。"
- ],
+ "diagnosis": [],
  "genus": "cyranotermes",
  "latin": "Cyranotermes caete",
  "source": {
-  "citation": "Constantino R. 1999. Chave ilustrada para identificação dos gêneros de cupins (Insecta: Isoptera) que ocorrem no Brasil. Papéis Avulsos de Zoologia 40(25): 387–448. https://doi.org/10.11606/0031-1049.1997.40.p387-448",
-  "id": "S0048",
-  "locator": "Chave para soldados, casal 14（p. 387–448）；图 101–102"
+  "citation": "Cancello E. M. 1987. Observation on Cyranotermes Araújo, with a description of C. caete, new species. (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia 36(21): 251–255.",
+  "id": "S0820",
+  "locator": "pp. 254–255 / full.txt"
  },
  "status": "ok",
  "zh": "卡埃特巨鼻白蚁"

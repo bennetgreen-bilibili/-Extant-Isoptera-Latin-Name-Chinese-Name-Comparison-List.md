@@ -48,7 +48,59 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes rusti",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "骨化区深黑色；",
+     "胫节深褐至黑色（仅末端色淡），跗节淡黄色；",
+     "翅透明至淡褐色。"
+    ],
+    "eyes": [
+     "复眼近圆形（径 0.24–0.28 mm），单眼极近复眼（单复眼距 28.76–47.34 µm，短于复眼至触角窝距）；"
+    ],
+    "head": [
+     "头长至唇基略大于头宽；"
+    ],
+    "measurements": [
+     "头长至唇基略大于头宽；",
+     "量度（表 3，♀ n = 4、♂ n = 3）：头长至唇基 1.23–1.29 mm，头宽 1.14–1.25 mm，前胸背板长 0.59–0.68 mm、宽 0.99–1.06 mm，前翅长 10.26–11.20 mm（♀ 10.52–11.20、♂ 10.26–10.35），后翅长 9.79–11.02 mm。"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "体色淡黄至黄色（近 R. hesperus，浅于 R. tibialis）；"
+    ],
+    "head": [
+     "头两侧缘平行，头长（不连上颚）为头宽的 1.62–1.81 倍、为左上颚长的 1.63–1.99 倍；"
+    ],
+    "mandibles": [
+     "头两侧缘平行，头长（不连上颚）为头宽的 1.62–1.81 倍、为左上颚长的 1.63–1.99 倍；",
+     "左上颚外缘呈 S 形弯曲；"
+    ],
+    "measurements": [
+     "量度（n = 29，表 2）：头长（不连上颚）1.97–2.54 mm（均 2.31），头宽 1.21–1.53 mm（均 1.35），左上颚长 1.12–1.35 mm（正文中作 1.12–1.38 mm，均 1.25），后颏最宽 0.53–0.66 mm、最狭 0.19–0.38 mm，前胸背板长 0.60–0.77 mm、宽 0.90–1.15 mm。"
+    ],
+    "postmentum": [
+     "后颏最宽处为最狭处的 1.58–2.39 倍；"
+    ],
+    "pronotum": [
+     "前胸背板前缘与后缘中央均具凹刻。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes rusti",
+  "source": {
+   "citation": "Chen J. T.-C. et al. 2025. Description of a new species of subterranean termite in the genus Reticulitermes (Blattodea: Heterotermitidae) from southern California. Annals of the Entomological Society of America, saaf019.",
+   "id": "S0514",
+   "locator": "Taxonomy & Tables 2–3 / full.txt"
+  },
+  "status": "ok",
+  "zh": "鲁斯特散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-rusti/",
  "rank": "species",
  "subspecies": [],

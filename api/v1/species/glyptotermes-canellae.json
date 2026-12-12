@@ -27,7 +27,67 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes canellae",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头中褐色，前胸背板及前翅鳞浅褐色（活体栗褐色），后唇基透明，上唇及足浅橙褐色；",
+     "复眼中小、深灰色、椭圆形；"
+    ],
+    "eyes": [
+     "复眼中小、深灰色、椭圆形；",
+     "单眼橙色近圆形，距复眼约为其直径的 1/5；"
+    ],
+    "head": [
+     "头顶侧观具约 12 根中等长刚毛；"
+    ],
+    "legs": [
+     "具爪间垫（arolia）。"
+    ],
+    "measurements": [
+     "量度（n = 12，表 1）：头长至上唇端 1.30–1.40 mm（均 1.36），头长至上颚侧基 0.58–0.79 mm，头宽 1.14–1.19 mm（均 1.18），复眼径 0.25–0.28 mm，单眼长 0.09–0.11 mm，前胸背板中长 0.53–0.60 mm、宽 1.00–1.11 mm，后足胫节长 0.79–0.91 mm，前翅自肩缝长 6.24–6.80 mm（均 6.57）、宽 1.68–1.93 mm。"
+    ],
+    "pilosity": [
+     "头顶侧观具约 12 根中等长刚毛；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 12 节（2>3<4<5）；"
+    ],
+    "color": [
+     "侧观头色由颈缘浅橙色渐变至额部深褐色，上颚与额同色；"
+    ],
+    "head": [
+     "头壳远长于宽、宽约等于高，背观后部宽于颊角处；",
+     "无额角（侧观额基仅极微隆起），额部深双叶状且表面具皱纹，额沟伸至额中部，头顶与额面夹角约 90°；"
+    ],
+    "mandibles": [
+     "上颚粗壮，约占头全长 1/3，基部 1/4 处具角状隆突、无毛；"
+    ],
+    "measurements": [
+     "量度（n = 2，表 2）：头长至上颚侧基 1.81–1.88 mm（均 1.84），头宽 1.32–1.42 mm（均 1.37），头高 1.19 mm，左上颚长 1.18–1.23 mm（均 1.20），后颏长 1.12 mm（最宽 0.49–0.53、最狭 0.35–0.39 mm），前胸背板中长 0.58–0.60 mm（最大长 0.72–0.74 mm）、宽 1.23–1.30 mm，后足胫节长 0.88 mm。"
+    ],
+    "postmentum": [
+     "后颏后缘狭于中部；"
+    ],
+    "pronotum": [
+     "前胸背板宽超长 2 倍，前、后缘均匀弯曲近平行；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes canellae",
+  "source": {
+   "citation": "Scheffrahn R. H. 2021. The termite genus Glyptotermes (Isoptera, Kalotermitidae) from Paraguay. ZooKeys 1059: 23–33.",
+   "id": "S0474",
+   "locator": "Redescription & Tables 1–2 / full.txt (DOI 10.3897/zookeys.1059.70500)"
+  },
+  "status": "ok",
+  "zh": "卡内尔树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-canellae/",
  "rank": "species",
  "subspecies": [],

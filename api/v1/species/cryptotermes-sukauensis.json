@@ -27,7 +27,57 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes sukauensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {},
+   "soldier": {
+    "antennae": [
+     "触角、上唇、腹背板与足色淡；",
+     "头每侧具 1 对叶状突（较小者位于后唇基侧缘、触角窝前方，较大者位于触角窝下方）；",
+     "触角 12–14 节，第 2 节长于第 3 节、约为第 4 节的 1.5–2 倍，第 5–14 节依次渐长；"
+    ],
+    "color": [
+     "头壳红褐色，额部与额脊黑色；",
+     "上颚深红褐色；",
+     "前胸背板淡黄色，前叶褐色带红晕。"
+    ],
+    "eyes": [
+     "复眼较大、卵形；"
+    ],
+    "head": [
+     "头壳强烈截头状（phragmotic），厚，长略大于宽；",
+     "头顶在额脊后方中央凹陷；",
+     "上颚基隆起弱，端部内弯，长略超头壳长之半（颚头指数 0.54–0.58）；"
+    ],
+    "labrum": [
+     "触角、上唇、腹背板与足色淡；",
+     "头散生稀疏长短刚毛，上唇端具数根短毛与 2 根长毛。",
+     "上唇宽几为长 2 倍，两侧平行，前侧缘收束成狭圆端。"
+    ],
+    "mandibles": [
+     "上颚基隆起弱，端部内弯，长略超头壳长之半（颚头指数 0.54–0.58）；",
+     "左上颚具 2 枚发达缘齿（第 1 齿长于第 2 齿，第 2 齿基宽），右上颚具 2 枚发达缘齿（第 1 齿后缘凹）。"
+    ],
+    "pilosity": [
+     "头散生稀疏长短刚毛，上唇端具数根短毛与 2 根长毛。"
+    ],
+    "pronotum": [
+     "前胸背板窄于头，前缘具细锯齿并呈宽 V 形，前侧角狭圆。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes sukauensis",
+  "source": {
+   "citation": "Bacchus S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7: 1–91.",
+   "id": "S0724",
+   "locator": "p. 75 / 0001-0097.txt (转引 Thakur 1980)"
+  },
+  "status": "ok",
+  "zh": "苏高堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-sukauensis/",
  "rank": "species",
  "subspecies": [],

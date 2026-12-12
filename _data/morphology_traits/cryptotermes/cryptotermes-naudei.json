@@ -1,10 +1,46 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 13–16 节，第 2 节长于第 3 节，第 4、5 节近等且短于第 3 或第 6 节。"
+   ],
+   "color": [
+    "头壳黄褐色至近红褐色，前部明显较淡；",
+    "唇基黄白色；",
+    "触角、前胸背板与腹背板黄至黄褐色；",
+    "腹板淡黄色；",
+    "翅膜微染淡褐，前部翅脉色深，中脉与肘脉无色素。"
+   ],
+   "eyes": [
+    "复眼与单眼卵形至近圆形，单眼与复眼相接；"
+   ],
+   "head": [
+    "头壳后缘均匀圆弧形，头缝明显；"
+   ],
+   "legs": [
+    "胫节与跗节深于腿节；",
+    "具爪间垫（arolium）。"
+   ],
+   "measurements": [
+    "量度（14 头）：头长至上颚侧基 0.92–1.01 mm（均 0.97 mm），头连复眼最宽 0.96–1.04 mm（均 1.00 mm），复眼最大径 0.29–0.34 mm，单眼最大径 0.10–0.16 mm，前胸背板最大长 0.68–0.81 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘微凹，两侧微凸至近平行，后缘微凹；"
+   ],
+   "wings": [
+    "前翅径分脉具 5 条不分叉支，中脉与肘脉弱且未骨化，中脉在翅中部以外并入径分脉；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "cryptotermes",
  "latin": "Cryptotermes naudei",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Bacchus S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7: 1–91.",
+  "id": "S0724",
+  "locator": "0001-0097.txt (pos 233657)"
+ },
+ "status": "ok",
  "zh": "诺代堆砂白蚁"
 }

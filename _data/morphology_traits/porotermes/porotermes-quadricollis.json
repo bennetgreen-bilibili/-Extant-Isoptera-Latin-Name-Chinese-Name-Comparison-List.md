@@ -1,45 +1,56 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "alate": {
    "antennae": [
-    "种级（P. adamsoni）：触角 15 至 17 节；"
+    "触角粗壮、向端部渐细，19 节（第 3 节为第 2 节长之半，第 4 节长于第 3 节，第 5 节长于第 4 节）；"
+   ],
+   "color": [
+    "全体红褐色（黄褐色），翅透明、前缘脉黄褐色；"
+   ],
+   "legs": [
+    "足短粗，胫节距 3:3:3。"
    ],
    "measurements": [
-    "连翅体长 14–15 mm，体长 7–8 mm。"
+    "量度：体长连翅 22 mm，头宽 2.0 mm，触角长 2.1 mm，前胸背板长 1.1 mm、宽 2.15 mm，前翅长 20.5 mm，后翅长 19.5 mm，后足胫节长 1.5 mm。"
+   ],
+   "pronotum": [
+    "前胸背板近长方形，宽近为长的 2 倍，后角圆；"
+   ],
+   "wings": [
+    "前翅鳞大，盖过后翅基部；"
    ]
   },
   "soldier": {
    "antennae": [
-    "种级（P. adamsoni）：触角 16 至 18 节；"
+    "触角 17–19 节；"
    ],
-   "head": [
-    "前胸背板宽约为头宽的 1.5 倍。"
+   "color": [
+    "头铁锈色、前端沥青黑色，上颚沥青黑色，余体淡黄白色；",
+    "眼灰色并具黑色素；"
+   ],
+   "labrum": [
+    "上唇短、长方形；"
    ],
    "mandibles": [
-    "上颚粗壮，三个种的齿式相同；"
+    "上颚较长而细直，端微内弯而尖，右上颚具 2 齿（1 枚近基部，1 枚远位于端后），左上颚近端部具 1 枚尖齿、内缘中部具 1 枚齿；"
+   ],
+   "measurements": [
+    "量度：19 节触角型体长 10 mm，头长 3.5 mm，头宽 3.0 mm，上颚长 2.5 mm，触角长 3.0 mm，后足胫节长 1.6 mm；",
+    "17 节触角型体长 8 mm，头长 3.0 mm，头宽 2.5 mm，上颚长 2.1 mm。"
    ],
    "pronotum": [
-    "前胸背板宽约为头宽的 1.5 倍。"
-   ]
-  },
-  "worker": {
-   "wings": [
-    "本亚科无真正的工蚁品级，工蚁职能由有翅成虫（可能还有兵蚁）的未成熟阶段承担；"
+    "前胸背板短宽，前缘略凹，前角尖，两侧斜截，后角宽圆。"
    ]
   }
  },
- "diagnosis": [
-  "原文给出的亚科属检索：有翅成虫无单眼、无 empodium（爪间突）、尾须 5 节者为本属，而有单眼、有 empodium、尾须 2 节者为 Calotermes；",
-  "兵蚁尾须长、5 节者为本属，尾须短、2 节者为 Calotermes。",
-  "兵蚁外形易与胄白蚁属（Stolotermes）混淆，但后者体型小、头与体更扁、前胸背板小而成心形、眼具小眼面。"
- ],
+ "diagnosis": [],
  "genus": "porotermes",
  "latin": "Porotermes quadricollis",
  "source": {
-  "citation": "Hill, G. F. 1926. The genus Porotermes (Isoptera). Proceedings of the Royal Society of Victoria, N.S. 38: 143–149.",
-  "id": "S0045",
-  "locator": "p. 144 (检索表、与 Stolotermes 对比、工蚁品级说明)"
+  "citation": "Silvestri F. 1903. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'America meridionale. Redia 1: 1–234.",
+  "id": "S0766",
+  "locator": "pp. 18–20 / part-001.txt"
  },
  "status": "ok",
  "zh": "方颈洞白蚁"

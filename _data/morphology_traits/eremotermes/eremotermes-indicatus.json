@@ -1,61 +1,54 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
    "antennae": [
-    "触角 14 节。"
+    "触角 14 节；"
    ],
-   "fontanelle": [
-    "头如 Mirotermes，短柱状，具一明显、圆钝的额突，额突之下为相当大的囟孔；",
-    "头被毛，囟周围毛较密；",
-    "囟腺很大，向后伸达颈后。"
+   "color": [
+    "体淡黄白至乳白色，头赭黄色，上颚端半部黑色；"
+   ],
+   "head": [
+    "头略长于宽，额部在头腺开口上方微隆并向下倾斜，头腺较大；"
    ],
    "labrum": [
-    "上唇三角形（不似 Mirotermes 的二裂）。"
-   ],
-   "legs": [
-    "胫节 2 端距；"
+    "上唇较长，前端略收窄而圆；"
    ],
    "mandibles": [
-    "上颚长杆状，端部仅微内弯，左右对称；",
-    "上颚基部很长，与其余部分等长；"
+    "上颚略长于头，渐细，端微弯，内缘中点略前方具 1 枚极小的尖齿；"
    ],
-   "pilosity": [
-    "头被毛，囟周围毛较密；"
+   "measurements": [
+    "量度：体长 4.5 mm，头连上颚长 2.14 mm，头宽 0.74 mm，上颚长 1.20 mm，触角长 1.30 mm，后足胫节长 0.76 mm。"
    ],
    "pronotum": [
-    "前胸背板鞍形。"
-   ],
-   "wings": [
-    "腹部很粗、几近球形，腹侧如膨大的袋状翅伸出；"
+    "前胸背板前叶发达且上翘，前缘无凹刻。"
    ]
   },
   "worker": {
    "antennae": [
-    "触角相对短、节密，14 节；"
+    "触角 14 节，第 4 节略短于或等于第 3 节；"
    ],
-   "mandibles": [
-    "上颚第一齿略大于第二齿；"
+   "color": [
+    "体草黄色，头淡黄白色，腹部因肠道内容物呈灰斑状；"
+   ],
+   "head": [
+    "头略宽于长，后唇基大而隆起；"
+   ],
+   "measurements": [
+    "量度：体长 4.0 mm，头长 0.78 mm，头宽 0.83 mm，触角长 1.30 mm，后足胫节长 0.68 mm。"
    ],
    "pronotum": [
-    "前胸背板鞍形，腹部相当粗。"
+    "前胸背板前叶中央微具浅缺刻。"
    ]
   }
  },
- "diagnosis": [
-  "有翅成虫未知（仅知若虫）。",
-  "兵蚁头形如 Mirotermes，短柱状，具一明显而圆的额突，其下为相当大的囟孔；",
-  "上唇三角形而非二裂；",
-  "上颚长杆状、对称，中部具 1 枚内向并微后指的锐齿；",
-  "触角 14 节；",
-  "前胸背板鞍形，腹部很粗、近球形，足短，胫节 2 端距。"
- ],
+ "diagnosis": [],
  "genus": "eremotermes",
  "latin": "Eremotermes indicatus",
  "source": {
-  "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
-  "id": "S0033",
-  "locator": "pp. 95–96（Gattung Eremotermes；Imago unbekannt、Soldat、Arbeiter）"
+  "citation": "Silvestri F. 1911. Nuove Termiti della Tunisia. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 6: 105–109.",
+  "id": "S0688",
+  "locator": "pp. 108–109 / 0001-0006.txt"
  },
  "status": "ok",
  "zh": "指示漠白蚁"

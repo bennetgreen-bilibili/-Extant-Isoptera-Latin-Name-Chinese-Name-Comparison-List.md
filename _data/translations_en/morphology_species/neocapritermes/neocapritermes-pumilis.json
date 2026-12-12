@@ -1,0 +1,13 @@
+{
+ "note": "Adapted from the original soldier and worker description in Constantino (1991).",
+ "sections": [
+  {
+   "label": "Soldier",
+   "text": "Head orange, pronotum and legs yellow, abdomen pale yellow; head elongated with straight parallel sides, slight constriction behind antennae, and numerous short bristles on top and sides; labrum short, anterior margin almost straight with 1 median bristle; mandibles strongly curved and twisted, apex of left mandible blunt, apex of right slender in profile; antennae 15-segmented (1st longest, 2nd > 3rd, 4th and 5th shortest); pronotum anterior margin strongly emarginate, posterior rounded; metanotum posterior margin with slight incision; middle tibia with 2–3 outer spines; tibial spurs 3:2:2."
+  },
+  {
+   "label": "Worker",
+   "text": "Head yellow-white, legs and abdomen whitish; head rounded with 6 bristles on top; postclypeus moderately inflated and hairless; labrum with 6 medium bristles; abdomen elongated; middle tibia with 2 spines on outer margin."
+  }
+ ]
+}

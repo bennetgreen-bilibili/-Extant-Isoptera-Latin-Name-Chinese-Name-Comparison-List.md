@@ -1,10 +1,27 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "genus",
+ "castes": {
+  "alate": {},
+  "soldier": {
+   "mandibles": [
+    "上颚刃部并非必然强烈弯曲，可在微弯至强烈弯曲之间变化；",
+    "上颚刃部较长的种类，其弯曲程度似更明显。"
+   ]
+  },
+  "worker": {
+   "head": [
+    "头部可呈圆形，不限于梯形。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "onkotermes",
  "latin": "Onkotermes brevicorniger",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Torales G. J.; Fontes L. R. 2008. Onkotermes corochus, a new species of termite from Argentina (Isoptera, Termitidae, Termitinae). Sociobiology 52(3): 471–484.",
+  "id": "S0573",
+  "locator": "p. 472 / 0001-0014.txt"
+ },
+ "status": "ok",
  "zh": "短角倒钩白蚁"
 }

@@ -5,7 +5,7 @@ description: "按拉丁学名、中文正名、异名、属名或科名读取现
 lang: zh-CN
 author: 班奈特格林
 date: 2026-11-26
-version: 2026.11.21
+version: 2026.12.11
 keywords: [白蚁, 等翅目, Isoptera, API, JSON, 学名, 中文名, 分类]
 permalink: /api/
 single_lang: true
@@ -16,7 +16,7 @@ single_lang: true
 名录的只读 JSON 接口，按名称、分类层级或 slug 读取数据。文件在构建时生成，由 GitHub Pages 直接返回，不经过应用服务器。
 
 - 基址：`https://termite-extant-isoptera.org/api/v1/`
-- 版本：`2026.11.21`，与名录数据版本一致
+- 版本：`{{ site.dataset.version }}`，与名录数据版本一致
 - 许可：CC BY 4.0，引用方式见下文
 - 认证：无；响应带 `Access-Control-Allow-Origin: *`，浏览器可直接跨域读取
 - 缓存：由 GitHub Pages CDN 提供，`Cache-Control: max-age=600`
@@ -66,7 +66,7 @@ def normalize(name):
 | `subfamily` | 亚科 | `slug`、`page` |
 | `ambiguous` | 同一键命中多个分类单元 | `candidates` |
 
-键不存在表示名录未收录该名称。`ambiguous` 不会擅自选一个：`candidates` 列出全部候选，由调用方决定。中文名「阿马尼」同时对应两种锯白蚁，是站内真实存在的重名。
+键不存在表示名录未收录该名称。`ambiguous` 不会擅自选一个：`candidates` 列出全部候选，由调用方决定。中文名「阿马尼」同时对应两种土白蚁（*Odontotermes amanicus* 与 *Odontotermes amaniensis*），是站内真实存在的重名。
 
 查找表还收录了两类变体：学名加命名人（如 `coptotermes formosanus shiraki, 1909`），以及去掉亚属括号的写法（如 `coptotermes changtaiensis` 可命中 `Coptotermes (Polycrinitermes) changtaiensis`）。
 
@@ -112,7 +112,7 @@ def normalize(name):
 ```json
 {
   "apiVersion": "1",
-  "version": "2026.11.21",
+  "version": "2026.12.11",
   "counts": {"clades": 6, "families": 13, "subfamilies": 18, "genera": 326, "species": 3021, "subspecies": 68},
   "clades": [{"id": "isoptera", "latin": "Extant Isoptera", "zh": "现存等翅下目", "parentId": ""}],
   "families": [

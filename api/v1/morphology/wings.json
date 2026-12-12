@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 811,
+ "count": 819,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -855,17 +855,6 @@
    "s": "apicotermes-lamani",
    "t": "前翅：前缘与径分脉之间的区在基部异常宽；中脉自翅鳞独立发出，具 6–8 支；肘脉约 14 条密列脉，均达翅后缘，其中内侧 8–9 条略被遮盖；后翅：径脉较前翅者短；中脉在内 1/3 具较粗的前副脉，向翅端或后缘发出 4–5 支；其余同前翅。翅面尤其基部暗色、细点状；",
    "z": "拉曼尖白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "apicotermes",
-   "l": "Apicotermes occultus",
-   "s": "apicotermes-occultus",
-   "t": "前翅：前缘与径分脉之间的区在基部异常宽；中脉自翅鳞独立发出，具 6–8 支；肘脉约 14 条密列脉，均达翅后缘，其中内侧 8–9 条略被遮盖；后翅：径脉较前翅者短；中脉在内 1/3 具较粗的前副脉，向翅端或后缘发出 4–5 支；其余同前翅。翅面尤其基部暗色、细点状；",
-   "z": "隐蔽尖白蚁"
   },
   {
    "b": "genus",
@@ -1957,6 +1946,17 @@
     "alate"
    ],
    "g": "cryptotermes",
+   "l": "Cryptotermes dolei",
+   "s": "cryptotermes-dolei",
+   "t": "前翅前缘脉、径脉与径分脉骨化，径分脉向前缘具 5 条不分叉斜支，中脉在翅中部以外并入径分脉；",
+   "z": "多尔堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
    "l": "Cryptotermes domesticus",
    "s": "cryptotermes-domesticus",
    "t": "前翅鳞明显大于后翅鳞，并遮住后者的一部分。前翅脉Ss极短或缺失，R伸达翅长约三分之一处，Rs具七至八条分支；M自肩缝独立伸出，在翅中点以前距Cu近于距Rs，此后转向前方，于翅长四分之三或三分之二处与Rs相接。后翅R脉伸过翅长三分之一，约达二分之一，Rs约有五六条分支，M在肩缝之后由Rs基部伸出，其余与前翅相同。",
@@ -2045,6 +2045,17 @@
     "alate"
    ],
    "g": "cryptotermes",
+   "l": "Cryptotermes kirbyi",
+   "s": "cryptotermes-kirbyi",
+   "t": "翅透明，前缘至径分脉褐色。前翅前缘脉、径脉与径分脉骨化，径分脉具 4–6 条不分叉前支，中脉在翅中部以外并入径分脉，肘脉具不分叉与分叉支；",
+   "z": "柯比堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
    "l": "Cryptotermes luodianis",
    "s": "cryptotermes-luodianis",
    "t": "前翅鳞大于后翅鳞并遮盖其后部大半；前翅亚前缘脉极短，径脉伸达翅长四分之一至三分之一，径分脉达翅端，分出六至七支，中脉在肩缝处独立伸出，大部靠近肘脉，约在翅长二分之一至三分之二处弯转与径分脉相接，肘脉约十支。",
@@ -2067,10 +2078,43 @@
     "alate"
    ],
    "g": "cryptotermes",
+   "l": "Cryptotermes merwei",
+   "s": "cryptotermes-merwei",
+   "t": "翅明显染褐色，前部翅脉色较深。前翅前缘脉、径脉与径分脉骨化，径分脉向前缘具 5–8 条简单或分叉支，中脉在翅远半部上弯并入径分脉；",
+   "z": "默维堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes naudei",
+   "s": "cryptotermes-naudei",
+   "t": "前翅径分脉具 5 条不分叉支，中脉与肘脉弱且未骨化，中脉在翅中部以外并入径分脉；",
+   "z": "诺代堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
    "l": "Cryptotermes nitens",
    "s": "cryptotermes-nitens",
    "t": "硬化翅脉淡褐，翅膜极淡烟褐。翅鳞上的黄褐山形斑仅轻微发育。前翅径脉达距翅基一半处；",
    "z": "光亮堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes pallidus",
+   "s": "cryptotermes-pallidus",
+   "t": "翅前缘脉与亚前缘脉淡赭色，中脉较近肘脉、短并在翅中部略外处上弯并入径分脉（位于径分脉第 1 分支之前）；径分脉长，约 4 条前支在翅端前汇入前缘脉；翅膜与主脉具鳞片状外观。",
+   "z": "苍白堆砂白蚁"
   },
   {
    "b": "species",
@@ -2181,6 +2225,17 @@
    "s": "cryptotermes-rotundiceps",
    "t": "硬化翅脉黄褐，翅膜近透明。翅鳞山形斑极淡。前翅亚前缘脉长，达距翅基 1/4 翅长处；径脉达近翅中部；",
    "z": "圆头堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes silvestrii",
+   "s": "cryptotermes-silvestrii",
+   "t": "翅透明，前缘脉与径脉色较深。前翅前缘脉、径脉与径分脉骨化，径分脉向前缘具 5 条前支，中脉在翅中部以外并入径分脉；",
+   "z": "西尔韦斯特里堆砂白蚁"
   },
   {
    "b": "species",
@@ -2764,17 +2819,6 @@
    "s": "eremotermes-fletcheri",
    "t": "翅透明无色，翅膜密布微刺（micraster），并疏生毛；",
    "z": "弗莱彻漠白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "eremotermes",
-   "l": "Eremotermes indicatus",
-   "s": "eremotermes-indicatus",
-   "t": "腹部很粗、几近球形，腹侧如膨大的袋状翅伸出；",
-   "z": "指示漠白蚁"
   },
   {
    "b": "genus",
@@ -4731,10 +4775,32 @@
     "alate"
    ],
    "g": "microcerotermes",
+   "l": "Microcerotermes masaiaticus",
+   "s": "microcerotermes-masaiaticus",
+   "t": "前翅中脉具 3–4 端支，肘脉具 8 支以上。",
+   "z": "马赛亚特锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
    "l": "Microcerotermes nanus",
    "s": "microcerotermes-nanus",
    "t": "翅：最前两条脉平行且紧靠、深色；其余脉除肘脉最初 5—6 分支外不清但可辨至翅缘；翅缘密生纤毛，仅后缘近端 1/3 无；中脉在翅中部稍上方穿过、近端部达翅缘，一般具 2—3 分支；肘脉在前翅一般 7 分支、后翅 9—10 分支，末支一般再分。",
    "z": "侏儒锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes nemoralis",
+   "s": "microcerotermes-nemoralis",
+   "t": "翅暗褐色，密布 4–5 尖星状微乳突及长刚毛，前翅中脉直、具短端支，肘脉 10 支以上。",
+   "z": "树林锯白蚁"
   },
   {
    "b": "species",
@@ -6034,6 +6100,17 @@
     "alate"
    ],
    "g": "neotermes",
+   "l": "Neotermes nigeriensis",
+   "s": "neotermes-nigeriensis",
+   "t": "翅透明带黄褐色，翅膜具微粒，前翅中脉粗壮且紧邻并平行于亚前缘脉（径分脉）直达翅端，亚前缘脉向前缘分出 7 支脉，肘脉约 15 支脉；",
+   "z": "尼日利亚新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
    "l": "Neotermes nilamburensis",
    "s": "neotermes-nilamburensis",
    "t": "翅膜不着色，弱具瘤突。亚前缘脉显著，在翅基部 1/8 处与缘脉相接；径脉在翅中部约与缘脉相接；后翅长 12.2—12.4 mm；径脉在翅中部稍后与缘脉相接；中脉在翅膜中部稍前处起自径分脉；",
@@ -6226,6 +6303,17 @@
    "s": "odontotermes-ceylonicus",
    "t": "翅褐色（前翅长 25.50 mm，后翅长 24.0–24.6 mm）；翅面微结构由细、近直或弱弯的 obesus 型杆组成，径脉带在近端三分之一处与径脉分离。",
    "z": "锡兰土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes diana",
+   "s": "odontotermes-diana",
+   "t": "翅狭长（长为宽 4 倍）、深红褐色，前翅中脉与肘脉在翅基合生。",
+   "z": "黛安娜土白蚁"
   },
   {
    "b": "species",
@@ -6690,14 +6778,14 @@
    "z": "扁头洞白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "worker"
+    "alate"
    ],
    "g": "porotermes",
    "l": "Porotermes quadricollis",
    "s": "porotermes-quadricollis",
-   "t": "本亚科无真正的工蚁品级，工蚁职能由有翅成虫（可能还有兵蚁）的未成熟阶段承担；",
+   "t": "前翅鳞大，盖过后翅基部；",
    "z": "方颈洞白蚁"
   },
   {
@@ -6723,14 +6811,14 @@
    "z": "二齿后琥珀白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "postelectrotermes",
    "l": "Postelectrotermes castaneiceps",
    "s": "postelectrotermes-castaneiceps",
-   "t": "各主脉在翅缝处独立伸出；径分脉 7–8 支，第一支距翅缝约翅长 1/5；",
+   "t": "前翅中脉如前缘脉般粗壮；",
    "z": "栗头后琥珀白蚁"
   },
   {
@@ -7276,17 +7364,6 @@
    "z": "指名亚种"
   },
   {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "pseudacanthotermes",
-   "l": "Pseudacanthotermes piceus",
-   "s": "pseudacanthotermes-piceus",
-   "t": "翅膜浅而透明，前缘脉、径脉与基脉不透明褐至黄。",
-   "z": "柏油伪刺白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "alate"
@@ -7415,6 +7492,17 @@
     "alate"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes fulvimarginalis",
+   "s": "reticulitermes-fulvimarginalis",
+   "t": "翅 Cu 脉约 12 分支。",
+   "z": "褐缘散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes hainanensis",
    "s": "reticulitermes-hainanensis",
    "t": "后翅长七点九六至八点二六毫米，宽同前翅，肘脉约十四分支。",
@@ -7441,6 +7529,17 @@
    "s": "reticulitermes-hypsofrons",
    "t": "前翅Cu脉约有十三支，后翅约十二支。",
    "z": "高额散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes leptogulus",
+   "s": "reticulitermes-leptogulus",
+   "t": "前后翅 Cu 脉各约 11 分支。",
+   "z": "细颏散白蚁"
   },
   {
    "b": "species",
@@ -8675,17 +8774,6 @@
    "s": "termes-nigritus",
    "t": "翅暗烟色，脉明显。",
    "z": "黑色白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "termes",
-   "l": "Termes riograndensis",
-   "s": "termes-riograndensis",
-   "t": "径脉略伸出翅鳞之外；前翅中脉与翅鳞分离，后翅中脉起自径分脉基部。",
-   "z": "里奥格兰德白蚁"
   },
   {
    "b": "species",

@@ -31,7 +31,64 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes dolichognathus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，第 3 节稍短；"
+    ],
+    "color": [
+     "体淡黄白色，头栗铁锈色；"
+    ],
+    "head": [
+     "头长形、两侧近平行，上唇向前收窄；"
+    ],
+    "labrum": [
+     "头长形、两侧近平行，上唇向前收窄；"
+    ],
+    "legs": [
+     "胫节端距短而粗壮。"
+    ],
+    "mandibles": [
+     "上颚较长（近 M. fuscotibialis 但体型较小、上颚相对更长）；"
+    ],
+    "measurements": [
+     "量度：体长 5.5 mm，头连上颚长 3.18 mm，头宽 1.19 mm，上颚长 1.38 mm，触角长 1.40 mm，后足胫节长 1.10 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前叶中央略凹；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节，第 3 节略短于第 4 节；"
+    ],
+    "color": [
+     "体乳黄白色，头铁锈色或赭黄色；"
+    ],
+    "head": [
+     "头略长于宽，后唇基稍隆起；"
+    ],
+    "measurements": [
+     "量度：体长 5.0 mm，头长 1.10 mm，头宽 1.04 mm，触角长 1.30 mm，后足胫节长 1.04 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前叶中央微凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes dolichognathus",
+  "source": {
+   "citation": "Silvestri F. 1912. Termiti raccolte da L. Fea alla Guinea Portoghese e alle isole S. Thomé, Annobon, Principe e Fernando Poo. Annali del Museo Civico di Storia Naturale di Genova (3) 5: 211–255.",
+   "id": "S0539",
+   "locator": "pp. 237–239 / part-003.txt"
+  },
+  "status": "ok",
+  "zh": "狭颚锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-dolichognathus/",
  "rank": "species",
  "subspecies": [],

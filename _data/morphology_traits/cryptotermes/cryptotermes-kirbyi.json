@@ -1,10 +1,49 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角端部色深于基部；",
+    "触角 13–16 节，第 2 节与第 3、4 节近等。"
+   ],
+   "color": [
+    "头深黄褐色或红褐色，偶前部色淡；",
+    "上唇黄至黄褐色；",
+    "触角端部色深于基部；",
+    "前胸背板及腹背板黄褐至深黄褐色；",
+    "翅透明，前缘至径分脉褐色。"
+   ],
+   "eyes": [
+    "复眼与单眼卵形，单眼不与复眼相接；",
+    "前胸背板通常窄于头连复眼最宽处，前缘宽而浅凹，侧缘凸，后缘微凹。"
+   ],
+   "head": [
+    "头后缘均匀圆弧形，被多数短毛，头缝不显或微弱；"
+   ],
+   "legs": [
+    "腿节黄至深黄褐色，胫节与跗节恒浅于腿节；",
+    "缺爪间垫（arolium absent）。"
+   ],
+   "measurements": [
+    "量度（14 头）：头长至上颚侧基 1.00–1.09 mm（均 1.04 mm），头连复眼最宽 1.04–1.12 mm（均 1.08 mm），复眼最大径 0.27–0.33 mm。"
+   ],
+   "pronotum": [
+    "前胸背板通常窄于头连复眼最宽处，前缘宽而浅凹，侧缘凸，后缘微凹。"
+   ],
+   "wings": [
+    "翅透明，前缘至径分脉褐色。",
+    "前翅前缘脉、径脉与径分脉骨化，径分脉具 4–6 条不分叉前支，中脉在翅中部以外并入径分脉，肘脉具不分叉与分叉支；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "cryptotermes",
  "latin": "Cryptotermes kirbyi",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Bacchus S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7: 1–91.",
+  "id": "S0724",
+  "locator": "0001-0097.txt (pos 193382)"
+ },
+ "status": "ok",
  "zh": "柯比堆砂白蚁"
 }

@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2037,
+ "count": 2073,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -457,6 +457,17 @@
    "s": "allognathotermes-aburiensis",
    "t": "头较 A. hypogeus 长，两侧较直，向前收窄。",
    "z": "阿布里异颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "allognathotermes",
+   "l": "Allognathotermes hypogeus",
+   "s": "allognathotermes-hypogeus",
+   "t": "上颚短于头宽且颇粗壮，端部微细而微弯、尖端较锐；",
+   "z": "地下异颚白蚁"
   },
   {
    "b": "genus",
@@ -2576,6 +2587,17 @@
    "c": [
     "soldier"
    ],
+   "g": "apicotermes",
+   "l": "Apicotermes occultus",
+   "s": "apicotermes-occultus",
+   "t": "头长大于宽，略厚，两侧近平行，后角宽圆，背面微凸并自极小的囟处向前倾斜；上颚短而粗壮、短于头宽，端部微细而微弯；",
+   "z": "隐蔽尖白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "apilitermes",
    "l": "Apilitermes longiceps",
    "s": "apilitermes-longiceps",
@@ -4660,6 +4682,17 @@
     "soldier"
    ],
    "g": "coptotermes",
+   "l": "Coptotermes intermedius",
+   "s": "coptotermes-intermedius",
+   "t": "头略长于宽，向前渐窄，具少数短毛；",
+   "z": "中间乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
    "l": "Coptotermes kalshoveni",
    "s": "coptotermes-kalshoveni",
    "t": "头近圆形，明显向前收窄，额宽与头最大宽之比 0.50—0.55（0.52）；",
@@ -4687,6 +4720,17 @@
    "s": "coptotermes-lacteus",
    "t": "头长连上颚 1.93—2.10；头长至上唇端 1.42—1.48；头长至额腺孔前缘 1.14—1.31；头宽 1.08—1.14；头长至额唇基缝 1.02—1.08；头长至上唇端 1.25—1.36；头宽 1.25；",
    "z": "乳色乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes longignathus",
+   "s": "coptotermes-longignathus",
+   "t": "头卵梨形、较狭长，最宽处位于中部偏后，后缘圆形，侧观背缘近平直；上颚细直较长，略短于头宽，端部略弯；",
+   "z": "长颚乳白蚁"
   },
   {
    "b": "species",
@@ -5289,6 +5333,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes dolei",
+   "s": "cryptotermes-dolei",
+   "t": "头后缘均匀圆弧形，缺头缝；",
+   "z": "多尔堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "cryptotermes",
@@ -5383,6 +5438,28 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes kirbyi",
+   "s": "cryptotermes-kirbyi",
+   "t": "头后缘均匀圆弧形，被多数短毛，头缝不显或微弱；",
+   "z": "柯比堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes kororensis",
+   "s": "cryptotermes-kororensis",
+   "t": "前胸背板与腹背板浅于头色；头壳后缘均匀圆弧形，被毛中等，头缝微弱至明显；",
+   "z": "科罗尔堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "cryptotermes",
@@ -5417,6 +5494,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes merwei",
+   "s": "cryptotermes-merwei",
+   "t": "头后缘均匀圆弧形，长明显大于宽，头缝微弱至明显；",
+   "z": "默维堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "cryptotermes",
@@ -5424,6 +5512,17 @@
    "s": "cryptotermes-mobydicki",
    "t": "头壳背面观黑色，延长，向前收窄成钝的额突；额突与头顶具波状纵脊。侧面观额突略向下弯，遮盖上颚的长度约为整个头壳长的 1.4 倍。",
    "z": "莫比迪克堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes naudei",
+   "s": "cryptotermes-naudei",
+   "t": "头壳后缘均匀圆弧形，头缝明显；",
+   "z": "诺代堆砂白蚁"
   },
   {
    "b": "species",
@@ -5580,6 +5679,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes silvestrii",
+   "s": "cryptotermes-silvestrii",
+   "t": "头后缘均匀圆弧形，头缝微弱至明显；",
+   "z": "西尔韦斯特里堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -5588,6 +5698,17 @@
    "s": "cryptotermes-spathifrons",
    "t": "头顶与头壳侧观铁锈橙或铁锈色。背观头部由显著下陷的六边半形额面主导，头顶被挤至头后 1/2。头顶前中区凹，与额盾的浅缺刻相合。头壳刻纹沿额盾两侧与额面中区发育，其余部分几平滑。额面后倾，与头顶面成 30°，并与大孔沿头缘平行。头后部橙黄，与前部黄色截然分开。前胸背板较窄或明显窄于头宽（连眼）；",
    "z": "剑额堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes sukauensis",
+   "s": "cryptotermes-sukauensis",
+   "t": "头壳强烈截头状（phragmotic），厚，长略大于宽；头顶在额脊后方中央凹陷；上颚基隆起弱，端部内弯，长略超头壳长之半（颚头指数 0.54–0.58）；",
+   "z": "苏高堆砂白蚁"
   },
   {
    "b": "species",
@@ -5846,14 +5967,15 @@
    "z": "萨皮兰加圆筒白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker"
    ],
    "g": "cyranotermes",
    "l": "Cyranotermes caete",
    "s": "cyranotermes-caete",
-   "t": "头壳背视狭窄、卵形；检索表中本属与头壳甚宽圆、额管近圆柱形且基部窄的 Anhangatermes 互为对应条目。",
+   "t": "背观头壳略长，后部宽于触角处；侧观头后缘圆形，鼻基前具一凹陷与隆突，象鼻圆锥形、端极微下弯；头壳与象鼻表面粗糙，头壳光裸无毛，象鼻端具 4 根刚毛及少数极短毛；头圆形，具稀疏长刚毛与极短毛；",
    "z": "卡埃特巨鼻白蚁"
   },
   {
@@ -6823,6 +6945,18 @@
     "worker"
    ],
    "g": "eremotermes",
+   "l": "Eremotermes indicatus",
+   "s": "eremotermes-indicatus",
+   "t": "头略长于宽，额部在头腺开口上方微隆并向下倾斜，头腺较大；头略宽于长，后唇基大而隆起；",
+   "z": "指示漠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "eremotermes",
    "l": "Eremotermes madrasicus",
    "s": "eremotermes-madrasicus",
    "t": "触角与上唇较头淡；头部与体毛较多。头壳近矩形至卵形；头较厚，高 0.60–0.65 mm，高与宽之比 0.80–0.87。头壳近方形；",
@@ -7529,25 +7663,25 @@
    "z": "短唇叉白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier"
    ],
    "g": "furculitermes",
    "l": "Furculitermes brevimalatus",
    "s": "furculitermes-brevimalatus",
-   "t": "头宽卵形、表面平滑，仅囟孔周围有细微刻纹；头顶在单眼之间平缓而均匀地凸起；",
+   "t": "侧观头顶近直或极微凹，后颏腹缘均匀圆凸；",
    "z": "短颚叉白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier"
    ],
    "g": "furculitermes",
    "l": "Furculitermes cubitalis",
    "s": "furculitermes-cubitalis",
-   "t": "头宽卵形、表面平滑，仅囟孔周围有细微刻纹；头顶在单眼之间平缓而均匀地凸起；",
+   "t": "形态与一般量度均与 F. brevilabius 极近，主要区别在于上颚呈更明显的肘状急弯（elbowed），且侧观头顶在额突后方凹陷更明显；相较于同属亦具肘状上颚的 F. soyeri，本种头两侧向前收束更强、头顶轮廓更凹、上唇中部更短且侧叶较细。",
    "z": "急弯叉白蚁"
   },
   {
@@ -7808,6 +7942,18 @@
    "s": "glyptotermes-brevicornis",
    "t": "头长（至唇基缝）2.27／1.50—2.38／2.12—3.22；头宽 1.32／1.06—1.35／1.28—1.87；头（图 38）细密鲨皮状，具少数短毛，略长于宽，两侧向后微收窄，头顶微凹，中部与复眼同一线上有少数皱。头长（至上唇端）1.08—1.21／1.32—1.50／1.39—1.68；头长（至额唇基缝）0.84—0.94／0.91—1.21／1.17—1.28；",
    "z": "短角树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes canellae",
+   "s": "glyptotermes-canellae",
+   "t": "头壳远长于宽、宽约等于高，背观后部宽于颊角处；无额角（侧观额基仅极微隆起），额部深双叶状且表面具皱纹，额沟伸至额中部，头顶与额面夹角约 90°；头顶侧观具约 12 根中等长刚毛；",
+   "z": "卡内尔树白蚁"
   },
   {
    "b": "species",
@@ -9505,6 +9651,17 @@
     "soldier"
    ],
    "g": "hospitalitermes",
+   "l": "Hospitalitermes moluccanus",
+   "s": "hospitalitermes-moluccanus",
+   "t": "侧观头背缘凹陷，象鼻细长；",
+   "z": "摩鹿加须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
    "l": "Hospitalitermes monoceros",
    "s": "hospitalitermes-monoceros",
    "t": "头部具 4 根长毛，体背面无毛，仅末 2 节腹节背板与腹板有少量毛。",
@@ -10329,6 +10486,17 @@
    "s": "kalotermes-rufinotum",
    "t": "前胸背板通常比头略窄，前缘微凹，两侧近于平行，后侧角圆，后缘微波状。原文三列：括号内为 1 对近期交配个体所产 6 头后代的平均值，次列为范围，末列为平均值）：体长（5.00）／5.25—6.50；头长（至唇基缝）（1.57）／1.83—2.20／2.08；头宽（1.02）／1.10—1.28／1.21；头长（至上唇端）1.32—1.46；头长（至额唇基缝）0.95—1.07；头宽 1.60—1.13（原文如此）；",
    "z": "红背木白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "kaudernitermes",
+   "l": "Kaudernitermes kaudernianus",
+   "s": "kaudernitermes-kaudernianus",
+   "t": "象鼻直、与头顶不完全在同一直线上，侧观鼻后与头顶交界处略具缢缩；背观头卵圆形、向前明显收窄；",
+   "z": "考登考登白蚁"
   },
   {
    "b": "species",
@@ -11242,14 +11410,15 @@
    "z": "浙江大白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker"
    ],
    "g": "macuxitermes",
    "l": "Macuxitermes colombicus",
    "s": "macuxitermes-colombicus",
-   "t": "头前部收窄为粗壮锥形象鼻，鼻端远超上颚末端，末端具圆形囟而无刚毛；",
+   "t": "头壳表面具细密微刻点（微粒状刻纹），后缘具少数浅色长刚毛；侧观象鼻与头壳下角呈 45° 角、远伸出上颚端，直而不弯；头圆形，具稀疏浅色长直立刚毛，后唇基强烈隆起；",
    "z": "哥伦比亚马库希白蚁"
   },
   {
@@ -11339,6 +11508,18 @@
    "s": "marginitermes-hubbardi",
    "t": "头长，前部约以 40° 下倾；额与头顶间有隆起脊，触角基上方更厚更高；",
    "z": "哈伯德边白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "megagnathotermes",
+   "l": "Megagnathotermes notandus",
+   "s": "megagnathotermes-notandus",
+   "t": "头长略大于宽，前后微收窄，颇厚且背面凸，囟上方圆隆微膨大；头近圆形，被较多刚毛；",
+   "z": "标记大颚白蚁"
   },
   {
    "b": "species",
@@ -11549,6 +11730,18 @@
    "s": "microcerotermes-distinctus",
    "t": "上颚远短于头壳，很粗壮，两侧直，端部急内弯，端部相当钝。头长（至唇基缝）1.72—1.96；头宽 0.87—0.98；后唇基比头略浅；头长（至上唇端）0.91—1.06；头长（至额唇基缝）0.57—0.64；头宽 0.85—0.88；",
    "z": "易识锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes dolichognathus",
+   "s": "microcerotermes-dolichognathus",
+   "t": "头长形、两侧近平行，上唇向前收窄；头略长于宽，后唇基稍隆起；",
+   "z": "狭颚锯白蚁"
   },
   {
    "b": "species",
@@ -11787,6 +11980,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes masaiaticus",
+   "s": "microcerotermes-masaiaticus",
+   "t": "头较长，后缘宽圆、两侧展开；",
+   "z": "马赛亚特锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -11818,6 +12022,17 @@
    "s": "microcerotermes-nanus",
    "t": "头部长宽与上颚长原文扫描残缺不可辨。",
    "z": "侏儒锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes nemoralis",
+   "s": "microcerotermes-nemoralis",
+   "t": "头呈窄长方形，两侧平行，后缘圆。",
+   "z": "树林锯白蚁"
   },
   {
    "b": "species",
@@ -12552,6 +12767,17 @@
     "soldier"
    ],
    "g": "mirocapritermes",
+   "l": "Mirocapritermes concaveus",
+   "s": "mirocapritermes-concaveus",
+   "t": "头长方形，被较多长短毛，中缝隐约可见，侧观额突宽圆；",
+   "z": "凹瘤白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "mirocapritermes",
    "l": "Mirocapritermes connectens",
    "s": "mirocapritermes-connectens",
    "t": "头长（含上颚）2.01，头长（不含上颚）1.03，头宽 0.68；",
@@ -13125,6 +13351,17 @@
    "s": "nasutitermes-dixoni",
    "t": "喙长短不一，基部通常中等粗，有时甚粗，约为整个头长的三分之一，头部侧面轮廓（Fig. 108）或几近平直，或在中央稍后明显凹入。头长（至喙端）1.55—1.83；头宽 0.95—1.15；头长（至唇基前缘）1.28—1.30；头长（至额唇基缝）0.90—0.94；头宽 1.10—1.14；头长（至唇基前缘）1.40—1.45；头长（至额唇基缝）0.80—0.88；头宽 1.14—1.22；",
    "z": "迪克森象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes dolichorhinos",
+   "s": "nasutitermes-dolichorhinos",
+   "t": "头近光裸，象鼻端具 4 枚长毛及数根短毛，头顶后具 2 枚长毛，腹背板间有 4 列纵毛。头扁圆，宽为长的 1.1–1.2 倍，中点处最宽，两侧连同后缘甚圆；象鼻粗长圆锥状，鼻长为头长（不连鼻）的 1.02–1.35 倍，侧观鼻翘起、端部高于头顶，头顶与象鼻之间凹下、鼻基后最低；",
+   "z": "长鼻象白蚁"
   },
   {
    "b": "species",
@@ -14585,6 +14822,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes guyana",
+   "s": "neocapritermes-guyana",
+   "t": "头长方形，长为宽的 1.8 倍，两侧平行（个别标本略向前扩），后 1/5 缓弯成近半圆形后缘；侧观头背缘平直（至触角水平下斜），腹缘微凸。前胸背板窄于头，宽为头宽的 0.52 倍。",
+   "z": "圭亚那新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -14608,6 +14856,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes pumilis",
+   "s": "neocapritermes-pumilis",
+   "t": "头长形，两侧直而平行，触角后方略收缩，头顶及两侧具多数短刚毛；头圆形，头顶具 6 根刚毛；",
+   "z": "侏儒新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "neocapritermes",
@@ -14615,6 +14875,17 @@
    "s": "neocapritermes-talpa",
    "t": "头前缘、触角与后颏边缘带褐；前胸背板宽等于头宽的 0.6，前叶与后叶成 45 度角；",
    "z": "鼹鼠新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes talpoides",
+   "s": "neocapritermes-talpoides",
+   "t": "头长方形，长为宽的 1.7 倍，两侧平行，近上颚基部具微隆，后角缓收成平直后缘；",
+   "z": "似鼹鼠新扭白蚁"
   },
   {
    "b": "species",
@@ -14638,6 +14909,17 @@
    "s": "neocapritermes-unicornis",
    "t": "头壳延长，两侧平行、微凸。头顶侧面观凸。头顶 6 根刚毛；",
    "z": "独角新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes utiariti",
+   "s": "neocapritermes-utiariti",
+   "t": "头近方形，远半部两侧内弯、其余近平行，后角圆钝，后缘宽弧形；侧观头顶微呈波状；",
+   "z": "乌蒂亚里蒂新扭白蚁"
   },
   {
    "b": "species",
@@ -14972,6 +15254,18 @@
    "s": "neotermes-fujianensis",
    "t": "头壳长方形，两侧平行，后缘宽圆，额区浅凹，Y形缝不显。前胸背板稍窄于头壳，前、后缘均浅凹，两侧缘圆出。",
    "z": "福建新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes gestri",
+   "s": "neotermes-gestri",
+   "t": "上颚长近为头长之半；头略长于眼间宽，具数长刚毛；",
+   "z": "盖斯特新白蚁"
   },
   {
    "b": "species",
@@ -15496,14 +15790,14 @@
    "z": "谢勒净白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier"
    ],
    "g": "nitiditermes",
    "l": "Nitiditermes sierraleonicus",
    "s": "nitiditermes-sierraleonicus",
-   "t": "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；头顶在单眼之间平缓均匀地凸起；",
+   "t": "头橙红色、长方形，头宽约为头长（颈至上颚基）的 5/6，头后圆，两侧直且向前微收束；前胸背板马鞍形，宽略超头宽之半，前叶远窄短于后叶且中央浅凹刻；",
    "z": "塞拉利昂净白蚁"
   },
   {
@@ -15844,6 +16138,17 @@
    "s": "odontotermes-culturarum",
    "t": "头卵形，褐色；头后部有一中纵暗线。后唇基颇短，较头色浅，具中纵线。",
    "z": "栽培土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes diana",
+   "s": "odontotermes-diana",
+   "t": "头近圆形、短卵圆（长较连眼头宽长约 1/12）；前胸背板半卵圆形，宽为长的 2 倍、略狭于连眼头宽，前叶上翘且前缘全缘无缺刻，后缘稍平且微凹；",
+   "z": "黛安娜土白蚁"
   },
   {
    "b": "species",
@@ -16687,6 +16992,17 @@
    "z": "遵义土白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "onkotermes",
+   "l": "Onkotermes brevicorniger",
+   "s": "onkotermes-brevicorniger",
+   "t": "头部可呈圆形，不限于梯形。",
+   "z": "短角倒钩白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -16904,6 +17220,18 @@
    "s": "orthotermes-depressifrons",
    "t": "头长 1.50、头宽 0.78；头长 0.65、头宽 0.68；",
    "z": "陷额直白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "orthotermes",
+   "l": "Orthotermes mansuetus",
+   "s": "orthotermes-mansuetus",
+   "t": "头长几为头宽 2 倍，长方形，背面颇凸；上颚略长于头宽，颇粗壮、渐细，端部微弯；前胸背板小，宽不及头宽之半，前叶小。头近圆形，背面具少量刚毛；",
+   "z": "顺从直白蚁"
   },
   {
    "b": "species",
@@ -17247,6 +17575,18 @@
    "b": "species",
    "c": [
     "soldier",
+    "worker"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes dumicola",
+   "s": "pericapritermes-dumicola",
+   "t": "头长方形，长为宽的 2 倍，向前略宽，后缘平圆；头卵形，后唇基小而穹隆；",
+   "z": "栖丛近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
     "worker",
     "alate"
    ],
@@ -17486,17 +17826,6 @@
    "z": "扁头洞白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "porotermes",
-   "l": "Porotermes quadricollis",
-   "s": "porotermes-quadricollis",
-   "t": "前胸背板宽约为头宽的 1.5 倍。",
-   "z": "方颈洞白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -17506,6 +17835,17 @@
    "s": "postelectrotermes-bhimi",
    "t": "头壳远长于宽，长方形；头长（至上颚基部）2.60；上颚长而粗壮，端部弱内弯，长约当头长（至颚基）之半（左上颚长/头长指数 0.43）；略窄于头，前胸背板宽/头宽指数 0.91；",
    "z": "比姆后琥珀白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "postelectrotermes",
+   "l": "Postelectrotermes castaneiceps",
+   "s": "postelectrotermes-castaneiceps",
+   "t": "头卵圆形、向前收窄、较扁，额略平且具 2 条短平行纵沟；",
+   "z": "栗头后琥珀白蚁"
   },
   {
    "b": "species",
@@ -18413,6 +18753,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "pseudacanthotermes",
+   "l": "Pseudacanthotermes piceus",
+   "s": "pseudacanthotermes-piceus",
+   "t": "头卵圆形、向前收窄，长较连眼头宽长约 1/4，额凹、无囟；",
+   "z": "柏油伪刺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "pseudocapritermes",
@@ -18926,6 +19277,17 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes emei",
+   "s": "reticulitermes-emei",
+   "t": "头壳长方形，头阔指数 0.62–0.64，两侧近平行，后侧角宽圆；上颚较直，颚端尖细而微弯，长为头壳长的 0.58–0.60 倍、头宽的 0.92–0.96 倍；",
+   "z": "峨嵋散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes fengduensis",
    "s": "reticulitermes-fengduensis",
    "t": "头壳长方形，头阔指数零点五五至零点五八，两侧平行，后缘宽圆。上颚长当头壳长的零点五四至零点五八倍，当头宽的零点九八至一点零一倍。",
@@ -18953,6 +19315,18 @@
    "s": "reticulitermes-fukienensis",
    "t": "头部黄褐，上颚紫褐，头壳毛被适度。头壳长方形，头阔指数零点五四至零点六零，两侧平行，触角窝后方稍狭，后缘宽圆。上颚末端尖细且弯曲颇甚，弯端较长，长度为零点五零至零点六零头壳长、零点九三至零点九七头宽。头壳长圆形，囟作点状，距额前缘零点五一毫米。头背缘在囟点之前较平缓，后唇基几乎不加突起，低于头顶而高于单眼。",
    "z": "花胸散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes fulvimarginalis",
+   "s": "reticulitermes-fulvimarginalis",
+   "t": "头长方形（头阔指数 0.63–0.64），两侧近平行，后段稍宽、后缘宽圆，额峰明显隆起、峰间凹入；上颚细直、端尖微弯，长为头长的 0.56–0.57 倍、头宽的 0.87–0.91 倍；头圆形稍长，囟点状距额前缘 0.47 mm；",
+   "z": "褐缘散白蚁"
   },
   {
    "b": "species",
@@ -19191,6 +19565,18 @@
     "alate"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes leptogulus",
+   "s": "reticulitermes-leptogulus",
+   "t": "头壳长方形，头阔指数 0.57–0.63，两侧后方微扩出，额平；上颚较细、颚端稍弯、外缘基峰不明显，长为头宽的 0.89–0.96 倍、头壳长的 0.53–0.57 倍；头壳长圆形，头顶较平，后唇基隆起、侧观高与头顶平；",
+   "z": "细颏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes leptomandibularis",
    "s": "reticulitermes-leptomandibularis",
    "t": "头壳长方形，头阔指数零点五三至零点六二，两侧接近平行，后缘中部平直，后侧角略圆。上颚长当头壳长的零点六零至零点六一倍，当头宽的一点零零至一点零二倍。头壳近圆形，囟点状，距额前缘约零点四八毫米。头背缘丘状，后唇基弱突起，低于头顶而约与单眼平。",
@@ -19218,6 +19604,17 @@
    "s": "reticulitermes-lii",
    "t": "头淡黄褐，上颚赤褐，头壳毛被适中。头壳长方形，头阔指数零点五六至零点六三，两侧接近平行，触角窝后方略微缢缩；上颚末端较弯，颚基峰可见，其长度为头壳长的零点五至零点五七倍，为头宽的零点八七至零点九五倍。头壳圆中带方，囟为点状，距额前缘约零点四八毫米。后唇基突起，几乎与头顶齐平，并高于单眼。",
    "z": "李氏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes lingulatus",
+   "s": "reticulitermes-lingulatus",
+   "t": "头壳长方形，头阔指数 0.55–0.59，两侧平行；上颚端微弯，长为头宽的 0.97–1.03 倍、头壳长的 0.53–0.59 倍；",
+   "z": "舌唇散白蚁"
   },
   {
    "b": "species",
@@ -19526,10 +19923,33 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes qingjiangensis",
+   "s": "reticulitermes-qingjiangensis",
+   "t": "头壳长方形，头阔指数约 0.59，两侧近平行、中后段稍扩展，头后缘近宽圆；上颚强壮，颚端甚弯、弯端较短，长为头壳长的约 0.56 倍、头宽的约 0.95 倍；",
+   "z": "清江散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes rectis",
    "s": "reticulitermes-rectis",
    "t": "头部深黄褐，上颚深赤褐，头壳毛被适度。头壳长方形，头阔指数零点五四至零点五九，两侧平行，后缘中段平直，额峰微隆，双峰可以分辨。上颚较壮，颚端弯曲稍甚，长度为零点五五至零点五七头壳长、零点九四至零点九八头宽。",
    "z": "直缘散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes rusti",
+   "s": "reticulitermes-rusti",
+   "t": "头两侧缘平行，头长（不连上颚）为头宽的 1.62–1.81 倍、为左上颚长的 1.63–1.99 倍；头长至唇基略大于头宽；",
+   "z": "鲁斯特散白蚁"
   },
   {
    "b": "species",
@@ -22553,18 +22973,6 @@
    "z": "邻近白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker"
-   ],
-   "g": "termes",
-   "l": "Termes riograndensis",
-   "s": "termes-riograndensis",
-   "t": "前胸背板狭于头宽，前部略强上翘，前、后缘多少明显凹入。头呈不明显的五边形，圆钝；",
-   "z": "里奥格兰德白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -22751,15 +23159,14 @@
    "z": "二型三脉白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "trinervitermes",
    "l": "Trinervitermes dispar",
    "s": "trinervitermes-dispar",
-   "t": "头壳在触角窝后完全不缢缩，除鼻部外无显著刚毛（大兵蚁；小兵蚁头壳常缢缩）。头壳毛被相当均匀而细，出自大小规则的小毛窝，其间散布少数较大的毛窝。",
+   "t": "复眼相对头宽中等大小（头宽/眼径指数 W/E 2.90–3.3）；头顶被毛不均，不成毡垫状。",
    "z": "不同三脉白蚁"
   },
   {
@@ -22787,27 +23194,25 @@
    "z": "弗莱彻三脉白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "trinervitermes",
    "l": "Trinervitermes geminatus",
    "s": "trinervitermes-geminatus",
-   "t": "头壳在触角窝后完全不缢缩，除鼻部外无显著刚毛（大兵蚁；小兵蚁头壳常缢缩）。头壳毛被相当均匀而细，出自大小规则的小毛窝，其间散布少数较大的毛窝。",
+   "t": "囟明显、浅于头色，呈 V 形或倒 A 形，侧臂端常膨大，后部常被色略浅于头的表皮部分遮盖（含遮盖部总长约等于侧臂基宽 2 倍）；复眼卵形，相对自身直径中等突出、相对头宽中等大小。",
    "z": "成对三脉白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "trinervitermes",
    "l": "Trinervitermes gratiosus",
    "s": "trinervitermes-gratiosus",
-   "t": "头壳在触角窝后完全不缢缩，除鼻部外无显著刚毛（大兵蚁；小兵蚁头壳常缢缩）。头壳毛被相当均匀而细，出自大小规则的小毛窝，其间散布少数较大的毛窝。",
+   "t": "复眼后方头后缘远小于半圆形，紧接眼后微内弯；",
    "z": "常见三脉白蚁"
   },
   {

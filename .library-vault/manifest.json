@@ -1,71 +1,256 @@
 {
   "format": "dsh-library-vault/1",
-  "created": "2026-11-16T05:48:36+0000",
+  "created": "2026-12-12T16:08:15+0800",
   "cipher": "aes-256-ctr+hmac-sha256",
   "kdf": {
     "alg": "scrypt",
-    "salt": "5362ef159e34655b64a9d301286de526",
-    "iv": "4e65506062d82127fa3742adc982beef",
+    "salt": "b21bac387b11c94ecd415c8850026fd5",
+    "iv": "f33f7a232d2d384b4570ac558d4eb921",
     "n": 16384,
     "r": 8,
     "p": 1,
     "dklen": 64
   },
-  "mac": "6f12c406fa2ef66fd435f19e175a7e9ead2caf8846f5f447859b7f57f9a5ef75",
+  "mac": "6a2a1ad0ab472727c5a9575fa50b015a5f01e71ea4ff3d49e36172add4a2ca8a",
   "plain": {
     "file": "library.tar.gz",
-    "bytes": 176582380,
-    "sha256": "36417df9bbe36fcbb6d3eb32f9afc2c339257a5f7e319bd9b2e27984205464c1"
+    "bytes": 1070240812,
+    "sha256": "de5dab381b2021ec673dcdd3e99e3fc567218f7a2a6bee2267d77100cc2a1b02"
   },
   "ciphertext": {
-    "bytes": 176582380,
-    "sha256": "61738a209d8f6abf7e1e317932f7e836a72eb68756989c964cf863d5b741435b"
+    "bytes": 1070240812,
+    "sha256": "be97a1316677db939d644c54377c2f848ebfc3738010ccca923c2e9b74ef9d18"
   },
   "parts": [
     {
       "name": "part-000.bin",
       "bytes": 24000000,
-      "sha256": "40977d583041dcd942202ea6dc55d1d717ad123aeaa28d49044816903ad0fffc"
+      "sha256": "abf26daec27206f6f702cb6c5ad46ddcdb09dde02fe83d23e4e222d6c3565263"
     },
     {
       "name": "part-001.bin",
       "bytes": 24000000,
-      "sha256": "303298b0ea4e3515b3f22504d9b5e6b32bc4c05ad5857a21bfdbe684e125960e"
+      "sha256": "e52729c521e7111c2c9ca9cb00239278a7578ba1f96330735d55221834965ecf"
     },
     {
       "name": "part-002.bin",
       "bytes": 24000000,
-      "sha256": "4be324a48e7103a94d2ce79a9b1b94ff3238160e9b9363a4de75b4f315ba0288"
+      "sha256": "91a9690888cef58accfd91f65789759127d7bcffc9db437bc1d6c0dd868b4747"
     },
     {
       "name": "part-003.bin",
       "bytes": 24000000,
-      "sha256": "cca4d024c0b444c2a3c72d03422b02b6a00516d021f19b8ce6a92883c55f31d4"
+      "sha256": "bd701fbbc2a3ab7872e70b159d5f1d36b7ebba92fb7bc208d955ab9beb866e61"
     },
     {
       "name": "part-004.bin",
       "bytes": 24000000,
-      "sha256": "64ab262c8934432f8761f3575a12e04dd83e733549b4780c1e33efca1819f2d3"
+      "sha256": "b21b94cc47597f6fc732c4d44762aa8babff631f33443121fc4e332c653e9618"
     },
     {
       "name": "part-005.bin",
       "bytes": 24000000,
-      "sha256": "52cdc45ffa67ae63016a30629d355ea6e85cceda492ef6bb4d61d0ee40bd39c0"
+      "sha256": "fed201179f765fc07fdd0d2671dfe1f9fb15b06b3ca5632620295ae37822f872"
     },
     {
       "name": "part-006.bin",
       "bytes": 24000000,
-      "sha256": "c17214681f1a626090164d442a1d393bee8372069f441c63f3d8a7c955102309"
+      "sha256": "3c3af9c67aea780732b37ee0f0fcd0f5892a2557b1852b5ebffee501f5d774a3"
     },
     {
       "name": "part-007.bin",
-      "bytes": 8582380,
-      "sha256": "1723204df07971bc650e5bb4e541e2f49ba60fbca0b879b3af29450340c61f77"
+      "bytes": 24000000,
+      "sha256": "b7f12f99cc76d11a7b4b88337b2e957b752ee8c9cc0041add396f39c658512b1"
+    },
+    {
+      "name": "part-008.bin",
+      "bytes": 24000000,
+      "sha256": "0985159938a93ce54bde181eb0918bcb5ba30e6b54a91aa70fd2924d39e6a14a"
+    },
+    {
+      "name": "part-009.bin",
+      "bytes": 24000000,
+      "sha256": "3c4a7acfb986cebfefaa6c840562ccf433a5e5015c9ccb0a3695111c3f540cab"
+    },
+    {
+      "name": "part-010.bin",
+      "bytes": 24000000,
+      "sha256": "e81bd70d889bbeda6ab3799d504e197ff1de67ec90c263d5f2e16b0086cc8a88"
+    },
+    {
+      "name": "part-011.bin",
+      "bytes": 24000000,
+      "sha256": "e09e412ed13b0b67630f47915fd73a19b3d5523d20993ded14e2e8e4f2fed5dd"
+    },
+    {
+      "name": "part-012.bin",
+      "bytes": 24000000,
+      "sha256": "72eb8619cff4b2324876135932da2534dc6a3214f90b7c1c3e064265ef882959"
+    },
+    {
+      "name": "part-013.bin",
+      "bytes": 24000000,
+      "sha256": "97c66d45b97b469da0475000cc4ed513a119383414808c8768bf3149f2a14e08"
+    },
+    {
+      "name": "part-014.bin",
+      "bytes": 24000000,
+      "sha256": "9ef126c2ad87c8e3f65657d9d08e0fc34a30a25b80510dc1ec9bb9aee51ea0d5"
+    },
+    {
+      "name": "part-015.bin",
+      "bytes": 24000000,
+      "sha256": "e186274176398721e8ea293244454994fb60cdf8e46fd7884003c3f8b3824394"
+    },
+    {
+      "name": "part-016.bin",
+      "bytes": 24000000,
+      "sha256": "ef816f04c839acd50330ccf76b28f8cd33b7cf21c2029fd0dab4f11f4d32aa22"
+    },
+    {
+      "name": "part-017.bin",
+      "bytes": 24000000,
+      "sha256": "267aa90854682b87205d45dc161a223b02a0d40959bb6ee9d02b01f7d8254c26"
+    },
+    {
+      "name": "part-018.bin",
+      "bytes": 24000000,
+      "sha256": "523e23ef457f918d5a67493b7e22764ec357bf3a6ca533ca94f550405cddf88d"
+    },
+    {
+      "name": "part-019.bin",
+      "bytes": 24000000,
+      "sha256": "d2c19cdbc46ec9d3094d8df5cc8396f46c0bae84b7d58a2b95dcd8790e10b98a"
+    },
+    {
+      "name": "part-020.bin",
+      "bytes": 24000000,
+      "sha256": "9aa1c18f20917c4d6b21b177b0b40202e42fd3b82147d9087990ad3ff6985b9d"
+    },
+    {
+      "name": "part-021.bin",
+      "bytes": 24000000,
+      "sha256": "d4d5fac522e553cca1fc01655195d0c9d61912e1ac69990c8fac66141dca77e9"
+    },
+    {
+      "name": "part-022.bin",
+      "bytes": 24000000,
+      "sha256": "87e17508f38055378e3dcbe5978e84736fddd25d31125f89e2da786528388a5c"
+    },
+    {
+      "name": "part-023.bin",
+      "bytes": 24000000,
+      "sha256": "79ef9261554f635ec87b3f84f639f72de09634373046dce36bcb20d98686f6ee"
+    },
+    {
+      "name": "part-024.bin",
+      "bytes": 24000000,
+      "sha256": "17f328cb4ae5423fc3b12ab12302627d00d266e366369e9825ae14fcdb1275a9"
+    },
+    {
+      "name": "part-025.bin",
+      "bytes": 24000000,
+      "sha256": "71a86bad09e58fc667be3a0c8bc6a43aa4a202a27ef3a9f279508ca170175089"
+    },
+    {
+      "name": "part-026.bin",
+      "bytes": 24000000,
+      "sha256": "a19ffcec9a5a6feaeade68043cab0d27cbc99104817bbf6670595b67b088ec22"
+    },
+    {
+      "name": "part-027.bin",
+      "bytes": 24000000,
+      "sha256": "855a1a99d08eb12ab1f4432086bf97bd30ea07e9deab3a95745f31268d1a083d"
+    },
+    {
+      "name": "part-028.bin",
+      "bytes": 24000000,
+      "sha256": "72d485306f9e4d63050c98203ebb35f478c79370f1de689d3bcb1411386c6932"
+    },
+    {
+      "name": "part-029.bin",
+      "bytes": 24000000,
+      "sha256": "98ec32b874b759893f1b45fda303d5308a10b2b6de2d1f15d4737a3c7643860d"
+    },
+    {
+      "name": "part-030.bin",
+      "bytes": 24000000,
+      "sha256": "df0ced1739999b5231f71b5ef0a83601f21a47ef9010b19cdfb0ff55d143639d"
+    },
+    {
+      "name": "part-031.bin",
+      "bytes": 24000000,
+      "sha256": "3d4ad5e93c21defe23c99c663c8c42237f66fbc47182f76d616de5f899dde861"
+    },
+    {
+      "name": "part-032.bin",
+      "bytes": 24000000,
+      "sha256": "0f6cc3be568af21847aaa4360cc872e0ccd45f68856b473f00dcef8047abf264"
+    },
+    {
+      "name": "part-033.bin",
+      "bytes": 24000000,
+      "sha256": "f9f6ae0114458b68dba51d3b5b442296f69ea87e2165f860b2a46c55c9aee8f1"
+    },
+    {
+      "name": "part-034.bin",
+      "bytes": 24000000,
+      "sha256": "979da3503872793f802e0323b646754d92891ebc5cfb235fa5a36791de412ce8"
+    },
+    {
+      "name": "part-035.bin",
+      "bytes": 24000000,
+      "sha256": "66970706cb55a99639c8ce2171c96656ec05f368ad79fcb7f26944d7912860d5"
+    },
+    {
+      "name": "part-036.bin",
+      "bytes": 24000000,
+      "sha256": "3883f6d1ee90381a62c5ba05461cf631ecd6ff13751739fd2857239eb11f6457"
+    },
+    {
+      "name": "part-037.bin",
+      "bytes": 24000000,
+      "sha256": "254d665d78c516a1b8b862da8264b5c56df7775d198580f714ad81673fd91dcd"
+    },
+    {
+      "name": "part-038.bin",
+      "bytes": 24000000,
+      "sha256": "12494ea9a484ea876bfe816ed81fec7ed39b0216c8503007f32fa80669111606"
+    },
+    {
+      "name": "part-039.bin",
+      "bytes": 24000000,
+      "sha256": "939ffd781d90e93c7172e9056f867a5f509bcc97b6df1fb94113bec2fb3590ab"
+    },
+    {
+      "name": "part-040.bin",
+      "bytes": 24000000,
+      "sha256": "3bfb6c334cb76c839c3a88b305d44e1984e689f992fa18e371d2cffe7c63f9bd"
+    },
+    {
+      "name": "part-041.bin",
+      "bytes": 24000000,
+      "sha256": "3552b2cf4aab2971d1b40d42ce03e7203dde4785300906ce94eadcfa4d317ea2"
+    },
+    {
+      "name": "part-042.bin",
+      "bytes": 24000000,
+      "sha256": "73558d6587ec51a2b51d66c04b1e242bd3e96affa7f1baf946724d62c90e74a0"
+    },
+    {
+      "name": "part-043.bin",
+      "bytes": 24000000,
+      "sha256": "fbd3c54c512b21fe0d4560b19356e507496dc2a51dc871798b85a1a6bad26e7e"
+    },
+    {
+      "name": "part-044.bin",
+      "bytes": 14240812,
+      "sha256": "2c1f93b050e7718a7d004d94dbab21502e042a9d6de98add2ae2b5c717eeae99"
     }
   ],
   "stats": {
-    "files": 690,
-    "source_bytes": 176582380
+    "files": 1362,
+    "source_bytes": 1070240812
   },
   "note": "密钥不进仓库。解包见 .library-vault/README.md；口令丢失 = 备份报废。"
 }

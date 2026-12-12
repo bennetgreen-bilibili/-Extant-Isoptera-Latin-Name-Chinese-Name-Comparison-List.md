@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2026,
+ "count": 2055,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -393,6 +393,17 @@
    "s": "allognathotermes-aburiensis",
    "t": "触角 14 节。",
    "z": "阿布里异颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "allognathotermes",
+   "l": "Allognathotermes hypogeus",
+   "s": "allognathotermes-hypogeus",
+   "t": "触角 14 节，第 2 节长于第 3 节，第 4 节长于第 3 节，第 5 节略长于第 4 节。",
+   "z": "地下异颚白蚁"
   },
   {
    "b": "genus",
@@ -2131,15 +2142,14 @@
    "z": "拉曼尖白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "worker"
+    "soldier"
    ],
    "g": "apicotermes",
    "l": "Apicotermes occultus",
    "s": "apicotermes-occultus",
-   "t": "触角 14 节，第 3 节约为第 2 节之半，第 4 节略短于第 2 节。触角 15 节，第 3 节短；",
+   "t": "触角 14 节，第 2 节略超第 3 节 2 倍，第 5 节长于第 4 节。",
    "z": "隐蔽尖白蚁"
   },
   {
@@ -3973,6 +3983,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes intermedius",
+   "s": "coptotermes-intermedius",
+   "t": "触角 14 节，第 3 节极小、几乎与第 4 节难分；触角 14 节（偶 13 节），第 3 节极小或近等于第 4 节。",
+   "z": "中间乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "coptotermes",
@@ -4002,6 +4024,17 @@
    "s": "coptotermes-lacteus",
    "t": "触角 15 或 16 节；",
    "z": "乳色乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes longignathus",
+   "s": "coptotermes-longignathus",
+   "t": "触角 13–14 节（14 节时第 2 节长于第 4 节，第 3 节最短）；",
+   "z": "长颚乳白蚁"
   },
   {
    "b": "species",
@@ -4642,6 +4675,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes dolei",
+   "s": "cryptotermes-dolei",
+   "t": "触角端部各节色深于基部 4 节；触角 13 节，第 1 节长于第 2 节，第 2、3 节等长。",
+   "z": "多尔堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -4737,6 +4781,28 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes kirbyi",
+   "s": "cryptotermes-kirbyi",
+   "t": "触角端部色深于基部；触角 13–16 节，第 2 节与第 3、4 节近等。",
+   "z": "柯比堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes kororensis",
+   "s": "cryptotermes-kororensis",
+   "t": "触角残缺（仅存 7 节，第 1 节长为第 2 节 2 倍，第 2、3 节等长）；",
+   "z": "科罗尔堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -4761,6 +4827,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes merwei",
+   "s": "cryptotermes-merwei",
+   "t": "触角 13–17 节，第 3 节等于或略长于第 2 节。",
+   "z": "默维堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "cryptotermes",
@@ -4768,6 +4845,17 @@
    "s": "cryptotermes-mobydicki",
    "t": "颊角在触角窝下方弱弯曲；触角 11 节，节式 2＞3＝4＜5。",
    "z": "莫比迪克堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes naudei",
+   "s": "cryptotermes-naudei",
+   "t": "触角 13–16 节，第 2 节长于第 3 节，第 4、5 节近等且短于第 3 或第 6 节。",
+   "z": "诺代堆砂白蚁"
   },
   {
    "b": "species",
@@ -4780,6 +4868,17 @@
    "s": "cryptotermes-nitens",
    "t": "触角 11—16 节，多为 13 或 14 节；触角与前胸背板淡黄褐。复眼大、突出、卵形，仅沿触角窝处呈直边。触角 15—18 节，多为 17 节，节式常为 2=3>4=5，少数 2=3=4=5 或 2>3=4=5。",
    "z": "光亮堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes pallidus",
+   "s": "cryptotermes-pallidus",
+   "t": "触角被细毛，17 节，第 1 节短圆柱形，第 2、3 节近等于第 1 节，第 4、5 节约为第 1 节之半。",
+   "z": "苍白堆砂白蚁"
   },
   {
    "b": "species",
@@ -4929,10 +5028,32 @@
     "alate"
    ],
    "g": "cryptotermes",
+   "l": "Cryptotermes silvestrii",
+   "s": "cryptotermes-silvestrii",
+   "t": "触角 12–16 节，第 1 节长为第 2 节 2 倍，第 2、3 节近等，第 4、5 节等长。",
+   "z": "西尔韦斯特里堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
    "l": "Cryptotermes spathifrons",
    "s": "cryptotermes-spathifrons",
    "t": "触角与腹板黄白。与单眼、触角窝及后腹区相邻的边缘常几近直。触角 15—19 节，多为 18 或 17 节，节式 2=3>4=5 或 2<3>4=5。",
    "z": "剑额堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes sukauensis",
+   "s": "cryptotermes-sukauensis",
+   "t": "触角、上唇、腹背板与足色淡；头每侧具 1 对叶状突（较小者位于后唇基侧缘、触角窝前方，较大者位于触角窝下方）；触角 12–14 节，第 2 节长于第 3 节、约为第 4 节的 1.5–2 倍，第 5–14 节依次渐长；",
+   "z": "苏高堆砂白蚁"
   },
   {
    "b": "species",
@@ -5252,6 +5373,18 @@
    "s": "cylindrotermes-sapiranga",
    "t": "触角十一或十二节，第 1 节长为第 2 节之两倍，其余各节近等长，第 3 节有时分裂。触角十二或十三节，第 1 节最长，第 2 节长为第 1 节之半，其余各节近等长，第 3 节有时再分。",
    "z": "萨皮兰加圆筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "cyranotermes",
+   "l": "Cyranotermes caete",
+   "s": "cyranotermes-caete",
+   "t": "背观头壳略长，后部宽于触角处；触角 13 节（第 3 节最长）；触角 13–14 节（第 1 节最长，第 2–4 节近等长，第 5 节及以后较长）；",
+   "z": "卡埃特巨鼻白蚁"
   },
   {
    "b": "species",
@@ -6182,7 +6315,7 @@
    "z": "弗莱彻漠白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
     "worker"
@@ -6190,7 +6323,7 @@
    "g": "eremotermes",
    "l": "Eremotermes indicatus",
    "s": "eremotermes-indicatus",
-   "t": "触角 14 节。触角相对短、节密，14 节；",
+   "t": "触角 14 节；触角 14 节，第 4 节略短于或等于第 3 节；",
    "z": "指示漠白蚁"
   },
   {
@@ -7212,6 +7345,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes canellae",
+   "s": "glyptotermes-canellae",
+   "t": "触角 12 节（2>3<4<5）；",
+   "z": "卡内尔树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -7557,6 +7701,17 @@
    "s": "glyptotermes-kachongensis",
    "t": "头延长、两侧平行，触角之后略收狭；触角 12 节；",
    "z": "卡冲树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes kawandae",
+   "s": "glyptotermes-kawandae",
+   "t": "触角多为 13 或 14 节，第 3 节长短变异但从不长于第 1 节，第 4 节起渐长，端节明显窄于倒数第 2 节；",
+   "z": "卡旺达树白蚁"
   },
   {
    "b": "species",
@@ -8982,6 +9137,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes moluccanus",
+   "s": "hospitalitermes-moluccanus",
+   "t": "触角 14 节，第 3 节略长于第 2 节的 2 倍且与第 4 节等长；",
+   "z": "摩鹿加须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker",
     "alate"
@@ -9782,6 +9948,17 @@
    "s": "kalotermes-rufinotum",
    "t": "复眼小、退化、卵形，靠近触角窝。触角 12—14 节，通常 12，罕 14。触角 13—15 节。",
    "z": "红背木白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "kaudernitermes",
+   "l": "Kaudernitermes kaudernianus",
+   "s": "kaudernitermes-kaudernianus",
+   "t": "触角 13 节，基节长约等于第 2、3 节之和，第 3 节远长于邻节并向基部略细，第 4 节最短，中段各节长约为宽的 2 倍；",
+   "z": "考登考登白蚁"
   },
   {
    "b": "species",
@@ -10985,14 +11162,15 @@
    "z": "浙江大白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker"
    ],
    "g": "macuxitermes",
    "l": "Macuxitermes colombicus",
    "s": "macuxitermes-colombicus",
-   "t": "触角黄色、15 节（第 I 节最长、第 III 节最短）；",
+   "t": "触角黄色、15 节（1>2>3=4=5）；触角 15 节；",
    "z": "哥伦比亚马库希白蚁"
   },
   {
@@ -11098,6 +11276,29 @@
    "s": "marginitermes-hubbardi",
    "t": "额与头顶间有隆起脊，触角基上方更厚更高；触角 16 节；",
    "z": "哈伯德边白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "megagnathotermes",
+   "l": "Megagnathotermes notandus",
+   "s": "megagnathotermes-notandus",
+   "t": "触角 15 节，第 2 节长于第 3 节，第 4 节略长于第 3 节并与第 5 节近等。触角 15 节。",
+   "z": "标记大颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes acerbus",
+   "s": "microcerotermes-acerbus",
+   "t": "触角 13 节、向外渐粗，第 3 节最小，基节略长于第 2 节，第 4、5 节等长；",
+   "z": "粗鲁锯白蚁"
   },
   {
    "b": "species",
@@ -11303,6 +11504,18 @@
    "s": "microcerotermes-depokensis",
    "t": "触角 13 节，第 3 节短，第 2 与第 4 节各约第 3 节的两倍长；两型触角后方均有眼斑。触角 13 节，第 3 节小（小工蚁中极小）。口器与触角棕黑色；复眼高凸、略呈卵形，前缘触及触角窝。与复眼相距超过其长径，与触角相距更远。触角 14 节，第 3 节极小，第 2 节长等于第 3、4 节之和。",
    "z": "德波锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes dolichognathus",
+   "s": "microcerotermes-dolichognathus",
+   "t": "触角 13 节，第 3 节稍短；触角 13 节，第 3 节略短于第 4 节；",
+   "z": "狭颚锯白蚁"
   },
   {
    "b": "species",
@@ -11544,6 +11757,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes masaiaticus",
+   "s": "microcerotermes-masaiaticus",
+   "t": "触角 14 节，第 3、4 节远短于其余各节且有时分隔不完全。",
+   "z": "马赛亚特锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker",
     "alate"
@@ -11576,6 +11800,17 @@
    "s": "microcerotermes-nanus",
    "t": "触角 14 节，第 3 节最小，第 4 节与第 2 节等长而更宽、圆，第 5 节小于第 4 节。",
    "z": "侏儒锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes nemoralis",
+   "s": "microcerotermes-nemoralis",
+   "t": "触角 14 节，第 3 节极短而窄，第 4 节短但与第 5 节等宽。",
+   "z": "树林锯白蚁"
   },
   {
    "b": "species",
@@ -12469,14 +12704,14 @@
    "z": "吻长仿白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "mirocapritermes",
    "l": "Mirocapritermes concaveus",
    "s": "mirocapritermes-concaveus",
-   "t": "触角 14 节；",
+   "t": "触角 14 节，第 2 节显著长于第 3 节，第 4 节最短；",
    "z": "凹瘤白蚁"
   },
   {
@@ -13019,6 +13254,17 @@
    "s": "nasutitermes-dixoni",
    "t": "触角通常 13 节，极少 12 或 14 节；触角 14 节；触角 15 节；",
    "z": "迪克森象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes dolichorhinos",
+   "s": "nasutitermes-dolichorhinos",
+   "t": "触角 11–12 节，第 2 节最短，第 4 节短于或等于第 3 节。",
+   "z": "长鼻象白蚁"
   },
   {
    "b": "species",
@@ -14508,15 +14754,14 @@
    "z": "中部新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "alate"
+    "soldier"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes guyana",
    "s": "neocapritermes-guyana",
-   "t": "触角 15 或 16 节，少数种第 5–16 节延长。触角 16 或 17 节。",
+   "t": "触角与口器褐色；触角基下方具指向前侧角的小隆起；侧观头背缘平直（至触角水平下斜），腹缘微凸。触角 15 节，第 3–5 节短且近等，第 6–11 节渐长，第 12–14 节短于前节且近等，第 15 节短于第 14 节。",
    "z": "圭亚那新扭白蚁"
   },
   {
@@ -14566,15 +14811,14 @@
    "z": "微型新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "alate"
+    "soldier"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes pumilis",
    "s": "neocapritermes-pumilis",
-   "t": "触角 15 或 16 节，少数种第 5–16 节延长。触角 16 或 17 节。",
+   "t": "触角 15 节，第 1 节最长，第 2 节长于第 3 节，第 4、5 节最短；",
    "z": "侏儒新扭白蚁"
   },
   {
@@ -14589,15 +14833,14 @@
    "z": "鼹鼠新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "alate"
+    "soldier"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes talpoides",
    "s": "neocapritermes-talpoides",
-   "t": "触角 15 或 16 节，少数种第 5–16 节延长。触角 16 或 17 节。",
+   "t": "触角 15–16 节，第 3 节最短，第 4 节短于第 5 节，第 8–12 节近等且最长。",
    "z": "似鼹鼠新扭白蚁"
   },
   {
@@ -14621,18 +14864,6 @@
    "s": "neocapritermes-unicornis",
    "t": "触角 16 节，第 1 节最大，第 2 节大于第 5 节，第 4、3 节最短。",
    "z": "独角新扭白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "neocapritermes",
-   "l": "Neocapritermes utiariti",
-   "s": "neocapritermes-utiariti",
-   "t": "触角 15 或 16 节，少数种第 5–16 节延长。触角 16 或 17 节。",
-   "z": "乌蒂亚里蒂新扭白蚁"
   },
   {
    "b": "species",
@@ -15002,6 +15233,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes gestri",
+   "s": "neotermes-gestri",
+   "t": "触角 15 节（小兵蚁 16 节），第 3 节杵状、长于第 4 节；触角 18–20 节，第 3 节略长于第 4 节；",
+   "z": "盖斯特新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "neotermes",
@@ -15229,6 +15472,17 @@
    "s": "neotermes-miracapitalis",
    "t": "兵蚁头与上唇近橘红，前唇基灰黄，上颚黑褐而基部稍淡，触角第三节近橘红、其余各节灰黄，胸、腹背板与足灰黄，体被稀疏毛。眼小，眼长径与眼至触角的距离近等长。触角十三节，第三节略长于第二节，第四节最短。",
    "z": "奇头新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes nigeriensis",
+   "s": "neotermes-nigeriensis",
+   "t": "触角似 17 节（基 3 节柱状，其后近球形）；",
+   "z": "尼日利亚新白蚁"
   },
   {
    "b": "species",
@@ -15462,6 +15716,17 @@
    "s": "nitiditermes-orthognathus",
    "t": "触角 15 节，第 3 节略短于第 4 节，第 4 节约与第 2 节等长。触角长 2.33 mm；触角 15 节。",
    "z": "直颚净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes sierraleonicus",
+   "s": "nitiditermes-sierraleonicus",
+   "t": "后颏宽带状（前部宽约为触角基节长的 2 倍），向后收窄；触角 14 节（偶第 3 节不完全分裂而似 15 节），第 2 节等于第 3 节，第 4 节稍小；",
+   "z": "塞拉利昂净白蚁"
   },
   {
    "b": "species",
@@ -15808,6 +16073,17 @@
    "s": "odontotermes-culturarum",
    "t": "触角第 3 节短于第 4 节，第 4 节与第 2 节等长。复眼表现为触角基后方的黑点。触角第 3 节与第 4 节等长，第 2 节大于第 3、第 4 节。",
    "z": "栽培土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes diana",
+   "s": "odontotermes-diana",
+   "t": "触角 19 节，第 3 节最小，第 2 节柱状约等于第 3、4 节之和，第 4、5 节等大；",
+   "z": "黛安娜土白蚁"
   },
   {
    "b": "species",
@@ -16795,6 +17071,18 @@
    "z": "陷额直白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "orthotermes",
+   "l": "Orthotermes mansuetus",
+   "s": "orthotermes-mansuetus",
+   "t": "额部前端至触角水平略隆起，中央具凹陷，距凹陷不远处近垂直截断；触角 13 节，第 1 节略长（长较端宽约多 1/3）。触角 15 节；",
+   "z": "顺从直白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "worker",
@@ -17077,6 +17365,18 @@
    "s": "pericapritermes-ceylonicus",
    "t": "触角 13(?触角 14 节；触角、后唇基、足及中、后胸背板黄色；触角 15 节；",
    "z": "锡兰近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes dumicola",
+   "s": "pericapritermes-dumicola",
+   "t": "触角 14 节，第 2、4 节等长（第 4 节较细），第 5 节长于第 3 节；触角 14 节，第 2、3、4 节均较小；",
+   "z": "栖丛近扭白蚁"
   },
   {
    "b": "species",
@@ -17394,7 +17694,7 @@
    "z": "扁头洞白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
     "alate"
@@ -17402,7 +17702,7 @@
    "g": "porotermes",
    "l": "Porotermes quadricollis",
    "s": "porotermes-quadricollis",
-   "t": "种级（P. adamsoni）：触角 16 至 18 节；种级（P. adamsoni）：触角 15 至 17 节；",
+   "t": "触角 17–19 节；触角粗壮、向端部渐细，19 节（第 3 节为第 2 节长之半，第 4 节长于第 3 节，第 5 节长于第 4 节）；",
    "z": "方颈洞白蚁"
   },
   {
@@ -17441,15 +17741,14 @@
    "z": "二齿后琥珀白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "postelectrotermes",
    "l": "Postelectrotermes castaneiceps",
    "s": "postelectrotermes-castaneiceps",
-   "t": "触角 11–18 节，第三节不特化、骨化不强，长于或短于第四节；触角 13–19 节；",
+   "t": "触角 15 节，基节长等于第 2、3 节之和，第 4 节最小；",
    "z": "栗头后琥珀白蚁"
   },
   {
@@ -18458,17 +18757,6 @@
    "z": "球头始钩白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "psammotermes",
-   "l": "Psammotermes allocerus",
-   "s": "psammotermes-allocerus",
-   "t": "触角节数较多；",
-   "z": "奇白沙白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -18597,15 +18885,14 @@
    "z": "指名亚种"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "pseudacanthotermes",
    "l": "Pseudacanthotermes piceus",
    "s": "pseudacanthotermes-piceus",
-   "t": "触角 19–21 节；触角 23 节（第 2 节长于第 3 节、第 3 节与第 4 节等长）；",
+   "t": "雄虫触角 20 节（第 2、3 节等长，第 4 节小而宽大于长），雌虫触角 21 节（第 3 节小于第 2、4 节）；",
    "z": "柏油伪刺白蚁"
   },
   {
@@ -19125,6 +19412,17 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes emei",
+   "s": "reticulitermes-emei",
+   "t": "触角 14–15 节；",
+   "z": "峨嵋散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes fengduensis",
    "s": "reticulitermes-fengduensis",
    "t": "触角十七至十九节。",
@@ -19152,6 +19450,18 @@
    "s": "reticulitermes-fukienensis",
    "t": "头壳长方形，头阔指数零点五四至零点六零，两侧平行，触角窝后方稍狭，后缘宽圆。触角十五至十六节。标本触角断失，节数不明。",
    "z": "花胸散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes fulvimarginalis",
+   "s": "reticulitermes-fulvimarginalis",
+   "t": "触角 16–17 节；触角 17–18 节；",
+   "z": "褐缘散白蚁"
   },
   {
    "b": "species",
@@ -19389,6 +19699,18 @@
     "alate"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes leptogulus",
+   "s": "reticulitermes-leptogulus",
+   "t": "触角 14–15 节；触角 17 节。",
+   "z": "细颏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes leptomandibularis",
    "s": "reticulitermes-leptomandibularis",
    "t": "触角十五至十六节。触角十七节。",
@@ -19416,6 +19738,17 @@
    "s": "reticulitermes-lii",
    "t": "头壳长方形，头阔指数零点五六至零点六三，两侧接近平行，触角窝后方略微缢缩；触角十四至十五节。触角十六节。",
    "z": "李氏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes lingulatus",
+   "s": "reticulitermes-lingulatus",
+   "t": "触角 14–16 节；",
+   "z": "舌唇散白蚁"
   },
   {
    "b": "species",
@@ -19706,6 +20039,17 @@
    "s": "reticulitermes-qingdaoensis",
    "t": "触角由十六节构成。",
    "z": "青岛散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes qingjiangensis",
+   "s": "reticulitermes-qingjiangensis",
+   "t": "触角 17–18 节；",
+   "z": "清江散白蚁"
   },
   {
    "b": "species",
@@ -22878,7 +23222,7 @@
    "z": "邻近白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
     "worker",
@@ -22887,7 +23231,7 @@
    "g": "termes",
    "l": "Termes riograndensis",
    "s": "termes-riograndensis",
-   "t": "触角 17 节，第 3 节长于第 2 节。复眼在触角后方呈明显的亮斑。触角 17—20 节，第 3 节大小不定。触角 19 节，第 3 节长于第 2 节。",
+   "t": "触角 14 节，第 3 节略短于第 2 节，第 4 节短于第 3 节；触角 14 节，第 3 节略短于第 2 节之半且近等于第 4 节。触角 15 节，第 3 节约为第 2 节长的 1/3，第 4 节为第 3 节长的 2 倍且近等于第 5 节；",
    "z": "里奥格兰德白蚁"
   },
   {
@@ -23099,17 +23443,6 @@
     "soldier"
    ],
    "g": "trinervitermes",
-   "l": "Trinervitermes dispar",
-   "s": "trinervitermes-dispar",
-   "t": "头壳在触角窝后完全不缢缩，除鼻部外无显著刚毛（大兵蚁；",
-   "z": "不同三脉白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "trinervitermes",
    "l": "Trinervitermes disparatus",
    "s": "trinervitermes-disparatus",
    "t": "头壳在触角窝后完全不缢缩，除鼻部外无显著刚毛（大兵蚁；",
@@ -23128,26 +23461,15 @@
    "z": "弗莱彻三脉白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "alate"
    ],
    "g": "trinervitermes",
    "l": "Trinervitermes geminatus",
    "s": "trinervitermes-geminatus",
-   "t": "头壳在触角窝后完全不缢缩，除鼻部外无显著刚毛（大兵蚁；",
+   "t": "触角橙黄至橙色；",
    "z": "成对三脉白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "trinervitermes",
-   "l": "Trinervitermes gratiosus",
-   "s": "trinervitermes-gratiosus",
-   "t": "头壳在触角窝后完全不缢缩，除鼻部外无显著刚毛（大兵蚁；",
-   "z": "常见三脉白蚁"
   },
   {
    "b": "species",

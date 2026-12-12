@@ -1,0 +1,25 @@
+{
+ "zh_name": "倒钩白蚁属",
+ "sections": [
+  {
+   "label": "有翅成虫",
+   "text": "未知。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "上颚刃部并非必然强烈弯曲，可在微弯至强烈弯曲之间变化；上颚刃部较长的种类，其弯曲程度似更明显。"
+  },
+  {
+   "label": "工蚁",
+   "text": "头部可呈圆形，不限于梯形。工蚁消化道盘绕型式与腹面可见的前伸显著混合节（mixed segment）可透过腹部体壁直接观察，是常规鉴定的实用特征（觅食群中常仅见数百头工蚁而少见兵蚁）。"
+  }
+ ],
+ "note": "据 Torales & Fontes (2008) 补充修订的属级鉴别特征（Onkotermes Constantino, 2002）改写；原始建立文献 Constantino et al. (2002) 暂未入库，后续获原文后可进一步补充。",
+ "sources": [
+  {
+   "id": "S0573",
+   "citation": "Torales G. J.; Fontes L. R. 2008. Onkotermes corochus, a new species of termite from Argentina (Isoptera, Termitidae, Termitinae). Sociobiology 52(3): 471–484.",
+   "locator": "p. 472 / 0001-0014.txt"
+  }
+ ]
+}

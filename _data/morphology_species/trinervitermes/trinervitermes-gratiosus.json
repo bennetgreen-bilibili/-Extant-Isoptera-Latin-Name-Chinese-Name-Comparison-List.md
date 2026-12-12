@@ -1,0 +1,17 @@
+{
+ "zh_name": "常见三脉白蚁",
+ "sections": [
+  {
+   "label": "有翅成虫",
+   "text": "头壳、额中央与头顶淡褐至褐色，头顶具 3 条发散的黄褐色条纹（中条在囟正后方端部膨大）；后唇基、上唇、额前缘、触角窝周围与眼后三角区色较淡（黄褐色）；触角黄褐色；前胸背板黄色，足黄色（胫节基部微染黄褐）；翅膜半透明淡黄褐色，亚前缘脉与径分脉黄色。复眼后方头后缘远小于半圆形，紧接眼后微内弯；囟明显，淡色 Y 形或倒 A 形，侧臂端有时略膨大；复眼卵形、突出，头宽/眼径指数 W/E 2.8–3.1；单眼中等大小，距复眼为自身径的 1/5–2/5；后唇基膨大，宽为长的 2.0–2.3 倍，前缘微凹、后缘圆凸。"
+  }
+ ],
+ "note": "据 Sands (1965) 埃塞俄比亚区象白蚁亚科修订专著中的有翅成虫描述改写。",
+ "sources": [
+  {
+   "id": "S0047",
+   "citation": "Sands W. A. 1965. A revision of the termite subfamily Nasutitermitinae (Isoptera, Termitidae) from the Ethiopian Region. Bulletin of the British Museum (Natural History), Entomology, Supplement 4: 1–172.",
+   "locator": "0001-0173.txt (pos 303773)"
+  }
+ ]
+}

@@ -1,10 +1,52 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3 节极小、几乎与第 4 节难分；"
+   ],
+   "color": [
+    "体乳黄白色，头赭黄色，上颚黑褐色；"
+   ],
+   "head": [
+    "头略长于宽，向前渐窄，具少数短毛；"
+   ],
+   "labrum": [
+    "上唇长大于宽、前端呈三角形；"
+   ],
+   "mandibles": [
+    "上颚细长、端尖而略弯，左上颚基齿前方具 3 枚圆形小瘤突，余缘全缘；"
+   ],
+   "measurements": [
+    "量度：体长 4.0 mm，头连上颚长 2.08 mm，头宽 1.04 mm，上颚长 0.84 mm，后足胫节长 0.84 mm。"
+   ],
+   "pilosity": [
+    "前胸背板前缘中央呈较深的角状凹入，表面具较多较长刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央呈较深的角状凹入，表面具较多较长刚毛；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节（偶 13 节），第 3 节极小或近等于第 4 节。"
+   ],
+   "color": [
+    "体草黄色，头乳白色、近圆形；"
+   ],
+   "measurements": [
+    "量度：体长 3.6 mm，头长 1.10 mm，头宽 1.06 mm，触角长 1.70 mm，后足胫节长 0.78 mm。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "coptotermes",
  "latin": "Coptotermes intermedius",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Silvestri F. 1912. Termiti raccolte da L. Fea alla Guinea Portoghese e alle isole S. Thomé, Annobon, Principe e Fernando Poo. Annali del Museo Civico di Storia Naturale di Genova (3) 5: 211–255.",
+  "id": "S0539",
+  "locator": "pp. 218–220 / part-002.txt"
+ },
+ "status": "ok",
  "zh": "中间乳白蚁"
 }

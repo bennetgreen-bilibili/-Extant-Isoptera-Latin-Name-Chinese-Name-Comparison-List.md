@@ -32,35 +32,19 @@
  "isTypeSpecies": false,
  "latin": "Furculitermes cubitalis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "alate": {
-    "eyes": [
-     "头顶在单眼之间平缓而均匀地凸起；",
-     "复眼较平、中等大小，距头下缘略小于其直径的三分之一。"
-    ],
-    "fontanelle": [
-     "头宽卵形、表面平滑，仅囟孔周围有细微刻纹；",
-     "囟孔长形，位于头面一短窄凹窝内；"
-    ],
-    "head": [
-     "头宽卵形、表面平滑，仅囟孔周围有细微刻纹；",
-     "头顶在单眼之间平缓而均匀地凸起；"
-    ]
-   },
    "soldier": {
+    "head": [
+     "形态与一般量度均与 F. brevilabius 极近，主要区别在于上颚呈更明显的肘状急弯（elbowed），且侧观头顶在额突后方凹陷更明显；",
+     "相较于同属亦具肘状上颚的 F. soyeri，本种头两侧向前收束更强、头顶轮廓更凹、上唇中部更短且侧叶较细。"
+    ],
     "labrum": [
-     "上唇大，两侧叶分叉而略窄，末端圆或略截，伸出时超过上颚缘齿；",
-     "上唇前缘深凹——属名即取自分叉的上唇。"
+     "上唇形态亦与 F. brevilabius 近似。",
+     "相较于同属亦具肘状上颚的 F. soyeri，本种头两侧向前收束更强、头顶轮廓更凹、上唇中部更短且侧叶较细。"
     ],
     "mandibles": [
-     "上唇大，两侧叶分叉而略窄，末端圆或略截，伸出时超过上颚缘齿；"
-    ]
-   },
-   "worker": {
-    "mandibles": [
-     "上颚端齿较大；",
-     "右上颚第二缘齿消失；"
+     "形态与一般量度均与 F. brevilabius 极近，主要区别在于上颚呈更明显的肘状急弯（elbowed），且侧观头顶在额突后方凹陷更明显；"
     ]
    }
   },
@@ -68,9 +52,9 @@
   "genus": "furculitermes",
   "latin": "Furculitermes cubitalis",
   "source": {
-   "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–24.",
+   "citation": "Emerson A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–49.",
    "id": "S0100",
-   "locator": "pp. 3–4（Nitiditermes 有翅成虫）"
+   "locator": "p. 29 / full.txt (pos 61740)"
   },
   "status": "ok",
   "zh": "急弯叉白蚁"

@@ -1,0 +1,17 @@
+{
+ "zh_name": "不同三脉白蚁",
+ "sections": [
+  {
+   "label": "有翅成虫",
+   "text": "复眼相对头宽中等大小（头宽/眼径指数 W/E 2.90–3.3）；单眼距复眼略小于自身最短径的 1/6 至略小于 2/5；后唇基宽为长的 2.1–2.5 倍；右上颚磨板具 7–8 条脊；雌虫第 5 腹板前缘淡色腺区极小（宽 0.45–0.54 mm，长 0.15–0.18 mm），尾须圆锥形、长明显大于基宽；头顶被毛不均，不成毡垫状。量度（41 头）：头连复眼宽 1.35–1.58 mm（均 1.44 mm），复眼最大径 0.42–0.50 mm（均 0.46 mm），单眼 0.15–0.20 × 0.17–0.26 mm，单复眼距 0.03–0.06 mm，前胸背板宽 1.20–1.48 mm（均 1.32 mm）、长 0.76–0.97 mm（均 0.84 mm），后足胫节长 1.63–1.99 mm。"
+  }
+ ],
+ "note": "据 Sands (1965) 埃塞俄比亚区象白蚁亚科修订专著中的有翅成虫补充描述与量度改写。",
+ "sources": [
+  {
+   "id": "S0047",
+   "citation": "Sands W. A. 1965. A revision of the termite subfamily Nasutitermitinae (Isoptera, Termitidae) from the Ethiopian Region. Bulletin of the British Museum (Natural History), Entomology, Supplement 4: 1–172.",
+   "locator": "0001-0173.txt (pos 274269)"
+  }
+ ]
+}

@@ -31,7 +31,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes masaiaticus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 3、4 节远短于其余各节且有时分隔不完全。"
+    ],
+    "color": [
+     "头栗褐色，后唇基明显较淡并具暗色中线；",
+     "前胸背板及腹背板与头同色，雌虫腹板至第 6 节具淡色中纵带（雄虫无此带）；",
+     "翅暗褐色，疏被小乳突及刚毛；"
+    ],
+    "eyes": [
+     "复眼圆形、突出；",
+     "单眼小、卵形，距复眼不超过自身短径；",
+     "前胸背板窄于头连复眼宽（10:13），前缘直，两侧微弯收束至几无凹刻的后缘。"
+    ],
+    "head": [
+     "头较长，后缘宽圆、两侧展开；"
+    ],
+    "legs": [
+     "腿节与胫节褐色，跗节黄色。"
+    ],
+    "measurements": [
+     "量度（5 头）：头连复眼宽 0.77–0.84 mm（正模雌 0.81 mm），复眼径 0.19 mm，前胸背板宽 0.59–0.64 mm、长 0.41–0.45 mm，后足胫节长 0.82–0.86 mm，前翅长 7.5–8.0 mm、宽 1.82–1.91 mm。"
+    ],
+    "pronotum": [
+     "前胸背板窄于头连复眼宽（10:13），前缘直，两侧微弯收束至几无凹刻的后缘。"
+    ],
+    "wings": [
+     "前翅中脉具 3–4 端支，肘脉具 8 支以上。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes masaiaticus",
+  "source": {
+   "citation": "Proceedings of the Royal Entomological Society of London, Series B: Taxonomy, Vol. 23 (1954).",
+   "id": "S0743",
+   "locator": "p. 128 / part-002.txt (pos 102766)"
+  },
+  "status": "ok",
+  "zh": "马赛亚特锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-masaiaticus/",
  "rank": "species",
  "subspecies": [],

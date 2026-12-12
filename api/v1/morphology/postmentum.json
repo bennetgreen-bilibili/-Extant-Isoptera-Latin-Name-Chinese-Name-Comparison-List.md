@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 840,
+ "count": 853,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -982,6 +982,17 @@
    "s": "coptotermes-lacteus",
    "t": "后颏最窄处宽 0.272—0.289；",
    "z": "乳色乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
+   "l": "Coptotermes longignathus",
+   "s": "coptotermes-longignathus",
+   "t": "后颏狭长，前端显著低凹光滑无皱纹；",
+   "z": "长颚乳白蚁"
   },
   {
    "b": "species",
@@ -2111,6 +2122,17 @@
     "soldier"
    ],
    "g": "furculitermes",
+   "l": "Furculitermes brevimalatus",
+   "s": "furculitermes-brevimalatus",
+   "t": "侧观头顶近直或极微凹，后颏腹缘均匀圆凸；",
+   "z": "短颚叉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "furculitermes",
    "l": "Furculitermes longilabius",
    "s": "furculitermes-longilabius",
    "t": "后颏（postmentum）侧面观均匀凸出。",
@@ -2302,6 +2324,17 @@
    "s": "glyptotermes-brevicaudatus",
    "t": "后颏（gula）窄，远端三分之一较宽，几乎全长与头愈合。",
    "z": "短尾树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes canellae",
+   "s": "glyptotermes-canellae",
+   "t": "后颏后缘狭于中部；",
+   "z": "卡内尔树白蚁"
   },
   {
    "b": "species",
@@ -4736,6 +4769,17 @@
     "soldier"
    ],
    "g": "mirocapritermes",
+   "l": "Mirocapritermes concaveus",
+   "s": "mirocapritermes-concaveus",
+   "t": "后颏中度拱起，中部以上最宽、以下最狭；",
+   "z": "凹瘤白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "mirocapritermes",
    "l": "Mirocapritermes jiangchengensis",
    "s": "mirocapritermes-jiangchengensis",
    "t": "后颏近长方形，最宽处靠前，腰部不甚明显，前缘最窄。",
@@ -5000,6 +5044,17 @@
     "soldier"
    ],
    "g": "neocapritermes",
+   "l": "Neocapritermes guyana",
+   "s": "neocapritermes-guyana",
+   "t": "后颏向端部加宽，后缘凹、前缘直。",
+   "z": "圭亚那新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
    "l": "Neocapritermes longinotus",
    "s": "neocapritermes-longinotus",
    "t": "后颏（原文 gula）长、细，中部宽约为前部最宽处之半。",
@@ -5059,6 +5114,17 @@
    "s": "neocapritermes-unicornis",
    "t": "后颏前缘 2 根刚毛。头最大高（不含后颏）0.86—0.89；",
    "z": "独角新扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neocapritermes",
+   "l": "Neocapritermes utiariti",
+   "s": "neocapritermes-utiariti",
+   "t": "后颏毛较疏；",
+   "z": "乌蒂亚里蒂新扭白蚁"
   },
   {
    "b": "species",
@@ -5565,6 +5631,17 @@
    "s": "nitiditermes-berghei",
    "t": "后颏最大宽 0.48／0.47—0.51；后颏最小宽 0.39／0.34—0.41；",
    "z": "伯格净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes sierraleonicus",
+   "s": "nitiditermes-sierraleonicus",
+   "t": "后颏宽带状（前部宽约为触角基节长的 2 倍），向后收窄；",
+   "z": "塞拉利昂净白蚁"
   },
   {
    "b": "species",
@@ -7464,6 +7541,17 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes emei",
+   "s": "reticulitermes-emei",
+   "t": "后颏宽区位于前段 1/5，前侧边梯状后扩，腰区细长、两侧平行，腰缩指数 0.27–0.33。",
+   "z": "峨嵋散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes fengduensis",
    "s": "reticulitermes-fengduensis",
    "t": "后颏宽区约在前段五分之一处，前侧边呈梯形而稍凹，腰区较宽，两侧略作弧形，腰缩指数零点四零至零点四三。",
@@ -7490,6 +7578,17 @@
    "s": "reticulitermes-fukienensis",
    "t": "后颏宽区在前段五分之一，前侧边梯形，中段稍凹，腰区宽而长、两边作宽弧，后颏长约当腰宽的六至七倍，腰缩指数零点三九至零点四四。",
    "z": "花胸散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes fulvimarginalis",
+   "s": "reticulitermes-fulvimarginalis",
+   "t": "后颏腰区短宽（腰缩指数 0.44–0.45）；",
+   "z": "褐缘散白蚁"
   },
   {
    "b": "species",
@@ -7704,6 +7803,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes leptogulus",
+   "s": "reticulitermes-leptogulus",
+   "t": "后颏甚细，腰缩指数 0.27–0.31。",
+   "z": "细颏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -7734,6 +7844,17 @@
    "s": "reticulitermes-lii",
    "t": "后颏的最宽区在前段五分之一处，前侧边呈梯形，中段略凹；",
    "z": "李氏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes lingulatus",
+   "s": "reticulitermes-lingulatus",
+   "t": "后颏腰缩指数 0.30–0.36，腰狭与头宽比为 1:6–7、与后颏长比为 1:8–9。",
+   "z": "舌唇散白蚁"
   },
   {
    "b": "species",
@@ -7983,10 +8104,32 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes qingjiangensis",
+   "s": "reticulitermes-qingjiangensis",
+   "t": "后颏宽区位于前段 1/6 处，前侧边梯形后扩，中段稍凹，腰区细长、两侧平行，腰缩指数约 0.28。",
+   "z": "清江散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes rectis",
    "s": "reticulitermes-rectis",
    "t": "后颏最宽处在前段五分之一，前侧缘梯形而后扩，腰区细长，腰缩指数零点二六至零点三零。",
    "z": "直缘散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes rusti",
+   "s": "reticulitermes-rusti",
+   "t": "后颏最宽处为最狭处的 1.58–2.39 倍；",
+   "z": "鲁斯特散白蚁"
   },
   {
    "b": "species",

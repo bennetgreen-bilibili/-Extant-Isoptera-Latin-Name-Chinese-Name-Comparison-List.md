@@ -1,0 +1,17 @@
+{
+ "zh_name": "急弯叉白蚁",
+ "sections": [
+  {
+   "label": "兵蚁",
+   "text": "形态与一般量度均与 F. brevilabius 极近，主要区别在于上颚呈更明显的肘状急弯（elbowed），且侧观头顶在额突后方凹陷更明显；上唇形态亦与 F. brevilabius 近似。相较于同属亦具肘状上颚的 F. soyeri，本种头两侧向前收束更强、头顶轮廓更凹、上唇中部更短且侧叶较细。"
+  }
+ ],
+ "note": "据 Emerson (1960) 原始新种描述及鉴别对比改写。",
+ "sources": [
+  {
+   "id": "S0100",
+   "citation": "Emerson A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–49.",
+   "locator": "p. 29 / full.txt (pos 61740)"
+  }
+ ]
+}

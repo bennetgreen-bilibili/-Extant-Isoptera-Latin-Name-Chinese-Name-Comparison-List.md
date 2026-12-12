@@ -53,34 +53,38 @@
  "isTypeSpecies": false,
  "latin": "Nitiditermes sierraleonicus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "alate": {
-    "eyes": [
-     "头顶在单眼之间平缓均匀地凸起；",
-     "复眼较平、中等大小，距头下缘略小于其直径的三分之一。"
+   "soldier": {
+    "antennae": [
+     "后颏宽带状（前部宽约为触角基节长的 2 倍），向后收窄；",
+     "触角 14 节（偶第 3 节不完全分裂而似 15 节），第 2 节等于第 3 节，第 4 节稍小；"
+    ],
+    "color": [
+     "上颚近黑色（基部黄色）、狭长、无齿，弱弯曲而端部内弯较强；",
+     "足污黄色，腹部因肠道内容物透显暗色。"
     ],
     "fontanelle": [
-     "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-     "囟孔长形，位于头面短窄的凹窝内；"
+     "额略隆突，其下具显著被毛的囟窝；"
     ],
     "head": [
-     "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-     "头顶在单眼之间平缓均匀地凸起；"
-    ]
-   },
-   "soldier": {
-    "fontanelle": [
-     "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
+     "头橙红色、长方形，头宽约为头长（颈至上颚基）的 5/6，头后圆，两侧直且向前微收束；",
+     "前胸背板马鞍形，宽略超头宽之半，前叶远窄短于后叶且中央浅凹刻；"
     ],
-    "mandibles": [
-     "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
-    ]
-   },
-   "worker": {
-    "mandibles": [
-     "上颚与 Cubitermes、Procubitermes、Noditermes、Lepidotermes、Mucrotermes 相似；",
-     "左上颚端部到第一缘齿末端的距离大于第一缘齿末端到第三缘齿末端的距离。"
+    "labrum": [
+     "上唇向前展宽且深分叉呈叉状；"
+    ],
+    "measurements": [
+     "量度：体长 5.0 mm，头连上颚长 2.5–3.0 mm，上颚长 1.5 mm，头宽 1.18 mm。"
+    ],
+    "pilosity": [
+     "额略隆突，其下具显著被毛的囟窝；"
+    ],
+    "postmentum": [
+     "后颏宽带状（前部宽约为触角基节长的 2 倍），向后收窄；"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，宽略超头宽之半，前叶远窄短于后叶且中央浅凹刻；"
     ]
    }
   },
@@ -88,9 +92,9 @@
   "genus": "nitiditermes",
   "latin": "Nitiditermes sierraleonicus",
   "source": {
-   "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–24.",
-   "id": "S0100",
-   "locator": "pp. 3–4（Nitiditermes 有翅成虫）"
+   "citation": "Sjöstedt Y. 1911. Neue Ost- und Westafrikanische Termiten. Entomologisk Tidskrift 32(3–4): 173–188.",
+   "id": "S0655",
+   "locator": "pp. 179–180 / full.txt (as Eutermes sierraleonicus)"
   },
   "status": "ok",
   "zh": "塞拉利昂净白蚁"

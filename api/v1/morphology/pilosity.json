@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1082,
+ "count": 1094,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -297,6 +297,17 @@
    "s": "allognathotermes-aburiensis",
    "t": "头毛被接近 A. hypogeus，但头顶后部的刚毛不如后者长。",
    "z": "阿布里异颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "allognathotermes",
+   "l": "Allognathotermes hypogeus",
+   "s": "allognathotermes-hypogeus",
+   "t": "头厚，长大于宽，两侧近平行，后角圆，背面微凸，囟极小、周缘具极短刚毛且几乎不隆起；上唇短、除横方形基部外近三角形，端部前具约 14 根刚毛；",
+   "z": "地下异颚白蚁"
   },
   {
    "b": "species",
@@ -1388,17 +1399,6 @@
    "s": "apicotermes-lamani",
    "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
    "z": "拉曼尖白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "apicotermes",
-   "l": "Apicotermes occultus",
-   "s": "apicotermes-occultus",
-   "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
-   "z": "隐蔽尖白蚁"
   },
   {
    "b": "genus",
@@ -2739,6 +2739,17 @@
     "soldier"
    ],
    "g": "coptotermes",
+   "l": "Coptotermes intermedius",
+   "s": "coptotermes-intermedius",
+   "t": "前胸背板前缘中央呈较深的角状凹入，表面具较多较长刚毛；",
+   "z": "中间乳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "coptotermes",
    "l": "Coptotermes kishori",
    "s": "coptotermes-kishori",
    "t": "头疏生毛，前胸背板毛厚、腹密生毛。",
@@ -3174,6 +3185,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes kororensis",
+   "s": "cryptotermes-kororensis",
+   "t": "头壳后缘均匀圆弧形，被毛中等，头缝微弱至明显；",
+   "z": "科罗尔堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "cryptotermes",
@@ -3181,6 +3203,17 @@
    "s": "cryptotermes-mobydicki",
    "t": "侧缘有少量刚毛。后缘与侧缘均匀圆，具少量长短不一的刚毛。",
    "z": "莫比迪克堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes pallidus",
+   "s": "cryptotermes-pallidus",
+   "t": "触角被细毛，17 节，第 1 节短圆柱形，第 2、3 节近等于第 1 节，第 4、5 节约为第 1 节之半。",
+   "z": "苍白堆砂白蚁"
   },
   {
    "b": "species",
@@ -3249,6 +3282,17 @@
    "s": "cryptotermes-secundus",
    "t": "头很短、宽，具鲛皮状饰纹，散布长刚毛。上唇短而宽，淡橙黄，中部具一丛中等长的淡刚毛。前胸背板前缘加厚、色深，中部明显凸、隐约呈锯齿状，中部略隆起、向两侧明显抬起，前侧角、侧缘与后侧角圆，后缘中部微呈波状，具稀疏的中等长刚毛。",
    "z": "第二堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes sukauensis",
+   "s": "cryptotermes-sukauensis",
+   "t": "头散生稀疏长短刚毛，上唇端具数根短毛与 2 根长毛。",
+   "z": "苏高堆砂白蚁"
   },
   {
    "b": "species",
@@ -3358,6 +3402,18 @@
    "s": "cylindrotermes-sapiranga",
    "t": "刚毛集中于前部，其余部分稀疏。上唇具 7—8 根刚毛，末端恒有一对较长者，有时另有少量短毛。后颏被短毛，后部较稀，刚毛主要位于前部边缘。前胸背板及其余胸部背板密被短毛与刚毛，刚毛主要在边缘；腹部背板与腹板密被短毛与刚毛，后缘有少量直立刚毛。头部密被刚毛与短毛。胸部背板被短毛与刚毛，刚毛主要在边缘；腹部背板与腹板密被短毛，整个表面有刚毛，主要在边缘，后缘有少量直立刚毛。",
    "z": "萨皮兰加圆筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "cyranotermes",
+   "l": "Cyranotermes caete",
+   "s": "cyranotermes-caete",
+   "t": "上唇短宽非三叶状，具 2 根刚毛；头圆形，具稀疏长刚毛与极短毛；",
+   "z": "卡埃特巨鼻白蚁"
   },
   {
    "b": "species",
@@ -3823,17 +3879,6 @@
     "soldier"
    ],
    "g": "eremotermes",
-   "l": "Eremotermes indicatus",
-   "s": "eremotermes-indicatus",
-   "t": "头被毛，囟周围毛较密；",
-   "z": "指示漠白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "eremotermes",
    "l": "Eremotermes nanus",
    "s": "eremotermes-nanus",
    "t": "头被毛，囟周围毛较密；",
@@ -4179,6 +4224,17 @@
    "s": "glyptotermes-besarensis",
    "t": "头壳与胸部疏生毛，腹部中等密度毛，各背板后缘具一列毛；",
    "z": "贝萨树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes canellae",
+   "s": "glyptotermes-canellae",
+   "t": "头顶侧观具约 12 根中等长刚毛；",
+   "z": "卡内尔树白蚁"
   },
   {
    "b": "species",
@@ -5092,6 +5148,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes moluccanus",
+   "s": "hospitalitermes-moluccanus",
+   "t": "头顶与鼻后各具 1 对刚毛，前胸背板具极微小的稀疏刚毛；",
+   "z": "摩鹿加须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "hospitalitermes",
@@ -5987,6 +6054,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "macuxitermes",
+   "l": "Macuxitermes colombicus",
+   "s": "macuxitermes-colombicus",
+   "t": "头壳表面具细密微刻点（微粒状刻纹），后缘具少数浅色长刚毛；头圆形，具稀疏浅色长直立刚毛，后唇基强烈隆起；",
+   "z": "哥伦比亚马库希白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "malagasitermes",
@@ -6005,6 +6084,17 @@
    "s": "mapinguaritermes-grandidens",
    "t": "头面通常有 6—10 根刚毛。前胸背板前缘黄色，边缘有长刚毛。",
    "z": "大齿红懒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "megagnathotermes",
+   "l": "Megagnathotermes notandus",
+   "s": "megagnathotermes-notandus",
+   "t": "头近圆形，被较多刚毛；",
+   "z": "标记大颚白蚁"
   },
   {
    "b": "species",
@@ -6330,6 +6420,17 @@
    "s": "microcerotermes-nanus",
    "t": "头刚毛极多，部分毛明显长于多数；上唇大，长约等于宽，基部收窄，两侧与前方圆，中部最宽，具数根中等长红色刚毛，两侧与端部透明。前胸背板刚毛极多，窄于头，前缘波状并微向上翘，前侧角圆，两侧斜向后缘，后缘宽而微波状；径分脉全长具多数刚毛；腹部长而细，背板刚毛多如前者。",
    "z": "侏儒锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes nemoralis",
+   "s": "microcerotermes-nemoralis",
+   "t": "头与体均匀被淡色刚毛。",
+   "z": "树林锯白蚁"
   },
   {
    "b": "species",
@@ -8228,14 +8329,14 @@
    "z": "巴西新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes guyana",
    "s": "neocapritermes-guyana",
-   "t": "头通常无密毛被，少数种被短毛及两种大小的少数刚毛；前胸背板毛被较密。",
+   "t": "头面疏被两类细直立刚毛（远半部较密），前足胫节内侧具约 15 根两类刚毛排成一列。",
    "z": "圭亚那新扭白蚁"
   },
   {
@@ -8273,14 +8374,15 @@
    "z": "微型新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier",
+    "worker"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes pumilis",
    "s": "neocapritermes-pumilis",
-   "t": "头通常无密毛被，少数种被短毛及两种大小的少数刚毛；前胸背板毛被较密。",
+   "t": "上唇短，前缘近直、中央具 1 根刚毛；上唇具 6 根中等长刚毛；",
    "z": "侏儒新扭白蚁"
   },
   {
@@ -8295,14 +8397,14 @@
    "z": "鼹鼠新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes talpoides",
    "s": "neocapritermes-talpoides",
-   "t": "头通常无密毛被，少数种被短毛及两种大小的少数刚毛；前胸背板毛被较密。",
+   "t": "头疏生两类细直立刚毛（前侧角附近具 5 根长毛），上唇未见刚毛，后颏各前侧角具 1 根粗长刚毛。",
    "z": "似鼹鼠新扭白蚁"
   },
   {
@@ -8329,14 +8431,14 @@
    "z": "独角新扭白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier"
    ],
    "g": "neocapritermes",
    "l": "Neocapritermes utiariti",
    "s": "neocapritermes-utiariti",
-   "t": "头通常无密毛被，少数种被短毛及两种大小的少数刚毛；前胸背板毛被较密。",
+   "t": "头面颇密且显著地布满微小硬刚毛（前区密于后区）；上唇具约 20 根近直立的两类硬刚毛，中叶处具 2 根前伸毛；前胸背板前叶具较多两类刚毛，前侧角毛丛更显著；",
    "z": "乌蒂亚里蒂新扭白蚁"
   },
   {
@@ -8489,6 +8591,17 @@
    "s": "neotermes-fletcheri",
    "t": "头与体疏被毛。",
    "z": "弗莱彻新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes gestri",
+   "s": "neotermes-gestri",
+   "t": "头略长于眼间宽，具数长刚毛；",
+   "z": "盖斯特新白蚁"
   },
   {
    "b": "species",
@@ -8711,6 +8824,17 @@
    "c": [
     "soldier"
    ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes sierraleonicus",
+   "s": "nitiditermes-sierraleonicus",
+   "t": "额略隆突，其下具显著被毛的囟窝；",
+   "z": "塞拉利昂净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "niuginitermes",
    "l": "Niuginitermes liklik",
    "s": "niuginitermes-liklik",
@@ -8874,6 +8998,17 @@
    "s": "odontotermes-culturarum",
    "t": "头被刚毛与毛；",
    "z": "栽培土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes diana",
+   "s": "odontotermes-diana",
+   "t": "头及前胸背板密被毛；",
+   "z": "黛安娜土白蚁"
   },
   {
    "b": "species",
@@ -9684,6 +9819,18 @@
    "s": "orthognathotermes-wheeleri",
    "t": "后颏有刚毛与短毛。前胸背板表面有短毛与刚毛，边缘较密；中胸背板与后胸背板后缘有刚毛；腹部背片密被短毛与刚毛，腹片有短毛、后缘有刚毛。头壳有少量短毛，腹面更少，刚毛仅见于背面。上唇刚毛不成列。前胸背板较密地被刚毛与短毛；",
    "z": "惠勒直颚白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "orthotermes",
+   "l": "Orthotermes mansuetus",
+   "s": "orthotermes-mansuetus",
+   "t": "囟较大，开口于凹陷后壁中央，周缘具较多刚毛；头近圆形，背面具少量刚毛；",
+   "z": "顺从直白蚁"
   },
   {
    "b": "genus",
@@ -12077,6 +12224,17 @@
     "soldier"
    ],
    "g": "termes",
+   "l": "Termes riograndensis",
+   "s": "termes-riograndensis",
+   "t": "头两侧平行，额中央向前伸出较长的圆锥形被毛额突（长 0.55 mm）；",
+   "z": "里奥格兰德白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "termes",
    "l": "Termes rostratus",
    "s": "termes-rostratus",
    "t": "上唇小，白色，向上弯曲朝向角突，具 2 根张开的刚毛。上颚长 1 mm，刚毛状，明显向下弯。",
@@ -12152,14 +12310,14 @@
    "z": "二型三脉白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "trinervitermes",
    "l": "Trinervitermes dispar",
    "s": "trinervitermes-dispar",
-   "t": "头壳毛被相当均匀而细，出自大小规则的小毛窝，其间散布少数较大的毛窝。",
+   "t": "头顶被毛不均，不成毡垫状。",
    "z": "不同三脉白蚁"
   },
   {
@@ -12183,28 +12341,6 @@
    "s": "trinervitermes-fletcheri",
    "t": "毛被同大型兵蚁。",
    "z": "弗莱彻三脉白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "trinervitermes",
-   "l": "Trinervitermes geminatus",
-   "s": "trinervitermes-geminatus",
-   "t": "头壳毛被相当均匀而细，出自大小规则的小毛窝，其间散布少数较大的毛窝。",
-   "z": "成对三脉白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "trinervitermes",
-   "l": "Trinervitermes gratiosus",
-   "s": "trinervitermes-gratiosus",
-   "t": "头壳毛被相当均匀而细，出自大小规则的小毛窝，其间散布少数较大的毛窝。",
-   "z": "常见三脉白蚁"
   },
   {
    "b": "species",
