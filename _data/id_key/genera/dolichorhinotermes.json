@@ -1,0 +1,35 @@
+{
+  "genus_id": "dolichorhinotermes",
+  "family_id": "rhinotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0042"
+  ],
+  "notes": {
+    "zh-CN": "狭鼻白蚁属；大兵上唇显著伸长达上颚末端且端圆，左上颚两粗齿；小兵头侧缘直或弱凸、囟位于头前部（基突处或之后）、上颚退化为肉质叶、上唇窄长端深叉，触角 14–16 节。",
+    "en": "Major labrum strongly elongate reaching mandible tips with rounded apex; minor head sides straight/convex, fontanelle at/behind mandibular lobes, vestigial fleshy mandibles, narrow deeply forked labrum, antennae 14–16 seg.",
+    "es": "Labro del mayor alargado hasta el ápice mandibular y redondeado; menor con mandíbulas vestigiales, labro estrecho ahorquillado, antenas 14–16 seg."
+  },
+  "traits": {
+    "s_caste_morphism": [
+      "dimorphic_or_trimorphic"
+    ],
+    "s_mandible_basal_serration": [
+      "strong_1_2_teeth",
+      "vestigial_pointed"
+    ],
+    "s_labrum_form": [
+      "major_long_rounded_minor_forked"
+    ],
+    "s_minor_fontanelle_pos": [
+      "at_or_behind_lobes"
+    ],
+    "s_minor_head_sides": [
+      "straight_or_convex"
+    ],
+    "s_antennal_count": [
+      14,
+      16
+    ]
+  }
+}

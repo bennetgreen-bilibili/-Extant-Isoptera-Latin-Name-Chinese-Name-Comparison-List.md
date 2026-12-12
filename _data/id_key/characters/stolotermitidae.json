@@ -1,0 +1,173 @@
+{
+  "module_id": "stolotermitidae",
+  "family_id": "stolotermitidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "胄白蚁科（Stolotermitidae）分属专业性状",
+    "en": "Stolotermitidae — Generic Diagnostic Characters",
+    "es": "Stolotermitidae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "pronotum",
+      "caste": "soldier",
+      "zh-CN": "前胸背板",
+      "en": "Pronotum",
+      "es": "Pronoto"
+    },
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    },
+    {
+      "id": "legs",
+      "caste": "soldier",
+      "zh-CN": "足与尾须",
+      "en": "Legs & cerci",
+      "es": "Patas y cercos"
+    },
+    {
+      "id": "pronotum_a",
+      "caste": "alate",
+      "zh-CN": "前胸背板与足",
+      "en": "Pronotum & legs",
+      "es": "Pronoto y patas"
+    },
+    {
+      "id": "antennae_a",
+      "caste": "alate",
+      "zh-CN": "触角节数",
+      "en": "Antennae",
+      "es": "Antenas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_pronotum_vs_head",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "pronotum",
+      "label": {
+        "zh-CN": "兵蚁前胸背板宽与头宽之比",
+        "en": "Soldier pronotum width vs head width",
+        "es": "Anchura del pronoto vs cabeza"
+      },
+      "states": [
+        {
+          "id": "wider_than_head",
+          "zh-CN": "宽于头（约头宽 1.5 倍）",
+          "en": "Wider than head (~1.5× head width)",
+          "es": "Más ancho que la cabeza (~1.5×)"
+        },
+        {
+          "id": "narrower_cordate",
+          "zh-CN": "远窄于头、小而成心形",
+          "en": "Much narrower than head, small cordate",
+          "es": "Mucho más estrecho, pequeño y cordiforme"
+        }
+      ]
+    },
+    {
+      "id": "s_head_flatness_eyes",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "头壳扁平度与眼面",
+        "en": "Head flatness & eye facets",
+        "es": "Aplanamiento cefálico y facetas oculares"
+      },
+      "states": [
+        {
+          "id": "very_flat_faceted_eyes",
+          "zh-CN": "头与体更扁、眼明显具小眼面",
+          "en": "Flatter head/body, distinct faceted eyes",
+          "es": "Cabeza muy plana, ojos con facetas"
+        },
+        {
+          "id": "larger_less_flat",
+          "zh-CN": "体型较大、头不如胄白蚁扁平",
+          "en": "Larger body, head less flattened",
+          "es": "Cuerpo mayor, cabeza menos aplanada"
+        }
+      ]
+    },
+    {
+      "id": "s_tibial_spurs",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "legs",
+      "label": {
+        "zh-CN": "胫节端距式",
+        "en": "Tibial spur formula",
+        "es": "Fórmula de espolones tibiales"
+      },
+      "states": [
+        {
+          "id": "3_3_2_or_2_2_2",
+          "zh-CN": "前中胫 2–3 枚、后胫 2 枚（3:3:2 或 2:2:2）",
+          "en": "Fore/mid 2–3, hind 2 (3:3:2 or 2:2:2)",
+          "es": "3:3:2 o 2:2:2"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "a_pronotum_y_depression",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "pronotum_a",
+      "label": {
+        "zh-CN": "有翅成虫前胸背板 Y 形凹陷",
+        "en": "Alate pronotum Y-shaped depression",
+        "es": "Depresión en Y del pronoto del alado"
+      },
+      "states": [
+        {
+          "id": "y_shaped_narrow",
+          "zh-CN": "远窄于头，具中央纵凹与前侧凹合成的 Y 形凹陷",
+          "en": "Much narrower than head, with Y-shaped depression",
+          "es": "Estrecho, con depresión en Y"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "无此特征",
+          "en": "Absent",
+          "es": "Ausente"
+        }
+      ]
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_a",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    }
+  ]
+}

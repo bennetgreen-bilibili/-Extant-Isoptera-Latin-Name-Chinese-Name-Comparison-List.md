@@ -1,0 +1,35 @@
+{
+  "genus_id": "anacanthotermes",
+  "family_id": "hodotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0105"
+  ],
+  "notes": {
+    "zh-CN": "无刺白蚁属（北非—西亚—中亚—印度）；兵蚁二型，头近方形略长，前胸背板前部弱隆起，触角 23–25 节；有翅成虫触角 24–31 节。",
+    "en": "North Africa to India harvester termites; soldiers dimorphic, head subquadrate, pronotum anteriorly slightly raised, antennae 23–25 seg.; alate antennae 24–31 seg.",
+    "es": "Termitas recolectoras del norte de África a India; soldados dimórficos, antenas 23–25 seg.; alado 24–31 seg."
+  },
+  "traits": {
+    "s_compound_eyes": [
+      "absent_or_pale"
+    ],
+    "s_pronotum_shape": [
+      "anteriorly_raised_transverse"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_antennal_count": [
+      23,
+      25
+    ],
+    "a_pronotum_shape": [
+      "standard"
+    ],
+    "a_antennal_count": [
+      24,
+      31
+    ]
+  }
+}

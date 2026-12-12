@@ -1,0 +1,217 @@
+{
+  "module_id": "heterotermitidae",
+  "family_id": "heterotermitidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "异白蚁科（Heterotermitidae）分属专业性状",
+    "en": "Heterotermitidae — Generic Diagnostic Characters",
+    "es": "Heterotermitidae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "head",
+      "caste": "soldier",
+      "zh-CN": "头壳与囟",
+      "en": "Head capsule & fontanelle",
+      "es": "Cápsula cefálica y fontanela"
+    },
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    },
+    {
+      "id": "wings",
+      "caste": "alate",
+      "zh-CN": "翅脉与翅膜",
+      "en": "Wings & venation",
+      "es": "Alas y venación"
+    },
+    {
+      "id": "antennae_a",
+      "caste": "alate",
+      "zh-CN": "触角节数",
+      "en": "Antennae",
+      "es": "Antenas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_fontanelle_size",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "兵蚁囟孔大小与开口方向",
+        "en": "Soldier fontanelle size & opening",
+        "es": "Tamaño y apertura de la fontanela"
+      },
+      "states": [
+        {
+          "id": "large_tubular_anterior",
+          "zh-CN": "大型孔口，位于头前端呈短管向前开口",
+          "en": "Large tubular pore at anterior end opening forward",
+          "es": "Poro grande tubular en el extremo anterior"
+        },
+        {
+          "id": "small_dot",
+          "zh-CN": "小而呈点状或小圆形，不呈大管状",
+          "en": "Small dot-like or minute circular pore",
+          "es": "Pequeña, puntiforme o circular diminuta"
+        }
+      ]
+    },
+    {
+      "id": "s_head_shape",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "兵蚁头壳轮廓",
+        "en": "Soldier head shape",
+        "es": "Forma de la cabeza del soldado"
+      },
+      "states": [
+        {
+          "id": "ovoid_narrowed_front",
+          "zh-CN": "卵形，前端显著收窄",
+          "en": "Ovoid / pear-shaped, distinctly narrowed anteriorly",
+          "es": "Ovoide, claramente estrechada adelante"
+        },
+        {
+          "id": "elongate_rectangular_parallel",
+          "zh-CN": "长方形或窄矩形，两侧平行或近平行",
+          "en": "Elongate rectangular, sides parallel or subparallel",
+          "es": "Rectangular alargada, lados paralelos"
+        }
+      ]
+    },
+    {
+      "id": "s_mandibles_inner",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁上颚形态与内缘齿",
+        "en": "Soldier mandible shape & basal teeth",
+        "es": "Mandíbulas y dientes basales"
+      },
+      "states": [
+        {
+          "id": "slender_curved_smooth",
+          "zh-CN": "细长弯曲，内缘除基部锯状缺刻外光滑无齿",
+          "en": "Slender curved, smooth except basal crenulations",
+          "es": "Finas y curvadas, lisas salvo muescas basales"
+        },
+        {
+          "id": "sword_left_tooth_right_smooth",
+          "zh-CN": "剑形端微弯，左上颚基部具 1 齿及锯齿，右颚无齿无锯齿",
+          "en": "Sword-like, left with 1 basal tooth + serrations, right smooth",
+          "es": "En espada, izquierda con diente basal + sierras, derecha lisa"
+        },
+        {
+          "id": "saber_or_hooked",
+          "zh-CN": "军刀状或近钩状（细弱至粗强）",
+          "en": "Saber-like to hooked (slender to robust)",
+          "es": "En sable o ganchudas"
+        }
+      ]
+    },
+    {
+      "id": "s_labrum_apex",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁上唇端部形态",
+        "en": "Soldier labrum apex",
+        "es": "Ápice del labro del soldado"
+      },
+      "states": [
+        {
+          "id": "pointed_tongue",
+          "zh-CN": "尖舌形（端部尖锐）",
+          "en": "Pointed tongue-shaped",
+          "es": "Linguiforme agudo"
+        },
+        {
+          "id": "semicircular_pair_setae",
+          "zh-CN": "舌状，唇端半圆形、生一对长端毛",
+          "en": "Tongue-shaped, semicircular apex with a pair of long apical setae",
+          "es": "Ápice semicircular con un par de setas apicales largas"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "a_wing_pilosity_postclypeus",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "wings",
+      "label": {
+        "zh-CN": "有翅成虫翅面毛被与后唇基",
+        "en": "Alate wing pilosity & postclypeus",
+        "es": "Pilosidad alar y postclípeo del alado"
+      },
+      "states": [
+        {
+          "id": "hairy_wings_flat_postclypeus",
+          "zh-CN": "翅面有毛，后唇基极短而平坦",
+          "en": "Hairy wing membrane, very short flat postclypeus",
+          "es": "Alas pilosas, postclípeo muy corto y plano"
+        },
+        {
+          "id": "dark_sparse_wings_varied_clypeus",
+          "zh-CN": "翅色深、毛少或呈针刺状，横脉成网纹",
+          "en": "Dark wings with sparse setae, reticulate cross-veins",
+          "es": "Alas oscuras poco pilosas con retículo"
+        },
+        {
+          "id": "ocelli_anterior_to_eye",
+          "zh-CN": "单眼位于头前方、复眼之前，前胸背板伸长窄于头",
+          "en": "Ocelli anterior to eyes, pronotum elongate & narrower than head",
+          "es": "Ocelos anteriores a los ojos, pronoto estrecho"
+        }
+      ]
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_a",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    }
+  ]
+}

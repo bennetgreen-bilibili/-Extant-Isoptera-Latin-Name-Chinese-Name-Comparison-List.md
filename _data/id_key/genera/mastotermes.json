@@ -1,0 +1,24 @@
+{
+  "genus_id": "mastotermes",
+  "family_id": "mastotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0039"
+  ],
+  "notes": {
+    "zh-CN": "澳白蚁科唯一现生属；有翅成虫后翅具发达臀叶、前翅肩缝弧状强凸、中脉靠近径分脉。",
+    "en": "Sole extant genus of Mastotermitidae; alate hindwing with developed anal lobe, strongly convex forewing humeral suture, M close to Rs.",
+    "es": "Único género actual de Mastotermitidae; ala posterior del alado con lóbulo anal desarrollado y sutura humeral muy convexa."
+  },
+  "traits": {
+    "a_hindwing_anal_lobe": [
+      "developed"
+    ],
+    "a_forewing_humeral_suture": [
+      "strongly_convex"
+    ],
+    "a_forewing_m_position": [
+      "near_rs"
+    ]
+  }
+}

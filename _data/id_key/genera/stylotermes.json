@@ -1,0 +1,32 @@
+{
+  "genus_id": "stylotermes",
+  "family_id": "stylotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "杆白蚁科唯一现生属；兵蚁与有翅成虫跗节均为 3 节、端距 3:2:2、尾须 2 节无刺突；兵蚁头长方形、上颚军刀状中下 1–2 钝齿、触角 13–19 节；有翅成虫触角 18–22 节。",
+    "en": "Sole extant genus of Stylotermitidae; 3-segmented tarsi, spurs 3:2:2, 2-segmented cerci without styli; soldier rectangular head, saber mandibles with 1–2 blunt teeth, antennae 13–19 seg.; alate antennae 18–22 seg.",
+    "es": "Único género actual de Stylotermitidae; tarsos de 3 segmentos, espolones 3:2:2, mandíbulas en sable con 1–2 dientes romos, antenas del soldado 13–19 seg."
+  },
+  "traits": {
+    "s_tarsi_segments": [
+      "3_segmented"
+    ],
+    "s_mandibles_labrum": [
+      "saber_1_2_blunt_semicircular"
+    ],
+    "s_tibial_spurs": [
+      "3_2_2_cerci_2"
+    ],
+    "s_antennal_count": [
+      13,
+      19
+    ],
+    "a_antennal_count": [
+      18,
+      22
+    ]
+  }
+}

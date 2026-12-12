@@ -1,0 +1,81 @@
+{
+  "module_id": "mastotermitidae",
+  "family_id": "mastotermitidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "澳白蚁科（Mastotermitidae）科属确认性状",
+    "en": "Mastotermitidae — Diagnostic Characters",
+    "es": "Mastotermitidae — Caracteres diagnósticos"
+  },
+  "groups": [
+    {
+      "id": "wings",
+      "caste": "alate",
+      "zh-CN": "翅脉与翅膜",
+      "en": "Wings & venation",
+      "es": "Alas y venación"
+    }
+  ],
+  "characters": [
+    {
+      "id": "a_hindwing_anal_lobe",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "wings",
+      "label": {
+        "zh-CN": "后翅臀叶（Anal lobe）",
+        "en": "Hindwing anal lobe",
+        "es": "Lóbulo anal del ala posterior"
+      },
+      "states": [
+        {
+          "id": "developed",
+          "zh-CN": "发达（现存白蚁中独有）",
+          "en": "Well-developed (unique among extant termites)",
+          "es": "Bien desarrollado (único entre termitas actuales)"
+        }
+      ]
+    },
+    {
+      "id": "a_forewing_humeral_suture",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "wings",
+      "label": {
+        "zh-CN": "前翅肩缝弧度",
+        "en": "Forewing humeral suture curvature",
+        "es": "Curvatura de la sutura humeral anterior"
+      },
+      "states": [
+        {
+          "id": "strongly_convex",
+          "zh-CN": "明显弧状凸出",
+          "en": "Strongly arched / convex",
+          "es": "Fuertemente arqueada / convexa"
+        }
+      ]
+    },
+    {
+      "id": "a_forewing_m_position",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "wings",
+      "label": {
+        "zh-CN": "前翅中脉位置",
+        "en": "Forewing media (M) position",
+        "es": "Posición de la vena media (M)"
+      },
+      "states": [
+        {
+          "id": "near_rs",
+          "zh-CN": "靠近径分脉（Rs）、远离前肘脉",
+          "en": "Close to Rs, far from CuA",
+          "es": "Cercana a Rs, alejada de CuA"
+        }
+      ]
+    }
+  ]
+}

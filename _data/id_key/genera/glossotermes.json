@@ -1,0 +1,34 @@
+{
+  "genus_id": "glossotermes",
+  "family_id": "serritermitidae",
+  "status": "verified",
+  "sources": [
+    "S0040"
+  ],
+  "notes": {
+    "zh-CN": "舌白蚁属；兵蚁头近方形略扁两侧平行、触角窝后具明显眼点、上唇极宽具透明唇缘、左上颚细锯齿且基部具接纳右颚齿突的大沟、前胸背板平拱、触角 13 节。",
+    "en": "Soldier head subquadrate and parallel-sided, distinct eyespot behind antennal socket, very broad labrum with hyaline margin, left mandible finely serrate with large basal groove, antennae 13 seg.",
+    "es": "Soldado con cabeza subcuadrada, mancha ocular evidente, labro muy ancho con borde hialino, mandíbula izquierda con gran surco basal, antenas 13 seg."
+  },
+  "traits": {
+    "s_head_shape": [
+      "subquadrate_parallel"
+    ],
+    "s_eyespot": [
+      "distinct"
+    ],
+    "s_labrum_proportion": [
+      "very_wide_hyaline"
+    ],
+    "s_mandible_serration": [
+      "fine_left_basal_groove"
+    ],
+    "s_pronotum_lobes": [
+      "flat_arched_ant_emarginate"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  }
+}

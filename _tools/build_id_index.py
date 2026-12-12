@@ -149,24 +149,55 @@ def parse_range(val: str) -> list[float] | None:
     return [min(nums[0], nums[-1]), max(nums[0], nums[-1])]
 
 
-def load_species_measurements(genus_id: str, slug: str) -> dict[str, dict[str, list[float]]]:
-    p = ROOT / "_data" / "fauna_measurements" / genus_id / f"{slug}.json"
-    if not p.exists():
-        return {}
-    d = load_json(p)
+def detect_subcaste(caste: str, tbl: dict) -> str:
+    if caste != "soldier":
+        return caste
+    lbl = f"{tbl.get('label_zh', '')} {tbl.get('label_en', '')} {tbl.get('heading', '')}"
+    has_maj = bool(re.search(r"大(?:型)?兵|major\s+soldier", lbl, re.I))
+    has_min = bool(re.search(r"小(?:型)?兵|minor\s+soldier", lbl, re.I))
+    has_med = bool(re.search(r"中(?:型)?兵|medium\s+soldier", lbl, re.I))
+    # Only assign specific subcaste when the table is for one morph, not combined "大、小兵蚁"
+    if has_maj and not has_min and not has_med:
+        return "soldier_major"
+    if has_min and not has_maj and not has_med:
+        return "soldier_minor"
+    if has_med and not has_maj and not has_min:
+        return "soldier_medium"
+    return caste
+
+
+def load_species_measurements(
+    genus_id: str,
+    slug: str,
+    supplement: dict[str, dict[str, list[float]]] | None = None,
+) -> dict[str, dict[str, list[float]]]:
     out: dict[str, dict[str, list[float]]] = {}
-    for tbl in d.get("tables", []):
-        caste = tbl.get("caste") or "other"
-        bucket = out.setdefault(caste, {})
-        for row in tbl.get("rows", []):
-            key = row.get("key")
-            rng = parse_range(row.get("value") or row.get("mean") or "")
-            if not key or rng is None:
-                continue
-            if key in bucket:
-                bucket[key] = [min(bucket[key][0], rng[0]), max(bucket[key][1], rng[1])]
-            else:
-                bucket[key] = rng
+    p = ROOT / "_data" / "fauna_measurements" / genus_id / f"{slug}.json"
+    if p.exists():
+        d = load_json(p)
+        for tbl in d.get("tables", []):
+            base_caste = tbl.get("caste") or "other"
+            sub_caste = detect_subcaste(base_caste, tbl)
+            targets = [sub_caste] if sub_caste == base_caste else [sub_caste, base_caste]
+            for row in tbl.get("rows", []):
+                key = row.get("key")
+                rng = parse_range(row.get("value") or row.get("mean") or "")
+                if not key or rng is None:
+                    continue
+                for tgt in targets:
+                    bucket = out.setdefault(tgt, {})
+                    if key in bucket:
+                        bucket[key] = [min(bucket[key][0], rng[0]), max(bucket[key][1], rng[1])]
+                    else:
+                        bucket[key] = rng
+    # Supplement missing caste/terms from regex-extracted species_measurements.json
+    # (Fauna Sinica hand-curated tables always take precedence)
+    if supplement:
+        for caste, kv in supplement.items():
+            bucket = out.setdefault(caste, {})
+            for key, rng in kv.items():
+                if key not in bucket:
+                    bucket[key] = rng
     return out
 
 
@@ -181,11 +212,38 @@ def load_species_snippets(genus_id: str, slug: str) -> dict[str, str]:
     ms = ROOT / "_data" / "morphology_species" / genus_id / f"{slug}.json"
     if ms.exists():
         d = load_json(ms)
-        label_map = {"兵蚁": "soldier", "有翅成虫": "alate", "工蚁": "worker", "鉴别要点": "diagnosis"}
+        label_map = {
+            "兵蚁": "soldier",
+            "大兵蚁": "soldier_major",
+            "小兵蚁": "soldier_minor",
+            "中兵蚁": "soldier_medium",
+            "大型兵蚁": "soldier_major",
+            "小型兵蚁": "soldier_minor",
+            "中型兵蚁": "soldier_medium",
+            "有翅成虫": "alate",
+            "成虫": "alate",
+            "工蚁": "worker",
+            "拟工蚁": "worker",
+            "假工蚁": "worker",
+            "若虫": "worker",
+            "鉴别要点": "diagnosis",
+            "其他": "diagnosis",
+        }
         for sec in d.get("sections", []):
             ck = label_map.get(sec.get("label", ""))
             if ck and ck not in snippets and sec.get("text"):
                 snippets[ck] = str(sec["text"])[:280]
+        # Build combined soldier snippet when only major/minor sections exist
+        if "soldier" not in snippets:
+            parts = []
+            if snippets.get("soldier_major"):
+                parts.append("【大兵】" + snippets["soldier_major"][:130])
+            if snippets.get("soldier_medium"):
+                parts.append("【中兵】" + snippets["soldier_medium"][:100])
+            if snippets.get("soldier_minor"):
+                parts.append("【小兵】" + snippets["soldier_minor"][:130])
+            if parts:
+                snippets["soldier"] = " ".join(parts)
     return snippets
 
 
@@ -231,6 +289,12 @@ def build_all() -> dict[Path, str]:
     measure_terms = load_json(ROOT / "_data" / "fauna_measure_terms.json")
     geo_adj = load_json(ID_KEY_DIR / "geo_adjacency.json")
     species_by_genus = load_json(ROOT / "_data" / "species_by_genus.json")
+    sup_meas_path = ID_KEY_DIR / "species_measurements.json"
+    sup_meas_all = load_json(sup_meas_path) if sup_meas_path.exists() else {}
+    sp_chars_path = ID_KEY_DIR / "species_characters.json"
+    sp_chars = load_json(sp_chars_path).get("characters", []) if sp_chars_path.exists() else []
+    sp_traits_path = ID_KEY_DIR / "species_traits.json"
+    sp_traits_all = load_json(sp_traits_path) if sp_traits_path.exists() else {}
 
     genera_by_id = {g["id"]: g for g in taxonomy.get("genera", [])}
     tramp_set = set(geo_adj.get("tramp_genera", []))
@@ -300,7 +364,7 @@ def build_all() -> dict[Path, str]:
                 g_realms.update(realms)
                 g_provinces.update(provinces)
 
-                meas = load_species_measurements(gid, slug)
+                meas = load_species_measurements(gid, slug, sup_meas_all.get(slug))
                 snippets = load_species_snippets(gid, slug)
                 photo = photos_map.get(latin)
 
@@ -317,6 +381,15 @@ def build_all() -> dict[Path, str]:
                     "measurements": meas,
                     "snippets": snippets,
                 }
+                sp_morphs = [
+                    m for m in ("major", "medium", "minor")
+                    if f"soldier_{m}" in meas or f"soldier_{m}" in snippets
+                ]
+                if sp_morphs:
+                    sp_entry["soldier_morphs"] = sp_morphs
+                sp_traits = sp_traits_all.get(slug)
+                if sp_traits:
+                    sp_entry["traits"] = sp_traits
                 if photo:
                     sp_entry["photo"] = photo
                 sp_rows.append(sp_entry)
@@ -413,11 +486,12 @@ def build_all() -> dict[Path, str]:
     ]
 
     core_bundle = {
-        "version": "2.0",
+        "version": "2.1",
         "modules": modules_meta,
         "taxonomy_tree": taxonomy_tree,
         "geo": geo_adj,
         "measure_terms": measure_terms,
+        "species_characters": sp_chars,
     }
     outputs[OUT_CORE] = (
         json.dumps(core_bundle, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"

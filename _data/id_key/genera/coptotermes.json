@@ -1,0 +1,38 @@
+{
+  "genus_id": "coptotermes",
+  "family_id": "heterotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "乳白蚁属；兵蚁头卵形前端收窄，囟为大型短管状孔口位于头前端朝前开口，上颚细弯光滑（仅基部锯状缺刻），上唇尖舌形，触角 13–17 节；有翅成虫翅面有毛、触角 18–25 节。",
+    "en": "Soldier ovoid head narrowed in front, huge tubular anterior fontanelle opening forward, slender curved smooth mandibles, pointed labrum, antennae 13–17 seg.; alate hairy wings, antennae 18–25 seg.",
+    "es": "Soldado con cabeza ovoide, fontanela anterior grande tubular, mandíbulas finas y lisas, labro agudo, antenas 13–17 seg.; alado alas pilosas, antenas 18–25 seg."
+  },
+  "traits": {
+    "s_fontanelle_size": [
+      "large_tubular_anterior"
+    ],
+    "s_head_shape": [
+      "ovoid_narrowed_front"
+    ],
+    "s_mandibles_inner": [
+      "slender_curved_smooth"
+    ],
+    "s_labrum_apex": [
+      "pointed_tongue"
+    ],
+    "s_antennal_count": [
+      13,
+      17
+    ],
+    "a_wing_pilosity_postclypeus": [
+      "hairy_wings_flat_postclypeus"
+    ],
+    "a_antennal_count": [
+      18,
+      25
+    ]
+  }
+}

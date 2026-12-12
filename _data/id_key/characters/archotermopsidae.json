@@ -1,0 +1,168 @@
+{
+  "module_id": "archotermopsidae",
+  "family_id": "archotermopsidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "古白蚁科（Archotermopsidae）分属专业性状",
+    "en": "Archotermopsidae — Generic Diagnostic Characters",
+    "es": "Archotermopsidae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "head",
+      "caste": "soldier",
+      "zh-CN": "头壳与囟",
+      "en": "Head capsule & fontanelle",
+      "es": "Cápsula cefálica y fontanela"
+    },
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    },
+    {
+      "id": "legs",
+      "caste": "soldier",
+      "zh-CN": "足与尾须",
+      "en": "Legs & cerci",
+      "es": "Patas y cercos"
+    },
+    {
+      "id": "head_a",
+      "caste": "alate",
+      "zh-CN": "头部、眼与单眼",
+      "en": "Head, eyes & ocelli",
+      "es": "Cabeza, ojos y ocelos"
+    },
+    {
+      "id": "antennae_a",
+      "caste": "alate",
+      "zh-CN": "触角节数",
+      "en": "Antennae",
+      "es": "Antenas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_head_post_margin",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "头壳后缘形态",
+        "en": "Posterior margin of head capsule",
+        "es": "Margen posterior de la cabeza"
+      },
+      "states": [
+        {
+          "id": "concave",
+          "zh-CN": "明显凹入（头扁平近矩形）",
+          "en": "Distinctly concave (head flat, subrectangular)",
+          "es": "Claramente cóncavo (cabeza plana subrectangular)"
+        },
+        {
+          "id": "rounded",
+          "zh-CN": "圆弧形",
+          "en": "Rounded",
+          "es": "Redondeado"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_dentition",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "上颚与缘齿",
+        "en": "Mandibles & marginal teeth",
+        "es": "Mandíbulas y dientes marginales"
+      },
+      "states": [
+        {
+          "id": "strong_irregular",
+          "zh-CN": "粗强具不规则强齿",
+          "en": "Strong with irregular robust teeth",
+          "es": "Robustas con dientes irregulares fuertes"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "s_cerci_length",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "legs",
+      "label": {
+        "zh-CN": "尾须发育程度",
+        "en": "Cerci development",
+        "es": "Desarrollo de los cercos"
+      },
+      "states": [
+        {
+          "id": "long_prominent",
+          "zh-CN": "长而显著",
+          "en": "Long and prominent",
+          "es": "Largos y prominentes"
+        }
+      ]
+    },
+    {
+      "id": "a_ocelli_plantula",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head_a",
+      "label": {
+        "zh-CN": "单眼与爪间突（Plantula）",
+        "en": "Ocelli & plantula",
+        "es": "Ocelos y plántula"
+      },
+      "states": [
+        {
+          "id": "ocelli_absent_plantula_present",
+          "zh-CN": "无单眼、跗爪间具 plantula",
+          "en": "Ocelli absent, plantula present",
+          "es": "Sin ocelos, plántula presente"
+        }
+      ]
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_a",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    }
+  ]
+}

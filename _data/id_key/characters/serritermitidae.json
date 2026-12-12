@@ -1,0 +1,185 @@
+{
+  "module_id": "serritermitidae",
+  "family_id": "serritermitidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "齿白蚁科（Serritermitidae）分属专业性状",
+    "en": "Serritermitidae — Generic Diagnostic Characters",
+    "es": "Serritermitidae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "head",
+      "caste": "soldier",
+      "zh-CN": "头壳与囟",
+      "en": "Head capsule & fontanelle",
+      "es": "Cápsula cefálica y fontanela"
+    },
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    },
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "pronotum",
+      "caste": "soldier",
+      "zh-CN": "前胸背板",
+      "en": "Pronotum",
+      "es": "Pronoto"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_head_shape",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "兵蚁头壳轮廓",
+        "en": "Soldier head capsule shape",
+        "es": "Forma de la cabeza del soldado"
+      },
+      "states": [
+        {
+          "id": "subquadrate_parallel",
+          "zh-CN": "近方形略扁，两侧近平行",
+          "en": "Subquadrate, slightly flat, sides subparallel",
+          "es": "Subcuadrada, lados subparalelos"
+        },
+        {
+          "id": "narrowed_anteriorly_wider",
+          "zh-CN": "向前收窄，头宽大于头长",
+          "en": "Narrowing anteriorly, wider than long",
+          "es": "Estrechada hacia adelante, más ancha que larga"
+        }
+      ]
+    },
+    {
+      "id": "s_eyespot",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "触角窝后方眼点",
+        "en": "Eyespot behind antennal socket",
+        "es": "Mancha ocular tras la fosa antenal"
+      },
+      "states": [
+        {
+          "id": "distinct",
+          "zh-CN": "每侧具明显眼点",
+          "en": "Distinct eyespot on each side",
+          "es": "Mancha ocular evidente a cada lado"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "无明显眼点",
+          "en": "Absent",
+          "es": "Ausente"
+        }
+      ]
+    },
+    {
+      "id": "s_labrum_proportion",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "上唇比例与唇缘",
+        "en": "Labrum proportion & apex",
+        "es": "Proporción y ápice del labro"
+      },
+      "states": [
+        {
+          "id": "very_wide_hyaline",
+          "zh-CN": "极宽、两侧圆、端具透明唇缘",
+          "en": "Very broad, rounded sides, hyaline apical margin",
+          "es": "Muy ancho con borde hialino"
+        },
+        {
+          "id": "longer_than_wide_blunt",
+          "zh-CN": "长大于宽、端部钝尖",
+          "en": "Longer than wide, bluntly pointed",
+          "es": "Más largo que ancho, ápice romo"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_serration",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "上颚锯齿与基沟",
+        "en": "Mandible serration & basal groove",
+        "es": "Aserrado mandibular y surco basal"
+      },
+      "states": [
+        {
+          "id": "coarse_apical_serrations",
+          "zh-CN": "两颚端段 1/3 内缘具多数粗大锯齿，无基部大沟",
+          "en": "Both mandibles coarsely serrate on distal 1/3",
+          "es": "Aserrado grueso en el tercio distal"
+        },
+        {
+          "id": "fine_left_basal_groove",
+          "zh-CN": "左颚细锯齿且基部具接纳右颚齿突的大沟",
+          "en": "Left finely serrate with large basal groove",
+          "es": "Izquierda finamente aserrada con gran surco basal"
+        }
+      ]
+    },
+    {
+      "id": "s_pronotum_lobes",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "pronotum",
+      "label": {
+        "zh-CN": "前胸背板前后缘形态",
+        "en": "Pronotum anterior & posterior margins",
+        "es": "Márgenes anterior y posterior del pronoto"
+      },
+      "states": [
+        {
+          "id": "elongate_deeply_bilobed",
+          "zh-CN": "窄长，前后缘均深凹成双叶",
+          "en": "Elongate, both anterior & posterior margins deeply bilobed",
+          "es": "Alargado, ambos márgenes profundamente bilobulados"
+        },
+        {
+          "id": "flat_arched_ant_emarginate",
+          "zh-CN": "平拱，仅前缘明显凹缺",
+          "en": "Flatly arched, anterior margin emarginate",
+          "es": "Ligeramente arqueado, margen anterior escotado"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    }
+  ]
+}

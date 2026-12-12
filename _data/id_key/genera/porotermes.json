@@ -1,0 +1,32 @@
+{
+  "genus_id": "porotermes",
+  "family_id": "stolotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0045"
+  ],
+  "notes": {
+    "zh-CN": "洞白蚁属；兵蚁体型较大、前胸背板宽约为头宽 1.5 倍、尾须长 5 节、触角 16–18 节；有翅成虫无单眼无爪间突、触角 15–17 节。",
+    "en": "Soldier larger, pronotum ~1.5× head width, 5-segmented cerci, antennae 16–18 seg.; alate lacks ocelli and arolium, antennae 15–17 seg.",
+    "es": "Soldado mayor, pronoto ~1.5× el ancho cefálico, cercos de 5 seg., antenas 16–18 seg.; alado sin ocelos, antenas 15–17 seg."
+  },
+  "traits": {
+    "s_pronotum_vs_head": [
+      "wider_than_head"
+    ],
+    "s_head_flatness_eyes": [
+      "larger_less_flat"
+    ],
+    "s_antennal_count": [
+      16,
+      18
+    ],
+    "a_pronotum_y_depression": [
+      "absent"
+    ],
+    "a_antennal_count": [
+      15,
+      17
+    ]
+  }
+}

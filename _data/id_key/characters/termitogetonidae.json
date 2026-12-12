@@ -1,0 +1,135 @@
+{
+  "module_id": "termitogetonidae",
+  "family_id": "termitogetonidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "寡脉白蚁科（Termitogetonidae）科属确认性状",
+    "en": "Termitogetonidae — Diagnostic Characters",
+    "es": "Termitogetonidae — Caracteres diagnósticos"
+  },
+  "groups": [
+    {
+      "id": "head",
+      "caste": "soldier",
+      "zh-CN": "头壳与囟",
+      "en": "Head capsule & fontanelle",
+      "es": "Cápsula cefálica y fontanela"
+    },
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    },
+    {
+      "id": "wings",
+      "caste": "alate",
+      "zh-CN": "翅脉与翅膜",
+      "en": "Wings & venation",
+      "es": "Alas y venación"
+    },
+    {
+      "id": "antennae_a",
+      "caste": "alate",
+      "zh-CN": "触角节数",
+      "en": "Antennae",
+      "es": "Antenas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_head_cordate_flat",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "兵蚁头壳轮廓",
+        "en": "Soldier head shape",
+        "es": "Forma de la cabeza del soldado"
+      },
+      "states": [
+        {
+          "id": "cordate_flat_hairy",
+          "zh-CN": "特征性心形、背腹扁平、全体密被毛",
+          "en": "Diagnostic heart-shaped, dorsoventrally flat, densely hairy",
+          "es": "Cordiforme diagnóstica, aplanada, densamente pilosa"
+        }
+      ]
+    },
+    {
+      "id": "s_mandibles_pronotum",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "上颚与前胸背板",
+        "en": "Mandibles & pronotum",
+        "es": "Mandíbulas y pronoto"
+      },
+      "states": [
+        {
+          "id": "toothless_half_head_pronotum",
+          "zh-CN": "上颚伸长无缘齿；前胸背板极小约为头宽之半",
+          "en": "Elongate toothless mandibles; pronotum ~half head width",
+          "es": "Mandíbulas sin dientes; pronoto ~mitad del ancho cefálico"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "a_wing_venation_reduced",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "wings",
+      "label": {
+        "zh-CN": "有翅成虫翅脉简化",
+        "en": "Alate wing venation reduction",
+        "es": "Reducción de venación alar"
+      },
+      "states": [
+        {
+          "id": "m_and_r_absent",
+          "zh-CN": "翅缺中脉与径脉",
+          "en": "Media (M) and radius (R) absent",
+          "es": "Venas M y R ausentes"
+        }
+      ]
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_a",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    }
+  ]
+}

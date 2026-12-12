@@ -1,0 +1,128 @@
+{
+  "module_id": "stylotermitidae",
+  "family_id": "stylotermitidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "杆白蚁科（Stylotermitidae）科属确认性状",
+    "en": "Stylotermitidae — Diagnostic Characters",
+    "es": "Stylotermitidae — Caracteres diagnósticos"
+  },
+  "groups": [
+    {
+      "id": "legs",
+      "caste": "soldier",
+      "zh-CN": "足与尾须",
+      "en": "Legs & cerci",
+      "es": "Patas y cercos"
+    },
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    },
+    {
+      "id": "antennae_a",
+      "caste": "alate",
+      "zh-CN": "触角节数",
+      "en": "Antennae",
+      "es": "Antenas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_tarsi_segments",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "legs",
+      "label": {
+        "zh-CN": "跗节节数",
+        "en": "Tarsal segments",
+        "es": "Segmentos tarsales"
+      },
+      "states": [
+        {
+          "id": "3_segmented",
+          "zh-CN": "3 节（现存白蚁中极罕见）",
+          "en": "3-segmented (rare among extant termites)",
+          "es": "3 segmentos (muy raro en termitas)"
+        }
+      ]
+    },
+    {
+      "id": "s_mandibles_labrum",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "上颚与上唇",
+        "en": "Mandibles & labrum",
+        "es": "Mandíbulas y labro"
+      },
+      "states": [
+        {
+          "id": "saber_1_2_blunt_semicircular",
+          "zh-CN": "上颚军刀状粗强、内缘中下 1–2 小钝齿；上唇半圆无透明端",
+          "en": "Robust saber mandibles with 1–2 blunt teeth; semicircular labrum",
+          "es": "Mandíbulas en sable con 1–2 dientes romos; labro semicircular"
+        }
+      ]
+    },
+    {
+      "id": "s_tibial_spurs",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "legs",
+      "label": {
+        "zh-CN": "胫节端距式与尾须",
+        "en": "Tibial spurs & cerci",
+        "es": "Espolones tibiales y cercos"
+      },
+      "states": [
+        {
+          "id": "3_2_2_cerci_2",
+          "zh-CN": "端距 3:2:2，尾须 2 节，无刺突",
+          "en": "Spurs 3:2:2, 2-segmented cerci, styli absent",
+          "es": "Espolones 3:2:2, cercos 2 seg., sin estilos"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_a",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    }
+  ]
+}

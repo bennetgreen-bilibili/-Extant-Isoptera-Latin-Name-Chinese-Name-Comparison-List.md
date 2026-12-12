@@ -1,0 +1,28 @@
+{
+  "genus_id": "parrhinotermes",
+  "family_id": "rhinotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "棒鼻白蚁属；单型兵蚁，头卵形扁平，上唇延长呈棒状，上颚军刀状且内缘基部密布 18–21 枚小锯齿，触角 13 节。",
+    "en": "Monomorphic soldier; head ovoid and flat, elongate club/rod-like labrum, saber mandibles densely serrate basally with 18–21 denticles, antennae 13 seg.",
+    "es": "Soldado monomórfico; cabeza ovoide plana, labro en maza, mandíbulas en sable con 18–21 dientecillos basales, antenas 13 seg."
+  },
+  "traits": {
+    "s_caste_morphism": [
+      "monomorphic_biting"
+    ],
+    "s_mandible_basal_serration": [
+      "dense_18_21_serrations"
+    ],
+    "s_labrum_form": [
+      "club_rod"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  }
+}

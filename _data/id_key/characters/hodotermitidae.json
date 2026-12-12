@@ -1,0 +1,179 @@
+{
+  "module_id": "hodotermitidae",
+  "family_id": "hodotermitidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "草白蚁科（Hodotermitidae）分属专业性状",
+    "en": "Hodotermitidae — Generic Diagnostic Characters",
+    "es": "Hodotermitidae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    },
+    {
+      "id": "pronotum",
+      "caste": "soldier",
+      "zh-CN": "前胸背板",
+      "en": "Pronotum",
+      "es": "Pronoto"
+    },
+    {
+      "id": "head",
+      "caste": "soldier",
+      "zh-CN": "头壳与囟",
+      "en": "Head capsule & fontanelle",
+      "es": "Cápsula cefálica y fontanela"
+    },
+    {
+      "id": "pronotum_a",
+      "caste": "alate",
+      "zh-CN": "前胸背板与足",
+      "en": "Pronotum & legs",
+      "es": "Pronoto y patas"
+    },
+    {
+      "id": "antennae_a",
+      "caste": "alate",
+      "zh-CN": "触角节数",
+      "en": "Antennae",
+      "es": "Antenas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_compound_eyes",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁与工蚁黑色复眼",
+        "en": "Pigmented black compound eyes (soldier/worker)",
+        "es": "Ojos compuestos negros (soldado/obrera)"
+      },
+      "states": [
+        {
+          "id": "prominent_black",
+          "zh-CN": "恒具明显黑色复眼",
+          "en": "Always prominent black compound eyes",
+          "es": "Siempre ojos compuestos negros prominentes"
+        },
+        {
+          "id": "absent_or_pale",
+          "zh-CN": "无明显黑色复眼",
+          "en": "Absent or unpigmented",
+          "es": "Ausentes o despigmentados"
+        }
+      ]
+    },
+    {
+      "id": "s_pronotum_shape",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "pronotum",
+      "label": {
+        "zh-CN": "兵蚁前胸背板轮廓",
+        "en": "Soldier pronotum shape",
+        "es": "Forma del pronoto del soldado"
+      },
+      "states": [
+        {
+          "id": "cordate_saddle",
+          "zh-CN": "略近心形、鞍状，前角下弯突",
+          "en": "Subcordate, saddle-shaped, anterior corners bent down",
+          "es": "Subcordiforme en silla de montar"
+        },
+        {
+          "id": "anteriorly_raised_transverse",
+          "zh-CN": "横形前部弱隆起，后缘平至深凹",
+          "en": "Transverse, anteriorly slightly raised, hind margin flat to deeply concave",
+          "es": "Transverso, elevado anteriormente"
+        }
+      ]
+    },
+    {
+      "id": "s_polymorphism",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "兵蚁多态性",
+        "en": "Soldier polymorphism",
+        "es": "Polimorfismo de soldados"
+      },
+      "states": [
+        {
+          "id": "dimorphic",
+          "zh-CN": "二型（大兵、小兵）",
+          "en": "Dimorphic (major & minor)",
+          "es": "Dimórfico (mayor y menor)"
+        },
+        {
+          "id": "monomorphic",
+          "zh-CN": "单型",
+          "en": "Monomorphic",
+          "es": "Monomórfico"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "a_pronotum_shape",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "pronotum_a",
+      "label": {
+        "zh-CN": "有翅成虫前胸背板与单眼",
+        "en": "Alate pronotum & ocelli",
+        "es": "Pronoto y ocelos del alado"
+      },
+      "states": [
+        {
+          "id": "cordate_ocelli_spots",
+          "zh-CN": "近心形鞍状，单眼退化为眼旁黄斑",
+          "en": "Subcordate saddle-shaped, ocelli reduced to yellow spots",
+          "es": "Subcordiforme, ocelos reducidos a manchas amarillas"
+        },
+        {
+          "id": "standard",
+          "zh-CN": "常规草白蚁型",
+          "en": "Standard harvester type",
+          "es": "Tipo recolector estándar"
+        }
+      ]
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_a",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "genus_id": "stolotermes",
+  "family_id": "stolotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0046"
+  ],
+  "notes": {
+    "zh-CN": "胄白蚁属；兵蚁头与体更扁、前胸背板小而心形远窄于头、眼明显具小眼面、端距 3:3:2 或 2:2:2、触角 14–18 节；有翅成虫前胸背板具 Y 形凹陷、触角 15–17 节。",
+    "en": "Soldier flatter head/body, small cordate pronotum much narrower than head, distinct faceted eyes, spurs 3:3:2 or 2:2:2, antennae 14–18 seg.; alate pronotum with Y-shaped depression, antennae 15–17 seg.",
+    "es": "Soldado muy aplanado, pronoto pequeño cordiforme, ojos con facetas, espolones 3:3:2 o 2:2:2, antenas 14–18 seg.; alado con depresión en Y en el pronoto."
+  },
+  "traits": {
+    "s_pronotum_vs_head": [
+      "narrower_cordate"
+    ],
+    "s_head_flatness_eyes": [
+      "very_flat_faceted_eyes"
+    ],
+    "s_tibial_spurs": [
+      "3_3_2_or_2_2_2"
+    ],
+    "s_antennal_count": [
+      14,
+      18
+    ],
+    "a_pronotum_y_depression": [
+      "y_shaped_narrow"
+    ],
+    "a_antennal_count": [
+      15,
+      17
+    ]
+  }
+}

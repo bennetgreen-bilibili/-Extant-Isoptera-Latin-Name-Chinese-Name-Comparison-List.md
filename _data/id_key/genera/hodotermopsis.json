@@ -1,0 +1,28 @@
+{
+  "genus_id": "hodotermopsis",
+  "family_id": "hodotermopsidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "原白蚁科唯一现生属；兵蚁头宽扁近圆、触角可达 24 节、复眼明显、左上颚 4 缘齿右上颚 3 缘齿、后足胫节 4 端刺加 2 侧刺、尾须 4–6 节。",
+    "en": "Sole extant genus of Hodotermopsidae; soldier head broad flat subcircular, antennae up to 24 seg., eyes distinct, left mandible 4 teeth / right 3, hind tibia with 4 apical + 2 lateral spines, cerci 4–6 seg.",
+    "es": "Único género actual de Hodotermopsidae; cabeza ancha y aplanada, mandíbula izquierda con 4 dientes y derecha con 3, tibia posterior con 2 espinas laterales y cercos de 4–6 seg."
+  },
+  "traits": {
+    "s_head_shape": [
+      "broad_flat_rounded"
+    ],
+    "s_mandible_teeth": [
+      "l4_r3"
+    ],
+    "s_hind_tibia_lateral_spines": [
+      "hind_2_lateral_cerci_4_6"
+    ],
+    "s_antennal_count": [
+      20,
+      24
+    ]
+  }
+}

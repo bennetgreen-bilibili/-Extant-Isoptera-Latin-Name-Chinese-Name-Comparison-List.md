@@ -1,0 +1,34 @@
+{
+  "genus_id": "acorhinotermes",
+  "family_id": "rhinotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0041"
+  ],
+  "notes": {
+    "zh-CN": "尖鼻白蚁属；缺大兵蚁（仅小兵蚁已知），头侧缘凹入后部缢缩，囟位于上颚基突之前（上唇基部 1/5 处），上唇极长向端加宽双叶，上颚退化，触角 15–16 节。",
+    "en": "Major soldier absent (minor only); head sides concave and constricted posteriorly, fontanelle anterior to mandibular lobes (basal 1/5 of labrum), hyperelongate bilobed labrum, vestigial mandibles, antennae 15–16 seg.",
+    "es": "Sin soldado mayor; cabeza constreñida posteriormente, fontanela anterior a los lóbulos mandibulares, labro hiperalargado bilobulado, mandíbulas vestigiales, antenas 15–16 seg."
+  },
+  "traits": {
+    "s_caste_morphism": [
+      "minor_only"
+    ],
+    "s_mandible_basal_serration": [
+      "vestigial_pointed"
+    ],
+    "s_labrum_form": [
+      "hyperelongate_widening_bilobed"
+    ],
+    "s_minor_fontanelle_pos": [
+      "anterior_to_mandibular_lobes"
+    ],
+    "s_minor_head_sides": [
+      "concave_constricted"
+    ],
+    "s_antennal_count": [
+      15,
+      16
+    ]
+  }
+}

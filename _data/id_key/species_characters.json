@@ -1,0 +1,689 @@
+{
+  "version": "1.0",
+  "characters": [
+    {
+      "id": "sp_s_head_color",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头壳颜色",
+        "en": "Head capsule color",
+        "es": "Color de la cabeza"
+      },
+      "states": [
+        {
+          "id": "pale_yellow",
+          "zh-CN": "淡黄 / 黄色 / 黄褐",
+          "en": "Pale yellow / yellow-brown",
+          "es": "Amarillo pálido / pardo amarillento"
+        },
+        {
+          "id": "red_brown",
+          "zh-CN": "红褐 / 橙褐 / 棕褐 / 锈褐",
+          "en": "Reddish / orange / ferruginous brown",
+          "es": "Pardo rojizo / anaranjado"
+        },
+        {
+          "id": "dark_black",
+          "zh-CN": "深褐 / 栗褐 / 黑褐 / 黑色",
+          "en": "Dark brown / chestnut / blackish",
+          "es": "Pardo oscuro / castaño / negruzco"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_head_shape",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头壳轮廓",
+        "en": "Head capsule shape",
+        "es": "Forma de la cabeza"
+      },
+      "states": [
+        {
+          "id": "rectangular_cylindrical",
+          "zh-CN": "长方形 / 圆筒形",
+          "en": "Rectangular / cylindrical",
+          "es": "Rectangular / cilíndrica"
+        },
+        {
+          "id": "ovoid_pear",
+          "zh-CN": "卵形 / 梨形 / 椭圆形",
+          "en": "Ovoid / pear-shaped / elliptical",
+          "es": "Ovoide / piriforme / elíptica"
+        },
+        {
+          "id": "subquadrate_short",
+          "zh-CN": "近方形 / 短厚 / 截断形",
+          "en": "Subquadrate / short thick / truncated",
+          "es": "Subcuadrada / corta / truncada"
+        },
+        {
+          "id": "cordate_trapezoid",
+          "zh-CN": "心形 / 梯形 / 扁平",
+          "en": "Cordate / trapezoidal / flattened",
+          "es": "Cordiforme / trapezoidal / aplanada"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_head_sides",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头两侧缘",
+        "en": "Lateral margins of head",
+        "es": "Márgenes laterales cefálicos"
+      },
+      "states": [
+        {
+          "id": "parallel",
+          "zh-CN": "平行或近平行",
+          "en": "Parallel or subparallel",
+          "es": "Paralelos o subparalelos"
+        },
+        {
+          "id": "narrowed_front",
+          "zh-CN": "向前收窄",
+          "en": "Narrowing anteriorly",
+          "es": "Estrechados hacia adelante"
+        },
+        {
+          "id": "convex_rounded",
+          "zh-CN": "圆弧 / 外凸",
+          "en": "Convex / rounded",
+          "es": "Convexos / redondeados"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_frons_profile",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "额部与额峰",
+        "en": "Frons profile & ridges",
+        "es": "Perfil frontal y crestas"
+      },
+      "states": [
+        {
+          "id": "flat_sloping",
+          "zh-CN": "平坦或缓倾",
+          "en": "Flat or gently sloping",
+          "es": "Plana o suavemente inclinada"
+        },
+        {
+          "id": "raised_ridged",
+          "zh-CN": "隆起 / 具额峰、额脊或角突",
+          "en": "Raised / with frontal ridge, lobes or horns",
+          "es": "Elevada / con cresta o lóbulos frontales"
+        },
+        {
+          "id": "steep_truncated",
+          "zh-CN": "陡立 / 垂直平截 / 凹入（堵口型）",
+          "en": "Steep / vertically truncated / concave (phragmotic)",
+          "es": "Abrupta / truncada verticalmente (fragmótica)"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_fontanelle",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "囟（额腺孔）",
+        "en": "Fontanelle",
+        "es": "Fontanela"
+      },
+      "states": [
+        {
+          "id": "large_tubular",
+          "zh-CN": "大型孔口 / 短管状前伸",
+          "en": "Large pore / tubular projecting",
+          "es": "Poro grande / tubular proyectado"
+        },
+        {
+          "id": "small_dot",
+          "zh-CN": "小圆 / 点状 / 沟状",
+          "en": "Small circular / dot-like / grooved",
+          "es": "Pequeña / puntiforme / acanalada"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "缺 / 不显",
+          "en": "Absent or indistinct",
+          "es": "Ausente o indistinta"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_antennal_seg3",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "触角第 3 节",
+        "en": "3rd antennal segment",
+        "es": "3.er segmento antenal"
+      },
+      "states": [
+        {
+          "id": "enlarged_long",
+          "zh-CN": "膨大 / 棒状 / 明显长于第 2 节",
+          "en": "Enlarged / clavate / longer than 2nd",
+          "es": "Engrosado / más largo que el 2.º"
+        },
+        {
+          "id": "subequal",
+          "zh-CN": "与第 2 节近等长",
+          "en": "Subequal to 2nd",
+          "es": "Subigual al 2.º"
+        },
+        {
+          "id": "short",
+          "zh-CN": "短于第 2 节（最小）",
+          "en": "Shorter than 2nd",
+          "es": "Más corto que el 2.º"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_labrum_apex",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "上唇端部",
+        "en": "Labrum apex",
+        "es": "Ápice del labro"
+      },
+      "states": [
+        {
+          "id": "pointed_triangular",
+          "zh-CN": "尖锐 / 三角形 / 尖舌形",
+          "en": "Pointed / triangular",
+          "es": "Agudo / triangular"
+        },
+        {
+          "id": "rounded_tongue",
+          "zh-CN": "半圆 / 宽圆 / 舌形",
+          "en": "Rounded / semicircular / tongue-shaped",
+          "es": "Redondeado / semicircular"
+        },
+        {
+          "id": "truncate_bilobed",
+          "zh-CN": "截平 / 微凹 / 双叶 / 双叉",
+          "en": "Truncate / emarginate / bilobed / forked",
+          "es": "Truncado / escotado / bilobulado"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_mandible_shape",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "上颚弯曲度",
+        "en": "Mandible curvature",
+        "es": "Curvatura mandibular"
+      },
+      "states": [
+        {
+          "id": "straight_slight",
+          "zh-CN": "直 / 剑形 / 仅端部微弯",
+          "en": "Straight / sword-like / slightly curved tip",
+          "es": "Rectas / ligeramente curvadas en el ápice"
+        },
+        {
+          "id": "saber_curved",
+          "zh-CN": "军刀状 / 明显弯曲",
+          "en": "Saber-like / distinctly curved",
+          "es": "En sable / claramente curvadas"
+        },
+        {
+          "id": "short_hooked",
+          "zh-CN": "短粗强弯 / 钩状",
+          "en": "Short stout / strongly hooked",
+          "es": "Cortas, robustas o ganchudas"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_mandible_teeth",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "上颚缘齿",
+        "en": "Mandibular marginal teeth",
+        "es": "Dientes marginales mandibulares"
+      },
+      "states": [
+        {
+          "id": "smooth_basal_only",
+          "zh-CN": "光滑无齿（或仅基部缺刻/微齿）",
+          "en": "Smooth (or minute basal crenulations only)",
+          "es": "Lisas (o solo muescas basales)"
+        },
+        {
+          "id": "1_2_teeth",
+          "zh-CN": "具 1–2 枚明显缘齿",
+          "en": "1–2 distinct marginal teeth",
+          "es": "1–2 dientes marginales"
+        },
+        {
+          "id": "3_plus_or_serrate",
+          "zh-CN": "3 枚以上缘齿或密锯齿",
+          "en": "3+ teeth or finely/coarsely serrate",
+          "es": "3+ dientes o aserradas"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_postmentum_waist",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "后颏腰区",
+        "en": "Postmentum waist",
+        "es": "Cintura del postmentón"
+      },
+      "states": [
+        {
+          "id": "narrow_waisted",
+          "zh-CN": "腰区明显狭缩 / 棒状",
+          "en": "Distinctly constricted waist / club-shaped",
+          "es": "Cintura claramente estrechada"
+        },
+        {
+          "id": "broad_parallel",
+          "zh-CN": "两侧近平行 / 弱收窄",
+          "en": "Subparallel / weakly narrowed",
+          "es": "Subparalelo / poco estrechado"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_pronotum_ant",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前胸背板前缘",
+        "en": "Pronotum anterior margin",
+        "es": "Margen anterior del pronoto"
+      },
+      "states": [
+        {
+          "id": "smooth_shallow",
+          "zh-CN": "平直或宽浅凹",
+          "en": "Straight or shallowly concave",
+          "es": "Recto o levemente cóncavo"
+        },
+        {
+          "id": "deep_notched",
+          "zh-CN": "深凹 / V 形或角状缺刻",
+          "en": "Deeply emarginate / V-notched",
+          "es": "Profundamente escotado / en V"
+        },
+        {
+          "id": "serrate_or_lobed",
+          "zh-CN": "具锯齿 / 波状 / 中部前突",
+          "en": "Serrate / wavy / median projection",
+          "es": "Aserrado / ondulado / proyectado"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_eyes",
+      "caste": "soldier",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "复眼 / 眼点",
+        "en": "Eyes / eyespots",
+        "es": "Ojos / manchas oculares"
+      },
+      "states": [
+        {
+          "id": "pigmented_black",
+          "zh-CN": "具黑色或深色色素",
+          "en": "Pigmented (black or dark)",
+          "es": "Pigmentados (negros u oscuros)"
+        },
+        {
+          "id": "pale_spot",
+          "zh-CN": "淡色 / 白色 / 点状退化",
+          "en": "Pale / unpigmented / spot-like",
+          "es": "Pálidos / puntiformes"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "无复眼",
+          "en": "Absent",
+          "es": "Ausentes"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_head_color",
+      "caste": "alate",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头壳颜色",
+        "en": "Head color",
+        "es": "Color de la cabeza"
+      },
+      "states": [
+        {
+          "id": "pale_yellow",
+          "zh-CN": "淡黄 / 黄色 / 黄褐",
+          "en": "Pale yellow / yellow-brown",
+          "es": "Amarillo / pardo amarillento"
+        },
+        {
+          "id": "red_brown",
+          "zh-CN": "红褐 / 棕褐 / 橙褐",
+          "en": "Reddish / chestnut brown",
+          "es": "Pardo rojizo / castaño"
+        },
+        {
+          "id": "dark_black",
+          "zh-CN": "深褐 / 黑褐 / 黑色",
+          "en": "Dark brown / blackish",
+          "es": "Pardo oscuro / negro"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_ocellus_eye",
+      "caste": "alate",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "单眼与复眼位置",
+        "en": "Ocellus–eye distance",
+        "es": "Posición ocelo–ojo"
+      },
+      "states": [
+        {
+          "id": "touching",
+          "zh-CN": "与复眼相接或紧贴",
+          "en": "Touching or almost touching eye",
+          "es": "Tocando o casi tocando el ojo"
+        },
+        {
+          "id": "separated",
+          "zh-CN": "与复眼分离（有明显间距）",
+          "en": "Separated from eye",
+          "es": "Separado del ojo"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "无单眼",
+          "en": "Ocelli absent",
+          "es": "Sin ocelos"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_wing_color",
+      "caste": "alate",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "翅膜色泽",
+        "en": "Wing membrane color",
+        "es": "Color de la membrana alar"
+      },
+      "states": [
+        {
+          "id": "hyaline_pale",
+          "zh-CN": "透明 / 淡黄 / 浅色",
+          "en": "Hyaline / pale yellowish",
+          "es": "Hialina / amarillenta pálida"
+        },
+        {
+          "id": "brownish_smoky",
+          "zh-CN": "浅褐 / 烟褐 / 灰褐",
+          "en": "Light brown / smoky",
+          "es": "Pardo claro / ahumada"
+        },
+        {
+          "id": "dark_brown",
+          "zh-CN": "深褐 / 暗褐 / 黑褐",
+          "en": "Dark brown / fuscous",
+          "es": "Pardo oscuro / negruzca"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_wing_surface",
+      "caste": "alate",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "翅面毛被与微饰",
+        "en": "Wing pilosity & microsculpture",
+        "es": "Pilosidad y microescultura alar"
+      },
+      "states": [
+        {
+          "id": "glabrous",
+          "zh-CN": "光裸无毛",
+          "en": "Glabrous / bare",
+          "es": "Glabra / sin pelos"
+        },
+        {
+          "id": "hairy",
+          "zh-CN": "翅面具毛 / 密毛 / 针刺状",
+          "en": "Hairy / setose",
+          "es": "Pilosa / con setas"
+        },
+        {
+          "id": "papillose",
+          "zh-CN": "具瘤突 / 颗粒 / 点斑",
+          "en": "Papillose / nodulose / punctate",
+          "es": "Papilosa / nodulosa"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_pronotum_vs_head",
+      "caste": "alate",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前胸背板色泽",
+        "en": "Pronotum vs head color",
+        "es": "Color del pronoto vs cabeza"
+      },
+      "states": [
+        {
+          "id": "concolorous",
+          "zh-CN": "与头同色",
+          "en": "Concolorous with head",
+          "es": "Del mismo color que la cabeza"
+        },
+        {
+          "id": "paler",
+          "zh-CN": "明显浅于头（如黄色）",
+          "en": "Distinctly paler than head",
+          "es": "Claramente más pálido que la cabeza"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_postclypeus",
+      "caste": "alate",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "后唇基隆起",
+        "en": "Postclypeus convexity",
+        "es": "Convexidad del postclípeo"
+      },
+      "states": [
+        {
+          "id": "flat",
+          "zh-CN": "平坦 / 不隆起",
+          "en": "Flat / not inflated",
+          "es": "Plano / no inflado"
+        },
+        {
+          "id": "inflated",
+          "zh-CN": "隆起 / 拱起 / 膨大",
+          "en": "Inflated / arched / convex",
+          "es": "Inflado / arqueado"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_head_color",
+      "caste": "worker",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头壳颜色",
+        "en": "Head color",
+        "es": "Color de la cabeza"
+      },
+      "states": [
+        {
+          "id": "pale_yellow",
+          "zh-CN": "乳白 / 淡黄 / 黄色 / 浅黄褐",
+          "en": "Whitish / pale yellow / yellow-brown",
+          "es": "Blanquecina / amarillo pálido"
+        },
+        {
+          "id": "brown_red",
+          "zh-CN": "黄褐 / 红褐 / 棕褐",
+          "en": "Yellow-brown / reddish brown",
+          "es": "Pardo amarillento / rojizo"
+        },
+        {
+          "id": "dark_black",
+          "zh-CN": "深褐 / 黑褐 / 黑色",
+          "en": "Dark brown / blackish",
+          "es": "Pardo oscuro / negruzca"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_head_shape",
+      "caste": "worker",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头壳轮廓",
+        "en": "Head shape",
+        "es": "Forma de la cabeza"
+      },
+      "states": [
+        {
+          "id": "rounded",
+          "zh-CN": "圆形 / 近圆形",
+          "en": "Circular / subcircular",
+          "es": "Circular / subcircular"
+        },
+        {
+          "id": "ovoid",
+          "zh-CN": "卵形 / 椭圆形",
+          "en": "Ovoid / elliptical",
+          "es": "Ovoide / elíptica"
+        },
+        {
+          "id": "subquadrate",
+          "zh-CN": "近方形 / 五边形",
+          "en": "Subquadrate / pentagonal",
+          "es": "Subcuadrada / pentagonal"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_mandible_apical",
+      "caste": "worker",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "上颚端齿比例",
+        "en": "Mandible apical tooth length",
+        "es": "Proporción del diente apical mandibular"
+      },
+      "states": [
+        {
+          "id": "short_subequal",
+          "zh-CN": "端齿短于或近等于第一缘齿",
+          "en": "Apical tooth shorter than or subequal to M1+2",
+          "es": "Diente apical más corto o subigual a M1+2"
+        },
+        {
+          "id": "long_prominent",
+          "zh-CN": "端齿明显长于第一缘齿",
+          "en": "Apical tooth distinctly longer than M1+2",
+          "es": "Diente apical claramente más largo que M1+2"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_fore_tibia",
+      "caste": "worker",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前足胫节膨大",
+        "en": "Fore tibia inflation",
+        "es": "Engrosamiento de la tibia anterior"
+      },
+      "states": [
+        {
+          "id": "inflated",
+          "zh-CN": "膨大 / 粗壮（掘土型）",
+          "en": "Inflated / stout",
+          "es": "Engrosada / robusta"
+        },
+        {
+          "id": "slender",
+          "zh-CN": "细长 / 不膨大",
+          "en": "Slender / not inflated",
+          "es": "Delgada / no engrosada"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_postclypeus",
+      "caste": "worker",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "后唇基隆起",
+        "en": "Postclypeus inflation",
+        "es": "Convexidad del postclípeo"
+      },
+      "states": [
+        {
+          "id": "inflated",
+          "zh-CN": "隆起 / 膨大 / 拱起",
+          "en": "Inflated / arched",
+          "es": "Inflado / arqueado"
+        },
+        {
+          "id": "flat",
+          "zh-CN": "平坦 / 较短",
+          "en": "Flat / short",
+          "es": "Plano / corto"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_enteric_valve",
+      "caste": "worker",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "肠瓣骨化与刺",
+        "en": "Enteric valve armature",
+        "es": "Armadura de la válvula entérica"
+      },
+      "states": [
+        {
+          "id": "spiny_armed",
+          "zh-CN": "具刺 / 鳞片强骨化",
+          "en": "Spiny / strongly sclerotized scales",
+          "es": "Con espinas / escamas esclerotizadas"
+        },
+        {
+          "id": "unarmed_simple",
+          "zh-CN": "无刺 / 简单膜质",
+          "en": "Unarmed / simple",
+          "es": "Sin espinas / simple"
+        }
+      ]
+    }
+  ]
+}

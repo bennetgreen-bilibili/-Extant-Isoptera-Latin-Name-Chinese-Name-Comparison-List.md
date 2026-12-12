@@ -1,0 +1,38 @@
+{
+  "genus_id": "heterotermes",
+  "family_id": "heterotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0038"
+  ],
+  "notes": {
+    "zh-CN": "异白蚁属；兵蚁头长窄矩形、囟小圆、上颚剑形端微弯（左上颚基部 1 齿及锯齿，右颚无齿无锯齿）、上唇尖锐、触角 13–18 节；有翅成虫单眼位于复眼之前、触角 15–19 节。",
+    "en": "Soldier elongate narrow rectangular head, small circular fontanelle, sword-like mandibles (left 1 basal tooth + serrations, right smooth), pointed labrum, antennae 13–18 seg.; alate ocelli anterior to eyes, antennae 15–19 seg.",
+    "es": "Soldado cabeza rectangular estrecha, fontanela pequeña, mandíbulas en espada (izquierda con diente basal, derecha lisa), labro agudo, antenas 13–18 seg.; alado 15–19 seg."
+  },
+  "traits": {
+    "s_fontanelle_size": [
+      "small_dot"
+    ],
+    "s_head_shape": [
+      "elongate_rectangular_parallel"
+    ],
+    "s_mandibles_inner": [
+      "sword_left_tooth_right_smooth"
+    ],
+    "s_labrum_apex": [
+      "pointed_tongue"
+    ],
+    "s_antennal_count": [
+      13,
+      18
+    ],
+    "a_wing_pilosity_postclypeus": [
+      "ocelli_anterior_to_eye"
+    ],
+    "a_antennal_count": [
+      15,
+      19
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "module_id": "hodotermopsidae",
+  "family_id": "hodotermopsidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "原白蚁科（Hodotermopsidae）科属确认性状",
+    "en": "Hodotermopsidae — Diagnostic Characters",
+    "es": "Hodotermopsidae — Caracteres diagnósticos"
+  },
+  "groups": [
+    {
+      "id": "head",
+      "caste": "soldier",
+      "zh-CN": "头壳与囟",
+      "en": "Head capsule & fontanelle",
+      "es": "Cápsula cefálica y fontanela"
+    },
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "legs",
+      "caste": "soldier",
+      "zh-CN": "足与尾须",
+      "en": "Legs & cerci",
+      "es": "Patas y cercos"
+    },
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_head_shape",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "兵蚁头壳轮廓",
+        "en": "Soldier head shape",
+        "es": "Forma de la cabeza del soldado"
+      },
+      "states": [
+        {
+          "id": "broad_flat_rounded",
+          "zh-CN": "宽扁近圆形，后缘与两侧圆弧状",
+          "en": "Broadly flattened, subcircular with rounded sides",
+          "es": "Ancha y aplanada, subcircular"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_teeth",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "上颚缘齿数",
+        "en": "Mandibular marginal teeth",
+        "es": "Dientes marginales mandibulares"
+      },
+      "states": [
+        {
+          "id": "l4_r3",
+          "zh-CN": "左上颚 4 枚缘齿、右上颚 3 枚",
+          "en": "Left 4 marginal teeth, right 3",
+          "es": "Izquierda 4 dientes, derecha 3"
+        }
+      ]
+    },
+    {
+      "id": "s_hind_tibia_lateral_spines",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "legs",
+      "label": {
+        "zh-CN": "后足胫节侧刺与尾须",
+        "en": "Hind tibia lateral spines & cerci",
+        "es": "Espinas laterales de la tibia posterior y cercos"
+      },
+      "states": [
+        {
+          "id": "hind_2_lateral_cerci_4_6",
+          "zh-CN": "后胫 4 端刺 + 2 侧刺（前中胫无侧刺），尾须 4–6 节",
+          "en": "Hind tibia 4 apical + 2 lateral spines; cerci 4–6 segments",
+          "es": "Tibia posterior con 4 apicales + 2 laterales; cercos 4–6 seg."
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    }
+  ]
+}

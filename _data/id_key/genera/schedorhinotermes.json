@@ -1,0 +1,38 @@
+{
+  "genus_id": "schedorhinotermes",
+  "family_id": "rhinotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "长鼻白蚁属；兵蚁二型（个别澳洲种三型），大兵头短宽近方、上唇短宽六边形具刷状短毛、触角 16–17 节；小兵上唇狭长收腰、端微凹成圆弧两叶、触角 13–16 节；有翅成虫触角 20–22 节。",
+    "en": "Dimorphic (rarely trimorphic) soldiers; major short hexagonal labrum with brush-like setae, antennae 16–17 seg.; minor waisted labrum with weakly bilobed hyaline tip, antennae 13–16 seg.; alate antennae 20–22 seg.",
+    "es": "Soldados dimórficos; mayor con labro hexagonal con cepillo, antenas 16–17 seg.; menor con labro estrechado y bilobulado, antenas 13–16 seg.; alado 20–22 seg."
+  },
+  "traits": {
+    "s_caste_morphism": [
+      "dimorphic_or_trimorphic"
+    ],
+    "s_mandible_basal_serration": [
+      "strong_1_2_teeth"
+    ],
+    "s_labrum_form": [
+      "short_hexagonal_brush"
+    ],
+    "s_minor_fontanelle_pos": [
+      "at_or_behind_lobes"
+    ],
+    "s_minor_head_sides": [
+      "straight_or_convex"
+    ],
+    "s_antennal_count": [
+      13,
+      17
+    ],
+    "a_antennal_count": [
+      20,
+      22
+    ]
+  }
+}

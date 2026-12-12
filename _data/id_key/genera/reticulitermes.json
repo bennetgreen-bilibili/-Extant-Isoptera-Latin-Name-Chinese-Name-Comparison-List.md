@@ -1,0 +1,38 @@
+{
+  "genus_id": "reticulitermes",
+  "family_id": "heterotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "散白蚁属；兵蚁头长方形两侧平行、囟小如点、上唇舌状唇端半圆生一对长端毛、上颚军刀或近钩状、触角 14–19 节；有翅成虫翅深色毛少横脉成网、触角 16–19 节。",
+    "en": "Soldier rectangular parallel-sided head, minute dot fontanelle, tongue-shaped labrum with semicircular apex & pair of long apical setae, saber/hooked mandibles, antennae 14–19 seg.; alate dark sparsely hairy reticulate wings, antennae 16–19 seg.",
+    "es": "Soldado cabeza rectangular, fontanela puntiforme, labro con ápice semicircular y un par de setas largas, antenas 14–19 seg.; alado alas oscuras reticuladas, antenas 16–19 seg."
+  },
+  "traits": {
+    "s_fontanelle_size": [
+      "small_dot"
+    ],
+    "s_head_shape": [
+      "elongate_rectangular_parallel"
+    ],
+    "s_mandibles_inner": [
+      "saber_or_hooked"
+    ],
+    "s_labrum_apex": [
+      "semicircular_pair_setae"
+    ],
+    "s_antennal_count": [
+      14,
+      19
+    ],
+    "a_wing_pilosity_postclypeus": [
+      "dark_sparse_wings_varied_clypeus"
+    ],
+    "a_antennal_count": [
+      16,
+      19
+    ]
+  }
+}

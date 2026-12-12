@@ -1,0 +1,172 @@
+{
+  "module_id": "psammotermitidae",
+  "family_id": "psammotermitidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "沙白蚁科（Psammotermitidae）分属专业性状",
+    "en": "Psammotermitidae — Generic Diagnostic Characters",
+    "es": "Psammotermitidae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "head",
+      "caste": "soldier",
+      "zh-CN": "头壳与囟",
+      "en": "Head capsule & fontanelle",
+      "es": "Cápsula cefálica y fontanela"
+    },
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    },
+    {
+      "id": "antennae_a",
+      "caste": "alate",
+      "zh-CN": "触角节数",
+      "en": "Antennae",
+      "es": "Antenas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_mandible_inner_margin",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁上颚内缘锯齿",
+        "en": "Soldier mandible inner margin",
+        "es": "Margen interno de las mandíbulas"
+      },
+      "states": [
+        {
+          "id": "saber_smooth",
+          "zh-CN": "军刀状，内缘光滑或仅基部有细齿痕",
+          "en": "Saber-like, smooth or faint basal teeth only",
+          "es": "En sable, liso o solo con finos dientes basales"
+        },
+        {
+          "id": "curved_coarsely_serrate",
+          "zh-CN": "较弯曲，两颚中部均具粗锯齿",
+          "en": "More curved, both mandibles coarsely serrate medially",
+          "es": "Curvadas, ambas gruesamente aserradas en el medio"
+        }
+      ]
+    },
+    {
+      "id": "s_fontanelle_groove",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "额腺孔前浅沟",
+        "en": "Anterior groove from fontanelle",
+        "es": "Surco anterior desde la fontanela"
+      },
+      "states": [
+        {
+          "id": "distinct_groove",
+          "zh-CN": "额腺孔明显，前方具约头长 1/3 的浅沟",
+          "en": "Distinct fontanelle with anterior groove (~1/3 head length)",
+          "es": "Fontanela clara con surco anterior (~1/3 de la cabeza)"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "无明显额腺前长沟",
+          "en": "No distinct long anterior groove",
+          "es": "Sin surco anterior largo"
+        }
+      ]
+    },
+    {
+      "id": "s_pilosity",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "头与体毛被",
+        "en": "Head and body pilosity",
+        "es": "Pilosidad de cabeza y cuerpo"
+      },
+      "states": [
+        {
+          "id": "many_long_setae",
+          "zh-CN": "全体具多数长毛",
+          "en": "Numerous long setae over head and body",
+          "es": "Numerosas setas largas"
+        },
+        {
+          "id": "sparse",
+          "zh-CN": "毛较稀疏",
+          "en": "Sparse setae",
+          "es": "Setas escasas"
+        }
+      ]
+    },
+    {
+      "id": "s_labrum_shape",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "上唇形态",
+        "en": "Labrum shape",
+        "es": "Forma del labro"
+      },
+      "states": [
+        {
+          "id": "large_wide_pointed",
+          "zh-CN": "大而宽、端部较尖、无透明唇缘",
+          "en": "Large, broad, pointed apex, no hyaline margin",
+          "es": "Grande, ancho, ápice agudo sin borde hialino"
+        },
+        {
+          "id": "moderate",
+          "zh-CN": "常规舌形",
+          "en": "Standard tongue-shaped",
+          "es": "Linguiforme estándar"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_a",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    }
+  ]
+}

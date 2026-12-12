@@ -1,0 +1,27 @@
+{
+  "genus_id": "psammotermes",
+  "family_id": "psammotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0040"
+  ],
+  "notes": {
+    "zh-CN": "沙白蚁属；兵蚁全体具多数长毛、上颚弯曲且两颚中部均具粗锯齿、上唇大宽端尖无透明唇缘、腿节粗、端距 3:2:2。",
+    "en": "Soldier densely setose with long hairs, curved mandibles coarsely serrate medially on both sides, large broad pointed labrum without hyaline margin, stout femora, spurs 3:2:2.",
+    "es": "Soldado muy piloso, mandíbulas curvadas y gruesamente aserradas en el medio, labro grande y agudo sin borde hialino, espolones 3:2:2."
+  },
+  "traits": {
+    "s_mandible_inner_margin": [
+      "curved_coarsely_serrate"
+    ],
+    "s_fontanelle_groove": [
+      "absent"
+    ],
+    "s_pilosity": [
+      "many_long_setae"
+    ],
+    "s_labrum_shape": [
+      "large_wide_pointed"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "genus_id": "hodotermes",
+  "family_id": "hodotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0118"
+  ],
+  "notes": {
+    "zh-CN": "草白蚁属（非洲）；兵蚁与工蚁均恒具明显黑色复眼，前胸背板近心形鞍状，兵蚁触角 21–30 节；有翅成虫单眼退化为眼旁黄斑、触角 23–30 节。",
+    "en": "Afrotropical harvester termites; both soldiers and workers bear prominent black compound eyes, subcordate saddle pronotum, soldier antennae 21–30 seg.; alate ocelli reduced to yellow spots, antennae 23–30 seg.",
+    "es": "Termitas recolectoras afrotropicales; soldados y obreras con ojos compuestos negros evidentes, pronoto subcordiforme, antenas del soldado 21–30 seg."
+  },
+  "traits": {
+    "s_compound_eyes": [
+      "prominent_black"
+    ],
+    "s_pronotum_shape": [
+      "cordate_saddle"
+    ],
+    "s_antennal_count": [
+      21,
+      30
+    ],
+    "a_pronotum_shape": [
+      "cordate_ocelli_spots"
+    ],
+    "a_antennal_count": [
+      23,
+      30
+    ]
+  }
+}

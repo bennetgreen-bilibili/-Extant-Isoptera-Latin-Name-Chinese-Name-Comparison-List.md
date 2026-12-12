@@ -1,0 +1,32 @@
+{
+  "genus_id": "termitogeton",
+  "family_id": "termitogetonidae",
+  "status": "verified",
+  "sources": [
+    "S0038"
+  ],
+  "notes": {
+    "zh-CN": "寡脉白蚁科唯一现生属；兵蚁头呈特征性心形、背腹扁平、密被毛、上颚无缘齿、前胸背板约为头宽之半、触角 11–15 节；有翅成虫翅缺中脉与径脉、触角 9–15 节。",
+    "en": "Sole extant genus of Termitogetonidae; soldier diagnostic flat heart-shaped hairy head, toothless mandibles, pronotum ~half head width, antennae 11–15 seg.; alate wings lack M & R veins, antennae 9–15 seg.",
+    "es": "Único género actual de Termitogetonidae; soldado con cabeza cordiforme plana y pilosa, mandíbulas sin dientes, antenas 11–15 seg.; alado sin venas M ni R."
+  },
+  "traits": {
+    "s_head_cordate_flat": [
+      "cordate_flat_hairy"
+    ],
+    "s_mandibles_pronotum": [
+      "toothless_half_head_pronotum"
+    ],
+    "s_antennal_count": [
+      11,
+      15
+    ],
+    "a_wing_venation_reduced": [
+      "m_and_r_absent"
+    ],
+    "a_antennal_count": [
+      9,
+      15
+    ]
+  }
+}

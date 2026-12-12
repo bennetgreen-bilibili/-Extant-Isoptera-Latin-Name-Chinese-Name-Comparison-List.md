@@ -1,0 +1,36 @@
+{
+  "genus_id": "rhinotermes",
+  "family_id": "rhinotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0043"
+  ],
+  "notes": {
+    "zh-CN": "鼻白蚁属；大、小兵蚁二型，上唇均前端双叉具沟（大兵短宽、小兵伸出颚外）；大兵左上颚 2 强齿右上颚 1 齿，小兵上颚退化或窄直，触角 14–17 节；有翅成虫触角 20–22 节。",
+    "en": "Dimorphic soldiers with bifurcate grooved labrum (short in major, projecting beyond mandibles in minor); major left 2 strong teeth / right 1, antennae 14–17 seg.; alate antennae 20–22 seg.",
+    "es": "Soldados dimórficos con labro bifurcado y acanalado; antenas del soldado 14–17 seg.; alado 20–22 seg."
+  },
+  "traits": {
+    "s_caste_morphism": [
+      "dimorphic_or_trimorphic"
+    ],
+    "s_mandible_basal_serration": [
+      "strong_1_2_teeth",
+      "vestigial_pointed"
+    ],
+    "s_labrum_form": [
+      "bifurcate_grooved"
+    ],
+    "s_minor_fontanelle_pos": [
+      "at_or_behind_lobes"
+    ],
+    "s_antennal_count": [
+      14,
+      17
+    ],
+    "a_antennal_count": [
+      20,
+      22
+    ]
+  }
+}

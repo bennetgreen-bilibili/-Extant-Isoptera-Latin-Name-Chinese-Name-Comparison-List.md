@@ -1,0 +1,35 @@
+{
+  "genus_id": "prorhinotermes",
+  "family_id": "psammotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "原鼻白蚁属；兵蚁头卵圆至梯形、额腺孔前具约头长 1/3 的浅沟、上颚军刀状内缘光滑（或仅基部细齿痕）、触角 16–19 节；有翅成虫触角 19–22 节。",
+    "en": "Soldier ovoid/trapezoidal head, distinct fontanelle with anterior groove (~1/3 head length), saber-like smooth mandibles, antennae 16–19 seg.; alate antennae 19–22 seg.",
+    "es": "Soldado con cabeza ovoide, fontanela con surco anterior, mandíbulas en sable lisas, antenas 16–19 seg.; alado 19–22 seg."
+  },
+  "traits": {
+    "s_mandible_inner_margin": [
+      "saber_smooth"
+    ],
+    "s_fontanelle_groove": [
+      "distinct_groove"
+    ],
+    "s_pilosity": [
+      "sparse"
+    ],
+    "s_labrum_shape": [
+      "moderate"
+    ],
+    "s_antennal_count": [
+      16,
+      19
+    ],
+    "a_antennal_count": [
+      19,
+      22
+    ]
+  }
+}

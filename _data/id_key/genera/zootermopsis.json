@@ -1,0 +1,25 @@
+{
+  "genus_id": "zootermopsis",
+  "family_id": "archotermopsidae",
+  "status": "partial",
+  "sources": [
+    "S0101"
+  ],
+  "notes": {
+    "zh-CN": "动白蚁属（新北区/北美西部）；大型具颚兵蚁，触角多于 20 节，各品级尾须显著。",
+    "en": "Nearctic Pacific dampwood genus; large mandibulate soldiers with >20 antennal segments and prominent cerci in all castes.",
+    "es": "Género neártico; soldados grandes mandibulados con >20 segmentos antenales y cercos prominentes."
+  },
+  "traits": {
+    "s_mandible_dentition": [
+      "strong_irregular"
+    ],
+    "s_antennal_count": [
+      21,
+      27
+    ],
+    "s_cerci_length": [
+      "long_prominent"
+    ]
+  }
+}

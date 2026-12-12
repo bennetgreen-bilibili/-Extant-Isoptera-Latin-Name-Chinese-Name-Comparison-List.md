@@ -1,0 +1,35 @@
+{
+  "genus_id": "archotermopsis",
+  "family_id": "archotermopsidae",
+  "status": "verified",
+  "sources": [
+    "S0037"
+  ],
+  "notes": {
+    "zh-CN": "古白蚁属（喜马拉雅—东洋区）；兵蚁头大近矩形扁平、后缘明显凹入、触角 20–25 节、上颚具不规则强齿、尾须长；有翅成虫无单眼、具 plantula、触角 24–28 节。",
+    "en": "Himalayan/Oriental dampwood genus; soldier head large flat subrectangular with concave hind margin, antennae 20–25 seg., strong toothed mandibles, long cerci; alate lacks ocelli, plantula present, antennae 24–28 seg.",
+    "es": "Género del Himalaya/Oriental; soldado con cabeza grande plana de margen posterior cóncavo, antenas 20–25 seg., cercos largos; alado sin ocelos y con plántula."
+  },
+  "traits": {
+    "s_head_post_margin": [
+      "concave"
+    ],
+    "s_mandible_dentition": [
+      "strong_irregular"
+    ],
+    "s_antennal_count": [
+      20,
+      25
+    ],
+    "s_cerci_length": [
+      "long_prominent"
+    ],
+    "a_ocelli_plantula": [
+      "ocelli_absent_plantula_present"
+    ],
+    "a_antennal_count": [
+      24,
+      28
+    ]
+  }
+}

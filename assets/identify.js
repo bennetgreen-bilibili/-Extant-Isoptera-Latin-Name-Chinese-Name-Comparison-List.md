@@ -16,7 +16,15 @@
       scopePending: "待录入",
       casteSoldier: "兵蚁",
       casteAlate: "有翅成虫",
-      casteBoth: "联合",
+      casteWorker: "工蚁/拟工蚁",
+      morphLabel: "兵蚁子型",
+      morphAll: "全部子型（任一匹配）",
+      morphMajor: "大兵蚁",
+      morphMedium: "中兵蚁",
+      morphMinor: "小兵蚁",
+      morphBadge2: "兵蚁二型",
+      morphBadge3: "兵蚁三型",
+      noCasteTraits: "本模块属级矩阵暂未收录该品级性状；可切换品级定位到属，或直接进入种级使用工蚁/拟工蚁筛选。",
       geoLabel: "采集地",
       geoAny: "不限",
       geoTitle: "采集地与权重策略",
@@ -65,6 +73,10 @@
       speciesMeasMore: "展开更多量度",
       speciesMeasLess: "收起次要量度",
       speciesMeasHint: "输入实测值自动按 ±5% 变异容差匹配（未录入该量度的物种保留）",
+      speciesTraitsTitle: "种级形态性状筛选（仅显示本属有区分度性状；未录入物种保留）",
+      speciesTraitsClear: "清空性状",
+      speciesGeoFilter: "仅显示所选地区记录种",
+      speciesMatched: "命中",
       loadErr: "数据加载失败，请刷新重试。"
     },
     en: {
@@ -73,7 +85,15 @@
       scopePending: "Pending",
       casteSoldier: "Soldier",
       casteAlate: "Alate",
-      casteBoth: "Both",
+      casteWorker: "Worker / Pseudergate",
+      morphLabel: "Soldier subcaste",
+      morphAll: "All morphs (any match)",
+      morphMajor: "Major",
+      morphMedium: "Medium",
+      morphMinor: "Minor",
+      morphBadge2: "Dimorphic soldier",
+      morphBadge3: "Trimorphic soldier",
+      noCasteTraits: "No genus-level traits encoded for this caste in this module; switch caste to narrow genera, or open Species view for worker/pseudergate filtering.",
       geoLabel: "Locality",
       geoAny: "Any",
       geoTitle: "Locality & Geographic Weighting",
@@ -122,6 +142,10 @@
       speciesMeasMore: "More measurements",
       speciesMeasLess: "Fewer measurements",
       speciesMeasHint: "Measured values match with ±5% tolerance (unmeasured species retained)",
+      speciesTraitsTitle: "Species-level morphological traits (discriminating in this genus; unrecorded species retained)",
+      speciesTraitsClear: "Clear traits",
+      speciesGeoFilter: "Selected region only",
+      speciesMatched: "matched",
       loadErr: "Failed to load identification data."
     },
     es: {
@@ -130,7 +154,15 @@
       scopePending: "Pendiente",
       casteSoldier: "Soldado",
       casteAlate: "Alado",
-      casteBoth: "Ambos",
+      casteWorker: "Obrera / Pseudergado",
+      morphLabel: "Subcasta de soldado",
+      morphAll: "Todas (cualquier morfo)",
+      morphMajor: "Mayor",
+      morphMedium: "Mediano",
+      morphMinor: "Menor",
+      morphBadge2: "Soldado dimórfico",
+      morphBadge3: "Soldado trimórfico",
+      noCasteTraits: "Sin caracteres de género para esta casta en este módulo; cambie de casta o abra la vista de Especies para filtrar obreras/pseudergados.",
       geoLabel: "Localidad",
       geoAny: "Cualquiera",
       geoTitle: "Localidad y ponderación geográfica",
@@ -179,6 +211,10 @@
       speciesMeasMore: "Más medidas",
       speciesMeasLess: "Menos medidas",
       speciesMeasHint: "Los valores medidos usan tolerancia ±5% (especies sin datos se conservan)",
+      speciesTraitsTitle: "Caracteres morfológicos de especie (discriminantes en este género; sin datos se conservan)",
+      speciesTraitsClear: "Limpiar caracteres",
+      speciesGeoFilter: "Solo región seleccionada",
+      speciesMatched: "coinciden",
       loadErr: "No se pudieron cargar los datos."
     }
   };
@@ -200,7 +236,7 @@
 
   const state = {
     moduleId: "kalotermitidae",
-    caste: "soldier", // soldier | alate | both
+    caste: "soldier", // soldier | alate | worker (all castes' selections are always remembered & combined)
     realm: "",
     province: "",
     geoMode: "soft", // soft | pure | strict
@@ -217,7 +253,10 @@
     speciesGenusId: null,
     speciesQuery: "",
     speciesMeas: {},
-    speciesMeasExpanded: false
+    speciesMeasExpanded: false,
+    speciesTraits: {},
+    speciesGeoOnly: false,
+    soldierMorph: "all" // all | major | medium | minor
   };
 
   let CORE = null;
@@ -229,7 +268,7 @@
     if (!h) return;
     const p = new URLSearchParams(h);
     if (p.get("mod")) state.moduleId = p.get("mod");
-    if (["soldier", "alate", "both"].includes(p.get("caste"))) state.caste = p.get("caste");
+    if (["soldier", "alate", "worker"].includes(p.get("caste"))) state.caste = p.get("caste");
     if (p.get("realm")) state.realm = p.get("realm");
     if (p.get("prov")) state.province = p.get("prov");
     if (["soft", "pure", "strict"].includes(p.get("geo"))) state.geoMode = p.get("geo");
@@ -303,7 +342,6 @@
     const activeSel = Object.entries(state.selected).filter(([cid, val]) => {
       const c = charById[cid];
       if (!c) return false;
-      if (state.caste !== "both" && c.caste !== state.caste) return false;
       return val !== "" && val !== null && val !== undefined;
     });
 
@@ -484,6 +522,34 @@
   function renderTopBar(mod) {
     const tolText = state.tolerance === 0 ? T.tol0 : state.tolerance === 1 ? T.tol1 : T.tol2;
     const modShort = tr(mod.title).split("—")[0].split("分属")[0].trim();
+    // Count active selections per caste so switching tabs shows remembered counts
+    let soldierSelCnt = 0;
+    let alateSelCnt = 0;
+    let workerSelCnt = 0;
+    if (state.speciesGenusId) {
+      for (const tid of Object.keys(state.speciesTraits)) {
+        if (tid.startsWith("sp_a_")) alateSelCnt++;
+        else if (tid.startsWith("sp_w_")) workerSelCnt++;
+        else soldierSelCnt++;
+      }
+      for (const [k, v] of Object.entries(state.speciesMeas)) {
+        if (v === "" || v === undefined) continue;
+        if (k.startsWith("alate:")) alateSelCnt++;
+        else if (k.startsWith("worker:")) workerSelCnt++;
+        else soldierSelCnt++;
+      }
+    } else {
+      const cMap = {};
+      (mod.characters || []).forEach(c => { cMap[c.id] = c; });
+      for (const [cid, val] of Object.entries(state.selected)) {
+        const c = cMap[cid];
+        if (!c || val === "" || val === undefined || val === null) continue;
+        if (c.caste === "alate") alateSelCnt++;
+        else if (c.caste === "worker") workerSelCnt++;
+        else if (c.caste === "soldier") soldierSelCnt++;
+      }
+    }
+
     return `
       <header class="id-bar">
         <div class="id-bar-left">
@@ -497,9 +563,9 @@
           </div>
 
           <div class="id-seg" role="group" aria-label="Caste">
-            <button type="button" class="id-seg-btn${state.caste === "soldier" ? " is-active" : ""}" data-caste="soldier">${esc(T.casteSoldier)}</button>
-            <button type="button" class="id-seg-btn${state.caste === "alate" ? " is-active" : ""}" data-caste="alate">${esc(T.casteAlate)}</button>
-            <button type="button" class="id-seg-btn${state.caste === "both" ? " is-active" : ""}" data-caste="both">${esc(T.casteBoth)}</button>
+            <button type="button" class="id-seg-btn${state.caste === "soldier" ? " is-active" : ""}" data-caste="soldier">${esc(T.casteSoldier)}${soldierSelCnt ? ` (${soldierSelCnt})` : ""}</button>
+            <button type="button" class="id-seg-btn${state.caste === "alate" ? " is-active" : ""}" data-caste="alate">${esc(T.casteAlate)}${alateSelCnt ? ` (${alateSelCnt})` : ""}</button>
+            <button type="button" class="id-seg-btn${state.caste === "worker" ? " is-active" : ""}" data-caste="worker">${esc(T.casteWorker)}${workerSelCnt ? ` (${workerSelCnt})` : ""}</button>
           </div>
 
           <div class="id-pop-wrap">
@@ -533,15 +599,16 @@
     mod.characters.forEach(c => { charById[c.id] = c; });
     const entries = Object.entries(state.selected).filter(([cid, val]) => {
       const c = charById[cid];
-      return c && val !== "" && val !== undefined && (state.caste === "both" || c.caste === state.caste);
+      return c && val !== "" && val !== undefined && val !== null;
     });
     if (!entries.length) return "";
     return `
       <div class="id-active-bar">
         ${entries.map(([cid, val]) => {
           const c = charById[cid];
+          const casteTag = c.caste === "alate" ? T.casteAlate : (c.caste === "worker" ? T.casteWorker : T.casteSoldier);
           const vText = c.type === "numeric" ? `${val} ${tr(c.unit)}` : formatTraitValue(c, [val]);
-          return `<span class="id-chip">${esc(tr(c.label))}：<strong>${esc(vText)}</strong><button type="button" data-clear-char="${esc(cid)}" aria-label="${esc(T.clear)}">×</button></span>`;
+          return `<span class="id-chip">[${esc(casteTag)}] ${esc(tr(c.label))}：<strong>${esc(vText)}</strong><button type="button" data-clear-char="${esc(cid)}" aria-label="${esc(T.clear)}">×</button></span>`;
         }).join("")}
       </div>`;
   }
@@ -582,7 +649,15 @@
   }
 
   function renderSidebar(mod, strictGenera) {
-    const visibleChars = mod.characters.filter(c => state.caste === "both" || c.caste === state.caste);
+    const visibleChars = mod.characters.filter(c => c.caste === state.caste);
+    if (!visibleChars.length) {
+      return `
+        <aside class="id-side">
+          <div class="id-rec-box">
+            <p class="id-rec-done">${esc(T.noCasteTraits)}</p>
+          </div>
+        </aside>`;
+    }
     const gains = {};
     visibleChars.forEach(c => { gains[c.id] = computeGain(c, strictGenera); });
 
@@ -721,33 +796,117 @@
         <div class="id-loading">${esc(T.speciesLoading)}</div>`;
     }
 
-    const activeCaste = state.caste === "alate" ? "alate" : "soldier";
+    const activeCaste = state.caste === "alate" ? "alate" : (state.caste === "worker" ? "worker" : "soldier");
+    // Detect whether any species in this genus has soldier subcastes (major/medium/minor)
+    const genusMorphsSet = new Set();
+    for (const sp of bundle.species) {
+      for (const m of (sp.soldier_morphs || [])) genusMorphsSet.add(m);
+    }
+    const hasSoldierMorphs = activeCaste === "soldier" && genusMorphsSet.size > 0;
+    const measBucketKey = (activeCaste === "soldier" && state.soldierMorph !== "all")
+      ? `soldier_${state.soldierMorph}` : activeCaste;
+
     const measCounts = {};
     for (const sp of bundle.species) {
-      const m = (sp.measurements || {})[activeCaste] || {};
+      const m = (sp.measurements || {})[measBucketKey] || (sp.measurements || {})[activeCaste] || {};
       for (const k of Object.keys(m)) measCounts[k] = (measCounts[k] || 0) + 1;
     }
     const allMeasKeys = Object.entries(measCounts).sort((a, b) => b[1] - a[1]).map(x => x[0]);
     const shownMeasKeys = state.speciesMeasExpanded ? allMeasKeys.slice(0, 10) : allMeasKeys.slice(0, 4);
 
+    // Build discriminating species-level morphological traits for this genus & caste
+    const allSpChars = (CORE.species_characters || []).filter(c => c.caste === activeCaste);
+    const activeSpChars = [];
+    for (const c of allSpChars) {
+      const stCounts = {};
+      for (const sp of bundle.species) {
+        const vals = ((sp.traits || {})[activeCaste] || {})[c.id];
+        if (!vals) continue;
+        for (const v of vals) stCounts[v] = (stCounts[v] || 0) + 1;
+      }
+      const presentStates = Object.keys(stCounts);
+      if (presentStates.length >= 2 || state.speciesTraits[c.id]) {
+        activeSpChars.push({ charDef: c, stCounts, distinctCount: presentStates.length });
+      }
+    }
+    activeSpChars.sort((a, b) => {
+      const sa = state.speciesTraits[a.charDef.id] ? 1 : 0;
+      const sb = state.speciesTraits[b.charDef.id] ? 1 : 0;
+      if (sa !== sb) return sb - sa;
+      return b.distinctCount - a.distinctCount;
+    });
+
+    const hasGeoSel = Boolean(state.province || state.realm);
+    const selectedSpTraitEntries = Object.entries(state.speciesTraits);
     const q = (state.speciesQuery || "").trim().toLowerCase();
-    const filtered = bundle.species.filter(sp => {
+
+    const scored = [];
+    for (const sp of bundle.species) {
+      const inGeo = state.province
+        ? (sp.provinces || []).includes(state.province)
+        : (state.realm ? (sp.realms || []).includes(state.realm) : false);
+      if (hasGeoSel && state.speciesGeoOnly && !inGeo) continue;
+
       if (q) {
         const hay = [sp.latin, sp.zh, sp.dist_zh, sp.dist_en, sp.type_locality,
-          (sp.snippets || {}).soldier, (sp.snippets || {}).alate, (sp.snippets || {}).diagnosis
+          (sp.snippets || {}).soldier, (sp.snippets || {}).alate, (sp.snippets || {}).worker, (sp.snippets || {}).diagnosis
         ].join(" ").toLowerCase();
-        if (!hay.includes(q)) return false;
+        if (!hay.includes(q)) continue;
       }
-      for (const [mk, rawVal] of Object.entries(state.speciesMeas)) {
+
+      let measOk = true;
+      for (const [mKey, rawVal] of Object.entries(state.speciesMeas)) {
         if (rawVal === "" || rawVal === undefined) continue;
         const v = Number(rawVal);
         if (Number.isNaN(v)) continue;
-        const rng = ((sp.measurements || {})[activeCaste] || {})[mk];
-        if (!rng) continue;
-        const tol = Math.max(0.05 * rng[1], 0.05);
-        if (v < rng[0] - tol || v > rng[1] + tol) return false;
+        const parts = mKey.split(":");
+        const mCaste = parts.length === 2 ? parts[0] : activeCaste;
+        const mk = parts.length === 2 ? parts[1] : mKey;
+        const spM = sp.measurements || {};
+
+        // Subcaste-aware matching for polymorphic soldiers (prevents false matches in gap between minor & major)
+        const inRange = (rng) => {
+          const tol = Math.max(0.05 * rng[1], 0.05);
+          return v >= rng[0] - tol && v <= rng[1] + tol;
+        };
+        if (mCaste === "soldier") {
+          const subBuckets = ["soldier_major", "soldier_medium", "soldier_minor"]
+            .map(bk => (spM[bk] || {})[mk])
+            .filter(Boolean);
+          if (state.soldierMorph !== "all") {
+            const specific = (spM[`soldier_${state.soldierMorph}`] || {})[mk] || (spM.soldier || {})[mk];
+            if (specific && !inRange(specific)) { measOk = false; break; }
+          } else if (subBuckets.length >= 2) {
+            if (!subBuckets.some(inRange)) { measOk = false; break; }
+          } else {
+            const rng = (spM.soldier || {})[mk];
+            if (rng && !inRange(rng)) { measOk = false; break; }
+          }
+        } else {
+          const rng = (spM[mCaste] || {})[mk];
+          if (rng && !inRange(rng)) { measOk = false; break; }
+        }
       }
-      return true;
+      if (!measOk) continue;
+
+      let matchedTraits = 0;
+      let traitConflict = false;
+      for (const [tid, chosenState] of selectedSpTraitEntries) {
+        const tCaste = tid.startsWith("sp_a_") ? "alate" : (tid.startsWith("sp_w_") ? "worker" : "soldier");
+        const rec = ((sp.traits || {})[tCaste] || {})[tid];
+        if (!rec || !rec.length) continue;
+        if (rec.includes(chosenState)) matchedTraits += 1;
+        else { traitConflict = true; break; }
+      }
+      if (traitConflict) continue;
+
+      scored.push({ sp, inGeo, matchedTraits });
+    }
+
+    scored.sort((a, b) => {
+      if (b.matchedTraits !== a.matchedTraits) return b.matchedTraits - a.matchedTraits;
+      if (hasGeoSel && a.inGeo !== b.inGeo) return a.inGeo ? -1 : 1;
+      return a.sp.latin.localeCompare(b.sp.latin);
     });
 
     const termMap = CORE.measure_terms || {};
@@ -755,11 +914,47 @@
       <div class="id-breadcrumb">
         <button type="button" id="id-back-genera">← ${esc(modShort)}</button>
         <span>›</span>
-        <span><strong><i>${esc(bundle.latin)}</i> ${esc(bundle.zh)}</strong> (${filtered.length} / ${bundle.species_count} ${esc(T.speciesUnit)})</span>
+        <span><strong><i>${esc(bundle.latin)}</i> ${esc(bundle.zh)}</strong> (${scored.length} / ${bundle.species_count} ${esc(T.speciesUnit)})</span>
       </div>
 
       <div class="id-sp-toolbar">
-        <input type="search" class="id-sp-search" id="id-sp-query" value="${esc(state.speciesQuery)}" placeholder="${esc(T.speciesSearch)}">
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <input type="search" class="id-sp-search" style="flex:1;min-width:200px;" id="id-sp-query" value="${esc(state.speciesQuery)}" placeholder="${esc(T.speciesSearch)}">
+          ${hasGeoSel ? `<label class="id-cmp-label"><input type="checkbox" id="id-sp-geo-only"${state.speciesGeoOnly ? " checked" : ""}> ${esc(T.speciesGeoFilter)}</label>` : ""}
+        </div>
+
+        ${hasSoldierMorphs ? `
+          <div class="id-sp-trait-row" style="align-items:center;">
+            <span class="id-sp-trait-lbl">${esc(T.morphLabel)}</span>
+            <div class="id-chips">
+              <button type="button" class="id-chip${state.soldierMorph === "all" ? " is-selected" : ""}" data-soldier-morph="all">${esc(T.morphAll)}</button>
+              ${genusMorphsSet.has("major") ? `<button type="button" class="id-chip${state.soldierMorph === "major" ? " is-selected" : ""}" data-soldier-morph="major">${esc(T.morphMajor)}</button>` : ""}
+              ${genusMorphsSet.has("medium") ? `<button type="button" class="id-chip${state.soldierMorph === "medium" ? " is-selected" : ""}" data-soldier-morph="medium">${esc(T.morphMedium)}</button>` : ""}
+              ${genusMorphsSet.has("minor") ? `<button type="button" class="id-chip${state.soldierMorph === "minor" ? " is-selected" : ""}" data-soldier-morph="minor">${esc(T.morphMinor)}</button>` : ""}
+            </div>
+          </div>` : ""}
+
+        ${activeSpChars.length ? `
+          <div class="id-sp-traits">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;flex-wrap:wrap;margin-bottom:0.35rem;">
+              <span class="id-trait-help">${esc(T.speciesTraitsTitle)}</span>
+              ${selectedSpTraitEntries.length ? `<button type="button" class="id-ghost-btn" id="id-clear-sp-traits">${esc(T.speciesTraitsClear)} (${selectedSpTraitEntries.length})</button>` : ""}
+            </div>
+            ${activeSpChars.map(({ charDef, stCounts }) => {
+              const cur = state.speciesTraits[charDef.id];
+              return `
+                <div class="id-sp-trait-row">
+                  <span class="id-sp-trait-lbl">${esc(tr(charDef.label))}</span>
+                  <div class="id-chips">
+                    ${charDef.states.filter(s => stCounts[s.id] || cur === s.id).map(s => `
+                      <button type="button" class="id-chip${cur === s.id ? " is-selected" : ""}" data-sp-char="${esc(charDef.id)}" data-sp-state="${esc(s.id)}">
+                        ${esc(tr(s))} <span class="id-chip-cnt">${stCounts[s.id] || 0}</span>
+                      </button>`).join("")}
+                  </div>
+                </div>`;
+            }).join("")}
+          </div>` : ""}
+
         ${shownMeasKeys.length ? `
           <div class="id-sp-meas-grid">
             ${shownMeasKeys.map(k => {
@@ -769,7 +964,7 @@
               return `
                 <div class="id-sp-meas-field">
                   <label>${esc(label)} ${unit ? `(${unit})` : ""}</label>
-                  <input type="number" step="0.01" data-sp-meas="${esc(k)}" value="${esc(state.speciesMeas[k] ?? "")}" placeholder="${esc(T.inputPlaceholder)}">
+                  <input type="number" step="0.01" data-sp-meas="${esc(activeCaste + ":" + k)}" value="${esc(state.speciesMeas[activeCaste + ":" + k] ?? "")}" placeholder="${esc(T.inputPlaceholder)}">
                 </div>`;
             }).join("")}
           </div>
@@ -780,21 +975,50 @@
       </div>
 
       <div class="id-sp-rows">
-        ${filtered.slice(0, 100).map(sp => {
-          const m = (sp.measurements || {})[activeCaste] || {};
-          const mStr = allMeasKeys.filter(k => m[k]).slice(0, 5).map(k => {
+        ${scored.slice(0, 120).map(({ sp, inGeo, matchedTraits }) => {
+          const spM = sp.measurements || {};
+          const fmtMeas = (obj) => allMeasKeys.filter(k => obj && obj[k]).slice(0, 5).map(k => {
             const tm = termMap[k] || {};
             const lbl = (LANG === "en" ? tm.en : LANG === "es" ? tm.es : tm.zh) || k;
-            return `${lbl} ${m[k][0]}–${m[k][1]}`;
+            return `${lbl} ${obj[k][0]}–${obj[k][1]}`;
           }).join(" · ");
-          const snip = (sp.snippets || {})[activeCaste] || (sp.snippets || {}).diagnosis || "";
+
+          let mStr = "";
+          if (activeCaste === "soldier" && state.soldierMorph === "all" && (spM.soldier_major || spM.soldier_minor)) {
+            const parts = [];
+            if (spM.soldier_major) {
+              const s = fmtMeas(spM.soldier_major);
+              if (s) parts.push(`${T.morphMajor}：${s}`);
+            }
+            if (spM.soldier_medium) {
+              const s = fmtMeas(spM.soldier_medium);
+              if (s) parts.push(`${T.morphMedium}：${s}`);
+            }
+            if (spM.soldier_minor) {
+              const s = fmtMeas(spM.soldier_minor);
+              if (s) parts.push(`${T.morphMinor}：${s}`);
+            }
+            mStr = parts.join(" ｜ ") || fmtMeas(spM.soldier);
+          } else {
+            mStr = fmtMeas(spM[measBucketKey] || spM[activeCaste]);
+          }
+
+          const snips = sp.snippets || {};
+          const snip = (activeCaste === "soldier" && state.soldierMorph !== "all" && snips[`soldier_${state.soldierMorph}`])
+            || snips[activeCaste] || snips.diagnosis || snips.soldier || snips.alate || snips.worker || "";
           const dist = LANG === "zh-CN" ? (sp.dist_zh || sp.dist_en) : (sp.dist_en || sp.dist_zh);
+          const spDots = [];
+          if ((sp.soldier_morphs || []).length >= 3) spDots.push(`<span class="id-dot id-dot-warn">${esc(T.morphBadge3)}</span>`);
+          else if ((sp.soldier_morphs || []).length === 2) spDots.push(`<span class="id-dot id-dot-warn">${esc(T.morphBadge2)}</span>`);
+          if (matchedTraits > 0) spDots.push(`<span class="id-dot id-dot-ok">${matchedTraits} ${esc(T.speciesMatched)}</span>`);
+          if (hasGeoSel && inGeo) spDots.push(`<span class="id-dot id-dot-ok">${esc(T.geoIn)}</span>`);
           return `
             <article class="id-sp-row">
               <div class="id-entry-top">
                 <a class="id-latin" style="font-size:1rem;" href="${esc(BASE + LANGP)}/species/${esc(sp.slug)}/">${esc(sp.latin)}</a>
                 <span class="id-zh">${esc(sp.zh)}</span>
               </div>
+              ${spDots.length ? `<div class="id-diag-line">${spDots.join("")}</div>` : ""}
               ${dist ? `<div class="id-trait-help">${esc(dist.slice(0, 150))}</div>` : ""}
               ${mStr ? `<div class="id-sp-meas-line">${esc(mStr)}</div>` : ""}
               ${snip ? `<p class="id-entry-note">${esc(snip.slice(0, 200))}</p>` : ""}
@@ -1036,7 +1260,9 @@
         state.speciesGenusId = gid;
         state.speciesQuery = "";
         state.speciesMeas = {};
+        state.speciesTraits = {};
         state.speciesMeasExpanded = false;
+        state.soldierMorph = "all";
         render();
         loadSpecies(gid);
       });
@@ -1045,6 +1271,25 @@
     if (backBtn) backBtn.addEventListener("click", () => { state.speciesGenusId = null; render(); });
     const togSpMeas = document.getElementById("id-toggle-sp-meas");
     if (togSpMeas) togSpMeas.addEventListener("click", () => { state.speciesMeasExpanded = !state.speciesMeasExpanded; render(); });
+    const spGeoOnly = document.getElementById("id-sp-geo-only");
+    if (spGeoOnly) spGeoOnly.addEventListener("change", () => { state.speciesGeoOnly = spGeoOnly.checked; render(); });
+    const clrSpTraits = document.getElementById("id-clear-sp-traits");
+    if (clrSpTraits) clrSpTraits.addEventListener("click", () => { state.speciesTraits = {}; render(); });
+    root.querySelectorAll("[data-soldier-morph]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.soldierMorph = btn.dataset.soldierMorph;
+        render();
+      });
+    });
+    root.querySelectorAll("[data-sp-char][data-sp-state]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const cid = btn.dataset.spChar;
+        const st = btn.dataset.spState;
+        if (state.speciesTraits[cid] === st) delete state.speciesTraits[cid];
+        else state.speciesTraits[cid] = st;
+        render();
+      });
+    });
 
     const spQ = document.getElementById("id-sp-query");
     if (spQ) {

@@ -1,0 +1,228 @@
+{
+  "module_id": "rhinotermitidae",
+  "family_id": "rhinotermitidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "鼻白蚁科（Rhinotermitidae）分属专业性状",
+    "en": "Rhinotermitidae — Generic Diagnostic Characters",
+    "es": "Rhinotermitidae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "head",
+      "caste": "soldier",
+      "zh-CN": "头壳与囟",
+      "en": "Head capsule & fontanelle",
+      "es": "Cápsula cefálica y fontanela"
+    },
+    {
+      "id": "mandibles",
+      "caste": "soldier",
+      "zh-CN": "上颚与上唇",
+      "en": "Mandibles & labrum",
+      "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "antennae_eyes",
+      "caste": "soldier",
+      "zh-CN": "触角与眼",
+      "en": "Antennae & eyes",
+      "es": "Antenas y ojos"
+    },
+    {
+      "id": "antennae_a",
+      "caste": "alate",
+      "zh-CN": "触角节数",
+      "en": "Antennae",
+      "es": "Antenas"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_caste_morphism",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "兵蚁品级分化（单型 / 二型）",
+        "en": "Soldier caste morphism",
+        "es": "Polimorfismo de soldados"
+      },
+      "states": [
+        {
+          "id": "minor_only",
+          "zh-CN": "仅有小兵蚁（缺大兵蚁）",
+          "en": "Minor soldier only (major absent)",
+          "es": "Solo soldado menor (mayor ausente)"
+        },
+        {
+          "id": "monomorphic_biting",
+          "zh-CN": "单型咬切兵蚁",
+          "en": "Monomorphic biting soldier",
+          "es": "Soldado mordedor monomórfico"
+        },
+        {
+          "id": "dimorphic_or_trimorphic",
+          "zh-CN": "大、小兵蚁二型（偶见三型）",
+          "en": "Dimorphic major & minor (rarely trimorphic)",
+          "es": "Dimórfico mayor/menor (raramente trimórfico)"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_basal_serration",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "上颚形态与锯齿",
+        "en": "Soldier mandible shape & serration",
+        "es": "Forma y aserrado mandibular"
+      },
+      "states": [
+        {
+          "id": "dense_18_21_serrations",
+          "zh-CN": "军刀状，内缘基部密布 18–21 枚小锯齿",
+          "en": "Saber-like, base densely serrate (18–21 denticles)",
+          "es": "En sable, base con 18–21 dientecillos"
+        },
+        {
+          "id": "strong_1_2_teeth",
+          "zh-CN": "大兵粗壮具 1–2 枚粗齿，无基部密锯齿",
+          "en": "Major robust with 1–2 strong teeth, no dense basal serration",
+          "es": "Mayor robusto con 1–2 dientes fuertes"
+        },
+        {
+          "id": "vestigial_pointed",
+          "zh-CN": "小兵上颚退化（仅留尖突或肉质叶）",
+          "en": "Minor mandibles vestigial (pointed or fleshy lobes)",
+          "es": "Mandíbulas del menor vestigiales"
+        }
+      ]
+    },
+    {
+      "id": "s_labrum_form",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "mandibles",
+      "label": {
+        "zh-CN": "兵蚁上唇形态",
+        "en": "Soldier labrum form",
+        "es": "Forma del labro del soldado"
+      },
+      "states": [
+        {
+          "id": "club_rod",
+          "zh-CN": "延长呈棒状",
+          "en": "Elongate club/rod-like",
+          "es": "Alargado en forma de maza"
+        },
+        {
+          "id": "short_hexagonal_brush",
+          "zh-CN": "大兵短宽六边形、前缘刷毛；小兵中部收腰、端微凹双叶",
+          "en": "Major short hexagonal with brush; minor waisted, slightly bilobed",
+          "es": "Mayor hexagonal con cepillo; menor bilobulado"
+        },
+        {
+          "id": "bifurcate_grooved",
+          "zh-CN": "前端双叉具沟（大兵较短宽、小兵极长伸出颚外）",
+          "en": "Bifurcate & grooved (short in major, elongate in minor)",
+          "es": "Bifurcado con surco"
+        },
+        {
+          "id": "major_long_rounded_minor_forked",
+          "zh-CN": "大兵显著伸长达颚端且端圆；小兵窄长端深叉",
+          "en": "Major elongate reaching mandible tips, rounded; minor deeply forked",
+          "es": "Mayor alargado redondeado; menor ahorquillado"
+        },
+        {
+          "id": "hyperelongate_widening_bilobed",
+          "zh-CN": "小兵上唇极长、向端加宽、端部双叶",
+          "en": "Minor labrum hyperelongate, widening apically, bilobed",
+          "es": "Labro hiperalargado ensanchado al ápice"
+        }
+      ]
+    },
+    {
+      "id": "s_minor_fontanelle_pos",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "小兵蚁囟孔位置",
+        "en": "Minor soldier fontanelle position",
+        "es": "Posición de la fontanela del soldado menor"
+      },
+      "states": [
+        {
+          "id": "anterior_to_mandibular_lobes",
+          "zh-CN": "位于上颚基突之前（上唇基部 1/5 处）",
+          "en": "Anterior to mandibular lobes (at basal 1/5 of labrum)",
+          "es": "Anterior a los lóbulos mandibulares"
+        },
+        {
+          "id": "at_or_behind_lobes",
+          "zh-CN": "位于上颚基突处、两触角窝间或其后",
+          "en": "At/behind mandibular lobes or between antennal sockets",
+          "es": "En o detrás de los lóbulos mandibulares"
+        }
+      ]
+    },
+    {
+      "id": "s_minor_head_sides",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "head",
+      "label": {
+        "zh-CN": "小兵蚁头背面观侧缘",
+        "en": "Minor soldier head lateral margins",
+        "es": "Márgenes laterales de la cabeza (menor)"
+      },
+      "states": [
+        {
+          "id": "concave_constricted",
+          "zh-CN": "侧缘凹入、后部缢缩",
+          "en": "Concave, posteriorly constricted",
+          "es": "Cóncavos, constreñidos posteriormente"
+        },
+        {
+          "id": "straight_or_convex",
+          "zh-CN": "侧缘平直或微凸",
+          "en": "Straight or gently convex",
+          "es": "Rectos o convexos"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_eyes",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      }
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "antennae_a",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      }
+    }
+  ]
+}

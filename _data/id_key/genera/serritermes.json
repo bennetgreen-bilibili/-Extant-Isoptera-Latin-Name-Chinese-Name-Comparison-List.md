@@ -1,0 +1,34 @@
+{
+  "genus_id": "serritermes",
+  "family_id": "serritermitidae",
+  "status": "verified",
+  "sources": [
+    "S0044"
+  ],
+  "notes": {
+    "zh-CN": "齿白蚁属；兵蚁头向前收窄宽大于长、上唇长大于宽端钝尖、两颚端段 1/3 具粗大锯齿、前胸背板窄长且前后缘均深凹双叶、触角 13 节。",
+    "en": "Soldier head narrowing anteriorly and wider than long, labrum longer than wide, both mandibles coarsely serrate on apical 1/3, pronotum elongate and deeply bilobed anteriorly & posteriorly, antennae 13 seg.",
+    "es": "Soldado con cabeza estrechada adelante, labro más largo que ancho, mandíbulas gruesamente aserradas en el tercio distal, pronoto alargado y bilobulado en ambos márgenes, antenas 13 seg."
+  },
+  "traits": {
+    "s_head_shape": [
+      "narrowed_anteriorly_wider"
+    ],
+    "s_eyespot": [
+      "absent"
+    ],
+    "s_labrum_proportion": [
+      "longer_than_wide_blunt"
+    ],
+    "s_mandible_serration": [
+      "coarse_apical_serrations"
+    ],
+    "s_pronotum_lobes": [
+      "elongate_deeply_bilobed"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  }
+}
