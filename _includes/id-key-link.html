@@ -1,0 +1,40 @@
+{%- comment -%}
+  分类页（科/亚科/属）与物种页 → 标本鉴定检索器对应层级的直达内链。
+  仅对已在 _data/id_key/characters/ 上线的模块输出（O(1) 查找，不遍历大哈希）。
+{%- endcomment -%}
+{%- assign _id_mod = nil -%}
+{%- if page.subfamily_id and site.data.id_key.characters[page.subfamily_id] -%}
+  {%- assign _id_mod = page.subfamily_id -%}
+{%- elsif page.family_id and site.data.id_key.characters[page.family_id] -%}
+  {%- assign _id_mod = page.family_id -%}
+{%- endif -%}
+{%- if _id_mod -%}
+  {%- assign _id_lp = '' -%}
+  {%- if page.lang == 'en' -%}{%- assign _id_lp = '/en' -%}
+  {%- elsif page.lang == 'es' -%}{%- assign _id_lp = '/es' -%}{%- endif -%}
+  {%- assign _id_is_sp = false -%}
+  {%- if page.collection == 'species' or page.species_page -%}{%- assign _id_is_sp = true -%}{%- endif -%}
+  {%- if page.genus_id -%}
+    {%- assign _id_href = site.base_url | append: _id_lp | append: '/identify/#mod=' | append: _id_mod | append: '&sp=' | append: page.genus_id -%}
+    {%- if _id_is_sp -%}
+      {%- if page.lang == 'en' -%}{%- assign _id_text = 'Compare congeneric species in Identification Key →' -%}
+      {%- elsif page.lang == 'es' -%}{%- assign _id_text = 'Comparar especies del género en la Clave →' -%}
+      {%- else -%}{%- assign _id_text = '标本鉴定检索器：同属物种比对 →' -%}{%- endif -%}
+    {%- else -%}
+      {%- if page.lang == 'en' -%}{%- assign _id_text = 'Identify species in this genus (Identification Key) →' -%}
+      {%- elsif page.lang == 'es' -%}{%- assign _id_text = 'Identificar especies de este género (Clave) →' -%}
+      {%- else -%}{%- assign _id_text = '标本鉴定检索器：鉴定本属物种 →' -%}{%- endif -%}
+    {%- endif -%}
+  {%- elsif page.subfamily_id -%}
+    {%- assign _id_href = site.base_url | append: _id_lp | append: '/identify/#mod=' | append: _id_mod -%}
+    {%- if page.lang == 'en' -%}{%- assign _id_text = 'Identify genera in this subfamily (Identification Key) →' -%}
+    {%- elsif page.lang == 'es' -%}{%- assign _id_text = 'Identificar géneros de esta subfamilia (Clave) →' -%}
+    {%- else -%}{%- assign _id_text = '标本鉴定检索器：鉴定本亚科各属 →' -%}{%- endif -%}
+  {%- else -%}
+    {%- assign _id_href = site.base_url | append: _id_lp | append: '/identify/#mod=' | append: _id_mod -%}
+    {%- if page.lang == 'en' -%}{%- assign _id_text = 'Identify genera in this family (Identification Key) →' -%}
+    {%- elsif page.lang == 'es' -%}{%- assign _id_text = 'Identificar géneros de esta familia (Clave) →' -%}
+    {%- else -%}{%- assign _id_text = '标本鉴定检索器：鉴定本科各属 →' -%}{%- endif -%}
+  {%- endif -%}
+<p class="id-key-entry" data-pagefind-ignore><a class="id-key-entry-link" href="{{ _id_href }}">{{ _id_text }}</a></p>
+{%- endif -%}

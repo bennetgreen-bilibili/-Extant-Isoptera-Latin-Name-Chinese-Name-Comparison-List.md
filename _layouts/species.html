@@ -48,6 +48,8 @@ layout: default
         {% endif %}
       </dl>
 
+      {% include id-key-link.html %}
+
       <p class="species-lang-nav">
         <span class="species-lang-nav-label">{% if page.lang == 'en' %}List{% elsif page.lang == 'es' %}Listado{% else %}名录{% endif %}：</span>
         {% if page.lang == 'en' -%}

@@ -295,6 +295,7 @@
   {%- comment -%} 单语页若有个别小节尚未翻译，由这条提示说明（页面自报 translation_pending，缺省零输出） {%- endcomment -%}
   <div class="container content">
     {% include translation-missing.html %}
+    {% if page.family_id and page.collection != 'species' and page.species_page != true and page.photo_kind == nil %}{% include id-key-link.html %}{% endif %}
     {{ content }}
   </div>
 </main>

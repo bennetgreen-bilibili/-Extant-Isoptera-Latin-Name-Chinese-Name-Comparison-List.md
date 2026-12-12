@@ -885,3 +885,6 @@ body.ai-byok-open{overflow:hidden}
   .nav-scroll{transition:none}
   .nav-scroll.is-nudging{animation:none}
 }
+.id-key-entry{margin:0.5rem 0 0.85rem;font-size:0.88rem}
+.id-key-entry-link{display:inline-flex;align-items:center;gap:0.3rem;padding:0.32rem 0.72rem;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--accent-strong);text-decoration:none;font-weight:500}
+.id-key-entry-link:hover{border-color:var(--accent);background:var(--card);text-decoration:none}
