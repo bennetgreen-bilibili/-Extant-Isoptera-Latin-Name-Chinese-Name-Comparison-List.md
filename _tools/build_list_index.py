@@ -37,6 +37,7 @@ import shard_io  # noqa: E402
 
 TAXONOMY = ROOT / "_data" / "taxonomy.json"
 BLOCKS = ROOT / "_data" / "list_index_blocks.json"
+METADATA = ROOT / "dataset" / "metadata.json"
 SPECIES_DIR = ROOT / "_species"
 
 LIST_MD = ROOT / "list.md"
@@ -68,7 +69,7 @@ description: "现存等翅下目（白蚁）分类索引：6 支系、13 科、1
 lang: zh-CN
 author: 班奈特格林
 date: 2026-10-17
-version: 2026.12.11
+version: {version}
 keywords: [白蚁, 等翅目, Isoptera, 学名, 中文名, 名录索引, 分类, Termitidae]
 permalink: /list/
 ---""",
@@ -79,7 +80,7 @@ description: "Taxonomic index of extant Isoptera: 6 clades, 13 families, 18 subf
 lang: en
 author: 班奈特格林 (Bennet Green)
 date: 2026-10-17
-version: 2026.12.11
+version: {version}
 keywords: [termites, Isoptera, index, families, genera, species, taxonomy, Termitidae]
 permalink: /en/list/
 ---""",
@@ -90,16 +91,16 @@ description: "Índice taxonómico de Isoptera actuales: 6 clados, 13 familias, 1
 lang: es
 author: 班奈特格林 (Bennet Green)
 date: 2026-10-17
-version: 2026.12.11
+version: {version}
 keywords: [termitas, Isoptera, índice, familias, géneros, especies, taxonomía, Termitidae]
 permalink: /es/list/
 ---""",
 }
 
 H1 = {
-    "zh": "# 现存等翅下目 Extant Isoptera（白蚁领科）分类索引（2026.12.11）",
-    "en": "# Extant Isoptera (Termites) — Taxonomic Index (2026.12.11)",
-    "es": "# Isópteros actuales (termitas) — índice taxonómico (2026.12.11)",
+    "zh": "# 现存等翅下目 Extant Isoptera（白蚁领科）分类索引（{version}）",
+    "en": "# Extant Isoptera (Termites) — Taxonomic Index ({version})",
+    "es": "# Isópteros actuales (termitas) — índice taxonómico ({version})",
 }
 
 LABELS = {
@@ -154,7 +155,7 @@ title: Sections in English — family and subfamily accounts
 description: "English text of all 13 family accounts and 18 subfamily accounts of extant termites, with illustrations; the Chinese originals sit on the family and subfamily pages."
 lang: en
 date: 2026-10-17
-version: 2026.12.11
+version: {version}
 keywords: [termites, Isoptera, families, subfamilies, morphology, distribution]
 permalink: /en/list/sections/
 hreflang_skip: true
@@ -166,7 +167,7 @@ title: Textos en español — familias y subfamilias
 description: "Texto en español de las 13 familias y 18 subfamilias de termitas actuales, con ilustraciones; los originales en chino están en las páginas de familia y subfamilia."
 lang: es
 date: 2026-10-17
-version: 2026.12.11
+version: {version}
 keywords: [termitas, Isoptera, familias, subfamilias, morfología, distribución]
 permalink: /es/list/sections/
 hreflang_skip: true
@@ -435,12 +436,12 @@ def toc_tree(language: str, taxonomy) -> str:
             % (title, title, "\n".join(clade_item(root) for root in roots)))
 
 
-def sections_page(language: str, taxonomy, prose):
+def sections_page(language: str, taxonomy, prose, version: str):
     """把某一语言的科/亚科正文集中成一页（en / es）。"""
     entry = prose.get(language) or {"families": {}, "subfamilies": {}}
     fam_prose = entry.get("families") or {}
     sub_prose = entry.get("subfamilies") or {}
-    parts = [SECTIONS_FRONT_MATTER[language], "", SECTIONS_TITLE[language], "",
+    parts = [SECTIONS_FRONT_MATTER[language].format(version=version), "", SECTIONS_TITLE[language], "",
              SECTIONS_NOTE[language], ""]
 
     def prose_block(prose_entry):
@@ -478,7 +479,7 @@ def sections_page(language: str, taxonomy, prose):
     return "\n".join(parts).rstrip() + "\n"
 
 
-def index_page(language: str, taxonomy, blocks):
+def index_page(language: str, taxonomy, blocks, version: str):
     block = blocks[language]
     families_by_id = build_page_links(taxonomy)
 
@@ -494,7 +495,7 @@ def index_page(language: str, taxonomy, blocks):
         return re.sub(r"(\{\{ site\.base_url \}\})/(family|subfamily|genus|species)/",
                       lambda m: m.group(1) + prefix + "/" + m.group(2) + "/", text)
 
-    parts = [FRONT_MATTER[language], "", H1[language], ""]
+    parts = [FRONT_MATTER[language].format(version=version), "", H1[language].format(version=version), ""]
     if block.get("intro"):
         parts.append(loc(block["intro"]))
         parts.append("")
@@ -529,16 +530,25 @@ def index_page(language: str, taxonomy, blocks):
     return "\n".join(parts).rstrip() + "\n"
 
 
+def dataset_version() -> str:
+    meta = json.loads(read(METADATA).lstrip("\ufeff"))
+    version = str(meta.get("version") or "").strip()
+    if not version:
+        raise RuntimeError("dataset/metadata.json 缺少 version")
+    return version
+
+
 def render():
     taxonomy = json.loads(read(TAXONOMY))
     blocks = json.loads(read(BLOCKS))
     prose = shard_io.load("taxon_prose")
+    version = dataset_version()
     outputs = {
-        LIST_MD: index_page("zh", taxonomy, blocks),
-        LIST_MD_EN: index_page("en", taxonomy, blocks),
-        LIST_MD_ES: index_page("es", taxonomy, blocks),
-        SECTIONS_EN: sections_page("en", taxonomy, prose),
-        SECTIONS_ES: sections_page("es", taxonomy, prose),
+        LIST_MD: index_page("zh", taxonomy, blocks, version),
+        LIST_MD_EN: index_page("en", taxonomy, blocks, version),
+        LIST_MD_ES: index_page("es", taxonomy, blocks, version),
+        SECTIONS_EN: sections_page("en", taxonomy, prose, version),
+        SECTIONS_ES: sections_page("es", taxonomy, prose, version),
     }
     return {path: text.encode("utf-8") for path, text in outputs.items()}
 

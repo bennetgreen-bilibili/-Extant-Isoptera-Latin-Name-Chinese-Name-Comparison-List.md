@@ -163,11 +163,27 @@ def check_config() -> str:
         values[key] = m.group(1).strip().strip("'\"").rstrip("/")
     if len(values) == 3 and values["base_url"] != values["url"] + values["baseurl"]:
         err("_config.yml", "base_url 与 url + baseurl 不一致：%s != %s" % (values["base_url"], values["url"] + values["baseurl"]))
-    m = re.search(r"^dataset:\s*\n(?:.*\n)*?\s{2}version:\s*\"?([^\"\n]+)\"?", text)
-    if m and METADATA.is_file():
-        meta_version = json.loads(read(METADATA)).get("version")
-        if meta_version and m.group(1).strip() != meta_version:
-            err("_config.yml", "site.dataset.version（%s）与 dataset/metadata.json（%s）不一致" % (m.group(1).strip(), meta_version))
+    ds_match = re.search(r"^dataset:\s*\n((?:[ \t]+.*\n?)*)", text, re.MULTILINE)
+    if ds_match and METADATA.is_file():
+        ds_vals = {}
+        for line in ds_match.group(1).splitlines():
+            stripped = line.strip()
+            if not stripped or stripped.startswith("#") or ":" not in stripped:
+                continue
+            k, v = stripped.split(":", 1)
+            ds_vals[k.strip()] = re.sub(r"\s+#.*$", "", v).strip().strip("'\"")
+        meta = json.loads(read(METADATA))
+        meta_version = str(meta.get("version") or "").strip()
+        meta_doi = meta.get("doi") or {}
+        if meta_version and ds_vals.get("version") and ds_vals["version"] != meta_version:
+            err("_config.yml", "site.dataset.version（%s）与 dataset/metadata.json（%s）不一致" % (ds_vals["version"], meta_version))
+        if meta_doi.get("version") and ds_vals.get("doi") and ds_vals["doi"] != meta_doi["version"]:
+            err("_config.yml", "site.dataset.doi（%s）与 dataset/metadata.json（%s）不一致" % (ds_vals["doi"], meta_doi["version"]))
+        if meta_doi.get("concept") and ds_vals.get("concept_doi") and ds_vals["concept_doi"] != meta_doi["concept"]:
+            err("_config.yml", "site.dataset.concept_doi（%s）与 dataset/metadata.json（%s）不一致" % (ds_vals["concept_doi"], meta_doi["concept"]))
+        expected_archive = "downloads/isoptera-checklist-v%s.zip" % meta_version if meta_version else ""
+        if expected_archive and ds_vals.get("archive_file") and ds_vals["archive_file"] != expected_archive:
+            err("_config.yml", "site.dataset.archive_file（%s）与当前版本号（%s）不一致，应为 %s" % (ds_vals["archive_file"], meta_version, expected_archive))
     return values.get("base_url", "")
 
 
@@ -1091,6 +1107,11 @@ def check_feeds_and_changelog(base_url: str) -> None:
                 version = str(item.get("version") or "")
                 if not CHANGELOG_VERSION_RE.match(version):
                     err("_data/changelog.json", "版本号 %r 不是 YYYY.MM.DD 形式" % version)
+            if versions and METADATA.is_file():
+                meta_version = str(json.loads(read(METADATA)).get("version") or "").strip()
+                latest_version = str(versions[0].get("version") or "").strip()
+                if meta_version and latest_version and latest_version != meta_version:
+                    err("_data/changelog.json", "最新版本（%s）与 dataset/metadata.json（%s）不一致（检查 dataset/CHANGELOG.md 并重跑 build_changelog.py）" % (latest_version, meta_version))
     if not CHANGELOG_ATOM.is_file():
         err("changelog.atom", "文件不存在（运行 python _tools/build_changelog.py --write）")
     else:
