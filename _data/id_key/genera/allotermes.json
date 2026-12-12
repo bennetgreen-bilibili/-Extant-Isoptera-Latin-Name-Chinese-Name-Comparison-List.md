@@ -1,0 +1,75 @@
+{
+  "genus_id": "allotermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "与 Procryptotermes 近缘，但兵蚁额与头顶之间无脊、触角第 3 节长棒状深色；有翅成虫缺爪间突。",
+    "en": "Close to Procryptotermes, but soldier lacks ridge between frons and vertex, 3rd antennal article dark clavate; alate lacks arolium.",
+    "es": "Cercano a Procryptotermes, pero el soldado carece de cresta entre frente y vértex; el alado carece de arolio."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "deep_emarginate"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "thick"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "absent"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_genal_horns": [
+      "weak"
+    ],
+    "s_antennal_seg3": [
+      "enlarged_clavate"
+    ],
+    "s_antennal_count": [
+      10,
+      12
+    ],
+    "s_mandible_relative_len": [
+      "long"
+    ],
+    "s_postmentum_base": [
+      "normal"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented",
+      "pigmented"
+    ],
+    "a_arolium": [
+      "absent"
+    ],
+    "a_ocelli": [
+      "touching_eye"
+    ],
+    "a_lm_m3_vs_m12": [
+      "m3_longer_over_1_5x"
+    ],
+    "a_eye_diameter_mm": [
+      0.35,
+      0.36
+    ]
+  }
+}

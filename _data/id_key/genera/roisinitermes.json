@@ -1,0 +1,61 @@
+{
+  "genus_id": "roisinitermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0050"
+  ],
+  "notes": {
+    "zh-CN": "木白蚁科中唯一具弹击式细棒状上颚（侧视下弯）的属，且有翅成虫完全无可见单眼（亦为本科唯一）；旧版 Krishna (1961) 检索表未收录。",
+    "en": "Only Kalotermitidae genus with snapping rod-like mandibles (decurved in profile) and completely invisible ocelli in alates; not included in Krishna (1961) key.",
+    "es": "Único género de Kalotermitidae con mandíbulas chasqueadoras en varilla y alados sin ocelos visibles; no incluido en la clave de Krishna (1961)."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_mandible_type": [
+      "snapping_rod"
+    ],
+    "s_frons_profile": [
+      "bilobed_grooved"
+    ],
+    "s_genal_horns": [
+      "weak"
+    ],
+    "s_mandible_relative_len": [
+      "long"
+    ],
+    "s_eyes_pigment": [
+      "pigmented"
+    ],
+    "a_m_cu_origin": [
+      "beyond_scale_stalked"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_arolium": [
+      "absent"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "m3_longer_upto_1_5x"
+    ],
+    "a_ocelli": [
+      "absent"
+    ],
+    "a_antennal_count": [
+      14,
+      17
+    ]
+  }
+}

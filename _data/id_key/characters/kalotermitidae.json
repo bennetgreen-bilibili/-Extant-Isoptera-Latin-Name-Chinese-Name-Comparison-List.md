@@ -1,0 +1,510 @@
+{
+  "module_id": "kalotermitidae",
+  "family_id": "kalotermitidae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "木白蚁科（Kalotermitidae）分属专业性状",
+    "en": "Kalotermitidae — Generic Diagnostic Characters",
+    "es": "Kalotermitidae — Caracteres diagnósticos de géneros"
+  },
+  "characters": [
+    {
+      "id": "s_mid_tibia_outer_spine",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "中足胫节外侧附加刺（除端距外）",
+        "en": "Outer spine on middle tibia (besides apical spurs)",
+        "es": "Espina externa en la tibia media (además de los espolones apicales)"
+      },
+      "help": {
+        "zh-CN": "检查中足胫节外缘近端距处是否具 1 枚明显外刺。",
+        "en": "Check outer margin of middle tibia near apical spurs for an extra spine.",
+        "es": "Revise el margen externo de la tibia media cerca de los espolones apicales."
+      },
+      "states": [
+        {"id": "absent", "zh-CN": "无外刺", "en": "Absent", "es": "Ausente"},
+        {"id": "present", "zh-CN": "具 1 枚外刺", "en": "1 outer spine present", "es": "1 espina externa presente"}
+      ]
+    },
+    {
+      "id": "s_fore_tibia_outer_spur",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前足胫节外侧近端距刺",
+        "en": "Outer subapical spur on fore tibia",
+        "es": "Espolón subapical externo en la tibia anterior"
+      },
+      "help": {
+        "zh-CN": "前足胫节外侧近端部是否具 1 枚远大于其余 2 枚端距的粗大距刺。",
+        "en": "Whether fore tibia bears one greatly enlarged outer spur near apex.",
+        "es": "Si la tibia anterior posee un espolón externo muy engrosado cerca del ápice."
+      },
+      "states": [
+        {"id": "normal", "zh-CN": "端距正常、不显著增大", "en": "Normal, not enlarged", "es": "Normal, no engrosado"},
+        {"id": "enlarged", "zh-CN": "外侧 1 枚粗大显著（远大于其余端距）", "en": "1 greatly enlarged outer spur", "es": "1 espolón externo muy engrosado"}
+      ]
+    },
+    {
+      "id": "s_head_phragmotic",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头壳截断／堵口型（Phragmotic）",
+        "en": "Phragmotic (plug-like) head truncation",
+        "es": "Cabeza fragmótica (truncada en tapón)"
+      },
+      "help": {
+        "zh-CN": "强堵口型：头短厚，额前部垂直平截或凹入呈盾状；非堵口型：头长或中等，前部以 20°–45° 下倾。",
+        "en": "Phragmotic: short thick head with steep/truncated frons; non-phragmotic: frons sloping 20°–45°.",
+        "es": "Fragmótica: cabeza corta con frente truncada; no fragmótica: frente inclinada 20°–45°."
+      },
+      "states": [
+        {"id": "non_phragmotic", "zh-CN": "非堵口型（前部约 20°–45° 倾斜）", "en": "Non-phragmotic (sloping 20°–45°)", "es": "No fragmótica (inclinada 20°–45°)"},
+        {"id": "phragmotic", "zh-CN": "强堵口型／额盾状（前部平截或陡立）", "en": "Phragmotic (steeply truncated)", "es": "Fragmótica (abruptamente truncada)"}
+      ]
+    },
+    {
+      "id": "s_pronotum_ant_margin",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前胸背板前缘形态",
+        "en": "Anterior margin of pronotum",
+        "es": "Margen anterior del pronoto"
+      },
+      "states": [
+        {"id": "shallow_or_smooth", "zh-CN": "平整或宽浅凹、无锯齿", "en": "Smooth or shallowly concave", "es": "Liso o levemente cóncavo"},
+        {"id": "deep_emarginate", "zh-CN": "深凹或深角状缺刻（无锯齿）", "en": "Deeply emarginate / notched (smooth)", "es": "Profundamente escotado (liso)"},
+        {"id": "serrate_wavy", "zh-CN": "波状或具锯齿", "en": "Wavy or serrate", "es": "Ondulado o aserrado"}
+      ]
+    },
+    {
+      "id": "s_mandible_type",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "上颚功能型与侧视轮廓",
+        "en": "Mandible functional type",
+        "es": "Tipo funcional de mandíbulas"
+      },
+      "states": [
+        {"id": "biting_normal", "zh-CN": "常规咬切型", "en": "Standard biting type", "es": "Tipo mordedor estándar"},
+        {"id": "snapping_rod", "zh-CN": "细棒状弹击型（侧视向下弯、齿极弱）", "en": "Rod-like snapping type (decurved in profile)", "es": "Tipo chasqueador en varilla (curvado hacia abajo)"}
+      ]
+    },
+    {
+      "id": "s_head_profile",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头壳厚薄（背腹向）",
+        "en": "Head capsule depth (dorsoventral)",
+        "es": "Grosor dorsoventral de la cabeza"
+      },
+      "states": [
+        {"id": "thick", "zh-CN": "头厚／半圆柱形", "en": "Thick / subcylindrical", "es": "Gruesa / subcilíndrica"},
+        {"id": "dorsoventrally_flat", "zh-CN": "背腹扁平", "en": "Dorsoventrally flattened", "es": "Aplanada dorsoventralmente"}
+      ]
+    },
+    {
+      "id": "s_head_sides",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头壳两侧缘轮廓",
+        "en": "Lateral margins of head",
+        "es": "Márgenes laterales de la cabeza"
+      },
+      "states": [
+        {"id": "parallel_straight", "zh-CN": "几乎平直或平行", "en": "Nearly straight / parallel", "es": "Casi rectos / paralelos"},
+        {"id": "rounded_convex", "zh-CN": "明显圆弧外凸", "en": "Distinctly rounded / convex", "es": "Claramente redondeados / convexos"}
+      ]
+    },
+    {
+      "id": "s_frontal_ridge",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头顶与额之间脊／前额脊",
+        "en": "Frontal ridge (between vertex and frons)",
+        "es": "Cresta frontal (entre vértex y frente)"
+      },
+      "states": [
+        {"id": "absent", "zh-CN": "无脊", "en": "Absent", "es": "Ausente"},
+        {"id": "weak", "zh-CN": "弱脊", "en": "Weak ridge", "es": "Cresta débil"},
+        {"id": "prominent_transverse", "zh-CN": "显著横脊或环状脊", "en": "Prominent transverse / annular ridge", "es": "Cresta transversal / anular prominente"},
+        {"id": "antennal_median_ridge", "zh-CN": "由触角背缘向中央延伸的显著脊", "en": "Prominent ridge extending medially from antennal carinae", "es": "Cresta prominente desde las carinas antenales hacia el centro"}
+      ]
+    },
+    {
+      "id": "s_frons_profile",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "额面轮廓与凹陷",
+        "en": "Frons profile & concavity",
+        "es": "Perfil y concavidad de la frente"
+      },
+      "states": [
+        {"id": "sloping_flat", "zh-CN": "斜坡状（平坦或微凹）", "en": "Sloping (flat or weakly concave)", "es": "Inclinada (plana o levemente cóncava)"},
+        {"id": "vertical_flat", "zh-CN": "垂直陡立（非强勺状凹）", "en": "Vertical (not deeply scooped)", "es": "Vertical (sin concavidad en cuchara)"},
+        {"id": "strongly_concave_scoop", "zh-CN": "强烈凹入呈勺状（触角窝距前缘 1/3–1/2 头长）", "en": "Strongly concave / scoop-like", "es": "Fuertemente cóncava en cuchara"},
+        {"id": "bilobed_grooved", "zh-CN": "显著双叶／双峰（叶间凹陷）", "en": "Distinctly bilobed with median depression", "es": "Claramente bilobulada con depresión media"}
+      ]
+    },
+    {
+      "id": "s_frontal_horns",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "额角（触角窝前上方突起）",
+        "en": "Frontal horns (above antennal sockets)",
+        "es": "Cuernos frontales (sobre las fosas antenales)"
+      },
+      "states": [
+        {"id": "absent", "zh-CN": "无", "en": "Absent", "es": "Ausentes"},
+        {"id": "present", "zh-CN": "具额角或角状前伸脊", "en": "Present", "es": "Presentes"}
+      ]
+    },
+    {
+      "id": "s_genal_horns",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "颊角（触角窝前下方角状突）",
+        "en": "Genal horns (below antennal sockets)",
+        "es": "Cuernos genales (bajo las fosas antenales)"
+      },
+      "states": [
+        {"id": "absent", "zh-CN": "无", "en": "Absent", "es": "Ausentes"},
+        {"id": "weak", "zh-CN": "微弱角状突", "en": "Weak horn-like projection", "es": "Proyección débil"},
+        {"id": "prominent", "zh-CN": "明显颊角", "en": "Prominent genal horns", "es": "Cuernos genales prominentes"}
+      ]
+    },
+    {
+      "id": "s_anterolateral_prominence",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头前侧突（额背侧隆起）",
+        "en": "Anterolateral prominences of head",
+        "es": "Prominencias anterolaterales de la cabeza"
+      },
+      "states": [
+        {"id": "absent_weak", "zh-CN": "无或不明显", "en": "Absent or weak", "es": "Ausentes o débiles"},
+        {"id": "prominent", "zh-CN": "明显前侧突／双隆起", "en": "Prominent", "es": "Prominentes"}
+      ]
+    },
+    {
+      "id": "s_antennal_seg3",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "触角第 3 节特化程度",
+        "en": "3rd antennal article specialization",
+        "es": "Especialización del 3.er artejo antenal"
+      },
+      "states": [
+        {"id": "unspecialized", "zh-CN": "不特化（与第 2/4 节近等或较短）", "en": "Unspecialized (subequal to 2nd/4th)", "es": "No especializado (subigual al 2.º/4.º)"},
+        {"id": "enlarged_clavate", "zh-CN": "显著增大／深色棒状（短于其后 5–7 节之和）", "en": "Enlarged / clavate (< next 5–7 combined)", "es": "Agrandado / claviforme (< 5–7 siguientes juntos)"},
+        {"id": "extreme_long", "zh-CN": "极长棒状（约等于其后 5–7 节之和）", "en": "Extremely long (~ next 5–7 combined)", "es": "Extremadamente largo (~ 5–7 siguientes juntos)"}
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": { "zh-CN": "节", "en": "articles", "es": "artejos" },
+      "min": 8,
+      "max": 22,
+      "step": 1,
+      "tolerance": 0,
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal articles",
+        "es": "Artejos antenales del soldado"
+      }
+    },
+    {
+      "id": "s_mandible_relative_len",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "上颚相对头壳长度",
+        "en": "Mandible length relative to head",
+        "es": "Longitud mandibular relativa a la cabeza"
+      },
+      "states": [
+        {"id": "short_stout", "zh-CN": "相对较短粗", "en": "Relatively short and stout", "es": "Relativamente cortas y robustas"},
+        {"id": "long", "zh-CN": "相对较长", "en": "Relatively long", "es": "Relativamente largas"}
+      ]
+    },
+    {
+      "id": "s_postmentum_base",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "后颏形态（基部肿胀／前部宽度）",
+        "en": "Postmentum shape (basal swelling / anterior width)",
+        "es": "Forma del postmentón"
+      },
+      "states": [
+        {"id": "normal", "zh-CN": "常规（基部无骨化肿胀）", "en": "Normal (no basal swelling)", "es": "Normal (sin abultamiento basal)"},
+        {"id": "basal_swelling", "zh-CN": "基部具骨化隆起／肿胀", "en": "Sclerotized basal swelling", "es": "Abultamiento basal esclerotizado"},
+        {"id": "anterior_very_wide", "zh-CN": "前部很宽、基部无肿胀", "en": "Anteriorly very broad", "es": "Muy ancho anteriormente"}
+      ]
+    },
+    {
+      "id": "s_femora_swollen",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "腿节膨大程度",
+        "en": "Femora enlargement",
+        "es": "Engrosamiento de los fémures"
+      },
+      "states": [
+        {"id": "slender_normal", "zh-CN": "不膨大／正常", "en": "Not swollen / normal", "es": "No engrosados / normales"},
+        {"id": "swollen", "zh-CN": "明显膨大／粗厚", "en": "Distinctly swollen / stout", "es": "Claramente engrosados / robustos"}
+      ]
+    },
+    {
+      "id": "s_eyes_pigment",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "兵蚁复眼着色",
+        "en": "Soldier eye pigmentation",
+        "es": "Pigmentación ocular del soldado"
+      },
+      "states": [
+        {"id": "unpigmented", "zh-CN": "无色／淡色", "en": "Unpigmented / pale", "es": "Sin pigmento / pálidos"},
+        {"id": "pigmented", "zh-CN": "明显着色（褐至黑）", "en": "Distinctly pigmented", "es": "Claramente pigmentados"}
+      ]
+    },
+
+    {
+      "id": "a_m_cu_origin",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前翅中脉（M）与肘脉（Cu）起始位置",
+        "en": "Origin of forewing Media (M) and Cubitus (Cu)",
+        "es": "Origen de las venas Media (M) y Cubital (Cu) del ala anterior"
+      },
+      "states": [
+        {"id": "within_scale", "zh-CN": "在翅鳞之内各自起始", "en": "Separate within wing scale", "es": "Separadas dentro de la escama alar"},
+        {"id": "beyond_scale_stalked", "zh-CN": "在翅鳞之外共柄起始", "en": "Common stem beyond scale suture", "es": "Tallo común más allá de la sutura"}
+      ]
+    },
+    {
+      "id": "a_mid_tibia_outer_spine",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "中足胫节外侧附加刺",
+        "en": "Outer spine on middle tibia",
+        "es": "Espina externa en la tibia media"
+      },
+      "states": [
+        {"id": "absent", "zh-CN": "仅具 3 枚端距，无附加刺", "en": "Absent (3 apical spurs only)", "es": "Ausente (solo 3 espolones apicales)"},
+        {"id": "present", "zh-CN": "具 1 枚外刺", "en": "1 outer spine present", "es": "1 espina externa presente"}
+      ]
+    },
+    {
+      "id": "a_forewing_m_sclerotization",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前翅中脉（M）骨化强度与走向",
+        "en": "Forewing Media (M) sclerotization & course",
+        "es": "Esclerotización y recorrido de la vena Media (M)"
+      },
+      "states": [
+        {"id": "strong_parallel_rs", "zh-CN": "强骨化（同 Rs），紧靠并平行于 Rs 直达翅端", "en": "Strongly sclerotized (like Rs), close & parallel to Rs to apex", "es": "Fuertemente esclerotizada, paralela y cercana a Rs hasta el ápice"},
+        {"id": "strong_short_joins_rs", "zh-CN": "强骨化但极短，近翅缝处即汇入 Rs", "en": "Strongly sclerotized, very short, joining Rs near suture", "es": "Fuertemente esclerotizada, muy corta, uniéndose a Rs cerca de la sutura"},
+        {"id": "weak_near_rs", "zh-CN": "骨化弱于 Rs，位置较靠近 Rs", "en": "Less sclerotized than Rs, running closer to Rs than Cu", "es": "Menos esclerotizada que Rs, más cerca de Rs que de Cu"},
+        {"id": "unsclerotized_mid_straight", "zh-CN": "未骨化细弱，大致居中于 Rs 与 Cu 之间直达翅端", "en": "Unsclerotized, midway between Rs and Cu to apex", "es": "No esclerotizada, intermedia entre Rs y Cu hasta el ápice"},
+        {"id": "unsclerotized_bends_to_rs", "zh-CN": "未骨化，在翅中部或中部之后弯向并汇入 Rs", "en": "Unsclerotized, curving up to join Rs at or beyond middle", "es": "No esclerotizada, curvándose hacia Rs en la mitad o más allá"}
+      ]
+    },
+    {
+      "id": "a_arolium",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "爪间突（Arolium）",
+        "en": "Arolium",
+        "es": "Arolio"
+      },
+      "states": [
+        {"id": "present", "zh-CN": "具爪间突", "en": "Present", "es": "Presente"},
+        {"id": "absent", "zh-CN": "缺爪间突", "en": "Absent", "es": "Ausente"}
+      ]
+    },
+    {
+      "id": "a_rs_branched",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前翅径分脉（Rs）是否分枝",
+        "en": "Forewing Radial sector (Rs) branching",
+        "es": "Ramificación del sector radial (Rs)"
+      },
+      "states": [
+        {"id": "unbranched", "zh-CN": "不分枝", "en": "Unbranched", "es": "Sin ramas"},
+        {"id": "branched", "zh-CN": "具前分枝", "en": "Branched", "es": "Ramificado"}
+      ]
+    },
+    {
+      "id": "a_lm_m3_vs_m12",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "左上颚第 3 缘齿前缘 vs 第 1+2 缘齿后缘长度",
+        "en": "Left mandible: anterior margin of M3 vs posterior margin of M1+2",
+        "es": "Mandíbula izquierda: margen anterior de M3 vs posterior de M1+2"
+      },
+      "states": [
+        {"id": "equal", "zh-CN": "近等长", "en": "Subequal", "es": "Subiguales"},
+        {"id": "m3_longer_upto_1_5x", "zh-CN": "第 3 缘齿前缘较长（≤ 1.5 倍）", "en": "M3 anterior margin longer (≤ 1.5×)", "es": "Margen anterior de M3 más largo (≤ 1,5×)"},
+        {"id": "m3_longer_over_1_5x", "zh-CN": "第 3 缘齿前缘显著长（> 1.5 倍）", "en": "M3 anterior margin > 1.5× longer", "es": "Margen anterior de M3 > 1,5× más largo"},
+        {"id": "m12_longer_angled", "zh-CN": "第 1+2 缘齿后缘略长或具钝角折", "en": "M1+2 posterior margin slightly longer / angled", "es": "Margen posterior de M1+2 algo más largo / anguloso"}
+      ]
+    },
+    {
+      "id": "a_lm_notch",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "左上颚第 1+2 与第 3 缘齿交界处角状缺刻",
+        "en": "Angular notch between M1+2 and M3 on left mandible",
+        "es": "Escotadura angular entre M1+2 y M3 (mandíbula izq.)"
+      },
+      "states": [
+        {"id": "present", "zh-CN": "具明显角状缺刻", "en": "Distinct angular notch", "es": "Escotadura angular marcada"},
+        {"id": "absent_concave", "zh-CN": "缺刻消失（呈凹切缘）", "en": "Notch absent (concave cutting edge)", "es": "Sin escotadura (borde cóncavo)"}
+      ]
+    },
+    {
+      "id": "a_ocelli",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "单眼有无及与复眼位置",
+        "en": "Ocelli presence & relation to compound eyes",
+        "es": "Presencia de ocelos y relación con el ojo"
+      },
+      "states": [
+        {"id": "touching_eye", "zh-CN": "存在且接触复眼", "en": "Present, touching eye", "es": "Presentes, tocando el ojo"},
+        {"id": "separated_from_eye", "zh-CN": "存在但与复眼分离", "en": "Present, separated from eye", "es": "Presentes, separados del ojo"},
+        {"id": "absent", "zh-CN": "完全不可见（无单眼）", "en": "Absent / invisible", "es": "Ausentes / invisibles"}
+      ]
+    },
+    {
+      "id": "a_head_pilosity",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头与前胸背板毛被",
+        "en": "Pilosity of head & pronotum",
+        "es": "Pilosidad de cabeza y pronoto"
+      },
+      "states": [
+        {"id": "short_normal", "zh-CN": "常规短刚毛／稀疏毛", "en": "Short bristles / sparse hairs", "es": "Cerdas cortas / pilosidad normal"},
+        {"id": "long_wavy", "zh-CN": "密被极长而波状的细毛", "en": "Dense, very long wavy hairs", "es": "Pelos muy largos y ondulados"}
+      ]
+    },
+    {
+      "id": "a_wing_papillae",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "翅膜结瘤／色素乳突",
+        "en": "Wing membrane pigmented papillae / nodules",
+        "es": "Papilas pigmentadas / nódulos en el ala"
+      },
+      "states": [
+        {"id": "smooth_or_clear", "zh-CN": "透明无瘤突或仅无色小乳突", "en": "Hyaline / unpigmented papillae", "es": "Hialina / sin papilas pigmentadas"},
+        {"id": "pigmented_papillae", "zh-CN": "具明显深色瘤状／疣状突起", "en": "Distinctly pigmented nodules / papillae", "es": "Nódulos / papilas pigmentadas"}
+      ]
+    },
+    {
+      "id": "a_forewing_scale_margin",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前翅鳞前缘轮廓",
+        "en": "Anterior margin of forewing scale",
+        "es": "Margen anterior de la escama del ala anterior"
+      },
+      "states": [
+        {"id": "straight_slightly_convex", "zh-CN": "近直或微凸", "en": "Nearly straight or slightly convex", "es": "Casi recto o levemente convexo"},
+        {"id": "strongly_convex", "zh-CN": "明显突出／外凸", "en": "Distinctly convex", "es": "Claramente convexo"}
+      ]
+    },
+    {
+      "id": "a_eye_diameter_mm",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": { "zh-CN": "mm", "en": "mm", "es": "mm" },
+      "min": 0.15,
+      "max": 1.0,
+      "step": 0.01,
+      "tolerance": 0.03,
+      "label": {
+        "zh-CN": "有翅成虫复眼直径",
+        "en": "Alate compound eye diameter",
+        "es": "Diámetro del ojo compuesto (alado)"
+      }
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": { "zh-CN": "节", "en": "articles", "es": "artejos" },
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "tolerance": 0,
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal articles",
+        "es": "Artejos antenales del alado"
+      }
+    }
+  ]
+}

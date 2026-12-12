@@ -1,0 +1,98 @@
+{
+  "genus_id": "procryptotermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁具明显额脊、额角与颊角两对角突，但头前部非垂直（约 45° 下倾）、前胸背板前缘平整无锯齿、触角第 3 节通常大而棒状；有翅成虫 M 脉未骨化于翅中部后弯向 Rs。",
+    "en": "Soldier with prominent frontal ridge and two pairs of horns, frons sloping ~45°, pronotum smooth anteriorly, 3rd antennal article usually large clavate; alate M unsclerotized bending up to Rs.",
+    "es": "Soldado con cresta frontal prominente y dos pares de cuernos, frente inclinada y pronoto liso; alado con M curvándose hacia Rs."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "phragmotic",
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "shallow_or_smooth",
+      "deep_emarginate"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "thick"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "prominent_transverse",
+      "weak"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_frontal_horns": [
+      "present"
+    ],
+    "s_genal_horns": [
+      "prominent",
+      "weak"
+    ],
+    "s_antennal_seg3": [
+      "enlarged_clavate",
+      "unspecialized"
+    ],
+    "s_antennal_count": [
+      11,
+      16
+    ],
+    "s_mandible_relative_len": [
+      "long"
+    ],
+    "s_femora_swollen": [
+      "slender_normal"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "unsclerotized_bends_to_rs"
+    ],
+    "a_arolium": [
+      "present"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "m3_longer_upto_1_5x"
+    ],
+    "a_ocelli": [
+      "touching_eye"
+    ],
+    "a_eye_diameter_mm": [
+      0.34,
+      0.39
+    ],
+    "a_antennal_count": [
+      16,
+      18
+    ]
+  }
+}

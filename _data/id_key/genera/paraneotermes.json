@@ -1,0 +1,93 @@
+{
+  "genus_id": "paraneotermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头背腹扁、上颚相对头壳较短而强、后颏前部很宽、腿节明显膨大；有翅成虫 M 脉骨化弱于 Rs、左上颚第 1+2 缘齿后缘具明显钝角折、缺爪间突。",
+    "en": "Soldier head flattened, mandibles relatively short and stout, postmentum anteriorly very broad, femora swollen; alate M weaker than Rs, LMt1+2 posterior margin angled, arolium absent.",
+    "es": "Soldado con cabeza aplanada, mandíbulas cortas, postmentón muy ancho adelante y fémures engrosados; alado sin arolio."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "shallow_or_smooth"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "dorsoventrally_flat"
+    ],
+    "s_frontal_ridge": [
+      "absent"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_anterolateral_prominence": [
+      "absent_weak"
+    ],
+    "s_antennal_seg3": [
+      "unspecialized"
+    ],
+    "s_antennal_count": [
+      13,
+      15
+    ],
+    "s_mandible_relative_len": [
+      "short_stout"
+    ],
+    "s_postmentum_base": [
+      "anterior_very_wide"
+    ],
+    "s_femora_swollen": [
+      "swollen"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "weak_near_rs"
+    ],
+    "a_arolium": [
+      "absent"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "m12_longer_angled"
+    ],
+    "a_ocelli": [
+      "separated_from_eye"
+    ],
+    "a_head_pilosity": [
+      "short_normal"
+    ],
+    "a_eye_diameter_mm": [
+      0.28,
+      0.28
+    ],
+    "a_antennal_count": [
+      14,
+      15
+    ]
+  }
+}

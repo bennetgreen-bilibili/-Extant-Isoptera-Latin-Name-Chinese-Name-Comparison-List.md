@@ -1,0 +1,94 @@
+{
+  "genus_id": "ceratokalotermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头厚、具明显前侧突/前背面双隆起，但触角第 3 节不特化、上颚长而细；有翅成虫中脉骨化弱于 Rs，头和前胸背板无长波状毛。",
+    "en": "Soldier head thick with prominent anterolateral lobes, 3rd antennal article unspecialized, mandibles long and slender; alate M weaker than Rs, short bristles.",
+    "es": "Soldado con cabeza gruesa y lóbulos anterolaterales prominentes, 3.er artejo antenal no especializado; alado con vena M más débil que Rs."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "deep_emarginate",
+      "serrate_wavy"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "thick"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frons_profile": [
+      "bilobed_grooved"
+    ],
+    "s_genal_horns": [
+      "absent"
+    ],
+    "s_anterolateral_prominence": [
+      "prominent"
+    ],
+    "s_antennal_seg3": [
+      "unspecialized"
+    ],
+    "s_antennal_count": [
+      11,
+      14
+    ],
+    "s_mandible_relative_len": [
+      "long"
+    ],
+    "s_postmentum_base": [
+      "normal"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "weak_near_rs"
+    ],
+    "a_arolium": [
+      "present"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "equal"
+    ],
+    "a_ocelli": [
+      "touching_eye"
+    ],
+    "a_head_pilosity": [
+      "short_normal"
+    ],
+    "a_eye_diameter_mm": [
+      0.25,
+      0.25
+    ],
+    "a_antennal_count": [
+      13,
+      14
+    ]
+  }
+}

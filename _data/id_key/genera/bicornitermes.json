@@ -1,0 +1,81 @@
+{
+  "genus_id": "bicornitermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头短而强堵口型、额双叶状且前胸背板前缘呈锐锯齿状；有翅成虫前翅 M 与 Cu 在翅鳞外共柄。",
+    "en": "Soldier head short, strongly phragmotic, bilobed, pronotum anteriorly sharply serrate; alate forewing M and Cu stalked beyond scale.",
+    "es": "Soldado con cabeza corta, fuertemente fragmótica y bilobulada, pronoto aserrado; alado con M y Cu con tallo común."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "serrate_wavy"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "thick"
+    ],
+    "s_frontal_ridge": [
+      "absent"
+    ],
+    "s_frons_profile": [
+      "bilobed_grooved"
+    ],
+    "s_frontal_horns": [
+      "present"
+    ],
+    "s_genal_horns": [
+      "prominent"
+    ],
+    "s_antennal_seg3": [
+      "unspecialized"
+    ],
+    "s_antennal_count": [
+      11,
+      15
+    ],
+    "s_mandible_relative_len": [
+      "short_stout"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ],
+    "a_m_cu_origin": [
+      "beyond_scale_stalked"
+    ],
+    "a_arolium": [
+      "absent"
+    ],
+    "a_ocelli": [
+      "touching_eye"
+    ],
+    "a_lm_m3_vs_m12": [
+      "m3_longer_upto_1_5x"
+    ],
+    "a_wing_papillae": [
+      "smooth_or_clear"
+    ],
+    "a_eye_diameter_mm": [
+      0.41,
+      0.46
+    ],
+    "a_antennal_count": [
+      12,
+      15
+    ]
+  }
+}

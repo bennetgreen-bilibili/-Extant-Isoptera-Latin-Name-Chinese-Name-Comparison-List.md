@@ -1,0 +1,84 @@
+{
+  "genus_id": "glyptotermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0003",
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头狭长或陡立（部分种堵口型）、额顶常呈双峰、无横脊、前胸背板前缘平整无锯齿、触角短（多 10–12 节）；有翅成虫 Rs 不分枝、M 脉强骨化紧靠 Rs、左上颚缘齿间具明显角状缺刻。",
+    "en": "Soldier head elongate or sub-phragmotic, often bilobed, no frontal ridge, pronotum smooth anteriorly, antennae 10–12; alate Rs unbranched, M strongly sclerotized near Rs, distinct angular notch on left mandible.",
+    "es": "Soldado con cabeza estrecha, a menudo bilobulada, sin cresta frontal, pronoto liso; alado con Rs sin ramas, M fuertemente esclerotizada y escotadura angular mandibular."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic",
+      "phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "shallow_or_smooth"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "thick"
+    ],
+    "s_frontal_ridge": [
+      "absent"
+    ],
+    "s_frons_profile": [
+      "bilobed_grooved",
+      "vertical_flat",
+      "sloping_flat"
+    ],
+    "s_anterolateral_prominence": [
+      "prominent"
+    ],
+    "s_antennal_seg3": [
+      "unspecialized"
+    ],
+    "s_antennal_count": [
+      10,
+      12
+    ],
+    "s_mandible_relative_len": [
+      "short_stout"
+    ],
+    "s_femora_swollen": [
+      "slender_normal"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "strong_parallel_rs"
+    ],
+    "a_arolium": [
+      "present"
+    ],
+    "a_rs_branched": [
+      "unbranched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "equal"
+    ],
+    "a_lm_notch": [
+      "present"
+    ],
+    "a_antennal_count": [
+      12,
+      15
+    ]
+  }
+}

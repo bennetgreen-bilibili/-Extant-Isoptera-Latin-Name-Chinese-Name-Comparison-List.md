@@ -1,0 +1,69 @@
+{
+  "genus_id": "tauritermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "有翅成虫未知；兵蚁额具两个发达隆起（无角状突）、额与头顶间有弱脊、触角第 3 节特化长于第 2/4 节、前胸背板前缘深凹波状且锯齿状。",
+    "en": "Alate unknown; soldier with two prominent frontal prominences, no horns, weak frontal ridge, specialized 3rd antennal article, pronotum deeply concave and serrate/wavy.",
+    "es": "Alado desconocido; soldado con dos prominencias frontales marcadas, sin cuernos, 3.er artejo antenal especializado y pronoto aserrado."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "phragmotic",
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "serrate_wavy",
+      "deep_emarginate"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "thick"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "weak"
+    ],
+    "s_frons_profile": [
+      "bilobed_grooved"
+    ],
+    "s_frontal_horns": [
+      "absent"
+    ],
+    "s_genal_horns": [
+      "absent"
+    ],
+    "s_anterolateral_prominence": [
+      "prominent"
+    ],
+    "s_antennal_seg3": [
+      "enlarged_clavate"
+    ],
+    "s_antennal_count": [
+      10,
+      11
+    ],
+    "s_postmentum_base": [
+      "normal"
+    ],
+    "s_femora_swollen": [
+      "slender_normal"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ]
+  }
+}

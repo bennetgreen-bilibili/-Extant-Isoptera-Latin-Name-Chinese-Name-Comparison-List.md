@@ -1,0 +1,87 @@
+{
+  "genus_id": "incisitermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0003",
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头背腹扁平、额坡极缓、触角第 3 节深色棒状最长、前胸背板前缘深凹、腿节强烈膨大；有翅成虫 M 脉未骨化居中直达翅端、通常具爪间突。",
+    "en": "Soldier head dorsoventrally flat, 3rd antennal article long dark clavate, pronotum deeply concave, femora strongly swollen; alate M unsclerotized midway to apex, arolium usually present.",
+    "es": "Soldado con cabeza aplanada, 3.er artejo antenal claviforme y fémures muy engrosados; alado con M no esclerotizada intermedia y arolio generalmente presente."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "deep_emarginate"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "dorsoventrally_flat"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "absent"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_antennal_seg3": [
+      "enlarged_clavate"
+    ],
+    "s_antennal_count": [
+      10,
+      17
+    ],
+    "s_mandible_relative_len": [
+      "short_stout"
+    ],
+    "s_postmentum_base": [
+      "normal"
+    ],
+    "s_femora_swollen": [
+      "swollen"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "unsclerotized_mid_straight"
+    ],
+    "a_arolium": [
+      "present",
+      "absent"
+    ],
+    "a_lm_m3_vs_m12": [
+      "m3_longer_upto_1_5x",
+      "m3_longer_over_1_5x"
+    ],
+    "a_ocelli": [
+      "touching_eye",
+      "separated_from_eye"
+    ],
+    "a_wing_papillae": [
+      "smooth_or_clear"
+    ],
+    "a_antennal_count": [
+      13,
+      20
+    ]
+  }
+}

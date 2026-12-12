@@ -1,0 +1,91 @@
+{
+  "genus_id": "marginitermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁触角第 3 节极度延长（约等于其后 5–7 节之和）、额与头顶间有脊、前胸背板前侧角不规则锯齿状；有翅成虫似 Incisitermes 但爪间突始终缺。",
+    "en": "Soldier 3rd antennal article extremely long (~ next 5–7 articles combined), frontal ridge present; alate like Incisitermes but arolium always absent.",
+    "es": "Soldado con 3.er artejo antenal extremadamente largo (~ 5–7 siguientes juntos) y cresta frontal; alado siempre sin arolio."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "deep_emarginate",
+      "serrate_wavy"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "prominent_transverse"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_antennal_seg3": [
+      "extreme_long"
+    ],
+    "s_antennal_count": [
+      10,
+      11
+    ],
+    "s_mandible_relative_len": [
+      "long"
+    ],
+    "s_postmentum_base": [
+      "normal"
+    ],
+    "s_femora_swollen": [
+      "swollen"
+    ],
+    "s_eyes_pigment": [
+      "pigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "unsclerotized_mid_straight"
+    ],
+    "a_arolium": [
+      "absent"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "m3_longer_upto_1_5x"
+    ],
+    "a_ocelli": [
+      "separated_from_eye"
+    ],
+    "a_wing_papillae": [
+      "smooth_or_clear"
+    ],
+    "a_eye_diameter_mm": [
+      0.46,
+      0.48
+    ],
+    "a_antennal_count": [
+      16,
+      16
+    ]
+  }
+}

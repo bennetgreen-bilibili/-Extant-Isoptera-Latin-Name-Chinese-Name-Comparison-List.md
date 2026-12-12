@@ -1,0 +1,91 @@
+{
+  "genus_id": "kalotermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0003",
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头大长方形、前胸背板前缘宽浅凹无锯齿、无显著脊与前侧突、上颚长（超头长之半）、触角第 3 节膨大、腿节粗厚；有翅成虫翅具瘤状小突起、M 脉未骨化居中、具爪间突。",
+    "en": "Soldier large rectangular head, pronotum shallowly concave, no frontal ridge, long mandibles, swollen femora; alate wings with nodules/papillae, M unsclerotized midway, arolium present.",
+    "es": "Soldado con cabeza grande rectangular, sin cresta frontal, mandíbulas largas y fémures gruesos; alado con alas nodulosas, M no esclerotizada y arolio presente."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "shallow_or_smooth"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "absent"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_anterolateral_prominence": [
+      "absent_weak"
+    ],
+    "s_antennal_seg3": [
+      "enlarged_clavate"
+    ],
+    "s_antennal_count": [
+      13,
+      18
+    ],
+    "s_mandible_relative_len": [
+      "long"
+    ],
+    "s_femora_swollen": [
+      "swollen"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "unsclerotized_mid_straight"
+    ],
+    "a_arolium": [
+      "present"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "equal",
+      "m12_longer_angled"
+    ],
+    "a_ocelli": [
+      "separated_from_eye"
+    ],
+    "a_wing_papillae": [
+      "pigmented_papillae"
+    ],
+    "a_forewing_scale_margin": [
+      "strongly_convex"
+    ],
+    "a_antennal_count": [
+      16,
+      19
+    ]
+  }
+}

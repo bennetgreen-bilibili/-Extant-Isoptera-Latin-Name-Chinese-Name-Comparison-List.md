@@ -1,0 +1,86 @@
+{
+  "genus_id": "calcaritermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁前足胫节外侧近端具 1 枚远大于端距的粗大距刺（唯一鉴别特征）；有翅成虫翅脉似 Glyptotermes，但左上颚缘齿间无明显角状缺刻。",
+    "en": "Soldier uniquely bears one greatly enlarged outer spur near fore tibia apex; alate wing venation like Glyptotermes but lacks angular notch between LMt1+2 and LMt3.",
+    "es": "El soldado posee un espolón externo muy engrosado en la tibia anterior; alado similar a Glyptotermes pero sin escotadura angular mandibular."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "enlarged"
+    ],
+    "s_head_phragmotic": [
+      "phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "shallow_or_smooth",
+      "deep_emarginate"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "thick"
+    ],
+    "s_frons_profile": [
+      "bilobed_grooved"
+    ],
+    "s_genal_horns": [
+      "absent",
+      "weak"
+    ],
+    "s_antennal_seg3": [
+      "unspecialized"
+    ],
+    "s_antennal_count": [
+      10,
+      12
+    ],
+    "s_mandible_relative_len": [
+      "short_stout"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "strong_parallel_rs"
+    ],
+    "a_arolium": [
+      "present"
+    ],
+    "a_rs_branched": [
+      "unbranched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "equal"
+    ],
+    "a_lm_notch": [
+      "absent_concave"
+    ],
+    "a_ocelli": [
+      "touching_eye"
+    ],
+    "a_eye_diameter_mm": [
+      0.29,
+      0.34
+    ],
+    "a_antennal_count": [
+      13,
+      14
+    ]
+  }
+}

@@ -38,6 +38,7 @@
 | 命名差异 `/list/name-issues/` | `name-issues.md` | `en/name-issues.md` | `es/name-issues.md` | `build_name_issues.py` → `_data/name_issues.json`；前端 `assets/name-issues.js` |
 | 全文搜索 `/search/` | `search.md` | `en/search.md` | `es/search.md` | `assets/search-page.js` + Pagefind（构建时生成）+ `search-index.json`（名录检索） |
 | 文献检索 `/papers/` | `papers.md` | `en/papers.md` | `es/papers.md` | `assets/papers.js` + `_data/papers/` + `papers-index.json`（断网兜底） |
+| 鉴定检索 `/identify/` | `identify.md` | `en/identify.md` | `es/identify.md` | `build_id_index.py`（`_data/id_key/` + `fauna_keys.json` + `fauna_measurements/`）→ `data/id-*.json`；前端 `assets/identify.js` |
 | 统计 `/stats/` | `stats.md` | `en/stats.md` | `es/stats.md` | `build_taxonomy_data.py` |
 | 数据 `/data/` | `data.md` | `en/data.md` | `es/data.md` | 手写清单 + `build_taxonomy_data.py` 产出 `data/*.json` |
 | 下载 `/download/` | `download.md` | `en/download.md` | `es/download.md` | 手写；列出 `downloads/` 里的静态文件 |

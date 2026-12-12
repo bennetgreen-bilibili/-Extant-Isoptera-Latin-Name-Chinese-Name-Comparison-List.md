@@ -1,0 +1,92 @@
+{
+  "genus_id": "bifiditermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长而厚、非堵口型、无角状突、腿节不膨大；有翅成虫 M 与 Cu 翅鳞外共柄、缺爪间突、左上颚第 3 缘齿前缘 ≤ 1.5 倍。",
+    "en": "Soldier head long and thick, non-phragmotic, femora not swollen; alate M+Cu stalked beyond scale, arolium absent, LMt3 anterior margin ≤ 1.5×.",
+    "es": "Soldado con cabeza larga y gruesa, no fragmótica, fémures no engrosados; alado con M+Cu con tallo común y sin arolio."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "deep_emarginate"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "thick"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "absent"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_genal_horns": [
+      "absent"
+    ],
+    "s_anterolateral_prominence": [
+      "absent_weak"
+    ],
+    "s_antennal_seg3": [
+      "enlarged_clavate"
+    ],
+    "s_antennal_count": [
+      10,
+      18
+    ],
+    "s_mandible_relative_len": [
+      "long"
+    ],
+    "s_postmentum_base": [
+      "normal"
+    ],
+    "s_femora_swollen": [
+      "slender_normal"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented",
+      "pigmented"
+    ],
+    "a_m_cu_origin": [
+      "beyond_scale_stalked"
+    ],
+    "a_arolium": [
+      "absent"
+    ],
+    "a_ocelli": [
+      "touching_eye"
+    ],
+    "a_lm_m3_vs_m12": [
+      "m3_longer_upto_1_5x"
+    ],
+    "a_wing_papillae": [
+      "smooth_or_clear",
+      "pigmented_papillae"
+    ],
+    "a_eye_diameter_mm": [
+      0.37,
+      0.64
+    ],
+    "a_antennal_count": [
+      15,
+      20
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "genus_id": "pterotermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁为科内最大，头两侧明显圆弧凸、后颏基部具骨化肿胀、中后胸具翅芽；有翅成虫复眼极大（0.68–0.71 mm）、触角 20–21 节、缺爪间突、翅透明无瘤突。",
+    "en": "Largest Kalotermitidae soldier; head sides distinctly rounded, sclerotized swelling at postmentum base; alate very large eyes (0.68–0.71 mm), 20–21 antennal articles, arolium absent.",
+    "es": "Soldado más grande de la familia, cabeza con lados redondeados y abultamiento basal en el postmentón; alado con ojos muy grandes y sin arolio."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "deep_emarginate"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_sides": [
+      "rounded_convex"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_genal_horns": [
+      "prominent"
+    ],
+    "s_antennal_seg3": [
+      "enlarged_clavate"
+    ],
+    "s_antennal_count": [
+      17,
+      17
+    ],
+    "s_mandible_relative_len": [
+      "long"
+    ],
+    "s_postmentum_base": [
+      "basal_swelling"
+    ],
+    "s_femora_swollen": [
+      "swollen"
+    ],
+    "s_eyes_pigment": [
+      "pigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "unsclerotized_mid_straight"
+    ],
+    "a_arolium": [
+      "absent"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "equal"
+    ],
+    "a_ocelli": [
+      "touching_eye"
+    ],
+    "a_wing_papillae": [
+      "smooth_or_clear"
+    ],
+    "a_eye_diameter_mm": [
+      0.68,
+      0.71
+    ],
+    "a_antennal_count": [
+      20,
+      21
+    ]
+  }
+}

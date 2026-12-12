@@ -1,0 +1,99 @@
+{
+  "genus_id": "proneotermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头厚、前部深色、头顶与额间有弱脊、无角状突、腿节粗短肿胀；有翅成虫左上颚第 3 缘齿前缘较长，前翅 M 脉稍骨化且靠近 Rs。",
+    "en": "Soldier head thick, dark anteriorly, weak frontal ridge, no horns, femora swollen; alate M slightly sclerotized closer to Rs than Cu, LMt3 anterior margin longer.",
+    "es": "Soldado con cabeza gruesa oscura adelante, cresta frontal débil, sin cuernos y fémures engrosados; alado con M cerca de Rs."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "deep_emarginate"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "thick"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "weak"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_frontal_horns": [
+      "absent"
+    ],
+    "s_genal_horns": [
+      "absent"
+    ],
+    "s_anterolateral_prominence": [
+      "absent_weak"
+    ],
+    "s_antennal_seg3": [
+      "enlarged_clavate"
+    ],
+    "s_antennal_count": [
+      13,
+      14
+    ],
+    "s_postmentum_base": [
+      "normal"
+    ],
+    "s_femora_swollen": [
+      "swollen"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "weak_near_rs"
+    ],
+    "a_arolium": [
+      "present"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "m3_longer_upto_1_5x"
+    ],
+    "a_ocelli": [
+      "touching_eye"
+    ],
+    "a_wing_papillae": [
+      "smooth_or_clear"
+    ],
+    "a_eye_diameter_mm": [
+      0.39,
+      0.43
+    ],
+    "a_antennal_count": [
+      17,
+      18
+    ]
+  }
+}

@@ -146,6 +146,7 @@
 {%- comment -%} 只有名录主页面才加载地图 / 文献增强与名录排版；/list/ 的子页面（如 /list/name-issues/）不继承这些资源 {%- endcomment -%}
 {%- assign is_list_page = false -%}{%- if path_no_lang == '/list/' -%}{%- assign is_list_page = true -%}{%- endif -%}
 {%- assign is_papers_page = false -%}{%- if path_no_lang == '/papers/' -%}{%- assign is_papers_page = true -%}{%- endif -%}
+{%- assign is_identify_page = false -%}{%- if path_no_lang == '/identify/' -%}{%- assign is_identify_page = true -%}{%- endif -%}
 {% unless page.lang_only or page.hreflang_skip %}{% if page.layout == 'post' %}
 <link rel="alternate" hreflang="zh-CN" href="{{ site.base_url }}{{ page.url }}">
 <link rel="alternate" hreflang="x-default" href="{{ site.base_url }}{{ page.url }}">
@@ -179,6 +180,7 @@
 <link rel="stylesheet" href="{{ site.base_url }}/assets/map.css?v={{ AV['map.css'] | default: AV_FALLBACK }}">
 {% endif %}{% if is_list_page %}<link rel="stylesheet" href="{{ site.base_url }}/assets/references.css?v={{ AV['references.css'] | default: AV_FALLBACK }}">
 {% endif %}{% if is_papers_page or page.collection == 'species' or page.species_page %}<link rel="stylesheet" href="{{ site.base_url }}/assets/papers.css?v={{ AV['papers.css'] | default: AV_FALLBACK }}">
+{% endif %}{% if is_identify_page %}<link rel="stylesheet" href="{{ site.base_url }}/assets/identify.css?v={{ AV['identify.css'] | default: AV_FALLBACK }}">
 {% endif %}
 {% if page.phylogeny %}<link rel="stylesheet" href="{{ site.base_url }}/assets/phylogeny.css?v={{ AV['phylogeny.css'] | default: AV_FALLBACK }}">
 {% endif %}</head>
@@ -272,6 +274,7 @@
     <a href="{{ site.base_url }}{{ LANGP }}/" class="nav-link{% if path_no_lang == '/' %} active{% endif %}">{{ T.nav_home }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/list/" class="nav-link{% if page.url contains '/list' %} active{% endif %}">{{ T.nav_list }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/basics/" class="nav-link{% if page.url contains '/basics' %} active{% endif %}">{{ T.nav_basics }}</a>
+    <a href="{{ site.base_url }}{{ LANGP }}/identify/" class="nav-link{% if page.url contains '/identify' %} active{% endif %}">{{ T.nav_identify }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/papers/" class="nav-link{% if page.url contains '/papers' %} active{% endif %}">{{ T.nav_papers }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/stats/" class="nav-link{% if page.url contains '/stats' %} active{% endif %}">{{ T.nav_stats }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/data/" class="nav-link{% if page.url contains '/data' %} active{% endif %}">{{ T.nav_data }}</a>
@@ -343,6 +346,7 @@
 <script src="{{ site.base_url }}/assets/map.js?v={{ AV['map.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}{% if is_list_page %}<script src="{{ site.base_url }}/assets/references.js?v={{ AV['references.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}{% if is_papers_page %}<script src="{{ site.base_url }}/assets/papers.js?v={{ AV['papers.js'] | default: AV_FALLBACK }}" defer></script>
+{% endif %}{% if is_identify_page %}<script src="{{ site.base_url }}/assets/identify.js?v={{ AV['identify.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}
 {% if is_list_page %}<script src="{{ site.base_url }}/assets/search.js?v={{ AV['search.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}<script src="{{ site.base_url }}/assets/site.js?v={{ AV['site.js'] | default: AV_FALLBACK }}" defer></script>

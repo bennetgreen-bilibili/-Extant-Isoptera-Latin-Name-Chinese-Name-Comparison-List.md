@@ -1,0 +1,87 @@
+{
+  "genus_id": "rugitermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁触角背缘向中央延伸形成显著前部脊、前胸背板前缘无深缺刻；有翅成虫前翅 M 脉强骨化且极短，在近翅缝 1/5–1/10 处即汇入 Rs（本科独特）。",
+    "en": "Soldier with prominent ridge extending medially from antennal carinae; alate forewing M strongly sclerotized and very short, joining Rs near suture (unique in family).",
+    "es": "Soldado con cresta prominente desde las carinas antenales hacia el centro; alado con vena M muy corta uniéndose a Rs cerca de la sutura."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "shallow_or_smooth"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "antennal_median_ridge"
+    ],
+    "s_frons_profile": [
+      "bilobed_grooved"
+    ],
+    "s_antennal_seg3": [
+      "enlarged_clavate"
+    ],
+    "s_antennal_count": [
+      12,
+      18
+    ],
+    "s_mandible_relative_len": [
+      "short_stout"
+    ],
+    "s_femora_swollen": [
+      "slender_normal"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "strong_short_joins_rs"
+    ],
+    "a_arolium": [
+      "present"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "equal"
+    ],
+    "a_ocelli": [
+      "separated_from_eye"
+    ],
+    "a_wing_papillae": [
+      "pigmented_papillae"
+    ],
+    "a_eye_diameter_mm": [
+      0.29,
+      0.43
+    ],
+    "a_antennal_count": [
+      15,
+      20
+    ]
+  }
+}

@@ -1,0 +1,458 @@
+#!/usr/bin/env python3
+"""Compile interactive identification key static JSON bundles.
+
+Sources (hand-curated / upstream):
+  _data/id_key/characters/<module>.json
+  _data/id_key/geo_adjacency.json
+  _data/id_key/genera/<genus_id>.json
+  _data/taxonomy.json
+  _data/fauna_keys.json
+  _data/fauna_genera.json
+  _data/fauna_measure_terms.json
+  _data/morphology_genera/<genus_id>.json
+  _data/fauna_measurements/<genus_id>/<slug>.json
+  _data/morphology_species/<genus_id>/<slug>.json
+  _data/fauna_species/<genus_id>/<slug>.json
+  _data/species_photos/species/<genus_id>.json
+  _species/<slug>.md
+
+Derived outputs (for client-side assets/identify.js):
+  data/id-core.json
+  data/id-modules/<module_id>.json
+  data/id-species/<genus_id>.json
+
+Usage:
+  python _tools/build_id_index.py --write
+  python _tools/build_id_index.py --check
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ID_KEY_DIR = ROOT / "_data" / "id_key"
+OUT_CORE = ROOT / "data" / "id-core.json"
+OUT_MODULES_DIR = ROOT / "data" / "id-modules"
+OUT_SPECIES_DIR = ROOT / "data" / "id-species"
+
+REALM_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
+    ("oriental", re.compile(
+        r"oriental|indomalay|southeast asia|south asia|india|sri lanka|china|taiwan|hainan|yunnan|guangdong|guangxi|fujian|"
+        r"vietnam|thailand|myanmar|burma|laos|cambodia|malaysia|sarawak|sabah|borneo|indonesia|sumatra|java|sulawesi|"
+        r"philippines|bangladesh|nepal|bhutan|pakistan|singapore|brunei|hong kong|macau|ryukyu|东洋|东南亚|中国|印度|马来|印尼|菲律宾|越南|泰国|缅甸",
+        re.I,
+    )),
+    ("palearctic", re.compile(
+        r"palearctic|palaearctic|europe|mediterranean|france|spain|italy|greece|portugal|turkey|cyprus|israel|syria|"
+        r"lebanon|jordan|iran|iraq|afghanistan|japan|korea|northern china|shaanxi|canary|madeira|morocco|algeria|tunisia|egypt|libya|古北|欧洲|地中海|日本|韩国",
+        re.I,
+    )),
+    ("afrotropical", re.compile(
+        r"afrotropical|ethiopian|africa|kenya|tanzania|uganda|congo|zaire|cameroon|gabon|ghana|nigeria|senegal|ivory coast|"
+        r"côte d'ivoire|sierra leone|liberia|angola|zambia|zimbabwe|mozambique|south africa|namibia|botswana|ethiopia|somalia|sudan|malawi|rwanda|togo|benin|非洲",
+        re.I,
+    )),
+    ("malagasy", re.compile(
+        r"malagasy|madagascar|comoros|seychelles|mauritius|réunion|reunion|aldabra|tromelin|马达加斯加|毛里求斯|塞舌尔|留尼汪",
+        re.I,
+    )),
+    ("australian", re.compile(
+        r"australian|australia|queensland|new south wales|victoria|tasmania|northern territory|western australia|papua|new guinea|new zealand|lord howe|thursday island|澳洲|澳大利亚|新几内亚|新西兰",
+        re.I,
+    )),
+    ("oceanian", re.compile(
+        r"oceanian|pacific|hawaii|fiji|samoa|tonga|vanuatu|new caledonia|solomon|guam|micronesia|polynesia|marquesas|tahiti|society islands|galapagos|galápagos|kiribati|cook islands|大洋洲|太平洋|夏威夷|斐济|萨摩亚",
+        re.I,
+    )),
+    ("nearctic", re.compile(
+        r"nearctic|united states|\busa\b|\bu\.s\.a\.|california|arizona|texas|florida|nevada|utah|new mexico|georgia|virginia|canada|baja california|sonora|northern mexico|新北|美国|加拿大",
+        re.I,
+    )),
+    ("neotropical", re.compile(
+        r"neotropical|south america|central america|caribbean|west indies|antilles|mexico|guatemala|belize|honduras|nicaragua|"
+        r"costa rica|panama|colombia|venezuela|ecuador|peru|bolivia|brazil|paraguay|uruguay|argentina|chile|guyana|suriname|"
+        r"trinidad|tobago|cuba|jamaica|puerto rico|hispaniola|dominican|haiti|bahamas|barbados|martinique|guadeloupe|新热带|南美|中美|加勒比|巴西|墨西哥|哥斯达黎加|巴拿马|哥伦比亚|秘鲁|委内瑞拉",
+        re.I,
+    )),
+]
+
+PROVINCE_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
+    ("cn-yunnan", re.compile(r"\byunnan\b|云南", re.I)),
+    ("cn-hainan", re.compile(r"\bhainan\b|海南", re.I)),
+    ("cn-guangdong", re.compile(r"\bguangdong\b|\bkwangtung\b|\bhong kong\b|\bmacau\b|\bmacao\b|广东|香港|澳门", re.I)),
+    ("cn-guangxi", re.compile(r"\bguangxi\b|\bkwangsi\b|广西", re.I)),
+    ("cn-fujian", re.compile(r"\bfujian\b|\bfukien\b|福建", re.I)),
+    ("cn-taiwan", re.compile(r"\btaiwan\b|\bformosa\b|台湾|臺灣", re.I)),
+    ("cn-zhejiang", re.compile(r"\bzhejiang\b|\bchekiang\b|浙江", re.I)),
+    ("cn-jiangxi", re.compile(r"\bjiangxi\b|\bkiangsi\b|江西", re.I)),
+    ("cn-hunan", re.compile(r"\bhunan\b|湖南", re.I)),
+    ("cn-guizhou", re.compile(r"\bguizhou\b|\bkweichow\b|贵州", re.I)),
+    ("cn-sichuan", re.compile(r"\bsichuan\b|\bszechwan\b|四川", re.I)),
+    ("cn-chongqing", re.compile(r"\bchongqing\b|\bchungking\b|重庆", re.I)),
+    ("cn-hubei", re.compile(r"\bhubei\b|\bhupeh\b|湖北", re.I)),
+    ("cn-anhui", re.compile(r"\banhui\b|\banhwei\b|安徽", re.I)),
+    ("cn-jiangsu", re.compile(r"\bjiangsu\b|\bkiangsu\b|\bshanghai\b|江苏|上海", re.I)),
+    ("cn-tibet", re.compile(r"\btibet\b|\bxizang\b|西藏", re.I)),
+    ("cn-shaanxi", re.compile(r"\bshaanxi\b|\bshensi\b|陕西", re.I)),
+]
+
+NUM_RE = re.compile(r"\d+(?:\.\d+)?")
+
+
+def load_json(path: Path) -> dict | list:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def parse_front_matter(path: Path) -> dict[str, str]:
+    text = path.read_text(encoding="utf-8")
+    if not text.startswith("---"):
+        return {}
+    end = text.find("\n---", 3)
+    if end == -1:
+        return {}
+    block = text[3:end]
+    out: dict[str, str] = {}
+    for line in block.splitlines():
+        if ":" not in line:
+            continue
+        k, v = line.split(":", 1)
+        k = k.strip()
+        v = v.strip()
+        if len(v) >= 2 and v[0] == '"' and v[-1] == '"':
+            v = v[1:-1].replace('\\"', '"')
+        elif len(v) >= 2 and v[0] == "'" and v[-1] == "'":
+            v = v[1:-1]
+        out[k] = v
+    return out
+
+
+def extract_geo(text: str) -> tuple[list[str], list[str]]:
+    realms = [rid for rid, pat in REALM_PATTERNS if pat.search(text)]
+    provinces = [pid for pid, pat in PROVINCE_PATTERNS if pat.search(text)]
+    if provinces and "oriental" not in realms:
+        # Most southern Chinese provinces are Oriental; Shaanxi is Palearctic
+        if any(p != "cn-shaanxi" for p in provinces):
+            realms.append("oriental")
+    return sorted(set(realms)), sorted(set(provinces))
+
+
+def parse_range(val: str) -> list[float] | None:
+    nums = [float(x) for x in NUM_RE.findall(val or "")]
+    if not nums:
+        return None
+    if len(nums) == 1:
+        return [nums[0], nums[0]]
+    return [min(nums[0], nums[-1]), max(nums[0], nums[-1])]
+
+
+def load_species_measurements(genus_id: str, slug: str) -> dict[str, dict[str, list[float]]]:
+    p = ROOT / "_data" / "fauna_measurements" / genus_id / f"{slug}.json"
+    if not p.exists():
+        return {}
+    d = load_json(p)
+    out: dict[str, dict[str, list[float]]] = {}
+    for tbl in d.get("tables", []):
+        caste = tbl.get("caste") or "other"
+        bucket = out.setdefault(caste, {})
+        for row in tbl.get("rows", []):
+            key = row.get("key")
+            rng = parse_range(row.get("value") or row.get("mean") or "")
+            if not key or rng is None:
+                continue
+            if key in bucket:
+                bucket[key] = [min(bucket[key][0], rng[0]), max(bucket[key][1], rng[1])]
+            else:
+                bucket[key] = rng
+    return out
+
+
+def load_species_snippets(genus_id: str, slug: str) -> dict[str, str]:
+    snippets: dict[str, str] = {}
+    fs = ROOT / "_data" / "fauna_species" / genus_id / f"{slug}.json"
+    if fs.exists():
+        d = load_json(fs)
+        for k in ("soldier", "alate", "worker"):
+            if d.get(k):
+                snippets[k] = str(d[k])[:280]
+    ms = ROOT / "_data" / "morphology_species" / genus_id / f"{slug}.json"
+    if ms.exists():
+        d = load_json(ms)
+        label_map = {"兵蚁": "soldier", "有翅成虫": "alate", "工蚁": "worker", "鉴别要点": "diagnosis"}
+        for sec in d.get("sections", []):
+            ck = label_map.get(sec.get("label", ""))
+            if ck and ck not in snippets and sec.get("text"):
+                snippets[ck] = str(sec["text"])[:280]
+    return snippets
+
+
+def load_genus_photos(genus_id: str) -> dict[str, str]:
+    p = ROOT / "_data" / "species_photos" / "species" / f"{genus_id}.json"
+    if not p.exists():
+        return {}
+    d = load_json(p)
+    out: dict[str, str] = {}
+    if isinstance(d, dict):
+        for latin, items in d.items():
+            if isinstance(items, list) and items:
+                src = items[0].get("src") if isinstance(items[0], dict) else None
+                if src:
+                    out[latin] = src
+    return out
+
+
+def load_genus_summary(genus_id: str, fauna_genera: dict) -> dict[str, str]:
+    summary: dict[str, str] = {}
+    fg = fauna_genera.get(f"/genus/{genus_id}/")
+    if fg:
+        if fg.get("diagnosis"):
+            summary["zh-CN"] = fg["diagnosis"]
+        elif fg.get("soldier"):
+            summary["zh-CN"] = fg["soldier"][:240]
+        if fg.get("en"):
+            summary["en"] = fg["en"][:280]
+    mg = ROOT / "_data" / "morphology_genera" / f"{genus_id}.json"
+    if mg.exists():
+        d = load_json(mg)
+        for sec in d.get("sections", []):
+            if sec.get("label") == "鉴别要点" and "zh-CN" not in summary:
+                summary["zh-CN"] = sec.get("text", "")[:280]
+        if "zh-CN" not in summary and d.get("sections"):
+            summary["zh-CN"] = d["sections"][0].get("text", "")[:240]
+    return summary
+
+
+def build_all() -> dict[Path, str]:
+    taxonomy = load_json(ROOT / "_data" / "taxonomy.json")
+    fauna_keys = load_json(ROOT / "_data" / "fauna_keys.json")
+    fauna_genera = load_json(ROOT / "_data" / "fauna_genera.json")
+    measure_terms = load_json(ROOT / "_data" / "fauna_measure_terms.json")
+    geo_adj = load_json(ID_KEY_DIR / "geo_adjacency.json")
+    species_by_genus = load_json(ROOT / "_data" / "species_by_genus.json")
+
+    genera_by_id = {g["id"]: g for g in taxonomy.get("genera", [])}
+    tramp_set = set(geo_adj.get("tramp_genera", []))
+
+    # Load all character modules
+    char_dir = ID_KEY_DIR / "characters"
+    modules_meta = []
+    outputs: dict[Path, str] = {}
+
+    for mod_path in sorted(char_dir.glob("*.json")):
+        mod_doc = load_json(mod_path)
+        mod_id = mod_doc["module_id"]
+        family_id = mod_doc.get("family_id")
+        subfamily_id = mod_doc.get("subfamily_id")
+
+        # Select genera belonging to this module
+        target_genera = [
+            g for g in taxonomy.get("genera", [])
+            if (family_id and g.get("family") == family_id)
+            or (subfamily_id and g.get("subfamily") == subfamily_id)
+        ]
+        target_genera.sort(key=lambda x: x["latin"])
+
+        genera_rows = []
+        encoded_count = 0
+        species_total = 0
+
+        for g in target_genera:
+            gid = g["id"]
+            g_file = ID_KEY_DIR / "genera" / f"{gid}.json"
+            if g_file.exists():
+                g_doc = load_json(g_file)
+            else:
+                g_doc = {
+                    "genus_id": gid,
+                    "family_id": g.get("family"),
+                    "status": "unencoded",
+                    "sources": [],
+                    "notes": {},
+                    "traits": {},
+                }
+            if g_doc.get("status") != "unencoded" and g_doc.get("traits"):
+                encoded_count += 1
+
+            # Build species bundle for this genus and aggregate genus geo
+            sp_list = species_by_genus.get(gid, [])
+            species_total += len(sp_list)
+            photos_map = load_genus_photos(gid)
+
+            g_realms: set[str] = set()
+            g_provinces: set[str] = set()
+            sp_rows = []
+
+            for sp in sp_list:
+                slug = sp["slug"] if isinstance(sp, dict) else str(sp)
+                sp_md = ROOT / "_species" / f"{slug}.md"
+                if not sp_md.exists():
+                    continue
+                fm = parse_front_matter(sp_md)
+                latin = fm.get("latin", slug)
+                zh = fm.get("zh", "")
+                dist_zh = fm.get("distribution_zh", "")
+                dist_en = fm.get("distribution_en", "")
+                type_loc = fm.get("type_locality", "")
+                geo_text = " ".join([dist_en, dist_zh, type_loc])
+                realms, provinces = extract_geo(geo_text)
+                g_realms.update(realms)
+                g_provinces.update(provinces)
+
+                meas = load_species_measurements(gid, slug)
+                snippets = load_species_snippets(gid, slug)
+                photo = photos_map.get(latin)
+
+                sp_entry = {
+                    "slug": slug,
+                    "latin": latin,
+                    "zh": zh,
+                    "author_year": fm.get("author_year", ""),
+                    "type_locality": type_loc,
+                    "dist_zh": dist_zh,
+                    "dist_en": dist_en,
+                    "realms": realms,
+                    "provinces": provinces,
+                    "measurements": meas,
+                    "snippets": snippets,
+                }
+                if photo:
+                    sp_entry["photo"] = photo
+                sp_rows.append(sp_entry)
+
+            sp_rows.sort(key=lambda x: x["latin"])
+            sp_bundle = {
+                "genus_id": gid,
+                "latin": g["latin"],
+                "zh": g["zh"],
+                "species_count": len(sp_rows),
+                "species": sp_rows,
+            }
+            outputs[OUT_SPECIES_DIR / f"{gid}.json"] = (
+                json.dumps(sp_bundle, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
+            )
+
+            # Pick first available photo for genus card
+            genus_photo = next((r["photo"] for r in sp_rows if r.get("photo")), None)
+            summary = load_genus_summary(gid, fauna_genera)
+
+            g_entry = {
+                "id": gid,
+                "latin": g["latin"],
+                "zh": g["zh"],
+                "family_id": g.get("family"),
+                "subfamily_id": g.get("subfamily"),
+                "species_count": len(sp_rows),
+                "status": g_doc.get("status", "unencoded"),
+                "sources": g_doc.get("sources", []),
+                "tramp": gid in tramp_set,
+                "realms": sorted(g_realms),
+                "provinces": sorted(g_provinces),
+                "notes": g_doc.get("notes", {}),
+                "summary": summary,
+                "traits": g_doc.get("traits", {}),
+            }
+            if genus_photo:
+                g_entry["photo"] = genus_photo
+            genera_rows.append(g_entry)
+
+        mod_bundle = {
+            "module_id": mod_id,
+            "family_id": family_id,
+            "subfamily_id": subfamily_id,
+            "version": mod_doc.get("version", "1.0"),
+            "title": mod_doc.get("title", {}),
+            "characters": mod_doc.get("characters", []),
+            "genera_count": len(genera_rows),
+            "encoded_count": encoded_count,
+            "species_count": species_total,
+            "genera": genera_rows,
+        }
+        outputs[OUT_MODULES_DIR / f"{mod_id}.json"] = (
+            json.dumps(mod_bundle, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
+        )
+        modules_meta.append({
+            "id": mod_id,
+            "family_id": family_id,
+            "subfamily_id": subfamily_id,
+            "title": mod_doc.get("title", {}),
+            "genera_count": len(genera_rows),
+            "encoded_count": encoded_count,
+            "species_count": species_total,
+            "file": f"data/id-modules/{mod_id}.json",
+        })
+
+    # Flatten dichotomous keys from fauna_keys.json with scope metadata
+    dichotomous_keys = []
+    for path_key, block in sorted(fauna_keys.items()):
+        scope = "isoptera"
+        if path_key.startswith("/family/"):
+            scope = path_key.strip("/").split("/")[-1]
+        for idx, k in enumerate(block.get("keys", [])):
+            dichotomous_keys.append({
+                "id": f"{scope}-{idx}",
+                "scope": scope,
+                "source_page": path_key,
+                "title": k.get("title", ""),
+                "caste": k.get("caste", ""),
+                "couplets": k.get("couplets", []),
+            })
+
+    families_meta = [
+        {
+            "id": f["id"],
+            "latin": f["latin"],
+            "zh": f["zh"],
+            "genera_count": sum(1 for g in genera_by_id.values() if g.get("family") == f["id"]),
+            "has_module": any(m["family_id"] == f["id"] for m in modules_meta),
+        }
+        for f in taxonomy.get("families", [])
+    ]
+
+    core_bundle = {
+        "version": "1.0",
+        "modules": modules_meta,
+        "families": families_meta,
+        "geo": geo_adj,
+        "dichotomous_keys": dichotomous_keys,
+        "measure_terms": measure_terms,
+    }
+    outputs[OUT_CORE] = (
+        json.dumps(core_bundle, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
+    )
+    return outputs
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Build interactive identification key static JSON bundles.")
+    ap.add_argument("--write", action="store_true", help="Write generated JSON files.")
+    ap.add_argument("--check", action="store_true", help="Check generated JSON files are up to date.")
+    args = ap.parse_args()
+    if not args.write and not args.check:
+        ap.error("Specify --write or --check")
+
+    outputs = build_all()
+
+    if args.check:
+        stale = []
+        for path, content in sorted(outputs.items()):
+            if not path.exists() or path.read_text(encoding="utf-8") != content:
+                stale.append(str(path.relative_to(ROOT)))
+        if stale:
+            print("Stale identification index files:", ", ".join(stale), file=sys.stderr)
+            return 1
+        print(f"OK: {len(outputs)} identification index files up to date.")
+        return 0
+
+    for path, content in sorted(outputs.items()):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding="utf-8")
+    total_kb = sum(len(c.encode("utf-8")) for c in outputs.values()) / 1024
+    print(f"Wrote {len(outputs)} files ({total_kb:.1f} KB total).")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -138,8 +138,8 @@
 | 物种页 `_species/*.md` | 3089 |
 | 科页 / 亚科页 / 属页（中文） | 13 / 18 / 326 |
 | `_data/` 顶层文件 | 30 |
-| `_data/` 分片目录（数据集 / 分片文件） | 15 / 12756 |
-| `build_*.py` 脚本（`_tools/` + `.github/workflows/`） | 25 |
+| `_data/` 分片目录（数据集 / 分片文件） | 16 / 12781 |
+| `build_*.py` 脚本（`_tools/` + `.github/workflows/`） | 26 |
 | 说明文档（`_tools/*.md` / `_reports/**/*.md`） | 15 / 19 |
 
 > 数字由 `_tools/build_ai_index.py --write` 从 `_data/taxonomy.json`、`_species/`、各页面目录与文件系统直接统计，改完数据请重跑 `_tools/regen_all.sh`。

@@ -36,6 +36,7 @@
 | `place_names_es.yml` | 分布文本的英文地名 → 西班牙语对照（手工维护，逐段精确匹配） | `build_distribution_es.py`；es 物种页与 API `distribution.es` |
 | `occurrence_exclusions.json` | 经核验不成立的 GBIF 出现记录（occ key + 证据 + 剔除理由，手工维护；含种级 `slug` 与属级 `genus_id` 两类） | `build_occurrence_geojson.py` 聚合时跳过；`_tools/apply_geo_exclusions.py` 用同一张表对已提交的四层地图做减法 |
 | `analytics.yml` | GoatCounter 统计配置（`count_url` 置空即停用） | 全站页脚 |
+| `id_key/` | 标本鉴定检索器源数据（`characters/` 性状词表、`geo_adjacency.json` 地理邻接图、`genera/` 一属一档性状编码） | `build_id_index.py` → `data/id-*.json`、三语 `/identify/` |
 
 ## 2. 派生文件：脚本生成，改源文件后重跑
 

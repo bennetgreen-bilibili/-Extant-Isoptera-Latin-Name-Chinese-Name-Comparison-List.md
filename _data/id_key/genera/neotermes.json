@@ -1,0 +1,95 @@
+{
+  "genus_id": "neotermes",
+  "family_id": "kalotermitidae",
+  "status": "verified",
+  "sources": [
+    "S0003",
+    "S0021"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长方形较平坦、触角第 3 节不特别膨大、腿节不膨大、上颚较长粗壮；有翅成虫前翅 M 脉强骨化紧靠 Rs、Rs 分枝、前翅鳞前缘明显突出、复眼大（0.46–0.78 mm）。",
+    "en": "Soldier head rectangular, 3rd antennal article not enlarged, femora not swollen; alate M strongly sclerotized parallel to branched Rs, forewing scale convex, eye 0.46–0.78 mm.",
+    "es": "Soldado con cabeza rectangular, 3.er artejo no agrandado, fémures no engrosados; alado con M fuertemente esclerotizada paralela a Rs ramificado."
+  },
+  "traits": {
+    "s_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "s_fore_tibia_outer_spur": [
+      "normal"
+    ],
+    "s_head_phragmotic": [
+      "non_phragmotic"
+    ],
+    "s_pronotum_ant_margin": [
+      "shallow_or_smooth"
+    ],
+    "s_mandible_type": [
+      "biting_normal"
+    ],
+    "s_head_profile": [
+      "dorsoventrally_flat"
+    ],
+    "s_head_sides": [
+      "parallel_straight"
+    ],
+    "s_frontal_ridge": [
+      "absent"
+    ],
+    "s_frons_profile": [
+      "sloping_flat"
+    ],
+    "s_anterolateral_prominence": [
+      "absent_weak"
+    ],
+    "s_antennal_seg3": [
+      "unspecialized"
+    ],
+    "s_antennal_count": [
+      12,
+      16
+    ],
+    "s_mandible_relative_len": [
+      "long"
+    ],
+    "s_femora_swollen": [
+      "slender_normal"
+    ],
+    "s_eyes_pigment": [
+      "unpigmented"
+    ],
+    "a_m_cu_origin": [
+      "within_scale"
+    ],
+    "a_mid_tibia_outer_spine": [
+      "absent"
+    ],
+    "a_forewing_m_sclerotization": [
+      "strong_parallel_rs"
+    ],
+    "a_arolium": [
+      "present"
+    ],
+    "a_rs_branched": [
+      "branched"
+    ],
+    "a_lm_m3_vs_m12": [
+      "equal",
+      "m12_longer_angled"
+    ],
+    "a_ocelli": [
+      "touching_eye"
+    ],
+    "a_forewing_scale_margin": [
+      "strongly_convex"
+    ],
+    "a_eye_diameter_mm": [
+      0.46,
+      0.78
+    ],
+    "a_antennal_count": [
+      16,
+      19
+    ]
+  }
+}

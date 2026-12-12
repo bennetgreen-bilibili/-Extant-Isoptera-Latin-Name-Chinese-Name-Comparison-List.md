@@ -1,0 +1,88 @@
+{
+  "realms": [
+    {
+      "id": "oriental",
+      "zh-CN": "东洋界（热带亚洲及中国南方）",
+      "en": "Oriental",
+      "es": "Oriental",
+      "adjacent": ["palearctic", "australian", "oceanian", "afrotropical"]
+    },
+    {
+      "id": "palearctic",
+      "zh-CN": "古北界（欧亚温带、地中海、中国北方）",
+      "en": "Palearctic",
+      "es": "Paleártica",
+      "adjacent": ["oriental", "afrotropical", "nearctic"]
+    },
+    {
+      "id": "afrotropical",
+      "zh-CN": "非洲热带界（撒哈拉以南非洲）",
+      "en": "Afrotropical",
+      "es": "Afrotropical",
+      "adjacent": ["malagasy", "palearctic", "oriental"]
+    },
+    {
+      "id": "malagasy",
+      "zh-CN": "马达加斯加界（马达加斯加及周边岛屿）",
+      "en": "Malagasy",
+      "es": "Malgache",
+      "adjacent": ["afrotropical", "oriental"]
+    },
+    {
+      "id": "australian",
+      "zh-CN": "澳洲界（澳大利亚、新几内亚、新西兰）",
+      "en": "Australian",
+      "es": "Australiana",
+      "adjacent": ["oriental", "oceanian"]
+    },
+    {
+      "id": "oceanian",
+      "zh-CN": "大洋洲界（太平洋诸岛、夏威夷等）",
+      "en": "Oceanian",
+      "es": "Oceánica",
+      "adjacent": ["australian", "oriental", "neotropical", "nearctic"]
+    },
+    {
+      "id": "nearctic",
+      "zh-CN": "新北界（北美温带及墨西哥北部）",
+      "en": "Nearctic",
+      "es": "Neártica",
+      "adjacent": ["neotropical", "palearctic", "oceanian"]
+    },
+    {
+      "id": "neotropical",
+      "zh-CN": "新热带界（中南美洲及加勒比海）",
+      "en": "Neotropical",
+      "es": "Neotropical",
+      "adjacent": ["nearctic", "oceanian"]
+    }
+  ],
+  "china_provinces": [
+    {"id": "cn-yunnan", "zh-CN": "中国·云南", "en": "China: Yunnan", "es": "China: Yunnan", "realm": "oriental", "adjacent": ["cn-guangxi", "cn-guizhou", "cn-sichuan", "cn-tibet"]},
+    {"id": "cn-hainan", "zh-CN": "中国·海南", "en": "China: Hainan", "es": "China: Hainan", "realm": "oriental", "adjacent": ["cn-guangdong", "cn-guangxi", "cn-taiwan"]},
+    {"id": "cn-guangdong", "zh-CN": "中国·广东（含港澳）", "en": "China: Guangdong (incl. HK/Macau)", "es": "China: Cantón", "realm": "oriental", "adjacent": ["cn-guangxi", "cn-hainan", "cn-fujian", "cn-hunan", "cn-jiangxi", "cn-taiwan"]},
+    {"id": "cn-guangxi", "zh-CN": "中国·广西", "en": "China: Guangxi", "es": "China: Guangxi", "realm": "oriental", "adjacent": ["cn-yunnan", "cn-guangdong", "cn-guizhou", "cn-hunan", "cn-hainan"]},
+    {"id": "cn-fujian", "zh-CN": "中国·福建", "en": "China: Fujian", "es": "China: Fujian", "realm": "oriental", "adjacent": ["cn-guangdong", "cn-jiangxi", "cn-zhejiang", "cn-taiwan"]},
+    {"id": "cn-taiwan", "zh-CN": "中国·台湾", "en": "China: Taiwan", "es": "China: Taiwán", "realm": "oriental", "adjacent": ["cn-fujian", "cn-guangdong", "cn-hainan", "cn-zhejiang"]},
+    {"id": "cn-zhejiang", "zh-CN": "中国·浙江", "en": "China: Zhejiang", "es": "China: Zhejiang", "realm": "oriental", "adjacent": ["cn-fujian", "cn-jiangxi", "cn-anhui", "cn-jiangsu"]},
+    {"id": "cn-jiangxi", "zh-CN": "中国·江西", "en": "China: Jiangxi", "es": "China: Jiangxi", "realm": "oriental", "adjacent": ["cn-guangdong", "cn-fujian", "cn-zhejiang", "cn-hunan", "cn-hubei", "cn-anhui"]},
+    {"id": "cn-hunan", "zh-CN": "中国·湖南", "en": "China: Hunan", "es": "China: Hunan", "realm": "oriental", "adjacent": ["cn-guangdong", "cn-guangxi", "cn-guizhou", "cn-chongqing", "cn-hubei", "cn-jiangxi"]},
+    {"id": "cn-guizhou", "zh-CN": "中国·贵州", "en": "China: Guizhou", "es": "China: Guizhou", "realm": "oriental", "adjacent": ["cn-yunnan", "cn-guangxi", "cn-hunan", "cn-chongqing", "cn-sichuan"]},
+    {"id": "cn-sichuan", "zh-CN": "中国·四川", "en": "China: Sichuan", "es": "China: Sichuan", "realm": "oriental", "adjacent": ["cn-yunnan", "cn-guizhou", "cn-chongqing", "cn-tibet", "cn-shaanxi"]},
+    {"id": "cn-chongqing", "zh-CN": "中国·重庆", "en": "China: Chongqing", "es": "China: Chongqing", "realm": "oriental", "adjacent": ["cn-sichuan", "cn-guizhou", "cn-hunan", "cn-hubei", "cn-shaanxi"]},
+    {"id": "cn-hubei", "zh-CN": "中国·湖北", "en": "China: Hubei", "es": "China: Hubei", "realm": "oriental", "adjacent": ["cn-hunan", "cn-jiangxi", "cn-anhui", "cn-chongqing", "cn-shaanxi"]},
+    {"id": "cn-anhui", "zh-CN": "中国·安徽", "en": "China: Anhui", "es": "China: Anhui", "realm": "oriental", "adjacent": ["cn-zhejiang", "cn-jiangxi", "cn-hubei", "cn-jiangsu"]},
+    {"id": "cn-jiangsu", "zh-CN": "中国·江苏（含上海）", "en": "China: Jiangsu (incl. Shanghai)", "es": "China: Jiangsu", "realm": "oriental", "adjacent": ["cn-zhejiang", "cn-anhui"]},
+    {"id": "cn-tibet", "zh-CN": "中国·西藏", "en": "China: Xizang (Tibet)", "es": "China: Tíbet", "realm": "oriental", "adjacent": ["cn-yunnan", "cn-sichuan"]},
+    {"id": "cn-shaanxi", "zh-CN": "中国·陕西", "en": "China: Shaanxi", "es": "China: Shaanxi", "realm": "palearctic", "adjacent": ["cn-sichuan", "cn-chongqing", "cn-hubei"]}
+  ],
+  "tramp_genera": [
+    "cryptotermes",
+    "incisitermes",
+    "kalotermes",
+    "neotermes",
+    "glyptotermes",
+    "procryptotermes",
+    "bifiditermes"
+  ]
+}
