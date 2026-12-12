@@ -21,6 +21,10 @@
     ],
     "s_head_shape": [
       "rectangular_elongate"
+    ],
+    "s_antennal_count": [
+      14,
+      14
     ]
   }
 }

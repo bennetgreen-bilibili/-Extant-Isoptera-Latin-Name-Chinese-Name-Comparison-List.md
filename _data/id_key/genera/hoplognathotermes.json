@@ -16,15 +16,18 @@
     "s_presence": [
       "present"
     ],
-    "w_tibial_spurs": [
-      "3_2_2"
-    ],
     "w_mandible_apical": [
       "long"
     ],
     "s_antennal_count": [
       15,
       15
+    ],
+    "s_mandible_teeth": [
+      "single_tooth"
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
     ]
   }
 }

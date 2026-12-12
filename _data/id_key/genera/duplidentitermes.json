@@ -17,11 +17,14 @@
       "present"
     ],
     "s_head_shape": [
-      "ovoid_rounded"
+      "rectangular_elongate"
     ],
     "s_antennal_count": [
       13,
       14
+    ],
+    "s_mandible_teeth": [
+      "single_tooth"
     ]
   }
 }

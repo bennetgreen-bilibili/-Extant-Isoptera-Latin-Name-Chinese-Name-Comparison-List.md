@@ -16,8 +16,8 @@
     "s_presence": [
       "present"
     ],
-    "w_tibial_spurs": [
-      "2_2_2"
+    "s_mandible_teeth": [
+      "multi_or_serrate"
     ]
   }
 }

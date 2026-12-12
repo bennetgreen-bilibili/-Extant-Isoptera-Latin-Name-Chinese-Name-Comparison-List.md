@@ -2,7 +2,7 @@
   "genus_id": "firmitermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "partial",
+  "status": "verified",
   "sources": [
     "S0034"
   ],
@@ -15,6 +15,10 @@
     ],
     "s_presence": [
       "present"
+    ],
+    "s_antennal_count": [
+      14,
+      14
     ]
   }
 }

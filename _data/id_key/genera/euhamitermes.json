@@ -2,7 +2,7 @@
   "genus_id": "euhamitermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "partial",
+  "status": "verified",
   "sources": [
     "S0001"
   ],
@@ -11,10 +11,19 @@
   },
   "traits": {
     "w_soldier_caste": [
-      "soldierless"
+      "soldiered"
     ],
     "s_presence": [
-      "absent"
+      "present"
+    ],
+    "s_mandible_teeth": [
+      "single_tooth"
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
     ]
   }
 }

@@ -16,12 +16,15 @@
     "s_presence": [
       "present"
     ],
-    "w_mixed_segment": [
-      "mixed_or_overlapping"
-    ],
     "s_antennal_count": [
       15,
       15
+    ],
+    "s_mandible_teeth": [
+      "single_tooth"
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
     ]
   }
 }

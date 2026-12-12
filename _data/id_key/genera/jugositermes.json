@@ -22,6 +22,9 @@
     "s_antennal_count": [
       15,
       15
+    ],
+    "s_mandible_teeth": [
+      "smooth_weak"
     ]
   }
 }

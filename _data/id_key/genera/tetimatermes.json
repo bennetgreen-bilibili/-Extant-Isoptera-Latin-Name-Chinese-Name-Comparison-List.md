@@ -2,7 +2,7 @@
   "genus_id": "tetimatermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "verified",
+  "status": "partial",
   "sources": [
     "S0027"
   ],
@@ -15,9 +15,6 @@
     ],
     "s_presence": [
       "absent"
-    ],
-    "w_mixed_segment": [
-      "mixed_or_overlapping"
     ]
   }
 }
