@@ -137,13 +137,13 @@ ANTENNA_RE = re.compile(r"触角\s*(\d{1,2})(?:\s*(?:[—–\-~～至到或、/]
 ZH_NUM_PAT = r"[一二三四五六七八九十]{1,3}"
 ANTENNA_ZH_RE = re.compile(r"触角(?:一般|大多|多为|为)?\s*(" + ZH_NUM_PAT + r")(?:\s*(?:[—–\-~～至到或、/])\s*(" + ZH_NUM_PAT + r"))?\s*节")
 
-# Sands (1972) worker diagnostic ratios (e.g. "Pcl/W 0.27", "La/Li 0.51–0.65", "Ti/Ty 4.02")
-RATIO_VAL_PAT = r"\s*[:：=]?\s*(\d+\.\d+)(?:\s*(?:[—–\-~～至到])\s*(\d+\.\d+))?"
+# Sands (1972) worker/alate diagnostic ratios (e.g. "Pcl/W 0.27", "Pcl/W 指数 0.25–0.30", "La/Li 0.51–0.65", "Ti/Ty 4.02")
+RATIO_VAL_PAT = r"(?:\s*(?:指数|比值|为))?\s*[:：=]?\s*(\d+\.\d+)(?:\s*(?:[—–\-~～至到])\s*(\d+\.\d+))?"
 SANDS_RATIO_RULES: list[tuple[str, re.Pattern[str]]] = [
     ("pcl_w_ratio", re.compile(r"\bPcl/W" + RATIO_VAL_PAT)),
     ("la_li_ratio", re.compile(r"\bLa/Li" + RATIO_VAL_PAT)),
     ("ra_ri_ratio", re.compile(r"\bRa/Ri" + RATIO_VAL_PAT)),
-    ("ti_tw_ratio", re.compile(r"\bTi/T[wy]" + RATIO_VAL_PAT)),
+    ("ti_tw_ratio", re.compile(r"\bT[i1l]/T[wy]" + RATIO_VAL_PAT)),
 ]
 
 ZH_DIGITS = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}

@@ -28,6 +28,8 @@ MULTI_ALLOWED_TRAITS = {
     "sp_a_wing_surface",
     "sp_s_head_sides",
     "sp_s_nasus_tube",
+    # 肠瓣内垫常分两段（近端鳞状、远端网纹），同一标本可同时命中两态。
+    "sp_w_ev_cushions",
 }
 
 

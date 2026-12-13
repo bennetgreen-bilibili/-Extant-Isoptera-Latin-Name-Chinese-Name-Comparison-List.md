@@ -17,6 +17,9 @@
       casteSoldier: "兵蚁",
       casteAlate: "有翅成虫",
       casteWorker: "工蚁/拟工蚁",
+      casteNoData: "本属暂无该品级形态或量度记录",
+      diagTitle: "鉴别要点",
+      speciesNoTraits: "本属该品级暂无可区分的结构化性状，可用上方搜索框或切换品级核验。",
       morphLabel: "兵蚁子型",
       morphAll: "全部子型（任一匹配）",
       morphMajor: "大兵蚁",
@@ -92,6 +95,9 @@
       casteSoldier: "Soldier",
       casteAlate: "Alate",
       casteWorker: "Worker / Pseudergate",
+      casteNoData: "No morphology or morphometric records for this caste in this genus",
+      diagTitle: "Diagnosis",
+      speciesNoTraits: "No discriminating structured traits for this caste; use the search box above or switch caste.",
       morphLabel: "Soldier subcaste",
       morphAll: "All morphs (any match)",
       morphMajor: "Major",
@@ -167,6 +173,9 @@
       casteSoldier: "Soldado",
       casteAlate: "Alado",
       casteWorker: "Obrera / Pseudergado",
+      casteNoData: "Sin registros morfológicos ni morfométricos para esta casta en este género",
+      diagTitle: "Diagnóstico",
+      speciesNoTraits: "Sin caracteres estructurados discriminantes para esta casta; use la búsqueda o cambie de casta.",
       morphLabel: "Subcasta de soldado",
       morphAll: "Todas (cualquier morfo)",
       morphMajor: "Mayor",
@@ -250,6 +259,22 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  function truncateClean(text, limit) {
+    const s = String(text || "").trim();
+    if (s.length <= limit) return s;
+    const head = s.slice(0, limit);
+    const minCut = Math.floor(limit * 0.55);
+    for (const sep of ["。", "；", ". ", "; "]) {
+      const pos = head.lastIndexOf(sep);
+      if (pos >= minCut) return head.slice(0, pos + sep.length).trim() + "…";
+    }
+    for (const sep of ["，", "、", ", "]) {
+      const pos = head.lastIndexOf(sep);
+      if (pos >= minCut) return head.slice(0, pos).trim() + "…";
+    }
+    return head.trim() + "…";
   }
 
   const state = {
@@ -547,7 +572,7 @@
       </div>`;
   }
 
-  function renderTopBar(mod) {
+  function renderTopBar(mod, sv) {
     const tolText = state.tolerance === 0 ? T.tol0 : state.tolerance === 1 ? T.tol1 : T.tol2;
     const modShort = tr(mod.title).split("—")[0].split("分属")[0].trim();
     // Count active selections per caste so switching tabs shows remembered counts
@@ -597,9 +622,14 @@
           ${modPageUrl ? `<a class="id-ghost-btn id-taxon-ext" href="${esc(modPageUrl)}">${esc(modPageLabel)} ↗</a>` : ""}
 
           <div class="id-seg" role="group" aria-label="Caste">
-            <button type="button" class="id-seg-btn${state.caste === "soldier" ? " is-active" : ""}" data-caste="soldier">${esc(T.casteSoldier)}${soldierSelCnt ? ` (${soldierSelCnt})` : ""}</button>
-            <button type="button" class="id-seg-btn${state.caste === "alate" ? " is-active" : ""}" data-caste="alate">${esc(T.casteAlate)}${alateSelCnt ? ` (${alateSelCnt})` : ""}</button>
-            <button type="button" class="id-seg-btn${state.caste === "worker" ? " is-active" : ""}" data-caste="worker">${esc(T.casteWorker)}${workerSelCnt ? ` (${workerSelCnt})` : ""}</button>
+            ${[
+              { id: "soldier", label: T.casteSoldier, cnt: soldierSelCnt },
+              { id: "alate", label: T.casteAlate, cnt: alateSelCnt },
+              { id: "worker", label: T.casteWorker, cnt: workerSelCnt }
+            ].map(c => {
+              const noData = sv && sv.casteAvail && !sv.casteAvail[c.id] && !c.cnt;
+              return `<button type="button" class="id-seg-btn${state.caste === c.id ? " is-active" : ""}${noData ? " is-disabled" : ""}" data-caste="${c.id}"${noData ? ` disabled title="${esc(T.casteNoData)}"` : ""}>${esc(c.label)}${c.cnt ? ` (${c.cnt})` : ""}</button>`;
+            }).join("")}
           </div>
 
           <div class="id-pop-wrap">
@@ -719,10 +749,11 @@
       }
     }
 
-    // 按解剖部位分组
+    // 按解剖部位分组（排除已在「推荐下一步」中展示的性状，避免重复）
     const groups = (mod.groups || []).filter(g => state.caste === "both" || g.caste === state.caste);
     const byGroup = {};
     for (const c of activeChars) {
+      if (recIds.has(c.id)) continue;
       const gid = c.group || "_other";
       (byGroup[gid] = byGroup[gid] || []).push(c);
     }
@@ -756,12 +787,13 @@
             : `<p class="id-trait-help">${esc(T.recDone)}</p>`}
         </div>
 
+        ${accordionHtml ? `
         <div>
           <div class="id-section-kicker" style="margin-bottom:0.45rem;color:var(--muted);">
             <span>${esc(T.groupsTitle)}</span>
           </div>
           <div class="id-accordion">${accordionHtml}</div>
-        </div>
+        </div>` : ""}
 
         ${mutedChars.length ? `
           <div class="id-muted-drawer">
@@ -846,13 +878,35 @@
     return entropy * (known / speciesList.length);
   }
 
+  function computeSpeciesCasteAvail(bundle) {
+    const avail = { soldier: false, alate: false, worker: false };
+    if (!bundle || !bundle.species) return avail;
+    for (const sp of bundle.species) {
+      const m = sp.measurements || {};
+      const sn = sp.snippets || {};
+      const trs = sp.traits || {};
+      if (m.soldier || m.soldier_major || m.soldier_minor || m.soldier_medium || sn.soldier || sn.soldier_major || sn.soldier_minor || trs.soldier || trs.soldier_major || trs.soldier_minor) avail.soldier = true;
+      if (m.alate || sn.alate || trs.alate) avail.alate = true;
+      if (m.worker || m.worker_major || m.worker_minor || sn.worker || trs.worker || trs.worker_major || trs.worker_minor) avail.worker = true;
+    }
+    return avail;
+  }
+
   function computeSpeciesView(mod) {
     const gid = state.speciesGenusId;
     const bundle = SPECIES_CACHE[gid];
     const modShort = tr(mod.title).split("—")[0].split("分属")[0].trim();
     if (!bundle) return { gid, bundle: null, modShort };
 
-    const activeCaste = state.caste === "alate" ? "alate" : (state.caste === "worker" ? "worker" : "soldier");
+    const casteAvail = computeSpeciesCasteAvail(bundle);
+    let activeCaste = state.caste === "alate" ? "alate" : (state.caste === "worker" ? "worker" : "soldier");
+    if (!casteAvail[activeCaste]) {
+      const fallback = ["worker", "alate", "soldier"].find(c => casteAvail[c]);
+      if (fallback) {
+        activeCaste = fallback;
+        state.caste = fallback;
+      }
+    }
     const genusMorphsSet = new Set();
     for (const sp of bundle.species) {
       for (const m of (sp.soldier_morphs || [])) genusMorphsSet.add(m);
@@ -972,7 +1026,7 @@
     });
 
     return {
-      gid, bundle, modShort, activeCaste, genusMorphsSet, hasSoldierMorphs,
+      gid, bundle, modShort, activeCaste, casteAvail, genusMorphsSet, hasSoldierMorphs,
       measBucketKey, allMeasKeys, shownMeasKeys, activeSpChars,
       hasGeoSel, selectedSpTraitEntries, scored
     };
@@ -1046,10 +1100,12 @@
     const recSpChars = activeSpChars
       .filter(x => state.speciesTraits[x.charDef.id] === undefined && x.gain >= 0.15)
       .slice(0, 2);
+    const recSpIds = new Set(recSpChars.map(x => x.charDef.id));
 
-    // Group species traits by anatomical region
+    // Group remaining species traits by anatomical region (excluding those already in recSpChars)
     const byGrp = {};
     for (const item of activeSpChars) {
+      if (recSpIds.has(item.charDef.id)) continue;
       const g = item.charDef.group || "head";
       (byGrp[g] = byGrp[g] || []).push(item);
     }
@@ -1077,10 +1133,10 @@
     return `
       <aside class="id-side">
         <div class="id-rec-box">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem;">
-            <button type="button" class="id-ghost-btn" id="id-back-genera-side">← ${esc(sv.modShort)}</button>
-            ${selectedSpTraitEntries.length ? `<button type="button" class="id-ghost-btn" id="id-clear-sp-traits">${esc(T.speciesTraitsClear)} (${selectedSpTraitEntries.length})</button>` : ""}
-          </div>
+          ${selectedSpTraitEntries.length ? `
+          <div style="display:flex;justify-content:flex-end;align-items:center;margin-bottom:0.5rem;">
+            <button type="button" class="id-ghost-btn" id="id-clear-sp-traits">${esc(T.speciesTraitsClear)} (${selectedSpTraitEntries.length})</button>
+          </div>` : ""}
           <input type="search" class="id-sp-search" style="width:100%;" id="id-sp-query" value="${esc(state.speciesQuery)}" placeholder="${esc(T.speciesSearch)}">
           ${hasGeoSel ? `<label class="id-cmp-label" style="margin-top:0.5rem;display:flex;"><input type="checkbox" id="id-sp-geo-only"${state.speciesGeoOnly ? " checked" : ""}> ${esc(T.speciesGeoFilter)}</label>` : ""}
         </div>
@@ -1133,6 +1189,10 @@
               <span>${esc(T.groupsTitle)}</span>
             </div>
             <div class="id-accordion">${spAccordionHtml}</div>
+          </div>` : ""}
+        ${(!recSpChars.length && !shownMeasKeys.length && !spAccordionHtml) ? `
+          <div class="id-rec-box">
+            <p class="id-trait-help">${esc(T.speciesNoTraits)}</p>
           </div>` : ""}
       </aside>`;
   }
@@ -1239,7 +1299,7 @@
             const fmtMeas = (obj) => allMeasKeys.filter(k => obj && obj[k]).slice(0, 5).map(k => {
               const tm = termMap[k] || {};
               const lbl = (LANG === "en" ? tm.en : LANG === "es" ? tm.es : tm.zh) || k;
-              return `${lbl} ${obj[k][0]}–${obj[k][1]}`;
+              return obj[k][0] === obj[k][1] ? `${lbl} ${obj[k][0]}` : `${lbl} ${obj[k][0]}–${obj[k][1]}`;
             }).join(" · ");
 
             let mStr = "";
@@ -1279,9 +1339,10 @@
               if (traitTags.length >= 3) break;
               const vals = getSpeciesTraitVals(sp, activeCaste, item.charDef.id);
               if (!vals || !vals.length) continue;
-              const vStr = formatTraitValue(item.charDef, vals).split(" / ")[0];
+              const vStr = formatTraitValue(item.charDef, vals);
               traitTags.push(`<span class="id-dot">${esc(tr(item.charDef.label))}：${esc(vStr)}</span>`);
             }
+            const diagText = snips.diagnosis && snips.diagnosis !== snip ? truncateClean(snips.diagnosis, 260) : "";
             const conflictHtml = conflicts && conflicts.length ? `
               <ul class="id-conflict-note">
                 ${conflicts.map(cf => `<li>${esc(tr(cf.charDef.label))}：${esc(formatTraitValue(cf.charDef, cf.recorded))}</li>`).join("")}
@@ -1298,9 +1359,10 @@
                   </div>
                 </div>
                 ${(spDots.length || traitTags.length) ? `<div class="id-diag-line">${spDots.join("")}${traitTags.join("")}</div>` : ""}
-                ${dist ? `<div class="id-trait-help">${esc(dist.slice(0, 150))}</div>` : ""}
+                ${dist ? `<div class="id-trait-help">${esc(truncateClean(dist, 150))}</div>` : ""}
                 ${mStr ? `<div class="id-sp-meas-line">${esc(mStr)}</div>` : ""}
-                ${snip ? `<p class="id-entry-note">${esc(snip.slice(0, 200))}</p>` : ""}
+                ${snip ? `<p class="id-entry-note">${esc(truncateClean(snip, 260))}</p>` : ""}
+                ${diagText ? `<div class="id-diag-block"><span class="id-diag-tag">${esc(T.diagTitle)}</span>${esc(diagText)}</div>` : ""}
                 ${conflictHtml}
               </article>`;
           }).join("")}
@@ -1399,7 +1461,7 @@
     if (state.speciesGenusId) {
       const sv = computeSpeciesView(mod);
       root.innerHTML =
-        renderTopBar(mod) +
+        renderTopBar(mod, sv) +
         renderSpeciesActiveChips() +
         `<div class="id-split">${renderSpeciesSidebar(sv)}${renderSpeciesMain(sv)}</div>`;
       bindEvents();

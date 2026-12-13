@@ -201,6 +201,24 @@ def load_species_measurements(
     return out
 
 
+def smart_truncate(text: str, limit: int = 360) -> str:
+    s = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(s) <= limit:
+        return s
+    head = s[:limit]
+    # Prefer cutting at the last complete sentence or semicolon boundary (>= 55% of limit)
+    min_cut = int(limit * 0.55)
+    for sep in ("。", "；", ". ", "; "):
+        pos = head.rfind(sep)
+        if pos >= min_cut:
+            return head[:pos + len(sep)].rstrip() + "…"
+    for sep in ("，", ", "):
+        pos = head.rfind(sep)
+        if pos >= min_cut:
+            return head[:pos].rstrip() + "…"
+    return head.rstrip() + "…"
+
+
 def load_species_snippets(genus_id: str, slug: str) -> dict[str, str]:
     snippets: dict[str, str] = {}
     fs = ROOT / "_data" / "fauna_species" / genus_id / f"{slug}.json"
@@ -208,7 +226,7 @@ def load_species_snippets(genus_id: str, slug: str) -> dict[str, str]:
         d = load_json(fs)
         for k in ("soldier", "alate", "worker"):
             if d.get(k):
-                snippets[k] = str(d[k])[:280]
+                snippets[k] = smart_truncate(d[k], 360)
     ms = ROOT / "_data" / "morphology_species" / genus_id / f"{slug}.json"
     if ms.exists():
         d = load_json(ms)
@@ -232,16 +250,16 @@ def load_species_snippets(genus_id: str, slug: str) -> dict[str, str]:
         for sec in d.get("sections", []):
             ck = label_map.get(sec.get("label", ""))
             if ck and ck not in snippets and sec.get("text"):
-                snippets[ck] = str(sec["text"])[:280]
+                snippets[ck] = smart_truncate(sec["text"], 360)
         # Build combined soldier snippet when only major/minor sections exist
         if "soldier" not in snippets:
             parts = []
             if snippets.get("soldier_major"):
-                parts.append("【大兵】" + snippets["soldier_major"][:130])
+                parts.append("【大兵】" + smart_truncate(snippets["soldier_major"], 140))
             if snippets.get("soldier_medium"):
-                parts.append("【中兵】" + snippets["soldier_medium"][:100])
+                parts.append("【中兵】" + smart_truncate(snippets["soldier_medium"], 110))
             if snippets.get("soldier_minor"):
-                parts.append("【小兵】" + snippets["soldier_minor"][:130])
+                parts.append("【小兵】" + smart_truncate(snippets["soldier_minor"], 140))
             if parts:
                 snippets["soldier"] = " ".join(parts)
     return snippets
@@ -267,19 +285,19 @@ def load_genus_summary(genus_id: str, fauna_genera: dict) -> dict[str, str]:
     fg = fauna_genera.get(f"/genus/{genus_id}/")
     if fg:
         if fg.get("diagnosis"):
-            summary["zh-CN"] = fg["diagnosis"]
+            summary["zh-CN"] = smart_truncate(fg["diagnosis"], 280)
         elif fg.get("soldier"):
-            summary["zh-CN"] = fg["soldier"][:240]
+            summary["zh-CN"] = smart_truncate(fg["soldier"], 240)
         if fg.get("en"):
-            summary["en"] = fg["en"][:280]
+            summary["en"] = smart_truncate(fg["en"], 280)
     mg = ROOT / "_data" / "morphology_genera" / f"{genus_id}.json"
     if mg.exists():
         d = load_json(mg)
         for sec in d.get("sections", []):
             if sec.get("label") == "鉴别要点" and "zh-CN" not in summary:
-                summary["zh-CN"] = sec.get("text", "")[:280]
+                summary["zh-CN"] = smart_truncate(sec.get("text", ""), 280)
         if "zh-CN" not in summary and d.get("sections"):
-            summary["zh-CN"] = d["sections"][0].get("text", "")[:240]
+            summary["zh-CN"] = smart_truncate(d["sections"][0].get("text", ""), 240)
     return summary
 
 

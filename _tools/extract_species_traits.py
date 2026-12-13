@@ -340,8 +340,9 @@ SPECIES_CHARACTERS: list[dict] = [
         st("smooth_concave", "凹陷 / 光滑无脊（食土型）", "Concave / smooth without ridges (soil-feeding)", "Cóncava / lisa sin crestas"),
     ]),
     sp_char("sp_w_left_m3_molar", "worker", "mouthparts", "左颚副缘齿与磨突", "Left subsidiary tooth vs molar", "Diente subsidiario izq. vs molar", [
-        st("separated_notch", "与磨突分离 / 具明显缺刻", "Separated from molar prominence by notch", "Separado de la prominencia molar"),
-        st("touching_hidden", "紧贴或被磨突遮挡", "Touching or obscured by molar prominence", "Tocando u oculto por la prominencia molar"),
+        st("separated_notch", "与磨突分离 / 具明显凹缺", "Separated from molar prominence by notch", "Separado de la prominencia molar"),
+        st("just_clear", "恰好离开磨突 / 与磨突缘平齐", "Just clear of / flush with molar prominence", "Justo libre o al ras de la prominencia molar"),
+        st("touching_hidden", "紧贴或隐于磨突之后", "Touching or obscured by molar prominence", "Tocando u oculto tras la prominencia molar"),
     ]),
     sp_char("sp_w_pronotum_shape", "worker", "thorax", "前胸背板形态", "Pronotum shape", "Forma del pronoto", [
         st("flat", "扁平", "Flat", "Plano"),
@@ -376,7 +377,16 @@ SPECIES_CHARACTERS: list[dict] = [
     ]),
     sp_char("sp_w_ev_seating", "worker", "gut", "肠瓣基座形态", "Enteric valve seating lobes", "Lóbulos de la válvula entérica", [
         st("trilobed", "三叶状（弱或强三叶）", "Trilobed", "Trilobulada"),
-        st("bilobed_simple", "二叶状 / 简单环状", "Bilobed / simple ring", "Bilobulada / simple"),
+        st("bilobed_simple", "二叶状 / 简单环状或唇缘", "Bilobed / simple ring or rim", "Bilobulada / simple"),
+    ]),
+    sp_char("sp_w_ev_neck", "worker", "gut", "肠瓣基座柄/颈", "Enteric valve seating stalk", "Pedúnculo de la válvula entérica", [
+        st("sessile", "无柄 / 直接着生", "Sessile / without neck", "Sésil / sin cuello"),
+        st("necked", "具短颈或长颈", "With short or long neck", "Con cuello corto o largo"),
+    ]),
+    sp_char("sp_w_ev_cushions", "worker", "gut", "肠瓣内垫纹饰", "Enteric valve cushion sculpture", "Escultura de los cojinetes entéricos", [
+        st("smooth", "光滑无纹", "Smooth", "Lisos"),
+        st("scaly", "呈鳞状 / 弱鳞状", "Scaly / weakly scaly", "Escamosos"),
+        st("reticulate", "具网纹", "Reticulate", "Reticulados"),
     ]),
     sp_char("sp_w_midgut_junction", "worker", "gut", "中肠—后肠交界", "Midgut–hindgut junction", "Unión intestino medio–posterior", [
         st("overlapping_mixed", "重叠 / 具混合段", "Overlapping / with mixed segment", "Superpuesta / con segmento mixto"),
@@ -427,7 +437,7 @@ COMPARISON_SENT_RE = re.compile(
 # Earlier rules are more specific; we look for the FIRST subject mentioned near the start
 # or anywhere as an explicit organ cue in the clause.
 SUBJECT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
-    ("enteric_valve", re.compile(r"肠瓣|P2(?:\b|位|具|无|呈)|消化道|中肠|后肠")),
+    ("enteric_valve", re.compile(r"肠瓣|P2(?:\b|位|具|无|呈)|消化道|中肠|后肠|内垫|垫之外|混合(?:肠)?段")),
     ("fore_tibia", re.compile(r"前(?:足)?胫节")),
     ("femur", re.compile(r"(?:后足?|前足?|中足?)?(?:腿节|股节)")),
     ("tibia_spur", re.compile(r"胫节?距式|胫距式|端距式|爪间突|中垫")),
@@ -552,7 +562,7 @@ def match_head_color(cl: str, caste: str) -> str | None:
     seg = re.split(r"上颚|触角|前胸|腹部|足|翅", cl)[0]
     if not re.search(r"色|黄|褐|棕|黑|栗|橙|锈|白", seg):
         return None
-    if re.search(r"深褐|暗褐|栗褐|黑褐|黑色|沥青黑|暗红褐|黑棕|暗栗", seg):
+    if re.search(r"深褐|暗褐|深棕褐|暗棕褐|栗褐|黑褐|黑色|沥青黑|暗红褐|黑棕|暗栗", seg):
         return "dark_black"
     if caste == "worker":
         if re.search(r"红褐|棕褐|橙褐|黄褐|锈褐|褐色", seg):
@@ -1024,9 +1034,11 @@ def extract_worker(text: str, collect_ev: bool = False) -> tuple[dict[str, list[
             elif re.search(r"(?:臼齿板|磨板)[^，；。]{0,8}(?<![无不])(?:具|有)?(?:\d+|[一二三四五六七八九十]+)?(?:条)?(?:横)?脊", cl):
                 record(out, ev, "sp_w_mandible_molar", "ridged", cl, single_valued=True)
 
-            if re.search(r"副缘齿[^，；。]{0,14}(?:分离|明显缺刻|隔开)", cl):
+            if re.search(r"副缘齿[^。；]{0,24}(?:分离|明显缺刻|凹缺隔开|隔开|远离磨)", cl):
                 record(out, ev, "sp_w_left_m3_molar", "separated_notch", cl, single_valued=True)
-            elif re.search(r"副缘齿[^，；。]{0,14}(?:相接|触及|紧贴|遮挡|隐藏|重叠)", cl):
+            elif re.search(r"副缘齿[^。；]{0,24}(?:恰好离开|与[摩磨]突缘平齐)", cl):
+                record(out, ev, "sp_w_left_m3_molar", "just_clear", cl, single_valued=True)
+            elif re.search(r"副缘齿[^。；]{0,24}(?:相接|触及|紧贴|遮挡|隐藏|隐于[摩磨]突|重叠)", cl):
                 record(out, ev, "sp_w_left_m3_molar", "touching_hidden", cl, single_valued=True)
 
         if subj == "pronotum":
@@ -1052,27 +1064,40 @@ def extract_worker(text: str, collect_ev: bool = False) -> tuple[dict[str, list[
                 record(out, ev, "sp_w_fore_tibia_spur3", "distinct", cl, single_valued=True)
 
         if subj == "enteric_valve":
-            if re.search(r"无刺|不具刺|简单膜质|无骨化", cl):
+            if re.search(r"无刺|不具刺|退化刺|简单膜质|无骨化", cl):
                 record(out, ev, "sp_w_enteric_valve", "unarmed_simple", cl, single_valued=True)
-            elif re.search(r"(?<![无不])(?:具刺|有刺|强刺|刺状|骨化鳞|强骨化|棘刺|锥刺)", cl):
+            elif re.search(r"(?<![无不])(?<!退化)(?:具刺|有刺|强刺|刺状|骨化鳞|强骨化|棘刺|锥刺|微小刺|小刺|细小的刺|显著的刺)", cl):
                 record(out, ev, "sp_w_enteric_valve", "spiny_armed", cl, single_valued=True)
 
-            if re.search(r"(?:腹侧位|腹位|近腹位)", cl):
+            if re.search(r"(?:腹侧位|腹位|近腹位|位于腹侧|偏腹侧)", cl):
                 record(out, ev, "sp_w_ev_position", "ventral_ventrolateral", cl, single_valued=True)
-            elif re.search(r"(?:背侧位|背位|近背位)", cl):
+            elif re.search(r"(?:背侧位|背位|近背位|位于背侧|偏背侧)", cl):
                 record(out, ev, "sp_w_ev_position", "dorsal_dorsolateral", cl, single_valued=True)
-            elif re.search(r"(?:左侧位|体左侧|侧位)", cl):
+            elif re.search(r"(?:左侧位|体左侧|侧位|位于侧位)", cl):
                 record(out, ev, "sp_w_ev_position", "lateral_left", cl, single_valued=True)
 
-            if re.search(r"三叶状", cl):
+            if re.search(r"三叶|三个[^，；。]{0,8}叶|第三内[叶瓣]", cl):
                 record(out, ev, "sp_w_ev_seating", "trilobed", cl, single_valued=True)
-            elif re.search(r"二叶状|两叶状|简单环状|无叶", cl):
+            elif re.search(r"二叶|两叶|两个[^，；。]{0,12}(?:叶|瓣)|简单环状|圆形唇缘|无叶", cl):
                 record(out, ev, "sp_w_ev_seating", "bilobed_simple", cl, single_valued=True)
 
-            if re.search(r"中肠.*后肠.*重叠|混合段|具混合段", cl):
-                record(out, ev, "sp_w_midgut_junction", "overlapping_mixed", cl, single_valued=True)
-            elif re.search(r"交界[^，；。]{0,8}(?:斜向|横向|近横向|无重叠)", cl):
+            if re.search(r"无柄", cl):
+                record(out, ev, "sp_w_ev_neck", "sessile", cl, single_valued=True)
+            elif re.search(r"(?:短颈|长颈|明显的颈|适中的颈|一[^，；。]{0,6}颈连)", cl):
+                record(out, ev, "sp_w_ev_neck", "necked", cl, single_valued=True)
+
+            if re.search(r"内垫光滑|光滑，无鳞片", cl):
+                record(out, ev, "sp_w_ev_cushions", "smooth", cl, single_valued=True)
+            else:
+                if re.search(r"(?<![无不])(?:呈鳞状|表面鳞状|弱鳞状|具鳞片|鳞状)", cl) and "无鳞片" not in cl:
+                    record(out, ev, "sp_w_ev_cushions", "scaly", cl)
+                if re.search(r"(?<![无不])(?:具网纹|网纹状|完全具网纹)", cl) and "无鳞片或网纹" not in cl:
+                    record(out, ev, "sp_w_ev_cushions", "reticulate", cl)
+
+            if re.search(r"混合(?:肠)?段缺失|无混合(?:肠)?段|交界[^，；。]{0,8}(?:斜向|横向|近横向|无重叠)", cl):
                 record(out, ev, "sp_w_midgut_junction", "transverse_oblique", cl, single_valued=True)
+            elif re.search(r"中肠.*后肠.*重叠|混合(?:肠)?段|具混合段", cl):
+                record(out, ev, "sp_w_midgut_junction", "overlapping_mixed", cl, single_valued=True)
 
         if re.search(r"腹部.*(?:开裂|自爆)", cl):
             if re.search(r"未见开裂|不开裂|无开裂", cl):

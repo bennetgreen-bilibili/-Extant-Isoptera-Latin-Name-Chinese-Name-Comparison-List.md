@@ -1679,15 +1679,21 @@
       "states": [
         {
           "id": "separated_notch",
-          "zh-CN": "与磨突分离 / 具明显缺刻",
+          "zh-CN": "与磨突分离 / 具明显凹缺",
           "en": "Separated from molar prominence by notch",
           "es": "Separado de la prominencia molar"
         },
         {
+          "id": "just_clear",
+          "zh-CN": "恰好离开磨突 / 与磨突缘平齐",
+          "en": "Just clear of / flush with molar prominence",
+          "es": "Justo libre o al ras de la prominencia molar"
+        },
+        {
           "id": "touching_hidden",
-          "zh-CN": "紧贴或被磨突遮挡",
+          "zh-CN": "紧贴或隐于磨突之后",
           "en": "Touching or obscured by molar prominence",
-          "es": "Tocando u oculto por la prominencia molar"
+          "es": "Tocando u oculto tras la prominencia molar"
         }
       ]
     },
@@ -1903,9 +1909,65 @@
         },
         {
           "id": "bilobed_simple",
-          "zh-CN": "二叶状 / 简单环状",
-          "en": "Bilobed / simple ring",
+          "zh-CN": "二叶状 / 简单环状或唇缘",
+          "en": "Bilobed / simple ring or rim",
           "es": "Bilobulada / simple"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_ev_neck",
+      "caste": "worker",
+      "group": "gut",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "肠瓣基座柄/颈",
+        "en": "Enteric valve seating stalk",
+        "es": "Pedúnculo de la válvula entérica"
+      },
+      "states": [
+        {
+          "id": "sessile",
+          "zh-CN": "无柄 / 直接着生",
+          "en": "Sessile / without neck",
+          "es": "Sésil / sin cuello"
+        },
+        {
+          "id": "necked",
+          "zh-CN": "具短颈或长颈",
+          "en": "With short or long neck",
+          "es": "Con cuello corto o largo"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_ev_cushions",
+      "caste": "worker",
+      "group": "gut",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "肠瓣内垫纹饰",
+        "en": "Enteric valve cushion sculpture",
+        "es": "Escultura de los cojinetes entéricos"
+      },
+      "states": [
+        {
+          "id": "smooth",
+          "zh-CN": "光滑无纹",
+          "en": "Smooth",
+          "es": "Lisos"
+        },
+        {
+          "id": "scaly",
+          "zh-CN": "呈鳞状 / 弱鳞状",
+          "en": "Scaly / weakly scaly",
+          "es": "Escamosos"
+        },
+        {
+          "id": "reticulate",
+          "zh-CN": "具网纹",
+          "en": "Reticulate",
+          "es": "Reticulados"
         }
       ]
     },
