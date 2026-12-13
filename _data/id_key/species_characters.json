@@ -1753,9 +1753,9 @@
       "group": "thorax",
       "type": "categorical",
       "label": {
-        "zh-CN": "前足胫节膨大",
-        "en": "Fore tibia inflation",
-        "es": "Engrosamiento de la tibia anterior"
+        "zh-CN": "前足胫节形态",
+        "en": "Fore tibia shape",
+        "es": "Forma de la tibia anterior"
       },
       "states": [
         {
@@ -1769,6 +1769,12 @@
           "zh-CN": "细长 / 不膨大",
           "en": "Slender / not inflated",
           "es": "Delgada / no engrosada"
+        },
+        {
+          "id": "scooped",
+          "zh-CN": "具勺状凹槽",
+          "en": "With spoon-shaped excavation",
+          "es": "Con excavación en forma de cuchara"
         }
       ]
     },

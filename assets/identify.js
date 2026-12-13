@@ -1335,7 +1335,11 @@
             if (hasGeoSel && inGeo) spDots.push(`<span class="id-dot id-dot-ok">${esc(T.geoIn)}</span>`);
             // Show top 3 discriminating traits recorded on this species for quick visual confirmation
             const traitTags = [];
-            for (const item of sv.activeSpChars) {
+            // 单种属或全属同态时 activeSpChars 为空，仍回退展示该种已记录性状，避免整行无标签
+            const tagSource = sv.activeSpChars.length
+              ? sv.activeSpChars
+              : (CORE.species_characters || []).filter(c => c.caste === activeCaste).map(c => ({ charDef: c }));
+            for (const item of tagSource) {
               if (traitTags.length >= 3) break;
               const vals = getSpeciesTraitVals(sp, activeCaste, item.charDef.id);
               if (!vals || !vals.length) continue;
