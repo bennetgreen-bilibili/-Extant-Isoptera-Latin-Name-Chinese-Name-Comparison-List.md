@@ -161,6 +161,12 @@
   "kind": "mm",
   "zh": "后翅鳞长"
  },
+ "la_li_ratio": {
+  "en": "Left mandible apical index (La/Li)",
+  "es": "Índice apical mandibular izq. (La/Li)",
+  "kind": "ratio",
+  "zh": "左上颚端齿指数 (La/Li)"
+ },
  "labrum_length": {
   "en": "Labrum length",
   "es": "Longitud del labro",
@@ -227,6 +233,12 @@
   "kind": "mm",
   "zh": "单眼宽"
  },
+ "pcl_w_ratio": {
+  "en": "Postclypeus length / head width (Pcl/W)",
+  "es": "Postclípeo / ancho cefálico (Pcl/W)",
+  "kind": "ratio",
+  "zh": "后唇基/头宽比 (Pcl/W)"
+ },
  "postmentum_length": {
   "en": "Postmentum length",
   "es": "Longitud del postmentón",
@@ -275,11 +287,23 @@
   "kind": "mm",
   "zh": "前胸背板宽"
  },
+ "ra_ri_ratio": {
+  "en": "Right mandible apical index (Ra/Ri)",
+  "es": "Índice apical mandibular der. (Ra/Ri)",
+  "kind": "ratio",
+  "zh": "右上颚端齿指数 (Ra/Ri)"
+ },
  "right_mandible_length": {
   "en": "Right mandible length",
   "es": "Longitud de la mandíbula derecha",
   "kind": "mm",
   "zh": "右上颚长"
+ },
+ "ti_tw_ratio": {
+  "en": "Fore tibia length/width ratio (Ti/Tw)",
+  "es": "Proporción tibia anterior (Ti/Tw)",
+  "kind": "ratio",
+  "zh": "前胫节长宽比 (Ti/Tw)"
  },
  "wing_length": {
   "en": "Wing length",

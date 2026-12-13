@@ -1005,6 +1005,30 @@
     return `<div class="id-active-bar">${chips.join("")}</div>`;
   }
 
+  const SP_GROUPS = [
+    { id: "head", "zh-CN": "头部 · 额部 · 眼与触角", en: "Head · frons · eyes & antennae", es: "Cabeza · frente · ojos y antenas" },
+    { id: "mouthparts", "zh-CN": "上颚 · 上唇 · 后颏", en: "Mandibles · labrum · postmentum", es: "Mandíbulas · labro · postmentón" },
+    { id: "thorax", "zh-CN": "前胸背板 · 足与多型性", en: "Pronotum · legs & polymorphism", es: "Pronoto · patas y polimorfismo" },
+    { id: "wings", "zh-CN": "翅膜 · 翅鳞与端距", en: "Wings · scales & spurs", es: "Alas · escamas y espolones" },
+    { id: "gut", "zh-CN": "消化道与肠瓣", en: "Gut & enteric valve", es: "Intestino y válvula entérica" }
+  ];
+
+  function renderSpeciesTraitControl(item) {
+    const { charDef, stCounts } = item;
+    const cur = state.speciesTraits[charDef.id];
+    return `
+      <div class="id-trait">
+        <div class="id-trait-head"><span class="id-trait-name">${esc(tr(charDef.label))}</span></div>
+        <div class="id-opts">
+          ${charDef.states.filter(s => stCounts[s.id] || cur === s.id).map(s => `
+            <button type="button" class="id-opt${cur === s.id ? " is-active" : ""}" data-sp-char="${esc(charDef.id)}" data-sp-state="${esc(s.id)}">
+              <span>${esc(tr(s))}</span>
+              <span class="id-opt-cnt">${stCounts[s.id] || 0}</span>
+            </button>`).join("")}
+        </div>
+      </div>`;
+  }
+
   function renderSpeciesSidebar(sv) {
     if (!sv.bundle) {
       return `
@@ -1018,6 +1042,38 @@
     const { activeCaste, genusMorphsSet, hasSoldierMorphs, allMeasKeys, shownMeasKeys, activeSpChars, hasGeoSel, selectedSpTraitEntries } = sv;
     const termMap = CORE.measure_terms || {};
 
+    // Top-2 recommended discriminating species traits
+    const recSpChars = activeSpChars
+      .filter(x => state.speciesTraits[x.charDef.id] === undefined && x.gain >= 0.15)
+      .slice(0, 2);
+
+    // Group species traits by anatomical region
+    const byGrp = {};
+    for (const item of activeSpChars) {
+      const g = item.charDef.group || "head";
+      (byGrp[g] = byGrp[g] || []).push(item);
+    }
+    const nonEmptyGrps = SP_GROUPS.filter(g => (byGrp[g.id] || []).length > 0);
+    const spAccordionHtml = nonEmptyGrps.map((grp, idx) => {
+      const list = byGrp[grp.id];
+      const gk = "sp_" + grp.id;
+      const selCnt = list.filter(x => state.speciesTraits[x.charDef.id] !== undefined).length;
+      const isOpen = state.openGroups[gk] !== undefined ? !!state.openGroups[gk] : (idx === 0 || selCnt > 0);
+      return `
+        <div class="id-group${isOpen ? " is-open" : ""}">
+          <button type="button" class="id-group-btn" data-toggle-group="${esc(gk)}">
+            <span class="id-group-title">
+              <span class="id-group-arrow">▸</span>
+              <span>${esc(tr(grp))}</span>
+            </span>
+            <span class="id-group-meta">
+              ${selCnt ? `<strong>${esc(T.groupSelected)} ${selCnt}</strong> · ` : ""}${list.length} ${esc(T.groupActive)}
+            </span>
+          </button>
+          ${isOpen ? `<div class="id-group-body">${list.map(renderSpeciesTraitControl).join("")}</div>` : ""}
+        </div>`;
+    }).join("");
+
     return `
       <aside class="id-side">
         <div class="id-rec-box">
@@ -1028,6 +1084,12 @@
           <input type="search" class="id-sp-search" style="width:100%;" id="id-sp-query" value="${esc(state.speciesQuery)}" placeholder="${esc(T.speciesSearch)}">
           ${hasGeoSel ? `<label class="id-cmp-label" style="margin-top:0.5rem;display:flex;"><input type="checkbox" id="id-sp-geo-only"${state.speciesGeoOnly ? " checked" : ""}> ${esc(T.speciesGeoFilter)}</label>` : ""}
         </div>
+
+        ${recSpChars.length ? `
+          <div class="id-recommend">
+            <div class="id-section-kicker"><span>★ ${esc(T.recTitle)}</span></div>
+            ${recSpChars.map(renderSpeciesTraitControl).join("")}
+          </div>` : ""}
 
         ${hasSoldierMorphs ? `
           <div class="id-group is-open">
@@ -1045,7 +1107,7 @@
         ${shownMeasKeys.length ? `
           <div class="id-group is-open">
             <div class="id-group-head" style="cursor:default;">
-              <span class="id-group-title">${LANG === "en" ? "Morphometrics" : (LANG === "es" ? "Morfometría" : "实测量度")}</span>
+              <span class="id-group-title">${LANG === "en" ? "Morphometrics & indices" : (LANG === "es" ? "Morfometría e índices" : "实测量度与指数")}</span>
               ${allMeasKeys.length > 4 ? `<button type="button" class="id-ghost-btn" id="id-toggle-sp-meas">${esc(state.speciesMeasExpanded ? T.speciesMeasLess : T.speciesMeasMore)} (${allMeasKeys.length})</button>` : ""}
             </div>
             <div class="id-group-body">
@@ -1065,28 +1127,12 @@
             </div>
           </div>` : ""}
 
-        ${activeSpChars.length ? `
-          <div class="id-group is-open">
-            <div class="id-group-head" style="cursor:default;">
-              <span class="id-group-title">${LANG === "en" ? "Species traits" : (LANG === "es" ? "Caracteres de especie" : "种级形态性状")}</span>
-              <span class="id-group-meta">${activeSpChars.length}</span>
+        ${spAccordionHtml ? `
+          <div>
+            <div class="id-section-kicker" style="margin-bottom:0.45rem;color:var(--muted);">
+              <span>${esc(T.groupsTitle)}</span>
             </div>
-            <div class="id-group-body">
-              ${activeSpChars.map(({ charDef, stCounts }) => {
-                const cur = state.speciesTraits[charDef.id];
-                return `
-                  <div class="id-trait">
-                    <div class="id-trait-head"><span class="id-trait-name">${esc(tr(charDef.label))}</span></div>
-                    <div class="id-opts">
-                      ${charDef.states.filter(s => stCounts[s.id] || cur === s.id).map(s => `
-                        <button type="button" class="id-opt${cur === s.id ? " is-active" : ""}" data-sp-char="${esc(charDef.id)}" data-sp-state="${esc(s.id)}">
-                          <span>${esc(tr(s))}</span>
-                          <span class="id-opt-cnt">${stCounts[s.id] || 0}</span>
-                        </button>`).join("")}
-                    </div>
-                  </div>`;
-              }).join("")}
-            </div>
+            <div class="id-accordion">${spAccordionHtml}</div>
           </div>` : ""}
       </aside>`;
   }
@@ -1227,6 +1273,15 @@
             if (matchedTraits > 0) spDots.push(`<span class="id-dot id-dot-ok">${matchedTraits} ${esc(T.speciesMatched)}</span>`);
             if (conflicts && conflicts.length > 0) spDots.push(`<span class="id-dot id-dot-danger">${conflicts.length} ${esc(T.diagConflict)}</span>`);
             if (hasGeoSel && inGeo) spDots.push(`<span class="id-dot id-dot-ok">${esc(T.geoIn)}</span>`);
+            // Show top 3 discriminating traits recorded on this species for quick visual confirmation
+            const traitTags = [];
+            for (const item of sv.activeSpChars) {
+              if (traitTags.length >= 3) break;
+              const vals = getSpeciesTraitVals(sp, activeCaste, item.charDef.id);
+              if (!vals || !vals.length) continue;
+              const vStr = formatTraitValue(item.charDef, vals).split(" / ")[0];
+              traitTags.push(`<span class="id-dot">${esc(tr(item.charDef.label))}：${esc(vStr)}</span>`);
+            }
             const conflictHtml = conflicts && conflicts.length ? `
               <ul class="id-conflict-note">
                 ${conflicts.map(cf => `<li>${esc(tr(cf.charDef.label))}：${esc(formatTraitValue(cf.charDef, cf.recorded))}</li>`).join("")}
@@ -1242,7 +1297,7 @@
                     <label class="id-cmp-label"><input type="checkbox" data-sp-compare="${esc(sp.slug)}"${checked ? " checked" : ""}> ${esc(T.btnCompare)}</label>
                   </div>
                 </div>
-                ${spDots.length ? `<div class="id-diag-line">${spDots.join("")}</div>` : ""}
+                ${(spDots.length || traitTags.length) ? `<div class="id-diag-line">${spDots.join("")}${traitTags.join("")}</div>` : ""}
                 ${dist ? `<div class="id-trait-help">${esc(dist.slice(0, 150))}</div>` : ""}
                 ${mStr ? `<div class="id-sp-meas-line">${esc(mStr)}</div>` : ""}
                 ${snip ? `<p class="id-entry-note">${esc(snip.slice(0, 200))}</p>` : ""}

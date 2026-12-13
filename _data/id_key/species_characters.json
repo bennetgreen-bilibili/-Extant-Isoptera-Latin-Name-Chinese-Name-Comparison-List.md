@@ -156,8 +156,8 @@
         },
         {
           "id": "raised_ridged",
-          "zh-CN": "隆起 / 具额峰、额脊或角突",
-          "en": "Raised / with frontal ridge, lobes or horns",
+          "zh-CN": "隆起 / 具额峰、额脊或双叶",
+          "en": "Raised / with frontal ridge, lobes or bilobed",
           "es": "Elevada / con cresta o lóbulos frontales"
         },
         {
@@ -165,6 +165,87 @@
           "zh-CN": "陡立 / 垂直平截 / 凹入（堵口型）",
           "en": "Steep / vertically truncated / concave (phragmotic)",
           "es": "Abrupta / truncada verticalmente (fragmótica)"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_head_horns",
+      "caste": "soldier",
+      "group": "head",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "额角与颊角突起",
+        "en": "Frontal & genal horns",
+        "es": "Cuernos frontales y genales"
+      },
+      "states": [
+        {
+          "id": "two_pairs",
+          "zh-CN": "触角窝上下各一（具额角与颊角）",
+          "en": "Two pairs (frontal & genal horns)",
+          "es": "Dos pares (cuernos frontales y genales)"
+        },
+        {
+          "id": "one_pair",
+          "zh-CN": "仅具一对角状突（额角或颊角）",
+          "en": "Single pair of horn-like projections",
+          "es": "Un solo par de proyecciones"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "无额角与颊角突起",
+          "en": "Absent",
+          "es": "Ausentes"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_head_sculpture",
+      "caste": "soldier",
+      "group": "head",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头表刻纹与皱纹",
+        "en": "Head surface sculpture",
+        "es": "Escultura cefálica"
+      },
+      "states": [
+        {
+          "id": "rugose_wrinkled",
+          "zh-CN": "粗糙 / 具皱纹、刻点或颗粒",
+          "en": "Rugose / wrinkled / punctate / granulose",
+          "es": "Rugosa / arrugada / punteada"
+        },
+        {
+          "id": "smooth",
+          "zh-CN": "光滑无皱纹",
+          "en": "Smooth",
+          "es": "Lisa"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_epicranial_suture",
+      "caste": "soldier",
+      "group": "head",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头盖缝（Y 形缝）",
+        "en": "Epicranial (Y) suture",
+        "es": "Sutura epicraneal (en Y)"
+      },
+      "states": [
+        {
+          "id": "visible",
+          "zh-CN": "明显 / 可见",
+          "en": "Distinct / visible",
+          "es": "Visible / distinta"
+        },
+        {
+          "id": "indistinct",
+          "zh-CN": "不显 / 缺如",
+          "en": "Indistinct or absent",
+          "es": "Indistinta o ausente"
         }
       ]
     },
@@ -442,6 +523,31 @@
       ]
     },
     {
+      "id": "sp_s_mandible_hump",
+      "caste": "soldier",
+      "group": "mouthparts",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "上颚基瘤",
+        "en": "Mandible basal hump",
+        "es": "Protuberancia basal mandibular"
+      },
+      "states": [
+        {
+          "id": "prominent",
+          "zh-CN": "基瘤明显 / 基部膨大突出",
+          "en": "Prominent basal hump / swollen base",
+          "es": "Protuberancia basal prominente"
+        },
+        {
+          "id": "weak_absent",
+          "zh-CN": "基瘤弱 / 平坦或无基瘤",
+          "en": "Weak, flat or absent",
+          "es": "Débil o ausente"
+        }
+      ]
+    },
+    {
       "id": "sp_s_left_tooth_pos",
       "caste": "soldier",
       "group": "mouthparts",
@@ -544,6 +650,62 @@
           "zh-CN": "马鞍形（前叶翘起）",
           "en": "Saddle-shaped (anterior lobe raised)",
           "es": "En silla de montar"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_pronotum_vs_head",
+      "caste": "soldier",
+      "group": "thorax",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前胸背板宽与头宽比",
+        "en": "Pronotum vs head width",
+        "es": "Ancho del pronoto vs cabeza"
+      },
+      "states": [
+        {
+          "id": "wider",
+          "zh-CN": "宽于头壳",
+          "en": "Wider than head",
+          "es": "Más ancho que la cabeza"
+        },
+        {
+          "id": "subequal",
+          "zh-CN": "与头壳近等宽",
+          "en": "Subequal to head width",
+          "es": "Subigual a la cabeza"
+        },
+        {
+          "id": "narrower",
+          "zh-CN": "窄于头壳",
+          "en": "Narrower than head",
+          "es": "Más estrecho que la cabeza"
+        }
+      ]
+    },
+    {
+      "id": "sp_s_femora",
+      "caste": "soldier",
+      "group": "thorax",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "腿节膨大程度",
+        "en": "Femora inflation",
+        "es": "Engrosamiento femoral"
+      },
+      "states": [
+        {
+          "id": "swollen",
+          "zh-CN": "肥厚 / 膨大 / 粗壮",
+          "en": "Swollen / stout / enlarged",
+          "es": "Engrosados / robustos"
+        },
+        {
+          "id": "slender",
+          "zh-CN": "细长 / 不膨大",
+          "en": "Slender / not swollen",
+          "es": "Delgados / no engrosados"
         }
       ]
     },
@@ -730,6 +892,56 @@
           "zh-CN": "近方形 / 长方形",
           "en": "Subquadrate / rectangular",
           "es": "Subcuadrada / rectangular"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_head_post",
+      "caste": "alate",
+      "group": "head",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头后缘轮廓",
+        "en": "Posterior head margin",
+        "es": "Margen posterior cefálico"
+      },
+      "states": [
+        {
+          "id": "evenly_rounded",
+          "zh-CN": "均匀圆弧 / 半圆形",
+          "en": "Evenly rounded / semicircular",
+          "es": "Uniformemente redondeado"
+        },
+        {
+          "id": "wavy_straight",
+          "zh-CN": "平直 / 波状 / 不均匀",
+          "en": "Straight / wavy / uneven",
+          "es": "Recto / ondulado"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_epicranial_suture",
+      "caste": "alate",
+      "group": "head",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头盖缝（Y 形缝）",
+        "en": "Epicranial (Y) suture",
+        "es": "Sutura epicraneal (en Y)"
+      },
+      "states": [
+        {
+          "id": "visible",
+          "zh-CN": "明显 / 可见",
+          "en": "Distinct / visible",
+          "es": "Visible / distinta"
+        },
+        {
+          "id": "indistinct",
+          "zh-CN": "不显 / 缺如",
+          "en": "Indistinct or absent",
+          "es": "Indistinta o ausente"
         }
       ]
     },
@@ -995,6 +1207,68 @@
       ]
     },
     {
+      "id": "sp_a_pronotum_vs_head_w",
+      "caste": "alate",
+      "group": "thorax",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前胸背板宽与头宽比",
+        "en": "Pronotum vs head width",
+        "es": "Ancho del pronoto vs cabeza"
+      },
+      "states": [
+        {
+          "id": "wider",
+          "zh-CN": "宽于头",
+          "en": "Wider than head",
+          "es": "Más ancho que la cabeza"
+        },
+        {
+          "id": "subequal",
+          "zh-CN": "与头近等宽",
+          "en": "Subequal to head width",
+          "es": "Subigual a la cabeza"
+        },
+        {
+          "id": "narrower",
+          "zh-CN": "窄于头",
+          "en": "Narrower than head",
+          "es": "Más estrecho que la cabeza"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_leg_color",
+      "caste": "alate",
+      "group": "thorax",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "足色（股节与胫节）",
+        "en": "Leg coloration (femora & tibiae)",
+        "es": "Coloración de patas"
+      },
+      "states": [
+        {
+          "id": "all_pale_yellow",
+          "zh-CN": "全淡黄 / 黄色",
+          "en": "Uniformly pale yellow",
+          "es": "Uniformemente amarillo pálido"
+        },
+        {
+          "id": "bicolored_femur_dark",
+          "zh-CN": "双色（股节褐色/深色，胫节淡黄）",
+          "en": "Bicolored (dark femora, pale tibiae)",
+          "es": "Bicolor (fémures oscuros, tibias pálidas)"
+        },
+        {
+          "id": "all_dark_brown",
+          "zh-CN": "全褐色 / 深褐 / 黑褐",
+          "en": "Uniformly brown to dark brown",
+          "es": "Uniformemente pardo a oscuro"
+        }
+      ]
+    },
+    {
       "id": "sp_a_pronotum_post",
       "caste": "alate",
       "group": "thorax",
@@ -1140,6 +1414,31 @@
           "zh-CN": "其他",
           "en": "Other",
           "es": "Otra"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_arolium",
+      "caste": "alate",
+      "group": "wings",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "爪间突（中垫）",
+        "en": "Arolium",
+        "es": "Arolio"
+      },
+      "states": [
+        {
+          "id": "present",
+          "zh-CN": "具爪间突",
+          "en": "Present",
+          "es": "Presente"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "无爪间突",
+          "en": "Absent",
+          "es": "Ausente"
         }
       ]
     },
@@ -1368,6 +1667,31 @@
       ]
     },
     {
+      "id": "sp_w_left_m3_molar",
+      "caste": "worker",
+      "group": "mouthparts",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "左颚副缘齿与磨突",
+        "en": "Left subsidiary tooth vs molar",
+        "es": "Diente subsidiario izq. vs molar"
+      },
+      "states": [
+        {
+          "id": "separated_notch",
+          "zh-CN": "与磨突分离 / 具明显缺刻",
+          "en": "Separated from molar prominence by notch",
+          "es": "Separado de la prominencia molar"
+        },
+        {
+          "id": "touching_hidden",
+          "zh-CN": "紧贴或被磨突遮挡",
+          "en": "Touching or obscured by molar prominence",
+          "es": "Tocando u oculto por la prominencia molar"
+        }
+      ]
+    },
+    {
       "id": "sp_w_pronotum_shape",
       "caste": "worker",
       "group": "thorax",
@@ -1443,6 +1767,31 @@
       ]
     },
     {
+      "id": "sp_w_fore_tibia_spur3",
+      "caste": "worker",
+      "group": "thorax",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "前足胫节第三端距",
+        "en": "Fore tibia 3rd apical spur",
+        "es": "3.er espolón tibial anterior"
+      },
+      "states": [
+        {
+          "id": "distinct",
+          "zh-CN": "发达 / 明显",
+          "en": "Well-developed / distinct",
+          "es": "Desarrollado / distinto"
+        },
+        {
+          "id": "reduced_absent",
+          "zh-CN": "退化极小 / 缺失",
+          "en": "Vestigial / minute / absent",
+          "es": "Vestigial / ausente"
+        }
+      ]
+    },
+    {
       "id": "sp_w_tibial_spurs",
       "caste": "worker",
       "group": "thorax",
@@ -1501,6 +1850,112 @@
           "zh-CN": "无刺 / 简单膜质",
           "en": "Unarmed / simple",
           "es": "Sin espinas / simple"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_ev_position",
+      "caste": "worker",
+      "group": "gut",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "肠瓣基座位置",
+        "en": "Enteric valve seating position",
+        "es": "Posición de la válvula entérica"
+      },
+      "states": [
+        {
+          "id": "ventral_ventrolateral",
+          "zh-CN": "腹位 / 腹侧位",
+          "en": "Ventral / ventrolateral",
+          "es": "Ventral / ventrolateral"
+        },
+        {
+          "id": "lateral_left",
+          "zh-CN": "左侧位 / 侧位",
+          "en": "Lateral / left side",
+          "es": "Lateral / lado izquierdo"
+        },
+        {
+          "id": "dorsal_dorsolateral",
+          "zh-CN": "背位 / 背侧位",
+          "en": "Dorsal / dorsolateral",
+          "es": "Dorsal / dorsolateral"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_ev_seating",
+      "caste": "worker",
+      "group": "gut",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "肠瓣基座形态",
+        "en": "Enteric valve seating lobes",
+        "es": "Lóbulos de la válvula entérica"
+      },
+      "states": [
+        {
+          "id": "trilobed",
+          "zh-CN": "三叶状（弱或强三叶）",
+          "en": "Trilobed",
+          "es": "Trilobulada"
+        },
+        {
+          "id": "bilobed_simple",
+          "zh-CN": "二叶状 / 简单环状",
+          "en": "Bilobed / simple ring",
+          "es": "Bilobulada / simple"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_midgut_junction",
+      "caste": "worker",
+      "group": "gut",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "中肠—后肠交界",
+        "en": "Midgut–hindgut junction",
+        "es": "Unión intestino medio–posterior"
+      },
+      "states": [
+        {
+          "id": "overlapping_mixed",
+          "zh-CN": "重叠 / 具混合段",
+          "en": "Overlapping / with mixed segment",
+          "es": "Superpuesta / con segmento mixto"
+        },
+        {
+          "id": "transverse_oblique",
+          "zh-CN": "横向或斜向（无明显重叠）",
+          "en": "Transverse or oblique (no overlap)",
+          "es": "Transversal u oblicua (sin solapamiento)"
+        }
+      ]
+    },
+    {
+      "id": "sp_w_dehiscence",
+      "caste": "worker",
+      "group": "gut",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "工蚁腹部开裂（自爆）",
+        "en": "Abdominal dehiscence",
+        "es": "Dehiscencia abdominal"
+      },
+      "states": [
+        {
+          "id": "present",
+          "zh-CN": "具腹部开裂 / 弱开裂",
+          "en": "Dehiscent (present)",
+          "es": "Dehiscente (presente)"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "未见开裂 / 不开裂",
+          "en": "Non-dehiscent (absent)",
+          "es": "No dehiscente (ausente)"
         }
       ]
     },

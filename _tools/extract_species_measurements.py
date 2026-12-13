@@ -74,6 +74,10 @@ SANITY_BOUNDS: dict[str, tuple[float, float]] = {
     "ocellus_long_diameter": (0.03, 0.8),
     "ocellus_short_diameter": (0.02, 0.6),
     "ocellus_eye_distance": (0.0, 0.8),
+    "pcl_w_ratio": (0.10, 0.75),
+    "la_li_ratio": (0.20, 2.20),
+    "ra_ri_ratio": (0.20, 2.20),
+    "ti_tw_ratio": (2.00, 8.50),
 }
 
 # Number or range pattern (captures lo and optional hi)
@@ -128,8 +132,36 @@ GENERIC_HEAD_LEN_RE = re.compile(r"(?<![连无])头长\s*[:：]?\s*" + VAL_PAT)
 SANDS_W_RE = re.compile(r"\bW\s*[:：]?\s*" + VAL_MM_REQ)
 # Generic "上颚长" -> left_mandible_length (exclude 头连上颚长 / 无上颚长)
 GENERIC_MANDIBLE_LEN_RE = re.compile(r"(?<![左右连无])(?<!不连)上颚长\s*[:：]?\s*" + VAL_PAT)
-# Antennal segment count: "触角 14—15 节" or "触角 15 或 16 节"
+# Antennal segment count: "触角 14—15 节" or "触角十三至十五节"
 ANTENNA_RE = re.compile(r"触角\s*(\d{1,2})(?:\s*(?:[—–\-~～至到或、/])\s*(\d{1,2}))?\s*节")
+ZH_NUM_PAT = r"[一二三四五六七八九十]{1,3}"
+ANTENNA_ZH_RE = re.compile(r"触角(?:一般|大多|多为|为)?\s*(" + ZH_NUM_PAT + r")(?:\s*(?:[—–\-~～至到或、/])\s*(" + ZH_NUM_PAT + r"))?\s*节")
+
+# Sands (1972) worker diagnostic ratios (e.g. "Pcl/W 0.27", "La/Li 0.51–0.65", "Ti/Ty 4.02")
+RATIO_VAL_PAT = r"\s*[:：=]?\s*(\d+\.\d+)(?:\s*(?:[—–\-~～至到])\s*(\d+\.\d+))?"
+SANDS_RATIO_RULES: list[tuple[str, re.Pattern[str]]] = [
+    ("pcl_w_ratio", re.compile(r"\bPcl/W" + RATIO_VAL_PAT)),
+    ("la_li_ratio", re.compile(r"\bLa/Li" + RATIO_VAL_PAT)),
+    ("ra_ri_ratio", re.compile(r"\bRa/Ri" + RATIO_VAL_PAT)),
+    ("ti_tw_ratio", re.compile(r"\bTi/T[wy]" + RATIO_VAL_PAT)),
+]
+
+ZH_DIGITS = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
+
+
+def parse_zh_int(s: str) -> int | None:
+    if not s:
+        return None
+    if s == "十":
+        return 10
+    if "十" in s:
+        a, b = s.split("十", 1)
+        tens = ZH_DIGITS.get(a, 1) if a else 1
+        ones = ZH_DIGITS.get(b, 0) if b else 0
+        return tens * 10 + ones
+    if len(s) == 1 and s in ZH_DIGITS:
+        return ZH_DIGITS[s]
+    return None
 
 # Subject markers for clause-level unqualified "长 / 宽 / 最大宽 / 腰宽"
 SUBJECT_MARKERS: list[tuple[str, re.Pattern[str]]] = [
@@ -143,10 +175,10 @@ SUBJECT_MARKERS: list[tuple[str, re.Pattern[str]]] = [
     ("head", re.compile(r"头壳|头部|(?<![前中后])头(?=长|宽|呈|近|亚|卵|圆|方|矩|扁|粗|大|小|黄|褐|红|淡|深|暗|色)")),
 ]
 
-SUBJ_LEN_RE = re.compile(r"(?<![头体翅鼻喙唇颚颏板节胫腿鳞眼全中时])长\s*[:：]?\s*" + VAL_PAT)
-SUBJ_MAX_W_RE = re.compile(r"(?<![头唇板颏])最大宽\s*[:：]?\s*" + VAL_PAT)
-SUBJ_MIN_W_RE = re.compile(r"(?<![头唇板颏])(?:最小宽|最狭宽|腰宽)\s*[:：]?\s*" + VAL_PAT)
-SUBJ_W_RE = re.compile(r"(?<![头唇板颏最大最小腰])宽\s*[:：]?\s*" + VAL_PAT)
+SUBJ_LEN_RE = re.compile(r"(?<![头体翅鼻喙唇颚颏板节胫腿鳞眼全中时])长\s*[:：(]?\s*" + VAL_PAT)
+SUBJ_MAX_W_RE = re.compile(r"(?<![头唇板颏])最大宽\s*[:：(]?\s*" + VAL_PAT)
+SUBJ_MIN_W_RE = re.compile(r"(?<![头唇板颏])(?:最小宽|最狭宽|腰宽)\s*[:：(]?\s*" + VAL_PAT)
+SUBJ_W_RE = re.compile(r"(?<![头唇板颏最大最小腰])宽\s*[:：(]?\s*" + VAL_PAT)
 
 CASTE_MAP = {
     "兵蚁": "soldier",
@@ -253,11 +285,23 @@ def extract_from_text(text: str, caste: str) -> dict[str, list[float]]:
     text = text.replace("（", "(").replace("）", ")")
     has_mm_header = bool(re.search(r"量度\s*\(?\s*mm|毫米", text, re.I))
 
-    # 1. Antennal segments (integer count)
+    # 1. Antennal segments (integer count: Arabic + Chinese numerals)
     for m in ANTENNA_RE.finditer(text):
         lo = float(m.group(1))
         hi = float(m.group(2)) if m.group(2) else lo
         merge_range(out, "antennal_segments", valid_range("antennal_segments", lo, hi))
+    for m in ANTENNA_ZH_RE.finditer(text):
+        lo_i = parse_zh_int(m.group(1))
+        hi_i = parse_zh_int(m.group(2)) if m.group(2) else lo_i
+        if lo_i is not None and hi_i is not None:
+            merge_range(out, "antennal_segments", valid_range("antennal_segments", float(lo_i), float(hi_i)))
+
+    # 1b. Sands (1972) diagnostic ratios
+    for rkey, rpat in SANDS_RATIO_RULES:
+        for m in rpat.finditer(text):
+            lo = float(m.group(1))
+            hi = float(m.group(2)) if m.group(2) else lo
+            merge_range(out, rkey, valid_range(rkey, lo, hi))
 
     # 2. Split by sentence to avoid cross-sentence contamination & skip comparison sentences
     for sent in re.split(r"[。！？\n]+", text):

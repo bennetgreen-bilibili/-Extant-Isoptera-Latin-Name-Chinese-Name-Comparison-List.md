@@ -91,8 +91,21 @@ SPECIES_CHARACTERS: list[dict] = [
     ]),
     sp_char("sp_s_frons_profile", "soldier", "head", "额部与额峰", "Frons profile & ridges", "Perfil frontal y crestas", [
         st("flat_sloping", "平坦或缓倾", "Flat or gently sloping", "Plana o suavemente inclinada"),
-        st("raised_ridged", "隆起 / 具额峰、额脊或角突", "Raised / with frontal ridge, lobes or horns", "Elevada / con cresta o lóbulos frontales"),
+        st("raised_ridged", "隆起 / 具额峰、额脊或双叶", "Raised / with frontal ridge, lobes or bilobed", "Elevada / con cresta o lóbulos frontales"),
         st("steep_truncated", "陡立 / 垂直平截 / 凹入（堵口型）", "Steep / vertically truncated / concave (phragmotic)", "Abrupta / truncada verticalmente (fragmótica)"),
+    ]),
+    sp_char("sp_s_head_horns", "soldier", "head", "额角与颊角突起", "Frontal & genal horns", "Cuernos frontales y genales", [
+        st("two_pairs", "触角窝上下各一（具额角与颊角）", "Two pairs (frontal & genal horns)", "Dos pares (cuernos frontales y genales)"),
+        st("one_pair", "仅具一对角状突（额角或颊角）", "Single pair of horn-like projections", "Un solo par de proyecciones"),
+        st("absent", "无额角与颊角突起", "Absent", "Ausentes"),
+    ]),
+    sp_char("sp_s_head_sculpture", "soldier", "head", "头表刻纹与皱纹", "Head surface sculpture", "Escultura cefálica", [
+        st("rugose_wrinkled", "粗糙 / 具皱纹、刻点或颗粒", "Rugose / wrinkled / punctate / granulose", "Rugosa / arrugada / punteada"),
+        st("smooth", "光滑无皱纹", "Smooth", "Lisa"),
+    ]),
+    sp_char("sp_s_epicranial_suture", "soldier", "head", "头盖缝（Y 形缝）", "Epicranial (Y) suture", "Sutura epicraneal (en Y)", [
+        st("visible", "明显 / 可见", "Distinct / visible", "Visible / distinta"),
+        st("indistinct", "不显 / 缺如", "Indistinct or absent", "Indistinta o ausente"),
     ]),
     sp_char("sp_s_nasus_tube", "soldier", "head", "象鼻 / 额管", "Nasus / frontal tube", "Naso / tubo frontal", [
         st("absent", "无象鼻与额管", "Absent", "Ausente"),
@@ -138,6 +151,10 @@ SPECIES_CHARACTERS: list[dict] = [
         st("1_2_teeth", "具 1–2 枚明显缘齿", "1–2 distinct marginal teeth", "1–2 dientes marginales"),
         st("3_plus_or_serrate", "3 枚以上缘齿或锯齿状", "3+ teeth or serrate", "3+ dientes o aserradas"),
     ]),
+    sp_char("sp_s_mandible_hump", "soldier", "mouthparts", "上颚基瘤", "Mandible basal hump", "Protuberancia basal mandibular", [
+        st("prominent", "基瘤明显 / 基部膨大突出", "Prominent basal hump / swollen base", "Protuberancia basal prominente"),
+        st("weak_absent", "基瘤弱 / 平坦或无基瘤", "Weak, flat or absent", "Débil o ausente"),
+    ]),
     sp_char("sp_s_left_tooth_pos", "soldier", "mouthparts", "左上颚主齿位置", "Left mandible main tooth position", "Posición del diente principal izquierdo", [
         st("apical_half", "位于端半 / 近端部", "In apical half", "En la mitad apical"),
         st("middle", "位于中部", "Medial / at middle", "Medial"),
@@ -154,6 +171,15 @@ SPECIES_CHARACTERS: list[dict] = [
     sp_char("sp_s_pronotum_shape", "soldier", "thorax", "前胸背板形态", "Pronotum shape", "Forma del pronoto", [
         st("flat", "扁平 / 浅弧形", "Flat / weakly arched", "Plano"),
         st("saddle", "马鞍形（前叶翘起）", "Saddle-shaped (anterior lobe raised)", "En silla de montar"),
+    ]),
+    sp_char("sp_s_pronotum_vs_head", "soldier", "thorax", "前胸背板宽与头宽比", "Pronotum vs head width", "Ancho del pronoto vs cabeza", [
+        st("wider", "宽于头壳", "Wider than head", "Más ancho que la cabeza"),
+        st("subequal", "与头壳近等宽", "Subequal to head width", "Subigual a la cabeza"),
+        st("narrower", "窄于头壳", "Narrower than head", "Más estrecho que la cabeza"),
+    ]),
+    sp_char("sp_s_femora", "soldier", "thorax", "腿节膨大程度", "Femora inflation", "Engrosamiento femoral", [
+        st("swollen", "肥厚 / 膨大 / 粗壮", "Swollen / stout / enlarged", "Engrosados / robustos"),
+        st("slender", "细长 / 不膨大", "Slender / not swollen", "Delgados / no engrosados"),
     ]),
     sp_char("sp_s_pronotum_ant", "soldier", "thorax", "前胸背板前缘", "Pronotum anterior margin", "Margen anterior del pronoto", [
         st("smooth_shallow", "平直或宽浅凹", "Straight or shallowly concave", "Recto o levemente cóncavo"),
@@ -186,6 +212,14 @@ SPECIES_CHARACTERS: list[dict] = [
         st("rounded", "圆形 / 近圆形", "Circular / subcircular", "Circular / subcircular"),
         st("ovoid", "卵形 / 椭圆形", "Ovoid / elliptical", "Ovoide / elíptica"),
         st("quadrate_rect", "近方形 / 长方形", "Subquadrate / rectangular", "Subcuadrada / rectangular"),
+    ]),
+    sp_char("sp_a_head_post", "alate", "head", "头后缘轮廓", "Posterior head margin", "Margen posterior cefálico", [
+        st("evenly_rounded", "均匀圆弧 / 半圆形", "Evenly rounded / semicircular", "Uniformemente redondeado"),
+        st("wavy_straight", "平直 / 波状 / 不均匀", "Straight / wavy / uneven", "Recto / ondulado"),
+    ]),
+    sp_char("sp_a_epicranial_suture", "alate", "head", "头盖缝（Y 形缝）", "Epicranial (Y) suture", "Sutura epicraneal (en Y)", [
+        st("visible", "明显 / 可见", "Distinct / visible", "Visible / distinta"),
+        st("indistinct", "不显 / 缺如", "Indistinct or absent", "Indistinta o ausente"),
     ]),
     sp_char("sp_a_fontanelle", "alate", "head", "囟（额腺点）", "Fontanelle", "Fontanela", [
         st("distinct_large", "大而明显 / 裂隙 / 凹陷 / 斑状", "Large / distinct / slit or pale spot", "Grande / distinta / hendidura"),
@@ -229,6 +263,16 @@ SPECIES_CHARACTERS: list[dict] = [
         st("trapezoidal", "梯形 / 亚梯形", "Trapezoidal / subtrapezoidal", "Trapezoidal"),
         st("quadrate_reniform", "近方形 / 肾形 / 扁平矩形", "Subquadrate / reniform / flat rectangular", "Subcuadrado / reniforme"),
     ]),
+    sp_char("sp_a_pronotum_vs_head_w", "alate", "thorax", "前胸背板宽与头宽比", "Pronotum vs head width", "Ancho del pronoto vs cabeza", [
+        st("wider", "宽于头", "Wider than head", "Más ancho que la cabeza"),
+        st("subequal", "与头近等宽", "Subequal to head width", "Subigual a la cabeza"),
+        st("narrower", "窄于头", "Narrower than head", "Más estrecho que la cabeza"),
+    ]),
+    sp_char("sp_a_leg_color", "alate", "thorax", "足色（股节与胫节）", "Leg coloration (femora & tibiae)", "Coloración de patas", [
+        st("all_pale_yellow", "全淡黄 / 黄色", "Uniformly pale yellow", "Uniformemente amarillo pálido"),
+        st("bicolored_femur_dark", "双色（股节褐色/深色，胫节淡黄）", "Bicolored (dark femora, pale tibiae)", "Bicolor (fémures oscuros, tibias pálidas)"),
+        st("all_dark_brown", "全褐色 / 深褐 / 黑褐", "Uniformly brown to dark brown", "Uniformemente pardo a oscuro"),
+    ]),
     sp_char("sp_a_pronotum_post", "alate", "thorax", "前胸背板后缘", "Pronotum posterior margin", "Margen posterior del pronoto", [
         st("straight_convex", "平直或圆弧", "Straight or convex", "Recto o convexo"),
         st("concave_notched", "微凹或明显凹缺", "Emarginate / concave", "Escotado / cóncavo"),
@@ -252,6 +296,10 @@ SPECIES_CHARACTERS: list[dict] = [
         st("3_2_2", "3:2:2", "3:2:2", "3:2:2"),
         st("2_2_2", "2:2:2", "2:2:2", "2:2:2"),
         st("other", "其他", "Other", "Otra"),
+    ]),
+    sp_char("sp_a_arolium", "alate", "wings", "爪间突（中垫）", "Arolium", "Arolio", [
+        st("present", "具爪间突", "Present", "Presente"),
+        st("absent", "无爪间突", "Absent", "Ausente"),
     ]),
 
     # ===================== WORKER / PSEUDERGATE (14 traits) =====================
@@ -291,6 +339,10 @@ SPECIES_CHARACTERS: list[dict] = [
         st("ridged", "具明显横脊（咀嚼木材/枯落物）", "With distinct transverse ridges", "Con crestas transversales"),
         st("smooth_concave", "凹陷 / 光滑无脊（食土型）", "Concave / smooth without ridges (soil-feeding)", "Cóncava / lisa sin crestas"),
     ]),
+    sp_char("sp_w_left_m3_molar", "worker", "mouthparts", "左颚副缘齿与磨突", "Left subsidiary tooth vs molar", "Diente subsidiario izq. vs molar", [
+        st("separated_notch", "与磨突分离 / 具明显缺刻", "Separated from molar prominence by notch", "Separado de la prominencia molar"),
+        st("touching_hidden", "紧贴或被磨突遮挡", "Touching or obscured by molar prominence", "Tocando u oculto por la prominencia molar"),
+    ]),
     sp_char("sp_w_pronotum_shape", "worker", "thorax", "前胸背板形态", "Pronotum shape", "Forma del pronoto", [
         st("flat", "扁平", "Flat", "Plano"),
         st("saddle", "马鞍形", "Saddle-shaped", "En silla de montar"),
@@ -303,6 +355,10 @@ SPECIES_CHARACTERS: list[dict] = [
         st("inflated", "膨大 / 粗壮（掘土型）", "Inflated / stout", "Engrosada / robusta"),
         st("slender", "细长 / 不膨大", "Slender / not inflated", "Delgada / no engrosada"),
     ]),
+    sp_char("sp_w_fore_tibia_spur3", "worker", "thorax", "前足胫节第三端距", "Fore tibia 3rd apical spur", "3.er espolón tibial anterior", [
+        st("distinct", "发达 / 明显", "Well-developed / distinct", "Desarrollado / distinto"),
+        st("reduced_absent", "退化极小 / 缺失", "Vestigial / minute / absent", "Vestigial / ausente"),
+    ]),
     sp_char("sp_w_tibial_spurs", "worker", "thorax", "胫节距式", "Tibial spur formula", "Fórmula de espolones tibiales", [
         st("3_3_3", "3:3:3", "3:3:3", "3:3:3"),
         st("3_2_2", "3:2:2", "3:2:2", "3:2:2"),
@@ -312,6 +368,23 @@ SPECIES_CHARACTERS: list[dict] = [
     sp_char("sp_w_enteric_valve", "worker", "gut", "肠瓣（P2）骨化与刺", "Enteric valve armature", "Armadura de la válvula entérica", [
         st("spiny_armed", "具刺 / 鳞片强骨化", "Spiny / strongly sclerotized scales", "Con espinas / escamas esclerotizadas"),
         st("unarmed_simple", "无刺 / 简单膜质", "Unarmed / simple", "Sin espinas / simple"),
+    ]),
+    sp_char("sp_w_ev_position", "worker", "gut", "肠瓣基座位置", "Enteric valve seating position", "Posición de la válvula entérica", [
+        st("ventral_ventrolateral", "腹位 / 腹侧位", "Ventral / ventrolateral", "Ventral / ventrolateral"),
+        st("lateral_left", "左侧位 / 侧位", "Lateral / left side", "Lateral / lado izquierdo"),
+        st("dorsal_dorsolateral", "背位 / 背侧位", "Dorsal / dorsolateral", "Dorsal / dorsolateral"),
+    ]),
+    sp_char("sp_w_ev_seating", "worker", "gut", "肠瓣基座形态", "Enteric valve seating lobes", "Lóbulos de la válvula entérica", [
+        st("trilobed", "三叶状（弱或强三叶）", "Trilobed", "Trilobulada"),
+        st("bilobed_simple", "二叶状 / 简单环状", "Bilobed / simple ring", "Bilobulada / simple"),
+    ]),
+    sp_char("sp_w_midgut_junction", "worker", "gut", "中肠—后肠交界", "Midgut–hindgut junction", "Unión intestino medio–posterior", [
+        st("overlapping_mixed", "重叠 / 具混合段", "Overlapping / with mixed segment", "Superpuesta / con segmento mixto"),
+        st("transverse_oblique", "横向或斜向（无明显重叠）", "Transverse or oblique (no overlap)", "Transversal u oblicua (sin solapamiento)"),
+    ]),
+    sp_char("sp_w_dehiscence", "worker", "gut", "工蚁腹部开裂（自爆）", "Abdominal dehiscence", "Dehiscencia abdominal", [
+        st("present", "具腹部开裂 / 弱开裂", "Dehiscent (present)", "Dehiscente (presente)"),
+        st("absent", "未见开裂 / 不开裂", "Non-dehiscent (absent)", "No dehiscente (ausente)"),
     ]),
     sp_char("sp_w_polymorphism", "worker", "thorax", "工蚁多型性", "Worker polymorphism", "Polimorfismo de obreras", [
         st("monomorphic", "单型", "Monomorphic", "Monomórfica"),
@@ -354,9 +427,10 @@ COMPARISON_SENT_RE = re.compile(
 # Earlier rules are more specific; we look for the FIRST subject mentioned near the start
 # or anywhere as an explicit organ cue in the clause.
 SUBJECT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
-    ("enteric_valve", re.compile(r"肠瓣|P2(?:\b|位|具|无|呈)|消化道")),
+    ("enteric_valve", re.compile(r"肠瓣|P2(?:\b|位|具|无|呈)|消化道|中肠|后肠")),
     ("fore_tibia", re.compile(r"前(?:足)?胫节")),
-    ("tibia_spur", re.compile(r"胫节?距式|胫距式|端距式")),
+    ("femur", re.compile(r"(?:后足?|前足?|中足?)?(?:腿节|股节)")),
+    ("tibia_spur", re.compile(r"胫节?距式|胫距式|端距式|爪间突|中垫")),
     ("pronotum", re.compile(r"前胸背板")),
     ("postmentum", re.compile(r"后颏")),
     ("postclypeus", re.compile(r"后唇基|(?<![前])唇基")),
@@ -371,11 +445,12 @@ SUBJECT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("eye", re.compile(r"复眼|眼点")),
     ("wing_scale", re.compile(r"前?翅鳞")),
     ("wing", re.compile(r"(?:前|后)?翅(?:膜|面|片|脉|色|长)?")),
-    ("frons", re.compile(r"额(?:部|峰|脊|面|突|盾|坡|角)|头前部")),
+    ("frons", re.compile(r"额(?:部|峰|脊|面|突|盾|坡|角)|头前部|颊角|触角窝上下")),
+    ("suture", re.compile(r"头盖缝|颅(?:中)?缝|Y\s*形?缝")),
     ("head", re.compile(
-        r"头壳|头部|头顶|(?<![前后中复单])头(?:呈|近|亚|略|较|为|大|小|长|短|宽|狭|窄|扁|圆|卵|方|矩|心|梯|梨|黄|淡|深|暗|红|棕|黑|栗|橙|锈|草|稻|乳|疏|密|被|具|无|光|侧|两)"
+        r"头壳|头部|头顶|(?<![前后中复单])头(?:呈|近|亚|略|较|为|大|小|长|短|宽|狭|窄|扁|圆|卵|方|矩|心|梯|梨|黄|淡|深|暗|红|棕|黑|栗|橙|锈|草|稻|乳|疏|密|被|具|无|光|侧|两|表|后缘)"
     )),
-    ("other_organ", re.compile(r"前唇基|中胸|后胸|中、后胸|腹部|腹板|背板|尾须|针突|刺突|转节|腿节|跗节|体长|体色|体(?:密|疏|被|呈|与|稻|淡|黄|褐)")),
+    ("other_organ", re.compile(r"前唇基|中胸|后胸|中、后胸|腹部|腹板|背板|尾须|针突|刺突|转节|跗节|体长|体色|体(?:密|疏|被|呈|与|稻|淡|黄|褐)")),
 ]
 
 
@@ -561,14 +636,39 @@ def extract_soldier(text: str, collect_ev: bool = False) -> tuple[dict[str, list
             elif re.search(r"光裸|无毛|极稀毛|疏(?:被|生|布).*毛|具少量毛|毛(?:极)?稀", cl):
                 record(out, ev, "sp_s_head_pilosity", "glabrous_sparse", cl, single_valued=True)
 
-        # ---- FRONS ----
+            # Head surface sculpture
+            if re.search(r"粗糙|起皱|皱纹|粗皱|颗粒状|点状刻纹|微刻纹", cl):
+                record(out, ev, "sp_s_head_sculpture", "rugose_wrinkled", cl, single_valued=True)
+            elif re.search(r"光滑|平滑无皱|无皱纹|无刻纹", cl):
+                record(out, ev, "sp_s_head_sculpture", "smooth", cl, single_valued=True)
+
+        # ---- SUTURE ----
+        if subj == "suture":
+            if re.search(r"不显|不明显|缺如|不可见|无Y|无头盖缝", cl):
+                record(out, ev, "sp_s_epicranial_suture", "indistinct", cl, single_valued=True)
+            elif re.search(r"明显|可见|清楚|清晰|存在|隐约可见", cl):
+                record(out, ev, "sp_s_epicranial_suture", "visible", cl, single_valued=True)
+
+        # ---- FRONS & HORNS ----
         if subj == "frons":
             if re.search(r"(?<![不无非])(?:平截|垂直|陡立|堵口|盾状|强烈凹入)", cl):
                 record(out, ev, "sp_s_frons_profile", "steep_truncated", cl, single_valued=True)
-            elif re.search(r"(?<![不无非])(?:额峰|额脊|隆起|突脊|角状突|双峰|脊状|额突)", cl):
+            elif re.search(r"(?<![不无非])(?:额峰|额脊|隆起|突脊|双峰|双叶|脊状|额突|侧瘤突)", cl):
                 record(out, ev, "sp_s_frons_profile", "raised_ridged", cl, single_valued=True)
             elif re.search(r"平坦|缓倾|倾斜|平滑|不隆起", cl):
                 record(out, ev, "sp_s_frons_profile", "flat_sloping", cl, single_valued=True)
+
+            if re.search(r"粗糙|起皱|皱纹|粗皱|颗粒", cl):
+                record(out, ev, "sp_s_head_sculpture", "rugose_wrinkled", cl, single_valued=True)
+            elif re.search(r"光滑|无刻纹|无皱纹", cl):
+                record(out, ev, "sp_s_head_sculpture", "smooth", cl, single_valued=True)
+
+            if re.search(r"两对角突|触角窝上下各有一|额角.*颊角|颊角.*额角", cl):
+                record(out, ev, "sp_s_head_horns", "two_pairs", cl, single_valued=True)
+            elif re.search(r"无额角|无颊角|无角状突", cl):
+                record(out, ev, "sp_s_head_horns", "absent", cl, single_valued=True)
+            elif re.search(r"额角|颊角|角状突", cl):
+                record(out, ev, "sp_s_head_horns", "one_pair", cl, single_valued=True)
 
         # ---- NASUS / FRONTAL TUBE ----
         if subj == "nasus":
@@ -663,6 +763,12 @@ def extract_soldier(text: str, collect_ev: bool = False) -> tuple[dict[str, list
                 elif re.search(r"(?<![无不])(?:具|有)[一二两123]?枚?(?:大|小|微|钝|锐|缘)?齿", cl):
                     record(out, ev, "sp_s_right_mandible_teeth", "toothed", cl, single_valued=True)
 
+            # Mandible basal hump
+            if re.search(r"(?:无|缺|不具)基瘤|基瘤(?:弱|平坦|不明显)", cl):
+                record(out, ev, "sp_s_mandible_hump", "weak_absent", cl, single_valued=True)
+            elif re.search(r"基瘤(?:明显|显著|发达|突出)|具(?:明显)?基瘤|基部(?:膨大|隆起|外突)", cl):
+                record(out, ev, "sp_s_mandible_hump", "prominent", cl, single_valued=True)
+
         # ---- POSTMENTUM ----
         if subj == "postmentum":
             if re.search(r"(?<![不无])(?:狭缩|收缩|细腰|腰狭|棒状|棍棒状|哑铃状|腰部(?:明显)?收窄)", cl):
@@ -689,6 +795,20 @@ def extract_soldier(text: str, collect_ev: bool = False) -> tuple[dict[str, list
             elif re.search(r"后缘[^，；。]{0,10}(?:平直|直|圆弧|宽圆|无凹缺|不凹)", cl):
                 record(out, ev, "sp_s_pronotum_post", "straight_convex", cl, single_valued=True)
 
+            if re.search(r"宽于头|大于头宽", cl):
+                record(out, ev, "sp_s_pronotum_vs_head", "wider", cl, single_valued=True)
+            elif re.search(r"窄于头|小于头宽|不及头宽", cl):
+                record(out, ev, "sp_s_pronotum_vs_head", "narrower", cl, single_valued=True)
+            elif re.search(r"与头(?:壳)?(?:近|几)?等宽", cl):
+                record(out, ev, "sp_s_pronotum_vs_head", "subequal", cl, single_valued=True)
+
+        # ---- FEMORA ----
+        if subj == "femur":
+            if re.search(r"(?:不|并不|未)(?:膨大|肥厚)|细长", cl):
+                record(out, ev, "sp_s_femora", "slender", cl, single_valued=True)
+            elif re.search(r"(?<![不未])(?:膨大|肥厚|粗壮|增粗)", cl):
+                record(out, ev, "sp_s_femora", "swollen", cl, single_valued=True)
+
     # Normalize mandible teeth: if 3_plus_or_serrate is present, it supersedes 1_2_teeth;
     # if toothed states are present, drop smooth_basal_only (which often came from the toothless right mandible)
     if "sp_s_mandible_teeth" in out and len(out["sp_s_mandible_teeth"]) > 1:
@@ -706,10 +826,20 @@ def extract_alate(text: str, collect_ev: bool = False) -> tuple[dict[str, list[s
     ev: dict[str, list[tuple[str, str]]] | None = {} if collect_ev else None
 
     for subj, cl in iter_subject_clauses(text):
-        if subj == "tibia_spur" or re.search(r"胫节?距式|胫距式|端距式", cl):
+        if subj == "tibia_spur" or re.search(r"胫节?距式|胫距式|端距式|爪间突|中垫", cl):
             sp = parse_spur_formula(cl)
             if sp:
                 record(out, ev, "sp_a_tibial_spurs", sp, cl, single_valued=True)
+            if re.search(r"(?:无|缺|不具)爪间突|爪间突缺", cl):
+                record(out, ev, "sp_a_arolium", "absent", cl, single_valued=True)
+            elif re.search(r"(?<![无缺不])(?:具|有)?爪间突(?:存在|明显)?", cl):
+                record(out, ev, "sp_a_arolium", "present", cl, single_valued=True)
+
+        if subj == "suture":
+            if re.search(r"不显|不明显|缺如|不可见|无Y|无头盖缝", cl):
+                record(out, ev, "sp_a_epicranial_suture", "indistinct", cl, single_valued=True)
+            elif re.search(r"明显|可见|清楚|清晰|存在", cl):
+                record(out, ev, "sp_a_epicranial_suture", "visible", cl, single_valued=True)
 
         if subj == "head":
             hc = match_head_color(cl, "alate")
@@ -722,6 +852,11 @@ def extract_alate(text: str, collect_ev: bool = False) -> tuple[dict[str, list[s
                 record(out, ev, "sp_a_head_shape", "ovoid", cl, single_valued=True)
             elif re.search(r"长方形|矩方形|近方形|方形", cl):
                 record(out, ev, "sp_a_head_shape", "quadrate_rect", cl, single_valued=True)
+
+            if re.search(r"后缘[^，；。]{0,8}(?:均匀圆|半圆形|圆弧|浑圆|宽圆)", cl):
+                record(out, ev, "sp_a_head_post", "evenly_rounded", cl, single_valued=True)
+            elif re.search(r"后缘[^，；。]{0,8}(?:波状|微波状|平直|非均匀)", cl):
+                record(out, ev, "sp_a_head_post", "wavy_straight", cl, single_valued=True)
 
         if subj == "fontanelle":
             if re.search(r"无囟|囟缺|缺囟", cl):
@@ -787,6 +922,21 @@ def extract_alate(text: str, collect_ev: bool = False) -> tuple[dict[str, list[s
                 record(out, ev, "sp_a_pronotum_post", "concave_notched", cl, single_valued=True)
             elif re.search(r"后缘[^，；。]{0,10}(?:平直|直|圆弧|宽圆|无凹缺|不凹)", cl):
                 record(out, ev, "sp_a_pronotum_post", "straight_convex", cl, single_valued=True)
+
+            if re.search(r"宽于头|大于头宽", cl):
+                record(out, ev, "sp_a_pronotum_vs_head_w", "wider", cl, single_valued=True)
+            elif re.search(r"窄于头|窄于连复眼的头|小于头宽", cl):
+                record(out, ev, "sp_a_pronotum_vs_head_w", "narrower", cl, single_valued=True)
+            elif re.search(r"与(?:连眼)?头(?:宽)?(?:近|几)?等宽|宽几与.*头宽相等", cl):
+                record(out, ev, "sp_a_pronotum_vs_head_w", "subequal", cl, single_valued=True)
+
+        if subj == "femur" or re.search(r"(?:股节|腿节).*(?:胫节)|足(?:淡黄|黄色|深褐|黑褐|褐色)", cl):
+            if re.search(r"(?:股节|腿节)[^，；。]{0,6}(?:深褐|黑褐|暗褐|褐色|棕褐|乌贼褐)[^。]{0,12}胫节[^，；。]{0,6}(?:淡黄|黄色|浅黄|淡褐)", cl):
+                record(out, ev, "sp_a_leg_color", "bicolored_femur_dark", cl, single_valued=True)
+            elif re.search(r"(?:足|股节|腿节)[^，；。]{0,6}(?:深褐|黑褐|暗褐|褐色|乌贼褐|带褐)", cl):
+                record(out, ev, "sp_a_leg_color", "all_dark_brown", cl, single_valued=True)
+            elif re.search(r"(?:足|股节|腿节)[^，；。]{0,6}(?:淡黄|浅黄|黄色|黄白|乳白)", cl):
+                record(out, ev, "sp_a_leg_color", "all_pale_yellow", cl, single_valued=True)
 
         if subj == "wing_scale":
             if re.search(r"大于后翅鳞|覆盖中胸|盖过中胸|大型|甚大", cl):
@@ -874,6 +1024,11 @@ def extract_worker(text: str, collect_ev: bool = False) -> tuple[dict[str, list[
             elif re.search(r"(?:臼齿板|磨板)[^，；。]{0,8}(?<![无不])(?:具|有)?(?:\d+|[一二三四五六七八九十]+)?(?:条)?(?:横)?脊", cl):
                 record(out, ev, "sp_w_mandible_molar", "ridged", cl, single_valued=True)
 
+            if re.search(r"副缘齿[^，；。]{0,14}(?:分离|明显缺刻|隔开)", cl):
+                record(out, ev, "sp_w_left_m3_molar", "separated_notch", cl, single_valued=True)
+            elif re.search(r"副缘齿[^，；。]{0,14}(?:相接|触及|紧贴|遮挡|隐藏|重叠)", cl):
+                record(out, ev, "sp_w_left_m3_molar", "touching_hidden", cl, single_valued=True)
+
         if subj == "pronotum":
             if re.search(r"(?<![不非])(?:马鞍形|鞍形)", cl):
                 record(out, ev, "sp_w_pronotum_shape", "saddle", cl, single_valued=True)
@@ -886,16 +1041,44 @@ def extract_worker(text: str, collect_ev: bool = False) -> tuple[dict[str, list[
                 record(out, ev, "sp_w_pronotum_ant", "smooth", cl, single_valued=True)
 
         if subj == "fore_tibia":
-            if re.search(r"不膨大|细长|纤细", cl):
+            if re.search(r"不膨大|几乎不膨大|细长|纤细", cl):
                 record(out, ev, "sp_w_fore_tibia", "slender", cl, single_valued=True)
-            elif re.search(r"(?<![不无])(?:膨大|粗壮|增粗|明显膨大)", cl):
+            elif re.search(r"(?<![不无乎])(?:膨大|粗壮|增粗|明显膨大|弱膨大|中度膨大)", cl):
                 record(out, ev, "sp_w_fore_tibia", "inflated", cl, single_valued=True)
+
+            if re.search(r"第三端距[^，；。]{0,8}(?:退化|缺失|甚小|极小|不显|缺如)", cl):
+                record(out, ev, "sp_w_fore_tibia_spur3", "reduced_absent", cl, single_valued=True)
+            elif re.search(r"第三端距[^，；。]{0,8}(?:明显|发达|完整|存在|清晰)", cl):
+                record(out, ev, "sp_w_fore_tibia_spur3", "distinct", cl, single_valued=True)
 
         if subj == "enteric_valve":
             if re.search(r"无刺|不具刺|简单膜质|无骨化", cl):
                 record(out, ev, "sp_w_enteric_valve", "unarmed_simple", cl, single_valued=True)
-            elif re.search(r"(?<![无不])(?:具刺|有刺|强刺|刺状|骨化鳞|强骨化|棘刺)", cl):
+            elif re.search(r"(?<![无不])(?:具刺|有刺|强刺|刺状|骨化鳞|强骨化|棘刺|锥刺)", cl):
                 record(out, ev, "sp_w_enteric_valve", "spiny_armed", cl, single_valued=True)
+
+            if re.search(r"(?:腹侧位|腹位|近腹位)", cl):
+                record(out, ev, "sp_w_ev_position", "ventral_ventrolateral", cl, single_valued=True)
+            elif re.search(r"(?:背侧位|背位|近背位)", cl):
+                record(out, ev, "sp_w_ev_position", "dorsal_dorsolateral", cl, single_valued=True)
+            elif re.search(r"(?:左侧位|体左侧|侧位)", cl):
+                record(out, ev, "sp_w_ev_position", "lateral_left", cl, single_valued=True)
+
+            if re.search(r"三叶状", cl):
+                record(out, ev, "sp_w_ev_seating", "trilobed", cl, single_valued=True)
+            elif re.search(r"二叶状|两叶状|简单环状|无叶", cl):
+                record(out, ev, "sp_w_ev_seating", "bilobed_simple", cl, single_valued=True)
+
+            if re.search(r"中肠.*后肠.*重叠|混合段|具混合段", cl):
+                record(out, ev, "sp_w_midgut_junction", "overlapping_mixed", cl, single_valued=True)
+            elif re.search(r"交界[^，；。]{0,8}(?:斜向|横向|近横向|无重叠)", cl):
+                record(out, ev, "sp_w_midgut_junction", "transverse_oblique", cl, single_valued=True)
+
+        if re.search(r"腹部.*(?:开裂|自爆)", cl):
+            if re.search(r"未见开裂|不开裂|无开裂", cl):
+                record(out, ev, "sp_w_dehiscence", "absent", cl, single_valued=True)
+            elif re.search(r"(?<![未无不])(?:开裂|自爆)", cl):
+                record(out, ev, "sp_w_dehiscence", "present", cl, single_valued=True)
 
     return out, ev or {}
 
@@ -982,9 +1165,20 @@ def build_all(collect_ev: bool = False) -> tuple[dict[str, dict[str, dict[str, l
         slug = p.stem
         doc = json.loads(p.read_text(encoding="utf-8"))
         for sec in doc.get("sections", []):
-            caste = CASTE_MAP.get(sec.get("label", "").strip())
+            lbl = sec.get("label", "").strip()
+            txt = str(sec.get("text", ""))
+            caste = CASTE_MAP.get(lbl)
             if caste:
-                process_section(slug, caste, str(sec.get("text", "")))
+                process_section(slug, caste, txt)
+            elif lbl == "鉴别要点" and txt:
+                # Safely harvest self-describing dehiscence statements from diagnosis
+                for sent in re.split(r"[。！？\n]+", txt):
+                    if not sent or COMPARISON_SENT_RE.search(sent):
+                        continue
+                    if re.search(r"工蚁腹部.*(?:未见开裂|不开裂|无开裂)", sent):
+                        merge_caste(slug, "worker", {"sp_w_dehiscence": ["absent"]}, {"sp_w_dehiscence": [("absent", sent.strip())]})
+                    elif re.search(r"工蚁腹部.*(?<![未无不])(?:开裂|自爆)", sent):
+                        merge_caste(slug, "worker", {"sp_w_dehiscence": ["present"]}, {"sp_w_dehiscence": [("present", sent.strip())]})
 
     for p in sorted(FAUNA_SP_DIR.rglob("*.json")):
         slug = p.stem
