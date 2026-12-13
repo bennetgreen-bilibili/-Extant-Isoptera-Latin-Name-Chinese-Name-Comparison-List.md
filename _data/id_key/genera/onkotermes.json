@@ -1,0 +1,20 @@
+{
+  "genus_id": "onkotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0573"
+  ],
+  "notes": {
+    "zh-CN": "工蚁前伸型混合节可透腹壁观察；兵蚁上颚刃部弯曲程度变异大"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "rod_curved"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ]
+  },
+  "subfamily_id": "microcerotermitinae"
+}

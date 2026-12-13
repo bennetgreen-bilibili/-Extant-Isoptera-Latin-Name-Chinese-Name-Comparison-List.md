@@ -1,0 +1,31 @@
+{
+  "genus_id": "paracapritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0067"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突尖而上翘、上颚不对称端部钩状；触角 14 节，端距 3:2:2"
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_mandible_form": [
+      "asymmetric_hook"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

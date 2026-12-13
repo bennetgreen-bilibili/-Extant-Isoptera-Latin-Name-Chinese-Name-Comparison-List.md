@@ -1,0 +1,38 @@
+{
+  "genus_id": "acanthotermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁大中小三型；触角 17–20 节；前胸背板前缘具刺"
+  },
+  "traits": {
+    "s_head_shape": [
+      "ovoid_rounded"
+    ],
+    "s_polymorphism": [
+      "trimorphic"
+    ],
+    "s_mandible_form": [
+      "stout_curved"
+    ],
+    "s_antennal_count": [
+      17,
+      20
+    ],
+    "s_fontanelle": [
+      "present"
+    ],
+    "w_antennal_count": [
+      17,
+      21
+    ],
+    "a_antennal_count": [
+      20,
+      23
+    ]
+  },
+  "subfamily_id": "macrotermitinae"
+}

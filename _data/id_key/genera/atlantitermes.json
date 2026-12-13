@@ -1,0 +1,26 @@
+{
+  "genus_id": "atlantitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0084"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头触角后变细、后部球状，鼻锥形，上颚无端尖"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "micro_only"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

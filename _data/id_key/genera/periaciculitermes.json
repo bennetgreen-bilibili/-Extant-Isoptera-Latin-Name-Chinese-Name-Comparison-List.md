@@ -1,0 +1,36 @@
+{
+  "genus_id": "periaciculitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头卵圆前窄后宽、象鼻平直细长、上颚钝凸无尖刺；触角 12 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "oval"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "short_blunt"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

@@ -1,0 +1,32 @@
+{
+  "genus_id": "protermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头两侧平行、左上颚 3 齿；触角 14–17 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular_parallel"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "s_antennal_count": [
+      14,
+      17
+    ],
+    "w_antennal_count": [
+      16,
+      17
+    ],
+    "a_antennal_count": [
+      19,
+      19
+    ]
+  },
+  "subfamily_id": "macrotermitinae"
+}

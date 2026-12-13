@@ -1,0 +1,31 @@
+{
+  "genus_id": "uncitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0072"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头背视圆、额管与头基近等长成 45°、上颚钩状；触角 15 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round_ovoid"
+    ],
+    "s_nasus": [
+      "medium_cone"
+    ],
+    "s_mandible_form": [
+      "hook"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

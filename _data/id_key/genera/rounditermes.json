@@ -1,0 +1,33 @@
+{
+  "genus_id": "rounditermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0060"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头深褐圆形长宽相等、触角水平后不缢缩、鼻锥形略上翘；触角恒 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

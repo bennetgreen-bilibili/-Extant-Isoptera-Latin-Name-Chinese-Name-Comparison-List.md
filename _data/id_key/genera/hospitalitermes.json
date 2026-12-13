@@ -1,0 +1,28 @@
+{
+  "genus_id": "hospitalitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁象鼻细、上颚退化尖刺甚长；触角 14 节且第 3 节不短于第 4 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "long_conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

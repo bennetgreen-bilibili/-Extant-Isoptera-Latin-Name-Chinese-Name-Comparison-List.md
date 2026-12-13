@@ -1,0 +1,23 @@
+{
+  "genus_id": "rotunditermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚具端突、头正圆、触角窝后不缢缩、鼻短圆柱形"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_nasus": [
+      "short_conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

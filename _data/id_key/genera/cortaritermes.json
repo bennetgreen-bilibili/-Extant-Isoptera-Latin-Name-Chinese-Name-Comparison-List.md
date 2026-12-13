@@ -1,0 +1,17 @@
+{
+  "genus_id": "cortaritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0048"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头黄褐、鼻与头顶密布极短毛"
+  },
+  "traits": {
+    "s_setae": [
+      "micro_only"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

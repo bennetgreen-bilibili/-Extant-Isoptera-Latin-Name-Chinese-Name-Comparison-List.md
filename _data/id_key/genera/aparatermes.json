@@ -16,6 +16,12 @@
     ],
     "s_presence": [
       "absent"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
     ]
   }
 }

@@ -1,0 +1,22 @@
+{
+  "genus_id": "coatitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0090",
+    "S0048",
+    "S0087"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁鼻背面观极宽锥形、基部宽超过头宽 1/3，头顶多长刚毛"
+  },
+  "traits": {
+    "s_nasus": [
+      "broad_conical"
+    ],
+    "s_setae": [
+      "many_long"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

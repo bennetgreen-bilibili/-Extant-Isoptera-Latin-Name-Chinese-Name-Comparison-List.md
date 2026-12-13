@@ -1,0 +1,28 @@
+{
+  "genus_id": "synhamitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长方形、上颚短具 1 枚后指齿；触角 13–14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_mandible_form": [
+      "sickle_curved"
+    ],
+    "s_antennal_count": [
+      13,
+      14
+    ],
+    "w_antennal_count": [
+      13,
+      14
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

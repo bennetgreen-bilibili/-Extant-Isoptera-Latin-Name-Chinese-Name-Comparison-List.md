@@ -1,0 +1,20 @@
+{
+  "genus_id": "proboscitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0075"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头前部延伸成非常大而显著的鼻状突，头两侧圆"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_nasus": [
+      "large"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

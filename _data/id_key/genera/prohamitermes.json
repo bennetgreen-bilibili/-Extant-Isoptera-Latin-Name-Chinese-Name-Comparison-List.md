@@ -1,0 +1,35 @@
+{
+  "genus_id": "prohamitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头卵形、囟极弱，上颚镰状中部各 2 小齿；触角 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "ovoid"
+    ],
+    "s_mandible_form": [
+      "sickle_curved"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "s_fontanelle": [
+      "inconspicuous"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

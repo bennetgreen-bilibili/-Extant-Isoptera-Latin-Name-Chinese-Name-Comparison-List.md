@@ -1,0 +1,32 @@
+{
+  "genus_id": "procapritermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长矩形无额突、上颚细杆状不对称；触角 14 节，工蚁 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "elongate_rectangular"
+    ],
+    "s_mandible_form": [
+      "slender_rod"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

@@ -1,0 +1,23 @@
+{
+  "genus_id": "cyrilliotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0068",
+    "S0023",
+    "S0072",
+    "S0077"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额管长圆柱形具横脊、端部环状，上颚端齿退化"
+  },
+  "traits": {
+    "s_nasus": [
+      "long_tube"
+    ],
+    "s_mandible_form": [
+      "molar_expanded"
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

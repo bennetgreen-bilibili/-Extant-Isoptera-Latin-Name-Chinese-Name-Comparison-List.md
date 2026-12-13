@@ -1,0 +1,30 @@
+{
+  "genus_id": "microcerotermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头壳长方形厚实、上颚长镰刀状内缘锯齿；有翅成虫单眼与复眼稍有距离、端距 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular_thick"
+    ],
+    "s_mandible_form": [
+      "sickle_serrate"
+    ],
+    "s_antennal_count": [
+      12,
+      13
+    ],
+    "a_ocellus_eye": [
+      "separated"
+    ],
+    "a_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "microcerotermitinae"
+}

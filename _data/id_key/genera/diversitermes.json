@@ -1,0 +1,27 @@
+{
+  "genus_id": "diversitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁三型：大型兵鼻狭、中小型兵头哑铃状缢缩；触角 13 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_polymorphism": [
+      "trimorphic"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

@@ -1,0 +1,38 @@
+{
+  "genus_id": "capritermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头细长矩形、上颚 Capritermes 型不对称弯曲；触角 13–16 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "elongate_rectangular"
+    ],
+    "s_labrum": [
+      "elongate"
+    ],
+    "s_mandible_form": [
+      "asymmetric_hook"
+    ],
+    "s_antennal_count": [
+      13,
+      16
+    ],
+    "w_antennal_count": [
+      13,
+      15
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      17
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

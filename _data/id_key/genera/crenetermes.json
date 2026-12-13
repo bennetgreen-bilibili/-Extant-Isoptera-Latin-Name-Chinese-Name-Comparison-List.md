@@ -1,0 +1,38 @@
+{
+  "genus_id": "crenetermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头矩形、上唇近方形具沟、上颚 Termes 式；触角 15 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "square_grooved"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ],
+    "a_antennal_count": [
+      16,
+      16
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

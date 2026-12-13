@@ -1,0 +1,37 @@
+{
+  "genus_id": "pericapritermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长方形背缘平、左颚端钝不成钩、上唇侧角尖短；触角 13–16 节，胫距 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_mandible_form": [
+      "twisted_hook"
+    ],
+    "s_labrum": [
+      "pin_needle"
+    ],
+    "s_antennal_count": [
+      13,
+      16
+    ],
+    "s_fontanelle": [
+      "small"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "a_antennal_count": [
+      14,
+      15
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

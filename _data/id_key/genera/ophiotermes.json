@@ -1,0 +1,27 @@
+{
+  "genus_id": "ophiotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0075",
+    "S0100"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚中部肘弯、上唇二叶，前胫 3 端刺"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "bilobed"
+    ],
+    "s_mandible_form": [
+      "elbow"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

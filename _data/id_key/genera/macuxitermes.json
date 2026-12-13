@@ -1,0 +1,31 @@
+{
+  "genus_id": "macuxitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0078",
+    "S0072"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁二型，头前部收狭为粗壮锥形象鼻，鼻端远超上颚；触角 15 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round_ovoid"
+    ],
+    "s_nasus": [
+      "short_broad_cone"
+    ],
+    "s_mandible_form": [
+      "strong_incurved"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

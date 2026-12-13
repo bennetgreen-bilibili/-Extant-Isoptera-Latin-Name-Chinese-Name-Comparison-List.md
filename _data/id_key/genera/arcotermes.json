@@ -1,0 +1,27 @@
+{
+  "genus_id": "arcotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头梨形、鼻管状端部无尖刺；触角 12–13 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "pear_shaped"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "short_blunt"
+    ],
+    "s_antennal_count": [
+      12,
+      13
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

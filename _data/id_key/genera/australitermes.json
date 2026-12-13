@@ -1,0 +1,21 @@
+{
+  "genus_id": "australitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0081"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头有一小收缩，前胸背板前叶呈近直角；有翅成虫触角 15 节"
+  },
+  "traits": {
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

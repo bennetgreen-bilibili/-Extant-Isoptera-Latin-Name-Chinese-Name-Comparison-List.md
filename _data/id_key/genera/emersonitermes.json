@@ -1,0 +1,34 @@
+{
+  "genus_id": "emersonitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0104"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头乳白梨形、鼻管红褐细长锥状、上颚退化无刺；触角 14 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "pear_shaped"
+    ],
+    "s_nasus": [
+      "long_conical"
+    ],
+    "s_mandible_form": [
+      "reduced_blunt"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      13,
+      13
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

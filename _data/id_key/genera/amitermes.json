@@ -1,0 +1,17 @@
+{
+  "genus_id": "amitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0101"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚弯曲、通常短于头长，基部内缘光滑"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "sickle_curved"
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

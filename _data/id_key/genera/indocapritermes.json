@@ -1,0 +1,24 @@
+{
+  "genus_id": "indocapritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0029"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上唇前侧角微小细弱、基部窄；触角 14 节"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "twisted_hook"
+    ],
+    "s_labrum": [
+      "tiny"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

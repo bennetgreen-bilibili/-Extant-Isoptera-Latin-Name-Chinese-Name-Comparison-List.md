@@ -1,0 +1,31 @@
+{
+  "genus_id": "orthognathotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长方形、额隆与囟均缺，上颚左右对称中部具齿；触角 15 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_mandible_form": [
+      "rod_straight"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ],
+    "s_fontanelle": [
+      "absent"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

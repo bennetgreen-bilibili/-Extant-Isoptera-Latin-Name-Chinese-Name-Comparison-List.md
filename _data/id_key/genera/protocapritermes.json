@@ -1,0 +1,20 @@
+{
+  "genus_id": "protocapritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突极不显著、上唇长明显大于宽、上颚略不规则弯曲"
+  },
+  "traits": {
+    "s_frontal": [
+      "rudimentary_or_absent"
+    ],
+    "s_labrum": [
+      "elongate"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

@@ -1,0 +1,22 @@
+{
+  "genus_id": "embiratermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0068",
+    "S0077",
+    "S0072"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头延长近长方形、上颚穿刺型末端锐尖、前足基节腹缘具突起"
+  },
+  "traits": {
+    "s_head_shape": [
+      "elongate_rectangular"
+    ],
+    "s_mandible_form": [
+      "piercing"
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

@@ -1,0 +1,34 @@
+{
+  "genus_id": "ngauratermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0096"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁二型、上颚具明显齿突、象鼻基部狭窄近圆柱形；触角 13 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

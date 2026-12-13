@@ -1,0 +1,37 @@
+{
+  "genus_id": "sinonasutitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁二型（个别三型）、头宽圆宽大于长、象鼻黄色带褐、上颚尖刺极小；大兵触角 13 节小兵 12 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "short_blunt"
+    ],
+    "s_polymorphism": [
+      "mono_or_dimorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      13
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

@@ -1,0 +1,21 @@
+{
+  "genus_id": "paraconvexitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0057"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁象鼻锥形；触角 11 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ],
+    "s_antennal_count": [
+      11,
+      11
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

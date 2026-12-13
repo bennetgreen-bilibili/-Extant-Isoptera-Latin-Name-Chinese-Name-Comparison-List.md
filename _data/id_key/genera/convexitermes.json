@@ -1,0 +1,24 @@
+{
+  "genus_id": "convexitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁小型、上颚无尖部、鼻短粗锥形；触角 11 节，额部轮廓凸"
+  },
+  "traits": {
+    "s_nasus": [
+      "short_conical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_antennal_count": [
+      11,
+      11
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

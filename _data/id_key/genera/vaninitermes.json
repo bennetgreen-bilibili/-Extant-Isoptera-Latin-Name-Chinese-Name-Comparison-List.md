@@ -1,0 +1,24 @@
+{
+  "genus_id": "vaninitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0068"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头近长方形、鼻圆锥形中等大小；工蚁触角 13 或 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "subrectangular"
+    ],
+    "s_nasus": [
+      "medium_cone"
+    ],
+    "w_antennal_count": [
+      13,
+      14
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

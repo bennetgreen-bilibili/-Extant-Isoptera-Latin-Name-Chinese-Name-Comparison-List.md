@@ -1,0 +1,24 @@
+{
+  "genus_id": "lacessititermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁鼻相对狭锥形、头常缢缩、触角 14 节且第 3 节短于第 4 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

@@ -1,0 +1,30 @@
+{
+  "genus_id": "tenuirostritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、上颚具端突、头触角窝后哑铃状缢缩、鼻窄圆柱形；触角 11–12 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      11,
+      12
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

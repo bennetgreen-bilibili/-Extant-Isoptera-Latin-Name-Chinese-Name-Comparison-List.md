@@ -1,0 +1,13 @@
+{
+  "genus_id": "caribitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0486"
+  ],
+  "notes": {
+    "zh-CN": "单型属，头壳触角后微缢"
+  },
+  "traits": {},
+  "subfamily_id": "nasutitermitinae"
+}

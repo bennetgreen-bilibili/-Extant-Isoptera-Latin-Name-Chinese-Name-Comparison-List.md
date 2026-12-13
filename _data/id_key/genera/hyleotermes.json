@@ -1,0 +1,44 @@
+{
+  "genus_id": "hyleotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0031"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头卵形无缢缩、鼻细长圆柱形、单型；触角 12 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "oval"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_setae": [
+      "micro_only"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "w_antennal_count": [
+      13,
+      13
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

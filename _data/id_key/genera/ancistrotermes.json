@@ -1,0 +1,27 @@
+{
+  "genus_id": "ancistrotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁二型，头近圆形、上颚前段细弯；触角 15–16 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "near_round"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_mandible_form": [
+      "slender_incurved"
+    ],
+    "s_antennal_count": [
+      15,
+      16
+    ]
+  },
+  "subfamily_id": "macrotermitinae"
+}

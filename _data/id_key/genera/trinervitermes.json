@@ -1,0 +1,30 @@
+{
+  "genus_id": "trinervitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁多数二型、鼻圆柱形至粗锥形、上颚端突通常消失、大兵头触角窝后完全不缢缩"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "micro_only"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "a_antennal_count": [
+      15,
+      16
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

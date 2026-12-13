@@ -1,0 +1,23 @@
+{
+  "genus_id": "noirotitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0077",
+    "S0068",
+    "S0072"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头后部具四个角状突起，上颚穿刺型；有翅成虫触角 15 节"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "piercing"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

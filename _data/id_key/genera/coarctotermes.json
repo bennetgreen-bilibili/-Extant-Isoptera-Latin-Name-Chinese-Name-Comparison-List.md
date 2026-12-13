@@ -1,0 +1,24 @@
+{
+  "genus_id": "coarctotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0075"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头红黄褐、中部显著缢缩，上颚具极小点；触角 13 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

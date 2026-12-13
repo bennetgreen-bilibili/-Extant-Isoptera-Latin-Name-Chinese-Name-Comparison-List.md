@@ -1,0 +1,28 @@
+{
+  "genus_id": "diwaitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0049"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁完全鼻型、头触角窝后不缢缩、单型；触角 11–12 节"
+  },
+  "traits": {
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      11,
+      12
+    ],
+    "w_antennal_count": [
+      12,
+      13
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

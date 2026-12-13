@@ -1,0 +1,26 @@
+{
+  "genus_id": "paracurvitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0068",
+    "S0023",
+    "S0072",
+    "S0077"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头近方形、额管圆锥形较短，上颚穿刺型"
+  },
+  "traits": {
+    "s_head_shape": [
+      "subrectangular"
+    ],
+    "s_nasus": [
+      "short_broad_cone"
+    ],
+    "s_mandible_form": [
+      "piercing"
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

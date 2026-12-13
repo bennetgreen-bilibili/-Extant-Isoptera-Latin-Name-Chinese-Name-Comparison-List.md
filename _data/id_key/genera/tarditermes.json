@@ -1,0 +1,40 @@
+{
+  "genus_id": "tarditermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、鼻长粗锥形、上颚无尖、头不缢缩背视圆角矩形；触角 13 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_nasus": [
+      "long_conical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "micro_only"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "a_antennal_count": [
+      14,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

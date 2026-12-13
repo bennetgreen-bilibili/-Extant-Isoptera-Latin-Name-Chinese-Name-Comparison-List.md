@@ -1,0 +1,28 @@
+{
+  "genus_id": "afrosubulitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047",
+    "S0059"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁鼻细圆柱形端部细尖，退化上颚无端突；触角 12 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

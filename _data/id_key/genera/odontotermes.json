@@ -1,0 +1,31 @@
+{
+  "genus_id": "odontotermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头卵圆形前端变窄、左上颚一枚大尖齿；触角 15–18 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "ovoid_rounded"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "s_antennal_count": [
+      15,
+      18
+    ],
+    "s_fontanelle": [
+      "inconspicuous"
+    ],
+    "a_antennal_count": [
+      19,
+      19
+    ]
+  },
+  "subfamily_id": "macrotermitinae"
+}

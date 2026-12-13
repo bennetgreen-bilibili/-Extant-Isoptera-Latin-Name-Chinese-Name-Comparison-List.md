@@ -1,0 +1,25 @@
+{
+  "genus_id": "ceylonitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0089"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁鼻长为头长 2/3、很窄圆柱形直；触角 12 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

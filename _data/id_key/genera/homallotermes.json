@@ -1,0 +1,21 @@
+{
+  "genus_id": "homallotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0029"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚细弱、中部弱弯，左颚中度扭转；触角 13 节"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "twisted_hook"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

@@ -1,0 +1,31 @@
+{
+  "genus_id": "synacanthotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长形两侧平行、无眼；触角 15 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular_parallel"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ],
+    "s_fontanelle": [
+      "absent_or_obscure"
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "macrotermitinae"
+}

@@ -1,0 +1,24 @@
+{
+  "genus_id": "subulitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚完全无端突、鼻窄圆柱形、头触角窝后不缢缩；触角 11–12 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_antennal_count": [
+      11,
+      12
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

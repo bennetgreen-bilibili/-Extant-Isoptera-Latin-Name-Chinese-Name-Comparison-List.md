@@ -1,0 +1,25 @@
+{
+  "genus_id": "microtermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长卵形前窄后宽；触角 14 节；有翅成虫 15 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "elongated_narrowing"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "macrotermitinae"
+}

@@ -1,0 +1,20 @@
+{
+  "genus_id": "cornicapritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0040"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额部锥状突前指，上颚不对称更强"
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_mandible_form": [
+      "asymmetric_hook"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

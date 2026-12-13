@@ -1,0 +1,28 @@
+{
+  "genus_id": "mapinguaritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0072"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头背视卵形、额管圆锥形约头基 4/5；触角 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round_ovoid"
+    ],
+    "s_nasus": [
+      "medium_cone"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

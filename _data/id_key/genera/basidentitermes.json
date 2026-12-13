@@ -1,0 +1,24 @@
+{
+  "genus_id": "basidentitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0075",
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚军刀状略长于头壳，上唇前缘圆弧"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "rounded"
+    ],
+    "s_mandible_form": [
+      "sabre"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

@@ -1,0 +1,26 @@
+{
+  "genus_id": "spinitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突大、两侧各一瘤突、上唇宽大于长、上颚粗壮略呈刀状"
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "present"
+    ],
+    "s_labrum": [
+      "short_wide"
+    ],
+    "s_mandible_form": [
+      "stout_blade"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

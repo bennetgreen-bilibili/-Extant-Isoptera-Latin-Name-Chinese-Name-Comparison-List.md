@@ -1,0 +1,24 @@
+{
+  "genus_id": "fulleritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型或二型、鼻柱形或锥形，头触角后方缢缩程度多变；触角 12–13 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ],
+    "s_polymorphism": [
+      "mono_or_dimorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      13
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

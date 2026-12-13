@@ -1,0 +1,19 @@
+{
+  "genus_id": "ibitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0068",
+    "S0077",
+    "S0072"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁后唇基显著膨大（I. tellustris 例外），上颚无缘齿"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "straight_no_teeth"
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

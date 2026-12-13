@@ -1,0 +1,28 @@
+{
+  "genus_id": "globitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头短厚近圆，上颚细长端部钩状；触角至多 15 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_mandible_form": [
+      "hooked_acute"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ],
+    "a_antennal_count": [
+      15,
+      16
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

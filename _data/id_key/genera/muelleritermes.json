@@ -1,0 +1,24 @@
+{
+  "genus_id": "muelleritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0069"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁三型、头宽圆无触角后收缩，具一对退化单眼；工蚁触角 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_polymorphism": [
+      "trimorphic"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

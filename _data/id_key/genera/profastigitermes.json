@@ -1,0 +1,17 @@
+{
+  "genus_id": "profastigitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0100"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁后颏最窄处为一显著双尖突"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

@@ -1,0 +1,41 @@
+{
+  "genus_id": "syntermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、触角 19–20 节各节延长；前胸背板强鞍形前角刺状；前胫 3 端刺"
+  },
+  "traits": {
+    "s_head_shape": [
+      "tapered_wide"
+    ],
+    "s_nasus": [
+      "long_tube"
+    ],
+    "s_mandible_form": [
+      "sickle_curved"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      19,
+      20
+    ],
+    "w_antennal_count": [
+      19,
+      20
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "a_antennal_count": [
+      20,
+      21
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

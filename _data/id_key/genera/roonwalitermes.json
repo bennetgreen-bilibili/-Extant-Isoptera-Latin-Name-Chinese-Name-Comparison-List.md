@@ -1,0 +1,37 @@
+{
+  "genus_id": "roonwalitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0104"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁二型：大兵头圆球状鼻管长圆柱形、小兵头梨形；触角大兵 13 节、小兵 11–12 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "reduced_blunt"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_antennal_count": [
+      11,
+      13
+    ],
+    "w_antennal_count": [
+      13,
+      13
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

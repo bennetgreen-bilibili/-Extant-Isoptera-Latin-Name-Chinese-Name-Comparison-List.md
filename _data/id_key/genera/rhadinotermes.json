@@ -1,0 +1,37 @@
+{
+  "genus_id": "rhadinotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、鼻锥形、上颚具小尖、头触角窝后锐利缢缩；触角 12 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

@@ -1,0 +1,20 @@
+{
+  "genus_id": "occultitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0081"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁二型、上颚无端尖；工蚁左颚指数 0.68"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

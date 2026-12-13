@@ -1,0 +1,23 @@
+{
+  "genus_id": "tumulitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚具端突、头触角窝后不缢缩、鼻长而窄锥形至圆柱形、头卵形"
+  },
+  "traits": {
+    "s_head_shape": [
+      "oval"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

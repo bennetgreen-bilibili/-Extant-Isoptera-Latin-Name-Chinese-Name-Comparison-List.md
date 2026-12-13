@@ -1,0 +1,30 @@
+{
+  "genus_id": "genuotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0079"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头近长方形具额突、上颚近端 1/3 肘弯远端锯齿刃；端距 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "subrectangular"
+    ],
+    "s_nasus": [
+      "frontal_projection"
+    ],
+    "s_mandible_form": [
+      "elbow_serrate"
+    ],
+    "w_antennal_count": [
+      14,
+      15
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

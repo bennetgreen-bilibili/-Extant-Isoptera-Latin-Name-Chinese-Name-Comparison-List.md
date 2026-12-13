@@ -1,0 +1,37 @@
+{
+  "genus_id": "acangaobitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0023"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头近方形、额管圆锥形长于上唇、上颚刺吸式；触角 14 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "subrectangular"
+    ],
+    "s_nasus": [
+      "long_tube"
+    ],
+    "s_mandible_form": [
+      "piercing"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

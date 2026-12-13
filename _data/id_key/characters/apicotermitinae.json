@@ -79,9 +79,9 @@
       "type": "categorical",
       "group": "w_caste_legs",
       "label": {
-        "zh-CN": "工蚁前足胫节膨大程度",
-        "en": "Worker fore tibia inflation",
-        "es": "Engrosamiento de la tibia anterior"
+        "zh-CN": "工蚁前足胫节形态",
+        "en": "Worker fore tibia shape",
+        "es": "Forma de la tibia anterior"
       },
       "states": [
         {
@@ -101,6 +101,12 @@
           "zh-CN": "细长、不膨大",
           "en": "Slender, not inflated",
           "es": "Delgada, no engrosada"
+        },
+        {
+          "id": "scooped",
+          "zh-CN": "具长勺状凹槽",
+          "en": "Long scooped excavation",
+          "es": "Excavación larga en cuchara"
         }
       ]
     },

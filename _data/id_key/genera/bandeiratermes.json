@@ -1,0 +1,21 @@
+{
+  "genus_id": "bandeiratermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0068"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长方形至近长方形；工蚁触角 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

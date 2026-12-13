@@ -1,0 +1,37 @@
+{
+  "genus_id": "nasopilotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0003"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁二型：大兵头近圆鼻短于头宽，小兵头长梨形鼻长于头宽；触角 12–13 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "pear_shaped"
+    ],
+    "s_nasus": [
+      "short_conical"
+    ],
+    "s_mandible_form": [
+      "short_blunt"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      13
+    ],
+    "w_antennal_count": [
+      13,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

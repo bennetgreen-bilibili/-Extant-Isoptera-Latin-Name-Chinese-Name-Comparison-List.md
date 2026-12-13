@@ -1,0 +1,24 @@
+{
+  "genus_id": "velocitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁具两级、上颚具端突；触角 14 节"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

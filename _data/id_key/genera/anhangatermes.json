@@ -1,0 +1,34 @@
+{
+  "genus_id": "anhangatermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0088"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头宽圆、鼻长圆锥柱状，退化上颚无端尖；触角 13 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

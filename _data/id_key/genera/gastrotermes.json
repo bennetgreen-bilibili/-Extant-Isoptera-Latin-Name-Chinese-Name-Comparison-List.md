@@ -15,6 +15,12 @@
     ],
     "s_presence": [
       "absent"
+    ],
+    "w_mixed_segment": [
+      "simple_transverse"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
     ]
   }
 }

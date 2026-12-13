@@ -1,0 +1,31 @@
+{
+  "genus_id": "euscaiotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0104"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头近长方形、上颚粗壮端部内弯；触角 17 节，工蚁 19 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular_parallel"
+    ],
+    "s_mandible_form": [
+      "stout_curved"
+    ],
+    "s_antennal_count": [
+      17,
+      17
+    ],
+    "w_antennal_count": [
+      19,
+      19
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "macrotermitinae"
+}

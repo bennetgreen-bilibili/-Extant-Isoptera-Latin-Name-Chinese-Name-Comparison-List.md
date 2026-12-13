@@ -1,0 +1,37 @@
+{
+  "genus_id": "rinacapritermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0029"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上唇近直、侧突宽基粗壮，内颚不对称粗壮；触角 15 节，端距 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_mandible_form": [
+      "short_asymmetric"
+    ],
+    "s_labrum": [
+      "broad_long"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ],
+    "s_fontanelle": [
+      "slit"
+    ],
+    "w_antennal_count": [
+      14,
+      15
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

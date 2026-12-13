@@ -1,0 +1,34 @@
+{
+  "genus_id": "macrotermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁常大小二型或三型；头两侧平行或前部收窄，囟点状；触角 17 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular_parallel"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "s_antennal_count": [
+      17,
+      17
+    ],
+    "s_fontanelle": [
+      "present"
+    ],
+    "a_antennal_count": [
+      19,
+      19
+    ]
+  },
+  "subfamily_id": "macrotermitinae"
+}

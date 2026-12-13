@@ -1,0 +1,30 @@
+{
+  "genus_id": "macrognathotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0107"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突发达、上颚极长而细；触角 14 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "present"
+    ],
+    "s_mandible_form": [
+      "long_slender"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

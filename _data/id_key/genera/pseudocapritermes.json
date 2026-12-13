@@ -1,0 +1,30 @@
+{
+  "genus_id": "pseudocapritermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长方形、左颚扭钩右颚如剑、上唇凹口浅平；触角 14 节，胫距 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_mandible_form": [
+      "twisted_hook"
+    ],
+    "s_labrum": [
+      "notched_shallow"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

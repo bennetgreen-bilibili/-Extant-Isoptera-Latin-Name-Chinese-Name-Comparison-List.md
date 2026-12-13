@@ -1,0 +1,28 @@
+{
+  "genus_id": "rhynchotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额管很长、上颚粗壮强弯中部具四角形齿；触角 14 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "long_tube"
+    ],
+    "s_mandible_form": [
+      "sickle_curved"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

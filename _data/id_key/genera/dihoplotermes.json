@@ -1,0 +1,30 @@
+{
+  "genus_id": "dihoplotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0026"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚不对称弹击式，颚髁上方两侧各 1 前侧刺；触角 14 节，端距 3:2:2"
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "present"
+    ],
+    "s_mandible_form": [
+      "asymmetric_snapping"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

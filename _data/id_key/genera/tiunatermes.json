@@ -1,0 +1,31 @@
+{
+  "genus_id": "tiunatermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0032"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、头宽阔无缢缩、鼻锥形基部宽、腹部骨片强烈硬化；触角 13 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

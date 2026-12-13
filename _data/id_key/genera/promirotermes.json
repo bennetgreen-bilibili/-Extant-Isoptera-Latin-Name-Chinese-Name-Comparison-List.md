@@ -1,0 +1,27 @@
+{
+  "genus_id": "promirotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0075"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头向前强烈收窄、上唇末端两尖、上颚细长弹击型"
+  },
+  "traits": {
+    "s_head_shape": [
+      "tapered_forward"
+    ],
+    "s_mandible_form": [
+      "rod_snapping"
+    ],
+    "s_labrum_apex": [
+      "bifid"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "promirotermitinae"
+}

@@ -1,0 +1,29 @@
+{
+  "genus_id": "ephelotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0329"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突发达、上唇较小具短尖、上颚背腹向弯曲强；端距 3:2:2 或 2:2:2"
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "absent"
+    ],
+    "s_labrum": [
+      "small_short_tip"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2_or_2_2_2"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

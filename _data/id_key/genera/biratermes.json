@@ -1,0 +1,17 @@
+{
+  "genus_id": "biratermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0068"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚刀状粗壮、前足基节光滑"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "blade_stout"
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

@@ -1,0 +1,17 @@
+{
+  "genus_id": "polyspathotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0073"
+  ],
+  "notes": {
+    "zh-CN": "工蚁肠瓣硬化铲状片或仅见于 PC3–PC5 末端，或六垫均具"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

@@ -1,0 +1,37 @@
+{
+  "genus_id": "megagnathotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0534"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头大、上唇短宽前缘浅凹、上颚直渐细具基齿；触角 15 节，端距 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "rounded"
+    ],
+    "s_mandible_form": [
+      "straight_tapered"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

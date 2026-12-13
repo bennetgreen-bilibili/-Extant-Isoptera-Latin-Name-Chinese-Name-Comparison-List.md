@@ -15,6 +15,15 @@
     ],
     "s_presence": [
       "absent"
+    ],
+    "w_antennal_count": [
+      "14"
+    ],
+    "a_antennal_count": [
+      "15"
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
     ]
   }
 }

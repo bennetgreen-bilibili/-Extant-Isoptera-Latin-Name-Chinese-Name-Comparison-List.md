@@ -1,0 +1,17 @@
+{
+  "genus_id": "ternicubitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0073"
+  ],
+  "notes": {
+    "zh-CN": "工蚁肠瓣为基本型，一级垫纺锤形或近长方形"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

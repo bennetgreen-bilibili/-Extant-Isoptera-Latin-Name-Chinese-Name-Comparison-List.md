@@ -1,0 +1,26 @@
+{
+  "genus_id": "grallatotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、鼻粗仅弱锥形端部急收，刚毛仅鼻端 4 根及成对毛"
+  },
+  "traits": {
+    "s_nasus": [
+      "broad_conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

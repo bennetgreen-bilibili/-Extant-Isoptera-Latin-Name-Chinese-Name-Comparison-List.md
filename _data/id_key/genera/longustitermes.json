@@ -15,6 +15,9 @@
     ],
     "s_presence": [
       "absent"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
     ]
   }
 }

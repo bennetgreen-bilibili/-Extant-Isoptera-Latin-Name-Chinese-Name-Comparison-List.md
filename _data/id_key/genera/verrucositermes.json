@@ -1,0 +1,31 @@
+{
+  "genus_id": "verrucositermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047",
+    "S0059"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、头密布小疣突、鼻基强烈膨大中部急剧缢缩、上颚无端突；触角 12–13 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      13
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

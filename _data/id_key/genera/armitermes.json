@@ -1,0 +1,35 @@
+{
+  "genus_id": "armitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头梨形、额管锥状或长或短、上颚强弯；触角 13–14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "pear_shaped"
+    ],
+    "s_nasus": [
+      "medium_cone"
+    ],
+    "s_mandible_form": [
+      "sickle_curved"
+    ],
+    "s_antennal_count": [
+      13,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      15
+    ],
+    "a_antennal_count": [
+      14,
+      15
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

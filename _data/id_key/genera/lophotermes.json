@@ -1,0 +1,33 @@
+{
+  "genus_id": "lophotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0107"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突与侧瘤发达、上颚粗壮长于头壳；触角 14 节，端距 3:2:2"
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "present"
+    ],
+    "s_labrum": [
+      "large"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

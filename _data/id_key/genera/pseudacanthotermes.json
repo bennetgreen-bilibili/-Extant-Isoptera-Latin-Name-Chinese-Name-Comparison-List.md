@@ -1,0 +1,31 @@
+{
+  "genus_id": "pseudacanthotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0075"
+  ],
+  "notes": {
+    "zh-CN": "大兵头矩形、左颚粗齿状；触角 19–21 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular_parallel"
+    ],
+    "s_mandible_form": [
+      "stout_curved"
+    ],
+    "s_antennal_count": [
+      19,
+      21
+    ],
+    "s_fontanelle": [
+      "present"
+    ],
+    "a_antennal_count": [
+      23,
+      23
+    ]
+  },
+  "subfamily_id": "macrotermitinae"
+}

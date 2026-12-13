@@ -1,0 +1,38 @@
+{
+  "genus_id": "cornitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头近矩形、额管端部额腺孔大；触角 13–15 节，胫节均 2 端刺"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_nasus": [
+      "long_tube"
+    ],
+    "s_mandible_form": [
+      "sickle_curved"
+    ],
+    "s_antennal_count": [
+      13,
+      15
+    ],
+    "w_antennal_count": [
+      14,
+      16
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      17
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

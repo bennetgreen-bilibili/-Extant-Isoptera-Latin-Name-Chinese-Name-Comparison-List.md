@@ -1,0 +1,200 @@
+{
+  "module_id": "microcerotermitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "microcerotermitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "锯白蚁亚科（Microcerotermitinae）分属专业性状",
+    "en": "Microcerotermitinae — Generic Diagnostic Characters",
+    "es": "Microcerotermitinae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "s_head",
+      "caste": "soldier",
+      "zh-CN": "兵蚁头壳",
+      "en": "Soldier head",
+      "es": "Cabeza del soldado"
+    },
+    {
+      "id": "s_mandibles",
+      "caste": "soldier",
+      "zh-CN": "兵蚁上颚",
+      "en": "Soldier mandibles",
+      "es": "Mandíbulas del soldado"
+    },
+    {
+      "id": "s_antennae",
+      "caste": "soldier",
+      "zh-CN": "兵蚁触角",
+      "en": "Soldier antennae",
+      "es": "Antenas del soldado"
+    },
+    {
+      "id": "a_ocellus",
+      "caste": "alate",
+      "zh-CN": "有翅成虫单眼与复眼",
+      "en": "Alate ocelli & eyes",
+      "es": "Ocelos y ojos del alado"
+    },
+    {
+      "id": "a_legs",
+      "caste": "alate",
+      "zh-CN": "有翅成虫足与距式",
+      "en": "Alate legs & spurs",
+      "es": "Patas y espolones del alado"
+    },
+    {
+      "id": "w_gut",
+      "caste": "worker",
+      "zh-CN": "工蚁消化道",
+      "en": "Worker gut",
+      "es": "Tubo digestivo de la obrera"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_head_shape",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_head",
+      "label": {
+        "zh-CN": "兵蚁头壳轮廓",
+        "en": "Soldier head shape",
+        "es": "Contorno de la cabeza"
+      },
+      "states": [
+        {
+          "id": "rectangular_thick",
+          "zh-CN": "长方形、厚实",
+          "en": "Rectangular, thick",
+          "es": "Rectangular, gruesa"
+        },
+        {
+          "id": "ovoid_rounded",
+          "zh-CN": "卵圆形",
+          "en": "Ovoid",
+          "es": "Ovoide"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_form",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_mandibles",
+      "label": {
+        "zh-CN": "兵蚁上颚形态",
+        "en": "Soldier mandible form",
+        "es": "Forma de las mandíbulas"
+      },
+      "states": [
+        {
+          "id": "sickle_serrate",
+          "zh-CN": "长镰刀状，内缘锯齿",
+          "en": "Long sickle, serrate inner edge",
+          "es": "Falciforme larga, borde interno aserrado"
+        },
+        {
+          "id": "rod_curved",
+          "zh-CN": "杆状，刃部微弯至强弯",
+          "en": "Rod-like, weakly to strongly curved",
+          "es": "En vara, curvada"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "s_antennae",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      },
+      "unit": "segments"
+    },
+    {
+      "id": "a_ocellus_eye",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "a_ocellus",
+      "label": {
+        "zh-CN": "有翅成虫单眼与复眼位置",
+        "en": "Alate ocellus–eye position",
+        "es": "Posición ocelo–ojo"
+      },
+      "states": [
+        {
+          "id": "separated",
+          "zh-CN": "单眼与复眼有距离",
+          "en": "Separated from eye",
+          "es": "Separado del ojo"
+        },
+        {
+          "id": "touching_close",
+          "zh-CN": "相接或极近",
+          "en": "Touching / very close",
+          "es": "Contiguo o muy próximo"
+        }
+      ]
+    },
+    {
+      "id": "a_tibial_spurs",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "a_legs",
+      "label": {
+        "zh-CN": "有翅成虫胫节端距式",
+        "en": "Alate tibial spur formula",
+        "es": "Fórmula de espolones"
+      },
+      "states": [
+        {
+          "id": "2_2_2",
+          "zh-CN": "2:2:2",
+          "en": "2:2:2",
+          "es": "2:2:2"
+        },
+        {
+          "id": "3_2_2",
+          "zh-CN": "3:2:2",
+          "en": "3:2:2",
+          "es": "3:2:2"
+        }
+      ]
+    },
+    {
+      "id": "w_mixed_segment",
+      "caste": "worker",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "w_gut",
+      "label": {
+        "zh-CN": "工蚁中肠—后肠接合（混合段）",
+        "en": "Worker mesenteron–proctodeum junction",
+        "es": "Unión mesenterio–proctodeo"
+      },
+      "states": [
+        {
+          "id": "simple_transverse",
+          "zh-CN": "简单横直 / 无重叠（缺混合段）",
+          "en": "Simple transverse / no overlap",
+          "es": "Simple transversal sin solapamiento"
+        },
+        {
+          "id": "mixed_or_overlapping",
+          "zh-CN": "具混合段或明显重叠",
+          "en": "Mixed segment / overlap present",
+          "es": "Con segmento mixto o solapamiento"
+        }
+      ]
+    }
+  ]
+}

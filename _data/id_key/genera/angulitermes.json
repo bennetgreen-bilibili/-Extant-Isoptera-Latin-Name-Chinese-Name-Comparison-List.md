@@ -1,0 +1,41 @@
+{
+  "genus_id": "angulitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0104"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁细长弹击型上颚、上唇前侧角成角状突；端距 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular_frons"
+    ],
+    "s_mandible_form": [
+      "rod_snapping"
+    ],
+    "s_labrum_apex": [
+      "angular_lobes"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ],
+    "a_ocellus_eye": [
+      "separated"
+    ]
+  },
+  "subfamily_id": "promirotermitinae"
+}

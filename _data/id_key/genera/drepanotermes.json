@@ -1,0 +1,28 @@
+{
+  "genus_id": "drepanotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长方形，上颚很长强烈镰状弯曲；触角 17 节，工蚁 18 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_mandible_form": [
+      "sickle_curved"
+    ],
+    "s_antennal_count": [
+      17,
+      17
+    ],
+    "w_antennal_count": [
+      18,
+      18
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

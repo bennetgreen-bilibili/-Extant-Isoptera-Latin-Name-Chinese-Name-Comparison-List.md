@@ -1,0 +1,20 @@
+{
+  "genus_id": "leucopitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0081"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚有或无端尖，头触角后有一小而明显缩窄；工蚁左颚指数 0.56"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "micro_only"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

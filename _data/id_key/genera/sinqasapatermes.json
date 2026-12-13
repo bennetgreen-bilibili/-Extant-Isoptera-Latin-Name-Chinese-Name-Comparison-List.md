@@ -1,0 +1,37 @@
+{
+  "genus_id": "sinqasapatermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0057"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、头触角基后缢缩、鼻窄锥形约与头等长、上颚无点；触角 11 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      11,
+      11
+    ],
+    "w_antennal_count": [
+      12,
+      12
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

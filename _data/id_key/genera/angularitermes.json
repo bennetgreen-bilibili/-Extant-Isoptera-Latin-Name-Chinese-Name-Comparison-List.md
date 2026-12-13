@@ -1,0 +1,24 @@
+{
+  "genus_id": "angularitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0083"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁鼻极粗大而长，上颚具长端尖；触角 14 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "very_large"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

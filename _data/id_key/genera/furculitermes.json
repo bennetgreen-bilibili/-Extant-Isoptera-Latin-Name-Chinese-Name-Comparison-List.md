@@ -1,0 +1,20 @@
+{
+  "genus_id": "furculitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0100"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上唇分叉、前缘深凹"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "deeply_cleft"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

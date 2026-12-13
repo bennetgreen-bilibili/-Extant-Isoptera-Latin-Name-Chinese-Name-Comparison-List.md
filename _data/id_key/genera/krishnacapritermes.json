@@ -1,0 +1,17 @@
+{
+  "genus_id": "krishnacapritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0029"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁囟横宽、囟腺大，头被毛稀疏、额面缓倾"
+  },
+  "traits": {
+    "s_fontanelle": [
+      "broad"
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

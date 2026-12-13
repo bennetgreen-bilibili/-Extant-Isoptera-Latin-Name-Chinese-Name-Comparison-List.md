@@ -1,0 +1,31 @@
+{
+  "genus_id": "eremotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头短柱状，具圆钝额突，上颚杆状对称；触角 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_mandible_form": [
+      "rod_straight"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "s_fontanelle": [
+      "present"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

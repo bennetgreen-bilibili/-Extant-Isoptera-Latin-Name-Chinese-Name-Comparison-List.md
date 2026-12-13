@@ -1,0 +1,26 @@
+{
+  "genus_id": "hirtitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、鼻大粗锥形、鼻基凹陷大，左上颚基部两枚齿，被硬毛"
+  },
+  "traits": {
+    "s_nasus": [
+      "broad_conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_setae": [
+      "many_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

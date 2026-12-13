@@ -1,0 +1,37 @@
+{
+  "genus_id": "bulbitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0036"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、头触角窝后具缢缩，上颚端突弱至中等；触角 12–14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "short_blunt"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      14
+    ],
+    "w_antennal_count": [
+      13,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

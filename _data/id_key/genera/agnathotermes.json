@@ -1,0 +1,29 @@
+{
+  "genus_id": "agnathotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0082",
+    "S0087",
+    "S0048"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚无端尖、鼻短圆锥形；触角 11–12 节，头顶 2–3 根长刚毛"
+  },
+  "traits": {
+    "s_nasus": [
+      "short_conical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_antennal_count": [
+      11,
+      12
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

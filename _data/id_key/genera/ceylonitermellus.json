@@ -1,0 +1,17 @@
+{
+  "genus_id": "ceylonitermellus",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0081"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚无端尖；工蚁左颚指数 0.62"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "no_apex"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

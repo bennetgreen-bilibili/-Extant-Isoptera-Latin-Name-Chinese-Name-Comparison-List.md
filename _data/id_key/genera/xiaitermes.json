@@ -1,0 +1,40 @@
+{
+  "genus_id": "xiaitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁分大、小二型，头宽圆宽大于长，象鼻圆管状端部微翘、鼻基两侧各一小突起，触角窝后不收缩，上颚端齿钝而不显；触角 13–14 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "short_blunt"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_antennal_count": [
+      13,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      15
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

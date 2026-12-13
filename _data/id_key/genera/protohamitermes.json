@@ -1,0 +1,25 @@
+{
+  "genus_id": "protohamitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "有翅成虫单眼与复眼相距超过一个眼径；工蚁触角 13 节、有翅成虫 14 节"
+  },
+  "traits": {
+    "w_antennal_count": [
+      13,
+      13
+    ],
+    "a_antennal_count": [
+      14,
+      14
+    ],
+    "a_ocellus_eye": [
+      "separated"
+    ]
+  },
+  "subfamily_id": "protohamitermitinae"
+}

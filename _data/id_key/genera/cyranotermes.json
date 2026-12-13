@@ -1,0 +1,20 @@
+{
+  "genus_id": "cyranotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0048"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头壳狭卵形、额管锥形基部粗"
+  },
+  "traits": {
+    "s_head_shape": [
+      "oval"
+    ],
+    "s_nasus": [
+      "conical"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

@@ -1,0 +1,18 @@
+{
+  "genus_id": "fastigitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0075",
+    "S0100"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头前部覆盖上颚基部"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

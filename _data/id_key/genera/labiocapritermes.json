@@ -1,0 +1,34 @@
+{
+  "genus_id": "labiocapritermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0035"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头壳近方形无额突，上唇不对称膨大，上颚短且极不对称；触角 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "subrectangular"
+    ],
+    "s_mandible_form": [
+      "short_asymmetric"
+    ],
+    "s_labrum": [
+      "asymmetric_swollen"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "s_fontanelle": [
+      "small"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

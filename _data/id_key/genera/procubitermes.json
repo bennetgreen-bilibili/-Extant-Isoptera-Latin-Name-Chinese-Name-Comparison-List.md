@@ -1,0 +1,38 @@
+{
+  "genus_id": "procubitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0075"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头矩形、上唇分叉或深裂、左颚呈肘状；触角 14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "bilobed"
+    ],
+    "s_mandible_form": [
+      "elbow"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

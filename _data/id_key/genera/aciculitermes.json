@@ -1,0 +1,20 @@
+{
+  "genus_id": "aciculitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0081"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚完全无端尖，头自鼻端至头顶侧轮廓近平直；工蚁左颚指数 0.73"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "micro_only"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

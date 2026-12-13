@@ -1,0 +1,17 @@
+{
+  "genus_id": "gnathamitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0101"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚直、仅端部弯曲，与头等长或更长"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "rod_straight"
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

@@ -1,0 +1,38 @@
+{
+  "genus_id": "thoracotermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头四角形、上唇舌形、额腺孔大而直立；触角 15 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "lingulate"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ],
+    "a_antennal_count": [
+      16,
+      16
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

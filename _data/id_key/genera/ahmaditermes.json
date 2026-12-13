@@ -1,0 +1,37 @@
+{
+  "genus_id": "ahmaditermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头无象鼻而呈宽梨状，上颚短钝无尖刺；单型或二型，触角 12–13 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "pear_shaped"
+    ],
+    "s_nasus": [
+      "absent"
+    ],
+    "s_mandible_form": [
+      "short_blunt"
+    ],
+    "s_setae": [
+      "micro_only"
+    ],
+    "s_polymorphism": [
+      "mono_or_dimorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      13
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

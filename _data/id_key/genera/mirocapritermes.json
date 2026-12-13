@@ -1,0 +1,24 @@
+{
+  "genus_id": "mirocapritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0029"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头具额突，左颚中部中度弯曲；触角 14 节"
+  },
+  "traits": {
+    "s_frontal": [
+      "projection"
+    ],
+    "s_mandible_form": [
+      "twisted_hook"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

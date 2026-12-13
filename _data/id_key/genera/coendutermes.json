@@ -1,0 +1,26 @@
+{
+  "genus_id": "coendutermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0086"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头背与两侧散布中空腺刚毛，鼻圆锥形略上弯、端尖；触角很长"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "glandular"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

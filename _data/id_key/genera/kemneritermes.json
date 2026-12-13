@@ -1,0 +1,17 @@
+{
+  "genus_id": "kemneritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0029"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头具高度骨化额脊，略呈 phragmotic"
+  },
+  "traits": {
+    "s_frontal": [
+      "ridge"
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

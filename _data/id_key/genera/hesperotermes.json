@@ -1,0 +1,17 @@
+{
+  "genus_id": "hesperotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0485"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突退化，头壳红褐色"
+  },
+  "traits": {
+    "s_frontal": [
+      "rudimentary_or_absent"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

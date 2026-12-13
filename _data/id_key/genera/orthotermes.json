@@ -1,0 +1,37 @@
+{
+  "genus_id": "orthotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0534"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头长几为宽 2 倍、上唇近长方形、左上颚具长基齿；触角 13 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "elongate_rectangular"
+    ],
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "square_grooved"
+    ],
+    "s_mandible_form": [
+      "straight_tapered"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

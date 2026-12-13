@@ -1,0 +1,20 @@
+{
+  "genus_id": "inquilinitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0048"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突圆钝，端距 2:2:2，仅见于 Constrictotermes 巢"
+  },
+  "traits": {
+    "s_frontal": [
+      "rounded"
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

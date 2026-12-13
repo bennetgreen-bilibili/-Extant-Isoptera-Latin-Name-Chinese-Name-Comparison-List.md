@@ -1,0 +1,41 @@
+{
+  "genus_id": "termes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、头两侧近平行、上颚镰刀状左上颚三缺刻；触角 17 节，端距 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "elongate_rectangular"
+    ],
+    "s_frontal": [
+      "rudimentary_or_absent"
+    ],
+    "s_labrum": [
+      "large"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "s_antennal_count": [
+      17,
+      17
+    ],
+    "w_antennal_count": [
+      17,
+      20
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "a_antennal_count": [
+      19,
+      19
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

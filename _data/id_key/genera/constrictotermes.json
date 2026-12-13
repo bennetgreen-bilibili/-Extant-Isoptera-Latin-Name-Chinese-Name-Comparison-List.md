@@ -1,0 +1,27 @@
+{
+  "genus_id": "constrictotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头触角窝后呈哑铃状缢缩，鼻短锥形；触角 14–15 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "short_conical"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      14,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

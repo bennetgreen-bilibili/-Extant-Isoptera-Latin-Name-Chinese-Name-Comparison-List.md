@@ -1,0 +1,23 @@
+{
+  "genus_id": "cahuallitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0068",
+    "S0023",
+    "S0077",
+    "S0072"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头圆、上颚片状第一缘齿前具切刻、上唇透明端发达"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round_ovoid"
+    ],
+    "s_mandible_form": [
+      "laminar"
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

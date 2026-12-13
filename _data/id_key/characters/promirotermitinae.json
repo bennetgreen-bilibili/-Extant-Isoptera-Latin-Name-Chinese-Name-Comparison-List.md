@@ -1,0 +1,222 @@
+{
+  "module_id": "promirotermitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "promirotermitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "前奇白蚁亚科（Promirotermitinae）分属专业性状",
+    "en": "Promirotermitinae — Generic Diagnostic Characters",
+    "es": "Promirotermitinae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "s_head",
+      "caste": "soldier",
+      "zh-CN": "兵蚁头壳",
+      "en": "Soldier head",
+      "es": "Cabeza del soldado"
+    },
+    {
+      "id": "s_mandibles",
+      "caste": "soldier",
+      "zh-CN": "兵蚁上颚",
+      "en": "Soldier mandibles",
+      "es": "Mandíbulas del soldado"
+    },
+    {
+      "id": "s_labrum",
+      "caste": "soldier",
+      "zh-CN": "兵蚁上唇",
+      "en": "Soldier labrum",
+      "es": "Labro del soldado"
+    },
+    {
+      "id": "s_antennae",
+      "caste": "soldier",
+      "zh-CN": "兵蚁触角",
+      "en": "Soldier antennae",
+      "es": "Antenas del soldado"
+    },
+    {
+      "id": "w_head",
+      "caste": "worker",
+      "zh-CN": "工蚁头壳",
+      "en": "Worker head",
+      "es": "Cabeza de la obrera"
+    },
+    {
+      "id": "w_legs",
+      "caste": "worker",
+      "zh-CN": "工蚁足与距式",
+      "en": "Worker legs & spurs",
+      "es": "Patas y espolones de la obrera"
+    },
+    {
+      "id": "a_antennae",
+      "caste": "alate",
+      "zh-CN": "有翅成虫触角",
+      "en": "Alate antennae",
+      "es": "Antenas del alado"
+    },
+    {
+      "id": "a_ocellus",
+      "caste": "alate",
+      "zh-CN": "有翅成虫单眼与复眼",
+      "en": "Alate ocelli & eyes",
+      "es": "Ocelos y ojos del alado"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_head_shape",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_head",
+      "label": {
+        "zh-CN": "兵蚁头壳轮廓",
+        "en": "Soldier head shape",
+        "es": "Contorno de la cabeza"
+      },
+      "states": [
+        {
+          "id": "rectangular_frons",
+          "zh-CN": "近长方形，具额突",
+          "en": "Subrectangular with frontal prominence",
+          "es": "Subrectangular con prominencia frontal"
+        },
+        {
+          "id": "tapered_forward",
+          "zh-CN": "向前强烈收窄、两侧近直",
+          "en": "Strongly narrowed forward, sides nearly straight",
+          "es": "Estrechada hacia delante, lados casi rectos"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_form",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_mandibles",
+      "label": {
+        "zh-CN": "兵蚁上颚形态",
+        "en": "Soldier mandible form",
+        "es": "Forma de las mandíbulas"
+      },
+      "states": [
+        {
+          "id": "rod_snapping",
+          "zh-CN": "细长杆状、端部内弯（弹击型）",
+          "en": "Long rod, apex incurved (snapping)",
+          "es": "Vara larga, ápice incurvado (de chasquido)"
+        }
+      ]
+    },
+    {
+      "id": "s_labrum_apex",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_labrum",
+      "label": {
+        "zh-CN": "兵蚁上唇前缘",
+        "en": "Soldier labrum apex",
+        "es": "Ápice del labro"
+      },
+      "states": [
+        {
+          "id": "angular_lobes",
+          "zh-CN": "前缘内弯，前侧角成角状突",
+          "en": "Incurved with angular lateral lobes",
+          "es": "Incurvado con lóbulos angulares"
+        },
+        {
+          "id": "bifid",
+          "zh-CN": "前缘凹，末端呈两尖",
+          "en": "Emarginate, bidentate apex",
+          "es": "Emarginado, ápice bidentado"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "s_antennae",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      },
+      "unit": "segments"
+    },
+    {
+      "id": "w_antennal_count",
+      "caste": "worker",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "w_head",
+      "label": {
+        "zh-CN": "工蚁触角节数",
+        "en": "Worker antennal segments",
+        "es": "Segmentos antenales de la obrera"
+      },
+      "unit": "segments"
+    },
+    {
+      "id": "w_tibial_spurs",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "w_legs",
+      "label": {
+        "zh-CN": "工蚁胫节端距式",
+        "en": "Worker tibial spur formula",
+        "es": "Fórmula de espolones de la obrera"
+      },
+      "states": [
+        {
+          "id": "3_2_2",
+          "zh-CN": "3:2:2",
+          "en": "3:2:2",
+          "es": "3:2:2"
+        }
+      ]
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "a_antennae",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      },
+      "unit": "segments"
+    },
+    {
+      "id": "a_ocellus_eye",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "a_ocellus",
+      "label": {
+        "zh-CN": "有翅成虫单眼与复眼位置",
+        "en": "Alate ocellus–eye position",
+        "es": "Posición ocelo–ojo"
+      },
+      "states": [
+        {
+          "id": "separated",
+          "zh-CN": "单眼与复眼远离",
+          "en": "Well separated from eye",
+          "es": "Bien separado del ojo"
+        }
+      ]
+    }
+  ]
+}

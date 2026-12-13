@@ -1,0 +1,203 @@
+{
+  "module_id": "amitermitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "amitermitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "弓白蚁亚科（Amitermitinae）分属专业性状",
+    "en": "Amitermitinae — Generic Diagnostic Characters",
+    "es": "Amitermitinae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "s_head",
+      "caste": "soldier",
+      "zh-CN": "兵蚁头壳",
+      "en": "Soldier head",
+      "es": "Cabeza del soldado"
+    },
+    {
+      "id": "s_mandibles",
+      "caste": "soldier",
+      "zh-CN": "兵蚁上颚",
+      "en": "Soldier mandibles",
+      "es": "Mandíbulas del soldado"
+    },
+    {
+      "id": "s_antennae",
+      "caste": "soldier",
+      "zh-CN": "兵蚁触角",
+      "en": "Soldier antennae",
+      "es": "Antenas del soldado"
+    },
+    {
+      "id": "w_head",
+      "caste": "worker",
+      "zh-CN": "工蚁触角",
+      "en": "Worker antennae",
+      "es": "Antenas de la obrera"
+    },
+    {
+      "id": "a_head",
+      "caste": "alate",
+      "zh-CN": "有翅成虫触角",
+      "en": "Alate antennae",
+      "es": "Antenas del alado"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_head_shape",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_head",
+      "label": {
+        "zh-CN": "兵蚁头壳轮廓",
+        "en": "Soldier head shape",
+        "es": "Contorno de la cabeza"
+      },
+      "states": [
+        {
+          "id": "rectangular",
+          "zh-CN": "长方形",
+          "en": "Rectangular",
+          "es": "Rectangular"
+        },
+        {
+          "id": "elongate_tapered",
+          "zh-CN": "长形，前部收窄",
+          "en": "Elongate, tapered anteriorly",
+          "es": "Alargada, estrechada adelante"
+        },
+        {
+          "id": "ovoid",
+          "zh-CN": "卵圆形",
+          "en": "Ovoid",
+          "es": "Ovoide"
+        },
+        {
+          "id": "round",
+          "zh-CN": "近圆形",
+          "en": "Nearly round",
+          "es": "Casi redonda"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_form",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_mandibles",
+      "label": {
+        "zh-CN": "兵蚁上颚形态",
+        "en": "Soldier mandible form",
+        "es": "Forma de las mandíbulas"
+      },
+      "states": [
+        {
+          "id": "stout_toothless",
+          "zh-CN": "短粗，齿退化或缺失",
+          "en": "Short, stout, teeth reduced",
+          "es": "Corta, gruesa, dientes reducidos"
+        },
+        {
+          "id": "sickle_curved",
+          "zh-CN": "弯曲 / 镰刀状",
+          "en": "Curved / sickle-shaped",
+          "es": "Curva / falciforme"
+        },
+        {
+          "id": "snapping_slender",
+          "zh-CN": "细长弹射式",
+          "en": "Slender, snapping",
+          "es": "Delgada, de resorte"
+        },
+        {
+          "id": "rod_straight",
+          "zh-CN": "杆状，端部微弯",
+          "en": "Rod-like, apex slightly curved",
+          "es": "Vara, ápice algo curvo"
+        },
+        {
+          "id": "hooked_acute",
+          "zh-CN": "细长，端部钩状",
+          "en": "Slender, apex hooked",
+          "es": "Delgada, ápice ganchudo"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "s_antennae",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      },
+      "unit": "segments"
+    },
+    {
+      "id": "s_fontanelle",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_head",
+      "label": {
+        "zh-CN": "兵蚁囟孔 / 额突",
+        "en": "Soldier fontanelle / frontal projection",
+        "es": "Fontanela / proyección frontal"
+      },
+      "states": [
+        {
+          "id": "present",
+          "zh-CN": "明显",
+          "en": "Distinct",
+          "es": "Distinta"
+        },
+        {
+          "id": "inconspicuous",
+          "zh-CN": "不明显或极弱",
+          "en": "Inconspicuous",
+          "es": "Poco aparente"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "缺如",
+          "en": "Absent",
+          "es": "Ausente"
+        }
+      ]
+    },
+    {
+      "id": "w_antennal_count",
+      "caste": "worker",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "w_head",
+      "label": {
+        "zh-CN": "工蚁触角节数",
+        "en": "Worker antennal segments",
+        "es": "Segmentos antenales de la obrera"
+      },
+      "unit": "segments"
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "a_head",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      },
+      "unit": "segments"
+    }
+  ]
+}

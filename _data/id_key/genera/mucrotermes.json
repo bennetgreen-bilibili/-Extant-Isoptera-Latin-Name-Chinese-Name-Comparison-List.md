@@ -1,0 +1,17 @@
+{
+  "genus_id": "mucrotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0100"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头顶呈锐驼峰，囟孔位于斜面中部"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

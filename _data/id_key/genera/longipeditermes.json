@@ -1,0 +1,27 @@
+{
+  "genus_id": "longipeditermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁二型、鼻相对狭锥形、上颚尖部具一枚明显齿；触角 14 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

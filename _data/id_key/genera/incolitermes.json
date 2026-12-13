@@ -1,0 +1,28 @@
+{
+  "genus_id": "incolitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0114"
+  ],
+  "notes": {
+    "zh-CN": "小型巢客属；兵蚁上颚短粗镰刀状、齿退化，触角 13 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "elongate_tapered"
+    ],
+    "s_mandible_form": [
+      "stout_toothless"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

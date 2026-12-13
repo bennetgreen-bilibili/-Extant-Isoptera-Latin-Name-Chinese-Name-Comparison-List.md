@@ -1,0 +1,23 @@
+{
+  "genus_id": "caetetermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0085"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头触角后急剧收缩后部球状，鼻长圆柱形，上颚无端尖"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

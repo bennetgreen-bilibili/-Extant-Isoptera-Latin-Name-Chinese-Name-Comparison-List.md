@@ -1,0 +1,28 @@
+{
+  "genus_id": "macrosubulitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0081"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头后部宽而球状、触角后仅极轻微缩窄、上颚无端尖；触角 12 节"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

@@ -1,0 +1,30 @@
+{
+  "genus_id": "eutermellus",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、鼻锥形至柱形端部细尖，上唇三叶状；触角 13 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

@@ -1,0 +1,23 @@
+{
+  "genus_id": "syncapritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0029"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上唇前缘浅凹、长大于宽，左颚下基突具齿；囟小圆"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "twisted_hook"
+    ],
+    "s_labrum": [
+      "notched_shallow"
+    ],
+    "s_fontanelle": [
+      "small"
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}

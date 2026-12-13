@@ -1,0 +1,32 @@
+{
+  "genus_id": "niuginitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0049"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、头触角后无缢缩、上颚具尖；触角 12 节"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "w_antennal_count": [
+      13,
+      13
+    ],
+    "a_antennal_count": [
+      14,
+      14
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

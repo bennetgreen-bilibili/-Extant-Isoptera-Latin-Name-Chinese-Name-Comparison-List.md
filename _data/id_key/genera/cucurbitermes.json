@@ -1,0 +1,40 @@
+{
+  "genus_id": "cucurbitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0001"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头几光裸、鼻基与触角窝收缩如葫芦、象鼻细长管状、上颚钝凸无尖刺；触角 13–14 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "short_blunt"
+    ],
+    "s_setae": [
+      "glabrous"
+    ],
+    "s_polymorphism": [
+      "mono_or_dimorphic"
+    ],
+    "s_antennal_count": [
+      13,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

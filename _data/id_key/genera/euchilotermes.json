@@ -1,0 +1,21 @@
+{
+  "genus_id": "euchilotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0075",
+    "S0100"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上唇大而肉质"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "fleshy"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

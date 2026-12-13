@@ -1,0 +1,17 @@
+{
+  "genus_id": "nitiditermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0100"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额部在囟孔开口之上呈球状隆起"
+  },
+  "traits": {
+    "s_nasus": [
+      "absent"
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

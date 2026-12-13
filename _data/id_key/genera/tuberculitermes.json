@@ -1,0 +1,28 @@
+{
+  "genus_id": "tuberculitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0033",
+    "S0075",
+    "S0100"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头前部延伸成大鼻状突、头长方形后缘两侧近齿状突；上颚直末端钩状"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_labrum": [
+      "elongate"
+    ],
+    "s_mandible_form": [
+      "straight_hook"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

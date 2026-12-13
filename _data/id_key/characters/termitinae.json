@@ -1,0 +1,313 @@
+{
+  "module_id": "termitinae",
+  "family_id": "termitidae",
+  "subfamily_id": "termitinae",
+  "version": "1.0",
+  "title": {
+    "zh-CN": "白蚁亚科（Termitinae）分属专业性状",
+    "en": "Termitinae — Generic Diagnostic Characters",
+    "es": "Termitinae — Caracteres diagnósticos de géneros"
+  },
+  "groups": [
+    {
+      "id": "s_head",
+      "caste": "soldier",
+      "zh-CN": "兵蚁头壳与额突",
+      "en": "Soldier head & frontal projection",
+      "es": "Cabeza y frente"
+    },
+    {
+      "id": "s_labrum",
+      "caste": "soldier",
+      "zh-CN": "兵蚁上唇",
+      "en": "Soldier labrum",
+      "es": "Labro"
+    },
+    {
+      "id": "s_mandibles",
+      "caste": "soldier",
+      "zh-CN": "兵蚁上颚",
+      "en": "Soldier mandibles",
+      "es": "Mandíbulas"
+    },
+    {
+      "id": "s_antennae",
+      "caste": "soldier",
+      "zh-CN": "兵蚁触角",
+      "en": "Soldier antennae",
+      "es": "Antenas"
+    },
+    {
+      "id": "w_head",
+      "caste": "worker",
+      "zh-CN": "工蚁触角",
+      "en": "Worker antennae",
+      "es": "Antenas de la obrera"
+    },
+    {
+      "id": "w_legs",
+      "caste": "worker",
+      "zh-CN": "胫节端距式",
+      "en": "Tibial spur formula",
+      "es": "Espolones tibiales"
+    },
+    {
+      "id": "a_head",
+      "caste": "alate",
+      "zh-CN": "有翅成虫触角",
+      "en": "Alate antennae",
+      "es": "Antenas del alado"
+    }
+  ],
+  "characters": [
+    {
+      "id": "s_head_shape",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_head",
+      "label": {
+        "zh-CN": "兵蚁头壳轮廓",
+        "en": "Soldier head shape",
+        "es": "Contorno de la cabeza"
+      },
+      "states": [
+        {
+          "id": "elongate_rectangular",
+          "zh-CN": "长矩形，两侧近平行",
+          "en": "Elongate rectangular",
+          "es": "Rectangular alargada"
+        },
+        {
+          "id": "rectangular",
+          "zh-CN": "长方形 / 四角形",
+          "en": "Rectangular / quadrate",
+          "es": "Rectangular"
+        },
+        {
+          "id": "round",
+          "zh-CN": "近圆形",
+          "en": "Nearly round",
+          "es": "Casi redonda"
+        }
+      ]
+    },
+    {
+      "id": "s_frontal",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_head",
+      "label": {
+        "zh-CN": "额突",
+        "en": "Frontal projection",
+        "es": "Proyección frontal"
+      },
+      "states": [
+        {
+          "id": "prominent",
+          "zh-CN": "发达，明显前指",
+          "en": "Prominent, projecting",
+          "es": "Prominente"
+        },
+        {
+          "id": "rounded",
+          "zh-CN": "圆钝",
+          "en": "Rounded",
+          "es": "Redondeada"
+        },
+        {
+          "id": "rudimentary_or_absent",
+          "zh-CN": "退化或缺如",
+          "en": "Rudimentary or absent",
+          "es": "Reducida o ausente"
+        }
+      ]
+    },
+    {
+      "id": "s_lateral_tubercles",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_head",
+      "label": {
+        "zh-CN": "侧瘤",
+        "en": "Lateral tubercles",
+        "es": "Tubérculos laterales"
+      },
+      "states": [
+        {
+          "id": "present",
+          "zh-CN": "存在",
+          "en": "Present",
+          "es": "Presentes"
+        },
+        {
+          "id": "absent",
+          "zh-CN": "缺如",
+          "en": "Absent",
+          "es": "Ausentes"
+        }
+      ]
+    },
+    {
+      "id": "s_labrum",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_labrum",
+      "label": {
+        "zh-CN": "上唇形态",
+        "en": "Labrum form",
+        "es": "Forma del labro"
+      },
+      "states": [
+        {
+          "id": "small_short_tip",
+          "zh-CN": "较小，具短尖",
+          "en": "Small, short tip",
+          "es": "Pequeño, punta corta"
+        },
+        {
+          "id": "large",
+          "zh-CN": "大",
+          "en": "Large",
+          "es": "Grande"
+        },
+        {
+          "id": "elongate",
+          "zh-CN": "细长，长明显大于宽",
+          "en": "Elongate, longer than wide",
+          "es": "Alargado"
+        },
+        {
+          "id": "short_wide",
+          "zh-CN": "宽大于长",
+          "en": "Wider than long",
+          "es": "Más ancho que largo"
+        }
+      ]
+    },
+    {
+      "id": "s_mandible_form",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "s_mandibles",
+      "label": {
+        "zh-CN": "兵蚁上颚形态",
+        "en": "Soldier mandible form",
+        "es": "Forma de las mandíbulas"
+      },
+      "states": [
+        {
+          "id": "sickle",
+          "zh-CN": "镰刀状",
+          "en": "Sickle-shaped",
+          "es": "Falciforme"
+        },
+        {
+          "id": "asymmetric_hook",
+          "zh-CN": "不对称，端部钩状",
+          "en": "Asymmetric, apex hooked",
+          "es": "Asimétrica, ápice ganchudo"
+        },
+        {
+          "id": "asymmetric_snapping",
+          "zh-CN": "不对称，弹击式",
+          "en": "Asymmetric, snapping",
+          "es": "Asimétrica, de resorte"
+        },
+        {
+          "id": "long_slender",
+          "zh-CN": "甚长而细",
+          "en": "Very long and slender",
+          "es": "Muy larga y delgada"
+        },
+        {
+          "id": "straight_hook",
+          "zh-CN": "直，末端钩状反折",
+          "en": "Straight, apex hooked",
+          "es": "Recta, ápice ganchudo"
+        },
+        {
+          "id": "stout_blade",
+          "zh-CN": "粗壮，略呈刀状弯曲",
+          "en": "Stout, blade-like",
+          "es": "Gruesa, en hoja"
+        }
+      ]
+    },
+    {
+      "id": "s_antennal_count",
+      "caste": "soldier",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "s_antennae",
+      "label": {
+        "zh-CN": "兵蚁触角节数",
+        "en": "Soldier antennal segments",
+        "es": "Segmentos antenales del soldado"
+      },
+      "unit": "segments"
+    },
+    {
+      "id": "w_antennal_count",
+      "caste": "worker",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "w_head",
+      "label": {
+        "zh-CN": "工蚁触角节数",
+        "en": "Worker antennal segments",
+        "es": "Segmentos antenales de la obrera"
+      },
+      "unit": "segments"
+    },
+    {
+      "id": "w_tibial_spurs",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "w_legs",
+      "label": {
+        "zh-CN": "胫节端距式",
+        "en": "Tibial spur formula",
+        "es": "Fórmula de espolones"
+      },
+      "states": [
+        {
+          "id": "2_2_2",
+          "zh-CN": "2:2:2",
+          "en": "2:2:2",
+          "es": "2:2:2"
+        },
+        {
+          "id": "3_2_2",
+          "zh-CN": "3:2:2",
+          "en": "3:2:2",
+          "es": "3:2:2"
+        },
+        {
+          "id": "3_2_2_or_2_2_2",
+          "zh-CN": "3:2:2 或 2:2:2",
+          "en": "3:2:2 or 2:2:2",
+          "es": "3:2:2 o 2:2:2"
+        }
+      ]
+    },
+    {
+      "id": "a_antennal_count",
+      "caste": "alate",
+      "layer": "L2",
+      "type": "numeric",
+      "group": "a_head",
+      "label": {
+        "zh-CN": "有翅成虫触角节数",
+        "en": "Alate antennal segments",
+        "es": "Segmentos antenales del alado"
+      },
+      "unit": "segments"
+    }
+  ]
+}

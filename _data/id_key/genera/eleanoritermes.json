@@ -1,0 +1,25 @@
+{
+  "genus_id": "eleanoritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0049"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁触角 11 节，上颚无齿（无尖点）"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_antennal_count": [
+      11,
+      11
+    ],
+    "w_antennal_count": [
+      12,
+      12
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

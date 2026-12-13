@@ -1,0 +1,25 @@
+{
+  "genus_id": "ahamitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0113",
+    "S0114"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚短粗无中齿；触角 12 节；有翅成虫仅知下颚须末节膨大"
+  },
+  "traits": {
+    "s_head_shape": [
+      "ovoid"
+    ],
+    "s_mandible_form": [
+      "stout_toothless"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

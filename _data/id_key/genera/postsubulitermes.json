@@ -1,0 +1,33 @@
+{
+  "genus_id": "postsubulitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0059"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、鼻细圆柱形前渐尖、触角窝后几乎不缢缩；触角 12 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

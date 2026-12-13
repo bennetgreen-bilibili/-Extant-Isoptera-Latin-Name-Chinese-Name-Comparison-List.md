@@ -1,0 +1,24 @@
+{
+  "genus_id": "cavitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0083",
+    "S0048"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额部具脊、前部凹陷，上颚明显长于头壳；端距 2:2:2"
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_mandible_form": [
+      "long_slender"
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

@@ -1,0 +1,30 @@
+{
+  "genus_id": "mimeutermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、鼻粗锥形、头背视不缢缩连鼻呈陀螺形；触角 12 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "broad_conical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

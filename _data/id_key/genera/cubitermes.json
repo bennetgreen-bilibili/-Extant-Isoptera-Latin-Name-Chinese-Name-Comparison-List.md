@@ -1,0 +1,41 @@
+{
+  "genus_id": "cubitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0024"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上唇深裂、上颚镰刀状内缘近光滑；触角 14–15 节，端距 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_nasus": [
+      "absent"
+    ],
+    "s_labrum": [
+      "deeply_cleft"
+    ],
+    "s_mandible_form": [
+      "sickle"
+    ],
+    "s_antennal_count": [
+      14,
+      15
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "a_antennal_count": [
+      16,
+      16
+    ]
+  },
+  "subfamily_id": "cubitermitinae"
+}

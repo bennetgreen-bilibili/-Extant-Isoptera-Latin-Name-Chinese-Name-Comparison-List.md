@@ -1,0 +1,27 @@
+{
+  "genus_id": "mycterotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁二型：大型兵鼻短柱形、头极弱缢缩；小型兵鼻弱锥形、缢缩更明显；触角 12–13 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_polymorphism": [
+      "dimorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      13
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

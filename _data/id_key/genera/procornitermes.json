@@ -1,0 +1,31 @@
+{
+  "genus_id": "procornitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0108"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头矩形或卵形梨形、额管中等长至上唇；触角 13–15 节，端距 2:2:2 或 3:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "tapered_wide"
+    ],
+    "s_nasus": [
+      "medium_cone"
+    ],
+    "s_antennal_count": [
+      13,
+      15
+    ],
+    "w_tibial_spurs": [
+      "2_2_2_or_3_2_2"
+    ],
+    "a_antennal_count": [
+      13,
+      15
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

@@ -1,0 +1,37 @@
+{
+  "genus_id": "ampoulitermes",
+  "family_id": "termitidae",
+  "status": "verified",
+  "sources": [
+    "S0104"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头深褐梨形、触角后强缢、鼻长圆柱形；触角 12 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "pear_shaped"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "reduced_blunt"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "w_antennal_count": [
+      13,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

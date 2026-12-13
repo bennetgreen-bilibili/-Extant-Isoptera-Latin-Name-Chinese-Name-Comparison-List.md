@@ -1,0 +1,17 @@
+{
+  "genus_id": "parvitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0106"
+  ],
+  "notes": {
+    "zh-CN": "小型色浅象白蚁，兵蚁鼻管细于 Subulitermes、头壳中部不强烈缢缩"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

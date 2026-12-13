@@ -1,0 +1,30 @@
+{
+  "genus_id": "triangularitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0096"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、象鼻更呈锥形、上颚具明显齿突"
+  },
+  "traits": {
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

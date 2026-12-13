@@ -1,0 +1,30 @@
+{
+  "genus_id": "baucaliotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0047"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁鼻极细圆柱形，退化上颚无端突，头壳毛窝呈淡色斑点；触角 12–14 节"
+  },
+  "traits": {
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_setae": [
+      "micro_only"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      14
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

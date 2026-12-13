@@ -1,0 +1,24 @@
+{
+  "genus_id": "silvestritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0072"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头背视圆、额管圆锥形伸出上唇之外；工蚁触角 13–14 节"
+  },
+  "traits": {
+    "s_head_shape": [
+      "round_ovoid"
+    ],
+    "s_nasus": [
+      "medium_cone"
+    ],
+    "w_antennal_count": [
+      13,
+      14
+    ]
+  },
+  "subfamily_id": "syntermitinae"
+}

@@ -1,0 +1,17 @@
+{
+  "genus_id": "hoplotermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0101"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头宽大于 1.8 mm，上颚粗壮短于头宽"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "stout_toothless"
+    ]
+  },
+  "subfamily_id": "amitermitinae"
+}

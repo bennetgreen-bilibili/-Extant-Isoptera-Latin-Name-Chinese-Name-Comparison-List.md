@@ -1,0 +1,41 @@
+{
+  "genus_id": "sandsitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0056"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁单型、头卵形不缢缩、鼻锥形；触角 13 节，端距 2:2:2"
+  },
+  "traits": {
+    "s_head_shape": [
+      "oval"
+    ],
+    "s_nasus": [
+      "conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      13,
+      13
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  },
+  "subfamily_id": "nasutitermitinae"
+}

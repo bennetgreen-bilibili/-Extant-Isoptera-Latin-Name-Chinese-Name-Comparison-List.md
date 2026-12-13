@@ -1,0 +1,26 @@
+{
+  "genus_id": "quasitermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0040"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头近方形、额突前指、上颚不对称弹击式，上唇侧尖短锐"
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_labrum": [
+      "small_short_tip"
+    ],
+    "s_mandible_form": [
+      "asymmetric_snapping"
+    ]
+  },
+  "subfamily_id": "termitinae"
+}

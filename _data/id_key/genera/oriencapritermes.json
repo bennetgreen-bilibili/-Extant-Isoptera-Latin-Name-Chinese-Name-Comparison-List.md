@@ -1,0 +1,23 @@
+{
+  "genus_id": "oriencapritermes",
+  "family_id": "termitidae",
+  "status": "partial",
+  "sources": [
+    "S0029"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上唇前缘深凹、长宽约相等，左颚下基突发达具齿；囟小圆"
+  },
+  "traits": {
+    "s_mandible_form": [
+      "twisted_hook"
+    ],
+    "s_labrum": [
+      "notched_deep"
+    ],
+    "s_fontanelle": [
+      "small"
+    ]
+  },
+  "subfamily_id": "mirocapritermitinae"
+}
