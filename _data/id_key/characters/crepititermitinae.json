@@ -22,6 +22,20 @@
       "zh-CN": "触角与足",
       "en": "Antennae & legs",
       "es": "Antenas y patas"
+    },
+    {
+      "id": "alate_core",
+      "caste": "alate",
+      "zh-CN": "有翅成虫特征",
+      "en": "Alate characters",
+      "es": "Caracteres del alado"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "工蚁特征",
+      "en": "Worker characters",
+      "es": "Caracteres de la obrera"
     }
   ],
   "characters": [
@@ -57,6 +71,46 @@
         "en": "Soldier antennal segments",
         "es": "Segmentos antenales del soldado"
       }
+    },
+    {
+      "id": "a_mandible_ant3",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "alate_core",
+      "label": {
+        "zh-CN": "有翅成虫上颚与触角第 3 节",
+        "en": "Alate mandibles & 3rd antennal seg.",
+        "es": "Mandíbulas y 3.er seg. antenal"
+      },
+      "states": [
+        {
+          "id": "seg3_tiny_l2_r1",
+          "zh-CN": "触角第 3 节极短，左上颚 2 大齿、右上颚 1 尖齿，头宽卵形密毛",
+          "en": "3rd antennal seg. very short, left mandible 2 teeth, right 1 tooth",
+          "es": "3.er seg. muy corto, mand. izq. 2 dientes, der. 1"
+        }
+      ]
+    },
+    {
+      "id": "w_soil_feeding",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁食性与前胸背板",
+        "en": "Worker feeding & pronotum",
+        "es": "Pronoto y dieta de la obrera"
+      },
+      "states": [
+        {
+          "id": "saddle_soil",
+          "zh-CN": "前胸背板马鞍形，端距式 2:2:2，食土型工蚁",
+          "en": "Saddle-shaped pronotum, 2:2:2 spurs, soil-feeding worker",
+          "es": "Pronoto en silla de montar, 2:2:2, humívora"
+        }
+      ]
     }
   ]
 }

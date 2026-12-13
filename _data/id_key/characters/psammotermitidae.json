@@ -35,6 +35,13 @@
       "zh-CN": "触角节数",
       "en": "Antennae",
       "es": "Antenas"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "工蚁特征",
+      "en": "Worker characters",
+      "es": "Caracteres de la obrera"
     }
   ],
   "characters": [
@@ -167,6 +174,32 @@
         "en": "Alate antennal segments",
         "es": "Segmentos antenales del alado"
       }
+    },
+    {
+      "id": "w_pronotum_spurs",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁前胸背板与胫节距式",
+        "en": "Worker pronotum & tibial spurs",
+        "es": "Pronoto y espolones de la obrera"
+      },
+      "states": [
+        {
+          "id": "flat_3_2_2_glabrous",
+          "zh-CN": "前胸背板扁平，端距式 3:2:2，跗节 4 节，体毛稀少",
+          "en": "Flat pronotum, 3:2:2 spurs, 4-seg. tarsi, sparse hairs",
+          "es": "Pronoto plano, 3:2:2, escasos pelos"
+        },
+        {
+          "id": "flat_3_2_2_hairy",
+          "zh-CN": "前胸背板扁平，端距式 3:2:2，体具多数长毛（沙生型）",
+          "en": "Flat pronotum, 3:2:2 spurs, abundant long setae (psammophilic)",
+          "es": "Pronoto plano, 3:2:2, abundantes setas largas"
+        }
+      ]
     }
   ]
 }

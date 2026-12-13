@@ -24,6 +24,16 @@
     "s_antennal_count": [
       15,
       16
+    ],
+    "a_antennal_spurs": [
+      "ant16_17_spurs_322"
+    ],
+    "w_mandible_molar": [
+      "small_apical_wood_feeding"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2",
+      "2_2_2"
     ]
   }
 }

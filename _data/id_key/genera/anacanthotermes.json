@@ -30,6 +30,12 @@
     "a_antennal_count": [
       24,
       31
+    ],
+    "w_compound_eyes": [
+      "black_eyes_present"
+    ],
+    "w_mandible_teeth_spacing": [
+      "left_wide_right_close"
     ]
   }
 }

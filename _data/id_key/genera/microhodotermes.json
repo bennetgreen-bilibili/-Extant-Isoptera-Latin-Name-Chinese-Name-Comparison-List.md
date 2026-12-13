@@ -8,5 +8,9 @@
     "en": "Genus-level morphological description pending source curation.",
     "es": "Descripción morfológica de género pendiente de documentación."
   },
-  "traits": {}
+  "traits": {
+    "w_compound_eyes": [
+      "black_eyes_present"
+    ]
+  }
 }

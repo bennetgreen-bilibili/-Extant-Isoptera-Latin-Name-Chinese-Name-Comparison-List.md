@@ -15,6 +15,20 @@
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
       "es": "Mandíbulas y labro"
+    },
+    {
+      "id": "alate_core",
+      "caste": "alate",
+      "zh-CN": "有翅成虫特征",
+      "en": "Alate characters",
+      "es": "Caracteres del alado"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "工蚁特征",
+      "en": "Worker characters",
+      "es": "Caracteres de la obrera"
     }
   ],
   "characters": [
@@ -55,6 +69,46 @@
           "zh-CN": "较直细长不成钩，左颚基部具小锐齿及棘状突",
           "en": "Straight slender, not hooked, left basal tooth + spine",
           "es": "Rectas finas sin gancho, diente y espina basal izquierda"
+        }
+      ]
+    },
+    {
+      "id": "a_termitid_general",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "alate_core",
+      "label": {
+        "zh-CN": "有翅成虫一般特征",
+        "en": "Alate general characters",
+        "es": "Caracteres generales del alado"
+      },
+      "states": [
+        {
+          "id": "soil_feeding_apical",
+          "zh-CN": "上颚端齿较第一缘齿大，右上颚具明显第二缘齿",
+          "en": "Apical tooth larger than M1+2, right mandible with distinct M2",
+          "es": "Diente apical mayor que M1+2, M2 derecha distinta"
+        }
+      ]
+    },
+    {
+      "id": "w_mandible_teeth",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁上颚齿式",
+        "en": "Worker mandibular dentition",
+        "es": "Dentición mandibular de la obrera"
+      },
+      "states": [
+        {
+          "id": "apical_gt_m1_r_m2_distinct",
+          "zh-CN": "端齿大于第一缘齿，右上颚具明显第二缘齿",
+          "en": "Apical tooth larger than M1+2, right M2 distinct",
+          "es": "Diente apical mayor que M1+2, M2 derecha distinta"
         }
       ]
     }

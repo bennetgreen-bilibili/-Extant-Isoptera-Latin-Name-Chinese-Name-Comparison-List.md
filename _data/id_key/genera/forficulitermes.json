@@ -17,6 +17,12 @@
     ],
     "s_mandibles_biting": [
       "straight_slender_left_spine"
+    ],
+    "a_termitid_general": [
+      "soil_feeding_apical"
+    ],
+    "w_mandible_teeth": [
+      "apical_gt_m1_r_m2_distinct"
     ]
   }
 }

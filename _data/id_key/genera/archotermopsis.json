@@ -30,6 +30,9 @@
     "a_antennal_count": [
       24,
       28
+    ],
+    "w_thorax_epimera": [
+      "epimera_triangular_lobes"
     ]
   }
 }

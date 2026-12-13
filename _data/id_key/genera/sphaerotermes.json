@@ -18,6 +18,12 @@
     "s_antennal_count": [
       13,
       13
+    ],
+    "a_ant3_spurs": [
+      "seg3_tiny_ocelli_close_222"
+    ],
+    "w_ant13_spurs": [
+      "ant13_222"
     ]
   }
 }

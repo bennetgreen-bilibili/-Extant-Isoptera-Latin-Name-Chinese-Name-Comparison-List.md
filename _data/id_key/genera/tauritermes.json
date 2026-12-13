@@ -64,6 +64,9 @@
     ],
     "s_eyes_pigment": [
       "unpigmented"
+    ],
+    "w_pseudergate_general": [
+      "kalotermitid_pseudergate"
     ]
   }
 }

@@ -30,6 +30,9 @@
     "a_antennal_count": [
       15,
       17
+    ],
+    "w_pronotum_cerci": [
+      "cordate_pronotum_flat"
     ]
   }
 }

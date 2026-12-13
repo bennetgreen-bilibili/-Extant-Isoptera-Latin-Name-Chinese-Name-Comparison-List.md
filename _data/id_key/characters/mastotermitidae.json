@@ -14,6 +14,20 @@
       "zh-CN": "翅脉与翅膜",
       "en": "Wings & venation",
       "es": "Alas y venación"
+    },
+    {
+      "id": "soldier_core",
+      "caste": "soldier",
+      "zh-CN": "兵蚁特征",
+      "en": "Soldier characters",
+      "es": "Caracteres del soldado"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "工蚁特征",
+      "en": "Worker characters",
+      "es": "Caracteres de la obrera"
     }
   ],
   "characters": [
@@ -74,6 +88,46 @@
           "zh-CN": "靠近径分脉（Rs）、远离前肘脉",
           "en": "Close to Rs, far from CuA",
           "es": "Cercana a Rs, alejada de CuA"
+        }
+      ]
+    },
+    {
+      "id": "s_tarsi_mandibles",
+      "caste": "soldier",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "soldier_core",
+      "label": {
+        "zh-CN": "兵蚁跗节与上颚",
+        "en": "Soldier tarsi & mandibles",
+        "es": "Tarsos y mandíbulas"
+      },
+      "states": [
+        {
+          "id": "5_seg_robust",
+          "zh-CN": "跗节 5 节，头宽大无囟，上颚短粗具强缘齿",
+          "en": "5-segmented tarsi, no fontanelle, robust toothed mandibles",
+          "es": "Tarsos de 5 segmentos, sin fontanela, mandíbulas robustas"
+        }
+      ]
+    },
+    {
+      "id": "w_tarsi_caste",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁跗节与品级",
+        "en": "Worker tarsi & caste",
+        "es": "Tarsos y casta de la obrera"
+      },
+      "states": [
+        {
+          "id": "true_worker_5_tarsi",
+          "zh-CN": "真工蚁，跗节 5 节，无囟，具发达咀嚼上颚",
+          "en": "True worker, 5-segmented tarsi, no fontanelle",
+          "es": "Obrera verdadera, tarsos de 5 segmentos"
         }
       ]
     }

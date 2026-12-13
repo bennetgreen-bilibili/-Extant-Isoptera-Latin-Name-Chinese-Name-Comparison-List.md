@@ -20,6 +20,9 @@
     ],
     "s_cerci_length": [
       "long_prominent"
+    ],
+    "w_thorax_epimera": [
+      "epimera_normal_4_5_cerci"
     ]
   }
 }

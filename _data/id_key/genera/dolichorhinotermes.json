@@ -30,6 +30,13 @@
     "s_antennal_count": [
       14,
       16
+    ],
+    "w_pronotum_shape": [
+      "saddle"
+    ],
+    "w_antennal_count": [
+      15,
+      17
     ]
   }
 }

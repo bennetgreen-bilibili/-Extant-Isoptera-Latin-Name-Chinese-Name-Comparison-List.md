@@ -29,6 +29,12 @@
     "s_antennal_count": [
       13,
       13
+    ],
+    "a_mandible_spurs": [
+      "elongate_apical_1_tooth_222"
+    ],
+    "w_mandible_specialization": [
+      "elongate_apical_1_tooth"
     ]
   }
 }

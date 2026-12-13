@@ -23,6 +23,16 @@
     "s_antennal_count": [
       13,
       13
+    ],
+    "w_pronotum_shape": [
+      "flat"
+    ],
+    "w_antennal_seg3": [
+      "subequal_or_short"
+    ],
+    "w_antennal_count": [
+      13,
+      14
     ]
   }
 }

@@ -18,6 +18,12 @@
     "s_antennal_count": [
       13,
       13
+    ],
+    "a_mandible_ant3": [
+      "seg3_tiny_l2_r1"
+    ],
+    "w_soil_feeding": [
+      "saddle_soil"
     ]
   }
 }

@@ -49,6 +49,13 @@
       "zh-CN": "触角节数",
       "en": "Antennae",
       "es": "Antenas"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "拟工蚁特征",
+      "en": "Pseudergate characters",
+      "es": "Caracteres del pseudergado"
     }
   ],
   "characters": [
@@ -163,6 +170,32 @@
         "en": "Alate antennal segments",
         "es": "Segmentos antenales del alado"
       }
+    },
+    {
+      "id": "w_thorax_epimera",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "拟工蚁中后胸侧板与尾须",
+        "en": "Pseudergate thoracic epimera & cerci",
+        "es": "Epímeros torácicos y cercos"
+      },
+      "states": [
+        {
+          "id": "epimera_triangular_lobes",
+          "zh-CN": "中后胸侧板呈三角形叶状游离突起，尾须长 6–7 节",
+          "en": "Meso-/metathoracic epimera with free triangular lobes, 6–7-seg. cerci",
+          "es": "Epímeros con lóbulos triangulares libres, cercos 6–7 seg."
+        },
+        {
+          "id": "epimera_normal_4_5_cerci",
+          "zh-CN": "中后胸侧板无游离叶状突，尾须 4–5 节",
+          "en": "Thoracic epimera without free lobes, 4–5-segmented cerci",
+          "es": "Epímeros sin lóbulos libres, cercos 4–5 seg."
+        }
+      ]
     }
   ]
 }

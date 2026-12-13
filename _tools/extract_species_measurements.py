@@ -68,7 +68,12 @@ SANITY_BOUNDS: dict[str, tuple[float, float]] = {
     "hind_tibia_length": (0.3, 8.0),
     "forewing_length": (2.5, 42.0),
     "forewing_scale_length": (0.25, 5.0),
+    "hindwing_scale_length": (0.2, 4.5),
     "eye_long_diameter": (0.08, 1.8),
+    "eye_short_diameter": (0.06, 1.5),
+    "ocellus_long_diameter": (0.03, 0.8),
+    "ocellus_short_diameter": (0.02, 0.6),
+    "ocellus_eye_distance": (0.0, 0.8),
 }
 
 # Number or range pattern (captures lo and optional hi)
@@ -107,8 +112,13 @@ EXPLICIT_RULES: list[tuple[str, re.Pattern[str]]] = [
     ("pronotum_width", re.compile(r"(?:前胸背板(?:最[大]?)?宽)\s*[:：]?\s*" + VAL_PAT)),
     ("hind_tibia_length", re.compile(r"(?:后足?胫节长|后胫节长)\s*[:：]?\s*" + VAL_PAT)),
     ("forewing_scale_length", re.compile(r"(?:前翅鳞长)\s*[:：]?\s*" + VAL_PAT)),
+    ("hindwing_scale_length", re.compile(r"(?:后翅鳞长)\s*[:：]?\s*" + VAL_PAT)),
     ("forewing_length", re.compile(r"(?:前翅长)\s*[:：]?\s*" + VAL_PAT)),
     ("eye_long_diameter", re.compile(r"(?:复眼(?:最[大]?)?(?:长)?径|复眼直径)\s*[:：]?\s*" + VAL_PAT)),
+    ("eye_short_diameter", re.compile(r"(?:复眼短径)\s*[:：]?\s*" + VAL_PAT)),
+    ("ocellus_long_diameter", re.compile(r"(?:单眼(?:最[大]?)?(?:长)?径|单眼长)\s*[:：]?\s*" + VAL_PAT)),
+    ("ocellus_short_diameter", re.compile(r"(?:单眼短径|单眼宽)\s*[:：]?\s*" + VAL_PAT)),
+    ("ocellus_eye_distance", re.compile(r"(?:眼单眼间距|单复眼间距|单眼(?:与|距)复眼(?:距|间距|距离))\s*[:：]?\s*" + VAL_PAT)),
 ]
 
 # Unqualified "头长" (ambiguous whether with/without mandibles): map to head_length_without_mandibles

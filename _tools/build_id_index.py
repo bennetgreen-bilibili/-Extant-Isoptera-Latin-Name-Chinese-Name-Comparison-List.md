@@ -297,7 +297,37 @@ def build_all() -> dict[Path, str]:
     sp_traits_all = load_json(sp_traits_path) if sp_traits_path.exists() else {}
 
     genera_by_id = {g["id"]: g for g in taxonomy.get("genera", [])}
+    fams_by_id = {f["id"]: f for f in taxonomy.get("families", [])}
+    subfams_by_id = {sf["id"]: sf for sf in taxonomy.get("subfamilies", [])}
     tramp_set = set(geo_adj.get("tramp_genera", []))
+
+    # Pre-aggregate realms/provinces/species counts per family & subfamily for higher_taxa module
+    taxon_realms: dict[str, set[str]] = {}
+    taxon_provinces: dict[str, set[str]] = {}
+    taxon_sp_counts: dict[str, int] = {}
+    for g in taxonomy.get("genera", []):
+        gid = g["id"]
+        fid = g.get("family")
+        sfid = g.get("subfamily")
+        sp_list = species_by_genus.get(gid, [])
+        if fid:
+            taxon_sp_counts[fid] = taxon_sp_counts.get(fid, 0) + len(sp_list)
+        if sfid:
+            taxon_sp_counts[sfid] = taxon_sp_counts.get(sfid, 0) + len(sp_list)
+        for sp in sp_list:
+            slug = sp["slug"] if isinstance(sp, dict) else str(sp)
+            sp_md = ROOT / "_species" / f"{slug}.md"
+            if not sp_md.exists():
+                continue
+            fm = parse_front_matter(sp_md)
+            geo_text = " ".join([fm.get("distribution_en", ""), fm.get("distribution_zh", ""), fm.get("type_locality", "")])
+            rs, ps = extract_geo(geo_text)
+            if fid:
+                taxon_realms.setdefault(fid, set()).update(rs)
+                taxon_provinces.setdefault(fid, set()).update(ps)
+            if sfid:
+                taxon_realms.setdefault(sfid, set()).update(rs)
+                taxon_provinces.setdefault(sfid, set()).update(ps)
 
     # Load all character modules
     char_dir = ID_KEY_DIR / "characters"
@@ -380,13 +410,15 @@ def build_all() -> dict[Path, str]:
                     "measurements": meas,
                     "snippets": snippets,
                 }
+                sp_traits = sp_traits_all.get(slug)
                 sp_morphs = [
                     m for m in ("major", "medium", "minor")
-                    if f"soldier_{m}" in meas or f"soldier_{m}" in snippets
+                    if f"soldier_{m}" in meas
+                    or f"soldier_{m}" in snippets
+                    or (sp_traits and f"soldier_{m}" in sp_traits)
                 ]
                 if sp_morphs:
                     sp_entry["soldier_morphs"] = sp_morphs
-                sp_traits = sp_traits_all.get(slug)
                 if sp_traits:
                     sp_entry["traits"] = sp_traits
                 if photo:
@@ -459,6 +491,69 @@ def build_all() -> dict[Path, str]:
     # Build hierarchical taxonomy tree (families -> subfamilies) for scope picker
     mod_by_family = {m["family_id"]: m["id"] for m in modules_meta if m.get("family_id") and not m.get("subfamily_id")}
     mod_by_subfamily = {m["subfamily_id"]: m["id"] for m in modules_meta if m.get("subfamily_id")}
+
+    # Compile top-level higher_taxa module (12 non-Termitidae families + 18 Termitidae subfamilies)
+    ht_path = ID_KEY_DIR / "higher_taxa.json"
+    if ht_path.exists():
+        ht_doc = load_json(ht_path)
+        ht_rows = []
+        for t_entry in ht_doc.get("taxa", []):
+            tid = t_entry["id"]
+            rank = t_entry.get("rank", "family")
+            meta = subfams_by_id.get(tid) if rank == "subfamily" else fams_by_id.get(tid)
+            if not meta:
+                continue
+            g_cnt = sum(
+                1 for g in genera_by_id.values()
+                if (g.get("subfamily") == tid if rank == "subfamily" else g.get("family") == tid)
+            )
+            tgt_mod = mod_by_subfamily.get(tid) if rank == "subfamily" else mod_by_family.get(tid)
+            ht_rows.append({
+                "id": tid,
+                "rank": rank,
+                "family_id": t_entry.get("family_id") or (tid if rank == "family" else meta.get("family")),
+                "subfamily_id": tid if rank == "subfamily" else None,
+                "target_module_id": tgt_mod,
+                "latin": meta["latin"],
+                "zh": meta["zh"],
+                "genera_count": g_cnt,
+                "species_count": taxon_sp_counts.get(tid, 0),
+                "status": "verified",
+                "sources": ["S0001", "S0002", "S0006"],
+                "tramp": False,
+                "realms": sorted(taxon_realms.get(tid, set())),
+                "provinces": sorted(taxon_provinces.get(tid, set())),
+                "notes": t_entry.get("notes", {}),
+                "summary": {},
+                "traits": t_entry.get("traits", {}),
+            })
+        ht_bundle = {
+            "module_id": "higher_taxa",
+            "rank": "higher",
+            "version": ht_doc.get("version", "1.0"),
+            "title": ht_doc.get("title", {}),
+            "groups": ht_doc.get("groups", []),
+            "characters": ht_doc.get("characters", []),
+            "genera_count": len(ht_rows),
+            "encoded_count": len(ht_rows),
+            "species_count": sum(r["species_count"] for r in ht_rows),
+            "genera": ht_rows,
+        }
+        outputs[OUT_MODULES_DIR / "higher_taxa.json"] = (
+            json.dumps(ht_bundle, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
+        )
+        modules_meta.insert(0, {
+            "id": "higher_taxa",
+            "rank": "higher",
+            "family_id": None,
+            "subfamily_id": None,
+            "title": ht_doc.get("title", {}),
+            "genera_count": len(ht_rows),
+            "encoded_count": len(ht_rows),
+            "species_count": ht_bundle["species_count"],
+            "file": "data/id-modules/higher_taxa.json",
+        })
+
     subfams_by_family: dict[str, list[dict]] = {}
     for sf in taxonomy.get("subfamilies", []):
         fid = sf.get("family")
@@ -485,7 +580,7 @@ def build_all() -> dict[Path, str]:
     ]
 
     core_bundle = {
-        "version": "2.1",
+        "version": "2.2",
         "modules": modules_meta,
         "taxonomy_tree": taxonomy_tree,
         "geo": geo_adj,

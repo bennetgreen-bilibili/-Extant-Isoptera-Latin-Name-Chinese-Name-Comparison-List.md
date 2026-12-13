@@ -35,6 +35,13 @@
       "zh-CN": "触角节数",
       "en": "Antennae",
       "es": "Antenas"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "工蚁特征",
+      "en": "Worker characters",
+      "es": "Caracteres de la obrera"
     }
   ],
   "characters": [
@@ -222,6 +229,71 @@
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
         "es": "Segmentos antenales del alado"
+      }
+    },
+    {
+      "id": "w_pronotum_shape",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁前胸背板形态",
+        "en": "Worker pronotum shape",
+        "es": "Forma del pronoto de la obrera"
+      },
+      "states": [
+        {
+          "id": "saddle",
+          "zh-CN": "马鞍形（前叶翘起）",
+          "en": "Saddle-shaped",
+          "es": "En silla de montar"
+        },
+        {
+          "id": "flat",
+          "zh-CN": "扁平（前叶不明显翘起）",
+          "en": "Flat",
+          "es": "Plano"
+        }
+      ]
+    },
+    {
+      "id": "w_antennal_seg3",
+      "caste": "worker",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁触角第 3 节",
+        "en": "Worker 3rd antennal segment",
+        "es": "3.er segmento antenal de la obrera"
+      },
+      "states": [
+        {
+          "id": "longer_than_2",
+          "zh-CN": "长于第 2 节",
+          "en": "Longer than 2nd",
+          "es": "Más largo que el 2.º"
+        },
+        {
+          "id": "subequal_or_short",
+          "zh-CN": "近等于或短于第 2 节",
+          "en": "Subequal or shorter than 2nd",
+          "es": "Subigual o más corto"
+        }
+      ]
+    },
+    {
+      "id": "w_antennal_count",
+      "caste": "worker",
+      "layer": "L2",
+      "type": "numeric",
+      "unit": "segments",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁触角节数",
+        "en": "Worker antennal segments",
+        "es": "Segmentos antenales de la obrera"
       }
     }
   ]

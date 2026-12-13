@@ -8,5 +8,9 @@
     "en": "Genus morphology not yet archived on this site; all traits remain unencoded and will not be excluded by mismatch.",
     "es": "Morfología del género aún no archivada en el sitio; los caracteres permanecen sin codificar y no se excluyen."
   },
-  "traits": {}
+  "traits": {
+    "w_pseudergate_general": [
+      "kalotermitid_pseudergate"
+    ]
+  }
 }

@@ -35,6 +35,20 @@
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
       "es": "Antenas y ojos"
+    },
+    {
+      "id": "alate_core",
+      "caste": "alate",
+      "zh-CN": "有翅成虫特征",
+      "en": "Alate characters",
+      "es": "Caracteres del alado"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "拟工蚁特征",
+      "en": "Pseudergate characters",
+      "es": "Caracteres del pseudergado"
     }
   ],
   "characters": [
@@ -110,6 +124,46 @@
         "en": "Soldier antennal segments",
         "es": "Segmentos antenales del soldado"
       }
+    },
+    {
+      "id": "a_ocelli_cerci",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "alate_core",
+      "label": {
+        "zh-CN": "单眼与尾须",
+        "en": "Ocelli & cerci",
+        "es": "Ocelos y cercos"
+      },
+      "states": [
+        {
+          "id": "no_ocelli_4_6_cerci",
+          "zh-CN": "无单眼，跗节 4 节，尾须 4–6 节，前胸背板扁平窄于头",
+          "en": "Ocelli absent, 4-segmented tarsi, 4–6-segmented cerci",
+          "es": "Sin ocelos, tarsos de 4 seg., cercos de 4–6 seg."
+        }
+      ]
+    },
+    {
+      "id": "w_pseudergate_cerci",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "拟工蚁尾须与前胸背板",
+        "en": "Pseudergate cerci & pronotum",
+        "es": "Cercos y pronoto del pseudergado"
+      },
+      "states": [
+        {
+          "id": "pseudergate_4_6_cerci",
+          "zh-CN": "无真工蚁（拟工蚁），尾须 4–6 节，前胸背板扁平窄于头",
+          "en": "Pseudergate, 4–6-segmented cerci, flat pronotum narrower than head",
+          "es": "Pseudergado, cercos de 4–6 seg., pronoto plano"
+        }
+      ]
     }
   ]
 }

@@ -19,6 +19,12 @@
     ],
     "a_forewing_m_position": [
       "near_rs"
+    ],
+    "s_tarsi_mandibles": [
+      "5_seg_robust"
+    ],
+    "w_tarsi_caste": [
+      "true_worker_5_tarsi"
     ]
   }
 }

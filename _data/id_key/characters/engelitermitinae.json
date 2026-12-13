@@ -22,6 +22,13 @@
       "zh-CN": "工蚁上颚与消化道",
       "en": "Worker mandibles & gut",
       "es": "Mandíbulas e intestino de obrera"
+    },
+    {
+      "id": "alate_core",
+      "caste": "alate",
+      "zh-CN": "有翅成虫特征",
+      "en": "Alate characters",
+      "es": "Caracteres del alado"
     }
   ],
   "characters": [
@@ -62,6 +69,26 @@
           "zh-CN": "端齿宽、与第一缘齿远隔、磨区无脊；肠瓣 6 光滑瓣垫各具 1 小刺",
           "en": "Wide apical-M1 gap, smooth molar; 6 smooth valve cushions with 1 spine each",
           "es": "Amplia brecha apical-M1, válvula con 6 cojines con 1 espina"
+        }
+      ]
+    },
+    {
+      "id": "a_fontanelle_clypeus",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "alate_core",
+      "label": {
+        "zh-CN": "有翅成虫囟与后唇基",
+        "en": "Alate fontanelle & postclypeus",
+        "es": "Fontanela y postclípeo del alado"
+      },
+      "states": [
+        {
+          "id": "small_round_flat_clypeus",
+          "zh-CN": "囟小圆形位于两单眼间，囟前具两片新月形斑，后唇基不膨隆，第 3 节短于第 2 节",
+          "en": "Small round fontanelle between ocelli with two crescent spots, flat postclypeus",
+          "es": "Fontanela pequeña redonda, postclípeo plano"
         }
       ]
     }

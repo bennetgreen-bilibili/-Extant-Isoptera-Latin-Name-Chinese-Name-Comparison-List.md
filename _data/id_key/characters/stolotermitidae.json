@@ -42,6 +42,13 @@
       "zh-CN": "触角节数",
       "en": "Antennae",
       "es": "Antenas"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "拟工蚁特征",
+      "en": "Pseudergate characters",
+      "es": "Caracteres del pseudergado"
     }
   ],
   "characters": [
@@ -168,6 +175,32 @@
         "en": "Alate antennal segments",
         "es": "Segmentos antenales del alado"
       }
+    },
+    {
+      "id": "w_pronotum_cerci",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "拟工蚁前胸背板与尾须",
+        "en": "Pseudergate pronotum & cerci",
+        "es": "Pronoto y cercos del pseudergado"
+      },
+      "states": [
+        {
+          "id": "wide_pronotum_5_cerci",
+          "zh-CN": "前胸背板宽展（非心形），尾须 5 节，无真工蚁",
+          "en": "Broad pronotum (not cordate), 5-segmented cerci",
+          "es": "Pronoto ancho, cercos de 5 segmentos"
+        },
+        {
+          "id": "cordate_pronotum_flat",
+          "zh-CN": "前胸背板小型近心形，头与体扁平，尾须 4–5 节",
+          "en": "Small cordate pronotum, flattened head & body",
+          "es": "Pronoto pequeño cordiforme, cuerpo aplanado"
+        }
+      ]
     }
   ]
 }

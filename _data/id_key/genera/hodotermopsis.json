@@ -23,6 +23,12 @@
     "s_antennal_count": [
       20,
       24
+    ],
+    "a_ocelli_cerci": [
+      "no_ocelli_4_6_cerci"
+    ],
+    "w_pseudergate_cerci": [
+      "pseudergate_4_6_cerci"
     ]
   }
 }

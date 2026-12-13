@@ -42,6 +42,13 @@
       "zh-CN": "触角节数",
       "en": "Antennae",
       "es": "Antenas"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "工蚁特征",
+      "en": "Worker characters",
+      "es": "Caracteres de la obrera"
     }
   ],
   "characters": [
@@ -174,6 +181,52 @@
         "en": "Alate antennal segments",
         "es": "Segmentos antenales del alado"
       }
+    },
+    {
+      "id": "w_compound_eyes",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁复眼与体色",
+        "en": "Worker compound eyes",
+        "es": "Ojos compuestos de la obrera"
+      },
+      "states": [
+        {
+          "id": "black_eyes_present",
+          "zh-CN": "具明显黑色复眼（地面采食型，真工蚁）",
+          "en": "Distinct pigmented black compound eyes (foraging true worker)",
+          "es": "Ojos compuestos negros evidentes"
+        }
+      ]
+    },
+    {
+      "id": "w_mandible_teeth_spacing",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁上颚缘齿间距",
+        "en": "Worker mandibular tooth spacing",
+        "es": "Espaciado dental mandibular"
+      },
+      "states": [
+        {
+          "id": "left_wide_right_close",
+          "zh-CN": "左上颚两缘齿相距远，右上颚两缘齿靠近",
+          "en": "Left M1–M2 widely spaced, right M1–M2 close",
+          "es": "Izquierda muy separados, derecha cercanos"
+        },
+        {
+          "id": "small_subequal_apical",
+          "zh-CN": "上颚前两齿小而近等大，触角 24–32 节",
+          "en": "First two teeth small and subequal, 24–32 antennal segments",
+          "es": "Primeros dos dientes pequeños subiguales"
+        }
+      ]
     }
   ]
 }

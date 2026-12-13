@@ -66,6 +66,9 @@
     "a_antennal_count": [
       13,
       19
+    ],
+    "w_pseudergate_general": [
+      "kalotermitid_pseudergate"
     ]
   }
 }

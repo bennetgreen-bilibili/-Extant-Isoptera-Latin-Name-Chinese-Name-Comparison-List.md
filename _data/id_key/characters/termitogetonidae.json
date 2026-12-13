@@ -42,6 +42,13 @@
       "zh-CN": "触角节数",
       "en": "Antennae",
       "es": "Antenas"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "工蚁特征",
+      "en": "Worker characters",
+      "es": "Caracteres de la obrera"
     }
   ],
   "characters": [
@@ -130,6 +137,26 @@
         "en": "Alate antennal segments",
         "es": "Segmentos antenales del alado"
       }
+    },
+    {
+      "id": "w_body_pronotum",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁体毛与前胸背板",
+        "en": "Worker pilosity & pronotum",
+        "es": "Pilosidad y pronoto de la obrera"
+      },
+      "states": [
+        {
+          "id": "dense_hair_narrow_pronotum",
+          "zh-CN": "全体密被短毛，前胸背板极小（宽约头宽之半），跗节 4 节",
+          "en": "Densely pubescent, very narrow pronotum (~half head width), 4-seg. tarsi",
+          "es": "Densamente pilosa, pronoto muy estrecho (~mitad de cabeza)"
+        }
+      ]
     }
   ]
 }

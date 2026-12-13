@@ -35,6 +35,20 @@
       "zh-CN": "前胸背板",
       "en": "Pronotum",
       "es": "Pronoto"
+    },
+    {
+      "id": "alate_core",
+      "caste": "alate",
+      "zh-CN": "有翅成虫特征",
+      "en": "Alate characters",
+      "es": "Caracteres del alado"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "工蚁特征",
+      "en": "Worker characters",
+      "es": "Caracteres de la obrera"
     }
   ],
   "characters": [
@@ -180,6 +194,52 @@
         "en": "Soldier antennal segments",
         "es": "Segmentos antenales del soldado"
       }
+    },
+    {
+      "id": "a_mandible_spurs",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "alate_core",
+      "label": {
+        "zh-CN": "有翅成虫上颚端齿与距式",
+        "en": "Alate mandible apical tooth & spurs",
+        "es": "Diente apical y espolones del alado"
+      },
+      "states": [
+        {
+          "id": "elongate_apical_1_tooth_222",
+          "zh-CN": "上颚端齿极度伸长尖锐、缘齿减至 1 枚，端距式 2:2:2，触角 13–14 节",
+          "en": "Extremely elongate apical tooth, 1 marginal tooth, 2:2:2 spurs, 13–14 ant. segs",
+          "es": "Diente apical muy alargado, 1 diente marginal, 2:2:2"
+        }
+      ]
+    },
+    {
+      "id": "w_mandible_specialization",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁上颚特化程度",
+        "en": "Worker mandible specialization",
+        "es": "Especialización mandibular de la obrera"
+      },
+      "states": [
+        {
+          "id": "elongate_apical_1_tooth",
+          "zh-CN": "上颚端齿极度伸长尖锐，缘齿减至 1 枚，触角 13 节",
+          "en": "Apical tooth extremely elongated and sharp, marginal teeth reduced to 1",
+          "es": "Diente apical muy alargado, 1 diente marginal"
+        },
+        {
+          "id": "standard_rhino_type",
+          "zh-CN": "常规多齿型工蚁上颚",
+          "en": "Standard multi-toothed worker mandible",
+          "es": "Mandíbula estándar con varios dientes"
+        }
+      ]
     }
   ]
 }

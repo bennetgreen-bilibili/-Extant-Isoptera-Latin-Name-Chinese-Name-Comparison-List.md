@@ -27,6 +27,9 @@
     "a_antennal_count": [
       15,
       17
+    ],
+    "w_pronotum_cerci": [
+      "wide_pronotum_5_cerci"
     ]
   }
 }

@@ -24,6 +24,9 @@
     "s_antennal_count": [
       13,
       13
+    ],
+    "w_mandible_molar": [
+      "small_apical_wood_feeding"
     ]
   }
 }

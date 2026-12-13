@@ -29,6 +29,9 @@
     "s_antennal_count": [
       13,
       13
+    ],
+    "w_mandible_specialization": [
+      "standard_rhino_type"
     ]
   }
 }

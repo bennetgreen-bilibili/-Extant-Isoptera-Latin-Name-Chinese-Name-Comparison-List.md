@@ -17,6 +17,9 @@
     ],
     "w_enteric_valve": [
       "wide_gap_single_spine"
+    ],
+    "a_fontanelle_clypeus": [
+      "small_round_flat_clypeus"
     ]
   }
 }

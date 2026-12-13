@@ -27,6 +27,9 @@
     "a_antennal_count": [
       9,
       15
+    ],
+    "w_body_pronotum": [
+      "dense_hair_narrow_pronotum"
     ]
   }
 }

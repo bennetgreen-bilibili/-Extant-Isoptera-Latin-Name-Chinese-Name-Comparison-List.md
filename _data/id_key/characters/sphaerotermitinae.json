@@ -22,6 +22,20 @@
       "zh-CN": "触角与足",
       "en": "Antennae & legs",
       "es": "Antenas y patas"
+    },
+    {
+      "id": "alate_core",
+      "caste": "alate",
+      "zh-CN": "有翅成虫特征",
+      "en": "Alate characters",
+      "es": "Caracteres del alado"
+    },
+    {
+      "id": "worker_core",
+      "caste": "worker",
+      "zh-CN": "工蚁特征",
+      "en": "Worker characters",
+      "es": "Caracteres de la obrera"
     }
   ],
   "characters": [
@@ -57,6 +71,46 @@
         "en": "Soldier antennal segments",
         "es": "Segmentos antenales del soldado"
       }
+    },
+    {
+      "id": "a_ant3_spurs",
+      "caste": "alate",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "alate_core",
+      "label": {
+        "zh-CN": "有翅成虫触角、单眼与距式",
+        "en": "Alate antennae, ocelli & spurs",
+        "es": "Antenas, ocelos y espolones"
+      },
+      "states": [
+        {
+          "id": "seg3_tiny_ocelli_close_222",
+          "zh-CN": "触角第 3 节甚小，单眼大且极近复眼，端距式 2:2:2，无刺突",
+          "en": "3rd antennal seg. very small, large ocelli very close to eyes, 2:2:2 spurs",
+          "es": "3.er seg. muy pequeño, ocelos muy cercanos, 2:2:2"
+        }
+      ]
+    },
+    {
+      "id": "w_ant13_spurs",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_core",
+      "label": {
+        "zh-CN": "工蚁触角与距式",
+        "en": "Worker antennae & spurs",
+        "es": "Antenas y espolones de la obrera"
+      },
+      "states": [
+        {
+          "id": "ant13_222",
+          "zh-CN": "触角 13 节，胫节距式 2:2:2（细菌梳食性）",
+          "en": "13 antennal segments, 2:2:2 spurs",
+          "es": "13 seg. antenales, 2:2:2"
+        }
+      ]
     }
   ]
 }

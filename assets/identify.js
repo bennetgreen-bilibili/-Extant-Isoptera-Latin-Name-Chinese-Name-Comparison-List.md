@@ -52,6 +52,10 @@
       inputPlaceholder: "实测值",
       clear: "清除",
       candidates: "候选属",
+      candidatesHigher: "候选科 / 亚科",
+      higherKeyLabel: "全目顶层检索（13 科 / 18 亚科）",
+      generaUnit: "属",
+      enterGenusKey: "进入分属检索",
       strictMatch: "严格吻合",
       btnCompare: "并排对比",
       compareDiffOnly: "仅看差异项",
@@ -123,6 +127,10 @@
       inputPlaceholder: "Value",
       clear: "Clear",
       candidates: "Candidate genera",
+      candidatesHigher: "Candidate families / subfamilies",
+      higherKeyLabel: "Higher-Taxon Key (13 Families / 18 Subfamilies)",
+      generaUnit: "gen.",
+      enterGenusKey: "Open genus key",
       strictMatch: "Exact",
       btnCompare: "Compare",
       compareDiffOnly: "Differences only",
@@ -194,6 +202,10 @@
       inputPlaceholder: "Valor",
       clear: "Limpiar",
       candidates: "Géneros candidatos",
+      candidatesHigher: "Familias / subfamilias candidatas",
+      higherKeyLabel: "Clave superior (13 familias / 18 subfamilias)",
+      generaUnit: "gén.",
+      enterGenusKey: "Abrir clave de géneros",
       strictMatch: "Exactos",
       btnCompare: "Comparar",
       compareDiffOnly: "Solo diferencias",
@@ -241,7 +253,7 @@
   }
 
   const state = {
-    moduleId: "kalotermitidae",
+    moduleId: "higher_taxa",
     caste: "soldier", // soldier | alate | worker (all castes' selections are always remembered & combined)
     realm: "",
     province: "",
@@ -262,6 +274,8 @@
     speciesMeasExpanded: false,
     speciesTraits: {},
     speciesGeoOnly: false,
+    speciesCompareIds: [],
+    speciesCompareOpen: false,
     soldierMorph: "all" // all | major | medium | minor
   };
 
@@ -444,10 +458,18 @@
 
   function renderScopePopover() {
     const tree = CORE.taxonomy_tree || [];
+    const htMod = (CORE.modules || []).find(m => m.id === "higher_taxa");
     return `
       <div class="id-popover" data-popover="scope">
         <div class="id-popover-title">${esc(T.scopeTitle)}</div>
         <ul class="id-tree-list">
+          ${htMod ? `
+            <li style="margin-bottom:0.35rem;padding-bottom:0.35rem;border-bottom:1px solid var(--border, #e5e7eb);">
+              <div class="id-tree-row is-clickable${state.moduleId === "higher_taxa" ? " is-active" : ""}" data-pick-module="higher_taxa">
+                <span><strong>★ ${esc(T.higherKeyLabel)}</strong></span>
+                <span class="id-tree-meta">${htMod.genera_count}</span>
+              </div>
+            </li>` : ""}
           ${tree.map(fam => {
             const hasSub = fam.subfamilies && fam.subfamilies.length > 0;
             const exp = !!state.expandedFamilies[fam.id];
@@ -793,6 +815,37 @@
       </section>`;
   }
 
+  function getSpeciesTraitVals(sp, caste, charId) {
+    const trObj = sp.traits || {};
+    if (caste === "soldier" && state.soldierMorph !== "all") {
+      const sub = (trObj[`soldier_${state.soldierMorph}`] || {})[charId];
+      if (sub && sub.length) return sub;
+    }
+    return (trObj[caste] || {})[charId];
+  }
+
+  function computeSpeciesGain(charDef, speciesList, caste) {
+    if (speciesList.length <= 1) return 0;
+    const counts = {};
+    let known = 0;
+    for (const sp of speciesList) {
+      const vals = getSpeciesTraitVals(sp, caste, charDef.id);
+      if (!vals || !vals.length) continue;
+      known++;
+      for (const v of vals) counts[v] = (counts[v] || 0) + 1;
+    }
+    if (known < 2) return 0;
+    const vs = Object.values(counts);
+    if (vs.length <= 1 || vs.every(v => v === known)) return 0;
+    const total = vs.reduce((s, v) => s + v, 0);
+    let entropy = 0;
+    for (const v of vs) {
+      const p = v / total;
+      entropy -= p * Math.log2(p);
+    }
+    return entropy * (known / speciesList.length);
+  }
+
   function computeSpeciesView(mod) {
     const gid = state.speciesGenusId;
     const bundle = SPECIES_CACHE[gid];
@@ -816,26 +869,8 @@
     const allMeasKeys = Object.entries(measCounts).sort((a, b) => b[1] - a[1]).map(x => x[0]);
     const shownMeasKeys = state.speciesMeasExpanded ? allMeasKeys.slice(0, 10) : allMeasKeys.slice(0, 4);
 
-    const allSpChars = (CORE.species_characters || []).filter(c => c.caste === activeCaste);
-    const activeSpChars = [];
-    for (const c of allSpChars) {
-      const stCounts = {};
-      for (const sp of bundle.species) {
-        const vals = ((sp.traits || {})[activeCaste] || {})[c.id];
-        if (!vals) continue;
-        for (const v of vals) stCounts[v] = (stCounts[v] || 0) + 1;
-      }
-      const presentStates = Object.keys(stCounts);
-      if (presentStates.length >= 2 || state.speciesTraits[c.id]) {
-        activeSpChars.push({ charDef: c, stCounts, distinctCount: presentStates.length });
-      }
-    }
-    activeSpChars.sort((a, b) => {
-      const sa = state.speciesTraits[a.charDef.id] ? 1 : 0;
-      const sb = state.speciesTraits[b.charDef.id] ? 1 : 0;
-      if (sa !== sb) return sb - sa;
-      return b.distinctCount - a.distinctCount;
-    });
+    const spCharById = {};
+    (CORE.species_characters || []).forEach(c => { spCharById[c.id] = c; });
 
     const hasGeoSel = Boolean(state.province || state.realm);
     const selectedSpTraitEntries = Object.entries(state.speciesTraits);
@@ -890,23 +925,50 @@
       if (!measOk) continue;
 
       let matchedTraits = 0;
-      let traitConflict = false;
+      const conflicts = [];
       for (const [tid, chosenState] of selectedSpTraitEntries) {
         const tCaste = tid.startsWith("sp_a_") ? "alate" : (tid.startsWith("sp_w_") ? "worker" : "soldier");
-        const rec = ((sp.traits || {})[tCaste] || {})[tid];
+        const rec = getSpeciesTraitVals(sp, tCaste, tid);
         if (!rec || !rec.length) continue;
         if (rec.includes(chosenState)) matchedTraits += 1;
-        else { traitConflict = true; break; }
+        else conflicts.push({ charDef: spCharById[tid], selected: chosenState, recorded: rec });
       }
-      if (traitConflict) continue;
+      if (conflicts.length > state.tolerance) continue;
 
-      scored.push({ sp, inGeo, matchedTraits });
+      scored.push({ sp, inGeo, matchedTraits, conflicts });
     }
 
     scored.sort((a, b) => {
+      if (a.conflicts.length !== b.conflicts.length) return a.conflicts.length - b.conflicts.length;
       if (b.matchedTraits !== a.matchedTraits) return b.matchedTraits - a.matchedTraits;
       if (hasGeoSel && a.inGeo !== b.inGeo) return a.inGeo ? -1 : 1;
       return a.sp.latin.localeCompare(b.sp.latin);
+    });
+
+    const strictSp = scored.filter(x => x.conflicts.length === 0).map(x => x.sp);
+    const poolForGain = strictSp.length >= 2 ? strictSp : bundle.species;
+
+    const allSpChars = (CORE.species_characters || []).filter(c => c.caste === activeCaste);
+    const activeSpChars = [];
+    for (const c of allSpChars) {
+      const stCounts = {};
+      for (const sp of poolForGain) {
+        const vals = getSpeciesTraitVals(sp, activeCaste, c.id);
+        if (!vals) continue;
+        for (const v of vals) stCounts[v] = (stCounts[v] || 0) + 1;
+      }
+      const presentStates = Object.keys(stCounts);
+      if (presentStates.length >= 2 || state.speciesTraits[c.id]) {
+        const gain = computeSpeciesGain(c, poolForGain, activeCaste);
+        activeSpChars.push({ charDef: c, stCounts, distinctCount: presentStates.length, gain });
+      }
+    }
+    activeSpChars.sort((a, b) => {
+      const sa = state.speciesTraits[a.charDef.id] ? 1 : 0;
+      const sb = state.speciesTraits[b.charDef.id] ? 1 : 0;
+      if (sa !== sb) return sb - sa;
+      if (Math.abs(b.gain - a.gain) > 0.01) return b.gain - a.gain;
+      return b.distinctCount - a.distinctCount;
     });
 
     return {
@@ -1029,6 +1091,68 @@
       </aside>`;
   }
 
+  function renderSpeciesCompareBox(sv) {
+    const { bundle, activeCaste, measBucketKey, allMeasKeys } = sv;
+    const spMap = {};
+    bundle.species.forEach(s => { spMap[s.slug] = s; });
+    const cols = state.speciesCompareIds.map(id => spMap[id]).filter(Boolean);
+    if (cols.length < 2) return "";
+    const termMap = CORE.measure_terms || {};
+    const chars = (CORE.species_characters || []).filter(c => c.caste === activeCaste);
+
+    const rows = [];
+    for (const mk of allMeasKeys.slice(0, 12)) {
+      const tm = termMap[mk] || {};
+      const lbl = (LANG === "en" ? tm.en : LANG === "es" ? tm.es : tm.zh) || mk;
+      const vals = cols.map(sp => {
+        const spM = sp.measurements || {};
+        const rng = (spM[measBucketKey] || {})[mk] || (spM[activeCaste] || {})[mk];
+        return rng ? (rng[0] === rng[1] ? `${rng[0]}` : `${rng[0]}–${rng[1]}`) : "—";
+      });
+      const nonEmpty = vals.filter(v => v !== "—");
+      if (!nonEmpty.length) continue;
+      rows.push({ label: lbl, vals, isDiff: new Set(nonEmpty).size > 1 });
+    }
+    for (const c of chars) {
+      const vals = cols.map(sp => {
+        const arr = getSpeciesTraitVals(sp, activeCaste, c.id);
+        return arr && arr.length ? formatTraitValue(c, arr) : "—";
+      });
+      const nonEmpty = vals.filter(v => v !== "—");
+      if (!nonEmpty.length) continue;
+      rows.push({ label: tr(c.label), vals, isDiff: new Set(nonEmpty).size > 1 });
+    }
+    const filteredRows = rows.filter(r => !state.compareDiffOnly || r.isDiff);
+
+    return `
+      <section class="id-diff-box">
+        <div class="id-diff-head">
+          <h3>${cols.map(s => `<i>${esc(s.latin)}</i>`).join(" · ")}</h3>
+          <div class="id-bar-right">
+            <button type="button" class="id-outline-btn" id="id-btn-toggle-sp-diff">${esc(state.compareDiffOnly ? T.compareAll : T.compareDiffOnly)}</button>
+            <button type="button" class="id-ghost-btn" id="id-btn-close-sp-compare">${esc(T.close)}</button>
+          </div>
+        </div>
+        <div class="id-diff-wrap">
+          <table class="id-diff-table">
+            <thead>
+              <tr>
+                <th></th>
+                ${cols.map(s => `<th><i>${esc(s.latin)}</i><br><small style="color:var(--muted);font-weight:400;">${esc(s.zh)}</small></th>`).join("")}
+              </tr>
+            </thead>
+            <tbody>
+              ${filteredRows.map(r => `
+                <tr class="${r.isDiff ? "is-diff" : ""}">
+                  <td><strong>${esc(r.label)}</strong></td>
+                  ${r.vals.map(v => `<td>${esc(v)}</td>`).join("")}
+                </tr>`).join("")}
+            </tbody>
+          </table>
+        </div>
+      </section>`;
+  }
+
   function renderSpeciesMain(sv) {
     if (!sv.bundle) {
       return `
@@ -1043,6 +1167,7 @@
     }
     const { bundle, modShort, activeCaste, measBucketKey, allMeasKeys, hasGeoSel, scored } = sv;
     const termMap = CORE.measure_terms || {};
+    const spDiffHtml = state.speciesCompareOpen && state.speciesCompareIds.length >= 2 ? renderSpeciesCompareBox(sv) : "";
 
     return `
       <section class="id-main">
@@ -1052,11 +1177,18 @@
             <span>›</span>
             <span><strong><i>${esc(bundle.latin)}</i> ${esc(bundle.zh)}</strong> (${scored.length} / ${bundle.species_count} ${esc(T.speciesUnit)})</span>
           </div>
-          <a class="id-outline-btn" href="${esc(BASE + LANGP)}/genus/${esc(bundle.genus_id)}/">${esc(T.btnGenusPage)} ↗</a>
+          <div class="id-bar-right">
+            <button type="button" class="id-outline-btn${state.speciesCompareIds.length >= 2 ? " is-primary" : ""}" id="id-btn-open-sp-compare"${state.speciesCompareIds.length < 2 ? " disabled" : ""}>
+              ${esc(T.btnCompare)} (${state.speciesCompareIds.length})
+            </button>
+            <a class="id-outline-btn" href="${esc(BASE + LANGP)}/genus/${esc(bundle.genus_id)}/">${esc(T.btnGenusPage)} ↗</a>
+          </div>
         </div>
 
+        ${spDiffHtml}
+
         <div class="id-sp-rows">
-          ${scored.slice(0, 120).map(({ sp, inGeo, matchedTraits }) => {
+          ${scored.slice(0, 120).map(({ sp, inGeo, matchedTraits, conflicts }) => {
             const spM = sp.measurements || {};
             const fmtMeas = (obj) => allMeasKeys.filter(k => obj && obj[k]).slice(0, 5).map(k => {
               const tm = termMap[k] || {};
@@ -1088,21 +1220,33 @@
             const snip = (activeCaste === "soldier" && state.soldierMorph !== "all" && snips[`soldier_${state.soldierMorph}`])
               || snips[activeCaste] || snips.diagnosis || snips.soldier || snips.alate || snips.worker || "";
             const dist = LANG === "zh-CN" ? (sp.dist_zh || sp.dist_en) : (sp.dist_en || sp.dist_zh);
+            const checked = state.speciesCompareIds.includes(sp.slug);
             const spDots = [];
             if ((sp.soldier_morphs || []).length >= 3) spDots.push(`<span class="id-dot id-dot-warn">${esc(T.morphBadge3)}</span>`);
             else if ((sp.soldier_morphs || []).length === 2) spDots.push(`<span class="id-dot id-dot-warn">${esc(T.morphBadge2)}</span>`);
             if (matchedTraits > 0) spDots.push(`<span class="id-dot id-dot-ok">${matchedTraits} ${esc(T.speciesMatched)}</span>`);
+            if (conflicts && conflicts.length > 0) spDots.push(`<span class="id-dot id-dot-danger">${conflicts.length} ${esc(T.diagConflict)}</span>`);
             if (hasGeoSel && inGeo) spDots.push(`<span class="id-dot id-dot-ok">${esc(T.geoIn)}</span>`);
+            const conflictHtml = conflicts && conflicts.length ? `
+              <ul class="id-conflict-note">
+                ${conflicts.map(cf => `<li>${esc(tr(cf.charDef.label))}：${esc(formatTraitValue(cf.charDef, cf.recorded))}</li>`).join("")}
+              </ul>` : "";
             return `
-              <article class="id-sp-row">
+              <article class="id-sp-row${conflicts && conflicts.length ? " has-conflict" : ""}">
                 <div class="id-entry-top">
-                  <a class="id-latin" style="font-size:1rem;" href="${esc(BASE + LANGP)}/species/${esc(sp.slug)}/">${esc(sp.latin)}</a>
-                  <span class="id-zh">${esc(sp.zh)}</span>
+                  <div>
+                    <a class="id-latin" style="font-size:1rem;" href="${esc(BASE + LANGP)}/species/${esc(sp.slug)}/">${esc(sp.latin)}</a>
+                    <span class="id-zh">${esc(sp.zh)}</span>
+                  </div>
+                  <div class="id-entry-actions">
+                    <label class="id-cmp-label"><input type="checkbox" data-sp-compare="${esc(sp.slug)}"${checked ? " checked" : ""}> ${esc(T.btnCompare)}</label>
+                  </div>
                 </div>
                 ${spDots.length ? `<div class="id-diag-line">${spDots.join("")}</div>` : ""}
                 ${dist ? `<div class="id-trait-help">${esc(dist.slice(0, 150))}</div>` : ""}
                 ${mStr ? `<div class="id-sp-meas-line">${esc(mStr)}</div>` : ""}
                 ${snip ? `<p class="id-entry-note">${esc(snip.slice(0, 200))}</p>` : ""}
+                ${conflictHtml}
               </article>`;
           }).join("")}
         </div>
@@ -1110,14 +1254,14 @@
   }
 
   function renderMain(mod, evaluated, strictGenera) {
-
+    const isHigher = mod.rank === "higher";
     const compactMode = evaluated.length > 8;
     const diffHtml = state.compareOpen && state.compareIds.length >= 2 ? renderCompareBox(mod) : "";
 
     const rowsHtml = evaluated.map(item => {
       const g = item.genus;
       const checked = state.compareIds.includes(g.id);
-      const showDetail = !compactMode || !!state.expandedGenera[g.id] || item.conflicts.length > 0;
+      const showDetail = isHigher || !compactMode || !!state.expandedGenera[g.id] || item.conflicts.length > 0;
       const noteText = tr(g.notes) || tr(g.summary);
 
       const dots = [];
@@ -1134,17 +1278,40 @@
           ${item.conflicts.map(cf => `<li>${esc(tr(cf.charDef.label))}：${esc(formatTraitValue(cf.charDef, cf.recorded))}</li>`).join("")}
         </ul>` : "";
 
+      let nameBlock = "";
+      let extBtn = "";
+      if (isHigher) {
+        const hasMod = Boolean(g.target_module_id);
+        const pageHref = g.rank === "subfamily"
+          ? `${BASE + LANGP}/subfamily/${g.id}/`
+          : `${BASE + LANGP}/family/${g.id}/`;
+        const pageLbl = g.rank === "subfamily" ? T.btnSubfamilyPage : T.btnFamilyPage;
+        nameBlock = `
+          <div class="id-entry-name"${hasMod ? ` data-pick-module="${esc(g.target_module_id)}" title="${esc(T.enterGenusKey)}"` : ""}>
+            ${hasMod
+              ? `<button type="button" class="id-latin id-latin-btn">${esc(g.latin)}</button>`
+              : `<span class="id-latin">${esc(g.latin)}</span>`}
+            <span class="id-zh">${esc(g.zh)}</span>
+            <span class="id-sp-cnt">${g.genera_count} ${esc(T.generaUnit)} · ${g.species_count} ${esc(T.speciesUnit)}${hasMod ? " ›" : ""}</span>
+          </div>`;
+        extBtn = `<a class="id-outline-btn" href="${esc(pageHref)}">${esc(pageLbl)} ↗</a>`;
+      } else {
+        nameBlock = `
+          <div class="id-entry-name" data-open-species="${esc(g.id)}" title="${esc(T.btnSpecies)}">
+            <button type="button" class="id-latin id-latin-btn">${esc(g.latin)}</button>
+            <span class="id-zh">${esc(g.zh)}</span>
+            <span class="id-sp-cnt">${g.species_count} ${esc(T.speciesUnit)} ›</span>
+          </div>`;
+        extBtn = `<a class="id-outline-btn" href="${esc(BASE + LANGP)}/genus/${esc(g.id)}/">${esc(T.btnGenusPage)} ↗</a>`;
+      }
+
       return `
         <article class="id-entry${item.conflicts.length ? " has-conflict" : ""}">
           <div class="id-entry-top">
-            <div class="id-entry-name" data-open-species="${esc(g.id)}" title="${esc(T.btnSpecies)}">
-              <button type="button" class="id-latin id-latin-btn">${esc(g.latin)}</button>
-              <span class="id-zh">${esc(g.zh)}</span>
-              <span class="id-sp-cnt">${g.species_count} ${esc(T.speciesUnit)} ›</span>
-            </div>
+            ${nameBlock}
             <div class="id-entry-actions">
               <label class="id-cmp-label"><input type="checkbox" data-compare="${esc(g.id)}"${checked ? " checked" : ""}> ${esc(T.btnCompare)}</label>
-              <a class="id-outline-btn" href="${esc(BASE + LANGP)}/genus/${esc(g.id)}/">${esc(T.btnGenusPage)} ↗</a>
+              ${extBtn}
             </div>
           </div>
           ${dots.length ? `<div class="id-diag-line">${dots.join("")}</div>` : ""}
@@ -1157,7 +1324,7 @@
       <section class="id-main">
         <div class="id-main-head">
           <div class="id-main-count">
-            ${esc(T.candidates)} <strong>${evaluated.length}</strong> / ${mod.genera_count}
+            ${esc(isHigher ? T.candidatesHigher : T.candidates)} <strong>${evaluated.length}</strong> / ${mod.genera_count}
             <span class="id-main-sub">${esc(T.strictMatch)} ${strictGenera.length}</span>
           </div>
           <button type="button" class="id-outline-btn${state.compareIds.length >= 2 ? " is-primary" : ""}" id="id-btn-open-compare"${state.compareIds.length < 2 ? " disabled" : ""}>
@@ -1352,11 +1519,31 @@
         state.speciesMeas = {};
         state.speciesTraits = {};
         state.speciesMeasExpanded = false;
+        state.speciesCompareIds = [];
+        state.speciesCompareOpen = false;
         state.soldierMorph = "all";
         render();
         loadSpecies(gid);
       });
     });
+    root.querySelectorAll("[data-sp-compare]").forEach(chk => {
+      chk.addEventListener("change", () => {
+        const sid = chk.dataset.spCompare;
+        if (chk.checked) {
+          if (!state.speciesCompareIds.includes(sid) && state.speciesCompareIds.length < 6) state.speciesCompareIds.push(sid);
+        } else {
+          state.speciesCompareIds = state.speciesCompareIds.filter(x => x !== sid);
+          if (state.speciesCompareIds.length < 2) state.speciesCompareOpen = false;
+        }
+        render();
+      });
+    });
+    const openSpCmp = document.getElementById("id-btn-open-sp-compare");
+    if (openSpCmp) openSpCmp.addEventListener("click", () => { state.speciesCompareOpen = !state.speciesCompareOpen; render(); });
+    const closeSpCmp = document.getElementById("id-btn-close-sp-compare");
+    if (closeSpCmp) closeSpCmp.addEventListener("click", () => { state.speciesCompareOpen = false; render(); });
+    const togSpDiff = document.getElementById("id-btn-toggle-sp-diff");
+    if (togSpDiff) togSpDiff.addEventListener("click", () => { state.compareDiffOnly = !state.compareDiffOnly; render(); });
     const backBtn = document.getElementById("id-back-genera");
     if (backBtn) backBtn.addEventListener("click", () => { state.speciesGenusId = null; render(); });
     const backSideBtn = document.getElementById("id-back-genera-side");

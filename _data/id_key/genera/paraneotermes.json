@@ -88,6 +88,12 @@
     "a_antennal_count": [
       14,
       15
+    ],
+    "w_pseudergate_general": [
+      "kalotermitid_pseudergate"
+    ],
+    "w_left_mandible_ratio": [
+      "m12_gt_m3"
     ]
   }
 }

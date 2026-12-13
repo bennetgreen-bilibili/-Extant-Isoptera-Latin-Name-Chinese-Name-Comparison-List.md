@@ -897,6 +897,58 @@
         "es": "Artejos antenales del alado"
       },
       "group": "antennae_a"
+    },
+    {
+      "id": "w_left_mandible_ratio",
+      "caste": "worker",
+      "layer": "L1",
+      "type": "categorical",
+      "group": "worker_pseudergate",
+      "label": {
+        "zh-CN": "拟工蚁左上颚缘齿比例（与有翅成虫一致）",
+        "en": "Pseudergate left mandible M1+2 vs M3 ratio",
+        "es": "Proporción M1+2 vs M3 (mandíbula izq.)"
+      },
+      "states": [
+        {
+          "id": "m12_gt_m3",
+          "zh-CN": "第 1+2 缘齿后缘明显长于第 3 缘齿前缘",
+          "en": "Posterior margin of M1+2 longer than anterior margin of M3",
+          "es": "Margen posterior de M1+2 más largo que el anterior de M3"
+        },
+        {
+          "id": "m12_eq_m3",
+          "zh-CN": "第 1+2 缘齿后缘与第 3 缘齿前缘近等长",
+          "en": "Posterior margin of M1+2 subequal to anterior margin of M3",
+          "es": "M1+2 subigual a M3"
+        },
+        {
+          "id": "m12_lt_m3",
+          "zh-CN": "第 1+2 缘齿后缘短于第 3 缘齿前缘",
+          "en": "Posterior margin of M1+2 shorter than anterior margin of M3",
+          "es": "Margen posterior de M1+2 más corto que M3"
+        }
+      ]
+    },
+    {
+      "id": "w_pseudergate_general",
+      "caste": "worker",
+      "layer": "L2",
+      "type": "categorical",
+      "group": "worker_pseudergate",
+      "label": {
+        "zh-CN": "拟工蚁基本特征",
+        "en": "Pseudergate general characters",
+        "es": "Caracteres generales del pseudergado"
+      },
+      "states": [
+        {
+          "id": "kalotermitid_pseudergate",
+          "zh-CN": "无真工蚁（拟工蚁），端距式 3:3:3，跗节 4 节，前胸背板扁平",
+          "en": "Pseudergate (no true worker), 3:3:3 spurs, 4-seg. tarsi, flat pronotum",
+          "es": "Pseudergado, 3:3:3, tarsos de 4 seg., pronoto plano"
+        }
+      ]
     }
   ],
   "groups": [
@@ -969,6 +1021,13 @@
       "zh-CN": "足、胫刺与爪间突",
       "en": "Legs, tibial spines & arolium",
       "es": "Patas, espinas y arolio"
+    },
+    {
+      "id": "worker_pseudergate",
+      "caste": "worker",
+      "zh-CN": "拟工蚁（无真工蚁）",
+      "en": "Pseudergate (no true worker)",
+      "es": "Pseudergado (sin obrera verdadera)"
     }
   ]
 }
