@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "肠道共生体的外共生螺旋体",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1906 年的原始描述",
+   "heading_en": "The original description of 1906",
+   "heading_es": "La descripción original de 1906",
+   "paragraphs": [
+    {
+     "text": "根据 Banks（1906），凹额堆砂白蚁（<i>Cryptotermes cavifrons</i>）以佛罗里达 Kissimmee 腐木中的标本描述：兵蚁头前部极大扩展、背视近方形，两侧缢缩、前缘凹入，触角与上颚之间至头顶有一大而宽的凹腔；上颚大而长、强烈弯曲，约与头等长；前胸背板宽大于长、侧缘微凸；眼明显，位于头侧稍后；有翅成虫黄褐，翅透明、前缘脉淡黄。",
+     "text_en": "According to Banks (1906), <i>Cryptotermes cavifrons</i> was described from specimens in rotten wood at Kissimmee, Florida: the soldier's head is greatly enlarged in front, nearly square in dorsal view, constricted at the sides and emarginate anteriorly, with a great broad cavity running from between the antennae and mandibles to the vertex; the mandibles are large, long and strongly curved, about as long as the head; the pronotum is broader than long with slightly convex sides; the eyes are distinct, a little behind the sides of the head; the winged adult is yellowish brown with hyaline wings and yellowish costal veins.",
+     "text_es": "Según Banks (1906), <i>Cryptotermes cavifrons</i> se describió a partir de ejemplares en madera podrida en Kissimmee, Florida: la cabeza del soldado está muy ensanchada en la parte anterior, es casi cuadrada en vista dorsal, está constreñida en los lados y es emarginada por delante, con una gran cavidad amplia que va desde entre las antenas y las mandíbulas hasta el vértice; las mandíbulas son grandes, largas y fuertemente curvadas, casi tan largas como la cabeza; el pronoto es más ancho que largo con lados algo convexos; los ojos son distintos, un poco detrás de los lados de la cabeza; el adulto alado es pardo amarillento con alas hialinas y venas costales amarillentas.",
+     "src": [
+      "S0608"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0608",
+   "citation": "Banks, N. 1906. Two new termites. Entomological News 17(9): 336–337.",
+   "url": "https://archive.org/details/sim_entomological-news_1906-11_17_9"
   }
  ]
 }

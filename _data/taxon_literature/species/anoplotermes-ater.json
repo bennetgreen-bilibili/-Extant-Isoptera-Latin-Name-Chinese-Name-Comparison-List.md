@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-13",
+ "sections": [
+  {
+   "heading": "后唇基的鉴别特征",
+   "heading_en": "The diagnostic post-clypeus",
+   "heading_es": "El posclípeo diagnóstico",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1922），暗黑解甲白蚁（<i>Anoplotermes ater</i>）的有翅成虫后唇基宽为长的三倍，且不向头前突出；同文以此与巴拿马的细瘦解甲白蚁（<i>Anoplotermes gracilis</i>）相区别，后者的后唇基宽为长的两倍以上并突出于头前。",
+     "text_en": "According to Snyder (1922), the winged adult of <i>Anoplotermes ater</i> has a post-clypeus fully three times as broad as long that does not project forwards; the same work uses this character to distinguish it from <i>Anoplotermes gracilis</i> of Panama, whose post-clypeus is more than twice as broad as long and projects forwards.",
+     "text_es": "Según Snyder (1922), el adulto alado de <i>Anoplotermes ater</i> tiene un posclípeo tres veces tan ancho como largo que no se proyecta hacia delante; la misma obra utiliza este carácter para distinguirlo de <i>Anoplotermes gracilis</i> de Panamá, cuyo posclípeo es más de dos veces tan ancho como largo y se proyecta hacia delante.",
+     "src": [
+      "S0589"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0589",
+   "citation": "Snyder, T. E. 1922. New termites from Hawaii, Central and South America, and the Antilles. Proceedings of the United States National Museum 61(20): 1–32.",
+   "url": "https://archive.org/details/biostor-70207"
+  }
+ ]
+}

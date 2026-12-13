@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "巢的生长阶段与微形态",
@@ -130,6 +130,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分布与土丘",
+   "heading_en": "Distribution and mounds",
+   "heading_es": "Distribución y montículos",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 与 Rathore（1976），成堆角象白蚁（<i>Cornitermes cumulans</i>）分布于南美中部（阿根廷东北部、巴拉圭与巴西南部），是偏南的常见种；Silvestri 1903 年把 Coxipó 的土丘记在该种名下，描述为圆锥形、高约 1 m、底径与高相近，8 月或稍后分飞；Coxipó（Cuiabá）是它与西尔韦斯特里角象白蚁（<i>Cornitermes silvestrii</i>）分布交汇的地方。",
+     "text_en": "According to Roonwal and Rathore (1976), <i>Cornitermes cumulans</i> occurs in the middle part of South America (north-eastern Argentina, Paraguay and southern Brazil) and is a common southern species; Silvestri in 1903 recorded the mounds at Coxipó under this species, describing them as conical, about 1 m high with a basal diameter about equal to the height, with swarming in August or a little later; Coxipó (Cuiabá) is where the ranges of this species and <i>Cornitermes silvestrii</i> meet.",
+     "text_es": "Según Roonwal y Rathore (1976), <i>Cornitermes cumulans</i> se distribuye por la parte central de Sudamérica (noreste de Argentina, Paraguay y sur de Brasil) y es una especie meridional común; Silvestri en 1903 registró los montículos de Coxipó bajo esta especie, describiéndolos como cónicos, de unos 1 m de altura y con un diámetro basal aproximadamente igual a la altura, con enjambrazón en agosto o algo más tarde; Coxipó (Cuiabá) es el punto donde se encuentran las áreas de esta especie y de <i>Cornitermes silvestrii</i>.",
+     "src": [
+      "S0588"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -157,6 +172,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0588",
+   "citation": "Roonwal, M. L.; Rathore, N. S. 1976. Termites from the Amazon basin, Brazil, with new records and two new Nasutitermes. Records of the Zoological Survey of India.",
+   "url": "https://archive.org/details/rzsi-161407-111196"
   }
  ],
  "originals": [

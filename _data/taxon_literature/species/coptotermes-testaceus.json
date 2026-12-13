@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "琥珀化石与现存分布",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1976 年亚马逊盆地的采集",
+   "heading_en": "Collections in the Amazon basin, 1976",
+   "heading_es": "Colectas en la cuenca del Amazonas, 1976",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 与 Rathore（1976），厚壳乳白蚁（<i>Coptotermes testaceus</i>）在亚马逊盆地的材料包括阿马帕州 Mazagão 1955 年 9 月 6 日采到的标本与帕拉州 Região Bragantina 1956 年的标本。",
+     "text_en": "According to Roonwal and Rathore (1976), the Amazonian material of <i>Coptotermes testaceus</i> includes specimens collected at Mazagão, Amapá, on 6 September 1955, and in the Região Bragantina, Pará, in 1956.",
+     "text_es": "Según Roonwal y Rathore (1976), el material amazónico de <i>Coptotermes testaceus</i> incluye ejemplares recolectados en Mazagão, Amapá, el 6 de septiembre de 1955, y en la Região Bragantina, Pará, en 1956.",
+     "src": [
+      "S0588"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0368",
    "citation": "Bourguignon, T.; Lo, N.; Šobotník, J.; Sillam-Dussès, D.; Roisin, Y.; Evans, T. A. 2016. Oceanic dispersal, vicariance and human introduction shaped the modern distribution of the termites Reticulitermes, Heterotermes and Coptotermes. Proceedings of the Royal Society B.",
    "url": "https://doi.org/10.1098/rspb.2016.0179"
+  },
+  {
+   "id": "S0588",
+   "citation": "Roonwal, M. L.; Rathore, N. S. 1976. Termites from the Amazon basin, Brazil, with new records and two new Nasutitermes. Records of the Zoological Survey of India.",
+   "url": "https://archive.org/details/rzsi-161407-111196"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-13",
+ "sections": [
+  {
+   "heading": "兵蚁的前胸背板与前胸翅芽",
+   "heading_en": "Soldier pronotum and thoracic wing pads",
+   "heading_es": "Pronoto y esbozos alares torácicos del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1922），哈根真砂白蚁（<i>Eucryptotermes hagenii</i>）由 Fritz Müller 描述，兵蚁前胸背板前缘上翘并具齿，中胸与后胸无翅芽；Holmgren 1910 年以此种为模式建立真砂白蚁属（<i>Eucryptotermes</i>），Snyder 认为它与堆砂白蚁属（<i>Cryptotermes</i>）的 <i>Cryptotermes thompsonae</i> 近缘。",
+     "text_en": "According to Snyder (1922), <i>Eucryptotermes hagenii</i> was described by Fritz Müller; its soldier has an upturned, toothed anterior margin of the pronotum and no wing pads on the meso- and metathorax. Holmgren founded the genus <i>Eucryptotermes</i> on this species in 1910, and Snyder considered it closely related to <i>Cryptotermes thompsonae</i>.",
+     "text_es": "Según Snyder (1922), <i>Eucryptotermes hagenii</i> fue descrita por Fritz Müller; su soldado tiene el margen anterior del pronoto levantado y dentado y carece de esbozos alares en el meso- y el metatórax. Holmgren fundó el género <i>Eucryptotermes</i> sobre esta especie en 1910, y Snyder la consideró cercana a <i>Cryptotermes thompsonae</i>.",
+     "src": [
+      "S0589"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0589",
+   "citation": "Snyder, T. E. 1922. New termites from Hawaii, Central and South America, and the Antilles. Proceedings of the United States National Museum 61(20): 1–32.",
+   "url": "https://archive.org/details/biostor-70207"
+  }
+ ]
+}

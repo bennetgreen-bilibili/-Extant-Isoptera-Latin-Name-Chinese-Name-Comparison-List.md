@@ -3,7 +3,7 @@
     "version": 1,
     "count": 829,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-13T00:07:05+08:00",
+    "updated": "2026-12-13T20:47:37+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -2113,7 +2113,7 @@
       ],
       "file_path": "_unpublished/文库/Genomic-data-provide-insights-into-the-classification-of-extant-termites",
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-13T20:47:37+08:00",
       "evidence": [
         {
           "quote": "all species of this clade have a true worker caste (as in Mastotermitidae, Hodotermitidae, and Rhinotermitidae sensu novo) and typically live in large colonies.",
@@ -2158,6 +2158,7 @@
       ],
       "used_in": [
         "_data/taxon_literature.json",
+        "_data/taxon_literature/genus/psammotermes.json",
         "_data/taxonomy_crosswalk.json",
         "_reports/library-reading/taxonomy-crosswalk.md",
         "未发布内容/白蚁基础知识-中文稿-修订-v5.docx"
@@ -12972,11 +12973,12 @@
         }
       ],
       "notes": "无 OA 全文，仅有摘要（abstract_source=openalex，摘要 668 字）。",
-      "accessed": "2026-11-09T15:12:54+00:00",
-      "used_in": [],
+      "accessed": "2026-12-13T20:47:37+08:00",
+      "used_in": [
+        "_data/taxon_literature/species/pterotermes-occidentis.json"
+      ],
       "canonical_key": "doi:10.1126/science.349692",
-      "id": "S0154",
-      "fulltext_status": "abstract-no-oa"
+      "id": "S0154"
     },
     {
       "title": "Structure of an endoglucanase from termite,Nasutitermes takasagoensis",
@@ -34130,7 +34132,7 @@
       "file_path": "_unpublished/文库/Nota-preliminare-sui-Termitidi-sud-americani",
       "chars": 683974,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:58:01+08:00",
+      "accessed": "2026-12-13T20:47:37+08:00",
       "notes": "全文存于 _unpublished/文库/Nota-preliminare-sui-Termitidi-sud-americani（683974 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Nota-preliminare-sui-Termitidi-sud-americani",
@@ -34188,7 +34190,9 @@
       "used_in": [
         "_data/morphology_species/labiotermes/labiotermes-laticephalus.json",
         "_data/morphology_species/labiotermes/labiotermes-longilabius.json",
-        "_data/morphology_species/labiotermes/labiotermes-orthocephalus.json"
+        "_data/morphology_species/labiotermes/labiotermes-orthocephalus.json",
+        "_data/taxon_literature/species/amitermes-amifer.json",
+        "_data/taxon_literature/species/cornitermes-acignathus.json"
       ],
       "evidence": [
         {
@@ -35809,7 +35813,7 @@
       "file_path": "_unpublished/文库/Descriptiones-Termitum-in-Anglorum-Guiana-repertorum",
       "chars": 33434,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-13T20:47:37+08:00",
       "notes": "全文存于 _unpublished/文库/Descriptiones-Termitum-in-Anglorum-Guiana-repertorum（16 页，33434 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Descriptiones-Termitum-in-Anglorum-Guiana-repertorum",
@@ -35835,7 +35839,8 @@
       "publisher": "Zoologica: scientific contributions of the New York Zoological Society 3(16): 307-321",
       "doi": "10.5962/p.184635",
       "used_in": [
-        "_data/morphology_species/amitermes/amitermes-excellens.json"
+        "_data/morphology_species/amitermes/amitermes-excellens.json",
+        "_data/taxon_literature/species/syntermes-parallelus.json"
       ],
       "evidence": [
         {
@@ -38598,7 +38603,7 @@
       "file_path": "_unpublished/文库/Roonwal-M.-L.,-Rathore-N.-S.-1976.-Termites-from-the-Amazon-basin,-Brazil,-with-",
       "chars": 46332,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-13T20:47:37+08:00",
       "notes": "全文存于 _unpublished/文库/Roonwal-M.-L.,-Rathore-N.-S.-1976.-Termites-from-the-Amazon-basin,-Brazil,-with-（46332 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Roonwal-M.-L.,-Rathore-N.-S.-1976.-Termites-from-the-Amazon-basin,-Brazil,-with-",
@@ -38621,6 +38626,9 @@
       "used_in": [
         "_data/morphology_species/rotunditermes/rotunditermes-bragantinus.json",
         "_data/taxon_literature/genus/nasutitermes.json",
+        "_data/taxon_literature/species/coptotermes-testaceus.json",
+        "_data/taxon_literature/species/cornitermes-cumulans.json",
+        "_data/taxon_literature/species/cornitermes-silvestrii.json",
         "_data/taxon_literature/species/nasutitermes-araujoi.json",
         "_data/taxon_literature/species/nasutitermes-guayanae.json",
         "_data/taxon_literature/species/rotunditermes-bragantinus.json"
@@ -38647,7 +38655,7 @@
       "file_path": "_unpublished/文库/Snyder-T.-E.-1922.-New-termites-from-Hawaii,-Central-and-South-America,-and-the-",
       "chars": 78114,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T03:38:34+08:00",
+      "accessed": "2026-12-13T20:47:37+08:00",
       "notes": "全文存于 _unpublished/文库/Snyder-T.-E.-1922.-New-termites-from-Hawaii,-Central-and-South-America,-and-the-（78114 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Snyder-T.-E.-1922.-New-termites-from-Hawaii,-Central-and-South-America,-and-the-",
@@ -38671,6 +38679,11 @@
         "_data/morphology_species/neotermes/neotermes-connexus.json",
         "_data/morphology_species/neotermes/neotermes-cubanus.json",
         "_data/morphology_species/tenuirostritermes/tenuirostritermes-incisus.json",
+        "_data/taxon_literature/genus/eucryptotermes.json",
+        "_data/taxon_literature/species/anoplotermes-ater.json",
+        "_data/taxon_literature/species/anoplotermes-gracilis.json",
+        "_data/taxon_literature/species/eucryptotermes-hagenii.json",
+        "_data/taxon_literature/species/incisitermes-immigrans.json",
         "_data/taxon_literature/species/neotermes-connexus.json"
       ],
       "evidence": [
@@ -39335,7 +39348,7 @@
       "file_path": "_unpublished/文库/B.-Archiptera-(I.).-Termitidae",
       "chars": 45353,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-12-12T15:53:27+08:00",
+      "accessed": "2026-12-13T20:47:37+08:00",
       "notes": "全文存于 _unpublished/文库/B.-Archiptera-(I.).-Termitidae（24 页，45353 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "B.-Archiptera-(I.).-Termitidae",
@@ -39358,7 +39371,10 @@
       "url": "https://zenodo.org/records/16465618",
       "used_in": [
         "_data/morphology_species/psammotermes/psammotermes-allocerus.json",
-        "_data/taxon_literature/species/microhodotermes-viator.json"
+        "_data/taxon_literature/species/hodotermes-mossambicus.json",
+        "_data/taxon_literature/species/microhodotermes-viator.json",
+        "_data/taxon_literature/species/psammotermes-allocerus.json",
+        "_data/taxon_literature/species/psammotermes-hybostoma.json"
       ],
       "evidence": [
         {
@@ -39668,7 +39684,7 @@
       "file_path": "_unpublished/文库/Two-new-Termites",
       "chars": 100131,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-13T20:47:37+08:00",
       "notes": "全文存于 _unpublished/文库/Two-new-Termites（100131 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Two-new-Termites",
@@ -39694,7 +39710,8 @@
       "publisher": "Entomological News 17(9): 336-337",
       "url": "https://archive.org/details/sim_entomological-news_1906-11_17_9",
       "used_in": [
-        "_data/morphology_species/zootermopsis/zootermopsis-laticeps.json"
+        "_data/morphology_species/zootermopsis/zootermopsis-laticeps.json",
+        "_data/taxon_literature/species/cryptotermes-cavifrons.json"
       ],
       "evidence": [
         {
@@ -39862,7 +39879,7 @@
       "file_path": "_unpublished/文库/The-genus-Ancistrotermes-(Isoptera)",
       "chars": 41171,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:58:01+08:00",
+      "accessed": "2026-12-13T20:47:37+08:00",
       "notes": "全文存于 _unpublished/文库/The-genus-Ancistrotermes-(Isoptera)（41171 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "The-genus-Ancistrotermes-(Isoptera)",
@@ -39897,8 +39914,10 @@
         "_data/taxon_literature/genus/ancistrotermes.json",
         "_data/taxon_literature/species/ancistrotermes-cavithorax.json",
         "_data/taxon_literature/species/ancistrotermes-crucifer.json",
+        "_data/taxon_literature/species/ancistrotermes-equatorius.json",
         "_data/taxon_literature/species/ancistrotermes-guineensis.json",
         "_data/taxon_literature/species/ancistrotermes-latinotus.json",
+        "_data/taxon_literature/species/ancistrotermes-microdens.json",
         "_data/taxon_literature/species/ancistrotermes-periphrasis.json",
         "_data/taxon_literature/species/ancistrotermes-wasmanni.json"
       ],
@@ -40487,7 +40506,7 @@
       "file_path": "_unpublished/文库/Termites-du-Sahara-Algérien-recueillis-par-M.-le-professeur-Lameere",
       "chars": 13524,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T03:38:25+08:00",
+      "accessed": "2026-12-13T20:47:37+08:00",
       "notes": "全文存于 _unpublished/文库/Termites-du-Sahara-Algérien-recueillis-par-M.-le-professeur-Lameere（6 页，13524 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Termites-du-Sahara-Algérien-recueillis-par-M.-le-professeur-Lameere",
@@ -40509,7 +40528,9 @@
       "doi": "10.5281/zenodo.16384909",
       "url": "https://zenodo.org/records/16384909",
       "used_in": [
-        "_data/morphology_species/psammotermes/psammotermes-hybostoma.json"
+        "_data/morphology_species/psammotermes/psammotermes-hybostoma.json",
+        "_data/taxon_literature/genus/psammotermes.json",
+        "_data/taxon_literature/species/psammotermes-hybostoma.json"
       ],
       "evidence": [
         {

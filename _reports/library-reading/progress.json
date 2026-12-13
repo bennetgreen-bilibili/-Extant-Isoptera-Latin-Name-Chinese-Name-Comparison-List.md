@@ -1,7 +1,7 @@
 {
  "version": 1,
  "created": "2026-11-11",
- "updated": "2026-12-11T20:52:34+08:00",
+ "updated": "2026-12-13T20:47:40+08:00",
  "notes": "每轮 20 个阅读单元（15 个文库 chunk + 5 条仅摘要记录）。扫描产出候选后由 _tools/library_scan.py mark --date 登记；只有草稿获用户批准并落盘后，才把该轮 reading_passes 记为完成。",
  "quota": {
   "total": 20,
@@ -349,8 +349,8 @@
    ]
   },
   "abstract:S0136": {
-   "reads": 7,
-   "last_read": "2026-11-29T20:14:53+08:00",
+   "reads": 8,
+   "last_read": "2026-12-13T20:47:40+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -385,6 +385,11 @@
     {
      "date": "2026-11-26",
      "focus": "ecology",
+     "source_id": "S0136"
+    },
+    {
+     "date": "2026-12-13",
+     "focus": "morphology",
      "source_id": "S0136"
     }
    ]
@@ -1336,8 +1341,8 @@
    ]
   },
   "abstract:S0151": {
-   "reads": 6,
-   "last_read": "2026-12-02T21:07:04+08:00",
+   "reads": 7,
+   "last_read": "2026-12-13T20:47:40+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -1367,13 +1372,18 @@
     {
      "date": "2026-12-02",
      "focus": "ecology",
+     "source_id": "S0151"
+    },
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
      "source_id": "S0151"
     }
    ]
   },
   "abstract:S0152": {
-   "reads": 6,
-   "last_read": "2026-12-02T21:07:04+08:00",
+   "reads": 7,
+   "last_read": "2026-12-13T20:47:40+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -1403,13 +1413,18 @@
     {
      "date": "2026-12-02",
      "focus": "ecology",
+     "source_id": "S0152"
+    },
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
      "source_id": "S0152"
     }
    ]
   },
   "abstract:S0154": {
-   "reads": 6,
-   "last_read": "2026-12-02T21:07:04+08:00",
+   "reads": 7,
+   "last_read": "2026-12-13T20:47:40+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -1440,12 +1455,17 @@
      "date": "2026-12-02",
      "focus": "ecology",
      "source_id": "S0154"
+    },
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0154"
     }
    ]
   },
   "abstract:S0155": {
-   "reads": 6,
-   "last_read": "2026-12-02T21:07:04+08:00",
+   "reads": 7,
+   "last_read": "2026-12-13T20:47:40+08:00",
    "history": [
     {
      "date": "2026-11-11",
@@ -1475,6 +1495,11 @@
     {
      "date": "2026-12-02",
      "focus": "ecology",
+     "source_id": "S0155"
+    },
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
      "source_id": "S0155"
     }
    ]
@@ -5576,6 +5601,171 @@
      "date": "2026-12-11",
      "focus": "taxonomy",
      "source_id": "S0585"
+    }
+   ]
+  },
+  "Wasmann-E.-1911.-Zur-Kenntnis-der-Termiten-und-Termitengäste-vom-Belgischen-Kong::full": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0587"
+    }
+   ]
+  },
+  "Mjöberg-E.-1920.-Results-of-Dr-E.-Mjöberg's-Swedish-scientific-expeditions-to-Au::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0586"
+    }
+   ]
+  },
+  "Roonwal-M.-L.,-Rathore-N.-S.-1976.-Termites-from-the-Amazon-basin,-Brazil,-with-::full": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0588"
+    }
+   ]
+  },
+  "Snyder-T.-E.-1922.-New-termites-from-Hawaii,-Central-and-South-America,-and-the-::full": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0589"
+    }
+   ]
+  },
+  "B.-Archiptera-(I.).-Termitidae::0001-0024": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0605"
+    }
+   ]
+  },
+  "A-review-of-the-soldierless-African-termite-genus-Amicotermes-Sands-1972-(Isopte::0001-0050": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0606"
+    }
+   ]
+  },
+  "Nota-preliminare-sui-Termitidi-sud-americani::0001-0009": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0541"
+    }
+   ]
+  },
+  "Two-new-Termites::full": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0608"
+    }
+   ]
+  },
+  "Descriptions-and-biology-of-some-North-Australian.-Termites::0001-0020": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0552"
+    }
+   ]
+  },
+  "Termites-du-Sahara-Algérien-recueillis-par-M.-le-professeur-Lameere::0001-0006": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0628"
+    }
+   ]
+  },
+  "On-some-Australian-termites-of-the-genera-Drepanotermes,-Hamitermes-and-Leucoter::0001-0038": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0553"
+    }
+   ]
+  },
+  "The-genus-Ancistrotermes-(Isoptera)::0001-0021": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0610"
+    }
+   ]
+  },
+  "A-new-species-of-Angulitermes-from-North-India-(Isoptera-Termitidae-Termitinae)::0001-0010": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0632"
+    }
+   ]
+  },
+  "New-termites-from-Hawaii,-Central-and-South-America-and-the-Antilles::0001-0033": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0633"
+    }
+   ]
+  },
+  "Descriptiones-Termitum-in-Anglorum-Guiana-repertorum::0001-0016": {
+   "reads": 1,
+   "last_read": "2026-12-13T20:47:40+08:00",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "focus": "taxonomy",
+     "source_id": "S0556"
     }
    ]
   }

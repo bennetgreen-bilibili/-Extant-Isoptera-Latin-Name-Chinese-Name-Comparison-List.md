@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "婚飞时间与地点",
@@ -122,6 +122,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1908 年卡拉哈里的品级量度",
+   "heading_en": "Caste measurements from the Kalahari, 1908",
+   "heading_es": "Medidas de las castas del Kalahari, 1908",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1908）对 Schultze 南非考察所采白蚁的研究，莫桑比克草白蚁（<i>Hodotermes mossambicus</i>）在卡拉哈里 Severelela（Kooa 附近）1904 年 10–11 月的材料含 1 头有翅雌蚁（去翅体长 16 mm、触角 30 节）、大工蚁（体长 9 mm、头宽 2.7 mm、触角 29–30 节）与小工蚁（体长 7 mm、头宽 2 mm、触角 27 节）。",
+     "text_en": "According to Silvestri's (1908) study of the termites collected on Schultze's South African expedition, the material of <i>Hodotermes mossambicus</i> from Severelela near Kooa in the Kalahari (October–November 1904) contains one female alate (body 16 mm without wings, antennae with 30 segments), large workers (body 9 mm, head width 2.7 mm, antennae with 29–30 segments) and small workers (body 7 mm, head width 2 mm, antennae with 27 segments).",
+     "text_es": "Según el estudio de Silvestri (1908) sobre las termitas recolectadas en la expedición sudafricana de Schultze, el material de <i>Hodotermes mossambicus</i> de Severelela, cerca de Kooa, en el Kalahari (octubre–noviembre de 1904), comprende una hembra alada (cuerpo de 16 mm sin alas, antenas de 30 artejos), obreros grandes (cuerpo de 9 mm, ancho de la cabeza 2,7 mm, antenas de 29–30 artejos) y obreros pequeños (cuerpo de 7 mm, ancho de la cabeza 2 mm, antenas de 27 artejos).",
+     "src": [
+      "S0605"
+     ]
+    },
+    {
+     "text": "根据 Silvestri（1908）研究，Kang–Lehututu 1904 年 12 月的 8 头有翅雌蚁（连翅 35 mm、去翅 18 mm、触角 29–32 节）、Kgokong–Khakhea 1904 年 12 月的 2 头无翅雌蚁，以及 Lehututu–Kgokong 1905 年 1 月的 5 头大兵蚁与 1 头大工蚁；这批大兵蚁去上颚体长 14.5 mm、头长 5.2 mm、宽 4.6 mm。",
+     "text_en": "The same work records eight female alates from Kang–Lehututu in December 1904 (35 mm with wings, 18 mm without wings, antennae with 29–32 segments), two wingless females from Kgokong–Khakhea in December 1904, and five major soldiers with one large worker from Lehututu–Kgokong in January 1905; these major soldiers measure 14.5 mm in body length without mandibles, with a head 5.2 mm long and 4.6 mm wide.",
+     "text_es": "La misma obra registra ocho hembras aladas de Kang–Lehututu en diciembre de 1904 (35 mm con alas, 18 mm sin alas, antenas de 29–32 artejos), dos hembras ápteras de Kgokong–Khakhea en diciembre de 1904, y cinco soldados mayores con un obrero grande de Lehututu–Kgokong en enero de 1905; estos soldados mayores miden 14,5 mm de longitud corporal sin mandíbulas, con cabeza de 5,2 mm de largo y 4,6 mm de ancho.",
+     "src": [
+      "S0605"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -138,6 +161,12 @@
    "id": "S0566",
    "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
    "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  },
+  {
+   "id": "S0605",
+   "citation": "Silvestri, F. 1908. B. Archiptera (I.). Termitidae. Denkschriften der Medizinisch-Naturwissenschaftlichen Gesellschaft zu Jena 13: 69–82.",
+   "doi": "10.5281/zenodo.16465618",
+   "url": "https://zenodo.org/records/16465618"
   }
  ],
  "originals": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "寄主植物与分布",
@@ -76,6 +76,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道螺旋体的微管",
+   "heading_en": "Microtubules in hindgut spirochetes",
+   "heading_es": "Microtúbulos en espiroquetas del intestino posterior",
+   "paragraphs": [
+    {
+     "text": "据摘要，Margulis 等（1978）在干旱木白蚁与地下白蚁后肠的共生螺旋体（<i>Pillotina</i> sp.、<i>Diplocalyx</i> sp.、<i>Hollandina</i> sp.）原生质柱中观察到直径约 220 Å 的纵向排列微管，并在来自西部翅白蚁（<i>Pterotermes occidentis</i>）的滑行细菌中同样见到；这些微管可能由微管蛋白（tubulin）构成，而 <i>Treponema reiteri</i> 缺乏微管蛋白，作者据此支持纤毛与鞭毛由螺旋体共生起源的假说。",
+     "text_en": "According to the abstract, Margulis et al. (1978) observed longitudinally aligned microtubules about 220 Å in diameter in the protoplasmic cylinders of spirochetes symbiotic in the hindguts of dry-wood and subterranean termites (<i>Pillotina</i> sp., <i>Diplocalyx</i> sp., <i>Hollandina</i> sp.), and also in a gliding bacterium from <i>Pterotermes occidentis</i>; these microtubules are probably composed of tubulin, whereas <i>Treponema reiteri</i> lacks tubulin, and the authors used this to support the hypothesis that cilia and flagella originated symbiotically from spirochetes.",
+     "text_es": "Según el resumen, Margulis et al. (1978) observaron microtúbulos alineados longitudinalmente de unos 220 Å de diámetro en los cilindros protoplásmicos de espiroquetas simbióticas del intestino posterior de termitas de madera seca y subterráneas (<i>Pillotina</i> sp., <i>Diplocalyx</i> sp., <i>Hollandina</i> sp.), y también en una bacteria deslizante procedente de <i>Pterotermes occidentis</i>; estos microtúbulos probablemente están compuestos de tubulina, mientras que <i>Treponema reiteri</i> carece de tubulina, y los autores lo utilizaron para apoyar la hipótesis de que los cilios y flagelos se originaron simbióticamente a partir de espiroquetas.",
+     "src": [
+      "S0154"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -87,6 +102,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0154",
+   "citation": "Margulis, L.; To, L. P.; Chase, D. 1978. Microtubules in prokaryotes. Science.",
+   "doi": "10.1126/science.349692"
   }
  ],
  "originals": []

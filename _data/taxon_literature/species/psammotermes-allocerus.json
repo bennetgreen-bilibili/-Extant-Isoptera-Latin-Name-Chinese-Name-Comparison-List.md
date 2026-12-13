@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "分布间断与林波波河流域的连接",
@@ -53,6 +53,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1908 年的原始描述",
+   "heading_en": "The original description of 1908",
+   "heading_es": "La descripción original de 1908",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1908），奇白沙白蚁（<i>Psammotermes allocerus</i>）以纳米比亚 Lüderitzbucht 北端 Salsola 沙丘的标本描述，采集时间为 1903 年 7 月与 1904 年 1 月；当时沙白蚁属（<i>Psammotermes</i>）仅知于北非撒哈拉与阿拉伯的马斯喀特。大兵蚁体长 10 mm、头长（无上颚）2 mm、宽 1.9 mm、上颚长 1.7 mm，头近方形（长宽比 2∶1.9）、稍扁，具小而圆的囟；触角 13 节（部分 12 节），第 9–13 节超过上颚端。小兵蚁体长 5 mm、头长 1.45 mm、宽 1.22 mm，触角 13 节（部分 14 节）且呈念珠状。",
+     "text_en": "According to Silvestri (1908), <i>Psammotermes allocerus</i> was described from specimens taken on the Salsola dunes at the northern end of Lüderitzbucht, Namibia, in July 1903 and January 1904; at that time <i>Psammotermes</i> was known only from the Sahara in North Africa and from Muscat in Arabia. The major soldier measures 10 mm in body length, with a head 2 mm long (without mandibles) and 1.9 mm wide, and mandibles 1.7 mm long; the head is nearly square (length to width 2:1.9), slightly flattened and bears a small round fontanelle; the antennae have 13 segments (12 in some specimens), with segments 9–13 extending beyond the tips of the mandibles. The minor soldier measures 5 mm in body length, with a head 1.45 mm long and 1.22 mm wide, and antennae of 13 segments (14 in some specimens) that are moniliform.",
+     "text_es": "Según Silvestri (1908), <i>Psammotermes allocerus</i> se describió a partir de ejemplares recogidos en las dunas de Salsola en el extremo norte de Lüderitzbucht, Namibia, en julio de 1903 y enero de 1904; en aquel momento <i>Psammotermes</i> solo se conocía del Sahara, en el norte de África, y de Mascate, en Arabia. El soldado mayor mide 10 mm de longitud corporal, con cabeza de 2 mm de largo (sin mandíbulas) y 1,9 mm de ancho, y mandíbulas de 1,7 mm; la cabeza es casi cuadrada (largo/ancho 2:1,9), algo aplanada y con una fontanela pequeña y redonda; las antenas tienen 13 artejos (12 en algunos ejemplares), con los artejos 9–13 sobrepasando el ápice de las mandíbulas. El soldado menor mide 5 mm de longitud corporal, con cabeza de 1,45 mm de largo y 1,22 mm de ancho, y antenas de 13 artejos (14 en algunos ejemplares) de forma moniliforme.",
+     "src": [
+      "S0605"
+     ]
+    },
+    {
+     "text": "根据 Silvestri（1908）研究，该文以触角节数与体型区分两种沙白蚁：奇白沙白蚁（<i>Psammotermes allocerus</i>）大兵蚁触角最多 13 节，弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）大兵蚁触角 15–16 节且体型更大；Silvestri 在 Klein-Namaland 的 Kamaggas 1904 年 7 月采到弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）1 头兵蚁。",
+     "text_en": "The same work separates the two species of <i>Psammotermes</i> by antennal segmentation and body size: the major soldier of <i>Psammotermes allocerus</i> has at most 13 antennal segments, whereas that of <i>Psammotermes hybostoma</i> has 15–16 segments and is larger. Silvestri also recorded one soldier of <i>Psammotermes hybostoma</i> from Kamaggas, Klein-Namaland, in July 1904.",
+     "text_es": "La misma obra separa las dos especies de <i>Psammotermes</i> por la segmentación antenal y el tamaño corporal: el soldado mayor de <i>Psammotermes allocerus</i> tiene como máximo 13 artejos antenales, mientras que el de <i>Psammotermes hybostoma</i> tiene 15–16 artejos y es mayor. Silvestri también registró un soldado de <i>Psammotermes hybostoma</i> en Kamaggas, Klein-Namaland, en julio de 1904.",
+     "src": [
+      "S0605"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -64,6 +87,12 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0605",
+   "citation": "Silvestri, F. 1908. B. Archiptera (I.). Termitidae. Denkschriften der Medizinisch-Naturwissenschaftlichen Gesellschaft zu Jena 13: 69–82.",
+   "doi": "10.5281/zenodo.16465618",
+   "url": "https://zenodo.org/records/16465618"
   }
  ],
  "originals": []

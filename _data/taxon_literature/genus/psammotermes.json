@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "属级记录",
@@ -30,6 +30,31 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1902 年属的建立",
+   "heading_en": "Establishment of the genus in 1902",
+   "heading_es": "Establecimiento del género en 1902",
+   "paragraphs": [
+    {
+     "text": "根据 Desneux（1902），沙白蚁属（<i>Psammotermes</i>）为容纳阿尔及利亚撒哈拉的大、小两型兵蚁而建立，分类上置于木白蚁属（<i>Kalotermes</i>，文中作 <i>Calotermes</i>）与鼻白蚁属（<i>Rhinotermes</i>）之间；属征为兵蚁头长方形、扁平或微隆，具明显圆形囟，眼退化仅剩触角窝后的一个小点，上唇在大兵蚁中特别发达，上颚具齿且左颚齿多于右颚，触角 14–16 节、第 3 节长于第 2 节，前胸背板梯形、约与头等宽，足短、腿节宽，跗爪间无可见爪间突（onychium），工蚁与幼虫不易区分。",
+     "text_en": "According to Desneux (1902), <i>Psammotermes</i> was established for the large and small soldier forms of the Algerian Sahara and was placed taxonomically between <i>Kalotermes</i> (cited as <i>Calotermes</i>) and <i>Rhinotermes</i>. The genus is diagnosed by soldiers with a rectangular, flattened or slightly convex head and a distinct round fontanelle, eyes reduced to a minute spot behind the antennal insertion, a labrum especially developed in the major soldier, toothed mandibles with more teeth on the left than on the right, antennae of 14–16 segments with the third longer than the second, a trapezoidal pronotum about as wide as the head, short legs with broad femora, and no visible onychium between the tarsal claws; the workers are not distinct from the larvae.",
+     "text_es": "Según Desneux (1902), <i>Psammotermes</i> se estableció para las formas soldado grande y pequeña del Sahara argelino y se situó taxonómicamente entre <i>Kalotermes</i> (citado como <i>Calotermes</i>) y <i>Rhinotermes</i>. El género se diagnostica por soldados con cabeza rectangular, aplanada o algo convexa y fontanela redonda bien visible, ojos reducidos a una mancha diminuta detrás de la inserción antenal, labro especialmente desarrollado en el soldado mayor, mandíbulas dentadas con más dientes en la izquierda que en la derecha, antenas de 14–16 artejos con el tercero más largo que el segundo, pronoto trapezoidal casi tan ancho como la cabeza, patas cortas con fémures anchos y sin oniquio visible entre las uñas tarsales; los obreros no se distinguen de las larvas.",
+     "src": [
+      "S0628",
+      "S0008"
+     ]
+    },
+    {
+     "text": "根据 Desneux（1902）研究，1902 年该属仅含弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）一种；此后归入鼻白蚁科（Rhinotermitidae）的沙白蚁亚科（Psammotermitinae），2024 年基于 UCE 的基因组分类把沙白蚁亚科提升为沙白蚁科（Psammotermitidae），本站现置于沙白蚁科。",
+     "text_en": "In 1902 the genus contained only <i>Psammotermes hybostoma</i>; it was later placed in the subfamily Psammotermitinae of the Rhinotermitidae, and in 2024 a UCE-based genomic classification raised Psammotermitinae to family rank as Psammotermitidae, where the genus is placed here.",
+     "text_es": "En 1902 el género contenía solo <i>Psammotermes hybostoma</i>; más tarde se situó en la subfamilia Psammotermitinae de Rhinotermitidae, y en 2024 una clasificación genómica basada en UCE elevó Psammotermitinae al rango de familia como Psammotermitidae, donde se sitúa aquí el género.",
+     "src": [
+      "S0628",
+      "S0008"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +66,17 @@
    "id": "S0566",
    "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
    "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  },
+  {
+   "id": "S0628",
+   "citation": "Desneux, J. 1902. Termites du Sahara Algérien recueillis par M. le professeur Lameere. Annales de la Société Entomologique de Belgique 46.",
+   "doi": "10.5281/zenodo.16384909",
+   "url": "https://zenodo.org/records/16384909"
+  },
+  {
+   "id": "S0008",
+   "citation": "Hellemans, S.; Rocha, M. M.; Wang, M.; et al. 2024. Genomic data provide insights into the classification of extant termites. Nature Communications.",
+   "doi": "10.1038/s41467-024-51028-y"
   }
  ]
 }

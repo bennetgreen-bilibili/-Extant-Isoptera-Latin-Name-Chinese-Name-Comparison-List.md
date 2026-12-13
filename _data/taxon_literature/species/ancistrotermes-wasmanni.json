@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "命名沿革",
@@ -10,6 +10,21 @@
      "text": "根据 Harris（1966），Wasmann 1911 年把刚果 Sankuru 的标本记作凹胸钩白蚁（<i>Ancistrotermes cavithorax</i>）；这批材料后由 Emerson 与 Snyder 在 Snyder（1949）中指定为新种沃斯曼钩白蚁（<i>Ancistrotermes wasmanni</i>）。",
      "text_en": "According to Harris (1966), Wasmann (1911) identified material from Sankuru, Congo, as <i>Ancistrotermes cavithorax</i>; this material was later designated the new species <i>Ancistrotermes wasmanni</i> by Emerson and Snyder in Snyder (1949).",
      "text_es": "Según Harris (1966), Wasmann (1911) identificó material de Sankuru (Congo) como <i>Ancistrotermes cavithorax</i>; este material fue designado más tarde como la especie nueva <i>Ancistrotermes wasmanni</i> por Emerson y Snyder en Snyder (1949).",
+     "src": [
+      "S0610"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "命名与模式系列",
+   "heading_en": "Naming and type series",
+   "heading_es": "Denominación y serie tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1966），沃斯曼钩白蚁（<i>Ancistrotermes wasmanni</i>）由 Snyder 与 Emerson 在 Snyder 1949 年的名录中命名（Smithsonian Miscellaneous Collections 112: 247），模式产地为刚果 Sankuru，模式系列是 Wasmann 1911 年鉴定为白蚁属（<i>Termes</i>）的旧组合 <i>Termes cavithorax</i> 的兵蚁与工蚁；Wasmann 记大兵蚁体长 4.0–4.3 mm、头连上颚 1.8–2.0 mm，小兵蚁 2.5–3.6 mm 与 1.2–1.6 mm；Harris 未能检查 Wasmann 的标本。",
+     "text_en": "According to Harris (1966), <i>Ancistrotermes wasmanni</i> was named by Snyder and Emerson in Snyder's 1949 catalogue (Smithsonian Miscellaneous Collections 112: 247), with the type locality Congo: Sankuru; the type series consists of soldiers and workers identified by Wasmann in 1911 as <i>Termes cavithorax</i>. Wasmann recorded a body length of 4.0–4.3 mm and a head with mandibles of 1.8–2.0 mm for the major soldier, and 2.5–3.6 mm and 1.2–1.6 mm for the minor soldier; Harris was unable to examine Wasmann's specimens.",
+     "text_es": "Según Harris (1966), <i>Ancistrotermes wasmanni</i> fue nombrada por Snyder y Emerson en el catálogo de Snyder de 1949 (Smithsonian Miscellaneous Collections 112: 247), con localidad tipo Congo: Sankuru; la serie tipo está formada por soldados y obreros identificados por Wasmann en 1911 como <i>Termes cavithorax</i>. Wasmann registró una longitud corporal de 4,0–4,3 mm y una cabeza con mandíbulas de 1,8–2,0 mm para el soldado mayor, y 2,5–3,6 mm y 1,2–1,6 mm para el soldado menor; Harris no pudo examinar los ejemplares de Wasmann.",
      "src": [
       "S0610"
      ]

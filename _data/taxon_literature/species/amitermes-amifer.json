@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "兵蚁上颚的分组位置",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen, Scheffrahn (2022) sitúa a <i>Amitermes amifer</i> en el grupo de soldados cuyos dientes marginales se proyectan verticalmente y presentan una cara anterior, que también incluye a <i>Amitermes wheeleri</i>, <i>Amitermes excellens</i> y <i>Amitermes foreli</i>; el otro grupo tiene dientes recurvados sin cara anterior, como en <i>Amitermes emersoni</i>."
     }
    ]
+  },
+  {
+   "heading": "1901 年的原始描述",
+   "heading_en": "The original description of 1901",
+   "heading_es": "La descripción original de 1901",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1901），弓颚弓白蚁（<i>Amitermes amifer</i>）以有翅成虫描述：触角 15 节，第 3 节极小、短于第 2 节一半以上，第 4、5 节约等长；前胸背板稍宽于长，前角圆、后部收窄、中部凹入；体连翅 10.5 mm、去翅 5.6 mm；分布阿根廷、巴拉圭与巴西马托格罗索。",
+     "text_en": "According to Silvestri (1901), <i>Amitermes amifer</i> was described from the winged adult: the antennae have 15 segments, segment III is very small and less than half as long as segment II, and segments IV and V are about equal; the pronotum is slightly broader than long, with rounded anterior corners, narrowed posteriorly and incised in the middle; the body measures 10.5 mm with wings and 5.6 mm without them; the species occurs in Argentina, Paraguay and Mato Grosso, Brazil.",
+     "text_es": "Según Silvestri (1901), <i>Amitermes amifer</i> se describió a partir del adulto alado: las antenas tienen 15 artejos, el artejo III es muy pequeño y mide menos de la mitad que el II, y los artejos IV y V son casi iguales; el pronoto es algo más ancho que largo, con ángulos anteriores redondeados, estrechado hacia atrás y escotado en el medio; el cuerpo mide 10,5 mm con alas y 5,6 mm sin ellas; la especie se distribuye en Argentina, Paraguay y Mato Grosso, Brasil.",
+     "src": [
+      "S0541"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0434",
    "citation": "Scheffrahn, R. H. (2022). Amitermes californicus Banks, 1920 (Isoptera, Termitidae, Termitinae) resurrected after ninety years of synonymy and A. floridensis Scheffrahn, 1989 synonymized into A. wheeleri (Desneux, 1906). Zootaxa, 5128(4), 581–588.",
    "doi": "10.11646/zootaxa.5128.4.7"
+  },
+  {
+   "id": "S0541",
+   "citation": "Silvestri, F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia Comparata della R. Università di Torino 16(389): 1–8.",
+   "url": "https://archive.org/details/bollettinodeimus1601univ"
   }
  ]
 }

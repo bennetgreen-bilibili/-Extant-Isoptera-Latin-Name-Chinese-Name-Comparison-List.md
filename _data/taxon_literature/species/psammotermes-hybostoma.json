@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "sections": [
   {
    "heading": "品级体系与干旱适应",
@@ -130,6 +130,40 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1902 年属与种的建立",
+   "heading_en": "Establishment of the genus and species in 1902",
+   "heading_es": "Establecimiento del género y la especie en 1902",
+   "paragraphs": [
+    {
+     "text": "根据 Desneux（1902），弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）与沙白蚁属（<i>Psammotermes</i>）同时建立，属在分类上置于木白蚁属（<i>Kalotermes</i>，文中作 <i>Calotermes</i>）与鼻白蚁属（<i>Rhinotermes</i>）之间；模式产地为阿尔及利亚 Biskra 的 Montagne de Sable（1898 年 4 月 14 日），Souf 地区 Maouiet-Ferzan 与 Tougourt 之间（1898 年 5 月 11 日）亦有记录。",
+     "text_en": "According to Desneux (1902), <i>Psammotermes hybostoma</i> was established together with the genus <i>Psammotermes</i>, which was placed taxonomically between <i>Kalotermes</i> (cited as <i>Calotermes</i>) and <i>Rhinotermes</i>; the type locality is the Montagne de Sable at Biskra, Algeria (14 April 1898), and the species was also recorded between Maouiet-Ferzan and Tougourt in the Souf region (11 May 1898).",
+     "text_es": "Según Desneux (1902), <i>Psammotermes hybostoma</i> se estableció junto con el género <i>Psammotermes</i>, que se situó taxonómicamente entre <i>Kalotermes</i> (citado como <i>Calotermes</i>) y <i>Rhinotermes</i>; la localidad tipo es la Montagne de Sable en Biskra, Argelia (14 de abril de 1898), y la especie también se registró entre Maouiet-Ferzan y Tougourt, en la región del Souf (11 de mayo de 1898).",
+     "src": [
+      "S0628",
+      "S0605"
+     ]
+    },
+    {
+     "text": "根据 Desneux（1902）研究，大兵蚁体长 10–15.5 mm（1 头 13.5 mm 个体头连上颚 5 mm、头宽 2.4 mm）、触角 15–16 节，小兵蚁体长 5.5–6.5 mm、头连上颚 2.5 mm，另有体长 7.5–9 mm 的中间型；上颚左颚约有 5 枚小齿、右颚 3–4 枚，前端延伸为长而细、内弯上翘的齿。",
+     "text_en": "The same work gives the major soldier a body length of 10–15.5 mm (in a specimen of 13.5 mm the head with mandibles measures 5 mm and the head width 2.4 mm) and antennae of 15–16 segments, and the minor soldier a body length of 5.5–6.5 mm with the head and mandibles measuring 2.5 mm; intermediate individuals of 7.5–9 mm also occur. The left mandible bears about five small teeth and the right three or four, and in front of them the mandibles extend into a long, slender tooth that curves inwards and turns upwards.",
+     "text_es": "La misma obra asigna al soldado mayor una longitud corporal de 10–15,5 mm (en un ejemplar de 13,5 mm la cabeza con mandíbulas mide 5 mm y el ancho de la cabeza 2,4 mm) y antenas de 15–16 artejos, y al soldado menor una longitud corporal de 5,5–6,5 mm con la cabeza y las mandíbulas midiendo 2,5 mm; también hay individuos intermedios de 7,5–9 mm. La mandíbula izquierda lleva unos cinco dientes pequeños y la derecha tres o cuatro, y por delante de ellos las mandíbulas se prolongan en un diente largo y delgado que se curva hacia dentro y se levanta hacia arriba.",
+     "src": [
+      "S0628",
+      "S0605"
+     ]
+    },
+    {
+     "text": "根据 Silvestri（1908），弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）在纳米比亚 Klein-Namaland 的 Kamaggas 有 1904 年 7 月采到的 1 头兵蚁记录，已见于撒哈拉以南的纳米比亚。",
+     "text_en": "According to Silvestri (1908), <i>Psammotermes hybostoma</i> is recorded from Kamaggas, Klein-Namaland, Namibia, on the basis of one soldier collected in July 1904, extending the species into Namibia south of the Sahara.",
+     "text_es": "Según Silvestri (1908), <i>Psammotermes hybostoma</i> está registrada en Kamaggas, Klein-Namaland, Namibia, a partir de un soldado recolectado en julio de 1904, lo que extiende la especie a Namibia, al sur del Sahara.",
+     "src": [
+      "S0628",
+      "S0605"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -161,6 +195,18 @@
    "id": "S0566",
    "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
    "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  },
+  {
+   "id": "S0628",
+   "citation": "Desneux, J. 1902. Termites du Sahara Algérien recueillis par M. le professeur Lameere. Annales de la Société Entomologique de Belgique 46.",
+   "doi": "10.5281/zenodo.16384909",
+   "url": "https://zenodo.org/records/16384909"
+  },
+  {
+   "id": "S0605",
+   "citation": "Silvestri, F. 1908. B. Archiptera (I.). Termitidae. Denkschriften der Medizinisch-Naturwissenschaftlichen Gesellschaft zu Jena 13: 69–82.",
+   "doi": "10.5281/zenodo.16465618",
+   "url": "https://zenodo.org/records/16465618"
   }
  ],
  "originals": []
