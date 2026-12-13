@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "有翅成虫",
-   "text": "总体较烟色象白蚁（Nasutitermes fumigatus，原文作 E. fumigatus）稍大，但其余特征无法与之区分。量度（Katanning 系列）：连翅长 11.75—12.00 mm，不连翅长 5.25—5.50 mm，头长（至上唇端）1.17 mm，头长（至额唇基缝）0.73—0.77 mm，头宽 0.99—1.02 mm，复眼最大直径 0.29 mm，单眼长 0.10—0.12 mm，前胸背板长 0.45 mm、宽 0.80 mm，前翅长 9.25—9.60 mm、宽 2.50—2.70 mm。"
+   "text": "总体较烟色象白蚁（Nasutitermes fumigatus，原文作 E. fumigatus）稍大，但其余特征无法与之区分。量度（Katanning 系列）：连翅长 11.75—12.00 mm，不连翅长 5.25—5.50 mm，头长（至上唇端）1.17 mm，头长（至额唇基缝）0.73—0.77 mm，头宽 0.99—1.02 mm，复眼最大直径 0.29 mm，单眼长 0.10—0.12 mm，前胸背板长 0.45 mm、宽 0.80 mm，前翅长 9.25—9.60 mm、宽 2.50—2.70 mm。",
+   "es": "En conjunto algo mayor que el termes nasuto ahumado (Nasutitermes fumigatus, citado como E. fumigatus en el original), pero sin otros caracteres que permitan distinguirlo de él. Medidas (serie de Katanning): longitud con alas 11,75–12,00 mm, longitud sin alas 5,25–5,50 mm, longitud cefálica (hasta el ápice del labro) 1,17 mm, longitud cefálica (hasta la sutura frontoclipeal) 0,73–0,77 mm, anchura cefálica 0,99–1,02 mm, diámetro máximo del ojo compuesto 0,29 mm, longitud del ocelo 0,10–0,12 mm, pronoto longitud 0,45 mm y anchura 0,80 mm, ala anterior longitud 9,25–9,60 mm y anchura 2,50–2,70 mm."
   },
   {
    "label": "兵蚁",
-   "text": "体色与烟色象白蚁相同，与之近缘，区别为体型明显较大、象鼻状喙（rostrum）更粗更长、头形不同（侧面观尤为明显）。喙长约头壳长的七分之五。上颚通常具尖。量度：全长 3.70—4.10 mm，头长（至喙端）1.68—1.85 mm，头宽 0.91—0.98 mm，前胸背板宽 0.46—0.53 mm。"
+   "text": "体色与烟色象白蚁相同，与之近缘，区别为体型明显较大、象鼻状喙（rostrum）更粗更长、头形不同（侧面观尤为明显）。喙长约头壳长的七分之五。上颚通常具尖。量度：全长 3.70—4.10 mm，头长（至喙端）1.68—1.85 mm，头宽 0.91—0.98 mm，前胸背板宽 0.46—0.53 mm。",
+   "es": "Coloración idéntica a la del termes nasuto ahumado, al que está próximo; se distingue por el tamaño manifiestamente mayor, el rostro (rostrum) nasiforme más grueso y más largo y la forma distinta de la cabeza (especialmente en visión lateral). Rostro de longitud aproximadamente cinco séptimos de la longitud de la cápsula cefálica. Mandíbula generalmente con punta. Medidas: longitud total 3,70–4,10 mm, longitud cefálica (hasta el ápice del rostro) 1,68–1,85 mm, anchura cefálica 0,91–0,98 mm, anchura del pronoto 0,46–0,53 mm."
   },
   {
    "label": "工蚁",
-   "text": "头主要为淡赭色。触角 14 节；第 4 节最短。后唇基长约与宽之半相等。量度：全长 4.25—4.75 mm，头长（至上唇端）1.32—1.35 mm，头长（至额唇基缝）0.73 mm，头宽 1.06—1.10 mm，前胸背板宽 0.62 mm。"
+   "text": "头主要为淡赭色。触角 14 节；第 4 节最短。后唇基长约与宽之半相等。量度：全长 4.25—4.75 mm，头长（至上唇端）1.32—1.35 mm，头长（至额唇基缝）0.73 mm，头宽 1.06—1.10 mm，前胸背板宽 0.62 mm。",
+   "es": "Cabeza principalmente ocre pálido. Antena de 14 artejos; artejo 4 el más corto. Longitud del postclípeo aproximadamente igual a la mitad de su anchura. Medidas: longitud total 4,25–4,75 mm, longitud cefálica (hasta el ápice del labro) 1,32–1,35 mm, longitud cefálica (hasta la sutura frontoclipeal) 0,73 mm, anchura cefálica 1,06–1,10 mm, anchura del pronoto 0,62 mm."
   }
  ],
  "sources": [

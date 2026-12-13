@@ -3,23 +3,28 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "与 Eutermes parvus Haviland 近缘，区别在于整体较小；原文即以此为唯一鉴别特征。"
+      "text": "与 Eutermes parvus Haviland 近缘，区别在于整体较小；原文即以此为唯一鉴别特征。",
+      "es": "Próxima a Eutermes parvus Haviland, de la que se distingue por su menor tamaño general; el autor original considera éste el único carácter diagnóstico."
     },
     {
       "label": "有翅成虫",
-      "text": "翅展 12 mm，连翅体长 7.5 mm，翅长 5.5 mm、翅宽 1.45 mm，体连头长 4—4.5 mm。"
+      "text": "翅展 12 mm，连翅体长 7.5 mm，翅长 5.5 mm、翅宽 1.45 mm，体连头长 4—4.5 mm。",
+      "es": "Envergadura alar 12 mm, longitud del cuerpo con alas 7,5 mm, longitud del ala 5,5 mm, anchura del ala 1,45 mm, longitud del cuerpo con la cabeza 4–4,5 mm."
     },
     {
       "label": "兵蚁",
-      "text": "体长 4 mm，头连上颚长 1.7—1.8 mm，头宽 0.65 mm。"
+      "text": "体长 4 mm，头连上颚长 1.7—1.8 mm，头宽 0.65 mm。",
+      "es": "Longitud del cuerpo 4 mm, longitud de la cabeza con mandíbulas 1,7–1,8 mm, anchura de la cabeza 0,65 mm."
     },
     {
       "label": "工蚁",
-      "text": "体长 3—3.5 mm，头宽 0.55 mm。"
+      "text": "体长 3—3.5 mm，头宽 0.55 mm。",
+      "es": "Longitud del cuerpo 3–3,5 mm, anchura de la cabeza 0,55 mm."
     },
     {
       "label": "其他",
-      "text": "模式产地刚果 Mukimbungu。1904 年 10 月 29 日采得 39 只有翅成虫、58 头兵蚁、220 头工蚁；同年 10 月 1 日 41 有翅、12 兵、204 工，11 月 12 日 44 有翅、21 兵、85 工，11 月 4 日 42 有翅、6 兵、10 工。"
+      "text": "模式产地刚果 Mukimbungu。1904 年 10 月 29 日采得 39 只有翅成虫、58 头兵蚁、220 头工蚁；同年 10 月 1 日 41 有翅、12 兵、204 工，11 月 12 日 44 有翅、21 兵、85 工，11 月 4 日 42 有翅、6 兵、10 工。",
+      "es": "Localidad tipo: Mukimbungu, Congo. El 29 de octubre de 1904 se recolectaron 39 alados, 58 soldados y 220 obreras; el 1 de octubre del mismo año, 41 alados, 12 soldados y 204 obreras; el 12 de noviembre, 44 alados, 21 soldados y 85 obreras; el 4 de noviembre, 42 alados, 6 soldados y 10 obreras."
     }
   ],
   "note": "据 Sjöstedt (1911) 的原始描述改写，原文为德文。该种原始描述极简：仅给出与 E. parvus 比较的鉴别句、各品级的体长与头宽，以及采集记录，未描述体色与结构特征，故各节只有量度；原文未说明量度单位，按该文全篇惯例为毫米。",

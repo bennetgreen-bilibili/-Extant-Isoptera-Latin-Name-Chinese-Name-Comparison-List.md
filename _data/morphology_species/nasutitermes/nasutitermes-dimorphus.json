@@ -3,11 +3,13 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "与印度—马来区其他具二型兵蚁的象白蚁属（Nasutitermes）种类相比，体型明显更小；N. bulbiceps 与 N. longinasus 体型大得多，鼻管相对更长；另一具二型兵蚁的种类 N. cherraensis（Roonwal 与 Chhotani）亦更大，头形不同。"
+   "text": "与印度—马来区其他具二型兵蚁的象白蚁属（Nasutitermes）种类相比，体型明显更小；N. bulbiceps 与 N. longinasus 体型大得多，鼻管相对更长；另一具二型兵蚁的种类 N. cherraensis（Roonwal 与 Chhotani）亦更大，头形不同。",
+   "es": "En comparación con las demás especies de Nasutitermes de la región indo-malaya que presentan soldados dimórficos, su tamaño es manifiestamente menor; N. bulbiceps y N. longinasus son mucho mayores y tienen el tubo nasal relativamente más largo; la otra especie con soldados dimórficos, N. cherraensis (Roonwal y Chhotani), es también mayor y de forma cefálica distinta."
   },
   {
    "label": "兵蚁",
-   "text": "大型兵蚁（正模与副模，10 头；各量度依次写作：量度值（范围，均值），单位毫米）：头连鼻长 1.53（1.53—1.58，均值 1.54）；头长（不含鼻）1.01（0.96—1.04，均值 1.00）；头宽 0.91（0.91—0.96，均值 0.93）；头高 0.70（0.65—0.72，均值 0.67）；前胸背板长 0.15（0.15—0.18，均值 0.15）；前胸背板宽 0.41（0.39—0.44，均值 0.41）。\n小型兵蚁（形态模与副形态模，10 头；同样为量度值（范围，均值），单位毫米）：头连鼻长 1.06（1.01—1.11，均值 1.06）；头长（不含鼻）0.65（0.63—0.67，均值 0.65）；头宽 0.52（0.52—0.57，均值 0.53）；头高 0.36（0.36—0.41，均值 0.39）；前胸背板长 0.13（0.10—0.13，均值 0.10）；前胸背板宽 0.31（0.28—0.31，均值 0.29）。\n兵蚁分大型与小型两型；模式产地 Kan Tang，大型兵蚁正模与副模、小型兵蚁形态模与副形态模、工蚁均于 1962 年 3 月 8 日由 M. Ahmad 采自一个 Hypotermes 巢。"
+   "text": "大型兵蚁（正模与副模，10 头；各量度依次写作：量度值（范围，均值），单位毫米）：头连鼻长 1.53（1.53—1.58，均值 1.54）；头长（不含鼻）1.01（0.96—1.04，均值 1.00）；头宽 0.91（0.91—0.96，均值 0.93）；头高 0.70（0.65—0.72，均值 0.67）；前胸背板长 0.15（0.15—0.18，均值 0.15）；前胸背板宽 0.41（0.39—0.44，均值 0.41）。\n小型兵蚁（形态模与副形态模，10 头；同样为量度值（范围，均值），单位毫米）：头连鼻长 1.06（1.01—1.11，均值 1.06）；头长（不含鼻）0.65（0.63—0.67，均值 0.65）；头宽 0.52（0.52—0.57，均值 0.53）；头高 0.36（0.36—0.41，均值 0.39）；前胸背板长 0.13（0.10—0.13，均值 0.10）；前胸背板宽 0.31（0.28—0.31，均值 0.29）。\n兵蚁分大型与小型两型；模式产地 Kan Tang，大型兵蚁正模与副模、小型兵蚁形态模与副形态模、工蚁均于 1962 年 3 月 8 日由 M. Ahmad 采自一个 Hypotermes 巢。",
+   "es": "Soldado mayor (holotipo y paratipos, 10 individuos; cada medida se expresa como valor (rango, media), en mm): longitud cefálica con naso 1,53 (1,53–1,58, media 1,54); longitud cefálica (sin naso) 1,01 (0,96–1,04, media 1,00); anchura cefálica 0,91 (0,91–0,96, media 0,93); altura cefálica 0,70 (0,65–0,72, media 0,67); longitud del pronoto 0,15 (0,15–0,18, media 0,15); anchura del pronoto 0,41 (0,39–0,44, media 0,41). Soldado menor (morfotipo y paramorfotipos, 10 individuos; igualmente valor (rango, media), en mm): longitud cefálica con naso 1,06 (1,01–1,11, media 1,06); longitud cefálica (sin naso) 0,65 (0,63–0,67, media 0,65); anchura cefálica 0,52 (0,52–0,57, media 0,53); altura cefálica 0,36 (0,36–0,41,"
   }
  ],
  "sources": [

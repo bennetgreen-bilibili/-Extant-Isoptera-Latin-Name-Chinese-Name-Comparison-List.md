@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "兵蚁",
-   "text": "体色与毛被同 quadriceps。体全长 3.2-3.3 mm。头近方形（含上颚长 1.35-1.37 mm、不含上颚长 0.82-0.91 mm、最大宽 0.78-0.80 mm）。触角较 quadriceps 为长。上颚外缘中部不内曲，端半部内弯程度强于 quadriceps，齿的形状亦不同。前胸背板马鞍形（长 0.31 mm、宽 0.49-0.52 mm）。"
+   "text": "体色与毛被同 quadriceps。体全长 3.2-3.3 mm。头近方形（含上颚长 1.35-1.37 mm、不含上颚长 0.82-0.91 mm、最大宽 0.78-0.80 mm）。触角较 quadriceps 为长。上颚外缘中部不内曲，端半部内弯程度强于 quadriceps，齿的形状亦不同。前胸背板马鞍形（长 0.31 mm、宽 0.49-0.52 mm）。",
+   "es": "Color y pilosidad como en quadriceps. Longitud total del cuerpo 3,2–3,3 mm. Cabeza casi cuadrada (longitud con mandíbulas 1,35–1,37 mm, longitud sin mandíbulas 0,82–0,91 mm, anchura máxima 0,78–0,80 mm). Antenas más largas que en quadriceps. Borde externo de las mandíbulas no curvado hacia dentro en el centro; la mitad apical está más curvada hacia dentro que en quadriceps y la forma de los dientes también difiere. Pronoto en silla de montar (longitud 0,31 mm, anchura 0,49–0,52 mm)."
   },
   {
    "label": "工蚁",
-   "text": "工蚁与 quadriceps 的工蚁相似，难以区分。体全长 3.0-3.5 mm，头宽 0.76 mm，前胸背板宽 0.46 mm。"
+   "text": "工蚁与 quadriceps 的工蚁相似，难以区分。体全长 3.0-3.5 mm，头宽 0.76 mm，前胸背板宽 0.46 mm。",
+   "es": "La obrera es similar a la de quadriceps y difícil de distinguir. Longitud total del cuerpo 3,0–3,5 mm, anchura cefálica 0,76 mm, anchura del pronoto 0,46 mm."
   },
   {
    "label": "有翅成虫",
-   "text": "头部与前胸背板深褐色；后唇基与足淡色；触角锈褐色；胸部与腹背板较头部为淡。头部与体表被毛中等厚密。体全长含翅约 9.5 mm、不含翅 5.0 mm。头宽卵形（含复眼之头宽 0.90 mm）；Y 形缝缺失。复眼小、卵形，向外突出弱。单眼卵形，与复眼相距等于其短径。囟点小、卵形，小于单眼，位于复眼连线中央。触角 15 节，第 3 节短于且窄于其后各节。前胸背板与不含复眼之头等宽（0.67 mm），长大于宽之半；前叶甚短、略抬起，前缘明显凹入，后缘平直。中、后胸背板后缘深凹。"
+   "text": "头部与前胸背板深褐色；后唇基与足淡色；触角锈褐色；胸部与腹背板较头部为淡。头部与体表被毛中等厚密。体全长含翅约 9.5 mm、不含翅 5.0 mm。头宽卵形（含复眼之头宽 0.90 mm）；Y 形缝缺失。复眼小、卵形，向外突出弱。单眼卵形，与复眼相距等于其短径。囟点小、卵形，小于单眼，位于复眼连线中央。触角 15 节，第 3 节短于且窄于其后各节。前胸背板与不含复眼之头等宽（0.67 mm），长大于宽之半；前叶甚短、略抬起，前缘明显凹入，后缘平直。中、后胸背板后缘深凹。",
+   "es": "Cabeza y pronoto pardo oscuro; postclípeo y patas claros; antenas pardo herrumbre; tórax y tergitos abdominales más claros que la cabeza. Cabeza y superficie del cuerpo con pilosidad de densidad media. Longitud total del cuerpo con alas unos 9,5 mm, sin alas 5,0 mm. Cabeza oval ancha (anchura cefálica con ojos compuestos 0,90 mm); sutura en Y ausente. Ojos compuestos pequeños, ovales, débilmente prominentes. Ocelos ovales, separados del ojo compuesto por una distancia igual a su diámetro menor. Fontanela pequeña y oval, menor que el ocelo, situada en el centro de la línea que une los ojos compuestos. Antenas de 15 artejos, el 3.º más corto y más estrecho que los siguientes. Pronoto de anchura igual a la de la cabeza sin los ojos compuestos (0,67 mm), de longitud mayor que la mitad de la anchura; lóbulo anterior muy corto y algo levantado, borde anterior claramente cóncavo, borde posterior recto. Mesonoto y metanoto con el borde posterior profundamente cóncavo."
   }
  ],
  "note": "据 Chhotani (1997) 对 Synhamitermes ceylonicus 的种级描述改写，原文英文；兵蚁、工蚁与有翅成虫均有记述，其中工蚁仅记与 quadriceps 相似及三项量度；异名引证、图号与分布记录未译。",

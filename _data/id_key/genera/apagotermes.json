@@ -7,7 +7,8 @@
     "S0005"
   ],
   "notes": {
-    "zh-CN": "体型小，可与许多属区分，包括工蚁肠瓣表面相似的善白蚁属（Amicotermes）。有翅成虫与 Astratotermes obstructus 相似，但后者后唇基稍长、中后胸背板更宽、单眼更近复眼。"
+    "zh-CN": "体型小，可与许多属区分，包括工蚁肠瓣表面相似的善白蚁属（Amicotermes）。有翅成虫与 Astratotermes obstructus 相似，但后者后唇基稍长、中后胸背板更宽、单眼更近复眼。",
+    "es": "Tamaño pequeño que lo separa de muchos géneros, incluido Amicotermes de válvula parecida; el alado se asemeja a Astratotermes obstructus, que tiene postclípeo más largo, meso- y metanoto más anchos y ocelos más próximos"
   },
   "traits": {
     "w_soldier_caste": [

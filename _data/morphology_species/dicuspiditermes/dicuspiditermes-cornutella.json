@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁体长 4.60 mm，头壳近矩形、长约 1.5 倍于宽，头前侧瘤短而呈圆锥形，上唇端部具长角状尖，左上颚强扭转且与头等长；工蚁头宽大于长，触角 14 节，第 3 节约比第 2 节短 1/3。"
+   "text": "兵蚁体长 4.60 mm，头壳近矩形、长约 1.5 倍于宽，头前侧瘤短而呈圆锥形，上唇端部具长角状尖，左上颚强扭转且与头等长；工蚁头宽大于长，触角 14 节，第 3 节约比第 2 节短 1/3。",
+   "es": "Soldado: longitud corporal 4,60 mm; cápsula cefálica casi rectangular, aproximadamente 1,5 veces más larga que ancha; tubérculos anterolaterales cefálicos cortos y cónicos; ápice del labro con una punta larga y córnea; mandíbula izquierda fuertemente torsionada y tan larga como la cabeza. Obrera: cabeza más ancha que larga, antena de 14 artejos, artejo 3 aproximadamente 1/3 más corto que el 2."
   },
   {
    "label": "兵蚁",
-   "text": "头锈黄褐色；上颚近黑色；体乳白色。头部被毛较多，体密被长毛与短毛。体长 4.60 mm。头壳近矩形，长约为宽的 1.5 倍，去上颚长 1.84 mm，宽 1.20 mm；两侧向前略收敛；额部向前渐倾斜；头前侧瘤短、圆锥形；中缝仅部分明显。囟点小，位于额坡前部。触角 14 节，第 3 节与第 2 节等长，略长于第 4 节。上唇不对称，端部具长角状尖；中长与宽相等；前侧缘具小锯齿。上颚不对称；左上颚强扭转，与头等长，长 1.84 mm；右上颚刀状，具长端刃。前胸背板窄于头，前叶弱凹。前足背距较短。"
+   "text": "头锈黄褐色；上颚近黑色；体乳白色。头部被毛较多，体密被长毛与短毛。体长 4.60 mm。头壳近矩形，长约为宽的 1.5 倍，去上颚长 1.84 mm，宽 1.20 mm；两侧向前略收敛；额部向前渐倾斜；头前侧瘤短、圆锥形；中缝仅部分明显。囟点小，位于额坡前部。触角 14 节，第 3 节与第 2 节等长，略长于第 4 节。上唇不对称，端部具长角状尖；中长与宽相等；前侧缘具小锯齿。上颚不对称；左上颚强扭转，与头等长，长 1.84 mm；右上颚刀状，具长端刃。前胸背板窄于头，前叶弱凹。前足背距较短。",
+   "es": "Cabeza pardo amarillento herrumbre; mandíbula casi negra; cuerpo blanco lechoso. Pilosidad cefálica relativamente abundante; cuerpo densamente cubierto de sedas largas y cortas. Longitud corporal 4,60 mm. Cápsula cefálica casi rectangular, aproximadamente 1,5 veces más larga que ancha, longitud sin mandíbulas 1,84 mm, anchura 1,20 mm; lados ligeramente convergentes hacia delante; frente progresivamente inclinada hacia delante; tubérculos anterolaterales cefálicos cortos y cónicos; sutura media sólo parcialmente evidente. Punto de la fontanela pequeño, situado en la parte anterior de la pendiente frontal. Antena de 14 artejos, artejo 3 igual en longitud al 2 y algo más largo que el 4. Labro asimétrico, ápice con una punta larga y córnea; longitud media igual a la anchura; margen anterolateral con dentículos pequeños. Mandíbulas asimétricas; mandíbula izquierda fuertemente torsionada, tan larga como la cabeza, de 1,84 mm de longitud; mandíbula derecha en forma de cuchilla, con una hoja apical larga. Pronoto más estrecho que la cabeza, lóbulo anterior débilmente cóncavo. Espolón dorsal de la pata anterior relativamente corto."
   },
   {
    "label": "工蚁",
-   "text": "头淡赭色；体乳白色。头部被毛较多，具长毛与短毛。体长 4.00 mm。头宽大于长，长 0.90 mm，宽 1.10 mm。触角 14 节，第 3 节约比第 2 节短 1/3，略长于第 4 节。后唇基明显隆起，长约为宽之半。前胸背板前叶几无缺刻。前胫节外距甚小，几与兵蚁相同。"
+   "text": "头淡赭色；体乳白色。头部被毛较多，具长毛与短毛。体长 4.00 mm。头宽大于长，长 0.90 mm，宽 1.10 mm。触角 14 节，第 3 节约比第 2 节短 1/3，略长于第 4 节。后唇基明显隆起，长约为宽之半。前胸背板前叶几无缺刻。前胫节外距甚小，几与兵蚁相同。",
+   "es": "Cabeza ocre claro; cuerpo blanco lechoso. Pilosidad cefálica relativamente abundante, con sedas largas y cortas. Longitud corporal 4,00 mm. Cabeza más ancha que larga, 0,90 mm de longitud y 1,10 mm de anchura. Antena de 14 artejos, artejo 3 aproximadamente 1/3 más corto que el 2 y algo más largo que el 4. Postclípeo marcadamente elevado, aproximadamente la mitad de largo que de ancho. Lóbulo anterior del pronoto casi sin escotadura. Espolón externo de la tibia anterior muy pequeño, casi igual que en el soldado."
   }
  ],
  "note": "据 Chhotani (1997) 种级描述改写；原文为英文，兵蚁描述系据 Silvestri (1922) 原描述与图，未见标本；有翅成虫记为未知；分布记录、异名引证、图号与分类讨论未录。",

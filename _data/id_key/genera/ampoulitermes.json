@@ -6,7 +6,8 @@
     "S0104"
   ],
   "notes": {
-    "zh-CN": "兵蚁头深褐梨形、触角后强缢、鼻长圆柱形；触角 12 节，端距 2:2:2"
+    "zh-CN": "兵蚁头深褐梨形、触角后强缢、鼻长圆柱形；触角 12 节，端距 2:2:2",
+    "es": "Cabeza del soldado parda oscura y piriforme, muy constreñida tras las antenas; nasus largo y cilíndrico; antenas de 12 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

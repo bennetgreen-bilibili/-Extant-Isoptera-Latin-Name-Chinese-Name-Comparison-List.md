@@ -6,7 +6,8 @@
     "S0100"
   ],
   "notes": {
-    "zh-CN": "兵蚁额部在囟孔开口之上呈球状隆起"
+    "zh-CN": "兵蚁额部在囟孔开口之上呈球状隆起",
+    "es": "Frente del soldado abombada en forma esférica por encima de la abertura de la fontanela"
   },
   "traits": {
     "s_nasus": [

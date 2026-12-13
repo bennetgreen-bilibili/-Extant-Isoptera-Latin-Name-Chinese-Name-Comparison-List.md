@@ -7,7 +7,8 @@
     "S0100"
   ],
   "notes": {
-    "zh-CN": "兵蚁头前部覆盖上颚基部"
+    "zh-CN": "兵蚁头前部覆盖上颚基部",
+    "es": "El soldado cubre la base de las mandíbulas con la parte anterior de la cabeza"
   },
   "traits": {
     "s_nasus": [

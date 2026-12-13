@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁头黄色，上颚红褐、端部黑；前胸背板淡褐；体呈暗黄色，足与触角淡。头长约为宽的两倍，两侧平行、几不凸，后方宽圆；前部较陡地倾斜；唇基近方形；上颚短于头宽，粗壮、齿如常；触角短、长几不及头宽，第 3 节无特化；眼不可见；前胸背板宽过长的两倍，前缘凹、后缘微凸、两侧圆、后方几不收窄；头与体具散布的中等长直立毛；足短，后足腿节甚膨大。头长 3 mm。"
+   "text": "兵蚁头黄色，上颚红褐、端部黑；前胸背板淡褐；体呈暗黄色，足与触角淡。头长约为宽的两倍，两侧平行、几不凸，后方宽圆；前部较陡地倾斜；唇基近方形；上颚短于头宽，粗壮、齿如常；触角短、长几不及头宽，第 3 节无特化；眼不可见；前胸背板宽过长的两倍，前缘凹、后缘微凸、两侧圆、后方几不收窄；头与体具散布的中等长直立毛；足短，后足腿节甚膨大。头长 3 mm。",
+   "es": "Soldado con la cabeza amarilla, las mandíbulas pardo rojizo y negras en el ápice; pronoto pardo claro; cuerpo amarillo oscuro, con patas y antenas claras. Cabeza con una longitud aproximadamente el doble de su anchura, de lados paralelos y apenas convexos, ancha y redondeada por detrás; parte anterior inclinada con bastante brusquedad; clípeo casi cuadrado; mandíbulas más cortas que la anchura cefálica, robustas y con dientes normales; antenas cortas, con una longitud que casi no alcanza la anchura cefálica, sin especialización en el artejo 3; ojos invisibles; pronoto con una anchura superior al doble de su longitud, con el borde anterior excavado, el posterior débilmente convexo, los lados redondeados y apenas estrechados por detrás; cabeza y cuerpo con setas erectas dispersas de longitud media; patas cortas, con el fémur posterior muy engrosado. Longitud cefálica 3 mm."
   },
   {
    "label": "兵蚁",
-   "text": "头黄色；上颚红褐、端部黑；前胸背板淡褐；体呈暗黄色，足与触角淡。头长约当宽的两倍，两侧平行、几不凸，后方宽圆，前部较陡地倾斜；唇基近方形；上颚短于头宽，粗壮，齿如常；触角短，长几不及头宽，第 3 节无特化；眼不可见。前胸背板宽过长的两倍，前缘凹，后缘微凸，两侧圆，后方几不收窄。头与体具散布的中等长直立毛。足短，后足腿节甚膨大。头长 3 mm。"
+   "text": "头黄色；上颚红褐、端部黑；前胸背板淡褐；体呈暗黄色，足与触角淡。头长约当宽的两倍，两侧平行、几不凸，后方宽圆，前部较陡地倾斜；唇基近方形；上颚短于头宽，粗壮，齿如常；触角短，长几不及头宽，第 3 节无特化；眼不可见。前胸背板宽过长的两倍，前缘凹，后缘微凸，两侧圆，后方几不收窄。头与体具散布的中等长直立毛。足短，后足腿节甚膨大。头长 3 mm。",
+   "es": "Cabeza amarilla; mandíbulas pardo rojizo con el ápice negro; pronoto pardo claro; cuerpo amarillo oscuro, con patas y antenas claras. Cabeza con una longitud que equivale aproximadamente al doble de su anchura, de lados paralelos y apenas convexos, ancha y redondeada por detrás, con la parte anterior inclinada con bastante brusquedad; clípeo casi cuadrado; mandíbulas más cortas que la anchura cefálica, robustas, con dientes normales; antenas cortas, cuya longitud casi no alcanza la anchura cefálica, sin especialización del artejo 3; ojos invisibles. Pronoto con una anchura superior al doble de su longitud, con el borde anterior excavado, el posterior débilmente convexo, los lados redondeados y apenas estrechados por detrás. Cabeza y cuerpo con setas erectas dispersas de longitud media. Patas cortas, con el fémur posterior muy engrosado. Longitud cefálica 3 mm."
   },
   {
    "label": "其他",
-   "text": "Banks 1919 检视牙买加 Botanical Station, Cinchona 的标本（1924 年 2 月 24 日，Grossbeck 采，A. M. N. H.），于死松树皮下采得。原文注明：该兵蚁未必是本种兵蚁；若否，则为新种，而 K. posticus 的兵蚁仍属未知。有翅成虫标本来自 St. Thomas、Cuba 与 Haiti。"
+   "text": "Banks 1919 检视牙买加 Botanical Station, Cinchona 的标本（1924 年 2 月 24 日，Grossbeck 采，A. M. N. H.），于死松树皮下采得。原文注明：该兵蚁未必是本种兵蚁；若否，则为新种，而 K. posticus 的兵蚁仍属未知。有翅成虫标本来自 St. Thomas、Cuba 与 Haiti。",
+   "es": "Banks 1919 examinó material de Botanical Station, Cinchona, Jamaica (24 de febrero de 1924, recogido por Grossbeck, A. M. N. H.), obtenido bajo la corteza de un pino muerto. El original advierte que ese soldado no es necesariamente el de esta especie; si no lo es, se trataría de una especie nueva y el soldado de K. posticus seguiría siendo desconocido. Los alados proceden de St. Thomas, Cuba y Haití."
   }
  ],
  "note": "Banks 1919 仅记兵蚁，且原文自注「该兵蚁未必属于 K. posticus，若否即为新种，而 K. posticus 的兵蚁仍属未知」；本种有翅成虫由 Hagen 描述，本轮未取得原文，故本条目只有兵蚁节。",

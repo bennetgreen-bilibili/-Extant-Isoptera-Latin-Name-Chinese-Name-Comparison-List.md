@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长方形、额隆与囟均缺，上颚左右对称中部具齿；触角 15 节"
+    "zh-CN": "兵蚁头长方形、额隆与囟均缺，上颚左右对称中部具齿；触角 15 节",
+    "es": "Cabeza del soldado rectangular, sin elevación frontal ni fontanela; mandíbulas simétricas con un diente en el medio; antenas de 15 artejos"
   },
   "traits": {
     "s_head_shape": [

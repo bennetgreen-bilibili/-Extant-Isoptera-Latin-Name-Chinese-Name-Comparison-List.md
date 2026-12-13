@@ -7,7 +7,8 @@
     "S0054"
   ],
   "notes": {
-    "zh-CN": "形态上最接近 Grigiotermes 与 Patawatermes，但工蚁更小、肠瓣无硬化 armature，可与之区分；与其他新热带无兵蚁白蚁的差别在于 P1 膨大、腹部粗短、肠瓣垫卵形且无刺。"
+    "zh-CN": "形态上最接近 Grigiotermes 与 Patawatermes，但工蚁更小、肠瓣无硬化 armature，可与之区分；与其他新热带无兵蚁白蚁的差别在于 P1 膨大、腹部粗短、肠瓣垫卵形且无刺。",
+    "es": "Morfológicamente el más próximo a Grigiotermes y Patawatermes, de los que se separa por la obrera más pequeña y la válvula entérica sin armazón esclerotizado; de los demás termites neotropicales sin soldado difiere por P1 inflado, abdomen corto y grueso y almohadillas de la válvula ovales y sin espinas"
   },
   "traits": {
     "w_soldier_caste": [

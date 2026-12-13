@@ -7,7 +7,8 @@
     "S0005"
   ],
   "notes": {
-    "zh-CN": "有翅成虫以浓密不规则、不形成毡状的头毛被区别于裸锐白蚁属（Ateuchotermes）与谐白蚁属（Aderitotermes），并以形状奇特、几成三角形的囟区别于逃白蚁属、无利器白蚁属与无刃白蚁属；善白蚁属（Amicotermes）端齿更长。工蚁肠瓣结构独特，Sands 认为无需比较。"
+    "zh-CN": "有翅成虫以浓密不规则、不形成毡状的头毛被区别于裸锐白蚁属（Ateuchotermes）与谐白蚁属（Aderitotermes），并以形状奇特、几成三角形的囟区别于逃白蚁属、无利器白蚁属与无刃白蚁属；善白蚁属（Amicotermes）端齿更长。工蚁肠瓣结构独特，Sands 认为无需比较。",
+    "es": "Alado con pilosidad cefálica densa e irregular, no afieltrada (frente a Ateuchotermes y Aderitotermes) y fontanela casi triangular (frente a Alyscotermes, Astalotermes y Asagarotermes); Amicotermes tiene diente apical más largo; válvula entérica de la obrera peculiar, que Sands no consideró necesaria para comparar"
   },
   "traits": {
     "w_soldier_caste": [

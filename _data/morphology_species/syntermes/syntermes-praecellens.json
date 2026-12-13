@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "有翅成虫与同属其它种并不特别相似，可以其甚长而透明的翅、小的三角形囟、头顶众多刚毛、相对小的复眼、以及深褐色头与栗色前胸背板的对比来识别。兵蚁很独特：头延长且密被短刚毛、上颚短而粗壮、胸背刺弱。最相似的兵蚁是 S. dirus，后者头延长程度较低……"
+      "text": "有翅成虫与同属其它种并不特别相似，可以其甚长而透明的翅、小的三角形囟、头顶众多刚毛、相对小的复眼、以及深褐色头与栗色前胸背板的对比来识别。兵蚁很独特：头延长且密被短刚毛、上颚短而粗壮、胸背刺弱。最相似的兵蚁是 S. dirus，后者头延长程度较低……",
+      "es": "El alado no es especialmente similar al de otras especies del género y puede reconocerse por sus alas muy largas e hialinas, la fontanela pequeña y triangular, las numerosas setas del vértex, los ojos compuestos relativamente pequeños y el contraste entre la cabeza pardo oscura y el pronoto castaño. El soldado es muy peculiar: cabeza alargada y densamente cubierta de setas cortas, mandíbulas cortas y robustas, setas del noto torácico débiles. El soldado más semejante es el de S. dirus, que tiene la cabeza menos alargada…"
     },
     {
       "label": "兵蚁",
-      "text": "头壳延长，两侧平行；头后缘圆。额管突出，孔在背面观不可见。上唇短，长与宽近等；侧角约成直角；中叶短。触角 19 节。后颏中部略收缩。上颚短而粗壮。"
+      "text": "头壳延长，两侧平行；头后缘圆。额管突出，孔在背面观不可见。上唇短，长与宽近等；侧角约成直角；中叶短。触角 19 节。后颏中部略收缩。上颚短而粗壮。",
+      "es": "Cápsula cefálica alargada, lados paralelos; borde posterior de la cabeza redondeado. Tubo frontal prominente, orificio no visible en visión dorsal. Labro corto, longitud casi igual a la anchura; ángulos laterales aproximadamente rectos; lóbulo medio corto. Antenas de 19 artejos. Postmentón ligeramente contraído en la parte media. Mandíbulas cortas y robustas."
     },
     {
       "label": "工蚁",
-      "text": "大型工蚁：头壳与后唇基密被短刚毛；囟小而圆。触角 20 节。胸部背板刺弱。上颚与 S. dirus 相似，臼齿板窄，基部凹口呈钝角。后肠与 S. barbatus 很相似，混合段的主中肠延长部略更细长。"
+      "text": "大型工蚁：头壳与后唇基密被短刚毛；囟小而圆。触角 20 节。胸部背板刺弱。上颚与 S. dirus 相似，臼齿板窄，基部凹口呈钝角。后肠与 S. barbatus 很相似，混合段的主中肠延长部略更细长。",
+      "es": "Obrera mayor: cápsula cefálica y postclípeo densamente cubiertos de setas cortas; fontanela pequeña y redonda. Antena de 20 artejos. Espinas de los notos torácicos débiles. Mandíbulas semejantes a las de S. dirus, con la placa molar estrecha y la escotadura basal en ángulo obtuso. Proctodeo muy similar al de S. barbatus, con la prolongación mesentérica principal del segmento mixto algo más delgada y alargada."
     }
   ],
   "sources": [

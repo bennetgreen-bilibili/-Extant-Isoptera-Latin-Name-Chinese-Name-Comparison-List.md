@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头两侧平行、左上颚 3 齿；触角 14–17 节"
+    "zh-CN": "兵蚁头两侧平行、左上颚 3 齿；触角 14–17 节",
+    "es": "Lados cefálicos del soldado paralelos; mandíbula izquierda con 3 dientes; antenas de 14–17 artejos"
   },
   "traits": {
     "s_head_shape": [

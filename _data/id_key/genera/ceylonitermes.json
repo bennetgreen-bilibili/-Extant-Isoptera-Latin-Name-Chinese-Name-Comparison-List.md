@@ -6,7 +6,8 @@
     "S0089"
   ],
   "notes": {
-    "zh-CN": "兵蚁鼻长为头长 2/3、很窄圆柱形直；触角 12 节"
+    "zh-CN": "兵蚁鼻长为头长 2/3、很窄圆柱形直；触角 12 节",
+    "es": "Nasus del soldado de 2/3 de la longitud cefálica, muy estrecho, cilíndrico y recto; antenas de 12 artejos"
   },
   "traits": {
     "s_nasus": [

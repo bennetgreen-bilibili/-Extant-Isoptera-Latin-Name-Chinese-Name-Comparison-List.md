@@ -6,7 +6,8 @@
     "S0573"
   ],
   "notes": {
-    "zh-CN": "工蚁前伸型混合节可透腹壁观察；兵蚁上颚刃部弯曲程度变异大"
+    "zh-CN": "工蚁前伸型混合节可透腹壁观察；兵蚁上颚刃部弯曲程度变异大",
+    "es": "El segmento mixto protrusible de la obrera se observa a través de la pared abdominal; el grado de curvatura del filo mandibular del soldado varía mucho"
   },
   "traits": {
     "s_mandible_form": [

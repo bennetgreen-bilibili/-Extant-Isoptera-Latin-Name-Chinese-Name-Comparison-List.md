@@ -6,7 +6,8 @@
     "S0047"
   ],
   "notes": {
-    "zh-CN": "兵蚁单型、鼻长粗锥形、上颚无尖、头不缢缩背视圆角矩形；触角 13 节，端距 2:2:2"
+    "zh-CN": "兵蚁单型、鼻长粗锥形、上颚无尖、头不缢缩背视圆角矩形；触角 13 节，端距 2:2:2",
+    "es": "Soldado monomórfico; nasus largo, grueso y cónico; mandíbulas sin punta; cabeza no constreñida, de contorno rectangular redondeado en vista dorsal; antenas de 13 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

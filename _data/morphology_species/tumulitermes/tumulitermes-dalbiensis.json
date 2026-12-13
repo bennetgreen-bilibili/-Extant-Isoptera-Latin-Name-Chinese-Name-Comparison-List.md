@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "较小的种，头暗橙，触角 13 或 14 个长节。与 E. hastilis 很近，区别为：体较大，头色调略深、更收缩，背观中部更凹，鼻突长、粗壮得多并向上翘。有翅成虫原文未记载。"
+   "text": "较小的种，头暗橙，触角 13 或 14 个长节。与 E. hastilis 很近，区别为：体较大，头色调略深、更收缩，背观中部更凹，鼻突长、粗壮得多并向上翘。有翅成虫原文未记载。",
+   "es": "Especie relativamente pequeña, con la cabeza naranja oscuro y la antena de 13 o 14 artejos largos. Muy próxima a E. hastilis, de la que se distingue por: cuerpo mayor, cabeza de tonalidad algo más oscura y más constricta, más cóncava en el medio en vista dorsal, y naso largo, mucho más robusto y dirigido hacia arriba. El alado no figura en la descripción original."
   },
   {
    "label": "兵蚁",
-   "text": "较小的种，头暗橙，触角 13 或 14 个长节。与 E. hastilis 很近，区别为：体较大，头色调略深、更收缩，背观中部更凹，鼻突长、粗壮得多并向上翘。触角通常 14 节；基部各节变异；通常第 1 节长、近圆柱形；第 2 节略短于第 4 节、近圆柱形；第 3 节短于第 2、4 节；第 5 节略短于第 4 节；第 6—13 节长而窄，第 14 节短于第 13 节。一侧或两侧触角的第 3、4 节常或多或少紧密愈合，或合为一节而几与第 1 节等长（后者即成为 13 节触角）。上颚通常具尖齿。\n量度：体长 4.25—4.60 mm；头长（至鼻突端）1.45 mm；头宽 0.74—0.80 mm；前胸背板宽 0.55 mm。"
+   "text": "较小的种，头暗橙，触角 13 或 14 个长节。与 E. hastilis 很近，区别为：体较大，头色调略深、更收缩，背观中部更凹，鼻突长、粗壮得多并向上翘。触角通常 14 节；基部各节变异；通常第 1 节长、近圆柱形；第 2 节略短于第 4 节、近圆柱形；第 3 节短于第 2、4 节；第 5 节略短于第 4 节；第 6—13 节长而窄，第 14 节短于第 13 节。一侧或两侧触角的第 3、4 节常或多或少紧密愈合，或合为一节而几与第 1 节等长（后者即成为 13 节触角）。上颚通常具尖齿。\n量度：体长 4.25—4.60 mm；头长（至鼻突端）1.45 mm；头宽 0.74—0.80 mm；前胸背板宽 0.55 mm。",
+   "es": "Especie relativamente pequeña, con la cabeza naranja oscuro y la antena de 13 o 14 artejos largos. Muy próxima a E. hastilis, de la que se distingue por: cuerpo mayor, cabeza de tonalidad algo más oscura y más constricta, más cóncava en el medio en vista dorsal, y naso largo, mucho más robusto y dirigido hacia arriba. Antena generalmente de 14 artejos, con los basales variables; por lo general el artejo 1 es largo y casi cilíndrico; el 2 algo más corto que el 4 y casi cilíndrico; el 3 más corto que el 2 y el 4; el 5 algo más corto que el 4; los artejos 6–13 largos y estrechos, y el 14 más corto que el 13. En una o ambas antenas los artejos 3 y 4 suelen estar más o menos íntimamente fusionados, o reunidos en un solo artejo casi tan largo como el 1 (en este último caso la antena pasa a tener 13 artejos). Mandíbula generalmente con diente apical. Medidas: longitud del cuerpo 4,25–4,60 mm; longitud de la cabeza (hasta el ápice del naso) 1,45 mm; anchura de la cabeza 0,74–0,80 mm; anchura del pronoto 0,55 mm."
   },
   {
    "label": "工蚁",
-   "text": "如 E. hastilis 的工蚁，唯触角如兵蚁。后唇基长略大于宽之半。\n量度：体长 5.00—5.50 mm；头长（至上唇端）1.72—1.76 mm；头长（至额唇基缝）0.95—1.00 mm；头宽 1.28—1.32 mm；前胸背板宽 0.77—0.80 mm。"
+   "text": "如 E. hastilis 的工蚁，唯触角如兵蚁。后唇基长略大于宽之半。\n量度：体长 5.00—5.50 mm；头长（至上唇端）1.72—1.76 mm；头长（至额唇基缝）0.95—1.00 mm；头宽 1.28—1.32 mm；前胸背板宽 0.77—0.80 mm。",
+   "es": "Como la obrera de E. hastilis, pero con la antena como en el soldado. Postclípeo apenas más largo que la mitad de su anchura. Medidas: longitud del cuerpo 5,00–5,50 mm; longitud de la cabeza (hasta el ápice del labro) 1,72–1,76 mm; longitud de la cabeza (hasta la sutura frontoclipeal) 0,95–1,00 mm; anchura de la cabeza 1,28–1,32 mm; anchura del pronoto 0,77–0,80 mm."
   }
  ],
  "sources": [

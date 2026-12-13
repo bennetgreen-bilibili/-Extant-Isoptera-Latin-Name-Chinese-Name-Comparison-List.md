@@ -7,7 +7,8 @@
     "S0054"
   ],
   "notes": {
-    "zh-CN": "工蚁在酒精中变红，前足基节（forecoxa）具若干与跗距等大的长而粗的刺——据此可与全部南美无兵蚁白蚁区别。"
+    "zh-CN": "工蚁在酒精中变红，前足基节（forecoxa）具若干与跗距等大的长而粗的刺——据此可与全部南美无兵蚁白蚁区别。",
+    "es": "La obrera se vuelve roja en alcohol; la coxa anterior lleva varias espinas largas y gruesas del tamaño de los espolones tarsales, lo que la distingue de todos los termites sudamericanos sin soldado"
   },
   "traits": {
     "w_soldier_caste": [

@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁三型：大型兵鼻狭、中小型兵头哑铃状缢缩；触角 13 节"
+    "zh-CN": "兵蚁三型：大型兵鼻狭、中小型兵头哑铃状缢缩；触角 13 节",
+    "es": "Soldados trimórficos: los grandes de nasus estrecho y los medianos y pequeños con cabeza en pesa; antenas de 13 artejos"
   },
   "traits": {
     "s_head_shape": [

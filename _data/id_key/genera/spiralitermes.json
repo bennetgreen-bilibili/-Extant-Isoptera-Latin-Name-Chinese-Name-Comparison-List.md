@@ -7,7 +7,8 @@
     "S0117"
   ],
   "notes": {
-    "zh-CN": "无兵蚁（soldierless）。工蚁后肠第一肛节（P1）极长，在腹部末端盘绕成螺旋，沿体轴完成一整圈后于右侧连入第三肛节（P3）（腹面观）；肠瓣座不分叶、漏斗状；肠瓣无刺，但六枚对称瓣近端中央区各具朝向 P1 的棘——这一「棘朝向 P1」的特征使之区别于同样无刺肠瓣的 Mangolditermes 与 Tucupit…"
+    "zh-CN": "无兵蚁（soldierless）。工蚁后肠第一肛节（P1）极长，在腹部末端盘绕成螺旋，沿体轴完成一整圈后于右侧连入第三肛节（P3）（腹面观）；肠瓣座不分叶、漏斗状；肠瓣无刺，但六枚对称瓣近端中央区各具朝向 P1 的棘——这一「棘朝向 P1」的特征使之区别于同样无刺肠瓣的 Mangolditermes 与 Tucupit…",
+    "es": "Sin soldado. El P1 de la obrera es extremadamente largo y se enrolla en espiral en el extremo del abdomen, dando una vuelta completa al eje del cuerpo antes de unirse a P3 por el lado derecho (vista ventral); la EVS no es lobulada y tiene forma de embudo; la válvula entérica no tiene espinas, pero la zona central proximal de las seis almohadillas simétricas lleva espinas orientadas hacia P1, carácter que la separa de Mangolditermes y Tucupitermes, también sin espinas…"
   },
   "traits": {
     "w_soldier_caste": [

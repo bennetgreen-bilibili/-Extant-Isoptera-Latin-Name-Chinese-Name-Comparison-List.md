@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头卵圆前窄后宽、象鼻平直细长、上颚钝凸无尖刺；触角 12 节，端距 2:2:2"
+    "zh-CN": "兵蚁头卵圆前窄后宽、象鼻平直细长、上颚钝凸无尖刺；触角 12 节，端距 2:2:2",
+    "es": "Cabeza del soldado oval, estrechada delante y ancha detrás; nasus recto, fino y largo; mandíbulas romas y convexas, sin puntas; antenas de 12 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

@@ -3,11 +3,13 @@
  "sections": [
   {
    "label": "兵蚁",
-   "text": "短头型兵蚁：头略长于宽（长约为宽的 1.21 倍），长约为其深的 1.46 倍。背面观头两侧弱凸，最宽处在头壳中部。上唇长宽约相等，宽圆形。触角窝卵形；背脊发达，伸过触角第 1 节；腹脊不发达，与头壳平齐；背面观触角窝以脊状延伸至唇基背缘。触角 13 节（偶为 14 节），念珠状；第 1 节宽、桶状，长等于第 2、3 节之和；第 2 节小于第 4 节；第 3 节增大，长约等于第 4、5 节之和；第 4 至第 13 节大小相似，但向触角端部逐渐变长。复眼由一群细胞组成，中央核区深色。"
+   "text": "短头型兵蚁：头略长于宽（长约为宽的 1.21 倍），长约为其深的 1.46 倍。背面观头两侧弱凸，最宽处在头壳中部。上唇长宽约相等，宽圆形。触角窝卵形；背脊发达，伸过触角第 1 节；腹脊不发达，与头壳平齐；背面观触角窝以脊状延伸至唇基背缘。触角 13 节（偶为 14 节），念珠状；第 1 节宽、桶状，长等于第 2、3 节之和；第 2 节小于第 4 节；第 3 节增大，长约等于第 4、5 节之和；第 4 至第 13 节大小相似，但向触角端部逐渐变长。复眼由一群细胞组成，中央核区深色。",
+   "es": "Soldado de cabeza corta: cabeza algo más larga que ancha (longitud aproximadamente 1,21 veces la anchura), y longitud aproximadamente 1,46 veces su altura. En vista dorsal los lados de la cabeza son débilmente convexos, con la anchura máxima en el centro de la cápsula cefálica. Labro de longitud y anchura aproximadamente iguales, ampliamente redondeado. Fosa antenal ovalada; cresta dorsal desarrollada, que se extiende por encima del artejo antenal 1; cresta ventral poco desarrollada, a ras de la cápsula cefálica; en vista dorsal la fosa antenal se prolonga a modo de cresta hasta el borde dorsal del clípeo. Antena de 13 artejos (ocasionalmente 14), moniliforme; artejo 1 ancho, en forma de barril, con longitud igual a la suma de los artejos 2 y 3; artejo 2 menor que el 4; artejo 3 agrandado, con longitud aproximadamente igual a la suma de los artejos 4 y 5; artejos 4 a 13 de tamaño similar, pero alargándose gradualmente hacia el ápice antenal. Ojos compuestos formados por un grupo de células, con la zona nuclear central oscura."
   },
   {
    "label": "其他",
-   "text": "原文据佛罗里达标本描述本种，兵蚁分短头型与长头型两类，分别列表量度。正模为短头兵蚁（Broward Co., Dania，1984 年 6 月 30 日，P. Luykx 采，存 NMNH）；morphotype 为有翅成虫（同县 Hollywood，1986 年 8 月 21 日）；副模系列含 26 头兵蚁、15 头有翅成虫、20 头若虫，另有 Dade Co., Key Largo 1930 年的 1 头兵蚁、1 头若虫记录。"
+   "text": "原文据佛罗里达标本描述本种，兵蚁分短头型与长头型两类，分别列表量度。正模为短头兵蚁（Broward Co., Dania，1984 年 6 月 30 日，P. Luykx 采，存 NMNH）；morphotype 为有翅成虫（同县 Hollywood，1986 年 8 月 21 日）；副模系列含 26 头兵蚁、15 头有翅成虫、20 头若虫，另有 Dade Co., Key Largo 1930 年的 1 头兵蚁、1 头若虫记录。",
+   "es": "El original describe esta especie a partir de ejemplares de Florida; el soldado se divide en dos clases, de cabeza corta y de cabeza larga, con medidas tabuladas por separado. El holotipo es un soldado de cabeza corta (Broward Co., Dania, 30 de junio de 1984, P. Luykx leg., depositado en el NMNH); el morfotipo es un alado (Hollywood, mismo condado, 21 de agosto de 1986); la serie de paratipos comprende 26 soldados, 15 alados y 20 ninfas, además de 1 soldado y 1 ninfa de Dade Co., Key Largo, 1930."
   }
  ],
  "note": "据 Nickle & Collins 对本新种的描述改写，原文英文。OCR 问题：短头兵蚁头部段落之后整页文字失效（扫描残字），有翅成虫、若虫与长头型兵蚁的描述段落均未能读出，两类兵蚁的量度表（Table 3、Table 4）列头与数值错位、不可用，故本条目只有短头兵蚁头部的形态文字，无量度。已删去逐条采集记录与染色体数目表（Table 1）。",

@@ -6,7 +6,8 @@
     "S0025"
   ],
   "notes": {
-    "zh-CN": "兵蚁头明显长大于宽、上唇深裂、上颚镰刀状；触角 14–15 节，端距 3:2:2"
+    "zh-CN": "兵蚁头明显长大于宽、上唇深裂、上颚镰刀状；触角 14–15 节，端距 3:2:2",
+    "es": "Cabeza del soldado claramente más larga que ancha; labro profundamente hendido; mandíbulas falcadas; antenas de 14–15 artejos; espolones 3:2:2"
   },
   "traits": {
     "s_head_shape": [

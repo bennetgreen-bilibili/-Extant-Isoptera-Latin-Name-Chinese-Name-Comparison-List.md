@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁象鼻细、上颚退化尖刺甚长；触角 14 节且第 3 节不短于第 4 节"
+    "zh-CN": "兵蚁象鼻细、上颚退化尖刺甚长；触角 14 节且第 3 节不短于第 4 节",
+    "es": "Nasus del soldado fino; mandíbulas reducidas con espina apical muy larga; antenas de 14 artejos, con el 3.º no más corto que el 4.º"
   },
   "traits": {
     "s_nasus": [

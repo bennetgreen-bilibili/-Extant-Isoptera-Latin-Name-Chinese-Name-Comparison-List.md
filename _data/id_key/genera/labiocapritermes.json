@@ -6,7 +6,8 @@
     "S0035"
   ],
   "notes": {
-    "zh-CN": "兵蚁头壳近方形无额突，上唇不对称膨大，上颚短且极不对称；触角 14 节"
+    "zh-CN": "兵蚁头壳近方形无额突，上唇不对称膨大，上颚短且极不对称；触角 14 节",
+    "es": "Cápsula cefálica del soldado casi cuadrada, sin saliente frontal; labro asimétricamente inflado; mandíbulas cortas y muy asimétricas; antenas de 14 artejos"
   },
   "traits": {
     "s_head_shape": [

@@ -6,7 +6,8 @@
     "S0100"
   ],
   "notes": {
-    "zh-CN": "兵蚁头顶呈锐驼峰，囟孔位于斜面中部"
+    "zh-CN": "兵蚁头顶呈锐驼峰，囟孔位于斜面中部",
+    "es": "Vértice del soldado en joroba aguda; poro de la fontanela en la mitad de la pendiente"
   },
   "traits": {
     "s_nasus": [

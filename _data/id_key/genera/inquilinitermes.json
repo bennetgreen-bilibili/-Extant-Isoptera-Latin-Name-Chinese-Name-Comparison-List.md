@@ -6,7 +6,8 @@
     "S0048"
   ],
   "notes": {
-    "zh-CN": "兵蚁额突圆钝，端距 2:2:2，仅见于 Constrictotermes 巢"
+    "zh-CN": "兵蚁额突圆钝，端距 2:2:2，仅见于 Constrictotermes 巢",
+    "es": "Saliente frontal del soldado romo; espolones 2:2:2; solo se encuentra en nidos de Constrictotermes"
   },
   "traits": {
     "s_frontal": [

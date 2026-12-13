@@ -6,7 +6,8 @@
     "S0534"
   ],
   "notes": {
-    "zh-CN": "兵蚁头大、上唇短宽前缘浅凹、上颚直渐细具基齿；触角 15 节，端距 3:2:2"
+    "zh-CN": "兵蚁头大、上唇短宽前缘浅凹、上颚直渐细具基齿；触角 15 节，端距 3:2:2",
+    "es": "Cabeza del soldado grande; labro corto y ancho con borde anterior algo escotado; mandíbulas rectas y afiladas con diente basal; antenas de 15 artejos; espolones 3:2:2"
   },
   "traits": {
     "s_head_shape": [

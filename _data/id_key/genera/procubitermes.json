@@ -6,7 +6,8 @@
     "S0075"
   ],
   "notes": {
-    "zh-CN": "兵蚁头矩形、上唇分叉或深裂、左颚呈肘状；触角 14 节"
+    "zh-CN": "兵蚁头矩形、上唇分叉或深裂、左颚呈肘状；触角 14 节",
+    "es": "Cabeza del soldado rectangular; labro bifurcado o profundamente hendido; mandíbula izquierda en codo; antenas de 14 artejos"
   },
   "traits": {
     "s_head_shape": [

@@ -6,7 +6,8 @@
     "S0081"
   ],
   "notes": {
-    "zh-CN": "兵蚁头后部宽而球状、触角后仅极轻微缩窄、上颚无端尖；触角 12 节"
+    "zh-CN": "兵蚁头后部宽而球状、触角后仅极轻微缩窄、上颚无端尖；触角 12 节",
+    "es": "Parte posterior de la cabeza del soldado ancha y globosa; constricción apenas perceptible tras las antenas; mandíbulas sin punta apical; antenas de 12 artejos"
   },
   "traits": {
     "s_mandible_form": [

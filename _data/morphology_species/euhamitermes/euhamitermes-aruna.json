@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁头壳近矩形，长大于宽，宽与长之比 0.76；上颚粗厚而短，呈镰刀状，基部粗宽，各具一枚位于端部三分之一的尖齿；后颏棒状，前缘凸，后缘凹入较深；前胸背板前缘凸起而无凹缺。有翅成虫未见描述。"
+   "text": "兵蚁头壳近矩形，长大于宽，宽与长之比 0.76；上颚粗厚而短，呈镰刀状，基部粗宽，各具一枚位于端部三分之一的尖齿；后颏棒状，前缘凸，后缘凹入较深；前胸背板前缘凸起而无凹缺。有翅成虫未见描述。",
+   "es": "En el soldado la cápsula cefálica es casi rectangular, más larga que ancha, con una relación anchura/longitud de 0,76; las mandíbulas son gruesas y cortas, falciformes, de base ancha, cada una con un diente agudo situado en el tercio apical; el postmentón es claviforme, con el margen anterior convexo y el posterior más profundamente cóncavo; el margen anterior del pronoto es convexo y sin escotadura. El alado no ha sido descrito."
   },
   {
    "label": "兵蚁",
-   "text": "头壳草黄色，上颚基部略带褐色；上颚褐色，基部较淡；触角、上唇、足与体较头淡。头部与体毛较多。体长约 4.0 mm。头壳近矩形，长大于宽；头长至上颚基 1.27 mm，最宽 0.97 mm，宽与长之比 0.76；侧面观背面凸，额面前方略倾斜。前唇基近梯形，无毛，中部向前突出；后唇基近矩形，具毛。触角节数原文残缺。第 3 节最短。上唇宽舌状，宽大于长；长 0.20 mm，宽 0.30 mm。上颚粗厚而短，呈镰刀状，基部粗宽；长 0.60–0.63 mm，基部宽 0.43 mm；各具一枚位于端部三分之一的尖齿。后颏棒状，最宽处在前面三分之一，向后微弱收狭而成粗腰；前缘凸，后缘凹入较深；中长 0.87 mm，最宽 0.37 mm，腰部宽 0.30 mm。前胸背板鞍形，前缘凸起而无凹缺，后缘微凸；长 0.27 mm，宽 0.43 mm。"
+   "text": "头壳草黄色，上颚基部略带褐色；上颚褐色，基部较淡；触角、上唇、足与体较头淡。头部与体毛较多。体长约 4.0 mm。头壳近矩形，长大于宽；头长至上颚基 1.27 mm，最宽 0.97 mm，宽与长之比 0.76；侧面观背面凸，额面前方略倾斜。前唇基近梯形，无毛，中部向前突出；后唇基近矩形，具毛。触角节数原文残缺。第 3 节最短。上唇宽舌状，宽大于长；长 0.20 mm，宽 0.30 mm。上颚粗厚而短，呈镰刀状，基部粗宽；长 0.60–0.63 mm，基部宽 0.43 mm；各具一枚位于端部三分之一的尖齿。后颏棒状，最宽处在前面三分之一，向后微弱收狭而成粗腰；前缘凸，后缘凹入较深；中长 0.87 mm，最宽 0.37 mm，腰部宽 0.30 mm。前胸背板鞍形，前缘凸起而无凹缺，后缘微凸；长 0.27 mm，宽 0.43 mm。",
+   "es": "Cápsula cefálica amarillo pajizo, con la base de las mandíbulas algo pardusca; mandíbulas pardas, más claras en la base; antenas, labro, patas y cuerpo más claros que la cabeza. Cabeza y cuerpo con setas relativamente abundantes. Longitud del cuerpo aproximadamente 4,0 mm. Cápsula cefálica casi rectangular, más larga que ancha; longitud de la cabeza hasta la base de las mandíbulas 1,27 mm, anchura máxima 0,97 mm, relación anchura/longitud 0,76; en vista lateral el dorso es convexo y la cara frontal está ligeramente inclinada hacia delante. Anteclípeo casi trapezoidal, sin setas, con la parte media proyectada hacia delante; postclípeo casi rectangular y setoso. El número de artejos antenales es ilegible en el original. Artejo 3 el más corto. Labro anchamente linguiforme, más ancho que largo; longitud 0,20 mm, anchura 0,30 mm. Mandíbulas gruesas y cortas, falciformes, de base ancha; longitud 0,60–0,63 mm, anchura basal 0,43 mm; cada una con un diente agudo situado en el tercio apical. Postmentón claviforme, más ancho en el tercio anterior, débilmente estrechado hacia atrás hasta formar una cintura gruesa; margen anterior convexo, margen posterior más profundamente cóncavo; longitud media 0,87 mm, anchura máxima 0,37 mm, anchura de la cintura 0,30 mm. Pronoto en silla de montar, con el margen anterior convexo y sin escotadura y el margen posterior débilmente convexo; longitud 0,27 mm, anchura"
   },
   {
    "label": "工蚁",
-   "text": "头壳草黄色，中部较淡；触角、上唇、胸部与足较淡；腹部因肠内容物透出而带灰色。头部与体毛密。体长 3.00–3.40 mm。头近圆形，略宽于头长至上颚基；头长 0.63–0.67 mm，宽 0.73–0.77 mm。前唇基无毛，梯形，中部向前突出；后唇基隆起，具毛，宽 0.37 mm。上唇宽舌状。上颚属亮白蚁型。前胸背板与兵蚁相似，长 0.20–0.30 mm。"
+   "text": "头壳草黄色，中部较淡；触角、上唇、胸部与足较淡；腹部因肠内容物透出而带灰色。头部与体毛密。体长 3.00–3.40 mm。头近圆形，略宽于头长至上颚基；头长 0.63–0.67 mm，宽 0.73–0.77 mm。前唇基无毛，梯形，中部向前突出；后唇基隆起，具毛，宽 0.37 mm。上唇宽舌状。上颚属亮白蚁型。前胸背板与兵蚁相似，长 0.20–0.30 mm。",
+   "es": "Cápsula cefálica amarillo pajizo, más clara en la parte media; antenas, labro, tórax y patas más claros; abdomen con tinte grisáceo por transparencia del contenido intestinal. Pilosidad de cabeza y cuerpo densa. Longitud del cuerpo 3,00–3,40 mm. Cabeza casi circular, algo más ancha que la longitud de la cabeza hasta la base de las mandíbulas; longitud de la cabeza 0,63–0,67 mm, anchura 0,73–0,77 mm. Anteclípeo sin setas, trapezoidal, con la parte media proyectada hacia delante; postclípeo convexo y setoso, anchura 0,37 mm. Labro anchamente linguiforme. Mandíbulas del tipo Euhamitermes. Pronoto similar al del soldado, longitud 0,20–0,30 mm."
   }
  ],
  "note": "据 Chhotani (1997) 改写，原文英文；有翅成虫未知，兵蚁、工蚁已知；触角节数原文作「? segments」，未记；工蚁后唇基长与后唇基、前胸背板宽原文分别作「0.15..0.17」「0.45..0.50」，双点处 OCR 残缺，故未录；删去文献引证、图号与分布。",

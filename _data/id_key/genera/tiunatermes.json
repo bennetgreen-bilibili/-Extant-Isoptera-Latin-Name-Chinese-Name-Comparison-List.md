@@ -6,7 +6,8 @@
     "S0032"
   ],
   "notes": {
-    "zh-CN": "兵蚁单型、头宽阔无缢缩、鼻锥形基部宽、腹部骨片强烈硬化；触角 13 节，端距 2:2:2"
+    "zh-CN": "兵蚁单型、头宽阔无缢缩、鼻锥形基部宽、腹部骨片强烈硬化；触角 13 节，端距 2:2:2",
+    "es": "Soldado monomórfico; cabeza ancha sin constricción; nasus cónico de base ancha; escleritos abdominales fuertemente esclerotizados; antenas de 13 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_nasus": [

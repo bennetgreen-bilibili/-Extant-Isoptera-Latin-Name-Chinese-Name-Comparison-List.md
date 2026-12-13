@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁与工蚁均与 P. mesoamericanus 相似，仅下列特征不同。兵蚁头连象鼻长 1.28—1.46 mm，最大头宽 0.66—0.78 mm，前胸背板宽 0.34—0.44 mm，后胫节长 0.58—0.76 mm。"
+   "text": "兵蚁与工蚁均与 P. mesoamericanus 相似，仅下列特征不同。兵蚁头连象鼻长 1.28—1.46 mm，最大头宽 0.66—0.78 mm，前胸背板宽 0.34—0.44 mm，后胫节长 0.58—0.76 mm。",
+   "es": "Soldado y obrera similares a P. mesoamericanus, de la que difieren solo por los caracteres siguientes. Soldado: cabeza con nasus 1,28—1,46 mm, anchura máxima de la cabeza 0,66—0,78 mm, anchura del pronoto 0,34—0,44 mm, tibia posterior 0,58—0,76 mm."
   },
   {
    "label": "兵蚁",
-   "text": "背观象鼻锥形，基部宽约为中点宽的1.6倍；侧观象鼻宽锥形。上颚端部短而很窄。触角11—12节（1>2<3=4）。后胫节通常短于头最大宽。前胸背板前叶边缘具少数较长刚毛（0.10 mm）。"
+   "text": "背观象鼻锥形，基部宽约为中点宽的1.6倍；侧观象鼻宽锥形。上颚端部短而很窄。触角11—12节（1>2<3=4）。后胫节通常短于头最大宽。前胸背板前叶边缘具少数较长刚毛（0.10 mm）。",
+   "es": "Nasus cónico en vista dorsal, anchura basal unas 1,6 veces la media; en vista lateral, anchamente cónico. Ápice mandibular corto y muy estrecho. Antenas de 11—12 artejos (1>2<3=4). Tibia posterior generalmente más corta que la anchura máxima de la cabeza. Borde del lóbulo anterior del pronoto con pocas setas largas (0,10 mm)."
   },
   {
    "label": "工蚁",
-   "text": "上颚磨板具约七条脊，磨板无背凹；端齿与第一缘齿形状及突出度相似；第三缘齿较小，与第一缘齿之间以微凹的切缘相隔。肠瓣具三列不规则的约7—12枚长、窄、亚三角形且略下弯的刺。"
+   "text": "上颚磨板具约七条脊，磨板无背凹；端齿与第一缘齿形状及突出度相似；第三缘齿较小，与第一缘齿之间以微凹的切缘相隔。肠瓣具三列不规则的约7—12枚长、窄、亚三角形且略下弯的刺。",
+   "es": "Placa molar mandibular con unas siete crestas, sin depresión dorsal; diente apical y primer diente marginal de forma y saliencia similares; tercer diente marginal menor, separado del primero por un borde cortante algo cóncavo. Válvula entérica con tres filas irregulares de unas 7—12 espinas largas, estrechas, subtriangulares y algo recurvadas."
   }
  ],
  "note": "据 Scheffrahn (2016) 种级描述改写；原文为英文；有翅成虫未知；兵蚁与工蚁原文只记与 P. mesoamericanus 的差异，故未补写其共同特征；量度取正文；未译模式产地与图号。",

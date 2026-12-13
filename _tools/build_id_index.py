@@ -265,6 +265,60 @@ def load_species_snippets(genus_id: str, slug: str) -> dict[str, str]:
     return snippets
 
 
+def load_species_snippets_es(genus_id: str, slug: str) -> dict[str, str]:
+    """Spanish snippets, mirroring load_species_snippets: fauna texts first, then sections."""
+    out: dict[str, str] = {}
+    fs = ROOT / "_data" / "fauna_species" / genus_id / f"{slug}.json"
+    if fs.exists():
+        fd = load_json(fs)
+        for k in ("soldier", "alate", "worker"):
+            txt = fd.get(k + "_es") or ""
+            if txt:
+                out[k] = smart_truncate(txt, 360)
+    ms = ROOT / "_data" / "morphology_species" / genus_id / f"{slug}.json"
+    if not ms.exists():
+        return out
+    d = load_json(ms)
+    label_map = {
+        "兵蚁": "soldier",
+        "大兵蚁": "soldier_major",
+        "小兵蚁": "soldier_minor",
+        "中兵蚁": "soldier_medium",
+        "大型兵蚁": "soldier_major",
+        "小型兵蚁": "soldier_minor",
+        "中型兵蚁": "soldier_medium",
+        "有翅成虫": "alate",
+        "成虫": "alate",
+        "工蚁": "worker",
+        "拟工蚁": "worker",
+        "假工蚁": "worker",
+        "若虫": "worker",
+        "鉴别要点": "diagnosis",
+        "其他": "diagnosis",
+    }
+    for sec in d.get("sections", []):
+        ck = label_map.get(sec.get("label", ""))
+        txt = sec.get("es") or ""
+        if ck and ck not in out and txt:
+            out[ck] = smart_truncate(txt, 360)
+    if "soldier" not in out:
+        parts = []
+        for k, tag, lim in (("soldier_major", "【mayor】", 140), ("soldier_medium", "【medio】", 110), ("soldier_minor", "【menor】", 140)):
+            if out.get(k):
+                parts.append(tag + smart_truncate(out[k], lim))
+        if parts:
+            out["soldier"] = " ".join(parts)
+    if "soldier" not in out:
+        fd = load_json(fs) if fs.exists() else {}
+        parts = []
+        for k, tag, lim in (("soldier_major_es", "【mayor】", 140), ("soldier_medium_es", "【medio】", 110), ("soldier_minor_es", "【menor】", 140)):
+            if fd.get(k):
+                parts.append(tag + smart_truncate(fd[k], lim))
+        if parts:
+            out["soldier"] = " ".join(parts)
+    return out
+
+
 def load_genus_photos(genus_id: str) -> dict[str, str]:
     p = ROOT / "_data" / "species_photos" / "species" / f"{genus_id}.json"
     if not p.exists():
@@ -413,6 +467,7 @@ def build_all() -> dict[Path, str]:
 
                 meas = load_species_measurements(gid, slug, sup_meas_all.get(slug))
                 snippets = load_species_snippets(gid, slug)
+                snippets_es = load_species_snippets_es(gid, slug)
                 photo = photos_map.get(latin)
 
                 sp_entry = {
@@ -428,6 +483,8 @@ def build_all() -> dict[Path, str]:
                     "measurements": meas,
                     "snippets": snippets,
                 }
+                if snippets_es:
+                    sp_entry["snippets_es"] = snippets_es
                 sp_traits = sp_traits_all.get(slug)
                 sp_morphs = [
                     m for m in ("major", "medium", "minor")

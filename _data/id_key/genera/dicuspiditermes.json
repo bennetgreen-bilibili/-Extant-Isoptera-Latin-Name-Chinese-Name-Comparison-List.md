@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长方形前部隆起、触角窝下前侧角突起；左颚扭钩右颚如刀；触角 14 节"
+    "zh-CN": "兵蚁头长方形前部隆起、触角窝下前侧角突起；左颚扭钩右颚如刀；触角 14 节",
+    "es": "Cabeza del soldado rectangular con la parte anterior elevada; ángulo anterolateral saliente bajo las fosas antenales; mandíbula izquierda con gancho torsionado y derecha en cuchilla; antenas de 14 artejos"
   },
   "traits": {
     "s_head_shape": [

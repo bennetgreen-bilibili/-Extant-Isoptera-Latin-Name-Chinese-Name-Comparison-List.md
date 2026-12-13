@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁具两级、上颚具端突；触角 14 节"
+    "zh-CN": "兵蚁具两级、上颚具端突；触角 14 节",
+    "es": "Soldado con dos clases de tamaño; mandíbulas con diente apical; antenas de 14 artejos"
   },
   "traits": {
     "s_mandible_form": [

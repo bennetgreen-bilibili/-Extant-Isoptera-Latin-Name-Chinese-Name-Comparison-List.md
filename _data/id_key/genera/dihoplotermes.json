@@ -6,7 +6,8 @@
     "S0026"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚不对称弹击式，颚髁上方两侧各 1 前侧刺；触角 14 节，端距 3:2:2"
+    "zh-CN": "兵蚁上颚不对称弹击式，颚髁上方两侧各 1 前侧刺；触角 14 节，端距 3:2:2",
+    "es": "Mandíbulas del soldado asimétricas, de tipo chasqueador; un espolón anterolateral a cada lado sobre el cóndilo; antenas de 14 artejos; espolones 3:2:2"
   },
   "traits": {
     "s_frontal": [

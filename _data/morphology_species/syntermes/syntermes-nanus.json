@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "最接近的种是 S. molestus。本种有翅成虫更小、色更深，前胸背板按比例更窄，囟更小。兵蚁更小，头两侧平行，上颚钩曲程度较低，后颏后部有若干刚毛。"
+   "text": "最接近的种是 S. molestus。本种有翅成虫更小、色更深，前胸背板按比例更窄，囟更小。兵蚁更小，头两侧平行，上颚钩曲程度较低，后颏后部有若干刚毛。",
+   "es": "La especie más próxima es S. molestus. Esta especie tiene alados menores y de color más oscuro, pronoto proporcionalmente más estrecho y fontanela más pequeña. El soldado es menor, con lados cefálicos paralelos, mandíbulas menos uncinadas y varias setas en la parte posterior del postmentón."
   },
   {
    "label": "兵蚁",
-   "text": "头壳延长，两侧近平行；头后缘圆或弱三叶状。额管甚短，孔在背面观清晰可见。上唇延长，长大于宽；上唇侧角呈钝角；中叶延长，长于侧叶。触角 19 节。后颏见原文。"
+   "text": "头壳延长，两侧近平行；头后缘圆或弱三叶状。额管甚短，孔在背面观清晰可见。上唇延长，长大于宽；上唇侧角呈钝角；中叶延长，长于侧叶。触角 19 节。后颏见原文。",
+   "es": "Cápsula cefálica alargada, lados casi paralelos; borde posterior de la cabeza redondeado o débilmente trilobulado. Tubo frontal muy corto, orificio claramente visible en visión dorsal. Labro alargado, más largo que ancho; ángulos laterales del labro obtusos; lóbulo medio alargado, más largo que los lóbulos laterales. Antenas de 19 artejos. Postmentón: véase el original."
   },
   {
    "label": "工蚁",
-   "text": "大型工蚁：头壳具许多直立刚毛；后唇基约有 6 根刚毛；囟小并略延长。触角 19 或 20 节。胸背板侧缘成角但无刺。上颚左上颚端齿小，左上颚 M1 切缘微波状，右上颚 M1 与之近等；臼齿板窄，基部凹口明显。"
+   "text": "大型工蚁：头壳具许多直立刚毛；后唇基约有 6 根刚毛；囟小并略延长。触角 19 或 20 节。胸背板侧缘成角但无刺。上颚左上颚端齿小，左上颚 M1 切缘微波状，右上颚 M1 与之近等；臼齿板窄，基部凹口明显。",
+   "es": "Obrera mayor: cápsula cefálica con muchas setas erectas; postclípeo con unas 6 setas; fontanela pequeña y ligeramente alargada. Antenas de 19 o 20 artejos. Márgenes laterales del noto torácico angulosos pero sin espinas. Mandíbulas: diente apical de la mandíbula izquierda pequeño, margen cortante de M1 de la mandíbula izquierda ligeramente ondulado, M1 de la mandíbula derecha casi igual a él; placa molar estrecha, escotadura basal evidente."
   }
  ],
  "sources": [

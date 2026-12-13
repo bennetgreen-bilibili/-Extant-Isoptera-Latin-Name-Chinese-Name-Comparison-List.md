@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "有翅成虫",
-      "text": "雄性体长 8 mm；暗黑褐色，头栗色，足赭色。头卵形；单眼与复眼相距两个直径；窗孔小于单眼；触角 15 节，第 3 节略大于第 2 节；唇基凸而突出。前胸背板长约为宽之半，前缘近直，前侧角圆、几不下弯，后侧缘近直；中胸与后胸背板后缘宽、呈钝叶状；前翅芽大于后翅芽。翅长 12 mm，暗褐色，沿亚前缘脉后缘有一淡黄色条纹；中脉较近于亚中脉而远于亚前缘脉，在翅端三分之一处分叉并变淡；亚中脉具 10 条分支，近翅端变淡，止于距翅端五分之一的后缘处。后足伸达第 7 腹节；腹部乳突缺如。雌性第 7 腹节腹板长不及宽之半，后侧缘微凹。"
+      "text": "雄性体长 8 mm；暗黑褐色，头栗色，足赭色。头卵形；单眼与复眼相距两个直径；窗孔小于单眼；触角 15 节，第 3 节略大于第 2 节；唇基凸而突出。前胸背板长约为宽之半，前缘近直，前侧角圆、几不下弯，后侧缘近直；中胸与后胸背板后缘宽、呈钝叶状；前翅芽大于后翅芽。翅长 12 mm，暗褐色，沿亚前缘脉后缘有一淡黄色条纹；中脉较近于亚中脉而远于亚前缘脉，在翅端三分之一处分叉并变淡；亚中脉具 10 条分支，近翅端变淡，止于距翅端五分之一的后缘处。后足伸达第 7 腹节；腹部乳突缺如。雌性第 7 腹节腹板长不及宽之半，后侧缘微凹。",
+      "es": "Macho con longitud del cuerpo 8 mm; pardo oscuro a negruzco, cabeza castaña, patas ocre. Cabeza ovalada; ocelo separado del ojo compuesto por dos diámetros; fenestra menor que el ocelo; antena de 15 artejos, artejo 3 algo mayor que el 2; clípeo convexo y prominente. Pronoto con longitud aproximadamente la mitad de su anchura, margen anterior casi recto, ángulos anterolaterales redondeados y apenas declinados, márgenes posterolaterales casi rectos; mesonoto y metanoto con margen posterior ancho y en lóbulo obtuso; esbozo alar anterior mayor que el posterior. Ala de 12 mm de longitud, pardo oscura, con una franja amarillenta a lo largo del margen posterior de la subcosta; la media más próxima a la submedia que a la subcosta, bifurcada y desvanecida en el tercio apical del ala; submedia con 10 ramas, desvanecidas hacia el ápice del ala, que terminan en el margen posterior a un quinto del ápice. Pata posterior que alcanza el segmento abdominal 7; papila abdominal ausente. En la hembra, el esternito del segmento abdominal 7 con longitud menor que la mitad de su anchura, márgenes posterolaterales ligeramente cóncavos."
     },
     {
       "label": "兵蚁",
-      "text": "体长 3.55 mm；头近栗色，胸与腹暗褐色，触角浅黄褐色，足淡黄白色。触角长 3 mm，第 3 节不比第 2 节长多少，第 4 节明显更长，第 7 节最长、长约为宽的三倍。喙中等，其前表面与头前表面成明显折角；退化上颚清晰可见；后颏长大于宽。前胸背板鞍形，前叶极短、几不隆起；后足腿节超出腹端；腹小、卵形；腹部乳突缺如。"
+      "text": "体长 3.55 mm；头近栗色，胸与腹暗褐色，触角浅黄褐色，足淡黄白色。触角长 3 mm，第 3 节不比第 2 节长多少，第 4 节明显更长，第 7 节最长、长约为宽的三倍。喙中等，其前表面与头前表面成明显折角；退化上颚清晰可见；后颏长大于宽。前胸背板鞍形，前叶极短、几不隆起；后足腿节超出腹端；腹小、卵形；腹部乳突缺如。",
+      "es": "Longitud del cuerpo 3,55 mm; cabeza casi castaña, tórax y abdomen pardo oscuros, antena pardo amarillento claro, patas blanco amarillento pálido. Antena de 3 mm de longitud, artejo 3 poco más largo que el 2, artejo 4 notablemente más largo, artejo 7 el más largo, con longitud aproximadamente tres veces su anchura. Rostro mediano, cuya superficie anterior forma un ángulo marcado con la superficie anterior de la cabeza; mandíbulas vestigiales claramente visibles; postmentón más largo que ancho. Pronoto en silla de montar, lóbulo anterior muy corto y apenas elevado; fémur de la pata posterior que sobrepasa el extremo del abdomen; abdomen pequeño y ovalado; papila abdominal ausente."
     },
     {
       "label": "工蚁",
-      "text": "体长 4 mm；头近栗色，胸与腹上方暗褐色；触角 15 节；后足超出腹端；腹大、卵形，背板拱起。"
+      "text": "体长 4 mm；头近栗色，胸与腹上方暗褐色；触角 15 节；后足超出腹端；腹大、卵形，背板拱起。",
+      "es": "Longitud del cuerpo 4 mm; cabeza casi castaña, tórax y parte superior del abdomen pardo oscuros; antena de 15 artejos; pata posterior que sobrepasa el extremo del abdomen; abdomen grande, ovalado, tergitos arqueados."
     }
   ],
   "note": "据 Haviland (1898) 的原始种级描述改写，原文英语；含 imago、female、soldier、worker，量度单位为 mm。原文「Hab. Borneo (Sarawak). Type, No. 312」。Haviland 原写「TERMES FILICORNIS, D. sp.」，D 为 n 的 OCR 误认。",

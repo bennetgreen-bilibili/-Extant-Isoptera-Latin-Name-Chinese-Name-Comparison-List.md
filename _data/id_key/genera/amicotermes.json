@@ -7,7 +7,8 @@
     "S0005"
   ],
   "notes": {
-    "zh-CN": "复眼比例小，W/E 约 4.5；其他属种均在 4.2 以下，多数低于 4.0。前足基节及余腿强具刚毛，胫端与股基在折叠时具相对的互锁刚毛，为唯一具此特征的属。工蚁肠瓣内垫多刺，瓣膜壁并具细刺缨。"
+    "zh-CN": "复眼比例小，W/E 约 4.5；其他属种均在 4.2 以下，多数低于 4.0。前足基节及余腿强具刚毛，胫端与股基在折叠时具相对的互锁刚毛，为唯一具此特征的属。工蚁肠瓣内垫多刺，瓣膜壁并具细刺缨。",
+    "es": "Ojos pequeños (W/E ≈ 4,5; los demás por debajo de 4,2); coxas y patas muy setosas, con setas interlockantes opuestas al plegarse, carácter exclusivo; el almohadillado valvular de la obrera es espinoso y la pared lleva un fleco de espínulas"
   },
   "traits": {
     "w_soldier_caste": [

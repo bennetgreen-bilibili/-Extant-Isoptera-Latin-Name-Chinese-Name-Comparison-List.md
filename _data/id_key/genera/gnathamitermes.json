@@ -6,7 +6,8 @@
     "S0101"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚直、仅端部弯曲，与头等长或更长"
+    "zh-CN": "兵蚁上颚直、仅端部弯曲，与头等长或更长",
+    "es": "Mandíbulas del soldado rectas, curvadas solo en el ápice, de longitud igual o mayor que la cabeza"
   },
   "traits": {
     "s_mandible_form": [

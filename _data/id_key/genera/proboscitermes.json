@@ -6,7 +6,8 @@
     "S0075"
   ],
   "notes": {
-    "zh-CN": "兵蚁头前部延伸成非常大而显著的鼻状突，头两侧圆"
+    "zh-CN": "兵蚁头前部延伸成非常大而显著的鼻状突，头两侧圆",
+    "es": "La parte anterior de la cabeza del soldado se prolonga en un saliente nasal muy grande y notable; lados cefálicos redondeados"
   },
   "traits": {
     "s_head_shape": [

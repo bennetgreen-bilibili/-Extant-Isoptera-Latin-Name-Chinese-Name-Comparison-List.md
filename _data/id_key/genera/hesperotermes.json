@@ -6,7 +6,8 @@
     "S0485"
   ],
   "notes": {
-    "zh-CN": "兵蚁额突退化，头壳红褐色"
+    "zh-CN": "兵蚁额突退化，头壳红褐色",
+    "es": "Saliente frontal del soldado reducido; cápsula cefálica pardo rojiza"
   },
   "traits": {
     "s_frontal": [

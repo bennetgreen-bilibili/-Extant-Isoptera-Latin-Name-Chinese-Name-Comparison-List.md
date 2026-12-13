@@ -6,7 +6,8 @@
     "S0084"
   ],
   "notes": {
-    "zh-CN": "兵蚁头触角后变细、后部球状，鼻锥形，上颚无端尖"
+    "zh-CN": "兵蚁头触角后变细、后部球状，鼻锥形，上颚无端尖",
+    "es": "Cabeza del soldado estrechada tras las antenas y globosa en la parte posterior; nasus cónico; mandíbulas sin punta apical"
   },
   "traits": {
     "s_head_shape": [

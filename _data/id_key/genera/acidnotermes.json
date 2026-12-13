@@ -7,7 +7,8 @@
     "S0005"
   ],
   "notes": {
-    "zh-CN": "体型小，配合上颚形态可与所有其他属区分。与无利器白蚁属（Astalotermes）近缘，尤近 A. comis；但左颚副缘齿的位置及工蚁明显较短的肠管均近似较原始类群，数值分类也把它分得很开。体型仅与 Anenteotermes nanus 重叠，但后者两品级上颚均不同，工蚁具长混合段与具刺肠瓣。"
+    "zh-CN": "体型小，配合上颚形态可与所有其他属区分。与无利器白蚁属（Astalotermes）近缘，尤近 A. comis；但左颚副缘齿的位置及工蚁明显较短的肠管均近似较原始类群，数值分类也把它分得很开。体型仅与 Anenteotermes nanus 重叠，但后者两品级上颚均不同，工蚁具长混合段与具刺肠瓣。",
+    "es": "Tamaño pequeño y mandíbulas que lo separan de todos los géneros; próximo a Astalotermes (A. comis), pero el diente subapical izquierdo y el intestino corto de la obrera recuerdan grupos primitivos; solo coincide en tamaño con Anenteotermes nanus, de mandíbulas distintas y obrera con segmento mixto largo y válvula espinosa"
   },
   "traits": {
     "w_soldier_caste": [

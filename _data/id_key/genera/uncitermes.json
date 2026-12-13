@@ -6,7 +6,8 @@
     "S0072"
   ],
   "notes": {
-    "zh-CN": "兵蚁头背视圆、额管与头基近等长成 45°、上颚钩状；触角 15 节"
+    "zh-CN": "兵蚁头背视圆、额管与头基近等长成 45°、上颚钩状；触角 15 节",
+    "es": "Cabeza del soldado redonda en vista dorsal; tubo frontal casi tan largo como la base cefálica y en ángulo de 45°; mandíbulas ganchudas; antenas de 15 artejos"
   },
   "traits": {
     "s_head_shape": [

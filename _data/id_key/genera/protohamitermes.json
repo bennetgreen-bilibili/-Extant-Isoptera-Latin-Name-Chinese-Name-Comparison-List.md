@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "有翅成虫单眼与复眼相距超过一个眼径；工蚁触角 13 节、有翅成虫 14 节"
+    "zh-CN": "有翅成虫单眼与复眼相距超过一个眼径；工蚁触角 13 节、有翅成虫 14 节",
+    "es": "Ocelos del alado separados de los ojos más de un diámetro ocular; antenas de la obrera de 13 artejos y del alado de 14"
   },
   "traits": {
     "w_antennal_count": [

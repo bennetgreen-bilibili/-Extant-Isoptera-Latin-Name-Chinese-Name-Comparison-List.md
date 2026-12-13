@@ -7,7 +7,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头壳介于长方形与方形之间；上颚粗短，强弯如钩，内缘中段一枚小齿；前胸背板强马鞍状；端距三比二比二，跗节四节，兵蚁不易采获。"
+    "zh-CN": "兵蚁头壳介于长方形与方形之间；上颚粗短，强弯如钩，内缘中段一枚小齿；前胸背板强马鞍状；端距三比二比二，跗节四节，兵蚁不易采获。",
+    "es": "Cabeza del soldado entre rectangular y cuadrada; mandíbulas cortas y gruesas, fuertemente curvadas en gancho, con un diente pequeño en la mitad del borde interno; pronoto muy acampanado; espolones 3:2:2; tarsos de 4 artejos; el soldado se recolecta con dificultad"
   },
   "traits": {
     "w_soldier_caste": [

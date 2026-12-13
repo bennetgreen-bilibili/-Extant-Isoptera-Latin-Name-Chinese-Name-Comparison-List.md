@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁常大小二型或三型；头两侧平行或前部收窄，囟点状；触角 17 节"
+    "zh-CN": "兵蚁常大小二型或三型；头两侧平行或前部收窄，囟点状；触角 17 节",
+    "es": "Soldado a menudo dimórfico o trimórfico según el tamaño; lados cefálicos paralelos o estrechados en la parte anterior; fontanela puntiforme; antenas de 17 artejos"
   },
   "traits": {
     "s_head_shape": [

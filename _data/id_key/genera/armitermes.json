@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头梨形、额管锥状或长或短、上颚强弯；触角 13–14 节"
+    "zh-CN": "兵蚁头梨形、额管锥状或长或短、上颚强弯；触角 13–14 节",
+    "es": "Cabeza del soldado piriforme; tubo frontal cónico, largo o corto; mandíbulas muy curvadas; antenas de 13–14 artejos"
   },
   "traits": {
     "s_head_shape": [

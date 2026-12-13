@@ -6,7 +6,8 @@
     "S0102"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚细长弹射式，头部具圆锥形额突"
+    "zh-CN": "兵蚁上颚细长弹射式，头部具圆锥形额突",
+    "es": "Mandíbulas del soldado largas y finas, de tipo chasqueador; cabeza con saliente frontal cónico"
   },
   "traits": {
     "s_mandible_form": [

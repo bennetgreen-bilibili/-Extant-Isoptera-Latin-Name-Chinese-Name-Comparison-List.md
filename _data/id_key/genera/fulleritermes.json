@@ -6,7 +6,8 @@
     "S0047"
   ],
   "notes": {
-    "zh-CN": "兵蚁单型或二型、鼻柱形或锥形，头触角后方缢缩程度多变；触角 12–13 节"
+    "zh-CN": "兵蚁单型或二型、鼻柱形或锥形，头触角后方缢缩程度多变；触角 12–13 节",
+    "es": "Soldado monomórfico o dimórfico; nasus cilíndrico o cónico; grado de constricción cefálica tras las antenas variable; antenas de 12–13 artejos"
   },
   "traits": {
     "s_nasus": [

@@ -3,11 +3,13 @@
   "sections": [
     {
       "label": "兵蚁",
-      "text": "体长 3.5 mm；头长 1 mm、宽 0.7 mm，淡黄白色。触角 14 节，第 2 节长于第 3 或第 4 节，此后渐长至第 8 节（长不及宽的两倍）。上唇白色、小，具两个微小而尖的分叉叶。上颚长 1.2 mm，鬃状，基部略向内向上，左颚略向下弯。后颏向端部较基部宽。前胸背板短，鞍形，前叶短但隆起明显。后足远超出腹端；腹白色；腹部乳突缺如。"
+      "text": "体长 3.5 mm；头长 1 mm、宽 0.7 mm，淡黄白色。触角 14 节，第 2 节长于第 3 或第 4 节，此后渐长至第 8 节（长不及宽的两倍）。上唇白色、小，具两个微小而尖的分叉叶。上颚长 1.2 mm，鬃状，基部略向内向上，左颚略向下弯。后颏向端部较基部宽。前胸背板短，鞍形，前叶短但隆起明显。后足远超出腹端；腹白色；腹部乳突缺如。",
+      "es": "Longitud del cuerpo 3,5 mm; cabeza de 1 mm de largo y 0,7 mm de ancho, amarillo blancuzco claro. Antena de 14 artejos, artejo 2 más largo que el 3 o el 4, alargándose después gradualmente hasta el 8 (longitud inferior al doble de la anchura). Labro blanco, pequeño, con dos lóbulos bifurcados diminutos y agudos. Mandíbulas de 1,2 mm de largo, setiformes, con la base ligeramente dirigida hacia dentro y hacia arriba, la izquierda algo curvada hacia abajo. Postmentón más ancho hacia el ápice que en la base. Pronoto corto, en silla de montar, con el lóbulo anterior corto pero claramente elevado. Patas posteriores muy sobresalientes del extremo del abdomen; abdomen blanco; sin papila abdominal."
     },
     {
       "label": "工蚁",
-      "text": "体长 3 mm；头色浅；触角 14 节；唇基凸；腹长圆形，颜色随肠内容物。"
+      "text": "体长 3 mm；头色浅；触角 14 节；唇基凸；腹长圆形，颜色随肠内容物。",
+      "es": "Longitud del cuerpo 3 mm; cabeza de color claro; antena de 14 artejos; clípeo convexo; abdomen ovalado y alargado, de color variable según el contenido intestinal."
     }
   ],
   "note": "据 Haviland (1898) 的原始种级描述改写，原文英语；原文「Male absent」，仅描述兵蚁与工蚁，量度单位为 mm；「Hab. Borneo (Sarawak). Type, No. 570」。",

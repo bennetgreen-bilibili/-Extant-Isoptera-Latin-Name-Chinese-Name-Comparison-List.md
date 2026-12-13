@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "有翅成虫",
-   "text": "较前一种小，黑色，各腹节边缘浅色（白色）；翅平覆于背上，黑色；各足均为浅土色。拉丁原描述：近黑色，腹节边缘浅色，触角与足土色，翅烟色，前缘脉黑色，单眼位于下方，中央具一点状凹。Fabricius 另行描述（Termes arda）：黑色，腹节端部浅色，足浅色。Hagen 说明其本人未见本种有翅成虫，并据 Smeathman 原图指出其单眼大、距复眼远。"
+   "text": "较前一种小，黑色，各腹节边缘浅色（白色）；翅平覆于背上，黑色；各足均为浅土色。拉丁原描述：近黑色，腹节边缘浅色，触角与足土色，翅烟色，前缘脉黑色，单眼位于下方，中央具一点状凹。Fabricius 另行描述（Termes arda）：黑色，腹节端部浅色，足浅色。Hagen 说明其本人未见本种有翅成虫，并据 Smeathman 原图指出其单眼大、距复眼远。",
+   "es": "Menor que la especie precedente, negra, con los bordes de los segmentos abdominales claros (blancos); alas dispuestas planas sobre el dorso, negras; todas las patas de color tierra claro. Descripción latina original: casi negra, bordes de los segmentos abdominales claros, antena y patas color tierra, alas ahumadas, costa negra, ocelo situado por debajo, con una depresión punteada en el centro. Fabricius la describe por separado (Termes arda): negra, extremos de los segmentos abdominales claros, patas claras. Hagen señala que él mismo no vio el alado de esta especie y, a partir de la figura original de Smeathman, indica que su ocelo es grande y está alejado del ojo compuesto."
   },
   {
    "label": "兵蚁",
-   "text": "原文据 Smeathman 图与描述记为 puppa militans（兵蚁型若虫）：头极大、土色，前方隆起呈驼峰状，后方卵形、钝而延伸；上颚前伸、分叉、黑色；触角念珠状、土色，与头等长；无眼（盲）；胸部小，腹部卵形，灰铅色；足土色。量度：体长（据原始图）8—13 毫米。"
+   "text": "原文据 Smeathman 图与描述记为 puppa militans（兵蚁型若虫）：头极大、土色，前方隆起呈驼峰状，后方卵形、钝而延伸；上颚前伸、分叉、黑色；触角念珠状、土色，与头等长；无眼（盲）；胸部小，腹部卵形，灰铅色；足土色。量度：体长（据原始图）8—13 毫米。",
+   "es": "El texto original, basándose en la figura y la descripción de Smeathman, la registra como puppa militans (ninfa de tipo soldado): cabeza muy grande, color tierra, elevada en forma de joroba en la parte anterior, oval, roma y prolongada en la posterior; mandíbulas proyectadas hacia delante, bifurcadas, negras; antena moniliforme, color tierra, tan larga como la cabeza; sin ojos (ciega); tórax pequeño, abdomen oval, gris plomizo; patas color tierra. Medidas: longitud corporal (según la figura original) 8–13 mm."
   },
   {
    "label": "工蚁",
-   "text": "原文记为 larva operaria（工蚁型幼虫）：头浅色，触角念珠状，无眼（盲），上颚短且具齿；胸与腹卵形，灰铅色；足浅色（据 Entom. syst. 作土色）。量度：体长 5 毫米。"
+   "text": "原文记为 larva operaria（工蚁型幼虫）：头浅色，触角念珠状，无眼（盲），上颚短且具齿；胸与腹卵形，灰铅色；足浅色（据 Entom. syst. 作土色）。量度：体长 5 毫米。",
+   "es": "El texto original la registra como larva operaria (larva de tipo obrera): cabeza clara, antena moniliforme, sin ojos (ciega), mandíbulas cortas y dentadas; tórax y abdomen ovales, gris plomizo; patas claras (según Entom. syst., color tierra). Medidas: longitud corporal 5 mm."
   }
  ],
  "note": "据 Hagen 1858 改写，原文本种条目为拉丁文诊断（Smeathman 原文与 Fabricius 的 Termes arda 描述并存）+ 德文按语（Monographie der Termiten，第 43 号 Termes atrox Smeathman，Smeathman, Philos. Transact. vol. 71, p. 141, no. 3, Tab. 10, fig. 14–18; Tab. 9）。分布记作「赤道非洲（Sierra Leone）」，与条目页的模式产地一致；原文另记其巢为 2—3 英尺高的圆锥形黏土巢，顶圆拱、边缘完整突出，混有草茎。量度：体长 9 毫米；连翅长 17 毫米；翅展 31 毫米（Smeathman 原文称翅展 1 又 1/2 英寸）；幼虫 5 毫米；兵蚁 8—13 毫米（均据原图）。Hagen 推测本种实为与 T. arborum 相近的 Eutermes。原文把上颚分叉的兵蚁型若虫与工蚁型幼虫用作品级描述，本条目按兵蚁、工蚁归并；OCR 错字（Terraes、atris、antennig、productp、nulüs 等）已按上下文校读。",

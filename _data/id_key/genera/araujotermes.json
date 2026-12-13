@@ -7,7 +7,8 @@
     "S0087"
   ],
   "notes": {
-    "zh-CN": "兵蚁头顶具多数长短不一的长刚毛"
+    "zh-CN": "兵蚁头顶具多数长短不一的长刚毛",
+    "es": "Vértice del soldado con numerosas setas largas de longitud variable"
   },
   "traits": {
     "s_setae": [

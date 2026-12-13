@@ -8,7 +8,8 @@
     "S0056"
   ],
   "notes": {
-    "zh-CN": "兵蚁单型、头自上观梨形前 1/3 收缩、象鼻宽锥形上翘；触角 11 节，工蚁 12 节"
+    "zh-CN": "兵蚁单型、头自上观梨形前 1/3 收缩、象鼻宽锥形上翘；触角 11 节，工蚁 12 节",
+    "es": "Soldado monomórfico; cabeza piriforme en vista dorsal, estrechada en el tercio anterior; nasus ancho, cónico y curvado hacia arriba; antenas de 11 artejos (12 en la obrera)"
   },
   "traits": {
     "s_head_shape": [

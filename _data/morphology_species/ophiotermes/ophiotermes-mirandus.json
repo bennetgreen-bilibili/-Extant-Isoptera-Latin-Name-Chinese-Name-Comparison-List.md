@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "有翅成虫",
-      "text": "全体背面近漆黑，中胸与后胸极光亮；头卵形，向前收窄，中央具一小点；额部与头近同色，大，后缘强弯、前缘截形；眼中等；单眼近圆，与眼相距约一复眼径；左上颚第 1 齿极大；触角 16 节，第 3 节最小；前胸背板半圆形，后缘内凹、前缘微隆、中部不凹；中胸与后胸背板后缘二分，前突圆、后突较尖；翅黑褐、脉明显；足污黄而略带褐黄；腹板一色、污黄。头长约较两眼尖间的宽长 1/3；前胸背板窄于头，前叶极短。量度：翅长 10—11 mm、宽 3.1—3.35 mm；体连头长 6—8 mm；体长连翅 12—13 mm；翅展 23—24 mm。"
+      "text": "全体背面近漆黑，中胸与后胸极光亮；头卵形，向前收窄，中央具一小点；额部与头近同色，大，后缘强弯、前缘截形；眼中等；单眼近圆，与眼相距约一复眼径；左上颚第 1 齿极大；触角 16 节，第 3 节最小；前胸背板半圆形，后缘内凹、前缘微隆、中部不凹；中胸与后胸背板后缘二分，前突圆、后突较尖；翅黑褐、脉明显；足污黄而略带褐黄；腹板一色、污黄。头长约较两眼尖间的宽长 1/3；前胸背板窄于头，前叶极短。量度：翅长 10—11 mm、宽 3.1—3.35 mm；体连头长 6—8 mm；体长连翅 12—13 mm；翅展 23—24 mm。",
+      "es": "Todo el dorso casi negro azabache, mesonoto y metanoto muy brillantes; cabeza ovalada, estrechada hacia delante, con un punto pequeño en el centro; frente casi del mismo color que la cabeza, grande, con el margen posterior fuertemente curvado y el anterior truncado; ojos medianos; ocelos casi circulares, separados del ojo aproximadamente un diámetro ocular; primer diente de la mandíbula izquierda muy grande; antena de 16 artejos, el 3.º el menor; pronoto semicircular, con el margen posterior cóncavo, el anterior débilmente elevado y el centro sin escotadura; mesonoto y metanoto con el margen posterior dividido en dos, la proyección anterior redondeada y la posterior más aguda; alas pardo negruzcas, con las venas evidentes; patas amarillo sucio con un tinte pardo-amarillento; esternitos de un solo color, amarillo sucio. La longitud de la cabeza es aproximadamente 1/3 mayor que la anchura entre los ápices de los ojos; pronoto más estrecho que la cabeza, con el lóbulo anterior muy corto. Medidas: longitud del ala 10–11 mm y anchura 3,1–3,35 mm; longitud del cuerpo con la cabeza 6–8 mm; longitud del cuerpo con las alas 12–13 mm; envergadura alar 23–24 mm."
     },
     {
       "label": "兵蚁",
-      "text": "头淡黄，短矩形；额斜截、上缘隆起，额腺窝密被毛；上唇略长于宽，前缘深凹，长约上颚长的 1/3；上颚长而窄、近棒状、微呈 S 形，内缘中部之上加厚，端部内弯，基部淡黄、向外渐转红黑，约与头等长；触角 14 节；前胸背板小，宽约等于头宽，前叶短于后叶。体长连头 7 mm；头连上颚 3.5—3.9 mm。"
+      "text": "头淡黄，短矩形；额斜截、上缘隆起，额腺窝密被毛；上唇略长于宽，前缘深凹，长约上颚长的 1/3；上颚长而窄、近棒状、微呈 S 形，内缘中部之上加厚，端部内弯，基部淡黄、向外渐转红黑，约与头等长；触角 14 节；前胸背板小，宽约等于头宽，前叶短于后叶。体长连头 7 mm；头连上颚 3.5—3.9 mm。",
+      "es": "Cabeza amarillo claro, rectangular corta; frente oblicuamente truncada, con el margen superior elevado, fosa de la glándula frontal densamente cubierta de sedas; labro algo más largo que ancho, con el margen anterior profundamente escotado, de aproximadamente 1/3 de la longitud de las mandíbulas; mandíbulas largas y estrechas, casi claviformes, ligeramente sigmoides, engrosadas por encima de la mitad del margen interno, con el ápice curvado hacia dentro, amarillas en la base y volviéndose gradualmente rojo negruzcas hacia fuera, aproximadamente tan largas como la cabeza; antena de 14 artejos; pronoto pequeño, con anchura aproximadamente igual a la de la cabeza, lóbulo anterior más corto que el posterior. Longitud del cuerpo con la cabeza 7 mm; longitud de la cabeza con las mandíbulas 3,5–3,9 mm."
     },
     {
       "label": "工蚁",
-      "text": "头淡黄，额囊大；上颚第 1 齿大；触角 15 节；前胸背板鞍形。"
+      "text": "头淡黄，额囊大；上颚第 1 齿大；触角 15 节；前胸背板鞍形。",
+      "es": "Cabeza amarillo claro, con la bolsa frontal grande; primer diente de las mandíbulas grande; antena de 15 artejos; pronoto en forma de silla de montar."
     }
   ],
   "note": "据 Sjöstedt 1911 改写；原文有翅成虫取拉丁文描述，另有德文转写，兵蚁与工蚁为德文；原文作 Eutermes mirandus Sjöst.（Arkiv för Zoologi Bd. 2, N:r 16, S. 18，据兵蚁描述）。OCR 多处数字粘连：量度原句作“Exp. alar. 23—24, long. c. alis 12—13, long. ale 10—11 lat. alae 3,1,—3,35, corp. c. cap. 6—8 mm”，已按上下文校读；兵蚁头宽原文字符残缺，未录。",

@@ -6,7 +6,8 @@
     "S0031"
   ],
   "notes": {
-    "zh-CN": "兵蚁头卵形无缢缩、鼻细长圆柱形、单型；触角 12 节，端距 2:2:2"
+    "zh-CN": "兵蚁头卵形无缢缩、鼻细长圆柱形、单型；触角 12 节，端距 2:2:2",
+    "es": "Cabeza del soldado oval sin constricción; nasus fino, largo y cilíndrico; monomórfico; antenas de 12 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

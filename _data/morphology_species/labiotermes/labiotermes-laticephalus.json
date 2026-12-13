@@ -3,11 +3,13 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁上唇近卵形、宽；上颚稍短，端部尖锐、弯曲，右上颚基部有两个相当小的齿，左上颚有三个齿；触角 15 节，第 3 节与第 4、5 节近等长，比第 2 节稍短。上唇宽卵形、左上颚三齿是与 L. orthocephalus 区别的要点。"
+   "text": "兵蚁上唇近卵形、宽；上颚稍短，端部尖锐、弯曲，右上颚基部有两个相当小的齿，左上颚有三个齿；触角 15 节，第 3 节与第 4、5 节近等长，比第 2 节稍短。上唇宽卵形、左上颚三齿是与 L. orthocephalus 区别的要点。",
+   "es": "Labro del soldado casi oval y ancho; mandíbula algo corta, aguda y curvada en el ápice, mandíbula derecha con dos dientes bastante pequeños en la base, mandíbula izquierda con tres dientes; antena de 15 artejos, artejo 3 casi de igual longitud que los artejos 4 y 5, algo más corto que el 2. El labro ancho y oval y los tres dientes de la mandíbula izquierda son los caracteres que la distinguen de L. orthocephalus."
   },
   {
    "label": "兵蚁",
-   "text": "兵蚁：上唇近卵形、宽。上颚稍短，端部尖锐、弯曲；右上颚基部有两个相当小的齿，左上颚有三个齿。触角 15 节，第 3 节与第 4、5 节近等长，比第 2 节稍短。量度：体长 9 mm。"
+   "text": "兵蚁：上唇近卵形、宽。上颚稍短，端部尖锐、弯曲；右上颚基部有两个相当小的齿，左上颚有三个齿。触角 15 节，第 3 节与第 4、5 节近等长，比第 2 节稍短。量度：体长 9 mm。",
+   "es": "Soldado: labro casi oval y ancho. Mandíbula algo corta, aguda y curvada en el ápice; mandíbula derecha con dos dientes bastante pequeños en la base, mandíbula izquierda con tres dientes. Antena de 15 artejos, artejo 3 casi de igual longitud que los artejos 4 y 5, algo más corto que el 2. Medidas: longitud del cuerpo 9 mm."
   }
  ],
  "note": "据 Silvestri 1901 年《南美白蚁初报》（拉丁文）改写，原文名为 Cornitermes laticephalus 新种，仅有兵蚁的简短鉴别特征与体长；模式产地巴西 Coxipò（Cuyabá）。Snyder（1949）以此为模式种建立 Paracornitermes 属，今多归 Labiotermes。",

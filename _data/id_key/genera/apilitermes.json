@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长矩形、上唇四角形具沟、上颚长而直；触角 15 节"
+    "zh-CN": "兵蚁头长矩形、上唇四角形具沟、上颚长而直；触角 15 节",
+    "es": "Cabeza del soldado rectangular alargada; labro cuadrangular con surco; mandíbulas largas y rectas; antenas de 15 artejos"
   },
   "traits": {
     "s_head_shape": [

@@ -6,7 +6,8 @@
     "S0040"
   ],
   "notes": {
-    "zh-CN": "兵蚁头近方形、额突前指、上颚不对称弹击式，上唇侧尖短锐"
+    "zh-CN": "兵蚁头近方形、额突前指、上颚不对称弹击式，上唇侧尖短锐",
+    "es": "Cabeza del soldado casi cuadrada; saliente frontal dirigido hacia delante; mandíbulas asimétricas de tipo chasqueador; puntas laterales del labro cortas y agudas"
   },
   "traits": {
     "s_head_shape": [

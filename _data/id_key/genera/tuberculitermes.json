@@ -8,7 +8,8 @@
     "S0100"
   ],
   "notes": {
-    "zh-CN": "兵蚁头前部延伸成大鼻状突、头长方形后缘两侧近齿状突；上颚直末端钩状"
+    "zh-CN": "兵蚁头前部延伸成大鼻状突、头长方形后缘两侧近齿状突；上颚直末端钩状",
+    "es": "La parte anterior de la cabeza del soldado se prolonga en un gran saliente nasal; cabeza rectangular con la parte posterior de los lados casi dentada; mandíbulas rectas de ápice ganchudo"
   },
   "traits": {
     "s_head_shape": [

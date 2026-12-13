@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "印度特有单种属。兵蚁头近长方形、向前略收窄，触角 17 节（第 3 节短于第 2 节），上唇三角形、端尖，上颚粗壮、端部内弯，左上颚端部三分之一后方具凹缺、右上颚无齿；工蚁触角 19 节，后唇基长为宽的三分之一，上颚与 Odontotermes 同型。"
+   "text": "印度特有单种属。兵蚁头近长方形、向前略收窄，触角 17 节（第 3 节短于第 2 节），上唇三角形、端尖，上颚粗壮、端部内弯，左上颚端部三分之一后方具凹缺、右上颚无齿；工蚁触角 19 节，后唇基长为宽的三分之一，上颚与 Odontotermes 同型。",
+   "es": "Género monotípico endémico de la India. Soldado: cabeza casi rectangular, ligeramente estrechada hacia delante, antenas de 17 artejos (artejo 3.º más corto que el 2.º), labro triangular con ápice agudo, mandíbulas robustas con el ápice incurvado, mandíbula izquierda con una escotadura detrás del tercio apical, mandíbula derecha sin dientes; obrera con antenas de 19 artejos, postclípeo de longitud igual a un tercio de la anchura, mandíbulas del mismo tipo que en Odontotermes."
   },
   {
    "label": "兵蚁",
-   "text": "头近长方形，向前略收窄；触角 17 节，第 3 节短于第 2 节；上唇三角形、端部尖；上颚粗壮，端部内弯；左上颚端部三分之一后方具凹缺，右上颚无齿；后颏近长方形；前胸背板鞍形，前缘具缺刻、后缘微凹；胫节端距 3:2:2，跗节 4 节；尾须 2 节；具刺突。"
+   "text": "头近长方形，向前略收窄；触角 17 节，第 3 节短于第 2 节；上唇三角形、端部尖；上颚粗壮，端部内弯；左上颚端部三分之一后方具凹缺，右上颚无齿；后颏近长方形；前胸背板鞍形，前缘具缺刻、后缘微凹；胫节端距 3:2:2，跗节 4 节；尾须 2 节；具刺突。",
+   "es": "Cabeza casi rectangular, ligeramente estrechada hacia delante; antenas de 17 artejos, artejo 3.º más corto que el 2.º; labro triangular, ápice agudo; mandíbulas robustas, ápice incurvado; mandíbula izquierda con una escotadura detrás del tercio apical, mandíbula derecha sin dientes; postmentón casi rectangular; pronoto en silla de montar, borde anterior con escotadura, borde posterior ligeramente cóncavo; espolones apicales tibiales 3:2:2, tarso de 4 artejos; cercos de 2 artejos; con estilos."
   },
   {
    "label": "工蚁",
-   "text": "头近圆形，宽大于长；额腺孔白色、圆形、大；触角 19 节；后唇基隆起，长为宽的三分之一；上颚与 Odontotermes 同型，具端齿与 2 枚缘齿；前胸背板鞍形；足同兵蚁。"
+   "text": "头近圆形，宽大于长；额腺孔白色、圆形、大；触角 19 节；后唇基隆起，长为宽的三分之一；上颚与 Odontotermes 同型，具端齿与 2 枚缘齿；前胸背板鞍形；足同兵蚁。",
+   "es": "Cabeza casi circular, más ancha que larga; fontanela blanca, circular y grande; antenas de 19 artejos; postclípeo convexo, longitud igual a un tercio de la anchura; mandíbulas del mismo tipo que en Odontotermes, con diente apical y 2 dientes marginales; pronoto en silla de montar; patas como en el soldado."
   }
  ],
  "sources": [

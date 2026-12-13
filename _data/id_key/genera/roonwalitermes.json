@@ -6,7 +6,8 @@
     "S0104"
   ],
   "notes": {
-    "zh-CN": "兵蚁二型：大兵头圆球状鼻管长圆柱形、小兵头梨形；触角大兵 13 节、小兵 11–12 节，端距 2:2:2"
+    "zh-CN": "兵蚁二型：大兵头圆球状鼻管长圆柱形、小兵头梨形；触角大兵 13 节、小兵 11–12 节，端距 2:2:2",
+    "es": "Soldado dimórfico: el grande con cabeza esférica y nasus tubular largo; el pequeño piriforme; antenas de 13 artejos en el grande y de 11–12 en el pequeño; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

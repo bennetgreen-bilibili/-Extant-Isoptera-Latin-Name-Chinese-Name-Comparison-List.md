@@ -7,7 +7,8 @@
     "S0005"
   ],
   "notes": {
-    "zh-CN": "前胫节仅 2 枚端距；非洲无其他属完全缺第三端距，故本属最易识别。工蚁肠管具白色中肠“球”，即使不剖开腹部也可辨认；工蚁腹部不裂开。具长混合段的另有谐白蚁属（Aderitotermes）与无甲白蚁属（Anenteotermes），但后两者中肠末端不膨大。"
+    "zh-CN": "前胫节仅 2 枚端距；非洲无其他属完全缺第三端距，故本属最易识别。工蚁肠管具白色中肠“球”，即使不剖开腹部也可辨认；工蚁腹部不裂开。具长混合段的另有谐白蚁属（Aderitotermes）与无甲白蚁属（Anenteotermes），但后两者中肠末端不膨大。",
+    "es": "Tibia anterior con solo 2 espolones apicales, único género africano sin el tercero; la obrera muestra una «bola» blanca de mesenterón visible sin abrir el abdomen y su abdomen no se abre; Aderitotermes y Anenteotermes tienen segmento mixto largo pero mesenterón no dilatado"
   },
   "traits": {
     "w_soldier_caste": [

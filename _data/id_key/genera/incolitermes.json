@@ -6,7 +6,8 @@
     "S0114"
   ],
   "notes": {
-    "zh-CN": "小型巢客属；兵蚁上颚短粗镰刀状、齿退化，触角 13 节"
+    "zh-CN": "小型巢客属；兵蚁上颚短粗镰刀状、齿退化，触角 13 节",
+    "es": "Género inquilino pequeño; mandíbulas del soldado cortas, gruesas y falcadas, con dientes reducidos; antenas de 13 artejos"
   },
   "traits": {
     "s_head_shape": [

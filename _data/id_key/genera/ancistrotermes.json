@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁二型，头近圆形、上颚前段细弯；触角 15–16 节"
+    "zh-CN": "兵蚁二型，头近圆形、上颚前段细弯；触角 15–16 节",
+    "es": "Soldados dimórficos, cabeza casi redonda y tramo anterior mandibular fino y curvado; antenas de 15–16 artejos"
   },
   "traits": {
     "s_head_shape": [

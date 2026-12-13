@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头卵形、囟极弱，上颚镰状中部各 2 小齿；触角 14 节"
+    "zh-CN": "兵蚁头卵形、囟极弱，上颚镰状中部各 2 小齿；触角 14 节",
+    "es": "Cabeza del soldado oval, fontanela muy débil; mandíbulas falcadas con 2 dientes pequeños cada una en el medio; antenas de 14 artejos"
   },
   "traits": {
     "s_head_shape": [

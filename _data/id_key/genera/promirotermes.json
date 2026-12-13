@@ -6,7 +6,8 @@
     "S0075"
   ],
   "notes": {
-    "zh-CN": "兵蚁头向前强烈收窄、上唇末端两尖、上颚细长弹击型"
+    "zh-CN": "兵蚁头向前强烈收窄、上唇末端两尖、上颚细长弹击型",
+    "es": "Cabeza del soldado fuertemente estrechada hacia delante; labro con dos puntas apicales; mandíbulas finas y largas de tipo chasqueador"
   },
   "traits": {
     "s_head_shape": [

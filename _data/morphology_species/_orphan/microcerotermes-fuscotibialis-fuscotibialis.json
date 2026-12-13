@@ -3,11 +3,13 @@
  "sections": [
   {
    "label": "兵蚁",
-   "text": "头红黄，卵长方形，两侧圆。触角 13 节，第三节最小，几与第二节等长，第四节较第三节宽而长。上颚红褐，粗壮，齿刻较粗且不规则。前胸背板前缘微凹或完全不凹，缺刻有时为一块透明物所充填。头连上颚长 2.89—3.00 mm，头宽 1.10—1.15 mm，触角长 1.67 mm；前胸背板长 0.33 mm，宽 0.72—0.75 mm；后足胫节长 0.90—1.00 mm；左上颚长 1.20 mm。"
+   "text": "头红黄，卵长方形，两侧圆。触角 13 节，第三节最小，几与第二节等长，第四节较第三节宽而长。上颚红褐，粗壮，齿刻较粗且不规则。前胸背板前缘微凹或完全不凹，缺刻有时为一块透明物所充填。头连上颚长 2.89—3.00 mm，头宽 1.10—1.15 mm，触角长 1.67 mm；前胸背板长 0.33 mm，宽 0.72—0.75 mm；后足胫节长 0.90—1.00 mm；左上颚长 1.20 mm。",
+   "es": "Cabeza rojo amarillenta, oblonga, con los lados redondeados. Antenas de 13 artejos, el tercero el más pequeño, casi tan largo como el segundo, el cuarto más ancho y más largo que el tercero. Mandíbulas rojo parduscas, robustas, con denticulación gruesa e irregular. Borde anterior del pronoto ligeramente cóncavo o completamente recto; la escotadura está a veces rellena por una masa transparente. Largo de la cabeza con mandíbulas 2,89—3,00 mm, ancho de la cabeza 1,10—1,15 mm, largo de las antenas 1,67 mm; largo del pronoto 0,33 mm, ancho 0,72—0,75 mm; largo de la tibia posterior 0,90—1,00 mm; largo de la mandíbula izquierda 1,20 mm."
   },
   {
    "label": "有翅成虫",
-   "text": "头淡黄褐，略呈长方形，两侧直而平行。囟点小，与头同色。触角第三节小，第四节略短于第二节。复眼中等大小，不突出，位于头下缘附近。单眼颇小，与复眼距离小于其自身宽度。后唇基较头色淡，具一中线。前胸背板较头色稍淡，后缘凹入，其宽几与连眼头宽相等。中、后胸背板后缘宽凹。头长 1.23 mm，宽 1.10 mm；复眼直径 0.32 mm；前胸背板长 0.60 mm，宽 0.99 mm；后足胫节长 1.11 mm。"
+   "text": "头淡黄褐，略呈长方形，两侧直而平行。囟点小，与头同色。触角第三节小，第四节略短于第二节。复眼中等大小，不突出，位于头下缘附近。单眼颇小，与复眼距离小于其自身宽度。后唇基较头色淡，具一中线。前胸背板较头色稍淡，后缘凹入，其宽几与连眼头宽相等。中、后胸背板后缘宽凹。头长 1.23 mm，宽 1.10 mm；复眼直径 0.32 mm；前胸背板长 0.60 mm，宽 0.99 mm；后足胫节长 1.11 mm。",
+   "es": "Cabeza pardo amarillento pálido, algo rectangular, con los lados rectos y paralelos. Fontanela pequeña, del mismo color que la cabeza. Tercer artejo antenal pequeño, el cuarto ligeramente más corto que el segundo. Ojos compuestos de tamaño mediano, no prominentes, situados cerca del borde inferior de la cabeza. Ocelos bastante pequeños, separados de los ojos compuestos por menos de su propia anchura. Posclípeo más pálido que la cabeza, con una línea media. Pronoto algo más pálido que la cabeza, con el borde posterior cóncavo y un ancho casi igual al ancho cefálico con ojos. Mesonoto y metanoto con el borde posterior ampliamente cóncavo. Largo de la cabeza 1,23 mm, ancho 1,10 mm; diámetro de los ojos compuestos 0,32 mm; largo del pronoto 0,60 mm, ancho 0,99 mm; largo de la tibia posterior 1,11 mm."
   }
  ],
  "note": "据 Emerson (1928) 种级描述改写，原文英文；有翅成虫与兵蚁有描述，工蚁原文未记，蚁后仅有体长与腹宽量度，均未单列成段；异名、图号、产地与筑巢记录未译。",

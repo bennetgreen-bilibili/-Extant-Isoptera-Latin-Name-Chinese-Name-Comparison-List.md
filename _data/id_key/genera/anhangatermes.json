@@ -6,7 +6,8 @@
     "S0088"
   ],
   "notes": {
-    "zh-CN": "兵蚁头宽圆、鼻长圆锥柱状，退化上颚无端尖；触角 13 节"
+    "zh-CN": "兵蚁头宽圆、鼻长圆锥柱状，退化上颚无端尖；触角 13 节",
+    "es": "Cabeza del soldado ancha y redondeada; nasus largo, cónico-cilíndrico; mandíbulas vestigiales sin punta apical; antenas de 13 artejos"
   },
   "traits": {
     "s_head_shape": [

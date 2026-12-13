@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长矩形无额突、上颚细杆状不对称；触角 14 节，工蚁 14 节"
+    "zh-CN": "兵蚁头长矩形无额突、上颚细杆状不对称；触角 14 节，工蚁 14 节",
+    "es": "Cabeza del soldado rectangular alargada, sin saliente frontal; mandíbulas finas, en varilla y asimétricas; antenas de 14 artejos (14 en la obrera)"
   },
   "traits": {
     "s_head_shape": [

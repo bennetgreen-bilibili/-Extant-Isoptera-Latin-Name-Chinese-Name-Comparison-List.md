@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长形两侧平行、无眼；触角 15 节"
+    "zh-CN": "兵蚁头长形两侧平行、无眼；触角 15 节",
+    "es": "Cabeza del soldado alargada, lados paralelos, sin ojos; antenas de 15 artejos"
   },
   "traits": {
     "s_head_shape": [

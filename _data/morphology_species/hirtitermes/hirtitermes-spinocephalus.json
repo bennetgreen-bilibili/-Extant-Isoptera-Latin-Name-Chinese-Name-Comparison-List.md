@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "本种最近的近缘种为 Eutermes (Hirtitermes) hirtiventris Holmgren，但本种兵蚁头壳密被刺状毛，而后者头壳裸净。"
+   "text": "本种最近的近缘种为 Eutermes (Hirtitermes) hirtiventris Holmgren，但本种兵蚁头壳密被刺状毛，而后者头壳裸净。",
+   "es": "La especie más afín es Eutermes (Hirtitermes) hirtiventris Holmgren, pero el soldado de la presente especie tiene la cápsula cefálica densamente cubierta de pelos espiniformes, mientras que en aquella la cápsula cefálica es glabra."
   },
   {
    "label": "兵蚁",
-   "text": "头与前胸背板褐黄；喙稍深；触角较浅；腹背板灰色，腹板灰黄。头、喙基部与胸部密被粗壮的刺状毛；腹背板具两列硬刺毛。头宽卵形，短；喙粗壮而显著延长，其前表面与头前表面形成明显弧线；触角基节突出；触角 13 节，各节延长，第 3 节与第 1 节等长，且超过第 2 节的两倍长，第 4 节短于第 3 节之半并与第 5 节等长；前胸背板马鞍形，前缘中央凹入；足细长；尾须粗壮、尖。量度：头连喙长 2.19 毫米；去喙头长 1.22 毫米；前胸背板宽 0.53 毫米。"
+   "text": "头与前胸背板褐黄；喙稍深；触角较浅；腹背板灰色，腹板灰黄。头、喙基部与胸部密被粗壮的刺状毛；腹背板具两列硬刺毛。头宽卵形，短；喙粗壮而显著延长，其前表面与头前表面形成明显弧线；触角基节突出；触角 13 节，各节延长，第 3 节与第 1 节等长，且超过第 2 节的两倍长，第 4 节短于第 3 节之半并与第 5 节等长；前胸背板马鞍形，前缘中央凹入；足细长；尾须粗壮、尖。量度：头连喙长 2.19 毫米；去喙头长 1.22 毫米；前胸背板宽 0.53 毫米。",
+   "es": "Cabeza y pronoto pardo amarillentos; nasus algo más oscuro; antenas más claras; tergitos abdominales grises y esternitos gris amarillentos. Cabeza, base del nasus y tórax densamente cubiertos de pelos espiniformes gruesos; los tergitos abdominales llevan dos hileras de setas rígidas. Cabeza anchamente oval y corta; nasus robusto y muy alargado, cuya cara anterior forma con la cara anterior de la cabeza una curva evidente; artejo basal de la antena prominente; antenas de 13 artejos, todos alargados, con el tercero tan largo como el primero y más de dos veces la longitud del segundo, y el cuarto más corto que la mitad del tercero e igual en longitud al quinto; pronoto en forma de silla de montar, con el centro del margen anterior escotado; patas delgadas y largas; cercos robustos y agudos. Medidas: longitud de la cabeza con nasus 2,19 mm; longitud de la cabeza sin nasus 1,22 mm; anchura del pronoto 0,53 mm."
   },
   {
    "label": "工蚁",
-   "text": "体色与毛被似兵蚁，前胸背板稍浅；上唇密被微毛。头五边形、扁平，角部圆；头壳缝明显、发白；囟点三角形；唇基基部很短，宽为长的四倍，略膨大；触角 14 节，第 3 节短于第 2 节的两倍长，第 4 节短于第 2、5 节；前胸背板马鞍形，前缘中央几乎不凹。量度：前胸背板宽 0.69 毫米。"
+   "text": "体色与毛被似兵蚁，前胸背板稍浅；上唇密被微毛。头五边形、扁平，角部圆；头壳缝明显、发白；囟点三角形；唇基基部很短，宽为长的四倍，略膨大；触角 14 节，第 3 节短于第 2 节的两倍长，第 4 节短于第 2、5 节；前胸背板马鞍形，前缘中央几乎不凹。量度：前胸背板宽 0.69 毫米。",
+   "es": "Coloración y pilosidad semejantes a las del soldado, con el pronoto algo más claro; labro densamente cubierto de micropelos. Cabeza pentagonal y aplanada, con los ángulos redondeados; suturas cefálicas evidentes y blanquecinas; punto de la fontanela triangular; clípeo con la base muy corta, cuatro veces más ancha que larga, ligeramente inflada; antenas de 14 artejos, con el tercero menos de dos veces la longitud del segundo y el cuarto más corto que el segundo y el quinto; pronoto en forma de silla de montar, con el centro del margen anterior casi sin escotadura. Medidas: anchura del pronoto 0,69 mm."
   }
  ],
  "note": "据 Oshima 1914 改写，原文英文（Annotationes Zoologicae Japonenses 8(3): 553–585）。新种描述，有翅成虫未知（原文 Imago unknown）；模式产地 Tarakan（荷属婆罗洲 Dutch Borneo），1913 年 5 月 23 日由 Kanehira 采。原文把本种置于 Eutermes 属的 Hirtitermes 亚属（今多毛白蚁属 Hirtitermes）。量度表 OCR 破损严重：兵蚁体长与头宽、工蚁体长与头宽四行数值被破坏成乱码（原文分别作 DOO THM.／BOOTA／CO TM.／I2 MM.），已不录；可读的数值按原文逗号小数照录（2,19 mm 转写为 2.19 毫米）。Plate X, fig. 7 的兵蚁图未译。",

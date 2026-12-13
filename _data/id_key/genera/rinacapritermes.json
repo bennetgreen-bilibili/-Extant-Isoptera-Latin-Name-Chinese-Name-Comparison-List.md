@@ -6,7 +6,8 @@
     "S0029"
   ],
   "notes": {
-    "zh-CN": "兵蚁上唇近直、侧突宽基粗壮，内颚不对称粗壮；触角 15 节，端距 3:2:2"
+    "zh-CN": "兵蚁上唇近直、侧突宽基粗壮，内颚不对称粗壮；触角 15 节，端距 3:2:2",
+    "es": "Labro del soldado casi recto, con salientes laterales de base ancha y robustos; mandíbulas internas asimétricas y gruesas; antenas de 15 artejos; espolones 3:2:2"
   },
   "traits": {
     "s_head_shape": [

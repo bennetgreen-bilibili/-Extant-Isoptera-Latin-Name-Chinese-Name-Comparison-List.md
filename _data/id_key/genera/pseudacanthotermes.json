@@ -6,7 +6,8 @@
     "S0075"
   ],
   "notes": {
-    "zh-CN": "大兵头矩形、左颚粗齿状；触角 19–21 节"
+    "zh-CN": "大兵头矩形、左颚粗齿状；触角 19–21 节",
+    "es": "Soldado mayor con cabeza rectangular y mandíbula izquierda con dientes gruesos; antenas de 19–21 artejos"
   },
   "traits": {
     "s_head_shape": [

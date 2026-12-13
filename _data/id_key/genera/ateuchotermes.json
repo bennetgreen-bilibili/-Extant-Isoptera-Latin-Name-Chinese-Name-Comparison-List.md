@@ -7,7 +7,8 @@
     "S0005"
   ],
   "notes": {
-    "zh-CN": "工蚁肠瓣结构为全群最复杂、也最易识别：第 1 位内垫延长并钩出瓣口进入瓣座，其刺触及座壁，某一种在座上形成骨化杯以承接。全部种的腹部均明显易裂（dehiscent），Sands 设想易破裂的肠管可能是腹部自裂防御机制的附属。"
+    "zh-CN": "工蚁肠瓣结构为全群最复杂、也最易识别：第 1 位内垫延长并钩出瓣口进入瓣座，其刺触及座壁，某一种在座上形成骨化杯以承接。全部种的腹部均明显易裂（dehiscent），Sands 设想易破裂的肠管可能是腹部自裂防御机制的附属。",
+    "es": "La válvula entérica de la obrera es la más compleja del grupo: la almohadilla 1 se alarga y engancha fuera de la abertura hacia el asiento, cuyas paredes tocan sus espinas; el abdomen de todas las especies es dehiscente y Sands sugirió que el intestino friable forma parte del mecanismo de autodehiscencia"
   },
   "traits": {
     "w_soldier_caste": [

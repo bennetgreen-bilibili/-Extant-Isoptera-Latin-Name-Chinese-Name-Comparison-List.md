@@ -6,7 +6,8 @@
     "S0086"
   ],
   "notes": {
-    "zh-CN": "兵蚁头背与两侧散布中空腺刚毛，鼻圆锥形略上弯、端尖；触角很长"
+    "zh-CN": "兵蚁头背与两侧散布中空腺刚毛，鼻圆锥形略上弯、端尖；触角很长",
+    "es": "Cabeza del soldado con setas glandulares huecas dispersas en dorso y lados; nasus cónico, algo curvado hacia arriba y de punta aguda; antenas muy largas"
   },
   "traits": {
     "s_nasus": [

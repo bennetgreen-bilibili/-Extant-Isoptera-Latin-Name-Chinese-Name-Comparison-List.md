@@ -3,11 +3,13 @@
   "sections": [
     {
       "label": "有翅成虫",
-      "text": "量度（7 号）：体长（连翅）27.00—31.50；体长（去翅）14.70—15.50；头长至颚基 2.70—3.10；头宽（连复眼）3.20—3.40；复眼最大直径 0.68—0.73；前胸背板最大长 1.60—1.80，最大宽 2.70—3.10；前翅连翅鳞长 22.80—23.50；后翅连翅鳞长 22.20—23.00 mm。"
+      "text": "量度（7 号）：体长（连翅）27.00—31.50；体长（去翅）14.70—15.50；头长至颚基 2.70—3.10；头宽（连复眼）3.20—3.40；复眼最大直径 0.68—0.73；前胸背板最大长 1.60—1.80，最大宽 2.70—3.10；前翅连翅鳞长 22.80—23.50；后翅连翅鳞长 22.20—23.00 mm。",
+      "es": "Medidas (7 ejemplares): longitud del cuerpo (con alas) 27,00–31,50; longitud del cuerpo (sin alas) 14,70–15,50; longitud de la cabeza hasta la base de las mandíbulas 2,70–3,10; ancho de la cabeza (con ojos compuestos) 3,20–3,40; diámetro máximo del ojo compuesto 0,68–0,73; longitud máxima del pronoto 1,60–1,80, anchura máxima 2,70–3,10; longitud del ala anterior con escama alar 22,80–23,50; longitud del ala posterior con escama alar 22,20–23,00 mm."
     },
     {
       "label": "兵蚁",
-      "text": "量度（10 号）：体长 13.30—15.10；头长至颚基 3.80—4.20；头最大宽 3.60—4.10；前胸背板最大长 1.40—1.80，最大宽 2.80—3.20 mm。"
+      "text": "量度（10 号）：体长 13.30—15.10；头长至颚基 3.80—4.20；头最大宽 3.60—4.10；前胸背板最大长 1.40—1.80，最大宽 2.80—3.20 mm。",
+      "es": "Medidas (10 ejemplares): longitud del cuerpo 13,30–15,10; longitud de la cabeza hasta la base de las mandíbulas 3,80–4,20; anchura máxima de la cabeza 3,60–4,10; longitud máxima del pronoto 1,40–1,80, anchura máxima 2,80–3,20 mm."
     }
   ],
   "sources": [

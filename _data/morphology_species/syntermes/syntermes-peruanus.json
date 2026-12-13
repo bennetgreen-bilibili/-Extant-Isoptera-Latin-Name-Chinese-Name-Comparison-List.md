@@ -3,19 +3,23 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "因可用材料极为有限，原文认为难以给出可靠的鉴别；有翅成虫似 S. wheeleri 但更小；兵蚁与 S. bolivianus 相比体型更大、缘齿按比例更大。"
+      "text": "因可用材料极为有限，原文认为难以给出可靠的鉴别；有翅成虫似 S. wheeleri 但更小；兵蚁与 S. bolivianus 相比体型更大、缘齿按比例更大。",
+      "es": "Dado que el material disponible es sumamente limitado, el original considera difícil establecer una diagnosis fiable; el alado se parece al de S. wheeleri pero es menor; el soldado es de mayor tamaño que el de S. bolivianus, con dientes marginales proporcionalmente mayores."
     },
     {
       "label": "有翅成虫",
-      "text": "复眼中等大，大于头宽的 1/4；单眼小；囟略呈三角形并延长。触角 20 节。前胸背板前角中等成角。头壳有许多长毛（副模有翅成虫的毛多已脱落）；前胸背板外缘与表面多毛；腹背板自中部至后缘多毛。标本硬化不完全。"
+      "text": "复眼中等大，大于头宽的 1/4；单眼小；囟略呈三角形并延长。触角 20 节。前胸背板前角中等成角。头壳有许多长毛（副模有翅成虫的毛多已脱落）；前胸背板外缘与表面多毛；腹背板自中部至后缘多毛。标本硬化不完全。",
+      "es": "Ojos compuestos de tamaño medio, mayores que 1/4 de la anchura cefálica; ocelos pequeños; fontanela ligeramente triangular y alargada. Antenas de 20 artejos. Ángulo anterior del pronoto moderadamente anguloso. Cápsula cefálica con muchas sedas largas (en el alado paratipo muchas se han caído); margen externo y superficie del pronoto pubescentes; tergitos abdominales pubescentes desde la parte media hasta el borde posterior. El ejemplar no está completamente esclerotizado."
     },
     {
       "label": "兵蚁",
-      "text": "头壳短，头长与头宽近等；两侧向前微收缩；头后缘圆或弱三叶状。额管甚短，孔在背面观清晰可见。上唇短，长与宽近等；侧角约成直角；中叶短。触角节数见原文。"
+      "text": "头壳短，头长与头宽近等；两侧向前微收缩；头后缘圆或弱三叶状。额管甚短，孔在背面观清晰可见。上唇短，长与宽近等；侧角约成直角；中叶短。触角节数见原文。",
+      "es": "Cápsula cefálica corta, longitud cefálica casi igual a la anchura; lados ligeramente convergentes hacia delante; borde posterior de la cabeza redondeado o débilmente trilobulado. Tubo frontal muy corto, orificio claramente visible en visión dorsal. Labro corto, longitud casi igual a la anchura; ángulos laterales aproximadamente rectos; lóbulo medio corto. Número de artejos antenales: véase el original."
     },
     {
       "label": "工蚁",
-      "text": "大型工蚁：因可得材料保存极差（仅为碎片），原文未作描述。"
+      "text": "大型工蚁：因可得材料保存极差（仅为碎片），原文未作描述。",
+      "es": "Obrera mayor: debido a la pésima conservación del material disponible (sólo fragmentos), el original no ofrece descripción."
     }
   ],
   "sources": [

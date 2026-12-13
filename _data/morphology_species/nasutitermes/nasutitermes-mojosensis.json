@@ -3,19 +3,23 @@
  "sections": [
   {
    "label": "有翅成虫",
-   "text": "（原文仅记蚁后）与 Eutermes chaquimayensis 很相似，体色相同，头被相当密的白毛，大小相同；后头可能略长，前胸背板略宽。"
+   "text": "（原文仅记蚁后）与 Eutermes chaquimayensis 很相似，体色相同，头被相当密的白毛，大小相同；后头可能略长，前胸背板略宽。",
+   "es": "(el original sólo registra la reina) Muy semejante a Eutermes chaquimayensis, de coloración idéntica, cápsula cefálica con pilosidad blanca bastante densa y del mismo tamaño; occipucio quizá algo más largo y pronoto algo más ancho."
   },
   {
    "label": "兵蚁",
-   "text": "体长 3—3.5 mm；头长频数峰 1.40—1.45 mm（原文排印的区间数字被 OCR 损坏作「1.55—1.55」，故只取频数峰）；头宽 0.75—0.95 mm（量 51 头）。头褐色，触角周围与鼻端较浅；触角、足与其余体锈黄色。头在鼻基与头顶有数根刚毛；腹部背板几乎完全光滑，具一列后缘刚毛，腹板另有毛。头卵形；象鼻前部近圆柱形，基部在侧面观呈圆锥状扩大；鼻基隆起明显。触角 13 节：第 3 节长于第 2 节；第 4 节略短于第 2 节。前胸背板前部几乎成直角上翘，前缘不凹。"
+   "text": "体长 3—3.5 mm；头长频数峰 1.40—1.45 mm（原文排印的区间数字被 OCR 损坏作「1.55—1.55」，故只取频数峰）；头宽 0.75—0.95 mm（量 51 头）。头褐色，触角周围与鼻端较浅；触角、足与其余体锈黄色。头在鼻基与头顶有数根刚毛；腹部背板几乎完全光滑，具一列后缘刚毛，腹板另有毛。头卵形；象鼻前部近圆柱形，基部在侧面观呈圆锥状扩大；鼻基隆起明显。触角 13 节：第 3 节长于第 2 节；第 4 节略短于第 2 节。前胸背板前部几乎成直角上翘，前缘不凹。",
+   "es": "Longitud del cuerpo 3–3,5 mm; longitud de la cápsula cefálica con pico de frecuencia 1,40–1,45 mm (el intervalo impreso en el original está dañado por el OCR como «1,55–1,55», por lo que sólo se toma el pico de frecuencia); anchura de la cápsula cefálica 0,75–0,95 mm (51 individuos medidos). Cápsula cefálica parda, más clara alrededor de la antena y en el extremo del naso; antena, patas y resto del cuerpo amarillo herrumbre. Cápsula cefálica con varias setas en la base del naso y en el vértice; tergitos abdominales casi completamente lisos, con una hilera de setas marginales posteriores, y esternitos con pilosidad adicional. Cápsula cefálica ovalada; parte anterior del naso casi cilíndrica, base dilatada cónicamente en vista lateral; elevación de la base del naso manifiesta. Antena de 13 artejos: artejo 3 más largo que el 2; artejo 4 algo más corto que el 2. Parte anterior del pronoto ascendente casi en ángulo recto, margen anterior no escotado."
   },
   {
    "label": "工蚁",
-   "text": "头褐色；横带前角、唇基、上颚基部、上唇与触角周围锈黄；矢状缝白色；足与体板锈黄。头被极细毛；腹部背板有毛，具少数长后缘刚毛（背板上的刚毛短）。头宽卵形，在触角高度最宽；矢状缝开放；横缝几乎完全闭合；囟孔长三角形；唇基基片短而隆起相当强，隆起部分不达中等大小的上颚髁。触角 14 节：第 3 节约等于第 2 节或略长；第 4 节明显短于第 2 节。"
+   "text": "头褐色；横带前角、唇基、上颚基部、上唇与触角周围锈黄；矢状缝白色；足与体板锈黄。头被极细毛；腹部背板有毛，具少数长后缘刚毛（背板上的刚毛短）。头宽卵形，在触角高度最宽；矢状缝开放；横缝几乎完全闭合；囟孔长三角形；唇基基片短而隆起相当强，隆起部分不达中等大小的上颚髁。触角 14 节：第 3 节约等于第 2 节或略长；第 4 节明显短于第 2 节。",
+   "es": "Cápsula cefálica parda; ángulos anteriores de la banda transversa, clípeo, base de la mandíbula, labro y zona alrededor de la antena amarillo herrumbre; sutura sagital blanca; patas y placas del cuerpo amarillo herrumbre. Cápsula cefálica con pilosidad muy fina; tergitos abdominales con pilosidad y unas pocas setas marginales posteriores largas (las setas de los tergitos son cortas). Cápsula cefálica ovalada ancha, más ancha a la altura de la antena; sutura sagital abierta; sutura transversa casi completamente cerrada; fontanela largo-triangular; pieza basal del clípeo corta y con una elevación bastante fuerte que no alcanza los cóndilos mandibulares de tamaño medio. Antena de 14 artejos: artejo 3 aproximadamente igual al 2 o algo más largo; artejo 4 claramente más corto que el 2."
   },
   {
    "label": "其他",
-   "text": "原文以 Eutermes mojosensis 新种 发表，图 20 为蚁后头部与兵蚁头部；该种是本属中兵蚁头长、头宽变异曲线被逐头测量的类群之一（51 头）。"
+   "text": "原文以 Eutermes mojosensis 新种 发表，图 20 为蚁后头部与兵蚁头部；该种是本属中兵蚁头长、头宽变异曲线被逐头测量的类群之一（51 头）。",
+   "es": "Descrita en el original como especie nueva Eutermes mojosensis; la figura 20 muestra la cápsula cefálica de la reina y la del soldado; esta especie es una de las del género en las que se midieron individuo por individuo las curvas de variación de la longitud y la anchura de la cápsula cefálica del soldado (51 individuos)."
   }
  ],
  "note": "条目依据 Holmgren 1910 原始描述（蚁后、兵蚁、工蚁）。原文为 BHL 扫描件的图书馆 OCR 文本（Zenodo/Plazi 镜像），德语原描述逐条辨认；数值凡 OCR 打散无法确认者一律不列。",

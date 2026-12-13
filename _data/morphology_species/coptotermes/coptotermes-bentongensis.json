@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "本种为属内最小者之一，与 C. emersoni 最近；后颏腰部较宽、上颚较短可与后者区分。兵蚁头宽最小处位于最大宽之下方，前缘近直、后缘弱凹；前胸背板近肾形、长略大于宽之半、明显窄于头宽。有翅成虫未知。"
+   "text": "本种为属内最小者之一，与 C. emersoni 最近；后颏腰部较宽、上颚较短可与后者区分。兵蚁头宽最小处位于最大宽之下方，前缘近直、后缘弱凹；前胸背板近肾形、长略大于宽之半、明显窄于头宽。有翅成虫未知。",
+   "es": "Especie entre las más pequeñas del género, próxima a C. emersoni; se distingue de ella por la cintura del postmentón más ancha y las mandíbulas más cortas. En el soldado la anchura mínima de la cabeza se sitúa por debajo de la anchura máxima, el borde anterior es casi recto y el posterior débilmente cóncavo; el pronoto es casi reniforme, algo más largo que la mitad de su anchura y claramente más estrecho que el ancho cefálico. El alado es desconocido."
   },
   {
    "label": "兵蚁",
-   "text": "头黄褐（正模黄色），上唇黄褐；前胸背板、腹与足浅褐带黄。头疏布毛，前胸背板生直立毛。头宽最小处位于最大宽之下方，前缘近直、后缘弱凹；前胸背板近肾形，长略大于宽之半，明显窄于头宽，前缘弱凸并具中缺，两侧宽圆，后缘近直。量度（mm）：头长至上颚侧基 1.05—1.08；头最大宽 0.90—0.93；头前缘宽 0.50；头高 0.68—0.71；头指数 0.85；上颚长 0.60；头颚指数 0.56；后颏中长 0.60—0.67，最大宽 0.33，腰部宽 0.18—0.22；前胸背板长 0.34—0.37，宽 0.60—0.67；前胸指数 0.53；前胸／头宽指数 0.69；触角 13 节。"
+   "text": "头黄褐（正模黄色），上唇黄褐；前胸背板、腹与足浅褐带黄。头疏布毛，前胸背板生直立毛。头宽最小处位于最大宽之下方，前缘近直、后缘弱凹；前胸背板近肾形，长略大于宽之半，明显窄于头宽，前缘弱凸并具中缺，两侧宽圆，后缘近直。量度（mm）：头长至上颚侧基 1.05—1.08；头最大宽 0.90—0.93；头前缘宽 0.50；头高 0.68—0.71；头指数 0.85；上颚长 0.60；头颚指数 0.56；后颏中长 0.60—0.67，最大宽 0.33，腰部宽 0.18—0.22；前胸背板长 0.34—0.37，宽 0.60—0.67；前胸指数 0.53；前胸／头宽指数 0.69；触角 13 节。",
+   "es": "Cabeza pardo amarillenta (amarilla en el holotipo), labro pardo amarillento; pronoto, abdomen y patas pardo pálido amarillentos. Cabeza con sedas dispersas, pronoto con sedas erectas. Anchura mínima de la cabeza situada por debajo de la anchura máxima, borde anterior casi recto, borde posterior débilmente cóncavo; pronoto casi reniforme, algo más largo que la mitad de su anchura, claramente más estrecho que el ancho cefálico, borde anterior débilmente convexo con escotadura media, lados ampliamente redondeados, borde posterior casi recto. Medidas (mm): largo cefálico hasta la base lateral de la mandíbula 1,05–1,08; anchura cefálica máxima 0,90–0,93; anchura del borde anterior cefálico 0,50; altura cefálica 0,68–0,71; índice cefálico 0,85; largo de la mandíbula 0,60; índice cefalomandibular 0,56; largo medio del postmentón 0,60–0,67, anchura máxima 0,33, anchura de la cintura 0,18–0,22; largo del pronoto 0,34–0,37, ancho 0,60–0,67; índice pronotal 0,53; índice pronoto/ancho cefálico 0,69; antena de 13 artejos."
   },
   {
    "label": "其他",
-   "text": "模式产地马来西亚文冬（Bentong），仅知模式产地。正模为兵蚁，工蚁为形态模，与正模同瓶、存 F.R.I. Dehra Dun；副模兵蚁分存 F.R.I. Dehra Dun、美国自然历史博物馆与印度动物调查局（加尔各答）。Maiti 因无材料可检视，描述与量度均据 Krishna（1956）。"
+   "text": "模式产地马来西亚文冬（Bentong），仅知模式产地。正模为兵蚁，工蚁为形态模，与正模同瓶、存 F.R.I. Dehra Dun；副模兵蚁分存 F.R.I. Dehra Dun、美国自然历史博物馆与印度动物调查局（加尔各答）。Maiti 因无材料可检视，描述与量度均据 Krishna（1956）。",
+   "es": "Localidad tipo: Bentong, Malasia; solo se conoce de la localidad tipo. El holotipo es un soldado y las obreras son morfotipos, conservados en el mismo frasco que el holotipo en el F.R.I. de Dehra Dun; los paratipos soldados se distribuyen entre el F.R.I. de Dehra Dun, el Museo Americano de Historia Natural y el Zoological Survey of India (Calcuta). Al no disponer Maiti de material para examinar, la descripción y las medidas se basan en Krishna (1956)."
   }
  ],
  "note": "据 Maiti 2006 改写；原文英文；正文注「Measurements : Table 13 (S.)」而表 13 实为 amboinensis 与 beckeri，本种量度见表 14，已按表 14 录。",

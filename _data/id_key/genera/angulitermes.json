@@ -6,7 +6,8 @@
     "S0104"
   ],
   "notes": {
-    "zh-CN": "兵蚁细长弹击型上颚、上唇前侧角成角状突；端距 3:2:2"
+    "zh-CN": "兵蚁细长弹击型上颚、上唇前侧角成角状突；端距 3:2:2",
+    "es": "Mandíbulas del soldado largas y finas, de tipo chasqueador; ángulo anterolateral del labro saliente; espolones 3:2:2"
   },
   "traits": {
     "s_head_shape": [

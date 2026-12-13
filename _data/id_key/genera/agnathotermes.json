@@ -8,7 +8,8 @@
     "S0048"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚无端尖、鼻短圆锥形；触角 11–12 节，头顶 2–3 根长刚毛"
+    "zh-CN": "兵蚁上颚无端尖、鼻短圆锥形；触角 11–12 节，头顶 2–3 根长刚毛",
+    "es": "Mandíbulas del soldado sin punta apical; nasus corto y cónico; antenas de 11–12 artejos; 2–3 setas largas en el vértice"
   },
   "traits": {
     "s_nasus": [

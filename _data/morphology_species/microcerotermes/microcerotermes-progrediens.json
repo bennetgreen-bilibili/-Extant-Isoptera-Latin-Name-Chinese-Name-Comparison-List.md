@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "上颚形状与 M. brachignathus 不同，故视为独立种。与 M. secernens 的模式标本相比，头相对较长而窄、上颚较短；合模标本很吻合，仅头略窄；M. solidus 亦相近，其另一模式标本仅头略短而宽，上颚则略短。头比 M. parvus 更宽，比例上也更长。Senegambina 的标本头略长（2.50 mm），仍视为同种。"
+   "text": "上颚形状与 M. brachignathus 不同，故视为独立种。与 M. secernens 的模式标本相比，头相对较长而窄、上颚较短；合模标本很吻合，仅头略窄；M. solidus 亦相近，其另一模式标本仅头略短而宽，上颚则略短。头比 M. parvus 更宽，比例上也更长。Senegambina 的标本头略长（2.50 mm），仍视为同种。",
+   "es": "La forma de las mandíbulas difiere de la de M. brachignathus, por lo que se considera especie independiente. Frente al material tipo de M. secernens, la cabeza es relativamente más larga y estrecha y las mandíbulas más cortas; los sintipos concuerdan muy bien, sólo con la cabeza algo más estrecha; M. solidus es también afín, y su otro ejemplar tipo sólo presenta la cabeza algo más corta y ancha y las mandíbulas algo más cortas. La cabeza es más ancha que en M. parvus y también proporcionalmente más larga. Los ejemplares de Senegambina tienen la cabeza algo más larga (2,50 mm) y se siguen considerando de la misma especie."
   },
   {
    "label": "兵蚁",
-   "text": "头淡红黄色，比例上较长；两侧平直而平行。触角 13 节，第三节最短，第四节几乎与第二节等长。上唇五边形，两侧平直。上颚相对较短，具短锯齿。前胸背板前缘通常明显凹缺，但 Poko 的一头标本不显凹缺，而同瓶另一头兵蚁具凹缺。头长（连上颚）2.16–2.40 mm；头长（至上唇端）1.83–1.90 mm；头长（至触角基）1.40–1.43 mm；头宽 0.87–0.89 mm；触角长 1.16–1.17 mm；前胸背板长 0.35 mm、宽 0.53–0.57 mm；后胫节长 0.70–0.73 mm；左上颚长 0.90–0.94 mm。"
+   "text": "头淡红黄色，比例上较长；两侧平直而平行。触角 13 节，第三节最短，第四节几乎与第二节等长。上唇五边形，两侧平直。上颚相对较短，具短锯齿。前胸背板前缘通常明显凹缺，但 Poko 的一头标本不显凹缺，而同瓶另一头兵蚁具凹缺。头长（连上颚）2.16–2.40 mm；头长（至上唇端）1.83–1.90 mm；头长（至触角基）1.40–1.43 mm；头宽 0.87–0.89 mm；触角长 1.16–1.17 mm；前胸背板长 0.35 mm、宽 0.53–0.57 mm；后胫节长 0.70–0.73 mm；左上颚长 0.90–0.94 mm。",
+   "es": "Cabeza rojo amarillenta pálida, proporcionalmente larga; lados rectos y paralelos. Antena de 13 artejos, el 3.º el más corto, el 4.º casi tan largo como el 2.º. Labro pentagonal, con los lados rectos. Mandíbulas relativamente cortas, con dentículos cortos. Borde anterior del pronoto generalmente con escotadura manifiesta, pero un ejemplar de Poko no la presenta, mientras que otro soldado del mismo frasco sí la tiene. Longitud de la cabeza (con mandíbulas) 2,16–2,40 mm; longitud de la cabeza (hasta el ápice del labro) 1,83–1,90 mm; longitud de la cabeza (hasta la base de la antena) 1,40–1,43 mm; anchura de la cabeza 0,87–0,89 mm; longitud de la antena 1,16–1,17 mm; longitud del pronoto 0,35 mm, anchura 0,53–0,57 mm; longitud de la tibia posterior 0,70–0,73 mm; longitud de la mandíbula izquierda 0,90–0,94 mm."
   },
   {
    "label": "工蚁",
-   "text": "仅记触角 13 节，另记头宽与后胫节长两项量度（原文记作 .92 mm 与 .56 mm），其余性状均未记载。"
+   "text": "仅记触角 13 节，另记头宽与后胫节长两项量度（原文记作 .92 mm 与 .56 mm），其余性状均未记载。",
+   "es": "Sólo se registran la antena de 13 artejos y otras dos medidas, la anchura de la cabeza y la longitud de la tibia posterior (el original anota ,92 mm y ,56 mm); los demás caracteres no se consignan."
   }
  ],
  "note": "据 Emerson 种级描述改写；原文语言为英文，有兵蚁与工蚁，未记有翅成虫；工蚁仅记触角节数与两项量度；删去图号、产地与巢的记述。",

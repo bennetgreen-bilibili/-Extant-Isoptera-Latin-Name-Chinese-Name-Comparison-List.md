@@ -6,7 +6,8 @@
     "S0029"
   ],
   "notes": {
-    "zh-CN": "兵蚁头具高度骨化额脊，略呈 phragmotic"
+    "zh-CN": "兵蚁头具高度骨化额脊，略呈 phragmotic",
+    "es": "Cabeza del soldado con crestas frontales muy esclerotizadas, algo fragmótica"
   },
   "traits": {
     "s_frontal": [

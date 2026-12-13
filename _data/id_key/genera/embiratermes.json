@@ -8,7 +8,8 @@
     "S0072"
   ],
   "notes": {
-    "zh-CN": "兵蚁头延长近长方形、上颚穿刺型末端锐尖、前足基节腹缘具突起"
+    "zh-CN": "兵蚁头延长近长方形、上颚穿刺型末端锐尖、前足基节腹缘具突起",
+    "es": "Cabeza del soldado alargada y subrectangular; mandíbulas de tipo perforante con punta aguda; borde ventral de la coxa anterior con saliente"
   },
   "traits": {
     "s_head_shape": [

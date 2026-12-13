@@ -6,7 +6,8 @@
     "S0047"
   ],
   "notes": {
-    "zh-CN": "兵蚁多数二型、鼻圆柱形至粗锥形、上颚端突通常消失、大兵头触角窝后完全不缢缩"
+    "zh-CN": "兵蚁多数二型、鼻圆柱形至粗锥形、上颚端突通常消失、大兵头触角窝后完全不缢缩",
+    "es": "Soldado en su mayoría dimórfico; nasus cilíndrico a grueso y cónico; diente apical mandibular generalmente ausente; la cabeza del soldado mayor no se constriñe en absoluto tras las fosas antenales"
   },
   "traits": {
     "s_nasus": [

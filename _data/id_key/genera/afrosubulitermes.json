@@ -7,7 +7,8 @@
     "S0059"
   ],
   "notes": {
-    "zh-CN": "兵蚁鼻细圆柱形端部细尖，退化上颚无端突；触角 12 节"
+    "zh-CN": "兵蚁鼻细圆柱形端部细尖，退化上颚无端突；触角 12 节",
+    "es": "Nasus del soldado fino y cilíndrico, de punta aguda; mandíbulas vestigiales sin diente apical; antenas de 12 artejos"
   },
   "traits": {
     "s_nasus": [

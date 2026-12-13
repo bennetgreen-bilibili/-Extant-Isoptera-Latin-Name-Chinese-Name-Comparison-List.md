@@ -9,7 +9,8 @@
     "S0077"
   ],
   "notes": {
-    "zh-CN": "兵蚁头近方形、额管圆锥形较短，上颚穿刺型"
+    "zh-CN": "兵蚁头近方形、额管圆锥形较短，上颚穿刺型",
+    "es": "Cabeza del soldado casi cuadrada; tubo frontal cónico y bastante corto; mandíbulas de tipo perforante"
   },
   "traits": {
     "s_head_shape": [

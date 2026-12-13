@@ -7,7 +7,8 @@
     "S0057"
   ],
   "notes": {
-    "zh-CN": "兵蚁头壳卵形、鼻长圆柱形、唇基极退化；触角 12 节，端距 2:2:2"
+    "zh-CN": "兵蚁头壳卵形、鼻长圆柱形、唇基极退化；触角 12 节，端距 2:2:2",
+    "es": "Cápsula cefálica del soldado oval; nasus largo y cilíndrico; clípeo muy reducido; antenas de 12 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

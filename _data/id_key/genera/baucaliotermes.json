@@ -6,7 +6,8 @@
     "S0047"
   ],
   "notes": {
-    "zh-CN": "兵蚁鼻极细圆柱形，退化上颚无端突，头壳毛窝呈淡色斑点；触角 12–14 节"
+    "zh-CN": "兵蚁鼻极细圆柱形，退化上颚无端突，头壳毛窝呈淡色斑点；触角 12–14 节",
+    "es": "Nasus del soldado muy fino y cilíndrico; mandíbulas vestigiales sin diente apical; fosetas setíferas de la cabeza como puntos claros; antenas de 12–14 artejos"
   },
   "traits": {
     "s_nasus": [

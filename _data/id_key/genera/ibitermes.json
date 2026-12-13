@@ -8,7 +8,8 @@
     "S0072"
   ],
   "notes": {
-    "zh-CN": "兵蚁后唇基显著膨大（I. tellustris 例外），上颚无缘齿"
+    "zh-CN": "兵蚁后唇基显著膨大（I. tellustris 例外），上颚无缘齿",
+    "es": "Posclípeo del soldado muy inflado (excepto I. tellustris); mandíbulas sin dientes marginales"
   },
   "traits": {
     "s_mandible_form": [

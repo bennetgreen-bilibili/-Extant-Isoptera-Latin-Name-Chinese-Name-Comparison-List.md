@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁头部近长方形，粗大厚重，强烈下口式；无复眼与单眼；触角 14—15 节；前胸背板强烈鞍形，前叶远长于后叶，前缘凸出、无中缺；跗节 3 节，胫节端距式 2:2:2。有翅成虫与工蚁原文均记为未知。"
+   "text": "兵蚁头部近长方形，粗大厚重，强烈下口式；无复眼与单眼；触角 14—15 节；前胸背板强烈鞍形，前叶远长于后叶，前缘凸出、无中缺；跗节 3 节，胫节端距式 2:2:2。有翅成虫与工蚁原文均记为未知。",
+   "es": "Cabeza del soldado casi rectangular, grande y maciza, marcadamente hipognata; sin ojos compuestos ni ocelos; antenas de 14—15 artejos; pronoto fuertemente saddlado, lóbulo anterior mucho más largo que el posterior, borde anterior convexo y sin muesca media; tarsos de 3 artejos, fórmula de espolones tibiales 2:2:2. Alado y obrera desconocidos en el original."
   },
   {
    "label": "兵蚁",
-   "text": "头与体褐色，带红或烟色色调；腹部端部淡黄色，一条白色纵纹自前胸背板伸至第 9 腹背板。头部密被短毛，并有少量长刚毛；后唇基被毛与头相同；上唇有数根略长的毛。头近长方形（头长（length to base of mandibles）2.72—2.91 mm，最大头宽 2.66—2.93 mm），大而厚重，强烈下口式，两侧微凸；后缘微内凹；Y 形缝模糊。复眼与单眼缺。触角 14—15 节（15 节时第 2 节长为第 3 节的两倍）。唇基与额明显分离。上唇小，舌形，长略大于宽。上颚粗壮，短于头（长 1.51—1.68 mm），基部有数根细微的毛；具宽的基板与较细的内弯端部，两半之间内缘上有一大齿。后颏短（长 1.12—1.27 mm），棍棒形，端部三分之一处膨大。前胸背板多毛，远小于头（长 0.69—0.77、宽 1.06—1.18 mm），强烈鞍形，前叶远长于后叶；前缘凸，无中缺；后缘微内凹。足跗节 3 节；胫节端距式 2:2:2。"
+   "text": "头与体褐色，带红或烟色色调；腹部端部淡黄色，一条白色纵纹自前胸背板伸至第 9 腹背板。头部密被短毛，并有少量长刚毛；后唇基被毛与头相同；上唇有数根略长的毛。头近长方形（头长（length to base of mandibles）2.72—2.91 mm，最大头宽 2.66—2.93 mm），大而厚重，强烈下口式，两侧微凸；后缘微内凹；Y 形缝模糊。复眼与单眼缺。触角 14—15 节（15 节时第 2 节长为第 3 节的两倍）。唇基与额明显分离。上唇小，舌形，长略大于宽。上颚粗壮，短于头（长 1.51—1.68 mm），基部有数根细微的毛；具宽的基板与较细的内弯端部，两半之间内缘上有一大齿。后颏短（长 1.12—1.27 mm），棍棒形，端部三分之一处膨大。前胸背板多毛，远小于头（长 0.69—0.77、宽 1.06—1.18 mm），强烈鞍形，前叶远长于后叶；前缘凸，无中缺；后缘微内凹。足跗节 3 节；胫节端距式 2:2:2。",
+   "es": "Cabeza y cuerpo pardos, con tinte rojizo o ahumado; extremo del abdomen amarillo pálido, con una línea longitudinal blanca desde el pronoto hasta el 9.º terguito abdominal. Cabeza densamente cubierta de setas cortas y algunas largas; postclípeo con la misma pilosidad que la cabeza; labro con algunas setas algo más largas. Cabeza casi rectangular (longitud hasta la base de las mandíbulas 2,72—2,91 mm, anchura máxima 2,66—2,93 mm), grande y maciza, marcadamente hipognata, lados algo convexos; borde posterior algo cóncavo; sutura en Y difusa. Ojos compuestos y ocelos ausentes. Antenas de 14—15 artejos (con 15, el 2.º mide el doble que el 3.º). Clípeo claramente separado de la frente. Labro pequeño, ligulado, algo más largo que ancho. Mandíbulas robustas, más cortas que la cabeza (1,51—1,68 mm), con algunas setas diminutas en la base; placa basal ancha y extremo incurvado más fino, con un diente grande en el borde interno entre ambas mitades. Postmentón corto (1,12—1,27 mm), claviforme, ensanchado en el tercio apical. Pronoto piloso, mucho menor que la cabeza (0,69—0,77 de largo, 1"
   },
   {
    "label": "其他",
-   "text": "原文记有翅成虫（Imago）与工蚁（Worker）均为未知；模式产地孟加拉国 Adampur。"
+   "text": "原文记有翅成虫（Imago）与工蚁（Worker）均为未知；模式产地孟加拉国 Adampur。",
+   "es": "El original registra que el alado (imago) y la obrera (worker) son desconocidos; localidad tipo: Adampur, Bangladés."
   }
  ],
  "sources": [

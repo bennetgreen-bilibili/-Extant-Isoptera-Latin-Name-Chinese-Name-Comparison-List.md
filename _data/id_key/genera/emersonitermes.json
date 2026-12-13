@@ -6,7 +6,8 @@
     "S0104"
   ],
   "notes": {
-    "zh-CN": "兵蚁头乳白梨形、鼻管红褐细长锥状、上颚退化无刺；触角 14 节，端距 2:2:2"
+    "zh-CN": "兵蚁头乳白梨形、鼻管红褐细长锥状、上颚退化无刺；触角 14 节，端距 2:2:2",
+    "es": "Cabeza del soldado piriforme, blanco lechoso; tubo nasal pardo rojizo, fino y cónico; mandíbulas reducidas sin puntas; antenas de 14 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

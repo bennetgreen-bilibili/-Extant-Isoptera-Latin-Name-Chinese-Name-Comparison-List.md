@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "与 E. chaquimayensis 极近，区别在于头部毛被较稀且毛较短、复眼更大且更突出，触角第 3 节与第 2 节几等长或仅略长（后者第 3 节远长于第 2 节）；头宽较大（1.44 mm），横带前角略突出。"
+      "text": "与 E. chaquimayensis 极近，区别在于头部毛被较稀且毛较短、复眼更大且更突出，触角第 3 节与第 2 节几等长或仅略长（后者第 3 节远长于第 2 节）；头宽较大（1.44 mm），横带前角略突出。",
+      "es": "Muy próxima a E. chaquimayensis, de la que se distingue por la pubescencia cefálica más dispersa y de sedas más cortas, los ojos compuestos mayores y más salientes, y el artejo antenal 3 casi tan largo como el 2 o sólo algo más largo (en la segunda, el artejo 3 es mucho más largo que el 2); la anchura cefálica es mayor (1,44 mm) y los ángulos anteriores de la banda transversal están algo salientes."
     },
     {
       "label": "有翅成虫",
-      "text": "描述主要以与 E. chaquimayensis 的对比给出：头部毛被不如后者密而长，复眼更大、更突出；触角第 3 节与第 2 节等长或几不可察地略长，第 4 节与第 3 节等长或略短。量度：体长（连翅）12.5—13.0 mm；头长 1.66 mm；头宽 1.44 mm；自横带前缘至后头 1.0 mm。"
+      "text": "描述主要以与 E. chaquimayensis 的对比给出：头部毛被不如后者密而长，复眼更大、更突出；触角第 3 节与第 2 节等长或几不可察地略长，第 4 节与第 3 节等长或略短。量度：体长（连翅）12.5—13.0 mm；头长 1.66 mm；头宽 1.44 mm；自横带前缘至后头 1.0 mm。",
+      "es": "La descripción se ofrece principalmente por comparación con E. chaquimayensis: la pubescencia cefálica no es tan densa ni tan larga como en ésta y los ojos compuestos son mayores y más salientes; el artejo antenal 3 es igual al 2 o imperceptiblemente más largo, y el artejo 4 igual al 3 o algo más corto. Medidas: longitud del cuerpo (con alas) 12,5–13,0 mm; longitud de la cápsula cefálica 1,66 mm; anchura de la cápsula cefálica 1,44 mm; desde el borde anterior de la banda transversal hasta el occipucio 1,0 mm."
     },
     {
       "label": "工蚁",
-      "text": "头褐色，略有光泽；头壳缝、后尘一、上唇、上颌基部、触角周围、触角与体余稻黄至铁锈黄。头稀被刚毛，腹部背板被毛较密并在后缘有较长刚毛。头形如常；矢状缝极窄；额痕边界明显，长为宽的两倍；后尘一短于其半宽。触角 14 节：第 3 节与第 2 节等长，第 4 节远短，第 5 节略长于第 4 节。前胸背板前缘不凹入。量度：体长 4.5 mm；头长 1.03 mm；头宽 0.86 mm。"
+      "text": "头褐色，略有光泽；头壳缝、后尘一、上唇、上颌基部、触角周围、触角与体余稻黄至铁锈黄。头稀被刚毛，腹部背板被毛较密并在后缘有较长刚毛。头形如常；矢状缝极窄；额痕边界明显，长为宽的两倍；后尘一短于其半宽。触角 14 节：第 3 节与第 2 节等长，第 4 节远短，第 5 节略长于第 4 节。前胸背板前缘不凹入。量度：体长 4.5 mm；头长 1.03 mm；头宽 0.86 mm。",
+      "es": "Cabeza marrón, algo brillante; suturas cefálicas, postclípeo, labro, base de las mandíbulas, región alrededor de la antena, antena y resto del cuerpo de amarillo pajizo a amarillo herrumbre. Cabeza con setas dispersas; tergitos abdominales con pubescencia más densa y con setas más largas en el borde posterior. Forma cefálica habitual; sutura sagital muy estrecha; cicatriz frontal de contorno evidente, de longitud doble a su anchura; postclípeo más corto que la mitad de su anchura. Antena de 14 artejos: artejo 3 igual al 2, artejo 4 mucho más corto, artejo 5 algo más largo que el 4. Borde anterior del pronoto no escotado. Medidas: longitud del cuerpo 4,5 mm; longitud de la cápsula cefálica 1,03 mm; anchura de la cápsula cefálica 0,86 mm."
     }
   ],
   "note": "描述取自 Holmgren 1910 对 Eutermes Ephratae 的原始描述（德文），含有翅成虫与（可能较小的）工蚁，兵蚁未描述。模式产地苏里南 Ephrata。原文为德文，BHL 扫描件 OCR 质量一般：小数点常被误认作逗号或冒号，部分量度数字模糊，模糊者不录。学名当时置于 Eutermes 属，现归 Nasutitermes。",

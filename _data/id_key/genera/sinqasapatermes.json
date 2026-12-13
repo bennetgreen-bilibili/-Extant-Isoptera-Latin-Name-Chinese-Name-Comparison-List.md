@@ -6,7 +6,8 @@
     "S0057"
   ],
   "notes": {
-    "zh-CN": "兵蚁单型、头触角基后缢缩、鼻窄锥形约与头等长、上颚无点；触角 11 节，端距 2:2:2"
+    "zh-CN": "兵蚁单型、头触角基后缢缩、鼻窄锥形约与头等长、上颚无点；触角 11 节，端距 2:2:2",
+    "es": "Soldado monomórfico; cabeza constreñida tras la base de las antenas; nasus estrecho y cónico, casi tan largo como la cabeza; mandíbulas sin puntito; antenas de 11 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

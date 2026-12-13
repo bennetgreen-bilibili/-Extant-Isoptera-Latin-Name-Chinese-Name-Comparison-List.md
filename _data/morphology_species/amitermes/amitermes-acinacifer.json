@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁个体较小，额管很短，上颚缘齿弱；与 Amitermes peruanus 最相似，后者体型较大、左上颚缘齿较大。有翅成虫未详。"
+   "text": "兵蚁个体较小，额管很短，上颚缘齿弱；与 Amitermes peruanus 最相似，后者体型较大、左上颚缘齿较大。有翅成虫未详。",
+   "es": "El soldado es de tamaño pequeño, con el tubo frontal muy corto y los dientes marginales de las mandíbulas débiles; es muy semejante a Amitermes peruanus, que es de mayor tamaño y tiene mayores los dientes marginales de la mandíbula izquierda. El alado no se conoce en detalle."
   },
   {
    "label": "兵蚁",
-   "text": "头壳黄至黄褐色，上颚淡褐至栗褐，触角与足淡黄，其余部分黄白色（腹部因肠内容物透出而显色）。头背面观略长于宽，两侧弯曲，后缘规则圆形；侧面观自囟至后头连续弯曲，前方弯曲较浅。上颚细长、近直，略呈肘状、端部内弯；齿位于基部 1/3 之内，突出、直立、略前指；自齿基至端部的内缘强烈波状。触角 13—14 节，第 2、4、5 节约等长，第 3 节约为其一半（或第 2、5 节约等长，第 3、4 节约等长且为前者之半）。头壳毛稀疏；前胸背板前缘规则弯曲，不凹入；前足基节前表面中部有 3—4 根短粗刺；其余各足多刺与长毛。量度：头长 0.93—0.97，头最宽 0.76—0.82，上颚基宽 0.61—0.63，头厚 0.61—0.64，前胸背板宽 0.47—0.49，后足胫节长 0.70—0.78。"
+   "text": "头壳黄至黄褐色，上颚淡褐至栗褐，触角与足淡黄，其余部分黄白色（腹部因肠内容物透出而显色）。头背面观略长于宽，两侧弯曲，后缘规则圆形；侧面观自囟至后头连续弯曲，前方弯曲较浅。上颚细长、近直，略呈肘状、端部内弯；齿位于基部 1/3 之内，突出、直立、略前指；自齿基至端部的内缘强烈波状。触角 13—14 节，第 2、4、5 节约等长，第 3 节约为其一半（或第 2、5 节约等长，第 3、4 节约等长且为前者之半）。头壳毛稀疏；前胸背板前缘规则弯曲，不凹入；前足基节前表面中部有 3—4 根短粗刺；其余各足多刺与长毛。量度：头长 0.93—0.97，头最宽 0.76—0.82，上颚基宽 0.61—0.63，头厚 0.61—0.64，前胸背板宽 0.47—0.49，后足胫节长 0.70—0.78。",
+   "es": "Cápsula cefálica amarilla a pardo amarillenta, mandíbulas pardo claro a pardo castaño, antenas y patas amarillo claro, el resto blanco amarillento (el abdomen muestra color por transparencia del contenido intestinal). Cabeza en vista dorsal algo más larga que ancha, con los lados curvados y el margen posterior regularmente circular; en vista lateral con una curvatura continua desde la fontanela hasta el occipucio, menos acusada en la parte anterior. Mandíbulas esbeltas y largas, casi rectas, ligeramente acodadas y con el ápice curvado hacia dentro; dientes situados dentro del 1/3 basal, salientes, erectos y dirigidos ligeramente hacia delante; margen interno fuertemente ondulado desde la base del diente hasta el ápice. Antenas de 13–14 artejos, artejos 2, 4 y 5 aproximadamente iguales de largos, artejo 3 aproximadamente la mitad de ellos (o bien artejos 2 y 5 aproximadamente iguales y artejos 3 y 4 aproximadamente iguales entre sí y la mitad de los anteriores). Pilosidad cefálica escasa; margen anterior del pronoto regularmente curvado, no cóncavo; cara anterior de la coxa anterior con 3–4 espinas cortas y gruesas en la parte media; las demás patas con espinas y sedas largas numerosas. Medidas: longitud de la cabeza 0,93–0,97, anchura máxima de la cabeza 0,76–0,82, anchura basal de la mandíbula 0,61–0,63, grosor de la cabeza 0,61–0,64, anchura del pronoto 0,47–0,49, longitud de la tibia posterior 0,70–0,78."
   },
   {
    "label": "工蚁",
-   "text": "头黄色，触角与其余部分黄白色；左上颚第 3 缘齿通常不超出其与第 1 缘齿之间的切缘。"
+   "text": "头黄色，触角与其余部分黄白色；左上颚第 3 缘齿通常不超出其与第 1 缘齿之间的切缘。",
+   "es": "Cabeza amarilla, antenas y resto del cuerpo blanco amarillentos; el diente marginal 3 de la mandíbula izquierda por lo general no sobresale del borde cortante situado entre él y el diente marginal 1."
   }
  ],
  "sources": [

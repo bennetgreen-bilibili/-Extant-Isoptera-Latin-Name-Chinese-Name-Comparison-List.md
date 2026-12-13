@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "兵蚁",
-      "text": "体型较小，头很小、上颚很短。头明显长于宽，两侧近平行，后缘圆，淡黄色，中央有更白的纵斑；唇基仅见窄短部分，前缘中部凹，呈二叶状，中央有 2 根直立硬毛；上唇小，基部窄，向端部膨大；上颚很短，内弯，基部很宽，近中部具一很钝的中齿；触角淡黄色，基节长为宽的两倍、为第 2 节的两倍，第 3 节极短（约为第 2 节的三分之一）并与第 4 节多少愈合，第 4 节宽于第 3 节；下颚须长而细，明显长于上颚。量度：体长连上颚 4.1 mm；头长连上颚 1.65 mm；头长不连上颚 1.44 mm；头宽 1.06 mm；前胸背板长 0.32 mm、宽 0.67 mm；腹宽 1.45 mm。"
+      "text": "体型较小，头很小、上颚很短。头明显长于宽，两侧近平行，后缘圆，淡黄色，中央有更白的纵斑；唇基仅见窄短部分，前缘中部凹，呈二叶状，中央有 2 根直立硬毛；上唇小，基部窄，向端部膨大；上颚很短，内弯，基部很宽，近中部具一很钝的中齿；触角淡黄色，基节长为宽的两倍、为第 2 节的两倍，第 3 节极短（约为第 2 节的三分之一）并与第 4 节多少愈合，第 4 节宽于第 3 节；下颚须长而细，明显长于上颚。量度：体长连上颚 4.1 mm；头长连上颚 1.65 mm；头长不连上颚 1.44 mm；头宽 1.06 mm；前胸背板长 0.32 mm、宽 0.67 mm；腹宽 1.45 mm。",
+      "es": "Tamaño relativamente pequeño, cabeza muy pequeña y mandíbulas muy cortas. Cabeza claramente más larga que ancha, con los lados casi paralelos y el margen posterior redondeado, amarillo pálido, con una banda longitudinal más blanca en el centro; del clípeo sólo se ve una parte estrecha y corta, con el centro del margen anterior cóncavo y bilobulado y 2 setas rígidas erectas en el centro; labro pequeño, estrecho en la base y abultado hacia el ápice; mandíbulas muy cortas, curvadas hacia dentro, de base muy ancha, con un diente medio muy romo cerca de la mitad; antenas amarillo pálido, artejo basal el doble de largo que ancho y el doble de largo que el 2, artejo 3 muy corto (unos un tercio del 2) y más o menos fusionado con el 4, artejo 4 más ancho que el 3; palpos maxilares largos y finos, claramente más largos que las mandíbulas. Medidas: longitud del cuerpo con mandíbulas 4,1 mm; longitud de la cabeza con mandíbulas 1,65 mm; longitud de la cabeza sin mandíbulas 1,44 mm; anchura de la cabeza 1,06 mm; longitud del pronoto 0,32 mm, anchura 0,67 mm; anchura del abdomen 1,45 mm."
     },
     {
       "label": "工蚁",
-      "text": "白色，头淡黄色。头有淡色中线，前部更淡，后缘与两侧圆，触角窝处收窄；唇基两侧圆而隆起，端部小、尖端突出；上唇长而窄，向端部膨大，端部圆、微凹；上颚小，左上颚具 2 个强壮端齿、1 条锐脊与 1 个角状突；右上颚具 2 个宽大的叶状端齿与 1 个较大的长方形齿；触角 15 节，第 3 节最小并与第 4 节部分愈合。量度：体长 4 mm；头长 1.22 mm；头宽 1.06 mm；前胸背板长 0.32 mm、宽 0.72 mm；腹宽 1.39 mm。"
+      "text": "白色，头淡黄色。头有淡色中线，前部更淡，后缘与两侧圆，触角窝处收窄；唇基两侧圆而隆起，端部小、尖端突出；上唇长而窄，向端部膨大，端部圆、微凹；上颚小，左上颚具 2 个强壮端齿、1 条锐脊与 1 个角状突；右上颚具 2 个宽大的叶状端齿与 1 个较大的长方形齿；触角 15 节，第 3 节最小并与第 4 节部分愈合。量度：体长 4 mm；头长 1.22 mm；头宽 1.06 mm；前胸背板长 0.32 mm、宽 0.72 mm；腹宽 1.39 mm。",
+      "es": "Blanco, con la cabeza amarillo pálido. Cabeza con una línea media pálida, más pálida en la parte anterior, margen posterior y lados redondeados, estrechada en las fosetas antenales; clípeo con los lados redondeados y levantados y el ápice pequeño y puntiagudo y saliente; labro largo y estrecho, abultado hacia el ápice, de extremo redondeado y débilmente cóncavo; mandíbulas pequeñas, la izquierda con 2 dientes apicales robustos, 1 cresta aguda y 1 saliente angular; la derecha con 2 dientes apicales lobulados anchos y 1 diente rectangular mayor; antenas de 15 artejos, artejo 3 el menor y parcialmente fusionado con el 4. Medidas: longitud del cuerpo 4 mm; longitud de la cabeza 1,22 mm; anchura de la cabeza 1,06 mm; longitud del pronoto 0,32 mm, anchura 0,72 mm; anchura del abdomen 1,39 mm."
     },
     {
       "label": "其他",
-      "text": "头形与很短而粗壮、具钝中齿的上颚使之极易识别。巢为特征性的尖锥形，高约 1 m，基部直径约 30 cm，外层为薄而脆的灰色覆盖物，内部为普通类型的通道系统。亦描述有补雌蚁（neotenic queen）：体白色，头淡黄，眼平坦，触角 15 节，体长 10 mm，腹宽 2.50 mm。"
+      "text": "头形与很短而粗壮、具钝中齿的上颚使之极易识别。巢为特征性的尖锥形，高约 1 m，基部直径约 30 cm，外层为薄而脆的灰色覆盖物，内部为普通类型的通道系统。亦描述有补雌蚁（neotenic queen）：体白色，头淡黄，眼平坦，触角 15 节，体长 10 mm，腹宽 2.50 mm。",
+      "es": "La forma de la cabeza y las mandíbulas muy cortas y gruesas con un diente medio romo hacen que sea fácil de identificar. El nido es característicamente cónico, de unos 1 m de altura y unos 30 cm de diámetro basal, con una cubierta externa fina y frágil de color gris y un sistema de galerías de tipo común en el interior. También se describe una reina neoténica: cuerpo blanco, cabeza amarillo pálido, ojos planos, antenas de 15 artejos, longitud del cuerpo 10 mm, anchura del abdomen 2,50 mm."
     }
   ],
   "sources": [

@@ -6,7 +6,8 @@
     "S0096"
   ],
   "notes": {
-    "zh-CN": "兵蚁二型、上颚具明显齿突、象鼻基部狭窄近圆柱形；触角 13 节，端距 2:2:2"
+    "zh-CN": "兵蚁二型、上颚具明显齿突、象鼻基部狭窄近圆柱形；触角 13 节，端距 2:2:2",
+    "es": "Soldado dimórfico; mandíbulas con dientes evidentes; base del nasus estrecha y casi cilíndrica; antenas de 13 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_nasus": [

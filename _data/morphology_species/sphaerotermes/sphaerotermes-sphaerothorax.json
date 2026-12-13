@@ -3,19 +3,23 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁头矩形、圆角、仅前部略窄，红黄色、被短毛；左颚弯曲点远强于右颚、近基部具数枚锯齿与一钝齿；囟门居头中央、小而不可辨。有翅成虫触角第 3 节甚小、第 4 节约等于第 2 节，雌雄均无尾须（styli）。"
+   "text": "兵蚁头矩形、圆角、仅前部略窄，红黄色、被短毛；左颚弯曲点远强于右颚、近基部具数枚锯齿与一钝齿；囟门居头中央、小而不可辨。有翅成虫触角第 3 节甚小、第 4 节约等于第 2 节，雌雄均无尾须（styli）。",
+   "es": "Soldado con cabeza rectangular, de ángulos redondeados, sólo algo más estrecha en la parte anterior, pardo rojiza y con sedas cortas; el punto de curvatura de la mandíbula izquierda es mucho más marcado que el de la derecha, que presenta cerca de la base varias denticulaciones y un diente romo; la fontanela ocupa el centro de la cabeza, es pequeña e indistinguible. En el alado el 3.er artejo antenal es muy pequeño y el 4.º aproximadamente igual al 2.º; ambos sexos carecen de cercos (styli)."
   },
   {
    "label": "兵蚁",
-   "text": "头矩形、圆角、仅前部略窄、红黄色、被短毛；触角 13 节（第 3 节小于第 2 节、第 2 节等于第 4 节）；上唇两侧圆、具透明点；左颚弯曲点远强于右颚、近基部具数枚锯齿与一钝齿；右颚内缘光滑；囟门居头中央、小而不可辨；前胸背板前缘微凹、后缘略凹。量度（mm）：头长 1.79–1.83、头宽 0.96–1.00、触角 1.03–1.10、前胸背板 0.33–0.37×0.57–0.60、后足胫节 0.61–0.67、左颚 0.61。"
+   "text": "头矩形、圆角、仅前部略窄、红黄色、被短毛；触角 13 节（第 3 节小于第 2 节、第 2 节等于第 4 节）；上唇两侧圆、具透明点；左颚弯曲点远强于右颚、近基部具数枚锯齿与一钝齿；右颚内缘光滑；囟门居头中央、小而不可辨；前胸背板前缘微凹、后缘略凹。量度（mm）：头长 1.79–1.83、头宽 0.96–1.00、触角 1.03–1.10、前胸背板 0.33–0.37×0.57–0.60、后足胫节 0.61–0.67、左颚 0.61。",
+   "es": "Cabeza rectangular, de ángulos redondeados, sólo algo más estrecha en la parte anterior, pardo rojiza, con sedas cortas; antenas de 13 artejos (el 3.º menor que el 2.º, el 2.º igual al 4.º); labro redondeado a ambos lados, con puntos hialinos; el punto de curvatura de la mandíbula izquierda es mucho más marcado que el de la derecha, que presenta cerca de la base varias denticulaciones y un diente romo; borde interno de la mandíbula derecha liso; fontanela en el centro de la cabeza, pequeña e indistinguible; pronoto con el borde anterior débilmente cóncavo y el posterior algo cóncavo. Medidas (mm): longitud cefálica 1,79–1,83, anchura cefálica 0,96–1,00, antena 1,03–1,10, pronoto 0,33–0,37×0,57–0,60, tibia posterior 0,61–0,67, mandíbula izquierda 0,61."
   },
   {
    "label": "工蚁",
-   "text": "触角 13 节；头宽 0.95 mm、后足胫节 0.67 mm。"
+   "text": "触角 13 节；头宽 0.95 mm、后足胫节 0.67 mm。",
+   "es": "Antenas de 13 artejos; anchura cefálica 0,95 mm, tibia posterior 0,67 mm."
   },
   {
    "label": "有翅成虫",
-   "text": "头浅褐黄、卵形；囟门圆点状浅色、较小；头被短毛与少量长鬃；触角第 3 节甚小、第 4 节约等于第 2 节；眼中等大、圆、不甚近下缘；单眼大、极近眼；上唇浅、较透明；后唇基与头同色、具中线、长约半宽；前胸背板浅黄、略浅于头、两侧圆、前后缘凹、被短毛与长鬃；中、后胸背板后缘宽凹；足浅黄、各胫节具两枚端距；腹背板浅黄；雌雄均无尾须。量度（mm）：头长 1.27–1.28、头宽 1.13–1.20、眼径 0.30–0.31、前胸背板 0.60×0.97–1.07、后足胫节 1.20–1.23、左颚 0.57；后长 26.00、腹宽 5.00。"
+   "text": "头浅褐黄、卵形；囟门圆点状浅色、较小；头被短毛与少量长鬃；触角第 3 节甚小、第 4 节约等于第 2 节；眼中等大、圆、不甚近下缘；单眼大、极近眼；上唇浅、较透明；后唇基与头同色、具中线、长约半宽；前胸背板浅黄、略浅于头、两侧圆、前后缘凹、被短毛与长鬃；中、后胸背板后缘宽凹；足浅黄、各胫节具两枚端距；腹背板浅黄；雌雄均无尾须。量度（mm）：头长 1.27–1.28、头宽 1.13–1.20、眼径 0.30–0.31、前胸背板 0.60×0.97–1.07、后足胫节 1.20–1.23、左颚 0.57；后长 26.00、腹宽 5.00。",
+   "es": "Cabeza pardo amarillento claro, oval; fontanela puntiforme, clara y más bien pequeña; cabeza con sedas cortas y algunas setas largas; 3.er artejo antenal muy pequeño, 4.º aproximadamente igual al 2.º; ojos de tamaño medio, redondos, no muy próximos al borde inferior; ocelos grandes, muy próximos al ojo; labro claro, bastante transparente; postclípeo del color de la cabeza, con línea media, de longitud aproximadamente la mitad de la anchura; pronoto amarillo claro, algo más claro que la cabeza, con lados redondeados y bordes anterior y posterior cóncavos, con sedas cortas y setas largas; mesonoto y metanoto con el borde posterior ampliamente cóncavo; patas amarillo claro, cada tibia con dos espolones apicales; tergitos abdominales amarillo claro; ambos sexos sin cercos. Medidas (mm): longitud cefálica 1,27–1,28, anchura cefálica 1,13–1,20, diámetro ocular 0,30–0,31, pronoto 0,60×0,97–1,07, tibia posterior 1,20–1,23, mandíbula izquierda 0,57; longitud posterior 26,00, anchura abdominal 5,00."
   }
  ],
  "sources": [

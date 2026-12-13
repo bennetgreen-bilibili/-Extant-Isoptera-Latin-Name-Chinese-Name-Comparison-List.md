@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "以体型相对小、额管甚短、两上颚缘齿均弱、胸背刺中等发达为特征；最相似的兵蚁是 S. peruanus，后者体型更大，左上颚缘齿更大。"
+      "text": "以体型相对小、额管甚短、两上颚缘齿均弱、胸背刺中等发达为特征；最相似的兵蚁是 S. peruanus，后者体型更大，左上颚缘齿更大。",
+      "es": "Se caracteriza por su tamaño relativamente pequeño, el tubo frontal muy corto, los dientes marginales débiles en ambas mandíbulas y las setas del noto torácico moderadamente desarrolladas; el soldado más semejante es el de S. peruanus, de mayor tamaño y con dientes marginales más grandes en la mandíbula izquierda."
     },
     {
       "label": "兵蚁",
-      "text": "头长与头宽近等，两侧近乎平行而微凸，后缘近圆。额管甚短，孔在背面观清晰可见。上唇短，长与宽近等，侧角约成直角，中叶短。触角 19 节。后颏不收缩，后部两侧近乎平行。上颚弯曲、中等延长，端部微钩；左上颚第一缘齿位于中部，小，不甚超出端部切缘；右上颚第一缘齿小而明显，其前缘与端部切缘的夹角为钝角；左上颚端部切缘明显呈 S 形，在 M1 之前形成一缺口；右上颚端部切缘均匀弯曲。前胸背板前缘微凹。"
+      "text": "头长与头宽近等，两侧近乎平行而微凸，后缘近圆。额管甚短，孔在背面观清晰可见。上唇短，长与宽近等，侧角约成直角，中叶短。触角 19 节。后颏不收缩，后部两侧近乎平行。上颚弯曲、中等延长，端部微钩；左上颚第一缘齿位于中部，小，不甚超出端部切缘；右上颚第一缘齿小而明显，其前缘与端部切缘的夹角为钝角；左上颚端部切缘明显呈 S 形，在 M1 之前形成一缺口；右上颚端部切缘均匀弯曲。前胸背板前缘微凹。",
+      "es": "Longitud cefálica casi igual a la anchura, lados casi paralelos y ligeramente convexos, borde posterior casi circular. Tubo frontal muy corto, orificio claramente visible en visión dorsal. Labro corto, longitud casi igual a la anchura, ángulos laterales aproximadamente rectos, lóbulo medio corto. Antenas de 19 artejos. Postmentón no contraído, lados de la parte posterior casi paralelos. Mandíbulas curvadas, moderadamente alargadas, ápice ligeramente uncinado; primer diente marginal de la mandíbula izquierda situado en la parte media, pequeño, apenas sobresaliente del margen cortante apical; primer diente marginal de la mandíbula derecha pequeño y evidente, cuyo borde anterior forma ángulo obtuso con el margen cortante apical; margen cortante apical de la mandíbula izquierda marcadamente sigmoideo, con una escotadura por delante de M1; margen cortante apical de la mandíbula derecha uniformemente curvado. Borde anterior del pronoto ligeramente cóncavo."
     },
     {
       "label": "工蚁",
-      "text": "大型工蚁：囟圆，中等大，凸；触角 20 节；上颚与 S. wheeleri 相似，臼齿区宽。后肠未解剖，可得材料保存不佳。"
+      "text": "大型工蚁：囟圆，中等大，凸；触角 20 节；上颚与 S. wheeleri 相似，臼齿区宽。后肠未解剖，可得材料保存不佳。",
+      "es": "Obrera mayor: fontanela circular, de tamaño medio, convexa; antenas de 20 artejos; mandíbulas similares a las de S. wheeleri, con región molar ancha. Proctodeo no disecado; el material disponible está mal conservado."
     }
   ],
   "sources": [

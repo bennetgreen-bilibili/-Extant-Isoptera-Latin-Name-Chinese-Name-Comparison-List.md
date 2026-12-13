@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "与 Coptotermes grandiceps 近缘、分离不完善；主要区别为兵蚁体型较小、前胸背板毛较少、上颚弯曲较弱。部分个体无法明确归种。"
+      "text": "与 Coptotermes grandiceps 近缘、分离不完善；主要区别为兵蚁体型较小、前胸背板毛较少、上颚弯曲较弱。部分个体无法明确归种。",
+      "es": "Afín a Coptotermes grandiceps y deficientemente separada de ella; las diferencias principales son el soldado de menor talla, el pronoto con menos sedas y las mandíbulas menos curvadas. Algunos individuos no pueden asignarse con certeza a una especie."
     },
     {
       "label": "兵蚁",
-      "text": "体型中等。头延长，卵形，后部略宽于前部，约 30 根刚毛；额腺窄，开口朝前；触角一般 13 节，有时 14 节；前胸背板短而窄，约 40 根刚毛；上颚延长，端部略弯曲。量度（mm，副模 1 头；括号内为 4 群体 12 头）：头长至额腺（HLF）1.28（1.11—1.27）；头长连上颚（HLL）1.70（1.58—1.79）；头宽（HW）1.12（1.00—1.10）；前胸背板长（PL）0.41（0.31—0.44）；前胸背板宽（PW）0.79（0.63—0.74）；右上颚长（RML）0.77（0.89—0.98）；后颏宽（MPW）0.37（0.28—0.32）；后足胫节长（T3L）0.82（0.92—1.08）。"
+      "text": "体型中等。头延长，卵形，后部略宽于前部，约 30 根刚毛；额腺窄，开口朝前；触角一般 13 节，有时 14 节；前胸背板短而窄，约 40 根刚毛；上颚延长，端部略弯曲。量度（mm，副模 1 头；括号内为 4 群体 12 头）：头长至额腺（HLF）1.28（1.11—1.27）；头长连上颚（HLL）1.70（1.58—1.79）；头宽（HW）1.12（1.00—1.10）；前胸背板长（PL）0.41（0.31—0.44）；前胸背板宽（PW）0.79（0.63—0.74）；右上颚长（RML）0.77（0.89—0.98）；后颏宽（MPW）0.37（0.28—0.32）；后足胫节长（T3L）0.82（0.92—1.08）。",
+      "es": "Talla mediana. Cabeza alargada, ovalada, algo más ancha en la parte posterior que en la anterior, con unas 30 setas; fontanela estrecha, orientada hacia delante; antena generalmente de 13 artejos, a veces 14; pronoto corto y estrecho, con unas 40 setas; mandíbulas alargadas, con el extremo levemente curvado. Medidas (mm, 1 paratipo; entre paréntesis, 12 individuos de 4 colonias): longitud de la cabeza hasta la fontanela (HLF) 1,28 (1,11–1,27); longitud de la cabeza con mandíbulas (HLL) 1,70 (1,58–1,79); anchura de la cabeza (HW) 1,12 (1,00–1,10); longitud del pronoto (PL) 0,41 (0,31–0,44); anchura del pronoto (PW) 0,79 (0,63–0,74); longitud de la mandíbula derecha (RML) 0,77 (0,89–0,98); anchura del postmentón (MPW) 0,37 (0,28–0,32); longitud de la tibia posterior (T3L) 0,82 (0,92–1,08)."
     },
     {
       "label": "其他",
-      "text": "模式产地为所罗门群岛 San Cristobal 的 Pamua；在巴布亚新几内亚仅见于南部 Fly 草原与莫尔斯比港地区。"
+      "text": "模式产地为所罗门群岛 San Cristobal 的 Pamua；在巴布亚新几内亚仅见于南部 Fly 草原与莫尔斯比港地区。",
+      "es": "Localidad tipo: Pamua, en San Cristóbal (islas Salomón); en Papúa Nueva Guinea solo se conoce de las sabanas del sur del río Fly y de la región de Port Moresby."
     }
   ],
   "sources": [

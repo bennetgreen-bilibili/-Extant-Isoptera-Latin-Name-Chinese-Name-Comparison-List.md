@@ -7,7 +7,8 @@
     "S0066"
   ],
   "notes": {
-    "zh-CN": "赤道非洲无兵蚁（soldierless）apicotermitine 工蚁中体型最大者；中肠成环、mixed segment 发达、P1 中等长、具 P3/P4 缢部、P4 长管状，据此归入 Anoplotermes 群。"
+    "zh-CN": "赤道非洲无兵蚁（soldierless）apicotermitine 工蚁中体型最大者；中肠成环、mixed segment 发达、P1 中等长、具 P3/P4 缢部、P4 长管状，据此归入 Anoplotermes 群。",
+    "es": "La obrera más grande entre los Apicotermitinae sin soldado de África ecuatorial; mesenterón anillado, segmento mixto desarrollado, P1 de longitud media, constricción P3/P4 y P4 tubular largo, lo que lo sitúa en el grupo Anoplotermes"
   },
   "traits": {
     "w_soldier_caste": [

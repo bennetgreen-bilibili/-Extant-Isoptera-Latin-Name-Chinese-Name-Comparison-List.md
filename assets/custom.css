@@ -92,11 +92,12 @@ html.theme-js .theme-toggle{display:inline-flex}
 .site-nav{position:sticky;top:0;z-index:500;background:var(--paper);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;align-items:center;gap:6px;min-height:var(--nav-h)}
 /* 导航链接单独一层：窄屏时只有这一层横滑，搜索按钮固定留在可见的右端 */
-.nav-links{display:flex;align-items:center;gap:4px;flex:1 1 auto;min-width:0}
-.nav-link{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500;padding:14px 12px;white-space:nowrap;position:relative;transition:color .15s}
+.nav-links{display:flex;align-items:center;gap:4px;flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-link{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500;padding:14px 9px;white-space:nowrap;position:relative;flex:0 0 auto;transition:color .15s}
 .nav-link:hover{color:var(--ink)}
 .nav-link.active{color:var(--accent-strong);font-weight:700}
-.nav-link.active::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:2px;background:var(--rule-strong)}
+.nav-link.active::after{content:"";position:absolute;left:9px;right:9px;bottom:-1px;height:2px;background:var(--rule-strong)}
 
 /* ===== 正文 ===== */
 .content-wrap{padding:32px 0 72px}

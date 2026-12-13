@@ -3,19 +3,23 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "与 T. pauperans 很近，但据 Silvestri 的图，上颚与齿的形状不同，且体型略大；与 T. ostentans 也近，但上颚齿式（据 Silvestri 的图）不同；与 T. sudanensis 近而头前部更窄；T. badius 明显更大。"
+   "text": "与 T. pauperans 很近，但据 Silvestri 的图，上颚与齿的形状不同，且体型略大；与 T. ostentans 也近，但上颚齿式（据 Silvestri 的图）不同；与 T. sudanensis 近而头前部更窄；T. badius 明显更大。",
+   "es": "Muy próxima a T. pauperans, pero según las figuras de Silvestri la forma de las mandíbulas y de los dientes difiere y el tamaño corporal es algo mayor; también es próxima a T. ostentans, pero la dentición mandibular (según las figuras de Silvestri) es distinta; es próxima a T. sudanensis pero con la parte anterior de la cabeza más estrecha; T. badius es claramente mayor."
   },
   {
    "label": "兵蚁",
-   "text": "头红黄色，前部明显较深；前部略变窄；被少量稀疏刚毛。触角 17 节，第 3 节最短，第 4 节短于第 2 节。眼斑深色。上唇两侧圆，尖端远不如 T. sjostedti var. evansi 那样尖；末端具一列长刚毛。上颚闭合时上唇达不到左上颚的齿。上颚深红褐色，基部与头同色。前胸背板前缘凹。量度：头长 3.20 mm；头宽 1.61—1.70 mm；前胸背板长 0.70 mm；前胸背板宽 1.10 mm；后足胫节长 1.40—1.56 mm；左上颚长 1.19—1.28 mm。"
+   "text": "头红黄色，前部明显较深；前部略变窄；被少量稀疏刚毛。触角 17 节，第 3 节最短，第 4 节短于第 2 节。眼斑深色。上唇两侧圆，尖端远不如 T. sjostedti var. evansi 那样尖；末端具一列长刚毛。上颚闭合时上唇达不到左上颚的齿。上颚深红褐色，基部与头同色。前胸背板前缘凹。量度：头长 3.20 mm；头宽 1.61—1.70 mm；前胸背板长 0.70 mm；前胸背板宽 1.10 mm；后足胫节长 1.40—1.56 mm；左上颚长 1.19—1.28 mm。",
+   "es": "Cabeza rojo amarillenta, marcadamente más oscura en la parte anterior; parte anterior algo estrechada; con pocas setas dispersas. Antena con 17 artejos, artejo 3.º el más corto, artejo 4.º más corto que el 2.º. Mancha ocular oscura. Labro con los lados redondeados y un ápice mucho menos agudo que en T. sjostedti var. evansi; extremo con una hilera de setas largas. Con las mandíbulas cerradas, el labro no alcanza el diente de la mandíbula izquierda. Mandíbulas pardo rojizo oscuro, con la base del mismo color que la cabeza. Margen anterior del pronoto escotado. Medidas: longitud cefálica 3,20 mm; anchura cefálica 1,61–1,70 mm; longitud del pronoto 0,70 mm; anchura del pronoto 1,10 mm; longitud de la tibia posterior 1,40–1,56 mm; longitud de la mandíbula izquierda 1,19–1,28 mm."
   },
   {
    "label": "工蚁",
-   "text": "触角 17 节；头宽 1.45 mm。"
+   "text": "触角 17 节；头宽 1.45 mm。",
+   "es": "Antena con 17 artejos; anchura cefálica 1,45 mm."
   },
   {
    "label": "其他",
-   "text": "正模为兵蚁（A. M. N. H.），据 Lang 与 Bequaert 采自同一巢的大量兵蚁与工蚁描述；模式产地比属刚果 Malela（Lang-Chapin Coll. No. 961，1915-07-04）。巢为高约 30 cm 的黏土丘，内部有大型菌圃。"
+   "text": "正模为兵蚁（A. M. N. H.），据 Lang 与 Bequaert 采自同一巢的大量兵蚁与工蚁描述；模式产地比属刚果 Malela（Lang-Chapin Coll. No. 961，1915-07-04）。巢为高约 30 cm 的黏土丘，内部有大型菌圃。",
+   "es": "Holotipo: soldado (A. M. N. H.); descrita a partir de numerosos soldados y obreras recolectados por Lang y Bequaert en el mismo nido; localidad tipo: Malela, Congo Belga (Lang-Chapin Coll. No. 961, 1915-07-04). El nido es un montículo de arcilla de unos 30 cm de altura, con un gran jardín de hongos en su interior."
   }
  ],
  "sources": [

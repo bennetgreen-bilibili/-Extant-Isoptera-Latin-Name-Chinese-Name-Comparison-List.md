@@ -6,7 +6,8 @@
     "S0075"
   ],
   "notes": {
-    "zh-CN": "兵蚁头红黄褐、中部显著缢缩，上颚具极小点；触角 13 节"
+    "zh-CN": "兵蚁头红黄褐、中部显著缢缩，上颚具极小点；触角 13 节",
+    "es": "Cabeza del soldado pardo rojiza, fuertemente constreñida en el medio; mandíbulas con un puntito; antenas de 13 artejos"
   },
   "traits": {
     "s_head_shape": [

@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头圆或长卵形、象鼻管状或圆锥状、头中部不狭缩、触角窝后无收缩；上颚极小"
+    "zh-CN": "兵蚁头圆或长卵形、象鼻管状或圆锥状、头中部不狭缩、触角窝后无收缩；上颚极小",
+    "es": "Cabeza del soldado redonda u oval alargada; nasus tubular o cónico; sin estrechamiento medio de la cabeza ni constricción tras las fosas antenales; mandíbulas diminutas"
   },
   "traits": {
     "s_head_shape": [

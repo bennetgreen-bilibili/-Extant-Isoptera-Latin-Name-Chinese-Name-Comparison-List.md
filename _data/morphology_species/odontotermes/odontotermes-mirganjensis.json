@@ -3,11 +3,13 @@
  "sections": [
   {
    "label": "兵蚁",
-   "text": "头褐色；触角较头色浅；上颚黑色，基部深褐色；体与足淡褐色。头部毛被稀疏，体部毛被较密。体长约 7.0 mm。头壳呈近长方形的宽卵形，两侧微凸并向前收窄；上颚基部长 2.24–2.4 mm，最大宽 1.8–1.90 mm，上颚基部宽 1.35 mm，头指数（最大宽与长之比）0.783，头收敛指数 0.665。触角在副模中断裂，仅存 14 节。上唇近三角形，端部窄而尖，长 0.33 mm，宽 0.40 mm。上颚粗短，端部内曲，左上颚长 1.30 mm、端部断裂，右上颚长 1.35 mm，略长于头长之半，颚长与头长之比 0.541。左上颚中部稍下方具一颇大的齿，齿距 0.73 mm，齿距与颚长之比 0.651。右上颚的微小齿略低于左上颚的齿，齿距 0.78 mm。后颏近长方形，后部宽，长 1.58 mm，最大宽 0.75 mm。前胸背板马鞍形，长 0.80 mm，宽 1.43–1.48 mm，前缘与后缘均明显凹缺。"
+   "text": "头褐色；触角较头色浅；上颚黑色，基部深褐色；体与足淡褐色。头部毛被稀疏，体部毛被较密。体长约 7.0 mm。头壳呈近长方形的宽卵形，两侧微凸并向前收窄；上颚基部长 2.24–2.4 mm，最大宽 1.8–1.90 mm，上颚基部宽 1.35 mm，头指数（最大宽与长之比）0.783，头收敛指数 0.665。触角在副模中断裂，仅存 14 节。上唇近三角形，端部窄而尖，长 0.33 mm，宽 0.40 mm。上颚粗短，端部内曲，左上颚长 1.30 mm、端部断裂，右上颚长 1.35 mm，略长于头长之半，颚长与头长之比 0.541。左上颚中部稍下方具一颇大的齿，齿距 0.73 mm，齿距与颚长之比 0.651。右上颚的微小齿略低于左上颚的齿，齿距 0.78 mm。后颏近长方形，后部宽，长 1.58 mm，最大宽 0.75 mm。前胸背板马鞍形，长 0.80 mm，宽 1.43–1.48 mm，前缘与后缘均明显凹缺。",
+   "es": "Cabeza parda; antena más clara que la cabeza; mandíbulas negras con la base pardo oscuro; cuerpo y patas pardo claro. Pilosidad cefálica escasa, pilosidad corporal más densa. Longitud corporal aproximadamente 7,0 mm. Cápsula cefálica anchamente oval y subrectangular, con los lados débilmente convexos y convergentes hacia delante; 2,24–2,4 mm de longitud hasta la base mandibular, 1,8–1,90 mm de anchura máxima, 1,35 mm de anchura en la base mandibular, índice cefálico (relación anchura máxima/longitud) 0,783 e índice de convergencia cefálica 0,665. La antena está rota en el paratipo y sólo se conservan 14 artejos. Labro casi triangular, de extremo estrecho y agudo, 0,33 mm de longitud y 0,40 mm de anchura. Mandíbulas cortas y gruesas, incurvadas en el ápice; mandíbula izquierda 1,30 mm de longitud y rota en el ápice, mandíbula derecha 1,35 mm, algo más larga que la mitad de la longitud cefálica, con una relación longitud mandibular/longitud cefálica de 0,541. Mandíbula izquierda con 1 diente bastante grande algo por debajo de la parte media, a 0,73 mm del ápice, con una relación entre la distancia al diente y la longitud mandibular de 0,651. El diente diminuto de la mandíbula derecha está ligeramente por debajo del de la izquierda, a 0,78 mm del ápice. Postmentón subrectangular, más ancho en la parte posterior, 1,58 mm de longitud y 0 de anchura máxima"
   },
   {
    "label": "工蚁",
-   "text": "未获标本。据 Holmgren 与 Holmgren (1917) 记载，大型工蚁体长 5.0 mm，头宽 1.82 mm，前胸背板宽 0.95 mm。"
+   "text": "未获标本。据 Holmgren 与 Holmgren (1917) 记载，大型工蚁体长 5.0 mm，头宽 1.82 mm，前胸背板宽 0.95 mm。",
+   "es": "No se examinaron ejemplares. Según Holmgren y Holmgren (1917), la obrera mayor mide 5,0 mm de longitud corporal, con 1,82 mm de anchura cefálica y 0,95 mm de anchura del pronoto."
   }
  ],
  "note": "据 Chhotani (1997) 种级描述改写，原文英文；有翅成虫未见描述，工蚁仅有前人记载的量度；删去异名、文献引证、分布与图号。",

@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长方形、上颚短具 1 枚后指齿；触角 13–14 节"
+    "zh-CN": "兵蚁头长方形、上颚短具 1 枚后指齿；触角 13–14 节",
+    "es": "Cabeza del soldado rectangular; mandíbulas cortas con 1 diente dirigido hacia atrás; antenas de 13–14 artejos"
   },
   "traits": {
     "s_head_shape": [

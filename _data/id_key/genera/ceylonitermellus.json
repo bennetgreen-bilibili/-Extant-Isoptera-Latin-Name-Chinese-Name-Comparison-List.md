@@ -6,7 +6,8 @@
     "S0081"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚无端尖；工蚁左颚指数 0.62"
+    "zh-CN": "兵蚁上颚无端尖；工蚁左颚指数 0.62",
+    "es": "Mandíbulas del soldado sin punta apical; índice mandibular izquierdo de la obrera 0,62"
   },
   "traits": {
     "s_mandible_form": [

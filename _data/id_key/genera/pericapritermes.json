@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长方形背缘平、左颚端钝不成钩、上唇侧角尖短；触角 13–16 节，胫距 3:2:2"
+    "zh-CN": "兵蚁头长方形背缘平、左颚端钝不成钩、上唇侧角尖短；触角 13–16 节，胫距 3:2:2",
+    "es": "Cabeza del soldado rectangular, de borde dorsal plano; mandíbula izquierda de punta roma, no ganchuda; ángulos laterales del labro agudos y cortos; antenas de 13–16 artejos; espolones tibiales 3:2:2"
   },
   "traits": {
     "s_head_shape": [

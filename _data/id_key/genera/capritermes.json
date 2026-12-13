@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头细长矩形、上颚 Capritermes 型不对称弯曲；触角 13–16 节"
+    "zh-CN": "兵蚁头细长矩形、上颚 Capritermes 型不对称弯曲；触角 13–16 节",
+    "es": "Cabeza del soldado rectangular alargada; mandíbulas de tipo Capritermes, asimétricamente curvadas; antenas de 13–16 artejos"
   },
   "traits": {
     "s_head_shape": [

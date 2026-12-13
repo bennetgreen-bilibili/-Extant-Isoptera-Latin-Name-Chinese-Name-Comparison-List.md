@@ -7,7 +7,8 @@
     "S0034"
   ],
   "notes": {
-    "zh-CN": "有翅成虫未知。兵蚁头大、两侧直而平行，额腺区剖面平或微凹，头面仅额腺开口附近有极少数短刚毛、后颏近裸；左右上颚各具 1 枚位于中点之前的显著前指大缘齿，左颚齿具长基切缘；足与前足基节均较 Duplidentitermes 长；端距 3:2:2，中胫无深色外刺。"
+    "zh-CN": "有翅成虫未知。兵蚁头大、两侧直而平行，额腺区剖面平或微凹，头面仅额腺开口附近有极少数短刚毛、后颏近裸；左右上颚各具 1 枚位于中点之前的显著前指大缘齿，左颚齿具长基切缘；足与前足基节均较 Duplidentitermes 长；端距 3:2:2，中胫无深色外刺。",
+    "es": "Alado desconocido. Soldado: cabeza grande, lados rectos y paralelos, perfil de la zona glandular plano o algo cóncavo, cara cefálica con muy pocas setas cortas cerca de la abertura de la glándula y postmentón casi desnudo; cada mandíbula superior con un gran diente marginal dirigido hacia delante antes del punto medio, el de la izquierda con largo borde cortante basal; patas y coxa anterior más largas que en Duplidentitermes; espolones 3:2:2; tibia media sin espina externa oscura"
   },
   "traits": {
     "w_soldier_caste": [

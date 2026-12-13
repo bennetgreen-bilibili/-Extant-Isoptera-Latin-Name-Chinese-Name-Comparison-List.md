@@ -6,7 +6,8 @@
     "S0072"
   ],
   "notes": {
-    "zh-CN": "兵蚁头背视圆、额管圆锥形伸出上唇之外；工蚁触角 13–14 节"
+    "zh-CN": "兵蚁头背视圆、额管圆锥形伸出上唇之外；工蚁触角 13–14 节",
+    "es": "Cabeza del soldado redonda en vista dorsal; tubo frontal cónico que sobresale del labro; antenas de la obrera de 13–14 artejos"
   },
   "traits": {
     "s_head_shape": [

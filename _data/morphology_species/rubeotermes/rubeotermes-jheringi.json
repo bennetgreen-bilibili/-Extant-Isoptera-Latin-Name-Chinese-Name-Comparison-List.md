@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "工蚁在酒精中变红，前足基节（forecoxa）具若干与跗距等大的长而粗的刺——据此可与全部南美无兵蚁白蚁区别。"
+   "text": "工蚁在酒精中变红，前足基节（forecoxa）具若干与跗距等大的长而粗的刺——据此可与全部南美无兵蚁白蚁区别。",
+   "es": "La obrera se vuelve roja en alcohol y la coxa anterior (forecoxa) presenta varias espinas largas y gruesas del tamaño de la espuela tarsal; por ello se distingue de todos los termes sudamericanos sin soldado."
   },
   {
    "label": "有翅成虫",
-   "text": "复眼与单眼中等大。fontanelle 很小。前胸背板背视半圆形，具数百根刚毛。中、后胸背板后缘颇凹，角圆。"
+   "text": "复眼与单眼中等大。fontanelle 很小。前胸背板背视半圆形，具数百根刚毛。中、后胸背板后缘颇凹，角圆。",
+   "es": "Ojos compuestos y ocelos de tamaño medio. La fontanela es muy pequeña. Pronoto semicircular en vista dorsal, con varios cientos de setas. Mesonoto y metanoto con margen posterior bastante cóncavo y ángulos redondeados."
   },
   {
    "label": "工蚁",
-   "text": "大型，头宽约 1 mm。活体白色，酒精中变红。头壳密布许多小刚毛；fontanelle 很小。前足基节具数根与跗距同大的刺；前胫节略膨大。中肠与 proctodeum 的连接截断，无 mixed segment（原文作 Mesenteron and proctodeum connection truncated, devoid of mixed segment）；肠瓣插入三叶的肠瓣 seating。"
+   "text": "大型，头宽约 1 mm。活体白色，酒精中变红。头壳密布许多小刚毛；fontanelle 很小。前足基节具数根与跗距同大的刺；前胫节略膨大。中肠与 proctodeum 的连接截断，无 mixed segment（原文作 Mesenteron and proctodeum connection truncated, devoid of mixed segment）；肠瓣插入三叶的肠瓣 seating。",
+   "es": "Grande, anchura cefálica de unos 1 mm. Blanca en vida, roja en alcohol. Cápsula cefálica densamente cubierta de muchas setas pequeñas; la fontanela es muy pequeña. Coxa anterior con varias espinas del tamaño de la espuela tarsal; tibia anterior ligeramente dilatada. La unión del mesenterón con el proctodeo está truncada y carece de segmento mixto (el original dice: Mesenteron and proctodeum connection truncated, devoid of mixed segment); la válvula entérica se inserta en un asiento trilobulado."
   }
  ],
  "sources": [

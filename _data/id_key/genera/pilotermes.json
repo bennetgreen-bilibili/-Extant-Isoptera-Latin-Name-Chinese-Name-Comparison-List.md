@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁二型：大兵头近圆、鼻短于头宽，小兵头长梨形、鼻长于头宽；触角 12–13 节，端距 2:2:2"
+    "zh-CN": "兵蚁二型：大兵头近圆、鼻短于头宽，小兵头长梨形、鼻长于头宽；触角 12–13 节，端距 2:2:2",
+    "es": "Soldado dimórfico: el grande con cabeza casi redonda y nasus más corto que su anchura; el pequeño con cabeza oval alargada y nasus más largo que su anchura; antenas de 12–13 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

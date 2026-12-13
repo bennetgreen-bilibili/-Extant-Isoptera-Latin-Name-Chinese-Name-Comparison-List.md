@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁头梨形、长大于宽、后缘圆；囟开口卵形，恰在后唇基之后；触角 13 节，第 3 节小于第 2 或第 4 节；上唇长大于宽，端部尖具透明端，其下有两根长刚毛；头仅在囟两侧各有一根毛。与 C. gaurii、C. kishori、C. minutissimus 及 C. kalshoveni 的兵蚁接近，区别见检索表。"
+   "text": "兵蚁头梨形、长大于宽、后缘圆；囟开口卵形，恰在后唇基之后；触角 13 节，第 3 节小于第 2 或第 4 节；上唇长大于宽，端部尖具透明端，其下有两根长刚毛；头仅在囟两侧各有一根毛。与 C. gaurii、C. kishori、C. minutissimus 及 C. kalshoveni 的兵蚁接近，区别见检索表。",
+   "es": "En el soldado la cabeza es piriforme, más larga que ancha, con el margen posterior redondeado; abertura de la fontanela ovalada, situada justo por detrás del postclípeo; antena de 13 artejos, el 3 menor que el 2 o el 4; labro más largo que ancho, con el ápice puntiagudo y extremo hialino, y dos setas largas por debajo; cabeza con una sola seda a cada lado de la fontanela. Próximo a los soldados de C. gaurii, C. kishori, C. minutissimus y C. kalshoveni; las diferencias se indican en la clave."
   },
   {
    "label": "兵蚁",
-   "text": "头浅褐；触角、上唇、前胸背板与腹节较头壳淡；头仅在囟两侧各有一根毛；前胸背板疏生毛，腹毛较多而不规则。头梨形、长大于宽，后缘圆；囟开口卵形，恰位于后唇基之后；触角 13 节，第 3 节小于第 2 或第 4 节；上唇长大于宽，端部尖具透明端，其下有两根长刚毛。量度（mm）：头长至上颚侧基 1.05—1.18；头最大宽 0.88—0.96；头前缘宽 0.63—0.70；头高 0.63；头收缩指数 0.59；头指数 0.82；上唇长 0.30，宽 0.25；上颚长 0.82；头颚指数 0.70；后颏中长 0.83，最大宽 0.35，腰部宽 0.13；前胸背板长 0.28—0.35，宽 0.57—0.65；前胸指数 0.53；前胸／头宽指数 0.63。"
+   "text": "头浅褐；触角、上唇、前胸背板与腹节较头壳淡；头仅在囟两侧各有一根毛；前胸背板疏生毛，腹毛较多而不规则。头梨形、长大于宽，后缘圆；囟开口卵形，恰位于后唇基之后；触角 13 节，第 3 节小于第 2 或第 4 节；上唇长大于宽，端部尖具透明端，其下有两根长刚毛。量度（mm）：头长至上颚侧基 1.05—1.18；头最大宽 0.88—0.96；头前缘宽 0.63—0.70；头高 0.63；头收缩指数 0.59；头指数 0.82；上唇长 0.30，宽 0.25；上颚长 0.82；头颚指数 0.70；后颏中长 0.83，最大宽 0.35，腰部宽 0.13；前胸背板长 0.28—0.35，宽 0.57—0.65；前胸指数 0.53；前胸／头宽指数 0.63。",
+   "es": "Cabeza pardo claro; antena, labro, pronoto y segmentos abdominales más claros que la cápsula cefálica; cabeza con una sola seda a cada lado de la fontanela; pronoto con sedas dispersas y abdomen con sedas más numerosas e irregulares. Cabeza piriforme, más larga que ancha, con el margen posterior redondeado; abertura de la fontanela ovalada, situada justo por detrás del postclípeo; antena de 13 artejos, el 3 menor que el 2 o el 4; labro más largo que ancho, con el ápice puntiagudo y extremo hialino, y dos setas largas por debajo. Medidas (mm): longitud de la cabeza hasta la base lateral de la mandíbula 1,05–1,18; anchura máxima de la cabeza 0,88–0,96; anchura del margen anterior de la cabeza 0,63–0,70; altura de la cabeza 0,63; índice de contracción cefálica 0,59; índice cefálico 0,82; labro de 0,30 de longitud y 0,25 de anchura; longitud de la mandíbula 0,82; índice mandibular cefálico 0,70; longitud media del postmentón 0,83, anchura máxima 0,35, anchura de la cintura 0,13; pronoto de 0,28–0,35 de longitud y 0,57–0,65 de anchura; índice pronotal 0,53; índice pronoto/anchura cefálica 0,63."
   },
   {
    "label": "其他",
-   "text": "有翅成虫未知。正模兵蚁存斯里兰卡国家博物馆。分布：斯里兰卡科伦坡，仅知模式产地。"
+   "text": "有翅成虫未知。正模兵蚁存斯里兰卡国家博物馆。分布：斯里兰卡科伦坡，仅知模式产地。",
+   "es": "Alados desconocidos. El holotipo soldado se conserva en el Museo Nacional de Sri Lanka. Distribución: Colombo (Sri Lanka); solo se conoce de la localidad tipo."
   }
  ],
  "note": "据 Maiti 2006 改写；原文英文；表 18 上唇长宽、后颏三行本种有值而与其同表的 remotus 缺，已按列核对照录。",

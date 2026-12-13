@@ -6,7 +6,8 @@
     "S0048"
   ],
   "notes": {
-    "zh-CN": "兵蚁头壳狭卵形、额管锥形基部粗"
+    "zh-CN": "兵蚁头壳狭卵形、额管锥形基部粗",
+    "es": "Cápsula cefálica del soldado oval estrecha; tubo frontal cónico de base gruesa"
   },
   "traits": {
     "s_head_shape": [

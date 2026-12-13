@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "兵蚁后颏自基部至上段全面被刚毛，可与 P. browni（后颏仅上半部被毛）及 P. queenslandicus 区分；原文检索表亦以「后颏全面被刚毛」对「后颏仅上半部被刚毛」分条。有翅成虫与兵蚁量度与 P. browni 重叠，鉴别须依据后颏毛被。"
+      "text": "兵蚁后颏自基部至上段全面被刚毛，可与 P. browni（后颏仅上半部被毛）及 P. queenslandicus 区分；原文检索表亦以「后颏全面被刚毛」对「后颏仅上半部被刚毛」分条。有翅成虫与兵蚁量度与 P. browni 重叠，鉴别须依据后颏毛被。",
+      "es": "El soldado tiene el postmentón cubierto de setas desde la base hasta la parte superior, lo que permite distinguirlo de P. browni (postmentón con setas solo en la mitad superior) y de P. queenslandicus; la clave del texto original también separa los taxones por «postmentón enteramente cubierto de setas» frente a «postmentón con setas solo en la mitad superior». Las medidas del alado y del soldado se solapan con las de P. browni, por lo que la identificación debe basarse en la pilosidad del postmentón."
     },
     {
       "label": "有翅成虫",
-      "text": "头被约 15 根刚毛，后缘强圆；额与唇基中等大小。前胸背板约 100 根刚毛。触角 17 节。量度（mm；同一巢 6 头）：体全长 5.23—6.02；头长（至唇基端）1.06—1.10；头宽（含复眼）1.24—1.27；前胸背板长 0.44—0.65、宽 0.85—0.98；前翅长 8.02—8.84；复眼径 0.27—0.39。"
+      "text": "头被约 15 根刚毛，后缘强圆；额与唇基中等大小。前胸背板约 100 根刚毛。触角 17 节。量度（mm；同一巢 6 头）：体全长 5.23—6.02；头长（至唇基端）1.06—1.10；头宽（含复眼）1.24—1.27；前胸背板长 0.44—0.65、宽 0.85—0.98；前翅长 8.02—8.84；复眼径 0.27—0.39。",
+      "es": "Cabeza con unas 15 setas y margen posterior fuertemente redondeado; frente y clípeo de tamaño medio. Pronoto con unas 100 setas. Antena de 17 artejos. Medidas (mm; 6 individuos de la misma colonia): longitud total del cuerpo 5,23–6,02; longitud de la cabeza (hasta el extremo del clípeo) 1,06–1,10; anchura de la cabeza (con ojos compuestos) 1,24–1,27; longitud del pronoto 0,44–0,65, anchura 0,85–0,98; longitud del ala anterior 8,02–8,84; diámetro del ojo compuesto 0,27–0,39."
     },
     {
       "label": "兵蚁",
-      "text": "头椭球形，被约 50 根小刚毛。上唇长，达上颚端，端部成圆形毛刷。后颏自基部至上段全面被刚毛。触角 13 节。上颚直，端部略弯，基部略呈锯齿状。量度（mm；10 巢 30 头）：头长（至唇基端）1.11—1.33；头长（至上唇端）1.51—1.75；头最大宽 0.95—1.12；前胸背板宽 0.53—0.65；右上颚长 0.66—0.79；后颏最大宽 0.25—0.34、最小宽 0.16—0.22；后足胫节长 0.74—0.90。分布：新几内亚南部森林常见，印度尼西亚巴布亚（Nabire—Mapia 路 62 km 处）仅一次记录。"
+      "text": "头椭球形，被约 50 根小刚毛。上唇长，达上颚端，端部成圆形毛刷。后颏自基部至上段全面被刚毛。触角 13 节。上颚直，端部略弯，基部略呈锯齿状。量度（mm；10 巢 30 头）：头长（至唇基端）1.11—1.33；头长（至上唇端）1.51—1.75；头最大宽 0.95—1.12；前胸背板宽 0.53—0.65；右上颚长 0.66—0.79；后颏最大宽 0.25—0.34、最小宽 0.16—0.22；后足胫节长 0.74—0.90。分布：新几内亚南部森林常见，印度尼西亚巴布亚（Nabire—Mapia 路 62 km 处）仅一次记录。",
+      "es": "Cabeza elipsoidal, con unas 50 setas pequeñas. Labro largo, alcanza el ápice de las mandíbulas, con un pincel redondeado en el extremo. Postmentón con setas en toda su superficie, desde la base hasta la parte superior. Antenas de 13 artejos. Mandíbulas rectas, ápice algo curvado, base algo aserrada. Medidas (mm; 30 individuos de 10 nidos): longitud de la cabeza (hasta el clípeo) 1,11—1,33; hasta el labro 1,51—1,75; anchura máxima 0,95—1,12; anchura del pronoto 0,53—0,65; mandíbula derecha 0,66—0,79; anchura máxima del postmentón 0,25—0,34, mínima 0,16—0,22; tibia posterior 0,74—0,90. Distribución: común en los bosques del sur de Nueva Guinea; en Papúa (Indonesia) solo una cita en el km 62 de la carretera Nabire—Mapia."
     }
   ],
   "sources": [

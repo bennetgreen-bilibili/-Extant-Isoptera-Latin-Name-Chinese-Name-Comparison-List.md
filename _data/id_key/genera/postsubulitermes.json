@@ -6,7 +6,8 @@
     "S0059"
   ],
   "notes": {
-    "zh-CN": "兵蚁单型、鼻细圆柱形前渐尖、触角窝后几乎不缢缩；触角 12 节，端距 2:2:2"
+    "zh-CN": "兵蚁单型、鼻细圆柱形前渐尖、触角窝后几乎不缢缩；触角 12 节，端距 2:2:2",
+    "es": "Soldado monomórfico; nasus fino y cilíndrico, aguzado hacia delante; casi sin constricción tras las fosas antenales; antenas de 12 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_nasus": [

@@ -3,19 +3,23 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "有翅成虫与 S. spinosus 很相似，但后者触角仅 20 节。兵蚁很独特：头短、后缘明显三叶状、上颚甚长而缘齿退化、胸背刺发达、后足相对长。分布似限于西亚马逊的一个小区域。"
+   "text": "有翅成虫与 S. spinosus 很相似，但后者触角仅 20 节。兵蚁很独特：头短、后缘明显三叶状、上颚甚长而缘齿退化、胸背刺发达、后足相对长。分布似限于西亚马逊的一个小区域。",
+   "es": "Alado muy similar a S. spinosus, pero esta última especie tiene antenas de solo 20 artejos. Soldado muy peculiar: cabeza corta, margen posterior marcadamente trilobulado, mandíbulas muy largas con los dientes marginales reducidos, espinas de los notos torácicos desarrolladas y patas posteriores relativamente largas. Distribución aparentemente restringida a una pequeña área del oeste de la Amazonia."
   },
   {
    "label": "有翅成虫",
-   "text": "复眼小，小于头宽的 1/4；单眼小；囟圆而中等大。触角 21 节。前胸背板前角成角并具尖突；侧缘微呈 S 形。翅长；中脉与肘脉端部明显。头壳有少量散布毛；后唇基具 6—8 根毛；前胸背板外缘多毛。"
+   "text": "复眼小，小于头宽的 1/4；单眼小；囟圆而中等大。触角 21 节。前胸背板前角成角并具尖突；侧缘微呈 S 形。翅长；中脉与肘脉端部明显。头壳有少量散布毛；后唇基具 6—8 根毛；前胸背板外缘多毛。",
+   "es": "Ojo compuesto pequeño, menor que 1/4 del ancho cefálico; ocelos pequeños; fontanela redonda y de tamaño medio. Antena de 21 artejos. Ángulo anterior del pronoto anguloso y con una proyección puntiaguda; márgenes laterales ligeramente sigmoides. Alas largas; extremos de la media y la cubital conspicuos. Cápsula cefálica con escasas sedas dispersas; postclípeo con 6–8 sedas; margen externo del pronoto con numerosas sedas."
   },
   {
    "label": "兵蚁",
-   "text": "头壳短，头长与头宽近等，两侧向前收缩；头后缘明显三叶状。额管突出，孔在背面观不可见。上唇短并明显呈三叶状；上唇侧角呈锐角；中叶不延长。触角 20—21 节。后颏相对短。"
+   "text": "头壳短，头长与头宽近等，两侧向前收缩；头后缘明显三叶状。额管突出，孔在背面观不可见。上唇短并明显呈三叶状；上唇侧角呈锐角；中叶不延长。触角 20—21 节。后颏相对短。",
+   "es": "Cápsula cefálica corta, casi tan larga como ancha, con los lados convergentes hacia delante; margen posterior marcadamente trilobulado. Tubo frontal prominente, con el orificio invisible en vista dorsal. Labro corto y marcadamente trilobulado; ángulos laterales del labro agudos; lóbulo medio no alargado. Antena de 20–21 artejos. Postmentón relativamente corto."
   },
   {
    "label": "工蚁",
-   "text": "大型工蚁：头壳大，有散布的直立毛；囟圆而小。触角 20—21 节。上颚与 S. dirus 相似，臼齿板较窄，基部凹口略大于 90°。后肠（在兵蚁中解剖）与 S. dirus 相似，但混合段的中肠延长部相对更大、次要延长部更细长。"
+   "text": "大型工蚁：头壳大，有散布的直立毛；囟圆而小。触角 20—21 节。上颚与 S. dirus 相似，臼齿板较窄，基部凹口略大于 90°。后肠（在兵蚁中解剖）与 S. dirus 相似，但混合段的中肠延长部相对更大、次要延长部更细长。",
+   "es": "Obrera mayor: cápsula cefálica grande, con sedas erectas dispersas; fontanela redonda y pequeña. Antena de 20–21 artejos. Mandíbulas semejantes a las de S. dirus, con la placa molar relativamente estrecha y la escotadura basal algo mayor de 90°. Proctodeo (disecado en el soldado) similar al de S. dirus, pero la prolongación mesentérica del segmento mixto es relativamente mayor y la prolongación secundaria más delgada."
   }
  ],
  "sources": [

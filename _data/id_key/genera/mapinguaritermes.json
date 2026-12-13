@@ -6,7 +6,8 @@
     "S0072"
   ],
   "notes": {
-    "zh-CN": "兵蚁头背视卵形、额管圆锥形约头基 4/5；触角 14 节"
+    "zh-CN": "兵蚁头背视卵形、额管圆锥形约头基 4/5；触角 14 节",
+    "es": "Cabeza del soldado oval en vista dorsal; tubo frontal cónico, de unos 4/5 de la base cefálica; antenas de 14 artejos"
   },
   "traits": {
     "s_head_shape": [

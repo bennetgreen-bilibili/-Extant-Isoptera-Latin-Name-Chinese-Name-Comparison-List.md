@@ -6,7 +6,8 @@
     "S0068"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长方形至近长方形；工蚁触角 14 节"
+    "zh-CN": "兵蚁头长方形至近长方形；工蚁触角 14 节",
+    "es": "Cabeza del soldado rectangular a subrectangular; antenas de la obrera de 14 artejos"
   },
   "traits": {
     "s_head_shape": [

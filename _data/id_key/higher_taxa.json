@@ -250,7 +250,7 @@
   "taxa": [
     {
       "id": "mastotermitidae", "rank": "family",
-      "notes": { "zh-CN": "现存最原始白蚁：跗节 5 节、后翅具发达臀叶、端距式 3:4:4，仅产澳大利亚。", "en": "Most basal extant termite: 5-seg. tarsi, hindwing anal lobe, 3:4:4 spurs; Australia only." },
+      "notes": { "zh-CN": "现存最原始白蚁：跗节 5 节、后翅具发达臀叶、端距式 3:4:4，仅产澳大利亚。", "en": "Most basal extant termite: 5-seg. tarsi, hindwing anal lobe, 3:4:4 spurs; Australia only.", "es": "Termita más primitiva existente: tarsos de 5 artejos, ala posterior con lóbulo anal desarrollado, fórmula de espolones 3:4:4; solo en Australia." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["5"], "ht_s_fontanelle_nasus": ["no_fontanelle"], "ht_s_pronotum": ["flat_broad"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["long_cerci_or_black_eyes"], "ht_s_tibial_spurs": ["3_4_4"],
         "ht_a_tarsi": ["5"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["absent"], "ht_a_wings": ["anal_lobe"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["3_4_4"],
@@ -259,7 +259,7 @@
     },
     {
       "id": "archotermopsidae", "rank": "family",
-      "notes": { "zh-CN": "温带湿木白蚁：无单眼、无囟、长尾须（4–7 节）、无真工蚁。", "en": "Temperate dampwood termites: no ocelli, no fontanelle, 4–7-seg. cerci, pseudergates." },
+      "notes": { "zh-CN": "温带湿木白蚁：无单眼、无囟、长尾须（4–7 节）、无真工蚁。", "en": "Temperate dampwood termites: no ocelli, no fontanelle, 4–7-seg. cerci, pseudergates.", "es": "Termitas de madera húmeda templadas: sin ocelos ni fontanela, cercos largos (4–7 artejos), sin obreras verdaderas." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["5", "4"], "ht_s_fontanelle_nasus": ["no_fontanelle"], "ht_s_pronotum": ["flat_narrow"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["long_cerci_or_black_eyes"], "ht_s_tibial_spurs": ["3_3_3"],
         "ht_a_tarsi": ["5", "4"], "ht_a_ocelli": ["absent"], "ht_a_fontanelle": ["absent"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["3_3_3"],
@@ -268,7 +268,7 @@
     },
     {
       "id": "hodotermopsidae", "rank": "family",
-      "notes": { "zh-CN": "东亚湿木白蚁（原白蚁属）：头宽扁近圆、无单眼无囟、尾须 4–6 节、跗节 4 节。", "en": "East Asian dampwood termite (Hodotermopsis): no ocelli/fontanelle, 4–6-seg. cerci, 4-seg. tarsi." },
+      "notes": { "zh-CN": "东亚湿木白蚁（原白蚁属）：头宽扁近圆、无单眼无囟、尾须 4–6 节、跗节 4 节。", "en": "East Asian dampwood termite (Hodotermopsis): no ocelli/fontanelle, 4–6-seg. cerci, 4-seg. tarsi.", "es": "Termitas de madera húmeda del este de Asia (género Hodotermopsis): cabeza ancha y aplanada, casi circular; sin ocelos ni fontanela; cercos de 4–6 artejos; tarsos de 4 artejos." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["no_fontanelle"], "ht_s_pronotum": ["flat_narrow"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["long_cerci_or_black_eyes"], "ht_s_tibial_spurs": ["3_3_3"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["absent"], "ht_a_fontanelle": ["absent"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["3_3_3"],
@@ -277,7 +277,7 @@
     },
     {
       "id": "hodotermitidae", "rank": "family",
-      "notes": { "zh-CN": "干旱区地面采食白蚁：兵蚁与真工蚁均具明显黑色复眼，无囟无单眼。", "en": "Harvester termites: soldiers & true workers with pigmented black compound eyes, no fontanelle/ocelli." },
+      "notes": { "zh-CN": "干旱区地面采食白蚁：兵蚁与真工蚁均具明显黑色复眼，无囟无单眼。", "en": "Harvester termites: soldiers & true workers with pigmented black compound eyes, no fontanelle/ocelli.", "es": "Termitas forrajeras de zonas áridas: soldado y obreras verdaderas con ojos compuestos negros bien visibles; sin fontanela ni ocelos." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["no_fontanelle"], "ht_s_pronotum": ["saddle", "flat_narrow"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["long_cerci_or_black_eyes"], "ht_s_tibial_spurs": ["3_3_3"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["absent"], "ht_a_fontanelle": ["absent"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["3_3_3"],
@@ -286,7 +286,7 @@
     },
     {
       "id": "stolotermitidae", "rank": "family",
-      "notes": { "zh-CN": "南半球湿木白蚁：无单眼、无囟、跗节 4 节、尾须 4–5 节，无真工蚁。", "en": "Southern-hemisphere dampwood termites: no ocelli/fontanelle, 4-seg. tarsi, 4–5-seg. cerci." },
+      "notes": { "zh-CN": "南半球湿木白蚁：无单眼、无囟、跗节 4 节、尾须 4–5 节，无真工蚁。", "en": "Southern-hemisphere dampwood termites: no ocelli/fontanelle, 4-seg. tarsi, 4–5-seg. cerci.", "es": "Termitas de madera húmeda del hemisferio sur: sin ocelos ni fontanela, tarsos de 4 artejos, cercos de 4–5 artejos, sin obreras verdaderas." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["no_fontanelle"], "ht_s_pronotum": ["flat_narrow", "flat_broad"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["long_cerci_or_black_eyes"], "ht_s_tibial_spurs": ["3_3_3", "3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["absent"], "ht_a_fontanelle": ["absent"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["3_3_3", "3_2_2"],
@@ -295,7 +295,7 @@
     },
     {
       "id": "kalotermitidae", "rank": "family",
-      "notes": { "zh-CN": "干木白蚁：无囟、有翅成虫具单眼、兵蚁前胸背板宽扁等于或宽于头、端距式 3:3:3、无真工蚁。", "en": "Drywood termites: no fontanelle, ocelli present, broad flat pronotum, 3:3:3 spurs, pseudergates." },
+      "notes": { "zh-CN": "干木白蚁：无囟、有翅成虫具单眼、兵蚁前胸背板宽扁等于或宽于头、端距式 3:3:3、无真工蚁。", "en": "Drywood termites: no fontanelle, ocelli present, broad flat pronotum, 3:3:3 spurs, pseudergates.", "es": "Termitas de madera seca: sin fontanela; alado con ocelos; pronoto del soldado ancho y plano, igual o más ancho que la cabeza; fórmula 3:3:3." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["no_fontanelle"], "ht_s_pronotum": ["flat_broad"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_3_3"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["absent"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_3_3"],
@@ -304,7 +304,7 @@
     },
     {
       "id": "stylotermitidae", "rank": "family",
-      "notes": { "zh-CN": "全目唯一跗节 3 节的科，具囟、端距式 3:2:2。", "en": "Unique 3-segmented tarsi across all castes; fontanelle present, 3:2:2 spurs." },
+      "notes": { "zh-CN": "全目唯一跗节 3 节的科，具囟、端距式 3:2:2。", "en": "Unique 3-segmented tarsi across all castes; fontanelle present, 3:2:2 spurs.", "es": "La única familia del orden con tarsos de 3 artejos; con fontanela; fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["3"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["flat_narrow"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["3"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -313,7 +313,7 @@
     },
     {
       "id": "termitogetonidae", "rank": "family",
-      "notes": { "zh-CN": "兵蚁头呈特征性心形且极扁平，全体密毛，前胸背板极窄（头宽之半）。", "en": "Distinctive cordate flattened soldier head, densely hairy, pronotum ~half head width." },
+      "notes": { "zh-CN": "兵蚁头呈特征性心形且极扁平，全体密毛，前胸背板极窄（头宽之半）。", "en": "Distinctive cordate flattened soldier head, densely hairy, pronotum ~half head width.", "es": "Cabeza del soldado característicamente cordiforme y muy aplanada, cuerpo densamente piloso; pronoto muy estrecho (la mitad de la anchura cefálica)." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["flat_narrow"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["2_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["2_2_2"],
@@ -322,7 +322,7 @@
     },
     {
       "id": "psammotermitidae", "rank": "family",
-      "notes": { "zh-CN": "沙白蚁与原鼻白蚁：具囟、前胸背板扁平、前翅鳞远大于后翅鳞、端距式 3:2:2。", "en": "Psammotermes & Prorhinotermes: fontanelle present, flat pronotum, large forewing scale, 3:2:2 spurs." },
+      "notes": { "zh-CN": "沙白蚁与原鼻白蚁：具囟、前胸背板扁平、前翅鳞远大于后翅鳞、端距式 3:2:2。", "en": "Psammotermes & Prorhinotermes: fontanelle present, flat pronotum, large forewing scale, 3:2:2 spurs.", "es": "Psammotermes y afines: con fontanela, pronoto plano, escama alar anterior mucho mayor que la posterior, fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["flat_narrow"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -331,7 +331,7 @@
     },
     {
       "id": "serritermitidae", "rank": "family",
-      "notes": { "zh-CN": "新热带特化类群：兵蚁上颚粗锯齿或带基沟，齿白蚁属工蚁/有翅成虫上颚端齿极伸长仅 1 缘齿。", "en": "Neotropical specialists: serrate soldier mandibles; Serritermes workers/alates with 1 marginal tooth." },
+      "notes": { "zh-CN": "新热带特化类群：兵蚁上颚粗锯齿或带基沟，齿白蚁属工蚁/有翅成虫上颚端齿极伸长仅 1 缘齿。", "en": "Neotropical specialists: serrate soldier mandibles; Serritermes workers/alates with 1 marginal tooth.", "es": "Grupo neotropical especializado: mandíbulas del soldado con dentado grueso o surco basal; en Serritermes el diente apical mandibular de obreras y alados es muy alargado…" },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["flat_narrow"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["2_2_2", "3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["1_tooth_elongate"], "ht_a_tibial_spurs": ["2_2_2"],
@@ -340,7 +340,7 @@
     },
     {
       "id": "heterotermitidae", "rank": "family",
-      "notes": { "zh-CN": "乳白蚁、异白蚁、散白蚁：具囟、前胸背板扁平窄于头、前翅鳞大于后翅鳞、端距式 3:2:2。", "en": "Coptotermes, Heterotermes, Reticulitermes: fontanelle, flat narrow pronotum, 3:2:2 spurs." },
+      "notes": { "zh-CN": "乳白蚁、异白蚁、散白蚁：具囟、前胸背板扁平窄于头、前翅鳞大于后翅鳞、端距式 3:2:2。", "en": "Coptotermes, Heterotermes, Reticulitermes: fontanelle, flat narrow pronotum, 3:2:2 spurs.", "es": "Coptotermes, Heterotermes y Reticulitermes: con fontanela, pronoto plano más estrecho que la cabeza, escama alar anterior mayor que la posterior, fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["flat_narrow"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -349,7 +349,7 @@
     },
     {
       "id": "rhinotermitidae", "rank": "family",
-      "notes": { "zh-CN": "狭义鼻白蚁科：多具二型兵蚁，囟前具纵沟延至伸长的双叉/刷毛上唇，端距式 3:2:2。", "en": "Rhinotermitidae s. str.: often dimorphic soldiers, fontanelle groove extending to elongate brush/forked labrum." },
+      "notes": { "zh-CN": "狭义鼻白蚁科：多具二型兵蚁，囟前具纵沟延至伸长的双叉/刷毛上唇，端距式 3:2:2。", "en": "Rhinotermitidae s. str.: often dimorphic soldiers, fontanelle groove extending to elongate brush/forked labrum.", "es": "Rhinotermitidae en sentido estricto: soldados a menudo dimórficos, con surco longitudinal frente a la fontanela que llega al labro bífido o cepillado y alargado; fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["flat_narrow", "saddle"], "ht_s_mandibles": ["biting_symmetric", "vestigial"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["large_fore_scale"], "ht_a_left_mandible": ["3_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -358,7 +358,7 @@
     },
     {
       "id": "macrotermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "培菌白蚁（大白蚁、土白蚁等）：常具大/小兵蚁，上唇常具透明端突，菌圃共生，端距式 3:2:2。", "en": "Fungus-growing termites (Macrotermes, Odontotermes, etc.): often dimorphic, 3:2:2 spurs." },
+      "notes": { "zh-CN": "培菌白蚁（大白蚁、土白蚁等）：常具大/小兵蚁，上唇常具透明端突，菌圃共生，端距式 3:2:2。", "en": "Fungus-growing termites (Macrotermes, Odontotermes, etc.): often dimorphic, 3:2:2 spurs.", "es": "Termitas cultivadoras de hongos (Macrotermes, Odontotermes, etc.): a menudo soldados mayores y menores, labro a menudo con punta apical transparente, simbiosis con el jardín de hongos; fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -367,7 +367,7 @@
     },
     {
       "id": "sphaerotermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "非洲单属亚科（圆球白蚁属）：构筑细菌梳，兵蚁矩形头、端距式 2:2:2。", "en": "Monotypic African subfamily (Sphaerotermes): bacterial combs, 2:2:2 spurs." },
+      "notes": { "zh-CN": "非洲单属亚科（圆球白蚁属）：构筑细菌梳，兵蚁矩形头、端距式 2:2:2。", "en": "Monotypic African subfamily (Sphaerotermes): bacterial combs, 2:2:2 spurs.", "es": "Subfamilia africana monotípica (Sphaerotermes): construye peines bacterianos; soldado de cabeza rectangular; fórmula 2:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["2_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["2_2_2"],
@@ -376,7 +376,7 @@
     },
     {
       "id": "foraminitermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "基干食土白蚁（3 属）：兵蚁具发达大囟孔或长毛，食土型工蚁。", "en": "Basal soil-feeding Termitidae (3 genera): distinct fontanelle, soil-feeding workers." },
+      "notes": { "zh-CN": "基干食土白蚁（3 属）：兵蚁具发达大囟孔或长毛，食土型工蚁。", "en": "Basal soil-feeding Termitidae (3 genera): distinct fontanelle, soil-feeding workers.", "es": "Termitas edáficas basales (3 géneros): soldado con fontanela grande desarrollada o setas largas; obreras edáficas." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["2_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["2_2_2"],
@@ -385,7 +385,7 @@
     },
     {
       "id": "apicotermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "绝大多数属无兵蚁（食土型，靠工蚁消化道肠瓣与前足胫节鉴定）；少数非洲属具厚头咬切兵蚁。", "en": "Mostly soldierless soil-feeders identified by worker gut/enteric valve; a few African genera have biting soldiers." },
+      "notes": { "zh-CN": "绝大多数属无兵蚁（食土型，靠工蚁消化道肠瓣与前足胫节鉴定）；少数非洲属具厚头咬切兵蚁。", "en": "Mostly soldierless soil-feeders identified by worker gut/enteric valve; a few African genera have biting soldiers.", "es": "La gran mayoría de los géneros carecen de soldado (edáficas, identificables por la válvula entérica de la obrera y la tibia anterior); unos pocos géneros africanos tienen soldados de cabeza gruesa y mandíbulas mordedoras." },
       "traits": {
         "ht_s_presence": ["soldierless", "present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["2_2_2", "3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["2_2_2", "3_2_2"],
@@ -394,7 +394,7 @@
     },
     {
       "id": "nasutitermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "最大象鼻兵亚科（81 属）：兵蚁具长象鼻喷胶防御、上颚极度退化，马鞍形前胸背板。", "en": "Largest nasute subfamily (81 genera): long chemical-spraying nasus, vestigial mandibles." },
+      "notes": { "zh-CN": "最大象鼻兵亚科（81 属）：兵蚁具长象鼻喷胶防御、上颚极度退化，马鞍形前胸背板。", "en": "Largest nasute subfamily (81 genera): long chemical-spraying nasus, vestigial mandibles.", "es": "La mayor subfamilia de soldados nasutos (81 géneros): el soldado defiende con un nasus largo que proyecta una secreción adhesiva y mandíbulas muy reducidas; pronoto acampanado." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["nasute_vestigial"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["vestigial"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["2_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["2_2_2"],
@@ -403,7 +403,7 @@
     },
     {
       "id": "syntermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "新热带特有亚科（22 属）：兵蚁同时具发达额管/象鼻与功能性上颚（少数退化）。", "en": "Neotropical endemic (22 genera): soldiers combine frontal tube/nasus with functional mandibles." },
+      "notes": { "zh-CN": "新热带特有亚科（22 属）：兵蚁同时具发达额管/象鼻与功能性上颚（少数退化）。", "en": "Neotropical endemic (22 genera): soldiers combine frontal tube/nasus with functional mandibles.", "es": "Subfamilia neotropical endémica (22 géneros): el soldado combina tubo frontal/nasus desarrollado con mandíbulas funcionales (reducidas en unos pocos)." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["nasus_with_mandibles", "nasute_vestigial"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric", "vestigial"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["2_2_2", "3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["2_2_2", "3_2_2"],
@@ -412,7 +412,7 @@
     },
     {
       "id": "microcerotermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "锯白蚁亚科（2 属）：兵蚁长方形头、镰刀状上颚内缘具粗密锯齿，食木型。", "en": "Microcerotermes & allies: rectangular soldier head, finely/coarsely serrate mandibles, wood-feeding." },
+      "notes": { "zh-CN": "锯白蚁亚科（2 属）：兵蚁长方形头、镰刀状上颚内缘具粗密锯齿，食木型。", "en": "Microcerotermes & allies: rectangular soldier head, finely/coarsely serrate mandibles, wood-feeding.", "es": "Subfamilia de Microcerotermes y Onkotermes (2 géneros): soldado de cabeza rectangular, mandíbulas falcadas de borde interno densamente aserrado; xilófagas." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -421,7 +421,7 @@
     },
     {
       "id": "amitermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "弓白蚁亚科（14 属）：兵蚁镰刀/钩状对称上颚常各具 1 枚尖齿，端距式 3:2:2。", "en": "Amitermes & allies (14 genera): curved symmetric mandibles typically with 1 sharp tooth, 3:2:2 spurs." },
+      "notes": { "zh-CN": "弓白蚁亚科（14 属）：兵蚁镰刀/钩状对称上颚常各具 1 枚尖齿，端距式 3:2:2。", "en": "Amitermes & allies (14 genera): curved symmetric mandibles typically with 1 sharp tooth, 3:2:2 spurs.", "es": "Subfamilia de Amitermes y afines (14 géneros): mandíbulas del soldado falcadas o ganchudas, simétricas, a menudo con 1 diente agudo cada una; fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -430,7 +430,7 @@
     },
     {
       "id": "cylindrotermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "圆筒白蚁亚科（2 属）：兵蚁极长圆筒形头壳、短粗啃咬上颚、端距式 3:2:2。", "en": "Cylindrotermes & Cephalotermes: elongate cylindrical soldier head, stout biting mandibles, 3:2:2 spurs." },
+      "notes": { "zh-CN": "圆筒白蚁亚科（2 属）：兵蚁极长圆筒形头壳、短粗啃咬上颚、端距式 3:2:2。", "en": "Cylindrotermes & Cephalotermes: elongate cylindrical soldier head, stout biting mandibles, 3:2:2 spurs.", "es": "Subfamilia de Cylindrotermes y afines (2 géneros): cápsula cefálica del soldado muy alargada y cilíndrica, mandíbulas cortas y gruesas; fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -439,7 +439,7 @@
     },
     {
       "id": "engelitermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "非洲单属亚科（恩格尔白蚁属）：小型“白肠”兵蚁、触角 12 节、端距式 2:2:2。", "en": "Monotypic African subfamily (Engelitermes): tiny white-gutted soldiers, 12-seg. antennae, 2:2:2 spurs." },
+      "notes": { "zh-CN": "非洲单属亚科（恩格尔白蚁属）：小型“白肠”兵蚁、触角 12 节、端距式 2:2:2。", "en": "Monotypic African subfamily (Engelitermes): tiny white-gutted soldiers, 12-seg. antennae, 2:2:2 spurs.", "es": "Subfamilia africana monotípica (Engelitermes): soldado pequeño de «intestino blanco», antenas de 12 artejos, fórmula 2:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["2_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["2_2_2"],
@@ -448,7 +448,7 @@
     },
     {
       "id": "protohamitermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "东南亚稀有亚科（2 属）：无兵蚁或极罕见，端距式 3:2:2。", "en": "Rare SE Asian subfamily (2 genera): soldierless or very rare, 3:2:2 spurs." },
+      "notes": { "zh-CN": "东南亚稀有亚科（2 属）：无兵蚁或极罕见，端距式 3:2:2。", "en": "Rare SE Asian subfamily (2 genera): soldierless or very rare, 3:2:2 spurs.", "es": "Subfamilia rara del sudeste asiático (2 géneros): sin soldado o muy raro; fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["soldierless", "present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -457,7 +457,7 @@
     },
     {
       "id": "cubitermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "非洲食土白蚁核心亚科（28 属）：兵蚁多具双叉上唇与长咬切/弹击上颚，端距式 3:2:2。", "en": "Afrotropical soil-feeders (28 genera): forked labrum, slashing or snapping mandibles, 3:2:2 spurs." },
+      "notes": { "zh-CN": "非洲食土白蚁核心亚科（28 属）：兵蚁多具双叉上唇与长咬切/弹击上颚，端距式 3:2:2。", "en": "Afrotropical soil-feeders (28 genera): forked labrum, slashing or snapping mandibles, 3:2:2 spurs.", "es": "Subfamilia núcleo de las termitas edáficas africanas (28 géneros): el soldado suele tener labro bífido y mandíbulas largas mordedoras o chasqueadoras; fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric", "snapping_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -466,7 +466,7 @@
     },
     {
       "id": "forficulitermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "非洲单属亚科（剪白蚁属）：兵蚁上唇具两枚侧尖角与凸出中叶、直细长咬切上颚。", "en": "Monotypic African subfamily (Forficulitermes): trilobed labrum, slender biting mandibles." },
+      "notes": { "zh-CN": "非洲单属亚科（剪白蚁属）：兵蚁上唇具两枚侧尖角与凸出中叶、直细长咬切上颚。", "en": "Monotypic African subfamily (Forficulitermes): trilobed labrum, slender biting mandibles.", "es": "Subfamilia africana monotípica (Forficulitermes): labro del soldado con dos puntas laterales y lóbulo medio saliente, mandíbulas rectas, finas y largas de tipo mordedor." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -475,7 +475,7 @@
     },
     {
       "id": "crepititermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "新热带单属亚科（响白蚁属）：兵蚁额部平坦、对称细长弹击上颚、端距式 2:2:2。", "en": "Monotypic Neotropical subfamily (Crepititermes): flat frons, symmetric snapping mandibles, 2:2:2 spurs." },
+      "notes": { "zh-CN": "新热带单属亚科（响白蚁属）：兵蚁额部平坦、对称细长弹击上颚、端距式 2:2:2。", "en": "Monotypic Neotropical subfamily (Crepititermes): flat frons, symmetric snapping mandibles, 2:2:2 spurs.", "es": "Subfamilia neotropical monotípica (Crepititermes): frente del soldado plana, mandíbulas simétricas finas y largas de tipo chasqueador; fórmula 2:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["snapping_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["2_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["2_2_2"],
@@ -484,7 +484,7 @@
     },
     {
       "id": "neocapritermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "新热带扭颚弹击亚科（3 属）：兵蚁无额突、强烈不对称扭颚，工蚁食木型。", "en": "Neotropical asymmetric snappers (3 genera): no frontal projection, wood-feeding workers." },
+      "notes": { "zh-CN": "新热带扭颚弹击亚科（3 属）：兵蚁无额突、强烈不对称扭颚，工蚁食木型。", "en": "Neotropical asymmetric snappers (3 genera): no frontal projection, wood-feeding workers.", "es": "Subfamilia neotropical de mandíbulas torsionadas (3 géneros): sin saliente frontal, mandíbulas muy asimétricas y torsionadas; obreras xilófagas." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["snapping_asymmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2", "2_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2", "2_2_2"],
@@ -493,7 +493,7 @@
     },
     {
       "id": "mirocapritermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "东洋/旧热带扭颚弹击亚科（14 属）：兵蚁具强烈不对称扭颚，多数具额突，食土型。", "en": "Oriental/Paleotropical asymmetric snappers (14 genera): twisted mandibles, often with frontal projection." },
+      "notes": { "zh-CN": "东洋/旧热带扭颚弹击亚科（14 属）：兵蚁具强烈不对称扭颚，多数具额突，食土型。", "en": "Oriental/Paleotropical asymmetric snappers (14 genera): twisted mandibles, often with frontal projection.", "es": "Subfamilia de mandíbulas torsionadas del Viejo Mundo y región oriental (14 géneros): mandíbulas muy asimétricas, la mayoría con saliente frontal; edáficas." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["snapping_asymmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -502,7 +502,7 @@
     },
     {
       "id": "promirotermitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "非洲对称弹击亚科（2 属）：兵蚁具额突与细长对称弹击上颚，端距式 3:2:2。", "en": "Afrotropical symmetric snappers (2 genera): frontal projection, long symmetric snapping mandibles." },
+      "notes": { "zh-CN": "非洲对称弹击亚科（2 属）：兵蚁具额突与细长对称弹击上颚，端距式 3:2:2。", "en": "Afrotropical symmetric snappers (2 genera): frontal projection, long symmetric snapping mandibles.", "es": "Subfamilia africana de mandíbulas simétricas (2 géneros): saliente frontal y mandíbulas finas y largas simétricas de tipo chasqueador; fórmula 3:2:2." },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["snapping_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2"],
@@ -511,7 +511,7 @@
     },
     {
       "id": "termitinae", "rank": "subfamily", "family_id": "termitidae",
-      "notes": { "zh-CN": "狭义白蚁亚科（23 属）：兵蚁多具额角/额突与对称弹击上颚（少数咬切或不对称），食木或食土。", "en": "Termitinae s. str. (23 genera): mostly symmetric snappers with frontal projection, wood/soil feeders." },
+      "notes": { "zh-CN": "狭义白蚁亚科（23 属）：兵蚁多具额角/额突与对称弹击上颚（少数咬切或不对称），食木或食土。", "en": "Termitinae s. str. (23 genera): mostly symmetric snappers with frontal projection, wood/soil feeders.", "es": "Termitinae en sentido estricto (23 géneros): soldado a menudo con cuerno frontal o saliente y mandíbulas simétricas de tipo chasqueador (algunas mordedoras o asimétricas)…" },
       "traits": {
         "ht_s_presence": ["present"], "ht_s_tarsi": ["4"], "ht_s_fontanelle_nasus": ["pore_only"], "ht_s_pronotum": ["saddle"], "ht_s_mandibles": ["snapping_symmetric", "snapping_asymmetric", "biting_symmetric"], "ht_s_eyes_cerci": ["short_cerci_2seg"], "ht_s_tibial_spurs": ["3_2_2", "2_2_2"],
         "ht_a_tarsi": ["4"], "ht_a_ocelli": ["present"], "ht_a_fontanelle": ["present"], "ht_a_wings": ["subequal_scales"], "ht_a_left_mandible": ["2_teeth"], "ht_a_tibial_spurs": ["3_2_2", "2_2_2"],

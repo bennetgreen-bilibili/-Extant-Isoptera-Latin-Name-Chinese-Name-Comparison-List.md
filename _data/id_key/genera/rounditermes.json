@@ -6,7 +6,8 @@
     "S0060"
   ],
   "notes": {
-    "zh-CN": "兵蚁头深褐圆形长宽相等、触角水平后不缢缩、鼻锥形略上翘；触角恒 14 节"
+    "zh-CN": "兵蚁头深褐圆形长宽相等、触角水平后不缢缩、鼻锥形略上翘；触角恒 14 节",
+    "es": "Cabeza del soldado pardo oscura, circular y de longitud igual a la anchura; sin constricción tras las antenas horizontales; nasus cónico y algo curvado hacia arriba; antenas siempre de 14 artejos"
   },
   "traits": {
     "s_head_shape": [

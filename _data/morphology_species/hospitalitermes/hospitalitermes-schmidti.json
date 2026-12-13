@@ -3,11 +3,13 @@
  "sections": [
   {
    "label": "兵蚁",
-   "text": "头除头顶外红褐色；头顶、颊部及额瘤（rostral hump）周围略浅；触角、基节、腿节褐色；腹板、胫节与跗节浅褐色；背板深褐色。头顶一对刚毛，额后方一对，额上 1–2 根；前胸背板边缘具极短刚毛；背板具短而散布的刚毛；腹板具长刚毛。头形如原图；侧面观中度凹入，额瘤略显；额（rostrum）较短。触角 14 节；第 2 节长为第 3 节之半，第 3 节略长于第 4 节。前胸背板宽近于长的两倍；前缘中度凸。量度（10 头兵蚁，单位毫米；范围／均值）：头长（含额）1.62–1.82／1.76；头宽 1.09–1.19／1.15；额长（自额端至基部下方最内点、沿额轴量）0.50–0.58／0.55；前胸背板长 0.31–0.36／0.34；前胸背板宽 0.63–0.67／0.64。"
+   "text": "头除头顶外红褐色；头顶、颊部及额瘤（rostral hump）周围略浅；触角、基节、腿节褐色；腹板、胫节与跗节浅褐色；背板深褐色。头顶一对刚毛，额后方一对，额上 1–2 根；前胸背板边缘具极短刚毛；背板具短而散布的刚毛；腹板具长刚毛。头形如原图；侧面观中度凹入，额瘤略显；额（rostrum）较短。触角 14 节；第 2 节长为第 3 节之半，第 3 节略长于第 4 节。前胸背板宽近于长的两倍；前缘中度凸。量度（10 头兵蚁，单位毫米；范围／均值）：头长（含额）1.62–1.82／1.76；头宽 1.09–1.19／1.15；额长（自额端至基部下方最内点、沿额轴量）0.50–0.58／0.55；前胸背板长 0.31–0.36／0.34；前胸背板宽 0.63–0.67／0.64。",
+   "es": "Cabeza pardo rojiza excepto el vértice; vértice, mejillas y alrededores de la protuberancia rostral (rostral hump) algo más claros; antena, coxa y fémur pardos; esternitos, tibia y tarso pardo claro; tergitos pardo oscuro. Un par de setas en el vértice, un par detrás de la frente, 1–2 sobre la frente; márgenes del pronoto con setas muy cortas; tergitos con setas cortas y dispersas; esternitos con setas largas. Forma de la cabeza como en la figura original; en vista lateral moderadamente cóncava, protuberancia rostral apenas marcada; rostro (rostrum) corto. Antena de 14 artejos; artejo 2 de longitud igual a la mitad del 3, artejo 3 algo más largo que el 4. Pronoto de anchura cercana al doble de su longitud; margen anterior moderadamente convexo. Medidas (10 soldados, en mm; intervalo / media): longitud de la cabeza incluido el rostro 1,62–1,82 / 1,76; anchura de la cabeza 1,09–1,19 / 1,15; longitud del rostro (medida desde el ápice del rostro hasta el punto más interno por debajo de la base, a lo largo del eje del rostro) 0,50–0,58 / 0,55; longitud del pronoto 0,31–0,36 / 0,34; anchura del pronoto 0,63–0,67 / 0,64."
   },
   {
    "label": "鉴别要点",
-   "text": "与马来半岛的 H. rufus 相近，区别在于：额较粗；第 3 与第 4 触角节的相对长度不同（H. rufus 第 3 节与第 4 节等长）；前胸背板前缘凸度略小。锡兰的 H. monoceros 亦相近，但体色与触角节长度不同。"
+   "text": "与马来半岛的 H. rufus 相近，区别在于：额较粗；第 3 与第 4 触角节的相对长度不同（H. rufus 第 3 节与第 4 节等长）；前胸背板前缘凸度略小。锡兰的 H. monoceros 亦相近，但体色与触角节长度不同。",
+   "es": "Afín a H. rufus de la península de Malaca, de la que se distingue por: rostro más grueso; longitud relativa de los artejos antenales 3 y 4 distinta (en H. rufus el artejo 3 es tan largo como el 4); convexidad del margen anterior del pronoto algo menor. H. monoceros de Ceilán también es afín, pero difieren el color del cuerpo y la longitud de los artejos antenales."
   }
  ],
  "note": "据 Ahmad 1947 改写。窗口开头第 6–9 行是上一物种的采集记录，第 30–48 行与散落于第 62–117 行的数字是上一物种的量度表（双栏 OCR 交错，无表头对应），均非本种；本种量度表在 Fig. 3 图注之后（第 137–157 行）。OCR：「ineluding」为 including，「0 50-0.58」「0 31-0 36」「0 48-0.53」为小数点错位，按 0.50–0.58、0.31–0.36、0.48–0.53 照录。模式产地：Lembeh Island, north Celebes，1929-06-22，K. P. Schmidt 采。作者与刊名依同批卡片记录（newtermitesfromno13ahma）与页眉 AMERICAN MUSEUM NOVITATES [No. 1342] 著录。",

@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁二型（个别三型）、头宽圆宽大于长、象鼻黄色带褐、上颚尖刺极小；大兵触角 13 节小兵 12 节"
+    "zh-CN": "兵蚁二型（个别三型）、头宽圆宽大于长、象鼻黄色带褐、上颚尖刺极小；大兵触角 13 节小兵 12 节",
+    "es": "Soldado dimórfico (a veces trimórfico); cabeza ancha y redondeada, más ancha que larga; nasus amarillo pardusco; mandíbulas con espina apical diminuta; antenas de 13 artejos en el soldado mayor y de 12 en el menor"
   },
   "traits": {
     "s_head_shape": [

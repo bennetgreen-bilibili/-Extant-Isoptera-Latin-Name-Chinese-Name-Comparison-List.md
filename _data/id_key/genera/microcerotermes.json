@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头壳长方形厚实、上颚长镰刀状内缘锯齿；有翅成虫单眼与复眼稍有距离、端距 3:2:2"
+    "zh-CN": "兵蚁头壳长方形厚实、上颚长镰刀状内缘锯齿；有翅成虫单眼与复眼稍有距离、端距 3:2:2",
+    "es": "Cápsula cefálica del soldado rectangular y maciza; mandíbulas largas, falcadas y de borde interno aserrado; alado con ocelos algo separados de los ojos; espolones 3:2:2"
   },
   "traits": {
     "s_head_shape": [

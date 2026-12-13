@@ -6,7 +6,8 @@
     "S0101"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚弯曲、通常短于头长，基部内缘光滑"
+    "zh-CN": "兵蚁上颚弯曲、通常短于头长，基部内缘光滑",
+    "es": "Mandíbulas del soldado curvadas, por lo general más cortas que la cabeza y de borde interno basal liso"
   },
   "traits": {
     "s_mandible_form": [

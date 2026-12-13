@@ -3,19 +3,23 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "原文（Hill 1942）以 Eutermes walkeri 为名发表，模式产地悉尼。有翅成虫与 E. graveolus 近缘，体稍大、有时较暗、翅明显较长；兵蚁与 E. graveolus 相似而体较大、喙明显较长（约为整个头长的五分之二）且基部较宽。种名纪念 Francis Walker。"
+   "text": "原文（Hill 1942）以 Eutermes walkeri 为名发表，模式产地悉尼。有翅成虫与 E. graveolus 近缘，体稍大、有时较暗、翅明显较长；兵蚁与 E. graveolus 相似而体较大、喙明显较长（约为整个头长的五分之二）且基部较宽。种名纪念 Francis Walker。",
+   "es": "El original (Hill 1942) fue descrito bajo el nombre Eutermes walkeri, con localidad típica Sydney. El alado es afín a E. graveolus, algo mayor, a veces más oscuro y con alas marcadamente más largas; el soldado se asemeja a E. graveolus pero es mayor, con el naso marcadamente más largo (unos dos quintos de la longitud total de la cabeza) y de base más ancha. El nombre específico honra a Francis Walker."
   },
   {
    "label": "有翅成虫",
-   "text": "与 E. graveolus 近缘，区别在于体稍大、有时较暗，翅明显较长。后唇基长大于宽之半。量度：具翅长 16.00—20.00；去翅长 8.00—9.50；头长（至唇基前缘）1.68—1.87；头长（至额唇基缝）1.06—1.21；头宽 1.50—1.60；复眼最大直径 0.57—0.62；单眼长 0.15—0.18；前胸背板长 0.73—0.84；前胸背板宽 1.37—1.46；前翅长 14.50—17.50；前翅宽 4.33—4.50。"
+   "text": "与 E. graveolus 近缘，区别在于体稍大、有时较暗，翅明显较长。后唇基长大于宽之半。量度：具翅长 16.00—20.00；去翅长 8.00—9.50；头长（至唇基前缘）1.68—1.87；头长（至额唇基缝）1.06—1.21；头宽 1.50—1.60；复眼最大直径 0.57—0.62；单眼长 0.15—0.18；前胸背板长 0.73—0.84；前胸背板宽 1.37—1.46；前翅长 14.50—17.50；前翅宽 4.33—4.50。",
+   "es": "Afín a E. graveolus, del que difiere por ser algo mayor, a veces más oscuro y con alas marcadamente más largas. Postclípeo con longitud superior a la mitad de la anchura. Medidas: longitud con alas 16,00–20,00; longitud sin alas 8,00–9,50; longitud de la cabeza (hasta el borde anterior del clípeo) 1,68–1,87; longitud de la cabeza (hasta la sutura clípeo-frontal) 1,06–1,21; anchura de la cabeza 1,50–1,60; diámetro máximo del ojo compuesto 0,57–0,62; longitud del ocelo 0,15–0,18; longitud del pronoto 0,73–0,84; anchura del pronoto 1,37–1,46; longitud del ala anterior 14,50–17,50; anchura del ala anterior 4,33–4,50."
   },
   {
    "label": "兵蚁",
-   "text": "与 E. graveolus 相似，区别在于体较大，喙明显较长（约为整个头长的五分之二）且基部较宽（Figs. 226、227）。体大小变异甚大，最小与最大个体常出现于同一系列。头具许多长短毛。上颚具长尖。量度：全长 5.00—7.00；头长（至喙端）1.83—2.32；头宽 1.06—1.46；前胸背板宽 0.55—0.93。"
+   "text": "与 E. graveolus 相似，区别在于体较大，喙明显较长（约为整个头长的五分之二）且基部较宽（Figs. 226、227）。体大小变异甚大，最小与最大个体常出现于同一系列。头具许多长短毛。上颚具长尖。量度：全长 5.00—7.00；头长（至喙端）1.83—2.32；头宽 1.06—1.46；前胸背板宽 0.55—0.93。",
+   "es": "Semejante a E. graveolus, del que difiere por ser mayor, con el naso marcadamente más largo (unos dos quintos de la longitud total de la cabeza) y de base más ancha (Figs. 226, 227). El tamaño varía mucho, y los individuos menor y mayor suelen aparecer en la misma serie. Cabeza con muchos pelos largos y cortos. Mandíbulas con un diente apical largo y agudo. Medidas: longitud total 5,00–7,00; longitud de la cabeza (hasta el ápice del naso) 1,83–2,32; anchura de la cabeza 1,06–1,46; anchura del pronoto 0,55–0,93."
   },
   {
    "label": "工蚁",
-   "text": "头顶红褐至栗褐色，两侧各具一条从中部向后延伸的模糊淡线；头侧、额及后唇基黄色；上唇较后唇基淡。触角 14 节；第 3 节长于第 2、5 节；第 4 节最短；第 5 节稍短于第 6 节。后唇基长小于宽之半。量度：全长 6.00—6.25；头长（至唇基前缘）1.87；头长（至额唇基缝）1.10；头宽 1.50；前胸背板宽 0.88。"
+   "text": "头顶红褐至栗褐色，两侧各具一条从中部向后延伸的模糊淡线；头侧、额及后唇基黄色；上唇较后唇基淡。触角 14 节；第 3 节长于第 2、5 节；第 4 节最短；第 5 节稍短于第 6 节。后唇基长小于宽之半。量度：全长 6.00—6.25；头长（至唇基前缘）1.87；头长（至额唇基缝）1.10；头宽 1.50；前胸背板宽 0.88。",
+   "es": "Vértice de la cabeza pardo rojizo a pardo castaño, con una línea clara difusa a cada lado que se extiende desde la mitad hacia atrás; lados de la cabeza, frente y postclípeo amarillos; labro más claro que el postclípeo. Antena de 14 artejos; artejo 3 más largo que el 2 y que el 5; artejo 4 el más corto; artejo 5 algo más corto que el 6. Longitud del postclípeo inferior a la mitad de su anchura. Medidas: longitud total 6,00–6,25; longitud de la cabeza (hasta el borde anterior del clípeo) 1,87; longitud de la cabeza (hasta la sutura clípeo-frontal) 1,10; anchura de la cabeza 1,50; anchura del pronoto 0,88."
   }
  ],
  "sources": [

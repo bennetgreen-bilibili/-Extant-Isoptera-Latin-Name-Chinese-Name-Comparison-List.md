@@ -7,7 +7,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头近长方形，两侧稍平行；上颚粗壮，基部宽大，内缘中部各一枚明显齿尖；触角十四节；前胸背板马鞍状，跗节四节，尾须二节。"
+    "zh-CN": "兵蚁头近长方形，两侧稍平行；上颚粗壮，基部宽大，内缘中部各一枚明显齿尖；触角十四节；前胸背板马鞍状，跗节四节，尾须二节。",
+    "es": "Cabeza del soldado subrectangular, lados algo paralelos; mandíbulas gruesas de base ancha, con un diente evidente en la mitad del borde interno de cada una; antenas de 14 artejos; pronoto acampanado; tarsos de 4 artejos; cercos de 2 artejos"
   },
   "traits": {
     "w_soldier_caste": [

@@ -6,7 +6,8 @@
     "S0068"
   ],
   "notes": {
-    "zh-CN": "兵蚁头近长方形、鼻圆锥形中等大小；工蚁触角 13 或 14 节"
+    "zh-CN": "兵蚁头近长方形、鼻圆锥形中等大小；工蚁触角 13 或 14 节",
+    "es": "Cabeza del soldado subrectangular; nasus cónico de tamaño medio; antenas de la obrera de 13 o 14 artejos"
   },
   "traits": {
     "s_head_shape": [

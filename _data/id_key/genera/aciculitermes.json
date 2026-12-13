@@ -6,7 +6,8 @@
     "S0081"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚完全无端尖，头自鼻端至头顶侧轮廓近平直；工蚁左颚指数 0.73"
+    "zh-CN": "兵蚁上颚完全无端尖，头自鼻端至头顶侧轮廓近平直；工蚁左颚指数 0.73",
+    "es": "Mandíbulas del soldado sin punta apical; perfil cefálico lateral casi recto del nasus al vértice; índice mandibular izquierdo de la obrera 0,73"
   },
   "traits": {
     "s_mandible_form": [

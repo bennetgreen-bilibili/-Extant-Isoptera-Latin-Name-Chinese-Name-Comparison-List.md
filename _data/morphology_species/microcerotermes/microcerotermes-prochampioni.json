@@ -3,11 +3,13 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁头壳近矩形，两侧向前略扩展；触角13节，第3节最短且远短于第2节；上唇宽大于长，前缘端部宽圆；上颚长而细，粗锯齿状，端部微内弯；后颏棒状，腰部近后缘；前胸背板鞍形，前缘具不明显凹口。"
+   "text": "兵蚁头壳近矩形，两侧向前略扩展；触角13节，第3节最短且远短于第2节；上唇宽大于长，前缘端部宽圆；上颚长而细，粗锯齿状，端部微内弯；后颏棒状，腰部近后缘；前胸背板鞍形，前缘具不明显凹口。",
+   "es": "Cápsula cefálica del soldado casi rectangular, con los lados ligeramente dilatados hacia delante; antena de 13 artejos, el 3.º el más corto y mucho más corto que el 2.º; labro más ancho que largo, con el extremo del borde anterior ampliamente redondeado; mandíbulas largas y delgadas, con dentición gruesa, ápice ligeramente curvado hacia dentro; postmentón en forma de bastón, con la cintura próxima al borde posterior; pronoto en silla de montar, con el borde anterior provisto de una escotadura poco manifiesta."
   },
   {
    "label": "兵蚁",
-   "text": "头淡褐色带红；触角黄褐色；上颚深红褐色；前胸背板淡黄色；腹部黄白色。头具少量散刚毛；前胸背板边缘与体部有少量毛。头壳近矩形，两侧向前略扩展（至上颚基部1.44-1.54 mm，最大宽0.89-0.96 mm）。触角13节；第3节最短，远短于第2节。上唇宽大于长，前缘端部宽圆。上颚长而细，粗锯齿状，端部微内弯（左上颚长1.03-1.07 mm）。后颏棒状，腰部近后缘（长0.82 mm，最大宽0.32-0.35 mm，腰部宽0.18-0.20 mm）。前胸背板鞍形；前缘具不明显凹口，后缘平直或微凹（长0.30-0.32 mm，宽0.57-0.65 mm）。"
+   "text": "头淡褐色带红；触角黄褐色；上颚深红褐色；前胸背板淡黄色；腹部黄白色。头具少量散刚毛；前胸背板边缘与体部有少量毛。头壳近矩形，两侧向前略扩展（至上颚基部1.44-1.54 mm，最大宽0.89-0.96 mm）。触角13节；第3节最短，远短于第2节。上唇宽大于长，前缘端部宽圆。上颚长而细，粗锯齿状，端部微内弯（左上颚长1.03-1.07 mm）。后颏棒状，腰部近后缘（长0.82 mm，最大宽0.32-0.35 mm，腰部宽0.18-0.20 mm）。前胸背板鞍形；前缘具不明显凹口，后缘平直或微凹（长0.30-0.32 mm，宽0.57-0.65 mm）。",
+   "es": "Cabeza pardo claro con tinte rojizo; antena pardo amarillenta; mandíbulas pardo rojizo oscuro; pronoto amarillo pálido; abdomen blanco amarillento. Cabeza con escasas setas dispersas; bordes del pronoto y resto del cuerpo con pocas sedas. Cápsula cefálica casi rectangular, con los lados ligeramente dilatados hacia delante (hasta la base de las mandíbulas 1,44–1,54 mm, anchura máxima 0,89–0,96 mm). Antena de 13 artejos; el 3.º el más corto, mucho más corto que el 2.º. Labro más ancho que largo, con el extremo del borde anterior ampliamente redondeado. Mandíbulas largas y delgadas, con dentición gruesa, ápice ligeramente curvado hacia dentro (longitud de la mandíbula izquierda 1,03–1,07 mm). Postmentón en forma de bastón, con la cintura próxima al borde posterior (longitud 0,82 mm, anchura máxima 0,32–0,35 mm, anchura de la cintura 0,18–0,20 mm). Pronoto en silla de montar; borde anterior con una escotadura poco manifiesta, borde posterior recto o débilmente escotado (longitud 0,30–0,32 mm, anchura 0,57–0,65 mm)."
   }
  ],
  "note": "据 Chhotani (1997)《印度动物志》等翅目第160条种级描述改写；原文英文；仅知兵蚁，原文记有翅成虫未明，缺工蚁与若虫；删去异名表、文献引证、图号与分布记录。",

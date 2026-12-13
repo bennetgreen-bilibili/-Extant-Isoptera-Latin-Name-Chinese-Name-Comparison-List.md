@@ -3,11 +3,13 @@
   "sections": [
     {
       "label": "兵蚁",
-      "text": "头粗壮；额面深色几近黑色，向头顶渐变为铁锈橙至橙黄。额面与后唇基面相交 43—50°，无脊，仅有退化皱褶。上颚向上弯，齿系强，左上颚大于右上颚；颚基隆起明显。眼点无色素。触角第三节大于第二节与第四节且已骨化。前胸背板宽几与头宽相等。腿节粗、短而壮。胫节距式 3:3:3。"
+      "text": "头粗壮；额面深色几近黑色，向头顶渐变为铁锈橙至橙黄。额面与后唇基面相交 43—50°，无脊，仅有退化皱褶。上颚向上弯，齿系强，左上颚大于右上颚；颚基隆起明显。眼点无色素。触角第三节大于第二节与第四节且已骨化。前胸背板宽几与头宽相等。腿节粗、短而壮。胫节距式 3:3:3。",
+      "es": "Cápsula cefálica robusta; superficie frontal oscura, casi negra, que se transforma gradualmente hacia el vértice en naranja herrumbroso a amarillo anaranjado. La superficie frontal forma con la del postclípeo un ángulo de 43–50°, sin crestas, sólo con arrugas reducidas. Mandíbulas curvadas hacia arriba, dentición fuerte, mandíbula izquierda mayor que la derecha; elevación de la base mandibular evidente. Puntos oculares sin pigmento. Artejo 3.º de la antena mayor que el 2.º y el 4.º, y ya esclerotizado. Anchura del pronoto casi igual a la de la cápsula cefálica. Fémures gruesos, cortos y robustos. Fórmula de espolones tibiales 3:3:3."
     },
     {
       "label": "兵蚁",
-      "text": "量度（10 头，单位 mm，均值±标准差，范围）：头长至上颚端 3.36±0.23（3.05—3.80）；头长至额角 2.23±0.09（2.10—2.35）；额缘宽 0.93±0.11（0.75—1.10）；颊角外跨 1.41±0.11（1.20—1.60）；头宽最大 1.52±0.09（1.30—1.65）；头高不含后颏 1.24±0.08（1.10—1.40）；前胸背板最大宽 1.46±0.13（1.20—1.55）；前胸背板最大长 0.90±0.08（0.80—1.00）；左上颚长（颚端至腹关节）1.28±0.08（1.15—1.40）；体全长 7.88±0.60（7.00—8.80）；触角节数 12±0.9（11—14）。"
+      "text": "量度（10 头，单位 mm，均值±标准差，范围）：头长至上颚端 3.36±0.23（3.05—3.80）；头长至额角 2.23±0.09（2.10—2.35）；额缘宽 0.93±0.11（0.75—1.10）；颊角外跨 1.41±0.11（1.20—1.60）；头宽最大 1.52±0.09（1.30—1.65）；头高不含后颏 1.24±0.08（1.10—1.40）；前胸背板最大宽 1.46±0.13（1.20—1.55）；前胸背板最大长 0.90±0.08（0.80—1.00）；左上颚长（颚端至腹关节）1.28±0.08（1.15—1.40）；体全长 7.88±0.60（7.00—8.80）；触角节数 12±0.9（11—14）。",
+      "es": "Medidas (10 ejemplares; mm; media ± desviación estándar; intervalo): longitud de la cabeza hasta el ápice de la mandíbula 3,36 ± 0,23 (3,05—3,80); longitud de la cabeza hasta el cuerno frontal 2,23 ± 0,09 (2,10—2,35); anchura del margen frontal 0,93 ± 0,11 (0,75—1,10); distancia entre los ángulos genales 1,41 ± 0,11 (1,20—1,60); anchura máxima de la cabeza 1,52 ± 0,09 (1,30—1,65); altura de la cabeza sin el postmentón 1,24 ± 0,08 (1,10—1,40); anchura máxima del pronoto 1,46 ± 0,13 (1,20—1,55); longitud máxima del pronoto 0,90 ± 0,08 (0,80—1,00); longitud de la mandíbula izquierda (del ápice a la articulación ventral) 1,28 ± 0,08 (1,15—1,40); longitud total del cuerpo 7,88 ± 0,60 (7,00—8,80); número de artejos antenales 12 ± 0,9 (11—14)."
     }
   ],
   "sources": [

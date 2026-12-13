@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁分大、小二型，头宽圆宽大于长，象鼻圆管状端部微翘、鼻基两侧各一小突起，触角窝后不收缩，上颚端齿钝而不显；触角 13–14 节，端距 2:2:2"
+    "zh-CN": "兵蚁分大、小二型，头宽圆宽大于长，象鼻圆管状端部微翘、鼻基两侧各一小突起，触角窝后不收缩，上颚端齿钝而不显；触角 13–14 节，端距 2:2:2",
+    "es": "Soldado con dos clases de tamaño; cabeza ancha y redondeada, más ancha que larga; nasus tubular redondeado, algo curvado en la punta y con un pequeño tubérculo a cada lado de su base; sin constricción tras las fosas antenales; diente apical mandibular romo y poco visible; antenas de 13–14 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

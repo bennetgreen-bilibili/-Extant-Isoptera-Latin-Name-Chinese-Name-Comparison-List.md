@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头卵圆形前部略窄、上颚细长内弯；触角 15–17 节"
+    "zh-CN": "兵蚁头卵圆形前部略窄、上颚细长内弯；触角 15–17 节",
+    "es": "Cabeza del soldado ovalada, algo estrechada en la parte anterior; mandíbulas finas y largas, curvadas hacia dentro; antenas de 15–17 artejos"
   },
   "traits": {
     "s_head_shape": [

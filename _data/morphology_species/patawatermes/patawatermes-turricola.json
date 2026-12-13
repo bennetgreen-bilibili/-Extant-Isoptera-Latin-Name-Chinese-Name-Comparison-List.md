@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "工蚁",
-      "text": "头被约 100 根长刚毛。肠瓣（enteric valve）垫具硬化附属物，由六簇组成，每簇约 20 根中等大小的刺。"
+      "text": "头被约 100 根长刚毛。肠瓣（enteric valve）垫具硬化附属物，由六簇组成，每簇约 20 根中等大小的刺。",
+      "es": "Cabeza con unas 100 setas largas. Los cojines de la válvula entérica (enteric valve) tienen apéndices esclerotizados, en seis grupos de unas 20 espinas de tamaño medio cada uno."
     },
     {
       "label": "有翅成虫",
-      "text": "额腺孔中等大小，在两眼之间呈较浅的斑点。单眼中等大小。中胸与后胸背板后缘微凹，角圆。"
+      "text": "额腺孔中等大小，在两眼之间呈较浅的斑点。单眼中等大小。中胸与后胸背板后缘微凹，角圆。",
+      "es": "Poro frontal de tamaño medio, visible como una mancha más clara entre los ojos. Ocelo de tamaño medio. Bordes posteriores de mesonoto y metanoto algo cóncavos, ángulos redondeados."
     },
     {
       "label": "其他",
-      "text": "与 P. nigripunctatus 的区别在于肠瓣附属物刺更少、更粗壮且方向不一致。原文将 Grigiotermes bequaerti (Snyder & Emerson, 1949) 作为本种异名（syn. nov.）。模式标本：Anoplotermes turricola Silvestri, 1901 的工蚁与有翅成虫合模，巴西 Cuyabá，藏 AMNH。"
+      "text": "与 P. nigripunctatus 的区别在于肠瓣附属物刺更少、更粗壮且方向不一致。原文将 Grigiotermes bequaerti (Snyder & Emerson, 1949) 作为本种异名（syn. nov.）。模式标本：Anoplotermes turricola Silvestri, 1901 的工蚁与有翅成虫合模，巴西 Cuyabá，藏 AMNH。",
+      "es": "Se distingue de P. nigripunctatus por los apéndices de la válvula entérica con menos espinas, más gruesas y de orientación heterogénea. El original registra Grigiotermes bequaerti (Snyder & Emerson, 1949) como sinónimo (syn. nov.). Material tipo: sintipos obrera y alado de Anoplotermes turricola Silvestri, 1901, Cuyabá, Brasil, en el AMNH."
     }
   ],
   "sources": [

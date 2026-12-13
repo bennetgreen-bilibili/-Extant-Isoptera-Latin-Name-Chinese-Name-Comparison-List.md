@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长方形无额脊、左颚扭钩且钩后膨大、上唇前缘凹；触角 14 节，胫距 2:2:2"
+    "zh-CN": "兵蚁头长方形无额脊、左颚扭钩且钩后膨大、上唇前缘凹；触角 14 节，胫距 2:2:2",
+    "es": "Cabeza del soldado rectangular, sin crestas frontales; mandíbula izquierda con gancho torsionado e inflada detrás del gancho; borde anterior del labro cóncavo; antenas de 14 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

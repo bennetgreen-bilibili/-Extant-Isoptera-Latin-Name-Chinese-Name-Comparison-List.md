@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头几光裸、鼻基与触角窝收缩如葫芦、象鼻细长管状、上颚钝凸无尖刺；触角 13–14 节，端距 2:2:2"
+    "zh-CN": "兵蚁头几光裸、鼻基与触角窝收缩如葫芦、象鼻细长管状、上颚钝凸无尖刺；触角 13–14 节，端距 2:2:2",
+    "es": "Cabeza del soldado casi desnuda; base del nasus y fosas antenales contraídas como calabaza; nasus fino y tubular; mandíbulas romas y convexas, sin puntas; antenas de 13–14 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

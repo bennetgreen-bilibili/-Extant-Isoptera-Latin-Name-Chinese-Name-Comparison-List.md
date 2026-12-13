@@ -6,7 +6,8 @@
     "S0029"
   ],
   "notes": {
-    "zh-CN": "兵蚁囟横宽、囟腺大，头被毛稀疏、额面缓倾"
+    "zh-CN": "兵蚁囟横宽、囟腺大，头被毛稀疏、额面缓倾",
+    "es": "Fontanela del soldado ancha y transversa, glándula frontal grande; pilosidad cefálica escasa y frente poco inclinada"
   },
   "traits": {
     "s_fontanelle": [

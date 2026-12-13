@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头近矩形、额管端部额腺孔大；触角 13–15 节，胫节均 2 端刺"
+    "zh-CN": "兵蚁头近矩形、额管端部额腺孔大；触角 13–15 节，胫节均 2 端刺",
+    "es": "Cabeza del soldado subrectangular; poro frontal grande en el extremo del tubo frontal; antenas de 13–15 artejos; tibias con 2 espolones apicales"
   },
   "traits": {
     "s_head_shape": [

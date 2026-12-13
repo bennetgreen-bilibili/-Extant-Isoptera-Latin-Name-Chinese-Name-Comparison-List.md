@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "单种属（Eleanoritermes borneensis Ahmad，婆罗洲）。与 Niuginitermes 相似，但肠瓣位置更靠前、其上 3 个隆起仅具少数小棘而弱武装；马氏管彼此紧邻插入。"
+   "text": "单种属（Eleanoritermes borneensis Ahmad，婆罗洲）。与 Niuginitermes 相似，但肠瓣位置更靠前、其上 3 个隆起仅具少数小棘而弱武装；马氏管彼此紧邻插入。",
+   "es": "Género monotípico (Eleanoritermes borneensis Ahmad, Borneo). Similar a Niuginitermes, pero con la válvula entérica situada más anteriormente, sus 3 elevaciones escasamente armadas con sólo unas pocas espínulas pequeñas, y los tubos de Malpighi insertados muy próximos entre sí."
   },
   {
    "label": "兵蚁",
-   "text": "触角 11 节；上颚无齿（无尖点）。"
+   "text": "触角 11 节；上颚无齿（无尖点）。",
+   "es": "Antenas de 11 artejos; mandíbulas sin dientes (sin punta alguna)."
   },
   {
    "label": "工蚁",
-   "text": "触角 12 节；肠瓣位置较前、3 个隆起弱武装、马氏管彼此紧邻插入（详鉴别要点）。"
+   "text": "触角 12 节；肠瓣位置较前、3 个隆起弱武装、马氏管彼此紧邻插入（详鉴别要点）。",
+   "es": "Antenas de 12 artejos; válvula entérica más anterior, con 3 elevaciones débilmente armadas y tubos de Malpighi insertados muy próximos entre sí (véase la diagnosis)."
   }
  ],
  "sources": [

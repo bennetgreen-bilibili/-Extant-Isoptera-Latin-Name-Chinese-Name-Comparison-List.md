@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁小型、上颚无尖部、鼻短粗锥形；触角 11 节，额部轮廓凸"
+    "zh-CN": "兵蚁小型、上颚无尖部、鼻短粗锥形；触角 11 节，额部轮廓凸",
+    "es": "Soldado pequeño; mandíbulas sin punta; nasus corto y grueso, cónico; antenas de 11 artejos; perfil frontal convexo"
   },
   "traits": {
     "s_nasus": [

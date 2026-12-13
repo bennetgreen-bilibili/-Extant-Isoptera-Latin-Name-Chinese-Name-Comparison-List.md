@@ -6,7 +6,8 @@
     "S0049"
   ],
   "notes": {
-    "zh-CN": "兵蚁触角 11 节，上颚无齿（无尖点）"
+    "zh-CN": "兵蚁触角 11 节，上颚无齿（无尖点）",
+    "es": "Antenas del soldado de 11 artejos; mandíbulas sin dientes (sin punta)"
   },
   "traits": {
     "s_mandible_form": [

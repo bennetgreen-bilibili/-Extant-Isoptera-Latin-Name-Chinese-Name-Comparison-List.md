@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "原文以 Termes dentatus 发表并以其为「dentatus 组」的模式。兵蚁体长约 4.5 mm，头卵形，触角 14 节；有翅成虫翅长 8—9 mm，中脉较近于亚中脉而非亚前缘脉，直达翅端。"
+      "text": "原文以 Termes dentatus 发表并以其为「dentatus 组」的模式。兵蚁体长约 4.5 mm，头卵形，触角 14 节；有翅成虫翅长 8—9 mm，中脉较近于亚中脉而非亚前缘脉，直达翅端。",
+      "es": "Descrita originalmente como Termes dentatus y designada como tipo del «grupo dentatus». El soldado mide unos 4,5 mm de longitud, con la cápsula cefálica ovalada y antena de 14 artejos; el alado tiene alas de 8–9 mm, con la media más próxima a la submedia que a la subcostal y que alcanza el ápice del ala."
     },
     {
       "label": "有翅成虫",
-      "text": "雄虫体长 5—6 mm；头卵形；触角 15 节，第 2 节长于第 4 节，第 3 节长度可变；上唇基（epistoma）多少凸起、显著；前胸背板前缘近直，前侧角略下倾；翅长 8—9 mm，中脉较近于亚中脉而不近亚前缘脉，并伸达翅端；前翅残茎略大于后翅残茎；腹部乳突缺如。雌虫第 7 腹节腹板长约为宽之半。"
+      "text": "雄虫体长 5—6 mm；头卵形；触角 15 节，第 2 节长于第 4 节，第 3 节长度可变；上唇基（epistoma）多少凸起、显著；前胸背板前缘近直，前侧角略下倾；翅长 8—9 mm，中脉较近于亚中脉而不近亚前缘脉，并伸达翅端；前翅残茎略大于后翅残茎；腹部乳突缺如。雌虫第 7 腹节腹板长约为宽之半。",
+      "es": "Macho: longitud del cuerpo 5–6 mm; cápsula cefálica ovalada; antena de 15 artejos, el 2.º más largo que el 4.º y el 3.º de longitud variable; epistoma más o menos convexo y manifiesto; borde anterior del pronoto casi recto, con los ángulos anterolaterales ligeramente declinados; alas de 8–9 mm, con la media más próxima a la submedia que a la subcostal y que alcanza el ápice del ala; muñón alar anterior algo mayor que el posterior; papila abdominal ausente. Hembra: el esternito del 7.º segmento abdominal mide aproximadamente la mitad de su anchura."
     },
     {
       "label": "兵蚁",
-      "text": "体长 4.5 mm；头卵形；触角 14 节，第 2 节长于第 4 节，第 3 节长度可变；上唇完整、卵形，不达上颚之半；上颚强壮、内弯、具刺状端部。"
+      "text": "体长 4.5 mm；头卵形；触角 14 节，第 2 节长于第 4 节，第 3 节长度可变；上唇完整、卵形，不达上颚之半；上颚强壮、内弯、具刺状端部。",
+      "es": "Longitud del cuerpo 4,5 mm; cápsula cefálica ovalada; antena de 14 artejos, el 2.º más largo que el 4.º y el 3.º de longitud variable; labro entero, ovalado, que no alcanza la mitad de la mandíbula; mandíbulas robustas, incurvadas, con el ápice espinoso."
     }
   ],
   "sources": [

@@ -6,7 +6,8 @@
     "S0534"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长几为宽 2 倍、上唇近长方形、左上颚具长基齿；触角 13 节"
+    "zh-CN": "兵蚁头长几为宽 2 倍、上唇近长方形、左上颚具长基齿；触角 13 节",
+    "es": "Longitud cefálica del soldado casi el doble de la anchura; labro subrectangular; mandíbula izquierda con un diente basal largo; antenas de 13 artejos"
   },
   "traits": {
     "s_head_shape": [

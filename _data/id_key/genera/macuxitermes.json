@@ -7,7 +7,8 @@
     "S0072"
   ],
   "notes": {
-    "zh-CN": "兵蚁二型，头前部收狭为粗壮锥形象鼻，鼻端远超上颚；触角 15 节"
+    "zh-CN": "兵蚁二型，头前部收狭为粗壮锥形象鼻，鼻端远超上颚；触角 15 节",
+    "es": "Soldado dimórfico; la parte anterior de la cabeza se estrecha en un nasus cónico y grueso que supera ampliamente las mandíbulas; antenas de 15 artejos"
   },
   "traits": {
     "s_head_shape": [

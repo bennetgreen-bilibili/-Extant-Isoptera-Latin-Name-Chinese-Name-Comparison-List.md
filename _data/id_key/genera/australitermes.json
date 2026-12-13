@@ -6,7 +6,8 @@
     "S0081"
   ],
   "notes": {
-    "zh-CN": "兵蚁头有一小收缩，前胸背板前叶呈近直角；有翅成虫触角 15 节"
+    "zh-CN": "兵蚁头有一小收缩，前胸背板前叶呈近直角；有翅成虫触角 15 节",
+    "es": "Cabeza del soldado con una pequeña constricción; lóbulo anterior del pronoto casi en ángulo recto; antenas del alado de 15 artejos"
   },
   "traits": {
     "s_polymorphism": [

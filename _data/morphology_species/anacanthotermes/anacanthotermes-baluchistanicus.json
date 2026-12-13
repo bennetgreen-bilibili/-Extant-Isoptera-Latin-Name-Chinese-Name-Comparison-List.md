@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "兵蚁",
-   "text": "二型。大型兵蚁：头红褐色，略呈方形，两侧近于平行，中部具一浅凹（头长至上颚基 4.17、最大宽 3.53 mm）；具 Y 形缝；生有多数中等长度的毛。前唇基梯形；后唇基分化不明显；上唇宽大于长，遍生毛，前端的毛较长。触角 23 节。复眼与单眼小。上颚粗壮（长 2.71 mm），边缘齿发达。后颏长（长 2.91、最大宽 1.02、最小宽 0.87 mm），平坦，两侧近于平行。前胸背板前部略隆起而凸，后缘中部深凹。跗节 4 节。小型兵蚁：大体同大型兵蚁而较小（头长至上颚基 3.20、头最大宽 2.91 mm）；触角 25 节；后颏两侧呈波状；前胸背板后缘仅具一弱凹缺。"
+   "text": "二型。大型兵蚁：头红褐色，略呈方形，两侧近于平行，中部具一浅凹（头长至上颚基 4.17、最大宽 3.53 mm）；具 Y 形缝；生有多数中等长度的毛。前唇基梯形；后唇基分化不明显；上唇宽大于长，遍生毛，前端的毛较长。触角 23 节。复眼与单眼小。上颚粗壮（长 2.71 mm），边缘齿发达。后颏长（长 2.91、最大宽 1.02、最小宽 0.87 mm），平坦，两侧近于平行。前胸背板前部略隆起而凸，后缘中部深凹。跗节 4 节。小型兵蚁：大体同大型兵蚁而较小（头长至上颚基 3.20、头最大宽 2.91 mm）；触角 25 节；后颏两侧呈波状；前胸背板后缘仅具一弱凹缺。",
+   "es": "Dimórfico. Soldado mayor: cabeza pardo rojiza, algo cuadrangular, con los lados casi paralelos y una depresión poco profunda en el centro (longitud de la cabeza hasta la base de las mandíbulas 4,17, anchura máxima 3,53 mm); sutura en Y presente; con numerosas sedas de longitud media. Anteclípeo trapezoidal; postclípeo poco diferenciado; labro más ancho que largo, enteramente setoso, con las sedas del extremo anterior más largas. Antenas de 23 artejos. Ojos compuestos y ocelos pequeños. Mandíbulas robustas (longitud 2,71 mm), con dientes marginales bien desarrollados. Gulamento largo (longitud 2,91, anchura máxima 1,02, anchura mínima 0,87 mm), plano, con los lados casi paralelos. Pronoto con la parte anterior algo elevada y convexa y el centro del margen posterior profundamente escotado. Tarso de 4 artejos. Soldado menor: en conjunto semejante al soldado mayor pero de menor tamaño (longitud de la cabeza hasta la base de las mandíbulas 3,20, anchura máxima de la cabeza 2,91 mm); antenas de 25 artejos; lados del gulamento ondulados; margen posterior del pronoto con una sola escotadura débil."
   },
   {
    "label": "工蚁",
-   "text": "Akhtar 未作描述，仅图示上颚：上颚具 2 枚边缘齿（左上颚两齿相距较远，右上颚两齿靠近）。"
+   "text": "Akhtar 未作描述，仅图示上颚：上颚具 2 枚边缘齿（左上颚两齿相距较远，右上颚两齿靠近）。",
+   "es": "Akhtar no la describió y solo ilustró las mandíbulas: estas presentan 2 dientes marginales (en la mandíbula izquierda los dos dientes están más separados; en la derecha están próximos entre sí)."
   },
   {
    "label": "其他",
-   "text": "分布：巴基斯坦，仅知模式产地俾路支 Chaman。习性：危害原木，在木材内筑纵向坑道。命名注记：1972 年 Chaudhry and Ahmad 首次使用该名时未作描述（nomen nudum），1974 年 Akhtar 在 Biologia（Lahore）20: 17–40 正式描述兵蚁与工蚁，正模兵蚁存拉合尔旁遮普大学动物系。原文注明有翅成虫未知。"
+   "text": "分布：巴基斯坦，仅知模式产地俾路支 Chaman。习性：危害原木，在木材内筑纵向坑道。命名注记：1972 年 Chaudhry and Ahmad 首次使用该名时未作描述（nomen nudum），1974 年 Akhtar 在 Biologia（Lahore）20: 17–40 正式描述兵蚁与工蚁，正模兵蚁存拉合尔旁遮普大学动物系。原文注明有翅成虫未知。",
+   "es": "Distribución: Pakistán, conocida únicamente de la localidad tipo, Chaman (Beluchistán). Hábitos: daña madera en rollo y construye galerías longitudinales en la madera. Nota nomenclatural: Chaudhry y Ahmad emplearon por primera vez este nombre en 1972 sin describir la especie (nomen nudum); en 1974 Akhtar describió formalmente el soldado y la obrera en Biologia (Lahore) 20: 17–40, y el holotipo del soldado se conserva en el Departamento de Zoología de la Universidad del Punjab, Lahore. El texto original indica que el alado es desconocido."
   }
  ],
  "note": "据 Roonwal & Chhotani 1997 改写；原文英文。原书标注有翅成虫未知（Imago: Unknown）。",

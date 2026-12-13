@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头长方形，上颚很长强烈镰状弯曲；触角 17 节，工蚁 18 节"
+    "zh-CN": "兵蚁头长方形，上颚很长强烈镰状弯曲；触角 17 节，工蚁 18 节",
+    "es": "Cabeza del soldado rectangular; mandíbulas muy largas y fuertemente falcadas; antenas de 17 artejos (18 en la obrera)"
   },
   "traits": {
     "s_head_shape": [

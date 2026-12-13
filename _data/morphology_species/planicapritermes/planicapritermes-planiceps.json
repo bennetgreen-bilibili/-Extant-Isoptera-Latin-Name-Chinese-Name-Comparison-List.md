@@ -3,15 +3,18 @@
  "sections": [
   {
    "label": "兵蚁",
-   "text": "头与前胸背板中等密度刚毛。头甚扁平，两侧向前收敛；后缘三叶状，中叶不很突出；囟门小而圆；额腺缺。上唇不对称，弯曲或包绕上颚基部，舌状，两侧向前收敛成钝尖。上颚不对称：左上颚中部强烈弯曲，基部粗厚，外区具脊与凹，前区匙形，末端钝，内基缘齿长，第 3 缘齿发达；右上颚平直，第 2 缘齿后缘直，第 1、2 缘齿间呈锐角。触角 14 节。前胸背板远窄于头，前叶微上翘。胫节距式 2:2:2。中胫节特化，无刺。"
+   "text": "头与前胸背板中等密度刚毛。头甚扁平，两侧向前收敛；后缘三叶状，中叶不很突出；囟门小而圆；额腺缺。上唇不对称，弯曲或包绕上颚基部，舌状，两侧向前收敛成钝尖。上颚不对称：左上颚中部强烈弯曲，基部粗厚，外区具脊与凹，前区匙形，末端钝，内基缘齿长，第 3 缘齿发达；右上颚平直，第 2 缘齿后缘直，第 1、2 缘齿间呈锐角。触角 14 节。前胸背板远窄于头，前叶微上翘。胫节距式 2:2:2。中胫节特化，无刺。",
+   "es": "Cabeza y pronoto con setas de densidad media. Cabeza muy aplanada, lados convergentes hacia delante; borde posterior trilobulado, lóbulo medio poco saliente; fontanela pequeña y redondeada; glándula frontal ausente. Labro asimétrico, curvado o abrazando la base de las mandíbulas, liguliforme, lados convergentes hacia delante en una punta obtusa. Mandíbulas asimétricas: mandíbula izquierda fuertemente curvada en su parte media, base gruesa, zona externa con crestas y depresiones, zona anterior espatulada, extremo obtuso, diente marginal interno basal largo, tercer diente marginal desarrollado; mandíbula derecha recta, borde posterior del segundo diente marginal recto, ángulo agudo entre el primer y el segundo diente marginal. Antena de 14 artejos. Pronoto mucho más estrecho que la cabeza, lóbulo anterior débilmente levantado. Fórmula de espinas tibiales 2:2:2. Tibia media especializada, sin espinas."
   },
   {
    "label": "工蚁",
-   "text": "上颚如图 46。左上颚端齿小，第 1+2 缘齿融合体的后缘长，第 3 缘齿发达；右上颚第 2 缘齿后缘直，第 1、2 缘齿间呈锐角。有翅成虫—工蚁上颚与 Neocapritermes 相同。"
+   "text": "上颚如图 46。左上颚端齿小，第 1+2 缘齿融合体的后缘长，第 3 缘齿发达；右上颚第 2 缘齿后缘直，第 1、2 缘齿间呈锐角。有翅成虫—工蚁上颚与 Neocapritermes 相同。",
+   "es": "Mandíbulas como en la figura 46. Mandíbula izquierda con diente apical pequeño, borde posterior de la fusión de los dientes marginales 1+2 largo, tercer diente marginal desarrollado; mandíbula derecha con el borde posterior del segundo diente marginal recto y ángulo agudo entre el primer y el segundo diente marginal. Las mandíbulas del alado y de la obrera son iguales a las de Neocapritermes."
   },
   {
    "label": "鉴别要点",
-   "text": "本属与 Neocapritermes 最近缘、可能由其后裔衍生。两者有翅成虫—工蚁上颚相同；但 Neocapritermes 兵蚁头较厚，后缘均匀圆或中部微凹（本属头甚扁、后缘明显三叶），触角 15—16 节（本属 14 节），前胸背板明显鞍形、前叶明显上翘。"
+   "text": "本属与 Neocapritermes 最近缘、可能由其后裔衍生。两者有翅成虫—工蚁上颚相同；但 Neocapritermes 兵蚁头较厚，后缘均匀圆或中部微凹（本属头甚扁、后缘明显三叶），触角 15—16 节（本属 14 节），前胸背板明显鞍形、前叶明显上翘。",
+   "es": "Este género es el más próximo a Neocapritermes y posiblemente derive de él. Las mandíbulas del alado y de la obrera son iguales en ambos; pero en el soldado de Neocapritermes la cabeza es más gruesa y el borde posterior uniformemente redondeado o débilmente cóncavo en el centro (en el presente género la cabeza es muy aplanada y el borde posterior claramente trilobulado), la antena tiene 15–16 artejos (14 en el presente género) y el pronoto es marcadamente seliforme con el lóbulo anterior claramente levantado."
   }
  ],
  "sources": [

@@ -14,6 +14,7 @@
       scopeLabel: "范围",
       scopeTitle: "选择起始分类单元（按科 → 亚科展开）",
       scopePending: "待录入",
+      scopeSubfamilies: "亚科",
       casteSoldier: "兵蚁",
       casteAlate: "有翅成虫",
       casteWorker: "工蚁/拟工蚁",
@@ -92,6 +93,7 @@
       scopeLabel: "Scope",
       scopeTitle: "Select starting taxon (Family → Subfamily)",
       scopePending: "Pending",
+      scopeSubfamilies: "subfamilies",
       casteSoldier: "Soldier",
       casteAlate: "Alate",
       casteWorker: "Worker / Pseudergate",
@@ -170,6 +172,7 @@
       scopeLabel: "Ámbito",
       scopeTitle: "Seleccionar taxón inicial (Familia → Subfamilia)",
       scopePending: "Pendiente",
+      scopeSubfamilies: "subfamilias",
       casteSoldier: "Soldado",
       casteAlate: "Alado",
       casteWorker: "Obrera / Pseudergado",
@@ -512,15 +515,18 @@
             const exp = !!state.expandedFamilies[fam.id];
             const isAct = fam.module_id && fam.module_id === state.moduleId;
             const clickable = !!fam.module_id;
+            // 无自身模块但有亚科的科（如白蚁科）：行本身是可展开分组，不是"待录入"
+            const groupOnly = hasSub && !clickable;
             const label = LANG === "zh-CN" ? `${fam.zh} <i>${fam.latin}</i>` : `<i>${fam.latin}</i>`;
+            const rowAttr = clickable ? `data-pick-module="${esc(fam.module_id)}"` : (hasSub ? `data-toggle-fam="${esc(fam.id)}"` : "");
             return `
               <li>
-                <div class="id-tree-row${clickable ? " is-clickable" : " is-disabled"}${isAct ? " is-active" : ""}" ${clickable ? `data-pick-module="${esc(fam.module_id)}"` : ""}>
+                <div class="id-tree-row${clickable || hasSub ? " is-clickable" : " is-disabled"}${groupOnly ? " is-group" : ""}${isAct ? " is-active" : ""}" ${rowAttr}>
                   <span>
-                    ${hasSub ? `<button type="button" class="id-tree-toggle" data-toggle-fam="${esc(fam.id)}">${exp ? "▾" : "▸"}</button>` : `<span style="display:inline-block;width:1rem;"></span>`}
+                    ${hasSub ? `<button type="button" class="id-tree-toggle" aria-hidden="true">${exp ? "▾" : "▸"}</button>` : `<span style="display:inline-block;width:1rem;"></span>`}
                     ${label}
                   </span>
-                  <span class="id-tree-meta">${fam.genera_count} ${clickable ? "" : `· ${esc(T.scopePending)}`}</span>
+                  <span class="id-tree-meta">${fam.genera_count}${groupOnly ? ` · ${fam.subfamilies.length} ${esc(T.scopeSubfamilies)}` : (clickable ? "" : ` · ${esc(T.scopePending)}`)}</span>
                 </div>
                 ${hasSub && exp ? `
                   <ul class="id-tree-sub">
@@ -892,12 +898,22 @@
     return entropy * (known / speciesList.length);
   }
 
+  // Spanish snippets live in `snippets_es` alongside the Chinese `snippets`; merge per key.
+  function spSnippets(sp) {
+    const zh = (sp && sp.snippets) || {};
+    if (LANG !== "es") return zh;
+    const es = (sp && sp.snippets_es) || {};
+    const out = Object.assign({}, zh);
+    Object.keys(es).forEach(k => { out[k] = es[k]; });
+    return out;
+  }
+
   function computeSpeciesCasteAvail(bundle) {
     const avail = { soldier: false, alate: false, worker: false };
     if (!bundle || !bundle.species) return avail;
     for (const sp of bundle.species) {
       const m = sp.measurements || {};
-      const sn = sp.snippets || {};
+      const sn = spSnippets(sp);
       const trs = sp.traits || {};
       if (m.soldier || m.soldier_major || m.soldier_minor || m.soldier_medium || sn.soldier || sn.soldier_major || sn.soldier_minor || trs.soldier || trs.soldier_major || trs.soldier_minor) avail.soldier = true;
       if (m.alate || sn.alate || trs.alate) avail.alate = true;
@@ -952,8 +968,9 @@
       if (hasGeoSel && state.speciesGeoOnly && !inGeo) continue;
 
       if (q) {
+        const hs = spSnippets(sp);
         const hay = [sp.latin, sp.zh, sp.dist_zh, sp.dist_en, sp.type_locality,
-          (sp.snippets || {}).soldier, (sp.snippets || {}).alate, (sp.snippets || {}).worker, (sp.snippets || {}).diagnosis
+          hs.soldier, hs.alate, hs.worker, hs.diagnosis
         ].join(" ").toLowerCase();
         if (!hay.includes(q)) continue;
       }
@@ -1336,7 +1353,7 @@
               mStr = fmtMeas(spM[measBucketKey] || spM[activeCaste]);
             }
 
-            const snips = sp.snippets || {};
+            const snips = spSnippets(sp);
             const snip = (activeCaste === "soldier" && state.soldierMorph !== "all" && snips[`soldier_${state.soldierMorph}`])
               || snips[activeCaste] || snips.diagnosis || snips.soldier || snips.alate || snips.worker || "";
             const dist = LANG === "zh-CN" ? (sp.dist_zh || sp.dist_en) : (sp.dist_en || sp.dist_zh);

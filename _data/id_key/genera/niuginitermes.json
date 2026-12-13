@@ -6,7 +6,8 @@
     "S0049"
   ],
   "notes": {
-    "zh-CN": "兵蚁单型、头触角后无缢缩、上颚具尖；触角 12 节"
+    "zh-CN": "兵蚁单型、头触角后无缢缩、上颚具尖；触角 12 节",
+    "es": "Soldado monomórfico; cabeza sin constricción tras las antenas; mandíbulas con punta; antenas de 12 artejos"
   },
   "traits": {
     "s_mandible_form": [

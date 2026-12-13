@@ -3,19 +3,23 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "兵蚁可与南美其他种区分：肠瓣座（enteric-valve seating）显著，即使兵蚁也清晰可见；上颚细长、边缘齿明显且略向后转，与 A. amicki、A. amifer、A. foreli 相近，但体型更小（与 A. foreli 比），上颚更细长、比例更大且边缘齿更尖（与 A. amifer 比）。"
+      "text": "兵蚁可与南美其他种区分：肠瓣座（enteric-valve seating）显著，即使兵蚁也清晰可见；上颚细长、边缘齿明显且略向后转，与 A. amicki、A. amifer、A. foreli 相近，但体型更小（与 A. foreli 比），上颚更细长、比例更大且边缘齿更尖（与 A. amifer 比）。",
+      "es": "El soldado puede distinguirse de las demás especies sudamericanas por el asiento de la válvula entérica (enteric-valve seating), manifiesto y claramente visible incluso en el soldado; las mandíbulas son finas y alargadas, con dientes marginales manifiestos y ligeramente recurvados hacia atrás, semejantes a los de A. amicki, A. amifer y A. foreli, pero el tamaño es menor (frente a A. foreli) y las mandíbulas son más finas y alargadas, de proporciones mayores y con los dientes marginales más agudos (frente a A. amifer)."
     },
     {
       "label": "兵蚁",
-      "text": "头近长方形；侧面观头顶自后缘至中部凸，远端有明显凹陷；唇基短，两侧圆，前缘宽凹形成突出的圆角；上颚很短且强烈弯曲，基部很宽，具一大而宽的钝三角形中齿；触角 14 节；前胸背板前后缘圆；唇基 8—10 根刚毛，最长一对位于端部。量度（10 头，来自 4 个群体，mm）：头长连上颚（CLM）0.90—0.95；头长（LH）1.45—1.50；头宽（WH）1.03—1.08；前胸背板长（LT）0.90—0.98。"
+      "text": "头近长方形；侧面观头顶自后缘至中部凸，远端有明显凹陷；唇基短，两侧圆，前缘宽凹形成突出的圆角；上颚很短且强烈弯曲，基部很宽，具一大而宽的钝三角形中齿；触角 14 节；前胸背板前后缘圆；唇基 8—10 根刚毛，最长一对位于端部。量度（10 头，来自 4 个群体，mm）：头长连上颚（CLM）0.90—0.95；头长（LH）1.45—1.50；头宽（WH）1.03—1.08；前胸背板长（LT）0.90—0.98。",
+      "es": "Cápsula cefálica casi rectangular; en vista lateral, el vértice es convexo desde el borde posterior hasta el centro, con una depresión manifiesta en la parte distal; clípeo corto, con los lados redondeados y el borde anterior ampliamente cóncavo, que forma un ángulo redondeado saliente; mandíbulas muy cortas y fuertemente curvadas, de base muy ancha, con un diente medio grande, ancho y triangular obtuso; antena de 14 artejos; pronoto con los bordes anterior y posterior redondeados; clípeo con 8–10 setas, el par más largo situado en el ápice. Medidas (10 ejemplares de 4 colonias, mm): longitud de la cápsula cefálica con las mandíbulas (CLM) 0,90–0,95; longitud de la cápsula cefálica (LH) 1,45–1,50; anchura de la cápsula cefálica (WH) 1,03–1,08; longitud del pronoto (LT) 0,90–0,98."
     },
     {
       "label": "工蚁",
-      "text": "上颚为典型木食型。左上颚端齿略大于 M1+2，M3 清楚可辨，边缘齿之间有明显切缘；右颚端齿大于 M1，M2 清楚，具明显后切缘，磨板有 4 条明显脊。"
+      "text": "上颚为典型木食型。左上颚端齿略大于 M1+2，M3 清楚可辨，边缘齿之间有明显切缘；右颚端齿大于 M1，M2 清楚，具明显后切缘，磨板有 4 条明显脊。",
+      "es": "Las mandíbulas son del tipo xilófago típico. En la mandíbula izquierda, el diente apical es algo mayor que M1+2, M3 es claramente distinguible y hay márgenes cortantes manifiestos entre los dientes marginales; en la mandíbula derecha, el diente apical es mayor que M1, M2 es nítido, existe un margen cortante posterior manifiesto y la muela presenta 4 crestas manifiestas."
     },
     {
       "label": "其他",
-      "text": "正模兵蚁，MZUSP 8156 号标本中的个体，1964 年 1 月 30 日 W. Weyrauch 采；模式产地为阿根廷图库曼省 Tapia 市。种名纪念阿根廷博物学家 Miguel Lillo。肠道解剖（肠瓣座、P1/P3/P4 段、肠瓣装置）为该属南美种的比较解剖学依据。"
+      "text": "正模兵蚁，MZUSP 8156 号标本中的个体，1964 年 1 月 30 日 W. Weyrauch 采；模式产地为阿根廷图库曼省 Tapia 市。种名纪念阿根廷博物学家 Miguel Lillo。肠道解剖（肠瓣座、P1/P3/P4 段、肠瓣装置）为该属南美种的比较解剖学依据。",
+      "es": "Soldado holotipo, ejemplar del MZUSP n.º 8156, recolectado el 30 de enero de 1964 por W. Weyrauch; localidad típica: Tapia, provincia de Tucumán, Argentina. El nombre de la especie honra al naturalista argentino Miguel Lillo. La anatomía del intestino (asiento de la válvula entérica, segmentos P1/P3/P4, aparato valvular entérico) constituye la base de anatomía comparada para las especies sudamericanas del género."
     }
   ],
   "sources": [

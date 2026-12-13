@@ -7,7 +7,8 @@
     "S0005"
   ],
   "notes": {
-    "zh-CN": "两品级的上颚端齿均长，Sands 以此为顺白蚁属区别于多数其他属的主要特征。四个种中三个形态紧凑、共性多；第四个种 A. epius 混合段较长、前胫第三距退化，与无甲白蚁属（Anenteotermes）和无利器白蚁属（Astalotermes）某些种相近，数值分类中亦聚在一起。"
+    "zh-CN": "两品级的上颚端齿均长，Sands 以此为顺白蚁属区别于多数其他属的主要特征。四个种中三个形态紧凑、共性多；第四个种 A. epius 混合段较长、前胫第三距退化，与无甲白蚁属（Anenteotermes）和无利器白蚁属（Astalotermes）某些种相近，数值分类中亦聚在一起。",
+    "es": "Diente apical mandibular largo en ambas castas, carácter que Sands usa para separar el género; de sus cuatro especies tres son compactas, y A. epius tiene segmento mixto largo y el tercer espolón anterior reducido, próximo a Anenteotermes y Astalotermes"
   },
   "traits": {
     "w_soldier_caste": [

@@ -7,7 +7,8 @@
     "S0048"
   ],
   "notes": {
-    "zh-CN": "兵蚁额部具脊、前部凹陷，上颚明显长于头壳；端距 2:2:2"
+    "zh-CN": "兵蚁额部具脊、前部凹陷，上颚明显长于头壳；端距 2:2:2",
+    "es": "Frente del soldado con cresta y depresión anterior; mandíbulas claramente más largas que la cabeza; espolones 2:2:2"
   },
   "traits": {
     "s_frontal": [

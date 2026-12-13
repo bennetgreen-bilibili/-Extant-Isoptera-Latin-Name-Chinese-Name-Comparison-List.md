@@ -6,7 +6,8 @@
     "S0068"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚刀状粗壮、前足基节光滑"
+    "zh-CN": "兵蚁上颚刀状粗壮、前足基节光滑",
+    "es": "Mandíbulas del soldado robustas y en cuchilla; coxa anterior lisa"
   },
   "traits": {
     "s_mandible_form": [

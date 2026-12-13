@@ -3,11 +3,13 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "东方区 Pericapritermes 组属级兵蚁检索表中，头具高度骨化额脊、略呈“堵塞型”（phragmotic）者仅本属：第 1 对即以此单独分出，其余各属头无额脊、不呈 phragmotic。"
+   "text": "东方区 Pericapritermes 组属级兵蚁检索表中，头具高度骨化额脊、略呈“堵塞型”（phragmotic）者仅本属：第 1 对即以此单独分出，其余各属头无额脊、不呈 phragmotic。",
+   "es": "En la clave genérica de soldados del grupo Pericapritermes de la región oriental, el único género con cresta frontal fuertemente esclerotizada y cabeza algo fragmótica (phragmotic) es este: el primer par de la clave lo separa por este carácter, mientras que los demás géneros carecen de cresta frontal y no son fragmóticos."
   },
   {
    "label": "兵蚁",
-   "text": "头具高度骨化的额脊，头略呈 phragmotic。"
+   "text": "头具高度骨化的额脊，头略呈 phragmotic。",
+   "es": "Cápsula cefálica con cresta frontal fuertemente esclerotizada, cabeza algo fragmótica."
   }
  ],
  "sources": [

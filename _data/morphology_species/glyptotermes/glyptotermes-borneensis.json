@@ -3,19 +3,23 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁头长 2.4 mm、宽 1.7 mm，深土黄色、后方较浅，前端有两个宽的圆瘤、其间为中部凹窝；触角 11 节，第 3 节长于第 2 节与第 4 节；上唇钝，几达上颚端部；上颚长 0.9 mm，近黑色，边缘略具齿。有翅成虫头宽（原文未单列）、前胸背板略宽于头且呈肾形，翅长 17 mm、宽 1.8 mm。"
+   "text": "兵蚁头长 2.4 mm、宽 1.7 mm，深土黄色、后方较浅，前端有两个宽的圆瘤、其间为中部凹窝；触角 11 节，第 3 节长于第 2 节与第 4 节；上唇钝，几达上颚端部；上颚长 0.9 mm，近黑色，边缘略具齿。有翅成虫头宽（原文未单列）、前胸背板略宽于头且呈肾形，翅长 17 mm、宽 1.8 mm。",
+   "es": "El soldado presenta la cápsula cefálica de 2,4 mm de longitud y 1,7 mm de anchura, de color amarillo terroso oscuro, más clara en la parte posterior, con dos tubérculos redondeados y anchos en el extremo anterior separados por una depresión media; antena de 11 artejos, artejo 3 más largo que el 2 y el 4; labro obtuso, que casi alcanza el extremo de las mandíbulas; mandíbulas de 0,9 mm de longitud, casi negras, con los bordes débilmente dentados. En el alado, la anchura de la cápsula cefálica no se detalla en el original, el pronoto es ligeramente más ancho que la cápsula cefálica y reniforme, y las alas miden 17 mm de longitud y 1,8 mm de anchura."
   },
   {
    "label": "有翅成虫",
-   "text": "（原文记作 Male）体长 7 mm，背面暗栗褐色，腹面浅。单眼与复眼略分开。触角 12 节，第 2 节与第 3 节近等长。前胸背板略宽于头，肾形。翅长 17 mm、宽 1.8 mm，浓茶色；前缘区通常（但非一律）窄且无脉，中脉粗壮并与亚前缘脉紧密并行。后足达腹部第 6 节。雌性第 7 腹板抛物线形。"
+   "text": "（原文记作 Male）体长 7 mm，背面暗栗褐色，腹面浅。单眼与复眼略分开。触角 12 节，第 2 节与第 3 节近等长。前胸背板略宽于头，肾形。翅长 17 mm、宽 1.8 mm，浓茶色；前缘区通常（但非一律）窄且无脉，中脉粗壮并与亚前缘脉紧密并行。后足达腹部第 6 节。雌性第 7 腹板抛物线形。",
+   "es": "(En el original, Male) Longitud del cuerpo 7 mm, dorso pardo castaño oscuro, superficie ventral clara. Ocelo y ojo compuesto ligeramente separados. Antena de 12 artejos, artejos 2 y 3 subiguales. Pronoto ligeramente más ancho que la cápsula cefálica, reniforme. Alas de 17 mm de longitud y 1,8 mm de anchura, de color té intenso; la región costal es generalmente (aunque no siempre) estrecha y sin venas, y la media es robusta y corre muy próxima y paralela a la subcosta. Patas posteriores que alcanzan el sexto segmento abdominal. En la hembra, el esternito 7 es parabólico."
   },
   {
    "label": "兵蚁",
-   "text": "体长 8.5 mm。头深土黄色，后方较浅，长 2.4 mm、宽 1.7 mm，前端有两个宽的圆瘤，其间为中部凹窝。触角 11 节，第 3 节长于第 2 节或第 4 节。上唇钝，几达上颚端部。上颚长 0.9 mm，近黑色，边缘略具齿。后颏基部一半窄，向端部变宽，几乎全长与头愈合。前胸背板土黄色，与头等宽。后足达腹部第 8 节。"
+   "text": "体长 8.5 mm。头深土黄色，后方较浅，长 2.4 mm、宽 1.7 mm，前端有两个宽的圆瘤，其间为中部凹窝。触角 11 节，第 3 节长于第 2 节或第 4 节。上唇钝，几达上颚端部。上颚长 0.9 mm，近黑色，边缘略具齿。后颏基部一半窄，向端部变宽，几乎全长与头愈合。前胸背板土黄色，与头等宽。后足达腹部第 8 节。",
+   "es": "Longitud del cuerpo 8,5 mm. Cápsula cefálica amarillo terroso oscuro, más clara en la parte posterior, de 2,4 mm de longitud y 1,7 mm de anchura, con dos tubérculos redondeados y anchos en el extremo anterior separados por una depresión media. Antena de 11 artejos, artejo 3 más largo que el 2 o el 4. Labro obtuso, que casi alcanza el extremo de las mandíbulas. Mandíbulas de 0,9 mm de longitud, casi negras, con los bordes débilmente dentados. Mitad basal del postmentón estrecha, ensanchándose hacia el ápice, fusionada con la cápsula cefálica casi en toda su longitud. Pronoto amarillo terroso, tan ancho como la cápsula cefálica. Patas posteriores que alcanzan el octavo segmento abdominal."
   },
   {
    "label": "工蚁",
-   "text": "体长 10 mm，圆柱形。"
+   "text": "体长 10 mm，圆柱形。",
+   "es": "Longitud del cuerpo 10 mm, cilíndrico."
   }
  ],
  "sources": [

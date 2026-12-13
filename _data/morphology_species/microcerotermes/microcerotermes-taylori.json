@@ -3,19 +3,23 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "有翅成虫与 M. nanus 近缘，区别为体色更深、复眼稍大、触角 13 节、翅微刺明显不同；兵蚁与 M. nanus 的区别是头较短而窄、两侧向颚基的收窄较弱、上颚更长更细、上唇较短窄，下唇基比 M. nanus 窄约四分之一，并在后方三分之一处明显收窄。"
+   "text": "有翅成虫与 M. nanus 近缘，区别为体色更深、复眼稍大、触角 13 节、翅微刺明显不同；兵蚁与 M. nanus 的区别是头较短而窄、两侧向颚基的收窄较弱、上颚更长更细、上唇较短窄，下唇基比 M. nanus 窄约四分之一，并在后方三分之一处明显收窄。",
+   "es": "El alado es afín a M. nanus, del que se distingue por la coloración más oscura, los ojos compuestos algo mayores, la antena de 13 artejos y las microespinas alares claramente distintas; el soldado se distingue de M. nanus por la cabeza más corta y estrecha, con estrechamiento más débil de los lados hacia la base de las mandíbulas, mandíbulas más largas y delgadas y labro más corto y estrecho; el submentón es aproximadamente una cuarta parte más estrecho que en M. nanus y se estrecha manifiestamente en el tercio posterior."
   },
   {
    "label": "兵蚁",
-   "text": "头较短窄，上颚更长而细，上唇较短窄；下唇基比 M. nanus 窄约四分之一，并在后方三分之一处明显收窄；触角 13 节。"
+   "text": "头较短窄，上颚更长而细，上唇较短窄；下唇基比 M. nanus 窄约四分之一，并在后方三分之一处明显收窄；触角 13 节。",
+   "es": "Cabeza más corta y estrecha, mandíbulas más largas y delgadas, labro más corto y estrecho; submentón aproximadamente una cuarta parte más estrecho que en M. nanus, con estrechamiento manifiesto en el tercio posterior; antena de 13 artejos."
   },
   {
    "label": "工蚁",
-   "text": "头 clay colour，缝很清晰；后唇基与头同色，具明显的褐色中缝，在颚关节内方有一大的暗栗色斑；触角 13 或 14 节，第 3 节最短，第 4 节至倒数第二节渐次增长，末节明显更长且稍窄。与 M. nanus 的区别是颚关节斑更大、唇基有暗中缝、额与头后同色而非白色。"
+   "text": "头 clay colour，缝很清晰；后唇基与头同色，具明显的褐色中缝，在颚关节内方有一大的暗栗色斑；触角 13 或 14 节，第 3 节最短，第 4 节至倒数第二节渐次增长，末节明显更长且稍窄。与 M. nanus 的区别是颚关节斑更大、唇基有暗中缝、额与头后同色而非白色。",
+   "es": "Cabeza de color arcilla, con suturas muy netas; postclípeo del mismo color que la cabeza, con una línea media parda manifiesta y una gran mancha castaño oscuro por dentro de la articulación mandibular; antena de 13 o 14 artejos, el 3.º el más corto, los artejos 4.º a penúltimo alargándose progresivamente, el apical manifiestamente más largo y algo más estrecho. Se distingue de M. nanus por la mancha de la articulación mandibular mayor, la línea media oscura del clípeo y la frente del mismo color que la parte posterior de la cabeza, no blanca."
   },
   {
    "label": "有翅成虫",
-   "text": "与 M. nanus 近缘；体色更深，复眼稍大，触角 13 节，翅微刺明显不同。头 dark bay，后唇基明显较浅并具暗中缝；触角 13 节，第 3 节最短；复眼较大，单眼宽卵形、很小；前胸背板如 M. nanus。"
+   "text": "与 M. nanus 近缘；体色更深，复眼稍大，触角 13 节，翅微刺明显不同。头 dark bay，后唇基明显较浅并具暗中缝；触角 13 节，第 3 节最短；复眼较大，单眼宽卵形、很小；前胸背板如 M. nanus。",
+   "es": "Afín a M. nanus; coloración más oscura, ojos compuestos algo mayores, antena de 13 artejos, microespinas alares claramente distintas. Cabeza pardo bayo oscuro, postclípeo manifiestamente más claro y con una línea media oscura; antena de 13 artejos, el 3.º el más corto; ojos compuestos mayores, ocelos anchamente ovalados y muy pequeños; pronoto como en M. nanus."
   }
  ],
  "note": "据 Hill 1927（Mem. Natl. Mus. Melbourne 7）改写；原文作 microcerotermes taylori；量度表 OCR 多处残损，未录；异名、分布与生物学从略。",

@@ -7,7 +7,8 @@
     "S0005"
   ],
   "notes": {
-    "zh-CN": "单型属，主要依肠瓣座的独特发育与无利器白蚁属（Astalotermes）分开；多元相似性分析中与 A. empodius、A. aganus、A. mitis 接近，仅凭若干潜向量值可区分。与虚白蚁属（Acidnotermes）相似之处在于左颚副缘齿几乎未露出摩突；工蚁肠管较多数 Astalotermes 为短。"
+    "zh-CN": "单型属，主要依肠瓣座的独特发育与无利器白蚁属（Astalotermes）分开；多元相似性分析中与 A. empodius、A. aganus、A. mitis 接近，仅凭若干潜向量值可区分。与虚白蚁属（Acidnotermes）相似之处在于左颚副缘齿几乎未露出摩突；工蚁肠管较多数 Astalotermes 为短。",
+    "es": "Monotípico, separado de Astalotermes por el asiento de la válvula entérica; en análisis multivariantes próximo a A. empodius, A. aganus y A. mitis; como Acidnotermes, el diente subapical izquierdo apenas rebasa la muela, e intestino de la obrera más corto que en la mayoría de Astalotermes"
   },
   "traits": {
     "w_soldier_caste": [

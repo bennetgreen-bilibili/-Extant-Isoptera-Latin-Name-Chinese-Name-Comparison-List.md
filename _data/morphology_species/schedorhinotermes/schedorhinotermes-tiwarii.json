@@ -3,11 +3,13 @@
   "sections": [
     {
       "label": "兵蚁",
-      "text": "大型兵蚁：体长 5.60—6.60 mm；头长至颚基 1.68—1.85 mm，头宽 1.60—1.68 mm；触角 16 节；上唇宽 0.50—0.53 mm、长 0.33—0.40 mm；上颚长 0.96—1.02 mm；后颏中长 1.12—1.18 mm，最大宽 0.43—0.50 mm，腰宽 0.30—0.33 mm；前胸背板长 0.60—0.63 mm、最大宽 1.00—1.09 mm；胫距 3∶2∶2。小型兵蚁：体长 3.65—4.09 mm；头长 0.90—1.07 mm，头宽 0.76—0.90 mm；触角 15 节；上唇 0.36—0.45×0.20—0.25 mm；上颚 0.53—0.63 mm；后颏 0.53—0.60×0.30—0.36 mm，腰 0.23—0.26 mm；前胸背板宽 0.56—0.63 mm、长 0.40—0.45 mm。"
+      "text": "大型兵蚁：体长 5.60—6.60 mm；头长至颚基 1.68—1.85 mm，头宽 1.60—1.68 mm；触角 16 节；上唇宽 0.50—0.53 mm、长 0.33—0.40 mm；上颚长 0.96—1.02 mm；后颏中长 1.12—1.18 mm，最大宽 0.43—0.50 mm，腰宽 0.30—0.33 mm；前胸背板长 0.60—0.63 mm、最大宽 1.00—1.09 mm；胫距 3∶2∶2。小型兵蚁：体长 3.65—4.09 mm；头长 0.90—1.07 mm，头宽 0.76—0.90 mm；触角 15 节；上唇 0.36—0.45×0.20—0.25 mm；上颚 0.53—0.63 mm；后颏 0.53—0.60×0.30—0.36 mm，腰 0.23—0.26 mm；前胸背板宽 0.56—0.63 mm、长 0.40—0.45 mm。",
+      "es": "Soldado mayor: longitud del cuerpo 5,60–6,60 mm; longitud de la cápsula cefálica hasta la base de la mandíbula 1,68–1,85 mm, anchura 1,60–1,68 mm; antena de 16 artejos; labro de 0,50–0,53 mm de ancho y 0,33–0,40 mm de largo; mandíbula de 0,96–1,02 mm de largo; postmentón de 1,12–1,18 mm de longitud media, 0,43–0,50 mm de anchura máxima y 0,30–0,33 mm de anchura de la cintura; pronoto de 0,60–0,63 mm de largo y 1,00–1,09 mm de anchura máxima; fórmula de espolones tibiales 3:2:2. Soldado menor: longitud del cuerpo 3,65–4,09 mm; longitud de la cápsula cefálica 0,90–1,07 mm, anchura 0,76–0,90 mm; antena de 15 artejos; labro 0,36–0,45 × 0,20–0,25 mm; mandíbula 0,53–0,63 mm; postmentón 0,53–0,60 × 0,30–0,36 mm, cintura 0,23–0,26 mm; anchura del pronoto…"
     },
     {
       "label": "工蚁",
-      "text": "体色淡黄；头部近方形；触角 15 节；其余性状与量度见原文工蚁记述。"
+      "text": "体色淡黄；头部近方形；触角 15 节；其余性状与量度见原文工蚁记述。",
+      "es": "Coloración amarillo pálido; cápsula cefálica casi cuadrada; antena de 15 artejos; los demás caracteres y medidas figuran en la descripción de la obrera del original."
     }
   ],
   "note": "据 Roonwal & Chhotani 1997 改写；原文英文；原文未描述有翅成虫（Imago: Unknown）；大型兵蚁头宽 OCR 作“1.6()^1.68”，按上下文校为 1.60—1.68 mm；工蚁原文有完整描述与量度，此处仅撮其要。",

@@ -6,7 +6,8 @@
     "S0101"
   ],
   "notes": {
-    "zh-CN": "兵蚁头宽大于 1.8 mm，上颚粗壮短于头宽"
+    "zh-CN": "兵蚁头宽大于 1.8 mm，上颚粗壮短于头宽",
+    "es": "Anchura cefálica del soldado > 1,8 mm; mandíbulas gruesas y más cortas que la anchura cefálica"
   },
   "traits": {
     "s_mandible_form": [

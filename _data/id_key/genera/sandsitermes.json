@@ -6,7 +6,8 @@
     "S0056"
   ],
   "notes": {
-    "zh-CN": "兵蚁单型、头卵形不缢缩、鼻锥形；触角 13 节，端距 2:2:2"
+    "zh-CN": "兵蚁单型、头卵形不缢缩、鼻锥形；触角 13 节，端距 2:2:2",
+    "es": "Soldado monomórfico; cabeza oval sin constricción; nasus cónico; antenas de 13 artejos; espolones 2:2:2"
   },
   "traits": {
     "s_head_shape": [

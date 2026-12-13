@@ -3,11 +3,13 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "兵蚁上颚第一型，与同型种的区别是头壳表面短毛更密。"
+      "text": "兵蚁上颚第一型，与同型种的区别是头壳表面短毛更密。",
+      "es": "Soldado con mandíbulas de tipo I; se distingue de las especies congenéricas del mismo tipo por las sedas cortas más densas en la superficie de la cápsula cefálica."
     },
     {
       "label": "兵蚁",
-      "text": "背面观头侧平行。侧面观背瘤略突出，位于侧缘突起之后。上颚第一型，中部有齿状突。头壳各表面短毛较密，并散布刚毛。后颏有短毛与刚毛。前胸背板有短毛，边缘有刚毛；中胸背板与后胸背板后缘有刚毛；腹部背片密被刚毛与短毛，腹片有短毛、后缘有直立刚毛。"
+      "text": "背面观头侧平行。侧面观背瘤略突出，位于侧缘突起之后。上颚第一型，中部有齿状突。头壳各表面短毛较密，并散布刚毛。后颏有短毛与刚毛。前胸背板有短毛，边缘有刚毛；中胸背板与后胸背板后缘有刚毛；腹部背片密被刚毛与短毛，腹片有短毛、后缘有直立刚毛。",
+      "es": "En vista dorsal, los lados de la cabeza son paralelos. En vista lateral, el tubérculo dorsal es algo prominente y se sitúa por detrás de la protuberancia del margen lateral. Mandíbulas de tipo I, con un diente en la parte media. La cápsula cefálica presenta sedas cortas relativamente densas en todas sus superficies, con setas dispersas. El postmentón lleva sedas cortas y setas. El pronoto tiene sedas cortas y setas en el margen; el mesonoto y el metanoto presentan setas en el margen posterior; los tergitos abdominales están densamente cubiertos de setas y sedas cortas, y los esternitos tienen sedas cortas y setas erectas en el margen posterior."
     }
   ],
   "note": "据 Rocha & Cancello (2009) 新种描述改写，原文英文；原文有翅成虫记为 Unknown；无量度数据。",

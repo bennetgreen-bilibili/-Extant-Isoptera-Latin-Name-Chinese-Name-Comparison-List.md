@@ -8,7 +8,8 @@
     "S0027"
   ],
   "notes": {
-    "zh-CN": "工蚁体型大（头宽超过 0.9 mm），前肠 P1 极宽，食物团在其中呈可见的蛇形路径，据此与南美其他无兵蚁属区分。与 Patawatermes 近缘，但肠瓣具 6 块具刺的骨化板。"
+    "zh-CN": "工蚁体型大（头宽超过 0.9 mm），前肠 P1 极宽，食物团在其中呈可见的蛇形路径，据此与南美其他无兵蚁属区分。与 Patawatermes 近缘，但肠瓣具 6 块具刺的骨化板。",
+    "es": "Obrera grande (anchura cefálica > 0,9 mm); P1 muy ancho y el bolo alimenticio describe un trayecto serpentino visible, lo que lo distingue de los demás géneros sin soldado de Sudamérica. Próximo a Patawatermes, pero la válvula entérica tiene 6 placas esclerotizadas con espinas"
   },
   "traits": {
     "w_soldier_caste": [

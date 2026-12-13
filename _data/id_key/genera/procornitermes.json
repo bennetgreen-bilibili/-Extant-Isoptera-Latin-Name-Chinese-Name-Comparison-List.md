@@ -6,7 +6,8 @@
     "S0108"
   ],
   "notes": {
-    "zh-CN": "兵蚁头矩形或卵形梨形、额管中等长至上唇；触角 13–15 节，端距 2:2:2 或 3:2:2"
+    "zh-CN": "兵蚁头矩形或卵形梨形、额管中等长至上唇；触角 13–15 节，端距 2:2:2 或 3:2:2",
+    "es": "Cabeza del soldado rectangular, oval o piriforme; tubo frontal de longitud media, hasta el labro; antenas de 13–15 artejos; espolones 2:2:2 o 3:2:2"
   },
   "traits": {
     "s_head_shape": [

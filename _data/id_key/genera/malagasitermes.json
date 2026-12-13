@@ -6,7 +6,8 @@
     "S0081"
   ],
   "notes": {
-    "zh-CN": "兵蚁头有明显缩窄后部近球状、额突圆锥形、右颚有短端尖左颚无；触角 12–13 节"
+    "zh-CN": "兵蚁头有明显缩窄后部近球状、额突圆锥形、右颚有短端尖左颚无；触角 12–13 节",
+    "es": "Cabeza del soldado con constricción marcada y parte posterior casi globosa; saliente frontal cónico; mandíbula derecha con punta apical corta, izquierda sin ella; antenas de 12–13 artejos"
   },
   "traits": {
     "s_head_shape": [

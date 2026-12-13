@@ -3,11 +3,13 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "兵蚁头壳近矩形，两侧近平行；触角13节，第2节等于第3、4节之和，第3节最短；上唇长宽约相等，后部两侧近直，向前收窄成宽端；上颚短，强烈钩曲，粗锯齿状，远短于头壳；后颏棒状；前胸背板鞍形，前后缘具弱至明显凹口。"
+   "text": "兵蚁头壳近矩形，两侧近平行；触角13节，第2节等于第3、4节之和，第3节最短；上唇长宽约相等，后部两侧近直，向前收窄成宽端；上颚短，强烈钩曲，粗锯齿状，远短于头壳；后颏棒状；前胸背板鞍形，前后缘具弱至明显凹口。",
+   "es": "Cápsula cefálica del soldado casi rectangular, con los lados casi paralelos; antena de 13 artejos, el 2.º igual a la suma del 3.º y el 4.º, el 3.º el más corto; labro con longitud y anchura aproximadamente iguales, lados posteriores casi rectos, estrechado hacia delante y terminado en un ápice ancho; mandíbulas cortas, fuertemente uncinadas, con dentición gruesa, mucho más cortas que la cápsula cefálica; postmentón en forma de bastón; pronoto en silla de montar, con el borde anterior y el posterior provistos de escotaduras débiles a manifiestas."
   },
   {
    "label": "兵蚁",
-   "text": "头黄褐色；触角浅于头壳；上颚深红褐色；其余体部黄色。头被毛稀疏，前胸背板被毛稍密。体长约4.3-5.3 mm。头壳近矩形，两侧近平行（连上颚长2.29-2.58 mm，至上颚基部1.48-1.74 mm，最大宽0.81-0.95 mm）。触角13节；第2节等于第3、4节之和，第3节最短。上唇长宽约相等，后部两侧近直，向前收窄成宽端。上颚短，强烈钩曲，粗锯齿状；远短于头壳（长0.89 mm）。后颏棒状（长0.81-0.89 mm，最大宽0.29-0.31 mm，腰部宽0.21 mm）。前胸背板鞍形；前缘与后缘具弱至明显凹口（长0.28-0.37 mm，宽0.55-0.63 mm）。"
+   "text": "头黄褐色；触角浅于头壳；上颚深红褐色；其余体部黄色。头被毛稀疏，前胸背板被毛稍密。体长约4.3-5.3 mm。头壳近矩形，两侧近平行（连上颚长2.29-2.58 mm，至上颚基部1.48-1.74 mm，最大宽0.81-0.95 mm）。触角13节；第2节等于第3、4节之和，第3节最短。上唇长宽约相等，后部两侧近直，向前收窄成宽端。上颚短，强烈钩曲，粗锯齿状；远短于头壳（长0.89 mm）。后颏棒状（长0.81-0.89 mm，最大宽0.29-0.31 mm，腰部宽0.21 mm）。前胸背板鞍形；前缘与后缘具弱至明显凹口（长0.28-0.37 mm，宽0.55-0.63 mm）。",
+   "es": "Cabeza pardo amarillenta; antena más clara que la cápsula cefálica; mandíbulas pardo rojizo oscuro; resto del cuerpo amarillo. Pilosidad cefálica escasa, pilosidad del pronoto algo más densa. Longitud del cuerpo aproximadamente 4,3–5,3 mm. Cápsula cefálica casi rectangular, lados casi paralelos (longitud con mandíbulas 2,29–2,58 mm, hasta la base de las mandíbulas 1,48–1,74 mm, anchura máxima 0,81–0,95 mm). Antena de 13 artejos; el 2.º igual a la suma del 3.º y el 4.º, el 3.º el más corto. Labro con longitud y anchura aproximadamente iguales, lados posteriores casi rectos, estrechado hacia delante y terminado en un ápice ancho. Mandíbulas cortas, fuertemente uncinadas, con dentición gruesa; mucho más cortas que la cápsula cefálica (longitud 0,89 mm). Postmentón en forma de bastón (longitud 0,81–0,89 mm, anchura máxima 0,29–0,31 mm, anchura de la cintura 0,21 mm). Pronoto en silla de montar; borde anterior y posterior con escotaduras débiles a manifiestas (longitud 0,28–0,37 mm, anchura 0,55–0,63 mm)."
   }
  ],
  "note": "据 Chhotani (1997)《印度动物志》等翅目第163条种级描述改写；原文英文；仅知兵蚁，原文记有翅成虫未知，缺工蚁与若虫；删去异名表、文献引证、图号与分布记录。",

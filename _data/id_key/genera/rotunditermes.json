@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚具端突、头正圆、触角窝后不缢缩、鼻短圆柱形"
+    "zh-CN": "兵蚁上颚具端突、头正圆、触角窝后不缢缩、鼻短圆柱形",
+    "es": "Mandíbulas del soldado con diente apical; cabeza perfectamente redonda; sin constricción tras las fosas antenales; nasus corto y cilíndrico"
   },
   "traits": {
     "s_head_shape": [

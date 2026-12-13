@@ -6,7 +6,8 @@
     "S0081"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚有或无端尖，头触角后有一小而明显缩窄；工蚁左颚指数 0.56"
+    "zh-CN": "兵蚁上颚有或无端尖，头触角后有一小而明显缩窄；工蚁左颚指数 0.56",
+    "es": "Mandíbulas del soldado con o sin punta apical; pequeña pero clara constricción cefálica tras las antenas; índice mandibular izquierdo de la obrera 0,56"
   },
   "traits": {
     "s_mandible_form": [

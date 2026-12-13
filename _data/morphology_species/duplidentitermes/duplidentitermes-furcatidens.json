@@ -3,11 +3,13 @@
   "sections": [
     {
       "label": "有翅成虫",
-      "text": "额腺孔呈三角形；触角 17 节；胫距 3∶2∶2。量度（原文 Table 6，雄/雌，mm）：头连上唇长 1.76/1.88；头至后唇基前缘 1.22/1.32；头至颚基 1.09/1.22；头宽 1.53/1.61；额腺孔长 0.12/0.15、宽 0.15/0.16；复眼径 0.36/0.34；复眼距下缘 0.09/0.10；单眼长 0.17/0.18、宽 0.12/0.14；单眼距复眼 0.13/0.15；后唇基长 0.29/0.32、宽 0.70/0.73；前胸背板长 0.70/0.79、宽 1.29/1.47；后足胫节长 1.69/1.74；前翅自翅缝长 13.91/15.98、宽 3.69/4.23。"
+      "text": "额腺孔呈三角形；触角 17 节；胫距 3∶2∶2。量度（原文 Table 6，雄/雌，mm）：头连上唇长 1.76/1.88；头至后唇基前缘 1.22/1.32；头至颚基 1.09/1.22；头宽 1.53/1.61；额腺孔长 0.12/0.15、宽 0.15/0.16；复眼径 0.36/0.34；复眼距下缘 0.09/0.10；单眼长 0.17/0.18、宽 0.12/0.14；单眼距复眼 0.13/0.15；后唇基长 0.29/0.32、宽 0.70/0.73；前胸背板长 0.70/0.79、宽 1.29/1.47；后足胫节长 1.69/1.74；前翅自翅缝长 13.91/15.98、宽 3.69/4.23。",
+      "es": "Fontanela triangular; antena de 17 artejos; fórmula de espolones tibiales 3:2:2. Medidas (tabla 6 del original, macho/hembra, mm): longitud cefálica con labro 1,76/1,88; longitud cefálica hasta el borde anterior del postclípeo 1,22/1,32; longitud cefálica hasta la base mandibular 1,09/1,22; anchura cefálica 1,53/1,61; fontanela 0,12/0,15 de largo y 0,15/0,16 de ancho; diámetro del ojo compuesto 0,36/0,34; distancia del ojo compuesto al borde inferior 0,09/0,10; ocelo 0,17/0,18 de largo y 0,12/0,14 de ancho; distancia del ocelo al ojo compuesto 0,13/0,15; postclípeo 0,29/0,32 de largo y 0,70/0,73 de ancho; pronoto 0,70/0,79 de largo y 1,29/1,47 de ancho; tibia posterior 1,69/1,74 de largo; ala anterior desde la sutura alar 13,91/15,98 de largo y 3,69/4,23 de ancho."
     },
     {
       "label": "兵蚁",
-      "text": "头黄，上颚外半红褐；胸部与腹部较头色浅。头与前胸背板具多数稀疏刚毛，头无与之成对比的短毛；上唇前半散布多数刚毛。副模后颏除前部近缘每侧 3 根刚毛外裸露。量度（原文 Table 7，副模，mm）：头长至颚基 2.66；头宽 2.07；头厚 1.64；后颏长 1.64，最大宽 0.80，最小宽 0.45；上唇宽 0.67；左上颚长 1.47；左上颚端至第 1 缘齿 0.38；右上颚端至第 1 缘齿 0.50；前胸背板长 0.78、宽 1.36；后足胫节长 1.71。"
+      "text": "头黄，上颚外半红褐；胸部与腹部较头色浅。头与前胸背板具多数稀疏刚毛，头无与之成对比的短毛；上唇前半散布多数刚毛。副模后颏除前部近缘每侧 3 根刚毛外裸露。量度（原文 Table 7，副模，mm）：头长至颚基 2.66；头宽 2.07；头厚 1.64；后颏长 1.64，最大宽 0.80，最小宽 0.45；上唇宽 0.67；左上颚长 1.47；左上颚端至第 1 缘齿 0.38；右上颚端至第 1 缘齿 0.50；前胸背板长 0.78、宽 1.36；后足胫节长 1.71。",
+      "es": "Cabeza amarilla, con la mitad externa de las mandíbulas pardo rojiza; tórax y abdomen más claros que la cabeza. Cabeza y pronoto con numerosas setas dispersas; la cabeza carece de pelos cortos que contrasten con ellas; la mitad anterior del labro presenta numerosas setas dispersas. Postmentón del paratipo desnudo, salvo 3 setas a cada lado cerca del borde de la parte anterior. Medidas (tabla 7 del original, paratipo, mm): longitud cefálica hasta la base mandibular 2,66; anchura cefálica 2,07; grosor cefálico 1,64; longitud del postmentón 1,64, anchura máxima 0,80, anchura mínima 0,45; anchura del labro 0,67; longitud de la mandíbula izquierda 1,47; distancia del ápice de la mandíbula izquierda al diente marginal 1: 0,38; distancia del ápice de la mandíbula derecha al diente marginal 1: 0,50; longitud del pronoto 0,78, anchura 1,36; longitud de la tibia posterior 1,71."
     }
   ],
   "note": "据 Emerson 1959 改写；原文英文；原文作 Hoplognathotermes furcatidens Sjöstedt，1924 年据兵蚁描述、1926 年补述有翅成虫、兵蚁与工蚁，Emerson 1959 将其归入新属 Duplidentitermes（新组合）。原文 Table 6 为有翅成虫（雄/雌）量度，Table 7 为兵蚁（副模）量度；量度表原以英文行名列出，未使用缩写。",

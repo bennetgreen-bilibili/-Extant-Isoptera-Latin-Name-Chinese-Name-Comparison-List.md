@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头四角形、上唇舌形、额腺孔大而直立；触角 15 节"
+    "zh-CN": "兵蚁头四角形、上唇舌形、额腺孔大而直立；触角 15 节",
+    "es": "Cabeza del soldado cuadrangular; labro lingüiforme; poro de la glándula frontal grande y erecto; antenas de 15 artejos"
   },
   "traits": {
     "s_head_shape": [

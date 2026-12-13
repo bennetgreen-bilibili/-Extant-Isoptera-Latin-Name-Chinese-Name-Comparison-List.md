@@ -6,7 +6,8 @@
     "S0047"
   ],
   "notes": {
-    "zh-CN": "兵蚁二型：大型兵鼻短柱形、头极弱缢缩；小型兵鼻弱锥形、缢缩更明显；触角 12–13 节"
+    "zh-CN": "兵蚁二型：大型兵鼻短柱形、头极弱缢缩；小型兵鼻弱锥形、缢缩更明显；触角 12–13 节",
+    "es": "Soldado dimórfico: el grande con nasus corto y cilíndrico y cabeza muy poco constreñida; el pequeño con nasus débilmente cónico y constricción más marcada; antenas de 12–13 artejos"
   },
   "traits": {
     "s_nasus": [

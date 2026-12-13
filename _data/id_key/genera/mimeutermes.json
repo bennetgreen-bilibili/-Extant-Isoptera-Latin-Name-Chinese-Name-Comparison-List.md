@@ -6,7 +6,8 @@
     "S0047"
   ],
   "notes": {
-    "zh-CN": "兵蚁单型、鼻粗锥形、头背视不缢缩连鼻呈陀螺形；触角 12 节"
+    "zh-CN": "兵蚁单型、鼻粗锥形、头背视不缢缩连鼻呈陀螺形；触角 12 节",
+    "es": "Soldado monomórfico; nasus grueso y cónico; cabeza no constreñida en vista dorsal, formando con el nasus una figura de peonza; antenas de 12 artejos"
   },
   "traits": {
     "s_nasus": [

@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "有翅成虫：囟为长卵形，常部分或完全凹陷，小于单眼；左上颚第 3 缘齿突出于其与第 1 缘齿之间的切缘之外；端齿与第 1 缘齿尖之间的距离小于第 1 与第 3 缘齿之间的距离。兵蚁：体型变异远大于以往记载，前足基节无刺。"
+      "text": "有翅成虫：囟为长卵形，常部分或完全凹陷，小于单眼；左上颚第 3 缘齿突出于其与第 1 缘齿之间的切缘之外；端齿与第 1 缘齿尖之间的距离小于第 1 与第 3 缘齿之间的距离。兵蚁：体型变异远大于以往记载，前足基节无刺。",
+      "es": "Alado: fontanela ovalada alargada, a menudo parcial o totalmente deprimida, menor que el ocelo; el 3.er diente marginal de la mandíbula izquierda sobresale del margen cortante situado entre éste y el 1.er diente marginal; la distancia entre el diente apical y la punta del 1.er diente marginal es menor que la distancia entre el 1.º y el 3.er diente marginal. Soldado: la variación de tamaño es mucho mayor que la registrada hasta ahora; la coxa protorácica carece de espina."
     },
     {
       "label": "有翅成虫",
-      "text": "在 Sjöstedt 描述之外补充：囟长卵形，常部分或完全凹陷，小于单眼；左上颚第 3 缘齿突出于连接第 1 缘齿的切缘之外；端齿尖与第 1 缘齿尖之间的距离小于第 1 与第 3 缘齿尖之间的距离。量度：头宽（连复眼）1.02—1.11，复眼最大直径 0.28—0.31，单眼长 0.06—0.09、宽 0.10—0.16，单眼至复眼距 0.02—0.07，前胸背板宽 0.86—0.97、长 0.54—0.61，后足胫节长 1.00—1.14，前翅长 8.00—10.7。"
+      "text": "在 Sjöstedt 描述之外补充：囟长卵形，常部分或完全凹陷，小于单眼；左上颚第 3 缘齿突出于连接第 1 缘齿的切缘之外；端齿尖与第 1 缘齿尖之间的距离小于第 1 与第 3 缘齿尖之间的距离。量度：头宽（连复眼）1.02—1.11，复眼最大直径 0.28—0.31，单眼长 0.06—0.09、宽 0.10—0.16，单眼至复眼距 0.02—0.07，前胸背板宽 0.86—0.97、长 0.54—0.61，后足胫节长 1.00—1.14，前翅长 8.00—10.7。",
+      "es": "Complementos a la descripción de Sjöstedt: fontanela ovalada alargada, a menudo parcial o totalmente deprimida, menor que el ocelo; el 3.er diente marginal de la mandíbula izquierda sobresale del margen cortante que lo une al 1.er diente marginal; la distancia entre la punta del diente apical y la del 1.er diente marginal es menor que la distancia entre las puntas del 1.º y del 3.er diente marginal. Medidas: anchura de la cápsula cefálica (con los ojos compuestos) 1,02–1,11, diámetro máximo del ojo compuesto 0,28–0,31, longitud del ocelo 0,06–0,09 y anchura 0,10–0,16, distancia del ocelo al ojo compuesto 0,02–0,07, anchura del pronoto 0,86–0,97 y longitud 0,54–0,61, longitud de la tibia posterior 1,00–1,14, longitud del ala anterior 8,00–10,7."
     },
     {
       "label": "兵蚁",
-      "text": "体型变异较以往记载大得多；前足基节无刺。量度：头长 1.14—1.66，头最宽 1.02—1.30，上颚基宽 0.70—0.87，头厚 0.82—1.00，左上颚长 0.61—0.75，前胸背板长 0.30—0.40、宽 0.61—0.75。"
+      "text": "体型变异较以往记载大得多；前足基节无刺。量度：头长 1.14—1.66，头最宽 1.02—1.30，上颚基宽 0.70—0.87，头厚 0.82—1.00，左上颚长 0.61—0.75，前胸背板长 0.30—0.40、宽 0.61—0.75。",
+      "es": "La variación de tamaño es mucho mayor que la registrada hasta ahora; la coxa protorácica carece de espina. Medidas: longitud de la cápsula cefálica 1,14–1,66, anchura máxima de la cápsula cefálica 1,02–1,30, anchura basal de la mandíbula 0,70–0,87, grosor de la cápsula cefálica 0,82–1,00, longitud de la mandíbula izquierda 0,61–0,75, longitud del pronoto 0,30–0,40 y anchura 0,61–0,75."
     }
   ],
   "sources": [

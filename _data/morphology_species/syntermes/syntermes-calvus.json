@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "兵蚁以延长的上颚、相对小的颚齿、明显膨大的后颏、细长的胸背刺及稀疏的头部毛被为特征；最相似的兵蚁是 S. peruanus（额管较短、头顶毛更多）与 S. molestus（上颚较短、右上颚 M1 更显著、后颏膨大程度较低，且头部通常有些细长的毛）。"
+      "text": "兵蚁以延长的上颚、相对小的颚齿、明显膨大的后颏、细长的胸背刺及稀疏的头部毛被为特征；最相似的兵蚁是 S. peruanus（额管较短、头顶毛更多）与 S. molestus（上颚较短、右上颚 M1 更显著、后颏膨大程度较低，且头部通常有些细长的毛）。",
+      "es": "Soldado caracterizado por sus mandíbulas alargadas, dientes mandibulares relativamente pequeños, postmentón marcadamente inflado, setas del noto torácico finas y largas y pilosidad cefálica laxa; los soldados más semejantes son los de S. peruanus (tubo frontal más corto, más sedas en el vértex) y S. molestus (mandíbulas más cortas, M1 de la mandíbula derecha más marcado, postmentón menos inflado y cabeza generalmente con algunas sedas finas y largas)."
     },
     {
       "label": "兵蚁",
-      "text": "头壳短，长与宽近等；两侧向前收缩；头后缘近圆。额管中等突出，孔在背面观不可见，常位于一小凹中。上唇短，长与宽近等；上唇侧角呈钝角；上唇中叶延长。触角节数见量度段。"
+      "text": "头壳短，长与宽近等；两侧向前收缩；头后缘近圆。额管中等突出，孔在背面观不可见，常位于一小凹中。上唇短，长与宽近等；上唇侧角呈钝角；上唇中叶延长。触角节数见量度段。",
+      "es": "Cápsula cefálica corta, longitud casi igual a la anchura; lados convergentes hacia delante; borde posterior de la cabeza casi circular. Tubo frontal moderadamente prominente, orificio no visible en visión dorsal, a menudo situado en una pequeña depresión. Labro corto, longitud casi igual a la anchura; ángulos laterales del labro obtusos; lóbulo medio del labro alargado. Número de artejos antenales: véase el apartado de medidas."
     },
     {
       "label": "工蚁",
-      "text": "工蚁：相对兵蚁而言头壳甚大（与本属其它种的这一比例相比）；头面散布许多刚毛；后唇基约有 10 根刚毛。囟大而圆。触角 20 节。胸部背板刺中等发达。上颚与 S. spinosus 很相似。"
+      "text": "工蚁：相对兵蚁而言头壳甚大（与本属其它种的这一比例相比）；头面散布许多刚毛；后唇基约有 10 根刚毛。囟大而圆。触角 20 节。胸部背板刺中等发达。上颚与 S. spinosus 很相似。",
+      "es": "Obrera: cápsula cefálica mucho mayor que la del soldado (en comparación con esta proporción en las demás especies del género); cara cefálica con numerosas setas dispersas; postclípeo con unas 10 setas. Fontanela grande y circular. Antenas de 20 artejos. Setas del noto torácico moderadamente desarrolladas. Mandíbulas muy similares a las de S. spinosus."
     }
   ],
   "sources": [

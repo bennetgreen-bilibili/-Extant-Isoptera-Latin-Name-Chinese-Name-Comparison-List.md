@@ -6,7 +6,8 @@
     "S0069"
   ],
   "notes": {
-    "zh-CN": "兵蚁三型、头宽圆无触角后收缩，具一对退化单眼；工蚁触角 14 节"
+    "zh-CN": "兵蚁三型、头宽圆无触角后收缩，具一对退化单眼；工蚁触角 14 节",
+    "es": "Soldado trimórfico; cabeza ancha y redondeada, sin constricción tras las antenas; un par de ocelos reducidos; antenas de la obrera de 14 artejos"
   },
   "traits": {
     "s_head_shape": [

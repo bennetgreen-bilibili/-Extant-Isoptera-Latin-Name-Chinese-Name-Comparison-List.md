@@ -8,7 +8,8 @@
     "S0072"
   ],
   "notes": {
-    "zh-CN": "兵蚁头后部具四个角状突起，上颚穿刺型；有翅成虫触角 15 节"
+    "zh-CN": "兵蚁头后部具四个角状突起，上颚穿刺型；有翅成虫触角 15 节",
+    "es": "Parte posterior de la cabeza del soldado con cuatro salientes córneos; mandíbulas de tipo perforante; antenas del alado de 15 artejos"
   },
   "traits": {
     "s_mandible_form": [

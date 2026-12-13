@@ -7,7 +7,8 @@
     "S0005"
   ],
   "notes": {
-    "zh-CN": "工蚁肠瓣内垫的刺列构成本属最显著的识别特征：第 3、4 位的刺显著并突出瓣口，通常约 100 倍放大即可在酒精标本上看到。仅软白蚁属（Amalotermes）肠瓣具类似刺，但后者工蚁头小、褐色，且刺几呈辐射对称。"
+    "zh-CN": "工蚁肠瓣内垫的刺列构成本属最显著的识别特征：第 3、4 位的刺显著并突出瓣口，通常约 100 倍放大即可在酒精标本上看到。仅软白蚁属（Amalotermes）肠瓣具类似刺，但后者工蚁头小、褐色，且刺几呈辐射对称。",
+    "es": "La fila de espinas del almohadillado valvular de la obrera es el carácter más conspicuo: las de las posiciones 3 y 4 sobresalen de la abertura y se ven en alcohol con unos 100 aumentos; solo Amalotermes tiene espinas parecidas, pero su obrera es pequeña y parda y las espinas casi radialmente simétricas"
   },
   "traits": {
     "w_soldier_caste": [

@@ -7,7 +7,8 @@
     "S0114"
   ],
   "notes": {
-    "zh-CN": "兵蚁上颚短粗无中齿；触角 12 节；有翅成虫仅知下颚须末节膨大"
+    "zh-CN": "兵蚁上颚短粗无中齿；触角 12 节；有翅成虫仅知下颚须末节膨大",
+    "es": "Mandíbulas del soldado cortas y gruesas, sin diente medio; antenas de 12 artejos; del alado solo se conoce el último artejo del palpo maxilar dilatado"
   },
   "traits": {
     "s_head_shape": [

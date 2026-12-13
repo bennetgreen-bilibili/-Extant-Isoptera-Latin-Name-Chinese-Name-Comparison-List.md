@@ -3,19 +3,23 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "体型小于 Mirotermes niapuensis，上颚形状亦与之不同；与 Schmitz 鉴定的 Stanleyville 标本完全一致。"
+      "text": "体型小于 Mirotermes niapuensis，上颚形状亦与之不同；与 Schmitz 鉴定的 Stanleyville 标本完全一致。",
+      "es": "El tamaño es menor que en Mirotermes niapuensis y la forma de las mandíbulas también difiere; coincide por completo con los ejemplares de Stanleyville identificados por Schmitz."
     },
     {
       "label": "有翅成虫",
-      "text": "头黄褐，卵形；囟小、白色，囟前有三个肌痕。触角第 3 节约为第 2 或第 4 节的两倍长，并显出分节的迹象。复眼中等大，靠近头的下缘。单眼中等大，与复眼的距离大于其自身的宽度。后唇基比头色浅，具一条不明显的纵中线。前胸背板比头色略浅，后缘凹入。中胸与后胸背板的后缘极窄地凹入。量度：头长 1.23，头宽 1.10，复眼直径 0.38，前胸背板长 0.57、宽 0.97，后足胫节长 1.03 mm；母蚁体长 19.00、腹部宽 3.00 mm。"
+      "text": "头黄褐，卵形；囟小、白色，囟前有三个肌痕。触角第 3 节约为第 2 或第 4 节的两倍长，并显出分节的迹象。复眼中等大，靠近头的下缘。单眼中等大，与复眼的距离大于其自身的宽度。后唇基比头色浅，具一条不明显的纵中线。前胸背板比头色略浅，后缘凹入。中胸与后胸背板的后缘极窄地凹入。量度：头长 1.23，头宽 1.10，复眼直径 0.38，前胸背板长 0.57、宽 0.97，后足胫节长 1.03 mm；母蚁体长 19.00、腹部宽 3.00 mm。",
+      "es": "Cabeza pardo amarillenta, oval; fontanela pequeña y blanca, con tres impresiones musculares por delante de ella. Artejo 3 de la antena de aproximadamente el doble de largo que el 2 o el 4, con indicios de división. Ojos compuestos de tamaño medio, próximos al borde inferior de la cabeza. Ocelos de tamaño medio, separados de los ojos compuestos más que su propia anchura. Postclípeo más claro que la cabeza, con una línea media longitudinal poco evidente. Pronoto algo más claro que la cabeza, con el borde posterior escotado. Borde posterior del mesonoto y del metanoto escotado muy estrechamente. Medidas: longitud de la cabeza 1,23; anchura de la cabeza 1,10; diámetro del ojo compuesto 0,38; pronoto de 0,57 de largo y 0,97 de ancho; longitud de la tibia posterior 1,03 mm; longitud del cuerpo de la reina 19,00 y anchura del abdomen 3,00 mm."
     },
     {
       "label": "兵蚁",
-      "text": "头红黄，长方形，两侧平直而平行；后颏无尖突。触角 14 节，第 2 节与第 3 节等长，第 4 节短于第 3 节。上唇深裂，两叶的端部都较尖。上颚各在基部附近具一小齿；左上颚弯曲不匀，在两处折成角状；右上颚均匀弯曲。前胸背板前缘略凹入。量度：头连上颚长 3.05，头宽 1.10，触角长 2.00，前胸背板长 0.26、宽 0.67，后足胫节长 0.89，左上颚长 1.57 mm。"
+      "text": "头红黄，长方形，两侧平直而平行；后颏无尖突。触角 14 节，第 2 节与第 3 节等长，第 4 节短于第 3 节。上唇深裂，两叶的端部都较尖。上颚各在基部附近具一小齿；左上颚弯曲不匀，在两处折成角状；右上颚均匀弯曲。前胸背板前缘略凹入。量度：头连上颚长 3.05，头宽 1.10，触角长 2.00，前胸背板长 0.26、宽 0.67，后足胫节长 0.89，左上颚长 1.57 mm。",
+      "es": "Cabeza rojo amarillenta, rectangular, con los lados rectos y paralelos; postmentón sin tubérculo agudo. Antena de 14 artejos, artejo 2 y artejo 3 de igual longitud y artejo 4 más corto que el 3. Labro profundamente hendido, con el extremo de ambos lóbulos bastante agudo. Mandíbulas con un diente pequeño cerca de la base cada una; mandíbula izquierda de curvatura irregular, acodada en dos puntos; mandíbula derecha uniformemente curvada. Borde anterior del pronoto algo escotado. Medidas: longitud de la cabeza con mandíbulas 3,05; anchura de la cabeza 1,10; longitud de la antena 2,00; pronoto de 0,26 de largo y 0,67 de ancho; longitud de la tibia posterior 0,89; longitud de la mandíbula izquierda 1,57 mm."
     },
     {
       "label": "工蚁",
-      "text": "触角 14 节。量度：头宽 0.86，后足胫节长 0.72 mm。"
+      "text": "触角 14 节。量度：头宽 0.86，后足胫节长 0.72 mm。",
+      "es": "Antena de 14 artejos. Medidas: anchura de la cabeza 0,86; longitud de la tibia posterior 0,72 mm."
     }
   ],
   "sources": [

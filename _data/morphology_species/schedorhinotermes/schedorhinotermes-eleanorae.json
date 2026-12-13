@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "有翅成虫",
-      "text": "脱翅个体：不连翅体长 6.8—7.0 mm；头长 1.38—1.40 mm，头宽（含复眼）1.75 mm；复眼最大径 0.50—0.53 mm、最小径 0.48 mm；单眼 0.18 mm，距复眼 0.05—0.08 mm；触角 14 节以上；上唇 0.37×0.53 mm；前胸背板宽 1.48—1.55 mm、长 0.85—0.90 mm；胫距 3∶2∶2；跗节 4 节。"
+      "text": "脱翅个体：不连翅体长 6.8—7.0 mm；头长 1.38—1.40 mm，头宽（含复眼）1.75 mm；复眼最大径 0.50—0.53 mm、最小径 0.48 mm；单眼 0.18 mm，距复眼 0.05—0.08 mm；触角 14 节以上；上唇 0.37×0.53 mm；前胸背板宽 1.48—1.55 mm、长 0.85—0.90 mm；胫距 3∶2∶2；跗节 4 节。",
+      "es": "Individuo dealado: longitud corporal sin alas 6,8–7,0 mm; longitud cefálica 1,38–1,40 mm, anchura cefálica (con los ojos compuestos) 1,75 mm; diámetro máximo del ojo compuesto 0,50–0,53 mm, diámetro mínimo 0,48 mm; ocelo 0,18 mm, a 0,05–0,08 mm del ojo compuesto; antena de más de 14 artejos; labro 0,37×0,53 mm; anchura del pronoto 1,48–1,55 mm, longitud 0,85–0,90 mm; espolones tibiales 3:2:2; tarso de 4 artejos."
     },
     {
       "label": "兵蚁",
-      "text": "大型兵蚁原文未获（Soldier major: Unknown）。小型兵蚁：体长 2.95—3.30 mm；头长至颚基 0.73—0.79 mm，头宽 0.68—0.70 mm；触角 14 节；上唇长 0.38—0.43 mm、宽 0.15—0.20 mm；上颚长 0.45—0.50 mm；后颏长 0.38—0.40 mm，最大宽 0.28 mm，腰宽 0.18—0.20 mm；前胸背板宽 0.43—0.48 mm、长 0.30 mm；胫距 3∶2∶2。"
+      "text": "大型兵蚁原文未获（Soldier major: Unknown）。小型兵蚁：体长 2.95—3.30 mm；头长至颚基 0.73—0.79 mm，头宽 0.68—0.70 mm；触角 14 节；上唇长 0.38—0.43 mm、宽 0.15—0.20 mm；上颚长 0.45—0.50 mm；后颏长 0.38—0.40 mm，最大宽 0.28 mm，腰宽 0.18—0.20 mm；前胸背板宽 0.43—0.48 mm、长 0.30 mm；胫距 3∶2∶2。",
+      "es": "El soldado mayor no se obtuvo en el original (Soldier major: Unknown). Soldado menor: longitud del cuerpo 2,95–3,30 mm; longitud de la cápsula cefálica hasta la base de la mandíbula 0,73–0,79 mm, anchura de la cápsula cefálica 0,68–0,70 mm; antena de 14 artejos; labro de 0,38–0,43 mm de largo y 0,15–0,20 mm de ancho; mandíbula de 0,45–0,50 mm de largo; postmentón de 0,38–0,40 mm de largo, anchura máxima 0,28 mm, anchura de la cintura 0,18–0,20 mm; pronoto de 0,43–0,48 mm de ancho y 0,30 mm de largo; fórmula de espolones tibiales 3:2:2."
     },
     {
       "label": "工蚁",
-      "text": "体长 3.90—4.40 mm；头长 0.98—1.05 mm，头宽 1.13—1.18 mm；触角 15 节；前胸背板宽 0.55—0.58 mm、长 0.23—0.25 mm。"
+      "text": "体长 3.90—4.40 mm；头长 0.98—1.05 mm，头宽 1.13—1.18 mm；触角 15 节；前胸背板宽 0.55—0.58 mm、长 0.23—0.25 mm。",
+      "es": "Longitud del cuerpo 3,90–4,40 mm; longitud de la cápsula cefálica 0,98–1,05 mm, anchura 1,13–1,18 mm; antena de 15 artejos; pronoto de 0,55–0,58 mm de ancho y 0,23–0,25 mm de largo."
     }
   ],
   "note": "据 Roonwal & Chhotani 1997 改写；原文英文；原文复眼最大径作“0.S0-0.S3”（OCR 字母 S 代 5），按上下文校为 0.50—0.53 mm；原文未描述大型兵蚁。",

@@ -3,15 +3,18 @@
   "sections": [
     {
       "label": "兵蚁",
-      "text": "头黄色，上颚褐色，腹部白色。头部刚毛极稀疏，腹节背板仅被显微细毛。头略呈长方形而延长，四角圆，背面略拱，前方平截；无囟；后唇基后缘弓形、前缘直；上唇短而宽，舌状；上颚细长，军刀状，端部强烈内弯成刺状，咀嚼缘具细锯齿；触角 13 节，第 1 节很粗，第 3 节短于并窄于第 2 节，第 4 节与第 2 节等长；前胸背板鞍形，前缘与后缘均圆。"
+      "text": "头黄色，上颚褐色，腹部白色。头部刚毛极稀疏，腹节背板仅被显微细毛。头略呈长方形而延长，四角圆，背面略拱，前方平截；无囟；后唇基后缘弓形、前缘直；上唇短而宽，舌状；上颚细长，军刀状，端部强烈内弯成刺状，咀嚼缘具细锯齿；触角 13 节，第 1 节很粗，第 3 节短于并窄于第 2 节，第 4 节与第 2 节等长；前胸背板鞍形，前缘与后缘均圆。",
+      "es": "Cabeza amarilla, mandíbula parda, abdomen blanco. Setas cefálicas muy escasas; tergitos abdominales cubiertos sólo de pelos microscópicos finos. Cabeza algo rectangular y alargada, de ángulos redondeados, débilmente arqueada en el dorso y truncada en la parte anterior; sin fontanela; postclípeo con el borde posterior arqueado y el anterior recto; labro corto y ancho, linguiforme; mandíbula alargada y estrecha, en forma de sable, con el ápice fuertemente curvado hacia dentro y acabado en punta, borde masticador finamente dentado; antena de 13 artejos, el primero muy grueso, el tercero más corto y estrecho que el segundo, el cuarto tan largo como el segundo; pronoto en silla de montar, con los bordes anterior y posterior redondeados."
     },
     {
       "label": "工蚁",
-      "text": "头淡黄色，腹部白色。头部被中等刚毛，腹节背板密生细毛。头宽卵形，略长于宽；头缝不清楚，发白；后唇基基部长为宽之半，前缘直、后缘凸、略隆起，中央有一浅沟；触角 13 节，第 3 节极小，长为第 2 节之半，第 4 节长于第 3 节；前胸背板鞍形，前缘中央微凹。"
+      "text": "头淡黄色，腹部白色。头部被中等刚毛，腹节背板密生细毛。头宽卵形，略长于宽；头缝不清楚，发白；后唇基基部长为宽之半，前缘直、后缘凸、略隆起，中央有一浅沟；触角 13 节，第 3 节极小，长为第 2 节之半，第 4 节长于第 3 节；前胸背板鞍形，前缘中央微凹。",
+      "es": "Cabeza amarillo pálido, abdomen blanco. Cabeza con setas medianas; tergitos abdominales densamente cubiertos de pelos finos. Cabeza oval ancha, algo más larga que ancha; sutura cefálica poco marcada, blanquecina; postclípeo cuya longitud basal es la mitad de su anchura, con el borde anterior recto, el posterior convexo y el conjunto algo convexo, y un surco superficial en el centro; antena de 13 artejos, el tercero muy pequeño, de longitud la mitad del segundo, el cuarto más largo que el tercero; pronoto en silla de montar, con el centro del borde anterior débilmente cóncavo."
     },
     {
       "label": "其他",
-      "text": "量度（mm）。兵蚁：体长 5.50，头连上颚长 2.56—2.66，头长（无上颚）1.66—1.72，前胸背板长 0.66。工蚁：头宽 0.94，前胸背板宽 0.58。有翅成虫未描述。模式产地菲律宾吕宋岛洛斯巴尼奥斯（Los-Banos），Baker 教授采集。"
+      "text": "量度（mm）。兵蚁：体长 5.50，头连上颚长 2.56—2.66，头长（无上颚）1.66—1.72，前胸背板长 0.66。工蚁：头宽 0.94，前胸背板宽 0.58。有翅成虫未描述。模式产地菲律宾吕宋岛洛斯巴尼奥斯（Los-Banos），Baker 教授采集。",
+      "es": "Medidas (mm). Soldado: longitud del cuerpo 5,50, longitud de la cabeza incluida la mandíbula 2,56–2,66, longitud cefálica (sin mandíbula) 1,66–1,72, longitud del pronoto 0,66. Obrera: anchura cefálica 0,94, anchura del pronoto 0,58. Alado no descrito. Localidad típica: Los Baños, isla de Luzón, Filipinas; recolectada por el profesor Baker."
     }
   ],
   "note": "据 Oshima (1914) 的原始描述改写，原文为英文；原文只描述兵蚁与工蚁，并注明有翅成虫未知。扫描文本中兵蚁头宽、兵蚁前胸背板宽与工蚁体长三处数字损坏（分别作「O3」「0.34」「42O」），无法可靠复原，故不录入；其余数字照原文。",

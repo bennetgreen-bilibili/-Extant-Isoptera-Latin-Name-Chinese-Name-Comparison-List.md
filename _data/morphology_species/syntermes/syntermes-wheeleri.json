@@ -3,19 +3,23 @@
   "sections": [
     {
       "label": "鉴别要点",
-      "text": "有翅成虫似 S. peruanus 但更大；与 S. molestus、S. magnoculus 的表面也相似，但后两者通常更大、复眼按比例更大。兵蚁与 S. grandis 相似，有时难以区分：本种更小、头两侧更平行、上颚更直且缘齿更小、头部毛更多。"
+      "text": "有翅成虫似 S. peruanus 但更大；与 S. molestus、S. magnoculus 的表面也相似，但后两者通常更大、复眼按比例更大。兵蚁与 S. grandis 相似，有时难以区分：本种更小、头两侧更平行、上颚更直且缘齿更小、头部毛更多。",
+      "es": "Alado parecido a S. peruanus pero mayor; también semejante en apariencia a S. molestus y S. magnoculus, aunque estas dos especies suelen ser mayores y tener los ojos compuestos proporcionalmente mayores. Soldado similar a S. grandis, a veces difícil de separar: la presente especie es menor, con los lados cefálicos más paralelos, las mandíbulas más rectas y con dientes marginales más pequeños, y la pilosidad cefálica más abundante."
     },
     {
       "label": "有翅成虫",
-      "text": "复眼中等大，大于头宽的 1/4；单眼小；囟略延长，有时近三角形。触角 20 节。前胸背板前角……（原文续页）。"
+      "text": "复眼中等大，大于头宽的 1/4；单眼小；囟略延长，有时近三角形。触角 20 节。前胸背板前角……（原文续页）。",
+      "es": "Ojo compuesto de tamaño medio, mayor que 1/4 del ancho cefálico; ocelos pequeños; fontanela algo alargada, a veces casi triangular. Antena de 20 artejos. Ángulo anterior del pronoto… (continúa en la página siguiente del original)."
     },
     {
       "label": "兵蚁",
-      "text": "头壳短，头长与头宽近等；两侧向前微收缩或近平行；头后缘圆。额管甚短，孔在背面观清晰可见。上唇短，长与宽近等；侧角约成直角；中叶短。触角 19—20 节。后颏中部附近收缩。"
+      "text": "头壳短，头长与头宽近等；两侧向前微收缩或近平行；头后缘圆。额管甚短，孔在背面观清晰可见。上唇短，长与宽近等；侧角约成直角；中叶短。触角 19—20 节。后颏中部附近收缩。",
+      "es": "Cápsula cefálica corta, casi tan larga como ancha; lados ligeramente convergentes hacia delante o casi paralelos; margen posterior redondeado. Tubo frontal muy corto, con el orificio claramente visible en vista dorsal. Labro corto, casi tan largo como ancho; ángulos laterales aproximadamente rectos; lóbulo medio corto. Antena de 19–20 artejos. Postmentón contraído cerca del centro."
     },
     {
       "label": "工蚁",
-      "text": "大型工蚁：头壳与后唇基密被短而直的刚毛；囟略延长并中等大。触角 19—20 节。胸背刺弱。上颚与 S. grandis 很相似，臼齿板宽。后肠很大，后肠第 1 与第 3 节强烈膨大；混合段主中肠延长部……"
+      "text": "大型工蚁：头壳与后唇基密被短而直的刚毛；囟略延长并中等大。触角 19—20 节。胸背刺弱。上颚与 S. grandis 很相似，臼齿板宽。后肠很大，后肠第 1 与第 3 节强烈膨大；混合段主中肠延长部……",
+      "es": "Obrera mayor: cápsula cefálica y postclípeo densamente cubiertos de setas cortas y rectas; fontanela algo alargada y de tamaño medio. Antena de 19–20 artejos. Espinas de los notos torácicos débiles. Mandíbulas muy semejantes a las de S. grandis, con la placa molar ancha. Proctodeo muy grande, con los segmentos 1 y 3 del proctodeo fuertemente dilatados; prolongación mesentérica principal del segmento mixto…"
     }
   ],
   "sources": [

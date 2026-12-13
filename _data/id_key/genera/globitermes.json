@@ -6,7 +6,8 @@
     "S0001"
   ],
   "notes": {
-    "zh-CN": "兵蚁头短厚近圆，上颚细长端部钩状；触角至多 15 节"
+    "zh-CN": "兵蚁头短厚近圆，上颚细长端部钩状；触角至多 15 节",
+    "es": "Cabeza del soldado corta, gruesa y casi redonda; mandíbulas finas y largas de ápice ganchudo; antenas de hasta 15 artejos"
   },
   "traits": {
     "s_head_shape": [

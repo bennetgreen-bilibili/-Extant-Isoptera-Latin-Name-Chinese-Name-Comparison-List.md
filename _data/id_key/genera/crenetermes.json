@@ -6,7 +6,8 @@
     "S0033"
   ],
   "notes": {
-    "zh-CN": "兵蚁头矩形、上唇近方形具沟、上颚 Termes 式；触角 15 节"
+    "zh-CN": "兵蚁头矩形、上唇近方形具沟、上颚 Termes 式；触角 15 节",
+    "es": "Cabeza del soldado rectangular; labro casi cuadrado con surco; mandíbulas de tipo Termes; antenas de 15 artejos"
   },
   "traits": {
     "s_head_shape": [
