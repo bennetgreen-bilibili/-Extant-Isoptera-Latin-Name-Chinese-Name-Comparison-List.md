@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 829,
+    "count": 831,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-13T20:47:37+08:00",
+    "updated": "2026-12-14T03:16:51+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -51546,6 +51546,62 @@
         }
       ],
       "id": "S0830"
+    },
+    {
+      "title": "Verifying WordPress sites on Bing Webmaster | Microsoft Learn",
+      "source_type": "web",
+      "reliability": "official",
+      "url": "https://learn.microsoft.com/en-us/bingwebmaster/verifying-wordpress",
+      "publisher": "Microsoft Learn",
+      "lang": "en",
+      "license": "unknown",
+      "retrieved_via": "web_fetch",
+      "year": 2022,
+      "evidence": [
+        {
+          "quote": "Click on \"Add Meta Tag\". From tag type dropdown, select \"name\" and enter `msvalidate.01` as \"name Value\". Paste the 32-letter GUID obtained above in \"content Atrribute\" field.",
+          "locator": "step 9",
+          "note": "支撑：Bing Webmaster Tools 的元标记验证方式，meta name 为 msvalidate.01，content 为 32 位 GUID"
+        }
+      ],
+      "used_in": [
+        "README.md",
+        "_config.yml",
+        "_layouts/default.html"
+      ],
+      "notes": "官方帮助文档（last updated 2022-10-13）。Bing 帮助中心页面 www2.bing.com/webmasters/help/add-and-verify-site 是 JS 渲染的空壳，抓不到正文；此页为 Microsoft Learn 上同一流程的官方说明。",
+      "accessed": "2026-12-14T03:16:51+08:00",
+      "canonical_key": "url:https://learn.microsoft.com/en-us/bingwebmaster/verifying-wordpress",
+      "id": "S0831"
+    },
+    {
+      "title": "Creating a PyPI project with a Trusted Publisher - PyPI User Documentation",
+      "source_type": "web",
+      "reliability": "official",
+      "url": "https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc/",
+      "publisher": "Python Package Index (PyPI)",
+      "lang": "en",
+      "license": "unknown",
+      "retrieved_via": "web_fetch",
+      "evidence": [
+        {
+          "quote": "This again reduces the number of steps needed to set up a fully automated PyPI publishing workflow: rather than having to manually upload a first release to \"prime\" the project on PyPI, you can configure a \"pending\" publisher that will _create_ the project when used for the first time.",
+          "locator": "§ Creating a PyPI project with a Trusted Publisher, ¶1",
+          "note": "支撑：首次发布可用 pending publisher 直接建项目，无需本地先传一版"
+        },
+        {
+          "quote": "Like with \"normal\" Trusted Publishing, configuring a GitHub Actions environment is **optional but strongly recommended**.",
+          "locator": "§ GitHub Actions, Note",
+          "note": "支撑：workflow 里用 environment: pypi + id-token: write 的做法"
+        }
+      ],
+      "used_in": [
+        ".github/workflows/publish-termite-names.yml"
+      ],
+      "notes": "官方 PyPI 用户文档；页面给出的示例即 owner/repo + workflow 文件名 + environment 名三项匹配。",
+      "accessed": "2026-12-14T03:16:51+08:00",
+      "canonical_key": "url:https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc",
+      "id": "S0832"
     }
   ]
 }

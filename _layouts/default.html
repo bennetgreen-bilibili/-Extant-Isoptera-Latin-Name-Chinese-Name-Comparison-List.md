@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" id="theme-color-meta" content="#1f4d38">
 <meta name="google-site-verification" content="UgTDesQYwnBYDDIKYr9N0H_3YSh8tM3mSk5cgCieZkw">
+{%- comment -%} Bing / Yandex 站长验证：值在 _config.yml 的 verification 里，留空则整行不输出 {%- endcomment -%}
+{%- if site.verification.bing and site.verification.bing != empty %}
+<meta name="msvalidate.01" content="{{ site.verification.bing }}">
+{%- endif %}
+{%- if site.verification.yandex and site.verification.yandex != empty %}
+<meta name="yandex-verification" content="{{ site.verification.yandex }}">
+{%- endif %}
 {%- comment -%}
   站点图标（favicon）：Google 搜索结果左侧的小方块只认页面 <head> 里声明出来的图标，
   没有声明就在结果里显示灰色地球（图标文件本身放在根目录也没用）。所以这里必须显式写全：
@@ -158,8 +165,8 @@
 {% endif %}{% endunless %}
 {%- comment -%} 面包屑结构化数据：物种页另有自己的 BreadcrumbList（_includes/species-jsonld.html），此处只覆盖其余页面 {%- endcomment -%}
 {% unless page.collection == 'species' or page.species_page %}{% include breadcrumb-jsonld.html %}{% endunless %}
-{%- comment -%} 数据页（三语 /data/）：输出独立的 Dataset 结构化数据，与首页的 @id 保持一致 {%- endcomment -%}
-{% if path_no_lang == '/data/' %}{% include dataset-jsonld.html %}{% endif %}
+{%- comment -%} 数据集落地页（三语 /data/ 与 /download/）：输出 Dataset 结构化数据，与首页的 @id 保持一致 {%- endcomment -%}
+{% if path_no_lang == '/data/' or path_no_lang == '/download/' %}{% include dataset-jsonld.html landing=path_no_lang %}{% endif %}
 {%- comment -%} 物种页 Taxon + BreadcrumbList：放在 <head> 内便于解析；描述复用上方已算好的 meta_desc，避免重复拼接 {%- endcomment -%}
 {% if page.collection == 'species' or page.species_page %}{% include species-jsonld.html taxon_desc=meta_desc %}{% endif %}
 {%- comment -%} 全文搜索页（pagefind: true）：Pagefind 的样式与脚本由 CI 在 _site/pagefind/ 生成 {%- endcomment -%}

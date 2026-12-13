@@ -29,9 +29,10 @@ bash _tools/regen_all.sh
 | 14 | `_tools/build_distribution_es.py` | `_species` 的 `distribution_en` + `_data/place_names_es.yml` → `_data/distribution_es.json`（es 物种页与 API `distribution.es`） |
 | 15 | `_tools/morphology/build_traits.py --write` | 形态描述库 → `_data/morphology_traits/`（3089 条 slug 记录，句子逐字） |
 | 16 | `_tools/build_api.py --write` | `dataset/data/*`、`_data/name_issues.json`、`_data/morphology_traits/` → `api/v1/`（名称表、分类索引、3089 条物种记录、13 个特性索引） |
-| 17 | `_tools/stamp_assets.py` | `assets/*.css`、`assets/*.js` 内容哈希 → `_data/build.json` |
-| 18 | `_tools/check_lang_pages.py --ci` | 三语页面齐备 / 混语残留 / 站内链语言前缀 |
-| 19 | `_tools/build_ai_index.py --write` | 刷新 `SITE-INDEX.md` 现状快照的计数（含 `_data/` 顶层文件与分片目录） |
+| 17 | `_tools/sync_termite_names_pkg.py` | `api/v1/names.json` → `packages/termite-names/` 的 Python 包数据副本（`--check` 判定是否过期；包内 `data/*.json` 勿手改） |
+| 18 | `_tools/stamp_assets.py` | `assets/*.css`、`assets/*.js` 内容哈希 → `_data/build.json` |
+| 19 | `_tools/check_lang_pages.py --ci` | 三语页面齐备 / 混语残留 / 站内链语言前缀 |
+| 20 | `_tools/build_ai_index.py --write` | 刷新 `SITE-INDEX.md` 现状快照的计数（含 `_data/` 顶层文件与分片目录） |
 
 校验命令补一条：`python _tools/build_distribution_es.py --check`（派生表是否过期）；形态特征索引用 `python _tools/morphology/build_trait_index.py --check`。
 

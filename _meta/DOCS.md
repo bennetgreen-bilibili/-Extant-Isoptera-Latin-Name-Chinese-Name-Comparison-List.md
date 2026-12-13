@@ -8,11 +8,12 @@
 | `AGENTS.md` | 硬约定：来源存档、存档格式、红线（编造 / 摘录不逐字 / 全文进仓库） |
 | `CONTRIBUTING.md` | 数据流、三语同步、生成顺序、发布构建、提交前校验 |
 | `README.md` | 站点功能长文：每个页面、检索、外部库、JSON-LD、数据集、部署细节 |
+| `packages/termite-names/README.md` | Python 包 + MCP 服务器：安装、一行代码用法、CLI、MCP 配置、R 读法、数据许可与引用格式 |
 | `llms.txt` | 面向外部 AI 的站点说明（页面对照、数据入口、引用格式） |
 | `SITE-INDEX.md` | 索引入口：页面 → 源文件、目录地图、连带关系、搜索纪律 |
 | `_meta/DATA-MAP.md` | `_data/` 逐文件角色（源 / 派生 / 缓存）、分片布局与定位方法 |
 | `_meta/LAYOUT.md` | 目录地图与「页面 → 源文件 / 生成脚本」对照 |
-| `_meta/PIPELINE.md` | 生成链 16 步、手动脚本、校验命令、本地构建 |
+| `_meta/PIPELINE.md` | 生成链 20 步、手动脚本、校验命令、本地构建 |
 | `_tools/data_shards.md` | `_data` 一阶元一档分片布局、读取方式对照、改分片数据怎么定位 |
 | `_tools/数据集DOI与归档发布指南.md` | 数据集 DOI、Zenodo / GBIF / ScienceDB 路线 |
 | `_tools/Zenodo发布逐步操作手册.md` | 照抄式发布操作单（字段值、命令、验收） |

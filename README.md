@@ -62,6 +62,26 @@
 - 完整操作流程（Zenodo 预留 DOI 的先后顺序、GBIF checklist 二次发布、ScienceDB 国内路线、Google Dataset Search 收录、常见坑）：见 `_tools/数据集DOI与归档发布指南.md`。
 - 逐步操作单（照抄的字段值、可复制命令、发布后验收脚本）：见 `_tools/Zenodo发布逐步操作手册.md`。
 
+## 名称查询库：Python 包与 MCP 服务器（`packages/termite-names/`）
+站点提供的静态名称查找表 `/api/v1/names.json` 另有一个自带数据的 Python 包，供脚本与 AI 客户端离线使用（零第三方依赖，Python ≥ 3.9）：
+
+```bash
+pip install ./packages/termite-names      # 发布后可直接 pip install termite-names
+```
+
+```python
+from termite_names import lookup
+
+m = lookup("Coptotermes formosanus")      # 拉丁学名 → 中文正名
+m.found, m.zh, m.accepted_zh, m.page       # 台湾乳白蚁 / 台湾乳白蚁 / 物种页 URL
+```
+
+- `convert(...)` 批量转换（异名自动归一到接受名，未收录的行保留 `found: False`，不抛异常）；`search()` 按三语名或学名片段模糊查。
+- 命令行：`termite-names lookup`、`termite-names convert names.txt --format csv|tsv|json`、`termite-names search`、`termite-names info`。
+- MCP 服务器 `termite-names-mcp`（stdio、零依赖）：暴露 `lookup_name` / `convert_names` / `search_names` / `dataset_info` 四个工具，可在 Claude Desktop、Cursor 等客户端里直接查名。
+- 包内 `names.json` 由 `_tools/sync_termite_names_pkg.py` 从 `api/v1/names.json` 字节复制（已接进 `_tools/regen_all.sh`，CI 用 `--check` 守住漂移）；单元测试 `python -m unittest discover -s packages/termite-names/tests`。
+- 发布：打 `termite-names-v*` 标签触发 `.github/workflows/publish-termite-names.yml`（PyPI Trusted Publishing，仓库里不存 token）。用法、R 读法、许可与引用格式见 `packages/termite-names/README.md`。
+
 ## 站内检索与开源组件
 
 站点用到的开源检索 / 统计 / 分发组件都不需要数据库或后端服务：
@@ -306,4 +326,4 @@ python .github/workflows/build_occurrence_geojson.py --write --refresh   # GBIF 
 - 该 step 设了 `continue-on-error: true`：推送失败只会标黄，不会让部署失败。
 - 手动执行：`python .github/workflows/indexnow.py --dry-run`（只解析不提交）、`--changed --dry-run`、`--sitemap <本地或线上 sitemap 路径>`。
 - Google 不支持 IndexNow（sitemap ping 也已停用），Google 侧依靠 `sitemap.xml` + 站内链接 + 时间；百度/必应中国的站长平台 API 需要 token，暂未接入。
-- Google 侧用 Search Console（`googleb89ba243d635e504.html` + meta 验证，已验证）；百度侧用 `baidu_verify_codeva-02OUrzqDJS.html`；**Bing 侧尚未验证**——在 Bing Webmaster Tools 里「从 Search Console 导入」最省事，导入后补交 `https://termite-extant-isoptera.org/sitemap.xml` 并等待其重新抓取首页以刷新搜索结果里的站点图标（Bing 的 favicon 缓存更新通常要 1–4 周）。站点图标本身的声明与文件由 `_tools/check_site.py` 的 `check_favicon()` 守着。
+- Google 侧用 Search Console（`googleb89ba243d635e504.html` + meta 验证，已验证）；百度侧用 `baidu_verify_codeva-02OUrzqDJS.html`；**Bing 侧尚未验证**——在 Bing Webmaster Tools 里「从 Search Console 导入」最省事；若要改用元标记验证，把 BWT 给出的 `msvalidate.01` 值填进 `_config.yml` 的 `verification.bing`，`_layouts/default.html` 会自动输出该 meta 行（`verification.yandex` 同理）。导入或验证后补交 `https://termite-extant-isoptera.org/sitemap.xml` 并等待其重新抓取首页以刷新搜索结果里的站点图标（Bing 的 favicon 缓存更新通常要 1–4 周）。站点图标本身的声明与文件由 `_tools/check_site.py` 的 `check_favicon()` 守着。<!-- src:S0831 -->

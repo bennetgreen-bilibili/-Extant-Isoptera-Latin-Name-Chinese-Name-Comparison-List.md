@@ -19,7 +19,8 @@
 | `data/`、`downloads/`、`dataset/` | 公开 JSON、对外下载件、带 DOI 的归档数据集 | 各目录的 `metadata.json` / `CHANGELOG.md` / `README.md` / `LICENSE` 可改，其余**生成** |
 | `list.md`、`stats.md`、`changelog.md`、`name-issues.md`、`isoptera-data.json`、`search-index.json`、`sitemap.txt`、`papers-index.json` | 三语同名页面的中文版 + 整棵分类树 / 检索索引 / 纯文本站点地图 / 文献缓存 | **生成** |
 | `feed.xml`、`feed.json`、`opensearch.xml`、`robots.txt`、`favicon.ico` | 订阅源与站点元文件 | 可改 |
-| `_tools/`、`.github/workflows/` | 生成与校验脚本 + 运维文档；CI（`pages.yml` 部署、`validate.yml` 闸门） | `_tools/*.py` 可改，workflow 慎改 |
+| `_tools/`、`.github/workflows/` | 生成与校验脚本 + 运维文档；CI（`pages.yml` 部署、`validate.yml` 闸门、`publish-termite-names.yml` 发布 Python 包） | `_tools/*.py` 可改，workflow 慎改 |
+| `packages/termite-names/` | 从 `api/v1/names.json` 打包的 Python 包 + MCP 服务器（PyPI 分发，`names.json` 由 `_tools/sync_termite_names_pkg.py` 同步） | 改代码可；包内 `data/*.json` **勿手改** |
 | `.sources/` | 来源存档账本（`Sxxxx`：元数据 + 逐字摘录 + `used_in`），`.` 开头不发布 | 用 `sources.py add` 写 |
 | `.library-vault/`、`_unpublished/` | 文库全文（gitignore、不发布）+ 其 AES 密文备份 | 用 `sources.py library-add` / `library_vault.py pack` |
 | `未发布内容/`、`_pending_pages/`、`_drafts/`、`_inbox/`、`_reports/` | 书稿与插图原稿（exclude）、撤下待恢复的页面、草稿素材、工作清单与调研报告 | 可改，均不发布 |

@@ -1,7 +1,9 @@
 {%- comment -%}
   数据集结构化数据（Dataset）。与首页 index.md 内联的 Dataset 用同一个 @id（#dataset），
-  让 /data/ 页与首页指向同一个实体；三语 /data/ 页共用此模板，靠 page.lang 切换语言字段。
+  让 /data/、/download/ 页与首页指向同一个实体；三语页面共用此模板，靠 page.lang 切换语言字段。
+  调用方式：{% include dataset-jsonld.html landing=path_no_lang %}，landing 决定 url 落到哪个落地页。
 {%- endcomment -%}
+{%- assign ds_landing = include.landing | default: '/data/' -%}
 {%- assign ds_lang = 'zh-CN' -%}
 {%- assign ds_lp = '' -%}
 {%- assign ds_name = '现存等翅下目（白蚁）拉丁学名—中文正名对照名录' -%}
@@ -9,6 +11,9 @@
 {%- assign name_suffix = site.dataset.version | prepend: '（' | append: '）' -%}
 {%- assign dist_index = '分类树与文件清单 index.json' -%}
 {%- assign dist_full = '完整名录 isoptera-data.json' -%}
+{%- assign dist_csv = '逐条名录 CSV（含中文正名、异名、分布）' -%}
+{%- assign dist_csv_syn = '次异名长表 CSV' -%}
+{%- assign dist_dwca = 'Darwin Core Archive 标准交换包' -%}
 {%- assign dist_zip = '版本归档 ' | append: site.dataset.version -%}
 {%- if page.lang == 'en' -%}
   {%- assign ds_lang = 'en' -%}
@@ -18,6 +23,9 @@
   {%- assign name_suffix = site.dataset.version | prepend: ' (' | append: ')' -%}
   {%- assign dist_index = 'Taxonomy tree & file manifest (index.json)' -%}
   {%- assign dist_full = 'Full checklist (isoptera-data.json)' -%}
+  {%- assign dist_csv = 'Record-level checklist CSV (Chinese names, synonyms, distribution)' -%}
+  {%- assign dist_csv_syn = 'Synonym long table CSV' -%}
+  {%- assign dist_dwca = 'Darwin Core Archive' -%}
   {%- assign dist_zip = 'Version archive ' | append: site.dataset.version -%}
 {%- elsif page.lang == 'es' -%}
   {%- assign ds_lang = 'es' -%}
@@ -27,6 +35,9 @@
   {%- assign name_suffix = site.dataset.version | prepend: ' (' | append: ')' -%}
   {%- assign dist_index = 'Árbol taxonómico y manifiesto de archivos (index.json)' -%}
   {%- assign dist_full = 'Listado completo (isoptera-data.json)' -%}
+  {%- assign dist_csv = 'Listado por registro en CSV (nombres chinos, sinónimos, distribución)' -%}
+  {%- assign dist_csv_syn = 'Tabla larga de sinónimos en CSV' -%}
+  {%- assign dist_dwca = 'Darwin Core Archive' -%}
   {%- assign dist_zip = 'Archivo de versión ' | append: site.dataset.version -%}
 {%- endif -%}
 <script type="application/ld+json">
@@ -37,13 +48,15 @@
   "name": {{ ds_name | append: name_suffix | jsonify }},
   "alternateName": "Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List",
   "description": {{ ds_desc | jsonify }},
-  "url": "{{ site.base_url }}{{ ds_lp }}/data/",
+  "url": "{{ site.base_url }}{{ ds_lp }}{{ ds_landing }}",
   "creator": {
     "@type": "Person",
     "name": {{ site.author | jsonify }}
   },
   "license": {{ site.dataset.license_url | jsonify }},
+  "isAccessibleForFree": true,
   "inLanguage": {{ ds_lang | jsonify }},
+  "keywords": ["Isoptera", "termites", "checklist", "taxonomy", "Latin names", "Chinese names", "distribution", "biodiversity informatics"],
   "version": "{{ site.dataset.version }}",
   "datePublished": "2026-10-13",
   "dateModified": "{{ site.dataset.version | replace: '.', '-' }}",
@@ -63,6 +76,24 @@
       "encodingFormat": "application/json",
       "name": {{ dist_full | jsonify }},
       "contentUrl": "{{ site.base_url }}/isoptera-data.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": {{ dist_csv | jsonify }},
+      "contentUrl": "{{ site.base_url }}/dataset/data/isoptera-checklist.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "name": {{ dist_csv_syn | jsonify }},
+      "contentUrl": "{{ site.base_url }}/dataset/data/isoptera-synonyms.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/zip",
+      "name": {{ dist_dwca | jsonify }},
+      "contentUrl": "{{ site.base_url }}/{{ site.dataset.dwca_file }}"
     },
     {
       "@type": "DataDownload",

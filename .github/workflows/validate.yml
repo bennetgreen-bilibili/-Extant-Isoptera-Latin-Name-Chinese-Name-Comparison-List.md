@@ -61,6 +61,15 @@ jobs:
       - name: Lint Liquid templates
         run: python _tools/check_liquid.py
 
+      # Python 包 packages/termite-names（PyPI 分发）：包内 names.json 必须与 api/v1/names.json
+      # 字节一致（regen_all.sh 末尾已同步），否则用户装到的是过期名录。
+      - name: Check termite-names package data
+        run: python _tools/sync_termite_names_pkg.py --check
+
+      # 查询语义、异名归一、CLI 与 MCP 协议的最小回归集（标准库 unittest，无第三方依赖）。
+      - name: Test termite-names package
+        run: python -m unittest discover -s packages/termite-names/tests
+
       # 入口索引 SITE-INDEX.md：_data 文件、build_*.py、说明文档有没有漏登记，计数快照是否最新。
       # 漏登记不报错就等于没索引——下一个改站的 AI 会以为表里没有的东西不重要。
       - name: Check site index coverage

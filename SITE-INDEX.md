@@ -11,7 +11,7 @@
 > | 任何改动：定位文件、判断能不能改、改完连带什么 | 本页 |
 > | 知道要改什么，但不确定是哪个目录 / 哪个文件生成的 | `_meta/LAYOUT.md`（目录地图 + 页面 → 源文件） |
 > | 改 `_data/` 的内容，或判断某个数据文件是源还是派生 | `_meta/DATA-MAP.md`（逐文件角色 + 分片布局 + 定位方法） |
-> | 跑生成链、本地构建、交付前校验 | `_meta/PIPELINE.md`（16 步生成链 + 校验命令） |
+> | 跑生成链、本地构建、交付前校验 | `_meta/PIPELINE.md`（20 步生成链 + 校验命令） |
 > | 查某份说明文档讲什么 | `_meta/DOCS.md` |
 >
 > 本页手写维护；末尾「现状快照」的计数由 `_tools/build_ai_index.py --write` 刷新。
@@ -33,6 +33,7 @@
 | 改页面结构、样式、交互 | `_layouts/`、`_includes/`、`assets/*.css`、`assets/*.js` | `python _tools/check_liquid.py` + `python _tools/check_lang_pages.py --ci` | 三语页面同构；模板里别新增 `site.pages` 遍历 |
 | 新增一个页面 | 根目录 + `en/` + `es/` 各一份 | `python _tools/check_site.py` | front matter 的 `title` / `description` / `permalink` / `lang` 四件套 |
 | 改 API 端点 / 名称匹配逻辑 | `_tools/build_api.py`，文档改 `api.md`、`en/api.md`、`es/api.md` | `python _tools/build_api.py --write` | `api/v1/` 是派生物，勿手改；`--check` 逐字节比对 |
+| 改 / 发布 Python 包与 MCP 服务器 | `packages/termite-names/`（源码；`data/*.json` 由同步脚本复制，勿手改） | `python _tools/sync_termite_names_pkg.py` + `python -m unittest discover -s packages/termite-names/tests` | 发布只靠打 `termite-names-v*` 标签触发 `publish-termite-names.yml`；包内数据漂移会被 `validate.yml` 拦下 |
 | 改 77 条参考文献 | 根目录名录单文件的 `## 参考文献` 区块 | `python .github/workflows/build_references.py --write` | 改完必须重跑 `build_dataset.py --write`（数据集也解析这 77 条） |
 | 改数据集元数据 / DOI / 版本 | `dataset/metadata.json` + `_config.yml` 的 `dataset:` | `python .github/workflows/build_dataset.py --write` | 两处要保持一致，`check_site` 会比对版本号 |
 | 查某条论断的出处 | `.sources/`（`Sxxxx` 记录） | `python _tools/sources.py check --strict` | 正文里的 `<!-- src:Sxxxx -->` 必须能对上记录 |

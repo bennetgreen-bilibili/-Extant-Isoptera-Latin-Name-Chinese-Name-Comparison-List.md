@@ -1,0 +1,91 @@
+name: Publish termite-names to PyPI
+
+# 只发布 packages/termite-names（Python 包 + MCP 服务器），与站点部署互不影响。
+#
+# 触发方式：
+#   - 打标签：git tag termite-names-v0.1.0 && git push origin termite-names-v0.1.0
+#     → 构建 + 发布到 PyPI；
+#   - 手动 workflow_dispatch → 只构建、跑冒烟测试、留 artifact，不发布。
+#
+# 首次发布前需要在 PyPI 配置 Trusted Publishing（无需在仓库里存 token）：
+#   PyPI → Account → Publishing → Add a new pending publisher
+#   owner: bennetgreen-bilibili
+#   repository: -Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md
+#   workflow: publish-termite-names.yml
+#   environment: pypi
+# （pending publisher 的官方流程见 S0832）
+on:
+  push:
+    tags: ["termite-names-v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # 包内 names.json 是从 api/v1/names.json 复制的，漂移了就不该发布
+      - name: Check bundled data is in sync
+        run: python _tools/sync_termite_names_pkg.py --check
+
+      - name: Run package tests
+        run: python -m unittest discover -s packages/termite-names/tests
+
+      - name: Build sdist and wheel
+        run: |
+          python -m pip install --upgrade build
+          python -m build --outdir dist packages/termite-names
+
+      - name: Smoke-test the wheel
+        run: |
+          python -m pip install dist/*.whl
+          termite-names --version
+          termite-names lookup "Coptotermes formosanus"
+          printf 'Coptotermes formosanus\nOdontotermes formosanus\n' | termite-names convert - --format csv
+          python - <<'PY'
+          from termite_names import lookup, dataset_info
+          m = lookup("Coptotermes formosanus")
+          assert m.found and m.zh == "台湾乳白蚁", m
+          info = dataset_info()
+          assert info["entries"] > 10000, info
+          print("wheel OK:", info["dataset_version"], info["entries"], "entries")
+          PY
+          # MCP 服务器的最小握手（stdio，一行一条 JSON-RPC）
+          printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{}}' \
+            '{"jsonrpc":"2.0","method":"notifications/initialized"}' \
+            '{"jsonrpc":"2.0","id":2,"method":"tools/list"}' | termite-names-mcp
+
+      - name: Upload distributions
+        uses: actions/upload-artifact@v4
+        with:
+          name: termite-names-dist
+          path: dist/
+
+  publish:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/termite-names-v')
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write   # PyPI Trusted Publishing（OIDC）
+    steps:
+      - name: Download distributions
+        uses: actions/download-artifact@v4
+        with:
+          name: termite-names-dist
+          path: dist/
+
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist/

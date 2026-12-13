@@ -32,3 +32,8 @@ undefined/
 # Office 打开文档时生成的锁文件
 ~$*
 nul.baiduyun.uploading.cfg
+
+# Python 包（packages/termite-names）构建产物
+packages/termite-names/build/
+packages/termite-names/dist/
+packages/termite-names/src/*.egg-info/

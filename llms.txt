@@ -72,6 +72,12 @@
 - 版本 DOI：10.5281/zenodo.25093898（2026.12.11 版）；概念 DOI（全部版本）：10.5281/zenodo.23646835；APA 引用格式见上述数据页；数据集说明（来源 / 方法 / 字段 / 限制 / 引用）：https://termite-extant-isoptera.org/dataset/README.md
 - 引用数据集时优先使用 DOI；引用具体物种条目时请同时注明站点物种页 URL 与所用版本号。
 
+## 名称查询库（Python 包 / MCP 服务器）
+- 一行代码把白蚁拉丁学名批量转成中文正名、自动归一次异名：`pip install termite-names`（源码在 GitHub 仓库 `packages/termite-names/`），自带本名录的 `names.json`（11,486 条名称与异名，含属 / 亚科 / 科级节点），离线可用；代码 MIT、数据 CC BY 4.0。
+- Python：`from termite_names import lookup, convert`；命令行 `termite-names lookup` / `termite-names convert names.txt --format csv`。
+- MCP 服务器 `termite-names-mcp`（stdio，零依赖）提供 `lookup_name` / `convert_names` / `search_names` / `dataset_info` 四个工具，可接入支持 MCP 的 AI 客户端。
+- 引用该包或 MCP 工具返回的名称时，请附返回字段 `page` 中的站点物种页 URL，并注明本名录版本（2026.12.11）。
+
 ## 外部数据库与一致性核对（物种页）
 - 每个物种页有「其他数据库」区块，按学名自动链接到 GBIF Backbone、Catalogue of Life（ChecklistBank）、Wikidata（P225）与 Blattodea Species File（世界名录，含原 Isoptera Species File）。
 - 若 GBIF / Catalogue of Life 把本站学名视为异名，页面会显示「本站名 vs 外部接受名」提示并给出接受名与对方记录；**本站名录数据不因此改写**（只作提示）。

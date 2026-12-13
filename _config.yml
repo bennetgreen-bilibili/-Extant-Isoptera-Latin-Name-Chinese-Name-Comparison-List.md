@@ -33,6 +33,15 @@ baseurl: ""
 # 改动时务必与上面保持同步。_tools/check_site.py 会校验三者一致。
 base_url: https://termite-extant-isoptera.org
 
+# 搜索引擎站长验证：<head> 里的元标记。Google 的验证串直接写在 _layouts/default.html 里
+# （历史原因，不动它）；Bing / Yandex 的值留空表示尚未验证，填上即生效。
+# Bing Webmaster Tools →「添加站点」→ 验证方式选「元标记」，把 content 的值填到 bing；
+# 同一账号下验证通过后，IndexNow 推送（.github/workflows/indexnow.py 走 api.indexnow.org）
+# 才会以站点身份入索引，未验证时也能收到 URL，但归属与抓取诊断要在 BWT 里才看得到（元标记名称见 S0831）。
+verification:
+  bing: ""
+  yandex: ""
+
 collections:
   species:
     output: true
@@ -128,6 +137,7 @@ exclude:
   - "nul"
   - "未发布内容"
   - "SITE-INDEX.md"   # 站点内部索引：维护者与 AI 的入口表，不发布
+  - "packages"        # Python 包 / MCP server 源码：只在 PyPI 与 GitHub 分发，不进站点
 
 plugins:
   - jekyll-seo-tag
@@ -148,6 +158,7 @@ dataset:
   license_name: "CC BY 4.0"
   license_url: "https://creativecommons.org/licenses/by/4.0/"
   archive_file: "downloads/isoptera-checklist-v2026.12.11.zip"  # 与 build_dataset.py 输出一致
+  dwca_file: "downloads/isoptera-checklist-v2026.12.11-dwca.zip"  # Darwin Core Archive（JSON-LD distribution 用）
 
 # ---------------------------------------------------------------------------
 # 外部权威库（物种页「其他数据库」外链 + JSON-LD sameAs）

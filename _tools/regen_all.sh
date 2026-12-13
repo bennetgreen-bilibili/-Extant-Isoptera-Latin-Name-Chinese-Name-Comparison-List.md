@@ -44,6 +44,10 @@ python _tools/morphology/build_traits.py --write
 # dataset/data/isoptera-taxonomy.json 与 isoptera-synonyms.csv。
 python _tools/build_api.py --write
 
+# Python 包 packages/termite-names 自带的 names.json 副本：与上一步的 api/v1/names.json
+# 保持字节一致（离线安装后可查），CI 用 --check 拦截漂移。
+python _tools/sync_termite_names_pkg.py
+
 # 静态资源缓存戳：按 assets/*.css|js 的内容取指纹写进 _data/build.json。
 # 模板里 CSS/JS 的 ?v= 读它，内容不变则 URL 不变（浏览器缓存得以命中）；
 # 必须排在最后、且在任何会被模板读取的产物之后，保证与最终提交的 assets 一致。

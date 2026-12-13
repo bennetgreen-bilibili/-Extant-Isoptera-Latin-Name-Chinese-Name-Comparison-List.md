@@ -1,0 +1,36 @@
+{
+ "$comment": "本文件由 _tools/sync_termite_names_pkg.py 生成，请勿手改；数据源头为站点的 api/v1/names.json（_tools/build_api.py 产物）。",
+ "citation_zh": "班奈特格林. 现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.12.11 正式版）. 2026.12.11. DOI: 10.5281/zenodo.25093898. CC BY 4.0.",
+ "counts_by_match": {
+  "accepted": 6178,
+  "ambiguous": 12,
+  "family": 26,
+  "genus": 652,
+  "subfamily": 36,
+  "synonym": 1563,
+  "zh": 3019
+ },
+ "counts_by_rank": {
+  "family": 26,
+  "genus": 652,
+  "none": 1575,
+  "species": 9061,
+  "subfamily": 36,
+  "subspecies": 136
+ },
+ "dataset_doi": "10.5281/zenodo.25093898",
+ "dataset_doi_url": "https://doi.org/10.5281/zenodo.25093898",
+ "dataset_name": "extant-isoptera-checklist",
+ "dataset_version": "2026.12.11",
+ "entries": 11486,
+ "generated_by": "_tools/sync_termite_names_pkg.py",
+ "license": "Creative Commons Attribution 4.0 International",
+ "license_identifier": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "name": "termite-names",
+ "normalization": "unicodedata.normalize(\"NFKC\", text) → re.sub(r\"\\s+\", \" \", text).strip().lower()",
+ "repository": "https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md",
+ "site_url": "https://termite-extant-isoptera.org/",
+ "source_sha256": "6f37a20ba655ceb1589475e6f214fe15bf2390dbd4819c46c10e1895c48cc0b6",
+ "source_url": "https://termite-extant-isoptera.org/api/v1/names.json"
+}

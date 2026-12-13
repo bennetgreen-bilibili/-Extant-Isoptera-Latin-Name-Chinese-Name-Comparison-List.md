@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termite-names"
+dynamic = ["version"]
+description = "白蚁（现存等翅下目）拉丁学名 ↔ 中文正名离线查找：异名归一、批量转换、MCP 服务器"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT（代码） / CC BY 4.0（数据）" }
+authors = [{ name = "班奈特格林" }]
+keywords = ["termites", "Isoptera", "taxonomy", "checklist", "Chinese names", "MCP"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://termite-extant-isoptera.org/"
+Documentation = "https://termite-extant-isoptera.org/api/"
+Source = "https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/tree/main/packages/termite-names"
+"API (names.json)" = "https://termite-extant-isoptera.org/api/v1/names.json"
+"Dataset DOI" = "https://doi.org/10.5281/zenodo.25093898"
+
+[project.scripts]
+termite-names = "termite_names.cli:main"
+termite-names-mcp = "termite_names.mcp_server:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+termite_names = ["data/*.json"]
+
+[tool.setuptools.dynamic]
+version = { attr = "termite_names.__version__" }
