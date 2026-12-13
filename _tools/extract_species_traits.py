@@ -107,6 +107,11 @@ SPECIES_CHARACTERS: list[dict] = [
         st("visible", "明显 / 可见", "Distinct / visible", "Visible / distinta"),
         st("indistinct", "不显 / 缺如", "Indistinct or absent", "Indistinta o ausente"),
     ]),
+    sp_char("sp_s_head_profile", "soldier", "head", "头顶侧视轮廓", "Vertex profile (side view)", "Perfil del vértice (vista lateral)", [
+        st("flat", "平直 / 平坦", "Straight / flat", "Recto / plano"),
+        st("concave", "凹入", "Concave", "Cóncavo"),
+        st("convex", "凸出", "Convex", "Convexo"),
+    ]),
     sp_char("sp_s_nasus_tube", "soldier", "head", "象鼻 / 额管", "Nasus / frontal tube", "Naso / tubo frontal", [
         st("absent", "无象鼻与额管", "Absent", "Ausente"),
         st("conical_short", "圆锥形 / 短粗象鼻或短额管", "Conical / short stout nasus or tube", "Cónico / corto y robusto"),
@@ -230,6 +235,11 @@ SPECIES_CHARACTERS: list[dict] = [
         st("large_prominent", "大而明显突出", "Large and prominent", "Grandes y prominentes"),
         st("small_flat", "小或中等 / 不突出", "Small to medium / weakly protruding", "Pequeños o poco prominentes"),
     ]),
+    sp_char("sp_a_eye_size", "alate", "head", "复眼相对大小", "Eye size relative to head", "Tamaño ocular relativo", [
+        st("small", "小（小于头宽 1/4）", "Small (< 1/4 head width)", "Pequeños (< 1/4 ancho cefálico)"),
+        st("medium", "中等（约头宽 1/4–1/3）", "Medium (1/4–1/3 head width)", "Medianos (1/4–1/3 ancho cefálico)"),
+        st("large", "大（大于头宽 1/3）", "Large (> 1/3 head width)", "Grandes (> 1/3 ancho cefálico)"),
+    ]),
     sp_char("sp_a_ocellus_eye", "alate", "head", "单眼与复眼位置", "Ocellus–eye distance", "Posición ocelo–ojo", [
         st("touching", "与复眼相接或紧贴", "Touching or almost touching eye", "Tocando o casi tocando el ojo"),
         st("close", "近复眼（间距小于单眼宽）", "Close (distance < ocellus width)", "Cercano (distancia < ancho del ocelo)"),
@@ -281,6 +291,10 @@ SPECIES_CHARACTERS: list[dict] = [
         st("hyaline_pale", "透明 / 淡黄 / 浅色", "Hyaline / pale yellowish", "Hialina / amarillenta pálida"),
         st("brownish_smoky", "浅褐 / 烟褐 / 褐色", "Light brown / smoky / brown", "Pardo claro / ahumada"),
         st("dark_brown", "深褐 / 暗褐 / 黑褐", "Dark brown / fuscous", "Pardo oscuro / negruzca"),
+    ]),
+    sp_char("sp_a_wing_length", "alate", "wings", "翅相对长度", "Wing length relative to body", "Longitud relativa del ala", [
+        st("short", "短（不达腹端 / 短于体长）", "Short (not reaching abdominal apex)", "Cortas (no alcanzan el ápice abdominal)"),
+        st("long", "长（超过腹端 / 长于体长）", "Long (extending beyond abdominal apex)", "Largas (superan el ápice abdominal)"),
     ]),
     sp_char("sp_a_wing_surface", "alate", "wings", "翅面毛被与微饰", "Wing pilosity & microsculpture", "Pilosidad y microescultura alar", [
         st("glabrous", "光裸无毛", "Glabrous / bare", "Glabra / sin pelos"),
@@ -459,7 +473,7 @@ SUBJECT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("frons", re.compile(r"额(?:部|峰|脊|面|突|盾|坡|角)|头前部|颊角|触角窝上下")),
     ("suture", re.compile(r"头盖缝|颅(?:中)?缝|Y\s*形?缝")),
     ("head", re.compile(
-        r"头壳|头部|头顶|(?<![前后中复单])头(?:呈|近|亚|略|较|为|大|小|长|短|宽|狭|窄|扁|圆|卵|方|矩|心|梯|梨|黄|淡|深|暗|红|棕|黑|栗|橙|锈|草|稻|乳|疏|密|被|具|无|光|侧|两|表|后缘)|头(?:壳|部)?(?=[与和及、]\s*(?:触角|体))"
+        r"头壳|头部|头顶|(?<![前后中复单])头(?:呈|近|亚|略|较|为|大|小|长|短|宽|狭|窄|扁|圆|卵|方|矩|心|梯|梨|黄|淡|深|暗|红|棕|黑|栗|橙|锈|草|稻|乳|疏|密|被|具|无|光|侧|两|表|后缘|多少|颇|稍)|头(?:壳|部)?(?=[与和及、]\s*(?:触角|体))"
     )),
     ("other_organ", re.compile(r"前唇基|中胸|后胸|中、后胸|腹部|腹板|背板|尾须|针突|刺突|转节|跗节|体长|体色|体(?:密|疏|被|呈|与|稻|淡|黄|褐)")),
 ]
@@ -496,6 +510,8 @@ def split_subcastes(text: str, base_caste: str) -> list[tuple[str, str]]:
 
 def detect_clause_subject(clause: str, prev_subj: str | None) -> str | None:
     """Detect the primary anatomical subject of a clause; inherit prev_subj if none."""
+    # 剥离「头（图 281）多少呈方形」这类图号括注，否则主语认不出来
+    clause = re.sub(r"[（(][^）)]{0,30}[）)]", "", clause)
     # "头与体毛中等多" 这类毛被句不构成头壳颜色的主语，避免下一分句「黄褐色」被继承成头色
     if re.search(r"头[与和及、](?:触角|体)[^，；。]{0,4}毛", clause):
         return None
@@ -580,7 +596,7 @@ def match_head_color(cl: str, caste: str) -> str | None:
         if re.search(r"乳白|淡白|白色|淡黄|浅黄|黄色|草黄|稻草黄|淡褐", seg):
             return "pale_yellow"
     else:
-        if re.search(r"红褐|棕褐|橙褐|锈褐|红黄|赤褐|暗橙|栗色", seg):
+        if re.search(r"红褐|棕褐|橙褐|锈褐|红黄|赤褐|暗橙|栗色|红木色|暗红木", seg):
             return "red_brown"
         if re.search(r"淡黄|草黄|浅黄|乳黄|黄色|黄褐|淡褐|稻草黄|淡橙", seg):
             return "pale_yellow"
@@ -649,6 +665,15 @@ def extract_soldier(text: str, collect_ev: bool = False) -> tuple[dict[str, list
                 record(out, ev, "sp_s_head_sides", "narrowed_front", cl)
             elif re.search(r"两侧(?:圆弧|微凸|外凸|圆凸|呈弧形|圆)|侧缘(?:圆弧|弧形|外凸)", cl):
                 record(out, ev, "sp_s_head_sides", "convex_rounded", cl)
+
+            # Vertex profile in side view
+            if re.search(r"(?:头顶|颅顶|头背缘)", cl) and not re.search(r"连接线|鼻与", cl):
+                if re.search(r"(?:头顶|颅顶|头背缘)[^，；。]{0,10}(?:平直|平坦)", cl):
+                    record(out, ev, "sp_s_head_profile", "flat", cl, single_valued=True)
+                if re.search(r"(?:头顶|颅顶|头背缘)[^，；。]{0,10}凹", cl):
+                    record(out, ev, "sp_s_head_profile", "concave", cl, single_valued=True)
+                if re.search(r"(?:头顶|颅顶|头背缘)[^，；。]{0,10}凸", cl):
+                    record(out, ev, "sp_s_head_profile", "convex", cl, single_valued=True)
 
             # Head pilosity
             if re.search(r"(?<![不无])(?:密被|被密|密生|多毛|密布).*毛|毛(?:甚|颇|较)密", cl):
@@ -731,7 +756,7 @@ def extract_soldier(text: str, collect_ev: bool = False) -> tuple[dict[str, list
         if subj == "labrum":
             if re.search(r"双叉|分叉|双叶|两叶|微凹|凹入|截平|平截", cl):
                 record(out, ev, "sp_s_labrum_apex", "truncate_bilobed", cl, single_valued=True)
-            elif re.search(r"尖舌|三角形|端部(?:尖|窄尖|宽尖|略尖)|尖锐|矛状|披针形", cl):
+            elif re.search(r"尖舌|三角形|端部(?:尖|窄尖|宽尖|略尖)|尖锐|矛状|披针形|相当尖|较尖|略尖|端尖", cl):
                 record(out, ev, "sp_s_labrum_apex", "pointed_triangular", cl, single_valued=True)
             elif re.search(r"半圆|舌状|舌形|宽圆|端部圆|圆钝", cl):
                 record(out, ev, "sp_s_labrum_apex", "rounded_tongue", cl, single_valued=True)
@@ -760,7 +785,7 @@ def extract_soldier(text: str, collect_ev: bool = False) -> tuple[dict[str, list
                 record(out, ev, "sp_s_mandible_shape", "saber_curved", cl, single_valued=True)
 
             # Marginal teeth (strictly within mandible clause; skip right-mandible-only "无齿" from overriding whole mandible)
-            if re.search(r"(?<![无不])(?:锯齿状|粗锯齿|细锯齿|齿刻|[3456三四五六]\s*枚(?:缘)?齿|第\s*[3三]\s*枚?齿|多枚(?:缘)?齿)", cl):
+            if re.search(r"(?<![无不])(?:锯齿状|粗锯齿|细锯齿|齿刻|倒刺状齿|具倒刺|[3456三四五六]\s*枚(?:缘)?齿|第\s*[3三]\s*枚?齿|多枚(?:缘)?齿)", cl):
                 record(out, ev, "sp_s_mandible_teeth", "3_plus_or_serrate", cl)
             elif re.search(r"(?<![无不])(?:[12一两二]\s*枚(?:大|强|小|钝|尖|缘|三角)?齿|一或两枚|具一(?:大|小|锐|钝)?齿)", cl):
                 record(out, ev, "sp_s_mandible_teeth", "1_2_teeth", cl)
@@ -887,6 +912,15 @@ def extract_alate(text: str, collect_ev: bool = False) -> tuple[dict[str, list[s
                 record(out, ev, "sp_a_fontanelle", "small_dot", cl, single_valued=True)
 
         if subj == "eye":
+            # 复眼相对大小（与突出度分开；排除「复眼间距 / 复眼直径」这类距离句）
+            if not re.search(r"复眼(?:间距|直径|间|至)", cl):
+                if re.search(r"复眼(?:大小)?(?:中等|大小中等)|复眼中等大", cl):
+                    record(out, ev, "sp_a_eye_size", "medium", cl, single_valued=True)
+                elif re.search(r"复眼(?:甚|极|很|较|颇)?小|复眼[^，；。]{0,8}小于[^，；。]{0,4}头宽", cl):
+                    record(out, ev, "sp_a_eye_size", "small", cl, single_valued=True)
+                elif re.search(r"复眼(?:甚|极|很|较|颇|较)?大(?!于)|复眼[^，；。]{0,8}(?:大于|超过)[^，；。]{0,4}头宽", cl):
+                    record(out, ev, "sp_a_eye_size", "large", cl, single_valued=True)
+
             if re.search(r"不突出|微突|小(?:而|，)|中等大小", cl):
                 record(out, ev, "sp_a_eye_prominence", "small_flat", cl, single_valued=True)
             elif re.search(r"(?<![不微])(?:大而突出|明显突出|甚突出|突出|大型)", cl):
@@ -965,6 +999,13 @@ def extract_alate(text: str, collect_ev: bool = False) -> tuple[dict[str, list[s
                 record(out, ev, "sp_a_wing_scale", "subequal_small", cl, single_valued=True)
 
         if subj == "wing":
+            # 翅相对长度（排除「翅长 3.2 mm」这类量度）
+            if not re.search(r"[0-9]", cl):
+                if re.search(r"翅(?:较|甚|很)?短|翅[^，；。]{0,8}(?:不达|仅达)腹端", cl):
+                    record(out, ev, "sp_a_wing_length", "short", cl, single_valued=True)
+                elif re.search(r"翅(?:较|甚|很)?长|超过腹端|伸过腹端", cl):
+                    record(out, ev, "sp_a_wing_length", "long", cl, single_valued=True)
+
             if re.search(r"深褐|暗褐|黑褐|翅色深|烟黑", cl):
                 record(out, ev, "sp_a_wing_color", "dark_brown", cl, single_valued=True)
             elif re.search(r"浅褐|烟褐|灰褐|淡褐|褐色|烟色", cl):

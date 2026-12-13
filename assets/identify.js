@@ -369,6 +369,16 @@
     return { status: "none", score: 0 };
   }
 
+  function selList(val) {
+    if (val === undefined || val === null || val === "") return [];
+    return Array.isArray(val) ? val : [val];
+  }
+
+  function toggleSelValue(curVal, stId) {
+    const cur = selList(curVal);
+    return cur.includes(stId) ? cur.filter(x => x !== stId) : cur.concat(stId);
+  }
+
   function testTrait(charDef, genusVal, selectedVal) {
     if (genusVal === undefined || genusVal === null) return "unknown";
     if (charDef.type === "numeric") {
@@ -378,7 +388,7 @@
       const [lo, hi] = genusVal;
       return (v >= lo - tol && v <= hi + tol) ? "match" : "conflict";
     }
-    return Array.isArray(genusVal) && genusVal.includes(selectedVal) ? "match" : "conflict";
+    return Array.isArray(genusVal) && selList(selectedVal).some(s => genusVal.includes(s)) ? "match" : "conflict";
   }
 
   function evaluateGenera(mod) {
@@ -387,7 +397,9 @@
     const activeSel = Object.entries(state.selected).filter(([cid, val]) => {
       const c = charById[cid];
       if (!c) return false;
-      return val !== "" && val !== null && val !== undefined;
+      return c.type === "numeric"
+        ? val !== "" && val !== null && val !== undefined
+        : selList(val).length > 0;
     });
 
     const out = [];
@@ -671,26 +683,28 @@
         ${entries.map(([cid, val]) => {
           const c = charById[cid];
           const casteTag = c.caste === "alate" ? T.casteAlate : (c.caste === "worker" ? T.casteWorker : T.casteSoldier);
-          const vText = c.type === "numeric" ? `${val} ${tr(c.unit)}` : formatTraitValue(c, [val]);
+          const vText = c.type === "numeric" ? `${val} ${tr(c.unit)}` : formatTraitValue(c, selList(val));
           return `<span class="id-chip">[${esc(casteTag)}] ${esc(tr(c.label))}：<strong>${esc(vText)}</strong><button type="button" data-clear-char="${esc(cid)}" aria-label="${esc(T.clear)}">×</button></span>`;
         }).join("")}
       </div>`;
   }
 
   function renderTraitControl(c, strictGenera) {
-    const curVal = state.selected[c.id];
-    const isSel = curVal !== undefined && curVal !== "";
+    const curVals = selList(state.selected[c.id]);
+    const isSel = c.type === "numeric"
+      ? (state.selected[c.id] !== undefined && state.selected[c.id] !== "")
+      : curVals.length > 0;
     let ctrl = "";
     if (c.type === "numeric") {
       ctrl = `
         <div class="id-num-wrap">
-          <input type="number" data-num-char="${esc(c.id)}" min="${c.min ?? ""}" max="${c.max ?? ""}" step="${c.step ?? "any"}" value="${isSel ? esc(curVal) : ""}" placeholder="${esc(T.inputPlaceholder)}">
+          <input type="number" data-num-char="${esc(c.id)}" min="${c.min ?? ""}" max="${c.max ?? ""}" step="${c.step ?? "any"}" value="${isSel && c.type === "numeric" ? esc(state.selected[c.id]) : ""}" placeholder="${esc(T.inputPlaceholder)}">
           <span class="id-unit">${esc(tr(c.unit))}</span>
           ${isSel ? `<button type="button" class="id-ghost-btn" data-clear-char="${esc(c.id)}">${esc(T.clear)}</button>` : ""}
         </div>`;
     } else {
       ctrl = `<div class="id-opts">` + (c.states || []).map(st => {
-        const active = curVal === st.id;
+        const active = curVals.includes(st.id);
         let cnt = 0;
         for (const item of strictGenera) {
           if (testTrait(c, (item.genus.traits || {})[c.id], st.id) === "match") cnt++;
@@ -727,7 +741,7 @@
 
     // Top-2 推荐下一步（未选择且有区分力，优先 L1）
     const recChars = visibleChars
-      .filter(c => state.selected[c.id] === undefined && gains[c.id] >= 0.15)
+      .filter(c => selList(state.selected[c.id]).length === 0 && gains[c.id] >= 0.15)
       .sort((a, b) => {
         const bonusA = a.layer === "L1" ? 0.25 : 0;
         const bonusB = b.layer === "L1" ? 0.25 : 0;
@@ -741,7 +755,7 @@
     const activeChars = [];
     const mutedChars = [];
     for (const c of visibleChars) {
-      const isSel = state.selected[c.id] !== undefined;
+      const isSel = selList(state.selected[c.id]).length > 0;
       if (!isSel && strictGenera.length > 0 && gains[c.id] < 0.05) {
         mutedChars.push(c);
       } else {
@@ -761,7 +775,7 @@
     const accordionHtml = groups.map(grp => {
       const list = byGroup[grp.id] || [];
       if (!list.length) return "";
-      const selCnt = list.filter(c => state.selected[c.id] !== undefined).length;
+      const selCnt = list.filter(c => selList(state.selected[c.id]).length > 0).length;
       const isOpen = !!state.openGroups[grp.id];
       return `
         <div class="id-group${isOpen ? " is-open" : ""}">
@@ -927,7 +941,7 @@
     (CORE.species_characters || []).forEach(c => { spCharById[c.id] = c; });
 
     const hasGeoSel = Boolean(state.province || state.realm);
-    const selectedSpTraitEntries = Object.entries(state.speciesTraits);
+    const selectedSpTraitEntries = Object.entries(state.speciesTraits).filter(([, v]) => selList(v).length > 0);
     const q = (state.speciesQuery || "").trim().toLowerCase();
 
     const scored = [];
@@ -984,7 +998,8 @@
         const tCaste = tid.startsWith("sp_a_") ? "alate" : (tid.startsWith("sp_w_") ? "worker" : "soldier");
         const rec = getSpeciesTraitVals(sp, tCaste, tid);
         if (!rec || !rec.length) continue;
-        if (rec.includes(chosenState)) matchedTraits += 1;
+        const chosen = selList(chosenState);
+        if (chosen.some(s => rec.includes(s))) matchedTraits += 1;
         else conflicts.push({ charDef: spCharById[tid], selected: chosenState, recorded: rec });
       }
       if (conflicts.length > state.tolerance) continue;
@@ -1042,8 +1057,7 @@
       const c = spCharById[cid];
       if (!c) continue;
       const casteTag = c.caste === "alate" ? T.casteAlate : (c.caste === "worker" ? T.casteWorker : T.casteSoldier);
-      const stObj = (c.states || []).find(s => s.id === stId);
-      const vText = stObj ? tr(stObj) : stId;
+      const vText = formatTraitValue(c, selList(stId));
       chips.push(`<span class="id-chip">[${esc(casteTag)}] ${esc(tr(c.label))}：<strong>${esc(vText)}</strong><button type="button" data-clear-sp-char="${esc(cid)}" aria-label="${esc(T.clear)}">×</button></span>`);
     }
     for (const [mKey, rawVal] of Object.entries(state.speciesMeas)) {
@@ -1069,13 +1083,13 @@
 
   function renderSpeciesTraitControl(item) {
     const { charDef, stCounts } = item;
-    const cur = state.speciesTraits[charDef.id];
+    const curVals = selList(state.speciesTraits[charDef.id]);
     return `
       <div class="id-trait">
         <div class="id-trait-head"><span class="id-trait-name">${esc(tr(charDef.label))}</span></div>
         <div class="id-opts">
-          ${charDef.states.filter(s => stCounts[s.id] || cur === s.id).map(s => `
-            <button type="button" class="id-opt${cur === s.id ? " is-active" : ""}" data-sp-char="${esc(charDef.id)}" data-sp-state="${esc(s.id)}">
+          ${charDef.states.filter(s => stCounts[s.id] || curVals.includes(s.id)).map(s => `
+            <button type="button" class="id-opt${curVals.includes(s.id) ? " is-active" : ""}" data-sp-char="${esc(charDef.id)}" data-sp-state="${esc(s.id)}">
               <span>${esc(tr(s))}</span>
               <span class="id-opt-cnt">${stCounts[s.id] || 0}</span>
             </button>`).join("")}
@@ -1098,7 +1112,7 @@
 
     // Top-2 recommended discriminating species traits
     const recSpChars = activeSpChars
-      .filter(x => state.speciesTraits[x.charDef.id] === undefined && x.gain >= 0.15)
+      .filter(x => selList(state.speciesTraits[x.charDef.id]).length === 0 && x.gain >= 0.15)
       .slice(0, 2);
     const recSpIds = new Set(recSpChars.map(x => x.charDef.id));
 
@@ -1113,7 +1127,7 @@
     const spAccordionHtml = nonEmptyGrps.map((grp, idx) => {
       const list = byGrp[grp.id];
       const gk = "sp_" + grp.id;
-      const selCnt = list.filter(x => state.speciesTraits[x.charDef.id] !== undefined).length;
+      const selCnt = list.filter(x => selList(state.speciesTraits[x.charDef.id]).length > 0).length;
       const isOpen = state.openGroups[gk] !== undefined ? !!state.openGroups[gk] : (idx === 0 || selCnt > 0);
       return `
         <div class="id-group${isOpen ? " is-open" : ""}">
@@ -1584,8 +1598,9 @@
       btn.addEventListener("click", () => {
         const cid = btn.dataset.char;
         const st = btn.dataset.state;
-        if (state.selected[cid] === st) delete state.selected[cid];
-        else state.selected[cid] = st;
+        const next = toggleSelValue(state.selected[cid], st);
+        if (!next.length) delete state.selected[cid];
+        else state.selected[cid] = next.length === 1 ? next[0] : next;
         render();
       });
     });
@@ -1697,8 +1712,9 @@
       btn.addEventListener("click", () => {
         const cid = btn.dataset.spChar;
         const st = btn.dataset.spState;
-        if (state.speciesTraits[cid] === st) delete state.speciesTraits[cid];
-        else state.speciesTraits[cid] = st;
+        const next = toggleSelValue(state.speciesTraits[cid], st);
+        if (!next.length) delete state.speciesTraits[cid];
+        else state.speciesTraits[cid] = next.length === 1 ? next[0] : next;
         render();
       });
     });

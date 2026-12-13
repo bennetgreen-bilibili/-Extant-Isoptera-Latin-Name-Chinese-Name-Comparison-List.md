@@ -250,6 +250,37 @@
       ]
     },
     {
+      "id": "sp_s_head_profile",
+      "caste": "soldier",
+      "group": "head",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "头顶侧视轮廓",
+        "en": "Vertex profile (side view)",
+        "es": "Perfil del vértice (vista lateral)"
+      },
+      "states": [
+        {
+          "id": "flat",
+          "zh-CN": "平直 / 平坦",
+          "en": "Straight / flat",
+          "es": "Recto / plano"
+        },
+        {
+          "id": "concave",
+          "zh-CN": "凹入",
+          "en": "Concave",
+          "es": "Cóncavo"
+        },
+        {
+          "id": "convex",
+          "zh-CN": "凸出",
+          "en": "Convex",
+          "es": "Convexo"
+        }
+      ]
+    },
+    {
       "id": "sp_s_nasus_tube",
       "caste": "soldier",
       "group": "head",
@@ -1002,6 +1033,37 @@
       ]
     },
     {
+      "id": "sp_a_eye_size",
+      "caste": "alate",
+      "group": "head",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "复眼相对大小",
+        "en": "Eye size relative to head",
+        "es": "Tamaño ocular relativo"
+      },
+      "states": [
+        {
+          "id": "small",
+          "zh-CN": "小（小于头宽 1/4）",
+          "en": "Small (< 1/4 head width)",
+          "es": "Pequeños (< 1/4 ancho cefálico)"
+        },
+        {
+          "id": "medium",
+          "zh-CN": "中等（约头宽 1/4–1/3）",
+          "en": "Medium (1/4–1/3 head width)",
+          "es": "Medianos (1/4–1/3 ancho cefálico)"
+        },
+        {
+          "id": "large",
+          "zh-CN": "大（大于头宽 1/3）",
+          "en": "Large (> 1/3 head width)",
+          "es": "Grandes (> 1/3 ancho cefálico)"
+        }
+      ]
+    },
+    {
       "id": "sp_a_ocellus_eye",
       "caste": "alate",
       "group": "head",
@@ -1321,6 +1383,31 @@
           "zh-CN": "深褐 / 暗褐 / 黑褐",
           "en": "Dark brown / fuscous",
           "es": "Pardo oscuro / negruzca"
+        }
+      ]
+    },
+    {
+      "id": "sp_a_wing_length",
+      "caste": "alate",
+      "group": "wings",
+      "type": "categorical",
+      "label": {
+        "zh-CN": "翅相对长度",
+        "en": "Wing length relative to body",
+        "es": "Longitud relativa del ala"
+      },
+      "states": [
+        {
+          "id": "short",
+          "zh-CN": "短（不达腹端 / 短于体长）",
+          "en": "Short (not reaching abdominal apex)",
+          "es": "Cortas (no alcanzan el ápice abdominal)"
+        },
+        {
+          "id": "long",
+          "zh-CN": "长（超过腹端 / 长于体长）",
+          "en": "Long (extending beyond abdominal apex)",
+          "es": "Largas (superan el ápice abdominal)"
         }
       ]
     },
