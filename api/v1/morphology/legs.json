@@ -37,7 +37,7 @@
    "g": "acholotermes",
    "l": "Acholotermes chirotus",
    "s": "acholotermes-chirotus",
-   "t": "前胫节中度膨大，T1/Tw 3.91，第三端距明显，约为其余两距长度的三分之一。前胫节第三端距明显，约为其余两距长度的三分之一。",
+   "t": "前胫节中度膨大，Ti/Tw 3.91，第三端距明显，约为其余两距长度的三分之一。前胫节第三端距明显，约为其余两距长度的三分之一。",
    "z": "短小顺白蚁"
   },
   {
@@ -61,7 +61,7 @@
    "g": "acholotermes",
    "l": "Acholotermes imbellis",
    "s": "acholotermes-imbellis",
-   "t": "前胫节弱膨大，T1/Tw 4.27，第三端距明显，约为其余两距长度的一半。前胫节第三端距明显，约为其余两距长度的三分之二。",
+   "t": "前胫节弱膨大，Ti/Tw 4.27，第三端距明显，约为其余两距长度的一半。前胫节第三端距明显，约为其余两距长度的三分之二。",
    "z": "和平顺白蚁"
   },
   {
@@ -73,7 +73,7 @@
    "g": "acholotermes",
    "l": "Acholotermes tithasus",
    "s": "acholotermes-tithasus",
-   "t": "前胫节中度膨大，T1/Tw 3.92，第三端距约为其余两距长度的三分之二。前胫节第三端距几乎与其余两距等长。",
+   "t": "前胫节中度膨大，Ti/Tw 3.92，第三端距约为其余两距长度的三分之二。前胫节第三端距几乎与其余两距等长。",
    "z": "体大顺白蚁"
   },
   {
@@ -162,7 +162,7 @@
    "g": "adaiphrotermes",
    "l": "Adaiphrotermes cuniculator",
    "s": "adaiphrotermes-cuniculator",
-   "t": "前胫节强烈膨大，T1/Tw 3.33–3.70。",
+   "t": "前胫节强烈膨大，Ti/Tw 3.33–3.70。",
    "z": "灵动和白蚁"
   },
   {
@@ -174,7 +174,7 @@
    "g": "adaiphrotermes",
    "l": "Adaiphrotermes scapheutes",
    "s": "adaiphrotermes-scapheutes",
-   "t": "前胫节强烈膨大，T1/Tw 3.08。足、股节与胫节黄色，跗节黄白色。",
+   "t": "前胫节强烈膨大，Ti/Tw 3.08。足、股节与胫节黄色，跗节黄白色。",
    "z": "中凹和白蚁"
   },
   {
@@ -185,7 +185,7 @@
    "g": "aderitotermes",
    "l": "Aderitotermes cavator",
    "s": "aderitotermes-cavator",
-   "t": "前胫节几乎不膨大，T1/Tw 5.08–5.31。",
+   "t": "前胫节几乎不膨大，Ti/Tw 5.08–5.31。",
    "z": "中空谐白蚁"
   },
   {
@@ -197,7 +197,7 @@
    "g": "aderitotermes",
    "l": "Aderitotermes fossor",
    "s": "aderitotermes-fossor",
-   "t": "前胫节稍膨大，T1/Tw 4.21–4.62。股节淡黄褐色，胫节与跗节较淡。",
+   "t": "前胫节稍膨大，Ti/Tw 4.21–4.62。股节淡黄褐色，胫节与跗节较淡。",
    "z": "挖掘谐白蚁"
   },
   {
@@ -1026,7 +1026,7 @@
    "g": "anenteotermes",
    "l": "Anenteotermes amachetus",
    "s": "anenteotermes-amachetus",
-   "t": "前胫节几乎不膨大，T1/Tw 5.00，第三端距退化，长度不足另二端距的五分之一。",
+   "t": "前胫节几乎不膨大，Ti/Tw 5.00，第三端距退化，长度不足另二端距的五分之一。",
    "z": "无刀无甲白蚁"
   },
   {
@@ -1059,7 +1059,7 @@
    "g": "anenteotermes",
    "l": "Anenteotermes cicur",
    "s": "anenteotermes-cicur",
-   "t": "前胫节弱膨大，T1/Tw 4.12，第三端距约为另二端距长度的一半。",
+   "t": "前胫节弱膨大，Ti/Tw 4.12，第三端距约为另二端距长度的一半。",
    "z": "温顺无甲白蚁"
   },
   {
@@ -1070,7 +1070,7 @@
    "g": "anenteotermes",
    "l": "Anenteotermes cnaphorus",
    "s": "anenteotermes-cnaphorus",
-   "t": "前胫节弱膨大，T1/Tw 4.11–4.23，第三端距约为另二端距长度的一半。",
+   "t": "前胫节弱膨大，Ti/Tw 4.11–4.23，第三端距约为另二端距长度的一半。",
    "z": "笨神无甲白蚁"
   },
   {
@@ -1081,7 +1081,7 @@
    "g": "anenteotermes",
    "l": "Anenteotermes disluctans",
    "s": "anenteotermes-disluctans",
-   "t": "前胫节稍膨大，T1/Tw 4.18–4.41，第三端距发育良好，几乎与另二端距等大。",
+   "t": "前胫节稍膨大，Ti/Tw 4.18–4.41，第三端距发育良好，几乎与另二端距等大。",
    "z": "不斗无甲白蚁"
   },
   {
@@ -1092,7 +1092,7 @@
    "g": "anenteotermes",
    "l": "Anenteotermes hemerus",
    "s": "anenteotermes-hemerus",
-   "t": "前胫节稍膨大，T1/Tw 4.50，第三端距约为另二端距长度的一半。",
+   "t": "前胫节稍膨大，Ti/Tw 4.50，第三端距约为另二端距长度的一半。",
    "z": "肱骨无甲白蚁"
   },
   {
@@ -1103,7 +1103,7 @@
    "g": "anenteotermes",
    "l": "Anenteotermes improcinctus",
    "s": "anenteotermes-improcinctus",
-   "t": "前胫节中度膨大，T1/Tw 3.85–4.00，第三端距短，约为另二端距长度的三分之一。",
+   "t": "前胫节中度膨大，Ti/Tw 3.85–4.00，第三端距短，约为另二端距长度的三分之一。",
    "z": "无备无甲白蚁"
   },
   {
