@@ -1,10 +1,27 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "measurements": [
+    "头长（至颊前角）大于1.60 mm，头宽大于1.14 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁与有翅成虫由 Gay (1971) 充分描述；",
+  "本文补充消化道特征。",
+  "兵蚁头长大于1.60 mm，头宽大于1.14 mm。",
+  "P1 略膨大并延长，相对长度超过属内任何其他种；",
+  "P1 在未扩张时原位可能看似管状，但解剖可见肠瓣前的狭窄段；",
+  "肠瓣垫着生短粗刺。"
+ ],
  "genus": "xylochomitermes",
  "latin": "Xylochomitermes tomentosus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+  "id": "S0080",
+  "locator": "p. 1167, species account; p. 1278, key"
+ },
+ "status": "ok",
  "zh": "粗毛木堆白蚁"
 }

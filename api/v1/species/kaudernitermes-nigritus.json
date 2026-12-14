@@ -31,7 +31,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Kaudernitermes nigritus",
- "morphology": {},
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头壳在触角后方略缢缩，最小标本更明显；"
+    ],
+    "head": [
+     "头壳在触角后方略缢缩，最小标本更明显；"
+    ],
+    "mandibles": [
+     "退化上颚具发育良好的尖突；"
+    ],
+    "pilosity": [
+     "头生刚毛小而稀疏；"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "左上颚顶齿略短于第1缘齿，第3缘齿与第1+第2缘齿切缘之间由弱缺刻分开；",
+     "右上颚顶齿与第1缘齿如左上颚，第1缘齿略覆第2缘齿，第2缘齿前部圆、后切缘凹；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本属为 Nasutitermitinae 缢头类（constricted-head group）的单型属，自 Nasutitermes 分出；",
+   "兵蚁单型，鼻弱圆锥形、基部较宽；",
+   "工蚁二型，左上颚与 Nasutitermes 明显不同：第3缘齿前方具弱缺刻，左第4缘齿隐于臼齿隆起之后，右第1缘齿略覆第2缘齿；",
+   "肠具明显的 Nasutitermes 型混合段和马氏管着生；",
+   "肠瓣仅在3个弱骨化的具刺垫上有微弱武装。"
+  ],
+  "genus": "kaudernitermes",
+  "latin": "Kaudernitermes nigritus",
+  "source": {
+   "citation": "Sands W.A. & Lamb R.W. 1975. The systematic position of Kaudernitermes gen.n. (Isoptera: Termitidae, Nasutitermitinae) and its relevance to host relationships of termitophilous staphylinid beetles. Journal of Entomology Series B, Taxonomy 44(2): 189–200. https://doi.org/10.1111/j.1365-3113.1975.tb00013.x",
+   "id": "S0335",
+   "locator": "pp. 190–191 (generic diagnosis)"
+  },
+  "status": "ok",
+  "zh": "黑色考登白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/kaudernitermes-nigritus/",
  "rank": "species",
  "subspecies": [],

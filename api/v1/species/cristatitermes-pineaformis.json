@@ -31,7 +31,36 @@
  },
  "isTypeSpecies": false,
  "latin": "Cristatitermes pineaformis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "measurements": [
+     "头长（至额突尖端）1.18–1.48 mm，头宽0.92–1.00 mm，头深0.68–0.76 mm，前胸背板宽0.49–0.56 mm，左颚长1.35–1.66 mm，后颏长0.52–0.68 mm（95号标本，16巢）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁小型，头与触角黄褐；",
+   "头壳长方形，略长于宽；",
+   "额突发达、大小多变，通常端部略上翘，偶锐尖；",
+   "侧突相对小而尖；",
+   "上颚暗红褐，略长于头壳；",
+   "上唇小、长方形或前部略收窄，前角圆或具钝点痕迹；",
+   "后颏无深脊，后半具小圆突。",
+   "兵蚁与 C. arenicola 相似，但略小且颊部不增厚。",
+   "有翅成虫未知。"
+  ],
+  "genus": "cristatitermes",
+  "latin": "Cristatitermes pineaformis",
+  "source": {
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "id": "S0080",
+   "locator": "pp. 1206–1208, Soldier; Remarks"
+  },
+  "status": "ok",
+  "zh": "松球脊突白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cristatitermes-pineaformis/",
  "rank": "species",
  "subspecies": [],

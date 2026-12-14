@@ -1,0 +1,21 @@
+{
+ "zh_name": "巴雷特脊突白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "兵蚁甚小；头壳淡黄褐，形状多变但始终很小，有时在颊部最宽、向后收窄，否则两侧平行；额突中等大，通常不超过上唇末端；侧突小而间距宽；上唇两侧平行或前部略收窄，前角圆或成角；后颏宽，突出于头壳下方但后部无深脊；胫距2:2:2。与 C. carinatus 和 C. tutulatus 体型相近，但额突与侧突远较小，后颏无 C. carinatus 那样的深脊。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头长（至额突尖端）1.00–1.05 mm，头宽0.71–0.87 mm，头深0.52–0.58 mm，前胸背板宽0.40–0.46 mm，后颏长0.42–0.46 mm（8号标本，2巢）。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "pp. 1198–1199, Soldier; Remarks"
+  }
+ ],
+ "note": "模式标本为兵蚁，采自 Western Australia 的 Derby 东南东 15 km（ANIC Type No. 9143）。本文未描述有翅成虫与工蚁。"
+}

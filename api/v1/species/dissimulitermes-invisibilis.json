@@ -52,7 +52,73 @@
  },
  "isTypeSpecies": true,
  "latin": "Dissimulitermes invisibilis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "头壳暗褐色，雌囟浅于头壳；"
+    ],
+    "eyes": [
+     "眼小，单眼中等；"
+    ],
+    "fontanelle": [
+     "如属所述：雌性囟大而圆，雄性囟不显；"
+    ],
+    "head": [
+     "头壳暗褐色，雌囟浅于头壳；",
+     "含眼头宽 1.34–1.38 / 1.26–1.28；"
+    ],
+    "measurements": [
+     "量度（雌/雄，mm）：头长 0.92–0.96 / 0.90–1.00；",
+     "含眼头宽 1.34–1.38 / 1.26–1.28；"
+    ],
+    "pronotum": [
+     "前胸背板近梯形，宽远大于长；",
+     "前胸背板略浅。",
+     "前胸背板宽 1.22–1.28 / 1.14–1.22；"
+    ],
+    "wings": [
+     "前翅长（不含翅鳞）12.27–12.40 / 11.07–11.20。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "如属所述：头圆形，头壳淡黄色，囟白色、界限不清，后唇基膨大；"
+    ],
+    "head": [
+     "头宽 1.06–1.22（均值 1.13）；"
+    ],
+    "legs": [
+     "前胫节长 0.78–0.85（均值 0.82）；",
+     "前胫节宽 0.13–0.20（均值 0.16）；",
+     "前胫节指数 0.16–0.26（均值 0.19）；",
+     "后胫节长 0.98–1.10（均值 1.04）；"
+    ],
+    "mandibles": [
+     "上颚及消化道特征如属；"
+    ],
+    "measurements": [
+     "量度（mm）：头长 0.88–1.06（均值 0.95）；",
+     "头宽 1.06–1.22（均值 1.13）；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "本种为属内唯一已知种，鉴别特征同属：工蚁脱垂器官活体明显、酒精固定后消失；",
+   "肠瓣 6 块板（3 大、2 小、1 最小无刺）；",
+   "有翅成虫与工蚁特征如属所述。"
+  ],
+  "genus": "dissimulitermes",
+  "latin": "Dissimulitermes invisibilis",
+  "source": {
+   "citation": "Constantini J.P., Janei V., Costa-Leonardo A.M. & Cancello E.M. 2020. Dissimulitermes, a new soldierless termite genus (Blattaria: Isoptera: Termitidae: Apicotermitinae) from the Neotropics and the histology of its dehiscent organ. Insect Systematics & Evolution 52(4): 412–427. https://doi.org/10.1163/1876312X-bja10014",
+   "id": "S0322",
+   "locator": "pp. 421–424 (species description, type material, etymology, histology)"
+  },
+  "status": "ok",
+  "zh": "隐形隐藏白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/dissimulitermes-invisibilis/",
  "rank": "species",
  "subspecies": [],

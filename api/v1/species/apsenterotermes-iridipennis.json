@@ -31,7 +31,32 @@
  },
  "isTypeSpecies": true,
  "latin": "Apsenterotermes iridipennis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "wings": [
+     "本种是本属唯一已知有翅成虫的种；",
+     "有翅成虫由 Gay (1956) 描述并绘图。"
+    ]
+   },
+   "soldier": {}
+  },
+  "diagnosis": [
+   "兵蚁与有翅成虫由 Gay (1956, 1971) 充分描述并绘图。",
+   "P1 很长，形成顺时针环，可透过体壁在右侧面观看到；",
+   "P1 环的顺时针方向区别于属内其他种。"
+  ],
+  "genus": "apsenterotermes",
+  "latin": "Apsenterotermes iridipennis",
+  "source": {
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "id": "S0080",
+   "locator": "p. 1175, species account"
+  },
+  "status": "ok",
+  "zh": "虹翅后肠白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/apsenterotermes-iridipennis/",
  "rank": "species",
  "subspecies": [],

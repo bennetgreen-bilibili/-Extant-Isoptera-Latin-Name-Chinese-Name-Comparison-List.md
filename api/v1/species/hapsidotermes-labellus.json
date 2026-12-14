@@ -31,7 +31,34 @@
  },
  "isTypeSpecies": false,
  "latin": "Hapsidotermes labellus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "measurements": [
+     "头长（至额突尖端）1.30–1.64 mm，头宽0.98–1.08 mm，头深0.74–0.82 mm，前胸背板宽0.56–0.61 mm，左颚长1.66–1.86 mm，后颏长0.60–0.76 mm（17号标本，3巢）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁小至中型，头壳黄或黄褐；",
+   "额突小而窄，锐尖，末端常急剧上翘；",
+   "侧突有或无，存在时小而模糊；",
+   "上颚略长于头壳；",
+   "上唇很小，前角无尖点。",
+   "本种以体型小、上唇很小且恒无尖点区别于属内其他种。",
+   "有翅成虫未知。"
+  ],
+  "genus": "hapsidotermes",
+  "latin": "Hapsidotermes labellus",
+  "source": {
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "id": "S0080",
+   "locator": "p. 1248, Soldier; Remarks"
+  },
+  "status": "ok",
+  "zh": "小唇络白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/hapsidotermes-labellus/",
  "rank": "species",
  "subspecies": [],

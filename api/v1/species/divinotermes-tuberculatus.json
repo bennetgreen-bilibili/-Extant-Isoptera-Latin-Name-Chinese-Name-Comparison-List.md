@@ -31,7 +31,79 @@
  },
  "isTypeSpecies": false,
  "latin": "Divinotermes tuberculatus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角相对头宽较长，15、16 或 17 节，第 3 和/或第 4 节可细分；"
+    ],
+    "color": [
+     "后唇基后方无明显色斑；",
+     "槽状囟门通常与前方色斑分离，而 D. allognathus 的槽状囟门与前方色斑相连。"
+    ],
+    "eyes": [
+     "单眼较 D. allognathus 小而不突出；",
+     "复眼距头下缘较远；",
+     "mm）：头宽（无眼）0.81–0.86，前胸背板最大宽 0.78–0.83，前胸背板最大长 0.55，头长（至颚侧基）0.74–0.76，复眼最大径 0.28–0.29，眼—单眼最小间距 0.03–0.05，单眼最小径 0.06–0.08，单眼最大径 0.10–0.13，后足胫节长 1.10–1.19，前翅（含翅鳞）长 8.00–8.50。"
+    ],
+    "fontanelle": [
+     "槽状囟门通常与前方色斑分离，而 D. allognathus 的槽状囟门与前方色斑相连。"
+    ],
+    "head": [
+     "触角相对头宽较长，15、16 或 17 节，第 3 和/或第 4 节可细分；"
+    ],
+    "measurements": [
+     "量度（2 头雄、2 头雌；"
+    ],
+    "wings": [
+     "头、体与翅较大；"
+    ]
+   },
+   "soldier": {
+    "head": [
+     "背视头后侧具显著凹缺，而 D. allognathus 与 D. digitatus 此凹缺几乎不显或不明显。",
+     "头侧面轮廓不规则，背瘤突出，后瘤不规则并与头部不规则处延续，呈皱缩状；",
+     "其他种头侧轮廓皱缩较轻，背瘤较不突出，后瘤除 D. allognathus 外很少呈皱缩状。",
+     "mm）：头长（至颚侧基）1.38–1.53，头高（不含后颏）0.73–0.85，头最大宽 1.10–1.18，左上颚最大长 1.43–1.76，后足胫节长 0.84–0.93。"
+    ],
+    "legs": [
+     "mm）：头长（至颚侧基）1.38–1.53，头高（不含后颏）0.73–0.85，头最大宽 1.10–1.18，左上颚最大长 1.43–1.76，后足胫节长 0.84–0.93。"
+    ],
+    "measurements": [
+     "量度（23 头兵蚁，4 群；"
+    ]
+   },
+   "worker": {
+    "head": [
+     "体型、头壳与上颚大于 D. allognathus 与 D. digitatus。"
+    ],
+    "legs": [
+     "mm）：头最大宽 0.85–0.91，左上颚端齿至 M1+2 间距 0.16–0.18，后足胫节长 0.73–0.80。"
+    ],
+    "mandibles": [
+     "体型、头壳与上颚大于 D. allognathus 与 D. digitatus。"
+    ],
+    "measurements": [
+     "量度（11 头，3 群；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫后唇基后方无明显色斑，单眼较小且不突出，复眼距头下缘较远，头、体与翅较大；",
+   "兵蚁头最大宽不小于 1.10 mm，头后侧凹缺显著，侧面轮廓不规则，背瘤突出且后瘤不规则、与头部其他不规则处延续呈皱缩状；",
+   "工蚁体型、头壳与上颚大于 D. allognathus 与 D. digitatus。"
+  ],
+  "genus": "divinotermes",
+  "latin": "Divinotermes tuberculatus",
+  "source": {
+   "citation": "Carrijo T.F. & Cancello E.M. 2011. Divinotermes (Isoptera, Termitidae, Termitinae), a new genus from South America. Sociobiology 58(3): 537–556.",
+   "id": "S0838",
+   "locator": "pp. 539–549（属级描述、鉴别与比较）；pp. 549–554（种级描述与量度）"
+  },
+  "status": "ok",
+  "zh": "小瘤迪维努白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/divinotermes-tuberculatus/",
  "rank": "species",
  "subspecies": [],

@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1390,
+ "count": 1401,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1316,6 +1316,50 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "apsenterotermes",
+   "l": "Apsenterotermes aspersus",
+   "s": "apsenterotermes-aspersus",
+   "t": "上唇小，两侧平行或前端略收窄，前角角状，具短尖。",
+   "z": "散乱后肠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apsenterotermes",
+   "l": "Apsenterotermes declinatus",
+   "s": "apsenterotermes-declinatus",
+   "t": "上唇两侧平行，前角具短尖。",
+   "z": "长弯后肠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apsenterotermes",
+   "l": "Apsenterotermes improcerus",
+   "s": "apsenterotermes-improcerus",
+   "t": "上唇小，前角圆，始终无明显尖。",
+   "z": "粗短后肠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apsenterotermes",
+   "l": "Apsenterotermes stenopronos",
+   "s": "apsenterotermes-stenopronos",
+   "t": "上唇小，两侧平行，前角具短钝尖。",
+   "z": "细管后肠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -1555,6 +1599,28 @@
    "s": "basidentitermes-trilobatus",
    "t": "上唇前缘在两侧角尖之间呈凸圆的弧形；",
    "z": "三裂基齿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "batillitermes",
+   "l": "Batillitermes clypeatus",
+   "s": "batillitermes-clypeatus",
+   "t": "上唇近平、凸或宽凹，长至2×宽，为颚长的0.33–0.2，对称，两侧近直、平行，前缘近直或弱凹，外角突出并渐尖，端部无明显去骨化；",
+   "z": "大唇铲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "batillitermes",
+   "l": "Batillitermes monachus",
+   "s": "batillitermes-monachus",
+   "t": "头、上唇与触角黄褐；上唇、触角与腹部刚毛多，胸部稀疏。",
+   "z": "僧侣铲白蚁"
   },
   {
    "b": "species",
@@ -3655,6 +3721,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "eburnitermes",
+   "l": "Eburnitermes grassei",
+   "s": "eburnitermes-grassei",
+   "t": "上唇前部有少数长毛；上唇圆形，长宽近等；头具较多短毛，后唇基和上唇有少数长毛，前胸背板周缘有较短毛。",
+   "z": "格拉塞象牙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "ekphysotermes",
@@ -3719,14 +3797,25 @@
    "z": "查格雷斯生白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "enetotermes",
+   "l": "Enetotermes bembicoides",
+   "s": "enetotermes-bembicoides",
+   "t": "上唇宽大于长的2倍，外角近直角；",
+   "z": "似陀针筒白蚁"
+  },
+  {
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "ephelotermes",
    "l": "Ephelotermes argutus",
    "s": "ephelotermes-argutus",
-   "t": "上唇相对小，具短尖或无明显尖角，从不延长成细长尖；",
+   "t": "上唇具角，有时具小尖点。与 E. melachoma 相比，后者上唇恒较长、尖点相对更长；E. cheeli 通常更大，上颚更长、上唇更小。",
    "z": "清楚棒颚白蚁"
   },
   {
@@ -3741,25 +3830,14 @@
    "z": "奇尔棒颚白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "ephelotermes",
-   "l": "Ephelotermes melachoma",
-   "s": "ephelotermes-melachoma",
-   "t": "上唇相对小，具短尖或无明显尖角，从不延长成细长尖；",
-   "z": "黑垄棒颚白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "ephelotermes",
    "l": "Ephelotermes persimilis",
    "s": "ephelotermes-persimilis",
-   "t": "上唇相对小，具短尖或无明显尖角，从不延长成细长尖；",
+   "t": "上唇角圆、从不具角；",
    "z": "相似棒颚白蚁"
   },
   {
@@ -6749,59 +6827,15 @@
    "z": "埃默森唇白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "lophotermes",
-   "l": "Lophotermes crinitus",
-   "s": "lophotermes-crinitus",
-   "t": "上唇通常大；",
-   "z": "多毛小脊突白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "lophotermes",
    "l": "Lophotermes leptognathus",
    "s": "lophotermes-leptognathus",
-   "t": "上唇通常大；",
+   "t": "上唇前角具小尖；",
    "z": "细颚小脊突白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "lophotermes",
-   "l": "Lophotermes parvicornis",
-   "s": "lophotermes-parvicornis",
-   "t": "上唇通常大；",
-   "z": "小角小脊突白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "lophotermes",
-   "l": "Lophotermes pectinatus",
-   "s": "lophotermes-pectinatus",
-   "t": "上唇通常大；",
-   "z": "梳状小脊突白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "lophotermes",
-   "l": "Lophotermes pusillus",
-   "s": "lophotermes-pusillus",
-   "t": "上唇通常大；",
-   "z": "极小小脊突白蚁"
   },
   {
    "b": "species",
@@ -6813,6 +6847,28 @@
    "s": "lophotermes-septentrionalis",
    "t": "上唇很大，前部明显加宽，前侧角强烈发达。",
    "z": "北方小脊突白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "machadotermes",
+   "l": "Machadotermes inflatus",
+   "s": "machadotermes-inflatus",
+   "t": "上唇长、圆，具少数长褐色刚毛。",
+   "z": "过高剑白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "machadotermes",
+   "l": "Machadotermes latus",
+   "s": "machadotermes-latus",
+   "t": "上唇长、圆，具少数长褐色刚毛。",
+   "z": "宽剑白蚁"
   },
   {
    "b": "species",
@@ -10609,6 +10665,28 @@
    "z": "遵义土白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "okavangotermes",
+   "l": "Okavangotermes giessi",
+   "s": "okavangotermes-giessi",
+   "t": "兵蚁上颚在平面和侧面均较直，上唇对称；",
+   "z": "吉斯奥卡万戈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "okavangotermes",
+   "l": "Okavangotermes guineensis",
+   "s": "okavangotermes-guineensis",
+   "t": "上唇近平、凸或宽凹，约与长等宽或长至宽的2倍，为颚长的0.33–0.2，对称，前缘中央凹、宽双叶状，外角圆尖；",
+   "z": "几内亚奥卡万戈白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -10754,6 +10832,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "palmitermes",
+   "l": "Palmitermes impostor",
+   "s": "palmitermes-impostor",
+   "t": "上唇双裂，前缘凹，前侧角宽，具若干长刚毛；",
+   "z": "骗子棕榈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -10774,28 +10863,6 @@
    "s": "paracapritermes-primus",
    "t": "上唇窄、厚，两侧平行，前侧角成尖，两尖之间平截。上唇小，基部窄，中部最宽，端部钝圆，不明显膨胀。",
    "z": "第一旁扭白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "paracapritermes",
-   "l": "Paracapritermes prolixus",
-   "s": "paracapritermes-prolixus",
-   "t": "上唇前缘近直或微呈角状，有的个体中部微凹，前侧角略尖；",
-   "z": "细长旁扭白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "paracapritermes",
-   "l": "Paracapritermes secundus",
-   "s": "paracapritermes-secundus",
-   "t": "上唇前缘近直或微呈角状，有的个体中部微凹，前侧角略尖；",
-   "z": "第二旁扭白蚁"
   },
   {
    "b": "species",
@@ -11144,6 +11211,17 @@
    "s": "pericapritermes-wuzhishanensis",
    "t": "上唇通常长大于宽，前缘凹口浅而平。",
    "z": "五指山近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "phoxotermes",
+   "l": "Phoxotermes cerberus",
+   "s": "phoxotermes-cerberus",
+   "t": "上唇长、平、褐色，表面皱褶。",
+   "z": "三头犬锐白蚁"
   },
   {
    "b": "species",
@@ -12066,6 +12144,29 @@
    "s": "pseudacanthotermes-spiniger",
    "t": "上唇宽，端部透明。",
    "z": "具刺伪刺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "pseudhamitermes",
+   "l": "Pseudhamitermes khmerensis",
+   "s": "pseudhamitermes-khmerensis",
+   "t": "上唇约具 15 根较长刚毛，分布于全长；上唇舌状，长约为宽的 2 倍；上唇梯形，宽大于长。",
+   "z": "高棉伪钩白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudhamitermes",
+   "l": "Pseudhamitermes longignathus",
+   "s": "pseudhamitermes-longignathus",
+   "t": "上唇完整，长大于宽，全表面具刚毛。",
+   "z": "长颚伪钩白蚁"
   },
   {
    "b": "species",
@@ -15234,19 +15335,6 @@
    "z": "友好白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker",
-    "alate"
-   ],
-   "g": "termes",
-   "l": "Termes fatalis",
-   "s": "termes-fatalis",
-   "t": "上唇最宽处在中部或其前方，具发育良好的透明端部。上唇长大于宽，具几丁质横带。",
-   "z": "祸根白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -15518,6 +15606,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "trapellitermes",
+   "l": "Trapellitermes loxomastax",
+   "s": "trapellitermes-loxomastax",
+   "t": "上唇近平，长2–4×宽，为颚长的0.33–0.2，稍不对称、向一侧扭曲，两侧近直、稍张开，前缘中央锐凹，外角突出并圆尖，端部无明显去骨化；",
+   "z": "弯颚菱角白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "trinervitermes",
@@ -15685,6 +15784,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes aspinosus",
+   "s": "xylochomitermes-aspinosus",
+   "t": "上唇长方形，具发达尖锐的尖。",
+   "z": "无刺木堆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "xylochomitermes",
@@ -15692,6 +15802,17 @@
    "s": "xylochomitermes-melvillensis",
    "t": "上唇基部窄、中部最宽；",
    "z": "梅尔维尔木堆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes punctillus",
+   "s": "xylochomitermes-punctillus",
+   "t": "上唇长而窄，前端略收窄，前侧角发达。",
+   "z": "点囟木堆白蚁"
   },
   {
    "b": "species",

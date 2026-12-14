@@ -1,0 +1,25 @@
+{
+ "zh_name": "相似棒颚白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "Gay (1971) 对本种的描述被认为足以鉴别；本文仅将其与 E. argutus 作比较（见 p.1180）。兵蚁上唇角圆、从不具角；额突轴指向前方；分布限于澳大利亚西南部温带。与 E. argutus 相比，上颚较长，触角较粗且色深。有翅成虫较 E. argutus 色深。"
+  },
+  {
+   "label": "有翅成虫",
+   "text": "较 E. argutus 色深。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "上唇角圆、从不具角；额突轴指向前方；分布限于澳大利亚西南部温带。与 E. argutus 相比，上颚较长，触角较粗且色深。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "p. 1190, Material Examined; p. 1279, Key"
+  }
+ ],
+ "note": "模式标本为有翅雌蚁与兵蚁模标本，采自 Western Australia 的 Babakin 东北 3 miles（4.8 km）（ANIC Type No. 9121）。本文未描述工蚁。"
+}

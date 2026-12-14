@@ -31,7 +31,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Xylochomitermes reductus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "有翅成虫以体型小和触角分节减少为特征。"
+    ],
+    "wings": [
+     "有翅成虫以体型小和触角分节减少为特征。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角13节；"
+    ],
+    "measurements": [
+     "头长（至颊前角）始终小于1.45 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁与有翅成虫均由 Gay (1971) 描述；",
+   "本文指出二者以体型小和触角分节减少区别于属内其他种。"
+  ],
+  "genus": "xylochomitermes",
+  "latin": "Xylochomitermes reductus",
+  "source": {
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "id": "S0080",
+   "locator": "p. 1167, species account; p. 1278, key"
+  },
+  "status": "ok",
+  "zh": "缩小木堆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/xylochomitermes-reductus/",
  "rank": "species",
  "subspecies": [],

@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 823,
+ "count": 835,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -899,6 +899,17 @@
    "s": "apilitermes-longiceps",
    "t": "雄性若虫具退化的刺突（原文附于有翅成虫一目之下，因成虫未知，据若虫判断）。",
    "z": "长头无毛白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "apsenterotermes",
+   "l": "Apsenterotermes iridipennis",
+   "s": "apsenterotermes-iridipennis",
+   "t": "本种是本属唯一已知有翅成虫的种；有翅成虫由 Gay (1956) 描述并绘图。",
+   "z": "虹翅后肠白蚁"
   },
   {
    "b": "species",
@@ -2517,11 +2528,44 @@
    "c": [
     "alate"
    ],
+   "g": "dissimulitermes",
+   "l": "Dissimulitermes invisibilis",
+   "s": "dissimulitermes-invisibilis",
+   "t": "前翅长（不含翅鳞）12.27–12.40 / 11.07–11.20。",
+   "z": "隐形隐藏白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
    "g": "diversitermes",
    "l": "Diversitermes castaniceps",
    "s": "diversitermes-castaniceps",
    "t": "翅灰锈黄，脉褐。翅如 diversimiles。去翅长 8.5；",
    "z": "栗头歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes allognathus",
+   "s": "divinotermes-allognathus",
+   "t": "头、体与翅较小；",
+   "z": "异颚迪维努白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes tuberculatus",
+   "s": "divinotermes-tuberculatus",
+   "t": "头、体与翅较大；",
+   "z": "小瘤迪维努白蚁"
   },
   {
    "b": "genus",
@@ -2742,6 +2786,17 @@
    "s": "embiratermes-chagresi",
    "t": "翅透明，前缘区与基部脉较深（黄至淡黄褐），膜质部密被短毛；前翅中脉较近肘脉而远离亚前缘脉，并具伸向翅端的支脉；肘脉略在马氏管下方，不达翅端。前翅宽 3.3 mm；",
    "z": "查格雷斯生白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ephelotermes",
+   "l": "Ephelotermes argutus",
+   "s": "ephelotermes-argutus",
+   "t": "E. cheeli 有翅成虫恒较大。",
+   "z": "清楚棒颚白蚁"
   },
   {
    "b": "species",
@@ -4446,6 +4501,39 @@
    "s": "lacessititermes-sordidus",
    "t": "前翅芽大于后翅芽。中脉与亚中脉、亚前缘脉距离相近，发出一或二分支并达翅端，近端甚淡；亚中脉具 6 条分支，止于距翅端三分之一的后缘处。",
    "z": "肮脏怒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "longicaputermes",
+   "l": "Longicaputermes sinaicus",
+   "s": "longicaputermes-sinaicus",
+   "t": "前翅有 4–5 条横脉连接径脉与前缘脉；前翅长 8.20 ± 0.46（7.25–8.8）；前翅宽 2.29 ± 0.18（1.90–2.60）；后翅长 8.31 ± 0.48（7.35–9.00）；后翅宽 2.35 ± 0.19（1.90–2.60）；翅量度不含翅鳞。",
+   "z": "西奈头长白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes leptognathus",
+   "s": "lophotermes-leptognathus",
+   "t": "翅暗，密被微毛；",
+   "z": "细颚小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes parvicornis",
+   "s": "lophotermes-parvicornis",
+   "t": "据2头蚁后、2头蚁王和1头有翅成虫描述。翅很淡、微具虹彩，脉序不明显，前缘和径分脉具粗毛，其余部分无毛或微毛，但具许多极短钉状鬃；",
+   "z": "小角小脊突白蚁"
   },
   {
    "b": "species",
@@ -6560,6 +6648,17 @@
   {
    "b": "genus",
    "c": [
+    "alate"
+   ],
+   "g": "okavangotermes",
+   "l": "Okavangotermes giessi",
+   "s": "okavangotermes-giessi",
+   "t": "有翅成虫（据西非新种材料）：上颚缘齿与工蚁相似；",
+   "z": "吉斯奥卡万戈白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
     "worker"
    ],
    "g": "ophiotermes",
@@ -6617,11 +6716,34 @@
    "c": [
     "alate"
    ],
+   "g": "palmitermes",
+   "l": "Palmitermes impostor",
+   "s": "palmitermes-impostor",
+   "t": "前翅长（含翅鳞）6.48–7.17 / 6.50–7.10；前翅最大宽 1.77–1.94 / 1.71–1.89。",
+   "z": "骗子棕榈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
    "g": "paracapritermes",
    "l": "Paracapritermes kraepelinii",
    "s": "paracapritermes-kraepelinii",
    "t": "中型、多毛的种，翅暗烟色。中脉经翅的前 1/3，简单或分支；前翅宽 2.40—2.50 mm。",
    "z": "克雷珀林旁扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "paracapritermes",
+   "l": "Paracapritermes secundus",
+   "s": "paracapritermes-secundus",
+   "t": "有翅成虫肠瓣则很不相同：仅3个垫，每垫具40-45枚长而细的刺。翅暗，密被微毛并散布短毛，翅缘毛最密形成刷状边；",
+   "z": "第二旁扭白蚁"
   },
   {
    "b": "species",
@@ -8748,17 +8870,6 @@
     "alate"
    ],
    "g": "termes",
-   "l": "Termes fatalis",
-   "s": "termes-fatalis",
-   "t": "径脉略伸出翅鳞之外；前翅中脉与翅鳞分离，后翅中脉起自径分脉基部。",
-   "z": "祸根白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "termes",
    "l": "Termes incognitus",
    "s": "termes-incognitus",
    "t": "径脉略伸出翅鳞之外；前翅中脉与翅鳞分离，后翅中脉起自径分脉基部。",
@@ -9082,6 +9193,28 @@
    "s": "xylochomitermes-melvillensis",
    "t": "头与胸部背板 auburn，后唇基与腹部背板 argus brown，腹面、足与触角 clay colour，腹板两侧染 Brussels brown，翅膜稍浅。前翅与后翅的径分脉及翅缘（后缘近端三分之一除外）多毛。",
    "z": "梅尔维尔木堆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes punctillus",
+   "s": "xylochomitermes-punctillus",
+   "t": "头、前胸背板和翅鳞密生多数粗长毛，其余体毛短、细、色淡。测量（35号标本，4群体）：带翅长8.33-9.50，不带翅长4.58-5.58，头长至上唇端0.98-1.03，头宽0.81-0.85，前翅长6.42-7.17，前翅宽1.52-1.89 mm。",
+   "z": "点囟木堆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes reductus",
+   "s": "xylochomitermes-reductus",
+   "t": "有翅成虫以体型小和触角分节减少为特征。",
+   "z": "缩小木堆白蚁"
   },
   {
    "b": "species",

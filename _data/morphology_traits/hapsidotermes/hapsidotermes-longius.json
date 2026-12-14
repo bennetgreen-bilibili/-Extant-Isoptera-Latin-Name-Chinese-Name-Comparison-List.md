@@ -1,10 +1,38 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "measurements": [
+    "翅长10.42–11.00 mm，体长（无翅）5.75–6.42 mm，头宽1.09–1.14 mm，复眼直径0.27–0.28 mm，单眼最大长0.11–0.13 mm，前胸背板长0.58–0.68 mm，前胸背板宽0.93–1.14 mm，前翅长8.50–8.83 mm，前翅宽2.28–2.36 mm（6号标本）。"
+   ]
+  },
+  "soldier": {
+   "measurements": [
+    "头长（至额突尖端）1.48–1.80 mm，头宽1.20–1.33 mm，头深0.82–0.94 mm，前胸背板宽0.45–0.74 mm，左颚长2.04–2.31 mm，后颏长0.56–0.70 mm（49号标本，13巢）。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁中型，头壳黄，额突与侧突常暗褐；",
+  "额突小而窄；",
+  "侧突钝、彼此很近；",
+  "上颚长而很细；",
+  "上唇小，前角圆，具或无很短尖点；",
+  "头壳仅略长于宽。",
+  "有翅成虫中型，背面均匀暗褐、腹面淡褐；",
+  "前胸背板大，前后缘直或略凹，侧缘弯；",
+  "眼与单眼小；",
+  "囟宽椭圆，具模糊、分叉或扇状的前伸部。",
+  "兵蚁最接近 H. harrisi，但头相对较短、侧突较大且更靠近、额突端部不急剧上翘；",
+  "有翅成虫头与前胸背板形状异于 H. harrisi。"
+ ],
  "genus": "hapsidotermes",
  "latin": "Hapsidotermes longius",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+  "id": "S0080",
+  "locator": "pp. 1248–1250, Soldier; Winged Adult"
+ },
+ "status": "ok",
  "zh": "较长络白蚁"
 }

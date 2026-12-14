@@ -1,0 +1,29 @@
+{
+ "zh_name": "针筒白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "单型属；有翅成虫以右上颚清晰存在的小型第2缘齿为特征，工蚁亦具此齿；工蚁除前足基节扁平及较短、较简单的肠外，与 Mimeutermes 很相似：肠在未剖开腹部腹面观的盘曲使中肠/后肠（mesenteric/proctodeal）连接处远在神经索右侧而非左侧；肠瓣无武装，借此与 Eutermellus–Tarditermes 支系分开；兵蚁头壳顶视陀螺形，鼻部以曲率变化与头壳分界，不同于 Mimeutermes，且远小于 Tarditermes。"
+  },
+  {
+   "label": "有翅成虫",
+   "text": "右上颚具清晰存在的小型第2缘齿。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "兵蚁头壳顶视陀螺形，鼻部与头壳以曲率变化分界；体型远小于 Tarditermes。"
+  },
+  {
+   "label": "工蚁",
+   "text": "工蚁与 Mimeutermes 近似，但前足基节扁平；肠较短而简单，盘曲使中肠/后肠连接处远在神经索右侧；肠瓣无武装。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0842",
+   "citation": "Sands W.A. 1995. New genera and species of soil feeding termites (Isoptera: Termitidae) from African savannas. Journal of Natural History 29(6): 1483–1515. https://doi.org/10.1080/00222939500770641",
+   "locator": "p. 1508 (generic diagnosis)"
+  }
+ ],
+ "note": "模式种 E. bembicoides；属名源自希腊语 Enetos（注射器）；模式产地赞比亚卢萨卡；单型属，记录于中非稀树草原。"
+}

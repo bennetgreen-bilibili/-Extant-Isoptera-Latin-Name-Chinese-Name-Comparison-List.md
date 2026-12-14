@@ -1,0 +1,21 @@
+{
+ "zh_name": "粗短后肠白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "兵蚁以体型小和触角13节区别于属内其他种；P1 很长，在接入 P3 前形成逆时针闭合环，盘曲方式与 A. aspersus 相同。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "很小；头壳颜色淡乳白色至很淡的黄色。额突很大，基部宽厚，端部狭窄并向上。侧瘤发达，尖锐，向侧方伸过触角窝。咽下区深具棱，后部最深。上唇小，前角圆，始终无明显尖。触角13节，第3节最短。测量（23号标本，9群体）：头长至额突端1.10-1.30，头长至颊前角0.96-1.10，头深0.56-0.64，头宽0.78-0.83，侧瘤尖端间距0.58-0.71，前胸背板宽0.41-0.46，左上颚长1.18-1.29，咽下区宽0.20-0.23，咽下区长0.43-0.54 mm。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "pp. 1174-1175, species description"
+  }
+ ],
+ "note": "正模兵蚁：北领地 Jim Jim Gorge（ANIC 模式号 9138）。种名指兵蚁宽基而粗壮的额突（improcerus 拉丁语“不细长的”）。有翅成虫未知；全部系列采自阿纳姆地陡崖边缘雨林地点土壤或落叶层中的通道。"
+}

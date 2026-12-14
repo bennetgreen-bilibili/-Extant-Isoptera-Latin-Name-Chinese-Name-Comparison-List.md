@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 853,
+ "count": 863,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -531,6 +531,28 @@
    "s": "archotermopsis-wroughtoni",
    "t": "后颏（гуламентум）长 2.52—2.94（2.79）；后颏宽 1.05—1.12（1.10）；",
    "z": "罗夫顿古白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "batillitermes",
+   "l": "Batillitermes clypeatus",
+   "s": "batillitermes-clypeatus",
+   "t": "后颏侧面观强而均匀凸，顶视两侧均匀凹或弱波状、前部较宽，最多1或2根刚毛；",
+   "z": "大唇铲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "batillitermes",
+   "l": "Batillitermes monachus",
+   "s": "batillitermes-monachus",
+   "t": "后颏腹视后缘浅凸、前缘圆凹。",
+   "z": "僧侣铲白蚁"
   },
   {
    "b": "species",
@@ -1648,11 +1670,44 @@
    "c": [
     "soldier"
    ],
+   "g": "eburnitermes",
+   "l": "Eburnitermes grassei",
+   "s": "eburnitermes-grassei",
+   "t": "后颏仅最前方有少数毛；后颏突出、延长，最大宽约在前 1/3；度量（mm，表 II）：正模头连上颚长 2.23、头至上颚基部长 1.43、头宽 0.93、后颏长 1.08、后颏最大宽 0.36、后颏最小宽 0.22、左上颚长 1.00、前胸背板长 0.48、宽 0.60、后足胫节长 0.84；",
+   "z": "格拉塞象牙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "embiratermes",
    "l": "Embiratermes benjamini",
    "s": "embiratermes-benjamini",
    "t": "后颏长，中部较宽。",
    "z": "本杰明生白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "enetotermes",
+   "l": "Enetotermes bembicoides",
+   "s": "enetotermes-bembicoides",
+   "t": "后颏强而均匀凸；",
+   "z": "似陀针筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ephelotermes",
+   "l": "Ephelotermes argutus",
+   "s": "ephelotermes-argutus",
+   "t": "E. paleatus 体型更小、后颏脊更深；",
+   "z": "清楚棒颚白蚁"
   },
   {
    "b": "species",
@@ -3907,11 +3962,22 @@
    "c": [
     "soldier"
    ],
-   "g": "macrognathotermes",
-   "l": "Macrognathotermes prolatus",
-   "s": "macrognathotermes-prolatus",
-   "t": "后颏仅略低于头壳下缘突出；",
-   "z": "极长长颚白蚁"
+   "g": "machadotermes",
+   "l": "Machadotermes inflatus",
+   "s": "machadotermes-inflatus",
+   "t": "后颏具少数或无毛，粗大，深伸至头壳下方；",
+   "z": "过高剑白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "machadotermes",
+   "l": "Machadotermes latus",
+   "s": "machadotermes-latus",
+   "t": "后颏具少数或无毛，粗大，深伸至头壳下方；",
+   "z": "宽剑白蚁"
   },
   {
    "b": "species",
@@ -6341,6 +6407,17 @@
    "c": [
     "soldier"
    ],
+   "g": "okavangotermes",
+   "l": "Okavangotermes guineensis",
+   "s": "okavangotermes-guineensis",
+   "t": "后颏强凸，最多1或2根刚毛，在一点形成圆结节；",
+   "z": "几内亚奥卡万戈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "onkotermes",
    "l": "Onkotermes corochus",
    "s": "onkotermes-corochus",
@@ -6511,6 +6588,17 @@
    "s": "orthognathotermes-wheeleri",
    "t": "后颏有刚毛与短毛。",
    "z": "惠勒直颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "palmitermes",
+   "l": "Palmitermes impostor",
+   "s": "palmitermes-impostor",
+   "t": "含后颏头深 0.92–1.03；不含后颏头深 0.82–0.92；后颏最大宽 0.33–0.39；后颏最小宽 0.14–0.22；",
+   "z": "骗子棕榈白蚁"
   },
   {
    "b": "species",
@@ -7116,6 +7204,17 @@
    "s": "protermes-mwekerae",
    "t": "后颏与腹侧颊同色。侧面观上下表面轻微而均匀凸出，后颏凸而外突。后颏背面观两侧向前端明显收敛。头深（含后颏）0.79／0.76—0.83／0.79；后颏长 0.83／0.80—0.86／0.84；后颏最大宽 0.54／0.51—0.56／0.54；后颏最小宽 0.48／0.45—0.50／0.49；",
    "z": "穆维盖拉前白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudhamitermes",
+   "l": "Pseudhamitermes khmerensis",
+   "s": "pseudhamitermes-khmerensis",
+   "t": "后颏前角附近具 2-4 根短毛；后颏突出，向后收窄，最大宽位于前 1/3 稍前。",
+   "z": "高棉伪钩白蚁"
   },
   {
    "b": "species",
@@ -9362,6 +9461,17 @@
    "s": "termitogeton-planus",
    "t": "后颏基部窄，向端部明显增宽。",
    "z": "平坦寡脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "trapellitermes",
+   "l": "Trapellitermes loxomastax",
+   "s": "trapellitermes-loxomastax",
+   "t": "后颏稍而均匀凸至在一点强凸成圆结节，两侧直、近平行，刚毛最多1或2根；",
+   "z": "弯颚菱角白蚁"
   },
   {
    "b": "species",

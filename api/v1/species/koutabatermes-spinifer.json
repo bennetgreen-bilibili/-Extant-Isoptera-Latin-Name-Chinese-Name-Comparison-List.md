@@ -90,7 +90,52 @@
  },
  "isTypeSpecies": true,
  "latin": "Koutabatermes spinifer",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "worker": {
+    "color": [
+     "头壳与触角淡黄褐色，其余身体白色。"
+    ],
+    "legs": [
+     "前足胫节具 3 个距，外侧距约为其余两距长度之半。",
+     "前足胫节长 1.003（0.968–1.040）、宽 0.137（0.121–0.151）；",
+     "后足胫节长 1.392（1.366–1.423）；",
+     "前足胫节长/宽比 7.343（6.628–8.125）。"
+    ],
+    "mandibles": [
+     "左上颚端齿后缘约为第 1 缘齿前缘的 1.5 倍；",
+     "右上颚端齿后缘约为第 1 缘齿前缘的 1.8 倍。",
+     "上颚量度（5 头；"
+    ],
+    "measurements": [
+     "量度（10 头工蚁；",
+     "均值，范围，mm）：头长（至后唇基前缘）1.216（1.176–1.275）；",
+     "上颚量度（5 头；",
+     "均值，范围，mm）：左颚端齿至第 1 缘齿 0.147（0.143–0.155），第 1 至第 3 缘齿 0.190（0.185–0.195），第 3 缘齿至磨突 0.061（0.054–0.069）；"
+    ],
+    "pilosity": [
+     "头、胸、腹与足密被较多、较长的刚毛（13–20 µm）。"
+    ],
+    "pronotum": [
+     "前胸背板最大宽 0.852（0.830–0.883）；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "工蚁单型，在亚科中体型较大；",
+   "肠瓣 6 个 cushion 具鳞片区、中部小刺与端部 5–25 根锐刺。"
+  ],
+  "genus": "koutabatermes",
+  "latin": "Koutabatermes spinifer",
+  "source": {
+   "citation": "Romero Arias J., Boom A.F., Wang M., Clitheroe C., Šobotník J., Stiblík P., Bourguignon T. & Roisin Y. 2021. Molecular phylogeny and historical biogeography of Apicotermitinae (Blattodea: Termitidae). Systematic Entomology 46(3): 741–756.",
+   "id": "S0393",
+   "locator": "pp. 747–750"
+  },
+  "status": "ok",
+  "zh": "具刺库塔巴白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/koutabatermes-spinifer/",
  "rank": "species",
  "subspecies": [],

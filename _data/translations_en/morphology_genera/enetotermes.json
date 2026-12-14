@@ -1,0 +1,21 @@
+{
+ "sections": [
+  {
+   "label": "Diagnostic characters",
+   "text": "Monotypic genus; alate defined by the clearly present, small 2nd marginal tooth of the right mandible, also present in the worker; worker otherwise closely resembling Mimeutermes except for the flattened fore coxae and the shorter, simpler gut, whose coiling in ventral view of the unopened abdomen brings the mesenteric/proctodeal junction far to the right of the nerve cord instead of to the left; unarmed enteric valve separating it from the Eutermellus–Tarditermes branch; soldier head top-shaped in plan, with the nose separated by a change of curvature from the head capsule, unlike Mimeutermes, and much smaller than Tarditermes."
+  },
+  {
+   "label": "Alate",
+   "text": "Right mandible with a clearly present, small 2nd marginal tooth."
+  },
+  {
+   "label": "Soldier",
+   "text": "Soldier head top-shaped in plan, with the nose separated from the head capsule by a change of curvature; much smaller than Tarditermes."
+  },
+  {
+   "label": "Worker",
+   "text": "Worker closely resembling Mimeutermes but with flattened fore coxae; gut shorter and simpler, its coiling bringing the mesenteric/proctodeal junction far to the right of the nerve cord; enteric valve unarmed."
+  }
+ ],
+ "note": "Type species E. bembicoides; name from Greek Enetos, a syringe; type locality Lusaka, Zambia; monotypic genus recorded from the central African savanna."
+}

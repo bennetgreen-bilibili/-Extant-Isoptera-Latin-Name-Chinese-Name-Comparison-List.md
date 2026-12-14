@@ -31,7 +31,59 @@
  },
  "isTypeSpecies": false,
  "latin": "Pseudhamitermes longignathus",
- "morphology": {},
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "fontanelle": [
+     "囟周围有少数刚毛；",
+     "额在囟前具一纵凹。"
+    ],
+    "head": [
+     "头部略延长，两侧平行或向前微弱收窄，毛被稀疏。"
+    ],
+    "labrum": [
+     "上唇完整，长大于宽，全表面具刚毛。"
+    ],
+    "legs": [
+     "胫节距 2-2-2；",
+     "跗节 4 节。"
+    ],
+    "mandibles": [
+     "上颚除端部外弯曲不大，内缘具一延伸至整个前半部的锋利刀刃，其末端形成一钝齿。"
+    ],
+    "pilosity": [
+     "头部略延长，两侧平行或向前微弱收窄，毛被稀疏。",
+     "囟周围有少数刚毛；",
+     "上唇完整，长大于宽，全表面具刚毛。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "上颚端齿明显较第 1 缘齿发达。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "模式种 Pseudhamitermes khmerensis nov.。",
+   "兵蚁与工蚁的形态均支持其归入 Amitermitinae；",
+   "兵蚁与 Ahamitermes、Amitermes 近缘（后唇基双叶状、额腺发达并开口于纵凹之后、胫节距式、上唇延长且全表面被毛、上颚轮廓），工蚁左上颚与 Ahamitermes 相似；",
+   "肠瓣具 6 条纵嵴，3 长 3 短，支持其置于 Amitermitinae 并与 Ahamitermes 近缘；",
+   "部分消化道特征又提示与 Termitinae 有联系。"
+  ],
+  "genus": "pseudhamitermes",
+  "latin": "Pseudhamitermes longignathus",
+  "source": {
+   "citation": "Noirot C. 1966. Description et affinités de deux nouveaux genres d'Amitermitinæ (Isoptera, Termitidæ). Insectes Sociaux 13(4): 329–345. https://doi.org/10.1007/BF02222393",
+   "id": "S0840",
+   "locator": "pp. 329-330, 335-336, Pseudhamitermes (Soldats, Ouvriers; Affinités)"
+  },
+  "status": "ok",
+  "zh": "长颚伪钩白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pseudhamitermes-longignathus/",
  "rank": "species",
  "subspecies": [],

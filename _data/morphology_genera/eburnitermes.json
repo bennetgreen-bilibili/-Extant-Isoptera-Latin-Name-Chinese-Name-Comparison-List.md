@@ -1,0 +1,25 @@
+{
+ "zh_name": "象牙白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "模式种 Eburnitermes grassei nov.。兵蚁形态与工蚁上颚明确支持其归入 Amitermitinae；兼具原始特征（上颚特化少、兵蚁后唇基完整、胫节距式）与进化特征（跗节减为 3 节、兵蚁食性全为液体、消化道与 Apicotermitinae 高度相似：砂囊无骨化、中肠末端正常、马氏管插入方式、肠瓣具 6 个外壁强武装的瓣）。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头部延长，两侧平行，囟几乎不明显，位于浅凹内；侧面观头较厚，腹面强隆起。后颏突出，向前 1/3 扩展。触角 15 节；上唇规则圆形；后唇基完整；上颚较细，弯曲规则；左上颚内缘具一短锐齿，右上颚具一远较钝的齿。前胸背板微凹。胫节距 3-2-2。跗节 3 节。腹部白黄色，因消化道不含固体食物。"
+  },
+  {
+   "label": "工蚁",
+   "text": "上颚与 Eurytermes 很相似，但两颚端齿略大于第 1 缘齿；右上颚第 2 缘齿退化，呈一钝瘤突。前足胫节强烈加宽。跗节 3 节。消化道与 Apicotermitinae 高度相似：砂囊无骨化，中肠末端正常（无混合段），4 条马氏管各自独立开口于中肠后部的小壶状膨大；后肠前段为窄管，经由 6 个相似瓣构成的肠瓣通入一大膨部，瓣外壁强武装。食腐殖质。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0840",
+   "citation": "Noirot C. 1966. Description et affinités de deux nouveaux genres d'Amitermitinæ (Isoptera, Termitidæ). Insectes Sociaux 13(4): 329–345. https://doi.org/10.1007/BF02222393",
+   "locator": "pp. 336-337, 341-342, Eburnitermes (Soldat, Ouvrier; affinités)"
+  }
+ ],
+ "note": "该文描述兵蚁与工蚁；有翅成虫未描述。模式种 Eburnitermes grassei nov.；原始产地科特迪瓦（Côte d'Ivoire）。"
+}

@@ -1,0 +1,25 @@
+{
+ "zh_name": "清楚棒颚白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "本种在本文中仅作鉴别记述；Hill (1929) 与 Gay (1971) 的描述被认为足以鉴别。分布最广，与 E. persimilis 在 Western Australia 同域，与 E. cheeli、E. melachoma、E. paleatus 在 North Queensland 同域。兵蚁上颚较 E. persimilis 短，触角较细、色浅；上唇具角，有时具小尖点。有翅成虫较 E. persimilis 色浅，囟位于凹陷区域内；左颚指数恒近1.0，明显低于 E. melachoma 与 E. paleatus；E. cheeli 有翅成虫恒较大。"
+  },
+  {
+   "label": "有翅成虫",
+   "text": "较 E. persimilis 色浅，囟位于凹陷区域内；左颚指数恒近1.0，明显低于 E. melachoma 与 E. paleatus；E. cheeli 有翅成虫恒较大。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "上颚较 E. persimilis 短，触角较细且色浅；上唇具角，有时具小尖点。与 E. melachoma 相比，后者上唇恒较长、尖点相对更长；E. paleatus 体型更小、后颏脊更深；E. cheeli 通常更大，上颚更长、上唇更小。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "p. 1180, Remarks; p. 1279, Key"
+  }
+ ],
+ "note": "模式标本为兵蚁，采自 Victoria 的 Murtoa（Museum of Victoria）；异名见 Gay (1971)。本文未描述工蚁。"
+}

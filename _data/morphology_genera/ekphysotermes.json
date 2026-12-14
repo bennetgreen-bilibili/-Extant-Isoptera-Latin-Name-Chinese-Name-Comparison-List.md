@@ -1,0 +1,21 @@
+{
+ "zh_name": "瘤突白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "本属由 Gay (1971) 建立并已充分处理。前足基节在所有品级均具明显前突；P1 很长，在插入 P3 前盘曲；P3 具明显狭窄的前段；肠瓣垫仅着生少数短三角形刺，刺弱。兵蚁在4个种中未知，本属共5个种。"
+  },
+  {
+   "label": "有翅成虫",
+   "text": "有翅成虫复眼与单眼很大；检索表依据有翅成虫头部和前胸背板的毛被、前胸背板最宽位置区分种。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "pp. 1152, 1192, 1277-1279, genus account and key"
+  }
+ ],
+ "note": "模式种为 Mirotermes kalgoorliensis Hill，由 Gay (1971) 原始指定。该属由 Gay (1971) 建立并已充分处理；Miller (1990) 将 Mirotermes jarmuranus Hill 移入本属，作为新组合。本属包括 E. jarmuranus (Hill)、E. kalgoorliensis (Hill)、E. ocellaris (Mjoberg)、E. pelatus (Hill)、E. percomis (Hill)。ANIC 中还有若干本属有翅成虫系列不能归入任何已描述种，但材料不足以描述。"
+}

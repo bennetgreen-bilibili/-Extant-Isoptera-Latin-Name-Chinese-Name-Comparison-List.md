@@ -1,10 +1,37 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角14节。"
+   ],
+   "color": [
+    "头壳黄色，短、宽、深，略长于宽。"
+   ],
+   "head": [
+    "头壳黄色，短、宽、深，略长于宽。",
+    "测量（5号标本，3群体）：头长至额突端1.34-1.48，头长至颊前角1.16-1.20，头深0.72-0.77，头宽1.02-1.06，侧瘤尖端间距0.70-0.79，左上颚长1.58-1.69，咽下区宽0.22-0.26，咽下区长0.50-0.58 mm。"
+   ],
+   "labrum": [
+    "上唇两侧平行，前角具短尖。"
+   ],
+   "measurements": [
+    "测量（5号标本，3群体）：头长至额突端1.34-1.48，头长至颊前角1.16-1.20，头深0.72-0.77，头宽1.02-1.06，侧瘤尖端间距0.70-0.79，左上颚长1.58-1.69，咽下区宽0.22-0.26，咽下区长0.50-0.58 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "P1 极长，形成长环，在腹部前部背侧可见，位于中肠背环之前、结肠左侧；",
+  "P1 极长可区别于属内所有其他种。",
+  "兵蚁头壳短而宽，侧瘤尖锐，亦为鉴别特征。"
+ ],
  "genus": "apsenterotermes",
  "latin": "Apsenterotermes declinatus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+  "id": "S0080",
+  "locator": "p. 1173, species description"
+ },
+ "status": "ok",
  "zh": "长弯后肠白蚁"
 }

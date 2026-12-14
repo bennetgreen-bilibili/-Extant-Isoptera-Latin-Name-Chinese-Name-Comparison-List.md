@@ -32,37 +32,37 @@
  "isTypeSpecies": true,
  "latin": "Ephelotermes melachoma",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "soldier": {
-    "head": [
-     "头壳比例上较宽；"
-    ],
-    "labrum": [
-     "上唇相对小，具短尖或无明显尖角，从不延长成细长尖；"
-    ],
-    "mandibles": [
-     "上颚背腹向弯曲较强；"
+   "alate": {
+    "measurements": [
+     "翅长7.08–8.83 mm，体长（无翅）3.44–5.42 mm，头宽0.78–0.87 mm，复眼直径0.22–0.30 mm，单眼最大长0.09–0.13 mm，前胸背板长0.42–0.52 mm，前胸背板宽0.61–0.80 mm，前翅长5.54–7.50 mm，前翅宽1.52–1.92 mm（116号标本，26巢）。"
     ]
    },
-   "worker": {}
+   "soldier": {
+    "measurements": [
+     "头长（至额突尖端）1.24–1.68 mm，头宽0.77–0.92 mm，头深0.59–0.76 mm，前胸背板宽0.53–0.62 mm，左颚长1.55–1.91 mm，后颏长0.58–0.83 mm（227号标本，54巢）。"
+    ]
+   }
   },
   "diagnosis": [
-   "兵蚁额突发达，无侧瘤；",
-   "端距式 3:2:2 或 2:2:2；",
-   "工蚁左颚指数通常大于 1，有时略低；",
-   "肠瓣垫片分两种大小，按三辐射对称排列，具许多小三角形刺；",
-   "工蚁消化道 P3 分为 3 段，依次为小–大–小。",
-   "与 Termes 属的区别在于：兵蚁上唇从不延长成细长尖角，而始终相对小，具短尖或无明显尖角；",
-   "头壳比例上更宽；",
-   "上颚背腹向弯曲更强。"
+   "兵蚁中型，头壳淡黄褐；",
+   "上颚较长、暗红褐；",
+   "头壳形状多变，宽度通常较稳定，相对长度因地而异；",
+   "有翅成虫中型，一般淡褐至褐色，头壳与前胸背板最深；",
+   "复眼较大而凸，单眼宽椭圆、近复眼边缘，通常不与眼接触；",
+   "前胸背板大，前缘略弯，后缘近直或宽凹；",
+   "囟小而不显；",
+   "上颚端齿增大，左颚指数约1.5。",
+   "与 E. argutus 最相似，区分特征见 p.1180；",
+   "本种兵蚁上唇恒较长且尖点相对较长，有翅成虫左颚指数约为1.5，高于 E. argutus 的恒近1.0。"
   ],
   "genus": "ephelotermes",
   "latin": "Ephelotermes melachoma",
   "source": {
-   "citation": "Bourguignon T.; Leponce M.; Roisin Y. 2008. Revision of the Termitinae with snapping soldiers (Isoptera: Termitidae) from New Guinea. Zootaxa 1769: 1–34.",
-   "id": "S0329",
-   "locator": "p. 7（Diagnosis）"
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "id": "S0080",
+   "locator": "pp. 1184–1188, Soldier; Winged Adult"
   },
   "status": "ok",
   "zh": "黑垄棒颚白蚁"

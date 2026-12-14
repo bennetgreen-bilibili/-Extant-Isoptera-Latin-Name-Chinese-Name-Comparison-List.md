@@ -1,0 +1,21 @@
+{
+ "zh_name": "石白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "单型属；模式种 Saxatilitermes saxatilis, sp. nov.。兵蚁头壳后部最宽，在突基后方收窄；上颚背腹向强烈弯曲、侧扁，长于头壳；额突很长，侧突发达、锐尖；后颏具深脊；触角14节。肠瓣特化，P1后端围绕肠瓣膨大。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头壳后部最宽，在突基后方收窄；上颚背腹向强烈弯曲、侧扁，长于头壳；额突很长，侧突发达、锐尖；后颏具深脊；触角14节；胫距2.2.2。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "pp. 1240–1241, Soldier; Digestive Tract"
+  }
+ ],
+ "note": "单型属；模式种 Saxatilitermes saxatilis, sp. nov.。有翅成虫未知；模式系列工蚁左颚指数1.5–1.7；除该指数外，本文未描述工蚁与若虫。"
+}

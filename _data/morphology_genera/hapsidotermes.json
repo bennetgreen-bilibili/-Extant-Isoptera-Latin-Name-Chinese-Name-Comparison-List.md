@@ -1,0 +1,25 @@
+{
+ "zh_name": "络白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "兵蚁额突恒存，小至中型；侧突有或无（存在时小而靠近）；上颚通常较细，偶粗壮而强弯；上唇小至很小。有翅成虫眼通常小，单眼小、通常与复眼分离；左颚指数1.5–2.8。肠瓣发达、具粗刺，垫的骨化使瓣呈两侧对称，大垫后表面具六角形几丁质脊纹。与 Lophotermes 近缘，但以两侧对称的肠瓣、较小的上唇和通常较细的上颚区分。模式种：Mirotermes maideni Mjoberg。"
+  },
+  {
+   "label": "有翅成虫",
+   "text": "中型，褐色至甚暗褐。眼通常小，偶大；单眼小，通常与复眼分离，偶大而与眼接触。前胸背板大，略窄于头。囟长椭圆形，通常具前伸部。上颚端齿极大；左颚指数1.5–2.8，左颚第3缘齿大为缩小、近第1缘齿，右颚第2缘齿退化。触角15节，第3节最短、通常很小。胫距多变，同兵蚁。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "中型至很大，头壳黄至淡褐。额突恒存，小至中型；侧突有或无，存在时小而靠近。上颚通常较细，偶粗壮而强弯。触角14节，第4节通常最短。上唇小或很小，前角通常圆或具短尖，偶具长锐尖。后颏从不深突出于头壳下方。胫距3:2:2或2:2:2，种内可变。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "pp. 1242–1244, Soldier; Winged Adult; Digestive Tract"
+  }
+ ],
+ "note": "模式种：Mirotermes maideni Mjoberg。兵蚁、有翅成虫与消化道见 p. 1244；本文未描述工蚁。"
+}

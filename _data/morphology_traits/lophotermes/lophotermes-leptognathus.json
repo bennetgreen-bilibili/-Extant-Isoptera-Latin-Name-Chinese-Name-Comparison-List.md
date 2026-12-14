@@ -1,33 +1,61 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
+  "alate": {
    "antennae": [
-    "触角 14 节，有时 15 节；"
+    "触角15节，第3节最短，第4、5节近等长。"
    ],
-   "head": [
-    "上颚粗壮，长度超过头壳；"
+   "color": [
+    "体中等，暗褐色，头壳颜色最深，后唇基、前胸背板及胸腹部背板略浅，触角、腹面和足淡黄褐色。"
    ],
-   "labrum": [
-    "上唇通常大；"
+   "eyes": [
+    "单眼宽卵形，不与复眼接触；"
    ],
-   "mandibles": [
-    "上颚粗壮，长度超过头壳；"
+   "fontanelle": [
+    "囟为很小的卵形，具短而淡的前伸部。"
+   ],
+   "measurements": [
+    "测量（10号标本）：有翅长10.50-11.58 mm，无翅长5.50-6.58 mm，头宽1.10-1.14 mm，眼最大直径0.29-0.31 mm，前胸背板宽0.96-1.04 mm，前翅长8.83-9.33 mm，前翅宽2.28-2.44 mm。"
+   ],
+   "pronotum": [
+    "前胸背板大，后缘通常具微弱凹缺；"
+   ],
+   "wings": [
+    "翅暗，密被微毛；"
    ]
   },
-  "worker": {}
+  "soldier": {
+   "antennae": [
+    "触角14节。"
+   ],
+   "labrum": [
+    "上唇前角具小尖；"
+   ],
+   "measurements": [
+    "兵蚁测量（11群52号标本）：头长（至额突）1.60-1.96 mm，头长（至颊前侧角）1.44-1.68 mm，头深0.84-0.96 mm，头宽1.15-1.26 mm，侧突尖端间距0.70-0.86 mm，前胸背板宽0.68-0.76 mm，左侧上颚长1.92-2.40 mm，咽宽0.22-0.30 mm，咽长0.62-0.85 mm。"
+   ]
+  }
  },
  "diagnosis": [
-  "兵蚁额突与侧瘤发达，上颚一般粗壮且长于头壳，触角 14 节（少数 15 节），上唇通常大，端距式 3:2:2 或 2:2:2。",
-  "工蚁单态，左颚指数大于 1.5、常大于 2.0；",
-  "后肠 P3 分为较小的后段与较大的前段。"
+  "兵蚁头壳黄至淡橙褐色；",
+  "上颚相对长而细；",
+  "头壳后缘均匀圆，不直、不双叶；",
+  "上唇浅双叶，前角具小尖；",
+  "侧突多变，通常很小，有时长而尖；",
+  "触角14节。",
+  "部分短上颚、大侧突的兵蚁与 L. aduncus 相似，但头壳后缘圆、侧突很窄、上唇具短粗尖，可资区分。",
+  "有翅成虫暗褐色，头壳最深；",
+  "眼直径较小但高度凸；",
+  "前胸背板前缘呈角状凹缺；",
+  "中、后胸背板后缘具深窄缺刻；",
+  "翅暗、密被微毛。"
  ],
  "genus": "lophotermes",
  "latin": "Lophotermes leptognathus",
  "source": {
-  "citation": "Bourguignon T.; Leponce M.; Roisin Y. 2008. Revision of the Termitinae with snapping soldiers (Isoptera: Termitidae) from New Guinea. Zootaxa 1769: 1–34.",
-  "id": "S0107",
-  "locator": "p. 11"
+  "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+  "id": "S0080",
+  "locator": "pp. 1224-1226"
  },
  "status": "ok",
  "zh": "细颚小脊突白蚁"

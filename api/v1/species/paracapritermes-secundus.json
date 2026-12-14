@@ -32,50 +32,63 @@
  "isTypeSpecies": false,
  "latin": "Paracapritermes secundus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
     "antennae": [
-     "触角 15 节，第 3 节最短。"
+     "触角15节，罕见第3节细分为16节；"
     ],
     "color": [
-     "小型，深褐色；"
+     "体中等，整体均匀暗褐色，触角和后唇基仅比头壳及前胸背板略浅；"
+    ],
+    "eyes": [
+     "单眼卵形、与眼远离，背缘形成明显脊；"
+    ],
+    "fontanelle": [
+     "囟小卵形，具窄前伸部；"
     ],
     "mandibles": [
-     "左上颚端齿略短于愈合的第 1+2 缘齿，第 3 缘齿发达；",
-     "右上颚第 2 缘齿略退化。"
+     "上颚端齿小，边齿远离，左颚指数约0.5；"
+    ],
+    "measurements": [
+     "测量（2群16号标本）：有翅长9.25-10.50 mm，无翅长4.42-6.21 mm，头长（至唇基前缘）1.13-1.20 mm，头宽0.94-0.98 mm，眼最大直径0.26-0.28 mm，前胸背板宽0.78-0.86 mm，前翅长7.92-8.42 mm。"
     ],
     "pilosity": [
-     "头密被毛，杂以硬鬃；"
+     "全身具许多长细毛；"
+    ],
+    "pronotum": [
+     "前胸背板前缘中部略凸、后缘略凹，两者均具小中缺刻；"
+    ],
+    "wings": [
+     "翅暗，密被微毛并散布短毛，翅缘毛最密形成刷状边；"
     ]
    },
    "soldier": {
-    "antennae": [
-     "触角 14 节，第 4 节最短、第 3 节约等于第 2 节；"
-    ],
-    "labrum": [
-     "上唇前缘近直或微呈角状，有的个体中部微凹，前侧角略尖；"
-    ],
-    "legs": [
-     "胫节端距 3:2:2，中胫在 P. primus 具 1 刺、P. kraepelinii 具 2 刺。"
-    ],
-    "mandibles": [
-     "上颚不对称，端部尖而钩状；"
+    "measurements": [
+     "兵蚁测量（14群69号标本）：头长（至额突）1.64-1.90 mm，头长（至颊前侧角）1.56-1.90 mm，头深0.84-0.92 mm，头宽1.02-1.15 mm，前胸背板宽0.64-0.74 mm，左侧上颚长1.68-1.94 mm，咽宽0.14-0.18 mm，咽长0.70-1.06 mm。"
+    ]
+   },
+   "worker": {
+    "wings": [
+     "有翅成虫肠瓣则很不相同：仅3个垫，每垫具40-45枚长而细的刺。"
     ]
    }
   },
   "diagnosis": [
-   "兵蚁上颚不对称——左颚长、端部钩状、基部具一显著齿状突，右颚短、基部有明显凹缺；",
-   "头具发达额突，端部尖而上翘（P. kraepelinii 最发达），额腺孔开口于额突之下；",
-   "触角 14 节。",
-   "有翅成虫左上颚第 3 缘齿发达、右颚第 2 缘齿弱化，与 Protocapritermes 最近缘（Ahmad 1950 曾以其为 Capritermes 复合体中最原始者，Krishna 1968 据上颚齿式否定）。"
+   "兵蚁体中等至大，头壳黄色至淡黄褐色，长方形，后角圆，后缘略弯；",
+   "上颚与头壳等长或更长，明显不对称，右颚背腹均匀弯曲且短于左颚，左颚基部一半强烈弯曲；",
+   "额突小而极窄，尖锐，始终自头壳长轴向上；",
+   "上唇很小，前部略窄，前缘直或极微凹，前侧角圆或具很小的圆形突起；",
+   "咽不显著突于头壳下方。",
+   "与 P. prolixus 近缘，但头相对更宽更深、上颚更长；",
+   "有翅成虫大于 P. primus。"
   ],
   "genus": "paracapritermes",
   "latin": "Paracapritermes secundus",
   "source": {
-   "citation": "Krishna, K. 1968. Phylogeny and generic reclassification of the Capritermes complex (Isoptera, Termitidae, Termitinae). Bulletin of the American Museum of Natural History 138: 265–330.",
-   "id": "S0067",
-   "locator": "pp. 271–274"
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "id": "S0080",
+   "locator": "pp. 1270-1273"
   },
   "status": "ok",
   "zh": "第二旁扭白蚁"

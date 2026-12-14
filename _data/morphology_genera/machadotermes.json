@@ -1,0 +1,25 @@
+{
+ "zh_name": "剑白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "模式种 Machadotermes inflatus Weidner 1974。属 Termitidae、Apicotermitinae，与 Eburnitermes、Labidotermes 近缘：工蚁第 1 后肠节沿腹部左侧向下弯，于腹中线后部与第 2 节相连；中肠—后肠连接简单、横位；兵蚁不能自行取食，腹部白色；工蚁上颚较原始，端齿较短，第 1 与第 3 缘齿间距长；3 个属前足跗节第 2 节均具腹叶。兵蚁前胸侧板加厚，上颚加厚且齿式独特，不同于 Apicotermitinae 其他属；前胸背板矩形，具强上卷的侧缘和前缘凸缘，中央马鞍形，与所有其他白蚁不同，仅 Thoracotermes 略似（后者前胸背板远小，中、后胸背板无凸缘）。兵蚁前足基节无 Apicotermes、Coxotermes、Jugositermes 和 Heimitermes 那样的大距；无 Rostrotermes、Trichotermes、Jugositermes 和 Phoxotermes 那样的额延伸。Duplidentitermes、Hoplognathotermes 和 Acutidentitermes 与 Machadotermes 的区别主要在于兵蚁上颚端齿和第 1 缘齿显著；Allognathotermes 上颚亦颇不同，且工蚁肠瓣具长刺（Duplidentitermes 亦有）；Heimitermes 外表与 Machadotermes 相似，但兵蚁上颚端齿长、第 1 缘齿相当显著，前足基节具加厚脊（Machadotermes 无）；Labidotermes 是 Apicotermitinae 中最大者，以长上颚和大头易于识别；Eburnitermes 较 Machadotermes 小，头较窄、较不粗壮。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头短而钝，两侧及后部圆，两侧向基部上颚方向略收窄。触角窝远离侧缘，触角后脊弱。颅缝可见至中央囟；囟圆形、无毛，位于浅凹。内侧斑点明显，位于囟稍前。头毛被稀疏。上唇短、多刚毛，背面略呈球状，近端中央黑色，向远端经褐色渐变为透明，远端边缘规则圆形。上颚短、粗壮、锥形，齿式似工蚁。左上颚具 3 个退化缘齿和可辨臼齿突。右上颚具 2 个缘齿：第 1 缘齿很小，第 2 缘齿较显著，并与左上颚第 3 缘齿相对，如工蚁；右臼齿突中等大，前缘具一小齿。每颚近端一半肿胀，表面具凹点及散生短毛；远端一半光滑。下唇小，舌与侧舌片游离。后颏具少数或无毛，粗大，深伸至头壳下方；前缘侧面观强反曲，并在下唇基部急剧内凹。前足基节无脊，前缘略膨大；前股节略膨大，胫节细。前胸背板矩形，具强上卷的侧缘和前缘凸缘，中央区马鞍形。中、后胸背板同样具凸缘，但较小、较淡。前胸侧板加厚并与前胸背板愈合，形成介于前胸背板与基节之间的支撑状结构。消化道无固体颗粒，腹部乳白色。"
+  },
+  {
+   "label": "工蚁",
+   "text": "头壳毛被较密、褐色。头中等大，长大于宽；后唇基淡褐、膨胀，具中缝；上唇长、圆，具少数长褐色刚毛。前足基节前缘略膨大，并具数根大刺状刚毛。腹部近无色素，但密被褐色毛。4 条马氏管成 2 对，分别连于中肠，近中肠—后肠连接处，无基部壶腹。马氏结节位于中肠前方。中肠—后肠连接简单、横位。第 1 后肠节不膨大、长，自马氏结节左侧向下绕过腹部后部，于腹中线连于膨大的第 2 节。肠瓣由 6 个具刺叶构成，内陷于第 2 节。结肠在到达直肠前左侧具锐角环。左上颚端齿仅略长于第 1 缘齿，左上颚指数较小（M. rigidus 为 0.753）；第 1 与第 3 缘齿间切缘仅微波状，第 2 缘齿几乎完全消失；第 3 缘齿小，以浅切刻与第 1、2 缘齿相隔；亚缘齿显著，几乎达到细长臼齿突的末端，并以深切刻与之相隔。右上颚端齿似左，第 1 缘齿基部无亚缘齿痕迹，第 2 缘齿退化但清晰（M. rigidus 为 0.868）。舌与侧舌片（glossae and paraglossae）分离、肿胀。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0841",
+   "citation": "Collins N.M. 1977. Two new termites (Isoptera) from the United Republic of Cameroon. Systematic Entomology 2(2): 95–104. https://doi.org/10.1111/j.1365-3113.1977.tb00364.x",
+   "locator": "pp. 98-100, Machadotermes (Soldier, Worker)"
+  }
+ ],
+ "note": "该文描述兵蚁与工蚁；有翅成虫未描述。模式种 Machadotermes inflatus Weidner 1974；Weidner（1974）建立该属并记载安哥拉 2 种；本文补充属征并记述 M. rigidus 新种。"
+}

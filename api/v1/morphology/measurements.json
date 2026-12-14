@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1526,
+ "count": 1566,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1964,6 +1964,61 @@
   {
    "b": "species",
    "c": [
+    "worker"
+   ],
+   "g": "apolemotermes",
+   "l": "Apolemotermes fodiens",
+   "s": "apolemotermes-fodiens",
+   "t": "头与身体密被许多短而直立的刚毛，长约 0.04 mm。量度（10 头工蚁；均值，范围，mm）：头长（至后唇基前缘）0.498（0.474–0.519）；上颚量度（5 头；均值，范围，mm）：左颚端齿至第 1 缘齿 0.044（0.042–0.046），第 1 至第 3 缘齿 0.085（0.084–0.086），第 3 缘齿至磨突 0.026（0.024–0.027）；",
+   "z": "挖掘和平白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apsenterotermes",
+   "l": "Apsenterotermes aspersus",
+   "s": "apsenterotermes-aspersus",
+   "t": "测量（8号标本，5群体）：头长至额突端1.36-1.52，头长至颊前角1.20-1.36，头深0.70-0.78，头宽0.94-1.05，侧瘤尖端间距0.62-0.66，前胸背板宽0.52-0.56，左上颚长1.53-1.67，咽下区宽0.21-0.24，咽下区长0.60-0.66 mm。",
+   "z": "散乱后肠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apsenterotermes",
+   "l": "Apsenterotermes declinatus",
+   "s": "apsenterotermes-declinatus",
+   "t": "测量（5号标本，3群体）：头长至额突端1.34-1.48，头长至颊前角1.16-1.20，头深0.72-0.77，头宽1.02-1.06，侧瘤尖端间距0.70-0.79，左上颚长1.58-1.69，咽下区宽0.22-0.26，咽下区长0.50-0.58 mm。",
+   "z": "长弯后肠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apsenterotermes",
+   "l": "Apsenterotermes improcerus",
+   "s": "apsenterotermes-improcerus",
+   "t": "测量（23号标本，9群体）：头长至额突端1.10-1.30，头长至颊前角0.96-1.10，头深0.56-0.64，头宽0.78-0.83，侧瘤尖端间距0.58-0.71，前胸背板宽0.41-0.46，左上颚长1.18-1.29，咽下区宽0.20-0.23，咽下区长0.43-0.54 mm。",
+   "z": "粗短后肠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apsenterotermes",
+   "l": "Apsenterotermes stenopronos",
+   "s": "apsenterotermes-stenopronos",
+   "t": "测量（3号标本）：头长至额突端1.58-1.68，头长至颊前角1.44-1.52，头深0.74-0.78，头宽1.02-1.06，前胸背板宽0.58-0.60，左上颚长1.53-1.64，咽下区宽0.20-0.22，咽下区长0.77-0.82 mm。",
+   "z": "细管后肠白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -2132,6 +2187,30 @@
    "s": "basidentitermes-malelaensis",
    "t": "头连上颚长 3.45 mm；头宽 1.63—1.73 mm；触角长 2.30 mm；前胸背板长 0.33 mm、宽 0.78—0.84 mm；后胫节长 1.35 mm；左上颚长 1.70—1.73 mm。头宽 1.10 mm；后胫节长 1.05 mm。",
    "z": "马雷拉基齿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "batillitermes",
+   "l": "Batillitermes clypeatus",
+   "s": "batillitermes-clypeatus",
+   "t": "测量（9个个体，3个巢系）：头壳长1.312–1.512 mm，头壳最大宽1.176–1.309 mm，上颚基头宽0.865–0.952 mm，左上颚长1.791–1.997 mm，前胸背板宽0.659–0.736 mm，后足胫节长0.817–0.931 mm。",
+   "z": "大唇铲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "batillitermes",
+   "l": "Batillitermes monachus",
+   "s": "batillitermes-monachus",
+   "t": "量度（4 头，1 巢；量度（2 头，1 巢；mm）：头长（至颚侧基）0.68–0.76，头最大宽 1.00，后唇基最大宽 0.60、最大长 0.24；",
+   "z": "僧侣铲白蚁"
   },
   {
    "b": "species",
@@ -3542,10 +3621,66 @@
     "soldier"
    ],
    "g": "cristatitermes",
+   "l": "Cristatitermes arenicola",
+   "s": "cristatitermes-arenicola",
+   "t": "头长（至额突尖端）1.36–1.65 mm，头宽0.96–1.08 mm，头深0.72–0.82 mm，前胸背板宽0.56–0.62 mm，左颚长1.62–1.82 mm，后颏长0.62–0.83 mm（27号标本，9巢）。",
+   "z": "沙栖脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cristatitermes",
+   "l": "Cristatitermes barretti",
+   "s": "cristatitermes-barretti",
+   "t": "头长（至额突尖端）1.00–1.05 mm，头宽0.71–0.87 mm，头深0.52–0.58 mm，前胸背板宽0.40–0.46 mm，后颏长0.42–0.46 mm（8号标本，2巢）。",
+   "z": "巴雷特脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "cristatitermes",
+   "l": "Cristatitermes carinatus",
+   "s": "cristatitermes-carinatus",
+   "t": "头长（至额突尖端）0.95–1.08 mm，头宽0.68–0.75 mm，头深0.48–0.59 mm，前胸背板宽0.33–0.43 mm，左颚长1.00–1.23 mm，后颏长0.33–0.40 mm（95号标本，16巢）。翅长6.60–7.10 mm，体长（无翅）4.00–4.94 mm，头宽0.68–0.71 mm，复眼直径0.25 mm，单眼最大长0.12–0.13 mm，前胸背板长0.35–0.37 mm（11号标本，3巢）。",
+   "z": "颏突脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cristatitermes",
    "l": "Cristatitermes froggatti",
    "s": "cristatitermes-froggatti",
    "t": "素材包只给出模式群体一只兵蚁的补充量度：头长（至额突顶端）1.15 mm；头宽 0.90 mm；前胸背板长 0.23 mm；前胸背板宽 0.47 mm；",
    "z": "弗洛格特脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cristatitermes",
+   "l": "Cristatitermes pineaformis",
+   "s": "cristatitermes-pineaformis",
+   "t": "头长（至额突尖端）1.18–1.48 mm，头宽0.92–1.00 mm，头深0.68–0.76 mm，前胸背板宽0.49–0.56 mm，左颚长1.35–1.66 mm，后颏长0.52–0.68 mm（95号标本，16巢）。",
+   "z": "松球脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cristatitermes",
+   "l": "Cristatitermes tutulatus",
+   "s": "cristatitermes-tutulatus",
+   "t": "头长（至额突尖端）1.12–1.40 mm，头宽0.78–0.96 mm，头深0.54–0.70 mm，前胸背板宽0.42–0.52 mm，左颚长1.20–1.46 mm，后颏长0.38–0.55 mm（57号标本，6巢）。",
+   "z": "毛头脊突白蚁"
   },
   {
    "b": "species",
@@ -4348,6 +4483,18 @@
   {
    "b": "species",
    "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "dissimulitermes",
+   "l": "Dissimulitermes invisibilis",
+   "s": "dissimulitermes-invisibilis",
+   "t": "量度（mm）：头长 0.88–1.06（均值 0.95）；头宽 1.06–1.22（均值 1.13）；量度（雌/雄，mm）：头长 0.92–0.96 / 0.90–1.00；含眼头宽 1.34–1.38 / 1.26–1.28；",
+   "z": "隐形隐藏白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker",
     "alate"
@@ -4357,6 +4504,44 @@
    "s": "diversitermes-castaniceps",
    "t": "量度：体长 3.5 mm；头长 1.78 mm；头宽 0.95 mm。量度：体长 3 mm；头长 1.25—1.28 mm；头宽 0.65—0.64 mm（原文如此）。量度：体长 2—2.5 mm；头长 1.07—1.14 mm（原文另注出现频率最高的区间为 1.1—1.14）；头宽 0.49—0.54 mm。头宽卵形，头缝不可见。量度（mm）：体长 4；头长 1.21；头宽 0.95。量度（mm）：连翅长 14.5；头长 1.28；",
    "z": "栗头歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes allognathus",
+   "s": "divinotermes-allognathus",
+   "t": "量度（10 头兵蚁，3 群；量度（9 头，3 群；量度（2 头雄、2 头雌；",
+   "z": "异颚迪维努白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes digitatus",
+   "s": "divinotermes-digitatus",
+   "t": "量度（11 头兵蚁，2 群；量度（8 头，2 群；",
+   "z": "具指迪维努白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes tuberculatus",
+   "s": "divinotermes-tuberculatus",
+   "t": "量度（23 头兵蚁，4 群；量度（11 头，3 群；量度（2 头雄、2 头雌；",
+   "z": "小瘤迪维努白蚁"
   },
   {
    "b": "genus",
@@ -4807,6 +4992,19 @@
    "b": "species",
    "c": [
     "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "enetotermes",
+   "l": "Enetotermes bembicoides",
+   "s": "enetotermes-bembicoides",
+   "t": "测量（10个个体，1个巢系）：头壳长1.417–1.533 mm，上颚基头宽0.562–0.62 mm，前胸背板宽0.486–0.547 mm，后足胫节长0.739–0.81 mm。测量（6个个体，1个巢系）：头宽0.847–0.883 mm，后唇基宽0.478–0.504 mm，左上颚指数2.502–2.968，右上颚指数2.15–2.237，前胸背板宽0.525–0.611 mm，后足胫节长0.721–0.779 mm。",
+   "z": "似陀针筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
     "worker"
    ],
    "g": "ephelotermes",
@@ -4814,6 +5012,18 @@
    "s": "ephelotermes-cheeli",
    "t": "体连上颚长 6 mm，头连上颚长 3.7 mm，头宽 1.06 mm。体长 4 mm，头长 0.99 mm，头宽 0.82 mm。",
    "z": "奇尔棒颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "ephelotermes",
+   "l": "Ephelotermes melachoma",
+   "s": "ephelotermes-melachoma",
+   "t": "头长（至额突尖端）1.24–1.68 mm，头宽0.77–0.92 mm，头深0.59–0.76 mm，前胸背板宽0.53–0.62 mm，左颚长1.55–1.91 mm，后颏长0.58–0.83 mm（227号标本，54巢）。",
+   "z": "黑垄棒颚白蚁"
   },
   {
    "b": "species",
@@ -6581,6 +6791,29 @@
     "soldier"
    ],
    "g": "hapsidotermes",
+   "l": "Hapsidotermes labellus",
+   "s": "hapsidotermes-labellus",
+   "t": "头长（至额突尖端）1.30–1.64 mm，头宽0.98–1.08 mm，头深0.74–0.82 mm，前胸背板宽0.56–0.61 mm，左颚长1.66–1.86 mm，后颏长0.60–0.76 mm（17号标本，3巢）。",
+   "z": "小唇络白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "hapsidotermes",
+   "l": "Hapsidotermes longius",
+   "s": "hapsidotermes-longius",
+   "t": "头长（至额突尖端）1.48–1.80 mm，头宽1.20–1.33 mm，头深0.82–0.94 mm，前胸背板宽0.45–0.74 mm，左颚长2.04–2.31 mm，后颏长0.56–0.70 mm（49号标本，13巢）。",
+   "z": "较长络白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "hapsidotermes",
    "l": "Hapsidotermes maideni",
    "s": "hapsidotermes-maideni",
    "t": "量度：全长 8.00 mm（Mjöberg），头长（含上颚）5.00 mm（Mjöberg），头长（不含上颚）2.50 mm（Mjöberg），头长（至额瘤端）2.09 mm，头宽 1.50 mm（Mjöberg 作 1.67 mm），前胸背板长 0.44 mm（Mjöberg 作 0.38 mm）、宽 0.91 mm（Mjöberg 作 0.93 mm）。",
@@ -6961,6 +7194,18 @@
    "s": "hirsutitermes-kanzakii",
    "t": "量度：种级（Table 2）。",
    "z": "神崎毛糙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "hirtitermes",
+   "l": "Hirtitermes brabazoni",
+   "s": "hirtitermes-brabazoni",
+   "t": "量度（mm，17 头，4 巢）：头长 2.07–2.56（均值 2.35，SD 0.16）；头宽 0.999–1.46（均值 1.25，SD 0.13）；头长至鼻基 0.94–1.36（均值 1.176，SD 0.14）；",
+   "z": "布拉巴宗多毛白蚁"
   },
   {
    "b": "species",
@@ -8017,6 +8262,17 @@
   {
    "b": "species",
    "c": [
+    "worker"
+   ],
+   "g": "koutabatermes",
+   "l": "Koutabatermes spinifer",
+   "s": "koutabatermes-spinifer",
+   "t": "量度（10 头工蚁；均值，范围，mm）：头长（至后唇基前缘）1.216（1.176–1.275）；上颚量度（5 头；均值，范围，mm）：左颚端齿至第 1 缘齿 0.147（0.143–0.155），第 1 至第 3 缘齿 0.190（0.185–0.195），第 3 缘齿至磨突 0.061（0.054–0.069）；",
+   "z": "具刺库塔巴白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker",
     "alate"
@@ -8330,6 +8586,18 @@
     "soldier",
     "alate"
    ],
+   "g": "longicaputermes",
+   "l": "Longicaputermes sinaicus",
+   "s": "longicaputermes-sinaicus",
+   "t": "量度（mm）：头长 短头型 1.88–2.53，长头型 2.75–4.06；头宽（全体）1.31–2.06；头长/头宽（全体）1.33–2.20；量度（mm）：头长 1.31 ± 0.05（1.22–1.43）；头宽 1.19 ± 0.05（1.09–1.33）；前翅长 8.20 ± 0.46（7.25–8.8）；",
+   "z": "西奈头长白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
    "g": "longipeditermes",
    "l": "Longipeditermes longipes",
    "s": "longipeditermes-longipes",
@@ -8360,6 +8628,64 @@
    "s": "lophotermes-brevicephalus",
    "t": "兵蚁（8 头、1 个群体）量度：头长（至额突端）1.50–1.65 mm、头长（至颊前侧角）1.36–1.45 mm、头深（含后颏）0.75–0.83 mm、头深（不含后颏）0.96–1.01 mm、头最大宽 1.04–1.09 mm、前胸背板宽 0.55–0.60 mm、左上颚长 1.85–1.96 mm、后颏最小宽 0.23–0.25 mm、两侧瘤端间距 0.81–0.91 mm。",
    "z": "短头小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes crinitus",
+   "s": "lophotermes-crinitus",
+   "t": "正模兵蚁测量：头长（至额突）1.64 mm，头长（至颊前侧角）1.68 mm，头宽1.22 mm，头深0.96 mm，侧突尖端间距0.72 mm，前胸背板宽0.72 mm，左侧上颚断缺，咽宽0.19 mm，咽长0.82 mm。",
+   "z": "多毛小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes leptognathus",
+   "s": "lophotermes-leptognathus",
+   "t": "兵蚁测量（11群52号标本）：头长（至额突）1.60-1.96 mm，头长（至颊前侧角）1.44-1.68 mm，头深0.84-0.96 mm，头宽1.15-1.26 mm，侧突尖端间距0.70-0.86 mm，前胸背板宽0.68-0.76 mm，左侧上颚长1.92-2.40 mm，咽宽0.22-0.30 mm，咽长0.62-0.85 mm。",
+   "z": "细颚小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes parvicornis",
+   "s": "lophotermes-parvicornis",
+   "t": "兵蚁测量（10群35号标本）：头长（至额突）1.28-1.60 mm，头长（至颊前侧角）1.12-1.44 mm，头深0.66-0.80 mm，头宽0.90-1.09 mm，侧突尖端间距0.58-0.78 mm，前胸背板宽0.54-0.68 mm，左侧上颚长1.64-1.98 mm，咽宽0.19-0.29 mm，咽长0.52-0.69 mm。",
+   "z": "小角小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes pectinatus",
+   "s": "lophotermes-pectinatus",
+   "t": "兵蚁测量（15群61号标本）：头长（至额突）1.64-2.12 mm，头长（至颊前侧角）1.48-1.84 mm，头深0.88-1.04 mm，头宽1.10-1.32 mm，侧突尖端间距0.84-1.14 mm，前胸背板宽0.62-0.78 mm，左侧上颚长1.84-2.42 mm，咽宽0.24-0.28 mm，咽长0.68-0.94 mm。",
+   "z": "梳状小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes pusillus",
+   "s": "lophotermes-pusillus",
+   "t": "兵蚁测量（3号标本）：头长（至额突）1.08-1.20 mm，头长（至颊前侧角）0.98-1.05 mm，头深0.60-0.62 mm，头宽0.82-0.83 mm，侧突尖端间距0.58-0.60 mm，前胸背板宽0.42-0.46 mm，左侧上颚长1.29-1.34 mm，咽宽0.19-0.22 mm，咽长0.48-0.52 mm。",
+   "z": "极小小脊突白蚁"
   },
   {
    "b": "species",
@@ -8407,6 +8733,17 @@
    "s": "macrognathotermes-errator",
    "t": "兵蚁（3 头、1 个群体）量度：头长（至额突端）1.40–1.48 mm、头长（至颊前侧角）1.25–1.34 mm、头深（含后颏）0.72–0.76 mm、头深（不含后颏）0.92–0.98 mm、头最大宽 1.13–1.14 mm、前胸背板宽 0.67–0.72 mm、左上颚长 2.44–2.50 mm、后颏最小宽 0.27–0.30 mm、两侧瘤端间距 0.73–0.77 mm。",
    "z": "游荡长颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrognathotermes",
+   "l": "Macrognathotermes prolatus",
+   "s": "macrognathotermes-prolatus",
+   "t": "兵蚁测量（10群43号标本）：头长（至额突）1.40-1.64 mm，头长（至颊前侧角）1.28-1.50 mm，头深0.74-0.89 mm，头宽1.02-1.19 mm，侧突尖端间距0.55-0.67 mm，前胸背板宽0.66-0.82 mm，左侧上颚长2.34-2.76 mm，咽宽0.23-0.33 mm，咽长0.53-0.74 mm。",
+   "z": "极长长颚白蚁"
   },
   {
    "b": "species",
@@ -13879,6 +14216,19 @@
    "b": "species",
    "c": [
     "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "okavangotermes",
+   "l": "Okavangotermes guineensis",
+   "s": "okavangotermes-guineensis",
+   "t": "测量（27个个体，6个巢系）：头壳长1.291–1.517 mm，头壳最大宽1.051–1.181 mm，上颚基头宽0.953–1.1 mm，左上颚长1.515–1.624 mm，前胸背板宽0.566–0.655 mm，后足胫节长0.888–0.964 mm。",
+   "z": "几内亚奥卡万戈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
     "worker"
    ],
    "g": "onkotermes",
@@ -13961,6 +14311,19 @@
    "b": "species",
    "c": [
     "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "palmitermes",
+   "l": "Palmitermes impostor",
+   "s": "palmitermes-impostor",
+   "t": "量度（mm）：头长至额突顶端 1.72–2.02；头长至颊前侧角 1.71–1.88；头宽于颊前侧角处 1.03–1.09；头宽 0.81–0.89 mm（n = 15，5 个群体）。量度（雌/雄，mm）：含眼头宽 0.93–1.01 / 0.94–1.00；",
+   "z": "骗子棕榈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
     "alate"
    ],
    "g": "paracapritermes",
@@ -13980,6 +14343,29 @@
    "s": "paracapritermes-primus",
    "t": "量度：体长 4.10—4.40 mm；头长（含上颚）2.01—2.38 mm；头长（至额突端）1.28—1.43 mm；头宽 0.88—0.95 mm；前胸背板长 0.25—0.27 mm；前胸背板宽 0.55 mm。量度：去翅体长 4.50 mm；头长（至上唇端）1.00 mm；头长（至额唇基缝）0.55 mm；头宽 0.82 mm；前胸背板长 0.47 mm；前胸背板宽 0.73 mm。",
    "z": "第一旁扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "paracapritermes",
+   "l": "Paracapritermes prolixus",
+   "s": "paracapritermes-prolixus",
+   "t": "兵蚁测量（4群6号标本）：头长（至额突）1.80-1.86 mm，头长（至颊前侧角）1.64-1.78 mm，头深0.78-0.83 mm，头宽0.96-1.00 mm，前胸背板宽0.60-0.64 mm，左侧上颚长1.60-1.67 mm，咽宽0.12-0.14 mm，咽长0.98-1.02 mm。",
+   "z": "细长旁扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "paracapritermes",
+   "l": "Paracapritermes secundus",
+   "s": "paracapritermes-secundus",
+   "t": "兵蚁测量（14群69号标本）：头长（至额突）1.64-1.90 mm，头长（至颊前侧角）1.56-1.90 mm，头深0.84-0.92 mm，头宽1.02-1.15 mm，前胸背板宽0.64-0.74 mm，左侧上颚长1.68-1.94 mm，咽宽0.14-0.18 mm，咽长0.70-1.06 mm。",
+   "z": "第二旁扭白蚁"
   },
   {
    "b": "species",
@@ -16304,6 +16690,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "saxatilitermes",
+   "l": "Saxatilitermes saxatilis",
+   "s": "saxatilitermes-saxatilis",
+   "t": "头长（至额突尖端）1.46–1.66 mm，头宽0.98–1.06 mm，头深0.68–0.77 mm，前胸背板宽0.55–0.60 mm，左颚长1.65–1.82 mm，后颏长0.62–0.72 mm（18号标本，3巢）。",
+   "z": "石栖石白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -17236,6 +17633,18 @@
     "alate"
    ],
    "g": "termes",
+   "l": "Termes fatalis",
+   "s": "termes-fatalis",
+   "t": "兵蚁测量（6群38号标本）：头长（至额突）1.60-1.90 mm，头长（至颊前侧角）1.52-1.72 mm，头深0.71-0.80 mm，头宽0.87-0.98 mm，前胸背板宽0.55-0.64 mm，左侧上颚长1.82-2.06 mm，咽宽0.14-0.18 mm，咽长0.86-1.00 mm。眼很大且非常突出，直径超过自后缘至额唇基缝头长的一半；",
+   "z": "祸根白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "termes",
    "l": "Termes hispaniolae",
    "s": "termes-hispaniolae",
    "t": "量度：体长 6.50—7.00 mm；头连象鼻长 1.54—1.70 mm；头宽 1.09—1.16 mm；触角长 2.40 mm；前胸背板宽 0.73 mm；左上颚长 2.15 mm。量度：头长 1.20—1.27 mm；头宽 0.96—1.03 mm；复眼直径 0.27 mm；前胸背板长 0.57 mm、宽 0.90—0.93 mm；蚁后体长 13 mm，腹部宽 3 mm。",
@@ -17404,6 +17813,18 @@
    "s": "thoracotermes-macrothorax",
    "t": "体全长 9.00–10.00 mm；头长（连上颚）4.70–4.80 mm；头长（不连上颚）3.80 mm；头宽 2.78 mm；触角长 2.57 mm；前胸背板长 0.85 mm、宽 2.35 mm；后胫节长 1.90 mm；左上颚长 1.08 mm。",
    "z": "大胸胸白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "trapellitermes",
+   "l": "Trapellitermes loxomastax",
+   "s": "trapellitermes-loxomastax",
+   "t": "测量（6个个体，2个巢系）：头壳长（至上颚侧基）1.206–1.308 mm，头壳最大宽1.048–1.106 mm，上颚基头宽0.929–0.987 mm，左上颚长1.826–1.883 mm，前胸背板宽0.626–0.668 mm，后足胫节长0.778–0.83 mm。",
+   "z": "弯颚菱角白蚁"
   },
   {
    "b": "species",
@@ -17800,6 +18221,51 @@
    "s": "velocitermes-beebei",
    "t": "量度：体长 4.00 mm；头长 1.34—1.50 mm；头宽 0.68—0.73 mm；触角长 1.92—2.00 mm；前胸背板宽 0.60 mm；量度：体长 3.50—4.20 mm；头长 1.25—1.50 mm；头宽 0.57—0.73 mm；触角长 2.40—2.67 mm；前胸背板宽 0.40—0.47 mm；量度：连翅体长 12.80 mm；去翅体长 6.00 mm；头长 1.37 mm；头宽 1.30 mm；",
    "z": "毕比快白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes aspinosus",
+   "s": "xylochomitermes-aspinosus",
+   "t": "测量（111号标本，20群体）：头长至额突端1.36-1.72，头长至颊前角1.26-1.60，头深0.60-0.78，头宽0.76-0.96，前胸背板宽0.52-0.64，左上颚长1.47-1.92，咽下区最小宽0.13-0.18，咽下区长0.74-1.02 mm。",
+   "z": "无刺木堆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes punctillus",
+   "s": "xylochomitermes-punctillus",
+   "t": "测量（158号标本，40群体）：头长至额突端1.32-1.80，头长至颊前角1.20-1.64，头深0.64-0.81，头宽0.80-0.98，前胸背板宽0.54-0.68，左上颚长1.72-2.15，咽下区最小宽0.12-0.19，咽下区长0.69-1.00 mm。",
+   "z": "点囟木堆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes reductus",
+   "s": "xylochomitermes-reductus",
+   "t": "头长（至颊前角）始终小于1.45 mm；",
+   "z": "缩小木堆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes tomentosus",
+   "s": "xylochomitermes-tomentosus",
+   "t": "头长（至颊前角）大于1.60 mm，头宽大于1.14 mm。",
+   "z": "粗毛木堆白蚁"
   },
   {
    "b": "species",

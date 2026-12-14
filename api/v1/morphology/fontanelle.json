@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 875,
+ "count": 897,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1548,6 +1548,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "batillitermes",
+   "l": "Batillitermes clypeatus",
+   "s": "batillitermes-clypeatus",
+   "t": "侧面观头顶以锐角前伸于额上方，额凹，囟上方和后方具角状突；囟小、陷入坑或沟中、周围密毛；",
+   "z": "大唇铲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "baucaliotermes",
@@ -2328,6 +2339,39 @@
    "c": [
     "alate"
    ],
+   "g": "dissimulitermes",
+   "l": "Dissimulitermes invisibilis",
+   "s": "dissimulitermes-invisibilis",
+   "t": "如属所述：雌性囟大而圆，雄性囟不显；",
+   "z": "隐形隐藏白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes allognathus",
+   "s": "divinotermes-allognathus",
+   "t": "囟区较 D. tuberculatus 隆起，囟门始终与后方色斑相连，有时呈长槽状，二者间可略缢缩但从不完全分离。",
+   "z": "异颚迪维努白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes tuberculatus",
+   "s": "divinotermes-tuberculatus",
+   "t": "槽状囟门通常与前方色斑分离，而 D. allognathus 的槽状囟门与前方色斑相连。",
+   "z": "小瘤迪维努白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
    "g": "dolichorhinotermes",
    "l": "Dolichorhinotermes longilabius",
    "s": "dolichorhinotermes-longilabius",
@@ -2579,6 +2623,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "eburnitermes",
+   "l": "Eburnitermes grassei",
+   "s": "eburnitermes-grassei",
+   "t": "额平直，其前为一浅凹，凹后部可见难辨的退化囟；头圆形，囟不明显，但额腺隔体壁很易见；",
+   "z": "格拉塞象牙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "ekphysotermes",
@@ -2586,6 +2642,17 @@
    "s": "ekphysotermes-pelatus",
    "t": "与后者之别为：头更大，复眼更大，囟披针形，触角 16 节；",
    "z": "脱皮瘤突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "enetotermes",
+   "l": "Enetotermes bembicoides",
+   "s": "enetotermes-bembicoides",
+   "t": "囟小、延伸至鼻部，鼻部长于触角后头壳；",
+   "z": "似陀针筒白蚁"
   },
   {
    "b": "species",
@@ -2598,6 +2665,17 @@
    "s": "engelitermes-zambo",
    "t": "侧视额面在囟附近隆起并呈波状起伏；囟小、几乎不可辨；囟小、圆形，位于两单眼之间；头前侧方在囟前具两片新月形斑。",
    "z": "赞博恩格尔白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "ephelotermes",
+   "l": "Ephelotermes argutus",
+   "s": "ephelotermes-argutus",
+   "t": "较 E. persimilis 色浅，囟位于凹陷区域内；",
+   "z": "清楚棒颚白蚁"
   },
   {
    "b": "genus",
@@ -3269,6 +3347,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "hirtitermes",
+   "l": "Hirtitermes brabazoni",
+   "s": "hirtitermes-brabazoni",
+   "t": "囟周围 4 根大型刚毛排成整齐一圈。鼻宽圆锥形，背面观两侧近乎平直，端部向小囟急尖。",
+   "z": "布拉巴宗多毛白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "hirtitermes",
@@ -3926,10 +4015,65 @@
     "alate"
    ],
    "g": "lophotermes",
+   "l": "Lophotermes leptognathus",
+   "s": "lophotermes-leptognathus",
+   "t": "囟为很小的卵形，具短而淡的前伸部。",
+   "z": "细颚小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes parvicornis",
+   "s": "lophotermes-parvicornis",
+   "t": "囟小卵形，很少具微弱的前伸线。",
+   "z": "小角小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lophotermes",
+   "l": "Lophotermes pectinatus",
+   "s": "lophotermes-pectinatus",
+   "t": "囟小卵形，通常无明显的向前延伸；",
+   "z": "梳状小脊突白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "lophotermes",
    "l": "Lophotermes quadratus",
    "s": "lophotermes-quadratus",
    "t": "囟小、卵形，具次延长。在次囟前缘与额斑前缘之间具两条淡色斜线纹。",
    "z": "方形小脊突白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "machadotermes",
+   "l": "Machadotermes inflatus",
+   "s": "machadotermes-inflatus",
+   "t": "颅缝可见至中央囟；囟圆形、无毛，位于浅凹。内侧斑点明显，位于囟稍前。",
+   "z": "过高剑白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "machadotermes",
+   "l": "Machadotermes latus",
+   "s": "machadotermes-latus",
+   "t": "颅缝可见至中央囟；囟圆形、无毛，位于浅凹。内侧斑点明显，位于囟稍前。",
+   "z": "宽剑白蚁"
   },
   {
    "b": "species",
@@ -6645,6 +6789,29 @@
    "z": "姚氏土白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "okavangotermes",
+   "l": "Okavangotermes giessi",
+   "s": "okavangotermes-giessi",
+   "t": "囟显著深陷。",
+   "z": "吉斯奥卡万戈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "okavangotermes",
+   "l": "Okavangotermes guineensis",
+   "s": "okavangotermes-guineensis",
+   "t": "侧面观头顶以锐角前伸于额上方，额凹，囟上方和后方具角状突，自囟后至枕部轮廓扁平或波状；囟清晰存在、具功能但小，陷于坑或沟中，周围有密集毛簇；额在囟前光滑；",
+   "z": "几内亚奥卡万戈白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -6825,6 +6992,17 @@
    "c": [
     "alate"
    ],
+   "g": "palmitermes",
+   "l": "Palmitermes impostor",
+   "s": "palmitermes-impostor",
+   "t": "囟白色，为小型卵形斑；",
+   "z": "骗子棕榈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
    "g": "paracapritermes",
    "l": "Paracapritermes kraepelinii",
    "s": "paracapritermes-kraepelinii",
@@ -6842,6 +7020,17 @@
    "s": "paracapritermes-primus",
    "t": "自上而观头时囟被额突遮住。囟裂状，向前延为一条模糊的次生裂。",
    "z": "第一旁扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "paracapritermes",
+   "l": "Paracapritermes secundus",
+   "s": "paracapritermes-secundus",
+   "t": "囟小卵形，具窄前伸部；",
+   "z": "第二旁扭白蚁"
   },
   {
    "b": "species",
@@ -7505,6 +7694,28 @@
    "s": "pseudacanthotermes-spiniger",
    "t": "囟点周围有短毛，其前方有一刺。",
    "z": "具刺伪刺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudhamitermes",
+   "l": "Pseudhamitermes khmerensis",
+   "s": "pseudhamitermes-khmerensis",
+   "t": "头具稀疏细毛，前方较多，尤其囟后方；侧面观头厚、较呈球形，上缘后部平直，至额区骤然下弯，囟开口约位于该倾斜区中部；额在囟前具纵凹，向前止于后唇基两叶之间。",
+   "z": "高棉伪钩白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudhamitermes",
+   "l": "Pseudhamitermes longignathus",
+   "s": "pseudhamitermes-longignathus",
+   "t": "囟周围有少数刚毛；额在囟前具一纵凹。",
+   "z": "长颚伪钩白蚁"
   },
   {
    "b": "species",
@@ -9407,6 +9618,17 @@
     "alate"
    ],
    "g": "termes",
+   "l": "Termes fatalis",
+   "s": "termes-fatalis",
+   "t": "囟小、卵形，长度约单眼的一半，具淡色前伸部；",
+   "z": "祸根白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "termes",
    "l": "Termes hispaniolae",
    "s": "termes-hispaniolae",
    "t": "囟孔缝状，相当小。",
@@ -9532,6 +9754,18 @@
    "s": "tonsuritermes-tucki",
    "t": "两额斑与囟之间另有两个较小的三角形斑。",
    "z": "塔克奇囟白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "trapellitermes",
+   "l": "Trapellitermes loxomastax",
+   "s": "trapellitermes-loxomastax",
+   "t": "侧面观后唇基正常发育，头顶以锐角前伸于额上方，额凹，囟上方和后方具角状突；囟清晰、具功能但小，陷于坑或沟中，周围密生毛簇并延伸至头顶；额缝缺，囟为浅色斑；",
+   "z": "弯颚菱角白蚁"
   },
   {
    "b": "species",
@@ -9858,6 +10092,17 @@
    "s": "xylochomitermes-melvillensis",
    "t": "囟长而窄，位于头基与唇基额缝的中点；",
    "z": "梅尔维尔木堆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "xylochomitermes",
+   "l": "Xylochomitermes punctillus",
+   "s": "xylochomitermes-punctillus",
+   "t": "囟很小，仅为一小圆形或卵形坑；有时前方有一远离囟的小淡色斑，可能为属内其他种线形囟的前端残迹。",
+   "z": "点囟木堆白蚁"
   }
  ],
  "label": "囟",

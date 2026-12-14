@@ -1,0 +1,25 @@
+{
+ "zh_name": "具指迪维努白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "有翅成虫未知；兵蚁头壳后侧凹缺弱，较 D. tuberculatus 弱而较 D. allognathus 明显，头部侧面皱缩较轻，额突侧点大而呈指状，后瘤通常单叶、较 D. allognathus 钝且不呈皱缩状，头与体型居中；工蚁体型介于 D. allognathus 与 D. tuberculatus 之间。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头壳背视后侧凹缺弱，较 D. tuberculatus 弱而较 D. allognathus 明显；头侧面皱缩较 D. tuberculatus 轻。额突侧点大而呈指状。后瘤通常单叶，如 D. allognathus，但较其钝，且不似 D. tuberculatus 那样皱缩。头与体型居其他两种之间。量度（11 头兵蚁，2 群；mm）：头长（至颚侧基）1.25–1.43，头高（不含后颏）0.68–0.78，头最大宽 1.01–1.08，左上颚最大长 1.33–1.65，后足胫节长 0.79–0.88。"
+  },
+  {
+   "label": "工蚁",
+   "text": "体型、头壳与上颚大于 D. allognathus、小于 D. tuberculatus。量度（8 头，2 群；mm）：头最大宽 0.79–0.85，左上颚端齿至 M1+2 间距 0.16–0.19，后足胫节长 0.71–0.78。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0838",
+   "citation": "Carrijo T.F. & Cancello E.M. 2011. Divinotermes (Isoptera, Termitidae, Termitinae), a new genus from South America. Sociobiology 58(3): 537–556.",
+   "locator": "pp. 539–549（属级描述、鉴别与比较）；pp. 549–554（种级描述与量度）"
+  }
+ ],
+ "note": "种级描述与量度据 Carrijo & Cancello (2011)。有翅成虫未知。模式产地巴西戈亚斯州 Minaçu（Serra da Mesa 水电站）；另采于 Cocalzinho；分布于戈亚斯州北部。"
+}

@@ -1,0 +1,17 @@
+{
+ "note": "Descripción y medidas de la especie según Carrijo & Cancello (2011). Alado desconocido. Localidad tipo Minaçu, Goiás, Brasil (central hidroeléctrica Serra da Mesa); también colectada en Cocalzinho; se distribuye en el norte de Goiás.",
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Alado desconocido; soldado con una concavidad posterior de la cabeza débilmente marcada, menos marcada que en D. tuberculatus y más pronunciada que en D. allognathus, cabeza menos arrugada de perfil, puntas laterales de la proyección frontal grandes y en forma de dedo, lóbulo posterior generalmente unilobulado, menos agudo que en D. allognathus y no arrugado como en D. tuberculatus, y cabeza y cuerpo de tamaño intermedio; obrera de tamaño corporal intermedio entre D. allognathus y D. tuberculatus."
+  },
+  {
+   "label": "Soldado",
+   "text": "Cápsula cefálica con una concavidad posterior débilmente marcada en vista dorsal, menos marcada que en D. tuberculatus y más pronunciada que en D. allognathus; cabeza menos arrugada de perfil que en D. tuberculatus. Puntas laterales de la proyección frontal grandes y en forma de dedo. Lóbulo posterior generalmente unilobulado, como en D. allognathus, pero menos agudo y no arrugado como en D. tuberculatus. Cabeza y cuerpo de tamaño intermedio entre las otras dos especies. Medidas (11 soldados, 2 colonias; mm): largo cefálico hasta la base lateral mandibular 1.25–1.43, altura cefálica sin postmentón 0.68–0.78, ancho máximo cefálico 1.01–1.08, largo máximo de la mandíbula izquierda 1.33–1.65, largo de la tibia posterior 0.79–0.88."
+  },
+  {
+   "label": "Obrera",
+   "text": "Tamaño corporal, cápsula cefálica y mandíbulas mayores que en D. allognathus y menores que en D. tuberculatus. Medidas (8 obreras, 2 colonias; mm): ancho máximo cefálico 0.79–0.85, distancia del diente apical a M1+2 de la mandíbula izquierda 0.16–0.19, largo de la tibia posterior 0.71–0.78."
+  }
+ ]
+}

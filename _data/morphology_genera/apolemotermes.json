@@ -1,0 +1,21 @@
+{
+ "zh_name": "和平白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "工蚁消化道的一般构型（具 mixed segment，中肠部位于肠环内侧，P1 长）符合无兵蚁 Apicotermitinae 的常见模式，但本属具以下组合：mixed segment 较长，约为中肠宽的 2 倍，略增厚但末端中肠部无明显膨大；砂囊具 5 个微弱发育的 pulvilli；肠瓣由 6 个近等大、宽阔网状纹的垫状构造（pads）组成，两侧几乎平行，在 P3 入口处突然终止，基部有淡新月形增厚。与 Adaiphrotermes 比较：后者也有延长的 mixed segment，但其末端有显著的中肠膨大；砂囊 pulvilli 更突出并具明显栉状鳞片；肠瓣垫贯穿 P2 狭窄管部全长，形态种间可变，端部几乎平直、矩形，覆盖覆瓦状（鱼鳞状）鳞片，基部更显著。Anenteotermes 与 Aderitotermes 也有长 mixed segment：Anenteotermes 多为小型种，肠瓣具非常独特的骨化装饰或卵形/纺锤形鳞片垫（非端部矩形）；Aderitotermes 体型大得多，肠瓣独特。非洲 Apicotermitinae 中，本属与 Adaiphrotermes 以高度膨大的前足胫节突出，但本属前足胫节长/宽比低于 3，更为极端。兵蚁未知，可能缺失：本属为 Adaiphrotermes 的姐妹属，二者共同构成无兵蚁新热带 Apicotermitinae 的姐妹群。"
+  },
+  {
+   "label": "工蚁",
+   "text": "头与身体密被短而直立的刚毛。触角 14 节。后唇基仅略隆起，与额在同一线。前足基节无明显脊或突，前足胫节强烈膨大（长/宽比 <3）；胫节距 2:2:2。嗉囊中度发育；砂囊具 5 个微弱隆起的 pulvilli，仅具很浅的突起。中肠形成近完整环；mixed segment 明显，长约等于中肠直径的两倍；其中肠部远端略增粗，但无 Adaiphrotermes 那样明显的端部膨大。P1 长、直径恒定；肠瓣位于肠腔（paunch）后背侧偏右。肠瓣座无明显叶片。肠瓣由 6 个近等大、具网状纹的垫组成，基部有小增厚。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0393",
+   "citation": "Romero Arias J., Boom A.F., Wang M., Clitheroe C., Šobotník J., Stiblík P., Bourguignon T. & Roisin Y. 2021. Molecular phylogeny and historical biogeography of Apicotermitinae (Blattodea: Termitidae). Systematic Entomology 46(3): 741–756.",
+   "locator": "pp. 747–750"
+  }
+ ],
+ "note": "属级描述据 Romero Arias 等 (2021)；单属单种，模式种 Apolemotermes fodiens Romero Arias & Roisin, 2021。兵蚁未知且可能缺失；有翅成虫未知。属名源自古希腊语 apolemos（和平）与拉丁语 termes（白蚁），寓意无兵蚁；阳性，与 Sands (1972) 为 16 个非洲无兵蚁新属命名相呼应。"
+}

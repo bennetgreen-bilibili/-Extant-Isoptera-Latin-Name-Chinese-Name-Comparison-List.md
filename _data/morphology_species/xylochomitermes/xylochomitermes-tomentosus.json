@@ -1,0 +1,21 @@
+{
+ "zh_name": "粗毛木堆白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "兵蚁与有翅成虫由 Gay (1971) 充分描述；本文补充消化道特征。兵蚁头长大于1.60 mm，头宽大于1.14 mm。P1 略膨大并延长，相对长度超过属内任何其他种；P1 在未扩张时原位可能看似管状，但解剖可见肠瓣前的狭窄段；肠瓣垫着生短粗刺。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头长（至颊前角）大于1.60 mm，头宽大于1.14 mm。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "p. 1167, species account; p. 1278, key"
+  }
+ ],
+ "note": "正模有翅雌虫与兵蚁形态型：西澳大利亚 Eneabba 西北 10 英里（16 km）处（ANIC 模式号 9123）。兵蚁与有翅成虫由 Gay (1971) 描述；本文仅补充消化道特征，未给出新测量。"
+}

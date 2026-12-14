@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1050,
+ "count": 1067,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1649,6 +1649,17 @@
   {
    "b": "species",
    "c": [
+    "worker"
+   ],
+   "g": "apolemotermes",
+   "l": "Apolemotermes fodiens",
+   "s": "apolemotermes-fodiens",
+   "t": "前足胫节具 2 个发育的距，外侧距退化。前足胫节长 0.359（0.346–0.373）、宽 0.138（0.128–0.145）；后足胫节长 0.364（0.346–0.380）；前足胫节长/宽比 2.604（2.483–2.710）。",
+   "z": "挖掘和平白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -2086,6 +2097,29 @@
    "s": "basidentitermes-malelaensis",
    "t": "后胫节长 1.35 mm；后胫节长 1.05 mm。",
    "z": "马雷拉基齿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "batillitermes",
+   "l": "Batillitermes clypeatus",
+   "s": "batillitermes-clypeatus",
+   "t": "前足基节前缘凸缘延伸成明显叶突、无刺状刚毛；前足胫节端距3枚，第3枚发达、退化或远小于其余两枚；中、后足各2枚；前足基节扁平、两侧具凸缘、无刺状刚毛；前足胫节端距3枚，第3枚退化、远小于其余或仅2枚；",
+   "z": "大唇铲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "batillitermes",
+   "l": "Batillitermes monachus",
+   "s": "batillitermes-monachus",
+   "t": "前足基节前缘无刺状刚毛。",
+   "z": "僧侣铲白蚁"
   },
   {
    "b": "species",
@@ -3742,6 +3776,53 @@
   {
    "b": "species",
    "c": [
+    "worker"
+   ],
+   "g": "dissimulitermes",
+   "l": "Dissimulitermes invisibilis",
+   "s": "dissimulitermes-invisibilis",
+   "t": "前胫节长 0.78–0.85（均值 0.82）；前胫节宽 0.13–0.20（均值 0.16）；前胫节指数 0.16–0.26（均值 0.19）；后胫节长 0.98–1.10（均值 1.04）；",
+   "z": "隐形隐藏白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes allognathus",
+   "s": "divinotermes-allognathus",
+   "t": "mm）：头长（至颚侧基）1.18–1.28，头高（不含后颏）0.60–0.73，头最大宽 0.98–1.04，左上颚最大长 1.33–1.53，后足胫节长 0.75–0.80。mm）：头最大宽 0.71–0.79，左上颚端齿至 M1+2 间距 0.15–0.18，后足胫节长 0.65–0.73。",
+   "z": "异颚迪维努白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes digitatus",
+   "s": "divinotermes-digitatus",
+   "t": "mm）：头长（至颚侧基）1.25–1.43，头高（不含后颏）0.68–0.78，头最大宽 1.01–1.08，左上颚最大长 1.33–1.65，后足胫节长 0.79–0.88。mm）：头最大宽 0.79–0.85，左上颚端齿至 M1+2 间距 0.16–0.19，后足胫节长 0.71–0.78。",
+   "z": "具指迪维努白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "divinotermes",
+   "l": "Divinotermes tuberculatus",
+   "s": "divinotermes-tuberculatus",
+   "t": "mm）：头长（至颚侧基）1.38–1.53，头高（不含后颏）0.73–0.85，头最大宽 1.10–1.18，左上颚最大长 1.43–1.76，后足胫节长 0.84–0.93。mm）：头最大宽 0.85–0.91，左上颚端齿至 M1+2 间距 0.16–0.18，后足胫节长 0.73–0.80。",
+   "z": "小瘤迪维努白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "dolichorhinotermes",
@@ -3844,6 +3925,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "eburnitermes",
+   "l": "Eburnitermes grassei",
+   "s": "eburnitermes-grassei",
+   "t": "前足基节前缘基部附近有一小突起，该处角质呈疣状；跗节 3 节，前足跗节第 2 节延伸为腹叶（图 8）；胫节距 3-2-2，中足胫节端部另有 3 个外侧距；5 头副模头连上颚长 2.18-2.34、头宽 0.91-0.96、左上颚长 0.98-1.08、后足胫节长 0.81-0.88。前足胫节强烈膨大（图 8），跗节 3 节，前足跗节第 2 节具很发达的腹叶；胫节距 3-2-2，中足胫节外缘另有 3 刺；",
+   "z": "格拉塞象牙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "ekueitermes",
@@ -3939,6 +4032,19 @@
    "s": "emersonitermes-thekadensis",
    "t": "足胫节端距 2:2:2，跗节 4 节；",
    "z": "卡迪埃默森白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "enetotermes",
+   "l": "Enetotermes bembicoides",
+   "s": "enetotermes-bembicoides",
+   "t": "前足基节扁平、两侧具凸缘，无刺状刚毛；前足胫节端距2枚；跗节4节，爪垫缺；前足基节扁平、两侧具凸缘；前、中、后足胫节端距各2枚；",
+   "z": "似陀针筒白蚁"
   },
   {
    "b": "species",
@@ -5399,6 +5505,17 @@
    "z": "神崎毛糙白蚁"
   },
   {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "hirtitermes",
+   "l": "Hirtitermes brabazoni",
+   "s": "hirtitermes-brabazoni",
+   "t": "后胫节长 1.5–1.9（均值 1.66，SD 0.11）。",
+   "z": "布拉巴宗多毛白蚁"
+  },
+  {
    "b": "genus",
    "c": [
     "soldier",
@@ -6151,6 +6268,17 @@
   {
    "b": "species",
    "c": [
+    "worker"
+   ],
+   "g": "koutabatermes",
+   "l": "Koutabatermes spinifer",
+   "s": "koutabatermes-spinifer",
+   "t": "前足胫节具 3 个距，外侧距约为其余两距长度之半。前足胫节长 1.003（0.968–1.040）、宽 0.137（0.121–0.151）；后足胫节长 1.392（1.366–1.423）；前足胫节长/宽比 7.343（6.628–8.125）。",
+   "z": "具刺库塔巴白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -6299,6 +6427,54 @@
    "s": "lacessititermes-sordidus",
    "t": "后足腿节超出腹端；后足超出腹端；后足伸达第 7 腹节；",
    "z": "肮脏怒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "longicaputermes",
+   "l": "Longicaputermes sinaicus",
+   "s": "longicaputermes-sinaicus",
+   "t": "胫节长（全体）0.76–1.76。各胫节具 3 枚端刺；爪垫很小，各足等大。胫节长 1.06 ± 0.05（0.96–1.18）。",
+   "z": "西奈头长白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "machadotermes",
+   "l": "Machadotermes inflatus",
+   "s": "machadotermes-inflatus",
+   "t": "前足基节无脊，前缘略膨大；前股节略膨大，胫节细。前足基节前缘略膨大，并具数根大刺状刚毛。",
+   "z": "过高剑白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "machadotermes",
+   "l": "Machadotermes latus",
+   "s": "machadotermes-latus",
+   "t": "前足基节无脊，前缘略膨大；前股节略膨大，胫节细。前足基节前缘略膨大，并具数根大刺状刚毛。",
+   "z": "宽剑白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "machadotermes",
+   "l": "Machadotermes rigidus",
+   "s": "machadotermes-rigidus",
+   "t": "前足股节具少数近端刚毛，与胫节远端毛相对；胫节距 3 个；跗节 3 节，第 2 节具长腹叶；后足基节内缘（腹视）具弯刺。",
+   "z": "强直剑白蚁"
   },
   {
    "b": "species",
@@ -8813,6 +8989,19 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "okavangotermes",
+   "l": "Okavangotermes guineensis",
+   "s": "okavangotermes-guineensis",
+   "t": "前足基节前缘具3枚或更多刺状刚毛；前足胫节腹面具规则刺毛缘；前足胫节端距3枚，第3枚发达、至少为其余的一半；中、后足各2枚；前足基节前缘具1–3枚或更多刺状刚毛；前足胫节刺毛少、粗、规则排列成梳，延伸超过端部一半；前足基节无刺状刚毛；中足胫节端距2枚并另有1或2枚外亚端距，后足2枚；",
+   "z": "几内亚奥卡万戈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "onkotermes",
@@ -8899,28 +9088,6 @@
    "s": "orthotermes-mansuetus",
    "t": "前足基节外缘具数枚刺；胫节距式 3:2:2，中足胫节除距外另具 2 枚彼此略分开的粗壮外侧端刺。",
    "z": "顺从直白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "paracapritermes",
-   "l": "Paracapritermes prolixus",
-   "s": "paracapritermes-prolixus",
-   "t": "胫节端距 3:2:2，中胫在 P. primus 具 1 刺、P. kraepelinii 具 2 刺。",
-   "z": "细长旁扭白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "paracapritermes",
-   "l": "Paracapritermes secundus",
-   "s": "paracapritermes-secundus",
-   "t": "胫节端距 3:2:2，中胫在 P. primus 具 1 刺、P. kraepelinii 具 2 刺。",
-   "z": "第二旁扭白蚁"
   },
   {
    "b": "species",
@@ -9122,6 +9289,18 @@
    "s": "pericapritermes-wuzhishanensis",
    "t": "胫节距式三比二比二。",
    "z": "五指山近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "phoxotermes",
+   "l": "Phoxotermes cerberus",
+   "s": "phoxotermes-cerberus",
+   "t": "度量（mm，表 1，13 头）：头长 1.90-2.38，头宽 1.56-1.67，上颚间宽 1.40-1.60，头深 1.40-1.55，上颚长 1.01-1.12，上唇宽 0.31-0.36，上唇长 0.35-0.43，前胸背板宽 0.94-1.05、长 0.65-0.79，后足胫节长 1.1-1.16，前足胫节后距长 0.09-0.152，后颏长 1.4-1.7、宽 0.53-0.62。",
+   "z": "三头犬锐白蚁"
   },
   {
    "b": "species",
@@ -9875,6 +10054,29 @@
    "s": "pseudacanthotermes-spiniger",
    "t": "后胫节长 2.00–2.20 mm；后胫节长 1.89 mm；后胫节长 3.00 mm；",
    "z": "具刺伪刺白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "pseudhamitermes",
+   "l": "Pseudhamitermes khmerensis",
+   "s": "pseudhamitermes-khmerensis",
+   "t": "足较短而细，前足胫节略膨大；前足基节无纵脊，前面基部附近有一微弱皱纹状隆起。胫节距 2-2-2；跗节 4 节；度量（mm，表 I）：大兵蚁正模头至上颚基部长 1.55、头宽 1.27、后颏长 0.90、左上颚长 1.10、前胸背板长 0.39、宽 0.81、后足胫节长 0.93；",
+   "z": "高棉伪钩白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudhamitermes",
+   "l": "Pseudhamitermes longignathus",
+   "s": "pseudhamitermes-longignathus",
+   "t": "胫节距 2-2-2；跗节 4 节。",
+   "z": "长颚伪钩白蚁"
   },
   {
    "b": "species",
@@ -11574,18 +11776,6 @@
    "z": "友好白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "termes",
-   "l": "Termes fatalis",
-   "s": "termes-fatalis",
-   "t": "前足胫节 3 个端刺，中、后足胫节各 2 个。前足胫节有 3 个端刺，中、后足胫节各 2 个。",
-   "z": "祸根白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -11812,6 +12002,18 @@
    "s": "tiunatermes-tapirape",
    "t": "前足基节锥形，不形成脊，前表面无隆突；",
    "z": "塔皮拉佩暗鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "trapellitermes",
+   "l": "Trapellitermes loxomastax",
+   "s": "trapellitermes-loxomastax",
+   "t": "前足基节前缘具1或2枚刺状刚毛；前足胫节腹面具规则刺毛缘，延伸超过端部一半；前足胫节端距3枚，第3枚发达、至少为其余的一半；中、后足端距各2枚；前足胫节腹面具规则刺毛缘，延伸不到端部一半；",
+   "z": "弯颚菱角白蚁"
   },
   {
    "b": "species",

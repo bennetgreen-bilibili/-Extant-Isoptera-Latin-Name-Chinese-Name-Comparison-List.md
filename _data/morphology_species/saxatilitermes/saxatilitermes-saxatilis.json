@@ -1,0 +1,21 @@
+{
+ "zh_name": "石栖石白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "兵蚁中型，头壳淡橙褐；头在后侧角最宽，后侧角形成隐约腹叶；颊部强骨化并侧向增厚；头壳在突基后方收窄；额突很长、端部锐尖；侧突发达、刺状，通常向前腹方弯曲；上颚暗红褐、长于头壳，背腹向强烈弯曲、侧扁；上颚端具长而细的弯尖；退化的颚齿突出、较锐；上唇较短，前角延长成宽尖；后颏具深脊。有翅成虫未知；仅知模式系列中一头膨腹蚁后的测量。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头长（至额突尖端）1.46–1.66 mm，头宽0.98–1.06 mm，头深0.68–0.77 mm，前胸背板宽0.55–0.60 mm，左颚长1.65–1.82 mm，后颏长0.62–0.72 mm（18号标本，3巢）。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "pp. 1241–1242, Soldier; Biology"
+  }
+ ],
+ "note": "模式标本为兵蚁，采自 Northern Territory 的 Jim Jim Gorge（ANIC Type No. 9154）。有翅成虫未知，仅据模式系列记录膨腹蚁后测量；工蚁仅记载左颚指数1.5–1.7；本文未描述若虫。"
+}

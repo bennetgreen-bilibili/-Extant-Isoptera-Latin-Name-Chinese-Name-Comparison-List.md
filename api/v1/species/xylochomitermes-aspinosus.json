@@ -31,7 +31,46 @@
  },
  "isTypeSpecies": false,
  "latin": "Xylochomitermes aspinosus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角14节。"
+    ],
+    "color": [
+     "头壳淡黄色至淡黄褐色。",
+     "上颚暗红褐色至近黑色。"
+    ],
+    "head": [
+     "额突发达，向前突出，其长轴通常与头壳长轴大致平行，仅端部稍稍上翘。",
+     "咽下区不明显低于头壳，有时后端具极微弱突起。",
+     "测量（111号标本，20群体）：头长至额突端1.36-1.72，头长至颊前角1.26-1.60，头深0.60-0.78，头宽0.76-0.96，前胸背板宽0.52-0.64，左上颚长1.47-1.92，咽下区最小宽0.13-0.18，咽下区长0.74-1.02 mm。"
+    ],
+    "labrum": [
+     "上唇长方形，具发达尖锐的尖。"
+    ],
+    "measurements": [
+     "测量（111号标本，20群体）：头长至额突端1.36-1.72，头长至颊前角1.26-1.60，头深0.60-0.78，头宽0.76-0.96，前胸背板宽0.52-0.64，左上颚长1.47-1.92，咽下区最小宽0.13-0.18，咽下区长0.74-1.02 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁中型，头壳淡黄色至淡黄褐色；",
+   "与 X. melvillensis 相似，但通常略大、颜色略深，咽下区后端突起缺如或很小。",
+   "肠瓣刺极弱，仅每垫有少数短刺，此特征可区别于属内其他种。",
+   "有翅成虫未知。"
+  ],
+  "genus": "xylochomitermes",
+  "latin": "Xylochomitermes aspinosus",
+  "source": {
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "id": "S0080",
+   "locator": "pp. 1160-1161, species description"
+  },
+  "status": "ok",
+  "zh": "无刺木堆白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/xylochomitermes-aspinosus/",
  "rank": "species",
  "subspecies": [],

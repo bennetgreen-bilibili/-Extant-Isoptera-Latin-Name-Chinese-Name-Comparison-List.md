@@ -1,0 +1,25 @@
+{
+ "zh_name": "缩小木堆白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "兵蚁与有翅成虫均由 Gay (1971) 描述；本文指出二者以体型小和触角分节减少区别于属内其他种。"
+  },
+  {
+   "label": "有翅成虫",
+   "text": "有翅成虫以体型小和触角分节减少为特征。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "小型；头长（至颊前角）始终小于1.45 mm；触角13节；分布温带。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0080",
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "locator": "p. 1167, species account; p. 1278, key"
+  }
+ ],
+ "note": "正模有翅雌虫与兵蚁形态型：西澳大利亚 Kojonup 北北东 3 英里（5 km）处（ANIC 模式号 9122）。兵蚁与有翅成虫由 Gay (1971) 描述；本文指出二者以体型小和触角分节减少为特征，未给出新测量。"
+}

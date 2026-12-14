@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 836,
+    "count": 843,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-14T04:08:59+08:00",
+    "updated": "2026-12-15T00:57:40+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -5548,7 +5548,7 @@
       "publisher": "Pensoft (ZooKeys 159: 1–9)"
     },
     {
-      "title": "Schievitermes globicornis, a new genus and species of Termitinae (Blattodea, Termitidae) from French Guiana",
+      "title": "Three new species of termites from the Neotropical region, with a new genus of Apicotermitinae (Blattodea, Termitidae) from Brazil",
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "doi": "10.3897/zookeys.1125.91124",
@@ -5562,7 +5562,7 @@
       "pages": "103–114",
       "lang": "en",
       "license": "CC BY 4.0",
-      "retrieved_via": "web_fetch (Pensoft XML: zookeys.pensoft.net/article/91124/download/xml/)",
+      "retrieved_via": "文库（pdf-text）",
       "evidence": [
         {
           "quote": "Among neotropical snappers, the absence of a frontal projection distinguishes Schievitermes from Termes , Inquilinitermes , Cavitermes , Palmitermes , Dihoplotermes , and Cornicapritermes.",
@@ -5582,12 +5582,38 @@
       ],
       "used_in": [
         "_data/morphology_genera.json",
+        "_data/morphology_genera/schievitermes.json",
+        "_data/morphology_species/schievitermes/schievitermes-globicornis.json",
+        "_data/translations_en/morphology_genera/schievitermes.json",
+        "_data/translations_en/morphology_species/schievitermes/schievitermes-globicornis.json",
+        "_data/translations_es/morphology_genera/schievitermes.json",
+        "_data/translations_es/morphology_species/schievitermes/schievitermes-globicornis.json",
         "_tools/fauna/morphology/descriptions/05-gaps.json"
       ],
-      "notes": "页码冲突：Pensoft 页面 Citation 写 ZooKeys 1125: 103–124，XML 的 fpage/lpage 为 103–114，batch 与本记录取后者；正式引用前建议以期刊 PDF 页脚复核。属级 Imago 仅有蚁后。",
-      "accessed": "2026-11-07T03:57:34+08:00",
+      "notes": "页码冲突：Pensoft 页面 Citation 写 ZooKeys 1125: 103–124，XML 的 fpage/lpage 为 103–114，batch 与本记录取后者；正式引用前建议以期刊 PDF 页脚复核。属级 Imago 仅有蚁后；全文存于 _unpublished/文库/10.3897-zookeys.1125.91124（12 页，22842 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "accessed": "2026-12-14T23:39:29+08:00",
       "canonical_key": "doi:10.3897/zookeys.1125.91124",
-      "id": "S0058"
+      "id": "S0058",
+      "library": {
+        "book": "10.3897-zookeys.1125.91124",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T23:33:51",
+        "chunks": [
+          {
+            "chunk": "0001-0012",
+            "txt": "_unpublished/文库/10.3897-zookeys.1125.91124/0001-0012.txt",
+            "chars": 22842,
+            "paragraphs": 356,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\Roisin_2022_Schievitermes_Palmitermes_ZooKeys1125.pdf",
+            "sha256": "84e4c984de6848886ac5c8598584f12aa837c147003799beda09eb4ec64f8e9c",
+            "bytes": 23039
+          }
+        ]
+      },
+      "file_path": "_unpublished/文库/10.3897-zookeys.1125.91124",
+      "chars": 22842,
+      "publisher": "ZooKeys"
     },
     {
       "title": "New genera on the Subulitermes branch of the Nasutitermitinae from the Ethiopian region (Isoptera, Termitidae)",
@@ -7496,27 +7522,670 @@
       "source_type": "paper",
       "reliability": "primary",
       "doi": "10.1071/IT9901147",
-      "year": 1991,
+      "year": 1990,
       "authors": [
         "Miller L. R."
       ],
       "lang": "en",
       "license": "unknown",
-      "retrieved_via": "web_search+crossref",
+      "retrieved_via": "文库（pdf-text）",
       "evidence": [
         {
           "quote": "The name refers to the large frontal and lateral tubercles of the soldiers (cristatus L. crested)",
           "locator": "Etymology (genus Cristatitermes)",
           "note": "支撑：Cristatitermes 属名词源 = cristatus 具冠，指兵蚁额突（经 Google 索引 snippet 逐字）"
+        },
+        {
+          "quote": "Very small to large species, head capsule colour usually very pale, variable from very pale cream to light orange.",
+          "locator": "p. 1157, Soldier",
+          "note": "支撑：Xylochomitermes 属兵蚁体型与头壳颜色。"
+        },
+        {
+          "quote": "Left mandible index low, always less than 1.0.",
+          "locator": "p. 1157, Winged Adult",
+          "note": "支撑：属的有翅成虫左颚指数小于1.0。"
+        },
+        {
+          "quote": "The name refers to the distinctive woody structure of the nests (xylon Gr. wood, chorna Gr. mound).",
+          "locator": "p. 1160, Etymology",
+          "note": "支撑：属名词源与巢的木质结构。"
+        },
+        {
+          "quote": "Medium sized, head capsule pale yellow to pale yellow-brown. Frontal tubercle well developed, projecting forward, its long axis usually more or less parallel with long axis of head capsule, with extreme tip slightly upturned.",
+          "locator": "p. 1160, Soldier",
+          "note": "支撑：X. aspinosus 兵蚁头壳颜色、额突形态。"
+        },
+        {
+          "quote": "The very feeble development of the armature of the enteric valve distinguishes this species from others of the genus.",
+          "locator": "p. 1160, Remarks",
+          "note": "支撑：X. aspinosus 的鉴别特征为肠瓣刺极弱。"
+        },
+        {
+          "quote": "Winged Adult Not known.",
+          "locator": "p. 1160, Winged Adult",
+          "note": "支撑：X. aspinosus 有翅成虫未知。"
+        },
+        {
+          "quote": "Gay's (1971) descriptions are adequate for the recognition of this species.",
+          "locator": "p. 1163, species account",
+          "note": "支撑：X. occidualis 的兵蚁与有翅成虫形态依据 Gay (1971)。"
+        },
+        {
+          "quote": "Anterior section of P1 more dilated than in any other member of the genus, in preserved specimens forming a distinct bulge on the left lateral abdomen. Section of P1 immediately preceding enteric valve forms a narrow tube.",
+          "locator": "p. 1163, Digestive Tract",
+          "note": "支撑：X. occidualis 的 P1 前段显著扩张与肠瓣前窄管。"
+        },
+        {
+          "quote": "Holotype soldier and morphotype winged female, Weipa, Queensland, 4.xi.1978, L. R. Miller.",
+          "locator": "p. 1164, Material Examined",
+          "note": "支撑：X. punctillus 模式材料与模式产地。"
+        },
+        {
+          "quote": "Medium sized, head capsule cream or very pale yellow-brown. Frontal tubercle well developed, in profile often somewhat swollen at base, always directed slightly upwards from long axis of head capsule, sometimes with apical section upturned.",
+          "locator": "p. 1166, Soldier",
+          "note": "支撑：X. punctillus 兵蚁形态。"
+        },
+        {
+          "quote": "Medium sized, brown to dark brown. Head, pronotum and wing scales clothed with many long stout hairs, hairs on remainder of body short, slender, and pale coloured.",
+          "locator": "p. 1166, Winged Adult",
+          "note": "支撑：X. punctillus 有翅成虫体色与毛被。"
+        },
+        {
+          "quote": "Fontanelle very small, consisting of a small circular or oval pit.",
+          "locator": "p. 1166, Winged Adult",
+          "note": "支撑：X. punctillus 有翅成虫的囟极小。"
+        },
+        {
+          "quote": "The soldier and winged adult are distinguished by their small size and reduced antenna1 segmentation.",
+          "locator": "p. 1167, species account",
+          "note": "支撑：X. reductus 兵蚁与有翅成虫以体型小、触角分节减少为特征。"
+        },
+        {
+          "quote": "Soldier small, head length always < 1.45 mm, antennae with 13 segments.",
+          "locator": "p. 1278, Key",
+          "note": "支撑：X. reductus 兵蚁头长与触角节数。"
+        },
+        {
+          "quote": "Gay's (1971) descriptions are adequate for the recognition of this species. Some additional notes on the digestive tract are useful.",
+          "locator": "p. 1167, species account",
+          "note": "支撑：X. tomentosus 形态依据 Gay (1971)，本文补充消化道。"
+        },
+        {
+          "quote": "P I slightly swollen and elongate, relatively longer than in any other member of the genus.",
+          "locator": "p. 1167, Digestive Tract",
+          "note": "支撑：X. tomentosus 的 P1 相对最长。"
+        },
+        {
+          "quote": "Soldier head length > 1.60 mm, width > 1. 14 mm",
+          "locator": "p. 1278, Key",
+          "note": "支撑：X. tomentosus 兵蚁头长与头宽检索值。"
+        },
+        {
+          "quote": "Very small to medium sized species, head capsule colour variable from very pale cream to orange-brown.",
+          "locator": "p. 1169, Soldier",
+          "note": "支撑：Apsenterotermes 属兵蚁体型与头壳颜色。"
+        },
+        {
+          "quote": "P1 tubular, never dilated nor constricted, very long, always with posterior section looped prior to junction with P3, direction and position of loop variable between species (Figs 8-11).",
+          "locator": "p. 1170, Digestive Tract",
+          "note": "支撑：Apsenterotermes 属 P1 管状、很长且形成后环。"
+        },
+        {
+          "quote": "This genus retains some primitive characters, such as a low left mandible index (usually < 1.0) and an unmodified P3, which indicate its early separation from the line leading to the most highly derived genera.",
+          "locator": "p. 1170, Remarks",
+          "note": "支撑：属保留原始特征（左颚指数低、P3 未修饰）。"
+        },
+        {
+          "quote": "The only winged adult known from the genus is that of Apsenterotermes iridipennis (Gay), described and figured by Gay (1956).",
+          "locator": "p. 1170, Winged Adult",
+          "note": "支撑：该属仅知 A. iridipennis 的有翅成虫。"
+        },
+        {
+          "quote": "Holotype soldier, 640 km from Geraldton on Carnarvon road, Western Australia, 9.xii.1962, D. H. Perry.",
+          "locator": "p. 1170, Material Examined",
+          "note": "支撑：A. aspersus 模式材料与模式产地。"
+        },
+        {
+          "quote": "P1 very long, forming an anticlockwise closed loop before joining P3 (Fig. 10).",
+          "locator": "p. 1171, Digestive Tract",
+          "note": "支撑：A. aspersus 的 P1 形成逆时针闭合环。"
+        },
+        {
+          "quote": "Lateral tubercles present or absent, when present small and blunt, widely separated. Gula projecting well below head capsule, with distinct keel in posterior $.",
+          "locator": "p. 1170, Soldier",
+          "note": "支撑：A. aspersus 兵蚁侧瘤与具深棱的咽下区。"
+        },
+        {
+          "quote": "Holotype soldier, Mourangee Station, Edungalba, Queensland, 1 .viii.1969, J. A. L. Watson.",
+          "locator": "p. 1173, Material Examined",
+          "note": "支撑：A. declinatus 模式材料与模式产地。"
+        },
+        {
+          "quote": "P1 extremely long, forming a long loop which is visible dorsally in anterior of abdomen, anterior to dorsal loop of mesenteron, to left of colon (Fig. 11).",
+          "locator": "p. 1173, Digestive Tract",
+          "note": "支撑：A. declinatus 的 P1 极长并可背侧观察。"
+        },
+        {
+          "quote": "The very long P1 distinguishes this species from all others. The short, wide head capsule and acutely pointed lateral tubercles of the soldier distinguish it from others in the genus.",
+          "locator": "p. 1173, Remarks",
+          "note": "支撑：A. declinatus 的主要鉴别特征。"
+        },
+        {
+          "quote": "Very small, head capsule colour pale cream to very pale yellow. Frontal tubercle very large, broad and thick at base, with narrow apical section which is directed upwards.",
+          "locator": "p. 1175, Soldier",
+          "note": "支撑：A. improcerus 兵蚁体型与额突。"
+        },
+        {
+          "quote": "The soldier of A. improcerus is distinguished from other species of the genus by its small size and 13-segmented antennae.",
+          "locator": "p. 1175, Remarks",
+          "note": "支撑：A. improcerus 以体型小、触角13节鉴别。"
+        },
+        {
+          "quote": "P1 very long, forming an anticlockwise closed loop before joining P3 (Fig. 10).",
+          "locator": "p. 1175, Digestive Tract",
+          "note": "支撑：A. improcerus 的 P1 形成逆时针闭合环。"
+        },
+        {
+          "quote": "Holotype winged female and morphotype soldier, 5 miles (8 km) N.W. of Norseman, Western Australia, 25.x.1954, J. H. Calaby and F. J. Gay.",
+          "locator": "p. 1175, Material Examined",
+          "note": "支撑：A. iridipennis 模式材料与模式产地。"
+        },
+        {
+          "quote": "P1 very long, forming clockwise loop which is visible through body wall in right lateral aspect (Fig. 9). The clockwise direction of the P1 loop distinguishes this species from others in the genus.",
+          "locator": "p. 1175, Digestive Tract",
+          "note": "支撑：A. iridipennis 的 P1 形成顺时针环并以此鉴别。"
+        },
+        {
+          "quote": "Labrum small, parallel-sided, anterior corners with short blunt points. Gula projecting only slightly below head capsule, not noticeably keeled. Mandibles relatively short and stout.",
+          "locator": "p. 1177, Soldier",
+          "note": "支撑：A. stenopronos 兵蚁上唇、咽下区与上颚。"
+        },
+        {
+          "quote": "P1 long, forming a short loop prior to junction with P3 on right lateral side (Fig. 8).",
+          "locator": "p. 1178, Digestive Tract",
+          "note": "支撑：A. stenopronos 的 P1 形成右侧短环。"
+        },
+        {
+          "quote": "The P1 of A. stenopronos is shorter than that of any other species in the genus; the short posterior loop is in a transverse plane so that it is not readily visible without dissection. The long, narrow frontal tubercle of the soldier distinguishes it from A. iridipennis and A. aspersus.",
+          "locator": "p. 1178, Remarks",
+          "note": "支撑：A. stenopronos 的 P1 相对最短及额突鉴别。"
+        },
+        {
+          "quote": "This genus was erected and adequately dealt with by Gay (1971).",
+          "locator": "p. 1192, genus account",
+          "note": "支撑：Ekphysotermes 属由 Gay (1971) 建立并处理。"
+        },
+        {
+          "quote": "In addition to the species included in Ekphysotermes by Gay (1971), Mirotermes jarmuranus Hill clearly fits the generic diagnosis and is here included in Ekphysotermes.",
+          "locator": "p. 1192, genus account",
+          "note": "支撑：Mirotermes jarmuranus 移入 Ekphysotermes。"
+        },
+        {
+          "quote": "P1 very long, looped before its insertion into P3 (Fig. 6). P3 with distinct narrow anterior section. Enteric valve cushions weakly armed with few short triangular spines.",
+          "locator": "p. 1192, Digestive Tract",
+          "note": "支撑：Ekphysotermes 属消化道特征。"
+        },
+        {
+          "quote": "Ekphysotermes is distinguished by the humped fore coxae, the very large eyes and ocelli of the adult, and the very long PI, the extra length of which is accommodated in situ by looping before its insertion into the P3.",
+          "locator": "p. 1152, Discussion",
+          "note": "支撑：Ekphysotermes 的鉴别特征（前足基节、复眼与单眼、P1 盘曲）。"
+        },
+        {
+          "quote": "Very small to medium sized species, head capsule pale yellow to pale orange-brown. Frontal and lateral tubercles usually well developed, sometimes extremely large, rarely with lateral tubercles reduced. Mandibles slender, reddish brown to dark brown, slightly longer than head capsule.",
+          "locator": "p. 1193",
+          "note": "支撑：Cristatitermes 属兵蚁鉴别特征"
+        },
+        {
+          "quote": "Small pale brown or brown species, eyes and ocelli large to very large. Pronotum moderately large, narrower than head, fontanelle narrow, usually a small oval with a narrow anterior extension.",
+          "locator": "p. 1195",
+          "note": "支撑：Cristatitermes 属有翅成虫鉴别特征"
+        },
+        {
+          "quote": "Type species: Cristatitermes carinatus, sp. nov., by present designation.",
+          "locator": "p. 1192",
+          "note": "支撑：Cristatitermes 属模式种"
+        },
+        {
+          "quote": "Malpighian sac present or absent. Enteric valve usually well developed but not heavily armed, the basal part of each cushion has a rough appearance, or consists of a series of raised scales; posterior section of each cushion armed with short spines.",
+          "locator": "p. 1196",
+          "note": "支撑：Cristatitermes 属消化道与肠瓣特征"
+        },
+        {
+          "quote": "Head capsule widest posteriorly, constricted posterior to tubercles. Mandibles strongly curved dorsoventrally, flattened laterally, longer than head capsule. Frontal tubercle very long, lateral tubercles well developed, acutely pointed. Gula deeply keeled.",
+          "locator": "p. 1240",
+          "note": "支撑：Saxatilitermes 属兵蚁鉴别特征"
+        },
+        {
+          "quote": "Not known: workers from the type-series have a left mandible index of 1.5-1.7.",
+          "locator": "p. 1240",
+          "note": "支撑：Saxatilitermes 属有翅成虫未知、工蚁左颚指数"
+        },
+        {
+          "quote": "This genus is close to Lophotermes but differs in several aspects, the most significant of which is the structure of the enteric valve.",
+          "locator": "p. 1240",
+          "note": "支撑：Saxatilitermes 属与 Lophotermes 的关系及肠瓣特征"
+        },
+        {
+          "quote": "Enteric valve not inserted into P3, visible through body wall, forming a distinct dilation of the posterior end of the PI.",
+          "locator": "p. 1240",
+          "note": "支撑：Saxatilitermes 属肠瓣与 P1 后端特化"
+        },
+        {
+          "quote": "Medium to very large species, head capsule colour yellow to pale brown. Frontal tubercle always present, small to medium sized, lateral tubercles present or absent; when present always relatively small and close together. Mandibles usually relatively slender, rarely stout and strongly curved. Antennae of 14 segments, 4th segment usually shortest.",
+          "locator": "p. 1244",
+          "note": "支撑：Hapsidotermes 属兵蚁鉴别特征"
+        },
+        {
+          "quote": "Ocelli small, usually separated from compound eye, rarely large, in contact with compound eye. Pronotum large, slightly narrower than head.",
+          "locator": "p. 1244",
+          "note": "支撑：Hapsidotermes 属有翅成虫鉴别特征"
+        },
+        {
+          "quote": "This genus is very close to Lophotermes, gen. nov., but is distinguished by its bilaterally symmetrical enteric valve. The soldier labrum in Lophotermes is large and inclined to be bilobed and the mandibles are usually relatively short and stout. In Hapsidotermes, the labrum is small and the mandibles usually slender.",
+          "locator": "p. 1244",
+          "note": "支撑：Hapsidotermes 属与 Lophotermes 的区分依据"
+        },
+        {
+          "quote": "The armature of the cushions variable so that the valve is bilaterally symmetrical. The larger cushions have a broad posterior face which exhibits under light microscopy a pattern of chitinous ridges arranged hexagonally.",
+          "locator": "p. 1244",
+          "note": "支撑：Hapsidotermes 属肠瓣两侧对称及六角形脊纹"
+        },
+        {
+          "quote": "Medium sized, head capsule pale yellow-brown. Frontal tubercle moderately well developed, narrow at base, directed forwards or slightly upwards from long axis of head capsule; lateral tubercles variable in size but usually small and acute, rarely only faintly indicated by small humps. Gula not projecting deeply below head capsule, with or without small angular process in posterior half.",
+          "locator": "p. 1196",
+          "note": "支撑：Cristatitermes arenicola 兵蚁形态"
+        },
+        {
+          "quote": "The soldier of C. arenicola is similar to that of C. pineaformis but the enteric valve is much less developed.",
+          "locator": "p. 1198",
+          "note": "支撑：Cristatitermes arenicola 与 C. pineaformis 的区分"
+        },
+        {
+          "quote": "Head capsule pale yellow-brown, variable in shape but always very small; sometimes widest at level of genae and narrowed posteriorly, otherwise parallel-sided. Frontal tubercle moderately large, usually not projecting past level of apex of labrum, lateral tubercles small and widely spaced.",
+          "locator": "p. 1198",
+          "note": "支撑：Cristatitermes barretti 兵蚁形态"
+        },
+        {
+          "quote": "C. barretti is comparable in size to C. carinatus and C. tutulatus. The frontal and lateral tubercles are much smaller than those of either species, and the gula lacks the very deep keel found in C. carinatus.",
+          "locator": "p. 1199",
+          "note": "支撑：Cristatitermes barretti 与近缘种的区分"
+        },
+        {
+          "quote": "A very small species with pale yellow-brown head, antennae somewhat paler. Head capsule short and deep, slightly longer than wide. Mandibles dark reddish-brown, slightly longer than head capsule.",
+          "locator": "p. 1201",
+          "note": "支撑：Cristatitermes carinatus 兵蚁形态"
+        },
+        {
+          "quote": "A small pale brown species, head capsule and pronotum darker than remainder of body, postclypeus, thoracic and abdominal tergites and legs mostly yellow-brown, wing venation slightly darker. Compound eyes very large and prominent, ocelli oval, in contact with eyes, maximum diameter half that of eye.",
+          "locator": "p. 1201",
+          "note": "支撑：Cristatitermes carinatus 有翅成虫形态"
+        },
+        {
+          "quote": "A small species with yellow-brown head and antennae. Head capsule rectangular, slightly longer than wide. Frontal tubercle well developed, variable in size, usually with apex turned up slightly, occasionally acutely pointed. Lateral tubercles relatively small and acute.",
+          "locator": "p. 1206",
+          "note": "支撑：Cristatitermes pineaformis 兵蚁形态"
+        },
+        {
+          "quote": "Winged Adult Not known. The following is a brief description of the king taken from the type-series.",
+          "locator": "p. 1207",
+          "note": "支撑：Cristatitermes pineaformis 有翅成虫未知，仅记脱翅雄蚁"
+        },
+        {
+          "quote": "A very small species with a pale orange-brown head. Head capsule very slightly longer than wide. Frontal tubercle extremely large, about half length of remainder of head capsule.",
+          "locator": "p. 1208",
+          "note": "支撑：Cristatitermes tutulatus 兵蚁形态"
+        },
+        {
+          "quote": "Winged Adult Not known.",
+          "locator": "p. 1209",
+          "note": "支撑：Cristatitermes tutulatus 有翅成虫未知"
+        },
+        {
+          "quote": "Medium sized, head capsule colour pale orange-brown. Head widest at posterolateral corners, which form faint ventral lobes. Genae heavily sclerotised and thickened laterally. Head capsule constricted just posterior to bases of tubercles.",
+          "locator": "p. 1242",
+          "note": "支撑：Saxatilitermes saxatilis 兵蚁形态"
+        },
+        {
+          "quote": "Winged Adult Not known, the following measurements are of a physogastric queen from the type series:",
+          "locator": "p. 1242",
+          "note": "支撑：Saxatilitermes saxatilis 有翅成虫未知，仅记膨腹蚁后"
+        },
+        {
+          "quote": "Small to medium sized, with yellow or yellow-brown head capsule. Frontal tubercle small and narrow, acutely pointed and often sharply turned up at extreme tip. Lateral tubercles present or absent, when present small and indistinct. Mandibles slightly longer than head capsule. Labrum very small, without points on anterior corners.",
+          "locator": "p. 1248",
+          "note": "支撑：Hapsidotermes labellus 兵蚁形态"
+        },
+        {
+          "quote": "This species is distinguished from others in the genus by its small size and small labrum, which always lacks points.",
+          "locator": "p. 1248",
+          "note": "支撑：Hapsidotermes labellus 的鉴别特征"
+        },
+        {
+          "quote": "Medium sized, head capsule yellow, frontal and lateral tubercles often dark brown. Frontal tubercle small and narrow, lateral tubercles blunt, very close together. Mandibles long and very slender. Labrum small, anterior corners rounded, with or without very short points. Head capsule only slightly longer than wide.",
+          "locator": "p. 1250",
+          "note": "支撑：Hapsidotermes longius 兵蚁形态"
+        },
+        {
+          "quote": "Medium sized, uniformly dark brown dorsally, pale brown ventrally. Pronotum large, anterior and posterior margins straight or very slightly concave, lateral margins curved. Eyes and ocelli small. Fontanelle broadly oval, with an indistinct anterior extension which is forked or fan-shaped.",
+          "locator": "p. 1250",
+          "note": "支撑：Hapsidotermes longius 有翅成虫形态"
+        },
+        {
+          "quote": "The soldier is distinguished from E. persimilis by having shorter mandibles and more slender and paler coloured antennae.",
+          "locator": "p. 1180",
+          "note": "支撑：Ephelotermes argutus 兵蚁与 E. persimilis 的区分"
+        },
+        {
+          "quote": "The winged adult is paler than that of E. persimilis and the fontanelle is set in a depressed area.",
+          "locator": "p. 1180",
+          "note": "支撑：Ephelotermes argutus 有翅成虫与 E. persimilis 的区分"
+        },
+        {
+          "quote": "Hill's (1929) and Gay's (1971) descriptions are adequate.",
+          "locator": "p. 1180",
+          "note": "支撑：Ephelotermes argutus 详细描述来源"
+        },
+        {
+          "quote": "The labrum of E. melachoma is always longer with relatively longer points. E. paleatus is smaller with a more deeply keeled gula. E. cheeli is generally larger, with longer mandibles and smaller labrum.",
+          "locator": "p. 1180",
+          "note": "支撑：Ephelotermes argutus 兵蚁与同属近缘种的区分"
+        },
+        {
+          "quote": "The left mandible indices of both E. melachoma and E. paleatus are much higher than that of E, argutus, which is always close to 1.0.",
+          "locator": "p. 1180",
+          "note": "支撑：Ephelotermes argutus 左颚指数比较"
+        },
+        {
+          "quote": "Labrum with angular corners, sometimes with small points",
+          "locator": "p. 1279",
+          "note": "支撑：Ephelotermes argutus 兵蚁上唇检索特征"
+        },
+        {
+          "quote": "Medium sized, head capsule colour pale yellow-brown. Mandibles relatively long, dark reddish-brown. Head capsule shape variable, usually of relatively constant width but relative length differs with locality. Frontal tubercle well developed.",
+          "locator": "p. 1186",
+          "note": "支撑：Ephelotermes melachoma 兵蚁形态"
+        },
+        {
+          "quote": "Medium sized, general colour pale brown to brown, head capsule and pronotum darkest. Eyes relatively large and convex, ocelli broadly oval, close to margins of compound eyes.",
+          "locator": "p. 1186",
+          "note": "支撑：Ephelotermes melachoma 有翅成虫形态"
+        },
+        {
+          "quote": "Gay's (1971) description of E. persimilis is adequate for its recognition, comparisons with E. argutus, based on Gay's discussion, are made on page 1180.",
+          "locator": "p. 1190",
+          "note": "支撑：Ephelotermes persimilis 详细描述来源与比较"
+        },
+        {
+          "quote": "Axis of frontal tubercle directed forwards. Temperate distribution (south-west Australia)",
+          "locator": "p. 1279",
+          "note": "支撑：Ephelotermes persimilis 兵蚁检索特征"
+        },
+        {
+          "quote": "Labrum with rounded corners, never angular",
+          "locator": "p. 1279",
+          "note": "支撑：Ephelotermes persimilis 兵蚁上唇特征"
+        },
+        {
+          "quote": "A large species, head capsule colour pale yellow-brown. Head very deep, parallel-sided, evenly rounded posteriorly. Mandibles short and stout.",
+          "locator": "p. 1218, Soldier",
+          "note": "支撑：Lophotermes crinitus 兵蚁头壳特征。"
+        },
+        {
+          "quote": "The hairy body and head capsule, and reduced frontal tubercle, distinguish L. crinitus.",
+          "locator": "p. 1223, Remarks",
+          "note": "支撑：L. crinitus 鉴别要点。"
+        },
+        {
+          "quote": "Winged Adult Not known.",
+          "locator": "p. 1221, Winged Adult",
+          "note": "支撑：L. crinitus 有翅成虫未知。"
+        },
+        {
+          "quote": "Medium sized, head capsule yellow to pale orange-brown.",
+          "locator": "p. 1225, Soldier",
+          "note": "支撑：Lophotermes leptognathus 兵蚁体色与大小。"
+        },
+        {
+          "quote": "The winged adult is distinguished from others of the genus by its prominent eyes, the form of the anterior edge of the pronotum and the deep narrow notches of the meso- and metanotum.",
+          "locator": "p. 1226, Remarks",
+          "note": "支撑：L. leptognathus 有翅成虫鉴别要点。"
+        },
+        {
+          "quote": "Medium sized, head capsule and antennae yellow-brown.",
+          "locator": "p. 1228, Soldier",
+          "note": "支撑：Lophotermes parvicornis 兵蚁体色。"
+        },
+        {
+          "quote": "The soldier is distinguished from others of the genus by its comparatively small lateral tubercles. The winged adult is unique among Australian species of the Termes-Capritermes group of genera in having hyaline wings.",
+          "locator": "p. 1229, Remarks",
+          "note": "支撑：L. parvicornis 兵蚁与有翅成虫鉴别要点。"
+        },
+        {
+          "quote": "A large species with long head capsule and well developed frontal and lateral tubercles.",
+          "locator": "p. 1230, Soldier",
+          "note": "支撑：Lophotermes pectinatus 兵蚁体型与头壳。"
+        },
+        {
+          "quote": "The heavily sclerotised comb-like extensions of the three major lobes of the enteric valve distinguish this species.",
+          "locator": "p. 1232, Remarks",
+          "note": "支撑：L. pectinatus 肠瓣鉴别特征。"
+        },
+        {
+          "quote": "The soldier is larger than others of the genus except L. septentrionalis, from which it is easily distinguished by its large frontal and lateral tubercles.",
+          "locator": "p. 1232, Remarks",
+          "note": "支撑：L. pectinatus 与 L. septentrionalis 的比较。"
+        },
+        {
+          "quote": "A very small species with yellow-brown head capsule, mandibles dark reddish-brown.",
+          "locator": "p. 1234, Soldier",
+          "note": "支撑：Lophotermes pusillus 兵蚁体色与体型。"
+        },
+        {
+          "quote": "This species is easily distinguished from all others of the genus by its small size.",
+          "locator": "p. 1234, Remarks",
+          "note": "支撑：L. pusillus 鉴别要点。"
+        },
+        {
+          "quote": "Medium sized, head capsule colour pale yellow to pale brown.",
+          "locator": "p. 1260, Soldier",
+          "note": "支撑：Macrognathotermes prolatus 兵蚁体色与大小。"
+        },
+        {
+          "quote": "Mandibles very long, usually 1.75-2.00 times head capsule length.",
+          "locator": "p. 1260, Soldier",
+          "note": "支撑：M. prolatus 上颚相对长度。"
+        },
+        {
+          "quote": "All series were taken from galleries in and under occupied mounds of Nasutitermes triodiae.",
+          "locator": "p. 1260, Biology",
+          "note": "支撑：M. prolatus 的采集生境。"
+        },
+        {
+          "quote": "A medium to large species, head capsule colour yellow to pale yellow-brown. Head capsule very long and slender, parallel-sided, posterior margin almost straight.",
+          "locator": "p. 1270, Soldier",
+          "note": "支撑：Paracapritermes prolixus 兵蚁头壳特征。"
+        },
+        {
+          "quote": "P. prolixus is distinguished from P. secundus by its relatively much narrower head capsule, and shorter mandibles.",
+          "locator": "p. 1270, Remarks",
+          "note": "支撑：P. prolixus 鉴别要点。"
+        },
+        {
+          "quote": "Enteric valve with 3 large cushions very heavily sclerotised, armed with very stout spines, 9-10 on each cushion. The small cushions are totally lost.",
+          "locator": "p. 1270, Digestive Tract",
+          "note": "支撑：P. prolixus 肠瓣特征。"
+        },
+        {
+          "quote": "A medium to large species, head capsule colour yellow to pale yellow-brown, rectangular with rounded posterior corners and posterior margin slightly curved.",
+          "locator": "p. 1270, Soldier",
+          "note": "支撑：Paracapritermes secundus 兵蚁头壳特征。"
+        },
+        {
+          "quote": "The soldier of P. secundus is close to P. prolixus, but has a relatively wider and deeper head, with longer mandibles.",
+          "locator": "p. 1272, Remarks",
+          "note": "支撑：P. secundus 鉴别要点。"
+        },
+        {
+          "quote": "The armature of the enteric valve of the worker is very similar to that of P. prolixus, with the 3 small cushions absent and the 3 large cushions heavily sclerotised, with 6-9 very long, very stout spines.",
+          "locator": "p. 1272, Digestive Tract",
+          "note": "支撑：P. secundus 工蚁肠瓣特征。"
+        },
+        {
+          "quote": "Neotype soldier, by present designation, Kartabo, Guyana, 5.v.1924, A. E. Emerson.",
+          "locator": "p. 1154, Material Examined",
+          "note": "支撑：Termes fatalis 新模兵蚁。"
+        },
+        {
+          "quote": "Head capsule pale yellow-brown, almost twice as long as broad, in dorsal aspect almost rectangular, with rounded posterior corners, posterior margin slightly convex.",
+          "locator": "p. 1154, Soldier",
+          "note": "支撑：T. fatalis 兵蚁头壳特征。"
+        },
+        {
+          "quote": "Mandibles very dark reddish-brown, almost black, slender, distinctly longer than head capsule",
+          "locator": "p. 1155, Soldier",
+          "note": "支撑：T. fatalis 兵蚁上颚特征。"
+        },
+        {
+          "quote": "Eyes very large and prominently convex, diameter more than half head length from posterior margin to clypeofrontal suture. Eye prominence index 0.31-0.35.",
+          "locator": "p. 1156, Dealate",
+          "note": "支撑：T. fatalis 脱翅成虫复眼特征。"
         }
       ],
       "used_in": [
-        "_data/etymology.json"
+        "_data/etymology.json",
+        "_data/morphology_genera/apsenterotermes.json",
+        "_data/morphology_genera/cristatitermes.json",
+        "_data/morphology_genera/ekphysotermes.json",
+        "_data/morphology_genera/hapsidotermes.json",
+        "_data/morphology_genera/saxatilitermes.json",
+        "_data/morphology_genera/xylochomitermes.json",
+        "_data/morphology_species/apsenterotermes/apsenterotermes-aspersus.json",
+        "_data/morphology_species/apsenterotermes/apsenterotermes-declinatus.json",
+        "_data/morphology_species/apsenterotermes/apsenterotermes-improcerus.json",
+        "_data/morphology_species/apsenterotermes/apsenterotermes-iridipennis.json",
+        "_data/morphology_species/apsenterotermes/apsenterotermes-stenopronos.json",
+        "_data/morphology_species/cristatitermes/cristatitermes-arenicola.json",
+        "_data/morphology_species/cristatitermes/cristatitermes-barretti.json",
+        "_data/morphology_species/cristatitermes/cristatitermes-carinatus.json",
+        "_data/morphology_species/cristatitermes/cristatitermes-pineaformis.json",
+        "_data/morphology_species/cristatitermes/cristatitermes-tutulatus.json",
+        "_data/morphology_species/ephelotermes/ephelotermes-argutus.json",
+        "_data/morphology_species/ephelotermes/ephelotermes-melachoma.json",
+        "_data/morphology_species/ephelotermes/ephelotermes-persimilis.json",
+        "_data/morphology_species/hapsidotermes/hapsidotermes-labellus.json",
+        "_data/morphology_species/hapsidotermes/hapsidotermes-longius.json",
+        "_data/morphology_species/lophotermes/lophotermes-crinitus.json",
+        "_data/morphology_species/lophotermes/lophotermes-leptognathus.json",
+        "_data/morphology_species/lophotermes/lophotermes-parvicornis.json",
+        "_data/morphology_species/lophotermes/lophotermes-pectinatus.json",
+        "_data/morphology_species/lophotermes/lophotermes-pusillus.json",
+        "_data/morphology_species/macrognathotermes/macrognathotermes-prolatus.json",
+        "_data/morphology_species/paracapritermes/paracapritermes-prolixus.json",
+        "_data/morphology_species/paracapritermes/paracapritermes-secundus.json",
+        "_data/morphology_species/saxatilitermes/saxatilitermes-saxatilis.json",
+        "_data/morphology_species/termes/termes-fatalis.json",
+        "_data/morphology_species/xylochomitermes/xylochomitermes-aspinosus.json",
+        "_data/morphology_species/xylochomitermes/xylochomitermes-occidualis.json",
+        "_data/morphology_species/xylochomitermes/xylochomitermes-punctillus.json",
+        "_data/morphology_species/xylochomitermes/xylochomitermes-reductus.json",
+        "_data/morphology_species/xylochomitermes/xylochomitermes-tomentosus.json",
+        "_data/translations_en/morphology_genera/apsenterotermes.json",
+        "_data/translations_en/morphology_genera/cristatitermes.json",
+        "_data/translations_en/morphology_genera/ekphysotermes.json",
+        "_data/translations_en/morphology_genera/hapsidotermes.json",
+        "_data/translations_en/morphology_genera/saxatilitermes.json",
+        "_data/translations_en/morphology_genera/xylochomitermes.json",
+        "_data/translations_en/morphology_species/apsenterotermes/apsenterotermes-aspersus.json",
+        "_data/translations_en/morphology_species/apsenterotermes/apsenterotermes-declinatus.json",
+        "_data/translations_en/morphology_species/apsenterotermes/apsenterotermes-improcerus.json",
+        "_data/translations_en/morphology_species/apsenterotermes/apsenterotermes-iridipennis.json",
+        "_data/translations_en/morphology_species/apsenterotermes/apsenterotermes-stenopronos.json",
+        "_data/translations_en/morphology_species/cristatitermes/cristatitermes-arenicola.json",
+        "_data/translations_en/morphology_species/cristatitermes/cristatitermes-barretti.json",
+        "_data/translations_en/morphology_species/cristatitermes/cristatitermes-carinatus.json",
+        "_data/translations_en/morphology_species/cristatitermes/cristatitermes-pineaformis.json",
+        "_data/translations_en/morphology_species/cristatitermes/cristatitermes-tutulatus.json",
+        "_data/translations_en/morphology_species/ephelotermes/ephelotermes-argutus.json",
+        "_data/translations_en/morphology_species/ephelotermes/ephelotermes-melachoma.json",
+        "_data/translations_en/morphology_species/ephelotermes/ephelotermes-persimilis.json",
+        "_data/translations_en/morphology_species/hapsidotermes/hapsidotermes-labellus.json",
+        "_data/translations_en/morphology_species/hapsidotermes/hapsidotermes-longius.json",
+        "_data/translations_en/morphology_species/lophotermes/lophotermes-crinitus.json",
+        "_data/translations_en/morphology_species/lophotermes/lophotermes-leptognathus.json",
+        "_data/translations_en/morphology_species/lophotermes/lophotermes-parvicornis.json",
+        "_data/translations_en/morphology_species/lophotermes/lophotermes-pectinatus.json",
+        "_data/translations_en/morphology_species/lophotermes/lophotermes-pusillus.json",
+        "_data/translations_en/morphology_species/macrognathotermes/macrognathotermes-prolatus.json",
+        "_data/translations_en/morphology_species/paracapritermes/paracapritermes-prolixus.json",
+        "_data/translations_en/morphology_species/paracapritermes/paracapritermes-secundus.json",
+        "_data/translations_en/morphology_species/saxatilitermes/saxatilitermes-saxatilis.json",
+        "_data/translations_en/morphology_species/termes/termes-fatalis.json",
+        "_data/translations_en/morphology_species/xylochomitermes/xylochomitermes-aspinosus.json",
+        "_data/translations_en/morphology_species/xylochomitermes/xylochomitermes-occidualis.json",
+        "_data/translations_en/morphology_species/xylochomitermes/xylochomitermes-punctillus.json",
+        "_data/translations_en/morphology_species/xylochomitermes/xylochomitermes-reductus.json",
+        "_data/translations_en/morphology_species/xylochomitermes/xylochomitermes-tomentosus.json",
+        "_data/translations_es/morphology_genera/apsenterotermes.json",
+        "_data/translations_es/morphology_genera/cristatitermes.json",
+        "_data/translations_es/morphology_genera/ekphysotermes.json",
+        "_data/translations_es/morphology_genera/hapsidotermes.json",
+        "_data/translations_es/morphology_genera/saxatilitermes.json",
+        "_data/translations_es/morphology_genera/xylochomitermes.json",
+        "_data/translations_es/morphology_species/apsenterotermes/apsenterotermes-aspersus.json",
+        "_data/translations_es/morphology_species/apsenterotermes/apsenterotermes-declinatus.json",
+        "_data/translations_es/morphology_species/apsenterotermes/apsenterotermes-improcerus.json",
+        "_data/translations_es/morphology_species/apsenterotermes/apsenterotermes-iridipennis.json",
+        "_data/translations_es/morphology_species/apsenterotermes/apsenterotermes-stenopronos.json",
+        "_data/translations_es/morphology_species/cristatitermes/cristatitermes-arenicola.json",
+        "_data/translations_es/morphology_species/cristatitermes/cristatitermes-barretti.json",
+        "_data/translations_es/morphology_species/cristatitermes/cristatitermes-carinatus.json",
+        "_data/translations_es/morphology_species/cristatitermes/cristatitermes-pineaformis.json",
+        "_data/translations_es/morphology_species/cristatitermes/cristatitermes-tutulatus.json",
+        "_data/translations_es/morphology_species/ephelotermes/ephelotermes-argutus.json",
+        "_data/translations_es/morphology_species/ephelotermes/ephelotermes-melachoma.json",
+        "_data/translations_es/morphology_species/ephelotermes/ephelotermes-persimilis.json",
+        "_data/translations_es/morphology_species/hapsidotermes/hapsidotermes-labellus.json",
+        "_data/translations_es/morphology_species/hapsidotermes/hapsidotermes-longius.json",
+        "_data/translations_es/morphology_species/lophotermes/lophotermes-crinitus.json",
+        "_data/translations_es/morphology_species/lophotermes/lophotermes-leptognathus.json",
+        "_data/translations_es/morphology_species/lophotermes/lophotermes-parvicornis.json",
+        "_data/translations_es/morphology_species/lophotermes/lophotermes-pectinatus.json",
+        "_data/translations_es/morphology_species/lophotermes/lophotermes-pusillus.json",
+        "_data/translations_es/morphology_species/macrognathotermes/macrognathotermes-prolatus.json",
+        "_data/translations_es/morphology_species/paracapritermes/paracapritermes-prolixus.json",
+        "_data/translations_es/morphology_species/paracapritermes/paracapritermes-secundus.json",
+        "_data/translations_es/morphology_species/saxatilitermes/saxatilitermes-saxatilis.json",
+        "_data/translations_es/morphology_species/termes/termes-fatalis.json",
+        "_data/translations_es/morphology_species/xylochomitermes/xylochomitermes-aspinosus.json",
+        "_data/translations_es/morphology_species/xylochomitermes/xylochomitermes-occidualis.json",
+        "_data/translations_es/morphology_species/xylochomitermes/xylochomitermes-punctillus.json",
+        "_data/translations_es/morphology_species/xylochomitermes/xylochomitermes-reductus.json",
+        "_data/translations_es/morphology_species/xylochomitermes/xylochomitermes-tomentosus.json"
       ],
-      "notes": "access: blocked，仅有 Crossref 元数据 + Google 索引词源 snippet。全文被 CSIRO 订阅墙 + Cloudflare 封锁（Unpaywall is_oa=false）。种加词 tutulatus 具体词源句未取得，仅据拉丁词典释 tutulatus=戴 tutulus（锥形帽/冠）者。",
-      "accessed": "2026-11-07T07:06:03+08:00",
+      "notes": "曾因 CSIRO 订阅墙与 Cloudflare 封锁仅存 Crossref 元数据与词源 snippet（旧说明中的 access: blocked 已过时）；2026-12 经 Internet Archive 获取全文并入库（136 页，270638 字符，pdf-text）。文本由 PDF 抽取，不是排版原貌；正式引用前须核对出版方原文。",
+      "accessed": "2026-12-15T00:57:40+08:00",
       "canonical_key": "doi:10.1071/it9901147",
-      "id": "S0080"
+      "id": "S0080",
+      "library": {
+        "book": "A-revision-of-the-Termes-Capritermes-branch-of-the-Termitinae-in-Australia-(Isop",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T00:46:49",
+        "chunks": [
+          {
+            "chunk": "0001-0136",
+            "txt": "_unpublished/文库/A-revision-of-the-Termes-Capritermes-branch-of-the-Termitinae-in-Australia-(Isop/0001-0136.txt",
+            "chars": 270638,
+            "paragraphs": 4430,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\miller1990.pdf",
+            "sha256": "81c3c9d8f911a2a96b0e2d95caaf246f653791cdff6a64e986b96b8c58f7541a",
+            "bytes": 270639
+          }
+        ]
+      },
+      "file_path": "_unpublished/文库/A-revision-of-the-Termes-Capritermes-branch-of-the-Termitinae-in-Australia-(Isop",
+      "chars": 270638,
+      "publisher": "Invertebrate Taxonomy"
     },
     {
       "title": "New Genera of Termites Related to Subulitermes from the Oriental, Malagasy, and Australian Regions (Isoptera, Termitidae, Nasutitermitinae)",
@@ -17206,25 +17875,25 @@
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1080/002229301317067647",
-      "file_path": "_unpublished/文库/10.1080-002229301317067647",
-      "chars": 1131,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1080-002229301317067647（1131 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "file_path": "_unpublished/文库/A-review-of-the-South-East-Asian-Nasutitermitinae-(Isoptera-Termidae),-with-desc",
+      "chars": 53305,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T00:57:40+08:00",
+      "notes": "全文存于 _unpublished/文库/A-review-of-the-South-East-Asian-Nasutitermitinae-(Isoptera-Termidae),-with-desc（24 页，53305 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
-        "book": "10.1080-002229301317067647",
+        "book": "A-review-of-the-South-East-Asian-Nasutitermitinae-(Isoptera-Termidae),-with-desc",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T00:46:27",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1080-002229301317067647/full.txt",
-            "chars": 1131,
-            "paragraphs": 1,
+            "chunk": "0001-0024",
+            "txt": "_unpublished/文库/A-review-of-the-South-East-Asian-Nasutitermitinae-(Isoptera-Termidae),-with-desc/0001-0024.txt",
+            "chars": 53305,
+            "paragraphs": 854,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1080_002229301317067647-abstract.txt",
-            "sha256": "5baeb53787c013da1250d100636688a0eb4b2e3909372ac5dfbab8c04a5ec39f",
-            "bytes": 1131
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\gathorne-hardy2001.pdf",
+            "sha256": "a07fd3fe01e885483fd0e13ef46e8670400fdb3c00d7c9230c6a15e1a053a241",
+            "bytes": 53640
           }
         ]
       },
@@ -17235,8 +17904,28 @@
       "publisher": "Journal of Natural History",
       "lang": "en",
       "doi": "10.1080/002229301317067647",
-      "used_in": [],
-      "evidence": [],
+      "used_in": [
+        "_data/morphology_species/hirtitermes/hirtitermes-brabazoni.json",
+        "_data/translations_en/morphology_species/hirtitermes/hirtitermes-brabazoni.json",
+        "_data/translations_es/morphology_species/hirtitermes/hirtitermes-brabazoni.json"
+      ],
+      "evidence": [
+        {
+          "quote": "The nasus is broadly conical with more or less straight sides in plan view. The tip of the nasus is sharply tapered towards the small fontanelle.",
+          "locator": "p. 1498, Soldier",
+          "note": "支撑：兵蚁鼻宽圆锥形、端部急尖。"
+        },
+        {
+          "quote": "Worker. Dimorphic. Major worker with brown head capsule and pronotum, minor worker head capsule yellow, pronotum hyaline.",
+          "locator": "p. 1499, Worker",
+          "note": "支撑：工蚁二型，大头与小头工蚁色斑区别。"
+        },
+        {
+          "quote": "Unlike the other two species of Hirtitermes, H. brabazoni has no setae on the dorsal part of the body and only short setae on the sternites.",
+          "locator": "p. 1503, Comparisons",
+          "note": "支撑：种鉴别——背面无刚毛、腹板仅短刚毛。"
+        }
+      ],
       "id": "S0232"
     },
     {
@@ -21935,25 +22624,25 @@
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1163/1876312x-bja10014",
-      "file_path": "_unpublished/文库/10.1163-1876312x-bja10014",
-      "chars": 455,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1163-1876312x-bja10014（455 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "file_path": "_unpublished/文库/Dissimulitermes,-a-new-soldierless-termite-genus-(Blattaria-Isoptera-Termitidae-",
+      "chars": 42959,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T00:57:40+08:00",
+      "notes": "全文存于 _unpublished/文库/Dissimulitermes,-a-new-soldierless-termite-genus-(Blattaria-Isoptera-Termitidae-（16 页，42959 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
-        "book": "10.1163-1876312x-bja10014",
+        "book": "Dissimulitermes,-a-new-soldierless-termite-genus-(Blattaria-Isoptera-Termitidae-",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T00:46:43",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1163-1876312x-bja10014/full.txt",
-            "chars": 455,
-            "paragraphs": 1,
+            "chunk": "0001-0016",
+            "txt": "_unpublished/文库/Dissimulitermes,-a-new-soldierless-termite-genus-(Blattaria-Isoptera-Termitidae-/0001-0016.txt",
+            "chars": 42959,
+            "paragraphs": 610,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1163_1876312x-bja10014-abstract.txt",
-            "sha256": "4b1f2f93620b4e98fcd6ea607e9bf7ef29126bfde8e9e3c3bc0dec70f8c8a269",
-            "bytes": 455
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\constantini2020.pdf",
+            "sha256": "1e15870ce782c1a6a7490fac79b49ab429aacc344fc92df6029d2f3215ac2915",
+            "bytes": 43453
           }
         ]
       },
@@ -21967,8 +22656,41 @@
       "publisher": "Insect Systematics & Evolution",
       "lang": "en",
       "doi": "10.1163/1876312x-bja10014",
-      "used_in": [],
-      "evidence": [],
+      "used_in": [
+        "_data/morphology_genera/dissimulitermes.json",
+        "_data/morphology_species/dissimulitermes/dissimulitermes-invisibilis.json",
+        "_data/translations_en/morphology_genera/dissimulitermes.json",
+        "_data/translations_en/morphology_species/dissimulitermes/dissimulitermes-invisibilis.json",
+        "_data/translations_es/morphology_genera/dissimulitermes.json",
+        "_data/translations_es/morphology_species/dissimulitermes/dissimulitermes-invisibilis.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Type-species. Dissimulitermes invisibilis sp. nov.",
+          "locator": "p. 415, genus",
+          "note": "支撑：Dissimulitermes 属模为 D. invisibilis。"
+        },
+        {
+          "quote": "Dehiscent organs conspicuous, forming two distinctly organized masses, visible in their full form only in vivo (Fig. 2A, arrow), becoming invisible after preservation in alcohol (Fig. 1F).",
+          "locator": "p. 417, genus description, Worker",
+          "note": "支撑：工蚁脱垂器官活体可见、酒精固定后隐没。"
+        },
+        {
+          "quote": "enteric valve (P2) armed (Fig. 3A–C) with a bilateral symmetry, armed portion with six plates (Fig. 3A, B);",
+          "locator": "p. 417, genus description, Worker",
+          "note": "支撑：肠瓣具 6 块板、双侧对称。"
+        },
+        {
+          "quote": "Dissimulitermes diverge from these two genera by the presence of dehiscent organs that vanish when fixed in ethanol.",
+          "locator": "p. 421, Comparisons",
+          "note": "支撑：属鉴别——脱垂器官在乙醇中消失，区别于 Grigiotermes 与 Patawatermes。"
+        },
+        {
+          "quote": "Type-locality. BRAZIL. Espírito Santo: Santa Teresa, Reserva Biológica de Augusto Ruschi, 19.9078S, 40.5414W.",
+          "locator": "p. 421, species type material",
+          "note": "支撑：种模式产地（巴西 Espírito Santo）。"
+        }
+      ],
       "id": "S0322"
     },
     {
@@ -22621,25 +23343,25 @@
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1111/j.1365-3113.1975.tb00013.x",
-      "file_path": "_unpublished/文库/10.1111-j.1365-3113.1975.tb00013.x",
-      "chars": 993,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1111-j.1365-3113.1975.tb00013.x（993 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "file_path": "_unpublished/文库/The-systematic-position-of-Kaudernitermes-gen.n.-(Isoptera-Termitidae,-Nasutiter",
+      "chars": 34079,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T00:57:40+08:00",
+      "notes": "全文存于 _unpublished/文库/The-systematic-position-of-Kaudernitermes-gen.n.-(Isoptera-Termitidae,-Nasutiter（12 页，34079 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
-        "book": "10.1111-j.1365-3113.1975.tb00013.x",
+        "book": "The-systematic-position-of-Kaudernitermes-gen.n.-(Isoptera-Termitidae,-Nasutiter",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T00:46:42",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1111-j.1365-3113.1975.tb00013.x/full.txt",
-            "chars": 993,
-            "paragraphs": 1,
+            "chunk": "0001-0012",
+            "txt": "_unpublished/文库/The-systematic-position-of-Kaudernitermes-gen.n.-(Isoptera-Termitidae,-Nasutiter/0001-0012.txt",
+            "chars": 34079,
+            "paragraphs": 454,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1111_j.1365-3113.1975.tb00013.x-abstract.txt",
-            "sha256": "fcb15d96db7d758c42e09688aecafc089915caaecb03c55fc188e9c97feb94ce",
-            "bytes": 997
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\sands1975.pdf",
+            "sha256": "011d3295a518ce9f31fbb2163e761e83019bb15033bdb3c9e26b774d359b130a",
+            "bytes": 34169
           }
         ]
       },
@@ -22652,13 +23374,31 @@
       "lang": "en",
       "doi": "10.1111/j.1365-3113.1975.tb00013.x",
       "used_in": [
-        "_data/taxon_literature.json"
+        "_data/morphology_genera/kaudernitermes.json",
+        "_data/taxon_literature.json",
+        "_data/translations_en/morphology_genera/kaudernitermes.json",
+        "_data/translations_es/morphology_genera/kaudernitermes.json"
       ],
       "evidence": [
         {
           "quote": "The well‐known theory that termitophilous staphylinid beetles mimic their termite hosts has led to a reassessment of relationships between two termites, Fulleritermes contractus and Nasutitermes kaudernianus. The latter species was found to belong to a new monotypic genus, Kaudernitermes, of the constricted‐headed group of Nasutitermitinae. This Malagasy genus is most closely related to Leptomyxotermes and Fulleritermes of the Ethiopian fauna and Bulbitermes of the Indomalayan. It is diagnosed and a lectotype designated for Kaudernitermes kaudernianus comb.n. New measurements of its associated termitophile Spirachthodes madecassus and of the young stages of many Nasutitermitinae have led to more exact comparisons between supposed beetle mimics and their putative models among different instars of host species. These, with new observations of structural details, give rise to a theory that modes of mimicry and colony integration in the beetles may have followed diverging pathways.",
           "locator": "摘要（full.txt，abstract-no-oa）",
           "note": "支撑：Kaudernitermes 新属建立、与富勒白蚁属（Fulleritermes）等的亲缘、选模与客居甲虫；仅有摘要，未读全文"
+        },
+        {
+          "quote": "Monomorphic. Nose weakly conical, wider near base (fig. 5). Vestigial mandibles with well-developed points.",
+          "locator": "p. 190 (Kaudernitermes generic diagnosis, soldier)",
+          "note": "支撑：Kaudernitermes 属兵蚁单型、鼻弱圆锥形及退化上颚特征。"
+        },
+        {
+          "quote": "Kaudernitermes is separated from Nasutitermes by virtue of the worker mandibles, which differ markedly from those found in the type-species of Nasutitermes and other species closely related to it.",
+          "locator": "p. 191 (Kaudernitermes generic diagnosis, worker)",
+          "note": "支撑：Kaudernitermes 以工蚁上颚与 Nasutitermes 分开。"
+        },
+        {
+          "quote": "Imago. Unknown.",
+          "locator": "p. 190 (Kaudernitermes generic diagnosis)",
+          "note": "支撑：该属有翅成虫未知。"
         }
       ],
       "id": "S0335"
@@ -25653,24 +26393,24 @@
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1111/syen.12486",
       "file_path": "_unpublished/文库/10.1111-syen.12486",
-      "chars": 1871,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-21T21:21:19+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1111-syen.12486（1871 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "chars": 102042,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-14T23:39:29+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1111-syen.12486（32 页，102042 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.1111-syen.12486",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-14T23:33:50",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1111-syen.12486/full.txt",
-            "chars": 1871,
-            "paragraphs": 1,
+            "chunk": "0001-0032",
+            "txt": "_unpublished/文库/10.1111-syen.12486/0001-0032.txt",
+            "chars": 102042,
+            "paragraphs": 1165,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1111_syen.12486-abstract.txt",
-            "sha256": "85b035d7ee9295a54e6886b909c09d76759ba1302e0311e86b06f482fe836f77",
-            "bytes": 1889
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\RomeroArias_et_al_2021_Apolemotermes_Koutabatermes.pdf",
+            "sha256": "631e0d17bc2e400d372907880a9863c8a951bfcbfa19487191b081096d5840c2",
+            "bytes": 102377
           }
         ]
       },
@@ -25688,11 +26428,22 @@
       "publisher": "Systematic Entomology",
       "lang": "en",
       "doi": "10.1111/syen.12486",
-      "fulltext_status": "abstract-download-failed",
       "used_in": [
+        "_data/morphology_genera/apolemotermes.json",
+        "_data/morphology_genera/koutabatermes.json",
+        "_data/morphology_species/apolemotermes/apolemotermes-fodiens.json",
+        "_data/morphology_species/koutabatermes/koutabatermes-spinifer.json",
         "_data/taxon_literature/genus/apolemotermes.json",
         "_data/taxon_literature/genus/koutabatermes.json",
-        "_data/taxon_literature/subfamily/apicotermitinae.json"
+        "_data/taxon_literature/subfamily/apicotermitinae.json",
+        "_data/translations_en/morphology_genera/apolemotermes.json",
+        "_data/translations_en/morphology_genera/koutabatermes.json",
+        "_data/translations_en/morphology_species/apolemotermes/apolemotermes-fodiens.json",
+        "_data/translations_en/morphology_species/koutabatermes/koutabatermes-spinifer.json",
+        "_data/translations_es/morphology_genera/apolemotermes.json",
+        "_data/translations_es/morphology_genera/koutabatermes.json",
+        "_data/translations_es/morphology_species/apolemotermes/apolemotermes-fodiens.json",
+        "_data/translations_es/morphology_species/koutabatermes/koutabatermes-spinifer.json"
       ],
       "evidence": [
         {
@@ -25709,9 +26460,25 @@
           "quote": "Biogeographic reconstructions revealed two dispersal events out of Africa, one to the Oriental realm and one to the Neotropical realm.",
           "locator": "第 1 行 / full.txt",
           "note": "支撑：两次走出非洲"
+        },
+        {
+          "quote": "Etymology: Latin spinifer, bearing spines, referring to the enteric valve armature of the worker.",
+          "locator": "p. 12, Koutabatermes spinifer",
+          "note": "支撑：具刺库塔巴白蚁种名含义"
+        },
+        {
+          "quote": "Diagnosis.  The general configuration of the worker digestive tube (Fig. 5), characterized by a \nmixed segment with the mesenteric part on the inner side of the gut loop and a long P1, corresponds to the \nusual pattern of soldierless Apicotermitinae. The mixed segment is rather long, about twice the width of \nthe mesenteron, slightly thickened but without distinct bulge at the end of its mesenteric part. The gizzard \nfeatures five weakly developed pulvilli (Fig. 6A). The enteric valve armature comprises six subequal \nbroadly reticulated pads with almost parallel sides, ending rather abruptly at the entrance of P3. They \nshow a faint crescent-shaped thickening at their base (Fig. 6B).",
+          "locator": "p. 13, Apolemotermes diagnosis",
+          "note": "支撑：和平白蚁属鉴别与消化道特征"
+        },
+        {
+          "quote": "Worker. Monomorphic, very small, with elongated body. Head and body covered by numerous short, \nerect setae, about 0.04 mm long. Head capsule pale yellow, remainder of the body and appendages \nwhitish. Fore tibia with two developed spurs, external one vestigial. Enteric valve pads subequal —the \nshortest ones about ¾ the length of the longest ones— with almost parallel sides, distal edge slightly \nconvex.",
+          "locator": "p. 14, Apolemotermes fodiens",
+          "note": "支撑：挖掘和平白蚁工蚁形态与量度"
         }
       ],
-      "id": "S0393"
+      "id": "S0393",
+      "license": "unknown"
     },
     {
       "title": "Genetic variability of the soil‐feeding termite Labiotermes labralis (Termitidae, Nasutitermitinae) in the Amazonian primary forest and remnant patches",
@@ -26371,25 +27138,25 @@
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1071/is16089",
-      "file_path": "_unpublished/文库/10.1071-is16089",
-      "chars": 1323,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-23T02:37:15+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1071-is16089（1323 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "file_path": "_unpublished/文库/Mitochondrial-and-chemical-profiles-reveal-a-new-genus-and-species-of-Neotropica",
+      "chars": 67608,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T00:57:40+08:00",
+      "notes": "全文存于 _unpublished/文库/Mitochondrial-and-chemical-profiles-reveal-a-new-genus-and-species-of-Neotropica（12 页，67608 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
-        "book": "10.1071-is16089",
+        "book": "Mitochondrial-and-chemical-profiles-reveal-a-new-genus-and-species-of-Neotropica",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T00:46:29",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1071-is16089/full.txt",
-            "chars": 1323,
-            "paragraphs": 1,
+            "chunk": "0001-0012",
+            "txt": "_unpublished/文库/Mitochondrial-and-chemical-profiles-reveal-a-new-genus-and-species-of-Neotropica/0001-0012.txt",
+            "chars": 67608,
+            "paragraphs": 686,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1071_is16089-abstract.txt",
-            "sha256": "6c21b4e4f44de4d79497c4685cef2bf0103f3ab2ae0b5bb935377863a7555619",
-            "bytes": 1323
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\hellemans2017.pdf",
+            "sha256": "a377373ecf8fc715e87aad2b0cd7e6c80e13003263625a74ff52f2d36a363c1a",
+            "bytes": 68109
           }
         ]
       },
@@ -26405,9 +27172,15 @@
       "lang": "en",
       "doi": "10.1071/is16089",
       "used_in": [
+        "_data/morphology_genera/palmitermes.json",
+        "_data/morphology_species/palmitermes/palmitermes-impostor.json",
         "_data/taxon_literature/genus/cavitermes.json",
         "_data/taxon_literature/genus/palmitermes.json",
-        "_data/taxon_literature/species/palmitermes-impostor.json"
+        "_data/taxon_literature/species/palmitermes-impostor.json",
+        "_data/translations_en/morphology_genera/palmitermes.json",
+        "_data/translations_en/morphology_species/palmitermes/palmitermes-impostor.json",
+        "_data/translations_es/morphology_genera/palmitermes.json",
+        "_data/translations_es/morphology_species/palmitermes/palmitermes-impostor.json"
       ],
       "evidence": [
         {
@@ -26419,6 +27192,36 @@
           "quote": "The sister-group relationship between Palmitermes and Cavitermes was confirmed by a phylogenetic reconstruction based on full mitochondrial genome sequences as well as by the comparison of the profiles of cuticular hydrocarbons of workers with those of related taxa",
           "locator": "摘要 / full.txt",
           "note": "支撑：全线粒体基因组与表皮碳氢化合物支持与腔白蚁属姐妹群"
+        },
+        {
+          "quote": "Type species: Palmitermes impostor Hellemans & Roisin, described below.",
+          "locator": "p. 398, genus description",
+          "note": "支撑：Palmitermes 属模为 P. impostor。"
+        },
+        {
+          "quote": "Palmitermes soldiers can be easily distinguished from other Neotropical genera of symmetrical snappers except Termes.",
+          "locator": "p. 399, Diagnosis",
+          "note": "支撑：属鉴别——兵蚁与 Termes 等新热带对称弹击型属的区别。"
+        },
+        {
+          "quote": "The apical tooth is more elongated and the left mandibular index is much higher in Palmitermes (>2.5) than in Termes (<2: Mathews 1977).",
+          "locator": "p. 399, Diagnosis",
+          "note": "支撑：工蚁左颚指数 >2.5，区别于 Termes（<2）。"
+        },
+        {
+          "quote": "Head rectangular with a prominent dorsally humped conical frontal process ending in a tiny tip slightly curved upwards and crowned with small bristles.",
+          "locator": "p. 401, species description, Soldier",
+          "note": "支撑：种兵蚁额突与头部形态。"
+        },
+        {
+          "quote": "Enteric valve armature composed of six cushions of varying size bearing 2–8 sclerotised spines along one median line.",
+          "locator": "p. 401, species description, Worker",
+          "note": "支撑：种工蚁肠瓣装置 6 个垫、每垫 2–8 刺。"
+        },
+        {
+          "quote": "Thespecies name ‘impostor’ refers to the frequent confusion with C. tuberosus and the T. fatalis species complex during ﬁeld collection.",
+          "locator": "p. 402, Etymology",
+          "note": "支撑：种名含义（野外采集时与 C. tuberosus、T. fatalis 种团混淆）。"
         }
       ],
       "id": "S0407"
@@ -51764,6 +52567,610 @@
       "accessed": "2026-12-14T04:08:59+08:00",
       "canonical_key": "url:https://api.checklistbank.org/dataset/317064",
       "id": "S0837"
+    },
+    {
+      "title": "Divinotermes (Isoptera, Termitidae, Termitinae), a New Genus from South America",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "url:https://carrijo.wdfiles.com/local--files/public/Carrijo%20%26%20Cancello.%202011.%20Divinotermes.pdf",
+      "file_path": "_unpublished/文库/Divinotermes-2011-Carrijo-Cancello",
+      "chars": 36476,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-14T23:39:29+08:00",
+      "notes": "全文存于 _unpublished/文库/Divinotermes-2011-Carrijo-Cancello（20 页，36476 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Divinotermes-2011-Carrijo-Cancello",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T23:33:41",
+        "chunks": [
+          {
+            "chunk": "0001-0020",
+            "txt": "_unpublished/文库/Divinotermes-2011-Carrijo-Cancello/0001-0020.txt",
+            "chars": 36476,
+            "paragraphs": 569,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\Carrijo_Cancello_2011_Divinotermes.pdf",
+            "sha256": "f55a3829f9603310343b721935e9d3127a831c5a5cb6c09ac68583f29170bf81",
+            "bytes": 36769
+          }
+        ]
+      },
+      "authors": [
+        "Tiago Fernandes Carrijo",
+        "Eliana Marques Cancello"
+      ],
+      "year": 2011,
+      "publisher": "Sociobiology",
+      "lang": "en",
+      "license": "unknown",
+      "url": "https://carrijo.wdfiles.com/local--files/public/Carrijo%20%26%20Cancello.%202011.%20Divinotermes.pdf",
+      "used_in": [
+        "_data/morphology_genera/divinotermes.json",
+        "_data/morphology_species/divinotermes/divinotermes-allognathus.json",
+        "_data/morphology_species/divinotermes/divinotermes-digitatus.json",
+        "_data/morphology_species/divinotermes/divinotermes-tuberculatus.json",
+        "_data/translations_en/morphology_genera/divinotermes.json",
+        "_data/translations_en/morphology_species/divinotermes/divinotermes-allognathus.json",
+        "_data/translations_en/morphology_species/divinotermes/divinotermes-digitatus.json",
+        "_data/translations_en/morphology_species/divinotermes/divinotermes-tuberculatus.json",
+        "_data/translations_es/morphology_genera/divinotermes.json",
+        "_data/translations_es/morphology_species/divinotermes/divinotermes-allognathus.json",
+        "_data/translations_es/morphology_species/divinotermes/divinotermes-digitatus.json",
+        "_data/translations_es/morphology_species/divinotermes/divinotermes-tuberculatus.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Type-species: Spinitermes allognathus Mathews, 1977",
+          "locator": "p. 539",
+          "note": "支撑：迪维努白蚁属模式种"
+        },
+        {
+          "quote": "Worker (Figs. 8-11). Head capsule rounded with inconspicuous fontanelle.",
+          "locator": "p. 546, Worker",
+          "note": "支撑：工蚁头壳与囟门特征"
+        },
+        {
+          "quote": "Finally, the enteric valve of Divinotermes has six cushions all armed with long \nspines and two being forked (Fig. 11B), while in Spinitermes, Cavitermes and \nTermes these cushions are armed with few spines; Dihoplotermes have also \nthe six cushions, but none of the cushions are forked.",
+          "locator": "p. 549, Comparisons",
+          "note": "支撑：肠瓣 6 个 cushion、2 个叉状，区别于近缘属"
+        }
+      ],
+      "id": "S0838"
+    },
+    {
+      "title": "Batillitermes monachus (Isoptera: Termitidae: Termitinae), a new termite genus and species from southern Africa",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.10520/aja10213589_132",
+      "file_path": "_unpublished/文库/10.10520-AJA10213589_132",
+      "chars": 15849,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-14T23:39:29+08:00",
+      "notes": "全文存于 _unpublished/文库/10.10520-AJA10213589_132（4 页，15849 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "10.10520-AJA10213589_132",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T23:33:48",
+        "chunks": [
+          {
+            "chunk": "0001-0004",
+            "txt": "_unpublished/文库/10.10520-AJA10213589_132/0001-0004.txt",
+            "chars": 15849,
+            "paragraphs": 156,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\lit40\\batillitermes_uys1994.pdf",
+            "sha256": "5bcfdaabb5b7a5be5a56c96d1a0aea292e150d91d9cc0d95be97be82ef3636a2",
+            "bytes": 15849
+          }
+        ]
+      },
+      "authors": [
+        "V. M. Uys"
+      ],
+      "year": 1994,
+      "publisher": "African Entomology",
+      "lang": "en",
+      "license": "unknown",
+      "doi": "10.10520/AJA10213589_132",
+      "used_in": [
+        "_data/morphology_genera/batillitermes.json",
+        "_data/morphology_species/batillitermes/batillitermes-monachus.json",
+        "_data/translations_en/morphology_genera/batillitermes.json",
+        "_data/translations_en/morphology_species/batillitermes/batillitermes-monachus.json",
+        "_data/translations_es/morphology_genera/batillitermes.json",
+        "_data/translations_es/morphology_species/batillitermes/batillitermes-monachus.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Type species: Batillitermes monachus sp.n.",
+          "locator": "p. 53, genus diagnosis",
+          "note": "支撑：铲白蚁属模式种"
+        },
+        {
+          "quote": "The unusual shape of the dypeus, which forms a \nsubquadrangular lobe over the mandibular base, \nshould distinguish Batillitermes from other ter-\nmitine genera. The genus is also easily recognized \nby the curvature of the soldier mandible in profile, \na character which is unique to Batillitermes and \ndistinguishes it from all known termite genera \n(Sands, pers. comm.).",
+          "locator": "p. 55, Discussion",
+          "note": "支撑：属级鉴别特征（唇基叶片与兵蚁上颚侧面弯曲）"
+        },
+        {
+          "quote": "Enteric valve (Fig. 9) with principal \ncushions all the same length, presenting symmetry \nof the sixth order, elongate, their lateral margins \nconverging gradually towards valve opening, \ncushions furnished with numerous straight to \ncurved, evenly tapered spines;",
+          "locator": "p. 55, Worker intestine",
+          "note": "支撑：工蚁肠瓣六阶对称、等长主 cushion 与刺"
+        }
+      ],
+      "id": "S0839"
+    },
+    {
+      "title": "Description et affinités de deux nouveaux genres d'Amitermitinæ (Isoptera, Termitidæ)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1007/bf02222393",
+      "file_path": "_unpublished/文库/Description-et-affinités-de-deux-nouveaux-genres-d'Amitermitinæ-(Isoptera,-Termi",
+      "chars": 40750,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T00:57:40+08:00",
+      "notes": "全文存于 _unpublished/文库/Description-et-affinités-de-deux-nouveaux-genres-d'Amitermitinæ-(Isoptera,-Termi（17 页，40750 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Description-et-affinités-de-deux-nouveaux-genres-d'Amitermitinæ-(Isoptera,-Termi",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T00:46:30",
+        "chunks": [
+          {
+            "chunk": "0001-0017",
+            "txt": "_unpublished/文库/Description-et-affinités-de-deux-nouveaux-genres-d'Amitermitinæ-(Isoptera,-Termi/0001-0017.txt",
+            "chars": 40750,
+            "paragraphs": 747,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\noirot1966.pdf",
+            "sha256": "0a3647e0d415a259994b4c7f9f5e6dd3ee4a95db44213bce893b95d1905106e2",
+            "bytes": 40750
+          }
+        ]
+      },
+      "authors": [
+        "Noirot C."
+      ],
+      "year": 1966,
+      "publisher": "Insectes Sociaux",
+      "lang": "fr",
+      "doi": "10.1007/BF02222393",
+      "used_in": [
+        "_data/morphology_genera/eburnitermes.json",
+        "_data/morphology_genera/pseudhamitermes.json",
+        "_data/morphology_species/eburnitermes/eburnitermes-grassei.json",
+        "_data/morphology_species/pseudhamitermes/pseudhamitermes-khmerensis.json",
+        "_data/translations_en/morphology_genera/eburnitermes.json",
+        "_data/translations_en/morphology_genera/pseudhamitermes.json",
+        "_data/translations_en/morphology_species/eburnitermes/eburnitermes-grassei.json",
+        "_data/translations_en/morphology_species/pseudhamitermes/pseudhamitermes-khmerensis.json",
+        "_data/translations_es/morphology_genera/eburnitermes.json",
+        "_data/translations_es/morphology_genera/pseudhamitermes.json",
+        "_data/translations_es/morphology_species/eburnitermes/eburnitermes-grassei.json",
+        "_data/translations_es/morphology_species/pseudhamitermes/pseudhamitermes-khmerensis.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Antennes de 14 articles. Glande frontale bien d6velopp~e, fontanelle entour~e de quelques soies.",
+          "locator": "p. 329, genre Pseudhamitermes, Soldats",
+          "note": "支撑：Pseudhamitermes 兵蚁触角 14 节、额腺发达、囟周围有少数刚毛。"
+        },
+        {
+          "quote": "Mandibules ~t dent apicate nettement plus d6velopp~e que la premiere marginale.",
+          "locator": "p. 329, genre Pseudhamitermes, Ouvriers",
+          "note": "支撑：Pseudhamitermes 工蚁上颚端齿明显较第 1 缘齿发达。"
+        },
+        {
+          "quote": "Grand soldat (fig. 1). -- T~te brun jaun~tre, un peu plus claire en dessous.",
+          "locator": "p. 330, Pseudhamitermes khmerensis, Grand soldat",
+          "note": "支撑：Pseudhamitermes khmerensis 大兵蚁头色黄褐、下方略淡。"
+        },
+        {
+          "quote": "Petit soldat (fig. 3). -- Diff~re du grand soldat par les caract~res suivants : bords latGraux de la t~te convergeafit assez r~guli~rement vers l'avant; t~te rue de profil moins ~paisse, front non inclin6 vers l'avant, glande frontale moins large, mandibules un peu plus gr~les, post-mentum (fig. 2) faiblement ~largi vers sort tiers ant~rieur.",
+          "locator": "p. 331, Pseudhamitermes khmerensis, Petit soldat",
+          "note": "支撑：小兵蚁与大兵蚁的鉴别特征。"
+        },
+        {
+          "quote": "Soldat. -- TSte allong~e, 'h bords parall~les, fontanelle h peine dis- tinete, dans une l~g~re ddpression; rue de profil, la t~te est assez ~paisse, fortement bomb~e ventralement.",
+          "locator": "p. 336, genre Eburnitermes, Soldat",
+          "note": "支撑：Eburnitermes 兵蚁头延长、两侧平行、囟不明显、侧面腹面强隆起。"
+        },
+        {
+          "quote": "Ouvrier. -- Mandibules ressemblant beaucoup h celles d'Eurytermes; mais la dent apicale est un peu plus grande que la premiere marginale pour les deux mandibules; mandibule droite marquee par la r~duction de la 2 ~ dent marginale, repr~sent~e par un mamelon obtus.",
+          "locator": "p. 337, genre Eburnitermes, Ouvrier",
+          "note": "支撑：Eburnitermes 工蚁上颚似 Eurytermes，右上颚第 2 缘齿退化为钝瘤突。"
+        },
+        {
+          "quote": "Eburnitermes grassel n. sp. -- Soldat (fig. 6). -- T~te d'un brun rouge~tre, assez clair, devenant jaunStre en.avant et sur la face ven- trale.",
+          "locator": "p. 337, Eburnitermes grassei, Soldat",
+          "note": "支撑：Eburnitermes grassei 兵蚁头色红褐、向前腹面变黄。"
+        },
+        {
+          "quote": "Mandi,bules (fig. 7) du type Elzrytermes, mais avec dent apicale un peu plus longue que la premi6re dent marginale; deuxi6me dent marginale de la mandibule droite r~duite, sous forme d'une saillie tr6s obtuse.",
+          "locator": "p. 340, Eburnitermes grassei, Ouvrier",
+          "note": "支撑：Eburnitermes grassei 工蚁上颚 Eurytermes 型及右上颚第 2 缘齿特征。"
+        }
+      ],
+      "id": "S0840"
+    },
+    {
+      "title": "Two new termites (Isoptera) from the United Republic of Cameroon",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1111/j.1365-3113.1977.tb00364.x",
+      "file_path": "_unpublished/文库/Two-new-termites-(Isoptera)-from-the-United-Republic-of-Cameroon",
+      "chars": 32980,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T00:57:40+08:00",
+      "notes": "全文存于 _unpublished/文库/Two-new-termites-(Isoptera)-from-the-United-Republic-of-Cameroon（10 页，32980 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Two-new-termites-(Isoptera)-from-the-United-Republic-of-Cameroon",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T00:46:40",
+        "chunks": [
+          {
+            "chunk": "0001-0010",
+            "txt": "_unpublished/文库/Two-new-termites-(Isoptera)-from-the-United-Republic-of-Cameroon/0001-0010.txt",
+            "chars": 32980,
+            "paragraphs": 428,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\collins1977.pdf",
+            "sha256": "2d6acd963195ba1dccedf9176e12faee54399f2331d1badb1a24ba2870c0c3c6",
+            "bytes": 32980
+          }
+        ]
+      },
+      "authors": [
+        "Collins N. M."
+      ],
+      "year": 1977,
+      "publisher": "Systematic Entomology",
+      "lang": "en",
+      "doi": "10.1111/j.1365-3113.1977.tb00364.x",
+      "used_in": [
+        "_data/morphology_genera/machadotermes.json",
+        "_data/morphology_genera/phoxotermes.json",
+        "_data/morphology_species/machadotermes/machadotermes-rigidus.json",
+        "_data/morphology_species/phoxotermes/phoxotermes-cerberus.json",
+        "_data/translations_en/morphology_genera/machadotermes.json",
+        "_data/translations_en/morphology_genera/phoxotermes.json",
+        "_data/translations_en/morphology_species/machadotermes/machadotermes-rigidus.json",
+        "_data/translations_en/morphology_species/phoxotermes/phoxotermes-cerberus.json",
+        "_data/translations_es/morphology_genera/machadotermes.json",
+        "_data/translations_es/morphology_genera/phoxotermes.json",
+        "_data/translations_es/morphology_species/machadotermes/machadotermes-rigidus.json",
+        "_data/translations_es/morphology_species/phoxotermes/phoxotermes-cerberus.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Type-species Phoxotermes cerberus sp.n .",
+          "locator": "p. 95, Phoxotermes, new genus",
+          "note": "支撑：Phoxotermes 的模式种为 Phoxotermes cerberus。"
+        },
+        {
+          "quote": "Head rectangular, sides nearly parallel, slight indentations at antennal sockets.",
+          "locator": "p. 95, Phoxotermes, Soldier",
+          "note": "支撑：Phoxotermes 兵蚁头矩形、两侧近平行。"
+        },
+        {
+          "quote": "The enteric valve, invaginated into the second proctodaeal segment, is triradially symetrical, with six lobes alternately large and small (Fig. 16).",
+          "locator": "p. 96, Phoxotermes, Worker",
+          "note": "支撑：Phoxotermes 工蚁肠瓣三辐射对称、6 个大小交替的叶。"
+        },
+        {
+          "quote": "Head yellowish posteriorly, becoming browner anteriorly ; small scattered bristles becoming more concentrated on and around tip of frontal projection; postmentum glabrous.",
+          "locator": "p. 96, Phoxotermes cerberus, Soldier",
+          "note": "支撑：Phoxotermes cerberus 兵蚁头色及额突起毛被、后颏无毛。"
+        },
+        {
+          "quote": "Head creamy-white with scattered brown bristles. Mandibles darker becoming brown on cutting edges.",
+          "locator": "p. 96, Phoxotermes cerberus, Worker",
+          "note": "支撑：Phoxotermes cerberus 工蚁头乳白色及上颚切缘色。"
+        },
+        {
+          "quote": "The generic name Phoxotermes is from the Greek, phoxos: pointed.",
+          "locator": "p. 98, Phoxotermes cerberus, Specimens studied",
+          "note": "支撑：Phoxotermes 属名词源。"
+        },
+        {
+          "quote": "Type-species: Machadotermes inflatus Weidner 1974",
+          "locator": "p. 98, Machadotermes",
+          "note": "支撑：Machadotermes 的模式种。"
+        },
+        {
+          "quote": "Pleural sclerites of prothorax strengthened and fused to pronotum, forming buttress-like props between pronotum and coxae.",
+          "locator": "p. 99, Machadotermes, Soldier",
+          "note": "支撑：Machadotermes 兵蚁前胸侧板加厚并与前胸背板愈合形成支撑。"
+        },
+        {
+          "quote": "Malpighian tubules joining mesenteron separately without basal ampullae in two pairs, near junction with proctodaeum.",
+          "locator": "p. 99, Machadotermes, Worker",
+          "note": "支撑：Machadotermes 工蚁马氏管成 2 对、无基部壶腹。"
+        },
+        {
+          "quote": "Head-width 1.75-1.85 mm. Head-length to base of mandibles 2.20-2.40 mm. Postmentum with no or very few setae. Head chestnut brown fading to ferruginous brown.",
+          "locator": "p. 100, Key to the species of Machadotermes, Soldier",
+          "note": "支撑：Machadotermes rigidus 兵蚁检索表鉴别特征与度量。"
+        },
+        {
+          "quote": "Head almost white. Maxillae robust with diagonal row of bristles on outside edge of stipes.",
+          "locator": "p. 103, Machadotermes rigidus, Worker",
+          "note": "支撑：Machadotermes rigidus 工蚁头近白色及下颚特征。"
+        },
+        {
+          "quote": "Enteric valve bilaterally symmetrical (Fig. 17) with sixlobes of three different sizes.",
+          "locator": "p. 104, Machadotermes rigidus, Worker",
+          "note": "支撑：Machadotermes rigidus 工蚁肠瓣两侧对称、6 叶 3 种大小。"
+        }
+      ],
+      "id": "S0841"
+    },
+    {
+      "title": "New genera and species of soil feeding termites (Isoptera: Termitidae) from African savannas",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1080/00222939500770641",
+      "file_path": "_unpublished/文库/New-genera-and-species-of-soil-feeding-termites-(Isoptera-Termitidae)-from-Afric",
+      "chars": 119571,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T00:57:40+08:00",
+      "notes": "全文存于 _unpublished/文库/New-genera-and-species-of-soil-feeding-termites-(Isoptera-Termitidae)-from-Afric（34 页，119571 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "New-genera-and-species-of-soil-feeding-termites-(Isoptera-Termitidae)-from-Afric",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T00:46:45",
+        "chunks": [
+          {
+            "chunk": "0001-0034",
+            "txt": "_unpublished/文库/New-genera-and-species-of-soil-feeding-termites-(Isoptera-Termitidae)-from-Afric/0001-0034.txt",
+            "chars": 119571,
+            "paragraphs": 1395,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\sands1995.pdf",
+            "sha256": "81d56ce6ef06df527912ea88728e4ca40dd299dad3d5643819f526ef1ea99805",
+            "bytes": 119590
+          }
+        ]
+      },
+      "authors": [
+        "Sands W. A."
+      ],
+      "year": 1995,
+      "publisher": "Journal of Natural History",
+      "lang": "en",
+      "doi": "10.1080/00222939500770641",
+      "used_in": [
+        "_data/morphology_genera/enetotermes.json",
+        "_data/morphology_genera/okavangotermes.json",
+        "_data/morphology_genera/trapellitermes.json",
+        "_data/morphology_species/batillitermes/batillitermes-clypeatus.json",
+        "_data/morphology_species/enetotermes/enetotermes-bembicoides.json",
+        "_data/morphology_species/okavangotermes/okavangotermes-guineensis.json",
+        "_data/morphology_species/trapellitermes/trapellitermes-loxomastax.json",
+        "_data/translations_en/morphology_genera/enetotermes.json",
+        "_data/translations_en/morphology_genera/okavangotermes.json",
+        "_data/translations_en/morphology_genera/trapellitermes.json",
+        "_data/translations_en/morphology_species/batillitermes/batillitermes-clypeatus.json",
+        "_data/translations_en/morphology_species/enetotermes/enetotermes-bembicoides.json",
+        "_data/translations_en/morphology_species/okavangotermes/okavangotermes-guineensis.json",
+        "_data/translations_en/morphology_species/trapellitermes/trapellitermes-loxomastax.json",
+        "_data/translations_es/morphology_genera/enetotermes.json",
+        "_data/translations_es/morphology_genera/okavangotermes.json",
+        "_data/translations_es/morphology_genera/trapellitermes.json",
+        "_data/translations_es/morphology_species/batillitermes/batillitermes-clypeatus.json",
+        "_data/translations_es/morphology_species/enetotermes/enetotermes-bembicoides.json",
+        "_data/translations_es/morphology_species/okavangotermes/okavangotermes-guineensis.json",
+        "_data/translations_es/morphology_species/trapellitermes/trapellitermes-loxomastax.json"
+      ],
+      "evidence": [
+        {
+          "quote": "The imago of Trapellitermes is unknown.",
+          "locator": "p. 1493 (Trapellitermes generic diagnosis)",
+          "note": "支撑：Trapellitermes 有翅成虫未知。"
+        },
+        {
+          "quote": "The soldier caste is characterized by the unusual profile of the mandibles, directed downwards from the articulations and then arched upwards towards the tips.",
+          "locator": "p. 1493 (Trapellitermes generic diagnosis)",
+          "note": "支撑：Trapellitermes 兵蚁上颚特征性轮廓。"
+        },
+        {
+          "quote": "Type species. T. loxomastax, sp. nov. [from Trapella L. dim. of Calcitrapa, Trapa a small caltrops].",
+          "locator": "p. 1493 (Trapellitermes generic diagnosis)",
+          "note": "支撑：Trapellitermes 模式种及属名词源。"
+        },
+        {
+          "quote": "Mandibles, length > 10 × shank width, shape of inner margin following outer margin following outer margin apart from apical taper, apical teeth only slightly incurved seen from above, outline more or less symmetrical, mostly concave, undulating, in profile directed downwards at base, then apex curved upwards; inner margins microscopically serrated.",
+          "locator": "p. 1494 (T. loxomastax soldier)",
+          "note": "支撑：T. loxomastax 兵蚁上颚形态。"
+        },
+        {
+          "quote": "Taken from 6 individuals from 2 nest series. Length of head capsule to side base of mandible 1.206-1.308 mm (mean 1-244 sd 0.041).",
+          "locator": "p. 1497 (T. loxomastax soldier measurements)",
+          "note": "支撑：T. loxomastax 兵蚁测量样本量与头壳长。"
+        },
+        {
+          "quote": "The genus is defined in the imago by the clearly present small 2nd marginal tooth of the right mandible, also found in the worker caste, which otherwise closely resembles Mimeutermes except for the flattened fore coxae and the shorter, simpler gut which is so coiled in the ventral view of the unopened abdomen as to bring the mesenteric/ proctodeal junction far to the right of the nerve cord instead of being to the left.",
+          "locator": "p. 1508 (Enetotermes generic diagnosis, imago and worker)",
+          "note": "支撑：Enetotermes 属征及与 Mimeutermes 的区别。"
+        },
+        {
+          "quote": "The top-shaped soldier head in plan has the nose separated by a change of curvature from the head capsule, unlike Mimeutermes and it is much smaller than Tarditermes.",
+          "locator": "p. 1508 (Enetotermes generic diagnosis, soldier)",
+          "note": "支撑：Enetotermes 兵蚁头壳及鼻部特征。"
+        },
+        {
+          "quote": "Type species. E. bembicoides sp. nov. [from Enetos Gr., a syringe]",
+          "locator": "p. 1508 (Enetotermes generic diagnosis)",
+          "note": "支撑：Enetotermes 模式种及属名词源。"
+        },
+        {
+          "quote": "Malpighian tubules four in number, attached directly in pairs, each with united base, to gut wall at mesenteric-proctodeal interface, tubular throughout length, extending directly from point of attachment, visible in ventral view only, well to right of nerve cord.",
+          "locator": "p. 1513 (E. bembicoides worker)",
+          "note": "支撑：E. bembicoides 工蚁马氏管数目与着生方式。"
+        },
+        {
+          "quote": "The soldier of Okavangotermes has straighter mandibles both in plan and profile, and a symmetrical labrum.",
+          "locator": "p. 1486 (Okavangotermes generic diagnosis)",
+          "note": "支撑：Okavangotermes 兵蚁上颚与上唇特征。"
+        },
+        {
+          "quote": "Genus Okavangotermes Coaton, 1971: Type species O. geissi Coaton, 1971",
+          "locator": "p. 1486 (Okavangotermes generic diagnosis)",
+          "note": "支撑：Okavangotermes 属及模式种。"
+        },
+        {
+          "quote": "Head capsule outline in plan view, parallel-sided, rounded behind, smooth and shining, vertex pilosity sparse, regularly and symmetrically spaced; in profile with vertex overhanging frons at an acute angle, frons concave, angular prominence above and behind fontanelle, outline flattened or sinuate from behind fontanelle to occiput.",
+          "locator": "p. 1490 (O. guineensis soldier)",
+          "note": "支撑：O. guineensis 兵蚁头壳形态。"
+        },
+        {
+          "quote": "O. guineensis soldiers are distinctly larger than those of the type species, with the front margin of the labrum more deeply indented and the postmentum in profile protruding less angularly; > 90% of soldiers have 15 antennal articles.",
+          "locator": "p. 1493 (O. guineensis comparisons)",
+          "note": "支撑：O. guineensis 与模式种的兵蚁鉴别及触角节数比例。"
+        },
+        {
+          "quote": "Only the type species requires comparison with B. clypeatus sp. nov. which clearly carries the development of the distinctive characters of profile of the soldier clypeus and mandibles even further, while the anterior margin of the labrum is square-cut with pointed corners and the sides more or less straight and parallel, not diverging.",
+          "locator": "p. 1503 (B. clypeatus comparisons)",
+          "note": "支撑：B. clypeatus 与 B. monachus 的兵蚁鉴别。"
+        },
+        {
+          "quote": "Taken from 4 individuals from 2 nest series. Head capsule width 0-879-0.932 mm (mean 0-905 sd 0-022).",
+          "locator": "p. 1503 (B. clypeatus worker measurements)",
+          "note": "支撑：B. clypeatus 工蚁测量样本量与头宽。"
+        }
+      ],
+      "id": "S0842"
+    },
+    {
+      "title": "Kalotermes sinaicus Kemner (Isoptera, Kalotermitidae): new morphological and genetic evidence, and assignment to the new genus Longicaputermes gen. nov",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1007/s00040-013-0335-1",
+      "file_path": "_unpublished/文库/Kalotermes-sinaicus-Kemner-(Isoptera,-Kalotermitidae)-new-morphological-and-gene",
+      "chars": 44383,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T00:57:40+08:00",
+      "notes": "全文存于 _unpublished/文库/Kalotermes-sinaicus-Kemner-(Isoptera,-Kalotermitidae)-new-morphological-and-gene（9 页，44383 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Kalotermes-sinaicus-Kemner-(Isoptera,-Kalotermitidae)-new-morphological-and-gene",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T00:46:46",
+        "chunks": [
+          {
+            "chunk": "0001-0009",
+            "txt": "_unpublished/文库/Kalotermes-sinaicus-Kemner-(Isoptera,-Kalotermitidae)-new-morphological-and-gene/0001-0009.txt",
+            "chars": 44383,
+            "paragraphs": 531,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\ghesini2014.pdf",
+            "sha256": "1fd8911069342670d9c34843f97ba29d213f923e6eb04b5592cf6cdac9305a13",
+            "bytes": 44755
+          }
+        ]
+      },
+      "authors": [
+        "Ghesini S.",
+        "Simon D.",
+        "Marini M."
+      ],
+      "year": 2014,
+      "publisher": "Insectes Sociaux",
+      "lang": "en",
+      "doi": "10.1007/s00040-013-0335-1",
+      "used_in": [
+        "_data/morphology_genera/longicaputermes.json",
+        "_data/morphology_species/longicaputermes/longicaputermes-sinaicus.json",
+        "_data/translations_en/morphology_genera/longicaputermes.json",
+        "_data/translations_en/morphology_species/longicaputermes/longicaputermes-sinaicus.json",
+        "_data/translations_es/morphology_genera/longicaputermes.json",
+        "_data/translations_es/morphology_species/longicaputermes/longicaputermes-sinaicus.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Type species: Kalotermes sinaicus Kemner, 1932",
+          "locator": "p. 130, new genus",
+          "note": "支撑：Longicaputermes 属模为 Kalotermes sinaicus。"
+        },
+        {
+          "quote": "The most diagnostic features of the soldiers are: existence of two classes of soldiers, short headed (with a head length of less than 2.6 mm) and long headed (more than 2.7 mm); absence of basal humps on the outer side of the mandibles; femora swollen.",
+          "locator": "p. 130, new genus description",
+          "note": "支撑：属鉴别——兵蚁二型、上颚无基部瘤突、股节膨大。"
+        },
+        {
+          "quote": "Most soldiers (87 %) have rudimental eyes, usually very small, situated immediately behind the antennal sockets.",
+          "locator": "p. 126, Morphology: soldiers",
+          "note": "支撑：多数兵蚁具退化眼，位于触角窝后。"
+        },
+        {
+          "quote": "The ocellus is very near the eye, often touching it.",
+          "locator": "p. 126, Morphology: alates",
+          "note": "支撑：有翅成虫单眼紧邻眼。"
+        },
+        {
+          "quote": "Each tibia has three terminal spines. The arolia are very small (Fig. 3c), and their size is the same in all legs.",
+          "locator": "p. 126, Morphology: alates",
+          "note": "支撑：有翅成虫各胫节 3 端刺，爪垫很小。"
+        }
+      ],
+      "id": "S0843"
+    },
+    {
+      "title": "Treatise on the Isoptera of the World. Volume 2. Basal Families",
+      "source_type": "paper",
+      "reliability": "primary",
+      "canonical_key": "library:Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families",
+      "file_path": "_unpublished/文库/Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families",
+      "chars": 1302567,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T00:48:40+08:00",
+      "notes": "全文存于 _unpublished/文库/Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families（425 页，1302567 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；Bulletin of the American Museum of Natural History 377(2), pp. 201-623; DOI 10.1206/377.2. Separately archived because S0512 holds Volume 1 (pp. 1-200) under DOI 10.1206/377.2 by error. This volume is primarily a taxonomic catalogue; its text layer is partly garbled and it contains no genus-level morphological Description for Microhodotermes, so it was not used for morphology.。",
+      "library": {
+        "book": "Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T00:48:40",
+        "chunks": [
+          {
+            "chunk": "0001-0200",
+            "txt": "_unpublished/文库/Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families/0001-0200.txt",
+            "chars": 626280,
+            "paragraphs": 10577,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\krishna2013.pdf",
+            "sha256": "382f4849d68f8e93d28fde318bd9bfba345594f12b31ffae3566ece4ebade196",
+            "bytes": 636038
+          },
+          {
+            "chunk": "0201-0400",
+            "txt": "_unpublished/文库/Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families/0201-0400.txt",
+            "chars": 608863,
+            "paragraphs": 11445,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\krishna2013.pdf",
+            "sha256": "c1d510dc6491bbf1717d21e6318978b212f7a05e197ec2946b102474e51b4eda",
+            "bytes": 618684
+          },
+          {
+            "chunk": "0401-0425",
+            "txt": "_unpublished/文库/Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families/0401-0425.txt",
+            "chars": 67424,
+            "paragraphs": 1348,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\downloads\\krishna2013.pdf",
+            "sha256": "11a763b69cf36636377c230ae00dc3494f88bbe1184079b1b9ae216596568f01",
+            "bytes": 68503
+          }
+        ]
+      },
+      "authors": [
+        "Krishna K.",
+        "Grimaldi D. A.",
+        "Krishna V.",
+        "Engel M. S."
+      ],
+      "year": 2013,
+      "publisher": "Bulletin of the American Museum of Natural History 377(2)",
+      "lang": "en",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0844"
     }
   ]
 }

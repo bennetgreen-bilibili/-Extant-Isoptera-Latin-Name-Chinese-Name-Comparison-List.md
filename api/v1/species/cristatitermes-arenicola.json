@@ -31,7 +31,37 @@
  },
  "isTypeSpecies": false,
  "latin": "Cristatitermes arenicola",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "measurements": [
+     "头长（至额突尖端）1.36–1.65 mm，头宽0.96–1.08 mm，头深0.72–0.82 mm，前胸背板宽0.56–0.62 mm，左颚长1.62–1.82 mm，后颏长0.62–0.83 mm（27号标本，9巢）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁中型，头壳淡黄褐；",
+   "额突中等发达，基部窄，向前或略向上；",
+   "侧突通常小而尖；",
+   "后颏不深突出，具或不具后部小角状突；",
+   "上唇长方形，前角圆或略延长；",
+   "上颚甚暗褐、近黑，略长于头壳；",
+   "腹面颊部增厚、强骨化并略突出于头侧。",
+   "与 C. froggatti 近缘；",
+   "兵蚁与 C. pineaformis 相似，但肠瓣远较不发达。",
+   "有翅成虫未知。"
+  ],
+  "genus": "cristatitermes",
+  "latin": "Cristatitermes arenicola",
+  "source": {
+   "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+   "id": "S0080",
+   "locator": "pp. 1196–1198, Soldier; Remarks"
+  },
+  "status": "ok",
+  "zh": "沙栖脊突白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cristatitermes-arenicola/",
  "rank": "species",
  "subspecies": [],

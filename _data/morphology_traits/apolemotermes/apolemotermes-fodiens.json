@@ -1,10 +1,46 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "worker": {
+   "color": [
+    "头壳淡黄色，其余身体与附肢白色。"
+   ],
+   "legs": [
+    "前足胫节具 2 个发育的距，外侧距退化。",
+    "前足胫节长 0.359（0.346–0.373）、宽 0.138（0.128–0.145）；",
+    "后足胫节长 0.364（0.346–0.380）；",
+    "前足胫节长/宽比 2.604（2.483–2.710）。"
+   ],
+   "mandibles": [
+    "左上颚端齿后缘约为第 1 缘齿前缘的 1.6 倍；",
+    "右上颚端齿后缘约为第 1 缘齿前缘的 2 倍。",
+    "上颚量度（5 头；"
+   ],
+   "measurements": [
+    "头与身体密被许多短而直立的刚毛，长约 0.04 mm。",
+    "量度（10 头工蚁；",
+    "均值，范围，mm）：头长（至后唇基前缘）0.498（0.474–0.519）；",
+    "上颚量度（5 头；",
+    "均值，范围，mm）：左颚端齿至第 1 缘齿 0.044（0.042–0.046），第 1 至第 3 缘齿 0.085（0.084–0.086），第 3 缘齿至磨突 0.026（0.024–0.027）；"
+   ],
+   "pilosity": [
+    "头与身体密被许多短而直立的刚毛，长约 0.04 mm。"
+   ],
+   "pronotum": [
+    "前胸背板最大宽 0.308（0.296–0.320）；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "工蚁单型、体型很小而身体细长，前足胫节长/宽比 2.483–2.710，肠瓣垫最短者约为最长者的 3/4，端缘微凸。"
+ ],
  "genus": "apolemotermes",
  "latin": "Apolemotermes fodiens",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Romero Arias J., Boom A.F., Wang M., Clitheroe C., Šobotník J., Stiblík P., Bourguignon T. & Roisin Y. 2021. Molecular phylogeny and historical biogeography of Apicotermitinae (Blattodea: Termitidae). Systematic Entomology 46(3): 741–756.",
+  "id": "S0393",
+  "locator": "pp. 747–750"
+ },
+ "status": "ok",
  "zh": "挖掘和平白蚁"
 }

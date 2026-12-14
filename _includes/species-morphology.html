@@ -16,6 +16,7 @@
 {%- assign _slug = path_no_lang | split: '/' | last -%}
 {%- assign _gid = page.genus_id | default: page.latin | split: ' ' | first | downcase -%}
 {%- assign morph = site.data.morphology_species[_gid][_slug] | default: site.data.morphology_species["_orphan"][_slug] -%}
+{%- assign morph_zh = morph -%}
 {%- assign fauna = site.data.fauna_species[_gid][_slug] -%}
 {%- if page.lang == 'en' -%}
   {%- assign morph = site.data.translations_en.morphology_species[_gid][_slug] | default: site.data.translations_en.morphology_species["_orphan"][_slug] -%}
@@ -39,10 +40,10 @@
   <p>{{ sec.text }}</p>
   {%- endfor -%}
   {%- if morph.note -%}<p class="morphology-note">{{ morph.note }}</p>{%- endif -%}
-  {%- if morph.sources -%}
-  <p class="morphology-cite">{% if page.lang == 'en' %}Sources{% elsif page.lang == 'es' %}Fuentes{% else %}来源{% endif %}：{% for src in morph.sources %}{{ src.citation }}{% if src.locator %}{% if page.lang == 'en' %}, {% elsif page.lang == 'es' %}, {% else %}，{% endif %}{{ src.locator }}{% endif %}{% unless forloop.last %}{% if page.lang == 'en' or page.lang == 'es' %}; {% else %}；{% endif %}{% endunless %}{% endfor %}{% for src in morph.sources %} <!-- src:{{ src.id }} -->{% endfor %}</p>
-  {%- elsif morph.source -%}
-  <p class="morphology-cite">{% if page.lang == 'en' %}Sources{% elsif page.lang == 'es' %}Fuentes{% else %}来源{% endif %}：{{ morph.source.citation }}{% if morph.source.locator %}{% if page.lang == 'en' or page.lang == 'es' %}, {% else %}，{% endif %}{{ morph.source.locator }}{% endif %}{% if morph.source.id %} <!-- src:{{ morph.source.id }} -->{% endif %}</p>
+  {%- if morph_zh.sources -%}
+  <p class="morphology-cite">{% if page.lang == 'en' %}Sources{% elsif page.lang == 'es' %}Fuentes{% else %}来源{% endif %}：{% for src in morph_zh.sources %}{{ src.citation }}{% if src.locator %}{% if page.lang == 'en' or page.lang == 'es' %}, {% else %}，{% endif %}{{ src.locator }}{% endif %}{% unless forloop.last %}{% if page.lang == 'en' or page.lang == 'es' %}; {% else %}；{% endif %}{% endunless %}{% endfor %}{% for src in morph_zh.sources %} <!-- src:{{ src.id }} -->{% endfor %}</p>
+  {%- elsif morph_zh.source -%}
+  <p class="morphology-cite">{% if page.lang == 'en' %}Sources{% elsif page.lang == 'es' %}Fuentes{% else %}来源{% endif %}：{{ morph_zh.source.citation }}{% if morph_zh.source.locator %}{% if page.lang == 'en' or page.lang == 'es' %}, {% else %}，{% endif %}{{ morph_zh.source.locator }}{% endif %}{% if morph_zh.source.id %} <!-- src:{{ morph_zh.source.id }} -->{% endif %}</p>
   {%- endif -%}
 </section>
 {%- elsif fauna -%}

@@ -1,10 +1,19 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "兵蚁与有翅成虫的形态由 Gay (1971) 充分描述，本文仅补充消化道特征。",
+  "P1 前段扩张程度超过属内任何其他种，在浸渍标本中于腹部左侧形成明显隆起；",
+  "P1 紧邻肠瓣的一段成狭窄管状；",
+  "肠瓣垫大小分化不明显，均匀着生长而窄的刺。"
+ ],
  "genus": "xylochomitermes",
  "latin": "Xylochomitermes occidualis",
- "source": {},
+ "source": {
+  "citation": "Miller L.R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282. https://doi.org/10.1071/IT9901147",
+  "id": "S0080",
+  "locator": "p. 1163, species account"
+ },
  "status": "no_source",
  "zh": "西部木堆白蚁"
 }

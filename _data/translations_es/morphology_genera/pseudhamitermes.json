@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Especie tipo Pseudhamitermes khmerensis nov. La morfología del soldado y del obrero sitúa al género en Amitermitinae; el soldado es afín a Ahamitermes y Amitermes (postclípeo bilobulado, glándula frontal bien desarrollada que se abre detrás de una depresión longitudinal, fórmula de espinas tibiales, labro alargado con setas en toda su superficie, forma de las mandíbulas), y la mandíbula izquierda del obrero se parece a la de Ahamitermes; la válvula entérica con 6 crestas longitudinales, 3 largas y 3 cortas, apoya su posición en Amitermitinae y su relación con Ahamitermes; algunos caracteres del tubo digestivo sugieren además un vínculo con Termitinae."
+  },
+  {
+   "label": "Soldado",
+   "text": "Cabeza algo alargada, lados paralelos o débilmente convergentes hacia delante, pilosidad reducida. Mandíbulas poco curvadas salvo en el ápice; margen interno con una lámina cortante que se extiende por toda la mitad anterior y termina en un diente obtuso. Antenas de 14 artejos. Glándula frontal bien desarrollada; fontanela rodeada por unas pocas setas; frente con una depresión longitudinal delante de la fontanela. Labro entero, más largo que ancho, con setas en toda su superficie. Postclípeo bilobulado. Espinas tibiales 2-2-2; tarso de 4 artejos."
+  },
+  {
+   "label": "Obrero",
+   "text": "Mandíbulas con diente apical claramente más desarrollado que el marginal 1. En la mandíbula izquierda el marginal 1 va seguido de una lámina cortante bastante corta que corresponde aproximadamente a los marginales 2 y 3; la mandíbula derecha tiene el marginal 2 reducido y mal separado del marginal 1. Molleja de tipo normal; intestino medio corto, seguido de un segmento mixto bien desarrollado; tubos de Malpighi en 2 pares que se insertan en la parte anterior del segmento mixto. Intestino posterior con dos grandes dilataciones; segmento mixto extendido sobre la parte anterior de la dilatación 1; válvula entérica entre ambas dilataciones armada en su cara interna con dientes quitinosos cortos dispuestos en 6 filas longitudinales, 3 largas y 3 cortas alternándose regularmente (simetría de orden 3). Humívoro."
+  }
+ ],
+ "note": "El artículo describe solo soldados y obreros; los alados no se describen (el material incluye larvas, ninfas y 1 reina neoténica). Especie tipo Pseudhamitermes khmerensis nov.; localidad original Camboya."
+}
