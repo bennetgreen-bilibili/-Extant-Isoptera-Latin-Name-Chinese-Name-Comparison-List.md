@@ -46,3 +46,9 @@ permalink: /download/
 {% else %}
 <p>当前暂无可下载文件。</p>
 {% endif %}
+
+{% if site.dataset.checklistbank_url %}
+## ChecklistBank 托管
+
+<p>归档的 Darwin Core Archive 已同步发布于 ChecklistBank：<a href="{{ site.dataset.checklistbank_url }}">数据集页</a>（Dataset Key <code>{{ site.dataset.checklistbank_key }}</code>）。概念 DOI <a href="https://doi.org/{{ site.dataset.checklistbank_doi }}">{{ site.dataset.checklistbank_doi }}</a> 始终指向最新版；本版 DOI <code>{{ site.dataset.checklistbank_version_doi }}</code> 对应 {{ site.dataset.checklistbank_version_date }} 的导入快照。标准 ChecklistBank API 元数据入口：<a href="{{ site.dataset.checklistbank_api }}">{{ site.dataset.checklistbank_api }}</a>。</p>
+{% endif %}

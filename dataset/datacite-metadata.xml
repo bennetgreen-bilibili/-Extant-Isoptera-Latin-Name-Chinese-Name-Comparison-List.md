@@ -48,6 +48,8 @@
   <relatedIdentifier relatedIdentifierType="DOI" relationType="IsVersionOf">10.5281/zenodo.23646835</relatedIdentifier>
   <relatedIdentifier relatedIdentifierType="URL" relationType="IsDocumentedBy">https://termite-extant-isoptera.org/</relatedIdentifier>
   <relatedIdentifier relatedIdentifierType="URL" relationType="IsSupplementedBy">https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md</relatedIdentifier>
+  <relatedIdentifier relatedIdentifierType="URL" relationType="IsDocumentedBy">https://www.checklistbank.org/dataset/317064</relatedIdentifier>
+  <relatedIdentifier relatedIdentifierType="DOI" relationType="HasVersion">10.48580/dh229.v2</relatedIdentifier>
  </relatedIdentifiers>
  <sizes>3089 taxon records; 2970075 bytes in data files</sizes>
  <formats>

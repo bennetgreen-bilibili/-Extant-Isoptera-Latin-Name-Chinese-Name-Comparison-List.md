@@ -79,13 +79,39 @@
    "relatedIdentifier": "https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md",
    "relatedIdentifierType": "URL",
    "description": "生成本数据集的源代码仓库（构建脚本、更新历史）"
+  },
+  {
+   "relationType": "IsDocumentedBy",
+   "relatedIdentifier": "https://www.checklistbank.org/dataset/317064",
+   "relatedIdentifierType": "URL",
+   "description": "ChecklistBank 数据集页（Dataset Key 317064）：Darwin Core Archive 的托管副本与检索入口"
+  },
+  {
+   "relationType": "HasVersion",
+   "relatedIdentifier": "10.48580/dh229.v2",
+   "relatedIdentifierType": "DOI",
+   "description": "ChecklistBank 版本 DOI（对应 2026-12-11 导入的 DwC-A 快照）"
   }
  ],
  "siteUrl": "https://termite-extant-isoptera.org/",
  "repository": "https://github.com/bennetgreen-bilibili/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md",
+ "checklistbank": {
+  "$comment": "ChecklistBank（GBIF 基础设施）的二次发布信息。Dataset Key 与两种 DOI 都由 ChecklistBank 分配，本仓库只登记、不改写；同步值见 _config.yml 的 site.dataset.checklistbank_*。",
+  "datasetKey": 317064,
+  "url": "https://www.checklistbank.org/dataset/317064",
+  "api": "https://api.checklistbank.org/dataset/317064",
+  "doi": "10.48580/dh229",
+  "versionDoi": "10.48580/dh229.v2",
+  "versionDate": "2026-12-11"
+ },
  "eml": {
-  "$comment": "Darwin Core Archive 的 eml.xml（EML 2.1.1 / GBIF Metadata Profile）用。publishingOrganization 是资源发布方，不是 DOI 注册方 Zenodo；contact 的邮箱与 ORCID 留空时不会写进 XML，GBIF Data Validator 会提示补全——这是刻意的不编造。",
+  "$comment": "Darwin Core Archive 的 eml.xml（EML 2.1.1 / GBIF Metadata Profile）用。publishingOrganization 是资源发布方，不是 DOI 注册方 Zenodo；contact 的邮箱与 ORCID 留空时不会写进 XML，GBIF Data Validator 会提示补全——这是刻意的不编造。shortName 是 ChecklistBank 识别用的 Alias；title 不带版本号（版本由 version/pubDate 承载）。",
   "publishingOrganization": "Extant Isoptera Checklist",
+  "shortName": "TermiteChecklist",
+  "title": {
+   "en": "Checklist of extant Isoptera (termites): Latin scientific names with Chinese standard names",
+   "zh": "现存等翅下目拉丁学名—中文正名对照名录"
+  },
   "contact": {
    "name": "Bennet Green",
    "email": "Termite-Extant-Isoptera@protonmail.com",

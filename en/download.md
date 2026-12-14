@@ -46,3 +46,9 @@ permalink: /en/download/
 {% else %}
 <p>No files are currently available for download.</p>
 {% endif %}
+
+{% if site.dataset.checklistbank_url %}
+## Hosted on ChecklistBank
+
+<p>The archived Darwin Core Archive is also published in ChecklistBank: <a href="{{ site.dataset.checklistbank_url }}">dataset page</a> (Dataset Key <code>{{ site.dataset.checklistbank_key }}</code>). The concept DOI <a href="https://doi.org/{{ site.dataset.checklistbank_doi }}">{{ site.dataset.checklistbank_doi }}</a> always resolves to the latest version; the DOI of this version, <code>{{ site.dataset.checklistbank_version_doi }}</code>, corresponds to the {{ site.dataset.checklistbank_version_date }} import snapshot. Standard ChecklistBank API metadata endpoint: <a href="{{ site.dataset.checklistbank_api }}">{{ site.dataset.checklistbank_api }}</a>.</p>
+{% endif %}

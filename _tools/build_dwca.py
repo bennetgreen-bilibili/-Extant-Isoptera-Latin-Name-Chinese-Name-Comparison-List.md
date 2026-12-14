@@ -135,6 +135,10 @@ RANK_EXPECTED_KEY = (
     ("subspecies", "subspecies"),
 )
 
+# ChecklistBank 把 eml.xml 的 <shortName> 认作数据集 Alias（EML 2.1.1 里它排在
+# alternateIdentifier 之后、title 之前）。metadata.json 的 eml.shortName 缺省时用它兜底。
+EML_SHORT_NAME = "TermiteChecklist"
+
 # 站点把 Isoptera 摆在蜚蠊目之下（现存等翅下目）；这几个上位阶元在站点数据里没有单独条目，
 # 因此作为常量写在每行上，并同步写进 higherClassification。
 UPPER_CLASSIFICATION = ["Animalia", "Arthropoda", "Insecta", "Blattodea"]
@@ -175,6 +179,33 @@ def slugify(text: str, limit: int = 60) -> str:
 
 def site_url(meta: dict) -> str:
     return meta["siteUrl"].rstrip("/")
+
+
+def strip_title_version(text: str, version: str) -> str:
+    """去掉标题末尾的版本号。
+
+    EML 的 <title> 不带版本（版本由 <version> 与 <pubDate> 承载，ChecklistBank 也按
+    独立字段读版本）；metadata.json 的 title 为了 Zenodo 展示仍带版本，这里只在生成
+    eml.xml 时剥掉，不改源标题。
+    """
+    text = text.strip()
+    if not version:
+        return text
+    pattern = (
+        r"\s*[（(]?\s*(?:version\s*|版本\s*)?"
+        + re.escape(version)
+        + r"\s*(?:正式版)?\s*[）)]?\s*$"
+    )
+    return re.sub(pattern, "", text, flags=re.IGNORECASE).strip() or text
+
+
+def rank_counts(rows: list[dict]) -> dict:
+    """接受名行按阶元计数（异名行不计）；计数校验与 EML 覆盖范围共用同一口径。"""
+    counts = {rank: 0 for rank in RANKS}
+    for row in rows:
+        if row["taxonomicStatus"] == "accepted":
+            counts[row["taxonRank"]] += 1
+    return counts
 
 
 def sha1_short(text: str, n: int = 6) -> str:
@@ -583,8 +614,15 @@ def eml_config(meta: dict) -> dict:
     config = meta.get("eml") or {}
     contact = config.get("contact") or {}
     creator = (meta.get("creators") or [{}])[0]
+    version = str(meta.get("version") or "")
+    eml_title = config.get("title") or {}
     return {
         "publishing_organization": (config.get("publishingOrganization") or "").strip(),
+        "short_name": (config.get("shortName") or "").strip() or EML_SHORT_NAME,
+        "title_en": (eml_title.get("en") or "").strip()
+        or strip_title_version(meta["title"]["en"], version),
+        "title_zh": (eml_title.get("zh") or "").strip()
+        or strip_title_version(meta["title"]["zh"], version),
         "contact_name": contact.get("name") or creator.get("nameEn", ""),
         "contact_email": (contact.get("email") or "").strip(),
         "contact_orcid": orcid_id(contact.get("orcid") or ""),
@@ -601,14 +639,51 @@ def split_person(name: str) -> tuple[str, str]:
     return " ".join(parts[:-1]), parts[-1]
 
 
-def eml_xml(meta: dict) -> str:
+def eml_abstract(meta: dict, vernacular_rows: int, site: str) -> str:
+    """EML 摘要：收录说明与动态计数口径沿用 metadata.json 的英文描述。
+
+    只把描述里那句「分发格式」换成本归档实际的分发包说明（Taxon 核心 + VernacularName
+    扩展，行数用本次生成的动态值）；描述里的 JSON/CSV 说法对应的是 Zenodo 归档包，留着
+    会与本 DwC-A 不符，所以在这里替换、不回写 metadata.json。
+    """
+    abstract = " ".join(meta["description"]["en"].split())
+    format_sentence = (
+        "The data are provided as a structured JSON taxonomy tree, a flat "
+        "one-row-per-taxon CSV, and a long-format synonym table."
+    )
+    dwca_sentence = (
+        "This archive is distributed as a Darwin Core Archive (DwC-A): a Taxon core table "
+        "plus a VernacularName extension table carrying the Chinese standard names "
+        f"({vernacular_rows} vernacular rows). The complete JSON/CSV data package, the static "
+        f"JSON API v1 and the interactive distribution maps are available at {site}/."
+    )
+    if format_sentence in abstract:
+        return abstract.replace(format_sentence, dwca_sentence)
+    return abstract + " " + dwca_sentence
+
+
+def eml_xml(meta: dict, counts: dict, vernacular_rows: int) -> str:
     config = eml_config(meta)
     doi = meta.get("doi", {}).get("version", "") or ""
+    concept_doi = meta.get("doi", {}).get("concept", "") or ""
+    checklistbank = meta.get("checklistbank") or {}
     license_info = meta.get("license", {})
     site = site_url(meta)
     given, surname = split_person(config["creator_name_en"])
     contact_given, contact_surname = split_person(config["contact_name"])
-    abstract = " ".join(meta["description"]["en"].split())
+    # 双语标题合成一个 <title>：英文在前、中文正名紧随其后（EML 的 title 不写版本号，
+    # 版本由 <version> 与 <pubDate> 承载；ChecklistBank 按独立字段读版本）。
+    eml_title = (
+        f"{config['title_en']}（{config['title_zh']}）"
+        if config["title_zh"]
+        else config["title_en"]
+    )
+    abstract = eml_abstract(meta, vernacular_rows, site)
+    general_coverage = (
+        f"Extant Isoptera (Blattodea): {counts['family']} families, "
+        f"{counts['subfamily']} subfamilies, {counts['genus']} genera, "
+        f"{counts['species']} species, {counts['subspecies']} subspecies"
+    )
 
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -633,10 +708,25 @@ def eml_xml(meta: dict) -> str:
         "  <dataset>",
     ]
 
+    # alternateIdentifier*（可重复）登记同一资源的外部标识：Zenodo 版本 DOI、项目网站、
+    # Zenodo 概念 DOI，以及 ChecklistBank 自己分配的两种 DOI（这里只登记，不替代、不改写）。
+    identifiers = []
     if doi:
-        lines.append(f"    <alternateIdentifier>{escape('https://doi.org/' + doi)}</alternateIdentifier>")
-    lines.append(f'    <title xml:lang="en">{escape(meta["title"]["en"])}</title>')
-    lines.append(f'    <title xml:lang="zh">{escape(meta["title"]["zh"])}</title>')
+        identifiers.append("https://doi.org/" + doi)
+    identifiers.append(site + "/")
+    if concept_doi:
+        identifiers.append("https://doi.org/" + concept_doi)
+    for key in ("doi", "versionDoi"):
+        value = str(checklistbank.get(key) or "").strip()
+        if value:
+            identifiers.append("https://doi.org/" + value)
+    for identifier in identifiers:
+        lines.append(f"    <alternateIdentifier>{escape(identifier)}</alternateIdentifier>")
+
+    # EML 2.1.1 的元素顺序：alternateIdentifier* → shortName? → title+。shortName 是
+    # ChecklistBank 识别数据集用的 Alias，必须排在 title 之前。
+    lines.append(f"    <shortName>{escape(config['short_name'])}</shortName>")
+    lines.append(f"    <title>{escape(eml_title)}</title>")
 
     lines.append("    <creator>")
     lines.append("      <individualName>")
@@ -644,6 +734,9 @@ def eml_xml(meta: dict) -> str:
         lines.append(f"        <givenName>{escape(given)}</givenName>")
     lines.append(f"        <surName>{escape(surname)}</surName>")
     lines.append("      </individualName>")
+    # creator 与 contact 都带 onlineUrl 指回站点主页：ChecklistBank / GBIF 侧据此把
+    # 记录与项目网站对上（ResponsiblePartyType 里 onlineUrl 排在 userId 之前）。
+    lines.append(f"      <onlineUrl>{escape(site + '/')}</onlineUrl>")
     if config["creator_orcid"]:
         lines.append(
             f'      <userId directory="https://orcid.org">{escape(config["creator_orcid"])}</userId>'
@@ -698,6 +791,29 @@ def eml_xml(meta: dict) -> str:
     lines.append("      </online>")
     lines.append("    </distribution>")
 
+    # coverage 在 EML 2.1.1 里排在 distribution 之后、contact 之前；
+    # 子元素顺序固定为 geographicCoverage* → temporalCoverage* → taxonomicCoverage*。
+    lines.append("    <coverage>")
+    lines.append("      <geographicCoverage>")
+    lines.append("        <geographicDescription>Global</geographicDescription>")
+    lines.append("        <boundingCoordinates>")
+    lines.append("          <westBoundingCoordinate>-180</westBoundingCoordinate>")
+    lines.append("          <eastBoundingCoordinate>180</eastBoundingCoordinate>")
+    lines.append("          <northBoundingCoordinate>90</northBoundingCoordinate>")
+    lines.append("          <southBoundingCoordinate>-90</southBoundingCoordinate>")
+    lines.append("        </boundingCoordinates>")
+    lines.append("      </geographicCoverage>")
+    lines.append("      <taxonomicCoverage>")
+    lines.append(
+        f"        <generalTaxonomicCoverage>{escape(general_coverage)}</generalTaxonomicCoverage>"
+    )
+    lines.append("        <taxonomicClassification>")
+    lines.append("          <taxonRankName>infraorder</taxonRankName>")
+    lines.append("          <taxonRankValue>Isoptera</taxonRankValue>")
+    lines.append("        </taxonomicClassification>")
+    lines.append("      </taxonomicCoverage>")
+    lines.append("    </coverage>")
+
     lines.append("    <contact>")
     lines.append("      <individualName>")
     if contact_given:
@@ -708,6 +824,7 @@ def eml_xml(meta: dict) -> str:
         lines.append(
             f"      <electronicMailAddress>{escape(config['contact_email'])}</electronicMailAddress>"
         )
+    lines.append(f"      <onlineUrl>{escape(site + '/')}</onlineUrl>")
     if config["contact_orcid"]:
         lines.append(
             f'      <userId directory="https://orcid.org">{escape(config["contact_orcid"])}</userId>'
@@ -756,10 +873,7 @@ def validate(meta: dict, rows: list[dict], ext_rows: list[dict], strict: bool) -
         if not row["vernacularName"]:
             problems.append(f"扩展行没有 vernacularName：{row['taxonID']}")
 
-    counts = {rank: 0 for rank in RANKS}
-    for row in rows:
-        if row["taxonomicStatus"] == "accepted":
-            counts[row["taxonRank"]] += 1
+    counts = rank_counts(rows)
     expected = meta.get("expectedCounts") or {}
     for rank, key in RANK_EXPECTED_KEY:
         if key in expected and counts[rank] != expected[key]:
@@ -795,7 +909,7 @@ def build_all(meta: dict, strict: bool) -> tuple[dict[str, bytes], dict[str, int
     taxon_csv = csv_text(CORE_COLUMNS, rows).encode("utf-8")
     ext_csv = csv_text(EXT_COLUMNS, ext_rows).encode("utf-8")
     meta_bytes = meta_xml(meta).encode("utf-8")
-    eml_bytes = eml_xml(meta).encode("utf-8")
+    eml_bytes = eml_xml(meta, rank_counts(rows), len(ext_rows)).encode("utf-8")
 
     for name, payload in (("meta.xml", meta_bytes), ("eml.xml", eml_bytes)):
         try:

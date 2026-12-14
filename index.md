@@ -16,7 +16,7 @@ permalink: /
  "@type": "Dataset",
  "@id": "https://termite-extant-isoptera.org/#dataset",
 {% if site.dataset.doi %} "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "{{ site.dataset.doi }}" },
- "sameAs": "https://doi.org/{{ site.dataset.doi }}",
+ "sameAs": ["https://doi.org/{{ site.dataset.doi }}"{%- if site.dataset.checklistbank_url -%}, "https://doi.org/{{ site.dataset.checklistbank_doi }}", {{ site.dataset.checklistbank_url | jsonify }}{%- endif -%}],
 {% endif %}
  "name": "现存等翅下目（白蚁）拉丁学名—中文正名对照名录（{{ site.dataset.version }}）",
  "alternateName": "Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List",
@@ -213,7 +213,7 @@ permalink: /
     <p>出处：<strong>班奈特格林（bilibili）</strong>编纂，个人制作，免费发布（等效 CC BY 4.0，注明作者可随意参考使用；插图版权归各摄影师）。当前版本：<strong>{{ site.dataset.version }} 正式版</strong>；<code>*</code> 为模式种，(N) 为文末参考文献编号。</p>
     <p>主要参考：《白蚁学》《世界白蚁中文名录》《中国动物志》、<a href="https://www.termitologia.net/">termitologia.net</a>、<a href="http://organismnames.com/query.htm">organismnames.com</a>、<a href="https://www.gbif.org/">GBIF</a>；其他参考文献见名录末尾。</p>
     <blockquote>{% if site.dataset.doi %}班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》({{ site.dataset.version }} 版) [Data set]. {{ site.dataset.publisher }}. https://doi.org/{{ site.dataset.doi }}{% else %}班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》({{ site.dataset.version }} 正式版). https://termite-extant-isoptera.org/{% endif %}</blockquote>
-    {% if site.dataset.doi %}<p class="doi-line"><strong>数据集 DOI</strong>：<a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a>（版本 DOI）{% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a>（概念 DOI，始终指向最新版）{% endif %} · <a href="{{ site.base_url }}/data/">数据与字段说明</a></p>{% endif %}
+    {% if site.dataset.doi %}<p class="doi-line"><strong>数据集 DOI</strong>：<a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a>（版本 DOI）{% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a>（概念 DOI，始终指向最新版）{% endif %} · <a href="{{ site.base_url }}/data/">数据与字段说明</a> · <a href="{{ site.dataset.checklistbank_url }}">ChecklistBank 数据集页</a>（<a href="https://doi.org/{{ site.dataset.checklistbank_doi }}">{{ site.dataset.checklistbank_doi }}</a>）</p>{% endif %}
   </div>
   <div class="colophon-col">
     <h2>交流与文献补充</h2>

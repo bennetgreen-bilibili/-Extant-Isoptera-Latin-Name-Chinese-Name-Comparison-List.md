@@ -46,3 +46,9 @@ permalink: /es/download/
 {% else %}
 <p>Actualmente no hay archivos disponibles para descargar.</p>
 {% endif %}
+
+{% if site.dataset.checklistbank_url %}
+## Alojado en ChecklistBank
+
+<p>El Darwin Core Archive archivado también se publica en ChecklistBank: <a href="{{ site.dataset.checklistbank_url }}">página del conjunto de datos</a> (Dataset Key <code>{{ site.dataset.checklistbank_key }}</code>). El DOI conceptual <a href="https://doi.org/{{ site.dataset.checklistbank_doi }}">{{ site.dataset.checklistbank_doi }}</a> siempre apunta a la última versión; el DOI de esta versión, <code>{{ site.dataset.checklistbank_version_doi }}</code>, corresponde a la instantánea importada el {{ site.dataset.checklistbank_version_date }}. Punto de acceso estándar de la API de ChecklistBank para metadatos: <a href="{{ site.dataset.checklistbank_api }}">{{ site.dataset.checklistbank_api }}</a>.</p>
+{% endif %}

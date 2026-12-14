@@ -15,6 +15,7 @@
 {%- assign dist_csv_syn = '次异名长表 CSV' -%}
 {%- assign dist_dwca = 'Darwin Core Archive 标准交换包' -%}
 {%- assign dist_zip = '版本归档 ' | append: site.dataset.version -%}
+  {%- assign dist_cb = 'ChecklistBank 数据集元数据（JSON API）' -%}
 {%- if page.lang == 'en' -%}
   {%- assign ds_lang = 'en' -%}
   {%- assign ds_lp = '/en' -%}
@@ -27,6 +28,7 @@
   {%- assign dist_csv_syn = 'Synonym long table CSV' -%}
   {%- assign dist_dwca = 'Darwin Core Archive' -%}
   {%- assign dist_zip = 'Version archive ' | append: site.dataset.version -%}
+  {%- assign dist_cb = 'ChecklistBank dataset metadata (JSON API)' -%}
 {%- elsif page.lang == 'es' -%}
   {%- assign ds_lang = 'es' -%}
   {%- assign ds_lp = '/es' -%}
@@ -39,6 +41,7 @@
   {%- assign dist_csv_syn = 'Tabla larga de sinónimos en CSV' -%}
   {%- assign dist_dwca = 'Darwin Core Archive' -%}
   {%- assign dist_zip = 'Archivo de versión ' | append: site.dataset.version -%}
+  {%- assign dist_cb = 'Metadatos del conjunto de datos en ChecklistBank (JSON API)' -%}
 {%- endif -%}
 <script type="application/ld+json">
 {
@@ -62,7 +65,7 @@
   "dateModified": "{{ site.dataset.version | replace: '.', '-' }}",
 {%- if site.dataset.doi %}
   "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "{{ site.dataset.doi }}" },
-  "sameAs": "https://doi.org/{{ site.dataset.doi }}",
+  "sameAs": ["https://doi.org/{{ site.dataset.doi }}", "https://doi.org/{{ site.dataset.checklistbank_doi }}", {{ site.dataset.checklistbank_url | jsonify }}],
 {%- endif %}
   "distribution": [
     {
@@ -100,6 +103,12 @@
       "encodingFormat": "application/zip",
       "name": {{ dist_zip | jsonify }},
       "contentUrl": "{{ site.base_url }}/{{ site.dataset.archive_file }}"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "name": {{ dist_cb | jsonify }},
+      "contentUrl": "{{ site.dataset.checklistbank_api }}"
     }
   ]
 }

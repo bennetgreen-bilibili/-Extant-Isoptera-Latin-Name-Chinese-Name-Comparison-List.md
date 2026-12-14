@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 831,
+    "count": 836,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-14T03:16:51+08:00",
+    "updated": "2026-12-14T04:08:59+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -51602,6 +51602,168 @@
       "accessed": "2026-12-14T03:16:51+08:00",
       "canonical_key": "url:https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc",
       "id": "S0832"
+    },
+    {
+      "title": "eml-gbif-profile.xsd (GBIF metadata profile 1.1)",
+      "source_type": "web",
+      "reliability": "official",
+      "url": "https://rs.gbif.org/schema/eml-gbif-profile/1.1/eml-gbif-profile.xsd",
+      "publisher": "GBIF",
+      "lang": "en",
+      "license": "unknown",
+      "retrieved_via": "web_fetch / python urllib",
+      "evidence": [
+        {
+          "quote": "<xs:element ref=\"alternateIdentifier\" minOccurs=\"0\" maxOccurs=\"unbounded\"/>",
+          "locator": "eml-gbif-profile.xsd:37（dataset 的 xs:sequence 首项）",
+          "note": "dataset 子元素序列从 alternateIdentifier 开始，其后紧接 title（:39），中间没有 shortName 声明"
+        },
+        {
+          "quote": "<xs:element ref=\"title\" maxOccurs=\"unbounded\"/>",
+          "locator": "eml-gbif-profile.xsd:39",
+          "note": "title 紧随 alternateIdentifier 且 maxOccurs=unbounded；据此判定 profile 1.1 不接受 <shortName>（严格 XSD 校验会报 'Element shortName: This element is not expected'）"
+        }
+      ],
+      "used_in": [
+        "_tools/build_dwca.py",
+        "dataset/dwca/eml.xml"
+      ],
+      "notes": "同名 schema 的 eml.xsd 只有 29 行：targetNamespace=eml://ecoinformatics.org/eml-2.1.1，import 无命名空间的 eml-gbif-profile.xsd，因此 <dataset> 及其子元素实例里都不带前缀（与仓库现有 eml.xml 写法一致）。",
+      "accessed": "2026-12-14T04:08:59+08:00",
+      "canonical_key": "url:https://rs.gbif.org/schema/eml-gbif-profile/1.1/eml-gbif-profile.xsd",
+      "id": "S0833"
+    },
+    {
+      "title": "EmlParser.java",
+      "source_type": "web",
+      "reliability": "official",
+      "url": "https://raw.githubusercontent.com/CatalogueOfLife/backend/master/metadata/src/main/java/life/catalogue/metadata/eml/EmlParser.java",
+      "authors": "",
+      "publisher": "Catalogue of Life (ChecklistBank backend)",
+      "lang": "en",
+      "license": "unknown",
+      "retrieved_via": "python urllib",
+      "evidence": [
+        {
+          "quote": "case \"shortName\":\n                  d.setAlias(text(text));",
+          "locator": "metadata/src/main/java/life/catalogue/metadata/eml/EmlParser.java:260-261",
+          "note": "ChecklistBank 后端的 EML 解析器把 <shortName> 读成数据集 alias，支持在 eml.xml 里用 <shortName>TermiteChecklist</shortName> 设立别名"
+        },
+        {
+          "quote": "case \"title\":\n                  d.setTitle(text(text));",
+          "locator": "metadata/src/main/java/life/catalogue/metadata/eml/EmlParser.java:257-258",
+          "note": "同一 switch 里 title 走 setTitle，二者独立取字段，不依赖 XSD 校验"
+        }
+      ],
+      "used_in": [
+        "_tools/build_dwca.py",
+        "dataset/README.md",
+        "dataset/dwca/eml.xml"
+      ],
+      "notes": "该文件是 XStream 式宽松解析（switch + setter），不做 XSD 校验，所以 profile 1.1 不认的 shortName 仍会被 ChecklistBank 正常读取。",
+      "accessed": "2026-12-14T04:08:59+08:00",
+      "canonical_key": "url:https://raw.githubusercontent.com/CatalogueOfLife/backend/master/metadata/src/main/java/life/catalogue/metadata/eml/EmlParser.java",
+      "id": "S0834"
+    },
+    {
+      "title": "DataCite REST API 记录 10.48580/dh229",
+      "source_type": "database",
+      "reliability": "official",
+      "doi": "10.48580/dh229",
+      "url": "https://api.datacite.org/dois/10.48580/dh229",
+      "publisher": "DataCite",
+      "lang": "en",
+      "license": "unknown",
+      "retrieved_via": "python urllib",
+      "evidence": [
+        {
+          "quote": "\"doi\":\"10.48580/dh229\",\"prefix\":\"10.48580\",\"suffix\":\"dh229\",\"identifiers\":[{\"identifier\":\"10.5281/zenodo.25093898\",\"identifierType\":\"doi\"}]",
+          "locator": "GET /dois/10.48580/dh229 响应体 data.attributes（doi / identifiers）",
+          "note": "概念 DOI 已注册；同时登记了 Zenodo 概念 DOI 10.5281/zenodo.25093898 作为 identifier"
+        },
+        {
+          "quote": "\"version\":\"2026-12-11\"",
+          "locator": "响应体 data.attributes.version",
+          "note": "已发布版本号为 2026-12-11，与仓库 _config.yml 的 dataset.version 一致"
+        }
+      ],
+      "used_in": [
+        "_config.yml",
+        "api.md",
+        "data.md",
+        "dataset/metadata.json",
+        "download.md"
+      ],
+      "notes": "响应 data.attributes.state = findable，url = https://www.checklistbank.org/dataset/317064（即概念 DOI 解析目标）。",
+      "accessed": "2026-12-14T04:08:59+08:00",
+      "canonical_key": "doi:10.48580/dh229",
+      "id": "S0835"
+    },
+    {
+      "title": "DataCite REST API 响应：10.48580/dh229.v2（HTTP 404）",
+      "source_type": "database",
+      "reliability": "official",
+      "doi": "10.48580/dh229.v2",
+      "url": "https://api.datacite.org/dois/10.48580/dh229.v2",
+      "publisher": "DataCite",
+      "lang": "en",
+      "license": "unknown",
+      "retrieved_via": "python urllib",
+      "evidence": [
+        {
+          "quote": "{\"errors\":[{\"status\":\"404\",\"title\":\"The resource you are looking for doesn't exist.\"}]}",
+          "locator": "GET /dois/10.48580/dh229.v2 的 HTTP 404 响应体",
+          "note": "版本 DOI 在 DataCite 查不到，doi.org 直链返回 404；因此页面只把版本 DOI 作为文本（<code>）呈现，不生成可点链接"
+        }
+      ],
+      "used_in": [
+        "api.md",
+        "data.md",
+        "download.md",
+        "en/api.md",
+        "en/data.md",
+        "en/download.md",
+        "es/api.md",
+        "es/data.md",
+        "es/download.md"
+      ],
+      "notes": "另外抽查 10.48580/dh229.v1 / .v0 / .1 / -2 / .v2.1 均为 404，说明当前只有概念 DOI 已注册；DataCite 公共 API 对未发布（draft）DOI 也返回 404，故无法区分「未注册」与「已预留未发布」。",
+      "accessed": "2026-12-14T04:08:59+08:00",
+      "canonical_key": "doi:10.48580/dh229.v2",
+      "id": "S0836"
+    },
+    {
+      "title": "ChecklistBank dataset API 317064",
+      "source_type": "database",
+      "reliability": "official",
+      "url": "https://api.checklistbank.org/dataset/317064",
+      "publisher": "ChecklistBank (Catalogue of Life)",
+      "lang": "en",
+      "license": "unknown",
+      "retrieved_via": "python urllib",
+      "evidence": [
+        {
+          "quote": "\"geographicScope\":\"Global\",\"taxonomicScope\":\"Extant Isoptera (Blattodea): 13 families, 18 subfamilies, 326 genera, 3021 species, 68 subspecies\"",
+          "locator": "GET /dataset/317064 响应体（geographicScope / taxonomicScope）",
+          "note": "ChecklistBank 记录的覆盖范围文本与本次 build_dwca.py 动态生成的 generalTaxonomicCoverage 完全一致（13 科 / 18 亚科 / 326 属 / 3021 种 / 68 亚种），计数未漂移"
+        },
+        {
+          "quote": "\"url\":\"https://termite-extant-isoptera.org/\"",
+          "locator": "响应体（url）",
+          "note": "已发布记录的主页回链就是站点根地址，与 eml.xml 的 <distribution><online><url> 一致"
+        }
+      ],
+      "used_in": [
+        "_config.yml",
+        "_tools/build_dwca.py",
+        "api.md",
+        "data.md",
+        "download.md"
+      ],
+      "notes": "同一响应里 contact 含 orcid 0009-0009-8563-8559 与 email Termite-Extant-Isoptera@protonmail.com，creator 为 Green, Bennet，license 'cc by'，version 2026-12-11；确认本次改 eml 未触碰这些既有事实。",
+      "accessed": "2026-12-14T04:08:59+08:00",
+      "canonical_key": "url:https://api.checklistbank.org/dataset/317064",
+      "id": "S0837"
     }
   ]
 }

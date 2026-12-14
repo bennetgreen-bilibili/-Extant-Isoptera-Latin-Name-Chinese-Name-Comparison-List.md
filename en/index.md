@@ -16,7 +16,7 @@ permalink: /en/
  "@type": "Dataset",
  "@id": "https://termite-extant-isoptera.org/#dataset",
 {% if site.dataset.doi %} "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "{{ site.dataset.doi }}" },
- "sameAs": "https://doi.org/{{ site.dataset.doi }}",
+ "sameAs": ["https://doi.org/{{ site.dataset.doi }}"{%- if site.dataset.checklistbank_url -%}, "https://doi.org/{{ site.dataset.checklistbank_doi }}", {{ site.dataset.checklistbank_url | jsonify }}{%- endif -%}],
 {% endif %} "name": "Extant Isoptera (Termites) Latin–Chinese Name Comparison List ({{ site.dataset.version }})",
  "alternateName": "Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List",
  "description": "Latin–Chinese name comparison list of extant Isoptera (termites): 13 families, 326 genera, 3021 species, 68 subspecies. Data split by clade/family/subfamily; the entry point data/index.json contains the full taxonomic tree.",
@@ -212,7 +212,7 @@ permalink: /en/
     <p>Compiled by <strong>班奈特格林 (Bennet Green, bilibili)</strong>; personal work, free to use with attribution (equivalent to CC BY 4.0; illustration copyrights belong to their photographers). Current version: <strong>{{ site.dataset.version }} (final)</strong>; <code>*</code> marks the type species, (N) is the reference number.</p>
     <p>Main sources: 《白蚁学》 (Termitology), 《世界白蚁中文名录》 (World Termite Chinese-Name List), 《中国动物志》 (Fauna Sinica), <a href="https://www.termitologia.net/">termitologia.net</a>, <a href="http://organismnames.com/query.htm">organismnames.com</a>, <a href="https://www.gbif.org/">GBIF</a>; other references are listed at the end of the List page.</p>
     <blockquote>{% if site.dataset.doi %}班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) (Version {{ site.dataset.version }}) [Data set]. {{ site.dataset.publisher }}. https://doi.org/{{ site.dataset.doi }}{% else %}班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) ({{ site.dataset.version }}). https://termite-extant-isoptera.org/en/{% endif %}</blockquote>
-    {% if site.dataset.doi %}<p class="doi-line"><strong>Dataset DOI</strong>: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a> (version DOI){% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a> (concept DOI, always points to the latest version){% endif %} · <a href="{{ site.base_url }}/en/data/">Data &amp; field documentation</a></p>{% endif %}
+    {% if site.dataset.doi %}<p class="doi-line"><strong>Dataset DOI</strong>: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a> (version DOI){% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a> (concept DOI, always points to the latest version){% endif %} · <a href="{{ site.base_url }}/en/data/">Data &amp; field documentation</a> · <a href="{{ site.dataset.checklistbank_url }}">ChecklistBank dataset page</a> (<a href="https://doi.org/{{ site.dataset.checklistbank_doi }}">{{ site.dataset.checklistbank_doi }}</a>)</p>{% endif %}
   </div>
   <div class="colophon-col">
     <h2>Contact &amp; Literature Contributions</h2>

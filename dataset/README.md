@@ -73,6 +73,14 @@
 
 **引用请优先引本包的 DOI（永久、带版本）**；网站适合检索与浏览，DOI 归档版本适合论文引用与长期保存。
 
+**ChecklistBank 托管副本 Hosted copy on ChecklistBank**
+
+- 数据集页 Dataset page：<https://www.checklistbank.org/dataset/317064>（Dataset Key `317064`）
+- 概念 DOI Concept DOI：`10.48580/dh229` — 始终指向最新版 always resolves to the latest version
+- 版本 DOI Version DOI：`10.48580/dh229.v2` — 对应 2026-12-11 导入的 DwC-A 快照；由 ChecklistBank 自动分配，`eml.xml` 只登记、不改写 it is assigned by ChecklistBank and only registered in `eml.xml`, never overwritten
+- 机器可读元数据 Machine-readable metadata：<https://api.checklistbank.org/dataset/317064>
+- `eml.xml` 的 `<shortName>` 为 `TermiteChecklist`（ChecklistBank 用它识别数据集 Alias），`<alternateIdentifier>` 列出 Zenodo 版本/概念 DOI、站点 URL 与上述两个 ChecklistBank DOI。
+
 ## 编制方法与数据来源 Provenance and methods
 
 分类框架以 Krishna 等《Treatise on the Isoptera of the world》(2013) 与 Hellemans 等 (2024, *Nature Communications* 15:6724) 的现生类群分类为主，属、种与异名信息参考 termitologia.net、GBIF、《中国动物志》《白蚁学》等资料。
@@ -129,7 +137,7 @@
 | `dwca/meta.xml` | metafile：core 的 `rowType` 为 `dwc:Taxon`（含 `<id index="0"/>`），另有一个 `VernacularName` 扩展（含 `<coreid index="0"/>`） |
 | `dwca/taxon.csv` | core 表，4134 行 = 接受名 3446（13 科 + 18 亚科 + 326 属 + 3021 种 + 68 亚种）+ 异名 688 |
 | `dwca/vernacularname.csv` | 中文正名扩展，3446 行，`language` 用 ISO 639-1 的 `zh` |
-| `dwca/eml.xml` | EML 2.1.1 / GBIF Metadata Profile 资源元数据（标题、摘要、许可、关键词、联系人） |
+| `dwca/eml.xml` | EML 2.1.1 / GBIF Metadata Profile 资源元数据（`alternateIdentifier`、`shortName`、标题、摘要、关键词、许可、覆盖范围、联系人与在线地址） |
 | `dwca/CHECKSUMS.sha256` | 上述四个文件的 SHA-256 |
 
 core 表的列（与 `meta.xml` 的 `index` 一一对应）：`taxonID`、`scientificName`、`scientificNameAuthorship`、`taxonRank`、`taxonomicStatus`、`acceptedNameUsageID`、`parentNameUsageID`、`kingdom`、`phylum`、`class`、`order`、`family`、`subfamily`、`genus`、`higherClassification`、`nomenclaturalCode`、`vernacularName`、`taxonRemarks`。

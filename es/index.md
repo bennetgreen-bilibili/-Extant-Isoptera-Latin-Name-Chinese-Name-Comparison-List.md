@@ -16,7 +16,7 @@ permalink: /es/
  "@type": "Dataset",
  "@id": "https://termite-extant-isoptera.org/#dataset",
 {% if site.dataset.doi %} "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "{{ site.dataset.doi }}" },
- "sameAs": "https://doi.org/{{ site.dataset.doi }}",
+ "sameAs": ["https://doi.org/{{ site.dataset.doi }}"{%- if site.dataset.checklistbank_url -%}, "https://doi.org/{{ site.dataset.checklistbank_doi }}", {{ site.dataset.checklistbank_url | jsonify }}{%- endif -%}],
 {% endif %} "name": "Isópteros actuales (termitas): lista comparativa de nombres latinos y chinos ({{ site.dataset.version }})",
  "alternateName": "Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List",
  "description": "Lista comparativa de nombres latinos y chinos de los isópteros (termitas) actuales: 13 familias, 326 géneros, 3021 especies y 68 subespecies. Datos divididos por clado/familia/subfamilia; el punto de entrada data/index.json contiene el árbol taxonómico completo.",
@@ -212,7 +212,7 @@ permalink: /es/
     <p>Compilada por <strong>班奈特格林 (Bennet Green, bilibili)</strong>; obra personal, de uso libre citando al autor (equivalente a CC BY 4.0; los derechos de las ilustraciones pertenecen a sus fotógrafos). Versión actual: <strong>{{ site.dataset.version }} (definitiva)</strong>; <code>*</code> marca la especie tipo, (N) es el número de referencia.</p>
     <p>Fuentes principales: 《白蚁学》 (Termitology), 《世界白蚁中文名录》 (World Termite Chinese-Name List), 《中国动物志》 (Fauna Sinica), <a href="https://www.termitologia.net/">termitologia.net</a>, <a href="http://organismnames.com/query.htm">organismnames.com</a>, <a href="https://www.gbif.org/">GBIF</a>; el resto de las referencias se lista al final del listado.</p>
     <blockquote>{% if site.dataset.doi %}班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) (Versión {{ site.dataset.version }}) [Data set]. {{ site.dataset.publisher }}. https://doi.org/{{ site.dataset.doi }}{% else %}班奈特格林 (Bennet Green). (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》 (Extant Isoptera Latin–Chinese Name Comparison List) ({{ site.dataset.version }}). https://termite-extant-isoptera.org/es/{% endif %}</blockquote>
-    {% if site.dataset.doi %}<p class="doi-line"><strong>DOI del conjunto de datos</strong>: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a> (DOI de versión){% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a> (DOI de concepto, apunta siempre a la última versión){% endif %} · <a href="{{ site.base_url }}/es/data/">Datos y documentación de campos</a></p>{% endif %}
+    {% if site.dataset.doi %}<p class="doi-line"><strong>DOI del conjunto de datos</strong>: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a> (DOI de versión){% if site.dataset.concept_doi %} · <a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a> (DOI de concepto, apunta siempre a la última versión){% endif %} · <a href="{{ site.base_url }}/es/data/">Datos y documentación de campos</a> · <a href="{{ site.dataset.checklistbank_url }}">página del conjunto de datos en ChecklistBank</a> (<a href="https://doi.org/{{ site.dataset.checklistbank_doi }}">{{ site.dataset.checklistbank_doi }}</a>)</p>{% endif %}
   </div>
   <div class="colophon-col">
     <h2>Contacto y aportes bibliográficos</h2>

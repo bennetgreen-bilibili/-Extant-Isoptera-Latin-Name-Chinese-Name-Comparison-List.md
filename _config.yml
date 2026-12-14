@@ -159,6 +159,15 @@ dataset:
   license_url: "https://creativecommons.org/licenses/by/4.0/"
   archive_file: "downloads/isoptera-checklist-v2026.12.11.zip"  # 与 build_dataset.py 输出一致
   dwca_file: "downloads/isoptera-checklist-v2026.12.11-dwca.zip"  # Darwin Core Archive（JSON-LD distribution 用）
+  # ChecklistBank（GBIF 基础设施）二次发布。Dataset Key 与 DOI 由 ChecklistBank 分配，
+  # 同步值见 dataset/metadata.json 的 checklistbank 区块；三语 data / download / api 页、
+  # 首页 DOI 行与 JSON-LD sameAs 都从这里取值。
+  checklistbank_key: "317064"                                          # Dataset Key
+  checklistbank_url: "https://www.checklistbank.org/dataset/317064"    # 数据集展示主页
+  checklistbank_api: "https://api.checklistbank.org/dataset/317064"    # 机器可读元数据 API
+  checklistbank_doi: "10.48580/dh229"                                  # 概念 DOI（始终指向最新版）
+  checklistbank_version_doi: "10.48580/dh229.v2"                       # 版本 DOI
+  checklistbank_version_date: "2026-12-11"                             # 该版本 DOI 对应的导入快照
 
 # ---------------------------------------------------------------------------
 # 外部权威库（物种页「其他数据库」外链 + JSON-LD sameAs）

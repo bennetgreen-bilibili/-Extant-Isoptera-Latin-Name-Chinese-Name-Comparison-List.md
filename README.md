@@ -57,6 +57,7 @@
   - `downloads/isoptera-checklist-v<版本>.zip`：可直接上传 Zenodo 的归档包（downloads 页自动列出）
   - 仓库根 `CITATION.cff`（GitHub 仓库页「Cite this repository」按钮）与 `.zenodo.json`（Zenodo GitHub 集成）
 - 元数据唯一来源：`dataset/metadata.json`（标题、描述、作者、关键词、许可、DOI、相关标识符、来源）。
+- ChecklistBank 发布副本：Dataset Key `317064`，数据集页 <https://www.checklistbank.org/dataset/317064>；概念 DOI `10.48580/dh229`（始终指向最新版），版本 DOI `10.48580/dh229.v2`（对应 2026-12-11 导入的 DwC-A 快照）；机器可读元数据 <https://api.checklistbank.org/dataset/317064>。`dataset/metadata.json` 的 `checklistbank` 区块与 `relatedIdentifiers` 登记这两类 DOI 与链接，`.github/workflows/build_dwca.py` 据此生成 `dataset/dwca/eml.xml` 的 `alternateIdentifier`。
 - 命令：`python .github/workflows/build_dataset.py`（自检）、`--write`（写入）、`--check`（校验仓库内产物是否最新）。
 - **铸造成 DOI 后**：把 DOI 填进 `dataset/metadata.json` 的 `doi.version` / `doi.concept` 和 `_config.yml` 的 `dataset.doi` / `dataset.concept_doi`，再跑 `--write`。站内「引用与 DOI」区块、页脚 DOI 链接、`<link rel="cite-as">`、首页 JSON-LD 的 `identifier` 会自动出现，不需要改页面。
 - 完整操作流程（Zenodo 预留 DOI 的先后顺序、GBIF checklist 二次发布、ScienceDB 国内路线、Google Dataset Search 收录、常见坑）：见 `_tools/数据集DOI与归档发布指南.md`。

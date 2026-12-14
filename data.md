@@ -30,6 +30,8 @@ permalink: /data/
   <li><a href="{{ site.base_url }}/dataset/README.md">数据集说明 README</a> — 来源、方法、字段、限制与引用</li>
 </ul>
 
+{% if site.dataset.checklistbank_url %}<p><strong>ChecklistBank 托管</strong>：本名录的 Darwin Core Archive 已同步发布于 ChecklistBank，<a href="{{ site.dataset.checklistbank_url }}">数据集页</a>（Dataset Key <code>{{ site.dataset.checklistbank_key }}</code>）。概念 DOI <a href="https://doi.org/{{ site.dataset.checklistbank_doi }}">{{ site.dataset.checklistbank_doi }}</a> 始终指向最新版；本版 DOI <code>{{ site.dataset.checklistbank_version_doi }}</code> 对应 {{ site.dataset.checklistbank_version_date }} 的导入快照。机器可读元数据 API：<a href="{{ site.dataset.checklistbank_api }}"><code>api.checklistbank.org/dataset/{{ site.dataset.checklistbank_key }}</code></a>。</p>{% endif %}
+
 {% if site.dataset.doi %}<p><strong>DOI（版本 {{ site.dataset.version }}）</strong>：<a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a>{% if site.dataset.concept_doi %}　<strong>概念 DOI（始终指向最新版）</strong>：<a href="https://doi.org/{{ site.dataset.concept_doi }}">{{ site.dataset.concept_doi }}</a>{% endif %}</p>
 
 <p><strong>引用格式（APA）</strong>：班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》({{ site.dataset.version }} 版) [Data set]. {{ site.dataset.publisher }}. <a href="https://doi.org/{{ site.dataset.doi }}">https://doi.org/{{ site.dataset.doi }}</a></p>{% else %}<p><strong>引用格式（APA）</strong>：班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》({{ site.dataset.version }} 版) [Data set]. <a href="{{ site.base_url }}/">{{ site.base_url }}/</a></p>

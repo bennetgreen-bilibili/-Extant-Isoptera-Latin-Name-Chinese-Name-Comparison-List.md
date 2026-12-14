@@ -204,7 +204,9 @@ curl -s https://termite-extant-isoptera.org/api/v1/names.json \
 
 Cite la API o los datos con el DOI de la versión del conjunto de datos:
 
-> Bennet Green. Extant Isoptera (termites): Latin scientific names and Chinese standard names, version 2026.11.21. Zenodo. https://doi.org/10.5281/zenodo.23646836
+> Bennet Green. Extant Isoptera (termites): Latin scientific names and Chinese standard names, version {{ site.dataset.version }}. Zenodo. https://doi.org/{{ site.dataset.doi }}
+
+{% if site.dataset.checklistbank_url %}<p>El listado también se aloja en ChecklistBank (Dataset Key <code>{{ site.dataset.checklistbank_key }}</code>), y sus metadatos pueden consultarse mediante la API estándar de ChecklistBank: <a href="{{ site.dataset.checklistbank_api }}">{{ site.dataset.checklistbank_api }}</a>. El DOI conceptual <a href="https://doi.org/{{ site.dataset.checklistbank_doi }}">{{ site.dataset.checklistbank_doi }}</a> siempre apunta a la última versión; el DOI de esta versión, <code>{{ site.dataset.checklistbank_version_doi }}</code>, corresponde a la instantánea importada el {{ site.dataset.checklistbank_version_date }}.</p>{% endif %}
 
 La licencia es [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copiar, redistribuir y adaptar es libre con atribución.
 

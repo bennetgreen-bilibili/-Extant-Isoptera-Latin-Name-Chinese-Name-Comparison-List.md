@@ -204,7 +204,9 @@ curl -s https://termite-extant-isoptera.org/api/v1/names.json \
 
 引用本接口或数据时使用数据集版本 DOI：
 
-> 班奈特格林. 现存等翅下目（白蚁）拉丁学名—中文正名对照名录（2026.11.21 版）. Zenodo. https://doi.org/10.5281/zenodo.23646836
+> 班奈特格林. 现存等翅下目（白蚁）拉丁学名—中文正名对照名录（{{ site.dataset.version }} 版）. Zenodo. https://doi.org/{{ site.dataset.doi }}
+
+{% if site.dataset.checklistbank_url %}<p>本名录同步托管于 ChecklistBank（Dataset Key <code>{{ site.dataset.checklistbank_key }}</code>），也可通过标准 ChecklistBank API 查询其元数据：<a href="{{ site.dataset.checklistbank_api }}">{{ site.dataset.checklistbank_api }}</a>。概念 DOI <a href="https://doi.org/{{ site.dataset.checklistbank_doi }}">{{ site.dataset.checklistbank_doi }}</a> 始终指向最新版，本版 DOI <code>{{ site.dataset.checklistbank_version_doi }}</code> 对应 {{ site.dataset.checklistbank_version_date }} 的导入快照。</p>{% endif %}
 
 许可为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)：复制、分发、改编均可，需注明作者与来源。
 
