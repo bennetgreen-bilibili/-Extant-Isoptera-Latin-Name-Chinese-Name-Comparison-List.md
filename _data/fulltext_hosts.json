@@ -55,7 +55,7 @@
   "zenodo.org": {
     "fails": 0,
     "blocked_until": 0,
-    "last": 1795109376.0411665,
+    "last": 1797282336.724824,
     "last_reason": "ok"
   },
   "www.biodiversitylibrary.org": {
@@ -132,8 +132,8 @@
     "last_reason": "HTTP 403"
   },
   "academic.oup.com": {
-    "fails": 1,
-    "last": 1795108900.7971706,
+    "fails": 2,
+    "last": 1797282384.0626614,
     "last_reason": "HTTP 403"
   },
   "ri.conicet.gov.ar": {
@@ -154,8 +154,13 @@
     "last_reason": "ok"
   },
   "www.persee.fr": {
+    "fails": 2,
+    "last": 1797282347.5474677,
+    "last_reason": "HTTP 403"
+  },
+  "pure.mpg.de": {
     "fails": 1,
-    "last": 1795109732.44644,
+    "last": 1797282541.9996483,
     "last_reason": "HTTP 403"
   }
 }

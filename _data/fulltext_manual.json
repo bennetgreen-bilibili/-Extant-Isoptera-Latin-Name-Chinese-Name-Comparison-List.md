@@ -1,8 +1,88 @@
 {
-  "updated_at": "2026-11-20 06:07",
-  "count": 105,
+  "updated_at": "2026-12-14 21:09",
+  "count": 108,
   "note": "自动生成：待人工获取的 OA 全文。抓取成功或本地 library-add 后自动移除。不要手工编辑本文件，改由 _tools/fetch_fulltext.py --write 重建。",
   "items": [
+    {
+      "doi": "10.1046/j.1439-0418.2002.00670.x",
+      "title": "The pest termites of South America: taxonomy, distribution and status",
+      "year": 2002,
+      "venue": "Journal of Applied Entomology",
+      "publisher": "Wiley",
+      "cited_by": 354,
+      "landing": "https://doi.org/10.1046/j.1439-0418.2002.00670.x",
+      "reason": "blocked",
+      "hosts": [
+        "doi.org"
+      ],
+      "tried": [
+        "https://doi.org/10.1046/j.1439-0418.2002.00670.x"
+      ],
+      "last_result": "doi.org/10.1046/j.1439-0418.2002.00670.x→冷却中，跳过",
+      "last_tried": 1797282358.6885052,
+      "first_seen": 1797282545.5663073,
+      "attempts": 1
+    },
+    {
+      "doi": "10.1016/s0168-6496(03)00026-6",
+      "title": "Molecular analysis of bacterial microbiota in the gut of the termite Reticulitermes speratus (Isoptera; Rhinotermitidae)",
+      "year": 2003,
+      "venue": "FEMS Microbiology Ecology",
+      "publisher": "Oxford University Press (OUP)",
+      "cited_by": 310,
+      "landing": "https://academic.oup.com/femsec/article-pdf/44/2/231/18092008/44-2-231.pdf",
+      "reason": "blocked",
+      "hosts": [
+        "academic.oup.com"
+      ],
+      "tried": [
+        "https://academic.oup.com/femsec/article-pdf/44/2/231/18092008/44-2-231.pdf"
+      ],
+      "last_result": "academic.oup.com/femsec/article-pdf/44/2/231/18092008/44-2-231.pdf→HTTP 403",
+      "last_tried": 1797282384.062695,
+      "first_seen": 1797282545.5663073,
+      "attempts": 1
+    },
+    {
+      "doi": "10.1046/j.1365-2435.2003.00718.x",
+      "title": "Differential role of symbiotic fungi in lignin degradation and food provision for fungus‐growing termites (Macrotermitinae: Isoptera)",
+      "year": 2003,
+      "venue": "Functional Ecology",
+      "publisher": "Wiley",
+      "cited_by": 154,
+      "landing": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1365-2435.2003.00718.x",
+      "reason": "blocked",
+      "hosts": [
+        "onlinelibrary.wiley.com"
+      ],
+      "tried": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1365-2435.2003.00718.x"
+      ],
+      "last_result": "onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1365-2435.2003.00718.x→冷却中，跳过",
+      "last_tried": 1797282399.472366,
+      "first_seen": 1797282545.5663073,
+      "attempts": 1
+    },
+    {
+      "doi": "10.1017/s0007485300000663",
+      "title": "Prospects for the biological control of subterranean termites (Isoptera: Rhinotermitidae), with special reference to Coptotermes formosanus",
+      "year": 2000,
+      "venue": "Bulletin of Entomological Research",
+      "publisher": "Cambridge University Press",
+      "cited_by": 151,
+      "landing": "https://doi.org/10.1017/s0007485300000663",
+      "reason": "blocked",
+      "hosts": [
+        "doi.org"
+      ],
+      "tried": [
+        "https://doi.org/10.1017/s0007485300000663"
+      ],
+      "last_result": "doi.org/10.1017/s0007485300000663→冷却中，跳过",
+      "last_tried": 1797282412.8425708,
+      "first_seen": 1797282545.5663073,
+      "attempts": 1
+    },
     {
       "doi": "10.1023/a:1010301308649",
       "title": "Nootkatone Is a Repellent for Formosan Subterranean Termite (Coptotermes formosanus)",
@@ -21,6 +101,46 @@
       "last_result": "hdl.handle.net/11380/455822→返回网页非 PDF",
       "last_tried": 1794807773.7860675,
       "first_seen": 1794808106.714615,
+      "attempts": 1
+    },
+    {
+      "doi": "10.1046/j.1440-1703.1998.00262.x",
+      "title": "Methane and hydrogen production in a termite‐symbiont system",
+      "year": 1998,
+      "venue": "Ecological Research",
+      "publisher": "Wiley",
+      "cited_by": 94,
+      "landing": "https://doi.org/10.1046/j.1440-1703.1998.00262.x",
+      "reason": "blocked",
+      "hosts": [
+        "doi.org"
+      ],
+      "tried": [
+        "https://doi.org/10.1046/j.1440-1703.1998.00262.x"
+      ],
+      "last_result": "doi.org/10.1046/j.1440-1703.1998.00262.x→冷却中，跳过",
+      "last_tried": 1797282509.6923876,
+      "first_seen": 1797282545.5663073,
+      "attempts": 1
+    },
+    {
+      "doi": "10.2307/3495774",
+      "title": "A New Introduction of a Subterranean Termite, Coptotermes havilandi Holmgren (Isoptera: Rhinotermitidae) in Miami, Florida",
+      "year": 1997,
+      "venue": "Florida Entomologist",
+      "publisher": "Walter de Gruyter GmbH",
+      "cited_by": 88,
+      "landing": "https://doi.org/10.2307/3495774",
+      "reason": "blocked",
+      "hosts": [
+        "doi.org"
+      ],
+      "tried": [
+        "https://doi.org/10.2307/3495774"
+      ],
+      "last_result": "doi.org/10.2307/3495774→冷却中，跳过",
+      "last_tried": 1797282515.816083,
+      "first_seen": 1797282545.5663073,
       "attempts": 1
     },
     {
@@ -1646,23 +1766,23 @@
       "attempts": 1
     },
     {
-      "doi": "10.1007/s00040-013-0335-1",
-      "title": "Kalotermes sinaicus Kemner (Isoptera, Kalotermitidae): new morphological and genetic evidence, and assignment to the new genus Longicaputermes gen. nov",
-      "year": 2014,
-      "venue": "Insectes Sociaux",
-      "publisher": "Springer Nature",
-      "cited_by": 13,
-      "landing": "https://doi.org/10.1007/s00040-013-0335-1",
+      "doi": "10.1603/0013-8746(2002)095[0753:acgaot]2.0.co;2",
+      "title": "A Comparative Genetic Analysis of the Subterranean Termite Genus Reticulitermes (Isoptera: Rhinotermitidae)",
+      "year": 2002,
+      "venue": "Annals of the Entomological Society of America",
+      "publisher": "Oxford University Press (OUP)",
+      "cited_by": 112,
+      "landing": "https://hdl.handle.net/11511/62967",
       "reason": "no-pdf-link",
       "hosts": [
-        "doi.org"
+        "hdl.handle.net"
       ],
       "tried": [
-        "https://doi.org/10.1007/s00040-013-0335-1"
+        "https://hdl.handle.net/11511/62967"
       ],
-      "last_result": "doi.org/10.1007/s00040-013-0335-1→落地页无 PDF 地址（200）",
-      "last_tried": 1795099468.1248913,
-      "first_seen": 1795099497.517668,
+      "last_result": "hdl.handle.net/11511/62967→落地页无 PDF 地址（None）",
+      "last_tried": 1797282502.2864914,
+      "first_seen": 1797282545.5663073,
       "attempts": 1
     },
     {
@@ -1823,46 +1943,6 @@
       "last_result": "repository.ffpri.go.jp/records/2006865→落地页无 PDF 地址（200）",
       "last_tried": 1795100349.012027,
       "first_seen": 1795100409.5485091,
-      "attempts": 1
-    },
-    {
-      "doi": "10.11646/zootaxa.5787.1.6",
-      "title": "Two new termite species (Blattodea: Termitidae: Apicotermitinae and Mirocapritermitinae) from the Western Ghats, India",
-      "year": 2026,
-      "venue": "Zootaxa",
-      "publisher": "Magnolia Press",
-      "cited_by": 0,
-      "landing": "http://publication.plazi.org/id/7240FF824614FFE9085BFFFBA257FFE4",
-      "reason": "no-pdf-link",
-      "hosts": [
-        "publication.plazi.org"
-      ],
-      "tried": [
-        "http://publication.plazi.org/id/7240FF824614FFE9085BFFFBA257FFE4"
-      ],
-      "last_result": "publication.plazi.org/id/7240FF824614FFE9085BFFFBA257FFE4→落地页无 PDF 地址（200）",
-      "last_tried": 1795098638.5254512,
-      "first_seen": 1795099497.517668,
-      "attempts": 1
-    },
-    {
-      "doi": "10.11646/zootaxa.5814.4.3",
-      "title": "Mapinguaritermes marizalensis, a new species of Syntermitinae (Blattodea, Termitidae) from Brazilian Amazon",
-      "year": 2026,
-      "venue": "Zootaxa",
-      "publisher": "Magnolia Press",
-      "cited_by": 0,
-      "landing": "http://publication.plazi.org/id/5F2202754378D8314969FFB1F00A5B63",
-      "reason": "no-pdf-link",
-      "hosts": [
-        "publication.plazi.org"
-      ],
-      "tried": [
-        "http://publication.plazi.org/id/5F2202754378D8314969FFB1F00A5B63"
-      ],
-      "last_result": "publication.plazi.org/id/5F2202754378D8314969FFB1F00A5B63→落地页无 PDF 地址（200）",
-      "last_tried": 1795098710.092439,
-      "first_seen": 1795099497.517668,
       "attempts": 1
     },
     {
@@ -2142,26 +2222,6 @@
       ],
       "last_result": "doi.org/10.1080/09397140.2005.10638083→落地页无 PDF 地址（403）",
       "last_tried": 1795108860.2716215,
-      "first_seen": 1795109732.4552033,
-      "attempts": 1
-    },
-    {
-      "doi": "10.1080/00222939500770641",
-      "title": "New genera and species of soil feeding termites (Isoptera: Termitidae) from African savannas",
-      "year": 1995,
-      "venue": "Journal of Natural History",
-      "publisher": "Taylor & Francis",
-      "cited_by": 0,
-      "landing": "https://doi.org/10.1080/00222939500770641",
-      "reason": "no-pdf-link",
-      "hosts": [
-        "doi.org"
-      ],
-      "tried": [
-        "https://doi.org/10.1080/00222939500770641"
-      ],
-      "last_result": "doi.org/10.1080/00222939500770641→落地页无 PDF 地址（403）",
-      "last_tried": 1795108939.406587,
       "first_seen": 1795109732.4552033,
       "attempts": 1
     }

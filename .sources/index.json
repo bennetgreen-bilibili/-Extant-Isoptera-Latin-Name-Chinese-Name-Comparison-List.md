@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 845,
+    "count": 854,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-15T02:21:47+08:00",
+    "updated": "2026-12-14T21:09:05+00:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -39112,25 +39112,25 @@
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.11646/zootaxa.2328.1.3",
-      "file_path": "_unpublished/文库/A-new-termite-species-(Isoptera-Termitidae-Termitinae-Amitermes)-and-first-recor",
-      "chars": 58677,
-      "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/A-new-termite-species-(Isoptera-Termitidae-Termitinae-Amitermes)-and-first-recor（9 页，58677 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "file_path": "_unpublished/文库/10.11646-zootaxa.2328.1.3",
+      "chars": 1175,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:04:13+08:00",
+      "notes": "全文存于 _unpublished/文库/10.11646-zootaxa.2328.1.3（1175 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 站点拦截下载，仅存完整摘要（1174 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
       "library": {
-        "book": "A-new-termite-species-(Isoptera-Termitidae-Termitinae-Amitermes)-and-first-recor",
+        "book": "10.11646-zootaxa.2328.1.3",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-14T21:04:13",
         "chunks": [
           {
-            "chunk": "0001-0009",
-            "txt": "_unpublished/文库/A-new-termite-species-(Isoptera-Termitidae-Termitinae-Amitermes)-and-first-recor/0001-0009.txt",
-            "chars": 58677,
-            "paragraphs": 591,
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.11646-zootaxa.2328.1.3/full.txt",
+            "chars": 1175,
+            "paragraphs": 1,
             "table_rows": 0,
-            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\fleet_06\\pdf\\amitermes-latidens-oa0.pdf",
-            "sha256": "8766fc781eb4f5b7cc113caa80f9b685dedea96c73c9b2e8d4152199a65d2d4c",
-            "bytes": 58933
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.11646_zootaxa.2328.1.3-abstract.txt",
+            "sha256": "7cce83966324cfe11db1321cbeddf2b82805138e9a35645d9122a7f23840c04e",
+            "bytes": 1175
           }
         ]
       },
@@ -39138,7 +39138,14 @@
       "doi": "10.11646/zootaxa.2328.1.3",
       "used_in": [],
       "evidence": [],
-      "id": "S0577"
+      "id": "S0577",
+      "publisher": "Zootaxa",
+      "lang": "en",
+      "authors": [
+        "Rudolf H. Scheffrahn",
+        "Jean‐Bernard Huchet"
+      ],
+      "fulltext_status": "abstract-blocked"
     },
     {
       "title": "<i>AMITERMES PALLIDICEPS</i>, A NEW NAME FOR <i>A. PALLIDUS</i> GAY (ISOPTERA: TERMITIDAE)",
@@ -39263,25 +39270,25 @@
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.3406/bsef.2002.16870",
-      "file_path": "_unpublished/文库/Dolichorhinotermes-neli-n.-sp.,-nouvelle-espèce-pour-la-science-et-Cornicapriter",
-      "chars": 16683,
-      "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/Dolichorhinotermes-neli-n.-sp.,-nouvelle-espèce-pour-la-science-et-Cornicapriter（4 页，16683 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "file_path": "_unpublished/文库/10.3406-bsef.2002.16870",
+      "chars": 332,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:05:47+08:00",
+      "notes": "全文存于 _unpublished/文库/10.3406-bsef.2002.16870（332 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 站点拦截下载，仅存完整摘要（331 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
       "library": {
-        "book": "Dolichorhinotermes-neli-n.-sp.,-nouvelle-espèce-pour-la-science-et-Cornicapriter",
+        "book": "10.3406-bsef.2002.16870",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-14T21:05:47",
         "chunks": [
           {
-            "chunk": "0001-0004",
-            "txt": "_unpublished/文库/Dolichorhinotermes-neli-n.-sp.,-nouvelle-espèce-pour-la-science-et-Cornicapriter/0001-0004.txt",
-            "chars": 16683,
-            "paragraphs": 202,
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.3406-bsef.2002.16870/full.txt",
+            "chars": 332,
+            "paragraphs": 1,
             "table_rows": 0,
-            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\fleet_06\\pdf\\dolichorhinotermes-lanciarius-z7076675.pdf",
-            "sha256": "f9ea5f6d6b732035709246854db2874c644c8467860f4e6534f658fc80d7067c",
-            "bytes": 16866
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.3406_bsef.2002.16870-abstract.txt",
+            "sha256": "fa79460782e0539c13171c446947a6c6ea9ff23514e1187cf2a4c9a97f632775",
+            "bytes": 337
           }
         ]
       },
@@ -39289,7 +39296,14 @@
       "doi": "10.3406/bsef.2002.16870",
       "used_in": [],
       "evidence": [],
-      "id": "S0581"
+      "id": "S0581",
+      "publisher": "Bulletin de la Société entomologique de France",
+      "lang": "fr",
+      "authors": [
+        "Alireza Ensaf",
+        "Jean-Marie Betsch"
+      ],
+      "fulltext_status": "abstract-blocked"
     },
     {
       "title": "A revision of the Nearctic termites",
@@ -39329,57 +39343,67 @@
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.11646/zootaxa.5821.3.6",
-      "file_path": "_unpublished/文库/_tmp-fleet_06-pdf-amitermes-latidens-oa0.pdf",
-      "chars": 58677,
-      "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/_tmp-fleet_06-pdf-amitermes-latidens-oa0.pdf（9 页，58677 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "file_path": "_unpublished/文库/10.11646-zootaxa.5821.3.6",
+      "chars": 642,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:05:09+08:00",
+      "notes": "全文存于 _unpublished/文库/10.11646-zootaxa.5821.3.6（642 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 站点拦截下载，仅存完整摘要（641 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
       "library": {
-        "book": "_tmp-fleet_06-pdf-amitermes-latidens-oa0.pdf",
+        "book": "10.11646-zootaxa.5821.3.6",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-14T21:05:09",
         "chunks": [
           {
-            "chunk": "0001-0009",
-            "txt": "_unpublished/文库/_tmp-fleet_06-pdf-amitermes-latidens-oa0.pdf/0001-0009.txt",
-            "chars": 58677,
-            "paragraphs": 591,
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.11646-zootaxa.5821.3.6/full.txt",
+            "chars": 642,
+            "paragraphs": 1,
             "table_rows": 0,
-            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\fleet_06\\pdf\\amitermes-latidens-oa0.pdf",
-            "sha256": "8766fc781eb4f5b7cc113caa80f9b685dedea96c73c9b2e8d4152199a65d2d4c",
-            "bytes": 58933
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.11646_zootaxa.5821.3.6-abstract.txt",
+            "sha256": "8cd20895963e447395c40157cf8b6072cbafbe7f59915d9721dae3cd1d66610f",
+            "bytes": 644
           }
         ]
       },
       "doi": "10.11646/zootaxa.5821.3.6",
       "used_in": [],
       "evidence": [],
-      "id": "S0583"
+      "id": "S0583",
+      "publisher": "Zootaxa",
+      "lang": "en",
+      "year": 2026,
+      "authors": [
+        "Danilo Elias Oliveira",
+        "Mariana de Queiroz Matos",
+        "Julya Pires Souza",
+        "Carolina Cuezzo"
+      ],
+      "fulltext_status": "abstract-blocked"
     },
     {
       "title": "A single endemic and three exotic species of the termite genus Coptotermes (Isoptera, Rhinotermitidae) in the New World",
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.3897/asp.73.e31811",
-      "file_path": "_unpublished/文库/A-single-endemic-and-three-exotic-species-of-the-termite-genus-Coptotermes-(Isop",
-      "chars": 58677,
+      "file_path": "_unpublished/文库/10.3897-asp.73.e31811",
+      "chars": 71845,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/A-single-endemic-and-three-exotic-species-of-the-termite-genus-Coptotermes-(Isop（9 页，58677 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "accessed": "2026-12-14T21:05:37+08:00",
+      "notes": "全文存于 _unpublished/文库/10.3897-asp.73.e31811（16 页，71845 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 全文自动归档（unpaywall PDF）；全文只存本地文库供检索，不发布、不对外分发。标题/作者/年份取自开放元数据，引用以出版方原文为准。",
       "library": {
-        "book": "A-single-endemic-and-three-exotic-species-of-the-termite-genus-Coptotermes-(Isop",
+        "book": "10.3897-asp.73.e31811",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-14T21:05:37",
         "chunks": [
           {
-            "chunk": "0001-0009",
-            "txt": "_unpublished/文库/A-single-endemic-and-three-exotic-species-of-the-termite-genus-Coptotermes-(Isop/0001-0009.txt",
-            "chars": 58677,
-            "paragraphs": 591,
+            "chunk": "0001-0016",
+            "txt": "_unpublished/文库/10.3897-asp.73.e31811/0001-0016.txt",
+            "chars": 71845,
+            "paragraphs": 823,
             "table_rows": 0,
-            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\fleet_06\\pdf\\amitermes-latidens-oa0.pdf",
-            "sha256": "8766fc781eb4f5b7cc113caa80f9b685dedea96c73c9b2e8d4152199a65d2d4c",
-            "bytes": 58933
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/fulltext.pdf",
+            "sha256": "d380663b9e0b03507ef459ea1c6652d898f12825f795c0790443abdadf793d97",
+            "bytes": 73558
           }
         ]
       },
@@ -39412,7 +39436,9 @@
         }
       ],
       "id": "S0584",
-      "url": "https://doi.org/10.3897/asp.73.e31811"
+      "url": "https://doi.org/10.3897/asp.73.e31811",
+      "lang": "en",
+      "license": "cc-by"
     },
     {
       "title": "Australian termites (Isoptera). Notes on Stolotermes, Calotermes, and Coptotermes, with descriptions of new species",
@@ -53465,6 +53491,388 @@
       "used_in": [],
       "evidence": [],
       "id": "S0846"
+    },
+    {
+      "title": "The pest termites of South America: taxonomy, distribution and status",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1046/j.1439-0418.2002.00670.x",
+      "file_path": "_unpublished/文库/10.1046-j.1439-0418.2002.00670.x",
+      "chars": 1063,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:05:58+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1046-j.1439-0418.2002.00670.x（1063 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 站点拦截下载，仅存完整摘要（1062 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
+      "library": {
+        "book": "10.1046-j.1439-0418.2002.00670.x",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T21:05:58",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.1046-j.1439-0418.2002.00670.x/full.txt",
+            "chars": 1063,
+            "paragraphs": 1,
+            "table_rows": 0,
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1046_j.1439-0418.2002.00670.x-abstract.txt",
+            "sha256": "a729600afe9e561711de631351a7c1f2a427018ba705f8e9b7951f844f880c04",
+            "bytes": 1063
+          }
+        ]
+      },
+      "authors": [
+        "Reginaldo Constantino"
+      ],
+      "year": 2002,
+      "publisher": "Journal of Applied Entomology",
+      "lang": "en",
+      "doi": "10.1046/j.1439-0418.2002.00670.x",
+      "fulltext_status": "abstract-blocked",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0847"
+    },
+    {
+      "title": "Molecular analysis of bacterial microbiota in the gut of the termite Reticulitermes speratus (Isoptera; Rhinotermitidae)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1016/s0168-6496(03)00026-6",
+      "file_path": "_unpublished/文库/10.1016-s0168-6496(03)00026-6",
+      "chars": 967,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:06:24+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1016-s0168-6496(03)00026-6（967 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 站点拦截下载，仅存完整摘要（966 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
+      "library": {
+        "book": "10.1016-s0168-6496(03)00026-6",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T21:06:24",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.1016-s0168-6496(03)00026-6/full.txt",
+            "chars": 967,
+            "paragraphs": 1,
+            "table_rows": 0,
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1016_s0168-6496(03)00026-6-abstract.txt",
+            "sha256": "4e09e6155e32a5b83e57c7a096d2bfe486cdee089f9975d2c1c1fbf9deaa12cc",
+            "bytes": 967
+          }
+        ]
+      },
+      "authors": [
+        "Yuichi Hongoh",
+        "Moriya Ohkuma",
+        "Toshiaki Kudo"
+      ],
+      "year": 2003,
+      "publisher": "FEMS Microbiology Ecology",
+      "lang": "en",
+      "doi": "10.1016/s0168-6496(03)00026-6",
+      "fulltext_status": "abstract-blocked",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0848"
+    },
+    {
+      "title": "Differential role of symbiotic fungi in lignin degradation and food provision for fungus‐growing termites (Macrotermitinae: Isoptera)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1046/j.1365-2435.2003.00718.x",
+      "file_path": "_unpublished/文库/10.1046-j.1365-2435.2003.00718.x",
+      "chars": 1757,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:06:39+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1046-j.1365-2435.2003.00718.x（1757 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 站点拦截下载，仅存完整摘要（1756 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
+      "library": {
+        "book": "10.1046-j.1365-2435.2003.00718.x",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T21:06:39",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.1046-j.1365-2435.2003.00718.x/full.txt",
+            "chars": 1757,
+            "paragraphs": 1,
+            "table_rows": 0,
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1046_j.1365-2435.2003.00718.x-abstract.txt",
+            "sha256": "bd27d06a1e780785de5938475bb17ff328e8072e717383c7d96365d7836323d4",
+            "bytes": 1766
+          }
+        ]
+      },
+      "authors": [
+        "Fujio Hyodo",
+        "Ichiro Tayasu",
+        "T. Inoue",
+        "J.-I. Azuma",
+        "Toshiaki Kudo",
+        "Takuya Abe"
+      ],
+      "year": 2003,
+      "publisher": "Functional Ecology",
+      "lang": "en",
+      "doi": "10.1046/j.1365-2435.2003.00718.x",
+      "fulltext_status": "abstract-blocked",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0849"
+    },
+    {
+      "title": "Prospects for the biological control of subterranean termites (Isoptera: Rhinotermitidae), with special reference to Coptotermes formosanus",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1017/s0007485300000663",
+      "file_path": "_unpublished/文库/10.1017-s0007485300000663",
+      "chars": 2146,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:06:52+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1017-s0007485300000663（2146 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 站点拦截下载，仅存完整摘要（2145 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
+      "library": {
+        "book": "10.1017-s0007485300000663",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T21:06:52",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.1017-s0007485300000663/full.txt",
+            "chars": 2146,
+            "paragraphs": 1,
+            "table_rows": 0,
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1017_s0007485300000663-abstract.txt",
+            "sha256": "4668a708ff9895658ec582d9802076db88c33184342c14fd91b9ea4928e9c5c0",
+            "bytes": 2146
+          }
+        ]
+      },
+      "authors": [
+        "Thomas W. Culliney",
+        "J. Kenneth Grace"
+      ],
+      "year": 2000,
+      "publisher": "Bulletin of Entomological Research",
+      "lang": "en",
+      "doi": "10.1017/s0007485300000663",
+      "fulltext_status": "abstract-blocked",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0850"
+    },
+    {
+      "title": "Mitochondrial genomic comparisons of the subterranean termites from the Genus Reticulitermes (Insecta: Isoptera: Rhinotermitidae)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1139/g06-148",
+      "file_path": "_unpublished/文库/10.1139-g06-148",
+      "chars": 2137,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:07:18+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1139-g06-148（2137 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；下载失败，仅存完整摘要（2136 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
+      "library": {
+        "book": "10.1139-g06-148",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T21:07:18",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.1139-g06-148/full.txt",
+            "chars": 2137,
+            "paragraphs": 1,
+            "table_rows": 0,
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1139_g06-148-abstract.txt",
+            "sha256": "413b96a097e3cb6672a14bfc60f07ff2474a1d7df7f0e8bbb7b6bd31442dd53b",
+            "bytes": 2137
+          }
+        ]
+      },
+      "authors": [
+        "Stephen L. Cameron",
+        "Michael F. Whiting"
+      ],
+      "year": 2007,
+      "publisher": "Genome",
+      "lang": "en",
+      "doi": "10.1139/g06-148",
+      "fulltext_status": "abstract-download-failed",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0851"
+    },
+    {
+      "title": "A Comparative Genetic Analysis of the Subterranean Termite Genus Reticulitermes (Isoptera: Rhinotermitidae)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1603/0013-8746(2002)095[0753:acgaot]2.0.co;2",
+      "file_path": "_unpublished/文库/10.1603-0013-8746(2002)095[0753-acgaot]2.0.co;2",
+      "chars": 1226,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:08:22+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1603-0013-8746(2002)095[0753-acgaot]2.0.co;2（1226 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；仅有 OA 落地页（无 PDF 直链）或未找到 OA 全文，仅存完整摘要（1225 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
+      "library": {
+        "book": "10.1603-0013-8746(2002)095[0753-acgaot]2.0.co;2",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T21:08:22",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.1603-0013-8746(2002)095[0753-acgaot]2.0.co;2/full.txt",
+            "chars": 1226,
+            "paragraphs": 1,
+            "table_rows": 0,
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1603_0013-8746(2002)095[0753_acgaot]2.0.co;2-abstract.txt",
+            "sha256": "d7691fcad4cac440fa48422dab9a587062313c42670440675262f19d238bdd1b",
+            "bytes": 1228
+          }
+        ]
+      },
+      "authors": [
+        "James W. Austin",
+        "Allen L. Szalanski",
+        "Paolo Uva",
+        "Anne‐Geneviève Bagnères",
+        "Aykut Kence"
+      ],
+      "year": 2002,
+      "publisher": "Annals of the Entomological Society of America",
+      "lang": "en",
+      "doi": "10.1603/0013-8746(2002)095[0753:acgaot]2.0.co;2",
+      "fulltext_status": "abstract-no-oa",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0852"
+    },
+    {
+      "title": "Methane and hydrogen production in a termite‐symbiont system",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1046/j.1440-1703.1998.00262.x",
+      "file_path": "_unpublished/文库/10.1046-j.1440-1703.1998.00262.x",
+      "chars": 2230,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:08:29+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1046-j.1440-1703.1998.00262.x（2230 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 站点拦截下载，仅存完整摘要（2229 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
+      "library": {
+        "book": "10.1046-j.1440-1703.1998.00262.x",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T21:08:29",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.1046-j.1440-1703.1998.00262.x/full.txt",
+            "chars": 2230,
+            "paragraphs": 1,
+            "table_rows": 0,
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1046_j.1440-1703.1998.00262.x-abstract.txt",
+            "sha256": "7e52b2cdbf9081b5ae684dea09a39d609ee1ebd3efc4800c9a6c3e82e9e10499",
+            "bytes": 2248
+          }
+        ]
+      },
+      "authors": [
+        "Atsuko Sugimoto",
+        "Tetsushi Inoue",
+        "Ichiro Tayasu",
+        "L. R. Miller",
+        "S. Takeichi",
+        "Takuya Abe"
+      ],
+      "year": 1998,
+      "publisher": "Ecological Research",
+      "lang": "en",
+      "doi": "10.1046/j.1440-1703.1998.00262.x",
+      "fulltext_status": "abstract-blocked",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0853"
+    },
+    {
+      "title": "A New Introduction of a Subterranean Termite, Coptotermes havilandi Holmgren (Isoptera: Rhinotermitidae) in Miami, Florida",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.2307/3495774",
+      "file_path": "_unpublished/文库/10.2307-3495774",
+      "chars": 829,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:08:35+08:00",
+      "notes": "全文存于 _unpublished/文库/10.2307-3495774（829 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；OA 站点拦截下载，仅存完整摘要（828 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
+      "library": {
+        "book": "10.2307-3495774",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T21:08:35",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.2307-3495774/full.txt",
+            "chars": 829,
+            "paragraphs": 1,
+            "table_rows": 0,
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.2307_3495774-abstract.txt",
+            "sha256": "0ae7500f4536fb0fe10b5449890c72cce7a55a023adb1da5b4f997c2721115f1",
+            "bytes": 829
+          }
+        ]
+      },
+      "authors": [
+        "Nan‐Yao Su",
+        "Rudolf H. Scheffrahn",
+        "Thomas J. Weissling"
+      ],
+      "year": 1997,
+      "publisher": "Florida Entomologist",
+      "lang": "en",
+      "doi": "10.2307/3495774",
+      "fulltext_status": "abstract-blocked",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0854"
+    },
+    {
+      "title": "Bili-Uéré: A Chimpanzee Behavioural Realm in Northern Democratic Republic of Congo",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1159/000492998",
+      "file_path": "_unpublished/文库/10.1159-000492998",
+      "chars": 2759,
+      "retrieved_via": "文库（text）",
+      "accessed": "2026-12-14T21:09:05+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1159-000492998（2759 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；下载失败，仅存完整摘要（2758 字，abstract_source=openalex）。摘要全文存于本地文库供检索，不发布、不对外分发；引用以出版方原文为准。",
+      "library": {
+        "book": "10.1159-000492998",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-14T21:09:05",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/10.1159-000492998/full.txt",
+            "chars": 2759,
+            "paragraphs": 1,
+            "table_rows": 0,
+            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1159_000492998-abstract.txt",
+            "sha256": "023fa9c2c4549b2bfbd3fcb2c6c0bac66ea55e0fd65744cab85a912a41f2e827",
+            "bytes": 2763
+          }
+        ]
+      },
+      "authors": [
+        "Thurston Cleveland Hicks",
+        "Hjalmar S. Kühl",
+        "Christophe Boesch",
+        "Paula Dieguez",
+        "Emmanuel Ayuk Ayimisin",
+        "Rumen Fernandez",
+        "Donatienne Barubiyo Zungawa",
+        "Mbangi Kambere",
+        "Jeroen Swinkels",
+        "Steph B. J. Menken",
+        "John A. Hart",
+        "Roger Mundry"
+      ],
+      "year": 2019,
+      "publisher": "Folia Primatologica",
+      "lang": "en",
+      "doi": "10.1159/000492998",
+      "fulltext_status": "abstract-download-failed",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0855"
     }
   ]
 }

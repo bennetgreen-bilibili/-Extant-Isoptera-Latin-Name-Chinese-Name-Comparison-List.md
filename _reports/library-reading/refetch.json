@@ -23,8 +23,10 @@
       "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
       "requested": "2026-12-04",
       "requested_by": "user (m00487 批准)",
-      "attempts": 0,
-      "status": "pending"
+      "attempts": 1,
+      "status": "pending",
+      "last_attempt": "2026-12-14",
+      "last_result": "本轮仍未取得全文（abstract-archived）"
     },
     {
       "id": "S0578",
@@ -34,8 +36,10 @@
       "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
       "requested": "2026-12-04",
       "requested_by": "user (m00487 批准)",
-      "attempts": 0,
-      "status": "pending"
+      "attempts": 1,
+      "status": "pending",
+      "last_attempt": "2026-12-14",
+      "last_result": "本轮仍未取得全文（abstract-blocked）"
     },
     {
       "id": "S0582",
@@ -45,8 +49,10 @@
       "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
       "requested": "2026-12-04",
       "requested_by": "user (m00487 批准)",
-      "attempts": 0,
-      "status": "pending"
+      "attempts": 1,
+      "status": "pending",
+      "last_attempt": "2026-12-14",
+      "last_result": "本轮仍未取得全文（abstract-no-oa）"
     },
     {
       "id": "S0583",
@@ -56,8 +62,10 @@
       "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
       "requested": "2026-12-04",
       "requested_by": "user (m00487 批准)",
-      "attempts": 0,
-      "status": "pending"
+      "attempts": 1,
+      "status": "pending",
+      "last_attempt": "2026-12-14",
+      "last_result": "本轮仍未取得全文（abstract-archived）"
     },
     {
       "id": "S0584",
@@ -67,8 +75,11 @@
       "reason": "文库存档 chunk 与记录标题/DOI 不符（manifest 的 source 指向 _tmp/fleet_06/pdf/amitermes-latidens-oa0.pdf，实为 Freymann 等 2008 EJE 粪食综述）",
       "requested": "2026-12-04",
       "requested_by": "user (m00487 批准)",
-      "attempts": 0,
-      "status": "pending"
+      "attempts": 1,
+      "status": "done",
+      "last_attempt": "2026-12-14",
+      "resolved": "2026-12-14",
+      "resolution": "抓取工作流自动重抓：unpaywall PDF；library-add 已合并回 S0584。"
     },
     {
       "id": "S0533",
@@ -100,8 +111,10 @@
       "reason": "文库存档 chunk 实为 Pinzón-Florián 2022 Check List 18(5) 关于 Dolichorhinotermes lanciarius 的哥伦比亚新记录，与记录（D. neli n. sp., 2002）不符",
       "requested": "2026-12-04",
       "requested_by": "user (m00487 批准)",
-      "attempts": 0,
-      "status": "pending"
+      "attempts": 1,
+      "status": "pending",
+      "last_attempt": "2026-12-14",
+      "last_result": "本轮仍未取得全文（abstract-archived）"
     }
   ]
 }
