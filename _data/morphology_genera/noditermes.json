@@ -1,0 +1,21 @@
+{
+ "zh_name": "节白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "所观察的 3 种兵蚁头背面观近长方形、橙色；上唇顶端分叉；触角 14 节。上述特征据多哥标本，非完整属征。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头背面观近长方形、橙色；上唇顶端分叉；触角 14 节。上述描述据 3 个观察种（含 Noditermes cristifrons）。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0845",
+   "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
+   "locator": "p. 5, §3.3, Tables 4–6"
+  }
+ ],
+ "note": "Effowe et al. 2022 观察了多哥 Noditermes cristifrons 及两个未定种（Noditermes sp. 1、Noditermes sp. 2）的兵蚁；属级描述据这 3 种材料归纳，非完整属征，原文未描述有翅成虫与工蚁。"
+}

@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 897,
+ "count": 896,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -3683,17 +3683,6 @@
    "s": "indotermes-yunnanensis",
    "t": "复眼很小，囟明显；",
    "z": "云南印白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
-    "alate"
-   ],
-   "g": "invasitermes",
-   "l": "Invasitermes insitivus",
-   "s": "invasitermes-insitivus",
-   "t": "囟由一个小卵形前孔与一个小的、分离的、球状近黑色后部组成（不像西澳种那样为一条细长的缝）；",
-   "z": "候补闯白蚁"
   },
   {
    "b": "species",

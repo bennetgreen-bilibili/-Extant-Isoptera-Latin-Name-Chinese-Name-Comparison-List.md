@@ -1,0 +1,25 @@
+{
+ "zh_name": "巴罗科罗拉多快白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "Velocitermes 属工蚁后肠形态的代表种。兵蚁二型，上颚退化但具端突，附肢延长；工蚁嗉囊大，混合段短，P1 短而直；马氏管 2 对，位于中肠-前肠交界处；肠瓣由 3 个主隆起和 3 个稍小隆起交替组成，均具小三角形刺；工蚁上颚延长，端齿与第 1 缘齿等长。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "二型；上颚退化、具端突；附肢延长。"
+  },
+  {
+   "label": "工蚁",
+   "text": "嗉囊大；混合段短；P1 短而直；马氏管 2 对，位于中肠-前肠交界处；肠瓣由 3 个主隆起和 3 个稍小隆起交替组成，均具小三角形刺；上颚延长，端齿与第 1 缘齿等长。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0270",
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "locator": "pp. 777–779"
+  }
+ ],
+ "note": "Roisin et al. (1996) 以本种工蚁解剖图说明 Velocitermes 属征，并指出其解剖构造与 V. heteropterus 极相似。"
+}

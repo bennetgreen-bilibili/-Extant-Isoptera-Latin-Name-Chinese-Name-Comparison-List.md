@@ -1,0 +1,21 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Originalmente situada en el género monotípico Terrenitermes y transferida a Parvitermes por Roisin et al. (1996); Terrenitermes pasó a ser sinónimo de Parvitermes. Soldado dimórfico, antenas de 12 segmentos en soldados menores y de 13 en soldados mayores; alado con antenas de 15 o 16 segmentos; obrero con antenas de 14 o 15 segmentos; cuerpo oscuro, similar a P. antillarum."
+  },
+  {
+   "label": "Alado",
+   "text": "Antenas de 15 o 16 segmentos."
+  },
+  {
+   "label": "Soldado",
+   "text": "Dimórfico; antenas de 12 segmentos en soldados menores y de 13 en soldados mayores; mandíbulas vestigiales, con puntas; cápsula cefálica constreñida detrás de las antenas."
+  },
+  {
+   "label": "Obrero",
+   "text": "Antenas de 14 o 15 segmentos; caracteres mandibulares y del tubo digestivo incluidos en el patrón Parvitermes; cuerpo oscuro."
+  }
+ ],
+ "note": "Spaeth (1967) erigió Terrenitermes para esta especie sobre la base del dimorfismo de los soldados; Roisin et al. (1996) consideraron ese género insostenible y transfirieron la especie a Parvitermes."
+}

@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Diagnostic characters",
+   "text": "Soldierless genus of the Amitermes group. Alate with head and pronotum bearing scattered long hairs, or many short hairs together with scattered long hairs; eyes large and prominent; ocelli variable in size but always widely separated from the compound eyes; fontanelle a small, almost circular pit with a pale anterior extension, the surrounding dorsal surface of the head distinctly concave; postclypeus more than half as long as broad; mandibles with a large apical tooth widely separated from the 1st marginal tooth, left mandible index 1.4-1.8; 2nd marginal tooth on the right mandible small but acutely prominent; antennae 15-segmented; pronotum as wide as or wider than the head, length more than half its width; tibial spurs 3:2:2; Malpighian tubules in 2 pairs attached well behind the anterior limit of the mesentero-proctodeal junction."
+  },
+  {
+   "label": "Alate",
+   "text": "Head and pronotum with scattered long hairs, or with many short hairs and scattered long hairs; eyes large and prominent; ocelli variable in size but widely separated from the compound eyes; fontanelle a small, almost circular pit with a pale anterior extension, the surrounding dorsal surface of the head distinctly concave; postclypeus more than half as long as broad, anterior margin straight or slightly concave; mandibles with a large apical tooth widely separated from the 1st marginal tooth, left mandible index 1.4-1.8; 2nd marginal tooth on the right mandible small but acutely prominent; antennae 15-segmented; pronotum as wide as or wider than the head, length more than half its width; tibial spurs 3:2:2; Malpighian tubules in 2 pairs, attached well behind the anterior limit of the junction."
+  },
+  {
+   "label": "Soldier",
+   "text": "No soldiers known; no soldiers were found in extensive series of the type species I. inermis or of I. insitivus, and the original account concludes that the soldier caste is lacking in the genus."
+  }
+ ],
+ "note": "Miller (1984) erected this genus with I. inermis as type species and transferred the former Termes insitivus into it. The original account records it as the first soldierless genus from the Australian region; the gut is of the Amitermes type, with Malpighian tubules attached in 2 pairs well behind the anterior limit of the mesentero-proctodeal junction, and the mixed segment widens posteriorly, unlike the Termes group. Distribution: northern Australia."
+}

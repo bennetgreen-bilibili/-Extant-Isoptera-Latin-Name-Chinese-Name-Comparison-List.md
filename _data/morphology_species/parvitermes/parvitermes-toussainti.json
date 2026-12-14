@@ -1,0 +1,29 @@
+{
+ "zh_name": "图森特微白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "原置于单型属 Terrenitermes；Roisin et al. (1996) 将其移入 Parvitermes，Terrenitermes 成为本属异名。兵蚁二型，小兵蚁触角 12 节、大兵蚁 13 节；有翅成虫触角 15 或 16 节；工蚁触角 14 或 15 节；体色深，与 P. antillarum 相似。"
+  },
+  {
+   "label": "有翅成虫",
+   "text": "触角 15 或 16 节。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "二型；小兵蚁触角 12 节，大兵蚁 13 节；上颚退化、具端突；头壳触角窝后收窄。"
+  },
+  {
+   "label": "工蚁",
+   "text": "触角 14 或 15 节；上颚与消化道特征落入 Parvitermes 模式；体色深。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0270",
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "locator": "pp. 777, 782"
+  }
+ ],
+ "note": "Spaeth (1967) 曾据兵蚁二型建立 Terrenitermes；Roisin et al. (1996) 认为该属不能成立，将本种移入 Parvitermes。"
+}

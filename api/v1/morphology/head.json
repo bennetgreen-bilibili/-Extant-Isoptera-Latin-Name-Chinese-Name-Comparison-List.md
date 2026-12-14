@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2097,
+ "count": 2093,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -2570,6 +2570,17 @@
    "s": "anoplotermes-tenebrosus",
    "t": "前胸背板较头色淡；",
    "z": "黑暗解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "antillitermes",
+   "l": "Antillitermes subtilis",
+   "s": "antillitermes-subtilis",
+   "t": "头壳触角窝后略收窄；",
+   "z": "细瘦安的列斯白蚁"
   },
   {
    "b": "species",
@@ -10316,9 +10327,20 @@
     "alate"
    ],
    "g": "invasitermes",
+   "l": "Invasitermes inermis",
+   "s": "invasitermes-inermis",
+   "t": "头长（至额唇基缝）0.76–0.92；头宽 1.38–1.56；头长（至上唇端）1.39–1.72；",
+   "z": "非武闯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "invasitermes",
    "l": "Invasitermes insitivus",
    "s": "invasitermes-insitivus",
-   "t": "头长（至上唇端）原文 OCR 残缺，未能转录；头长（至额唇基缝）0.57—0.66；头宽 1.13—1.24；",
+   "t": "头长（至额唇基缝）0.57–0.72；头宽 1.13–1.34；头长（至上唇端）1.14–1.42；",
    "z": "候补闯白蚁"
   },
   {
@@ -16058,17 +16080,6 @@
    "z": "努瓦罗努瓦罗白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "obtusitermes",
-   "l": "Obtusitermes bacchanalis",
-   "s": "obtusitermes-bacchanalis",
-   "t": "头壳自上观呈梨形，前 1/3 处收缩，触角窝之后侧观凸出；",
-   "z": "酒神钝白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -16092,14 +16103,14 @@
    "z": "单型钝白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "obtusitermes",
    "l": "Obtusitermes panamae",
    "s": "obtusitermes-panamae",
-   "t": "头壳自上观呈梨形，前 1/3 处收缩，触角窝之后侧观凸出；",
+   "t": "头壳自上观呈梨形，前 1/3 处收缩；",
    "z": "巴拿马钝白蚁"
   },
   {
@@ -17619,47 +17630,36 @@
    "z": "沙明棒鼻白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "parvitermes",
-   "l": "Parvitermes aequalis",
-   "s": "parvitermes-aequalis",
-   "t": "头壳最小处在后三分之一（P. mexicanus）或在中部（P. mesoamericanus、P. yucatanus）；鼻管相对头顶平面的倾斜可作种级鉴别：mexicanus 略上扬，mesoamericanus 与 yucatanus 与之共面或向下；",
-   "z": "类似微白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "parvitermes",
    "l": "Parvitermes antillarum",
    "s": "parvitermes-antillarum",
-   "t": "头壳最小处在后三分之一（P. mexicanus）或在中部（P. mesoamericanus、P. yucatanus）；鼻管相对头顶平面的倾斜可作种级鉴别：mexicanus 略上扬，mesoamericanus 与 yucatanus 与之共面或向下；",
+   "t": "头壳触角窝后不同程度收窄；",
    "z": "安的列斯微白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "parvitermes",
    "l": "Parvitermes brooksi",
    "s": "parvitermes-brooksi",
-   "t": "头壳最小处在后三分之一（P. mexicanus）或在中部（P. mesoamericanus、P. yucatanus）；鼻管相对头顶平面的倾斜可作种级鉴别：mexicanus 略上扬，mesoamericanus 与 yucatanus 与之共面或向下；",
+   "t": "头壳触角窝后轻微收窄；",
    "z": "布鲁克斯微白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "parvitermes",
    "l": "Parvitermes collinsae",
    "s": "parvitermes-collinsae",
-   "t": "头壳最小处在后三分之一（P. mexicanus）或在中部（P. mesoamericanus、P. yucatanus）；鼻管相对头顶平面的倾斜可作种级鉴别：mexicanus 略上扬，mesoamericanus 与 yucatanus 与之共面或向下；",
+   "t": "头壳触角窝后收窄。",
    "z": "柯林斯微白蚁"
   },
   {
@@ -17674,17 +17674,6 @@
    "z": "多米尼加微白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "parvitermes",
-   "l": "Parvitermes flaveolus",
-   "s": "parvitermes-flaveolus",
-   "t": "头壳最小处在后三分之一（P. mexicanus）或在中部（P. mesoamericanus、P. yucatanus）；鼻管相对头顶平面的倾斜可作种级鉴别：mexicanus 略上扬，mesoamericanus 与 yucatanus 与之共面或向下；",
-   "z": "微黄微白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -17697,36 +17686,36 @@
    "z": "中美洲微白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "parvitermes",
    "l": "Parvitermes pallidiceps",
    "s": "parvitermes-pallidiceps",
-   "t": "头壳最小处在后三分之一（P. mexicanus）或在中部（P. mesoamericanus、P. yucatanus）；鼻管相对头顶平面的倾斜可作种级鉴别：mexicanus 略上扬，mesoamericanus 与 yucatanus 与之共面或向下；",
+   "t": "头壳触角窝后不同程度收窄。",
    "z": "灰头微白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "parvitermes",
    "l": "Parvitermes toussainti",
    "s": "parvitermes-toussainti",
-   "t": "头壳最小处在后三分之一（P. mexicanus）或在中部（P. mesoamericanus、P. yucatanus）；鼻管相对头顶平面的倾斜可作种级鉴别：mexicanus 略上扬，mesoamericanus 与 yucatanus 与之共面或向下；",
+   "t": "头壳触角窝后收窄。",
    "z": "图森特微白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "parvitermes",
    "l": "Parvitermes wolcotti",
    "s": "parvitermes-wolcotti",
-   "t": "头壳最小处在后三分之一（P. mexicanus）或在中部（P. mesoamericanus、P. yucatanus）；鼻管相对头顶平面的倾斜可作种级鉴别：mexicanus 略上扬，mesoamericanus 与 yucatanus 与之共面或向下；",
+   "t": "大兵蚁头壳触角窝后的收窄程度在本种中最弱；",
    "z": "沃尔科特微白蚁"
   },
   {
@@ -23862,17 +23851,6 @@
    "z": "忽视瓦宁白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes barrocoloradensis",
-   "s": "velocitermes-barrocoloradensis",
-   "t": "复眼位于头侧、相对小、强烈凸出；",
-   "z": "巴罗科罗拉多快白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -23894,28 +23872,6 @@
    "s": "velocitermes-glabrinotus",
    "t": "复眼位于头侧、相对小、强烈凸出；",
    "z": "光背快白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes heteropterus",
-   "s": "velocitermes-heteropterus",
-   "t": "复眼位于头侧、相对小、强烈凸出；",
-   "z": "异翅快白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes laticephalus",
-   "s": "velocitermes-laticephalus",
-   "t": "复眼位于头侧、相对小、强烈凸出；",
-   "z": "宽头快白蚁"
   },
   {
    "b": "genus",

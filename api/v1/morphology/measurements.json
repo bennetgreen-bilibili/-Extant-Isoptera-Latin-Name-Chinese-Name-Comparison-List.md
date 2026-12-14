@@ -7945,9 +7945,20 @@
     "alate"
    ],
    "g": "invasitermes",
+   "l": "Invasitermes inermis",
+   "s": "invasitermes-inermis",
+   "t": "量度（mm，33 头来自 9 巢）：连翅体长 13.50–14.90；去翅体长 6.80–9.10；头长（至额唇基缝）0.76–0.92；头宽 1.38–1.56；前翅长 10.00–11.67；",
+   "z": "非武闯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "invasitermes",
    "l": "Invasitermes insitivus",
    "s": "invasitermes-insitivus",
-   "t": "量度（mm）：连翅体长 11.00—11.50；去翅体长 6.00—6.50；头长（至额唇基缝）0.57—0.66；头宽 1.13—1.24；前翅长 9.00—9.50；",
+   "t": "量度（mm，12 头来自 10 巢）：连翅体长 11.00–12.00；去翅体长 5.80–7.50；头长（至额唇基缝）0.57–0.72；头宽 1.13–1.34；前翅长 8.63–11.67；",
    "z": "候补闯白蚁"
   },
   {
@@ -13129,17 +13140,6 @@
    "z": "瓦森巴拉节白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "obtusitermes",
-   "l": "Obtusitermes bacchanalis",
-   "s": "obtusitermes-bacchanalis",
-   "t": "肠瓣骨化部很长、管状，两圈之间隔以近 1 mm 的平滑角质。",
-   "z": "酒神钝白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -13162,14 +13162,14 @@
    "z": "单型钝白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "obtusitermes",
    "l": "Obtusitermes panamae",
    "s": "obtusitermes-panamae",
-   "t": "肠瓣骨化部很长、管状，两圈之间隔以近 1 mm 的平滑角质。",
+   "t": "肠瓣骨化部两圈之间隔以近 1 mm 的平滑角质；",
    "z": "巴拿马钝白蚁"
   },
   {

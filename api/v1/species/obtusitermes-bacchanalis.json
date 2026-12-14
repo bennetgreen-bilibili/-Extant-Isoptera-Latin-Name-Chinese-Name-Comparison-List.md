@@ -32,47 +32,21 @@
  "isTypeSpecies": false,
  "latin": "Obtusitermes bacchanalis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "alate": {},
-   "soldier": {
-    "antennae": [
-     "头壳自上观呈梨形，前 1/3 处收缩，触角窝之后侧观凸出；",
-     "触角 11 节，节式 2<3>4≤5；"
-    ],
-    "color": [
-     "头壳红褐色，象鼻颜色更深；"
-    ],
-    "head": [
-     "头壳自上观呈梨形，前 1/3 处收缩，触角窝之后侧观凸出；"
-    ],
-    "mandibles": [
-     "上颚具小齿突。"
-    ],
-    "pilosity": [
-     "头顶刚毛数目种间不同：O. monomorphus 仅 6 根长刚毛，O. panamae 与 O. formosulus 则为多数散生的长、短刚毛。"
-    ]
-   },
-   "worker": {
-    "antennae": [
-     "触角 12 节；"
-    ],
-    "measurements": [
-     "肠瓣骨化部很长、管状，两圈之间隔以近 1 mm 的平滑角质。"
-    ]
-   }
+   "worker": {}
   },
   "diagnosis": [
-   "兵蚁单型，是该属的命名由来。",
-   "兵蚁触角少于 13 节。",
-   "后肠构造在等翅目中独一无二：P1 经一条很长、管状的 P2 与 P3 相连，P2 弯转约 180°，两端骨化皆弱。"
+   "Roisin et al. (1996) 将其保留在 Parvitermes 外，但认为移入 Obtusitermes 也可疑；",
+   "当时记录其工蚁消化道独特：P1 长，在腹部侧形成环，但环短于 O. panamae 与 P. brooksi，且方向向前，使肠瓣与腹部的连接位于中肠下方；",
+   "肠瓣具小而粗的刺。"
   ],
   "genus": "obtusitermes",
   "latin": "Obtusitermes bacchanalis",
   "source": {
-   "citation": "Scheffrahn, R. H., Roisin, Y., Wang, C., Bourguignon, T. & Hellemans, S. 2025. Obtusitermes monomorphus, a new termite species (Blattodea: Termitidae: Nasutitermitinae) from Panama. Zootaxa 5583(3): 567–578.",
-   "id": "S0097",
-   "locator": "pp. 572–574（种级 treatment，含属级比较）"
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "id": "S0270",
+   "locator": "p. 782"
   },
   "status": "ok",
   "zh": "酒神钝白蚁"

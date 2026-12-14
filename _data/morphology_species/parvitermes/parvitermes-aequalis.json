@@ -1,0 +1,25 @@
+{
+ "zh_name": "类似微白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "原置于 Obtusitermes，Roisin et al. (1996) 据工蚁形态移入 Parvitermes。兵蚁仅知单型，触角 11 或 12 节；上颚端突缺失；工蚁触角 13–14 节，消化道构型与肠瓣与 P. brooksi 不可区分，而不同于 O. panamae。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "仅已知单型兵蚁；触角 11 或 12 节；上颚端突缺失。原文指出本种曾被怀疑具有二型兵蚁，但当时只描述过一种兵蚁形态。"
+  },
+  {
+   "label": "工蚁",
+   "text": "触角 13–14 节；消化道构型与肠瓣与 P. brooksi 不可区分，而不同于 O. panamae。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0270",
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "locator": "pp. 777–778"
+  }
+ ],
+ "note": "Roisin et al. (1996) 将 Obtusitermes aequalis 移入 Parvitermes，主要依据为工蚁消化道与肠瓣；并指出本种兵蚁端突缺失，而 P. flaveolus 存在。"
+}

@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Originalmente situada en Obtusitermes y transferida a Parvitermes por Roisin et al. (1996) con base en la morfología del obrero. Soldado conocido por un solo morfo, antenas de 11 o 12 segmentos; sin puntas mandibulares; obrero con antenas de 13-14 segmentos, configuración del tubo digestivo y válvula entérica indistinguibles de P. brooksi pero distintas de O. panamae."
+  },
+  {
+   "label": "Soldado",
+   "text": "Solo se conoce un morfo de soldado; antenas de 11 o 12 segmentos; sin puntas mandibulares. El trabajo original señala que se sospechaba que la especie tenía soldados dimórficos, pero hasta entonces solo se había descrito un morfo de soldado."
+  },
+  {
+   "label": "Obrero",
+   "text": "Antenas de 13-14 segmentos; configuración del tubo digestivo y válvula entérica indistinguibles de P. brooksi pero distintas de O. panamae."
+  }
+ ],
+ "note": "Roisin et al. (1996) transfirieron Obtusitermes aequalis a Parvitermes principalmente por el tubo digestivo y la válvula entérica del obrero; señalaron que las puntas mandibulares están ausentes en esta especie pero presentes en P. flaveolus."
+}

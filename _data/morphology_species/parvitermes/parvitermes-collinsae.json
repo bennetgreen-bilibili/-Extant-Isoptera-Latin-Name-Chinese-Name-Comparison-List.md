@@ -1,0 +1,25 @@
+{
+ "zh_name": "柯林斯微白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "兵蚁二型，大兵蚁罕见；上颚端突罕见；工蚁触角 14 或 15 节，臼齿板基凹远侧 4–5 条脊、共 6–8 条；其余工蚁、消化道及肠瓣特征与 P. brooksi 相似。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "二型；大兵蚁罕见；上颚端突罕见；头壳触角窝后收窄。"
+  },
+  {
+   "label": "工蚁",
+   "text": "触角 14 或 15 节；臼齿板基凹远侧 4–5 条脊，共 6–8 条；其余特征与 P. brooksi 相似。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0270",
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "locator": "pp. 777–778, 782"
+  }
+ ],
+ "note": "Roisin et al. (1996) 记录本种兵蚁二型、大兵蚁罕见，上颚端突仅偶见；工蚁与 P. brooksi 高度一致。"
+}

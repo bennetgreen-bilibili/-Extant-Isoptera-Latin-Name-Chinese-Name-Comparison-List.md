@@ -31,7 +31,54 @@
  },
  "isTypeSpecies": true,
  "latin": "Antillitermes subtilis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头壳触角窝后略收窄；",
+     "触角 12 节。"
+    ],
+    "head": [
+     "头壳触角窝后略收窄；"
+    ],
+    "mandibles": [
+     "上颚退化、无端突；"
+    ],
+    "pilosity": [
+     "头壳毛被密，由向前倾斜的短平行刚毛组成；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节；"
+    ],
+    "mandibles": [
+     "工蚁上颚较 Parvitermes 更细长，端齿长于第 1 缘齿，臼齿区凹，臼齿板 6 条弱脊。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "Antillitermes 模式种。",
+   "头壳毛被密，由向前倾斜的短平行刚毛组成，头壳触角窝后略收窄，象鼻细长；",
+   "上颚退化、无端突；",
+   "触角 12 节。",
+   "工蚁触角 13 节；",
+   "中肠主体短而近直，混合段很长；",
+   "P1 很长，在腹部右侧成宽环，又在左后侧及背侧形成复杂环列；",
+   "马氏管在交界处成 2 对着生，以短间隔分开；",
+   "肠瓣 3 个主垫具长弯刺，另 3 个副垫交替。"
+  ],
+  "genus": "antillitermes",
+  "latin": "Antillitermes subtilis",
+  "source": {
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "id": "S0270",
+   "locator": "pp. 777, 783–784"
+  },
+  "status": "ok",
+  "zh": "细瘦安的列斯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/antillitermes-subtilis/",
  "rank": "species",
  "subspecies": [],

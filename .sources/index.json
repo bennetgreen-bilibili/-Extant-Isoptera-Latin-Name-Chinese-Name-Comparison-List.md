@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 843,
+    "count": 845,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-15T00:57:40+08:00",
+    "updated": "2026-12-15T02:21:47+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -6884,7 +6884,7 @@
       "pages": "224–238",
       "lang": "en",
       "license": "unknown（Wiley 出版社版权；所读为作者接受稿，非正式排版本）",
-      "retrieved_via": "作者接受稿 PDF（ULB DI-fusion 2013/312908）→ PyMuPDF 抽文本，去除行号与页眉",
+      "retrieved_via": "文库（pdf-text）",
       "evidence": [
         {
           "quote": "Diagnosis. Two worker enteric valve patterns are found within this group: either with three PCs (PC3, PC4, and PC5) ending downstream in yellow to brown sclerotized spatulae or with all six PCs ending in sclerotized spatulae",
@@ -6921,10 +6921,29 @@
         "_data/morphology_genera.json",
         "_tools/fauna/morphology/descriptions/07-noentry-b.json"
       ],
-      "notes": "为 2 个属（多铲白蚁属、三方白蚁属）提供属级形态文本；本记录逐字摘录合计 837 字符。 所读为作者接受稿 PDF，页码为接受稿页码与稿内行号，正式版分页不同（Syst. Entomol. 46(1): 224–238）。",
-      "accessed": "2026-11-07T06:58:31+08:00",
+      "notes": "为 2 个属（多铲白蚁属、三方白蚁属）提供属级形态文本；本记录逐字摘录合计 837 字符。 所读为作者接受稿 PDF，页码为接受稿页码与稿内行号，正式版分页不同（Syst. Entomol. 46(1): 224–238）；全文存于 _unpublished/文库/hellemans-2021-cubitermes-complex（15 页，100205 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "accessed": "2026-12-15T02:21:43+08:00",
       "canonical_key": "doi:10.1111/syen.12458",
-      "id": "S0073"
+      "id": "S0073",
+      "library": {
+        "book": "hellemans-2021-cubitermes-complex",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T02:21:43",
+        "chunks": [
+          {
+            "chunk": "0001-0015",
+            "txt": "_unpublished/文库/hellemans-2021-cubitermes-complex/0001-0015.txt",
+            "chars": 100205,
+            "paragraphs": 739,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\hellemans2021.pdf",
+            "sha256": "7d1cf43d647234476459ddc85383cccdaaa0d3ab3956c2189bcaf3afeb308c8f",
+            "bytes": 100700
+          }
+        ]
+      },
+      "file_path": "_unpublished/文库/hellemans-2021-cubitermes-complex",
+      "chars": 100205
     },
     {
       "title": "The soldierless termites of Africa (Isoptera: Termitidae)",
@@ -9532,10 +9551,13 @@
       ],
       "used_in": [
         "_data/morphology_genera.json",
+        "_data/morphology_species/obtusitermes/obtusitermes-panamae.json",
+        "_data/translations_en/morphology_species/obtusitermes/obtusitermes-panamae.json",
+        "_data/translations_es/morphology_species/obtusitermes/obtusitermes-panamae.json",
         "_tools/fauna/morphology/descriptions/08-nasuti-b.json"
       ],
       "notes": "Zenodo 记录 14862136（cc-zero）。与 Constantino & Acioli (2009) 就兵蚁上颚「without points / with small points」存在分歧，正文采本记录原文并已注明。",
-      "accessed": "2026-11-07T07:13:03+08:00",
+      "accessed": "2026-12-15T01:46:43+08:00",
       "canonical_key": "url:https://zenodo.org/record/14862136",
       "id": "S0097"
     },
@@ -18307,24 +18329,24 @@
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1111/j.1440-6055.1984.tb01902.x",
       "file_path": "_unpublished/文库/10.1111-j.1440-6055.1984.tb01902.x",
-      "chars": 408,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1111-j.1440-6055.1984.tb01902.x（408 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "chars": 16370,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T01:46:43+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1111-j.1440-6055.1984.tb01902.x（5 页，16370 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；2026-12-15 由摘要升级为全文 PDF 存档。",
       "library": {
         "book": "10.1111-j.1440-6055.1984.tb01902.x",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T01:33:17",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1111-j.1440-6055.1984.tb01902.x/full.txt",
-            "chars": 408,
-            "paragraphs": 1,
+            "chunk": "0001-0005",
+            "txt": "_unpublished/文库/10.1111-j.1440-6055.1984.tb01902.x/0001-0005.txt",
+            "chars": 16370,
+            "paragraphs": 263,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1111_j.1440-6055.1984.tb01902.x-abstract.txt",
-            "sha256": "4163a44539fc42b564893853f5e387791abccc6cddfbe882e501c2bbe550b017",
-            "bytes": 408
+            "source_file": "C:\\Users\\32304\\Downloads\\miller1984.pdf",
+            "sha256": "fa8b96bbb9e3b1582293ee569f010738e516a4b6a32327e8d3e993d0af706217",
+            "bytes": 16372
           }
         ]
       },
@@ -18336,13 +18358,72 @@
       "lang": "en",
       "doi": "10.1111/j.1440-6055.1984.tb01902.x",
       "used_in": [
-        "_data/taxon_literature.json"
+        "_data/morphology_genera/invasitermes.json",
+        "_data/morphology_species/invasitermes/invasitermes-inermis.json",
+        "_data/morphology_species/invasitermes/invasitermes-insitivus.json",
+        "_data/taxon_literature.json",
+        "_data/translations_en/morphology_genera/invasitermes.json",
+        "_data/translations_en/morphology_species/invasitermes/invasitermes-inermis.json",
+        "_data/translations_en/morphology_species/invasitermes/invasitermes-insitivus.json",
+        "_data/translations_es/morphology_genera/invasitermes.json",
+        "_data/translations_es/morphology_species/invasitermes/invasitermes-inermis.json",
+        "_data/translations_es/morphology_species/invasitermes/invasitermes-insitivus.json"
       ],
       "evidence": [
         {
           "quote": "Termes insitivus (Hill) and the winged adult previously attributed to T. quadratus (Hill) are not referable to the genus Termes Linnaeus. The 2 species belong to a new genus in the Amitermes group of genera. This genus, in which the soldier caste appears to be lacking, is described, and additional measurements and notes on biology are given for the 2 species, Invasitermes inermis sp. n. and I.",
           "locator": "摘要/正文（full.txt）",
           "note": "支撑：闯白蚁属页与两个种页：移出白蚁属、兵蚁缺失"
+        },
+        {
+          "quote": "The present study shows that the 2 species constitute a new genus distinct from those of the Termes group, but allied to the Amitermes group of genera.",
+          "locator": "p. 33",
+          "note": "支撑：Invasitermes 新属与 Amitermes 群的关系"
+        },
+        {
+          "quote": "Head and pronotum with scattered long hairs, or with many short hairs and scattered long hairs. Eyes large and prominent.",
+          "locator": "p. 33（Winged adult）",
+          "note": "支撑：有翅成虫头、前胸背板毛被与复眼"
+        },
+        {
+          "quote": "Antennae of 15 segments.",
+          "locator": "p. 33（Winged adult）",
+          "note": "支撑：有翅成虫触角 15 节"
+        },
+        {
+          "quote": "Digestive tract with malpighian tubules attached in 2 pairs well behind anterior limit of mesenteron-proctodeum junction (Fig. 1 ).",
+          "locator": "p. 33（Winged adult）",
+          "note": "支撑：有翅成虫马氏管 2 对着生位置"
+        },
+        {
+          "quote": "This caste appears to be lacking.",
+          "locator": "p. 33（Soldier）",
+          "note": "支撑：属征中兵蚁品级缺失"
+        },
+        {
+          "quote": "The structure of the digestive tract is of the Amitermes type, resembling Noirot and Noirot-Timothee's (1969) illustration of that of Drepanotermes rubriceps (Froggatt), and differs from that of the Termes group in that the malpighian tubules are attached in 2 pairs well behind the anterior limit of the mesenteron-proctodeum junction; in the Termes group the 4 malpighian tubules are attached close together, usually below a swelling formed by the evagination of the midgut.",
+          "locator": "p. 35（Discussion）",
+          "note": "支撑：消化道属 Amitermes 型、马氏管着生方式"
+        },
+        {
+          "quote": "The extension of the mesenteron forming the mixed segment is not parallel-sided (Fig. 2) as in the Termes group, but widens posteriorly (Fig. I).",
+          "locator": "p. 35（Discussion）",
+          "note": "支撑：混合段向后加宽"
+        },
+        {
+          "quote": "I. insitivus is distinguished from I. inermis, the only other species of the genus, by its smaller size and much hairier head and body. The pronotum is differently shaped, and often deeply indented posteriorly.",
+          "locator": "p. 36（Comparisons）",
+          "note": "支撑：I. insitivus 与 I. inermis 的鉴别"
+        },
+        {
+          "quote": "The evidence given in the biological notes on the 2 species strongly suggests that there is no soldier caste in Invasitermes. This is the first record of a soldierless genus from Australia",
+          "locator": "p. 37",
+          "note": "支撑：Invasitermes 无兵蚁的生物学证据及其为澳大利亚首个无兵蚁属"
+        },
+        {
+          "quote": "Large groups of alates and associated workers numbering many thousands of individuals have been examined in the field, including a large colony in which the queen and king with many eggs and larvae were located, but no soldiers have been found.",
+          "locator": "p. 34（I. inermis, Biology）",
+          "note": "支撑：I. inermis 野外大群、繁殖个体均未见兵蚁"
         }
       ],
       "id": "S0241"
@@ -19876,24 +19957,24 @@
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1093/aesa/89.6.775",
       "file_path": "_unpublished/文库/10.1093-aesa-89.6.775",
-      "chars": 1367,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1093-aesa-89.6.775（1367 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "chars": 78379,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T01:46:43+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1093-aesa-89.6.775（13 页，78379 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；2026-12-15 由摘要升级为全文 PDF 存档。",
       "library": {
         "book": "10.1093-aesa-89.6.775",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T01:33:19",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1093-aesa-89.6.775/full.txt",
-            "chars": 1367,
-            "paragraphs": 1,
+            "chunk": "0001-0013",
+            "txt": "_unpublished/文库/10.1093-aesa-89.6.775/0001-0013.txt",
+            "chars": 78379,
+            "paragraphs": 531,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1093_aesa_89.6.775-abstract.txt",
-            "sha256": "0a1b13c96bc161f3fd0ae21be9ab07dc468b8abae8b16d6810aa2bc106c1df6a",
-            "bytes": 1369
+            "source_file": "C:\\Users\\32304\\Downloads\\roisin1996.pdf",
+            "sha256": "9fe6d58ad794dfc3f2aba8570f94a53514d82c530d0869034330ea88480dd99e",
+            "bytes": 78448
           }
         ]
       },
@@ -19907,7 +19988,52 @@
       "lang": "en",
       "doi": "10.1093/aesa/89.6.775",
       "used_in": [
-        "_data/taxon_literature.json"
+        "_data/morphology_genera/antillitermes.json",
+        "_data/morphology_species/antillitermes/antillitermes-subtilis.json",
+        "_data/morphology_species/obtusitermes/obtusitermes-bacchanalis.json",
+        "_data/morphology_species/obtusitermes/obtusitermes-panamae.json",
+        "_data/morphology_species/parvitermes/parvitermes-aequalis.json",
+        "_data/morphology_species/parvitermes/parvitermes-antillarum.json",
+        "_data/morphology_species/parvitermes/parvitermes-brooksi.json",
+        "_data/morphology_species/parvitermes/parvitermes-collinsae.json",
+        "_data/morphology_species/parvitermes/parvitermes-flaveolus.json",
+        "_data/morphology_species/parvitermes/parvitermes-pallidiceps.json",
+        "_data/morphology_species/parvitermes/parvitermes-toussainti.json",
+        "_data/morphology_species/parvitermes/parvitermes-wolcotti.json",
+        "_data/morphology_species/velocitermes/velocitermes-barrocoloradensis.json",
+        "_data/morphology_species/velocitermes/velocitermes-heteropterus.json",
+        "_data/morphology_species/velocitermes/velocitermes-laticephalus.json",
+        "_data/taxon_literature.json",
+        "_data/translations_en/morphology_genera/antillitermes.json",
+        "_data/translations_en/morphology_species/antillitermes/antillitermes-subtilis.json",
+        "_data/translations_en/morphology_species/obtusitermes/obtusitermes-bacchanalis.json",
+        "_data/translations_en/morphology_species/obtusitermes/obtusitermes-panamae.json",
+        "_data/translations_en/morphology_species/parvitermes/parvitermes-aequalis.json",
+        "_data/translations_en/morphology_species/parvitermes/parvitermes-antillarum.json",
+        "_data/translations_en/morphology_species/parvitermes/parvitermes-brooksi.json",
+        "_data/translations_en/morphology_species/parvitermes/parvitermes-collinsae.json",
+        "_data/translations_en/morphology_species/parvitermes/parvitermes-flaveolus.json",
+        "_data/translations_en/morphology_species/parvitermes/parvitermes-pallidiceps.json",
+        "_data/translations_en/morphology_species/parvitermes/parvitermes-toussainti.json",
+        "_data/translations_en/morphology_species/parvitermes/parvitermes-wolcotti.json",
+        "_data/translations_en/morphology_species/velocitermes/velocitermes-barrocoloradensis.json",
+        "_data/translations_en/morphology_species/velocitermes/velocitermes-heteropterus.json",
+        "_data/translations_en/morphology_species/velocitermes/velocitermes-laticephalus.json",
+        "_data/translations_es/morphology_genera/antillitermes.json",
+        "_data/translations_es/morphology_species/antillitermes/antillitermes-subtilis.json",
+        "_data/translations_es/morphology_species/obtusitermes/obtusitermes-bacchanalis.json",
+        "_data/translations_es/morphology_species/obtusitermes/obtusitermes-panamae.json",
+        "_data/translations_es/morphology_species/parvitermes/parvitermes-aequalis.json",
+        "_data/translations_es/morphology_species/parvitermes/parvitermes-antillarum.json",
+        "_data/translations_es/morphology_species/parvitermes/parvitermes-brooksi.json",
+        "_data/translations_es/morphology_species/parvitermes/parvitermes-collinsae.json",
+        "_data/translations_es/morphology_species/parvitermes/parvitermes-flaveolus.json",
+        "_data/translations_es/morphology_species/parvitermes/parvitermes-pallidiceps.json",
+        "_data/translations_es/morphology_species/parvitermes/parvitermes-toussainti.json",
+        "_data/translations_es/morphology_species/parvitermes/parvitermes-wolcotti.json",
+        "_data/translations_es/morphology_species/velocitermes/velocitermes-barrocoloradensis.json",
+        "_data/translations_es/morphology_species/velocitermes/velocitermes-heteropterus.json",
+        "_data/translations_es/morphology_species/velocitermes/velocitermes-laticephalus.json"
       ],
       "evidence": [
         {
@@ -19924,6 +20050,91 @@
           "quote": "Terrenitermes Spaeth, 1967, is synonymized with Parvitermes Emerson (in Snyder 1949).",
           "locator": "摘要 / full.txt",
           "note": "支撑：Terrenitermes Spaeth, 1967 被异名化于 Parvitermes Emerson（in Snyd…"
+        },
+        {
+          "quote": "Paruitermes (type species: P. brooksi). Soldier monomorphic, with head capsule slightly constricted behind the antennal sockets. Antennal segments: 15 in the imago, 12-13 in the soldier, 13-14 in the worker.",
+          "locator": "p. 777",
+          "note": "支撑：Parvitermes 属征、兵蚁单型、各品级触角节数（OCR 作 Paruitermes）"
+        },
+        {
+          "quote": "Digestive tube of the worker (Fig. 1A) with long mixed segment, all 4 Malpighian tubules inserted contiguously at mesentero-proctodeal junction.",
+          "locator": "p. 777",
+          "note": "支撑：工蚁混合段长、马氏管连续着生"
+        },
+        {
+          "quote": "Terrenitermes (type species: T. toussainti). Basically distinguished from Parvitermes brooksi by its dimorphic soldiers. Soldier mandibles vestigial, with points. Antennal segments: imago 15—16, minor soldier 12, major soldier 13, worker 14-15.",
+          "locator": "p. 777",
+          "note": "支撑：Terrenitermes 兵蚁二型及各品级触角节数"
+        },
+        {
+          "quote": "Obtusitermes (type species: O. panamae). Soldiers dimorphic, minor soldier head strongly narrowed posteriorly. Soldier mandibles vestigial, without points.",
+          "locator": "p. 777",
+          "note": "支撑：Roisin 等 (1996) 所记 Obtusitermes 兵蚁二型、无端突"
+        },
+        {
+          "quote": "Velocitermes (type species: V. heteropterus). The description of this species by Silvestri (1901, 1903) was complemented by Mathews (1977) and Fontes (1987a).",
+          "locator": "p. 777",
+          "note": "支撑：V. heteropterus 模式种身份与历史描述"
+        },
+        {
+          "quote": "According to Mathews (1977) and Fontes (1987a), Malpighian tubules inserted slightly before end of mesenteron in V. heteropterus, but this feature could not be ascertained in the type material available to us.",
+          "locator": "p. 777",
+          "note": "支撑：V. heteropterus 马氏管着生位置存疑"
+        },
+        {
+          "quote": "Although O. aequalis was suspected to possess dimorphic soldiers (Snyder 1924a), up to now a single soldier morph has been described in this species.",
+          "locator": "p. 777",
+          "note": "支撑：O. aequalis 兵蚁二型记载不确定"
+        },
+        {
+          "quote": "The worker molar plate bears 4—5 ridges distal to the basal notch, 6—8 in total.",
+          "locator": "p. 781",
+          "note": "支撑：Parvitermes 群工蚁臼齿板脊数"
+        },
+        {
+          "quote": "Spaeth (1967) created the new genus Terrenitermes for T. toussainti on the basis of soldier dimorphism. This argument can no longer be upheld, because the 2 soldier castes of T. toussainti appear very similar to those found in Parvitermes (formerly Velocitermes?) n. sp. B and P. antillarum.",
+          "locator": "pp. 781–782",
+          "note": "支撑：Terrenitermes 并入 Parvitermes 的理由"
+        },
+        {
+          "quote": "The Brazilian species P. bacchanalis shows a distinctive digestive tube configuration: PI is long, forms a loop on the right side of the paunch, but this loop is shorter than in O. panamae and P. brooksi and directed anteriorly, so that the junction of the enteric valve with the paunch is situated below the mesenteron",
+          "locator": "p. 782",
+          "note": "支撑：O. bacchanalis 工蚁消化道特征"
+        },
+        {
+          "quote": "Removing this species from Parvitermes thus appears fully justified, although its transfer to Obtusitermes, suggested by Fontes (1987a), is dubious as well.",
+          "locator": "p. 782",
+          "note": "支撑：O. bacchanalis 移至 Obtusitermes 的疑问"
+        },
+        {
+          "quote": "Emerson (in Snyder 1949, p. 376) tentatively assigned the Bolivian species, Nasutitennes (Tenuirostritermes) laticephalus Snyder, 1926, to Parvitermes, although he suspected that it might actually belong to Velocitermes.",
+          "locator": "p. 782",
+          "note": "支撑：V. laticephalus 的分类沿革（OCR 作 Nasutitennes）"
+        },
+        {
+          "quote": "Observation of workers from the type series of this species showed that their digestive tube is characterized by a short mixed segment and short, straight PI, thus fitting unambiguously the description of Velocitermes rather than that of Parvitermes.",
+          "locator": "p. 782",
+          "note": "支撑：V. laticephalus 移入 Velocitermes 的依据"
+        },
+        {
+          "quote": "Antillitermes, new genus Type species. Parvitermes subtilis Scheffrahn & Krecek, 1993. Soldier monomorphic. Head capsule pilosity dense, of short, parallel setae, leaning anteriorly. Head capsule slightly constricted behind antennae. Nasus slender. Mandibles vestigial, without points. Antennae of 12 segments.",
+          "locator": "pp. 782–783",
+          "note": "支撑：Antillitermes 新属模式种与兵蚁特征"
+        },
+        {
+          "quote": "Workers distinguished from all other genera by digestive tube configuration (Fig. IF). Main body of mesenteron almost straight, short. Mixed segment very long (from a to d on Fig. IF), much longer than remainder of mesenteron; PI very long, forming a wide loop on right side of abdomen, then a complicated pattern of loops along posterior left and dorsal part of paunch.",
+          "locator": "p. 783",
+          "note": "支撑：Antillitermes 工蚁消化道属征"
+        },
+        {
+          "quote": "The minor cushions are barely less developed than the major ones in North Hispaniolan specimens (Fig. 2E), but are garnished with much smaller spines in South Hispaniolan and Cuban ones (Fig. 2F), thereby greatly resembling the Parvitermes pattern.",
+          "locator": "p. 783",
+          "note": "支撑：A. subtilis 肠瓣副垫的区域变异"
+        },
+        {
+          "quote": "The most striking features of Parvitermes and Caribitermes is the configuration of their worker digestive tube: all species are characterized by a long loop of the 1st proctodeal segment (PI) on the right and ventral side of the abdomen.",
+          "locator": "p. 783",
+          "note": "支撑：Parvitermes 工蚁 P1 长环为属征"
         }
       ],
       "id": "S0270"
@@ -53171,6 +53382,89 @@
       "used_in": [],
       "evidence": [],
       "id": "S0844"
+    },
+    {
+      "title": "Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.3390/insects13090841",
+      "file_path": "_unpublished/文库/effowe-2022-togo-termites",
+      "chars": 48114,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T02:21:45+08:00",
+      "notes": "全文存于 _unpublished/文库/effowe-2022-togo-termites（14 页，48114 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "effowe-2022-togo-termites",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T02:21:45",
+        "chunks": [
+          {
+            "chunk": "0001-0014",
+            "txt": "_unpublished/文库/effowe-2022-togo-termites/0001-0014.txt",
+            "chars": 48114,
+            "paragraphs": 663,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\insects-13-00841.pdf",
+            "sha256": "259f5e9a63cae8bbb9dfa8fd53759c09abdca77ccc607c867e278cdf88b8218a",
+            "bytes": 48618
+          }
+        ]
+      },
+      "authors": [
+        "Effowe, T. Q.",
+        "Kasseney, B. D.",
+        "Ndiaye, A. B.",
+        "Glitho, A. I."
+      ],
+      "year": 2022,
+      "publisher": "MDPI",
+      "lang": "en",
+      "license": "CC-BY-4.0",
+      "doi": "10.3390/insects13090841",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0845"
+    },
+    {
+      "title": "Anatomical specializations of the gizzard in soil-feeding termites (Termitidae, Apicotermitinae): Taxonomical and functional implications",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1016/j.asd.2020.100942",
+      "file_path": "_unpublished/文库/romero-arias-2020-gizzard",
+      "chars": 70070,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T02:21:47+08:00",
+      "notes": "全文存于 _unpublished/文库/romero-arias-2020-gizzard（10 页，70070 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "romero-arias-2020-gizzard",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T02:21:47",
+        "chunks": [
+          {
+            "chunk": "0001-0010",
+            "txt": "_unpublished/文库/romero-arias-2020-gizzard/0001-0010.txt",
+            "chars": 70070,
+            "paragraphs": 604,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\romeroarias2020.pdf",
+            "sha256": "fca04c3b3670d0b40043c9247637f30238db9f2201bfae564e0ca7b33d2ff63b",
+            "bytes": 70346
+          }
+        ]
+      },
+      "authors": [
+        "Romero Arias, J.",
+        "Chevalier, C.",
+        "Roisin, Y."
+      ],
+      "year": 2020,
+      "publisher": "Elsevier",
+      "lang": "en",
+      "license": "Elsevier copyright; author-supplied published PDF, archived locally",
+      "doi": "10.1016/j.asd.2020.100942",
+      "used_in": [],
+      "evidence": [],
+      "id": "S0846"
     }
   ]
 }

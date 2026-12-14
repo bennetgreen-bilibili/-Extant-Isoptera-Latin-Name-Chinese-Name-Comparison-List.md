@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1401,
+ "count": 1402,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -6413,9 +6413,20 @@
     "alate"
    ],
    "g": "invasitermes",
+   "l": "Invasitermes inermis",
+   "s": "invasitermes-inermis",
+   "t": "头长（至上唇端）1.39–1.72；",
+   "z": "非武闯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "invasitermes",
    "l": "Invasitermes insitivus",
    "s": "invasitermes-insitivus",
-   "t": "头长（至上唇端）原文 OCR 残缺，未能转录；",
+   "t": "头长（至上唇端）1.14–1.42；",
    "z": "候补闯白蚁"
   },
   {

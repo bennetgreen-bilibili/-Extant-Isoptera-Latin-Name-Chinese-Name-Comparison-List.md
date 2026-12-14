@@ -1,0 +1,25 @@
+{
+ "zh_name": "微黄微白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "形态与 P. brooksi 极相似。兵蚁单型，上颚端突存在；工蚁触角 13–14 节；消化道构型与肠瓣同 P. brooksi。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "单型；上颚端突存在。"
+  },
+  {
+   "label": "工蚁",
+   "text": "触角 13–14 节；消化道构型与肠瓣同 P. brooksi。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0270",
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "locator": "pp. 777–778"
+  }
+ ],
+ "note": "Roisin et al. (1996) 指出本种在所有方面均与 P. brooksi 的描述吻合，兵蚁单型、上颚端突存在，工蚁触角 13–14 节。"
+}

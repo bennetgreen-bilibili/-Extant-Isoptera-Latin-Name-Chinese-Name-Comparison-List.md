@@ -1,0 +1,21 @@
+{
+ "sections": [
+  {
+   "label": "Diagnostic characters",
+   "text": "Originally placed in the monotypic genus Terrenitermes and transferred to Parvitermes by Roisin et al. (1996); Terrenitermes became a synonym of Parvitermes. Soldier dimorphic, antennae 12-segmented in minor soldiers and 13-segmented in major soldiers; alate antennae 15 or 16-segmented; worker antennae 14 or 15-segmented; body darkly pigmented, similar to P. antillarum."
+  },
+  {
+   "label": "Alate",
+   "text": "Antennae 15 or 16-segmented."
+  },
+  {
+   "label": "Soldier",
+   "text": "Dimorphic; antennae 12-segmented in minor soldiers and 13-segmented in major soldiers; mandibles vestigial, with points; head capsule constricted behind the antennal sockets."
+  },
+  {
+   "label": "Worker",
+   "text": "Antennae 14 or 15-segmented; mandibular and digestive-tube characters fit the Parvitermes pattern; body darkly pigmented."
+  }
+ ],
+ "note": "Spaeth (1967) erected Terrenitermes for this species on the basis of soldier dimorphism; Roisin et al. (1996) considered that genus untenable and transferred the species to Parvitermes."
+}

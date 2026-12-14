@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1187,
+ "count": 1185,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -5994,9 +5994,20 @@
     "alate"
    ],
    "g": "invasitermes",
+   "l": "Invasitermes inermis",
+   "s": "invasitermes-inermis",
+   "t": "复眼最大直径 0.36–0.42；单眼最大长 0.12–0.20；",
+   "z": "非武闯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "invasitermes",
    "l": "Invasitermes insitivus",
    "s": "invasitermes-insitivus",
-   "t": "单眼较小、距复眼较远；复眼最大直径 0.29—0.32；单眼长 0.12—0.13；",
+   "t": "复眼最大直径 0.29–0.38；单眼最大长 0.12–0.18；",
    "z": "候补闯白蚁"
   },
   {
@@ -13049,17 +13060,6 @@
    "z": "西澳冢白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes barrocoloradensis",
-   "s": "velocitermes-barrocoloradensis",
-   "t": "复眼位于头侧、相对小、强烈凸出；",
-   "z": "巴罗科罗拉多快白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "alate"
@@ -13080,28 +13080,6 @@
    "s": "velocitermes-glabrinotus",
    "t": "复眼位于头侧、相对小、强烈凸出；",
    "z": "光背快白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes heteropterus",
-   "s": "velocitermes-heteropterus",
-   "t": "复眼位于头侧、相对小、强烈凸出；",
-   "z": "异翅快白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes laticephalus",
-   "s": "velocitermes-laticephalus",
-   "t": "复眼位于头侧、相对小、强烈凸出；",
-   "z": "宽头快白蚁"
   },
   {
    "b": "genus",

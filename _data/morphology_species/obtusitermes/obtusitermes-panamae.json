@@ -1,0 +1,30 @@
+{
+ "zh_name": "巴拿马钝白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "Obtusitermes 模式种。按 Scheffrahn et al. (2025) 的属级修订，本属兵蚁单型、触角 11 节、上颚具小端突；工蚁触角 12 节，混合段缺如，P1 经很长且管状的 P2 与 P3 相连，P2 弯转约 180°。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "单型，体型小；头壳红褐色，象鼻颜色较深；头壳自上观呈梨形，前 1/3 处收缩；象鼻宽锥形，上翘约 10°；触角 11 节，节式 2<3>4≤5；上颚具小端突。"
+  },
+  {
+   "label": "工蚁",
+   "text": "单型；触角 12 节；中肠与 P1 管状，混合段缺如，P1 近中部具一略暗的收缩；肠瓣骨化部两圈之间隔以近 1 mm 的平滑角质；P1 经长管状 P2 与 P3 相连，P2 弯转约 180°。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0270",
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "locator": "pp. 777, 782"
+  },
+  {
+   "id": "S0097",
+   "citation": "Scheffrahn R.H., Roisin Y., Wang C., Bourguignon T. & Hellemans S. 2025. Obtusitermes monomorphus, a new termite species (Blattodea: Termitidae: Nasutitermitinae) from Panama. Zootaxa 5583(3): 567–578.",
+   "locator": "pp. 572–574"
+  }
+ ],
+ "note": "Roisin et al. (1996) 将 O. panamae 列为 Obtusitermes 模式种，并记本属兵蚁二型（小兵蚁头壳后部强烈收窄）、兵蚁上颚无端突、工蚁混合段存在且中肠部位于腹侧、马氏管连续着生、肠瓣仅具微刺；Scheffrahn et al. (2025) 基于属级修订改记兵蚁单型、具小端突，工蚁混合段缺如、P1 经长管状 P2 与 P3 相连、肠瓣两圈间具近 1 mm 平滑角质。两文献关于兵蚁品级数、上颚端突与否、混合段存缺及肠瓣构造均有明显分歧，正文按 2025 年修订描述，并保留此异见。"
+}

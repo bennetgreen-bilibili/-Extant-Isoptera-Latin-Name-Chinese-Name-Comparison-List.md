@@ -1,0 +1,13 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Cabeza del soldado casi rectangular y naranja en vista dorsal; ápice del labro bifurcado; antenas de 14 artejos; en comparación con otras dos especies no identificadas del género, el pronoto es menor (anchura 0.508 ± 0.008 mm)."
+  },
+  {
+   "label": "Soldado",
+   "text": "Cabeza casi rectangular y naranja en vista dorsal; ápice del labro bifurcado; antenas de 14 artejos. Medidas (mm): longitud de la cabeza 1.22–1.34 (1.268 ± 0.038), anchura de la cabeza 0.91–1.09 (1.002 ± 0.059), longitud de la mandíbula izquierda 1.17–1.38 (1.237 ± 0.082), anchura del pronoto 0.5–0.516 (0.508 ± 0.008), anchura de la gula 0.239–0.31 (0.279 ± 0.025), longitud de la tibia posterior 0.754–0.878 (0.791 ± 0.044)."
+  }
+ ],
+ "note": "Basado en la descripción y las medidas del soldado de especímenes de Togo de Effowe et al. 2022 (Tabla 4); los alados y obreros no se describen en la fuente. La fuente lo compara con Noditermes sp. 1 y Noditermes sp. 2, ambos no identificados."
+}

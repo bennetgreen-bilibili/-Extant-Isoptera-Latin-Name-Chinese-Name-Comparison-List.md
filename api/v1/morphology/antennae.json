@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2089,
+ "count": 2093,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -2056,6 +2056,18 @@
    "s": "anoplotermes-susanae",
    "t": "头壳与触角节近白色。触角 12 或 13 节。触角 12 节（节长式 2＞3≈4＜5）。",
    "z": "苏珊解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "antillitermes",
+   "l": "Antillitermes subtilis",
+   "s": "antillitermes-subtilis",
+   "t": "头壳触角窝后略收窄；触角 12 节。触角 13 节；",
+   "z": "细瘦安的列斯白蚁"
   },
   {
    "b": "genus",
@@ -9869,17 +9881,6 @@
   {
    "b": "species",
    "c": [
-    "alate"
-   ],
-   "g": "invasitermes",
-   "l": "Invasitermes insitivus",
-   "s": "invasitermes-insitivus",
-   "t": "触角第 3 节最小；",
-   "z": "候补闯白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
     "soldier",
     "worker",
     "alate"
@@ -16031,18 +16032,6 @@
    "z": "努瓦罗努瓦罗白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker"
-   ],
-   "g": "obtusitermes",
-   "l": "Obtusitermes bacchanalis",
-   "s": "obtusitermes-bacchanalis",
-   "t": "头壳自上观呈梨形，前 1/3 处收缩，触角窝之后侧观凸出；触角 11 节，节式 2<3>4≤5；触角 12 节；",
-   "z": "酒神钝白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -16066,7 +16055,7 @@
    "z": "单型钝白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
     "worker"
@@ -16074,7 +16063,7 @@
    "g": "obtusitermes",
    "l": "Obtusitermes panamae",
    "s": "obtusitermes-panamae",
-   "t": "头壳自上观呈梨形，前 1/3 处收缩，触角窝之后侧观凸出；触角 11 节，节式 2<3>4≤5；触角 12 节；",
+   "t": "触角 11 节，节式 2<3>4≤5；触角 12 节；",
    "z": "巴拿马钝白蚁"
   },
   {
@@ -17603,10 +17592,106 @@
     "worker"
    ],
    "g": "parvitermes",
+   "l": "Parvitermes aequalis",
+   "s": "parvitermes-aequalis",
+   "t": "触角 11 或 12 节；触角 13–14 节；",
+   "z": "类似微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes antillarum",
+   "s": "parvitermes-antillarum",
+   "t": "小兵蚁触角 12 或 13 节，大兵蚁 14 或 15 节；头壳触角窝后不同程度收窄；触角 14 或 15 节；",
+   "z": "安的列斯微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes brooksi",
+   "s": "parvitermes-brooksi",
+   "t": "头壳触角窝后轻微收窄；触角 12–13 节；触角 13–14 节；",
+   "z": "布鲁克斯微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes collinsae",
+   "s": "parvitermes-collinsae",
+   "t": "头壳触角窝后收窄。触角 14 或 15 节；",
+   "z": "柯林斯微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes flaveolus",
+   "s": "parvitermes-flaveolus",
+   "t": "触角 13–14 节；",
+   "z": "微黄微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "parvitermes",
    "l": "Parvitermes mesoamericanus",
    "s": "parvitermes-mesoamericanus",
    "t": "头壳在触角窝后几乎不收缢，中部最宽。触角12节（1>2<3=4）。体、触角与足透明。触角12—13节。",
    "z": "中美洲微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes pallidiceps",
+   "s": "parvitermes-pallidiceps",
+   "t": "头壳触角窝后不同程度收窄。触角 14 或 15 节；",
+   "z": "灰头微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes toussainti",
+   "s": "parvitermes-toussainti",
+   "t": "小兵蚁触角 12 节，大兵蚁 13 节；头壳触角窝后收窄。触角 14 或 15 节；触角 15 或 16 节。",
+   "z": "图森特微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes wolcotti",
+   "s": "parvitermes-wolcotti",
+   "t": "大兵蚁头壳触角窝后的收窄程度在本种中最弱；触角 14 或 15 节；",
+   "z": "沃尔科特微白蚁"
   },
   {
    "b": "species",
@@ -24231,18 +24316,6 @@
    "z": "忽视瓦宁白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes barrocoloradensis",
-   "s": "velocitermes-barrocoloradensis",
-   "t": "触角 14 节；触角节多少延长。",
-   "z": "巴罗科罗拉多快白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -24265,30 +24338,6 @@
    "s": "velocitermes-glabrinotus",
    "t": "触角 14 节；触角节多少延长。",
    "z": "光背快白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes heteropterus",
-   "s": "velocitermes-heteropterus",
-   "t": "触角 14 节；触角节多少延长。",
-   "z": "异翅快白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes laticephalus",
-   "s": "velocitermes-laticephalus",
-   "t": "触角 14 节；触角节多少延长。",
-   "z": "宽头快白蚁"
   },
   {
    "b": "genus",

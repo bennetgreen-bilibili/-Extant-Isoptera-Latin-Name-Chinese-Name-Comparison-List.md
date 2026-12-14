@@ -1,0 +1,25 @@
+{
+ "zh_name": "布鲁克斯微白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "Parvitermes 模式种。兵蚁单型；触角 12–13 节；上颚退化，端突有或无。工蚁触角 13–14 节；混合段长，4 条马氏管在中肠-前肠交界处连续着生；P1 极度向右延长，在腹面形成 U 形环；肠瓣三辐射对称，3 个延长、弱骨化区具长弯刺，交替区具微刺；工蚁上颚端齿约与第 1 缘齿等长，臼齿区微凹，臼齿板具 7–8 条脊。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "单型；头壳触角窝后轻微收窄；触角 12–13 节；上颚退化，端突有或无。"
+  },
+  {
+   "label": "工蚁",
+   "text": "触角 13–14 节；混合段长；4 条马氏管在中肠-前肠交界处连续着生；P1 极度向右延长，在腹面形成 U 形环；肠瓣三辐射对称，3 个延长、弱骨化区具长弯刺，交替区具微刺；上颚端齿约与第 1 缘齿等长，臼齿区微凹，臼齿板具 7–8 条脊。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0270",
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "locator": "pp. 777, 782"
+  }
+ ],
+ "note": "Roisin et al. (1996) 以本种为 Parvitermes 模式种；原文同时将 Terrenitermes 作为本属的次主观异名，并指出本属与 Obtusitermes、Caribitermes 关系密切。"
+}

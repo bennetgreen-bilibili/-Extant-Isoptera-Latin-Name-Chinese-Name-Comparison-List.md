@@ -1,0 +1,25 @@
+{
+ "zh_name": "闯白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "无兵蚁属，属于 Amitermes 群。有翅成虫头与前胸背板散生长毛，或短毛密集并散生长毛；复眼大而突出；单眼大小可变但远离复眼；囟为近圆形小坑、前方有浅色延伸，周围头表凹；后唇基长大于宽之半；上颚端齿大且远离第 1 缘齿，左颚指数 1.4–1.8；右颚第 2 缘齿小而尖突；触角 15 节；前胸背板宽等于或大于头宽，长大于宽之半；胫距 3:2:2；马氏管 2 对，着生在中肠-前肠交界前方较远处。"
+  },
+  {
+   "label": "有翅成虫",
+   "text": "头与前胸背板散生长毛，或短毛密集并散生长毛；复眼大而突出；单眼大小可变但远离复眼；囟近圆形小坑，前方有浅色延伸，周围头表凹；后唇基长大于宽之半，前缘平直或微凹；上颚端齿大且远离第 1 缘齿，左颚指数 1.4–1.8；右颚第 2 缘齿小而尖突；触角 15 节；前胸背板宽等于或大于头宽，长大于宽之半；胫距 3:2:2；马氏管 2 对，在交界前方较远处着生。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "未见兵蚁；模式种 I. inermis 与 I. insitivus 的大量系列均未采到兵蚁，原文据此认为本属兵蚁缺失。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0241",
+   "citation": "Miller L.R. 1984. Invasitermes, a new genus of soldierless termites from northern Australia (Isoptera: Termitidae). Journal of the Australian Entomological Society 23(1): 33–37. https://doi.org/10.1111/j.1440-6055.1984.tb01902.x",
+   "locator": "pp. 33, 35–37"
+  }
+ ],
+ "note": "Miller 1984 建立本属，模式种 I. inermis；并将原 Termes insitivus 移入。原文记本属为澳大利亚区首个无兵蚁属；消化道为 Amitermes 型，马氏管 2 对着生在交界前方，混合段向后加宽，与 Termes 群不同。分布：澳大利亚北部。"
+}

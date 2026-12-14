@@ -1,0 +1,13 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Cabeza del soldado casi cuadrada en vista dorsal; mandíbulas más anchas en la base y estrechadas hacia el ápice, cada una con 1 diente basal; antenas de 14 artejos. Estos caracteres se basan solo en un espécimen no identificado de Togo y no constituyen un diagnóstico genérico completo."
+  },
+  {
+   "label": "Soldado",
+   "text": "Cabeza casi cuadrada en vista dorsal; mandíbulas más anchas en la base y estrechadas hacia el ápice, cada una con 1 diente basal; antenas de 14 artejos. Medidas del espécimen no identificado de Togo (mm): longitud de la cabeza 1.14, anchura de la cabeza 1.05, longitud de la mandíbula izquierda 1.29, anchura del pronoto 0.482, anchura de la gula 0.638, longitud de la tibia posterior 0.741."
+  }
+ ],
+ "note": "Effowe et al. 2022 solo aportan la morfología y las medidas del soldado de Lepidotermes sp. de Togo; la especie no está identificada, por lo que esto es una referencia genérica y no un diagnóstico completo del género. Los alados y obreros no se describen en la fuente."
+}

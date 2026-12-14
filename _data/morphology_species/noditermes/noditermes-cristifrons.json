@@ -1,0 +1,21 @@
+{
+ "zh_name": "毛额节白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "兵蚁头背面观近长方形、橙色；上唇顶端分叉；触角 14 节；与同属另外两个未定种相比，前胸背板较小（宽 0.508 ± 0.008 mm）。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头背面观近长方形、橙色；上唇顶端分叉；触角 14 节。量度（mm）：头长 1.22–1.34（1.268 ± 0.038），头宽 0.91–1.09（1.002 ± 0.059），左上颚长 1.17–1.38（1.237 ± 0.082），前胸背板宽 0.5–0.516（0.508 ± 0.008），后颏宽 0.239–0.31（0.279 ± 0.025），后足胫节长 0.754–0.878（0.791 ± 0.044）。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0845",
+   "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
+   "locator": "pp. 5, 7, §3.3, Table 4"
+  }
+ ],
+ "note": "据 Effowe et al. 2022 对多哥标本的兵蚁描述与量度（Table 4）；原文未描述有翅成虫与工蚁。原文将其与 Noditermes sp. 1、Noditermes sp. 2 比较，后两者未定名。"
+}

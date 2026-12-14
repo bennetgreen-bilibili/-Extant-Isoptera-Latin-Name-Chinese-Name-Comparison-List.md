@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1995,
+ "count": 2002,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -2915,6 +2915,18 @@
    "s": "anoplotermes-tenebrosus",
    "t": "左上颚长 0.65—0.70 mm；",
    "z": "黑暗解甲白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "antillitermes",
+   "l": "Antillitermes subtilis",
+   "s": "antillitermes-subtilis",
+   "t": "上颚退化、无端突；工蚁上颚较 Parvitermes 更细长，端齿长于第 1 缘齿，臼齿区凹，臼齿板 6 条弱脊。",
+   "z": "细瘦安的列斯白蚁"
   },
   {
    "b": "species",
@@ -15522,17 +15534,6 @@
    "z": "努瓦罗努瓦罗白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "obtusitermes",
-   "l": "Obtusitermes bacchanalis",
-   "s": "obtusitermes-bacchanalis",
-   "t": "上颚具小齿突。",
-   "z": "酒神钝白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -15555,14 +15556,14 @@
    "z": "单型钝白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "obtusitermes",
    "l": "Obtusitermes panamae",
    "s": "obtusitermes-panamae",
-   "t": "上颚具小齿突。",
+   "t": "上颚具小端突。",
    "z": "巴拿马钝白蚁"
   },
   {
@@ -17125,6 +17126,62 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes aequalis",
+   "s": "parvitermes-aequalis",
+   "t": "上颚端突缺失。",
+   "z": "类似微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes antillarum",
+   "s": "parvitermes-antillarum",
+   "t": "上颚端突一般存在；",
+   "z": "安的列斯微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes brooksi",
+   "s": "parvitermes-brooksi",
+   "t": "上颚退化，端突有或无。上颚端齿约与第 1 缘齿等长，臼齿区微凹，臼齿板具 7–8 条脊。",
+   "z": "布鲁克斯微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes collinsae",
+   "s": "parvitermes-collinsae",
+   "t": "上颚端突罕见；",
+   "z": "柯林斯微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes flaveolus",
+   "s": "parvitermes-flaveolus",
+   "t": "上颚端突存在。",
+   "z": "微黄微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -17133,6 +17190,41 @@
    "s": "parvitermes-mesoamericanus",
    "t": "上颚端部短而很窄。上颚磨板具约八条脊，磨板有浅背凹；",
    "z": "中美洲微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes pallidiceps",
+   "s": "parvitermes-pallidiceps",
+   "t": "上颚端突缺失；",
+   "z": "灰头微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes toussainti",
+   "s": "parvitermes-toussainti",
+   "t": "上颚退化、具端突；上颚与消化道特征落入 Parvitermes 模式；",
+   "z": "图森特微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes wolcotti",
+   "s": "parvitermes-wolcotti",
+   "t": "上颚端突一般存在。消化道、肠瓣与上颚同 P. brooksi 复合群。",
+   "z": "沃尔科特微白蚁"
   },
   {
    "b": "species",
@@ -22511,15 +22603,15 @@
    "z": "阿尔梅里弯钩白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
-    "alate"
+    "worker"
    ],
    "g": "velocitermes",
    "l": "Velocitermes barrocoloradensis",
    "s": "velocitermes-barrocoloradensis",
-   "t": "上颚具端突；左上颚第 1 齿约与第 2 齿等长；",
+   "t": "上颚退化、具端突；上颚延长，端齿与第 1 缘齿等长。",
    "z": "巴罗科罗拉多快白蚁"
   },
   {
@@ -22546,28 +22638,16 @@
    "z": "光背快白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
-    "alate"
+    "worker"
    ],
    "g": "velocitermes",
    "l": "Velocitermes heteropterus",
    "s": "velocitermes-heteropterus",
-   "t": "上颚具端突；左上颚第 1 齿约与第 2 齿等长；",
+   "t": "上颚退化、具端突；上颚延长，端齿与第 1 缘齿等长。",
    "z": "异翅快白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes laticephalus",
-   "s": "velocitermes-laticephalus",
-   "t": "上颚具端突；左上颚第 1 齿约与第 2 齿等长；",
-   "z": "宽头快白蚁"
   },
   {
    "b": "genus",

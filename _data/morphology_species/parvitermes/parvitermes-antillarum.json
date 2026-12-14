@@ -1,0 +1,25 @@
+{
+ "zh_name": "安的列斯微白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "原置于 Velocitermes，Roisin et al. (1996) 移入 Parvitermes。兵蚁二型，大兵蚁常见；小兵蚁触角 12 或 13 节，大兵蚁 14 或 15 节；工蚁触角 14 或 15 节；体色深，与 P. toussainti 相似。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "二型；小兵蚁触角 12 或 13 节，大兵蚁 14 或 15 节；头壳触角窝后不同程度收窄；上颚端突一般存在；大兵蚁常见。"
+  },
+  {
+   "label": "工蚁",
+   "text": "触角 14 或 15 节；臼齿板基凹远侧具 4–5 条脊，共 6–8 条；其余工蚁特征与 P. brooksi 相似。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0270",
+   "citation": "Roisin Y., Scheffrahn R.H. & Křečk J. 1996. Generic revision of the smaller nasute termites of the Greater Antilles (Isoptera, Termitidae, Nasutitermitinae). Annals of the Entomological Society of America 89(6): 775–787. https://doi.org/10.1093/aesa/89.6.775",
+   "locator": "pp. 777–780, 782"
+  }
+ ],
+ "note": "Roisin et al. (1996) 依据工蚁形态将 Velocitermes antillarum 移入 Parvitermes，并指出其深色色素沉着与 P. toussainti 相似。"
+}

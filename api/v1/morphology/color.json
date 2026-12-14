@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1931,
+ "count": 1927,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -9399,7 +9399,7 @@
    "g": "invasitermes",
    "l": "Invasitermes insitivus",
    "s": "invasitermes-insitivus",
-   "t": "囟由一个小卵形前孔与一个小的、分离的、球状近黑色后部组成（不像西澳种那样为一条细长的缝）；",
+   "t": "中等偏大，主要深褐色；前胸背板较头颜色浅；后唇基、足与腹部侧板黄褐色；",
    "z": "候补闯白蚁"
   },
   {
@@ -15395,17 +15395,6 @@
    "z": "瓦森巴拉节白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "obtusitermes",
-   "l": "Obtusitermes bacchanalis",
-   "s": "obtusitermes-bacchanalis",
-   "t": "头壳红褐色，象鼻颜色更深；",
-   "z": "酒神钝白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -15429,14 +15418,14 @@
    "z": "单型钝白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "obtusitermes",
    "l": "Obtusitermes panamae",
    "s": "obtusitermes-panamae",
-   "t": "头壳红褐色，象鼻颜色更深；",
+   "t": "头壳红褐色，象鼻颜色较深；",
    "z": "巴拿马钝白蚁"
   },
   {
@@ -22204,17 +22193,6 @@
    "z": "西澳冢白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes barrocoloradensis",
-   "s": "velocitermes-barrocoloradensis",
-   "t": "唇基约与半宽等长或略短，常呈暗色，颜色多与额相同或仅稍浅；",
-   "z": "巴罗科罗拉多快白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -22236,28 +22214,6 @@
    "s": "velocitermes-glabrinotus",
    "t": "唇基约与半宽等长或略短，常呈暗色，颜色多与额相同或仅稍浅；",
    "z": "光背快白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes heteropterus",
-   "s": "velocitermes-heteropterus",
-   "t": "唇基约与半宽等长或略短，常呈暗色，颜色多与额相同或仅稍浅；",
-   "z": "异翅快白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "velocitermes",
-   "l": "Velocitermes laticephalus",
-   "s": "velocitermes-laticephalus",
-   "t": "唇基约与半宽等长或略短，常呈暗色，颜色多与额相同或仅稍浅；",
-   "z": "宽头快白蚁"
   },
   {
    "b": "genus",
