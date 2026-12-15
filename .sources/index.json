@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 851,
+    "count": 854,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-15T19:31:51+08:00",
+    "updated": "2026-12-15T23:46:30+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -21854,25 +21854,25 @@
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.11646/zootaxa.4109.5.1",
-      "file_path": "_unpublished/文库/10.11646-zootaxa.4109.5.1",
-      "chars": 800,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.11646-zootaxa.4109.5.1（800 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "file_path": "_unpublished/文库/A-taxonomic-revision-of-the-Neotropical-termite-genus-Rhynchotermes-(Isoptera,-T",
+      "chars": 63571,
+      "retrieved_via": "文库（外部文本（--text））",
+      "accessed": "2026-12-15T23:46:30+08:00",
+      "notes": "全文存于 _unpublished/文库/A-taxonomic-revision-of-the-Neotropical-termite-genus-Rhynchotermes-(Isoptera,-T（63571 字符），抽取：外部文本（--text）；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
-        "book": "10.11646-zootaxa.4109.5.1",
+        "book": "A-taxonomic-revision-of-the-Neotropical-termite-genus-Rhynchotermes-(Isoptera,-T",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T23:35:57",
         "chunks": [
           {
             "chunk": "full",
-            "txt": "_unpublished/文库/10.11646-zootaxa.4109.5.1/full.txt",
-            "chars": 800,
-            "paragraphs": 1,
+            "txt": "_unpublished/文库/A-taxonomic-revision-of-the-Neotropical-termite-genus-Rhynchotermes-(Isoptera,-T/full.txt",
+            "chars": 63571,
+            "paragraphs": 950,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.11646_zootaxa.4109.5.1-abstract.txt",
-            "sha256": "91e77c9977ebae9f2ae4be0756af0ffa91000dd2cea4f2ff8ac8c5a73b4aae21",
-            "bytes": 800
+            "source_file": "C:\\Users\\32304\\Downloads\\constantini2016.pdf",
+            "sha256": "fc22259a076eacf8d02d1ac661cd7368da4f450e608f9df8c4fe4d1996523194",
+            "bytes": 64152
           }
         ]
       },
@@ -21885,6 +21885,14 @@
       "lang": "en",
       "doi": "10.11646/zootaxa.4109.5.1",
       "used_in": [
+        "_data/morphology_genera/rhynchotermes.json",
+        "_data/morphology_species/rhynchotermes/rhynchotermes-amazonensis.json",
+        "_data/morphology_species/rhynchotermes/rhynchotermes-bulbinasus.json",
+        "_data/morphology_species/rhynchotermes/rhynchotermes-diphyes.json",
+        "_data/morphology_species/rhynchotermes/rhynchotermes-matraga.json",
+        "_data/morphology_species/rhynchotermes/rhynchotermes-nasutissimus.json",
+        "_data/morphology_species/rhynchotermes/rhynchotermes-perarmatus.json",
+        "_data/morphology_species/rhynchotermes/rhynchotermes-piauy.json",
         "_data/taxon_literature.json"
       ],
       "evidence": [
@@ -21902,9 +21910,45 @@
           "quote": "Rhynchotermes guarany Cancello is recognized as syn. nov. of Rhynchotermes nasutissimus (Silvestri)",
           "locator": "摘要",
           "note": "支撑：将 Rhynchotermes guarany Cancello 降为 Rhynchotermes nasutissim…"
+        },
+        {
+          "quote": "Major soldier: head capsule pear-shaped in dorsal view, with a slightly constriction behind antennae (Fig.3A, 4A). Antenna with long articles (Fig. 4A). Labrum subpentagonal with distal margin hyaline. Frontal tube about one-third longer than head, conical. In profile, dorsal margin of head plus margin of frontal tube concave (Fig. 4A). Mandible strongly curved (Fig. 5A) with inner margin serrated, apical region of each mandible aligns to the proximal region of the opposite mandible when closed. Marginal tooth subrectangular.",
+          "locator": "p. 507, Rhynchotermes amazonensis, Soldier",
+          "note": "支撑：R. amazonensis 大型兵蚁鉴别特征与品级描述"
+        },
+        {
+          "quote": "Major soldier: head capsule pear-shaped in dorsal view (Fig. 3D). Antennal articles short (Fig. 4D). Labrum tongue-shaped with hyaline tip. Frontal tube approximately equal in length to head, conical. Dorsal margin of head plus and margin of frontal tube concave in profile. Mandible evenly curved (Fig. 5D), robust, with subrectangular marginal tooth, apical region of each mandible aligns to the proximal region of the opposite mandible when closed. Postmentum subquadrangular.",
+          "locator": "p. 509, Rhynchotermes diphyes, Soldier",
+          "note": "支撑：R. diphyes 大型兵蚁、小型兵蚁与工蚁描述"
+        },
+        {
+          "quote": "Monomorphic. Head capsule pear-shaped in dorsal view (Fig 3F). Antenna articles short (Fig. 4F). Frontal tube conical, about one-third longer than length of head. Dorsal margin of head and margin of frontal tube straight in profile. Mandible strongly curved (Fig. 5F), with subrectangular marginal tooth, apical region of each mandible aligns to the proximal region of the opposite mandible when closed. Inner margin of mandible serrated. Postmentum quadrangular.",
+          "locator": "p. 512, Rhynchotermes matraga, Soldier",
+          "note": "支撑：R. matraga 兵蚁描述"
+        },
+        {
+          "quote": "Monomorphic. Head capsule rounded to pear-shaped in dorsal view (Fig. 3G). Antenna articles short (Fig. 4G). Labrum subpentagonal with distal margin hyaline. Frontal tube about one-third longer than head, conically shaped with margins of head and frontal tube concave in profile. Mandible strongly curved (Fig. 5G) with subrectangular marginal tooth oriented to mandible apex. Inner margin of mandible serrated, apical region of each mandible aligns to the proximal region of the opposite mandible when closed (Fig. 6A).",
+          "locator": "p. 513, Rhynchotermes nasutissimus, Soldier",
+          "note": "支撑：R. nasutissimus 兵蚁描述"
+        },
+        {
+          "quote": "Monomorphic. Head capsule pear-shaped in dorsal view (Fig. 3H). Antennae articles long (Fig. 4H). Labrum subrectangular. Frontal tube about fifty percent longer than length of head, projecting slightly downward and subcylindrical. Dorsal margin of head and margin of frontal tube concave in profile. Mandible about two-third length of frontal tube with conical marginal tooth, evenly curved (Fig. 5H). Apical region of each mandible extending well beyond the opposite mandible when closed (Fig. 6B).",
+          "locator": "p. 516, Rhynchotermes perarmatus, Soldier",
+          "note": "支撑：R. perarmatus 兵蚁描述"
+        },
+        {
+          "quote": "The minor soldier of R. amazonensis, sp. nov. resembles that of R. diphyes but the mandibles of the former are thinner. The frontal tube of R. amazonensis sp. nov. is straight whilst that of the minor soldier of R. diphyes is slightly downward curved.",
+          "locator": "p. 508, Comparisons",
+          "note": "支撑：R. amazonensis 与 R. diphyes 的比较"
+        },
+        {
+          "quote": "The soldier of R. matraga sp. nov. is morphologically similar to R. piauy but is more robust, has a wider head capsule and proportionally shorter legs.",
+          "locator": "p. 513, Comparisons",
+          "note": "支撑：R. matraga 与 R. piauy 的比较"
         }
       ],
-      "id": "S0299"
+      "id": "S0299",
+      "license": "unknown"
     },
     {
       "title": "Compositermes bani sp.n. (Isoptera, Termitidae, Apicotermitinae), a new species of soldierless termite from Bolivia",
@@ -22571,25 +22615,25 @@
       "source_type": "paper",
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.11646/zootaxa.4158.2.5",
-      "file_path": "_unpublished/文库/10.11646-zootaxa.4158.2.5",
-      "chars": 812,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.11646-zootaxa.4158.2.5（812 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "file_path": "_unpublished/文库/A-taxonomic-revision-of-the-Neotropical-termite-genus-Diversitermes-(Isoptera,-T",
+      "chars": 77921,
+      "retrieved_via": "文库（外部文本（--text））",
+      "accessed": "2026-12-15T23:46:30+08:00",
+      "notes": "全文存于 _unpublished/文库/A-taxonomic-revision-of-the-Neotropical-termite-genus-Diversitermes-(Isoptera,-T（77921 字符），抽取：外部文本（--text）；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
-        "book": "10.11646-zootaxa.4158.2.5",
+        "book": "A-taxonomic-revision-of-the-Neotropical-termite-genus-Diversitermes-(Isoptera,-T",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T23:35:58",
         "chunks": [
           {
             "chunk": "full",
-            "txt": "_unpublished/文库/10.11646-zootaxa.4158.2.5/full.txt",
-            "chars": 812,
-            "paragraphs": 1,
+            "txt": "_unpublished/文库/A-taxonomic-revision-of-the-Neotropical-termite-genus-Diversitermes-(Isoptera,-T/full.txt",
+            "chars": 77921,
+            "paragraphs": 1028,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.11646_zootaxa.4158.2.5-abstract.txt",
-            "sha256": "62cadb77e0526638cf85b8115daf00bd11f2bdc59f462c6ba70358669a29b4f9",
-            "bytes": 812
+            "source_file": "C:\\Users\\32304\\Downloads\\oliveira2016.pdf",
+            "sha256": "d8986224257e95e30f01a985897058ef4c154eaaa5f2d6c45dea3ca56e59ccef",
+            "bytes": 78883
           }
         ]
       },
@@ -22602,6 +22646,9 @@
       "lang": "en",
       "doi": "10.11646/zootaxa.4158.2.5",
       "used_in": [
+        "_data/morphology_genera/diversitermes.json",
+        "_data/morphology_species/diversitermes/diversitermes-diversimiles.json",
+        "_data/morphology_species/diversitermes/diversitermes-tiapuan.json",
         "_data/taxon_literature.json"
       ],
       "evidence": [
@@ -22619,9 +22666,40 @@
           "quote": "Identification keys based on soldiers and workers are presented.",
           "locator": "摘要",
           "note": "支撑：提供基于兵蚁与工蚁两品级的鉴定检索表。"
+        },
+        {
+          "quote": "Head capsule brown, paler near postclypeus, eyes and antennal sockets. Postclypeus yellow brown; midline darker. Labrum yellowish, hyaline. Frontal marks inconspicuous. Ecdysial line inconspicuous. Antenna yellow brown. Pronotum yellow brown. Mesonotum yellow brown. Metanotum yellow brown. Legs yellow. Tergites and sternites yellow brown. Wings brownish, hyaline; anterior veins darker.",
+          "locator": "p. 233, Diversitermes diversimiles, Imago",
+          "note": "支撑：D. diversimiles 有翅成虫描述"
+        },
+        {
+          "quote": "Head pear-shaped, with strongly convex sides. Nasus usually short, narrow and subcylindrical. Line of top of head with nasus concave in profile. Antenna with 13 articles: 3>2>6>5>4; 3rd article about as long as 1st and about twice as long as second.",
+          "locator": "p. 234, Diversitermes diversimiles, Major soldier",
+          "note": "支撑：D. diversimiles 大型兵蚁描述"
+        },
+        {
+          "quote": "Head capsule yellow to brownish yellow. Epicranial suture and fontanelle spot conspicuous. Antennae, thorax, legs, tergites and sternites yellowish, unpigmented. Head capsule with scattered bristles and hairs. Pronotum with 2–6 bristles on anterior lobe and sparse short hairs.",
+          "locator": "p. 236, Diversitermes diversimiles, Worker",
+          "note": "支撑：D. diversimiles 工蚁描述"
+        },
+        {
+          "quote": "Head capsule dark brown. Postclypeus light brown; midline darker. Labrum yellow brown, hyaline. Frontal marks elliptic, inconspicuous. Ecdysial line (epicranial suture) visible as a very faint line. Antenna light brown. Pronotum brown. Meso- and metanotum yellow brown anteriorly and brown posteriorly.",
+          "locator": "p. 240, Diversitermes tiapuan, Imago",
+          "note": "支撑：D. tiapuan 有翅成虫描述"
+        },
+        {
+          "quote": "Head capsule nearly oval, slightly angular; sides converging posteriorly. Nasus long, narrow and subcylindrical. Line of top of head with nasus concave in profile. Anterior margin of pronotum convex, not emarginate. Antenna with 13–14 articles.",
+          "locator": "p. 242, Diversitermes tiapuan, Major soldier",
+          "note": "支撑：D. tiapuan 大型兵蚁描述"
+        },
+        {
+          "quote": "Head capsule yellow to brownish. Epicranial suture and fontanelle spot conspicuous. Antennae, thorax, legs, tergites and sternites yellowish, unpigmented. Head capsule with scattered bristles and hairs. Pronotum with 2–6 bristles on anterior lobe and sparse short hairs.",
+          "locator": "p. 243, Diversitermes tiapuan, Worker",
+          "note": "支撑：D. tiapuan 工蚁描述"
         }
       ],
-      "id": "S0312"
+      "id": "S0312",
+      "license": "unknown"
     },
     {
       "title": "Understanding the impact of fire on termites in degraded tropical peatlands and the mechanisms for their ecological success: current knowledge and research needs",
@@ -54534,6 +54612,204 @@
         }
       ],
       "id": "S0852"
+    },
+    {
+      "title": "New records of termite species (Blattodea: Rhinotermitidae, Termitidae) from southern India",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.11609/jott.8069.16.9.25913-25919",
+      "file_path": "_unpublished/文库/New-records-of-termite-species-(Blattodea-Rhinotermitidae,-Termitidae)-from-sout",
+      "chars": 47962,
+      "retrieved_via": "文库（外部文本（--text））",
+      "accessed": "2026-12-15T23:46:30+08:00",
+      "notes": "全文存于 _unpublished/文库/New-records-of-termite-species-(Blattodea-Rhinotermitidae,-Termitidae)-from-sout（47962 字符），抽取：外部文本（--text）；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "New-records-of-termite-species-(Blattodea-Rhinotermitidae,-Termitidae)-from-sout",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T23:35:59",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/New-records-of-termite-species-(Blattodea-Rhinotermitidae,-Termitidae)-from-sout/full.txt",
+            "chars": 47962,
+            "paragraphs": 1088,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\New_records_of_termite_species_Blattodea_Rhinoterm.pdf",
+            "sha256": "c2e954a1e00816ce79c248a1ed65ac03d1275415d47edbd3fc7a89257fb2c13d",
+            "bytes": 48450
+          }
+        ]
+      },
+      "authors": [
+        "Anushya A. V.",
+        "Swaran P. R."
+      ],
+      "year": 2024,
+      "publisher": "Journal of Threatened Taxa 16(9): 25913–25919",
+      "lang": "en",
+      "license": "CC BY 4.0",
+      "doi": "10.11609/jott.8069.16.9.25913-25919",
+      "used_in": [
+        "_data/morphology_species/heterotermes/heterotermes-balwanti.json",
+        "_data/morphology_species/microcerotermes/microcerotermes-annandalei.json",
+        "_data/morphology_species/odontotermes/odontotermes-profeae.json"
+      ],
+      "evidence": [
+        {
+          "quote": "The present study from different habitats in northern Kerala recorded two species new to southern India and one species new to Kerala, taking the total number to 135 for southern India and 76 for Kerala. The newly reported species are Heterotermes balwanti Mathur & Chhotani, 1969, Odontotermes profeae Akhtar, 1975, and Microcerotermes annandalei Silvestri, 1923.",
+          "locator": "p. 25913, Abstract",
+          "note": "支撑：三种印度新记录/新分布记录"
+        },
+        {
+          "quote": "Worker (Image 3 & 4) – Head capsule yellow to brownish-yellow, post-clypeus and labrum paler than head capsule, antennae basally paler and darker distally, body creamy white to yellowish. Body densely and head moderately hairy. Total body length 4.43–5.20 mm. Head capsule sub–squarish, wider than long (length to base of mandible 1.37–1.45 mm and width 1.50–1.60 mm). Fontanelle is present. Antennae with 19 segments, 3rd segment is shortest.",
+          "locator": "p. 25916, Odontotermes profeae, Worker",
+          "note": "支撑：O. profeae 工蚁描述与量度"
+        },
+        {
+          "quote": "Head capsule yellow to brown, sub-rectangular, body creamy white to yellowish. Antennae uniformly pale brown in colour with 13 segments in which segment 3 is shortest. Labrum pale brown, sub-squarish with rounded anterior margin. Fontanelle is small, situated at anterior third of head.",
+          "locator": "p. 25917, Microcerotermes annandalei, Soldier",
+          "note": "支撑：M. annandalei 新记录标本兵蚁描述"
+        },
+        {
+          "quote": "Worker – Head-capsule sub-squarish, a little broader than length to base of mandibles (length to base of mandibles 0.73–0.85 mm, maximum width 0.7–0.85 mm). Eyes and ocelli are absent. Fontanelle is indistinct. Antennae are 13–14 segmented.",
+          "locator": "p. 25915, Heterotermes balwanti, Worker",
+          "note": "支撑：H. balwanti 工蚁描述"
+        }
+      ],
+      "id": "S0853"
+    },
+    {
+      "title": "First report of three Oriental endemic termite species under Termitidae (Blattodea, Isoptera) from India",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "library:First-report-of-three-Oriental-endemic-termite-species-under-Termitidae-(Blattod",
+      "file_path": "_unpublished/文库/First-report-of-three-Oriental-endemic-termite-species-under-Termitidae-(Blattod",
+      "chars": 29207,
+      "retrieved_via": "文库（外部文本（--text））",
+      "accessed": "2026-12-15T23:46:30+08:00",
+      "notes": "全文存于 _unpublished/文库/First-report-of-three-Oriental-endemic-termite-species-under-Termitidae-(Blattod（29207 字符），抽取：外部文本（--text）；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "First-report-of-three-Oriental-endemic-termite-species-under-Termitidae-(Blattod",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T23:36:00",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/First-report-of-three-Oriental-endemic-termite-species-under-Termitidae-(Blattod/full.txt",
+            "chars": 29207,
+            "paragraphs": 606,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\e28s3307.pdf",
+            "sha256": "1fe443759168eadfd00409d4b5160acae91ec96f016dfc805dcdffbfe8dfdd3a",
+            "bytes": 29268
+          }
+        ]
+      },
+      "authors": [
+        "Basak J.",
+        "Roy M.",
+        "Das S.",
+        "Rajmohana K."
+      ],
+      "year": 2026,
+      "publisher": "Species 27: e28s3307",
+      "lang": "en",
+      "license": "CC BY 4.0",
+      "used_in": [
+        "_data/morphology_species/microcerotermes/microcerotermes-bugnioni.json",
+        "_data/morphology_species/odontotermes/odontotermes-kistneri.json",
+        "_data/morphology_species/pericapritermes/pericapritermes-latignathus.json"
+      ],
+      "evidence": [
+        {
+          "quote": "The present study reports three termite species from the family Termitidae Latreille, 1802, viz. Microcerotermes bugnioni Holmgren, 1911 (Subfamily: Microcerotermitinae Holmgren, 1910), Odontotermes kistneri Manzoor & Akhtar, 2005 (Macrotermitinae Kemner, 1934), and Pericapritermes latignathus (Holmgren, 1914) (Microcapritermitinae Kemner, 1934) for the first time in India. All three species are Oriental endemics. The work also documents the worker caste, both major and minor, in O. kistneri for the first time.",
+          "locator": "p. 1, Abstract",
+          "note": "支撑：三种印度新记录及 O. kistneri 工蚁首次描述"
+        },
+        {
+          "quote": "Head capsule, labrum and base of mandibles brownish yellow, head paler centrally, anteclypeus hyaline, antennae paler basally, dark anteriorly, mandible dark reddish brown. Head and body sparsely pilose. Head subrectangularly oval, longer than broad. Fontanelle, eyes, and ocelli absent. Antennae with 15-16 segments; segment 1 longest, segment 2 about half of 1; 3rd subequal to 5, segment 4 shortest in 16- segmented and segment 3 shortest in 15-segmented antennae; segment 5 onward gradually increasing in size; apical segment long, club-shaped.",
+          "locator": "pp. 3–4, Odontotermes kistneri, Soldier",
+          "note": "支撑：O. kistneri 兵蚁描述"
+        },
+        {
+          "quote": "Worker: Dimorphic (Figure 3): (Major): Head capsule, labrum, bases of mandibles and thorax pale brownish yellow, mandibles brown, mandible teeth dark reddish brown, antennae paler basally and darker distally; legs and abdomen creamy yellow. Head and body sparsely hairy. Total body length 3.20-3.50. Head capsule subsquarish, sides substraight, posterior margin rounded. Antennae 17-segmented; segment 1 longest, segment 2 shorter than 1; segments 3-5 subequal & shortest; segment 5 onwards gradually increasing in size; apical segment ovate, club-shaped.",
+          "locator": "p. 5, Odontotermes kistneri, Worker",
+          "note": "支撑：O. kistneri 工蚁二型描述与量度"
+        },
+        {
+          "quote": "Head capsule dark brown, sparsely hairy and subrectangular in shape. Antennae with 13 segments; segment 3 smallest. Anterior margin of labrum rounded and broadly converging. Mandibles short, thick and finely serrated. Postmentum club-shaped. Pronotum saddle-shaped with weakly notched anterior margin and straight posterior margin.",
+          "locator": "p. 3, Microcerotermes bugnioni, Soldier",
+          "note": "支撑：M. bugnioni 兵蚁诊断"
+        },
+        {
+          "quote": "Head capsule yellowish to yellowish-brown, fairly densely hairy and subrectangular in shape. Antennae with 14 segments; segment 3 a little longer than 2. Anterior margin of labrum straight or weakly incurved; antero-lateral corners with short, pointed processes. Left mandible strongly twisted in the middle; right blade-like. Postmentum long, club-shaped. Pronotum saddle-shaped.",
+          "locator": "p. 6, Pericapritermes latignathus, Soldier",
+          "note": "支撑：P. latignathus 兵蚁诊断"
+        }
+      ],
+      "id": "S0854"
+    },
+    {
+      "title": "Cryptotermes camelus (Isoptera: Kalotermitidae), a new drywood termite species from the Bolivian Chaco",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.11646/zootaxa.4938.1.9",
+      "file_path": "_unpublished/文库/Cryptotermes-camelus-(Isoptera-Kalotermitidae),-a-new-drywood-termite-species-fr",
+      "chars": 9016,
+      "retrieved_via": "文库（外部文本（--text））",
+      "accessed": "2026-12-15T23:46:30+08:00",
+      "notes": "全文存于 _unpublished/文库/Cryptotermes-camelus-(Isoptera-Kalotermitidae),-a-new-drywood-termite-species-fr（9016 字符），抽取：外部文本（--text）；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Cryptotermes-camelus-(Isoptera-Kalotermitidae),-a-new-drywood-termite-species-fr",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T23:36:04",
+        "chunks": [
+          {
+            "chunk": "full",
+            "txt": "_unpublished/文库/Cryptotermes-camelus-(Isoptera-Kalotermitidae),-a-new-drywood-termite-species-fr/full.txt",
+            "chars": 9016,
+            "paragraphs": 119,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\mapress,+zt04938p147.pdf",
+            "sha256": "e9f3ddbf4098cef32a0e9d8eaa4e75484866f06e76ab5a5b2bb1206b86785785",
+            "bytes": 9075
+          }
+        ]
+      },
+      "authors": [
+        "Scheffrahn R. H."
+      ],
+      "year": 2021,
+      "publisher": "Zootaxa 4938(1): 145–147",
+      "lang": "en",
+      "license": "unknown",
+      "doi": "10.11646/zootaxa.4938.1.9",
+      "used_in": [
+        "_data/morphology_species/cryptotermes/cryptotermes-camelus.json"
+      ],
+      "evidence": [
+        {
+          "quote": "In lateral view, head capsule punctuated by massive hemispherical frontal flange with parallel sides; frontal horns and genal horns large, hemispherical; equal in size and shape. In dorsal view, head capsule constricted; spherical from constriction behind frontal flange to occiput; widening from constriction to frontolateral lateral margins of frontal flange. In frontal view, frons deeply concave and rugose; frontal flange forming two lateral orbitals with small, elliptical concavities at base of frontal horns.",
+          "locator": "p. 145, Soldier",
+          "note": "支撑：C. camelus 兵蚁头壳与额凸描述"
+        },
+        {
+          "quote": "Antenna with 13 articles; formula 2>3>4=5. Anterior margin of pronotum incised with weak irregular sinuosity; anterolateral corners nearly square, lateral margins and posterior margin form an evenly rounded outline.",
+          "locator": "p. 145, Soldier",
+          "note": "支撑：C. camelus 触角公式与前胸背板描述"
+        },
+        {
+          "quote": "Measurements (mm, single holotype soldier). Head length to tip of mandibles 1.46; head length to tip of genal horns 1.19, frontal flange width 1.01; frontal horns, outside span 0.81; genal horns, outside span 0.94; head width, maximum 1.14; head width, minimum (behind frontal horns) 1.01; head height, excluding postmentum 0.62; pronotum, maximum length 0.79; pronotum, maximum width 1.06; left mandible length, tip to ventral condyle 0.57; total length 3.8.",
+          "locator": "pp. 145–146, Measurements",
+          "note": "支撑：C. camelus 正模兵蚁量度"
+        },
+        {
+          "quote": "No other species of Cryptotermes worldwide has a massive hemispherical frontal flange hump as seen in profile. Of all South American species, C. verruculosus has a large rounded flange leaning to the anterior but its sides are not near parallel (Fig 2a). Of all Neotropical Cryptotermes, C. garifunae Scheffrahn has a steep angular flange and very small genal horns (Fig 2b).",
+          "locator": "p. 146, Diagnosis",
+          "note": "支撑：C. camelus 鉴别要点"
+        }
+      ],
+      "id": "S0855"
     }
   ]
 }

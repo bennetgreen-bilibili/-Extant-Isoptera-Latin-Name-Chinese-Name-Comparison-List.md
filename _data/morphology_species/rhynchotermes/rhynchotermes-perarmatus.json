@@ -1,0 +1,33 @@
+{
+ "zh_name": "全武喙白蚁",
+ "sections": [
+  {
+   "label": "有翅成虫",
+   "text": "头侧视图复眼后方部分长；复眼中等大；单眼中等大、肾形、背位；后唇基附近 4 个淡色斑与单眼近等大；右上颚 M2 高度退化；前胸背板前侧角略向下、前中角向上；腹背板刚毛集中于后缘；翅密被毛。量度（mm；雄，括号内为均值，n=6）：头长 1.12–1.25（1.17）；连眼头宽 1.50–1.57（1.54）；复眼最大径 0.40–0.47（0.44）；复眼间距 1.05–1.07（1.06）；单眼最大径 0.20–0.25（0.22）、最小径 0.17–0.20（0.19）；复眼至单眼距 0.05–0.07（0.06）；前胸背板长 1.07–1.32（1.24）、宽 0.70–0.75（0.72）（原文如此，长宽疑互换）；连翅基片前翅长 13.01–14.28（13.58）；后足胫节 1.37–1.47（1.42）。",
+   "es": "Cabeza en vista lateral larga detrás de los ojos; ojos medianos; ocelos medianos, reniformes, dorsales; cuatro manchas pálidas junto al postclípeo casi tan grandes como los ocelos; M2 derecha muy reducida; ángulos anterolaterales del pronoto ligeramente hacia abajo, anterocentrales hacia arriba; sedas de los tergitos concentradas en el margen posterior; alas densamente pilosas. Medidas (mm; macho, media entre paréntesis, n=6): longitud cefálica 1,12–1,25 (1,17); anchura cefálica con ojos 1,50–1,57 (1,54); diámetro máximo del ojo 0,40–0,47 (0,44); distancia interocular 1,05–1,07 (1,06); ocelo máximo 0,20–0,25 (0,22), mínimo 0,17–0,20 (0,19); ojo-ocelo 0,05–0,07 (0,06); pronoto largo 1,07–1,32 (1,24), ancho 0,70–0,75 (0,72) (según el original; largo y ancho parecen intercambiados); ala anterior con escama 13,01–14,28 (13,58); tibia posterior 1,37–1,47 (1,42)."
+  },
+  {
+   "label": "兵蚁",
+   "text": "兵蚁单型。头壳梨形，触角节长；上唇亚长方形；额管亚圆柱形，较头壳长约 50%，稍向下，头背轮廓凹。上颚约长为额管 2/3，具圆锥形缘齿，均匀弯曲；闭合时左颚远端明显超过右颚。前足基节突圆锥形。头 2 根长端刚毛，上唇 4 根明显刚毛，前胸背板前缘 2 根长刚毛及数根短刚毛。头橙色至红褐色。量度（mm，括号内为均值）：头长 2.50–3.12（2.89）、头宽 0.93–1.18（1.10）、前胸背板宽 0.50–0.62（0.59）、后足胫节 1.71–2.03（1.89），n=13。",
+   "es": "Soldado monomórfico. Cabeza piriforme, artejos antenales largos; labro subrectangular; nasa subcilíndrica, aproximadamente un 50 % más larga que la cabeza, ligeramente hacia abajo, perfil dorsal cóncavo. Mandíbulas de unos dos tercios de la longitud de la nasa, con diente marginal cónico, uniformemente curvadas; al cerrarse, la parte distal de la mandíbula izquierda se extiende bastante más allá de la derecha. Proceso de la coxa anterior cónico. Cabeza con 2 sedas apicales largas, labro con 4 sedas conspicuas, margen anterior del pronoto con 2 sedas largas y varias cortas. Cabeza anaranjada a pardo rojiza. Medidas (mm, media entre paréntesis): longitud cefálica 2,50–3,12 (2,89), anchura 0,93–1,18 (1,10), anchura pronotal 0,50–0,62 (0,59), tibia posterior 1,71–2,03 (1,89), n=13."
+  },
+  {
+   "label": "工蚁",
+   "text": "囟明显、圆形、发白；后唇基中纵线深褐色、不完整。量度（mm，括号内为均值）：头长 1.07–1.17（1.11）、头宽 1.27–1.32（1.29）、前胸背板宽 0.65–0.67（0.66）、后足胫节 1.52–1.70（1.64），n=8。",
+   "es": "Fontanela visible, redondeada, blanquecina; línea media del postclípeo pardo oscura, incompleta. Medidas (mm, media entre paréntesis): longitud cefálica 1,07–1,17 (1,11), anchura 1,27–1,32 (1,29), anchura pronotal 0,65–0,67 (0,66), tibia posterior 1,52–1,70 (1,64), n=8."
+  },
+  {
+   "label": "鉴别要点",
+   "text": "与 R. bulbinasus 相比，本种额管亚圆柱形且兵蚁单型；bulbinasus 额管基部膨大、兵蚁二型。R. major 为异名。",
+   "es": "Difiere de R. bulbinasus por la nasa subcilíndrica y el soldado monomórfico; en bulbinasus la nasa está inflada en la base y el soldado es dimórfico. R. major es sinónimo."
+  }
+ ],
+ "note": "据 Constantini & Cancello (2016) 修订改写，原文英文；R. major 为异名；表 1 前胸背板长、宽原文数字疑互换，照录并加注。",
+ "sources": [
+  {
+   "id": "S0299",
+   "citation": "Constantini, J. P.; Cancello, E. M. 2016. A taxonomic revision of the Neotropical termite genus Rhynchotermes (Isoptera, Termitidae, Syntermitinae). Zootaxa 4109(5): 501–522.",
+   "locator": "pp. 515–518（描述）；p. 512（表 1）；pp. 513, 515（表 2、3）"
+  }
+ ]
+}

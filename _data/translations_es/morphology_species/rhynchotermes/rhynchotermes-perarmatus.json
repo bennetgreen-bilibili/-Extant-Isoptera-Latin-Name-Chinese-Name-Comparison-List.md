@@ -1,0 +1,21 @@
+{
+ "note": "Adaptado de la revisión de Constantini & Cancello (2016), originariamente en inglés; R. major es sinónimo; las cifras de largo y ancho del pronoto en la tabla 1 parecen intercambiadas en el original y se transcriben con nota.",
+ "sections": [
+  {
+   "label": "Alado",
+   "text": "Cabeza en vista lateral larga detrás de los ojos; ojos medianos; ocelos medianos, reniformes, dorsales; cuatro manchas pálidas junto al postclípeo casi tan grandes como los ocelos; M2 derecha muy reducida; ángulos anterolaterales del pronoto ligeramente hacia abajo, anterocentrales hacia arriba; sedas de los tergitos concentradas en el margen posterior; alas densamente pilosas. Medidas (mm; macho, media entre paréntesis, n=6): longitud cefálica 1,12–1,25 (1,17); anchura cefálica con ojos 1,50–1,57 (1,54); diámetro máximo del ojo 0,40–0,47 (0,44); distancia interocular 1,05–1,07 (1,06); ocelo máximo 0,20–0,25 (0,22), mínimo 0,17–0,20 (0,19); ojo-ocelo 0,05–0,07 (0,06); pronoto largo 1,07–1,32 (1,24), ancho 0,70–0,75 (0,72) (según el original; largo y ancho parecen intercambiados); ala anterior con escama 13,01–14,28 (13,58); tibia posterior 1,37–1,47 (1,42)."
+  },
+  {
+   "label": "Soldado",
+   "text": "Soldado monomórfico. Cabeza piriforme, artejos antenales largos; labro subrectangular; nasa subcilíndrica, aproximadamente un 50 % más larga que la cabeza, ligeramente hacia abajo, perfil dorsal cóncavo. Mandíbulas de unos dos tercios de la longitud de la nasa, con diente marginal cónico, uniformemente curvadas; al cerrarse, la parte distal de la mandíbula izquierda se extiende bastante más allá de la derecha. Proceso de la coxa anterior cónico. Cabeza con 2 sedas apicales largas, labro con 4 sedas conspicuas, margen anterior del pronoto con 2 sedas largas y varias cortas. Cabeza anaranjada a pardo rojiza. Medidas (mm, media entre paréntesis): longitud cefálica 2,50–3,12 (2,89), anchura 0,93–1,18 (1,10), anchura pronotal 0,50–0,62 (0,59), tibia posterior 1,71–2,03 (1,89), n=13."
+  },
+  {
+   "label": "Obrero",
+   "text": "Fontanela visible, redondeada, blanquecina; línea media del postclípeo pardo oscura, incompleta. Medidas (mm, media entre paréntesis): longitud cefálica 1,07–1,17 (1,11), anchura 1,27–1,32 (1,29), anchura pronotal 0,65–0,67 (0,66), tibia posterior 1,52–1,70 (1,64), n=8."
+  },
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Difiere de R. bulbinasus por la nasa subcilíndrica y el soldado monomórfico; en bulbinasus la nasa está inflada en la base y el soldado es dimórfico. R. major es sinónimo."
+  }
+ ]
+}
