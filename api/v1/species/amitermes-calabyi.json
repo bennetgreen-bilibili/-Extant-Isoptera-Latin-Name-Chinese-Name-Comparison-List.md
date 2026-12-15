@@ -32,16 +32,59 @@
  "isTypeSpecies": false,
  "latin": "Amitermes calabyi",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "soldier": {
-    "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节最小，第 5 节略短窄于第 4 节。"
+    ],
+    "color": [
+     "头深褐，前胸背板与触角较浅褐，后唇基浅茶褐，翅褐；"
+    ],
+    "eyes": [
+     "单眼小椭圆，距眼小于其短径；",
+     "囟很清晰、长椭圆、短于单眼、前延圆。"
+    ],
+    "fontanelle": [
+     "囟很清晰、长椭圆、短于单眼、前延圆。"
     ],
     "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "左上颚第 3 缘齿突出于与第 1 缘齿间的凹切缘；",
+     "右上颚端齿后缘约与第 1 缘齿后缘等长。"
+    ],
+    "pronotum": [
+     "头与前胸背板具多长毛与短毛。",
+     "前胸背板前缘近直或微波，前侧角突出宽圆，侧微凸并向窄后缘急收，后缘宽浅凹具小中凹；"
+    ],
+    "wings": [
+     "前翅 M 2–4 支（偶有 1 支前指径分脉）、Cu 7–10 支、部分分叉；",
+     "后翅 M 2–3 支、Cu 8–11 支。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "头深，额区常发达，长约宽 1.5 倍，一般两侧平行，但有时后部增宽、后 1/3 最宽，触角着生处后有时极微缢。",
+     "触角 14 节，第 4 节最小，第 3、5 节亚等且仅略长。"
+    ],
+    "color": [
+     "头浅黄至橙黄，通常具明显浅色中区，几乎从后缘延至唇额区并向前加宽；",
+     "上唇与前唇基白色；",
+     "上颚基部 1/3 同头色，端部 2/3 铁锈色。",
+     "头被稀疏长金色毛，额区较密。"
+    ],
+    "head": [
+     "头深，额区常发达，长约宽 1.5 倍，一般两侧平行，但有时后部增宽、后 1/3 最宽，触角着生处后有时极微缢。",
+     "上颚短，仅约头长 1/2，粗壮，端半尤其是强弯，中部或略过中部具小而后指的齿。"
+    ],
+    "labrum": [
+     "上唇与前唇基白色；",
+     "上唇长大于宽，基部平行，端窄圆或极微锥形，多毛。"
+    ],
+    "mandibles": [
+     "上颚短，仅约头长 1/2，粗壮，端半尤其是强弯，中部或略过中部具小而后指的齿。"
+    ],
+    "postmentum": [
+     "后颏较窄、明显缢缩。"
     ]
    }
   },
@@ -49,9 +92,9 @@
   "genus": "amitermes",
   "latin": "Amitermes calabyi",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
+   "id": "S0279",
+   "locator": "印刷 p. 413 起（Imago、Soldier 节）"
   },
   "status": "ok",
   "zh": "卡拉比弓白蚁"

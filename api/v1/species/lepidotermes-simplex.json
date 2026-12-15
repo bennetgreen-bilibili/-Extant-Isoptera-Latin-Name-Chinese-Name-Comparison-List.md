@@ -31,7 +31,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Lepidotermes simplex",
- "morphology": {},
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "head": [
+     "头背面观近方形；"
+    ],
+    "mandibles": [
+     "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；"
+    ],
+    "measurements": [
+     "多哥未定种标本量度（mm）：头长 1.14，头宽 1.05，左上颚长 1.29，前胸背板宽 0.482，后颏宽 0.638，后足胫节长 0.741。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头背面观近方形；",
+   "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
+   "触角 14 节。",
+   "上述特征仅据多哥的未定种标本，非完整属征。"
+  ],
+  "genus": "lepidotermes",
+  "latin": "Lepidotermes simplex",
+  "source": {
+   "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
+   "id": "S0845",
+   "locator": "p. 5, §3.2, Table 3"
+  },
+  "status": "ok",
+  "zh": "简单鳞白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/lepidotermes-simplex/",
  "rank": "species",
  "subspecies": [],

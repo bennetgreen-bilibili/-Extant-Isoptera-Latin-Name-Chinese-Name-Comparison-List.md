@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Diagnostic characters",
+   "text": "Soldier medium-sized; mandibles longer than the head, strongly curved in the basal 1/3; mentum always with a strong ridge; left tooth generally larger than the right, ranging from a short blunt wedge to a small point, right tooth sometimes absent; antennae 16–18-segmented (mostly 17)."
+  },
+  {
+   "label": "Soldier",
+   "text": "Medium-sized. Head yellow to reddish brown, pale around the antennal bases; mandibles generally dark reddish brown, apex sometimes darker; antennae pale yellow to yellow; pronotum pale yellow, meso- and metathorax and abdominal tergites almost colourless and hyaline. Head longer than wide, sides mostly straight (parallel to wedge-shaped), posterior margin straight or rounded; head capsule pale to dark, sometimes arched; mentum always strongly ridged. Mandibles longer than the head, round or flattened, slender or stout, strongly curved in the basal 1/3 and slightly curved beyond; apical 1/3 sometimes asymmetrically wavy (left mandible with a greater recurvature than the right). Left tooth generally larger than the right, from a short blunt wedge to a small point, apex often sharp in an acute angle; right tooth sometimes absent. Antennae 16–18-segmented, mostly 17, on average slightly shorter than twice the head length."
+  },
+  {
+   "label": "Worker",
+   "text": "Head mostly dark reddish brown (rarely paler), postclypeus paler; antennae pale yellow; thoracic sclerites almost colourless, abdominal sternites colourless; fontanelle distinct."
+  }
+ ],
+ "note": "Adapted from the English original of Watson & Perry (1981), not a verbatim translation; values in the original measurement tables are missing from the scanned text layer and were omitted. Alate unknown."
+}

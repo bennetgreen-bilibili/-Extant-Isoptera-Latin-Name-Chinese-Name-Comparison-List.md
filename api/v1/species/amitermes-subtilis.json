@@ -32,16 +32,31 @@
  "isTypeSpecies": false,
  "latin": "Amitermes subtilis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
+    "antennae": [
+     "头与触角很浅的乳黄色；",
+     "触角 14 节，第 4 节最小，第 3 节略短于第 5 节。"
+    ],
+    "color": [
+     "头与触角很浅的乳黄色；",
+     "上颚淡铁锈色，基部一半远比端部浅。"
+    ],
     "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "上颚长而细，约头长 3/4，强弯，端部 2/3 处具后指的尖齿。",
+     "后颏宽、仅微缢，最小宽约头壳宽 1/3。"
+    ],
+    "labrum": [
+     "上唇基宽约与长相等，两侧平行或向基略加宽，前部宽圆。",
+     "头被多根长粗毛，前部一半及上唇尤多。"
     ],
     "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "上颚淡铁锈色，基部一半远比端部浅。",
+     "上颚长而细，约头长 3/4，强弯，端部 2/3 处具后指的尖齿。"
+    ],
+    "postmentum": [
+     "后颏宽、仅微缢，最小宽约头壳宽 1/3。"
     ]
    }
   },
@@ -49,9 +64,9 @@
   "genus": "amitermes",
   "latin": "Amitermes subtilis",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
+   "id": "S0279",
+   "locator": "印刷 p. 448 起（Soldier 节）"
   },
   "status": "ok",
   "zh": "微型弓白蚁"

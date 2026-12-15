@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Soldado mediano a grande; ejemplares preservados a menudo fuertemente descoloridos grises o casi negros; cabeza amarilla en material preservado pero marcadamente rosa en vida (excepto junto a la sutura mediodorsal); ambos dientes en forma de hacha, diente izquierdo mucho mayor que el derecho; antenas de 17 o 18 segmentos."
+  },
+  {
+   "label": "Soldado",
+   "text": "Mediano a grande. Ejemplares preservados a menudo fuertemente descoloridos grises o casi negros; cabeza amarilla en material preservado, marcadamente rosa en vida (excepto junto a la sutura mediodorsal); postclípeo como la cabeza, labro incoloro; mandíbulas pardo pálidas y más pálidas hacia la base, dientes del color de la parte más oscura; antenas y pronoto amarillo pálido, rosados en vida; patas pardo grisáceo muy pálidas, meso- y metatórax y terguitos abdominales casi incoloros. Cabeza más larga que ancha, lados mayormente rectos (raramente algo curvados), algo estrechada hacia delante, margen posterior siempre ligeramente redondeado; cápsula cefálica moderadamente pálida (raramente moderadamente oscura), mentón moderadamente crestado. Mandíbulas robustas y muy curvadas, ligeramente aplanadas, generalmente más cortas que la cabeza; ambos dientes en forma de hacha, diente izquierdo mucho mayor que el derecho, su base se extiende profundamente en la mitad basal de la mandíbula, dientes formando ángulo agudo con el ápice mandibular. Antenas de 17 o 18 segmentos, aproximadamente el doble de la longitud de la cabeza."
+  },
+  {
+   "label": "Obrero",
+   "text": "Cabeza pardo amarillenta pálida en material preservado, rosa en vida (excepto el área incolora junto a la línea ecdisial anterior); fontanela distinta; antenas amarillo muy pálido; tórax y abdomen anterior rosados en vida y casi incoloros en alcohol; manchas oculares y ocelos indistintos."
+  }
+ ],
+ "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."
+}

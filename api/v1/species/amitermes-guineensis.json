@@ -32,26 +32,35 @@
  "isTypeSpecies": false,
  "latin": "Amitermes guineensis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
+    "antennae": [
+     "触角 14 节；"
+    ],
     "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "头背面观长方形；"
     ],
     "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "上颚端部强烈钩曲，内缘具 1 枚齿，齿端水平。"
+    ],
+    "measurements": [
+     "量度（mm）：头长 1.17–1.27（1.225 ± 0.031），头宽 0.677–0.979（0.871 ± 0.008），左上颚长 0.611–0.795（0.722 ± 0.058），前胸背板宽 0.139–0.287，后颏宽 0.139–0.287（0.213 ± 0.041），后足胫节长 0.503–0.519（0.509 ± 0.005）。"
     ]
    }
   },
-  "diagnosis": [],
+  "diagnosis": [
+   "兵蚁触角 14 节；",
+   "上颚端部强烈钩曲，内缘具 1 枚齿，齿端水平；",
+   "头背面观长方形。",
+   "在 Togo 所比较的 4 种 Amitermes 中，本种头长（1.225 ± 0.031 mm）与左上颚长（0.722 ± 0.058 mm）均最大。"
+  ],
   "genus": "amitermes",
   "latin": "Amitermes guineensis",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
+   "id": "S0845",
+   "locator": "pp. 8–9, §3.5, Table 9"
   },
   "status": "ok",
   "zh": "几内亚弓白蚁"

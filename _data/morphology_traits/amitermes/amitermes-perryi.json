@@ -1,14 +1,51 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节最短最窄，第 4 节略长于第 5 节。"
+   ],
+   "color": [
+    "头与前胸背板深褐；",
+    "触角基节颜色介于头壳与后唇基之间，其余节淡褐；"
+   ],
+   "eyes": [
+    "单眼宽椭圆，距眼小于其长径；",
+    "囟窄椭圆，具前延细线，略短于单眼。"
+   ],
+   "fontanelle": [
+    "囟窄椭圆，具前延细线，略短于单眼。"
+   ],
    "head": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "后唇基明显较头壳其余部分浅；"
    ],
    "mandibles": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "左上颚第 3 缘齿与连接第 1 缘齿的微波状切缘难以区分；",
+    "右上颚端齿后缘远短于第 1 缘齿后缘。"
+   ],
+   "pronotum": [
+    "头与前胸背板深褐；",
+    "前胸背板前缘大部分几乎直，前侧角向前，侧缘极微圆且均匀收窄至后缘，后缘中部浅而宽凹，具自前缘中点到前胸背板中部的浅色中线；"
+   ],
+   "wings": [
+    "前翅 M 2–4 支、Cu 约 7–11 支，端部很不清。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "头略长于宽，向前收窄，两侧触角着生处后有时极微凹；",
+    "触角一般 14 节，第 4 节最短，第 3、5 节亚等；"
+   ],
+   "color": [
+    "头与触角淡茶色，上唇白色，上颚淡铁锈色、近基部渐黄。",
+    "头疏生多根长红褐毛。"
+   ],
+   "head": [
+    "头略长于宽，向前收窄，两侧触角着生处后有时极微凹；",
+    "上颚约头长 2/3，基部 2/3 仅微弯，端部 1/3 与端部内弯；"
+   ],
+   "mandibles": [
+    "上颚约头长 2/3，基部 2/3 仅微弯，端部 1/3 与端部内弯；"
    ]
   }
  },
@@ -16,9 +53,9 @@
  "genus": "amitermes",
  "latin": "Amitermes perryi",
  "source": {
-  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-  "id": "S0101",
-  "locator": "couplets 23 & 25, pp. 10–11"
+  "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
+  "id": "S0279",
+  "locator": "印刷 p. 442 起（Imago、Soldier 节）"
  },
  "status": "ok",
  "zh": "佩里弓白蚁"

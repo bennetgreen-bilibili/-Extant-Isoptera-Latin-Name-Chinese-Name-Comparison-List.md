@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2002,
+ "count": 2017,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -658,25 +658,25 @@
    "z": "具针善白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes abruptus",
    "s": "amitermes-abruptus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚略长于头，中等粗壮、均匀弯曲，中部之后具很小齿（约距外关节至端 4/7）；",
    "z": "陡额弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes accinctus",
    "s": "amitermes-accinctus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚较强且均匀弯曲，约头长 2/3，端部 2/5 处具倒刺状齿。",
    "z": "锋颚弓白蚁"
   },
   {
@@ -692,25 +692,26 @@
    "z": "短刀弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes aduncus",
    "s": "amitermes-aduncus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚细长、强弯，约头长 2/3，中部之后具发育良好的尖倒刺状齿；侧面观上颚自头向上强倾斜。",
    "z": "钩颚弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "amitermes",
    "l": "Amitermes agrilus",
    "s": "amitermes-agrilus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚约头长 3/4，中等粗壮，除端部外弯曲很小，中部具相对小而后指的齿。左上颚第 3 缘齿突出于与第 1 缘齿间的波状切缘；右上颚端齿后缘约与第 1 缘齿后缘等长。",
    "z": "野外弓白蚁"
   },
   {
@@ -747,14 +748,14 @@
    "z": "树栖弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes arcuatus",
    "s": "amitermes-arcuatus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚略长于头长 1/2，外缘基部凹，其后弧形至近端部强内弯；",
    "z": "弧颚弓白蚁"
   },
   {
@@ -804,14 +805,14 @@
    "z": "贝尔弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes boreus",
    "s": "amitermes-boreus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚铁锈色、端半远深。上颚中等细长，短于头长 2/3，均匀缓弯；颚齿斧形，大小不等，左齿总远大于右齿（似 A. heterognathus），其前侧角强突出向前；",
    "z": "北方弓白蚁"
   },
   {
@@ -826,14 +827,15 @@
    "z": "布劳恩斯弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "amitermes",
    "l": "Amitermes calabyi",
    "s": "amitermes-calabyi",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚短，仅约头长 1/2，粗壮，端半尤其是强弯，中部或略过中部具小而后指的齿。左上颚第 3 缘齿突出于与第 1 缘齿间的凹切缘；右上颚端齿后缘约与第 1 缘齿后缘等长。",
    "z": "卡拉比弓白蚁"
   },
   {
@@ -881,14 +883,15 @@
    "z": "小山弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "amitermes",
    "l": "Amitermes conformis",
    "s": "amitermes-conformis",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "头紧凑而深，上颚短而相对粗壮。上颚中等粗壮，约头长 1/2，外缘基部略凹，基部 2/3 较直，端部强内弯，中部附近具小而不特别尖锐的齿。左上颚第 3 缘齿突出于与第 1 缘齿间的波状切缘；右上颚端齿后缘约与第 1 缘齿后缘等长。",
    "z": "相似弓白蚁"
   },
   {
@@ -948,14 +951,14 @@
    "z": "多齿弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes deplanatus",
    "s": "amitermes-deplanatus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚很长而细，与头等长，基部 2/3 直、端部 1/3 微内弯；下颚须异常长，约为上颚长 2/3。",
    "z": "变平弓白蚁"
   },
   {
@@ -1027,25 +1030,25 @@
    "z": "纤细弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes falcatus",
    "s": "amitermes-falcatus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚基部橙黄、端部铁锈色；上颚基部宽、强弯，略长于头长 1/2，端部 2/5 处具倒刺状齿。",
    "z": "镰颚弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes firmus",
    "s": "amitermes-firmus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚短而相对粗壮，除端部内弯外几乎直，短于头长 1/2，近基部处具小钝齿。",
    "z": "坚颚弓白蚁"
   },
   {
@@ -1082,25 +1085,25 @@
    "z": "客栖弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes gracilis",
    "s": "amitermes-gracilis",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚长而细，约头长 4/5，基部一半几乎直，端部一半中度弯曲；",
    "z": "细瘦弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes guineensis",
    "s": "amitermes-guineensis",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚端部强烈钩曲，内缘具 1 枚齿，齿端水平。",
    "z": "几内亚弓白蚁"
   },
   {
@@ -1162,47 +1165,48 @@
    "z": "粗鲁弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes innoxius",
    "s": "amitermes-innoxius",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚粗壮、基部很宽，几乎直，外缘中部弧形，端部内弯，约头长 3/5，齿小钝、较近基部而非端部。",
    "z": "无害弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes inops",
    "s": "amitermes-inops",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚约头长 3/4，中等粗壮；基部一半的齿几乎退化，右颚齿为长而低的突起、仅微现于缘外，左颚齿一般退化为 2 个很小的圆形突起。",
    "z": "无助弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "amitermes",
    "l": "Amitermes insolitus",
    "s": "amitermes-insolitus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚约头长 3/5，相对宽，端部强内弯，几与颚主轴成直角；左上颚第 3 缘齿与连接第 1 缘齿的直切缘难以区分；右上颚端齿后缘远短于第 1 缘齿后缘。",
    "z": "异常弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes inspissatus",
    "s": "amitermes-inspissatus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚粗壮，长约头长 1/2 略多至近 2/3；",
    "z": "粗颚弓白蚁"
   },
   {
@@ -1239,14 +1243,14 @@
    "z": "哈尔拉兹弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes lanceolatus",
    "s": "amitermes-lanceolatus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "头与触角浅橙黄，上颚淡铁锈色。上颚长而细，约与头等长，基部 1/3 处稍呈肘状，整体仅微弯；",
    "z": "具矛弓白蚁"
   },
   {
@@ -1286,14 +1290,14 @@
    "z": "劳拉弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes leptognathus",
    "s": "amitermes-leptognathus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚长而细，约与头等长，较均匀弯曲，中部具小倒刺状齿。",
    "z": "细颚弓白蚁"
   },
   {
@@ -1411,14 +1415,14 @@
    "z": "灰头弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes pandus",
    "s": "amitermes-pandus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "头浅赭黄，上颚铁锈色。上颚相对细，约头长 2/3，端部 2/3 强内弯；颚齿多变，一般中等尖锐、偶钝，位于中部下方。",
    "z": "弯曲弓白蚁"
   },
   {
@@ -1444,14 +1448,14 @@
    "z": "似具齿弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes parallelus",
    "s": "amitermes-parallelus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚短而中等粗壮，约头长 1/2，端部 2/3 强而均匀弯曲，中部具小、较尖、后指的齿。",
    "z": "平行弓白蚁"
   },
   {
@@ -1464,17 +1468,6 @@
    "s": "amitermes-paravilis",
    "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
    "z": "似讨厌弓白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "amitermes",
-   "l": "Amitermes parvidens",
-   "s": "amitermes-parvidens",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
-   "z": "小齿弓白蚁"
   },
   {
    "b": "species",
@@ -1524,36 +1517,38 @@
    "z": "真帅弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "amitermes",
    "l": "Amitermes perryi",
    "s": "amitermes-perryi",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚约头长 2/3，基部 2/3 仅微弯，端部 1/3 与端部内弯；左上颚第 3 缘齿与连接第 1 缘齿的微波状切缘难以区分；右上颚端齿后缘远短于第 1 缘齿后缘。",
    "z": "佩里弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "amitermes",
    "l": "Amitermes procerus",
    "s": "amitermes-procerus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "头与上颚基部橙黄，上颚端部铁锈色；上颚中等长而细，约头长 2/3，基部一半几乎直，端部一半明显弯曲，中部略下方具小尖齿。左上颚第 3 缘齿与连接第 1 缘齿的近直切缘分明；右上颚端齿后缘约与第 1 缘齿后缘等长。",
    "z": "长颚弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes quadratus",
    "s": "amitermes-quadratus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚短而粗壮，约头长 3/5，弯曲很小，中部具钝齿。",
    "z": "方头弓白蚁"
   },
   {
@@ -1568,14 +1563,14 @@
    "z": "茶色弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes rotundus",
    "s": "amitermes-rotundus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚短而粗壮，仅端部 1/3 内弯，约头长 1/2，基部 1/3 具小钝齿。",
    "z": "圆腹弓白蚁"
   },
   {
@@ -1686,14 +1681,14 @@
    "z": "斯蒂芬森弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes subtilis",
    "s": "amitermes-subtilis",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚淡铁锈色，基部一半远比端部浅。上颚长而细，约头长 3/4，强弯，端部 2/3 处具后指的尖齿。",
    "z": "微型弓白蚁"
   },
   {
@@ -1709,14 +1704,15 @@
    "z": "畸齿弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "amitermes",
    "l": "Amitermes uncinatus",
    "s": "amitermes-uncinatus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚很浅的铁锈色，基部 2/3 较浅。上颚长而细，约头长 3/4，中部明显弯折，端部强内弯，端部 2/5 处具倒刺状齿。左上颚第 3 缘齿不突出于连接第 1 缘齿的微凹切缘；右上颚端齿后缘约与第 1 缘齿后缘等长。",
    "z": "钩刺弓白蚁"
   },
   {
@@ -1732,14 +1728,14 @@
    "z": "单齿弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes vicinus",
    "s": "amitermes-vicinus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚略长于头长 1/2；",
    "z": "近邻弓白蚁"
   },
   {
@@ -1754,14 +1750,14 @@
    "z": "讨厌弓白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "amitermes",
    "l": "Amitermes viriosus",
    "s": "amitermes-viriosus",
-   "t": "上颚弯曲、通常短于头长；上颚基部起于头部前侧角附近、内缘光滑。",
+   "t": "上颚相对粗壮，略长于头长 1/2；",
    "z": "强壮弓白蚁"
   },
   {
@@ -6858,69 +6854,69 @@
    "z": "暗色狭鼻白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes acicularis",
    "s": "drepanotermes-acicularis",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚细长、强弯、与头几等长，齿较近基部；",
    "z": "细长镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes barretti",
    "s": "drepanotermes-barretti",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚前 2/3 褐或全淡，齿与最暗处同色；上颚细长近圆、强弯、明显长于头；",
    "z": "巴雷特镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes basidens",
    "s": "drepanotermes-basidens",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚细长、明显长于头；",
    "z": "基齿镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes bellator",
    "s": "drepanotermes-bellator",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚一般短于头（有时等长或略长），强而均匀弯曲、近圆；",
    "z": "勇士镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes brevis",
    "s": "drepanotermes-brevis",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚基部 1/3 褐、其余含齿很淡褐；上颚自基部向端强烈收窄、近圆，齿后段细长、强弯、短于头；",
    "z": "短小镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes calabyi",
    "s": "drepanotermes-calabyi",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚一般暗红褐、端部有时加深；上颚长于头，圆或扁、细或粗，基部 1/3 强弯，其后微弯；端部 1/3 有时不对称波曲（左上颚回弯大于右）。",
    "z": "卡拉比镰白蚁"
   },
   {
@@ -6935,36 +6931,36 @@
    "z": "克拉克镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes columellaris",
    "s": "drepanotermes-columellaris",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚长于头，强而较均匀弯曲，齿后稍直，近圆而细；",
    "z": "小柱镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes corax",
    "s": "drepanotermes-corax",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚粗壮强弯，常于齿位突然弯折，近圆、通常短于头；",
    "z": "乌黑镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes crassidens",
    "s": "drepanotermes-crassidens",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚短粗壮、中等弯曲，远短于头；",
    "z": "厚齿镰白蚁"
   },
   {
@@ -6979,69 +6975,69 @@
    "z": "戴利镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes dibolia",
    "s": "drepanotermes-dibolia",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚短于头、强弯、略扁；",
    "z": "狄波拉镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes diversicolor",
    "s": "drepanotermes-diversicolor",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚细长、近圆，基部与端部强弯、中间段近直，多长于头（偶等长或短于头）；",
    "z": "多色镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes gayi",
    "s": "drepanotermes-gayi",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚略短于头、等长或更长，中等弯曲，粗壮略扁；",
    "z": "盖伊镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes hamulus",
    "s": "drepanotermes-hamulus",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚细长近圆、长于头（有时明显）；",
    "z": "小钩镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes hilli",
    "s": "drepanotermes-hilli",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚强弯、略扁，短于头（偶等长或略长）；",
    "z": "希尔镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes invasor",
    "s": "drepanotermes-invasor",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚几乎总短于头，端部近圆（有时扁），强弯，多粗壮（少细）；",
    "z": "入侵镰白蚁"
   },
   {
@@ -7056,14 +7052,14 @@
    "z": "巨大镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes paradoxus",
    "s": "drepanotermes-paradoxus",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚粗壮强弯、略扁，通常短于头；",
    "z": "奇异镰白蚁"
   },
   {
@@ -7078,14 +7074,14 @@
    "z": "全黑镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes phoenix",
    "s": "drepanotermes-phoenix",
-   "t": "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。",
+   "t": "上颚近圆、细、强弯，约与头等长；",
    "z": "凤凰镰白蚁"
   },
   {
@@ -11114,6 +11110,94 @@
    "z": "肮脏怒白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes amydrus",
+   "s": "lepidotermes-amydrus",
+   "t": "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
+   "z": "幽暗鳞白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes goliathi",
+   "s": "lepidotermes-goliathi",
+   "t": "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
+   "z": "戈利亚特鳞白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes lounsburyi",
+   "s": "lepidotermes-lounsburyi",
+   "t": "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
+   "z": "劳恩斯伯里鳞白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes mtwalumi",
+   "s": "lepidotermes-mtwalumi",
+   "t": "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
+   "z": "姆图瓦卢米鳞白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes pretoriensis",
+   "s": "lepidotermes-pretoriensis",
+   "t": "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
+   "z": "比勒陀利亚鳞白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes scalenus",
+   "s": "lepidotermes-scalenus",
+   "t": "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
+   "z": "斜角肌鳞白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes simplex",
+   "s": "lepidotermes-simplex",
+   "t": "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
+   "z": "简单鳞白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes vastus",
+   "s": "lepidotermes-vastus",
+   "t": "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
+   "z": "空闲鳞白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier",
@@ -14626,6 +14710,19 @@
    "s": "neotermes-amplilabralis",
    "t": "上颚粗壮，基部显著膨大；左上颚外缘较直，顶端内弯，长度约为头壳（至颚基）的六成，内缘除端齿外有五枚缘齿：第一、二枚近等长，第一枚为不等边三角形且后缘长于前缘，第三、四枚相靠且其间有深凹，第五枚略长于第四枚，二者之间微凹。右上颚外缘弯曲，且明显比左上颚更弯，内缘二枚缘齿呈不等边三角形，端齿与第一齿之间不平而略作波状。",
    "z": "宽唇新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes andamanensis",
+   "s": "neotermes-andamanensis",
+   "t": "左上颚具 5 枚、右上颚具 2 枚缘齿；上颚长 1.53—1.60 mm，上颚长/至颚基头长 0.53—0.57。上颚同属征。",
+   "z": "安达曼新白蚁"
   },
   {
    "b": "species",
@@ -18327,14 +18424,14 @@
    "z": "指名亚种"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "promirotermes",
    "l": "Promirotermes holmgreni infera",
    "s": "promirotermes-holmgreni-infera",
-   "t": "上颚长而细、黑色、适于弹跳；",
+   "t": "上颚向端部收窄；下颚须与上颚等长。",
    "z": "下亚种"
   },
   {
@@ -22601,6 +22698,83 @@
    "s": "uncitermes-almeriae",
    "t": "上颚对称、刺穿型、钩状；闭合时背视两上颚几乎完全重叠。",
    "z": "阿尔梅里弯钩白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "unguitermes",
+   "l": "Unguitermes acutifrons",
+   "s": "unguitermes-acutifrons",
+   "t": "上颚长于头长；",
+   "z": "尖额爪白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "unguitermes",
+   "l": "Unguitermes bidentatus",
+   "s": "unguitermes-bidentatus",
+   "t": "上颚长于头长；",
+   "z": "双齿爪白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "unguitermes",
+   "l": "Unguitermes bouilloni",
+   "s": "unguitermes-bouilloni",
+   "t": "上颚长于头长；",
+   "z": "布永爪白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "unguitermes",
+   "l": "Unguitermes magnus",
+   "s": "unguitermes-magnus",
+   "t": "上颚长于头长；",
+   "z": "大爪白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "unguitermes",
+   "l": "Unguitermes proclivifrons",
+   "s": "unguitermes-proclivifrons",
+   "t": "上颚长于头长；",
+   "z": "前斜额爪白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "unguitermes",
+   "l": "Unguitermes trispinosus",
+   "s": "unguitermes-trispinosus",
+   "t": "上颚长于头长；",
+   "z": "三针爪白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "unguitermes",
+   "l": "Unguitermes unidentatus",
+   "s": "unguitermes-unidentatus",
+   "t": "上颚长于头长；",
+   "z": "单齿爪白蚁"
   },
   {
    "b": "species",

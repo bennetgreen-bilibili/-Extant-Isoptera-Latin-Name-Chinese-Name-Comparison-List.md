@@ -1,0 +1,17 @@
+{
+ "zh_name": "北方弓白蚁",
+ "sections": [
+  {
+   "label": "兵蚁",
+   "text": "中型。头浅黄至赭黄，触角黄；上颚铁锈色、端半远深。头两侧较直，触角前收窄，后缘非特别圆；侧面观触角后最深，头顶区中等发育，额坡约 45°，上颚几乎与头背腹轴同线。头被多根长粗毛。上颚中等细长，短于头长 2/3，均匀缓弯；颚齿斧形，大小不等，左齿总远大于右齿（似 A. heterognathus），其前侧角强突出向前；齿略低于颚中部。上唇近三角形，端窄圆。触角 15 节（常因第 3、4 节分隔不全而呈 14 节）。"
+  }
+ ],
+ "note": "据 Gay (1968) 英文原文改写，非逐字翻译；原文量度表在扫描文本层中不全，未录数值。有翅成虫未知。",
+ "sources": [
+  {
+   "id": "S0279",
+   "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
+   "locator": "印刷 p. 412 起（Soldier 节）"
+  }
+ ]
+}

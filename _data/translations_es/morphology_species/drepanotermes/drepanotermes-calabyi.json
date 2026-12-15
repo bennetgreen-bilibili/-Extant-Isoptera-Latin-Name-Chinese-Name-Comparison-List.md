@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Soldado mediano; mandíbulas más largas que la cabeza, fuertemente curvadas en el 1/3 basal; mentón siempre con cresta fuerte; diente izquierdo generalmente mayor que el derecho, desde cuña corta y roma hasta pequeña punta, diente derecho a veces ausente; antenas de 16–18 segmentos (mayormente 17)."
+  },
+  {
+   "label": "Soldado",
+   "text": "Mediano. Cabeza amarilla a pardo rojiza, pálida alrededor de las bases antenales; mandíbulas generalmente pardo rojizo oscuras, ápice a veces más oscuro; antenas amarillo pálido a amarillo; pronoto amarillo pálido, meso- y metatórax y terguitos abdominales casi incoloros e hialinos. Cabeza más larga que ancha, lados mayormente rectos (paralelos a en cuña), margen posterior recto o redondeado; cápsula cefálica pálida a oscura, a veces arqueada; mentón siempre fuertemente crestado. Mandíbulas más largas que la cabeza, redondas o aplanadas, delgadas o robustas, fuertemente curvadas en el 1/3 basal y ligeramente curvadas después; 1/3 apical a veces asimétricamente ondulado (mandíbula izquierda con mayor recurvatura que la derecha). Diente izquierdo generalmente mayor que el derecho, desde cuña corta y roma hasta pequeña punta, ápice a menudo agudo en ángulo agudo; diente derecho a veces ausente. Antenas de 16–18 segmentos, mayormente 17, en promedio algo más cortas que el doble de la longitud de la cabeza."
+  },
+  {
+   "label": "Obrero",
+   "text": "Cabeza mayormente pardo rojiza oscura (raramente más pálida), postclípeo más pálido; antenas amarillo pálido; escleritos torácicos casi incoloros, esternitos abdominales incoloros; fontanela distinta."
+  }
+ ],
+ "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."
+}

@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Soldado mediano; cabeza amarilla, pálida junto a la sutura mediodorsal; mandíbulas delgadas y subcirculares, más largas que la cabeza, dientes en la mitad basal de la mandíbula y formando ángulo moderadamente obtuso con el ápice, diente izquierdo de espiniforme romo a cuadrado en la punta; antenas de 16 o 17 segmentos (mayormente 17), cortas."
+  },
+  {
+   "label": "Soldado",
+   "text": "Mediano. Cabeza amarilla, pálida junto a la sutura mediodorsal; mandíbulas pardo pálidas a pardas, más oscuras en el ápice, dientes del color de la parte más oscura; labro incoloro y transparente, postclípeo como la cabeza, antenas amarillas; pronoto y mesonoto amarillo pálido, metanoto y terguitos abdominales casi incoloros. Cabeza más larga que ancha, mayormente bastante cuadrada (raramente algo en cuña), lados rectos o ligeramente redondeados; cápsula cefálica pálida a moderadamente oscura, ápice redondeado o arqueado, margen posterior redondeado; mentón pálido a moderadamente crestado. Mandíbulas delgadas y subcirculares, más largas que la cabeza (a veces claramente); dientes en la mitad basal de la mandíbula, aproximadamente a la mitad de su longitud, margen anterior del diente formando ángulo moderadamente obtuso con el ápice mandibular; diente izquierdo de espiniforme romo a cuadrado en la punta, derecho de espiniforme a espiniforme romo, subigual al izquierdo. Antenas de 16 o 17 segmentos, mayormente 17, cortas."
+  },
+  {
+   "label": "Obrero",
+   "text": "Cabeza pardo rojiza, postclípeo más pálido; antenas amarillo pálido; pronoto pardo rojizo pálido, meso- y metatórax y esternitos abdominales casi incoloros; fontanela distinta, línea ecdisial clara en la cabeza pero no visible en tórax y abdomen, manchas oculares indistintas, ocelos mayormente discernibles."
+  }
+ ],
+ "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."
+}

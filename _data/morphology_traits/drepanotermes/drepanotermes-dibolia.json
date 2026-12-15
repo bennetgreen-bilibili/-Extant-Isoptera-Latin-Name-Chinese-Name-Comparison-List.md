@@ -1,70 +1,56 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
    "antennae": [
-    "触角 17 节，节伸长；"
+    "触角淡褐（向端加深）；",
+    "触角 16–18 节、多 17 节，长逾头两倍。"
    ],
    "color": [
-    "体色多少较深。",
-    "眼后有浅色眼斑。",
-    "前胸背板略窄于头，同色；"
+    "头黄褐至多淡红褐、均匀；",
+    "上颚淡黄褐至红褐（端部最深），齿与端半同色；",
+    "触角淡褐（向端加深）；"
    ],
    "head": [
-    "头长方形，平凸；"
+    "头长于宽，近方形，两侧多直，后缘圆；"
    ],
    "labrum": [
-    "上唇卵形，略尖。"
+    "上唇透明，后唇基似头；"
    ],
    "mandibles": [
-    "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。"
+    "上颚短于头、强弯、略扁；"
    ],
    "measurements": [
-    "头长方形，平凸；"
+    "头长于宽，近方形，两侧多直，后缘圆；"
+   ],
+   "postmentum": [
+    "后颏中度脊起。"
    ],
    "pronotum": [
-    "前胸背板略窄于头，同色；"
+    "前胸背板略浅于头，中后胸与腹背板很淡近透明。"
    ]
   },
   "worker": {
-   "antennae": [
-    "触角后具浅色眼斑。",
-    "触角 18 节，第 2 节长等于第 3、4 节之和，第 3 节明显长于第 4 节，第 5 节略长于第 3 节。"
-   ],
    "color": [
-    "与兵蚁同大或稍大，体色相同，足长。",
-    "触角后具浅色眼斑。",
-    "后唇基很大、隆起，边缘浅色；",
-    "上唇宽大于长，色浅。"
-   ],
-   "eyes": [
-    "单眼有痕迹。"
-   ],
-   "fontanelle": [
-    "囟非常明显；"
-   ],
-   "labrum": [
-    "上唇宽大于长，色浅。"
+    "头淡红褐至暗红褐，后唇基较浅；",
+    "前胸背板很淡黄。"
    ],
    "pronotum": [
-    "前胸背板远较头窄。"
+    "前胸背板很淡黄。"
    ]
   }
  },
  "diagnosis": [
-  "体型相对较大；",
-  "有翅成虫未知。",
-  "兵蚁头长方形、平凸，后唇基二叶状，上唇卵形而略尖，上颚很长、强烈镰状弯曲且细，几在中部具 1 枚垂直于内缘的长而斜截的齿；",
-  "触角 17 节；",
-  "前胫 3 端距。",
-  "工蚁头大、宽卵形，囟与矢状缝很显著，后唇基很大而隆起，触角 18 节。"
+  "头黄褐至淡红褐；",
+  "上颚短于头、略扁，两齿均呈斧形、切缘很长，齿后缘因颈部收缢而显著凹入、跟部尖突；",
+  "触角 16–18 节（多 17）。"
  ],
  "genus": "drepanotermes",
  "latin": "Drepanotermes dibolia",
  "source": {
-  "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
-  "id": "S0033",
-  "locator": "pp. 89–90（Untergattung Drepanotermes；Imago unbekannt、Soldat、Arbeiter）"
+  "citation": "Watson J. A. L.; Perry D. H. 1981. The Australian harvester termites of the genus Drepanotermes (Isoptera: Termitinae). Australian Journal of Zoology, Supplementary Series 29(78): 1–153. https://doi.org/10.1071/ajzs078",
+  "id": "S0190",
+  "locator": "印刷 p. 53 起（Soldier、Worker 节）"
  },
  "status": "ok",
  "zh": "狄波拉镰白蚁"

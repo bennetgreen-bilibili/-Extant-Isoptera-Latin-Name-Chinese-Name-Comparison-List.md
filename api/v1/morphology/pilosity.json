@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1113,
+ "count": 1115,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -585,6 +585,17 @@
    "s": "amitermes-parvus",
    "t": "尾须大而显著，基部有数根很长的细毛。",
    "z": "微小弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes procerus",
+   "s": "amitermes-procerus",
+   "t": "头与前胸背板密被毛；",
+   "z": "长颚弓白蚁"
   },
   {
    "b": "species",
@@ -8648,6 +8659,19 @@
    "s": "neotermes-agilis",
    "t": "上唇舌形，中等大，有长的端部刚毛。",
    "z": "轻快新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes andamanensis",
+   "s": "neotermes-andamanensis",
+   "t": "头壳与前胸背板被毛较多，具长短刚毛。腹部椭圆形、被毛；头与体被毛中等。头与体被毛较多。",
+   "z": "安达曼新白蚁"
   },
   {
    "b": "species",

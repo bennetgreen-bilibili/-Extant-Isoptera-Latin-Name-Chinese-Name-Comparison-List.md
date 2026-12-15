@@ -31,7 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Unguitermes unidentatus",
- "morphology": {},
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "color": [
+     "头背面观近方形、黄橙色；"
+    ],
+    "head": [
+     "头背面观近方形、黄橙色；",
+     "上颚长于头长；"
+    ],
+    "labrum": [
+     "上唇顶端平直且宽于基部；"
+    ],
+    "mandibles": [
+     "上颚长于头长；"
+    ],
+    "measurements": [
+     "多哥未定种标本量度（mm）：头长 1.16–1.2（1.18 ± 0.028），头宽 0.986–1.02（1.003 ± 0.024），左上颚长 1.21–1.28（1.245 ± 0.045），前胸背板宽 0.54–0.6（0.57 ± 0.04），后颏宽 0.301–0.32（0.31 ± 0.013），后足胫节长 0.772–0.793（0.782 ± 0.014）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头背面观近方形、黄橙色；",
+   "上唇顶端平直且宽于基部；",
+   "上颚长于头长；",
+   "触角 14 节。",
+   "上述特征仅据多哥的未定种标本，非完整属征。"
+  ],
+  "genus": "unguitermes",
+  "latin": "Unguitermes unidentatus",
+  "source": {
+   "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
+   "id": "S0845",
+   "locator": "p. 8, §3.4, Table 7"
+  },
+  "status": "ok",
+  "zh": "单齿爪白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/unguitermes-unidentatus/",
  "rank": "species",
  "subspecies": [],

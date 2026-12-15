@@ -1,0 +1,21 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Soldado mediano a grande, cabeza mayormente pardo amarillenta pálida a pardo rojiza pálida; mandíbulas generalmente más cortas que la cabeza, fuerte y uniformemente curvadas, diente izquierdo siempre mayor que el derecho, mayormente en forma de hacha o trapezoidal; color de la cabeza del alado entre pardo rojizo oscuro y pardo muy oscuro."
+  },
+  {
+   "label": "Soldado",
+   "text": "Mediano a grande, geográficamente variable. Cabeza pardo amarillenta pálida a pardo rojiza pálida, más pálida junto a la sutura mediodorsal; mandíbulas pardo amarillento pálidas en la base y pardo rojizas en el ápice, dientes pardo rojizo oscuros; postclípeo como la cabeza, labro transparente, antenas amarillas a amarillo pálido; pronoto amarillo muy pálido a pardo grisáceo pálido, meso- y metatórax y terguitos abdominales hialinos e incoloros. Cabeza casi siempre más larga que ancha, cuadrada a ligeramente en cuña, lados algo redondeados, margen posterior redondeado; cápsula cefálica mayormente moderadamente pálida a moderadamente oscura, aplanada arriba; mentón pálido a débilmente crestado. Mandíbulas generalmente más cortas que la cabeza (a veces iguales o algo más largas), fuerte y uniformemente curvadas, subcirculares; diente izquierdo siempre mayor que el derecho, en forma de hacha, trapezoidal o curvado hacia atrás siguiendo un borde paralelo."
+  },
+  {
+   "label": "Obrero",
+   "text": "Cabeza mayormente pardo rojiza (raramente pardo amarillenta pálida), postclípeo más pálido; antenas amarillo pálido; fontanela distinta, manchas oculares mayormente indistintas, ocelos visibles; pronoto amarillo pálido."
+  },
+  {
+   "label": "Alado",
+   "text": "Serie del centro de Australia mediana a grande, alas medianas a largas; color de la cabeza entre pardo rojizo oscuro y pardo muy oscuro, postclípeo más pálido, antenas pardo amarillentas, pronoto pardo rojizo; terguitos abdominales pardos, esternitos amarillos, lados pardo amarillentos; patas amarillentas con pardo; membrana alar pardo amarillenta pálida, Sc+R y Rs amarillos con márgenes más oscuros. Serie del suroeste de Queensland menor y más pálida: cabeza pardo rojiza a pardo rojiza oscura, antenas amarillo pálido, pronoto amarillo con manchas pardo amarillentas más oscuras, terguitos abdominales amarillos en el centro."
+  }
+ ],
+ "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron."
+}

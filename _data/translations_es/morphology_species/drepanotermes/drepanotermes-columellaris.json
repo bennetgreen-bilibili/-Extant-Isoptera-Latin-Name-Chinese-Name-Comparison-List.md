@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Soldado mediano a grande; cabeza pardo rojiza pálida y mayormente uniforme; mandíbulas más largas que la cabeza, bastante uniformemente curvadas, subcirculares y delgadas, diente izquierdo generalmente mayor que el derecho, forma del diente desde trapezoidal a en cuña o de lados paralelos y recurvado, generalmente formando ángulo obtuso con el ápice mandibular."
+  },
+  {
+   "label": "Soldado",
+   "text": "Mediano a grande. Cabeza pardo rojiza pálida, generalmente uniforme (a veces pálida junto a la sutura mediodorsal); mandíbulas de color variable (pardo pálido, pardo a pardo rojizo oscuro o casi negro, más oscuras en el ápice), dientes pardo rojizo oscuros; postclípeo como la cabeza, labro transparente, antenas amarillas a pardo pálidas; pronoto pardo pálido, meso- y metatórax y terguitos abdominales pardo pálidos a casi incoloros. Cabeza casi siempre más larga que ancha, subcuadrada, lados casi rectos o ligeramente redondeados, margen posterior redondeado; mentón moderadamente crestado. Mandíbulas más largas que la cabeza, fuerte y bastante uniformemente curvadas, algo rectas detrás de los dientes, subcirculares y delgadas; diente izquierdo generalmente mayor que el derecho (a veces igual), trapezoidal a en cuña o de lados paralelos y recurvado, generalmente formando ángulo obtuso con el ápice mandibular; diente derecho desde trapezoidal ancho o estrecho hasta en cuña o espiniforme."
+  },
+  {
+   "label": "Obrero",
+   "text": "Cabeza pardo rojiza pálida a pardo rojiza, postclípeo más pálido; antenas amarillo pálido; pronoto pardo pálido a incoloro, meso- y metatórax y esternitos casi incoloros; fontanela distinta."
+  }
+ ],
+ "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."
+}

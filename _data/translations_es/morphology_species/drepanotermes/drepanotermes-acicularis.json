@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Cabeza, antenas y pronoto del soldado de color pardo rojizo oscuro a casi negro, uniforme; mandíbulas delgadas, muy curvadas y casi tan largas como la cabeza, diente izquierdo trapezoidal, derecho estrechamente en cuña con ángulo apical muy agudo. Se distingue de D. corax por la cabeza más pálida y menor y los dientes más estrechos y agudos, y de D. perniger por el tórax y abdomen más oscuros."
+  },
+  {
+   "label": "Soldado",
+   "text": "Pequeño a mediano. Cabeza, antenas y pronoto de color pardo rojizo oscuro a casi negro, uniforme; postclípeo amarillo pálido, labro casi transparente; meso- y metatórax y terguitos abdominales pardos a pardo pálido. Cabeza más larga que ancha, lados ligeramente redondeados, algo estrechada hacia delante, margen posterior redondeado; cápsula cefálica pálida a moderadamente pálida, mentón pálido. Mandíbulas delgadas, muy curvadas, casi tan largas como la cabeza, dientes bastante próximos a la base; diente izquierdo trapezoidal, más largo que ancho, margen anterior el más largo, borde cortante recto o ligeramente cóncavo; diente derecho estrechamente en cuña con ángulo apical muy agudo, dientes en ángulo agudo con el ápice mandibular. Antenas de 16 o 17 segmentos, más de dos veces la longitud de la cabeza; pronoto aproximadamente tan ancho como la cabeza."
+  },
+  {
+   "label": "Obrero",
+   "text": "Cabeza pardo rojiza oscura; antenas y postclípeo similares; escleritos torácicos y abdominales pardos. Fontanela distinta, manchas oculares y ocelos claros, línea ecdisial dorsal muy visible en cabeza, tórax y primeros 2 terguitos abdominales."
+  }
+ ],
+ "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."
+}

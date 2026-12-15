@@ -26,47 +26,40 @@
  },
  "latin": "Promirotermes holmgreni infera",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
-    "antennae": [
-     "触角 14 节（第 3 节甚长、约 0.22–0.32 mm，第 2 与第 4 节约等长）；"
-    ],
-    "color": [
-     "头黄色、向前强烈收窄、两侧近平直；",
-     "上颚长而细、黑色、适于弹跳；"
-    ],
     "head": [
-     "头黄色、向前强烈收窄、两侧近平直；",
-     "与 M. bellicosi（前胸背板前缘深裂）、M. gracilipes（更大、头侧不甚直）、M. holmgreni（额突更隆起、头侧不直）相区别。"
+     "头后部宽于前部；"
     ],
     "labrum": [
-     "上唇前缘凹、末端呈两尖；"
+     "上唇分叉且顶端较宽；"
     ],
     "mandibles": [
-     "上颚长而细、黑色、适于弹跳；"
+     "上颚向端部收窄；",
+     "下颚须与上颚等长。"
     ],
     "measurements": [
-     "触角 14 节（第 3 节甚长、约 0.22–0.32 mm，第 2 与第 4 节约等长）；",
-     "量度（mm）：含颚头长 3.00–3.10、头宽 1.10–1.17、触角 2.20、前胸背板 0.27×0.55、后足胫节 1.27、左颚 1.77–1.84。"
+     "量度（mm）：头长 1.27–1.31（1.29 ± 0.014），头宽 0.994–1.08（1.040 ± 0.034），左上颚长 1.57–1.74（1.674 ± 0.063），前胸背板宽 0.787–0.826（0.802 ± 0.02），后颏宽 0.27–0.36（0.31 ± 0.037），后足胫节长 1.1–1.23（1.136 ± 0.05）。"
     ],
-    "pronotum": [
-     "前胸背板前缘微凹。"
+    "postmentum": [
+     "下颚须与上颚等长。"
     ]
    }
   },
   "diagnosis": [
-   "兵蚁头向前显著收窄、两侧近直；",
-   "上唇前缘凹、末端呈两尖；",
-   "上颚长而细、黑色、适于弹跳（snapping）；",
-   "触角 14 节、第 3 节甚长。"
+   "兵蚁头后部宽于前部；",
+   "上颚向端部收窄；",
+   "上唇分叉且顶端较宽；",
+   "下颚须与上颚等长。",
+   "上述特征据 Effowe et al. 2022 对多哥标本的观察。"
   ],
   "genus": "promirotermes",
   "latin": "Promirotermes holmgreni infera",
   "source": {
-   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-   "id": "S0075",
-   "locator": "pp. 541–542"
+   "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
+   "id": "S0845",
+   "locator": "p. 11, §3.6, Table 12"
   },
   "status": "ok",
   "zh": "下亚种"

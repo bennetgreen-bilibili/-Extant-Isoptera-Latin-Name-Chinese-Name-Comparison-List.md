@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Soldado pequeño; cabeza subcuadrada y pardo muy oscura a casi negra; mandíbulas cortas y bicolores (1/3 basal pardo, resto incluidos los dientes pardo muy pálido), dientes grandes y en forma de hacha, situados algo detrás del centro, diente izquierdo mucho mayor que el derecho; antenas mayormente de 18 segmentos, raramente 19. Se distingue de D. hilli por el ápice mandibular pálido, antenas y pronoto pardo oscuros y el resto de escleritos torácicos y abdominales pardo pálidos."
+  },
+  {
+   "label": "Soldado",
+   "text": "Pequeño. Cabeza pardo muy oscura a casi negra, uniforme, postclípeo más pálido; 1/3 basal de las mandíbulas pardo, resto incluidos los dientes pardo muy pálido; labro pardo pálido; antenas pardo muy oscuras, escapo y pedicelo más pálidos; pronoto pardo oscuro, meso- y metatórax y esternitos pardo pálidos. Cabeza subcuadrada, más ancha delante, algo estrechada detrás, lados ligeramente redondeados posteriormente; cápsula cefálica pálida a moderadamente pálida, aplanada arriba, mentón fuertemente crestado. Mandíbulas fuertemente estrechadas de la base al ápice, subcirculares, delgadas y muy curvadas detrás de los dientes, más cortas que la cabeza; dientes grandes y en forma de hacha, situados algo detrás del centro, diente izquierdo mucho mayor que el derecho, dientes en ángulo agudo con el ápice mandibular. Antenas mayormente de 18 segmentos, raramente 19, más de dos veces la longitud de la cabeza; pronoto aproximadamente tan ancho como la cabeza."
+  },
+  {
+   "label": "Obrero",
+   "text": "Cabeza pardo muy oscura a casi negra, postclípeo más pálido; fontanela distinta, línea ecdisial dorsal visible hasta el mesonoto pero no en el abdomen; antenas pardas (escapo y pedicelo pálidos); pronoto pardo, meso- y metatórax más pálidos, terguitos abdominales pardo pálidos; manchas oculares claras, ocelos mayormente discernibles."
+  }
+ ],
+ "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."
+}

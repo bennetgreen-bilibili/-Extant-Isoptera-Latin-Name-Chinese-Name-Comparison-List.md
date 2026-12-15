@@ -31,7 +31,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Noditermes cristifrons",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "color": [
+     "头背面观近长方形、橙色；"
+    ],
+    "head": [
+     "头背面观近长方形、橙色；"
+    ],
+    "labrum": [
+     "上唇顶端分叉；"
+    ],
+    "measurements": [
+     "量度（mm）：头长 1.22–1.34（1.268 ± 0.038），头宽 0.91–1.09（1.002 ± 0.059），左上颚长 1.17–1.38（1.237 ± 0.082），前胸背板宽 0.5–0.516（0.508 ± 0.008），后颏宽 0.239–0.31（0.279 ± 0.025），后足胫节长 0.754–0.878（0.791 ± 0.044）。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头背面观近长方形、橙色；",
+   "上唇顶端分叉；",
+   "触角 14 节；",
+   "与同属另外两个未定种相比，前胸背板较小（宽 0.508 ± 0.008 mm）。"
+  ],
+  "genus": "noditermes",
+  "latin": "Noditermes cristifrons",
+  "source": {
+   "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
+   "id": "S0845",
+   "locator": "pp. 5, 7, §3.3, Table 4"
+  },
+  "status": "ok",
+  "zh": "毛额节白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/noditermes-cristifrons/",
  "rank": "species",
  "subspecies": [],

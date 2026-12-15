@@ -61,8 +61,8 @@
 草白蚁科,Hodotermitidae,,,无刺白蚁属,Anacanthotermes,Anacanthotermes turkestanicus,土耳其斯坦无刺白蚁,species,"Jacobson, 1905",有,https://isoptera.lifemosaic.net/species/anacanthotermes-turkestanicus/
 草白蚁科,Hodotermitidae,,,无刺白蚁属,Anacanthotermes,Anacanthotermes ubachi,乌巴齐无刺白蚁,species,"Navás, 1911",有,https://isoptera.lifemosaic.net/species/anacanthotermes-ubachi/
 草白蚁科,Hodotermitidae,,,草白蚁属,Hodotermes,Hodotermes mossambicus,莫桑比克草白蚁,species,"Hagen, 1853",有,https://isoptera.lifemosaic.net/species/hodotermes-mossambicus/
-草白蚁科,Hodotermitidae,,,小草白蚁属,Microhodotermes,Microhodotermes maroccanus,摩洛哥小草白蚁,species,"Sjöstedt, 1926",缺,https://isoptera.lifemosaic.net/species/microhodotermes-maroccanus/
-草白蚁科,Hodotermitidae,,,小草白蚁属,Microhodotermes,Microhodotermes wasmanni,沃斯曼小草白蚁,species,"Sjöstedt, 1900",缺,https://isoptera.lifemosaic.net/species/microhodotermes-wasmanni/
+草白蚁科,Hodotermitidae,,,小草白蚁属,Microhodotermes,Microhodotermes maroccanus,摩洛哥小草白蚁,species,"Sjöstedt, 1926",无,https://isoptera.lifemosaic.net/species/microhodotermes-maroccanus/
+草白蚁科,Hodotermitidae,,,小草白蚁属,Microhodotermes,Microhodotermes wasmanni,沃斯曼小草白蚁,species,"Sjöstedt, 1900",无,https://isoptera.lifemosaic.net/species/microhodotermes-wasmanni/
 木白蚁科,Kalotermitidae,,,奇白蚁属,Allotermes,Allotermes denticulatus,小齿奇白蚁,species,"Krishna, 1962",有,https://isoptera.lifemosaic.net/species/allotermes-denticulatus/
 木白蚁科,Kalotermitidae,,,奇白蚁属,Allotermes,Allotermes papillifer,乳突奇白蚁,species,"Krishna, 1962",有,https://isoptera.lifemosaic.net/species/allotermes-papillifer/
 木白蚁科,Kalotermitidae,,,双角白蚁属,Bicornitermes,Bicornitermes emersoni,埃默森双角白蚁,species,"Krishna, 1962",有,https://isoptera.lifemosaic.net/species/bicornitermes-emersoni/
@@ -170,7 +170,6 @@
 木白蚁科,Kalotermitidae,,,边白蚁属,Marginitermes,Marginitermes cactiphagus,食刺边白蚁,species,"Myles, 1997",有,https://isoptera.lifemosaic.net/species/marginitermes-cactiphagus/
 木白蚁科,Kalotermitidae,,,边白蚁属,Marginitermes,Marginitermes hubbardi,哈伯德边白蚁,species,"Banks, 1920",有,https://isoptera.lifemosaic.net/species/marginitermes-hubbardi/
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes acceptus,宜人新白蚁,species,"Mathews, 1977",有,https://isoptera.lifemosaic.net/species/neotermes-acceptus/
-木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes andamanensis,安达曼新白蚁,species,"Snyder, 1933",有,https://isoptera.lifemosaic.net/species/neotermes-andamanensis/
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes arthurimuelleri,阿图尔米勒新白蚁,species,"Rosen, 1912",有,https://isoptera.lifemosaic.net/species/neotermes-arthurimuelleri/
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes camerunensis,喀麦隆新白蚁,species,"Sjöstedt, 1900",有,https://isoptera.lifemosaic.net/species/neotermes-camerunensis/
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes castaneus,栗色新白蚁,species,"Burmeister, 1839",有,https://isoptera.lifemosaic.net/species/neotermes-castaneus/
@@ -191,7 +190,6 @@
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes lepersonneae,勒佩索纳新白蚁,species,"Coaton, 1955",有,https://isoptera.lifemosaic.net/species/neotermes-lepersonneae/
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes ludaoensis,绿岛新白蚁,species,"Wu, Tsai & Li, 2024",有,https://isoptera.lifemosaic.net/species/neotermes-ludaoensis/
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes medius,中部新白蚁,species,"Oshima, 1923",有,https://isoptera.lifemosaic.net/species/neotermes-medius/
-木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes megaoculatus lakhimpuri,勒金布尔亚种,subspecies,"Roonwal & Sen-Sarma, 1960",有,https://isoptera.lifemosaic.net/species/neotermes-megaoculatus-lakhimpuri/
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes meruensis,梅鲁新白蚁,species,"Sjöstedt, 1907",有,https://isoptera.lifemosaic.net/species/neotermes-meruensis/
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes microphthalmus,小眸新白蚁,species,"Light, 1930",有,https://isoptera.lifemosaic.net/species/neotermes-microphthalmus/
 木白蚁科,Kalotermitidae,,,新白蚁属,Neotermes,Neotermes minutus,微小新白蚁,species,"Thapa, 1982",有,https://isoptera.lifemosaic.net/species/neotermes-minutus/
@@ -280,59 +278,29 @@
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,钝颚白蚁属,Ahmaditermes,Ahmaditermes laticephalus,宽头钝颚白蚁,species,"Ahmad, 1965",有,https://isoptera.lifemosaic.net/species/ahmaditermes-laticephalus/
 白蚁科,Termitidae,大白蚁亚科,Macrotermitinae,奇齿白蚁属,Allodontermes,Allodontermes tenax,执着奇齿白蚁,species,"Silvestri, 1912",有,https://isoptera.lifemosaic.net/species/allodontermes-tenax/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,异颚白蚁属,Allognathotermes,Allognathotermes ivorensis,象牙海岸异颚白蚁,species,"Grassé & Noirot, 1955",有,https://isoptera.lifemosaic.net/species/allognathotermes-ivorensis/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes abruptus,陡额弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-abruptus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes accinctus,锋颚弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-accinctus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes aduncus,钩颚弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-aduncus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes agrilus,野外弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-agrilus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes amicki,阿米克弓白蚁,species,"Scheffrahn, 1999",有,https://isoptera.lifemosaic.net/species/amitermes-amicki/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes aporema,阿波雷马弓白蚁,species,"Constantino, 1993",有,https://isoptera.lifemosaic.net/species/amitermes-aporema/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes arboreus,树栖弓白蚁,species,"Roisin, 1990",有,https://isoptera.lifemosaic.net/species/amitermes-arboreus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes arcuatus,弧颚弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-arcuatus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes bandeirai,班代拉弓白蚁,species,"Rocha & Cancello, 2020",有,https://isoptera.lifemosaic.net/species/amitermes-bandeirai/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes basidens,基齿弓白蚁,species,"Sjöstedt, 1899",有,https://isoptera.lifemosaic.net/species/amitermes-basidens/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes boreus,北方弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-boreus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes calabyi,卡拉比弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-calabyi/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes conformis,相似弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-conformis/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes corpulentus,肥胖弓白蚁,species,"Al-Alawy, Abdul-Rassoul & Al-Azawi, 1990",有,https://isoptera.lifemosaic.net/species/amitermes-corpulentus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes deplanatus,变平弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-deplanatus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes desertorum,遗弃弓白蚁,species,"Desneux, 1902",有,https://isoptera.lifemosaic.net/species/amitermes-desertorum/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes falcatus,镰颚弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-falcatus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes firmus,坚颚弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-firmus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes gallagheri,加拉格尔弓白蚁,species,"Chhotani, 1988",有,https://isoptera.lifemosaic.net/species/amitermes-gallagheri/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes gestroanus,客栖弓白蚁,species,"Sjöstedt, 1912",有,https://isoptera.lifemosaic.net/species/amitermes-gestroanus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes gracilis,细瘦弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-gracilis/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes guineensis,几内亚弓白蚁,species,"Sands, 1992",有,https://isoptera.lifemosaic.net/species/amitermes-guineensis/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes heteraspis,火罐弓白蚁,species,"Silvestri, 1906",有,https://isoptera.lifemosaic.net/species/amitermes-heteraspis/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes innoxius,无害弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-innoxius/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes inops,无助弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-inops/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes insolitus,异常弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-insolitus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes inspissatus,粗颚弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-inspissatus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes iranicus,伊朗弓白蚁,species,"Ghayourfar, 1999",有,https://isoptera.lifemosaic.net/species/amitermes-iranicus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes kavarattiensis,卡瓦拉蒂弓白蚁,species,"Sengupta, Rajmohana & Amina, 2022",有,https://isoptera.lifemosaic.net/species/amitermes-kavarattiensis/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes kharrazii,哈尔拉兹弓白蚁,species,"Ghayourfar, 1999",有,https://isoptera.lifemosaic.net/species/amitermes-kharrazii/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes lanceolatus,具矛弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-lanceolatus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes leptognathus,细颚弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-leptognathus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes loennbergianus,伦伯格弓白蚁,species,"Sjöstedt, 1911",有,https://isoptera.lifemosaic.net/species/amitermes-loennbergianus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes lunae,卢纳弓白蚁,species,"Scheffrahn & Huchet, 2010",有,https://isoptera.lifemosaic.net/species/amitermes-lunae/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes mitchelli,米切尔弓白蚁,species,"Sands, 1992",有,https://isoptera.lifemosaic.net/species/amitermes-mitchelli/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes pallidiceps,灰头弓白蚁,species,"Gay, 1969",有,https://isoptera.lifemosaic.net/species/amitermes-pallidiceps/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes pandus,弯曲弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-pandus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes papuanus,巴布亚弓白蚁,species,"Roisin, 1990",有,https://isoptera.lifemosaic.net/species/amitermes-papuanus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes parallelus,平行弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-parallelus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes paravilis,似讨厌弓白蚁,species,"Ravan & Akhtar, 1999",有,https://isoptera.lifemosaic.net/species/amitermes-paravilis/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes parvidens,小齿弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-parvidens/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes paucinervius,寡脉弓白蚁,species,"Silvestri, 1908",有,https://isoptera.lifemosaic.net/species/amitermes-paucinervius/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes perryi,佩里弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-perryi/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes procerus,长颚弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-procerus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes quadratus,方头弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-quadratus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes rotundus,圆腹弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-rotundus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes seminotus,知半弓白蚁,species,"Silvestri, 1908",有,https://isoptera.lifemosaic.net/species/amitermes-seminotus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes socotrensis,索科特拉弓白蚁,species,"Harris, 1954",有,https://isoptera.lifemosaic.net/species/amitermes-socotrensis/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes subtilis,微型弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-subtilis/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes uncinatus,钩刺弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-uncinatus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes vicinus,近邻弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-vicinus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes vilis,讨厌弓白蚁,species,"Hagen, 1858",有,https://isoptera.lifemosaic.net/species/amitermes-vilis/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes viriosus,强壮弓白蚁,species,"Gay, 1968",有,https://isoptera.lifemosaic.net/species/amitermes-viriosus/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,弓白蚁属,Amitermes,Amitermes yasujensis,亚苏季弓白蚁,species,"Ghayourfar, 2005",有,https://isoptera.lifemosaic.net/species/amitermes-yasujensis/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,安瓿白蚁属,Ampoulitermes,Ampoulitermes zacharia,扎卡里亚安瓿白蚁,species,"Joseph & Mathew, 2024",有,https://isoptera.lifemosaic.net/species/ampoulitermes-zacharia/
 白蚁科,Termitidae,大白蚁亚科,Macrotermitinae,钩白蚁属,Ancistrotermes,Ancistrotermes dubius,可疑钩白蚁,species,"Sjöstedt, 1926",有,https://isoptera.lifemosaic.net/species/ancistrotermes-dubius/
@@ -357,7 +325,6 @@
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,解甲白蚁属,Anoplotermes,Anoplotermes inopinatus,意外解甲白蚁,species,"Scheffrahn & Krecek, 2006",有,https://isoptera.lifemosaic.net/species/anoplotermes-inopinatus/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,解甲白蚁属,Anoplotermes,Anoplotermes janus,门神解甲白蚁,species,"Bourguignon & Roisin, 2010",有,https://isoptera.lifemosaic.net/species/anoplotermes-janus/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,解甲白蚁属,Anoplotermes,Anoplotermes meridianus,南方解甲白蚁,species,"Emerson, 1925",有,https://isoptera.lifemosaic.net/species/anoplotermes-meridianus/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,安的列斯白蚁属,Antillitermes,Antillitermes subtilis,细瘦安的列斯白蚁,species,"Scheffrahn & Krecek, 1993",缺,https://isoptera.lifemosaic.net/species/antillitermes-subtilis/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,弯肠白蚁属,Aparatermes,Aparatermes abbreviatus,缩短弯肠白蚁,species,"Silvestri, 1901",有,https://isoptera.lifemosaic.net/species/aparatermes-abbreviatus/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,弯肠白蚁属,Aparatermes,Aparatermes cingulatus,环带弯肠白蚁,species,"Burmeister, 1839",有,https://isoptera.lifemosaic.net/species/aparatermes-cingulatus/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,弯肠白蚁属,Aparatermes,Aparatermes thornatus,刺棘弯肠白蚁,species,"Pinzon & Scheffrahn, 2019",有,https://isoptera.lifemosaic.net/species/aparatermes-thornatus/
@@ -431,7 +398,7 @@
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,利颚白蚁属,Cortaritermes,Cortaritermes piliceps,毛头利颚白蚁,species,"Holmgren, 1910",有,https://isoptera.lifemosaic.net/species/cortaritermes-piliceps/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,利颚白蚁属,Cortaritermes,Cortaritermes rizzinii,里兹尼利颚白蚁,species,"Araujo, 1971",有,https://isoptera.lifemosaic.net/species/cortaritermes-rizzinii/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,利颚白蚁属,Cortaritermes,Cortaritermes silvestrii,西尔韦斯特里利颚白蚁,species,"Holmgren, 1910",有,https://isoptera.lifemosaic.net/species/cortaritermes-silvestrii/
-白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,基白蚁属,Coxotermes,Coxotermes boukokoensis,布科科基白蚁,species,"Grassé & Noirot, 1955",缺,https://isoptera.lifemosaic.net/species/coxotermes-boukokoensis/
+白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,基白蚁属,Coxotermes,Coxotermes boukokoensis,布科科基白蚁,species,"Grassé & Noirot, 1955",无,https://isoptera.lifemosaic.net/species/coxotermes-boukokoensis/
 白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,刻痕白蚁属,Crenetermes,Crenetermes elongatus,细长刻痕白蚁,species,"Weidner, 1974",有,https://isoptera.lifemosaic.net/species/crenetermes-elongatus/
 白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,刻痕白蚁属,Crenetermes,Crenetermes fruitus,可爱刻痕白蚁,species,"Harris, 1958",有,https://isoptera.lifemosaic.net/species/crenetermes-fruitus/
 白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,刻痕白蚁属,Crenetermes,Crenetermes mandibulatus,大颚刻痕白蚁,species,"Weidner, 1974",有,https://isoptera.lifemosaic.net/species/crenetermes-mandibulatus/
@@ -472,24 +439,7 @@
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,木象白蚁属,Diwaitermes,Diwaitermes castanopsis,锥栗木象白蚁,species,"Roisin & Pasteels, 1996",有,https://isoptera.lifemosaic.net/species/diwaitermes-castanopsis/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,木象白蚁属,Diwaitermes,Diwaitermes foi,福阿木象白蚁,species,"Roisin & Pasteels, 1996",有,https://isoptera.lifemosaic.net/species/diwaitermes-foi/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,木象白蚁属,Diwaitermes,Diwaitermes kanehirai,凯恩希拉木象白蚁,species,"Oshima, 1914",有,https://isoptera.lifemosaic.net/species/diwaitermes-kanehirai/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes acicularis,细长镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-acicularis/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes barretti,巴雷特镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-barretti/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes basidens,基齿镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-basidens/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes bellator,勇士镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-bellator/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes brevis,短小镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-brevis/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes calabyi,卡拉比镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-calabyi/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes columellaris,小柱镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-columellaris/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes corax,乌黑镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-corax/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes crassidens,厚齿镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-crassidens/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes dibolia,狄波拉镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-dibolia/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes diversicolor,多色镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-diversicolor/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes gayi,盖伊镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-gayi/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes hamulus,小钩镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-hamulus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes hilli,希尔镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-hilli/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes invasor,入侵镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-invasor/
 白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes magnificus,巨大镰白蚁,species,"Mjöberg, 1920",有,https://isoptera.lifemosaic.net/species/drepanotermes-magnificus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes paradoxus,奇异镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-paradoxus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,镰白蚁属,Drepanotermes,Drepanotermes phoenix,凤凰镰白蚁,species,"Watson & Perry, 1981",有,https://isoptera.lifemosaic.net/species/drepanotermes-phoenix/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,生白蚁属,Embiratermes,Embiratermes festivellus,喜庆生白蚁,species,"Silvestri, 1901",有,https://isoptera.lifemosaic.net/species/embiratermes-festivellus/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,生白蚁属,Embiratermes,Embiratermes heterotypus,异型生白蚁,species,"Silvestri, 1901",有,https://isoptera.lifemosaic.net/species/embiratermes-heterotypus/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,生白蚁属,Embiratermes,Embiratermes neotenicus,幼态生白蚁,species,"Holmgren, 1906",有,https://isoptera.lifemosaic.net/species/embiratermes-neotenicus/
@@ -539,13 +489,12 @@
 白蚁科,Termitidae,白蚁亚科,Termitinae,客白蚁属,Inquilinitermes,Inquilinitermes inquilinus,旅居客白蚁,species,"Emerson, 1925",有,https://isoptera.lifemosaic.net/species/inquilinitermes-inquilinus/
 白蚁科,Termitidae,白蚁亚科,Termitinae,客白蚁属,Inquilinitermes,Inquilinitermes johnchapmani,约翰查普曼客白蚁,species,"Scheffrahn, 2014",有,https://isoptera.lifemosaic.net/species/inquilinitermes-johnchapmani/
 白蚁科,Termitidae,白蚁亚科,Termitinae,客白蚁属,Inquilinitermes,Inquilinitermes microcerus,小角客白蚁,species,"Silvestri, 1901",有,https://isoptera.lifemosaic.net/species/inquilinitermes-microcerus/
-白蚁科,Termitidae,弓白蚁亚科,Amitermitinae,闯白蚁属,Invasitermes,Invasitermes inermis,非武闯白蚁,species,"Miller, 1984",缺,https://isoptera.lifemosaic.net/species/invasitermes-inermis/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,考登白蚁属,Kaudernitermes,Kaudernitermes laticeps,宽头考登白蚁,species,"Wasmann, 1897",有,https://isoptera.lifemosaic.net/species/kaudernitermes-laticeps/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,考登白蚁属,Kaudernitermes,Kaudernitermes nigritus,黑色考登白蚁,species,"Wasmann, 1897",有,https://isoptera.lifemosaic.net/species/kaudernitermes-nigritus/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,考登白蚁属,Kaudernitermes,Kaudernitermes salebrithorax,凹胸考登白蚁,species,"Sjöstedt, 1904",有,https://isoptera.lifemosaic.net/species/kaudernitermes-salebrithorax/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,克里希纳扭白蚁属,Krishnacapritermes,Krishnacapritermes dineshan,迪内尚克里希纳扭白蚁,species,"Amina & Rajmohana, 2019",有,https://isoptera.lifemosaic.net/species/krishnacapritermes-dineshan/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,克里希纳扭白蚁属,Krishnacapritermes,Krishnacapritermes manikandan,马尼坎丹克里希纳扭白蚁,species,"Amina & Rajmohana, 2019",有,https://isoptera.lifemosaic.net/species/krishnacapritermes-manikandan/
-白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,钳白蚁属,Labidotermes,Labidotermes celisi,塞利斯钳白蚁,species,"Deligne & Pasteels, 1969",缺,https://isoptera.lifemosaic.net/species/labidotermes-celisi/
+白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,钳白蚁属,Labidotermes,Labidotermes celisi,塞利斯钳白蚁,species,"Deligne & Pasteels, 1969",无,https://isoptera.lifemosaic.net/species/labidotermes-celisi/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,唇扭白蚁属,Labiocapritermes,Labiocapritermes microcephalus,小头唇扭白蚁,species,"Amina & Rajmohana, 2025",有,https://isoptera.lifemosaic.net/species/labiocapritermes-microcephalus/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,唇扭白蚁属,Labiocapritermes,Labiocapritermes wayanadensis,瓦亚纳德唇扭白蚁,species,"Amina & Rajmohana, 2025",有,https://isoptera.lifemosaic.net/species/labiocapritermes-wayanadensis/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,厚唇白蚁属,Labiotermes,Labiotermes emersoni,埃默森厚唇白蚁,species,"Araujo, 1954",有,https://isoptera.lifemosaic.net/species/labiotermes-emersoni/
@@ -559,14 +508,14 @@
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,怒白蚁属,Lacessititermes,Lacessititermes saraiensis,萨赖怒白蚁,species,"Oshima, 1916",有,https://isoptera.lifemosaic.net/species/lacessititermes-saraiensis/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,怒白蚁属,Lacessititermes,Lacessititermes thailandicus,泰国怒白蚁,species,"Sen-Sarma, 1966",有,https://isoptera.lifemosaic.net/species/lacessititermes-thailandicus/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,怒白蚁属,Lacessititermes,Lacessititermes yamanei,山根怒白蚁,species,"Syaukani, 2010",有,https://isoptera.lifemosaic.net/species/lacessititermes-yamanei/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes amydrus,幽暗鳞白蚁,species,"Uys, 1994",缺,https://isoptera.lifemosaic.net/species/lepidotermes-amydrus/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes goliathi,戈利亚特鳞白蚁,species,"Williams, 1954",缺,https://isoptera.lifemosaic.net/species/lepidotermes-goliathi/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes lounsburyi,劳恩斯伯里鳞白蚁,species,"Silvestri, 1914",缺,https://isoptera.lifemosaic.net/species/lepidotermes-lounsburyi/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes mtwalumi,姆图瓦卢米鳞白蚁,species,"Fuller, 1925",缺,https://isoptera.lifemosaic.net/species/lepidotermes-mtwalumi/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes pretoriensis,比勒陀利亚鳞白蚁,species,"Sjöstedt, 1914",缺,https://isoptera.lifemosaic.net/species/lepidotermes-pretoriensis/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes scalenus,斜角肌鳞白蚁,species,"Uys, 1994",缺,https://isoptera.lifemosaic.net/species/lepidotermes-scalenus/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes simplex,简单鳞白蚁,species,"Holmgren, 1913",缺,https://isoptera.lifemosaic.net/species/lepidotermes-simplex/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes vastus,空闲鳞白蚁,species,"Uys, 1994",缺,https://isoptera.lifemosaic.net/species/lepidotermes-vastus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes amydrus,幽暗鳞白蚁,species,"Uys, 1994",有,https://isoptera.lifemosaic.net/species/lepidotermes-amydrus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes goliathi,戈利亚特鳞白蚁,species,"Williams, 1954",有,https://isoptera.lifemosaic.net/species/lepidotermes-goliathi/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes lounsburyi,劳恩斯伯里鳞白蚁,species,"Silvestri, 1914",有,https://isoptera.lifemosaic.net/species/lepidotermes-lounsburyi/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes mtwalumi,姆图瓦卢米鳞白蚁,species,"Fuller, 1925",有,https://isoptera.lifemosaic.net/species/lepidotermes-mtwalumi/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes pretoriensis,比勒陀利亚鳞白蚁,species,"Sjöstedt, 1914",有,https://isoptera.lifemosaic.net/species/lepidotermes-pretoriensis/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes scalenus,斜角肌鳞白蚁,species,"Uys, 1994",有,https://isoptera.lifemosaic.net/species/lepidotermes-scalenus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes simplex,简单鳞白蚁,species,"Holmgren, 1913",有,https://isoptera.lifemosaic.net/species/lepidotermes-simplex/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,鳞白蚁属,Lepidotermes,Lepidotermes vastus,空闲鳞白蚁,species,"Uys, 1994",有,https://isoptera.lifemosaic.net/species/lepidotermes-vastus/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,白脸白蚁属,Leucopitermes,Leucopitermes leucopiformis,似白脸白脸白蚁,species,"Akhtar & Pervez, 1986",有,https://isoptera.lifemosaic.net/species/leucopitermes-leucopiformis/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,白脸白蚁属,Leucopitermes,Leucopitermes paraleucops,近白脸白脸白蚁,species,"Morimoto, 1976",有,https://isoptera.lifemosaic.net/species/leucopitermes-paraleucops/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,白脸白蚁属,Leucopitermes,Leucopitermes thoi,索白脸白蚁,species,"Gathorne-Hardy, 2004",有,https://isoptera.lifemosaic.net/species/leucopitermes-thoi/
@@ -584,10 +533,10 @@
 白蚁科,Termitidae,大白蚁亚科,Macrotermitinae,大白蚁属,Macrotermes,Macrotermes vikaspurensis,维卡斯布尔大白蚁,species,"Thakur, Kumar & Tyagi, 2011",有,https://isoptera.lifemosaic.net/species/macrotermes-vikaspurensis/
 白蚁科,Termitidae,大白蚁亚科,Macrotermitinae,大白蚁属,Macrotermes,Macrotermes zhui,朱氏大白蚁,species,"Krishna, 2013",有,https://isoptera.lifemosaic.net/species/macrotermes-zhui/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,马库希白蚁属,Macuxitermes,Macuxitermes triceratops,三角马库希白蚁,species,"Cancello & Bandeira, 1992",有,https://isoptera.lifemosaic.net/species/macuxitermes-triceratops/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,马来白蚁属,Malaysiotermes,Malaysiotermes holmgreni,霍姆格伦马来白蚁,species,"Ahmad, 1968",缺,https://isoptera.lifemosaic.net/species/malaysiotermes-holmgreni/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,马来白蚁属,Malaysiotermes,Malaysiotermes spinocephalus,刺头马来白蚁,species,"Ahmad, 1968",缺,https://isoptera.lifemosaic.net/species/malaysiotermes-spinocephalus/
+白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,马来白蚁属,Malaysiotermes,Malaysiotermes holmgreni,霍姆格伦马来白蚁,species,"Ahmad, 1968",无,https://isoptera.lifemosaic.net/species/malaysiotermes-holmgreni/
+白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,马来白蚁属,Malaysiotermes,Malaysiotermes spinocephalus,刺头马来白蚁,species,"Ahmad, 1968",无,https://isoptera.lifemosaic.net/species/malaysiotermes-spinocephalus/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,红懒白蚁属,Mapinguaritermes,Mapinguaritermes peruanus,秘鲁红懒白蚁,species,"Holmgren, 1906",有,https://isoptera.lifemosaic.net/species/mapinguaritermes-peruanus/
-白蚁科,Termitidae,大白蚁亚科,Macrotermitinae,大前白蚁属,Megaprotermes,Megaprotermes giffardii,吉法德大前白蚁,species,"Silvestri, 1914",缺,https://isoptera.lifemosaic.net/species/megaprotermes-giffardii/
+白蚁科,Termitidae,大白蚁亚科,Macrotermitinae,大前白蚁属,Megaprotermes,Megaprotermes giffardii,吉法德大前白蚁,species,"Silvestri, 1914",无,https://isoptera.lifemosaic.net/species/megaprotermes-giffardii/
 白蚁科,Termitidae,锯白蚁亚科,Microcerotermitinae,锯白蚁属,Microcerotermes,Microcerotermes algoasinensis,阿尔哥亚湾锯白蚁,species,"Fuller, 1925",有,https://isoptera.lifemosaic.net/species/microcerotermes-algoasinensis/
 白蚁科,Termitidae,锯白蚁亚科,Microcerotermitinae,锯白蚁属,Microcerotermes,Microcerotermes amboinensis,安汶锯白蚁,species,"Kemner, 1931",有,https://isoptera.lifemosaic.net/species/microcerotermes-amboinensis/
 白蚁科,Termitidae,锯白蚁亚科,Microcerotermitinae,锯白蚁属,Microcerotermes,Microcerotermes apricitatis,阳光锯白蚁,species,"Fuller, 1925",有,https://isoptera.lifemosaic.net/species/microcerotermes-apricitatis/
@@ -777,14 +726,11 @@
 白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,净白蚁属,Nitiditermes,Nitiditermes truncatoides,拟伤残净白蚁,species,"Fuller, 1925",有,https://isoptera.lifemosaic.net/species/nitiditermes-truncatoides/
 白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,净白蚁属,Nitiditermes,Nitiditermes truncatus,伤残净白蚁,species,"Holmgren, 1913",有,https://isoptera.lifemosaic.net/species/nitiditermes-truncatus/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,新几内亚白蚁属,Niuginitermes,Niuginitermes variratae,瓦里拉塔新几内亚白蚁,species,"Roisin & Pasteels, 1996",有,https://isoptera.lifemosaic.net/species/niuginitermes-variratae/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes angolensis,安哥拉节白蚁,species,"Weidner, 1974",缺,https://isoptera.lifemosaic.net/species/noditermes-angolensis/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes cristifrons,毛额节白蚁,species,"Wasmann, 1911",缺,https://isoptera.lifemosaic.net/species/noditermes-cristifrons/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes festivus,欢乐节白蚁,species,"Harris, 1958",缺,https://isoptera.lifemosaic.net/species/noditermes-festivus/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes indoensis,因多节白蚁,species,"Sjöstedt, 1926",缺,https://isoptera.lifemosaic.net/species/noditermes-indoensis/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes lamanianus,拉曼节白蚁,species,"Sjöstedt, 1905",缺,https://isoptera.lifemosaic.net/species/noditermes-lamanianus/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes profestus,工作日节白蚁,species,"Sjöstedt, 1926",缺,https://isoptera.lifemosaic.net/species/noditermes-profestus/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,钝白蚁属,Obtusitermes,Obtusitermes bacchanalis,酒神钝白蚁,species,"Mathews, 1977",有,https://isoptera.lifemosaic.net/species/obtusitermes-bacchanalis/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,钝白蚁属,Obtusitermes,Obtusitermes panamae,巴拿马钝白蚁,species,"Snyder, 1925",有,https://isoptera.lifemosaic.net/species/obtusitermes-panamae/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes angolensis,安哥拉节白蚁,species,"Weidner, 1974",有,https://isoptera.lifemosaic.net/species/noditermes-angolensis/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes festivus,欢乐节白蚁,species,"Harris, 1958",有,https://isoptera.lifemosaic.net/species/noditermes-festivus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes indoensis,因多节白蚁,species,"Sjöstedt, 1926",有,https://isoptera.lifemosaic.net/species/noditermes-indoensis/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes lamanianus,拉曼节白蚁,species,"Sjöstedt, 1905",有,https://isoptera.lifemosaic.net/species/noditermes-lamanianus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,节白蚁属,Noditermes,Noditermes profestus,工作日节白蚁,species,"Sjöstedt, 1926",有,https://isoptera.lifemosaic.net/species/noditermes-profestus/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,西部白蚁属,Occasitermes,Occasitermes watsoni,沃森西部白蚁,species,"Gay, 1974",有,https://isoptera.lifemosaic.net/species/occasitermes-watsoni/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,隐白蚁属,Occultitermes,Occultitermes aridus,干燥隐白蚁,species,"Gay, 1977",有,https://isoptera.lifemosaic.net/species/occultitermes-aridus/
 白蚁科,Termitidae,大白蚁亚科,Macrotermitinae,土白蚁属,Odontotermes,Odontotermes acutidens,尖齿土白蚁,species,"Grassé, 1947",有,https://isoptera.lifemosaic.net/species/odontotermes-acutidens/
@@ -897,20 +843,12 @@
 白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,蛇白蚁属,Ophiotermes,Ophiotermes receptus,接受蛇白蚁,species,"Sjöstedt, 1913",有,https://isoptera.lifemosaic.net/species/ophiotermes-receptus/
 白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,蛇白蚁属,Ophiotermes,Ophiotermes shabaensis,沙巴蛇白蚁,species,"Bouillon & Vincke, 1973",有,https://isoptera.lifemosaic.net/species/ophiotermes-shabaensis/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,东锥白蚁属,Oriensubulitermes,Oriensubulitermes kemneri,凯姆勒东锥白蚁,species,"Ahmad, 1968",有,https://isoptera.lifemosaic.net/species/oriensubulitermes-kemneri/
-白蚁科,Termitidae,始钩白蚁亚科,Protohamitermitinae,东方白蚁属,Orientotermes,Orientotermes emersoni,埃默森东方白蚁,species,"Ahmad, 1976",缺,https://isoptera.lifemosaic.net/species/orientotermes-emersoni/
+白蚁科,Termitidae,始钩白蚁亚科,Protohamitermitinae,东方白蚁属,Orientotermes,Orientotermes emersoni,埃默森东方白蚁,species,"Ahmad, 1976",无,https://isoptera.lifemosaic.net/species/orientotermes-emersoni/
 白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,直白蚁属,Orthotermes,Orthotermes mansuetus,顺从直白蚁,species,"Sjöstedt, 1911",有,https://isoptera.lifemosaic.net/species/orthotermes-mansuetus/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,奥万博兰白蚁属,Ovambotermes,Ovambotermes sylvaticus,林地奥万博兰白蚁,species,"Coaton, 1971",缺,https://isoptera.lifemosaic.net/species/ovambotermes-sylvaticus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,奥万博兰白蚁属,Ovambotermes,Ovambotermes sylvaticus,林地奥万博兰白蚁,species,"Coaton, 1971",无,https://isoptera.lifemosaic.net/species/ovambotermes-sylvaticus/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,近凸白蚁属,Paraconvexitermes,Paraconvexitermes acangapua,圆头近凸白蚁,species,"Cancello & Noirot, 2003",有,https://isoptera.lifemosaic.net/species/paraconvexitermes-acangapua/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,近凸白蚁属,Paraconvexitermes,Paraconvexitermes junceus,细长近凸白蚁,species,"Emerson, 1949",有,https://isoptera.lifemosaic.net/species/paraconvexitermes-junceus/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,微白蚁属,Parvitermes,Parvitermes aequalis,类似微白蚁,species,"Snyder, 1924",有,https://isoptera.lifemosaic.net/species/parvitermes-aequalis/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,微白蚁属,Parvitermes,Parvitermes antillarum,安的列斯微白蚁,species,"Holmgren, 1910",有,https://isoptera.lifemosaic.net/species/parvitermes-antillarum/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,微白蚁属,Parvitermes,Parvitermes brooksi,布鲁克斯微白蚁,species,"Snyder, 1925",有,https://isoptera.lifemosaic.net/species/parvitermes-brooksi/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,微白蚁属,Parvitermes,Parvitermes collinsae,柯林斯微白蚁,species,"Scheffrahn & Roisin, 1995",有,https://isoptera.lifemosaic.net/species/parvitermes-collinsae/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,微白蚁属,Parvitermes,Parvitermes dominicanae,多米尼加微白蚁,species,"Scheffrahn, Roisin & Su, 1998",有,https://isoptera.lifemosaic.net/species/parvitermes-dominicanae/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,微白蚁属,Parvitermes,Parvitermes flaveolus,微黄微白蚁,species,"Banks, 1919",有,https://isoptera.lifemosaic.net/species/parvitermes-flaveolus/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,微白蚁属,Parvitermes,Parvitermes pallidiceps,灰头微白蚁,species,"Banks, 1919",有,https://isoptera.lifemosaic.net/species/parvitermes-pallidiceps/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,微白蚁属,Parvitermes,Parvitermes toussainti,图森特微白蚁,species,"Banks, 1919",有,https://isoptera.lifemosaic.net/species/parvitermes-toussainti/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,微白蚁属,Parvitermes,Parvitermes wolcotti,沃尔科特微白蚁,species,"Snyder, 1924",有,https://isoptera.lifemosaic.net/species/parvitermes-wolcotti/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,帕塔瓦白蚁属,Patawatermes,Patawatermes nigripunctatus,黑点帕塔瓦白蚁,species,"Emerson, 1925",有,https://isoptera.lifemosaic.net/species/patawatermes-nigripunctatus/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,近扭白蚁属,Pericapritermes,Pericapritermes appellans,定名近扭白蚁,species,"Silvestri, 1914",有,https://isoptera.lifemosaic.net/species/pericapritermes-appellans/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,近扭白蚁属,Pericapritermes,Pericapritermes appellans metata,丈量亚种,subspecies,"Silvestri, 1914",有,https://isoptera.lifemosaic.net/species/pericapritermes-appellans-metata/
@@ -951,7 +889,6 @@
 白蚁科,Termitidae,前奇白蚁亚科,Promirotermitinae,前奇白蚁属,Promirotermes,Promirotermes bellicosi,勇猛前奇白蚁,species,"Wasmann, 1912",有,https://isoptera.lifemosaic.net/species/promirotermes-bellicosi/
 白蚁科,Termitidae,前奇白蚁亚科,Promirotermitinae,前奇白蚁属,Promirotermes,Promirotermes dumisae,杜米萨前奇白蚁,species,"Fuller, 1925",有,https://isoptera.lifemosaic.net/species/promirotermes-dumisae/
 白蚁科,Termitidae,前奇白蚁亚科,Promirotermitinae,前奇白蚁属,Promirotermes,Promirotermes holmgreni holmgreni,指名亚种,subspecies,"Silvestri, 1912",有,https://isoptera.lifemosaic.net/species/promirotermes-holmgreni-holmgreni/
-白蚁科,Termitidae,前奇白蚁亚科,Promirotermitinae,前奇白蚁属,Promirotermes,Promirotermes holmgreni infera,下亚种,subspecies,"Silvestri, 1914",有,https://isoptera.lifemosaic.net/species/promirotermes-holmgreni-infera/
 白蚁科,Termitidae,前奇白蚁亚科,Promirotermitinae,前奇白蚁属,Promirotermes,Promirotermes massaicus,马萨前奇白蚁,species,"Sjöstedt, 1907",有,https://isoptera.lifemosaic.net/species/promirotermes-massaicus/
 白蚁科,Termitidae,前奇白蚁亚科,Promirotermitinae,前奇白蚁属,Promirotermes,Promirotermes pygmaeus,短小前奇白蚁,species,"Harris, 1963",有,https://isoptera.lifemosaic.net/species/promirotermes-pygmaeus/
 白蚁科,Termitidae,前奇白蚁亚科,Promirotermitinae,前奇白蚁属,Promirotermes,Promirotermes redundans,常见前奇白蚁,species,"Silvestri, 1914",有,https://isoptera.lifemosaic.net/species/promirotermes-redundans/
@@ -976,7 +913,7 @@
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,喙白蚁属,Rhynchotermes,Rhynchotermes perarmatus,全武喙白蚁,species,"Snyder, 1925",有,https://isoptera.lifemosaic.net/species/rhynchotermes-perarmatus/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,丽娜扭白蚁属,Rinacapritermes,Rinacapritermes abundans,丰富丽娜扭白蚁,species,"Amina & Rajmohana, 2022",有,https://isoptera.lifemosaic.net/species/rinacapritermes-abundans/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,丽娜扭白蚁属,Rinacapritermes,Rinacapritermes silvius,林栖丽娜扭白蚁,species,"Amina & Rajmohana, 2022",有,https://isoptera.lifemosaic.net/species/rinacapritermes-silvius/
-白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,突吻白蚁属,Rostrotermes,Rostrotermes cornutus,具角突吻白蚁,species,"Grassé, 1943",缺,https://isoptera.lifemosaic.net/species/rostrotermes-cornutus/
+白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,突吻白蚁属,Rostrotermes,Rostrotermes cornutus,具角突吻白蚁,species,"Grassé, 1943",无,https://isoptera.lifemosaic.net/species/rostrotermes-cornutus/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,腹爆白蚁属,Ruptitermes,Ruptitermes araujoi,阿劳若腹爆白蚁,species,"Acioli & Constantino, 2015",有,https://isoptera.lifemosaic.net/species/ruptitermes-araujoi/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,腹爆白蚁属,Ruptitermes,Ruptitermes atyra,硬毛腹爆白蚁,species,"Acioli & Constantino, 2015",有,https://isoptera.lifemosaic.net/species/ruptitermes-atyra/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,腹爆白蚁属,Ruptitermes,Ruptitermes bandeirai,班代拉腹爆白蚁,species,"Acioli & Constantino, 2015",有,https://isoptera.lifemosaic.net/species/ruptitermes-bandeirai/
@@ -989,8 +926,8 @@
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,腹爆白蚁属,Ruptitermes,Ruptitermes pitan,红头腹爆白蚁,species,"Acioli & Constantino, 2015",有,https://isoptera.lifemosaic.net/species/ruptitermes-pitan/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,腹爆白蚁属,Ruptitermes,Ruptitermes reconditus,隐匿腹爆白蚁,species,"Silvestri, 1901",有,https://isoptera.lifemosaic.net/species/ruptitermes-reconditus/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,腹爆白蚁属,Ruptitermes,Ruptitermes xanthochiton,黄袍腹爆白蚁,species,"Mathews, 1977",有,https://isoptera.lifemosaic.net/species/ruptitermes-xanthochiton/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,沙巴白蚁属,Sabahitermes,Sabahitermes leuserensis,勒塞尔沙巴白蚁,species,"Gathorne-Hardy, 2001",缺,https://isoptera.lifemosaic.net/species/sabahitermes-leuserensis/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,沙巴白蚁属,Sabahitermes,Sabahitermes malakuni,马拉昆沙巴白蚁,species,"Thapa, 1997",缺,https://isoptera.lifemosaic.net/species/sabahitermes-malakuni/
+白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,沙巴白蚁属,Sabahitermes,Sabahitermes leuserensis,勒塞尔沙巴白蚁,species,"Gathorne-Hardy, 2001",无,https://isoptera.lifemosaic.net/species/sabahitermes-leuserensis/
+白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,沙巴白蚁属,Sabahitermes,Sabahitermes malakuni,马拉昆沙巴白蚁,species,"Thapa, 1997",无,https://isoptera.lifemosaic.net/species/sabahitermes-malakuni/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,西尔韦斯特里白蚁属,Silvestritermes,Silvestritermes almirsateri,阿尔米尔萨特尔西尔韦斯特里白蚁,species,"Rocha & Cancello, 2012",有,https://isoptera.lifemosaic.net/species/silvestritermes-almirsateri/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,西尔韦斯特里白蚁属,Silvestritermes,Silvestritermes duende,精灵西尔韦斯特里白蚁,species,"Rocha & Cancello, 2012",有,https://isoptera.lifemosaic.net/species/silvestritermes-duende/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,西尔韦斯特里白蚁属,Silvestritermes,Silvestritermes euamignathus,真弓颚西尔韦斯特里白蚁,species,"Silvestri, 1901",有,https://isoptera.lifemosaic.net/species/silvestritermes-euamignathus/
@@ -999,17 +936,17 @@
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,西尔韦斯特里白蚁属,Silvestritermes,Silvestritermes lanei,莱恩西尔韦斯特里白蚁,species,"Canter, 1968",有,https://isoptera.lifemosaic.net/species/silvestritermes-lanei/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,华扭白蚁属,Sinocapritermes,Sinocapritermes pratensis,草地华扭白蚁,species,"Ping & Xu, 1993",有,https://isoptera.lifemosaic.net/species/sinocapritermes-pratensis/
 白蚁科,Termitidae,瘤白蚁亚科,Mirocapritermitinae,华扭白蚁属,Sinocapritermes,Sinocapritermes xiai,夏氏华扭白蚁,species,"Gao & Lam, 1990",有,https://isoptera.lifemosaic.net/species/sinocapritermes-xiai/
-白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,洁白蚁属,Skatitermes,Skatitermes psammophilus,喜沙洁白蚁,species,"Coaton, 1971",缺,https://isoptera.lifemosaic.net/species/skatitermes-psammophilus/
-白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,洁白蚁属,Skatitermes,Skatitermes watti,瓦特洁白蚁,species,"Coaton, 1971",缺,https://isoptera.lifemosaic.net/species/skatitermes-watti/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,匙白蚁属,Spatulitermes,Spatulitermes coolingi,库林匙白蚁,species,"Coaton, 1971",缺,https://isoptera.lifemosaic.net/species/spatulitermes-coolingi/
+白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,洁白蚁属,Skatitermes,Skatitermes psammophilus,喜沙洁白蚁,species,"Coaton, 1971",无,https://isoptera.lifemosaic.net/species/skatitermes-psammophilus/
+白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,洁白蚁属,Skatitermes,Skatitermes watti,瓦特洁白蚁,species,"Coaton, 1971",无,https://isoptera.lifemosaic.net/species/skatitermes-watti/
+白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,匙白蚁属,Spatulitermes,Spatulitermes coolingi,库林匙白蚁,species,"Coaton, 1971",无,https://isoptera.lifemosaic.net/species/spatulitermes-coolingi/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,稀白蚁属,Speculitermes,Speculitermes latalabrum,宽唇稀白蚁,species,"Aiswarya & Amina, 2026",有,https://isoptera.lifemosaic.net/species/speculitermes-latalabrum/
 白蚁科,Termitidae,白蚁亚科,Termitinae,针刺白蚁属,Spinitermes,Spinitermes brevicornutus,短角针刺白蚁,species,"Desneux, 1904",有,https://isoptera.lifemosaic.net/species/spinitermes-brevicornutus/
 白蚁科,Termitidae,白蚁亚科,Termitinae,针刺白蚁属,Spinitermes,Spinitermes longiceps,长头针刺白蚁,species,"Constantino, 1991",有,https://isoptera.lifemosaic.net/species/spinitermes-longiceps/
 白蚁科,Termitidae,白蚁亚科,Termitinae,针刺白蚁属,Spinitermes,Spinitermes nigrostomus,黑嘴针刺白蚁,species,"Holmgren, 1906",有,https://isoptera.lifemosaic.net/species/spinitermes-nigrostomus/
 白蚁科,Termitidae,白蚁亚科,Termitinae,针刺白蚁属,Spinitermes,Spinitermes robustus,粗壮针刺白蚁,species,"Snyder, 1926",有,https://isoptera.lifemosaic.net/species/spinitermes-robustus/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,似锥白蚁属,Subulioiditermes,Subulioiditermes borneensis,婆罗似锥白蚁,species,"Ahmad, 1968",缺,https://isoptera.lifemosaic.net/species/subulioiditermes-borneensis/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,似锥白蚁属,Subulioiditermes,Subulioiditermes emersoni,埃默森似锥白蚁,species,"Ahmad, 1968",缺,https://isoptera.lifemosaic.net/species/subulioiditermes-emersoni/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,似锥白蚁属,Subulioiditermes,Subulioiditermes subulioides,似锥似锥白蚁,species,"Ahmad, 1968",缺,https://isoptera.lifemosaic.net/species/subulioiditermes-subulioides/
+白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,似锥白蚁属,Subulioiditermes,Subulioiditermes borneensis,婆罗似锥白蚁,species,"Ahmad, 1968",无,https://isoptera.lifemosaic.net/species/subulioiditermes-borneensis/
+白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,似锥白蚁属,Subulioiditermes,Subulioiditermes emersoni,埃默森似锥白蚁,species,"Ahmad, 1968",无,https://isoptera.lifemosaic.net/species/subulioiditermes-emersoni/
+白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,似锥白蚁属,Subulioiditermes,Subulioiditermes subulioides,似锥似锥白蚁,species,"Ahmad, 1968",无,https://isoptera.lifemosaic.net/species/subulioiditermes-subulioides/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,锥白蚁属,Subulitermes,Subulitermes angusticeps,窄头锥白蚁,species,"Snyder, 1926",有,https://isoptera.lifemosaic.net/species/subulitermes-angusticeps/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,锥白蚁属,Subulitermes,Subulitermes constricticeps,缩头锥白蚁,species,"Constantino, 1991",有,https://isoptera.lifemosaic.net/species/subulitermes-constricticeps/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,锥白蚁属,Subulitermes,Subulitermes denisae,丹尼斯锥白蚁,species,"Roisin, 1995",有,https://isoptera.lifemosaic.net/species/subulitermes-denisae/
@@ -1050,9 +987,9 @@
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,暗鼻白蚁属,Tiunatermes,Tiunatermes tapirape,塔皮拉佩暗鼻白蚁,species,"Oliveira, 2026",有,https://isoptera.lifemosaic.net/species/tiunatermes-tapirape/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,奇囟白蚁属,Tonsuritermes,Tonsuritermes mathewsi,马修斯奇囟白蚁,species,"Constantini & Cancello, 2018",有,https://isoptera.lifemosaic.net/species/tonsuritermes-mathewsi/
 白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,奇囟白蚁属,Tonsuritermes,Tonsuritermes tucki,塔克奇囟白蚁,species,"Constantini & Cancello, 2018",有,https://isoptera.lifemosaic.net/species/tonsuritermes-tucki/
-白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,发白蚁属,Trichotermes,Trichotermes ducis,首领发白蚁,species,"Sjöstedt, 1914",缺,https://isoptera.lifemosaic.net/species/trichotermes-ducis/
-白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,发白蚁属,Trichotermes,Trichotermes machadoi,马查多发白蚁,species,"Weidner, 1974",缺,https://isoptera.lifemosaic.net/species/trichotermes-machadoi/
-白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,发白蚁属,Trichotermes,Trichotermes villifrons,毛额发白蚁,species,"Sjöstedt, 1911",缺,https://isoptera.lifemosaic.net/species/trichotermes-villifrons/
+白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,发白蚁属,Trichotermes,Trichotermes ducis,首领发白蚁,species,"Sjöstedt, 1914",无,https://isoptera.lifemosaic.net/species/trichotermes-ducis/
+白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,发白蚁属,Trichotermes,Trichotermes machadoi,马查多发白蚁,species,"Weidner, 1974",无,https://isoptera.lifemosaic.net/species/trichotermes-machadoi/
+白蚁科,Termitidae,尖白蚁亚科,Apicotermitinae,发白蚁属,Trichotermes,Trichotermes villifrons,毛额发白蚁,species,"Sjöstedt, 1911",无,https://isoptera.lifemosaic.net/species/trichotermes-villifrons/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,三脉白蚁属,Trinervitermes,Trinervitermes arabiae,阿拉伯三脉白蚁,species,"Harris, 1957",有,https://isoptera.lifemosaic.net/species/trinervitermes-arabiae/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,三脉白蚁属,Trinervitermes,Trinervitermes disparatus,分离三脉白蚁,species,"Bathellier, 1927",有,https://isoptera.lifemosaic.net/species/trinervitermes-disparatus/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,三脉白蚁属,Trinervitermes,Trinervitermes rapulum,蔓菁三脉白蚁,species,"Sjöstedt, 1904",有,https://isoptera.lifemosaic.net/species/trinervitermes-rapulum/
@@ -1062,20 +999,17 @@
 白蚁科,Termitidae,白蚁亚科,Termitinae,小瘤白蚁属,Tuberculitermes,Tuberculitermes flexuosus,弯曲小瘤白蚁,species,"Roy-Noël, 1969",有,https://isoptera.lifemosaic.net/species/tuberculitermes-flexuosus/
 白蚁科,Termitidae,白蚁亚科,Termitinae,小瘤白蚁属,Tuberculitermes,Tuberculitermes guineensis,几内亚小瘤白蚁,species,"Silvestri, 1914",有,https://isoptera.lifemosaic.net/species/tuberculitermes-guineensis/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,弯钩白蚁属,Uncitermes,Uncitermes teevani,蒂范弯钩白蚁,species,"Emerson, 1925",有,https://isoptera.lifemosaic.net/species/uncitermes-teevani/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes acutifrons,尖额爪白蚁,species,"Silvestri, 1914",缺,https://isoptera.lifemosaic.net/species/unguitermes-acutifrons/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes bidentatus,双齿爪白蚁,species,"Silvestri, 1914",缺,https://isoptera.lifemosaic.net/species/unguitermes-bidentatus/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes bouilloni,布永爪白蚁,species,"Harris, 1965",缺,https://isoptera.lifemosaic.net/species/unguitermes-bouilloni/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes magnus,大爪白蚁,species,"Ruelle, 1973",缺,https://isoptera.lifemosaic.net/species/unguitermes-magnus/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes proclivifrons,前斜额爪白蚁,species,"Ruelle, 1973",缺,https://isoptera.lifemosaic.net/species/unguitermes-proclivifrons/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes trispinosus,三针爪白蚁,species,"Ruelle, 1973",缺,https://isoptera.lifemosaic.net/species/unguitermes-trispinosus/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes unidentatus,单齿爪白蚁,species,"Ruelle, 1973",缺,https://isoptera.lifemosaic.net/species/unguitermes-unidentatus/
-白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,独角白蚁属,Unicornitermes,Unicornitermes gaerdesi,盖尔德独角白蚁,species,"Coaton, 1971",缺,https://isoptera.lifemosaic.net/species/unicornitermes-gaerdesi/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes acutifrons,尖额爪白蚁,species,"Silvestri, 1914",有,https://isoptera.lifemosaic.net/species/unguitermes-acutifrons/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes bidentatus,双齿爪白蚁,species,"Silvestri, 1914",有,https://isoptera.lifemosaic.net/species/unguitermes-bidentatus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes bouilloni,布永爪白蚁,species,"Harris, 1965",有,https://isoptera.lifemosaic.net/species/unguitermes-bouilloni/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes magnus,大爪白蚁,species,"Ruelle, 1973",有,https://isoptera.lifemosaic.net/species/unguitermes-magnus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes proclivifrons,前斜额爪白蚁,species,"Ruelle, 1973",有,https://isoptera.lifemosaic.net/species/unguitermes-proclivifrons/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes trispinosus,三针爪白蚁,species,"Ruelle, 1973",有,https://isoptera.lifemosaic.net/species/unguitermes-trispinosus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,爪白蚁属,Unguitermes,Unguitermes unidentatus,单齿爪白蚁,species,"Ruelle, 1973",有,https://isoptera.lifemosaic.net/species/unguitermes-unidentatus/
+白蚁科,Termitidae,方白蚁亚科,Cubitermitinae,独角白蚁属,Unicornitermes,Unicornitermes gaerdesi,盖尔德独角白蚁,species,"Coaton, 1971",无,https://isoptera.lifemosaic.net/species/unicornitermes-gaerdesi/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,瓦宁白蚁属,Vaninitermes,Vaninitermes brevinasus,短鼻瓦宁白蚁,species,"Emerson & Banks, 1957",有,https://isoptera.lifemosaic.net/species/vaninitermes-brevinasus/
 白蚁科,Termitidae,聚白蚁亚科,Syntermitinae,瓦宁白蚁属,Vaninitermes,Vaninitermes ignotus,忽视瓦宁白蚁,species,"Constantino, 1991",有,https://isoptera.lifemosaic.net/species/vaninitermes-ignotus/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,快白蚁属,Velocitermes,Velocitermes barrocoloradensis,巴罗科罗拉多快白蚁,species,"Snyder, 1925",有,https://isoptera.lifemosaic.net/species/velocitermes-barrocoloradensis/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,快白蚁属,Velocitermes,Velocitermes glabrinotus,光背快白蚁,species,"Mathews, 1977",有,https://isoptera.lifemosaic.net/species/velocitermes-glabrinotus/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,快白蚁属,Velocitermes,Velocitermes heteropterus,异翅快白蚁,species,"Silvestri, 1901",有,https://isoptera.lifemosaic.net/species/velocitermes-heteropterus/
-白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,快白蚁属,Velocitermes,Velocitermes laticephalus,宽头快白蚁,species,"Snyder, 1926",有,https://isoptera.lifemosaic.net/species/velocitermes-laticephalus/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,快白蚁属,Velocitermes,Velocitermes melanocephalus,黑头快白蚁,species,"Snyder, 1926",有,https://isoptera.lifemosaic.net/species/velocitermes-melanocephalus/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,快白蚁属,Velocitermes,Velocitermes paucipilis,少毛快白蚁,species,"Mathews, 1977",有,https://isoptera.lifemosaic.net/species/velocitermes-paucipilis/
 白蚁科,Termitidae,象白蚁亚科,Nasutitermitinae,快白蚁属,Velocitermes,Velocitermes uniformis,单型快白蚁,species,"Snyder, 1926",有,https://isoptera.lifemosaic.net/species/velocitermes-uniformis/

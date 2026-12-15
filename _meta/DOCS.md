@@ -51,5 +51,6 @@
 | `_reports/域名迁移操作手册-2026-11-12.md` | 域名迁移步骤 |
 | `_reports/域名迁移验收-2026-11-14.md` | 301 现状与收尾 |
 | `_reports/搜索表现优化方案-2026-11-29.md` | 基于 GSC 导出的搜索表现诊断：数据口径、五个瓶颈、P0/P1/P2 动作、30/60/90 目标区间 |
+| `_reports/morphology_missing_2026-12-15.md` | 属/种形态缺口快照（2026-12-15，配套同名 `.csv`） |
 
 新增 `_tools/*.md` 或 `_reports/**/*.md` 要登记进本表（`python _tools/build_ai_index.py --check` 按文件名核对）。

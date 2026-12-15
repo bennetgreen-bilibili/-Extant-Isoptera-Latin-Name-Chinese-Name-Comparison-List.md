@@ -3,7 +3,7 @@
     "version": 1,
     "count": 845,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-15T02:21:47+08:00",
+    "updated": "2026-12-15T03:02:17+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -6921,14 +6921,14 @@
         "_data/morphology_genera.json",
         "_tools/fauna/morphology/descriptions/07-noentry-b.json"
       ],
-      "notes": "为 2 个属（多铲白蚁属、三方白蚁属）提供属级形态文本；本记录逐字摘录合计 837 字符。 所读为作者接受稿 PDF，页码为接受稿页码与稿内行号，正式版分页不同（Syst. Entomol. 46(1): 224–238）；全文存于 _unpublished/文库/hellemans-2021-cubitermes-complex（15 页，100205 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
-      "accessed": "2026-12-15T02:21:43+08:00",
+      "notes": "全文存于 _unpublished/文库/hellemans-2021-cubitermes-complex（15 页，100205 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "accessed": "2026-12-15T02:43:39+08:00",
       "canonical_key": "doi:10.1111/syen.12458",
       "id": "S0073",
       "library": {
         "book": "hellemans-2021-cubitermes-complex",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-12-15T02:21:43",
+        "generated": "2026-12-15T02:43:39",
         "chunks": [
           {
             "chunk": "0001-0015",
@@ -15419,24 +15419,24 @@
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1071/ajzs078",
       "file_path": "_unpublished/文库/10.1071-ajzs078",
-      "chars": 968,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1071-ajzs078（968 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "chars": 376903,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T03:02:17+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1071-ajzs078（155 页，376903 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.1071-ajzs078",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T02:43:34",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1071-ajzs078/full.txt",
-            "chars": 968,
-            "paragraphs": 1,
+            "chunk": "0001-0155",
+            "txt": "_unpublished/文库/10.1071-ajzs078/0001-0155.txt",
+            "chars": 376903,
+            "paragraphs": 5737,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1071_ajzs078-abstract.txt",
-            "sha256": "45e2d571a6ff11de19932d9be972d6579189f0c80b3d9af1a3697cd7b4d2057c",
-            "bytes": 969
+            "source_file": "C:\\Users\\32304\\Downloads\\watson1981.pdf",
+            "sha256": "96814d952c1d6ecec0420a6a316f2a8a535304e2fb967ac626c876ca9d3ff760",
+            "bytes": 376942
           }
         ]
       },
@@ -15449,6 +15449,23 @@
       "lang": "en",
       "doi": "10.1071/ajzs078",
       "used_in": [
+        "_data/morphology_species/drepanotermes/drepanotermes-acicularis.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-barretti.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-basidens.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-bellator.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-brevis.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-calabyi.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-columellaris.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-corax.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-crassidens.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-dibolia.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-diversicolor.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-gayi.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-hamulus.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-hilli.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-invasor.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-paradoxus.json",
+        "_data/morphology_species/drepanotermes/drepanotermes-phoenix.json",
         "_data/taxon_literature.json"
       ],
       "evidence": [
@@ -15471,6 +15488,11 @@
           "quote": "The general biology of Drepanotermes is summarized, and data are provided on the distribution, habitat, nest structure, food, flight, inquilines, affinities and sympatric associations of the individual species.",
           "locator": "摘要 / full.txt",
           "note": "支撑：提供分布、生境、巢结构、食物、分飞、客居者、亲缘与同域关系"
+        },
+        {
+          "quote": "Winged udult. Moderately large, pale golden to dark-coloured species. Antennae generally of 17-18 segments, rarely 16, 3rd or 4th shortest, or equal.",
+          "locator": "p. 12 / 0001-0155.txt（Drepanotermes acicularis，有翅成虫）",
+          "note": "支撑：新写入的 Drepanotermes 种级形态条目（兵蚁、工蚁、有翅成虫）"
         }
       ],
       "id": "S0190"
@@ -20574,24 +20596,24 @@
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1071/zo9680405",
       "file_path": "_unpublished/文库/10.1071-zo9680405",
-      "chars": 487,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1071-zo9680405（487 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "chars": 169512,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T03:02:17+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1071-zo9680405（53 页，169512 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.1071-zo9680405",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T02:43:37",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1071-zo9680405/full.txt",
-            "chars": 487,
-            "paragraphs": 1,
+            "chunk": "0001-0053",
+            "txt": "_unpublished/文库/10.1071-zo9680405/0001-0053.txt",
+            "chars": 169512,
+            "paragraphs": 2337,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1071_zo9680405-abstract.txt",
-            "sha256": "fbfdd4f00e3825814828e22578a3a59428ae03cc0f461a2687a7186185515952",
-            "bytes": 487
+            "source_file": "C:\\Users\\32304\\Downloads\\gay1968.pdf",
+            "sha256": "7345baea687db1f95a6df6a501c26316c76a33a1a563c0e9e81ca1d737278a69",
+            "bytes": 169512
           }
         ]
       },
@@ -20603,6 +20625,35 @@
       "lang": "en",
       "doi": "10.1071/zo9680405",
       "used_in": [
+        "_data/morphology_species/amitermes/amitermes-abruptus.json",
+        "_data/morphology_species/amitermes/amitermes-accinctus.json",
+        "_data/morphology_species/amitermes/amitermes-aduncus.json",
+        "_data/morphology_species/amitermes/amitermes-agrilus.json",
+        "_data/morphology_species/amitermes/amitermes-arcuatus.json",
+        "_data/morphology_species/amitermes/amitermes-boreus.json",
+        "_data/morphology_species/amitermes/amitermes-calabyi.json",
+        "_data/morphology_species/amitermes/amitermes-conformis.json",
+        "_data/morphology_species/amitermes/amitermes-deplanatus.json",
+        "_data/morphology_species/amitermes/amitermes-falcatus.json",
+        "_data/morphology_species/amitermes/amitermes-firmus.json",
+        "_data/morphology_species/amitermes/amitermes-gracilis.json",
+        "_data/morphology_species/amitermes/amitermes-innoxius.json",
+        "_data/morphology_species/amitermes/amitermes-inops.json",
+        "_data/morphology_species/amitermes/amitermes-insolitus.json",
+        "_data/morphology_species/amitermes/amitermes-inspissatus.json",
+        "_data/morphology_species/amitermes/amitermes-lanceolatus.json",
+        "_data/morphology_species/amitermes/amitermes-leptognathus.json",
+        "_data/morphology_species/amitermes/amitermes-pandus.json",
+        "_data/morphology_species/amitermes/amitermes-parallelus.json",
+        "_data/morphology_species/amitermes/amitermes-parvidens.json",
+        "_data/morphology_species/amitermes/amitermes-perryi.json",
+        "_data/morphology_species/amitermes/amitermes-procerus.json",
+        "_data/morphology_species/amitermes/amitermes-quadratus.json",
+        "_data/morphology_species/amitermes/amitermes-rotundus.json",
+        "_data/morphology_species/amitermes/amitermes-subtilis.json",
+        "_data/morphology_species/amitermes/amitermes-uncinatus.json",
+        "_data/morphology_species/amitermes/amitermes-vicinus.json",
+        "_data/morphology_species/amitermes/amitermes-viriosus.json",
         "_data/taxon_literature.json"
       ],
       "evidence": [
@@ -20620,6 +20671,11 @@
           "quote": "further records are given of the distribution and biology of eight rare species previously described",
           "locator": "摘要 / full.txt",
           "note": "支撑：补充 8 个前人描述过的罕见种的分布与生物学记录。"
+        },
+        {
+          "quote": "A small to medium-sized species with pale to dark ochraceous head, yellow antennae, whitish labrum, and ferruginous mandibles, somewhat darker in distal third.",
+          "locator": "p. 406 / 0001-0053.txt（Amitermes abruptus，兵蚁）",
+          "note": "支撑：新写入的 29 个 Amitermes 种级形态条目（兵蚁，部分含有翅成虫）"
         }
       ],
       "id": "S0279"
@@ -37177,7 +37233,7 @@
       "file_path": "_unpublished/文库/Isoptera-(Termites)",
       "chars": 1101660,
       "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T21:12:07+08:00",
+      "accessed": "2026-12-15T03:02:17+08:00",
       "notes": "全文存于 _unpublished/文库/Isoptera-(Termites)（1101660 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "Isoptera-(Termites)",
@@ -37254,19 +37310,45 @@
       "publisher": "Zoological Survey of India, Calcutta",
       "url": "https://archive.org/details/dli.zoological.fi.026",
       "used_in": [
+        "_data/morphology_species/ahmaditermes/ahmaditermes-tianmuensis.json",
+        "_data/morphology_species/anacanthotermes/anacanthotermes-baluchistanicus.json",
+        "_data/morphology_species/bifiditermes/bifiditermes-beesoni.json",
         "_data/morphology_species/bifiditermes/bifiditermes-pintoi.json",
+        "_data/morphology_species/bulbitermes/bulbitermes-borneensis.json",
+        "_data/morphology_species/bulbitermes/bulbitermes-bulbiceps.json",
+        "_data/morphology_species/bulbitermes/bulbitermes-durianensis.json",
+        "_data/morphology_species/bulbitermes/bulbitermes-flavicans.json",
+        "_data/morphology_species/bulbitermes/bulbitermes-germanus.json",
+        "_data/morphology_species/bulbitermes/bulbitermes-lakshmani.json",
+        "_data/morphology_species/bulbitermes/bulbitermes-singaporiensis.json",
         "_data/morphology_species/calcaritermes/calcaritermes-krishnai.json",
         "_data/morphology_species/coptotermes/coptotermes-gaurii.json",
         "_data/morphology_species/cryptotermes/cryptotermes-karachiensis.json",
+        "_data/morphology_species/cryptotermes/cryptotermes-perforans.json",
+        "_data/morphology_species/cryptotermes/cryptotermes-roonwali.json",
         "_data/morphology_species/epicalotermes/epicalotermes-pakistanicus.json",
         "_data/morphology_species/glyptotermes/glyptotermes-arshadi.json",
         "_data/morphology_species/glyptotermes/glyptotermes-coorgensis.json",
+        "_data/morphology_species/glyptotermes/glyptotermes-nicobarensis.json",
+        "_data/morphology_species/glyptotermes/glyptotermes-sensarmai.json",
+        "_data/morphology_species/glyptotermes/glyptotermes-teknafensis.json",
+        "_data/morphology_species/glyptotermes/glyptotermes-tikaderi.json",
+        "_data/morphology_species/glyptotermes/glyptotermes-tripurensis.json",
+        "_data/morphology_species/glyptotermes/glyptotermes-ukhiaensis.json",
         "_data/morphology_species/heterotermes/heterotermes-balwanti.json",
         "_data/morphology_species/heterotermes/heterotermes-ceylonicus.json",
         "_data/morphology_species/incisitermes/incisitermes-didwanaensis.json",
         "_data/morphology_species/indotermes/indotermes-arshadi.json",
+        "_data/morphology_species/indotermes/indotermes-maymensis.json",
+        "_data/morphology_species/microcerotermes/microcerotermes-biswanathae.json",
+        "_data/morphology_species/microcerotermes/microcerotermes-dammermani.json",
+        "_data/morphology_species/microcerotermes/microcerotermes-depokensis.json",
+        "_data/morphology_species/microcerotermes/microcerotermes-elegans.json",
+        "_data/morphology_species/microcerotermes/microcerotermes-insularis.json",
         "_data/morphology_species/neotermes/neotermes-adampurensis.json",
+        "_data/morphology_species/neotermes/neotermes-andamanensis.json",
         "_data/morphology_species/neotermes/neotermes-artocarpi.json",
+        "_data/morphology_species/neotermes/neotermes-assmuthi.json",
         "_data/morphology_species/neotermes/neotermes-buxensis.json",
         "_data/morphology_species/neotermes/neotermes-dhirendrai.json",
         "_data/morphology_species/neotermes/neotermes-eleanorae.json",
@@ -37276,12 +37358,14 @@
         "_data/morphology_species/neotermes/neotermes-kemneri.json",
         "_data/morphology_species/neotermes/neotermes-keralai.json",
         "_data/morphology_species/neotermes/neotermes-krishnai.json",
+        "_data/morphology_species/neotermes/neotermes-megaoculatus-lakhimpuri.json",
         "_data/morphology_species/neotermes/neotermes-microculatus.json",
         "_data/morphology_species/neotermes/neotermes-nilamburensis.json",
         "_data/morphology_species/neotermes/neotermes-paratensis.json",
         "_data/morphology_species/neotermes/neotermes-prosonneratiae.json",
         "_data/morphology_species/neotermes/neotermes-shimogensis.json",
         "_data/morphology_species/neotermes/neotermes-venkateshwara.json",
+        "_data/morphology_species/pericapritermes/pericapritermes-fuscotibialis.json",
         "_data/morphology_species/postelectrotermes/postelectrotermes-bhimi.json",
         "_data/morphology_species/postelectrotermes/postelectrotermes-militaris.json",
         "_data/morphology_species/postelectrotermes/postelectrotermes-nayari.json",
@@ -37292,6 +37376,8 @@
         "_data/morphology_species/procryptotermes/procryptotermes-valeriae.json",
         "_data/morphology_species/reticulitermes/reticulitermes-saraswati.json",
         "_data/morphology_species/schedorhinotermes/schedorhinotermes-brevialatus.json",
+        "_data/morphology_species/schedorhinotermes/schedorhinotermes-eleanorae.json",
+        "_data/morphology_species/schedorhinotermes/schedorhinotermes-tiwarii.json",
         "_data/morphology_species/stylotermes/stylotermes-ahmadi.json",
         "_data/morphology_species/stylotermes/stylotermes-beesoni.json",
         "_data/morphology_species/stylotermes/stylotermes-bengalensis.json",
@@ -37607,6 +37693,16 @@
           "quote": "Mandibles short and stout, basally humped prominently at outer margin; a little longer than half of head-length (length 1.75- 1.93 mm, index Mandible-length/Head-length 0.51-0.56).",
           "locator": "p. 270（dli.zoological.fi.026）",
           "note": "支撑：Neotermes shimogensis 种级形态描述"
+        },
+        {
+          "quote": "Imago (Fig. 106): Head capsule reddish brown; antennae and labrum pale brown; pronotum yellowish brown, somewhat darker Dsteriorly; abdominal tergites paler than head-capsule; sternites pale yellowish, distal 3-4 pale yellowish brown; legs golden yellow; wings pale brown; all veins except cubitus, brown. Head and body fairly hairy. Total length with wings 14.00-14.6, without wings 7.4-7.9 mm. Head-capsule flat, subcircular; width with eyes (1.70-1.77 mm) more than length to base of mandibles (1.47-1.57 mm); Y-suture present; a pale, V-shaped mark in between lateral arms of suture and two pale, round spots, one on either side, between the antennae, present; frons slightly sloping in front. Eyes fairly large, round (max. diameter 0.53-0.60 mm); situated very close to antennae and well separated from lateral margin. Ocelli oval (max. diameter 0.23-0.30, min. diameter 0.13-0.17 mm), translucent; touching the eyes and almost as far from antennae as their long diameter.",
+          "locator": "条目 12，p. 202—206 / part-002.txt（Neotermes andamanensis，有翅成虫）",
+          "note": "支撑：Neotermes andamanensis 有翅成虫的体色、头形与量度"
+        },
+        {
+          "quote": "Imago : Unknown. Soldier (Fig. 134) Head brown, darker distally, mandibles basally dark brown, distally blackish; anteclypeus whitish; antennae whitish, Fig. 134. Neotermes keralaL Soldier. (A) Head and thorax, in dorsal view. (B) Head, in side view. (C) Antenna.(D) Po6tnientum.(Redrawn from Roonwal and Verma, 1972). proximal segments brownish; thorax and abdomen straw-coloured; legs dirty white. Head sparsely and thorax and abdomen fairly, pilose. Total length c 8.5-10.0 mm. Head long, subrectangular; length of head to lateral base of mandibles 3.16-3.42, head-width 2.10-2.39 mm; frons sloping in front. Eyes small (maximum diameter of eye 0.18, minimum diameter 0.14 mm); situated very close to antennae. Ocelli absent. Antennae pilose, with 14-15 segments, segment 2 longer than 3,4 shortest. Postclypeus with short hairs, fairly broad; anteclypeus narrow, whitish. Labrum subsquarish, with a few hairs near rounded anterior margin. Mandibles short, robust (length 1.84-1.89); a little long",
+          "locator": "条目 26b，p. 256—257 / part-003.txt（Neotermes megaoculatus lakhimpuri，兵蚁）",
+          "note": "支撑：lakhimpuri 亚种与指名亚种的兵蚁鉴别特征（头长、上颚长与比例、触角节数）"
         }
       ],
       "id": "S0561",
@@ -53391,7 +53487,7 @@
       "file_path": "_unpublished/文库/effowe-2022-togo-termites",
       "chars": 48114,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-12-15T02:21:45+08:00",
+      "accessed": "2026-12-15T03:02:17+08:00",
       "notes": "全文存于 _unpublished/文库/effowe-2022-togo-termites（14 页，48114 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "effowe-2022-togo-termites",
@@ -53421,8 +53517,46 @@
       "lang": "en",
       "license": "CC-BY-4.0",
       "doi": "10.3390/insects13090841",
-      "used_in": [],
-      "evidence": [],
+      "used_in": [
+        "_data/morphology_genera/lepidotermes.json",
+        "_data/morphology_genera/noditermes.json",
+        "_data/morphology_genera/unguitermes.json",
+        "_data/morphology_species/amitermes/amitermes-guineensis.json",
+        "_data/morphology_species/noditermes/noditermes-cristifrons.json",
+        "_data/morphology_species/promirotermes/promirotermes-holmgreni-infera.json"
+      ],
+      "evidence": [
+        {
+          "quote": "The head in the dorsal view (Figure 3) was almost square. The mandibles were wider at the base but tapered at the top. Each mandible had a basal tooth. There were 14 antennal articles.",
+          "locator": "§3.2 Lepidotermes Species / 0001-0014.txt",
+          "note": "支撑：Lepidotermes 属兵蚁头部形态"
+        },
+        {
+          "quote": "The heads of these three species in dorsal view (Figures 4–6) were almost rectangular and orange. Their respective labrum was bifurcate at the top. There were 14 antennal segments.",
+          "locator": "§3.3 Noditermes Species / 0001-0014.txt",
+          "note": "支撑：Noditermes 属兵蚁头部、上唇与触角形态；以及 N. cristifrons 前胸背板量度"
+        },
+        {
+          "quote": "The head of the soldier in the dorsal view (Figure 8) was almost square and yellow- orange. The top of the labrum was rectilinear and wider than the base. The mandibles were longer than the head capsule (Table 7).",
+          "locator": "§3.4 Unguitermes Species / 0001-0014.txt",
+          "note": "支撑：Unguitermes 属兵蚁头部、上唇、上颚与触角形态"
+        },
+        {
+          "quote": "The four species of Amitermes including A. evuncifer (Table 8, Figure 9), A. guineensis (Table 9, Figure 10), A. spinifer (Table 10, Figure 11), and A. truncatidens (Table 11, Figure 12) were unambiguously identiﬁed.",
+          "locator": "§3.5 Amitermes Species / 0001-0014.txt",
+          "note": "支撑：Amitermes 属四种兵蚁的触角节数比较"
+        },
+        {
+          "quote": "Amitermes spinifer had the shorter and smaller head of all, while A. guineensis had the longer and the larger one.",
+          "locator": "§4 Discussion / 0001-0014.txt",
+          "note": "支撑：Amitermes guineensis 兵蚁头部的比较诊断"
+        },
+        {
+          "quote": "For the two species of this genus, P. holmgreni infera, (Table 12, Figure 14) and Promirotermes sp. (Table 13, Figure 15) the hind part of the head was wider than the front part. The maxillary palps of the two species were as long as the mandibles, which were tapered at the top. Their respective labra were bifurcate and wider at the top.",
+          "locator": "§3.6 Promirotermes Species / 0001-0014.txt",
+          "note": "支撑：Promirotermes 属兵蚁头部、下颚须与上唇形态"
+        }
+      ],
       "id": "S0845"
     },
     {
@@ -53433,7 +53567,7 @@
       "file_path": "_unpublished/文库/romero-arias-2020-gizzard",
       "chars": 70070,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-12-15T02:21:47+08:00",
+      "accessed": "2026-12-15T03:02:17+08:00",
       "notes": "全文存于 _unpublished/文库/romero-arias-2020-gizzard（10 页，70070 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "romero-arias-2020-gizzard",
@@ -53463,7 +53597,13 @@
       "license": "Elsevier copyright; author-supplied published PDF, archived locally",
       "doi": "10.1016/j.asd.2020.100942",
       "used_in": [],
-      "evidence": [],
+      "evidence": [
+        {
+          "quote": "We suggest that sclerotized ornamentations regulate the ﬂow of food particles and break or lacerate aggregates to facilitate the access of enzymes in the midgut.",
+          "locator": "Abstract / 0001-0010.txt",
+          "note": "支撑：白蚁消化道（砂囊）解剖特征在分类鉴定中的应用（仅摘要摘录，未用于具体形态条目）"
+        }
+      ],
       "id": "S0846"
     }
   ]

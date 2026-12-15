@@ -1,14 +1,24 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
+   "antennae": [
+    "头茶黄色，上唇与触角较浅；",
+    "头大而深，后 1/3 最宽并向端均匀收窄，两侧很微圆，触角着生处后微缢，后侧角圆，后缘微凸。",
+    "触角 14 或 15 节：14 节时第 4 节最短、第 3 节常显分节；"
+   ],
+   "color": [
+    "上颚基部同头色，其余铁锈色且向端渐深。"
+   ],
    "head": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "上颚较强且均匀弯曲，约头长 2/3，端部 2/5 处具倒刺状齿。"
+   ],
+   "labrum": [
+    "头茶黄色，上唇与触角较浅；",
+    "上唇侧微圆，端锥形具明显透明尖。"
    ],
    "mandibles": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "上颚较强且均匀弯曲，约头长 2/3，端部 2/5 处具倒刺状齿。"
    ]
   }
  },
@@ -16,9 +26,9 @@
  "genus": "amitermes",
  "latin": "Amitermes accinctus",
  "source": {
-  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-  "id": "S0101",
-  "locator": "couplets 23 & 25, pp. 10–11"
+  "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
+  "id": "S0279",
+  "locator": "印刷 p. 407 起（Soldier 节）"
  },
  "status": "ok",
  "zh": "锋颚弓白蚁"

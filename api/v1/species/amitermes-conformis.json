@@ -32,16 +32,54 @@
  "isTypeSpecies": false,
  "latin": "Amitermes conformis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "soldier": {
-    "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+   "alate": {
+    "antennae": [
+     "头与前胸背板深褐，触角、后唇基与腹部背板明显较浅，翅褐；",
+     "触角 15 节，第 3 节最短最窄，第 2、4 节亚等且小于第 5–15 节。"
+    ],
+    "eyes": [
+     "单眼小椭圆，距眼小于短径；",
+     "囟小而紧凑椭圆，短于单眼，有时前延不清。"
+    ],
+    "fontanelle": [
+     "囟小而紧凑椭圆，短于单眼，有时前延不清。"
     ],
     "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "左上颚第 3 缘齿突出于与第 1 缘齿间的波状切缘；",
+     "右上颚端齿后缘约与第 1 缘齿后缘等长。"
+    ],
+    "pronotum": [
+     "头与前胸背板深褐，触角、后唇基与腹部背板明显较浅，翅褐；",
+     "前胸背板前缘微波，前侧角圆、不突出，侧缓收向后缘，后缘宽极浅凹；"
+    ],
+    "wings": [
+     "前翅 M 2–5 支、Cu 7–11 支；",
+     "后翅 M 2–4 支、Cu 8–12 支；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 或 15 节：14 节时第 4 节最小、第 3、5 节亚等；"
+    ],
+    "color": [
+     "头浅黄或浅橙黄，具似 A. dentosus 的大浅色中区；",
+     "上颚基部 1/3 同头色，端部 2/3 铁锈色。"
+    ],
+    "head": [
+     "头略长于宽，侧圆，后部宽圆，一般后 1/3 最宽；",
+     "上颚中等粗壮，约头长 1/2，外缘基部略凹，基部 2/3 较直，端部强内弯，中部附近具小而不特别尖锐的齿。"
+    ],
+    "labrum": [
+     "上唇长大于宽，锥形，侧与端缓圆。"
+    ],
+    "mandibles": [
+     "头紧凑而深，上颚短而相对粗壮。",
+     "上颚中等粗壮，约头长 1/2，外缘基部略凹，基部 2/3 较直，端部强内弯，中部附近具小而不特别尖锐的齿。"
+    ],
+    "postmentum": [
+     "后颏宽，一般无明显缢缩。"
     ]
    }
   },
@@ -49,9 +87,9 @@
   "genus": "amitermes",
   "latin": "Amitermes conformis",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
+   "id": "S0279",
+   "locator": "印刷 p. 416 起（Imago、Soldier 节）"
   },
   "status": "ok",
   "zh": "相似弓白蚁"

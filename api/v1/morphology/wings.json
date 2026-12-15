@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 836,
+ "count": 846,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -132,10 +132,43 @@
     "alate"
    ],
    "g": "amitermes",
+   "l": "Amitermes agrilus",
+   "s": "amitermes-agrilus",
+   "t": "前翅 M 3–4 支、Cu 9–12 支，常具次级分支；",
+   "z": "野外弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
    "l": "Amitermes beaumonti",
    "s": "amitermes-beaumonti",
    "t": "中胸背板不被翅鳞覆盖，中胸与后胸背板后缘成角状凹入。翅暗灰、闪虹彩，前缘脉较深褐，翅面点状，边缘具缘毛；臀脉直行至翅端，靠近肘脉，肘脉近于翅中央、与中脉平行并具 10—11 条分支或亚分支，直达翅端。翅鳞不及前胸背板长，被长毛。",
    "z": "博蒙特弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes calabyi",
+   "s": "amitermes-calabyi",
+   "t": "前翅 M 2–4 支（偶有 1 支前指径分脉）、Cu 7–10 支、部分分叉；后翅 M 2–3 支、Cu 8–11 支。",
+   "z": "卡拉比弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes conformis",
+   "s": "amitermes-conformis",
+   "t": "前翅 M 2–5 支、Cu 7–11 支；后翅 M 2–4 支、Cu 8–12 支；",
+   "z": "相似弓白蚁"
   },
   {
    "b": "species",
@@ -191,6 +224,17 @@
    "s": "amitermes-herbertensis",
    "t": "翅灰褐，长，端部圆，脉序奇特多变：两条粗脉伸达翅端，其间在端部有许多小横脉（6—8 条），第二条粗脉下方外半部有许多斜行不规则小脉伸入膜质并自由终止；中脉在翅中很高处，通常在距基约 2/3 处发出 3 条长的不分枝或分叉支脉，另一情形下仅 1 条并入肘脉的一支；后翅脉序亦多变，中脉发出多数支脉，局部彼此吻合。",
    "z": "赫伯特弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes insolitus",
+   "s": "amitermes-insolitus",
+   "t": "前翅 M 2 或 3 支、Cu 10–11 支。",
+   "z": "异常弓白蚁"
   },
   {
    "b": "species",
@@ -284,6 +328,28 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes perryi",
+   "s": "amitermes-perryi",
+   "t": "前翅 M 2–4 支、Cu 约 7–11 支，端部很不清。",
+   "z": "佩里弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes procerus",
+   "s": "amitermes-procerus",
+   "t": "前翅 M 2–4 支、Cu 9–12 支；后翅 M 简单或 1–2 支，偶与径分脉或肘脉相连，Cu 10–12 支。",
+   "z": "长颚弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "nymph"
    ],
    "g": "amitermes",
@@ -336,6 +402,17 @@
    "s": "amitermes-truncatidens",
    "t": "前翅长 9.50—10.0。",
    "z": "畸齿弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes uncinatus",
+   "s": "amitermes-uncinatus",
+   "t": "前翅 M 偶不分枝，但一般 3–4 支、部分次级分支；",
+   "z": "钩刺弓白蚁"
   },
   {
    "b": "species",
@@ -2661,6 +2738,17 @@
     "alate"
    ],
    "g": "drepanotermes",
+   "l": "Drepanotermes bellator",
+   "s": "drepanotermes-bellator",
+   "t": "澳洲中部材料中大型、翅中长；翅膜淡褐带黄，Sc+R 与 Rs 黄而边缘加深。",
+   "z": "勇士镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "drepanotermes",
    "l": "Drepanotermes clarki",
    "s": "drepanotermes-clarki",
    "t": "原文记「Not known」，本种有翅成虫未见记载。",
@@ -2676,6 +2764,17 @@
    "s": "drepanotermes-perniger",
    "t": "Hill 则认为头色深浅不同的兵蚁所对应的有翅成虫存在明显种级差异，不能合并。",
    "z": "全黑镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes phoenix",
+   "s": "drepanotermes-phoenix",
+   "t": "大型，翅长至很长；",
+   "z": "凤凰镰白蚁"
   },
   {
    "b": "species",
@@ -5949,6 +6048,17 @@
    "s": "neotermes-agilis",
    "t": "前翅脉序在本属中独特：各大脉仅基部骨化，径分脉与中脉愈合成一条；",
    "z": "轻快新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes andamanensis",
+   "s": "neotermes-andamanensis",
+   "t": "翅膜透明、无结节、略呈褐色；亚前缘脉在翅膜约 1/5 处与前缘脉愈合，径分脉向翅前缘发出 6 条斜支，肘脉向后缘发出 13—15 条支脉。",
+   "z": "安达曼新白蚁"
   },
   {
    "b": "species",

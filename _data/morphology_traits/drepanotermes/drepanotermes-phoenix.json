@@ -1,70 +1,59 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
+  "alate": {
+   "color": [
+    "头暗红褐至极暗红褐（最暗个体介于 D. perniger 与 D. brevis 之间），后唇基褐，触角淡黄褐，前胸背板暗红褐。"
+   ],
+   "wings": [
+    "大型，翅长至很长；"
+   ]
+  },
   "soldier": {
    "antennae": [
-    "触角 17 节，节伸长；"
+    "触角 17–19 节、多 18 节，长逾头两倍。"
    ],
    "color": [
-    "体色多少较深。",
-    "眼后有浅色眼斑。",
-    "前胸背板略窄于头，同色；"
+    "头黄、黄褐或淡红褐，触角旁、囟与中背缝旁常淡，侧面与近缘有时较深；",
+    "上颚近与头同色、端略深，齿同端部色；",
+    "触角黄至淡褐，后唇基同头，上唇无色透明；",
+    "胸片几无色至极淡褐，腹片无色透明。"
    ],
    "head": [
-    "头长方形，平凸；"
-   ],
-   "labrum": [
-    "上唇卵形，略尖。"
+    "头长于宽、较方，两侧直或微圆，后缘圆；"
    ],
    "mandibles": [
-    "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。"
+    "上颚近圆、细、强弯，约与头等长；"
    ],
    "measurements": [
-    "头长方形，平凸；"
+    "头长于宽、较方，两侧直或微圆，后缘圆；"
    ],
-   "pronotum": [
-    "前胸背板略窄于头，同色；"
+   "postmentum": [
+    "后颏浅至微脊起。"
    ]
   },
   "worker": {
-   "antennae": [
-    "触角后具浅色眼斑。",
-    "触角 18 节，第 2 节长等于第 3、4 节之和，第 3 节明显长于第 4 节，第 5 节略长于第 3 节。"
-   ],
    "color": [
-    "与兵蚁同大或稍大，体色相同，足长。",
-    "触角后具浅色眼斑。",
-    "后唇基很大、隆起，边缘浅色；",
-    "上唇宽大于长，色浅。"
+    "头黄褐，中背缝与侧有清晰淡区，背侧淡斜线多清晰；",
+    "胸腹片几无色。"
    ],
-   "eyes": [
-    "单眼有痕迹。"
-   ],
-   "fontanelle": [
-    "囟非常明显；"
-   ],
-   "labrum": [
-    "上唇宽大于长，色浅。"
-   ],
-   "pronotum": [
-    "前胸背板远较头窄。"
+   "head": [
+    "头黄褐，中背缝与侧有清晰淡区，背侧淡斜线多清晰；"
    ]
   }
  },
  "diagnosis": [
-  "体型相对较大；",
-  "有翅成虫未知。",
-  "兵蚁头长方形、平凸，后唇基二叶状，上唇卵形而略尖，上颚很长、强烈镰状弯曲且细，几在中部具 1 枚垂直于内缘的长而斜截的齿；",
-  "触角 17 节；",
-  "前胫 3 端距。",
-  "工蚁头大、宽卵形，囟与矢状缝很显著，后唇基很大而隆起，触角 18 节。"
+  "头黄、黄褐或淡红褐，触角旁、囟与中背缝旁常淡；",
+  "上颚细而强弯、约与头等长，两齿均呈斧形，左齿较大；",
+  "触角 17–19 节（多 18）。",
+  "有翅成虫大型、翅长至很长，头暗红褐至极暗红褐。"
  ],
  "genus": "drepanotermes",
  "latin": "Drepanotermes phoenix",
  "source": {
-  "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
-  "id": "S0033",
-  "locator": "pp. 89–90（Untergattung Drepanotermes；Imago unbekannt、Soldat、Arbeiter）"
+  "citation": "Watson J. A. L.; Perry D. H. 1981. The Australian harvester termites of the genus Drepanotermes (Isoptera: Termitinae). Australian Journal of Zoology, Supplementary Series 29(78): 1–153. https://doi.org/10.1071/ajzs078",
+  "id": "S0190",
+  "locator": "印刷 p. 90 起（Soldier、Worker、Alate 节）"
  },
  "status": "ok",
  "zh": "凤凰镰白蚁"

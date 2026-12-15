@@ -21,7 +21,41 @@
   "subfamily": null
  },
  "latin": "Neotermes megaoculatus lakhimpuri",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "(3) 触角 16—17 节（指名亚种 14—16 节）。"
+    ],
+    "measurements": [
+     "与指名亚种 Neotermes megaoculatus megaoculatus 相近，区别如下：(1) 头较大：至颚基头长 4.1—5.0 mm（指名亚种 3.87—4.50 mm）；",
+     "(2) 上颚绝对长度较短 2.00—2.20 mm（指名亚种 2.10—2.76 mm），且与至颚基头长的比例较小，上颚长/至颚基头长 0.42—0.47（指名亚种 0.50—0.65，多为 0.55—0.65）；"
+    ]
+   },
+   "worker": {
+    "labrum": [
+     "与指名亚种相似，但上唇较指名亚种更发达。"
+    ],
+    "measurements": [
+     "体长 7.0—8.5 mm；",
+     "至颚基头长 2.0—2.3 mm；",
+     "头宽 2.1—2.3 mm；",
+     "前胸背板长 1.1—1.3 mm，宽 2.1—2.3 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes megaoculatus lakhimpuri",
+  "source": {
+   "citation": "Roonwal M. L., Chhotani O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. Zoological Survey of India, Calcutta.",
+   "id": "S0561",
+   "locator": "p. 256—257 / part-003.txt（兵蚁、拟工蚁）"
+  },
+  "status": "ok",
+  "zh": "勒金布尔亚种"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-megaoculatus-lakhimpuri/",
  "parent": {
   "latin": "Neotermes megaoculatus",

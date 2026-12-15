@@ -1,70 +1,56 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
    "antennae": [
-    "触角 17 节，节伸长；"
+    "上唇无色透明，后唇基同头，触角黄；",
+    "触角 16 或 17 节、多 17 节，短。"
    ],
    "color": [
-    "体色多少较深。",
-    "眼后有浅色眼斑。",
-    "前胸背板略窄于头，同色；"
+    "上颚淡褐至褐、端部最深，齿与最暗处同色；",
+    "前胸背板与中胸背板淡黄，后胸与腹背板几无色。"
    ],
    "head": [
-    "头长方形，平凸；"
+    "头黄、中背缝旁淡；",
+    "头长于宽，多较方（少微楔），两侧直或微圆；"
    ],
    "labrum": [
-    "上唇卵形，略尖。"
+    "上唇无色透明，后唇基同头，触角黄；"
    ],
    "mandibles": [
-    "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。"
+    "上颚细长近圆、长于头（有时明显）；"
    ],
    "measurements": [
-    "头长方形，平凸；"
+    "头长于宽，多较方（少微楔），两侧直或微圆；"
    ],
-   "pronotum": [
-    "前胸背板略窄于头，同色；"
+   "postmentum": [
+    "后颏浅至中度脊起。"
    ]
   },
   "worker": {
-   "antennae": [
-    "触角后具浅色眼斑。",
-    "触角 18 节，第 2 节长等于第 3、4 节之和，第 3 节明显长于第 4 节，第 5 节略长于第 3 节。"
-   ],
    "color": [
-    "与兵蚁同大或稍大，体色相同，足长。",
-    "触角后具浅色眼斑。",
-    "后唇基很大、隆起，边缘浅色；",
-    "上唇宽大于长，色浅。"
+    "头红褐，后唇基较浅；",
+    "前胸背板淡红褐，中后胸与腹片几无色；"
    ],
    "eyes": [
-    "单眼有痕迹。"
+    "囟清晰，蜕线在头清晰而胸腹不显，眼斑不显，单眼多可辨。"
    ],
    "fontanelle": [
-    "囟非常明显；"
-   ],
-   "labrum": [
-    "上唇宽大于长，色浅。"
-   ],
-   "pronotum": [
-    "前胸背板远较头窄。"
+    "囟清晰，蜕线在头清晰而胸腹不显，眼斑不显，单眼多可辨。"
    ]
   }
  },
  "diagnosis": [
-  "体型相对较大；",
-  "有翅成虫未知。",
-  "兵蚁头长方形、平凸，后唇基二叶状，上唇卵形而略尖，上颚很长、强烈镰状弯曲且细，几在中部具 1 枚垂直于内缘的长而斜截的齿；",
-  "触角 17 节；",
-  "前胫 3 端距。",
-  "工蚁头大、宽卵形，囟与矢状缝很显著，后唇基很大而隆起，触角 18 节。"
+  "头黄、中背缝旁淡；",
+  "上颚细长近圆、长于头，齿位于颚基半部、与端部成中等钝角，左齿钝倒刺状至方端；",
+  "触角 16 或 17 节（多 17），短。"
  ],
  "genus": "drepanotermes",
  "latin": "Drepanotermes hamulus",
  "source": {
-  "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
-  "id": "S0033",
-  "locator": "pp. 89–90（Untergattung Drepanotermes；Imago unbekannt、Soldat、Arbeiter）"
+  "citation": "Watson J. A. L.; Perry D. H. 1981. The Australian harvester termites of the genus Drepanotermes (Isoptera: Termitinae). Australian Journal of Zoology, Supplementary Series 29(78): 1–153. https://doi.org/10.1071/ajzs078",
+  "id": "S0190",
+  "locator": "印刷 p. 68 起（Soldier、Worker 节）"
  },
  "status": "ok",
  "zh": "小钩镰白蚁"

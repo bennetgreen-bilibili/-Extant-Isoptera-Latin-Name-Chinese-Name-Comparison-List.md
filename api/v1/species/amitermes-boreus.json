@@ -32,16 +32,28 @@
  "isTypeSpecies": false,
  "latin": "Amitermes boreus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
+    "antennae": [
+     "头浅黄至赭黄，触角黄；",
+     "头两侧较直，触角前收窄，后缘非特别圆；",
+     "触角 15 节（常因第 3、4 节分隔不全而呈 14 节）。"
+    ],
+    "color": [
+     "上颚铁锈色、端半远深。"
+    ],
     "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "侧面观触角后最深，头顶区中等发育，额坡约 45°，上颚几乎与头背腹轴同线。",
+     "上颚中等细长，短于头长 2/3，均匀缓弯；"
+    ],
+    "labrum": [
+     "上唇近三角形，端窄圆。"
     ],
     "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "上颚铁锈色、端半远深。",
+     "上颚中等细长，短于头长 2/3，均匀缓弯；",
+     "颚齿斧形，大小不等，左齿总远大于右齿（似 A. heterognathus），其前侧角强突出向前；"
     ]
    }
   },
@@ -49,9 +61,9 @@
   "genus": "amitermes",
   "latin": "Amitermes boreus",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
+   "id": "S0279",
+   "locator": "印刷 p. 412 起（Soldier 节）"
   },
   "status": "ok",
   "zh": "北方弓白蚁"

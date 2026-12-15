@@ -1,0 +1,21 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Soldado grande; cabeza pardo rojiza pálida a pardo rojiza y mayormente uniforme; mandíbulas casi siempre más cortas que la cabeza, muy curvadas y mayormente robustas, diente izquierdo generalmente mayor que el derecho y mayormente trapezoidal, derecho mayormente en cuña; alado desconocido, reproductores dealados conocidos."
+  },
+  {
+   "label": "Soldado",
+   "text": "Grande. Cabeza pardo rojiza pálida a pardo rojiza, mayormente uniforme (a veces pálida junto a la sutura mediodorsal); mandíbulas pardo rojizas a pardo rojizo oscuras, oscuras en el ápice y siempre pálidas en la base, dientes de color similar a la mitad apical; postclípeo como la cabeza o más pálido, labro transparente, antenas amarillo pálido a pardo amarillentas; pronoto amarillo pálido, meso- y metatórax y terguitos abdominales incoloros y transparentes. Cabeza más larga que ancha, generalmente en cuña (a veces ligeramente), lados casi rectos o redondeados, margen posterior redondeado; cápsula cefálica pálida a moderadamente oscura, ligera a moderadamente arqueada; mentón moderadamente crestado. Mandíbulas casi siempre más cortas que la cabeza, ápice subcircular (a veces aplanado), muy curvadas, mayormente robustas (raramente delgadas); diente izquierdo mayormente mayor que el derecho (ocasionalmente igual), mayormente trapezoidal (ocasionalmente en cuña o curvado hacia atrás siguiendo un borde paralelo); diente derecho mayormente en cuña (ocasionalmente trapezoidal); dientes en la mitad basal."
+  },
+  {
+   "label": "Obrero",
+   "text": "Cabeza pardo rojiza en el Territorio del Norte, pardo amarillenta a pardo rojiza pálida a pardo rojiza en el norte de Queensland; postclípeo más pálido; manchas oculares y ocelos mayormente indistintos; rosada a roja en vida."
+  },
+  {
+   "label": "Alado",
+   "text": "Desconocido; reproductores dealados conocidos con 2 reinas y 1 rey."
+  }
+ ],
+ "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."
+}

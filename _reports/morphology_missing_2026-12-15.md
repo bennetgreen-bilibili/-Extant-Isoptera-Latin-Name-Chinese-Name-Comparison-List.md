@@ -5,28 +5,23 @@
 
 ## 总览
 
-- 属：全站 326 属，已有形态 307 属，**缺属形态 19 属**。
-- 种/亚种：全站 3089 个种/亚种页面（种 3021，亚种 68），已有形态 2006 个，**缺种形态 1083 个**（种 1045，亚种 38）。
-- 缺种形态的类群分布在 173 个属；其中属于上述 19 个缺属形态的种/亚种 45 个，其余 1038 个分布在已有属形态的属中。
+- 属：全站 326 属，已有形态 312 属，**缺属形态 14 属**。
+- 种/亚种：全站 3089 个种/亚种页面（种 3021，亚种 68），已有形态 2072 个，**缺种形态 1017 个**（种 981，亚种 36）。
+- 缺种形态的类群分布在 170 个属；其中属于上述 14 个缺属形态的属的种/亚种 22 个，其余 995 个分布在已有属形态的属中。
 
-## 缺属形态的属（19 属）
+## 缺属形态的属（14 属）
 
 | 科 | 亚科 | 属 | 中文名 | 属内种/亚种页面 | 其中缺种形态 |
 |---|---|---|---|---:|---:|
 | 草白蚁科 |  | *Microhodotermes* | 小草白蚁属 | 3 | 2 |
-| 白蚁科 | 弓白蚁亚科 | *Invasitermes* | 闯白蚁属 | 2 | 1 |
 | 白蚁科 | 尖白蚁亚科 | *Coxotermes* | 基白蚁属 | 1 | 1 |
 | 白蚁科 | 尖白蚁亚科 | *Labidotermes* | 钳白蚁属 | 1 | 1 |
 | 白蚁科 | 尖白蚁亚科 | *Rostrotermes* | 突吻白蚁属 | 1 | 1 |
 | 白蚁科 | 尖白蚁亚科 | *Skatitermes* | 洁白蚁属 | 2 | 2 |
 | 白蚁科 | 尖白蚁亚科 | *Trichotermes* | 发白蚁属 | 3 | 3 |
-| 白蚁科 | 方白蚁亚科 | *Lepidotermes* | 鳞白蚁属 | 9 | 8 |
-| 白蚁科 | 方白蚁亚科 | *Noditermes* | 节白蚁属 | 7 | 6 |
 | 白蚁科 | 方白蚁亚科 | *Ovambotermes* | 奥万博兰白蚁属 | 1 | 1 |
-| 白蚁科 | 方白蚁亚科 | *Unguitermes* | 爪白蚁属 | 7 | 7 |
 | 白蚁科 | 方白蚁亚科 | *Unicornitermes* | 独角白蚁属 | 1 | 1 |
 | 白蚁科 | 大白蚁亚科 | *Megaprotermes* | 大前白蚁属 | 1 | 1 |
-| 白蚁科 | 象白蚁亚科 | *Antillitermes* | 安的列斯白蚁属 | 1 | 1 |
 | 白蚁科 | 象白蚁亚科 | *Malaysiotermes* | 马来白蚁属 | 2 | 2 |
 | 白蚁科 | 象白蚁亚科 | *Sabahitermes* | 沙巴白蚁属 | 2 | 2 |
 | 白蚁科 | 象白蚁亚科 | *Spatulitermes* | 匙白蚁属 | 1 | 1 |
@@ -40,23 +35,23 @@
 | *Odontotermes* 土白蚁属 | 103 | 有 |
 | *Nasutitermes* 象白蚁属 | 69 | 有 |
 | *Microcerotermes* 锯白蚁属 | 67 | 有 |
-| *Amitermes* 弓白蚁属 | 54 | 有 |
-| *Neotermes* 新白蚁属 | 50 | 有 |
+| *Neotermes* 新白蚁属 | 48 | 有 |
 | *Microtermes* 小白蚁属 | 34 | 有 |
 | *Glyptotermes* 树白蚁属 | 33 | 有 |
 | *Reticulitermes* 散白蚁属 | 26 | 有 |
+| *Amitermes* 弓白蚁属 | 24 | 有 |
 | *Bulbitermes* 瓢白蚁属 | 18 | 有 |
-| *Drepanotermes* 镰白蚁属 | 18 | 有 |
 | *Cryptotermes* 堆砂白蚁属 | 16 | 有 |
 | *Incisitermes* 楹白蚁属 | 16 | 有 |
 | *Pericapritermes* 近扭白蚁属 | 16 | 有 |
-| *Kalotermes* 木白蚁属 | 15 | 有 |
 | *Hospitalitermes* 须白蚁属 | 15 | 有 |
+| *Kalotermes* 木白蚁属 | 15 | 有 |
 | *Heterotermes* 异白蚁属 | 13 | 有 |
 | *Ternicubitermes* 三方白蚁属 | 13 | 有 |
 | *Nitiditermes* 净白蚁属 | 12 | 有 |
 | *Ruptitermes* 腹爆白蚁属 | 12 | 有 |
 | *Anacanthotermes* 无刺白蚁属 | 11 | 有 |
+| *Termes* 白蚁属 | 11 | 有 |
 
 ## 缺种形态的全部种/亚种（按属分组）
 
@@ -284,10 +279,9 @@
 - *Marginitermes cactiphagus* 食刺边白蚁（种；Myles, 1997）
 - *Marginitermes hubbardi* 哈伯德边白蚁（种；Banks, 1920）
 
-### Kalotermitidae 木白蚁科 — *Neotermes* 新白蚁属（50）
+### Kalotermitidae 木白蚁科 — *Neotermes* 新白蚁属（48）
 
 - *Neotermes acceptus* 宜人新白蚁（种；Mathews, 1977）
-- *Neotermes andamanensis* 安达曼新白蚁（种；Snyder, 1933）
 - *Neotermes arthurimuelleri* 阿图尔米勒新白蚁（种；Rosen, 1912）
 - *Neotermes camerunensis* 喀麦隆新白蚁（种；Sjöstedt, 1900）
 - *Neotermes castaneus* 栗色新白蚁（种；Burmeister, 1839）
@@ -308,7 +302,6 @@
 - *Neotermes lepersonneae* 勒佩索纳新白蚁（种；Coaton, 1955）
 - *Neotermes ludaoensis* 绿岛新白蚁（种；Wu, Tsai & Li, 2024）
 - *Neotermes medius* 中部新白蚁（种；Oshima, 1923）
-- *Neotermes megaoculatus lakhimpuri* 勒金布尔亚种（亚种；Roonwal & Sen-Sarma, 1960）
 - *Neotermes meruensis* 梅鲁新白蚁（种；Sjöstedt, 1907）
 - *Neotermes microphthalmus* 小眸新白蚁（种；Light, 1930）
 - *Neotermes minutus* 微小新白蚁（种；Thapa, 1982）
@@ -455,61 +448,31 @@
 
 - *Allognathotermes ivorensis* 象牙海岸异颚白蚁（种；Grassé & Noirot, 1955）
 
-### Termitidae 白蚁科 — *Amitermes* 弓白蚁属（54）
+### Termitidae 白蚁科 — *Amitermes* 弓白蚁属（24）
 
-- *Amitermes abruptus* 陡额弓白蚁（种；Gay, 1968）
-- *Amitermes accinctus* 锋颚弓白蚁（种；Gay, 1968）
-- *Amitermes aduncus* 钩颚弓白蚁（种；Gay, 1968）
-- *Amitermes agrilus* 野外弓白蚁（种；Gay, 1968）
 - *Amitermes amicki* 阿米克弓白蚁（种；Scheffrahn, 1999）
 - *Amitermes aporema* 阿波雷马弓白蚁（种；Constantino, 1993）
 - *Amitermes arboreus* 树栖弓白蚁（种；Roisin, 1990）
-- *Amitermes arcuatus* 弧颚弓白蚁（种；Gay, 1968）
 - *Amitermes bandeirai* 班代拉弓白蚁（种；Rocha & Cancello, 2020）
 - *Amitermes basidens* 基齿弓白蚁（种；Sjöstedt, 1899）
-- *Amitermes boreus* 北方弓白蚁（种；Gay, 1968）
-- *Amitermes calabyi* 卡拉比弓白蚁（种；Gay, 1968）
-- *Amitermes conformis* 相似弓白蚁（种；Gay, 1968）
 - *Amitermes corpulentus* 肥胖弓白蚁（种；Al-Alawy, Abdul-Rassoul & Al-Azawi, 1990）
-- *Amitermes deplanatus* 变平弓白蚁（种；Gay, 1968）
 - *Amitermes desertorum* 遗弃弓白蚁（种；Desneux, 1902）
-- *Amitermes falcatus* 镰颚弓白蚁（种；Gay, 1968）
-- *Amitermes firmus* 坚颚弓白蚁（种；Gay, 1968）
 - *Amitermes gallagheri* 加拉格尔弓白蚁（种；Chhotani, 1988）
 - *Amitermes gestroanus* 客栖弓白蚁（种；Sjöstedt, 1912）
-- *Amitermes gracilis* 细瘦弓白蚁（种；Gay, 1968）
-- *Amitermes guineensis* 几内亚弓白蚁（种；Sands, 1992）
 - *Amitermes heteraspis* 火罐弓白蚁（种；Silvestri, 1906）
-- *Amitermes innoxius* 无害弓白蚁（种；Gay, 1968）
-- *Amitermes inops* 无助弓白蚁（种；Gay, 1968）
-- *Amitermes insolitus* 异常弓白蚁（种；Gay, 1968）
-- *Amitermes inspissatus* 粗颚弓白蚁（种；Gay, 1968）
 - *Amitermes iranicus* 伊朗弓白蚁（种；Ghayourfar, 1999）
 - *Amitermes kavarattiensis* 卡瓦拉蒂弓白蚁（种；Sengupta, Rajmohana & Amina, 2022）
 - *Amitermes kharrazii* 哈尔拉兹弓白蚁（种；Ghayourfar, 1999）
-- *Amitermes lanceolatus* 具矛弓白蚁（种；Gay, 1968）
-- *Amitermes leptognathus* 细颚弓白蚁（种；Gay, 1968）
 - *Amitermes loennbergianus* 伦伯格弓白蚁（种；Sjöstedt, 1911）
 - *Amitermes lunae* 卢纳弓白蚁（种；Scheffrahn & Huchet, 2010）
 - *Amitermes mitchelli* 米切尔弓白蚁（种；Sands, 1992）
 - *Amitermes pallidiceps* 灰头弓白蚁（种；Gay, 1969）
-- *Amitermes pandus* 弯曲弓白蚁（种；Gay, 1968）
 - *Amitermes papuanus* 巴布亚弓白蚁（种；Roisin, 1990）
-- *Amitermes parallelus* 平行弓白蚁（种；Gay, 1968）
 - *Amitermes paravilis* 似讨厌弓白蚁（种；Ravan & Akhtar, 1999）
-- *Amitermes parvidens* 小齿弓白蚁（种；Gay, 1968）
 - *Amitermes paucinervius* 寡脉弓白蚁（种；Silvestri, 1908）
-- *Amitermes perryi* 佩里弓白蚁（种；Gay, 1968）
-- *Amitermes procerus* 长颚弓白蚁（种；Gay, 1968）
-- *Amitermes quadratus* 方头弓白蚁（种；Gay, 1968）
-- *Amitermes rotundus* 圆腹弓白蚁（种；Gay, 1968）
 - *Amitermes seminotus* 知半弓白蚁（种；Silvestri, 1908）
 - *Amitermes socotrensis* 索科特拉弓白蚁（种；Harris, 1954）
-- *Amitermes subtilis* 微型弓白蚁（种；Gay, 1968）
-- *Amitermes uncinatus* 钩刺弓白蚁（种；Gay, 1968）
-- *Amitermes vicinus* 近邻弓白蚁（种；Gay, 1968）
 - *Amitermes vilis* 讨厌弓白蚁（种；Hagen, 1858）
-- *Amitermes viriosus* 强壮弓白蚁（种；Gay, 1968）
 - *Amitermes yasujensis* 亚苏季弓白蚁（种；Ghayourfar, 2005）
 
 ### Termitidae 白蚁科 — *Ampoulitermes* 安瓿白蚁属（1）
@@ -552,10 +515,6 @@
 - *Anoplotermes inopinatus* 意外解甲白蚁（种；Scheffrahn & Krecek, 2006）
 - *Anoplotermes janus* 门神解甲白蚁（种；Bourguignon & Roisin, 2010）
 - *Anoplotermes meridianus* 南方解甲白蚁（种；Emerson, 1925）
-
-### Termitidae 白蚁科 — *Antillitermes* 安的列斯白蚁属（1）
-
-- *Antillitermes subtilis* 细瘦安的列斯白蚁（种；Scheffrahn & Krecek, 1993）
 
 ### Termitidae 白蚁科 — *Aparatermes* 弯肠白蚁属（3）
 
@@ -761,26 +720,9 @@
 - *Diwaitermes foi* 福阿木象白蚁（种；Roisin & Pasteels, 1996）
 - *Diwaitermes kanehirai* 凯恩希拉木象白蚁（种；Oshima, 1914）
 
-### Termitidae 白蚁科 — *Drepanotermes* 镰白蚁属（18）
+### Termitidae 白蚁科 — *Drepanotermes* 镰白蚁属（1）
 
-- *Drepanotermes acicularis* 细长镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes barretti* 巴雷特镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes basidens* 基齿镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes bellator* 勇士镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes brevis* 短小镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes calabyi* 卡拉比镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes columellaris* 小柱镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes corax* 乌黑镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes crassidens* 厚齿镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes dibolia* 狄波拉镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes diversicolor* 多色镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes gayi* 盖伊镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes hamulus* 小钩镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes hilli* 希尔镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes invasor* 入侵镰白蚁（种；Watson & Perry, 1981）
 - *Drepanotermes magnificus* 巨大镰白蚁（种；Mjöberg, 1920）
-- *Drepanotermes paradoxus* 奇异镰白蚁（种；Watson & Perry, 1981）
-- *Drepanotermes phoenix* 凤凰镰白蚁（种；Watson & Perry, 1981）
 
 ### Termitidae 白蚁科 — *Embiratermes* 生白蚁属（6）
 
@@ -881,10 +823,6 @@
 - *Inquilinitermes inquilinus* 旅居客白蚁（种；Emerson, 1925）
 - *Inquilinitermes johnchapmani* 约翰查普曼客白蚁（种；Scheffrahn, 2014）
 - *Inquilinitermes microcerus* 小角客白蚁（种；Silvestri, 1901）
-
-### Termitidae 白蚁科 — *Invasitermes* 闯白蚁属（1）
-
-- *Invasitermes inermis* 非武闯白蚁（种；Miller, 1984）
 
 ### Termitidae 白蚁科 — *Kaudernitermes* 考登白蚁属（3）
 
@@ -1192,19 +1130,13 @@
 
 - *Niuginitermes variratae* 瓦里拉塔新几内亚白蚁（种；Roisin & Pasteels, 1996）
 
-### Termitidae 白蚁科 — *Noditermes* 节白蚁属（6）
+### Termitidae 白蚁科 — *Noditermes* 节白蚁属（5）
 
 - *Noditermes angolensis* 安哥拉节白蚁（种；Weidner, 1974）
-- *Noditermes cristifrons* 毛额节白蚁（种；Wasmann, 1911）
 - *Noditermes festivus* 欢乐节白蚁（种；Harris, 1958）
 - *Noditermes indoensis* 因多节白蚁（种；Sjöstedt, 1926）
 - *Noditermes lamanianus* 拉曼节白蚁（种；Sjöstedt, 1905）
 - *Noditermes profestus* 工作日节白蚁（种；Sjöstedt, 1926）
-
-### Termitidae 白蚁科 — *Obtusitermes* 钝白蚁属（2）
-
-- *Obtusitermes bacchanalis* 酒神钝白蚁（种；Mathews, 1977）
-- *Obtusitermes panamae* 巴拿马钝白蚁（种；Snyder, 1925）
 
 ### Termitidae 白蚁科 — *Occasitermes* 西部白蚁属（1）
 
@@ -1356,17 +1288,9 @@
 - *Paraconvexitermes acangapua* 圆头近凸白蚁（种；Cancello & Noirot, 2003）
 - *Paraconvexitermes junceus* 细长近凸白蚁（种；Emerson, 1949）
 
-### Termitidae 白蚁科 — *Parvitermes* 微白蚁属（9）
+### Termitidae 白蚁科 — *Parvitermes* 微白蚁属（1）
 
-- *Parvitermes aequalis* 类似微白蚁（种；Snyder, 1924）
-- *Parvitermes antillarum* 安的列斯微白蚁（种；Holmgren, 1910）
-- *Parvitermes brooksi* 布鲁克斯微白蚁（种；Snyder, 1925）
-- *Parvitermes collinsae* 柯林斯微白蚁（种；Scheffrahn & Roisin, 1995）
 - *Parvitermes dominicanae* 多米尼加微白蚁（种；Scheffrahn, Roisin & Su, 1998）
-- *Parvitermes flaveolus* 微黄微白蚁（种；Banks, 1919）
-- *Parvitermes pallidiceps* 灰头微白蚁（种；Banks, 1919）
-- *Parvitermes toussainti* 图森特微白蚁（种；Banks, 1919）
-- *Parvitermes wolcotti* 沃尔科特微白蚁（种；Snyder, 1924）
 
 ### Termitidae 白蚁科 — *Patawatermes* 帕塔瓦白蚁属（1）
 
@@ -1428,13 +1352,12 @@
 - *Prohamitermes hosei hosei* 指名亚种（亚种；Desneux, 1906）
 - *Prohamitermes hosei minor* 小亚种（亚种；Thapa, 1982）
 
-### Termitidae 白蚁科 — *Promirotermes* 前奇白蚁属（9）
+### Termitidae 白蚁科 — *Promirotermes* 前奇白蚁属（8）
 
 - *Promirotermes bechuana* 贝专纳前奇白蚁（种；Fuller, 1922）
 - *Promirotermes bellicosi* 勇猛前奇白蚁（种；Wasmann, 1912）
 - *Promirotermes dumisae* 杜米萨前奇白蚁（种；Fuller, 1925）
 - *Promirotermes holmgreni holmgreni* 指名亚种（亚种；Silvestri, 1912）
-- *Promirotermes holmgreni infera* 下亚种（亚种；Silvestri, 1914）
 - *Promirotermes massaicus* 马萨前奇白蚁（种；Sjöstedt, 1907）
 - *Promirotermes pygmaeus* 短小前奇白蚁（种；Harris, 1963）
 - *Promirotermes redundans* 常见前奇白蚁（种；Silvestri, 1914）
@@ -1646,12 +1569,9 @@
 - *Vaninitermes brevinasus* 短鼻瓦宁白蚁（种；Emerson & Banks, 1957）
 - *Vaninitermes ignotus* 忽视瓦宁白蚁（种；Constantino, 1991）
 
-### Termitidae 白蚁科 — *Velocitermes* 快白蚁属（8）
+### Termitidae 白蚁科 — *Velocitermes* 快白蚁属（5）
 
-- *Velocitermes barrocoloradensis* 巴罗科罗拉多快白蚁（种；Snyder, 1925）
 - *Velocitermes glabrinotus* 光背快白蚁（种；Mathews, 1977）
-- *Velocitermes heteropterus* 异翅快白蚁（种；Silvestri, 1901）
-- *Velocitermes laticephalus* 宽头快白蚁（种；Snyder, 1926）
 - *Velocitermes melanocephalus* 黑头快白蚁（种；Snyder, 1926）
 - *Velocitermes paucipilis* 少毛快白蚁（种；Mathews, 1977）
 - *Velocitermes uniformis* 单型快白蚁（种；Snyder, 1926）

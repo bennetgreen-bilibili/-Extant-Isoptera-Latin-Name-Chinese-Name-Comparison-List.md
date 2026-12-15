@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 863,
+ "count": 894,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -76,6 +76,39 @@
     "soldier"
    ],
    "g": "amitermes",
+   "l": "Amitermes abruptus",
+   "s": "amitermes-abruptus",
+   "t": "后颏窄、基部稍缢。",
+   "z": "陡额弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes agrilus",
+   "s": "amitermes-agrilus",
+   "t": "后颏宽、微缢，最小宽近头宽 1/3。",
+   "z": "野外弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes calabyi",
+   "s": "amitermes-calabyi",
+   "t": "后颏较窄、明显缢缩。",
+   "z": "卡拉比弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
    "l": "Amitermes capito",
    "s": "amitermes-capito",
    "t": "后颏很狭（宽 0.22），两侧近平行，明显凸。",
@@ -91,6 +124,17 @@
    "s": "amitermes-coachellae",
    "t": "后颏长 0.68（A）、0.66（B）；最大后颏宽 0.35（A）、0.33（B）；最小后颏宽 0.34（A）、0.34（B）、0.34（C）；后颏收缩指数 0.94（A）、1.03（B）、1.00（C）。",
    "z": "科切拉弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes conformis",
+   "s": "amitermes-conformis",
+   "t": "后颏宽，一般无明显缢缩。",
+   "z": "相似弓白蚁"
   },
   {
    "b": "species",
@@ -120,6 +164,17 @@
     "soldier"
    ],
    "g": "amitermes",
+   "l": "Amitermes deplanatus",
+   "s": "amitermes-deplanatus",
+   "t": "下颚须异常长，约为上颚长 2/3。",
+   "z": "变平弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
    "l": "Amitermes emersoni",
    "s": "amitermes-emersoni",
    "t": "后颏宽，中部以后收窄，后颏收缩指数约 0.95。后颏长 0.56—0.60（平均 0.58）；最大后颏宽 0.31—0.34（平均 0.33）；最小后颏宽 0.30—0.33（平均 0.31）；后颏收缩指数 0.91—0.97（平均 0.95）；",
@@ -135,6 +190,61 @@
    "s": "amitermes-ensifer",
    "t": "后颏在中部渐进而深地收窄，后颏收缩指数不足 0.70。后颏长 0.76；最大后颏宽 0.40；最小后颏宽 0.26；后颏收缩指数 0.65；",
    "z": "剑颚弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes firmus",
+   "s": "amitermes-firmus",
+   "t": "后颏窄、强缢缩。",
+   "z": "坚颚弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes gracilis",
+   "s": "amitermes-gracilis",
+   "t": "后颏窄、缢缩。",
+   "z": "细瘦弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes insolitus",
+   "s": "amitermes-insolitus",
+   "t": "后颏宽，约头宽 1/3，几乎无缢缩。",
+   "z": "异常弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes lanceolatus",
+   "s": "amitermes-lanceolatus",
+   "t": "后颏仅微缢，约头宽 1/5。",
+   "z": "具矛弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes leptognathus",
+   "s": "amitermes-leptognathus",
+   "t": "后颏窄，向基部强缢缩。",
+   "z": "细颚弓白蚁"
   },
   {
    "b": "species",
@@ -186,6 +296,17 @@
     "soldier"
    ],
    "g": "amitermes",
+   "l": "Amitermes quadratus",
+   "s": "amitermes-quadratus",
+   "t": "后颏中部缢缩。",
+   "z": "方头弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
    "l": "Amitermes ravus",
    "s": "amitermes-ravus",
    "t": "达尔文弓白蚁后颏最大宽度为 0.33 mm。",
@@ -223,6 +344,28 @@
    "s": "amitermes-snyderi",
    "t": "后颏宽，后半宽而浅地收窄。后颏长 0.75—0.81；最大后颏宽 0.44—0.47；最小后颏宽 0.38—0.42；后颏收缩指数 0.86—0.90；",
    "z": "斯奈德弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes subtilis",
+   "s": "amitermes-subtilis",
+   "t": "后颏宽、仅微缢，最小宽约头壳宽 1/3。",
+   "z": "微型弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes uncinatus",
+   "s": "amitermes-uncinatus",
+   "t": "后颏宽、明显膨大，仅极微缢缩。",
+   "z": "钩刺弓白蚁"
   },
   {
    "b": "species",
@@ -1620,6 +1763,193 @@
    "s": "dihoplotermes-taurus",
    "t": "后颏中部较窄，前部略宽于后部，后缘有 1 枚侧观可见的刺状突。",
    "z": "公牛双戟白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes acicularis",
+   "s": "drepanotermes-acicularis",
+   "t": "头壁浅至中浅，后颏浅。",
+   "z": "细长镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes barretti",
+   "s": "drepanotermes-barretti",
+   "t": "头壁浅至中深，后颏中度脊起。",
+   "z": "巴雷特镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes basidens",
+   "s": "drepanotermes-basidens",
+   "t": "头壁浅至中深，后颏中度脊起。",
+   "z": "基齿镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes bellator",
+   "s": "drepanotermes-bellator",
+   "t": "后颏浅至微脊起。",
+   "z": "勇士镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes brevis",
+   "s": "drepanotermes-brevis",
+   "t": "头壁浅至中浅，上部趋平，后颏强脊起。",
+   "z": "短小镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes calabyi",
+   "s": "drepanotermes-calabyi",
+   "t": "后颏总有强脊。",
+   "z": "卡拉比镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes columellaris",
+   "s": "drepanotermes-columellaris",
+   "t": "后颏中度脊起。",
+   "z": "小柱镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes corax",
+   "s": "drepanotermes-corax",
+   "t": "头壁很浅至中深，后颏浅。",
+   "z": "乌黑镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes crassidens",
+   "s": "drepanotermes-crassidens",
+   "t": "后颏浅（有时中度脊起）。",
+   "z": "厚齿镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes dibolia",
+   "s": "drepanotermes-dibolia",
+   "t": "后颏中度脊起。",
+   "z": "狄波拉镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes diversicolor",
+   "s": "drepanotermes-diversicolor",
+   "t": "后颏中度至有时强脊。",
+   "z": "多色镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes gayi",
+   "s": "drepanotermes-gayi",
+   "t": "后颏浅至中度脊起。",
+   "z": "盖伊镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes hamulus",
+   "s": "drepanotermes-hamulus",
+   "t": "后颏浅至中度脊起。",
+   "z": "小钩镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes hilli",
+   "s": "drepanotermes-hilli",
+   "t": "后颏微至中度脊起。",
+   "z": "希尔镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes invasor",
+   "s": "drepanotermes-invasor",
+   "t": "后颏中度脊起。",
+   "z": "入侵镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes paradoxus",
+   "s": "drepanotermes-paradoxus",
+   "t": "头壁中浅（少中深），后颏中度脊起。",
+   "z": "奇异镰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "drepanotermes",
+   "l": "Drepanotermes phoenix",
+   "s": "drepanotermes-phoenix",
+   "t": "后颏浅至微脊起。",
+   "z": "凤凰镰白蚁"
   },
   {
    "b": "species",
@@ -7061,6 +7391,17 @@
    "s": "profastigitermes-putnami",
    "t": "后颏自下方收狭，位于后缘中部前约四分之一处的双尖突，其两尖之间前面观有一微凹的脊。",
    "z": "帕特南前峰白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "promirotermes",
+   "l": "Promirotermes holmgreni infera",
+   "s": "promirotermes-holmgreni-infera",
+   "t": "下颚须与上颚等长。",
+   "z": "下亚种"
   },
   {
    "b": "species",

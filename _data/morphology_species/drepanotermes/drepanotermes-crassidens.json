@@ -1,0 +1,25 @@
+{
+ "zh_name": "厚齿镰白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "兵蚁大型，头大而厚重、暗红褐；上颚短粗壮、远短于头，齿大而呈斧形、与颚端部成锐角，左齿大于右且位置更近基部；触角 17–19 节（多 17）。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "大型。头暗红褐、均匀；上颚红褐至暗红褐，基部一半常较浅，齿与最暗处同色；后唇基较头浅，上唇淡黄；触角黄至淡褐；胸腹淡褐。头大而厚重，一般略长于宽，楔形，两侧微圆，后缘圆；头壁中浅至中深，顶部拱起；后颏浅（有时中度脊起）。上颚短粗壮、中等弯曲，远短于头；齿大而呈斧形，与颚端部成锐角，左齿大于右且更近基部。触角 17–19 节、多 17 节，较短。"
+  },
+  {
+   "label": "工蚁",
+   "text": "头暗红褐，后唇基一般相似或较浅；触角黄；胸片淡褐，腹片无色；囟清晰，眼斑与单眼清楚。"
+  }
+ ],
+ "note": "据 Watson & Perry (1981) 英文原文改写，非逐字翻译；原文量度表数值在扫描文本层中缺失，未录数值。有翅成虫未知。",
+ "sources": [
+  {
+   "id": "S0190",
+   "citation": "Watson J. A. L.; Perry D. H. 1981. The Australian harvester termites of the genus Drepanotermes (Isoptera: Termitinae). Australian Journal of Zoology, Supplementary Series 29(78): 1–153. https://doi.org/10.1071/ajzs078",
+   "locator": "印刷 p. 44 起（Soldier、Worker 节）"
+  }
+ ]
+}

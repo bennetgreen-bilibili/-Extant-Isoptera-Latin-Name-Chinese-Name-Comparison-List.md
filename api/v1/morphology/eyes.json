@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1185,
+ "count": 1184,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -306,6 +306,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes agrilus",
+   "s": "amitermes-agrilus",
+   "t": "单眼小椭圆；",
+   "z": "野外弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "amitermes",
@@ -346,6 +357,28 @@
    "s": "amitermes-braunsi",
    "t": "囟与单眼等大或更大，向前有窄的浅色延伸，部分凹陷或近于平坦，中心明显位于连结两复眼后缘的线之后；复眼约与后唇基等长；单眼大、宽、卵形，与复眼距离略小于其自身宽度；前胸背板窄于头（连复眼），前缘直，两侧宽圆，向后收敛至波状后缘。量度：头宽（连复眼）1.00，复眼最大直径 0.24，单眼 0.09×0.13，单眼至复眼距 0.07—0.08，前胸背板宽 0.78、长 0.47，后足胫节长 0.97—1.00，前翅长 9.6。",
    "z": "布劳恩斯弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes calabyi",
+   "s": "amitermes-calabyi",
+   "t": "单眼小椭圆，距眼小于其短径；囟很清晰、长椭圆、短于单眼、前延圆。",
+   "z": "卡拉比弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes conformis",
+   "s": "amitermes-conformis",
+   "t": "单眼小椭圆，距眼小于短径；囟小而紧凑椭圆，短于单眼，有时前延不清。",
+   "z": "相似弓白蚁"
   },
   {
    "b": "species",
@@ -430,6 +463,17 @@
     "alate"
    ],
    "g": "amitermes",
+   "l": "Amitermes insolitus",
+   "s": "amitermes-insolitus",
+   "t": "单眼宽椭圆，距眼远小于其长径；囟长椭圆，宽约长 2 倍，向前收窄，几乎与单眼等长，具不清前延。",
+   "z": "异常弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
    "l": "Amitermes messinae",
    "s": "amitermes-messinae",
    "t": "单眼中等大，与眼间距略大于单眼自身宽度；单眼 0.06—0.07 × 0.09—0.10；单眼至眼 0.07—0.08；",
@@ -507,6 +551,28 @@
     "alate"
    ],
    "g": "amitermes",
+   "l": "Amitermes perryi",
+   "s": "amitermes-perryi",
+   "t": "单眼宽椭圆，距眼小于其长径；囟窄椭圆，具前延细线，略短于单眼。",
+   "z": "佩里弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes procerus",
+   "s": "amitermes-procerus",
+   "t": "单眼近圆，与复眼相距其长径；囟明显、紧凑椭圆、大于单眼，具窄前延与两条清晰额沟。",
+   "z": "长颚弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
    "l": "Amitermes somaliensis",
    "s": "amitermes-somaliensis",
    "t": "囟淡色，宽椭圆形至近圆形，略小于单眼，弱凹；单眼小，与眼间距等于或略小于单眼自身宽度；单眼 0.07—0.08 × 0.08—0.10；单眼至眼 0.04—0.08；",
@@ -544,6 +610,17 @@
    "s": "amitermes-truncatidens",
    "t": "单眼中等大，与眼间距略小于单眼自身宽度；单眼 0.08—0.09 × 0.12—0.13；单眼至眼 0.05—0.07；",
    "z": "畸齿弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes uncinatus",
+   "s": "amitermes-uncinatus",
+   "t": "单眼小、紧凑椭圆，与眼相距约其短径，每单眼前方具一淡色单眼斑。囟明显、紧凑椭圆，约与单眼等长，具窄线形前延。",
+   "z": "钩刺弓白蚁"
   },
   {
    "b": "species",
@@ -3546,168 +3623,80 @@
    "z": "暗色狭鼻白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes acicularis",
    "s": "drepanotermes-acicularis",
-   "t": "单眼有痕迹。",
+   "t": "囟明显，眼斑与单眼清楚，背蜕线在头、胸及前 2 腹背板强显。",
    "z": "细长镰白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "drepanotermes",
-   "l": "Drepanotermes barretti",
-   "s": "drepanotermes-barretti",
-   "t": "单眼有痕迹。",
-   "z": "巴雷特镰白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes basidens",
    "s": "drepanotermes-basidens",
-   "t": "单眼有痕迹。",
+   "t": "眼斑清楚，单眼多清楚。",
    "z": "基齿镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes bellator",
    "s": "drepanotermes-bellator",
-   "t": "单眼有痕迹。",
+   "t": "囟清晰，眼斑多不显，单眼可见；",
    "z": "勇士镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes brevis",
    "s": "drepanotermes-brevis",
-   "t": "单眼有痕迹。",
+   "t": "眼斑清楚，单眼多可辨。",
    "z": "短小镰白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "drepanotermes",
-   "l": "Drepanotermes calabyi",
-   "s": "drepanotermes-calabyi",
-   "t": "单眼有痕迹。",
-   "z": "卡拉比镰白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "drepanotermes",
-   "l": "Drepanotermes columellaris",
-   "s": "drepanotermes-columellaris",
-   "t": "单眼有痕迹。",
-   "z": "小柱镰白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "drepanotermes",
-   "l": "Drepanotermes corax",
-   "s": "drepanotermes-corax",
-   "t": "单眼有痕迹。",
-   "z": "乌黑镰白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes crassidens",
    "s": "drepanotermes-crassidens",
-   "t": "单眼有痕迹。",
+   "t": "囟清晰，眼斑与单眼清楚。",
    "z": "厚齿镰白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "drepanotermes",
-   "l": "Drepanotermes dibolia",
-   "s": "drepanotermes-dibolia",
-   "t": "单眼有痕迹。",
-   "z": "狄波拉镰白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "drepanotermes",
-   "l": "Drepanotermes diversicolor",
-   "s": "drepanotermes-diversicolor",
-   "t": "单眼有痕迹。",
-   "z": "多色镰白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "drepanotermes",
-   "l": "Drepanotermes gayi",
-   "s": "drepanotermes-gayi",
-   "t": "单眼有痕迹。",
-   "z": "盖伊镰白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes hamulus",
    "s": "drepanotermes-hamulus",
-   "t": "单眼有痕迹。",
+   "t": "囟清晰，蜕线在头清晰而胸腹不显，眼斑不显，单眼多可辨。",
    "z": "小钩镰白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "drepanotermes",
-   "l": "Drepanotermes hilli",
-   "s": "drepanotermes-hilli",
-   "t": "单眼有痕迹。",
-   "z": "希尔镰白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes invasor",
    "s": "drepanotermes-invasor",
-   "t": "单眼有痕迹。",
+   "t": "眼斑与单眼多不显；",
    "z": "入侵镰白蚁"
   },
   {
@@ -3722,26 +3711,15 @@
    "z": "巨大镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes paradoxus",
    "s": "drepanotermes-paradoxus",
-   "t": "单眼有痕迹。",
+   "t": "眼斑与单眼不显。",
    "z": "奇异镰白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "drepanotermes",
-   "l": "Drepanotermes phoenix",
-   "s": "drepanotermes-phoenix",
-   "t": "单眼有痕迹。",
-   "z": "凤凰镰白蚁"
   },
   {
    "b": "species",
@@ -8445,6 +8423,17 @@
    "s": "neotermes-agilis",
    "t": "复眼大、略凸、近圆形；单眼很大、椭球形，与复眼相接。",
    "z": "轻快新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes andamanensis",
+   "s": "neotermes-andamanensis",
+   "t": "单眼卵形（最大直径 0.23—0.30 mm，最小直径 0.13—0.17 mm），半透明，与复眼相接。",
+   "z": "安达曼新白蚁"
   },
   {
    "b": "species",

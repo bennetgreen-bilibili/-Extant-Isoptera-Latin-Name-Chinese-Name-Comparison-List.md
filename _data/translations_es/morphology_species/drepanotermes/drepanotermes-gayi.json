@@ -1,0 +1,17 @@
+{
+ "sections": [
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Soldado grande; cabeza amarilla a pardo amarillenta; mandíbulas pardo amarillentas a pardo muy oscuras, siempre más oscuras en el ápice, algo más cortas a más largas que la cabeza, moderadamente curvadas, robustas y ligeramente aplanadas; diente izquierdo algo mayor que el derecho o subigual, mayormente trapezoidal a de lados paralelos; antenas de 16–18 segmentos (mayormente 17), relativamente cortas."
+  },
+  {
+   "label": "Soldado",
+   "text": "Grande. Cabeza amarilla a pardo amarillenta (a veces pálida junto a la línea ecdisial); mandíbulas pardo amarillentas a pardo muy oscuras, siempre más oscuras en el ápice, dientes del color de la parte más oscura; labro muy pálido y casi transparente, postclípeo como la cabeza, antenas amarillas; pronoto amarillo pálido, meso- y metatórax y terguitos abdominales incoloros y casi transparentes. Cabeza generalmente más larga que ancha, en cuña (raramente tendiendo a cuadrada), lados ligeramente redondeados, margen posterior redondeado; cápsula cefálica pálida a moderadamente pálida, ápice redondeado o arqueado; mentón pálido a moderadamente crestado. Mandíbulas algo más cortas que la cabeza, iguales o más largas, moderadamente curvadas, robustas y ligeramente aplanadas; dientes en la mitad basal de la mandíbula, formando ángulo moderadamente obtuso con el ápice mandibular (ocasionalmente recto); diente izquierdo algo mayor que el derecho o subigual, trapezoidal a de lados paralelos; diente derecho trapezoidal a en cuña roma. Antenas de 16–18 segmentos, mayormente 17, relativamente cortas."
+  },
+  {
+   "label": "Obrero",
+   "text": "Cabeza pardo rojiza, postclípeo más pálido; antenas amarillo pálido; pronoto pardo rojizo pálido, meso- y metatórax y esternitos abdominales casi incoloros; fontanela distinta, línea ecdisial clara en la cabeza."
+  }
+ ],
+ "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."
+}

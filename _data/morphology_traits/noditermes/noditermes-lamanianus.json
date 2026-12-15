@@ -1,10 +1,34 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "genus",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "color": [
+    "头背面观近长方形、橙色；"
+   ],
+   "head": [
+    "头背面观近长方形、橙色；"
+   ],
+   "labrum": [
+    "上唇顶端分叉；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "所观察的 3 种兵蚁头背面观近长方形、橙色；",
+  "上唇顶端分叉；",
+  "触角 14 节。",
+  "上述特征据多哥标本，非完整属征。"
+ ],
  "genus": "noditermes",
  "latin": "Noditermes lamanianus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
+  "id": "S0845",
+  "locator": "p. 5, §3.3, Tables 4–6"
+ },
+ "status": "ok",
  "zh": "拉曼节白蚁"
 }
