@@ -1,0 +1,21 @@
+{
+  "zh_name": "大前白蚁属",
+  "sections": [
+    {
+      "label": "鉴别要点",
+      "text": "大型工蚁头壳两侧平行、后部圆；无眼与单眼；触角 17 节；后唇基后缘弓形，明显膨大；上唇具较深的横带；前胸背板前缘具狭缺刻；前足胫节端距 3 枚，第 3 枚发达；中、后足胫节端距各 2 枚；第 9 腹板具腹刺，小于尾须。尾须 2 节，外尾须不明显长于内尾须。左颚端齿明显短于第 1 缘齿，第 1 缘齿前缘较长，第 3 缘齿前缘与第 1 缘齿前缘等长；右颚第 2 缘齿完全发育；臼板缺刻明显，横脊 8 或 9 条。小型工蚁头壳圆形或卵形，左颚端齿与第 1 缘齿约等大。"
+    },
+    {
+      "label": "工蚁",
+      "text": "大型工蚁头壳宽 1.371–1.554 mm，触角 17 节；小型工蚁头壳宽 1.102–1.253 mm。体淡黄至黄白色，头壳黄色。有 4 条马氏管；肠瓣不骨化、缩入，小刺 10–20 枚着生于鳞片上。本属为单种属，仅 M. giffardii；分布于加纳、冈比亚与科特迪瓦；巢由分散的独立巢室组成，巢室间以狭窄通道相连；尚无危害记录。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0847",
+      "citation": "Sands W. A. 1998. The identification of worker castes of termite genera from soils of Africa and the Middle East. Wallingford: CAB International.",
+      "locator": "pp. 95–98（Megaprotermes，largest/smallest workers，figs. 218–229）"
+    }
+  ],
+  "note": "Sands (1998) 仅描述工蚁（大型与小型）；本属单种，仅 M. giffardii。"
+}

@@ -1,20 +1,24 @@
 {
- "basis": "genus",
- "castes": {
-  "soldier": {
-   "antennae": [
-    "触角多于 20 节；"
-   ]
-  }
- },
- "diagnosis": [],
+ "basis": "species",
+ "castes": {},
+ "diagnosis": [
+  "据 Thorne & Haverty (1989)：右上颚第 1 缘齿基部的小副齿较游离，端部呈明显尖突且完全可见；",
+  "副齿与第 1 缘齿的交角远小于 90°。",
+  "该特征适用于所有具硬化上颚的非兵蚁品级（大幼蚁、拟工蚁、若虫、新成蚁、有翅成虫、原始繁殖蚁），在有翅成虫或刚蜕皮个体上最清晰。",
+  "兵蚁头壳两侧近平行（Z. angusticollis 头壳后部较前部宽）；",
+  "上颚长与头宽之比几乎总是高于 Z. angusticollis。",
+  "前胸背板前侧角圆形。",
+  "有翅成虫体色与翅色一般较 Z. angusticollis 深，翅通常较短较窄。",
+  "对应表皮烃表型 I 与 III；",
+  "两表型在形态上不可区分（Haverty & Thorne 1989）。"
+ ],
  "genus": "zootermopsis",
  "latin": "Zootermopsis nevadensis",
  "source": {
-  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-  "id": "S0101",
-  "locator": "couplet 2, pp. 4–11"
+  "citation": "Thorne B. L. & Haverty M. I. 1989. Accurate Identification of Zootermopsis Species (Isoptera: Termopsidae) Based on a Mandibular Character of Nonsoldier Castes. Annals of the Entomological Society of America 82(3): 262–266.",
+  "id": "S0848",
+  "locator": "p. 262–263"
  },
- "status": "ok",
+ "status": "no_source",
  "zh": "内华达动白蚁"
 }

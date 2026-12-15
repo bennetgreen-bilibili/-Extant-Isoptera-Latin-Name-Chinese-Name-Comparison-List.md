@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2112,
+ "count": 2129,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -5127,6 +5127,17 @@
    "s": "cortaritermes-silvestrii",
    "t": "鼻与头顶具大量极短毛。",
    "z": "西尔韦斯特里利颚白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "coxotermes",
+   "l": "Coxotermes boukokoensis",
+   "s": "coxotermes-boukokoensis",
+   "t": "头壳宽 1.032–1.129 mm；",
+   "z": "布科科基白蚁"
   },
   {
    "b": "species",
@@ -10706,6 +10717,17 @@
    "z": "塔库尔克里希纳扭白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "labidotermes",
+   "l": "Labidotermes celisi",
+   "s": "labidotermes-celisi",
+   "t": "头壳宽 2.029–2.342 mm；",
+   "z": "塞利斯钳白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -11760,6 +11782,17 @@
    "z": "标记大颚白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "megaprotermes",
+   "l": "Megaprotermes giffardii",
+   "s": "megaprotermes-giffardii",
+   "t": "大型工蚁头壳宽 1.371–1.554 mm，触角 17 节；小型工蚁头壳宽 1.102–1.253 mm。",
+   "z": "吉法德大前白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier",
@@ -12605,6 +12638,17 @@
    "z": "指名亚种"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "microhodotermes",
+   "l": "Microhodotermes maroccanus",
+   "s": "microhodotermes-maroccanus",
+   "t": "大型工蚁头壳宽 2.939–3.467 mm（均值 3.157），触角 30–33 节；小型工蚁头壳宽 1.996–2.389 mm（均值 2.136），触角 26–29 节。",
+   "z": "摩洛哥小草白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -12614,6 +12658,17 @@
    "s": "microhodotermes-viator",
    "t": "头褐红色，向前略深，几乎扁平，打磨般光亮，很平凸或呈方形，两侧几直，角圆，后缘相当弱地弯；前胸背板为头宽的3/4；",
    "z": "旅游小草白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "microhodotermes",
+   "l": "Microhodotermes wasmanni",
+   "s": "microhodotermes-wasmanni",
+   "t": "大型工蚁头壳宽 2.939–3.467 mm（均值 3.157），触角 30–33 节；小型工蚁头壳宽 1.996–2.389 mm（均值 2.136），触角 26–29 节。",
+   "z": "沃斯曼小草白蚁"
   },
   {
    "b": "species",
@@ -17596,6 +17651,17 @@
    "z": "吉布林海胆白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "ovambotermes",
+   "l": "Ovambotermes sylvaticus",
+   "s": "ovambotermes-sylvaticus",
+   "t": "头壳宽 0.735–0.799 mm；",
+   "z": "林地奥万博兰白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier",
@@ -18152,6 +18218,29 @@
    "s": "pilotermes-langi",
    "t": "头前部褐黄，后部较浅；前胸背板浅于头前部；系列中一头标本头后缘呈双叶状或弱具缺刻。侧面观头顶圆，在额腺开口正上方几近垂直；额腺开口位于一隆起上，隆起三面环沟，但上方与头顶平顺相接。头长（至上颚侧基）1.34—1.50；头宽 1.29—1.38；前胸背板长略大于宽之半，宽小于头宽；头长（至后唇基前缘）雄 0.88、雌 0.91；头长（至上颚侧基）雄 0.75、雌 0.76—0.79；头宽雄 1.17—1.18、雌 1.18—1.21；",
    "z": "兰棘白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "planicapritermes",
+   "l": "Planicapritermes longilabrum",
+   "s": "planicapritermes-longilabrum",
+   "t": "头长（HL）1.72（1.7–1.74）；头壳黄色，背面被长刚毛；头长（HL）1.02（0.95–1.09）；",
+   "z": "长唇平扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "planicapritermes",
+   "l": "Planicapritermes planiceps",
+   "s": "planicapritermes-planiceps",
+   "t": "另据 Almeida-Azevedo 等（2021）与长唇平扭白蚁（P. longilabrum）工蚁的比较：本种头壳两侧平行，宽与长近等；头壳刚毛较短而较多；",
+   "z": "平头平扭白蚁"
   },
   {
    "b": "species",
@@ -20757,6 +20846,17 @@
    "z": "沃德瓦鲁恩沃白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "rostrotermes",
+   "l": "Rostrotermes cornutus",
+   "s": "rostrotermes-cornutus",
+   "t": "头壳宽 1.162–1.252 mm；",
+   "z": "具角突吻白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -21852,6 +21952,39 @@
    "z": "森林鼻大白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "skatitermes",
+   "l": "Skatitermes psammophilus",
+   "s": "skatitermes-psammophilus",
+   "t": "头壳宽 1.18–1.56 mm；",
+   "z": "喜沙洁白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "skatitermes",
+   "l": "Skatitermes watti",
+   "s": "skatitermes-watti",
+   "t": "头壳宽 1.18–1.56 mm；",
+   "z": "瓦特洁白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "spatulitermes",
+   "l": "Spatulitermes coolingi",
+   "s": "spatulitermes-coolingi",
+   "t": "头壳宽 0.736–0.823 mm；",
+   "z": "库林匙白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -22066,15 +22199,14 @@
    "z": "尤鲁帕里螺旋白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "stolotermes",
    "l": "Stolotermes africanus",
    "s": "stolotermes-africanus",
-   "t": "头比例上较大，伸长或卵形，平或较平，前部与头顶均匀相接；头、前胸背板、翅鳞与腹部被相当长的毛，头部毛较少；",
+   "t": "头、前胸背板、翅鳞和腹部被相当长的毛，头部较少。",
    "z": "非洲胄白蚁"
   },
   {
@@ -22354,6 +22486,19 @@
    "s": "stylotermes-guiyangensis",
    "t": "头壳长方形，囟孔明显但没有突起。触角窝盖片强烈几丁化，未盖及头侧缘。",
    "z": "贵阳杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes halumicus",
+   "s": "stylotermes-halumicus",
+   "t": "头壳中等橙色（5YR 6/8），后部较浅；头长方形，扁平，长大于宽，两侧近平行；囟门灰白色，近卵形或长圆形，位于头壳前部至中部。前胸背板梯形，宽为长的 1.5 倍，窄于头宽；头壳长 2.23–2.61；头壳中等橙黄色（10YR 8/8），近圆形，头至上唇端长大于宽；头高 0.60–0.85；据 1 头雌性有翅成虫：头壳中等红褐色（10R 3/6），头卵形，长大于宽；头壳被数根刚毛。头高 0.82 mm；",
+   "z": "穿山甲杆白蚁"
   },
   {
    "b": "species",
@@ -23497,6 +23642,39 @@
    "z": "三角头三角白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "trichotermes",
+   "l": "Trichotermes ducis",
+   "s": "trichotermes-ducis",
+   "t": "头壳宽 1.384–1.441 mm；",
+   "z": "首领发白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "trichotermes",
+   "l": "Trichotermes machadoi",
+   "s": "trichotermes-machadoi",
+   "t": "头壳宽 1.384–1.441 mm；",
+   "z": "马查多发白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "trichotermes",
+   "l": "Trichotermes villifrons",
+   "s": "trichotermes-villifrons",
+   "t": "头壳宽 1.384–1.441 mm；",
+   "z": "毛额发白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "worker"
@@ -24041,6 +24219,17 @@
    "s": "unguitermes-unidentatus",
    "t": "头背面观近方形、黄橙色；上颚长于头长；",
    "z": "单齿爪白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "unicornitermes",
+   "l": "Unicornitermes gaerdesi",
+   "s": "unicornitermes-gaerdesi",
+   "t": "头壳宽 0.933–0.978 mm；",
+   "z": "盖尔德独角白蚁"
   },
   {
    "b": "genus",

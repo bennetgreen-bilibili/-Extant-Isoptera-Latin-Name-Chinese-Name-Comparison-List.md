@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1069,
+ "count": 1070,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -9337,14 +9337,15 @@
    "z": "兰棘白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker"
    ],
    "g": "planicapritermes",
    "l": "Planicapritermes longilabrum",
    "s": "planicapritermes-longilabrum",
-   "t": "胫节距 2:2:2；中足胫节无棘。",
+   "t": "后胫节长（HT）0.77（0.77–0.79）。前胫节密被长刚毛。后胫节长（HT）0.79（0.69–0.77）。",
    "z": "长唇平扭白蚁"
   },
   {
@@ -11319,15 +11320,14 @@
    "z": "尤鲁帕里螺旋白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "stolotermes",
    "l": "Stolotermes africanus",
    "s": "stolotermes-africanus",
-   "t": "跗节 4 节，无 arolium；跗节 4 节；",
+   "t": "胫节端距式 3:3:2；跗节 4 节；爪间无爪垫。后胫节长 0.88。",
    "z": "非洲胄白蚁"
   },
   {
@@ -11546,6 +11546,19 @@
    "s": "stylotermes-fontanellus",
    "t": "后足腿节十分粗大。",
    "z": "长囟杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes halumicus",
+   "s": "stylotermes-halumicus",
+   "t": "足股节粗壮，近卵形（米粒状），长为宽的 2 倍，短于胫节；胫节细长，基部周围具鳞状微结构；胫距式 3:2:2，跗节 3 节。后胫节长 0.91–1.15；后胫节长 0.56–0.82；足浅黄色（2.5Y 8/4），股节粗壮，长约宽的 3 倍，短于胫节；胫节细长，胫距式 3:2:2，跗节 3 节。后胫节长 0.28 mm；",
+   "z": "穿山甲杆白蚁"
   },
   {
    "b": "species",

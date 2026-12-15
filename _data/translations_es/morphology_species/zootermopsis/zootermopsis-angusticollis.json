@@ -1,5 +1,5 @@
 {
- "note": "Adaptada de la descripción original de Hagen (1858), que consta de un diagnóstico en latín y una descripción detallada en alemán; solo se describe el alado, no hay soldado ni obrero (el autor indica que solo vio adultos machos y hembras secos). Las medidas conservan la unidad original, mm. El OCR utilizado presenta algunas letras mal leídas (por ejemplo Rostroth=rostroth, Dornen y similares), que no afectaron a la lectura de los caracteres; las partes faltantes no se completaron con palabras inventadas.",
+ "note": "Adaptada de la descripción original de Hagen (1858), que consta de un diagnóstico en latín y una descripción detallada en alemán; solo se describe el alado, no hay soldado ni obrero (el autor indica que solo vio adultos machos y hembras secos). Las medidas conservan la unidad original, mm. El OCR utilizado presenta algunas letras mal leídas (por ejemplo Rostroth=rostroth, Dornen y similares), que no afectaron a la lectura de los caracteres; las partes faltantes no se completaron con palabras inventadas. Se han añadido caracteres diagnósticos basados en Thorne & Haverty (1989).",
  "sections": [
   {
    "label": "Alado",
@@ -8,6 +8,10 @@
   {
    "label": "Otros",
    "text": "El autor solo vio ejemplares machos y hembras secos, ningún soldado ni obrero. Localidad California (aproximadamente el asentamiento de Ross cerca de San Francisco), Museo de San Petersburgo; recolectado por Walker de la colección Hardwicke (Museo Británico); Luisiana, recolectado en 1851 por Ida Pfeiffer (Museo de Viena). El autor señala que esta especie es el pariente más próximo entre las termitas del ámbar y que era la única especie viviente del género Termopsis en aquel momento, y considera que el T. castaneus de Walker debe incluirse en esta especie. Se publicó con el nombre genérico Termopsis y ahora se sitúa en Zootermopsis."
+  },
+  {
+   "label": "Caracteres diagnósticos",
+   "text": "Según Thorne & Haverty (1989): todas las castas no soldado (larvas grandes, pseudergados, ninfas, reproductores neoténicos, alados y reproductores primarios) tienen 1 pequeño diente subsidiario en el borde anterior de la base del primer diente marginal de la mandíbula derecha; en esta especie el diente está ampliamente fusionado a la base del primer diente marginal, su ápice queda oculto por la fusión y el ángulo entre ambos es igual o mayor que 90°. El carácter se ve más claro en alados o individuos recién mudados y puede oscurecerse por desgaste. La cápsula cefálica del soldado es más ancha por detrás que por delante; la relación entre longitud mandibular y anchura cefálica es casi siempre menor que en Z. nevadensis. Los ángulos anterolaterales del pronoto son redondeados. El color del cuerpo y de las alas de los alados es generalmente más claro que en Z. nevadensis, y las alas suelen ser más largas y anchas. Corresponde al fenotipo de hidrocarburos II."
   }
  ]
 }

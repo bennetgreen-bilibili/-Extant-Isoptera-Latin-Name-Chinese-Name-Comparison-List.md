@@ -1,23 +1,33 @@
 {
-  "zh_name": "狭颈动白蚁",
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "全体锈红色，腹面较淡，口器染暗褐色；翅透明而带烟色，前缘脉锈红色。头中等大小、扁平、光滑、卵形，最宽处紧靠复眼后方；复眼小、略突出、卵形、位置很靠前；后头大、扩展、圆；额明显收窄，前角近直角而斜置，每侧有两个小凹，两眼之间另有一个较大的凹；单眼完全缺失。触角略长于头与前胸背板之和，细，27 节：第 1 节粗于其余各节，长为宽的约两倍，圆柱形；第 2 节长等于宽；第 3 节较短；其后数节较小、多少靠拢、球形；再后各节较大而呈球形；端节延长、较细、卵形。上唇方形、角圆，略超出黑色的上颚。前胸背板明显窄于头，平、光滑，宽约为长的两倍；前缘以浅弧凹入，前角呈直角而圆，两侧直，向后过渡为半圆形后缘；中纵缝几乎不可见，其两侧各有一条深达边缘的凹。腹短卵形；腹附器长而粗壮、圆锥形、5 节，基部 4 节短而成环状，末节长卵形。翅大而宽，约为体长的两倍；前缘几乎直，端部斜截，后缘圆；缘室宽、向端部扩大，具 10 条斜脉。量度：体连翅长 26 mm；体长 11 mm；翅展 46 mm。",
-      "es": "Todo el cuerpo ferrugíneo, más claro en la cara ventral, con las piezas bucales teñidas de pardo oscuro; alas hialinas con tinte ahumado y vena costal ferrugínea. Cabeza de tamaño mediano, aplanada, lisa y oval, más ancha inmediatamente por detrás de los ojos compuestos; ojos compuestos pequeños, algo salientes, ovales y situados muy adelante; occipucio grande, extendido y redondeado; frente claramente estrechada, con los ángulos anteriores casi rectos y oblicuos, dos pequeñas depresiones a cada lado y otra mayor entre los ojos; ocelos completamente ausentes. Antena algo más larga que la cabeza y el pronoto juntos, delgada, de 27 artejos: artejo 1 más grueso que los demás, de longitud aproximadamente el doble de su anchura, cilíndrico; artejo 2 de longitud igual a su anchura; artejo 3 más corto; los siguientes de menor tamaño, más o menos aproximados y globosos; los posteriores mayores y globosos; artejo terminal alargado, bastante delgado y oval. Labro cuadrado, con los ángulos redondeados, que sobrepasa ligeramente las mandíbulas negras. Pronoto claramente más estrecho que la cabeza, plano y liso, de anchura aproximadamente el doble de su longitud; margen anterior cóncavo en arco suave, ángulos anteriores rectos y redondeados, lados rectos que pasan gradualmente a un margen posterior semicircular; sutura media longitudinal casi invisible, con una depresión a cada lado que llega hasta el margen. Abdomen cortamente oval; apéndices abdominales largos y robustos, cónicos, de 5 artejos, con los 4 basales cortos y anulares y el terminal oval alargado."
-    },
-    {
-      "label": "其他",
-      "text": "作者仅见到干燥的雄、雌标本，未见兵蚁与工蚁。产地加利福尼亚（约当 Ross 于旧金山附近的居留地），彼得堡博物馆；Walker 采自 Hardwicke 集合（不列颠博物馆）；路易斯安那 1851 年由 Ida Pfeiffer 采集（维也纳博物馆）。作者指出该种在琥珀白蚁中最近缘，是当时 Termopsis 属唯一的现生种，并认为 Walker 的 T. castaneus 应归入此种。原文以 Termopsis 属名发表，现归 Zootermopsis。",
-      "es": "El autor sólo vio ejemplares secos macho y hembra, y no soldados ni obreras. Procedencia: California (aproximadamente la localidad de Ross cerca de San Francisco), Museo de San Petersburgo; ejemplares de Walker procedentes de la colección Hardwicke (Museo Británico); Luisiana, recolectados en 1851 por Ida Pfeiffer (Museo de Viena). El autor señala que la especie es la más afín entre los termes del ámbar y que era la única especie viviente del género Termopsis en aquel momento, y considera que el T. castaneus de Walker debe incluirse en esta especie. Publicada originalmente bajo el nombre genérico Termopsis, hoy se sitúa en Zootermopsis."
-    }
-  ],
-  "note": "据 Hagen (1858) 原始描述改写，原文以拉丁文诊断 + 德文详描；仅有翅成虫，未描述兵蚁与工蚁（作者注明只见到干燥的雌雄成虫）。量度保留原文单位 mm。所据 OCR 有少量字母错认（如 Rostroth=rostroth、Dornen 等），未影响特征判读；残缺处未补词。",
-  "sources": [
-    {
-      "id": "S0609",
-      "citation": "Hagen, H. A.; 1858. Monographie der Termiten. Linnaea Entomologica 12: 4-342.",
-      "locator": "p. 75—77"
-    }
-  ]
+ "zh_name": "狭颈动白蚁",
+ "sections": [
+  {
+   "label": "有翅成虫",
+   "text": "全体锈红色，腹面较淡，口器染暗褐色；翅透明而带烟色，前缘脉锈红色。头中等大小、扁平、光滑、卵形，最宽处紧靠复眼后方；复眼小、略突出、卵形、位置很靠前；后头大、扩展、圆；额明显收窄，前角近直角而斜置，每侧有两个小凹，两眼之间另有一个较大的凹；单眼完全缺失。触角略长于头与前胸背板之和，细，27 节：第 1 节粗于其余各节，长为宽的约两倍，圆柱形；第 2 节长等于宽；第 3 节较短；其后数节较小、多少靠拢、球形；再后各节较大而呈球形；端节延长、较细、卵形。上唇方形、角圆，略超出黑色的上颚。前胸背板明显窄于头，平、光滑，宽约为长的两倍；前缘以浅弧凹入，前角呈直角而圆，两侧直，向后过渡为半圆形后缘；中纵缝几乎不可见，其两侧各有一条深达边缘的凹。腹短卵形；腹附器长而粗壮、圆锥形、5 节，基部 4 节短而成环状，末节长卵形。翅大而宽，约为体长的两倍；前缘几乎直，端部斜截，后缘圆；缘室宽、向端部扩大，具 10 条斜脉。量度：体连翅长 26 mm；体长 11 mm；翅展 46 mm。",
+   "es": "Todo el cuerpo ferrugíneo, más claro en la cara ventral, con las piezas bucales teñidas de pardo oscuro; alas hialinas con tinte ahumado y vena costal ferrugínea. Cabeza de tamaño mediano, aplanada, lisa y oval, más ancha inmediatamente por detrás de los ojos compuestos; ojos compuestos pequeños, algo salientes, ovales y situados muy adelante; occipucio grande, extendido y redondeado; frente claramente estrechada, con los ángulos anteriores casi rectos y oblicuos, dos pequeñas depresiones a cada lado y otra mayor entre los ojos; ocelos completamente ausentes. Antena algo más larga que la cabeza y el pronoto juntos, delgada, de 27 artejos: artejo 1 más grueso que los demás, de longitud aproximadamente el doble de su anchura, cilíndrico; artejo 2 de longitud igual a su anchura; artejo 3 más corto; los siguientes de menor tamaño, más o menos aproximados y globosos; los posteriores mayores y globosos; artejo terminal alargado, bastante delgado y oval. Labro cuadrado, con los ángulos redondeados, que sobrepasa ligeramente las mandíbulas negras. Pronoto claramente más estrecho que la cabeza, plano y liso, de anchura aproximadamente el doble de su longitud; margen anterior cóncavo en arco suave, ángulos anteriores rectos y redondeados, lados rectos que pasan gradualmente a un margen posterior semicircular; sutura media longitudinal casi invisible, con una depresión a cada lado que llega hasta el margen. Abdomen cortamente oval; apéndices abdominales largos y robustos, cónicos, de 5 artejos, con los 4 basales cortos y anulares y el terminal oval alargado."
+  },
+  {
+   "label": "其他",
+   "text": "作者仅见到干燥的雄、雌标本，未见兵蚁与工蚁。产地加利福尼亚（约当 Ross 于旧金山附近的居留地），彼得堡博物馆；Walker 采自 Hardwicke 集合（不列颠博物馆）；路易斯安那 1851 年由 Ida Pfeiffer 采集（维也纳博物馆）。作者指出该种在琥珀白蚁中最近缘，是当时 Termopsis 属唯一的现生种，并认为 Walker 的 T. castaneus 应归入此种。原文以 Termopsis 属名发表，现归 Zootermopsis。",
+   "es": "El autor sólo vio ejemplares secos macho y hembra, y no soldados ni obreras. Procedencia: California (aproximadamente la localidad de Ross cerca de San Francisco), Museo de San Petersburgo; ejemplares de Walker procedentes de la colección Hardwicke (Museo Británico); Luisiana, recolectados en 1851 por Ida Pfeiffer (Museo de Viena). El autor señala que la especie es la más afín entre los termes del ámbar y que era la única especie viviente del género Termopsis en aquel momento, y considera que el T. castaneus de Walker debe incluirse en esta especie. Publicada originalmente bajo el nombre genérico Termopsis, hoy se sitúa en Zootermopsis."
+  },
+  {
+   "label": "鉴别要点",
+   "text": "据 Thorne & Haverty (1989)：非兵蚁品级（大幼蚁、拟工蚁、若虫、新成蚁、有翅成虫、原始繁殖蚁）右上颚第 1 缘齿基部前缘均具 1 枚小副齿；本种该副齿与第 1 缘齿基部宽融合，端部被融合部分遮蔽，两者交角等于或大于 90°。该特征在有翅成虫或刚蜕皮个体上最清晰，磨损可致模糊。兵蚁头壳后部较前部宽；上颚长与头宽之比几乎总是低于内华达动白蚁（Z. nevadensis）。前胸背板前侧角圆形。有翅成虫体色与翅色一般较 Z. nevadensis 浅，翅通常较长较宽。对应表皮烃表型 II。",
+   "es": "Según Thorne & Haverty (1989): todas las castas no soldado (larvas grandes, pseudergados, ninfas, reproductores neoténicos, alados y reproductores primarios) tienen 1 pequeño diente subsidiario en el borde anterior de la base del primer diente marginal de la mandíbula derecha; en esta especie el diente está ampliamente fusionado a la base del primer diente marginal, su ápice queda oculto por la fusión y el ángulo entre ambos es igual o mayor que 90°. El carácter se ve más claro en alados o individuos recién mudados y puede oscurecerse por desgaste. La cápsula cefálica del soldado es más ancha por detrás que por delante; la relación entre longitud mandibular y anchura cefálica es casi siempre menor que en Z. nevadensis. Los ángulos anterolaterales del pronoto son redondeados. El color del cuerpo y de las alas de los alados es generalmente más claro que en Z. nevadensis, y las alas suelen ser más largas y anchas. Corresponde al fenotipo de hidrocarburos II."
+  }
+ ],
+ "note": "据 Hagen (1858) 原始描述改写，原文以拉丁文诊断 + 德文详描；仅有翅成虫，未描述兵蚁与工蚁（作者注明只见到干燥的雌雄成虫）。量度保留原文单位 mm。所据 OCR 有少量字母错认（如 Rostroth=rostroth、Dornen 等），未影响特征判读；残缺处未补词。 鉴别要点据 Thorne & Haverty (1989) 增补。",
+ "sources": [
+  {
+   "id": "S0609",
+   "citation": "Hagen, H. A.; 1858. Monographie der Termiten. Linnaea Entomologica 12: 4-342.",
+   "locator": "p. 75—77"
+  },
+  {
+   "id": "S0848",
+   "citation": "Thorne B. L. & Haverty M. I. 1989. Accurate Identification of Zootermopsis Species (Isoptera: Termopsidae) Based on a Mandibular Character of Nonsoldier Castes. Annals of the Entomological Society of America 82(3): 262–266.",
+   "locator": "p. 262–263"
+  }
+ ]
 }

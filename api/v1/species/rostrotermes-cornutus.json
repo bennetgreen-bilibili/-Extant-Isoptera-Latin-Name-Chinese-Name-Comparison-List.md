@@ -31,7 +31,42 @@
  },
  "isTypeSpecies": true,
  "latin": "Rostrotermes cornutus",
- "morphology": {},
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "worker": {
+    "antennae": [
+     "触角 14–15 节。"
+    ],
+    "head": [
+     "头壳宽 1.162–1.252 mm；"
+    ],
+    "measurements": [
+     "头壳宽 1.162–1.252 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "工蚁头壳卵形、圆梯形或半椭圆形，最宽处偏前；",
+   "触角 14 或 15 节；",
+   "前足基节叶突有 3 枚以上粗刺状刚毛；",
+   "前足胫节端距 3 枚，第 3 枚退化；",
+   "中、后足胫节端距各 2 枚；",
+   "左颚端齿远长于第 1 缘齿，第 1 缘齿前缘较长，第 3 缘齿完全发育，第 4 缘齿清晰可见；",
+   "右颚第 2 缘齿退化；",
+   "臼板无横脊。",
+   "外形与 Jugositermes 相似，但肠瓣骨化构造差异很大。"
+  ],
+  "genus": "rostrotermes",
+  "latin": "Rostrotermes cornutus",
+  "source": {
+   "citation": "Sands W. A. 1998. The identification of worker castes of termite genera from soils of Africa and the Middle East. Wallingford: CAB International.",
+   "id": "S0847",
+   "locator": "pp. 135–137（Rostrotermes，worker，figs. 374–381，pl. 4: fig. 4）"
+  },
+  "status": "ok",
+  "zh": "具角突吻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/rostrotermes-cornutus/",
  "rank": "species",
  "subspecies": [],

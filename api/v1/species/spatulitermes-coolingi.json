@@ -31,7 +31,45 @@
  },
  "isTypeSpecies": true,
  "latin": "Spatulitermes coolingi",
- "morphology": {},
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "worker": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "head": [
+     "头壳宽 0.736–0.823 mm；"
+    ],
+    "measurements": [
+     "头壳宽 0.736–0.823 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "工蚁头壳卵形、圆梯形或半椭圆形，最宽处偏前；",
+   "刚毛稀疏、排列规则而对称；",
+   "囟为淡色斑或缺失；",
+   "无眼与单眼；",
+   "触角 14 节；",
+   "后唇基后缘弓形，明显或强烈膨大，长度超过两颊铰合处宽度的一半；",
+   "前胸背板前缘凸、全缘或具狭凹缺，外角圆；",
+   "前足基节圆锥形，无显著刺状刚毛；",
+   "各足胫节端距 2 枚；",
+   "尾须 2 节，外尾须明显长于内尾须，可达其 2 倍；",
+   "左颚端齿远长于第 1 缘齿，第 3 缘齿完全发育，第 4 缘齿位于缺刻中或缩入；",
+   "右颚第 2 缘齿退化；"
+  ],
+  "genus": "spatulitermes",
+  "latin": "Spatulitermes coolingi",
+  "source": {
+   "citation": "Sands W. A. 1998. The identification of worker castes of termite genera from soils of Africa and the Middle East. Wallingford: CAB International.",
+   "id": "S0847",
+   "locator": "pp. 290–292（Spatulitermes，worker，figs. 1472–1487，pl. 18: fig. 2）"
+  },
+  "status": "ok",
+  "zh": "库林匙白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/spatulitermes-coolingi/",
  "rank": "species",
  "subspecies": [],

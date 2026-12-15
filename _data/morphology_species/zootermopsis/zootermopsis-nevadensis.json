@@ -1,0 +1,22 @@
+{
+ "zh_name": "内华达动白蚁",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "据 Thorne & Haverty (1989)：右上颚第 1 缘齿基部的小副齿较游离，端部呈明显尖突且完全可见；副齿与第 1 缘齿的交角远小于 90°。该特征适用于所有具硬化上颚的非兵蚁品级（大幼蚁、拟工蚁、若虫、新成蚁、有翅成虫、原始繁殖蚁），在有翅成虫或刚蜕皮个体上最清晰。兵蚁头壳两侧近平行（Z. angusticollis 头壳后部较前部宽）；上颚长与头宽之比几乎总是高于 Z. angusticollis。前胸背板前侧角圆形。有翅成虫体色与翅色一般较 Z. angusticollis 深，翅通常较短较窄。对应表皮烃表型 I 与 III；两表型在形态上不可区分（Haverty & Thorne 1989）。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0848",
+   "citation": "Thorne B. L. & Haverty M. I. 1989. Accurate Identification of Zootermopsis Species (Isoptera: Termopsidae) Based on a Mandibular Character of Nonsoldier Castes. Annals of the Entomological Society of America 82(3): 262–266.",
+   "locator": "p. 262–263"
+  },
+  {
+   "id": "S0851",
+   "citation": "Haverty M. I. & Thorne B. L. 1989. Agonistic behavior correlated with hydrocarbon phenotypes in dampwood termites, Zootermopsis (Isoptera: Termopsidae). Journal of Insect Behavior 2(4): 523–543.",
+   "locator": "p. 523–524, 540"
+  }
+ ],
+ "note": "据 Thorne & Haverty (1989) 的种间鉴别要点；原始有翅成虫描述不在该文献中，故本条不列完整形态描述。指名亚种（Z. n. nevadensis，表皮烃表型 I）与纳丁亚种（Z. n. nuttingi，表型 III）在形态上不可区分（Haverty & Thorne 1989）。"
+}

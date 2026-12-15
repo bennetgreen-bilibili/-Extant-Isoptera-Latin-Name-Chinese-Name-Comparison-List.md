@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 845,
+    "count": 850,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-15T03:02:17+08:00",
+    "updated": "2026-12-15T13:54:05+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -18887,24 +18887,24 @@
       "reliability": "peer_reviewed",
       "canonical_key": "doi:10.1093/aesa/sax034",
       "file_path": "_unpublished/文库/10.1093-aesa-sax034",
-      "chars": 794,
-      "retrieved_via": "文库（text）",
-      "accessed": "2026-11-20T02:57:53+08:00",
-      "notes": "全文存于 _unpublished/文库/10.1093-aesa-sax034（794 字符），抽取：text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "chars": 58946,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T13:54:05+08:00",
+      "notes": "全文存于 _unpublished/文库/10.1093-aesa-sax034（14 页，58946 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "10.1093-aesa-sax034",
         "manifest": "_unpublished/文库/manifest.json",
-        "generated": "2026-11-20T02:57:53",
+        "generated": "2026-12-15T13:43:25",
         "chunks": [
           {
-            "chunk": "full",
-            "txt": "_unpublished/文库/10.1093-aesa-sax034/full.txt",
-            "chars": 794,
-            "paragraphs": 1,
+            "chunk": "0001-0014",
+            "txt": "_unpublished/文库/10.1093-aesa-sax034/0001-0014.txt",
+            "chars": 58946,
+            "paragraphs": 580,
             "table_rows": 0,
-            "source_file": "/home/runner/work/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md/_tmp/fulltext/10.1093_aesa_sax034-abstract.txt",
-            "sha256": "18c60c1acbd89ad1af23c6bce4a87eae96c3e1f5a81ac8027a97965c371ab5d8",
-            "bytes": 794
+            "source_file": "C:\\Users\\32304\\Downloads\\liang2017.pdf",
+            "sha256": "c6fff2dca7e3eeb51d163de14c8c46cc37f4c9c238ccb2f0e212cda3a359c641",
+            "bytes": 59204
           }
         ]
       },
@@ -18918,7 +18918,10 @@
       "lang": "en",
       "doi": "10.1093/aesa/sax034",
       "used_in": [
-        "_data/taxon_literature.json"
+        "_data/morphology_species/stylotermes/stylotermes-halumicus.json",
+        "_data/taxon_literature.json",
+        "_data/translations_en/morphology_species/stylotermes/stylotermes-halumicus.json",
+        "_data/translations_es/morphology_species/stylotermes/stylotermes-halumicus.json"
       ],
       "evidence": [
         {
@@ -18935,6 +18938,96 @@
           "quote": "The present study reports the first discovery of the Stylotermitidae family in Taiwan.",
           "locator": "摘要",
           "note": "支撑：本文首次报道在台湾发现 Stylotermitidae。"
+        },
+        {
+          "quote": "Tibial spurs formula of the three genera of Stylotermitidae, Stylotermes, Parastylotermes, and Prostylotermes, are 3:2:2, 2:2:2, and 2:2:2,",
+          "locator": "p. 363",
+          "note": "支撑：杆白蚁属胫距式 3:2:2，近缘属 2:2:2。"
+        },
+        {
+          "quote": "Antennae segments of Stylotermes, Parastylotermes, and Prostylotermes are 18-22, 16-17, and 17, respectively.",
+          "locator": "p. 364",
+          "note": "支撑：有翅成虫触角节数属间区别（杆白蚁属 18–22 节）。"
+        },
+        {
+          "quote": "HOLOTYPE: a soldier collected at TAIWAN: Taitung Co.: Luanshan: 22.9139 N, 121.1839 E; 605 m; 3-IX-2014; W.-R. Liang (TW5080), deposited in NMNS. PARATYPE: a female winged imago collected at TAIWAN: Pingtung Co.: Lide: 22.0193 N, 120.8618 E; 208 m; 4-VII-2009 14-VII-2009; by flight interception trap; M.-L. Jeng and T.-R. Chen, deposited in NMNS. 7 soldiers; the same colony as Holotype (TW5080), deposited in NCHU.",
+          "locator": "p. 364",
+          "note": "支撑：正模兵蚁与雌性有翅成虫副模产地、采集信息及同巢兵蚁。"
+        },
+        {
+          "quote": "as Holotype; 13-XI-2015; H.-F. Li, C.-I. Chiu, and W.-R. Liang (TW5238), deposited in NCHU.",
+          "locator": "p. 365",
+          "note": "支撑：补充兵蚁材料（TW5238）采集信息。"
+        },
+        {
+          "quote": "Descriptions were based on one single winged imago. Head capsule moderate reddish brown (10R 3/6). Head (Fig. 2) oval, length of head longer than broad. Epicranial suture invisible. Capsule covered with several setae. Antennae (Fig. 2B) with 17 segments; first and second sparsely hairy, the others hairy; first thickest, broadest at apex; second cylindrical, shorter than first; third the shortest; 4th to 10th moniliform, 11th to the second-last antennomere turbinate, gradually increase in length to apex; the last antennomere elongate oval.",
+          "locator": "p. 365",
+          "note": "支撑：有翅成虫仅据 1 头；头卵形、头盖缝不可见、触角 17 节及各节形态。"
+        },
+        {
+          "quote": "Pronotum (Fig. 3) moderate orange (5YR 6/8), broadest at middle, anterior margin middle notched; lateral margin converging posteriorly; posteriorly margin concave, covered with 10–20 long setae and 20–40 short setae; entire margin fringe with 30–40 long setae. Abdomen (Fig. 2A) oblong, hairy. Leg (Fig. 3) pale yellow (2.5Y 8/4), femur stout, length about three times as width, shorter than tibia. Tibia slender, tibial spurs formula 3:2:2, tarsi 3-jointed. Forewing scale with about 20–30 setae; membrane without hairs (Fig. 4A). Forewing scale about two times wider than hindwing scale, forewing scale overlapping the base of hindwing scale (Fig. 2A); costa and radius sclerotic, close to each other, and connect by small veinlets. Median and cubitus running parallel to each other. Cubitus with 22 branches.",
+          "locator": "p. 365–366",
+          "note": "支撑：前胸背板形状与毛被、足、翅鳞及翅脉特征。"
+        },
+        {
+          "quote": "body length 5.42 mm; maximum head length 1.38 mm; maximum head width 1.30 mm; head height 0.82 mm; labrum length 0.32 mm; labrum width 0.39 mm; pronotum length 0.63 mm; pronotum middle length 0.56 mm; pronotum width 1.06 mm; forewing length 7.80 mm; hindwing length 7.47 mm; hind femur length 0.82 mm; hind femur width 0.28 mm; hind tibia length 0.28 mm; maximum compound eye diameter 0.36 mm; minimum compound eye diameter 0.33 mm; maximum ocellus diameter 0.15 mm; minimum ocellus diameter 0.08 mm; minimum eye-ocellus distance 0.05 mm; distance between compound eye to head capsule margin 0.10 mm.",
+          "locator": "p. 367",
+          "note": "支撑：有翅成虫量度；原文后胫节长印作 0.28 mm。"
+        },
+        {
+          "quote": "Head capsule moderate orange (5YR 6/8), paler posteriorly. Head (Fig. 5) rectangular, flat, length longer than broad. Sides almost parallel. Capsule cover with dense short setae (< 0.15 mm) and several long setae (> 0.2 mm). Coronal suture invisible with frontal suture obscure. Postmentum (Fig. 5B) long, broad anteriorly, narrow in the middle, anterior broader part bilobed laterally, posterior lobe wider than anterior lobe, pilosity greater anteriorly.",
+          "locator": "p. 367",
+          "note": "支撑：兵蚁头壳形状、毛被、后颏形态。"
+        },
+        {
+          "quote": "Fontanelle whitish, nearly oval (Fig. 5G) or oblong (Fig. 5H), located at anterior to middle of capsule. Two pits on the juncture of postclypeus and frons (Fig. 5D–F). Mandible (Fig. 6A and B) long, stout, incurved apically, with 20–30 short setae on the dorsal surface of the base (Fig. 6C). Inner margin of mandible with several tiny crenulations (Fig. 6D). Left mandible with one denticle bellows middle. Right mandible with one denticle near the base.",
+          "locator": "p. 367",
+          "note": "支撑：囟门、交界处 2 凹坑、上颚形态与齿突。"
+        },
+        {
+          "quote": "Pronotum (Fig. 8) trapezoid, width 1.5 times longer than length, narrower than width of head. Anterior margin emarginate, antelateral corner broad and rounded, lateral margin converging posteriorly, posterior margin slightly concave in the middle. Pilosity, pronotum covered with 50–70 setae (0.25–0.03 mm in length), except anterior to middle of central area glabrous; entire margin fringe with 60–80 long setae.",
+          "locator": "p. 368",
+          "note": "支撑：兵蚁前胸背板形状与毛被（50–70 根刚毛、中央区前部无毛、边缘 60–80 根）。"
+        },
+        {
+          "quote": "Head capsule moderate orange yellow (10YR 8/8), subcircular, length of head to tip of labrum longer than width (Fig. 11A). Capsule cover with dense short setae (< 0.05 mm) and several long setae (> 0.1 mm). Antennae with 14–16 segments, first and second sparsely hairy, third and fourth with no setae, the others hairy",
+          "locator": "p. 368",
+          "note": "支撑：工蚁头壳与触角描述（14–16 节）。"
+        },
+        {
+          "quote": "Pleural processes of mesonotum and metanotum much rounded and sclerotic in large worker (Fig. 9B), and much prominent and weakly sclerotic in small worker (Fig. 9C); those on mesonotum were smaller than those on metanotum.",
+          "locator": "p. 368",
+          "note": "支撑：大、小工蚁胸背板侧突差异。"
+        },
+        {
+          "quote": "Left mandible with apical tooth large, first marginal tooth triangular, smaller than apical tooth, second marginal tooth the smallest, third marginal tooth triangular, directed backward, as large as apical tooth, molar tooth the largest. Right mandible with apical tooth large, first marginal tooth vestigial, the smallest, second marginal tooth smaller than apical tooth, third marginal tooth bladelike, the largest, molar tooth smaller than third marginal tooth.",
+          "locator": "p. 368",
+          "note": "支撑：工蚁左、右上颚齿系。"
+        },
+        {
+          "quote": "Nymph body whitish and unsclerotic. Pleural processes of mesonotum and metanotum distinctly prominent, the former was smaller than latter; pleural processes of mesonotum rounded; pleural processes of metanotum pointed and slightly bent posteriorly (Fig. 9D).",
+          "locator": "p. 368",
+          "note": "支撑：幼蚁（原文 Larva/Nymph）胸背板侧突。"
+        },
+        {
+          "quote": "Winged imagos of 10 species have been described. Winged imago of S. halumicus has 17 antennae segments, while 16 segments in S. bengalensis and S. wuyinicus, 20–22 segments in S. faveolus, and 18–19 segments in S. fletcheri. The head length of S. halumicus is longer than its width, but the head width of S. bengalensis, S. dunensis, S. faveolus, S. fletcheri, S. minutus, and S. sinensis are longer than its length.",
+          "locator": "p. 369",
+          "note": "支撑：有翅成虫与已知 10 种的触角节数、头长宽比较。"
+        },
+        {
+          "quote": "suture of S. bengalensis, S. choui, S. faveolus, and S. wuyinicus are visible. The pronotum of S. halumicus with middle line, but S. changtingensis absent. The cubitus of S. halumicus with 22 branches, but S. tsaii only with 16 branches. Description of S. jinyunicus is too brief to compare with S. halumicus.",
+          "locator": "p. 370",
+          "note": "支撑：有翅成虫头盖缝、前胸背板中线及肘脉分支数比较。"
+        },
+        {
+          "quote": "The result of the morphometrics comparison (Fig. 13) showed only 11 of 44 Stylotermes species were not differentiable from the Taiwanese sample, but it can be further distinguished with these 11 species based on five qualitative characters: eye, setae of labrum, setae of pronotum, shape of head capsule, and shape of mandible.",
+          "locator": "p. 369",
+          "note": "支撑：兵蚁 44 种量度比较后仅 11 种不可区分，并列出 5 个定性特征。"
+        },
+        {
+          "quote": "Based on the original descriptions and morphological figures, the eye of S. halumicus vestigial, but the eye of S. chengduensis, S. dunensis, and S. triplanus are present. Five to ten short setae and four long setae on the central area of labrum of S. halumicus, which is different from S. angustignathus with seven to eight short setae and S. valvules with two long setae and two short setae.",
+          "locator": "p. 369",
+          "note": "支撑：兵蚁复眼与上唇刚毛的比较特征。"
         }
       ],
       "id": "S0250"
@@ -53605,6 +53698,693 @@
         }
       ],
       "id": "S0846"
+    },
+    {
+      "title": "The identification of worker castes of termite genera from soils of Africa and the Middle East",
+      "source_type": "book",
+      "reliability": "reference",
+      "canonical_key": "library:sands1998-worker-castes",
+      "file_path": "_unpublished/文库/sands1998-worker-castes",
+      "chars": 1439425,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T13:33:06+08:00",
+      "notes": "全文存于 _unpublished/文库/sands1998-worker-castes（520 页，1439425 字符），抽取：pdf-text；文本由原书 DOCX/PDF 抽取或 OCR 而来，不是原书：拉丁学名、性别词尾、图注可能损坏，正式引用前须核对纸本或原书 PDF；Internet Archive 扫描批注本（含 OCR 文字层）；为非洲与中东土壤栖息白蚁属的工蚁分群检索与属征专著。作者仅依据工蚁（worker caste）描述，本书不含兵蚁、有翅成虫描述；部分属列出大工蚁/小工蚁。",
+      "library": {
+        "book": "sands1998-worker-castes",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T13:23:51",
+        "chunks": [
+          {
+            "chunk": "0001-0200",
+            "txt": "_unpublished/文库/sands1998-worker-castes/0001-0200.txt",
+            "chars": 761947,
+            "paragraphs": 9623,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\sands1998.pdf",
+            "sha256": "10faa03c05a8e377e2c79c0f88e78657a7ac7dc373fc9a57d053804ac982a8c9",
+            "bytes": 763307
+          },
+          {
+            "chunk": "0201-0400",
+            "txt": "_unpublished/文库/sands1998-worker-castes/0201-0400.txt",
+            "chars": 587888,
+            "paragraphs": 7821,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\sands1998.pdf",
+            "sha256": "8457cf601d50e42a2299a9905934846b6f49c219819e133e0cd30cdfa1aca611",
+            "bytes": 588877
+          },
+          {
+            "chunk": "0401-0520",
+            "txt": "_unpublished/文库/sands1998-worker-castes/0401-0520.txt",
+            "chars": 89590,
+            "paragraphs": 2169,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Documents\\GitHub\\-Extant-Isoptera-Latin-Name-Chinese-Name-Comparison-List.md\\_tmp\\sands1998.pdf",
+            "sha256": "20763bda101945f23a6e8989fe20c760f3d1f20fc58d78fd9cea86694341ae08",
+            "bytes": 89805
+          }
+        ]
+      },
+      "authors": [
+        "Sands, W. A."
+      ],
+      "year": 1998,
+      "publisher": "CAB International",
+      "lang": "en",
+      "license": "unknown",
+      "used_in": [
+        "_data/morphology_genera/coxotermes.json",
+        "_data/morphology_genera/labidotermes.json",
+        "_data/morphology_genera/megaprotermes.json",
+        "_data/morphology_genera/microhodotermes.json",
+        "_data/morphology_genera/ovambotermes.json",
+        "_data/morphology_genera/rostrotermes.json",
+        "_data/morphology_genera/skatitermes.json",
+        "_data/morphology_genera/spatulitermes.json",
+        "_data/morphology_genera/trichotermes.json",
+        "_data/morphology_genera/unicornitermes.json",
+        "_data/translations_en/morphology_genera/coxotermes.json",
+        "_data/translations_en/morphology_genera/labidotermes.json",
+        "_data/translations_en/morphology_genera/megaprotermes.json",
+        "_data/translations_en/morphology_genera/microhodotermes.json",
+        "_data/translations_en/morphology_genera/ovambotermes.json",
+        "_data/translations_en/morphology_genera/rostrotermes.json",
+        "_data/translations_en/morphology_genera/skatitermes.json",
+        "_data/translations_en/morphology_genera/spatulitermes.json",
+        "_data/translations_en/morphology_genera/trichotermes.json",
+        "_data/translations_en/morphology_genera/unicornitermes.json",
+        "_data/translations_es/morphology_genera/coxotermes.json",
+        "_data/translations_es/morphology_genera/labidotermes.json",
+        "_data/translations_es/morphology_genera/megaprotermes.json",
+        "_data/translations_es/morphology_genera/microhodotermes.json",
+        "_data/translations_es/morphology_genera/ovambotermes.json",
+        "_data/translations_es/morphology_genera/rostrotermes.json",
+        "_data/translations_es/morphology_genera/skatitermes.json",
+        "_data/translations_es/morphology_genera/spatulitermes.json",
+        "_data/translations_es/morphology_genera/trichotermes.json",
+        "_data/translations_es/morphology_genera/unicornitermes.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Head capsule rounded trapezoid or hemi-ellipsoid, widest in front or parallel-sided, rounded behind, setae sparse, randomly scattered",
+          "locator": "p. 62 / 0001-0200.txt",
+          "note": "Microhodotermes 大工蚁头壳最宽处偏前（或两侧平行、后部圆）"
+        },
+        {
+          "quote": "fore tibial apical spurs numbering three, third well developed, at least half the size of the others, mid-tibial apical spurs numbering three or four or more, hind tibial spurs numbering three; tarsi viewed from above four-segmented, tarsal arolium ab- sent. Abdominal cerci with more than two segments, abdominal styli prominent on ninth sternite, at least as large as cerci.",
+          "locator": "p. 62 / 0001-0200.txt",
+          "note": "前/中/后足胫节端距数、尾须多于 2 节、第 9 腹板腹刺显著"
+        },
+        {
+          "quote": "Head capsule width 2.939-3.467 mm (mean 3.157, sD 0.251)",
+          "locator": "p. 63 / 0001-0200.txt",
+          "note": "大工蚁头壳宽量度"
+        },
+        {
+          "quote": "Head capsule parallel-sided, rounded behind, setae numerous but not dense, randomly scattered; epicranial suture absent, fontanelle present as pale spot. Compound eyes and ocelli absent. Postclypeus with posterior margin markedly bowed, distinct with suture, clearly inflated; labrum profile weakly curved, not inflated, coloration with well-defined darker transverse band.",
+          "locator": "p. 96 / 0001-0200.txt",
+          "note": "Megaprotermes 大工蚁头壳两侧平行、后部圆；上唇横带"
+        },
+        {
+          "quote": "fore tibial apical spurs numbering three, third well developed, at least half the size of the others; middle and hind tibiae with scattered prominent setae among shorter ones, apical spurs numbering two; tarsi viewed from above four-segmented, tarsal arolium absent. Abdominal cerci with two segments, outer not much longer than inner, abdominal styli present on ninth sternite, smaller than cerci.",
+          "locator": "p. 96 / 0001-0200.txt",
+          "note": "前足端距 3、中后足端距 2；尾须 2 节，腹刺小于尾须"
+        },
+        {
+          "quote": "Megaprotermes Ruelle 1978 (SMALLEST WORKERS) [differences from largest workers] Figs 218-229 Head capsule and antennal flagellum pale yellow or yellow; pronotum, legs and abdominal tergites yellow-white. Head capsule circular or oval. Left mandible, apical tooth roughly equal in prominence to first marginal.",
+          "locator": "p. 97 / 0001-0200.txt",
+          "note": "Megaprotermes 小工蚁头壳圆形或卵形，左颚端齿与第 1 缘齿约等大"
+        },
+        {
+          "quote": "Head capsule pale yellow-brown or yellow-brown; antennal flagellum yellow- brown to brown; pronotum and legs yellow or pale yellow-brown; abdominal tergites pale yellow.",
+          "locator": "p. 112 / 0001-0200.txt",
+          "note": "Labidotermes 头壳与体色"
+        },
+        {
+          "quote": "Head capsule circular, setae sparse, randomly scattered; epicranial suture present or absent",
+          "locator": "p. 112 / 0001-0200.txt",
+          "note": "Labidotermes 工蚁头壳圆形（不是卵形）"
+        },
+        {
+          "quote": "fore tibial apical spurs numbering three, third well developed, at least half the size of the others; middle and hind tibiae with scattered prominent setae among shorter ones, mid- and hind tibial apical spurs numbering two; tarsi viewed from above four-seg- mented, tarsal arolium absent. Abdominal cerci with two segments, outer not much longer than inner, abdominal styli absent.",
+          "locator": "p. 112 / 0001-0200.txt",
+          "note": "前足端距 3；中、后足胫节端距各 2；腹刺缺失"
+        },
+        {
+          "quote": "In their description of this genus, Deligne and Pasteels (1969) refer to major and minor worker castes, being females and males respectively, but although they show a bimodal histogram, no actual measurements are published. The material available for the present study was insufficient to make such a distinction.",
+          "locator": "p. 114 / 0001-0200.txt",
+          "note": "Labidotermes 的大/小工蚁之分只有未发表直方图，量度未发表，材料不足以区分"
+        },
+        {
+          "quote": "No description of the nest was given, but the collections were said to have been made in a black wattle plantation in savannah. The new species, if correctly assigned to this genus, are from forest areas. The samples were nearly all collected during one ecological sampling period when the species appeared abundant. On a further occasion in the same area it was sought in vain, only to reappear later. What significance this may have for the foraging behaviour of the genus is not yet clear. The genus appears to be a soil feeder of no economic significance.",
+          "locator": "p. 114 / 0001-0200.txt",
+          "note": "Labidotermes 采集于稀树草原黑荆种植园；新种来自森林；土壤取食者、无经济重要性"
+        },
+        {
+          "quote": "fore tibial apical spurs numbering two;",
+          "locator": "p. 127 / 0001-0200.txt",
+          "note": "Coxotermes 前足胫节端距 2 枚，中、后足端距亦为 2 枚"
+        },
+        {
+          "quote": "Enteric valve armature mainly everted through valve into pouch of third proctodeal segment, valve ridges sclerotized, ridges in position numbers 1 and 3 distally dilated beyond valve opening by three or more times width in lumen, positions 2 and 4 elongated well beyond valve opening, all ridges with very elongated spines, those on ridges 1 and 3 numbering 10-20, 1-9 on 2 and 4, largest spines absent from proximal and mesal thirds, present in distal thirds, pectinate and spatulate;",
+          "locator": "p. 128 / 0001-0200.txt",
+          "note": "Coxotermes 肠瓣脊 1、3 膨大，2、4 延长，刺数 10–20 与 1–9，最大刺位于远端三分之一，栉状至匙状"
+        },
+        {
+          "quote": "Coxotermes appears to be an inhabitant of forest zones in West Africa, where its nest systems are most commonly associated with the mounds of Cubitermes, live or dead. The chambers and connecting galleries are lined with faecal soil having the characteristic ‘shagreened’ patterned surface found in all these related genera to a greater or lesser extent. The nest systems are most often beneath the mounds, but may also penetrate the matrix; galleries and chambers have also been found away from mounds in soil sampling pits. Little else is known about the biology except that the genus appears to be a soil feeder of no economic significance.",
+          "locator": "p. 129 / 0001-0200.txt",
+          "note": "Coxotermes 西非森林，与 Cubitermes（活或死）巢丘相关，土壤取食者，无经济重要性"
+        },
+        {
+          "quote": "Head capsule oval or hemi-ellipsoid, widest in front",
+          "locator": "p. 131 / 0001-0200.txt",
+          "note": "Trichotermes 头壳最宽处偏前"
+        },
+        {
+          "quote": "fore tibial apical spurs numbering three, third much smaller than the other two, middle and hind tibiae with scattered prominent setae among shorter ones, apical spurs numbering two, but middle tibiae with one or two sub-apical spurs externally;",
+          "locator": "p. 131 / 0001-0200.txt",
+          "note": "前足端距 3、第 3 枚远小；中后足端距 2；中足外侧另具 1–2 枚亚端距"
+        },
+        {
+          "quote": "Abdominal cerci with two segments, outer distinctly longer up to twice length of inner, abdominal styli absent.",
+          "locator": "p. 132 / 0001-0200.txt",
+          "note": "尾须 2 节，外尾须长可达内尾须 2 倍；腹刺缺失"
+        },
+        {
+          "quote": "Material and species examined T. villifrons Sjoestedt, 1924: Congo (Brazzaville), Mayombe.",
+          "locator": "p. 133 / 0001-0200.txt",
+          "note": "Trichotermes 记录种 T. villifrons 产于刚果（布拉柴维尔）马永贝"
+        },
+        {
+          "quote": "Head capsule oval or rounded trapezoid or hemi-ellipsoid, widest in front",
+          "locator": "p. 135 / 0001-0200.txt",
+          "note": "Rostrotermes 头壳最宽处偏前"
+        },
+        {
+          "quote": "Enteric valve armature mainly everted through valve into pouch of third proctodeal segment, valve ridges sclerotized, elongated well beyond valve opening, main armature with very elongated curved or hooked, but still evenly tapered, spines, those on ridges 1 and 2 numbering 10-20, on 3 and 4 number- ing one to nine, largest spines absent from proximal and distal thirds, present in mesal thirds;",
+          "locator": "p. 136 / 0001-0200.txt",
+          "note": "Rostrotermes 肠瓣脊上刺：脊 1、2 有 10–20 枚，3、4 有 1–9 枚；最大刺仅在远端与近端三分之一之间（中段）"
+        },
+        {
+          "quote": "Material and species examined R. cornutus Grasse, 1943: Ivory Coast, Mt. Nimba, Yale, Dakpadou Forest; Liberia, Buchanan; Sierra Leone, Kenema.",
+          "locator": "p. 137 / 0001-0200.txt",
+          "note": "Rostrotermes 记录种 R. cornutus 分布"
+        },
+        {
+          "quote": "Rostrotermes appears to be an inhabitant of forest and moist savannah zones in West Africa to the west of the Dahomey Gap, where it seems to fill a similar role to Jugositermes to the east. The chambers and connecting galleries of its nests are lined with faecal soil having the characteristic ‘shagreened’ patterned surface found in all these related genera to a greater or lesser extent. The nest systems are most often beneath the mounds of other soil-feeding genera",
+          "locator": "p. 137 / 0001-0200.txt",
+          "note": "Rostrotermes 西非森林与湿润稀树草原；土壤取食相关"
+        },
+        {
+          "quote": "Head capsule circular, oval, or rounded trapezoid or hemi-ellipsoid, widest in front",
+          "locator": "p. 137 / 0001-0200.txt",
+          "note": "Skatitermes 头壳最宽处偏前"
+        },
+        {
+          "quote": "middle and hind tibiae with scattered prominent setae among shorter ones, apical spurs numbering two;",
+          "locator": "p. 138 / 0001-0200.txt",
+          "note": "Skatitermes 中、后足胫节端距各 2 枚"
+        },
+        {
+          "quote": "Material and species examined S. psammophbilus Coaton, 1971: South West Africa, Gobabis-Epukiro; S. watti Coaton, 1971: South West Africa, Rundu-Grootfontein.",
+          "locator": "p. 139 / 0001-0200.txt",
+          "note": "Skatitermes 记录种及产地（OCR 作 S. psammophbilus，即 S. psammophilus）"
+        },
+        {
+          "quote": "The nests of Skatitermes were described by Coaton (1971) as subterranean collections of irregular chambers and alveoli in a relatively massive matrix, lined with darker material probably of faecal origin. Flattened horizontal chambers about 15 cm below the soil surface were connected by galleries to the main nest and to the surface to allow emergence for night foraging for vegetable litter such as leaves, twigs, grass fragments and ungulate dung. These materials were _carried below to be stored in the flattened chambers. The nests of S. psam- mophbilus were most often found within the mounds of Trinervitermes or Amitermes.",
+          "locator": "p. 139 / 0001-0200.txt",
+          "note": "Skatitermes 地下巢、夜间觅食、常位于 Trinervitermes 或 Amitermes 巢丘内"
+        },
+        {
+          "quote": "Head capsule oval, setae sparse, randomly scattered, epicranial suture absent, fontanelle present as pale spot.",
+          "locator": "p. 215 / 0201-0400.txt",
+          "note": "Ovambotermes 工蚁头壳卵形"
+        },
+        {
+          "quote": "mid-tibial apical spurs numbering two, but with one or two extra sub-apical spurs externally, hind tibial spurs numbering two;",
+          "locator": "p. 215 / 0201-0400.txt",
+          "note": "Ovambotermes 中足端距 2 枚另具 1–2 枚亚端距；后足胫节端距 2 枚"
+        },
+        {
+          "quote": "Abdominal cerci with two segments, outer not much longer than inner, abdominal styli present on ninth sternite, smaller than cerci.",
+          "locator": "p. 215 / 0201-0400.txt",
+          "note": "Ovambotermes 尾须 2 节；第 9 腹板具腹刺、小于尾须"
+        },
+        {
+          "quote": "Head capsule width 0.735-0.799 mm (mean 0.761, sp 0.016) Postclypeus width 0.396-0.436 mm (mean 0.411, sp 0.012)",
+          "locator": "p. 216 / 0201-0400.txt",
+          "note": "Ovambotermes 头壳宽与后唇基宽量度"
+        },
+        {
+          "quote": "Left mandible index 1.059-1.311 (mean 1.191)",
+          "locator": "p. 217 / 0201-0400.txt",
+          "note": "Ovambotermes 左颚指数量度（补充 pp.215–217 首句量度）"
+        },
+        {
+          "quote": "Material and species examined O. silvaticus Coaton, 1971: South West Africa, Rundu-Grootfontein, Kuring Kuru-Rundu; Zambia, Namwela.",
+          "locator": "p. 217 / 0201-0400.txt",
+          "note": "Ovambotermes 材质/物种名作 O. silvaticus，产地西南非洲与赞比亚"
+        },
+        {
+          "quote": "Biology, economic status Coaton (1971) describes the nest of Ovambotermes sylvaticus as a loose aggregation of black flattened elliptical faecal carton cells connected by small openings and galleries, found under logs in sand. He states that the species is confined to northern Kalahari woodlands and forest-savannah on sandy soils, disappearing where soils become heavier with clay. Of 158 samples, 129 were foraging under logs on decaying wood, and 19 were from nests. The worker mandibles lack molar ridges and have somewhat extended apical teeth, suggest- ing that they would have difficulty in dealing with anything other than well- rotted wood. In loose sandy soils there can be little humus to support a true soil-feeder. Ovambotermes is of no economic significance.",
+          "locator": "p. 217 / 0201-0400.txt",
+          "note": "Ovambotermes 生物学段落拼作 sylvaticus；巢为倒木下松散粪质纸板巢室；北卡拉哈里沙土林地；倒木下取食腐朽木材；无经济重要性"
+        },
+        {
+          "quote": "Head capsule oval, setae sparse, randomly scattered; epicranial suture absent, fontanelle present as pale spot.",
+          "locator": "p. 238 / 0201-0400.txt",
+          "note": "Unicornitermes 工蚁头壳卵形"
+        },
+        {
+          "quote": "fore tibial apical spurs numbering three, third well developed, at least half the size of the others; middle and hind tibiae setae among shorter ones, mid-tibial apical spurs numbering two, but with one or two extra sub-apical spurs externally",
+          "locator": "p. 238 / 0201-0400.txt",
+          "note": "Unicornitermes 前足胫节端距 3、第 3 枚发达；中足端距 2、外侧另具 1–2 枚亚端距"
+        },
+        {
+          "quote": "main armature with large backwardly directed or erect spines, the largest numbering 20 to over 30 on each ridge",
+          "locator": "p. 239 / 0201-0400.txt",
+          "note": "Unicornitermes 每脊大刺 20 至 30 枚以上"
+        },
+        {
+          "quote": "Abdominal cerci with two segments, outer not much longer than inner, abdom- inal styli present on ninth sternite, smaller than cerci.",
+          "locator": "p. 239 / 0201-0400.txt",
+          "note": "尾须 2 节；第 9 腹板腹刺小于尾须"
+        },
+        {
+          "quote": "Material and species examined U. gaerdesi Coaton, 1971: South West Africa, Witputz, Narubis-Grunau.",
+          "locator": "p. 240 / 0201-0400.txt",
+          "note": "Unicornitermes 单种 U. gaerdesi，产于西南非洲"
+        },
+        {
+          "quote": "Biology, economic status Unicornitermes was described by Coaton (1971) as foraging alongside An- gulitermes in the soil and frass piles dumped on the surface by Microhodotermes viator in the succulent steppe and dwarf shrub savannah of the Western Moun- tain Karoo at altitudes of 600-1000 m. Galleries were also found in soil under stones, interlaced with those of other genera, but no nest structures were encountered.",
+          "locator": "p. 240 / 0201-0400.txt",
+          "note": "Unicornitermes 与 Angulitermes 在 Microhodotermes viator 粪堆觅食，西开普 Karoo 600–1000 m；未发现巢体结构"
+        },
+        {
+          "quote": "Head capsule oval or rounded trapezoid or hemi-ellipsoid, widest in front",
+          "locator": "p. 290 / 0201-0400.txt",
+          "note": "Spatulitermes 头壳最宽处偏前"
+        },
+        {
+          "quote": "tibial apical spurs numbering two;",
+          "locator": "p. 291 / 0201-0400.txt",
+          "note": "Spatulitermes 各足胫节端距 2 枚"
+        },
+        {
+          "quote": "Material and species examined S. coolingii Coaton, 1971: Zambia, Kalambo Falls, Mbija River; South West Africa, Rundu-Grootfontein.",
+          "locator": "p. 292 / 0201-0400.txt",
+          "note": "Spatulitermes 记录种 S. coolingii，产于赞比亚与西南非洲"
+        },
+        {
+          "quote": "Biology, economic status Spatulitermes coolingii resembles Eutermellus in the soldier caste except for the conspicuous spatulate setae on the nose and frons from which it gets its name. In the worker caste it is the enteric valve armature that is distinctive, and the attachment of the Malpighian tubules differs from Eutermellus. Most of the known samples of Spatulitermes are associated with decaying wood in savannah woodland, either under dead logs or on dead roots of standing trees. There are no surface mounds, the nest structures being shallow aggregations of interconnected cells constructed from greyish-black carton. One sample was in a weathered mound with Crenetermes and Furculitermes. The genus is of no economic significance.",
+          "locator": "p. 292 / 0201-0400.txt",
+          "note": "Spatulitermes 兵蚁与 Eutermellus 相似但具匙状刚毛；工蚁肠瓣与马氏管着生方式独特；稀树草原林地腐朽木材；纸板状巢；无经济重要性"
+        }
+      ],
+      "id": "S0847"
+    },
+    {
+      "title": "Accurate Identification of Zootermopsis Species (Isoptera: Termopsidae) Based on a Mandibular Character of Nonsoldier Castes",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1093/aesa/82.3.262",
+      "file_path": "_unpublished/文库/Accurate-Identification-of-Zootermopsis-Species-(Isoptera-Termopsidae)-Based-on-",
+      "chars": 30895,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T13:54:05+08:00",
+      "notes": "全文存于 _unpublished/文库/Accurate-Identification-of-Zootermopsis-Species-(Isoptera-Termopsidae)-Based-on-（5 页，30895 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Accurate-Identification-of-Zootermopsis-Species-(Isoptera-Termopsidae)-Based-on-",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T13:43:21",
+        "chunks": [
+          {
+            "chunk": "0001-0005",
+            "txt": "_unpublished/文库/Accurate-Identification-of-Zootermopsis-Species-(Isoptera-Termopsidae)-Based-on-/0001-0005.txt",
+            "chars": 30895,
+            "paragraphs": 238,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\thorne1989.pdf",
+            "sha256": "171a57630b1de9efcdc14bdc0e695244cc6bfcb35853417039db4efd3cc8c802",
+            "bytes": 30900
+          }
+        ]
+      },
+      "authors": [
+        "Thorne B. L.",
+        "Haverty M. I."
+      ],
+      "year": 1989,
+      "publisher": "Annals of the Entomological Society of America",
+      "lang": "en",
+      "doi": "10.1093/aesa/82.3.262",
+      "used_in": [
+        "_data/morphology_species/zootermopsis/zootermopsis-angusticollis.json",
+        "_data/morphology_species/zootermopsis/zootermopsis-laticeps.json",
+        "_data/morphology_species/zootermopsis/zootermopsis-nevadensis.json",
+        "_data/translations_en/morphology_species/zootermopsis/zootermopsis-angusticollis.json",
+        "_data/translations_en/morphology_species/zootermopsis/zootermopsis-laticeps.json",
+        "_data/translations_en/morphology_species/zootermopsis/zootermopsis-nevadensis.json",
+        "_data/translations_es/morphology_species/zootermopsis/zootermopsis-angusticollis.json",
+        "_data/translations_es/morphology_species/zootermopsis/zootermopsis-laticeps.json",
+        "_data/translations_es/morphology_species/zootermopsis/zootermopsis-nevadensis.json"
+      ],
+      "evidence": [
+        {
+          "quote": "A mandibular character, shape and position of the subsidiary tooth of all nonsoldier castes, enables precise identification of the three currently recognized species of the North American termite genus Zootermopsis Emerson.",
+          "locator": "p. 262 (Abstract)",
+          "note": "支撑：非兵蚁品级右上颚副齿形状与位置可鉴定 Zootermopsis 三现存种。"
+        },
+        {
+          "quote": "The anterior lateral corners of the pronotum are distinctly angulate on all castes of Z. laticeps, but they are rounded on all castes of Z. angusticollis and Z. nevadensis (Sumner 1933, Snyder 1954). Z. laticeps soldiers are large (16-22 mm long) (Nutting 1965) with a broad head and mandibles about as long as the head (Weesner 1965).",
+          "locator": "p. 262",
+          "note": "支撑：Z. laticeps 各品级前胸背板前侧角明显呈角状；兵蚁 16–22 mm、头宽、上颚约与头等长。"
+        },
+        {
+          "quote": "Z. laticeps alates are much larger than either of the coastal species (alates 25-30 mm, including wings) (Nutting 1965),",
+          "locator": "p. 262",
+          "note": "支撑：Z. laticeps 有翅成虫连翅 25–30 mm。"
+        },
+        {
+          "quote": "with long, broad wings which are a light amber-brown color (Weesner 1965).",
+          "locator": "p. 262",
+          "note": "支撑：Z. laticeps 翅长宽、浅琥珀褐色。"
+        },
+        {
+          "quote": "Body and wing colors of Z. angusticollis are generally lighter than those of Z. nevadensis, and wings of Z. angusticollis are \"typically\" longer and broader (Banks & Snyder 1920, Sumner 1933, Snyder 1954, Weesner 1965).",
+          "locator": "p. 262",
+          "note": "支撑：Z. angusticollis 有翅成虫体翅色较浅、翅通常较长较宽。"
+        },
+        {
+          "quote": "in typical Z. nevadensis soldiers, the sides of the head are almost parallel, whereas the head capsules of Z. angusticollis soldiers are broader at the posterior than at the anterior end. Also, in Z. nevadensis soldiers, the ratio of mandible length to head width is \"almost always\" higher than in Z. angusticollis soldiers.",
+          "locator": "p. 263",
+          "note": "支撑：兵蚁头壳形状（nevadensis 两侧近平行；angusticollis 后部较宽）及上颚长/头宽比。"
+        },
+        {
+          "quote": "A small subsidiary tooth is present at the base of the anterior edge of the first marginal tooth on the right mandible of nonsoldiers of all genera within the Termopsidae (Ahmad 1950).",
+          "locator": "p. 263",
+          "note": "支撑：副齿位于右上颚第 1 缘齿基部前缘。"
+        },
+        {
+          "quote": "In Z. angusticollis, the tooth is broadly fused to the base of the first marginal tooth; the subsidiary tooth apex is obscured by the fusion (Fig. lb). The subsidiary tooth is more detached in Z. nevadensis, with a distinct, pointed tip clearly visible (Fig. lc). In Z. angusticollis, the angle formed by the junction of the subsidiary tooth and the first marginal tooth equals or exceeds 90°; in Z. nevadensis the angle is much less than 90°. The shape and position of the subsidiary tooth is intermediate in Z. laticeps, appearing partly fused, but the subsidiary tooth apex remains separate from the side of the first marginal tooth (Fig. Id).",
+          "locator": "p. 263",
+          "note": "支撑：三种副齿形态鉴别——angusticollis 宽融合、端部被遮、交角 ≥90°；nevadensis 较游离、尖突可见、交角远小于 90°；laticeps 部分融合但端部仍分离。"
+        },
+        {
+          "quote": "Mandibles from any individual with sclerotized mandibles may be examined: large \"larvae,\" pseudergates, nymphs, neotenic reproductives, alates, or primary reproductives. The subsidiary tooth character is most clearly defined, however, on alates or recently molted individuals because they have unworn mandibular surfaces. Wear on the mandible may obscure the structure of the apical and marginal teeth and of the subsidiary tooth.",
+          "locator": "p. 263",
+          "note": "支撑：适用于所有具硬化上颚的非兵蚁品级，有翅成虫或刚蜕皮个体最清晰，磨损可致模糊。"
+        },
+        {
+          "quote": "Haverty and his collaborators concluded that Z. angusticollis and Z. laticeps each have unique and identifiable hydrocarbon phenotypes (called phenotypes II and IV, respectively), and that hydrocarbon phenotypes I and III correspond to specimens that fit the current morphological descriptions of Z. nevadensis. Using the hydrocarbon phenotypes as a sorting character, Thorne examined the mandibles and found an exact correspondence between shape and position of the subsidiary tooth of the right mandible and the hydrocarbon pattern groupings of II, IV, and I + III.",
+          "locator": "p. 263",
+          "note": "支撑：副齿形态与表皮烃表型对应：angusticollis=II，laticeps=IV，nevadensis=I+III。"
+        },
+        {
+          "quote": "The mandible structure does not, however, enable morphological discrimination of specimens with the two Z. nevadensis hydrocarbon phenotypes (for further discussion of the Z. nevadensis complex, see Haverty & Thorne [1989]).",
+          "locator": "p. 263",
+          "note": "支撑：上颚结构不能区分 Z. nevadensis 的两个表皮烃表型。"
+        }
+      ],
+      "id": "S0848"
+    },
+    {
+      "title": "First description of the worker of Planicapritermes longilabrum with notes on the nest of Planicapritermes planiceps (Blattaria: Isoptera: Termitidae)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1590/1809-4392202000841",
+      "file_path": "_unpublished/文库/First-description-of-the-worker-of-Planicapritermes-longilabrum-with-notes-on-th",
+      "chars": 18486,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T13:54:05+08:00",
+      "notes": "全文存于 _unpublished/文库/First-description-of-the-worker-of-Planicapritermes-longilabrum-with-notes-on-th（4 页，18486 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "First-description-of-the-worker-of-Planicapritermes-longilabrum-with-notes-on-th",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T13:43:22",
+        "chunks": [
+          {
+            "chunk": "0001-0004",
+            "txt": "_unpublished/文库/First-description-of-the-worker-of-Planicapritermes-longilabrum-with-notes-on-th/0001-0004.txt",
+            "chars": 18486,
+            "paragraphs": 210,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\下载.pdf",
+            "sha256": "7ac132de7ef7e3706c605f485103cbfa34be43e2773dc95f650c6d96e56a3c41",
+            "bytes": 18645
+          }
+        ]
+      },
+      "authors": [
+        "Almeida-Azevedo R.",
+        "Azevedo R. A.",
+        "Sobral R.",
+        "Morais J. W."
+      ],
+      "year": 2021,
+      "publisher": "Acta Amazonica",
+      "lang": "en",
+      "license": "CC-BY-4.0",
+      "doi": "10.1590/1809-4392202000841",
+      "used_in": [
+        "_data/morphology_species/planicapritermes/planicapritermes-longilabrum.json",
+        "_data/morphology_species/planicapritermes/planicapritermes-planiceps.json",
+        "_data/translations_en/morphology_species/planicapritermes/planicapritermes-longilabrum.json",
+        "_data/translations_en/morphology_species/planicapritermes/planicapritermes-planiceps.json",
+        "_data/translations_es/morphology_species/planicapritermes/planicapritermes-longilabrum.json",
+        "_data/translations_es/morphology_species/planicapritermes/planicapritermes-planiceps.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Planicapritermes planiceps was described from soldiers and workers, and P. longilabrum only from soldiers. Here we describe and illustrate workers of P. longilabrum based on specimens collected in Rondônia state, Brazil.",
+          "locator": "p. 63 (Abstract)",
+          "note": "支撑：本文首次描述 P. longilabrum 工蚁。"
+        },
+        {
+          "quote": "Measurements of three soldiers (mm): HW average 1.24 (range 1.22–1.25); HL 1.72 (1.7–1.74); PW 0.71 (0.7–0.72); HT 0.77 (0.77–0.79).",
+          "locator": "p. 64",
+          "note": "支撑：长唇平扭白蚁兵蚁量度（3 头）。"
+        },
+        {
+          "quote": "Head capsule yellowish with long bristles over the dorsal surface (Figure 1c-d). Fontanelle slightly noticeable. Postclypeus moderately inflated with few long bristles. Labrum with long scattered bristles. Antennae with 13 articles. Articles: I > II < III, and the following gradually increasing in length and width. Left mandible with an apical tooth smaller than the first + second marginals; third marginal present. Right mandible with apical tooth of the same size as the first marginal; second marginal undeveloped; molar plate lacking ridges (Figure 2e). Thorax whitish; pro-, meso- and metanotum with few long bristles on edges. Procoxae with few short bristles on the external face; protibia densely covered",
+          "locator": "p. 64",
+          "note": "支撑：工蚁形态描述（头、上唇、触角 13 节、上颚、胸、足）。"
+        },
+        {
+          "quote": "by long bristles. Abdomen translucid, tergites and sternites covered by many bristles of different sizes.",
+          "locator": "p. 65",
+          "note": "支撑：工蚁前足胫节密布长毛、腹部半透明及各背腹板刚毛。"
+        },
+        {
+          "quote": "Two pairs of Malpighian tubules inserted at the same point as the mesenteron. Ileum parallel to the longitudinal body axis, longer than mesenteron; in ventral view, beginning at the left side of the anterior region and ending at the left side of the posterior region, where it connects with the paunch.",
+          "locator": "p. 65",
+          "note": "支撑：两对马氏管同点插入、回肠平行于体轴且长于中肠。"
+        },
+        {
+          "quote": "Gizzard only visible in left lateral view (Figure 2d); pulvillar belt with six pulvilli of the first order, six pulvilli of the second order; columnar belt with six folds of the first order, six of the second order and 12 of the third order; the ornamentation of the gizzard is well developed, both columns and pulvilli (Figure 2f).",
+          "locator": "p. 65",
+          "note": "支撑：砂囊垫带与柱带数目。"
+        },
+        {
+          "quote": "Enteric valve with six cushions conspicuous and symmetrical, each cushion with many spines distributed uniformly on the surface of the valve, with a proximal ring of cushions in the lower right corner (Figure 2g).",
+          "locator": "p. 65",
+          "note": "支撑：肠瓣 6 个对称垫、刺均匀分布、右下角近端垫环。"
+        },
+        {
+          "quote": "Measurements of 17 workers (mm): HW average 0.86 (range 0.85–0.88); HL 1.02 (0.95–1.09); PW 0.46 (0.4–0.56); HL 0.79 (0.69–0.77).",
+          "locator": "p. 65",
+          "note": "支撑：工蚁量度（17 头）；原文末项误印为 HL，按 Roonwal 系统应为 HT。"
+        },
+        {
+          "quote": "Workers of P. longilabrum and P. planiceps have different shapes of the head capsule. In P. longilabrum, the head capsule is oval, whereas in P. planiceps the head capsule has parallel sides and width and length are equivalent. Planicapritermes longilabrum has bristles on the head capsule longer and in lower quantity than P. planicpes. The postclypeus in P. longilabrum is more inflated than in P. planiceps. Worker mandibles differ in size – in P. longilabrum, the left apical tooth has the same size as the left P1+2 (Figure 1e), whereas in P. planiceps, the left apical tooth is slightly shorter than the left P1+2, as illustrated by Krishna (1968).",
+          "locator": "p. 65",
+          "note": "支撑：两工种间工蚁比较（头形、刚毛、后唇基、左上颚端齿）；此段称 longilabrum 左上颚端齿与 P1+2 等大，与工蚁描述“小于第 1+2 缘齿”矛盾。"
+        },
+        {
+          "quote": "The worker gut differs by the presence of folds in the colon in P. longilabrum (Figure 2a), which are absent in P. planiceps. In right lateral view, the mixed segment of P. longilabrum is longer and tubular (Figure 2b), while in P. planiceps it is shorter and broader. In P. longilabrum, the isthmus extends to the right, not visible in dorsal view, (Figure 2b), whereas in P. planiceps the isthmus is visible in dorsal view. The enteric valve of P. longilabrum has three cushion pairs in triradial symmetry, with long and dense spines disposed longitudinally, and a proximal ring of cushions in the lower right corner (Figure 2g), whereas P. planiceps has three cushion pairs, with short and sparse spines disposed longitudinally and the proximal ring of cushions in the lower right corner is absent.",
+          "locator": "p. 65",
+          "note": "支撑：两工种间工蚁消化管比较（结肠褶、混合段、峡部、肠瓣刺与近端垫环）。"
+        },
+        {
+          "quote": "Two nests of P. planiceps were found in Rondônia, near the city of Porto Velho, at the margins of the Madeira River. Up until now, P. planiceps has been described as only found in decayed trunks on soil (Constantino 1999). The nests had an ellipsoid shape and were found at almost 15 cm underground (Figure 3). The nests had a carton texture and each contained soldiers, workers and one queen. Only a few species make carton nests underground (Noirot 1970), so this is an unusual characteristic of P. planiceps.",
+          "locator": "p. 65",
+          "note": "支撑：P. planiceps 巢记录（2 巢、椭球形、地下近 15 cm、硬纸板质、兵蚁/工蚁/1 蚁后）。"
+        },
+        {
+          "quote": "The specimens used in this work represent the first record of P. longilabrum for the state of Rondônia, approximately 2,000 km south from the first record of the species, in French Guiana. Both locations are within Amazon rainforest.",
+          "locator": "p. 65",
+          "note": "支撑：朗多尼亚州首次记录，距法属圭亚那约 2000 km。"
+        },
+        {
+          "quote": "We also observed an intraspecific variation in the workers of P. longilabrum, as some specimens had a well noticeable crop in dorsal view, while others had the crop partially covered by the colon.",
+          "locator": "p. 65",
+          "note": "支撑：工蚁嗉囊背面观可见程度的种内变异。"
+        }
+      ],
+      "id": "S0849"
+    },
+    {
+      "title": "The imago of Stolotermes africanus Emerson",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "library:The-imago-of-Stolotermes-africanus-Emerson",
+      "file_path": "_unpublished/文库/The-imago-of-Stolotermes-africanus-Emerson",
+      "chars": 8404,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T13:54:05+08:00",
+      "notes": "全文存于 _unpublished/文库/The-imago-of-Stolotermes-africanus-Emerson（3 页，8404 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "The-imago-of-Stolotermes-africanus-Emerson",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T13:43:24",
+        "chunks": [
+          {
+            "chunk": "0001-0003",
+            "txt": "_unpublished/文库/The-imago-of-Stolotermes-africanus-Emerson/0001-0003.txt",
+            "chars": 8404,
+            "paragraphs": 111,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\emerson-1947-the-imago-of-stolotermes-africanus-emerson.pdf",
+            "sha256": "51b8e8e7655ab995337c37e2782fed7b7175b374ec8b71d7d7596db625974e1c",
+            "bytes": 8405
+          }
+        ]
+      },
+      "authors": [
+        "Emerson A. E."
+      ],
+      "year": 1947,
+      "publisher": "Journal of the Entomological Society of Southern Africa",
+      "lang": "en",
+      "used_in": [
+        "_data/morphology_species/stolotermes/stolotermes-africanus.json",
+        "_data/translations_en/morphology_species/stolotermes/stolotermes-africanus.json",
+        "_data/translations_es/morphology_species/stolotermes/stolotermes-africanus.json"
+      ],
+      "evidence": [
+        {
+          "quote": "The suture runs at an angle of roughly 45° from the costal border back to the anal region. The costal border of the wing scale is nearly twice the length of the anal border.",
+          "locator": "p. 127",
+          "note": "支撑：前翅基部翅缝约 45°；翅鳞前缘长约后缘 2 倍。"
+        },
+        {
+          "quote": "The tip of the scale of the forewing extends to or a little beyond the base of the wing scale of the hind wing.",
+          "locator": "p. 127",
+          "note": "支撑：前翅鳞末端伸至或略超过后翅鳞基部。"
+        },
+        {
+          "quote": "Color of head, pronotum and tergites reddish brown; sternites slightly lighter than the tergites. Head, pronotum, wing scales and abdomen clothed with fairly long hairs, fewer on the head. Fontanelle absent. Epicranial suture present. Ocelli reduced.",
+          "locator": "p. 128",
+          "note": "支撑：有翅成虫体色、毛被、囟门缺、头盖缝存在、单眼退化。"
+        },
+        {
+          "quote": "Postclypeus very short and fused with the front; demarcation line marked by a depression with no visible suture; width about five times length. Labrum tongue-shaped with a fairly straight front margin. Antennae broken in the specimen (with 15-17 articles in the other known species).",
+          "locator": "p. 128",
+          "note": "支撑：后唇基很短与额融合、宽约 5 倍长；上唇舌形；标本触角断缺，其他种 15–17 节。"
+        },
+        {
+          "quote": "The right mandible with 2 marginal teeth and a molar plate; a small subsidiary tooth on the anterior portion of the first marginal tooth near its base. The left mandible with 3 marginal teeth of about equal size, the third separated from the others by a wide~ angled :notch.",
+          "locator": "p. 128",
+          "note": "支撑：右颚 2 缘齿、臼板及第 1 缘齿基部小副齿；左颚 3 枚近等缘齿，第 3 枚以宽角缺刻分开。"
+        },
+        {
+          "quote": "Pronotum much narrower than the head, relatively fiat. The hind margins of the meso- and metanota with posteriorly converging sides and a narrow notch in the middle, similar to that described for S. rUficeps of New Zealand",
+          "locator": "p. 128",
+          "note": "支撑：前胸背板远窄于头；中、后胸背板后缘两侧向后收敛、中央具窄缺刻。"
+        },
+        {
+          "quote": "The tibial apical spines are 3 in the foreleg, 3 in the middle leg, and 2 in the hind leg (3 : 3 : 2). Tarsi with 4 articles. Arolium absent between the tarsal claws. Cerci with 5 articles, the terminal article difficult to see. Styli present in the male.",
+          "locator": "p. 128",
+          "note": "支撑：胫节端距式 3:3:2、跗节 4 节、无爪垫、尾须 5 节、雄虫具刺突。"
+        },
+        {
+          "quote": "Stolotermes africanus differs from S. rUficeps from New Zealand in being smaller and in having a proportionately smaller eye.",
+          "locator": "p. 128",
+          "note": "支撑：与 S. ruficeps 区别（体型较小、复眼比例较小）。"
+        },
+        {
+          "quote": "The only other termite imago in South Africa that might be confused with Stolotermes africanus is Porotermes planiceps (Sjostedt). Porotermes is readily distinguished by the more reduced second marginal tooth of the left mandible, the much less angular wing suture of the forewing, and the presence of a subapical spine between the two apical spines of the hind tibiae. Like Stolotermes, Porotermes lacks ocelli and has a pronotum much narrower than the head.",
+          "locator": "p. 129",
+          "note": "支撑：与 Porotermes planiceps 鉴别（左颚第 2 缘齿更退化、翅缝角较小、后胫节间具次端距）。"
+        }
+      ],
+      "id": "S0850"
+    },
+    {
+      "title": "Agonistic behavior correlated with hydrocarbon phenotypes in dampwood termites, Zootermopsis (Isoptera: Termopsidae)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1007/bf01053352",
+      "file_path": "_unpublished/文库/Agonistic-behavior-correlated-with-hydrocarbon-phenotypes-in-dampwood-termites,-",
+      "chars": 59048,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T13:54:05+08:00",
+      "notes": "全文存于 _unpublished/文库/Agonistic-behavior-correlated-with-hydrocarbon-phenotypes-in-dampwood-termites,-（21 页，59048 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
+      "library": {
+        "book": "Agonistic-behavior-correlated-with-hydrocarbon-phenotypes-in-dampwood-termites,-",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T13:43:27",
+        "chunks": [
+          {
+            "chunk": "0001-0021",
+            "txt": "_unpublished/文库/Agonistic-behavior-correlated-with-hydrocarbon-phenotypes-in-dampwood-termites,-/0001-0021.txt",
+            "chars": 59048,
+            "paragraphs": 944,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\haverty1989.pdf",
+            "sha256": "08ac95c79745696a1fd1448ef87112aad7f58a17c13d53b54636ae53b41a6099",
+            "bytes": 59072
+          }
+        ]
+      },
+      "authors": [
+        "Haverty M. I.",
+        "Thorne B. L."
+      ],
+      "year": 1989,
+      "publisher": "Journal of Insect Behavior",
+      "lang": "en",
+      "doi": "10.1007/BF01053352",
+      "used_in": [
+        "_data/morphology_species/_orphan/zootermopsis-nevadensis-nevadensis.json",
+        "_data/morphology_species/_orphan/zootermopsis-nevadensis-nuttingi.json",
+        "_data/morphology_species/zootermopsis/zootermopsis-nevadensis.json",
+        "_data/translations_en/morphology_species/_orphan/zootermopsis-nevadensis-nevadensis.json",
+        "_data/translations_en/morphology_species/_orphan/zootermopsis-nevadensis-nuttingi.json",
+        "_data/translations_en/morphology_species/zootermopsis/zootermopsis-nevadensis.json",
+        "_data/translations_es/morphology_species/_orphan/zootermopsis-nevadensis-nevadensis.json",
+        "_data/translations_es/morphology_species/_orphan/zootermopsis-nevadensis-nuttingi.json",
+        "_data/translations_es/morphology_species/zootermopsis/zootermopsis-nevadensis.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Although hydrocarbon phenotypes I and III, both Z. nevadensis, are morphologically indistinguishable, agonistic behavioral responses between phenotype I and phenotype III are not equivalent to I versus I or III versus III behavioral responses.",
+          "locator": "p. 523 (Abstract)",
+          "note": "支撑：Z. nevadensis 表型 I 与 III 形态上不可区分，但行为反应不同。"
+        },
+        {
+          "quote": "These agonistic bioassays along with data on distinct hydrocarbon patterns and geographic distributions serve as the basis for creating two subspecies of Z. nevadensis: Z. n. nevadensis (Hagen) and Z. n. nuttingi Haverty and Thorne; ssp. nov.",
+          "locator": "p. 524",
+          "note": "支撑：以行为、表皮烃和地理分布建立两亚种。"
+        },
+        {
+          "quote": "Phenotype I is that found at the type locality of Z. nevadensis, is called Z. nevadensis subsp, nevadensis, and is characterized by the presence of the isomeric mixture of 7,15- and 5,17-dimethylheneicosane in its cuticular hydrocarbons (Haverty et al., 1988b).",
+          "locator": "p. 540",
+          "note": "支撑：指名亚种对应表型 I，特征为 7,15- 与 5,17-二甲基二十一烷同分异构混合物。"
+        },
+        {
+          "quote": "Phenotype III is named Z. nevadensis subsp, nuttingi Haverty and Thorne, ssp. nov. after our friend, colleague, and noted North American termite biologist, Professor William L. Nutting. This subspecies is easily separated from Z. n. nevadensis by the presence of 2-methyldocosane and n-tricosene and the absence of dimethyl alkanes in its cuticular hydrocarbons (Haverty et al., 1988b).",
+          "locator": "p. 540",
+          "note": "支撑：纳丁亚种对应表型 III，特征为存在 2-甲基二十二烷与正二十三烯、缺乏二甲基烷烃。"
+        },
+        {
+          "quote": "Presently, no diagnostic morphological characters have been found to segregate the two subspecies, and preliminary isozyme work also shows considerable overlap within the phenotypes I and III complex (A. K. Korman, unpublished observations).",
+          "locator": "p. 540",
+          "note": "支撑：当时未发现区分两亚种的诊断形态特征，初步同工酶研究显示大量重叠。"
+        }
+      ],
+      "id": "S0851"
     }
   ]
 }

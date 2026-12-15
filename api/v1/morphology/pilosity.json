@@ -10377,25 +10377,26 @@
    "z": "兰棘白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "worker"
    ],
    "g": "planicapritermes",
    "l": "Planicapritermes longilabrum",
    "s": "planicapritermes-longilabrum",
-   "t": "头与前胸背板被中等程度的刚毛。",
+   "t": "头壳黄色，背面被长刚毛；后唇基中度膨大，具少数长刚毛。上唇具散生长刚毛。前、中、后胸背板边缘具少数长刚毛。前基节外表面具少数短刚毛；前胫节密被长刚毛。腹部半透明，背板与腹板被多数大小不一的刚毛。",
    "z": "长唇平扭白蚁"
   },
   {
    "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker"
    ],
    "g": "planicapritermes",
    "l": "Planicapritermes planiceps",
    "s": "planicapritermes-planiceps",
-   "t": "头与前胸背板中等密度刚毛。",
+   "t": "头与前胸背板中等密度刚毛。头壳刚毛较短而较多；",
    "z": "平头平扭白蚁"
   },
   {
@@ -11776,17 +11777,6 @@
    "z": "三针针刺白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "stolotermes",
-   "l": "Stolotermes africanus",
-   "s": "stolotermes-africanus",
-   "t": "头、胸、腹疏被毛与较长刚毛；",
-   "z": "非洲胄白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "worker"
@@ -11943,6 +11933,19 @@
    "s": "stylotermes-fletcheri",
    "t": "被毛中等，腹背板上的毛排成两列不规则的横列。头与体中度被毛，毛有长有短。",
    "z": "弗莱彻杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes halumicus",
+   "s": "stylotermes-halumicus",
+   "t": "头壳被密短刚毛（< 0.15 mm）和若干长刚毛（> 0.2 mm）。上唇舌形，中部最宽，后缘凹，前缘具 10–15 根长刚毛（> 0.15 mm），中央区具 4 根长刚毛（> 0.15 mm）及 5–10 根短刚毛（< 0.1 mm）。上颚长而粗壮，端部内弯，基部背面具 20–30 根短刚毛；触角 12–14 节，第 1、2 节疏毛，其余被毛；前胸背板被 50–70 根刚毛（长 0.25–0.03 mm），但中央区前部无毛；",
+   "z": "穿山甲杆白蚁"
   },
   {
    "b": "species",

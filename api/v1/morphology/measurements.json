@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1577,
+ "count": 1592,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -3560,6 +3560,17 @@
    "s": "cortaritermes-intermedius",
    "t": "头长 1.35 mm。",
    "z": "中间利颚白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "coxotermes",
+   "l": "Coxotermes boukokoensis",
+   "s": "coxotermes-boukokoensis",
+   "t": "头壳宽 1.032–1.129 mm；",
+   "z": "布科科基白蚁"
   },
   {
    "b": "species",
@@ -8230,6 +8241,17 @@
    "z": "塔库尔克里希纳扭白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "labidotermes",
+   "l": "Labidotermes celisi",
+   "s": "labidotermes-celisi",
+   "t": "头壳宽 2.029–2.342 mm；Deligne 与 Pasteels 曾提及工蚁可能分大、小型（依性别），但量度未发表；",
+   "z": "塞利斯钳白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier",
@@ -9188,6 +9210,17 @@
    "s": "megagnathotermes-notandus",
    "t": "量度：体长 9.0 mm，头长 3.0 mm，头宽 2.5 mm，上颚长 3.0 mm，触角长 3.3 mm，前胸背板宽 1.56 mm。",
    "z": "标记大颚白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "megaprotermes",
+   "l": "Megaprotermes giffardii",
+   "s": "megaprotermes-giffardii",
+   "t": "小型工蚁头壳宽 1.102–1.253 mm。",
+   "z": "吉法德大前白蚁"
   },
   {
    "b": "species",
@@ -14355,6 +14388,17 @@
    "z": "顺从直白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "ovambotermes",
+   "l": "Ovambotermes sylvaticus",
+   "s": "ovambotermes-sylvaticus",
+   "t": "头壳宽 0.735–0.799 mm；",
+   "z": "林地奥万博兰白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier",
@@ -14787,6 +14831,18 @@
    "s": "pilotermes-langi",
    "t": "量度（6 头兵蚁，mm，范围）：头长（含上颚）未测得；头宽 1.29—1.38；量度（2 雄、2 雌，mm）：头长（至上唇前缘）雄 1.27—1.29、雌 1.23—1.29；头长（至后唇基前缘）雄 0.88、雌 0.91；头宽雄 1.17—1.18、雌 1.18—1.21；",
    "z": "兰棘白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "planicapritermes",
+   "l": "Planicapritermes longilabrum",
+   "s": "planicapritermes-longilabrum",
+   "t": "本文据 3 头兵蚁标本补充量度（mm）：头宽（HW）平均 1.24（1.22–1.25）；头长（HL）1.72（1.7–1.74）；量度（17 头，mm）：头宽（HW）平均 0.86（0.85–0.88）；头长（HL）1.02（0.95–1.09）；",
+   "z": "长唇平扭白蚁"
   },
   {
    "b": "species",
@@ -16466,6 +16522,17 @@
    "z": "皮奥伊喙白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "rostrotermes",
+   "l": "Rostrotermes cornutus",
+   "s": "rostrotermes-cornutus",
+   "t": "头壳宽 1.162–1.252 mm；",
+   "z": "具角突吻白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -17073,6 +17140,39 @@
    "z": "三型华象白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "skatitermes",
+   "l": "Skatitermes psammophilus",
+   "s": "skatitermes-psammophilus",
+   "t": "头壳宽 1.18–1.56 mm；记录种 S. psammophilus 与 S. watti；",
+   "z": "喜沙洁白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "skatitermes",
+   "l": "Skatitermes watti",
+   "s": "skatitermes-watti",
+   "t": "头壳宽 1.18–1.56 mm；记录种 S. psammophilus 与 S. watti；",
+   "z": "瓦特洁白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "spatulitermes",
+   "l": "Spatulitermes coolingi",
+   "s": "spatulitermes-coolingi",
+   "t": "头壳宽 0.736–0.823 mm；",
+   "z": "库林匙白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "worker",
@@ -17200,6 +17300,17 @@
    "s": "spiralitermes-jurupari",
    "t": "量度（工蚁，mm，n=30，均值在括号内）：头宽 0.68–0.90（0.80）、头长 0.75–0.85（0.83）、后胫长 0.73–0.85（0.78）、前胸背板宽 0.43–0.48（0.46）、前胫宽/长比 0.24–0.36（0.30）。",
    "z": "尤鲁帕里螺旋白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "stolotermes",
+   "l": "Stolotermes africanus",
+   "s": "stolotermes-africanus",
+   "t": "量度（mm）：头宽（含复眼）1.04；",
+   "z": "非洲胄白蚁"
   },
   {
    "b": "species",
@@ -17334,6 +17445,19 @@
    "s": "stylotermes-fletcheri",
    "t": "连上颚体长约 8.0–8.80 mm。长至上颚基 2.35–2.66、最大宽 1.65–1.73 mm。后头至囟点距 1.70 mm。上唇宽、舌状，略宽于长（长 0.40、宽 0.45 mm），端部具数根长毛。上颚长、全程粗厚（长 1.80 mm），向端部微收，末端尖而微内弯；约为头长的 3/4（上颚长与头长之比 0.72）；长 2.00、最大宽 0.65、腰宽 0.25 mm。",
    "z": "弗莱彻杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes halumicus",
+   "s": "stylotermes-halumicus",
+   "t": "头长方形，扁平，长大于宽，两侧近平行；头壳被密短刚毛（< 0.15 mm）和若干长刚毛（> 0.2 mm）。上唇舌形，中部最宽，后缘凹，前缘具 10–15 根长刚毛（> 0.15 mm），中央区具 4 根长刚毛（> 0.15 mm）及 5–10 根短刚毛（< 0.1 mm）。量度（19 头，同一群体；mm）：含上颚头长 3.43–3.99；头壳被密短刚毛（< 0.05 mm）和若干长刚毛（> 0.1 mm）。",
+   "z": "穿山甲杆白蚁"
   },
   {
    "b": "species",
@@ -17874,6 +17998,39 @@
    "z": "弯颚菱角白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "trichotermes",
+   "l": "Trichotermes ducis",
+   "s": "trichotermes-ducis",
+   "t": "头壳宽 1.384–1.441 mm；",
+   "z": "首领发白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "trichotermes",
+   "l": "Trichotermes machadoi",
+   "s": "trichotermes-machadoi",
+   "t": "头壳宽 1.384–1.441 mm；",
+   "z": "马查多发白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "trichotermes",
+   "l": "Trichotermes villifrons",
+   "s": "trichotermes-villifrons",
+   "t": "头壳宽 1.384–1.441 mm；",
+   "z": "毛额发白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -18333,6 +18490,17 @@
    "s": "unguitermes-unidentatus",
    "t": "多哥未定种标本量度（mm）：头长 1.16–1.2（1.18 ± 0.028），头宽 0.986–1.02（1.003 ± 0.024），左上颚长 1.21–1.28（1.245 ± 0.045），前胸背板宽 0.54–0.6（0.57 ± 0.04），后颏宽 0.301–0.32（0.31 ± 0.013），后足胫节长 0.772–0.793（0.782 ± 0.014）。",
    "z": "单齿爪白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "unicornitermes",
+   "l": "Unicornitermes gaerdesi",
+   "s": "unicornitermes-gaerdesi",
+   "t": "头壳宽 0.933–0.978 mm；",
+   "z": "盖尔德独角白蚁"
   },
   {
    "b": "species",

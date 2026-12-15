@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1938,
+ "count": 1939,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -16836,14 +16836,15 @@
    "z": "兰棘白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker"
    ],
    "g": "planicapritermes",
    "l": "Planicapritermes longilabrum",
    "s": "planicapritermes-longilabrum",
-   "t": "头与前胸背板被中等程度的刚毛。前胸背板远窄于头，前叶极轻微上翘。",
+   "t": "前胸背板宽（PW）0.71（0.7–0.72）；前胸背板宽（PW）0.46（0.4–0.56）；",
    "z": "长唇平扭白蚁"
   },
   {
@@ -20679,15 +20680,14 @@
    "z": "三针针刺白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "stolotermes",
    "l": "Stolotermes africanus",
    "s": "stolotermes-africanus",
-   "t": "前胸背板窄于头；头、前胸背板、翅鳞与腹部被相当长的毛，头部毛较少；前胸背板远窄于头、较平，中央有浅纵凹、前缘两侧各有一浅侧凹，合成 Y 形凹陷，前缘均匀凹入，侧缘略圆，后缘较宽而微凹；",
+   "t": "头、前胸背板、翅鳞和腹部被相当长的毛，头部较少。前胸背板远窄于头，较平。前胸背板长 0.43、宽 0.70；",
    "z": "非洲胄白蚁"
   },
   {
@@ -20967,6 +20967,19 @@
    "s": "stylotermes-guiyangensis",
    "t": "头壳与前胸背板上的刚毛较多，前胸背板中区长毛约三十根。前胸背板前缘中央V形切入，两侧缘急斜向后收，后缘接近平直而中央几乎不凹，中线可见。",
    "z": "贵阳杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes halumicus",
+   "s": "stylotermes-halumicus",
+   "t": "前胸背板梯形，宽为长的 1.5 倍，窄于头宽；前胸背板被 50–70 根刚毛（长 0.25–0.03 mm），但中央区前部无毛；中、后胸背板形状相似，窄于前胸背板，毛被似前胸背板。前胸背板最大长 0.67–0.82；前胸背板中长 0.55–0.67；前胸背板最大宽 1.10–1.34；前胸背板最大长 0.35–0.56；前胸背板中长 0.30–0.48；前胸背板最大宽 0.72–0.96；",
+   "z": "穿山甲杆白蚁"
   },
   {
    "b": "species",

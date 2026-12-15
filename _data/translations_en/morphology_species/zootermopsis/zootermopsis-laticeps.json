@@ -1,5 +1,5 @@
 {
- "note": "Adapted from the original description of Banks (1906), originally in English; only the soldier and the alate are described, with no measurements, only comparative descriptions and antennal segment counts. The OCR used is microfilm text in which articles and prepositions are largely lost (for example \"Similar most respects angusticollis\" lacks in and to), so only the legible characters are recorded; no words were supplied for the damaged passages.",
+ "note": "Adapted from the original description of Banks (1906), originally in English; only the soldier and the alate are described, with no measurements, only comparative descriptions and antennal segment counts. The OCR used is microfilm text in which articles and prepositions are largely lost (for example \"Similar most respects angusticollis\" lacks in and to), so only the legible characters are recorded; no words were supplied for the damaged passages. Diagnostic characters based on Thorne & Haverty (1989) have been added.",
  "sections": [
   {
    "label": "Soldier",
@@ -12,6 +12,10 @@
   {
    "label": "Other",
    "text": "Type locality Florence and Douglas, Arizona, United States, several specimens collected in the 8th month (August) by Snow and Biederman. It was published under the genus name Termopsis and is now placed in Zootermopsis."
+  },
+  {
+   "label": "Diagnostic characters",
+   "text": "According to Thorne & Haverty (1989): the small subsidiary tooth at the base of the first marginal tooth of the right mandible is partly fused, but its apex remains separate from the side of the first marginal tooth; the character occurs in all nonsoldier castes with sclerotized mandibles (large larvae, pseudergates, nymphs, neotenic reproductives, alates, primary reproductives) and is clearest on alates or recently molted individuals. The anterior lateral corners of the pronotum are distinctly angulate on all castes, separating it from the rounded corners of Z. angusticollis and Z. nevadensis. Soldiers are 16–22 mm long, with a broad head and mandibles about as long as the head; alates are 25–30 mm long including wings, with long, broad, light amber-brown wings. Corresponds to hydrocarbon phenotype IV."
   }
  ]
 }

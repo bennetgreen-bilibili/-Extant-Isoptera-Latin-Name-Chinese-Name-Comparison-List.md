@@ -1,5 +1,5 @@
 {
- "note": "Adapted from the original description of Hagen (1858), which consists of a Latin diagnosis and a detailed German description; only the alate is described, no soldier or worker (the author notes that he saw only dried male and female adults). Measurements keep the original unit, mm. The OCR used has a few misread letters (for example Rostroth=rostroth, Dornen and the like), which did not affect the reading of the characters; missing parts were not supplied with invented words.",
+ "note": "Adapted from the original description of Hagen (1858), which consists of a Latin diagnosis and a detailed German description; only the alate is described, no soldier or worker (the author notes that he saw only dried male and female adults). Measurements keep the original unit, mm. The OCR used has a few misread letters (for example Rostroth=rostroth, Dornen and the like), which did not affect the reading of the characters; missing parts were not supplied with invented words. Diagnostic characters based on Thorne & Haverty (1989) have been added.",
  "sections": [
   {
    "label": "Alate",
@@ -8,6 +8,10 @@
   {
    "label": "Other",
    "text": "The author saw only dried male and female specimens, no soldier and no worker. Locality California (about Ross's settlement near San Francisco), Museum of St Petersburg; collected by Walker from the Hardwicke collection (British Museum); Louisiana, collected in 1851 by Ida Pfeiffer (Vienna Museum). The author points out that this species is the closest relative among the amber termites and was the only living species of the genus Termopsis at the time, and considers that Walker's T. castaneus should be placed in this species. It was published under the genus name Termopsis and is now placed in Zootermopsis."
+  },
+  {
+   "label": "Diagnostic characters",
+   "text": "According to Thorne & Haverty (1989): all nonsoldier castes (large larvae, pseudergates, nymphs, neotenic reproductives, alates, primary reproductives) have 1 small subsidiary tooth on the anterior edge at the base of the first marginal tooth of the right mandible; in this species the tooth is broadly fused to the base of the first marginal tooth, its apex obscured by the fusion, and the angle between them equals or exceeds 90°. The character is clearest on alates or recently molted individuals and may be obscured by wear. The soldier head capsule is broader posteriorly than anteriorly; the ratio of mandible length to head width is almost always lower than in Z. nevadensis. The anterior lateral corners of the pronotum are rounded. Body and wing colours of alates are generally lighter than in Z. nevadensis, and the wings are typically longer and broader. Corresponds to hydrocarbon phenotype II."
   }
  ]
 }

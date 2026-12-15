@@ -1,0 +1,21 @@
+{
+  "zh_name": "奥万博兰白蚁属",
+  "sections": [
+    {
+      "label": "鉴别要点",
+      "text": "工蚁头壳卵形；触角 14 节；后唇基显著膨大、鼓突；前足胫节端距 3 枚，第 3 枚退化或远小于其余；中足胫节端距 2 枚，另有 1–2 枚亚端距；后足胫节端距 2 枚。尾须 2 节，外尾须不明显长于内尾须；第 9 腹板具腹刺，小于尾须。左颚端齿远长于第 1 缘齿，第 2 缘齿退化，第 3 缘齿完全发育但短于第 1 缘齿，第 4 缘齿清晰可见；右颚第 2 缘齿完全发育、凹入很深；臼板无横脊。"
+    },
+    {
+      "label": "工蚁",
+      "text": "头壳宽 0.735–0.799 mm；左颚指数 1.059–1.311。有 4 条马氏管，基部连合成一束；中肠与后肠交界为混合段（mixed segment）。肠瓣脊上有 20–30 枚细长弯曲或钩状刺，位于脊的远端三分之一。仅 O. sylvaticus；分布于卡拉哈里北部林地沙土；在倒木下觅食；无经济重要性。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0847",
+      "citation": "Sands W. A. 1998. The identification of worker castes of termite genera from soils of Africa and the Middle East. Wallingford: CAB International.",
+      "locator": "pp. 215–217（Ovambotermes，worker，figs. 879–891，pl. 11: fig. 7）"
+    }
+  ],
+  "note": "Sands (1998) 仅描述工蚁；本属单种。书中分类检索部分种名作 O. silvaticus，生物学段落作 O. sylvaticus；本站物种页作 Ovambotermes sylvaticus。"
+}

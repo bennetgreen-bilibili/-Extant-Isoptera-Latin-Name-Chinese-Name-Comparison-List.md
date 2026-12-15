@@ -32,50 +32,84 @@
  "isTypeSpecies": false,
  "latin": "Planicapritermes longilabrum",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
-    "antennae": [
-     "触角 14 节。"
-    ],
-    "labrum": [
-     "上唇不对称，绕上颚基部弯曲或包裹，舌形，两侧向前汇成钝端。"
+    "head": [
+     "头长（HL）1.72（1.7–1.74）；"
     ],
     "legs": [
-     "胫节距 2:2:2；",
-     "中足胫节无棘。"
+     "后胫节长（HT）0.77（0.77–0.79）。"
     ],
-    "mandibles": [
-     "上唇不对称，绕上颚基部弯曲或包裹，舌形，两侧向前汇成钝端。",
-     "上颚不对称：左上颚中部强烈弯曲、基部粗厚、外区具脊与凹、前区匙形、端钝、内基区具一齿状突起，嵌入右上颚相应凹口；",
-     "右上颚平直。"
-    ],
-    "pilosity": [
-     "头与前胸背板被中等程度的刚毛。"
+    "measurements": [
+     "本文据 3 头兵蚁标本补充量度（mm）：头宽（HW）平均 1.24（1.22–1.25）；",
+     "头长（HL）1.72（1.7–1.74）；"
     ],
     "pronotum": [
-     "头与前胸背板被中等程度的刚毛。",
-     "前胸背板远窄于头，前叶极轻微上翘。"
+     "前胸背板宽（PW）0.71（0.7–0.72）；"
     ]
    },
    "worker": {
+    "antennae": [
+     "触角 13 节：第 I 节长于第 II 节，第 II 节短于第 III 节，其后各节长与宽逐渐增加。"
+    ],
+    "color": [
+     "胸部灰白色；"
+    ],
+    "fontanelle": [
+     "囟门稍可见。"
+    ],
+    "head": [
+     "头壳黄色，背面被长刚毛；",
+     "头长（HL）1.02（0.95–1.09）；"
+    ],
+    "labrum": [
+     "上唇具散生长刚毛。"
+    ],
+    "legs": [
+     "前胫节密被长刚毛。",
+     "后胫节长（HT）0.79（0.69–0.77）。"
+    ],
     "mandibles": [
-     "上颚见图 46：左上颚端齿小，第 1+2 缘齿愈合后的后缘长，第 3 缘齿发达；",
-     "右上颚第 2 缘齿后缘直，第 1 与第 2 缘齿之间成锐角。"
+     "左上颚端齿小于第 1+2 缘齿；",
+     "右上颚端齿与第 1 缘齿等大；"
+    ],
+    "measurements": [
+     "量度（17 头，mm）：头宽（HW）平均 0.86（0.85–0.88）；",
+     "头长（HL）1.02（0.95–1.09）；"
+    ],
+    "pilosity": [
+     "头壳黄色，背面被长刚毛；",
+     "后唇基中度膨大，具少数长刚毛。",
+     "上唇具散生长刚毛。",
+     "前、中、后胸背板边缘具少数长刚毛。",
+     "前基节外表面具少数短刚毛；",
+     "前胫节密被长刚毛。",
+     "腹部半透明，背板与腹板被多数大小不一的刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板宽（PW）0.46（0.4–0.56）；"
     ]
    }
   },
   "diagnosis": [
-   "新热带 Termitinae 具不对称弹射（snapping）上颚的兵蚁类群。",
-   "与扭白蚁属 Neocapritermes 最近缘，可能由后者衍生：两者工蚁—有翅成虫上颚完全相同（本属有翅成虫未知，故无从比较有翅成虫）；",
-   "兵蚁似 Neocapritermes，但头极扁、后缘三叶，触角 14 节（后者 15–16 节），前胸背板远窄于头，胫节距 2:2:2（后者 3:2:2，仅 N. bodkini 2:2:2）。"
+   "工蚁与平头平扭白蚁（P. planiceps）的区别：本种头壳卵形，后者头壳两侧平行、宽与长近等；",
+   "本种头壳刚毛较长而较少，后者较短而较多；",
+   "本种后唇基更膨大。",
+   "上颚大小：原文比较部分称本种左上颚端齿与左侧 P1+2 等大，而 P. planiceps 左上颚端齿略短于 P1+2；",
+   "但原文工蚁描述部分称本种左上颚端齿小于第 1+2 缘齿，前后矛盾，见注。",
+   "消化管：本种结肠具褶，P. planiceps 无；",
+   "右侧观本种混合段较长且呈管状，后者较短而宽；",
+   "本种峡部向右延伸、背面观不可见，后者背面观可见；",
+   "本种肠瓣具 3 对垫，呈三辐射对称，刺长而密、纵向排列，右下角具近端垫环，后者 3 对垫的刺短而稀、纵向排列，无近端垫环；",
+   "两者马氏管连接相同，均为两对管以同一点插入混合段。"
   ],
   "genus": "planicapritermes",
   "latin": "Planicapritermes longilabrum",
   "source": {
-   "citation": "Krishna K. 1968. Phylogeny and generic reclassification of the Capritermes complex (Isoptera, Termitidae, Termitinae). Bulletin of the American Museum of Natural History 138: 263–323.",
-   "id": "S0067",
-   "locator": "pp. 317–319（Planicapritermes 属征：Imago 未知、Soldier 与 Worker）"
+   "citation": "Almeida-Azevedo R., Azevedo R. A., Sobral R. & Morais J. W. 2021. First description of the worker of Planicapritermes longilabrum with notes on the nest of Planicapritermes planiceps (Blattaria: Isoptera: Termitidae). Acta Amazonica 51(1): 63–66.",
+   "id": "S0849",
+   "locator": "p. 64–65"
   },
   "status": "ok",
   "zh": "长唇平扭白蚁"

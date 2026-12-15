@@ -1,0 +1,21 @@
+{
+  "zh_name": "独角白蚁属",
+  "sections": [
+    {
+      "label": "鉴别要点",
+      "text": "工蚁头壳卵形；触角 14 节；后唇基显著膨大；前足胫节端距 3 枚，第 3 枚发达；中足胫节端距 2 枚、外侧另具 1–2 枚亚端距，后足胫节端距 2 枚。左颚端齿远长于第 1 缘齿，第 2 缘齿退化或缺失，第 3 缘齿完全发育，第 4 缘齿缩入；右颚第 2 缘齿完全发育、凹入很深；臼突异常大，近端缘全缘；臼板无横脊。"
+    },
+    {
+      "label": "工蚁",
+      "text": "头壳宽 0.933–0.978 mm；触角 14 节。有 4 条马氏管，基部连合，着生于单一憩室；第 3 后肠憩室（囊状）大。肠瓣六辐射对称，每脊有 20 至 30 枚以上大刺。仅 U. gaerdesi；分布于西南非洲；与 Angulitermes 一同在 Microhodotermes viator 的粪便堆中觅食；无经济重要性。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0847",
+      "citation": "Sands W. A. 1998. The identification of worker castes of termite genera from soils of Africa and the Middle East. Wallingford: CAB International.",
+      "locator": "pp. 238–240（Unicornitermes，worker，figs. 1071–1082，pl. 13: fig. 6）"
+    }
+  ],
+  "note": "Sands (1998) 仅描述工蚁；本属单种，仅 U. gaerdesi。"
+}

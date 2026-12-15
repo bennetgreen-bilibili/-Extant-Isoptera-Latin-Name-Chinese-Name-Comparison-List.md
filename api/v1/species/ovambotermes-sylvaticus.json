@@ -31,7 +31,41 @@
  },
  "isTypeSpecies": true,
  "latin": "Ovambotermes sylvaticus",
- "morphology": {},
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "worker": {
+    "head": [
+     "头壳宽 0.735–0.799 mm；"
+    ],
+    "measurements": [
+     "头壳宽 0.735–0.799 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "工蚁头壳卵形；",
+   "触角 14 节；",
+   "后唇基显著膨大、鼓突；",
+   "前足胫节端距 3 枚，第 3 枚退化或远小于其余；",
+   "中足胫节端距 2 枚，另有 1–2 枚亚端距；",
+   "后足胫节端距 2 枚。",
+   "尾须 2 节，外尾须不明显长于内尾须；",
+   "第 9 腹板具腹刺，小于尾须。",
+   "左颚端齿远长于第 1 缘齿，第 2 缘齿退化，第 3 缘齿完全发育但短于第 1 缘齿，第 4 缘齿清晰可见；",
+   "右颚第 2 缘齿完全发育、凹入很深；",
+   "臼板无横脊。"
+  ],
+  "genus": "ovambotermes",
+  "latin": "Ovambotermes sylvaticus",
+  "source": {
+   "citation": "Sands W. A. 1998. The identification of worker castes of termite genera from soils of Africa and the Middle East. Wallingford: CAB International.",
+   "id": "S0847",
+   "locator": "pp. 215–217（Ovambotermes，worker，figs. 879–891，pl. 11: fig. 7）"
+  },
+  "status": "ok",
+  "zh": "林地奥万博兰白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/ovambotermes-sylvaticus/",
  "rank": "species",
  "subspecies": [],

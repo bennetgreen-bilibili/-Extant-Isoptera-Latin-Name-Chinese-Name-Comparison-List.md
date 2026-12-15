@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1184,
+ "count": 1185,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -12020,14 +12020,14 @@
    "z": "圆胸圆球白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "stolotermes",
    "l": "Stolotermes africanus",
    "s": "stolotermes-africanus",
-   "t": "复眼中等大、卵形，前缘较直，距头下缘略多于其长度之半；",
+   "t": "复眼小，卵形，前缘平直；复眼下缘至头下缘的距离约为其长径的某分数（原文此分数 OCR 残损，无法辨读）。复眼最长径 0.24；复眼下缘至头下缘 0.16；",
    "z": "非洲胄白蚁"
   },
   {
@@ -12208,6 +12208,17 @@
    "s": "stylotermes-guiyangensis",
    "t": "复眼淡黄，其与触角窝的间距大致等于短径。",
    "z": "贵阳杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes halumicus",
+   "s": "stylotermes-halumicus",
+   "t": "单眼近卵形（米粒状）。复眼最大径 0.36 mm；单眼最大径 0.15 mm；复眼-单眼最小距离 0.05 mm；复眼至头壳边缘距离 0.10 mm。",
+   "z": "穿山甲杆白蚁"
   },
   {
    "b": "species",

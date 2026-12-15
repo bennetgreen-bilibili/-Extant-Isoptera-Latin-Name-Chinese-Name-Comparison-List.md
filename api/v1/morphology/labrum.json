@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1436,
+ "count": 1437,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -11527,14 +11527,14 @@
    "z": "兰棘白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "worker"
    ],
    "g": "planicapritermes",
    "l": "Planicapritermes longilabrum",
    "s": "planicapritermes-longilabrum",
-   "t": "上唇不对称，绕上颚基部弯曲或包裹，舌形，两侧向前汇成钝端。",
+   "t": "上唇具散生长刚毛。",
    "z": "长唇平扭白蚁"
   },
   {
@@ -14680,15 +14680,14 @@
    "z": "尤鲁帕里螺旋白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "stolotermes",
    "l": "Stolotermes africanus",
    "s": "stolotermes-africanus",
-   "t": "上唇宽舌形，前缘直或弯；上唇舌形，端部较直；",
+   "t": "上唇舌形，前缘较平直。",
    "z": "非洲胄白蚁"
   },
   {
@@ -14956,6 +14955,19 @@
    "s": "stylotermes-guiyangensis",
    "t": "上唇似扁方形，唇端前侧圆出而中央平直。",
    "z": "贵阳杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes halumicus",
+   "s": "stylotermes-halumicus",
+   "t": "上唇最大长 0.32–0.46；上唇最大宽 0.39–0.44；头壳中等橙黄色（10YR 8/8），近圆形，头至上唇端长大于宽；mm）：头至上唇端长 1.17–1.50；上唇最大长 0.29–0.40；上唇最大宽 0.35–0.43；上唇中等黄色（2.5Y 8/6），舌形，宽大于长；上唇长 0.32 mm；上唇宽 0.39 mm；",
+   "z": "穿山甲杆白蚁"
   },
   {
    "b": "species",

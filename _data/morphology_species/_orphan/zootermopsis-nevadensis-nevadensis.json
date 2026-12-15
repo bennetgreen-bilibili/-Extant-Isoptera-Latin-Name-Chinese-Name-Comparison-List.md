@@ -1,0 +1,17 @@
+{
+ "zh_name": "内华达动白蚁指名亚种",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "据 Haverty & Thorne (1989)：表皮烃表型 I，以 7,15- 和 5,17-二甲基二十一烷的同分异构混合物为特征。与纳丁亚种（Z. n. nuttingi，表型 III）在形态上无法区分；原作者指出当时未发现可用于区分两亚种的诊断形态特征，初步同工酶研究亦显示两表型复合体内有大量重叠。两表型的行为反应亦有差异。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0851",
+   "citation": "Haverty M. I. & Thorne B. L. 1989. Agonistic behavior correlated with hydrocarbon phenotypes in dampwood termites, Zootermopsis (Isoptera: Termopsidae). Journal of Insect Behavior 2(4): 523–543.",
+   "locator": "p. 523–524, 540"
+  }
+ ],
+ "note": "据 Haverty & Thorne (1989) 的亚种描述；原文主要基于表皮烃表型与攻击行为，未给出形态鉴别特征。本亚种对应表皮烃表型 I。"
+}

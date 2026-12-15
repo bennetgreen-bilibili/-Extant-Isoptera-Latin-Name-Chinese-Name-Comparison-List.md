@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1967,
+ "count": 1975,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -4897,6 +4897,17 @@
    "s": "cortaritermes-silvestrii",
    "t": "头形如图 83-84，黄褐色；",
    "z": "西尔韦斯特里利颚白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "coxotermes",
+   "l": "Coxotermes boukokoensis",
+   "s": "coxotermes-boukokoensis",
+   "t": "体淡黄至黄褐色。",
+   "z": "布科科基白蚁"
   },
   {
    "b": "species",
@@ -10064,6 +10075,17 @@
    "z": "塔库尔克里希纳扭白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "labidotermes",
+   "l": "Labidotermes celisi",
+   "s": "labidotermes-celisi",
+   "t": "头壳淡黄褐至黄褐色，触角鞭节黄褐至褐色，前胸背板与足黄色或淡黄褐色，腹部背板淡黄色。",
+   "z": "塞利斯钳白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier",
@@ -11162,6 +11184,17 @@
    "z": "标记大颚白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "megaprotermes",
+   "l": "Megaprotermes giffardii",
+   "s": "megaprotermes-giffardii",
+   "t": "体淡黄至黄白色，头壳黄色。",
+   "z": "吉法德大前白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -12111,6 +12144,17 @@
    "z": "指名亚种"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "microhodotermes",
+   "l": "Microhodotermes maroccanus",
+   "s": "microhodotermes-maroccanus",
+   "t": "大型工蚁头壳黄褐至铁锈色，触角鞭节与腹部背板黄色；小型工蚁头壳与前胸背板淡黄至黄褐，触角鞭节与腹部背板淡黄或黄色。",
+   "z": "摩洛哥小草白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier",
@@ -12122,6 +12166,17 @@
    "s": "microhodotermes-viator",
    "t": "头褐红色，向前略深，几乎扁平，打磨般光亮，很平凸或呈方形，两侧几直，角圆，后缘相当弱地弯；体连同胸与足淡红黄色；头不如 H. Aurivillii 大型工蚁那样完全的暗褐红色；体红黄色，发亮，光滑，仅足略具毛；上面几近光滑，褐色至黄褐色，头与胸略深；翅透明，前缘脉与缘脉带褐色；翅透明，带灰白色调；",
    "z": "旅游小草白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "microhodotermes",
+   "l": "Microhodotermes wasmanni",
+   "s": "microhodotermes-wasmanni",
+   "t": "大型工蚁头壳黄褐至铁锈色，触角鞭节与腹部背板黄色；小型工蚁头壳与前胸背板淡黄至黄褐，触角鞭节与腹部背板淡黄或黄色。",
+   "z": "沃斯曼小草白蚁"
   },
   {
    "b": "species",
@@ -17604,6 +17659,17 @@
    "z": "兰棘白蚁"
   },
   {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "planicapritermes",
+   "l": "Planicapritermes longilabrum",
+   "s": "planicapritermes-longilabrum",
+   "t": "胸部灰白色；",
+   "z": "长唇平扭白蚁"
+  },
+  {
    "b": "genus",
    "c": [
     "worker"
@@ -20995,6 +21061,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "stolotermes",
+   "l": "Stolotermes africanus",
+   "s": "stolotermes-africanus",
+   "t": "据 Emerson (1947) 对 1 头脱翅雄虫的描述：头、前胸背板和背板红褐色，腹板稍浅。",
+   "z": "非洲胄白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -21237,6 +21314,19 @@
    "s": "stylotermes-guiyangensis",
    "t": "兵蚁头部深黄褐色，上颚紫褐而颚基深褐带红，上唇与前胸背板黄褐，足淡黄而胫节较深。",
    "z": "贵阳杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes halumicus",
+   "s": "stylotermes-halumicus",
+   "t": "头壳中等橙色（5YR 6/8），后部较浅；前唇基灰白色，短，前缘凸。前唇基灰白色，每半侧中部黄色（10YR 8/8），短，扁平梯形，前缘凸，无毛。后唇基黄色（10YR 8/8），长与前唇基相等而较宽，每侧具 3 根刚毛。前胸背板淡黄色（2.5Y 8/4），最宽处位于前四分之一，前缘微凹，向后逐渐变窄，后缘具缺刻，被若干刚毛。据 1 头雌性有翅成虫：头壳中等红褐色（10R 3/6），头卵形，长大于宽；",
+   "z": "穿山甲杆白蚁"
   },
   {
    "b": "species",

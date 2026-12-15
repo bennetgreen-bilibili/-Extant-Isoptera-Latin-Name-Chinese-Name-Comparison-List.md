@@ -9276,17 +9276,6 @@
    "z": "僧伽罗稀白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "stolotermes",
-   "l": "Stolotermes africanus",
-   "s": "stolotermes-africanus",
-   "t": "后颏前部宽，最窄处小于最宽处之半；",
-   "z": "非洲胄白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -9439,6 +9428,17 @@
    "s": "stylotermes-fontanellus",
    "t": "后颏前部扩大，腰部狭长，腰缩指数约零点四四。",
    "z": "长囟杆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "stylotermes",
+   "l": "Stylotermes halumicus",
+   "s": "stylotermes-halumicus",
+   "t": "后颏长，前部宽，中部窄，前部较宽部分两侧呈双叶状，后叶宽于前叶，前部毛较多。后颏最大长 1.62–1.95；后颏最大宽 0.53–0.63；后颏最小宽 0.18–0.22；",
+   "z": "穿山甲杆白蚁"
   },
   {
    "b": "species",

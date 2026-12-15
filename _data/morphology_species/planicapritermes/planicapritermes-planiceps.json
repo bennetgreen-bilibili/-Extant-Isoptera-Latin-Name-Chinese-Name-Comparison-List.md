@@ -8,13 +8,18 @@
   },
   {
    "label": "工蚁",
-   "text": "上颚如图 46。左上颚端齿小，第 1+2 缘齿融合体的后缘长，第 3 缘齿发达；右上颚第 2 缘齿后缘直，第 1、2 缘齿间呈锐角。有翅成虫—工蚁上颚与 Neocapritermes 相同。",
-   "es": "Mandíbulas como en la figura 46. Mandíbula izquierda con diente apical pequeño, borde posterior de la fusión de los dientes marginales 1+2 largo, tercer diente marginal desarrollado; mandíbula derecha con el borde posterior del segundo diente marginal recto y ángulo agudo entre el primer y el segundo diente marginal. Las mandíbulas del alado y de la obrera son iguales a las de Neocapritermes."
+   "text": "上颚如图 46。左上颚端齿小，第 1+2 缘齿融合体的后缘长，第 3 缘齿发达；右上颚第 2 缘齿后缘直，第 1、2 缘齿间呈锐角。有翅成虫—工蚁上颚与 Neocapritermes 相同。另据 Almeida-Azevedo 等（2021）与长唇平扭白蚁（P. longilabrum）工蚁的比较：本种头壳两侧平行，宽与长近等；头壳刚毛较短而较多；后唇基膨大程度低于 P. longilabrum；左上颚端齿略短于 P1+2。消化管方面，本种结肠无褶；右侧观混合段较短而宽；峡部在背面观可见；肠瓣具 3 对垫，刺短而稀、纵向排列，无近端垫环；马氏管为两对，以同一点插入混合段。",
+   "es": "Mandíbulas como en la figura 46. Mandíbula izquierda con diente apical pequeño, borde posterior de la fusión de los dientes marginales 1+2 largo, tercer diente marginal desarrollado; mandíbula derecha con el borde posterior del segundo diente marginal recto y ángulo agudo entre el primer y el segundo diente marginal. Las mandíbulas del alado y de la obrera son iguales a las de Neocapritermes.Según la comparación de obreros con P. longilabrum de Almeida-Azevedo et al. (2021): la cápsula cefálica tiene lados paralelos y anchura y longitud equivalentes; las cerdas de la cápsula cefálica son más cortas y numerosas; el postclípeo está menos inflado que en P. longilabrum; el diente apical izquierdo es ligeramente más corto que P1+2. En el tubo digestivo, el colon no tiene pliegues; en vista lateral derecha el segmento mixto es más corto y ancho; el istmo es visible en vista dorsal; la válvula entérica tiene tres pares de cojines con espinas cortas y dispersas dispuestas longitudinalmente y sin anillo proximal; los túbulos de Malpighi son dos pares con el mismo punto de inserción en el segmento mixto."
   },
   {
    "label": "鉴别要点",
    "text": "本属与 Neocapritermes 最近缘、可能由其后裔衍生。两者有翅成虫—工蚁上颚相同；但 Neocapritermes 兵蚁头较厚，后缘均匀圆或中部微凹（本属头甚扁、后缘明显三叶），触角 15—16 节（本属 14 节），前胸背板明显鞍形、前叶明显上翘。",
    "es": "Este género es el más próximo a Neocapritermes y posiblemente derive de él. Las mandíbulas del alado y de la obrera son iguales en ambos; pero en el soldado de Neocapritermes la cabeza es más gruesa y el borde posterior uniformemente redondeado o débilmente cóncavo en el centro (en el presente género la cabeza es muy aplanada y el borde posterior claramente trilobulado), la antena tiene 15–16 artejos (14 en el presente género) y el pronoto es marcadamente seliforme con el lóbulo anterior claramente levantado."
+  },
+  {
+   "label": "其他",
+   "text": "据 Almeida-Azevedo 等（2021）：在巴西朗多尼亚州波多韦柳市附近马代拉河岸发现 2 个平头平扭白蚁巢，外形椭球形，位于地下近 15 cm 深处，质地为硬纸板质（carton），每个巢内有兵蚁、工蚁和 1 头蚁后；此前该种仅在土表腐朽树干中被记录。仅少数白蚁种类营地下硬纸板质巢。",
+   "es": "Según Almeida-Azevedo et al. (2021): se encontraron dos nidos de P. planiceps en Rondônia, cerca de la ciudad de Porto Velho, en los márgenes del río Madeira; los nidos tenían forma elipsoidal y se hallaban a casi 15 cm bajo tierra, con textura de cartón, y cada uno contenía soldados, obreros y una reina; hasta entonces la especie solo se había registrado en troncos en descomposición sobre el suelo. Solo unas pocas especies de termitas construyen nidos de cartón bajo tierra."
   }
  ],
  "sources": [
@@ -22,7 +27,12 @@
    "id": "S0746",
    "citation": "Krishna K., 1968, Bulletin of the American Museum of Natural History 138(5): 263—323",
    "locator": "Planicapritermes（模式种 planiceps）属级描述, p. 317—318"
+  },
+  {
+   "id": "S0849",
+   "citation": "Almeida-Azevedo R., Azevedo R. A., Sobral R. & Morais J. W. 2021. First description of the worker of Planicapritermes longilabrum with notes on the nest of Planicapritermes planiceps (Blattaria: Isoptera: Termitidae). Acta Amazonica 51(1): 63–66.",
+   "locator": "p. 65"
   }
  ],
- "note": "注意：原文为新建单型属 Planicapritermes 的属级描述，模式种即本种，Fig. 45 为 planiceps 正模；原文未另列独立种级鉴别，故本条文字实为属级（对本种即种级）性状，引用时须核对。OCR 问题：双栏排版错行，工蚁与「Relationships」两栏文字交错，已按文意归位；有翅成虫 Unknown。"
+ "note": "注意：原文为新建单型属 Planicapritermes 的属级描述，模式种即本种，Fig. 45 为 planiceps 正模；原文未另列独立种级鉴别，故本条文字实为属级（对本种即种级）性状，引用时须核对。OCR 问题：双栏排版错行，工蚁与「Relationships」两栏文字交错，已按文意归位；有翅成虫 Unknown。 工蚁比较性状与巢的记录据 Almeida-Azevedo 等（2021）增补；原文比较部分称本种左上颚端齿略短于 P1+2。"
 }
