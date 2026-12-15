@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1072,
+ "count": 1074,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -3783,6 +3783,40 @@
    "s": "dissimulitermes-invisibilis",
    "t": "前胫节长 0.78–0.85（均值 0.82）；前胫节宽 0.13–0.20（均值 0.16）；前胫节指数 0.16–0.26（均值 0.19）；后胫节长 0.98–1.10（均值 1.04）；",
    "z": "隐形隐藏白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes aporeticus",
+   "s": "diversitermes-aporeticus",
+   "t": "胫节距式 2:2:2。各胫节端距 2 枚。",
+   "z": "怀疑歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes diversimiles",
+   "s": "diversitermes-diversimiles",
+   "t": "II 型（n=10）头长 0.82–0.94、头宽 0.97–1.10、前胸背板宽 0.56–0.68、后足胫节 0.98–1.18。",
+   "z": "多兵歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes tiapuan",
+   "s": "diversitermes-tiapuan",
+   "t": "II 型（n=13）头长 0.77–0.92、头宽 0.88–1.02、前胸背板宽 0.40–0.60、后足胫节 0.77–1.12。",
+   "z": "长简鼻歧白蚁"
   },
   {
    "b": "species",
@@ -9274,17 +9308,6 @@
     "soldier"
    ],
    "g": "pericapritermes",
-   "l": "Pericapritermes latignathus",
-   "s": "pericapritermes-latignathus",
-   "t": "胫节距式三比二比二，跗节四节。",
-   "z": "多毛近扭白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
-    "soldier"
-   ],
-   "g": "pericapritermes",
    "l": "Pericapritermes modiglianii",
    "s": "pericapritermes-modiglianii",
    "t": "中足胫节外缘具 2 枚细长端刺。",
@@ -10389,14 +10412,14 @@
    "z": "大鼻鼻白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "rhynchotermes",
    "l": "Rhynchotermes amazonensis",
    "s": "rhynchotermes-amazonensis",
-   "t": "前足基节各具一个齿状突起。",
+   "t": "前足基节突亚圆柱形。",
    "z": "亚马孙喙白蚁"
   },
   {
@@ -10420,51 +10443,53 @@
    "g": "rhynchotermes",
    "l": "Rhynchotermes bulbinasus",
    "s": "rhynchotermes-bulbinasus",
-   "t": "前足基节上的突起狭三角形、尖锐，向前突出。各足均长，后足最长。前足基节前缘有一尖的隆起。",
+   "t": "前足基节上的突起狭三角形、尖锐，向前突出。各足均长，后足最长。小型兵（n=6）头长（含鼻）1.78—1.87（1.83）、头宽 0.78—0.87（0.83）、前胸背板宽 0.43—0.53（0.49）、后足胫节 1.09—1.15（1.12）。前足基节前缘有一尖的隆起。",
    "z": "葱鼻喙白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "rhynchotermes",
    "l": "Rhynchotermes diphyes",
    "s": "rhynchotermes-diphyes",
-   "t": "前足基节各具一个齿状突起。",
+   "t": "前足基节突圆锥形。前足基节突圆柱形；",
    "z": "黑白喙白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "rhynchotermes",
    "l": "Rhynchotermes matraga",
    "s": "rhynchotermes-matraga",
-   "t": "前足基节各具一个齿状突起。",
+   "t": "前足基节突亚圆柱形。",
    "z": "马特拉加喙白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "rhynchotermes",
    "l": "Rhynchotermes nasutissimus",
    "s": "rhynchotermes-nasutissimus",
-   "t": "前足基节各具一个齿状突起。",
+   "t": "前足基节突圆锥形。后足胫节 1.50–1.65（1.58）/1.53–1.62（1.57）；",
    "z": "巨鼻喙白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "alate"
    ],
    "g": "rhynchotermes",
    "l": "Rhynchotermes perarmatus",
    "s": "rhynchotermes-perarmatus",
-   "t": "前足基节各具一个齿状突起。",
+   "t": "前足基节突圆锥形。后足胫节 1.37–1.47（1.42）。",
    "z": "全武喙白蚁"
   },
   {

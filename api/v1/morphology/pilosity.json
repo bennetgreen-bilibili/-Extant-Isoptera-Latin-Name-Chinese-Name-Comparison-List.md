@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1119,
+ "count": 1128,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -3186,6 +3186,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes camelus",
+   "s": "cryptotermes-camelus",
+   "t": "头部整体毛被稀疏；",
+   "z": "骆驼堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "cryptotermes",
@@ -3629,6 +3640,19 @@
    "z": "岛生间断白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes aporeticus",
+   "s": "diversitermes-aporeticus",
+   "t": "股节疏生毛、内缘少数刚毛，胫节毛多、端部更密；头壳具 2 根头顶刚毛、4 根额管基部刚毛及多数微毛；前胸背板前缘 2–4 根刚毛；中、后胸背板无刚毛。毛序似大型兵。前胸背板前缘少数刚毛、后缘短毛；中、后胸背板无刚毛、后缘短毛；腹背板表面短毛、后缘一列刚毛；头、前胸背板、腹背板与腹板密被毛及稀疏刚毛。",
+   "z": "怀疑歧白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier",
@@ -3639,6 +3663,32 @@
    "s": "diversitermes-castaniceps",
    "t": "头有极细的毛，另有若干刚毛；腹背板有极细毛，并具后刚毛排。中型：色与被毛同大型。头仅有少数刚毛；腹背板仅有少数显微毛，但有后刚毛排。腹背板薄毛，后刚毛排不明显。",
    "z": "栗头歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes diversimiles",
+   "s": "diversitermes-diversimiles",
+   "t": "头壳具 2 根头顶刚毛、4 根额管基部刚毛及多数微毛；前胸背板前缘 0–2 根刚毛及稀疏微毛；中、后胸背板无刚毛；腹背板后缘 4–6 根刚毛，表面多微毛；腹板密被斜毛，后缘 6–10 根刚毛。头壳具散生刚毛与毛；前胸背板前叶 2–6 根刚毛及稀疏短毛；中、后胸背板数根短毛、无刚毛；腹背板后缘一列刚毛、表面稀疏短毛；头壳密被短斜毛及 6–10 根短刚毛；上唇约 10 根刚毛及多根短毛；",
+   "z": "多兵歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes tiapuan",
+   "s": "diversitermes-tiapuan",
+   "t": "头壳具 2 根头顶刚毛、4 根额管基部刚毛及多数微毛；前胸背板前缘 0–2 根刚毛；中、后胸背板无刚毛；腹背板后缘 4–6 根长刚毛，表面稀疏微毛；腹板后缘一列长刚毛，表面密被长短不一的斜毛。头壳具散生刚毛与毛；前胸背板前叶 2–6 根刚毛及稀疏短毛；中、后胸背板数根短毛、无刚毛；腹背板后缘一列刚毛、表面稀疏短毛；头壳具稀疏刚毛，密被短斜毛；上唇约 10 根刚毛及多根短毛；前胸背板具稀疏刚毛，密被短斜毛、边缘更多；",
+   "z": "长简鼻歧白蚁"
   },
   {
    "b": "genus",
@@ -9359,6 +9409,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes kistneri",
+   "s": "odontotermes-kistneri",
+   "t": "头与体疏被毛。上唇舌形，前缘具 5–6 根长毛状刚毛。",
+   "z": "基斯特纳土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker",
     "alate"
    ],
@@ -9563,12 +9625,13 @@
   {
    "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker"
    ],
    "g": "odontotermes",
    "l": "Odontotermes profeae",
    "s": "odontotermes-profeae",
-   "t": "头部毛被稀疏，前胸背板毛被较头部为密。上唇三角形，端部尖而透明，两侧各一行刚毛及数根微小毛。",
+   "t": "头部毛被稀疏，前胸背板毛被较头部为密。上唇三角形，端部尖而透明，两侧各一行刚毛及数根微小毛。头中度被毛，体密被毛。",
    "z": "前菲氏土白蚁"
   },
   {
@@ -10271,17 +10334,6 @@
    "s": "pericapritermes-gutianensis",
    "t": "上部散布数根刚毛，前胸背板周缘及中、后胸背板后缘疏生长刚毛，腹部背板除几根刚毛外尚有较多软毛。",
    "z": "古田近扭白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
-    "soldier"
-   ],
-   "g": "pericapritermes",
-   "l": "Pericapritermes latignathus",
-   "s": "pericapritermes-latignathus",
-   "t": "头部几无毛，上唇前缘有四根长刚毛，中部另有四根短刚毛，后颏近前缘处生两根刚毛；前胸背板散生少量毛，周缘具短刚毛；腹部软毛稠密，每节背板兼有微毛与长刚毛。",
-   "z": "多毛近扭白蚁"
   },
   {
    "b": "species",
@@ -11083,6 +11135,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes amazonensis",
+   "s": "rhynchotermes-amazonensis",
+   "t": "头具 6 根长刚毛（2 根背位、4 根侧位），上唇 6 根，前胸背板前叶 3 根长刚毛。头 4 根背位长刚毛；前胸背板无刚毛。",
+   "z": "亚马孙喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -11102,6 +11165,53 @@
    "s": "rhynchotermes-bulbinasus",
    "t": "头囊毛被由 2 根较长的毛与通常 6 根较短的毛组成，左右对称排列；",
    "z": "葱鼻喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes diphyes",
+   "s": "rhynchotermes-diphyes",
+   "t": "头 4–6 根长刚毛，上唇 2 根，前胸背板每侧叶 2 根长刚毛，前足基节具短刚毛。头 6–10 根长刚毛。囟旁具两列短而端部深色的刚毛。",
+   "z": "黑白喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes matraga",
+   "s": "rhynchotermes-matraga",
+   "t": "头 6 根长刚毛（4 根侧位、2 根中位），前胸背板前叶 2–4 根长刚毛及一组短刚毛。",
+   "z": "马特拉加喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes nasutissimus",
+   "s": "rhynchotermes-nasutissimus",
+   "t": "头 6 根长刚毛（4 根侧位、2 根中位），前胸背板前叶 2–4 根长刚毛。腹背板刚毛散布于整个背板；",
+   "z": "巨鼻喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes perarmatus",
+   "s": "rhynchotermes-perarmatus",
+   "t": "头 2 根长端刚毛，上唇 4 根明显刚毛，前胸背板前缘 2 根长刚毛及数根短刚毛。腹背板刚毛集中于后缘；",
+   "z": "全武喙白蚁"
   },
   {
    "b": "species",

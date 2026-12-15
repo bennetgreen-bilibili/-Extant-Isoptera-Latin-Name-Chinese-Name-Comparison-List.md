@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1941,
+ "count": 1948,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -4259,6 +4259,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes camelus",
+   "s": "cryptotermes-camelus",
+   "t": "前胸背板前侧毛较密。前胸背板前缘具弱而不规则弯曲的切刻；前胸背板最大长 0.79、最大宽 1.06；",
+   "z": "骆驼堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "cryptotermes",
@@ -5238,6 +5249,18 @@
    "z": "隐形隐藏白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes aporeticus",
+   "s": "diversitermes-aporeticus",
+   "t": "前胸背板宽约头宽之半；前胸背板前缘 2–4 根刚毛；前胸背板宽约头宽 2/3；前胸背板前缘少数刚毛、后缘短毛；大型工蚁两型：I 型前胸背板窄，左上颚 M3 与 MPr 间间隙窄；II 型较 I 型稍大，前胸背板较宽；",
+   "z": "怀疑歧白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier",
@@ -5249,6 +5272,32 @@
    "s": "diversitermes-castaniceps",
    "t": "前胸背板强烈鞍形，前缘不凹。前胸背板鞍形，前缘不凹。前胸背板鞍形较弱，前缘不凹。前胸背板明显鞍形，前缘不凹。前胸背板如 diversimiles，宽等于连复眼的头宽。",
    "z": "栗头歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes diversimiles",
+   "s": "diversitermes-diversimiles",
+   "t": "前胸背板前缘 0–2 根刚毛及稀疏微毛；前胸背板前叶 2–6 根刚毛及稀疏短毛；大型工蚁 I 型：前胸背板较窄；II 型：较 I 型稍大，前胸背板较宽；前胸、中胸、后胸背板黄褐；前胸背板密毛、边缘更多；前胸背板前缘近直、略内凹，两侧凸、向后收窄；",
+   "z": "多兵歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes tiapuan",
+   "s": "diversitermes-tiapuan",
+   "t": "前胸背板前缘 0–2 根刚毛；前胸背板前缘凸、不内凹；前胸背板前叶 2–6 根刚毛及稀疏短毛；大型工蚁 I 型：前胸背板较窄；II 型：较 I 型稍大，前胸背板较宽；前胸背板褐色；前胸背板具稀疏刚毛，密被短斜毛、边缘更多；前胸背板前缘近直、略内凹，两侧凸、向后收窄；",
+   "z": "长简鼻歧白蚁"
   },
   {
    "b": "genus",
@@ -15494,6 +15543,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes kistneri",
+   "s": "odontotermes-kistneri",
+   "t": "前胸背板马鞍形，远宽于长，前缘中部具深凹缺，后缘中部内曲。前胸背板马鞍形，前缘弱凹缺，后缘内凹。前胸背板最大长 0.27/0.25、最大宽 0.65–0.70/0.50–0.60。",
+   "z": "基斯特纳土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "odontotermes",
@@ -16683,19 +16744,6 @@
    "s": "pericapritermes-heteronotus",
    "t": "前胸背板前叶后缘中部略凹入并具少数长毛；前胸、中胸、后胸背板后缘各有若干长毛。前胸背板前叶后缘中部不凹或几乎不凹。",
    "z": "异背近扭白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
-    "soldier",
-    "worker",
-    "alate"
-   ],
-   "g": "pericapritermes",
-   "l": "Pericapritermes latignathus",
-   "s": "pericapritermes-latignathus",
-   "t": "前胸背板散生少量毛，周缘具短刚毛；前胸背板马鞍状，前后缘均微凸，中央凹缘不明显。前胸背板竖起的前部大于后部。前胸背板前缘直，中央无缺刻或仅极微弱，前侧角略前伸，后缘中部向前凹。",
-   "z": "多毛近扭白蚁"
   },
   {
    "b": "species",
@@ -19567,6 +19615,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes amazonensis",
+   "s": "rhynchotermes-amazonensis",
+   "t": "前胸背板前叶长宽约相等；前胸背板前叶长大于宽；前胸背板无刚毛。",
+   "z": "亚马孙喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -19586,6 +19645,28 @@
    "s": "rhynchotermes-bulbinasus",
    "t": "前胸背板前叶陡然上翘，两侧呈深色凹缺状；",
    "z": "葱鼻喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes nasutissimus",
+   "s": "rhynchotermes-nasutissimus",
+   "t": "前胸背板前侧角略向前；前胸背板长 0.67–0.75（0.71）/0.65–0.72（0.69）、宽 1.22–1.32（1.27）/1.20–1.35（1.26）；",
+   "z": "巨鼻喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes perarmatus",
+   "s": "rhynchotermes-perarmatus",
+   "t": "前胸背板前侧角略向下、前中角向上；前胸背板长 1.07–1.32（1.24）、宽 0.70–0.75（0.72）（原文如此，长宽疑互换）；",
+   "z": "全武喙白蚁"
   },
   {
    "b": "species",

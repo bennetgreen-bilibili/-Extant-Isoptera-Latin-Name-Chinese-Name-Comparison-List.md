@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 896,
+ "count": 900,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1466,6 +1466,17 @@
    "s": "cryptotermes-aequacornis",
    "t": "头高不含后颏 0.82—0.96（0.91±0.063，0.82）；",
    "z": "等角堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes camelus",
+   "s": "cryptotermes-camelus",
+   "t": "头高（不含后颏）0.62；",
+   "z": "骆驼堆砂白蚁"
   },
   {
    "b": "species",
@@ -6386,6 +6397,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes kistneri",
+   "s": "odontotermes-kistneri",
+   "t": "后颏亚长方形，略长于宽，向前略收窄。后颏长 0.75–0.80、宽 0.45。",
+   "z": "基斯特纳土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes kulkarni",
    "s": "odontotermes-kulkarni",
    "t": "后颏近长方形。",
@@ -7083,17 +7105,6 @@
    "s": "pericapritermes-gutianensis",
    "t": "后颏长，最宽处在前面四分之一附近，中部狭而平行。",
    "z": "古田近扭白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
-    "soldier"
-   ],
-   "g": "pericapritermes",
-   "l": "Pericapritermes latignathus",
-   "s": "pericapritermes-latignathus",
-   "t": "后颏延长，两侧中部几近平行，最宽处在端部四分之一。",
-   "z": "多毛近扭白蚁"
   },
   {
    "b": "species",
@@ -8845,6 +8856,39 @@
    "s": "reticulitermes-zhaoi",
    "t": "后颏较长，长约为腰狭的八至十倍，腰狭与头宽之比约为一比六至七，腰缩指数零点三一至零点三七。",
    "z": "赵氏散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes amazonensis",
+   "s": "rhynchotermes-amazonensis",
+   "t": "后颏亚长方形；",
+   "z": "亚马孙喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes diphyes",
+   "s": "rhynchotermes-diphyes",
+   "t": "后颏亚四方形；",
+   "z": "黑白喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes matraga",
+   "s": "rhynchotermes-matraga",
+   "t": "后颏四方形；",
+   "z": "马特拉加喙白蚁"
   },
   {
    "b": "species",

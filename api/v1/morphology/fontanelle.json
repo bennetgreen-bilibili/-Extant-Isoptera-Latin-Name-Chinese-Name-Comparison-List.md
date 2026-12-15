@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 901,
+ "count": 906,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -2443,6 +2443,41 @@
    "s": "dissimulitermes-invisibilis",
    "t": "如属所述：雌性囟大而圆，雄性囟不显；",
    "z": "隐形隐藏白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes aporeticus",
+   "s": "diversitermes-aporeticus",
+   "t": "囟大而明显、Y 形，黄或淡褐。",
+   "z": "怀疑歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes diversimiles",
+   "s": "diversitermes-diversimiles",
+   "t": "蜕裂线与囟明显；囟明显、Y 形；",
+   "z": "多兵歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes tiapuan",
+   "s": "diversitermes-tiapuan",
+   "t": "蜕裂线与囟明显；囟明显、Y 形；",
+   "z": "长简鼻歧白蚁"
   },
   {
    "b": "species",
@@ -7174,18 +7209,6 @@
   {
    "b": "species",
    "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "pericapritermes",
-   "l": "Pericapritermes latignathus",
-   "s": "pericapritermes-latignathus",
-   "t": "头部长方形，前部稍窄，后缘微凸，囟小而成圆点；中缝线伸至囟位稍后。囟白色，椭圆而凹下，位于头背中点，大小与复眼相近。",
-   "z": "多毛近扭白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
     "soldier"
    ],
    "g": "pericapritermes",
@@ -8269,6 +8292,39 @@
    "s": "rhinotermes-manni",
    "t": "囟点小，具一沟自开口通至上唇。囟点伸出一短截形管，指向唇基深沟。角（唇基）由自囟点发出的 V 形沟勾出轮廓，长而宽，具中沟。囟点半透明，小，圆，开口位置甚靠前。",
    "z": "曼鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes amazonensis",
+   "s": "rhynchotermes-amazonensis",
+   "t": "囟明显、圆形、发白；",
+   "z": "亚马孙喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes diphyes",
+   "s": "rhynchotermes-diphyes",
+   "t": "囟旁具两列短而端部深色的刚毛。",
+   "z": "黑白喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes perarmatus",
+   "s": "rhynchotermes-perarmatus",
+   "t": "囟明显、圆形、发白；",
+   "z": "全武喙白蚁"
   },
   {
    "b": "genus",

@@ -32,42 +32,99 @@
  "isTypeSpecies": false,
  "latin": "Rhynchotermes perarmatus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
-    "antennae": [
-     "触角 14 节，第 3 节长于相邻各节。"
+    "color": [
+     "后唇基附近 4 个淡色斑与单眼近等大；"
+    ],
+    "eyes": [
+     "头侧视图复眼后方部分长；",
+     "复眼中等大；",
+     "单眼中等大、肾形、背位；",
+     "后唇基附近 4 个淡色斑与单眼近等大；",
+     "复眼最大径 0.40–0.47（0.44）；",
+     "复眼间距 1.05–1.07（1.06）；",
+     "单眼最大径 0.20–0.25（0.22）、最小径 0.17–0.20（0.19）；",
+     "复眼至单眼距 0.05–0.07（0.06）；"
+    ],
+    "head": [
+     "头侧视图复眼后方部分长；",
+     "雄，括号内为均值，n=6）：头长 1.12–1.25（1.17）；",
+     "连眼头宽 1.50–1.57（1.54）；"
+    ],
+    "legs": [
+     "后足胫节 1.37–1.47（1.42）。"
     ],
     "mandibles": [
-     "上颚第 1 齿与第 2 齿等大；"
+     "右上颚 M2 高度退化；"
+    ],
+    "measurements": [
+     "量度（mm；",
+     "雄，括号内为均值，n=6）：头长 1.12–1.25（1.17）；",
+     "连眼头宽 1.50–1.57（1.54）；"
+    ],
+    "pilosity": [
+     "腹背板刚毛集中于后缘；"
+    ],
+    "pronotum": [
+     "前胸背板前侧角略向下、前中角向上；",
+     "前胸背板长 1.07–1.32（1.24）、宽 0.70–0.75（0.72）（原文如此，长宽疑互换）；"
+    ],
+    "wings": [
+     "连翅基片前翅长 13.01–14.28（13.58）；"
     ]
    },
    "soldier": {
+    "antennae": [
+     "头壳梨形，触角节长；"
+    ],
+    "color": [
+     "头橙色至红褐色。"
+    ],
+    "head": [
+     "头壳梨形，触角节长；",
+     "额管亚圆柱形，较头壳长约 50%，稍向下，头背轮廓凹。"
+    ],
+    "labrum": [
+     "上唇亚长方形；"
+    ],
     "legs": [
-     "前足基节各具一个齿状突起。"
+     "前足基节突圆锥形。"
     ],
     "mandibles": [
-     "上颚相当粗壮，极强弯曲，中部具一枚四角形齿；"
+     "上颚约长为额管 2/3，具圆锥形缘齿，均匀弯曲；"
+    ],
+    "measurements": [
+     "量度（mm，括号内为均值）：头长 2.50–3.12（2.89）、头宽 0.93–1.18（1.10）、前胸背板宽 0.50–0.62（0.59）、后足胫节 1.71–2.03（1.89），n=13。"
+    ],
+    "pilosity": [
+     "头 2 根长端刚毛，上唇 4 根明显刚毛，前胸背板前缘 2 根长刚毛及数根短刚毛。"
     ]
    },
    "worker": {
-    "mandibles": [
-     "上颚第 1 齿与第 2 齿等长。"
+    "color": [
+     "后唇基中纵线深褐色、不完整。"
+    ],
+    "fontanelle": [
+     "囟明显、圆形、发白；"
+    ],
+    "measurements": [
+     "量度（mm，括号内为均值）：头长 1.07–1.17（1.11）、头宽 1.27–1.32（1.29）、前胸背板宽 0.65–0.67（0.66）、后足胫节 1.52–1.70（1.64），n=8。"
     ]
    }
   },
   "diagnosis": [
-   "Holmgren 1912 以 Armitermes 的亚属（Rhynchotermes n. subg.）建立，当时只含 nasutissimus 一种（Mato Grosso、巴拉圭、玻利维亚）。",
-   "与同属其它亚属的区别在检索表中给出：有翅成虫上颚第 1 齿与第 2 齿等大，触角 14 节，第 3 节长于相邻各节；",
-   "兵蚁上颚相当粗壮、极强弯曲，中部有一枚四角形齿，基部很发达并具锐利的磨区角，「鼻」（额管）很长，前足基节各有一齿状突起；",
-   "工蚁上颚第 1 齿与第 2 齿等长。"
+   "与 R. bulbinasus 相比，本种额管亚圆柱形且兵蚁单型；",
+   "bulbinasus 额管基部膨大、兵蚁二型。",
+   "R. major 为异名。"
   ],
   "genus": "rhynchotermes",
   "latin": "Rhynchotermes perarmatus",
   "source": {
-   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
-   "id": "S0033",
-   "locator": "p. 55（archive.org 项 biostor-184513 页面图像）"
+   "citation": "Constantini, J. P.; Cancello, E. M. 2016. A taxonomic revision of the Neotropical termite genus Rhynchotermes (Isoptera, Termitidae, Syntermitinae). Zootaxa 4109(5): 501–522.",
+   "id": "S0299",
+   "locator": "pp. 515–518（描述）；p. 512（表 1）；pp. 513, 515（表 2、3）"
   },
   "status": "ok",
   "zh": "全武喙白蚁"

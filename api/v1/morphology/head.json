@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2133,
+ "count": 2139,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -5251,6 +5251,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes camelus",
+   "s": "cryptotermes-camelus",
+   "t": "头侧面密布小刻点，具一巨大的半球形额缘（frontal flange），两侧平行；头背面在额缘后方缢缩；头部整体毛被稀疏；头长至颊角端 1.19；额角后最小头宽 1.01；头高（不含后颏）0.62；",
+   "z": "骆驼堆砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -6328,12 +6339,14 @@
   {
    "b": "genus",
    "c": [
-    "soldier"
+    "soldier",
+    "worker",
+    "alate"
    ],
    "g": "diversitermes",
    "l": "Diversitermes aporeticus",
    "s": "diversitermes-aporeticus",
-   "t": "中型与小型兵：头壳或多或少明显呈哑铃状缢缩；",
+   "t": "大型兵：头壳比例较宽，椭圆形或亚长方形，触角后无缢缩；头背轮廓凸；前胸背板宽约头宽之半；头壳具 2 根头顶刚毛、4 根额管基部刚毛及多数微毛；中型兵：头背观两侧近平行或稍收窄，中部具中等缢缩；前胸背板宽约头宽 2/3；头背轮廓在触角后略隆起；头侧轮廓似中型兵但额管比例更长；头壳微毛似大型兵，额管散生微毛、仅端部 1/4 具密短毛。头背观椭圆形；头壳背观椭圆形，被多数长毛。",
    "z": "怀疑歧白蚁"
   },
   {
@@ -6350,25 +6363,29 @@
    "z": "栗头歧白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker",
+    "alate"
    ],
    "g": "diversitermes",
    "l": "Diversitermes diversimiles",
    "s": "diversitermes-diversimiles",
-   "t": "中型与小型兵：头壳或多或少明显呈哑铃状缢缩；",
+   "t": "头壳具 2 根头顶刚毛、4 根额管基部刚毛及多数微毛；头壳梨形，两侧强凸；头后部较宽，触角后具明显缢缩；头背面轮廓在缢缩与额管之间呈凸起；头壳黄至褐黄；头壳具散生刚毛与毛；II 型（n=10）头长 0.82–0.94、头宽 0.97–1.10、前胸背板宽 0.56–0.68、后足胫节 0.98–1.18。头壳密被短斜毛及 6–10 根短刚毛；后唇基毛多但较头壳稀；头壳卵形，后角略呈棱角；",
    "z": "多兵歧白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker",
+    "alate"
    ],
    "g": "diversitermes",
    "l": "Diversitermes tiapuan",
    "s": "diversitermes-tiapuan",
-   "t": "中型与小型兵：头壳或多或少明显呈哑铃状缢缩；",
+   "t": "大型兵：头淡褐；头壳具 2 根头顶刚毛、4 根额管基部刚毛及多数微毛；头壳近卵形、略具棱角，两侧向后收窄；头后部较宽，触角后具明显缢缩；头背面轮廓在缢缩与额管之间呈凸起；头壳黄至褐黄；头壳具散生刚毛与毛；II 型（n=13）头长 0.77–0.92、头宽 0.88–1.02、前胸背板宽 0.40–0.60、后足胫节 0.77–1.12。头壳具稀疏刚毛，密被短斜毛；后唇基毛多、大小不一，较头壳毛长且稀疏；头壳卵形，后角略呈棱角；",
    "z": "长简鼻歧白蚁"
   },
   {
@@ -11906,7 +11923,7 @@
    "g": "microcerotermes",
    "l": "Microcerotermes bugnioni",
    "s": "microcerotermes-bugnioni",
-   "t": "触角与上唇远较头色淡；后唇基、前胸背板与腹部背板较头色淡；",
+   "t": "触角与上唇远较头色淡；上颚长/头长 0.53—0.55；后唇基、前胸背板与腹部背板较头色淡；",
    "z": "布格尼恩锯白蚁"
   },
   {
@@ -16864,6 +16881,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes kistneri",
+   "s": "odontotermes-kistneri",
+   "t": "头壳、上唇与上颚基部褐黄；头壳中部较淡；头壳亚长方形至卵形，长大于宽；颚长与头长之比 0.73–0.77；大型工蚁：头壳、上唇、上颚基部与胸部淡褐黄；头壳近方形，两侧近直，后缘圆。头宽大于长。头长 1.20–1.30/0.65–0.70；",
+   "z": "基斯特纳土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "odontotermes",
@@ -17102,12 +17131,13 @@
   {
    "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker"
    ],
    "g": "odontotermes",
    "l": "Odontotermes profeae",
    "s": "odontotermes-profeae",
-   "t": "头部毛被稀疏，前胸背板毛被较头部为密。头近长方形，两侧弱凸；",
+   "t": "头部毛被稀疏，前胸背板毛被较头部为密。头近长方形，两侧弱凸；头壳黄至褐黄；",
    "z": "前菲氏土白蚁"
   },
   {
@@ -18092,19 +18122,6 @@
    "s": "pericapritermes-heteronotus",
    "t": "头长 2.86、头宽 1.39；头长 2.54、头宽 1.28；头的唇基略膨大；头长 0.97、头宽 1.04；",
    "z": "异背近扭白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
-    "soldier",
-    "worker",
-    "alate"
-   ],
-   "g": "pericapritermes",
-   "l": "Pericapritermes latignathus",
-   "s": "pericapritermes-latignathus",
-   "t": "头部红黄，后缘稍淡，中线褐红；头部长方形，前部稍窄，后缘微凸，囟小而成圆点；头后部圆形，前端扩展，最宽处在触角窝部位。后唇基显著隆起，其长约当宽度之半，中央纵缝不明显，颜色与头顶相同。头宽卵形，几近圆形，背面弓状隆起。囟白色，椭圆而凹下，位于头背中点，大小与复眼相近。",
-   "z": "多毛近扭白蚁"
   },
   {
    "b": "species",
@@ -20801,6 +20818,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes amazonensis",
+   "s": "rhynchotermes-amazonensis",
+   "t": "大型兵头壳梨形，触角后略缢缩；额管（鼻）圆锥形，较头壳长约 1/3，头背轮廓凹。小型兵头圆；头长含额管，括号内为均值）：大型头长 1.60–1.78（1.67）、头宽 0.84–0.90（0.87）、前胸背板宽 0.50–0.53（0.50）、后足胫节 1.03–1.15（1.08），n=15；",
+   "z": "亚马孙喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -20818,8 +20846,54 @@
    "g": "rhynchotermes",
    "l": "Rhynchotermes bulbinasus",
    "s": "rhynchotermes-bulbinasus",
-   "t": "长毛位于头顶、象鼻平面之上，短毛位于该平面之下；",
+   "t": "长毛位于头顶、象鼻平面之上，短毛位于该平面之下；小型兵（n=6）头长（含鼻）1.78—1.87（1.83）、头宽 0.78—0.87（0.83）、前胸背板宽 0.43—0.53（0.49）、后足胫节 1.09—1.15（1.12）。",
    "z": "葱鼻喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes diphyes",
+   "s": "rhynchotermes-diphyes",
+   "t": "大型兵头壳梨形，触角节短；额管圆锥形，约与头壳等长，头背轮廓凹。小型兵头圆；额管较去管头长 1/3，亚圆柱形、稍下弯；头长含额管，括号内为均值）：大型头长 1.93–2.28（2.12）、头宽 1.18–1.25（1.20）、前胸背板宽 0.62（0.62）、后足胫节 0.87–1.12（1.02），n=3；",
+   "z": "黑白喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes matraga",
+   "s": "rhynchotermes-matraga",
+   "t": "头壳梨形，触角节短；额管圆锥形，较头壳长约 1/3，头背轮廓直。头长含额管，括号内为均值）：头长 1.81–1.90（1.86）、头宽 0.87–0.93（0.91）、前胸背板宽 0.53–0.56（0.54）、后足胫节 0.90–1.00（0.96），n=8。",
+   "z": "马特拉加喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes nasutissimus",
+   "s": "rhynchotermes-nasutissimus",
+   "t": "头壳圆至梨形，触角节短；额管圆锥形，较头壳长约 1/3，头背与额管轮廓凹。头侧视图复眼后方部分短而圆；雌/雄，括号内为均值）：头长 0.92–1.05（1.00）/1.00–1.00（1.00）；连眼头宽 1.40–1.47（1.43）/1.37–1.50（1.44）；",
+   "z": "巨鼻喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes perarmatus",
+   "s": "rhynchotermes-perarmatus",
+   "t": "头壳梨形，触角节长；额管亚圆柱形，较头壳长约 50%，稍向下，头背轮廓凹。头侧视图复眼后方部分长；雄，括号内为均值，n=6）：头长 1.12–1.25（1.17）；连眼头宽 1.50–1.57（1.54）；",
+   "z": "全武喙白蚁"
   },
   {
    "b": "species",

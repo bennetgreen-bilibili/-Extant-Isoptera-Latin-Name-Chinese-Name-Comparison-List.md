@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1187,
+ "count": 1189,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -3498,7 +3498,7 @@
    "g": "diversitermes",
    "l": "Diversitermes aporeticus",
    "s": "diversitermes-aporeticus",
-   "t": "复眼中等大（原文的检索表把它与 Rotunditermes 的极大眼对置，该分支另记复眼向头侧上方隆起、前胸背板相对大）；",
+   "t": "复眼中等大；单眼与复眼明显分离。",
    "z": "怀疑歧白蚁"
   },
   {
@@ -3513,25 +3513,25 @@
    "z": "栗头歧白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "diversitermes",
    "l": "Diversitermes diversimiles",
    "s": "diversitermes-diversimiles",
-   "t": "复眼中等大（原文的检索表把它与 Rotunditermes 的极大眼对置，该分支另记复眼向头侧上方隆起、前胸背板相对大）；",
+   "t": "复眼近圆形、中等大，至头下缘距离约为复眼直径的 1/6；单眼卵形、大而突出，与复眼间距约为单眼宽度之半；",
    "z": "多兵歧白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "diversitermes",
    "l": "Diversitermes tiapuan",
    "s": "diversitermes-tiapuan",
-   "t": "复眼中等大（原文的检索表把它与 Rotunditermes 的极大眼对置，该分支另记复眼向头侧上方隆起、前胸背板相对大）；",
+   "t": "复眼近圆形、中等大，至头下缘距离约为复眼直径的 1/7；单眼卵形、大而突出，与复眼间距约为单眼宽度之半；",
    "z": "长简鼻歧白蚁"
   },
   {
@@ -9445,6 +9445,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes kistneri",
+   "s": "odontotermes-kistneri",
+   "t": "囟、复眼与单眼均缺。",
+   "z": "基斯特纳土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "odontotermes",
@@ -9905,17 +9916,6 @@
    "s": "pericapritermes-heteronotus",
    "t": "体秆黄色，复眼变黑，触角 15 节，第 2 节较第 3 节略长。",
    "z": "异背近扭白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
-    "alate"
-   ],
-   "g": "pericapritermes",
-   "l": "Pericapritermes latignathus",
-   "s": "pericapritermes-latignathus",
-   "t": "单眼椭圆，至复眼的距离约当一个单眼之长或宽。",
-   "z": "多毛近扭白蚁"
   },
   {
    "b": "species",
@@ -11334,6 +11334,28 @@
    "s": "rhinotermes-nasutus",
    "t": "单眼前方有两个大的、明显的肌肉附着点。复眼颇大，距头下缘约 1/4 眼径。单眼颇大，与眼距小于其直径。眼径 0.65 mm；",
    "z": "大鼻鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes nasutissimus",
+   "s": "rhynchotermes-nasutissimus",
+   "t": "头侧视图复眼后方部分短而圆；复眼大、突出，紧靠头下缘；单眼大、肾形、背位；后唇基附近有 4 个小于单眼的淡色斑；复眼最大径 0.47–0.55（0.51）/0.50–0.55（0.52）；复眼间距 0.87–1.02（0.96）/0.85–0.97（0.90）；单眼最大径 0.17–0.22（0.20）/0.17–0.25（0.21），最小径 0.15–0.22（0.18）/0.17–0.20（0.19）；",
+   "z": "巨鼻喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes perarmatus",
+   "s": "rhynchotermes-perarmatus",
+   "t": "头侧视图复眼后方部分长；复眼中等大；单眼中等大、肾形、背位；后唇基附近 4 个淡色斑与单眼近等大；复眼最大径 0.40–0.47（0.44）；复眼间距 1.05–1.07（1.06）；单眼最大径 0.20–0.25（0.22）、最小径 0.17–0.20（0.19）；复眼至单眼距 0.05–0.07（0.06）；",
+   "z": "全武喙白蚁"
   },
   {
    "b": "species",

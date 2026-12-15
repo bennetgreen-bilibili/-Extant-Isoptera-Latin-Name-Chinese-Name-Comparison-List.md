@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 849,
+ "count": 853,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -2612,6 +2612,18 @@
    "z": "隐形隐藏白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes aporeticus",
+   "s": "diversitermes-aporeticus",
+   "t": "上颚似有翅成虫，但磨板较宽。翅面短毛，前缘与端部更多；翅全部密被星状小毛，前后缘具乳突。",
+   "z": "怀疑歧白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "alate"
@@ -2621,6 +2633,28 @@
    "s": "diversitermes-castaniceps",
    "t": "翅灰锈黄，脉褐。翅如 diversimiles。去翅长 8.5；",
    "z": "栗头歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes diversimiles",
+   "s": "diversitermes-diversimiles",
+   "t": "翅褐色、透明，前缘脉较深。翅面短毛、前缘毛较长。翅膜密被星状小毛（6–8 尖），边缘与脉上具尖乳突；",
+   "z": "多兵歧白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "diversitermes",
+   "l": "Diversitermes tiapuan",
+   "s": "diversitermes-tiapuan",
+   "t": "翅褐色、透明，前缘脉较深。翅面短毛、前缘毛密而长。翅膜密被星状小毛（6–8 尖），边缘与脉上具尖乳突；",
+   "z": "长简鼻歧白蚁"
   },
   {
    "b": "species",
@@ -6982,17 +7016,6 @@
     "alate"
    ],
    "g": "pericapritermes",
-   "l": "Pericapritermes latignathus",
-   "s": "pericapritermes-latignathus",
-   "t": "全体覆密毛，翅面亦生短毛。前翅鳞大于后翅鳞；前翅中脉于肩缝处独立伸出而偏向肘脉，自中点或翅端三分之一处起分为三至六小支，肘脉具六至十支；后翅中脉由径分脉基部分出，分支位置稍前。",
-   "z": "多毛近扭白蚁"
-  },
-  {
-   "b": "species",
-   "c": [
-    "alate"
-   ],
-   "g": "pericapritermes",
    "l": "Pericapritermes pallidipes",
    "s": "pericapritermes-pallidipes",
    "t": "中脉在中央稍上方直伸至翅端并分为三支；翅脉明显，但仅基部较显著；",
@@ -7937,6 +7960,28 @@
    "s": "rhinotermes-nasutus",
    "t": "翅透明，基部近缝合线处带褐色；",
    "z": "大鼻鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes nasutissimus",
+   "s": "rhynchotermes-nasutissimus",
+   "t": "翅毛极稀少或几乎无毛。连翅基片前翅长 12.60–13.75（13.07）/12.50–14.00（13.20）；",
+   "z": "巨鼻喙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "rhynchotermes",
+   "l": "Rhynchotermes perarmatus",
+   "s": "rhynchotermes-perarmatus",
+   "t": "连翅基片前翅长 13.01–14.28（13.58）；",
+   "z": "全武喙白蚁"
   },
   {
    "b": "species",
