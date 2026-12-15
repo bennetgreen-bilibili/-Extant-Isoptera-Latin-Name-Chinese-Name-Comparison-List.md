@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2018,
+ "count": 2026,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -11895,6 +11895,28 @@
    "z": "米约马尔加什白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "malaysiotermes",
+   "l": "Malaysiotermes holmgreni",
+   "s": "malaysiotermes-holmgreni",
+   "t": "上颚端齿短于或等于第 1 缘齿；",
+   "z": "霍姆格伦马来白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "malaysiotermes",
+   "l": "Malaysiotermes spinocephalus",
+   "s": "malaysiotermes-spinocephalus",
+   "t": "上颚端齿短于或等于第 1 缘齿；",
+   "z": "刺头马来白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -16853,6 +16875,18 @@
    "z": "凯姆勒东锥白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "orientotermes",
+   "l": "Orientotermes emersoni",
+   "s": "orientotermes-emersoni",
+   "t": "右上颚第 1 缘齿基部具一小副齿（Donovan et al., 2000 将本属列入具此性状的少数白蚁科类群）。【亚科级诊断（适用本属）】右上颚第 1、2 缘齿基部具发育良好的副齿，前缘呈角状，后缘弯曲。【亚科级诊断（适用本属）】右上颚第 1、2 缘齿（RMt1、RMt2）基部具发育良好的副齿，前缘呈角状，后缘弯曲。",
+   "z": "埃默森东方白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -20264,6 +20298,28 @@
   {
    "b": "species",
    "c": [
+    "worker"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes leuserensis",
+   "s": "sabahitermes-leuserensis",
+   "t": "左上颚端齿与第 1 缘齿突出程度大致相等；右上颚端齿略短于第 1 缘齿（量度依 Roonwal 1970）；",
+   "z": "勒塞尔沙巴白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes malakuni",
+   "s": "sabahitermes-malakuni",
+   "t": "左上颚端齿与第 1 缘齿突出程度大致相等；右上颚端齿略短于第 1 缘齿（量度依 Roonwal 1970）；",
+   "z": "马拉昆沙巴白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -21469,6 +21525,42 @@
    "s": "stylotermes-xichangensis",
    "t": "上颚呈长镰刀状或军刀状，颚基外缘多凹陷，内缘具锯齿。左上颚仅具 1—2 枚缘齿。",
    "z": "西昌杆白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "subulioiditermes",
+   "l": "Subulioiditermes borneensis",
+   "s": "subulioiditermes-borneensis",
+   "t": "检索表及附注未列出本属兵蚁的独立鉴别性状，须结合工蚁上颚判断。上颚端齿长于第 1 缘齿；",
+   "z": "婆罗似锥白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "subulioiditermes",
+   "l": "Subulioiditermes emersoni",
+   "s": "subulioiditermes-emersoni",
+   "t": "检索表及附注未列出本属兵蚁的独立鉴别性状，须结合工蚁上颚判断。上颚端齿长于第 1 缘齿；",
+   "z": "埃默森似锥白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "subulioiditermes",
+   "l": "Subulioiditermes subulioides",
+   "s": "subulioiditermes-subulioides",
+   "t": "检索表及附注未列出本属兵蚁的独立鉴别性状，须结合工蚁上颚判断。上颚端齿长于第 1 缘齿；",
+   "z": "似锥似锥白蚁"
   },
   {
    "b": "genus",

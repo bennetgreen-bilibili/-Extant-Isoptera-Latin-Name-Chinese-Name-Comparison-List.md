@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1975,
+ "count": 1977,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -20441,6 +20441,32 @@
    "s": "rustitermes-boteroi",
    "t": "头壳具短而稀疏刚毛，深褐色；",
    "z": "博特罗拉斯特白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes leuserensis",
+   "s": "sabahitermes-leuserensis",
+   "t": "头壳黄色，触角黄色，前胸背板极淡褐色，足极淡褐色。头壳淡黄色，触角鞭节最深部与前胸背板淡黄色，足淡黄色，腹部背板透明。头壳暗红褐色，头顶色均匀，额除肌附着痕外色均匀；颊深褐色，后唇基与上唇黄褐色；触角黄褐色；前胸背板深褐色，中胸与后胸背板极淡褐色；翅膜黄色，主翅脉深红褐色；腹部背板与腹板深褐色。",
+   "z": "勒塞尔沙巴白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes malakuni",
+   "s": "sabahitermes-malakuni",
+   "t": "头壳黄色，触角黄色，前胸背板极淡褐色，足极淡褐色。头壳淡黄色，触角鞭节最深部与前胸背板淡黄色，足淡黄色，腹部背板透明。头壳暗红褐色，头顶色均匀，额除肌附着痕外色均匀；颊深褐色，后唇基与上唇黄褐色；触角黄褐色；前胸背板深褐色，中胸与后胸背板极淡褐色；翅膜黄色，主翅脉深红褐色；腹部背板与腹板深褐色。",
+   "z": "马拉昆沙巴白蚁"
   },
   {
    "b": "species",

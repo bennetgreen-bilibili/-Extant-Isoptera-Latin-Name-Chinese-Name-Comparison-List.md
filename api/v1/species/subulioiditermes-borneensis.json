@@ -31,7 +31,34 @@
  },
  "isTypeSpecies": false,
  "latin": "Subulioiditermes borneensis",
- "morphology": {},
+ "morphology": {
+  "basis": "genus",
+  "castes": {
+   "soldier": {
+    "mandibles": [
+     "检索表及附注未列出本属兵蚁的独立鉴别性状，须结合工蚁上颚判断。"
+    ]
+   },
+   "worker": {
+    "mandibles": [
+     "上颚端齿长于第 1 缘齿；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "检索表路径：工蚁体壁完全未骨化、消化道清晰可见（1a）→ 工蚁上颚端齿长于第 1 缘齿（2a）→ 右工蚁颚第 2 缘齿清晰发育（3b）→ 左颚指数（LMI）1–1.35（4a）。",
+   "兵蚁与 Oriensubulitermes 非常相似，两属只有依据工蚁上颚性状才能有效区分。"
+  ],
+  "genus": "subulioiditermes",
+  "latin": "Subulioiditermes borneensis",
+  "source": {
+   "citation": "Gathorne-Hardy F. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506. https://doi.org/10.1080/002229301317067647",
+   "id": "S0232",
+   "locator": "p. 1499 (key couplets 1a, 2a, 3b, 4a and key notes); p. 1491 (transfer of Oriensubulitermes borneensis)"
+  },
+  "status": "ok",
+  "zh": "婆罗似锥白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/subulioiditermes-borneensis/",
  "rank": "species",
  "subspecies": [],

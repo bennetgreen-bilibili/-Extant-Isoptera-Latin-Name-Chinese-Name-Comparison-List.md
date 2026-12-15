@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1070,
+ "count": 1072,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -10890,6 +10890,31 @@
    "s": "rustitermes-boteroi",
    "t": "前足基节具 4–5 枚粗刚毛；前足腿节内面具长刚毛；前胫节中度膨大，内面 2 列、每列 6–7 枚粗刚毛。前足基节具 4–5 枚显著长刚毛；前胫节内面具 2 列、每列 6–7 枚粗刚毛。",
    "z": "博特罗拉斯特白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes leuserensis",
+   "s": "sabahitermes-leuserensis",
+   "t": "后胫节长 1.113–1.146/1.08/0.044（均值超出范围，原文如此）。前胫节腹面具规则而显著的刚毛缘，延伸不足端半，最长胫毛与最长胫距等长；中、后胫节腹面亦具规则而显著的刚毛缘；跗节 4 节。前胫节长 0.639–0.813/0.712/0.053；前胫节宽 0.067–0.102/0.077/0.013；前胫节指数 7.971–9.973/9.375/0.751；后胫节长 0.862–1.115/0.953/0.07。",
+   "z": "勒塞尔沙巴白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes malakuni",
+   "s": "sabahitermes-malakuni",
+   "t": "前胫节腹面具规则而显著的刚毛缘，延伸不足端半，最长胫毛与最长胫距等长；中、后胫节腹面亦具规则而显著的刚毛缘；跗节 4 节。跗节背观 4 节；",
+   "z": "马拉昆沙巴白蚁"
   },
   {
    "b": "species",

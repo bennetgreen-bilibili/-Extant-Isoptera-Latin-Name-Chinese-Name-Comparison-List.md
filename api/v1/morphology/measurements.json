@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1592,
+ "count": 1596,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -9145,6 +9145,28 @@
    "z": "哥伦比亚马库希白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "malaysiotermes",
+   "l": "Malaysiotermes holmgreni",
+   "s": "malaysiotermes-holmgreni",
+   "t": "Aciculioiditermes 与 Proaciculitermes 原依体型、头毛密度及触角第 2 与第 3 节的相对长度区分，但 P. malayanus 与 A. holmgreni 正模头长（含鼻）同为 1.38 mm，其余量度差小于 0.05 mm，这些差异不足以支撑属级区分。",
+   "z": "霍姆格伦马来白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "malaysiotermes",
+   "l": "Malaysiotermes spinocephalus",
+   "s": "malaysiotermes-spinocephalus",
+   "t": "Aciculioiditermes 与 Proaciculitermes 原依体型、头毛密度及触角第 2 与第 3 节的相对长度区分，但 P. malayanus 与 A. holmgreni 正模头长（含鼻）同为 1.38 mm，其余量度差小于 0.05 mm，这些差异不足以支撑属级区分。",
+   "z": "刺头马来白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -16800,6 +16822,29 @@
    "s": "ruptitermes-arboreus",
    "t": "量度：头长 1.83 mm；头宽 1.67 mm；复眼直径 0.43 mm；前胸背板长 0.90 mm、宽 1.61 mm；蚁后体长 19 mm，腹部宽 4.80 mm。",
    "z": "树栖腹爆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes leuserensis",
+   "s": "sabahitermes-leuserensis",
+   "t": "量度（mm，15 头、4 巢；范围/均值/SD）：头长 1.409–1.874/1.705/0.13；头宽 0.641–1.003/0.876/0.107；头长至鼻基 0.787–1.159/1.017/0.1；右上颚端齿略短于第 1 缘齿（量度依 Roonwal 1970）；量度（mm，10 头、4 巢；头长 0.586–0.714/0.653/0.0399；头宽 0.767–0.886/0.835/0.0332；",
+   "z": "勒塞尔沙巴白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "worker"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes malakuni",
+   "s": "sabahitermes-malakuni",
+   "t": "右上颚端齿略短于第 1 缘齿（量度依 Roonwal 1970）；",
+   "z": "马拉昆沙巴白蚁"
   },
   {
    "b": "species",

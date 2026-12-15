@@ -1,0 +1,21 @@
+{
+ "sections": [
+  {
+   "label": "Diagnostic characters",
+   "text": "Aciculioiditermes and Proaciculitermes (both Ahmad, 1968) have been synonymised with this genus. Key path: worker body completely unsclerotised with the gut clearly visible (1a) → apical tooth of the worker mandibles shorter than or equal to the first marginal tooth (2b) → soldier nasus thin at the base, cylindrical and not upturned in side view, head bald to moderately hairy (5b) → soldier with more than 11 antennal segments (6b) → molar plate of the right worker mandible concave (7b). Malaysiotermes, Proaciculitermes and Aciculioiditermes were originally separated on worker mandibular dentition, but in long series these characters overlap; the worker mandibles and gut structures of the paratypes of the three genera are very similar, and Gathorne-Hardy considered the worker characters incapable of separating them effectively."
+  },
+  {
+   "label": "Soldier",
+   "text": "Head bald to moderately hairy; nasus thin at the base, cylindrical, not upturned in side view; antennae with more than 11 segments. Gathorne-Hardy considered that the 'long bristles on the head' and 'long antennae' used by Ahmad (1968) to separate Malaysiotermes do not constitute sufficient generic characters: the cephalic setae are not thick or conspicuous, and the antennae are not significantly longer than those of other soil-feeding nasute termites. Aciculioiditermes and Proaciculitermes were originally separated by body size, density of head hair and relative lengths of the second and third antennal segments, but the holotypes of P. malayanus and A. holmgreni have the same head length with rostrum (1.38 mm) and differ by less than 0.05 mm in the other measurements, so these differences do not justify separate genera. Soldiers of some species may have apical processes."
+  },
+  {
+   "label": "Worker",
+   "text": "Body wall completely unsclerotised, gut clearly visible; apical tooth of the mandibles shorter than or equal to the first marginal tooth; right molar plate concave. Ahmad (1968) separated Malaysiotermes, Proaciculitermes and Aciculioiditermes by the relative lengths of the apical tooth, the prominence of the third marginal tooth of the left mandible and the number of ridges on the left molar plate, but in long series these characters overlap."
+  },
+  {
+   "label": "Digestive tube",
+   "text": "The enteric valve is small and very difficult to dissect, with two small spines on each ridge; it differs from Snootitermes, with more than 30 spines per ridge, and from Eleanoritermes, with spines on only three ridges. The gut structures of the paratypes of the three genera are very similar to one another."
+  }
+ ],
+ "note": "Aciculioiditermes Ahmad, 1968 and Proaciculitermes Ahmad, 1968 are junior synonyms of Malaysiotermes; M. denticulatus and M. sarawakensis are junior synonyms of M. holmgreni. Gathorne-Hardy (2001) did not describe the alate (alate field: null), nor did he give measurements for the soldier or worker, or a complete dentition beyond the number of soldier antennal segments; nymphs are not described."
+}

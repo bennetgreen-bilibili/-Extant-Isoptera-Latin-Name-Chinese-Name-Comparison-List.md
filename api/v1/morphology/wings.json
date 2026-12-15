@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 847,
+ "count": 849,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -8256,6 +8256,28 @@
    "s": "ruptitermes-xanthochiton",
    "t": "翅面均匀覆 2–4 臂的不规则微鳞；",
    "z": "黄袍腹爆白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes leuserensis",
+   "s": "sabahitermes-leuserensis",
+   "t": "前翅基大于后翅，前翅前缘脉愈合，径分脉独立而不分枝；",
+   "z": "勒塞尔沙巴白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes malakuni",
+   "s": "sabahitermes-malakuni",
+   "t": "前翅基大于后翅，前翅前缘脉愈合，径分脉独立而不分枝；",
+   "z": "马拉昆沙巴白蚁"
   },
   {
    "b": "species",

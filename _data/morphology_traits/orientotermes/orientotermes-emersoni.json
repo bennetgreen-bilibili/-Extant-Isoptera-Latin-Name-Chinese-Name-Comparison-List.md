@@ -1,10 +1,31 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "mandibles": [
+    "【亚科级诊断（适用本属）】右上颚第 1、2 缘齿（RMt1、RMt2）基部具发育良好的副齿，前缘呈角状，后缘弯曲。"
+   ]
+  },
+  "soldier": {},
+  "worker": {
+   "mandibles": [
+    "右上颚第 1 缘齿基部具一小副齿（Donovan et al., 2000 将本属列入具此性状的少数白蚁科类群）。",
+    "【亚科级诊断（适用本属）】右上颚第 1、2 缘齿基部具发育良好的副齿，前缘呈角状，后缘弯曲。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "无兵蚁品级（soldierless）。",
+  "现属白蚁科（Termitidae）始钩白蚁亚科（Protohamitermitinae），与 Protohamitermes 近缘，两者均无兵蚁。",
+  "工蚁右上颚第 1 缘齿基部具一小副齿（Donovan et al., 2000）。"
+ ],
  "genus": "orientotermes",
  "latin": "Orientotermes emersoni",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Donovan S.E., Jones D.T., Sands W.A. & Eggleton P. 2000. Morphological phylogenetics of termites (Isoptera). Biological Journal of the Linnean Society 70(3): 467–513. https://doi.org/10.1006/bijl.1999.0428",
+  "id": "S0852",
+  "locator": "p. 480 (no soldier caste; close to Protohamitermes); p. 484 (worker right mandible with a small additional tooth at the base of the first marginal tooth); p. 508"
+ },
+ "status": "ok",
  "zh": "埃默森东方白蚁"
 }

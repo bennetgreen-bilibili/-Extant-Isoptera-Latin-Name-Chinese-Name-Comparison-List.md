@@ -1,0 +1,29 @@
+{
+ "zh_name": "马来白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "Aciculioiditermes 与 Proaciculitermes（均 Ahmad, 1968）已作为本属的次异名归并。检索表路径：工蚁体壁完全未骨化、消化道清晰可见（1a）→ 工蚁上颚端齿短于或等于第 1 缘齿（2b）→ 兵蚁鼻基部细、圆柱形，侧观不上翘，头秃至中度多毛（5b）→ 兵蚁触角多于 11 节（6b）→ 右工蚁颚臼板凹陷（7b）。Malaysiotermes、Proaciculitermes 与 Aciculioiditermes 原依工蚁上颚齿式分属，但长系列标本中这些性状互相重叠，三属副模的工蚁上颚与肠道结构极相似，Gathorne-Hardy 认为不能据工蚁性状有效区分。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "头秃至中度多毛；鼻基部细，圆柱形，侧观不上翘；触角多于 11 节。Gathorne-Hardy 认为 Ahmad（1968）据以区分 Malaysiotermes 的“头部长刚毛”和“长触角”不足以构成属征：头部刚毛不粗、不显；触角并不显著长于其他土食性鼻白蚁。Aciculioiditermes 与 Proaciculitermes 原依体型、头毛密度及触角第 2 与第 3 节的相对长度区分，但 P. malayanus 与 A. holmgreni 正模头长（含鼻）同为 1.38 mm，其余量度差小于 0.05 mm，这些差异不足以支撑属级区分。部分种的兵蚁可具端突（apical processes）。"
+  },
+  {
+   "label": "工蚁",
+   "text": "体壁完全未骨化，消化道清晰可见；上颚端齿短于或等于第 1 缘齿；右臼板凹陷。Ahmad（1968）曾以端齿相对长度、左颚第 3 缘齿突出度及左臼板脊数区分 Malaysiotermes、Proaciculitermes 与 Aciculioiditermes，但在长系列标本中这些性状互相重叠。"
+  },
+  {
+   "label": "消化管",
+   "text": "肠瓣小，极难解剖，每脊具 2 枚小刺；与 Snootitermes 每脊 30 枚以上刺及 Eleanoritermes 仅 3 脊具刺不同。三属副模的肠道结构彼此很相似。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0232",
+   "citation": "Gathorne-Hardy F. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506. https://doi.org/10.1080/002229301317067647",
+   "locator": "pp. 1487–1488, 1500–1501 (synonymy discussion, key couplets 1a, 2b, 5b, 6b, 7b, key note)"
+  }
+ ],
+ "note": "Aciculioiditermes Ahmad, 1968 与 Proaciculitermes Ahmad, 1968 为 Malaysiotermes 的次异名；M. denticulatus 与 M. sarawakensis 为 M. holmgreni 的次异名。Gathorne-Hardy 2001 未描述有翅成虫（有翅成虫字段为 null），亦未给出兵蚁、工蚁的量度与兵蚁触角节数以外的完整齿式；原文未记述若虫。"
+}

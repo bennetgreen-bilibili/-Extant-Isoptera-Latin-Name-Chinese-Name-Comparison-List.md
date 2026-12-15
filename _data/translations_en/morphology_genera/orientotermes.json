@@ -1,0 +1,25 @@
+{
+ "sections": [
+  {
+   "label": "Diagnostic characters",
+   "text": "No soldier caste (soldierless). Currently placed in the termite family Termitidae, subfamily Protohamitermitinae; closely related to Protohamitermes, and both genera lack soldiers. The worker right mandible has a small additional tooth at the base of the first marginal tooth (Donovan et al., 2000)."
+  },
+  {
+   "label": "Soldier",
+   "text": "No soldier caste (soldierless)."
+  },
+  {
+   "label": "Alate",
+   "text": "[Subfamily-level diagnosis (applicable to this genus)] Right mandible with a well-developed subsidiary tooth at the base of the first and second marginal teeth (RMt1 and RMt2), with the anterior margin angular and the posterior margin curved."
+  },
+  {
+   "label": "Worker",
+   "text": "The right mandible has a small additional tooth at the base of the first marginal tooth (Donovan et al., 2000 list this genus among the few termitid taxa with this condition). [Subfamily-level diagnosis (applicable to this genus)] Right mandible with a well-developed subsidiary tooth at the base of the first and second marginal teeth, with the anterior margin angular and the posterior margin curved."
+  },
+  {
+   "label": "Digestive tube",
+   "text": "[Subfamily-level diagnosis (applicable to this genus)] Two pairs of Malpighian tubules, each pair connected to the mixed segment by one nodule; ileum (P1) long and tubular, forming a loop ventrally under the rectum (P5) (as in Cylindrotermitinae and part of the Apicotermitinae)."
+  }
+ ],
+ "note": "Neither source provides an independent genus-level diagnosis for Orientotermes. The genus-level information comes from scattered statements in Donovan et al. (2000) (no soldier caste; closely related to Protohamitermes; a small additional tooth at the base of the first marginal tooth of the worker right mandible). Hellemans et al. (2024) provide only the subfamily-level diagnosis of Protohamitermitinae, which is explicitly marked in the text as [Subfamily-level diagnosis (applicable to this genus)]. Not recorded: measurements, antennal segment counts, or full dentition for the alate and worker; nymphs. The only species recorded in this genus is Orientotermes emersoni Ahmad, 1976."
+}

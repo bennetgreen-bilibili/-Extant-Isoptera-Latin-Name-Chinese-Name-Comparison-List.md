@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1115,
+ "count": 1119,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -6237,6 +6237,28 @@
    "z": "米约马尔加什白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "malaysiotermes",
+   "l": "Malaysiotermes holmgreni",
+   "s": "malaysiotermes-holmgreni",
+   "t": "Gathorne-Hardy 认为 Ahmad（1968）据以区分 Malaysiotermes 的“头部长刚毛”和“长触角”不足以构成属征：头部刚毛不粗、不显；",
+   "z": "霍姆格伦马来白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "malaysiotermes",
+   "l": "Malaysiotermes spinocephalus",
+   "s": "malaysiotermes-spinocephalus",
+   "t": "Gathorne-Hardy 认为 Ahmad（1968）据以区分 Malaysiotermes 的“头部长刚毛”和“长触角”不足以构成属征：头部刚毛不粗、不显；",
+   "z": "刺头马来白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "soldier"
@@ -11364,6 +11386,32 @@
    "s": "rustitermes-boteroi",
    "t": "头壳具中等与长刚毛。前胸背板长刚毛沿前、后叶边缘集中；腹背板与腹板密被长刚毛，多指向后或向上。前足基节具 4–5 枚粗刚毛；前胫节中度膨大，内面 2 列、每列 6–7 枚粗刚毛。前胸背板近六边形，前缘平直、无中缺刻，侧缘很直而明显，板面疏具刚毛与短毛。前足基节具 4–5 枚显著长刚毛；前胫节内面具 2 列、每列 6–7 枚粗刚毛。",
    "z": "博特罗拉斯特白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes leuserensis",
+   "s": "sabahitermes-leuserensis",
+   "t": "密被刚毛，鼻腹侧有一束厚密的“胡须状”毛；后颏凸，两侧大致均匀内凹，刚毛很少；头卵形，具多而不密的刚毛，刚毛间距小于最长刚毛的长度；前基节圆锥形，前面无显著刺状刚毛；前胫节腹面具规则而显著的刚毛缘，延伸不足端半，最长胫毛与最长胫距等长；中、后胫节腹面亦具规则而显著的刚毛缘；前胸背板头顶密被毛形成毡状，并伸出较长的刚毛。前基节无显著刺状刚毛；",
+   "z": "勒塞尔沙巴白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes malakuni",
+   "s": "sabahitermes-malakuni",
+   "t": "密被刚毛，鼻腹侧有一束厚密的“胡须状”毛；后颏凸，两侧大致均匀内凹，刚毛很少；头卵形，具多而不密的刚毛，刚毛间距小于最长刚毛的长度；前基节圆锥形，前面无显著刺状刚毛；前胫节腹面具规则而显著的刚毛缘，延伸不足端半，最长胫毛与最长胫距等长；中、后胫节腹面亦具规则而显著的刚毛缘；前胸背板头顶密被毛形成毡状，并伸出较长的刚毛。前基节无显著刺状刚毛；",
+   "z": "马拉昆沙巴白蚁"
   },
   {
    "b": "species",

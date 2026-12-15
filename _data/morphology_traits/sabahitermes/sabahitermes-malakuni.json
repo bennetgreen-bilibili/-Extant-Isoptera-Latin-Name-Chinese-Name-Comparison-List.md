@@ -1,10 +1,121 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "genus",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节；"
+   ],
+   "color": [
+    "头壳暗红褐色，头顶色均匀，额除肌附着痕外色均匀；",
+    "颊深褐色，后唇基与上唇黄褐色；",
+    "触角黄褐色；",
+    "前胸背板深褐色，中胸与后胸背板极淡褐色；",
+    "翅膜黄色，主翅脉深红褐色；",
+    "腹部背板与腹板深褐色。"
+   ],
+   "eyes": [
+    "头壳（不计复眼）两侧平行，前端圆，后缘宽圆；",
+    "囟宽、呈半月形，约为单眼的一半，侧观略凹，位于复眼后缘连线前方；"
+   ],
+   "fontanelle": [
+    "囟前方的额平或仅微凹；"
+   ],
+   "head": [
+    "头壳（不计复眼）两侧平行，前端圆，后缘宽圆；"
+   ],
+   "labrum": [
+    "上唇侧观微弯，不膨胀；"
+   ],
+   "legs": [
+    "跗节背观 4 节；"
+   ],
+   "pilosity": [
+    "前胸背板头顶密被毛形成毡状，并伸出较长的刚毛。",
+    "前基节无显著刺状刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板前缘中部微叶状；"
+   ],
+   "wings": [
+    "前翅基大于后翅，前翅前缘脉愈合，径分脉独立而不分枝；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "鼻长等于触角后头壳长度，宽圆锥形；",
+    "触角 14 节；"
+   ],
+   "color": [
+    "头壳黄色，触角黄色，前胸背板极淡褐色，足极淡褐色。"
+   ],
+   "head": [
+    "头背观近圆形，但后部较宽，两侧向鼻渐窄；",
+    "鼻长等于触角后头壳长度，宽圆锥形；"
+   ],
+   "pilosity": [
+    "密被刚毛，鼻腹侧有一束厚密的“胡须状”毛；",
+    "后颏凸，两侧大致均匀内凹，刚毛很少；"
+   ],
+   "postmentum": [
+    "后颏凸，两侧大致均匀内凹，刚毛很少；"
+   ],
+   "pronotum": [
+    "前胸背板背观中部内凹，外角圆而不延伸；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节；"
+   ],
+   "color": [
+    "头壳淡黄色，触角鞭节最深部与前胸背板淡黄色，足淡黄色，腹部背板透明。"
+   ],
+   "eyes": [
+    "囟、复眼与单眼缺；"
+   ],
+   "head": [
+    "头壳刚毛粗，略深于头壳色，大多短且长短大致相同，随机散布。"
+   ],
+   "labrum": [
+    "上唇侧观微弯。"
+   ],
+   "legs": [
+    "前胫节腹面具规则而显著的刚毛缘，延伸不足端半，最长胫毛与最长胫距等长；",
+    "中、后胫节腹面亦具规则而显著的刚毛缘；",
+    "跗节 4 节。"
+   ],
+   "mandibles": [
+    "左上颚端齿与第 1 缘齿突出程度大致相等；",
+    "右上颚端齿略短于第 1 缘齿（量度依 Roonwal 1970）；"
+   ],
+   "measurements": [
+    "右上颚端齿略短于第 1 缘齿（量度依 Roonwal 1970）；"
+   ],
+   "pilosity": [
+    "头卵形，具多而不密的刚毛，刚毛间距小于最长刚毛的长度；",
+    "前基节圆锥形，前面无显著刺状刚毛；",
+    "前胫节腹面具规则而显著的刚毛缘，延伸不足端半，最长胫毛与最长胫距等长；",
+    "中、后胫节腹面亦具规则而显著的刚毛缘；"
+   ],
+   "pronotum": [
+    "前胸背板鞍形；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "本属现用名 Sabahitermes（Thapa, 1997）；",
+  "Gathorne-Hardy（2001）建立的 Snootitermes 为其次异名。",
+  "检索表路径：工蚁体壁完全未骨化、消化道清晰可见（1a）→ 工蚁上颚端齿短于或等于第 1 缘齿（2b）→ 兵蚁鼻基部厚、圆锥形、侧观上翘，头部密被长毛（5a）。",
+  "兵蚁以其厚、多毛而上翘的鼻区别于所有东南亚土食性鼻白蚁类群。",
+  "工蚁上颚与 Malaysiotermes、Eleanoritermes 相似，但肠瓣每脊具 30 枚以上小刺，可与 Malaysiotermes（每脊仅 2 枚小刺）和 Eleanoritermes（仅 3 脊具刺）区分。"
+ ],
  "genus": "sabahitermes",
  "latin": "Sabahitermes malakuni",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Gathorne-Hardy F. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506. https://doi.org/10.1080/002229301317067647",
+  "id": "S0232",
+  "locator": "pp. 1491–1495, 1499–1500 (description, comparisons, key couplets 1a, 2b, 5a)"
+ },
+ "status": "ok",
  "zh": "马拉昆沙巴白蚁"
 }

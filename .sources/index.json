@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 850,
+    "count": 851,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-15T13:54:05+08:00",
+    "updated": "2026-12-15T19:31:51+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -1427,7 +1427,7 @@
       "publisher": "AMNH Bulletin 377",
       "reliability": "primary",
       "lang": "en",
-      "accessed": "2026-11-20T02:57:53+08:00",
+      "accessed": "2026-12-15T19:31:51+08:00",
       "evidence": [
         {
           "quote": "In the extant genera Zootermopsis and Archotermopsis, tarsomere 2 is reduced in size, such that it is visible only laterally and ventrally, but not dorsally",
@@ -1568,12 +1568,19 @@
           "quote": "Holmgren, N., and K. Holmgren. 1915. Termiten aus Neu-Caledonien und den benachbarten Inselgruppen.",
           "locator": "_full.txt 第 152118 行（参考文献：Holmgren & Holmgren 1915 条目）",
           "note": "对照：同一对作者 1915 年那篇以 N. 在前、1917 年这篇以 K. 在前，可见 Treatise 的著者顺序随原文而非统一排序，据此采用 1917 年条目的 K. 在前。"
+        },
+        {
+          "quote": "— Gathorne-Hardy, 2004: 102 • Snootitermes; synonymized with Sabahitermes.",
+          "locator": "p. 1824 / 1801-2000.txt:1972",
+          "note": "支撑：Snootitermes 归并为 Sabahitermes 的次异名"
         }
       ],
       "used_in": [
         "_data/fauna_genera.json",
         "_data/genus_sources.json",
         "_data/morphology_genera.json",
+        "_data/morphology_genera/sabahitermes.json",
+        "_data/morphology_species/sabahitermes/sabahitermes-leuserensis.json",
         "_data/taxon_literature.json",
         "_data/taxon_prose.json",
         "_includes/genus-morphology.html",
@@ -2113,7 +2120,7 @@
       ],
       "file_path": "_unpublished/文库/Genomic-data-provide-insights-into-the-classification-of-extant-termites",
       "retrieved_via": "文库（xml-text）",
-      "accessed": "2026-12-13T20:47:37+08:00",
+      "accessed": "2026-12-15T19:31:51+08:00",
       "evidence": [
         {
           "quote": "all species of this clade have a true worker caste (as in Mastotermitidae, Hodotermitidae, and Rhinotermitidae sensu novo) and typically live in large colonies.",
@@ -2154,12 +2161,30 @@
           "quote": "The number of subfamilies within the Termitidae is expanded given that the current Termitinae are demonstrably polyphyletic.",
           "locator": "p. 4 / full.txt:168",
           "note": "支撑：旧白蚁亚科为多系，白蚁科亚科数增加"
+        },
+        {
+          "quote": "Diagnosis: Imago-worker right mandible with well-developed subsidiary tooth at the base of the first and second marginal teeth (RMt1 and RMt2), with anterior margin angular and posterior margin curved. Worker gut with two pairs of Malpighian tubules connected to the mixed segment by two nodules, one for each pair; with long, tubular ileum (P1), forming a loop ventrally under the rectum (P5) (as in Cylindrotermitinae and part of the Apicotermitinae). Diagnostic features are given in Supplementary Fig. 15.",
+          "locator": "p. 3, full.txt:253, Protohamitermitinae diagnosis",
+          "note": "支撑 Orientotermes 的亚科级诊断：有翅成虫-工蚁右上颚副齿、马氏管、P1/P5。"
+        },
+        {
+          "quote": "The Protohamitermitinae can be distinguished from the Amitermitinae by the presence of a long P1 that loops ventrally under P5 (ventral loop absent in Amitermitinae) and by the presence of a subsidiary tooth on the right imago-worker mandible (absent in Amitermitinae). The subfamily differs from Cylindrotermitinae by the presence of the subsidiary tooth and the absence of soldiers.",
+          "locator": "p. 3, full.txt:254, Protohamitermitinae diagnosis",
+          "note": "支撑 Protohamitermitinae 亚科级鉴别特征及无兵蚁特征。"
+        },
+        {
+          "quote": "Included genera (2): Orientotermes Ahmad and Protohamitermes Holmgren.",
+          "locator": "p. 3, full.txt:251–252, Protohamitermitinae included genera",
+          "note": "支撑 Orientotermes 归属 Protohamitermitinae。"
         }
       ],
       "used_in": [
+        "_data/morphology_genera/orientotermes.json",
         "_data/taxon_literature.json",
         "_data/taxon_literature/genus/psammotermes.json",
         "_data/taxonomy_crosswalk.json",
+        "_data/translations_en/morphology_genera/orientotermes.json",
+        "_data/translations_es/morphology_genera/orientotermes.json",
         "_reports/library-reading/taxonomy-crosswalk.md",
         "未发布内容/白蚁基础知识-中文稿-修订-v5.docx"
       ],
@@ -17922,7 +17947,7 @@
       "file_path": "_unpublished/文库/A-review-of-the-South-East-Asian-Nasutitermitinae-(Isoptera-Termidae),-with-desc",
       "chars": 53305,
       "retrieved_via": "文库（pdf-text）",
-      "accessed": "2026-12-15T00:57:40+08:00",
+      "accessed": "2026-12-15T18:29:32+08:00",
       "notes": "全文存于 _unpublished/文库/A-review-of-the-South-East-Asian-Nasutitermitinae-(Isoptera-Termidae),-with-desc（24 页，53305 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文。",
       "library": {
         "book": "A-review-of-the-South-East-Asian-Nasutitermitinae-(Isoptera-Termidae),-with-desc",
@@ -17949,9 +17974,21 @@
       "lang": "en",
       "doi": "10.1080/002229301317067647",
       "used_in": [
+        "_data/morphology_genera/malaysiotermes.json",
+        "_data/morphology_genera/sabahitermes.json",
+        "_data/morphology_genera/subulioiditermes.json",
         "_data/morphology_species/hirtitermes/hirtitermes-brabazoni.json",
+        "_data/morphology_species/sabahitermes/sabahitermes-leuserensis.json",
+        "_data/translations_en/morphology_genera/malaysiotermes.json",
+        "_data/translations_en/morphology_genera/sabahitermes.json",
+        "_data/translations_en/morphology_genera/subulioiditermes.json",
         "_data/translations_en/morphology_species/hirtitermes/hirtitermes-brabazoni.json",
-        "_data/translations_es/morphology_species/hirtitermes/hirtitermes-brabazoni.json"
+        "_data/translations_en/morphology_species/sabahitermes/sabahitermes-leuserensis.json",
+        "_data/translations_es/morphology_genera/malaysiotermes.json",
+        "_data/translations_es/morphology_genera/sabahitermes.json",
+        "_data/translations_es/morphology_genera/subulioiditermes.json",
+        "_data/translations_es/morphology_species/hirtitermes/hirtitermes-brabazoni.json",
+        "_data/translations_es/morphology_species/sabahitermes/sabahitermes-leuserensis.json"
       ],
       "evidence": [
         {
@@ -17968,6 +18005,56 @@
           "quote": "Unlike the other two species of Hirtitermes, H. brabazoni has no setae on the dorsal part of the body and only short setae on the sternites.",
           "locator": "p. 1503, Comparisons",
           "note": "支撑：种鉴别——背面无刚毛、腹板仅短刚毛。"
+        },
+        {
+          "quote": "The soldier of Snootitermes is easily distinguished from all other South-East Asian soil-feeding nasute genera by its thick, hairy and upturned nasus.",
+          "locator": "p. 1495, Comparisons",
+          "note": "支撑 Sabahitermes（原 Snootitermes）鉴别要点：兵蚁 nasus 粗、具毛、上翘。"
+        },
+        {
+          "quote": "On Snootitermes the enteric valve has more than 30 spines on each ridge, while Malaysiotermes has only two small spines per ridge and Eleanoritermes has spines on only three ridges",
+          "locator": "p. 1495, Comparisons",
+          "note": "支撑 Sabahitermes 与 Malaysiotermes、Eleanoritermes 的肠道鉴别特征与棘数。"
+        },
+        {
+          "quote": "Aciculioiditermes and Proaciculitermes are considered to be junior synonyms of Malaysiotermes.",
+          "locator": "p. 1488, Taxonomy",
+          "note": "支撑 Malaysiotermes 的同物异名映射。"
+        },
+        {
+          "quote": "The enteric valve is small, very hard to dissect and has two small spines on each ridge.",
+          "locator": "p. 1501, Malaysiotermes note",
+          "note": "支撑 Malaysiotermes 兵蚁/肠道特征（检索表附注）。"
+        },
+        {
+          "quote": "The soldier is very similar to Oriensubulitermes and these two genera can only be separated effectively by using worker mandible characters.",
+          "locator": "p. 1499, Oriensubulitermes and Subulioiditermes notes",
+          "note": "支撑 Subulioiditermes 兵蚁与 Oriensubulitermes 相似、需用工蚁上颚区分。"
+        },
+        {
+          "quote": "Enteric valve with c. 15 small spines per ridge. The spines are larger than those of Subulioiditermes.",
+          "locator": "p. 1499, Oriensubulitermes note",
+          "note": "支撑 Oriensubulitermes 肠道特征及与 Subulioiditermes 的对比。"
+        },
+        {
+          "quote": "Enteric valve with c. 15 small spines per ridge. The spines are smaller than those of Oriensubulitermes.",
+          "locator": "p. 1499, Subulioiditermes note",
+          "note": "支撑 Subulioiditermes 肠道特征。"
+        },
+        {
+          "quote": "Left mandible index (LMI) = 1–1.35",
+          "locator": "p. 1499, key couplet 4a",
+          "note": "支撑 Subulioiditermes 在分属检索表中的定位。"
+        },
+        {
+          "quote": "The molar plate of right worker mandible is concave",
+          "locator": "p. 1501, key couplet 7b",
+          "note": "支撑 Malaysiotermes 在分属检索表中的定位。"
+        },
+        {
+          "quote": "Oriensubulitermes borneensis is shown to be a Subulioiditermes species, S. borneensis.",
+          "locator": "p. 1485, abstract",
+          "note": "支撑 Oriensubulitermes borneensis → Subulioiditermes borneensis 的移属。"
         }
       ],
       "id": "S0232"
@@ -54385,6 +54472,68 @@
         }
       ],
       "id": "S0851"
+    },
+    {
+      "title": "Morphological phylogenetics of termites (Isoptera)",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "canonical_key": "doi:10.1006/bijl.1999.0428",
+      "file_path": "_unpublished/文库/Morphological-phylogenetics-of-termites-(Isoptera)",
+      "chars": 161414,
+      "retrieved_via": "文库（pdf-text）",
+      "accessed": "2026-12-15T19:31:51+08:00",
+      "notes": "全文存于 _unpublished/文库/Morphological-phylogenetics-of-termites-(Isoptera)（47 页，161414 字符），抽取：pdf-text；文本由 PDF/XML 抽取，不是排版原貌：上标引文编号、表格、图注可能错位，正式引用前须核对出版方原文；Donovan et al. 2000 morphological cladistic analysis; OCR quality poor in places (Acrobat Paper Capture), verified against page images for cited passages.。",
+      "library": {
+        "book": "Morphological-phylogenetics-of-termites-(Isoptera)",
+        "manifest": "_unpublished/文库/manifest.json",
+        "generated": "2026-12-15T19:22:25",
+        "chunks": [
+          {
+            "chunk": "0001-0047",
+            "txt": "_unpublished/文库/Morphological-phylogenetics-of-termites-(Isoptera)/0001-0047.txt",
+            "chars": 161414,
+            "paragraphs": 2312,
+            "table_rows": 0,
+            "source_file": "C:\\Users\\32304\\Downloads\\donovan2000.pdf",
+            "sha256": "ecd415fe613a4564e2f98c7632f21c86e4688823dc27516ce6439e50d3c3a846",
+            "bytes": 161528
+          }
+        ]
+      },
+      "authors": [
+        "S. E. Donovan",
+        "D. T. Jones",
+        "W. A. Sands",
+        "P. Eggleton"
+      ],
+      "year": 2000,
+      "publisher": "Biological Journal of the Linnean Society",
+      "lang": "en",
+      "doi": "10.1006/bijl.1999.0428",
+      "url": "https://doi.org/10.1006/bijl.1999.0428",
+      "used_in": [
+        "_data/morphology_genera/orientotermes.json",
+        "_data/translations_en/morphology_genera/orientotermes.json",
+        "_data/translations_es/morphology_genera/orientotermes.json"
+      ],
+      "evidence": [
+        {
+          "quote": "Orientotermes has been included because it is thought to be closely related to Protohamitermes (Ahmad, 1976). They are both unusual in lacking a soldier caste.",
+          "locator": "p. 480",
+          "note": "支撑：Orientotermes 无兵蚁品级，且与 Protohamitermes 近缘"
+        },
+        {
+          "quote": "A small additional tooth at the base of the first marginal tooth (Fig. 9) is relatively common in the lower termites (character 42: 1), but is absent from most termitids (some exceptions: Pseudacanthotermes, Foraminitermes, Orientotermes and Hospitalitermes).",
+          "locator": "p. 484",
+          "note": "支撑：Orientotermes 工蚁右上颚第 1 缘齿基部具一小副齿"
+        },
+        {
+          "quote": "Orientotermes and Protohamitermes are the only two soldierless genera of the Termitinae included in this study.",
+          "locator": "p. 508",
+          "note": "支撑：Orientotermes 为无兵蚁类群（soldierless）"
+        }
+      ],
+      "id": "S0852"
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+ "zh_name": "似锥白蚁属",
+ "sections": [
+  {
+   "label": "鉴别要点",
+   "text": "检索表路径：工蚁体壁完全未骨化、消化道清晰可见（1a）→ 工蚁上颚端齿长于第 1 缘齿（2a）→ 右工蚁颚第 2 缘齿清晰发育（3b）→ 左颚指数（LMI）1–1.35（4a）。兵蚁与 Oriensubulitermes 非常相似，两属只有依据工蚁上颚性状才能有效区分。"
+  },
+  {
+   "label": "兵蚁",
+   "text": "兵蚁形态与 Oriensubulitermes 非常相似，仅凭兵蚁不易区分；检索表及附注未列出本属兵蚁的独立鉴别性状，须结合工蚁上颚判断。"
+  },
+  {
+   "label": "工蚁",
+   "text": "体壁完全未骨化，消化道清晰可见；上颚端齿长于第 1 缘齿；右颚第 2 缘齿清晰发育；左颚指数（LMI）1–1.35。"
+  },
+  {
+   "label": "消化管",
+   "text": "肠瓣每脊约 15 枚小刺，刺小于 Oriensubulitermes；后者肠瓣每脊也约 15 枚小刺，但刺较大。"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S0232",
+   "citation": "Gathorne-Hardy F. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506. https://doi.org/10.1080/002229301317067647",
+   "locator": "p. 1499 (key couplets 1a, 2a, 3b, 4a and key notes); p. 1491 (transfer of Oriensubulitermes borneensis)"
+  }
+ ],
+ "note": "Oriensubulitermes borneensis（Ahmad, 1968）被移入本属，成为 Subulioiditermes borneensis（Gathorne-Hardy, 2001 据副模工蚁上颚判定）。Gathorne-Hardy 2001 未描述本属有翅成虫（有翅成虫字段为 null），也未给出兵蚁、工蚁的触角节数、量度或完整齿式；原文未记述若虫。"
+}

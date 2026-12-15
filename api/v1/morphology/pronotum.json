@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1939,
+ "count": 1941,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -19913,6 +19913,32 @@
    "s": "rustitermes-boteroi",
    "t": "前胸背板长刚毛沿前、后叶边缘集中；前胸背板近六边形，前缘平直、无中缺刻，侧缘很直而明显，板面疏具刚毛与短毛。",
    "z": "博特罗拉斯特白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes leuserensis",
+   "s": "sabahitermes-leuserensis",
+   "t": "前胸背板背观中部内凹，外角圆而不延伸；前胸背板高 0.122–0.186/0.161/0.022；前胸背板宽 0.355–0.507/0.452/0.044；前胸背板鞍形；前胸背板前缘中部微叶状；",
+   "z": "勒塞尔沙巴白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes malakuni",
+   "s": "sabahitermes-malakuni",
+   "t": "前胸背板背观中部内凹，外角圆而不延伸；前胸背板鞍形；前胸背板前缘中部微叶状；",
+   "z": "马拉昆沙巴白蚁"
   },
   {
    "b": "species",

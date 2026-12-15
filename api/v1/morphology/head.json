@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2129,
+ "count": 2133,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -11704,6 +11704,28 @@
    "z": "米约马尔加什白蚁"
   },
   {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "malaysiotermes",
+   "l": "Malaysiotermes holmgreni",
+   "s": "malaysiotermes-holmgreni",
+   "t": "Gathorne-Hardy 认为 Ahmad（1968）据以区分 Malaysiotermes 的“头部长刚毛”和“长触角”不足以构成属征：头部刚毛不粗、不显；",
+   "z": "霍姆格伦马来白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier"
+   ],
+   "g": "malaysiotermes",
+   "l": "Malaysiotermes spinocephalus",
+   "s": "malaysiotermes-spinocephalus",
+   "t": "Gathorne-Hardy 认为 Ahmad（1968）据以区分 Malaysiotermes 的“头部长刚毛”和“长触角”不足以构成属征：头部刚毛不粗、不显；",
+   "z": "刺头马来白蚁"
+  },
+  {
    "b": "species",
    "c": [
     "worker"
@@ -21238,6 +21260,32 @@
    "s": "rustitermes-boteroi",
    "t": "头壳具中等与长刚毛。额部斑纹略浅于头壳其余部分、边界不清。",
    "z": "博特罗拉斯特白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes leuserensis",
+   "s": "sabahitermes-leuserensis",
+   "t": "头背观近圆形，但后部较宽，两侧向鼻渐窄；鼻长等于触角后头壳长度，宽圆锥形；范围/均值/SD）：头长 1.409–1.874/1.705/0.13；头宽 0.641–1.003/0.876/0.107；头长至鼻基 0.787–1.159/1.017/0.1；头高 0.566–0.844/0.749/0.093；头壳刚毛粗，略深于头壳色，大多短且长短大致相同，随机散布。头长 0.586–0.714/0.653/0.0399；",
+   "z": "勒塞尔沙巴白蚁"
+  },
+  {
+   "b": "genus",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "sabahitermes",
+   "l": "Sabahitermes malakuni",
+   "s": "sabahitermes-malakuni",
+   "t": "头背观近圆形，但后部较宽，两侧向鼻渐窄；鼻长等于触角后头壳长度，宽圆锥形；头壳刚毛粗，略深于头壳色，大多短且长短大致相同，随机散布。头壳（不计复眼）两侧平行，前端圆，后缘宽圆；",
+   "z": "马拉昆沙巴白蚁"
   },
   {
    "b": "species",
