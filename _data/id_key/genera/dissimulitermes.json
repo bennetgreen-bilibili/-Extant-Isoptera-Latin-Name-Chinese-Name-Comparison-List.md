@@ -2,12 +2,30 @@
   "genus_id": "dissimulitermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "unencoded",
-  "sources": [],
+  "status": "partial",
+  "sources": [
+    "S0322"
+  ],
   "notes": {
-    "zh-CN": "站内尚缺属级形态描述，待补录文献后编码。",
-    "en": "Genus-level morphological description pending source curation.",
-    "es": "Descripción morfológica de género pendiente de documentación."
+    "zh-CN": "新热带无兵蚁属；工蚁前胫节细长，混合段退化，肠瓣双侧对称具刺板。",
+    "en": "Neotropical soldierless genus; worker fore tibia slender, mixed segment reduced, bilaterally symmetrical enteric valve with spiny plates.",
+    "es": "Género neotropical sin soldados; tibia anterior de la obrera delgada, segmento mixto reducido, válvula entérica bilateralmente simétrica con placas espinosas."
   },
-  "traits": {}
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_mixed_segment": [
+      "simple_transverse"
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
 }

@@ -1,0 +1,17 @@
+{
+  "zh_name": "宽头魔白蚁",
+  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 8633442）整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0900",
+      "citation": "Oliveira D. E. & Constantino R. 2016. A taxonomic revision of the soil-feeding termite genus Anhangatermes (Isoptera: Termitidae: Nasutitermitinae). Zootaxa.",
+      "locator": "GBIF 8633442"
+    }
+  ],
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "头囊黄橙色，鼻突较暗；触角与胸背板黄色，足淡黄色，腹背板与腹板半透明。头顶具 2 根刚毛及多数微毛；鼻突端部 1/10 密被前倾短毛，末端具 4 根较长毛；唇基与胸背板均无刚毛或肉眼可见毛。"
+    }
+  ]
+}

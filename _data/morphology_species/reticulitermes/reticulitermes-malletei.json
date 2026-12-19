@@ -1,0 +1,17 @@
+{
+  "zh_name": "马利特散白蚁",
+  "note": "据 Lim & Forschler (2012) 新种鉴别特征整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0894",
+      "citation": "Lim S. Y. & Forschler B. T. 2012. A new species of Reticulitermes Holmgren, 1913 (Isoptera: Rhinotermitidae) from the southeastern United States. Insecta Mundi 0252: 1–4.",
+      "locator": "pp. 1–2, Diagnosis"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征",
+      "text": "兵蚁：头囊长、宽均较 R. nelsonae（均值 1.41 × 0.78 mm）大 0.1 mm 以上。有翅成虫：翅着色（区别于翅不着色的 R. nelsonae），前翅较 R. nelsonae（均值 5.43 mm）长约 0.4 mm。"
+    }
+  ]
+}

@@ -1,28 +1,17 @@
 {
- "basis": "genus",
- "castes": {
-  "soldier": {
-   "head": [
-    "头顶具多数长刚毛，长度不一。"
-   ],
-   "pilosity": [
-    "头顶具多数长刚毛，长度不一。"
-   ]
-  },
-  "worker": {}
- },
+ "basis": "species",
+ "castes": {},
  "diagnosis": [
-  "兵蚁鼻在背面观极宽地呈锥形，其基部宽超过头最大宽度的 1/3；",
-  "头顶具多数长短不一的长刚毛。",
-  "新热带区具宽锥状鼻的最近类群是体型更大的 Convexitermes 与 Paraconvexitermes。"
+  "小型种，象鼻背视宽圆锥形（基宽大于兵蚁最大头宽的 1/3）。",
+  "与同域分布的 C. pallidus 相比：鼻较纤细不粗壮，鼻基部额部隆起较低，触角第 3 节相对较长，头壳在触角后微缢，且野外活体鼻色明显浅于 C. pallidus。"
  ],
  "genus": "coatitermes",
  "latin": "Coatitermes clevelandi",
  "source": {
-  "citation": "Scheffrahn, R. H. 2024. New records for Coatitermes pallidus (Snyder, 1926) and Coatitermes clevelandi (Snyder, 1926) (Isoptera, Termitidae, Nasutitermitinae) from Amazonia. Check List 20(3): 700-705.",
+  "citation": "Scheffrahn R. H. 2024. New records for Coatitermes pallidus (Snyder, 1926) and Coatitermes clevelandi (Snyder, 1926) (Isoptera, Termitidae, Nasutitermitinae) from Amazonia. Check List 20(3): 700–705. https://doi.org/10.15560/20.3.700",
   "id": "S0090",
-  "locator": "p. 700"
+  "locator": "pp. 701–703, Coatitermes clevelandi"
  },
- "status": "ok",
+ "status": "no_source",
  "zh": "克利夫兰凸鼻白蚁"
 }

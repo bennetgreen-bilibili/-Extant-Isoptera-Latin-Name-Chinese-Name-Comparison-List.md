@@ -1,0 +1,17 @@
+{
+  "zh_name": "德兰士瓦土白蚁",
+  "note": "据 Sjöstedt (1902) 原始描述（原组合 Termes transvaalensis）改写，原文德文；由 Internet Archive OCR 文本核读。",
+  "sources": [
+    {
+      "id": "S0860",
+      "citation": "Sjöstedt Y. 1902. Neue afrikanische Termiten. Entomologisk Tidskrift 23(4): 302–304.",
+      "locator": "pp. 302–303, Termes transvaalensis n. sp."
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "近缘于 Termes angustatus Rambur，但体型明显更大；翅近玻璃样透明、略不透明；体色栗红而非黑色。翅展 69–73 mm，连翅体长 37–39 mm，翅长 32–34 mm，连头体长 13 mm。"
+    }
+  ]
+}

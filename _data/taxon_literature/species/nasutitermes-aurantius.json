@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "新种的模式材料",
@@ -45,6 +45,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新种描述、量度与生态",
+   "heading_en": "Species description, measurements, and ecology",
+   "heading_es": "Descripción de la especie, medidas y ecología",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 等（2025）研究，橙黄象白蚁（<i>Nasutitermes aurantius</i>）为采自巴拿马中部 Coclé 省 Omar Torrijos Herrera 国家公园（El Cope，8.66969°N, 80.59302°W，海拔 791 m，热带雨林，年降水量超过 250 cm）的新种。正模为 1 头兵蚁（UFTC 编号 PN1315，2010 年 6 月 4 日采集）；副模包括同一地点其他蚁群的 2 头雄性有翅成虫、多头兵蚁、工蚁及 5 头若虫（PN1317），以及多头兵蚁、工蚁和 2 头若虫（PN1316）。该种在浸透水分的腐木下觅食，未发现地上巢体，推测筑地下巢，分飞季约在 6 月初。",
+     "text_en": "According to Scheffrahn et al. (2025), <i>Nasutitermes aurantius</i> is a new species described from central Panama, Omar Torrijos Herrera National Park (El Cope), Coclé Province (8.66969°N, -80.59302°E; 791 m elevation; tropical rainforest with annual precipitation > 250 cm). The holotype is a soldier (UFTC no. PN1315, collected 4 June 2010); paratypes comprise two subsamples from separate colonies: two male alates, many soldiers and workers, and five nymphs (PN1317), and many soldiers and workers with two nymphs (PN1316). Foragers and alates were found underneath saturated decaying wood with no above-ground nest, suggesting a subterranean nest and an early June flight season.",
+     "text_es": "Según Scheffrahn et al. (2025), <i>Nasutitermes aurantius</i> es una nueva especie descrita del centro de Panamá, Parque Nacional Omar Torrijos Herrera (El Cope), provincia de Coclé (8,66969°N, -80,59302°E; 791 m de altitud; selva tropical húmeda con precipitación anual > 250 cm). El holotipo es un soldado (UFTC PN1315, recolectado el 4 de junio de 2010); los paratipos incluyen dos submuestras de colonias separadas: dos machos alados, numerosos soldados y obreros y cinco ninfas (PN1317), y numerosos soldados y obreros con dos ninfas (PN1316). Los especímenes se recolectaron bajo madera en descomposición saturada de agua, sin nido aéreo visible, lo que sugiere un nido subterráneo y una época de vuelo a inicios de junio.",
+     "src": [
+      "S0542"
+     ]
+    },
+    {
+     "text": "根据 Scheffrahn 等（2025）研究，橙黄象白蚁（<i>Nasutitermes aurantius</i>）兵蚁为单型，在中美洲同属物种中以体型小和头壳橙色带褐、背面观近三角形为独特鉴别特征；触角 13 节。量度（10 头兵蚁，单位 mm）：头长 1.46–1.58（均值 1.53）、至鼻基头长 0.86–0.94（均值 0.91）、鼻突长 0.57–0.67（均值 0.62）、最大头宽 0.77–0.89（均值 0.84）、前胸背板宽 0.40–0.49（均值 0.44）、后足胫节长 0.86–0.91（均值 0.86）。雄性有翅成虫（2 头，雌性未知）是中美洲同属中头宽最小者：具眼最大头宽 1.21、1.25 mm，带翅体长 11.36、11.64 mm，触角 15 节。工蚁二型（大型头宽 0.99–1.04 mm、触角 14 节；小型头宽 0.84–0.91 mm、触角 13 节）；其肠道瓣膜武装在新热带同属中独特，由 3 个垫组成，后部呈骨化卵圆形，各由 10–12 个多边形构成，中央 4–5 个具颗粒并各具 1 刺。",
+     "text_en": "According to Scheffrahn et al. (2025), the monomorphic soldier of <i>Nasutitermes aurantius</i> is unique among Central American congeners in its small size, orange head capsule with brown tinge, and subtriangulate dorsal outline; antennae have 13 articles. Measurements (10 soldiers, mm): head length 1.46–1.58 (mean 1.53), head length to base of nasus 0.86–0.94 (0.91), nasus length 0.57–0.67 (0.62), maximum head width 0.77–0.89 (0.84), pronotum width 0.40–0.49 (0.44), and hind tibia length 0.86–0.91 (0.86). Male alates (N = 2; female unknown) have the smallest head width among Central American congeners (1.21, 1.25 mm with eyes; total length with wings 11.36, 11.64 mm; antennae 15 articles). Workers are dimorphic (major head width 0.99–1.04 mm, 14 antennal articles; minor 0.84–0.91 mm, 13 articles), with a unique worker enteric valve armature of three cushions whose sclerotized ovoid posterior sections each comprise 10–12 polygons, with 4–5 central polygons granulated and each bearing a spine.",
+     "text_es": "Según Scheffrahn et al. (2025), el soldado monomórfico de <i>Nasutitermes aurantius</i> es único entre las especies centroamericanas del género por su pequeño tamaño, cápsula cefálica naranja con tinte pardo y contorno dorsal subtriangular; las antenas tienen 13 artejos. Medidas (10 soldados, mm): longitud cefálica 1,46–1,58 (media 1,53), longitud hasta la base del naso 0,86–0,94 (0,91), longitud del naso 0,57–0,67 (0,62), anchura cefálica máxima 0,77–0,89 (0,84), anchura del pronoto 0,40–0,49 (0,44) y longitud de la tibia posterior 0,86–0,91 (0,86). Los machos alados (N = 2; hembra desconocida) presentan la menor anchura cefálica entre los congéneres centroamericanos (1,21 y 1,25 mm con ojos; longitud total con alas 11,36 y 11,64 mm; antenas de 15 artejos). Los obreros son dimórficos (mayor: anchura cefálica 0,99–1,04 mm, 14 artejos; menor: 0,84–0,91 mm, 13 artejos), con una armadura de la válvula entérica única de tres almohadillas cuyas secciones posteriores ovoides y esclerotizadas están formadas por 10–12 polígonos, 4–5 centrales granulados y cada uno con una espina.",
+     "src": [
+      "S0542"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -52,6 +75,11 @@
    "id": "S0511",
    "citation": "Scheffrahn, R. H.; Wang, M.; Bourguignon, T.; Rocha, M. M.; Cancello, E. M.; Roisin, Y.; Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
    "doi": "10.3897/zookeys.1256.158192"
+  },
+  {
+   "id": "S0542",
+   "citation": "Scheffrahn, R. H., Wang, M., Bourguignon, T., Rocha, M. M., Cancello, E. M., Roisin, Y., & Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
+   "url": "https://doi.org/10.3897/zookeys.1256.158192"
   }
  ],
  "originals": []

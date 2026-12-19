@@ -1,0 +1,17 @@
+{
+  "zh_name": "短角瓢白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Bulbitermes brevicornis (Light & Wilson) (key to soldiers)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（兵蚁）",
+      "text": "鼻短于头壳长之半。头橙褐色，梨形，隆起并显著向后延伸；背面轮廓凹而波状；上颚具长端突。量度（据 Light & Wilson 1936，mm）：连鼻头长 1.44，无鼻头长 0.98，头宽 0.90，鼻长 0.46。"
+    }
+  ]
+}

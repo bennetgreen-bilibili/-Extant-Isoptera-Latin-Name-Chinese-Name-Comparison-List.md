@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分布记录与形态特征",
+   "heading_en": "Distribution Record and Morphology",
+   "heading_es": "Registro de distribución y morfología",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1910）研究，伤残乳白蚁（<i>Coptotermes truncatus</i>，文中列旧组合 <i>Termes (Coptotermes) truncatus</i> 与 <i>Eutermes truncatus</i>）的工蚁和兵蚁采自马达加斯加马任加附近的 Sainte-Marie de Marovoay。该批兵蚁体型变异较明显，体长 4–6 mm，头连上颚长约 2.3 mm 或（1.9）–2 mm，呈现出两种体型差异但其他特征差别甚微；触角 15 节，第 2 节与第 3 节等长但明显更粗，第 4 节略短于第 3 节；唇基区中部因额管发育而强烈变窄；前胸背板扁平或近扁平，前后缘微凹。工蚁头近方形、后角圆弧状，触角 15 节（第 3、4 节短）；若虫触角 21 节。",
+     "text_en": "According to Holmgren (1910), workers and soldiers of <i>Coptotermes truncatus</i> (cited with earlier combinations <i>Termes (Coptotermes) truncatus</i> and <i>Eutermes truncatus</i>) were collected at Sainte-Marie de Marovoay, near Majunga, Madagascar. The soldiers varied considerably in size, measuring 4–6 mm in body length with head length including mandibles around 2.3 mm or (1.9)–2 mm, indicating two size forms with scarcely any other morphological differences. Soldier antennae are 15-segmented (segment 2 about as long as segment 3 but distinctly thicker, segment 4 slightly shorter than segment 3); the clypeal region is strongly narrowed medially by the development of the frontal tube; and the pronotum is flat or nearly flat and slightly emarginate anteriorly and posteriorly. Workers have nearly square heads with broadly rounded posterior corners and 15-segmented antennae (segments 3 and 4 short); nymphs have 21-segmented antennae.",
+     "text_es": "Según Holmgren (1910), obreros y soldados de <i>Coptotermes truncatus</i> (citada con las combinaciones previas <i>Termes (Coptotermes) truncatus</i> y <i>Eutermes truncatus</i>) fueron recolectados en Sainte-Marie de Marovoay, cerca de Majunga, Madagascar. Los soldados variaron notablemente de tamaño (4–6 mm de longitud corporal; cabeza con mandíbulas de unos 2,3 mm o (1,9)–2 mm), formando dos clases de tamaño con mínimas diferencias adicionales. Sus antenas son de 15 artejos (el segundo casi igual de largo que el tercero pero notablemente más grueso, y el cuarto ligeramente más corto que el tercero); la región clipeal está muy estrechada en el medio por el desarrollo del tubo frontal, y el pronoto es plano o casi plano, ligeramente escotado anterior y posteriormente. Los obreros tienen cabeza casi cuadrada con ángulos posteriores redondeados y antenas de 15 artejos (artejos 3 y 4 cortos); las ninfas tienen antenas de 21 artejos.",
+     "src": [
+      "S0722"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "属级系统位置讨论",
+   "heading_en": "Systematic Placement Discussion",
+   "heading_es": "Discusión sobre la posición sistemática",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1910）研究，作者反对将乳白蚁属（<i>Coptotermes</i>）合并入广义的 <i>Eutermes</i>，认为乳白蚁属（<i>Coptotermes</i>）是一个非常明确的独立属，在当时分类体系中最接近鼻白蚁类群（<i>Rhinotermitini</i>）和旧属 <i>Leucotermes</i>（注：2024 年系统发育分类修订将乳白蚁属 <i>Coptotermes</i> 由广义鼻白蚁科 <i>Rhinotermitidae</i> 移至异白蚁科 <i>Heterotermitidae</i>，本站已采用该归属）。",
+     "text_en": "According to Holmgren (1910), <i>Coptotermes</i> cannot be merged with <i>Eutermes</i> (sensu lato), and represents a distinct genus closest in the classification of that time to Rhinotermitini and <i>Leucotermes</i> (note: the 2024 phylogenomic revision moved <i>Coptotermes</i> from Rhinotermitidae sensu lato to Heterotermitidae, which this site follows).",
+     "text_es": "Según Holmgren (1910), <i>Coptotermes</i> no puede fusionarse con <i>Eutermes</i> (sensu lato), sino que constituye un género bien definido y próximo, en la clasificación de aquella época, a Rhinotermitini y <i>Leucotermes</i> (nota: la revisión filogenómica de 2024 trasladó a <i>Coptotermes</i> de Rhinotermitidae sensu lato a Heterotermitidae, clasificación que adopta este sitio).",
+     "src": [
+      "S0722"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0722",
+   "citation": "Holmgren, N. 1910. Madagassische Termiten. Arkiv för Zoologi 5(13): 1–28.",
+   "url": "https://archive.org/details/arkivfrzoologi05kung"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与模式信息",
+   "heading_en": "Original description and type data",
+   "heading_es": "Descripción original y datos tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1942）研究，小山弓白蚁（<i>Amitermes colonus</i>）最初作为新种发表时置于旧属 <i>Hamitermes</i>（即弓白蚁属（<i>Amitermes</i>）的旧名，记为 <i>Hamitermes (Hamitermes) colonus</i>），本站现置于弓白蚁属（<i>Amitermes</i>）。兵蚁头部呈卵圆形，触角 15 节（第 3 节极小），上颚略短于头壳且齿几乎与上唇末端齐平；量度为全长 5.15–5.25 mm，头含上颚长 2.20–2.34 mm，头至唇基额缝长 1.17–1.28 mm，头宽 1.10–1.15 mm，前胸背板长 0.34–0.38 mm、宽 0.67–0.69 mm。模式产地为澳大利亚新南威尔士州格里菲斯（Griffith），正模兵蚁与同巢工蚁存放于 C.S.I.R. 标本馆；该种依据 4 组采自新翻耕犁沟（沙壤土牧场，仍留有较多树根）中的标本建立，同地还采到新芽弓白蚁（<i>Amitermes neogermanus</i>）、中等弓白蚁（<i>Amitermes modicus</i>）及好斗异白蚁（<i>Heterotermes ferox</i>）。其上颚齿的位置与形状与多齿弓白蚁（<i>Amitermes dentosus</i>）相似，但头部颜色与形状明显不同。",
+     "text_en": "According to Hill (1942), <i>Amitermes colonus</i> was originally described as a new species in the former genus name <i>Hamitermes</i> (recorded as <i>Hamitermes (Hamitermes) colonus</i>); this site places it in <i>Amitermes</i>. Soldiers have an oval head, 15-segmented antennae with a very small third segment, and mandibles slightly shorter than the head capsule with teeth nearly in line with the labrum apex. Measurements are: total length 5.15–5.25 mm, head length with mandibles 2.20–2.34 mm, head length to clypeofrontal suture 1.17–1.28 mm, head width 1.10–1.15 mm, pronotum length 0.34–0.38 mm, and pronotum width 0.67–0.69 mm. The type locality is Griffith, New South Wales, Australia, with the holotype soldier and associated workers deposited in the C.S.I.R. Collection. The description was based on 4 small series from recently turned plough furrows in sandy loam grazing land containing tree roots, co-occurring with <i>Amitermes neogermanus</i>, <i>Amitermes modicus</i>, and <i>Heterotermes ferox</i>. The position and shape of the mandibular teeth resemble <i>Amitermes dentosus</i>, though head colour and shape differ clearly.",
+     "text_es": "Según Hill (1942), <i>Amitermes colonus</i> fue descrito originalmente como especie nueva bajo el antiguo nombre genérico <i>Hamitermes</i> (registrado como <i>Hamitermes (Hamitermes) colonus</i>); este sitio lo ubica en <i>Amitermes</i>. Los soldados presentan cabeza ovalada, antenas de 15 segmentos con el tercer segmento muy pequeño y mandíbulas ligeramente más cortas que la cápsula cefálica, con dientes casi alineados con el ápice del labro. Las medidas son: longitud total 5.15–5.25 mm, longitud de la cabeza con mandíbulas 2.20–2.34 mm, longitud de la cabeza hasta la sutura clipeofrontal 1.17–1.28 mm, anchura de la cabeza 1.10–1.15 mm, longitud del pronoto 0.34–0.38 mm y anchura del pronoto 0.67–0.69 mm. La localidad tipo es Griffith, Nueva Gales del Sur, Australia, y el soldado holotipo y las obreras asociadas se depositaron en la colección del C.S.I.R. Se describió a partir de 4 series pequeñas obtenidas en surcos recién arados de pastizal franco-arenoso con raíces arbóreas, coexistiendo con <i>Amitermes neogermanus</i>, <i>Amitermes modicus</i> y <i>Heterotermes ferox</i>. La posición y forma de los dientes mandibulares recuerdan a <i>Amitermes dentosus</i>, aunque la coloración y la forma cefálicas difieren claramente.",
+     "src": [
+      "S0114"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0114",
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Commonwealth of Australia, Melbourne, 479 pp.",
+   "url": "https://nla.gov.au/nla.obj-911352544"
+  }
+ ]
+}

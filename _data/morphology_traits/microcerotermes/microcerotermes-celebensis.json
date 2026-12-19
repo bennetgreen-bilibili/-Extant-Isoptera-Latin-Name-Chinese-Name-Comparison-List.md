@@ -1,10 +1,19 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "头黄色，矩形；",
+  "上颚粗壮，端钩状；",
+  "上唇长宽近等，前缘中央尖。",
+  "量度（据 Kemner 1934，mm）：连上颚头长 2.42–2.62，无上颚头长 1.59–1.67，头宽 0.96–1.09，后颏长 0.93、最宽 0.31、最窄 0.23，前胸背板长 0.36、宽 0.60–0.63。"
+ ],
  "genus": "microcerotermes",
  "latin": "Microcerotermes celebensis",
- "source": {},
+ "source": {
+  "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+  "id": "S0879",
+  "locator": "Microcerotermes celebensis Kemner (key to soldiers)"
+ },
  "status": "no_source",
  "zh": "西里伯斯锯白蚁"
 }

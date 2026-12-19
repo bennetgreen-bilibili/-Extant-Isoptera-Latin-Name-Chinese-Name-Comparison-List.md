@@ -28,66 +28,42 @@
  "isTypeSpecies": true,
  "latin": "Bifiditermes madagascariensis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
     "antennae": [
-     "触角 15–20 节；"
+     "唇基、触角与足淡黄。",
+     "触角略长于头，向端几乎不加粗。"
     ],
     "color": [
-     "浅褐至深褐色；",
-     "翅透明、略具虹彩，通常覆无色乳突，少数具色素；"
-    ],
-    "eyes": [
-     "眼径 0.37–0.64 mm，单眼通常接触复眼；"
-    ],
-    "mandibles": [
-     "左上颚第三缘齿前缘明显长于第一、二缘齿后缘（不超过 1.5 倍）；",
-     "右上颚臼板明显小于第二缘齿后缘；"
-    ],
-    "pronotum": [
-     "前胸背板与头等宽或稍宽；"
-    ],
-    "wings": [
-     "中脉与肘脉在翅缝后共柄；"
-    ]
-   },
-   "soldier": {
-    "antennae": [
-     "触角 10–18 节，第三节最长、棒状；"
-    ],
-    "color": [
-     "眼大，着色或无色；"
+     "锈红色，光亮，近无毛（仅具极少直立长毛）；",
+     "唇基、触角与足淡黄。",
+     "翅透明，前缘脉、亚前缘脉及二者间横脉沥青色；"
     ],
     "head": [
-     "头长而厚，两侧直、平行；"
-    ],
-    "legs": [
-     "腿节不膨大。"
-    ],
-    "mandibles": [
-     "上颚长，外侧几乎直，近端部弯曲，具基瘤，齿式多变；"
+     "头长略大于宽，圆形。"
     ],
     "measurements": [
-     "头长而厚，两侧直、平行；"
+     "头长略大于宽，圆形。",
+     "量度（mm）：连翅体长 11–12，无翅 5–6。"
     ],
     "pronotum": [
-     "前胸背板横拱，前缘深凹或宽凹，两侧圆；"
+     "前胸背板不宽于头且明显较短，方形、宽大于长，前缘几乎不凹，后缘近直、中央微凹。"
+    ],
+    "wings": [
+     "翅透明，前缘脉、亚前缘脉及二者间横脉沥青色；",
+     "前缘脉与亚前缘脉间有 3–7 条横脉（第 1 条极长，自翅鳞达翅中部）；",
+     "中脉近亚前缘脉并平行直达翅端，中后部向亚前缘脉发出 4–5 条横脉；"
     ]
    }
   },
-  "diagnosis": [
-   "与 Epicalotermes、Bicornitermes 近缘；",
-   "有翅成虫左上颚第三缘齿前缘较 Epicalotermes 短；",
-   "兵蚁头较厚，上颚弯曲不如 Epicalotermes 强；",
-   "Bicornitermes 兵蚁头更短、更截形，上颚短，前胸背板前缘具锯齿。"
-  ],
+  "diagnosis": [],
   "genus": "bifiditermes",
   "latin": "Bifiditermes madagascariensis",
   "source": {
-   "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
-   "id": "S0021",
-   "locator": "pp. 366–368"
+   "citation": "Wasmann E. 1897. Termiten von Madagaskar und Ostafrika. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 21: 137–182.",
+   "id": "S0520",
+   "locator": "pp. 153–154, Calotermes madagascariensis n. sp."
   },
   "status": "ok",
   "zh": "马达加斯加双裂白蚁"

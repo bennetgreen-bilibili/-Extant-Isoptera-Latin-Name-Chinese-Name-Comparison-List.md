@@ -31,7 +31,44 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes badius",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 19 节，第 3 节略小于第 2 与第 4 节。"
+    ],
+    "color": [
+     "背面红褐色，中后胸前部较浅、红黄色；",
+     "触角、须与足淡褐黄色。"
+    ],
+    "eyes": [
+     "两单眼间具低平脊。",
+     "复眼近圆形、较小、微突出；",
+     "单眼大、卵形，距复眼大于其直径。"
+    ],
+    "fontanelle": [
+     "囟低而不太明显，周具淡区；"
+    ],
+    "head": [
+     "头卵形、较长，前部尤多毛；"
+    ],
+    "pronotum": [
+     "前胸背板半圆形，前缘微凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes badius",
+  "source": {
+   "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungl. Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
+   "id": "S0118",
+   "locator": "p. 111, Termes badius Hav. / part-002.txt"
+  },
+  "status": "ok",
+  "zh": "栗色土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-badius/",
  "rank": "species",
  "subspecies": [

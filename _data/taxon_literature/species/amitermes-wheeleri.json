@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "佛州弓白蚁并入本种",
@@ -24,6 +24,21 @@
      "text_es": "La misma revisión señala que los nuevos registros de colecta muestran que <i>Amitermes wheeleri</i> no ha sido recolectada en California, y que los ejemplares californianos de registros anteriores corresponden a <i>Amitermes californicus</i>. Según el resumen, las claves de 1994 para soldados y adultos alados de las termitas de Florida incluían a <i>Amitermes floridensis</i> como el único término (Termitidae) entre las 17 especies entonces conocidas del estado; ese nombre se sitúa ahora en la sinonimia de <i>Amitermes wheeleri</i>."
     }
    ]
+  },
+  {
+   "heading": "有翅成虫归属与危害记录甄别",
+   "heading_en": "Alate attribution and economic records",
+   "heading_es": "Atribución de alados y registros de daños",
+   "paragraphs": [
+    {
+     "text": "根据 Light（1932）研究，Banks（1920）最初作为旧名 <i>Amitermes arizonensis</i> 依据的有翅成虫实际上属于惠勒弓白蚁（<i>Amitermes wheeleri</i>），因此该旧名归入惠勒弓白蚁（<i>Amitermes wheeleri</i>）的异名。该研究同时指出，在查明 Banks 归于惠勒弓白蚁（<i>Amitermes wheeleri</i>）名下的混杂类群中究竟涉及哪一种之前，Snyder 关于其造成严重危害的报道应暂予保留。",
+     "text_en": "According to Light (1932), the alates on which Banks (1920) based the older name <i>Amitermes arizonensis</i> actually belong to <i>Amitermes wheeleri</i>, placing that name into synonymy under <i>Amitermes wheeleri</i>. Light further cautioned that Snyder's report of serious damage attributed to <i>Amitermes wheeleri</i> must be held in abeyance until it is clarified which of the species grouped by Banks under that name was actually involved.",
+     "text_es": "Según Light (1932), los alados en los que Banks (1920) basó el nombre antiguo <i>Amitermes arizonensis</i> pertenecen en realidad a <i>Amitermes wheeleri</i>, por lo que dicho nombre pasa a sinonimia de <i>Amitermes wheeleri</i>. Asimismo, Light advirtió que el informe de Snyder sobre daños graves atribuidos a <i>Amitermes wheeleri</i> debe quedar en suspenso hasta esclarecer cuál de las especies agrupadas por Banks bajo ese nombre estaba realmente implicada.",
+     "src": [
+      "S0716"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -36,6 +51,11 @@
    "id": "S0137",
    "citation": "Scheffrahn, R. H. & Su, N.-Y. (1994). Keys to soldier and winged adult termites (Isoptera) of Florida. Florida Entomologist, 77(4), 460–474.",
    "doi": "10.2307/3495700"
+  },
+  {
+   "id": "S0716",
+   "citation": "Light, S. F. 1930–1932. The California species of the genus Amitermes Silvestri (Isoptera), pp. 173–214; Contribution toward a revision of the American species of Amitermes Silvestri, pp. 355–414. University of California Publications in Entomology, Vol. 5.",
+   "url": "https://archive.org/details/in.ernet.dli.2015.25454"
   }
  ]
 }

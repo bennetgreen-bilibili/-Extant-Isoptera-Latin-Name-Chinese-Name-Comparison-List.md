@@ -1,10 +1,18 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "兵蚁形态介于 *O. latericius* 与 *O. vulgaris* 之间。",
+  "头部向前明显变窄、多呈暗色，前胸背板前缘刻口不深，接近 *O. latericius*；",
+  "但头部略更扁平而宽阔，且前胸背板前缘刻口仍较 *O. latericius* 稍深，因而接近 *O. vulgaris*。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes latericius media",
- "source": {},
+ "source": {
+  "citation": "Erich Wasmann (1912). Ergebnisse der mit Subvention aus der Erbschaft Treitl unternommenen zoologischen Forschungsreise Dr. Franz Werner's nach dem ägyptischen Sudan und Nord-Uganda. XIX. und XX. Termiten und Embidaria.",
+  "id": "S0870",
+  "locator": "p. 176 (Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, 121), originally as Termes latericius Hav. var. media nov. var."
+ },
  "status": "no_source",
  "zh": "中间亚种"
 }

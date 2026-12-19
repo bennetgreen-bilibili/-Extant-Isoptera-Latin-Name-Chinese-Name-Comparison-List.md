@@ -1,0 +1,21 @@
+{
+  "zh_name": "切割楹白蚁",
+  "note": "据 Silvestri (1903) 以 Calotermes incisus 记述整理，原文拉丁文。",
+  "sources": [
+    {
+      "id": "S0895",
+      "citation": "Silvestri F. 1903. Contribuzione alla conoscenza dei termitidi e termitofili dell'America meridionale. Redia 1: 1–234.",
+      "locator": "pp. 27–28, Calotermes incisus"
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "背面赭白色，腹面榛色；各节具单排毛与刚毛。头长略大于宽；复眼黑色，微突出。触角 16 节，第 3 节略长于第 4 节。前胸背板前缘微凹，前角几乎不圆，后角极圆。翅具较稀疏颗粒；前翅亚前缘脉以 5 条横脉连前缘脉，中脉细弱并具 5 条细脉连亚前缘脉，亚中脉靠近中脉并具 12 条小脉达缘。胫节具 3 枚细尖带齿端距；中垫大。连翅长 10 mm，体长 6.5 mm；头长 1 mm、宽 0.9 mm；触角长 1.6 mm；前胸背板长 0.6 mm、宽 1.1 mm；前翅长 8.5 mm，后翅长 8 mm。"
+    },
+    {
+      "label": "兵蚁",
+      "text": "头黄锈色，唇基与上颚黑色，胸部赭白色，腹部淡色。头向前渐平扁；上唇大而前圆。上颚长而较粗；右上颚具 2 枚较大齿，左上颚具 3 齿（下方 2 齿二裂）。触角第 3 节长为第 2 节的 2 倍。"
+    }
+  ]
+}

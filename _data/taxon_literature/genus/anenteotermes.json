@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "形态鉴别与属间关系",
+   "heading_en": "Diagnostic morphology and generic relationships",
+   "heading_es": "Morfología diagnóstica y relaciones genéricas",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1972）研究，无甲白蚁属（<i>Anenteotermes</i>）最重要的鉴别特征是工蚁肠道的混合段（mixed segment），这一高度发育的特征仅见于谐白蚁属（<i>Aderitotermes</i>）与和白蚁属（<i>Adaiphrotermes</i>）；其中和白蚁属（<i>Adaiphrotermes</i>）以中肠末端膨大且前足胫节缺第 3 枚端距相区分，谐白蚁属（<i>Aderitotermes</i>）则体型更大且混合段更长。在相似性矩阵与向量分析中，无甲白蚁属（<i>Anenteotermes</i>）与无利器白蚁属（<i>Astalotermes</i>）及顺白蚁属（<i>Acholotermes</i>）位置非常接近，其有翅成虫无法与无利器白蚁属（<i>Astalotermes</i>）第 I 组单独检索区分。",
+     "text_en": "According to Sands (1972), the most important distinguishing feature of <i>Anenteotermes</i> is the mixed segment of the worker gut, a highly developed character shared only with <i>Aderitotermes</i> and <i>Adaiphrotermes</i>. <i>Adaiphrotermes</i> is distinguished by the swollen termination of the mesenteron and the lack of a third spur on the fore tibia, while <i>Aderitotermes</i> is larger with a longer mixed segment. In similarity matrix and vector analyses, <i>Anenteotermes</i> clusters very close to <i>Astalotermes</i> and <i>Acholotermes</i>, and its imagoes cannot be keyed out separately from those of <i>Astalotermes</i> Group I.",
+     "text_es": "Según Sands (1972), la característica diagnóstica más importante de <i>Anenteotermes</i> es el segmento mixto del intestino de la obrera, un rasgo altamente desarrollado compartido únicamente con <i>Aderitotermes</i> y <i>Adaiphrotermes</i>. <i>Adaiphrotermes</i> se distingue por la terminación hinchada del mesenterón y la ausencia de un tercer espolón en la tibia anterior, mientras que <i>Aderitotermes</i> es más grande y posee un segmento mixto más largo. En los análisis de matrices de similitud y diagramas vectoriales, <i>Anenteotermes</i> se sitúa muy próximo a <i>Astalotermes</i> y <i>Acholotermes</i>, y sus alados no pueden separarse en una clave respecto de los del Grupo I de <i>Astalotermes</i>.",
+     "src": [
+      "S0074"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0074",
+   "citation": "Sands, W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology, Supplement 18: 1–244.",
+   "url": "https://doi.org/10.5962/p.192782"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "岩石露头上与凤梨的共存",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "异名订正",
+   "heading_en": "Synonymy",
+   "heading_es": "Sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Fontes（1998）研究，Silvestri（1903）所记的变种 <i>Eutermes arenarius fulviceps var.</i>（p. 89）与西尔韦斯特里利颚白蚁（<i>Cortaritermes silvestrii</i>，Holmgren, 1910）形态一致，因而该文将其列为西尔韦斯特里利颚白蚁（<i>Cortaritermes silvestrii</i>）的次异名。",
+     "text_en": "According to Fontes (1998), the variety <i>Eutermes arenarius fulviceps var.</i> Silvestri, 1903 (p. 89) appears identical to <i>Cortaritermes silvestrii</i> (Holmgren, 1910) and is therefore treated as its junior synonym.",
+     "text_es": "Según Fontes (1998), la variedad <i>Eutermes arenarius fulviceps var.</i> Silvestri, 1903 (p. 89) coincide con <i>Cortaritermes silvestrii</i> (Holmgren, 1910) y se considera su sinónimo posterior.",
+     "src": [
+      "S0732"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0410",
    "citation": "Waldemar, C. C.; Irgang, B. E. 2003. A ocorrência do mutualismo facultativo entre Dyckia maritima Backer (Bromeliaceae) e o cupim Cortaritermes silvestrii (Holmgren), Nasutitermitinae, em afloramentos rochosos no Parque Estadual de Itapuã, Viamão, RS. Acta Botanica Brasilica.",
    "doi": "10.1590/s0102-33062003000100004"
+  },
+  {
+   "id": "S0732",
+   "citation": "Fontes, L. R. 1998. Novos aditamentos ao \"Catálogo dos Isoptera do Novo Mundo\", e uma filogenia para os gêneros neotropicais de Nasutitermitinae. In: Fontes, L. R. & Berti Filho, E. (Eds.), Cupins: O desafio do conhecimento. Piracicaba: FEALQ, pp. 309–412.",
+   "url": "https://archive.org/details/Termites1998CatalogPhylogeny"
   }
  ]
 }

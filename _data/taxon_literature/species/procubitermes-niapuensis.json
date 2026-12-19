@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种记述与量度",
+   "heading_en": "Original description and measurements",
+   "heading_es": "Descripción original y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1928）研究（当时置于亚属组合 <i>Mirotermes (Procubitermes) niapuensis</i>，本站现置于原方白蚁属（<i>Procubitermes</i>）），尼亚普原方白蚁（<i>Procubitermes niapuensis</i>）被描述为新种。有翅成虫头长 1.22 mm、头宽 1.19 mm，触角 15 节，复眼径 0.31 mm，前胸背板长 0.59 mm、宽 1.05 mm，后足胫节长 1.16 mm（蚁后体长 20.00 mm、腹宽 3.50 mm）；兵蚁含上颚头长 3.26 mm、头宽 1.37 mm，触角 14 节，上唇分叉，上颚略呈肘状弯曲并在基部具齿，左上颚长 1.71 mm，与近缘种相比其上颚更长且呈肘状弯曲；工蚁触角 14 节，头宽 0.94 mm。",
+     "text_en": "According to Emerson (1928) (originally described as <i>Mirotermes (Procubitermes) niapuensis</i>; placed in <i>Procubitermes</i> on this site), measurements of the imago include head length 1.22 mm, head width 1.19 mm, 15 antennal segments, eye diameter 0.31 mm, pronotum 0.59 × 1.05 mm, hind tibia 1.16 mm, and queen 20.00 × 3.50 mm. Soldiers have head length with mandibles 3.26 mm, head width 1.37 mm, 14 antennal segments, a forked labrum, and somewhat elbowed mandibles with a basal tooth (left mandible length 1.71 mm), differing from closely allied species in mandible length and curvature; workers have 14 antennal segments and a head width of 0.94 mm.",
+     "text_es": "Según Emerson (1928) (descrita originalmente como <i>Mirotermes (Procubitermes) niapuensis</i>; ubicada en <i>Procubitermes</i> en este sitio), el imago mide 1,22 mm de longitud cefálica, 1,19 mm de ancho cefálico, antenas de 15 artejos, ojo de 0,31 mm de diámetro, pronoto de 0,59 × 1,05 mm, tibia posterior de 1,16 mm y reina de 20,00 × 3,50 mm. El soldado presenta una longitud cefálica con mandíbulas de 3,26 mm, ancho cefálico de 1,37 mm, antenas de 14 artejos, labro bifurcado y mandíbulas algo acodadas con un diente basal (mandíbula izquierda de 1,71 mm), distinguiéndose de especies próximas por su longitud y curvatura; el obrero tiene 14 artejos antenales y 0,94 mm de ancho cefálico.",
+     "src": [
+      "S0747"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0747",
+   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
+  }
+ ]
+}

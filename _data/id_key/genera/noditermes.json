@@ -1,0 +1,26 @@
+{
+  "genus_id": "noditermes",
+  "family_id": "termitidae",
+  "subfamily_id": "cubitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0845"
+  ],
+  "notes": {
+    "zh-CN": "据多哥标本：兵蚁头背观近长方形、橙色，上唇顶端分叉，触角 14 节。",
+    "en": "Based on Togo specimens: soldier head subrectangular, orange, labrum forked apically, 14 antennal segments.",
+    "es": "Según ejemplares de Togo: soldado con cabeza subrectangular anaranjada, labro bífido en el ápice, 14 artejos antenales."
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_labrum": [
+      "deeply_cleft"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

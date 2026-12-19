@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分布记录与生物学",
+   "heading_en": "Distribution records and biology",
+   "heading_es": "Registros de distribución y biología",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1960）研究（该文标题拼作 <i>Odontotermes flammafrons</i>，引述原始名称 <i>Termes flammifrons</i> Sjöstedt, 1926，图注亦作红额土白蚁（<i>Odontotermes flammifrons</i>）），除模式产地比属刚果上韦莱省（Haut Uele）Abimva 外，新增分布记录包括北罗得西亚阿伯康（Abercorn，1949 年 1 月）以及尼亚萨兰 Lilongwe、Mzimba 与 Luweya River（1953 年 9 月）。5 头阿伯康兵蚁量度为：头连上颚长 4.18–4.32 mm，头长 2.73–2.82 mm，头宽 2.32–2.41 mm，左上颚长 1.59–1.64 mm，后足胫节长 2.14–2.27 mm；触角 17 或 18 节。",
+     "text_en": "According to Harris (1960) (printed as <i>Odontotermes flammafrons</i> in the section heading, while citing <i>Termes flammifrons</i> Sjöstedt, 1926 and using <i>Odontotermes flammifrons</i> in the figure caption), new records beyond the type locality Abimva (Haut Uele, Belgian Congo) include Abercorn in Northern Rhodesia (January 1949) and Lilongwe, Mzimba, and Luweya River in Nyasaland (September 1953). Five soldiers from Abercorn measure: head plus mandibles 4.18–4.32 mm, head length 2.73–2.82 mm, head width 2.32–2.41 mm, left mandible 1.59–1.64 mm, and hind tibia 2.14–2.27 mm; antennae have 17 or 18 segments.",
+     "text_es": "Según Harris (1960) (escrito <i>Odontotermes flammafrons</i> en el encabezado, aunque cita <i>Termes flammifrons</i> Sjöstedt, 1926 y usa <i>Odontotermes flammifrons</i> en el pie de figura), los nuevos registros fuera de la localidad tipo Abimva (Haut Uele, Congo Belga) incluyen Abercorn en Rodesia del Norte (enero de 1949) y Lilongwe, Mzimba y el río Luweya en Nyasalandia (septiembre de 1953). Cinco soldados de Abercorn miden: cabeza más mandíbulas 4.18–4.32 mm, longitud cefálica 2.73–2.82 mm, anchura cefálica 2.32–2.41 mm, mandíbula izquierda 1.59–1.64 mm y tibia posterior 2.14–2.27 mm; las antenas tienen 17 o 18 segmentos.",
+     "src": [
+      "S0758"
+     ]
+    },
+    {
+     "text": "根据 Harris（1960）研究，红额土白蚁（<i>Odontotermes flammifrons</i>）在海拔约 5,000 英尺（约 1,520 m）较湿润的 <i>Brachystegia</i> 林地中营地下巢；巢址地表通常有数个开口，有翅成虫分飞期开口周围有时筑有低矮土塔。每年雨季，该种会将“菌圃”（fungus combs）碎片搬至地表，其上长出小型白色可食的蚁巢伞属（<i>Termitomyces</i>）蘑菇。",
+     "text_en": "According to Harris (1960), <i>Odontotermes flammifrons</i> is a subterranean-nesting termite of relatively moist <i>Brachystegia</i> woodlands around 5,000 ft elevation. Nest sites are typically marked by several bare surface openings, sometimes surrounded by low turrets during alate emergence. Annually during the rains, the species brings fragments of fungus combs to the surface, on which small white edible <i>Termitomyces</i> mushrooms develop.",
+     "text_es": "Según Harris (1960), <i>Odontotermes flammifrons</i> nidifica bajo tierra en bosques relativamente húmedos de <i>Brachystegia</i> alrededor de 5,000 pies de altitud. Los nidos suelen presentar varias aberturas en el suelo desnudo, a veces rodeadas por torrecillas bajas durante la emergencia de alados. Anualmente en la estación de lluvias saca a la superficie fragmentos de panales fúngicos, sobre los que crecen pequeños hongos comestibles blancos del género <i>Termitomyces</i>.",
+     "src": [
+      "S0758"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0758",
+   "citation": "Harris, W. V. 1960. Further records of East African Termites—III. Proceedings of the Royal Entomological Society of London (B), 29(1–2): 17–21.",
+   "url": "https://archive.org/details/systematic-entomology_1960-03-04_29_part-1-2"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "中美洲的种类",
@@ -68,6 +68,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属级范围与兵蚁多型性",
+   "heading_en": "Generic scope and soldier polymorphism",
+   "heading_es": "Alcance genérico y polimorfismo de soldados",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 等（1998）研究，微白蚁属（<i>Parvitermes</i>）为大安的列斯群岛特有属，连同多米尼加微白蚁（<i>Parvitermes dominicanae</i>）共记 9 种；此前 Roisin 等（1996）主要依据工蚁特征（左上颚第二缘齿退化为平直切缘、右臼板具缺刻、具极长的混合段与第一后肠环）将大安的列斯群岛原归其他属的近缘种类并入该属。按其汇总表，类似微白蚁（<i>Parvitermes aequalis</i>）、布鲁克斯微白蚁（<i>Parvitermes brooksi</i>）与微黄微白蚁（<i>Parvitermes flaveolus</i>）具单型兵蚁，而安的列斯微白蚁（<i>Parvitermes antillarum</i>）、柯林斯微白蚁（<i>Parvitermes collinsae</i>）、多米尼加微白蚁（<i>Parvitermes dominicanae</i>）、灰头微白蚁（<i>Parvitermes pallidiceps</i>）、图森特微白蚁（<i>Parvitermes toussainti</i>）与沃尔科特微白蚁（<i>Parvitermes wolcotti</i>）具二型兵蚁。",
+     "text_en": "According to Scheffrahn et al. (1998), <i>Parvitermes</i> is an endemic Greater Antillean genus comprising 9 known species with the addition of <i>Parvitermes dominicanae</i>; Roisin et al. (1996) had previously transferred Antillean species formerly placed in <i>Velocitermes</i>, <i>Obtusitermes</i>, and <i>Terrenitermes</i> into <i>Parvitermes</i> mainly on worker characters (second marginal tooth of the left mandible reduced to a straight cutting edge, notched right molar plate, very long mixed segment and P1 loop). According to their island summary, <i>Parvitermes aequalis</i>, <i>Parvitermes brooksi</i>, and <i>Parvitermes flaveolus</i> have monomorphic soldiers, whereas <i>Parvitermes antillarum</i>, <i>Parvitermes collinsae</i>, <i>Parvitermes dominicanae</i>, <i>Parvitermes pallidiceps</i>, <i>Parvitermes toussainti</i>, and <i>Parvitermes wolcotti</i> have dimorphic soldiers.",
+     "text_es": "Según Scheffrahn et al. (1998), <i>Parvitermes</i> es un género endémico de las Antillas Mayores que reúne 9 especies conocidas con la incorporación de <i>Parvitermes dominicanae</i>; previamente, Roisin et al. (1996) transfirieron a <i>Parvitermes</i> las especies antillanas antes situadas en <i>Velocitermes</i>, <i>Obtusitermes</i> y <i>Terrenitermes</i> basándose principalmente en caracteres de los obreros (segundo diente marginal de la mandíbula izquierda reducido a un borde cortante recto, placa molar derecha escotada, segmento mixto y asa P1 muy largos). Según su resumen insular, <i>Parvitermes aequalis</i>, <i>Parvitermes brooksi</i> y <i>Parvitermes flaveolus</i> poseen soldados monomórficos, mientras que <i>Parvitermes antillarum</i>, <i>Parvitermes collinsae</i>, <i>Parvitermes dominicanae</i>, <i>Parvitermes pallidiceps</i>, <i>Parvitermes toussainti</i> y <i>Parvitermes wolcotti</i> poseen soldados dimórficos.",
+     "src": [
+      "S0884"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -84,6 +99,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0884",
+   "citation": "Scheffrahn, R. H., Roisin, Y., & Su, N.-Y. 1998. Greater Antillean Nasutitermitinae (Isoptera: Termitidae): Parvitermes dominicanae, a new subterranean termite from Hispaniola. Florida Entomologist 81(2): 179–187.",
+   "url": "https://doi.org/10.2307/3496084"
   }
  ],
  "originals": []

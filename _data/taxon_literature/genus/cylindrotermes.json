@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -30,12 +30,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "研究记述",
+   "heading_en": "Research notes",
+   "heading_es": "Notas de investigación",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1929）研究，作者在 1926 年曾将巴拿马的圆筒白蚁属（<i>Cylindrotermes</i>）标本暂疑为玻利维亚描述的努登舍尔德圆筒白蚁（<i>Cylindrotermes nordenskioldi</i>）。随后 Alfred Emerson 检视了 Holmgren 的模式标本，确认巴拿马标本代表一个上颚更长的新种，Snyder 遂在 1929 年将其命名为长颚圆筒白蚁（<i>Cylindrotermes macrognathus</i>），并与玻利维亚的短毛圆筒白蚁（<i>Cylindrotermes brevipilosus</i>）及努登舍尔德圆筒白蚁（<i>Cylindrotermes nordenskioldi</i>）作了兵蚁形态比较。",
+     "text_en": "According to Snyder (1929), specimens of <i>Cylindrotermes</i> from Panama that he had previously referred in 1926 as possibly <i>Cylindrotermes nordenskioldi</i> (described from Bolivia) were re-evaluated after Alfred Emerson examined Holmgren's type. Emerson found that the Panama material represented a distinct species with longer mandibles, which Snyder named <i>Cylindrotermes macrognathus</i> and compared with <i>Cylindrotermes brevipilosus</i> and <i>Cylindrotermes nordenskioldi</i>.",
+     "text_es": "Según Snyder (1929), los ejemplares de <i>Cylindrotermes</i> de Panamá que en 1926 había atribuido provisionalmente a <i>Cylindrotermes nordenskioldi</i> (descrita de Bolivia) fueron reevaluados tras examinar Alfred Emerson el tipo de Holmgren. Emerson comprobó que el material panameño representaba una especie distinta con mandíbulas más largas, a la que Snyder denominó <i>Cylindrotermes macrognathus</i>, comparándola con <i>Cylindrotermes brevipilosus</i> y <i>Cylindrotermes nordenskioldi</i>.",
+     "src": [
+      "S0698"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0698",
+   "citation": "Snyder, T. E. 1929. New termites from the Antilles and Middle America. Proceedings of the Entomological Society of Washington, 31(4): 79–87.",
+   "url": "https://archive.org/details/biostor-84093"
   }
  ],
  "originals": [

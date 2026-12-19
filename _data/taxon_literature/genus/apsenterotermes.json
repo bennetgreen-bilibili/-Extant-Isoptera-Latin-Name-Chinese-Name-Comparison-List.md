@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属的建立与消化道鉴别特征",
+   "heading_en": "Establishment and Digestive Tract Diagnosis",
+   "heading_es": "Establecimiento y diagnóstico del tubo digestivo",
+   "paragraphs": [
+    {
+     "text": "根据 Miller（1990）研究，后肠白蚁属（<i>Apsenterotermes</i>）为新建立的澳大利亚白蚁亚科（Termitinae）属，包含 5 个物种（4 个新种及 1 个移自白蚁属（<i>Termes</i>）的已知种 <i>Apsenterotermes iridipennis</i>）。属名源自其消化道向后回环的特征：第一后肠节（P1）管状、极长，不膨大也不缢缩，在与第三后肠节（P3）连接前恒形成一个向后回环，肠瓣始终仅具短刺弱武装，第三后肠节（P3）为单一节段，具发达马氏管囊。兵蚁胫节距式退化为 2:2:2，外咽片较宽且通常显著隆起于头壳之下。",
+     "text_en": "According to Miller (1990), <i>Apsenterotermes</i> was erected as a new Australian genus of Termitinae comprising 5 species (4 new species and <i>Apsenterotermes iridipennis</i> transferred from <i>Termes</i>). The name refers to its digestive tract, in which the very long tubular P1 (neither dilated nor constricted) always forms a backward loop before joining the single-section P3; the enteric valve is weakly armed with short spines and a well-developed malpighian sac is present. Soldiers have a reduced tibial spur formula of 2:2:2 and a relatively wide, often deeply keeled gula projecting below the head capsule.",
+     "text_es": "Según Miller (1990), <i>Apsenterotermes</i> fue establecido como un nuevo género australiano de Termitinae con 5 especies (4 especies nuevas y <i>Apsenterotermes iridipennis</i> transferida desde <i>Termes</i>). Su nombre alude al tubo digestivo, en el que un P1 tubular muy largo (ni dilatado ni constreñido) forma siempre un bucle hacia atrás antes de unirse a un P3 de una sola sección; la válvula entérica está débilmente armada con espinas cortas y existe un saco de Malpighi bien desarrollado. Los soldados presentan espolones tibiales reducidos (2:2:2) y una gula relativamente ancha y a menudo muy quillada que sobresale por debajo de la cápsula cefálica.",
+     "src": [
+      "S0080"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0080",
+   "citation": "Miller, L. R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282.",
+   "url": "https://doi.org/10.1071/IT9901147"
+  }
+ ]
+}

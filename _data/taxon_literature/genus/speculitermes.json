@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1972）研究，该研究回顾了 Ahmad（1950）依据有翅成虫与工蚁上颚齿列对弓白蚁亚科（<i>Amitermitinae</i>，旧分类广义）的划分：当时 Ahmad 将解甲白蚁属（<i>Anoplotermes</i>）与稀白蚁属（<i>Speculitermes</i>）所在类群视为该亚科中最原始的支系，认为其在假设系统发育树上从主干基部分出。本站现将稀白蚁属（<i>Speculitermes</i>）置于白蚁科（<i>Termitidae</i>）尖白蚁亚科（<i>Apicotermitinae</i>）。",
+     "text_en": "According to Sands (1972), Ahmad (1950) previously recognized four evolutionary series within the former subfamily <i>Amitermitinae</i> based primarily on imago and worker mandibular dentition, treating the group containing <i>Anoplotermes</i> and <i>Speculitermes</i> as the most primitive branch arising near the base of the main stem. This site currently places <i>Speculitermes</i> in the subfamily <i>Apicotermitinae</i> (family <i>Termitidae</i>).",
+     "text_es": "Según Sands (1972), Ahmad (1950) reconoció anteriormente cuatro series evolutivas dentro de la antigua subfamilia <i>Amitermitinae</i> basándose principalmente en la dentición mandibular de alados y obreras, considerando al grupo que incluye a <i>Anoplotermes</i> y <i>Speculitermes</i> como la rama más primitiva originada cerca de la base del tronco principal. Este sitio ubica actualmente a <i>Speculitermes</i> en la subfamilia <i>Apicotermitinae</i> (familia <i>Termitidae</i>).",
+     "src": [
+      "S0074"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0074",
+   "citation": "Sands, W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology, Supplement 18: 1–244.",
+   "url": "https://doi.org/10.5962/p.192782"
   }
  ]
 }

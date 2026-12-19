@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from the new species description of Fontaine & Roisin (2026), originally in English; figure numbers, type material and locality records omitted.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head rectangular with slightly rounded posterior edges, not very long, sparse fine setae; color uniform, varying across colonies from deep orange to yellow. Frontal process relatively short (rarely beyond anterior genae), slight dorsal bulge, pointy tip turned upwards; pilosity denser on tip and anterior side. Antennae 14 articles, longer than mandibles; relative sizes: 4th < 3rd < 2nd = 5th. Labrum translucent, ending in two very short lateral points. Maxillary palps 4 articles. Mandibles long, slender, almost symmetrical, dark; distal quarter slightly enlarged, ending in a fine hook-like tip bent inward. Postmentum with dark edges, constricted posteriorly to about two thirds to three quarters of maximal width. Pronotum saddle-shaped. Abdomen variably elongated; digestive tube visible through transparent cuticle."
+    },
+    {
+      "label": "Worker",
+      "text": "Head round dorsally, dark to pale yellow. Clypeus forming a clear bulge visible laterally. Antennae 14 articles. Abdomen very elongated with transparent cuticle. Midgut with small left bulging pocket looping right under gizzard; mixed segment ventral; P1 widening left and ascending dorsally with a 180° elbow plunging ventrally into enteric valve (P2). Enteric valve with six cushions alternating bigger (ca. 25–30 spines) and smaller (15–20 spines); spines with dark sclerotized tips. Paunch very wide, nearly half the abdomen ventrally."
+    },
+    {
+      "label": "Diagnosis",
+      "text": "Easily distinguished from other Neotropical Termes by the unique worker enteric valve bearing characteristic spines ending in a dark sclerotized tip."
+    }
+  ]
+}

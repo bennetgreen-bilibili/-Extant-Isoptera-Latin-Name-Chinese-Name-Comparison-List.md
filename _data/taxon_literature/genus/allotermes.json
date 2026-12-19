@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属的恢复与鉴别特征",
+   "heading_en": "Resurrection of the Genus and Diagnostic Features",
+   "heading_es": "Revalidación del género y rasgos diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1961）研究，奇白蚁属（<i>Allotermes</i>）由 Wasmann（1910）依据奇异奇白蚁（<i>Allotermes paradoxus</i>）的兵蚁建立，后被 Holmgren（1911）因兵蚁触角第 3 节显著膨大呈棒状而归为前砂白蚁属（<i>Procryptotermes</i>）的异名。Krishna（1961）恢复了奇白蚁属（<i>Allotermes</i>）的属级地位，并在文中除奇异奇白蚁（<i>Allotermes paradoxus</i>）外另记录了 2 个来自马达加斯加的待描述新种；该属当时仅见于马达加斯加。",
+     "text_en": "According to Krishna (1961), <i>Allotermes</i> was named by Wasmann (1910) based on the soldier of <i>Allotermes paradoxus</i> and subsequently synonymized with <i>Procryptotermes</i> by Holmgren (1911) owing to the enlarged club-shaped third antennal article. Krishna (1961) resurrected <i>Allotermes</i> as a distinct genus, listing <i>Allotermes paradoxus</i> together with two undescribed species from Madagascar, to which the genus was known to be restricted.",
+     "text_es": "Según Krishna (1961), <i>Allotermes</i> fue descrito por Wasmann (1910) a partir del soldado de <i>Allotermes paradoxus</i> y posteriormente sinonimizado con <i>Procryptotermes</i> por Holmgren (1911) debido al tercer artejo antenal dilatado en forma de maza. Krishna (1961) revalidó a <i>Allotermes</i> como género distinto, incluyendo a <i>Allotermes paradoxus</i> y dos especies aún no descritas de Madagascar, región a la que se restringía el género.",
+     "src": [
+      "S0021"
+     ]
+    },
+    {
+     "text": "根据 Krishna（1961）研究，奇白蚁属（<i>Allotermes</i>）若虫前翅芽中脉较弱，行进于径分脉与肘脉正中至翅端，爪间盘缺失；有翅成虫眼径 0.35–0.36 mm，单眼与复眼接触，胫节距式 3:3:3。兵蚁与前砂白蚁属（<i>Procryptotermes</i>）的区别在于额部与头顶之间缺少脊突，且触角窝前下方具微弱角状突起；兵蚁触角 10–12 节，第 3 节深色、高度骨化、细长呈棒状，股节不膨大。",
+     "text_en": "According to Krishna (1961), nymphs of <i>Allotermes</i> possess a weak median vein in the forewing pad running midway between the radial sector and cubitus to the wing tip, and imagoes have an eye diameter of 0.35–0.36 mm, ocelli touching the eyes, tibial spurs 3:3:3, and no arolium. Soldiers differ from <i>Procryptotermes</i> in lacking a ridge between the vertex and frons and in bearing a faint horn-like projection below and anterior to the antennal socket; their antennae have 10–12 articles with an elongated, club-shaped third article, and the femora are not swollen.",
+     "text_es": "Según Krishna (1961), las ninfas de <i>Allotermes</i> presentan una vena media débil en el esbozo del ala anterior que discurre a mitad de camino entre el sector radial y la vena cubital hasta el ápice, y los imagos tienen un diámetro ocular de 0,35–0,36 mm, ocelos en contacto con los ojos, espolones tibiales 3:3:3 y ausencia de arolio. Los soldados se diferencian de <i>Procryptotermes</i> por carecer de cresta entre el vértex y la frente y por presentar una ligera proyección corniforme bajo y delante de la foseta antenal; sus antenas constan de 10–12 artejos con el tercero alargado en forma de maza, y los fémures no están hinchados.",
+     "src": [
+      "S0021"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0021",
+   "citation": "Krishna, K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122(4): 303–408.",
+   "url": "https://digitallibrary.amnh.org/server/api/core/bitstreams/10527e9f-b713-405d-8c02-834dc641dfbb/content"
+  }
+ ]
+}

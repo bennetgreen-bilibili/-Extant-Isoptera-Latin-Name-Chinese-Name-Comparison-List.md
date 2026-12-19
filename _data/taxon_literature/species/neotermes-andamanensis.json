@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革与模式产地",
@@ -45,6 +45,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "原始描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1933）研究，安达曼新白蚁（<i>Neotermes andamanensis</i>）系该研究描述的新种，当时置于木白蚁属（<i>Kalotermes</i>）新白蚁亚属（<i>Neotermes</i>）（本站现置于木白蚁科（<i>Kalotermitidae</i>）新白蚁属（<i>Neotermes</i>））。模式标本为 1 头脱翅雌性成虫（正模，存大英博物馆）及 1 头无翅雄性成虫（形态型，存印度德拉敦林业研究所），由 C. E. C. Beeson 于 1930 年 3 月 4–12 日采自北安达曼岛（North Andaman Island）未知木材。正模脱翅成虫体长 7.5 mm，头长（至上唇端）1.9 mm，头宽 1.65 mm，眼长径 0.5 mm，前胸背板长 1 mm、宽 1.7 mm，后足胫节长 1.3 mm。",
+     "text_en": "According to Snyder (1933), <i>Neotermes andamanensis</i> was described as a new species originally placed in <i>Kalotermes</i> (subgenus <i>Neotermes</i>) (placed in Kalotermitidae, <i>Neotermes</i> on this site). It was based on a single dealated female adult (holotype, British Museum) collected with nymphs and an apterous male (morphotype, Forest Research Institute, Dehra Dun) from unknown wood on North Andaman Island by C. E. C. Beeson on 4–12 March 1930. Measurements of the dealated adult: body length 7.5 mm, head length to tip of labrum 1.9 mm, head width 1.65 mm, long diameter of eye 0.5 mm, pronotum length 1 mm and width 1.7 mm, hind tibia 1.3 mm.",
+     "text_es": "Según Snyder (1933), <i>Neotermes andamanensis</i> fue descrita como una nueva especie ubicada originalmente en <i>Kalotermes</i> (subgénero <i>Neotermes</i>) (situada en Kalotermitidae, <i>Neotermes</i> en este sitio). Se basó en un único adulto hembra desalado (holotipo, Museo Británico) recolectado junto con ninfas y un macho áptero (morfotipo, Instituto de Investigación Forestal, Dehra Dun) en madera desconocida en la isla de Andamán del Norte por C. E. C. Beeson del 4 al 12 de marzo de 1930. Medidas del adulto desalado: longitud corporal 7,5 mm, longitud de la cabeza hasta el labro 1,9 mm, anchura cefálica 1,65 mm, diámetro largo del ojo 0,5 mm, longitud del pronoto 1 mm y anchura 1,7 mm, tibia posterior 1,3 mm.",
+     "src": [
+      "S0867"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -52,6 +67,11 @@
    "id": "S0563",
    "citation": "Maiti, P. K. & Chakraborty, S. K. 1994. Termite fauna (Isoptera) of the Andaman and Nicobar Islands, Indian Ocean. Records of the Zoological Survey of India, Occasional Paper No. 167: 1–125.",
    "url": "https://archive.org/details/dli.zoological.occpapers.167"
+  },
+  {
+   "id": "S0867",
+   "citation": "Snyder, T. E. 1933. New termites from India. Proceedings of the United States National Museum, 82(16): 1–15.",
+   "url": "https://archive.org/details/biostor-79781"
   }
  ]
 }

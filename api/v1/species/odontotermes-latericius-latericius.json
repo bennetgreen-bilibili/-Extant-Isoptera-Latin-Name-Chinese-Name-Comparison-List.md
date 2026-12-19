@@ -25,7 +25,66 @@
   }
  },
  "latin": "Odontotermes latericius latericius",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 19 节，第 2 节略长于第 3 节。"
+    ],
+    "color": [
+     "背面褐黑色，中、后胸前部较浅、黄红色；",
+     "足黄色带暗影。",
+     "唇基黄色，中央具黑线，适度隆起。"
+    ],
+    "eyes": [
+     "复眼小，近圆形，微突出；",
+     "单眼卵圆形、较大，距复眼约为其长径。"
+    ],
+    "fontanelle": [
+     "头卵圆形，向前端略窄，额扁平无囟窝；"
+    ],
+    "head": [
+     "头卵圆形，向前端略窄，额扁平无囟窝；",
+     "前胸背板半月形，与眼间头宽相等，具黄色 T 形斑及前角黄斑，前缘微凹。"
+    ],
+    "measurements": [
+     "翼展 56–62 mm，连翅长 32–35 mm，翅长 26–29 mm，翅宽 8 mm，体连头长 16–17 mm。"
+    ],
+    "pronotum": [
+     "前胸背板半月形，与眼间头宽相等，具黄色 T 形斑及前角黄斑，前缘微凹。"
+    ],
+    "wings": [
+     "翅深褐暗影，前翅中脉与亚中脉于翅基处汇合。"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "头黄红至暗褐色，卵圆形，向前端收窄，光滑有光泽；",
+     "外端黑褐色，基部黄红。",
+     "触角暗褐色、具浅色环，16（偶 17）节，第 3 节略长于邻节。"
+    ],
+    "labrum": [
+     "上唇窄舌形，向外变窄，疏生单毛，不及上颚中点。"
+    ],
+    "mandibles": [
+     "上唇窄舌形，向外变窄，疏生单毛，不及上颚中点。",
+     "上颚细，侧视明显上弯，近直而顶端内钩；",
+     "左上颚齿小而极明显，右上颚齿极小有时几乎不可见；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes latericius latericius",
+  "source": {
+   "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
+   "id": "S0118",
+   "locator": "pp. 123–124, Termes latericius Hav."
+  },
+  "status": "ok",
+  "zh": "指名亚种"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-latericius-latericius/",
  "parent": {
   "latin": "Odontotermes latericius",

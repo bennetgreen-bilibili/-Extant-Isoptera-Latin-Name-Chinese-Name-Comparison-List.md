@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -30,12 +30,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "历史分布与分类记述",
+   "heading_en": "Historical distribution and taxonomy",
+   "heading_es": "Distribución histórica y taxonomía",
+   "paragraphs": [
+    {
+     "text": "根据 Banks（1919）研究，西印度群岛当时共记录白蚁 26 种、11 属，作者称缩白蚁属（<i>Constrictotermes</i>）在当地几乎局限于海地。他在检索表中以有翅成虫触角第 3 节明显长于第 2 节、囟细长或微呈三角形，以及兵蚁头部在中部下方或多或少收缩、上颚极小来界定该属，并检索了 5 个安的列斯物种（包括作者新建的 4 种及安的列斯微白蚁 <i>Parvitermes antillarum</i>）。本站现将上述安的列斯类群分别置于微白蚁属（<i>Parvitermes</i>）和加勒比白蚁属（<i>Caribitermes</i>）。",
+     "text_en": "According to Banks (1919), twenty-six species and eleven genera of termites were then known from the West Indies, and the author noted that <i>Constrictotermes</i> was practically confined to Haiti. In his keys, Banks distinguished adults by the third antennal segment being plainly longer than the second and the fontanelle slender, elongate, or faintly triangular, and soldiers by the head more or less constricted below the middle and very small mandibles. He keyed five Antillean species under <i>Constrictotermes</i>—including four described as new and <i>Parvitermes antillarum</i>—all of which are now placed in <i>Parvitermes</i> and <i>Caribitermes</i> on this site.",
+     "text_es": "Según Banks (1919), se conocían entonces veintiséis especies y once géneros de termitas en las Indias Occidentales, y el autor señaló que <i>Constrictotermes</i> estaba prácticamente restringido a Haití. En sus claves, Banks caracterizó a los adultos por tener el tercer segmento antenal claramente más largo que el segundo y la fontanela delgada, alargada o ligeramente triangular, y a los soldados por la cabeza más o menos constreñida bajo el centro y las mandíbulas muy pequeñas. Agrupó cinco especies antillanas bajo <i>Constrictotermes</i> —cuatro descritas como nuevas y <i>Parvitermes antillarum</i>—, todas ubicadas actualmente en <i>Parvitermes</i> y <i>Caribitermes</i> en este sitio.",
+     "src": [
+      "S0532"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0532",
+   "citation": "Banks, N. 1919. Antillean Isoptera. Bulletin of the Museum of Comparative Zoology at Harvard College, 62(10): 475–489.",
+   "url": "https://archive.org/details/bulletinofmuseum62harv"
   }
  ]
 }

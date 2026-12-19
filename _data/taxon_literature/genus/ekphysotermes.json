@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "物种范围与消化道特征",
+   "heading_en": "Included Species and Digestive Tract Features",
+   "heading_es": "Especies incluidas y características del tubo digestivo",
+   "paragraphs": [
+    {
+     "text": "根据 Miller（1990）研究，瘤突白蚁属（<i>Ekphysotermes</i>）由 Gay（1971）以卡尔古利瘤突白蚁（<i>Ekphysotermes kalgoorliensis</i>）为模式种建立。Miller（1990）补充了该属分类范围，确认贾穆瘤突白蚁（<i>Ekphysotermes jarmuranus</i>）符合属征并将其转入本属作为新组合，全属共列 5 个物种。该属消化道第一后肠节（P1）极长并在汇入第三后肠节（P3）前成环，第三后肠节（P3）具明显狭窄的前段，肠瓣垫仅具少量短三角形刺。",
+     "text_en": "According to Miller (1990), <i>Ekphysotermes</i> was erected by Gay (1971) with <i>Ekphysotermes kalgoorliensis</i> as type species. Miller (1990) transferred <i>Ekphysotermes jarmuranus</i> into the genus as a new combination, bringing the total to 5 included species. In the digestive tract, P1 is very long and looped before entering P3, P3 has a distinct narrow anterior section, and the enteric valve cushions are weakly armed with a few short triangular spines.",
+     "text_es": "Según Miller (1990), <i>Ekphysotermes</i> fue erigido por Gay (1971) con <i>Ekphysotermes kalgoorliensis</i> como especie tipo. Miller (1990) transfirió a <i>Ekphysotermes jarmuranus</i> al género como nueva combinación, sumando 5 especies incluidas. En el tubo digestivo, P1 es muy largo y forma un bucle antes de unirse a P3, P3 posee una sección anterior estrecha bien definida, y los cojines de la válvula entérica están débilmente armados con pocas espinas triangulares cortas.",
+     "src": [
+      "S0080"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0080",
+   "citation": "Miller, L. R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282.",
+   "url": "https://doi.org/10.1071/IT9901147"
   }
  ]
 }

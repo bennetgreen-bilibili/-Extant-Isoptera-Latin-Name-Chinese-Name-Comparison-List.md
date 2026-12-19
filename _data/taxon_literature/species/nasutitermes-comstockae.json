@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与鉴别特征",
+   "heading_en": "Original description and diagnostic characters",
+   "heading_es": "Descripción original y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1925）研究，科姆斯托克象白蚁（<i>Nasutitermes comstockae</i>）被作为新种描述，模式产地为英属圭亚那卡塔博（Kartabo），正模为兵蚁，描述依据作者在卡塔博自 2 个不同群体采得的大量兵蚁；种加词用于纪念 A. B. Comstock 夫人。兵蚁头部红褐色，侧面观平直、仅在鼻基略微隆起，通常鼻基具 4 根刚毛、头顶具 2 根刚毛；触角黄色、12–13 节；鼻突较头部色深，相对非常粗大。量度方面，体全长 4.00–4.20 mm，头长 1.48–1.70 mm，头宽 0.80–1.00 mm，触角长 1.61–1.93 mm，前胸背板宽 0.38–0.55 mm，后足胫节长 1.25–1.35 mm。该种近缘于苏里南象白蚁（<i>Nasutitermes surinamensis</i>），但体型明显更小、头部相对更窄且鼻突略粗；与哈伯德象白蚁（<i>Nasutitermes hubbardi</i>）的区别在于头部缺乏细微短毛。",
+     "text_en": "According to Emerson (1925), <i>Nasutitermes comstockae</i> was described as a new species from numerous soldiers collected from two colonies at Kartabo, British Guiana (type locality; holotype: soldier), named in honor of Mrs. A. B. Comstock. The soldier has a reddish brown head with a straight profile slightly elevated at the nose base, usually 4 bristles at the nose base and 2 on the vertex, 12–13-segmented yellowish antennae, and a darker, proportionately very large and thick nose. Measurements: total length 4.00–4.20 mm, head length 1.48–1.70 mm, head width 0.80–1.00 mm, antenna length 1.61–1.93 mm, pronotum width 0.38–0.55 mm, and hind tibia length 1.25–1.35 mm. It is close to <i>Nasutitermes surinamensis</i> but much smaller with a proportionately narrower head and somewhat thicker nose, and differs from <i>Nasutitermes hubbardi</i> in lacking minute hairs on the head.",
+     "text_es": "Según Emerson (1925), <i>Nasutitermes comstockae</i> fue descrita como especie nueva a partir de numerosos soldados de dos colonias recolectados en Kartabo, Guayana Británica (localidad tipo; holotipo: soldado), dedicada a la Sra. A. B. Comstock. El soldado posee cabeza pardo-rojiza de perfil recto con leve elevación en la base del naso, normalmente 4 cerdas en la base del naso y 2 en el vértex, antenas amarillentas de 12–13 segmentos y naso más oscuro, proporcionalmente muy grande y grueso. Medidas: longitud total 4.00–4.20 mm, longitud cefálica 1.48–1.70 mm, anchura cefálica 0.80–1.00 mm, longitud antenal 1.61–1.93 mm, anchura del pronoto 0.38–0.55 mm y tibia posterior 1.25–1.35 mm. Es cercana a <i>Nasutitermes surinamensis</i>, pero mucho menor, con cabeza proporcionalmente más estrecha y naso algo más grueso, y se distingue de <i>Nasutitermes hubbardi</i> por carecer de pelos diminutos en la cabeza.",
+     "src": [
+      "S0083"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0083",
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica (New York Zoological Society) 6(4): 291–459.",
+   "url": "https://doi.org/10.5962/p.190324"
+  }
+ ]
+}

@@ -27,7 +27,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes sjostedti",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 16 节，第 2、3 节长大于宽且近等（第 3 节或略长），第 4 节较短。"
+    ],
+    "color": [
+     "头红褐色，前胸背板略深，腹背板褐色。"
+    ],
+    "eyes": [
+     "复眼较大而突出；",
+     "单眼颇大且极近复眼。"
+    ],
+    "head": [
+     "头方卵形，长略大于宽；",
+     "前胸背板大而弓起，宽于连眼头宽，宽超过长之 2 倍，前缘凹、后缘微缺。"
+    ],
+    "measurements": [
+     "翅褐黄色，前翅无鳞长近 12 mm、宽约 3.8 mm。"
+    ],
+    "pronotum": [
+     "前胸背板大而弓起，宽于连眼头宽，宽超过长之 2 倍，前缘凹、后缘微缺。"
+    ],
+    "wings": [
+     "前翅鳞极大，覆盖后翅基部；",
+     "翅褐黄色，前翅无鳞长近 12 mm、宽约 3.8 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes sjostedti",
+  "source": {
+   "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Melbourne: Council for Scientific and Industrial Research.",
+   "id": "S0114",
+   "locator": "Calotermes (Neotermes) sjostedti Desneux, part-001.txt"
+  },
+  "status": "ok",
+  "zh": "舍斯泰特新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-sjostedti/",
  "rank": "species",
  "subspecies": [],

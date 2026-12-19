@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "物种地位提升与模式材料",
+   "heading_en": "Elevation to species rank and type material",
+   "heading_es": "Elevación a rango específico y material tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1972）研究，尼日利亚近扭白蚁（<i>Pericapritermes nigerianus</i>）由 Silvestri（1914）原记的催促近扭白蚁（<i>Pericapritermes urgens</i>）变种 var. nigeriana 提升为独立种（stat. n.），并指出此前所有误用 <i>Pericapritermes socialis</i> 这一错误组合的记录均应改归本种。其合模兵蚁与工蚁采自尼日利亚的拉各斯、Olokemeji 与伊巴丹，保藏于那不勒斯农业昆虫研究所 Silvestri 收藏。",
+     "text_en": "According to Sands (1972), <i>Pericapritermes nigerianus</i> was elevated to species rank (stat. n.) from Silvestri's (1914) <i>Pericapritermes urgens</i> var. <i>nigeriana</i>, and all previously published erroneous uses of the combination <i>Pericapritermes socialis</i> should be referred to this species. Syntype soldiers and workers from Lagos, Olokemeji, and Ibadan, Nigeria, are deposited in the Silvestri Collection, Istituto Entomologia di Agraria, Naples.",
+     "text_es": "Según Sands (1972), <i>Pericapritermes nigerianus</i> fue elevada a rango de especie (stat. n.) a partir de <i>Pericapritermes urgens</i> var. <i>nigeriana</i> de Silvestri (1914), indicándose que todos los usos previos erróneos de la combinación <i>Pericapritermes socialis</i> deben atribuirse a esta especie. Los sintipos soldados y obreras de Lagos, Olokemeji e Ibadán (Nigeria) se encuentran en la colección Silvestri, Istituto Entomologia di Agraria, Nápoles.",
+     "src": [
+      "S0074"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0074",
+   "citation": "Sands, W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology, Supplement 18: 1–244.",
+   "url": "https://doi.org/10.5962/p.192782"
+  }
+ ]
+}

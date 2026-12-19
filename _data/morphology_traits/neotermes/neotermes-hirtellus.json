@@ -1,10 +1,39 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 19 节，第 3 节与第 2 节近等长而略粗，第 4 节显著短于第 3 节并与第 5 节近等长。"
+   ],
+   "color": [
+    "体黄褐（腹面乳白），复眼黑色，翅脉黄褐；"
+   ],
+   "eyes": [
+    "单眼卵圆形，紧贴复眼。"
+   ],
+   "head": [
+    "头近圆形，长略大于宽，额略扁平。"
+   ],
+   "labrum": [
+    "上唇短，前缘圆。"
+   ],
+   "pronotum": [
+    "前胸背板宽显著大于长，略宽于头，前缘微凹，侧缘圆。"
+   ],
+   "wings": [
+    "翅面散生颗粒；",
+    "前翅亚前缘脉以 7 条横脉连前缘脉，中脉向翅缘分出约 10 条小脉，亚中脉远离中脉并具约 10 条小脉达内缘。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "neotermes",
  "latin": "Neotermes hirtellus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Silvestri F. 1903. Contribuzione alla conoscenza dei termitidi e termitofili dell'America meridionale. Redia 1: 1–234.",
+  "id": "S0895",
+  "locator": "pp. 21–22, Calotermes hirtellus"
+ },
+ "status": "ok",
  "zh": "粗毛新白蚁"
 }

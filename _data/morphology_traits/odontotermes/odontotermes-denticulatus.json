@@ -1,10 +1,24 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角第 4 节明显短于第 3 节。"
+   ],
+   "mandibles": [
+    "左上颚仅具一个明显齿，齿尖锐、或多或少明显前指。",
+    "上颚较短、微弯而粗壮。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes denticulatus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren N. 1913. Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskapsakademiens Handlingar 50(2): 1–276.",
+  "id": "S0089",
+  "locator": "p. 106 (key), Odontotermes denticulatus n. sp., S. 119"
+ },
+ "status": "ok",
  "zh": "齿小土白蚁"
 }

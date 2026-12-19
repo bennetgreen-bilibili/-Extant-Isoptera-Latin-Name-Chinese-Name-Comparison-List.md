@@ -1,10 +1,45 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 19 节，第 3 节短于第 2、4 节。"
+   ],
+   "color": [
+    "后唇基、上唇、上颚基部、触角及头腹面浅黄褐色。",
+    "前胸背板 T 形斑纹清晰、浅黄色，两侧及后部中断并各随一点。"
+   ],
+   "eyes": [
+    "复眼较 *O. javanicus* 更隆起突出；",
+    "单眼较大，距复眼约等于其长径；"
+   ],
+   "head": [
+    "头宽卵形、向前变窄；"
+   ],
+   "legs": [
+    "翅极暗，暗于爪哇其他土白蚁属种类。"
+   ],
+   "measurements": [
+    "头宽卵形、向前变窄；",
+    "带翅体长 22.50–24.50 mm，前翅长 21.80–22.00 mm。"
+   ],
+   "pronotum": [
+    "前胸背板 T 形斑纹清晰、浅黄色，两侧及后部中断并各随一点。",
+    "前胸背板梯形，前缘几直，后缘中央微凹；"
+   ],
+   "wings": [
+    "翅极暗，暗于爪哇其他土白蚁属种类。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes bogoriensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "N. A. Kemner (1932). Neue Termiten aus der orientalischen Region I-II.",
+  "id": "S0601",
+  "locator": "pp. 139–140 (Entomologisk Tidskrift, 53(2–3)), originally as Termes bogoriensis n. sp."
+ },
+ "status": "ok",
  "zh": "茂物土白蚁"
 }

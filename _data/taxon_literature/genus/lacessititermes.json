@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属级地位确立",
+   "heading_en": "Elevation to Genus Rank",
+   "heading_es": "Elevación a rango de género",
+   "paragraphs": [
+    {
+     "text": "根据 Kemner（1930）研究，怒白蚁属（<i>Lacessititermes</i>）当时置于旧亚科 <i>Eutermitinae</i>（本站现置于白蚁科 <i>Termitidae</i> 象白蚁亚科 <i>Nasutitermitinae</i>）。作者将 Holmgren（1912）建立的怒白蚁亚属提升为独立属，表示该处理与 Sjöstedt（1925）对 Holmgren 其他旧亚属的升格方式一致，且属的鉴别特征沿用原亚属特征。",
+     "text_en": "According to Kemner (1930), <i>Lacessititermes</i> was then placed in the subfamily Eutermitinae (now placed in Termitidae: Nasutitermitinae). Kemner elevated Holmgren's (1912) subgenus <i>Lacessititermes</i> to full genus rank, aligning with Sjöstedt's (1925) elevation of other Holmgren subgenera, while retaining the diagnostic characters of the subgenus.",
+     "text_es": "Según Kemner (1930), <i>Lacessititermes</i> se ubicaba entonces en la subfamilia Eutermitinae (actualmente en Termitidae: Nasutitermitinae). Kemner elevó el subgénero <i>Lacessititermes</i> de Holmgren (1912) al rango de género independiente, en concordancia con el tratamiento de Sjöstedt (1925) para otros subgéneros de Holmgren, manteniendo los caracteres diagnósticos del subgénero.",
+     "src": [
+      "S0686"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0537",
    "citation": "Light, S. F.; Wilson, F. J. 1936. The nasute termites of the Philippines. Philippine Journal of Science 60: 461–520.",
    "url": "https://archive.org/details/pjs00317683vol60no4aug1936"
+  },
+  {
+   "id": "S0686",
+   "citation": "Kemner, N. A. 1930. Fauna Sumatrensis (Bijdrage No. 66). TERMITIDAE. Tijdschrift voor entomologie 73: 298–324.",
+   "url": "https://doi.org/10.5281/zenodo.15980048"
   }
  ]
 }

@@ -1,0 +1,23 @@
+{
+  "genus_id": "spatulitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "nasutitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0847"
+  ],
+  "notes": {
+    "zh-CN": "工蚁触角 14 节，各足胫节端距 2 枚；肠瓣每脊远端具 10–20 枚直立刺；兵蚁具匙状刚毛。",
+    "en": "Worker with 14 antennal segments, tibial spurs 2:2:2; enteric valve with 10–20 erect spines on distal third of ridges; soldier with spatulate setae.",
+    "es": "Obrera con 14 artejos antenales, espolones 2:2:2; válvula entérica con 10–20 espinas erectas en el tercio distal; soldado con sedas espatuladas."
+  },
+  "traits": {
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  }
+}

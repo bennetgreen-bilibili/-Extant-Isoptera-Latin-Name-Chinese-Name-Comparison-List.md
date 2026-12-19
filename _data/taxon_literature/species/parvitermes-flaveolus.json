@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与模式信息",
+   "heading_en": "Original description and type data",
+   "heading_es": "Descripción original y datos del tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Banks（1919）研究，微黄微白蚁（<i>Parvitermes flaveolus</i>）最初置于缩白蚁属（<i>Constrictotermes</i>，当时记为旧组合 <i>Constrictotermes flaveolus</i>），本站现置于微白蚁属（<i>Parvitermes</i>）。模式标本于 11 月采自海地佩蒂翁维尔（Petionville），馆藏号为 M. C. Z. 10,083；Mann 亦于圣马克（St. Marc）、埃内里（Ennery）和曼讷维尔（Manneville）采得该种。兵蚁头部淡黄色、仅轻微收缩，背面遍布细短毛，鼻突较暗偏红且长度约等于收缩处头宽；触角短而发白，第 3–5 节等长；头长仅 1 mm。",
+     "text_en": "According to Banks (1919), <i>Parvitermes flaveolus</i> was originally described under <i>Constrictotermes</i> as <i>Constrictotermes flaveolus</i> (now placed in <i>Parvitermes</i> on this site). The type is from Petionville, Haiti, collected in November (M.C.Z. 10,083), and Mann also collected it at St. Marc, Ennery, and Manneville. The soldier has a pale yellowish, only slightly constricted head clothed above with fine short hair, a darker reddish slender nose about as long as the head width at constriction, short whitish antennae with the third through fifth segments subequal, and a head length of 1 mm.",
+     "text_es": "Según Banks (1919), <i>Parvitermes flaveolus</i> se describió originalmente bajo <i>Constrictotermes</i> como <i>Constrictotermes flaveolus</i> (actualmente ubicada en <i>Parvitermes</i> en este sitio). El tipo procede de Petionville, Haití, recolectado en noviembre (M.C.Z. 10,083), y Mann también lo recolectó en St. Marc, Ennery y Manneville. El soldado tiene la cabeza amarillo pálido, solo ligeramente constreñida y cubierta dorsalmente de pelos finos y cortos, naso rojizo más oscuro y delgado tan largo como el ancho cefálico en la constricción, antenas cortas blanquecinas con los segmentos tercero a quinto subiguales y longitud cefálica de 1 mm.",
+     "src": [
+      "S0532"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0532",
+   "citation": "Banks, N. 1919. Antillean Isoptera. Bulletin of the Museum of Comparative Zoology at Harvard College, 62(10): 475–489.",
+   "url": "https://archive.org/details/bulletinofmuseum62harv"
+  }
+ ]
+}

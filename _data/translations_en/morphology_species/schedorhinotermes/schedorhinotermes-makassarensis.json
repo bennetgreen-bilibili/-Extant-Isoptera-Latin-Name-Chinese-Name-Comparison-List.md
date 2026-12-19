@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Maiti (2006), Memoirs of the Zoological Survey of India 20(4) (based on Kemner 1934 and Ahmad 1965), originally in English.",
+  "sections": [
+    {
+      "label": "Imago",
+      "text": "Head brownish, very sparsely hairy, round. Fontanelle round, prominent, in wrinkled area with forward groove. Postclypeus triangular, strongly chitinized basally, round anteriorly. Labrum dome-shaped with erect hairs. Antennal segment 3 longer than 2, 4 shortest. Eyes strongly bulging; ocelli small, oval, separated from eyes by more than long diameter. Pronotum nearly as wide as long, margins feebly outcurved. Measurements (Kemner 1934, mm): head width 1.71–1.80, length to clypeus 1.60, eye 0.42×0.39, ocellus 0.137×0.120, eye–ocellus 0.10, pronotum 0.78–0.88 × 1.40–1.46."
+    },
+    {
+      "label": "Major soldier",
+      "text": "Head light brown, almost glabrous, nearly as long as broad, sides feebly outcurved, posterior margin broadly round. Fontanelle circular with groove to labrum tip. Labrum broad basally, narrowing anteriorly to bilobed apex margined with minute hairs. Mandibles short and stout; left with 2 sharply pointed marginal teeth, right with 1 more pointed tooth. Antennal segment 3 > 2 > 4. Pronotum narrower than head, anterior margin outcurved, posterior with median emargination."
+    },
+    {
+      "label": "Minor soldier",
+      "text": "Similar to major soldier, but smaller."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "巴西东北甘蔗园中的记录与害虫地位（2004）",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen, Miranda et al. (2004) registraron <i>Cylindrotermes nordenskioldi</i> en plantaciones de caña de azúcar del nordeste de Brasil, el primer registro de la especie asociada a la caña de azúcar; el estudio la clasificó como especie dañina y recomendó investigar su biología reproductiva y dinámica poblacional."
     }
    ]
+  },
+  {
+   "heading": "分类比较",
+   "heading_en": "Taxonomic comparison",
+   "heading_es": "Comparación taxonómica",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1929）研究，Alfred Emerson 检视了 Holmgren 描述自玻利维亚的努登舍尔德圆筒白蚁（<i>Cylindrotermes nordenskioldi</i>）模式标本后，确认此前暂归于该种的巴拿马标本实为独立新种长颚圆筒白蚁（<i>Cylindrotermes macrognathus</i>）；相较之下，努登舍尔德圆筒白蚁（<i>Cylindrotermes nordenskioldi</i>）的兵蚁上颚更短、色泽更浅且较细，头部较窄而前胸背板较长。",
+     "text_en": "According to Snyder (1929), after Alfred Emerson examined Holmgren's type of <i>Cylindrotermes nordenskioldi</i> (described from Bolivia), he determined that Panamanian specimens previously referred provisionally to it represent a separate species, <i>Cylindrotermes macrognathus</i>. By comparison, <i>Cylindrotermes nordenskioldi</i> has shorter, lighter, less heavy mandibles, a narrower head, and a longer pronotum in the soldier caste.",
+     "text_es": "Según Snyder (1929), tras examinar Alfred Emerson el tipo de Holmgren de <i>Cylindrotermes nordenskioldi</i> (descrita de Bolivia), determinó que los ejemplares panameños atribuidos anteriormente de forma provisional a esta especie representan una especie distinta, <i>Cylindrotermes macrognathus</i>. En comparación, el soldado de <i>Cylindrotermes nordenskioldi</i> tiene mandíbulas más cortas, claras y menos robustas, cabeza más estrecha y pronoto más largo.",
+     "src": [
+      "S0698"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0386",
    "citation": "Miranda, C. S.; Vasconcellos, A.; Bandeira, A. G. 2004. Termites in sugar cane in Northeast Brazil: ecological aspects and pest status. Neotropical Entomology.",
    "url": "https://doi.org/10.1590/s1519-566x2004000200015"
+  },
+  {
+   "id": "S0698",
+   "citation": "Snyder, T. E. 1929. New termites from the Antilles and Middle America. Proceedings of the Entomological Society of Washington, 31(4): 79–87.",
+   "url": "https://archive.org/details/biostor-84093"
   }
  ]
 }

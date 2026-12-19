@@ -1,17 +1,37 @@
 {
- "basis": "genus",
- "castes": {},
- "diagnosis": [
-  "兵蚁额突圆钝，胫节距 2:2:2，且只见于 Constrictotermes 巢中；",
-  "Termes 的额突呈锥状、胫节距 3:3:2。"
- ],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节极短，有时刚与第 4 节分离。"
+   ],
+   "color": [
+    "头深褐色，宽卵圆形，被极细短毛，无长刚毛。",
+    "前胸背板深褐色，有时略宽于头，侧缘直而下压，后缘圆形。",
+    "翅暗烟色，脉明显，中脉通常不分枝。",
+    "腹部背板深褐色。"
+   ],
+   "eyes": [
+    "囟裂缝状，等于或略长于单眼。",
+    "复眼中等大、突出，距头下缘约为其直径的 3/4；",
+    "单眼小，距复眼约为其长度的 3/4。"
+   ],
+   "fontanelle": [
+    "囟裂缝状，等于或略长于单眼。"
+   ],
+   "wings": [
+    "翅暗烟色，脉明显，中脉通常不分枝。"
+   ]
+  }
+ },
+ "diagnosis": [],
  "genus": "inquilinitermes",
  "latin": "Inquilinitermes inquilinus",
  "source": {
-  "citation": "Constantino, R. 1999. Chave ilustrada para identificação dos gêneros de cupins (Insecta: Isoptera) que ocorrem no Brasil. Papéis Avulsos de Zoologia 40(25): 387–448.",
-  "id": "S0048",
-  "locator": "p. 418（兵蚁检索表）"
+  "citation": "Emerson A. E. 1925. The Termites of Kartabo, Bartica District, British Guiana. Zoologica (New York) 6(4): 291–459.",
+  "id": "S0083",
+  "locator": "p. 441, Mirotermes (Mirotermes) inquilinus sp. nov."
  },
- "status": "no_source",
+ "status": "ok",
  "zh": "旅居客白蚁"
 }

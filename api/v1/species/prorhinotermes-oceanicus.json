@@ -27,7 +27,49 @@
  },
  "isTypeSpecies": false,
  "latin": "Prorhinotermes oceanicus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角向端加粗，各节排列极密，第 3、4 节短于第 2 节。"
+    ],
+    "color": [
+     "光亮黄褐色，头与前胸如抛光，腹部疏被长毛。",
+     "翅膜薄如皱褶丝纸，密具麻点，仅前缘脉与亚前缘脉深色清晰。"
+    ],
+    "eyes": [
+     "单眼极小，靠近复眼；"
+    ],
+    "fontanelle": [
+     "囟呈开放小点；"
+    ],
+    "head": [
+     "近缘于东印度的 P. inopinatus/heimi 类群，但更小、更光亮且更光滑无毛，头略长，前胸更宽，缘域端具 3–4 条弱横脉。",
+     "头圆卵形，略长于宽；"
+    ],
+    "measurements": [
+     "无翅体长 4–4.5 mm，连翅长 9–9.5 mm。"
+    ],
+    "pronotum": [
+     "近缘于东印度的 P. inopinatus/heimi 类群，但更小、更光亮且更光滑无毛，头略长，前胸更宽，缘域端具 3–4 条弱横脉。"
+    ],
+    "wings": [
+     "翅膜薄如皱褶丝纸，密具麻点，仅前缘脉与亚前缘脉深色清晰。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "prorhinotermes",
+  "latin": "Prorhinotermes oceanicus",
+  "source": {
+   "citation": "Wasmann E. 1902. Termiten, Termitophilen und Myrmekophilen gesammelt auf Ceylon. Zoologische Jahrbücher (Abteilung für Systematik) 17: 99–164.",
+   "id": "S0868",
+   "locator": "p. 139, Arrhinotermes oceanicus n. sp."
+  },
+  "status": "ok",
+  "zh": "海洋原鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/prorhinotermes-oceanicus/",
  "rank": "species",
  "subspecies": [],

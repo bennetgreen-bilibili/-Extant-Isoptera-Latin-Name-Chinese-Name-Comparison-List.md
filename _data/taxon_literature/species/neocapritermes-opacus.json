@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分类沿革与异名核定",
+   "heading_en": "Taxonomic History and Synonymy",
+   "heading_es": "Historia taxonómica y sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna 与 Araujo（1968）研究，发黑新扭白蚁（<i>Neocapritermes opacus</i>）最初由 Hagen（1858）依据有翅成虫描述为白蚁属（<i>Termes</i>）旧名 <i>Termes opacus</i>；Hagen 当时同时记述的“幼虫”和“鼻蚁”按其图版（图版 1 图 19）实为 <i>Constrictotermes cyphergaster</i> 的误配。此外，Hagen（1858）在 <i>Termes cingulatus</i> 名下记述的兵蚁（图版 1 图 13）实际属于新扭白蚁属（<i>Neocapritermes</i>），Fritz Müller（1873）据此设立 <i>Termes saliens</i>，Wasmann（1897）与 Silvestri（1901、1903）先后将其及 <i>Capritermes paradoxus</i>、<i>Termes orensis</i>、<i>Termes lacus sancti</i> 归入发黑新扭白蚁（<i>Neocapritermes opacus</i>）的异名。",
+     "text_en": "According to Krishna and Araujo (1968), <i>Neocapritermes opacus</i> was originally described by Hagen (1858) from the imago as <i>Termes opacus</i>, while the accompanying “larva” and “nasutus” figured by Hagen (pl. 1, fig. 19) actually belonged to <i>Constrictotermes cyphergaster</i>. Conversely, the soldier Hagen (1858) described under <i>Termes cingulatus</i> (pl. 1, fig. 13) was a <i>Neocapritermes</i>, for which Fritz Müller (1873) proposed <i>Termes saliens</i>; Wasmann (1897) and Silvestri (1901, 1903) later treated that soldier together with <i>Capritermes paradoxus</i>, <i>Termes orensis</i>, and <i>Termes lacus sancti</i> as synonyms of <i>Neocapritermes opacus</i>.",
+     "text_es": "Según Krishna y Araujo (1968), <i>Neocapritermes opacus</i> fue descrito originalmente por Hagen (1858) a partir del imago como <i>Termes opacus</i>, mientras que la supuesta “larva” y “nasutus” ilustrados por Hagen (lám. 1, fig. 19) pertenecían en realidad a <i>Constrictotermes cyphergaster</i>. Por el contrario, el soldado descrito por Hagen (1858) bajo <i>Termes cingulatus</i> (lám. 1, fig. 13) era un <i>Neocapritermes</i>, para el cual Fritz Müller (1873) propuso <i>Termes saliens</i>; Wasmann (1897) y Silvestri (1901, 1903) trataron posteriormente dicho soldado junto con <i>Capritermes paradoxus</i>, <i>Termes orensis</i> y <i>Termes lacus sancti</i> como sinónimos de <i>Neocapritermes opacus</i>.",
+     "src": [
+      "S0061"
+     ]
+    },
+    {
+     "text": "根据 Krishna 与 Araujo（1968）研究，发黑新扭白蚁（<i>Neocapritermes opacus</i>）当时置于白蚁亚科（Termitinae），本站现置于新扭白蚁亚科（Neocapritermitinae）；该种在巴西分布广泛，最南记录可达巴西南部的温带草原地区 Cassapava。",
+     "text_en": "According to Krishna and Araujo (1968), <i>Neocapritermes opacus</i> (then placed in Termitinae; now placed in Neocapritermitinae on this site) is widely distributed in Brazil, reaching its southernmost recorded locality at Cassapava in a warm temperate prairie.",
+     "text_es": "Según Krishna y Araujo (1968), <i>Neocapritermes opacus</i> (ubicado entonces en Termitinae; actualmente en Neocapritermitinae en este sitio) presenta una amplia distribución en Brasil, alcanzando su localidad más meridional registrada en Cassapava, en una pradera templada cálida.",
+     "src": [
+      "S0061"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0061",
+   "citation": "Krishna, K. & Araujo, R. L. 1968. A revision of the neotropical termite genus Neocapritermes (Isoptera, Termitidae, Termitinae). Bulletin of the American Museum of Natural History 138(3): 83–130.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-138-085-130"
+  }
+ ]
+}

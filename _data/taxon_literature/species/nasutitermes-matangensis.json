@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "生境与食性",
@@ -16,6 +16,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态量度与分布",
+   "heading_en": "Morphology, measurements, and distribution",
+   "heading_es": "Morfología, medidas y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Syaukani 与 Thompson（2011）研究，在检视砂拉越合模兵蚁（BMNM No. 358）及苏门答腊、明打威群岛、喀拉喀托群岛与马来半岛标本后，马登象白蚁（<i>Nasutitermes matangensis</i>）兵蚁单型，头壳圆形、后缘中部近直，侧面观背部轮廓（含鼻端）近直而先端下弯，触角 13 节（第 3 节最长）；工蚁触角 14 节，左颚端齿长于第 1 缘齿。10 头兵蚁量度（mm）：带鼻头长 2.05–2.18，至上颚基部头长 1.20–1.25，鼻长 0.82–0.95（鼻长指数 0.68–0.76），最大头宽 1.37–1.50（显著大于同域所研究的其余 3 种象白蚁），前胸背板宽 0.60–0.70。该种分布于苏门答腊、明打威群岛、马来半岛、爪哇和婆罗洲。",
+     "text_en": "According to Syaukani and Thompson (2011), based on syntype soldiers from Sarawak (BMNM No. 358) and extensive collections from Sumatra, the Mentawai Islands, the Krakataus, and Peninsular Malaysia, soldiers of <i>Nasutitermes matangensis</i> are monomorphic, with a rounded head capsule nearly straight posteriorly, a dorsal profile (including nasus) nearly straight and down-curved apically, and 13-segmented antennae (article 3 longest); workers have 14-segmented antennae and a left apical tooth longer than the first marginal tooth. Soldier measurements (n = 10, in mm): head length with nasus 2.05–2.18, head length to base of mandibles 1.20–1.25, nasus length 0.82–0.95 (index 0.68–0.76), maximum head width 1.37–1.50 (clearly exceeding the other three studied congeners), and pronotum width 0.60–0.70. Its range covers Sumatra, the Mentawai Islands, the Malay Peninsula, Java, and Borneo.",
+     "text_es": "Según Syaukani y Thompson (2011), a partir de soldados sintipos de Sarawak (BMNM No. 358) y amplias recolectas en Sumatra, islas Mentawai, Krakatoa y la península malaya, los soldados de <i>Nasutitermes matangensis</i> son monomórficos, con cápsula cefálica redondeada y casi recta posteriormente, perfil dorsal (incluido el naso) casi recto y curvado hacia abajo apicalmente, y antenas de 13 artejos (el tercero el más largo); los obreros tienen 14 artejos y diente apical izquierdo más largo que el primer marginal. Medidas de soldados (n = 10, en mm): longitud cefálica con naso 2,05–2,18, hasta la base de las mandíbulas 1,20–1,25, longitud del naso 0,82–0,95 (índice 0,68–0,76), anchura cefálica máxima 1,37–1,50 (claramente mayor que las otras tres especies estudiadas) y anchura del pronoto 0,60–0,70. Se distribuye en Sumatra, islas Mentawai, península malaya, Java y Borneo.",
+     "src": [
+      "S0738"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "异名归并与量度范围",
+   "heading_en": "Synonymization and morphometric range",
+   "heading_es": "Sinonimia y rango morfométrico",
+   "paragraphs": [
+    {
+     "text": "根据 Gathorne-Hardy（2001）研究，旧名 <i>Nasutitermes matangensiformis</i>（Holmgren 1913 建立，仅因兵蚁体型较小而区分）与马登象白蚁（<i>Nasutitermes matangensis</i>）之间存在连续的中间体型，且其他形态特征与自然史均相同，故与 Roonwal 和 Sen-Sarma（1956）观点一致，将前者处理为马登象白蚁（<i>Nasutitermes matangensis</i>）的次异名。该文汇总表显示，马登象白蚁（<i>Nasutitermes matangensis</i>）副模（BMNH 358）头长 1.91–2.07 mm、头宽 1.39–1.50 mm，而喀拉喀托群岛（潘姜岛、拉卡塔岛）标本头长 1.69–1.81 mm、头宽 1.12–1.87 mm，与此前归入旧名 <i>Nasutitermes matangensiformis</i> 的范围（头长 1.59–1.89 mm、头宽 1.02–1.27 mm）相连。",
+     "text_en": "According to Gathorne-Hardy (2001), intermediates have been discovered between <i>Nasutitermes matangensis</i> and the smaller form previously named <i>Nasutitermes matangensiformis</i> (Holmgren 1913), while all other morphological and natural-history traits are identical; agreeing with Roonwal and Sen-Sarma (1956), the author treats <i>Nasutitermes matangensiformis</i> as a junior synonym of <i>Nasutitermes matangensis</i>. Compiled measurements show paratype BMNH 358 head length 1.91–2.07 mm and width 1.39–1.50 mm, while Krakatau Island specimens (Panjang, Rakata) measure head length 1.69–1.81 mm and width 1.12–1.87 mm, bridging the previously reported range of <i>Nasutitermes matangensiformis</i> (length 1.59–1.89 mm, width 1.02–1.27 mm).",
+     "text_es": "Según Gathorne-Hardy (2001), se han hallado formas intermedias entre <i>Nasutitermes matangensis</i> y la forma de menor tamaño denominada previamente <i>Nasutitermes matangensiformis</i> (Holmgren 1913), mientras que los demás caracteres morfológicos y de historia natural son idénticos; coincidiendo con Roonwal y Sen-Sarma (1956), el autor trata a <i>Nasutitermes matangensiformis</i> como sinónimo menor de <i>Nasutitermes matangensis</i>. Las medidas recopiladas muestran en el paratipo BMNH 358 una longitud cefálica de 1,91–2,07 mm y anchura de 1,39–1,50 mm, mientras que los ejemplares de las islas Krakatoa (Panjang, Rakata) miden 1,69–1,81 mm de largo y 1,12–1,87 mm de ancho, enlazando con el rango atribuido previamente a <i>Nasutitermes matangensiformis</i> (1,59–1,89 mm de largo, 1,02–1,27 mm de ancho).",
+     "src": [
+      "S0232"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -28,6 +58,16 @@
    "id": "S0227",
    "citation": "Ratiknyo, H.; Ahmad, I.; Budianto, B. H. 2018. Diversity and abundance of termites along altitudinal gradient and slopes in Mount Slamet, Central Java, Indonesia. Biodiversitas 19(5): 1783-1788.",
    "doi": "10.13057/biodiv/d190508"
+  },
+  {
+   "id": "S0738",
+   "citation": "Syaukani & Thompson, G. J. 2011. Taxonomic notes on Nasutitermes and Bulbitermes (Termitidae, Nasutitermitinae) from the Sunda region of Southeast Asia based on morphological and molecular characters. ZooKeys, 148: 135–160.",
+   "url": "https://archive.org/details/taxonomicnoteso148syau"
+  },
+  {
+   "id": "S0232",
+   "citation": "Gathorne-Hardy, F. J. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506.",
+   "url": "https://doi.org/10.1080/002229301317067647"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "模式产地与形态量度",
+   "heading_en": "Type locality and measurements",
+   "heading_es": "Localidad tipo y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna 和 Emerson（1962）研究，弯翅树白蚁（<i>Glyptotermes sinomalatus</i>）的模式产地为刚果埃普卢河畔普特南营地（1°24′ N，28°36′ E），兵蚁（正模与副模）、若虫及脱翅有翅成虫均于 1948 年 5 月 17 日采自河边活树的硬木中。脱翅有翅成虫头宽 0.83–0.86 mm、前胸背板宽 0.68–0.75 mm；兵蚁额部倾角约 40–45°，触角 10–11 节，上颚基部外缘具波状弯曲。正模兵蚁量度（mm）：头长至上颚侧基 1.31（变幅 1.26–1.37）、头宽 0.86（0.86–0.90）、左上颚长 0.66（0.64–0.68）、前胸背板宽 0.83（0.79–0.83）、后足胫节长 0.54（0.54–0.60）。",
+     "text_en": "According to Krishna and Emerson (1962), the type locality of <i>Glyptotermes sinomalatus</i> is Camp Putnam (1°24′ N, 28°36′ E) on the Epulu River, the Congo; holotype and paratype soldiers, nymphs, and dealate imagoes were collected on May 17, 1948, from hard wood of a living tree at the river edge. Dealate imagoes measure 0.83–0.86 mm in head width and 0.68–0.75 mm in pronotum width. The soldier has a forehead slope of approximately 40–45 degrees, 10–11 antennal articles, and mandibles with sinuate outer basal margins. Holotype soldier measurements (mm) are: head length to side base of mandibles 1.31 (range 1.26–1.37), head width 0.86 (0.86–0.90), left mandible length 0.66 (0.64–0.68), pronotum width 0.83 (0.79–0.83), and hind tibia length 0.54 (0.54–0.60).",
+     "text_es": "Según Krishna y Emerson (1962), la localidad tipo de <i>Glyptotermes sinomalatus</i> es Camp Putnam (1°24′ N, 28°36′ E), junto al río Epulu en el Congo; soldados holotipo y paratipos, ninfas e imagos desalados fueron recolectados el 17 de mayo de 1948 en madera dura de un árbol vivo a orillas del río. Los imagos desalados miden 0,83–0,86 mm de anchura cefálica y 0,68–0,75 mm de anchura del pronoto. El soldado muestra una pendiente frontal de 40–45 grados, antenas de 10–11 artejos y mandíbulas con márgenes basales externos sinuosos. Las medidas del soldado holotipo (mm) son: longitud cefálica hasta la base lateral mandibular 1,31 (rango 1,26–1,37), anchura cefálica 0,86 (0,86–0,90), longitud mandibular izquierda 0,66 (0,64–0,68), anchura del pronoto 0,83 (0,79–0,83) y longitud de la tibia posterior 0,54 (0,54–0,60).",
+     "src": [
+      "S0133"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0133",
+   "citation": "Krishna, K., Emerson, A. E. 1962. New species of the genus Glyptotermes Froggatt from the Papuan, Oriental, Ethiopian, and Neotropical regions (Isoptera, Kalotermitidae). American Museum Novitates, 2089.",
+   "url": "https://archive.org/details/newspeciesgenus2089kris"
+  }
+ ]
+}

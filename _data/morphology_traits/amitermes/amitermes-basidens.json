@@ -1,14 +1,24 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
-   "head": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+   "antennae": [
+    "触角 14–15 节，基节长约等于其后 3 节之和，向端各节渐大渐圆。"
+   ],
+   "color": [
+    "大兵蚁：头浅红黄色，背视近圆形而略呈方形，长仅微大于宽，高而上凸，侧视近卵圆，光滑有光泽。"
+   ],
+   "fontanelle": [
+    "额无囟窝，代之以小圆凹，其前具极明显纵沟，额前端宽平。"
+   ],
+   "labrum": [
+    "上唇三角舌形，端生数毛。"
    ],
    "mandibles": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "上颚短于头，较窄，强烈内弯，近基部各具一大刺或大齿。"
+   ],
+   "pronotum": [
+    "前胸背板前缘明显凹入成两圆突，前叶短于后叶，后缘微凹。"
    ]
   }
  },
@@ -16,9 +26,9 @@
  "genus": "amitermes",
  "latin": "Amitermes basidens",
  "source": {
-  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-  "id": "S0101",
-  "locator": "couplets 23 & 25, pp. 10–11"
+  "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
+  "id": "S0118",
+  "locator": "p. 133, Termes basidens Sjöst."
  },
  "status": "ok",
  "zh": "基齿弓白蚁"

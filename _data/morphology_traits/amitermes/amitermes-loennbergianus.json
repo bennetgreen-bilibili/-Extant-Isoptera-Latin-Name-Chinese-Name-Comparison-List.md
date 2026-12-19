@@ -1,14 +1,30 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
+  "alate": {
+   "antennae": [
+    "触角15节。"
+   ],
+   "color": [
+    "雌虫头部深栗褐色；",
+    "复眼与上颚基部之间及后唇基黄褐色（后唇基中央略暗）；",
+    "上唇、触角、胸部腹面、足及腹部腹板黄色至黄褐色；",
+    "前胸背板与腹部背板深栗褐色。"
+   ],
+   "eyes": [
+    "囟卵圆形、常向前具狭小延伸，小于单眼，位置略在复眼后缘连线之前（东非弓白蚁属中唯一如此的种）。",
+    "复眼长约等后唇基；",
+    "单眼大而宽卵形，距复眼约自身宽度；"
+   ],
    "head": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "头后缘近半圆形；",
+    "前胸背板明显窄于头宽（连眼），前缘平直，后缘明显凹入。"
    ],
    "mandibles": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "兵蚁上颚齿变化大，从退化至发达的宽三角形（原产地及东非标本）。"
+   ],
+   "pronotum": [
+    "前胸背板明显窄于头宽（连眼），前缘平直，后缘明显凹入。"
    ]
   }
  },
@@ -16,9 +32,9 @@
  "genus": "amitermes",
  "latin": "Amitermes loennbergianus",
  "source": {
-  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-  "id": "S0101",
-  "locator": "couplets 23 & 25, pp. 10–11"
+  "citation": "Sands, W. A. (1959). A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae).",
+  "id": "S0923",
+  "locator": "pp. 141-142 (Imago & Soldier)"
  },
  "status": "ok",
  "zh": "伦伯格弓白蚁"

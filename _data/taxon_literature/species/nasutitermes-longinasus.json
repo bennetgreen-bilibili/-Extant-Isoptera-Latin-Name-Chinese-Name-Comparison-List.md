@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "形态量度、分布与遗传变异",
+   "heading_en": "Morphology, measurements, distribution, and COI divergence",
+   "heading_es": "Morfología, medidas, distribución y divergencia COI",
+   "paragraphs": [
+    {
+     "text": "根据 Syaukani 与 Thompson（2011）研究，基于苏门答腊占碑、亚齐及北苏门答腊标本，鼻长象白蚁（<i>Nasutitermes longinasus</i>）兵蚁为显著二型（可借此与单型的似鼻长象白蚁 <i>Nasutitermes longinasoides</i> 区分），大、小兵蚁触角均为 13 节且第 4 节最短；工蚁触角 14 节。10 头大兵蚁量度（mm）：带鼻头长 2.00–2.20，至上颚基部头长 1.07–1.15，鼻长 0.95–1.12（鼻长指数 0.88–0.97），最大头宽 1.15–1.30，前胸背板宽 0.52–0.58。10 头小兵蚁量度：带鼻头长 1.72–1.82，至上颚基部头长 0.82–0.86，鼻长 0.71–0.77（鼻长指数 0.86–0.89），最大头宽 0.86–0.94，前胸背板宽 0.49–0.51。该种分布于苏门答腊、马来半岛和婆罗洲；21 个测序样本的 COI 条形码完全无变异（种内距离 0%）。",
+     "text_en": "According to Syaukani and Thompson (2011), based on specimens from Jambi, Aceh, and North Sumatra, <i>Nasutitermes longinasus</i> possesses distinctly dimorphic soldiers (separating it from the monomorphic <i>Nasutitermes longinasoides</i>), both with 13-segmented antennae (article 4 shortest); workers have 14-segmented antennae. Major soldier measurements (n = 10, in mm): head length with nasus 2.00–2.20, head length to base of mandibles 1.07–1.15, nasus length 0.95–1.12 (index 0.88–0.97), maximum head width 1.15–1.30, and pronotum width 0.52–0.58. Minor soldier measurements (n = 10): head length with nasus 1.72–1.82, head length to base of mandibles 0.82–0.86, nasus length 0.71–0.77 (index 0.86–0.89), maximum head width 0.86–0.94, and pronotum width 0.49–0.51. The species occurs in Sumatra, Peninsular Malaysia, and Borneo, and all 21 sequenced specimens showed invariant COI barcode sequences (0% divergence).",
+     "text_es": "Según Syaukani y Thompson (2011), según ejemplares de Jambi, Aceh y Sumatra Septentrional, <i>Nasutitermes longinasus</i> presenta soldados marcadamente dimórficos (lo que la distingue de la monomórfica <i>Nasutitermes longinasoides</i>), ambos con antenas de 13 artejos (el cuarto el más corto); los obreros tienen 14 artejos antenales. Medidas de soldados mayores (n = 10, en mm): longitud cefálica con naso 2,00–2,20, hasta la base de las mandíbulas 1,07–1,15, longitud del naso 0,95–1,12 (índice 0,88–0,97), anchura cefálica máxima 1,15–1,30 y anchura del pronoto 0,52–0,58. Medidas de soldados menores (n = 10): longitud cefálica con naso 1,72–1,82, hasta la base de las mandíbulas 0,82–0,86, longitud del naso 0,71–0,77 (índice 0,86–0,89), anchura cefálica máxima 0,86–0,94 y anchura del pronoto 0,49–0,51. Se distribuye en Sumatra, península malaya y Borneo, y los 21 ejemplares secuenciados mostraron secuencias COI invariables (0% de divergencia).",
+     "src": [
+      "S0738"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0738",
+   "citation": "Syaukani & Thompson, G. J. 2011. Taxonomic notes on Nasutitermes and Bulbitermes (Termitidae, Nasutitermitinae) from the Sunda region of Southeast Asia based on morphological and molecular characters. ZooKeys, 148: 135–160.",
+   "url": "https://archive.org/details/taxonomicnoteso148syau"
+  }
+ ]
+}

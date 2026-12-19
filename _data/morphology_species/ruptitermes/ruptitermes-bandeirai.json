@@ -1,0 +1,17 @@
+{
+  "zh_name": "班代拉腹爆白蚁",
+  "note": "据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8441366）原描述整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0897",
+      "citation": "Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.",
+      "locator": "GBIF 8441366"
+    }
+  ],
+  "sections": [
+    {
+      "label": "工蚁",
+      "text": "头囊圆、相对较小，黄色，具多根长刚毛；后唇基大而隆起，与头同色；囟不明显。左上颚 A 与 M1 近等长，M3 发达，M1 与 M3 间具深缺口；右上颚 A 与 M1 近等长，M2 发达且短于 M1，臼齿板大而凹、无嵴。前足基节无刺状刚毛；前胫节短而膨大，内缘具两不规则排刺状刚毛；裂腺占腹部约 1/5。"
+    }
+  ]
+}

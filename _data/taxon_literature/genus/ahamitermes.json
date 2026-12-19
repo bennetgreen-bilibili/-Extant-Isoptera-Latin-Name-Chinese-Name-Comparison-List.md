@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "寄居乳白蚁巢的生物学",
@@ -61,6 +61,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "澳大利亚区与周边岛群比较",
+   "heading_en": "Comparison between Australia and adjacent islands",
+   "heading_es": "Comparación entre Australia e islas adyacentes",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1927）研究，在对比澳大利亚大陆与新几内亚、新不列颠、新爱尔兰、新赫布里底及所罗门群岛的白蚁属级区系时，作者指出澳大利亚已知的 13 个属中，无钩白蚁属（<i>Ahamitermes</i>）以及澳白蚁属（<i>Mastotermes</i>）、胄白蚁属（<i>Stolotermes</i>）、洞白蚁属（<i>Porotermes</i>）、异白蚁属（<i>Heterotermes</i>，当时记为 <i>Leucotermes</i>）、棒鼻白蚁属（<i>Parrhinotermes</i>）和弓白蚁属（<i>Amitermes</i>，当时记为 <i>Hamitermes</i>）当时均未见于新几内亚及上述岛群。",
+     "text_en": "According to Hill (1927), in comparing the generic termite fauna of mainland Australia with New Guinea, New Britain, New Ireland, the New Hebrides, and the Solomon Islands, <i>Ahamitermes</i>—together with <i>Mastotermes</i>, <i>Stolotermes</i>, <i>Porotermes</i>, <i>Heterotermes</i> (listed then as <i>Leucotermes</i>), <i>Parrhinotermes</i>, and <i>Amitermes</i> (listed then as <i>Hamitermes</i>)—was among the genera represented in Australia that were not known from New Guinea or those island groups.",
+     "text_es": "Según Hill (1927), al comparar la fauna genérica de termitas de Australia continental con Nueva Guinea, Nueva Bretaña, Nueva Irlanda, las Nuevas Hébridas y las Islas Salomón, <i>Ahamitermes</i> —junto con <i>Mastotermes</i>, <i>Stolotermes</i>, <i>Porotermes</i>, <i>Heterotermes</i> (citado entonces como <i>Leucotermes</i>), <i>Parrhinotermes</i> y <i>Amitermes</i> (citado entonces como <i>Hamitermes</i>)— figuraba entre los géneros presentes en Australia no registrados aún en Nueva Guinea ni en dichos archipiélagos.",
+     "src": [
+      "S0760"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "区域分布比较",
+   "heading_en": "Regional Distribution Comparison",
+   "heading_es": "Comparación de distribución regional",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1927）研究，在比较澳大利亚大陆与新几内亚、新不列颠、新爱尔兰、新赫布里底群岛及所罗门群岛的白蚁区系时，澳大利亚已知的 13 个属中，无钩白蚁属（<i>Ahamitermes</i>）及其他 6 个属当时在上述新几内亚及周边岛屿群中均尚无记录。",
+     "text_en": "According to Hill (1927), in comparing the termite fauna of Australia with New Guinea, New Britain, New Ireland, the New Hebrides, and the Solomon Islands, <i>Ahamitermes</i> was among seven of the thirteen Australian genera not yet known from New Guinea and the aforementioned island groups.",
+     "text_es": "Según Hill (1927), al comparar la fauna de termitas de Australia con la de Nueva Guinea, Nueva Bretaña, Nueva Irlanda, las Nuevas Hébridas y las islas Salomón, <i>Ahamitermes</i> figuraba entre siete de los trece géneros australianos no conocidos aún en Nueva Guinea ni en dichos archipiélagos.",
+     "src": [
+      "S0658"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -72,6 +102,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0760",
+   "citation": "Hill, G. F. 1927. Termites from the Australian region, Part I. Memoirs of the National Museum, Melbourne, 7: 5–120.",
+   "url": "https://doi.org/10.24199/j.mmv.1927.7.01"
+  },
+  {
+   "id": "S0658",
+   "citation": "Hill, G. F. 1927. Termites from the Australian region. Part I. Memoirs of the National Museum, Melbourne 7: 5–120.",
+   "url": "https://doi.org/10.5281/zenodo.16204606"
   }
  ],
  "originals": []

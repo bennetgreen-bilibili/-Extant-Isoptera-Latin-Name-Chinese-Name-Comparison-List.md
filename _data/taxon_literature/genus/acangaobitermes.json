@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "近缘属形态对比",
+   "heading_en": "Comparison with closely related genera",
+   "heading_es": "Comparación con géneros estrechamente emparentados",
+   "paragraphs": [
+    {
+     "text": "根据 Postle 与 Scheffrahn（2016）研究，漏斗白蚁属（<i>Acangaobitermes</i>）在聚白蚁亚科（<i>Syntermitinae</i>）中与马库希白蚁属（<i>Macuxitermes</i>）及努瓦罗白蚁属（<i>Noirotitermes</i>）组成小单系群。漏斗白蚁属（<i>Acangaobitermes</i>）兵蚁为单型，头壳无后缘刺状突起，鼻端较细长，前胸背板大致呈鞍形，胸背板侧缘无暗色短刺；工蚁细小瘦长、无背板刺，肠瓣指状脊上的刺向远端渐长，砂囊褥垫无刺或饰物。",
+     "text_en": "According to Postle and Scheffrahn (2016), within Syntermitinae, <i>Acangaobitermes</i> belongs to a small monophyletic group alongside <i>Macuxitermes</i> and <i>Noirotitermes</i>. Soldiers of <i>Acangaobitermes</i> are monomorphic, lack posterior spine-like head protuberances, possess a relatively long and slender nasus, have a more-or-less saddle-shaped pronotum, and lack dark notal spines. Its workers are small, slender, elongate, and lack notal spines, with enteric valve ridge spines increasing in length distally and gizzard pulvilli lacking armature or ornamentation.",
+     "text_es": "Según Postle y Scheffrahn (2016), dentro de Syntermitinae, <i>Acangaobitermes</i> pertenece a un pequeño grupo monofilético junto con <i>Macuxitermes</i> y <i>Noirotitermes</i>. Sus soldados son monomórficos, carecen de protuberancias espiniformes posteriores en la cabeza, poseen un naso relativamente largo y delgado, pronoto más o menos en forma de silla de montar y carecen de espinas notales oscuras. Sus obreros son pequeños, esbeltos, alargados y sin espinas notales, con espinas en las crestas de la válvula entérica que aumentan de longitud distalmente y cojinetes de la molleja sin ornamentación.",
+     "src": [
+      "S0078"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0078",
+   "citation": "Postle, A. C. & Scheffrahn, R. H. 2016. A new termite (Isoptera, Termitidae, Syntermitinae, Macuxitermes) from Colombia. ZooKeys, 587.",
+   "url": "https://doi.org/10.3897/zookeys.587.7557"
   }
  ]
 }

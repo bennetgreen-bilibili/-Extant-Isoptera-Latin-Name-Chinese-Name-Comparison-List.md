@@ -1,7 +1,7 @@
 {
  "version": 1,
  "created": "2026-11-11",
- "updated": "2026-12-13T20:47:40+08:00",
+ "updated": "2026-12-20T01:31:45+08:00",
  "notes": "每轮 20 个阅读单元（15 个文库 chunk + 5 条仅摘要记录）。扫描产出候选后由 _tools/library_scan.py mark --date 登记；只有草稿获用户批准并落盘后，才把该轮 reading_passes 记为完成。",
  "quota": {
   "total": 20,
@@ -5766,6 +5766,2899 @@
      "date": "2026-12-13",
      "focus": "taxonomy",
      "source_id": "S0556"
+    }
+   ]
+  },
+  "Termite-fauna-of-north-eastern-India::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0648"
+    }
+   ]
+  },
+  "A-revision-of-the-termite-subfamily-Nasutitermitinae-(Isoptera,-Termitidae)-from::0001-0173": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0047"
+    }
+   ]
+  },
+  "Notes-on-Philippine-termites,-II::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0641"
+    }
+   ]
+  },
+  "Notes-on-Porotermes-and-Calotermes-(Isoptera)-from-the-Australian-region::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0663"
+    }
+   ]
+  },
+  "Hospitalitermes-krishnai,-a-new-nasute-termite-(Nasutitermitinae,-Termitidae,-Is::0001-0009": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0505"
+    }
+   ]
+  },
+  "Morphological-and-molecular-characterization-of-Proneotermes-tacicuarensis-sp.-n::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0697"
+    }
+   ]
+  },
+  "10.11646-zootaxa.5821.4.5::0001-0015": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0725"
+    }
+   ]
+  },
+  "Nasutitermes-aurantius-(Isoptera,-Termitidae,-Nasutitermitinae),-a-new-nasutifor::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0542"
+    }
+   ]
+  },
+  "Taxonomic-Notes-on-Nasutitermes-and-Bulbitermes-(Termitidae,-Nasutitermitinae)-f::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0738"
+    }
+   ]
+  },
+  "10.1016-j.heliyon.2024.e28081::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0751"
+    }
+   ]
+  },
+  "New-records-of-four-termite-species-in-the-genus-Embiratermes-Fontes,-1985-(Isop::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0765"
+    }
+   ]
+  },
+  "A-new-termite-(Isoptera,-Termitidae,-Syntermitinae,-Macuxitermes)-from-Colombia::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0078"
+    }
+   ]
+  },
+  "Two-new-termite-species-(Blattodea-Termitidae-Apicotermitinae-and-Mirocapritermi::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0825"
+    }
+   ]
+  },
+  "Mapinguaritermes-marizalensis,-a-new-species-of-Syntermitinae-(Blattodea,-Termit::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0826"
+    }
+   ]
+  },
+  "Divinotermes-2011-Carrijo-Cancello::0001-0020": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0838"
+    }
+   ]
+  },
+  "10.3897-zookeys.1125.91124::0001-0012": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0058"
+    }
+   ]
+  },
+  "Dissimulitermes,-a-new-soldierless-termite-genus-(Blattaria-Isoptera-Termitidae-::0001-0016": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0322"
+    }
+   ]
+  },
+  "Kalotermes-sinaicus-Kemner-(Isoptera,-Kalotermitidae)-new-morphological-and-gene::0001-0009": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0843"
+    }
+   ]
+  },
+  "effowe-2022-togo-termites::0001-0014": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0845"
+    }
+   ]
+  },
+  "hellemans-2021-cubitermes-complex::0001-0015": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0073"
+    }
+   ]
+  },
+  "First-description-of-the-worker-of-Planicapritermes-longilabrum-with-notes-on-th::0001-0004": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0849"
+    }
+   ]
+  },
+  "New-records-of-termite-species-(Blattodea-Rhinotermitidae,-Termitidae)-from-sout::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0853"
+    }
+   ]
+  },
+  "First-report-of-three-Oriental-endemic-termite-species-under-Termitidae-(Blattod::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0854"
+    }
+   ]
+  },
+  "Cryptotermes-camelus-(Isoptera-Kalotermitidae),-a-new-drywood-termite-species-fr::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0855"
+    }
+   ]
+  },
+  "10.15560-20.3.700::0001-0006": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0090"
+    }
+   ]
+  },
+  "Termite-fauna-of-north-eastern-India::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0648"
+    }
+   ]
+  },
+  "abstract:S0925": {
+   "reads": 1,
+   "last_read": "2026-12-20T00:46:38+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0925"
+    }
+   ]
+  },
+  "Termites-from-the-Australian-region-Descriptions-of-new-species-and-hitherto-und::0001-0025": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0643"
+    }
+   ]
+  },
+  "Termites-from-the-Australian-region.-Part-I::0001-0126": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0658"
+    }
+   ]
+  },
+  "A-new-species-of-drywood-termite-from-southwestern-North-America-(Isoptera-Kalot::0001-0007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0664"
+    }
+   ]
+  },
+  "The-Neotropical-Genus-Labiotermes-(Holmgren)-its-Phylogeny,-Distribution,-and-Ec::0001-0034": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0668"
+    }
+   ]
+  },
+  "Five-new-genera-of-termites-from-South-America-and-Madagascar-(Isoptera,-Rhinote::0001-0016": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0669"
+    }
+   ]
+  },
+  "Descriptions-of-new-species-and-hitherto-unknown-castes-of-termites-from-America::0001-0046": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0560"
+    }
+   ]
+  },
+  "The-termites-of-South-Africa::0001-0040": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0627"
+    }
+   ]
+  },
+  "Fauna-Sumatrensis-(Bijdrage-No.-66).-TERMITIDAE::0001-0028": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0686"
+    }
+   ]
+  },
+  "Neu-Guinea-Termiten::0001-0016": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0689"
+    }
+   ]
+  },
+  "Microtermes-in-East-Africa-(Isoptera-Termitidae-Macrotermitinae)::0001-0050": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0647"
+    }
+   ]
+  },
+  "Description-of-a-new-termite-from-Porto-Rico::0001-0003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0692"
+    }
+   ]
+  },
+  "Australian-Rhinotermes-(Isoptera)::0001-0018": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0693"
+    }
+   ]
+  },
+  "New-and-rare-Australian-termites,-with-notes-on-their-biology::0001-0025": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0694"
+    }
+   ]
+  },
+  "Revision-of-the-Neotropical-termite-genus-Syntermes-Holmgren-(Isoptera-Termitida::0001-0065": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0550"
+    }
+   ]
+  },
+  "New-termites-from-the-Antilles-and-Middle-America::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0698"
+    }
+   ]
+  },
+  "Revision-of-the-genus-Glyptotermes-Froggatt-(Kalotermitidae,-Isoptera,-Insecta)-::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0699"
+    }
+   ]
+  },
+  "New-Protermes-from-central-Africa-(Isoptera-Termitidae)::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0700"
+    }
+   ]
+  },
+  "Termites-of-the-Genus-Cryptotermes-Banks-(Isoptera-Kalotermitidae)-from-the-West::0001-0062": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0703"
+    }
+   ]
+  },
+  "Antillean-Isoptera::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0532"
+    }
+   ]
+  },
+  "The-Soldierless-Termites-of-Africa-(Isoptera-Termitidae)::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0705"
+    }
+   ]
+  },
+  "Ethospecies,-ethotypes,-taxonomy,-and-evolution-of-Apicotermes-and-Allognathoter::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0707"
+    }
+   ]
+  },
+  "Onkotermes-corochus,-a-new-species-of-termite-from-Argentina-(Isoptera,-Termitid::0001-0014": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0573"
+    }
+   ]
+  },
+  "Anhangatermes-macarthuri,-a-new-genus-and-species-of-soil-feeding-nasute-termite::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0649"
+    }
+   ]
+  },
+  "Three-new-termites-from-the-Canal-Zone,-Panama::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0634"
+    }
+   ]
+  },
+  "New-genus-and-species-of-Brazilian-termite-(Isoptera,-Termitidae)::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0715"
+    }
+   ]
+  },
+  "University-of-California-Publications-in-Entomology.-Volume-V.-1929-1932::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0716"
+    }
+   ]
+  },
+  "New-species-and-a-hitherto-undescribed-imago-caste-of-the-genus-Calcaritermes-Sn::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0717"
+    }
+   ]
+  },
+  "The-soldier-and-nymphal-forms-of-Kalotermes-(Calcaritermes)-nearcticus-Snyder::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0719"
+    }
+   ]
+  },
+  "Termites-(Isoptera)-of-Thailand::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0713"
+    }
+   ]
+  },
+  "Madagassische-Termiten::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0722"
+    }
+   ]
+  },
+  "Two-new-species-of-Coptotermes-Wasmann-from-Malaya-(Isoptera,-Rhinotermitidae,-C::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0723"
+    }
+   ]
+  },
+  "A-taxonomic-and-biometric-study-of-the-genus-Cryptotermes-(Isoptera-Kalotermitid::0001-0097": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0724"
+    }
+   ]
+  },
+  "Memoirs-of-the-Zoological-Survey,-Volume-21,-Issue-2::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0670"
+    }
+   ]
+  },
+  "Termite-(Insecta-Isoptera)-Fauna-of-Gujarat-and-Rajasthan-Present-State-of-Knowl::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0726"
+    }
+   ]
+  },
+  "Biologia-1958-12-Vol-4-Iss-2::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0727"
+    }
+   ]
+  },
+  "A-generic-revision-and-phylogenetic-study-of-the-family-Kalotermitidae-(Isoptera::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0021"
+    }
+   ]
+  },
+  "The-phylogeny-of-termite-genera-based-on-imago-worker-mandibles::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0729"
+    }
+   ]
+  },
+  "Catalog-of-Neotropical-termites-(update,-1998)-and-phylogeny-of-Neotropical-gene::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0732"
+    }
+   ]
+  },
+  "New-species-of-the-genus-Glyptotermes-Froggatt-from-the-Papuan,-Oriental,-Ethiop::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0133"
+    }
+   ]
+  },
+  "Six-new-genera-of-Termitinae-from-the-Belgian-Congo-(Isoptera,-Termitidae)::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0100"
+    }
+   ]
+  },
+  "Catalog-of-termites-(Isoptera)-of-the-world::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0733"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0734"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-130-(1956)::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0730"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-143-(1961-1962)::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0731"
+    }
+   ]
+  },
+  "Termites-of-Thailand::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0565"
+    }
+   ]
+  },
+  "A-revision-of-the-neotropical-termite-genus-Neocapritermes-(Isoptera,-Termitidae::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0061"
+    }
+   ]
+  },
+  "Termite-fauna-of-southern-India::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0735"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Termites-collected-on-the-Mulford-Biological-Exploration-to-the-Amazon-Basin,-19::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0082"
+    }
+   ]
+  },
+  "Insects-&#38;-Lower-Invertebrates::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0739"
+    }
+   ]
+  },
+  "The-African-genus-Foraminitermes-Holmgren-(Isoptera,-Termitidae,-Termitinae)::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0740"
+    }
+   ]
+  },
+  "Termite-Pests-of-Agriculture-in-the-Indian-Region-and-their-Control::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0741"
+    }
+   ]
+  },
+  "Royal-Entomological-Society-of-London.-Series-B-Taxonomy.-Proceedings-1954-Vol-2::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0743"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "Goeldiana-zoologia::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0745"
+    }
+   ]
+  },
+  "Capritermes-complex::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0746"
+    }
+   ]
+  },
+  "Belgian-Congo-and-Cameroon-termites::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0747"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-1925::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0748"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-(1926)::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0742"
+    }
+   ]
+  },
+  "10.1080-23802359.2018.1481793::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0752"
+    }
+   ]
+  },
+  "New-genera-and-new-species-of-Nasutitermitinae.-Revista-Brasileira-de-Zoologia-3::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0754"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "East-African-Termites.-Proc.-R.-Entomol.-Soc.-Lond.-(B)-29(1-2)::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0758"
+    }
+   ]
+  },
+  "Termites-from-the-Australian-region,-Part-I::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0760"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences,-Volume-15-(1925)::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0761"
+    }
+   ]
+  },
+  "Proceedings-of-the-Entomological-Society-of-Washington,-Volume-60-(1958)::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0762"
+    }
+   ]
+  },
+  "Redia,-Volume-1-(1903)::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0766"
+    }
+   ]
+  },
+  "Termites-(Isoptera)-from-the-Australian-Region::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0114"
+    }
+   ]
+  },
+  "Observation-on-Cyranotermes-Araújo,-with-a-description-of-C.-caete,-new-species.::0001-0006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0820"
+    }
+   ]
+  },
+  "Isoptera-Family-Termitidae-(Insects-of-Samoa,-Part-VII,-Fasc.-1)::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0830"
+    }
+   ]
+  },
+  "10.10520-AJA10213589_132::0001-0004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0839"
+    }
+   ]
+  },
+  "A-review-of-the-South-East-Asian-Nasutitermitinae-(Isoptera-Termidae),-with-desc::0001-0024": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0232"
+    }
+   ]
+  },
+  "Description-et-affinités-de-deux-nouveaux-genres-d'Amitermitinæ-(Isoptera,-Termi::0001-0017": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0840"
+    }
+   ]
+  },
+  "Two-new-termites-(Isoptera)-from-the-United-Republic-of-Cameroon::0001-0010": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0841"
+    }
+   ]
+  },
+  "New-genera-and-species-of-soil-feeding-termites-(Isoptera-Termitidae)-from-Afric::0001-0034": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0842"
+    }
+   ]
+  },
+  "A-revision-of-the-Termes-Capritermes-branch-of-the-Termitinae-in-Australia-(Isop::0001-0136": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0080"
+    }
+   ]
+  },
+  "Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families::0001-0200": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0844"
+    }
+   ]
+  },
+  "romero-arias-2020-gizzard::0001-0010": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0846"
+    }
+   ]
+  },
+  "sands1998-worker-castes::0001-0200": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0847"
+    }
+   ]
+  },
+  "Accurate-Identification-of-Zootermopsis-Species-(Isoptera-Termopsidae)-Based-on-::0001-0005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0848"
+    }
+   ]
+  },
+  "Agonistic-behavior-correlated-with-hydrocarbon-phenotypes-in-dampwood-termites,-::0001-0021": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0851"
+    }
+   ]
+  },
+  "Morphological-phylogenetics-of-termites-(Isoptera)::0001-0047": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0852"
+    }
+   ]
+  },
+  "biostor-184513::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0857"
+    }
+   ]
+  },
+  "biostor-244353::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0089"
+    }
+   ]
+  },
+  "biostor-127225::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0858"
+    }
+   ]
+  },
+  "biostor-79781::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0867"
+    }
+   ]
+  },
+  "biostor-258804::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0875"
+    }
+   ]
+  },
+  "biostor-54886::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0877"
+    }
+   ]
+  },
+  "relationsrelictno11emer::full": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0881"
+    }
+   ]
+  },
+  "10.2307-3496084::0001-0009": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0884"
+    }
+   ]
+  },
+  "10.2307-3496085::0001-0006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0885"
+    }
+   ]
+  },
+  "10.1653-0015-4040-2003-086-0073::0001-0007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0886"
+    }
+   ]
+  },
+  "The-Termites-of-Kartabo,-Bartica-District,-British-Guiana::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0083"
+    }
+   ]
+  },
+  "holmgren-1912-termitenstudien-3::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0033"
+    }
+   ]
+  },
+  "The-soldierless-termites-of-Africa-(Isoptera-Termitidae)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0074"
+    }
+   ]
+  },
+  "ruelle-1970-macrotermes-ethiopian::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0490"
+    }
+   ]
+  },
+  "A-collection-of-termites-from-the-Philippine-Islands::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0531"
+    }
+   ]
+  },
+  "Termiti-raccolte-da-L.-Fea-alla-Guinea-Portoghese-e-alle-isole-S.-Thomé,-Annobon::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0539"
+    }
+   ]
+  },
+  "The-Soldierless-Termites-of-Africa-(Isoptera-Termitidae)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0705"
+    }
+   ]
+  },
+  "New-genus-and-species-of-Brazilian-termite-(Isoptera,-Termitidae)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0715"
+    }
+   ]
+  },
+  "University-of-California-Publications-in-Entomology.-Volume-V.-1929-1932::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0716"
+    }
+   ]
+  },
+  "The-soldier-and-nymphal-forms-of-Kalotermes-(Calcaritermes)-nearcticus-Snyder::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0719"
+    }
+   ]
+  },
+  "Termites-(Isoptera)-of-Thailand::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0713"
+    }
+   ]
+  },
+  "Madagassische-Termiten::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0722"
+    }
+   ]
+  },
+  "Memoirs-of-the-Zoological-Survey,-Volume-21,-Issue-2::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0670"
+    }
+   ]
+  },
+  "Biologia-1958-12-Vol-4-Iss-2::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0727"
+    }
+   ]
+  },
+  "A-generic-revision-and-phylogenetic-study-of-the-family-Kalotermitidae-(Isoptera::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0021"
+    }
+   ]
+  },
+  "Catalog-of-termites-(Isoptera)-of-the-world::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0733"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0734"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-130-(1956)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0730"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-143-(1961-1962)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0731"
+    }
+   ]
+  },
+  "Termites-of-Thailand::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0565"
+    }
+   ]
+  },
+  "Termite-fauna-of-southern-India::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0735"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Insects-&#38;-Lower-Invertebrates::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0739"
+    }
+   ]
+  },
+  "Termite-Pests-of-Agriculture-in-the-Indian-Region-and-their-Control::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0741"
+    }
+   ]
+  },
+  "Royal-Entomological-Society-of-London.-Series-B-Taxonomy.-Proceedings-1954-Vol-2::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0743"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "Belgian-Congo-and-Cameroon-termites::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0747"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-1925::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0748"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-(1926)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0742"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "Termites-from-the-Australian-region,-Part-I::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0760"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences,-Volume-15-(1925)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0761"
+    }
+   ]
+  },
+  "Proceedings-of-the-Entomological-Society-of-Washington,-Volume-60-(1958)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0762"
+    }
+   ]
+  },
+  "Redia,-Volume-1-(1903)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0766"
+    }
+   ]
+  },
+  "Termites-(Isoptera)-from-the-Australian-Region::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0114"
+    }
+   ]
+  },
+  "Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families::0201-0400": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0844"
+    }
+   ]
+  },
+  "sands1998-worker-castes::0201-0400": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0847"
+    }
+   ]
+  },
+  "biostor-184513::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0857"
+    }
+   ]
+  },
+  "biostor-244353::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0089"
+    }
+   ]
+  },
+  "The-Termites-of-Kartabo,-Bartica-District,-British-Guiana::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0083"
+    }
+   ]
+  },
+  "holmgren-1912-termitenstudien-3::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0033"
+    }
+   ]
+  },
+  "The-soldierless-termites-of-Africa-(Isoptera-Termitidae)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0074"
+    }
+   ]
+  },
+  "A-collection-of-termites-from-the-Philippine-Islands::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0531"
+    }
+   ]
+  },
+  "Termiti-raccolte-da-L.-Fea-alla-Guinea-Portoghese-e-alle-isole-S.-Thomé,-Annobon::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0539"
+    }
+   ]
+  },
+  "The-Soldierless-Termites-of-Africa-(Isoptera-Termitidae)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0705"
+    }
+   ]
+  },
+  "University-of-California-Publications-in-Entomology.-Volume-V.-1929-1932::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0716"
+    }
+   ]
+  },
+  "The-soldier-and-nymphal-forms-of-Kalotermes-(Calcaritermes)-nearcticus-Snyder::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0719"
+    }
+   ]
+  },
+  "Madagassische-Termiten::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0722"
+    }
+   ]
+  },
+  "Memoirs-of-the-Zoological-Survey,-Volume-21,-Issue-2::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0670"
+    }
+   ]
+  },
+  "Catalog-of-termites-(Isoptera)-of-the-world::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0733"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0734"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-130-(1956)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0730"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-143-(1961-1962)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0731"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Insects-&#38;-Lower-Invertebrates::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0739"
+    }
+   ]
+  },
+  "Royal-Entomological-Society-of-London.-Series-B-Taxonomy.-Proceedings-1954-Vol-2::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0743"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-1925::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0748"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-(1926)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0742"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences,-Volume-15-(1925)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0761"
+    }
+   ]
+  },
+  "Proceedings-of-the-Entomological-Society-of-Washington,-Volume-60-(1958)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0762"
+    }
+   ]
+  },
+  "Redia,-Volume-1-(1903)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0766"
+    }
+   ]
+  },
+  "Termites-(Isoptera)-from-the-Australian-Region::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0114"
+    }
+   ]
+  },
+  "Treatise-on-the-Isoptera-of-the-World.-Volume-2.-Basal-Families::0401-0425": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0844"
+    }
+   ]
+  },
+  "sands1998-worker-castes::0401-0520": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0847"
+    }
+   ]
+  },
+  "biostor-184513::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0857"
+    }
+   ]
+  },
+  "biostor-244353::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0089"
+    }
+   ]
+  },
+  "A-collection-of-termites-from-the-Philippine-Islands::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0531"
+    }
+   ]
+  },
+  "Termiti-raccolte-da-L.-Fea-alla-Guinea-Portoghese-e-alle-isole-S.-Thomé,-Annobon::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0539"
+    }
+   ]
+  },
+  "University-of-California-Publications-in-Entomology.-Volume-V.-1929-1932::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0716"
+    }
+   ]
+  },
+  "The-soldier-and-nymphal-forms-of-Kalotermes-(Calcaritermes)-nearcticus-Snyder::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0719"
+    }
+   ]
+  },
+  "Madagassische-Termiten::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0722"
+    }
+   ]
+  },
+  "Catalog-of-termites-(Isoptera)-of-the-world::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0733"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0734"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-130-(1956)::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0730"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-143-(1961-1962)::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0731"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Insects-&#38;-Lower-Invertebrates::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0739"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-1925::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0748"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-(1926)::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0742"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences,-Volume-15-(1925)::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0761"
+    }
+   ]
+  },
+  "Proceedings-of-the-Entomological-Society-of-Washington,-Volume-60-(1958)::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0762"
+    }
+   ]
+  },
+  "Redia,-Volume-1-(1903)::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0766"
+    }
+   ]
+  },
+  "Termites-(Isoptera)-from-the-Australian-Region::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0114"
+    }
+   ]
+  },
+  "A-collection-of-termites-from-the-Philippine-Islands::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0531"
+    }
+   ]
+  },
+  "Termiti-raccolte-da-L.-Fea-alla-Guinea-Portoghese-e-alle-isole-S.-Thomé,-Annobon::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0539"
+    }
+   ]
+  },
+  "The-soldier-and-nymphal-forms-of-Kalotermes-(Calcaritermes)-nearcticus-Snyder::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0719"
+    }
+   ]
+  },
+  "Madagassische-Termiten::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0722"
+    }
+   ]
+  },
+  "Catalog-of-termites-(Isoptera)-of-the-world::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0733"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-130-(1956)::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0730"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-143-(1961-1962)::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0731"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Insects-&#38;-Lower-Invertebrates::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0739"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-1925::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0748"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-(1926)::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0742"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences,-Volume-15-(1925)::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0761"
+    }
+   ]
+  },
+  "Proceedings-of-the-Entomological-Society-of-Washington,-Volume-60-(1958)::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0762"
+    }
+   ]
+  },
+  "Redia,-Volume-1-(1903)::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0766"
+    }
+   ]
+  },
+  "Termites-(Isoptera)-from-the-Australian-Region::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0114"
+    }
+   ]
+  },
+  "The-soldier-and-nymphal-forms-of-Kalotermes-(Calcaritermes)-nearcticus-Snyder::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0719"
+    }
+   ]
+  },
+  "Madagassische-Termiten::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0722"
+    }
+   ]
+  },
+  "Catalog-of-termites-(Isoptera)-of-the-world::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0733"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-130-(1956)::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0730"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-143-(1961-1962)::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0731"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Insects-&#38;-Lower-Invertebrates::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0739"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-1925::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0748"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-(1926)::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0742"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences,-Volume-15-(1925)::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0761"
+    }
+   ]
+  },
+  "Proceedings-of-the-Entomological-Society-of-Washington,-Volume-60-(1958)::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0762"
+    }
+   ]
+  },
+  "Madagassische-Termiten::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0722"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-130-(1956)::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0730"
+    }
+   ]
+  },
+  "Smithsonian-miscellaneous-collections.-Volume-143-(1961-1962)::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0731"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Insects-&#38;-Lower-Invertebrates::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0739"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-1925::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0748"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-(1926)::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0742"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences,-Volume-15-(1925)::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0761"
+    }
+   ]
+  },
+  "Proceedings-of-the-Entomological-Society-of-Washington,-Volume-60-(1958)::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0762"
+    }
+   ]
+  },
+  "Madagassische-Termiten::part-008": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0722"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-008": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-008": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-(1926)::part-008": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0742"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-008": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "Proceedings-of-the-Entomological-Society-of-Washington,-Volume-60-(1958)::part-008": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0762"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-009": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-009": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "Journal-of-the-Washington-Academy-of-Sciences-(1926)::part-009": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0742"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-009": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "Proceedings-of-the-Entomological-Society-of-Washington,-Volume-60-(1958)::part-009": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0762"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-010": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "Journal-of-the-Bombay-Natural-History-Society::part-010": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0744"
+    }
+   ]
+  },
+  "New-Termites-(Indian-Zoological-Memoirs-1947)::part-010": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0755"
+    }
+   ]
+  },
+  "Bulletin-of-Entomological-Research-1955-1956-Vol-46::part-011": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0736"
+    }
+   ]
+  },
+  "New records of the drywood termite, Incisitermes platycephalus (Light, 1933) (Isoptera, Kalotermitidae)::摘要": {
+   "reads": 1,
+   "last_read": "2026-12-20T01:31:45+08:00",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "focus": "taxonomy",
+     "source_id": "S0925"
     }
    ]
   }

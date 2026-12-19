@@ -1,10 +1,33 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角第 3 节长度约等于其后两节之和，外咽片（gula）狭窄，后足股节显著膨大。",
+    "与 K. jouteli 的区别在于外咽片狭窄及触角第 3 节较长。"
+   ],
+   "color": [
+    "体色与 K. schwarzi 相近；"
+   ],
+   "head": [
+    "与 K. schwarzi 的区别在于头部比例更宽，眼黑色且清晰，前胸背板更宽（宽大于长的两倍），前缘凹入较浅且两侧不如其圆钝；"
+   ],
+   "legs": [
+    "触角第 3 节长度约等于其后两节之和，外咽片（gula）狭窄，后足股节显著膨大。"
+   ],
+   "pronotum": [
+    "与 K. schwarzi 的区别在于头部比例更宽，眼黑色且清晰，前胸背板更宽（宽大于长的两倍），前缘凹入较浅且两侧不如其圆钝；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "neotermes",
  "latin": "Neotermes mona",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Nathan Banks (1919). Antillean Isoptera.",
+  "id": "S0920",
+  "locator": "Kalotermes mona, sp. nov., Soldier description (Mona Island, 21 February)"
+ },
+ "status": "ok",
  "zh": "莫纳新白蚁"
 }

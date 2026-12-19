@@ -1,10 +1,39 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 18 节。"
+   ],
+   "color": [
+    "头淡栗色，胸腹略深于头，翅肉桂褐色而脉较深。"
+   ],
+   "eyes": [
+    "复眼近球形。"
+   ],
+   "head": [
+    "头长大于宽，光滑具少数长毛；"
+   ],
+   "measurements": [
+    "头长大于宽，光滑具少数长毛；",
+    "量度（mm）：连翅长 18.00，无翅 8.50–9.00，至唇端头长 2.40，至唇基额缝 1.76，复眼最大径 0.51–0.54，前胸背板长 1.19–1.42、宽 2.05–2.25，前翅长 13.00、宽 4.40。"
+   ],
+   "pronotum": [
+    "前胸背板宽于头，前缘强凹，中部最宽，后缘波状。"
+   ],
+   "wings": [
+    "前翅径分脉向缘域发出 4 支。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "neotermes",
  "latin": "Neotermes samoanus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Melbourne: Council for Scientific and Industrial Research.",
+  "id": "S0114",
+  "locator": "Kalotermes (Neotermes) samoanus Holmgren, part-001.txt"
+ },
+ "status": "ok",
  "zh": "萨摩亚新白蚁"
 }

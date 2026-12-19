@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分子系统发育地位",
+   "heading_en": "Molecular phylogenetic placement",
+   "heading_es": "Posición filogenética molecular",
+   "paragraphs": [
+    {
+     "text": "根据 Jurado-Vargas 等（2025）研究，基于 COII 序列的贝叶斯推断与最大似然系统发育分析显示，前砂白蚁属（<i>Procryptotermes</i>）与堆砂白蚁属（<i>Cryptotermes</i>）聚为一支，进一步印证了二者之间密切的演化亲缘关系。",
+     "text_en": "According to Jurado-Vargas et al. (2025), Bayesian inference and maximum likelihood phylogenetic analyses based on COII sequences clustered <i>Procryptotermes</i> with <i>Cryptotermes</i>, corroborating previous findings of a close evolutionary relationship between the two genera.",
+     "text_es": "Según Jurado-Vargas et al. (2025), los análisis filogenéticos de inferencia bayesiana y máxima verosimilitud basados en secuencias COII agruparon a <i>Procryptotermes</i> con <i>Cryptotermes</i>, corroborando estudios previos sobre la estrecha relación evolutiva entre ambos géneros.",
+     "src": [
+      "S0697"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0697",
+   "citation": "Jurado-Vargas, C. M. A., Méndez-Montiel, J. T., Cruz-De León, J., García-Díaz, S. E., & Campos-Garcia, H. 2025. Morphological and molecular characterization of Proneotermes tacicuarensis sp. nov.: A new termite from central Mexico. Journal of Entomology and Zoology Studies 13(6): 175–183.",
+   "url": "https://doi.org/10.22271/j.ento.2025.v13.i6c.9646"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "消化道固氮菌与食粪行为",
@@ -30,6 +30,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "异名处理与南佛罗里达习性",
+   "heading_en": "Synonymy and South Florida habits",
+   "heading_es": "Sinonimia y hábitos en el sur de Florida",
+   "paragraphs": [
+    {
+     "text": "根据 Miller（1943）研究（同卷合刊所收 Miller 与 Miller 1943/1944 年关于南佛罗里达白蚁分布与习性的报告），A. E. Emerson 与第一作者在模式产地采得一系列渐变过渡的标本，其特征同时衔接栗色新白蚁（<i>Neotermes castaneus</i>）与此前 Snyder 列出的 <i>Neotermes angustoculus</i>，因此将后者视为栗色新白蚁（<i>Neotermes castaneus</i>）的异名。",
+     "text_en": "According to Miller (1943) (in the companion report by Miller and Miller in the same volume of <i>Proceedings of the Florida Academy of Sciences</i>, Vol. 6, Nos. 3–4, published January 1944), collections made by A. E. Emerson and E. M. Miller at the type locality produced a graded series merging the characters of <i>Neotermes angustoculus</i> and <i>Neotermes castaneus</i>, leading them to treat <i>Neotermes angustoculus</i> as synonymous with <i>Neotermes castaneus</i>.",
+     "text_es": "Según Miller (1943) (en el informe complementario de Miller y Miller publicado en el mismo volumen de <i>Proceedings of the Florida Academy of Sciences</i>, vol. 6, núms. 3–4, enero de 1944), las recolecciones realizadas por A. E. Emerson y E. M. Miller en la localidad tipo proporcionaron una serie gradual que unía los caracteres de <i>Neotermes angustoculus</i> y <i>Neotermes castaneus</i>, por lo que consideraron al primero sinónimo de <i>Neotermes castaneus</i>.",
+     "src": [
+      "S0719"
+     ]
+    },
+    {
+     "text": "根据 Miller（1943）研究，栗色新白蚁（<i>Neotermes castaneus</i>）为湿木栖息种类，常栖居活树中并利用树液获取水分；在佛罗里达州已知分布于东海岸珊瑚礁岛群、迈阿密地区及大沼泽地南部 Pine Crest 地区。在戴德县主要局限于发育良好的硬木树丛（hammocks），偶有侵害鳄梨树的记录，但最初定殖似乎是经由枝条基部已枯腐的木质部进入。",
+     "text_en": "According to Miller (1943), <i>Neotermes castaneus</i> is a damp-wood termite frequently inhabiting living trees and utilizing sap as a source of moisture. In Florida it is recorded from the east coast keys, the Miami area, and the Pine Crest area in the lower Everglades. In Dade County it appears confined to well-developed hammocks, with occasional infestations of avocado trees apparently initiated through dead, decayed wood at the base of branches.",
+     "text_es": "Según Miller (1943), <i>Neotermes castaneus</i> es una termita de madera húmeda que habita con frecuencia en árboles vivos y utiliza la savia como fuente de humedad. En Florida se conoce de los cayos de la costa este, el área de Miami y la zona de Pine Crest en el bajo Everglades. En el condado de Dade parece restringida a hammocks bien desarrollados, con infestaciones ocasionales en árboles de aguacate iniciadas aparentemente a través de madera muerta y descompuesta en la base de las ramas.",
+     "src": [
+      "S0719"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +64,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0719",
+   "citation": "Miller, E. M. & Miller, D. B. 1943 [1944]. A preliminary study on the distribution and habits of South Florida termites. Proceedings of the Florida Academy of Sciences, 6(3–4): 101–107 (bound with Miller, E. M. 1943).",
+   "url": "https://archive.org/details/proceedingsof67194344flor"
   }
  ],
  "originals": []

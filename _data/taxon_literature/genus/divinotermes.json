@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,12 +15,40 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新属建立与属征",
+   "heading_en": "Establishment and generic diagnosis",
+   "heading_es": "Establecimiento y diagnosis del género",
+   "paragraphs": [
+    {
+     "text": "根据 Carrijo 与 Cancello（2011）研究，建立南美白蚁亚科（<i>Termitinae</i>）新属迪维努白蚁属（<i>Divinotermes</i>），属名致敬巴西白蚁学者 Divino Brandão，模式种为异颚迪维努白蚁（<i>Divinotermes allognathus</i>，原置于针刺白蚁属 <i>Spinitermes</i>）。本属包含 3 种（异颚迪维努白蚁 <i>Divinotermes allognathus</i>、小瘤迪维努白蚁 <i>Divinotermes tuberculatus</i> 与具指迪维努白蚁 <i>Divinotermes digitatus</i>），分布于巴西塞拉多（戈亚斯、马托格罗索、朗多尼亚、托坎廷斯与皮奥伊州）。该属隶属南美狭义 Termes 群，两对马氏管共基部着生于马氏管结节。",
+     "text_en": "According to Carrijo and Cancello (2011), the new South American Termitinae genus <i>Divinotermes</i> was established in honor of the Brazilian termitologist Divino Brandão, with <i>Divinotermes allognathus</i> (formerly placed in <i>Spinitermes</i>) as its type species. The genus comprises three species—<i>Divinotermes allognathus</i>, <i>Divinotermes tuberculatus</i>, and <i>Divinotermes digitatus</i>—distributed in the Brazilian Cerrado (Goiás, Mato Grosso, Rondônia, Tocantins, and Piauí states). It belongs to the South American <i>Termes</i>-group sensu stricto, characterized by two pairs of Malpighian tubules attached by a united base on a Malpighian nodule.",
+     "text_es": "Según Carrijo y Cancello (2011), el nuevo género sudamericano de Termitinae <i>Divinotermes</i> fue establecido en honor al termitólogo brasileño Divino Brandão, con <i>Divinotermes allognathus</i> (anteriormente ubicado en <i>Spinitermes</i>) como especie tipo. El género comprende tres especies—<i>Divinotermes allognathus</i>, <i>Divinotermes tuberculatus</i> y <i>Divinotermes digitatus</i>—distribuidas en el Cerrado brasileño (estados de Goiás, Mato Grosso, Rondônia, Tocantins y Piauí). Pertenece al grupo sudamericano <i>Termes</i> sensu stricto, caracterizado por dos pares de túbulos de Malpighi unidos basalmente en un nódulo.",
+     "src": [
+      "S0838"
+     ]
+    },
+    {
+     "text": "根据 Carrijo 与 Cancello（2011）研究，迪维努白蚁属（<i>Divinotermes</i>）的独特属征包括：兵蚁头壳两侧呈波形、后部加宽并具腹侧后隆起与背隆起，额突具 3 个小尖，上颚长而波状微不对称、具基部齿，胫节距式 2:3:2；兵蚁与工蚁前胸背板前叶高而窄，前缘具一列短刺（为本属独有），工蚁前胸背板侧缘具小突起；各品级消化管第一后肠节（P1）形成袢环后汇入 P3，肠瓣具 6 个均带长刺的垫，其中两侧 2 个垫呈分叉状。",
+     "text_en": "According to Carrijo and Cancello (2011), diagnostic features of <i>Divinotermes</i> include soldiers with sinuous head sides enlarged posteriorly, ventrolateral posterior lumps and dorsal lumps, a frontal projection with three small points, long sinuous and slightly asymmetrical mandibles with a basal tooth, and a 2:3:2 tibial spur formula. Both soldiers and workers have a high, narrow anterior pronotal lobe bearing a row of short spines along its margin (unique to the genus), and workers show small lateral pronotal projections. In all castes, P1 forms a loop before entering P3, and the enteric valve has six cushions armed with long spines, two of them forked.",
+     "text_es": "Según Carrijo y Cancello (2011), los caracteres diagnósticos de <i>Divinotermes</i> incluyen soldados con lados cefálicos sinuosos ensanchados posteriormente, protuberancias ventrolaterales posteriores y protuberancias dorsales, proyección frontal con tres puntas pequeñas, mandíbulas largas, sinuosas y ligeramente asimétricas con un diente basal, y fórmula de espolones tibiales 2:3:2. Tanto soldados como obreros poseen un lóbulo anterior pronotal alto y estrecho con una hilera de espinas cortas en su margen (exclusivo del género), y los obreros muestran pequeñas proyecciones laterales en el pronoto. En todas las castas, P1 forma un bucle antes de unirse a P3, y la válvula entérica posee seis cojinetes armados con largas espinas, dos de ellos bifurcados.",
+     "src": [
+      "S0838"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0838",
+   "citation": "Carrijo, T. F. & Cancello, E. M. 2011. Divinotermes (Isoptera, Termitidae, Termitinae), a new genus from South America. Sociobiology, 58(3): 537–556.",
+   "url": "https://carrijo.wdfiles.com/local--files/public/Carrijo%20%26%20Cancello.%202011.%20Divinotermes.pdf"
   }
  ]
 }

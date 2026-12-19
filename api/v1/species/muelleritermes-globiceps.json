@@ -72,39 +72,25 @@
  "isTypeSpecies": false,
  "latin": "Muelleritermes globiceps",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
     "antennae": [
-     "大型兵头宽而圆，近方形或略呈卵形，触角后无收缩（M. globiceps），M. fritzi 少数个体仅轻微收缩；"
+     "触角 13 节，第 4 节最小，第 5–12 节近等长。",
+     "触角窝后可见数个退化小眼。"
     ],
-    "head": [
-     "大型兵头宽而圆，近方形或略呈卵形，触角后无收缩（M. globiceps），M. fritzi 少数个体仅轻微收缩；",
-     "中型兵头卵形或略呈卵形。"
-    ]
-   },
-   "worker": {
-    "fontanelle": [
-     "头圆，触角 14 节，后唇基不膨大，囟不显。"
-    ],
-    "head": [
-     "头圆，触角 14 节，后唇基不膨大，囟不显。"
-    ],
-    "mandibles": [
-     "大型工蚁上颚有两式（Fontes, 1987 称为 narrow-gap 与 broad-gap）；"
+    "color": [
+     "头淡黄至橙黄色，鼻突始终较暗。"
     ]
    }
   },
-  "diagnosis": [
-   "本属可依兵蚁三型、且兵蚁头具一对退化单眼，与 Nasutitermitinae 其余各属区分；",
-   "该亚科中仅本属与 Velocitermes、Diversitermes 具三型兵蚁。"
-  ],
+  "diagnosis": [],
   "genus": "muelleritermes",
   "latin": "Muelleritermes globiceps",
   "source": {
-   "citation": "Oliveira, D. E.; Rocha, M. M.; Cancello, E. M. 2015. Muelleritermes: A new termite genus with two species from the Brazilian Atlantic Forest (Isoptera: Termitidae: Nasutitermitinae). Zootaxa 4012(2): 258–270. DOI: 10.11646/zootaxa.4012.2.2",
-   "id": "S0069",
-   "locator": "pp. 259–263，「Comparisons with other Nasutitermitinae genera」段；pp. 259–263，「Soldier」段；pp. 259–263，「Worker」段"
+   "citation": "Cancello E. M., Oliveira D. E. & Rocha M. M. 2014. Muelleritermes: A new termite genus with two species from Brazil. Zootaxa.",
+   "id": "S0908",
+   "locator": "GBIF 8547321"
   },
   "status": "ok",
   "zh": "球头米勒白蚁"

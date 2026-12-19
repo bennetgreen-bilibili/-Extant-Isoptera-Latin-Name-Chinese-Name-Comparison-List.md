@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "模式标本、量度与栖息生境",
+   "heading_en": "Type series, measurements, and habitat",
+   "heading_es": "Serie tipo, medidas y hábitat",
+   "paragraphs": [
+    {
+     "text": "根据 Collins（1977）研究，三头犬锐白蚁（<i>Phoxotermes cerberus</i>）是锐白蚁属（<i>Phoxotermes</i>）的模式种，模式产地为喀麦隆萨纳加-马里蒂姆省埃代阿-马里恩堡森林保护区（Edea-Marienberg Forest Reserve）蒂松戈湖（Lac Tissongo，3°36′N，9°47′E），采集时间为 1973 年 8 月。模式系列包括来自模式巢群的 1 头正模兵蚁、1 头副模兵蚁和 6 头工蚁，以及来自另外 7 个同地巢群的 12 头副模兵蚁和 45 头工蚁，均保藏于伦敦自然历史博物馆（BMNH）。兵蚁（13 头测量）头长 1.90–2.38 mm（均值 2.20 mm），头宽 1.56–1.67 mm（均值 1.61 mm），大颚长 1.01–1.12 mm（均值 1.098 mm），前胸背板宽 0.94–1.05 mm（均值 1.00 mm）；工蚁（10 头测量）头宽 1.01–1.062 mm（均值 1.044 mm），左大颚指数 1.37–1.56（均值 1.49），右大颚指数 1.88–2.42（均值 2.06）。",
+     "text_en": "According to Collins (1977), <i>Phoxotermes cerberus</i> is the type species of <i>Phoxotermes</i>, with its type locality at Lac Tissongo (3°36′N, 9°47′E) in the Edea-Marienberg Forest Reserve, Sanaga-Maritime, Cameroon, collected in August 1973. The type series comprises a holotype soldier, one paratype soldier, and six workers from the type colony, plus 12 paratype soldiers and 45 workers from seven additional colonies with the same data, all deposited in the Natural History Museum, London (BMNH). Measurements of 13 soldiers are: head length 1.90–2.38 mm (mean 2.20 mm), head width 1.56–1.67 mm (mean 1.61 mm), mandible length 1.01–1.12 mm (mean 1.098 mm), and pronotum width 0.94–1.05 mm (mean 1.00 mm). Measurements of 10 workers include head width 1.01–1.062 mm (mean 1.044 mm), left mandible index 1.37–1.56 (mean 1.49), and right mandible index 1.88–2.42 (mean 2.06).",
+     "text_es": "Según Collins (1977), <i>Phoxotermes cerberus</i> es la especie tipo de <i>Phoxotermes</i>, cuya localidad tipo es el lago Tissongo (3°36′N, 9°47′E) en la Reserva Forestal de Edea-Marienberg, Sanaga-Maritime, Camerún, recolectada en agosto de 1973. La serie tipo comprende un soldado holotipo, un soldado paratipo y seis obreras de la colonia tipo, además de 12 soldados paratipos y 45 obreras de otras siete colonias con los mismos datos, todos depositados en el Museo de Historia Natural de Londres (BMNH). Las medidas de 13 soldados son: longitud cefálica 1.90–2.38 mm (media 2.20 mm), anchura cefálica 1.56–1.67 mm (media 1.61 mm), longitud mandibular 1.01–1.12 mm (media 1.098 mm) y anchura del pronoto 0.94–1.05 mm (media 1.00 mm). Las medidas de 10 obreras incluyen anchura cefálica 1.01–1.062 mm (media 1.044 mm), índice mandibular izquierdo 1.37–1.56 (media 1.49) e índice mandibular derecho 1.88–2.42 (media 2.06).",
+     "src": [
+      "S0841"
+     ]
+    },
+    {
+     "text": "根据 Collins（1977）研究，三头犬锐白蚁（<i>Phoxotermes cerberus</i>）的 8 组标本均采集于蒂松戈湖（Lac Tissongo）岸边 1.4 公顷原始雨林内倾倒且已腐朽的方白蚁属（<i>Cubitermes</i>）废弃蚁丘中，其中 1 组来自 <i>Cubitermes gaigei</i>（该种在方白蚁属内）蚁丘、1 组来自 <i>Cubitermes heghi</i> 蚁丘、7 组来自 <i>Cubitermes fungifaber</i> 蚁丘（原文如此，合计列出 9 次巢丘记录），这些蚁丘均已失去原建巢物种。采集的巢群中同时存在未成熟繁殖蚁。",
+     "text_en": "According to Collins (1977), all eight collections of <i>Phoxotermes cerberus</i> were taken within a 1.4 ha area of primary rainforest on the shores of Lac Tissongo from fallen, decayed mounds of <i>Cubitermes</i> lacking their original building species; the paper lists one collection from a mound of <i>Cubitermes gaigei</i>, one from <i>Cubitermes heghi</i>, and seven from <i>Cubitermes fungifaber</i> (as printed in the source text). Immature reproductives were also present in the collected series.",
+     "text_es": "Según Collins (1977), las ocho recolecciones de <i>Phoxotermes cerberus</i> se obtuvieron dentro de un área de 1.4 ha de selva primaria a orillas del lago Tissongo a partir de montículos caídos y en descomposición de <i>Cubitermes</i> ya desprovistos de su especie constructora original; el artículo indica una recolección de un montículo de <i>Cubitermes gaigei</i>, una de <i>Cubitermes heghi</i> y siete de <i>Cubitermes fungifaber</i> (tal como aparece impreso en el texto fuente). También se encontraron reproductivos inmaduros en las series recolectadas.",
+     "src": [
+      "S0841"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0841",
+   "citation": "Collins, N. M. 1977. Two new termites (Isoptera) from the United Republic of Cameroon. Systematic Entomology, 2: 95–104.",
+   "url": "https://doi.org/10.1111/j.1365-3113.1977.tb00364.x"
+  }
+ ]
+}

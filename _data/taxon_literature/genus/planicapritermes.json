@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类位置与属征",
+   "heading_en": "Systematic position and generic characters",
+   "heading_es": "Posición sistemática y caracteres genéricos",
+   "paragraphs": [
+    {
+     "text": "根据 Almeida-Azevedo 等（2021）研究，平扭白蚁属（<i>Planicapritermes</i>）为南美特有属，由 Emerson 于 1949 年（载 Snyder 名录）建立以容纳平头平扭白蚁（<i>Planicapritermes planiceps</i>）；该研究当时将本属置于白蚁亚科（<i>Termitinae</i>，广义），本站现置于新扭白蚁亚科（<i>Neocapritermitinae</i>）。目前属内包含平头平扭白蚁（<i>Planicapritermes planiceps</i>）与长唇平扭白蚁（<i>Planicapritermes longilabrum</i>）2 个现存名义种。平扭白蚁属（<i>Planicapritermes</i>）与新扭白蚁属（<i>Neocapritermes</i>）互为姐妹群，但兵蚁左颚在近端三分之一处的弯角小于 90°（新扭白蚁属大于 90°），且头壳背腹扁平。两已知种的工蚁均具有两对马氏管在混合段同一位置插入的特征。",
+     "text_en": "According to Almeida-Azevedo et al. (2021), the South American endemic genus <i>Planicapritermes</i> was erected by Emerson (in Snyder, 1949) for <i>Planicapritermes planiceps</i>; the study placed the genus in Termitinae (sensu lato), whereas this site currently places it in Neocapritermitinae. The genus comprises two extant nominal species: <i>Planicapritermes planiceps</i> and <i>Planicapritermes longilabrum</i>. <i>Planicapritermes</i> is sister to <i>Neocapritermes</i>, but its soldiers have a dorsoventrally flattened head capsule and a left mandible forming an angle of less than 90° at the proximal third (versus over 90° in <i>Neocapritermes</i>). Workers of both species share two pairs of Malpighian tubules inserted at the same point on the mixed segment.",
+     "text_es": "Según Almeida-Azevedo et al. (2021), el género endémico sudamericano <i>Planicapritermes</i> fue establecido por Emerson (en Snyder, 1949) para alojar a <i>Planicapritermes planiceps</i>; dicho estudio lo situaba en Termitinae (sensu lato), mientras que este sitio lo ubica actualmente en Neocapritermitinae. El género incluye dos especies nominales actuales: <i>Planicapritermes planiceps</i> y <i>Planicapritermes longilabrum</i>. <i>Planicapritermes</i> es grupo hermano de <i>Neocapritermes</i>, pero sus soldados presentan la cápsula cefálica aplanada dorsoventralmente y la mandíbula izquierda formando un ángulo inferior a 90° en el tercio proximal (frente a más de 90° en <i>Neocapritermes</i>). Los obreros de ambas especies comparten dos pares de túbulos de Malpighi insertados en el mismo punto del segmento mixto.",
+     "src": [
+      "S0849"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0849",
+   "citation": "Almeida-Azevedo, R., Azevedo, R. A., Sobral, R. & Morais, J. W. 2021. First description of the worker of Planicapritermes longilabrum with notes on the nest of Planicapritermes planiceps (Blattaria: Isoptera: Termitidae). Acta Amazonica, 51(1): 63–66.",
+   "url": "https://doi.org/10.1590/1809-4392202000841"
   }
  ]
 }

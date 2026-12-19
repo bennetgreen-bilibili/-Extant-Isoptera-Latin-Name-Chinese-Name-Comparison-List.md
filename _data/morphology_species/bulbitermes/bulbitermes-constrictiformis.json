@@ -1,0 +1,21 @@
+{
+  "zh_name": "缢形瓢白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Bulbitermes constrictiformis (Holmgren) (key to imagoes and soldiers)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（有翅成虫）",
+      "text": "量度（据 Holmgren 1914，mm）：复眼径 0.39，眼距头下缘 0.09；单眼长 0.15、宽 0.12、距眼 0.10；前胸背板长 0.76–0.83、宽 1.32–1.37。"
+    },
+    {
+      "label": "鉴别特征（兵蚁）",
+      "text": "鼻圆柱形，基部较粗，无基部隆起，背面轮廓凹。触角 13 节，第 3 节与第 2 节等长、为第 4 节之 1.5 倍。前胸背板长 0.23，宽 0.52–0.53 mm。"
+    }
+  ]
+}

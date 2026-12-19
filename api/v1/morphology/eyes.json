@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1189,
+ "count": 1214,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -331,6 +331,17 @@
     "alate"
    ],
    "g": "amitermes",
+   "l": "Amitermes bandeirai",
+   "s": "amitermes-bandeirai",
+   "t": "复眼小而卵圆（最大径 0.18–0.20 mm），距头腹缘小于其径之半；单眼小而短卵圆，距复眼至少为其长径。",
+   "z": "班代拉弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
    "l": "Amitermes beaumonti",
    "s": "amitermes-beaumonti",
    "t": "囟不明显，为两复眼之间凹陷中的一条线状裂缝。复眼黑色、大、近圆、突出，很靠近头侧缘。单眼长，较深地陷于头内（上缘明显外悬），与复眼的距离等于其短径。",
@@ -467,6 +478,17 @@
    "s": "amitermes-insolitus",
    "t": "单眼宽椭圆，距眼远小于其长径；囟长椭圆，宽约长 2 倍，向前收窄，几乎与单眼等长，具不清前延。",
    "z": "异常弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes loennbergianus",
+   "s": "amitermes-loennbergianus",
+   "t": "囟卵圆形、常向前具狭小延伸，小于单眼，位置略在复眼后缘连线之前（东非弓白蚁属中唯一如此的种）。复眼长约等后唇基；单眼大而宽卵形，距复眼约自身宽度；",
+   "z": "伦伯格弓白蚁"
   },
   {
    "b": "species",
@@ -1807,17 +1829,6 @@
    "z": "比森双裂白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "bifiditermes",
-   "l": "Bifiditermes durbanensis",
-   "s": "bifiditermes-durbanensis",
-   "t": "眼径 0.37–0.64 mm，单眼通常接触复眼；",
-   "z": "德班双裂白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "alate"
@@ -1838,17 +1849,6 @@
    "s": "bifiditermes-jeannelanus",
    "t": "眼径 0.37–0.64 mm，单眼通常接触复眼；",
    "z": "让内尔双裂白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "bifiditermes",
-   "l": "Bifiditermes madagascariensis",
-   "s": "bifiditermes-madagascariensis",
-   "t": "眼径 0.37–0.64 mm，单眼通常接触复眼；",
-   "z": "马达加斯加双裂白蚁"
   },
   {
    "b": "genus",
@@ -2227,17 +2227,6 @@
    "s": "constrictotermes-cavifrons",
    "t": "囟呈缝状，端部分叉，与单眼等长。复眼大而突出，接近头下缘；单眼大而突出，与复眼相距约其自身长度。",
    "z": "凹额缩白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "constrictotermes",
-   "l": "Constrictotermes cyphergaster",
-   "s": "constrictotermes-cyphergaster",
-   "t": "复眼位于头侧，相对小、强烈突出；",
-   "z": "弯肠缩白蚁"
   },
   {
    "b": "genus",
@@ -2660,6 +2649,17 @@
    "s": "crenetermes-mixtus",
    "t": "复眼小，突出。单眼与复眼相距约其直径。",
    "z": "混杂刻痕白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes abruptus",
+   "s": "cryptotermes-abruptus",
+   "t": "复眼卵形，近触角窝处扁平；单眼白色卵形，贴靠复眼。",
+   "z": "陡额堆砂白蚁"
   },
   {
    "b": "species",
@@ -3700,14 +3700,14 @@
    "z": "入侵镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "worker"
+    "alate"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes magnificus",
    "s": "drepanotermes-magnificus",
-   "t": "单眼有痕迹。",
+   "t": "复眼中大，颇突出；单眼大、卵形，距复眼内缘近等于单眼长；",
    "z": "巨大镰白蚁"
   },
   {
@@ -4482,6 +4482,18 @@
    "s": "glyptotermes-chinpingensis",
    "t": "单眼很小，位于复眼的正背方，彼此靠近而不接触；复眼椭圆形。",
    "z": "金平树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes chiraharitae",
+   "s": "glyptotermes-chiraharitae",
+   "t": "眼斑存在，单眼不显。复眼黑色、卵形；单眼小、卵形、半透明，与复眼相接。",
+   "z": "常绿树白蚁"
   },
   {
    "b": "species",
@@ -5345,14 +5357,14 @@
    "z": "凸背异白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "heterotermes",
    "l": "Heterotermes crinitus",
    "s": "heterotermes-crinitus",
-   "t": "复眼小而平；单眼位于头前方、眼前；复眼平，眼前方有小单眼。",
+   "t": "长卵圆形，复眼上方隆起成驼峰状；复眼中等大，前缘略直；单眼极不明显，呈靠近复眼的浅点。",
    "z": "密毛异白蚁"
   },
   {
@@ -5427,17 +5439,6 @@
     "alate"
    ],
    "g": "heterotermes",
-   "l": "Heterotermes omanae",
-   "s": "heterotermes-omanae",
-   "t": "复眼小而平；单眼位于头前方、眼前；复眼平，眼前方有小单眼。",
-   "z": "阿曼异白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "heterotermes",
    "l": "Heterotermes pamatatensis",
    "s": "heterotermes-pamatatensis",
    "t": "复眼小而平；单眼位于头前方、眼前；复眼平，眼前方有小单眼。",
@@ -5455,14 +5456,14 @@
    "z": "奇异异白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "heterotermes",
    "l": "Heterotermes perfidus",
    "s": "heterotermes-perfidus",
-   "t": "复眼小而平；单眼位于头前方、眼前；复眼平，眼前方有小单眼。",
+   "t": "囟不明显，位于复眼后缘水平。复眼三角形。单眼小、卵形，距复眼约为其长径。",
    "z": "危险异白蚁"
   },
   {
@@ -5807,6 +5808,17 @@
     "alate"
    ],
    "g": "incisitermes",
+   "l": "Incisitermes incisus",
+   "s": "incisitermes-incisus",
+   "t": "复眼黑色，微突出。",
+   "z": "切割楹白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "incisitermes",
    "l": "Incisitermes lisae",
    "s": "incisitermes-lisae",
    "t": "复眼对本属而言很小，中度突出，略长，沿触角窝近直。单眼小、卵形，与复眼相接。",
@@ -5855,6 +5867,17 @@
    "s": "incisitermes-minor",
    "t": "复眼近圆，突出；单眼略圆，不与复眼接触。",
    "z": "小楹白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "incisitermes",
+   "l": "Incisitermes nishimurai",
+   "s": "incisitermes-nishimurai",
+   "t": "复眼相对小而微突出，呈明显亚三角形；单眼小、椭圆形，近触及复眼。",
+   "z": "西村楹白蚁"
   },
   {
    "b": "species",
@@ -5965,6 +5988,17 @@
    "s": "indotermes-yunnanensis",
    "t": "复眼很小，囟明显；",
    "z": "云南印白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "inquilinitermes",
+   "l": "Inquilinitermes inquilinus",
+   "s": "inquilinitermes-inquilinus",
+   "t": "囟裂缝状，等于或略长于单眼。复眼中等大、突出，距头下缘约为其直径的 3/4；单眼小，距复眼约为其长度的 3/4。",
+   "z": "旅居客白蚁"
   },
   {
    "b": "species",
@@ -6160,6 +6194,17 @@
     "alate"
    ],
    "g": "kalotermes",
+   "l": "Kalotermes brouni",
+   "s": "kalotermes-brouni",
+   "t": "复眼 0.25×0.29 mm；单眼与复眼接触。",
+   "z": "布龙木白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "kalotermes",
    "l": "Kalotermes convexus",
    "s": "kalotermes-convexus",
    "t": "复眼小（径 0.22 × 0.25）。单眼小，靠近复眼但不接触。",
@@ -6236,26 +6281,15 @@
    "z": "短唇厚唇白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "labiotermes",
    "l": "Labiotermes emersoni",
    "s": "labiotermes-emersoni",
-   "t": "单眼大，与复眼很靠近。",
+   "t": "复眼卵圆、中等大，距头下缘约为其径 1/5；单眼小、椭圆形，小于触角窝；",
    "z": "埃默森厚唇白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "labiotermes",
-   "l": "Labiotermes guasu",
-   "s": "labiotermes-guasu",
-   "t": "单眼大，与复眼很靠近。",
-   "z": "大厚唇白蚁"
   },
   {
    "b": "species",
@@ -6267,28 +6301,6 @@
    "s": "labiotermes-labralis",
    "t": "复眼很大，突出，极接近头下缘。单眼大（长 0.94 mm），距复眼 0.24 mm。复眼径 0.732—0.77；",
    "z": "细唇厚唇白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "labiotermes",
-   "l": "Labiotermes leptothrix",
-   "s": "labiotermes-leptothrix",
-   "t": "单眼大，与复眼很靠近。",
-   "z": "纤毛厚唇白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "labiotermes",
-   "l": "Labiotermes oreadicus",
-   "s": "labiotermes-oreadicus",
-   "t": "单眼大，与复眼很靠近。",
-   "z": "山神厚唇白蚁"
   },
   {
    "b": "species",
@@ -7395,6 +7407,17 @@
     "alate"
    ],
    "g": "microtermes",
+   "l": "Microtermes dubius",
+   "s": "microtermes-dubius",
+   "t": "单眼小，近圆形（5:6），距复眼约 2/6 长径；前胸背板近等宽于头连复眼（20:21），中后胸背板后缘明显呈角状凹入。",
+   "z": "疑问小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
    "l": "Microtermes etiolatus",
    "s": "microtermes-etiolatus",
    "t": "复眼上方刚毛多，眼后少，均不超出复眼隆起；头盖缝的分叉不接触单眼，主干不完整。复眼与单眼卵形，单眼不接触复眼；",
@@ -8022,6 +8045,17 @@
     "alate"
    ],
    "g": "nasutitermes",
+   "l": "Nasutitermes lividus",
+   "s": "nasutitermes-lividus",
+   "t": "单眼比例大得多、接近复眼、斜置且拉长；",
+   "z": "青色象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
    "l": "Nasutitermes llinquipatensis",
    "s": "nasutitermes-llinquipatensis",
    "t": "复眼中等大，略向背方位移；单眼正圆、强突出，较贴近复眼；",
@@ -8209,10 +8243,32 @@
     "alate"
    ],
    "g": "nasutitermes",
+   "l": "Nasutitermes proatripennis",
+   "s": "nasutitermes-proatripennis",
+   "t": "单眼近圆形，距复眼等于或略小于其短径（0.10–0.13 mm）。",
+   "z": "似黑翅象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
    "l": "Nasutitermes regularis",
    "s": "nasutitermes-regularis",
    "t": "单眼与复眼相距一个眼径。",
    "z": "规律象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes rippertii",
+   "s": "nasutitermes-rippertii",
+   "t": "单眼距复眼较近。",
+   "z": "里珀特象白蚁"
   },
   {
    "b": "species",
@@ -8568,6 +8624,17 @@
     "alate"
    ],
    "g": "neotermes",
+   "l": "Neotermes camerunensis",
+   "s": "neotermes-camerunensis",
+   "t": "单眼大而卵圆，紧贴复眼上方。",
+   "z": "喀麦隆新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
    "l": "Neotermes chilensis",
    "s": "neotermes-chilensis",
    "t": "复眼背前缘平直；单眼黄橙、肾形，紧贴复眼边缘。",
@@ -8670,6 +8737,17 @@
     "alate"
    ],
    "g": "neotermes",
+   "l": "Neotermes ferrugineus",
+   "s": "neotermes-ferrugineus",
+   "t": "复眼较小不突出；单眼小而卵圆，略斜，紧贴复眼。",
+   "z": "锈色新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
    "l": "Neotermes firmus",
    "s": "neotermes-firmus",
    "t": "复眼大，直径约 0.5 毫米，约等于复眼与头下缘之间纵带的 3 倍宽；单眼卵形，直径约为复眼的 1/3，紧靠复眼。",
@@ -8686,6 +8764,17 @@
    "s": "neotermes-fletcheri",
    "t": "复眼发白，卵形，最大直径 0.20—0.30 mm，与触角相距超过一个长径。头囊近圆形，含复眼宽略大于长至上颚基（长 1.30—1.48、宽 1.55—1.70 mm）；复眼中等大小（最大直径 0.45—0.55 mm），近圆形。单眼卵形，半透明，接触复眼，最大直径 0.17—0.25 mm。前胸背板近长方形，几乎与含复眼的头等宽（长 0.90—0.99、宽 1.57—1.70 mm）；",
    "z": "弗莱彻新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes fulvescens",
+   "s": "neotermes-fulvescens",
+   "t": "单眼卵圆形，紧贴复眼。",
+   "z": "金黄新白蚁"
   },
   {
    "b": "species",
@@ -8718,10 +8807,43 @@
     "alate"
    ],
    "g": "neotermes",
+   "l": "Neotermes hirtellus",
+   "s": "neotermes-hirtellus",
+   "t": "单眼卵圆形，紧贴复眼。",
+   "z": "粗毛新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
    "l": "Neotermes holmgreni",
    "s": "neotermes-holmgreni",
    "t": "复眼大，距头下缘略小于其宽度（0.19 mm）；单眼很靠近复眼，卵形。",
    "z": "霍姆格伦新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes insularis",
+   "s": "neotermes-insularis",
+   "t": "复眼与单眼均大（眼最大径 0.55–0.73 mm）。",
+   "z": "岛生新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes jouteli",
+   "s": "neotermes-jouteli",
+   "t": "复眼着色（紫、灰或烟黑）。",
+   "z": "茹泰尔新白蚁"
   },
   {
    "b": "species",
@@ -8877,6 +8999,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes modestus",
+   "s": "neotermes-modestus",
+   "t": "复眼小而黑。",
+   "z": "适度新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "neotermes",
@@ -8974,6 +9107,29 @@
     "alate"
    ],
    "g": "neotermes",
+   "l": "Neotermes samoanus",
+   "s": "neotermes-samoanus",
+   "t": "复眼近球形。",
+   "z": "萨摩亚新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes schultzei",
+   "s": "neotermes-schultzei",
+   "t": "复眼呈明显浅斑。复眼中等大、微突出；单眼较大，几乎触及复眼。",
+   "z": "舒尔茨新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
    "l": "Neotermes sepulvillus",
    "s": "neotermes-sepulvillus",
    "t": "触角 18 节，复眼相当大，黑色，距头下缘 0.22 mm。单眼相当大，与复眼相接。复眼直径 0.55 mm；",
@@ -9004,6 +9160,28 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes sjostedti",
+   "s": "neotermes-sjostedti",
+   "t": "复眼较大而突出；单眼颇大且极近复眼。",
+   "z": "舍斯泰特新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes sugioi",
+   "s": "neotermes-sugioi",
+   "t": "复眼黑色，单眼半透明；复眼侧视近圆、紧邻触角基；单眼卵圆、紧邻复眼。",
+   "z": "杉尾新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "neotermes",
@@ -9011,6 +9189,17 @@
    "s": "neotermes-venkateshwara",
    "t": "单眼小，白色点状，位于 Y 形缝侧臂末端。",
    "z": "文卡特斯沃拉新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes wagneri",
+   "s": "neotermes-wagneri",
+   "t": "具相对较大的微色素复眼。",
+   "z": "瓦格纳新白蚁"
   },
   {
    "b": "genus",
@@ -9101,14 +9290,14 @@
    "z": "近净白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "nitiditermes",
    "l": "Nitiditermes sankurensis",
    "s": "nitiditermes-sankurensis",
-   "t": "头顶在单眼之间平缓均匀地凸起；复眼较平、中等大小，距头下缘略小于其直径的三分之一。",
+   "t": "复眼较小而突出。单眼长 0.15 mm，距复眼 0.11 mm，侧向。",
    "z": "桑库鲁净白蚁"
   },
   {
@@ -9183,6 +9372,28 @@
     "alate"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes angustatus",
+   "s": "odontotermes-angustatus",
+   "t": "头相对很小，复眼间宽 2.4 mm；复眼异常小，微突出；单眼距复眼远大于其直径，两单眼间横过一平嵴。",
+   "z": "细窄土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes apollo",
+   "s": "odontotermes-apollo",
+   "t": "复眼圆形且较小，单眼宽卵形，距复眼约 1 个直径。",
+   "z": "阿波罗土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes aquaticus",
    "s": "odontotermes-aquaticus",
    "t": "单眼远离复眼；",
@@ -9198,6 +9409,28 @@
    "s": "odontotermes-assmuthi",
    "t": "距复眼远，超过其长径。",
    "z": "阿斯穆斯土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes badius",
+   "s": "odontotermes-badius",
+   "t": "两单眼间具低平脊。复眼近圆形、较小、微突出；单眼大、卵形，距复眼大于其直径。",
+   "z": "栗色土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes badius badius",
+   "s": "odontotermes-badius-badius",
+   "t": "两单眼间具低平脊。复眼近圆形、较小、微突出；单眼大、卵形，距复眼大于其直径。",
+   "z": "指名亚种"
   },
   {
    "b": "species",
@@ -9238,6 +9471,17 @@
     "alate"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes bogoriensis",
+   "s": "odontotermes-bogoriensis",
+   "t": "复眼较 *O. javanicus* 更隆起突出；单眼较大，距复眼约等于其长径；",
+   "z": "茂物土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes brunneus",
    "s": "odontotermes-brunneus",
    "t": "复眼中等大、近圆形（最大直径 0.65–0.70、最小直径 0.63–0.65 mm）。单眼卵形（长径 0.30–0.35、短径 0.18–0.20 mm），与复眼间距约为长径之半或略小于短径。",
@@ -9253,6 +9497,17 @@
    "s": "odontotermes-buchholzi",
    "t": "单眼间具一相当明显的脊，脊前方的额略斜扁；复眼相当大，圆；单眼宽卵形，与复眼相距最多为其直径之长，通常更近，其斜内侧有一小凹；",
    "z": "巴克霍尔兹土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes capensis",
+   "s": "odontotermes-capensis",
+   "t": "单眼距复眼甚远，眼与头下缘间距宽于单眼。",
+   "z": "好望角土白蚁"
   },
   {
    "b": "species",
@@ -9404,6 +9659,17 @@
     "alate"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes hageni",
+   "s": "odontotermes-hageni",
+   "t": "复眼中大、微突出；单眼大，距复眼略大于其半径。",
+   "z": "哈根土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes hainanensis",
    "s": "odontotermes-hainanensis",
    "t": "单眼与复眼相距甚远，二者间距明显大于单眼自身的长度。",
@@ -9437,10 +9703,32 @@
     "alate"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes indrapurensis",
+   "s": "odontotermes-indrapurensis",
+   "t": "复眼较小、突出；单眼较大，距复眼略大于 1 个直径；",
+   "z": "因德拉普拉土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes javanicus",
    "s": "odontotermes-javanicus",
    "t": "复眼中等大，略微突出。单眼（略）侧向，与复眼相距约一个单眼直径。",
    "z": "爪哇土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes javanicus javanicus",
+   "s": "odontotermes-javanicus-javanicus",
+   "t": "复眼中大略突出；单眼略侧向，距复眼约为其直径；",
+   "z": "指名亚种"
   },
   {
    "b": "species",
@@ -9452,6 +9740,28 @@
    "s": "odontotermes-kistneri",
    "t": "囟、复眼与单眼均缺。",
    "z": "基斯特纳土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes latericius",
+   "s": "odontotermes-latericius",
+   "t": "复眼小，近圆形，微突出；单眼卵圆形、较大，距复眼约为其长径。",
+   "z": "似砖土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes latericius latericius",
+   "s": "odontotermes-latericius-latericius",
+   "t": "复眼小，近圆形，微突出；单眼卵圆形、较大，距复眼约为其长径。",
+   "z": "指名亚种"
   },
   {
    "b": "species",
@@ -9555,6 +9865,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes silvestrii",
+   "s": "odontotermes-silvestrii",
+   "t": "单眼与复眼之间的距离长于单眼长径。",
+   "z": "西尔韦斯特里土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "odontotermes",
@@ -9584,6 +9905,17 @@
    "s": "odontotermes-terricola",
    "t": "复眼中等大，距下缘不很近。",
    "z": "地栖土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes vulgaris",
+   "s": "odontotermes-vulgaris",
+   "t": "复眼小、近圆；单眼小、宽卵形，相距远。",
+   "z": "常见土白蚁"
   },
   {
    "b": "species",
@@ -9819,14 +10151,14 @@
    "z": "沙明棒鼻白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "patawatermes",
    "l": "Patawatermes nigripunctatus",
    "s": "patawatermes-nigripunctatus",
-   "t": "复眼与单眼大。fontanelle 小至中等，位于复眼前缘水平。",
+   "t": "复眼较小（径 0.28 mm），距头下缘不甚近；单眼中等大，距复眼约为其自身长度。",
    "z": "黑点帕塔瓦白蚁"
   },
   {
@@ -10006,14 +10338,14 @@
    "z": "亚当森洞白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier"
    ],
    "g": "postelectrotermes",
    "l": "Postelectrotermes amplus",
    "s": "postelectrotermes-amplus",
-   "t": "单眼接触复眼或距眼 0.01–0.04 mm；",
+   "t": "复眼清晰可见。",
    "z": "大后琥珀白蚁"
   },
   {
@@ -10385,17 +10717,6 @@
    "z": "拉帕前砂白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "procryptotermes",
-   "l": "Procryptotermes speiseri",
-   "s": "procryptotermes-speiseri",
-   "t": "眼小，径 0.34–0.39 mm，单眼接触复眼；",
-   "z": "斯派泽前砂白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "worker",
@@ -10512,17 +10833,6 @@
     "alate"
    ],
    "g": "prohamitermes",
-   "l": "Prohamitermes hosei hosei",
-   "s": "prohamitermes-hosei-hosei",
-   "t": "复眼相当大，平凸，不突出；单眼与额面同高（内缘不隆起），与复眼距离小于其直径；",
-   "z": "指名亚种"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "prohamitermes",
    "l": "Prohamitermes hosei minor",
    "s": "prohamitermes-hosei-minor",
    "t": "复眼相当大，平凸，不突出；单眼与额面同高（内缘不隆起），与复眼距离小于其直径；",
@@ -10605,6 +10915,17 @@
    "s": "prorhinotermes-molinoi",
    "t": "囟明显、透明、近卵形斑点，位于单眼后缘一线。眼黑，近圆，大，突出，距头侧缘小于一个眼径，距头后缘稍小于两个眼径。单眼透明、近椭圆形、狭、端部尖，几乎触及眼，与眼成斜角，几乎与触角窝上缘平行。眼径 0.32；",
    "z": "莫利诺原鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "prorhinotermes",
+   "l": "Prorhinotermes oceanicus",
+   "s": "prorhinotermes-oceanicus",
+   "t": "单眼极小，靠近复眼；",
+   "z": "海洋原鼻白蚁"
   },
   {
    "b": "species",
@@ -10848,6 +11169,17 @@
    "s": "reticulitermes-ancyleus",
    "t": "单眼长径零点一毫米，单复眼间距零点零五毫米；",
    "z": "钩颚散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes arenincola",
+   "s": "reticulitermes-arenincola",
+   "t": "单眼距复眼小于其直径。",
+   "z": "沙栖散白蚁"
   },
   {
    "b": "species",
@@ -11169,6 +11501,28 @@
    "s": "reticulitermes-longipennis",
    "t": "复眼近圆，突出率百分之四，短径约与复眼至头下缘的距离相等。单眼长圆形，短径大于单复眼间距。",
    "z": "长翅散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes lucifugus",
+   "s": "reticulitermes-lucifugus",
+   "t": "复眼很小、低平；单眼接近复眼。",
+   "z": "暗黑散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes lucifugus lucifugus",
+   "s": "reticulitermes-lucifugus-lucifugus",
+   "t": "复眼很小、低平；单眼接近复眼。",
+   "z": "指名亚种"
   },
   {
    "b": "species",
@@ -11568,14 +11922,14 @@
    "z": "火山皱白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes araujoi",
    "s": "ruptitermes-araujoi",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
+   "t": "复眼圆而较小；单眼小、远离复眼；",
    "z": "阿劳若腹爆白蚁"
   },
   {
@@ -11590,114 +11944,48 @@
    "z": "树栖腹爆白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "ruptitermes",
-   "l": "Ruptitermes atyra",
-   "s": "ruptitermes-atyra",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
-   "z": "硬毛腹爆白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "ruptitermes",
-   "l": "Ruptitermes bandeirai",
-   "s": "ruptitermes-bandeirai",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
-   "z": "班代拉腹爆白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "ruptitermes",
-   "l": "Ruptitermes cangua",
-   "s": "ruptitermes-cangua",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
-   "z": "圆头腹爆白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes franciscoi",
    "s": "ruptitermes-franciscoi",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
+   "t": "复眼圆而较小；单眼中等大、远离复眼；",
    "z": "弗朗西斯科腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes kaapora",
    "s": "ruptitermes-kaapora",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
+   "t": "复眼圆而较小；单眼小、远离复眼；",
    "z": "林栖腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "worker"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes krishnai",
    "s": "ruptitermes-krishnai",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
+   "t": "退化单眼显著。",
    "z": "克里希纳腹爆白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "ruptitermes",
-   "l": "Ruptitermes maraca",
-   "s": "ruptitermes-maraca",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
-   "z": "马拉卡腹爆白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "ruptitermes",
-   "l": "Ruptitermes piliceps",
-   "s": "ruptitermes-piliceps",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
-   "z": "毛头腹爆白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes pitan",
    "s": "ruptitermes-pitan",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
+   "t": "复眼圆而较小；单眼中等大、远离复眼；",
    "z": "红头腹爆白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "ruptitermes",
-   "l": "Ruptitermes reconditus",
-   "s": "ruptitermes-reconditus",
-   "t": "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；",
-   "z": "隐匿腹爆白蚁"
   },
   {
    "b": "genus",
@@ -11810,6 +12098,17 @@
    "s": "schedorhinotermes-intermedius",
    "t": "单眼大、宽椭圆形，与复眼甚近。复眼最大直径 0.47—0.55；单眼长 0.14—0.18；",
    "z": "中间长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes makassarensis",
+   "s": "schedorhinotermes-makassarensis",
+   "t": "复眼强突出。单眼小、卵形，距复眼超过其长径。",
+   "z": "望加锡长鼻白蚁"
   },
   {
    "b": "species",
@@ -12121,17 +12420,6 @@
    "s": "stolotermes-queenslandicus",
    "t": "头远长于宽，于复眼处最宽，向基部略渐狭，两侧圆，后角圆，缝明显，前部皱；复眼不突出，宽大于长。头圆，近圆形，光亮，复眼间深凹；",
    "z": "昆士兰胄白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "stolotermes",
-   "l": "Stolotermes ruficeps",
-   "s": "stolotermes-ruficeps",
-   "t": "复眼中等大、卵形，前缘较直，距头下缘略多于其长度之半；",
-   "z": "红头胄白蚁"
   },
   {
    "b": "species",
@@ -12607,19 +12895,6 @@
     "alate"
    ],
    "g": "termes",
-   "l": "Termes atlanticus",
-   "s": "termes-atlanticus",
-   "t": "额腺孔与额腺始终存在，复眼始终以明亮斑点示意。复眼在触角后方呈明显的亮斑。复眼常略突出，或强突出。单眼与复眼多少分离，相当大，内缘略隆起，故略向侧方。",
-   "z": "大西洋白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker",
-    "alate"
-   ],
-   "g": "termes",
    "l": "Termes ayri",
    "s": "termes-ayri",
    "t": "额腺孔与额腺始终存在，复眼始终以明亮斑点示意。复眼在触角后方呈明显的亮斑。复眼常略突出，或强突出。单眼与复眼多少分离，相当大，内缘略隆起，故略向侧方。",
@@ -12684,19 +12959,6 @@
    "s": "termes-capensis",
    "t": "头很大，卵形、角质，无复眼；复眼很小，故复眼与头下缘之间的脊较宽，其宽度约等于单眼直径。前胸背板与含复眼的头等宽，半圆形。",
    "z": "好望角白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker",
-    "alate"
-   ],
-   "g": "termes",
-   "l": "Termes chocoensis",
-   "s": "termes-chocoensis",
-   "t": "额腺孔与额腺始终存在，复眼始终以明亮斑点示意。复眼在触角后方呈明显的亮斑。复眼常略突出，或强突出。单眼与复眼多少分离，相当大，内缘略隆起，故略向侧方。",
-   "z": "乔科白蚁"
   },
   {
    "b": "species",
@@ -12902,17 +13164,6 @@
     "alate"
    ],
    "g": "tonsuritermes",
-   "l": "Tonsuritermes mathewsi",
-   "s": "tonsuritermes-mathewsi",
-   "t": "后唇基与单眼之间、触角着生处上方有两个额斑，大于单眼；",
-   "z": "马修斯奇囟白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "tonsuritermes",
    "l": "Tonsuritermes tucki",
    "s": "tonsuritermes-tucki",
    "t": "后唇基与单眼之间、触角着生处上方有两个额斑，大于单眼；",
@@ -13110,6 +13361,28 @@
    "c": [
     "alate"
    ],
+   "g": "uncitermes",
+   "l": "Uncitermes teevani",
+   "s": "uncitermes-teevani",
+   "t": "复眼大而突出（径 0.65–0.67 mm），近头下缘；单眼大，卵圆，长 0.26 mm，距复眼约为其长。囟明显，小于单眼。",
+   "z": "蒂范弯钩白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "vaninitermes",
+   "l": "Vaninitermes ignotus",
+   "s": "vaninitermes-ignotus",
+   "t": "复眼极大、半球形突出并达头腹缘；单眼大而突出，背视肾形、侧视椭圆形，近触及复眼；",
+   "z": "忽视瓦宁白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
    "g": "velocitermes",
    "l": "Velocitermes beebei",
    "s": "velocitermes-beebei",
@@ -13150,14 +13423,14 @@
    "z": "少毛快白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "velocitermes",
    "l": "Velocitermes uniformis",
    "s": "velocitermes-uniformis",
-   "t": "复眼位于头侧、相对小、强烈凸出；",
+   "t": "复眼黑大（长径 0.35 mm）；单眼大而延长，距复眼小于其短径。",
    "z": "单型快白蚁"
   },
   {

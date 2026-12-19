@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "爪哇高地的土壤食性类群",
@@ -99,6 +99,36 @@
      "text_es": "El género se distribuye desde África, a través del sur y el sudeste de Asia, hasta Nueva Guinea, y Miller (1991) mencionó un único registro del norte de Queensland, Australia. Las mandíbulas de las obreras tienen los dientes apicales agrandados, el primero y el tercer diente marginal de la mandíbula izquierda están muy separados y el índice de la mandíbula izquierda de la obrera es 0,4–0,6. La válvula entérica de la obrera está bien desarrollada, con seis cojines ligeramente asimétricos que llevan numerosas espinas cortas que aparecen triangulares o punteadas al montarlas planas en el portaobjetos; también hay espinas menores entre los cojines, y dentro de P3 existe una extensa armadura de espinas de diversos tamaños."
     }
    ]
+  },
+  {
+   "heading": "东洋区与印度多样性",
+   "heading_en": "Oriental and Indian diversity",
+   "heading_es": "Diversidad oriental e india",
+   "paragraphs": [
+    {
+     "text": "根据 Basak 等（2026）研究，近扭白蚁属（<i>Pericapritermes</i>）在东洋区已知 24 种，其中印度记录有 10 种；该属隶属白蚁科（<i>Termitidae</i>）瘤白蚁亚科（<i>Mirocapritermitinae</i>），为土栖性的第 III 取食群白蚁，无一被列为害虫。",
+     "text_en": "According to Basak et al. (2026), <i>Pericapritermes</i> has 24 species reported from the Oriental region, of which 10 are known from India. Placed in Mirocapritermitinae (Termitidae), it comprises soil-dwelling termites in the Type III feeding group, none of which are classified as pest species.",
+     "text_es": "Según Basak et al. (2026), <i>Pericapritermes</i> cuenta con 24 especies registradas en la región oriental, de las cuales 10 se conocen en la India. Ubicado en Mirocapritermitinae (Termitidae), comprende termitas edáficas del grupo trófico III, ninguna de las cuales se clasifica como plaga.",
+     "src": [
+      "S0854"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分子系统发育",
+   "heading_en": "Molecular phylogeny",
+   "heading_es": "Filogenia molecular",
+   "paragraphs": [
+    {
+     "text": "根据 Liao 等（2018）研究，基于 13 个线粒体蛋白质编码基因（PCGs）核苷酸序列构建的最大似然系统发育树（以白蚁科（<i>Termitidae</i>）的大锯白蚁（<i>Microcerotermes crassus</i>）和祸根白蚁（<i>Termes fatalis</i>）作为外群）显示，所分析的近扭白蚁属（<i>Pericapritermes</i>）物种聚为同一单系支，其中长头近扭白蚁（<i>Pericapritermes dolichocephalus</i>）与多毛近扭白蚁（<i>Pericapritermes latignathus</i>）亲缘最近，并共同构成新渡户近扭白蚁（<i>Pericapritermes nitobei</i>）的姊妹群。",
+     "text_en": "According to Liao et al. (2018), a maximum-likelihood phylogenetic analysis using nucleotide sequences of all 13 mitochondrial protein-coding genes (with <i>Microcerotermes crassus</i> and <i>Termes fatalis</i> of <i>Termitidae</i> as outgroups) resolves the analyzed <i>Pericapritermes</i> species as a single clade. Within this clade, <i>Pericapritermes dolichocephalus</i> is closest to <i>Pericapritermes latignathus</i>, and together they form the sister group to <i>Pericapritermes nitobei</i>.",
+     "text_es": "Según Liao et al. (2018), un análisis filogenético de máxima verosimilitud basado en las secuencias nucleotídicas de los 13 genes codificantes de proteínas mitocondriales (con <i>Microcerotermes crassus</i> y <i>Termes fatalis</i> de <i>Termitidae</i> como grupos externos) resuelve a las especies analizadas de <i>Pericapritermes</i> en un único clado. Dentro de él, <i>Pericapritermes dolichocephalus</i> es la especie más cercana a <i>Pericapritermes latignathus</i>, y juntas constituyen el grupo hermano de <i>Pericapritermes nitobei</i>.",
+     "src": [
+      "S0752"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -120,6 +150,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0854",
+   "citation": "Basak, J., Roy, M., Das, S., & Rajmohana, K. 2026. First report of three Oriental endemic termite species under Termitidae (Blattodea, Isoptera) from India. Species 27: e28s3307.",
+   "url": ""
+  },
+  {
+   "id": "S0752",
+   "citation": "Liao, Y. et al. 2018. The complete mitochondrial genome of Pericapritermes nitobei (Isoptera: Termitidae). Mitochondrial DNA Part B.",
+   "url": "https://doi.org/10.1080/23802359.2018.1481793"
   }
  ],
  "originals": []

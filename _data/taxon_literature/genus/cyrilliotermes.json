@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级修订与异名整理",
@@ -61,6 +61,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新属建立与鉴别特征",
+   "heading_en": "Establishment and diagnostic characters",
+   "heading_es": "Establecimiento y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Fontes（1985）研究，壶头白蚁属（<i>Cyrilliotermes</i>）当时作为新热带区具上颚兵蚁的象白蚁亚科（Nasutitermitinae）新属建立，本站现置于白蚁科（Termitidae）聚白蚁亚科（Syntermitinae）。属名源自希腊语 kyrillion（细颈壶）。该属与曲白蚁属（<i>Curvitermes</i>）近缘，建属时包含 3 个新种（以原载组合 <i>Cyrilliotermes cupim</i> 为模式种）以及由曲白蚁属（<i>Curvitermes</i>）转入的缩鼻壶头白蚁（<i>Cyrilliotermes strictinasus</i>）和角头壶头白蚁（<i>Cyrilliotermes angulariceps</i>）。",
+     "text_en": "According to Fontes (1985), <i>Cyrilliotermes</i> was erected as a new Neotropical genus within the mandibulate-soldier group of Nasutitermitinae (currently placed in subfamily Syntermitinae on this site). The name derives from the Greek kyrillion (a narrow-necked jug). Closely related to <i>Curvitermes</i>, the genus originally included three new species (type species <i>Cyrilliotermes cupim</i>) plus <i>Cyrilliotermes strictinasus</i> and <i>Cyrilliotermes angulariceps</i> transferred from <i>Curvitermes</i>.",
+     "text_es": "Según Fontes (1985), <i>Cyrilliotermes</i> fue erigido como un nuevo género neotropical dentro del grupo de soldados mandibulados de Nasutitermitinae (actualmente ubicado en la subfamilia Syntermitinae en este sitio). El nombre procede del griego kyrillion (jarra de cuello estrecho). Estrechamente emparentado con <i>Curvitermes</i>, el género incluyó inicialmente tres especies nuevas (especie tipo <i>Cyrilliotermes cupim</i>) junto con <i>Cyrilliotermes strictinasus</i> y <i>Cyrilliotermes angulariceps</i> transferidas desde <i>Curvitermes</i>.",
+     "src": [
+      "S0754"
+     ]
+    },
+    {
+     "text": "根据 Fontes（1985）研究，壶头白蚁属（<i>Cyrilliotermes</i>）主要（或完全）栖居于其他白蚁建造的蚁丘内，取食土壤或寄主蚁丘中的有机残渣。兵蚁单型，额鼻细长呈圆筒状、明显超过上颚末端，顶端特征性膨大如啤酒瓶口环；后唇基不膨大、与头下缘呈约 45° 倾斜；触角 14 节，各胫节端距 2 枚。工蚁左上颚指数 2.24，端齿高度发达、远大于缘齿。",
+     "text_en": "According to Fontes (1985), species of <i>Cyrilliotermes</i> appear to inhabit mainly or exclusively mounds built by other termites, feeding on soil or organic residues in the host termitaria. The monomorphic soldier has a thin, cylindrical nose extending well beyond the mandibles with a characteristically dilated apex resembling the ring of a beer bottle, an uninflated postclypeus angled at about 45° to the ventral head margin, 14-article antennae, and two apical spurs on each tibia. The worker left mandible index is 2.24, with a greatly enlarged apical tooth.",
+     "text_es": "Según Fontes (1985), las especies de <i>Cyrilliotermes</i> parecen habitar principal o exclusivamente en montículos construidos por otras termitas, alimentándose de suelo o residuos orgánicos del termitero hospedero. El soldado monomórfico posee una nariz delgada y cilíndrica que sobrepasa ampliamente las mandíbulas y cuyo ápice está dilatado de forma característica como el anillo de una botella, posclípeo no inflado a unos 45° del margen ventral cefálico, antenas de 14 artejos y dos espolones apicales en cada tibia. El índice de la mandíbula izquierda de la obrera es 2,24, con el diente apical muy desarrollado.",
+     "src": [
+      "S0754"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +100,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0754",
+   "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical region (Isoptera, Termitidae). Revista Brasileira de Zoologia 3(1): 7–25.",
+   "url": "https://archive.org/details/new-genera-and-new-species-of-nasutitermitinae-1985"
   }
  ],
  "originals": []

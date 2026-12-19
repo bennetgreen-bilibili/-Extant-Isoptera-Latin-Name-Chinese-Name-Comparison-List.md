@@ -1,10 +1,27 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角第 3 节长为第 2 节的 2 倍；"
+   ],
+   "color": [
+    "腹部背面黄色。",
+    "头褐色，鼻突与头同色。"
+   ],
+   "measurements": [
+    "头长 1.63 mm；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "hospitalitermes",
  "latin": "Hospitalitermes flaviventris",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren N. 1913. Termitenstudien. 4. K. Sv. Vet.-Akad. Handl. 50(2): 1–276.",
+  "id": "S0089",
+  "locator": "key / part-003.txt, Eutermes (H.) flaviventris Wasm., S. 215"
+ },
+ "status": "ok",
  "zh": "黄腹须白蚁"
 }

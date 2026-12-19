@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与分布",
+   "heading_en": "Original description and distribution",
+   "heading_es": "Descripción original y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1933）研究，隐遁长鼻白蚁（<i>Schedorhinotermes seclusus</i>）最初作为中间长鼻白蚁（<i>Schedorhinotermes intermedius</i>）的亚种发表（当时置于鼻白蚁属 <i>Rhinotermes</i>，记为 <i>Rhinotermes intermedius seclusus</i>；本站现作为独立种置于长鼻白蚁属 <i>Schedorhinotermes</i>），模式标本保存于墨尔本国家博物馆（National Museum, Melbourne）。与指名型相比，本种有翅成虫翅更短（前翅长 10.50 mm、宽 3.50 mm）、头部更大（含眼宽 1.80–1.88 mm）；大兵蚁头部更大、侧缘更圆，左颚大齿与基部之间中点处总具 1 枚短钝齿，触角 17–18 节；小兵蚁全长 4.50–5.00 mm，头连上颚长 1.73–1.92 mm，外咽片较宽（0.31–0.33 mm），头部后部变窄。",
+     "text_en": "According to Hill (1933), <i>Schedorhinotermes seclusus</i> was originally described as a subspecies, <i>Rhinotermes intermedius seclusus</i> (now treated as a distinct species in <i>Schedorhinotermes</i> on this site), with types deposited in the National Museum, Melbourne. Compared with the typical form, its imago has shorter wings (forewing length 10.50 mm, width 3.50 mm) and a larger head (width with eyes 1.80–1.88 mm). The large soldier has a larger, more rounded head, a short blunt tooth midway between the large tooth and the base of the left mandible, and 17–18 antennal segments. The small soldier measures 4.50–5.00 mm in total length, 1.73–1.92 mm in head with mandibles, and 0.31–0.33 mm in minimum gula width, with the head narrowed posteriorly.",
+     "text_es": "Según Hill (1933), <i>Schedorhinotermes seclusus</i> se describió originalmente como subespecie, <i>Rhinotermes intermedius seclusus</i> (tratada actualmente como especie independiente en <i>Schedorhinotermes</i> en este sitio), con tipos depositados en el National Museum de Melbourne. En comparación con la forma típica, el imago presenta alas más cortas (ala anterior de 10,50 mm de largo por 3,50 mm de ancho) y cabeza más grande (ancho con ojos 1,80–1,88 mm). El soldado mayor tiene la cabeza más grande y redondeada, un diente corto y romo a mitad de camino entre el diente grande y la base de la mandíbula izquierda, y antenas de 17–18 segmentos. El soldado menor mide 4,50–5,00 mm de longitud total, 1,73–1,92 mm de cabeza con mandíbulas y 0,31–0,33 mm de ancho mínimo de la gula, con la cabeza estrechada posteriormente.",
+     "src": [
+      "S0693"
+     ]
+    },
+    {
+     "text": "根据 Hill（1933）研究，隐遁长鼻白蚁（<i>Schedorhinotermes seclusus</i>）记录于昆士兰州的巴宾达（Babinda）、因尼斯费尔（Innisfail）、埃尔阿里什（El Arish）、贾庞（Japoon）、梅林加（Meringa）、马兰达（Malanda）、邓克岛（Dunk Island）、棕榈岛（Palm Island）、凯恩斯（Cairns）等地。多数检视系列采自雨林中的腐木，亦有采自进口软木下方及活甘蔗种苗的记录；有翅成虫分别于 1 月 6 日（巴宾达）和 1 月 4 日（棕榈岛）采得。",
+     "text_en": "According to Hill (1933), <i>Schedorhinotermes seclusus</i> was recorded in Queensland from Babinda, Innisfail, El Arish, Japoon, Meringa, Malanda, Dunk Island, Palm Island, and Cairns (plus several doubtful localities represented only by dealated imagos). Most series came from rotten logs in rainforests, with additional records from beneath imported softwood on the ground and from living sugar-cane sets; alates were collected at Babinda on January 6 and on Palm Island on January 4.",
+     "text_es": "Según Hill (1933), <i>Schedorhinotermes seclusus</i> se registró en Queensland en Babinda, Innisfail, El Arish, Japoon, Meringa, Malanda, isla Dunk, isla Palm y Cairns (además de varias localidades dudosas representadas solo por imagos desalados). La mayoría de las series procedían de troncos podridos en selvas tropicales, con registros adicionales bajo madera blanda importada en el suelo y en esquejes vivos de caña de azúcar; los alados se recolectaron en Babinda el 6 de enero y en la isla Palm el 4 de enero.",
+     "src": [
+      "S0693"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0693",
+   "citation": "Hill, G. F. 1933. Australian Rhinotermes (Isoptera). Proceedings of the Royal Society of Victoria (New Series), 45(1): 1–17, Plates I–IV.",
+   "url": "https://doi.org/10.5281/zenodo.16464111"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "采集记录与有翅成虫补充描述",
+   "heading_en": "Collection record and alate description",
+   "heading_es": "Registro de colecta y descripción del alado",
+   "paragraphs": [
+    {
+     "text": "根据 Light（1930）研究，西尔韦斯特里弓白蚁（<i>Amitermes silvestrianus</i>）的唯一采集记录由 Termite Investigations Committee 的 G. B. Castle 采自美国加利福尼亚州 Coachella Valley 上端 Garnet 附近的 Whitewater River 干河床。后续 Light（1932）首次描述了该种的有翅成虫并对兵蚁作了简要重描述。",
+     "text_en": "According to Light (1930), the sole initial collection of <i>Amitermes silvestrianus</i> was made by G. B. Castle of the Termite Investigations Committee in the dry bed of the Whitewater River near Garnet in the upper Coachella Valley, California. Subsequently, Light (1932) described the alate caste for the first time and briefly redescribed the soldier.",
+     "text_es": "Según Light (1930), la única colecta inicial de <i>Amitermes silvestrianus</i> fue realizada por G. B. Castle, del Termite Investigations Committee, en el lecho seco del río Whitewater cerca de Garnet, en la parte alta del valle de Coachella, California. Posteriormente, Light (1932) describió por primera vez la casta alada y redescribió brevemente al soldado.",
+     "src": [
+      "S0716"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0716",
+   "citation": "Light, S. F. 1930–1932. The California species of the genus Amitermes Silvestri (Isoptera), pp. 173–214; Contribution toward a revision of the American species of Amitermes Silvestri, pp. 355–414. University of California Publications in Entomology, Vol. 5.",
+   "url": "https://archive.org/details/in.ernet.dli.2015.25454"
+  }
+ ]
+}

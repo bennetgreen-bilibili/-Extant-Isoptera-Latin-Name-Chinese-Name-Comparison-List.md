@@ -52,7 +52,39 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes dubius",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 节，第 3 节大、通常为复合节，长于第 4 或第 5 节。"
+    ],
+    "color": [
+     "有翅成虫（原描述）：体色与翅似 M. mokeetsei，但唇基明显淡黄色。"
+    ],
+    "eyes": [
+     "单眼小，近圆形（5:6），距复眼约 2/6 长径；",
+     "前胸背板近等宽于头连复眼（20:21），中后胸背板后缘明显呈角状凹入。"
+    ],
+    "measurements": [
+     "体连头伸展长 7–8 mm，带翅长 14 mm，前翅含翅鳞 13 mm，翅展 27 mm，头连眼宽 1.18–1.25 mm，眼径 0.28 mm。"
+    ],
+    "pronotum": [
+     "前胸背板近等宽于头连复眼（20:21），中后胸背板后缘明显呈角状凹入。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes dubius",
+  "source": {
+   "citation": "Claude Fuller (1922). The termites of South Africa.",
+   "id": "S0484",
+   "locator": "S. Afr. J. Nat. Hist. 3(2), pp. 101–102 (Damaraland: The Dornveld near Windhoek)"
+  },
+  "status": "ok",
+  "zh": "疑问小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-dubius/",
  "rank": "species",
  "subspecies": [],

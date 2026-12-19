@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "经济作物危害记录",
+   "heading_en": "Crop pest record",
+   "heading_es": "Registro como plaga de cultivos",
+   "paragraphs": [
+    {
+     "text": "根据 Chhotani（1980）研究，在印度以外的椰子种植区，洛斯巴尼奥斯锯白蚁（<i>Microcerotermes losbanosensis</i>）在菲律宾被记录为危害椰子树（coconut palm）的白蚁种类之一。",
+     "text_en": "According to Chhotani (1980), outside the Indian region, <i>Microcerotermes losbanosensis</i> is recorded as a termite pest of coconut palms in the Philippines.",
+     "text_es": "Según Chhotani (1980), fuera de la región india, <i>Microcerotermes losbanosensis</i> figura como una de las especies de termitas que atacan las palmas de coco en Filipinas.",
+     "src": [
+      "S0741"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0741",
+   "citation": "Chhotani, O. B. 1980. Termite Pests of Agriculture in the Indian Region and their Control. Zoological Survey of India, Technical Monograph No. 4.",
+   "url": "https://archive.org/details/dli.zoological.tcm.004"
+  }
+ ]
+}

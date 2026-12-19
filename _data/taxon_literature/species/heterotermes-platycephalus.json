@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "异名确认与分布记录",
+   "heading_en": "Synonymy and distribution records",
+   "heading_es": "Sinonimia y registros de distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1932）研究，通过对比模式标本的翅及来自南澳大利亚袋鼠岛（Kangaroo Island）模式产地的完整群体系列，确认此前记述的 <i>Leucotermes clarki</i> Hill 为宽头异白蚁（<i>Heterotermes platycephalus</i>）Froggatt 的异名。",
+     "text_en": "According to Hill (1932), comparison of a wing from the type specimen with a complete series from the type locality (Kangaroo Island, South Australia) established that <i>Leucotermes clarki</i> Hill is a synonym of <i>Heterotermes platycephalus</i> Froggatt.",
+     "text_es": "Según Hill (1932), la comparación de un ala del ejemplar tipo con una serie completa de la localidad tipo (Isla Canguro, Australia Meridional) estableció que <i>Leucotermes clarki</i> Hill es sinónimo de <i>Heterotermes platycephalus</i> Froggatt.",
+     "src": [
+      "S0875"
+     ]
+    },
+    {
+     "text": "根据 Hill（1932）研究，补充了宽头异白蚁（<i>Heterotermes platycephalus</i>）在南澳大利亚（袋鼠岛 American River，11 月 29 日采得全部品级）和西澳大利亚（Barronhurst、Mt. Barker、Wuraming、Pemberton、Manjimup、Armadale、Fairbridge Experimental Farm、Kirup Siding 及 Greenbushes）的分布记录，其中部分群体采于其他白蚁巢丘内、桉树树桩或倒木下。",
+     "text_en": "According to Hill (1932), additional records of <i>Heterotermes platycephalus</i> were reported from South Australia (American River, Kangaroo Island, all castes collected on 29 November) and Western Australia (Barronhurst, Mt. Barker, Wuraming, Pemberton, Manjimup, Armadale, Fairbridge Experimental Farm, Kirup Siding, and Greenbushes), with several series collected inside mounds of <i>Hamitermes obeuntis</i>, stumps, or beneath logs.",
+     "text_es": "Según Hill (1932), se aportaron registros adicionales de <i>Heterotermes platycephalus</i> en Australia Meridional (American River, Isla Canguro, todas las castas recolectadas el 29 de noviembre) y Australia Occidental (Barronhurst, Mt. Barker, Wuraming, Pemberton, Manjimup, Armadale, Fairbridge Experimental Farm, Kirup Siding y Greenbushes), varias de cuyas colonias se hallaron en montículos de <i>Hamitermes obeuntis</i>, tocones o bajo troncos caídos.",
+     "src": [
+      "S0875"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0875",
+   "citation": "Hill, G. F. 1932. Australian termites (Isoptera). Biological notes and descriptions of new species. Proceedings of the Royal Society of Victoria, 44 (N.S.), Pt. II: 134–154.",
+   "url": "https://archive.org/details/biostor-258804"
+  }
+ ]
+}

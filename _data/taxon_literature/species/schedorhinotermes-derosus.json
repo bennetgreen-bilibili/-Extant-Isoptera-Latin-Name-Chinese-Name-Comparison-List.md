@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "兼食干材与露天草料",
@@ -30,12 +30,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "原始描述与分类订正",
+   "heading_en": "Original description and taxonomic notes",
+   "heading_es": "Descripción original y notas taxonómicas",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1933）研究，流浪长鼻白蚁（<i>Schedorhinotermes derosus</i>）最初作为亚种发表（当时置于鼻白蚁属 <i>Rhinotermes</i>，记为 <i>Rhinotermes intermedius derosus</i>；本站现作为独立种置于长鼻白蚁属 <i>Schedorhinotermes</i>），模式标本保存于墨尔本国家博物馆，记录产地为西澳大利亚州北部德比（Derby）、上莱弗林加（Upper Leverynga）等地。本种有翅成虫体型明显较小（含翅长 12.00–12.25 mm，前翅长 8.50 mm）；大兵蚁头部较短且向后加宽，触角第 3 节显著长于其他亚种，外咽片较宽；小兵蚁右颚具极大退化的基齿。此外，作者复检 Mjöberg（1920）采自西澳大利亚州金伯利地区奥斯卡山脉（Oscar Range）并被误鉴为网状长鼻白蚁（<i>Schedorhinotermes reticulatus</i>）的标本后，将其明确改归本种。",
+     "text_en": "According to Hill (1933), <i>Schedorhinotermes derosus</i> was originally described as a subspecies, <i>Rhinotermes intermedius derosus</i> (now treated as a distinct species in <i>Schedorhinotermes</i> on this site), with types in the National Museum, Melbourne, and localities in north-western Australia (Derby, Upper Leverynga, and questionably Jigalong and Wallah). Its imago is notably smaller (length with wings 12.00–12.25 mm, forewing 8.50 mm). The large soldier has a shorter head widened posteriorly, markedly longer antennal segments (especially the third), and a wider gula; the small soldier has a greatly reduced basal tooth on the right mandible. Upon re-examination, Hill referred Mjöberg's (1920) Oscar Range specimens—previously reported as <i>Schedorhinotermes reticulatus</i>—to this taxon.",
+     "text_es": "Según Hill (1933), <i>Schedorhinotermes derosus</i> se describió originalmente como subespecie, <i>Rhinotermes intermedius derosus</i> (tratada actualmente como especie independiente en <i>Schedorhinotermes</i> en este sitio), con tipos en el National Museum de Melbourne y localidades en el noroeste de Australia (Derby, Upper Leverynga y dudosamente Jigalong y Wallah). El imago es notablemente más pequeño (longitud con alas 12,00–12,25 mm, ala anterior 8,50 mm). El soldado mayor tiene la cabeza más corta y ensanchada posteriormente, segmentos antenales notablemente más largos (sobre todo el tercero) y gula más ancha; el soldado menor posee un diente basal muy reducido en la mandíbula derecha. Tras reexaminar el material de Mjöberg (1920) de Oscar Range —citado previamente como <i>Schedorhinotermes reticulatus</i>—, Hill lo atribuyó a este taxón.",
+     "src": [
+      "S0693"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0693",
+   "citation": "Hill, G. F. 1933. Australian Rhinotermes (Isoptera). Proceedings of the Royal Society of Victoria (New Series), 45(1): 1–17, Plates I–IV.",
+   "url": "https://doi.org/10.5281/zenodo.16464111"
   }
  ],
  "originals": [

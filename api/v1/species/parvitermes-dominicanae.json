@@ -32,28 +32,45 @@
  "isTypeSpecies": false,
  "latin": "Parvitermes dominicanae",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "soldier": {
-    "head": [
-     "头壳最小处在后三分之一（P. mexicanus）或在中部（P. mesoamericanus、P. yucatanus）；",
-     "鼻管相对头顶平面的倾斜可作种级鉴别：mexicanus 略上扬，mesoamericanus 与 yucatanus 与之共面或向下；"
+   "alate": {
+    "antennae": [
+     "触角 16 节（相对长度 2>3<4≈5<6）。"
+    ],
+    "color": [
+     "头壳与触角暗褐色，上唇黄褐色，后唇基、前胸背板与腹背板淡褐色，腹板与足极淡褐色；",
+     "翅膜黄褐色而脉较深。"
+    ],
+    "measurements": [
+     "量度（n=7，mm）：连唇头长 1.44–1.60，至后唇基头长 0.87–1.00，连眼头最大宽 1.24–1.29，复眼最大径 0.29–0.34，眼单眼距 0.09–0.11，单眼径 0.13–0.16，前胸背板最大长 0.65–0.75。"
     ]
    },
-   "worker": {}
+   "worker": {
+    "antennae": [
+     "触角 15 节（2>3<4=5<6）。"
+    ],
+    "color": [
+     "头壳黄褐色（头盖缝与颊无色），胸背板与腹背板极淡褐色；"
+    ],
+    "measurements": [
+     "量度（n=16，mm）：头最大宽 1.06–1.14，头长至唇基缝 0.80–0.85，后唇基宽 0.58–0.67、长 0.16–0.21，前胸背板宽 0.52–0.59、长 0.28–0.31，后足胫节长 0.98–1.05，体总长 3.56–4.36。"
+    ],
+    "pilosity": [
+     "头体密被数百根长短不一刚毛。"
+    ]
+   }
   },
   "diagnosis": [
-   "小型、色浅的象白蚁。",
-   "属级鉴别主要靠后肠瓣（enteric valve，EVA）：其后的刺环由 3 个龙骨状垫组成，每垫具约 7–15 根长刺，刺弯向与食物流相反的方向（“逆流”），工蚁与兵蚁皆然——除 Antillitermes 外，这在白蚁各属中是独一无二的。",
-   "P1 长、呈 U 形（P. mexicanus 较短粗），P2 在近 P3 处缢缩成梨形。",
-   "与中美洲同类相比，兵蚁头壳小于、色浅于 Nasutitermes，鼻管明显细于 Subulitermes，头壳也不像 Tenuirostritermes 那样中部强烈缢缩。"
+   "有翅成虫极似 P. toussainti，但触角恒 16 节（后者 15–16 节），囟斑仅略浅于周围头顶（后者透明），体色略浅。",
+   "小兵蚁与 P. toussainti 最接近，但整体色泽显著更浅。"
   ],
   "genus": "parvitermes",
   "latin": "Parvitermes dominicanae",
   "source": {
-   "citation": "Scheffrahn, R. H. 2016. Parvitermes (Isoptera, Termitidae, Nasutitermitinae) in Central America: Two new termite species and reassignment of Nasutitermes mexicanus. ZooKeys 617: 47–63.",
-   "id": "S0106",
-   "locator": "pp. 49–51"
+   "citation": "Scheffrahn R. H., Roisin Y. & Su N.-Y. 1998. Greater Antillean Nasutitermitinae (Isoptera: Termitidae): Parvitermes dominicanae, a new subterranean termite from Hispaniola. Florida Entomologist 81(2): 179–187. https://doi.org/10.2307/3496084",
+   "id": "S0884",
+   "locator": "pp. 180–185, Tables 2–5"
   },
   "status": "ok",
   "zh": "多米尼加微白蚁"

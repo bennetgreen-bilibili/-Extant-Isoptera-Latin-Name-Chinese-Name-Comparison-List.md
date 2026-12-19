@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1933）研究，比森锯白蚁（<i>Microcerotermes beesoni</i>）系该研究据有翅成虫描述的新种，以印度德拉敦林业研究所森林昆虫学家 C. F. C. Beeson 命名。模式产地为印度联合省哈勒德瓦尼查卡塔林区（Chakata Range, Haldwani, United Provinces, India），由 S. V. Chatterjee 于 1930 年 7 月采获；共模保存于大英博物馆、德拉敦林业研究所及美国国家博物馆（U.S.N.M. No. 44106）。有翅成虫头部暗栗褐色、触角 14 节，连翅体长 7.75–8.5 mm，脱翅体长 5–6 mm，前翅长 6.8 mm、宽 1.7 mm，头宽（眼处）0.8–0.85 mm。",
+     "text_en": "According to Snyder (1933), <i>Microcerotermes beesoni</i> was described as a new species from winged adults and named in honor of C. F. C. Beeson, forest entomologist at the Forest Research Institute, Dehra Dun. The type locality is Chakata Range, Haldwani, United Provinces, India, collected on the wing by S. V. Chatterjee in July 1930; cotypes are deposited in the British Museum, the Forest Research Institute (Dehra Dun), and the United States National Museum (U.S.N.M. No. 44106). Winged adults have a dark castaneous-brown head, 14-segmented antennae, total length with wings 7.75–8.5 mm, dealated length 5–6 mm, fore wing 6.8 mm long by 1.7 mm wide, and head width at eyes 0.8–0.85 mm.",
+     "text_es": "Según Snyder (1933), <i>Microcerotermes beesoni</i> fue descrita como una nueva especie a partir de adultos alados y dedicada a C. F. C. Beeson, entomólogo forestal del Instituto de Investigación Forestal de Dehra Dun. La localidad tipo es Chakata Range, Haldwani, Provincias Unidas, India, recolectada en vuelo por S. V. Chatterjee en julio de 1930; los cotipos se depositan en el Museo Británico, el Instituto de Investigación Forestal (Dehra Dun) y el Museo Nacional de los Estados Unidos (U.S.N.M. No. 44106). Los adultos alados presentan cabeza pardo castaña oscura, antenas de 14 artejos, longitud total con alas 7,75–8,5 mm, sin alas 5–6 mm, ala anterior de 6,8 mm por 1,7 mm y anchura cefálica en los ojos de 0,8–0,85 mm.",
+     "src": [
+      "S0867"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0867",
+   "citation": "Snyder, T. E. 1933. New termites from India. Proceedings of the United States National Museum, 82(16): 1–15.",
+   "url": "https://archive.org/details/biostor-79781"
+  }
+ ]
+}

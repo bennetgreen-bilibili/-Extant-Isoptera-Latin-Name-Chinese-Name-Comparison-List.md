@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与分类变更",
+   "heading_en": "Original description and classification",
+   "heading_es": "Descripción original y clasificación",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1933）研究，马拉巴尔异白蚁（<i>Heterotermes malabaricus</i>）系该研究描述的新种，当时置于广义鼻白蚁科（<i>Rhinotermitidae</i>）（本站按 2024 年拆分方案现置于异白蚁科（<i>Heterotermitidae</i>）异白蚁属（<i>Heterotermes</i>））。模式产地为印度马德拉斯邦马拉巴尔海岸南芒格洛尔（S. Mangalore, 400 feet, Malabar coast, Madras），由 J. C. M. Gardner 于 1930 年 5 月 25 日采得大量有翅成虫、兵蚁与工蚁；共模与共形态型分别保存于大英博物馆、德拉敦林业研究所及美国国家博物馆（U.S.N.M. No. 44102）。",
+     "text_en": "According to Snyder (1933), <i>Heterotermes malabaricus</i> was described as a new species originally placed in Rhinotermitidae sensu lato (placed in Heterotermitidae on this site following the 2024 split). The type locality is S. Mangalore, 400 feet, Malabar coast, Madras, India, where a large series of winged adults, soldiers, and workers was collected by J. C. M. Gardner on 25 May 1930. Cotypes and comorphotypes are deposited in the British Museum, the Forest Research Institute (Dehra Dun), and the United States National Museum (U.S.N.M. No. 44102).",
+     "text_es": "Según Snyder (1933), <i>Heterotermes malabaricus</i> fue descrita como una nueva especie ubicada originalmente en Rhinotermitidae sensu lato (situada en Heterotermitidae en este sitio tras la división de 2024). La localidad tipo es S. Mangalore, 400 pies, costa de Malabar, Madrás, India, donde J. C. M. Gardner recolectó una gran serie de adultos alados, soldados y obreros el 25 de mayo de 1930. Los cotipos y comorfotipos se conservan en el Museo Británico, el Instituto de Investigación Forestal (Dehra Dun) y el Museo Nacional de los Estados Unidos (U.S.N.M. No. 44102).",
+     "src": [
+      "S0867"
+     ]
+    },
+    {
+     "text": "根据 Snyder（1933）研究，马拉巴尔异白蚁（<i>Heterotermes malabaricus</i>）有翅成虫无单眼，触角 13–16 节（通常 14 节），体长连翅 9.5–9.75 mm，脱翅体长 5 mm，前翅长 7.55 mm、宽 1.9 mm，头宽（眼处）0.8 mm；兵蚁体长 4.6 mm，连上颚头长 2.4–2.5 mm，不含上颚头长 1.5 mm，左上颚长 0.9 mm，头宽 0.8–0.85 mm，触角 12–14 节，喉片前端宽逾中部最窄处的两倍。",
+     "text_en": "According to Snyder (1933), the winged adult of <i>Heterotermes malabaricus</i> consistently lacks ocelli, has 13–16 antennal segments (usually 14), total length with wings 9.5–9.75 mm, dealated length 5 mm, fore wing length 7.55 mm and width 1.9 mm, and head width at eyes 0.8 mm. The soldier measures 4.6 mm in total length, head with mandibles 2.4–2.5 mm, head without mandibles 1.5 mm, left mandible 0.9 mm, head width 0.8–0.85 mm, with 12–14 antennal segments and the gula over twice as wide anteriorly as at its narrowest point.",
+     "text_es": "Según Snyder (1933), el adulto alado de <i>Heterotermes malabaricus</i> carece constantemente de ocelos, posee 13–16 artejos antenales (habitualmente 14), longitud total con alas 9,5–9,75 mm, sin alas 5 mm, ala anterior de 7,55 mm por 1,9 mm y anchura cefálica en los ojos de 0,8 mm. El soldado mide 4,6 mm de longitud total, cabeza con mandíbulas 2,4–2,5 mm, sin mandíbulas 1,5 mm, mandíbula izquierda 0,9 mm, anchura cefálica 0,8–0,85 mm, con 12–14 artejos antenales y gula más del doble de ancha en el frente que en su parte media más estrecha.",
+     "src": [
+      "S0867"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0867",
+   "citation": "Snyder, T. E. 1933. New termites from India. Proceedings of the United States National Museum, 82(16): 1–15.",
+   "url": "https://archive.org/details/biostor-79781"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "北澳稀树草原的群落组成",
@@ -330,6 +330,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "中美洲兵蚁检索表与分类注记",
+   "heading_en": "Central American soldier key and taxonomic notes",
+   "heading_es": "Clave de soldados de Centroamérica y notas taxonómicas",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 等（2025）研究，象白蚁属（<i>Nasutitermes</i>）是全球物种最丰富的白蚁属，约含 250 个已描述物种，其中新热带界已知 65 种。随着橙黄象白蚁（<i>Nasutitermes aurantius</i>）的发表，中美洲（巴拿马至墨西哥）具兵蚁描述的象白蚁属（<i>Nasutitermes</i>）物种增至 7 种：橙黄象白蚁（<i>Nasutitermes aurantius</i>）、光背象白蚁（<i>Nasutitermes glabritergus</i>）、硬皮象白蚁（<i>Nasutitermes callimorphus</i>）、埃夫拉塔象白蚁（<i>Nasutitermes ephratae</i>）、具角象白蚁（<i>Nasutitermes corniger</i>）、黑头象白蚁（<i>Nasutitermes nigriceps</i>）及圭亚那象白蚁（<i>Nasutitermes guayanae</i>）。作者据此编制了中美洲兵蚁检索表。",
+     "text_en": "According to Scheffrahn et al. (2025), <i>Nasutitermes</i> is the most species-rich termite genus worldwide, with approximately 250 described species, including 65 from the Neotropics. With the description of <i>Nasutitermes aurantius</i>, seven Central American (Panama through Mexico) <i>Nasutitermes</i> species now have described soldiers: <i>Nasutitermes aurantius</i>, <i>Nasutitermes glabritergus</i>, <i>Nasutitermes callimorphus</i>, <i>Nasutitermes ephratae</i>, <i>Nasutitermes corniger</i>, <i>Nasutitermes nigriceps</i>, and <i>Nasutitermes guayanae</i>. The authors provide an identification key to soldiers of these seven species.",
+     "text_es": "Según Scheffrahn et al. (2025), <i>Nasutitermes</i> es el género de termitas más diverso del mundo, con unas 250 especies descritas, de las cuales 65 pertenecen al Neotrópico. Con la descripción de <i>Nasutitermes aurantius</i>, siete especies centroamericanas (de Panamá a México) cuentan con soldados descritos: <i>Nasutitermes aurantius</i>, <i>Nasutitermes glabritergus</i>, <i>Nasutitermes callimorphus</i>, <i>Nasutitermes ephratae</i>, <i>Nasutitermes corniger</i>, <i>Nasutitermes nigriceps</i> y <i>Nasutitermes guayanae</i>. Los autores presentan una clave para identificar los soldados de estas siete especies.",
+     "src": [
+      "S0542"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态界定与分子条形码",
+   "heading_en": "Morphological delimitation and DNA barcoding",
+   "heading_es": "Delimitación morfológica y código de barras de ADN",
+   "paragraphs": [
+    {
+     "text": "根据 Syaukani 与 Thompson（2011）研究，对巽他地区象白蚁属（<i>Nasutitermes</i>）4 个代表种（马登象白蚁 <i>Nasutitermes matangensis</i>、鼻长象白蚁 <i>Nasutitermes longinasus</i>、似鼻长象白蚁 <i>Nasutitermes longinasoides</i> 和新微象白蚁 <i>Nasutitermes neoparvus</i>）与瓢白蚁属（<i>Bulbitermes</i>）4 个种的 COI 条形码（K2P 邻接树）联合分析显示，象白蚁属（<i>Nasutitermes</i>）构成单系群，且上述 4 种各自聚为单系支：鼻长象白蚁与似鼻长象白蚁互为姐妹群，合起来再与新微象白蚁为姐妹群，最外侧为马登象白蚁。形态上该属兵蚁一般单型（偶见二型），触角 11–14 节，头壳在触角窝后无缢缩，鼻端圆锥至圆柱形，前胸背板呈鞍形。",
+     "text_en": "According to Syaukani and Thompson (2011), combined morphological and COI barcode (K2P Neighbor-Joining) analysis of four Sunda <i>Nasutitermes</i> species (<i>Nasutitermes matangensis</i>, <i>Nasutitermes longinasus</i>, <i>Nasutitermes longinasoides</i>, and <i>Nasutitermes neoparvus</i>) together with four <i>Bulbitermes</i> species recovered <i>Nasutitermes</i> as monophyletic. Each species formed a distinct clade, with <i>Nasutitermes longinasus</i> sister to <i>Nasutitermes longinasoides</i>, together sister to <i>Nasutitermes neoparvus</i>, and <i>Nasutitermes matangensis</i> sister to that three-species complex. Morphologically, <i>Nasutitermes</i> soldiers are generally monomorphic (rarely dimorphic), have 11–14 antennal articles, lack a constriction behind the antennal sockets, possess a conical to cylindrical nasus, and have a saddle-shaped pronotum.",
+     "text_es": "Según Syaukani y Thompson (2011), el análisis combinado morfológico y de código de barras COI (NJ con distancias K2P) de cuatro especies de <i>Nasutitermes</i> de la Sonda (<i>Nasutitermes matangensis</i>, <i>Nasutitermes longinasus</i>, <i>Nasutitermes longinasoides</i> y <i>Nasutitermes neoparvus</i>) junto con cuatro de <i>Bulbitermes</i> recuperó a <i>Nasutitermes</i> como monofilético. Cada especie formó un clado distinto: <i>Nasutitermes longinasus</i> hermano de <i>Nasutitermes longinasoides</i>, ambos hermanos de <i>Nasutitermes neoparvus</i>, y <i>Nasutitermes matangensis</i> hermano del complejo anterior. Morfológicamente, los soldados de <i>Nasutitermes</i> son generalmente monomórficos (raramente dimórficos), con 11–14 artejos antenales, sin constricción detrás de las fosetas antenales, naso cónico a cilíndrico y pronoto en silla de montar.",
+     "src": [
+      "S0738"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "异名归并与属级界定",
+   "heading_en": "Synonymization and generic delimitation",
+   "heading_es": "Sinonimia y delimitación genérica",
+   "paragraphs": [
+    {
+     "text": "根据 Gathorne-Hardy（2001）研究，旧属 <i>Havilanditermes</i>（Light 1930 建为亚属，Snyder 1949 升为属）被归并入象白蚁属（<i>Nasutitermes</i>）作为次异名：其所依赖的体型差异被鼻长象白蚁（<i>Nasutitermes longinasus</i>）等种的范围所涵盖，兵蚁上颚端齿性状极不稳定，且工蚁上颚与马登象白蚁（<i>Nasutitermes matangensis</i>）十分相似；因此黑翅象白蚁（<i>Nasutitermes atripennis</i>）与似黑翅象白蚁（<i>Nasutitermes proatripennis</i>）均归入象白蚁属（<i>Nasutitermes</i>）。作者同时指出，象白蚁属（<i>Nasutitermes</i>）与瓢白蚁属（<i>Bulbitermes</i>）很可能均为并系属，亟待全面分类修订。",
+     "text_en": "According to Gathorne-Hardy (2001), <i>Havilanditermes</i> (described as a subgenus by Light 1930 and raised to genus by Snyder 1949) is treated as a junior synonym of <i>Nasutitermes</i>: its size falls within the range of species such as <i>Nasutitermes longinasus</i>, soldier mandibular apical processes are inconsistent, and worker mandibles closely resemble those of <i>Nasutitermes matangensis</i>; accordingly, <i>Nasutitermes atripennis</i> and <i>Nasutitermes proatripennis</i> are placed in <i>Nasutitermes</i>. The author also notes that both <i>Nasutitermes</i> and <i>Bulbitermes</i> are likely paraphyletic genera requiring a full taxonomic revision.",
+     "text_es": "Según Gathorne-Hardy (2001), <i>Havilanditermes</i> (descrito como subgénero por Light 1930 y elevado a género por Snyder 1949) se trata como sinónimo menor de <i>Nasutitermes</i>: su tamaño queda englobado en el rango de especies como <i>Nasutitermes longinasus</i>, los procesos apicales mandibulares de los soldados son inconstantes y las mandíbulas de los obreros se parecen mucho a las de <i>Nasutitermes matangensis</i>; en consecuencia, <i>Nasutitermes atripennis</i> y <i>Nasutitermes proatripennis</i> se sitúan en <i>Nasutitermes</i>. El autor señala asimismo que tanto <i>Nasutitermes</i> como <i>Bulbitermes</i> son probablemente géneros parafiléticos que requieren una revisión taxonómica completa.",
+     "src": [
+      "S0232"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -381,6 +426,21 @@
    "id": "S0588",
    "citation": "Roonwal, M. L.; Rathore, N. S. 1976. Termites from the Amazon basin, Brazil, with new records and two new Nasutitermes. Records of the Zoological Survey of India: 163–184.",
    "url": "https://archive.org/details/rzsi-161407-111196"
+  },
+  {
+   "id": "S0542",
+   "citation": "Scheffrahn, R. H., Wang, M., Bourguignon, T., Rocha, M. M., Cancello, E. M., Roisin, Y., & Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
+   "url": "https://doi.org/10.3897/zookeys.1256.158192"
+  },
+  {
+   "id": "S0738",
+   "citation": "Syaukani & Thompson, G. J. 2011. Taxonomic notes on Nasutitermes and Bulbitermes (Termitidae, Nasutitermitinae) from the Sunda region of Southeast Asia based on morphological and molecular characters. ZooKeys, 148: 135–160.",
+   "url": "https://archive.org/details/taxonomicnoteso148syau"
+  },
+  {
+   "id": "S0232",
+   "citation": "Gathorne-Hardy, F. J. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506.",
+   "url": "https://doi.org/10.1080/002229301317067647"
   }
  ]
 }

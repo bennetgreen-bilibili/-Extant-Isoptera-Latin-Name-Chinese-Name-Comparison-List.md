@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-14",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "有翅成虫的首次描述",
@@ -15,6 +15,29 @@
      "text_es": "Según el resumen, al revisar el género <i>Orthognathotermes</i>, Rocha y Cancello (2009) describieron por primera vez las aladas de <i>Orthognathotermes wheeleri</i>; la especie es una de las nueve ya nombradas antes de la revisión, que fue redescrita e incluida en la clave de soldados y en los mapas de distribución."
     }
    ]
+  },
+  {
+   "heading": "模式标本与形态鉴别",
+   "heading_en": "Type material and diagnostic morphology",
+   "heading_es": "Material tipo y morfología diagnóstica",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1923）研究，惠勒直颚白蚁（<i>Orthognathotermes wheeleri</i>）依据 1923 年 3 月 20 日由 W. M. Wheeler 与 J. Zetek 在巴拿马运河区巴罗科罗拉多岛（Barro Colorado Island）采得的 3 头兵蚁及同巢工蚁描述；蚁巢位于地下，地表无明显结构。正模兵蚁藏于美国国家博物馆（Cat. No. 26258, U.S.N.M.），种加词以 W. M. Wheeler 命名。",
+     "text_en": "According to Snyder (1923), <i>Orthognathotermes wheeleri</i> was described from 3 soldiers collected with workers on March 20, 1923, by W. M. Wheeler and J. Zetek on Barro Colorado Island, Canal Zone, Panama, in a subterranean termitarium with no definite aboveground structure. The holotype soldier is deposited at the U.S. National Museum (Cat. No. 26258), and the species was named in honor of W. M. Wheeler.",
+     "text_es": "Según Snyder (1923), <i>Orthognathotermes wheeleri</i> se describió a partir de 3 soldados recolectados con obreras el 20 de marzo de 1923 por W. M. Wheeler y J. Zetek en la isla Barro Colorado, Zona del Canal, Panamá, en un termitero subterráneo sin estructura definida sobre el suelo. El soldado holotipo se depositó en el U.S. National Museum (Cat. No. 26258), dedicándose el epíteto a W. M. Wheeler.",
+     "src": [
+      "S0634"
+     ]
+    },
+    {
+     "text": "根据 Snyder（1923）研究，惠勒直颚白蚁（<i>Orthognathotermes wheeleri</i>）兵蚁全长 8.5 mm，头连上颚长 4.9–5.0 mm，头长（不计上颚至前缘）2.4–2.5 mm，左颚长 2.5 mm，头宽（最宽处）1.8–1.9 mm，前胸背板宽 1.1–1.2 mm、长 0.4 mm，后足胫节长 1.4 mm，触角 15 节且第 3 节短于第 2 节或第 4 节。该种与玻利维亚的大头直颚白蚁（<i>Orthognathotermes macrocephalus</i>）关系最近，但头部较窄，触角窝上缘延伸形成的扁平瘤突更窄，眼点更显著且间距更近，左上颚基部附近的锯齿也更突出。",
+     "text_en": "According to Snyder (1923), soldiers of <i>Orthognathotermes wheeleri</i> measured 8.5 mm in total length, head with mandibles 4.9–5.0 mm, head without mandibles (to anterior margin) 2.4–2.5 mm, left mandible 2.5 mm, maximum head width 1.8–1.9 mm, pronotum width 1.1–1.2 mm and length 0.4 mm, and hind tibia 1.4 mm, with 15-segmented antennae whose third segment is shorter than the second or fourth. It is most closely related to <i>Orthognathotermes macrocephalus</i> of Bolivia, differing in its narrower head, narrower flattened tubercles above the antennal sockets, more prominent and closer eye spots, and more prominent denticulations near the base of the left mandible.",
+     "text_es": "Según Snyder (1923), los soldados de <i>Orthognathotermes wheeleri</i> midieron 8.5 mm de longitud total, cabeza con mandíbulas 4.9–5.0 mm, cabeza sin mandíbulas (hasta el margen anterior) 2.4–2.5 mm, mandíbula izquierda 2.5 mm, ancho cefálico máximo 1.8–1.9 mm, pronoto de 1.1–1.2 mm de ancho por 0.4 mm de largo y tibia posterior de 1.4 mm, con antenas de 15 artejos cuyo tercer artejo es más corto que el segundo o el cuarto. Su pariente más cercano es <i>Orthognathotermes macrocephalus</i> de Bolivia, del que difiere por la cabeza más estrecha, los tubérculos aplanados sobre los zócalos antenales más estrechos, las manchas oculares más prominentes y cercanas, y los dentículos basales de la mandíbula izquierda más pronunciados.",
+     "src": [
+      "S0634"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +45,11 @@
    "id": "S0228",
    "citation": "Rocha, M. M.; Cancello, E. M. 2009. Revision of the Neotropical termite genus Orthognathotermes Holmgren (Isoptera: Termitidae: Termitinae). Zootaxa.",
    "doi": "10.11646/zootaxa.2280.1.1"
+  },
+  {
+   "id": "S0634",
+   "citation": "Snyder, T. E. 1923. Three new termites from the Canal Zone, Panama. Proceedings of the Entomological Society of Washington, 25(5–6): 126–131.",
+   "url": "https://doi.org/10.5281/zenodo.16252805"
   }
  ]
 }

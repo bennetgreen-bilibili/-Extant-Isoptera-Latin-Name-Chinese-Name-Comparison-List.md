@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "系统发育与形态鉴别",
+   "heading_en": "Phylogeny and morphological distinction",
+   "heading_es": "Filogenia y diferenciación morfológica",
+   "paragraphs": [
+    {
+     "text": "根据 Fontaine 等（2026）研究，基于全线粒体基因组的最大似然系统发育分析显示，新描述的大西洋白蚁（<i>Termes atlanticus</i>）与乔科白蚁（<i>Termes chocoensis</i>）构成单系支系，并以最高自展支持率作为祸根白蚁（<i>Termes fatalis</i>）物种复合群（含祸根白蚁（<i>Termes fatalis</i>）、巴拿马白蚁（<i>Termes panamaensis</i>）、中推白蚁（<i>Termes medioculatus</i>）及隐秘白蚁（<i>Termes incognitus</i>））的姐妹群。测量比较表明，祸根白蚁（<i>Termes fatalis</i>）与大西洋白蚁（<i>Termes atlanticus</i>）的兵蚁量度并无显著差异，仅能通过工蚁肠道瓣膜武装（前者刺数约为后者两倍）可靠区分，故哥伦比亚以往仅凭形态报道的祸根白蚁（<i>Termes fatalis</i>）记录需经 DNA 条形码核验。",
+     "text_en": "According to Fontaine et al. (2026), maximum likelihood analysis of whole mitogenomes places <i>Termes atlanticus</i> and <i>Termes chocoensis</i> as a monophyletic sister clade, with maximum bootstrap support, to the <i>Termes fatalis</i> species complex (<i>Termes fatalis</i>, <i>Termes panamaensis</i>, <i>Termes medioculatus</i>, and <i>Termes incognitus</i>). Soldier measurements of <i>Termes fatalis</i> do not differ from those of <i>Termes atlanticus</i>, so the worker enteric valve armature (bearing roughly twice as many spines in <i>Termes fatalis</i>) is essential to separate them; prior morphology-only records from Colombia require DNA barcoding verification.",
+     "text_es": "Según Fontaine et al. (2026), la filogenia de máxima verosimilitud basada en mitogenomas completos sitúa al clado monofilético formado por <i>Termes atlanticus</i> y <i>Termes chocoensis</i> como grupo hermano, con soporte máximo, del complejo <i>Termes fatalis</i> (<i>Termes fatalis</i>, <i>Termes panamaensis</i>, <i>Termes medioculatus</i> y <i>Termes incognitus</i>). Las medidas de los soldados de <i>Termes fatalis</i> no difieren de las de <i>Termes atlanticus</i>, por lo que la válvula entérica del obrero (con aproximadamente el doble de espinas en <i>Termes fatalis</i>) resulta imprescindible para diferenciarlas; los registros previos de Colombia basados solo en morfología requieren verificación mediante códigos de barras de ADN.",
+     "src": [
+      "S0725"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0725",
+   "citation": "Fontaine, N., Hellemans, S., Kaymak, E., Scheffrahn, R. H., Sillam-Dussès, D., Armbrecht, I., Bourguignon, T., & Roisin, Y. 2026. Description of two new species of Termes (Isoptera: Termitidae) from Colombia and Venezuela using morphological and mitochondrial data. Zootaxa 5821(4): 517–531.",
+   "url": "https://doi.org/10.11646/zootaxa.5821.4.5"
+  }
+ ]
+}

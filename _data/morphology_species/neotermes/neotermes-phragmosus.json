@@ -1,0 +1,25 @@
+{
+  "zh_name": "堵额新白蚁",
+  "note": "据 Křeček & Scheffrahn (2003) 新种描述（FLVC 开放获取 PDF）改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0886",
+      "citation": "Křeček J. & Scheffrahn R. H. 2003. Neotermes phragmosus, a new dampwood termite (Isoptera: Kalotermitidae) from southeastern Cuba. Florida Entomologist 86(1): 73–79. https://doi.org/10.1653/0015-4040(2003)086[0073:npandt]2.0.co;2",
+      "locator": "pp. 73–76, Imago, Soldier, Comparisons, Table 1"
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "背视头壳铁锈橙色，前额与后唇基略深；复眼近黑；上颚栗褐色；触角第 1–3 节锈色。额截平、凹陷，周围环脊且具皱纹，此特征在本属中独一无二。连翅体总长 15.80–19.04 mm。量度（n=19，mm）：连唇头长 2.24–2.74（正模 2.64），至后唇基头长 1.56–2.00（1.93），连眼头最大宽 1.83–2.27（2.12），不含后颏头高 1.00–1.19，上唇宽 0.74–0.83，复眼最大径 0.56–0.68，前胸背板宽 2.10–2.59。"
+    },
+    {
+      "label": "兵蚁",
+      "text": "成熟巢群具大小两型兵蚁，二型除体型外形态差异极小。"
+    },
+    {
+      "label": "鉴别特征",
+      "text": "有翅成虫以截平凹陷、环脊且具皱纹的额独树一帜；与同域分布的 N. jouteli 相比体型更大（连翅体长 15.80–19.04 vs 13.92–16.05 mm，前胸背板宽 2.10–2.59 vs 1.75–2.05 mm）。与西印度最大的 N. mona 相比，头、前胸背板与翅鳞毛被较稀，且上颚基瘤具少数短刚毛（N. mona 与 N. jouteli 均缺）。"
+    }
+  ]
+}

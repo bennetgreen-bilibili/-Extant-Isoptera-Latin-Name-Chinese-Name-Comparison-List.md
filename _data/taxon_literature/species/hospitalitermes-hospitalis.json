@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "行进队列的兵蚁护卫",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "菲律宾新记录与形态量度",
+   "heading_en": "New Philippine record and measurements",
+   "heading_es": "Nuevo registro para Filipinas y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Oshima（1916）研究，寄宿须白蚁（<i>Hospitalitermes hospitalis</i>，当时记作 <i>Eutermes</i>（<i>Hospitalitermes</i>）<i>hospitalis</i>）被首次记录于菲律宾群岛，标本由 R. C. McGregor 于 1915 年 6 月 13 日采自吕宋岛拉古纳省萨赖（Sarai, near Paete）。兵蚁头部与腹部背板暗栗褐色，头部梨形、鼻基后方略缢缩，触角 14 节细长（第 3 节长度超过第 2 节的两倍），上颚具尖锐端突，足细长；体长 4.00 mm，连鼻突头长 1.66 mm，不含鼻突头长 1.19 mm，头宽 0.93 mm，前胸背板宽 0.62 mm。工蚁分化为大型（体长 4.50 mm，头宽 1.12 mm）和小型（体长 3.50 mm，头宽 1.00 mm），二者触角均为 15 节。",
+     "text_en": "According to Oshima (1916), <i>Hospitalitermes hospitalis</i> (then placed as <i>Eutermes</i> (<i>Hospitalitermes</i>) <i>hospitalis</i> Haviland) was recorded for the first time from the Philippines from Sarai, near Paete, Laguna Province, Luzon (June 13, 1915, collected by R. C. McGregor). The soldier has a dark chestnut-brown, pear-shaped head constricted behind the base of the rostrum, slender 14-jointed antennae with the third joint more than twice as long as the second, pointed mandibles, and slender elongated legs; body length 4.00 mm, head length with rostrum 1.66 mm (1.19 mm without), head width 0.93 mm, and pronotum width 0.62 mm. Workers are dimorphic: larger form 4.50 mm (head width 1.12 mm) and smaller form 3.50 mm (head width 1.00 mm), both with 15-jointed antennae.",
+     "text_es": "Según Oshima (1916), <i>Hospitalitermes hospitalis</i> (ubicada entonces como <i>Eutermes</i> (<i>Hospitalitermes</i>) <i>hospitalis</i> Haviland) fue registrada por primera vez en Filipinas en Sarai, cerca de Paete, provincia de Laguna, Luzón (13 de junio de 1915, recolectada por R. C. McGregor). El soldado posee cabeza piriforme de color castaño oscuro, constreñida detrás de la base del rostro, antenas delgadas de 14 artejos con el tercer artejo más del doble de largo que el segundo, mandíbulas puntiagudas y patas largas y delgadas; longitud corporal 4.00 mm, cabeza con rostro 1.66 mm (1.19 mm sin él), anchura cefálica 0.93 mm y anchura del pronoto 0.62 mm. Las obreras son dimórficas: forma mayor de 4.50 mm (anchura cefálica 1.12 mm) y forma menor de 3.50 mm (anchura cefálica 1.00 mm), ambas con antenas de 15 artejos.",
+     "src": [
+      "S0531"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0531",
+   "citation": "Oshima, M. 1916. A collection of termites from the Philippine Islands. The Philippine Journal of Science, Section D 11(6): 351–369.",
+   "url": "https://archive.org/details/philippinejourna0011unse"
   }
  ]
 }

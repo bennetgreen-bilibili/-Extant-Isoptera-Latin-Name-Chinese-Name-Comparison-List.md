@@ -1,0 +1,31 @@
+{
+  "genus_id": "kaudernitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "nasutitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0335"
+  ],
+  "notes": {
+    "zh-CN": "单型属（缢头类）；兵蚁单型，头触角后略缢缩，鼻弱圆锥形基宽，上颚具尖突，刚毛小而稀疏。",
+    "en": "Monotypic (constricted-head group); soldier monomorphic, head slightly constricted behind antennae, weakly conical broad-based nasus, mandibles with pointed tip, sparse short setae.",
+    "es": "Monotípico (grupo de cabeza constreñida); soldado monomórfico, nasa débilmente cónica de base ancha, mandíbulas con punta aguda, sedas cortas y escasas."
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "broad_conical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip"
+    ],
+    "s_setae": [
+      "few_long"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ]
+  }
+}

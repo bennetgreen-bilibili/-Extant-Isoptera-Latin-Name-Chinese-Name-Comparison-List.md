@@ -1,0 +1,21 @@
+{
+  "zh_name": "密毛异白蚁",
+  "note": "据 Emerson (1925) 以 Leucotermes crinitus sp. nov. 原描述整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0083",
+      "citation": "Emerson A. E. 1925. The Termites of Kartabo, Bartica District, British Guiana. Zoologica (New York) 6(4): 291–459.",
+      "locator": "pp. 342–344, Leucotermes crinitus sp. nov."
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "头黄色，顶部略带褐色；长卵圆形，复眼上方隆起成驼峰状；密被长毛。触角 17 节，第 3 节略小于第 4 节，第 4 节短于第 2 节。复眼中等大，前缘略直；单眼极不明显，呈靠近复眼的浅点。前胸背板与头同色，前、后缘均凹入，侧缘较直，角圆。前翅鳞近在中线相接，后缘跨胸成近连续直线；翅黄色混浊，前翅长 9.10 mm，宽 2.55 mm。头长 1.35 mm。"
+    },
+    {
+      "label": "兵蚁",
+      "text": "极似 H. tenuis，但头部被毛明显更密，前胸背板前角尖锐得多。全长 6.15 mm，头长 2.73 mm，头宽 1.22 mm，触角长 1.61 mm，前胸背板长 0.39 mm、宽 0.80 mm，后足胫节长 0.77 mm，左上颚长 1.22 mm。"
+    }
+  ]
+}

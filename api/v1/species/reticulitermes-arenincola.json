@@ -27,7 +27,66 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes arenincola",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "体褐色至黑褐色，全长 9–10 mm（小于 R. flavipes，大于 R. hageni 与 R. virginicus）；",
+     "头顶与额褐黑色，后头较浅，唇基前半白色、后半黄褐色；",
+     "腿节橄榄褐色，胫节与跗节淡黄白色。"
+    ],
+    "eyes": [
+     "单眼距复眼小于其直径。"
+    ],
+    "legs": [
+     "腿节橄榄褐色，胫节与跗节淡黄白色。"
+    ],
+    "pronotum": [
+     "前胸背板相对较窄。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14–16 节。"
+    ],
+    "color": [
+     "头淡黄色（腹面更浅），上颚暗褐色，触角淡黄色；"
+    ],
+    "fontanelle": [
+     "囟不突出但明显；"
+    ],
+    "labrum": [
+     "上唇端窄成微圆透明尖，具两长毛。"
+    ],
+    "legs": [
+     "前胫节端刺 3 枚，中、后胫节各 2 枚。"
+    ],
+    "mandibles": [
+     "头延长，去上颚长不足宽的 2 倍，两侧近平行，后缘宽圆；"
+    ]
+   },
+   "worker": {
+    "color": [
+     "体白色，小于 R. flavipes，全长 4.12–5.02 mm；"
+    ],
+    "measurements": [
+     "体白色，小于 R. flavipes，全长 4.12–5.02 mm；",
+     "头宽 0.947–1.00 mm，头连上颚长 1.28 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes arenincola",
+  "source": {
+   "citation": "Goellner E. J. 1931. A new species of Termite, Reticulitermes arenincola, from the sand dunes of Indiana and Michigan. Proceedings of the Entomological Society of Washington 33(9): 227–234.",
+   "id": "S0890",
+   "locator": "pp. 228–232"
+  },
+  "status": "ok",
+  "zh": "沙栖散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-arenincola/",
  "rank": "species",
  "subspecies": [],

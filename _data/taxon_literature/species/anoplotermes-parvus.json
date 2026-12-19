@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,6 +15,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "模式标本、量度与巢居习性",
+   "heading_en": "Type material, measurements, and nesting habits",
+   "heading_es": "Material tipo, medidas y hábitos de nidificación",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1923）研究，小解甲白蚁（<i>Anoplotermes parvus</i>）模式产地为巴拿马运河区弗里霍莱斯（Frijoles），依据 W. M. Wheeler 与 I. Molino 于 1923 年 3 月 28 日采得的雌雄有翅成虫及工蚁描述，正模雄性有翅成虫藏于美国国家博物馆（Cat. No. 26259, U.S.N.M.）。该种分布于大西洋坡面，在树基部构筑由松软黑色泥土状物质组成的小型地表蚁丘（巢内一巢室同时发现 1 头初级蚁后与 1 头初级蚁王），与太平洋坡面土栖的细瘦解甲白蚁（<i>Anoplotermes gracilis</i>）不同。",
+     "text_en": "According to Snyder (1923), the type locality of <i>Anoplotermes parvus</i> is Frijoles, Canal Zone, Panama, where W. M. Wheeler and I. Molino collected male and female winged adults with workers on March 28, 1923; the holotype winged male is deposited in the U.S. National Museum (Cat. No. 26259). On the Atlantic Slope it builds small mound nests of soft, black earth-like material at the base of trees (a first-form queen and male were found together in a cell), whereas <i>Anoplotermes gracilis</i> occurs on the Pacific Slope and lives in the ground.",
+     "text_es": "Según Snyder (1923), la localidad tipo de <i>Anoplotermes parvus</i> es Frijoles, Zona del Canal, Panamá, donde W. M. Wheeler e I. Molino recolectaron adultos alados machos y hembras con obreras el 28 de marzo de 1923; el macho alado holotipo se depositó en el U.S. National Museum (Cat. No. 26259). En la vertiente atlántica construye pequeños montículos de material negro y blando semejante a tierra en la base de los árboles (en una celda se hallaron juntos una reina y un macho de primera forma), a diferencia de <i>Anoplotermes gracilis</i>, que vive en el suelo en la vertiente pacífica.",
+     "src": [
+      "S0634"
+     ]
+    },
+    {
+     "text": "根据 Snyder（1923）研究，小解甲白蚁（<i>Anoplotermes parvus</i>）有翅成虫全长 6.75–7.50 mm，脱翅成虫长 4.50–5.0 mm，前翅长 5.5–5.75 mm、宽 1.55 mm，头长（至上唇端）0.77–0.85 mm，头宽 0.65–0.70 mm，前胸背板长 0.32–0.35 mm、宽 0.60–0.65 mm，触角 15 节（第 3 节极小，仅为第 4 节长度的一半）；蚁后长 13.0 mm、宽 2.80 mm。其体色较同产于巴拿马的细瘦解甲白蚁（<i>Anoplotermes gracilis</i>）更深且体型更小。",
+     "text_en": "According to Snyder (1923), winged adults of <i>Anoplotermes parvus</i> measured 6.75–7.50 mm in total length (dealated 4.50–5.0 mm), forewing 5.5–5.75 mm long by 1.55 mm wide, head length (to labrum tip) 0.77–0.85 mm, head width 0.65–0.70 mm, pronotum 0.32–0.35 mm long by 0.60–0.65 mm wide, with 15-segmented antennae (third segment half as long as the fourth); the queen measured 13.0 mm long by 2.80 mm wide. It is darker and smaller than <i>Anoplotermes gracilis</i> of Panama.",
+     "text_es": "Según Snyder (1923), los adultos alados de <i>Anoplotermes parvus</i> midieron 6.75–7.50 mm de longitud total (dealados 4.50–5.0 mm), ala anterior de 5.5–5.75 mm por 1.55 mm, cabeza de 0.77–0.85 mm de largo (hasta el ápice del labro) y 0.65–0.70 mm de ancho, y pronoto de 0.32–0.35 mm por 0.60–0.65 mm, con antenas de 15 artejos (el tercer artejo mide la mitad que el cuarto); la reina midió 13.0 mm de largo por 2.80 mm de ancho. Es más oscuro y más pequeño que <i>Anoplotermes gracilis</i> de Panamá.",
+     "src": [
+      "S0634"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +45,11 @@
    "id": "S0177",
    "citation": "Thomas Bourguignon; Rudolf H. Scheffrahn; Jan Křeček; ZOLTÁN TAMÁS NAGY; Gontran Sonet; Yves Roisin 2010 Towards a revision of the Neotropical soldierless termites (Isoptera : Termitidae): redescription of the genus Anoplotermes and description of Longustitermes, gen. nov.*. Invertebrate Systematics.",
    "doi": "10.1071/is10012"
+  },
+  {
+   "id": "S0634",
+   "citation": "Snyder, T. E. 1923. Three new termites from the Canal Zone, Panama. Proceedings of the Entomological Society of Washington, 25(5–6): 126–131.",
+   "url": "https://doi.org/10.5281/zenodo.16252805"
   }
  ]
 }

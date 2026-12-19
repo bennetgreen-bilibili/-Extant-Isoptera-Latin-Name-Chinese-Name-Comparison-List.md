@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -23,12 +23,40 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属级修订与伪扭白蚁属的归并",
+   "heading_en": "Generic revision and synonymy of Pseudocapritermes",
+   "heading_es": "Revisión genérica y sinonimia de Pseudocapritermes",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1968）研究，前扭白蚁属（<i>Procapritermes</i>）（该研究当时置于白蚁科（Termitidae）白蚁亚科（Termitinae），本站现置于瘤白蚁亚科（Mirocapritermitinae））以具毛前扭白蚁（<i>Procapritermes setiger</i>）为模式种。作者发现前扭白蚁属（<i>Procapritermes</i>）与伪扭白蚁属（<i>Pseudocapritermes</i>）在有翅成虫—工蚁上颚及兵蚁左上颚弯曲程度等特征上呈连续过渡而无清晰界限，因而将伪扭白蚁属（<i>Pseudocapritermes</i>）处理为前扭白蚁属（<i>Procapritermes</i>）的异名。",
+     "text_en": "According to Krishna (1968), <i>Procapritermes</i> (placed at the time in Termitinae of Termitidae; currently placed in Mirocapritermitinae on this site), with <i>Procapritermes setiger</i> as its type species, intergrades continuously with <i>Pseudocapritermes</i> in both imago-worker mandibles and soldier mandibular curvature with no sharp demarcation. Consequently, the author treated <i>Pseudocapritermes</i> as a junior synonym of <i>Procapritermes</i>.",
+     "text_es": "Según Krishna (1968), <i>Procapritermes</i> (ubicado entonces en Termitinae de Termitidae; actualmente ubicado en Mirocapritermitinae en este sitio), con <i>Procapritermes setiger</i> como especie tipo, presenta una gradación continua respecto a <i>Pseudocapritermes</i> tanto en las mandíbulas de imago-obrero como en la curvatura mandibular del soldado, sin una delimitación clara. En consecuencia, el autor trató a <i>Pseudocapritermes</i> como sinónimo de <i>Procapritermes</i>.",
+     "src": [
+      "S0746"
+     ]
+    },
+    {
+     "text": "根据 Krishna（1968）研究，前扭白蚁属（<i>Procapritermes</i>）有翅成虫触角 15 节、兵蚁触角 14 节、胫节距 3:2:2，兵蚁头无额突且上颚不对称。在系统发育关系上，该研究认为修订后的前扭白蚁属（<i>Procapritermes</i>）与瘤白蚁属（<i>Mirocapritermes</i>）和唇扭白蚁属（<i>Labiocapritermes</i>）最为接近，而与扭白蚁属（<i>Capritermes</i>）并非密切近缘。",
+     "text_en": "According to Krishna (1968), <i>Procapritermes</i> possesses 15-article imago antennae, 14-article soldier antennae, 3:2:2 tibial spurs, and soldiers lacking a frontal projection with asymmetrical mandibles. Phylogenetically, the author concluded that <i>Procapritermes</i> is most closely related to <i>Mirocapritermes</i> and <i>Labiocapritermes</i>, rather than to <i>Capritermes</i>.",
+     "text_es": "Según Krishna (1968), <i>Procapritermes</i> presenta antenas de 15 artejos en el imago, antenas de 14 artejos en el soldado, espolones tibiales 3:2:2 y soldados sin proyección frontal y con mandíbulas asimétricas. Filogenéticamente, el autor concluyó que <i>Procapritermes</i> es más afín a <i>Mirocapritermes</i> y <i>Labiocapritermes</i> que a <i>Capritermes</i>.",
+     "src": [
+      "S0746"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0746",
+   "citation": "Krishna, K. 1968. Phylogeny and generic reclassification of the Capritermes complex (Isoptera, Termitidae, Termitinae). Bulletin of the American Museum of Natural History, 138(5): 261–324.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-138-263-323"
   }
  ],
  "originals": [

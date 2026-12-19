@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -45,12 +45,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类特征与与歧白蚁属的比较",
+   "heading_en": "Diagnostic characters and comparison with Diversitermes",
+   "heading_es": "Caracteres diagnósticos y comparación con Diversitermes",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1926）研究，快白蚁属（<i>Velocitermes</i>）由 Holmgren 于 1912 年建立，Snyder 当时将其作为象白蚁属（<i>Nasutitermes</i>）下的亚属处理。文中指出，快白蚁属（<i>Velocitermes</i>）的已知美洲种均仅具 2 型兵蚁（二型兵蚁），兵蚁足较长（后足胫节长于头全长），有翅成虫的触角第 3 节伸长且呈棒状。同时作者指出，当时归入歧白蚁属（<i>Diversitermes</i>）的黑头快白蚁（<i>Velocitermes melanocephalus</i>，本站现置于快白蚁属（<i>Velocitermes</i>））在兵蚁型数、体色、触角节数和足长上介于歧白蚁属（<i>Diversitermes</i>）与快白蚁属（<i>Velocitermes</i>）之间，提示这两个亚属的区分可能缺乏有效性。",
+     "text_en": "According to Snyder (1926), <i>Velocitermes</i> was established by Holmgren in 1912 and treated by Snyder as a subgenus of <i>Nasutitermes</i>. He noted that the known American species of <i>Velocitermes</i> possessed only two types of soldiers (dimorphic), long legs (hind tibiae longer than the entire head), and an elongate, clavate third antennal segment in the winged adult. In discussing <i>Velocitermes melanocephalus</i> (then placed in subgenus <i>Diversitermes</i>, now in genus <i>Velocitermes</i>), he observed that its intermediate combination of characters suggested that the subgeneric separation between <i>Diversitermes</i> and <i>Velocitermes</i> might not be valid.",
+     "text_es": "Según Snyder (1926), <i>Velocitermes</i> fue establecido por Holmgren en 1912 y tratado por Snyder como un subgénero de <i>Nasutitermes</i>. Señaló que las especies americanas conocidas de <i>Velocitermes</i> presentaban únicamente dos tipos de soldados (dimórficos), patas largas (tibias posteriores más largas que la longitud total de la cabeza) y el tercer segmento antenal alargado y clavado en el adulto alado. Al comentar <i>Velocitermes melanocephalus</i> (ubicada entonces en el subgénero <i>Diversitermes</i>, hoy en el género <i>Velocitermes</i>), indicó que su combinación intermedia de caracteres sugería que la separación subgenérica entre <i>Diversitermes</i> y <i>Velocitermes</i> podría no ser válida.",
+     "src": [
+      "S0082"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0082",
+   "citation": "Snyder, T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921-1922. Proceedings of the United States National Museum 68(14): 1–76.",
+   "url": "https://archive.org/details/biostor-79693"
   }
  ],
  "originals": [

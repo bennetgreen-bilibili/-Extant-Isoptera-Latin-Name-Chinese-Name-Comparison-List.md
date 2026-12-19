@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "形态量度与分布",
+   "heading_en": "Morphology, measurements, and distribution",
+   "heading_es": "Morfología, medidas y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Syaukani 与 Thompson（2011）研究，在检视新加坡合模兵蚁（BMNH103923）及苏门答腊、马来半岛柔佛 Endau Rompin 国家公园标本后，新加坡瓢白蚁（<i>Bulbitermes singaporiensis</i>）兵蚁头壳呈梨形、触角窝后弱缢缩，触角通常 12 节（少数个体存在 13 节的非典型变异），腹部背板深褐至暗乌贼褐色；工蚁触角 14 节。10 头兵蚁量度（mm）：带鼻头长 1.24–1.35，至上颚基部头长 0.98–1.12，鼻长 0.32–0.37（鼻长指数 0.31–0.35），后部最大头宽 0.80–0.84，前胸背板宽 0.37–0.44。该种分布于苏门答腊、马来半岛、爪哇和婆罗洲。",
+     "text_en": "According to Syaukani and Thompson (2011), based on syntype soldiers from Singapore (BMNH103923) and specimens from Sumatra and Endau Rompin National Park (Johor, Peninsular Malaysia), soldiers of <i>Bulbitermes singaporiensis</i> have a pear-shaped head capsule weakly constricted behind the antennal sockets, typically 12-segmented antennae (a minority with 13 articles), and dark brown to very dark sepia brown abdominal tergites; workers have 14-segmented antennae. Soldier measurements (n = 10, in mm): head length with nasus 1.24–1.35, head length to base of mandibles 0.98–1.12, nasus length 0.32–0.37 (index 0.31–0.35), maximum posterior head width 0.80–0.84, and pronotum width 0.37–0.44. The species is distributed across Sumatra, Peninsular Malaysia, Java, and Borneo.",
+     "text_es": "Según Syaukani y Thompson (2011), según soldados sintipos de Singapur (BMNH103923) y ejemplares de Sumatra y el Parque Nacional Endau Rompin (Johor, península malaya), los soldados de <i>Bulbitermes singaporiensis</i> tienen cápsula cefálica piriforme débilmente constreñida detrás de las fosetas antenales, antenas generalmente de 12 artejos (una minoría con 13) y tergitos abdominales de color pardo oscuro a sepia muy oscuro; los obreros poseen 14 artejos antenales. Medidas de soldados (n = 10, en mm): longitud cefálica con naso 1,24–1,35, hasta la base de las mandíbulas 0,98–1,12, longitud del naso 0,32–0,37 (índice 0,31–0,35), anchura cefálica máxima posterior 0,80–0,84 y anchura del pronoto 0,37–0,44. Se distribuye en Sumatra, península malaya, Java y Borneo.",
+     "src": [
+      "S0738"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0738",
+   "citation": "Syaukani & Thompson, G. J. 2011. Taxonomic notes on Nasutitermes and Bulbitermes (Termitidae, Nasutitermitinae) from the Sunda region of Southeast Asia based on morphological and molecular characters. ZooKeys, 148: 135–160.",
+   "url": "https://archive.org/details/taxonomicnoteso148syau"
+  }
+ ]
+}

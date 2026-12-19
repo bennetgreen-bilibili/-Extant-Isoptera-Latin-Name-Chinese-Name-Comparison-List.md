@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "新热带区的属修订",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分布范围与中美洲首记录",
+   "heading_en": "Distribution and first Central American record",
+   "heading_es": "Distribución y primer registro centroamericano",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1923）研究，直颚白蚁属（<i>Orthognathotermes</i>）的物种仅分布于美洲；在惠勒直颚白蚁（<i>Orthognathotermes wheeleri</i>）发表前，已知仅 3 种且全部产自南美洲，巴拿马运河区的惠勒直颚白蚁（<i>Orthognathotermes wheeleri</i>）为该属在中美洲的首次记录。",
+     "text_en": "According to Snyder (1923), species of <i>Orthognathotermes</i> are restricted to the Americas; prior to the description of <i>Orthognathotermes wheeleri</i>, only 3 species were known, all from South America, making the Panamanian species the first record of the genus from Central America.",
+     "text_es": "Según Snyder (1923), las especies de <i>Orthognathotermes</i> se restringen a América; antes de la descripción de <i>Orthognathotermes wheeleri</i> solo se conocían 3 especies, todas sudamericanas, por lo que la especie panameña constituye el primer registro del género para América Central.",
+     "src": [
+      "S0634"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0634",
+   "citation": "Snyder, T. E. 1923. Three new termites from the Canal Zone, Panama. Proceedings of the Entomological Society of Washington, 25(5–6): 126–131.",
+   "url": "https://doi.org/10.5281/zenodo.16252805"
   }
  ],
  "originals": []

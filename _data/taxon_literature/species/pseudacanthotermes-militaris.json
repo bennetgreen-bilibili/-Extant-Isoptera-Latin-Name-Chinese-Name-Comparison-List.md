@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "加蓬标本的分子与质谱鉴定",
+   "heading_en": "Molecular and MALDI-TOF MS identification in Gabon",
+   "heading_es": "Identificación molecular y por MALDI-TOF MS en Gabón",
+   "paragraphs": [
+    {
+     "text": "根据 Hasnaoui 等（2024）研究，采自加蓬莱凯迪（Lekedi）与邦戈维尔（Bongoville）的新鲜好斗伪刺白蚁（<i>Pseudacanthotermes militaris</i>）标本，其 COI 与 12S rRNA 序列与 GenBank 中经形态复核的好斗伪刺白蚁（<i>Pseudacanthotermes militaris</i>）序列（AY127731、DQ441805）一致性分别达 99.34% 与 99.26%，同时也与缺乏详细形态描述记录的具刺伪刺白蚁（<i>Pseudacanthotermes spiniger</i>）序列（KY224401、EU253858）高度相似。结合兵蚁长方形头部、前胸背板前缘具一对长刺、触角 18 节及头宽不超过 2.7 mm 等特征确认后，将其 3 头标本加入 MALDI-TOF MS 参考库，对余下 23 头标本进行盲测均 100% 正确匹配（LSV 为 1.649–2.395，均值 2.089 ± 0.182）。",
+     "text_en": "According to Hasnaoui et al. (2024), fresh specimens of <i>Pseudacanthotermes militaris</i> collected in Lekedi and Bongoville, Gabon, showed 99.34% (COI) and 99.26% (12S rRNA) identity to morphologically reviewed GenBank reference sequences of <i>Pseudacanthotermes militaris</i> (AY127731 and DQ441805), while also closely matching unverified sequences labelled <i>Pseudacanthotermes spiniger</i> (KY224401 and EU253858). Confirmed morphologically by its elongated rectangular head, two long anterior pronotal spines, 18-segmented antennae, and head width not exceeding 2.7 mm, adding three specimens to the MALDI-TOF MS database yielded 100% (23/23) correct blind-test identification (LSV range 1.649–2.395; mean 2.089 ± 0.182).",
+     "text_es": "Según Hasnaoui et al. (2024), los ejemplares frescos de <i>Pseudacanthotermes militaris</i> recolectados en Lekedi y Bongoville, Gabón, mostraron una identidad del 99.34% (COI) y 99.26% (12S rRNA) con secuencias de referencia revisadas morfológicamente de <i>Pseudacanthotermes militaris</i> en GenBank (AY127731 y DQ441805), además de una alta similitud con secuencias sin revisión morfológica detallada etiquetadas como <i>Pseudacanthotermes spiniger</i> (KY224401 y EU253858). Confirmada morfológicamente por su cabeza rectangular alargada, dos espinas largas en el borde anterior del pronoto, antenas de 18 segmentos y anchura cefálica no superior a 2.7 mm, la incorporación de tres ejemplares a la base de datos MALDI-TOF MS permitió identificar correctamente el 100% (23/23) en pruebas a ciegas (rango LSV 1.649–2.395; media 2.089 ± 0.182).",
+     "src": [
+      "S0751"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0751",
+   "citation": "Hasnaoui, B., Diarra, A. Z., Makouloutou-Nzassi, P., Bérenger, J.-M., Hamame, A., Ngoubangoye, B., Gaye, M., Davoust, B., Mediannikov, O., Lekana-Douki, J. B., & Parola, P. 2024. Identification of termites from Gabon using MALDI-TOF MS. Heliyon: e28081.",
+   "url": "https://doi.org/10.1016/j.heliyon.2024.e28081"
+  }
+ ]
+}

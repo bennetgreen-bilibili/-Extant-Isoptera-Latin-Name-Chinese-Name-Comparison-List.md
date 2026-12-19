@@ -1,10 +1,43 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 19 节，第 2 节大于第 3 节。"
+   ],
+   "color": [
+    "背面褐黑色或近黑色，中后胸前部同色黑。"
+   ],
+   "eyes": [
+    "复眼小、近圆；",
+    "单眼小、宽卵形，相距远。"
+   ],
+   "fontanelle": [
+    "头卵形、向前微收窄，无显著囟窝或脊。"
+   ],
+   "head": [
+    "头卵形、向前微收窄，无显著囟窝或脊。",
+    "前胸背板略窄于连眼头宽，半圆形，前缘微凹、后缘内弯，具一对与单眼等大的浅窝。"
+   ],
+   "measurements": [
+    "量度（mm）：连翅长 32，翅长 20、宽 6.5–7，连头体长 14–15。"
+   ],
+   "pronotum": [
+    "前胸背板略窄于连眼头宽，半圆形，前缘微凹、后缘内弯，具一对与单眼等大的浅窝。"
+   ],
+   "wings": [
+    "翅透明略带褐晕，前翅中脉与亚中脉近翅基愈合。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes vulgaris",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungl. Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
+  "id": "S0118",
+  "locator": "Termes vulgaris Hav. / part-002.txt"
+ },
+ "status": "ok",
  "zh": "常见土白蚁"
 }

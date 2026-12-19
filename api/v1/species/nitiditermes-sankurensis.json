@@ -53,34 +53,41 @@
  "isTypeSpecies": false,
  "latin": "Nitiditermes sankurensis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
+    "antennae": [
+     "触角 16–17 节。"
+    ],
+    "color": [
+     "头黑褐色，相当宽而圆形。",
+     "前胸背板与后唇基同色。",
+     "翅略混浊淡黄褐色，中脉具 10 支。"
+    ],
     "eyes": [
-     "头顶在单眼之间平缓均匀地凸起；",
-     "复眼较平、中等大小，距头下缘略小于其直径的三分之一。"
+     "复眼较小而突出。",
+     "单眼长 0.15 mm，距复眼 0.11 mm，侧向。"
     ],
-    "fontanelle": [
-     "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-     "囟孔长形，位于头面短窄的凹窝内；"
+    "measurements": [
+     "单眼长 0.15 mm，距复眼 0.11 mm，侧向。",
+     "量度（mm）：连翅长 14.50–15.00，无翅 7.70–8.20，至唇端头长 1.27，触角 2.20，复眼径 0.32，前胸背板长 0.73、宽 1.10，前翅长 12.43、宽 3.20，蚁后长 25.00、腹宽 5.50。"
     ],
-    "head": [
-     "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-     "头顶在单眼之间平缓均匀地凸起；"
+    "pronotum": [
+     "前胸背板与后唇基同色。"
     ]
    },
    "soldier": {
-    "fontanelle": [
-     "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
+    "antennae": [
+     "触角 14–15 节。"
     ],
-    "mandibles": [
-     "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
-    ]
-   },
-   "worker": {
-    "mandibles": [
-     "上颚与 Cubitermes、Procubitermes、Noditermes、Lepidotermes、Mucrotermes 相似；",
-     "左上颚端部到第一缘齿末端的距离大于第一缘齿末端到第三缘齿末端的距离。"
+    "color": [
+     "头黄色，前端不明显变深；"
+    ],
+    "head": [
+     "头黄色，前端不明显变深；"
+    ],
+    "pilosity": [
+     "疏被少数刚毛。"
     ]
    }
   },
@@ -88,9 +95,9 @@
   "genus": "nitiditermes",
   "latin": "Nitiditermes sankurensis",
   "source": {
-   "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–24.",
-   "id": "S0100",
-   "locator": "pp. 3–4（Nitiditermes 有翅成虫）"
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
+   "id": "S0747",
+   "locator": "pp. 526–527, Mirotermes (Cubitermes) sankurensis (Wasmann)"
   },
   "status": "ok",
   "zh": "桑库鲁净白蚁"

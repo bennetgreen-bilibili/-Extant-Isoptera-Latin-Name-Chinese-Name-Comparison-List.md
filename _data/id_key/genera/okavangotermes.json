@@ -1,0 +1,19 @@
+{
+  "genus_id": "okavangotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "cubitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0842"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁上颚在平面与侧面均较直，上唇对称，后颏侧观具脊；肠瓣三辐射对称。",
+    "en": "Soldier mandibles relatively straight in dorsal and lateral views, labrum symmetrical, postmentum ridged laterally; enteric valve triradial.",
+    "es": "Mandíbulas del soldado relativamente rectas en vista dorsal y lateral, labro simétrico, postmentón aquillado lateralmente; válvula entérica trirradial."
+  },
+  "traits": {
+    "s_mandible_form": [
+      "straight_tapered"
+    ]
+  }
+}

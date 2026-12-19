@@ -1,0 +1,17 @@
+{
+  "zh_name": "弗里茨米勒白蚁",
+  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 8522617）整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0908",
+      "citation": "Cancello E. M., Oliveira D. E. & Rocha M. M. 2014. Muelleritermes: A new termite genus with two species from Brazil. Zootaxa.",
+      "locator": "GBIF 8522617"
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫 / 兵蚁",
+      "text": "有翅成虫：触角 15 节；头栗褐至褐色，后唇基较浅，前胸背板黄褐具浅中央；雄虫小于雌虫、复眼更突出。大兵蚁：头轮廓近圆或卵圆，具或无微缢缩；侧视后部显著高于额部（远高于 M. globiceps）。"
+    }
+  ]
+}

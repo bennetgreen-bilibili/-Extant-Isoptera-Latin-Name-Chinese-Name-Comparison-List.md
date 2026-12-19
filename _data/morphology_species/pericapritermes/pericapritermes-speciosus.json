@@ -1,0 +1,21 @@
+{
+  "zh_name": "美丽近扭白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Pericapritermes speciosus (Haviland) (key to imagoes and soldiers)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（有翅成虫）",
+      "text": "头栗褐色，卵形；囟可见；触角 15 节，第 3 节略长于第 2 节；前胸背板后缘微凹；体长 7.00 mm（据 Holmgren 1913）。"
+    },
+    {
+      "label": "鉴别特征（兵蚁）",
+      "text": "触角 15 节，第 2 与第 4 节近等，第 3 节略短；上唇短，前缘直；前胸背板前缘微凹缺。量度（据 Holmgren 1913，mm）：无上颚头长 3.23–3.28，头宽 1.95–1.98，左上颚长 2.65，后颏长 1.87、宽 0.26，前胸背板长 0.46、宽 1.30–1.33。"
+    }
+  ]
+}

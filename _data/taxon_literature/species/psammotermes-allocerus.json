@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分布间断与林波波河流域的连接",
@@ -76,6 +76,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类讨论与形态变异",
+   "heading_en": "Taxonomic discussion and morphological variation",
+   "heading_es": "Discusión taxonómica y variación morfológica",
+   "paragraphs": [
+    {
+     "text": "根据 Fuller（1921）研究，奇白沙白蚁（<i>Psammotermes allocerus</i>）可能与弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）为同物异名；该研究基于来自纳马夸兰（Namaqualand）和奥万博兰（Ovomboland）的大量有翅成虫、兵蚁和工蚁标本，指出若此异名关系成立，则早期描述的旧名 <i>Psammotermes fuscofemoralis</i> 与 <i>Psammotermes assuanensis</i> 也将随之归入弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）。当时该研究将沙白蚁属（<i>Psammotermes</i>）单列为沙白蚁群（Psammotermes group），本站现依据 2024 年分类拆分将其置于沙白蚁科（<i>Psammotermitidae</i>）。",
+     "text_en": "According to Fuller (1921), <i>Psammotermes allocerus</i> is probably synonymous with <i>Psammotermes hybostoma</i>; based on extensive series of imagoes, soldiers, and workers from Namaqualand and Ovomboland, the author noted that if this synonymy holds, <i>Psammotermes fuscofemoralis</i> and <i>Psammotermes assuanensis</i> would almost certainly also fall to <i>Psammotermes hybostoma</i>. Fuller placed <i>Psammotermes</i> in the “Psammotermes group,” whereas this site currently places it in Psammotermitidae following the 2024 split.",
+     "text_es": "Según Fuller (1921), <i>Psammotermes allocerus</i> es probablemente sinónimo de <i>Psammotermes hybostoma</i>; a partir de amplias series de alados, soldados y obreras de Namaqualand y Ovomboland, el autor indicó que, de confirmarse esta sinonimia, <i>Psammotermes fuscofemoralis</i> y <i>Psammotermes assuanensis</i> también pasarían casi con certeza a <i>Psammotermes hybostoma</i>. Fuller ubicó a <i>Psammotermes</i> en el «grupo Psammotermes», mientras que este sitio lo sitúa actualmente en Psammotermitidae tras la división de 2024.",
+     "src": [
+      "S0627"
+     ]
+    },
+    {
+     "text": "根据 Fuller（1921）研究，奇白沙白蚁（<i>Psammotermes allocerus</i>）的有翅成虫触角除 1 头为 15 节外其余均为 16 节，雌虫囟较雄虫更大且更明显，呈陀螺形。兵蚁体型由极小连续过渡至极大，体长 4.1–11 mm，头宽 0.88–1.9 mm（在 1.4 至 1.6 mm 间存在 0.20 mm 间断），头连上颚长 2.2–3.7 mm；右上颚端齿下具一大型阶状齿，其下另有 2–3 枚三角齿或不规则瘤状齿，左侧上颚较规则具 7–9 枚齿（个别仅 3–4 枚）。",
+     "text_en": "According to Fuller (1921), imagoes of <i>Psammotermes allocerus</i> had 16-segmented antennae except for one specimen with 15 segments, and females possessed a larger, brighter, turbinate fontanelle than males. Soldiers intergraded from very small to very large: total length 4.1–11 mm, head width 0.88–1.9 mm (with a 0.20 mm break between 1.4 and 1.6 mm), and head with mandibles 2.2–3.7 mm; the right mandible bore a large step-like tooth below the apical point followed by 2–3 subtriangular or knob-like teeth (up to 6 teeth recorded), while the left mandible usually bore 7–9 teeth (rarely only 3–4).",
+     "text_es": "Según Fuller (1921), los alados de <i>Psammotermes allocerus</i> tenían antenas de 16 artejos salvo un ejemplar con 15, y las hembras presentaban una fontanela más grande, más brillante y turbinada que los machos. Los soldados mostraron gradación continua de muy pequeños a muy grandes: longitud total de 4.1–11 mm, ancho cefálico de 0.88–1.9 mm (con una discontinuidad de 0.20 mm entre 1.4 y 1.6 mm) y cabeza con mandíbulas de 2.2–3.7 mm; la mandíbula derecha tenía un gran diente escalonado bajo el ápice seguido de 2–3 dientes subtriangulares o tuberculares (hasta 6 dientes registrados), mientras que la izquierda solía presentar 7–9 dientes (raramente solo 3–4).",
+     "src": [
+      "S0627"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -93,6 +116,11 @@
    "citation": "Silvestri, F. 1908. B. Archiptera (I.). Termitidae. Denkschriften der Medizinisch-Naturwissenschaftlichen Gesellschaft zu Jena 13: 69–82.",
    "doi": "10.5281/zenodo.16465618",
    "url": "https://zenodo.org/records/16465618"
+  },
+  {
+   "id": "S0627",
+   "citation": "Fuller, C. 1921. The termites of South Africa; Being a Preliminary Notice. South African Journal of Natural History, 3: 14–52.",
+   "url": "https://doi.org/10.5281/zenodo.16391684"
   }
  ],
  "originals": []

@@ -31,7 +31,48 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes indrapurensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角较短，19 节，第 2 节明显长于第 3 节，第 3、4 节等长。"
+    ],
+    "color": [
+     "黄褐色，横带前部、后唇基、上唇、上颚及腹面锈黄色；"
+    ],
+    "eyes": [
+     "复眼较小、突出；",
+     "单眼较大，距复眼略大于 1 个直径；"
+    ],
+    "head": [
+     "前胸背板短于其半宽，略窄于连眼头宽，前缘直、侧角圆、后缘中央极微凹入。"
+    ],
+    "mandibles": [
+     "后唇基短，隆起部远未达上颚髁。"
+    ],
+    "measurements": [
+     "带翅体长 23.5 mm，无翅长 10 mm，前翅长 19 mm，头长与头宽均为 2.39 mm，前胸背板宽 2.09 mm。"
+    ],
+    "pronotum": [
+     "前胸背板短于其半宽，略窄于连眼头宽，前缘直、侧角圆、后缘中央极微凹入。"
+    ],
+    "wings": [
+     "翅半透明、微黄；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes indrapurensis",
+  "source": {
+   "citation": "Nils Holmgren (1913). Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region.",
+   "id": "S0089",
+   "locator": "p. 138 (Kungl. Svenska Vetenskaps-Akademiens Handlingar, 50(2))"
+  },
+  "status": "ok",
+  "zh": "因德拉普拉土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-indrapurensis/",
  "rank": "species",
  "subspecies": [],

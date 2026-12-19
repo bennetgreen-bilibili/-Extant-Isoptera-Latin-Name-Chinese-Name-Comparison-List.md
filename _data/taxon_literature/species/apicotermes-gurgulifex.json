@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "蚁巢形态",
@@ -15,12 +15,40 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新种记述、量度与行为种概念",
+   "heading_en": "New species description, measurements, and ethospecies concept",
+   "heading_es": "Descripción, medidas y concepto de etoespecie",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1956）研究，喉头尖白蚁（<i>Apicotermes gurgulifex</i>）为记述自安哥拉的新种（该研究当时置于白蚁科（Termitidae），本站现置于尖白蚁亚科（Apicotermitinae））。正模兵蚁与蚁巢由 A. W. Exell 于 1937 年 4 月采自安哥拉隆达（Vila Henrique de Carvalho 附近）沙土中，并由 W. V. Harris 与工蚁一同发现，现藏于大英博物馆（自然历史）；副模群体采自安哥拉敦多。正模兵蚁量度（mm）：含上颚头长 4.63、头长至上颚侧基 3.21、头宽 2.51、头厚 1.77、后颏长 2.04、左上颚长 1.81、前胸背板长 0.96、宽 1.94、后足胫节长 1.96。",
+     "text_en": "According to Emerson (1956), <i>Apicotermes gurgulifex</i> was described as a new species from Angola (treated then in Termitidae; currently placed in Apicotermitinae on this site). The dried holotype soldier and nest structure were collected in April 1937 in sandy soil at Lunda, near Vila Henrique de Carvalho, Angola, by A. W. Exell and found with workers by W. V. Harris (deposited in the British Museum, Natural History), with a paratype colony from Dundo, Angola. Holotype soldier measurements (mm) are: head length with mandibles 4.63, head length to side base of mandibles 3.21, head width 2.51, head thickness 1.77, postmentum length 2.04, left mandible length 1.81, pronotum length 0.96, pronotum width 1.94, and hind tibia length 1.96.",
+     "text_es": "Según Emerson (1956), <i>Apicotermes gurgulifex</i> fue descrita como especie nueva de Angola (tratada entonces en Termitidae; actualmente en Apicotermitinae en este sitio). El soldado holotipo seco y la estructura del nido fueron recolectados en abril de 1937 en suelo arenoso de Lunda, cerca de Vila Henrique de Carvalho, Angola, por A. W. Exell y hallados con obreros por W. V. Harris (depositados en el Museo Británico de Historia Natural), junto con una colonia paratipo de Dundo, Angola. Las medidas del holotipo (mm) son: longitud cefálica con mandíbulas 4,63, hasta la base lateral mandibular 3,21, anchura cefálica 2,51, grosor cefálico 1,77, longitud del postmentón 2,04, longitud mandibular izquierda 1,81, longitud del pronoto 0,96, anchura del pronoto 1,94 y longitud de la tibia posterior 1,96.",
+     "src": [
+      "S0707"
+     ]
+    },
+    {
+     "text": "根据 Emerson（1956）研究，喉头尖白蚁（<i>Apicotermes gurgulifex</i>）与近缘种德纳尖白蚁（<i>Apicotermes desneuxi</i>）的主要区分在于工蚁筑巢本能行为所形成的巢壁表面构造（因此作为“行为种”提出），形态上仅见兵蚁额部与头顶间侧面轮廓呈较均匀凸弧形，而德纳尖白蚁（<i>Apicotermes desneuxi</i>）的额与头顶间具夹角且头顶较平。",
+     "text_en": "According to Emerson (1956), <i>Apicotermes gurgulifex</i> is distinguished from its closest relative <i>Apicotermes desneuxi</i> primarily by ethological differences in nest wall surface structure produced by worker building behavior (proposed as an ethospecies), while the sole morphological difference noted in the soldier is an evenly convex profile between the front and vertex of the head, compared with an angled junction and flatter top in <i>Apicotermes desneuxi</i>.",
+     "text_es": "Según Emerson (1956), <i>Apicotermes gurgulifex</i> se distingue de su pariente más cercana <i>Apicotermes desneuxi</i> principalmente por diferencias etológicas en la estructura superficial de la pared del nido construida por los obreros (propuesta como etoespecie), mientras que la única diferencia morfológica detectada en el soldado es el perfil uniformemente convexo entre la frente y el vértex, frente a la unión angulosa y parte superior más plana en <i>Apicotermes desneuxi</i>.",
+     "src": [
+      "S0707"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0707",
+   "citation": "Emerson, A. E. 1956. Ethospecies, ethotypes, taxonomy, and evolution of Apicotermes and Allognathotermes (Isoptera, Termitidae). American Museum Novitates, 1771: 1–31.",
+   "url": "https://archive.org/details/ethospeciesetho1771emer"
   }
  ]
 }

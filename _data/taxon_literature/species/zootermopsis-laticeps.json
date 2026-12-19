@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "表皮烃表型与对抗行为",
+   "heading_en": "Hydrocarbon phenotype and agonistic behavior",
+   "heading_es": "Fenotipo de hidrocarburos y comportamiento agonístico",
+   "paragraphs": [
+    {
+     "text": "根据 Haverty & Thorne（1989）研究，宽头动白蚁（<i>Zootermopsis laticeps</i>，当时置于 Termopsidae，本站现置于古白蚁科 Archotermopsidae）对应表皮烃表型 IV，其拟工蚁和兵蚁均对另外三种表型——狭颈动白蚁（<i>Zootermopsis angusticollis</i>，表型 II）及内华达动白蚁（<i>Zootermopsis nevadensis</i>，表型 I 和 III）——表现出对抗行为。实验用巢群采自亚利桑那州东南部，饲养于腐朽柳木上；由于地理隔离与寄主差异，该种在自然条件下不可能与其他三种动白蚁属（<i>Zootermopsis</i>）表型相遇。",
+     "text_en": "According to Haverty & Thorne (1989), <i>Zootermopsis laticeps</i> (placed in Termopsidae at the time; currently in Archotermopsidae on this site) corresponds to hydrocarbon phenotype IV. Both pseudergates and soldiers respond agonistically toward the other three phenotypes: <i>Zootermopsis angusticollis</i> (II) and <i>Zootermopsis nevadensis</i> (I and III). Experimental colonies originated from southeastern Arizona and were maintained on decayed willow; owing to geographic isolation and host differences, natural encounters with the other phenotypes are not possible.",
+     "text_es": "Según Haverty & Thorne (1989), <i>Zootermopsis laticeps</i> (ubicada entonces en Termopsidae; actualmente en Archotermopsidae en este sitio) corresponde al fenotipo de hidrocarburos IV. Tanto los pseudergados como los soldados responden de forma agonística hacia los otros tres fenotipos: <i>Zootermopsis angusticollis</i> (II) y <i>Zootermopsis nevadensis</i> (I y III). Las colonias experimentales procedieron del sureste de Arizona y se mantuvieron sobre sauce en descomposición; debido al aislamiento geográfico y las diferencias de hospedador, los encuentros naturales con los demás fenotipos no son posibles.",
+     "src": [
+      "S0851"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态鉴别与分布",
+   "heading_en": "Morphological identification and distribution",
+   "heading_es": "Identificación morfológica y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Thorne 与 Haverty（1989）研究（当时置于旧原白蚁科 <i>Termopsidae</i>，本站现置于古白蚁科（<i>Archotermopsidae</i>）），宽头动白蚁（<i>Zootermopsis laticeps</i>）非兵蚁品级右上颚副齿呈中间状态：部分愈合，但副齿尖端仍与第一缘齿侧缘分离；该特征对应表皮碳氢化合物表型 IV。在外部形态上，宽头动白蚁（<i>Zootermopsis laticeps</i>）各品级前胸背板前侧角均具明显棱角（而狭颈动白蚁（<i>Zootermopsis angusticollis</i>）与内华达动白蚁（<i>Zootermopsis nevadensis</i>）为圆角），兵蚁体长 16–22 mm，头宽、上颚与头近等长，有翅成虫含翅长 25–30 mm。该研究检视了美国亚利桑那州 Cochise、Graham 和 Santa Cruz 县的 8 个群体；该种分布于亚利桑那州中部与东南部、新墨西哥州西南部及墨西哥北部沿水道的柳树、杨树和悬铃木活树湿腐木中。",
+     "text_en": "According to Thorne and Haverty (1989) (then placed in <i>Termopsidae</i>; currently placed in <i>Archotermopsidae</i> on this site), the subsidiary tooth on the right mandible of nonsoldier castes of <i>Zootermopsis laticeps</i> is intermediate—partly fused, yet with its apex remaining separate from the side of the first marginal tooth—corresponding to cuticular hydrocarbon phenotype IV. Externally, all castes have distinctly angulate anterolateral corners of the pronotum (rounded in <i>Zootermopsis angusticollis</i> and <i>Zootermopsis nevadensis</i>); soldiers measure 16–22 mm long with a broad head and mandibles about as long as the head, and alates reach 25–30 mm including wings. Eight colonies were examined from Cochise, Graham, and Santa Cruz counties, Arizona; the species inhabits moist, rotting wood of living willow, cottonwood, and sycamore along watercourses in central and southeastern Arizona, southwestern New Mexico, and northern Mexico.",
+     "text_es": "Según Thorne y Haverty (1989) (entonces ubicado en <i>Termopsidae</i>; actualmente en <i>Archotermopsidae</i> en este sitio), el diente subsidiario de la mandíbula derecha en las castas no soldado de <i>Zootermopsis laticeps</i> presenta una condición intermedia: parcialmente fusionado, pero con su ápice aún separado del borde del primer diente marginal, en correspondencia con el fenotipo de hidrocarburos cuticulares IV. Externamente, todas las castas muestran ángulos anterolaterales del pronoto marcadamente angulosos (redondeados en <i>Zootermopsis angusticollis</i> y <i>Zootermopsis nevadensis</i>); los soldados miden 16–22 mm con cabeza ancha y mandíbulas casi tan largas como la cabeza, y los alados alcanzan 25–30 mm con alas. Se examinaron ocho colonias de los condados de Cochise, Graham y Santa Cruz (Arizona); habita madera húmeda y en descomposición de sauces, álamos y sicómoros vivos junto a cursos de agua en el centro y sureste de Arizona, suroeste de Nuevo México y norte de México.",
+     "src": [
+      "S0848"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0851",
+   "citation": "Haverty, M. I., & Thorne, B. L. 1989. Agonistic behavior correlated with hydrocarbon phenotypes in dampwood termites, Zootermopsis (Isoptera: Termopsidae). Journal of Insect Behavior, 2(4): 523–543.",
+   "url": "https://doi.org/10.1007/BF01053352"
+  },
+  {
+   "id": "S0848",
+   "citation": "Thorne, B. L. & Haverty, M. I. 1989. Accurate Identification of Zootermopsis Species (Isoptera: Termopsidae) Based on a Mandibular Character of Nonsoldier Castes. Annals of the Entomological Society of America, 82(3): 262–266.",
+   "url": "https://doi.org/10.1093/aesa/82.3.262"
+  }
+ ]
+}

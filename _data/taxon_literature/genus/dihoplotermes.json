@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属的建立与诊断特征",
+   "heading_en": "Establishment and diagnosis of the genus",
+   "heading_es": "Establecimiento y diagnóstico del género",
+   "paragraphs": [
+    {
+     "text": "根据 Araujo（1961）研究，双戟白蚁属（<i>Dihoplotermes</i>）作为巴西白蚁科（<i>Termitidae</i>）新属建立，模式种为非凡双戟白蚁（<i>Dihoplotermes inusitatus</i>）。该属具二型兵蚁（大型和小型），均具不对称弹击式上颚、对称上唇、圆锥形额突，且头部前侧角上颚髁上方各具 1 枚向前突出的刺；胫节距式 3-2-2，中足胫节外侧具 1 枚粗刺。有翅成虫及工蚁上颚端齿明显大于第一缘齿，右颚无第二缘齿痕迹，左颚具小而明显的第三缘齿（以小凹刻与愈合的第一、第二缘齿分开）。作者指出该属最接近仅具单型兵蚁、上唇二裂且不对称的角扭白蚁属（<i>Cornicapritermes</i>）。",
+     "text_en": "According to Araujo (1961), <i>Dihoplotermes</i> was established as a new Brazilian genus of <i>Termitidae</i> (<i>Termitinae</i>), with <i>Dihoplotermes inusitatus</i> as the type species. It is characterized by dimorphic soldiers (major and minor) possessing asymmetrical snapping mandibles, a symmetrical labrum, a conical frontal projection, and a forward-projecting spine on each anterolateral angle of the head above the mandibular condyle. Tibial spurs are 3-2-2, with a heavy spine on the outer aspect of the middle tibia. Imago-worker mandibles have an apical tooth distinctly larger than the first marginal, no second marginal tooth on the right mandible, and a small but conspicuous third marginal separated by a small indentation from the fused first and second on the left mandible. It is closest to <i>Cornicapritermes</i>, which has only one soldier form and a bilobed asymmetrical labrum.",
+     "text_es": "Según Araujo (1961), <i>Dihoplotermes</i> fue establecido como un nuevo género brasileño de <i>Termitidae</i> (<i>Termitinae</i>), con <i>Dihoplotermes inusitatus</i> como especie tipo. Se caracteriza por soldados dimórficos (mayores y menores) con mandíbulas asimétricas de chasquido, labro simétrico, proyección frontal cónica y una espina proyectada hacia adelante en cada ángulo anterolateral de la cabeza sobre el cóndilo mandibular. Las espinas tibiales siguen la fórmula 3-2-2, con una espina robusta en el lado externo de la tibia media. Las mandíbulas de imagos y obreras presentan el diente apical claramente mayor que el primer marginal, ausencia de segundo marginal en la derecha y un tercer marginal pequeño pero conspicuo en la izquierda separado por una pequeña muesca de la fusión del primero y segundo. Su género más próximo es <i>Cornicapritermes</i>, que solo tiene una forma de soldado y labro bilobulado asimétrico.",
+     "src": [
+      "S0715"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0715",
+   "citation": "Araujo, R. L. 1961. New genus and species of Brazilian termite (Isoptera, Termitidae). Revista Brasileira de Biologia, 21(1): 105–111.",
+   "url": "https://archive.org/details/brazilian-journal-of-biology_1961-06_21_1"
   }
  ],
  "originals": [

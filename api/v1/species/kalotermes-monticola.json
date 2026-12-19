@@ -27,7 +27,32 @@
  },
  "isTypeSpecies": false,
  "latin": "Kalotermes monticola",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，较近缘的 K. flavicollis 更短粗。"
+    ],
+    "mandibles": [
+     "上颚外侧均匀弯曲，无基部瘤突。"
+    ],
+    "pronotum": [
+     "前胸背板窄于头。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "kalotermes",
+  "latin": "Kalotermes monticola",
+  "source": {
+   "citation": "Sjöstedt Y. 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53–55.",
+   "id": "S0516",
+   "locator": "p. 53, Calotermes monticola n. sp."
+  },
+  "status": "ok",
+  "zh": "山栖木白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-monticola/",
  "rank": "species",
  "subspecies": [

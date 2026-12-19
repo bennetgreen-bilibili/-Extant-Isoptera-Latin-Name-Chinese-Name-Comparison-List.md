@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "碳释放中的甲烷份额",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新种记述与量度",
+   "heading_en": "Original description and measurements",
+   "heading_es": "Descripción original y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1928）研究，具瘤岗白蚁（<i>Jugositermes tuberculatus</i>）系依据 1 头正模兵蚁建立，模式产地为喀麦隆 Bipindi（G. Zenker 于 1920 年采集，编号 No. 27），标本存密歇根州安娜堡动物学博物馆（Museum of Zoology, Ann Arbor），采自含大量 <i>Mirotermes (Cubitermes) fungifaber</i> 工蚁和兵蚁的同一标本瓶中。正模兵蚁量度为：体长 8.50 mm，头长 3.86 mm，头宽 2.03 mm，触角长 2.14 mm（15 节），前胸背板长 0.86 mm、宽 1.70 mm，后足胫节长 1.30 mm，左上颚长 1.28 mm。",
+     "text_en": "According to Emerson (1928), <i>Jugositermes tuberculatus</i> was described from a single holotype soldier collected at Bipindi, Cameroon (G. Zenker Coll., 1920, No. 27; deposited in the Museum of Zoology, Ann Arbor, Michigan), found in a vial containing numerous workers and soldiers of <i>Mirotermes (Cubitermes) fungifaber</i>. Measurements of the holotype soldier are: total length 8.50 mm, head length 3.86 mm, head width 2.03 mm, antennae 2.14 mm (15 segments), pronotum 0.86 × 1.70 mm, hind tibia 1.30 mm, and left mandible 1.28 mm.",
+     "text_es": "Según Emerson (1928), <i>Jugositermes tuberculatus</i> fue descrita a partir de un único soldado holotipo recolectado en Bipindi, Camerún (G. Zenker Coll., 1920, No. 27; depositado en el Museum of Zoology, Ann Arbor, Michigan), hallado en un vial con numerosos obreros y soldados de <i>Mirotermes (Cubitermes) fungifaber</i>. Las medidas del soldado holotipo son: longitud total 8,50 mm, longitud cefálica 3,86 mm, ancho cefálico 2,03 mm, antenas 2,14 mm (15 artejos), pronoto 0,86 × 1,70 mm, tibia posterior 1,30 mm y mandíbula izquierda 1,28 mm.",
+     "src": [
+      "S0747"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0747",
+   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
   }
  ]
 }

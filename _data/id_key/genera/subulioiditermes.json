@@ -1,0 +1,15 @@
+{
+  "genus_id": "subulioiditermes",
+  "family_id": "termitidae",
+  "subfamily_id": "nasutitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0232"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁与 Oriensubulitermes 极相似；须凭工蚁上颚区分（端齿长于第 1 缘齿，右 M2 清晰，LMI 1–1.35）；肠瓣每脊约 15 枚小刺。",
+    "en": "Soldier very similar to Oriensubulitermes; reliably separated by worker mandibles (apical > M1, right M2 distinct, LMI 1–1.35); enteric valve ~15 small spines per ridge.",
+    "es": "Soldado muy similar a Oriensubulitermes; se separa por mandíbulas de la obrera (apical > M1, M2 derecha distinta, LMI 1–1,35); válvula entérica ~15 espinas pequeñas por cresta."
+  },
+  "traits": {}
+}

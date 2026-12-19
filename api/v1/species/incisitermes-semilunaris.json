@@ -27,7 +27,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Incisitermes semilunaris",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 17 节，第 3 节显著长于第 2 节且为第 4 节的 2 倍。"
+    ],
+    "color": [
+     "头黄褐色、前部较暗，上颚黑色，其余体淡黄。"
+    ],
+    "head": [
+     "前胸背板宽近等于头宽，半月形，长显著大于半宽，前缘凹入，后缘略凹。"
+    ],
+    "labrum": [
+     "上唇宽大于长，四方圆角。"
+    ],
+    "mandibles": [
+     "上颚较宽、相对较短而极粗壮，强镰状弯曲；",
+     "左上颚第 1 中齿三角形，第 2、3 齿延长且二裂；",
+     "右上颚具两个等大三角形中齿。"
+    ],
+    "measurements": [
+     "体长 9–11 mm，连上颚头长 3.95–4.37 mm，去上颚头长 2.81–3.23 mm，头宽 2.12–2.32 mm；",
+     "前胸背板长 1.10–1.29 mm，宽 2.05–2.2 mm。"
+    ],
+    "pilosity": [
+     "头具较密刚毛，每腹背板具两排刚毛（前排长于后排）。"
+    ],
+    "pronotum": [
+     "前胸背板宽近等于头宽，半月形，长显著大于半宽，前缘凹入，后缘略凹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "incisitermes",
+  "latin": "Incisitermes semilunaris",
+  "source": {
+   "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. 479 pp.",
+   "id": "S0888",
+   "locator": "Calotermes (Neotermes) semilunaris N. and K. Holmgren / part-001.txt"
+  },
+  "status": "ok",
+  "zh": "半月楹白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-semilunaris/",
  "rank": "species",
  "subspecies": [],

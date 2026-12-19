@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -23,12 +23,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "消化道特征与类群界限",
+   "heading_en": "Gut morphology and group delimitation",
+   "heading_es": "Morfología intestinal y delimitación del grupo",
+   "paragraphs": [
+    {
+     "text": "根据 Gathorne-Hardy（2001）研究，基于工蚁肠道结构，此前因兵蚁形态与食土习性相似而被归入锥白蚁属（<i>Subulitermes</i>）类群的东南亚食土象白蚁亚科（Nasutitermitinae）诸属应改归象白蚁属（<i>Nasutitermes</i>）类群：真正的锥白蚁属（<i>Subulitermes</i>）第一后肠段（P1）短，且中肠—后肠交界处无混合段，而东南亚食土各属均具有极长的第一后肠段（P1）和混合段。因此，锥白蚁属（<i>Subulitermes</i>）类群不见于东南亚、新几内亚与马达加斯加，而分布于澳大利亚、新热带区与非洲。",
+     "text_en": "According to Gathorne-Hardy (2001), worker gut morphology indicates that South-East Asian soil-feeding Nasutitermitinae previously placed in the <i>Subulitermes</i>-group should be reassigned to the <i>Nasutitermes</i>-group: true <i>Subulitermes</i> possesses a short first section of the proctodeum (P1) and lacks a mixed segment at the mesenteric–proctodeal junction, whereas all South-East Asian soil-feeding genera have a very long P1 and a mixed segment. Accordingly, the <i>Subulitermes</i>-group is absent from South-East Asia, New Guinea, and Madagascar, occurring instead in Australia, the Neotropics, and Africa.",
+     "text_es": "Según Gathorne-Hardy (2001), la morfología intestinal de los obreros indica que los Nasutitermitinae geófagos del sudeste asiático anteriormente incluidos en el grupo <i>Subulitermes</i> deben reasignarse al grupo <i>Nasutitermes</i>: el verdadero <i>Subulitermes</i> posee un primer segmento del proctodeo (P1) corto y carece de segmento mixto en la unión mesentérico-proctodeal, mientras que todos los géneros geófagos del sudeste asiático presentan un P1 muy largo y un segmento mixto. En consecuencia, el grupo <i>Subulitermes</i> está ausente del sudeste asiático, Nueva Guinea y Madagascar, hallándose en cambio en Australia, el Neotrópico y África.",
+     "src": [
+      "S0232"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0232",
+   "citation": "Gathorne-Hardy, F. J. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506.",
+   "url": "https://doi.org/10.1080/002229301317067647"
   }
  ]
 }

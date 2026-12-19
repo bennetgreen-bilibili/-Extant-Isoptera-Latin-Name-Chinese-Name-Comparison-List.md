@@ -1,0 +1,21 @@
+{
+  "zh_name": "葱头象白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Nasutitermes bulbiceps (Holmgren) (key to soldiers)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（大兵蚁）",
+      "text": "鼻颇长；背面轮廓近直；触角 14 节，第 3 节长于第 2 节。量度（据 Holmgren 1914，mm）：连鼻头长 2.50–2.55，无鼻头长 1.33–1.41，头宽 1.63，前胸背板宽 0.76。"
+    },
+    {
+      "label": "鉴别特征（小兵蚁）",
+      "text": "触角 13 节。量度（mm）：连鼻头长 2.09，无鼻头头长 1.10，头宽 1.18，前胸背板宽 0.65。"
+    }
+  ]
+}

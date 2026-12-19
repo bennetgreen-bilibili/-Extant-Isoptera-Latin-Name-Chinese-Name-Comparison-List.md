@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分布新记录与生态习性",
+   "heading_en": "New distribution records and ecological habits",
+   "heading_es": "Nuevos registros de distribución y hábitos ecológicos",
+   "paragraphs": [
+    {
+     "text": "根据 Torales 和 Fontes（2008）研究，短角倒钩白蚁（<i>Onkotermes brevicorniger</i>）在阿根廷的分布主要对应干旱的蒙特（Monte）植物地理区（27°–44°S，年均温 13–15.5°C，年降水 80–250 mm），并延伸至丘布特省巴尔德斯半岛及西部查科亚区一处地点（圣地亚哥-德尔埃斯特罗省科波国家公园）。该研究检视了科尔多瓦省（科斯金、卡皮亚德尔蒙特）、卡塔马卡省（洛斯瓦雷拉）与图库曼省（基尔梅斯）的标本，并首次记录了该种出现于城市环境——科斯金（Cosquín）城区林荫地石块下及活树干基部腐皮下，其中 1 份样本（LRFC 1789）采自基部直径约 40 cm 的大树基部腐木中，与西部皱白蚁（<i>Rugitermes occidentalis</i>）群落共栖。",
+     "text_en": "According to Torales and Fontes (2008), the distribution of <i>Onkotermes brevicorniger</i> in Argentina corresponds mainly to the arid Monte Phytogeographical Region (27°–44°S; mean annual temperature 13–15.5°C; rainfall 80–250 mm), extending to the Península de Valdés area of Chubut Province and one locality in the Western Chacoan District (Copo National Park, Santiago del Estero Province). The authors examined material from Córdoba (Cosquín, Capilla del Monte), Catamarca (Los Varela), and Tucumán (Quilmes), and reported the first urban record in the city of Cosquín, where colonies were common under stones and rotten bark of living tree trunks; sample LRFC 1789 was taken inside exposed rotten wood at the base of a large living tree (basal diameter ca. 40 cm) also inhabited by <i>Rugitermes occidentalis</i>.",
+     "text_es": "Según Torales y Fontes (2008), la distribución de <i>Onkotermes brevicorniger</i> en Argentina corresponde principalmente a la árida Región Fitogeográfica del Monte (27°–44°S; temperatura media anual de 13–15,5°C; precipitaciones de 80–250 mm), extendiéndose hasta la zona de Península de Valdés en la provincia de Chubut y una localidad del Distrito Chaqueño Occidental (Parque Nacional Copo, provincia de Santiago del Estero). Los autores examinaron material de Córdoba (Cosquín, Capilla del Monte), Catamarca (Los Varela) y Tucumán (Quilmes), y registraron por primera vez la especie en un área urbana (ciudad de Cosquín), donde era común bajo piedras y corteza podrida de troncos vivos; la muestra LRFC 1789 se recolectó en madera podrida en la base de un gran árbol vivo (diámetro basal ca. 40 cm) también habitado por <i>Rugitermes occidentalis</i>.",
+     "src": [
+      "S0573"
+     ]
+    },
+    {
+     "text": "根据 Torales 和 Fontes（2008）研究，短角倒钩白蚁（<i>Onkotermes brevicorniger</i>）取食土壤中的植物残体、腐木及可能直接取食富含有机质的土壤，在干旱区常出现于牛粪内及其下方土中蚁道（牛粪起到“天然诱饵”作用）。兵蚁极其稀少：洛斯瓦雷拉采集的数百头觅食工蚁中仅混有 2 头兵蚁。与瘤额倒钩白蚁（<i>Onkotermes corochus</i>）相比，短角倒钩白蚁（<i>Onkotermes brevicorniger</i>）兵蚁头壳更小且颜色更深，无额部小结与皱纹，后唇基倾角仅约 30°，上颚弯曲更明显；工蚁体型较大、颜色略深，头部前部最宽而呈略梯形。",
+     "text_en": "According to Torales and Fontes (2008), <i>Onkotermes brevicorniger</i> feeds on plant remains in soil, rotten wood, and possibly organic-rich soil, and in arid zones is frequently collected inside bovine dung and underlying soil galleries (the dung acting as a natural bait). Soldiers are extremely rare: only 2 soldiers were obtained among hundreds of foraging workers at Los Varela. Compared with <i>Onkotermes corochus</i>, the soldier has a smaller, darker head capsule without frontal knobs or wrinkles, a less inclined postclypeus (30°), and more strongly curved mandibles; the worker is larger, slightly darker, and has a somewhat trapezoidal head widest anteriorly.",
+     "text_es": "Según Torales y Fontes (2008), <i>Onkotermes brevicorniger</i> se alimenta de restos vegetales en el suelo, madera podrida y posiblemente suelo rico en materia orgánica; en zonas áridas se recolecta con frecuencia dentro del estiércol bovino y en galerías del suelo subyacentes (actuando el estiércol como cebo natural). Los soldados son sumamente raros: solo se obtuvieron 2 soldados entre cientos de obreros forrajeadores en Los Varela. En comparación con <i>Onkotermes corochus</i>, el soldado tiene la cápsula cefálica más pequeña y oscura, sin nódulos ni arrugas frontales, el postclípeo menos inclinado (30°) y mandíbulas más curvadas; el obrero es más grande, algo más oscuro y posee una cabeza ligeramente trapezoidal más ancha anteriormente.",
+     "src": [
+      "S0573"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0573",
+   "citation": "Torales, G. J., & Fontes, L. R. 2008. Onkotermes corochus, a new species of termite from Argentina (Isoptera, Termitidae, Termitinae). Sociobiology 52(3): 471–484.",
+   "url": "https://archive.org/details/OnkotermesCorochusANewSpeciesOfTermiteFromArgentinaisoptera"
+  }
+ ]
+}

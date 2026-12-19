@@ -27,7 +27,30 @@
  },
  "isTypeSpecies": false,
  "latin": "Incisitermes snyderi",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "measurements": [
+     "体长大于 6.5 mm；",
+     "具长头型（头长 2.3–2.6 mm，后颏长 < 1.9 mm，头宽 < 1.6 mm）与短头型（头长 < 2.3 mm，头宽 < 1.5 mm，第 3 触角节不长于第 4 与第 5 节之和，头长大于宽、L/W > 1.40，触角通常少于 16 节）。"
+    ],
+    "pronotum": [
+     "前胸背板前缘深凹或刻裂。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "incisitermes",
+  "latin": "Incisitermes snyderi",
+  "source": {
+   "citation": "Nickle D. A. & Collins M. S. 1989. Key to the Kalotermitidae of eastern United States with a new Neotermes from Florida (Isoptera). Proceedings of the Entomological Society of Washington 91(2): 269–285.",
+   "id": "S0891",
+   "locator": "p. 285 (soldier key)"
+  },
+  "status": "ok",
+  "zh": "斯奈德楹白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-snyderi/",
  "rank": "species",
  "subspecies": [],

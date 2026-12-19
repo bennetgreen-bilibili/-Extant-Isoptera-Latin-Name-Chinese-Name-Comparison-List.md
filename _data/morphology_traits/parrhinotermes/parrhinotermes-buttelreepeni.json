@@ -1,10 +1,32 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节。"
+   ],
+   "color": [
+    "头囊、触角、胸背板、足与腹部均淡黄色，上唇淡褐黄，上颚淡褐（基部更浅）。"
+   ],
+   "fontanelle": [
+    "囟小、圆形；"
+   ],
+   "head": [
+    "头囊近矩形，最宽位于中点稍下，长大于宽（最大头宽/头长 = 0.85）；"
+   ],
+   "measurements": [
+    "头囊近矩形，最宽位于中点稍下，长大于宽（最大头宽/头长 = 0.85）；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "parrhinotermes",
  "latin": "Parrhinotermes buttelreepeni",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sornnuwat Y., Vongkaluang C. & Takematsu Y. 2004. A taxonomic review of the Rhinotermitidae of Thailand. Kasetsart J.",
+  "id": "S0910",
+  "locator": "GBIF 8770256"
+ },
+ "status": "ok",
  "zh": "巴特里彭棒鼻白蚁"
 }

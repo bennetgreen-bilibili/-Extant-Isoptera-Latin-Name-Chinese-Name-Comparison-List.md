@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新属建立与解剖特征",
+   "heading_en": "Establishment and anatomical features",
+   "heading_es": "Establecimiento y rasgos anatómicos",
+   "paragraphs": [
+    {
+     "text": "根据 Noirot（1966）研究，象牙白蚁属（<i>Eburnitermes</i>）当时置于弓白蚁亚科（Amitermitinae），本站现置于白蚁科（Termitidae）尖白蚁亚科（Apicotermitinae）；该属以格拉塞象牙白蚁（<i>Eburnitermes grassei</i>）为模式种，在外部形态上与宽白蚁属（<i>Eurytermes</i>）相近。兵蚁触角 15 节，后唇基完整，上颚细长、左齿锐而右齿钝，胫节距式 3:2:2，罕见地具有 3 节跗节（工蚁同样 3 节跗节）；兵蚁消化道内无固体食物，推测完全接受工蚁液体（唾液）饲喂。",
+     "text_en": "According to Noirot (1966), <i>Eburnitermes</i> was placed at that time in Amitermitinae (currently placed in subfamily Apicotermitinae on this site), with <i>Eburnitermes grassei</i> as type species, appearing morphologically close to <i>Eurytermes</i>. Soldiers have 15-article antennae, an entire postclypeus, slender mandibles (acute tooth on the left, obtuse tooth on the right), tibial spurs 3:2:2, and unusually three-jointed tarsi (shared with workers). The soldier digestive tract contains no solid food particles, suggesting exclusive liquid feeding (probably worker saliva).",
+     "text_es": "Según Noirot (1966), <i>Eburnitermes</i> se ubicó entonces en Amitermitinae (actualmente en la subfamilia Apicotermitinae en este sitio), con <i>Eburnitermes grassei</i> como especie tipo y afinidades morfológicas con <i>Eurytermes</i>. Los soldados poseen antenas de 15 artejos, posclípeo entero, mandíbulas finas (diente izquierdo agudo y derecho obtuso), espolones tibiales 3:2:2 y tarsos inusualmente de tres artejos (al igual que las obreras). El tubo digestivo del soldado carece de alimento sólido, lo que sugiere alimentación exclusivamente líquida.",
+     "src": [
+      "S0840"
+     ]
+    },
+    {
+     "text": "根据 Noirot（1966）研究，象牙白蚁属（<i>Eburnitermes</i>）工蚁消化道具有与尖白蚁亚科（Apicotermitinae）高度相似的解剖特征：砂囊完全无角质齿装具，中肠正常结束、无混合段，4 条马氏管分别独立开口于中肠后部的小壶腹状膨大内，后肠肠道瓣外侧由 6 枚强烈骨化的瓣片构成并密生短粗刺与细梳状鳞片。",
+     "text_en": "According to Noirot (1966), the worker digestive tract of <i>Eburnitermes</i> shows striking similarities to Apicotermitinae: the gizzard lacks chitinous armature, the midgut terminates normally without a mixed segment, four Malpighian tubules insert independently into small ampulliform dilations near the posterior end of the midgut, and the enteric valve bears six powerfully armed sclerotized valves carrying short robust spines and finely pectinate scales on their outer face.",
+     "text_es": "Según Noirot (1966), el tubo digestivo de la obrera de <i>Eburnitermes</i> presenta notables similitudes con Apicotermitinae: molleja totalmente desprovista de armadura quitinosa, intestino medio de terminación normal sin segmento mixto, cuatro tubos de Malpighi insertados independientemente en pequeñas ampollas al final del intestino medio y válvula entérica armada externamente con seis valvas esclerotizadas provistas de espinas robustas y escamas finamente pectinadas.",
+     "src": [
+      "S0840"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0840",
+   "citation": "Noirot, C. 1966. Description et affinités de deux nouveaux genres d'Amitermitinae (Isoptera, Termitidae). Insectes Sociaux 13(4): 329–346.",
+   "url": "https://doi.org/10.1007/BF02222393"
+  }
+ ]
+}

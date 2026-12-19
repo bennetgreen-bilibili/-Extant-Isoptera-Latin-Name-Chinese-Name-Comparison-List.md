@@ -1,0 +1,26 @@
+{
+  "genus_id": "pseudhamitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "amitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0840"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头略延长、两侧平行或前收窄，触角 14 节，额腺发达、囟前具纵凹，上唇延长，胫距 2:2:2；工蚁肠瓣具 6 条纵嵴（3 长 3 短）。",
+    "en": "Soldier head slightly elongate, sides parallel or narrowing anteriorly, 14 antennal segments, frontal gland developed with longitudinal groove before fontanelle, elongate labrum, spurs 2:2:2.",
+    "es": "Soldado con cabeza ligeramente alargada, lados paralelos o convergentes adelante, 14 artejos antenales, glándula frontal desarrollada con surco longitudinal, labro alargado, espolones 2:2:2."
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "s_fontanelle": [
+      "present"
+    ]
+  }
+}

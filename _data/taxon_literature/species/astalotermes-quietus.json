@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "袋状巢的甲烷浓度",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "筑巢习性与分布",
+   "heading_en": "Nesting biology and distribution",
+   "heading_es": "Biología de nidificación y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1972）研究，该研究共检视了宁静无利器白蚁（<i>Astalotermes quietus</i>）的 51 组巢群标本（来自塞拉利昂、几内亚、科特迪瓦、加纳、尼日利亚、刚果民主共和国、卢旺达及刚果共和国）。在雨林生境中，该种常在离地稍高的细枝或藤蔓上建造由数个巢室组成的小巢，有时也贴附于树干侧面；而在开阔稀树草原中，则常见于方白蚁属（<i>Cubitermes</i>）的蚁丘内。其分布范围从西几内亚稀树草原一直延伸到刚果南部森林。",
+     "text_en": "According to Sands (1972), 51 nest-series of <i>Astalotermes quietus</i> were examined (from Sierra Leone, Guinea, Ivory Coast, Ghana, Nigeria, Democratic Republic of Congo, Rwanda, and Congo-Brazzaville). In rain forest, the species constructs small nests of a few chambers on twigs or creepers slightly above ground level, occasionally plastered on the side of a tree trunk; in open savanna it is commonly found in the mounds of <i>Cubitermes</i> species. Its distribution spans from the Western Guinean Savanna to the southern Congo forest.",
+     "text_es": "Según Sands (1972), se examinaron 51 series de nidos de <i>Astalotermes quietus</i> (procedentes de Sierra Leona, Guinea, Costa de Marfil, Ghana, Nigeria, República Democrática del Congo, Ruanda y Congo-Brazzaville). En la selva lluviosa construye pequeños nidos de pocas cámaras sobre ramitas o trepadoras ligeramente por encima del suelo, a veces adheridos al costado de un tronco; en sabana abierta es frecuente hallarla en los montículos de especies de <i>Cubitermes</i>. Su distribución abarca desde la sabana guineana occidental hasta el bosque del sur del Congo.",
+     "src": [
+      "S0074"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0074",
+   "citation": "Sands, W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology, Supplement 18: 1–244.",
+   "url": "https://doi.org/10.5962/p.192782"
   }
  ]
 }

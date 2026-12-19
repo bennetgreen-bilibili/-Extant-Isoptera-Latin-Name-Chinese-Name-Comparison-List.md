@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "1985 年的属级关系与种检索表",
@@ -45,6 +45,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属界调整与种级异名整理",
+   "heading_en": "Generic delimitation and species synonymy",
+   "heading_es": "Delimitación genérica y sinonimia específica",
+   "paragraphs": [
+    {
+     "text": "根据 Fontes（1985）研究，曲白蚁属（<i>Curvitermes</i>）当时置于象白蚁亚科（Nasutitermitinae），本站现置于白蚁科（Termitidae）聚白蚁亚科（Syntermitinae）。该研究将缩鼻壶头白蚁（<i>Cyrilliotermes strictinasus</i>）和角头壶头白蚁（<i>Cyrilliotermes angulariceps</i>）自曲白蚁属（<i>Curvitermes</i>）移入新建的壶头白蚁属（<i>Cyrilliotermes</i>），并指出两者虽在有翅成虫和工蚁上颚上极为相似，但曲白蚁属（<i>Curvitermes</i>）右上颚第二缘齿更发达、有翅成虫胸背板后缘缺刻较浅，且两者兵蚁的额鼻、上颚和倾斜后唇基形态显著不同。",
+     "text_en": "According to Fontes (1985), <i>Curvitermes</i> (placed at that time in Nasutitermitinae; currently in Syntermitinae on this site) was redefined by transferring <i>Cyrilliotermes strictinasus</i> and <i>Cyrilliotermes angulariceps</i> into the new genus <i>Cyrilliotermes</i>. Although the two genera share closely similar alate and worker mandibles, <i>Curvitermes</i> has a more developed second marginal tooth on the right mandible and shallower median incisions on the posterior margins of the alate thoracic nota, while their soldiers are readily separated by the nose, mandibles, and oblique postclypeus.",
+     "text_es": "Según Fontes (1985), <i>Curvitermes</i> (ubicado entonces en Nasutitermitinae y actualmente en Syntermitinae en este sitio) se redefinió al transferir <i>Cyrilliotermes strictinasus</i> y <i>Cyrilliotermes angulariceps</i> al nuevo género <i>Cyrilliotermes</i>. Aunque ambos géneros comparten mandíbulas muy similares en alados y obreras, <i>Curvitermes</i> presenta el segundo diente marginal de la mandíbula derecha más desarrollado y escotaduras posteriores más someras en los notos torácicos del alado, mientras que sus soldados se distinguen fácilmente por la nariz, las mandíbulas y el posclípeo oblicuo.",
+     "src": [
+      "S0754"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -56,6 +71,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0754",
+   "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical region (Isoptera, Termitidae). Revista Brasileira de Zoologia 3(1): 7–25.",
+   "url": "https://archive.org/details/new-genera-and-new-species-of-nasutitermitinae-1985"
   }
  ],
  "originals": [

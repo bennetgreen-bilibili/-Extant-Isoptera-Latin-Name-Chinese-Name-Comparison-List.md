@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -30,6 +30,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "孑遗分布、异名与分类地位",
+   "heading_en": "Relict distribution, synonymy, and taxonomic position",
+   "heading_es": "Distribución relicta, sinonimia y posición taxonómica",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1942）研究，洞白蚁属（<i>Porotermes</i>）是典型的原始孑遗类群，现知 3 种分别分布于澳大利亚与塔斯马尼亚的亚当森洞白蚁（<i>Porotermes adamsoni</i>）、南非的扁头洞白蚁（<i>Porotermes planiceps</i>）以及智利的方颈洞白蚁（<i>Porotermes quadricollis</i>）。该研究将旧属名 <i>Planitermes</i> 作为洞白蚁属（<i>Porotermes</i>）的异名，并指出其与胄白蚁属（<i>Stolotermes</i>）演化水平相近。",
+     "text_en": "According to Emerson (1942), <i>Porotermes</i> represents a relict primitive termite genus known from three species in peripheral regions: <i>Porotermes adamsoni</i> in Australia and Tasmania, <i>Porotermes planiceps</i> in South Africa, and <i>Porotermes quadricollis</i> in Chile. Emerson (1942) treated <i>Planitermes</i> as a synonym of <i>Porotermes</i> and considered the genus to stand at roughly the same evolutionary level as <i>Stolotermes</i>.",
+     "text_es": "Según Emerson (1942), <i>Porotermes</i> representa un género primitivo relicto conocido por tres especies en regiones periféricas: <i>Porotermes adamsoni</i> en Australia y Tasmania, <i>Porotermes planiceps</i> en Sudáfrica y <i>Porotermes quadricollis</i> en Chile. Emerson (1942) consideró a <i>Planitermes</i> como sinónimo de <i>Porotermes</i> y estimó que el género se halla en un nivel evolutivo similar al de <i>Stolotermes</i>.",
+     "src": [
+      "S0881"
+     ]
+    },
+    {
+     "text": "根据 Emerson（1942）研究，因洞白蚁属（<i>Porotermes</i>）与胄白蚁属（<i>Stolotermes</i>）亲缘关系不足以归入同一亚科，该研究为洞白蚁属（<i>Porotermes</i>）建立了新亚科 Porotermitinae，当时置于草白蚁科（<i>Hodotermitidae</i>）（本站现置于胄白蚁科（<i>Stolotermitidae</i>））。在形态上，洞白蚁属（<i>Porotermes</i>）后足胫节在两枚端刺之间具一亚端刺，比胄白蚁属（<i>Stolotermes</i>）更原始，且兵蚁上颚亦较接近 Termopsinae；但其有翅成虫—若虫上颚与动白蚁属（<i>Zootermopsis</i>）相似，在这一点上不如胄白蚁属（<i>Stolotermes</i>）原始。",
+     "text_en": "According to Emerson (1942), <i>Porotermes</i> was considered not close enough to <i>Stolotermes</i> to share the same subfamily, so he erected the new subfamily Porotermitinae for <i>Porotermes</i> within Hodotermitidae (this site now places <i>Porotermes</i> in Stolotermitidae). Morphologically, the presence of a subapical spine between the two apical spines on the hind tibiae and the soldier mandible shape are more primitive than in <i>Stolotermes</i>, whereas its imago-nymph mandible resembles that of <i>Zootermopsis</i> and is less primitive than in <i>Stolotermes</i>.",
+     "text_es": "Según Emerson (1942), <i>Porotermes</i> no estaba suficientemente emparentado con <i>Stolotermes</i> como para compartir la misma subfamilia, por lo que erigió la nueva subfamilia Porotermitinae para <i>Porotermes</i> dentro de Hodotermitidae (este sitio sitúa actualmente a <i>Porotermes</i> en Stolotermitidae). Morfológicamente, la presencia de una espina subapical entre las dos espinas apicales de las tibias posteriores y la forma mandibular del soldado son más primitivas que en <i>Stolotermes</i>, mientras que la mandíbula imago-ninfa se asemeja a la de <i>Zootermopsis</i> y es menos primitiva que en <i>Stolotermes</i>.",
+     "src": [
+      "S0881"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +64,11 @@
    "id": "S0586",
    "citation": "Mjöberg, E. 1920. Results of Dr E. Mjöberg's Swedish scientific expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15).",
    "url": "https://archive.org/details/biostor-105562"
+  },
+  {
+   "id": "S0881",
+   "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
+   "url": "https://archive.org/details/relationsrelictno11emer"
   }
  ]
 }

@@ -1,0 +1,17 @@
+{
+  "zh_name": "刚果小白蚁",
+  "note": "据 Filippo Silvestri (1914) 原文整理。",
+  "sources": [
+    {
+      "id": "S0534",
+      "citation": "Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.",
+      "locator": "Boll. Lab. Zool. gen. agr. Portici 9 (1914), under Microtermes congoensis (Sjöst.)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征",
+      "text": "有翅成虫与兵蚁形态附记（Silvestri 1914，采自安哥拉罗安达及刚果博马）：雌性有翅成虫前翅（含翅鳞）长 13.5 mm，略大于 Sjöstedt 记载的刚果标本。兵蚁触角第 3 节有时具多少退化的基部分节。"
+    }
+  ]
+}

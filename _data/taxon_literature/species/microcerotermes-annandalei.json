@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "印度南部与喀拉拉邦新记录及形态",
+   "heading_en": "New record from southern India and Kerala",
+   "heading_es": "Nuevo registro en el sur de la India y Kerala",
+   "paragraphs": [
+    {
+     "text": "根据 Anushya 与 Swaran（2024）研究，安嫩代尔锯白蚁（<i>Microcerotermes annandalei</i>）首次记录于印度喀拉拉邦及整个印度南部，标本采自坎努尔县普图尔圣林与椰子园（ZSI/WGRC/I.R.-INV.26919、KU/PNRC/ZL/264、KU/PNRC/ZL/652）以及卡萨拉戈德县 Valiyaparamba 海岸与贝杜尔椰子园（KU/PNRC/ZL/122、KU/PNRC/ZL/678–679）。该研究当时将本种置于白蚁科（<i>Termitidae</i>）白蚁亚科（<i>Termitinae</i>），本站现置于锯白蚁亚科（<i>Microcerotermitinae</i>）。",
+     "text_en": "According to Anushya and Swaran (2024), <i>Microcerotermes annandalei</i> is reported for the first time from Kerala and all of southern India, based on colonies from Kannur District (Puthur sacred grove and coconut plantation: ZSI/WGRC/I.R.-INV.26919, KU/PNRC/ZL/264, KU/PNRC/ZL/652) and Kasargod District (Valiyaparamba coastal habitat and Bedur coconut plantation: KU/PNRC/ZL/122, KU/PNRC/ZL/678–679). The study followed the older placement in Termitinae (Termitidae), whereas this site places it in Microcerotermitinae.",
+     "text_es": "Según Anushya y Swaran (2024), <i>Microcerotermes annandalei</i> se registra por primera vez en Kerala y en todo el sur de la India, a partir de colonias del distrito de Kannur (bosque sagrado y plantación de cocoteros en Puthur: ZSI/WGRC/I.R.-INV.26919, KU/PNRC/ZL/264, KU/PNRC/ZL/652) y del distrito de Kasargod (hábitat costero de Valiyaparamba y plantación de cocoteros de Bedur: KU/PNRC/ZL/122, KU/PNRC/ZL/678–679). El estudio siguió la clasificación anterior en Termitinae (Termitidae), mientras que este sitio la ubica en Microcerotermitinae.",
+     "src": [
+      "S0853"
+     ]
+    },
+    {
+     "text": "根据 Anushya 与 Swaran（2024）研究，安嫩代尔锯白蚁（<i>Microcerotermes annandalei</i>）兵蚁头壳黄色至褐色、亚长方形，触角 13 节（第 3 节最短），上颚短粗、具粗锯齿且中部以下具一大齿状锯齿；4 头兵蚁量度（mm）为：体长 4.26–4.75、至上颚基部头长 1.61–1.94、头最大宽 0.92–1.19、上颚长 0.89–1.05、后颏长 1.08、前胸背板宽 0.66。该种为取食木材的第 II 取食群次要害虫，在喀拉拉邦多采自枯木和槟榔（<i>Areca catechu</i>）等活树干表面的泥被隧道内。",
+     "text_en": "According to Anushya and Swaran (2024), soldiers of <i>Microcerotermes annandalei</i> have a yellow to brown subrectangular head capsule, 13-segmented antennae (segment 3 shortest), and short, stout, coarsely serrated mandibles with a large tooth-like serration below the middle. Measurements of four soldiers (mm) are: total body length 4.26–4.75, head length to base of mandibles 1.61–1.94, maximum head width 0.92–1.19, mandible length 0.89–1.05, postmentum length 1.08, and pronotum width 0.66. It is a wood-feeding Type II minor pest collected primarily from mud tunnels on dead wood and live trees such as <i>Areca catechu</i>.",
+     "text_es": "Según Anushya y Swaran (2024), los soldados de <i>Microcerotermes annandalei</i> presentan cápsula cefálica subrectangular de color amarillo a pardo, antenas de 13 segmentos (segmento 3 más corto) y mandíbulas cortas, robustas y gruesamente aserradas con una gran sierra dentiforme por debajo de la mitad. Las medidas de cuatro soldados (mm) son: longitud corporal total 4.26–4.75, longitud cefálica hasta la base mandibular 1.61–1.94, anchura máxima cefálica 0.92–1.19, longitud mandibular 0.89–1.05, longitud del postmentón 1.08 y anchura del pronoto 0.66. Es una plaga menor xilófaga del grupo trófico II recolectada principalmente en túneles de barro sobre madera muerta y árboles vivos como <i>Areca catechu</i>.",
+     "src": [
+      "S0853"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0853",
+   "citation": "Anushya, A. V., & Swaran, P. R. 2024. New records of termite species (Blattodea: Rhinotermitidae, Termitidae) from southern India. Journal of Threatened Taxa 16(9): 25913–25919.",
+   "url": "https://doi.org/10.11609/jott.8069.16.9.25913-25919"
+  }
+ ]
+}

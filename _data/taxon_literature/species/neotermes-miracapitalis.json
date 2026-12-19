@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "模式信息与分布",
+   "heading_en": "Type data and distribution",
+   "heading_es": "Datos tipo y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna 等（2013）研究，奇头新白蚁（<i>Neotermes miracapitalis</i>）由 Xu 与 Han（1985）依据兵蚁建立（原刊第 229–231、240–241 页）。正模为保存于广东省昆虫研究所（GIEC）的 1 头兵蚁，副模为保存于 GIEC 的兵蚁与若虫；模式产地为中国云南省金平县，已知分布于东洋区中国云南。",
+     "text_en": "According to Krishna et al. (2013), <i>Neotermes miracapitalis</i> was described by Xu and Han (1985: 229–231, 240–241) from the soldier caste. The holotype is a soldier deposited at GIEC, accompanied by soldier and nymph paratypes at GIEC. The type locality is Jinping, Yunnan Province, China, and its known distribution is the Oriental Region—China: Yunnan.",
+     "text_es": "Según Krishna et al. (2013), <i>Neotermes miracapitalis</i> fue descrito por Xu y Han (1985: 229–231, 240–241) a partir de la casta soldado. El holotipo es un soldado depositado en el GIEC, acompañado de paratipos soldados y ninfas en el GIEC. La localidad tipo es Jinping, provincia de Yunnan, China, y su distribución conocida es la región oriental: China (Yunnan).",
+     "src": [
+      "S0844"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0844",
+   "citation": "Krishna, K., Grimaldi, D. A., Krishna, V., & Engel, M. S. 2013. Treatise on the Isoptera of the World. Volume 2. Basal Families. Bulletin of the American Museum of Natural History 377(2): 200–623.",
+   "url": "https://doi.org/10.1206/377.2"
+  }
+ ]
+}

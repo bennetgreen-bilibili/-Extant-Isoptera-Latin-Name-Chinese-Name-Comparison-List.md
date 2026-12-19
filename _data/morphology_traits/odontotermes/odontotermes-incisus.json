@@ -1,10 +1,14 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes incisus",
- "source": {},
+ "source": {
+  "citation": "Nils Holmgren (1913). Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region.",
+  "id": "S0089",
+  "locator": "p. 121 (Kungl. Svenska Vetenskaps-Akademiens Handlingar, 50(2))"
+ },
  "status": "no_source",
  "zh": "刃穴土白蚁"
 }

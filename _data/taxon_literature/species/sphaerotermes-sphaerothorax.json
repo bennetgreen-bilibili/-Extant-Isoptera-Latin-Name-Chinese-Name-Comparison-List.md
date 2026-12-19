@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "埃及巢迹化石与亚科归属",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新组合与形态记述",
+   "heading_en": "New combination and morphological notes",
+   "heading_es": "Nueva combinación y notas morfológicas",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1912）研究，圆胸圆球白蚁（<i>Sphaerotermes sphaerothorax</i>）由 Sjöstedt 描述的旧组合 <i>Eutermes sphaerothorax</i> 移入新建的圆球白蚁属（<i>Sphaerotermes</i>），作为该属唯一物种，记录产自刚果（Kongo）。据该研究记述，其兵蚁体长 1.5 mm、触角 13 节，工蚁体长 3–4 mm（引自 Sjöstedt）。",
+     "text_en": "According to Holmgren (1912), <i>Sphaerotermes sphaerothorax</i> (originally described as <i>Eutermes sphaerothorax</i> by Sjöstedt) was transferred to the newly established genus <i>Sphaerotermes</i> as its sole species, recorded from the Congo. The soldier measures 1.5 mm in body length with 13-segmented antennae, and the worker measures 3–4 mm (after Sjöstedt).",
+     "text_es": "Según Holmgren (1912), <i>Sphaerotermes sphaerothorax</i> (descrita originalmente como <i>Eutermes sphaerothorax</i> por Sjöstedt) fue transferida al género recién creado <i>Sphaerotermes</i> como su única especie, registrada en el Congo. El soldado mide 1,5 mm de longitud corporal con antenas de 13 artejos, y el obrero mide 3–4 mm (según Sjöstedt).",
+     "src": [
+      "S0857"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0151",
    "citation": "Genise, J. F.; Bown, T. M. 1994. New trace fossils of termites (Insecta: Isoptera) from the late Eocene-early Miocene of Egypt, and the reconstruction of ancient isopteran social behavior. Ichnos.",
    "url": "https://doi.org/10.1080/10420949409386386"
+  },
+  {
+   "id": "S0857",
+   "citation": "Holmgren, N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar, 48(4): 1–166.",
+   "url": "https://archive.org/details/biostor-184513"
   }
  ]
 }

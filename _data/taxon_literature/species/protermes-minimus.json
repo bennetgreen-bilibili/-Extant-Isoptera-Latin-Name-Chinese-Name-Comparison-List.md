@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种记述与量度",
+   "heading_en": "Original description and measurements",
+   "heading_es": "Descripción original y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Ruelle（1971）研究，最小前白蚁（<i>Protermes minimus</i>）的模式产地为刚果 Kasongo-Lunda 至 Panzi 公路 40 km 处（1959 年 8 月 11 日，J. E. Ruelle 采），标本采自 <i>Brachystegia</i> 林地中的枯木。正模兵蚁、形态模工蚁及副模保藏于金沙萨洛瓦尼姆大学（II 26），另有副模兵蚁与工蚁存比勒陀利亚国家昆虫收藏馆。3 头兵蚁触角 14 节，量度范围为：头长 1.05–1.08 mm，头最大宽 0.85–0.86 mm，左上颚长 0.53–0.57 mm，后足胫节长 0.76 mm，前胸背板宽 0.63–0.64 mm。作者指出，鉴于其生境与穆维盖拉前白蚁（<i>Protermes mwekerae</i>）相近，不排除最小前白蚁（<i>Protermes minimus</i>）系穆维盖拉前白蚁（<i>Protermes mwekerae</i>）幼龄巢群中侏儒型个体的可能。",
+     "text_en": "According to Ruelle (1971), the type locality of <i>Protermes minimus</i> is Congo, 40 km ex Kasongo-Lunda to Panzi road (11 August 1959, J. E. Ruelle), where specimens were collected feeding on dead wood in <i>Brachystegia</i> woodland. The holotype soldier, morphotype workers, and paratypes are in Lovanium University, Kinshasa (No. II 26), with additional paratypes in Pretoria. Three soldiers (14-jointed antennae) measure: head length 1.05–1.08 mm, head maximum width 0.85–0.86 mm, left mandible length 0.53–0.57 mm, hind tibia length 0.76 mm, and pronotum width 0.63–0.64 mm. Given its habitat, Ruelle noted the possibility cannot be ruled out that <i>Protermes minimus</i> represents nanitic forms from a juvenile colony of <i>Protermes mwekerae</i>.",
+     "text_es": "Según Ruelle (1971), la localidad tipo de <i>Protermes minimus</i> es Congo, a 40 km en la carretera de Kasongo-Lunda a Panzi (11 de agosto de 1959, J. E. Ruelle), donde los ejemplares fueron hallados alimentándose de madera muerta en un bosque de <i>Brachystegia</i>. El holotipo soldado, los morfotipos obreras y paratipos se conservan en la Universidad de Lovanium, Kinshasa (n.º II 26), con paratipos adicionales en Pretoria. Tres soldados (antenas de 14 artejos) miden: longitud cefálica 1,05–1,08 mm, anchura cefálica máxima 0,85–0,86 mm, longitud de la mandíbula izquierda 0,53–0,57 mm, longitud de la tibia posterior 0,76 mm y anchura del pronoto 0,63–0,64 mm. Por su hábitat, Ruelle señaló que no puede descartarse que <i>Protermes minimus</i> corresponda a formas naníticas de una colonia joven de <i>Protermes mwekerae</i>.",
+     "src": [
+      "S0700"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0700",
+   "citation": "Ruelle, J. E. 1971. New Protermes from central Africa (Isoptera: Termitidae). Journal of the Entomological Society of Southern Africa, 34(2): 369–379.",
+   "url": "https://archive.org/details/116b963b499f9561ed6346ac03214167209d5b68"
+  }
+ ]
+}

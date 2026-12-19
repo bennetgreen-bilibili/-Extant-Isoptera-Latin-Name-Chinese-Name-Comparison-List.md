@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与模式信息",
+   "heading_en": "Original description and type data",
+   "heading_es": "Descripción original y datos tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1942）研究，中等弓白蚁（<i>Amitermes modicus</i>）最初作为新种发表时置于旧属 <i>Hamitermes</i>（记为 <i>Hamitermes (Hamitermes) modicus</i>），本站现置于弓白蚁属（<i>Amitermes</i>）。兵蚁体型较小，头淡黄色且较高深，外咽片宽 0.33 mm，上颚短粗且强弯曲、中部具倒刺状齿，触角通常 14 节（第 4 节最短；若为 15 节则第 3 节极短并与第 4 节愈合）。兵蚁量度为全长 4.25–4.60 mm，头含上颚长 1.68–1.83 mm，头至唇基额缝长 1.06–1.13 mm，头宽 0.99–1.06 mm，前胸背板长 0.29–0.31 mm、宽 0.64–0.73 mm。模式产地为澳大利亚新南威尔士州格里菲斯（Griffith），南澳大利亚州霍克（Hawker）以北 22 英里处亦有记录；正模兵蚁与同巢工蚁存放于 C.S.I.R. 标本馆。该种依据 5 组采自腐木、树桩、犁沟及石下的标本建立，与食木弓白蚁（<i>Amitermes xylophagus</i>）相比头部前端更收窄且触角通常少 1 节，与新芽弓白蚁（<i>Amitermes neogermanus</i>）相比头部和上颚均明显更短。",
+     "text_en": "According to Hill (1942), <i>Amitermes modicus</i> was originally described as a new species under the former genus name <i>Hamitermes</i> (recorded as <i>Hamitermes (Hamitermes) modicus</i>); this site places it in <i>Amitermes</i>. Soldiers are small, with a pale yellow, rather long and deep head, a wide gula (0.33 mm), short stout strongly curved mandibles bearing a barb-like tooth near the middle, and antennae usually of 14 segments (the 4th shortest; or 15 segments with the 3rd very short and fused to the 4th). Measurements are: total length 4.25–4.60 mm, head length with mandibles 1.68–1.83 mm, head length to clypeofrontal suture 1.06–1.13 mm, head width 0.99–1.06 mm, pronotum length 0.29–0.31 mm, and pronotum width 0.64–0.73 mm. The type locality is Griffith, New South Wales, Australia, with an additional record 22 miles north of Hawker, South Australia; the holotype soldier and associated workers are in the C.S.I.R. Collection. Based on 5 series from logs, stumps, a plough furrow, and under a stone, it differs from <i>Amitermes xylophagus</i> by a more anteriorly narrowed head and usually one fewer antennal segment, and from <i>Amitermes neogermanus</i> by its much shorter head and mandibles.",
+     "text_es": "Según Hill (1942), <i>Amitermes modicus</i> fue descrito originalmente como especie nueva bajo el antiguo nombre genérico <i>Hamitermes</i> (registrado como <i>Hamitermes (Hamitermes) modicus</i>); este sitio lo ubica en <i>Amitermes</i>. Los soldados son pequeños, con cabeza amarillo pálido más bien larga y profunda, gula ancha (0.33 mm), mandíbulas cortas, robustas y fuertemente curvadas con un diente en forma de púa cerca del centro, y antenas por lo general de 14 segmentos (siendo el cuarto el más corto; o de 15 con el tercero muy corto y fusionado al cuarto). Las medidas son: longitud total 4.25–4.60 mm, longitud de la cabeza con mandíbulas 1.68–1.83 mm, longitud de la cabeza hasta la sutura clipeofrontal 1.06–1.13 mm, anchura de la cabeza 0.99–1.06 mm, longitud del pronoto 0.29–0.31 mm y anchura del pronoto 0.64–0.73 mm. La localidad tipo es Griffith, Nueva Gales del Sur, Australia, con un registro adicional a 22 millas al norte de Hawker, Australia Meridional; el soldado holotipo y las obreras asociadas se hallan en la colección del C.S.I.R. Basada en 5 series de troncos, tocones, un surco de arado y bajo una piedra, difiere de <i>Amitermes xylophagus</i> por tener la cabeza más estrechada hacia adelante y usualmente un segmento antenal menos, y de <i>Amitermes neogermanus</i> por presentar cabeza y mandíbulas mucho más cortas.",
+     "src": [
+      "S0114"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0114",
+   "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Commonwealth of Australia, Melbourne, 479 pp.",
+   "url": "https://nla.gov.au/nla.obj-911352544"
+  }
+ ]
+}

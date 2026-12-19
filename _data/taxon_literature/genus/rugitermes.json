@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属的组成与南美分布",
@@ -46,6 +46,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分布拓展与物种数量",
+   "heading_en": "Range extensions and species count",
+   "heading_es": "Ampliación de distribución y número de especies",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1925）研究，皱白蚁属（<i>Rugitermes</i>，当时作为木白蚁属 <i>Kalotermes</i> 的亚属处理）此前已描述的 6 个种均产自南美洲，而同年据巴拿马巴罗科罗拉多岛标本描述的 <i>Kalotermes (Rugitermes) isthmi</i> 成为该类群在中美洲的首次记录。该属有翅成虫常显著双色，头部与腹部深色而前胸背板浅色，前翅中脉几乎直接并入径分脉，触角 16 至 19 节。",
+     "text_en": "According to Snyder (1925), who treated <i>Rugitermes</i> as a subgenus of <i>Kalotermes</i>, all six previously described species were from South America; <i>Kalotermes (Rugitermes) isthmi</i> from Barro Colorado Island, Panama, represented the first record of the subgenus in Central America. Winged adults are often markedly bicolored (dark head and abdomen with a pale pronotum), with the median vein uniting almost directly with the radial sector and antennae of 16–19 segments.",
+     "text_es": "Según Snyder (1925), quien trató a <i>Rugitermes</i> como subgénero de <i>Kalotermes</i>, las seis especies previamente descritas procedían todas de Sudamérica; <i>Kalotermes (Rugitermes) isthmi</i>, de la isla Barro Colorado en Panamá, constituyó el primer registro del subgénero en América Central. Los alados suelen ser marcadamente bicolores (cabeza y abdomen oscuros con pronoto claro), con la vena mediana uniéndose casi directamente al sector radial y antenas de 16 a 19 artejos.",
+     "src": [
+      "S0748"
+     ]
+    },
+    {
+     "text": "根据 Snyder（1957）研究，至 1957 年皱白蚁属（<i>Rugitermes</i>）共已描述 12 种，其中 11 种分布于中美洲和南美洲，另 1 种分布于马克萨斯群岛（该种翅脉特征异常）。同年作者又据玻利维亚拉巴斯标本描述了宽颈皱白蚁（<i>Rugitermes laticollis</i>）。",
+     "text_en": "According to Snyder (1957), twelve species of <i>Rugitermes</i> had been described by that time: eleven from Middle and South America and one aberrant species (in wing venation) from the Marquesas Islands. In the same note, Snyder added <i>Rugitermes laticollis</i> from La Paz, Bolivia.",
+     "text_es": "Según Snyder (1957), hasta esa fecha se habían descrito doce especies de <i>Rugitermes</i>: once de América Central y del Sur y una especie aberrante (en venación alar) de las islas Marquesas. En la misma nota, Snyder añadió <i>Rugitermes laticollis</i> de La Paz, Bolivia.",
+     "src": [
+      "S0762"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "中美洲新记录与早期分类位置",
+   "heading_en": "Central American record and early placement",
+   "heading_es": "Registro centroamericano y ubicación temprana",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1925）研究，皱白蚁属（<i>Rugitermes</i>）当时被视为木白蚁属（<i>Kalotermes</i>）下的亚属（本站现作独立属）。此前已知的 6 个种全部产自南美洲，而 Nathan Banks 于 1924 年夏在巴拿马运河区 Barro Colorado Island 采获的新种（当时记为 <i>Kalotermes (Rugitermes) isthmi</i>）构成该类群在中美洲的首次记录。",
+     "text_en": "According to Snyder (1925), <i>Rugitermes</i> was then treated as a subgenus of <i>Kalotermes</i> (now recognized as a distinct genus on this site). The six previously described species were all from South America, making the new species collected by Nathan Banks in summer 1924 on Barro Colorado Island, Canal Zone, Panama (described as <i>Kalotermes (Rugitermes) isthmi</i>), the first record of the group in Central America.",
+     "text_es": "Según Snyder (1925), <i>Rugitermes</i> se trataba entonces como un subgénero de <i>Kalotermes</i> (actualmente reconocido como género independiente en este sitio). Las seis especies descritas previamente procedían todas de América del Sur, por lo que la nueva especie recolectada por Nathan Banks en el verano de 1924 en la isla Barro Colorado, Zona del Canal, Panamá (descrita como <i>Kalotermes (Rugitermes) isthmi</i>), constituyó el primer registro del grupo en América Central.",
+     "src": [
+      "S0761"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -67,6 +105,21 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0748",
+   "citation": "Snyder, T. E. 1925. A new Rugitermes from Panama. Journal of the Washington Academy of Sciences, 15(9): 197–200.",
+   "url": "https://archive.org/details/journalofwashin151925wash"
+  },
+  {
+   "id": "S0762",
+   "citation": "Snyder, T. E. 1957. A new Rugitermes from Bolivia (Isoptera, Kalotermitidae). Proceedings of the Entomological Society of Washington, 59(2): 81–82.",
+   "url": "https://archive.org/details/proceedingsofent5960195758ento"
+  },
+  {
+   "id": "S0761",
+   "citation": "Snyder, T. E. 1925. New American termites, including a new subgenus (pp. 152–162); A new Rugitermes from Panama (pp. 197–200); New termites from the Solomon Islands and Santa Cruz Archipelago (pp. 395–407). Journal of the Washington Academy of Sciences 15.",
+   "url": "https://archive.org/details/dli.ernet.534414"
   }
  ],
  "originals": []

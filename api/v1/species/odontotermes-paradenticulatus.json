@@ -31,7 +31,50 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes paradenticulatus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 16–17 节，第 3 节最短。"
+    ],
+    "color": [
+     "头浅褐色，上唇褐色，上颚暗红褐色，身体其余部分乳白色。",
+     "与苏门答腊的 *O. denticulatus* 体型与色泽相近，但本种左上颚齿更偏端部；"
+    ],
+    "head": [
+     "头卵形、向前微窄；"
+    ],
+    "mandibles": [
+     "左上颚中央与尖端之中点处具一细小锐尖齿。",
+     "与苏门答腊的 *O. denticulatus* 体型与色泽相近，但本种左上颚齿更偏端部；",
+     "与 *O. formosanus* 相比上颚更粗壮。"
+    ],
+    "measurements": [
+     "测量：连颚头长 2.22–2.34 mm，至颚侧基头长 1.35–1.47 mm，头宽 1.16–1.26 mm，左上颚长 0.77–0.82 mm。"
+    ],
+    "pilosity": [
+     "头具少量散生刚毛，上唇尖端具长刚毛。"
+    ],
+    "postmentum": [
+     "后颏宽，两侧近平行。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，前缘凹入，后缘凹入更宽，前侧缘宽圆。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes paradenticulatus",
+  "source": {
+   "citation": "Muzaffer Ahmad (1947). New termites from the Indo-Malayan and Papuan regions.",
+   "id": "S0928",
+   "locator": "pp. 1–3 (American Museum Novitates, No. 1342), originally as Odontotermes (Cyclotermes) paradenticulatus"
+  },
+  "status": "ok",
+  "zh": "似齿小土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-paradenticulatus/",
  "rank": "species",
  "subspecies": [],

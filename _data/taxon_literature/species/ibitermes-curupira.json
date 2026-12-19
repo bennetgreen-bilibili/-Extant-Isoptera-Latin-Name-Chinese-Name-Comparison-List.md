@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属的模式种与描述基础（1985）",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen, <i>Ibitermes curupira</i> fue la única especie incluida cuando Fontes (1985) estableció <i>Ibitermes</i> y fue designada su especie tipo; la descripción se basó en una serie de soldados y obreras de Brasil."
     }
    ]
+  },
+  {
+   "heading": "新种记述与模式材料",
+   "heading_en": "Original description and type material",
+   "heading_es": "Descripción original y material tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Fontes（1985）研究，长毛地球白蚁（<i>Ibitermes curupira</i>）为地球白蚁属（<i>Ibitermes</i>）的模式种，模式产地为巴西米纳斯吉拉斯州（Minas Gerais）伊塔比拉（Itabira）。正模兵蚁、7 头副模兵蚁及工蚁（作者藏品号 0313）由 M. A. Drumond 于 1983 年 1 月 14 日采自湿地松（<i>Pinus elliotti</i>）人工林中的土丘。8 头兵蚁量度为：头长至额鼻端 3.23 mm，头长至后唇基顶端 2.20–2.37 mm，头长至上颚外侧基部 2.33–2.40 mm，额鼻长 1.07 mm，头宽 1.90–2.00 mm，头高（不含鼻和后颏）1.36–1.47 mm，前胸背板宽 1.20 mm，后足胫节长 1.43–1.48 mm。",
+     "text_en": "According to Fontes (1985), <i>Ibitermes curupira</i> is the type species of <i>Ibitermes</i>. Its type locality is Itabira, Minas Gerais, Brazil, where the holotype soldier, seven paratype soldiers, and workers (author's collection no. 0313) were collected by M. A. Drumond on January 14, 1983, from an earth mound in a <i>Pinus elliotti</i> plantation. Measurements of the eight soldiers are: head length to tip of nose 3.23 mm, head length to apex of postclypeus 2.20–2.37 mm, head length to side base of mandibles 2.33–2.40 mm, nose length 1.07 mm, head width 1.90–2.00 mm, head height excluding nose and postmentum 1.36–1.47 mm, pronotum width 1.20 mm, and hind tibia length 1.43–1.48 mm.",
+     "text_es": "Según Fontes (1985), <i>Ibitermes curupira</i> es la especie tipo de <i>Ibitermes</i>. Su localidad tipo es Itabira, Minas Gerais, Brasil, donde el soldado holotipo, siete soldados paratipos y obreras (colección del autor n.º 0313) fueron recolectados por M. A. Drumond el 14 de enero de 1983 en un montículo de tierra dentro de una plantación de <i>Pinus elliotti</i>. Las medidas de los ocho soldados son: longitud cefálica hasta la punta de la nariz 3,23 mm, hasta el ápice del posclípeo 2,20–2,37 mm, hasta la base lateral de las mandíbulas 2,33–2,40 mm, longitud de la nariz 1,07 mm, anchura cefálica 1,90–2,00 mm, altura cefálica (sin nariz ni posmentón) 1,36–1,47 mm, anchura del pronoto 1,20 mm y longitud de la tibia posterior 1,43–1,48 mm.",
+     "src": [
+      "S0754"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0387",
    "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical Region (Isoptera, Termitidae). Revista Brasileira de Zoologia.",
    "url": "https://doi.org/10.1590/s0101-81751985000100002"
+  },
+  {
+   "id": "S0754",
+   "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical region (Isoptera, Termitidae). Revista Brasileira de Zoologia 3(1): 7–25.",
+   "url": "https://archive.org/details/new-genera-and-new-species-of-nasutitermitinae-1985"
   }
  ]
 }

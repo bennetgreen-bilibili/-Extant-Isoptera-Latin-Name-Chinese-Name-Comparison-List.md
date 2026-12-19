@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属的建立（1985）",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新属建立与鉴别特征",
+   "heading_en": "Establishment and diagnostic characters",
+   "heading_es": "Establecimiento y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Fontes（1985）研究，地球白蚁属（<i>Ibitermes</i>）当时作为象白蚁亚科（Nasutitermitinae）新属建立，本站现置于白蚁科（Termitidae）聚白蚁亚科（Syntermitinae）；属名源自图皮语 ibi（土）。该属以长毛地球白蚁（<i>Ibitermes curupira</i>）为模式种，有翅成虫未知。兵蚁头壳拉长、近乎无毛，后唇基异常膨大呈半球形并向前突出于上颚基部之间、背面完全遮蔽上唇，上颚波形弯曲、基部显著膨大且无缘齿，触角 14 节，各胫节具 2 枚端距；工蚁左上颚指数为 0.93，与厚唇白蚁属（<i>Labiotermes</i>）、生白蚁属（<i>Embiratermes</i>）和戟白蚁属（<i>Armitermes</i>）相近。",
+     "text_en": "According to Fontes (1985), <i>Ibitermes</i> was erected within Nasutitermitinae (currently placed in subfamily Syntermitinae on this site), derived from the Tupi word ibi (earth or soil), with <i>Ibitermes curupira</i> as type species and the alate unknown. The soldier has an elongated, almost glabrous head capsule, a remarkably inflated hemispherical postclypeus projecting forward between the mandible bases and hiding the labrum in dorsal view, sinuate toothless mandibles greatly enlarged at base, 14-article antennae, and two apical spurs on each tibia. The worker left mandible index is 0.93, relating the genus to <i>Labiotermes</i>, <i>Embiratermes</i>, and <i>Armitermes</i>.",
+     "text_es": "Según Fontes (1985), <i>Ibitermes</i> fue establecido dentro de Nasutitermitinae (actualmente en la subfamilia Syntermitinae en este sitio), derivado de la voz tupí ibi (tierra o suelo), con <i>Ibitermes curupira</i> como especie tipo y alado desconocido. El soldado posee cápsula cefálica alargada y casi glabra, posclípeo enormemente inflado y hemisférico proyectado entre las bases mandibulares (ocultando el labro en vista dorsal), mandíbulas sinuosas y desdentadas muy ensanchadas en la base, antenas de 14 artejos y dos espolones apicales por tibia. El índice mandibular izquierdo de la obrera es 0,93, aproximando el género a <i>Labiotermes</i>, <i>Embiratermes</i> y <i>Armitermes</i>.",
+     "src": [
+      "S0754"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0754",
+   "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical region (Isoptera, Termitidae). Revista Brasileira de Zoologia 3(1): 7–25.",
+   "url": "https://archive.org/details/new-genera-and-new-species-of-nasutitermitinae-1985"
   }
  ],
  "originals": []

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分类增补与新组合",
+   "heading_en": "Taxonomic update and new combination",
+   "heading_es": "Actualización taxonómica y nueva combinación",
+   "paragraphs": [
+    {
+     "text": "根据 Fontes（1998）研究，弯肠白蚁属（<i>Aparatermes</i>）由 Fontes 于 1986 年建立，最初以 <i>Anoplotermes cingulatus abbreviatus</i> 为单模模式种。该文基于阿根廷科连特斯省（Corrientes）的标本，正式将原置于解甲白蚁属（<i>Anoplotermes</i>）的环带弯肠白蚁（<i>Aparatermes cingulatus</i>）移入本属，确立新组合。",
+     "text_en": "According to Fontes (1998), the genus <i>Aparatermes</i> was established by Fontes in 1986 with <i>Anoplotermes cingulatus abbreviatus</i> as its monobasic type species. Based on specimens from Corrientes Province, Argentina, the update formally transferred <i>Aparatermes cingulatus</i> from <i>Anoplotermes</i> into <i>Aparatermes</i> as a new combination.",
+     "text_es": "Según Fontes (1998), el género <i>Aparatermes</i> fue establecido por Fontes en 1986 con <i>Anoplotermes cingulatus abbreviatus</i> como especie tipo por monotipia. Con base en muestras de la provincia de Corrientes, Argentina, la actualización transfirió formalmente a <i>Aparatermes cingulatus</i> desde <i>Anoplotermes</i> hacia <i>Aparatermes</i> como nueva combinación.",
+     "src": [
+      "S0732"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0732",
+   "citation": "Fontes, L. R. 1998. Novos aditamentos ao \"Catálogo dos Isoptera do Novo Mundo\", e uma filogenia para os gêneros neotropicais de Nasutitermitinae. In: Fontes, L. R. & Berti Filho, E. (Eds.), Cupins: O desafio do conhecimento. Piracicaba: FEALQ, pp. 309–412.",
+   "url": "https://archive.org/details/Termites1998CatalogPhylogeny"
+  }
+ ]
+}

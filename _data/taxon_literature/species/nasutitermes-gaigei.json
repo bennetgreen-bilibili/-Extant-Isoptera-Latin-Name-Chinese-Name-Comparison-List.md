@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与量度",
+   "heading_en": "Original description and measurements",
+   "heading_es": "Descripción original y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1925）研究，盖格象白蚁（<i>Nasutitermes gaigei</i>）被作为新种描述，模式产地为英属圭亚那卡塔博（Kartabo），另见于达努恩（Dunoon），当时仅知分布于英属圭亚那。正模为有翅成虫，形态型（morphotype）为兵蚁；描述依据作者在卡塔博自 10 个不同群体采得的多头有翅成虫、蚁王、蚁后及大量兵蚁，以及 F. M. Gaige 在达努恩自 1 个群体采得的有翅成虫和兵蚁，种加词用于纪念 F. M. Gaige 博士。",
+     "text_en": "According to Emerson (1925), <i>Nasutitermes gaigei</i> was described as a new species from Kartabo (type locality) and Dunoon, British Guiana, known only from British Guiana. The holotype is a winged imago and the morphotype a soldier. The description was based on several winged imagos, kings, queens, and many soldiers from ten colonies collected by Emerson at Kartabo, and specimens from one colony collected by F. M. Gaige at Dunoon, after whom the species was named.",
+     "text_es": "Según Emerson (1925), <i>Nasutitermes gaigei</i> fue descrita como especie nueva de Kartabo (localidad tipo) y Dunoon, Guayana Británica, conocida únicamente de ese país. El holotipo es un imago alado y el morfotipo un soldado. La descripción se basó en varios imagos alados, reyes, reinas y numerosos soldados de diez colonias recolectadas por Emerson en Kartabo, además de ejemplares de una colonia recolectada por F. M. Gaige en Dunoon, en cuyo honor se nombró la especie.",
+     "src": [
+      "S0083"
+     ]
+    },
+    {
+     "text": "根据 Emerson（1925）研究，盖格象白蚁（<i>Nasutitermes gaigei</i>）有翅成虫触角 15 节，带翅体长 9.00–9.60 mm，去翅体长 5.00–6.00 mm，头长 0.96–1.06 mm，头宽 0.86–0.93 mm，复眼直径 0.26–0.29 mm，前翅长 6.85–7.45 mm，蚁后长 11.00 mm，蚁王长 4.50 mm。兵蚁头部褐黄色、卵形，鼻突暗褐色且细长，鼻基具 4 根刚毛、头顶具 2 根刚毛，触角 13 节，上颚具明显尖端；体全长 3.00–3.50 mm，头长 1.16–1.24 mm，头宽 0.57–0.61 mm，触角长 1.36–1.45 mm，前胸背板宽 0.32–0.38 mm，后足胫节长 0.70–0.80 mm。该种与喙长象白蚁（<i>Nasutitermes longirostratus</i>）极为近似，但所有量度均更小。",
+     "text_en": "According to Emerson (1925), the winged imago of <i>Nasutitermes gaigei</i> has 15-segmented antennae, length with wings 9.00–9.60 mm, length without wings 5.00–6.00 mm, head length 0.96–1.06 mm, head width 0.86–0.93 mm, eye diameter 0.26–0.29 mm, anterior wing length 6.85–7.45 mm, queen length 11.00 mm, and king length 4.50 mm. The soldier has a brownish yellow oval head with a slender, dark brown nose, 4 bristles at the nose base and 2 on the vertex, 13-segmented antennae, and mandibles with a distinct sharp point; total length 3.00–3.50 mm, head length 1.16–1.24 mm, head width 0.57–0.61 mm, antenna length 1.36–1.45 mm, pronotum width 0.32–0.38 mm, and hind tibia length 0.70–0.80 mm. It is very close to <i>Nasutitermes longirostratus</i>, but smaller in all measurements.",
+     "text_es": "Según Emerson (1925), el imago alado de <i>Nasutitermes gaigei</i> tiene antenas de 15 segmentos, longitud con alas 9.00–9.60 mm, longitud sin alas 5.00–6.00 mm, longitud cefálica 0.96–1.06 mm, anchura cefálica 0.86–0.93 mm, diámetro ocular 0.26–0.29 mm, ala anterior de 6.85–7.45 mm, reina de 11.00 mm y rey de 4.50 mm. El soldado presenta cabeza ovalada pardo-amarillenta con naso pardo oscuro largo y delgado, 4 cerdas en la base del naso y 2 en el vértex, antenas de 13 segmentos y mandíbulas con punta aguda bien definida; longitud total 3.00–3.50 mm, longitud cefálica 1.16–1.24 mm, anchura cefálica 0.57–0.61 mm, longitud antenal 1.36–1.45 mm, anchura del pronoto 0.32–0.38 mm y tibia posterior 0.70–0.80 mm. Es muy similar a <i>Nasutitermes longirostratus</i>, pero menor en todas sus medidas.",
+     "src": [
+      "S0083"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0083",
+   "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica (New York Zoological Society) 6(4): 291–459.",
+   "url": "https://doi.org/10.5962/p.190324"
+  }
+ ]
+}

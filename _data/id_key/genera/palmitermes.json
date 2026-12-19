@@ -1,0 +1,33 @@
+{
+  "genus_id": "palmitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "termitinae",
+  "status": "partial",
+  "sources": [
+    "S0407"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头矩形，大型额突背缘驼峰状，近对称弹击型上颚，后颏近后缘具特有瘤突，触角 14 节，胫距 3:2:2；有翅成虫触角 15 节。",
+    "en": "Soldier head rectangular, large humped frontal process, nearly symmetrical snapping mandibles, diagnostic postmental tubercle near posterior margin, 14 antennal segments, spurs 3:2:2; alate 15 segments.",
+    "es": "Soldado con cabeza rectangular, proceso frontal grande giboso, mandíbulas casi simétricas, tubérculo diagnóstico en el postmentón, 14 artejos, espolones 3:2:2; alado 15."
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

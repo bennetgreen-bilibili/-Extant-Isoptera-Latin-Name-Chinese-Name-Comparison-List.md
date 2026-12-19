@@ -1,0 +1,25 @@
+{
+  "note": "Adaptado de Scheffrahn, Roisin & Su (1998) (PDF OA de FLVC), originalmente en inglés.",
+  "sections": [
+    {
+      "label": "Alado",
+      "text": "Cápsula cefálica y antenas pardo sepia, labro pardo amarillento, alas pardo amarillentas con venas más oscuras. Antenas de 16 artejos (2 > 3 < 4 ≈ 5 < 6); índice mandibular izquierdo 0,37–0,38. Medidas (n=7, mm): cabeza con labro 1,44–1,60, anchura con ojos 1,24–1,29, ojo 0,29–0,34, ocelo 0,13–0,16, pronoto máx. 0,65–0,75."
+    },
+    {
+      "label": "Soldado mayor",
+      "text": "Medidas (n=14, mm): cabeza con nasa 1,24–1,30, sin nasa 0,76–0,81, lóbulo anterior 0,55–0,56, posterior 0,63–0,67, base nasal 0,18–0,20, altura 0,43–0,47, pronoto 0,39–0,42."
+    },
+    {
+      "label": "Soldado menor",
+      "text": "Medidas (n=29, mm): cabeza con nasa 1,12–1,24, sin nasa 0,68–0,75, lóbulo anterior 0,44–0,47, posterior 0,52–0,56, base nasal 0,14–0,16, altura 0,38–0,42, pronoto 0,33–0,35."
+    },
+    {
+      "label": "Obrero",
+      "text": "Cápsula cefálica pardo amarillenta; antenas de 15 artejos (2 > 3 < 4 = 5 < 6); índice mandibular izquierdo ~0,38. Medidas (n=16, mm): anchura cefálica 1,06–1,14, pronoto 0,52–0,59 × 0,28–0,31, tibia posterior 0,98–1,05, total 3,56–4,36."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Alado muy similar a P. toussainti, pero con 16 artejos antenales y mancha fontanelar ligeramente más clara. Soldado menor mucho más pálido en pigmentación general que P. toussainti."
+    }
+  ]
+}

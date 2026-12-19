@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属级修订与形态比较",
+   "heading_en": "Genus-level diversity and morphological comparison",
+   "heading_es": "Diversidad a nivel de género y comparación morfológica",
+   "paragraphs": [
+    {
+     "text": "根据 Lucena 等（2026）研究，随着马里扎尔红懒白蚁（<i>Mapinguaritermes marizalensis</i>）在巴西亚马孙地区被描述，红懒白蚁属（<i>Mapinguaritermes</i>）的已知种类增至 3 种（另两种为大齿红懒白蚁（<i>Mapinguaritermes grandidens</i>）与秘鲁红懒白蚁（<i>Mapinguaritermes peruanus</i>））。三者在工蚁上颚、消化道形态与体型上均保持属级共有特征，但马里扎尔红懒白蚁（<i>Mapinguaritermes marizalensis</i>）的兵蚁头壳明显更大且更近亚长方形，额管相对较短，上颚更粗壮且缺乏尖锐齿尖。",
+     "text_en": "According to Lucena et al. (2026), with the description of <i>Mapinguaritermes marizalensis</i> from the Brazilian Amazon, the genus <i>Mapinguaritermes</i> comprises three known species (the other two being <i>Mapinguaritermes grandidens</i> and <i>Mapinguaritermes peruanus</i>). All three share the same genus-level traits in worker mandibles, gut morphology, and worker body size, whereas <i>Mapinguaritermes marizalensis</i> soldiers have a conspicuously larger, more subrectangular head capsule, a proportionally shorter frontal tube, and stouter mandibles lacking sharp teeth.",
+     "text_es": "Según Lucena et al. (2026), con la descripción de <i>Mapinguaritermes marizalensis</i> en la Amazonía brasileña, el género <i>Mapinguaritermes</i> comprende tres especies conocidas (siendo las otras dos <i>Mapinguaritermes grandidens</i> y <i>Mapinguaritermes peruanus</i>). Las tres comparten los rasgos genéricos en las mandíbulas de las obreras, la morfología del tubo digestivo y el tamaño de las obreras, mientras que los soldados de <i>Mapinguaritermes marizalensis</i> presentan una cápsula cefálica notablemente más grande y subrectangular, un tubo frontal proporcionalmente más corto y mandíbulas más robustas sin dientes agudos.",
+     "src": [
+      "S0826"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0826",
+   "citation": "Lucena, E. F., Cysneiros, G., Figueiredo, R. E. C. R., Rocha, M. M., Haugaasen, T., Peres, C. A., & Vasconcellos, A. 2026. Mapinguaritermes marizalensis, a new species of Syntermitinae (Blattodea, Termitidae) from Brazilian Amazon. Zootaxa 5814(4): 498–512.",
+   "url": "https://doi.org/10.11646/zootaxa.5814.4.3"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "zh_name": "球头齿尖白蚁",
+  "note": "据 Silvestri (1901) sp. 38, Capritermes globicephalus 原描述整理，原文拉丁文。",
+  "sources": [
+    {
+      "id": "S0896",
+      "citation": "Silvestri F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia Comparata della R. Università di Torino 16(389): 1–8.",
+      "locator": "sp. 38, Capritermes globicephalus"
+    }
+  ],
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "上唇较长，前缘平截，向后略收窄。上颚细长、下弯，内缘中部具一极小齿，末端尖锐并微内弯。触角 15 节，第 3 节显著短于第 2 节。体长 4 mm。"
+    }
+  ]
+}

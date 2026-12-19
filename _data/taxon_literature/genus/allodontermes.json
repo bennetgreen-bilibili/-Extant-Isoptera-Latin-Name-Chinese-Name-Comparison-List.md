@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类地位与命名优先权",
+   "heading_en": "Taxonomic status and nomenclatural priority",
+   "heading_es": "Estatus taxonómico y prioridad nomenclatural",
+   "paragraphs": [
+    {
+     "text": "根据 Fuller（1921）研究，奇齿白蚁属（<i>Allodontermes</i>）由 Silvestri（1912）建立；在 Holmgren（1912）的分类体系中，它被置于广义前白蚁属（<i>Protermes</i>）之下作为亚属。Fuller（1921）指出，按命名优先权判断，若前白蚁属（<i>Protermes</i>）保留，也只能作为奇齿白蚁属（<i>Allodontermes</i>）的亚属。本站现将二者均作为独立属置于白蚁科（<i>Termitidae</i>）大白蚁亚科（<i>Macrotermitinae</i>）。",
+     "text_en": "According to Fuller (1921), <i>Allodontermes</i> was created by Silvestri (1912), whereas Holmgren (1912) placed it as a subgenus of <i>Protermes</i> sensu lato. Fuller noted that, by admitted priority, if <i>Protermes</i> stood at all it could only do so as a subgenus of <i>Allodontermes</i>. This site currently treats both as separate genera in Macrotermitinae (Termitidae).",
+     "text_es": "Según Fuller (1921), <i>Allodontermes</i> fue creado por Silvestri (1912), mientras que Holmgren (1912) lo ubicó como subgénero de <i>Protermes</i> sensu lato. Fuller señaló que, por prioridad reconocida, si <i>Protermes</i> se mantuviera solo podría hacerlo como subgénero de <i>Allodontermes</i>. Este sitio trata actualmente a ambos como géneros separados en Macrotermitinae (Termitidae).",
+     "src": [
+      "S0858"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0858",
+   "citation": "Fuller, C. 1921. The termites of South Africa; Being a Preliminary Notice. South African Journal of Natural History, 3: 14–52.",
+   "url": "https://archive.org/details/biostor-127225"
   }
  ]
 }

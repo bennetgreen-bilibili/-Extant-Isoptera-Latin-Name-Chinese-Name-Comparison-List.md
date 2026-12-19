@@ -1,0 +1,17 @@
+{
+  "zh_name": "蓝头须白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Hospitalitermes lividiceps (Holmgren) (key to soldiers)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（兵蚁）",
+      "text": "头淡黄色，无毛；背面轮廓凹，鼻略深于头；足黄色；腹背板略呈褐色。量度（据 Holmgren 1913，mm）：连鼻头长 1.86，无鼻头长 0.99，头宽 1.03，前胸背板宽 0.61。"
+    }
+  ]
+}

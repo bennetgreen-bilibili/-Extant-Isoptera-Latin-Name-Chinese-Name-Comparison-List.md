@@ -1,0 +1,37 @@
+{
+  "genus_id": "divinotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "termitinae",
+  "status": "partial",
+  "sources": [
+    "S0838"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁具后瘤与背瘤，额突具 3 小尖，上唇很长，触角 14 节；工蚁触角 14 节；有翅成虫触角 15–17 节。",
+    "en": "Soldier with posterior and dorsal tubercles, frontal process with 3 small points, very long labrum, 14 antennal segments; worker 14 segments; alate 15–17 segments.",
+    "es": "Soldado con tubérculos posteriores y dorsales, proceso frontal con 3 puntas pequeñas, labro muy largo, 14 artejos; obrera 14; alado 15–17."
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "present"
+    ],
+    "s_labrum": [
+      "elongate"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      15,
+      17
+    ]
+  }
+}

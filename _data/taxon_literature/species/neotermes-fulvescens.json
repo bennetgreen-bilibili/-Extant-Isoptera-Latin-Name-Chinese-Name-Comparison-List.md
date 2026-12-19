@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "玻利维亚新记录",
+   "heading_en": "New record for Bolivia",
+   "heading_es": "Nuevo registro para Bolivia",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn（2021）研究，在玻利维亚圣克鲁斯省查科地区（17.5899°S、62.4423°W，海拔 278 m，2013 年 5 月 30 日）采集骆驼堆砂白蚁（<i>Cryptotermes camelus</i>）正模的同一标本瓶（BO590）中，同时检出 1 头金黄新白蚁（<i>Neotermes fulvescens</i>）兵蚁及若虫和拟工蚁，构成该种在玻利维亚的新记录。",
+     "text_en": "According to Scheffrahn (2021), one soldier, nymphs, and pseudergates of <i>Neotermes fulvescens</i> were found in the same collection vial (BO590) as the holotype of <i>Cryptotermes camelus</i> in Santa Cruz, Bolivia (−17.5899°S, −62.4423°W; elev. 278 m; 30 May 2013), representing a new country record for Bolivia.",
+     "text_es": "Según Scheffrahn (2021), se encontraron un soldado, ninfas y pseudoergados de <i>Neotermes fulvescens</i> en el mismo frasco de colecta (BO590) que el holotipo de <i>Cryptotermes camelus</i> en Santa Cruz, Bolivia (−17.5899°S, −62.4423°W; alt. 278 m; 30 de mayo de 2013), lo que constituye un nuevo registro para Bolivia.",
+     "src": [
+      "S0855"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0855",
+   "citation": "Scheffrahn, R. H. 2021. Cryptotermes camelus (Isoptera: Kalotermitidae), a new drywood termite species from the Bolivian Chaco. Zootaxa 4938(1): 145–147.",
+   "url": "https://doi.org/10.11646/zootaxa.4938.1.9"
+  }
+ ]
+}

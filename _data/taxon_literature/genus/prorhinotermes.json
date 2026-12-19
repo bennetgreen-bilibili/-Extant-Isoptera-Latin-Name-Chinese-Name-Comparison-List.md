@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "2011 年的修订",
@@ -61,6 +61,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革与属名订正",
+   "heading_en": "Taxonomic history and generic name replacement",
+   "heading_es": "Historia taxonómica y sustitución del nombre genérico",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1925）研究（当时原鼻白蚁属置于广义鼻白蚁科 Rhinotermitidae，本站现置于沙白蚁科 Psammotermitidae），Wasmann 于 1902 年据锡兰成虫标本建立的 <i>Arrhinotermes</i> 其模式种 <i>Arrhinotermes heimi</i> 实属乳白蚁属（<i>Coptotermes</i>），故 <i>Arrhinotermes</i> 成为乳白蚁属的异名；Banks 于 1920 年以 Silvestri 在 1909 年建立的原鼻白蚁属（<i>Prorhinotermes</i>）取而代之。Snyder 同文还描述了两个原鼻白蚁属新种，即采自圣克鲁斯群岛 Graciosa Bay 的 <i>Prorhinotermes manni</i> 及采自所罗门群岛马莱塔岛 Auki 的 <i>Prorhinotermes solomonensis</i>（模式标本均藏于比较动物学博物馆 MCZ）。",
+     "text_en": "According to Snyder (1925) (who treated the genus within Rhinotermitidae sensu lato; currently placed in Psammotermitidae on this site), Wasmann's 1902 genus <i>Arrhinotermes</i>, based on adults of <i>Arrhinotermes heimi</i> from Ceylon, is actually a species of <i>Coptotermes</i>, rendering <i>Arrhinotermes</i> a synonym of <i>Coptotermes</i>; Banks in 1920 replaced it with <i>Prorhinotermes</i> Silvestri, 1909. In the same paper, Snyder described two new species of <i>Prorhinotermes</i>: <i>Prorhinotermes manni</i> from Graciosa Bay (Santa Cruz Archipelago) and <i>Prorhinotermes solomonensis</i> from Auki (Malayta Island, Solomon Islands), with holotypes deposited in the Museum of Comparative Zoology (MCZ).",
+     "text_es": "Según Snyder (1925) (quien situaba este género dentro de Rhinotermitidae en sentido amplio; actualmente ubicado en Psammotermitidae en este sitio), el género <i>Arrhinotermes</i> establecido por Wasmann en 1902 para adultos de <i>Arrhinotermes heimi</i> de Ceilán pertenece en realidad a <i>Coptotermes</i>, por lo que <i>Arrhinotermes</i> pasa a ser sinónimo de <i>Coptotermes</i>; Banks lo reemplazó en 1920 por <i>Prorhinotermes</i> Silvestri, 1909. En el mismo artículo, Snyder describió dos nuevas especies del género: <i>Prorhinotermes manni</i> de Graciosa Bay (archipiélago de Santa Cruz) y <i>Prorhinotermes solomonensis</i> de Auki (isla Malayta, islas Salomón), con holotipos depositados en el Museum of Comparative Zoology (MCZ).",
+     "src": [
+      "S0748"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +92,11 @@
    "id": "S0545",
    "citation": "Snyder, T. E. 1924. A new Prorhinotermes from Panama. Journal of the Washington Academy of Sciences 14(2): 43-45.",
    "url": "https://archive.org/details/sim_washington-academy-of-sciences-journal_1924-01-19_14_2"
+  },
+  {
+   "id": "S0748",
+   "citation": "Snyder, T. E. 1925. New termites from the Solomon Islands and Santa Cruz Archipelago—II. Journal of the Washington Academy of Sciences, 15(17): 395–407.",
+   "url": "https://archive.org/details/journalofwashin151925wash"
   }
  ],
  "originals": [

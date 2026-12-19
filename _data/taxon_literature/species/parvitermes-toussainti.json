@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "形态比较与标本记录",
+   "heading_en": "Morphological comparisons and specimen records",
+   "heading_es": "Comparaciones morfológicas y registros de especímenes",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 等（1998）研究，图森特微白蚁（<i>Parvitermes toussainti</i>）分布于伊斯帕尼奥拉岛，兵蚁二型且大兵蚁常见于觅食群体；该研究检视了采自多米尼加共和国圣多明各（18°30′N，69°55′W，1992 年 5 月 4 日，编号 DR380）石块下大型群落的有翅成虫样本。与形态最接近的多米尼加微白蚁（<i>Parvitermes dominicanae</i>）相比，图森特微白蚁（<i>Parvitermes toussainti</i>）整体体色更深：小兵蚁具深褐头壳与近黑色鼻柄，有翅成虫囟斑在深色头壳上呈透明浅斑；有翅成虫触角 15 或 16 节，大兵蚁通常 13 节（少于后者的 14 节），大工蚁亦通常为 14 节。",
+     "text_en": "According to Scheffrahn et al. (1998), <i>Parvitermes toussainti</i> occurs on Hispaniola and has dimorphic soldiers, with major soldiers common in foraging parties; the authors examined an imago-bearing colony collected under stones at Santo Domingo, Dominican Republic (18°30′N, 69°55′W; 4 May 1992; ref. DR380). Compared with the closely similar <i>Parvitermes dominicanae</i>, <i>Parvitermes toussainti</i> is much darker in overall pigmentation: minor soldiers have a dark brown head capsule and nearly black nasus shaft, and the imago fontanellar spot is hyaline against the dark head capsule; imagos have 15 or 16 antennal articles, major soldiers usually 13 (vs. 14 in <i>Parvitermes dominicanae</i>), and large workers usually 14.",
+     "text_es": "Según Scheffrahn et al. (1998), <i>Parvitermes toussainti</i> se distribuye en La Española y posee soldados dimórficos, siendo los soldados mayores frecuentes en las partidas de forrajeo; los autores examinaron una colonia con imagos recogida bajo piedras en Santo Domingo, República Dominicana (18°30′N, 69°55′W; 4 de mayo de 1992; ref. DR380). En comparación con la muy similar <i>Parvitermes dominicanae</i>, <i>Parvitermes toussainti</i> presenta una pigmentación general mucho más oscura: los soldados menores tienen la cápsula cefálica pardo oscura y el fuste del naso casi negro, y la mancha fontanelar del imago es hialina sobre la cápsula oscura; los imagos tienen 15 o 16 artículos antenales, los soldados mayores suelen tener 13 (frente a 14 en <i>Parvitermes dominicanae</i>) y los obreros grandes suelen tener 14.",
+     "src": [
+      "S0884"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "原始描述与模式信息",
+   "heading_en": "Original description and type data",
+   "heading_es": "Descripción original y datos del tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Banks（1919）研究，图森特微白蚁（<i>Parvitermes toussainti</i>）最初置于缩白蚁属（<i>Constrictotermes</i>，当时记为旧组合 <i>Constrictotermes toussainti</i>），本站现置于微白蚁属（<i>Parvitermes</i>）。模式标本为 Mann 于 1 月采自海地米洛（Milot），馆藏号为 M. C. Z. 10,082。兵蚁头部褐色、鼻突黑色，触角与头部同色且较短，第 3 节不长于第 2 节而第 4 节明显长于第 3 节；头部收缩程度不及安的列斯微白蚁（<i>Parvitermes antillarum</i>），鼻突长度略短于收缩处头宽，头长 1.3 mm。",
+     "text_en": "According to Banks (1919), <i>Parvitermes toussainti</i> was originally described under <i>Constrictotermes</i> as <i>Constrictotermes toussainti</i> (now placed in <i>Parvitermes</i> on this site). The type was collected by Mann at Milot, Haiti, in January (M.C.Z. 10,082). The soldier has a brown head and black nose, short antennae as dark as the head with the third segment no longer than the second and the fourth plainly longer than the third, a head constriction less pronounced than in <i>Parvitermes antillarum</i>, a nose scarcely as long as the head width at constriction, and a head length of 1.3 mm.",
+     "text_es": "Según Banks (1919), <i>Parvitermes toussainti</i> se describió originalmente bajo <i>Constrictotermes</i> como <i>Constrictotermes toussainti</i> (actualmente ubicada en <i>Parvitermes</i> en este sitio). El tipo fue recolectado por Mann en Milot, Haití, en enero (M.C.Z. 10,082). El soldado tiene la cabeza parda y el naso negro, antenas cortas tan oscuras como la cabeza con el tercer segmento no más largo que el segundo y el cuarto claramente más largo que el tercero, constricción cefálica menos marcada que en <i>Parvitermes antillarum</i>, naso apenas tan largo como el ancho cefálico en la constricción y longitud cefálica de 1,3 mm.",
+     "src": [
+      "S0532"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0884",
+   "citation": "Scheffrahn, R. H., Roisin, Y., & Su, N.-Y. 1998. Greater Antillean Nasutitermitinae (Isoptera: Termitidae): Parvitermes dominicanae, a new subterranean termite from Hispaniola. Florida Entomologist 81(2): 179–187.",
+   "url": "https://doi.org/10.2307/3496084"
+  },
+  {
+   "id": "S0532",
+   "citation": "Banks, N. 1919. Antillean Isoptera. Bulletin of the Museum of Comparative Zoology at Harvard College, 62(10): 475–489.",
+   "url": "https://archive.org/details/bulletinofmuseum62harv"
+  }
+ ]
+}

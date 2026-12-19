@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属征与区系",
@@ -46,6 +46,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态界定与分子条形码",
+   "heading_en": "Morphological delimitation and DNA barcoding",
+   "heading_es": "Delimitación morfológica y código de barras de ADN",
+   "paragraphs": [
+    {
+     "text": "根据 Syaukani 与 Thompson（2011）研究，基于东南亚巽他地区（苏门答腊与马来半岛）采集的 4 种瓢白蚁属（<i>Bulbitermes</i>）和 4 种象白蚁属（<i>Nasutitermes</i>）标本共 48 条线粒体 COI 条形码序列（658 bp）构建的邻接树（K2P 距离），瓢白蚁属（<i>Bulbitermes</i>）形成独立单系群，与象白蚁属（<i>Nasutitermes</i>）互不混杂，支持 Emerson 在 1949 年将其独立成属的处理。属内种间平均 K2P 遗传距离为 11.86%（种内均值 0.09%），且各物种均存在明显的条形码间隔；在形态上该属兵蚁单型、头壳在触角窝后具缢缩。",
+     "text_en": "According to Syaukani and Thompson (2011), a Neighbor-Joining analysis of 48 mitochondrial COI barcode sequences (658 bp, K2P distances) representing four <i>Bulbitermes</i> and four <i>Nasutitermes</i> species from the Sunda region (Sumatra and Peninsular Malaysia) recovered <i>Bulbitermes</i> as a distinct monophyletic genus, supporting its separation from <i>Nasutitermes</i> by Emerson (in Snyder, 1949). Across both genera, mean interspecific K2P divergence was 11.86% versus 0.09% intraspecifically, with a clear barcode gap for every species. Morphologically, <i>Bulbitermes</i> is characterized by monomorphic soldiers with a head-capsule constriction behind the antennal sockets.",
+     "text_es": "Según Syaukani y Thompson (2011), un análisis de unión de vecinos (NJ) basado en 48 secuencias del código de barras mitocondrial COI (658 pb, distancias K2P) de cuatro especies de <i>Bulbitermes</i> y cuatro de <i>Nasutitermes</i> de la región de la Sonda (Sumatra y la península malaya) recuperó a <i>Bulbitermes</i> como un género monofilético distinto, respaldando su separación de <i>Nasutitermes</i> realizada por Emerson (en Snyder, 1949). La divergencia media interespecífica K2P fue del 11,86% frente al 0,09% intraespecífica, con una clara brecha de código de barras en todas las especies. Morfológicamente, <i>Bulbitermes</i> presenta soldados monomórficos con constricción cefálica detrás de las fosetas antenales.",
+     "src": [
+      "S0738"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -62,6 +77,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0738",
+   "citation": "Syaukani & Thompson, G. J. 2011. Taxonomic notes on Nasutitermes and Bulbitermes (Termitidae, Nasutitermitinae) from the Sunda region of Southeast Asia based on morphological and molecular characters. ZooKeys, 148: 135–160.",
+   "url": "https://archive.org/details/taxonomicnoteso148syau"
   }
  ],
  "originals": [

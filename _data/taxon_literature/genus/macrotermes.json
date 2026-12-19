@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "两种同域大白蚁的幼蚁品级",
@@ -246,6 +246,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属名沿革与亚属划分",
+   "heading_en": "Nomenclatural history and subgenera",
+   "heading_es": "Historia nomenclatural y subgéneros",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1928）研究，大白蚁属（<i>Macrotermes</i>）包含部分已知体型最大的白蚁物种，例如勇猛大白蚁（<i>Macrotermes bellicosus</i>）。Holmgren（1912）曾以 <i>Termes</i> 称呼本属并将大白蚁属（<i>Macrotermes</i>）作为亚属，但 Fuller（1921）因林奈模式种 <i>Termes fatale</i> 并不属于本群而将大白蚁属（<i>Macrotermes</i>）提升为属。Emerson（1925）曾以勇猛大白蚁（<i>Macrotermes bellicosus</i>）为模式种建立亚属 <i>Bellicositermes</i>；Sjöstedt（1926）建立的属级名称 <i>Amplitermes</i> 即为 <i>Bellicositermes</i> 的异名。作者同时指出，检视东洋区与非洲区种类后未见足以区分亚属或属的显著差异，仅在文中暂保留亚属划分，并指出狭义大白蚁亚属（<i>Macrotermes</i> s. str.）主要局限于旧世界雨林区。",
+     "text_en": "According to Emerson (1928), <i>Macrotermes</i> includes some of the largest known termites, such as <i>Macrotermes bellicosus</i>. Holmgren (1912) referred to this group as <i>Termes</i> with <i>Macrotermes</i> as a subgenus, but Fuller (1921) elevated <i>Macrotermes</i> to generic rank because the Linnean type <i>Termes fatale</i> does not belong here. Emerson (1925) proposed <i>Bellicositermes</i> with <i>Macrotermes bellicosus</i> as type species, rendering Sjöstedt's (1926) generic name <i>Amplitermes</i> a synonym of <i>Bellicositermes</i>. Although Emerson noted no particular differences warranting subgeneric or generic separation after examining Oriental and African species, he provisionally retained the subgenera and observed that <i>Macrotermes</i> s. str. appears confined to Old World rain-forest regions.",
+     "text_es": "Según Emerson (1928), <i>Macrotermes</i> incluye algunas de las termitas más grandes conocidas, como <i>Macrotermes bellicosus</i>. Holmgren (1912) denominó a este grupo <i>Termes</i> con <i>Macrotermes</i> como subgénero, pero Fuller (1921) elevó <i>Macrotermes</i> a rango genérico porque el tipo linneano <i>Termes fatale</i> no pertenece a él. Emerson (1925) propuso <i>Bellicositermes</i> con <i>Macrotermes bellicosus</i> como especie tipo, por lo que el nombre genérico <i>Amplitermes</i> de Sjöstedt (1926) es sinónimo de <i>Bellicositermes</i>. Aunque Emerson señaló que no halló diferencias concluyentes para separar subgéneros o géneros tras examinar especies orientales y africanas, mantuvo provisionalmente los subgéneros y destacó que <i>Macrotermes</i> s. str. parece restringirse a las selvas lluviosas del Viejo Mundo.",
+     "src": [
+      "S0747"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -262,6 +277,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0747",
+   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
   }
  ],
  "originals": [

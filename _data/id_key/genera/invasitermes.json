@@ -1,0 +1,20 @@
+{
+  "genus_id": "invasitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "amitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0241"
+  ],
+  "notes": {
+    "zh-CN": "无兵蚁属（Amitermes 群）；有翅成虫触角 15 节，胫距 3:2:2，单眼远离复眼，左颚指数 1.4–1.8。",
+    "en": "Soldierless genus (Amitermes group); alate antennae 15 segments, tibial spurs 3:2:2, ocelli separated from eyes, left mandible index 1.4–1.8.",
+    "es": "Género sin soldados (grupo Amitermes); alado con antenas de 15 artejos, espolones 3:2:2, ocelos separados de los ojos, índice mandibular izquierdo 1,4–1,8."
+  },
+  "traits": {
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

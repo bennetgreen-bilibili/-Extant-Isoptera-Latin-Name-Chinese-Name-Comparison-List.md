@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "历史属级变动提议",
+   "heading_en": "Historical generic placement proposal",
+   "heading_es": "Propuesta histórica de ubicación genérica",
+   "paragraphs": [
+    {
+     "text": "根据 Sen-Sarma（1966）研究，似高跷高跷白蚁（<i>Grallatotermes grallatoriformis</i>）最初由 Holmgren 与 Holmgren（1917）自印度南部记述，该研究曾提议将其作为拟建新属 <i>Indograllatotermes</i> 的模式种并连同黑色高跷白蚁（<i>Grallatotermes niger</i>）一并移入该属；但本站现仍将其归于高跷白蚁属（<i>Grallatotermes</i>）。",
+     "text_en": "According to Sen-Sarma (1966), <i>Grallatotermes grallatoriformis</i>, originally described from southern India by Holmgren and Holmgren (1917), was proposed as the type species of a new genus <i>Indograllatotermes</i> alongside <i>Grallatotermes niger</i>; this site currently retains it in <i>Grallatotermes</i>.",
+     "text_es": "Según Sen-Sarma (1966), <i>Grallatotermes grallatoriformis</i>, descrita originalmente del sur de India por Holmgren y Holmgren (1917), fue propuesta como especie tipo de un nuevo género <i>Indograllatotermes</i> junto con <i>Grallatotermes niger</i>; este sitio la mantiene actualmente en <i>Grallatotermes</i>.",
+     "src": [
+      "S0744"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0744",
+   "citation": "Sen-Sarma, P. K. 1966. Three new genera of Grallatotermes complex (Isoptera: Termitidae: Nasutitermitinae). Journal of the Bombay Natural History Society 63(1): 167–184.",
+   "url": "https://archive.org/details/journalofbombay631966bomb"
+  }
+ ]
+}

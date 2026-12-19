@@ -1,0 +1,17 @@
+{
+  "zh_name": "海滨亚种",
+  "note": "据 Claude Fuller (1922) 原文整理。",
+  "sources": [
+    {
+      "id": "S0484",
+      "citation": "Claude Fuller (1922). The termites of South Africa.",
+      "locator": "key to imagos, p. 95 (S. Afr. J. Nat. Hist. 3(2)), originally as T. badius s.sp. littoralis"
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫鉴别特征",
+      "text": "体背锈褐色，翅半透明、锈褐色，R 脉下方常具黄条；复眼突出、隆起，囟周围具大块黄斑。在 Fuller (1922) 检索表中，海滨亚种（*T. badius* subsp. *littoralis*）与指名亚种头部宽度接近（2.7–2.8 mm 对 2.7–2.9 mm），但翅展明显更小（56–60 mm，指名亚种为 68–70 mm）。"
+    }
+  ]
+}

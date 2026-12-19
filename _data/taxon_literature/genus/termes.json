@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -23,12 +23,60 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新热带界物种鉴定难点与哥伦比亚名录",
+   "heading_en": "Identification challenges in the Neotropics and Colombian checklist",
+   "heading_es": "Dificultades de identificación neotropical y listado de Colombia",
+   "paragraphs": [
+    {
+     "text": "根据 Fontaine 等（2026）研究，白蚁属（<i>Termes</i>）包含多个兵蚁形态极为相似的隐存种，仅依靠兵蚁往往难以准确鉴定至种。在哥伦比亚，Pinzón Florián 等（2025）名录曾列出 5 种白蚁属（<i>Termes</i>）物种：艾尔白蚁（<i>Termes ayri</i>）、祸根白蚁（<i>Termes fatalis</i>）、伊斯帕尼奥拉白蚁（<i>Termes hispaniolae</i>）、中推白蚁（<i>Termes medioculatus</i>）与巴拿马白蚁（<i>Termes panamaensis</i>）；本项整合形态与全线粒体基因组数据的研究又新增描述了大西洋白蚁（<i>Termes atlanticus</i>）与乔科白蚁（<i>Termes chocoensis</i>）。作者强调，由于兵蚁测量范围在近缘种间广泛重叠，鉴定白蚁属（<i>Termes</i>）物种时必须同时检视工蚁肠道瓣膜武装并辅以分子条形码。",
+     "text_en": "According to Fontaine et al. (2026), the genus <i>Termes</i> includes multiple species with very similar soldiers, making species-level identification difficult when relying on soldiers alone. Five species were listed for Colombia by Pinzón Florián et al. (2025): <i>Termes ayri</i>, <i>Termes fatalis</i>, <i>Termes hispaniolae</i>, <i>Termes medioculatus</i>, and <i>Termes panamaensis</i>; the integrative study adds <i>Termes atlanticus</i> and <i>Termes chocoensis</i>. Because soldier measurements overlap broadly among closely related species, examining the worker enteric valve armature alongside DNA barcoding is essential for reliable identification.",
+     "text_es": "Según Fontaine et al. (2026), el género <i>Termes</i> incluye varias especies con soldados muy similares, lo que dificulta la identificación a nivel de especie si se emplea únicamente esa casta. Pinzón Florián et al. (2025) listaron cinco especies para Colombia: <i>Termes ayri</i>, <i>Termes fatalis</i>, <i>Termes hispaniolae</i>, <i>Termes medioculatus</i> y <i>Termes panamaensis</i>; este estudio integrador añade <i>Termes atlanticus</i> y <i>Termes chocoensis</i>. Dado que las medidas de los soldados se solapan ampliamente entre especies cercanas, resulta indispensable examinar la armadura de la válvula entérica del obrero junto con marcadores moleculares.",
+     "src": [
+      "S0725"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "模式种新模指定与澳大利亚种移出",
+   "heading_en": "Neotype Designation for the Type Species and Reassignment of Australian Taxa",
+   "heading_es": "Designación de neotipo para la especie tipo y reasignación de taxones australianos",
+   "paragraphs": [
+    {
+     "text": "根据 Miller（1990）研究，为明确白蚁属（<i>Termes</i>）的属级界定，作者重新描述了模式种祸根白蚁（<i>Termes fatalis</i>），并从圭亚那 Kartabo（A. E. Emerson 于 1924 年 5 月 5 日采集）指定 1 头兵蚁作为新模（保存于美国自然历史博物馆 AMNH）。该种 38 头兵蚁（6 个群系）量度显示：至额突顶端头长 1.60–1.72 mm（均值 1.719 mm），头宽 0.87–0.98 mm（均值 0.909 mm），左上颚长 1.82–2.06 mm（均值 1.991 mm），触角 14 节，胫节距式 3:2:2。",
+     "text_en": "According to Miller (1990), to clarify the generic concept of <i>Termes</i>, the type species <i>Termes fatalis</i> was redescribed and a neotype soldier was designated from Kartabo, Guyana (collected by A. E. Emerson, 5 May 1924; deposited in AMNH). Measurements of 38 soldiers from 6 colonies include head length to apex of frontal tubercle 1.60–1.72 mm (mean 1.719 mm), head width 0.87–0.98 mm (mean 0.909 mm), left mandible length 1.82–2.06 mm (mean 1.991 mm), 14 antennal articles, and tibial spurs 3:2:2.",
+     "text_es": "Según Miller (1990), para aclarar el concepto genérico de <i>Termes</i>, se redescribió la especie tipo <i>Termes fatalis</i> y se designó un soldado neotipo procedente de Kartabo, Guyana (recolectado por A. E. Emerson el 5 de mayo de 1924; depositado en AMNH). Las medidas de 38 soldados de 6 colonias incluyen una longitud cefálica hasta el ápice del tubérculo frontal de 1,60–1,72 mm (media 1,719 mm), anchura cefálica de 0,87–0,98 mm (media 0,909 mm), longitud de la mandíbula izquierda de 1,82–2,06 mm (media 1,991 mm), antenas de 14 artejos y espolones tibiales 3:2:2.",
+     "src": [
+      "S0080"
+     ]
+    },
+    {
+     "text": "根据 Miller（1990）研究，通过与模式种祸根白蚁（<i>Termes fatalis</i>）的形态与消化道结构比较，此前置于澳大利亚白蚁属（<i>Termes</i>）的物种均不与白蚁属（<i>Termes</i>）同属；该修订共将 18 个澳大利亚物种转移至其他属。",
+     "text_en": "According to Miller (1990), comparisons with the type species <i>Termes fatalis</i> demonstrated that no Australian species examined is congeneric with <i>Termes</i>, leading to the transfer of 18 species previously assigned to <i>Termes</i> into other genera.",
+     "text_es": "Según Miller (1990), las comparaciones con la especie tipo <i>Termes fatalis</i> demostraron que ninguna de las especies australianas examinadas es congenérica de <i>Termes</i>, lo que llevó a transferir 18 especies previamente asignadas a <i>Termes</i> hacia otros géneros.",
+     "src": [
+      "S0080"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0725",
+   "citation": "Fontaine, N., Hellemans, S., Kaymak, E., Scheffrahn, R. H., Sillam-Dussès, D., Armbrecht, I., Bourguignon, T., & Roisin, Y. 2026. Description of two new species of Termes (Isoptera: Termitidae) from Colombia and Venezuela using morphological and mitochondrial data. Zootaxa 5821(4): 517–531.",
+   "url": "https://doi.org/10.11646/zootaxa.5821.4.5"
+  },
+  {
+   "id": "S0080",
+   "citation": "Miller, L. R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282.",
+   "url": "https://doi.org/10.1071/IT9901147"
   }
  ]
 }

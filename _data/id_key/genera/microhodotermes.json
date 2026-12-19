@@ -1,12 +1,14 @@
 {
   "genus_id": "microhodotermes",
   "family_id": "hodotermitidae",
-  "status": "unencoded",
-  "sources": [],
+  "status": "partial",
+  "sources": [
+    "S0847"
+  ],
   "notes": {
-    "zh-CN": "小草白蚁属（非洲南部与北部）；站内尚缺属级形态描述，待补录文献后编码。",
-    "en": "Genus-level morphological description pending source curation.",
-    "es": "Descripción morfológica de género pendiente de documentación."
+    "zh-CN": "大型工蚁具明显黑色复眼（<=触角窝），触角 30–33 节（小型 26–29 节）；前胸背板鞍形；距式 3:3/4:3；分布于非洲南部。",
+    "en": "Large worker with distinct black eyes (<= antennal socket), 30–33 antennal segments (small 26–29); saddle-shaped pronotum; tibial spurs 3:3/4:3; southern Africa.",
+    "es": "Obrera mayor con ojos negros distintos (<= foseta antenal), antenas de 30–33 artejos (menor 26–29); pronoto en silla de montar; espolones 3:3/4:3; África meridional."
   },
   "traits": {
     "w_compound_eyes": [

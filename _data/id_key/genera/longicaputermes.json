@@ -1,14 +1,22 @@
 {
   "genus_id": "longicaputermes",
   "family_id": "kalotermitidae",
-  "status": "unencoded",
-  "sources": [],
+  "status": "partial",
+  "sources": [
+    "S0843"
+  ],
   "notes": {
-    "zh-CN": "站内暂未录入本属形态描述，所有形态性状标记为未收录；检索时不会因缺失而被误排除。",
-    "en": "Genus morphology not yet archived on this site; all traits remain unencoded and will not be excluded by mismatch.",
-    "es": "Morfología del género aún no archivada en el sitio; los caracteres permanecen sin codificar y no se excluyen."
+    "zh-CN": "单型属；兵蚁分短头型与长头型，股节膨大，上颚外基无瘤突；有翅成虫翅膜透明，中脉硬化弱于前缘脉与径脉，爪垫很小。",
+    "en": "Monotypic; soldier with short- and long-headed morphs, swollen femora, no basal mandibular humps; alate wing membrane hyaline, M weakly sclerotized, tiny arolia.",
+    "es": "Monotípico; soldado con morfos de cabeza corta y larga, fémures engrosados, sin protuberancias basales mandibulares; ala hialina, M débilmente esclerotizada, arolios diminutos."
   },
   "traits": {
+    "s_femora_swollen": [
+      "swollen"
+    ],
+    "a_arolium": [
+      "present"
+    ],
     "w_pseudergate_general": [
       "kalotermitid_pseudergate"
     ]

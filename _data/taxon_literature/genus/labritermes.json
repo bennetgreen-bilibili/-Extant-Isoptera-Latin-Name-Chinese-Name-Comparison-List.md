@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属的近代修订",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革与形态比较",
+   "heading_en": "Taxonomic history and morphological comparisons",
+   "heading_es": "Historia taxonómica y comparaciones morfológicas",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1972）研究，唇白蚁属（<i>Labritermes</i>）与孔白蚁属（<i>Foraminitermes</i>）共有膨大的第一后肠段、马氏管分别着生于中后肠交界处并短暂向前反折的特征；二者兵蚁上颚相似且上唇具透明端尖。该研究当时将唇白蚁属（<i>Labritermes</i>）归为当时白蚁亚科（<i>Termitinae</i>）中最原始的成员之一；本站现将唇白蚁属（<i>Labritermes</i>）置于白蚁科（<i>Termitidae</i>）孔白蚁亚科（<i>Foraminitermitinae</i>）。",
+     "text_en": "According to Sands (1972), <i>Labritermes</i> shares with <i>Foraminitermes</i> a dilated first proctodeal segment and malpighian tubules attached separately at the mesenteron-proctodeum junction and reflexed forwards briefly before turning posteriorly; soldiers of both genera have similar mandibles and a hyaline labral tip. Sands then placed <i>Labritermes</i> among the most primitive members of <i>Termitinae</i>; this site currently places it in the subfamily <i>Foraminitermitinae</i> (family <i>Termitidae</i>).",
+     "text_es": "Según Sands (1972), <i>Labritermes</i> comparte con <i>Foraminitermes</i> un primer segmento proctodeal dilatado y túbulos de Malpighi insertados por separado en la unión mesenterón-proctodeo y reflejados brevemente hacia delante antes de dirigirse hacia atrás; los soldados de ambos géneros presentan mandíbulas similares y una punta hialina en el labro. El autor lo consideró entonces entre los miembros más primitivos de <i>Termitinae</i>; este sitio lo ubica actualmente en la subfamilia <i>Foraminitermitinae</i> (familia <i>Termitidae</i>).",
+     "src": [
+      "S0074"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0074",
+   "citation": "Sands, W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology, Supplement 18: 1–244.",
+   "url": "https://doi.org/10.5962/p.192782"
   }
  ],
  "originals": []

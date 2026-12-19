@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "肠道鞭毛虫组合",
@@ -121,6 +121,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态记述与观察订正",
+   "heading_en": "Morphological account and observational correction",
+   "heading_es": "Descripción morfológica y corrección observacional",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1903）研究，锯齿白蚁（<i>Serritermes serrifer</i>）采自巴西库亚巴的 Coxipó。有翅成虫带翅体长 9 mm，去翅体长 4.1 mm，前翅长 5 mm，后翅长 4.5 mm，触角 14 节；兵蚁体长 3.2 mm，头长 0.8 mm，头后部宽 0.8 mm，触角 12 节，上颚内缘自末端至中部具 13 枚尖锐小齿，工蚁体长 3.5 mm。Silvestri 特别指出，Hagen 在原始描述中认为该种兵蚁具眼，但他本人未能分辨出任何眼或单眼。",
+     "text_en": "According to Silvestri (1903), specimens of <i>Serritermes serrifer</i> were recorded from Coxipó (Cuyabá), Brazil. The winged adult measures 9 mm with wings, 4.1 mm without wings, forewing 5 mm, hind wing 4.5 mm, with 14-segmented antennae. The soldier measures 3.2 mm long, head 0.8 mm long and 0.8 mm wide posteriorly, with 12-segmented antennae and 13 small, sharp, closely spaced teeth along the distal half of the inner mandibular margin; the worker measures 3.5 mm long. Silvestri specifically noted that although Hagen attributed eyes to the soldier, he was unable to distinguish eyes or ocelli.",
+     "text_es": "Según Silvestri (1903), se registraron ejemplares de <i>Serritermes serrifer</i> en Coxipó (Cuyabá), Brasil. El adulto alado mide 9 mm con alas y 4.1 mm sin ellas, ala anterior 5 mm, ala posterior 4.5 mm y antenas de 14 artejos. El soldado mide 3.2 mm de largo, cabeza de 0.8 mm de largo por 0.8 mm de ancho posterior, antenas de 12 artejos y 13 dientes pequeños, agudos y próximos en la mitad distal del margen interno mandibular; la obrera mide 3.5 mm. Silvestri señaló expresamente que, aunque Hagen atribuyó ojos al soldado, él no logró distinguir ojos ni ocelos.",
+     "src": [
+      "S0766"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -147,6 +162,10 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0766",
+   "citation": "Silvestri, F. 1903. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'America Meridionale. Redia, 1: 1–234."
   }
  ],
  "originals": []

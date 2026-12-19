@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "建巢初期的产卵与品级发育",
@@ -84,6 +84,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "巢穴伴生记录",
+   "heading_en": "Nest-associate record",
+   "heading_es": "Registro de especie asociada al nido",
+   "paragraphs": [
+    {
+     "text": "根据 Rohwer / Washington Academy of Sciences 期刊 1925 年论文记录，1923 年 8 月 22 日，J. Zetek 在巴拿马运河区巴罗科罗拉多岛（Barro Colorado Island）从埃夫拉塔象白蚁（<i>Nasutitermes ephratae</i>）的巢中采得 2 雌 2 雄茧蜂科（Braconidae）新种标本（编号 Zetek No. 2210，模式标本藏于美国国家博物馆 USNM Cat. No. 26598）。",
+     "text_en": "According to a 1925 paper in the <i>Journal of the Washington Academy of Sciences</i>, J. Zetek collected two female and two male specimens of a new braconid wasp species (USNM Cat. No. 26598, Zetek No. 2210) on August 22, 1923, from a nest of <i>Nasutitermes ephratae</i> on Barro Colorado Island, Canal Zone, Panama.",
+     "text_es": "Según un artículo de 1925 en el <i>Journal of the Washington Academy of Sciences</i>, J. Zetek recolectó dos hembras y dos machos de una nueva especie de avispa bracónida (USNM Cat. No. 26598, Zetek No. 2210) el 22 de agosto de 1923 en un nido de <i>Nasutitermes ephratae</i> en la isla Barro Colorado, Zona del Canal, Panamá.",
+     "src": [
+      "S0748"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -100,6 +115,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0748",
+   "citation": "Journal of the Washington Academy of Sciences, 15 (1925), pp. 180–181 (type record from nest of Nasutitermes ephratae, Zetek No. 2210).",
+   "url": "https://archive.org/details/journalofwashin151925wash"
   }
  ],
  "originals": []

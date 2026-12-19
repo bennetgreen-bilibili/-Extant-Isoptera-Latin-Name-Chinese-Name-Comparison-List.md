@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "模式标本、量度与分飞生态",
+   "heading_en": "Type series, measurements, and swarming biology",
+   "heading_es": "Serie tipo, medidas y biología de enjambrazón",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1995）研究，似陀针筒白蚁（<i>Enetotermes bembicoides</i>）模式产地为赞比亚卢萨卡（Lusaka，M. G. Bingham 采，编号 1540，1970 年 11 月 19 日），正模、配模及包含其他有翅成虫、工蚁和兵蚁在内的副模均来自同一巢群，保藏于伦敦自然历史博物馆（NHM）。有翅成虫（10 头测量）跨复眼头宽 0.952–1.007 mm（均值 0.988 mm），前胸背板宽 1.019–1.086 mm（均值 1.055 mm），含翅鳞前翅长 9.725–10.589 mm（均值 10.217 mm）；兵蚁（10 头测量）头壳长至大颚侧基部 1.417–1.533 mm（均值 1.466 mm），头壳最大宽 0.91–0.997 mm（均值 0.948 mm），前胸背板宽 0.486–0.547 mm（均值 0.516 mm）；工蚁（6 头测量）头壳宽 0.847–0.883 mm（均值 0.862 mm），左大颚指数 2.502–2.968（均值 2.772），右大颚指数 2.15–2.237（均值 2.200）。",
+     "text_en": "According to Sands (1995), the type locality of <i>Enetotermes bembicoides</i> is Lusaka, Zambia (coll. M. G. Bingham, No. 1540, 19 November 1970), with the holotype, allotype, and paratypes (imagos, workers, and soldiers) from the type nest series deposited at the Natural History Museum, London. Measurements of 10 imagos include head width across compound eyes 0.952–1.007 mm (mean 0.988 mm), pronotum width 1.019–1.086 mm (mean 1.055 mm), and forewing length with scale 9.725–10.589 mm (mean 10.217 mm). Ten soldiers had head capsule length to side base of mandible 1.417–1.533 mm (mean 1.466 mm), greatest head width 0.91–0.997 mm (mean 0.948 mm), and pronotum width 0.486–0.547 mm (mean 0.516 mm). Six workers had head capsule width 0.847–0.883 mm (mean 0.862 mm), left mandible index 2.502–2.968 (mean 2.772), and right mandible index 2.15–2.237 (mean 2.200).",
+     "text_es": "Según Sands (1995), la localidad tipo de <i>Enetotermes bembicoides</i> es Lusaka, Zambia (col. M. G. Bingham, n.º 1540, 19 de noviembre de 1970), con holotipo, alotipo y paratipos (imagos, obreras y soldados) de la serie del nido tipo depositados en el Museo de Historia Natural de Londres. Las medidas de 10 imagos incluyen anchura cefálica a través de los ojos compuestos 0.952–1.007 mm (media 0.988 mm), anchura del pronoto 1.019–1.086 mm (media 1.055 mm) y longitud del ala anterior con escama 9.725–10.589 mm (media 10.217 mm). Diez soldados presentaron longitud de la cápsula cefálica hasta la base lateral mandibular 1.417–1.533 mm (media 1.466 mm), anchura cefálica máxima 0.91–0.997 mm (media 0.948 mm) y anchura del pronoto 0.486–0.547 mm (media 0.516 mm). Seis obreras midieron anchura cefálica 0.847–0.883 mm (media 0.862 mm), índice mandibular izquierdo 2.502–2.968 (media 2.772) e índice mandibular derecho 2.15–2.237 (media 2.200).",
+     "src": [
+      "S0842"
+     ]
+    },
+    {
+     "text": "根据 Sands（1995）研究，似陀针筒白蚁（<i>Enetotermes bembicoides</i>）的有翅成虫于 18:30–19:15 从一座古老且遮荫的大白蚁属（<i>Macrotermes</i>）蚁丘的孔洞中分飞，这种栖息环境与近缘的仿白蚁属（<i>Mimeutermes</i>）典型生境一致。",
+     "text_en": "According to Sands (1995), alates of <i>Enetotermes bembicoides</i> were observed swarming between 18:30 and 19:15 h from holes in an old, shaded <i>Macrotermes</i> mound, a habitat typical of the closely related genus <i>Mimeutermes</i>.",
+     "text_es": "Según Sands (1995), se observaron alados de <i>Enetotermes bembicoides</i> enjambrando entre las 18:30 y las 19:15 h desde orificios en un montículo antiguo y sombreado de <i>Macrotermes</i>, un hábitat típico del género estrechamente emparentado <i>Mimeutermes</i>.",
+     "src": [
+      "S0842"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0842",
+   "citation": "Sands, W. A. 1995. New genera and species of soil feeding termites (Isoptera: Termitidae) from African savannas. Journal of Natural History, 29(6): 1483–1515.",
+   "url": "https://doi.org/10.1080/00222939500770641"
+  }
+ ]
+}

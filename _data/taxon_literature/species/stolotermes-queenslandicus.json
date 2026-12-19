@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属内比较与分布",
+   "heading_en": "Intrageneric comparison and distribution",
+   "heading_es": "Comparación intragenérica y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1921）研究，该研究当时将胄白蚁属（<i>Stolotermes</i>）置于 Stolotermitinae 亚科（本站现置于胄白蚁科 Stolotermitidae）。在描述维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）时，Hill 指出 Mjöberg（1920）曾自澳大利亚北昆士兰阿瑟顿（Atherton）地区热带森林描述昆士兰胄白蚁（<i>Stolotermes queenslandicus</i>）与澳大利亚胄白蚁（<i>Stolotermes australicus</i>）；此前该属仅知塔斯马尼亚的棕角胄白蚁（<i>Stolotermes brunneicornis</i>）与新西兰的红头胄白蚁（<i>Stolotermes ruficeps</i>）。",
+     "text_en": "According to Hill (1921), who placed <i>Stolotermes</i> in subfamily Stolotermitinae (this site currently places it in family Stolotermitidae), Mjöberg (1920) described <i>Stolotermes queenslandicus</i> and <i>Stolotermes australicus</i> from the tropical forest of the Atherton District, North Queensland. Hill noted that prior to Mjöberg's paper the genus contained only two species: <i>Stolotermes brunneicornis</i> from Tasmania and <i>Stolotermes ruficeps</i> from New Zealand.",
+     "text_es": "Según Hill (1921), que ubicó a <i>Stolotermes</i> en la subfamilia Stolotermitinae (este sitio lo sitúa actualmente en la familia Stolotermitidae), Mjöberg (1920) describió <i>Stolotermes queenslandicus</i> y <i>Stolotermes australicus</i> de la selva tropical del distrito de Atherton, norte de Queensland. Hill señaló que antes del trabajo de Mjöberg el género solo comprendía dos especies: <i>Stolotermes brunneicornis</i> de Tasmania y <i>Stolotermes ruficeps</i> de Nueva Zelanda.",
+     "src": [
+      "S0877"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "共模标本特征与胫节刺订正",
+   "heading_en": "Cotype characters and tibial spine correction",
+   "heading_es": "Caracteres del cotipo y corrección de espinas tibiales",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1942）研究，来自北昆士兰 Cedar Creek（1913 年 4 月采集）的昆士兰胄白蚁（<i>Stolotermes queenslandicus</i>）共模兵蚁体型大于非洲胄白蚁（<i>Stolotermes africanus</i>），两上颚外缘较直，且全部胫节均仅具 2 枚端刺。该研究指出 Holmgren（1911）曾将 2 枚端刺误作整个胄白蚁属（<i>Stolotermes</i>）的属征，但当时已知的另外两种前、中足胫节实为 3 枚端刺。",
+     "text_en": "According to Emerson (1942), a cotype soldier of <i>Stolotermes queenslandicus</i> from Cedar Creek, northern Queensland (April 1913), is larger than <i>Stolotermes africanus</i>, has straighter outer margins of both mandibles, and bears only 2 apical spines on all tibiae. Emerson noted that Holmgren (1911) had given 2 apical spines as a generic character, whereas the two species known at that time actually both have 3 spines on the fore and middle tibiae.",
+     "text_es": "Según Emerson (1942), un soldado cotipo de <i>Stolotermes queenslandicus</i> de Cedar Creek, norte de Queensland (abril de 1913), es más grande que <i>Stolotermes africanus</i>, posee bordes externos más rectos en ambas mandíbulas y solo 2 espinas apicales en todas las tibias. Emerson señaló que Holmgren (1911) había indicado 2 espinas apicales como carácter genérico, cuando en realidad las dos especies conocidas entonces presentaban 3 espinas en las tibias anteriores y medias.",
+     "src": [
+      "S0881"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0877",
+   "citation": "Hill, G. F. 1921. New and rare Australian termites, with notes on their biology. (pp. 433–456).",
+   "url": "https://archive.org/details/biostor-54886"
+  },
+  {
+   "id": "S0881",
+   "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
+   "url": "https://archive.org/details/relationsrelictno11emer"
+  }
+ ]
+}

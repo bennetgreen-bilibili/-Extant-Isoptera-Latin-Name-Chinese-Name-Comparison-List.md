@@ -1,10 +1,18 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "鉴别特征（Silvestri 1914 与前种 M. congoensis 对比）：采自喀麦隆维多利亚地下巢的若虫、工蚁与兵蚁与费尔南多波岛（比奥科岛）模式标本特征一致。",
+  "本种成虫体型更小且翅被毛，易于区分；",
+  "兵蚁上颚更粗壮，上唇略宽。"
+ ],
  "genus": "microtermes",
  "latin": "Microtermes feae",
- "source": {},
+ "source": {
+  "citation": "Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.",
+  "id": "S0534",
+  "locator": "Boll. Lab. Zool. gen. agr. Portici 9 (1914), under Microtermes Feae Silv. (Cameroon: Victoria)"
+ },
  "status": "no_source",
  "zh": "菲氏小白蚁"
 }

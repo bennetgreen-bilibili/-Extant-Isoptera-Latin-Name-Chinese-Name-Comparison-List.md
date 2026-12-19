@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "蚁巢被蚂蚁占用",
@@ -208,6 +208,44 @@
      "text_es": "Según Josens et al. (2025), el género Cubitermes comprendía 67 taxones en 2013 (Krishna et al. 2013: 1912); la mayoría de sus descripciones originales son demasiado breves, y Emerson (1928: 507) ya señaló que el género es difícil de identificar porque las especies son morfológicamente similares mientras que la variación intraespecífica es grande. Bouillon y Vincke (1971: 269) distinguieron tres tipos de válvula entérica, y la válvula de Isognathotermes ugandensis pertenecía entonces al primero, el «tipo simple» sin spatula; Wango y Josens (2011) observaron que las especies coexistentes del género difieren en sus válvulas entéricas; Johnson (1979) describió el ciego de la obrera, y Krishna et al. (2013: 123) incluyeron el ciego como carácter subfamiliar de Cubitermitinae."
     }
    ]
+  },
+  {
+   "heading": "系统修订与属级界定",
+   "heading_en": "Systematic revision and generic delimitation",
+   "heading_es": "Revisión sistemática y delimitación genérica",
+   "paragraphs": [
+    {
+     "text": "根据 Hellemans 等（2021）研究，基于线粒体基因（COI 和 COII）及核基因（28S rDNA）的系统发育分析显示，广义方白蚁属（<i>Cubitermes</i>）为并系群，无毛白蚁属（<i>Apilitermes</i>）、刻痕白蚁属（<i>Crenetermes</i>）、大颚白蚁属（<i>Megagnathotermes</i>）和胸白蚁属（<i>Thoracotermes</i>）均嵌套其内。该研究据此将广义方白蚁属（<i>Cubitermes</i>）拆分为 5 个单系属：狭义方白蚁属（<i>Cubitermes</i>）、等颚白蚁属（<i>Isognathotermes</i>）、净白蚁属（<i>Nitiditermes</i>）、多铲白蚁属（<i>Polyspathotermes</i>）和三方白蚁属（<i>Ternicubitermes</i>）。狭义方白蚁属（<i>Cubitermes</i>）对应支系 I，以双裂方白蚁（<i>Cubitermes bilobatus</i>）为模式种，共收 9 种，工蚁具基础型肠瓣武装（<i>bilobatus</i> 模式），主垫近三角形且无骨化铲状突。",
+     "text_en": "According to Hellemans et al. (2021), phylogenetic analyses of mitochondrial (COI and COII) and nuclear (28S rDNA) genes recovered <i>Cubitermes</i> sensu lato as paraphyletic, with <i>Apilitermes</i>, <i>Crenetermes</i>, <i>Megagnathotermes</i>, and <i>Thoracotermes</i> nested inside it. Consequently, the authors split <i>Cubitermes</i> sensu lato into five monophyletic genera: <i>Cubitermes</i> sensu stricto, <i>Isognathotermes</i>, <i>Nitiditermes</i>, <i>Polyspathotermes</i>, and <i>Ternicubitermes</i>. <i>Cubitermes</i> sensu stricto corresponds to clade I, with type species <i>Cubitermes bilobatus</i>, includes nine valid species, and is diagnosed by workers having basic <i>bilobatus</i>-pattern enteric valve armatures with nearly triangular primary cushions lacking sclerotized spatulae.",
+     "text_es": "Según Hellemans et al. (2021), los análisis filogenéticos de genes mitocondriales (COI y COII) y nucleares (28S rDNA) recuperaron a <i>Cubitermes</i> sensu lato como parafilético, con <i>Apilitermes</i>, <i>Crenetermes</i>, <i>Megagnathotermes</i> y <i>Thoracotermes</i> anidados en su interior. En consecuencia, dividieron <i>Cubitermes</i> sensu lato en cinco géneros monofiléticos: <i>Cubitermes</i> sensu stricto, <i>Isognathotermes</i>, <i>Nitiditermes</i>, <i>Polyspathotermes</i> y <i>Ternicubitermes</i>. <i>Cubitermes</i> sensu stricto corresponde al clado I, tiene como especie tipo a <i>Cubitermes bilobatus</i>, incluye nueve especies válidas y se diagnostica por obreras con armadura de válvula entérica básica tipo <i>bilobatus</i>, con cojinetes primarios casi triangulares y sin espátulas esclerotizadas.",
+     "src": [
+      "S0073"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁形态与蚁丘生态",
+   "heading_en": "Worker morphology and mound ecology",
+   "heading_es": "Morfología de las obreras y ecología de los termiteros",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1998）研究，方白蚁属（<i>Cubitermes</i>）以双裂方白蚁（<i>Cubitermes bilobatus</i>）为模式种；该研究当时将本属置于白蚁亚科（Termitinae），本站现置于方白蚁亚科（Cubitermitinae）。依据 13 个巢系共 23 头工蚁的测量，其头壳宽 0.855–1.607 mm（均值 1.189 mm），后唇基宽 0.463–0.845 mm（均值 0.641 mm），触角 14 或 15 节。",
+     "text_en": "According to Sands (1998), <i>Cubitermes</i> has <i>Cubitermes bilobatus</i> as its type species; it was placed in Termitinae in that work and is currently assigned to Cubitermitinae on this site. Based on 23 workers from 13 nest series, head capsule width measures 0.855–1.607 mm (mean 1.189 mm), postclypeus width is 0.463–0.845 mm (mean 0.641 mm), and antennae have 14 or 15 segments.",
+     "text_es": "Según Sands (1998), <i>Cubitermes</i> tiene como especie tipo a <i>Cubitermes bilobatus</i>; en dicha obra se situó en Termitinae y actualmente en este sitio se ubica en Cubitermitinae. A partir de 23 obreras de 13 series de nidos, el ancho de la cápsula cefálica mide 0,855–1,607 mm (media 1,189 mm), el ancho del postclípeo 0,463–0,845 mm (media 0,641 mm) y las antenas tienen 14 o 15 segmentos.",
+     "src": [
+      "S0847"
+     ]
+    },
+    {
+     "text": "根据 Sands（1998）研究，方白蚁属（<i>Cubitermes</i>）广布于撒哈拉以南非洲，栖息范围涵盖低地原生雨林、半干旱稀树草原及赤道海拔高达 3000 m 的山地草地。该属用粪土建造蚁丘，形态从低矮坚硬的灰色穹丘到森林与湿润草原中的多层防雨“蘑菇”蚁丘不等；单座蚁丘常被其他白蚁共享，最多曾记录到 16 个属或种。",
+     "text_en": "According to Sands (1998), <i>Cubitermes</i> is widespread across sub-Saharan Africa, occupying habitats from lowland primary rainforest to semi-arid savanna and equatorial montane grasslands up to 3000 m elevation. Its mounds are built from faecal soil, ranging from low, hard grey domes to multi-hatted rain-shedding 'mushroom' mounds in forest and moist savanna, and are frequently shared by other termites, with up to 16 genera or species recorded from a single mound.",
+     "text_es": "Según Sands (1998), <i>Cubitermes</i> está ampliamente distribuido en el África subsahariana, ocupando desde selva húmeda primaria de tierras bajas hasta sabanas semiáridas y pastizales montanos ecuatoriales de hasta 3000 m de altitud. Sus termiteros se construyen con suelo fecal, desde domos grises bajos y duros hasta montículos en forma de «hongo» con varios sombreros en bosques y sabanas húmedas, y suelen ser compartidos por otras termitas, con hasta 16 géneros o especies registrados en un solo termitero.",
+     "src": [
+      "S0847"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -244,6 +282,16 @@
    "id": "S0025",
    "citation": "Josens, G.; Deligne, J.; Harry, M.; Roy, V.; Akama, P. D.; Coulibaly, T.; Dosso, K.; Goergen, G.; Hasson, M.; Kasangij A Kasangij, P.; Kifukieto, C.; Le Ru, B.; Loko, L. E. Y.; Ndiaye, A. B.; Roisin, Y.; Sion, N.; Šobotník, J.; Stiblik, P.; Kue Di Kuenda, S.; Traoré, S.; Viage, M.; Wango, S. P.; Kaymak, E.; Bourguignon, T. 2025. An integrative revision of the genus Isognathotermes (Termitidae: Cubitermitinae) with description of seven new species and four new subspecies. European Journal of Taxonomy 1024: 1–197.",
    "doi": "10.5852/ejt.2025.1024.3099"
+  },
+  {
+   "id": "S0073",
+   "citation": "Hellemans, S., Deligne, J., Roisin, Y., & Josens, G. 2021. Phylogeny and revision of the ‘Cubitermes complex’ termites (Termitidae: Cubitermitinae). Systematic Entomology 46: 224–238.",
+   "url": "https://doi.org/10.1111/syen.12458"
+  },
+  {
+   "id": "S0847",
+   "citation": "Sands, W. A. 1998. The Identification of Worker Castes of Termite Genera from Soils of Africa and the Middle East. CAB International, Wallingford. 500 pp.",
+   "url": ""
   }
  ],
  "originals": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,12 +15,40 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属征与取食生态",
+   "heading_en": "Generic diagnosis and feeding ecology",
+   "heading_es": "Diagnosis del género y ecología alimentaria",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn（2024）研究，新热带界的凸鼻白蚁属（<i>Coatitermes</i>）包含 4 个极小型物种：克利夫兰凸鼻白蚁（<i>Coatitermes clevelandi</i>）、卡尔塔波凸鼻白蚁（<i>Coatitermes kartaboensis</i>）、马扎鲁尼凸鼻白蚁（<i>Coatitermes mazaruniensis</i>）与苍白凸鼻白蚁（<i>Coatitermes pallidus</i>）。该属兵蚁的鼻突在背面观呈极宽的圆锥形，基部宽度超过兵蚁最大头宽的三分之一。",
+     "text_en": "According to Scheffrahn (2024), the Neotropical genus <i>Coatitermes</i> comprises four very small species: <i>Coatitermes clevelandi</i>, <i>Coatitermes kartaboensis</i>, <i>Coatitermes mazaruniensis</i>, and <i>Coatitermes pallidus</i>. In dorsal view, the soldier nasus is very broadly conical, with a basal width exceeding one-third of the maximum head width.",
+     "text_es": "Según Scheffrahn (2024), el género neotropical <i>Coatitermes</i> incluye cuatro especies muy pequeñas: <i>Coatitermes clevelandi</i>, <i>Coatitermes kartaboensis</i>, <i>Coatitermes mazaruniensis</i> y <i>Coatitermes pallidus</i>. En vista dorsal, el naso del soldado es muy anchamente cónico, con una anchura basal superior a un tercio de la anchura cefálica máxima.",
+     "src": [
+      "S0090"
+     ]
+    },
+    {
+     "text": "根据 Scheffrahn（2024）研究，凸鼻白蚁属（<i>Coatitermes</i>）工蚁强壮的肠道瓣膜武装与肠道内容物证实该属为腐殖食性，属于 Donovan 等（2001）划分的第 III 取食类群。该属物种常栖居于其他白蚁构筑的土巢中，如查格雷斯生白蚁（<i>Embiratermes chagresi</i>）、幼态生白蚁（<i>Embiratermes neotenicus</i>）、小解甲白蚁（<i>Anoplotermes parvus</i>）、布拉干提纳圆白蚁（<i>Rotunditermes bragantinus</i>）及体小锥白蚁（<i>Subulitermes microsoma</i>）的巢内，通常在腐木与土壤界面或腐烂树桩中觅食。",
+     "text_en": "According to Scheffrahn (2024), the robust worker enteric valve armature and gut contents of <i>Coatitermes</i> confirm that the genus is humivorous, belonging to Group III feeders as defined by Donovan et al. (2001). Species of <i>Coatitermes</i> frequently inhabit earthen nests built by other termites, including <i>Embiratermes chagresi</i>, <i>Embiratermes neotenicus</i>, <i>Anoplotermes parvus</i>, <i>Rotunditermes bragantinus</i>, and <i>Subulitermes microsoma</i>, and usually forage at the decaying wood–soil interface or inside rotted tree stumps.",
+     "text_es": "Según Scheffrahn (2024), la robusta armadura de la válvula entérica de los obreros y el contenido intestinal de <i>Coatitermes</i> confirman que el género es humívoro y pertenece al grupo trófico III según Donovan et al. (2001). Las especies de <i>Coatitermes</i> suelen habitar nidos térreos construidos por otras termitas, como <i>Embiratermes chagresi</i>, <i>Embiratermes neotenicus</i>, <i>Anoplotermes parvus</i>, <i>Rotunditermes bragantinus</i> y <i>Subulitermes microsoma</i>, y forrajean generalmente en la interfaz entre madera en descomposición y suelo o en tocones podridos.",
+     "src": [
+      "S0090"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0090",
+   "citation": "Scheffrahn, R. H. 2024. New records for Coatitermes pallidus (Snyder, 1926) and Coatitermes clevelandi (Snyder, 1926) (Isoptera, Termitidae, Nasutitermitinae) from Amazonia. Check List 20(3): 700–705.",
+   "url": "https://doi.org/10.15560/20.3.700"
   }
  ]
 }

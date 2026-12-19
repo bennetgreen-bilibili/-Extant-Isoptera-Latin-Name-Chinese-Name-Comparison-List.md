@@ -1,0 +1,21 @@
+{
+  "zh_name": "森林伪扭白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Pseudocapritermes silvaticus Kemner (key to imagoes and soldiers)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（有翅成虫）",
+      "text": "复眼小而突出；单眼距复眼等于其短径，背视内缘强凸；后唇基明显短于宽之半；前胸背板前缘直、后缘微凹。量度（据 Kemner 1934，mm）：至唇端头长 1.31，头宽 1.05，前胸背板长 0.43、宽 0.92。"
+    },
+    {
+      "label": "鉴别特征（兵蚁）",
+      "text": "触角第 3 节略长于第 4 节；上唇长宽近等，前缘深凹，前侧角呈棘状突；前胸背板前缘微凹缺，后缘中央微凹。量度（据 Kemner 1934，mm）：连上颚头长 3.90–4.30，无上颚 1.94–2.15，头宽 1.20–1.34，前胸背板宽 0.67–0.74。"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "印度新记录与兵蚁鉴别",
+   "heading_en": "First record from India and soldier diagnosis",
+   "heading_es": "Primer registro en la India y diagnosis del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Basak 等（2026）研究，布格尼恩锯白蚁（<i>Microcerotermes bugnioni</i>）首次记录于印度；标本采自贾坎德邦拉特哈尔县 Lodh 瀑布枯树桩（2 头兵蚁，海拔 667.1 m，2025 年 11 月 4 日）及西辛格布姆县 Putida 村枯树桩（3 头兵蚁，海拔 264.5 m，2025 年 11 月 12 日）。此前该种仅知分布于斯里兰卡（模式产地 Seenigoda Estate），其在印度大陆的出现被作者归因于晚更新世陆桥等历史生物地理联系。",
+     "text_en": "According to Basak et al. (2026), <i>Microcerotermes bugnioni</i> is reported for the first time from India, based on two soldiers from a dead stump at Lodh Falls, Latehar District, Jharkhand (alt. 667.1 m, 4 November 2025) and three soldiers from a dead stump at Putida Village, West Singbhum District, Jharkhand (alt. 264.5 m, 12 November 2025). Previously known only from Sri Lanka (type locality Seenigoda Estate), its occurrence in mainland India reflects historical biogeographic connections such as the late Pleistocene land bridge.",
+     "text_es": "Según Basak et al. (2026), <i>Microcerotermes bugnioni</i> se registra por primera vez en la India, con base en dos soldados de un tocón muerto en Lodh Falls, distrito de Latehar, Jharkhand (alt. 667.1 m, 4 de noviembre de 2025) y tres soldados de un tocón muerto en Putida Village, distrito de West Singbhum, Jharkhand (alt. 264.5 m, 12 de noviembre de 2025). Conocida previamente solo en Sri Lanka (localidad tipo Seenigoda Estate), su presencia en la India continental refleja conexiones biogeográficas históricas como el puente terrestre del Pleistoceno tardío.",
+     "src": [
+      "S0854"
+     ]
+    },
+    {
+     "text": "根据 Basak 等（2026）研究，布格尼恩锯白蚁（<i>Microcerotermes bugnioni</i>）兵蚁头壳深褐色、亚长方形、被疏毛，触角 13 节（第 3 节最小），上颚短粗并具细密锯齿；印度标本量度（mm）为：至上颚基部头长 1.45–1.50、头最大宽 0.85–0.90、左上颚长 0.80、头颚指数 0.53–0.55、后颏长 0.90、后颏宽 0.30。与近缘种拉姆班锯白蚁（<i>Microcerotermes rambanensis</i>）相比，本种上颚锯齿排列均匀且上颚更短（0.80 mm，后者为 0.88–0.90 mm 且锯齿不规则）。",
+     "text_en": "According to Basak et al. (2026), soldiers of <i>Microcerotermes bugnioni</i> have a dark brown, sparsely hairy subrectangular head capsule, 13-segmented antennae (segment 3 smallest), and short, thick, finely serrated mandibles. Measurements of the Indian specimens (mm) are: head length to base of mandibles 1.45–1.50, maximum head width 0.85–0.90, left mandible length 0.80, head-mandible index 0.53–0.55, postmentum length 0.90, and postmentum width 0.30. Compared with the closely related <i>Microcerotermes rambanensis</i>, its mandibles are evenly serrated and shorter (0.80 mm vs. 0.88–0.90 mm with irregular serrations).",
+     "text_es": "Según Basak et al. (2026), los soldados de <i>Microcerotermes bugnioni</i> tienen cápsula cefálica subrectangular pardo oscura y escasamente pilosa, antenas de 13 segmentos (segmento 3 más pequeño) y mandíbulas cortas, gruesas y finamente aserradas. Las medidas de los ejemplares indios (mm) son: longitud cefálica hasta la base mandibular 1.45–1.50, anchura máxima cefálica 0.85–0.90, longitud mandibular izquierda 0.80, índice cabeza-mandíbula 0.53–0.55, longitud del postmentón 0.90 y anchura del postmentón 0.30. En comparación con la especie afín <i>Microcerotermes rambanensis</i>, sus mandíbulas presentan dentición uniforme y son más cortas (0.80 mm frente a 0.88–0.90 mm con sierra irregular).",
+     "src": [
+      "S0854"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0854",
+   "citation": "Basak, J., Roy, M., Das, S., & Rajmohana, K. 2026. First report of three Oriental endemic termite species under Termitidae (Blattodea, Isoptera) from India. Species 27: e28s3307.",
+   "url": ""
+  }
+ ]
+}

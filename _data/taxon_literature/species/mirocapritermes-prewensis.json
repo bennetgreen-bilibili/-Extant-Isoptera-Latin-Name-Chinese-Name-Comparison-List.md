@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Ahmad（1965）研究，普鲁瘤白蚁（<i>Mirocapritermes prewensis</i>）模式产地为泰国 Prew，正模及副模兵蚁于 1962 年 3 月 28 日自地下挖获。其与连接瘤白蚁（<i>Mirocapritermes connectens</i>）相近，但体型更大、额突更突出且宽圆、上唇凹缺更深；较瓦莱里瘤白蚁（<i>Mirocapritermes valeriae</i>）体型明显更小。",
+     "text_en": "According to Ahmad (1965), the type locality of <i>Mirocapritermes prewensis</i> is Prew, Thailand, where the holotype and paratype soldiers were dug from the ground on March 28, 1962. It closely resembles <i>Mirocapritermes connectens</i> but is larger, has a more prominent and broadly rounded frontal projection, and has a more deeply incised labrum; it is much smaller than <i>Mirocapritermes valeriae</i>.",
+     "text_es": "Según Ahmad (1965), la localidad tipo de <i>Mirocapritermes prewensis</i> es Prew, Tailandia, donde los soldados holotipo y paratipos fueron excavados del suelo el 28 de marzo de 1962. Se asemeja a <i>Mirocapritermes connectens</i>, pero es de mayor tamaño, posee una proyección frontal más prominente y redondeada y un labro más profundamente escotado; además, es mucho más pequeña que <i>Mirocapritermes valeriae</i>.",
+     "src": [
+      "S0565"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0565",
+   "citation": "Ahmad, M. 1965. Termites (Isoptera) of Thailand. Bulletin of the American Museum of Natural History 131(1): 1–113.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-131-001-113"
+  }
+ ]
+}

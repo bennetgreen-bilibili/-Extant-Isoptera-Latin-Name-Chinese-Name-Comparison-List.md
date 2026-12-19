@@ -1,62 +1,49 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "alate": {
-   "antennae": [
-    "触角 15 节；"
+   "color": [
+    "背面栗褐色，腹面黄栗褐色。"
    ],
-   "eyes": [
-    "复眼较小，单眼圆或椭圆、与复眼相距至少其直径；"
-   ],
-   "fontanelle": [
-    "囟椭圆至圆形，通常明显；"
-   ],
-   "head": [
-    "头背面观短宽而圆，密被短毛与散生刚毛；"
-   ],
-   "legs": [
-    "各胫节 2 端距；"
+   "measurements": [
+    "连翅长 18.5 mm，体长 10 mm；",
+    "触角长 2.5 mm，头宽 1.5 mm；",
+    "前胸背板长 0.8 mm、宽 1.5 mm；",
+    "前翅长 16 mm，后翅长 15.5 mm。"
    ],
    "pilosity": [
-    "头背面观短宽而圆，密被短毛与散生刚毛；"
+    "翅密被微小刺毛并疏生刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板宽不足长的 2 倍，向后明显收窄，后缘中央微凹。"
    ],
    "wings": [
-    "翅面均匀覆 2–4 臂的不规则微鳞；"
+    "翅密被微小刺毛并疏生刚毛；",
+    "前翅中脉具 1–3 分枝，亚中脉具 9–12 小脉达翅缘。"
    ]
   },
   "worker": {
    "antennae": [
-    "触角 14 节；"
+    "触角 14 节，第 3 节略短于第 2 节，第 4 节略短于第 3 节，第 5 节略长于第 4 节。"
    ],
    "color": [
-    "头宽而圆，通常骨化强、色深；",
-    "囟椭圆至圆、大小与颜色多变、通常明显；"
+    "背面黄褐色，腹面淡色。"
    ],
-   "fontanelle": [
-    "囟椭圆至圆、大小与颜色多变、通常明显；"
+   "measurements": [
+    "体长 4.6 mm，头宽 1.1 mm，触角长 1.5 mm。"
    ],
-   "head": [
-    "头宽而圆，通常骨化强、色深；"
-   ],
-   "legs": [
-    "前胫节具 1–2 列不规则刺状刚毛，多数种前足基节有弯曲或椭圆形的刺列。"
-   ],
-   "mandibles": [
-    "左上颚端齿（A）短于第一缘齿（M1），M1 与 M3 之间恒有缺刻；"
+   "pronotum": [
+    "前胸背板前叶半圆形。"
    ]
   }
  },
- "diagnosis": [
-  "工蚁腹部前部具一对发达的球形破裂腺（dehiscent glands），可占腹部体积的 1/3，通常呈白色团块状而易于识别；",
-  "该腺为本属独有的共有衍征，其他白蚁属均无。",
-  "有翅成虫大于多数新热带 Apicotermitinae，与 Aparatermes 以后唇基中线两端不凹陷区分。"
- ],
+ "diagnosis": [],
  "genus": "ruptitermes",
  "latin": "Ruptitermes reconditus",
  "source": {
-  "citation": "Acioli A. N. S.; Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032: 451-492. https://doi.org/10.11646/zootaxa.4032.5.1",
-  "id": "S0076",
-  "locator": "Description › Imago（p. 454）；Description › Worker（p. 454）；Description › Gut morphology（p. 454–455）"
+  "citation": "Silvestri F. 1903. Contribuzione alla conoscenza dei termitidi e termitofili dell'America meridionale. Redia 1: 1–234.",
+  "id": "S0895",
+  "locator": "p. 101, Anoplotermes reconditus"
  },
  "status": "ok",
  "zh": "隐匿腹爆白蚁"

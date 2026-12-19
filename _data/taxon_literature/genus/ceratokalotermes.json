@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属的建立与形态特征",
+   "heading_en": "Establishment of the Genus and Morphology",
+   "heading_es": "Establecimiento del género y morfología",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1961）研究，角木白蚁属（<i>Ceratokalotermes</i>）为新建立的单型属，仅含澳大利亚分布的掠夺角木白蚁（<i>Ceratokalotermes spoliator</i>）。该种曾被 Hill（1942）置于广义木白蚁属（<i>Kalotermes</i>），并被 Emerson（1949）与 Stroud（1953）归入已降为异名的旧属 <i>Proglyptotermes</i>。角木白蚁属（<i>Ceratokalotermes</i>）有翅成虫深褐色，眼小（径 0.25 mm），单眼与复眼接触，触角 13–14 节，前翅所有主脉在翅鳞缝处独立发出，径脉（R1）通常分枝，径分脉具 7–8 条分枝；其兵蚁头前背侧具一对显著叶状突起，前胸背板前缘隆起并深凹。",
+     "text_en": "According to Krishna (1961), <i>Ceratokalotermes</i> was established as a new monotypic genus containing only the Australian species <i>Ceratokalotermes spoliator</i>, which Hill (1942) had placed in <i>Kalotermes</i> sensu lato and Emerson (1949) and Stroud (1953) had assigned to the synonymized genus <i>Proglyptotermes</i>. Imagoes are dark brown with small eyes (diameter 0.25 mm), ocelli touching the eyes, 13–14 antennal articles, all major forewing veins arising independently at the wing suture, a usually branched R1, and 7–8 branches on the radial sector. Soldiers bear two prominent anterodorsal lobes on the head and a raised, deeply emarginate anterior pronotal margin.",
+     "text_es": "Según Krishna (1961), <i>Ceratokalotermes</i> se estableció como un nuevo género monotípico que incluye únicamente a la especie australiana <i>Ceratokalotermes spoliator</i>, la cual había sido ubicada por Hill (1942) en <i>Kalotermes</i> sensu lato y por Emerson (1949) y Stroud (1953) en el género sinonimizado <i>Proglyptotermes</i>. Los imagos son de color pardo oscuro, con ojos pequeños (0,25 mm de diámetro), ocelos en contacto con los ojos, antenas de 13–14 artejos, todas las venas principales del ala anterior surgiendo independientemente en la sutura basal, R1 generalmente ramificada y 7–8 ramas en el sector radial. Los soldados presentan dos lóbulos anterodorsales prominentes en la cabeza y un margen anterior del pronoto elevado y profundamente escotado.",
+     "src": [
+      "S0021"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0021",
+   "citation": "Krishna, K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122(4): 303–408.",
+   "url": "https://digitallibrary.amnh.org/server/api/core/bitstreams/10527e9f-b713-405d-8c02-834dc641dfbb/content"
+  }
+ ]
+}

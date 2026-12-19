@@ -1,0 +1,23 @@
+{
+  "genus_id": "unguitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "cubitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0845"
+  ],
+  "notes": {
+    "zh-CN": "据多哥未定种标本：兵蚁头背观近方形，上唇顶端平直宽于基部，上颚长于头长，触角 14 节。",
+    "en": "Based on Togo undetermined specimens: soldier head subsquare, labrum straight apically and wider than base, mandibles longer than head, 14 antennal segments.",
+    "es": "Según ejemplares indeterminados de Togo: soldado con cabeza subcuadrada, labro recto y más ancho en el ápice, mandíbulas más largas que la cabeza, 14 artejos."
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

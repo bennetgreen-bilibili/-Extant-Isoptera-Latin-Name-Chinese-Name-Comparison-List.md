@@ -1,10 +1,20 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "后唇基后缘微凸；",
+  "囟延伸超过复眼后缘水平；",
+  "头在触角后近平行；",
+  "单眼距复眼等于其短径。",
+  "量度（据 Kemner 1934，mm）：头长 1.41–1.45，头宽 1.13–1.16，前胸背板长 0.56、宽 0.88–0.92，前翅连鳞 11.00。"
+ ],
  "genus": "pericapritermes",
  "latin": "Pericapritermes mohri",
- "source": {},
+ "source": {
+  "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+  "id": "S0879",
+  "locator": "Pericapritermes mohri (Kemner) (key to imagoes)"
+ },
  "status": "no_source",
  "zh": "莫尔近扭白蚁"
 }

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "中美洲兵蚁检索表鉴别",
+   "heading_en": "Identification in the Central American soldier key",
+   "heading_es": "Identificación en la clave de soldados de Centroamérica",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 等（2025）研究，在中美洲象白蚁属（<i>Nasutitermes</i>）兵蚁检索表中，光背象白蚁（<i>Nasutitermes glabritergus</i>）与橙黄象白蚁（<i>Nasutitermes aurantius</i>）同属头壳呈黄色或橙色的类群；二者的主要区别在于光背象白蚁（<i>Nasutitermes glabritergus</i>）兵蚁头壳呈黄色、背面观呈卵圆形，而橙黄象白蚁（<i>Nasutitermes aurantius</i>）兵蚁头壳呈橙色、背面观呈三角形。",
+     "text_en": "According to Scheffrahn et al. (2025), in the identification key to Central American <i>Nasutitermes</i> soldiers, <i>Nasutitermes glabritergus</i> groups with <i>Nasutitermes aurantius</i> by having a yellowish or orangish head capsule. <i>Nasutitermes glabritergus</i> is distinguished by its yellowish head capsule that is ovoid in dorsal view, whereas <i>Nasutitermes aurantius</i> has an orangish head capsule that is triangulate in dorsal view.",
+     "text_es": "Según Scheffrahn et al. (2025), en la clave de soldados de <i>Nasutitermes</i> de Centroamérica, <i>Nasutitermes glabritergus</i> se agrupa con <i>Nasutitermes aurantius</i> por presentar una cápsula cefálica amarillenta o anaranjada. Se distingue por tener la cápsula cefálica amarillenta y ovoide en vista dorsal, frente a la cápsula anaranjada y triangular de <i>Nasutitermes aurantius</i>.",
+     "src": [
+      "S0542"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0542",
+   "citation": "Scheffrahn, R. H., Wang, M., Bourguignon, T., Rocha, M. M., Cancello, E. M., Roisin, Y., & Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
+   "url": "https://doi.org/10.3897/zookeys.1256.158192"
+  }
+ ]
+}

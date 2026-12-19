@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "群体结构特点与琥珀化石中的肠道共生体",
@@ -100,6 +100,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "动物地理分布与化石史",
+   "heading_en": "Zoogeographical distribution and fossil history",
+   "heading_es": "Distribución zoogeográfica e historia fósil",
+   "paragraphs": [
+    {
+     "text": "根据 Ahmad（1950）研究，最原始的白蚁澳白蚁属（<i>Mastotermes</i>）的分布符合马修（Matthew）关于原始类群分布的理论：现生澳白蚁属（<i>Mastotermes</i>）仅局限于澳大利亚，但其化石记录显示该属在地质历史上曾广泛分布于欧洲和北美洲。",
+     "text_en": "According to Ahmad (1950), the distribution of the most primitive termite genus, <i>Mastotermes</i>, conforms to Matthew's theory of the distribution of primitive forms: extant <i>Mastotermes</i> is confined to Australia, whereas its fossil history reveals a formerly much wider distribution in Europe and North America.",
+     "text_es": "Según Ahmad (1950), la distribución del género de termitas más primitivo, <i>Mastotermes</i>, concuerda con la teoría de Matthew sobre la distribución de las formas primitivas: los representantes actuales de <i>Mastotermes</i> están restringidos a Australia, mientras que su registro fósil revela una distribución pasada mucho más amplia en Europa y América del Norte.",
+     "src": [
+      "S0729"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "澳大利亚区分布特征",
+   "heading_en": "Distribution pattern in the Australian region",
+   "heading_es": "Patrón de distribución en la región australiana",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1927）研究，作者基于北领地、北昆士兰、新不列颠与巴布亚等地约 1,000 个巢群系列进行总结时指出，澳白蚁属（<i>Mastotermes</i>）属于当时澳大利亚大陆有分布、但在新几内亚、新不列颠、新爱尔兰、新赫布里底和所罗门群岛尚无记录的 7 个属之一。",
+     "text_en": "According to Hill (1927), based on a collection of about 1,000 nest series from the Northern Territory, North Queensland, New Britain, and Papua, <i>Mastotermes</i> was one of seven genera represented on the Australian mainland that had not been recorded from New Guinea, New Britain, New Ireland, the New Hebrides, or the Solomon Islands.",
+     "text_es": "Según Hill (1927), a partir de una colección de cerca de 1.000 series de nidos del Territorio del Norte, norte de Queensland, Nueva Bretaña y Papúa, <i>Mastotermes</i> figuraba entre los siete géneros presentes en Australia continental que no habían sido registrados en Nueva Guinea, Nueva Bretaña, Nueva Irlanda, las Nuevas Hébridas ni las Islas Salomón.",
+     "src": [
+      "S0760"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -116,6 +146,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0729",
+   "citation": "Ahmad, M. 1950. The phylogeny of termite genera based on imago-worker mandibles. Bulletin of the American Museum of Natural History, 95(2): 37–86.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-95-041-086"
+  },
+  {
+   "id": "S0760",
+   "citation": "Hill, G. F. 1927. Termites from the Australian region, Part I. Memoirs of the National Museum, Melbourne, 7: 5–120.",
+   "url": "https://doi.org/10.24199/j.mmv.1927.7.01"
   }
  ],
  "originals": [

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "经济作物危害记录",
+   "heading_en": "Crop pest record",
+   "heading_es": "Registro como plaga de cultivos",
+   "paragraphs": [
+    {
+     "text": "根据 Chhotani（1980）研究，在印度以外的茶树种植区，雅各布森小白蚁（<i>Microtermes jacobsoni</i>）在印度尼西亚爪哇被记录为茶树害虫。",
+     "text_en": "According to Chhotani (1980), outside the Indian region, <i>Microtermes jacobsoni</i> is reported as a termite pest of tea in Java, Indonesia.",
+     "text_es": "Según Chhotani (1980), fuera de la región india, <i>Microtermes jacobsoni</i> está registrada como plaga del té en Java, Indonesia.",
+     "src": [
+      "S0741"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0741",
+   "citation": "Chhotani, O. B. 1980. Termite Pests of Agriculture in the Indian Region and their Control. Zoological Survey of India, Technical Monograph No. 4.",
+   "url": "https://archive.org/details/dli.zoological.tcm.004"
+  }
+ ]
+}

@@ -28,68 +28,64 @@
  "isTypeSpecies": false,
  "latin": "Heterotermes perfidus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
     "antennae": [
-     "触角一般 15–19 节；",
-     "触角一般 18 节（偶 17）；"
+     "触角 20–21 节，第 3 节最小，第 3–6 节小于其余。"
+    ],
+    "color": [
+     "体褐色，足、触角、后唇基与翅淡褐色；"
     ],
     "eyes": [
-     "复眼小而平；",
-     "单眼位于头前方、眼前；",
-     "复眼平，眼前方有小单眼。"
+     "囟不明显，位于复眼后缘水平。",
+     "复眼三角形。",
+     "单眼小、卵形，距复眼约为其长径。"
+    ],
+    "fontanelle": [
+     "囟不明显，位于复眼后缘水平。"
     ],
     "head": [
-     "头近卵形，前部窄于后部；",
-     "单眼位于头前方、眼前；",
-     "种级（H. paradoxus）：头略伸长、具数百根毛；"
+     "头长略大于宽，后缘宽而均匀圆。"
+    ],
+    "labrum": [
+     "上唇穹隆状，具少数毛。"
+    ],
+    "measurements": [
+     "头长略大于宽，后缘宽而均匀圆。"
+    ],
+    "pilosity": [
+     "前胸背板窄于头，中等被毛，前缘中央具明显缺刻，后缘微凹。"
     ],
     "pronotum": [
-     "前胸背板伸长、窄于头。",
-     "前胸背板伸长、中等宽；"
+     "前胸背板窄于头，中等被毛，前缘中央具明显缺刻，后缘微凹。"
+    ],
+    "wings": [
+     "翅中脉更近肘脉而全长清晰，径分脉与中脉间有横脉，肘脉具 7–10 支。"
     ]
    },
    "soldier": {
-    "antennae": [
-     "触角 13–18 节。",
-     "触角一般 13 节；"
+    "color": [
+     "头草黄色，其余较浅，上颚深褐色。"
     ],
     "head": [
-     "头长而窄、呈矩形；"
+     "头近矩形，长大于宽，两侧平行，后缘微外凸。"
     ],
-    "labrum": [
-     "上唇短至中等，约为上颚长的一半；",
-     "上唇伸长、端部尖锐；"
-    ],
-    "mandibles": [
-     "上唇短至中等，约为上颚长的一半；",
-     "上颚剑形，端部微弯；",
-     "左上颚基部具一齿及若干锯齿；",
-     "右上颚基部无齿与锯齿；",
-     "上颚端部微弯。"
-    ],
-    "measurements": [
-     "头长而窄、呈矩形；"
-    ],
-    "postmentum": [
-     "后颏略窄、无毛；"
+    "pilosity": [
+     "头与前胸背板较密被毛，腹部后部更密。"
     ],
     "pronotum": [
-     "前胸背板短而窄，约具 50 根毛；"
+     "头与前胸背板较密被毛，腹部后部更密。"
     ]
    }
   },
-  "diagnosis": [
-   "本属以如下组合与其他鼻白蚁亚科成员相区别：兵蚁头长而窄、呈矩形，上颚剑形、端部微弯，左上颚基部具一齿及若干锯齿，右上颚基部无齿也无锯齿；",
-   "有翅成虫头近卵形、前部窄于后部，单眼位于头前方、复眼之前，触角一般 15–19 节，前胸背板伸长而窄于头。"
-  ],
+  "diagnosis": [],
   "genus": "heterotermes",
   "latin": "Heterotermes perfidus",
   "source": {
-   "citation": "Roisin, Y.; Bourguignon, T. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys 148: 55–103. https://doi.org/10.3897/zookeys.148.1826",
-   "id": "S0038",
-   "locator": "Genus Heterotermes: Diagnosis; species accounts of H. vagus and H. paradoxus"
+   "citation": "Maiti P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
+   "id": "S0871",
+   "locator": "p. 128, Heterotermes perfidus (Silvestri), part-002.txt"
   },
   "status": "ok",
   "zh": "危险异白蚁"

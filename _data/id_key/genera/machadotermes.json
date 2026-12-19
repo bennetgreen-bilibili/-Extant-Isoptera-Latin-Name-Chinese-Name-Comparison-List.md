@@ -2,12 +2,33 @@
   "genus_id": "machadotermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "unencoded",
-  "sources": [],
+  "status": "partial",
+  "sources": [
+    "S0841"
+  ],
   "notes": {
-    "zh-CN": "站内尚缺属级形态描述，待补录文献后编码。",
-    "en": "Genus-level morphological description pending source curation.",
-    "es": "Descripción morfológica de género pendiente de documentación."
+    "zh-CN": "兵蚁头短而钝圆，上颚短粗锥形具多齿；工蚁中肠—后肠连接简单横位，肠瓣具 6 个具刺叶。",
+    "en": "Soldier head short, blunt and rounded, stout conical toothed mandibles; worker simple transverse M–P1 junction, enteric valve with 6 spiny lobes.",
+    "es": "Soldado con cabeza corta, roma y redondeada, mandíbulas cónicas gruesas dentadas; obrera con unión M–P1 simple transversal, válvula entérica con 6 lóbulos espinosos."
   },
-  "traits": {}
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_mixed_segment": [
+      "simple_transverse"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "s_mandible_teeth": [
+      "multi_or_serrate"
+    ],
+    "s_head_shape": [
+      "ovoid_rounded"
+    ]
+  }
 }

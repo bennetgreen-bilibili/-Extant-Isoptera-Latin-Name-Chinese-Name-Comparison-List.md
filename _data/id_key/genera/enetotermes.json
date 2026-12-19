@@ -1,0 +1,19 @@
+{
+  "genus_id": "enetotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "nasutitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0842"
+  ],
+  "notes": {
+    "zh-CN": "单型属；兵蚁头顶视陀螺形，鼻与头壳以曲率变化分界；工蚁肠瓣无武装，右颚具小型第 2 缘齿。",
+    "en": "Monotypic; soldier head top-shaped in dorsal view, nasus delimited by curvature change; worker enteric valve unarmed, right mandible with small M2.",
+    "es": "Monotípico; cabeza del soldado en peonza en vista dorsal, nasa delimitada por cambio de curvatura; válvula entérica de la obrera inerme, mandíbula derecha con M2 pequeño."
+  },
+  "traits": {
+    "s_head_shape": [
+      "pear_shaped"
+    ]
+  }
+}

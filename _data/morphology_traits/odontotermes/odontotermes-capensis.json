@@ -1,10 +1,45 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 19 节。"
+   ],
+   "color": [
+    "体沥青黑色，口器红黄色；",
+    "足污黄色，胫节较暗。"
+   ],
+   "eyes": [
+    "单眼距复眼甚远，眼与头下缘间距宽于单眼。"
+   ],
+   "fontanelle": [
+    "头小，近圆形，较扁平，中央囟点极不明显；"
+   ],
+   "head": [
+    "前胸背板半圆形，宽等于连眼头宽。"
+   ],
+   "legs": [
+    "足污黄色，胫节较暗。"
+   ],
+   "measurements": [
+    "翼展 50–53 mm，连翅长 27–29 mm，翅长 25 mm，翅宽 6 mm，体连头长 12–13 mm。"
+   ],
+   "pronotum": [
+    "前胸背板半圆形，宽等于连眼头宽。"
+   ],
+   "wings": [
+    "翅不透明，灰色，前缘脉褐色，前翅中脉与亚中脉于翅基附近汇合。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes capensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
+  "id": "S0118",
+  "locator": "p. 117, Termes capensis De Geer"
+ },
+ "status": "ok",
  "zh": "好望角土白蚁"
 }

@@ -1,10 +1,34 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 18–21 节，第 3 节常较第 2 节更长更粗，第 4 节短于第 2 节、约与第 5 节等长；"
+   ],
+   "color": [
+    "大型红褐色种，翅褐黄色。"
+   ],
+   "measurements": [
+    "量度（mm）：连翅体长 16.00–16.50，无翅 8.50–10.00，前翅长 14.00，头宽 1.77–1.87，前胸背板宽 1.92–1.95、长 1.02–1.06。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14–18 节，第 3 节较第 2 节更长更宽，近为第 4 节的 2 倍。"
+   ],
+   "measurements": [
+    "量度（mm）：体长 10.50–12.50，连上颚头长 5.00–5.35，无上颚头长 3.36–3.65，头宽 2.20–2.30。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "neotermes",
  "latin": "Neotermes sonneratiae",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Kemner N. A. 1932. Neue Termiten aus der orientalischen Region I–II. Entomologisk Tidskrift 53(2–3): 133–155.",
+  "id": "S0601",
+  "locator": "pp. 133–134, Neotermes sonneratiae n. sp."
+ },
+ "status": "ok",
  "zh": "海桑新白蚁"
 }

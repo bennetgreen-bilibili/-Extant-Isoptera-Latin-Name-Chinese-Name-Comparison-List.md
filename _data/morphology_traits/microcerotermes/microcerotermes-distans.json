@@ -1,10 +1,21 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "头黄褐色，疏被毛，额微斜；",
+  "触角第 2 节与第 4 节等长；",
+  "上唇五角形，长宽近等；",
+  "上颚强弯，具粗锯齿；",
+  "前胸背板前缘凹缺。",
+  "量度（据 Holmgren 1913，mm）：连上颚头长 2.77，无上颚 1.75，头宽 1.14，前胸背板宽 0.65。"
+ ],
  "genus": "microcerotermes",
  "latin": "Microcerotermes distans",
- "source": {},
+ "source": {
+  "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+  "id": "S0879",
+  "locator": "Microcerotermes distans (Haviland) (key to soldiers)"
+ },
  "status": "no_source",
  "zh": "遥远锯白蚁"
 }

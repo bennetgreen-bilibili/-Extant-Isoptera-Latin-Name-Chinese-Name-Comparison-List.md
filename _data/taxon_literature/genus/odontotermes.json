@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "南印度的属级多样性与经济重要性",
@@ -115,6 +115,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "多样性与区域记录统计",
+   "heading_en": "Diversity and regional record counts",
+   "heading_es": "Diversidad y recuento regional de registros",
+   "paragraphs": [
+    {
+     "text": "根据 Anushya 与 Swaran（2024）研究，土白蚁属（<i>Odontotermes</i>）是分布最广、物种数最多的白蚁属之一；印度喀拉拉邦此前已记录 16 个种，随着前菲氏土白蚁（<i>Odontotermes profeae</i>）的首次记录增至 17 种。",
+     "text_en": "According to Anushya and Swaran (2024), <i>Odontotermes</i> is the largest and most widely distributed termite genus; Kerala, India previously recorded 16 species of <i>Odontotermes</i>, increasing to 17 with the first record of <i>Odontotermes profeae</i>.",
+     "text_es": "Según Anushya y Swaran (2024), <i>Odontotermes</i> es el género de termitas más grande y ampliamente distribuido; Kerala, India registraba previamente 16 especies de <i>Odontotermes</i>, cifra que aumenta a 17 con el primer registro de <i>Odontotermes profeae</i>.",
+     "src": [
+      "S0853"
+     ]
+    },
+    {
+     "text": "根据 Basak 等（2026）研究，土白蚁属（<i>Odontotermes</i>）全球约有 200 种，近半数分布于东洋区；印度记录有 45 种（其中 18 种被记为蛀木白蚁，8 种被记为甘蔗害虫）。该属隶属白蚁科（<i>Termitidae</i>）大白蚁亚科（<i>Macrotermitinae</i>），属于培菌取食枯木与凋落物的第 II 取食群。",
+     "text_en": "According to Basak et al. (2026), <i>Odontotermes</i> comprises roughly 200 species globally, nearly half occurring in the Oriental region; 45 species are documented from India (18 reported as wood-destroying termites and eight as sugarcane pests). The genus belongs to Macrotermitinae (Termitidae) and represents the Type II feeding group of fungus-growing wood and litter feeders.",
+     "text_es": "Según Basak et al. (2026), <i>Odontotermes</i> comprende alrededor de 200 especies a nivel mundial, casi la mitad en la región oriental; en la India se documentan 45 especies (18 registradas como termitas xilófagas y ocho como plagas de la caña de azúcar). El género pertenece a Macrotermitinae (Termitidae) y forma parte del grupo trófico II de cultivadoras de hongos que se alimentan de madera muerta y hojarasca.",
+     "src": [
+      "S0854"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -131,6 +154,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0853",
+   "citation": "Anushya, A. V., & Swaran, P. R. 2024. New records of termite species (Blattodea: Rhinotermitidae, Termitidae) from southern India. Journal of Threatened Taxa 16(9): 25913–25919.",
+   "url": "https://doi.org/10.11609/jott.8069.16.9.25913-25919"
+  },
+  {
+   "id": "S0854",
+   "citation": "Basak, J., Roy, M., Das, S., & Rajmohana, K. 2026. First report of three Oriental endemic termite species under Termitidae (Blattodea, Isoptera) from India. Species 27: e28s3307.",
+   "url": ""
   }
  ],
  "originals": [

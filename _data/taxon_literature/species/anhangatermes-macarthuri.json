@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "模式标本与量度",
+   "heading_en": "Type material and measurements",
+   "heading_es": "Material tipo y mediciones",
+   "paragraphs": [
+    {
+     "text": "根据 Constantino（1990）研究，麦克阿瑟魔白蚁（<i>Anhangatermes macarthuri</i>）的模式产地为巴西亚马帕州纳维乌山（Serra do Navio，01°00′N，52°04′W），模式号 MPEG 3267，由 R. Constantino 于 1989 年 11 月 2 日采得（含正模兵蚁以及副模兵蚁和工蚁），存放于帕拉州埃米利奥·戈埃尔迪博物馆，部分同批标本拟存圣保罗大学动物学博物馆；种加词用以致谢资助该项发现的麦克阿瑟基金会。对 5 头兵蚁的测量（单位：mm）显示：含鼻突头长 2.33–2.40，鼻突长 1.15–1.22，头宽 1.27–1.32，不含后颏头高 0.80–0.85，前胸背板宽 0.63–0.66，后胫长 1.11–1.22，后颏最大宽 0.36–0.38。",
+     "text_en": "According to Constantino (1990), the type locality of <i>Anhangatermes macarthuri</i> is Serra do Navio, Amapá State, Brazil (01°00′N, 52°04′W), lot MPEG 3267, collected by R. Constantino on 2 November 1989 (holotype soldier and paratype soldiers and workers), deposited at the Museu Paraense Emílio Goeldi with part of the lot intended for the Museu de Zoologia da Universidade de São Paulo. The specific epithet honors the MacArthur Foundation, which sponsored the research. Measurements (in mm) of five soldiers are: head length with nasus 2.33–2.40, nasus length 1.15–1.22, head width 1.27–1.32, head height excluding postmentum 0.80–0.85, pronotum width 0.63–0.66, hind tibia length 1.11–1.22, and maximum postmentum width 0.36–0.38.",
+     "text_es": "Según Constantino (1990), la localidad tipo de <i>Anhangatermes macarthuri</i> es Serra do Navio, estado de Amapá, Brasil (01°00′N, 52°04′W), lote MPEG 3267, recolectado por R. Constantino el 2 de noviembre de 1989 (soldado holotipo y soldados y obreros paratipos), depositado en el Museu Paraense Emílio Goeldi, con parte del lote destinada al Museu de Zoologia da Universidade de São Paulo. El epíteto específico homenajea a la Fundación MacArthur. Las mediciones (en mm) de cinco soldados son: longitud cefálica con nasus 2,33–2,40; longitud del nasus 1,15–1,22; ancho cefálico 1,27–1,32; altura cefálica sin posmentón 0,80–0,85; ancho del pronoto 0,63–0,66; longitud de la tibia posterior 1,11–1,22; y ancho máximo del posmentón 0,36–0,38.",
+     "src": [
+      "S0649"
+     ]
+    },
+    {
+     "text": "根据 Constantino（1990）研究，麦克阿瑟魔白蚁（<i>Anhangatermes macarthuri</i>）兵蚁头壳与后颏橙色，鼻突铁锈橙色且越向端部越深，触角与前胸背板橙黄色，前、中、后胸背板均无刚毛。该唯一群体采自原始雨林中一株倒伏腐木下方无明显结构的松软土壤内，属食土和腐殖质种类，行动缓慢，可能营地下生活。",
+     "text_en": "According to Constantino (1990), the soldier of <i>Anhangatermes macarthuri</i> has an orange head capsule and postmentum, a ferruginous-orange nasus darkening toward the tip, orange-yellow antennae and pronotum, and no bristles on the pronotum, mesonotum, or metanotum. The single known colony was collected from soft soil without visible nest structure beneath a fallen rotten tree trunk in primary rainforest; the species feeds on soil and humus, moves slowly, and is probably subterranean.",
+     "text_es": "Según Constantino (1990), el soldado de <i>Anhangatermes macarthuri</i> posee cápsula cefálica y posmentón anaranjados, nasus anaranjado ferruginoso más oscuro hacia la punta, antenas y pronoto amarillo anaranjados, y carece de cerdas en el pronoto, mesonoto y metanoto. La única colonia conocida se recolectó en suelo blando sin estructura visible bajo un tronco caído en descomposición en selva lluviosa primaria; se alimenta de suelo y humus, se desplaza lentamente y probablemente tiene hábitos subterráneos.",
+     "src": [
+      "S0649"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0649",
+   "citation": "Constantino, R. 1990. Anhangatermes macarthuri, a new genus and species of soil-feeding nasute termite from Amapá, Brazil (Isoptera, Termitidae, Nasutitermitinae). Goeldiana Zoologia, 3: 1–6.",
+   "url": "https://archive.org/details/Goeldianazoolog00"
+  }
+ ]
+}

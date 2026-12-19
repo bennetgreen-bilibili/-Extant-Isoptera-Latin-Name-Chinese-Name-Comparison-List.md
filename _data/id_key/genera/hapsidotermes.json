@@ -1,0 +1,37 @@
+{
+  "genus_id": "hapsidotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "termitinae",
+  "status": "partial",
+  "sources": [
+    "S0080"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突恒存，侧突有或无，上唇小或很小，触角 14 节，胫距 3:2:2 或 2:2:2；有翅成虫触角 15 节。",
+    "en": "Soldier frontal process always present, lateral projections present or absent, labrum small or very small, 14 antennal segments, spurs 3:2:2 or 2:2:2; alate 15 segments.",
+    "es": "Soldado con proceso frontal siempre presente, labro pequeño o muy pequeño, 14 artejos, espolones 3:2:2 o 2:2:2; alado 15 artejos."
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "present",
+      "absent"
+    ],
+    "s_labrum": [
+      "small_short_tip"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2_or_2_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

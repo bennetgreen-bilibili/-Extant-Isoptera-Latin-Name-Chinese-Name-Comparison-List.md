@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "现行科位与兵蚁特征",
@@ -307,6 +307,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "非洲分布与异名",
+   "heading_en": "African distribution and synonymy",
+   "heading_es": "Distribución en África y sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1928）研究（当时置于广义鼻白蚁科（<i>Rhinotermitidae</i>），经 2024 年拆分后本站现将乳白蚁属（<i>Coptotermes</i>）置于异白蚁科（<i>Heterotermitidae</i>）），乳白蚁属（<i>Coptotermes</i>）为泛热带分布属，在非洲东海岸南纬 20° 以南此前无确立记录，直至 Fuller（1925a）在南非报告了 1 个极可能是近期引入的物种。作者同时指出，Sjöstedt（1926）建立的 <i>Vastitermes</i> 无疑为乳白蚁属（<i>Coptotermes</i>）的异名。",
+     "text_en": "According to Emerson (1928) (placed at the time in Rhinotermitidae sensu lato; placed in Heterotermitidae on this site following the 2024 split), <i>Coptotermes</i> is a tropicopolitan genus that had no established records in Africa south of 20° S on the east coast until Fuller (1925a) reported an apparently recently introduced species in South Africa. Emerson also noted that Sjöstedt's (1926) genus <i>Vastitermes</i> is undoubtedly synonymous with <i>Coptotermes</i>.",
+     "text_es": "Según Emerson (1928) (ubicado entonces en Rhinotermitidae sensu lato; asignado a Heterotermitidae en este sitio tras la división de 2024), <i>Coptotermes</i> es un género tropicopolita sin registros establecidos en la costa oriental africana al sur de 20° S hasta que Fuller (1925a) registró una especie probablemente introducida recientemente en Sudáfrica. Emerson señaló además que el género <i>Vastitermes</i> de Sjöstedt (1926) es sin duda sinónimo de <i>Coptotermes</i>.",
+     "src": [
+      "S0747"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "建属史与分泌特性",
+   "heading_en": "Taxonomic history and frontal secretion",
+   "heading_es": "Historia taxonómica y secreción frontal",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1925）研究，乳白蚁属（<i>Coptotermes</i>）由 Wasmann（1896）以缅甸的格斯特乳白蚁（<i>Coptotermes gestroi</i>）为模式种建立为亚属，当时约含 35 个热带广布有效种；其头部前缘短管状额腺可分泌可溶解石灰砂浆的黏性乳白色液体。该研究当时将本属置于广义鼻白蚁科，本站现依 2024 年分类拆分置于异白蚁科（Heterotermitidae），并将原鼻白蚁属（<i>Prorhinotermes</i>）置于沙白蚁科（Psammotermitidae）。",
+     "text_en": "According to Snyder (1925), <i>Coptotermes</i> was established by Wasmann (1896) as a subgenus for <i>Coptotermes gestroi</i> from Burma and comprised approximately 35 valid pantropical species; its short tubular frontal gland secretes a viscous milky fluid capable of dissolving lime mortar. Although treated within Rhinotermitidae sensu lato at that time, this site currently places <i>Coptotermes</i> in Heterotermitidae and <i>Prorhinotermes</i> in Psammotermitidae following the 2024 reclassification.",
+     "text_es": "Según Snyder (1925), <i>Coptotermes</i> fue establecido por Wasmann (1896) como subgénero para <i>Coptotermes gestroi</i> de Birmania y comprendía aproximadamente 35 especies válidas de distribución pantropical; su corta glándula frontal tubular secreta un líquido lechoso viscoso capaz de disolver el mortero de cal. Aunque entonces se incluía en Rhinotermitidae sensu lato, este sitio ubica actualmente a <i>Coptotermes</i> en Heterotermitidae y a <i>Prorhinotermes</i> en Psammotermitidae conforme a la reclasificación de 2024.",
+     "src": [
+      "S0761"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -348,6 +378,16 @@
    "id": "S0575",
    "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
    "url": "https://doi.org/10.3897/zookeys.148.1826"
+  },
+  {
+   "id": "S0747",
+   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
+  },
+  {
+   "id": "S0761",
+   "citation": "Snyder, T. E. 1925. New American termites, including a new subgenus (pp. 152–162); A new Rugitermes from Panama (pp. 197–200); New termites from the Solomon Islands and Santa Cruz Archipelago (pp. 395–407). Journal of the Washington Academy of Sciences 15.",
+   "url": "https://archive.org/details/dli.ernet.534414"
   }
  ],
  "originals": [

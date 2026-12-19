@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "印度南部与西高止山新记录及特征",
+   "heading_en": "New record from southern India and Western Ghats",
+   "heading_es": "Nuevo registro en el sur de la India y los Ghats Occidentales",
+   "paragraphs": [
+    {
+     "text": "根据 Anushya 与 Swaran（2024）研究，前菲氏土白蚁（<i>Odontotermes profeae</i>）首次记录于印度南部及西高止山脉，标本采自喀拉拉邦瓦亚纳德县马南塔瓦迪草地（11.76590°N、75.98300°E，编号 ZSI/WGRC/I.R.-INV.26918 与 KU/PNRC/ZL/363）以及卡萨拉戈德县贝杜尔椰子园（12.27570°N、75.29490°E，编号 KU/PNRC/ZL/451）。此前该种在印度仅见于东部（曼尼普尔邦、那加兰邦）以及孟加拉国。",
+     "text_en": "According to Anushya and Swaran (2024), <i>Odontotermes profeae</i> is reported for the first time from southern India and the Western Ghats, based on colonies collected in Kerala from grasslands at Mananthavady, Wayanad (11.76590°N, 75.98300°E; ZSI/WGRC/I.R.-INV.26918 and KU/PNRC/ZL/363) and a coconut plantation at Bedur, Kasargod (12.27570°N, 75.29490°E; KU/PNRC/ZL/451). Earlier records were restricted to Bangladesh and eastern India (Manipur and Nagaland).",
+     "text_es": "Según Anushya y Swaran (2024), <i>Odontotermes profeae</i> se registra por primera vez en el sur de la India y los Ghats Occidentales, a partir de colonias recolectadas en Kerala en pastizales de Mananthavady, Wayanad (11.76590°N, 75.98300°E; ZSI/WGRC/I.R.-INV.26918 y KU/PNRC/ZL/363) y una plantación de cocoteros en Bedur, Kasargod (12.27570°N, 75.29490°E; KU/PNRC/ZL/451). Los registros previos se limitaban a Bangladesh y el este de la India (Manipur y Nagaland).",
+     "src": [
+      "S0853"
+     ]
+    },
+    {
+     "text": "根据 Anushya 与 Swaran（2024）研究，前菲氏土白蚁（<i>Odontotermes profeae</i>）兵蚁触角 17 节（第 3 节最短），左上颚中部略下方具一朝前的大齿，右上颚几乎同高处具一微小齿状突起；4 头兵蚁量度（mm）为：体长 7.30–7.43、至上颚基部头长 2.04–2.29、头最大宽 1.87–2.06、上颚长 1.25–1.30、齿端距 0.56（齿位指数 0.45）、前胸背板宽 1.24–1.30。工蚁体长 4.43–5.20 mm、触角 19 节。该种属培菌取食枯木与凋落物的第 II 取食群，在草地和椰子园的枯木与土壤中采得；其体型与尖锐上唇端部虽近米尔甘杰土白蚁（<i>Odontotermes mirganjensis</i>）和辛格斯特土白蚁（<i>Odontotermes singsiti</i>），但头部更宽。",
+     "text_en": "According to Anushya and Swaran (2024), soldiers of <i>Odontotermes profeae</i> have 17-segmented antennae (segment 3 shortest), a large anteriorly directed tooth slightly below the middle of the left mandible, and a minute tooth-like projection on the right mandible at nearly the same level. Measurements of four soldiers (mm) are: total body length 7.30–7.43, head length to base of mandibles 2.04–2.29, maximum head width 1.87–2.06, mandible length 1.25–1.30, tooth distance from tip 0.56 (tooth index 0.45), and pronotum width 1.24–1.30. Workers measure 4.43–5.20 mm with 19-segmented antennae. It is a fungus-growing Type II feeder collected from dead wood and soil; it resembles <i>Odontotermes mirganjensis</i> and <i>Odontotermes singsiti</i> in size and pointed labrum tip, but differs by its wider head.",
+     "text_es": "Según Anushya y Swaran (2024), los soldados de <i>Odontotermes profeae</i> poseen antenas de 17 segmentos (segmento 3 más corto), un gran diente dirigido anteriormente algo por debajo de la mitad de la mandíbula izquierda y una diminuta proyección dentiforme en la mandíbula derecha a nivel similar. Las medidas de cuatro soldados (mm) son: longitud corporal total 7.30–7.43, longitud cefálica hasta la base mandibular 2.04–2.29, anchura máxima cefálica 1.87–2.06, longitud mandibular 1.25–1.30, distancia del diente al ápice 0.56 (índice dental 0.45) y anchura del pronoto 1.24–1.30. Las obreras miden 4.43–5.20 mm y tienen antenas de 19 segmentos. Es una termita cultivadora de hongos del grupo trófico II recolectada en madera muerta y suelo; se asemeja a <i>Odontotermes mirganjensis</i> y <i>Odontotermes singsiti</i> en tamaño y ápice agudo del labro, pero difiere por su cabeza más ancha.",
+     "src": [
+      "S0853"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0853",
+   "citation": "Anushya, A. V., & Swaran, P. R. 2024. New records of termite species (Blattodea: Rhinotermitidae, Termitidae) from southern India. Journal of Threatened Taxa 16(9): 25913–25919.",
+   "url": "https://doi.org/10.11609/jott.8069.16.9.25913-25919"
+  }
+ ]
+}

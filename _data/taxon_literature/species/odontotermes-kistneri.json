@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "印度新记录、工蚁首次描述与生境",
+   "heading_en": "First record from India, first worker description, and habitat",
+   "heading_es": "Primer registro en la India, primera descripción de obreras y hábitat",
+   "paragraphs": [
+    {
+     "text": "根据 Basak 等（2026）研究，基斯特纳土白蚁（<i>Odontotermes kistneri</i>）首次记录于印度；标本采自贾坎德邦丹巴德县金合欢活树干（2 头兵蚁，海拔 242 m）及科代尔马县 Gajendi 与 Tilaiya 林区分别栖息于 kendua 树与娑罗双活树干内（各 2 头兵蚁，海拔 411 m 与 398 m，2025 年 3 月）。此前该种仅知模式产地马来西亚登嘉楼州；该研究首次证实其可在活树干内栖息，提示其可能具有至少次要害虫的潜在地位。",
+     "text_en": "According to Basak et al. (2026), <i>Odontotermes kistneri</i> is reported for the first time from India, collected in Jharkhand from live trunks of acacia in Dhanbad District (two soldiers, alt. 242 m) and live trunks of kendua and sal in Koderma District (two soldiers each, alt. 411 m and 398 m, March 2025). Previously known only from the type locality in Terengganu, Malaysia, this provides the first documented evidence of habitation in live tree trunks, suggesting at least potential minor pest status.",
+     "text_es": "Según Basak et al. (2026), <i>Odontotermes kistneri</i> se registra por primera vez en la India, recolectada en Jharkhand en troncos vivos de acacia en el distrito de Dhanbad (dos soldados, alt. 242 m) y en troncos vivos de kendua y sal en el distrito de Koderma (dos soldados en cada sitio, alt. 411 m y 398 m, marzo de 2025). Conocida previamente solo de la localidad tipo en Terengganu, Malasia, constituye la primera evidencia documentada de su habitación en troncos vivos, indicando un posible papel al menos como plaga menor.",
+     "src": [
+      "S0854"
+     ]
+    },
+    {
+     "text": "根据 Basak 等（2026）研究，基斯特纳土白蚁（<i>Odontotermes kistneri</i>）兵蚁触角 15–16 节，印度标本量度（mm）为：至上颚基部头长 1.10–1.15、头最大宽 1.05–1.10、左上颚长 0.85、左上颚齿端距 0.22（齿颚指数 0.25）；其与胖身土白蚁（<i>Odontotermes obesus</i>）近似，但左上颚齿位更靠前（后者齿颚指数为 0.31–0.40）。该研究同时首次描述了该种二型工蚁：大工蚁体长 3.20–3.50 mm、触角 17 节、头长 1.20–1.30 mm、头宽 1.20–1.25 mm；小工蚁体长 2.15–2.20 mm、头长 0.65–0.70 mm、头宽 0.85 mm。",
+     "text_en": "According to Basak et al. (2026), soldiers of <i>Odontotermes kistneri</i> have 15–16-segmented antennae; Indian specimens measure (mm): head length to base of mandibles 1.10–1.15, maximum head width 1.05–1.10, left mandible length 0.85, and tooth distance from tip 0.22 (tooth-mandible index 0.25). It resembles <i>Odontotermes obesus</i> but has a more anteriorly placed left mandibular tooth (tooth-mandible index 0.31–0.40 in <i>Odontotermes obesus</i>). The study also describes the dimorphic worker caste for the first time: major workers measure 3.20–3.50 mm total length (17-segmented antennae, head length 1.20–1.30 mm, width 1.20–1.25 mm), and minor workers measure 2.15–2.20 mm (head length 0.65–0.70 mm, width 0.85 mm).",
+     "text_es": "Según Basak et al. (2026), los soldados de <i>Odontotermes kistneri</i> presentan antenas de 15–16 segmentos; los ejemplares indios miden (mm): longitud cefálica hasta la base mandibular 1.10–1.15, anchura máxima cefálica 1.05–1.10, longitud mandibular izquierda 0.85 y distancia del diente al ápice 0.22 (índice diente-mandíbula 0.25). Se asemeja a <i>Odontotermes obesus</i>, pero tiene el diente mandibular izquierdo situado más anteriormente (índice diente-mandíbula 0.31–0.40 en <i>Odontotermes obesus</i>). El estudio describe además por primera vez la casta obrera dimórfica: las obreras mayores miden 3.20–3.50 mm de longitud total (antenas de 17 segmentos, cabeza de 1.20–1.30 mm de largo por 1.20–1.25 mm de ancho), y las menores miden 2.15–2.20 mm (cabeza de 0.65–0.70 mm de largo por 0.85 mm de ancho).",
+     "src": [
+      "S0854"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0854",
+   "citation": "Basak, J., Roy, M., Das, S., & Rajmohana, K. 2026. First report of three Oriental endemic termite species under Termitidae (Blattodea, Isoptera) from India. Species 27: e28s3307.",
+   "url": ""
+  }
+ ]
+}

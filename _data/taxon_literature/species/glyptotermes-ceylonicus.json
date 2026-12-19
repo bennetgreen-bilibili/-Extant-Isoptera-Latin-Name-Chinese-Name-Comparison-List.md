@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "兵蚁描述与异名澄清",
+   "heading_en": "Soldier description and synonymic clarification",
+   "heading_es": "Descripción del soldado y aclaración sinonímica",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913）研究，该文当时以 <i>Calotermes</i>（<i>Glyptotermes</i>）<i>ceylonicus</i> 的组合记述锡兰树白蚁（<i>Glyptotermes ceylonicus</i>，本站现置于木白蚁科（Kalotermitidae）树白蚁属（<i>Glyptotermes</i>）），地理分布记录为锡兰（斯里兰卡，Green 采集）。其兵蚁头部近圆筒形、长远大于宽，额部急剧下倾、中央凹陷呈二叶状，上唇超过合并上颚长度的一半，上颚极短而宽，触角短且 12 节（第 3 节极短）；体长 6.5–7 mm，连上颚头长 3.31 mm，头宽 1.56 mm，前胸背板宽 1.33 mm、长 0.65 mm。作者在异名附注中明确撤销了此前将该种有翅成虫视为延伸树白蚁（<i>Glyptotermes dilatatus</i>）有翅成虫的判定，指出在获得与非延伸树白蚁兵蚁同巢的有翅成虫后，确认二者实为不同但亲缘相近的物种。",
+     "text_en": "According to Holmgren (1913), <i>Glyptotermes ceylonicus</i> (then treated as <i>Calotermes</i> (<i>Glyptotermes</i>) <i>ceylonicus</i>) was recorded from Ceylon (Sri Lanka, collected by Green). The soldier has a nearly cylindrical head much longer than wide, a steeply sloping frons depressed medially into two lobes, a labrum extending beyond half the length of the closed mandibles, very short and broad mandibles, and short 12-segmented antennae with a very short third segment; body length 6.5–7 mm, head length with mandibles 3.31 mm, head width 1.56 mm, pronotum width 1.33 mm, and pronotum length 0.65 mm. In a synonymic note, Holmgren revoked his earlier identification of its imago with <i>Glyptotermes dilatatus</i>, confirming after receiving matching imagos together with distinct soldiers that the two are separate though closely related species.",
+     "text_es": "Según Holmgren (1913), <i>Glyptotermes ceylonicus</i> (tratada entonces como <i>Calotermes</i> (<i>Glyptotermes</i>) <i>ceylonicus</i>) fue registrada en Ceilán (Sri Lanka, recolectada por Green). El soldado posee cabeza casi cilíndrica mucho más larga que ancha, frente fuertemente inclinada y deprimida en el centro formando dos lóbulos, labro que sobrepasa la mitad de las mandíbulas cerradas, mandíbulas muy cortas y anchas, y antenas cortas de 12 segmentos con el tercero muy corto; longitud corporal 6.5–7 mm, cabeza con mandíbulas 3.31 mm, anchura cefálica 1.56 mm, anchura del pronoto 1.33 mm y longitud del pronoto 0.65 mm. En una nota sinonímica, Holmgren revocó su identificación previa del imago con <i>Glyptotermes dilatatus</i>, confirmando tras recibir imagos asociados con soldados distintos que ambas son especies diferentes aunque estrechamente emparentadas.",
+     "src": [
+      "S0089"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0089",
+   "citation": "Holmgren, N. 1913. Termitenstudien 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskaps-Akademiens Handlingar 50(2): 1–276.",
+   "url": "https://archive.org/details/biostor-244353"
+  }
+ ]
+}

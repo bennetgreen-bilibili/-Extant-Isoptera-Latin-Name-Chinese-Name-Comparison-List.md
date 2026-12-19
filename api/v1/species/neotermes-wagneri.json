@@ -27,7 +27,42 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes wagneri",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 16 节，第 3 节拉长（约等于第 2 节的 1.5 倍）。"
+    ],
+    "color": [
+     "头红褐色、矩形、明显长于宽、微隆。",
+     "上颚黑色、基部红褐色，短（约为头长一半），极粗壮、基部膨大；",
+     "具相对较大的微色素复眼。"
+    ],
+    "eyes": [
+     "具相对较大的微色素复眼。"
+    ],
+    "mandibles": [
+     "体全长（含上颚）13 mm，头连上颚长 7 mm。",
+     "右上颚基半部具 2 枚强壮近三角形齿；",
+     "左上颚端半部具 1–2 齿、基部具 1 不规则齿。"
+    ],
+    "measurements": [
+     "体全长（含上颚）13 mm，头连上颚长 7 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes wagneri",
+  "source": {
+   "citation": "Jules Desneux (1904). Trois termites nouveaux.",
+   "id": "S0922",
+   "locator": "Ann. Soc. Ent. Belg. 48: 286, Calotermes Wagneri n. sp."
+  },
+  "status": "ok",
+  "zh": "瓦格纳新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-wagneri/",
  "rank": "species",
  "subspecies": [],

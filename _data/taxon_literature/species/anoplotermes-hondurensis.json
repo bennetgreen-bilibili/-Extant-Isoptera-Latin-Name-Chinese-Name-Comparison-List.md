@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与量度",
+   "heading_en": "Original description and measurements",
+   "heading_es": "Descripción original y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1924）研究，洪都拉斯解甲白蚁（<i>Anoplotermes hondurensis</i>）被作为新种描述，模式产地为洪都拉斯的拉塞瓦（La Ceiba）。描述依据美国领事 F. J. Dyer 于 1916 年 5 月 19 日在模式产地采得的一系列有翅成虫（编号 6655 与 6664），正模为有翅雌成虫（美国国家博物馆编号 Cat. No. 25692）。该种有翅成虫触角 15 节，后唇基二叶、隆起且宽为长的两倍，单眼距复眼的距离等于其长径；雄虫带翅长 11–12 mm、去翅长 6–6.5 mm，雌虫带翅长 13.5 mm、去翅长 7 mm，头宽 1.25 mm，左上颚长 0.7 mm，前翅长 10.75 mm、宽 2.55 mm，后足胫节长 1.25 mm。",
+     "text_en": "According to Snyder (1924), <i>Anoplotermes hondurensis</i> was described as a new species from La Ceiba, Honduras (type locality). The description was based on a series of winged adults collected by American consul F. J. Dyer on May 19, 1916 (Nos. 6655 and 6664); the holotype is a winged female adult (U.S.N.M. Cat. No. 25692). It has 15-segmented antennae, a bilobed projecting postclypeus twice as broad as long, and ocelli separated from the eyes by their long diameter. Measurements: winged adults 11–12 mm (males) and 13.5 mm (female); dealated adults 6–6.5 mm (males) and 7 mm (female); head width 1.25 mm, left mandible 0.7 mm, forewing 10.75 mm long by 2.55 mm wide, and hind tibia 1.25 mm.",
+     "text_es": "Según Snyder (1924), <i>Anoplotermes hondurensis</i> fue descrita como especie nueva de La Ceiba, Honduras (localidad tipo). La descripción se basó en una serie de adultos alados recolectados por el cónsul estadounidense F. J. Dyer el 19 de mayo de 1916 (núms. 6655 y 6664); el holotipo es una hembra alada (U.S.N.M. Cat. No. 25692). Presenta antenas de 15 segmentos, posclípeo bilobulado y prominente dos veces más ancho que largo, y ocelos separados de los ojos por su diámetro mayor. Medidas: adultos alados 11–12 mm (machos) y 13.5 mm (hembra); desalados 6–6.5 mm (machos) y 7 mm (hembra); anchura cefálica 1.25 mm, mandíbula izquierda 0.7 mm, ala anterior de 10.75 mm por 2.55 mm y tibia posterior de 1.25 mm.",
+     "src": [
+      "S0560"
+     ]
+    },
+    {
+     "text": "根据 Snyder（1924）研究，洪都拉斯解甲白蚁（<i>Anoplotermes hondurensis</i>）上颚比暗黑解甲白蚁（<i>Anoplotermes ater</i>）和烟色解甲白蚁（<i>Anoplotermes fumosus</i>）更长，后唇基较暗黑解甲白蚁（<i>Anoplotermes ater</i>）更隆起且宽长比更大；相比细瘦解甲白蚁（<i>Anoplotermes gracilis</i>），体型更大、体色更深且复眼更突出、单眼距复眼更远；与黑暗解甲白蚁（<i>Anoplotermes tenebrosus</i>）的区别在于后者后唇基长仅为宽的三分之一，而洪都拉斯解甲白蚁（<i>Anoplotermes hondurensis</i>）为宽的二分之一。",
+     "text_en": "According to Snyder (1924), <i>Anoplotermes hondurensis</i> has longer mandibles than <i>Anoplotermes ater</i> and <i>Anoplotermes fumosus</i>, and a more bulging postclypeus that is broader relative to its length than in <i>Anoplotermes ater</i>. It is larger and darker than <i>Anoplotermes gracilis</i>, with more projecting eyes and ocelli farther from the eyes, and differs from <i>Anoplotermes tenebrosus</i> in having the postclypeus one-half as long as broad rather than one-third.",
+     "text_es": "Según Snyder (1924), <i>Anoplotermes hondurensis</i> tiene mandíbulas más largas que <i>Anoplotermes ater</i> y <i>Anoplotermes fumosus</i>, y un posclípeo más abultado y más ancho en proporción a su longitud que en <i>Anoplotermes ater</i>. Es más grande y oscura que <i>Anoplotermes gracilis</i>, con ojos más salientes y ocelos más separados de los ojos, y se distingue de <i>Anoplotermes tenebrosus</i> por tener el posclípeo de la mitad del ancho en lugar de un tercio.",
+     "src": [
+      "S0560"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0560",
+   "citation": "Snyder, T. E. 1924. Descriptions of new species and hitherto unknown castes of termites from America and Hawaii. Proceedings of the United States National Museum 64(6): 1–40.",
+   "url": "https://zenodo.org/api/records/13447157"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新组合与兵蚁鉴别特征",
+   "heading_en": "New combination and soldier diagnosis",
+   "heading_es": "Nueva combinación y diagnosis del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1956）研究，基于大英博物馆借阅的 1 头等模兵蚁及斯德哥尔摩博物馆交换的 1 头副模兵蚁复查，原由 Sjöstedt 置于尖白蚁属（<i>Apicotermes</i>）的阿布里异颚白蚁（<i>Allognathotermes aburiensis</i>）被正式转移为异颚白蚁属（<i>Allognathotermes</i>）新组合（该研究当时置于白蚁科（Termitidae），本站现置于尖白蚁亚科（Apicotermitinae））。模式群体采自黄金海岸阿布里，系 W. H. Patterson 于 1926 年自周长 36 英尺的蚁丘中采得。其兵蚁触角 14 节，头部较地下异颚白蚁（<i>Allognathotermes hypogeus</i>）更长且侧缘更直，左上颚第 1 缘齿较小，前胸背板前缘中央凹刻更宽浅、夹角约 135°，可明显区别于地下异颚白蚁（<i>Allognathotermes hypogeus</i>）和象牙海岸异颚白蚁（<i>Allognathotermes ivorensis</i>）。",
+     "text_en": "According to Emerson (1956), examination of a cotype soldier from the British Museum and a paratype soldier from the Stockholm Museum showed that <i>Allognathotermes aburiensis</i> had been erroneously placed in <i>Apicotermes</i> by Sjöstedt, and it was transferred to <i>Allognathotermes</i> as a new combination (treated then in Termitidae; currently placed in Apicotermitinae on this site). The two soldiers from the type colony were collected by W. H. Patterson in 1926 at Aburi, Gold Coast, from a mound 36 feet in circumference. The soldier has 14-article antennae, a more elongated head with straighter sides than <i>Allognathotermes hypogeus</i>, a smaller first marginal tooth on the left mandible, and a wider, shallower anterior pronotal indentation forming an angle of about 135 degrees compared with <i>Allognathotermes hypogeus</i> and <i>Allognathotermes ivorensis</i>.",
+     "text_es": "Según Emerson (1956), el examen de un soldado cotipo del Museo Británico y un paratipo del Museo de Estocolmo demostró que <i>Allognathotermes aburiensis</i> había sido incluida erróneamente en <i>Apicotermes</i> por Sjöstedt, por lo que fue transferida a <i>Allognathotermes</i> como nueva combinación (tratada entonces en Termitidae; actualmente en Apicotermitinae en este sitio). Los dos soldados de la colonia tipo fueron recolectados por W. H. Patterson en 1926 en Aburi, Costa de Oro, en un montículo de 36 pies de circunferencia. El soldado presenta antenas de 14 artejos, cabeza más alargada con lados más rectos que <i>Allognathotermes hypogeus</i>, primer diente marginal izquierdo más pequeño y una muesca anterior del pronoto más ancha y somera de unos 135 grados frente a <i>Allognathotermes hypogeus</i> y <i>Allognathotermes ivorensis</i>.",
+     "src": [
+      "S0707"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0707",
+   "citation": "Emerson, A. E. 1956. Ethospecies, ethotypes, taxonomy, and evolution of Apicotermes and Allognathotermes (Isoptera, Termitidae). American Museum Novitates, 1771: 1–31.",
+   "url": "https://archive.org/details/ethospeciesetho1771emer"
+  }
+ ]
+}

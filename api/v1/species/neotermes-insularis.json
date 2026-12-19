@@ -27,7 +27,59 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes insularis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角通常 18–22 节（偶 15–17 节）。"
+    ],
+    "color": [
+     "大型至很大型种，体橙红至铁锈色，腹面淡黄。"
+    ],
+    "eyes": [
+     "复眼与单眼均大（眼最大径 0.55–0.73 mm）。"
+    ],
+    "measurements": [
+     "前胸背板宽远大于长，总宽于头，长 1.02–1.50 mm，宽 1.94–2.89 mm，前、后缘均微凹。",
+     "前翅长 11.5–19.5 mm，宽 3.67–5.13 mm。"
+    ],
+    "wings": [
+     "翅长而窄，主脉褐色且始终深于翅膜；"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "大型至很大型种，头橙红色，上颚黑色，前胸背板黄色，腹部与足淡黄色。"
+    ],
+    "head": [
+     "头长，长远大于宽，较深厚，两侧近平行。"
+    ],
+    "legs": [
+     "胫节端距式 3:3:3。"
+    ],
+    "mandibles": [
+     "上颚长而粗壮，宽窄与齿式变异大。"
+    ],
+    "measurements": [
+     "头长，长远大于宽，较深厚，两侧近平行。"
+    ],
+    "pronotum": [
+     "前胸背板宽远大于长，总宽于头。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes insularis",
+  "source": {
+   "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. 479 pp.",
+   "id": "S0888",
+   "locator": "Calotermes (Neotermes) insularis (Walker) / part-001.txt"
+  },
+  "status": "ok",
+  "zh": "岛生新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-insularis/",
  "rank": "species",
  "subspecies": [],

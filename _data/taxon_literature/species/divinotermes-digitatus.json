@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种描述、模式标本与量度",
+   "heading_en": "New species description, types, and measurements",
+   "heading_es": "Descripción de la nueva especie, tipos y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Carrijo 与 Cancello（2011）研究，具指迪维努白蚁（<i>Divinotermes digitatus</i>）为新种，种加词源自拉丁语 digitatus，指兵蚁额突侧尖呈指状。正模兵蚁（MZUSP 12681）采自巴西戈亚斯州 Minaçu 的 UHE Serra da Mesa（13°50′S，48°17′W，1997 年 2 月 26 日），副模兵蚁与工蚁保藏于 MZUSP 12681 和 UnB 229；该种有翅成虫未知，分布于戈亚斯州北部（Minaçu 及 Cocalzinho）。",
+     "text_en": "According to Carrijo and Cancello (2011), <i>Divinotermes digitatus</i> was described as a new species named for the finger-like lateral points on the soldier frontal projection. The holotype soldier (MZUSP 12681) was collected at UHE Serra da Mesa, Minaçu, Goiás state, Brazil (13°50′S, 48°17′W; 26 February 1997), with paratype soldiers and workers deposited at MZUSP 12681 and UnB 229. The imago is unknown, and the species occurs in northern Goiás (Minaçu and Cocalzinho).",
+     "text_es": "Según Carrijo y Cancello (2011), <i>Divinotermes digitatus</i> fue descrita como especie nueva en alusión a las puntas laterales digitiformes de la proyección frontal del soldado. El soldado holotipo (MZUSP 12681) fue recolectado en UHE Serra da Mesa, Minaçu, estado de Goiás, Brasil (13°50′S, 48°17′W; 26 de febrero de 1997), con paratipos depositados en MZUSP 12681 y UnB 229. El imago es desconocido y la especie se distribuye en el norte de Goiás (Minaçu y Cocalzinho).",
+     "src": [
+      "S0838"
+     ]
+    },
+    {
+     "text": "根据 Carrijo 与 Cancello（2011）研究，具指迪维努白蚁（<i>Divinotermes digitatus</i>）体型介于异颚迪维努白蚁（<i>Divinotermes allognathus</i>）与小瘤迪维努白蚁（<i>Divinotermes tuberculatus</i>）之间；兵蚁头壳背面观具弱后凹，额突侧尖大而呈指状，后隆起通常单叶且不呈皱褶状。量度（mm）：11 头兵蚁至上颚侧基部头长 1.25–1.43，最大头宽 1.01–1.08，左上颚长 1.33–1.65，后足胫节长 0.79–0.88；8 头工蚁最大头宽 0.79–0.85，后足胫节长 0.71–0.78。",
+     "text_en": "According to Carrijo and Cancello (2011), <i>Divinotermes digitatus</i> is intermediate in size between <i>Divinotermes allognathus</i> and <i>Divinotermes tuberculatus</i>; soldiers show a weakly marked posterior head concavity in dorsal view, large finger-like lateral points on the frontal projection, and a usually single-lobed, non-wrinkled posterior lump. Measurements (in mm): soldiers (n = 11) have head length 1.25–1.43, maximum head width 1.01–1.08, left mandible length 1.33–1.65, and hind tibia length 0.79–0.88; workers (n = 8) have maximum head width 0.79–0.85 and hind tibia length 0.71–0.78.",
+     "text_es": "Según Carrijo y Cancello (2011), <i>Divinotermes digitatus</i> presenta un tamaño intermedio entre <i>Divinotermes allognathus</i> y <i>Divinotermes tuberculatus</i>; los soldados exhiben una concavidad posterior cefálica débilmente marcada en vista dorsal, puntas laterales digitiformes grandes en la proyección frontal y una protuberancia posterior generalmente unilobulada y sin arrugas. Medidas (en mm): soldados (n = 11) con longitud cefálica 1,25–1,43, anchura cefálica máxima 1,01–1,08, longitud de la mandíbula izquierda 1,33–1,65 y tibia posterior 0,79–0,88; obreros (n = 8) con anchura cefálica máxima 0,79–0,85 y tibia posterior 0,71–0,78.",
+     "src": [
+      "S0838"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0838",
+   "citation": "Carrijo, T. F. & Cancello, E. M. 2011. Divinotermes (Isoptera, Termitidae, Termitinae), a new genus from South America. Sociobiology, 58(3): 537–556.",
+   "url": "https://carrijo.wdfiles.com/local--files/public/Carrijo%20%26%20Cancello.%202011.%20Divinotermes.pdf"
+  }
+ ]
+}

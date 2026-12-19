@@ -1,0 +1,30 @@
+{
+  "genus_id": "trapellitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "cubitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0842"
+  ],
+  "notes": {
+    "zh-CN": "单型属；兵蚁头两侧平行、后部圆，上唇长 2–4×宽且不对称扭曲，触角 14 节；工蚁触角 14 节，前胫端距 3 枚。",
+    "en": "Monotypic; soldier head parallel-sided, rounded behind, labrum 2–4× wider than long and asymmetrically twisted, 14 antennal segments; worker 14 segments, 3 fore tibial spurs.",
+    "es": "Monotípico; soldado de lados paralelos, labro largo y retorcido asimétricamente, 14 artejos antenales; obrera 14 artejos, 3 espolones tibiales anteriores."
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  }
+}

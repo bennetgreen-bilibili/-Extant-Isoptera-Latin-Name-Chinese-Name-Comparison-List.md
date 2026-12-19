@@ -1,0 +1,17 @@
+{
+  "zh_name": "瓦达球白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Globitermes vadaensis Kemner (key to soldiers)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（兵蚁）",
+      "text": "触角 14 节；上颚齿位置较靠后。量度（据 Kemner 1934，mm）：连上颚头长 1.23–1.31，无上颚头长 0.70，头宽 0.77–0.81，前胸背板宽 0.52–0.53。"
+    }
+  ]
+}

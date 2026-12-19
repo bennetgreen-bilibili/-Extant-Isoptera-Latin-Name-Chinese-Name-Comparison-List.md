@@ -1,0 +1,17 @@
+{
+  "zh_name": "热带堆砂白蚁",
+  "note": "据 Roisin, Yves (2011) 原文整理。",
+  "sources": [
+    {
+      "id": "S0509",
+      "citation": "Roisin, Yves (2011). Cryptotermes (Isoptera, Kalotermitidae) on Espiritu Santo, Vanuatu: Redescription of Cryptotermes albipes (Holmgren & Holmgren, 1915) and description of Cryptotermes penaoru sp. n..",
+      "locator": "Abstract & Discussion (comparison with C. penaoru)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征",
+      "text": "据 Roisin (2011) 对比：隶属澳大利亚类群（与 C. primus、C. austrinus、C. queenslandis、C. simulatus 组成单系），额缘脊后方具中等程度褶皱，上颚较长且具明显缘齿；与瓦努阿图新种 C. penaoru 近似，但本种兵蚁头壳较不细长。"
+    }
+  ]
+}

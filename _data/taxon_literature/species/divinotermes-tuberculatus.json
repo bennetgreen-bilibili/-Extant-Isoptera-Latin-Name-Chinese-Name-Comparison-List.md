@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种描述、模式标本与量度",
+   "heading_en": "New species description, types, and measurements",
+   "heading_es": "Descripción de la nueva especie, tipos y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Carrijo 与 Cancello（2011）研究，小瘤迪维努白蚁（<i>Divinotermes tuberculatus</i>）为新种，种加词源自拉丁语，指兵蚁头部具皱褶状隆起。正模兵蚁（MZUSP 12682）采自巴西朗多尼亚州 Vilhena（12°39′S，60°07′W，1999 年 8 月 29 日），副模兵蚁与工蚁分别保藏于 UnB 1414 和 MZUSP 12682；目前仅知分布于朗多尼亚州 Vilhena。该种各品级体型均大于异颚迪维努白蚁（<i>Divinotermes allognathus</i>）与具指迪维努白蚁（<i>Divinotermes digitatus</i>）。",
+     "text_en": "According to Carrijo and Cancello (2011), <i>Divinotermes tuberculatus</i> was described as a new species named for the wrinkled lumps on the soldier head. The holotype soldier (MZUSP 12682) was collected in Vilhena, Rondônia state, Brazil (12°39′S, 60°07′W; 29 August 1999), with paratype soldiers and workers deposited at UnB 1414 and MZUSP 12682; it is known only from Vilhena. All castes are larger than those of <i>Divinotermes allognathus</i> and <i>Divinotermes digitatus</i>.",
+     "text_es": "Según Carrijo y Cancello (2011), <i>Divinotermes tuberculatus</i> fue descrita como especie nueva en referencia a las protuberancias arrugadas de la cabeza del soldado. El soldado holotipo (MZUSP 12682) fue recolectado en Vilhena, estado de Rondônia, Brasil (12°39′S, 60°07′W; 29 de agosto de 1999), con paratipos depositados en UnB 1414 y MZUSP 12682; solo se conoce de Vilhena. Todas sus castas son mayores que las de <i>Divinotermes allognathus</i> y <i>Divinotermes digitatus</i>.",
+     "src": [
+      "S0838"
+     ]
+    },
+    {
+     "text": "根据 Carrijo 与 Cancello（2011）研究，小瘤迪维努白蚁（<i>Divinotermes tuberculatus</i>）有翅成虫触角 15–17 节（第 3、4 节可部分或完全分裂）、囟裂常与前斑分离；兵蚁头壳背面观后部具显著凹入，侧面轮廓不规则，背隆起显著且后隆起呈皱褶状，额突侧尖尖锐。量度（mm）：23 头兵蚁至上颚侧基部头长 1.38–1.53，最大头宽 1.10–1.18，左上颚长 1.43–1.76，后足胫节长 0.84–0.93；11 头工蚁最大头宽 0.85–0.91，后足胫节长 0.73–0.80。",
+     "text_en": "According to Carrijo and Cancello (2011), imagoes of <i>Divinotermes tuberculatus</i> have 15–17 antennal articles (articles 3 and/or 4 may be partially or fully subdivided) and a slit fontanelle usually separated from the anterior spot; soldiers exhibit a pronounced posterior concavity in dorsal view, an irregular wrinkled head profile with prominent dorsal and posterior lumps, and sharp-pointed lateral frontal points. Measurements (in mm): soldiers (n = 23) have head length 1.38–1.53, maximum head width 1.10–1.18, left mandible length 1.43–1.76, and hind tibia length 0.84–0.93; workers (n = 11) have maximum head width 0.85–0.91 and hind tibia length 0.73–0.80.",
+     "text_es": "Según Carrijo y Cancello (2011), los imagos de <i>Divinotermes tuberculatus</i> tienen 15–17 artejos antenales (tercero y/o cuarto parcial o totalmente subdivididos) y fontanela en hendidura generalmente separada de la mancha anterior; los soldados muestran una marcada concavidad posterior en vista dorsal, perfil cefálico irregular y arrugado con protuberancias dorsales y posteriores prominentes, y puntas frontales laterales agudas. Medidas (en mm): soldados (n = 23) con longitud cefálica 1,38–1,53, anchura cefálica máxima 1,10–1,18, longitud de la mandíbula izquierda 1,43–1,76 y tibia posterior 0,84–0,93; obreros (n = 11) con anchura cefálica máxima 0,85–0,91 y tibia posterior 0,73–0,80.",
+     "src": [
+      "S0838"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0838",
+   "citation": "Carrijo, T. F. & Cancello, E. M. 2011. Divinotermes (Isoptera, Termitidae, Termitinae), a new genus from South America. Sociobiology, 58(3): 537–556.",
+   "url": "https://carrijo.wdfiles.com/local--files/public/Carrijo%20%26%20Cancello.%202011.%20Divinotermes.pdf"
+  }
+ ]
+}

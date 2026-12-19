@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "标本检视记录",
+   "heading_en": "Examined specimen records",
+   "heading_es": "Registros de especímenes examinados",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1998）研究，在基齿白蚁属（<i>Basidentitermes</i>）工蚁分类研究中检视了强壮基齿白蚁（<i>Basidentitermes potens</i>）采自冈比亚 Abuko 的标本；该研究当时将本属置于白蚁亚科（Termitinae），本站现置于方白蚁亚科（Cubitermitinae）。",
+     "text_en": "According to Sands (1998), specimens of <i>Basidentitermes potens</i> from Abuko, Gambia, were examined in the worker-caste study of <i>Basidentitermes</i>; the genus was placed in Termitinae in that work and is currently placed in Cubitermitinae on this site.",
+     "text_es": "Según Sands (1998), se examinaron especímenes de <i>Basidentitermes potens</i> procedentes de Abuko (Gambia) en el estudio de la casta obrera de <i>Basidentitermes</i>; el género se situó entonces en Termitinae y actualmente en este sitio se ubica en Cubitermitinae.",
+     "src": [
+      "S0847"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0847",
+   "citation": "Sands, W. A. 1998. The Identification of Worker Castes of Termite Genera from Soils of Africa and the Middle East. CAB International, Wallingford. 500 pp.",
+   "url": ""
+  }
+ ]
+}

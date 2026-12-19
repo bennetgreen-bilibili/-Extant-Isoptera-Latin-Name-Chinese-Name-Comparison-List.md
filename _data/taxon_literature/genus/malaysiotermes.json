@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属级异名归并",
+   "heading_en": "Generic synonymization",
+   "heading_es": "Sinonimia genérica",
+   "paragraphs": [
+    {
+     "text": "根据 Gathorne-Hardy（2001）研究，作者检视了马来白蚁属（<i>Malaysiotermes</i>）以及 Ahmad（1968）同时建立的另外两个旧属 <i>Proaciculitermes</i> 与 <i>Aciculioiditermes</i> 的副模标本后发现，三者在工蚁上颚齿列与肠道结构上高度相似且特征重叠，而兵蚁在体型、头部毛密度、触角长度及第 2–3 节相对长度上的差异亦不足以区分独立属（例如 <i>Proaciculitermes malayanus</i> 与 <i>Aciculioiditermes holmgreni</i> 正模的带鼻头长同为 1.38 mm）。因马来白蚁属（<i>Malaysiotermes</i>）在 Ahmad（1968）中具页码优先权（第 6 页，早于第 8 页与第 19 页），该研究将 <i>Proaciculitermes</i> 与 <i>Aciculioiditermes</i> 均处理为马来白蚁属（<i>Malaysiotermes</i>）的次异名。",
+     "text_en": "According to Gathorne-Hardy (2001), examination of paratypes of <i>Malaysiotermes</i> and two other genera erected by Ahmad (1968)—<i>Proaciculitermes</i> and <i>Aciculioiditermes</i>—showed that their worker mandible and gut characters overlap broadly and cannot separate them reliably, while soldier differences in size, head hair density, antennal length, and relative lengths of the second and third antennal articles are insufficient for separate generic status (e.g., holotypes of <i>Proaciculitermes malayanus</i> and <i>Aciculioiditermes holmgreni</i> share the same head length with rostrum of 1.38 mm). Because <i>Malaysiotermes</i> has page priority (Ahmad 1968: p. 6 vs. pp. 8 and 19), both <i>Proaciculitermes</i> and <i>Aciculioiditermes</i> are treated as junior synonyms of <i>Malaysiotermes</i>.",
+     "text_es": "Según Gathorne-Hardy (2001), el examen de los paratipos de <i>Malaysiotermes</i> y de otros dos géneros creados por Ahmad (1968)—<i>Proaciculitermes</i> y <i>Aciculioiditermes</i>—mostró que los caracteres mandibulares e intestinales de los obreros se solapan ampliamente y no permiten separarlos con fiabilidad, mientras que las diferencias de los soldados en tamaño, densidad de pelos cefálicos, longitud antenal y longitud relativa de los segmentos antenales segundo y tercero son insuficientes para mantener géneros separados (p. ej., los holotipos de <i>Proaciculitermes malayanus</i> y <i>Aciculioiditermes holmgreni</i> tienen la misma longitud cefálica con rostro: 1,38 mm). Dado que <i>Malaysiotermes</i> tiene prioridad de página (Ahmad 1968: p. 6 frente a pp. 8 y 19), tanto <i>Proaciculitermes</i> como <i>Aciculioiditermes</i> se tratan como sinónimos menores de <i>Malaysiotermes</i>.",
+     "src": [
+      "S0232"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0232",
+   "citation": "Gathorne-Hardy, F. J. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506.",
+   "url": "https://doi.org/10.1080/002229301317067647"
   }
  ]
 }

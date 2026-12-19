@@ -1,10 +1,23 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "measurements": [
+    "量度（n=5，mm）：总长 4.0–5.0，连鼻头长 1.65–1.80，无鼻头长 1.07–1.20，鼻长 0.52–0.63，头最大宽 1.00–1.10、最小宽 0.67–0.72，头后膨突 0.45–0.57，前胸背板最大长 0.28–0.37、最大宽 0.56–0.64。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "hospitalitermes",
  "latin": "Hospitalitermes diurnus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Roonwal M. L. & Maiti P. K. 1966. Termites from Indonesia including West Irian. Treubia 27(1): 63–140.",
+  "id": "S0562",
+  "locator": "p. 131, Hospitalitermes diurnus Kemner"
+ },
+ "status": "ok",
  "zh": "日常须白蚁"
 }

@@ -1,10 +1,36 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "头梨形，基 1/3 强烈膨大，最宽处略小于触角基处宽之 2 倍；",
+    "触角 13 节，第 3 节略长于第 2 节，第 4 节短于第 2 节。"
+   ],
+   "color": [
+    "头淡红褐色，鼻略深于头，触角淡褐色，前胸背板褐黄色，腹部黄色。"
+   ],
+   "mandibles": [
+    "上颚无端突。"
+   ],
+   "measurements": [
+    "量度（n=10，mm）：连鼻头长 1.37–1.45（正模 1.45），无鼻头长 0.93–1.01（0.98），头宽 0.88–0.98（0.96），头高 0.58–0.62（0.62），前胸背板长 0.13–0.16（0.14）、宽 0.41–0.44（0.44）。"
+   ],
+   "pilosity": [
+    "头于鼻基具 2 根刚毛、基 1/3 具 2 根刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板强鞍形，前后缘均无凹缺。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "ahmaditermes",
  "latin": "Ahmaditermes laticephalus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Ahmad M. 1965. Termites (Isoptera) of Thailand. Bulletin of the American Museum of Natural History 131(1): 1–113.",
+  "id": "S0713",
+  "locator": "pp. 87–90, Bulbitermes laticephalus, new species"
+ },
+ "status": "ok",
  "zh": "宽头钝颚白蚁"
 }

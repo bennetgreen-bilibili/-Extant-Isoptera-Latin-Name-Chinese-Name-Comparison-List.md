@@ -1,10 +1,17 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "兵蚁：右上颚自外弯拐点至颚尖的弯曲角 < 25°（均值 23.39°），小于 R. nelsonae（均值 27.27°）。",
+  "有翅成虫：体黄褐色（区别于浅褐的 R. nelsonae 与深褐的 R. virginicus）。"
+ ],
  "genus": "reticulitermes",
  "latin": "Reticulitermes hageni",
- "source": {},
+ "source": {
+  "citation": "Lim S. Y. & Forschler B. T. 2012. A new species of Reticulitermes Holmgren, 1913 (Isoptera: Rhinotermitidae) from the southeastern United States. Insecta Mundi 0252: 1–4.",
+  "id": "S0894",
+  "locator": "pp. 1–2, Diagnosis"
+ },
  "status": "no_source",
  "zh": "哈根散白蚁"
 }

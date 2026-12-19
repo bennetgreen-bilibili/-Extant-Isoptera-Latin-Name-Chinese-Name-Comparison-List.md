@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -30,12 +30,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "亚属建立与鉴别特征",
+   "heading_en": "Establishment and diagnostic characters",
+   "heading_es": "Establecimiento y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Light（1932）研究，颚钩白蚁属（<i>Gnathamitermes</i>）最初作为弓白蚁属（<i>Amitermes</i>）下的新亚属建立，模式种为复杂颚钩白蚁（<i>Gnathamitermes perplexus</i>，当时记为 <i>Amitermes perplexus</i>），本站现将其作为独立属。该研究给出的鉴别特征包括：有翅成虫带翅全长大于 13 mm、触角 16 节；兵蚁头宽 1.10 mm 或以上，上颚长而相对平直，头颚指数不低于 0.85 且通常约 1.00。",
+     "text_en": "According to Light (1932), <i>Gnathamitermes</i> was originally established as a new subgenus of <i>Amitermes</i> with <i>Gnathamitermes perplexus</i> (then cited as <i>Amitermes perplexus</i>) as its type species; this site currently treats it as a distinct genus. Diagnostic characters given by Light include alates exceeding 13 mm in total length with wings and possessing 16 antennal segments, and relatively large soldiers with head width of 1.10 mm or more and long, comparatively straight mandibles (head-mandible index never below 0.85 and typically about 1.00).",
+     "text_es": "Según Light (1932), <i>Gnathamitermes</i> se estableció originalmente como un nuevo subgénero de <i>Amitermes</i> con <i>Gnathamitermes perplexus</i> (citada entonces como <i>Amitermes perplexus</i>) como especie tipo; actualmente este sitio lo trata como género independiente. Los caracteres diagnósticos señalados incluyen alados de más de 13 mm de longitud total con alas y antenas de 16 segmentos, y soldados relativamente grandes con ancho cefálico de 1,10 mm o más y mandíbulas largas y relativamente rectas (índice cabeza-mandíbula nunca inferior a 0,85 y típicamente cercano a 1,00).",
+     "src": [
+      "S0716"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0716",
+   "citation": "Light, S. F. 1930–1932. The California species of the genus Amitermes Silvestri (Isoptera), pp. 173–214; Contribution toward a revision of the American species of Amitermes Silvestri, pp. 355–414. University of California Publications in Entomology, Vol. 5.",
+   "url": "https://archive.org/details/in.ernet.dli.2015.25454"
   }
  ]
 }

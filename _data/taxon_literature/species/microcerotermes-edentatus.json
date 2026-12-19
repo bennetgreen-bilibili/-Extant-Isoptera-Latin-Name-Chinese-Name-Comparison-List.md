@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分布与巢穴生态",
+   "heading_en": "Distribution and nesting ecology",
+   "heading_es": "Distribución y ecología de nidificación",
+   "paragraphs": [
+    {
+     "text": "根据 Kemp（1955）研究，缺齿锯白蚁（<i>Microcerotermes edentatus</i>）在坦噶尼喀东北部仅见于较湿润的沿海平原林带（Zone 1），未见于内陆更干旱地区，属当地少见物种。其巢穴由纸板状物质（carton-like material）紧贴较大树干构建，距地面约 10 至 20 英尺；作者 12 月在树干巢中采到兵蚁、工蚁、大量若虫以及成熟有翅成虫和有翅若虫，但未在树上巢中发现蚁后，推测主巢位于地下。",
+     "text_en": "According to Kemp (1955), <i>Microcerotermes edentatus</i> was restricted in north-eastern Tanganyika to the damper woodland of the coastal zone (Zone 1) and was not recorded from the drier country inland, making it an uncommon species locally. It constructs carton-like nests adpressed to larger tree trunks at 10 to 20 feet above ground. Soldiers, workers, numerous nymphs, mature alates, and alate nymphs were collected in December, though no queen was found in the arboreal nest, suggesting the main nest may be subterranean.",
+     "text_es": "Según Kemp (1955), <i>Microcerotermes edentatus</i> estuvo restringida en el noreste de Tanganica al bosque más húmedo de la zona costera (Zona 1) y no fue registrada en el interior más seco, siendo una especie poco común localmente. Construye nidos de material tipo cartón adheridos a troncos de árboles grandes, a una altura de 10 a 20 pies sobre el suelo. En diciembre se recolectaron soldados, obreras, numerosas ninfas, alados maduros y ninfas de alados, aunque no se halló reina en el nido arbóreo, lo que sugiere que el nido principal podría ser subterráneo.",
+     "src": [
+      "S0736"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0736",
+   "citation": "Kemp, P. B. 1955. The termites of north-eastern Tanganyika: their distribution and biology. Bulletin of Entomological Research, 46: 113–135.",
+   "url": "https://archive.org/details/bulletin-of-entomological-research_1955-1956_46"
+  }
+ ]
+}

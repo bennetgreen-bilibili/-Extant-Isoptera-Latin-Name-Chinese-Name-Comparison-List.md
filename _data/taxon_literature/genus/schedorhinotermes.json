@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "兵蚁二型、分布与火烧后存活",
@@ -92,6 +92,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "菲律宾群岛分类记录",
+   "heading_en": "Philippine taxonomic record",
+   "heading_es": "Registro taxonómico en Filipinas",
+   "paragraphs": [
+    {
+     "text": "根据 Oshima（1916）研究，长鼻白蚁属（<i>Schedorhinotermes</i>）当时作为鼻白蚁属（<i>Rhinotermes</i>）下的亚属处理（置于当时广义的鼻白蚁科类群“Mesotermitidae”下，本站仍置于鼻白蚁科（Rhinotermitidae））。作者依据 R. C. McGregor 于 1915 年 6 月在吕宋岛拉古纳省萨赖（Sarai, near Paete）的采集标本，首次在菲律宾记录了长喙长鼻白蚁（<i>Schedorhinotermes longirostris</i>），并详细描述了大、小型兵蚁及工蚁。",
+     "text_en": "According to Oshima (1916), <i>Schedorhinotermes</i> was then treated as a subgenus of <i>Rhinotermes</i> (still placed in family Rhinotermitidae in this site). Based on R. C. McGregor's June 1915 collection at Sarai, near Paete, Laguna Province, Luzon, Oshima recorded <i>Schedorhinotermes longirostris</i> for the first time from the Philippines and provided descriptions of the major soldier, minor soldier, and worker.",
+     "text_es": "Según Oshima (1916), <i>Schedorhinotermes</i> se trataba entonces como un subgénero de <i>Rhinotermes</i> (aún ubicado en la familia Rhinotermitidae en este sitio). Basándose en la recolección de R. C. McGregor de junio de 1915 en Sarai, cerca de Paete, provincia de Laguna, Luzón, Oshima registró <i>Schedorhinotermes longirostris</i> por primera vez en Filipinas y describió el soldado mayor, el soldado menor y la obrera.",
+     "src": [
+      "S0531"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革与澳大利亚分布",
+   "heading_en": "Taxonomic history and Australian distribution",
+   "heading_es": "Historia taxonómica y distribución australiana",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1933）研究，Silvestri 曾以中间长鼻白蚁（<i>Schedorhinotermes intermedius</i>，当时记为鼻白蚁属 <i>Rhinotermes</i> 的种）为模式种建立长鼻白蚁属（<i>Schedorhinotermes</i>），而 Holmgren 未认可其属级地位，将其作为鼻白蚁属（<i>Rhinotermes</i>）的亚属。Hill（1933）在修订澳大利亚类群时沿用这一暂行处理，并指出文中涉及的澳大利亚物种及新不列颠的隐蔽长鼻白蚁（<i>Schedorhinotermes umbraticus</i>）若需细分亚属，均可归入长鼻白蚁属（<i>Schedorhinotermes</i>）亚属；本站现将长鼻白蚁属（<i>Schedorhinotermes</i>）作为独立属置于狭义鼻白蚁科（Rhinotermitidae）。",
+     "text_en": "According to Hill (1933), Silvestri originally established <i>Schedorhinotermes</i> as a genus with <i>Schedorhinotermes intermedius</i> (then placed in <i>Rhinotermes</i>) as its type species, whereas Holmgren treated it as a subgenus of <i>Rhinotermes</i>. Hill (1933) tentatively followed Holmgren in his revision of Australian forms, noting that all species and subspecies treated therein, as well as <i>Schedorhinotermes umbraticus</i> from New Britain, could be referred to subgenus <i>Schedorhinotermes</i>; this site now treats <i>Schedorhinotermes</i> as a valid genus within Rhinotermitidae sensu novo.",
+     "text_es": "Según Hill (1933), Silvestri estableció originalmente <i>Schedorhinotermes</i> como género con <i>Schedorhinotermes intermedius</i> (entonces ubicada en <i>Rhinotermes</i>) como especie tipo, mientras que Holmgren lo trató como subgénero de <i>Rhinotermes</i>. Hill (1933) siguió provisionalmente a Holmgren en su revisión de las formas australianas, señalando que todas las especies y subespecies tratadas, así como <i>Schedorhinotermes umbraticus</i> de Nueva Bretaña, podían referirse al subgénero <i>Schedorhinotermes</i>; este sitio trata actualmente a <i>Schedorhinotermes</i> como género válido dentro de Rhinotermitidae sensu novo.",
+     "src": [
+      "S0693"
+     ]
+    },
+    {
+     "text": "根据 Hill（1933）研究，该类群在澳大利亚分布广泛，仅塔斯马尼亚、维多利亚州南部与东南部、新南威尔士州东南部以及南澳大利亚当时尚无记录（但因邻近地区均有分布，作者预计南澳大利亚亦有分布）。在经济重要性方面，这些白蚁对围栏木桩和木质建筑具有极大破坏力，在澳大利亚的危害程度仅次于澳白蚁属（<i>Mastotermes</i>），在部分地区可能次于乳白蚁属（<i>Coptotermes</i>）。",
+     "text_en": "According to Hill (1933), this group was known throughout Australia except for Tasmania, southern and south-eastern Victoria, south-eastern New South Wales, and South Australia (though expected to occur in South Australia given adjacent records). Economically, all known species were described as major destroyers of fence-posts and wooden buildings, surpassed in Australia only by <i>Mastotermes</i> and possibly in some localities by <i>Coptotermes</i>.",
+     "text_es": "Según Hill (1933), este grupo se conocía en toda Australia excepto en Tasmania, el sur y sureste de Victoria, el sureste de Nueva Gales del Sur y Australia Meridional (aunque se preveía su presencia en esta última debido a registros adyacentes). Económicamente, todas las especies conocidas se señalaron como destructores importantes de postes de cercas y edificios de madera, superadas en Australia solo por <i>Mastotermes</i> y posiblemente en algunas localidades por <i>Coptotermes</i>.",
+     "src": [
+      "S0693"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -113,6 +151,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0531",
+   "citation": "Oshima, M. 1916. A collection of termites from the Philippine Islands. The Philippine Journal of Science, Section D 11(6): 351–369.",
+   "url": "https://archive.org/details/philippinejourna0011unse"
+  },
+  {
+   "id": "S0693",
+   "citation": "Hill, G. F. 1933. Australian Rhinotermes (Isoptera). Proceedings of the Royal Society of Victoria (New Series), 45(1): 1–17, Plates I–IV.",
+   "url": "https://doi.org/10.5281/zenodo.16464111"
   }
  ],
  "originals": []

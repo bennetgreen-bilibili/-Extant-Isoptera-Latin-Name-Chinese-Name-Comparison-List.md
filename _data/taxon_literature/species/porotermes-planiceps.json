@@ -1,0 +1,55 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "产地记录与有翅成虫推测",
+   "heading_en": "Locality records and putative imago",
+   "heading_es": "Registros de localidad y alado putativo",
+   "paragraphs": [
+    {
+     "text": "根据 Fuller（1921）研究，扁头洞白蚁（<i>Porotermes planiceps</i>）最初依据 L. Péringuey 在南非开普省塞雷斯（Ceres）枯枝中采集的兵蚁与工蚁描述，部分原始模式系列保存于开普敦的南非博物馆（South African Museum）；作者还在报告中引述该种亦见于斯泰伦博斯（Stellenbosch）及桌山（Table Mountain），并检视了 H. Brauns 在蒙塔古山口（Montagu Pass）倒木中采得的兵蚁与工蚁系列。",
+     "text_en": "According to Fuller (1921), <i>Porotermes planiceps</i> was originally described from soldiers and workers collected in a dead stick by L. Péringuey at Ceres, Cape Province, with part of the original type series deposited in the South African Museum, Cape Town; it was also reported from Stellenbosch and Table Mountain, and Fuller examined an additional series collected by H. Brauns in fallen dead wood at Montagu Pass.",
+     "text_es": "Según Fuller (1921), <i>Porotermes planiceps</i> se describió originalmente a partir de soldados y obreras recolectados en un palo seco por L. Péringuey en Ceres, provincia del Cabo, conservándose parte de la serie tipo original en el South African Museum de Ciudad del Cabo; también se citó en Stellenbosch y Table Mountain, y Fuller examinó una serie adicional recolectada por H. Brauns en madera muerta caída en Montagu Pass.",
+     "src": [
+      "S0627"
+     ]
+    },
+    {
+     "text": "根据 Fuller（1921）研究，扁头洞白蚁（<i>Porotermes planiceps</i>）的有翅成虫当时尚属未知，作者推测 Sjöstedt（1911）依据“Kapland”标本描述、且不具单眼的旧名 <i>Calotermes amabilis</i> 很可能就是该种的有翅型。当时该研究将洞白蚁属（<i>Porotermes</i>）置于木白蚁群（Calotermes group），本站现将其置于胄白蚁科（<i>Stolotermitidae</i>）。",
+     "text_en": "According to Fuller (1921), the imago of <i>Porotermes planiceps</i> was still unknown at the time; the author tentatively inferred that the ocelli-less winged species described by Sjöstedt (1911) from “Kapland” as <i>Calotermes amabilis</i> was probably the winged form of <i>Porotermes planiceps</i>. Fuller then placed <i>Porotermes</i> in the “Calotermes group,” whereas this site currently places it in Stolotermitidae.",
+     "text_es": "Según Fuller (1921), el alado de <i>Porotermes planiceps</i> aún era desconocido en ese momento; el autor infirió tentativamente que la especie alada sin ocelos descrita por Sjöstedt (1911) de «Kapland» como <i>Calotermes amabilis</i> correspondía probablemente a la forma alada de <i>Porotermes planiceps</i>. Fuller ubicó entonces a <i>Porotermes</i> en el «grupo Calotermes», mientras que este sitio lo sitúa actualmente en Stolotermitidae.",
+     "src": [
+      "S0627"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分布与异名",
+   "heading_en": "Distribution and synonymy",
+   "heading_es": "Distribución y sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1942）研究，扁头洞白蚁（<i>Porotermes planiceps</i>）是洞白蚁属（<i>Porotermes</i>）分布于南非的孑遗种，该研究将 <i>Calotermes amabilis</i> 视为其异名。",
+     "text_en": "According to Emerson (1942), <i>Porotermes planiceps</i> is the South African relict species of <i>Porotermes</i>, and the author considered <i>Calotermes amabilis</i> to be a synonym.",
+     "text_es": "Según Emerson (1942), <i>Porotermes planiceps</i> es la especie relicta sudafricana de <i>Porotermes</i>, considerando el autor a <i>Calotermes amabilis</i> como sinónimo.",
+     "src": [
+      "S0881"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0627",
+   "citation": "Fuller, C. 1921. The termites of South Africa; Being a Preliminary Notice. South African Journal of Natural History, 3: 14–52.",
+   "url": "https://doi.org/10.5281/zenodo.16391684"
+  },
+  {
+   "id": "S0881",
+   "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
+   "url": "https://archive.org/details/relationsrelictno11emer"
+  }
+ ]
+}

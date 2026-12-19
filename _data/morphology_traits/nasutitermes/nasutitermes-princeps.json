@@ -1,10 +1,42 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "fontanelle": [
+    "囟小而窄，前端分叉。"
+   ],
+   "measurements": [
+    "据等模式量度（mm）：连翅长 17.00+，至唇端头长 2.16，至唇基额缝 1.32，头宽 1.83，复眼最大径 0.77，单眼长 0.22，前胸背板长 0.88、宽 1.54，后唇基长 0.22、宽 0.68；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节通常显著长于第 2 与第 4 节。"
+   ],
+   "color": [
+    "中型种，头极深褐色，鼻近黑色而尖端带红。"
+   ],
+   "head": [
+    "鼻长约全头长之 2/5。",
+    "侧视头近直（鼻有时微翘）；"
+   ],
+   "mandibles": [
+    "上颚具发达尖突。"
+   ],
+   "measurements": [
+    "鼻长约全头长之 2/5。",
+    "量度（mm）：总长 4.50–5.00，至鼻端头长 1.70–1.94，头宽 1.10–1.32，前胸背板宽 0.51–0.66。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "nasutitermes",
  "latin": "Nasutitermes princeps",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Melbourne: Council for Scientific and Industrial Research.",
+  "id": "S0114",
+  "locator": "Eutermes princeps Desneux, part-003.txt"
+ },
+ "status": "ok",
  "zh": "第一象白蚁"
 }

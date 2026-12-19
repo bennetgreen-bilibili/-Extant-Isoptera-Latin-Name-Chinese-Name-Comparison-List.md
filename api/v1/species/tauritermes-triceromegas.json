@@ -28,54 +28,35 @@
  "isTypeSpecies": false,
  "latin": "Tauritermes triceromegas",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "nymph": {
-    "mandibles": [
-     "上颚似 Cryptotermes；",
-     "左上颚第一、二缘齿基部小于第三缘齿；",
-     "右上颚第二缘齿后缘明显长于臼板；"
-    ],
-    "wings": [
-     "前翅芽中脉弱、未骨化，位于径分脉与肘脉之间直至翅端。"
-    ]
-   },
    "soldier": {
     "antennae": [
-     "触角窝上、下均无角状突；",
-     "触角脊略隆、圆；",
-     "触角 10–11 节，第三节宽于、长于第二节；"
-    ],
-    "color": [
-     "前部深色、具刻纹；",
-     "眼明显、无色；"
+     "头前部斜截，两侧触角基部上方各具一小瘤突。",
+     "触角第 3 节长超过第 4 节的 2 倍且极粗大。"
     ],
     "head": [
-     "额与头顶间有很弱的脊，不如 Procryptotermes 锐；",
-     "前胸背板与头等宽，前缘隆起、覆盖头后部，深凹、波状、锯齿状；"
+     "头前部斜截，两侧触角基部上方各具一小瘤突。"
     ],
-    "legs": [
-     "腿节不膨大。"
+    "labrum": [
+     "上唇前缘圆。"
     ],
     "mandibles": [
-     "上颚细，基瘤明显；"
+     "上颚自基部稍远处渐细，平行，末端尖而反弯；",
+     "右上颚具 2 小齿，左上颚具 1 小齿与 1 极小齿。"
     ],
     "pronotum": [
-     "前胸背板与头等宽，前缘隆起、覆盖头后部，深凹、波状、锯齿状；"
+     "前胸背板前缘略上翘。"
     ]
    }
   },
-  "diagnosis": [
-   "有翅成虫未知；",
-   "若虫翅芽脉与上颚显示与 Incisitermes、Marginitermes、Allotermes 近缘；",
-   "兵蚁额具两个明显隆起、隆起间凹，前胸背板前缘锯齿状，可与上述属区别。"
-  ],
+  "diagnosis": [],
   "genus": "tauritermes",
   "latin": "Tauritermes triceromegas",
   "source": {
-   "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
-   "id": "S0021",
-   "locator": "pp. 362–363"
+   "citation": "Silvestri F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia Comparata della R. Università di Torino 16(389): 1–8.",
+   "id": "S0896",
+   "locator": "sp. 8, Calotermes triceromegas"
   },
   "status": "ok",
   "zh": "三混气牛白蚁"

@@ -31,7 +31,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes erraticus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 16 节。"
+    ],
+    "color": [
+     "头壳黄橙色或深褐色。"
+    ],
+    "mandibles": [
+     "左上颚具 1 枚缘齿。"
+    ],
+    "measurements": [
+     "2 头兵蚁量度（mm）：头长 1.61 与 1.64，头宽 1.27 与 1.28，左上颚长 1.10 与 1.15，后足胫节长 1.09。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "大型工蚁触角 17 节；",
+     "小型工蚁触角 16 节。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes erraticus",
+  "source": {
+   "citation": "Termites (Blattodea Latreille 1810, Termitoidae Latreille 1802) of Abuja, Nigeria. Insects 10(5): 122.",
+   "id": "S0346",
+   "locator": "§3.6.1, Odontotermes erraticus Grassé, 1944"
+  },
+  "status": "ok",
+  "zh": "游荡土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-erraticus/",
  "rank": "species",
  "subspecies": [],

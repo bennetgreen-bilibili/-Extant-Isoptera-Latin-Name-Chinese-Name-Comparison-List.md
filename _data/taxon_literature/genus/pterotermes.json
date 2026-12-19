@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属的恢复与形态鉴别",
+   "heading_en": "Resurrection of the Genus and Diagnostic Morphology",
+   "heading_es": "Revalidación del género y morfología diagnóstica",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1961）研究，翅白蚁属（<i>Pterotermes</i>）为 Holmgren（1911）针对西部翅白蚁（<i>Pterotermes occidentis</i>）建立的单型属，当时被 Holmgren 置于草白蚁亚科（Hodotermitinae），后被 Banks 与 Snyder（1920）及 Snyder（1949）并入木白蚁属（<i>Kalotermes</i>）。Krishna（1961）恢复了翅白蚁属（<i>Pterotermes</i>）的独立属地位，指出其与楹白蚁属（<i>Incisitermes</i>）及边白蚁属（<i>Marginitermes</i>）关系密切，并分布于美国西南部与墨西哥西部。",
+     "text_en": "According to Krishna (1961), <i>Pterotermes</i> was established as a monotypic genus by Holmgren (1911) for <i>Pterotermes occidentis</i> and originally placed in Hodotermitinae before Banks and Snyder (1920) and Snyder (1949) synonymized it with <i>Kalotermes</i>. Krishna (1961) resurrected <i>Pterotermes</i> as a distinct specialized genus closely related to <i>Incisitermes</i> and <i>Marginitermes</i>, distributed in the southwestern United States and western Mexico.",
+     "text_es": "Según Krishna (1961), <i>Pterotermes</i> fue establecido como género monotípico por Holmgren (1911) para <i>Pterotermes occidentis</i> y ubicado originalmente en Hodotermitinae, antes de que Banks y Snyder (1920) y Snyder (1949) lo sinonimizaran con <i>Kalotermes</i>. Krishna (1961) revalidó a <i>Pterotermes</i> como un género especializado y distinto, estrechamente emparentado con <i>Incisitermes</i> y <i>Marginitermes</i>, distribuido en el suroeste de Estados Unidos y el oeste de México.",
+     "src": [
+      "S0021"
+     ]
+    },
+    {
+     "text": "根据 Krishna（1961）研究，翅白蚁属（<i>Pterotermes</i>）有翅成虫褐色，眼大（径 0.68–0.71 mm），单眼与复眼接触，触角 20–21 节，前翅亚前缘脉长且不分枝，径分脉具 5–6 条分枝，爪间盘缺失；其兵蚁为木白蚁科（Kalotermitidae）中体型最大者，触角 17 节且第 3 节长于第 2 节或第 4 节，上颚长而粗壮并具显著基瘤，触角窝前下方具角状突起，中胸背板与后胸背板具明显翅芽，胫节距式 3:3:3。",
+     "text_en": "According to Krishna (1961), imagoes of <i>Pterotermes</i> are brownish with large eyes (diameter 0.68–0.71 mm), ocelli touching the eyes, 20–21 antennal articles, a long unbranched forewing subcosta, a radial sector with 5–6 branches, and no arolium. Soldiers are the largest in the Kalotermitidae, with 17 antennal articles (the third longer than the second or fourth), long stout mandibles with a distinct basal hump, a horn-like projection below and anterior to the antennal socket, distinct wing pads on the mesonotum and metanotum, and tibial spurs 3:3:3.",
+     "text_es": "Según Krishna (1961), los imagos de <i>Pterotermes</i> son parduzcos, con ojos grandes (0,68–0,71 mm de diámetro), ocelos en contacto con los ojos, antenas de 20–21 artejos, subcosta del ala anterior larga y sin ramificar, sector radial con 5–6 ramas y sin arolio. Los soldados son los más grandes de la familia Kalotermitidae, con antenas de 17 artejos (el tercero más largo que el segundo o el cuarto), mandíbulas largas y robustas con una joroba basal marcada, una proyección en forma de cuerno bajo y delante de la foseta antenal, esbozos alares evidentes en el mesonoto y metanoto, y fórmula de espolones tibiales 3:3:3.",
+     "src": [
+      "S0021"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0021",
+   "citation": "Krishna, K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122(4): 303–408.",
+   "url": "https://digitallibrary.amnh.org/server/api/core/bitstreams/10527e9f-b713-405d-8c02-834dc641dfbb/content"
+  }
+ ]
+}

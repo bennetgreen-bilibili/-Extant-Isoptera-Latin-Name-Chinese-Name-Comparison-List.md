@@ -1,0 +1,17 @@
+{
+  "zh_name": "萨莱尔象白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Nasutitermes saleierensis (Kemner) (key to imagoes)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（有翅成虫）",
+      "text": "头深栗褐色，密被毛，卵形；囟小，带状；触角第 4 节较第 3 节更宽且更长。前胸背板前缘直，后缘圆。量度（据 Kemner 1934，mm）：至唇端头长 1.48，头宽 1.27–1.30，前胸背板长 0.60、宽 0.99–1.06，前翅连鳞 9.00–10.00。"
+    }
+  ]
+}

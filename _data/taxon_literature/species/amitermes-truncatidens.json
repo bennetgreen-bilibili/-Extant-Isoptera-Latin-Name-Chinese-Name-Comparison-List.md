@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "新种描述与模式产地",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "多哥新记录与兵蚁量度",
+   "heading_en": "New record from Togo and soldier measurements",
+   "heading_es": "Nuevo registro en Togo y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Effowe 等（2022）研究，畸齿弓白蚁（<i>Amitermes truncatidens</i>）首次在多哥的法扎奥-马尔法卡萨（Fazao-Malfakassa）、加朗加希（Galangashi）和狮坑（Fosse aux lions）3 个保护区被记录（注：原文摘要与结论误排为 “truncatus”，正文、表 1、表 11 及图 12 均写作畸齿弓白蚁 <i>Amitermes truncatidens</i> Sands, 1959）。该研究当时将弓白蚁属（<i>Amitermes</i>）置于白蚁亚科（Termitinae，广义），本站现置于弓白蚁亚科（Amitermitinae）。兵蚁触角 14 节，上颚内齿尖端水平指向，在多哥记录的 4 种弓白蚁属（<i>Amitermes</i>）物种中左上颚最短（0.522–0.577 mm，均值 0.547 ± 0.023 mm）；其他量度为：头长 1.01–1.13 mm（1.064 ± 0.037 mm），头宽 0.943–0.992 mm（0.966 ± 0.016 mm），前胸背板宽 0.564–0.576 mm（0.575 ± 0.007 mm），喉宽 0.27–0.314 mm（0.284 ± 0.021 mm），后足胫节长 0.756–0.816 mm（0.785 ± 0.025 mm）。",
+     "text_en": "According to Effowe et al. (2022), <i>Amitermes truncatidens</i> is recorded for the first time in Togo from Fazao-Malfakassa, Galangashi, and Fosse aux lions parks (note: the paper's abstract and conclusions misspell it as 'truncatus', whereas the main text, Table 1, Table 11, and Figure 12 give <i>Amitermes truncatidens</i> Sands, 1959). The study placed <i>Amitermes</i> in Termitinae (sensu lato), whereas this site currently places it in Amitermitinae. Soldiers have 14-segmented antennae, horizontally directed inner mandibular teeth, and the shortest left mandible among the four Togo <i>Amitermes</i> species (0.522–0.577 mm; mean 0.547 ± 0.023 mm). Additional measurements are: head length 1.01–1.13 mm (1.064 ± 0.037 mm), head width 0.943–0.992 mm (0.966 ± 0.016 mm), pronotum width 0.564–0.576 mm (0.575 ± 0.007 mm), gula width 0.27–0.314 mm (0.284 ± 0.021 mm), and hind tibia length 0.756–0.816 mm (0.785 ± 0.025 mm).",
+     "text_es": "Según Effowe et al. (2022), <i>Amitermes truncatidens</i> se registra por primera vez en Togo en los parques de Fazao-Malfakassa, Galangashi y Fosse aux lions (nota: el resumen y las conclusiones del artículo escriben erróneamente 'truncatus', mientras que el texto principal, la Tabla 1, la Tabla 11 y la Figura 12 indican <i>Amitermes truncatidens</i> Sands, 1959). Ese estudio ubicó a <i>Amitermes</i> en Termitinae (sensu lato), mientras que este sitio lo sitúa actualmente en Amitermitinae. Los soldados poseen antenas de 14 artejos, dientes mandibulares internos horizontales y la mandíbula izquierda más corta entre las cuatro especies de <i>Amitermes</i> de Togo (0.522–0.577 mm; media 0.547 ± 0.023 mm). Otras medidas son: longitud cefálica 1.01–1.13 mm (1.064 ± 0.037 mm), ancho cefálico 0.943–0.992 mm (0.966 ± 0.016 mm), ancho del pronoto 0.564–0.576 mm (0.575 ± 0.007 mm), ancho gular 0.27–0.314 mm (0.284 ± 0.021 mm) y longitud de la tibia posterior 0.756–0.816 mm (0.785 ± 0.025 mm).",
+     "src": [
+      "S0845"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0554",
    "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
    "url": "https://zenodo.org/api/records/16462997"
+  },
+  {
+   "id": "S0845",
+   "citation": "Effowe, T. Q., Kasseney, B. D., Ndiaye, A. B., & Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841.",
+   "url": "https://doi.org/10.3390/insects13090841"
   }
  ]
 }

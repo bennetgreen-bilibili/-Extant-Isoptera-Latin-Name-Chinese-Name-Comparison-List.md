@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "大兵蚁记述与量度",
+   "heading_en": "Description and measurements of the major soldier",
+   "heading_es": "Descripción y medidas del soldado mayor",
+   "paragraphs": [
+    {
+     "text": "根据 Gathorne-Hardy（2001）研究，该文首次记述了印度锡兰白蚁（<i>Ceylonitermes indicola</i>）的大兵蚁，标本采自印度尼西亚苏门答腊勒塞生态系统（分藏于茂物动物博物馆、赛阿库拉大学与伦敦自然历史博物馆）。大兵蚁头壳、触角及前胸背板红黄至黄红色，头壳光滑有光泽、仅具极疏刚毛，背面观两侧平直并向前收窄；鼻突短于触角后头壳，大部分区段两侧平行，顶端边缘环生 4 根粗大刚毛；触角 13 节。量度（来自 2 地点的 14 头标本）：头长 1.711–1.968 mm（均值 1.817 mm），头宽 1.05–1.384 mm（均值 1.21 mm），鼻突长 0.397–0.63 mm（均值 0.51 mm），鼻头比 0.302–0.513，后胫节长 1.014–1.17 mm。",
+     "text_en": "According to Gathorne-Hardy (2001), the major soldier of <i>Ceylonitermes indicola</i> is described for the first time from specimens collected in the Leuser Ecosystem, Sumatra, Indonesia (deposited in Bogor Zoological Museum, Syiah Kuala University, and the Natural History Museum, London). The head capsule, antennae, and pronotum are reddish yellow to yellowish red; the head capsule is smooth, shiny, with very sparse setae, and straight sides converging anteriorly; the nasus is shorter than the head behind the antennae, parallel-sided for most of its length, with 4 large setae around the tip rim; antennae have 13 articles. Measurements (14 specimens from 2 sites): head length 1.711–1.968 mm (mean 1.817 mm), head width 1.05–1.384 mm (mean 1.21 mm), rostrum length 0.397–0.63 mm (mean 0.51 mm), rostrum:head ratio 0.302–0.513, hind tibia length 1.014–1.17 mm.",
+     "text_es": "Según Gathorne-Hardy (2001), el soldado mayor de <i>Ceylonitermes indicola</i> se describe por primera vez a partir de ejemplares recolectados en el ecosistema Leuser, Sumatra, Indonesia (depositados en el Museo Zoológico de Bogor, la Universidad Syiah Kuala y el Museo de Historia Natural de Londres). La cápsula cefálica, las antenas y el pronoto son de color amarillo rojizo a rojo amarillento; la cápsula cefálica es lisa, brillante, con sedas muy escasas y lados rectos que convergen hacia adelante; el naso es más corto que la cabeza detrás de las antenas, de lados paralelos en casi toda su longitud y con 4 sedas grandes alrededor del borde apical; las antenas tienen 13 artículos. Medidas (14 ejemplares de 2 sitios): longitud cefálica 1,711–1,968 mm (media 1,817 mm), anchura cefálica 1,05–1,384 mm (media 1,21 mm), longitud del rostro 0,397–0,63 mm (media 0,51 mm), relación rostro:cabeza 0,302–0,513 y longitud de la tibia posterior 1,014–1,17 mm.",
+     "src": [
+      "S0232"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0232",
+   "citation": "Gathorne-Hardy, F. J. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506.",
+   "url": "https://doi.org/10.1080/002229301317067647"
+  }
+ ]
+}

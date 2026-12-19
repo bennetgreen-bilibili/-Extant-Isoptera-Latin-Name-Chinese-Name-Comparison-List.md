@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "印度喀拉拉邦新记录与形态特征",
+   "heading_en": "New record from Kerala and morphological characters",
+   "heading_es": "Nuevo registro en Kerala y caracteres morfológicos",
+   "paragraphs": [
+    {
+     "text": "根据 Anushya 与 Swaran（2024）研究，印度特有种巴尔万特异白蚁（<i>Heterotermes balwanti</i>）首次记录于印度喀拉拉邦（卡萨拉戈德县 Mavilakadappuram 海岸生境，12.19170°N、75.12430°E，编号 ZSI/WGRC/I.R.-INV.26917；Valiyaparamba 海岸生境，12.13940°N、75.14490°E，编号 KU/PNRC/ZL/520）。该研究当时将本种置于鼻白蚁科（<i>Rhinotermitidae</i>）广义下的异白蚁亚科，本站现置于异白蚁科（<i>Heterotermitidae</i>）。此前该种已知分布于奥里萨邦、卡纳塔克邦（达尔瓦德）与果阿邦。",
+     "text_en": "According to Anushya and Swaran (2024), the Indian endemic <i>Heterotermes balwanti</i> is recorded for the first time from Kerala, India, based on colonies collected in coastal habitats in Kasargod District: Mavilakadappuram (12.19170°N, 75.12430°E; ZSI/WGRC/I.R.-INV.26917) and Valiyaparamba (12.13940°N, 75.14490°E; KU/PNRC/ZL/520). The study followed the older placement in Rhinotermitidae (Heterotermitinae), whereas this site places it in Heterotermitidae. Earlier Indian records covered Odisha, Karnataka (Dharwar), and Goa.",
+     "text_es": "Según Anushya y Swaran (2024), la especie endémica de la India <i>Heterotermes balwanti</i> se registra por primera vez en Kerala, a partir de colonias recolectadas en hábitats costeros del distrito de Kasargod: Mavilakadappuram (12.19170°N, 75.12430°E; ZSI/WGRC/I.R.-INV.26917) y Valiyaparamba (12.13940°N, 75.14490°E; KU/PNRC/ZL/520). El estudio siguió la clasificación anterior en Rhinotermitidae (Heterotermitinae), mientras que este sitio la ubica en Heterotermitidae. Los registros previos en la India abarcaban Odisha, Karnataka (Dharwar) y Goa.",
+     "src": [
+      "S0853"
+     ]
+    },
+    {
+     "text": "根据 Anushya 与 Swaran（2024）研究，巴尔万特异白蚁（<i>Heterotermes balwanti</i>）兵蚁头壳乳白至黄褐色、亚长方形，触角 12–14 节（第 3 节长于第 4 节），上颚深褐色、细长军刀状；4 头兵蚁量度（mm）为：体长 3.4–4.2、至上颚基部头长 1.00–1.15、头最大宽 0.71–0.76、上颚长 0.84、后颏长 0.74、前胸背板宽 0.52。该种属第 I 取食群，在当地海岸平原取食干燥椰子木上的泥被隧道内枯木，形态上与马拉巴尔异白蚁（<i>Heterotermes malabaricus</i>）相似，但体型更小、上颚更长。",
+     "text_en": "According to Anushya and Swaran (2024), soldiers of <i>Heterotermes balwanti</i> have a creamy white to yellowish-brown subrectangular head capsule, 12–14-segmented antennae (segment 3 longer than 4), and dark brown, thin, sabre-shaped mandibles. Measurements of four soldiers (mm) are: total body length 3.4–4.2, head length to base of mandibles 1.00–1.15, maximum head width 0.71–0.76, mandible length 0.84, postmentum length 0.74, and pronotum width 0.52. Classified in feeding group I, it was found on coastal plains feeding on dead wood inside mud tunnels on dried <i>Cocos nucifera</i> wood; it resembles <i>Heterotermes malabaricus</i> but differs by its smaller size and longer mandibles.",
+     "text_es": "Según Anushya y Swaran (2024), los soldados de <i>Heterotermes balwanti</i> presentan cápsula cefálica subrectangular de color blanco crema a pardo amarillento, antenas de 12–14 segmentos (segmento 3 más largo que el 4) y mandíbulas pardo oscuras, delgadas y en forma de sable. Las medidas de cuatro soldados (mm) son: longitud corporal total 3.4–4.2, longitud cefálica hasta la base mandibular 1.00–1.15, anchura máxima cefálica 0.71–0.76, longitud mandibular 0.84, longitud del postmentón 0.74 y anchura del pronoto 0.52. Pertenece al grupo trófico I y fue observada en llanuras costeras alimentándose de madera muerta dentro de túneles de barro sobre madera seca de <i>Cocos nucifera</i>; se asemeja a <i>Heterotermes malabaricus</i>, pero difiere por su menor tamaño y mandíbulas más largas.",
+     "src": [
+      "S0853"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0853",
+   "citation": "Anushya, A. V., & Swaran, P. R. 2024. New records of termite species (Blattodea: Rhinotermitidae, Termitidae) from southern India. Journal of Threatened Taxa 16(9): 25913–25919.",
+   "url": "https://doi.org/10.11609/jott.8069.16.9.25913-25919"
+  }
+ ]
+}

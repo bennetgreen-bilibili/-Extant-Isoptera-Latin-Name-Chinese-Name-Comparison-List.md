@@ -2,12 +2,39 @@
   "genus_id": "phoxotermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "unencoded",
-  "sources": [],
+  "status": "partial",
+  "sources": [
+    "S0841"
+  ],
   "notes": {
-    "zh-CN": "站内尚缺属级形态描述，待补录文献后编码。",
-    "en": "Genus-level morphological description pending source curation.",
-    "es": "Descripción morfológica de género pendiente de documentación."
+    "zh-CN": "兵蚁头矩形两侧平行，具圆锥额突，上颚具中齿；工蚁端齿长于第 1 缘齿，前胫中度膨大，肠瓣具宽梳状刺，无混合段。",
+    "en": "Soldier head rectangular parallel-sided, conical frontal process, mandibles with median tooth; worker apical > M1, moderately inflated fore tibia, broad comb-like valve spines, no mixed segment.",
+    "es": "Soldado con cabeza rectangular de lados paralelos, proceso frontal cónico, mandíbulas con diente mediano; obrera apical > M1, tibia anterior moderadamente engrosada, espinas en peine, sin segmento mixto."
   },
-  "traits": {}
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "w_fore_tibia": [
+      "moderately_inflated"
+    ],
+    "w_mandible_apical": [
+      "long"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_mixed_segment": [
+      "simple_transverse"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "s_mandible_teeth": [
+      "single_tooth"
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
+    ]
+  }
 }

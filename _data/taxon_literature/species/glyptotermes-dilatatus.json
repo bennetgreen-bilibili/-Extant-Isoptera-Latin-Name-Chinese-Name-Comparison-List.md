@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分类沿革、分布与为害",
+   "heading_en": "Taxonomic history, distribution, and pest status",
+   "heading_es": "Historia taxonómica, distribución e importancia como plaga",
+   "paragraphs": [
+    {
+     "text": "根据 Chhotani（1975）研究，延伸树白蚁（<i>Glyptotermes dilatatus</i>）是印度区最早描述的树白蚁属（<i>Glyptotermes</i>）种类，由 Bugnion 与 Popoff（1910）以旧组合 <i>Calotermes dilatatus</i> 描述自锡兰（斯里兰卡）安巴朗戈达（Ambalangoda）。该种仅分布于锡兰，是当地茶树的重要害虫；以往印度马德拉斯的单一记录（Rattan Lal 与 Menon，1953）实为依据 Rau（1936）所述一种近缘未定名种，故不应视为延伸树白蚁（<i>Glyptotermes dilatatus</i>）的分布记录。",
+     "text_en": "According to Chhotani (1975), <i>Glyptotermes dilatatus</i> was the first species of <i>Glyptotermes</i> described from the Indian region, originally named as the old combination <i>Calotermes dilatatus</i> by Bugnion and Popoff (1910) from Ambalangoda, Ceylon (Sri Lanka). It is confined to Ceylon, where it is a serious pest of tea; the single Indian record from Madras (Rattan Lal and Menon, 1953) was based on Rau (1936), who referred to an undescribed species near <i>Glyptotermes dilatatus</i>.",
+     "text_es": "Según Chhotani (1975), <i>Glyptotermes dilatatus</i> fue la primera especie de <i>Glyptotermes</i> descrita de la región india, originalmente bajo la combinación antigua <i>Calotermes dilatatus</i> por Bugnion y Popoff (1910) de Ambalangoda, Ceilán (Sri Lanka). Está restringida a Ceilán, donde constituye una plaga grave del té; el único registro indio de Madrás (Rattan Lal y Menon, 1953) se basó en Rau (1936), quien se refería a una especie no descrita cercana a <i>Glyptotermes dilatatus</i>.",
+     "src": [
+      "S0699"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态描述与与锡兰树白蚁的区分",
+   "heading_en": "Morphology and distinction from Glyptotermes ceylonicus",
+   "heading_es": "Morfología y distinción respecto a Glyptotermes ceylonicus",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1913）研究，该文当时以 <i>Calotermes</i>（<i>Glyptotermes</i>）<i>dilatatus</i> 的组合重描述延伸树白蚁（<i>Glyptotermes dilatatus</i>，本站现置于木白蚁科（Kalotermitidae）树白蚁属（<i>Glyptotermes</i>））。其兵蚁体长约 6 mm，头部近圆筒形，额部急剧下倾、中央强凹陷成二叶状且侧瘤略尖，上唇仅及合并上颚的前 1/3，上颚相对较长而粗壮，触角 12（–13）节。作者同时在锡兰树白蚁（<i>Glyptotermes ceylonicus</i>）的异名附注中澄清，延伸树白蚁（<i>Glyptotermes dilatatus</i>）与锡兰树白蚁（<i>Glyptotermes ceylonicus</i>）虽亲缘相近，但兵蚁与成虫特征均表明二者为独立物种。",
+     "text_en": "According to Holmgren (1913), <i>Glyptotermes dilatatus</i> (then placed as <i>Calotermes</i> (<i>Glyptotermes</i>) <i>dilatatus</i>) has a soldier approximately 6 mm long, with a nearly cylindrical head, a steeply sloping frons deeply depressed medially into two lobes with somewhat pointed lateral tubercles, a labrum reaching only the first third of the closed mandibles, relatively long and stout mandibles, and 12–13-segmented antennae. In the synonymic note under <i>Glyptotermes ceylonicus</i>, Holmgren clarified that although closely related, <i>Glyptotermes dilatatus</i> and <i>Glyptotermes ceylonicus</i> are distinct species.",
+     "text_es": "Según Holmgren (1913), el soldado de <i>Glyptotermes dilatatus</i> (ubicada entonces como <i>Calotermes</i> (<i>Glyptotermes</i>) <i>dilatatus</i>) mide unos 6 mm, tiene cabeza casi cilíndrica, frente fuertemente inclinada y muy deprimida en el centro en dos lóbulos con tubérculos laterales algo puntiagudos, labro que alcanza solo el primer tercio de las mandíbulas cerradas, mandíbulas relativamente largas y robustas, y antenas de 12–13 segmentos. En la nota sinonímica bajo <i>Glyptotermes ceylonicus</i>, Holmgren aclaró que, pese a su estrecho parentesco, <i>Glyptotermes dilatatus</i> y <i>Glyptotermes ceylonicus</i> son especies distintas.",
+     "src": [
+      "S0089"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0699",
+   "citation": "Chhotani, O. B. 1975. Revision of the genus Glyptotermes Froggatt (Kalotermitidae, Isoptera, Insecta) from the Indian region. Records of the Zoological Survey of India, 68: 109–159.",
+   "url": "https://archive.org/details/rzsi-161436-111216"
+  },
+  {
+   "id": "S0089",
+   "citation": "Holmgren, N. 1913. Termitenstudien 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskaps-Akademiens Handlingar 50(2): 1–276.",
+   "url": "https://archive.org/details/biostor-244353"
+  }
+ ]
+}

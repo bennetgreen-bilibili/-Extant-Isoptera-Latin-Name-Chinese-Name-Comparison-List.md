@@ -31,7 +31,42 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes snyderi",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 17 节，第 3 节小于第 4 节，第 4 节略短于第 2 节。"
+    ],
+    "color": [
+     "头红黄色，疏被刚毛；",
+     "上颚暗红褐色，基部红黄。"
+    ],
+    "mandibles": [
+     "上颚闭合时上唇不及左上颚齿，外半具长刚毛。"
+    ],
+    "measurements": [
+     "量度（mm）：头长 2.90–3.00，头宽 1.45–1.51，前胸背板长 0.67、宽 1.20，后足胫节长 1.28–1.35，左上颚长 0.97–1.03。"
+    ],
+    "pilosity": [
+     "头红黄色，疏被刚毛；"
+    ],
+    "pronotum": [
+     "前胸背板前缘凹缺。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes snyderi",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
+   "id": "S0747",
+   "locator": "p. 466, Termes (Termes) snyderi Emerson"
+  },
+  "status": "ok",
+  "zh": "斯奈德土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-snyderi/",
  "rank": "species",
  "subspecies": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "巢穴结构观察",
+   "heading_en": "Nest structure observation",
+   "heading_es": "Observación sobre la estructura del nido",
+   "paragraphs": [
+    {
+     "text": "根据 Cancello（1987）研究，作者针对先前 Araújo（1970）认为多毛巨鼻白蚁（<i>Cyranotermes timuassu</i>）模式巢群寄居于前角白蚁属（<i>Procornitermes</i>）中阿劳若前角白蚁（<i>Procornitermes araujoi</i>）建造的具明显内室（endoecie）蚁丘中的推断提出异议，指出其本人采集到的阿劳若前角白蚁（<i>Procornitermes araujoi</i>）巢穴并无明显分化的内室，且 Egler（1985）亦表明该种不建造具分化核心的巢穴。",
+     "text_en": "According to Cancello (1987), contrary to Araújo's (1970) suggestion that the type colony of <i>Cyranotermes timuassu</i> occupied a nest with a distinct endoecie built by <i>Procornitermes araujoi</i>, Cancello collected <i>Procornitermes araujoi</i> in a nest without a distinct endoecie, noting also that Egler (1985) reported this species does not construct nests with differentiated centers.",
+     "text_es": "Según Cancello (1987), en contra de lo sugerido por Araújo (1970) acerca de que la colonia tipo de <i>Cyranotermes timuassu</i> se instaló en un nido con endoecia diferenciada construido por <i>Procornitermes araujoi</i>, Cancello recolectó <i>Procornitermes araujoi</i> en un nido sin endoecia diferenciada, señalando además que Egler (1985) indicó que esta especie no construye nidos con centros diferenciados.",
+     "src": [
+      "S0820"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0820",
+   "citation": "Cancello, E. M. 1987. Observation on Cyranotermes Araújo, with a description of C. caete, new species. (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia, 36(21): 251–255.",
+   "url": "https://www.revistas.usp.br/paz/article/download/211474/193737"
   }
  ]
 }

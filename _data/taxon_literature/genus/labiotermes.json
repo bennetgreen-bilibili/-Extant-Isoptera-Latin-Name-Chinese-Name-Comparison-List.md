@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级修订与肠道共生体",
@@ -38,6 +38,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革与物种组成",
+   "heading_en": "Taxonomic history and species composition",
+   "heading_es": "Historia taxonómica y composición de especies",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson 与 Banks（1965）研究，厚唇白蚁属（<i>Labiotermes</i>）最早由 Holmgren（1912）作为亚属设立，Sjöstedt（1926）提升为属，模式种为细唇厚唇白蚁（<i>Labiotermes labralis</i>）。该研究当时将厚唇白蚁属（<i>Labiotermes</i>）置于白蚁科（Termitidae）象白蚁亚科（Nasutitermitinae）基部分支，本站现置于聚白蚁亚科（Syntermitinae）。1965 年修订时该属共承认 4 种：细唇厚唇白蚁（<i>Labiotermes labralis</i>）、长唇厚唇白蚁（<i>Labiotermes longilabius</i>），以及新描述的短唇厚唇白蚁（<i>Labiotermes brevilabius</i>）和毛头厚唇白蚁（<i>Labiotermes pelliceus</i>）。",
+     "text_en": "According to Emerson and Banks (1965), <i>Labiotermes</i> was originally established as a subgenus by Holmgren (1912) and elevated to generic rank by Sjöstedt (1926), with <i>Labiotermes labralis</i> as the type species. That study placed <i>Labiotermes</i> near the base of the subfamily Nasutitermitinae in the family Termitidae, whereas this site currently places it in Syntermitinae. The 1965 revision recognized four species: <i>Labiotermes labralis</i>, <i>Labiotermes longilabius</i>, and the newly described <i>Labiotermes brevilabius</i> and <i>Labiotermes pelliceus</i>.",
+     "text_es": "Según Emerson y Banks (1965), <i>Labiotermes</i> fue establecido originalmente como subgénero por Holmgren (1912) y elevado a género por Sjöstedt (1926), con <i>Labiotermes labralis</i> como especie tipo. Dicho estudio ubicó a <i>Labiotermes</i> cerca de la base de Nasutitermitinae (Termitidae), mientras que este sitio lo sitúa actualmente en Syntermitinae. La revisión de 1965 reconoció cuatro especies: <i>Labiotermes labralis</i>, <i>Labiotermes longilabius</i> y las especies recién descritas <i>Labiotermes brevilabius</i> y <i>Labiotermes pelliceus</i>.",
+     "src": [
+      "S0668"
+     ]
+    },
+    {
+     "text": "根据 Emerson 与 Banks（1965）研究，厚唇白蚁属（<i>Labiotermes</i>）兵蚁以显著增大的上唇为特征，有翅成虫—工蚁上颚具相对较大的端齿，左上颚第一（与第二愈合）缘齿和第三缘齿之间的切缘呈波浪状，这些特征使其与戟白蚁属（<i>Armitermes</i>）等近缘类群相似。",
+     "text_en": "According to Emerson and Banks (1965), soldiers of <i>Labiotermes</i> are characterized by an enlarged labrum, while the imago-worker mandibles have a relatively large apical tooth and an undulating cutting edge on the left mandible between the first (plus fused second) marginal tooth and the third marginal tooth, resembling related genera such as <i>Armitermes</i>.",
+     "text_es": "Según Emerson y Banks (1965), los soldados de <i>Labiotermes</i> se caracterizan por el labro agrandado, mientras que las mandíbulas de imagos y obreros presentan un diente apical relativamente grande y un borde cortante ondulado en la mandíbula izquierda entre el primer diente marginal (fusionado con el segundo) y el tercer diente marginal, semejándose a géneros afines como <i>Armitermes</i>.",
+     "src": [
+      "S0668"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -54,6 +77,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0668",
+   "citation": "Emerson, A. E., & Banks, F. A. 1965. The Neotropical genus Labiotermes (Holmgren): its phylogeny, distribution, and ecology (Isoptera, Termitidae, Nasutitermitinae). American Museum Novitates, 2208: 1–33.",
+   "url": "https://hdl.handle.net/2246/3321"
   }
  ],
  "originals": []

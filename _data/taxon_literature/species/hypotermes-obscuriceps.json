@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分类沿革与南印度标本记录",
+   "heading_en": "Taxonomic history and southern Indian records",
+   "heading_es": "Historia taxonómica y registros en el sur de la India",
+   "paragraphs": [
+    {
+     "text": "根据 Bose（1984）研究，暗头地白蚁（<i>Hypotermes obscuriceps</i>）由 Wasmann（1902）描述，原始模式产地为斯里兰卡 Trincomali 和 Bandrawella（Chatterjee 与 Thakur，1963 年将模式产地限定为 Trincomali），Snyder（1949）曾将其置于土白蚁属（<i>Odontotermes</i>）的 <i>Hypotermes</i> 亚属下。Bose（1984）记录了采自印度泰米尔纳德邦（Tambram、Top Slip、Mumdamthorai Tiger Sanctuary，多见于树干泥被下、牛粪下及土壤中）和卡纳塔克邦（Mercara 保护林石下及 Mysore–Mercara 沿线）的标本。",
+     "text_en": "According to Bose (1984), <i>Hypotermes obscuriceps</i> was described by Wasmann (1902) from Trincomali and Bandrawella in Sri Lanka (restricted to Trincomali by Chatterjee and Thakur, 1963), and was formerly placed under <i>Odontotermes</i> (subgenus <i>Hypotermes</i>) by Snyder (1949). Bose (1984) recorded southern Indian material from Tamil Nadu (Tambram, Top Slip, and Mumdamthorai Tiger Sanctuary, taken under earthen sheathing on tree stems, under cow dung, and in soil) and Karnataka (Mercara Reserve Forest under stone, and Anekad Forest Range along the Mysore–Mercara Road).",
+     "text_es": "Según Bose (1984), <i>Hypotermes obscuriceps</i> fue descrita por Wasmann (1902) de Trincomali y Bandrawella en Sri Lanka (restringida a Trincomali por Chatterjee y Thakur, 1963), y anteriormente incluida en <i>Odontotermes</i> (subgénero <i>Hypotermes</i>) por Snyder (1949). Bose (1984) registró material del sur de la India en Tamil Nadu (Tambram, Top Slip y Mumdamthorai Tiger Sanctuary, bajo costras de tierra en troncos, bajo estiércol bovino y en el suelo) y Karnataka (Mercara Reserve Forest bajo piedra y Anekad Forest Range en la carretera Mysore–Mercara).",
+     "src": [
+      "S0735"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0735",
+   "citation": "Bose, G. 1984. Termite fauna of southern India. Records of the Zoological Survey of India, Occasional Paper No. 49: 1–270.",
+   "url": "https://archive.org/details/dli.zoological.occpapers.049"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "澳大利亚的种与检索表",
@@ -130,6 +130,74 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新热带区物种数更新",
+   "heading_en": "Neotropical species tally update",
+   "heading_es": "Actualización del recuento de especies neotropicales",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn（2021）研究，堆砂白蚁属（<i>Cryptotermes</i>）是全球第三大多样化的木白蚁科（<i>Kalotermitidae</i>）属，新热带区多样性最高；排除存疑的旧记录后，随着骆驼堆砂白蚁（<i>Cryptotermes camelus</i>）的描述，新热带区现存堆砂白蚁属（<i>Cryptotermes</i>）共包含 30 个特有种与 3 个外来种（其中南美大陆记录 14 种，含 10 个特有种级补充与 3 个外来种及 1 个存疑名）。",
+     "text_en": "According to Scheffrahn (2021), <i>Cryptotermes</i> is the third most diverse kalotermitid genus worldwide, with its highest diversity in the Neotropics. Excluding doubtful earlier records, the description of <i>Cryptotermes camelus</i> brings the extant Neotropical fauna to 30 endemic and three exotic species.",
+     "text_es": "Según Scheffrahn (2021), <i>Cryptotermes</i> es el tercer género más diverso de Kalotermitidae a nivel mundial, con su mayor diversidad en el Neotrópico. Excluyendo registros previos dudosos, la descripción de <i>Cryptotermes camelus</i> eleva la fauna neotropical actual a 30 especies endémicas y tres exóticas.",
+     "src": [
+      "S0855"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新热带区与墨西哥物种概况",
+   "heading_en": "Neotropical and Mexican species overview",
+   "heading_es": "Panorama de las especies neotropicales y mexicanas",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 等（1998）研究，当时全球泛热带分布的堆砂白蚁属（<i>Cryptotermes</i>）约含 50 种现生种，其中新热带区此前已知 14 种（随陡额堆砂白蚁（<i>Cryptotermes abruptus</i>）的发表增至 15 种）。墨西哥此前仅记录 3 种：引入害虫麻头堆砂白蚁（<i>Cryptotermes brevis</i>）以及本土种简单堆砂白蚁（<i>Cryptotermes fatulus</i>）与长颈堆砂白蚁（<i>Cryptotermes longicollis</i>）。",
+     "text_en": "According to Scheffrahn et al. (1998), the tropicopolitan genus <i>Cryptotermes</i> then comprised nearly 50 living species worldwide, including 14 previously known from the Neotropical Region (rising to 15 with <i>Cryptotermes abruptus</i>). Only 3 species had previously been recorded from Mexico: the introduced pest <i>Cryptotermes brevis</i> and the native species <i>Cryptotermes fatulus</i> and <i>Cryptotermes longicollis</i>.",
+     "text_es": "Según Scheffrahn et al. (1998), el género tropicopolita <i>Cryptotermes</i> comprendía entonces cerca de 50 especies vivientes en todo el mundo, incluidas 14 conocidas previamente de la Región Neotropical (que aumentaron a 15 con <i>Cryptotermes abruptus</i>). En México solo se habían registrado anteriormente 3 especies: la plaga introducida <i>Cryptotermes brevis</i> y las especies nativas <i>Cryptotermes fatulus</i> y <i>Cryptotermes longicollis</i>.",
+     "src": [
+      "S0885"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "西印度群岛修订与属内位置",
+   "heading_en": "West Indies revision and generic standing",
+   "heading_es": "Revisión de las Indias Occidentales y posición genérica",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 与 Křeček（1999）研究，堆砂白蚁属（<i>Cryptotermes</i>）是木白蚁科（Kalotermitidae）中继新白蚁属（<i>Neotermes</i>）与树白蚁属（<i>Glyptotermes</i>）之后的第三大属，模式种为凹额堆砂白蚁（<i>Cryptotermes cavifrons</i>）。Krishna（1961）在修订木白蚁科（Kalotermitidae）时，将此前被 Snyder（1949）等归入前砂白蚁属（<i>Procryptotermes</i>）的若干种转入堆砂白蚁属（<i>Cryptotermes</i>）。基于约 800 份西印度群岛、佛罗里达和古巴巢群标本，Scheffrahn 与 Křeček（1999）在西印度群岛记录了 17 个本土种（含 12 个新种及 5 个重描述种）和 4 个非本土种：麻头堆砂白蚁（<i>Cryptotermes brevis</i>）、截头堆砂白蚁（<i>Cryptotermes domesticus</i>，但西印度群岛的记录未能确认）、长颚堆砂白蚁（<i>Cryptotermes dudleyi</i>）和叶额堆砂白蚁（<i>Cryptotermes havilandi</i>）。",
+     "text_en": "According to Scheffrahn and Křeček (1999), <i>Cryptotermes</i> is the third largest genus in Kalotermitidae after <i>Neotermes</i> and <i>Glyptotermes</i>, with <i>Cryptotermes cavifrons</i> as its type species. In revising Kalotermitidae, Krishna (1961) transferred several species previously assigned to <i>Procryptotermes</i> by Snyder (1949) and others into <i>Cryptotermes</i>. Based on about 800 nest series from the West Indies, Florida, and Cuba, Scheffrahn and Křeček (1999) documented 17 indigenous species (12 new and five redescribed) and four non-indigenous species in the West Indies: <i>Cryptotermes brevis</i>, <i>Cryptotermes domesticus</i> (reports from the West Indies could not be confirmed), <i>Cryptotermes dudleyi</i>, and <i>Cryptotermes havilandi</i>.",
+     "text_es": "Según Scheffrahn y Křeček (1999), <i>Cryptotermes</i> es el tercer género más grande de Kalotermitidae después de <i>Neotermes</i> y <i>Glyptotermes</i>, con <i>Cryptotermes cavifrons</i> como especie tipo. Al revisar Kalotermitidae, Krishna (1961) transfirió a <i>Cryptotermes</i> varias especies previamente asignadas a <i>Procryptotermes</i> por Snyder (1949) y otros autores. A partir de unas 800 series de colonias de las Indias Occidentales, Florida y Cuba, Scheffrahn y Křeček (1999) documentaron 17 especies indígenas (12 nuevas y cinco redescritas) y cuatro especies no indígenas en las Indias Occidentales: <i>Cryptotermes brevis</i>, <i>Cryptotermes domesticus</i> (cuyos registros en la región no pudieron confirmarse), <i>Cryptotermes dudleyi</i> y <i>Cryptotermes havilandi</i>.",
+     "src": [
+      "S0703"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "属级修订与形态计量研究",
+   "heading_en": "Generic revision and biometric study",
+   "heading_es": "Revisión genérica y estudio biométrico",
+   "paragraphs": [
+    {
+     "text": "根据 Bacchus（1987）研究，堆砂白蚁属（<i>Cryptotermes</i>）属于木白蚁科（Kalotermitidae），是全球经济重要性最高的干木白蚁类群。该修订共承认 43 个物种（含 12 个澳大利亚特有种），描述了 5 个新种，将孟加拉堆砂白蚁（<i>Cryptotermes bengalensis</i>）和诺代堆砂白蚁（<i>Cryptotermes naudei</i>）从异名中恢复为有效种，并将 1 个名称归为次异名。",
+     "text_en": "According to Bacchus (1987), the genus <i>Cryptotermes</i> (family Kalotermitidae) is the most economically important group of drywood termites. The revision recognized 43 species worldwide (including 12 endemic Australian species), described five new species, reinstated <i>Cryptotermes bengalensis</i> and <i>Cryptotermes naudei</i> from synonymy, and placed one name as a junior synonym.",
+     "text_es": "Según Bacchus (1987), el género <i>Cryptotermes</i> (familia Kalotermitidae) es el grupo de termitas de madera seca de mayor importancia económica. La revisión reconoció 43 especies a escala mundial (incluidas 12 endémicas de Australia), describió cinco especies nuevas, rehabilitó a <i>Cryptotermes bengalensis</i> y <i>Cryptotermes naudei</i> desde la sinonimia y consideró un nombre como sinónimo menor.",
+     "src": [
+      "S0724"
+     ]
+    },
+    {
+     "text": "根据 Bacchus（1987）研究，堆砂白蚁属（<i>Cryptotermes</i>）兵蚁头部具典型的塞头状（phragmotic）构造，前额与头顶之间常具明显的额脊，触角窝前上方和前下方各有一对角状突起（额角与颊角），触角 11–15 节，胫节端距式 3:3:3，跗节 4 节。作者采用主成分分析、典范变量分析和聚类分析对 24 种有翅成虫（268 头、16 项性状）、24 种兵蚁（354 头、18 项性状）和 11 种有翅若虫 2 期（131 头、21 项性状）进行研究，结果表明堆砂白蚁属（<i>Cryptotermes</i>）在形态上总体均一，没有证据支持将其中任何成员拆分独立成属。",
+     "text_en": "According to Bacchus (1987), soldiers of <i>Cryptotermes</i> have a phragmotic head capsule, typically with a thick frontal ridge between frons and vertex, two pairs of horn-like projections (frontal and genal horns), 11–15 antennal segments, tibial spurs 3:3:3, and four-jointed tarsi. Using principal component analysis, canonical variate analysis, and cluster analysis on imagoes (24 species, 268 individuals, 16 characters), soldiers (24 species, 354 individuals, 18 characters), and alate nymph 2 (11 species, 131 individuals, 21 characters), the study found no convincing basis to split the genus, supporting it as homogeneous.",
+     "text_es": "Según Bacchus (1987), los soldados de <i>Cryptotermes</i> poseen una cápsula cefálica fragmótica, normalmente con una cresta frontal gruesa entre la frente y el vértice, dos pares de proyecciones en forma de cuerno (cuernos frontales y genales), antenas de 11–15 artejos, espolones tibiales 3:3:3 y tarsos de cuatro artejos. Mediante análisis de componentes principales, variables canónicas y conglomerados sobre imagos (24 especies, 268 individuos, 16 caracteres), soldados (24 especies, 354 individuos, 18 caracteres) y ninfas aladas 2 (11 especies, 131 individuos, 21 caracteres), el estudio halló que el género es homogéneo y no justifica segregar ninguno de sus integrantes.",
+     "src": [
+      "S0724"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -141,6 +209,26 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0855",
+   "citation": "Scheffrahn, R. H. 2021. Cryptotermes camelus (Isoptera: Kalotermitidae), a new drywood termite species from the Bolivian Chaco. Zootaxa 4938(1): 145–147.",
+   "url": "https://doi.org/10.11646/zootaxa.4938.1.9"
+  },
+  {
+   "id": "S0885",
+   "citation": "Scheffrahn, R. H., Křeček, J., Chase, J. A., & Su, N.-Y. 1998. Cryptotermes abruptus, a new drywood termite (Isoptera: Kalotermitidae) from southeastern Mexico. Florida Entomologist 81(2): 188–193.",
+   "url": "https://doi.org/10.2307/3496085"
+  },
+  {
+   "id": "S0703",
+   "citation": "Scheffrahn, R. H., & Křeček, J. 1999. Termites of the genus Cryptotermes Banks (Isoptera: Kalotermitidae) from the West Indies. Insecta Mundi, 13(3–4): 111–171.",
+   "url": "https://digitalcommons.unl.edu/insectamundi/333"
+  },
+  {
+   "id": "S0724",
+   "citation": "Bacchus, S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7. London: Tropical Development and Research Institute.",
+   "url": ""
   }
  ],
  "originals": []

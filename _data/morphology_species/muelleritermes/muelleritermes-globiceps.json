@@ -1,0 +1,17 @@
+{
+  "zh_name": "球头米勒白蚁",
+  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 8547321）整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0908",
+      "citation": "Cancello E. M., Oliveira D. E. & Rocha M. M. 2014. Muelleritermes: A new termite genus with two species from Brazil. Zootaxa.",
+      "locator": "GBIF 8547321"
+    }
+  ],
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "大兵蚁：头囊宽而圆，无缢缩；侧视轮廓均匀，后部不高于前部；鼻突略呈圆锥形，窄于 M. fritzi。触角 13 节，第 4 节最小，第 5–12 节近等长。触角窝后可见数个退化小眼。头淡黄至橙黄色，鼻突始终较暗。"
+    }
+  ]
+}

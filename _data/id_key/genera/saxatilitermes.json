@@ -1,0 +1,29 @@
+{
+  "genus_id": "saxatilitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "termitinae",
+  "status": "partial",
+  "sources": [
+    "S0080"
+  ],
+  "notes": {
+    "zh-CN": "单型属；兵蚁额突很长，侧突发达锐尖，上颚背腹向强弯、侧扁，触角 14 节，胫距 2:2:2。",
+    "en": "Monotypic; soldier frontal process very long, sharp lateral projections, mandibles strongly curved dorsoventrally and compressed, 14 antennal segments, spurs 2:2:2.",
+    "es": "Monotípico; soldado con proceso frontal muy largo, proyecciones laterales agudas, mandíbulas comprimidas y muy curvadas dorsoventralmente, 14 artejos, espolones 2:2:2."
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "present"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  }
+}

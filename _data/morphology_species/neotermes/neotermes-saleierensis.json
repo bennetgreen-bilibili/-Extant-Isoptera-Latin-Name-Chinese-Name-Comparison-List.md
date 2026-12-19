@@ -1,0 +1,21 @@
+{
+  "zh_name": "萨莱尔新白蚁",
+  "note": "据 Kemner (1932) 原始描述改写，原文德文；OCR 表格量度数字模糊处已省略，仅保留清晰文字特征。",
+  "sources": [
+    {
+      "id": "S0601",
+      "citation": "Kemner N. A. 1932. Neue Termiten aus der orientalischen Region I–II. Entomologisk Tidskrift 53(2–3): 133–155.",
+      "locator": "pp. 134–135, Neotermes saleierensis n. sp."
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "仅见脱翅雌成虫（蚁后），体色红黄。"
+    },
+    {
+      "label": "兵蚁",
+      "text": "头黄褐色，前部略深。右上颚具 2 枚相距较远、以弧形缺刻分隔的齿；左上颚尖端后具 2 枚前指齿，其后具 2 枚较小齿，基部另具 1 枚略大的三角形齿。触角 13–14 节，第 3 节较第 2、4 节更长、更粗、颜色更深。前胸背板约与头等宽或略宽，矩形，前缘微凹、后缘较圆、中央微缺。头两侧长而平行，近缘于 N. greeni Desneux。"
+    }
+  ]
+}

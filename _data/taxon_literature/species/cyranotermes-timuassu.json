@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "有翅成虫的首次描述",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "栖息生境与巢穴记录",
+   "heading_en": "Habitat and nest records",
+   "heading_es": "Hábitat y registros de nidos",
+   "paragraphs": [
+    {
+     "text": "根据 Cancello（1987）研究，继 Araújo（1970）之后，多毛巨鼻白蚁（<i>Cyranotermes timuassu</i>）在巴西米纳斯吉拉斯州获得多份新标本，并在马托格罗索州的 Chapada dos Guimarães 采得 1 份标本。该种几乎总是在开阔生境（牧场、cerrado 稀树草原、campo 草地及其过渡带）中采获，仅 Mathews 采集的 1 份标本见于廊林中的角象白蚁属（<i>Cornitermes</i>）巢内；MZUSP 馆藏的第 5092 号与第 6081 号标本附有其特殊巢穴（由直径 1–2 cm 的烧瓶状小室组成）的记录。",
+     "text_en": "According to Cancello (1987), following Araújo (1970), additional samples of <i>Cyranotermes timuassu</i> were collected in Minas Gerais and one in Chapada dos Guimarães, Mato Grosso, Brazil. The species has almost always been collected in open formations (pastures, cerrado, campo, or transition zones), with only a single sample (collected by Mathews) taken from a <i>Cornitermes bequaerti</i> nest in gallery forest. MZUSP samples no. 5092 and 6081 record its peculiar nest structure of flask-like cells.",
+     "text_es": "Según Cancello (1987), tras Araújo (1970), se recolectaron muestras adicionales de <i>Cyranotermes timuassu</i> en Minas Gerais y una en Chapada dos Guimarães, Mato Grosso, Brasil. La especie ha sido capturada casi siempre en formaciones abiertas (pastizales, cerrado, campo o zonas de transición), con una sola muestra (recolectada por Mathews) hallada en un nido de <i>Cornitermes bequaerti</i> en bosque de galería. Las muestras n.º 5092 y 6081 del MZUSP documentan su peculiar nido formado por celdas en forma de frasco.",
+     "src": [
+      "S0820"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0353",
    "citation": "Rocha, M. M.; Carrijo, T. F.; Cancello, E. M. 2012. An illustrated key to the soldiers of Cyranotermes Araujo with a new species from Amazonia (Isoptera: Termitidae: Nasutitermitinae). Zootaxa.",
    "url": "https://doi.org/10.11646/zootaxa.3196.1.2"
+  },
+  {
+   "id": "S0820",
+   "citation": "Cancello, E. M. 1987. Observation on Cyranotermes Araújo, with a description of C. caete, new species. (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia, 36(21): 251–255.",
+   "url": "https://www.revistas.usp.br/paz/article/download/211474/193737"
   }
  ]
 }

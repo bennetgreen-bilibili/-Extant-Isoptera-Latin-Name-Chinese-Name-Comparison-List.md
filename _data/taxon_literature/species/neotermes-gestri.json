@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与种内变异",
+   "heading_en": "Original Description and Intraspecific Variation",
+   "heading_es": "Descripción original y variación intraespecífica",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1912）研究，盖斯特新白蚁（<i>Neotermes gestri</i>）作为新种描述，当时置于木白蚁科（旧拼写 <i>Calotermitidae</i>，本站现置于木白蚁科 <i>Kalotermitidae</i>）。模式产地为普林西比岛（B. Oeste，海拔 100–200 m）。雌性有翅成虫触角 18–20 节，体连翅长 17.5 mm，体无翅长 9.5 mm，前翅长 15.1 mm、宽 4.2 mm，后胫节长 1.70 mm；兵蚁触角 15 节，体长 11 mm，头连上颚长 6 mm，头宽 2.8 mm，上颚长 2.1 mm，后胫节长 1.88 mm。",
+     "text_en": "According to Silvestri (1912), <i>Neotermes gestri</i> was described as a new species, then listed under Calotermitidae (now placed in Kalotermitidae). The type locality is Príncipe Island (B. Oeste, 100–200 m elevation). The winged female has 18–20-segmented antennae, total length with wings 17.5 mm, body length without wings 9.5 mm, forewing length 15.1 mm and width 4.2 mm, and hind tibia length 1.70 mm; the soldier has 15-segmented antennae, body length 11 mm, head length with mandibles 6 mm, head width 2.8 mm, mandible length 2.1 mm, and hind tibia length 1.88 mm.",
+     "text_es": "Según Silvestri (1912), <i>Neotermes gestri</i> se describió como especie nueva, entonces bajo la grafía familiar Calotermitidae (actualmente en Kalotermitidae). La localidad tipo es la isla de Príncipe (B. Oeste, 100–200 m de altitud). La hembra alada posee antenas de 18–20 artejos, longitud total con alas de 17,5 mm, longitud sin alas de 9,5 mm, ala anterior de 15,1 mm de largo por 4,2 mm de ancho y tibia posterior de 1,70 mm; el soldado presenta antenas de 15 artejos, longitud corporal de 11 mm, cabeza con mandíbulas de 6 mm, ancho de la cabeza de 2,8 mm, mandíbulas de 2,1 mm y tibia posterior de 1,88 mm.",
+     "src": [
+      "S0539"
+     ]
+    },
+    {
+     "text": "根据 Silvestri（1912）研究，作者同时记述了该种在普林西比岛（Roca Infante D. Henrique，海拔 100–300 m）与圣多美岛（Vista Alegre，海拔 200–300 m；Ribeira Palma）的变异标本，其中兵蚁触角节数在 14–16 节之间变化，体型亦有差异（如 Roca Infante D. Henrique 的大兵蚁体长 12 mm、头宽 2.9 mm，小兵蚁体长 11 mm、头宽 2.4 mm）。作者指出，盖斯特新白蚁（<i>Neotermes gestri</i>）主要凭成虫和兵蚁的体型大小与喀麦隆新白蚁（<i>Neotermes camerunensis</i>）区分。",
+     "text_en": "According to Silvestri (1912), variant series of <i>Neotermes gestri</i> were also recorded from Príncipe Island (Roca Infante D. Henrique, 100–300 m) and São Tomé Island (Vista Alegre, 200–300 m; Ribeira Palma). Soldier antennal counts varied between 14 and 16 segments alongside body-size differences (for example, at Roca Infante D. Henrique, major soldiers measured 12 mm in body length and 2.9 mm in head width, while minor soldiers measured 11 mm and 2.4 mm, respectively). The author noted that <i>Neotermes gestri</i> is distinguished from <i>Neotermes camerunensis</i> chiefly by the stature of both adults and soldiers.",
+     "text_es": "Según Silvestri (1912), también se registraron series con variación morfológica de <i>Neotermes gestri</i> en la isla de Príncipe (Roca Infante D. Henrique, 100–300 m) y en Santo Tomé (Vista Alegre, 200–300 m; Ribeira Palma). El número de artejos antenales en los soldados varió entre 14 y 16, junto con diferencias de tamaño (por ejemplo, en Roca Infante D. Henrique, los soldados mayores midieron 12 mm de longitud corporal y 2,9 mm de ancho cefálico, y los menores 11 mm y 2,4 mm). El autor señaló que <i>Neotermes gestri</i> se distingue de <i>Neotermes camerunensis</i> principalmente por el tamaño de los adultos y soldados.",
+     "src": [
+      "S0539"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0539",
+   "citation": "Silvestri, F. 1912. Termiti raccolte da L. Fea alla Guinea Portoghese e alle isole S. Thomé, Annobon, Principe e Fernando Poo. Annali del Museo Civico di Storia Naturale di Genova (3) 5: 211–255.",
+   "url": "https://archive.org/details/annalidelmuseoci35muse"
+  }
+ ]
+}

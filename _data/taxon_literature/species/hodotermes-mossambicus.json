@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "婚飞时间与地点",
@@ -145,6 +145,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分布界线与习性",
+   "heading_en": "Distributional limits and habits",
+   "heading_es": "Límites de distribución y hábitos",
+   "paragraphs": [
+    {
+     "text": "根据 Kemp（1955）研究，莫桑比克草白蚁（<i>Hodotermes mossambicus</i>）在坦噶尼喀东北部具有十分明确的分布界线，是当地最干旱区域硬盘土（hard-pan soils）上的特征种类，其东界与第 3、第 4 分区（Zone 3、Zone 4）边界相符。作者仅采到大兵蚁、小兵蚁和工蚁；该种巢穴位于地下且显然很深，调查中未能定位到巢体。",
+     "text_en": "According to Kemp (1955), <i>Hodotermes mossambicus</i> showed very definite distributional limits in north-eastern Tanganyika, being characteristic of hard-pan soils in the driest part of the region, with its eastern limit following the boundaries of Zones 3 and 4. Only major and minor soldiers and workers were collected; the nest is subterranean and apparently very deep, and was not located during the survey.",
+     "text_es": "Según Kemp (1955), <i>Hodotermes mossambicus</i> presentó límites de distribución muy definidos en el noreste de Tanganica, siendo característica de los suelos de capa endurecida en la parte más seca de la región, con su límite oriental siguiendo los límites de las Zonas 3 y 4. Solo se recolectaron soldados mayores y menores y obreras; el nido es subterráneo y aparentemente muy profundo, y no pudo ser localizado durante el estudio.",
+     "src": [
+      "S0736"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -167,6 +182,11 @@
    "citation": "Silvestri, F. 1908. B. Archiptera (I.). Termitidae. Denkschriften der Medizinisch-Naturwissenschaftlichen Gesellschaft zu Jena 13: 69–82.",
    "doi": "10.5281/zenodo.16465618",
    "url": "https://zenodo.org/records/16465618"
+  },
+  {
+   "id": "S0736",
+   "citation": "Kemp, P. B. 1955. The termites of north-eastern Tanganyika: their distribution and biology. Bulletin of Entomological Research, 46: 113–135.",
+   "url": "https://archive.org/details/bulletin-of-entomological-research_1955-1956_46"
   }
  ],
  "originals": []

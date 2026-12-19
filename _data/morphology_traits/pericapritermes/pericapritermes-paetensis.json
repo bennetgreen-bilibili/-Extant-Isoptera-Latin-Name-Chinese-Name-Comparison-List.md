@@ -1,10 +1,45 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角、下唇须与上唇略浅；",
+    "触角 14 节，第 1 节极粗大，第 2 节略短于第 3 节，第 4 节最短，第 5–13 节长棒状。"
+   ],
+   "color": [
+    "头褐黄色，前部较深；",
+    "上颚暗红褐色（左颚更深）；",
+    "前胸背板深黄色，中后胸背板较浅；",
+    "腹部与足草黄色。",
+    "Y 形缝纵枝色深；"
+   ],
+   "head": [
+    "头褐黄色，前部较深；",
+    "头圆柱形，两侧向前端极微收敛，后缘圆；"
+   ],
+   "labrum": [
+    "触角、下唇须与上唇略浅；",
+    "上唇短、不对称，前部显著宽大，前缘近直，左前侧角尖锐、右前侧角钝圆。"
+   ],
+   "mandibles": [
+    "上颚不对称：右颚较短较直，末端外弯尖锐；"
+   ],
+   "postmentum": [
+    "后颏细长窄，前部显著扩大。"
+   ],
+   "pronotum": [
+    "前胸背板深黄色，中后胸背板较浅；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "pericapritermes",
  "latin": "Pericapritermes paetensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Oshima M. 1920. Philippine termites collected by R. C. McGregor, with descriptions of one new genus and nine new species. Philippine Journal of Science 17(5): 489–512.",
+  "id": "S0869",
+  "locator": "pp. 506–507, Capritermes paetensis sp. nov."
+ },
+ "status": "ok",
  "zh": "帕埃特近扭白蚁"
 }

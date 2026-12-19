@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "基名与模式产地",
@@ -100,6 +100,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "与头长白蚁属的形态与分子比较",
+   "heading_en": "Morphological and molecular comparison with Longicaputermes",
+   "heading_es": "Comparación morfológica y molecular con Longicaputermes",
+   "paragraphs": [
+    {
+     "text": "根据 Ghesini 等（2014）研究，与西奈头长白蚁（<i>Longicaputermes sinaicus</i>）相比，黄颈木白蚁（<i>Kalotermes flavicollis</i>）兵蚁复眼显著（高度近触角窝，约 250 μm），且上颚外缘具明显的基部隆起（为两者兵蚁间最可靠的鉴别特征）；其有翅成虫前、后翅长度亦显著短于西奈头长白蚁（<i>Longicaputermes sinaicus</i>）。在 COII 基因上，两者间的核苷酸 p 距离为 19.6–21.5%（氨基酸 p 距离 10.9–13.2%）。",
+     "text_en": "According to Ghesini et al. (2014), compared with <i>Longicaputermes sinaicus</i>, soldiers of <i>Kalotermes flavicollis</i> possess much larger eyes (nearly as high as the antennal socket, about 250 μm) and distinct basal humps on the outer side of the mandibles, the latter being the most reliable character separating soldiers of the two species. Alate forewings and hindwings are also significantly shorter in <i>Kalotermes flavicollis</i>. Between the two species, COII p-distances range from 19.6–21.5% (nucleotide) and 10.9–13.2% (amino acid).",
+     "text_es": "Según Ghesini et al. (2014), en comparación con <i>Longicaputermes sinaicus</i>, los soldados de <i>Kalotermes flavicollis</i> poseen ojos mucho mayores (casi tan altos como la foseta antenal, unos 250 μm) y protuberancias basales evidentes en el borde externo mandibular, siendo este el carácter más fiable para distinguir los soldados de ambas especies. Las alas anteriores y posteriores de los alados también son significativamente más cortas en <i>Kalotermes flavicollis</i>. Las distancias p de COII entre ambas especies oscilan entre 19,6–21,5% (nucleótidos) y 10,9–13,2% (aminoácidos).",
+     "src": [
+      "S0843"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -110,6 +125,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0843",
+   "citation": "Ghesini, S., Simon, D. & Marini, M. 2014. Kalotermes sinaicus Kemner (Isoptera, Kalotermitidae): new morphological and genetic evidence, and assignment to the new genus Longicaputermes gen. nov. Insectes Sociaux, 61.",
+   "url": "https://doi.org/10.1007/s00040-013-0335-1"
   }
  ],
  "originals": [

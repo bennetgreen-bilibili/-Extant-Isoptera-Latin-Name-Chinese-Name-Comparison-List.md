@@ -1,0 +1,17 @@
+{
+  "zh_name": "弯肠缩白蚁",
+  "note": "据 Silvestri (1901) sp. 54, Eutermes cyphergaster 原描述整理，原文拉丁文。",
+  "sources": [
+    {
+      "id": "S0896",
+      "citation": "Silvestri F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia Comparata della R. Università di Torino 16(389): 1–8.",
+      "locator": "sp. 54, Eutermes cyphergaster"
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "触角 15 节，第 3 节显著长于第 2 节。前胸背板宽略超过长的 1 又 1/3 倍，后缘圆。连翅体长 20 mm，无翅体长 9.5 mm。"
+    }
+  ]
+}

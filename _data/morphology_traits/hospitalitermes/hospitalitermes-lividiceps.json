@@ -1,10 +1,19 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "头淡黄色，无毛；",
+  "背面轮廓凹，鼻略深于头；",
+  "腹背板略呈褐色。",
+  "量度（据 Holmgren 1913，mm）：连鼻头长 1.86，无鼻头长 0.99，头宽 1.03，前胸背板宽 0.61。"
+ ],
  "genus": "hospitalitermes",
  "latin": "Hospitalitermes lividiceps",
- "source": {},
+ "source": {
+  "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+  "id": "S0879",
+  "locator": "Hospitalitermes lividiceps (Holmgren) (key to soldiers)"
+ },
  "status": "no_source",
  "zh": "蓝头须白蚁"
 }

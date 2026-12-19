@@ -1,0 +1,17 @@
+{
+  "zh_name": "弗朗西斯科腹爆白蚁",
+  "note": "据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8555127）原描述整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0897",
+      "citation": "Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.",
+      "locator": "GBIF 8555127"
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "头囊红褐色，触角窝周较浅，单眼周较暗，具多根长刚毛并密被短毛（约为刚毛长 1/5）；复眼圆而较小；囟卵圆形、极小而凹，略浅于头；单眼中等大、远离复眼；后唇基极浅褐色。前胸背板宽近等于头，前缘凹，浅褐色，近前叶中线具明显白色长斑及后部小斑。"
+    }
+  ]
+}

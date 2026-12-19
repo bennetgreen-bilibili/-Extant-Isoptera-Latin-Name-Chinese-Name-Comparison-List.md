@@ -1,10 +1,61 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 14–16 节，第 2 < 3 > 4 = 5 节，第 3 节较暗。"
+   ],
+   "color": [
+    "活体背面全为深栗褐色，叠合翅栗褐色，翅膜具褐色或青铜光泽；",
+    "腿节深栗褐色，胫节与跗节淡褐色。"
+   ],
+   "eyes": [
+    "复眼相对小而微突出，呈明显亚三角形；",
+    "单眼小、椭圆形，近触及复眼。"
+   ],
+   "head": [
+    "头背视近方形，颅缝缺如；"
+   ],
+   "pronotum": [
+    "前胸背板前、后缘浅凹，侧缘近平行。"
+   ],
+   "wings": [
+    "前翅径脉约于翅缝起 2/5 处达翅缘，径分脉具 6–9 条前枝；",
+    "翅膜具微小圆乳突；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角通常 12 节（11–13 节），第 3 节亚棒状、略短于第 4 与第 5 节之和。"
+   ],
+   "color": [
+    "头囊铁锈色，自触角窝至后颏渐深至深栗褐色；",
+    "触角基部 3 节棕褐色、余浅褐色。"
+   ],
+   "head": [
+    "头背视近矩形，侧缘近平行并向前微宽，后角匀圆；",
+    "额中度具皱且暗，自头顶以约 40° 斜倾，上颚上翘约 15°；",
+    "头顶具弱纵纹与窄中沟。"
+   ],
+   "mandibles": [
+    "额中度具皱且暗，自头顶以约 40° 斜倾，上颚上翘约 15°；"
+   ],
+   "measurements": [
+    "连上颚头长 3.07–3.71 mm（正模 3.42 mm），至后唇基头长 2.08–2.57 mm，最大头宽 1.23–1.36 mm，前胸背板长 0.90–1.13 mm、宽 1.06–1.44 mm。"
+   ],
+   "pronotum": [
+    "前胸背板大而盾形，前缘角状凹入，后缘浅凸；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "incisitermes",
  "latin": "Incisitermes nishimurai",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Scheffrahn R. H. 2014. Incisitermes nishimurai Scheffrahn, 2014, sp. nov. Zenodo / Plazi TreatmentBank (DOI: 10.5281/zenodo.6124915).",
+  "id": "S0889",
+  "locator": "Soldier & Imago, Table 1"
+ },
+ "status": "ok",
  "zh": "西村楹白蚁"
 }

@@ -1,0 +1,15 @@
+{
+  "genus_id": "ekphysotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "termitinae",
+  "status": "partial",
+  "sources": [
+    "S0080"
+  ],
+  "notes": {
+    "zh-CN": "共 5 种，4 种兵蚁未知；各品级前足基节具明显前突，P1 极长且盘曲，P3 具狭窄前段。",
+    "en": "Five species, soldiers unknown in four; all castes with prominent anterior projection on fore coxa, P1 very long and coiled, P3 with narrow anterior section.",
+    "es": "Cinco especies, soldados desconocidos en cuatro; todas las castas con proyección anterior prominente en la coxa anterior, P1 muy largo y enrollado, P3 con sección anterior estrecha."
+  },
+  "traits": {}
+}

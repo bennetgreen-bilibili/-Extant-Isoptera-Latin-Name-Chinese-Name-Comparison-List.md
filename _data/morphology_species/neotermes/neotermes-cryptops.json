@@ -1,0 +1,17 @@
+{
+  "zh_name": "隐秘新白蚁",
+  "note": "据 Sjöstedt (1900) 以 Calotermes cryptops 记述整理，原文德文。",
+  "sources": [
+    {
+      "id": "S0118",
+      "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
+      "locator": "Calotermes cryptops Sjöst."
+    }
+  ],
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "与 N. voeltzkowi 极近，但触角第 3 节向外仅略膨大且短于第 4、5 节之和；上颚全黑，仅膨大基部略带红；侧视上颚仅缓和、微弱上弯。体全长 11–12 mm，头连上颚长 6.5 mm。"
+    }
+  ]
+}

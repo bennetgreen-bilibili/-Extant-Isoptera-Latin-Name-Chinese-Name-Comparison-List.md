@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -30,12 +30,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "喜马拉雅分布与分类位置",
+   "heading_en": "Himalayan distribution and placement",
+   "heading_es": "Distribución en el Himalaya y ubicación taxonómica",
+   "paragraphs": [
+    {
+     "text": "根据 Mukherjee、Maiti 与 Saha（2008）研究，突扭白蚁属（<i>Dicuspiditermes</i>）在喜马拉雅地区仅记录到明亮突扭白蚁（<i>Dicuspiditermes laetus</i>）一种，分布于东喜马拉雅及平原地带。该书当时将突扭白蚁属（<i>Dicuspiditermes</i>）置于广义白蚁亚科（Termitinae sensu lato），本站现依据 2024 年修订将其置于瘤白蚁亚科（<i>Mirocapritermitinae</i>）。",
+     "text_en": "According to Mukherjee, Maiti, and Saha (2008), <i>Dicuspiditermes</i> is represented in the Himalaya by a single species, <i>Dicuspiditermes laetus</i>, occurring in the Eastern Himalaya as well as adjacent plains. That monograph placed <i>Dicuspiditermes</i> in Termitinae sensu lato; this site currently places it in <i>Mirocapritermitinae</i> following the 2024 reclassification.",
+     "text_es": "Según Mukherjee, Maiti y Saha (2008), <i>Dicuspiditermes</i> está representado en el Himalaya por una sola especie, <i>Dicuspiditermes laetus</i>, presente en el Himalaya oriental y las llanuras adyacentes. Aquella monografía ubicaba a <i>Dicuspiditermes</i> en Termitinae sensu lato; este sitio lo sitúa actualmente en <i>Mirocapritermitinae</i> según la reclasificación de 2024.",
+     "src": [
+      "S0670"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0670",
+   "citation": "Mukherjee, P., Maiti, P. K. & Saha, N. 2008. Termite (Isoptera) fauna of the Himalaya including its zoogeographical analysis. Memoirs of the Zoological Survey of India, 21(2): 1–207.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.021.02"
   }
  ]
 }

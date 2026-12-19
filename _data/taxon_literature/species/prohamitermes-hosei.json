@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "鉴别特征与量度",
+   "heading_en": "Diagnostic characters and measurements",
+   "heading_es": "Caracteres diagnósticos y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Ahmad（1958）研究，其检索表援引 Holmgren（1913）描述霍斯前钩白蚁（<i>Prohamitermes hosei</i>）（本站现置于弓白蚁亚科 Amitermitinae、白蚁科 Termitidae）：有翅成虫触角 16 节，复眼小而突出，单眼与复眼间距小于单眼长径，前胸背板前缘平直、后缘浅凹，含翅体长 7.75 mm。兵蚁体型明显大于奇异前钩白蚁（<i>Prohamitermes mirabilis</i>），触角 15 节（第 2、3、4 节近等长），上唇舌形，上颚强烈弯曲，后颏拱起，前胸背板前缘明显凹入（宽 1.14 mm），含上颚头长 2.85 mm，不含上颚头长 2.09 mm，头宽 1.82 mm。",
+     "text_en": "According to Ahmad (1958), citing Holmgren (1913) in his Indomalayan key, imagoes of <i>Prohamitermes hosei</i> (currently placed in Amitermitinae, Termitidae) have 16-segmented antennae, small bulging eyes, ocelli separated from the eyes by less than their long diameter, a pronotum straight anteriorly and shallowly emarginate posteriorly, and a body length with wings of 7.75 mm. Soldiers are larger than those of <i>Prohamitermes mirabilis</i>, with 15-segmented antennae (second, third, and fourth articles subequal), a tongue-shaped labrum, strongly bent mandibles, an arched postmentum, a distinctly anteriorly indented pronotum (width 1.14 mm), head length with mandibles 2.85 mm, without mandibles 2.09 mm, and head width 1.82 mm.",
+     "text_es": "Según Ahmad (1958), citando a Holmgren (1913) en su clave indomalaya, los imagos de <i>Prohamitermes hosei</i> (actualmente en Amitermitinae, Termitidae) presentan antenas de 16 segmentos, ojos pequeños y prominentes, ocelos separados de los ojos por menos de su diámetro largo, pronoto recto anteriormente y someramente emarginado posteriormente y longitud corporal con alas de 7,75 mm. Los soldados son mayores que los de <i>Prohamitermes mirabilis</i>, con antenas de 15 segmentos (segundo, tercer y cuarto artejos subiguales), labro en forma de lengua, mandíbulas fuertemente curvadas, posmentón arqueado, pronoto claramente escotado anteriormente (anchura 1,14 mm), longitud cefálica con mandíbulas 2,85 mm, sin mandíbulas 2,09 mm y anchura cefálica 1,82 mm.",
+     "src": [
+      "S0727"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0727",
+   "citation": "Ahmad, M. 1958. Key to the Indomalayan Termites (Concluded). Biologia 4(2): 119–198.",
+   "url": "https://archive.org/details/biologia_1958-12_4_2"
+  }
+ ]
+}

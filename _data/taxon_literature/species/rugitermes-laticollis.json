@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "海拔记录与形态重描述",
@@ -31,6 +31,21 @@
      "text_es": "El material examinado incluye dos soldados y pseudergados recolectados por R. Subieta en diciembre de 1986 en Luribay (-17,05994, -67,66363, unos 3.600 m), departamento de La Paz, Bolivia (de ramas vivas de durazno, <i>Prunus</i>), y EC1465 recolectado por A. Mullins el 3 de junio de 2011 en el Parque La Carolina, Quito, Pichincha, Ecuador (-0,18845, -78,48595, 2.780 m) (alados, soldados y ninfas, de partes muertas de un árbol vivo)."
     }
    ]
+  },
+  {
+   "heading": "原始描述与模式标本",
+   "heading_en": "Original description and type material",
+   "heading_es": "Descripción original y material tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1957）研究，宽颈皱白蚁（<i>Rugitermes laticollis</i>）依据 R. Pérez Alcala 于 1947 年在玻利维亚拉巴斯采集的 6 头有翅成虫（4 雄、2 雌）建立；正模为有翅雌成虫，馆藏于美国国家博物馆（USNM No. 63342），副模雌雄成虫同藏该馆。该种不为双色型，头部与前胸背板均为深栗褐色，光滑发亮；前翅中脉在翅基前四分之一处即与径分脉汇合，径分脉向前缘发出 5 条分支，肘脉发出 16 条分支。前胸背板宽大于长，前、后缘均浅凹。",
+     "text_en": "According to Snyder (1957), <i>Rugitermes laticollis</i> was described from six winged adults (4 males and 2 females) collected in 1947 at La Paz, Bolivia, by R. Pérez Alcala. The holotype is a winged female adult deposited in the U.S. National Museum (No. 63342), with male and female paratypes in the same institution. The species is not bicolored; both head and pronotum are dark castaneous-brown, smooth and shining. In the forewing, the median vein unites with the radial sector in the first quarter, the radial sector bears 5 branches to the costal vein, and the cubitus has 16 branches.",
+     "text_es": "Según Snyder (1957), <i>Rugitermes laticollis</i> fue descrita a partir de seis adultos alados (4 machos y 2 hembras) recolectados en 1947 en La Paz, Bolivia, por R. Pérez Alcala. El holotipo es una hembra alada depositada en el U.S. National Museum (No. 63342), con paratipos machos y hembras en la misma institución. La especie no es bicolor; tanto la cabeza como el pronoto son de color castaño oscuro, lisos y brillantes. En el ala anterior, la vena mediana se une al sector radial en el primer cuarto, el sector radial presenta 5 ramas hacia la vena costal y la cubital tiene 16 ramas.",
+     "src": [
+      "S0762"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +53,11 @@
    "id": "S0247",
    "citation": "Scheffrahn, R. H. 2015. Global elevational, latitudinal, and climatic limits for termites and the redescription of Rugitermes laticollis Snyder (Isoptera: Kalotermitidae) from the Andean Highlands. Universidade Estadual de Feira de Santana.",
    "doi": "10.13102/sociobiology.v62i3.793"
+  },
+  {
+   "id": "S0762",
+   "citation": "Snyder, T. E. 1957. A new Rugitermes from Bolivia (Isoptera, Kalotermitidae). Proceedings of the Entomological Society of Washington, 59(2): 81–82.",
+   "url": "https://archive.org/details/proceedingsofent5960195758ento"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-14",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,6 +15,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1921 年的原始描述与生活习性",
+   "heading_en": "The original description and habits, 1921",
+   "heading_es": "La descripción original y sus hábitos, 1921",
+   "paragraphs": [
+    {
+     "text": "根据 Light（1921）研究，犬头堆砂白蚁（<i>Cryptotermes cynocephalus</i>）的模式材料编为模式收藏 No. 25，包括有翅成虫、兵蚁、幼虫和若虫，来自普通收藏 No. 67、No. 433 与 No. 443，均采自菲律宾马尼拉；副模包括 del Rosario 采集的 No. 67、Light 采集的 No. 433、Gamboa 采集的 No. 443 与 Aguila 采集的 No. 448。有翅成虫体长（不含翅）4.75 mm、翅长 6.25 mm、头长 1.00 mm、头宽 0.80 mm、触角长 1.65 mm；兵蚁体长 3.25 mm、头长 0.90 mm、头宽 0.75 mm、触角 9–12 节，上颚短而强烈内弯，闭合时仅伸出头前缘约三分之一。",
+     "text_en": "According to Light (1921), the type material of <i>Cryptotermes cynocephalus</i>, type-collection No. 25, includes winged adults, a soldier, a larva and a nymph from general-collection Nos. 67, 433 and 443, all collected in Manila, Philippines. The cotypes include No. 67 collected by del Rosario, No. 433 by Light, No. 443 by Gamboa and No. 448 by Aguila. The winged adult measures 4.75 mm long without wings, with a wing length of 6.25 mm, head length 1.00 mm, head width 0.80 mm and antenna length 1.65 mm. The soldier measures 3.25 mm in body length, with head length 0.90 mm, head width 0.75 mm and antennae of 9–12 segments; the mandibles are short and strongly incurved, protruding only about one-third of the anterior surface of the head when closed.",
+     "text_es": "Según Light (1921), el material tipo de <i>Cryptotermes cynocephalus</i>, colección tipo n.º 25, incluye adultos alados, un soldado, una larva y una ninfa procedentes de las colecciones generales n.º 67, 433 y 443, todos recolectados en Manila, Filipinas. Los co tipos incluyen el n.º 67 recolectado por del Rosario, el n.º 433 por Light, el n.º 443 por Gamboa y el n.º 448 por Aguila. El adulto alado mide 4,75 mm de longitud sin alas, con ala de 6,25 mm, longitud de cabeza 1,00 mm, anchura de cabeza 0,80 mm y longitud de antena 1,65 mm. El soldado mide 3,25 mm de longitud corporal, con cabeza de 0,90 mm de largo, 0,75 mm de ancho y antenas de 9–12 artejos; las mandíbulas son cortas y fuertemente incurvadas y, cerradas, sólo sobresalen alrededor de un tercio de la superficie anterior de la cabeza.",
+     "src": [
+      "S0641"
+     ]
+    },
+    {
+     "text": "根据 Light（1921）研究，犬头堆砂白蚁（<i>Cryptotermes cynocephalus</i>）兵蚁头部短、厚、高，背视前缘呈明显的二裂状，额区深凹且表面粗糙；该种生活于房屋木板、家具和画框等干燥成材中，不需与土壤或外来湿源相连，危害处常由孔口排出小堆粪便颗粒。1921 年 6–7 月，Light 在马尼拉 Paco 的住宅中多次见到有翅成虫，于清晨在窗台、窗帘上出现，与多数在白蚁夜间分飞的习惯不同；检查一个群体的数百头工蚁和成虫时仅发现 5 头兵蚁，且因木板曝晒而死亡。",
+     "text_en": "According to Light (1921), the soldier of <i>Cryptotermes cynocephalus</i> has a short, thick, high head that is distinctly bilobed in dorsal view, with a deep and roughened frontal region. The species lives in dry seasoned timber such as house boards, furniture and picture frames, without any connection to soil or an external moisture source, and its presence is shown by small piles of faecal pellets pushed out of openings. In June–July 1921, Light repeatedly found winged adults in his house at Paco, Manila, appearing on window sills and curtains in the early morning, unlike most termites that swarm at night; among several hundred workers and adults examined from one colony, only five soldiers were found, all dead because the boards had been exposed to the sun.",
+     "text_es": "Según Light (1921), el soldado de <i>Cryptotermes cynocephalus</i> tiene una cabeza corta, gruesa y alta, claramente bilobulada en vista dorsal, con la región frontal profunda y rugosa. La especie vive en madera seca y curada, como tableros de casas, muebles y marcos, sin conexión con el suelo ni con una fuente externa de humedad, y su presencia se manifiesta por pequeños montones de excrementos expulsados por los orificios. En junio–julio de 1921, Light encontró repetidamente adultos alados en su casa de Paco, Manila, que aparecían en alféizares y cortinas por la mañana temprano, a diferencia de la mayoría de las termitas, que vuelan de noche; entre varios centenares de obreras y adultos examinados de una colonia sólo se hallaron cinco soldados, todos muertos porque los tableros habían estado expuestos al sol.",
+     "src": [
+      "S0641"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +45,11 @@
    "id": "S0187",
    "citation": "F. J. Gay; J. A. L. Watson 1982 The genus Cryptotermes in Australia (Isoptera : Kalotermitidae). Australian Journal of Zoology Supplementary Series.",
    "doi": "10.1071/ajzs088"
+  },
+  {
+   "id": "S0641",
+   "citation": "Light, S. F. 1921. Notes on Philippine termites, II. The Philippine Journal of Science 19(1): 23–60.",
+   "url": "https://zenodo.org/records/16132774"
   }
  ]
 }

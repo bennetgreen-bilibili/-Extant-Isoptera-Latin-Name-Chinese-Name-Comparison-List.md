@@ -31,7 +31,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes depauperata",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12 节，第 2 节较第 3 节长约 1/2，第 4 节与第 3 节近等长。",
+     "与指名种的区别在于头略窄，触角为 12 节（指名种 13 节）。"
+    ],
+    "color": [
+     "兵蚁（原描述作 Microtermes subhyalinus var. depauperata nov.）：体麦秆黄色，头淡赭白色。"
+    ],
+    "head": [
+     "头背面具许多极短与较短刚毛。",
+     "与指名种的区别在于头略窄，触角为 12 节（指名种 13 节）。"
+    ],
+    "measurements": [
+     "测量（部分 OCR 模糊）：体长 3 mm，头宽 0.61 mm，触角长 0.82 mm，后足胫节长 0.45 mm。"
+    ],
+    "pilosity": [
+     "头背面具许多极短与较短刚毛。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes depauperata",
+  "source": {
+   "citation": "Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.",
+   "id": "S0534",
+   "locator": "Boll. Lab. Zool. gen. agr. Portici 9 (1914), Fig. X (Cameroon: Victoria)"
+  },
+  "status": "ok",
+  "zh": "矮小小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-depauperata/",
  "rank": "species",
  "subspecies": [],

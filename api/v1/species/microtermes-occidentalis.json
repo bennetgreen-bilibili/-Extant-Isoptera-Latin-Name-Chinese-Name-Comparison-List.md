@@ -31,7 +31,36 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes occidentalis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15–17 节。"
+    ],
+    "measurements": [
+     "复眼较大，直径 0.40–0.42 mm（检索表作 0.40–0.43 mm）。",
+     "体连头伸展长 9–10.5 mm，带翅长 17–19 mm，翅展 32–34 mm。"
+    ],
+    "pronotum": [
+     "前胸背板两侧向后收窄较快。"
+    ],
+    "wings": [
+     "有翅成虫（原描述作 M. havilandi form occidentalis f. nov.）：翅径脉下方具明显黄色条纹。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes occidentalis",
+  "source": {
+   "citation": "Claude Fuller (1922). The termites of South Africa.",
+   "id": "S0484",
+   "locator": "S. Afr. J. Nat. Hist. 3(2), p. 99 (and key on p. 103)"
+  },
+  "status": "ok",
+  "zh": "西部小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-occidentalis/",
  "rank": "species",
  "subspecies": [],

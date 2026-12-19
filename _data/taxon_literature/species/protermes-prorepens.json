@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "模式种与分类沿革",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新记录与兵蚁量度",
+   "heading_en": "New records and soldier measurements",
+   "heading_es": "Nuevos registros y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Ruelle（1971）研究，该研究检视了前匍前白蚁（<i>Protermes prorepens</i>）的 6 组巢群，新增 3 处此前未见文献记载的刚果分布点：Mondongo、Zobia-Nebasa（Bas-Uele）及 Epulu 的 Camp Putnam。在 Mondongo，样本 VI 09 采自次生林深处一座 <i>Macrotermes muelleri</i> 蚁丘的外壁，样本 VI 112 采自潮湿原生林中一座约 60 cm 高、覆满苔藓的蚁丘。17 头兵蚁（触角 14 节）量度范围为：头长 1.10–1.20 mm，头最大宽 0.80–0.85 mm，左上颚长 0.46–0.55 mm，后足胫节长 0.66–0.73 mm，前胸背板宽 0.53–0.61 mm。",
+     "text_en": "According to Ruelle (1971), six nest-series of <i>Protermes prorepens</i> were examined, adding three previously unrecorded Congolese localities: Mondongo, Zobia-Nebasa (Bas-Uele), and Camp Putnam (Epulu). At Mondongo, sample VI 09 was taken from the external wall of a <i>Macrotermes muelleri</i> mound in deep secondary forest, and sample VI 112 from a moss-grown mound about 60 cm high in humid primary forest. Measurements of 17 soldiers (14-jointed antennae) are: head length 1.10–1.20 mm, head maximum width 0.80–0.85 mm, left mandible length 0.46–0.55 mm, hind tibia length 0.66–0.73 mm, and pronotum width 0.53–0.61 mm.",
+     "text_es": "Según Ruelle (1971), se examinaron seis series de nidos de <i>Protermes prorepens</i>, añadiendo tres localidades congoleñas no registradas previamente: Mondongo, Zobia-Nebasa (Bas-Uele) y Camp Putnam (Epulu). En Mondongo, la muestra VI 09 procedía de la pared externa de un montículo de <i>Macrotermes muelleri</i> en bosque secundario denso, y la muestra VI 112 de un montículo cubierto de musgo de unos 60 cm de altura en selva primaria húmeda. Las medidas de 17 soldados (antenas de 14 artejos) son: longitud cefálica 1,10–1,20 mm, anchura cefálica máxima 0,80–0,85 mm, longitud de la mandíbula izquierda 0,46–0,55 mm, longitud de la tibia posterior 0,66–0,73 mm y anchura del pronoto 0,53–0,61 mm.",
+     "src": [
+      "S0700"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0566",
    "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
    "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  },
+  {
+   "id": "S0700",
+   "citation": "Ruelle, J. E. 1971. New Protermes from central Africa (Isoptera: Termitidae). Journal of the Entomological Society of Southern Africa, 34(2): 369–379.",
+   "url": "https://archive.org/details/116b963b499f9561ed6346ac03214167209d5b68"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "新种与模式材料",
@@ -31,6 +31,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新种记述与模式材料",
+   "heading_en": "Original description and type material",
+   "heading_es": "Descripción original y material tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Cancello（1987）研究，卡埃特巨鼻白蚁（<i>Cyranotermes caete</i>）的模式产地为巴西帕拉州 Serra Norte, Carajás（N-3, mata trilha），全部标本由 R. Constantino 于 1985 年 7–8 月采自原生林。正模为 1 头兵蚁（MZUSP 8711 号批次），同批副模含 7 头兵蚁与 15 头工蚁，另有副模 5 头兵蚁与 4 头工蚁（MZUSP 8712 号批次），均保藏于圣保罗大学动物学博物馆（MZUSP）。",
+     "text_en": "According to Cancello (1987), the type locality of <i>Cyranotermes caete</i> is Brazil, Pará, Serra Norte, Carajás (N-3, mata trilha), where all specimens were collected in primary forest by R. Constantino in July–August 1985. The holotype soldier and paratypes (7 soldiers and 15 workers from lot 8711; 5 soldiers and 4 workers from lot 8712) are deposited in the Museu de Zoologia da Universidade de São Paulo (MZUSP).",
+     "text_es": "Según Cancello (1987), la localidad tipo de <i>Cyranotermes caete</i> es Brasil, Pará, Serra Norte, Carajás (N-3, mata trilha), donde todos los ejemplares fueron recolectados en bosque primario por R. Constantino entre julio y agosto de 1985. El holotipo soldado y los paratipos (7 soldados y 15 obreras del lote 8711; 5 soldados y 4 obreras del lote 8712) se conservan en el Museu de Zoologia da Universidade de São Paulo (MZUSP).",
+     "src": [
+      "S0820"
+     ]
+    },
+    {
+     "text": "根据 Cancello（1987）研究，卡埃特巨鼻白蚁（<i>Cyranotermes caete</i>）兵蚁单型，额鼻圆锥形且尖端微向下弯，上颚退化，触角 13 节，胫节距式 2:2:2，有翅成虫未知。14 头兵蚁的量度范围为：侧面观头长至鼻尖 1.84–2.03 mm，头长至鼻基部下缘 0.81–0.90 mm，后足胫节长 1.19–1.31 mm，头宽 0.65–0.75 mm，前胸背板宽 0.44–0.52 mm。",
+     "text_en": "According to Cancello (1987), soldiers of <i>Cyranotermes caete</i> are monomorphic with a conical nasus very slightly bent downward at the tip, vestigial mandibles, 13-segmented antennae, and a 2:2:2 tibial spur formula; the imago is unknown. Measurements (mm) of 14 soldiers are: head length to tip of nose (profile) 1.84–2.03, head length to lower base of nose 0.81–0.90, hind tibia length 1.19–1.31, head width 0.65–0.75, and pronotum width 0.44–0.52.",
+     "text_es": "Según Cancello (1987), los soldados de <i>Cyranotermes caete</i> son monomórficos, con naso cónico cuya punta se inclina muy ligeramente hacia abajo, mandíbulas vestigiales, antenas de 13 artejos y fórmula de espolones tibiales 2:2:2; el alado es desconocido. Las medidas (mm) de 14 soldados son: longitud cefálica hasta la punta del naso (perfil) 1,84–2,03, longitud cefálica hasta la base inferior del naso 0,81–0,90, longitud de la tibia posterior 1,19–1,31, anchura cefálica 0,65–0,75 y anchura del pronoto 0,44–0,52.",
+     "src": [
+      "S0820"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +61,11 @@
    "id": "S0472",
    "citation": "Cancello, E. M. 1987. Observation on Cyranotermes Araújo, with a description of C. caete, new species (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia 36(21): 251–255. https://doi.org/10.11606/0031-1049.1983.36.p251-255",
    "doi": "10.11606/0031-1049.1983.36.p251-255"
+  },
+  {
+   "id": "S0820",
+   "citation": "Cancello, E. M. 1987. Observation on Cyranotermes Araújo, with a description of C. caete, new species. (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia, 36(21): 251–255.",
+   "url": "https://www.revistas.usp.br/paz/article/download/211474/193737"
   }
  ]
 }

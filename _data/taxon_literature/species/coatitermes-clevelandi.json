@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分布新记录与形态鉴别",
+   "heading_en": "New distribution records and morphological diagnosis",
+   "heading_es": "Nuevos registros de distribución y diagnosis morfológica",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn（2024）研究，克利夫兰凸鼻白蚁（<i>Coatitermes clevelandi</i>）在亚马孙地区与巴拿马新增 9 处采集记录：玻利维亚 Cochabamba 省 Iviganzama（海拔 232 m，3 头兵蚁及多头工蚁，与贝利锥白蚁（<i>Subulitermes baileyi</i>）同采）、厄瓜多尔 Orellana 省 Yasuní 国家公园及 Tiputini 河岸（海拔 223–230 m）、巴拿马 Colón 省 Sierra Llorona 与 Guna Yala 省（海拔 187–411 m，其中 PN754 群体含多头兵蚁、工蚁与有翅成虫，栖居于查格雷斯生白蚁（<i>Embiratermes chagresi</i>）巢内），以及秘鲁 Oxapampa、Pasco、Huánuco 与 Ucayali 省（海拔 152–280 m，分别与幼态生白蚁（<i>Embiratermes neotenicus</i>）、体小锥白蚁（<i>Subulitermes microsoma</i>）等共处）。这些新记录将该种分布范围扩展了 1,400 km；该种也是巴拿马唯一已知分布延伸至亚马孙地区的小型单型象白蚁亚科（Nasutitermitinae）物种。",
+     "text_en": "According to Scheffrahn (2024), nine new localities are reported for <i>Coatitermes clevelandi</i> across Amazonia and Panama: Iviganzama in Cochabamba Department, Bolivia (232 m elevation; 3 soldiers and many workers collected with <i>Subulitermes baileyi</i>); Parque Nacional Yasuní and the bank of the Tiputini River in Orellana Province, Ecuador (223–230 m); Sierra Llorona in Colón Province and Guna Yala Province, Panama (187–411 m, including colony PN754 with many soldiers, workers, and alates inside a nest of <i>Embiratermes chagresi</i>); and four sites in Oxapampa, Pasco, Huánuco, and Ucayali Provinces, Peru (152–280 m, associated with <i>Embiratermes neotenicus</i>, <i>Subulitermes microsoma</i>, and others). These records extend the range by 1,400 km, making <i>Coatitermes clevelandi</i> the only small monomorphic nasutitermitine from Panama whose range extends into Amazonia.",
+     "text_es": "Según Scheffrahn (2024), se reportan nueve nuevas localidades para <i>Coatitermes clevelandi</i> en Amazonia y Panamá: Iviganzama, en el departamento de Cochabamba, Bolivia (232 m; 3 soldados y numerosos obreros junto con <i>Subulitermes baileyi</i>); Parque Nacional Yasuní y ribera del río Tiputini, en la provincia de Orellana, Ecuador (223–230 m); Sierra Llorona, en la provincia de Colón, y la provincia de Guna Yala, Panamá (187–411 m, incluida la colonia PN754 dentro de un nido de <i>Embiratermes chagresi</i>); y cuatro localidades en Oxapampa, Pasco, Huánuco y Ucayali, Perú (152–280 m, asociadas con <i>Embiratermes neotenicus</i> y <i>Subulitermes microsoma</i>). Estos registros amplían la distribución en 1.400 km, convirtiéndola en la única especie pequeña y monomórfica de Nasutitermitinae de Panamá cuya distribución se extiende hasta Amazonia.",
+     "src": [
+      "S0090"
+     ]
+    },
+    {
+     "text": "根据 Scheffrahn（2024）研究，克利夫兰凸鼻白蚁（<i>Coatitermes clevelandi</i>）兵蚁头壳在触角窝后方轻微缢缩，且野外鼻突颜色浅于苍白凸鼻白蚁（<i>Coatitermes pallidus</i>）。其工蚁肠道瓣膜武装包含 3 个大垫，每垫具 8–10 枚小基刺及 4–5 枚较大冠刺；另有 3 个较小且骨化较弱的垫，其中 1 个较大者具约 8 枚小刺及 3–4 枚冠刺，其余 2 个较小者合计具约 8 枚小刺。",
+     "text_en": "According to Scheffrahn (2024), the soldier head capsule of <i>Coatitermes clevelandi</i> is slightly constricted behind the antennal sockets, and its nasus is noticeably paler in the field than that of <i>Coatitermes pallidus</i>. Its worker enteric valve armature consists of three major cushions, each bearing 8–10 small basal spines and a crown of four or five larger spines, together with three smaller, less sclerotized cushions: a larger one with about eight small spines and three or four crown spines, and two smaller ones carrying about eight small spines in total.",
+     "text_es": "Según Scheffrahn (2024), la cápsula cefálica del soldado de <i>Coatitermes clevelandi</i> presenta una ligera constricción detrás de los alvéolos antenales y su naso es más pálido en campo que el de <i>Coatitermes pallidus</i>. La armadura de la válvula entérica del obrero consta de tres almohadillas mayores, cada una con 8–10 espinas basales pequeñas y una corona de cuatro o cinco espinas mayores, y tres almohadillas menores menos esclerotizadas: una mayor con unas ocho espinas pequeñas y tres o cuatro espinas coronales, y dos menores con unas ocho espinas pequeñas en total.",
+     "src": [
+      "S0090"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0090",
+   "citation": "Scheffrahn, R. H. 2024. New records for Coatitermes pallidus (Snyder, 1926) and Coatitermes clevelandi (Snyder, 1926) (Isoptera, Termitidae, Nasutitermitinae) from Amazonia. Check List 20(3): 700–705.",
+   "url": "https://doi.org/10.15560/20.3.700"
+  }
+ ]
+}

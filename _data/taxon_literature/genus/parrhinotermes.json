@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "兵蚁单型与亚科内的位置",
@@ -61,6 +61,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "澳大利亚区分布特征",
+   "heading_en": "Distribution pattern in the Australian region",
+   "heading_es": "Patrón de distribución en la región australiana",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1927）研究，棒鼻白蚁属（<i>Parrhinotermes</i>）（经 2024 年鼻白蚁科拆分后仍保留于鼻白蚁科（<i>Rhinotermitidae</i>））见于澳大利亚大陆，但当时在新几内亚、新不列颠、新爱尔兰、新赫布里底及所罗门群岛均无分布记录；上述岛群已知的 7 个属中有 6 个亦在澳大利亚广泛分布，仅扭白蚁属（<i>Capritermes</i>）当时未见于澳大利亚大陆。",
+     "text_en": "According to Hill (1927), <i>Parrhinotermes</i> (retained in Rhinotermitidae sensu novo following the 2024 split) was represented on the Australian mainland but had not been recorded from New Guinea, New Britain, New Ireland, the New Hebrides, or the Solomon Islands. Of the seven genera recorded from those island groups, six were also well represented in Australia, with only <i>Capritermes</i> absent from the mainland.",
+     "text_es": "Según Hill (1927), <i>Parrhinotermes</i> (conservado en Rhinotermitidae sensu novo tras la división de 2024) estaba representado en Australia continental pero no contaba con registros en Nueva Guinea, Nueva Bretaña, Nueva Irlanda, las Nuevas Hébridas ni las Islas Salomón. De los siete géneros registrados en esas islas, seis también estaban bien representados en Australia, siendo únicamente <i>Capritermes</i> ajeno al continente.",
+     "src": [
+      "S0760"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +92,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0760",
+   "citation": "Hill, G. F. 1927. Termites from the Australian region, Part I. Memoirs of the National Museum, Melbourne, 7: 5–120.",
+   "url": "https://doi.org/10.24199/j.mmv.1927.7.01"
   }
  ],
  "originals": []

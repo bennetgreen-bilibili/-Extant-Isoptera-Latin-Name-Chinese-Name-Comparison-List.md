@@ -1,10 +1,21 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "有翅成虫跗爪间缺中垫（arolium）。",
+  "兵蚁头顶凹陷并具深褶皱；",
+  "头壳在额缘脊后方明显缢缩；",
+  "颊角背面观可见；",
+  "上颚具侧隆起（lateral humps）；",
+  "后唇基非常粗糙、圆润且向前突出（与 C. brevis 及 C. pugnus 相近，但本种与 C. brevis 的头壳具缢缩）。"
+ ],
  "genus": "cryptotermes",
  "latin": "Cryptotermes chacoensis",
- "source": {},
+ "source": {
+  "citation": "Scheffrahn, Rudolf H., Vasconcellos, Alexandre (2023). Cryptotermes pugnus (Blattodea, Isoptera, Kalotermitidae), a new drywood termite species from the Brazilian Caatinga dry forest and key to South American Cryptotermes Banks, 1909.",
+  "id": "S0503",
+  "locator": "pp. 12, 15 (Comparison & Key couplet 7, Fig. 3E)"
+ },
  "status": "no_source",
  "zh": "查科堆砂白蚁"
 }

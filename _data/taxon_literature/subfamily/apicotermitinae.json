@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "113 个线粒体基因组的系统发育（2021）",
@@ -146,6 +146,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "工蚁砂囊结构与分类意义",
+   "heading_en": "Worker gizzard anatomy and taxonomic implications",
+   "heading_es": "Anatomía de la molleja obrera e implicaciones taxonómicas",
+   "paragraphs": [
+    {
+     "text": "根据 Romero Arias 等（2020）研究，对来自非洲（喀麦隆、科特迪瓦）和南美洲（法属圭亚那）的 21 种尖白蚁亚科（Apicotermitinae）工蚁砂囊（前胃）进行的共聚焦激光扫描显微与光学显微观察显示，该亚科砂囊柱状带退化缺失，仅保留具 5 或 6 个垫丘的垫丘带且呈两侧对称（其中 9 种第 1 垫丘完全缺失，仅见 5 个垫丘）。聚类分析将研究物种分为两大类：无骨化武装类群（含所有具兵蚁种及新热带无兵蚁种）和具强骨化武装类群（仅含非洲无兵蚁种）。在软组织层中检测到约 420 nm 的蓝色自发荧光，可能指示类似弹性蛋白（resilin）的存在，有助于缓解食土颗粒通过砂囊时的机械应力。",
+     "text_en": "According to Romero Arias et al. (2020), confocal laser scanning microscopy and transmitted light microscopy of worker gizzards (proventriculi) from 21 species of Apicotermitinae collected in Africa (Cameroon, Côte d'Ivoire) and South America (French Guiana) showed that the columnar belt is absent, leaving a bilaterally symmetrical pulvillar belt of five or six pulvilli (pulvillus 1 is completely absent in nine species). Cluster analysis separated two main groups: armature-less species (including all soldiered taxa and all Neotropical soldierless species examined) and species with strongly sclerotized pulvillar armature (exclusively African soldierless taxa). Blue autofluorescence in soft tissues suggests a resilin-like protein that may reduce mechanical stress on the pulvillar belt during soil particle passage.",
+     "text_es": "Según Romero Arias et al. (2020), el estudio mediante microscopía confocal de barrido láser y microscopía óptica de las mollejas (proventrículos) de obreras de 21 especies de Apicotermitinae recolectadas en África (Camerún, Costa de Marfil) y Sudamérica (Guayana Francesa) demostró que el cinturón columnar está ausente, quedando un cinturón pulvillar bilateralmente simétrico de cinco o seis pulvilos (el pulvilo 1 falta por completo en nueve especies). El análisis de conglomerados separó dos grupos principales: especies sin armadura (que incluyen todos los taxones con soldados y todas las especies neotropicales sin soldados examinadas) y especies con armadura pulvillar fuertemente esclerotizada (exclusivamente taxones africanos sin soldados). La autofluorescencia azul en los tejidos blandos sugiere la presencia de una proteína similar a la resilina que podría reducir el estrés mecánico durante el paso de partículas del suelo.",
+     "src": [
+      "S0846"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -157,6 +172,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0846",
+   "citation": "Romero Arias, J., Chevalier, C., & Roisin, Y. 2020. Anatomical specializations of the gizzard in soil-feeding termites (Termitidae, Apicotermitinae): Taxonomical and functional implications. Arthropod Structure & Development, 57: 100942.",
+   "url": "https://doi.org/10.1016/j.asd.2020.100942"
   }
  ],
  "originals": [

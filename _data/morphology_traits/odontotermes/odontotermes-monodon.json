@@ -1,10 +1,40 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "额前端略平并具圆钝纵嵴，其与触角窝之间两侧各有一明显点状凹陷。",
+    "触角 17 节，向后弯达头总长 3/4，第 3 节短于邻节。"
+   ],
+   "color": [
+    "大兵蚁：头黄红色至较暗，四方卵圆形，向前几乎不收窄，扁平隆起，光滑有光泽；",
+    "体黄白色，被红褐色毛。"
+   ],
+   "head": [
+    "大兵蚁：头黄红色至较暗，四方卵圆形，向前几乎不收窄，扁平隆起，光滑有光泽；",
+    "上颚长为头长之半，粗壮，末端内弯，侧视微上弯；",
+    "前胸背板宽约为头宽的 3/4。"
+   ],
+   "labrum": [
+    "上唇舌形，疏生单毛。"
+   ],
+   "mandibles": [
+    "上颚长为头长之半，粗壮，末端内弯，侧视微上弯；",
+    "左、右上颚内缘中部附近各具一明显小齿。"
+   ],
+   "pronotum": [
+    "前胸背板宽约为头宽的 3/4。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes monodon",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
+  "id": "S0118",
+  "locator": "Termes monodon Gerst."
+ },
+ "status": "ok",
  "zh": "单齿土白蚁"
 }

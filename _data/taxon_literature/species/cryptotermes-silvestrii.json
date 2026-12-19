@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种建立与生态记录",
+   "heading_en": "Establishment and ecological records",
+   "heading_es": "Establecimiento y registros ecológicos",
+   "paragraphs": [
+    {
+     "text": "根据 Bacchus（1987）研究，西尔韦斯特里堆砂白蚁（<i>Cryptotermes silvestrii</i>）是为澄清 Silvestri（1914）对叶额堆砂白蚁（<i>Cryptotermes havilandi</i>）的误鉴而建立的新种，正模兵蚁采自尼日利亚 Nkpoku（W. A. Sands 采，藏于 BMNH），另有采自尼日利亚和扎伊尔布拉柴维尔（Brazzaville）的副模或检视标本。16 头有翅成虫头长至上颚外侧基部 0.89–0.94 mm、头宽（含眼）0.94–1.00 mm；23 头兵蚁（17 巢群）头长至上颚外侧基部 0.93–1.20 mm、头最大宽 1.00–1.27 mm、前胸背板宽 0.89–1.30 mm、左上颚长 0.56–0.65 mm。该种采集于金合欢（<i>Acacia</i>）林地和河岸林中活树及半枯树木的硬木内。",
+     "text_en": "According to Bacchus (1987), <i>Cryptotermes silvestrii</i> was described as a new species to accommodate material misidentified as <i>Cryptotermes havilandi</i> by Silvestri (1914). The holotype soldier is from Nkpoku, Nigeria (collected by W. A. Sands; deposited in BMNH), with additional material from Nigeria and Brazzaville. Measured series give, for 16 imagoes, head length to lateral base of mandibles 0.89–0.94 mm and maximum head width with eyes 0.94–1.00 mm; for 23 soldiers (17 nest series), head length to lateral base of mandibles 0.93–1.20 mm, maximum head width 1.00–1.27 mm, maximum pronotum width 0.89–1.30 mm, and left mandible length 0.56–0.65 mm. It has been collected in the hardwood of living and partially dead trees in <i>Acacia</i> woodland and riverine forests.",
+     "text_es": "Según Bacchus (1987), <i>Cryptotermes silvestrii</i> fue descrita como especie nueva para resolver la identificación errónea de Silvestri (1914) como <i>Cryptotermes havilandi</i>. El soldado holotipo procede de Nkpoku, Nigeria (recolectado por W. A. Sands; depositado en BMNH), con material adicional de Nigeria y Brazzaville. Las series medidas registran, en 16 imagos, longitud cefálica de 0,89–0,94 mm y anchura cefálica máxima con ojos de 0,94–1,00 mm; en 23 soldados (17 nidos), longitud cefálica de 0,93–1,20 mm, anchura cefálica máxima de 1,00–1,27 mm, anchura máxima del pronoto de 0,89–1,30 mm y longitud mandibular izquierda de 0,56–0,65 mm. Se ha recolectado en madera dura de árboles vivos y parcialmente muertos en bosques de <i>Acacia</i> y bosques ribereños.",
+     "src": [
+      "S0724"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0724",
+   "citation": "Bacchus, S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7. London: Tropical Development and Research Institute.",
+   "url": ""
+  }
+ ]
+}

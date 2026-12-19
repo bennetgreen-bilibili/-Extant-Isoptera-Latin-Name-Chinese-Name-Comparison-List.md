@@ -32,46 +32,51 @@
  "isTypeSpecies": false,
  "latin": "Velocitermes uniformis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
-    "antennae": [
-     "触角节多少延长。"
-    ],
     "color": [
-     "唇基约与半宽等长或略短，常呈暗色，颜色多与额相同或仅稍浅；"
+     "头黑褐色具光泽，长略大于宽，密被长毛；",
+     "触角黄褐色，15 节，第 3 节长约为第 2 节的 2 倍。",
+     "前胸背板深栗褐色，前缘近直，后缘凸，长 0.80 mm、宽 1.20 mm。"
     ],
     "eyes": [
-     "复眼位于头侧、相对小、强烈凸出；"
+     "复眼黑大（长径 0.35 mm）；",
+     "单眼大而延长，距复眼小于其短径。"
     ],
-    "head": [
-     "复眼位于头侧、相对小、强烈凸出；"
+    "fontanelle": [
+     "囟线状，中部缢缩。"
     ],
-    "mandibles": [
-     "左上颚第 1 齿约与第 2 齿等长；"
+    "measurements": [
+     "复眼黑大（长径 0.35 mm）；",
+     "前胸背板深栗褐色，前缘近直，后缘凸，长 0.80 mm、宽 1.20 mm。",
+     "翅显著白色透明，前翅长 11.5 mm、宽 2.80 mm；",
+     "连翅长 13.5 mm，去翅长 7.5 mm，头长 1.35 mm、宽 1.35 mm，后足胫节长 1.85 mm。"
     ]
    },
    "soldier": {
-    "antennae": [
-     "触角 14 节；"
+    "color": [
+     "大兵蚁：头深栗褐至黑色，后缘与触角基部较浅，鼻突尖浅栗色；",
+     "触角浅栗褐色，14 节，第 3 节细长亚棒状，长度超过第 2 节的 2 倍且长于第 4 节。"
+    ],
+    "head": [
+     "头半梨形，前 1/3 处显著缢缩，鼻突与头成圆鞍形，头背具 3 排长刚毛。"
     ],
     "mandibles": [
-     "上颚具端突；"
+     "上颚显露、细长。"
+    ],
+    "pilosity": [
+     "头半梨形，前 1/3 处显著缢缩，鼻突与头成圆鞍形，头背具 3 排长刚毛。"
     ]
    }
   },
-  "diagnosis": [
-   "有翅成虫复眼位于头侧、相对小但强烈凸出，唇基多与额同色或仅稍浅，头多卵形且后头发达，触角节多少延长，左上颚第 1 齿约与第 2 齿等长；",
-   "兵蚁具两级（相当于 Diversitermes 的中型与小型），上颚具端突，触角 14 节，足长。",
-   "Holmgren 认为本属无疑与 Diversitermes 近缘，很可能源自一个原本三型的亚属、最大兵蚁型已退化，同时有翅成虫头形较伸长、复眼较小而更凸出，生活上转为昼行、以长足迁徙并储粮。",
-   "Sands（1965）把本属与 Tenuirostritermes、Diversitermes 同置于以新热带为主的一个支系。"
-  ],
+  "diagnosis": [],
   "genus": "velocitermes",
   "latin": "Velocitermes uniformis",
   "source": {
-   "citation": "Holmgren, N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Termitidae, Isoptera. Kungliga Svenska Vetenskapsakademiens Handlingar, 48(4): 59–62, 68–72.",
-   "id": "S0033",
-   "locator": "p. 60（有翅成虫检索表 ee/d），p. 61–62（兵蚁检索表 cc），p. 71（系统学讨论）"
+   "citation": "Snyder T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921–1922. Proceedings of the United States National Museum 68(14): 1–76.",
+   "id": "S0082",
+   "locator": "pp. 39–40, Nasutitermes (Velocitermes) uniformis sp. nov."
   },
   "status": "ok",
   "zh": "单型快白蚁"

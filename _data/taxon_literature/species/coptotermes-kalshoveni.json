@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "选模指定与种间比较",
+   "heading_en": "Lectotype designation and species comparison",
+   "heading_es": "Designación de lectotipo y comparación específica",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1956）研究，基于瑞典隆德大学（Lund University）动物研究所 C. L. Lindroth 借出的 Kemner 藏品同模标本（cotypes），该研究为爪哇的卡尔斯霍芬乳白蚁（<i>Coptotermes kalshoveni</i>）指定了全选模（hololectotype），仍保存于隆德大学的 Kemner 收藏中。同时指出该种与马来亚的文冬乳白蚁（<i>Coptotermes bentongensis</i>）相近，但后者头形更狭长、上颚内弯更显著且后颏中部缢缩更强。",
+     "text_en": "According to Krishna (1956), using cotypes from Kemner's collection loaned by C. L. Lindroth at Lund University, Sweden, a hololectotype was designated for <i>Coptotermes kalshoveni</i> (from Java), deposited in Kemner's collection at the Zoological Institution, Lund University. The species was compared with <i>Coptotermes bentongensis</i> from Malaya, which differs in having a longer, narrower head, more incurved mandibles, and a more strongly constricted postmentum.",
+     "text_es": "Según Krishna (1956), a partir de cotipos de la colección Kemner cedidos por C. L. Lindroth en la Universidad de Lund (Suecia), se designó un hololectotipo para <i>Coptotermes kalshoveni</i> (de Java), depositado en dicha colección en la Institución Zoológica de la Universidad de Lund. La especie se comparó con <i>Coptotermes bentongensis</i> de Malasia, que se distingue por su cabeza más larga y estrecha, mandíbulas más curvadas hacia dentro y posmentón más fuertemente contraído.",
+     "src": [
+      "S0723"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0723",
+   "citation": "Krishna, K. 1956. Two new species of Coptotermes Wasmann from Malaya (Isoptera, Rhinotermitidae, Coptotermitinae). American Museum Novitates 1809: 1–11.",
+   "url": "https://archive.org/details/twonewspeciesco1809kris"
+  }
+ ]
+}

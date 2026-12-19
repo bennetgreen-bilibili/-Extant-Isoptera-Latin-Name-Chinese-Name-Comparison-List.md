@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革与肠道特征",
+   "heading_en": "Taxonomic history and gut features",
+   "heading_es": "Historia taxonómica y características intestinales",
+   "paragraphs": [
+    {
+     "text": "根据 Sands（1972）研究，武白蚁属（<i>Hoplotermes</i>）的肠道结构几乎与弓白蚁属（<i>Amitermes</i>）相同，但已适应土食性（soil-feeding）。该研究当时将其从广义弓白蚁亚科（<i>Amitermitinae</i>）移入当时的白蚁亚科（<i>Termitinae</i>）；本站现将武白蚁属（<i>Hoplotermes</i>）置于白蚁科（<i>Termitidae</i>）弓白蚁亚科（<i>Amitermitinae</i>）。",
+     "text_en": "According to Sands (1972), <i>Hoplotermes</i> has a gut pattern virtually identical with that of <i>Amitermes</i>, but adapted to soil-feeding. Sands then transferred it from the former subfamily <i>Amitermitinae</i> to <i>Termitinae</i> as then defined; this site currently places <i>Hoplotermes</i> in the subfamily <i>Amitermitinae</i> (family <i>Termitidae</i>).",
+     "text_es": "Según Sands (1972), <i>Hoplotermes</i> presenta un patrón intestinal prácticamente idéntico al de <i>Amitermes</i>, pero adaptado a la geófagia. El autor lo transfirió entonces de la antigua subfamilia <i>Amitermitinae</i> a <i>Termitinae</i> según se definía en esa época; este sitio ubica actualmente a <i>Hoplotermes</i> en la subfamilia <i>Amitermitinae</i> (familia <i>Termitidae</i>).",
+     "src": [
+      "S0074"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0074",
+   "citation": "Sands, W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology, Supplement 18: 1–244.",
+   "url": "https://doi.org/10.5962/p.192782"
   }
  ]
 }

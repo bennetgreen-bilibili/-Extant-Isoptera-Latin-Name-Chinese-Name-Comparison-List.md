@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "工蚁砂囊武装特征",
+   "heading_en": "Worker gizzard armature",
+   "heading_es": "Armadura de la molleja obrera",
+   "paragraphs": [
+    {
+     "text": "根据 Romero Arias 等（2020）研究，采自喀麦隆（巢群编号 CMRT207、CMRT017、CMRT030）的高兴无刃白蚁（<i>Astratotermes hilarus</i>）属于无兵蚁的第 III 取食类群；尽管其肠阀结构非常常规，但它拥有研究物种中最具鉴别意义的砂囊武装之一，垫丘后部具骨化基板并支撑发育良好的钩状刺，刺尖逆食糜流向朝前。作者认为这类强骨化刺可能在食糜离开砂囊前撕裂或解离土壤团聚体，从而促进中肠内白蚁自身或共生菌酶的作用。",
+     "text_en": "According to Romero Arias et al. (2020), specimens of <i>Astratotermes hilarus</i> from Cameroon (colonies CMRT207, CMRT017, and CMRT030) represent a soldierless feeding group III species. Although its enteric valve is very conventional, it possesses one of the most distinctive gizzard armatures observed in the study, with a sclerotized basal plate bearing well-developed hooked spines anchored in the posterior part of the pulvilli and directed against the gut flow. The authors suggest such strongly sclerotized spines may lacerate or dissociate soil aggregates before leaving the gizzard, facilitating enzyme access in the midgut.",
+     "text_es": "Según Romero Arias et al. (2020), los ejemplares de <i>Astratotermes hilarus</i> de Camerún (colonias CMRT207, CMRT017 y CMRT030) corresponden a una especie sin soldados del grupo trófico III. Aunque su válvula entérica es muy convencional, posee una de las armaduras de molleja más distintivas observadas en el estudio, con una placa basal esclerotizada que sostiene espinas ganchudas bien desarrolladas ancladas en la parte posterior de los pulvilos y dirigidas contra el flujo intestinal. Los autores sugieren que dichas espinas podrían lacerar o disociar agregados de suelo antes de salir de la molleja, facilitando la acción enzimática en el intestino medio.",
+     "src": [
+      "S0846"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0846",
+   "citation": "Romero Arias, J., Chevalier, C., & Roisin, Y. 2020. Anatomical specializations of the gizzard in soil-feeding termites (Termitidae, Apicotermitinae): Taxonomical and functional implications. Arthropod Structure & Development, 57: 100942.",
+   "url": "https://doi.org/10.1016/j.asd.2020.100942"
+  }
+ ]
+}

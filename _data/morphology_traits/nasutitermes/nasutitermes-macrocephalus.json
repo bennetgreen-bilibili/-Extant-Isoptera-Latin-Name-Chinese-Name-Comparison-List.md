@@ -1,10 +1,29 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角第 3 节明显长于第 2 节，第 4 节略短于第 3 节，第 5 节稍长于第 4 节（注：原文印刷作 18 节）。"
+   ],
+   "color": [
+    "头部赭黄色，其余体部淡黄白色。"
+   ],
+   "head": [
+    "头近圆形，鼻突较长且渐细。"
+   ],
+   "measurements": [
+    "体长 5 mm，头长 2.1 mm，头宽 1.45 mm，鼻突长 1 mm。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "nasutitermes",
  "latin": "Nasutitermes macrocephalus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Filippo Silvestri (1903). Contribuzione alla conoscenza dei termitidi e termitofili dell' America meridionale.",
+  "id": "S0895",
+  "locator": "49. Eutermes Rippertii subsp. macrocephalus n., Miles & Operarius"
+ },
+ "status": "ok",
  "zh": "大头象白蚁"
 }

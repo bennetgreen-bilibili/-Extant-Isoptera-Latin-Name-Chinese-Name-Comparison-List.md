@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "异名、分布与生物学",
+   "heading_en": "Synonymy, distribution, and biology",
+   "heading_es": "Sinonimia, distribución y biología",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1932）研究，作者在检视来自新南威尔士、联邦首都领地、维多利亚和西澳大利亚的大量完整群体系列后确认，此前于 1927 年记述的 <i>Leucotermes occiduus</i> Hill 为好斗异白蚁（<i>Heterotermes ferox</i>）Froggatt 的异名，并补充了多地分布记录（如新南威尔士 Leura 海拔 3,200 英尺、联邦首都领地 2,100–2,600 英尺）。",
+     "text_en": "According to Hill (1932), examination of numerous complete series from New South Wales, the Federal Capital Territory, Victoria, and Western Australia established that <i>Leucotermes occiduus</i> Hill, 1927 is synonymous with <i>Heterotermes ferox</i> Froggatt, with additional locality records including Leura (3,200 ft) in New South Wales and localities at 2,100–2,600 ft in the Federal Capital Territory.",
+     "text_es": "Según Hill (1932), el examen de numerosas series completas de Nueva Gales del Sur, el Territorio de la Capital Federal, Victoria y Australia Occidental estableció que <i>Leucotermes occiduus</i> Hill, 1927 es sinónimo de <i>Heterotermes ferox</i> Froggatt, añadiendo localidades como Leura (3.200 pies) en Nueva Gales del Sur y sitios entre 2.100 y 2.600 pies en el Territorio de la Capital Federal.",
+     "src": [
+      "S0875"
+     ]
+    },
+    {
+     "text": "根据 Hill（1932）研究，好斗异白蚁（<i>Heterotermes ferox</i>）通常在石块和倒木下形成小型群体，偶见于其他白蚁或蚂蚁（<i>Iridomyrmex detectus</i>）巢丘以及枯树中；该种对进口软木具有很强破坏性，但对当地硬木损害较小；有翅成虫采集期为 10 月 25 日（新南威尔士）至次年 5 月 27 日（西澳大利亚）。",
+     "text_en": "According to Hill (1932), <i>Heterotermes ferox</i> forms small colonies under stones and logs, and occasionally occurs in mounds of other termites and ants (<i>Iridomyrmex detectus</i>) as well as in dead trees. It is often very destructive to imported softwoods while causing little damage to local hardwoods; winged adults were recorded from 25 October (New South Wales) to 27 May (Western Australia).",
+     "text_es": "Según Hill (1932), <i>Heterotermes ferox</i> forma pequeñas colonias bajo piedras y troncos, y ocasionalmente aparece en montículos de otras termitas y hormigas (<i>Iridomyrmex detectus</i>), así como en árboles muertos. Suele ser muy destructiva para las maderas blandas importadas, pero causa poco daño a las maderas duras locales; los alados se registraron del 25 de octubre (Nueva Gales del Sur) al 27 de mayo (Australia Occidental).",
+     "src": [
+      "S0875"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0875",
+   "citation": "Hill, G. F. 1932. Australian termites (Isoptera). Biological notes and descriptions of new species. Proceedings of the Royal Society of Victoria, 44 (N.S.), Pt. II: 134–154.",
+   "url": "https://archive.org/details/biostor-258804"
+  }
+ ]
+}

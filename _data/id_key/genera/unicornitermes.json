@@ -1,0 +1,23 @@
+{
+  "genus_id": "unicornitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "cubitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0847"
+  ],
+  "notes": {
+    "zh-CN": "工蚁头卵形，触角 14 节，前胫端距 3 枚，中后胫 2 枚；肠瓣六辐射对称；仅 U. gaerdesi。",
+    "en": "Worker head ovoid, 14 antennal segments, 3 fore tibial spurs, 2 mid/hind spurs; enteric valve hexaradial; monotypic (U. gaerdesi).",
+    "es": "Obrera con cabeza ovoide, 14 artejos antenales, 3 espolones tibiales anteriores y 2 medios/posteriores; válvula entérica hexarradial; monotípico (U. gaerdesi)."
+  },
+  "traits": {
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "genus_id": "batillitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "cubitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0839"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头近方形，额前突成喙状，上颚细长、侧视明显弯曲，触角 14 节；工蚁触角 14 节，肠瓣六阶对称具刺。",
+    "en": "Soldier head subsquare, frons projecting into a beak, mandibles slender and bent in lateral view, 14 antennal segments; worker 14 segments, enteric valve hexaradial with spines.",
+    "es": "Soldado con cabeza subcuadrada, frente proyectada en pico, mandíbulas delgadas y curvadas lateralmente, 14 artejos; obrera 14 artejos, válvula entérica hexarradial con espinas."
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_mandible_form": [
+      "straight_tapered"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

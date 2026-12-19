@@ -1,10 +1,18 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "头淡褐红至黑色，具少数散生毛；",
+  "触角褐色，基节略深，第 3 节与第 4 节等长。",
+  "量度（据 Holmgren 1914，mm）：连鼻头长 2.00–2.08，无鼻头长 1.14，头宽 1.14–1.19，前胸背板长 0.33–0.36、宽 0.65–0.67。"
+ ],
  "genus": "hospitalitermes",
  "latin": "Hospitalitermes butteli",
- "source": {},
+ "source": {
+  "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+  "id": "S0879",
+  "locator": "Hospitalitermes butteli (Holmgren) (key to soldiers)"
+ },
  "status": "no_source",
  "zh": "巴特须白蚁"
 }

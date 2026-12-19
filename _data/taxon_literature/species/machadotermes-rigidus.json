@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "模式标本、量度与生态习性",
+   "heading_en": "Type series, measurements, and habits",
+   "heading_es": "Serie tipo, medidas y hábitos",
+   "paragraphs": [
+    {
+     "text": "根据 Collins（1977）研究，强直剑白蚁（<i>Machadotermes rigidus</i>）的模式产地为喀麦隆萨纳加-马里蒂姆省埃代阿-马里恩堡森林保护区（Edea-Marienberg Forest Reserve）蒂松戈湖（Lac Tissongo，3°36′N，9°47′E），采集时间为 1973 年 8 月。模式系列包括来自模式巢群的 1 头正模兵蚁、2 头副模兵蚁和 2 头工蚁，保藏于伦敦自然历史博物馆（BMNH）。3 头兵蚁量度为：头长 2.2–2.4 mm（均值 2.3 mm），头宽 1.75–1.85 mm（均值 1.79 mm），左大颚长 0.77–0.82 mm（均值 0.798 mm），前胸背板宽 1.4–1.51 mm（均值 1.44 mm），后足胫节长 1.35–1.45 mm（均值 1.39 mm）；2 头工蚁头宽 1.26–1.28 mm（均值 1.27 mm），左大颚指数 0.753，右大颚指数 0.868。",
+     "text_en": "According to Collins (1977), the type locality of <i>Machadotermes rigidus</i> is Lac Tissongo (3°36′N, 9°47′E) in the Edea-Marienberg Forest Reserve, Sanaga-Maritime, Cameroon, collected in August 1973. The type series consists of a holotype soldier, two paratype soldiers, and two workers from the type colony, deposited in the Natural History Museum, London (BMNH). Measurements of three soldiers are: head length 2.2–2.4 mm (mean 2.3 mm), head width 1.75–1.85 mm (mean 1.79 mm), left mandible length 0.77–0.82 mm (mean 0.798 mm), pronotum width 1.4–1.51 mm (mean 1.44 mm), and hind tibia length 1.35–1.45 mm (mean 1.39 mm). Two workers measured had head width 1.26–1.28 mm (mean 1.27 mm), left mandible index 0.753, and right mandible index 0.868.",
+     "text_es": "Según Collins (1977), la localidad tipo de <i>Machadotermes rigidus</i> es el lago Tissongo (3°36′N, 9°47′E) en la Reserva Forestal de Edea-Marienberg, Sanaga-Maritime, Camerún, recolectada en agosto de 1973. La serie tipo consta de un soldado holotipo, dos soldados paratipos y dos obreras de la colonia tipo, depositados en el Museo de Historia Natural de Londres (BMNH). Las medidas de tres soldados son: longitud cefálica 2.2–2.4 mm (media 2.3 mm), anchura cefálica 1.75–1.85 mm (media 1.79 mm), longitud de la mandíbula izquierda 0.77–0.82 mm (media 0.798 mm), anchura del pronoto 1.4–1.51 mm (media 1.44 mm) y longitud de la tibia posterior 1.35–1.45 mm (media 1.39 mm). Dos obreras midieron una anchura cefálica de 1.26–1.28 mm (media 1.27 mm), índice mandibular izquierdo 0.753 e índice mandibular derecho 0.868.",
+     "src": [
+      "S0841"
+     ]
+    },
+    {
+     "text": "根据 Collins（1977）研究，强直剑白蚁（<i>Machadotermes rigidus</i>）标本采自一株直立但高度腐朽且积水的 <i>Lophira</i> 属树木中，距地面约 2 英尺，未发现蚁巢；但根据肠道及内容物检查，该种本质上属于土食性白蚁。其兵蚁触角 15 节，头部高度骨化，前胸背板宽大且与加厚的侧板共同形成防御性支撑结构；工蚁肠阀呈两侧对称，具 6 个分为三种大小的瓣叶，均具后缘梳状刺与多排尖刺。",
+     "text_en": "According to Collins (1977), specimens of <i>Machadotermes rigidus</i> were collected from a standing, very rotten and waterlogged tree of the genus <i>Lophira</i> approximately 2 ft above the ground, with no nest found; however, examination of the gut and its contents indicated that the species is basically a soil-feeder. The soldier has 15-articled antennae, a strongly sclerotized head, and a heavily armored prothorax supported by pleural struts; the worker enteric valve is bilaterally symmetrical with six lobes of three different sizes bearing posterior comb-edged spines and multiple rows of sharp spines.",
+     "text_es": "Según Collins (1977), los ejemplares de <i>Machadotermes rigidus</i> fueron recolectados en un árbol en pie muy podrido y anegado del género <i>Lophira</i> a aproximadamente 2 pies del suelo, sin encontrarse nido; no obstante, el examen del intestino y su contenido indicó que la especie es básicamente humívora. El soldado posee antenas de 15 artejos, cabeza fuertemente esclerotizada y un protórax reforzado por puntales pleurales; la válvula entérica de la obrera es bilateralmente simétrica con seis lóbulos de tres tamaños diferentes provistos de espinas posteriores en peine y varias filas de espinas agudas.",
+     "src": [
+      "S0841"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0841",
+   "citation": "Collins, N. M. 1977. Two new termites (Isoptera) from the United Republic of Cameroon. Systematic Entomology, 2: 95–104.",
+   "url": "https://doi.org/10.1111/j.1365-3113.1977.tb00364.x"
+  }
+ ]
+}

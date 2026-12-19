@@ -2,12 +2,28 @@
   "genus_id": "rostrotermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "unencoded",
-  "sources": [],
+  "status": "partial",
+  "sources": [
+    "S0847"
+  ],
   "notes": {
-    "zh-CN": "站内尚缺属级形态描述，待补录文献后编码。",
-    "en": "Genus-level morphological description pending source curation.",
-    "es": "Descripción morfológica de género pendiente de documentación."
+    "zh-CN": "工蚁触角 14–15 节，胫距 3:2:2，左颚端齿远长于第 1 缘齿，肠瓣外翻具弯钩刺。",
+    "en": "Worker 14–15 antennal segments, spurs 3:2:2, left apical tooth far longer than M1, everted enteric valve with curved/hooked spines.",
+    "es": "Obrera con 14–15 artejos antenales, espolones 3:2:2, diente apical izquierdo mucho mayor que M1, válvula entérica evertida con espinas curvadas o ganchudas."
   },
-  "traits": {}
+  "traits": {
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_mandible_apical": [
+      "long"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_antennal_count": [
+      14,
+      15
+    ]
+  }
 }

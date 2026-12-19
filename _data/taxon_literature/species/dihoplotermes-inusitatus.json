@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与量度",
+   "heading_en": "Original description and measurements",
+   "heading_es": "Descripción original y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Araujo（1961）研究，非凡双戟白蚁（<i>Dihoplotermes inusitatus</i>）为双戟白蚁属（<i>Dihoplotermes</i>）模式种，模式巢（编号 3.255，1950 年 10 月 31 日）采自巴西圣保罗市莫伦比（Morumbi, São Paulo, SP），含 6 头大型兵蚁（正模与副模）、7 头小型兵蚁（正模与副模）及大量有翅成虫（形态模与副模）；另有多处副模产地，包括圣保罗州 Tatuí、米纳斯吉拉斯州 Juiz de Fora 与 Campanha、巴拉那州 Lapa（Curitiba–Rio Negro 公路 50 km 处）及里约热内卢州 Itatiaia。多个采集记录显示其与解甲白蚁属（<i>Anoplotermes</i>）、戟白蚁属（<i>Armitermes</i>）、歧白蚁属（<i>Diversitermes</i>）或齿尖白蚁属（<i>Dentispicotermes</i>）同巢或共栖。",
+     "text_en": "According to Araujo (1961), <i>Dihoplotermes inusitatus</i> is the type species of <i>Dihoplotermes</i>, with the type series (No. 3.255, 31 October 1950) collected at Morumbi, São Paulo, SP, Brazil, comprising 6 major soldiers (holotype and paratypes), 7 minor soldiers (holotype and paratypes), and numerous alates (morphotypes and paratypes). Additional paratype localities span Tatuí (SP), Juiz de Fora and Campanha (MG), Lapa (PR), and Itatiaia (RJ). Several collections were found associated with termites of <i>Anoplotermes</i>, <i>Armitermes</i>, <i>Diversitermes</i>, and <i>Dentispicotermes</i>.",
+     "text_es": "Según Araujo (1961), <i>Dihoplotermes inusitatus</i> es la especie tipo de <i>Dihoplotermes</i>; la serie tipo (n.º 3.255, 31 de octubre de 1950) se recolectó en Morumbi, São Paulo, SP, Brasil, e incluye 6 soldados mayores (holotipo y paratipos), 7 soldados menores (holotipo y paratipos) y numerosos alados (morfotipos y paratipos). Otras localidades paratipo abarcan Tatuí (SP), Juiz de Fora y Campanha (MG), Lapa (PR) e Itatiaia (RJ). Varias muestras se hallaron asociadas con termitas de <i>Anoplotermes</i>, <i>Armitermes</i>, <i>Diversitermes</i> y <i>Dentispicotermes</i>.",
+     "src": [
+      "S0715"
+     ]
+    },
+    {
+     "text": "根据 Araujo（1961）研究，非凡双戟白蚁（<i>Dihoplotermes inusitatus</i>）大型与小型兵蚁均具 14 节触角（第 2–4 节近等长），但上颚比例差异显著：大型兵蚁上颚粗壮且强烈不对称，长度约为头长的 61%；小型兵蚁上颚纤细且仅略不对称，长度较头长多约 10%。11 头大型兵蚁头至额突尖端长 2.25–3.38 mm（均值 3.07 mm），头至上颚基部长 1.95–2.70 mm（均值 2.48 mm），后颏长 1.20–1.88 mm（均值 1.56 mm）。有翅成虫触角 15 节，10 头量度中前翅自翅鳞起长 7.07–7.64 mm（均值 7.41 mm），宽 1.70–1.84 mm（均值 1.77 mm）。",
+     "text_en": "According to Araujo (1961), both major and minor soldiers of <i>Dihoplotermes inusitatus</i> have 14-segmented antennae (segments II–IV subequal), but differ markedly in mandibular proportions: major soldiers have stout, strongly asymmetrical mandibles equal to 61% of head length, whereas minor soldiers have slenderer, slightly asymmetrical mandibles 10% longer than the head. In 11 major soldiers, head length to tip of frontal projection is 2.25–3.38 mm (mean 3.07 mm), head length to base of mandibles is 1.95–2.70 mm (mean 2.48 mm), and postmentum length is 1.20–1.88 mm (mean 1.56 mm). Imagoes have 15-segmented antennae, and in 10 specimens the forewing from suture measures 7.07–7.64 mm long (mean 7.41 mm) and 1.70–1.84 mm wide (mean 1.77 mm).",
+     "text_es": "Según Araujo (1961), tanto los soldados mayores como los menores de <i>Dihoplotermes inusitatus</i> poseen antenas de 14 segmentos (segmentos II–IV subiguales), pero difieren notablemente en las proporciones mandibulares: en los soldados mayores las mandíbulas son robustas y fuertemente asimétricas (61% de la longitud cefálica), mientras que en los menores son más delgadas, ligeramente asimétricas y un 10% más largas que la cabeza. En 11 soldados mayores, la longitud cefálica hasta la punta de la proyección frontal es de 2.25–3.38 mm (media 3.07 mm), hasta la base de las mandíbulas de 1.95–2.70 mm (media 2.48 mm) y la longitud del postmentón de 1.20–1.88 mm (media 1.56 mm). Los imagos tienen antenas de 15 segmentos, y en 10 ejemplares el ala anterior desde la sutura mide 7.07–7.64 mm de largo (media 7.41 mm) y 1.70–1.84 mm de ancho (media 1.77 mm).",
+     "src": [
+      "S0715"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0715",
+   "citation": "Araujo, R. L. 1961. New genus and species of Brazilian termite (Isoptera, Termitidae). Revista Brasileira de Biologia, 21(1): 105–111.",
+   "url": "https://archive.org/details/brazilian-journal-of-biology_1961-06_21_1"
+  }
+ ]
+}

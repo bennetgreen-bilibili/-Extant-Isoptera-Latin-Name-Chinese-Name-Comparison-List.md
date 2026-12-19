@@ -1,0 +1,17 @@
+{
+  "zh_name": "大后琥珀白蚁",
+  "note": "据 Sjöstedt (1925) 原始描述（原组合 Neotermes amplus）改写，原文德文；由 Internet Archive OCR 文本核读。",
+  "sources": [
+    {
+      "id": "S0516",
+      "citation": "Sjöstedt Y. 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53–55.",
+      "locator": "p. 53, Neotermes amplus n. sp."
+    }
+  ],
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "复眼清晰可见。头宽 2.30–2.50 mm；连上颚头长 6–6.25 mm；头长明显大于宽（长宽比 66:42）。上颚具较大齿。触角第 3 节远大于第 2 节。近缘于 N. laticollis Holmgren。"
+    }
+  ]
+}

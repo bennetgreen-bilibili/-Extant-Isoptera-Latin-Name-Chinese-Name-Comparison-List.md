@@ -1,0 +1,25 @@
+{
+  "zh_name": "望加锡长鼻白蚁",
+  "note": "据 Maiti (2006)《鼻白蚁科世界专著》（引 Kemner 1934 与 Ahmad 1965）描述改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0871",
+      "citation": "Maiti P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
+      "locator": "pp. 203–204, Schedorhinotermes makassarensis Kemner"
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "头褐色，极疏被毛，圆形。囟显著、圆形，位于皱褶区，向前具纵沟。后唇基三角形，基部强骨化、前部圆。上唇穹隆状，具直立毛。触角第 3 节长于第 2 节，第 4 节最短。复眼强突出。单眼小、卵形，距复眼超过其长径。前胸背板近等长宽，前后缘微外凸，角较圆。量度（据 Kemner 1934，mm）：头宽 1.71–1.80，至唇基端头长 1.60，复眼长径 0.42、短径 0.39，单眼 0.137×0.120，眼单眼距 0.10，前胸背板长 0.78–0.88、宽 1.40–1.46。"
+    },
+    {
+      "label": "大兵蚁",
+      "text": "头淡褐色，近无毛，长近等于宽，侧缘微外凸，后缘宽圆。囟圆形，向前具沟达上唇端。上唇基宽、向前收窄，端分二叶，端缘具微毛。上颚短粗，左上颚具 2 枚尖锐缘齿，右上颚具 1 枚更尖缘齿。触角第 3 节长于第 2 节，第 4 节最短。后颏略宽于腰部。前胸背板窄于头，前缘外凸，后缘中央凹缺。"
+    },
+    {
+      "label": "小兵蚁",
+      "text": "与大兵蚁相似，但体型较小。"
+    }
+  ]
+}

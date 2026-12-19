@@ -1,0 +1,17 @@
+{
+  "zh_name": "克雷珀林瓢白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Bulbitermes kraepelini (Holmgren) (key to imagoes)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（有翅成虫）",
+      "text": "头宽与前胸背板宽之差 0.23 mm；头淡褐色，疏被毛。触角第 2、3、4 节近等。前胸背板梯形，前缘直，后缘微凹。量度（据 Holmgren 1913，mm）：头宽 1.33，前胸背板长 0.68、宽 1.10。"
+    }
+  ]
+}

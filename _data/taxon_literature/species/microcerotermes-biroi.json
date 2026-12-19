@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "先锋入侵与补充繁殖蚁",
@@ -54,6 +54,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态、巢结构与群落季节组成",
+   "heading_en": "Morphology, nest structure, and seasonal caste composition",
+   "heading_es": "Morfología, estructura del nido y composición estacional",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1911）研究，该研究当时将锯白蚁属（<i>Microcerotermes</i>）置于后白蚁科（旧名 Metatermitidae；本站现置于锯白蚁亚科 Microcerotermitinae、白蚁科 Termitidae）。比罗锯白蚁（<i>Microcerotermes biroi</i>）分布记录于德属新几内亚（Stephansort、Gaget Island、Friedrich-Wilhelms-Hafen，据 Desneux；塞皮克河 Sepik，Schultze 采集）及荷属新几内亚（Mava 河，Moszkowski 采集）。该研究认为 Desneux 定名的狭小锯白蚁（<i>Microcerotermes brevior</i>，原为亚种 brevior）与比罗锯白蚁（<i>Microcerotermes biroi</i>）之间存在过渡类型，差异不足以立为亚种；并指出比罗锯白蚁（<i>Microcerotermes biroi</i>）近缘于遥远锯白蚁（<i>Microcerotermes distans</i>）、近缘锯白蚁（<i>Microcerotermes peraffinis</i>）与特纳锯白蚁（<i>Microcerotermes turneri</i>）。文中亦记述 1 头幼态补充蚁后，体型略小于真正蚁后但腹部同样肥大，复眼与单眼均极小，具小型三角形囟。",
+     "text_en": "According to Holmgren (1911), who placed <i>Microcerotermes</i> in the former family Metatermitidae (this site currently places it in Microcerotermitinae, Termitidae), <i>Microcerotermes biroi</i> was recorded from German New Guinea (Stephansort, Gaget Island, and Friedrich-Wilhelms-Hafen after Desneux; Sepik River collected by Schultze) and Dutch New Guinea (Mava River collected by Moszkowski). Holmgren considered <i>Microcerotermes brevior</i> (described by Desneux as a subspecies) indistinguishable because transitional forms appeared to occur, and noted close affinities to <i>Microcerotermes distans</i>, <i>Microcerotermes peraffinis</i>, and <i>Microcerotermes turneri</i>. He also described a neotenic queen slightly smaller than a primary queen but equally physogastric, with very small compound eyes and ocelli and a small triangular fontanelle.",
+     "text_es": "Según Holmgren (1911), que ubicó a <i>Microcerotermes</i> en la antigua familia Metatermitidae (este sitio lo sitúa actualmente en Microcerotermitinae, Termitidae), <i>Microcerotermes biroi</i> se registró en Nueva Guinea Alemana (Stephansort, isla Gaget y Friedrich-Wilhelms-Hafen según Desneux; río Sepik recolectado por Schultze) y Nueva Guinea Neerlandesa (río Mava recolectado por Moszkowski). Holmgren consideró que <i>Microcerotermes brevior</i> (descrita por Desneux como subespecie) no difería suficientemente por existir formas intermedias, y señaló afinidades estrechas con <i>Microcerotermes distans</i>, <i>Microcerotermes peraffinis</i> y <i>Microcerotermes turneri</i>. También describió una reina neoténica algo menor que una reina verdadera pero igualmente fisogástrica, con ojos compuestos y ocelos muy pequeños y una pequeña fontanela triangular.",
+     "src": [
+      "S0689"
+     ]
+    },
+    {
+     "text": "根据 Holmgren（1911）研究，比罗锯白蚁（<i>Microcerotermes biroi</i>）不同月份采集的巢群中兵蚁比例存在明显差异：5 月 28 日样本及 6 月 26 日一份大型巢群样本均未见兵蚁，6 月 9 日样本与另一份 6 月 26 日样本中众多工蚁内仅含 1 头兵蚁（上述样本多为成熟定色工蚁）；而 10 月 7 日的一份小样本则含 5 头幼龄兵蚁及尚未完全着色的幼龄工蚁。此外，一份蚁巢碎块显示外层覆盖硬脆的木质纸壳（carton），具数个对外开口，内部巢室不规则。",
+     "text_en": "According to Holmgren (1911), nest series of <i>Microcerotermes biroi</i> collected at different dates showed pronounced seasonal variation in soldier representation: a 28 May collection and one large 26 June sample contained no soldiers, while a 9 June sample and another 26 June sample yielded only 1 soldier among numerous mature workers; by contrast, a small 7 October collection included 5 young soldiers together with young, incompletely pigmented workers. A nest fragment consisted of a somewhat brittle, woody carton outer layer with several external openings and irregular internal chambers.",
+     "text_es": "Según Holmgren (1911), las series de nidos de <i>Microcerotermes biroi</i> recolectadas en distintas fechas mostraron una marcada variación estacional en la presencia de soldados: una muestra del 28 de mayo y otra grande del 26 de junio carecían por completo de soldados, mientras que una muestra del 9 de junio y otra del 26 de junio contenían solo 1 soldado entre numerosas obreras maduras; en contraste, una pequeña muestra del 7 de octubre incluía 5 soldados jóvenes junto con obreras jóvenes aún sin pigmentación definitiva. Un fragmento de nido presentaba una capa externa de cartón leñoso algo quebradizo con varias aberturas exteriores y cámaras internas irregulares.",
+     "src": [
+      "S0689"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -70,6 +93,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0689",
+   "citation": "Holmgren, N. 1911. Neu-Guinea-Termiten. (Eingesandt im Mai 1911).",
+   "url": "https://doi.org/10.5281/zenodo.16017831"
   }
  ],
  "originals": []

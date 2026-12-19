@@ -1,10 +1,24 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "最接近 C. camerunensis Sjöstedt，但翅更窄（宽 3 mm 而非 4 mm），单眼窄而呈透镜形（非近圆形），前胸淡黄色。"
+   ],
+   "measurements": [
+    "最接近 C. camerunensis Sjöstedt，但翅更窄（宽 3 mm 而非 4 mm），单眼窄而呈透镜形（非近圆形），前胸淡黄色。",
+    "翅展 26.5–27.5 mm，连翅体长 15 mm，翅长 12 mm、宽 3 mm。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "neotermes",
  "latin": "Neotermes pallidicollis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1902. Neue afrikanische Termiten. Entomologisk Tidskrift 23(4): 302–304.",
+  "id": "S0860",
+  "locator": "p. 302, Calotermes pallidicollis n. sp."
+ },
+ "status": "ok",
  "zh": "灰颈新白蚁"
 }

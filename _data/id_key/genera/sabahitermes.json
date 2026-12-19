@@ -1,0 +1,41 @@
+{
+  "genus_id": "sabahitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "nasutitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0232",
+    "S0004"
+  ],
+  "notes": {
+    "zh-CN": "现用名 Sabahitermes（Snootitermes 为次异名）；兵蚁头背观近圆，鼻厚、宽圆锥形并上翘，密被长毛，触角 14 节；工蚁与成虫触角 15 节，胫距 2:2:2。",
+    "en": "Valid name Sabahitermes (Snootitermes syn.); soldier head nearly round dorsally, thick broad conical upturned nasus, densely hairy, 14 antennal segments; worker/alate 15 segments, spurs 2:2:2.",
+    "es": "Nombre válido Sabahitermes (Snootitermes sin.); soldado con cabeza casi redonda, nasa gruesa cónica y levantada, densamente pilosa, 14 artejos; obrera/alado 15 artejos, espolones 2:2:2."
+  },
+  "traits": {
+    "s_head_shape": [
+      "round"
+    ],
+    "s_nasus": [
+      "broad_conical"
+    ],
+    "s_setae": [
+      "many_long"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "w_antennal_count": [
+      15,
+      15
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

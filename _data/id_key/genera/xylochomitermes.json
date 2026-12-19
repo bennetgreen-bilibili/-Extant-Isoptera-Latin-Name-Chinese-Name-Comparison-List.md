@@ -1,0 +1,39 @@
+{
+  "genus_id": "xylochomitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "termitinae",
+  "status": "partial",
+  "sources": [
+    "S0080"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁头两侧平行细长，额突发达，侧瘤缺失，上唇长方形细长，触角 14（偶 13）节，胫距 3:2:2；成虫触角 15（偶 14）节，左颚指数 <1.0。",
+    "en": "Soldier head elongate parallel-sided, frontal process developed, no lateral tubercles, elongate rectangular labrum, 14 (rarely 13) antennal segments, spurs 3:2:2; alate 15 (rarely 14), LMI <1.0.",
+    "es": "Soldado con cabeza alargada de lados paralelos, proceso frontal desarrollado, sin tubérculos laterales, labro rectangular alargado, 14 (raramente 13) artejos, espolones 3:2:2; alado 15 (14), LMI <1,0."
+  },
+  "traits": {
+    "s_head_shape": [
+      "elongate_rectangular"
+    ],
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "absent"
+    ],
+    "s_labrum": [
+      "elongate"
+    ],
+    "s_antennal_count": [
+      13,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "a_antennal_count": [
+      14,
+      15
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "genus_id": "cristatitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "termitinae",
+  "status": "partial",
+  "sources": [
+    "S0080"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突发达，侧突有或无，上唇小、长方形，触角 14 节；有翅成虫触角 15 节，左颚指数 1.00–1.94。",
+    "en": "Soldier frontal process prominent, lateral projections present or absent, labrum small rectangular, 14 antennal segments; alate 15 segments, left mandible index 1.00–1.94.",
+    "es": "Soldado con proceso frontal prominente, proyecciones laterales presentes o ausentes, labro pequeño rectangular, 14 artejos; alado 15 artejos, índice mandibular izquierdo 1,00–1,94."
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "present",
+      "absent"
+    ],
+    "s_labrum": [
+      "small_short_tip"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ],
+    "a_antennal_count": [
+      15,
+      15
+    ]
+  }
+}

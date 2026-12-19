@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分类沿革与属征补充",
+   "heading_en": "Taxonomic history and emended generic diagnosis",
+   "heading_es": "Historia taxonómica y diagnosis genérica enmendada",
+   "paragraphs": [
+    {
+     "text": "根据 Torales 和 Fontes（2008）研究，倒钩白蚁属（<i>Onkotermes</i>）由 Constantino（2002）建立，用以容纳原置于同钩白蚁属（<i>Synhamitermes</i>）的南美种类短角倒钩白蚁（<i>Onkotermes brevicorniger</i>）。该研究当时将倒钩白蚁属（<i>Onkotermes</i>）置于白蚁科（Termitidae）白蚁亚科（Termitinae），本站现置于白蚁科（Termitidae）锯白蚁亚科（Microcerotermitinae）。随第二已知种瘤额倒钩白蚁（<i>Onkotermes corochus</i>）的记述，作者补充了属征：兵蚁上颚刃缘由微弯至强弯不等（刃部越长越弯曲），工蚁头部在背面观亦可呈圆形而非梯形，有翅成虫仍未知。",
+     "text_en": "According to Torales and Fontes (2008), <i>Onkotermes</i> was erected by Constantino (2002) to accommodate the South American species <i>Onkotermes brevicorniger</i>, which had formerly been placed in <i>Synhamitermes</i>. That study placed <i>Onkotermes</i> in Termitidae, Termitinae, whereas this site currently places it in Termitidae, Microcerotermitinae. With the description of a second species, <i>Onkotermes corochus</i>, the authors emended the generic diagnosis: the soldier mandibular blade varies from slightly curved to strongly curved (more curved in species with a longer blade), the worker head may be rounded rather than trapezoidal, and the alate remains unknown.",
+     "text_es": "Según Torales y Fontes (2008), <i>Onkotermes</i> fue establecido por Constantino (2002) para alojar a la especie sudamericana <i>Onkotermes brevicorniger</i>, anteriormente situada en <i>Synhamitermes</i>. Dicho estudio ubicó a <i>Onkotermes</i> en Termitidae, Termitinae, mientras que este sitio lo ubica actualmente en Termitidae, Microcerotermitinae. Con la descripción de una segunda especie, <i>Onkotermes corochus</i>, los autores enmendaron la diagnosis genérica: la lámina mandibular del soldado varía de ligeramente curvada a fuertemente curvada (más curvada en especies con lámina más larga), la cabeza del obrero puede ser redondeada en lugar de trapezoidal y el alado permanece desconocido.",
+     "src": [
+      "S0573"
+     ]
+    },
+    {
+     "text": "根据 Torales 和 Fontes（2008）研究，倒钩白蚁属（<i>Onkotermes</i>）在阿根廷已知仅含短角倒钩白蚁（<i>Onkotermes brevicorniger</i>）与瘤额倒钩白蚁（<i>Onkotermes corochus</i>）两种。由于觅食群体中往往包含数百头工蚁而极少采到兵蚁，工蚁消化道特征对日常鉴定尤为有用：其肠道盘曲与一段向前延伸的显著混合段在腹面观可通过透明的腹部体壁直接观察到，从而可在无兵蚁的情况下将该属工蚁识别到属级。",
+     "text_en": "According to Torales and Fontes (2008), both known species of <i>Onkotermes</i>—<i>Onkotermes brevicorniger</i> and <i>Onkotermes corochus</i>—are known only from Argentina. Because foraging groups commonly consist of hundreds of workers with soldiers rarely collected, the worker gut pattern is particularly useful for routine identification: the coiling of the gut associated with a prominent forward-running mixed segment is visible in ventral view through the transparent abdominal integument, allowing immediate generic identification of workers.",
+     "text_es": "Según Torales y Fontes (2008), las dos especies conocidas de <i>Onkotermes</i>—<i>Onkotermes brevicorniger</i> y <i>Onkotermes corochus</i>—solo se conocen de Argentina. Dado que los grupos de forrajeo suelen estar formados por cientos de obreros y raramente se recolectan soldados, el patrón intestinal del obrero resulta especialmente útil para la identificación rutinaria: el enrollamiento del intestino asociado a un prominente segmento mixto dirigido hacia adelante es visible en vista ventral a través del tegumento abdominal transparente, lo que permite identificar inmediatamente a los obreros hasta el nivel de género.",
+     "src": [
+      "S0573"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0573",
+   "citation": "Torales, G. J., & Fontes, L. R. 2008. Onkotermes corochus, a new species of termite from Argentina (Isoptera, Termitidae, Termitinae). Sociobiology 52(3): 471–484.",
+   "url": "https://archive.org/details/OnkotermesCorochusANewSpeciesOfTermiteFromArgentinaisoptera"
+  }
+ ]
+}

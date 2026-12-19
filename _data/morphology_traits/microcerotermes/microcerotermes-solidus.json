@@ -1,10 +1,18 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "分类与巢穴特征（Silvestri 1914）：采自几内亚卡库利马与卡马耶纳的标本与模式产地博拉马（几内亚比绍）标本完全一致；",
+  "作者在此将其由 M. parvus var. solidus 移作 M. zuluensis var. solidus。",
+  "巢筑于倒木侧面与地面之间，呈不规则卵圆形，栗褐色，内部结构与 M. fuscotibialis 巢相似。"
+ ],
  "genus": "microcerotermes",
  "latin": "Microcerotermes solidus",
- "source": {},
+ "source": {
+  "citation": "Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.",
+  "id": "S0534",
+  "locator": "Boll. Lab. Zool. gen. agr. Portici 9, p. 70 (Kakoulima, Camayenne; compared with Bolama types)"
+ },
  "status": "no_source",
  "zh": "坚硬锯白蚁"
 }

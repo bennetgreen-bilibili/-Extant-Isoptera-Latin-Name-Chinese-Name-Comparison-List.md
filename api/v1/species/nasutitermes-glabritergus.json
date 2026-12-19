@@ -31,7 +31,26 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes glabritergus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头囊黄色，背视卵圆形（区别于头橙色、背视三角形的 N. aurantius 及头褐至近黑的其他中美洲同属种）。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes glabritergus",
+  "source": {
+   "citation": "Scheffrahn R. H., Wang M., Bourguignon T., Rocha M. M. & Cancello E. M. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
+   "id": "S0511",
+   "locator": "p. 170 (key)"
+  },
+  "status": "ok",
+  "zh": "光背象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-glabritergus/",
  "rank": "species",
  "subspecies": [],

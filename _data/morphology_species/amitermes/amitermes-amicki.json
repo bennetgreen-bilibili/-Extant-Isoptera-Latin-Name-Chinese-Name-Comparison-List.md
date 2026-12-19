@@ -1,0 +1,17 @@
+{
+  "zh_name": "阿米克弓白蚁",
+  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 9756061）整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0898",
+      "citation": "Rocha M. M. & Cancello E. M. 2020. Comparative anatomy of the gut of the South American species of Amitermes (Isoptera, Termitidae, Termitinae). Zootaxa.",
+      "locator": "GBIF 9756061"
+    }
+  ],
+  "sections": [
+    {
+      "label": "工蚁消化道",
+      "text": "嗉囊不对称，食管偏左侧插入；中肠舌位于中肠弓内侧，近端较窄、向末端渐宽，止于 P1 膨大部分前；P1 纺锤形，背视斜跨腹部、覆于盲肠（P3）之上并从右侧插入 P3；P3 发达球形；P4 呈短 U 形弯曲，略偏体右侧。"
+    }
+  ]
+}

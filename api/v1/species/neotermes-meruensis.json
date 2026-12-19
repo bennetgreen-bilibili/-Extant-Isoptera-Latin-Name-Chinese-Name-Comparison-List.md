@@ -27,7 +27,29 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes meruensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头褐黄色，向前几乎不加深，矩形，宽略超过长的一半（比值 4:5.5），略扁平，高比宽低约 1/4 以上；"
+    ],
+    "head": [
+     "头褐黄色，向前几乎不加深，矩形，宽略超过长的一半（比值 4:5.5），略扁平，高比宽低约 1/4 以上；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes meruensis",
+  "source": {
+   "citation": "Yngve Sjöstedt (1907). Wissenschaftliche Ergebnisse der Schwedischen Zoologischen Expedition nach dem Kilimandjaro, dem Meru und den umgebenden Massaisteppen Deutsch-Ostafrikas 1905–1906. 15. Corrodentia. 1. Termitidae.",
+   "id": "S0921",
+   "locator": "15. Corrodentia, Calotermes meruensis n. sp., Soldat (Taf. 4 Fig. C)"
+  },
+  "status": "ok",
+  "zh": "梅鲁新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-meruensis/",
  "rank": "species",
  "subspecies": [],

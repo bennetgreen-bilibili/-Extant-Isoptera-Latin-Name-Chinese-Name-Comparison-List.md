@@ -1,0 +1,17 @@
+{
+  "zh_name": "哈维兰锯白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Microcerotermes havilandi Holmgren (key to soldiers)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（兵蚁）",
+      "text": "触角第 2 节为第 3 节之 2 倍；上唇五角形，端尖，达上颚基 1/3；上颚基 2/3 具锯齿；前胸背板前缘微凹缺。量度（据 Holmgren 1913，mm）：头宽 0.76–0.82，左上颚长 0.78，后颏长 0.57、宽 0.26，前胸背板长 0.23、宽 0.44–0.46。"
+    }
+  ]
+}

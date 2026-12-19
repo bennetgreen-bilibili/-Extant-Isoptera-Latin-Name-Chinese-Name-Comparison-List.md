@@ -1,10 +1,16 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "据 Syaukani 等 (2016) 与婆罗洲新种 H. nigriantennalis 对比：本种兵蚁头壳背面观后缘及中部较不细长，轮廓较圆钝。"
+ ],
  "genus": "hospitalitermes",
  "latin": "Hospitalitermes seikii",
- "source": {},
+ "source": {
+  "citation": "Syaukani, Syaukani, Thompson, Graham J., Zettel, Herbert, Pribadi, Teguh (2016). A new species of open-air processional column termite, Hospitalitermes nigriantennalis sp. n. (Termitidae), from Borneo.",
+  "id": "S0504",
+  "locator": "Diagnosis / Comparison (ZooKeys 554: 27–36)"
+ },
  "status": "no_source",
  "zh": "清木须白蚁"
 }

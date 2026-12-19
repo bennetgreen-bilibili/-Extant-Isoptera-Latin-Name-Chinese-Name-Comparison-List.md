@@ -1,0 +1,23 @@
+{
+  "genus_id": "megaprotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "macrotermitinae",
+  "status": "partial",
+  "sources": [
+    "S0847"
+  ],
+  "notes": {
+    "zh-CN": "单种属（M. giffardii）；大型工蚁触角 17 节，胫距 3:2:2，无眼与单眼，肠瓣不骨化。",
+    "en": "Monotypic (M. giffardii); large worker with 17 antennal segments, tibial spurs 3:2:2, eyeless, enteric valve unsclerotized.",
+    "es": "Monotípico (M. giffardii); obrera mayor con 17 artejos antenales, espolones 3:2:2, sin ojos, válvula entérica no esclerotizada."
+  },
+  "traits": {
+    "w_antennal_count": [
+      17,
+      17
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  }
+}

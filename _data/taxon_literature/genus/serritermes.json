@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "名称与分布",
@@ -23,12 +23,31 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类位置与属征",
+   "heading_en": "Systematic placement and generic diagnosis",
+   "heading_es": "Posición sistemática y diagnosis genérica",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1903）研究，齿白蚁属（<i>Serritermes</i>）当时被归入白蚁亚科（Termitinae）而非木白蚁亚科（Calotermitinae；本站现独立置于齿白蚁科 Serritermitidae）。该属兵蚁上颚极长、平直渐狭，末端尖锐且向内反曲，上唇长度超过上颚长度的一半，触角 12 节，前胸背板前部扁平，栖于土壤中，分布于巴西。",
+     "text_en": "According to Silvestri (1903), <i>Serritermes</i> was placed in the subfamily Termitinae rather than Calotermitinae (this site currently treats it in its own family, Serritermitidae). Soldiers are diagnosed by very elongated, straight, attenuated mandibles with sharp recurved tips, a long labrum surpassing half the mandibular length, 12-segmented antennae, and a flattened anterior pronotum; the genus lives in soil in Brazil.",
+     "text_es": "Según Silvestri (1903), <i>Serritermes</i> fue ubicado en la subfamilia Termitinae y no en Calotermitinae (este sitio lo sitúa actualmente en su propia familia, Serritermitidae). Los soldados se caracterizan por mandíbulas muy alargadas, rectas y atenuadas con ápices agudos y recurvados, un labro largo que supera la mitad de la longitud mandibular, antenas de 12 artejos y pronoto con la parte anterior aplanada; habita en el suelo en Brasil.",
+     "src": [
+      "S0766"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0766",
+   "citation": "Silvestri, F. 1903. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'America Meridionale. Redia, 1: 1–234."
   }
  ]
 }

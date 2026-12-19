@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属的建立与特征",
+   "heading_en": "Establishment and diagnosis of the genus",
+   "heading_es": "Establecimiento y diagnosis del género",
+   "paragraphs": [
+    {
+     "text": "根据 Hellemans 等（2021）研究，三方白蚁属（<i>Ternicubitermes</i>）为 Josens 与 Deligne 建立的新属，对应广义方白蚁属（<i>Cubitermes</i>）拆分后的支系 V，以双叶三方白蚁（<i>Ternicubitermes bilobatodes</i>）为模式种，共收 13 种，包括职司三方白蚁（<i>Ternicubitermes muneris</i>）、灰头三方白蚁（<i>Ternicubitermes pallidiceps</i>）和魏斯三方白蚁（<i>Ternicubitermes weissi</i>）等。其属名源自拉丁语 “terni”（三倍），指工蚁肠瓣呈三辐射对称（整合 <i>muneris</i> 和 <i>bilobatodes</i> 两种模式），主垫呈纺锤形或近长方形且无骨化铲状突，奇数号主垫明显长于偶数号主垫，下游端鬃毛较狭义方白蚁属（<i>Cubitermes</i>）更多且更长。",
+     "text_en": "According to Hellemans et al. (2021), <i>Ternicubitermes</i> is a new genus established by Josens and Deligne corresponding to clade V of the former <i>Cubitermes</i> sensu lato. Its type species is <i>Ternicubitermes bilobatodes</i>, and it includes 13 species such as <i>Ternicubitermes muneris</i>, <i>Ternicubitermes pallidiceps</i>, and <i>Ternicubitermes weissi</i>. The name refers to the triradial symmetry of worker enteric valve armatures (uniting the <i>muneris</i> and <i>bilobatodes</i> patterns), which lack sclerotized spatulae, have fusiform to roughly rectangular primary cushions with odd-numbered cushions clearly longer than even-numbered ones, and bear more numerous and longer downstream bristles than <i>Cubitermes</i> sensu stricto.",
+     "text_es": "Según Hellemans et al. (2021), <i>Ternicubitermes</i> es un nuevo género establecido por Josens y Deligne que corresponde al clado V del antiguo <i>Cubitermes</i> sensu lato. Su especie tipo es <i>Ternicubitermes bilobatodes</i> e incluye 13 especies, como <i>Ternicubitermes muneris</i>, <i>Ternicubitermes pallidiceps</i> y <i>Ternicubitermes weissi</i>. El nombre alude a la simetría trirradial de las armaduras de la válvula entérica de las obreras (que reúnen los patrones <i>muneris</i> y <i>bilobatodes</i>), carentes de espátulas esclerotizadas, con cojinetes primarios fusiformes o subrectangulares —siendo los impares claramente más largos que los pares— y cerdas distales más numerosas y largas que en <i>Cubitermes</i> sensu stricto.",
+     "src": [
+      "S0073"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0073",
+   "citation": "Hellemans, S., Deligne, J., Roisin, Y., & Josens, G. 2021. Phylogeny and revision of the ‘Cubitermes complex’ termites (Termitidae: Cubitermitinae). Systematic Entomology 46: 224–238.",
+   "url": "https://doi.org/10.1111/syen.12458"
+  }
+ ]
+}

@@ -1,10 +1,61 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 16–19 节（常 17–18 节）。",
+    "复眼卵形，近触角窝处扁平；"
+   ],
+   "color": [
+    "整体淡黄色至淡橙黄色；",
+    "前翅鳞色最深，形成中央人字形纹。",
+    "头近方形，头盖缝不显至白色；"
+   ],
+   "eyes": [
+    "复眼卵形，近触角窝处扁平；",
+    "单眼白色卵形，贴靠复眼。"
+   ],
+   "head": [
+    "头近方形，头盖缝不显至白色；"
+   ],
+   "measurements": [
+    "量度（mm）：连唇头长 1.10–1.24，至后唇基头长 0.82–0.87，连眼头最大宽 0.89–0.93，复眼最大径 0.28–0.31，单眼最大径 0.11–0.14，前胸背板最大长 0.65–0.72、最大宽 0.85–0.93。"
+   ],
+   "pronotum": [
+    "前胸背板与头等宽，中部最宽，前缘微凹、后缘微双凸。"
+   ],
+   "wings": [
+    "前翅鳞色最深，形成中央人字形纹。"
+   ]
+  },
+  "soldier": {
+   "color": [
+    "头前部近黑色，后 1/5–2/5 由栗褐色渐至橙色；",
+    "上颚黑色、基部栗褐色。"
+   ],
+   "head": [
+    "背视头长远大于宽，具微至中度中缢；",
+    "头顶与额突缘在同一平面延伸形成 120–130° 的钝尖额峰，宽阔悬覆于上颚、额、颊角与下唇须之上。"
+   ],
+   "mandibles": [
+    "头顶与额突缘在同一平面延伸形成 120–130° 的钝尖额峰，宽阔悬覆于上颚、额、颊角与下唇须之上。"
+   ],
+   "measurements": [
+    "背视头长远大于宽，具微至中度中缢；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁以极其宽阔悬覆的额峰（背视完全遮蔽额角、上颚、上唇与口须，仅见头顶与触角）极易区别于本属及其他所有白蚁类群。",
+  "有翅成虫近缘于 C. cavifrons，但头、前胸背板、足与翅鳞毛更密，且重叠翅膜具金色虹彩。"
+ ],
  "genus": "cryptotermes",
  "latin": "Cryptotermes abruptus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Scheffrahn R. H., Křeček J., Chase J. A. & Su N.-Y. 1998. Cryptotermes abruptus, a new drywood termite (Isoptera: Kalotermitidae) from southeastern Mexico. Florida Entomologist 81(2): 188–193. https://doi.org/10.2307/3496085",
+  "id": "S0885",
+  "locator": "pp. 189–192, Imago, Soldier, Comparisons"
+ },
+ "status": "ok",
  "zh": "陡额堆砂白蚁"
 }

@@ -1,10 +1,18 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "在楹白蚁属（Incisitermes）中以体型小、有翅成虫体色暗以及兵蚁头壳背腹扁平（dorsoventrally compressed）为主要特征；",
+  "翅具绿色虹彩（据 Scheffrahn 2014 对比）。",
+  "瓜地马拉的 Incisitermes nigritus (Snyder, 1946) 为本种次异名。"
+ ],
  "genus": "incisitermes",
  "latin": "Incisitermes platycephalus",
- "source": {},
+ "source": {
+  "citation": "Scheffrahn, Rudolf H. (2020). New records of the drywood termite, Incisitermes platycephalus (Light, 1933) (Isoptera, Kalotermitidae).",
+  "id": "S0925",
+  "locator": "Abstract (Zenodo 3816243)"
+ },
  "status": "no_source",
  "zh": "宽头楹白蚁"
 }

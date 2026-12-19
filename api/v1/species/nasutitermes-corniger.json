@@ -31,7 +31,39 @@
  },
  "isTypeSpecies": true,
  "latin": "Nasutitermes corniger",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头囊褐色至近黑色，头宽 > 0.9 mm；"
+    ],
+    "measurements": [
+     "头囊褐色至近黑色，头宽 > 0.9 mm；"
+    ],
+    "pilosity": [
+     "侧视鼻突后具 4 根刚毛、基部附近具 2 根刚毛；",
+     "前胸背板背叶具众多长刚毛；"
+    ],
+    "pronotum": [
+     "前胸背板背叶具众多长刚毛；"
+    ],
+    "wings": [
+     "有翅成虫翅黑色；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes corniger",
+  "source": {
+   "citation": "Scheffrahn R. H., Wang M., Bourguignon T., Rocha M. M. & Cancello E. M. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
+   "id": "S0511",
+   "locator": "p. 170 (key)"
+  },
+  "status": "ok",
+  "zh": "具角象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-corniger/",
  "rank": "species",
  "subspecies": [],

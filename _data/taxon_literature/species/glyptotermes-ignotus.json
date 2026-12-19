@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "形态比较记录",
+   "heading_en": "Comparative morphological notes",
+   "heading_es": "Notas morfológicas comparativas",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna 和 Emerson（1962）研究，在与弯翅树白蚁（<i>Glyptotermes sinomalatus</i>）及朱里翁树白蚁（<i>Glyptotermes jurioni</i>）的比较中，忽视树白蚁（<i>Glyptotermes ignotus</i>）的有翅成虫头略宽、单眼更近圆形、前胸背板更宽且侧缘更圆；其兵蚁各项量度略大于弯翅树白蚁（<i>Glyptotermes sinomalatus</i>），上颚具更显著的基部隆突，后颏前半部两侧平行，前胸背板前侧角更宽。",
+     "text_en": "According to Krishna and Emerson (1962), in comparisons with <i>Glyptotermes sinomalatus</i> and <i>Glyptotermes jurioni</i>, the imago of <i>Glyptotermes ignotus</i> has a slightly broader head, a more roundish ocellus, and a broader pronotum with more rounded sides; its soldier is slightly larger than <i>Glyptotermes sinomalatus</i> in all measurements, with a more prominent basal hump on the mandibles, parallel sides on the anterior half of the postmentum, and broader anterolateral corners of the pronotum.",
+     "text_es": "Según Krishna y Emerson (1962), en comparación con <i>Glyptotermes sinomalatus</i> y <i>Glyptotermes jurioni</i>, el imago de <i>Glyptotermes ignotus</i> presenta la cabeza ligeramente más ancha, ocelo más redondeado y pronoto más ancho con lados más redondeados; su soldado es ligeramente mayor que <i>Glyptotermes sinomalatus</i> en todas las medidas, con una giba basal mandibular más prominente, lados paralelos en la mitad anterior del postmentón y ángulos anterolaterales del pronoto más anchos.",
+     "src": [
+      "S0133"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0133",
+   "citation": "Krishna, K., Emerson, A. E. 1962. New species of the genus Glyptotermes Froggatt from the Papuan, Oriental, Ethiopian, and Neotropical regions (Isoptera, Kalotermitidae). American Museum Novitates, 2089.",
+   "url": "https://archive.org/details/newspeciesgenus2089kris"
+  }
+ ]
+}

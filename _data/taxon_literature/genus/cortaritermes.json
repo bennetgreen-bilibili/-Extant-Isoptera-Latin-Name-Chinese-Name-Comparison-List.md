@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "鉴别特征与新组合",
+   "heading_en": "Diagnostic characters and new combinations",
+   "heading_es": "Caracteres diagnósticos y nuevas combinaciones",
+   "paragraphs": [
+    {
+     "text": "根据 Fontes（1998）研究，利颚白蚁属（<i>Cortaritermes</i>）极易依据工蚁消化道构型识别：其第一后肠节（first proctodeal segment）远端在体腔右半部几乎绕成一完整圆环，并终止于同样位于右半部的肠瓣（enteric valve），这一特征在工蚁中清晰可见，有助于快速确认同巢兵蚁的归属。该文同时提出将栗头利颚白蚁（<i>Cortaritermes fulviceps</i>）和里兹尼利颚白蚁（<i>Cortaritermes rizzinii</i>）自象白蚁属（<i>Nasutitermes</i>）移入本属。",
+     "text_en": "According to Fontes (1998), <i>Cortaritermes</i> is readily distinguished by the configuration of the worker digestive tube: the distal portion of the first proctodeal segment forms an almost perfect circle on the right half of the body, terminating at the enteric valve, which is also positioned on the right side. This conspicuous feature aids in identifying associated soldiers. The same study transferred both <i>Cortaritermes fulviceps</i> and <i>Cortaritermes rizzinii</i> from <i>Nasutitermes</i> into <i>Cortaritermes</i>.",
+     "text_es": "Según Fontes (1998), <i>Cortaritermes</i> se reconoce fácilmente por la configuración del tubo digestivo de la obrera: la porción distal del primer segmento proctodeal describe una circunferencia casi perfecta en la mitad derecha del cuerpo y termina en la válvula entérica, situada también en el lado derecho. Este rasgo visible facilita la identificación de los soldados asociados. El mismo estudio transfirió <i>Cortaritermes fulviceps</i> y <i>Cortaritermes rizzinii</i> desde <i>Nasutitermes</i> hacia <i>Cortaritermes</i>.",
+     "src": [
+      "S0732"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0732",
+   "citation": "Fontes, L. R. 1998. Novos aditamentos ao \"Catálogo dos Isoptera do Novo Mundo\", e uma filogenia para os gêneros neotropicais de Nasutitermitinae. In: Fontes, L. R. & Berti Filho, E. (Eds.), Cupins: O desafio do conhecimento. Piracicaba: FEALQ, pp. 309–412.",
+   "url": "https://archive.org/details/Termites1998CatalogPhylogeny"
   }
  ]
 }

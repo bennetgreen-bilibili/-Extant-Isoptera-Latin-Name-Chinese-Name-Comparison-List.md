@@ -1,0 +1,36 @@
+{
+  "genus_id": "antillitermes",
+  "family_id": "termitidae",
+  "subfamily_id": "nasutitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0270"
+  ],
+  "notes": {
+    "zh-CN": "单型属；兵蚁单型，头触角后略收窄，鼻细长，上颚无端突，触角 12 节；工蚁触角 13 节。",
+    "en": "Monotypic; soldier monomorphic, head slightly constricted behind antennae, slender nasus, mandibles without apical point, 12 antennal segments; worker 13 segments.",
+    "es": "Monotípico; soldado monomórfico, cabeza ligeramente constreñida tras antenas, nasa delgada, mandíbulas sin punta apical, 12 artejos; obrera 13 artejos."
+  },
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ],
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "no_apex"
+    ],
+    "s_polymorphism": [
+      "monomorphic"
+    ],
+    "s_antennal_count": [
+      12,
+      12
+    ],
+    "w_antennal_count": [
+      13,
+      13
+    ]
+  }
+}

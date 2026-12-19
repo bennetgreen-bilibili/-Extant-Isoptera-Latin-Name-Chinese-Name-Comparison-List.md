@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "与同属种的形态比较",
+   "heading_en": "Morphological comparison with congener",
+   "heading_es": "Comparación morfológica con su congénere",
+   "paragraphs": [
+    {
+     "text": "根据 Postle 与 Scheffrahn（2016）研究，作为马库希白蚁属（<i>Macuxitermes</i>）的原模式种，三角马库希白蚁（<i>Macuxitermes triceratops</i>）与哥伦比亚马库希白蚁（<i>Macuxitermes colombicus</i>）在兵蚁和工蚁特征上存在明显差异：三角马库希白蚁（<i>Macuxitermes triceratops</i>）是目前唯一已知具有小兵蚁品级的属内物种，其大兵蚁头壳具背隆起及中线两侧的前突、后颏显著膨大、上颚更粗壮且鼻端侧面呈弯曲状；两者工蚁消化管整体结构与肠瓣几乎一致，但第一后肠节（P1）近端针状刺的排列方式不同。",
+     "text_en": "According to Postle and Scheffrahn (2016), as the type species of <i>Macuxitermes</i>, <i>Macuxitermes triceratops</i> differs conspicuously from <i>Macuxitermes colombicus</i>: it is the only species in the genus with a known minor soldier caste, and its major soldiers possess a dorsal head elevation and paired anterior protuberances, a noticeably inflated postmentum, more robust mandibles, and a curved nasus profile. The worker digestive tube and enteric valve are nearly identical between the two species, though the arrangement of proximal aciculiform spines inside the first proctodeal segment (P1) differs.",
+     "text_es": "Según Postle y Scheffrahn (2016), como especie tipo de <i>Macuxitermes</i>, <i>Macuxitermes triceratops</i> difiere notablemente de <i>Macuxitermes colombicus</i>: es la única especie del género con casta de soldado menor conocida, y sus soldados mayores presentan una elevación dorsal cefálica con protuberancias anteriores pares, posmentón notoriamente inflado, mandíbulas más robustas y perfil del naso curvado. El tubo digestivo y la válvula entérica de los obreros son casi idénticos entre ambas especies, aunque difiere la disposición de las espinas aciculiformes proximales en el primer segmento proctodeal (P1).",
+     "src": [
+      "S0078"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0078",
+   "citation": "Postle, A. C. & Scheffrahn, R. H. 2016. A new termite (Isoptera, Termitidae, Syntermitinae, Macuxitermes) from Colombia. ZooKeys, 587.",
+   "url": "https://doi.org/10.3897/zookeys.587.7557"
+  }
+ ]
+}

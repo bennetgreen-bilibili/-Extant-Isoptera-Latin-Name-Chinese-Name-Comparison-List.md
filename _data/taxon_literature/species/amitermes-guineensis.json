@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "多哥分布与兵蚁量度",
+   "heading_en": "Distribution in Togo and soldier measurements",
+   "heading_es": "Distribución en Togo y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Effowe 等（2022）研究，几内亚弓白蚁（<i>Amitermes guineensis</i>）在多哥的法扎奥-马尔法卡萨（Fazao-Malfakassa）、加朗加希（Galangashi）和狮坑（Fosse aux lions）3 个保护区均有分布（为多哥已知物种）。该研究当时将弓白蚁属（<i>Amitermes</i>）置于白蚁亚科（Termitinae，广义），本站现置于弓白蚁亚科（Amitermitinae）。兵蚁触角 14 节，上颚内齿尖端水平指向，头壳呈长方形，在多哥记录的 4 种弓白蚁属（<i>Amitermes</i>）物种中头部最长（均值 1.225 ± 0.031 mm，范围 1.17–1.27 mm）、左上颚最长（均值 0.722 ± 0.058 mm，范围 0.611–0.795 mm）；其他量度为：头宽 0.677–0.979 mm（0.871 ± 0.008 mm），喉宽 0.139–0.287 mm（0.213 ± 0.041 mm），后足胫节长 0.503–0.519 mm（0.509 ± 0.005 mm），前胸背板宽均值 0.438 ± 0.013 mm。",
+     "text_en": "According to Effowe et al. (2022), <i>Amitermes guineensis</i> (previously known from Togo) occurred in all three surveyed parks: Fazao-Malfakassa, Galangashi, and Fosse aux lions. The study placed <i>Amitermes</i> in Termitinae (sensu lato), whereas this site currently places it in Amitermitinae. Soldiers possess 14-segmented antennae, horizontally directed inner mandibular teeth, and a rectangular head capsule; among the four <i>Amitermes</i> species recorded in Togo, it had the longest head (1.17–1.27 mm; mean 1.225 ± 0.031 mm) and longest left mandible (0.611–0.795 mm; mean 0.722 ± 0.058 mm). Additional measurements are: head width 0.677–0.979 mm (0.871 ± 0.008 mm), gula width 0.139–0.287 mm (0.213 ± 0.041 mm), hind tibia length 0.503–0.519 mm (0.509 ± 0.005 mm), and mean pronotum width 0.438 ± 0.013 mm.",
+     "text_es": "Según Effowe et al. (2022), <i>Amitermes guineensis</i> (ya conocida en Togo) se registró en los tres parques estudiados: Fazao-Malfakassa, Galangashi y Fosse aux lions. Ese estudio ubicó a <i>Amitermes</i> en Termitinae (sensu lato), mientras que este sitio lo sitúa actualmente en Amitermitinae. Los soldados poseen antenas de 14 artejos, dientes mandibulares internos horizontales y cápsula cefálica rectangular; entre las cuatro especies de <i>Amitermes</i> registradas en Togo presentó la cabeza más larga (1.17–1.27 mm; media 1.225 ± 0.031 mm) y la mandíbula izquierda más larga (0.611–0.795 mm; media 0.722 ± 0.058 mm). Otras medidas son: ancho cefálico 0.677–0.979 mm (0.871 ± 0.008 mm), ancho gular 0.139–0.287 mm (0.213 ± 0.041 mm), longitud de la tibia posterior 0.503–0.519 mm (0.509 ± 0.005 mm) y ancho medio del pronoto 0.438 ± 0.013 mm.",
+     "src": [
+      "S0845"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0845",
+   "citation": "Effowe, T. Q., Kasseney, B. D., Ndiaye, A. B., & Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841.",
+   "url": "https://doi.org/10.3390/insects13090841"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分布南界",
@@ -45,6 +45,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态特征与新西兰标本讨论",
+   "heading_en": "Morphological characters and New Zealand specimens",
+   "heading_es": "Caracteres morfológicos y ejemplares de Nueva Zelanda",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1942）研究，红头胄白蚁（<i>Stolotermes ruficeps</i>）是当时新西兰唯一有记录的胄白蚁属（<i>Stolotermes</i>）物种。其有翅成虫中胸背板与后胸背板后缘狭窄且具小缺刻，显著不同于同属其他已知物种宽阔近直的后缘；此外，该研究还检视了来自新西兰 Kumara（Westland）与惠灵顿附近 Day's Bay 的 2 头未配对兵蚁，指出两者可能分属两个物种，但因缺乏有翅成虫伴随标本而无法确定哪一头对应红头胄白蚁（<i>Stolotermes ruficeps</i>）。",
+     "text_en": "According to Emerson (1942), <i>Stolotermes ruficeps</i> was the only species of <i>Stolotermes</i> then recorded from New Zealand. Its imago is distinguished by narrow meso- and metanotal hind margins bearing a small median notch, contrasting with the broad, nearly straight hind margins of other species in the genus. Emerson also examined two unassociated single soldiers from Kumara (Westland) and Day's Bay near Wellington, noting they appeared to represent two species, though without associated alates he could not determine which corresponded to <i>Stolotermes ruficeps</i>.",
+     "text_es": "Según Emerson (1942), <i>Stolotermes ruficeps</i> era la única especie de <i>Stolotermes</i> registrada entonces en Nueva Zelanda. Su imago se distingue por los márgenes posteriores estrechos del mesonoto y metanoto con una pequeña muesca media, en contraste con los márgenes anchos y casi rectos de las demás especies del género. Emerson examinó también dos soldados aislados sin alados asociados procedentes de Kumara (Westland) y Day's Bay cerca de Wellington, señalando que parecían representar dos especies distintas sin poder determinar cuál correspondía a <i>Stolotermes ruficeps</i>.",
+     "src": [
+      "S0881"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -56,6 +71,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0881",
+   "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
+   "url": "https://archive.org/details/relationsrelictno11emer"
   }
  ],
  "originals": []

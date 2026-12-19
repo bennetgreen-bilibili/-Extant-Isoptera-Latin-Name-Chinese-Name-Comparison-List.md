@@ -1,10 +1,26 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "体色栗红而非黑色。"
+   ],
+   "measurements": [
+    "翅展 69–73 mm，连翅体长 37–39 mm，翅长 32–34 mm，连头体长 13 mm。"
+   ],
+   "wings": [
+    "翅近玻璃样透明、略不透明；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes transvaalensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1902. Neue afrikanische Termiten. Entomologisk Tidskrift 23(4): 302–304.",
+  "id": "S0860",
+  "locator": "pp. 302–303, Termes transvaalensis n. sp."
+ },
+ "status": "ok",
  "zh": "德兰士瓦土白蚁"
 }

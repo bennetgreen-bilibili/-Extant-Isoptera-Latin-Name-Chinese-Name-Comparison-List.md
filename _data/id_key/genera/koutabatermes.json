@@ -2,12 +2,31 @@
   "genus_id": "koutabatermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "unencoded",
-  "sources": [],
+  "status": "partial",
+  "sources": [
+    "S0393"
+  ],
   "notes": {
-    "zh-CN": "站内尚缺属级形态描述，待补录文献后编码。",
-    "en": "Genus-level morphological description pending source curation.",
-    "es": "Descripción morfológica de género pendiente de documentación."
+    "zh-CN": "工蚁触角 14 节，前胫节细长不膨大，胫距 3:2:2，无混合段，肠瓣 6 个膜质垫顶端具 5–25 根锐刺。",
+    "en": "Worker 14 antennal segments, slender uninflated fore tibia, spurs 3:2:2, no mixed segment, enteric valve with 6 membranous cushions bearing 5–25 sharp spines apically.",
+    "es": "Obrera con 14 artejos antenales, tibia anterior delgada no engrosada, espolones 3:2:2, sin segmento mixto, válvula entérica con 6 cojinetes membranosos con 5–25 espinas agudas."
   },
-  "traits": {}
+  "traits": {
+    "w_fore_tibia": [
+      "slender"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_mixed_segment": [
+      "simple_transverse"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ]
+  }
 }

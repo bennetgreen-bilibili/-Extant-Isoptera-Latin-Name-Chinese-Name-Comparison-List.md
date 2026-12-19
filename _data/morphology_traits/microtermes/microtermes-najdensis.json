@@ -1,10 +1,16 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "兵蚁触角鉴别特征（Bacchus 1997）：绝大多数东非小白蚁属（Microtermes）兵蚁触角为 12–14 节，而 Microtermes najdensis（及部分亚洲种类）兵蚁触角可达 15 节。"
+ ],
  "genus": "microtermes",
  "latin": "Microtermes najdensis",
- "source": {},
+ "source": {
+  "citation": "Solomon Bacchus (1997). Microtermes in East Africa (Isoptera: Termitidae: Macrotermitinae).",
+  "id": "S0916",
+  "locator": "Generic diagnosis of soldier caste, p. 129 (note on 15-segmented soldier antenna in M. najdensis)"
+ },
  "status": "no_source",
  "zh": "内志小白蚁"
 }

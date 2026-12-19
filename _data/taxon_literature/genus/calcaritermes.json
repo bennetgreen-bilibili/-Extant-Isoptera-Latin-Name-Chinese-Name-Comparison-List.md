@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "鉴别特征、中胸锉与蛀道",
@@ -46,6 +46,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "亚属建立与鉴别特征",
+   "heading_en": "Establishment of the subgenus and diagnostic characters",
+   "heading_es": "Establecimiento del subgénero y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1925）研究，距白蚁属（<i>Calcaritermes</i>）最初作为木白蚁属（<i>Kalotermes</i>）的新亚属建立，以悬垂距白蚁（<i>Calcaritermes imminens</i>）为模式种。兵蚁前足胫节除顶端 2 枚端刺外，还具 1 枚角质化、基部粗壮、向上翘起且尖锐的背距，股节膨大，头部前上缘有时向前上方突出并中央裂开或分叶；有翅成虫中脉靠近并平行于亚前缘脉。除模式种外，建立时还纳入了采自同一产地的 <i>Kalotermes (Calcaritermes) recessifrons</i> 等数种。",
+     "text_en": "According to Snyder (1925), <i>Calcaritermes</i> was originally erected as a new subgenus of <i>Kalotermes</i>, with <i>Calcaritermes imminens</i> as its type species. Soldiers are diagnosed by swollen femora and foretibiae bearing two apical spines plus a chitinized, elongate, basally thick, pointed, upturned dorsal spur; the dorsal anterior rim of the head is sometimes overhanging and medianly cleft or lobed. In the winged adult, the median vein runs close and parallel to the subcosta. Along with the type species, Snyder included <i>Kalotermes (Calcaritermes) recessifrons</i> from the same locality and several previously described Neotropical species.",
+     "text_es": "Según Snyder (1925), <i>Calcaritermes</i> fue erigido originalmente como un nuevo subgénero de <i>Kalotermes</i>, con <i>Calcaritermes imminens</i> como especie tipo. Los soldados se distinguen por presentar fémures hinchados y tibias anteriores con dos espinas apicales además de un espolón dorsal quitinizado, alargado, grueso en la base, puntiagudo y curvado hacia arriba; el borde anterior dorsal de la cabeza a veces sobresale y está hendido o lobulado en el centro. En el alado, la vena mediana corre próxima y paralela a la subcosta. Junto con la especie tipo, Snyder incluyó <i>Kalotermes (Calcaritermes) recessifrons</i> de la misma localidad y varias especies neotropicales previamente descritas.",
+     "src": [
+      "S0748"
+     ]
+    },
+    {
+     "text": "根据 Snyder（1925）研究，距白蚁属（<i>Calcaritermes</i>）最初作为木白蚁属（<i>Kalotermes</i>）下的新亚属建立，模式种为悬垂距白蚁（<i>Calcaritermes imminens</i>，当时记为 <i>Kalotermes (Calcaritermes) imminens</i>），本站现将其作为木白蚁科（Kalotermitidae）下的独立属。其兵蚁最显著的鉴别特征为前足胫节末端除 2 枚端刺外，另具 1 枚基部粗壮、先端尖锐且向上弯曲的几丁质化背距，触角通常 11 节。",
+     "text_en": "According to Snyder (1925), <i>Calcaritermes</i> was originally established as a new subgenus of <i>Kalotermes</i> with <i>Calcaritermes imminens</i> (then written <i>Kalotermes (Calcaritermes) imminens</i>) as its genotype; this site currently recognizes it as a distinct genus in Kalotermitidae. Its soldier is diagnosed primarily by the foretibia bearing two apical spines plus an elongate, chitinized, thick-based, pointed, upturned dorsal spur, and antennae usually of 11 segments.",
+     "text_es": "Según Snyder (1925), <i>Calcaritermes</i> se estableció originalmente como un nuevo subgénero de <i>Kalotermes</i> con <i>Calcaritermes imminens</i> (citada entonces como <i>Kalotermes (Calcaritermes) imminens</i>) como especie tipo; actualmente este sitio lo reconoce como un género independiente en Kalotermitidae. Su soldado se caracteriza principalmente por presentar en la tibia anterior dos espinas apicales y un espolón dorsal quitinizado, alargado, de base gruesa, puntiagudo y curvado hacia arriba, así como antenas generalmente de 11 segmentos.",
+     "src": [
+      "S0761"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -57,6 +80,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0748",
+   "citation": "Snyder, T. E. 1925. New American termites, including a new subgenus. Journal of the Washington Academy of Sciences, 15(7): 152–162.",
+   "url": "https://archive.org/details/journalofwashin151925wash"
+  },
+  {
+   "id": "S0761",
+   "citation": "Snyder, T. E. 1925. New American termites, including a new subgenus (pp. 152–162); A new Rugitermes from Panama (pp. 197–200); New termites from the Solomon Islands and Santa Cruz Archipelago (pp. 395–407). Journal of the Washington Academy of Sciences 15.",
+   "url": "https://archive.org/details/dli.ernet.534414"
   }
  ],
  "originals": []

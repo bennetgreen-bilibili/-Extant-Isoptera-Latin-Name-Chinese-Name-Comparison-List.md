@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "单型属的保留",
+   "heading_en": "Retention as a monotypic genus",
+   "heading_es": "Conservación como género monotípico",
+   "paragraphs": [
+    {
+     "text": "根据 Hellemans 等（2021）研究，分子系统发育与工蚁肠瓣武装分析显示，原归入大颚白蚁属（<i>Megagnathotermes</i>）的物种在方白蚁属复合群内彼此距离较远：模式种标记大颚白蚁（<i>Megagnathotermes notandus</i>）具独特的柔软长背脊与梳状侧支持鬃，在系统发育树上与胸白蚁属（<i>Thoracotermes</i>）的大胸胸白蚁（<i>Thoracotermes macrothorax</i>）亲缘较近（线粒体树 BPP = 0.98）；另一物种则因具 3 枚骨化铲状突的肠瓣而移入多铲白蚁属（<i>Polyspathotermes</i>），现为加丹加多铲白蚁（<i>Polyspathotermes katangensis</i>）。因此大颚白蚁属（<i>Megagnathotermes</i>）被保留为单型属，仅含标记大颚白蚁（<i>Megagnathotermes notandus</i>）。",
+     "text_en": "According to Hellemans et al. (2021), molecular phylogenetics and worker enteric valve armatures showed that the two studied species formerly placed in <i>Megagnathotermes</i> are phylogenetically distant within the <i>Cubitermes</i> complex. The type species <i>Megagnathotermes notandus</i> possesses a distinctive enteric valve with long soft dorsal ridges and lateral comb-like supporting setae, clustering with <i>Thoracotermes macrothorax</i> (mitochondrial BPP = 0.98), whereas the other species possesses a tri-spatulated valve and was transferred to <i>Polyspathotermes</i> as <i>Polyspathotermes katangensis</i>. Consequently, <i>Megagnathotermes</i> is retained as a monotypic genus containing only <i>Megagnathotermes notandus</i>.",
+     "text_es": "Según Hellemans et al. (2021), la filogenia molecular y la armadura de la válvula entérica de las obreras demostraron que las dos especies estudiadas anteriormente ubicadas en <i>Megagnathotermes</i> están filogenéticamente alejadas dentro del complejo <i>Cubitermes</i>. La especie tipo <i>Megagnathotermes notandus</i> presenta una válvula entérica distintiva con largas crestas dorsales blandas y setas laterales de soporte en peine, agrupándose con <i>Thoracotermes macrothorax</i> (BPP mitocondrial = 0.98), mientras que la otra especie posee una válvula con tres espátulas y fue transferida a <i>Polyspathotermes</i> como <i>Polyspathotermes katangensis</i>. En consecuencia, <i>Megagnathotermes</i> se mantiene como género monotípico con únicamente <i>Megagnathotermes notandus</i>.",
+     "src": [
+      "S0073"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0073",
+   "citation": "Hellemans, S., Deligne, J., Roisin, Y., & Josens, G. 2021. Phylogeny and revision of the ‘Cubitermes complex’ termites (Termitidae: Cubitermitinae). Systematic Entomology 46: 224–238.",
+   "url": "https://doi.org/10.1111/syen.12458"
   }
  ]
 }

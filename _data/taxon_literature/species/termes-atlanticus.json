@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种描述、量度与分子数据",
+   "heading_en": "Species description, measurements, and molecular data",
+   "heading_es": "Descripción de la especie, medidas y datos moleculares",
+   "paragraphs": [
+    {
+     "text": "根据 Fontaine 等（2026）研究，大西洋白蚁（<i>Termes atlanticus</i>）正模兵蚁采自哥伦比亚 La Guajira 省 Palomino El Matuy（11.24608°N, -73.54622°E，2016 年 7 月 10 日，编号 COL16-04，栖于荫蔽牧场的小树桩中）；其余研究材料来自哥伦比亚 Atlántico 省 Puerto Colombia（CO785）和委内瑞拉 Falcón 省 Churaguara 以东（VZ0981）。正模及部分副模保存于比利时皇家自然科学院（RBINS），其余副模保存于布鲁塞尔自由大学（ULB）。",
+     "text_en": "According to Fontaine et al. (2026), the holotype soldier of <i>Termes atlanticus</i> was collected in Palomino El Matuy, La Guajira, Colombia (11.24608°N, -73.54622°E, 10 July 2016, colony COL16-04, in a small stump in a shadowed pasture). Additional material came from Puerto Colombia, Atlántico, Colombia (CO785) and east of Churaguara, Falcón, Venezuela (VZ0981). The holotype and paratypes from COL16-04 are deposited in the Royal Belgian Institute for Natural Sciences (RBINS), with other paratypes at the Université Libre de Bruxelles (ULB).",
+     "text_es": "Según Fontaine et al. (2026), el soldado holotipo de <i>Termes atlanticus</i> se recolectó en Palomino El Matuy, La Guajira, Colombia (11,24608°N, -73,54622°E, 10 de julio de 2016, colonia COL16-04, en un pequeño tocón de un pastizal sombreado). El material adicional procedió de Puerto Colombia, Atlántico, Colombia (CO785) y al este de Churaguara, Falcón, Venezuela (VZ0981). El holotipo y paratipos de COL16-04 están depositados en el Royal Belgian Institute for Natural Sciences (RBINS), con otros paratipos en la Université Libre de Bruxelles (ULB).",
+     "src": [
+      "S0725"
+     ]
+    },
+    {
+     "text": "根据 Fontaine 等（2026）研究，大西洋白蚁（<i>Termes atlanticus</i>）兵蚁（5 头，单位 mm）至额突尖头长（HLT）1.61–1.75、至颊前外角头长（HLG）1.61–1.73、头宽（HW）0.97–1.00、前胸背板宽（PW）0.58–0.62、左颚长（ML）1.80–1.84、后足胫节长（TL）0.87–0.89，触角 14 节，额突呈锐三角形且背缘近直。工蚁（8 头）头宽 0.81–0.93 mm、后足胫节长 0.61–0.78 mm；其肠道瓣膜具 6 个垫，大垫具 25–30 枚刺、小垫具 15–25 枚刺，刺几乎不骨化，基部宽扁呈新月形、顶端极短，刺数约为祸根白蚁（<i>Termes fatalis</i>）物种复合群的一半。其 COII 序列与 GenBank 中 MH090853（原标为哥伦比亚大西洋沿岸未定种）相似度超过 99%。",
+     "text_en": "According to Fontaine et al. (2026), soldier measurements of <i>Termes atlanticus</i> (n = 5, mm) are: head length to tip of frontal process (HLT) 1.61–1.75, head length to antero-lateral corner of genae (HLG) 1.61–1.73, head width (HW) 0.97–1.00, pronotum width (PW) 0.58–0.62, left mandible length (ML) 1.80–1.84, and hind tibia length (TL) 0.87–0.89; antennae have 14 articles and the frontal process forms an acute triangle with a nearly straight dorsal margin. Workers (n = 8) have HW 0.81–0.93 mm and TL 0.61–0.78 mm; the enteric valve bears six cushions alternating between larger (25–30 spines) and smaller (15–25 spines) cushions, with barely sclerotized spines having broad, crescent-shaped bases and very short tips—about half as many spines as in the <i>Termes fatalis</i> complex. Its COII sequence shows over 99% similarity with GenBank MH090853 from the Atlantic coast of Colombia.",
+     "text_es": "Según Fontaine et al. (2026), las medidas del soldado de <i>Termes atlanticus</i> (n = 5, mm) son: longitud cefálica hasta la punta del proceso frontal (HLT) 1,61–1,75, longitud hasta el ángulo anterolateral de las genas (HLG) 1,61–1,73, anchura cefálica (HW) 0,97–1,00, anchura del pronoto (PW) 0,58–0,62, longitud mandibular izquierda (ML) 1,80–1,84 y longitud de la tibia posterior (TL) 0,87–0,89; las antenas tienen 14 artejos y el proceso frontal es triangular agudo con borde dorsal casi recto. Los obreros (n = 8) miden HW 0,81–0,93 mm y TL 0,61–0,78 mm; la válvula entérica presenta seis almohadillas alternas (mayores: 25–30 espinas; menores: 15–25 espinas), casi sin esclerotización y con base ancha en media luna, aproximadamente la mitad de espinas que en el complejo <i>Termes fatalis</i>. Su secuencia COII comparte más del 99% de similitud con GenBank MH090853.",
+     "src": [
+      "S0725"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0725",
+   "citation": "Fontaine, N., Hellemans, S., Kaymak, E., Scheffrahn, R. H., Sillam-Dussès, D., Armbrecht, I., Bourguignon, T., & Roisin, Y. 2026. Description of two new species of Termes (Isoptera: Termitidae) from Colombia and Venezuela using morphological and mitochondrial data. Zootaxa 5821(4): 517–531.",
+   "url": "https://doi.org/10.11646/zootaxa.5821.4.5"
+  }
+ ]
+}

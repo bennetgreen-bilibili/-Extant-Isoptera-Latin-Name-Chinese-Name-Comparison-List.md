@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "多哥新记录与兵蚁量度",
+   "heading_en": "New record from Togo and soldier measurements",
+   "heading_es": "Nuevo registro en Togo y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Effowe 等（2022）研究，具刺弓白蚁（<i>Amitermes spinifer</i>）首次在多哥北部的加朗加希（Galangashi）和狮坑（Fosse aux lions）公园被记录。该研究当时将弓白蚁属（<i>Amitermes</i>）置于白蚁亚科（Termitinae，广义），本站现置于弓白蚁亚科（Amitermitinae）。与其他 3 种多哥弓白蚁属（<i>Amitermes</i>）物种不同，本种兵蚁触角为 13 节，上颚内齿尖端向下指向，且头壳最短（范围 0.865–0.954 mm，均值 0.933 ± 0.018 mm）；其他量度为：头宽 0.681–0.742 mm（0.726 ± 0.027 mm），左上颚长 0.585–0.624 mm（0.613 ± 0.017 mm），前胸背板宽 0.472–0.492 mm（0.486 ± 0.009 mm），喉宽 0.257–0.26 mm（0.288 ± 0.020 mm），后足胫节长 0.642–0.65 mm（0.643 ± 0.017 mm）。",
+     "text_en": "According to Effowe et al. (2022), <i>Amitermes spinifer</i> is recorded for the first time in Togo from Galangashi and Fosse aux lions parks. The study placed <i>Amitermes</i> in Termitinae (sensu lato), whereas this site currently places it in Amitermitinae. Unlike the other three <i>Amitermes</i> species recorded in Togo, soldiers have 13-segmented antennae, downward-pointing inner mandibular teeth, and the shortest head capsule (0.865–0.954 mm; mean 0.933 ± 0.018 mm). Other measurements are: head width 0.681–0.742 mm (0.726 ± 0.027 mm), left mandible length 0.585–0.624 mm (0.613 ± 0.017 mm), pronotum width 0.472–0.492 mm (0.486 ± 0.009 mm), gula width 0.257–0.26 mm (0.288 ± 0.020 mm), and hind tibia length 0.642–0.65 mm (0.643 ± 0.017 mm).",
+     "text_es": "Según Effowe et al. (2022), <i>Amitermes spinifer</i> se registra por primera vez en Togo en los parques de Galangashi y Fosse aux lions. Ese estudio ubicó a <i>Amitermes</i> en Termitinae (sensu lato), mientras que este sitio lo sitúa actualmente en Amitermitinae. A diferencia de las otras tres especies de <i>Amitermes</i> registradas en Togo, sus soldados tienen antenas de 13 artejos, dientes mandibulares internos dirigidos hacia abajo y la cápsula cefálica más corta (0.865–0.954 mm; media 0.933 ± 0.018 mm). Otras medidas son: ancho cefálico 0.681–0.742 mm (0.726 ± 0.027 mm), longitud de la mandíbula izquierda 0.585–0.624 mm (0.613 ± 0.017 mm), ancho del pronoto 0.472–0.492 mm (0.486 ± 0.009 mm), ancho gular 0.257–0.26 mm (0.288 ± 0.020 mm) y longitud de la tibia posterior 0.642–0.65 mm (0.643 ± 0.017 mm).",
+     "src": [
+      "S0845"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0845",
+   "citation": "Effowe, T. Q., Kasseney, B. D., Ndiaye, A. B., & Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841.",
+   "url": "https://doi.org/10.3390/insects13090841"
+  }
+ ]
+}

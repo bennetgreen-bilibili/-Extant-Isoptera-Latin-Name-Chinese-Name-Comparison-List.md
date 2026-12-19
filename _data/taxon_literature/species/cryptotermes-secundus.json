@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类地位与澳大利亚的分布",
@@ -53,6 +53,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "模式标本、形态鉴别与生态",
+   "heading_en": "Type material, diagnosis, and ecology",
+   "heading_es": "Material tipo, diagnosis y ecología",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1925）研究，第二堆砂白蚁（<i>Cryptotermes secundus</i>）以旧组合 <i>Calotermes (Cryptotermes) secundus</i> 描述（本站现置于堆砂白蚁属 <i>Cryptotermes</i>、木白蚁科 Kalotermitidae），模式产地为澳大利亚北领地达尔文（Darwin）。模式巢群（1913 年 5 月 8 日）采自先前受象甲（Diocalandria）为害的活椰子树树干，另一仅含幼龄若虫与幼虫的巢群（1915 年 10 月 13 日）采自达尔文附近东角（East Point）枯死本土灌木茎干，两处均与地面无连通；模式兵蚁及若虫存于维多利亚国家博物馆。干燥兵蚁全长 4.50 mm，含上颚头长 1.99 mm，后缘至额缘头长 1.14 mm，头宽 1.19 mm，头高 0.85 mm，前胸背板长 0.85 mm、宽 1.14 mm，触角 13 节；额部凹陷粗糙，唇基额缝至额缘两侧各具 1 条显著垂直脊，以此可与第一堆砂白蚁（<i>Cryptotermes primus</i>）区分。",
+     "text_en": "According to Hill (1925), <i>Cryptotermes secundus</i> was originally described as <i>Calotermes (Cryptotermes) secundus</i> (this site currently places it in <i>Cryptotermes</i>, Kalotermitidae) from Darwin, Northern Territory, Australia. The type colony (8 May 1913) was taken in the trunk of a living coconut palm previously damaged by weevils (<i>Diocalandria</i>), and a second colony comprising only young nymphs and larvae (13 October 1915) was found in a dead indigenous shrub stem at East Point near Darwin; in both cases there was no communication with the ground. The type soldier and associated nymphs are deposited in the National Museum of Victoria. The dried soldier measures 4.50 mm in total length, head length with mandibles 1.99 mm, head length from posterior margin to frontal flange 1.14 mm, head width 1.19 mm, head depth 0.85 mm, pronotum length 0.85 mm, width 1.14 mm, and has 13-segmented antennae. Its excavated, rugose frons bears a prominent vertical ridge on each side extending from the clypeofrontal suture to the frontal flange, distinguishing it from <i>Cryptotermes primus</i>.",
+     "text_es": "Según Hill (1925), <i>Cryptotermes secundus</i> se describió originalmente como <i>Calotermes (Cryptotermes) secundus</i> (este sitio lo ubica actualmente en <i>Cryptotermes</i>, Kalotermitidae) de Darwin, Territorio del Norte, Australia. La colonia tipo (8 de mayo de 1913) se recolectó en el tronco de una palma de coco viva previamente dañada por gorgojos (<i>Diocalandria</i>), y una segunda colonia con solo ninfas jóvenes y larvas (13 de octubre de 1915) se halló en el tallo muerto de un arbusto autóctono en East Point, cerca de Darwin; en ambos casos no había conexión con el suelo. El soldado tipo y las ninfas asociadas están depositados en el National Museum of Victoria. El soldado seco mide 4,50 mm de longitud total, longitud cefálica con mandíbulas 1,99 mm, longitud cefálica desde el borde posterior hasta la brida frontal 1,14 mm, anchura cefálica 1,19 mm, profundidad cefálica 0,85 mm, longitud del pronoto 0,85 mm, anchura 1,14 mm, y tiene antenas de 13 segmentos. Su frente excavada y rugosa presenta una cresta vertical prominente a cada lado que se extiende desde la sutura clipeofrontal hasta la brida frontal, lo que la distingue de <i>Cryptotermes primus</i>.",
+     "src": [
+      "S0643"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -64,6 +79,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0643",
+   "citation": "Hill, G. F. 1925. Termites from the Australian Region: Descriptions of New Species and hitherto undescribed Castes. Proceedings of the Royal Society of Victoria 37 (N.S.), Pt. II: 206–228.",
+   "url": "https://doi.org/10.5281/zenodo.16384911"
   }
  ],
  "originals": [

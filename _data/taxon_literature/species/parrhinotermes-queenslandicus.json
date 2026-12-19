@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "命名注记与模式产地采获",
+   "heading_en": "Nomenclatural note and type-locality collection",
+   "heading_es": "Nota nomenclatural y recolección en la localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1921）研究，Mjöberg（1920）在原文描述及第 126 页使用昆士兰棒鼻白蚁（<i>Parrhinotermes queenslandicus</i>），但在同文第 109 与 124 页及 Sjöstedt 赠予的副模标签上写作 <i>Parrhinotermes australicus</i>。Hill 于 1921 年 5 月在模式产地北昆士兰马兰达（Malanda）的朽木及下方植物碎屑中采得该种工蚁、兵蚁、幼蚁及初具翅芽的若蚁。",
+     "text_en": "According to Hill (1921), Mjöberg (1920) described this species as <i>Parrhinotermes queenslandicus</i> (and used that name on p. 126), whereas on pp. 109 and 124 and on co-type labels presented by Sjöstedt it appeared as <i>Parrhinotermes australicus</i>. Hill collected workers, soldiers, larvae, and nymphs with incipient wing buds at the type locality (Malanda, North Queensland) in May 1921, in a rotten log and the vegetable debris beneath it.",
+     "text_es": "Según Hill (1921), Mjöberg (1920) describió esta especie como <i>Parrhinotermes queenslandicus</i> (y usó ese nombre en la p. 126), mientras que en las pp. 109 y 124 y en las etiquetas de cotipos remitidos por Sjöstedt figuraba como <i>Parrhinotermes australicus</i>. Hill recolectó obreras, soldados, larvas y ninfas con esbozos alares incipientes en la localidad tipo (Malanda, norte de Queensland) en mayo de 1921, dentro de un tronco podrido y en los restos vegetales situados bajo él.",
+     "src": [
+      "S0694"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "命名与生态记录",
+   "heading_en": "Nomenclature and ecological record",
+   "heading_es": "Nomenclatura y registro ecológico",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1921）研究，该研究当时将棒鼻白蚁属（<i>Parrhinotermes</i>）置于 Rhinotermitinae 亚科（本站现置于鼻白蚁科 Rhinotermitidae），并指出 Mjöberg（1920）在描述昆士兰棒鼻白蚁（<i>Parrhinotermes queenslandicus</i>）时同时使用了两个名称：正文描述及第 126 页写作 <i>Parrhinotermes queenslandicus</i>，而在第 109 页、第 124 页以及 Sjöstedt 赠予 Hill 的等模标本标签上则写作 <i>Parrhinotermes australicus</i>。Hill 于 1921 年 5 月在模式产地澳大利亚北昆士兰马兰达（Malanda）的腐木及其下方植物碎屑中采获该种，巢群包含工蚁、兵蚁、幼虫及初现翅芽的若虫，推测巢穴位于附近土壤中。",
+     "text_en": "According to Hill (1921), who placed <i>Parrhinotermes</i> in subfamily Rhinotermitinae (this site currently places it in Rhinotermitidae), Mjöberg (1920) used two names for the same species: describing it as <i>Parrhinotermes queenslandicus</i> (and referring to it again on p. 126), while referring to it as <i>Parrhinotermes australicus</i> on pp. 109 and 124—the latter name also appearing on cotype specimens sent to Hill by Sjöstedt. Hill collected the species at the type locality (Malanda, North Queensland) in May 1921 in a rotten log and the vegetable debris beneath it; the colony comprised workers, soldiers, larvae, and nymphs showing the first appearance of wing buds, presumably from a nest situated in the nearby soil.",
+     "text_es": "Según Hill (1921), que ubicó a <i>Parrhinotermes</i> en la subfamilia Rhinotermitinae (este sitio lo sitúa actualmente en Rhinotermitidae), Mjöberg (1920) empleó dos nombres para la misma especie: la describió como <i>Parrhinotermes queenslandicus</i> (y la volvió a citar en la p. 126), mientras que en las pp. 109 y 124 —así como en los ejemplares cotipos enviados a Hill por Sjöstedt— figura como <i>Parrhinotermes australicus</i>. Hill recolectó la especie en la localidad tipo (Malanda, norte de Queensland) en mayo de 1921 en un tronco podrido y en los restos vegetales situados debajo; la colonia incluía obreras, soldados, larvas y ninfas con esbozos alares incipientes, presumiblemente procedentes de un nido ubicado en el suelo cercano.",
+     "src": [
+      "S0877"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0694",
+   "citation": "Hill, G. F. 1921. New and rare Australian termites, with notes on their biology. Proceedings of the Linnean Society of New South Wales, 46: 433–456.",
+   "url": "https://doi.org/10.5962/bhl.part.14032"
+  },
+  {
+   "id": "S0877",
+   "citation": "Hill, G. F. 1921. New and rare Australian termites, with notes on their biology. (pp. 433–456).",
+   "url": "https://archive.org/details/biostor-54886"
+  }
+ ]
+}

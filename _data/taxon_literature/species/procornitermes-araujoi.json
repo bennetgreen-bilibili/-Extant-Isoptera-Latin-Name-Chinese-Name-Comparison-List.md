@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "兵蚁与工蚁的脑形态差异",
@@ -23,6 +23,21 @@
      "text_es": "Las obreras y los soldados de esta especie carecen de ojos, y los lóbulos ópticos son extremadamente pequeños, menos del 1% del cerebro reconstruido; los lóbulos del cuerpo pedunculado están muy desarrollados y se enrollan formando anillos, y en conjunto representan el 51.5% del cerebro reconstruido, mientras que el mismo pasaje indica que el cáliz del cuerpo pedunculado representa el 13%, los lóbulos antenales el 31.6% y el cuerpo central el 2.8%. Las secreciones de la glándula frontal de los soldados desencadenan respuestas de alarma en individuos de la misma especie, y tanto las obreras como los soldados pueden percibirlas y pasar a un estado de ataque."
     }
    ]
+  },
+  {
+   "heading": "巢穴分化特征",
+   "heading_en": "Nest differentiation note",
+   "heading_es": "Nota sobre la diferenciación del nido",
+   "paragraphs": [
+    {
+     "text": "根据 Cancello（1987）研究，作者在讨论多毛巨鼻白蚁（<i>Cyranotermes timuassu</i>）模式巢群的生境时指出，其采集到的阿劳若前角白蚁（<i>Procornitermes araujoi</i>）位于无明显分化内室（non-distinct endoecie）的巢穴内，并援引 Egler（1985）指出阿劳若前角白蚁（<i>Procornitermes araujoi</i>）不建造具有分化核心的蚁巢。",
+     "text_en": "According to Cancello (1987), in discussing the type colony habitat of <i>Cyranotermes timuassu</i>, the author reported collecting <i>Procornitermes araujoi</i> in a nest without a distinct endoecie, and cited Egler (1985) to confirm that <i>Procornitermes araujoi</i> does not build nests with differentiated centers.",
+     "text_es": "Según Cancello (1987), al analizar el hábitat de la colonia tipo de <i>Cyranotermes timuassu</i>, la autora indicó haber recolectado <i>Procornitermes araujoi</i> en un nido sin endoecia diferenciada, y citó a Egler (1985) para confirmar que <i>Procornitermes araujoi</i> no construye nidos con centros diferenciados.",
+     "src": [
+      "S0820"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0319",
    "citation": "Valadares, L.; da Silva, I. B.; Costa–Leonardo, A. M.; Sandoz, J.-C. 2023. Differentiation of workers into soldiers is associated with a size reduction of higher-order brain centers in the neotropical termite Procornitermes araujoi. Springer Science and Business Media LLC.",
    "doi": "10.1038/s41598-023-45221-0"
+  },
+  {
+   "id": "S0820",
+   "citation": "Cancello, E. M. 1987. Observation on Cyranotermes Araújo, with a description of C. caete, new species. (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia, 36(21): 251–255.",
+   "url": "https://www.revistas.usp.br/paz/article/download/211474/193737"
   }
  ]
 }

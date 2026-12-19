@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,12 +15,40 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属的建立与分类位置",
+   "heading_en": "Establishment and taxonomic placement",
+   "heading_es": "Establecimiento y posición taxonómica",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1960）研究，叉白蚁属（<i>Furculitermes</i>）基于比属刚果标本建立（该研究当时置于白蚁科（Termitidae）白蚁亚科（Termitinae），本站现置于方白蚁亚科（Cubitermitinae）），以威尼弗雷德叉白蚁（<i>Furculitermes winifredae</i>）为模式种，并在建立时一并记述 8 个新种。作者在 1948 年 66 天的野外采集中于雨林与林地草原共采得 16 个群体，认为叉白蚁属（<i>Furculitermes</i>）并非罕见类群。",
+     "text_en": "According to Emerson (1960), the genus <i>Furculitermes</i> was established from Belgian Congo specimens (placed at the time in Termitinae of Termitidae; currently placed in Cubitermitinae on this site), with <i>Furculitermes winifredae</i> designated as the type species and eight new species described simultaneously. During 66 days of fieldwork in 1948, the author collected 16 colonies across both rainforest and wooded grassland, indicating that <i>Furculitermes</i> is not rare.",
+     "text_es": "Según Emerson (1960), el género <i>Furculitermes</i> fue establecido a partir de ejemplares del Congo Belga (ubicado entonces en Termitinae de Termitidae; actualmente ubicado en Cubitermitinae en este sitio), con <i>Furculitermes winifredae</i> designada como especie tipo y ocho especies nuevas descritas simultáneamente. Durante 66 días de trabajo de campo en 1948, el autor recolectó 16 colonias en selva tropical y sabana arbolada, lo que indica que <i>Furculitermes</i> no es raro.",
+     "src": [
+      "S0100"
+     ]
+    },
+    {
+     "text": "根据 Emerson（1960）研究，叉白蚁属（<i>Furculitermes</i>）的有翅成虫与工蚁上颚均缺失右上颚第 2 缘齿，这一特征在相关属中仅见于真唇白蚁属（<i>Euchilotermes</i>）、蛇白蚁属（<i>Ophiotermes</i>）、小瘤白蚁属（<i>Tuberculitermes</i>）和南美的针刺白蚁属（<i>Spinitermes</i>）。综合兵蚁上唇具一对分叉侧叶、触角 14–15 节、胫节距 3:2:2 等特征，叉白蚁属（<i>Furculitermes</i>）与真唇白蚁属（<i>Euchilotermes</i>）亲缘最为接近，建议在分类与系统发育顺序上紧随真唇白蚁属（<i>Euchilotermes</i>）之后排列。",
+     "text_en": "According to Emerson (1960), the imago-worker mandibles of <i>Furculitermes</i> lack the second marginal tooth on the right mandible, a condition shared among related genera only with <i>Euchilotermes</i>, <i>Ophiotermes</i>, <i>Tuberculitermes</i>, and the South American <i>Spinitermes</i>. Combining soldier characters—including a large labrum with two forked lateral lobes, 14–15 antennal articles, and 3:2:2 tibial spurs—the author concluded that <i>Furculitermes</i> is closest to <i>Euchilotermes</i> and should be placed immediately after it in both linear and phylogenetic arrangements.",
+     "text_es": "Según Emerson (1960), las mandíbulas de imago-obrero de <i>Furculitermes</i> carecen del segundo diente marginal en la mandíbula derecha, rasgo compartido entre los géneros afines únicamente con <i>Euchilotermes</i>, <i>Ophiotermes</i>, <i>Tuberculitermes</i> y el género sudamericano <i>Spinitermes</i>. Al combinar caracteres del soldado —como el labro grande con dos lóbulos laterales bifurcados, antenas de 14–15 artejos y espolones tibiales 3:2:2—, el autor concluyó que <i>Furculitermes</i> es más afín a <i>Euchilotermes</i> y debe ubicarse inmediatamente después de este en el orden lineal y filogenético.",
+     "src": [
+      "S0100"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0100",
+   "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates, 1988: 1–49.",
+   "url": "https://archive.org/details/sixnewgenerater1988emer"
   }
  ],
  "originals": [

@@ -1,0 +1,17 @@
+{
+  "zh_name": "刺棘弯肠白蚁",
+  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 11513971）整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0903",
+      "citation": "Scheffrahn R. H. 2013. Aparatermes thornatus (Isoptera: Termitidae: Apicotermitinae). Zootaxa.",
+      "locator": "GBIF 11513971"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征",
+      "text": "工蚁为该属 4 种中最小型；头囊呈强烈红色（明显区别于淡黄至浅橙色的 A. abbreviatus、A. cingulatus 与 A. silvestrii）；所有肠瓣鳞垫具显著特征。"
+    }
+  ]
+}

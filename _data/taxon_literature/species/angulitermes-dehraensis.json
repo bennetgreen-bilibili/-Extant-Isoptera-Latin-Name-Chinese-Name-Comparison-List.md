@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "命名与属级归属沿革",
+   "heading_en": "Nomenclatural and generic history",
+   "heading_es": "Historia nomenclatural y genérica",
+   "paragraphs": [
+    {
+     "text": "根据 Mukherjee、Maiti 与 Saha（2008）研究，德拉敦角白蚁（<i>Angulitermes dehraensis</i>）最初由 Gardner（1945）依据印度德拉敦（Dehra Dun）标本以小白蚁属（<i>Microtermes</i>）旧组合描述，后由 Ahmad（1955）移入角白蚁属（<i>Angulitermes</i>）；此外该书在喜马拉雅区系部分提及当时角白蚁属（<i>Angulitermes</i>）置于广义白蚁亚科（Termitinae sensu lato），而本站现置于前奇白蚁亚科（<i>Promirotermitinae</i>）。",
+     "text_en": "According to Mukherjee, Maiti, and Saha (2008), <i>Angulitermes dehraensis</i> was originally described by Gardner (1945) from Dehra Dun under the genus <i>Microtermes</i>, and was subsequently transferred to <i>Angulitermes</i> by Ahmad (1955). In that monograph, <i>Angulitermes</i> was placed in Termitinae sensu lato; this site currently places it in <i>Promirotermitinae</i>.",
+     "text_es": "Según Mukherjee, Maiti y Saha (2008), <i>Angulitermes dehraensis</i> fue descrita originalmente por Gardner (1945) de Dehra Dun bajo el género <i>Microtermes</i>, y transferida posteriormente a <i>Angulitermes</i> por Ahmad (1955). En dicha obra, <i>Angulitermes</i> se ubicaba en Termitinae sensu lato; este sitio lo sitúa actualmente en <i>Promirotermitinae</i>.",
+     "src": [
+      "S0670"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0670",
+   "citation": "Mukherjee, P., Maiti, P. K. & Saha, N. 2008. Termite (Isoptera) fauna of the Himalaya including its zoogeographical analysis. Memoirs of the Zoological Survey of India, 21(2): 1–207.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.021.02"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种记述与鉴别特征",
+   "heading_en": "Original description and diagnostic characters",
+   "heading_es": "Descripción original y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1956）研究，文冬乳白蚁（<i>Coptotermes bentongensis</i>）当时置于广义鼻白蚁科（Rhinotermitidae）乳白蚁亚科（Coptotermitinae），本站现置于异白蚁科（Heterotermitidae）；该种依据正模兵蚁和副模兵蚁建立，有翅成虫未知。模式产地为马来亚文冬（Bentong），标本由 G. H. Corbett 于 1934 年 12 月 21 日采集。",
+     "text_en": "According to Krishna (1956), <i>Coptotermes bentongensis</i> was placed at that time in Rhinotermitidae (sensu lato), subfamily Coptotermitinae (currently placed in Heterotermitidae on this site), and described from holotype and paratype soldiers, with the imago unknown. The type locality is Bentong, Malaya, where the specimens were collected by G. H. Corbett on December 21, 1934.",
+     "text_es": "Según Krishna (1956), <i>Coptotermes bentongensis</i> se ubicó entonces en Rhinotermitidae (sensu lato), subfamilia Coptotermitinae (actualmente en Heterotermitidae en este sitio), y fue descrita a partir de soldados holotipo y paratipo, con el imago desconocido. La localidad tipo es Bentong, Malasia, recolectada por G. H. Corbett el 21 de diciembre de 1934.",
+     "src": [
+      "S0723"
+     ]
+    },
+    {
+     "text": "根据 Krishna（1956）研究，文冬乳白蚁（<i>Coptotermes bentongensis</i>）兵蚁头部卵圆形而狭长，触角 13 节，上颚短且末端内弯，后颏短并在中部强烈缢缩；依据表 2 中可清晰核对的数据（4 头兵蚁），头长至上颚外侧基部为 1.05–1.08 mm（正模 1.05 mm），头最大宽 0.90–0.93 mm（正模 0.90 mm），后颏中长 0.60–0.67 mm（正模 0.60 mm）。它与赛庞乳白蚁（<i>Coptotermes sepangensis</i>）的区别在于头较短、较窄、上颚较短且前胸背板较小；与卡尔斯霍芬乳白蚁（<i>Coptotermes kalshoveni</i>）相比，其头形更狭长，上颚内弯更显著，后颏中部缢缩更强。",
+     "text_en": "According to Krishna (1956), the soldier of <i>Coptotermes bentongensis</i> has an oval, long, narrow head, 13-article antennae, short mandibles with incurved apices, and a short postmentum strongly constricted in the middle. Readable measurements in Table 2 (four soldiers) give head length to lateral base of mandibles 1.05–1.08 mm (holotype 1.05 mm), maximum head width 0.90–0.93 mm (holotype 0.90 mm), and median length of postmentum 0.60–0.67 mm (holotype 0.60 mm). It differs from <i>Coptotermes sepangensis</i> in its shorter, narrower head, shorter mandibles, and smaller pronotum, and from <i>Coptotermes kalshoveni</i> in its longer, narrower head, more strongly incurved mandibles, and more constricted postmentum.",
+     "text_es": "Según Krishna (1956), el soldado de <i>Coptotermes bentongensis</i> presenta cabeza ovalada, larga y estrecha, antenas de 13 artejos, mandíbulas cortas con ápice curvado hacia dentro y posmentón corto y fuertemente contraído en la parte media. Las medidas legibles de la tabla 2 (cuatro soldados) registran una longitud cefálica hasta la base lateral de las mandíbulas de 1,05–1,08 mm (holotipo 1,05 mm), anchura máxima cefálica de 0,90–0,93 mm (holotipo 0,90 mm) y longitud media del posmentón de 0,60–0,67 mm (holotipo 0,60 mm). Difiere de <i>Coptotermes sepangensis</i> por la cabeza más corta y estrecha, mandíbulas más cortas y pronoto menor, y de <i>Coptotermes kalshoveni</i> por la cabeza más larga y estrecha, mandíbulas más curvadas hacia dentro y posmentón más contraído.",
+     "src": [
+      "S0723"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0723",
+   "citation": "Krishna, K. 1956. Two new species of Coptotermes Wasmann from Malaya (Isoptera, Rhinotermitidae, Coptotermitinae). American Museum Novitates 1809: 1–11.",
+   "url": "https://archive.org/details/twonewspeciesco1809kris"
+  }
+ ]
+}

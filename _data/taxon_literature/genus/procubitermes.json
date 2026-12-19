@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,52 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "南非检索表中的蚁丘与兵蚁特征",
+   "heading_en": "Mound and soldier characters in South African key",
+   "heading_es": "Caracteres de montículos y soldados en la clave sudafricana",
+   "paragraphs": [
+    {
+     "text": "根据 Fuller（1921）研究，在南非野外检索表中，原方白蚁属（<i>Procubitermes</i>）构筑极小而坚硬、形似嵌于土中砂岩块的蚁丘（高度不超过数英寸，直径不超过 12 英寸），常建于石块间；其兵蚁头短而厚，触角基节表面粗糙，据此可与上唇分叉的方白蚁属（<i>Cubitermes</i>）兵蚁区分。当时该研究将该属列于南非记录的德兰士瓦（Transvaal），并置于 Mirotermes 群；本站现置于白蚁科（<i>Termitidae</i>）方白蚁亚科（<i>Cubitermitinae</i>）。",
+     "text_en": "According to Fuller (1921), in the South African field key <i>Procubitermes</i> builds very small, hard mounds resembling pieces of sandstone set in soil (never more than a few inches high and 12 inches in diameter), often among stones. Its soldiers have short, thick heads and a roughened basal antennal joint, distinguishing them from <i>Cubitermes</i> soldiers, which possess a forked labrum. Fuller recorded its South African distribution as Transvaal and placed it in the “Mirotermes group,” whereas this site currently places it in Cubitermitinae (Termitidae).",
+     "text_es": "Según Fuller (1921), en la clave de campo sudafricana <i>Procubitermes</i> construye montículos muy pequeños y duros semejantes a fragmentos de arenisca incrustados en el suelo (de no más de unas pulgadas de altura y 12 pulgadas de diámetro), con frecuencia entre piedras. Sus soldados tienen cabeza corta y gruesa y el artejo basal de la antena rugoso, lo que los distingue de los soldados de <i>Cubitermes</i>, de labro bifurcado. Fuller registró su distribución sudafricana en Transvaal y lo situó en el «grupo Mirotermes»; este sitio lo ubica actualmente en Cubitermitinae (Termitidae).",
+     "src": [
+      "S0858"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类范围讨论",
+   "heading_en": "Taxonomic scope",
+   "heading_es": "Alcance taxonómico",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1928）研究（当时将原方白蚁属（<i>Procubitermes</i>）作为 <i>Mirotermes</i> 的亚属处理，本站现将原方白蚁属（<i>Procubitermes</i>）作为独立属置于方白蚁亚科（<i>Cubitermitinae</i>）），作者认为现有特征尚不足以支撑 Sjöstedt（1924a）拆分的新属，故暂将节白蚁属（<i>Noditermes</i>）、爪白蚁属（<i>Unguitermes</i>）和鳞白蚁属（<i>Lepidotermes</i>）均并入原方白蚁属（<i>Procubitermes</i>），但认可峰白蚁属（<i>Fastigitermes</i>）独立于原方白蚁属（<i>Procubitermes</i>）。文中亦提及 Fuller（1925b）在纳塔尔东海岸 30° 20' S 记录的 <i>Mirotermes mtwalumi</i> 扩展了该类群的已知南界。",
+     "text_en": "According to Emerson (1928) (who treated <i>Procubitermes</i> as a subgenus of <i>Mirotermes</i>; placed as a genus in Cubitermitinae on this site), the author was not convinced that characters warranted Sjöstedt's (1924a) generic separations and provisionally included <i>Noditermes</i>, <i>Unguitermes</i>, and <i>Lepidotermes</i> within <i>Procubitermes</i>, while accepting <i>Fastigitermes</i> as distinct. The text also notes Fuller's (1925b) record of <i>Mirotermes mtwalumi</i> at 30° 20' S on the east coast of Natal as extending the known southern range.",
+     "text_es": "Según Emerson (1928) (quien trató a <i>Procubitermes</i> como subgénero de <i>Mirotermes</i>; ubicado como género en Cubitermitinae en este sitio), los caracteres no parecían suficientemente distintos para justificar las separaciones genéricas de Sjöstedt (1924a), por lo que incluyó provisionalmente a <i>Noditermes</i>, <i>Unguitermes</i> y <i>Lepidotermes</i> en <i>Procubitermes</i>, aunque aceptó a <i>Fastigitermes</i> como grupo distinto. También menciona el registro de <i>Mirotermes mtwalumi</i> por Fuller (1925b) en 30° 20' S en la costa oriental de Natal, que amplió su distribución meridional conocida.",
+     "src": [
+      "S0747"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0858",
+   "citation": "Fuller, C. 1921. The termites of South Africa; Being a Preliminary Notice. South African Journal of Natural History, 3: 14–52.",
+   "url": "https://archive.org/details/biostor-127225"
+  },
+  {
+   "id": "S0747",
+   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
   }
  ]
 }

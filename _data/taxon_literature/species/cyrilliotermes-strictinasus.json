@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "异名修订",
@@ -30,6 +30,21 @@
      "text_es": "Según el resumen, Fontes (1985) transfirió <i>Cyrilliotermes strictinasus</i>, entonces situada en <i>Curvitermes</i>, al género recién establecido <i>Cyrilliotermes</i> y registró una localidad nueva para la especie; esta pasó así a ser una de las cinco especies incluidas en el género al establecerse."
     }
    ]
+  },
+  {
+   "heading": "新组合与新采集地",
+   "heading_en": "New combination and new locality",
+   "heading_es": "Nueva combinación y nueva localidad",
+   "paragraphs": [
+    {
+     "text": "根据 Fontes（1985）研究，缩鼻壶头白蚁（<i>Cyrilliotermes strictinasus</i>）由曲白蚁属（<i>Curvitermes</i>）正式转入新属壶头白蚁属（<i>Cyrilliotermes</i>）作为新组合。此前该种仅知巴西马托格罗索州（Mato Grosso）模式产地（12°49′S, 51°46′W）；该研究补充报告了 R. L. Araujo 于 1976 年 2 月 6–11 日在同州 Chapada dos Guimarães 采得的 3 个巢群（MZSP 6623、6654 和 6810），采自稀树草原（Cerrado）或其改造牧场内的角象白蚁属（<i>Cornitermes</i>）蚁丘。在兵蚁检索表中，其额鼻向前伸出，上颚刃部退化、顶端钝圆，内缘仅余一小结节而非发达缘齿。",
+     "text_en": "According to Fontes (1985), <i>Cyrilliotermes strictinasus</i> was transferred from <i>Curvitermes</i> into the new genus <i>Cyrilliotermes</i> as a new combination. Previously known only from its type locality in Mato Grosso, Brazil (12°49′S, 51°46′W), the species is newly reported from Chapada dos Guimarães, Mato Grosso (collected February 6–11, 1976, by R. L. Araujo; three colonies, MZSP 6623, 6654, and 6810) in Cerrado or pasture formerly occupied by Cerrado, inside mounds built by <i>Cornitermes</i>. In the soldier key, it is characterized by a forward-directed nose and vestigial, blunt mandibular blades bearing only a small lump rather than a developed marginal tooth.",
+     "text_es": "Según Fontes (1985), <i>Cyrilliotermes strictinasus</i> fue transferida desde <i>Curvitermes</i> al nuevo género <i>Cyrilliotermes</i> como nueva combinación. Conocida previamente solo de su localidad tipo en Mato Grosso, Brasil (12°49′S, 51°46′W), se registra por primera vez en Chapada dos Guimarães, Mato Grosso (6–11 de febrero de 1976, R. L. Araujo; tres colonias, MZSP 6623, 6654 y 6810), en vegetación de cerrado o pastizal previo de cerrado, dentro de montículos de <i>Cornitermes</i>. En la clave de soldados se caracteriza por su nariz dirigida hacia delante y hojas mandibulares vestigiales de punta roma con solo un pequeño abultamiento interno.",
+     "src": [
+      "S0754"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0387",
    "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical Region (Isoptera, Termitidae). Revista Brasileira de Zoologia.",
    "url": "https://doi.org/10.1590/s0101-81751985000100002"
+  },
+  {
+   "id": "S0754",
+   "citation": "Fontes, L. R. 1985. New genera and new species of Nasutitermitinae from the Neotropical region (Isoptera, Termitidae). Revista Brasileira de Zoologia 3(1): 7–25.",
+   "url": "https://archive.org/details/new-genera-and-new-species-of-nasutitermitinae-1985"
   }
  ]
 }

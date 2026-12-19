@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "共模标本形态比较",
+   "heading_en": "Cotype morphological comparisons",
+   "heading_es": "Comparaciones morfológicas del cotipo",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1942）研究，来自北昆士兰 Cedar Creek（1913 年 4 月采集）的澳大利亚胄白蚁（<i>Stolotermes australicus</i>）共模兵蚁，其上颚按比例较非洲胄白蚁（<i>Stolotermes africanus</i>）更长且顶端相对钩曲，触角倒数第 2 节长约为宽的两倍，后颏中部较窄，前、中足胫节具 3 枚端刺。",
+     "text_en": "According to Emerson (1942), a cotype soldier of <i>Stolotermes australicus</i> from Cedar Creek, northern Queensland (April 1913), has proportionately longer and relatively hooked mandibles compared with <i>Stolotermes africanus</i>, a penultimate antennal article about twice as long as wide, a narrower middle portion of the postmentum, and 3 apical spines on the fore and middle tibiae.",
+     "text_es": "Según Emerson (1942), un soldado cotipo de <i>Stolotermes australicus</i> procedente de Cedar Creek, norte de Queensland (abril de 1913), presenta mandíbulas proporcionalmente más largas y relativamente ganchudas en comparación con <i>Stolotermes africanus</i>, el penúltimo artejo antenal aproximadamente el doble de largo que ancho, la parte media del posmento más estrecha y 3 espinas apicales en las tibias anteriores y medias.",
+     "src": [
+      "S0881"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0881",
+   "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
+   "url": "https://archive.org/details/relationsrelictno11emer"
+  }
+ ]
+}

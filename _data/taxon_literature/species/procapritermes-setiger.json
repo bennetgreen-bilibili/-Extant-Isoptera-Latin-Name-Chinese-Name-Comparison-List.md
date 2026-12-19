@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "模式种地位与上颚及囟形态",
+   "heading_en": "Type species status, fontanelle, and mandibles",
+   "heading_es": "Especie tipo, fontanela y mandíbulas",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1968）研究，具毛前扭白蚁（<i>Procapritermes setiger</i>）为前扭白蚁属（<i>Procapritermes</i>）的模式种（该研究当时置于白蚁科（Termitidae）白蚁亚科（Termitinae），本站现置于瘤白蚁亚科（Mirocapritermitinae））。其有翅成虫囟为属内最小（短径 0.01 mm），左上颚愈合的第 1+2 缘齿小而后缘短、端齿较长；兵蚁额部具微弱隆脊，左上颚呈杆状，中部弯曲程度为属内最轻。",
+     "text_en": "According to Krishna (1968), <i>Procapritermes setiger</i> is the type species of <i>Procapritermes</i> (placed at the time in Termitinae of Termitidae; currently placed in Mirocapritermitinae on this site). Its imago fontanelle is the smallest in the genus (short diameter 0.01 mm), and the imago-worker left mandible has a small fused first plus second marginal tooth with a short posterior margin and a long apical tooth. The soldier bears a faint ridge on the frons, and its rodlike left mandible is the least bent in the genus.",
+     "text_es": "Según Krishna (1968), <i>Procapritermes setiger</i> es la especie tipo de <i>Procapritermes</i> (ubicada entonces en Termitinae de Termitidae; actualmente en Mirocapritermitinae en este sitio). La fontanela de su imago es la más pequeña del género (diámetro corto 0,01 mm) y la mandíbula izquierda de imago-obrero tiene el primer más segundo diente marginal fusionado pequeño, con margen posterior corto y diente apical largo. El soldado presenta una cresta tenue en la frente y su mandíbula izquierda en forma de varilla es la menos curvada del género.",
+     "src": [
+      "S0746"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0746",
+   "citation": "Krishna, K. 1968. Phylogeny and generic reclassification of the Capritermes complex (Isoptera, Termitidae, Termitinae). Bulletin of the American Museum of Natural History, 138(5): 261–324.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-138-263-323"
+  }
+ ]
+}

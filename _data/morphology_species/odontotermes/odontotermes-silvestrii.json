@@ -1,0 +1,17 @@
+{
+  "zh_name": "西尔韦斯特里土白蚁",
+  "note": "据 Sjöstedt (1925) 原始描述改写，原文德文；由 Internet Archive OCR 文本核读（部分 OCR 分数符号不清处未强填）。",
+  "sources": [
+    {
+      "id": "S0516",
+      "citation": "Sjöstedt Y. 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53–55.",
+      "locator": "p. 53, Odontotermes Silvestrii n. sp."
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "前胸背板前叶全缘。单眼与复眼之间的距离长于单眼长径。头宽 2.76 mm。近缘于 O. diana Sjöstedt。"
+    }
+  ]
+}

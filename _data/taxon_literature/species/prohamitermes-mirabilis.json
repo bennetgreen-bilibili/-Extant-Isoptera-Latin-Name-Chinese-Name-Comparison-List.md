@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "鉴别特征与量度",
+   "heading_en": "Diagnostic characters and measurements",
+   "heading_es": "Caracteres diagnósticos y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Ahmad（1958）研究，其检索表援引 Holmgren（1913）描述奇异前钩白蚁（<i>Prohamitermes mirabilis</i>）（本站现置于弓白蚁亚科 Amitermitinae、白蚁科 Termitidae）：有翅成虫触角 15 节，复眼大而扁平，单眼与复眼间距大于单眼短径，头长卵形、栗褐色（头长至上唇端 1.22 mm，头宽 0.95 mm），前胸背板色较头浅（长 0.46 mm，宽 0.91 mm）、前缘凹入、后缘平直。兵蚁触角 14 节（第 3 节略长于第 2 节且明显长于第 4 节），头黄色至褐黄色、卵形，上唇三角形尖端，上颚微弯，前胸背板前缘微但明显凹入；量度为：含上颚头长 2.08–2.34 mm，不含上颚头长 1.24–1.33 mm，头宽 1.17–1.22 mm，后颏长 0.78 mm、宽 0.33 mm，前胸背板长 0.41 mm、宽 0.65 mm。",
+     "text_en": "According to Ahmad (1958), citing Holmgren (1913) in his Indomalayan key, imagoes of <i>Prohamitermes mirabilis</i> (currently placed in Amitermitinae, Termitidae) have 15-segmented antennae, large flat eyes, ocelli separated from the eyes by more than their short diameter, a castaneous-brown elongately oval head (length to tip of labrum 1.22 mm, width 0.95 mm), and a lighter pronotum (length 0.46 mm, width 0.91 mm) indented anteriorly and straight posteriorly. Soldiers have 14-segmented antennae (third article slightly longer than the second and distinctly longer than the fourth), a yellow to brownish-yellow oval head, a triangularly pointed labrum, slightly bent mandibles, and a slightly but distinctly anteriorly emarginate pronotum; measurements are head length with mandibles 2.08–2.34 mm, without mandibles 1.24–1.33 mm, head width 1.17–1.22 mm, postmentum length 0.78 mm, width 0.33 mm, pronotum length 0.41 mm, and width 0.65 mm.",
+     "text_es": "Según Ahmad (1958), citando a Holmgren (1913) en su clave indomalaya, los imagos de <i>Prohamitermes mirabilis</i> (actualmente en Amitermitinae, Termitidae) poseen antenas de 15 segmentos, ojos grandes y planos, ocelos separados de los ojos por más de su diámetro corto, cabeza castaño oscura y ovalada alargada (longitud hasta la punta del labro 1,22 mm, anchura 0,95 mm) y pronoto más claro (longitud 0,46 mm, anchura 0,91 mm), escotado anteriormente y recto posteriormente. Los soldados tienen antenas de 14 segmentos (tercer artejo ligeramente más largo que el segundo y claramente más largo que el cuarto), cabeza ovalada amarilla a pardo-amarillenta, labro triangular apuntado, mandíbulas ligeramente curvadas y pronoto leve pero claramente emarginado anteriormente; sus medidas son: longitud cefálica con mandíbulas 2,08–2,34 mm, sin mandíbulas 1,24–1,33 mm, anchura cefálica 1,17–1,22 mm, longitud del posmentón 0,78 mm, anchura 0,33 mm, longitud del pronoto 0,41 mm y anchura 0,65 mm.",
+     "src": [
+      "S0727"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0727",
+   "citation": "Ahmad, M. 1958. Key to the Indomalayan Termites (Concluded). Biologia 4(2): 119–198.",
+   "url": "https://archive.org/details/biologia_1958-12_4_2"
+  }
+ ]
+}

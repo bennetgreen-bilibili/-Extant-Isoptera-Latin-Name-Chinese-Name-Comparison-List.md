@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "形态比较记录",
+   "heading_en": "Comparative morphological notes",
+   "heading_es": "Notas morfológicas comparativas",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna 和 Emerson（1962）研究，与稍长树白蚁（<i>Glyptotermes longuisculus</i>）及弯翅树白蚁（<i>Glyptotermes sinomalatus</i>）相比，卡旺达树白蚁（<i>Glyptotermes kawandae</i>）各项量度均更大；其有翅成虫头部更宽、单眼不接触复眼、前胸背板侧缘更平直且翅略短；兵蚁额部更陡峭，前胸背板后缘中央具深凹入。",
+     "text_en": "According to Krishna and Emerson (1962), compared with <i>Glyptotermes longuisculus</i> and <i>Glyptotermes sinomalatus</i>, <i>Glyptotermes kawandae</i> is larger in all measurements; its imago has a wider head, ocelli not touching the eyes, straighter pronotal sides, and slightly shorter wings, while its soldier exhibits a steeper forehead and a deeply indented posterior margin of the pronotum.",
+     "text_es": "Según Krishna y Emerson (1962), en comparación con <i>Glyptotermes longuisculus</i> y <i>Glyptotermes sinomalatus</i>, <i>Glyptotermes kawandae</i> es mayor en todas las medidas; su imago presenta la cabeza más ancha, ocelos sin tocar el ojo, lados del pronoto más rectos y alas ligeramente más cortas, mientras que su soldado muestra frente más empinada y margen posterior del pronoto profundamente hendido.",
+     "src": [
+      "S0133"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0133",
+   "citation": "Krishna, K., Emerson, A. E. 1962. New species of the genus Glyptotermes Froggatt from the Papuan, Oriental, Ethiopian, and Neotropical regions (Isoptera, Kalotermitidae). American Museum Novitates, 2089.",
+   "url": "https://archive.org/details/newspeciesgenus2089kris"
+  }
+ ]
+}

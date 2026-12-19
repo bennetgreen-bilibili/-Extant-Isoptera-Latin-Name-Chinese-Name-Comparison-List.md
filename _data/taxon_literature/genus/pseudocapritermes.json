@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "喜马拉雅分布与分类位置",
+   "heading_en": "Himalayan distribution and placement",
+   "heading_es": "Distribución en el Himalaya y ubicación taxonómica",
+   "paragraphs": [
+    {
+     "text": "根据 Mukherjee、Maiti 与 Saha（2008）研究，伪扭白蚁属（<i>Pseudocapritermes</i>）在喜马拉雅带记录有 2 种，包括不丹伪扭白蚁（<i>Pseudocapritermes bhutanensis</i>）及该书所列 <i>Pseudocapritermes tikaderi</i>，二者均见于不丹喜马拉雅地区，后者还分布至印度阿鲁纳恰尔邦。该书当时将该属置于广义白蚁亚科（Termitinae sensu lato），本站现置于瘤白蚁亚科（<i>Mirocapritermitinae</i>）。",
+     "text_en": "According to Mukherjee, Maiti, and Saha (2008), <i>Pseudocapritermes</i> is represented in the Himalayan belt by two species: <i>Pseudocapritermes bhutanensis</i> and <i>Pseudocapritermes tikaderi</i>, both occurring in the Bhutan Himalaya, with the latter also recorded from Arunachal Pradesh. That monograph placed the genus in Termitinae sensu lato; this site currently places it in <i>Mirocapritermitinae</i>.",
+     "text_es": "Según Mukherjee, Maiti y Saha (2008), <i>Pseudocapritermes</i> está representado en el Himalaya por dos especies: <i>Pseudocapritermes bhutanensis</i> y <i>Pseudocapritermes tikaderi</i>, ambas presentes en el Himalaya de Bután, y la segunda registrada también en Arunachal Pradesh. Aquella obra ubicaba el género en Termitinae sensu lato; este sitio lo sitúa actualmente en <i>Mirocapritermitinae</i>.",
+     "src": [
+      "S0670"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0670",
+   "citation": "Mukherjee, P., Maiti, P. K. & Saha, N. 2008. Termite (Isoptera) fauna of the Himalaya including its zoogeographical analysis. Memoirs of the Zoological Survey of India, 21(2): 1–207.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.021.02"
   }
  ]
 }

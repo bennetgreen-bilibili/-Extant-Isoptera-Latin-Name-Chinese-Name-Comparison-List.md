@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属的建立与形态鉴别",
+   "heading_en": "Establishment of the Genus and Diagnostic Morphology",
+   "heading_es": "Establecimiento del género y morfología diagnóstica",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1961）研究，毛白蚁属（<i>Comatermes</i>）为新建立的单型属，模式种为完美毛白蚁（<i>Comatermes perfectus</i>）。该种最初由 Hagen（1858）依据产地不明的有翅成虫置于木白蚁属（<i>Kalotermes</i>），Snyder（1949）曾将其移入新白蚁属（<i>Neotermes</i>）；Krishna 通过与 Emerson 共同比对特立尼达 El Tucuche 的同模系列后，将玻利维亚 Mapiri 描述的新白蚁属（<i>Neotermes</i>）旧名 <i>Neotermes manni</i> 归为完美毛白蚁（<i>Comatermes perfectus</i>）的异名。",
+     "text_en": "According to Krishna (1961), <i>Comatermes</i> was erected as a new monotypic genus with <i>Comatermes perfectus</i> as its type species. The species was originally described by Hagen (1858) from an imago of unknown locality in <i>Kalotermes</i> and later placed in <i>Neotermes</i> by Snyder (1949). After comparing a homotype series from El Tucuche, Trinidad, with Emerson, Krishna treated <i>Neotermes manni</i> (described from Mapiri, Bolivia) as a junior synonym of <i>Comatermes perfectus</i>.",
+     "text_es": "Según Krishna (1961), <i>Comatermes</i> se estableció como un nuevo género monotípico con <i>Comatermes perfectus</i> como especie tipo. La especie fue descrita originalmente por Hagen (1858) a partir de un imago de localidad desconocida dentro de <i>Kalotermes</i> y posteriormente ubicada en <i>Neotermes</i> por Snyder (1949). Tras comparar junto con Emerson una serie homotípica de El Tucuche (Trinidad), Krishna trató a <i>Neotermes manni</i> (descrita de Mapiri, Bolivia) como sinónimo de <i>Comatermes perfectus</i>.",
+     "src": [
+      "S0021"
+     ]
+    },
+    {
+     "text": "根据 Krishna（1961）研究，毛白蚁属（<i>Comatermes</i>）有翅成虫深褐色，头部与前胸背板具显著的长而细弱的波状毛，眼径 0.29–0.31 mm，单眼与复眼接触，触角 14 节，前翅径分脉具 9–10 条分枝，中脉较径分脉骨化弱且更靠近径分脉，两者之间具多条横脉，具爪间盘；兵蚁头部通常较长、背腹扁平（有时可见长头型与短头型两型），额部中央凹陷，触角 13–14 节，第 3 节未特化并与第 2 节等长，胫节距式 3:3:3。",
+     "text_en": "According to Krishna (1961), imagoes of <i>Comatermes</i> are dark brown, with remarkably long, thin, wavy hairs on the head and pronotum, eye diameter 0.29–0.31 mm, ocelli touching the eyes, 14 antennal articles, a forewing radial sector with 9–10 branches, a weakly sclerotized media running closer to the radial sector with numerous cross branches, and an arolium present. Soldiers have a dorsoventrally flattened head (sometimes exhibiting long-headed and short-headed forms), a medially depressed frons, 13–14 antennal articles with the third unmodified and equal to the second, and tibial spurs 3:3:3.",
+     "text_es": "Según Krishna (1961), los imagos de <i>Comatermes</i> son de color pardo oscuro, con pelos notablemente largos, finos y ondulados en la cabeza y el pronoto, diámetro ocular de 0,29–0,31 mm, ocelos en contacto con los ojos, antenas de 14 artejos, sector radial del ala anterior con 9–10 ramas, vena media poco esclerotizada y más cercana al sector radial con numerosas venas transversales, y arolio presente. Los soldados presentan una cabeza deprimida dorsoventralmente (en ocasiones con morfos de cabeza larga y cabeza corta), frente deprimida medialmente, antenas de 13–14 artejos con el tercero sin modificar e igual al segundo, y fórmula de espolones tibiales 3:3:3.",
+     "src": [
+      "S0021"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0021",
+   "citation": "Krishna, K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122(4): 303–408.",
+   "url": "https://digitallibrary.amnh.org/server/api/core/bitstreams/10527e9f-b713-405d-8c02-834dc641dfbb/content"
+  }
+ ]
+}

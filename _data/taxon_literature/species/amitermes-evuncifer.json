@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "基名、异名与分布",
@@ -31,6 +31,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "多哥分布与兵蚁量度",
+   "heading_en": "Distribution in Togo and soldier measurements",
+   "heading_es": "Distribución en Togo y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Effowe 等（2022）研究，完胜弓白蚁（<i>Amitermes evuncifer</i>）在多哥的法扎奥-马尔法卡萨（Fazao-Malfakassa）、加朗加希（Galangashi）和狮坑（Fosse aux lions）3 个保护区均有采集记录（为多哥已知物种）。该研究当时将弓白蚁属（<i>Amitermes</i>）置于白蚁亚科（Termitinae，广义），本站现置于弓白蚁亚科（Amitermitinae）。兵蚁触角 14 节，上颚顶端强弯曲且内齿尖端水平指向；量度为：头长 1.06–1.19 mm（均值 1.134 ± 0.049 mm），头宽 0.93–0.975 mm（0.954 ± 0.014 mm），左上颚长 0.594–0.709 mm（0.660 ± 0.038 mm），前胸背板宽 0.587–0.615 mm（0.600 ± 0.011 mm），喉宽 0.252–0.3 mm（0.279 ± 0.016 mm），后足胫节长 0.828–1.2 mm（0.970 ± 0.126 mm）。",
+     "text_en": "According to Effowe et al. (2022), <i>Amitermes evuncifer</i> (previously known from Togo) was collected in all three surveyed parks: Fazao-Malfakassa, Galangashi, and Fosse aux lions. The study placed <i>Amitermes</i> in Termitinae (sensu lato), whereas this site currently places it in Amitermitinae. Soldiers have 14-segmented antennae and strongly curved mandibles with horizontally directed inner teeth; measurements are: head length 1.06–1.19 mm (mean 1.134 ± 0.049 mm), head width 0.93–0.975 mm (0.954 ± 0.014 mm), left mandible length 0.594–0.709 mm (0.660 ± 0.038 mm), pronotum width 0.587–0.615 mm (0.600 ± 0.011 mm), gula width 0.252–0.3 mm (0.279 ± 0.016 mm), and hind tibia length 0.828–1.2 mm (0.970 ± 0.126 mm).",
+     "text_es": "Según Effowe et al. (2022), <i>Amitermes evuncifer</i> (especie ya conocida en Togo) se recolectó en los tres parques muestreados: Fazao-Malfakassa, Galangashi y Fosse aux lions. Ese estudio ubicó a <i>Amitermes</i> en Termitinae (sensu lato), mientras que este sitio lo sitúa actualmente en Amitermitinae. Los soldados poseen antenas de 14 artejos y mandíbulas fuertemente curvadas con dientes internos orientados horizontalmente; sus medidas son: longitud cefálica 1.06–1.19 mm (media 1.134 ± 0.049 mm), ancho cefálico 0.93–0.975 mm (0.954 ± 0.014 mm), longitud de la mandíbula izquierda 0.594–0.709 mm (0.660 ± 0.038 mm), ancho del pronoto 0.587–0.615 mm (0.600 ± 0.011 mm), ancho gular 0.252–0.3 mm (0.279 ± 0.016 mm) y longitud de la tibia posterior 0.828–1.2 mm (0.970 ± 0.126 mm).",
+     "src": [
+      "S0845"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -38,6 +53,11 @@
    "id": "S0554",
    "citation": "Sands, W. A. 1959. A revision of the termites of the genus Amitermes from the Ethiopian region (Isoptera, Termitidae, Amitermitinae). Bulletin of the British Museum (Natural History), Entomology 8: 129-156.",
    "url": "https://zenodo.org/api/records/16462997"
+  },
+  {
+   "id": "S0845",
+   "citation": "Effowe, T. Q., Kasseney, B. D., Ndiaye, A. B., & Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841.",
+   "url": "https://doi.org/10.3390/insects13090841"
   }
  ]
 }

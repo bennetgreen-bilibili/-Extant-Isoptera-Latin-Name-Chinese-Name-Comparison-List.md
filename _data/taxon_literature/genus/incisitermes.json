@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "西部大陆亚群的 3 个成员",
@@ -98,6 +98,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "北美西南部物种迁入与习性差异",
+   "heading_en": "Southwestern North American transfers and habits",
+   "heading_es": "Transferencias y hábitos en el suroeste de Norteamérica",
+   "paragraphs": [
+    {
+     "text": "根据 Rust（1979）研究，在 Krishna（1961）对木白蚁科（<i>Kalotermitidae</i>）的属级修订中，北美西南部的 3 个物种从木白蚁属（<i>Kalotermes</i>）迁入楹白蚁属（<i>Incisitermes</i>），其中包括班克斯楹白蚁（<i>Incisitermes banksi</i>）、小楹白蚁（<i>Incisitermes minor</i>）及旧名组合 <i>Kalotermes arizonensis</i>。北美西南部其他楹白蚁属（<i>Incisitermes</i>）物种多见于仙人掌、灌木和树木的枯死部位，而蛀果楹白蚁（<i>Incisitermes fruticavus</i>）主要蛀食活体木本灌木。",
+     "text_en": "According to Rust (1979), Krishna's (1961) generic revision of Kalotermitidae transferred three southwestern North American species from <i>Kalotermes</i> to <i>Incisitermes</i>, including <i>Incisitermes banksi</i>, <i>Incisitermes minor</i>, and the species formerly placed as <i>Kalotermes arizonensis</i>. Most other southwestern species of <i>Incisitermes</i> inhabit dead portions of cacti, shrubs, and trees, whereas <i>Incisitermes fruticavus</i> primarily infests living woody shrubs.",
+     "text_es": "Según Rust (1979), la revisión genérica de Kalotermitidae realizada por Krishna (1961) transfirió tres especies del suroeste de Norteamérica de <i>Kalotermes</i> a <i>Incisitermes</i>, entre ellas <i>Incisitermes banksi</i>, <i>Incisitermes minor</i> y la especie antiguamente ubicada como <i>Kalotermes arizonensis</i>. La mayoría de las demás especies suroccidentales de <i>Incisitermes</i> habitan partes muertas de cactus, arbustos y árboles, mientras que <i>Incisitermes fruticavus</i> infesta principalmente arbustos leñosos vivos.",
+     "src": [
+      "S0664"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -114,6 +129,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0664",
+   "citation": "Rust, M. K. 1979. A new species of drywood termite from southwestern North America (Isoptera: Kalotermitidae). Pan-Pacific Entomologist, 55(4): 273–278.",
+   "url": "https://doi.org/10.5281/zenodo.15911064"
   }
  ],
  "originals": []

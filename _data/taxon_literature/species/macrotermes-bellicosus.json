@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "西非林缘至萨赫勒的分布",
@@ -224,6 +224,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "加蓬标本的分子与质谱纠偏",
+   "heading_en": "Molecular and MALDI-TOF MS verification in Gabon",
+   "heading_es": "Verificación molecular y por MALDI-TOF MS en Gabón",
+   "paragraphs": [
+    {
+     "text": "根据 Hasnaoui 等（2024）研究，采自加蓬邦戈维尔（Bongoville）同一蚁巢内、最初按形态误鉴为闻名大白蚁（<i>Macrotermes nobilis</i>，7 头）与大白蚁属旧鉴定名 <i>Macrotermes muelleri</i>（69 头）的标本，经 COI 与 12S rRNA 测序后均与勇猛大白蚁（<i>Macrotermes bellicosus</i>）参考序列（AY127711、MW078940）分别达 99.01% 与 98.99% 一致。在以塞内加尔酒精保存的勇猛大白蚁（<i>Macrotermes bellicosus</i>）建库进行的首次 MALDI-TOF MS 盲测中，75%（57/76）谱图 LSV 大于 1.8；补充 6 头加蓬标本谱图后，余下 70 头标本全部正确匹配为勇猛大白蚁（<i>Macrotermes bellicosus</i>，LSV 1.811–2.592）。",
+     "text_en": "According to Hasnaoui et al. (2024), specimens from a single mound in Bongoville, Gabon, initially misidentified morphologically as <i>Macrotermes nobilis</i> (n = 7) and <i>Macrotermes muelleri</i> (n = 69), proved to be <i>Macrotermes bellicosus</i> by COI (99.01% identity to AY127711) and 12S rRNA (98.99% identity to MW078940). In the initial MALDI-TOF MS blind test against alcohol-preserved <i>Macrotermes bellicosus</i> from Senegal, 75% (57/76) of spectra achieved LSV &gt; 1.8; after adding six Gabonese specimens to the database, 100% (70/70) of the remaining fresh specimens matched <i>Macrotermes bellicosus</i> (LSV 1.811–2.592).",
+     "text_es": "Según Hasnaoui et al. (2024), los ejemplares de un mismo montículo en Bongoville, Gabón, inicialmente identificados morfológicamente como <i>Macrotermes nobilis</i> (n = 7) y <i>Macrotermes muelleri</i> (n = 69), resultaron ser <i>Macrotermes bellicosus</i> mediante secuenciación de COI (99.01% de identidad con AY127711) y 12S rRNA (98.99% con MW078940). En la prueba inicial a ciegas con MALDI-TOF MS frente a <i>Macrotermes bellicosus</i> conservadas en alcohol procedentes de Senegal, el 75% (57/76) de los espectros superaron un LSV de 1.8; tras añadir seis ejemplares gaboneses a la base de datos, el 100% (70/70) de los ejemplares frescos restantes coincidieron con <i>Macrotermes bellicosus</i> (LSV 1.811–2.592).",
+     "src": [
+      "S0751"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁丘特征与分布",
+   "heading_en": "Mound characteristics and distribution",
+   "heading_es": "Características del montículo y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Kemp（1955）研究，勇猛大白蚁（<i>Macrotermes bellicosus</i>）在坦噶尼喀东北部灌丛中构筑高达 10 英尺的大型蚁丘，通常位于微坡的红土或红棕土上，常见灌丛覆盖，但在海拔超过 4,000 英尺处及森林内部未见分布。大兵蚁与小兵蚁体型变异均较大；作者于 12 月上午 8 时在 Amani 观察到一次分飞末期，一条约 20 码长的各型兵蚁与工蚁队列沿路边行进，从距蚁丘 5 码处的小孔返巢。",
+     "text_en": "According to Kemp (1955), <i>Macrotermes bellicosus</i> constructed conspicuous mounds up to 10 ft high in the bushland of north-eastern Tanganyika, generally on slightly sloping red and red-brown soils and often covered with thicket, but was absent above 4,000 ft elevation and never occurred inside forest. Both major and minor soldiers showed considerable size variation. The final stages of a flight were observed at Amani in December at 8 a.m., when a column about 20 yards long of soldiers and workers of all sizes entered small holes 5 yards from the mound.",
+     "text_es": "Según Kemp (1955), <i>Macrotermes bellicosus</i> construyó montículos conspicuos de hasta 10 pies de altura en el matorral del noreste de Tanganica, generalmente en suelos rojos y pardo-rojizos ligeramente inclinados y a menudo cubiertos de maleza, pero estuvo ausente por encima de los 4,000 pies y nunca apareció dentro del bosque. Tanto los soldados mayores como los menores mostraron notable variación de tamaño. En Amani se observaron las etapas finales de un vuelo en diciembre a las 8 a.m., con una columna de unas 20 yardas de largo de soldados y obreras de todos los tamaños entrando por pequeños orificios a 5 yardas del montículo.",
+     "src": [
+      "S0736"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -235,6 +265,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0751",
+   "citation": "Hasnaoui, B., Diarra, A. Z., Makouloutou-Nzassi, P., Bérenger, J.-M., Hamame, A., Ngoubangoye, B., Gaye, M., Davoust, B., Mediannikov, O., Lekana-Douki, J. B., & Parola, P. 2024. Identification of termites from Gabon using MALDI-TOF MS. Heliyon: e28081.",
+   "url": "https://doi.org/10.1016/j.heliyon.2024.e28081"
+  },
+  {
+   "id": "S0736",
+   "citation": "Kemp, P. B. 1955. The termites of north-eastern Tanganyika: their distribution and biology. Bulletin of Entomological Research, 46: 113–135.",
+   "url": "https://archive.org/details/bulletin-of-entomological-research_1955-1956_46"
   }
  ],
  "originals": [

@@ -1,10 +1,22 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "有翅成虫体背红栗色，腹面锈褐色，翅烟褐色、脉带红色；",
+  "触角 19 节，第 3、4 节较长且近等长。",
+  "带翅体长 30 mm，无翅体长 15 mm，头长 3 mm，前翅长 25 mm、宽 6 mm，后足胫节长 2.60 mm。",
+  "兵蚁体近赭黄色，除基部外上颚黑色；",
+  "头略长于宽、向前微窄；",
+  "触角 17 节（第 3 节短于第 4 节）或 18 节。",
+  "本种近于 *O. vulgaris*，但以兵蚁体型与上颚形状显著区分。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes ostentans",
- "source": {},
+ "source": {
+  "citation": "Filippo Silvestri (1912). Termiti raccolte da L. Fea alla Guinea Portoghese e alle isole S. Thome, Annobon, Principe e Fernando Poo.",
+  "id": "S0927",
+  "locator": "pp. 221–223 (Annali del Museo Civico di Storia Naturale di Genova, ser. 3, vol. 5), originally as Termes ostentans sp. n."
+ },
  "status": "no_source",
  "zh": "显形土白蚁"
 }

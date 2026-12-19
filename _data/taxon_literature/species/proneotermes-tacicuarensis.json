@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种描述、量度与分子系统发育",
+   "heading_en": "Species description, measurements, and molecular phylogeny",
+   "heading_es": "Descripción de la especie, medidas y filogenia molecular",
+   "paragraphs": [
+    {
+     "text": "根据 Jurado-Vargas 等（2025）研究，塔西夸罗前新白蚁（<i>Proneotermes tacicuarensis</i>）发现于墨西哥中部 Michoacán 州 Morelia 市 Tacicuaro（跨墨西哥火山带，19.7333°N, 101.3333°W，海拔 2084 m）。正模兵蚁采自干木（同巢记录 17 头兵蚁、2 头前有翅成虫与 85 头拟工蚁），正模有翅成虫则通过寺庙松木屋顶内的白光诱虫灯采集，模式标本均保存于 Michoacán 圣尼古拉斯·德·伊达尔戈大学生物学院无脊椎动物实验室白蚁标本馆（CIFBUM-T.）。2017 年 4 月至 2019 年 3 月灯诱共获 45 头有翅成虫，2017 年高峰在 6 月前两周（31 头），2018 年则在 6 月下旬（5 头）至 7 月中旬（8 头），表明分飞集中在晚春至初夏。",
+     "text_en": "According to Jurado-Vargas et al. (2025), <i>Proneotermes tacicuarensis</i> was discovered in Tacicuaro, Morelia Municipality, Michoacán, central Mexico (Trans-Mexican Volcanic Belt, 19.7333°N, 101.3333°W; 2084 m elevation). The holotype soldier was collected from dry wood (associated with 17 soldiers, 2 pre-imagoes, and 85 pseudergates), while the holotype imago was captured using a white light trap inside a pinewood temple roof; type material is deposited in CIFBUM-T., Universidad Michoacana de San Nicolás de Hidalgo. Light trapping from April 2017 to March 2019 yielded 45 alates, peaking in the first two weeks of June 2017 (31 individuals) and occurring in late June (5) and mid-July (8) in 2018, indicating late-spring to early-summer emergence.",
+     "text_es": "Según Jurado-Vargas et al. (2025), <i>Proneotermes tacicuarensis</i> fue descubierta en Tacicuaro, municipio de Morelia, Michoacán, centro de México (Eje Neovolcánico Transversal, 19,7333°N, 101,3333°W; 2084 m de altitud). El soldado holotipo se recolectó en madera seca (junto con 17 soldados, 2 preimagos y 85 pseudoergates), mientras que el imago holotipo se capturó con una trampa de luz blanca en el techo de madera de pino de un templo; el material tipo está depositado en CIFBUM-T., Universidad Michoacana de San Nicolás de Hidalgo. El muestreo con trampa de luz entre abril de 2017 y marzo de 2019 capturó 45 alados, con un pico en las dos primeras semanas de junio de 2017 (31 individuos) y emergencias a finales de junio (5) y mediados de julio (8) en 2018.",
+     "src": [
+      "S0697"
+     ]
+    },
+    {
+     "text": "根据 Jurado-Vargas 等（2025）研究，塔西夸罗前新白蚁（<i>Proneotermes tacicuarensis</i>）是已知前新白蚁属（<i>Proneotermes</i>）中体型最大的物种。兵蚁（10 头测量均值 ± 标准差，单位 mm）：体长 10.5–12.1（均值 10.98 ± 0.57）、至上颚尖端头长 5.12 ± 0.22、最大头宽 2.42 ± 0.11（范围 2.2–2.6）、前胸背板最大宽 2.16 ± 0.05、左颚长 2.25 ± 0.07，触角 12–14 节（均值 12.7 ± 0.67，第 3 节显著膨大，相当于第 4–7 节总长），前胸背板呈心形且前缘中央具明显 V 形缺刻。有翅成虫体长 18.2–19.4 mm（带翅均值 19.09 ± 0.50 mm），触角 17–20 节（均值 18.6 ± 1.07）。基于线粒体 COII 序列（GenBank PQ165121）的贝叶斯推断与最大似然系统发育分析均以满分支持率（PP = 1，自展值 = 100%）将该种与马康多前新白蚁（<i>Proneotermes macondianus</i>）聚为姐妹群，但形态与分子数据均支持其为独立新种。",
+     "text_en": "According to Jurado-Vargas et al. (2025), <i>Proneotermes tacicuarensis</i> is the largest known species of <i>Proneotermes</i>. Soldier measurements (n = 10, mean ± s.d., mm): total length 10.5–12.1 (mean 10.98 ± 0.57), head length to tip of mandibles 5.12 ± 0.22, maximum head width 2.42 ± 0.11 (range 2.2–2.6), pronotum maximum width 2.16 ± 0.05, left mandible length 2.25 ± 0.07, and 12–14 antennal articles (12.7 ± 0.67), with the enlarged third article equal to the combined length of articles four through seven; the heart-shaped pronotum bears a distinct V-shaped anterior median notch. Imagoes measure 18.2–19.4 mm (mean with wings 19.09 ± 0.50 mm) with 17–20 antennal articles (18.6 ± 1.07). Both Bayesian inference and maximum likelihood analyses of COII (GenBank PQ165121) place it sister to <i>Proneotermes macondianus</i> with full support (PP = 1, bootstrap = 100%), while confirming its distinct specific status.",
+     "text_es": "Según Jurado-Vargas et al. (2025), <i>Proneotermes tacicuarensis</i> es la especie más grande conocida de <i>Proneotermes</i>. Medidas del soldado (n = 10, media ± d.e., mm): longitud total 10,5–12,1 (media 10,98 ± 0,57), longitud cefálica hasta la punta de las mandíbulas 5,12 ± 0,22, anchura cefálica máxima 2,42 ± 0,11 (rango 2,2–2,6), anchura máxima del pronoto 2,16 ± 0,05, longitud mandibular izquierda 2,25 ± 0,07 y 12–14 artejos antenales (12,7 ± 0,67), con el tercer artejo agrandado equivalente a los artejos cuarto a séptimo; el pronoto cordiforme presenta una muesca anterior media en forma de V. Los alados miden 18,2–19,4 mm (media con alas 19,09 ± 0,50 mm) y tienen 17–20 artejos antenales (18,6 ± 1,07). Los análisis bayesiano y de máxima verosimilitud de COII (GenBank PQ165121) la sitúan como hermana de <i>Proneotermes macondianus</i> con soporte máximo (PP = 1, bootstrap = 100%).",
+     "src": [
+      "S0697"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0697",
+   "citation": "Jurado-Vargas, C. M. A., Méndez-Montiel, J. T., Cruz-De León, J., García-Díaz, S. E., & Campos-Garcia, H. 2025. Morphological and molecular characterization of Proneotermes tacicuarensis sp. nov.: A new termite from central Mexico. Journal of Entomology and Zoology Studies 13(6): 175–183.",
+   "url": "https://doi.org/10.22271/j.ento.2025.v13.i6c.9646"
+  }
+ ]
+}

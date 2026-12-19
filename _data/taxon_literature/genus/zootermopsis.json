@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "Archotermopsidae 的收窄",
@@ -131,6 +131,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "表皮烃表型与对抗行为",
+   "heading_en": "Hydrocarbon phenotypes and agonistic behavior",
+   "heading_es": "Fenotipos de hidrocarburos y comportamiento agonístico",
+   "paragraphs": [
+    {
+     "text": "根据 Haverty & Thorne（1989）研究，动白蚁属（<i>Zootermopsis</i>，当时置于 Termopsidae，本站现置于古白蚁科 Archotermopsidae）当时公认 3 个种，对应 4 个稳定且明显不同的表皮烃表型（I–IV）。实验室遭遇试验（兵蚁对若虫、拟工蚁对拟工蚁、兵蚁对兵蚁）表明，同一表型不同巢群之间极少发生回避或攻击行为，而不同表型之间则普遍出现显著的回避和攻击反应，表明该属成员能够辨别与表皮烃表型相关的化学信号。",
+     "text_en": "According to Haverty & Thorne (1989), the genus <i>Zootermopsis</i> (placed in Termopsidae at the time; currently placed in Archotermopsidae on this site) comprised three recognized species corresponding to four distinct and consistent cuticular hydrocarbon phenotypes (I–IV). Laboratory arena bioassays (soldier vs. nymph, pseudergate vs. pseudergate, and soldier vs. soldier) demonstrated that individuals rarely attacked nestmates or colonies of the same hydrocarbon phenotype, whereas interphenotype encounters consistently produced significant avoidance and aggression, indicating discrimination of chemical cues correlated with hydrocarbon patterns.",
+     "text_es": "Según Haverty & Thorne (1989), el género <i>Zootermopsis</i> (ubicado entonces en Termopsidae; actualmente en Archotermopsidae en este sitio) comprendía tres especies reconocidas que correspondían a cuatro fenotipos distintos y consistentes de hidrocarburos cuticulares (I–IV). Los bioensayos de laboratorio (soldado contra ninfa, pseudergado contra pseudergado y soldado contra soldado) demostraron que los individuos rara vez atacaban a miembros de colonias del mismo fenotipo, mientras que los encuentros entre fenotipos distintos producían de forma consistente evitación y agresión significativas, lo que indica discriminación de señales químicas correlacionadas con los perfiles de hidrocarburos.",
+     "src": [
+      "S0851"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态鉴别",
+   "heading_en": "Morphological identification",
+   "heading_es": "Identificación morfológica",
+   "paragraphs": [
+    {
+     "text": "根据 Thorne 与 Haverty（1989）研究（该研究当时将动白蚁属（<i>Zootermopsis</i>）置于旧原白蚁科 <i>Termopsidae</i>，本站现置于古白蚁科（<i>Archotermopsidae</i>）），非兵蚁品级（包括大型若虫、拟工蚁、幼期个体、补充生殖蚁、有翅成虫及原始生殖蚁）右上颚第一缘齿前缘基部副齿（subsidiary tooth）的形态与位置，可在解剖镜背面视角下稳定区分北美动白蚁属（<i>Zootermopsis</i>）全部三个现行种——狭颈动白蚁（<i>Zootermopsis angusticollis</i>）、内华达动白蚁（<i>Zootermopsis nevadensis</i>）和宽头动白蚁（<i>Zootermopsis laticeps</i>）。该特征与表皮碳氢化合物表型（II、IV 及 I+III）完全对应，解决了以往仅凭兵蚁或有翅成虫形态难以准确区分狭颈动白蚁（<i>Zootermopsis angusticollis</i>）与内华达动白蚁（<i>Zootermopsis nevadensis</i>）的问题。",
+     "text_en": "According to Thorne and Haverty (1989) (who then placed <i>Zootermopsis</i> in <i>Termopsidae</i>; this site currently places the genus in <i>Archotermopsidae</i>), the shape and position of the subsidiary tooth at the base of the anterior edge of the first marginal tooth on the right mandible of nonsoldier castes (large larvae, pseudergates, nymphs, neotenics, alates, and primary reproductives) reliably distinguish all three recognized North American species: <i>Zootermopsis angusticollis</i>, <i>Zootermopsis nevadensis</i>, and <i>Zootermopsis laticeps</i>. This character corresponds exactly to cuticular hydrocarbon phenotypes (II, IV, and I+III) and resolves long-standing ambiguities in separating <i>Zootermopsis angusticollis</i> and <i>Zootermopsis nevadensis</i> using soldier or alate morphology alone.",
+     "text_es": "Según Thorne y Haverty (1989) (quienes entonces ubicaban a <i>Zootermopsis</i> en <i>Termopsidae</i>; este sitio lo sitúa actualmente en <i>Archotermopsidae</i>), la forma y posición del diente subsidiario en la base del borde anterior del primer diente marginal de la mandíbula derecha en las castas no soldado (larvas grandes, seudobreras, ninfas, neoténicos, alados y reproductores primarios) permiten distinguir con fiabilidad las tres especies norteamericanas reconocidas: <i>Zootermopsis angusticollis</i>, <i>Zootermopsis nevadensis</i> y <i>Zootermopsis laticeps</i>. Este carácter coincide exactamente con los fenotipos de hidrocarburos cuticulares (II, IV y I+III) y resuelve las ambigüedades previas al separar <i>Zootermopsis angusticollis</i> y <i>Zootermopsis nevadensis</i> únicamente mediante la morfología de soldados o alados.",
+     "src": [
+      "S0848"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -142,6 +172,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0851",
+   "citation": "Haverty, M. I., & Thorne, B. L. 1989. Agonistic behavior correlated with hydrocarbon phenotypes in dampwood termites, Zootermopsis (Isoptera: Termopsidae). Journal of Insect Behavior, 2(4): 523–543.",
+   "url": "https://doi.org/10.1007/BF01053352"
+  },
+  {
+   "id": "S0848",
+   "citation": "Thorne, B. L. & Haverty, M. I. 1989. Accurate Identification of Zootermopsis Species (Isoptera: Termopsidae) Based on a Mandibular Character of Nonsoldier Castes. Annals of the Entomological Society of America, 82(3): 262–266.",
+   "url": "https://doi.org/10.1093/aesa/82.3.262"
   }
  ],
  "originals": [

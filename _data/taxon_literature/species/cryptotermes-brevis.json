@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -145,6 +145,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "危害习性与地理分布",
+   "heading_en": "Wood-boring Habits and Geographic Distribution",
+   "heading_es": "Hábitos xilófagos y distribución geográfica",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1926）研究，麻头堆砂白蚁（<i>Cryptotermes brevis</i>，文中采用旧组合 <i>Kalotermes (Cryptotermes) brevis</i>）属于木白蚁科（<i>Kalotermitidae</i>）中的干木白蚁（原文称 powder-post termites），栖息于坚硬干燥的木材中，排出具压痕的细碎消化木质粪粒以暴露其存在；此类白蚁易随家具传入而形成世界性分布，当时记录其分布范围从美国佛罗里达延伸至西印度群岛、中美洲、南美洲及南非。",
+     "text_en": "According to Snyder (1926), <i>Cryptotermes brevis</i> (cited under the earlier combination <i>Kalotermes (Cryptotermes) brevis</i>) exemplifies the \"powder-post termites\" within Kalotermitidae: it inhabits hard, dry wood, reveals its presence through impressed pellets of finely digested excreted wood, and is prone to introduction in furniture to become cosmopolitan. Snyder recorded its distribution from Florida in the United States to the West Indies, Central and South America, and South Africa.",
+     "text_es": "Según Snyder (1926), <i>Cryptotermes brevis</i> (citada bajo la combinación previa <i>Kalotermes (Cryptotermes) brevis</i>) constituye un ejemplo de las termitas de la madera seca (\"powder-post termites\") dentro de Kalotermitidae: habita en madera dura y seca, delata su presencia mediante gránulos fecales comprimidos de madera digerida y puede introducirse fácilmente en muebles hasta alcanzar una distribución cosmopolita. El autor registró su distribución desde Florida (Estados Unidos) hasta las Indias Occidentales, América Central y del Sur y Sudáfrica.",
+     "src": [
+      "S0742"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -174,6 +189,11 @@
    "id": "S0361",
    "citation": "Minnick, D. R.; Kerr, S. H.; Wilkinson, R. C. 1972. Control of Cryptotermes brevis. Journal of Economic Entomology.",
    "url": "https://doi.org/10.1093/jee/65.6.1577"
+  },
+  {
+   "id": "S0742",
+   "citation": "Snyder, T. E. 1926. New termites from Guatemala, Costa Rica, and Colombia. Journal of the Washington Academy of Sciences 16(1): 18–28.",
+   "url": "https://archive.org/details/journalofwashin161926wash"
   }
  ],
  "originals": [

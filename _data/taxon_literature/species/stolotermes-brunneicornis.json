@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "早期记录与鉴别比较",
+   "heading_en": "Early record and diagnostic comparison",
+   "heading_es": "Registro temprano y comparación diagnóstica",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1921）研究，产自塔斯马尼亚的棕角胄白蚁（<i>Stolotermes brunneicornis</i>）当时仅依据 3 头有翅成虫为人所知；与维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）相比，棕角胄白蚁（<i>Stolotermes brunneicornis</i>）有翅成虫具明显的头部中缝及两眼间拟单眼状中斑，且连翅总长超出后者 2 mm。",
+     "text_en": "According to Hill (1921), <i>Stolotermes brunneicornis</i> from Tasmania was known at that time only from 3 alate imagoes; compared with <i>Stolotermes victoriensis</i>, it possesses an evident median head suture and a median false ocellus-like spot between the eyes, and exceeds <i>Stolotermes victoriensis</i> in length with wings by 2 mm.",
+     "text_es": "Según Hill (1921), <i>Stolotermes brunneicornis</i> de Tasmania era conocida entonces únicamente por 3 alados; en comparación con <i>Stolotermes victoriensis</i>, presenta una sutura cefálica media evidente y una mancha media oceloide entre los ojos, y supera a <i>Stolotermes victoriensis</i> en 2 mm de longitud con alas.",
+     "src": [
+      "S0694"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "模式种比较与异常足部记录",
+   "heading_en": "Type-species comparison and leg abnormality",
+   "heading_es": "Comparación de la especie tipo y anomalía de las patas",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1942）研究，棕角胄白蚁（<i>Stolotermes brunneicornis</i>）为胄白蚁属（<i>Stolotermes</i>）的模式种，产自塔斯马尼亚。该研究将来自塔斯马尼亚布鲁尼岛（Bruni Island）Adventure Bay 的标本与非洲胄白蚁（<i>Stolotermes africanus</i>）比较，指出棕角胄白蚁（<i>Stolotermes brunneicornis</i>）兵蚁上颚顶端不似后者明显呈钩状，左上颚端齿内缘弯曲较均匀，前、中足胫节具 3 枚端刺。此外，在 49 头标本中亦发现 1 头若虫具有足部缩短异常。",
+     "text_en": "According to Emerson (1942), <i>Stolotermes brunneicornis</i> is the type species of <i>Stolotermes</i> from Tasmania. Comparing material from Adventure Bay, Bruni Island, Tasmania, with <i>Stolotermes africanus</i>, Emerson noted that the soldier mandibles of <i>Stolotermes brunneicornis</i> are less hooked at the tip, the inner edge of the left apical tooth is more evenly curved, and the fore and middle tibiae have 3 apical spines. One nymph out of 49 individuals also displayed the same reduced abnormal leg condition seen in South African samples.",
+     "text_es": "Según Emerson (1942), <i>Stolotermes brunneicornis</i> es la especie tipo de <i>Stolotermes</i> procedente de Tasmania. Al comparar material de Adventure Bay, isla Bruni, Tasmania, con <i>Stolotermes africanus</i>, Emerson indicó que las mandíbulas del soldado de <i>Stolotermes brunneicornis</i> son menos ganchudas en la punta, el borde interno del diente apical izquierdo es más uniformemente curvado y las tibias anteriores y medias presentan 3 espinas apicales. Además, 1 ninfa entre 49 individuos mostró la misma reducción anormal de la pata observada en las series sudafricanas.",
+     "src": [
+      "S0881"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0694",
+   "citation": "Hill, G. F. 1921. New and rare Australian termites, with notes on their biology. Proceedings of the Linnean Society of New South Wales, 46: 433–456.",
+   "url": "https://doi.org/10.5962/bhl.part.14032"
+  },
+  {
+   "id": "S0881",
+   "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
+   "url": "https://archive.org/details/relationsrelictno11emer"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新组合、量度与分布",
+   "heading_en": "New combination, measurements, and distribution",
+   "heading_es": "Nueva combinación, medidas y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1963）研究，犀牛孔白蚁（<i>Foraminitermes rhinoceros</i>）由旧属 <i>Eutermes</i>、厚唇白蚁属（<i>Labiotermes</i>）和旧属 <i>Ceratotermes</i>（孔白蚁属的异名）正式转入孔白蚁属（<i>Foraminitermes</i>）。模式产地为刚果 Mukimbungu（5°6′S, 14°4′E）；该研究同时列出了东非分布记录，包括苏丹伊马通山脉（Imatong Mountains，海拔 6200 英尺）、乌干达 Toro 和坦噶尼喀 Bukoba。表 5 中兵蚁量度为：同模标本头长 2.38 mm、头宽 1.86 mm、前胸背板宽 1.26 mm、左上颚长 1.07 mm；东非三地标本头长 2.52–2.63 mm、头宽 1.89–1.95 mm、前胸背板宽 1.28–1.37 mm，各项尺寸均大于科顿孔白蚁（<i>Foraminitermes coatoni</i>）和哈里斯孔白蚁（<i>Foraminitermes harrisi</i>）。",
+     "text_en": "According to Krishna (1963), <i>Foraminitermes rhinoceros</i> was transferred as a new combination into <i>Foraminitermes</i> from previous placements in <i>Eutermes</i>, <i>Labiotermes</i>, and <i>Ceratotermes</i>. The type locality is Mukimbungu (5°6′S, 14°4′E), the Congo, with additional records from the Imatong Mountains (Sudan, elevation 6200 ft), Toro (Uganda), and Bukoba (Tanganyika). In Table 5, the cotype soldier measures 2.38 mm in head length, 1.86 mm in head width, 1.26 mm in pronotum width, and 1.07 mm in left mandible length; East African soldiers measure 2.52–2.63 mm in head length, 1.89–1.95 mm in head width, and 1.28–1.37 mm in pronotum width, larger throughout than <i>Foraminitermes coatoni</i> and <i>Foraminitermes harrisi</i>.",
+     "text_es": "Según Krishna (1963), <i>Foraminitermes rhinoceros</i> fue transferida como nueva combinación a <i>Foraminitermes</i> tras ubicaciones previas en <i>Eutermes</i>, <i>Labiotermes</i> y <i>Ceratotermes</i>. La localidad tipo es Mukimbungu (5°6′S, 14°4′E), Congo, con registros adicionales en las montañas Imatong (Sudán, 6200 pies de altitud), Toro (Uganda) y Bukoba (Tanganica). En la tabla 5, el soldado cotipo mide 2,38 mm de longitud cefálica, 1,86 mm de anchura cefálica, 1,26 mm de anchura del pronoto y 1,07 mm de mandíbula izquierda; los ejemplares de África oriental miden 2,52–2,63 mm, 1,89–1,95 mm y 1,28–1,37 mm respectivamente, siendo mayores que <i>Foraminitermes coatoni</i> y <i>Foraminitermes harrisi</i>.",
+     "src": [
+      "S0740"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0740",
+   "citation": "Krishna, K. 1963. The African genus Foraminitermes Holmgren (Isoptera, Termitidae, Termitinae). American Museum Novitates 2161: 1–23.",
+   "url": "https://archive.org/details/africangenusfor2161kris"
+  }
+ ]
+}

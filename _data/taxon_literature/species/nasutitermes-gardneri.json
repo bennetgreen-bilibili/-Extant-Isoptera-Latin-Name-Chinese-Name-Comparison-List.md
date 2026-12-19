@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1933）研究，尖鼻象白蚁（<i>Nasutitermes gardneri</i>）系该研究描述的新种，当时置于象白蚁属（<i>Nasutitermes</i>）的 <i>Subulitermes</i> 亚属。模式产地为印度孟加拉邦大吉岭 Kangirum（海拔 6,000 英尺），由 J. C. M. Gardner 于 1929 年 9 月 6 日采自腐木；共模兵蚁保存于大英博物馆、德拉敦林业研究所及美国国家博物馆（U.S.N.M. No. 44579）。",
+     "text_en": "According to Snyder (1933), <i>Nasutitermes gardneri</i> was described as a new species originally placed in <i>Nasutitermes</i> (subgenus <i>Subulitermes</i>). The type locality is Kangirum, Darjeeling, Bengal, India (elevation 6,000 feet), where soldiers and workers were collected in rotten wood by J. C. M. Gardner on 6 September 1929. Cotype soldiers are deposited in the British Museum, the Forest Research Institute (Dehra Dun), and the United States National Museum (U.S.N.M. No. 44579).",
+     "text_es": "Según Snyder (1933), <i>Nasutitermes gardneri</i> fue descrita como una nueva especie ubicada originalmente en <i>Nasutitermes</i> (subgénero <i>Subulitermes</i>). La localidad tipo es Kangirum, Darjeeling, Bengala, India (6.000 pies de altitud), donde J. C. M. Gardner recolectó soldados y obreros en madera podrida el 6 de septiembre de 1929. Los soldados cotipos se conservan en el Museo Británico, el Instituto de Investigación Forestal (Dehra Dun) y el Museo Nacional de los Estados Unidos (U.S.N.M. No. 44579).",
+     "src": [
+      "S0867"
+     ]
+    },
+    {
+     "text": "根据 Snyder（1933）研究，尖鼻象白蚁（<i>Nasutitermes gardneri</i>）兵蚁头部黄褐色带红晕，触角后不收缩，上颚无齿尖，象鼻较头短且近圆柱形，触角 13 节且第 3 节长度近为第 2 节两倍；兵蚁体长 3.5–3.85 mm，连象鼻头长 1.7 mm，不含象鼻头长 1 mm，象鼻长 0.7 mm，头宽 1 mm，前胸背板长 0.2 mm、宽 0.5 mm，后足胫节长 1.2 mm。工蚁后唇基宽近为长的 3 倍。",
+     "text_en": "According to Snyder (1933), the soldier of <i>Nasutitermes gardneri</i> has a yellow-brown head with a reddish tinge not constricted behind the antennae, mandibles lacking a point, a slender cylindrical nasus shorter than the head, and 13-segmented antennae (third segment nearly twice as long as the second). Measurements: total length 3.5–3.85 mm, head with nasus 1.7 mm, head without nasus 1 mm, nasus 0.7 mm, head width 1 mm, pronotum length 0.2 mm and width 0.5 mm, hind tibia 1.2 mm. The worker postclypeus is nearly three times as wide as long.",
+     "text_es": "Según Snyder (1933), el soldado de <i>Nasutitermes gardneri</i> tiene la cabeza pardo amarillenta con tinte rojizo sin constricción detrás de las antenas, mandíbulas sin punta, nasus esbelto y cilíndrico más corto que la cabeza y antenas de 13 artejos (tercero casi el doble de largo que el segundo). Medidas: longitud total 3,5–3,85 mm, cabeza con nasus 1,7 mm, cabeza sin nasus 1 mm, nasus 0,7 mm, anchura cefálica 1 mm, longitud del pronoto 0,2 mm y anchura 0,5 mm, tibia posterior 1,2 mm. El posclípeo del obrero es casi tres veces más ancho que largo.",
+     "src": [
+      "S0867"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0867",
+   "citation": "Snyder, T. E. 1933. New termites from India. Proceedings of the United States National Museum, 82(16): 1–15.",
+   "url": "https://archive.org/details/biostor-79781"
+  }
+ ]
+}

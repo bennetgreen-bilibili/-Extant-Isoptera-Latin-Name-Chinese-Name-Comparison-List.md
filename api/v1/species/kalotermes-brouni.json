@@ -27,7 +27,43 @@
  },
  "isTypeSpecies": false,
  "latin": "Kalotermes brouni",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 14 或 15 节。"
+    ],
+    "color": [
+     "小型较深褐色种，头浅于胸腹，翅淡褐色。"
+    ],
+    "eyes": [
+     "复眼 0.25×0.29 mm；",
+     "单眼与复眼接触。"
+    ],
+    "measurements": [
+     "复眼 0.25×0.29 mm；"
+    ],
+    "pronotum": [
+     "前胸背板强弓起，略宽于头，前缘近直，后缘中度凹。"
+    ],
+    "wings": [
+     "翅脉变异大：径分脉具 9–11 支；",
+     "中脉在翅中部之外并入径分脉。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "kalotermes",
+  "latin": "Kalotermes brouni",
+  "source": {
+   "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Melbourne: Council for Scientific and Industrial Research.",
+   "id": "S0114",
+   "locator": "Calotermes brouni Froggatt, part-002.txt"
+  },
+  "status": "ok",
+  "zh": "布龙木白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-brouni/",
  "rank": "species",
  "subspecies": [],

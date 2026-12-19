@@ -1,10 +1,18 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "兵蚁：头囊长至少较 R. nelsonae（均值 1.41 mm）长 0.2 mm，宽至少宽 0.1 mm。",
+  "有翅成虫：体深褐色；",
+  "连翅体长与前翅长均值比典型为 1.32–1.37（大于 R. nelsonae 的 1.27–1.31）。"
+ ],
  "genus": "reticulitermes",
  "latin": "Reticulitermes virginicus",
- "source": {},
+ "source": {
+  "citation": "Lim S. Y. & Forschler B. T. 2012. A new species of Reticulitermes Holmgren, 1913 (Isoptera: Rhinotermitidae) from the southeastern United States. Insecta Mundi 0252: 1–4.",
+  "id": "S0894",
+  "locator": "pp. 1–2, Diagnosis"
+ },
  "status": "no_source",
  "zh": "弗吉尼亚散白蚁"
 }

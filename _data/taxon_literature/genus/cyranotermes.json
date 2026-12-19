@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "亚马逊的种类组成与有翅成虫的首次描述",
@@ -38,6 +38,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "与魔白蚁属的形态比较",
+   "heading_en": "Morphological comparison with Anhangatermes",
+   "heading_es": "Comparación morfológica con Anhangatermes",
+   "paragraphs": [
+    {
+     "text": "根据 Constantino（1990）研究，巨鼻白蚁属（<i>Cyranotermes</i>）与新建立的魔白蚁属（<i>Anhangatermes</i>）关系密切，二者可能构成单系群。两个属共享以下特征：右上颚缺失第三缘齿（魔白蚁属（<i>Anhangatermes</i>）仅留极小痕迹）、混合段高度相似、幽门瓣骨化良好且大小刺排列模式一致、消化道各段形态与相对大小相近，以及兵蚁头部和胸部背板刚毛减少或缺失。与魔白蚁属（<i>Anhangatermes</i>）相比，巨鼻白蚁属（<i>Cyranotermes</i>）兵蚁头型明显不同，其工蚁上颚的臼突较小且臼齿尖端可见、左第一与第二缘齿切缘内凹、第三缘齿较大，且右上颚无第二缘齿痕迹。",
+     "text_en": "According to Constantino (1990), <i>Cyranotermes</i> is closely related to the newly erected genus <i>Anhangatermes</i>, and the two probably form a monophyletic group. They share a right worker mandible lacking the third marginal tooth (reduced to a very small vestige in <i>Anhangatermes</i>), a very similar mixed segment, a well-sclerotized enteric valve armature with the same arrangement of large and small spines, similar digestive tube proportions, and reduced or absent bristles on the soldier head and thoracic nota. Compared with <i>Anhangatermes</i>, <i>Cyranotermes</i> differs distinctly in soldier head shape, and its worker has a smaller molar prominence with a visible molar tooth point, a concave cutting edge of the left first plus second marginal tooth, a larger third marginal tooth, and no vestige of a second marginal tooth on the right mandible.",
+     "text_es": "Según Constantino (1990), <i>Cyranotermes</i> está estrechamente emparentado con el nuevo género <i>Anhangatermes</i>, y ambos probablemente conforman un grupo monofilético. Comparten la pérdida del tercer diente marginal en la mandíbula derecha del obrero (apenas un vestigio muy pequeño en <i>Anhangatermes</i>), un segmento mixto muy similar, una armadura de la válvula entérica bien esclerotizada con igual patrón de espinas grandes y pequeñas, proporciones semejantes del tubo digestivo y cerdas reducidas o ausentes en la cabeza y los notos torácicos del soldado. Frente a <i>Anhangatermes</i>, <i>Cyranotermes</i> se distingue claramente por la forma cefálica del soldado y, en el obrero, por una prominencia molar menor con la punta del diente molar visible, el borde cortante cóncavo del primer más segundo diente marginal izquierdo, un tercer diente marginal mayor y la ausencia de vestigio del segundo diente marginal en la mandíbula derecha.",
+     "src": [
+      "S0649"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类研究与新种增补",
+   "heading_en": "Taxonomic review and new species",
+   "heading_es": "Revisión taxonómica y nueva especie",
+   "paragraphs": [
+    {
+     "text": "根据 Cancello（1987）研究，巨鼻白蚁属（<i>Cyranotermes</i>）最初由 Araújo（1970）建立，当时仅包含多毛巨鼻白蚁（<i>Cyranotermes timuassu</i>）1 个种；Cancello（1987）在巴西帕拉州卡拉雅斯山（Serra dos Carajás）雨林生境中采获并描述了该属的第 2 个种——卡埃特巨鼻白蚁（<i>Cyranotermes caete</i>），同时提供了多毛巨鼻白蚁（<i>Cyranotermes timuassu</i>）的巢穴结构图示与新采集记录。",
+     "text_en": "According to Cancello (1987), the genus <i>Cyranotermes</i> was originally described by Araújo (1970) with a single species, <i>Cyranotermes timuassu</i>. Cancello (1987) described a second species, <i>Cyranotermes caete</i>, from rain forest habitat in Serra dos Carajás, Pará, Brazil, and provided additional locality data and nest drawings for <i>Cyranotermes timuassu</i>.",
+     "text_es": "Según Cancello (1987), el género <i>Cyranotermes</i> fue descrito originalmente por Araújo (1970) con una sola especie, <i>Cyranotermes timuassu</i>. Cancello (1987) describió una segunda especie, <i>Cyranotermes caete</i>, de un hábitat de selva lluviosa en Serra dos Carajás, Pará, Brasil, y aportó nuevos registros y dibujos del nido de <i>Cyranotermes timuassu</i>.",
+     "src": [
+      "S0820"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -49,6 +79,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0649",
+   "citation": "Constantino, R. 1990. Anhangatermes macarthuri, a new genus and species of soil-feeding nasute termite from Amapá, Brazil (Isoptera, Termitidae, Nasutitermitinae). Goeldiana Zoologia, 3: 1–6.",
+   "url": "https://archive.org/details/Goeldianazoolog00"
+  },
+  {
+   "id": "S0820",
+   "citation": "Cancello, E. M. 1987. Observation on Cyranotermes Araújo, with a description of C. caete, new species. (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia, 36(21): 251–255.",
+   "url": "https://www.revistas.usp.br/paz/article/download/211474/193737"
   }
  ],
  "originals": [

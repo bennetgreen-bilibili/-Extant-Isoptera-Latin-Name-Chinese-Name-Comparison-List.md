@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "西印度群岛的 16S 系统发育与科级归属",
@@ -100,6 +100,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "区域物种记录更新",
+   "heading_en": "Regional species record update",
+   "heading_es": "Actualización regional de registros de especies",
+   "paragraphs": [
+    {
+     "text": "根据 Anushya 与 Swaran（2024）研究，异白蚁属（<i>Heterotermes</i>）在热带地区包含多种重要害虫；该研究将该属当时置于鼻白蚁科（<i>Rhinotermitidae</i>）广义下的异白蚁亚科，本站现置于异白蚁科（<i>Heterotermitidae</i>）。印度喀拉拉邦此前仅记录该属 2 个种，随着巴尔万特异白蚁（<i>Heterotermes balwanti</i>）的新记录，该邦已知种数增至 3 种。",
+     "text_en": "According to Anushya and Swaran (2024), the genus <i>Heterotermes</i> includes several dangerous pest species across tropical regions; the study followed the older placement in Rhinotermitidae (Heterotermitinae), whereas this site places it in Heterotermitidae. Only two species of <i>Heterotermes</i> had previously been recorded from Kerala, India, and the new record of <i>Heterotermes balwanti</i> brings the state total to three.",
+     "text_es": "Según Anushya y Swaran (2024), el género <i>Heterotermes</i> incluye varias especies plaga peligrosas en regiones tropicales; el estudio siguió la clasificación anterior en Rhinotermitidae (Heterotermitinae), mientras que este sitio lo ubica en Heterotermitidae. Anteriormente solo se conocían dos especies de <i>Heterotermes</i> en Kerala, India, y el nuevo registro de <i>Heterotermes balwanti</i> eleva el total estatal a tres.",
+     "src": [
+      "S0853"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "属名修订与异名关系",
+   "heading_en": "Generic nomenclature and synonymy",
+   "heading_es": "Nomenclatura genérica y sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1932）研究，作者在检视模式标本翅部及南澳大利亚袋鼠岛（Kangaroo Island）模式产地的完整群体系列后确认，异白蚁属（<i>Heterotermes</i>）Froggatt, 1896 取代旧属名 <i>Leucotermes</i> Silvestri, 1901，且旧属名 <i>Psalidotermes</i> Silvestri, 1909 亦为异白蚁属（<i>Heterotermes</i>）的异名；作者此前列于 <i>Leucotermes</i> 下的所有物种均应移入异白蚁属（<i>Heterotermes</i>），且不涉及种加词变更。按 2024 年基因组分类修订，本站现将异白蚁属（<i>Heterotermes</i>）置于异白蚁科（<i>Heterotermitidae</i>）。",
+     "text_en": "According to Hill (1932), examination of a wing from the type and a complete series from the type locality (Kangaroo Island, South Australia) confirmed that <i>Heterotermes</i> Froggatt, 1896 replaces <i>Leucotermes</i> Silvestri, 1901, and that <i>Psalidotermes</i> Silvestri, 1909 is also synonymous with <i>Heterotermes</i>. All species previously listed under <i>Leucotermes</i> by Hill were therefore referred to <i>Heterotermes</i> without changes to their specific epithets. Following the 2024 phylogenomic revision, this site places <i>Heterotermes</i> in Heterotermitidae.",
+     "text_es": "Según Hill (1932), el examen de un ala del tipo y de una serie completa procedente de la localidad tipo (Isla Canguro, Australia Meridional) confirmó que <i>Heterotermes</i> Froggatt, 1896 reemplaza a <i>Leucotermes</i> Silvestri, 1901, y que <i>Psalidotermes</i> Silvestri, 1909 es también sinónimo de <i>Heterotermes</i>. Todas las especies previamente incluidas por Hill en <i>Leucotermes</i> fueron transferidas a <i>Heterotermes</i> sin cambios en sus epítetos específicos. Siguiendo la revisión filogenómica de 2024, este sitio ubica a <i>Heterotermes</i> en Heterotermitidae.",
+     "src": [
+      "S0875"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -121,6 +151,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0853",
+   "citation": "Anushya, A. V., & Swaran, P. R. 2024. New records of termite species (Blattodea: Rhinotermitidae, Termitidae) from southern India. Journal of Threatened Taxa 16(9): 25913–25919.",
+   "url": "https://doi.org/10.11609/jott.8069.16.9.25913-25919"
+  },
+  {
+   "id": "S0875",
+   "citation": "Hill, G. F. 1932. Australian termites (Isoptera). Biological notes and descriptions of new species. Proceedings of the Royal Society of Victoria, 44 (N.S.), Pt. II: 134–154.",
+   "url": "https://archive.org/details/biostor-258804"
   }
  ],
  "originals": []

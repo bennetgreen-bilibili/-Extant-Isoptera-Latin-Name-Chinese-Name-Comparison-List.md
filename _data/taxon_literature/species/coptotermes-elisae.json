@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "与台湾乳白蚁的系统位置",
@@ -68,6 +68,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分布、形态测量与异名讨论",
+   "heading_en": "Distribution, measurements, and synonymy discussion",
+   "heading_es": "Distribución, medidas y discusión sinonímica",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1911）研究，该研究当时将乳白蚁属（<i>Coptotermes</i>）置于中白蚁科（旧名 Mesotermitidae）乳白蚁亚科（旧名 Coptotermitinae；按 2024 年分类修订，本站现置于异白蚁科 Heterotermitidae）。瑞明乳白蚁（<i>Coptotermes elisae</i>）（原记为 <i>Termes (Coptotermes) elisae</i>）有翅成虫记录于德属新几内亚的休恩湾辛邦（Simbang，据 Desneux）及威廉皇帝领地（Kaiser-Wilhelms-Land）A 河 II 号营地（Lauterbach 采集）；3 头标本量度为：含翅体长 16–18 mm，头宽 1.8–1.9 mm，前胸背板宽 1.6–1.7 mm、长 1.5–1.9 mm。",
+     "text_en": "According to Holmgren (1911), who placed <i>Coptotermes</i> in the former family Mesotermitidae, subfamily Coptotermitinae (following the 2024 revision, this site currently places <i>Coptotermes</i> in Heterotermitidae), imagoes of <i>Coptotermes elisae</i> (originally described as <i>Termes (Coptotermes) elisae</i>) were recorded from German New Guinea at Simbang on the Huon Gulf (after Desneux) and Kaiser-Wilhelms-Land, River A, Camp II (collected by Lauterbach). Measurements across 3 imagoes are: body length with wings 16–18 mm, head width 1.8–1.9 mm, pronotum width 1.6–1.7 mm, and pronotum length 1.5–1.9 mm.",
+     "text_es": "Según Holmgren (1911), que ubicó a <i>Coptotermes</i> en la antigua familia Mesotermitidae, subfamilia Coptotermitinae (tras la revisión de 2024, este sitio sitúa actualmente a <i>Coptotermes</i> en Heterotermitidae), los imagos de <i>Coptotermes elisae</i> (descrita originalmente como <i>Termes (Coptotermes) elisae</i>) se registraron en Nueva Guinea Alemana en Simbang, golfo de Huon (según Desneux), y en Kaiser-Wilhelms-Land, río A, campamento II (recolectado por Lauterbach). Las medidas de 3 imagos son: longitud corporal con alas 16–18 mm, anchura cefálica 1,8–1,9 mm, anchura del pronoto 1,6–1,7 mm y longitud del pronoto 1,5–1,9 mm.",
+     "src": [
+      "S0689"
+     ]
+    },
+    {
+     "text": "根据 Holmgren（1911）研究，该文同时将 1909 年 12 月 Neuhauss 采自德属新几内亚布考阿（Bukaua）的兵蚁暂定为新种 <i>Coptotermes hyaloapex</i>，但明确指出其几乎无疑就是瑞明乳白蚁（<i>Coptotermes elisae</i>）的兵蚁品级，仅因尚未证实同巢联系而暂分别列种。该兵蚁体长 5.5 mm，触角 15 节（第 3 节远短于第 2 节且约与第 4 节等长），上唇具透明尖端；与格斯特乳白蚁（<i>Coptotermes gestroi</i>）相比，体色更偏褐，上颚更粗壮且弯曲较弱，前胸背板略窄且前缘凹入较浅。",
+     "text_en": "According to Holmgren (1911), soldiers collected by Neuhauss in December 1909 at Bukaua, German New Guinea, were tentatively described as <i>Coptotermes hyaloapex</i>, though Holmgren explicitly remarked that they almost certainly represent the soldier caste of <i>Coptotermes elisae</i> and kept them separate only until direct association was proved. Those soldiers measure 5.5 mm in body length, have 15-segmented antennae (third article much shorter than the second and about as long as the fourth), and possess a hyaline labral tip; compared with <i>Coptotermes gestroi</i>, they are more brownish, have stouter and less curved mandibles, and a slightly narrower pronotum with a shallower anterior emargination.",
+     "text_es": "Según Holmgren (1911), los soldados recolectados por Neuhauss en diciembre de 1909 en Bukaua, Nueva Guinea Alemana, se describieron provisionalmente como <i>Coptotermes hyaloapex</i>, aunque Holmgren señaló expresamente que casi con toda seguridad representan la casta soldado de <i>Coptotermes elisae</i> y los mantuvo separados solo hasta que se demostrara su asociación directa. Dichos soldados miden 5,5 mm de longitud corporal, presentan antenas de 15 segmentos (tercer artejo mucho más corto que el segundo y aproximadamente igual al cuarto) y poseen una punta hialina en el labro; en comparación con <i>Coptotermes gestroi</i>, son más parduzcos, tienen mandíbulas más robustas y menos curvadas, y un pronoto algo más estrecho con una emarginación anterior menos profunda.",
+     "src": [
+      "S0689"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -80,6 +103,11 @@
    "id": "S0575",
    "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
    "url": "https://doi.org/10.3897/zookeys.148.1826"
+  },
+  {
+   "id": "S0689",
+   "citation": "Holmgren, N. 1911. Neu-Guinea-Termiten. (Eingesandt im Mai 1911).",
+   "url": "https://doi.org/10.5281/zenodo.16017831"
   }
  ]
 }

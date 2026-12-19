@@ -1,10 +1,39 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "复眼侧视近圆、紧邻触角基；",
+    "触角 17–20 节。"
+   ],
+   "color": [
+    "头囊与前胸背板红褐色，腹背板浅于头；",
+    "翅鳞与骨化脉褐色，余呈褐色半透明。"
+   ],
+   "eyes": [
+    "复眼黑色，单眼半透明；",
+    "复眼侧视近圆、紧邻触角基；",
+    "单眼卵圆、紧邻复眼。"
+   ],
+   "pronotum": [
+    "前胸背板近矩形，前缘微凹。"
+   ],
+   "wings": [
+    "叠合翅常暗于恒春新白蚁（N. koshunensis）。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与近缘种 N. koshunensis 形成复合群，但后颏相对更窄（PmW2/HW = 0.28–0.36，而 N. koshunensis 为 0.38–0.40）；",
+  "头宽/头长 = 0.65–0.76，触角第 4 节最短。"
+ ],
  "genus": "neotermes",
  "latin": "Neotermes sugioi",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Yashiro T. 2019. Taxonomic assessment of the termite genus Neotermes in the Ryukyu–Taiwan region. Zootaxa.",
+  "id": "S0914",
+  "locator": "GBIF 10060221, Imago & Remarks"
+ },
+ "status": "ok",
  "zh": "杉尾新白蚁"
 }

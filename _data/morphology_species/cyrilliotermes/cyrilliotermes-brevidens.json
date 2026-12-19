@@ -1,0 +1,17 @@
+{
+  "zh_name": "短齿壶头白蚁",
+  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 8095776）整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0901",
+      "citation": "Constantino R. & Carvalho S. H. C. 2012. A taxonomic revision of the Neotropical termite genus Cyrilliotermes. Zootaxa.",
+      "locator": "GBIF 8095776"
+    }
+  ],
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "头囊淡黄色，头顶较浅；鼻突基黄、端铁锈色；胸、足与腹部大部透明无色。头囊疏生约 24 根长短不一刚毛，鼻突基下具 2 根长刚毛，无短毛；后唇基具约 4 根刚毛；鼻突孔周具短毛环。"
+    }
+  ]
+}

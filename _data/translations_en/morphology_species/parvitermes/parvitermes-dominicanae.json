@@ -1,0 +1,25 @@
+{
+  "note": "Adapted from Scheffrahn, Roisin & Su (1998) original description (FLVC OA PDF), originally in English.",
+  "sections": [
+    {
+      "label": "Imago",
+      "text": "Head capsule and antennae sepia brown, labrum yellow brown, postclypeus, pronotum and tergites pale brown, wing membrane yellow brown with darker venation. Antennae 16 articles (2 > 3 < 4 ≈ 5 < 6); left mandible index 0.37–0.38. Measurements (n=7, mm): head with labrum 1.44–1.60, to postclypeus 0.87–1.00, max width at eyes 1.24–1.29, eye max diameter 0.29–0.34, eye–ocellus 0.09–0.11, ocellus 0.13–0.16, pronotum length 0.65–0.75."
+    },
+    {
+      "label": "Major soldier",
+      "text": "Measurements (n=14, mm): head with nasus 1.24–1.30, without nasus 0.76–0.81, anterior lobe width 0.55–0.56, posterior lobe width 0.63–0.67, nasus base width 0.18–0.20, mid width 0.082–0.098, head height 0.43–0.47, pronotum width 0.39–0.42."
+    },
+    {
+      "label": "Minor soldier",
+      "text": "Measurements (n=29, mm): head with nasus 1.12–1.24, without nasus 0.68–0.75, anterior lobe width 0.44–0.47, posterior lobe width 0.52–0.56, nasus base width 0.14–0.16, mid width 0.069–0.086, head height 0.38–0.42, pronotum width 0.33–0.35."
+    },
+    {
+      "label": "Worker",
+      "text": "Head capsule yellow brown except unpigmented epicranial suture and genae; hundreds of variable setae on head and body. Antennae 15 articles (2 > 3 < 4 = 5 < 6); left mandible index ~0.38. Measurements (n=16, mm): head width 1.06–1.14, length to postclypeus suture 0.80–0.85, postclypeus 0.58–0.67 × 0.16–0.21, pronotum 0.52–0.59 × 0.28–0.31, hind tibia 0.98–1.05, total length 3.56–4.36."
+    },
+    {
+      "label": "Diagnosis",
+      "text": "Imago very similar to P. toussainti, but with 16 antennal articles (vs. 15–16), fontanellar spot faintly lighter (vs. hyaline), and slightly paler overall. Minor soldier closest to P. toussainti, but much lighter in overall pigmentation."
+    }
+  ]
+}

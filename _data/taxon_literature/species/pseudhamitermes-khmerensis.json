@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种记述、量度与巢居",
+   "heading_en": "Original description, measurements, and nesting biology",
+   "heading_es": "Descripción original, medidas y biología de nidificación",
+   "paragraphs": [
+    {
+     "text": "根据 Noirot（1966）研究，高棉伪钩白蚁（<i>Pseudhamitermes khmerensis</i>）采自柬埔寨两处生境迥异的地点：模式巢群（TN 415）于 1956 年 6 月 28 日采自金边西南 35 km 处（湄公河平原定期淹水稻田带）一座暗黄大白蚁（<i>Macrotermes gilvus</i>）蚁丘墙体内；另一巢群（TN 409）于 1956 年 6 月 23 日采自白马（Kep）公路边的一座圆锥形土丘（高 65 cm、基宽约 30 cm），紧邻黄球白蚁（<i>Globitermes sulphureus</i>）蚁丘，并在中心王室内采获 1 头短翅型幼态补充蚁后（体长 12.5 mm、腹宽 2.5 mm）。",
+     "text_en": "According to Noirot (1966), <i>Pseudhamitermes khmerensis</i> was collected at two ecologically distinct localities in Cambodia: the type colony (TN 415) on June 28, 1956, 35 km southwest of Phnom Penh in the periodically flooded rice-field plain of the Mekong, inside the wall of a mound of <i>Macrotermes gilvus</i>; and colony TN 409 on June 23, 1956, at Kep on a roadside bank, in a conical earthen mound (65 cm high, ca. 30 cm basal width) adjoining a mound of <i>Globitermes sulphureus</i>, containing a small brachypterous neotenic queen (12.5 mm long, abdomen 2.5 mm wide).",
+     "text_es": "Según Noirot (1966), <i>Pseudhamitermes khmerensis</i> fue recolectada en dos localidades ecológicamente muy distintas de Camboya: la colonia tipo (TN 415) el 28 de junio de 1956 a 35 km al suroeste de Nom Pen (llanura arrocera inundable del Mekong), en la pared de un montículo de <i>Macrotermes gilvus</i>; y la colonia TN 409 el 23 de junio de 1956 en Kep, en un montículo cónico de tierra (65 cm de altura, unos 30 cm de anchura basal) adosado a un nido de <i>Globitermes sulphureus</i>, donde se halló una reina neoténica braquíptera (12,5 mm de longitud y abdomen de 2,5 mm de anchura).",
+     "src": [
+      "S0840"
+     ]
+    },
+    {
+     "text": "根据 Noirot（1966）研究，高棉伪钩白蚁（<i>Pseudhamitermes khmerensis</i>）兵蚁具大、小二型（表 I）：大兵蚁（正模及 4 头副模）头长至上颚基部 1.52–1.58 mm（正模 1.55 mm）、头宽 1.22–1.27 mm（正模 1.27 mm）、左上颚长 1.05–1.10 mm、前胸背板宽 0.79–0.81 mm；小兵蚁（形态模及 TN 409 标本）头长至上颚基部 1.33–1.35 mm、头宽 1.18–1.20 mm、左上颚长 1.13–1.19 mm、前胸背板宽 0.70–0.71 mm。其肠内容物显示大小兵蚁与工蚁均取食腐殖质。",
+     "text_en": "According to Noirot (1966), soldiers of <i>Pseudhamitermes khmerensis</i> are dimorphic (Table I): major soldiers (holotype and four paratypes) measure 1.52–1.58 mm (holotype 1.55 mm) in head length to base of mandibles, 1.22–1.27 mm (holotype 1.27 mm) in head width, 1.05–1.10 mm in left mandible length, and 0.79–0.81 mm in pronotum width; minor soldiers (morphotype and colony TN 409) measure 1.33–1.35 mm in head length, 1.18–1.20 mm in head width, 1.13–1.19 mm in left mandible length, and 0.70–0.71 mm in pronotum width. Gut contents indicate a humivorous diet.",
+     "text_es": "Según Noirot (1966), los soldados de <i>Pseudhamitermes khmerensis</i> son dimórficos (tabla I): los soldados mayores (holotipo y cuatro paratipos) miden 1,52–1,58 mm (holotipo 1,55 mm) de longitud cefálica hasta la base mandibular, 1,22–1,27 mm (holotipo 1,27 mm) de anchura cefálica, 1,05–1,10 mm de mandíbula izquierda y 0,79–0,81 mm de anchura del pronoto; los soldados menores (morfotipo y colonia TN 409) miden 1,33–1,35 mm de longitud cefálica, 1,18–1,20 mm de anchura cefálica, 1,13–1,19 mm de mandíbula izquierda y 0,70–0,71 mm de anchura del pronoto. El contenido intestinal indica un régimen humívoro.",
+     "src": [
+      "S0840"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0840",
+   "citation": "Noirot, C. 1966. Description et affinités de deux nouveaux genres d'Amitermitinae (Isoptera, Termitidae). Insectes Sociaux 13(4): 329–346.",
+   "url": "https://doi.org/10.1007/BF02222393"
+  }
+ ]
+}

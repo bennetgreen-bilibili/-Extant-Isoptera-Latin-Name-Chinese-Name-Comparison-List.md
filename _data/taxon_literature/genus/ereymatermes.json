@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属的界定与分布",
@@ -38,6 +38,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属的建立与鉴别特征",
+   "heading_en": "Establishment of the genus and diagnosis",
+   "heading_es": "Establecimiento del género y diagnosis",
+   "paragraphs": [
+    {
+     "text": "根据 Constantino（1991）研究，无名白蚁属（<i>Ereymatermes</i>）以圆头无名白蚁（<i>Ereymatermes rotundiceps</i>）为模式种建立，属象白蚁亚科（Nasutitermitinae）土食性鼻兵类群。兵蚁头囊宽圆且无缢缩，鼻突细长呈圆锥圆柱状并在侧面观略向上翘，上颚退化无尖，触角 12 节；有翅成虫复眼很大且突出，触角 15 节；工蚁具二型（狭隙型与宽隙型），各品级胫节距式均为 2:2:2。作者通过短混合节、具 6 个等大骨化隆起的肠瓣武装及左颚附加小齿，将本属与 <i>Agnathotermes</i>、<i>Araujotermes</i>、<i>Atlantitermes</i>、<i>Coatitermes</i>、<i>Convexitermes</i> 和 <i>Subulitermes</i> 6 个近缘属区分开来。",
+     "text_en": "According to Constantino (1991), the genus <i>Ereymatermes</i> was established for the soil-feeding nasute type species <i>Ereymatermes rotundiceps</i> in the subfamily Nasutitermitinae. Soldiers have a broad, rounded head capsule without constriction, a thin, long, conico-cylindrical nasus slightly oriented upward in profile, vestigial mandibles without points, and 12-segmented antennae. Imagoes have very large bulging eyes and 15-segmented antennae; workers are dimorphic (narrow-gap and broad-gap forms), and the tibial spur formula is 2:2:2 across all castes. Constantino distinguished it from <i>Agnathotermes</i>, <i>Araujotermes</i>, <i>Atlantitermes</i>, <i>Coatitermes</i>, <i>Convexitermes</i>, and <i>Subulitermes</i> by its short mixed segment, enteric valve armature with six equal sclerotized swellings, large apical tooth, and extra small tooth between the third marginal and molar prominence in the left mandible of alates and broad-gap workers.",
+     "text_es": "Según Constantino (1991), el género <i>Ereymatermes</i> fue establecido para la especie tipo nasuta geófaga <i>Ereymatermes rotundiceps</i> dentro de Nasutitermitinae. Los soldados tienen la cápsula cefálica ancha y redondeada sin constricción, un naso fino, largo y cónico-cilíndrico ligeramente dirigido hacia arriba en vista lateral, mandíbulas vestigiales sin puntas y antenas de 12 artejos. Los imagos poseen ojos muy grandes y prominentes y antenas de 15 artejos; las obreras son dimórficas (de abertura estrecha y ancha), y la fórmula de espolones tibiales es 2:2:2 en todas las castas. Se distingue de <i>Agnathotermes</i>, <i>Araujotermes</i>, <i>Atlantitermes</i>, <i>Coatitermes</i>, <i>Convexitermes</i> y <i>Subulitermes</i> por el segmento mixto corto, la armadura de la válvula entérica con seis engrosamientos esclerotizados iguales y un diente adicional pequeño en la mandíbula izquierda de alados y obreras de abertura ancha.",
+     "src": [
+      "S0745"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -49,6 +64,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0745",
+   "citation": "Constantino, R. 1991. Ereymatermes rotundiceps, new genus and species of termite from the Amazon Basin (Isoptera, Termitidae, Nasutitermitinae). Goeldiana Zoologia, 8: 1–11.",
+   "url": "https://archive.org/details/Goeldianazoolog00K"
   }
  ],
  "originals": [

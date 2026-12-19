@@ -1,57 +1,32 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
-   "antennae": [
-    "触角 13 节，略伸过鼻端；"
-   ],
-   "head": [
-    "头壳宽而圆；",
-    "前胸背板宽约为头宽之半；",
-    "头几乎光裸，仅头顶少数刚毛与鼻端毛。"
-   ],
-   "labrum": [
-    "上唇短，背面观不可见；"
-   ],
-   "mandibles": [
-    "退化上颚无端尖；"
+  "alate": {
+   "color": [
+    "头囊深褐色，后唇基浅褐色具较暗中线，上唇褐黄色，囟白色，触角褐色。",
+    "前胸背板褐色、略浅于头，中线较浅；",
+    "翅褐色半透明，前缘脉较暗。"
    ],
    "pilosity": [
-    "头几乎光裸，仅头顶少数刚毛与鼻端毛。"
+    "头囊与后唇基具多数长短不一的斜毛与疏刚毛；",
+    "前胸背板密被毛（近缘较长）。"
    ],
    "pronotum": [
-    "前胸背板宽约为头宽之半；"
-   ]
-  },
-  "worker": {
-   "antennae": [
-    "触角 14 节；"
+    "前胸背板褐色、略浅于头，中线较浅；",
+    "前胸背板密被毛（近缘较长）。"
    ],
-   "head": [
-    "头壳圆，最宽处在头前部；",
-    "头部刚毛少；"
-   ],
-   "mandibles": [
-    "上颚端齿发达，内缘凹；"
-   ],
-   "pilosity": [
-    "头部刚毛少；"
+   "wings": [
+    "翅褐色半透明，前缘脉较暗。"
    ]
   }
  },
- "diagnosis": [
-  "兵蚁头壳宽圆而鼻呈圆锥柱状、长而细；",
-  "上唇短，背面观不可见；",
-  "触角 13 节，稍伸过鼻端；",
-  "前胸背板宽约为头宽之半。",
-  "工蚁单型，左颚磨突大而圆、无脊，右颚第 3 缘齿几近消失。"
- ],
+ "diagnosis": [],
  "genus": "anhangatermes",
  "latin": "Anhangatermes pilosus",
  "source": {
-  "citation": "Constantino, R. 1990. Anhangatermes macarthuri, a new genus and species of soil-feeding nasute termite from Amapa, Brazil (Isoptera, Termitidae, Nasutitermitinae). Goeldiana Zoologia 3.",
-  "id": "S0088",
-  "locator": "pp. 2-3"
+  "citation": "Oliveira D. E. & Constantino R. 2016. A taxonomic revision of the soil-feeding termite genus Anhangatermes (Isoptera: Termitidae: Nasutitermitinae). Zootaxa.",
+  "id": "S0900",
+  "locator": "GBIF 8565206"
  },
  "status": "ok",
  "zh": "多毛魔白蚁"

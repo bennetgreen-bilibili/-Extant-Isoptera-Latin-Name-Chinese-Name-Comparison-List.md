@@ -1,0 +1,17 @@
+{
+  "zh_name": "岛栖树白蚁",
+  "note": "据 Krishna & Emerson (1962) 与 G. hendrickxi 的兵蚁鉴别比较摘录改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0133",
+      "citation": "Krishna K. & Emerson A. E. 1962. New species of the genus Glyptotermes Froggatt from the Papuan, Oriental, Ethiopian, and Neotropical regions (Isoptera, Kalotermitidae). American Museum Novitates 2089: 1–65.",
+      "locator": "Glyptotermes hendrickxi comparison / full.txt"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（兵蚁）",
+      "text": "与 G. hendrickxi 相比：头较大，额前背侧隆突较弱，上颚较短且更粗壮，后颏前 1/3 两侧近平行，触角 12 节，前胸背板较大，前缘呈角状、后缘中央微凹。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Adaptado de Maiti (2006), Memoirs of the Zoological Survey of India 20(4) (según Kemner 1934 y Ahmad 1965), originalmente en inglés.",
+  "sections": [
+    {
+      "label": "Alado",
+      "text": "Cabeza parduzca, muy escasamente pilosa, redonda. Fontanela redonda y prominente con surco anterior. Postclípeo triangular. Labro cupuliforme con pelos erectos. Antenas: 3.º > 2.º > 4.º. Ojos muy salientes; ocelos pequeños ovales separados del ojo por más de su diámetro mayor. Pronoto casi tan ancho como largo. Medidas (mm): anchura cefálica 1,71–1,80, longitud al clípeo 1,60, ojo 0,42×0,39, ocelo 0,137×0,120, distancia ojo–ocelo 0,10, pronoto 0,78–0,88 × 1,40–1,46."
+    },
+    {
+      "label": "Soldado mayor",
+      "text": "Cabeza pardo claro, casi glabra, casi tan larga como ancha. Fontanela circular con surco hasta la punta del labro. Labro ancho basalmente, bilobulado en el ápice. Mandíbulas cortas y robustas; izquierda con 2 dientes marginales agudos, derecha con 1. Artejo antenal 3 > 2 > 4. Pronoto más estrecho que la cabeza, escotadura media posterior."
+    },
+    {
+      "label": "Soldado menor",
+      "text": "Similar al soldado mayor, pero más pequeño."
+    }
+  ]
+}

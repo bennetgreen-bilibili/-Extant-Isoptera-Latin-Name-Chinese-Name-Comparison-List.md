@@ -1,0 +1,23 @@
+{
+  "genus_id": "ovambotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "cubitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0847"
+  ],
+  "notes": {
+    "zh-CN": "工蚁头卵形，触角 14 节，前胫端距 3 枚（第 3 枚退化），中后胫 2 枚；仅 O. sylvaticus。",
+    "en": "Worker head ovoid, 14 antennal segments, fore tibia with 3 spurs (3rd reduced), mid and hind tibiae with 2; monotypic (O. sylvaticus).",
+    "es": "Obrera con cabeza ovoide, 14 artejos antenales, tibia anterior con 3 espolones (3.º reducido), media y posterior con 2; monotípico (O. sylvaticus)."
+  },
+  "traits": {
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ]
+  }
+}

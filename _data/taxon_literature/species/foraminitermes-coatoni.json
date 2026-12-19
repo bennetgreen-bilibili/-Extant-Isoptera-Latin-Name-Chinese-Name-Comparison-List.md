@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种记述与生态观察",
+   "heading_en": "Original description and ecological notes",
+   "heading_es": "Descripción original y notas ecológicas",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1963）研究，科顿孔白蚁（<i>Foraminitermes coatoni</i>）当时置于白蚁科（Termitidae）白蚁亚科（Termitinae），本站现置于孔白蚁亚科（Foraminitermitinae）。模式产地为刚果利奥波德维尔（Leopoldville）Kalina Woods（4°18′S, 15°18′E），正模兵蚁、副模兵蚁、形态模有翅成虫及工蚁由 A. E. Emerson 于 1948 年 4 月 6 日采自次生林松散土丘内的室腔与烧焦木材中；另有副模采自沙质地表附近的通道，并记录到兵蚁缓慢用头部敲击落叶发出叩击声。",
+     "text_en": "According to Krishna (1963), <i>Foraminitermes coatoni</i> was placed at that time in Termitinae (currently Foraminitermitinae on this site) and named in honor of W. G. H. Coaton. The type locality is Kalina Woods, Leopoldville (4°18′S, 15°18′E), the Congo, where A. E. Emerson collected the holotype soldier, paratypes, morphotype imagoes, and workers on April 6, 1948, in chambers and burnt wood of a loose soil mound in secondary woods. Additional paratypes were taken in soil galleries near the surface of sandy ground, where soldiers knocked their heads slowly on leaves to produce a tapping noise.",
+     "text_es": "Según Krishna (1963), <i>Foraminitermes coatoni</i> se ubicó entonces en Termitinae (actualmente Foraminitermitinae en este sitio) y fue dedicada a W. G. H. Coaton. La localidad tipo es Kalina Woods, Leopoldville (4°18′S, 15°18′E), Congo, donde A. E. Emerson recolectó el soldado holotipo, paratipos, imagos morfotipos y obreras el 6 de abril de 1948 en cámaras y madera quemada de un montículo de suelo suelto en bosque secundario. Otros paratipos proceden de galerías superficiales en suelo arenoso, donde los soldados golpeaban lentamente las hojas con la cabeza produciendo un golpeteo.",
+     "src": [
+      "S0740"
+     ]
+    },
+    {
+     "text": "根据 Krishna（1963）研究，科顿孔白蚁（<i>Foraminitermes coatoni</i>）36 头兵蚁（表 2）量度为：头长至上颚外侧基部 1.95–2.29 mm（正模 2.00 mm），头宽 1.52–1.71 mm（正模 1.54 mm），头高 1.35–1.50 mm，左上颚长 0.81–0.90 mm，前胸背板宽 0.90–1.09 mm；后颏收缩指数在正文中记为 0.69–0.79（检索表印刷为 0.60–0.79）。15 头有翅成虫（表 1）头宽 0.90–1.01 mm、前翅长 7.47–8.82 mm，各量度均小于瘤额孔白蚁（<i>Foraminitermes tubifrons</i>）。兵蚁与哈里斯孔白蚁（<i>Foraminitermes harrisi</i>）相近，但头更窄、后颏中部缢缩较弱、上颚较细。",
+     "text_en": "According to Krishna (1963), measurements of 36 soldiers of <i>Foraminitermes coatoni</i> (Table 2) are: head length to side base of mandibles 1.95–2.29 mm (holotype 2.00 mm), head width 1.52–1.71 mm (holotype 1.54 mm), head height 1.35–1.50 mm, left mandible length 0.81–0.90 mm, and pronotum width 0.90–1.09 mm; the postmentum contraction index is given as 0.69–0.79 in the description (printed as 0.60–0.79 in the key). Fifteen imagoes (Table 1) measure 0.90–1.01 mm in head width and 7.47–8.82 mm in forewing length, smaller in all respects than <i>Foraminitermes tubifrons</i>. The soldier differs from <i>Foraminitermes harrisi</i> by its narrower head, less constricted postmentum, and less thick mandibles.",
+     "text_es": "Según Krishna (1963), las medidas de 36 soldados de <i>Foraminitermes coatoni</i> (tabla 2) son: longitud cefálica 1,95–2,29 mm (holotipo 2,00 mm), anchura cefálica 1,52–1,71 mm (holotipo 1,54 mm), altura cefálica 1,35–1,50 mm, mandíbula izquierda 0,81–0,90 mm y anchura del pronoto 0,90–1,09 mm; el índice de contracción del posmentón figura como 0,69–0,79 en la descripción (0,60–0,79 en la clave). Quince imagos (tabla 1) miden 0,90–1,01 mm de anchura cefálica y 7,47–8,82 mm de longitud alar anterior, menores que <i>Foraminitermes tubifrons</i>. El soldado difiere de <i>Foraminitermes harrisi</i> por su cabeza más estrecha, posmentón menos contraído y mandíbulas menos gruesas.",
+     "src": [
+      "S0740"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0740",
+   "citation": "Krishna, K. 1963. The African genus Foraminitermes Holmgren (Isoptera, Termitidae, Termitinae). American Museum Novitates 2161: 1–23.",
+   "url": "https://archive.org/details/africangenusfor2161kris"
+  }
+ ]
+}

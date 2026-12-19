@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "经济作物危害记录",
+   "heading_en": "Crop pest record",
+   "heading_es": "Registro como plaga de cultivos",
+   "paragraphs": [
+    {
+     "text": "根据 Chhotani（1980）研究，在印度以外的棉区，不同锯白蚁（<i>Microcerotermes diversus</i>）在阿拉伯地区被记录为危害棉花的白蚁种类。",
+     "text_en": "According to Chhotani (1980), outside the Indian region, <i>Microcerotermes diversus</i> is reported as a pest of cotton in Arabia.",
+     "text_es": "Según Chhotani (1980), fuera de la región india, <i>Microcerotermes diversus</i> está registrada como plaga del algodón en Arabia.",
+     "src": [
+      "S0741"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0741",
+   "citation": "Chhotani, O. B. 1980. Termite Pests of Agriculture in the Indian Region and their Control. Zoological Survey of India, Technical Monograph No. 4.",
+   "url": "https://archive.org/details/dli.zoological.tcm.004"
+  }
+ ]
+}

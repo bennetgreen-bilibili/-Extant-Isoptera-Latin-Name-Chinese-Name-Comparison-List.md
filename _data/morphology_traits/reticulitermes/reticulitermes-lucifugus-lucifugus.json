@@ -1,10 +1,63 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 17 节，第 3–5 节很短呈环状。"
+   ],
+   "color": [
+    "黑褐色，胫节与跗节黄色；"
+   ],
+   "eyes": [
+    "复眼很小、低平；",
+    "单眼接近复眼。"
+   ],
+   "head": [
+    "头长大于宽，略呈方形圆角，顶面较平，中央具小隆起；"
+   ],
+   "measurements": [
+    "头长大于宽，略呈方形圆角，顶面较平，中央具小隆起；",
+    "翼展 17–20 mm，连翅长 10–12 mm，翅长 7.5–9 mm，翅宽 2–2.5 mm，体长 6–6 mm。"
+   ],
+   "pronotum": [
+    "前胸背板略窄于头，半圆形，前缘微上翘并在中央略凹。"
+   ],
+   "wings": [
+    "翅烟褐色具红绿金属光泽，前翅中脉与亚中脉独立伸至翅鳞。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 17 节，基节最大，第 3 节略小于邻节。"
+   ],
+   "color": [
+    "头淡黄色，向前略深，矩形圆角，近圆筒形，自上唇基部起长约为宽的 2 倍；"
+   ],
+   "head": [
+    "上颚黑色无齿，长为头长之半，末端镰状内弯。"
+   ],
+   "labrum": [
+    "上唇舌形尖锐。"
+   ],
+   "mandibles": [
+    "上颚黑色无齿，长为头长之半，末端镰状内弯。"
+   ],
+   "measurements": [
+    "体长 6–8 mm，头连上颚长 3 mm，上颚长 1 mm。"
+   ],
+   "pronotum": [
+    "前胸背板窄于头，短卵圆形，前缘微翘并在中央明显圆凸。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "reticulitermes",
  "latin": "Reticulitermes lucifugus lucifugus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
+  "id": "S0118",
+  "locator": "pp. 138–139, Termes lucifugus Rossi"
+ },
+ "status": "ok",
  "zh": "指名亚种"
 }

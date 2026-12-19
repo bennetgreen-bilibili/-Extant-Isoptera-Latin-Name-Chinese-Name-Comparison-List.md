@@ -1,25 +1,25 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "alate": {},
   "soldier": {
-   "mandibles": [
-    "上颚具磨板、磨突与缘齿（与工蚁上颚相似），端齿退化。"
+   "color": [
+    "头囊黄色至铁锈色，头顶较浅，鼻突端部较暗；",
+    "胸、足与腹部大部透明无色。"
+   ],
+   "pilosity": [
+    "头囊疏生约 14 根刚毛，鼻突基下具 2 根长刚毛，无短毛；",
+    "后唇基约 4 根刚毛；",
+    "胸背板边缘具长刚毛。"
    ]
   }
  },
- "diagnosis": [
-  "兵蚁额管皱褶、具不规则横脊，端部呈环状（doughnut-shaped）；",
-  "多数种额管长而圆柱形，C. crassinasus 为宽锥形。",
-  "上颚“异常”，具磨板、磨突与缘齿，端齿退化（Curvitermes 为鱼钩状）。",
-  "有翅成虫左颚指数约 2.0。"
- ],
+ "diagnosis": [],
  "genus": "cyrilliotermes",
  "latin": "Cyrilliotermes crassinasus",
  "source": {
-  "citation": "Rocha M. M.; Cancello E. M. 2022. Updated taxonomy of Syntermitinae (Blattodea: Isoptera, Termitidae), with the description of three new genera. Zootaxa 5138: 445-463. https://doi.org/10.11646/zootaxa.5138.4.6",
-  "id": "S0068",
-  "locator": "Comparisons with other genera of Syntermitinae（Biratermes 属征比较）"
+  "citation": "Constantino R. & Carvalho S. H. C. 2012. A taxonomic revision of the Neotropical termite genus Cyrilliotermes. Zootaxa.",
+  "id": "S0901",
+  "locator": "GBIF 7413055"
  },
  "status": "ok",
  "zh": "粗鼻壶头白蚁"

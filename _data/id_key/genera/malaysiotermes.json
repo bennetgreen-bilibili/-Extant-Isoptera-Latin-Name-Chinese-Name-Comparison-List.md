@@ -1,0 +1,23 @@
+{
+  "genus_id": "malaysiotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "nasutitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0232"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁鼻细、圆柱形，侧观不上翘，触角多于 11 节，部分种具端突；工蚁体壁未骨化，肠瓣每脊 2 枚小刺。",
+    "en": "Soldier nasus slender, cylindrical, not upturned in profile, antennae >11 segments, some species with apical processes; worker cuticle unsclerotized, enteric valve with 2 small spines per ridge.",
+    "es": "Nasa del soldado delgada, cilíndrica, no levantada de perfil, antenas >11 artejos; cutícula de la obrera no esclerotizada, válvula entérica con 2 espinas pequeñas por cresta."
+  },
+  "traits": {
+    "s_nasus": [
+      "long_cylindrical"
+    ],
+    "s_mandible_form": [
+      "pointed_tip",
+      "no_apex"
+    ]
+  }
+}

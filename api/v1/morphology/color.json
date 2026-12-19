@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1983,
+ "count": 2067,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -291,6 +291,17 @@
    "s": "ahmaditermes-foveafrons",
    "t": "小型工蚁头淡黄棕，腹部与足黄色。",
    "z": "凹额钝颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ahmaditermes",
+   "l": "Ahmaditermes laticephalus",
+   "s": "ahmaditermes-laticephalus",
+   "t": "头淡红褐色，鼻略深于头，触角淡褐色，前胸背板褐黄色，腹部黄色。",
+   "z": "宽头钝颚白蚁"
   },
   {
    "b": "species",
@@ -703,6 +714,28 @@
     "alate"
    ],
    "g": "amitermes",
+   "l": "Amitermes bandeirai",
+   "s": "amitermes-bandeirai",
+   "t": "囟白色、水滴形、前端尖。头、胸、体与翅褐色；",
+   "z": "班代拉弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes basidens",
+   "s": "amitermes-basidens",
+   "t": "大兵蚁：头浅红黄色，背视近圆形而略呈方形，长仅微大于宽，高而上凸，侧视近卵圆，光滑有光泽。",
+   "z": "基齿弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
    "l": "Amitermes beaumonti",
    "s": "amitermes-beaumonti",
    "t": "体褐黑、光亮，略长于宽，后部圆，密被长而淡黄色的毛。触角暗黄褐，15 节，向端部逐节变宽，被短毛；上唇黄色，长大于宽，略呈舌形，向圆形的端部收窄，具颇长的毛。后唇基淡黄褐，鼓起，成两叶，宽不及长的 2 倍，后缘强凹。前胸背板颜色约与头同，宽几为长的 2 倍，前部最宽，前缘凹入，后缘近直，前角高，两侧圆并向后渐收敛，整体近半圆形，被长毛。中胸与后胸背板较前胸背板色淡；",
@@ -1093,6 +1126,17 @@
    "s": "amitermes-leptognathus",
    "t": "头与触角茶色；上颚基部一半同头色，端部一半铁锈色。",
    "z": "细颚弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes loennbergianus",
+   "s": "amitermes-loennbergianus",
+   "t": "雌虫头部深栗褐色；复眼与上颚基部之间及后唇基黄褐色（后唇基中央略暗）；上唇、触角、胸部腹面、足及腹部腹板黄色至黄褐色；前胸背板与腹部背板深栗褐色。",
+   "z": "伦伯格弓白蚁"
   },
   {
    "b": "species",
@@ -1910,18 +1954,6 @@
    "z": "大唇棱角白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "angularitermes",
-   "l": "Angularitermes coninasus",
-   "s": "angularitermes-coninasus",
-   "t": "头黄褐色，触角后收缩，密被刚毛；头深褐色，疏生长毛；",
-   "z": "锥鼻棱角白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -2301,6 +2333,39 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "anhangatermes",
+   "l": "Anhangatermes anhanguera",
+   "s": "anhangatermes-anhanguera",
+   "t": "头囊黄橙色，鼻突较暗；触角与胸背板黄色，腹背板与腹板半透明。",
+   "z": "魔鬼魔白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "anhangatermes",
+   "l": "Anhangatermes eurycephalus",
+   "s": "anhangatermes-eurycephalus",
+   "t": "头囊黄橙色，鼻突较暗；触角与胸背板黄色，足淡黄色，腹背板与腹板半透明。",
+   "z": "宽头魔白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "anhangatermes",
+   "l": "Anhangatermes juruena",
+   "s": "anhangatermes-juruena",
+   "t": "头囊黄色，鼻突较暗；触角与胸背板黄色，足淡黄色，腹背板与腹板半透明。",
+   "z": "茹鲁埃纳魔白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "anhangatermes",
@@ -2308,6 +2373,17 @@
    "s": "anhangatermes-macarthuri",
    "t": "头、触角与足淡黄；骨片半透明、淡黄。",
    "z": "麦克阿瑟魔白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "anhangatermes",
+   "l": "Anhangatermes pilosus",
+   "s": "anhangatermes-pilosus",
+   "t": "头囊深褐色，后唇基浅褐色具较暗中线，上唇褐黄色，囟白色，触角褐色。前胸背板褐色、略浅于头，中线较浅；翅褐色半透明，前缘脉较暗。",
+   "z": "多毛魔白蚁"
   },
   {
    "b": "genus",
@@ -3374,18 +3450,6 @@
    "z": "比森双裂白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "bifiditermes",
-   "l": "Bifiditermes durbanensis",
-   "s": "bifiditermes-durbanensis",
-   "t": "眼大，着色或无色；浅褐至深褐色；翅透明、略具虹彩，通常覆无色乳突，少数具色素；",
-   "z": "德班双裂白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "alate"
@@ -3409,15 +3473,14 @@
    "z": "让内尔双裂白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
     "alate"
    ],
    "g": "bifiditermes",
    "l": "Bifiditermes madagascariensis",
    "s": "bifiditermes-madagascariensis",
-   "t": "眼大，着色或无色；浅褐至深褐色；翅透明、略具虹彩，通常覆无色乳突，少数具色素；",
+   "t": "锈红色，光亮，近无毛（仅具极少直立长毛）；唇基、触角与足淡黄。翅透明，前缘脉、亚前缘脉及二者间横脉沥青色；",
    "z": "马达加斯加双裂白蚁"
   },
   {
@@ -3495,17 +3558,6 @@
    "z": "婆罗瓢白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes brevicornis",
-   "s": "bulbitermes-brevicornis",
-   "t": "胫节淡黄至黄白色。",
-   "z": "短角瓢白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -3516,50 +3568,6 @@
    "s": "bulbitermes-bulbiceps",
    "t": "头壳草黄色，头收窄处呈浅褐色，吻端深褐色；触角、前胸背板、腹部与足草黄色，触角较深。头淡黄色至暗褐色，端部带褐色；足、胸部与腹部白色。",
    "z": "瓢头瓢白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes busuangae",
-   "s": "bulbitermes-busuangae",
-   "t": "胫节淡黄至黄白色。",
-   "z": "布桑加瓢白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes constricticeps",
-   "s": "bulbitermes-constricticeps",
-   "t": "胫节淡黄至黄白色。",
-   "z": "缩头瓢白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes constrictiformis",
-   "s": "bulbitermes-constrictiformis",
-   "t": "胫节淡黄至黄白色。",
-   "z": "类紧缩瓢白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes constrictoides",
-   "s": "bulbitermes-constrictoides",
-   "t": "胫节淡黄至黄白色。",
-   "z": "似紧缩瓢白蚁"
   },
   {
    "b": "species",
@@ -3657,17 +3665,6 @@
    "z": "柔佛瓢白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes kraepelini",
-   "s": "bulbitermes-kraepelini",
-   "t": "胫节淡黄至黄白色。",
-   "z": "克雷珀林瓢白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -3700,17 +3697,6 @@
    "s": "bulbitermes-mcgregori",
    "t": "头淡褐，喙色较深；腹节背板淡黄白色，几丁化弱。",
    "z": "麦格雷戈瓢白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes nasutus",
-   "s": "bulbitermes-nasutus",
-   "t": "胫节淡黄至黄白色。",
-   "z": "大鼻瓢白蚁"
   },
   {
    "b": "species",
@@ -3793,28 +3779,6 @@
    "z": "梨形瓢白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes rosae",
-   "s": "bulbitermes-rosae",
-   "t": "胫节淡黄至黄白色。",
-   "z": "罗莎瓢白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes salakensis",
-   "s": "bulbitermes-salakensis",
-   "t": "胫节淡黄至黄白色。",
-   "z": "萨拉山瓢白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -3859,17 +3823,6 @@
    "s": "bulbitermes-umasumasensis",
    "t": "胫节淡黄至黄白色。",
    "z": "乌马斯乌马斯瓢白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "bulbitermes",
-   "l": "Bulbitermes vicinus",
-   "s": "bulbitermes-vicinus",
-   "t": "胫节淡黄至黄白色。",
-   "z": "相似瓢白蚁"
   },
   {
    "b": "species",
@@ -4219,6 +4172,17 @@
    "z": "纤维箭猪白蚁"
   },
   {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "compositermes",
+   "l": "Compositermes bani",
+   "s": "compositermes-bani",
+   "t": "头囊与触角浅黄色，前胸背板淡黄，足白透明。",
+   "z": "班恩肠刺白蚁"
+  },
+  {
    "b": "genus",
    "c": [
     "alate"
@@ -4240,17 +4204,6 @@
    "s": "constrictotermes-cavifrons",
    "t": "触角具暗色环，与头近同色，很长，15 节，第 3 节长近第 2 节之两倍，第 4 节略短于第 3 节，第 5 节与第 3 节等长。吻突向上翘，端部较头色淡。腹背板褐黑色，具多数刚毛与少量毛；头褐黑色，被较长的毛稀疏，宽卵形。后唇基褐黑色，无明显中线。翅暗烟色，脉明显。活体时孕蚁腹部软部带黄色。",
    "z": "凹额缩白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "alate"
-   ],
-   "g": "constrictotermes",
-   "l": "Constrictotermes cyphergaster",
-   "s": "constrictotermes-cyphergaster",
-   "t": "唇基短于或约等于其半宽，与额同色或仅略浅；",
-   "z": "弯肠缩白蚁"
   },
   {
    "b": "genus",
@@ -4976,6 +4929,18 @@
    "s": "crepititermes-verruculosus",
    "t": "头部淡黄色、被短毛，长近长方形，两侧近平行，触角基部前方急剧收窄；上颚棕色、细长，末端急剧弯曲，基部宽且内缘具齿（左颚比右颚更显著）；",
    "z": "多疣响白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "cryptotermes",
+   "l": "Cryptotermes abruptus",
+   "s": "cryptotermes-abruptus",
+   "t": "头前部近黑色，后 1/5–2/5 由栗褐色渐至橙色；上颚黑色、基部栗褐色。整体淡黄色至淡橙黄色；前翅鳞色最深，形成中央人字形纹。头近方形，头盖缝不显至白色；",
+   "z": "陡额堆砂白蚁"
   },
   {
    "b": "species",
@@ -5873,6 +5838,28 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "cyrilliotermes",
+   "l": "Cyrilliotermes brevidens",
+   "s": "cyrilliotermes-brevidens",
+   "t": "头囊淡黄色，头顶较浅；鼻突基黄、端铁锈色；胸、足与腹部大部透明无色。",
+   "z": "短齿壶头白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "cyrilliotermes",
+   "l": "Cyrilliotermes crassinasus",
+   "s": "cyrilliotermes-crassinasus",
+   "t": "头囊黄色至铁锈色，头顶较浅，鼻突端部较暗；胸、足与腹部大部透明无色。",
+   "z": "粗鼻壶头白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker",
     "alate"
@@ -6408,15 +6395,14 @@
    "z": "入侵镰白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "worker"
+    "alate"
    ],
    "g": "drepanotermes",
    "l": "Drepanotermes magnificus",
    "s": "drepanotermes-magnificus",
-   "t": "体色多少较深。眼后有浅色眼斑。前胸背板略窄于头，同色；与兵蚁同大或稍大，体色相同，足长。触角后具浅色眼斑。后唇基很大、隆起，边缘浅色；上唇宽大于长，色浅。",
+   "t": "大型种，头深栗色，翅褐色。后唇基浅色，具较小圆黄斑，宽远大于长，前缘平截，具中缝；触角 18 节，淡褐色，柄节极大（近第 2 节之 2 倍），第 3 节约第 2 节之半并与更短的第 4 节部分愈合，第 5 节约等于第 3 节，第 15–18 节长约为宽的 2 倍，末节最长且尖。",
    "z": "巨大镰白蚁"
   },
   {
@@ -7447,6 +7433,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes albofemoralis",
+   "s": "glyptotermes-albofemoralis",
+   "t": "眼点白色、卵圆形。",
+   "z": "白足树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -7637,6 +7634,18 @@
     "alate"
    ],
    "g": "glyptotermes",
+   "l": "Glyptotermes chiraharitae",
+   "s": "glyptotermes-chiraharitae",
+   "t": "头壳橙褐色，后部略浅；胸、足与腹部乳褐色。头壳深褐色，前端略浅；上唇、触角、足与翅淡褐色；复眼黑色、卵形；",
+   "z": "常绿树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "glyptotermes",
    "l": "Glyptotermes concavifrons",
    "s": "glyptotermes-concavifrons",
    "t": "头黄褐、后部较浅，触角窝周围与后唇基区红褐；前胸背板淡黄褐；背板与足淡黄褐。后唇基两角红褐；前唇基淡黄；背板淡黄褐；",
@@ -7732,6 +7741,17 @@
    "s": "glyptotermes-emei",
    "t": "兵蚁额顶向前颜色渐深为赤褐，瘤顶黑褐，后头稍淡；上唇褐黄，上颚近黑而基部略淡，后颏赤褐、端部稍透明，触角黄褐，前胸背板棕黄，中胸、后胸、足与腹部淡黄。前胸背板深褐黄、比头浅，并有一条淡色中纵线；",
    "z": "峨嵋树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes eucalypti",
+   "s": "glyptotermes-eucalypti",
+   "t": "头部淡红黄色，其余白色。",
+   "z": "桉树树白蚁"
   },
   {
    "b": "species",
@@ -8426,6 +8446,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes taveuniensis",
+   "s": "glyptotermes-taveuniensis",
+   "t": "头深栗色，上颚深锈色；",
+   "z": "塔韦乌尼树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -8749,6 +8780,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes crinitus",
+   "s": "heterotermes-crinitus",
+   "t": "头黄色，顶部略带褐色；前胸背板与头同色，前、后缘均凹入，侧缘较直，角圆。",
+   "z": "密毛异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -8803,6 +8845,18 @@
    "s": "heterotermes-malabaricus",
    "t": "上颚深褐，基部较淡。",
    "z": "马拉巴尔异白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "heterotermes",
+   "l": "Heterotermes perfidus",
+   "s": "heterotermes-perfidus",
+   "t": "头草黄色，其余较浅，上颚深褐色。体褐色，足、触角、后唇基与翅淡褐色；",
+   "z": "危险异白蚁"
   },
   {
    "b": "species",
@@ -9048,6 +9102,17 @@
    "s": "hospitalitermes-damenglongensis",
    "t": "头赤褐，前部较浅，上唇浅黄褐，触角浅于头后部，前胸背板同头色，腿节赤褐，胫节黄褐。",
    "z": "大勐龙须白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "hospitalitermes",
+   "l": "Hospitalitermes flaviventris",
+   "s": "hospitalitermes-flaviventris",
+   "t": "腹部背面黄色。头褐色，鼻突与头同色。",
+   "z": "黄腹须白蚁"
   },
   {
    "b": "species",
@@ -9522,6 +9587,18 @@
     "alate"
    ],
    "g": "incisitermes",
+   "l": "Incisitermes incisus",
+   "s": "incisitermes-incisus",
+   "t": "头黄锈色，唇基与上颚黑色，胸部赭白色，腹部淡色。背面赭白色，腹面榛色；复眼黑色，微突出。",
+   "z": "切割楹白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "incisitermes",
    "l": "Incisitermes lisae",
    "s": "incisitermes-lisae",
    "t": "额前部暗栗褐、后部栗褐；第 3 触角节颜色最深，呈深褐（sepia brown），第 1、2 节较淡呈淡褐，其余各节淡褐；上颚基部淡栗褐，余部黑色；后颏前部较深，略深于橙黄色的颊。胸部背板、腹部背板与腹板及足淡黄白色；前胸背板带淡橙色调。小型兵蚁：体色与大型兵蚁相似而略淡，额前部锈色，其后部与头顶锈橙；上颚基部淡栗褐、端部极深栗褐；额与触角隆脊的色素及骨化弱于大型兵蚁；翅膜淡褐，无棱彩光泽。前胸背板与腹背板深褐。",
@@ -9590,6 +9667,18 @@
     "alate"
    ],
    "g": "incisitermes",
+   "l": "Incisitermes nishimurai",
+   "s": "incisitermes-nishimurai",
+   "t": "头囊铁锈色，自触角窝至后颏渐深至深栗褐色；触角基部 3 节棕褐色、余浅褐色。活体背面全为深栗褐色，叠合翅栗褐色，翅膜具褐色或青铜光泽；腿节深栗褐色，胫节与跗节淡褐色。",
+   "z": "西村楹白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "incisitermes",
    "l": "Incisitermes pacificus",
    "s": "incisitermes-pacificus",
    "t": "头栗色，前部较后部深；身体其余部分、足与触角淡黄。淡黄褐，腹面较浅，足与触角亦浅；",
@@ -9618,6 +9707,17 @@
    "s": "incisitermes-rhyzophorae",
    "t": "体色：头、触角第 3 节、前胸背板前缘与上唇暗黄栗色或褐；上颚红栗色；前胸背板、腹部与足浅黄栗色；眼斑略着色，与触角基部的距离等于其宽度。体色：整体深栗色；前胸背板深栗色；M 略带色素，在翅端分叉并有一小支伸向 Rs；R、Rs 与 Cu 色素深。",
    "z": "红树楹白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "incisitermes",
+   "l": "Incisitermes semilunaris",
+   "s": "incisitermes-semilunaris",
+   "t": "头黄褐色、前部较暗，上颚黑色，其余体淡黄。",
+   "z": "半月楹白蚁"
   },
   {
    "b": "species",
@@ -9719,6 +9819,17 @@
    "s": "indotermes-yunnanensis",
    "t": "体色较淡，头部褐黄，胸部与腹部背板淡褐。",
    "z": "云南印白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "inquilinitermes",
+   "l": "Inquilinitermes inquilinus",
+   "s": "inquilinitermes-inquilinus",
+   "t": "头深褐色，宽卵圆形，被极细短毛，无长刚毛。前胸背板深褐色，有时略宽于头，侧缘直而下压，后缘圆形。翅暗烟色，脉明显，中脉通常不分枝。腹部背板深褐色。",
+   "z": "旅居客白蚁"
   },
   {
    "b": "species",
@@ -9978,6 +10089,17 @@
     "alate"
    ],
    "g": "kalotermes",
+   "l": "Kalotermes brouni",
+   "s": "kalotermes-brouni",
+   "t": "小型较深褐色种，头浅于胸腹，翅淡褐色。",
+   "z": "布龙木白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "kalotermes",
    "l": "Kalotermes convexus",
    "s": "kalotermes-convexus",
    "t": "小型、无毛、深褐色，前胸背板比头略深，前唇基带白色，上唇柠檬黄，翅浅褐色。翅浅褐色，脉序多变异；",
@@ -10140,6 +10262,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "labiotermes",
+   "l": "Labiotermes guasu",
+   "s": "labiotermes-guasu",
+   "t": "头与上唇褐黄色。",
+   "z": "大厚唇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -10148,6 +10281,17 @@
    "s": "labiotermes-labralis",
    "t": "头黄色，前方收窄，侧缘与后缘圆；上颚暗褐色，末端仅微弯；额部中央具一短额管，端部白色。腹部颜色随肠内容物而异。头暗褐色，卵形，被少数刚毛。囟孔色浅，明显，三角形。后唇基黄褐色，具不明显的淡中缝。前胸背板颜色与头相同；翅浅黄褐色；前缘与径脉基部暗褐色、末端黄色。腹部背板褐色，腹板黄色。",
    "z": "细唇厚唇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "labiotermes",
+   "l": "Labiotermes oreadicus",
+   "s": "labiotermes-oreadicus",
+   "t": "头与上唇褐黄色。",
+   "z": "山神厚唇白蚁"
   },
   {
    "b": "species",
@@ -10207,18 +10351,6 @@
    "s": "lacessititermes-atrior",
    "t": "黑褐色，鼻黑色，头略深于身体其余部分，触角周围稍浅，跗节带黄色。头褐色，身体背面浅褐色，腹面黄褐色；头暗褐色，后唇基较浅；前胸背板褐色，中胸与后胸背板较浅；腹板（雄）与背板同色；翅带褐色，亚前缘纹褐黄色。",
    "z": "暗黑怒白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "lacessititermes",
-   "l": "Lacessititermes batavus",
-   "s": "lacessititermes-batavus",
-   "t": "体色多深，足长。唇基短于其半宽，仅（极）略浅于额或与额同色；体色深，翅深色；",
-   "z": "荷兰怒白蚁"
   },
   {
    "b": "genus",
@@ -11523,6 +11655,17 @@
     "soldier"
    ],
    "g": "microcerotermes",
+   "l": "Microcerotermes fuscotibialis validior",
+   "s": "microcerotermes-fuscotibialis-validior",
+   "t": "兵蚁（原描述）：体淡赭白色，头铁锈色、前部多少呈栗褐色；",
+   "z": "较壮亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
    "l": "Microcerotermes ganeshi",
    "s": "microcerotermes-ganeshi",
    "t": "）头壳金黄，前部深红褐；上颚与唇基深红褐；",
@@ -12094,6 +12237,17 @@
     "soldier"
    ],
    "g": "microcerotermes",
+   "l": "Microcerotermes theobromae",
+   "s": "microcerotermes-theobromae",
+   "t": "头长矩形，两侧平行，在触角窝前较急剧收窄，浅褐黄色，无囟。上颚深红褐色，略短于头长之半，微弯，内缘具细而不规则的锯齿。",
+   "z": "可可锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
    "l": "Microcerotermes transiens",
    "s": "microcerotermes-transiens",
    "t": "以此接近 Microcerotermes edentatus，但后者的头颜色更浅、更窄。",
@@ -12244,6 +12398,17 @@
     "soldier"
    ],
    "g": "microtermes",
+   "l": "Microtermes cherberensis",
+   "s": "microtermes-cherberensis",
+   "t": "兵蚁（原描述作 Microtermes cheberensis sp. n.）：头壳黄色，上唇浅橙色，上颚褐色、基部黄色，后颏及颊部黄色。",
+   "z": "谢尔贝小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
    "l": "Microtermes chomaensis",
    "s": "microtermes-chomaensis",
    "t": "头壳与上唇黄至橙色，上颚褐色、基部黄色；触角淡黄色，体与足淡黄至黄色；后颏与头同色，不比颊深。",
@@ -12255,10 +12420,43 @@
     "soldier"
    ],
    "g": "microtermes",
+   "l": "Microtermes congoensis comprehensa",
+   "s": "microtermes-congoensis-comprehensa",
+   "t": "兵蚁（原描述作 var. comprehensa nov.）：体乳白色，头淡赭色。",
+   "z": "捕获亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
    "l": "Microtermes darlingtonae",
    "s": "microtermes-darlingtonae",
    "t": "上颚褐至红褐色，基部黄色；后颏与头同色，比颊略深；触角、胸部各背板、腹部与足淡黄色。",
    "z": "达林顿小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes depauperata",
+   "s": "microtermes-depauperata",
+   "t": "兵蚁（原描述作 Microtermes subhyalinus var. depauperata nov.）：体麦秆黄色，头淡赭白色。",
+   "z": "矮小小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes dubius",
+   "s": "microtermes-dubius",
+   "t": "有翅成虫（原描述）：体色与翅似 M. mokeetsei，但唇基明显淡黄色。",
+   "z": "疑问小白蚁"
   },
   {
    "b": "species",
@@ -12588,6 +12786,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes subhyalinus",
+   "s": "microtermes-subhyalinus",
+   "t": "兵蚁（原描述）：体麦秆黄色，头淡赭色，上颚黑色。",
+   "z": "近明小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -12779,6 +12988,17 @@
    "s": "mirocapritermes-valeriae",
    "t": "头壳淡黄色，囟腺区乳黄色；触角淡黄色；",
    "z": "瓦莱里瘤白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "muelleritermes",
+   "l": "Muelleritermes globiceps",
+   "s": "muelleritermes-globiceps",
+   "t": "头淡黄至橙黄色，鼻突始终较暗。",
+   "z": "球头米勒白蚁"
   },
   {
    "b": "species",
@@ -13009,6 +13229,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes callimorphus",
+   "s": "nasutitermes-callimorphus",
+   "t": "头囊褐色至近黑色；",
+   "z": "硬皮象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "nasutitermes",
@@ -13197,6 +13428,17 @@
    "s": "nasutitermes-comstockae",
    "t": "头红褐，侧面轮廓平直，象鼻基部有很轻微的隆起；触角淡黄，12—13 节；前缘带褐色。",
    "z": "科姆斯托克象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes corniger",
+   "s": "nasutitermes-corniger",
+   "t": "头囊褐色至近黑色，头宽 > 0.9 mm；",
+   "z": "具角象白蚁"
   },
   {
    "b": "species",
@@ -13543,6 +13785,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes glabritergus",
+   "s": "nasutitermes-glabritergus",
+   "t": "头囊黄色，背视卵圆形（区别于头橙色、背视三角形的 N. aurantius 及头褐至近黑的其他中美洲同属种）。",
+   "z": "光背象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -13862,6 +14115,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes lividus",
+   "s": "nasutitermes-lividus",
+   "t": "整体小于里珀特象白蚁（N. rippertii），体色相近，但前胸背板不显著浅于头部，头部色泽不如其深；",
+   "z": "青色象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -13882,6 +14146,17 @@
    "s": "nasutitermes-longiarticulatus",
    "t": "头壳褐色，胸部与腹部板铁锈褐至铁锈黄。头褐色，头壳缝、后尘一、颊、觖角、口器与体余白色。",
    "z": "显长象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes longinasoides",
+   "s": "nasutitermes-longinasoides",
+   "t": "头囊去鼻突淡黄至黄色，鼻突较暗，触角略浅。",
+   "z": "似鼻长象白蚁"
   },
   {
    "b": "species",
@@ -13976,6 +14251,17 @@
    "s": "nasutitermes-machengensis",
    "t": "头褐黄，鼻带赤，胸、腹淡褐，足淡黄。",
    "z": "麻城象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes macrocephalus",
+   "s": "nasutitermes-macrocephalus",
+   "t": "头部赭黄色，其余体部淡黄白色。",
+   "z": "大头象白蚁"
   },
   {
    "b": "species",
@@ -14166,6 +14452,28 @@
    "s": "nasutitermes-moratus",
    "t": "兵蚁头部黄色，鼻赤褐，腹部淡黄。工蚁头部深黄，胸、腹淡黄。体型较小者色泽浅于大个体，头缝不显，头较方，后唇基的长约为宽的三分之一。有翅成虫头部及胸、腹背面棕褐，后唇基黄色，触角与腹部腹面棕黄，翅褐色。",
    "z": "拖延象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes neoparvus",
+   "s": "nasutitermes-neoparvus",
+   "t": "头囊去鼻突深褐至棕褐色，鼻突较暗，触角明显较浅。",
+   "z": "新微象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes nigriceps",
+   "s": "nasutitermes-nigriceps",
+   "t": "头囊褐色至近黑色，背面被约 100 根中等与长刚毛；",
+   "z": "黑头象白蚁"
   },
   {
    "b": "species",
@@ -14372,6 +14680,29 @@
     "soldier"
    ],
    "g": "nasutitermes",
+   "l": "Nasutitermes princeps",
+   "s": "nasutitermes-princeps",
+   "t": "中型种，头极深褐色，鼻近黑色而尖端带红。",
+   "z": "第一象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes proatripennis",
+   "s": "nasutitermes-proatripennis",
+   "t": "头浅褐黄至浅红褐色，鼻突端色较深；触角浅褐色；前胸背板浅褐色，前叶深于后叶；腹部背板深褐色，足黄色。头深褐色，后唇基浅褐色，前唇基白色，上唇黄色略带褐，触角浅褐色；前胸背板深褐色，盘面具 T 形褐黄色斑及前侧角单眼状同色斑；腹部背板深褐色。",
+   "z": "似黑翅象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nasutitermes",
    "l": "Nasutitermes profuscipennis",
    "s": "nasutitermes-profuscipennis",
    "t": "头壳红褐色，囟区较浅；腹背板淡褐，带烟色调。",
@@ -14423,6 +14754,17 @@
    "s": "nasutitermes-regularis",
    "t": "头淡黄白色。体长 6.5 mm，背面深栗色，腹面赭褐色。翅长 8.5 mm，烟色；",
    "z": "规律象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes rippertii",
+   "s": "nasutitermes-rippertii",
+   "t": "头部栗煤黑色，其余体背锈色、腹面淡黄，腹板两侧锈色，翅浅土黄褐色。",
+   "z": "里珀特象白蚁"
   },
   {
    "b": "species",
@@ -15149,6 +15491,28 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes camerunensis",
+   "s": "neotermes-camerunensis",
+   "t": "背面黄红色，头略暗；翅透明略带黄，前缘脉与中脉黄红色，中脉粗壮并接近亚前缘脉，亚中脉不明显。",
+   "z": "喀麦隆新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes castaneus",
+   "s": "neotermes-castaneus",
+   "t": "翅深褐色，前翅径分脉（Rs）与中脉（M）间具众多横脉；",
+   "z": "栗色新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "neotermes",
@@ -15244,6 +15608,17 @@
     "alate"
    ],
    "g": "neotermes",
+   "l": "Neotermes ferrugineus",
+   "s": "neotermes-ferrugineus",
+   "t": "体锈黄褐色，腹面黄白至锈黄色；翅透明略带黄，前翅主脉黄褐色；",
+   "z": "锈色新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
    "l": "Neotermes firmus",
    "s": "neotermes-firmus",
    "t": "红黄，头顶略深、红褐，足与腹面同色。上唇前缘弯，淡黄。中胸后缘宽而直，后胸后缘极浅凹、角圆，沿其中心有一条清晰的黑色中线，不达后胸后缘。",
@@ -15272,6 +15647,17 @@
    "s": "neotermes-fujianensis",
    "t": "兵蚁头壳淡黄褐，上颚黑褐，胸部与腹部黄白。",
    "z": "福建新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes fulvescens",
+   "s": "neotermes-fulvescens",
+   "t": "全身黄褐（腹面乳白），复眼黑色，翅主脉黄褐色；",
+   "z": "金黄新白蚁"
   },
   {
    "b": "species",
@@ -15316,6 +15702,17 @@
     "alate"
    ],
    "g": "neotermes",
+   "l": "Neotermes hirtellus",
+   "s": "neotermes-hirtellus",
+   "t": "体黄褐（腹面乳白），复眼黑色，翅脉黄褐；",
+   "z": "粗毛新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
    "l": "Neotermes holmgreni",
    "s": "neotermes-holmgreni",
    "t": "前胸背板与头同色，约与头等宽。翅黄褐、透明；腹背板黄色。",
@@ -15331,6 +15728,29 @@
    "s": "neotermes-humilis",
    "t": "兵蚁头部黄棕，上颚暗褐而基部红棕，上唇色较暗，前唇基淡黄，触角黄棕。",
    "z": "小新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes insularis",
+   "s": "neotermes-insularis",
+   "t": "大型至很大型种，头橙红色，上颚黑色，前胸背板黄色，腹部与足淡黄色。大型至很大型种，体橙红至铁锈色，腹面淡黄。",
+   "z": "岛生新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes jouteli",
+   "s": "neotermes-jouteli",
+   "t": "复眼着色（紫、灰或烟黑）。",
+   "z": "茹泰尔新白蚁"
   },
   {
    "b": "species",
@@ -15453,6 +15873,17 @@
     "soldier"
    ],
    "g": "neotermes",
+   "l": "Neotermes ludaoensis",
+   "s": "neotermes-ludaoensis",
+   "t": "头壳橙色（5YR 6/14），矩形，长大于宽；眼白色、小、卵圆形。",
+   "z": "绿岛新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
    "l": "Neotermes luykxi",
    "s": "neotermes-luykxi",
    "t": "复眼由一群细胞组成，中央核区深色。",
@@ -15510,10 +15941,44 @@
     "soldier"
    ],
    "g": "neotermes",
+   "l": "Neotermes meruensis",
+   "s": "neotermes-meruensis",
+   "t": "头褐黄色，向前几乎不加深，矩形，宽略超过长的一半（比值 4:5.5），略扁平，高比宽低约 1/4 以上；",
+   "z": "梅鲁新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
    "l": "Neotermes microculatus",
    "s": "neotermes-microculatus",
    "t": "头壳与上颚红褐色；触角基部褐色、端部较浅；上颚黑色，基部红褐色；上唇淡褐色；前胸背板、足与体黄白色；眼白色，平坦，近卵形（最大径 0.10—0.15、最小径 0.05—0.075 mm）；前唇基狭，白色，梯形。",
    "z": "小眼新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes modestus",
+   "s": "neotermes-modestus",
+   "t": "头砖红色（前部尤深），上颚黑色，胸部黄褐，腹背污黄褐、腹面榛色。蚁王：全身黄褐色，复眼黑色；",
+   "z": "适度新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes mona",
+   "s": "neotermes-mona",
+   "t": "体色与 K. schwarzi 相近；",
+   "z": "莫纳新白蚁"
   },
   {
    "b": "species",
@@ -15538,6 +16003,17 @@
    "s": "neotermes-nilamburensis",
    "t": "头壳黄褐至深红褐色；触角基部深褐色，端部更深；上颚基部深红褐色，端部近黑色；腹部淡黄色。前唇基梯形，白色。后唇基淡色至深草黄色；复眼与头面齐平，白色，小；前唇基白色，梯形。前胸背板褐色至深褐色；触角与足淡黄色；翅膜不着色，弱具瘤突。肘脉明显，基部脉着色，有 18—20 条主支。",
    "z": "尼伦布尔新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes pallidicollis",
+   "s": "neotermes-pallidicollis",
+   "t": "最接近 C. camerunensis Sjöstedt，但翅更窄（宽 3 mm 而非 4 mm），单眼窄而呈透镜形（非近圆形），前胸淡黄色。",
+   "z": "灰颈新白蚁"
   },
   {
    "b": "species",
@@ -15574,6 +16050,17 @@
    "s": "neotermes-parviscutatus",
    "t": "头浅黄色，体近白黄色；",
    "z": "小盾新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes phragmosus",
+   "s": "neotermes-phragmosus",
+   "t": "背视头壳铁锈橙色，前额与后唇基略深；上颚栗褐色；触角第 1–3 节锈色。",
+   "z": "护穴新白蚁"
   },
   {
    "b": "species",
@@ -15626,6 +16113,41 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes saleierensis",
+   "s": "neotermes-saleierensis",
+   "t": "头黄褐色，前部略深。触角 13–14 节，第 3 节较第 2、4 节更长、更粗、颜色更深。仅见脱翅雌成虫（蚁后），体色红黄。",
+   "z": "萨莱尔新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes samoanus",
+   "s": "neotermes-samoanus",
+   "t": "头淡栗色，胸腹略深于头，翅肉桂褐色而脉较深。",
+   "z": "萨摩亚新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes schultzei",
+   "s": "neotermes-schultzei",
+   "t": "头锈黄色，向前略暗；体黄褐色，腹面黄至黄白色，翅浅褐色；",
+   "z": "舒尔茨新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "neotermes",
@@ -15656,6 +16178,39 @@
    "s": "neotermes-sinensis",
    "t": "头部深褐而颊呈黄褐，后颏色泽居中。触角基淡褐余浅黄，上唇及上颚基部显黄褐或赤褐，末端转黑褐，体表覆稀疏柔毛。",
    "z": "中华新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes sjostedti",
+   "s": "neotermes-sjostedti",
+   "t": "头红褐色，前胸背板略深，腹背板褐色。",
+   "z": "舍斯泰特新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes sonneratiae",
+   "s": "neotermes-sonneratiae",
+   "t": "大型红褐色种，翅褐黄色。",
+   "z": "海桑新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes sugioi",
+   "s": "neotermes-sugioi",
+   "t": "头囊与前胸背板红褐色，腹背板浅于头；翅鳞与骨化脉褐色，余呈褐色半透明。",
+   "z": "杉尾新白蚁"
   },
   {
    "b": "species",
@@ -15707,6 +16262,28 @@
     "soldier"
    ],
    "g": "neotermes",
+   "l": "Neotermes voeltzkowi",
+   "s": "neotermes-voeltzkowi",
+   "t": "头褐黄色，向前端几乎不加深，矩形，宽约为长的 2/3（宽长比 6.5:10），较扁平，宽远大于高。上颚长略超过头长之半（约 5.5:10），背侧偏红，外端黑褐色；",
+   "z": "弗尔特科新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes wagneri",
+   "s": "neotermes-wagneri",
+   "t": "头红褐色、矩形、明显长于宽、微隆。上颚黑色、基部红褐色，短（约为头长一半），极粗壮、基部膨大；具相对较大的微色素复眼。",
+   "z": "瓦格纳新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
    "l": "Neotermes yunnanensis",
    "s": "neotermes-yunnanensis",
    "t": "兵蚁头黄褐，上唇稍淡，上颚黑褐而基部略淡，触角淡黄，胸部背板与腹部灰黄，头及胸、腹生稀疏长毛。",
@@ -15734,6 +16311,18 @@
    "s": "nitiditermes-orthognathus",
    "t": "头壳红黄色；",
    "z": "直颚净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes sankurensis",
+   "s": "nitiditermes-sankurensis",
+   "t": "头黄色，前端不明显变深；头黑褐色，相当宽而圆形。前胸背板与后唇基同色。翅略混浊淡黄褐色，中脉具 10 支。",
+   "z": "桑库鲁净白蚁"
   },
   {
    "b": "species",
@@ -15955,6 +16544,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes angustatus",
+   "s": "odontotermes-angustatus",
+   "t": "体背面黑褐色，口器淡锈黄或黄色；足污黄色，胫节略暗。唇基小，略隆起，色与额相近，中央具暗线。翅暗淡不透明，浅褐灰色，前缘脉较暗；",
+   "z": "细窄土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -15981,6 +16581,17 @@
     "alate"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes apollo",
+   "s": "odontotermes-apollo",
+   "t": "背面黑褐色，腹面明显较浅、呈褐黄色。唇基小、黄色带暗斑、微隆起；前胸背板黑褐色、宽半圆形，前缘略凹入，宽近于连眼头宽。",
+   "z": "阿波罗土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes aquaticus",
    "s": "odontotermes-aquaticus",
    "t": "体背黄红色、头稍暗，触角、须、口器、全足及体腹面白色略带黄；翅红褐色、前缘脉色深；前胸背板心形、中央具白色 T 形斑纹。",
@@ -15998,6 +16609,28 @@
    "s": "odontotermes-assmuthi",
    "t": "头壳、触角与上唇淡黄至淡褐；触角颜色一致；上颚褐至黑褐；体稻草黄至淡黄褐。大型工蚁：头壳淡黄至淡黄褐；触角、后唇基与足褐色；前胸背板具淡褐 T 形斑与卵形肩斑。",
    "z": "阿斯穆斯土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes badius",
+   "s": "odontotermes-badius",
+   "t": "背面红褐色，中后胸前部较浅、红黄色；触角、须与足淡褐黄色。",
+   "z": "栗色土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes badius badius",
+   "s": "odontotermes-badius-badius",
+   "t": "背面红褐色，中后胸前部较浅、红黄色；触角、须与足淡褐黄色。",
+   "z": "指名亚种"
   },
   {
    "b": "species",
@@ -16051,6 +16684,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes bogoriensis",
+   "s": "odontotermes-bogoriensis",
+   "t": "后唇基、上唇、上颚基部、触角及头腹面浅黄褐色。前胸背板 T 形斑纹清晰、浅黄色，两侧及后部中断并各随一点。",
+   "z": "茂物土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -16094,6 +16738,17 @@
    "s": "odontotermes-caffrariae",
    "t": "体连头底色黑褐；口器带黄色。",
    "z": "卡夫拉尼亚土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes capensis",
+   "s": "odontotermes-capensis",
+   "t": "体沥青黑色，口器红黄色；足污黄色，胫节较暗。",
+   "z": "好望角土白蚁"
   },
   {
    "b": "species",
@@ -16197,6 +16852,17 @@
    "s": "odontotermes-egregius",
    "t": "翅透明，微带黄褐色；",
    "z": "卓越土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes erraticus",
+   "s": "odontotermes-erraticus",
+   "t": "头壳黄橙色或深褐色。",
+   "z": "游荡土白蚁"
   },
   {
    "b": "species",
@@ -16403,6 +17069,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes hageni",
+   "s": "odontotermes-hageni",
+   "t": "头褐色，囟周围、后唇基、口器、触角及腹面黄色；",
+   "z": "哈根土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -16440,6 +17117,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes indrapurensis",
+   "s": "odontotermes-indrapurensis",
+   "t": "黄褐色，横带前部、后唇基、上唇、上颚及腹面锈黄色；",
+   "z": "因德拉普拉土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker",
     "alate"
@@ -16449,6 +17137,17 @@
    "s": "odontotermes-javanicus",
    "t": "（图版 V 图 6）头黄色，体白色。（两个体型）头黄褐色，体白色，可透见肠道内容物。（图版 IV 图 6）栗褐色。腹部腹板两侧浅褐色；翅（酒精中）黄褐色。囟点周围为一浅色区，点状、隆起。T 形斑两侧部之后呈黄褐色。",
    "z": "爪哇土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes javanicus javanicus",
+   "s": "odontotermes-javanicus-javanicus",
+   "t": "翅黄褐色（浸液标本）。",
+   "z": "指名亚种"
   },
   {
    "b": "species",
@@ -16517,6 +17216,30 @@
    "s": "odontotermes-kulkarni",
    "t": "头壳淡黄至黄褐。",
    "z": "库尔坎土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes latericius",
+   "s": "odontotermes-latericius",
+   "t": "头黄红至暗褐色，卵圆形，向前端收窄，光滑有光泽；外端黑褐色，基部黄红。触角暗褐色、具浅色环，16（偶 17）节，第 3 节略长于邻节。背面褐黑色，中、后胸前部较浅、黄红色；足黄色带暗影。唇基黄色，中央具黑线，适度隆起。",
+   "z": "似砖土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes latericius latericius",
+   "s": "odontotermes-latericius-latericius",
+   "t": "头黄红至暗褐色，卵圆形，向前端收窄，光滑有光泽；外端黑褐色，基部黄红。触角暗褐色、具浅色环，16（偶 17）节，第 3 节略长于邻节。背面褐黑色，中、后胸前部较浅、黄红色；足黄色带暗影。唇基黄色，中央具黑线，适度隆起。",
+   "z": "指名亚种"
   },
   {
    "b": "species",
@@ -16674,6 +17397,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes monodon",
+   "s": "odontotermes-monodon",
+   "t": "大兵蚁：头黄红色至较暗，四方卵圆形，向前几乎不收窄，扁平隆起，光滑有光泽；体黄白色，被红褐色毛。",
+   "z": "单齿土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes obesus",
    "s": "odontotermes-obesus",
    "t": "头部黄色至暗褐，触角淡黄或带褐色，上颚暗褐，胸部、足与腹部灰黄。",
@@ -16689,6 +17423,17 @@
    "s": "odontotermes-oblongatus",
    "t": "头黄色，带红调；上颚深褐，基部较浅；触角淡褐、颜色均一；前胸背板黄色。",
    "z": "矩形土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes paradenticulatus",
+   "s": "odontotermes-paradenticulatus",
+   "t": "头浅褐色，上唇褐色，上颚暗红褐色，身体其余部分乳白色。与苏门答腊的 *O. denticulatus* 体型与色泽相近，但本种左上颚齿更偏端部；",
+   "z": "似齿小土白蚁"
   },
   {
    "b": "species",
@@ -16943,6 +17688,39 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes sjostedti",
+   "s": "odontotermes-sjostedti",
+   "t": "头红黄色，部分标本因保存变深；",
+   "z": "舍斯泰特土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes snyderi",
+   "s": "odontotermes-snyderi",
+   "t": "头红黄色，疏被刚毛；上颚暗红褐色，基部红黄。",
+   "z": "斯奈德土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes stanleyvillensis",
+   "s": "odontotermes-stanleyvillensis",
+   "t": "头红黄色，两侧略圆并向前微收敛，疏被刚毛。触角基后具小而略着色的眼斑，其上方有淡色点（可能为退化单眼）。上颚深褐或黑色，齿式与粗度同 O. schmitzi。",
+   "z": "斯坦利维尔土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes takensis",
    "s": "odontotermes-takensis",
    "t": "上唇与头同色；上颚深褐，基部较浅；触角淡黄褐、颜色均一；",
@@ -16974,6 +17752,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes transvaalensis",
+   "s": "odontotermes-transvaalensis",
+   "t": "体色栗红而非黑色。",
+   "z": "德兰士瓦土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "odontotermes",
@@ -16981,6 +17770,17 @@
    "s": "odontotermes-vaishno",
    "t": "大工蚁：头壳、上唇与胸部淡黄褐色，触角淡褐色，体与足淡乳黄色；",
    "z": "瓦伊什诺土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes vulgaris",
+   "s": "odontotermes-vulgaris",
+   "t": "背面褐黑色或近黑色，中后胸前部同色黑。",
+   "z": "常见土白蚁"
   },
   {
    "b": "species",
@@ -17317,6 +18117,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "parrhinotermes",
+   "l": "Parrhinotermes buttelreepeni",
+   "s": "parrhinotermes-buttelreepeni",
+   "t": "头囊、触角、胸背板、足与腹部均淡黄色，上唇淡褐黄，上颚淡褐（基部更浅）。",
+   "z": "巴特里彭棒鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "parrhinotermes",
@@ -17324,6 +18135,17 @@
    "s": "parrhinotermes-inaequalis",
    "t": "头浅黄白色。",
    "z": "不等棒鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "parrhinotermes",
+   "l": "Parrhinotermes microdentiformis",
+   "s": "parrhinotermes-microdentiformis",
+   "t": "头与上唇褐黄色，其余多较浅，上颚红褐色。",
+   "z": "小齿棒鼻白蚁"
   },
   {
    "b": "species",
@@ -17384,6 +18206,18 @@
   {
    "b": "species",
    "c": [
+    "worker",
+    "alate"
+   ],
+   "g": "parvitermes",
+   "l": "Parvitermes dominicanae",
+   "s": "parvitermes-dominicanae",
+   "t": "头壳黄褐色（头盖缝与颊无色），胸背板与腹背板极淡褐色；头壳与触角暗褐色，上唇黄褐色，后唇基、前胸背板与腹背板淡褐色，腹板与足极淡褐色；翅膜黄褐色而脉较深。",
+   "z": "多米尼加微白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -17394,14 +18228,14 @@
    "z": "中美洲微白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "alate"
    ],
    "g": "patawatermes",
    "l": "Patawatermes nigripunctatus",
    "s": "patawatermes-nigripunctatus",
-   "t": "硬化部位深褐，密布数千根微小刚毛。",
+   "t": "蚁后：头深褐色，卵圆形；触角浅色，第 3 节小，第 4 节短于第 2 节。",
    "z": "黑点帕塔瓦白蚁"
   },
   {
@@ -17569,6 +18403,17 @@
    "s": "pericapritermes-nitobei",
    "t": "头壳中线的褐色十分显眼，向前可伸达约四分之一处。",
    "z": "新渡户近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes paetensis",
+   "s": "pericapritermes-paetensis",
+   "t": "头褐黄色，前部较深；上颚暗红褐色（左颚更深）；前胸背板深黄色，中后胸背板较浅；腹部与足草黄色。Y 形缝纵枝色深；",
+   "z": "帕埃特近扭白蚁"
   },
   {
    "b": "species",
@@ -17794,18 +18639,6 @@
    "s": "porotermes-quadricollis",
    "t": "头铁锈色、前端沥青黑色，上颚沥青黑色，余体淡黄白色；眼灰色并具黑色素；全体红褐色（黄褐色），翅透明、前缘脉黄褐色；",
    "z": "方颈洞白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "postelectrotermes",
-   "l": "Postelectrotermes amplus",
-   "s": "postelectrotermes-amplus",
-   "t": "眼多无色，P. pishinensis 略着色；通常深褐色；",
-   "z": "大后琥珀白蚁"
   },
   {
    "b": "species",
@@ -18294,14 +19127,14 @@
    "z": "拉帕前砂白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "alate"
+    "soldier"
    ],
    "g": "procryptotermes",
    "l": "Procryptotermes speiseri",
    "s": "procryptotermes-speiseri",
-   "t": "红褐至褐色；",
+   "t": "头红褐色、前部较暗，上颚黑色，其余体黄白色，前胸背板具暗斑。",
    "z": "斯派泽前砂白蚁"
   },
   {
@@ -18613,6 +19446,17 @@
     "soldier"
    ],
    "g": "prorhinotermes",
+   "l": "Prorhinotermes canalifrons",
+   "s": "prorhinotermes-canalifrons",
+   "t": "头淡褐色，上唇、后颏与前胸背板较浅。",
+   "z": "沟额原鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "prorhinotermes",
    "l": "Prorhinotermes flavus",
    "s": "prorhinotermes-flavus",
    "t": "上颚深褐近黑，颚基与头壳同色；胸、腹与足亦呈黄褐。",
@@ -18640,6 +19484,17 @@
    "s": "prorhinotermes-molinoi",
    "t": "兵蚁：头黄褐，前部稍深，后部远宽于前部，具少数散生长毛、成数横列；上唇黄褐，长，相当狭，端部圆，端部有长毛。上颚深红褐，比 P. simplex Hagen 更粗壮、更宽，直至端部收窄较少。足淡黄褐，较长。有翅成虫：头灰褐，比 P. simplex Hagen 深；后唇基比头色浅，二叶状，突出。前胸背板与头同色，宽大于长，前缘微圆凹，两侧圆滑收向凸出的后缘，边缘有散生长毛。足黄褐，较长，被毛。",
    "z": "莫利诺原鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "prorhinotermes",
+   "l": "Prorhinotermes oceanicus",
+   "s": "prorhinotermes-oceanicus",
+   "t": "光亮黄褐色，头与前胸如抛光，腹部疏被长毛。翅膜薄如皱褶丝纸，密具麻点，仅前缘脉与亚前缘脉深色清晰。",
+   "z": "海洋原鼻白蚁"
   },
   {
    "b": "species",
@@ -18720,6 +19575,18 @@
    "s": "psammotermes-hybostoma",
    "t": "大型兵蚁：体细长，淡黄（jaune flave）、具光泽，头红褐。中部凹陷，凹中央有一个圆形小孔（囟），孔缘黑褐、非常明显；眼退化，仅为触角窝后方一个深色小点。上颚基部褐色，端部及内缘一部分黑色，至少与去上唇的头等长，基半部宽而膨大；胫节自基部向中部渐粗、至端部变细，端部在第 1 对足有 3 根深褐色刺、后两对足各 2 根。体部分被稀疏的淡色毛。拉丁描述：体暗褐，头与前胸背板较深；额在单眼前方有二浅色斑；",
    "z": "弯嘴沙白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "psammotermes",
+   "l": "Psammotermes senegalensis",
+   "s": "psammotermes-senegalensis",
+   "t": "头黄褐色，前部较浅；头后部深褐色，其余多淡褐色，触角黄白。",
+   "z": "塞内加尔沙白蚁"
   },
   {
    "b": "genus",
@@ -18995,6 +19862,19 @@
    "s": "reticulitermes-angusticephalus",
    "t": "头部黄褐，上颚紫褐，胸部与腹部黄色。",
    "z": "窄头散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker",
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes arenincola",
+   "s": "reticulitermes-arenincola",
+   "t": "头淡黄色（腹面更浅），上颚暗褐色，触角淡黄色；体白色，小于 R. flavipes，全长 4.12–5.02 mm；体褐色至黑褐色，全长 9–10 mm（小于 R. flavipes，大于 R. hageni 与 R. virginicus）；头顶与额褐黑色，后头较浅，唇基前半白色、后半黄褐色；腿节橄榄褐色，胫节与跗节淡黄白色。",
+   "z": "沙栖散白蚁"
   },
   {
    "b": "species",
@@ -19523,6 +20403,30 @@
    "s": "reticulitermes-longipennis",
    "t": "头壳淡栗褐，上唇、后唇基、后颏与腿节均近黄褐，前胸背板及胫节淡黄褐，触角棕褐。",
    "z": "长翅散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes lucifugus",
+   "s": "reticulitermes-lucifugus",
+   "t": "头淡黄色，向前略深，矩形圆角，近圆筒形，自上唇基部起长约为宽的 2 倍；黑褐色，胫节与跗节黄色；",
+   "z": "暗黑散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes lucifugus lucifugus",
+   "s": "reticulitermes-lucifugus-lucifugus",
+   "t": "头淡黄色，向前略深，矩形圆角，近圆筒形，自上唇基部起长约为宽的 2 倍；黑褐色，胫节与跗节黄色；",
+   "z": "指名亚种"
   },
   {
    "b": "species",
@@ -20118,6 +21022,28 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "rinacapritermes",
+   "l": "Rinacapritermes abundans",
+   "s": "rinacapritermes-abundans",
+   "t": "头囊黄色，囟腺区淡黄，触角浅褐，上唇半透明；左上颚黑褐色，右上颚红褐色；足与体黄白色。",
+   "z": "丰富丽娜扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "rinacapritermes",
+   "l": "Rinacapritermes silvius",
+   "s": "rinacapritermes-silvius",
+   "t": "头囊淡黄褐色，囟腺区淡黄色，触角浅于头，上唇前缘与侧缘半透明、余淡黄；左上颚黑褐色，右上颚红褐色；足与体黄白色。",
+   "z": "林栖丽娜扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -20366,14 +21292,14 @@
    "z": "火山皱白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "worker"
+    "alate"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes araujoi",
    "s": "ruptitermes-araujoi",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊深红褐色，触角窝周较浅、单眼周较暗，具多根长刚毛并密被短毛（约为刚毛长 1/5）；囟卵圆形、大而显著，近白色；后唇基浅褐色。前胸背板宽近等于头，前缘凹，浅褐色，近前叶中线具明显白色长斑及后部小斑。",
    "z": "阿劳若腹爆白蚁"
   },
   {
@@ -20388,113 +21314,114 @@
    "z": "树栖腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes atyra",
    "s": "ruptitermes-atyra",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊大而圆，浅褐色，前部较浅，疏生刚毛、无短毛；",
    "z": "硬毛腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes bandeirai",
    "s": "ruptitermes-bandeirai",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊圆、相对较小，黄色，具多根长刚毛；后唇基大而隆起，与头同色；",
    "z": "班代拉腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes cangua",
    "s": "ruptitermes-cangua",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊大而圆，红褐色，前部较浅，疏生大小不一的刚毛与毛；后唇基扁平，浅褐色，每叶具 2–3 根刚毛；胸背板浅褐色；",
    "z": "圆头腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "worker"
+    "alate"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes franciscoi",
    "s": "ruptitermes-franciscoi",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊红褐色，触角窝周较浅，单眼周较暗，具多根长刚毛并密被短毛（约为刚毛长 1/5）；后唇基极浅褐色。前胸背板宽近等于头，前缘凹，浅褐色，近前叶中线具明显白色长斑及后部小斑。",
    "z": "弗朗西斯科腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "worker"
+    "alate"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes kaapora",
    "s": "ruptitermes-kaapora",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊红褐色，触角窝周较浅、单眼周较暗，具多根长刚毛并密被短毛（约为刚毛长 1/5）；囟椭圆形、小而白色；后唇基大而隆起，褐黄色，显著浅于头。前胸背板浅褐色、略浅于头，前缘凹。",
    "z": "林栖腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes krishnai",
    "s": "ruptitermes-krishnai",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊圆，浅褐色，前部较浅，疏生刚毛并具多数前倾短毛；额斑椭圆形、明显浅色；",
    "z": "克里希纳腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes maraca",
    "s": "ruptitermes-maraca",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊圆，黄色，前部较浅，疏生少数刚毛、无短毛；",
    "z": "马拉卡腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "worker"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes piliceps",
    "s": "ruptitermes-piliceps",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊圆，浅褐色，前部较浅，疏生刚毛并具多数前倾短毛；",
    "z": "毛头腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "worker"
+    "alate"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes pitan",
    "s": "ruptitermes-pitan",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "头囊深红褐色，具多根长刚毛并密被短毛（约为刚毛长 1/5）；囟圆形、中等大，浅褐至黄色，其前中线具短圆嵴；后唇基扁平，浅褐色。前胸背板浅褐色，中线无白斑，前缘凹。",
    "z": "红头腹爆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "worker"
+    "worker",
+    "alate"
    ],
    "g": "ruptitermes",
    "l": "Ruptitermes reconditus",
    "s": "ruptitermes-reconditus",
-   "t": "头宽而圆，通常骨化强、色深；囟椭圆至圆、大小与颜色多变、通常明显；",
+   "t": "背面黄褐色，腹面淡色。背面栗褐色，腹面黄栗褐色。",
    "z": "隐匿腹爆白蚁"
   },
   {
@@ -21068,6 +21995,17 @@
    "s": "speculitermes-goesswaldi",
    "t": "头壳与后唇基褐色；触角与上唇淡黄色；胸部与足淡黄色；腹背板与腹板透明，腹部因肠内容物而显灰色。中背斑小、圆形、白色，直径 0.07-0.09 mm。头壳深褐色；中背斑白色，有时散布褐色斑点；触角与上唇淡褐色；前胸背板褐色，具深褐色 T 形斑；中、后胸背板褐色；腹背板褐色，中部较淡，两侧各一深色斑；腹板淡褐色，中部较淡，第 2-6 节各具一侧斑，第 7 节具 2 或 3 个侧斑。",
    "z": "格斯瓦尔德稀白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "speculitermes",
+   "l": "Speculitermes latalabrum",
+   "s": "speculitermes-latalabrum",
+   "t": "头壳深褐色，前部较浅，两侧各具一淡黄色纵纹向后收敛；触角淡褐色；上颚深褐色、基部较浅；上唇淡褐色；胸、足与腹部乳白色。",
+   "z": "宽唇稀白蚁"
   },
   {
    "b": "species",
@@ -21865,17 +22803,6 @@
     "soldier"
    ],
    "g": "tauritermes",
-   "l": "Tauritermes triceromegas",
-   "s": "tauritermes-triceromegas",
-   "t": "前部深色、具刻纹；眼明显、无色；",
-   "z": "三混气牛白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "tauritermes",
    "l": "Tauritermes vitulus",
    "s": "tauritermes-vitulus",
    "t": "前部深色、具刻纹；眼明显、无色；",
@@ -21928,14 +22855,15 @@
    "z": "阿马拉利白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
+    "soldier",
     "worker"
    ],
    "g": "termes",
    "l": "Termes atlanticus",
    "s": "termes-atlanticus",
-   "t": "额腺孔极明显，圆形，白色。",
+   "t": "头色均匀淡黄。上颚杆状、近对称、深色，向两颚相抵处略膨大，末端钩状。头背圆、侧扁，黄色至淡黄色。",
    "z": "大西洋白蚁"
   },
   {
@@ -22022,14 +22950,15 @@
    "z": "好望角白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
+    "soldier",
     "worker"
    ],
    "g": "termes",
    "l": "Termes chocoensis",
    "s": "termes-chocoensis",
-   "t": "额腺孔极明显，圆形，白色。",
+   "t": "头色均匀，巢间自深橙色至黄色变异。上颚细长、近对称、深色；后颏具深色边缘，后部缢缩约为最大宽的 2/3 至 3/4。头背圆，体色可变（深黄至淡黄）。肠瓣具 6 个垫，大垫（约 25–30 刺）与小垫（15–20 刺）交替，刺端具深色骨化尖。",
    "z": "乔科白蚁"
   },
   {
@@ -22757,6 +23686,18 @@
    "z": "西澳冢白蚁"
   },
   {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "uncitermes",
+   "l": "Uncitermes teevani",
+   "s": "uncitermes-teevani",
+   "t": "头黄褐色，大型，背缘近直，疏生毛。上颚深红褐色，强弯曲，每颚中部附近具一显著大三角齿。头深褐色，卵圆形，疏生刚毛。后唇基黄褐色，无中线；",
+   "z": "蒂范弯钩白蚁"
+  },
+  {
    "b": "genus",
    "c": [
     "soldier"
@@ -22879,14 +23820,15 @@
    "z": "少毛快白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
+    "soldier",
     "alate"
    ],
    "g": "velocitermes",
    "l": "Velocitermes uniformis",
    "s": "velocitermes-uniformis",
-   "t": "唇基约与半宽等长或略短，常呈暗色，颜色多与额相同或仅稍浅；",
+   "t": "大兵蚁：头深栗褐至黑色，后缘与触角基部较浅，鼻突尖浅栗色；触角浅栗褐色，14 节，第 3 节细长亚棒状，长度超过第 2 节的 2 倍且长于第 4 节。头黑褐色具光泽，长略大于宽，密被长毛；触角黄褐色，15 节，第 3 节长约为第 2 节的 2 倍。前胸背板深栗褐色，前缘近直，后缘凸，长 0.80 mm、宽 1.20 mm。",
    "z": "单型快白蚁"
   },
   {

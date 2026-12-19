@@ -1,10 +1,26 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 2 与第 4 节近等长，第 3 节明显长于第 4 节。"
+   ],
+   "color": [
+    "头囊去鼻突淡黄至黄色，鼻突较暗，触角略浅。"
+   ],
+   "pilosity": [
+    "头具 3–4 根散生刚毛，鼻突尖具短毛与 4 根刚毛；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "nasutitermes",
  "latin": "Nasutitermes longinasoides",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Syaukani. 2016. Taxonomic Notes on Nasutitermes and Bulbitermes from the Sunda region. Zootaxa.",
+  "id": "S0909",
+  "locator": "GBIF 9349475"
+ },
+ "status": "ok",
  "zh": "似鼻长象白蚁"
 }

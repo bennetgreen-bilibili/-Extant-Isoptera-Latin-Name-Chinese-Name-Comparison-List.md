@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革与巢居特征",
+   "heading_en": "Taxonomic history and nesting habits",
+   "heading_es": "Historia taxonómica y hábitos de nidificación",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1924）研究，作者当时将薄嘴白蚁属（<i>Tenuirostritermes</i>）作为象白蚁属（<i>Nasutitermes</i>）的一个亚属处理（本站现将薄嘴白蚁属 <i>Tenuirostritermes</i> 作为独立属），并在该亚属下描述了沃尔科特微白蚁（<i>Parvitermes wolcotti</i>，当时记为旧组合 <i>Nasutitermes (Tenuirostritermes) wolcotti</i>，本站现置于微白蚁属 <i>Parvitermes</i>）。作者指出，薄嘴白蚁属（<i>Tenuirostritermes</i>）物种不像象白蚁属（<i>Nasutitermes</i>）那样修筑纸质巢（carton nests）。文中同时提及薄嘴薄嘴白蚁（<i>Tenuirostritermes tenuirostris</i>）的头部收缩更明显、体型更大而色泽更浅，并注明采自墨西哥韦拉克鲁斯的活跃薄嘴白蚁（<i>Tenuirostritermes strenuus</i>）兵蚁当时尚未知。",
+     "text_en": "According to Snyder (1924), <i>Tenuirostritermes</i> was then treated as a subgenus of <i>Nasutitermes</i> (whereas this site treats <i>Tenuirostritermes</i> as a distinct genus), under which he described <i>Parvitermes wolcotti</i> (originally as <i>Nasutitermes (Tenuirostritermes) wolcotti</i>, now placed in <i>Parvitermes</i> on this site). Snyder noted that species of <i>Tenuirostritermes</i> do not construct carton nests as species of <i>Nasutitermes</i> do. He also contrasted the new species with <i>Tenuirostritermes tenuirostris</i> (noting the latter is larger, paler, and has a more strongly constricted head) and stated that the soldier of <i>Tenuirostritermes strenuus</i> from Veracruz, Mexico, was unknown at the time.",
+     "text_es": "Según Snyder (1924), <i>Tenuirostritermes</i> se trataba entonces como un subgénero de <i>Nasutitermes</i> (mientras que este sitio lo trata como un género independiente), bajo el cual describió <i>Parvitermes wolcotti</i> (originalmente como <i>Nasutitermes (Tenuirostritermes) wolcotti</i>, actualmente ubicada en <i>Parvitermes</i> en este sitio). Snyder señaló que las especies de <i>Tenuirostritermes</i> no construyen nidos de cartón como las de <i>Nasutitermes</i>. Asimismo comparó la nueva especie con <i>Tenuirostritermes tenuirostris</i> (indicando que esta es más grande, más pálida y con la cabeza más constreñida) y mencionó que el soldado de <i>Tenuirostritermes strenuus</i> de Veracruz, México, era entonces desconocido.",
+     "src": [
+      "S0692"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0692",
+   "citation": "Snyder, T. E. 1924. Description of a new termite from Porto Rico. Proceedings of the Entomological Society of Washington, 26(5): 131–132.",
+   "url": "https://doi.org/10.5281/zenodo.16542464"
   }
  ]
 }

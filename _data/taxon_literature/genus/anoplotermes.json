@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "1972 年非洲无兵蚁白蚁修订",
@@ -70,6 +70,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "美洲物种有翅成虫检索表",
+   "heading_en": "Key to winged adults of American species",
+   "heading_es": "Clave de adultos alados de especies americanas",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1924）研究，作者依据有翅成虫编制了 7 个美洲解甲白蚁属（<i>Anoplotermes</i>）物种的检索表，并指出该属有翅雌、雄虫体长存在显著差异。检索表以体型、上颚长度及后唇基比例为主要区分依据：大型组（雌虫长 13–16 mm，上颚长 0.6–0.7 mm）包括施瓦茨解甲白蚁（<i>Anoplotermes schwarzi</i>）、黑暗解甲白蚁（<i>Anoplotermes tenebrosus</i>）、洪都拉斯解甲白蚁（<i>Anoplotermes hondurensis</i>）及烟色解甲白蚁（<i>Anoplotermes fumosus</i>）；小型组（雌虫长 7.50–12 mm，上颚短、后唇基宽大于长之两倍）包括暗黑解甲白蚁（<i>Anoplotermes ater</i>）、小解甲白蚁（<i>Anoplotermes parvus</i>）及细瘦解甲白蚁（<i>Anoplotermes gracilis</i>）。",
+     "text_en": "According to Snyder (1924), a key was provided to the winged adults of seven American species of <i>Anoplotermes</i>, noting marked sexual size dimorphism between males and females. The key divides the species into a large group (females 13–16 mm, elongate mandibles 0.6–0.7 mm: <i>Anoplotermes schwarzi</i>, <i>Anoplotermes tenebrosus</i>, <i>Anoplotermes hondurensis</i>, and <i>Anoplotermes fumosus</i>) and a small group (females 7.50–12 mm, short mandibles, postclypeus more than twice as broad as long: <i>Anoplotermes ater</i>, <i>Anoplotermes parvus</i>, and <i>Anoplotermes gracilis</i>).",
+     "text_es": "Según Snyder (1924), se presentó una clave para los adultos alados de siete especies americanas de <i>Anoplotermes</i>, destacando un marcado dimorfismo sexual de tamaño entre machos y hembras. La clave divide las especies en un grupo grande (hembras de 13–16 mm, mandíbulas alargadas de 0.6–0.7 mm: <i>Anoplotermes schwarzi</i>, <i>Anoplotermes tenebrosus</i>, <i>Anoplotermes hondurensis</i> y <i>Anoplotermes fumosus</i>) y un grupo pequeño (hembras de 7.50–12 mm, mandíbulas cortas y posclípeo más del doble de ancho que largo: <i>Anoplotermes ater</i>, <i>Anoplotermes parvus</i> y <i>Anoplotermes gracilis</i>).",
+     "src": [
+      "S0560"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -96,6 +111,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0560",
+   "citation": "Snyder, T. E. 1924. Descriptions of new species and hitherto unknown castes of termites from America and Hawaii. Proceedings of the United States National Museum 64(6): 1–40.",
+   "url": "https://zenodo.org/api/records/13447157"
   }
  ],
  "originals": []

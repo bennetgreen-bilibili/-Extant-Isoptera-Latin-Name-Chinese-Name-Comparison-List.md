@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种描述与分布",
+   "heading_en": "Original description and distribution",
+   "heading_es": "Descripción original y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson 与 Banks（1965）研究，短唇厚唇白蚁（<i>Labiotermes brevilabius</i>）模式产地为巴西圣保罗州新奥里藏特（Novo Horizonte，21°28′S，49°13′W），由 R. L. Araujo（编号 2652）于 1944 年 11 月 24 日采自“结构均一的沙质巢”，模式系列包括 2 头有翅成虫（形态模雌虫和副形态模雄虫）、正模兵蚁、副模兵蚁、工蚁和若虫；另有副模记录来自圣保罗市及米纳斯吉拉斯州（贝洛奥里藏特、拉戈阿桑塔、圣塞巴斯蒂昂-杜帕拉伊索、维斯帕西亚诺）。该种有翅成虫触角 16 节，囟点狭缝状；兵蚁触角 15 节，上唇相对较短，前足基节外侧近基部具小突起。对 30 头兵蚁测量（单位：mm）：含上颚头长正模 3.32（副模 2.81–3.40），头宽正模 1.66（副模 1.46–1.75），左颚长正模 1.18（副模 1.04–1.18）。",
+     "text_en": "According to Emerson and Banks (1965), the type locality of <i>Labiotermes brevilabius</i> is Novo Horizonte, São Paulo, Brazil (21°28′S, 49°13′W), collected by R. L. Araujo (No. 2652) on 24 November 1944 from a sandy nest of uniform structure; the type series comprises two imagoes (morphotype female and paramorphotype male), holotype and paratype soldiers, workers, and a nymph. Additional paratypes were recorded from São Paulo city and Minas Gerais (Belo Horizonte, Lagôa Santa, São Sebastião do Paraizo, and Vespasiano). The imago has 16-segmented antennae and a narrow slit-shaped fontanelle spot; the soldier has 15-segmented antennae, a relatively short labrum, and a small projection on the outer edge of the front coxa near its base. Measurements (in mm) of 30 soldiers include head length to tip of mandible 3.32 in the holotype (paratypes 2.81–3.40), head width 1.66 (1.46–1.75), and left mandible length 1.18 (1.04–1.18).",
+     "text_es": "Según Emerson y Banks (1965), la localidad tipo de <i>Labiotermes brevilabius</i> es Novo Horizonte, São Paulo, Brasil (21°28′S, 49°13′W), recolectada por R. L. Araujo (n.º 2652) el 24 de noviembre de 1944 en un nido arenoso de estructura uniforme; la serie tipo comprende dos imagos (hembra morfotipo y macho paramorfotipo), soldado holotipo, soldados paratipos, obreros y una ninfa. Se registraron paratipos adicionales en la ciudad de São Paulo y en Minas Gerais (Belo Horizonte, Lagôa Santa, São Sebastião do Paraizo y Vespasiano). El imago tiene antenas de 16 artejos y fontanela estrecha en forma de hendidura; el soldado presenta antenas de 15 artejos, labro relativamente corto y una pequeña proyección en el borde externo basal de la coxa anterior. Las mediciones (en mm) de 30 soldados incluyen longitud cefálica hasta la punta mandibular 3,32 en el holotipo (paratipos 2,81–3,40), ancho cefálico 1,66 (1,46–1,75) y longitud de la mandíbula izquierda 1,18 (1,04–1,18).",
+     "src": [
+      "S0668"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0668",
+   "citation": "Emerson, A. E., & Banks, F. A. 1965. The Neotropical genus Labiotermes (Holmgren): its phylogeny, distribution, and ecology (Isoptera, Termitidae, Nasutitermitinae). American Museum Novitates, 2208: 1–33.",
+   "url": "https://hdl.handle.net/2246/3321"
+  }
+ ]
+}

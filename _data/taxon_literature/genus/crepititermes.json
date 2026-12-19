@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态比较与当时分布",
+   "heading_en": "Morphological comparison and distribution",
+   "heading_es": "Comparación morfológica y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Araujo（1961）研究（当时置于广义白蚁亚科 <i>Termitinae</i>，本站现置于响白蚁亚科（<i>Crepititermitinae</i>）），响白蚁属（<i>Crepititermes</i>）模式种为多疣响白蚁（<i>Crepititermes verruculosus</i>），当时被视为单型属，仅记录于英属圭亚那和特立尼达，尚无更南区域的分布记录。其兵蚁具有对称上颚且无额突，与双戟白蚁属（<i>Dihoplotermes</i>）不同；但其工蚁上颚与双戟白蚁属（<i>Dihoplotermes</i>）极为相似，仅具细微属级差异。",
+     "text_en": "According to Araujo (1961) (who placed the genus in <i>Termitinae</i> sensu lato; this site currently places it in <i>Crepititermitinae</i>), <i>Crepititermes</i>—with type species <i>Crepititermes verruculosus</i>—was then regarded as a monotypic genus known from British Guiana and Trinidad, with no records south of those areas. Its soldiers differ from <i>Dihoplotermes</i> in having symmetrical mandibles and lacking a frontal projection, although its worker mandibles closely resemble those of <i>Dihoplotermes</i> with only slight differences.",
+     "text_es": "Según Araujo (1961) (quien situó el género en <i>Termitinae</i> sensu lato; este sitio lo ubica actualmente en <i>Crepititermitinae</i>), <i>Crepititermes</i>—con especie tipo <i>Crepititermes verruculosus</i>—era considerado entonces un género monotípico conocido en la Guayana Británica y Trinidad, sin registros más al sur. Sus soldados difieren de <i>Dihoplotermes</i> por poseer mandíbulas simétricas y carecer de proyección frontal, aunque las mandíbulas de sus obreras se asemejan notablemente a las de <i>Dihoplotermes</i> con ligeras diferencias.",
+     "src": [
+      "S0715"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0715",
+   "citation": "Araujo, R. L. 1961. New genus and species of Brazilian termite (Isoptera, Termitidae). Revista Brasileira de Biologia, 21(1): 105–111.",
+   "url": "https://archive.org/details/brazilian-journal-of-biology_1961-06_21_1"
   }
  ]
 }

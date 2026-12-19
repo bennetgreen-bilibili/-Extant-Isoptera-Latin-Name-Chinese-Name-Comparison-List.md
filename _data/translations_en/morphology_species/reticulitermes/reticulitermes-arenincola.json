@@ -1,0 +1,17 @@
+{
+  "note": "Compiled from Goellner (1931), original species description.",
+  "sections": [
+    {
+      "label": "Imago",
+      "text": "Brown to blackish brown, total length 9–10 mm (smaller than R. flavipes, larger than R. hageni and R. virginicus). Vertex and front brownish black, occiput lighter, anterior half of clypeus whitish and posterior half yellowish brown; femora olive brown, tibiae and tarsi pale yellowish white. Ocelli less than their diameter from eye. Pronotum relatively narrow."
+    },
+    {
+      "label": "Soldier",
+      "text": "Smaller than R. flavipes. Head pale yellow (paler beneath), mandibles dark brown, antennae yellowish; head sparsely pilose, abdomen strongly pilose. Head elongate, without mandibles less than twice as long as broad, sides parallel, posterior margin broadly rounded; fontanelle distinct though not prominent; frons biconvex with shallow median depression. Labrum narrowing to slightly rounded hyaline tip with two long hairs. Antennae 14–16 segments. Gula narrowing posteriorly, max width more than twice min width. Protibia with 3 apical spines, meso- and metatibiae with 2."
+    },
+    {
+      "label": "Worker",
+      "text": "Whitish, smaller than R. flavipes, length 4.12–5.02 mm; head width 0.947–1.00 mm, head with mandibles 1.28 mm."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "zh_name": "沙栖散白蚁",
+  "note": "据 Goellner (1931) 原描述整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0890",
+      "citation": "Goellner E. J. 1931. A new species of Termite, Reticulitermes arenincola, from the sand dunes of Indiana and Michigan. Proceedings of the Entomological Society of Washington 33(9): 227–234.",
+      "locator": "pp. 228–232"
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "体褐色至黑褐色，全长 9–10 mm（小于 R. flavipes，大于 R. hageni 与 R. virginicus）；头顶与额褐黑色，后头较浅，唇基前半白色、后半黄褐色；腿节橄榄褐色，胫节与跗节淡黄白色。单眼距复眼小于其直径。前胸背板相对较窄。"
+    },
+    {
+      "label": "兵蚁",
+      "text": "小于 R. flavipes。头淡黄色（腹面更浅），上颚暗褐色，触角淡黄色；头疏毛，腹部多毛。头延长，去上颚长不足宽的 2 倍，两侧近平行，后缘宽圆；囟不突出但明显；额双凸具浅中凹。上唇端窄成微圆透明尖，具两长毛。触角 14–16 节。外咽片向后收窄，最大宽逾最小宽的 2 倍。前胫节端刺 3 枚，中、后胫节各 2 枚。"
+    },
+    {
+      "label": "工蚁",
+      "text": "体白色，小于 R. flavipes，全长 4.12–5.02 mm；头宽 0.947–1.00 mm，头连上颚长 1.28 mm。"
+    }
+  ]
+}

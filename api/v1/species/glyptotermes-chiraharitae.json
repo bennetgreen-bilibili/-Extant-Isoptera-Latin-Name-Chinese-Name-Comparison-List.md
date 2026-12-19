@@ -27,7 +27,100 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes chiraharitae",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 13 节，第 2 节略长于第 3 节，第 3、4 节近等或略变。"
+    ],
+    "color": [
+     "头壳深褐色，前端略浅；",
+     "上唇、触角、足与翅淡褐色；",
+     "复眼黑色、卵形；"
+    ],
+    "eyes": [
+     "复眼黑色、卵形；",
+     "单眼小、卵形、半透明，与复眼相接。"
+    ],
+    "head": [
+     "胸腹部较头略浅，腹板浅于背板。",
+     "头壳近方形，宽大于至上颚基长；",
+     "前胸背板近矩形，明显窄于连眼头宽，前缘微凹、后缘近直。"
+    ],
+    "labrum": [
+     "上唇穹隆状，宽大于长。"
+    ],
+    "legs": [
+     "胫节端距 3:3:3，跗节 4 节。"
+    ],
+    "mandibles": [
+     "头壳近方形，宽大于至上颚基长；"
+    ],
+    "measurements": [
+     "量度（n=4，mm）：连翅体长 10.25–10.65，无翅 7.03–8.09，头长 1.13–1.18，连眼头宽 1.25–1.31，复眼径 0.31–0.33，前胸背板宽 1.11–1.16，前翅连鳞 8.03–8.50。"
+    ],
+    "pilosity": [
+     "头稀疏被毛，前胸背板边缘具短毛与少数长毛。"
+    ],
+    "pronotum": [
+     "头稀疏被毛，前胸背板边缘具短毛与少数长毛。",
+     "前胸背板近矩形，明显窄于连眼头宽，前缘微凹、后缘近直。"
+    ],
+    "wings": [
+     "翅具疣突，除肘脉外各脉均强骨化；",
+     "前翅中脉独立发出，后翅起自径分脉。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 12 节，第 3 节最短。"
+    ],
+    "color": [
+     "头壳橙褐色，后部略浅；",
+     "胸、足与腹部乳褐色。"
+    ],
+    "eyes": [
+     "眼斑存在，单眼不显。"
+    ],
+    "head": [
+     "头壳橙褐色，后部略浅；",
+     "前胸背板近矩形，明显窄于头壳，长略小于宽之半，前后缘微凹。"
+    ],
+    "labrum": [
+     "上唇舌形，略长于宽。"
+    ],
+    "legs": [
+     "胫节端距 3:3:3，跗节 4 节。"
+    ],
+    "mandibles": [
+     "上颚短粗宽阔，远端微内弯；",
+     "左上颚具 3 枚明显缘齿（第 1、2 齿靠近，与第 3 齿间以弧缘相隔），右上颚中部具 2 枚宽大缘齿。"
+    ],
+    "measurements": [
+     "量度（n=6，mm）：头长 2.22–2.33（正模 2.28），头宽 1.48–1.65（1.48），头高 1.46–1.57（1.5），左上颚长 1.05–1.08（1.05）。"
+    ],
+    "postmentum": [
+     "后颏长棒状，中部细长。"
+    ],
+    "pronotum": [
+     "前胸背板近矩形，明显窄于头壳，长略小于宽之半，前后缘微凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁独具以下组合特征：额急剧倾斜且仅具弱凹陷与中央双叶压痕、额突弱、头盖缝（Y 缝）不明显、触角 12 节。"
+  ],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes chiraharitae",
+  "source": {
+   "citation": "Amina P. & Rajmohana K. 2016. Glyptotermes chiraharitae n. sp., a new dampwood termite species (Isoptera: Kalotermitidae) from India. Zoosystema 38(3): 309–316. https://doi.org/10.5252/z2016n3a2",
+   "id": "S0510",
+   "locator": "pp. 312–314, Description, Tables 1–2"
+  },
+  "status": "ok",
+  "zh": "常绿树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-chiraharitae/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,23 @@
+{
+  "genus_id": "lepidotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "cubitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0845"
+  ],
+  "notes": {
+    "zh-CN": "据多哥未定种标本：兵蚁头背观近方形，上颚基宽端窄、各具 1 基齿，触角 14 节。",
+    "en": "Based on Togo undetermined specimens: soldier head subsquare in dorsal view, mandibles broad basally and tapering with 1 basal tooth each, 14 antennal segments.",
+    "es": "Según ejemplares indeterminados de Togo: soldado con cabeza subcuadrada, mandíbulas anchas en la base con 1 diente basal cada una, 14 artejos antenales."
+  },
+  "traits": {
+    "s_head_shape": [
+      "rectangular"
+    ],
+    "s_antennal_count": [
+      14,
+      14
+    ]
+  }
+}

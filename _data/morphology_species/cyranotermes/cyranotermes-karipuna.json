@@ -1,0 +1,17 @@
+{
+  "zh_name": "卡日普纳巨鼻白蚁",
+  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 7654647）整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0907",
+      "citation": "Rocha M. M., Carrijo T. F. & Cancello E. M. 2012. An illustrated key to the soldiers of Cyranotermes. Zootaxa.",
+      "locator": "GBIF 7654647"
+    }
+  ],
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "头囊背视梨形，触角窝下方略缢缩；额管圆锥形且极延长，侧视微上翘。触角 13 节，第 2 节为第 1 节之半，第 3 节等于第 1 节，第 4 节略短于第 2 节。头囊光滑无毛（除额管末端具 4 根刚毛）；胸背板均无毛。"
+    }
+  ]
+}

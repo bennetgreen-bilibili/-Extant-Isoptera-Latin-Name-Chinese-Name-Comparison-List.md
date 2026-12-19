@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "蚁丘与取食活立木",
@@ -53,6 +53,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分布与筑丘生物学",
+   "heading_en": "Distribution and mound-building biology",
+   "heading_es": "Distribución y biología de construcción de montículos",
+   "paragraphs": [
+    {
+     "text": "根据 Bose（1984）研究，瓦隆土白蚁（<i>Odontotermes wallonensis</i>）分布于印度卡纳塔克邦、泰米尔纳德邦（哥印拜陀）以及马哈拉施特拉邦、中央邦、奥里萨邦和比哈尔邦等地，为筑丘型白蚁。其蚁丘呈不规则穹顶状，高 30 cm 至 1.40 m，具直径 5–12 cm 的大开口烟囱通向主巢深处；菌圃大型、呈片状松散块体，分层排布于巢室中；王室呈纺锤形，长约 12–18 cm、宽 10–12 cm，通常仅 1 对原始繁殖蚁，但文献曾于奥里萨邦 Sambalpur 的 1 座蚁丘中记录到 3 头蚁后。",
+     "text_en": "According to Bose (1984), <i>Odontotermes wallonensis</i> is a mound-building termite recorded from Karnataka and Tamil Nadu (Coimbatore) in southern India, as well as Maharashtra, Madhya Pradesh, Orissa, and Bihar. Its irregularly dome-shaped mounds measure 30 cm to 1.40 m high and possess large open-mouthed chimneys 5–12 cm in diameter leading deep into the main nest. The large, flaky fungus combs occur in tiered vaults; the spindle-shaped royal cell measures approximately 12–18 cm long by 10–12 cm wide and normally houses a single reproductive pair, though three queens were recorded from a mound at Sambalpur, Orissa.",
+     "text_es": "Según Bose (1984), <i>Odontotermes wallonensis</i> es una termita constructora de montículos registrada en Karnataka y Tamil Nadu (Coimbatore) en el sur de la India, así como en Maharashtra, Madhya Pradesh, Orissa y Bihar. Sus montículos en cúpula irregular miden de 30 cm a 1,40 m de altura y presentan chimeneas abiertas de 5–12 cm de diámetro que descienden hacia el nido principal. Los cultivos fúngicos son grandes y escamosos en bóvedas escalonadas; la celda real fusiforme mide unos 12–18 cm de largo por 10–12 cm de ancho y suele albergar una sola pareja reproductora, aunque se registraron tres reinas en un montículo en Sambalpur, Orissa.",
+     "src": [
+      "S0735"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "古吉拉特邦标本与形态量度",
+   "heading_en": "Gujarat record and morphological measurements",
+   "heading_es": "Registro de Gujarat y medidas morfológicas",
+   "paragraphs": [
+    {
+     "text": "根据 Rathore 与 Tak（2004）研究，瓦隆土白蚁（<i>Odontotermes wallonensis</i>）在印度古吉拉特邦检视自 Himatnagar 以北 33 km 的 Limbhoi 村（1986 年 11 月 28 日采自地下）。其兵蚁体长 4.6–6.70 mm、头最大宽 1.30–1.50 mm、触角 16–17 节、上颚长 1.03–1.20 mm；工蚁二型，大工蚁体长 4.0–5.5 mm、小工蚁体长 3.2–3.8 mm。",
+     "text_en": "According to Rathore and Tak (2004), <i>Odontotermes wallonensis</i> was examined from Limbhoi village, 33 km north of Himatnagar in Gujarat, India (collected from ground on November 28, 1986). Soldiers measure 4.6–6.70 mm in total length, 1.30–1.50 mm in maximum head width, and 1.03–1.20 mm in mandible length, with 16- to 17-segmented antennae. Workers are dimorphic, with major workers measuring 4.0–5.5 mm and minor workers 3.2–3.8 mm in total length.",
+     "text_es": "Según Rathore y Tak (2004), se examinó material de <i>Odontotermes wallonensis</i> de la aldea de Limbhoi, a 33 km al norte de Himatnagar, Gujarat, India (recolectado en el suelo el 28 de noviembre de 1986). Los soldados miden 4,6–6,70 mm de longitud total, 1,30–1,50 mm de ancho cefálico máximo y 1,03–1,20 mm de longitud mandibular, con antenas de 16 a 17 segmentos. Las obreras son dimórficas: las mayores miden 4,0–5,5 mm y las menores 3,2–3,8 mm de longitud total.",
+     "src": [
+      "S0739"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -69,6 +99,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0735",
+   "citation": "Bose, G. 1984. Termite fauna of southern India. Records of the Zoological Survey of India, Occasional Paper No. 49: 1–270.",
+   "url": "https://archive.org/details/dli.zoological.occpapers.049"
+  },
+  {
+   "id": "S0739",
+   "citation": "Rathore, N. S. & Tak, N. 2004. Insecta: Isoptera (Termites). In: State Fauna Series 8: Fauna of Gujarat (Part-2): 41–87. Zoological Survey of India, Kolkata.",
+   "url": "https://archive.org/details/dli.zoological.sfs.043"
   }
  ],
  "originals": [

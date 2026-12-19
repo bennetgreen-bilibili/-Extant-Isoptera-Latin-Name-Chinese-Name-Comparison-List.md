@@ -1,10 +1,39 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "仅见脱翅雌成虫（蚁后），体色红黄。"
+   ],
+   "wings": [
+    "仅见脱翅雌成虫（蚁后），体色红黄。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13–14 节，第 3 节较第 2、4 节更长、更粗、颜色更深。"
+   ],
+   "color": [
+    "头黄褐色，前部略深。",
+    "触角 13–14 节，第 3 节较第 2、4 节更长、更粗、颜色更深。"
+   ],
+   "mandibles": [
+    "右上颚具 2 枚相距较远、以弧形缺刻分隔的齿；",
+    "左上颚尖端后具 2 枚前指齿，其后具 2 枚较小齿，基部另具 1 枚略大的三角形齿。"
+   ],
+   "pronotum": [
+    "前胸背板约与头等宽或略宽，矩形，前缘微凹、后缘较圆、中央微缺。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "neotermes",
  "latin": "Neotermes saleierensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Kemner N. A. 1932. Neue Termiten aus der orientalischen Region I–II. Entomologisk Tidskrift 53(2–3): 133–155.",
+  "id": "S0601",
+  "locator": "pp. 134–135, Neotermes saleierensis n. sp."
+ },
+ "status": "ok",
  "zh": "萨莱尔新白蚁"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "巢壁穿孔与环形廊道",
@@ -84,6 +84,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属内系统发育与巢穴行为演化",
+   "heading_en": "Infrageneric phylogeny and nest-building evolution",
+   "heading_es": "Filogenia intragenérica y evolución de los nidos",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1956）研究，基于外部形态比较，尖白蚁属（<i>Apicotermes</i>）（该研究当时置于白蚁科（Termitidae），本站现置于尖白蚁亚科（Apicotermitinae））内的特雷高尖白蚁（<i>Apicotermes tragardhi</i>）因具狭窄前胸背板和收缩的后颏而可能是本属最原始的物种。依据工蚁足部特征与兵蚁后颏收缩程度，作者将本属暂分为两支：一支包括特雷高尖白蚁（<i>Apicotermes tragardhi</i>）、霍姆格伦尖白蚁（<i>Apicotermes holmgreni</i>）、阿奎尔尖白蚁（<i>Apicotermes arquieri</i>）和隐蔽尖白蚁（<i>Apicotermes occultus</i>），另一支包括喉头尖白蚁（<i>Apicotermes gurgulifex</i>）、德纳尖白蚁（<i>Apicotermes desneuxi</i>）等种，并指出巢穴构筑行为的演化与解剖结构演化之间呈现显著的平行关系。",
+     "text_en": "According to Emerson (1956), based on external anatomy, <i>Apicotermes tragardhi</i> appears to be the most primitive species in <i>Apicotermes</i> (treated then in Termitidae; currently placed in Apicotermitinae on this site) owing to its narrow pronotum and constricted postmentum. Using worker leg characters and soldier postmentum constriction, the author tentatively placed <i>Apicotermes tragardhi</i>, <i>Apicotermes holmgreni</i>, <i>Apicotermes arquieri</i>, and <i>Apicotermes occultus</i> on one branch, and <i>Apicotermes gurgulifex</i>, <i>Apicotermes desneuxi</i>, and related species on another, highlighting a marked parallelism between the evolution of nest-building behavior and anatomical structure.",
+     "text_es": "Según Emerson (1956), según la anatomía externa, <i>Apicotermes tragardhi</i> parece ser la especie más primitiva de <i>Apicotermes</i> (tratado entonces en Termitidae; actualmente ubicado en Apicotermitinae en este sitio) debido a su pronoto estrecho y postmentón constreñido. Con base en las patas del obrero y la constricción del postmentón del soldado, el autor situó tentativamente a <i>Apicotermes tragardhi</i>, <i>Apicotermes holmgreni</i>, <i>Apicotermes arquieri</i> y <i>Apicotermes occultus</i> en una rama, y a <i>Apicotermes gurgulifex</i>, <i>Apicotermes desneuxi</i> y especies afines en otra, destacando un marcado paralelismo entre la evolución del comportamiento de nidificación y la estructura anatómica.",
+     "src": [
+      "S0707"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -106,6 +121,11 @@
    "id": "S0566",
    "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
    "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  },
+  {
+   "id": "S0707",
+   "citation": "Emerson, A. E. 1956. Ethospecies, ethotypes, taxonomy, and evolution of Apicotermes and Allognathotermes (Isoptera, Termitidae). American Museum Novitates, 1771: 1–31.",
+   "url": "https://archive.org/details/ethospeciesetho1771emer"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "后肠与木聚糖分解",
@@ -60,6 +60,21 @@
      "text_es": "Según Scheffrahn et al. (2025), el genoma mitocondrial de Nasutitermes lujae (número de acceso de GenBank KY224441, publicado por Bourguignon et al. 2017) es el más similar al de Nasutitermes aurantius de Panamá, con un 90.61% de identidad, superior al de cualquier otro miembro neotropical de Nasutitermes; los autores revisaron la filogenia a gran escala de Hellemans et al. (2025), en la que ninguna muestra neotropical se agrupa con KY224441, lo que descarta un error de secuencia. Nasutitermes fue establecido por Dudley en 1890 y comprende unas 250 especies en el mundo (Krishna et al. 2013), 65 de ellas conocidas de la región neotropical."
     }
    ]
+  },
+  {
+   "heading": "系统发育关系",
+   "heading_en": "Phylogenetic relationships",
+   "heading_es": "Relaciones filogenéticas",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn 等（2025）研究，基于 69 份线粒体基因组的系统发育重建显示，分布于非洲热带区的卢哈象白蚁（<i>Nasutitermes lujae</i>，GenBank 登录号 KY224441）与巴拿马新种橙黄象白蚁（<i>Nasutitermes aurantius</i>）亲缘关系最近（全线粒体基因组序列相似性达 90.61%），二者聚在一起的距离近于任何已纳入分析的新热带象白蚁属（<i>Nasutitermes</i>）物种。",
+     "text_en": "According to Scheffrahn et al. (2025), phylogenetic reconstructions based on 69 mitogenomes show that the Afrotropical <i>Nasutitermes lujae</i> (GenBank accession KY224441) is more closely related to the newly described Panamanian species <i>Nasutitermes aurantius</i> (90.61% mitogenome identity) than to any Neotropical <i>Nasutitermes</i> species included in the analysis.",
+     "text_es": "Según Scheffrahn et al. (2025), las reconstrucciones filogenéticas basadas en 69 mitogenomas muestran que la especie afrotropical <i>Nasutitermes lujae</i> (GenBank KY224441) está más estrechamente emparentada con la nueva especie panameña <i>Nasutitermes aurantius</i> (90,61% de identidad mitogenómica) que cualquier otra especie neotropical de <i>Nasutitermes</i> incluida en el análisis.",
+     "src": [
+      "S0542"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -71,6 +86,11 @@
    "id": "S0511",
    "citation": "Scheffrahn, R. H.; Wang, M.; Bourguignon, T.; Rocha, M. M.; Cancello, E. M.; Roisin, Y.; Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
    "doi": "10.3897/zookeys.1256.158192"
+  },
+  {
+   "id": "S0542",
+   "citation": "Scheffrahn, R. H., Wang, M., Bourguignon, T., Rocha, M. M., Cancello, E. M., Roisin, Y., & Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
+   "url": "https://doi.org/10.3897/zookeys.1256.158192"
   }
  ],
  "originals": []

@@ -1,0 +1,17 @@
+{
+  "zh_name": "布桑加瓢白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Bulbitermes busuangae (Light & Wilson) (key to soldiers)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（兵蚁）",
+      "text": "头橙褐色；鼻圆柱形；背面轮廓凹。触角 13 节，第 3 节为第 2 节之 2 倍、第 4 节之 1.5 倍，第 4 与第 5 节近等。量度（据 Light & Wilson 1936，mm）：连鼻头长 1.48–1.52，头宽 0.83–0.87，鼻长 0.44–0.48，前胸背板长 0.18、宽 0.46。"
+    }
+  ]
+}

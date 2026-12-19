@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种描述、模式标本与生境",
+   "heading_en": "New species description, types, and habitat",
+   "heading_es": "Descripción de la nueva especie, tipos y hábitat",
+   "paragraphs": [
+    {
+     "text": "根据 Postle 与 Scheffrahn（2016）研究，哥伦比亚马库希白蚁（<i>Macuxitermes colombicus</i>）为基于哥伦比亚马格达莱纳省 Ciénaga de Ortiz（10.15187°N，75.04366°W，海拔 44 m，2009 年 6 月 3 日采集）标本建立的新种；正模为 1 头兵蚁，副模为 1 头兵蚁和 12 头工蚁，均保藏于美国佛罗里达大学白蚁标本馆（UFTC）。该种目前仅知单型大兵蚁与工蚁，有翅成虫与小兵蚁未知。采食个体是在一处牧场内新近掉落的树枝下发现的，木材未被蛀食，推测该种可能为食土白蚁。",
+     "text_en": "According to Postle and Scheffrahn (2016), <i>Macuxitermes colombicus</i> was described as a new species from Ciénaga de Ortiz, Departamento Magdalena, Colombia (10.15187°N, 75.04366°W; elevation 44 m; collected 3 June 2009). The type series consists of a holotype soldier and paratypes of one soldier and 12 workers, deposited in the University of Florida Termite Collection. Only the monomorphic major soldier and worker castes are known; the alate and minor soldier are unknown. Foragers were collected under a recently fallen branch in a cattle pasture, and because the wood was not attacked, the species is probably a soil feeder.",
+     "text_es": "Según Postle y Scheffrahn (2016), <i>Macuxitermes colombicus</i> fue descrita como especie nueva a partir de ejemplares de Ciénaga de Ortiz, departamento de Magdalena, Colombia (10,15187°N, 75,04366°W; altitud 44 m; recolectados el 3 de junio de 2009). La serie tipo consta de un soldado holotipo y paratipos de un soldado y 12 obreros, depositados en la Colección de Termitas de la Universidad de Florida. Solo se conocen el soldado mayor monomórfico y el obrero; el alado y el soldado menor son desconocidos. Los individuos forrajeadores se encontraron bajo una rama recién caída en un potrero; al no estar atacada la madera, probablemente sea una termita geófaga.",
+     "src": [
+      "S0078"
+     ]
+    },
+    {
+     "text": "根据 Postle 与 Scheffrahn（2016）研究，哥伦比亚马库希白蚁（<i>Macuxitermes colombicus</i>）兵蚁头壳无突起，侧面观鼻端直而与头壳下缘呈 45° 角，后颏极短且不明显膨大，上颚尖端不向上翘，胫节距式 2:2:2。2 头兵蚁量度（均值及范围，mm）：带鼻头长 2.30（2.20–2.40），至上颚基部头长 0.96，最大头宽 1.36（1.32–1.40），最大前胸背板宽 0.82（0.80–0.84），后足胫节长 1.17（1.16–1.18）。12 头工蚁量度：最大头宽 1.09（1.04–1.12），最大前胸背板宽 0.62（0.56–0.64），后足胫节长 1.06（1.04–1.12）；砂囊褥垫似乎无刺。",
+     "text_en": "According to Postle and Scheffrahn (2016), soldiers of <i>Macuxitermes colombicus</i> lack head-capsule protuberances, have a straight nasus in profile angled at 45° to the inferior head margin, a very short and uninflated postmentum, mandibles not upturned apically, and a 2:2:2 tibial spur formula. Measurements (mean and range in mm, n = 2) of soldiers are: head length with nasus 2.30 (2.20–2.40), head length to base of mandibles 0.96, maximum head width 1.36 (1.32–1.40), maximum pronotal width 0.82 (0.80–0.84), and hind tibia length 1.17 (1.16–1.18). For workers (n = 12): maximum head width 1.09 (1.04–1.12), maximum pronotal width 0.62 (0.56–0.64), and hind tibia length 1.06 (1.04–1.12); the gizzard pulvilli appear to lack spines.",
+     "text_es": "Según Postle y Scheffrahn (2016), los soldados de <i>Macuxitermes colombicus</i> carecen de protuberancias cefálicas y presentan el naso recto en vista lateral formando un ángulo de 45° con el margen inferior de la cabeza, posmentón muy corto y no inflado, mandíbulas sin ápices curvados hacia arriba y fórmula de espolones tibiales 2:2:2. Las medidas (media y rango en mm, n = 2) de los soldados son: longitud cefálica con naso 2,30 (2,20–2,40), hasta la base de las mandíbulas 0,96, anchura cefálica máxima 1,36 (1,32–1,40), anchura máxima del pronoto 0,82 (0,80–0,84) y longitud de la tibia posterior 1,17 (1,16–1,18). En obreros (n = 12): anchura cefálica máxima 1,09 (1,04–1,12), anchura máxima del pronoto 0,62 (0,56–0,64) y longitud de la tibia posterior 1,06 (1,04–1,12); los cojinetes de la molleja parecen carecer de espinas.",
+     "src": [
+      "S0078"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0078",
+   "citation": "Postle, A. C. & Scheffrahn, R. H. 2016. A new termite (Isoptera, Termitidae, Syntermitinae, Macuxitermes) from Colombia. ZooKeys, 587.",
+   "url": "https://doi.org/10.3897/zookeys.587.7557"
+  }
+ ]
+}

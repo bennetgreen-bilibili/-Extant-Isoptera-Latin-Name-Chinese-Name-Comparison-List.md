@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "形态鉴别与模式信息",
+   "heading_en": "Diagnostic morphology and type data",
+   "heading_es": "Morfología diagnóstica y datos del tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1933）研究，作者与 Alfred Emerson 均赞同 Froggatt 的观点，认为网状长鼻白蚁（<i>Schedorhinotermes reticulatus</i>，当时置于鼻白蚁属 <i>Rhinotermes</i>；本站现置于长鼻白蚁属 <i>Schedorhinotermes</i>）是独立于中间长鼻白蚁（<i>Schedorhinotermes intermedius</i>）的有效种。本种有翅成虫体色较深（琥珀褐色），复眼和单眼均小且二者间距较宽，翅膜与翅脉也明显更暗；大兵蚁头侧近直，触角 17–18 节且第 2 节长于第 3 节，上颚短粗，右颚大齿基部附近具 1 枚短齿，外咽片较宽；小兵蚁触角 16 节，第 3 节常与第 2 节等长但较宽。模式产地为西澳大利亚州卡尔古利（Kalgoorlie），其他分布地包括霍维亚（Hovea）、塔明（Tammin）、马勒瓦（Mullewa）及诺瑟姆（Northam）等地；共模分散保存在墨尔本国家博物馆、堪培拉 C.S.I.R.、Emerson 及 Hill 处，但这些馆藏均不含来自模式系列的大兵蚁。",
+     "text_en": "According to Hill (1933), both Hill and Alfred Emerson agreed with Froggatt in treating <i>Schedorhinotermes reticulatus</i> (then placed in <i>Rhinotermes</i>; now in <i>Schedorhinotermes</i> on this site) as specifically distinct from <i>Schedorhinotermes intermedius</i>. Its imago is darker (amber brown) with small, widely separated eyes and ocelli and darker wing membranes and veins. The large soldier has nearly straight head sides, 17–18 antennal segments with the second longer than the third, short stout mandibles with a short tooth near the base of the large tooth on the right mandible, and a relatively wide gula; the small soldier has 16-segmented antennae with the third segment nearly always as long as, but wider than, the second. The type locality is Kalgoorlie, Western Australia, with additional records from Hovea, Tammin, Mullewa, Merredin, Wongan Hills, Northam, and other Western Australian sites; cotypes are housed in Melbourne, Canberra (C.S.I.R.), Emerson's collection, and Hill's collection, though none includes a large soldier from the type series.",
+     "text_es": "Según Hill (1933), tanto Hill como Alfred Emerson coincidieron con Froggatt en considerar a <i>Schedorhinotermes reticulatus</i> (entonces ubicada en <i>Rhinotermes</i>; actualmente en <i>Schedorhinotermes</i> en este sitio) como una especie distinta de <i>Schedorhinotermes intermedius</i>. Su imago es más oscuro (pardo ámbar), con ojos y ocelos pequeños muy separados entre sí y membranas y venas alares más oscuras. El soldado mayor tiene los lados cefálicos casi rectos, antenas de 17–18 segmentos con el segundo más largo que el tercero, mandíbulas cortas y robustas con un diente corto cerca de la base del diente grande de la mandíbula derecha y gula relativamente ancha; el soldado menor tiene antenas de 16 segmentos con el tercero casi siempre tan largo como el segundo pero más ancho. La localidad tipo es Kalgoorlie, Australia Occidental, con registros adicionales en Hovea, Tammin, Mullewa, Merredin, Wongan Hills y Northam; los cotipos se conservan en Melbourne, Canberra (C.S.I.R.), la colección de Emerson y la de Hill, aunque ninguna incluye soldados mayores de la serie tipo.",
+     "src": [
+      "S0693"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0693",
+   "citation": "Hill, G. F. 1933. Australian Rhinotermes (Isoptera). Proceedings of the Royal Society of Victoria (New Series), 45(1): 1–17, Plates I–IV.",
+   "url": "https://doi.org/10.5281/zenodo.16464111"
+  }
+ ]
+}

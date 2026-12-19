@@ -1,0 +1,16 @@
+{
+  "genus_id": "orientotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "protohamitermitinae",
+  "status": "partial",
+  "sources": [
+    "S0852",
+    "S0008"
+  ],
+  "notes": {
+    "zh-CN": "无兵蚁属；与 Protohamitermes 近缘；工蚁右上颚第 1 缘齿基部具一小副齿，具两对马氏管。",
+    "en": "Soldierless genus close to Protohamitermes; worker right mandible with a small accessory tooth at base of M1; two pairs of Malpighian tubules.",
+    "es": "Género sin soldados cercano a Protohamitermes; mandíbula derecha de la obrera con pequeño diente accesorio en la base de M1; dos pares de túbulos de Malpighi."
+  },
+  "traits": {}
+}

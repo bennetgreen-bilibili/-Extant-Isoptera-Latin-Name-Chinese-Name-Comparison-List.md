@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "印度新记录与形态比较",
+   "heading_en": "First record from India and morphological comparison",
+   "heading_es": "Primer registro en la India y comparación morfológica",
+   "paragraphs": [
+    {
+     "text": "根据 Basak 等（2026）研究，多毛近扭白蚁（<i>Pericapritermes latignathus</i>）首次记录于印度；2 头兵蚁于 2025 年 10 月 28 日采自阿鲁纳恰尔邦上桑县 Yingkiong 附近 Dumling 地区（28.629264°N、95.0353°E，海拔 500 m）土壤中的腐木内。该种属第 III 取食群，取食枯死植物、土壤有机质与凋落物，非害虫；此前模式产地为印度尼西亚爪哇岛 Tjibodas，见于孟加拉国、泰国、柬埔寨、越南、马来西亚与中国。",
+     "text_en": "According to Basak et al. (2026), <i>Pericapritermes latignathus</i> is recorded for the first time from India based on two soldiers collected on 28 October 2025 from decayed wood in soil at Dumling near Yingkiong, Upper Siang, Arunachal Pradesh (28.629264°N, 95.0353°E; alt. 500 m). A non-pest Type III feeder consuming dead plant matter, soil organic matter, and leaf litter, its type locality is Tjibodas (Java, Indonesia) and it was previously known from Bangladesh, Thailand, Cambodia, Vietnam, Malaysia, and China.",
+     "text_es": "Según Basak et al. (2026), <i>Pericapritermes latignathus</i> se registra por primera vez en la India a partir de dos soldados recolectados el 28 de octubre de 2025 en madera descompuesta en el suelo en Dumling, cerca de Yingkiong, Upper Siang, Arunachal Pradesh (28.629264°N, 95.0353°E; alt. 500 m). Especie no plaga del grupo trófico III que consume materia vegetal muerta, materia orgánica del suelo y hojarasca; su localidad tipo es Tjibodas (Java, Indonesia) y previamente se conocía en Bangladesh, Tailandia, Camboya, Vietnam, Malasia y China.",
+     "src": [
+      "S0854"
+     ]
+    },
+    {
+     "text": "根据 Basak 等（2026）研究，多毛近扭白蚁（<i>Pericapritermes latignathus</i>）兵蚁触角 14 节（第 3 节略长于第 2 节），左上颚中部强烈扭曲、右上颚呈刀片状；印度标本量度（mm）为：至上颚基部头长 2.50、头最大宽 1.50、左上颚长 1.80、头颚指数 0.72、后颏长 1.85、后颏宽 0.50。其与杜尔加近扭白蚁（<i>Pericapritermes durga</i>）及大近扭白蚁（<i>Pericapritermes tetraphilus</i>）近缘，可通过上唇形态及较高的头颚指数加以区分（后两者头颚指数分别为 0.65–0.68 与 0.55–0.61）。",
+     "text_en": "According to Basak et al. (2026), soldiers of <i>Pericapritermes latignathus</i> have 14-segmented antennae (segment 3 slightly longer than 2), a strongly twisted left mandible, and a blade-like right mandible. Measurements of the Indian material (mm) are: head length to base of mandibles 2.50, maximum head width 1.50, left mandible length 1.80, mandible-head index 0.72, postmentum length 1.85, and postmentum width 0.50. It is close to <i>Pericapritermes durga</i> and <i>Pericapritermes tetraphilus</i>, differing in labrum morphology and a higher mandible-head index (0.65–0.68 and 0.55–0.61, respectively).",
+     "text_es": "Según Basak et al. (2026), los soldados de <i>Pericapritermes latignathus</i> poseen antenas de 14 segmentos (segmento 3 algo más largo que el 2), mandíbula izquierda fuertemente retorcida y mandíbula derecha laminar. Las medidas del material indio (mm) son: longitud cefálica hasta la base mandibular 2.50, anchura máxima cefálica 1.50, longitud mandibular izquierda 1.80, índice mandíbula-cabeza 0.72, longitud del postmentón 1.85 y anchura del postmentón 0.50. Es cercana a <i>Pericapritermes durga</i> y <i>Pericapritermes tetraphilus</i>, difiriendo en la morfología del labro y un mayor índice mandíbula-cabeza (0.65–0.68 y 0.55–0.61, respectivamente).",
+     "src": [
+      "S0854"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0854",
+   "citation": "Basak, J., Roy, M., Das, S., & Rajmohana, K. 2026. First report of three Oriental endemic termite species under Termitidae (Blattodea, Isoptera) from India. Species 27: e28s3307.",
+   "url": ""
+  }
+ ]
+}

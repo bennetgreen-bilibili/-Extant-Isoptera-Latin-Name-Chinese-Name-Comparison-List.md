@@ -1,0 +1,21 @@
+{
+  "zh_name": "杉尾新白蚁",
+  "note": "据 Yashiro (2019)（经由 GBIF/Plazi 10060221）原描述整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0914",
+      "citation": "Yashiro T. 2019. Taxonomic assessment of the termite genus Neotermes in the Ryukyu–Taiwan region. Zootaxa.",
+      "locator": "GBIF 10060221, Imago & Remarks"
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "头囊与前胸背板红褐色，腹背板浅于头；复眼黑色，单眼半透明；翅鳞与骨化脉褐色，余呈褐色半透明。头囊近方形，侧缘向后微宽，Y 缝显著；复眼侧视近圆、紧邻触角基；单眼卵圆、紧邻复眼。触角 17–20 节。前胸背板近矩形，前缘微凹。叠合翅常暗于恒春新白蚁（N. koshunensis）。"
+    },
+    {
+      "label": "兵蚁鉴别",
+      "text": "与近缘种 N. koshunensis 形成复合群，但后颏相对更窄（PmW2/HW = 0.28–0.36，而 N. koshunensis 为 0.38–0.40）；头宽/头长 = 0.65–0.76，触角第 4 节最短。"
+    }
+  ]
+}

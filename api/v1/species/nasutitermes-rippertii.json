@@ -31,7 +31,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes rippertii",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节，第 3 节略短于第 2 节，第 4 节与第 3 节近等长。"
+    ],
+    "color": [
+     "头部栗煤黑色，其余体背锈色、腹面淡黄，腹板两侧锈色，翅浅土黄褐色。"
+    ],
+    "eyes": [
+     "单眼距复眼较近。"
+    ],
+    "fontanelle": [
+     "囟长而窄，前方分叉；"
+    ],
+    "measurements": [
+     "带翅体长 14.5 mm，体长 8.5 mm。"
+    ],
+    "pronotum": [
+     "前胸背板宽比长大 1/3，前部略上翘，后部收窄、角圆，后缘中央微凹；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes rippertii",
+  "source": {
+   "citation": "Filippo Silvestri (1903). Contribuzione alla conoscenza dei termitidi e termitofili dell' America meridionale.",
+   "id": "S0895",
+   "locator": "pp. 81–82, 48. Eutermes Rippertii (Ramb.) Wasm., Imago"
+  },
+  "status": "ok",
+  "zh": "里珀特象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-rippertii/",
  "rank": "species",
  "subspecies": [],

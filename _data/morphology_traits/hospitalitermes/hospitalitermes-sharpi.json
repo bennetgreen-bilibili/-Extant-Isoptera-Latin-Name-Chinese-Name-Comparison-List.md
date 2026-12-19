@@ -1,10 +1,27 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "注：原文扫描层部分头长/头宽数字 OCR 识别不清，未予录用。"
+   ],
+   "measurements": [
+    "兵蚁与指名型 E. umbrinus 极为相似，但体型更小且颜色略浅，体长仅约 3 mm（检索表中触角长 3 mm）。",
+    "注：原文扫描层部分头长/头宽数字 OCR 识别不清，未予录用。"
+   ],
+   "wings": [
+    "原始描述（作 Eutermes umbrinus f. sharpi n. f.）：有翅成虫未知。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "hospitalitermes",
  "latin": "Hospitalitermes sharpi",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren, Nils (1913). Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region.",
+  "id": "S0089",
+  "locator": "S. 207-208 (Schlüssel), S. 211-212 (Eutermes umbrinus f. Sharpi n. f.)"
+ },
+ "status": "ok",
  "zh": "夏普须白蚁"
 }

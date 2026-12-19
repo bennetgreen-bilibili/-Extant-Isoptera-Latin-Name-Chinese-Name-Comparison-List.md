@@ -83,54 +83,44 @@
  "isTypeSpecies": false,
  "latin": "Patawatermes nigripunctatus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
+    "antennae": [
+     "触角浅色，第 3 节小，第 4 节短于第 2 节。"
+    ],
     "color": [
-     "硬化部位深褐，密布数千根微小刚毛。"
+     "蚁后：头深褐色，卵圆形；",
+     "触角浅色，第 3 节小，第 4 节短于第 2 节。"
     ],
     "eyes": [
-     "复眼与单眼大。",
-     "fontanelle 小至中等，位于复眼前缘水平。"
+     "复眼较小（径 0.28 mm），距头下缘不甚近；",
+     "单眼中等大，距复眼约为其自身长度。"
+    ],
+    "fontanelle": [
+     "囟暗于头色，小而易见。"
     ],
     "head": [
-     "头壳具约 100 根稀疏长刚毛。"
+     "囟暗于头色，小而易见。"
     ],
-    "pilosity": [
-     "硬化部位深褐，密布数千根微小刚毛。",
-     "头壳具约 100 根稀疏长刚毛。",
-     "前胸背板伸长，具数十根长刚毛。"
-    ],
-    "pronotum": [
-     "前胸背板伸长，具数十根长刚毛。"
-    ]
-   },
-   "worker": {
     "legs": [
-     "上颚与前胫节形态见原文图 5C、5D。"
-    ],
-    "mandibles": [
-     "上颚与前胫节形态见原文图 5C、5D。"
+     "后足胫节长 1.30 mm。"
     ],
     "measurements": [
-     "中至大型，头宽 0.69–1.1 mm（属级量度）。"
-    ],
-    "pilosity": [
-     "头壳淡黄、圆，散布微小刚毛与约 100 根长刚毛；"
+     "复眼较小（径 0.28 mm），距头下缘不甚近；",
+     "前胸背板近与头同暗，中央具 T 形浅斑，长 0.57–0.58 mm、宽 0.90–1.00 mm。",
+     "头长 1.25–1.33 mm，宽 1.06–1.16 mm；",
+     "蚁后全长 40.00 mm，腹宽 6.00 mm。"
     ]
    }
   },
-  "diagnosis": [
-   "与 Grigiotermes 很相似，但可由工蚁肠瓣 armature 的形状清楚区分；",
-   "此外工蚁 P1 虽膨大，程度不及 Grigiotermes。",
-   "同一批形态标准（体壁、上颚、消化道与肠瓣）也可将本属与其余南美无兵蚁白蚁属区分。"
-  ],
+  "diagnosis": [],
   "genus": "patawatermes",
   "latin": "Patawatermes nigripunctatus",
   "source": {
-   "citation": "Bourguignon T.; Roisin Y. 2016. Towards a revision of the Neotropical soldierless termites (Isoptera: Termitidae): redescription of the genus Grigiotermes Mathews and description of five new genera. Zoological Journal of the Linnean Society 176(1): 15–35. https://doi.org/10.1111/zoj.12305",
-   "id": "S0054",
-   "locator": "Patawatermes Bourguignon & Roisin, gen. nov. (genus treatment, pp. 23–26 per journal pagination; treatment text read from Zenodo deposit)"
+   "citation": "Emerson A. E. 1925. The Termites of Kartabo, Bartica District, British Guiana. Zoologica (New York) 6(4): 291–459.",
+   "id": "S0083",
+   "locator": "pp. 426–427, Anoplotermes (Anoplotermes) nigripunctatus sp. nov."
   },
   "status": "ok",
   "zh": "黑点帕塔瓦白蚁"

@@ -1,0 +1,17 @@
+{
+  "zh_name": "锥鼻棱角白蚁",
+  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 8305247）整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0899",
+      "citation": "Carrijo T. F., Rocha M. M., Cuezzo C. & Cancello E. M. 2011. Key to the soldiers of Angularitermes Emerson with a new species from Brazil. Zootaxa.",
+      "locator": "GBIF 8305247"
+    }
+  ],
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "单型。头囊背视梨形；额管（鼻突）圆锥形，基部微至强缢缩，侧视指向上方；后唇基发达，向上向前突出；上颚刃片退化为显著尖点；上唇宽大于长，前缘圆。触角 14 节，第 1 节最大（至少为第 2 节的 2 倍），第 3 节长于第 2 节。"
+    }
+  ]
+}

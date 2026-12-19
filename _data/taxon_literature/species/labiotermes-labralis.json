@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "肠道共生体的组成",
@@ -38,6 +38,21 @@
      "text_es": "Según Havlíčková et al. (2019), <i>Labiotermes labralis</i>, al igual que otras tres especies de Syntermitinae, utiliza el (3R,6E)-nerolidol como volátil cuticular de la reina relacionado con la fecundidad (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "模式选定、异名与分布",
+   "heading_en": "Type designation, synonymy, and distribution",
+   "heading_es": "Designación de tipo, sinonimia y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson 与 Banks（1965）研究，细唇厚唇白蚁（<i>Labiotermes labralis</i>）的模式产地为秘鲁查基马约（Chaquimayo，13°25′S，70°27′W），由 A. E. Emerson 从 N. Holmgren 采集并定名为旧组合 <i>Cornitermes labralis</i> 的标本中选定 1 头兵蚁为选模、1 头雌性脱翅成虫为形态模（存瑞典斯德哥尔摩自然历史博物馆）。因各产地的变异缺乏地理一致性，该研究将原亚种名 <i>Labiotermes labralis labralis</i> 和 <i>Labiotermes labralis boreus</i> 归为细唇厚唇白蚁（<i>Labiotermes labralis</i>）的异名。该种分布范围涵盖秘鲁、玻利维亚、哥伦比亚、委内瑞拉、巴西亚马孙州与内格罗河流域、英属圭亚那以及特立尼达。",
+     "text_en": "According to Emerson and Banks (1965), the type locality of <i>Labiotermes labralis</i> is Chaquimayo, Peru (13°25′S, 70°27′W), where A. E. Emerson designated a lectotype soldier and a morphotype female dealate from material collected and determined by N. Holmgren as the old combination <i>Cornitermes labralis</i> (deposited at the Naturhistoriska Riksmuseum, Stockholm). Because morphological variation lacked geographic consistency across localities, the study placed the former subspecies <i>Labiotermes labralis labralis</i> and <i>Labiotermes labralis boreus</i> into synonymy with <i>Labiotermes labralis</i>. Examined localities span Peru, Bolivia, Colombia, Venezuela, Amazonas and Rio Negro in Brazil, British Guiana, and Trinidad.",
+     "text_es": "Según Emerson y Banks (1965), la localidad tipo de <i>Labiotermes labralis</i> es Chaquimayo, Perú (13°25′S, 70°27′W), donde A. E. Emerson designó un soldado lectotipo y una hembra desalada morfotipo a partir del material recolectado y determinado por N. Holmgren bajo la combinación antigua <i>Cornitermes labralis</i> (depositado en el Naturhistoriska Riksmuseum de Estocolmo). Dado que la variación no mostró consistencia geográfica, el estudio puso en sinonimia a las antiguas subespecies <i>Labiotermes labralis labralis</i> y <i>Labiotermes labralis boreus</i> con <i>Labiotermes labralis</i>. Su distribución abarca Perú, Bolivia, Colombia, Venezuela, Brasil (Amazonas y río Negro), Guyana Británica y Trinidad.",
+     "src": [
+      "S0668"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -55,6 +70,11 @@
    "id": "S0267",
    "citation": "Vincent Hervé; Brune, A. 2017. The complete mitochondrial genomes of the higher termites Labiotermes labralis and Embiratermes neotenicus (Termitidae: Syntermitinae). Informa UK Limited.",
    "doi": "10.1080/23802359.2017.1289349"
+  },
+  {
+   "id": "S0668",
+   "citation": "Emerson, A. E., & Banks, F. A. 1965. The Neotropical genus Labiotermes (Holmgren): its phylogeny, distribution, and ecology (Isoptera, Termitidae, Nasutitermitinae). American Museum Novitates, 2208: 1–33.",
+   "url": "https://hdl.handle.net/2246/3321"
   }
  ]
 }

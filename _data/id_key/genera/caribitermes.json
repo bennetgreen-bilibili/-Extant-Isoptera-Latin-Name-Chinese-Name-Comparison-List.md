@@ -1,14 +1,19 @@
 {
   "genus_id": "caribitermes",
   "family_id": "termitidae",
+  "subfamily_id": "nasutitermitinae",
   "status": "partial",
   "sources": [
     "S0486"
   ],
   "notes": {
-    "zh-CN": "单型属，头壳触角后微缢",
-    "es": "Género monotípico; cápsula cefálica ligeramente constreñida tras las antenas"
+    "zh-CN": "单型属；头壳触角后微缢；属征基于该性状、成虫上颚与肠解剖。",
+    "en": "Monotypic; head capsule slightly constricted behind antennae; diagnosis based on this character, imago mandibles and gut anatomy.",
+    "es": "Monotípico; cápsula cefálica ligeramente constreñida tras las antenas; diagnosis basada en este rasgo, mandíbulas del alado y anatomía intestinal."
   },
-  "traits": {},
-  "subfamily_id": "nasutitermitinae"
+  "traits": {
+    "s_head_shape": [
+      "constricted_spherical"
+    ]
+  }
 }

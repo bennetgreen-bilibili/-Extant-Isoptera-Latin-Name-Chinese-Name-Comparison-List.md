@@ -1,10 +1,36 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 17 节，第 3 节最小。",
+    "触角基后具黑斑（可能为退化眼）。"
+   ],
+   "color": [
+    "头红黄色，部分标本因保存变深；"
+   ],
+   "labrum": [
+    "上唇不及左上颚齿。"
+   ],
+   "mandibles": [
+    "上唇不及左上颚齿。"
+   ],
+   "measurements": [
+    "量度（mm）：头长 3.21–3.38，头宽 1.48–1.61，前胸背板长 0.58–0.64、宽 1.03–1.09，后足胫节长 1.28，左上颚长 1.28。"
+   ],
+   "pronotum": [
+    "前胸背板前缘凹缺。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes sjostedti",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
+  "id": "S0747",
+  "locator": "p. 462, Termes (Termes) sjostedti Emerson var. evansi"
+ },
+ "status": "ok",
  "zh": "舍斯泰特土白蚁"
 }

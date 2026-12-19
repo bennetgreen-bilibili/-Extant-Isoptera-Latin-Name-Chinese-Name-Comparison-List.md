@@ -1,0 +1,17 @@
+{
+  "note": "Adaptado de la descripción de Fontaine & Roisin (2026), originalmente en inglés; se omiten figuras, material tipo y localidades.",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeza rectangular con bordes posteriores ligeramente redondeados, no muy larga, sedas finas dispersas; color uniforme, de naranja intenso a amarillo según colonia. Proceso frontal relativamente corto (rara vez sobrepasa las genas anteriores), leve abultamiento dorsal y punta elevada; pilosidad más densa en el ápice y lado anterior. Antenas de 14 artejos, más largas que las mandíbulas: 4.º < 3.º < 2.º = 5.º. Labro translúcido terminado en dos puntas laterales muy cortas. Palpos maxilares de 4 artejos. Mandíbulas largas, delgadas, casi simétricas y oscuras; cuarto distal ligeramente ensanchado con punta ganchuda hacia el interior. Postmentón de bordes oscuros, constreñido posteriormente a 2/3–3/4 de su anchura máxima. Pronoto en silla de montar. Abdomen variablemente alargado, tubo digestivo visible por transparencia."
+    },
+    {
+      "label": "Obrero",
+      "text": "Cabeza redondeada dorsalmente, de amarillo oscuro a pálido. Clípeo claramente abultado en vista lateral. Antenas de 14 artejos. Abdomen muy alargado, cutícula transparente. Intestino medio con pequeña bolsa izquierda que forma bucle hacia la derecha; segmento mixto ventral; P1 se ensancha a la izquierda y gira 180° hacia el lado ventral hacia la válvula entérica (P2). Válvula entérica con seis cojinetes alternando mayores (25–30 espinas) y menores (15–20 espinas), espinas con punta oscura esclerotizada. Panza muy ancha, casi la mitad del abdomen ventralmente."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Se distingue fácilmente de otras especies neotropicales de Termes por la válvula entérica única de los obreros, con espinas características terminadas en una punta oscura esclerotizada."
+    }
+  ]
+}

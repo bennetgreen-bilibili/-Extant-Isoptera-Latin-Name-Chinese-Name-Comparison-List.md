@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分布",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分子系统发育地位",
+   "heading_en": "Molecular phylogenetic placement",
+   "heading_es": "Posición filogenética molecular",
+   "paragraphs": [
+    {
+     "text": "根据 Jurado-Vargas 等（2025）研究，基于线粒体 COII 序列的贝叶斯推断与最大似然系统发育分析均显示，双裂白蚁属（<i>Bifiditermes</i>）呈多系性，上木白蚁属（<i>Epicalotermes</i>）嵌套于双裂白蚁属（<i>Bifiditermes</i>）内部，提示二者之间可能需要开展进一步的分类修订与扩大采样。",
+     "text_en": "According to Jurado-Vargas et al. (2025), Bayesian inference and maximum likelihood phylogenetic analyses based on mitochondrial COII sequences recovered <i>Bifiditermes</i> as polyphyletic, with <i>Epicalotermes</i> nested within it, suggesting a need for taxonomic revision and additional sampling.",
+     "text_es": "Según Jurado-Vargas et al. (2025), los análisis filogenéticos de inferencia bayesiana y máxima verosimilitud basados en secuencias mitocondriales COII recuperaron a <i>Bifiditermes</i> como polifilético, con <i>Epicalotermes</i> anidado en su interior, lo que sugiere la necesidad de revisión taxonómica y muestreo adicional.",
+     "src": [
+      "S0697"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0697",
+   "citation": "Jurado-Vargas, C. M. A., Méndez-Montiel, J. T., Cruz-De León, J., García-Díaz, S. E., & Campos-Garcia, H. 2025. Morphological and molecular characterization of Proneotermes tacicuarensis sp. nov.: A new termite from central Mexico. Journal of Entomology and Zoology Studies 13(6): 175–183.",
+   "url": "https://doi.org/10.22271/j.ento.2025.v13.i6c.9646"
   }
  ]
 }

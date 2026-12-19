@@ -2,12 +2,43 @@
   "genus_id": "eburnitermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "unencoded",
-  "sources": [],
+  "status": "partial",
+  "sources": [
+    "S0840"
+  ],
   "notes": {
-    "zh-CN": "站内尚缺属级形态描述，待补录文献后编码。",
-    "en": "Genus-level morphological description pending source curation.",
-    "es": "Descripción morfológica de género pendiente de documentación."
+    "zh-CN": "兵蚁头延长两侧平行，触角 15 节，上颚各具 1 齿；工蚁前胫节强烈加宽，胫距 3:2:2，无混合段，肠瓣强武装。",
+    "en": "Soldier head elongate parallel-sided, 15 antennal segments, 1 tooth per mandible; worker fore tibia strongly widened, spurs 3:2:2, no mixed segment, strongly armed enteric valve.",
+    "es": "Soldado con cabeza alargada de lados paralelos, 15 artejos, 1 diente por mandíbula; obrera con tibia anterior muy ensanchada, espolones 3:2:2, sin segmento mixto, válvula entérica fuertemente armada."
   },
-  "traits": {}
+  "traits": {
+    "w_soldier_caste": [
+      "soldiered"
+    ],
+    "w_fore_tibia": [
+      "strongly_inflated"
+    ],
+    "w_tibial_spurs": [
+      "3_2_2"
+    ],
+    "w_enteric_valve_armature": [
+      "spiny_sclerotized"
+    ],
+    "w_mixed_segment": [
+      "simple_transverse"
+    ],
+    "s_presence": [
+      "present"
+    ],
+    "s_mandible_teeth": [
+      "single_tooth"
+    ],
+    "s_head_shape": [
+      "rectangular_elongate"
+    ],
+    "s_antennal_count": [
+      15,
+      15
+    ]
+  }
 }

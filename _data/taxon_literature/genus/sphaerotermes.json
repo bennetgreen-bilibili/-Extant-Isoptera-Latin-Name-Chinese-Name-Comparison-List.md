@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "埃及巢迹化石与现生巢的比较",
@@ -30,6 +30,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属的建立与属征",
+   "heading_en": "Establishment and diagnosis of the genus",
+   "heading_es": "Establecimiento y diagnosis del género",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1912）研究，圆球白蚁属（<i>Sphaerotermes</i>）系由该研究新建之属，当时基于 Sjöstedt（1911）原置于旧属 <i>Eutermes</i> 的部分类群分出，并仅纳入单一物种圆胸圆球白蚁（<i>Sphaerotermes sphaerothorax</i>），当时置于广义的 Metatermitidae（本站现置于白蚁科（<i>Termitidae</i>）圆球白蚁亚科（<i>Sphaerotermitinae</i>））。",
+     "text_en": "According to Holmgren (1912), <i>Sphaerotermes</i> was established as a new genus separated from part of Sjöstedt's (1911) <i>Eutermes</i>, initially containing a single species, <i>Sphaerotermes sphaerothorax</i>. It was then placed in Metatermitidae (now placed in Termitidae, Sphaerotermitinae on this site).",
+     "text_es": "Según Holmgren (1912), <i>Sphaerotermes</i> fue establecido como un género nuevo separado de parte de <i>Eutermes</i> de Sjöstedt (1911), incluyendo inicialmente una sola especie, <i>Sphaerotermes sphaerothorax</i>. En ese momento se situó en Metatermitidae (actualmente en Termitidae, Sphaerotermitinae en este sitio).",
+     "src": [
+      "S0857"
+     ]
+    },
+    {
+     "text": "根据 Holmgren（1912）研究，圆球白蚁属（<i>Sphaerotermes</i>）有翅成虫当时未知；兵蚁头部呈圆角矩形，长约为宽的 1.2 倍，囟位于头中部，上唇舌状且具明显透明尖端，左上颚基部具 4 个小锯齿及 1 个大基齿，右上颚约中部具一小缺刻，触角 13 节且第 3 节小，前胸背板窄于头部且近扁平、椭圆形，体毛相对浓密，尾须长且腹刺发达；工蚁触角亦为 13 节，第 3 节最小，前胸背板鞍状且前叶短于后叶。",
+     "text_en": "According to Holmgren (1912), the imago of <i>Sphaerotermes</i> was unknown at the time. The soldier has a rectangular head with rounded corners (about 1.2 times as long as wide), a median fontanelle, a tongue-shaped labrum with a distinct hyaline tip, a left mandible with 4 small crenulate teeth and 1 large basal tooth, a right mandible with a small median notch, 13-segmented antennae (third segment small), a relatively flat oval pronotum narrower than the head, dense pilosity, long cerci, and well-developed styli. The worker also has 13-segmented antennae (third segment smallest) and a saddle-shaped pronotum with the anterior lobe shorter than the posterior lobe.",
+     "text_es": "Según Holmgren (1912), el imago de <i>Sphaerotermes</i> era desconocido en ese momento. El soldado presenta una cabeza rectangular con ángulos redondeados (unas 1,2 veces más larga que ancha), fontanela en la mitad de la cabeza, labro linguiforme con punta hialina distinta, mandíbula izquierda con 4 pequeños dientes crenulados y 1 gran diente basal, mandíbula derecha con una pequeña muesca media, antenas de 13 artejos (tercer artejo pequeño), pronoto ovalado y casi plano más estrecho que la cabeza, pilosidad relativamente densa, cercos largos y estilos bien desarrollados. El obrero también posee antenas de 13 artejos (tercero el más pequeño) y pronoto en forma de silla de montar con el lóbulo anterior más corto que el posterior.",
+     "src": [
+      "S0857"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +64,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0857",
+   "citation": "Holmgren, N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar, 48(4): 1–166.",
+   "url": "https://archive.org/details/biostor-184513"
   }
  ],
  "originals": []

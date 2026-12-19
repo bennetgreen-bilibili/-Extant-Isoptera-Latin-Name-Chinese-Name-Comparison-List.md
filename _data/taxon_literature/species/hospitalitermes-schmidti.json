@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种记述与量度",
+   "heading_en": "Original description and measurements",
+   "heading_es": "Descripción original y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Ahmad（1947）研究，施密德须白蚁（<i>Hospitalitermes schmidti</i>）依据 1929 年 6 月 22 日 K. P. Schmidt 在北苏拉威西（north Celebes）Lembeh 岛采集的多头兵蚁和工蚁描述为新种；模式标本存美国自然历史博物馆（Emerson 代管），副模存作者个人及美国国家博物馆。10 头兵蚁量度如下：含额鼻头长 1.62–1.82 mm（均值 1.76 mm），头宽 1.09–1.19 mm（均值 1.15 mm），额鼻长 0.50–0.58 mm（均值 0.55 mm），前胸背板长 0.31–0.36 mm（均值 0.34 mm）、宽 0.63–0.67 mm（均值 0.64 mm）；触角 14 节，第 2 节长度仅为第 3 节的一半，第 3 节略长于第 4 节。",
+     "text_en": "According to Ahmad (1947), <i>Hospitalitermes schmidti</i> was described as a new species from several soldiers and workers collected on Lembeh Island, north Celebes, on 22 June 1929 by K. P. Schmidt; types are deposited in the American Museum of Natural History (in custody of A. E. Emerson) with paratypes in the author's collection and the U.S. National Museum. Measurements of 10 soldiers are: head length including rostrum 1.62–1.82 mm (mean 1.76 mm), head width 1.09–1.19 mm (mean 1.15 mm), rostrum length 0.50–0.58 mm (mean 0.55 mm), pronotum length 0.31–0.36 mm (mean 0.34 mm), and pronotum width 0.63–0.67 mm (mean 0.64 mm). Antennae have 14 articles, the second half as long as the third and the third slightly longer than the fourth.",
+     "text_es": "Según Ahmad (1947), <i>Hospitalitermes schmidti</i> fue descrita como especie nueva a partir de varios soldados y obreros recolectados en la isla Lembeh, norte de Célebes, el 22 de junio de 1929 por K. P. Schmidt; los tipos se depositaron en el American Museum of Natural History (bajo custodia de A. E. Emerson) y los paratipos en la colección del autor y el U.S. National Museum. Las medidas de 10 soldados son: longitud cefálica con rostro 1,62–1,82 mm (media 1,76 mm), ancho cefálico 1,09–1,19 mm (media 1,15 mm), longitud del rostro 0,50–0,58 mm (media 0,55 mm), longitud del pronoto 0,31–0,36 mm (media 0,34 mm) y ancho del pronoto 0,63–0,67 mm (media 0,64 mm). Las antenas constan de 14 artejos, con el segundo la mitad de largo que el tercero y éste ligeramente más largo que el cuarto.",
+     "src": [
+      "S0755"
+     ]
+    },
+    {
+     "text": "根据 Ahmad（1947）研究，施密德须白蚁（<i>Hospitalitermes schmidti</i>）与马来产的红色须白蚁（<i>Hospitalitermes rufus</i>）近缘，可通过较粗的额鼻、触角第 3 节略长于第 4 节（红色须白蚁（<i>Hospitalitermes rufus</i>）中二者等长）以及前胸背板前缘凸度略弱加以区分；与锡兰产的独角须白蚁（<i>Hospitalitermes monoceros</i>）在体色与触角节长比例上亦存在差异。",
+     "text_en": "According to Ahmad (1947), <i>Hospitalitermes schmidti</i> is close to <i>Hospitalitermes rufus</i> from Malay, from which it is distinguished by its thicker rostrum, third antennal article slightly longer than the fourth (equal in <i>Hospitalitermes rufus</i>), and slightly less convex anterior pronotal margin; it also differs from <i>Hospitalitermes monoceros</i> from Ceylon in coloration and antennal article lengths.",
+     "text_es": "Según Ahmad (1947), <i>Hospitalitermes schmidti</i> es próxima a <i>Hospitalitermes rufus</i> de Malasia, de la que se distingue por su rostro más grueso, el tercer artejo antenal ligeramente más largo que el cuarto (iguales en <i>Hospitalitermes rufus</i>) y el margen anterior del pronoto algo menos convexo; también difiere de <i>Hospitalitermes monoceros</i> de Ceilán en coloración y longitud de los artejos antenales.",
+     "src": [
+      "S0755"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0755",
+   "citation": "Ahmad, M. 1947. New termites from the Indo-Malayan and Papuan regions. American Museum Novitates, 1342: 1–6.",
+   "url": "https://archive.org/details/dli.ernet.28272"
+  }
+ ]
+}

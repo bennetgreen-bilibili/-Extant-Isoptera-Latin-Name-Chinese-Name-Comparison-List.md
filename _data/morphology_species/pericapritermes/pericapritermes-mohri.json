@@ -1,0 +1,17 @@
+{
+  "zh_name": "莫尔近扭白蚁",
+  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
+  "sources": [
+    {
+      "id": "S0879",
+      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+      "locator": "Pericapritermes mohri (Kemner) (key to imagoes)"
+    }
+  ],
+  "sections": [
+    {
+      "label": "鉴别特征（有翅成虫）",
+      "text": "后唇基后缘微凸；囟延伸超过复眼后缘水平；头在触角后近平行；单眼距复眼等于其短径。量度（据 Kemner 1934，mm）：头长 1.41–1.45，头宽 1.13–1.16，前胸背板长 0.56、宽 0.88–0.92，前翅连鳞 11.00。"
+    }
+  ]
+}

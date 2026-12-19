@@ -1,10 +1,34 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "measurements": [
+    "量度（mm）：连翅长 7.00，无翅 5.00–5.25，至唇端头长 1.06，至唇基额缝头长 0.84，头宽 0.93–0.97，前胸背板长 0.51、宽 0.84–0.94，前翅长 5.40、宽 1.32。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 10 或 11 节。"
+   ],
+   "color": [
+    "头深栗色，上颚深锈色；"
+   ],
+   "measurements": [
+    "量度（mm）：总长 4.90–6.40，至颚端头长 2.22–2.45，至唇基缝头长 1.64–1.83，头宽 0.93–1.13，前胸背板长 0.51–0.55、宽 0.91–1.10。"
+   ],
+   "pronotum": [
+    "前胸背板短宽，仅略窄于头，前缘宽凹，后缘微波状。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "glyptotermes",
  "latin": "Glyptotermes taveuniensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Melbourne: Council for Scientific and Industrial Research.",
+  "id": "S0114",
+  "locator": "Calotermes taveuniensis Hill, part-001.txt"
+ },
+ "status": "ok",
  "zh": "塔韦乌尼树白蚁"
 }

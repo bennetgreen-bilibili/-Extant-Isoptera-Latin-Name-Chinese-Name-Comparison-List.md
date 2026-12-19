@@ -1,0 +1,33 @@
+{
+  "genus_id": "apsenterotermes",
+  "family_id": "termitidae",
+  "subfamily_id": "termitinae",
+  "status": "partial",
+  "sources": [
+    "S0080"
+  ],
+  "notes": {
+    "zh-CN": "兵蚁额突发达，侧瘤有或无，上唇小具短钝尖，触角 14（偶 13）节，胫距 2:2:2；P1 管状极长。",
+    "en": "Soldier frontal process prominent, lateral tubercles present or absent, labrum small with short blunt tip, 14 (rarely 13) antennal segments, spurs 2:2:2; P1 tubular and very long.",
+    "es": "Soldado con proceso frontal prominente, tubérculos laterales presentes o ausentes, labro pequeño con punta corta roma, 14 (raramente 13) artejos, espolones 2:2:2; P1 tubular muy largo."
+  },
+  "traits": {
+    "s_frontal": [
+      "prominent"
+    ],
+    "s_lateral_tubercles": [
+      "present",
+      "absent"
+    ],
+    "s_labrum": [
+      "small_short_tip"
+    ],
+    "s_antennal_count": [
+      13,
+      14
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ]
+  }
+}

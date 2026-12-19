@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "肠道鞭毛虫组合",
@@ -91,6 +91,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "正模兵蚁描述与量度",
+   "heading_en": "Holotype soldier description and measurements",
+   "heading_es": "Descripción y mediciones del soldado holotipo",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1950）研究，眼显舌白蚁（<i>Glossotermes oculatus</i>）系依据 1 头兵蚁（正模，存美国自然历史博物馆）描述，采自英属圭亚那阿卡里山脉上新河支流伊塔布溪（Itabu Creek，1°42′N，57°55′W，近巴西边境），海拔约 2000 英尺雨林，E. R. Blake（编号 1）于 1938 年 10 月采集。该兵蚁触角 13 节，触角窝后方具明显眼斑，上唇极宽且端部具透明薄唇，左上颚基部具大槽以承接右上颚齿状突起，胫节距式为 2:2:2。量度（单位：mm）：至上颚侧基头长 1.56，头高 0.82，头宽 1.10，上唇宽 0.57，左颚长 1.09，前胸背板宽 0.78，后胫长 1.09。",
+     "text_en": "According to Emerson (1950), <i>Glossotermes oculatus</i> was described from a single holotype soldier (deposited in the American Museum of Natural History) collected at Itabu Creek (1°42′N, 57°55′W), a tributary of the upper New River in the Acary Mountains, British Guiana near the Brazilian border, by E. R. Blake (No. 1) in October 1938 in rainforest at about 2000 feet elevation. The soldier has 13-segmented antennae, a distinct eye spot behind each antennal socket, a very wide labrum with a thin hyaline lip at the tip, a large basal groove on the left mandible receiving a tooth-like projection of the right mandible, and a 2:2:2 tibial spur formula. Measurements (in mm) are: head length to side base of mandibles 1.56, head height 0.82, head width 1.10, labrum width 0.57, left mandible length 1.09, pronotum width 0.78, and hind tibia length 1.09.",
+     "text_es": "Según Emerson (1950), <i>Glossotermes oculatus</i> se describió a partir de un único soldado holotipo (depositado en el American Museum of Natural History) recolectado en Itabu Creek (1°42′N, 57°55′W), afluente del alto río New en los montes Acary, Guyana Británica, cerca de la frontera con Brasil, por E. R. Blake (n.º 1) en octubre de 1938 en selva lluviosa a unos 2000 pies de altitud. El soldado presenta antenas de 13 artejos, mancha ocular definida detrás de cada fosa antenal, labro muy ancho con borde hialino delgado, un surco basal grande en la mandíbula izquierda que aloja la proyección dentiforme de la derecha y fórmula tibial 2:2:2. Las mediciones (en mm) son: longitud cefálica hasta la base lateral de las mandíbulas 1,56; altura cefálica 0,82; ancho cefálico 1,10; ancho del labro 0,57; longitud mandibular izquierda 1,09; ancho del pronoto 0,78; y longitud de la tibia posterior 1,09.",
+     "src": [
+      "S0669"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -112,6 +127,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0669",
+   "citation": "Emerson, A. E. 1950. Five new genera of termites from South America and Madagascar (Isoptera, Rhinotermitidae, Termitidae). American Museum Novitates, 1444: 1–15.",
+   "url": "https://hdl.handle.net/2246/4329"
   }
  ],
  "originals": []

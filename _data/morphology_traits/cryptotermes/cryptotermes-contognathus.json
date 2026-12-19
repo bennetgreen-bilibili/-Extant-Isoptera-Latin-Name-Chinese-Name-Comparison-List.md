@@ -1,10 +1,20 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "mandibles": [
+    "上颚极短，几乎不超出额面或额角（显著短于 C. cubicoceps）；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "cryptotermes",
  "latin": "Cryptotermes contognathus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Scheffrahn, Rudolf H. (2024). Cryptotermes cubicoceps (Emerson, 1925) (Isoptera: Kalotermitidae), redescription of a lost Guyanese termite.",
+  "id": "S0924",
+  "locator": "p. 124 (Diagnosis / Comparison)"
+ },
+ "status": "ok",
  "zh": "短颚堆砂白蚁"
 }

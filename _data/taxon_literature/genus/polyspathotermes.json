@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属的建立与特征",
+   "heading_en": "Establishment and diagnosis of the genus",
+   "heading_es": "Establecimiento y diagnosis del género",
+   "paragraphs": [
+    {
+     "text": "根据 Hellemans 等（2021）研究，多铲白蚁属（<i>Polyspathotermes</i>）为 Josens 与 Deligne 建立的新属，对应广义方白蚁属（<i>Cubitermes</i>）拆分后的支系 IV，以沟额多铲白蚁（<i>Polyspathotermes sulcifrons</i>）为模式种，共收 8 种，包括加丹加多铲白蚁（<i>Polyspathotermes katangensis</i>）、愉悦多铲白蚁（<i>Polyspathotermes oblectatus</i>）、布盖塞拉多铲白蚁（<i>Polyspathotermes bugeserae</i>）和显赫多铲白蚁（<i>Polyspathotermes inclitus</i>）等。其属名意指“多铲”，工蚁肠瓣武装具有独立于净白蚁属（<i>Nitiditermes</i>）演化而来的 3 枚（PC3–5，<i>oblectatus</i> 模式，双侧对称）或全部 6 枚主垫均具（<i>sulcifrons</i> 模式，六辐射对称）骨化铲状突。",
+     "text_en": "According to Hellemans et al. (2021), <i>Polyspathotermes</i> is a new genus established by Josens and Deligne corresponding to clade IV of the former <i>Cubitermes</i> sensu lato. Its type species is <i>Polyspathotermes sulcifrons</i>, and it comprises eight species including <i>Polyspathotermes katangensis</i>, <i>Polyspathotermes oblectatus</i>, <i>Polyspathotermes bugeserae</i>, and <i>Polyspathotermes inclitus</i>. Named for its multiple spatulae, worker enteric valve armatures evolved sclerotized spatulae independently from <i>Nitiditermes</i>, bearing either three spatulae on PC3–5 (bilateral <i>oblectatus</i> pattern) or six spatulae across all primary cushions (hexaradial <i>sulcifrons</i> pattern).",
+     "text_es": "Según Hellemans et al. (2021), <i>Polyspathotermes</i> es un nuevo género establecido por Josens y Deligne que corresponde al clado IV del antiguo <i>Cubitermes</i> sensu lato. Su especie tipo es <i>Polyspathotermes sulcifrons</i> y comprende ocho especies, entre ellas <i>Polyspathotermes katangensis</i>, <i>Polyspathotermes oblectatus</i>, <i>Polyspathotermes bugeserae</i> y <i>Polyspathotermes inclitus</i>. Su nombre alude a las múltiples espátulas: la armadura de la válvula entérica de las obreras desarrolló espátulas esclerotizadas de forma independiente respecto a <i>Nitiditermes</i>, con tres espátulas en PC3–5 (patrón bilateral <i>oblectatus</i>) o seis espátulas en todos los cojinetes primarios (patrón hexarradial <i>sulcifrons</i>).",
+     "src": [
+      "S0073"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0073",
+   "citation": "Hellemans, S., Deligne, J., Roisin, Y., & Josens, G. 2021. Phylogeny and revision of the ‘Cubitermes complex’ termites (Termitidae: Cubitermitinae). Systematic Entomology 46: 224–238.",
+   "url": "https://doi.org/10.1111/syen.12458"
+  }
+ ]
+}

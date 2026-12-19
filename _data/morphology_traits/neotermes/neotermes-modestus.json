@@ -1,10 +1,61 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "蚁王：全身黄褐色，复眼黑色；"
+   ],
+   "head": [
+    "头长略大于宽；"
+   ],
+   "legs": [
+    "胫节具 3 枚粗壮带齿端距；"
+   ],
+   "measurements": [
+    "头长略大于宽；",
+    "体长 8 mm，头长 1.7 mm、宽 1.5 mm；",
+    "前胸背板长 0.9 mm、宽 1.9 mm。"
+   ],
+   "pilosity": [
+    "体被疏短刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板宽略逾长的 2 倍，梯形，前、后角均圆，前缘中央略凹。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 2 节短于第 3 节，第 4、5 节等长。"
+   ],
+   "color": [
+    "头砖红色（前部尤深），上颚黑色，胸部黄褐，腹背污黄褐、腹面榛色。"
+   ],
+   "eyes": [
+    "复眼小而黑。"
+   ],
+   "head": [
+    "头矩形，后角圆，唇基微凹。"
+   ],
+   "mandibles": [
+    "上颚长而粗壮，末端尖而弯曲；",
+    "右上颚具 2 齿，左上颚具 3 小齿（下齿远离上方两齿）。"
+   ],
+   "measurements": [
+    "体长 9.2 mm，头宽 2 mm，上颚长 1.8 mm，触角长 1 mm。"
+   ],
+   "pronotum": [
+    "前胸背板几乎不宽于头，宽略逾长的 2 倍。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "neotermes",
  "latin": "Neotermes modestus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Silvestri F. 1903. Contribuzione alla conoscenza dei termitidi e termitofili dell'America meridionale. Redia 1: 1–234.",
+  "id": "S0895",
+  "locator": "pp. 22–23, Calotermes modestus"
+ },
+ "status": "ok",
  "zh": "适度新白蚁"
 }

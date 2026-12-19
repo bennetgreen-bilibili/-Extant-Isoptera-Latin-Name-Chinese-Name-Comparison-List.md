@@ -31,7 +31,32 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes silvestrii",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "eyes": [
+     "单眼与复眼之间的距离长于单眼长径。"
+    ],
+    "measurements": [
+     "头宽 2.76 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前叶全缘。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes silvestrii",
+  "source": {
+   "citation": "Sjöstedt Y. 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53–55.",
+   "id": "S0516",
+   "locator": "p. 53, Odontotermes Silvestrii n. sp."
+  },
+  "status": "ok",
+  "zh": "西尔韦斯特里土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-silvestrii/",
  "rank": "species",
  "subspecies": [],

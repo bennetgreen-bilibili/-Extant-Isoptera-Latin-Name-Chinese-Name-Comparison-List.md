@@ -1,10 +1,19 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "腹部后部黄色至褐黄色；",
+  "头深褐色，无基部隆起，背面轮廓强凹陷；",
+  "触角均匀褐色，第 3 节仅略长于第 4 节。",
+  "量度（据 Holmgren 1913，mm）：连鼻头长 1.74–1.98，无鼻头长 1.10，头宽 1.09–1.22，前胸背板长 0.36–0.39、宽 0.59–0.72。"
+ ],
  "genus": "hospitalitermes",
  "latin": "Hospitalitermes medioflavus",
- "source": {},
+ "source": {
+  "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
+  "id": "S0879",
+  "locator": "Hospitalitermes medioflavus (Holmgren) (key to soldiers)"
+ },
  "status": "no_source",
  "zh": "中黄须白蚁"
 }

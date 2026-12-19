@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "日本种类的表皮碳氢化合物与异名整理",
@@ -83,6 +83,67 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "模式种指定与分类特征",
+   "heading_en": "Type Species Designation and Diagnostic Features",
+   "heading_es": "Designación de la especie tipo y rasgos diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1961）研究，树白蚁属（<i>Glyptotermes</i>）由 Froggatt 于 1896 年建立，但 Holmgren（1911）曾将并非 Froggatt 原文列举的 <i>Glyptotermes borneensis</i> 指定为模式种；依据动物命名法规（第 30e 条），该指定无效，最终由 Snyder（1949）从原始包含种中选定具瘤树白蚁（<i>Glyptotermes tuberculatus</i>）作为树白蚁属（<i>Glyptotermes</i>）的模式种。",
+     "text_en": "According to Krishna (1961), the genus <i>Glyptotermes</i> was established by Froggatt in 1896, and Holmgren (1911) later designated <i>Glyptotermes borneensis</i> as its type species even though it was not included among the species originally listed by Froggatt. Under Article 30e of the Rules of Zoological Nomenclature, that designation was invalid, and Snyder (1949) subsequently selected <i>Glyptotermes tuberculatus</i> as the valid type species.",
+     "text_es": "Según Krishna (1961), el género <i>Glyptotermes</i> fue establecido por Froggatt en 1896, y Holmgren (1911) designó posteriormente a <i>Glyptotermes borneensis</i> como especie tipo aunque no figuraba entre las especies incluidas originalmente por Froggatt. Conforme al Artículo 30e de las Reglas de Nomenclatura Zoológica, dicha designación no era válida, y Snyder (1949) seleccionó posteriormente a <i>Glyptotermes tuberculatus</i> como especie tipo válida.",
+     "src": [
+      "S0021"
+     ]
+    },
+    {
+     "text": "根据 Krishna（1961）研究，树白蚁属（<i>Glyptotermes</i>）有翅成虫体色红褐至深褐，眼径 0.29–0.48 mm，多数种类单眼与复眼接触，触角 11–17 节；前翅径分脉不分枝。该属分布于澳新界（澳大利亚、新西兰）、巴布亚界（安汶、斐济群岛、新不列颠、萨摩亚）、东洋界（婆罗洲、锡兰、台湾、印度、日本、爪哇、马六甲、菲律宾、苏门答腊）、埃塞俄比亚界（非洲）、马达加斯加界（塞舌尔）及新热带界（中南美洲、西印度群岛、波多黎各），地质分布为渐新世至现代。",
+     "text_en": "According to Krishna (1961), imagoes of <i>Glyptotermes</i> are reddish brown to dark brown, with eye diameter 0.29–0.48 mm, ocelli touching the eyes in most species, 11–17 antennal articles, and an unbranched forewing radial sector. The genus is recorded from the Australian, Papuan, Indo-Malayan (including Borneo, Ceylon, Taiwan, India, Japan, Java, Malacca, the Philippines, and Sumatra), Ethiopian, Malagasy (Seychelles), and Neotropical regions, with a geological range from the Oligocene to the Recent.",
+     "text_es": "Según Krishna (1961), los imagos de <i>Glyptotermes</i> son de color pardo rojizo a pardo oscuro, con un diámetro ocular de 0,29–0,48 mm, ocelos en contacto con los ojos en la mayoría de las especies, antenas de 11–17 artejos y el sector radial del ala anterior sin ramificar. El género se registra en las regiones Australiana, Papuana, Indomalaya (incluyendo Borneo, Ceilán, Taiwán, India, Japón, Java, Malaca, Filipinas y Sumatra), Etiópica, Malgache (Seychelles) y Neotropical, con un rango geológico desde el Oligoceno hasta la actualidad.",
+     "src": [
+      "S0021"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "印度区修订与世界分布格局",
+   "heading_en": "Indian-region revision and global distribution",
+   "heading_es": "Revisión de la región india y distribución mundial",
+   "paragraphs": [
+    {
+     "text": "根据 Chhotani（1975）研究，树白蚁属（<i>Glyptotermes</i>）在世界范围内共统计 73 个现生种及 1 个化石种，其中现生种分布于新热带区 25 种（34.2%）、印马区 23 种（31.5%）、埃塞俄比亚区 11 种（15.1%）、巴布亚区 8 种（11.0%）、澳大利亚区 5 种（6.8%）和马达加斯加区 1 种（1.4%）。该研究同意 Snyder（1949）、Roonwal 与 Sen-Sarma（1960）以及 Krishna（1961）的处理，不承认原亚属名 <i>Lobitermes</i> 为独立属。",
+     "text_en": "According to Chhotani (1975), <i>Glyptotermes</i> comprised 73 living species and one fossil species worldwide, with living species distributed across the Neotropical (25 species, 34.2%), Indo-Malayan (23, 31.5%), Ethiopian (11, 15.1%), Papuan (8, 11.0%), Australian (5, 6.8%), and Malagasy (1, 1.4%) regions. Agreeing with Snyder (1949), Roonwal and Sen-Sarma (1960), and Krishna (1961), the author did not recognize the former subgenus <i>Lobitermes</i> as a full genus.",
+     "text_es": "Según Chhotani (1975), <i>Glyptotermes</i> comprendía 73 especies vivas y una fósil en todo el mundo, con especies vivas distribuidas en las regiones neotropical (25 especies, 34,2%), indomalaya (23, 31,5%), etiópica (11, 15,1%), papú (8, 11,0%), australiana (5, 6,8%) y malgache (1,4%). Coincidiendo con Snyder (1949), Roonwal y Sen-Sarma (1960) y Krishna (1961), el autor no reconoció el antiguo subgénero <i>Lobitermes</i> como género independiente.",
+     "src": [
+      "S0699"
+     ]
+    },
+    {
+     "text": "根据 Chhotani（1975）研究，印度亚区（印度、锡兰、缅甸、巴基斯坦）共记录树白蚁属（<i>Glyptotermes</i>）6 种，缅甸与巴基斯坦尚无记录：印度大陆分布阿尔莫拉树白蚁（<i>Glyptotermes almorensis</i>）、古尔格树白蚁（<i>Glyptotermes coorgensis</i>）和 <i>Glyptotermes nigrifrons</i>（Mathur 与 Sen-Sarma，1960）；锡兰（斯里兰卡）分布锡兰树白蚁（<i>Glyptotermes ceylonicus</i>）、延伸树白蚁（<i>Glyptotermes dilatatus</i>）和较小树白蚁（<i>Glyptotermes minutus</i>）。该研究还首次描述了古尔格树白蚁（<i>Glyptotermes coorgensis</i>）的有翅成虫。",
+     "text_en": "According to Chhotani (1975), six species of <i>Glyptotermes</i> were known from the Indian region (India, Ceylon, Burma, and Pakistan), with no records from Burma or Pakistan: <i>Glyptotermes almorensis</i>, <i>Glyptotermes coorgensis</i>, and <i>Glyptotermes nigrifrons</i> (Mathur and Sen-Sarma, 1960) on the Indian mainland, and <i>Glyptotermes ceylonicus</i>, <i>Glyptotermes dilatatus</i>, and <i>Glyptotermes minutus</i> confined to Ceylon (Sri Lanka). The study also described the imago of <i>Glyptotermes coorgensis</i> for the first time.",
+     "text_es": "Según Chhotani (1975), se conocían seis especies de <i>Glyptotermes</i> en la región india (India, Ceilán, Birmania y Pakistán), sin registros en Birmania ni Pakistán: <i>Glyptotermes almorensis</i>, <i>Glyptotermes coorgensis</i> y <i>Glyptotermes nigrifrons</i> (Mathur y Sen-Sarma, 1960) en la India continental, y <i>Glyptotermes ceylonicus</i>, <i>Glyptotermes dilatatus</i> y <i>Glyptotermes minutus</i> restringidas a Ceilán (Sri Lanka). El estudio también describió por primera vez el imago de <i>Glyptotermes coorgensis</i>.",
+     "src": [
+      "S0699"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "地理分布与属级特征",
+   "heading_en": "Geographic distribution and generic characters",
+   "heading_es": "Distribución geográfica y caracteres genéricos",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna 和 Emerson（1962）研究，木白蚁科（Kalotermitidae）的树白蚁属（<i>Glyptotermes</i>）为局限于全球热带地区的古老类群；该研究记述了来自巴布亚、东洋、埃塞俄比亚和新热带界的 20 个新种及 1 个新发现的有翅成虫品级，并统计当时已知物种的动物地理区分布为：澳大利亚界 5 种、巴布亚界 8 种、东洋界 21 种、埃塞俄比亚界 12 种、马达加斯加界 2 种、新热带界 25 种。作者同时归纳了属级有翅成虫共性特征：翅膜具细小瘤状色素突且除前缘外无毛、所有主要翅脉自翅缝独立发出、胫节距 3:3:3、始终具中垫。",
+     "text_en": "According to Krishna and Emerson (1962), the genus <i>Glyptotermes</i> (Kalotermitidae) is an ancient taxon confined to tropical regions worldwide. The authors described 20 new species and one new imago caste from the Papuan, Oriental, Ethiopian, and Neotropical regions, summarizing the known species counts at the time as 5 Australian, 8 Papuan, 21 Oriental, 12 Ethiopian, 2 Malagasy, and 25 Neotropical. They also documented generic imago characters: wing membrane with small pigmented nodules and hairless except along the costal border, all major forewing veins arising independently at the wing suture, tibial spurs 3:3:3, and arolium always present.",
+     "text_es": "Según Krishna y Emerson (1962), el género <i>Glyptotermes</i> (Kalotermitidae) es un grupo antiguo restringido a las regiones tropicales del mundo. Los autores describieron 20 especies nuevas y una nueva casta de imago de las regiones Papúa, Oriental, Etiópica y Neotropical, registrando la distribución conocida en ese momento como: 5 especies australianas, 8 papúes, 21 orientales, 12 etiópicas, 2 malgaches y 25 neotropicales. Asimismo detallaron caracteres genéricos del imago: membrana alar con pequeños nódulos pigmentados y sin pelos salvo en el margen costal, venas principales del ala anterior surgiendo independientemente en la sutura alar, espolones tibiales 3:3:3 y arolio siempre presente.",
+     "src": [
+      "S0133"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -104,6 +165,21 @@
    "id": "S0530",
    "citation": "Emerson, A. E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6: 291–459.",
    "url": "https://archive.org/details/zoologica-nyzs_1925_6_4"
+  },
+  {
+   "id": "S0021",
+   "citation": "Krishna, K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122(4): 303–408.",
+   "url": "https://digitallibrary.amnh.org/server/api/core/bitstreams/10527e9f-b713-405d-8c02-834dc641dfbb/content"
+  },
+  {
+   "id": "S0699",
+   "citation": "Chhotani, O. B. 1975. Revision of the genus Glyptotermes Froggatt (Kalotermitidae, Isoptera, Insecta) from the Indian region. Records of the Zoological Survey of India, 68: 109–159.",
+   "url": "https://archive.org/details/rzsi-161436-111216"
+  },
+  {
+   "id": "S0133",
+   "citation": "Krishna, K., Emerson, A. E. 1962. New species of the genus Glyptotermes Froggatt from the Papuan, Oriental, Ethiopian, and Neotropical regions (Isoptera, Kalotermitidae). American Museum Novitates, 2089.",
+   "url": "https://archive.org/details/newspeciesgenus2089kris"
   }
  ]
 }

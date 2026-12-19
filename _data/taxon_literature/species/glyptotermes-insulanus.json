@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "形态比较记录",
+   "heading_en": "Comparative morphological notes",
+   "heading_es": "Notas morfológicas comparativas",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna 和 Emerson（1962）研究，与稍长树白蚁（<i>Glyptotermes longuisculus</i>）相比，岛栖树白蚁（<i>Glyptotermes insulanus</i>）整体体型更大；其有翅成虫触角 12 节、前翅较短且较窄、单眼较大、前胸背板前侧角较窄；兵蚁额部更陡峭、上颚更粗壮，左上颚第 2 缘齿后缘与第 3 缘齿前缘构成凹形切缘，前胸背板前侧角亦较窄。",
+     "text_en": "According to Krishna and Emerson (1962), compared with <i>Glyptotermes longuisculus</i>, <i>Glyptotermes insulanus</i> is larger throughout; its imago has 12-article antennae, shorter and narrower forewings, larger ocelli, and narrower anterolateral pronotal corners, while its soldier has a steeper forehead, more robust mandibles, a concave cutting edge formed by the posterior margin of the second and anterior margin of the third left marginal teeth, and narrower anterolateral pronotal corners.",
+     "text_es": "Según Krishna y Emerson (1962), en comparación con <i>Glyptotermes longuisculus</i>, <i>Glyptotermes insulanus</i> es mayor en todas sus dimensiones; su imago posee antenas de 12 artejos, alas anteriores más cortas y estrechas, ocelos mayores y ángulos anterolaterales del pronoto más estrechos, mientras que su soldado muestra frente más empinada, mandíbulas más robustas, un borde cortante cóncavo entre el segundo y tercer diente marginal izquierdo y ángulos anterolaterales del pronoto más estrechos.",
+     "src": [
+      "S0133"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0133",
+   "citation": "Krishna, K., Emerson, A. E. 1962. New species of the genus Glyptotermes Froggatt from the Papuan, Oriental, Ethiopian, and Neotropical regions (Isoptera, Kalotermitidae). American Museum Novitates, 2089.",
+   "url": "https://archive.org/details/newspeciesgenus2089kris"
+  }
+ ]
+}

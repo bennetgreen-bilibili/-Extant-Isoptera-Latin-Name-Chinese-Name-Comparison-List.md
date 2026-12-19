@@ -2,12 +2,34 @@
   "genus_id": "apolemotermes",
   "family_id": "termitidae",
   "subfamily_id": "apicotermitinae",
-  "status": "unencoded",
-  "sources": [],
+  "status": "partial",
+  "sources": [
+    "S0393"
+  ],
   "notes": {
-    "zh-CN": "站内尚缺属级形态描述，待补录文献后编码。",
-    "en": "Genus-level morphological description pending source curation.",
-    "es": "Descripción morfológica de género pendiente de documentación."
+    "zh-CN": "无兵蚁；工蚁前足胫节强烈膨大（长/宽<3），胫距 2:2:2，触角 14 节，具较长 mixed segment。",
+    "en": "Soldierless; worker fore tibia strongly inflated (L/W <3), spurs 2:2:2, 14 antennal segments, relatively long mixed segment.",
+    "es": "Sin soldados; tibia anterior de la obrera fuertemente engrosada (L/A <3), espolones 2:2:2, 14 artejos antenales, segmento mixto relativamente largo."
   },
-  "traits": {}
+  "traits": {
+    "w_soldier_caste": [
+      "soldierless"
+    ],
+    "w_fore_tibia": [
+      "strongly_inflated"
+    ],
+    "w_tibial_spurs": [
+      "2_2_2"
+    ],
+    "w_mixed_segment": [
+      "mixed_or_overlapping"
+    ],
+    "w_antennal_count": [
+      14,
+      14
+    ],
+    "s_presence": [
+      "absent"
+    ]
+  }
 }

@@ -1,14 +1,48 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 3 节最短。"
+   ],
+   "color": [
+    "囟白色、水滴形、前端尖。",
+    "头、胸、体与翅褐色；"
+   ],
+   "eyes": [
+    "复眼小而卵圆（最大径 0.18–0.20 mm），距头腹缘小于其径之半；",
+    "单眼小而短卵圆，距复眼至少为其长径。"
+   ],
+   "fontanelle": [
+    "囟白色、水滴形、前端尖。"
+   ],
+   "measurements": [
+    "复眼小而卵圆（最大径 0.18–0.20 mm），距头腹缘小于其径之半；",
+    "前胸背板近方形，前缘近直或微凹，窄于头宽（长 0.45–0.48 mm，宽 0.75–0.82 mm）。",
+    "头长 0.58–0.75 mm、宽 0.93–1.00 mm，后足胫节长 1.00–1.10 mm。"
+   ],
+   "wings": [
+    "头、胸、体与翅褐色；"
+   ]
+  },
   "soldier": {
+   "antennae": [
+    "触角 14 节。"
+   ],
    "head": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "头近矩形，两侧向前微收，顶面侧视凸；"
+   ],
+   "labrum": [
+    "上唇圆而端略成角；"
    ],
    "mandibles": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "上颚内拱呈连续弧线钩状，缘齿显著并略向后指。"
+   ],
+   "postmentum": [
+    "后颏延长、侧缘波状。"
+   ],
+   "pronotum": [
+    "前胸背板前、后缘均圆。"
    ]
   }
  },
@@ -16,9 +50,9 @@
  "genus": "amitermes",
  "latin": "Amitermes bandeirai",
  "source": {
-  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-  "id": "S0101",
-  "locator": "couplets 23 & 25, pp. 10–11"
+  "citation": "Rocha M. M. & Cancello E. M. 2020. Comparative anatomy of the gut of the South American species of Amitermes. Zootaxa.",
+  "id": "S0898",
+  "locator": "GBIF 10783254, Imago & Soldier"
  },
  "status": "ok",
  "zh": "班代拉弓白蚁"

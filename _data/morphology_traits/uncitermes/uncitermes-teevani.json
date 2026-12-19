@@ -1,35 +1,46 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
+  "alate": {
    "antennae": [
-    "触角 15 节；"
+    "触角 16 节，第 2、3、4 节近等长。"
    ],
-   "labrum": [
-    "上唇圆，前缘透明而无明显的尖；"
+   "color": [
+    "头深褐色，卵圆形，疏生刚毛。",
+    "后唇基黄褐色，无中线；"
    ],
-   "postmentum": [
-    "后颏近长方形。"
-   ]
-  },
-  "worker": {
-   "antennae": [
-    "触角 15 节。"
+   "eyes": [
+    "复眼大而突出（径 0.65–0.67 mm），近头下缘；",
+    "单眼大，卵圆，长 0.26 mm，距复眼约为其长。",
+    "囟明显，小于单眼。"
    ],
    "fontanelle": [
-    "囟椭圆、不明显；"
+    "囟明显，小于单眼。"
+   ],
+   "measurements": [
+    "复眼大而突出（径 0.65–0.67 mm），近头下缘；",
+    "前胸背板褐色、浅于头，中央具 Y 形浅点列，长 0.80 mm、宽 1.51–1.64 mm。",
+    "翅透明略带黄，前翅长 14.10 mm，宽 4.00 mm。",
+    "连翅长 18.00–19.00 mm，去翅长 9.00–10.00 mm，头长 1.93–2.09 mm、宽 1.86–1.99 mm，后足胫节长 2.35 mm。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 15 节，第 4 节长于第 3 节，第 2 节等于第 4 节。"
+   ],
+   "color": [
+    "头黄褐色，大型，背缘近直，疏生毛。",
+    "上颚深红褐色，强弯曲，每颚中部附近具一显著大三角齿。"
    ]
   }
  },
- "diagnosis": [
-  "兵蚁上颚钩状，前、中、后胸背板边缘无一行短粗刺，前足基节无龙骨状突起与粗刚毛，可据此与 Armitermes 区分。"
- ],
+ "diagnosis": [],
  "genus": "uncitermes",
  "latin": "Uncitermes teevani",
  "source": {
-  "citation": "Rocha, M. M.; Cancello, E. M.; Carrijo, T. F. 2012. Neotropical termites: revision of Armitermes Wasmann (Isoptera, Termitidae, Syntermitinae) and phylogeny of the Syntermitinae. Systematic Entomology 37(4): 793–827. DOI: 10.1111/j.1365-3113.2012.00645.x",
-  "id": "S0072",
-  "locator": "p. 821，「Soldier」段；p. 821，「Worker」段；p. 822，「Comparisons」段"
+  "citation": "Emerson A. E. 1925. The Termites of Kartabo, Bartica District, British Guiana. Zoologica (New York) 6(4): 291–459.",
+  "id": "S0083",
+  "locator": "pp. 371–372, Armitermes (Armitermes) teevani sp. nov."
  },
  "status": "ok",
  "zh": "蒂范弯钩白蚁"

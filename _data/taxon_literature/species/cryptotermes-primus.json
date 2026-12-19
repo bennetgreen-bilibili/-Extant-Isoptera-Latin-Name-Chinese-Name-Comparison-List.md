@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类沿革",
@@ -30,6 +30,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态比较",
+   "heading_en": "Morphological comparisons",
+   "heading_es": "Comparaciones morfológicas",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1927）研究，作者在萨摩亚标本中将堆砂白蚁属（<i>Cryptotermes</i>）另一已知种 <i>Calotermes (Cryptotermes) buxtoni</i> 与来自澳大利亚昆士兰州北部汤斯维尔（Townsville，1921 年描述）的第一堆砂白蚁（<i>Cryptotermes primus</i>）进行了比较。第一堆砂白蚁（<i>Cryptotermes primus</i>）有翅成虫复眼通常更大（但二者最大与最小个体间差异很小），且无可靠单一特征可将两者的有翅成虫截然区分。然而兵蚁差异明显：第一堆砂白蚁（<i>Cryptotermes primus</i>）兵蚁头部较小且较不圆隆，额脊（额部前背缘）背面观平直且无深中凹口，侧面观不明显突出于垂直额部上方，上颚较长且上弯程度较弱，前胸背板形状亦明显不同。",
+     "text_en": "According to Hill (1927), comparing Samoan material of <i>Calotermes (Cryptotermes) buxtoni</i> with <i>Cryptotermes primus</i> (from Townsville, North Queensland, described in 1921), imagoes of <i>Cryptotermes primus</i> appear to have consistently larger eyes, though with slight overlap and no single reliable character separating the two alates. In the soldier caste, however, <i>Cryptotermes primus</i> is clearly distinct, possessing a smaller, less rounded head, a straight anterodorsal frontal flange without a deep median incision (not projecting strongly beyond the vertical frons in profile), longer and less upturned mandibles, and a differently shaped pronotum.",
+     "text_es": "Según Hill (1927), al comparar material samoano de <i>Calotermes (Cryptotermes) buxtoni</i> con <i>Cryptotermes primus</i> (procedente de Townsville, norte de Queensland, descrita en 1921), los imagos de <i>Cryptotermes primus</i> parecen presentar ojos generalmente mayores, aunque con escasa diferencia entre extremos y sin un carácter totalmente fiable para separar ambos alados. En la casta soldado, sin embargo, <i>Cryptotermes primus</i> se distingue claramente por tener la cabeza más pequeña y menos redondeada, el reborde frontal anterodorsal recto y sin una incisión media profunda (sin sobresalir marcadamente sobre la frente vertical en perfil), mandíbulas más largas y menos curvadas hacia arriba, y un pronoto de forma diferente.",
+     "src": [
+      "S0830"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态鉴别与比较",
+   "heading_en": "Morphological diagnosis and comparison",
+   "heading_es": "Diagnosis morfológica y comparación",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1925）研究，该研究当时将堆砂白蚁属（<i>Cryptotermes</i>）作为木白蚁属（<i>Kalotermes</i>，原文拼作 Calotermes）的亚属处理（本站现置于堆砂白蚁属 <i>Cryptotermes</i>、木白蚁科 Kalotermitidae）。在描述第二堆砂白蚁（<i>Cryptotermes secundus</i>）时，Hill 指出第一堆砂白蚁（<i>Cryptotermes primus</i>）兵蚁与之差异在于：额部缺显著垂直脊、额缘形态不同，且前胸背板前缘更成角状、锯齿更明显，两侧向后缘收窄幅度较小。",
+     "text_en": "According to Hill (1925), who treated <i>Cryptotermes</i> as a subgenus of <i>Kalotermes</i> (spelled <i>Calotermes</i>; this site currently places it in <i>Cryptotermes</i>, Kalotermitidae), soldiers of <i>Cryptotermes primus</i> differ from those of <i>Cryptotermes secundus</i> in lacking prominent vertical ridges on the frons, having a differently shaped frontal flange, and possessing a more angulate and more serrate anterior pronotal margin whose sides narrow less strongly toward the posterior margin.",
+     "text_es": "Según Hill (1925), que trató a <i>Cryptotermes</i> como un subgénero de <i>Kalotermes</i> (escrito <i>Calotermes</i>; este sitio lo ubica actualmente en <i>Cryptotermes</i>, Kalotermitidae), los soldados de <i>Cryptotermes primus</i> se diferencian de los de <i>Cryptotermes secundus</i> por carecer de crestas verticales prominentes en la frente, tener una brida frontal de forma distinta y presentar el borde anterior del pronoto más anguloso y aserrado, con los lados menos estrechados hacia el borde posterior.",
+     "src": [
+      "S0643"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +71,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0830",
+   "citation": "Hill, G. F. 1927. Isoptera: Family Termitidae (Insects of Samoa, Part VII, Fasc. 1).",
+   "url": "https://archive.org/details/biostor-131720"
+  },
+  {
+   "id": "S0643",
+   "citation": "Hill, G. F. 1925. Termites from the Australian Region: Descriptions of New Species and hitherto undescribed Castes. Proceedings of the Royal Society of Victoria 37 (N.S.), Pt. II: 206–228.",
+   "url": "https://doi.org/10.5281/zenodo.16384911"
   }
  ],
  "originals": []

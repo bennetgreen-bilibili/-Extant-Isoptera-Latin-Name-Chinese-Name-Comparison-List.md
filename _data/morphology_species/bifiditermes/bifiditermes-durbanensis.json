@@ -1,0 +1,21 @@
+{
+  "zh_name": "德班双叉白蚁",
+  "note": "据 Fuller (1921) 南非白蚁志以 Calotermes durbanensis 记述整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0858",
+      "citation": "Fuller C. 1921. The termites of South Africa. South African Journal of Natural History 3(1): 14–52.",
+      "locator": "p. 28, Calotermes durbanensis Hav."
+    }
+  ],
+  "sections": [
+    {
+      "label": "有翅成虫",
+      "text": "前胸背板亚方形（区别于 B. madagascariensis 较短宽、半月形的前胸背板）。"
+    },
+    {
+      "label": "兵蚁",
+      "text": "与 Kalotermes flavicollis 相近，但左上颚缺端齿下方突出的第 3 齿；前胸背板后缘圆而不向中央内凹。"
+    }
+  ]
+}

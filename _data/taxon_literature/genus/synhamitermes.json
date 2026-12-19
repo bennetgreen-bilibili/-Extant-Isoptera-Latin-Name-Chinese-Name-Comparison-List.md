@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "根据 Torales 和 Fontes（2008）研究，同钩白蚁属（<i>Synhamitermes</i>）最初由 Holmgren（1912）作为亚属建立，后由 Snyder（1949）提升为属，当时纳入印度的模式种方头同钩白蚁（<i>Synhamitermes quadriceps</i>）、斯里兰卡的锡兰同钩白蚁（<i>Synhamitermes ceylonicus</i>）及南美种短角倒钩白蚁（<i>Onkotermes brevicorniger</i>）；随后 Roonwal 和 Sen-Sarma（1960）又加入斯里兰卡的科伦坡同钩白蚁（<i>Synhamitermes colombensis</i>）。Araujo（1970）曾指出将单一南美种并入东洋区诸种属人为归类，Constantino（2002）遂另建倒钩白蚁属（<i>Onkotermes</i>）以容纳短角倒钩白蚁（<i>Onkotermes brevicorniger</i>）。",
+     "text_en": "According to Torales and Fontes (2008), <i>Synhamitermes</i> was originally erected as a subgenus by Holmgren (1912) and elevated to generic rank by Snyder (1949), then including the Indian type species <i>Synhamitermes quadriceps</i>, the Sri Lankan <i>Synhamitermes ceylonicus</i>, and the South American species now placed as <i>Onkotermes brevicorniger</i>; Roonwal and Sen-Sarma (1960) subsequently added <i>Synhamitermes colombensis</i> from Sri Lanka. After Araujo (1970) noted the artificiality of placing a lone South American species with Oriental taxa, Constantino (2002) created <i>Onkotermes</i> to accommodate <i>Onkotermes brevicorniger</i>.",
+     "text_es": "Según Torales y Fontes (2008), <i>Synhamitermes</i> fue establecido originalmente como subgénero por Holmgren (1912) y elevado a género por Snyder (1949), incluyendo entonces a la especie tipo india <i>Synhamitermes quadriceps</i>, a la especie de Sri Lanka <i>Synhamitermes ceylonicus</i> y a la especie sudamericana hoy situada como <i>Onkotermes brevicorniger</i>; posteriormente, Roonwal y Sen-Sarma (1960) añadieron <i>Synhamitermes colombensis</i> de Sri Lanka. Tras señalar Araujo (1970) el carácter artificial de agrupar una única especie sudamericana con táxones orientales, Constantino (2002) creó <i>Onkotermes</i> para alojar a <i>Onkotermes brevicorniger</i>.",
+     "src": [
+      "S0573"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0573",
+   "citation": "Torales, G. J., & Fontes, L. R. 2008. Onkotermes corochus, a new species of termite from Argentina (Isoptera, Termitidae, Termitinae). Sociobiology 52(3): 471–484.",
+   "url": "https://archive.org/details/OnkotermesCorochusANewSpeciesOfTermiteFromArgentinaisoptera"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分类比较与分布记录",
+   "heading_en": "Taxonomic comparison and distribution records",
+   "heading_es": "Comparación taxonómica y registros de distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Harris（1960）研究，Sjöstedt 曾将肯尼亚奈瓦沙（Naivasha）和安博尼（Amboni）的标本归入坦噶土白蚁（<i>Odontotermes tanganicus</i>）（这些标本早期于 1915 年被记作 <i>Odontotermes transvaalensis</i>）。在与近缘新种高山土白蚁（<i>Odontotermes montanus</i>）比较时，坦噶土白蚁（<i>Odontotermes tanganicus</i>）体型更大，头部两侧较不平直，上颚相对更短而粗壮，右颚中齿的圆锥形程度较弱。",
+     "text_en": "According to Harris (1960), Sjöstedt ascribed specimens from Naivasha and Amboni in Kenya to <i>Odontotermes tanganicus</i> (earlier recorded in 1915 as <i>Odontotermes transvaalensis</i>). Compared with the closely related <i>Odontotermes montanus</i>, <i>Odontotermes tanganicus</i> is larger, has less flat head sides, proportionately shorter and stouter mandibles, and a less conical median tooth on the right mandible.",
+     "text_es": "Según Harris (1960), Sjöstedt atribuyó a <i>Odontotermes tanganicus</i> ejemplares de Naivasha y Amboni en Kenia (registrados anteriormente en 1915 como <i>Odontotermes transvaalensis</i>). En comparación con la especie cercana <i>Odontotermes montanus</i>, <i>Odontotermes tanganicus</i> es de mayor tamaño, tiene los lados de la cabeza menos planos, mandíbulas proporcionalmente más cortas y robustas, y un diente medio de la mandíbula derecha menos cónico.",
+     "src": [
+      "S0758"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0758",
+   "citation": "Harris, W. V. 1960. Further records of East African Termites—III. Proceedings of the Royal Entomological Society of London (B), 29(1–2): 17–21.",
+   "url": "https://archive.org/details/systematic-entomology_1960-03-04_29_part-1-2"
+  }
+ ]
+}

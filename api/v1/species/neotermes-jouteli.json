@@ -27,7 +27,56 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes jouteli",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "measurements": [
+     "翅长 9.0–11.5 mm。",
+     "全长均值 8.11 mm（7.8–9.0 mm），头长均值 1.44 mm，头宽均值 1.66 mm，复眼径 0.4–0.5 mm。"
+    ],
+    "pilosity": [
+     "体金黄或黄色，头与前胸背板仅具短刚毛；"
+    ],
+    "pronotum": [
+     "体金黄或黄色，头与前胸背板仅具短刚毛；"
+    ],
+    "wings": [
+     "翅透明或仅微着色，前翅 Rs 与 M 间具少数横脉；",
+     "翅长 9.0–11.5 mm。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角第 3 节等于或长于第 4 与第 5 节之和；"
+    ],
+    "color": [
+     "复眼着色（紫、灰或烟黑）。"
+    ],
+    "eyes": [
+     "复眼着色（紫、灰或烟黑）。"
+    ],
+    "legs": [
+     "后腿节强膨大（长宽比 < 2.6）；"
+    ],
+    "measurements": [
+     "头长 < 3.4 mm，头高 < 1.5 mm。",
+     "长头型后颏长 > 2.00 mm，长/最小宽均值 4.62，头宽 2.0–2.5 mm，前胸背板宽通常 > 2.3 mm；",
+     "短头型头长约 2.3 mm（2.0–2.9 mm），头宽约 1.9 mm（1.7–2.3 mm），头高约 1.3 mm（1.2–1.7 mm），后颏长/最小宽通常 > 4.7。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes jouteli",
+  "source": {
+   "citation": "Nickle D. A. & Collins M. S. 1989. Key to the Kalotermitidae of eastern United States with a new Neotermes from Florida (Isoptera). Proceedings of the Entomological Society of Washington 91(2): 269–285.",
+   "id": "S0891",
+   "locator": "p. 283–285 (keys)"
+  },
+  "status": "ok",
+  "zh": "茹泰尔新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-jouteli/",
  "rank": "species",
  "subspecies": [],

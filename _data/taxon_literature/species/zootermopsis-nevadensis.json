@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "品级特异的 DNA 甲基化与科级归属",
@@ -100,6 +100,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "亚种分化与表皮烃证据",
+   "heading_en": "Subspecific division and hydrocarbon evidence",
+   "heading_es": "División subespecífica y evidencia de hidrocarburos",
+   "paragraphs": [
+    {
+     "text": "根据 Haverty & Thorne（1989）研究，内华达动白蚁（<i>Zootermopsis nevadensis</i>，当时置于 Termopsidae，本站现置于古白蚁科 Archotermopsidae）虽在形态上无法区分，但其包含两个截然不同的表皮烃表型（I 和 III）。无论涉及何种品级，表型 I 与表型 III 之间的遭遇比同表型内遭遇引发更高比例的回避与攻击行为。结合二者的异域分布与寄主差异，作者将其划分为两个亚种：指名亚种（<i>Zootermopsis nevadensis nevadensis</i>，表型 I）和纳丁亚种（<i>Zootermopsis nevadensis nuttingi</i>，表型 III）。",
+     "text_en": "According to Haverty & Thorne (1989), although hydrocarbon phenotypes I and III of <i>Zootermopsis nevadensis</i> (placed in Termopsidae at the time; currently in Archotermopsidae on this site) were morphologically indistinguishable, interphenotype encounters between I and III yielded a substantially greater proportion of avoidance and aggressive responses than intraphenotype encounters regardless of caste. Combined with distinct hydrocarbon profiles and allopatric geographic distributions, the authors established two subspecies: <i>Zootermopsis nevadensis nevadensis</i> (phenotype I) and <i>Zootermopsis nevadensis nuttingi</i> (phenotype III).",
+     "text_es": "Según Haverty & Thorne (1989), aunque los fenotipos de hidrocarburos I y III de <i>Zootermopsis nevadensis</i> (ubicada entonces en Termopsidae; actualmente en Archotermopsidae en este sitio) eran morfológicamente indistinguibles, los encuentros entre los fenotipos I y III produjeron una proporción sustancialmente mayor de evitación y agresión que los encuentros intrafenotípicos independientemente de la casta. Combinado con sus perfiles de hidrocarburos distintos y distribuciones geográficas alopátridas, los autores establecieron dos subespecies: <i>Zootermopsis nevadensis nevadensis</i> (fenotipo I) y <i>Zootermopsis nevadensis nuttingi</i> (fenotipo III).",
+     "src": [
+      "S0851"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态鉴别与分布",
+   "heading_en": "Morphological identification and distribution",
+   "heading_es": "Identificación morfológica y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Thorne 与 Haverty（1989）研究（当时置于旧原白蚁科 <i>Termopsidae</i>，本站现置于古白蚁科（<i>Archotermopsidae</i>）），内华达动白蚁（<i>Zootermopsis nevadensis</i>）非兵蚁品级右上颚的副齿与第一缘齿明显分离，尖端清晰可见，两者接合处夹角远小于 90°，可据此稳定与狭颈动白蚁（<i>Zootermopsis angusticollis</i>）区分。但该上颚特征无法区分该种复合体内部对应表皮碳氢化合物表型 I 与表型 III 的群体。传统上，典型内华达动白蚁（<i>Zootermopsis nevadensis</i>）兵蚁头壳两侧近平行、上颚长与头宽之比通常较高，有翅成虫体色和翅色亦较狭颈动白蚁（<i>Zootermopsis angusticollis</i>）更深。",
+     "text_en": "According to Thorne and Haverty (1989) (then placed in <i>Termopsidae</i>; currently placed in <i>Archotermopsidae</i> on this site), nonsoldier castes of <i>Zootermopsis nevadensis</i> have a more detached subsidiary tooth on the right mandible with a distinct, clearly visible pointed tip, forming an angle much less than 90° at its junction with the first marginal tooth. This reliably separates the species from <i>Zootermopsis angusticollis</i>, though it does not distinguish between cuticular hydrocarbon phenotypes I and III within the species complex. In traditional diagnostics, typical soldiers have nearly parallel-sided head capsules and a generally higher mandible-length-to-head-width ratio, and alates tend to be darker than those of <i>Zootermopsis angusticollis</i>.",
+     "text_es": "Según Thorne y Haverty (1989) (entonces ubicado en <i>Termopsidae</i>; actualmente en <i>Archotermopsidae</i> en este sitio), las castas no soldado de <i>Zootermopsis nevadensis</i> presentan un diente subsidiario más separado en la mandíbula derecha, con ápice agudo claramente visible y un ángulo muy inferior a 90° en su unión con el primer diente marginal. Este carácter la separa de manera fiable de <i>Zootermopsis angusticollis</i>, aunque no permite distinguir los fenotipos de hidrocarburos cuticulares I y III dentro del complejo específico. Tradicionalmente, los soldados típicos muestran márgenes cefálicos casi paralelos y una relación longitud mandibular/anchura cefálica generalmente mayor, y los alados suelen ser más oscuros que los de <i>Zootermopsis angusticollis</i>.",
+     "src": [
+      "S0848"
+     ]
+    },
+    {
+     "text": "根据 Thorne 与 Haverty（1989）研究，内华达动白蚁（<i>Zootermopsis nevadensis</i>）在大部分分布区内与狭颈动白蚁（<i>Zootermopsis angusticollis</i>）同域分布于相似生境，并向高海拔的寒冷干旱地区延伸至内华达山脉、海岸山脉、喀斯喀特山脉和落基山脉；该研究共检视来自加利福尼亚州、俄勒冈州和内华达州的多个群体标本（其中表型 I 与 III 见于加州和俄勒冈州，博物馆针插有翅成虫记作内华达动白蚁复合体）。",
+     "text_en": "According to Thorne and Haverty (1989), <i>Zootermopsis nevadensis</i> occurs sympatrically with <i>Zootermopsis angusticollis</i> in similar habitats across most of its range and extends into cold, dry, high elevations of the Sierra Nevada, Coast Range, Cascade, and Rocky Mountains. The study examined colonies from California, Oregon, and Nevada (with hydrocarbon phenotypes I and III sampled across California and Oregon, and pinned museum alates listed as the species complex).",
+     "text_es": "Según Thorne y Haverty (1989), <i>Zootermopsis nevadensis</i> coexiste simpátricamente con <i>Zootermopsis angusticollis</i> en hábitats similares en la mayor parte de su distribución y se extiende a zonas altas, frías y secas de Sierra Nevada, la Cordillera de la Costa, la Cordillera de las Cascadas y las Montañas Rocosas. El estudio examinó colonias de California, Oregón y Nevada (con los fenotipos I y III muestreados en California y Oregón, y alados de museo tratados como parte del complejo).",
+     "src": [
+      "S0848"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -116,6 +154,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0851",
+   "citation": "Haverty, M. I., & Thorne, B. L. 1989. Agonistic behavior correlated with hydrocarbon phenotypes in dampwood termites, Zootermopsis (Isoptera: Termopsidae). Journal of Insect Behavior, 2(4): 523–543.",
+   "url": "https://doi.org/10.1007/BF01053352"
+  },
+  {
+   "id": "S0848",
+   "citation": "Thorne, B. L. & Haverty, M. I. 1989. Accurate Identification of Zootermopsis Species (Isoptera: Termopsidae) Based on a Mandibular Character of Nonsoldier Castes. Annals of the Entomological Society of America, 82(3): 262–266.",
+   "url": "https://doi.org/10.1093/aesa/82.3.262"
   }
  ],
  "originals": [

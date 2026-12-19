@@ -1,0 +1,17 @@
+{
+  "note": "Adaptado de la descripción de Fontaine et al. (2026), originalmente en inglés; se omiten figuras, material tipo y localidades.",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeza rectangular con bordes posteriores ligeramente redondeados, relativamente corta, con sedas finas dispersas; color amarillo pálido uniforme. Proceso frontal en triángulo agudo con margen dorsal casi recto; sedas más numerosas en el ápice y lado anterior. Antenas más largas que las mandíbulas, 14 artejos (escapo = 1.º), 4.º < 3.º < 2.º = 5.º. Labro translúcido, rectangular, terminado en dos puntas laterales muy finas. Mandíbulas en varilla, casi simétricas y oscuras, ligeramente ensanchadas distalmente y con punta ganchuda. Postmentón constreñido posteriormente hasta cerca de la mitad de su anchura máxima. Pronoto en silla de montar."
+    },
+    {
+      "label": "Obrero",
+      "text": "Cabeza redondeada dorsalmente, aplanada lateralmente, amarilla a amarillo pálido. Clípeo abultado dorsalmente, dividido en dos abultamientos laterales en vista frontal. Pronoto en silla de montar, mucho más estrecho que la cabeza. Antenas de 14 artejos. Abdomen redondeado lateralmente, no alargado. Intestino medio largo y desarrollado con bolsa izquierda; segmento mixto ventral; P1 dorsal, ensanchado, formando bucle horario; válvula entérica (P2) con 6 cojinetes alternando mayores (25–30 espinas) y menores (15–25 espinas); espinas apenas esclerotizadas, de base ancha, plana y en media luna, con punta muy corta."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Se distingue mejor por la armadura de la válvula entérica del obrero: aproximadamente la mitad de espinas que en el complejo T. fatalis, sin las espinas ni cojinetes fuertemente esclerotizados de T. hispaniolae. El proceso frontal del soldado tiene borde dorsal más recto con ápice nunca curvado hacia arriba; cabeza más ancha y color más claro en soldados y obreros."
+    }
+  ]
+}

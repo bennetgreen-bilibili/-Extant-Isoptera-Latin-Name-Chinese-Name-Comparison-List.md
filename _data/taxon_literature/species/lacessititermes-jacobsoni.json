@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "原始描述与多型现象",
+   "heading_en": "Original Description and Polymorphism",
+   "heading_es": "Descripción original y polimorfismo",
+   "paragraphs": [
+    {
+     "text": "根据 Kemner（1930）研究，雅各布森怒白蚁（<i>Lacessititermes jacobsoni</i>）作为新种描述自苏门答腊 Fort de Kock，当时置于旧亚科 <i>Eutermitinae</i>（本站现置于白蚁科 <i>Termitidae</i> 象白蚁亚科 <i>Nasutitermitinae</i>）。有翅成虫触角 15 节（第 3 节明显长于第 2 节，第 4 节与第 2 节近等长），单眼距复眼约等于单眼长径；兵蚁具大小两型，触角 14 节，第 3 节长于第 2 节，前胸背板前缘适度隆起且前后缘均无凹缺；工蚁具大、中、小三型，触角均为 15 节，但基部节长比例在不同体型间差异显著（小型与中型工蚁第 2 节长于第 3 节，大型工蚁第 2 节明显短于第 3 节）。作者指出，该种与婆罗洲的 <i>Lacessititermes atrior</i>、<i>Lacessititermes sordidus</i> 以及爪哇的荷兰怒白蚁（<i>Lacessititermes batavus</i>）相比体型明显更大，且复眼相对较小、单眼距复眼更远。",
+     "text_en": "According to Kemner (1930), <i>Lacessititermes jacobsoni</i> was described as a new species from Fort de Kock, Sumatra, then placed in Eutermitinae (now Termitidae: Nasutitermitinae). The imago has 15-segmented antennae (segment 3 distinctly longer than segment 2, segment 4 subequal to segment 2) and ocelli separated from the compound eyes by their long diameter. Two size forms of soldiers occur, with 14-segmented antennae and a small pronotum lacking anterior or posterior emargination. Three size forms of workers occur, all with 15-segmented antennae, though basal segment proportions differ sharply (segment 2 is longer than segment 3 in small and medium workers, but distinctly shorter than segment 3 in large workers). Kemner distinguished <i>Lacessititermes jacobsoni</i> from Borneo's <i>Lacessititermes atrior</i> and <i>Lacessititermes sordidus</i> and Java's <i>Lacessititermes batavus</i> by its markedly larger size, relatively smaller compound eyes, and greater eye–ocellus distance.",
+     "text_es": "Según Kemner (1930), <i>Lacessititermes jacobsoni</i> se describió como especie nueva de Fort de Kock, Sumatra, entonces ubicada en Eutermitinae (actualmente Termitidae: Nasutitermitinae). El imago tiene antenas de 15 artejos (el tercero claramente más largo que el segundo y el cuarto similar al segundo) y ocelos separados de los ojos compuestos por una distancia igual a su diámetro mayor. Presenta dos formas de tamaño en soldados, con antenas de 14 artejos, y tres formas en obreros, todas con antenas de 15 artejos pero con proporciones basales distintas (el segundo artejo es más largo que el tercero en obreros pequeños y medianos, pero notablemente más corto que el tercero en obreros grandes). Kemner la diferenció de <i>Lacessititermes atrior</i> y <i>Lacessititermes sordidus</i> de Borneo y de <i>Lacessititermes batavus</i> de Java por su mayor tamaño, ojos compuestos relativamente más pequeños y mayor distancia entre ocelos y ojos.",
+     "src": [
+      "S0686"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "筑巢与群落观察",
+   "heading_en": "Nesting and Colony Observations",
+   "heading_es": "Nidificación y observaciones de la colonia",
+   "paragraphs": [
+    {
+     "text": "根据 Kemner（1930）研究，E. Jacobson 于 1924 年在苏门答腊 Fort de Kock 的森林球形巢中首次采获雅各布森怒白蚁（<i>Lacessititermes jacobsoni</i>），当时未见有翅个体；1925 年 10 月在同一类型的森林球形巢中首次采得有翅成虫及接近成熟的若虫，据此推测其分飞时期在 10 月。同一巢内还采获 1 头腹部远未充分膨大的幼龄蚁后，Kemner 据此推测该蚁后可能源自本巢且未曾离巢分飞，而是直接在母巢内被接纳为蚁后。",
+     "text_en": "According to Kemner (1930), E. Jacobson first discovered <i>Lacessititermes jacobsoni</i> in spherical forest nests at Fort de Kock, Sumatra, in 1924, without finding winged individuals. In October 1925, winged adults and nearly mature nymphs were found for the first time in such spherical nests, leading Jacobson to infer an October swarming season. A very young queen far from full physogastry was also collected in the same nest, which Kemner suggested might have originated in the natal nest and been adopted there directly without flying out.",
+     "text_es": "Según Kemner (1930), E. Jacobson halló por primera vez a <i>Lacessititermes jacobsoni</i> en nidos esféricos de bosque en Fort de Kock, Sumatra, en 1924, sin observar individuos alados. En octubre de 1925 se encontraron por primera vez adultos alados y ninfas casi maduras en el mismo tipo de nidos, lo que llevó a inferir que el vuelo nupcial ocurre en octubre. En el mismo nido también se encontró una reina muy joven, aún lejos de la fisogastria completa, lo que Kemner interpretó como indicio de que pudo haber permanecido en su nido materno sin salir a dispersarse.",
+     "src": [
+      "S0686"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0686",
+   "citation": "Kemner, N. A. 1930. Fauna Sumatrensis (Bijdrage No. 66). TERMITIDAE. Tijdschrift voor entomologie 73: 298–324.",
+   "url": "https://doi.org/10.5281/zenodo.15980048"
+  }
+ ]
+}

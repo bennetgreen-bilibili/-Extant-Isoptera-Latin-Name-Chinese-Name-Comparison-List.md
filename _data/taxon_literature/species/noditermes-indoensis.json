@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "加蓬标本的鉴定与质谱建库",
+   "heading_en": "Identification and MALDI-TOF MS profiling in Gabon",
+   "heading_es": "Identificación y perfil MALDI-TOF MS en Gabón",
+   "paragraphs": [
+    {
+     "text": "根据 Hasnaoui 等（2024）研究，采自加蓬莱凯迪（Lekedi）的因多节白蚁（<i>Noditermes indoensis</i>）标本因 GenBank 当时缺乏该种参考序列，其 COI 与 12S rRNA 序列仅与远缘种类出现错配（系统发育树上彼此远离），故依据形态特征加以确认。将 1 头标本的腿部蛋白谱加入 MALDI-TOF MS 参考库后，其余 5 头标本盲测均 100% 正确匹配为因多节白蚁（<i>Noditermes indoensis</i>，LSV 为 1.891–2.243，均值 2.076 ± 0.143）。",
+     "text_en": "According to Hasnaoui et al. (2024), specimens of <i>Noditermes indoensis</i> collected at Lekedi, Gabon, lacked reference sequences in GenBank, resulting in COI and 12S rRNA mismatches against distant taxa; identification therefore relied on diagnostic morphology. After adding the leg spectrum of one specimen to the MALDI-TOF MS reference database, all five remaining specimens were correctly identified in blind testing as <i>Noditermes indoensis</i> (LSV 1.891–2.243; mean 2.076 ± 0.143).",
+     "text_es": "Según Hasnaoui et al. (2024), los ejemplares de <i>Noditermes indoensis</i> recolectados en Lekedi, Gabón, carecían de secuencias de referencia en GenBank, lo que produjo coincidencias erróneas de COI y 12S rRNA con taxones distantes; por ello, la identificación se basó en la morfología diagnóstica. Tras añadir el espectro proteico de las patas de un ejemplar a la base de datos MALDI-TOF MS, los cinco ejemplares restantes fueron identificados correctamente en la prueba a ciegas como <i>Noditermes indoensis</i> (LSV 1.891–2.243; media 2.076 ± 0.143).",
+     "src": [
+      "S0751"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0751",
+   "citation": "Hasnaoui, B., Diarra, A. Z., Makouloutou-Nzassi, P., Bérenger, J.-M., Hamame, A., Ngoubangoye, B., Gaye, M., Davoust, B., Mediannikov, O., Lekana-Douki, J. B., & Parola, P. 2024. Identification of termites from Gabon using MALDI-TOF MS. Heliyon: e28081.",
+   "url": "https://doi.org/10.1016/j.heliyon.2024.e28081"
+  }
+ ]
+}

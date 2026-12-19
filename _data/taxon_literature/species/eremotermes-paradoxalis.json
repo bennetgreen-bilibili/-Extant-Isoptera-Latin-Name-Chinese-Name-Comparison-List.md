@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "农作物危害记录",
+   "heading_en": "Agricultural pest records",
+   "heading_es": "Registros como plaga agrícola",
+   "paragraphs": [
+    {
+     "text": "根据 Chhotani（1980）研究（引述 Narayanan 与 Lal，1952），在印度德里甘蔗种植区，奇异漠白蚁（<i>Eremotermes paradoxalis</i>）与胖身土白蚁（<i>Odontotermes obesus</i>）及奥贝斯小白蚁（<i>Microtermes obesi</i>）共同造成甘蔗种茎（setts）损失，其中 1946 年损失最高达 3.75%（平均 1.666%），1947 年最高达 1.54%（平均 1.078%）。",
+     "text_en": "According to Chhotani (1980), citing Narayanan and Lal (1952), <i>Eremotermes paradoxalis</i> contributed to sugarcane sett losses at Delhi alongside <i>Odontotermes obesus</i> and <i>Microtermes obesi</i>, with total losses reaching up to 3.75% (mean 1.666%) in 1946 and up to 1.54% (mean 1.078%) in 1947.",
+     "text_es": "Según Chhotani (1980), citando a Narayanan y Lal (1952), <i>Eremotermes paradoxalis</i> contribuyó a pérdidas en esquejes de caña de azúcar en Delhi junto con <i>Odontotermes obesus</i> y <i>Microtermes obesi</i>, con pérdidas de hasta 3,75% (media 1,666%) en 1946 y hasta 1,54% (media 1,078%) en 1947.",
+     "src": [
+      "S0741"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0741",
+   "citation": "Chhotani, O. B. 1980. Termite Pests of Agriculture in the Indian Region and their Control. Zoological Survey of India, Technical Monograph No. 4.",
+   "url": "https://archive.org/details/dli.zoological.tcm.004"
+  }
+ ]
+}

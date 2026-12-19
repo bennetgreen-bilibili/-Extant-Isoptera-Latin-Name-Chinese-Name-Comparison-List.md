@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "新种记述与鉴别特征",
+   "heading_en": "Original description and diagnostic characters",
+   "heading_es": "Descripción original y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Krishna（1963）研究，哈里斯孔白蚁（<i>Foraminitermes harrisi</i>）以英国自然历史博物馆的 W. V. Harris 命名，当时置于白蚁亚科（Termitinae），本站现置于孔白蚁亚科（Foraminitermitinae）。模式产地为刚果伊丽莎白维尔（Elisabethville）以南 10 km 的 Keyberg（11°47′S, 27°25′E），由 A. E. Emerson 于 1948 年 4 月 17 日采自草地地下通道，模式系列含 2 头兵蚁（正模与副模）及工蚁，有翅成虫未知。",
+     "text_en": "According to Krishna (1963), <i>Foraminitermes harrisi</i> was named in honor of W. V. Harris and placed at that time in Termitinae (currently Foraminitermitinae on this site). The type locality is Keyberg, 10 km south of Elisabethville (11°47′S, 27°25′E), the Congo, where A. E. Emerson collected two soldiers (holotype and paratype) and workers on April 17, 1948, in underground tunnels in grassland; the imago is unknown.",
+     "text_es": "Según Krishna (1963), <i>Foraminitermes harrisi</i> fue dedicada a W. V. Harris y ubicada entonces en Termitinae (actualmente Foraminitermitinae en este sitio). La localidad tipo es Keyberg, 10 km al sur de Elisabethville (11°47′S, 27°25′E), Congo, donde A. E. Emerson recolectó dos soldados (holotipo y paratipo) y obreras el 17 de abril de 1948 en túneles subterráneos de pradera; el imago es desconocido.",
+     "src": [
+      "S0740"
+     ]
+    },
+    {
+     "text": "根据 Krishna（1963）研究，哈里斯孔白蚁（<i>Foraminitermes harrisi</i>）兵蚁头长至上颚外侧基部 2.25 mm、头宽 1.78–1.80 mm、头高 1.50 mm、左上颚长 0.84 mm、前胸背板宽 1.09 mm、后足胫节长 1.43 mm；触角 13 节，后颏收缩指数 0.54–0.55。与科顿孔白蚁（<i>Foraminitermes coatoni</i>）相比，其头更宽、后侧角圆弧更窄、后颏中部缢缩更明显，且上颚更粗壮、外缘向末端弯曲更显著。",
+     "text_en": "According to Krishna (1963), the two soldiers of <i>Foraminitermes harrisi</i> measure 2.25 mm in head length to side base of mandibles, 1.78–1.80 mm in head width, 1.50 mm in head height, 0.84 mm in left mandible length, 1.09 mm in pronotum width, and 1.43 mm in hind tibia length, with 13-article antennae and postmentum contraction index 0.54–0.55. It differs from <i>Foraminitermes coatoni</i> in having a broader head, more narrowly rounded posterolateral corners, a more constricted postmentum, and thicker mandibles with outer margins more strongly curved toward the apex.",
+     "text_es": "Según Krishna (1963), los dos soldados de <i>Foraminitermes harrisi</i> miden 2,25 mm de longitud cefálica, 1,78–1,80 mm de anchura cefálica, 1,50 mm de altura cefálica, 0,84 mm de mandíbula izquierda, 1,09 mm de anchura del pronoto y 1,43 mm de tibia posterior, con antenas de 13 artejos e índice de contracción del posmentón de 0,54–0,55. Difiere de <i>Foraminitermes coatoni</i> por su cabeza más ancha, ángulos posterolaterales más estrechamente redondeados, posmentón más contraído y mandíbulas más gruesas con márgenes externos más curvados hacia el ápice.",
+     "src": [
+      "S0740"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0740",
+   "citation": "Krishna, K. 1963. The African genus Foraminitermes Holmgren (Isoptera, Termitidae, Termitinae). American Museum Novitates 2161: 1–23.",
+   "url": "https://archive.org/details/africangenusfor2161kris"
+  }
+ ]
+}

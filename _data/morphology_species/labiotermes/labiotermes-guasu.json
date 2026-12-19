@@ -1,0 +1,17 @@
+{
+  "zh_name": "大厚唇白蚁",
+  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 7739053）整理，原文英文。",
+  "sources": [
+    {
+      "id": "S0902",
+      "citation": "Constantino R., Acioli A. N. S., Schmidt K., Cuezzo C., Carvalho S. H. C. & Vasconcellos A. 2006. A taxonomic revision of the Neotropical termite genera Labiotermes and Paracornitermes. Zootaxa.",
+      "locator": "GBIF 7739053"
+    }
+  ],
+  "sections": [
+    {
+      "label": "兵蚁",
+      "text": "头囊背视近矩形，两侧向前微收；额管小而前指；头顶侧视微凸。触角 16 节。上唇长大于宽，侧缘凸。上颚长而强弯；左上颚端齿与第 1 缘齿间切缘略呈 S 形；右上颚具 2 缘齿，第 1 缘齿大于第 2 缘齿。前足基节近基无侧突；前胸背板后侧缘具小瘤突。头与上唇褐黄色。"
+    }
+  ]
+}

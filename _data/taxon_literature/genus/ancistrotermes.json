@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "巢室的空间格局",
@@ -60,6 +60,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类地位的历史讨论",
+   "heading_en": "Historical discussion of taxonomic rank",
+   "heading_es": "Discusión histórica de su rango taxonómico",
+   "paragraphs": [
+    {
+     "text": "根据 Fuller（1921）研究，钩白蚁属（<i>Ancistrotermes</i>）最初由 Silvestri 作为独立属建立，随后 Holmgren（1912）将其降为小白蚁属（<i>Microtermes</i>）的异名；Silvestri 对此强烈反对并坚持其独立性。Fuller（1921）认为钩白蚁属（<i>Ancistrotermes</i>）与小白蚁属（<i>Microtermes</i>）在形态上虽足以区分为亚属，但在生物学上关系过于密切，因而主张将其作为小白蚁属（<i>Microtermes</i>）的亚属处理；本站现仍将钩白蚁属（<i>Ancistrotermes</i>）作为独立属置于白蚁科（<i>Termitidae</i>）大白蚁亚科（<i>Macrotermitinae</i>）。",
+     "text_en": "According to Fuller (1921), <i>Ancistrotermes</i> was erected by Silvestri as an independent genus, subsequently reduced to a synonym of <i>Microtermes</i> by Holmgren (1912), a change Silvestri strongly opposed. Fuller considered <i>Ancistrotermes</i> distinct enough from <i>Microtermes</i> to hold subgeneric rank, yet too closely allied biologically to be treated as an independent genus; this site currently recognizes <i>Ancistrotermes</i> as a separate genus in Macrotermitinae (Termitidae).",
+     "text_es": "Según Fuller (1921), <i>Ancistrotermes</i> fue erigido por Silvestri como género independiente y posteriormente reducido a sinónimo de <i>Microtermes</i> por Holmgren (1912), decisión a la que Silvestri se opuso firmemente. Fuller consideró que <i>Ancistrotermes</i> era lo bastante distinto de <i>Microtermes</i> para mantener rango subgenérico, aunque biológicamente demasiado afín para tratarse como género independiente; este sitio reconoce actualmente a <i>Ancistrotermes</i> como género separado en Macrotermitinae (Termitidae).",
+     "src": [
+      "S0858"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -76,6 +91,11 @@
    "id": "S0610",
    "citation": "Harris, W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18: 1–20.",
    "url": "https://archive.org/details/biostor-113626"
+  },
+  {
+   "id": "S0858",
+   "citation": "Fuller, C. 1921. The termites of South Africa; Being a Preliminary Notice. South African Journal of Natural History, 3: 14–52.",
+   "url": "https://archive.org/details/biostor-127225"
   }
  ],
  "originals": []

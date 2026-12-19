@@ -1,70 +1,48 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
-   "antennae": [
-    "触角 17 节，节伸长；"
-   ],
+  "alate": {
    "color": [
-    "体色多少较深。",
-    "眼后有浅色眼斑。",
-    "前胸背板略窄于头，同色；"
-   ],
-   "head": [
-    "头长方形，平凸；"
-   ],
-   "labrum": [
-    "上唇卵形，略尖。"
-   ],
-   "mandibles": [
-    "上颚很长，强烈呈镰状弯曲，细窄，几在中部具 1 枚长、垂直于内缘、斜截的齿。"
-   ],
-   "measurements": [
-    "头长方形，平凸；"
-   ],
-   "pronotum": [
-    "前胸背板略窄于头，同色；"
-   ]
-  },
-  "worker": {
-   "antennae": [
-    "触角后具浅色眼斑。",
-    "触角 18 节，第 2 节长等于第 3、4 节之和，第 3 节明显长于第 4 节，第 5 节略长于第 3 节。"
-   ],
-   "color": [
-    "与兵蚁同大或稍大，体色相同，足长。",
-    "触角后具浅色眼斑。",
-    "后唇基很大、隆起，边缘浅色；",
-    "上唇宽大于长，色浅。"
+    "大型种，头深栗色，翅褐色。",
+    "后唇基浅色，具较小圆黄斑，宽远大于长，前缘平截，具中缝；",
+    "触角 18 节，淡褐色，柄节极大（近第 2 节之 2 倍），第 3 节约第 2 节之半并与更短的第 4 节部分愈合，第 5 节约等于第 3 节，第 15–18 节长约为宽的 2 倍，末节最长且尖。"
    ],
    "eyes": [
-    "单眼有痕迹。"
+    "复眼中大，颇突出；",
+    "单眼大、卵形，距复眼内缘近等于单眼长；"
    ],
    "fontanelle": [
-    "囟非常明显；"
+    "囟长形，后部最宽；"
+   ],
+   "head": [
+    "头极大、宽圆，头顶扁平，疏被毛；"
    ],
    "labrum": [
-    "上唇宽大于长，色浅。"
+    "上唇极大而宽，向端显著膨大，端缘透明带毛。"
+   ],
+   "mandibles": [
+    "上颚极粗壮。"
+   ],
+   "pilosity": [
+    "头极大、宽圆，头顶扁平，疏被毛；",
+    "前胸背板近与头等宽，前缘平截、微上翘，前角宽圆，后缘极微凹，深栗色、密被毛。"
    ],
    "pronotum": [
-    "前胸背板远较头窄。"
+    "前胸背板近与头等宽，前缘平截、微上翘，前角宽圆，后缘极微凹，深栗色、密被毛。"
+   ],
+   "wings": [
+    "翅极长宽，淡锈色而脉深，翅端前两脉愈合形成小黄斑；",
+    "中脉靠翅上部，向前发出 3–4 支、向后 2–3 支；"
    ]
   }
  },
- "diagnosis": [
-  "体型相对较大；",
-  "有翅成虫未知。",
-  "兵蚁头长方形、平凸，后唇基二叶状，上唇卵形而略尖，上颚很长、强烈镰状弯曲且细，几在中部具 1 枚垂直于内缘的长而斜截的齿；",
-  "触角 17 节；",
-  "前胫 3 端距。",
-  "工蚁头大、宽卵形，囟与矢状缝很显著，后唇基很大而隆起，触角 18 节。"
- ],
+ "diagnosis": [],
  "genus": "drepanotermes",
  "latin": "Drepanotermes magnificus",
  "source": {
-  "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
-  "id": "S0033",
-  "locator": "pp. 89–90（Untergattung Drepanotermes；Imago unbekannt、Soldat、Arbeiter）"
+  "citation": "Mjöberg E. 1920. Results of Dr. E. Mjöberg’s Swedish Scientific Expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15): 1–128.",
+  "id": "S0113",
+  "locator": "pp. 63–64, Eutermes magnificus n. sp."
  },
  "status": "ok",
  "zh": "巨大镰白蚁"

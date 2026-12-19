@@ -48,7 +48,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes ludaoensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12–16 节，第 1 节最长，第 2 节与第 3 节等长，末节长圆形。"
+    ],
+    "color": [
+     "头壳橙色（5YR 6/14），矩形，长大于宽；",
+     "眼白色、小、卵圆形。"
+    ],
+    "head": [
+     "头壳橙色（5YR 6/14），矩形，长大于宽；"
+    ],
+    "mandibles": [
+     "左上颚具 1 端齿和 3 缘齿；",
+     "右上颚具 1 端齿和 2 缘齿，第 1 缘齿与第 2 缘齿等大。"
+    ],
+    "measurements": [
+     "不计上颚头长 3±0.2 mm，头最宽 2.29±0.14 mm。",
+     "后颏棒状，前 1/3 宽为后 2/3 的两倍（最宽 0.72±0.05 mm），前 1/5 两侧有刻缺，后 2/3 两侧平行（最窄 0.26±0.03 mm）。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes ludaoensis",
+  "source": {
+   "citation": "Chia-Chien Wu, Jing-Fu Tsai, Hou-Feng Li (2024). Revision of Neotermes (Blattodea: Kalotermitidae) in Taiwan.",
+   "id": "S0917",
+   "locator": "pp. 33–34, Soldier description"
+  },
+  "status": "ok",
+  "zh": "绿岛新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-ludaoensis/",
  "rank": "species",
  "subspecies": [],

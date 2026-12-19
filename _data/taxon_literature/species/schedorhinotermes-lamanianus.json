@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "三类外分泌腺",
@@ -30,6 +30,21 @@
      "text_es": "Según el resumen de Reinhard y Kaib (1995), las obreras se orientan y reclutan a sus compañeras a lo largo de los senderos de forrajeo mediante secreciones de la glándula esternal; los individuos que se alimentan depositan material no volátil de la glándula labial sobre el alimento, lo que estimula a más obreras a alimentarse en el mismo punto y formar agregaciones; la señal volátil de la glándula esternal suprime la señal persistente de la glándula labial de forma dependiente de la dosis, tanto impidiendo nuevas agregaciones como dispersando las existentes. Fue la primera demostración de esta interacción entre dos feromonas, y los experimentos conductuales indicaron que los volátiles esternales son percibidos por neuronas olfativas y los no volátiles labiales por quimiorreceptores de contacto antenales."
     }
    ]
+  },
+  {
+   "heading": "生态与分飞记录",
+   "heading_en": "Ecology and flight records",
+   "heading_es": "Ecología y registros de vuelo",
+   "paragraphs": [
+    {
+     "text": "根据 Kemp（1955）研究，拉曼长鼻白蚁（<i>Schedorhinotermes lamanianus</i>）广泛分布于坦噶尼喀东北部沿海林地及河岸林中，甚至伸入类似荒漠的 Mkomazi 河谷。该种具大兵蚁与小兵蚁两型，且小兵蚁数量多于大兵蚁；巢穴由纸浆状物质筑于大树树洞与板根之间，并以覆土蚁道连向枯枝或树上副巢，蚁王和蚁后位于基部主巢内。11 月见幼龄有翅若虫，12 月见末龄若虫，3 月一个潮湿起雾的夜晚凌晨 3 时采到正在分飞的成熟有翅成虫，飞行持续约半小时且未见配对。作者还记录所有巢群中均伴生有嗜白蚁的谷蛾科幼虫（<i>Plastopolypus tentatrix</i>）。",
+     "text_en": "According to Kemp (1955), <i>Schedorhinotermes lamanianus</i> occurred throughout the coastal woodland and riverine forests of north-eastern Tanganyika, extending even into the desert-like Mkomazi valley. It has both major and minor soldiers, with minor soldiers more abundant. Nests are built of pulpy material in crevices and buttress roots of large trees, connected by covered runways to dead branches or subsidiary arboreal nests, with the king and queen in the basal nest. Young alate nymphs were recorded in November, last-instar nymphs in December, and mature alates were caught in flight at 3 a.m. on a damp foggy night in March (flight lasting about half an hour, with no pairing observed). Termitophilous larvae of the tineid moth <i>Plastopolypus tentatrix</i> were recorded in every colony examined.",
+     "text_es": "Según Kemp (1955), <i>Schedorhinotermes lamanianus</i> estuvo distribuida por los bosques costeros y ribereños del noreste de Tanganica, extendiéndose incluso hacia el valle desértico de Mkomazi. Presenta soldados mayores y menores, siendo los menores más abundantes. Construye nidos de material pulposo en grietas y raíces tabulares de árboles grandes, conectados mediante galerías cubiertas hacia ramas muertas o nidos arbóreos secundarios, con el rey y la reina en el nido basal. Se registraron ninfas jóvenes de alados en noviembre, del último estadio en diciembre y alados maduros en vuelo a las 3 a.m. en una noche húmeda y brumosa de marzo (vuelo de cerca de media hora sin emparejamiento observado). En todas las colonias examinadas se hallaron larvas termitófilas de la polilla tineida <i>Plastopolypus tentatrix</i>.",
+     "src": [
+      "S0736"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0221",
    "citation": "Reinhard, J.; Kaib, M. 1995. Interaction of pheromones during food exploitation by the termite Schedorhinotermes lamanianus. Physiological Entomology 20(3).",
    "doi": "10.1111/j.1365-3032.1995.tb00011.x"
+  },
+  {
+   "id": "S0736",
+   "citation": "Kemp, P. B. 1955. The termites of north-eastern Tanganyika: their distribution and biology. Bulletin of Entomological Research, 46: 113–135.",
+   "url": "https://archive.org/details/bulletin-of-entomological-research_1955-1956_46"
   }
  ]
 }

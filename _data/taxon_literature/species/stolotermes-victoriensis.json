@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "腹板腺与后腹板腺",
@@ -53,6 +53,59 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "原始描述与量度",
+   "heading_en": "Original description and measurements",
+   "heading_es": "Descripción original y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1921）研究，维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）依据 F. E. Wilson 于 1 月 1 日在澳大利亚维多利亚州比肯斯菲尔德（Beaconsfield）朽木中采得的一个小型蚁群（含卵、幼蚁、若蚁、成熟及未成熟有翅成虫、3 头兵蚁及蚁后）描述。有翅成虫触角 16 节，前胸背板长 0.50 mm、宽 0.80 mm，连翅长 11.0 mm，去翅长 6.5 mm，前翅长 9.00 mm、宽 2.82 mm，后翅长 8.50 mm、宽 2.82 mm，胫距式 3:3:2，尾须 3 节（长 0.282 mm）。",
+     "text_en": "According to Hill (1921), <i>Stolotermes victoriensis</i> was described from a small colony containing eggs, larvae, nymphs, mature and immature alates, 3 soldiers, and a queen, taken in a rotten log on January 1 at Beaconsfield, Victoria, Australia (F. E. Wilson). Imagoes had 16-jointed antennae, pronotum 0.50 mm long by 0.80 mm wide, length with wings 11.0 mm and without wings 6.5 mm, forewing 9.00 × 2.82 mm, hindwing 8.50 × 2.82 mm, tibial spines 3:3:2, and 3-jointed cerci (0.282 mm).",
+     "text_es": "Según Hill (1921), <i>Stolotermes victoriensis</i> se describió a partir de una pequeña colonia con huevos, larvas, ninfas, alados maduros e inmaduros, 3 soldados y una reina, hallada en un tronco podrido el 1 de enero en Beaconsfield, Victoria, Australia (F. E. Wilson). Los alados presentaban antenas de 16 artejos, pronoto de 0.50 mm de largo por 0.80 mm de ancho, longitud con alas de 11.0 mm y sin alas de 6.5 mm, ala anterior de 9.00 × 2.82 mm, ala posterior de 8.50 × 2.82 mm, espinas tibiales 3:3:2 y cercos de 3 artejos (0.282 mm).",
+     "src": [
+      "S0694"
+     ]
+    },
+    {
+     "text": "根据 Hill（1921）研究，模式蚁群中 3 头兵蚁的全长分别为 7.00、8.50 与 9.50 mm，头宽分别为 1.41、1.73 与 1.83 mm；其中较大的 2 头兵蚁具着色素复眼及不同长度的翅芽，3 头兵蚁均具腹刺。与近缘的棕角胄白蚁（<i>Stolotermes brunneicornis</i>）相比，维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）有翅成虫头部无明显中缝，两眼间无拟单眼状中斑，触角特征不同，且连翅总长短 2 mm。",
+     "text_en": "According to Hill (1921), the 3 soldiers found in the type colony of <i>Stolotermes victoriensis</i> measured 7.00, 8.50, and 9.50 mm in total length, with head widths of 1.41, 1.73, and 1.83 mm; the two larger soldiers possessed pigmented eyes and wing rudiments, and all three bore styli. It differs from <i>Stolotermes brunneicornis</i> in lacking an evident median head suture and a median false ocellus-like spot between the eyes, in its antennal structure, and in being 2 mm shorter with wings.",
+     "text_es": "Según Hill (1921), los 3 soldados hallados en la colonia tipo de <i>Stolotermes victoriensis</i> midieron 7.00, 8.50 y 9.50 mm de longitud total, con anchos cefálicos de 1.41, 1.73 y 1.83 mm; los dos mayores presentaban ojos pigmentados y esbozos alares, y los tres tenían estilos. Difiere de <i>Stolotermes brunneicornis</i> por carecer de sutura cefálica media evidente y de mancha media oceloide entre los ojos, por sus antenas distintas y por ser 2 mm más corto con alas.",
+     "src": [
+      "S0694"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态特征、兵蚁变异与分布",
+   "heading_en": "Morphology, soldier variation, and distribution",
+   "heading_es": "Morfología, variación de soldados y distribución",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1921）研究，维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）（当时置于 Stolotermitinae 亚科，本站现置于胄白蚁科 Stolotermitidae）依据 1 月 1 日 F. E. Wilson 采自澳大利亚维多利亚州比肯斯菲尔德（Beaconsfield）腐木中的一个小巢群描述，巢内包含卵、幼虫、若虫、成熟与未成熟有翅成虫、3 头兵蚁及 1 头蚁后。该种与塔斯马尼亚的棕角胄白蚁（<i>Stolotermes brunneicornis</i>）近缘，但区别在于头部缺乏明显中缝及复眼间的假单眼状中斑、触角 16 节且形态不同，含翅体长较后者短 2 mm。模式巢群的 3 头兵蚁中，有 2 头头部明显更宽且更圆、复眼具色素并分别具中长和很长的翅芽，3 头兵蚁均具尾突。",
+     "text_en": "According to Hill (1921), <i>Stolotermes victoriensis</i> (then placed in subfamily Stolotermitinae; this site currently places it in family Stolotermitidae) was described from a small colony collected on 1 January by F. E. Wilson in a rotten log at Beaconsfield, Victoria, comprising eggs, larvae, nymphs, mature and immature alates, 3 soldiers, and a queen. It is closely allied to <i>Stolotermes brunneicornis</i> from Tasmania, differing in lacking an evident median head suture and a median false ocellus-like spot between the eyes, having distinctly different 16-segmented antennae, and being 2 mm shorter with wings. Two of the 3 type soldiers had distinctly wider and more rounded heads, pigmented eyes, and moderately long to very long wing rudiments; styli were present in all 3 soldiers.",
+     "text_es": "Según Hill (1921), <i>Stolotermes victoriensis</i> (ubicada entonces en la subfamilia Stolotermitinae; este sitio la sitúa actualmente en la familia Stolotermitidae) se describió a partir de una pequeña colonia recolectada el 1 de enero por F. E. Wilson en un tronco podrido en Beaconsfield, Victoria, compuesta por huevos, larvas, ninfas, alados maduros e inmaduros, 3 soldados y una reina. Está estrechamente emparentada con <i>Stolotermes brunneicornis</i> de Tasmania, de la que difiere por carecer de sutura cefálica media evidente y de una mancha media similar a un falso ocelo entre los ojos, por presentar antenas de 16 segmentos claramente distintas y por ser 2 mm más corta con alas. Dos de los 3 soldados tipo tenían la cabeza notablemente más ancha y redondeada, ojos pigmentados y rudimentos alares moderadamente largos a muy largos; los estilos estaban presentes en los 3 soldados.",
+     "src": [
+      "S0877"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁形态比较",
+   "heading_en": "Soldier morphological comparisons",
+   "heading_es": "Comparaciones morfológicas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1942）研究，产自澳大利亚维多利亚州墨尔本附近的维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）与非洲胄白蚁（<i>Stolotermes africanus</i>）相比，兵蚁头部较圆、上颚较直，左上颚第 1 缘齿按比例较长，后颏前端两侧较为平行，前、中足胫节具 3 枚端刺。",
+     "text_en": "According to Emerson (1942), specimens of <i>Stolotermes victoriensis</i> from the vicinity of Melbourne, Victoria, Australia, differ from <i>Stolotermes africanus</i> in having a rounder soldier head, straighter mandibles, a proportionately longer first marginal tooth on the left mandible, and somewhat more parallel sides of the anterior end of the postmentum; the fore and middle tibiae bear 3 apical spines.",
+     "text_es": "Según Emerson (1942), los ejemplares de <i>Stolotermes victoriensis</i> de las cercanías de Melbourne, Victoria, Australia, se diferencian de <i>Stolotermes africanus</i> por tener la cabeza del soldado más redondeada, mandíbulas más rectas, el primer diente marginal de la mandíbula izquierda proporcionalmente más largo y los lados del extremo anterior del posmento algo más paralelos; las tibias anteriores y medias tienen 3 espinas apicales.",
+     "src": [
+      "S0881"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -64,6 +117,21 @@
    "id": "S0585",
    "citation": "Hill, G. F. 1926. Australian termites (Isoptera). Notes on Stolotermes, Calotermes, and Coptotermes, with descriptions of new species. Proceedings of the Royal Society of Victoria, 38 (N.S.).",
    "url": "https://archive.org/details/biostor-258710"
+  },
+  {
+   "id": "S0694",
+   "citation": "Hill, G. F. 1921. New and rare Australian termites, with notes on their biology. Proceedings of the Linnean Society of New South Wales, 46: 433–456.",
+   "url": "https://doi.org/10.5962/bhl.part.14032"
+  },
+  {
+   "id": "S0877",
+   "citation": "Hill, G. F. 1921. New and rare Australian termites, with notes on their biology. (pp. 433–456).",
+   "url": "https://archive.org/details/biostor-54886"
+  },
+  {
+   "id": "S0881",
+   "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
+   "url": "https://archive.org/details/relationsrelictno11emer"
   }
  ]
 }

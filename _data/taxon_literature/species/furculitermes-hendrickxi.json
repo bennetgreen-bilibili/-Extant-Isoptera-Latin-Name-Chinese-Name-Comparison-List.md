@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "模式标本、生境与兵蚁鉴别特征",
+   "heading_en": "Type material, habitat, and soldier diagnosis",
+   "heading_es": "Material tipo, hábitat y diagnosis del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1960）研究，亨德里克斯叉白蚁（<i>Furculitermes hendrickxi</i>）为基于 1 头正模兵蚁记述的新种（该研究当时置于白蚁科（Termitidae）白蚁亚科（Termitinae），本站现置于方白蚁亚科（Cubitermitinae））。正模采自比属刚果埃普卢河畔的普特南营地（1°24′ N，28°36′ E），采集日期为 1948 年 5 月 12 日，与 2 头威尼弗雷德叉白蚁（<i>Furculitermes winifredae</i>）兵蚁同瓶保存，生境为地面树侧方白蚁属（<i>Cubitermes</i>）的旧封顶蚁巢，同巢共栖有刻痕白蚁属（<i>Crenetermes</i>）、节白蚁属（<i>Noditermes</i>）与近扭白蚁属（<i>Pericapritermes</i>）。兵蚁头顶侧面观平坦或略呈凸形，额突后方无凹陷，头部两侧向前收窄，触角 15 节；上唇外缘略凸且侧叶相对较短，可据此与体型相近的威尼弗雷德叉白蚁（<i>Furculitermes winifredae</i>）明显区分；上颚外缘弧度较均匀，不同于头顶侧面凹陷、上颚肘状弯折更明显的急弯叉白蚁（<i>Furculitermes cubitalis</i>）。",
+     "text_en": "According to Emerson (1960), <i>Furculitermes hendrickxi</i> was described as a new species from a single holotype soldier (placed at the time in Termitinae of Termitidae; currently placed in Cubitermitinae on this site). It was collected on May 12, 1948, at Camp Putnam (1°24′ N, 28°36′ E) on the Epulu River in the Belgian Congo, in a vial containing two soldiers of <i>Furculitermes winifredae</i>, from an old capped <i>Cubitermes</i> nest on the side of a tree at ground level together with <i>Crenetermes</i>, <i>Noditermes</i>, and <i>Pericapritermes</i>. The soldier head is flat or very slightly convex in profile with no concavity behind the frontal projection, sides converging anteriorly, and 15-article antennae. Its somewhat convex labral outer margin and relatively short lateral lobes distinguish it from the similarly sized <i>Furculitermes winifredae</i>, while its evenly convex outer mandibular edges contrast with the more elbowed mandibles and concave head profile of <i>Furculitermes cubitalis</i>.",
+     "text_es": "Según Emerson (1960), <i>Furculitermes hendrickxi</i> fue descrita como una nueva especie a partir de un único soldado holotipo (ubicada entonces en Termitinae de Termitidae; actualmente en Cubitermitinae en este sitio). Fue recolectada el 12 de mayo de 1948 en Camp Putnam (1°24′ N, 28°36′ E), junto al río Epulu en el Congo Belga, en un vial con dos soldados de <i>Furculitermes winifredae</i>, dentro de un nido viejo cubierto de <i>Cubitermes</i> en la base de un árbol junto con <i>Crenetermes</i>, <i>Noditermes</i> y <i>Pericapritermes</i>. El soldado presenta la parte superior de la cabeza plana o ligeramente convexa de perfil sin concavidad detrás de la proyección frontal, lados convergentes hacia delante y antenas de 15 artejos. El margen externo del labro algo convexo y los lóbulos laterales relativamente cortos lo diferencian de <i>Furculitermes winifredae</i>, de tamaño similar, mientras que el borde externo de las mandíbulas uniformemente convexo contrasta con las mandíbulas más acodadas y el perfil cefálico cóncavo de <i>Furculitermes cubitalis</i>.",
+     "src": [
+      "S0100"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0100",
+   "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates, 1988: 1–49.",
+   "url": "https://archive.org/details/sixnewgenerater1988emer"
+  }
+ ]
+}

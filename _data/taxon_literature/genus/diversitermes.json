@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级修订与客虫记录",
@@ -38,6 +38,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类地位、形态特征与采集记录",
+   "heading_en": "Taxonomic status, morphology, and collection records",
+   "heading_es": "Posición taxonómica, morfología y registros de recolección",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1926）研究，该文当时将歧白蚁属（<i>Diversitermes</i>）作为象白蚁属（<i>Nasutitermes</i>）下的一个亚属处理，指出其典型特征为体色较浅、兵蚁三型（大型、中型与小型）、触角 13 节且足相对较短（后足胫节短于头全长）。作者在讨论当时置于歧白蚁属（<i>Diversitermes</i>）的黑头快白蚁（<i>Velocitermes melanocephalus</i>，本站现置于快白蚁属（<i>Velocitermes</i>））时指出，该种虽具三型兵蚁和较短的足，却体色较深且触角 14 节，处于歧白蚁属（<i>Diversitermes</i>）与快白蚁属（<i>Velocitermes</i>）之间的过渡位置，提示这两个亚属的划分可能并不成立。",
+     "text_en": "According to Snyder (1926), <i>Diversitermes</i> was then treated as a subgenus of <i>Nasutitermes</i>, characterized by light-colored, trimorphic soldiers with 13-segmented antennae and relatively short legs (hind tibiae shorter than the entire head). When discussing <i>Velocitermes melanocephalus</i> (placed by Snyder in subgenus <i>Diversitermes</i>, now in genus <i>Velocitermes</i>), he noted that its dark coloration, 14-segmented antennae, trimorphic soldiers, and relatively short legs placed it in an intermediate position between <i>Diversitermes</i> and <i>Velocitermes</i>, suggesting that these two subgenera might not be valid.",
+     "text_es": "Según Snyder (1926), <i>Diversitermes</i> se trataba entonces como un subgénero de <i>Nasutitermes</i>, caracterizado por soldados trimórficos de color claro, con antenas de 13 segmentos y patas relativamente cortas (tibias posteriores más cortas que la longitud total de la cabeza). Al analizar <i>Velocitermes melanocephalus</i> (incluida entonces en el subgénero <i>Diversitermes</i>, hoy en el género <i>Velocitermes</i>), señaló que su coloración oscura, antenas de 14 segmentos, soldados trimórficos y patas relativamente cortas la situaban en una posición intermedia entre <i>Diversitermes</i> y <i>Velocitermes</i>, lo que indicaba que estos dos subgéneros podrían no ser válidos.",
+     "src": [
+      "S0082"
+     ]
+    },
+    {
+     "text": "根据 Snyder（1926）研究，Mulford 亚马逊流域生物考察在玻利维亚采集到 2 个已知的歧白蚁属（<i>Diversitermes</i>）物种：栗头歧白蚁（<i>Diversitermes castaniceps</i>）采自图穆帕萨（Tumupasa，1921 年 12 月，含大、中、小型兵蚁及工蚁）；多兵歧白蚁（<i>Diversitermes diversimiles</i>）采自埃斯皮亚（Espia）、贝尼河的科罗拉多河（Rio Colorado，1921 年 9 月）、罗萨里奥（Rosario）、卡纳米纳（Canamina）以及圣赫勒拿（S. Helena）。",
+     "text_en": "According to Snyder (1926), the Mulford Biological Exploration collected two known species of <i>Diversitermes</i> in Bolivia: <i>Diversitermes castaniceps</i> from Tumupasa (December 1921; major, intermediate, and minor soldiers and workers), and <i>Diversitermes diversimiles</i> from Espia, Rio Colorado (Rio Beni, September 1921), Rosario, Canamina, and S. Helena.",
+     "text_es": "Según Snyder (1926), la expedición biológica Mulford recolectó dos especies conocidas de <i>Diversitermes</i> en Bolivia: <i>Diversitermes castaniceps</i> en Tumupasa (diciembre de 1921; soldados mayores, intermedios y menores, y obreras), y <i>Diversitermes diversimiles</i> en Espia, Rio Colorado (Rio Beni, septiembre de 1921), Rosario, Canamina y S. Helena.",
+     "src": [
+      "S0082"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -54,6 +77,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0082",
+   "citation": "Snyder, T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921-1922. Proceedings of the United States National Museum 68(14): 1–76.",
+   "url": "https://archive.org/details/biostor-79693"
   }
  ],
  "originals": [

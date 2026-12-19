@@ -1,10 +1,18 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "兵蚁：头囊长至少较 R. nelsonae（均值 1.41 mm）长 0.2 mm，宽至少宽 0.1 mm（R. nelsonae 均值 0.78 mm）。",
+  "有翅成虫：无翅体长 > 4.4 mm，连翅体长 > 8.6 mm；",
+  "前、后翅较 R. nelsonae（前翅均值 5.43 mm）长约 1.0 mm。"
+ ],
  "genus": "reticulitermes",
  "latin": "Reticulitermes flavipes",
- "source": {},
+ "source": {
+  "citation": "Lim S. Y. & Forschler B. T. 2012. A new species of Reticulitermes Holmgren, 1913 (Isoptera: Rhinotermitidae) from the southeastern United States. Insecta Mundi 0252: 1–4.",
+  "id": "S0894",
+  "locator": "pp. 1–2, Diagnosis"
+ },
  "status": "no_source",
  "zh": "北美散白蚁"
 }

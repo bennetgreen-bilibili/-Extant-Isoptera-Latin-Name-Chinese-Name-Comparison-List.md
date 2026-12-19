@@ -31,7 +31,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes stanleyvillensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 17 节，第 3 节小于第 4 节，第 4 节小于第 2 节。"
+    ],
+    "color": [
+     "头红黄色，两侧略圆并向前微收敛，疏被刚毛。",
+     "触角基后具小而略着色的眼斑，其上方有淡色点（可能为退化单眼）。",
+     "上颚深褐或黑色，齿式与粗度同 O. schmitzi。"
+    ],
+    "measurements": [
+     "量度（mm）：头长 5.77，头宽 3.15–3.24，触角长 3.06，前胸背板长 1.09、宽 2.15，后足胫节长 2.54，左上颚长 2.01–2.10。"
+    ],
+    "pilosity": [
+     "头红黄色，两侧略圆并向前微收敛，疏被刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板前后缘均凹缺。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes stanleyvillensis",
+  "source": {
+   "citation": "Emerson A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
+   "id": "S0747",
+   "locator": "p. 458, Termes (Termes) stanleyvillensis Emerson"
+  },
+  "status": "ok",
+  "zh": "斯坦利维尔土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-stanleyvillensis/",
  "rank": "species",
  "subspecies": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "坦噶尼喀农田的巢室密度",
@@ -106,6 +106,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "东非种类修订与模式种核定",
+   "heading_en": "East African Revision and Type Species",
+   "heading_es": "Revisión en África oriental y especie tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Bacchus（1997）研究，小白蚁属（<i>Microtermes</i>）在肯尼亚、马拉维、坦桑尼亚与赞比亚共记述 20 个物种（其中 12 个为科学新种，12 个仅据非生殖品级建立），分布跨越 Keay（1959）划分的 6 个植被带（山地群落、沿海森林—稀树草原镶嵌带、湿润林地、<i>Brachystegia</i> 林地（miombo）、干燥林地及具金合欢与没药灌丛的木本草原）；各国记录种数分别为肯尼亚 12 种、赞比亚 6 种、坦桑尼亚 5 种、马拉维 4 种。",
+     "text_en": "According to Bacchus (1997), 20 species of <i>Microtermes</i> are recorded across Kenya (12 species), Zambia (6), Tanzania (5), and Malawi (4), including 12 newly described species (12 known from sterile castes only). These species occur across 6 vegetation zones defined by Keay (1959), from montane communities and coastal forest–savanna mosaics to moist, miombo, and dry woodlands and wooded steppe.",
+     "text_es": "Según Bacchus (1997), se registran 20 especies de <i>Microtermes</i> en Kenia (12 especies), Zambia (6), Tanzania (5) y Malawi (4), incluidas 12 especies nuevas para la ciencia (12 conocidas únicamente a partir de castas estériles). Estas especies ocupan 6 zonas de vegetación definidas por Keay (1959), desde comunidades montanas y mosaicos costeros bosque-sabana hasta bosques húmedos, miombo, bosques secos y estepa arbolada.",
+     "src": [
+      "S0647"
+     ]
+    },
+    {
+     "text": "根据 Bacchus（1997）研究，Wasmann（1902）建立小白蚁属（<i>Microtermes</i>）时包含 3 个物种并指定可疑小白蚁（<i>Microtermes incertus</i>）为模式种；针对 Chatterjee 与 Thakur（1964）将斯里兰卡旧种名 <i>Microtermes globicola</i> 误定为模式种的主张，Bacchus（1997）在核对 Wasmann（1902）原文后予以驳回，维持可疑小白蚁（<i>Microtermes incertus</i>）作为模式种，并注明该种模式标本未在柏林自然历史博物馆（MNHU）检得。",
+     "text_en": "According to Bacchus (1997), Wasmann (1902) originally included 3 species when establishing <i>Microtermes</i> and validly designated <i>Microtermes incertus</i> (as <i>Termes incertus</i>) as the type species. After examining Wasmann (1902), Bacchus rejected the claim of Chatterjee and Thakur (1964) designating <i>Microtermes globicola</i> as type species, while noting that the type specimen of <i>Microtermes incertus</i> could not be located in MNHU, Berlin.",
+     "text_es": "Según Bacchus (1997), Wasmann (1902) incluyó originalmente 3 especies al establecer <i>Microtermes</i> y designó válidamente a <i>Microtermes incertus</i> (como <i>Termes incertus</i>) como especie tipo. Tras examinar el trabajo de Wasmann (1902), Bacchus rechazó la propuesta de Chatterjee y Thakur (1964) de designar a <i>Microtermes globicola</i> como especie tipo, señalando además que el ejemplar tipo de <i>Microtermes incertus</i> no se encontró en el MNHU de Berlín.",
+     "src": [
+      "S0647"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -132,6 +155,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0647",
+   "citation": "Bacchus, S. 1997. Microtermes in East Africa (Isoptera: Termitidae: Macrotermitinae). Bulletin of the Natural History Museum, London (Entomology) 66(2): 123–171.",
+   "url": "https://doi.org/10.5281/zenodo.16060443"
   }
  ],
  "originals": []

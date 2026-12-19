@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "分类与分布",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "形态系统发育位置",
+   "heading_en": "Morphological phylogenetic position",
+   "heading_es": "Posición filogenética morfológica",
+   "paragraphs": [
+    {
+     "text": "根据 Donovan 等（2000）研究，东方白蚁属（<i>Orientotermes</i>，当时置于白蚁亚科 Termitinae，本站现置于始钩白蚁亚科 Protohamitermitinae）是该研究纳入的仅有的两个无兵蚁旧白蚁亚科属之一，与始钩白蚁属（<i>Protohamitermes</i>）关系密切，这一结果与 Ahmad（1976）依据大颚结构的结论一致。该属虽在 1972 年弓白蚁亚科（Amitermitinae）被并入后才描述，但作者指出按其形态理应归入原弓白蚁亚科类群。同时，形态支序树并不支持其与唇白蚁属（<i>Labritermes</i>）密切近缘的传统观点。",
+     "text_en": "According to Donovan et al. (2000), <i>Orientotermes</i> (placed in Termitinae sensu lato at the time; currently placed in Protohamitermitinae on this site) was one of only two soldierless genera of that subfamily included in the cladistic analysis and grouped closely with <i>Protohamitermes</i>, agreeing with Ahmad's (1976) assessment based on mandible structure. Described after Amitermitinae was synonymized in 1972, it would reasonably have been placed in that group. However, the consensus tree did not support a close alliance with <i>Labritermes</i>.",
+     "text_es": "Según Donovan et al. (2000), <i>Orientotermes</i> (ubicado entonces en Termitinae sensu lato; actualmente en Protohamitermitinae en este sitio) fue uno de los dos únicos géneros sin soldados de esa subfamilia incluidos en el análisis cladístico y se agrupó estrechamente con <i>Protohamitermes</i>, en concordancia con Ahmad (1976) a partir de la estructura mandibular. Aunque se describió tras la sinonimización de Amitermitinae en 1972, habría correspondido a ese grupo. Sin embargo, el árbol de consenso no respaldó una estrecha afinidad con <i>Labritermes</i>.",
+     "src": [
+      "S0852"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0852",
+   "citation": "Donovan, S. E., Jones, D. T., Sands, W. A., & Eggleton, P. 2000. Morphological phylogenetics of termites (Isoptera). Biological Journal of the Linnean Society, 70: 467–513.",
+   "url": "https://doi.org/10.1006/bijl.1999.0428"
   }
  ]
 }

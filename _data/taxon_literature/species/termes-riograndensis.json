@@ -1,0 +1,26 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "分类处理与形态量度",
+   "heading_en": "Taxonomic treatment and measurements",
+   "heading_es": "Tratamiento taxonómico y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1903）研究，该书当时将里奥格兰德白蚁（<i>Termes riograndensis</i>，Jhering, 1887）列为 <i>Mirotermes saltans</i> 的异名（本站现采用里奥格兰德白蚁 <i>Termes riograndensis</i> 为有效名，并将 <i>Mirotermes saltans</i> 列为异名）。Silvestri 记述了该种有翅成虫、蚁后及若虫的形态特征：有翅成虫触角 15 节，第 3 节几乎为第 2 节的三分之一长，第 4 节为第 3 节的两倍长并与第 5 节近等长；带翅体长 10 mm，去翅体长 5 mm，前翅长 8.3 mm，后翅长 8 mm，头宽 0.8 mm，蚁后体长 17.5 mm、腹宽 4.5 mm。",
+     "text_en": "According to Silvestri (1903), <i>Termes riograndensis</i> (Jhering, 1887) was listed as a synonym under <i>Mirotermes saltans</i> (this site currently accepts <i>Termes riograndensis</i> as valid with <i>Mirotermes saltans</i> as a synonym). Silvestri described the winged adult, queen, and nymph: the imago has 15-segmented antennae (third segment nearly one-third the length of the second, fourth twice the third and subequal to the fifth), total length with wings 10 mm, body length 5 mm, forewing 8.3 mm, hind wing 8 mm, head width 0.8 mm; the queen measures 17.5 mm long with abdomen width 4.5 mm.",
+     "text_es": "Según Silvestri (1903), <i>Termes riograndensis</i> (Jhering, 1887) fue listada como sinónimo bajo <i>Mirotermes saltans</i> (este sitio acepta actualmente <i>Termes riograndensis</i> como nombre válido y <i>Mirotermes saltans</i> como sinónimo). Silvestri describió el adulto alado, la reina y la ninfa: el imago presenta antenas de 15 artejos (tercero casi un tercio del segundo, cuarto el doble del tercero y subigual al quinto), longitud total con alas 10 mm, longitud corporal 5 mm, ala anterior 8.3 mm, ala posterior 8 mm y ancho cefálico 0.8 mm; la reina mide 17.5 mm de largo y 4.5 mm de ancho abdominal.",
+     "src": [
+      "S0766"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0766",
+   "citation": "Silvestri, F. 1903. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'America Meridionale. Redia, 1: 1–234."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "形态重描述、生境与遗传分化",
+   "heading_en": "Redescription, ecology, and genetic divergence",
+   "heading_es": "Redescripción, ecología y divergencia genética",
+   "paragraphs": [
+    {
+     "text": "根据 Ghesini 等（2014）研究，基于以色列 5 地（Sdot-Yam、Holon、Karmia、Bor Mashash 与 Hazeva，海拔 −140 m 至 400 m）9 巢采集的 53 头兵蚁与 40 头有翅成虫（该种有翅成虫为首次描述），重新界定了西奈头长白蚁（<i>Longicaputermes sinaicus</i>，原置于木白蚁属 <i>Kalotermes</i>）。兵蚁分为短头型（28 头，头长 1.88–2.53 mm、上颚长 1.04–1.32 mm）与长头型（25 头，头长 2.75–4.06 mm、上颚长 1.19–1.71 mm），触角 13–18 节（众数 16 节）；87% 的兵蚁具极小退化眼（扫描电镜可见少数分离小眼面）。有翅成虫触角 16–20 节（众数 17 节），前翅长 7.25–8.8 mm、后翅长 7.35–9.00 mm。",
+     "text_en": "According to Ghesini et al. (2014), based on 53 soldiers and 40 alates (first description of the alate caste) from nine colonies across five Israeli localities (Sdot-Yam, Holon, Karmia, Bor Mashash, and Hazeva; −140 to 400 m elevation), <i>Longicaputermes sinaicus</i> (formerly in <i>Kalotermes</i>) was redefined. Soldiers fall into two size groups: short-headed (n = 28, head length 1.88–2.53 mm, mandible length 1.04–1.32 mm) and long-headed (n = 25, head length 2.75–4.06 mm, mandible length 1.19–1.71 mm), with 13–18 antennal articles (mode 16); 87% possess rudimentary eyes visible as separated facets under SEM. Alates have 16–20 antennal articles (mode 17), forewing length 7.25–8.8 mm, and hindwing length 7.35–9.00 mm.",
+     "text_es": "Según Ghesini et al. (2014), a partir de 53 soldados y 40 alados (primera descripción de la casta alada) de nueve colonias en cinco localidades de Israel (Sdot-Yam, Holon, Karmia, Bor Mashash y Hazeva; de −140 a 400 m de altitud), se redefinió <i>Longicaputermes sinaicus</i> (antes en <i>Kalotermes</i>). Los soldados se dividen en cabeza corta (n = 28, longitud cefálica 1,88–2,53 mm, mandibular 1,04–1,32 mm) y cabeza larga (n = 25, longitud cefálica 2,75–4,06 mm, mandibular 1,19–1,71 mm), con 13–18 artejos antenales (moda 16); el 87% presenta ojos rudimentarios visibles bajo microscopio electrónico de barrido. Los alados poseen 16–20 artejos antenales (moda 17), alas anteriores de 7,25–8,8 mm y posteriores de 7,35–9,00 mm.",
+     "src": [
+      "S0843"
+     ]
+    },
+    {
+     "text": "根据 Ghesini 等（2014）研究，西奈头长白蚁（<i>Longicaputermes sinaicus</i>）在以色列沿岸平原的稳定与半稳定沙丘中主要栖息于与活株相连的灌木枯根及枯枝内，在干旱的阿拉瓦谷亦见于柽柳与梭梭等荒漠灌木。遗传分析共测得 5 种 COII 单倍型与 3 种 16S 单倍型，其与木白蚁属（<i>Kalotermes</i>）物种间的 COII 核苷酸 p 距离高达 19.6–22.5%，超过了木白蚁科（<i>Kalotermitidae</i>）内许多属间距离（如掠夺角木白蚁 <i>Ceratokalotermes spoliator</i> 与部分木白蚁属物种间仅 13.7%）。",
+     "text_en": "According to Ghesini et al. (2014), in Israel's Coastal Plain <i>Longicaputermes sinaicus</i> inhabits dead roots and branches still attached to live desert shrubs in stable and semi-stable dunes, and in the arid Arava Valley occurs in <i>Tamarix</i> spp. and <i>Haloxylon persicum</i>. Genetic sampling yielded five COII and three 16S haplotypes; COII nucleotide p-distances between this species and <i>Kalotermes</i> spp. reached 19.6–22.5%, exceeding many intergeneric distances within Kalotermitidae (such as 13.7% between <i>Ceratokalotermes spoliator</i> and <i>Kalotermes pallidinotum</i>).",
+     "text_es": "Según Ghesini et al. (2014), en la llanura costera de Israel <i>Longicaputermes sinaicus</i> habita raíces y ramas muertas aún unidas a arbustos vivos en dunas estables y semiestables, y en el árido valle de Aravá se encuentra en <i>Tamarix</i> spp. y <i>Haloxylon persicum</i>. El análisis genético detectó cinco haplotipos de COII y tres de 16S; las distancias p nucleotídicas de COII respecto a las especies de <i>Kalotermes</i> alcanzaron el 19,6–22,5%, superando numerosas distancias intergenéricas en Kalotermitidae (como el 13,7% entre <i>Ceratokalotermes spoliator</i> y <i>Kalotermes pallidinotum</i>).",
+     "src": [
+      "S0843"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0843",
+   "citation": "Ghesini, S., Simon, D. & Marini, M. 2014. Kalotermes sinaicus Kemner (Isoptera, Kalotermitidae): new morphological and genetic evidence, and assignment to the new genus Longicaputermes gen. nov. Insectes Sociaux, 61.",
+   "url": "https://doi.org/10.1007/s00040-013-0335-1"
+  }
+ ]
+}

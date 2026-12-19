@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-19",
  "sections": [
   {
    "heading": "属级记录",
@@ -55,6 +55,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "非洲分布记录",
+   "heading_en": "African distribution",
+   "heading_es": "Distribución en África",
+   "paragraphs": [
+    {
+     "text": "根据 Emerson（1928）研究（当时置于广义鼻白蚁科（<i>Rhinotermitidae</i>），经 2024 年拆分后本站现将沙白蚁属（<i>Psammotermes</i>）置于沙白蚁科（<i>Psammotermitidae</i>）），埃塞俄比亚区仅见该科的 4 个属，其中沙白蚁属（<i>Psammotermes</i>）分布于南非干旱地区、红海沿岸、阿尔及利亚和塞内加尔。",
+     "text_en": "According to Emerson (1928) (placed at the time in Rhinotermitidae sensu lato; placed in Psammotermitidae on this site following the 2024 split), only four genera of that broad family were represented in the Ethiopian region, with <i>Psammotermes</i> occurring in the arid regions of South Africa, the shores of the Red Sea, Algeria, and Senegal.",
+     "text_es": "Según Emerson (1928) (ubicado entonces en Rhinotermitidae sensu lato; asignado a Psammotermitidae en este sitio tras la división de 2024), únicamente cuatro géneros de esa familia amplia estaban representados en la región etiópica, distribuyéndose <i>Psammotermes</i> por las zonas áridas de Sudáfrica, las costas del mar Rojo, Argelia y Senegal.",
+     "src": [
+      "S0747"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +92,11 @@
    "id": "S0008",
    "citation": "Hellemans, S.; Rocha, M. M.; Wang, M.; et al. 2024. Genomic data provide insights into the classification of extant termites. Nature Communications.",
    "doi": "10.1038/s41467-024-51028-y"
+  },
+  {
+   "id": "S0747",
+   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
+   "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
   }
  ]
 }

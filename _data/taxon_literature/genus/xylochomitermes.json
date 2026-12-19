@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-19",
+ "sections": [
+  {
+   "heading": "属的建立、形态与生物学",
+   "heading_en": "Establishment, Morphology, and Biology",
+   "heading_es": "Establecimiento, morfología y biología",
+   "paragraphs": [
+    {
+     "text": "根据 Miller（1990）研究，木堆白蚁属（<i>Xylochomitermes</i>）为新建立的澳大利亚白蚁亚科（Termitinae）属，包含 6 个种（其中 2 个新种、4 个移自白蚁属（<i>Termes</i>）的新组合），模式种为梅尔维尔木堆白蚁（<i>Xylochomitermes melvillensis</i>）。属名取自希腊语木质蚁冢之意，该属物种取食部分腐朽或风化的木材，以特征性的脆性木质材料构筑巢体。",
+     "text_en": "According to Miller (1990), <i>Xylochomitermes</i> was erected as a new Australian genus of Termitinae comprising 6 species (2 new species and 4 new combinations transferred from <i>Termes</i>), with <i>Xylochomitermes melvillensis</i> designated as type species. The genus name refers to its distinctive brittle woody nests; species feed on partially decayed or weathered wood.",
+     "text_es": "Según Miller (1990), <i>Xylochomitermes</i> fue establecido como un nuevo género australiano de Termitinae que comprende 6 especies (2 especies nuevas y 4 nuevas combinaciones transferidas desde <i>Termes</i>), con <i>Xylochomitermes melvillensis</i> como especie tipo. El nombre alude a sus característicos nidos leñosos y quebradizos; las especies se alimentan de madera parcialmente descompuesta o meteorizada.",
+     "src": [
+      "S0080"
+     ]
+    },
+    {
+     "text": "根据 Miller（1990）研究，木堆白蚁属（<i>Xylochomitermes</i>）兵蚁头壳两侧平行、通常狭长，额突发达而侧突缺失，触角 14 节（偶 13 节），胫节距式 3:2:2；有翅成虫左大颚指数始终小于 1.0，触角 15 节（偶 14 节）；消化道第一后肠节（P1）不同程度膨大但在肠瓣前最窄，第三后肠节（P3）仅单一节段，具发达马氏管囊。该属与棒颚白蚁属（<i>Ephelotermes</i>）最接近，但保留了未经前端特化的单一第三后肠节（P3）等原始特征。",
+     "text_en": "According to Miller (1990), soldiers of <i>Xylochomitermes</i> have a parallel-sided, usually long and narrow head capsule, a well-developed frontal tubercle with lateral tubercles absent, 14 (rarely 13) antennal articles, and tibial spurs 3:2:2. Winged adults have a left mandible index always less than 1.0 and 15 (rarely 14) antennal articles; in the digestive tract, P1 is dilated but narrowest immediately before the enteric valve, P3 consists of a single unmodified section, and the malpighian sac is well developed. It is closest to <i>Ephelotermes</i>.",
+     "text_es": "Según Miller (1990), los soldados de <i>Xylochomitermes</i> poseen una cápsula cefálica de lados paralelos, generalmente larga y estrecha, un tubérculo frontal bien desarrollado sin tubérculos laterales, antenas de 14 (rara vez 13) artejos y espolones tibiales 3:2:2. Los alados presentan un índice mandibular izquierdo siempre menor de 1,0 y antenas de 15 (rara vez 14) artejos; en el tubo digestivo, P1 está dilatado pero se estrecha justo antes de la válvula entérica, P3 consta de una sola sección sin modificar y el saco de Malpighi está bien desarrollado. El género más próximo es <i>Ephelotermes</i>.",
+     "src": [
+      "S0080"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0080",
+   "citation": "Miller, L. R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282.",
+   "url": "https://doi.org/10.1071/IT9901147"
+  }
+ ]
+}
