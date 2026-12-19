@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2031,
+ "count": 2032,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -16393,6 +16393,17 @@
    "s": "odontotermes-oblongatus",
    "t": "上颚深褐，基部较浅；上颚粗壮而厚，端部弯曲，左上颚近中部之前具一发达的侧向齿，右上颚近中部具一不明显的齿突。",
    "z": "矩形土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes okahandjae",
+   "s": "odontotermes-okahandjae",
+   "t": "大兵蚁头极其粗大厚实（1.5 mm），具一条自一侧上颚基部横贯至另一侧上颚基部的粗脊。上颚较短，约为头长之半，粗壮宽阔，末端内弯；左上颚中部具一清晰小三角齿，齿下切缘具锯齿。",
+   "z": "奥卡汉贾土白蚁"
   },
   {
    "b": "species",

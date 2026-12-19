@@ -1,10 +1,38 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 17 节。"
+   ],
+   "head": [
+    "头长仅略大于头宽，后部明显更宽更厚，两侧微弧向前变窄，后缘宽圆，前部被横脊截断。",
+    "上颚较短，约为头长之半，粗壮宽阔，末端内弯；"
+   ],
+   "labrum": [
+    "脊顶双曲，前方斜向上唇，后方斜入一较深的三角形凹陷，凹陷中央具一条短而清晰的中隆线。",
+    "上唇较短、钝三角形。"
+   ],
+   "mandibles": [
+    "大兵蚁头极其粗大厚实（1.5 mm），具一条自一侧上颚基部横贯至另一侧上颚基部的粗脊。",
+    "上颚较短，约为头长之半，粗壮宽阔，末端内弯；",
+    "左上颚中部具一清晰小三角齿，齿下切缘具锯齿。"
+   ],
+   "measurements": [
+    "头长仅略大于头宽，后部明显更宽更厚，两侧微弧向前变窄，后缘宽圆，前部被横脊截断。",
+    "大兵蚁头宽 3.5–5.0 mm，连颚头长 5.7–6.4 mm，无颚头长 3.8–4.3 mm；",
+    "小兵蚁头宽 2.1–2.3 mm。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes okahandjae",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Claude Fuller (1922). The termites of South Africa.",
+  "id": "S0484",
+  "locator": "pp. 92–93 (S. Afr. J. Nat. Hist. 3(2)), originally as Odontotermes okahandjae sp. nov."
+ },
+ "status": "ok",
  "zh": "奥卡汉贾土白蚁"
 }
