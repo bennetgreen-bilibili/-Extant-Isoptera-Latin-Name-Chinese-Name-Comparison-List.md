@@ -162,7 +162,7 @@ html.theme-js .theme-toggle{display:inline-flex}
 .toc-toggle{flex:0 0 26px;width:26px;height:26px;padding:0;border:0;background:transparent;color:var(--accent);font-size:13px;line-height:1;text-align:center;cursor:pointer;border-radius:6px;font-family:inherit;transition:background .12s,color .12s}
 .toc-toggle:hover,.toc-toggle:focus-visible{color:var(--accent-strong);background:var(--accent-soft);outline:none}
 .toc-spacer{flex:0 0 26px}
-.toc-side a{flex:1 1 auto;min-width:0;display:block;padding:3px 8px;color:var(--ink);text-decoration:none;border-radius:6px;border-left:2px solid transparent;transition:color .12s,background .12s}
+.toc-side a{flex:1 1 auto;min-width:0;display:block;padding:3px 8px;color:var(--ink);text-decoration:none;border-radius:6px;border-left:2px solid transparent;word-break:keep-all;overflow-wrap:break-word;transition:color .12s,background .12s}
 .toc-side a:hover{color:var(--accent);background:var(--accent-softer)}
 .toc-side ul ul{padding-left:11px;border-left:1px solid var(--line-soft);margin-left:5px}
 /* 全类群目录最深六层（支系→子支系→科→亚科→属）：四层以后收窄缩进并缩小字号，320px 栏宽才放得下 */
@@ -256,7 +256,7 @@ html.theme-js .theme-toggle{display:inline-flex}
 
 /* ===== 物种详情页（专著双栏版式，零圆角卡片） ===== */
 .species-crumbs{font-size:.88em;color:var(--muted);margin:0 0 16px}
-.species-crumbs a{color:var(--muted);text-decoration:none}
+.species-crumbs a{color:var(--muted);text-decoration:none;word-break:keep-all;overflow-wrap:break-word}
 .species-crumbs a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .taxon-head{padding-bottom:18px;border-bottom:3px double var(--line);margin-bottom:28px}
 .species-meta{color:var(--muted);font-size:.86em;margin:0 0 6px}
@@ -275,6 +275,7 @@ html.theme-js .theme-toggle{display:inline-flex}
 .species-fact{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}
 .species-fact dt{font-size:.82em;font-weight:600;color:var(--muted);margin-bottom:2px}
 .species-fact dd{margin:0;line-height:1.58;color:var(--ink)}
+.species-fact dd a{word-break:keep-all;overflow-wrap:break-word}
 .species-lang-nav{margin:14px 0 0;font-size:.86em;color:var(--muted);line-height:1.65}
 .species-lang-nav a{color:var(--accent);text-decoration:none}
 .species-lang-nav a:hover{text-decoration:underline}
@@ -297,7 +298,7 @@ html.theme-js .theme-toggle{display:inline-flex}
 .siblings-title{font-size:1.02em;font-weight:700;margin:0 0 .75em;line-height:1.5}
 .sibling-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:.3em 1.3em}
 .sibling-list li{margin:0;line-height:1.55;font-size:.95em}
-.sibling-list a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent;transition:color .15s,border-color .15s}
+.sibling-list a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent;word-break:keep-all;overflow-wrap:break-word;transition:color .15s,border-color .15s}
 .sibling-list a:hover{color:var(--accent-strong);border-bottom-color:var(--accent)}
 .sibling-latin{font-family:var(--font-serif);font-style:italic;color:var(--accent-strong)}
 .sibling-zh{color:var(--muted);font-size:.95em}
@@ -418,7 +419,7 @@ html.theme-js .theme-toggle{display:inline-flex}
 .ni-syn-none{color:var(--muted);font-size:.92em}
 .ni-syn-list{margin:0;padding:0;list-style:none}
 .ni-syn-list li{margin:.1em 0;line-height:1.6}
-.ni-syn-list a{color:var(--ink);text-decoration:none}
+.ni-syn-list a{color:var(--ink);text-decoration:none;word-break:keep-all;overflow-wrap:break-word}
 .ni-syn-list a:hover{color:var(--accent-strong);text-decoration:underline}
 .ni-syn-list i{font-family:var(--font-serif);font-style:italic;color:var(--muted);margin-left:6px;font-size:.95em}
 .ni-syn-src{font-size:.8em;font-weight:600;color:var(--accent-strong);margin-left:4px}
@@ -657,7 +658,7 @@ body.ai-byok-open{overflow:hidden}
 /* ===== 科／亚科／属聚合页（.github/workflows/build_taxonomy_pages.py 生成） ===== */
 .taxon-page{max-width:960px;margin:0 auto}
 .taxon-crumbs{font-size:.9em;color:var(--muted);line-height:1.7;margin:0 0 .8em;word-break:break-word}
-.taxon-crumbs a{color:var(--accent-strong);text-decoration:none}
+.taxon-crumbs a{color:var(--accent-strong);text-decoration:none;word-break:keep-all;overflow-wrap:break-word}
 .taxon-crumbs a:hover{text-decoration:underline}
 .taxon-header{margin:0 0 1.2em}
 .taxon-header h1{font-size:1.7em;line-height:1.35;margin:.2em 0}
@@ -667,7 +668,7 @@ body.ai-byok-open{overflow:hidden}
 .taxon-section h2{font-size:1.4em;border-bottom:1px solid var(--line);padding-bottom:.25em;margin-bottom:.6em}
 .taxon-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.3em .9em}
 .taxon-list li{line-height:1.7;font-size:.95em}
-.taxon-list a{color:var(--accent-strong);text-decoration:none}
+.taxon-list a{color:var(--accent-strong);text-decoration:none;word-break:keep-all;overflow-wrap:break-word}
 .taxon-list a:hover{text-decoration:underline}
 .taxon-list a i{font-style:italic}
 .taxon-count{color:var(--muted);font-size:.85em;margin-left:.35em;white-space:nowrap}
