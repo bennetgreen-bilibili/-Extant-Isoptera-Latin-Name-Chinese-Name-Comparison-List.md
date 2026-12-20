@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "count": 927,
+    "count": 929,
     "created": "2026-11-06T16:19:16.272Z",
-    "updated": "2026-12-19T22:10:47+08:00",
+    "updated": "2026-12-20T12:40:19+08:00",
     "notes": "见 .sources/README.md；用 _tools/sources.py 维护"
   },
   "sources": [
@@ -10187,18 +10187,45 @@
           "quote": "1 Mandibles without marginal teeth (Emerson 1950, fig. 4) . . . D. brevicarinatus / - Mandibles with marginal teeth . . . 2 / 2 Apical hook about one-third length of entire mandible . . . D. pantanalis / - Apical hook about one-seventh length of entire mandible (Fig. 1A) . . . 3",
           "locator": "p. 448, Key to Dentispicotermes soldiers",
           "note": "支撑：兵蚁边缘齿有无、末端钩占上颚全长比例"
+        },
+        {
+          "quote": "PARAGUAY. Private Reserve forest (-23.050, -56.728); col. R.H. Scheffrahn; 30MAY2012; 151 m elev.; one holotype soldier and workers under a stone with Termes sp. soldiers and workers and workers of a small undescribed apicotermitine (Fig. 6); vial no. PA537 of the University of Florida Termite Collection (UFTC), Davie, Florida. BOLIVIA. Chochis (-18.107, -60.087); col. R.H. Scheffrahn; 31MAY2013; 510 m elev.; one soldier and workers under a stone with workers of small, medium, and large workers of three undescribed apicotermitine spp.; UFTC no. BO816.",
+          "locator": "pp. 447–448, Material examined",
+          "note": "支撑：正模与检视标本采集地、日期、海拔、伴生物种及 UFTC 编号"
+        },
+        {
+          "quote": "Soldiers of D. trapezia sp. nov. are unique among congeners in having a steep frontal protuberance that is narrowly trapezoidal in lateral view and its posterior margin is angled about 60° from plane of the vertex. Dentispicotermes trapezia sp. nov. is closest to D. globicephalus but the protuberance in the latter is triangular in lateral view and its posterior margin is angled about 30° from plane of the vertex.",
+          "locator": "p. 452, Diagnosis",
+          "note": "支撑：与近缘种 D. globicephalus 的核心鉴别特征"
+        },
+        {
+          "quote": "“Trapezia” refers to the trapezoidal shape of the frontal protuberance in lateral view.",
+          "locator": "p. 452, Etymology",
+          "note": "支撑：种加词词源"
+        },
+        {
+          "quote": "Enteric valve armature (Fig. 5B) composed of six anterior and three posterior cushions. Posterior cushions with small spines becoming larger entering gut lumen. Anterior cushions project into gut lumen, finger-like; composed of fleshy outer lobes and inner ridges, ridges with each with about 100 thorny spines.",
+          "locator": "pp. 451–452, Worker description",
+          "note": "支撑：工蚁肠瓣盔甲结构特征"
         }
       ],
       "used_in": [
+        "_data/etymology/epithets/t.json",
         "_data/morphology_genera.json",
+        "_data/morphology_species/dentispicotermes/dentispicotermes-trapezia.json",
+        "_data/taxon_literature/genus/dentispicotermes.json",
+        "_data/taxon_literature/species/dentispicotermes-trapezia.json",
+        "_data/translations_en/morphology_species/dentispicotermes/dentispicotermes-trapezia.json",
+        "_data/translations_es/morphology_species/dentispicotermes/dentispicotermes-trapezia.json",
         "_tools/fauna/morphology/descriptions/09-unassigned.json"
       ],
       "notes": "D. trapezia 新种描述 + 全属兵蚁检索表；属级特征取自 Introduction 与检索表。",
-      "accessed": "2026-11-07T07:34:05+08:00",
+      "accessed": "2026-12-20T12:40:19+08:00",
       "body_sha256": "b1eadc65803627bfa3ce1c0e8ec3a9586c9dfef9da8021f8002f58a3022a398c",
       "chars": 16384,
       "canonical_key": "doi:10.11646/zootaxa.5536.3.4",
-      "id": "S0102"
+      "id": "S0102",
+      "retrieved_via": "user_provided_pdf"
     },
     {
       "title": "Catalog of the Termites (Isoptera) of the World",
@@ -58274,6 +58301,120 @@
       "accessed": "2026-12-19T22:10:11+08:00",
       "canonical_key": "url:https://archive.org/details/newtermitesfromno13ahma",
       "id": "S0928"
+    },
+    {
+      "title": "A new species of an endemic termite Ampoulitermes zacharia sp.nov (Blattodea: Isoptera: Termitidae: Nasutitermitinae) from Idukki, Kerala, India",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "doi": "10.1007/s42690-024-01387-2",
+      "year": 2024,
+      "authors": [
+        "Edwin Joseph",
+        "Sony Joseph",
+        "V. P. Sandra",
+        "M. D. Jerin",
+        "Anita Binu",
+        "B. Radhika",
+        "S. Samyuktha",
+        "Liz Merin Renjith",
+        "Jobin Mathew"
+      ],
+      "publisher": "International Journal of Tropical Insect Science 44: 2857–2862 (Springer)",
+      "lang": "en",
+      "license": "unknown",
+      "retrieved_via": "user_provided_pdf",
+      "notes": "Received 17 October 2023; Accepted 16 July 2024; Published online 25 November 2024. Describes the second species of the previously monotypic Western Ghats endemic genus Ampoulitermes (A. zacharia), with COI GenBank accession OP870569 and a revised key to soldiers of Ampoulitermes.",
+      "evidence": [
+        {
+          "quote": "A new species Ampoulitermes zacharia Joseph and Mathew sp.nov, is described from Idukki, Kerala, India. The morphometry of the species is discussed, with suitable illustrations. Molecular data based on Cytochrome oxidase I is generated, with which phylogeny is analysed. A revised key to the genus Ampoulitermes is provided.",
+          "locator": "p. 2857, Abstract",
+          "note": "支撑：新种发表、产地、COI 分子数据与检索表修订"
+        },
+        {
+          "quote": "Holotype (Soldier): India, Kerala, Idukki (Mamalakandam), 11/05/22, Edwin Joseph. Colony Code : CMSZ125 CTD Taxonomy ID: 2996095 Paratypes: (10 soldiers and 5 workers) with the same data as holotype.",
+          "locator": "p. 2859, Materials Examined",
+          "note": "支撑：正模与副模标本信息"
+        },
+        {
+          "quote": "Total body length 3.51-3.80 mm (mean 3.64; SD 0.101). Head-capsule dark yellowish brown to dark brown, rostrum dark brown with reddish brown near the tip; antennae brown; body yellowish brown; legs pale yellow. Total head length 1.54–1.62 mm (mean 1.58; SD 0.024) and head width 0.77–0.82 mm (mean 0.79; SD 0.015). Length of the head without the rostrum is 0.85–0.93 mm (mean 0.89; SD 0.02).",
+          "locator": "p. 2859, Soldier description",
+          "note": "支撑：兵蚁形态色泽与量度"
+        },
+        {
+          "quote": "The mesonotum of A. zacharia is smaller than the pronotum and metanotum (Fig. 1), which is a common character found in termites, indicative of its relation with other termite families. Whereas A. wynaadensis has a mesonotum larger than pronotum and metanotum.",
+          "locator": "p. 2861, Discussion",
+          "note": "支撑：与 A. wynaadensis 的核心鉴别特征（中胸背板相对大小）"
+        },
+        {
+          "quote": "Partial DNA fragments of 569 base pair mitochondrial COI gene were obtained from the A. zacharia sample and deposited in NCBI GenBank with accession number OP870569 (Supplementary Data 1).",
+          "locator": "p. 2860, Molecular analysis",
+          "note": "支撑：COI 序列长度与 GenBank 登录号 OP870569"
+        },
+        {
+          "quote": "The name ‘zacharia was taken from the name of the first head of the department of Zoology CMS College Kottayam, Late Mr. P.S. Zacharia.",
+          "locator": "p. 2862, Etymology",
+          "note": "支撑：种加词词源"
+        }
+      ],
+      "used_in": [
+        "_data/etymology/epithets/z.json",
+        "_data/morphology_genera/ampoulitermes.json",
+        "_data/morphology_species/ampoulitermes/ampoulitermes-zacharia.json",
+        "_data/taxon_literature/genus/ampoulitermes.json",
+        "_data/taxon_literature/species/ampoulitermes-zacharia.json",
+        "_data/translations_en/morphology_genera/ampoulitermes.json",
+        "_data/translations_en/morphology_species/ampoulitermes/ampoulitermes-zacharia.json",
+        "_data/translations_es/morphology_genera/ampoulitermes.json",
+        "_data/translations_es/morphology_species/ampoulitermes/ampoulitermes-zacharia.json"
+      ],
+      "accessed": "2026-12-20T12:40:19+08:00",
+      "canonical_key": "doi:10.1007/s42690-024-01387-2",
+      "id": "S0929"
+    },
+    {
+      "title": "Supplementary Materials for Nutritional specialization and social evolution in woodroaches and termites",
+      "source_type": "paper",
+      "reliability": "peer_reviewed",
+      "doi": "10.1126/science.adt2178",
+      "year": 2026,
+      "authors": [
+        "Yingying Cui",
+        "Nathan Lo",
+        "Jacobus J. Boomsma",
+        "Shuai Zhan",
+        "Sheng Li"
+      ],
+      "publisher": "Science 392, eadt2178 (2026)",
+      "lang": "en",
+      "license": "unknown",
+      "retrieved_via": "user_provided_pdf",
+      "notes": "用户提供的是该论文的 Supplementary Materials PDF（共 48 页，含 Supplementary Text、Figs. S1–S9、Tables S1–S5 与 References；不含主文 PDF）。本文仅据该补充材料回答用户提问，未写入物种名录数据。通讯作者为 Nathan Lo、Jacobus J. Boomsma、Shuai Zhan、Sheng Li；作者列于封面为 'Yingying Cui et al.'。",
+      "evidence": [
+        {
+          "quote": "Our documentation, showing that 11 crucial genes for sperm motility were generally lost across all termite genomes that we analyzed, strongly corroborates the strict monogamy at colony founding hypothesis because such losses are consistent with sperm competition being absent. Most of these genes (but not Cfap251, Cfap161-like, Drcp11 and Drcp2) were also lost in Mastotermes, consistent with some special, highly derived idiosyncrasies of Mastotermes spermatozoa (49, 173), which possess up to 100-flagella and still have limited motility.",
+          "locator": "p. 10, Supplementary Text point 10",
+          "note": "支撑：白蚁中 11 个精子运动关键基因丢失与严格单配假说"
+        },
+        {
+          "quote": "For the termites, it is now rather well documented that unconditional, true-worker altruism evolved four times independently (see our formal ancestral state analysis in Fig. S1).",
+          "locator": "p. 8, Supplementary Text point 6",
+          "note": "支撑：真工蚁/分叉发育在白蚁中独立演化 4 次"
+        },
+        {
+          "quote": "The overall pattern is one of increasing expression as development towards adulthood proceeds, consistent with conditional altruism by immatures not having significant effects on their statistical likelihood of becoming dispersing adults with the potential to found a new generation of colonies.",
+          "locator": "p. 22, Fig. S6 caption",
+          "note": "支撑：Cryptotermes declivis 线性发育与条件利他基因表达模式"
+        },
+        {
+          "quote": "The results indicate that TORC1 (JH) inhibiting rapamycin and JHM treatment oppositely affect many relevant genes for caste differentiation.",
+          "locator": "p. 25, Fig. S9 caption",
+          "note": "支撑：TORC1/JH 信号通路在 Reticulitermes 品级分化中的功能调控"
+        }
+      ],
+      "used_in": [],
+      "accessed": "2026-12-20T12:40:19+08:00",
+      "canonical_key": "doi:10.1126/science.adt2178",
+      "id": "S0930"
     }
   ]
 }

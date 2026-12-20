@@ -190,6 +190,8 @@ permalink: /en/
   </div>
 </section>
 
+{% include morphology-coverage.html %}
+
 ## Pages
 
 <ul class="directory-list">

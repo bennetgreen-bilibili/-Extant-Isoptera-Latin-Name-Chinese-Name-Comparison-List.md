@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 904,
+ "count": 905,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1708,6 +1708,17 @@
    "s": "cyranotermes-glaber",
    "t": "后颏无刚毛。",
    "z": "无毛巨鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dentispicotermes",
+   "l": "Dentispicotermes trapezia",
+   "s": "dentispicotermes-trapezia",
+   "t": "后颏向下伸出颊下，但不甚显著。最大头高（后颏至额突）1.25, 1.17；最大后颏宽 0.20, 0.19；最大后颏高 0.16, 0.16；",
+   "z": "梯形齿尖白蚁"
   },
   {
    "b": "species",

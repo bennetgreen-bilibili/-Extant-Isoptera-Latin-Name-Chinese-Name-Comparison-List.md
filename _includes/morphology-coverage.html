@@ -1,0 +1,79 @@
+{%- assign _mc = site.data.morphology_coverage -%}
+{%- assign _lang = page.lang | default: 'zh-CN' -%}
+{%- assign _lp = '' -%}
+{%- if _lang == 'en' -%}{%- assign _lp = '/en' -%}{%- elsif _lang == 'es' -%}{%- assign _lp = '/es' -%}{%- endif -%}
+{%- if _mc -%}
+{%- assign _mc_av = site.data.build.assets['morphology-coverage.js'] | default: site.data.build.stamp | default: site.dataset.version -%}
+<section class="morph-coverage" aria-labelledby="morph-cov-title"
+  data-morph-coverage
+  data-src="{{ site.base_url }}/data/morphology-coverage.json"
+  data-species-prefix="{{ site.base_url }}{{ _lp }}/species/"
+  data-lang="{{ _lang }}"
+  data-label-none="{% if _lang == 'en' %}No description{% elsif _lang == 'es' %}Sin descripción{% else %}无描述{% endif %}"
+  data-label-genus="{% if _lang == 'en' %}Genus only{% elsif _lang == 'es' %}Solo género{% else %}仅属级{% endif %}"
+  data-label-pause="{% if _lang == 'en' %}Pause{% elsif _lang == 'es' %}Pausar{% else %}暂停{% endif %}"
+  data-label-play="{% if _lang == 'en' %}Resume{% elsif _lang == 'es' %}Reanudar{% else %}继续{% endif %}"
+  data-label-show-list="{% if _lang == 'en' %}Full list{% elsif _lang == 'es' %}Lista completa{% else %}展开清单{% endif %}"
+  data-label-hide-list="{% if _lang == 'en' %}Hide list{% elsif _lang == 'es' %}Ocultar lista{% else %}收起清单{% endif %}"
+  data-label-empty="{% if _lang == 'en' %}No matching species.{% elsif _lang == 'es' %}Sin especies coincidentes.{% else %}无匹配物种。{% endif %}"
+  data-label-error="{% if _lang == 'en' %}List unavailable. Download JSON below.{% elsif _lang == 'es' %}Lista no disponible. Descarga el JSON abajo.{% else %}清单加载失败，可直接下载下方 JSON。{% endif %}"
+  data-label-count-fmt="{% if _lang == 'en' %}{n} species{% elsif _lang == 'es' %}{n} especies{% else %}{n} 种{% endif %}">
+  <div class="morph-cov-head">
+    <div class="morph-cov-title-row">
+      <h2 id="morph-cov-title" class="morph-cov-title">{% if _lang == 'en' %}Morphology coverage{% elsif _lang == 'es' %}Cobertura morfológica{% else %}形态描述覆盖率{% endif %}</h2>
+      <div class="morph-cov-stat">
+        <span class="morph-cov-pct">{{ _mc.coverage_pct }}%</span>
+        <span class="morph-cov-ratio">{{ _mc.covered }} / {{ _mc.total }}</span>
+      </div>
+    </div>
+    <p class="morph-cov-summary">
+      {%- if _lang == 'en' -%}
+      Missing species-level morphology: <strong>{{ _mc.uncovered }}</strong> ({{ _mc.none_at_all }} with no description · {{ _mc.genus_fallback }} genus-level only)
+      {%- elsif _lang == 'es' -%}
+      Sin morfología a nivel de especie: <strong>{{ _mc.uncovered }}</strong> ({{ _mc.none_at_all }} sin descripción · {{ _mc.genus_fallback }} solo a nivel de género)
+      {%- else -%}
+      待补种级形态描述：<strong>{{ _mc.uncovered }}</strong> 种（<span class="morph-legend-dot is-none" aria-hidden="true"></span>无描述 {{ _mc.none_at_all }} · <span class="morph-legend-dot is-genus" aria-hidden="true"></span>仅属级 {{ _mc.genus_fallback }}）
+      {%- endif -%}
+    </p>
+    <div class="morph-bar" role="progressbar" aria-valuenow="{{ _mc.coverage_pct }}" aria-valuemin="0" aria-valuemax="100" aria-label="{% if _lang == 'en' %}Species-level morphology coverage{% elsif _lang == 'es' %}Cobertura morfológica por especie{% else %}种级形态描述覆盖率{% endif %}">
+      <span class="morph-bar-fill" style="width:{{ _mc.coverage_pct }}%"></span>
+    </div>
+  </div>
+
+  <div class="morph-ticker-controls">
+    <div class="morph-filters" role="group" aria-label="{% if _lang == 'en' %}Filter missing species{% elsif _lang == 'es' %}Filtrar especies faltantes{% else %}筛选待补物种{% endif %}">
+      <button type="button" class="morph-filter-btn is-active" data-morph-filter="all" aria-pressed="true">{% if _lang == 'en' %}All{% elsif _lang == 'es' %}Todas{% else %}全部{% endif %} ({{ _mc.uncovered }})</button>
+      <button type="button" class="morph-filter-btn" data-morph-filter="n" aria-pressed="false"><span class="morph-legend-dot is-none" aria-hidden="true"></span>{% if _lang == 'en' %}None{% elsif _lang == 'es' %}Sin desc.{% else %}无描述{% endif %} ({{ _mc.none_at_all }})</button>
+      <button type="button" class="morph-filter-btn" data-morph-filter="g" aria-pressed="false"><span class="morph-legend-dot is-genus" aria-hidden="true"></span>{% if _lang == 'en' %}Genus only{% elsif _lang == 'es' %}Solo género{% else %}仅属级{% endif %} ({{ _mc.genus_fallback }})</button>
+    </div>
+    <div class="morph-actions">
+      <button type="button" class="morph-ctrl-btn" data-morph-shuffle>{% if _lang == 'en' %}Shuffle{% elsif _lang == 'es' %}Mezclar{% else %}换一批{% endif %}</button>
+      <button type="button" class="morph-ctrl-btn" data-morph-toggle-pause aria-pressed="false">{% if _lang == 'en' %}Pause{% elsif _lang == 'es' %}Pausar{% else %}暂停{% endif %}</button>
+      <button type="button" class="morph-ctrl-btn" data-morph-toggle-list aria-expanded="false" aria-controls="morph-full-panel">{% if _lang == 'en' %}Full list{% elsif _lang == 'es' %}Lista completa{% else %}展开清单{% endif %}</button>
+    </div>
+  </div>
+
+  <div class="morph-ticker" data-morph-ticker aria-label="{% if _lang == 'en' %}Uncovered species ticker{% elsif _lang == 'es' %}Lista deslizante de especies faltantes{% else %}待补形态描述物种滚轴{% endif %}">
+    <div class="morph-ticker-track" data-morph-track-a></div>
+    <div class="morph-ticker-track" data-morph-track-b aria-hidden="true"></div>
+  </div>
+
+  <div class="morph-full-panel" id="morph-full-panel" data-morph-panel hidden>
+    <div class="morph-panel-bar">
+      <input type="search" class="morph-panel-search" data-morph-search placeholder="{% if _lang == 'en' %}Filter by Latin or Chinese name…{% elsif _lang == 'es' %}Filtrar por nombre latino o chino…{% else %}按拉丁学名、中文名或属名筛选…{% endif %}" aria-label="{% if _lang == 'en' %}Filter uncovered species{% elsif _lang == 'es' %}Filtrar especies faltantes{% else %}筛选待补物种{% endif %}" autocomplete="off" spellcheck="false">
+      <span class="morph-panel-count" data-morph-panel-count></span>
+    </div>
+    <div class="morph-panel-list" data-morph-panel-list></div>
+  </div>
+
+  <div class="morph-cov-foot">
+    <span class="morph-cov-note">{% if _lang == 'en' %}Literature contributions welcome (authors, year, DOI or pages).{% elsif _lang == 'es' %}Se agradecen aportes bibliográficos (autores, año, DOI o páginas).{% else %}欢迎补充原始描述或修订文献（作者、年份、DOI 或页码）。{% endif %}</span>
+    <span class="morph-cov-links">
+      <a href="mailto:Termite-Extant-Isoptera@protonmail.com">{% if _lang == 'en' %}Email{% elsif _lang == 'es' %}Correo{% else %}邮件{% endif %}</a>
+      <a href="{{ site.base_url }}{{ _lp }}/guestbook/">{% if _lang == 'en' %}Guestbook{% elsif _lang == 'es' %}Libro de visitas{% else %}留言板{% endif %}</a>
+      <a href="{{ site.base_url }}/data/morphology-coverage.json" download>{% if _lang == 'en' %}JSON list{% elsif _lang == 'es' %}Lista JSON{% else %}JSON 清单{% endif %}</a>
+    </span>
+  </div>
+</section>
+<script src="{{ site.base_url }}/assets/morphology-coverage.js?v={{ _mc_av }}" defer></script>
+{%- endif -%}

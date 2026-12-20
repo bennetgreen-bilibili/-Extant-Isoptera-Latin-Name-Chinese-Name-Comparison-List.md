@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-20",
  "sections": [
   {
    "heading": "分类沿革",
@@ -7,11 +7,19 @@
    "heading_es": "Historia taxonómica",
    "paragraphs": [
     {
-     "text": "据 Emerson（1949）的研究，齿尖白蚁属（Dentispicotermes）5 种都可归于新热带区（程冬保、杨兆芬 2014）。",
-     "text_en": "According to the study by Emerson (1949) cited in that book, Dentispicotermes contains five species, all of them Neotropical (Cheng & Yang 2014).",
-     "text_es": "Según el estudio de Emerson (1949) citado en esa obra, Dentispicotermes comprende cinco especies, todas neotropicales (Cheng y Yang 2014).",
+     "text": "据 Emerson（1949）的研究，齿尖白蚁属（Dentispicotermes）原已知 5 种，均分布于新热带区（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Emerson (1949) cited in that book, Dentispicotermes originally contained five species, all of them Neotropical (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Emerson (1949) citado en esa obra, Dentispicotermes comprendía originalmente cinco especies, todas neotropicales (Cheng y Yang 2014).",
      "src": [
       "S0001"
+     ]
+    },
+    {
+     "text": "2024 年，Scheffrahn 自巴拉圭与玻利维亚的潘塔纳尔—查科地区描述了本属第 6 个种 <i>Dentispicotermes trapezia</i>，并提供全属兵蚁检索表；此外，Hellemans 等（2024）将本属归入恢复的弓白蚁亚科（Amitermitinae），与 <i>Orthognathotermes</i> 构成一枝。",
+     "text_en": "In 2024, Scheffrahn described a sixth species, <i>Dentispicotermes trapezia</i>, from the Pantanal–Chaco region of Paraguay and Bolivia, with a key to soldiers of the genus. Hellemans et al. (2024) placed the genus in the revived subfamily Amitermitinae, forming a clade with <i>Orthognathotermes</i>.",
+     "text_es": "En 2024, Scheffrahn describió una sexta especie, <i>Dentispicotermes trapezia</i>, de la región del Pantanal–Chaco en Paraguay y Bolivia, junto con una clave para los soldados del género. Hellemans et al. (2024) situaron el género en la subfamilia revalidada Amitermitinae, formando un clado con <i>Orthognathotermes</i>.",
+     "src": [
+      "S0102"
      ]
     }
    ]
@@ -21,6 +29,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0102",
+   "citation": "Scheffrahn, R. H. 2024. Dentispicotermes trapezia (Isoptera: Termitidae: Amitermitinae), a new termite species from the Pantanal-Chaco Region of South America. Zootaxa 5536(3): 447–453. https://doi.org/10.11646/zootaxa.5536.3.4",
+   "doi": "10.11646/zootaxa.5536.3.4"
   }
  ],
  "originals": [

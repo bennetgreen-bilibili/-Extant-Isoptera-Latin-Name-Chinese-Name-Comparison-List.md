@@ -3,7 +3,7 @@
  "sections": [
   {
    "label": "鉴别要点",
-   "text": "Nasutitermitinae 单种属；兵蚁头壳深褐至巧克力色、梨形，触角后强烈缢缩、后缘中部凹陷，鼻管长圆柱形，触角 12 节，上颚退化、侧向钝尖；前胸背板小、鞍形、前缘中部具缺刻。工蚁触角 13–14 节，左上颚臼齿板突出弱、与第 2 缘齿同一水平。"
+   "text": "Nasutitermitinae 小属（含 A. wynaadensis 与 A. zacharia 2 种）；兵蚁头壳深褐至巧克力色、梨形，触角后强烈缢缩、后缘中部凹陷，鼻管长圆柱形，触角 12 节，上颚退化、侧向钝尖；前胸背板小、鞍形、前缘中部具缺刻。工蚁触角 13–14 节，左上颚臼齿板突出弱、与第 2 缘齿同一水平。"
   },
   {
    "label": "兵蚁",
@@ -19,7 +19,12 @@
    "id": "S0104",
    "citation": "Chhotani, O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume II (Family Termitidae). Calcutta: Zoological Survey of India, xx+801 pp.",
    "locator": "pp. 698–699"
+  },
+  {
+   "id": "S0929",
+   "citation": "Joseph, E.; Joseph, S.; Sandra, V. P.; Jerin, M. D.; Binu, A.; Radhika, B.; Samyuktha, S.; Renjith, L. M.; Mathew, J. 2024. A new species of an endemic termite Ampoulitermes zacharia sp.nov (Blattodea: Isoptera: Termitidae: Nasutitermitinae) from Idukki, Kerala, India. International Journal of Tropical Insect Science 44: 2857–2862. doi:10.1007/s42690-024-01387-2",
+   "locator": "pp. 2858–2862"
   }
  ],
- "note": "单种属（A. wynaadensis Mathur & Thapa），仅见于印度喀拉拉邦 Periyar 保护区。有翅成虫未知。"
+ "note": "印度西高止山特有属，已知 2 种（A. wynaadensis Mathur & Thapa 1962 与 A. zacharia Joseph & Mathew 2024），均见于喀拉拉邦。有翅成虫未知。"
 }

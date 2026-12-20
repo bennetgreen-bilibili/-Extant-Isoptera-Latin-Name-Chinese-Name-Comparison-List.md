@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2067,
+ "count": 2068,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1517,7 +1517,7 @@
    "z": "维纳德安瓿白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
     "worker"
@@ -1525,7 +1525,7 @@
    "g": "ampoulitermes",
    "l": "Ampoulitermes zacharia",
    "s": "ampoulitermes-zacharia",
-   "t": "头壳深褐至巧克力色，梨形，触角后强烈缢缩，后缘中部凹陷；头壳黄褐至褐色，近圆形；额板长形、白色；",
+   "t": "头囊暗黄褐至深褐，鼻管深褐、近端偏红褐，触角褐色，体黄褐色，足淡黄色。前胸背板深鞍形，前叶强烈上翘，前缘中部具缺刻，后缘无缺刻，前缘深褐、后缘黄褐。头囊黄褐至褐色，触角、上唇及体黄色；额板长形，半透明白色。",
    "z": "扎卡里亚安瓿白蚁"
   },
   {
@@ -5856,6 +5856,17 @@
    "s": "cyrilliotermes-crassinasus",
    "t": "头囊黄色至铁锈色，头顶较浅，鼻突端部较暗；胸、足与腹部大部透明无色。",
    "z": "粗鼻壶头白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dentispicotermes",
+   "l": "Dentispicotermes trapezia",
+   "s": "dentispicotermes-trapezia",
+   "t": "胸部与腹部前三分之二充满黄色防御分泌物。",
+   "z": "梯形齿尖白蚁"
   },
   {
    "b": "species",

@@ -753,17 +753,6 @@
    "c": [
     "soldier"
    ],
-   "g": "ampoulitermes",
-   "l": "Ampoulitermes zacharia",
-   "s": "ampoulitermes-zacharia",
-   "t": "足胫节端距 2:2:2，跗节 4 节；",
-   "z": "扎卡里亚安瓿白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
    "g": "anacanthotermes",
    "l": "Anacanthotermes ahngerianus",
    "s": "anacanthotermes-ahngerianus",
@@ -3614,6 +3603,18 @@
    "s": "cyranotermes-glaber",
    "t": "胫节有刺（约 10 枚）。",
    "z": "无毛巨鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "dentispicotermes",
+   "l": "Dentispicotermes trapezia",
+   "s": "dentispicotermes-trapezia",
+   "t": "胫节端距式 2:2:2。",
+   "z": "梯形齿尖白蚁"
   },
   {
    "b": "species",

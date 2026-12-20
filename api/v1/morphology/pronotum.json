@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2002,
+ "count": 2003,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1092,7 +1092,7 @@
    "z": "维纳德安瓿白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
     "worker"
@@ -1100,7 +1100,7 @@
    "g": "ampoulitermes",
    "l": "Ampoulitermes zacharia",
    "s": "ampoulitermes-zacharia",
-   "t": "前胸背板小、鞍形，前缘中部具缺刻；前胸背板鞍形；",
+   "t": "中胸背板小于前胸背板和后胸背板，中、后胸背板后缘近直。前胸背板强鞍形，具缺刻。",
    "z": "扎卡里亚安瓿白蚁"
   },
   {
@@ -4982,6 +4982,18 @@
    "s": "cyranotermes-glaber",
    "t": "前胸背板前缘圆，中部有极浅的缺刻。前胸背板前缘有大量短毛。前胸背板黄色；",
    "z": "无毛巨鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "dentispicotermes",
+   "l": "Dentispicotermes trapezia",
+   "s": "dentispicotermes-trapezia",
+   "t": "最大前胸背板宽 0.81, 0.78。前胸背板折角约 100°，前叶大于后叶，叶缘具约 8–10 根长刚毛。",
+   "z": "梯形齿尖白蚁"
   },
   {
    "b": "species",

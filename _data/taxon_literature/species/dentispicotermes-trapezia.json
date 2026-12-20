@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-20",
+ "sections": [
+  {
+   "heading": "模式材料与分类备注",
+   "heading_en": "Type material and taxonomic notes",
+   "heading_es": "Material tipo y notas taxonómicas",
+   "paragraphs": [
+    {
+     "text": "根据 Scheffrahn（2024）的描述，梯形齿尖白蚁（<i>Dentispicotermes trapezia</i>）是南美洲潘塔纳尔—查科地区齿尖白蚁属（<i>Dentispicotermes</i>）的第 6 个种。正模兵蚁及同巢工蚁于 2012 年 5 月 30 日采自巴拉圭 Private Reserve forest（-23.050, -56.728，海拔 151 m），栖于石下并与 <i>Termes</i> sp. 及一种未描述的尖白蚁亚科（Apicotermitinae）工蚁同居，存佛罗里达大学白蚁标本馆（UFTC no. PA537）。另检视 2013 年 5 月 31 日采自玻利维亚 Chochis（-18.107, -60.087，海拔 510 m）石下的 1 头兵蚁及工蚁（UFTC no. BO816）。",
+     "text_en": "According to Scheffrahn (2024), <i>Dentispicotermes trapezia</i> is the sixth species of <i>Dentispicotermes</i> from the Pantanal–Chaco region of South America. The holotype soldier and workers were collected on 30 May 2012 in a Private Reserve forest in Paraguay (-23.050, -56.728; 151 m elev.) under a stone with <i>Termes</i> sp. and an undescribed apicotermitine, deposited at the University of Florida Termite Collection (UFTC no. PA537). Additional material examined comprises one soldier and workers collected on 31 May 2013 at Chochis, Bolivia (-18.107, -60.087; 510 m elev., UFTC no. BO816).",
+     "text_es": "Según Scheffrahn (2024), <i>Dentispicotermes trapezia</i> es la sexta especie de <i>Dentispicotermes</i> de la región del Pantanal–Chaco en Sudamérica. El soldado holotipo y obreros fueron recolectados el 30 de mayo de 2012 en un bosque de reserva privada en Paraguay (-23.050, -56.728; 151 m), bajo una piedra junto con <i>Termes</i> sp. y un apicotermitino no descrito, depositados en la University of Florida Termite Collection (UFTC no. PA537). También se examinó un soldado con obreros recolectados el 31 de mayo de 2013 en Chochis, Bolivia (-18.107, -60.087; 510 m, UFTC no. BO816).",
+     "src": [
+      "S0102"
+     ]
+    },
+    {
+     "text": "该种此前曾以 <i>Dentispicotermes sp. nov. 2</i>（Issa & Scheffrahn 2020，图 3）和 <i>Dentispicotermes n. sp. 2</i>（Hellemans et al. 2024，图 1，GenBank 登录号 OL875049.1）被提及。",
+     "text_en": "The species was previously referred to as <i>Dentispicotermes sp. nov. 2</i> (Issa & Scheffrahn 2020, fig. 3) and <i>Dentispicotermes n. sp. 2</i> (Hellemans et al. 2024, fig. 1; GenBank accession OL875049.1).",
+     "text_es": "La especie fue citada previamente como <i>Dentispicotermes sp. nov. 2</i> (Issa & Scheffrahn 2020, fig. 3) y <i>Dentispicotermes n. sp. 2</i> (Hellemans et al. 2024, fig. 1; GenBank OL875049.1).",
+     "src": [
+      "S0102"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0102",
+   "citation": "Scheffrahn, R. H. 2024. Dentispicotermes trapezia (Isoptera: Termitidae: Amitermitinae), a new termite species from the Pantanal-Chaco Region of South America. Zootaxa 5536(3): 447–453. https://doi.org/10.11646/zootaxa.5536.3.4",
+   "doi": "10.11646/zootaxa.5536.3.4"
+  }
+ ]
+}

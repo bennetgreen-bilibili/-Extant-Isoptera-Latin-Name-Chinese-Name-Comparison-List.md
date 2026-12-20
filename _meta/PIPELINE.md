@@ -28,6 +28,7 @@ bash _tools/regen_all.sh
 | 13 | `build_name_issues.py --write` | 缓存 + `_species` → `_data/name_issues.json`、`data/name-issues.json`、CSV |
 | 14 | `_tools/build_distribution_es.py` | `_species` 的 `distribution_en` + `_data/place_names_es.yml` → `_data/distribution_es.json`（es 物种页与 API `distribution.es`） |
 | 15 | `_tools/morphology/build_traits.py --write` | 形态描述库 → `_data/morphology_traits/`（3089 条 slug 记录，句子逐字） |
+| 15b | `_tools/build_morphology_coverage.py --write` | 形态描述库 → `_data/morphology_coverage.json`、`data/morphology-coverage.json`（首页覆盖率与待补滚轴） |
 | 16 | `_tools/build_api.py --write` | `dataset/data/*`、`_data/name_issues.json`、`_data/morphology_traits/` → `api/v1/`（名称表、分类索引、3089 条物种记录、13 个特性索引） |
 | 17 | `_tools/sync_termite_names_pkg.py` | `api/v1/names.json` → `packages/termite-names/` 的 Python 包数据副本（`--check` 判定是否过期；包内 `data/*.json` 勿手改） |
 | 18 | `_tools/stamp_assets.py` | `assets/*.css`、`assets/*.js` 内容哈希 → `_data/build.json` |

@@ -35,7 +35,7 @@ synonym_count: 0
 
 属名 *Dentispicotermes*：属名由拉丁文 dens（齿）+ spica（尖、穗）与 termes（白蚁）组合。
 
-种加词 *trapezia*：希腊文 trapezion（梯形、小桌）
+种加词 *trapezia*：希腊文 trapezion（梯形、小桌），指兵蚁侧面观额突呈梯形
 
 <!-- src:S0018 -->
 

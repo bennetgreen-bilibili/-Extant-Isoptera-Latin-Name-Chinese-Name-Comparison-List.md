@@ -40,6 +40,9 @@ python _tools/build_distribution_es.py
 # 结构化形态特征：把现有形态描述拆成逐字句子，按 caste × 特性归档（全物种）。
 python _tools/morphology/build_traits.py --write
 
+# 种级形态描述覆盖率与待补物种清单（供首页滚轴读取）。
+python _tools/build_morphology_coverage.py --write
+
 # API 静态 JSON：依赖上一步的 name_issues.json，以及 build_dataset 产出的
 # dataset/data/isoptera-taxonomy.json 与 isoptera-synonyms.csv。
 python _tools/build_api.py --write

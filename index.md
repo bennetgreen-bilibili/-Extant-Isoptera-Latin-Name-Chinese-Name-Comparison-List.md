@@ -191,6 +191,8 @@ permalink: /
   </div>
 </section>
 
+{% include morphology-coverage.html %}
+
 ## 页面导航
 
 <ul class="directory-list">

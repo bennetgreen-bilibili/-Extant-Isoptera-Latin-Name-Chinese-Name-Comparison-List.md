@@ -37,7 +37,7 @@ synonym_count: 0
 
 Nombre del género *Dentispicotermes*: Del latín dens (diente) + spica (espiga) + termes.
 
-Epíteto específico *trapezia*: Del griego trapezion (trapecio)
+Epíteto específico *trapezia*: Del griego trapezion (trapecio), en alusión a la forma trapezoidal de la protuberancia frontal del soldado en vista lateral
 
 <!-- src:S0018 -->
 

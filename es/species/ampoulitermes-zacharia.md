@@ -37,7 +37,7 @@ synonym_count: 0
 
 Nombre del género *Ampoulitermes*: Del latín ampulla (frasco) + termes.
 
-Epíteto específico *zacharia*: En honor de Zacharia
+Epíteto específico *zacharia*: En honor del difunto Sr. P. S. Zacharia, primer jefe del Departamento de Zoología del CMS College Kottayam
 
 <!-- src:S0018 -->
 

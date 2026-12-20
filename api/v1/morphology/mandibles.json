@@ -1816,15 +1816,14 @@
    "z": "维纳德安瓿白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "worker"
+    "soldier"
    ],
    "g": "ampoulitermes",
    "l": "Ampoulitermes zacharia",
    "s": "ampoulitermes-zacharia",
-   "t": "上颚退化，侧向钝尖；左上颚具端齿与 2 枚缘齿，端齿与第 1 缘齿均尖、近等长，二者夹角锐；右上颚端齿与第 1 缘齿同左，第 2 缘齿短、后缘近直，臼齿板长于第 2 缘齿后缘；",
+   "t": "上颚退化，外缘具钝尖。",
    "z": "扎卡里亚安瓿白蚁"
   },
   {
@@ -6267,14 +6266,15 @@
    "z": "沼泽齿尖白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier"
+    "soldier",
+    "worker"
    ],
    "g": "dentispicotermes",
    "l": "Dentispicotermes trapezia",
    "s": "dentispicotermes-trapezia",
-   "t": "上颚细长、弹射式；多数种上颚具边缘齿（唯 D. brevicarinatus 无边缘齿）；末端钩约占上颚全长的 1/7（多数种）或约 1/3（D. pantanalis）；",
+   "t": "上颚对称、近直，近基部微弯，端钩约占上颚全长的 1/7；静息时侧面观每侧上颚距端钩约 2/5 处具三角形缘齿，左右缘齿对齐。左上颚长至腹髁 1.54, 1.52；右上颚长至腹髁 1.53, 1.52；上颚为土食型：左上颚端齿约为 M1+2 的 2 倍，二者以锐角分隔，M1+2 与 M3 之间边缘波状，M3 远小于 M1+2，臼齿突突出且无脊；右上颚端齿超过 M1 的 2 倍，M2 远小于 M1，臼齿板无脊且甚凹。",
    "z": "梯形齿尖白蚁"
   },
   {

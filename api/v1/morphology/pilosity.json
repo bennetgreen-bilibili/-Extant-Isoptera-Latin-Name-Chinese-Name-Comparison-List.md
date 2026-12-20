@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1157,
+ "count": 1159,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -664,6 +664,17 @@
    "s": "ampoulitermes-wynaadensis",
    "t": "头被毛中等，体被毛浓密。",
    "z": "维纳德安瓿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "ampoulitermes",
+   "l": "Ampoulitermes zacharia",
+   "s": "ampoulitermes-zacharia",
+   "t": "头部中度被毛，体密被毛。",
+   "z": "扎卡里亚安瓿白蚁"
   },
   {
    "b": "species",
@@ -3413,6 +3424,18 @@
    "s": "cyrilliotermes-crassinasus",
    "t": "头囊疏生约 14 根刚毛，鼻突基下具 2 根长刚毛，无短毛；后唇基约 4 根刚毛；胸背板边缘具长刚毛。",
    "z": "粗鼻壶头白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "dentispicotermes",
+   "l": "Dentispicotermes trapezia",
+   "s": "dentispicotermes-trapezia",
+   "t": "额突后缘中部近旁具微小疣状突起，顶近两侧各具 2 根弯曲刚毛；头顶额突后具 1 对长直刚毛，缢缩前侧方各伸出 1 对刚毛；亚颏具 4 根直刚毛。背面观腹部近球形，体壁透明，密被数百根长刚毛。前胸背板折角约 100°，前叶大于后叶，叶缘具约 8–10 根长刚毛。头囊疏被长刚毛。",
+   "z": "梯形齿尖白蚁"
   },
   {
    "b": "species",

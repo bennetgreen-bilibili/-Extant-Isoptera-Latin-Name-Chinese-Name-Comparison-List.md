@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 925,
+ "count": 927,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -634,6 +634,17 @@
    "s": "ampoulitermes-wynaadensis",
    "t": "囟腺小，具一细管通至喙端。囟板长形，半透明白色。",
    "z": "维纳德安瓿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ampoulitermes",
+   "l": "Ampoulitermes zacharia",
+   "s": "ampoulitermes-zacharia",
+   "t": "囟腺中等大且明显，具管伸至鼻管末端。",
+   "z": "扎卡里亚安瓿白蚁"
   },
   {
    "b": "species",
@@ -2322,6 +2333,17 @@
    "s": "cylindrotermes-parvignathus",
    "t": "囟椭圆形、小、不突出，位于复眼后缘连线的高度。",
    "z": "小颚圆筒白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "dentispicotermes",
+   "l": "Dentispicotermes trapezia",
+   "s": "dentispicotermes-trapezia",
+   "t": "囟几乎不可见。",
+   "z": "梯形齿尖白蚁"
   },
   {
    "b": "species",

@@ -53,54 +53,74 @@
  "isTypeSpecies": false,
  "latin": "Ampoulitermes zacharia",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
+   "alate": {},
    "soldier": {
     "antennae": [
-     "触角 12 节，节短，第 3 节长于且窄于第 2 节；"
+     "头囊梨形，触角后强烈缢缩，后侧略隆凸，后缘中部凹陷；",
+     "触角 12 节，第 2 节偶与第 3 节近等长，第 3 节较窄。"
     ],
     "color": [
-     "头壳深褐至巧克力色，梨形，触角后强烈缢缩，后缘中部凹陷；"
+     "头囊暗黄褐至深褐，鼻管深褐、近端偏红褐，触角褐色，体黄褐色，足淡黄色。",
+     "前胸背板深鞍形，前叶强烈上翘，前缘中部具缺刻，后缘无缺刻，前缘深褐、后缘黄褐。"
     ],
-    "legs": [
-     "足胫节端距 2:2:2，跗节 4 节；"
+    "fontanelle": [
+     "囟腺中等大且明显，具管伸至鼻管末端。"
+    ],
+    "head": [
+     "鼻管细长圆柱形，短于去鼻管头长。"
     ],
     "mandibles": [
-     "上颚退化，侧向钝尖；"
+     "上颚退化，外缘具钝尖。"
+    ],
+    "measurements": [
+     "体全长 3.51–3.80 mm（均值 3.64，SD 0.101；",
+     "正模 3.75 mm）。",
+     "鼻管细长圆柱形，短于去鼻管头长。",
+     "量度（N=10，正模在括号内注明）：头全长 1.54–1.62 mm（均值 1.58，SD 0.024；",
+     "正模 1.57 mm），去鼻管头长 0.85–0.93 mm（均值 0.89，SD 0.02；",
+     "正模 0.87 mm），头宽 0.77–0.82 mm（均值 0.79，SD 0.015；",
+     "正模 0.79 mm），鼻管长 0.64–0.70 mm（均值 0.67，SD 0.02；",
+     "正模 0.67 mm），前胸背板长 0.16–0.19 mm（均值 0.17，SD 0.009；",
+     "正模 0.17 mm），前胸背板宽 0.44–0.49 mm（均值 0.46，SD 0.017；",
+     "正模 0.44 mm），鼻管长/头长比 0.69–0.77（均值 0.74，SD 0.035；"
     ],
     "pronotum": [
-     "前胸背板小、鞍形，前缘中部具缺刻；"
+     "中胸背板小于前胸背板和后胸背板，中、后胸背板后缘近直。"
     ]
    },
    "worker": {
     "antennae": [
-     "触角 13–14 节；"
+     "触角 13 节，有时 14 节，13 节时第 3 节最短。"
     ],
     "color": [
-     "头壳黄褐至褐色，近圆形；",
-     "额板长形、白色；"
+     "头囊黄褐至褐色，触角、上唇及体黄色；",
+     "额板长形，半透明白色。"
     ],
-    "mandibles": [
-     "左上颚具端齿与 2 枚缘齿，端齿与第 1 缘齿均尖、近等长，二者夹角锐；",
-     "右上颚端齿与第 1 缘齿同左，第 2 缘齿短、后缘近直，臼齿板长于第 2 缘齿后缘；"
+    "measurements": [
+     "量度（N=10）：体全长 3.68–4.38 mm（均值 4.06，SD 0.275），头全长 1.25–1.31 mm（均值 1.27，SD 0.023），去上颚头长（至上颚基部）0.76–0.87 mm（均值 0.84，SD 0.02），最大头宽 0.98–1.05 mm（均值 1.03，SD 0.031），前胸背板长 0.25–0.30 mm（均值 0.27，正文 SD 0.018 / 表 2 SD 0.18），前胸背板最大宽 0.55–0.63 mm（均值 0.58，SD 0.031）。"
+    ],
+    "pilosity": [
+     "头部中度被毛，体密被毛。"
     ],
     "pronotum": [
-     "前胸背板鞍形；"
+     "前胸背板强鞍形，具缺刻。"
     ]
    }
   },
   "diagnosis": [
-   "Nasutitermitinae 单种属；",
-   "兵蚁头壳深褐至巧克力色、梨形，触角后强烈缢缩、后缘中部凹陷，鼻管长圆柱形，触角 12 节，上颚退化、侧向钝尖；",
-   "前胸背板小、鞍形、前缘中部具缺刻。",
-   "工蚁触角 13–14 节，左上颚臼齿板突出弱、与第 2 缘齿同一水平。"
+   "与同属唯一种 A. wynaadensis 相比，本种中胸背板小于前胸背板和后胸背板（A. wynaadensis 中胸背板大于前胸背板和后胸背板）；",
+   "触角后缢缩更强，头部更为隆凸；",
+   "虽总体长相近，但头全长、去鼻管头长、鼻管长度（0.64–0.70 mm，而 A. wynaadensis 为 0.70–0.75 mm）、头宽及前胸背板均较小；",
+   "两者触角节数相同（兵蚁 12 节）。"
   ],
   "genus": "ampoulitermes",
   "latin": "Ampoulitermes zacharia",
   "source": {
-   "citation": "Chhotani, O. B. 1997. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume II (Family Termitidae). Calcutta: Zoological Survey of India, xx+801 pp.",
-   "id": "S0104",
-   "locator": "pp. 698–699"
+   "citation": "Joseph, E.; Joseph, S.; Sandra, V. P.; Jerin, M. D.; Binu, A.; Radhika, B.; Samyuktha, S.; Renjith, L. M.; Mathew, J. 2024. A new species of an endemic termite Ampoulitermes zacharia sp.nov (Blattodea: Isoptera: Termitidae: Nasutitermitinae) from Idukki, Kerala, India. International Journal of Tropical Insect Science 44: 2857–2862. doi:10.1007/s42690-024-01387-2",
+   "id": "S0929",
+   "locator": "pp. 2859–2862"
   },
   "status": "ok",
   "zh": "扎卡里亚安瓿白蚁"

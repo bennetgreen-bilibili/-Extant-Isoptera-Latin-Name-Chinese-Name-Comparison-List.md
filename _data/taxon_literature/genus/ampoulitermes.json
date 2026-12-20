@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-20",
  "sections": [
   {
    "heading": "分类沿革",
@@ -7,11 +7,19 @@
    "heading_es": "Historia taxonómica",
    "paragraphs": [
     {
-     "text": "据 Mathur 与 Thapa（1962）的研究，东洋区特有的安瓿白蚁属（Ampoulitermes）只有单一种（程冬保、杨兆芬 2014）。",
-     "text_en": "According to the study by Mathur and Thapa (1962) cited in that book, Ampoulitermes is a monotypic genus of the Oriental region with a single species (Cheng & Yang 2014).",
-     "text_es": "Según el estudio de Mathur y Thapa (1962) citado en esa obra, Ampoulitermes es un género monotípico de la región oriental con una sola especie (Cheng y Yang 2014).",
+     "text": "据 Mathur 与 Thapa（1962）的研究，东洋区特有的安瓿白蚁属（Ampoulitermes）原仅知单一种（程冬保、杨兆芬 2014）。",
+     "text_en": "According to the study by Mathur and Thapa (1962) cited in that book, Ampoulitermes was originally known as a monotypic genus of the Oriental region (Cheng & Yang 2014).",
+     "text_es": "Según el estudio de Mathur y Thapa (1962) citado en esa obra, Ampoulitermes se conocía originalmente como un género monotípico de la región oriental (Cheng y Yang 2014).",
      "src": [
       "S0001"
+     ]
+    },
+    {
+     "text": "2024 年，Joseph 等自印度喀拉拉邦伊杜基县 Mamalakandam 描述了本属第 2 个种 <i>Ampoulitermes zacharia</i>，并修订了印度地区该属兵蚁检索表。",
+     "text_en": "In 2024, Joseph et al. described a second species, <i>Ampoulitermes zacharia</i>, from Mamalakandam, Idukki district, Kerala, India, and provided a revised key to soldiers of the genus in the Indian region.",
+     "text_es": "En 2024, Joseph et al. describieron una segunda especie, <i>Ampoulitermes zacharia</i>, de Mamalakandam, distrito de Idukki, Kerala, India, y aportaron una clave revisada para los soldados del género en la región india.",
+     "src": [
+      "S0929"
      ]
     }
    ]
@@ -21,6 +29,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0929",
+   "citation": "Joseph, E.; Joseph, S.; Sandra, V. P.; Jerin, M. D.; Binu, A.; Radhika, B.; Samyuktha, S.; Renjith, L. M.; Mathew, J. 2024. A new species of an endemic termite Ampoulitermes zacharia sp.nov (Blattodea: Isoptera: Termitidae: Nasutitermitinae) from Idukki, Kerala, India. International Journal of Tropical Insect Science 44: 2857–2862. https://doi.org/10.1007/s42690-024-01387-2",
+   "doi": "10.1007/s42690-024-01387-2"
   }
  ],
  "originals": [

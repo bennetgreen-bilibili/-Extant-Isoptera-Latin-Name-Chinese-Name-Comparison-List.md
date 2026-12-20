@@ -35,7 +35,7 @@ synonym_count: 0
 
 属名 *Ampoulitermes*：属名由拉丁文 ampulla（瓶、泡）与 termes（白蚁）组合。
 
-种加词 *zacharia*：以人名 Zacharia（人名） 命名
+种加词 *zacharia*：纪念印度科塔亚姆 CMS 学院动物学系首任系主任 P. S. Zacharia 先生（Late Mr. P. S. Zacharia）
 
 <!-- src:S0018 -->
 

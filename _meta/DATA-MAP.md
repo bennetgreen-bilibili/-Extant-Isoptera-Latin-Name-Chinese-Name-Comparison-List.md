@@ -49,6 +49,7 @@
 | `subfamily_maps.json` | `build_occurrence_geojson.py` | 亚科分布图索引 |
 | `distribution_es.json` | `build_distribution_es.py` | `slug → 西语化分布文本`；es 物种页的分布与 meta description |
 | `morphology_traits/` | `_tools/morphology/build_traits.py` | `slug → 按 caste × 特性归档的逐字形态句`；API 物种记录的 `morphology` 与 `api/v1/morphology/<trait>.json` 均由它派生 |
+| `morphology_coverage.json` | `_tools/build_morphology_coverage.py` | 首页「形态描述覆盖率」摘要计数（完整待补清单输出到 `data/morphology-coverage.json`） |
 | `occurrence_summary.json` | `build_occurrence_geojson.py` | 科 / 属 / 种分布图索引与计数 |
 | `build.json` | `stamp_assets.py` | CSS/JS 缓存戳（`?v=`） |
 | `taxonomy_crosswalk.json` | `_tools/build_taxonomy_crosswalk.py`（手动） | 分类变更对照表（属级来自 `name_issues.json`） |

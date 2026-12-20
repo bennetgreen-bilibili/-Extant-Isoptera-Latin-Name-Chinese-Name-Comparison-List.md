@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2216,
+ "count": 2217,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1489,7 +1489,7 @@
    "z": "维纳德安瓿白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier",
     "worker"
@@ -1497,7 +1497,7 @@
    "g": "ampoulitermes",
    "l": "Ampoulitermes zacharia",
    "s": "ampoulitermes-zacharia",
-   "t": "触角 12 节，节短，第 3 节长于且窄于第 2 节；触角 13–14 节；",
+   "t": "头囊梨形，触角后强烈缢缩，后侧略隆凸，后缘中部凹陷；触角 12 节，第 2 节偶与第 3 节近等长，第 3 节较窄。触角 13 节，有时 14 节，13 节时第 3 节最短。",
    "z": "扎卡里亚安瓿白蚁"
   },
   {
@@ -5765,6 +5765,18 @@
    "s": "dentispicotermes-globicephalus",
    "t": "触角 15 节，第 3 节显著短于第 2 节。",
    "z": "球头齿尖白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "dentispicotermes",
+   "l": "Dentispicotermes trapezia",
+   "s": "dentispicotermes-trapezia",
+   "t": "侧面观头呈椭球形，触角窝后具陡峭额突；触角 14 节（第 3 节再分时为 15 节），节式 2>3=4<5 或 2>3=4≤5；触角窝处头宽 1.06, 1.05；触角 14 节（第 3 节再分时为 15 节）。",
+   "z": "梯形齿尖白蚁"
   },
   {
    "b": "species",

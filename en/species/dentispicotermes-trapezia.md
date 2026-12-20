@@ -37,7 +37,7 @@ synonym_count: 0
 
 Genus name *Dentispicotermes*: From Latin dens (tooth) + spica (spike) + termes.
 
-Specific epithet *trapezia*: Greek trapezion (trapezium)
+Specific epithet *trapezia*: Greek trapezion (trapezium), referring to the trapezoidal shape of the soldier frontal protuberance in lateral view
 
 <!-- src:S0018 -->
 

@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 2160,
+ "count": 2161,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -1650,6 +1650,17 @@
    "s": "ampoulitermes-wynaadensis",
    "t": "头壳近圆形，两侧弱凸；",
    "z": "维纳德安瓿白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ampoulitermes",
+   "l": "Ampoulitermes zacharia",
+   "s": "ampoulitermes-zacharia",
+   "t": "鼻管细长圆柱形，短于去鼻管头长。",
+   "z": "扎卡里亚安瓿白蚁"
   },
   {
    "b": "species",
@@ -5912,14 +5923,14 @@
    "z": "沼泽齿尖白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "dentispicotermes",
    "l": "Dentispicotermes trapezia",
    "s": "dentispicotermes-trapezia",
-   "t": "额突的形态（浅/陡、三角/狭梯形、后缘与头顶平面的夹角）为种间鉴别特征。",
+   "t": "侧面观头呈椭球形，触角窝后具陡峭额突；触角窝处头宽 1.06, 1.05；最大头宽 1.30, 1.35；最大头高（后颏至额突）1.25, 1.17；额突高出头顶平面 0.25, 0.25；",
    "z": "梯形齿尖白蚁"
   },
   {

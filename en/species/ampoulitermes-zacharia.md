@@ -37,7 +37,7 @@ synonym_count: 0
 
 Genus name *Ampoulitermes*: From Latin ampulla (flask) + termes.
 
-Specific epithet *zacharia*: Named after Zacharia
+Specific epithet *zacharia*: Named after Late Mr. P. S. Zacharia, the first head of the Department of Zoology, CMS College Kottayam
 
 <!-- src:S0018 -->
 
