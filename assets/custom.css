@@ -497,7 +497,32 @@ body.search-overlay-open{overflow:hidden}
 .ai-byok-bubble:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px rgba(47,107,79,.45)}
 
 /* 对话窗：原生 dialog，窄屏铺满 */
-.ai-byok-dialog{width:min(760px,calc(100vw - 28px));max-width:760px;height:min(86vh,820px);max-height:86vh;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);box-shadow:var(--shadow-md);overflow:hidden}
+.ai-byok-dialog{width:min(760px,calc(100vw - 28px));max-width:760px;height:min(86vh,820px);max-height:86vh;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);box-shadow:var(--shadow-md);overflow:hidden;transition:width .18s ease,height .18s ease,max-width .18s ease,max-height .18s ease}
+.ai-byok-dialog.is-expanded{width:min(1180px,calc(100vw - 24px));max-width:1180px;height:min(94vh,960px);max-height:94vh}
+.ai-byok-sessions{padding:8px 14px;border-bottom:1px solid var(--line);background:var(--card);max-height:190px;overflow-y:auto}
+.ai-byok-sessions[hidden]{display:none}
+.ai-byok-session-list{display:flex;flex-wrap:wrap;gap:6px}
+.ai-byok-session-item{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:var(--paper);overflow:hidden;max-width:260px}
+.ai-byok-session-item.is-active{border-color:#2f6b4f;background:var(--accent-soft)}
+.ai-byok-session-btn{border:0;background:transparent;color:var(--ink);font:inherit;font-size:.78em;padding:4px 8px 4px 10px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:225px}
+.ai-byok-session-del{border:0;background:transparent;color:var(--muted);font:inherit;font-size:.82em;padding:4px 8px 4px 2px;cursor:pointer;line-height:1}
+.ai-byok-session-del:hover{color:var(--danger-ink)}
+.ai-byok-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px 14px;border-top:1px solid var(--line-soft);background:var(--paper);font-size:.76em}
+.ai-byok-chips[hidden]{display:none}
+.ai-byok-chips-label{color:var(--muted)}
+.ai-byok-chip{display:inline-flex;align-items:center;gap:4px;padding:2px 4px 2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent-strong);font-weight:600}
+.ai-byok-chip-x{border:0;background:transparent;color:inherit;cursor:pointer;font-size:1em;line-height:1;padding:0 3px;opacity:.75}
+.ai-byok-chip-x:hover{opacity:1}
+.ai-byok-trace{margin:0 0 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:.78em;line-height:1.5}
+.ai-byok-trace-sum{cursor:pointer;padding:5px 9px;color:var(--muted);font-weight:600;user-select:none}
+.ai-byok-trace-sum:hover{color:var(--ink)}
+.ai-byok-trace-list{list-style:none;margin:0;padding:4px 9px 7px;border-top:1px dashed var(--line-soft);display:flex;flex-direction:column;gap:3px}
+.ai-byok-trace-item{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 7px}
+.ai-byok-trace-ico{font-weight:700;color:#2f6b4f;width:12px;text-align:center}
+.ai-byok-trace-item.is-err .ai-byok-trace-ico{color:var(--danger-ink)}
+.ai-byok-trace-cmd{font-size:.94em;background:rgba(0,0,0,.05);padding:0 4px;border-radius:4px}
+.ai-byok-trace-res{color:var(--muted)}
+.ai-byok-trace-ms{color:var(--muted);font-variant-numeric:tabular-nums;margin-left:auto;font-size:.9em}
 .ai-byok-dialog::backdrop{background:rgba(18,26,22,.45)}
 .ai-byok-dialog[open]{display:block;position:fixed;inset:0;margin:auto}
 .ai-byok-panel{display:flex;flex-direction:column;height:100%;min-height:0}
