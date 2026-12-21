@@ -65,7 +65,7 @@ FRONT_MATTER = {
     "zh": """---
 layout: default
 title: 名录索引 — 现存等翅下目（白蚁）分类层级与各级页面
-description: "现存等翅下目（白蚁）分类索引：6 支系、13 科、18 亚科、326 属、3021 种。按科浏览，再进入科页、亚科页、属页看形态记述与逐条物种名录；附 77 篇参考文献。"
+description: "现存等翅下目（白蚁）分类索引：6 支系、13 科、18 亚科、326 属、3021 种。按科浏览，再进入科页、亚科页、属页看形态记述与逐条物种名录。"
 lang: zh-CN
 author: 班奈特格林
 date: 2026-10-17
@@ -115,17 +115,17 @@ LABELS = {
 }
 
 NOTE = {
-    "zh": "<p class=\"list-note\">本页只是分类索引：分类框架、按科浏览与参考文献在这里，"
-          "每一科、亚科、属的形态、生物学与分布记述都在各自页面上，物种条目（拉丁学名、"
+    "zh": "<p class=\"list-note\">本页只是分类索引：分类框架与按科浏览在这里，"
+          "每一科、亚科、属的形态、生物学与分布记述（以及所用参考文献）都在各自页面上，物种条目（拉丁学名、"
           "中文正名、命名人与年份、模式产地、分布）也在科页、亚科页或属页逐条列出。</p>",
-    "en": "<p class=\"list-note\">This page is an index only: the taxonomic framework, the "
-          "family browser and the references live here, while each family, subfamily and "
-          "genus page carries its own morphology, biology and distribution text plus the "
+    "en": "<p class=\"list-note\">This page is an index only: the taxonomic framework and the "
+          "family browser live here, while each family, subfamily and "
+          "genus page carries its own morphology, biology and distribution text (with the references it cites) plus the "
           "species entries (scientific name, Chinese name, author and year, type locality, "
           "distribution).</p>",
     "es": "<p class=\"list-note\">Esta página es solo un índice: aquí están el marco "
-          "taxonómico, el navegador por familia y las referencias; cada página de familia, "
-          "subfamilia y género contiene su texto de morfología, biología y distribución, "
+          "taxonómico y el navegador por familia; cada página de familia, "
+          "subfamilia y género contiene su texto de morfología, biología y distribución (con las referencias que cita), "
           "además de las entradas de especies (nombre científico, nombre chino, autor y año, "
           "localidad típica, distribución).</p>",
 }
@@ -525,8 +525,6 @@ def index_page(language: str, taxonomy, blocks, version: str):
         parts.append('{%- assign fk = site.data.fauna_keys["/list/"] -%}'
                      '{%- if fk %}{% include fauna-keys.html fk=fk %}{%- endif %}')
         parts.append("")
-    if block.get("references"):
-        parts.append(loc(block["references"]))
     return "\n".join(parts).rstrip() + "\n"
 
 

@@ -789,6 +789,16 @@ def main():
         if missing:
             sys.exit("taxon_prose.json has no %s prose for: %s" % (lang, ", ".join(sorted(missing))))
 
+    # 参考文献（按科/亚科正文里实际出现的 (N) 编号就地列出，不再单独放在 /list/）
+    refs_by_id = {}
+    refs_path = ROOT / "_data" / "references.json"
+    if refs_path.is_file():
+        refs_doc = json.loads(refs_path.read_text(encoding="utf-8"))
+        for r in refs_doc.get("references") or []:
+            rid = r.get("id")
+            if isinstance(rid, int):
+                refs_by_id[rid] = r
+
     # 属级词源：_data/etymology/ 的 genera 键（词根据 Brown 1956, S0018）
     etym_genera = {}
     if shard_io.exists("etymology"):
@@ -1274,14 +1284,45 @@ def main():
                 '{%% include taxon-photos.html kind="%s" id="%s" limit=6 more="1" %%}\n'
                 '</section>\n' % (rank, taxon_id))
 
+    REF_HEADING = {"zh-CN": "参考文献", "en": "References", "es": "Referencias"}
+    REF_CITE_RE = re.compile(r"\((\d{1,2})\)")
+
+    def intro_refs_block(lang, paragraphs):
+        if not refs_by_id:
+            return ""
+        seen = []
+        for p in paragraphs:
+            for m in REF_CITE_RE.finditer(p):
+                rid = int(m.group(1))
+                if rid in refs_by_id and rid not in seen:
+                    seen.append(rid)
+        if not seen:
+            return ""
+        items = []
+        for rid in seen:
+            r = refs_by_id[rid]
+            cite = ((r.get("formatted") or {}).get("gbt") or r.get("citation") or "").strip()
+            if lang != "zh-CN":
+                cite = cite.replace("（", "(").replace("）", ")")
+            doi = (r.get("doi") or "").strip()
+            link = ""
+            if doi:
+                link = ' <a href="https://doi.org/%s" target="_blank" rel="noopener">doi: %s</a>' % (
+                    html_escape(doi), html_escape(doi))
+            items.append('<li value="%d">%s%s</li>' % (rid, html_escape(cite), link))
+        return ('<div class="taxon-refs">\n<h3>%s</h3>\n<ol>\n%s\n</ol>\n</div>\n'
+                % (REF_HEADING[lang], "\n".join(items)))
+
     def intro_section(lang, rank, taxon_id):
         paragraphs = intros[lang].get(taxon_id) or []
         if not paragraphs:
             return ""
         body = "".join("<p>%s</p>\n" % html_escape(p) for p in paragraphs)
+        refs_html = intro_refs_block(lang, paragraphs)
         return ('<section class="taxon-section taxon-intro">\n<h2>'
                 + COPY[lang]["about"][rank] + '</h2>\n'
                 + body
+                + refs_html
                 + (INTRO_SRC[lang] % {"list": lp_url(lang, "/list/")})
                 + '</section>\n')
 

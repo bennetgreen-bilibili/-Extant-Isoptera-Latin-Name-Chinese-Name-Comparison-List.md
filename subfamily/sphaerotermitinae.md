@@ -41,6 +41,13 @@ breadcrumb:
 <h2>亚科级介绍</h2>
 <p>圆球白蚁亚科由 Engel 与 Krishna 于 2004 年建立(73)，模式属为圆球白蚁属 Sphaerotermes Holmgren, 1911；亚科名源自模式属名（希腊语 sphaira，“球”），唯一种圆胸圆球白蚁 S. sphaerothorax (Sjöstedt, 1911)的种名亦指其球形的胸部。本名录收录 1 属 1 种。</p>
 <p>本亚科为旧热带界（西非—中非）特有，唯一种的分布涵盖刚果（布）、喀麦隆、中非共和国、安哥拉、刚果民主共和国、加蓬、几内亚与尼日利亚，野外采样集中于喀麦隆低地雨林。生物学上极为特殊：该种构筑地表冢巢，巢内不培植大白蚁亚科那样的真菌菌圃，而是培育富含细菌的“菌圃”作为食物；巢以黏土与细沙混合构筑，结构致密。形态上，兵蚁头两侧浑圆，囟门小而不显著、位于头面中部；上唇两侧圆、前端具透明尖；左上颚近基部具数枚细齿和一枚钝齿，右上颚内缘光滑无齿；前胸背板远窄于头部，前、侧缘平直而无突起的刺。工蚁右上颚咀嚼板具 6–7 条脊，上唇通体骨化、无大白蚁亚科那样的横列骨化带，后唇基强烈隆起并具中纵线；其 P3（胃）与 P4（结肠）交界处着生显著的后向刚毛，为白蚁中仅有一例。有翅蚁囟门浅色、细小如点。系统发育上，多项分子分析表明本亚科为大白蚁亚科的姊妹群，在高等白蚁早期分化中占据关键位置，对理解高等白蚁食性演化有重要意义。生态上，其冢巢是喀麦隆雨林黑猩猩“钓白蚁”行为的主要利用对象之一(74)。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="73">Engel MS, Krishna K. Family-Group Names for Termites (Isoptera)[J]. American Museum Novitates, 2004, 3432(1): 1. doi: 10.1206/0003-0082(2004)432&lt;0001:FNFTI&gt;2.0.CO;2. <a href="https://doi.org/10.1206/0003-0082(2004)432&lt;0001:FNFTI&gt;2.0.CO;2" target="_blank" rel="noopener">doi: 10.1206/0003-0082(2004)432&lt;0001:FNFTI&gt;2.0.CO;2</a></li>
+<li value="74">Andres‐Bray TC, Smith J, Nichols I, et al. Ecological correlates of chimpanzee termite fishing behavior in Mbam &amp; Djerem National Park, Cameroon[J]. Ecology and Evolution, 2024, 14(7): e70080. doi: 10.1002/ece3.70080. <a href="https://doi.org/10.1002/ece3.70080" target="_blank" rel="noopener">doi: 10.1002/ece3.70080</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

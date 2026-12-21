@@ -48,6 +48,14 @@ breadcrumb:
 <h2>科级介绍</h2>
 <p>古白蚁科由 Engel、Grimaldi 与 Krishna 于 2009 年建立（Engel, Grimaldi &amp; Krishna, 2009: 11）(5)，模式属为古白蚁属 Archotermopsis Desneux, 1904。科名词出模式属：Archotermopsis 由希腊文 archaios（古老的）与Termopsis（元白蚁属名）组合而成。本科是俗称“湿木白蚁”（dampwood termites）之一支；兵蚁上颚粗壮、具明显的端齿与缘齿，头部扁平、无囟门，个体大型。兵蚁头背可见Y形缝，眼退化，触角19—27节，左上颚缘齿3枚、右上颚2枚，前胸背板扁平、狭于头，跗节5节；有翅成虫具明显单眼，体大型。本名录收录 2 属 5 种。</p>
 <p>本科分布呈间断的北温带格局：动白蚁属限于北美西部（自西海岸至西南部），古白蚁属分布于中国、越南、南亚及其邻近区域。两属均栖息于高湿环境中的腐朽倒木与树桩内，营单块木巢，巢群终生不离食源，由拟工蚁行使劳动。Zootermopsis angusticollis 于1999年前后在夏威夷（毛伊岛高海拔）定殖，Zootermopsis nevadensis于2000年首见于日本川西（Kawanishi）(4)。本科对干燥环境适应力弱，一般不危害干燥建筑木材，但动白蚁属 Zootermopsis 在北美太平洋沿岸为害潮湿木构件，是当地重要的湿木白蚁类建筑害虫(6)</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="5">Termites (Isoptera): Their Phylogeny, Classification, and Rise to Ecological Dominance[J]. American Museum Novitates, 2009, 2009(3650): 1. doi: 10.1206/651.1. <a href="https://doi.org/10.1206/651.1" target="_blank" rel="noopener">doi: 10.1206/651.1</a></li>
+<li value="4">Evans TA, Forschler BT, Grace JK. Biology of Invasive Termites: A Worldwide Review[J]. Annual Review of Entomology, 2013, 58(1): 455-474. doi: 10.1146/annurev-ento-120811-153554. <a href="https://doi.org/10.1146/annurev-ento-120811-153554" target="_blank" rel="noopener">doi: 10.1146/annurev-ento-120811-153554</a></li>
+<li value="6">Oregon State University Extension. Controlling dampwood termites [Internet]. [cited 2026 Oct 16].</li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {%- assign fz = site.data.fauna_families["/family/archotermopsidae/"] -%}{%- if fz %}

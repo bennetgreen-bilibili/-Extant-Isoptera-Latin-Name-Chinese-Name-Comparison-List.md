@@ -48,6 +48,14 @@ breadcrumb:
 <h2>Acerca de la familia</h2>
 <p>La familia Hodotermopsidae fue propuesta por Engel en 2021(11). El género tipo es Hodotermopsis Holmgren, 1911. El nombre de la familia deriva del género tipo: Hodotermopsis significa “semejante a Hodotermes”, formado por Hodotermes más el griego opsis (apariencia). Este listado incluye 1 género y 1 especie.</p>
 <p>La especie actual Hodotermopsis sjostedti se distribuye en Japón, Taiwán (China), el sur de China y Vietnam(12). En consonancia con sus parientes cercanos, Hodotermopsis habita madera húmeda en descomposición; la colonia anida dentro de troncos caídos y vive en un nido de una sola pieza de madera, y el trabajo dentro del nido lo realizan pseudoergates. Los soldados tienen una cabeza aplanada, de subcuadrada a oval, con la mitad anterior más oscura; el vértice presenta una depresión central; los ocelos son distintos y arriñonados; las mandíbulas son robustas y simétricas, con la mandíbula izquierda provista de cuatro y la mandíbula derecha de dos dientes marginales grandes; las antenas tienen 22–24 segmentos; el pronoto es semilunar y ligeramente más estrecho que la cabeza. Los adultos alados miden 12–13.5 mm de longitud, tienen 21–26 segmentos antenales y la escama del ala anterior es ligeramente mayor que la del ala posterior. Desde el punto de vista económico, Hodotermopsis sjostedti daña árboles vivos y talados en el sur de China y es una plaga perforadora de la madera(13)</p>
+<div class="taxon-refs">
+<h3>Referencias</h3>
+<ol>
+<li value="11">Blattodea Species File. Hodotermopsidae Engel, 2021 [Internet]. [cited 2026 Oct 13].</li>
+<li value="12">GBIF. Hodotermopsis sjostedti Holmgren, 1911 [Internet]. [cited 2026 Oct 13].</li>
+<li value="13">智汇三农. 山林原白蚁 Hodotermopsis sjostedti [Internet]. [cited 2026 Oct 16].</li>
+</ol>
+</div>
 <p class="taxon-src">Esta sección es la explicación permanente que el sitio mantiene para este nivel y se actualiza en esta página conforme se revisa la clasificación; el índice del listado está en el <a href="{{ site.base_url }}/es/list/">Listado</a>.</p>
 </section>
 {%- assign fz = site.data.translations_es.fauna_families["/family/hodotermopsidae/"] -%}{%- if fz %}

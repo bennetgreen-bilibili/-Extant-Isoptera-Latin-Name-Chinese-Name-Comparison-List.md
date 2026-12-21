@@ -48,6 +48,14 @@ breadcrumb:
 <h2>Acerca de la familia</h2>
 <p>La familia Stolotermitidae fue establecida por Holmgren en 1910 (Holmgren, 1910a: 285)(14), con el género tipo Stolotermes Hagen, 1858. El nombre de la familia deriva del género tipo Stolotermes (griego stolos, columna/expedición, explicado popularmente como referido a sus actividades de marcha). Los soldados de esta familia tienen una cápsula cefálica esclerotizada y muy pigmentada, mandíbulas largas y grandes, y tarsos de 4 segmentos. Este listado incluye 2 géneros y 10 especies.</p>
 <p>Esta familia comprende las “termitas de madera húmeda” con una típica distribución disyunta gondwánica: Porotermes se distribuye en Australia, Sudáfrica, Chile y el sur de América del Sur; Stolotermes se distribuye en Australia, Nueva Zelanda y Sudáfrica. Ambos géneros habitan troncos caídos húmedos y en descomposición y la zona situada bajo la corteza de árboles muertos en pie; las colonias anidan dentro de la madera y viven en nidos de una sola pieza de madera. El patrón biogeográfico histórico de esta familia pudo haber estado influido tanto por las conexiones terrestres tempranas como por la dispersión transoceánica posterior, y la distribución de los géneros actuales no puede explicarse únicamente por la fragmentación de Gondwana. Desde el punto de vista económico, Porotermes quadricollis daña ocasionalmente estructuras de madera húmedas en Chile(15). Según Evans et al. (2013)(4), Porotermes adamsoni fue introducida en Nueva Zelanda con traviesas de ferrocarril de madera importadas en 1941, y actualmente se distribuye en cinco sitios de la Isla Norte y uno de la Isla Sur, y aparece en madera aserrada importada y en árboles.</p>
+<div class="taxon-refs">
+<h3>Referencias</h3>
+<ol>
+<li value="14">Holmgren N. Das System der Termiten. Zool Anz. 1910; 35(9-10):284-286.</li>
+<li value="15">Artigas JN, Villán L. RESISTENCIA TERMITICA DE LA MADERA A POROTERMES QUADRICOLLIS (RAMBUR), TERMITA DE LA MADERA HUMEDA (ISOPTERA, TERMOPSIDAE)[J]. Gayana (Concepción), 2009, 73(1). doi: 10.4067/S0717-65382009000100001. <a href="https://doi.org/10.4067/S0717-65382009000100001" target="_blank" rel="noopener">doi: 10.4067/S0717-65382009000100001</a></li>
+<li value="4">Evans TA, Forschler BT, Grace JK. Biology of Invasive Termites: A Worldwide Review[J]. Annual Review of Entomology, 2013, 58(1): 455-474. doi: 10.1146/annurev-ento-120811-153554. <a href="https://doi.org/10.1146/annurev-ento-120811-153554" target="_blank" rel="noopener">doi: 10.1146/annurev-ento-120811-153554</a></li>
+</ol>
+</div>
 <p class="taxon-src">Esta sección es la explicación permanente que el sitio mantiene para este nivel y se actualiza en esta página conforme se revisa la clasificación; el índice del listado está en el <a href="{{ site.base_url }}/es/list/">Listado</a>.</p>
 </section>
 {%- assign fz = site.data.translations_es.fauna_families["/family/stolotermitidae/"] -%}{%- if fz %}

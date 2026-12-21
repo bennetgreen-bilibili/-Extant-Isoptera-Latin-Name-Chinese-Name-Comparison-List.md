@@ -196,7 +196,7 @@ permalink: /
 ## 页面导航
 
 <ul class="directory-list">
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/list/"><div class="dir-head"><span class="dir-name">名录</span><span class="dir-meta">/list/</span></div><p class="dir-desc">全部类群对照名录（支系—科—亚科—属—种），每个科/属标题下方内嵌 GBIF 分布图，页末附 77 条参考文献与 DOI。</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/list/"><div class="dir-head"><span class="dir-name">名录</span><span class="dir-meta">/list/</span></div><p class="dir-desc">全部类群对照名录索引（支系—科—亚科—属—种），各级科/属页内嵌 GBIF 分布图，所用文献随各科/亚科介绍就地列出。</p></a></li>
   <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/search/"><div class="dir-head"><span class="dir-name">全文搜索</span><span class="dir-meta">/search/</span></div><p class="dir-desc">全站检索：名录、3089 个物种页、统计与数据（支持繁体与拼音）。</p></a></li>
   <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/papers/"><div class="dir-head"><span class="dir-name">文献检索</span><span class="dir-meta">/papers/</span></div><p class="dir-desc">按拉丁学名、中文名或关键词检索 OpenAlex 与 Crossref 文献，自动合并次异名并支持导出 GB/T 7714 / BibTeX / RIS。</p></a></li>
   <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/basics/"><div class="dir-head"><span class="dir-name">基础知识</span><span class="dir-meta">/basics/</span></div><p class="dir-desc">形态篇（头壳、囟、上颚、翅、跗节、腹板、尾须与内部器官的术语与识别要点，附命名与异名对照），术语口径与全站一致。</p></a></li>

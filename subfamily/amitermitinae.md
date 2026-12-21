@@ -52,6 +52,16 @@ breadcrumb:
 <p>弓白蚁亚科由 Kemner 于 1934 年建立（原始文献第 110 页），模式属为弓白蚁属 Amitermes Silvestri, 1901，亚科名即取自模式属，Amitermes 疑取拉丁语 hami-“钩”＋ termes，指兵蚁弯曲如弓的上颚。本名录收录 14 属 194 种。</p>
 <p>本亚科分布以澳大利亚与旧热带界为中心，延及新热带界、中东、南亚与美国南部。食性涵盖腐木、干草及土—木界面多种基质；兵蚁头多呈梨形、无额突，上颚在属间变化极大，咬压、穿刺、劈砍乃至对称弹击型均有，为本科上颚防御类型分化最丰富的类群之一，其中闯白蚁属 Invasitermes 无兵蚁品级；工蚁左上颚端齿一般短于缘齿，无钩白蚁属 Ahamitermes、闯白蚁属 Invasitermes、直颚白蚁属 Orthognathotermes 例外；工蚁回肠（P1）管状至膨大成球状、腹面不成环，马氏管每两管合于一共同基部结节，前钩白蚁属 Prohamitermes 例外。兵蚁一般无额突，漠白蚁属 Eremotermes、齿尖白蚁属 Dentispicotermes 例外，其兵蚁具额突；以模式属弓白蚁属 Amitermes 为代表，兵蚁囟门开口于头前部、额腺发达，触角 13–15 节（多为 15 节），上颚内缘通常具一齿。筑巢以地下隧道巢为主，部分种类筑土垅或栖于旧垅。经济上，本亚科部分种类为害草原与作物：北美沙漠白蚁 Gnathamitermes tubiformans在干旱草原大量取食禾草与凋落物(36)，澳大利亚镰白蚁属 Drepanotermes 为牧场禾草与凋落物的重要取食者(37)，印度漠白蚁属 Eremotermes 危害马铃薯(38)；Globitermes sulphureus 在马来西亚危害建筑木材与椰子、油棕种植园(39)。</p>
 <p>经济上本亚科在西非有明确农作物为害记录：完胜弓白蚁 Amitermes evuncifer（产西非、中非、东非）在贝宁为农户点名的主要作物白蚁之一，在加纳糖料蔗园为复合群落中最常见为害种(40)，在多哥为主要为害白蚁，并见于科特迪瓦可可园与贝宁旱作稻田。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="36">Bodine MC, Ueckert DN. Effect of Desert Termites on Herbage and Litter in a Shortgrass Ecosystem in West Texas[J]. Journal of Range Management, 1975, 28(5): 353. doi: 10.2307/3897490. <a href="https://doi.org/10.2307/3897490" target="_blank" rel="noopener">doi: 10.2307/3897490</a></li>
+<li value="37">Watson JAL, Perry DH. The Australian harvester temites of the genus Drepanotermes (Isoptera : Termitinae)[J]. Australian Journal of Zoology Supplementary Series, 1981, 29(78): 1-153. doi: 10.1071/ajzs078. <a href="https://doi.org/10.1071/ajzs078" target="_blank" rel="noopener">doi: 10.1071/ajzs078</a></li>
+<li value="38">Kumar R. Termite, a new pest of potato in India. Indian Potato J. 1965; 7(1):1-49.</li>
+<li value="39">Abdul Hafiz AM, Abu Hassan A. Foraging population, territory and control of Globitermes sulphureus (Isoptera: Termitidae) with fipronil in Penang, Malaysia. Malays Appl Biol. 2012; 40(2).</li>
+<li value="40">Malaka SLO. Economic importance of termites: six case studies in Nigeria and Ghana. Nigerian Field. 1983; 47(4):222-230.</li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

@@ -38,6 +38,13 @@ breadcrumb:
 <h2>About the family</h2>
 <p>The family Serritermitidae was established by Holmgren in 1910 (Serritermitidae Holmgren, 1910) (14), with the type genus Serritermes Wasmann, 1897. The family name is derived from the type genus name, formed by combining the Latin serra (saw) with termes, referring to the conspicuously saw-like, many-toothed margins of the mandibles in the soldiers and reproductives of this family. This checklist records 2 genera and 3 species.</p>
 <p>This family is a small family endemic to the Neotropical realm, occurring from northern South America (the Guiana Shield) to Brazil. It lacks a true worker caste. The two genera differ markedly in their way of life: Glossotermes is a wood-dwelling termite that lives inside dry, decaying fallen logs, whereas S. serrifer is a rare obligate inquiline among termites, spending its entire life within the epigeal mound nests of the termitid Cornitermes cumulans without building a nest of its own; its soldiers have sickle-shaped mandibles with serrate inner margins. In this family the soldier head is elongate with arcuate lateral margins, and bears a small, blind-ended fontanelle at the front of the head that does not communicate with the frontal gland; the antennae have 12–15 articles (12–13 in Serritermes, 13–15 in Glossotermes). The frontal gland of the soldier is extremely well developed, extending from the head into the anterior half of the thorax and abdomen; when defending, it releases the secretion through the back of the neck by self-rupture (autothysis) (26).</p>
+<div class="taxon-refs">
+<h3>References</h3>
+<ol>
+<li value="14">Holmgren N. Das System der Termiten. Zool Anz. 1910; 35(9-10):284-286.</li>
+<li value="26">Šobotník J, Bourguignon T, Hanus R, et al. Not Only Soldiers Have Weapons: Evolution of the Frontal Gland in Imagoes of the Termite Families Rhinotermitidae and Serritermitidae[J]. PLoS ONE, 2010, 5(12): e15761. doi: 10.1371/journal.pone.0015761. <a href="https://doi.org/10.1371/journal.pone.0015761" target="_blank" rel="noopener">doi: 10.1371/journal.pone.0015761</a></li>
+</ol>
+</div>
 <p class="taxon-src">This section is the standing account the site maintains for this rank and is updated on this page as the classification is revised; the checklist index is in the <a href="{{ site.base_url }}/en/list/">Checklist</a>.</p>
 </section>
 {%- assign fza = site.data.fauna_families["/family/serritermitidae/"].en -%}{%- assign fz = site.data.translations_en.fauna_families["/family/serritermitidae/"] -%}{%- if fz %}

@@ -38,6 +38,13 @@ breadcrumb:
 <h2>Acerca de la familia</h2>
 <p>La familia Serritermitidae fue establecida por Holmgren en 1910 (Serritermitidae Holmgren, 1910) (14), con el género tipo Serritermes Wasmann, 1897. El nombre de la familia deriva del nombre del género tipo, formado por la combinación del latín serra (sierra) con termes, en referencia a los márgenes de las mandíbulas conspicuamente aserrados y con numerosos dientes en los soldados y reproductores de esta familia. Esta lista de verificación registra 2 géneros y 3 especies.</p>
 <p>Esta familia es una familia pequeña endémica de la región neotropical, presente desde el norte de América del Sur (el escudo de las Guayanas) hasta Brasil. Carece de una casta de obreras verdadera. Los dos géneros difieren marcadamente en su modo de vida: Glossotermes es una termita que habita en la madera y vive dentro de troncos caídos secos y en descomposición, mientras que S. serrifer es un inquilino obligado raro entre las termitas, que pasa toda su vida dentro de los nidos-montículo epigeos de la termítido Cornitermes cumulans sin construir un nido propio; sus soldados tienen mandíbulas en forma de hoz con márgenes internos aserrados. En esta familia la cabeza del soldado es alargada, con márgenes laterales arqueados, y presenta una fontanela pequeña y de fondo ciego en la parte anterior de la cabeza que no se comunica con la glándula frontal; las antenas tienen 12–15 artejos (12–13 en Serritermes, 13–15 en Glossotermes). La glándula frontal del soldado está sumamente bien desarrollada, extendiéndose desde la cabeza hasta la mitad anterior del tórax y del abdomen; al defenderse, libera la secreción por la parte posterior del cuello mediante autorruptura (autotisis) (26).</p>
+<div class="taxon-refs">
+<h3>Referencias</h3>
+<ol>
+<li value="14">Holmgren N. Das System der Termiten. Zool Anz. 1910; 35(9-10):284-286.</li>
+<li value="26">Šobotník J, Bourguignon T, Hanus R, et al. Not Only Soldiers Have Weapons: Evolution of the Frontal Gland in Imagoes of the Termite Families Rhinotermitidae and Serritermitidae[J]. PLoS ONE, 2010, 5(12): e15761. doi: 10.1371/journal.pone.0015761. <a href="https://doi.org/10.1371/journal.pone.0015761" target="_blank" rel="noopener">doi: 10.1371/journal.pone.0015761</a></li>
+</ol>
+</div>
 <p class="taxon-src">Esta sección es la explicación permanente que el sitio mantiene para este nivel y se actualiza en esta página conforme se revisa la clasificación; el índice del listado está en el <a href="{{ site.base_url }}/es/list/">Listado</a>.</p>
 </section>
 {%- assign fz = site.data.translations_es.fauna_families["/family/serritermitidae/"] -%}{%- if fz %}

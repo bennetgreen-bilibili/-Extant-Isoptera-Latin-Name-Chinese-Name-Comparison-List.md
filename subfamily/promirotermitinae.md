@@ -51,6 +51,13 @@ breadcrumb:
 <h2>亚科级介绍</h2>
 <p>前奇白蚁亚科由 Hellemans、Engel 与 Bourguignon 于 2024 年建立(21)，模式属为前奇白蚁属 Promirotermes Silvestri, 1914；亚科名源自模式属名。本名录收录 2 属 39 种。</p>
 <p>食性为腐殖质（土壤）食性，南非克鲁格国家公园环境梯度调查将前奇白蚁属归为土壤—腐殖质取食类群(72)。本亚科广布旧热带界与东洋界，角白蚁属西延至中东，为亚科内的多样化主体。兵蚁头矩形至卵形，上颚为对称弹颚，额部具明显突起——角白蚁属呈尖突、前奇白蚁属呈钝丘——并伴分叉状上唇，是与近似的弓白蚁亚科相区别的重要特征；后肠回肠（P1）常膨大成囊。工蚁—有翅蚁型右上颚第二缘齿发达，可与右上颚第二缘齿退化或缺失的近缘类群相区别；后肠马氏管两对共基愈合，为其工蚁后肠的稳定鉴别特征。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="21">Hellemans S, Rocha MM, Wang M, et al. Genomic data provide insights into the classification of extant termites[J]. Nature Communications, 2024, 15(1): 6724. doi: 10.1038/s41467-024-51028-y. <a href="https://doi.org/10.1038/s41467-024-51028-y" target="_blank" rel="noopener">doi: 10.1038/s41467-024-51028-y</a></li>
+<li value="72">Lind BM, Hanan NP, Gigliotti LC, et al. Termite diversity along a catena in southern Kruger National Park, South Africa[J]. African Journal of Ecology, 2019, 57(1): 160-165. doi: 10.1111/aje.12569. <a href="https://doi.org/10.1111/aje.12569" target="_blank" rel="noopener">doi: 10.1111/aje.12569</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

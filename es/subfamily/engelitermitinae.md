@@ -36,6 +36,12 @@ breadcrumb:
 <h2>Acerca de la subfamilia</h2>
 <p>La subfamilia Engelitermitinae fue establecida por Romero-Arias, Roisin y Scheffrahn en 2024 (52), con el género tipo Engelitermes y la especie tipo E. zambo; el nombre del género honra al taxónomo de termitas Michael S. Engel. Este catálogo incluye 1 género y 1 especie.</p>
 <p>Como contiene un solo género con una sola especie, sus caracteres son los de la subfamilia: la colonia tipo (52) fue recolectada en selva tropical de tierras bajas a lo largo del río Nyong, en el sur de Camerún, donde vivía en una cavidad de unos 50 × 60 cm entre la corteza y un árbol muerto en pie, construyendo la cámara del nido con material fecal blando y negro; la colonia contaba con más de diez mil individuos, pero los soldados eran extremadamente escasos —en dos de las cuatro muestras conocidas solo se recolectaron obreras—. Las mandíbulas de las obreras son del tipo de alimentación de suelo (alimentación de humus), y los cojinetes de la válvula entérica llevan únicamente una sola espina con cutícula no esculpida, una combinación única entre las termitas; los soldados son raros, con el abdomen transparente y sin alimento sólido, la cabeza de color amarillo-naranja y rectangular, las mandíbulas cortas y robustas, cada una con un diente triangular cerca de la base, y la fórmula de espolones tibiales 2:2:2. Los alados aún no han sido recolectados. La subfamilia se conoce solo de cuatro localidades de recolección, y su descubrimiento muestra que todavía quedan por descubrir linajes profundos y distintivos de la familia en las selvas tropicales de África.</p>
+<div class="taxon-refs">
+<h3>Referencias</h3>
+<ol>
+<li value="52">Romero Arias J, Hellemans S, Kaymak E, et al. Mitochondrial phylogenetics position a new Afrotropical termite species into its own subfamily, the Engelitermitinae (Blattodea: Termitidae)[J]. Systematic Entomology, 2024, 49(1): 72-83. doi: 10.1111/syen.12607. <a href="https://doi.org/10.1111/syen.12607" target="_blank" rel="noopener">doi: 10.1111/syen.12607</a></li>
+</ol>
+</div>
 <p class="taxon-src">Esta sección es la explicación permanente que el sitio mantiene para este nivel y se actualiza en esta página conforme se revisa la clasificación; el índice del listado está en el <a href="{{ site.base_url }}/es/list/">Listado</a>.</p>
 </section>
 {% include taxon-literature.html %}

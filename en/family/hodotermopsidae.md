@@ -48,6 +48,14 @@ breadcrumb:
 <h2>About the family</h2>
 <p>The family Hodotermopsidae was proposed by Engel in 2021(11). The type genus is Hodotermopsis Holmgren, 1911. The family name derives from the type genus: Hodotermopsis means “resembling Hodotermes”, formed from Hodotermes plus the Greek opsis (appearance). This checklist includes 1 genera and 1 species.</p>
 <p>The living species Hodotermopsis sjostedti is distributed in Japan, Taiwan (China), southern China and Vietnam(12). Consistent with its close relatives, Hodotermopsis inhabits moist, decaying wood; the colony nests inside fallen logs and lives in a single-piece wood nest, with labor within the nest performed by pseudergates. The soldiers have a subquadrate-oval, flattened head with the anterior half darker; the vertex bears a central depression; the ocelli are distinct and kidney-shaped; the mandibles are robust and symmetrical, the left mandible bearing four and the right mandible two large marginal teeth; the antennae have 22–24 segments; the pronotum is crescent-shaped and slightly narrower than the head. The winged adults are 12–13.5 mm long, with 21–26 antennal segments and the forewing scale slightly larger than the hindwing scale. Economically, Hodotermopsis sjostedti damages living and felled trees in southern China and is a wood-boring pest(13)</p>
+<div class="taxon-refs">
+<h3>References</h3>
+<ol>
+<li value="11">Blattodea Species File. Hodotermopsidae Engel, 2021 [Internet]. [cited 2026 Oct 13].</li>
+<li value="12">GBIF. Hodotermopsis sjostedti Holmgren, 1911 [Internet]. [cited 2026 Oct 13].</li>
+<li value="13">智汇三农. 山林原白蚁 Hodotermopsis sjostedti [Internet]. [cited 2026 Oct 16].</li>
+</ol>
+</div>
 <p class="taxon-src">This section is the standing account the site maintains for this rank and is updated on this page as the classification is revised; the checklist index is in the <a href="{{ site.base_url }}/en/list/">Checklist</a>.</p>
 </section>
 {%- assign fza = site.data.fauna_families["/family/hodotermopsidae/"].en -%}{%- assign fz = site.data.translations_en.fauna_families["/family/hodotermopsidae/"] -%}{%- if fz %}

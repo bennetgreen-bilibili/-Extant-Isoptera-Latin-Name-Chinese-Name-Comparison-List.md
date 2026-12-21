@@ -22,9 +22,7 @@ on:
         required: false
         type: boolean
         default: false
-  schedule:
-    # 每天 03:47 UTC（北京时间 11:47）；避开 03:17 的照片爬取
-    - cron: "47 3 * * *"
+  # 改为手动触发（属级文献变动慢，避免每日消耗 OpenAlex 额度）
 
 permissions:
   contents: write

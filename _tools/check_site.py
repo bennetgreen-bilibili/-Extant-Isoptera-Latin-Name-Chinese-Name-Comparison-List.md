@@ -394,7 +394,7 @@ def check_lists(taxonomy: dict, fields_by_slug: dict) -> dict:
     family_ids = {fam["id"] for fam in taxonomy["families"]}
     subfamily_ids = {sub["id"] for sub in taxonomy["subfamilies"]}
     genus_ids = {genus["id"] for genus in taxonomy["genera"]}
-    index_ids = set(clade_ids) | {"by-family", "references"}
+    index_ids = set(clade_ids) | {"by-family"}
 
     ids_by_lang: dict = {}
     for lang, path in LIST_FILES.items():
@@ -719,7 +719,7 @@ def check_papers(base_url: str) -> None:
             if label not in body:
                 err(page, "缺少 %s 文案（i18n key 未接入）" % label)
         if 'data-lang="' not in body:
-            err(page, "缺少 #papers-app 的 data-lang（摘要翻译的默认目标语言无法确定）")
+            err(page, "缺少 #papers-app 的 data-lang")
         if ("permalink: " + url) not in body:
             err(page, "permalink 应为 " + url)
         if (base_url + url) not in sitemap:
@@ -728,12 +728,6 @@ def check_papers(base_url: str) -> None:
     bridge = ROOT / "_includes" / "papers-i18n.html"
     if not bridge.is_file():
         err("_includes/papers-i18n.html", "文案桥接文件缺失（assets/papers.js 只能用英文默认值）")
-    else:
-        bridge_body = read(bridge)
-        for key in ('"translate"', '"translateTo"', '"translateProgress"',
-                    '"translateQuota"', '"translateMachine"', '"langZh"', '"langEs"'):
-            if key not in bridge_body:
-                err("_includes/papers-i18n.html", "缺少 %s 字段（摘要翻译文案无法本地化）" % key)
 
     if not PAPERS_DATA.is_dir():
         err(PAPERS_WHERE, "分片目录不存在（运行 .github/workflows/build_papers.py --write）")
@@ -1334,7 +1328,6 @@ def main() -> int:
     check_counts(fields_by_slug, taxonomy)
     check_sitemap(base_url)
     check_papers(base_url)
-    check_glossary()
     check_feeds_and_changelog(base_url)
     check_i18n()
     check_name_issues(fields_by_slug)

@@ -52,6 +52,14 @@ breadcrumb:
 <p>方白蚁亚科由 Weidner 于 1956 年建立，模式属为方白蚁属 Cubitermes Wasmann, 1902，亚科名取自模式属。本名录收录 28 属 149 种。</p>
 <p>本亚科已知属种均分布于撒哈拉以南非洲——西非（科特迪瓦、尼日利亚、几内亚、塞内加尔、冈比亚、多哥等）、中非与刚果盆地（喀麦隆、刚果、刚果民主共和国、加蓬、中非共和国）、东非（肯尼亚、坦桑尼亚、乌干达、卢旺达）及非洲南部（南非、津巴布韦、赞比亚、纳米比亚、安哥拉等）。食性以食土（腐殖质）为主；筑巢方式为其显著特征——许多属在地表建造柱状、伞状或蘑菇状垅巢，巢壁以土粪构筑，可显著富集土壤黏粒与养分、改造土壤结构（乌干达草原 Cubitermes testaceus垅巢密度可达每公顷百余个(48)），常被用作土壤健康的生物指示类群。兵蚁具咬合型上颚，行巢口防御。以模式属方白蚁属 Cubitermes 为代表，兵蚁头近矩形、囟门位于额面，触角约 14–15 节，上颚短壮内弯；原方白蚁属 Procubitermes、节白蚁属 Noditermes、Basidentitermes、Unguitermes、Unicornitermes 等属兵蚁腹部乳白色（白肠型），纯由工蚁唾液饲喂。工蚁回肠（P1）膨大成囊状，肠瓣具中间垫，后肠 P3 腹面具盲囊，砂囊不具柱状带。分类上本亚科为稳固单系群；方白蚁属 Cubitermes的后肠是研究高等白蚁肠道厌氧发酵与产甲烷微生物区系的经典材料(49)。</p>
 <p>经济上本亚科全系食土类群，其垅巢在湿润牧场边缘密生时可能占压土地(50)。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="48">Okwakol MJN. Effects of Cubitermes testaceus (Williams) on some physical and chemical properties of soil in a grassland area of Uganda[J]. African Journal of Ecology, 1987, 25(3): 147-153. doi: 10.1111/j.1365-2028.1987.tb01101.x. <a href="https://doi.org/10.1111/j.1365-2028.1987.tb01101.x" target="_blank" rel="noopener">doi: 10.1111/j.1365-2028.1987.tb01101.x</a></li>
+<li value="49">Friedrich MW, Schmitt-Wagner D, Lueders T, et al. Axial Differences in Community Structure of Crenarchaeota and Euryarchaeota in the Highly Compartmentalized Gut of the Soil-Feeding Termite Cubitermes orthognathus[J]. Applied and Environmental Microbiology, 2001, 67(10): 4880-4890. doi: 10.1128/AEM.67.10.4880-4890.2001. <a href="https://doi.org/10.1128/AEM.67.10.4880-4890.2001" target="_blank" rel="noopener">doi: 10.1128/AEM.67.10.4880-4890.2001</a></li>
+<li value="50">Kooyman C, Onck RFM. The interactions between termite activity, agricultural practices and soil characteristics in Kisii District, Kenya. Agricultural University Wageningen Papers 87-3. Wageningen: Wageningen Agricultural University; 1987.</li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

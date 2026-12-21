@@ -42,6 +42,12 @@ breadcrumb:
 <h2>Acerca de la subfamilia</h2>
 <p>La subfamilia Protohamitermitinae fue establecida por Hellemans, Engel y Bourguignon en 2024 (21), con el género tipo Protohamitermes Holmgren, 1912; el nombre de la subfamilia deriva del nombre del género tipo (proto-, “primitivo” + Hamitermes, este último contiene el latín hamus, “gancho”). Este catálogo incluye 2 géneros y 2 especies.</p>
 <p>Esta subfamilia es un grupo oligotípico endémico del reino oriental. Ambos géneros se presentan en el Sudeste Asiático (Brunéi, Malasia, Indonesia). Ambos géneros carecen de soldados, y las obreras se alimentan de madera en descomposición; su íleon (P1) largo y tubular está enrollado formando un anillo en la cara ventral del recto, de manera similar a Cylindrotermitinae y a parte de Apicotermitinae, y los túbulos de Malpighi del intestino posterior están insertos en el segmento mixto mediante dos pares de nudos. En la obrera, el primer y el segundo dientes marginales de la mandíbula derecha presentan cada uno un dentículo subsidiario bien desarrollado en la base, con el margen anterior del dentículo subsidiario angular y el margen posterior arqueado, el carácter diagnóstico más importante de la obrera de esta subfamilia; por ello puede distinguirse de los Cylindrotermitinae, que poseen soldados. Dado que carece de casta de soldado y está morfológicamente especializada, la posición taxonómica de esta subfamilia permaneció largo tiempo sin resolver; el análisis molecular muestra que los dos géneros forman un grupo monofilético (21). Como representante oriental de las termitas superiores sin soldados, esta subfamilia tiene cierta importancia para comprender la evolución paralela de la pérdida de la casta de soldado.</p>
+<div class="taxon-refs">
+<h3>Referencias</h3>
+<ol>
+<li value="21">Hellemans S, Rocha MM, Wang M, et al. Genomic data provide insights into the classification of extant termites[J]. Nature Communications, 2024, 15(1): 6724. doi: 10.1038/s41467-024-51028-y. <a href="https://doi.org/10.1038/s41467-024-51028-y" target="_blank" rel="noopener">doi: 10.1038/s41467-024-51028-y</a></li>
+</ol>
+</div>
 <p class="taxon-src">Esta sección es la explicación permanente que el sitio mantiene para este nivel y se actualiza en esta página conforme se revisa la clasificación; el índice del listado está en el <a href="{{ site.base_url }}/es/list/">Listado</a>.</p>
 </section>
 {% include taxon-literature.html %}

@@ -52,6 +52,15 @@ breadcrumb:
 <p>锯白蚁亚科由 Holmgren 于 1910 年建立（Microcerotermitinae Holmgren, 1910）(14)，模式属为锯白蚁属 Microcerotermes Silvestri, 1901；亚科名源自模式属（希腊语 mikros，小，cero，角）。它与聚白蚁亚科关系密切，但不能完全确定为姊妹群。本名录收录 2 属 150 种。</p>
 <p>本亚科为泛热带分布，广布东洋界、非洲热带与澳洲界等各大区系，倒钩白蚁属主要见于新热带界南锥体。食性属木食—草食广谱类群，多在土壤—木材界面取食朽木与枯草；兵蚁头狭长、额部无突起，上颚为穿刺—劈砍型；兵蚁额前部具一小点状或细缝状囟门；上颚短粗、端缘内弯成钩，左上颚具一小齿、右上颚几无齿，触角 13–14 节，端距式 2:2:2；工蚁单型。巢多为地下或地表小巢，一般不筑大型显著垅巢。(3)</p>
 <p>经济上本亚科含若干重要害虫：不同锯白蚁 M. diversus 是伊朗(59)（胡齐斯坦省）、伊拉克、阿曼最具破坏性的建筑木材害虫，并是伊朗、伊拉克、沙特阿拉伯海枣（Phoenix dactylifera）的主要害虫；南美的斯特伦基锯白蚁 M. strunckii 为果树林次要害虫(60)，树栖锯白蚁 M. arboreus 为百香果次要害虫。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="14">Holmgren N. Das System der Termiten. Zool Anz. 1910; 35(9-10):284-286.</li>
+<li value="3">Krishna K, Grimaldi DA, Krishna V, et al. Treatise on the Isoptera of the World[J]. Bulletin of the American Museum of Natural History, 2013, 377(7): 1-200. doi: 10.1206/377.1. <a href="https://doi.org/10.1206/377.1" target="_blank" rel="noopener">doi: 10.1206/377.1</a></li>
+<li value="59">Habibpour B. Laboratory Evaluation of Flurox, a Chitin Synthesis Inhibitor, on the Termite, Microcerotermes diversus[J]. Journal of Insect Science, 2010, 10(2): 1-8. doi: 10.1673/031.010.0201. <a href="https://doi.org/10.1673/031.010.0201" target="_blank" rel="noopener">doi: 10.1673/031.010.0201</a></li>
+<li value="60">Sales MJD, Matos WC, Reis YTd, et al. Frequência e riqueza de cupins em áreas de plantio de eucalipto no litoral norte da Bahia[J]. Pesquisa Agropecuária Brasileira, 2010, 45(12): 1351-1356. doi: 10.1590/S0100-204X2010001200003. <a href="https://doi.org/10.1590/S0100-204X2010001200003" target="_blank" rel="noopener">doi: 10.1590/S0100-204X2010001200003</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

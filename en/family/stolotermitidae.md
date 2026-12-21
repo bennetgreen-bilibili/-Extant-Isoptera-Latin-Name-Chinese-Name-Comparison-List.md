@@ -48,6 +48,14 @@ breadcrumb:
 <h2>About the family</h2>
 <p>The family Stolotermitidae was established by Holmgren in 1910 (Holmgren, 1910a: 285)(14), with the type genus Stolotermes Hagen, 1858. The family name derives from the type genus Stolotermes (Greek stolos, column/expedition, popularly explained as referring to their marching activities). The soldiers of this family have a sclerotized, darkly pigmented head capsule, long, large mandibles, and 4-segmented tarsi. This checklist includes 2 genera and 10 species.</p>
 <p>This family comprises the “dampwood termites” with a typical Gondwanan disjunct distribution: Porotermes is distributed in Australia, South Africa, Chile and southern South America; Stolotermes is distributed in Australia, New Zealand and South Africa. Both genera inhabit moist, decaying fallen logs and the area beneath the bark of standing dead trees; colonies nest inside the wood and live in single-piece wood nests. The historical biogeographic pattern of this family may have been influenced by both early land connections and subsequent transoceanic dispersal, and the distribution of the living genera cannot be explained solely by the breakup of Gondwana. Economically, Porotermes quadricollis occasionally damages moist wooden structures in Chile(15). According to Evans et al. (2013)(4), Porotermes adamsoni was introduced into New Zealand with wooden railway sleepers imported in 1941, and is now distributed at five sites on the North Island and one on the South Island, occurring in imported sawn timber and trees.</p>
+<div class="taxon-refs">
+<h3>References</h3>
+<ol>
+<li value="14">Holmgren N. Das System der Termiten. Zool Anz. 1910; 35(9-10):284-286.</li>
+<li value="15">Artigas JN, Villán L. RESISTENCIA TERMITICA DE LA MADERA A POROTERMES QUADRICOLLIS (RAMBUR), TERMITA DE LA MADERA HUMEDA (ISOPTERA, TERMOPSIDAE)[J]. Gayana (Concepción), 2009, 73(1). doi: 10.4067/S0717-65382009000100001. <a href="https://doi.org/10.4067/S0717-65382009000100001" target="_blank" rel="noopener">doi: 10.4067/S0717-65382009000100001</a></li>
+<li value="4">Evans TA, Forschler BT, Grace JK. Biology of Invasive Termites: A Worldwide Review[J]. Annual Review of Entomology, 2013, 58(1): 455-474. doi: 10.1146/annurev-ento-120811-153554. <a href="https://doi.org/10.1146/annurev-ento-120811-153554" target="_blank" rel="noopener">doi: 10.1146/annurev-ento-120811-153554</a></li>
+</ol>
+</div>
 <p class="taxon-src">This section is the standing account the site maintains for this rank and is updated on this page as the classification is revised; the checklist index is in the <a href="{{ site.base_url }}/en/list/">Checklist</a>.</p>
 </section>
 {%- assign fza = site.data.fauna_families["/family/stolotermitidae/"].en -%}{%- assign fz = site.data.translations_en.fauna_families["/family/stolotermitidae/"] -%}{%- if fz %}

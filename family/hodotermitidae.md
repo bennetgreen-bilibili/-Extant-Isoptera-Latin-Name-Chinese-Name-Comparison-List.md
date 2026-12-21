@@ -48,6 +48,16 @@ breadcrumb:
 <h2>科级介绍</h2>
 <p>草白蚁科由 Desneux 于 1904 年建立（Desneux, 1904: 284）(1)，模式属为草白蚁属 Hodotermes Hagen, 1853。科名词出模式属：Hodotermes 由希腊文 hodos（道路、游走）与 termes 组合，指其外出地面觅食的习性。本名录收录 3 属 21 种。</p>
 <p>本科为旧热带界—古北界干旱地带特有的“收获型”白蚁，三属大致分区：草白蚁属 Hodotermes Hagen, 1853 分布于非洲南部及东部；小草白蚁属 Microhodotermes Sjöstedt, 1926 跨南非、纳米比亚与北非；无刺白蚁属 Anacanthotermes Jacobson, 1905 分布于北非、阿拉伯半岛、中东至中亚及南亚的荒漠(7)、半荒漠区。与多数白蚁不同，本科工蚁和成虫均具发达复眼，夜间或晨昏在地面开放觅食，以禾草、枯草及植物茎叶为食，锯齿状内缘上颚适于切割草茎；巢居地下，由复杂隧道网络连接，部分种类筑低矮垅巢。本科兵蚁无囟门，头壳近圆形至卵形、骨化强而色深，上颚短粗、端半部强烈内弯；大型工蚁头极大而扁平（仅见于 Hodotermes）；有翅成虫具单眼。经济上，草白蚁在非洲牧场消耗牧草、垅巢干扰农机作业(8)，个别种类在农区取食作物。其中突厥斯坦无刺白蚁 Anacanthotermes turkestanicus是中亚危害民居与历史建筑木构件的严重害虫(9)，小草白蚁属 Microhodotermes viator 在南非卡鲁危害牧场牧草(10)。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="1">Desneux J. À propos de la phylogénie des Termitides. Ann Soc Entomol Belg. 1904; 48(8):278-286.</li>
+<li value="7">Harris WV. Termites of the genus Anacanthotermes in North Africa and the Near East (Isoptera: Hodotermitidae)[J]. Proceedings of the Royal Entomological Society of London. Series B, Taxonomy, 1967, 36(5-6): 79-86. doi: 10.1111/j.1365-3113.1967.tb00540.x. <a href="https://doi.org/10.1111/j.1365-3113.1967.tb00540.x" target="_blank" rel="noopener">doi: 10.1111/j.1365-3113.1967.tb00540.x</a></li>
+<li value="8">Rouland-Lefèvre C. Termites as Pests of Agriculture[M]. Biology of Termites: a Modern Synthesis, 2010: 499-517. doi: 10.1007/978-90-481-3977-4_18. <a href="https://doi.org/10.1007/978-90-481-3977-4_18" target="_blank" rel="noopener">doi: 10.1007/978-90-481-3977-4_18</a></li>
+<li value="9">Khamraev AS, Lebedeva NI, Zuginisov TI, Abdullaev II, Rakhmatullaev A, Raina AK. Food preferences of the Turkestan termite Anacanthotermes turkestanicus (Isoptera: Hodotermitidae). Sociobiology. 2007; 50(2):469-478.</li>
+<li value="10">Mitchell JD. Termites as pests of crops, forestry, rangeland and structures in southern Africa and their control. Sociobiology. 2002; 40(1):47-69.</li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {%- assign fz = site.data.fauna_families["/family/hodotermitidae/"] -%}{%- if fz %}

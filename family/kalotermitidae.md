@@ -48,6 +48,16 @@ breadcrumb:
 <h2>科级介绍</h2>
 <p>木白蚁科由 Froggatt 于 1897 年建立(16)，模式属为 Kalotermes Hagen, 1853。科名源自模式属，由希腊语 kalos（美丽的）与 termes 组合而成。本名录收录 23 属 480 种。</p>
 <p>本科俗称“干木白蚁”。大多物种在干燥木材中筑巢和摄食，不依赖土壤，巢即食源，个体不外出远距离觅食。本科无真正的工蚁品级，由拟工蚁承担巢内劳动。兵蚁为大颚型，头部近长方形、无囟门；有翅生殖蚁具单眼，可与具囟门的鼻白蚁科、白蚁科等类群相区分。分布上为泛热带—亚热带分布，延及地中海型气候等暖温带区域，在热带林冠层的枯枝断木中多样性尤高。系统发育上，本科是现生白蚁中较早分化的支系之一(17)，为新等翅类（Neoisoptera）的姐妹群，对理解白蚁真社会性的早期演化有重要意义。入侵与扩散方面，本科干木白蚁是世界热带、亚热带最常见的随木材传播类群：小楹白蚁 Incisitermes minor（原生美国西部与墨西哥北部，已传入加拿大、中国、日本、意大利及夏威夷（美国））；麻头堆砂白蚁 Cryptotermes brevis 原生南美太平洋沿岸荒漠区，随海运木材散布至美国东南部、夏威夷、加勒比诸岛、南非、马达加斯加与澳大利亚等地，是分布最广的干木白蚁入侵种(18)；家堆砂白蚁 Cryptotermes domesticus 原生东南亚，已传入中国华南沿海、台湾、日本、澳大利亚及太平洋诸岛；Cryptotermes dudleyi 原产东洋界，已在新热带界的巴拿马、哥斯达黎加、哥伦比亚、巴西及西印度群岛建立种群；Cryptotermes havilandi 原产热带非洲，亦已在苏里南、圭亚那、巴西及西印度群岛建立种群。此外，Cryptotermes cynocephalus Light 原产菲律宾及东南亚，已传入斯里兰卡、澳大利亚约克角半岛以北、巴布亚新几内亚拉包尔及夏威夷（首次记录于瓦胡岛）；树白蚁属的 Glyptotermes breviconis 原产澳大利亚东南沿海，已在新西兰与斐济的天然树木中建立局地种群。斯里兰卡茶园受 Postelectrotermes militaris 与Glyptotermes dilatatus 危害茶树(19)；另有 Bifiditermes、Eucryptotermes、Marginitermes、Paraneotermes、Procryptotermes、Rugitermes 等属为次要木材害虫(20)。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="16">Engel M. Family-group names for termites (Isoptera), redux[J]. ZooKeys, 2011, 148: 171-184. doi: 10.3897/zookeys.148.1682. <a href="https://doi.org/10.3897/zookeys.148.1682" target="_blank" rel="noopener">doi: 10.3897/zookeys.148.1682</a></li>
+<li value="17">Chouvenc T, Šobotník J, Engel MS, et al. Termite evolution: mutualistic associations, key innovations, and the rise of Termitidae[J]. Cellular and Molecular Life Sciences, 2021, 78(6): 2749-2769. doi: 10.1007/s00018-020-03728-z. <a href="https://doi.org/10.1007/s00018-020-03728-z" target="_blank" rel="noopener">doi: 10.1007/s00018-020-03728-z</a></li>
+<li value="18">University of Florida IFAS Extension. Western drywood termite, Incisitermes minor (Hagen) (Insecta: Blattodea: Kalotermitidae) [Internet]. [cited 2026 Oct 13].</li>
+<li value="19">Thirugnanasuntharan K, Jayachandran ICR. Distinctive morphological characters of termites in high and mid grown tea in Sri Lanka. Sri Lanka J Tea Sci. 1989; 58(2):104-110.</li>
+<li value="20">Laffont ER. Primer registro de Rugitermes sp. (Isoptera: Kalotermitidae) en cultivos de yerba mate (Ilex paraguariensis) en la Argentina[J]. AgriScientia, 2005, 22(1): 33-35. doi: 10.31047/1668.298x.v22.n1.2677. <a href="https://doi.org/10.31047/1668.298x.v22.n1.2677" target="_blank" rel="noopener">doi: 10.31047/1668.298x.v22.n1.2677</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {%- assign fz = site.data.fauna_families["/family/kalotermitidae/"] -%}{%- if fz %}

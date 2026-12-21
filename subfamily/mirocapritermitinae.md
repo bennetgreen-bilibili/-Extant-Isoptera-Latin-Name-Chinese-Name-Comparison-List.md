@@ -52,6 +52,13 @@ breadcrumb:
 <p>瘤白蚁亚科由 Kemner 于 1934 年建立（Mirocapritermitinae Kemner, 1934），模式属为瘤白蚁属 Mirocapritermes Holmgren, 1914。本名录收录 14 属 135 种。</p>
 <p>本亚科以东洋界为多样性中心，多数属限于东洋界；近扭白蚁属 Pericapritermes 分布最广，东洋界之外还见于非洲热带、澳洲界及古北南缘（日本、韩国）。</p>
 <p>食性为土壤（腐殖质）食性或土壤—木材界面取食，属高等白蚁中典型的土栖有机质降解类群。防御上为典型的扭颚类群：兵蚁头矩形，上颚一般左右不对称（左上颚中部扭曲、右上颚呈刀剑状），借上颚形变时储存的弹性势能高速弹击御敌；新渡户近扭白蚁 P. nitobei(61)的高速摄影研究表明其不对称扭颚的击发速度与力量均超过对称弹颚类，前扭白蚁属部分种类上颚近对称。兵蚁头背面一般无额突，囟门小而不显著，仅模式属瘤白蚁属 Mirocapritermes 例外，额部具突起。工蚁—有翅蚁型右上颚第二缘齿后缘凹入、臼齿区平滑或仅具弱纹；后肠马氏管两对在近端愈合成组、无马氏管结节，肠瓣由六列褶突构成，为本亚科工蚁后肠的共性鉴别特征。经济上为害记录零散：印度卡纳塔克邦油棕苗圃(62)中近扭白蚁属 Pericapritermes sp. 为害袋装幼苗根部，致幼苗生长受阻。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="61">Kuan KC, Chiu CI, Shih MC, et al. Termite’s Twisted Mandible Presents Fast, Powerful, and Precise Strikes[J]. Scientific Reports, 2020, 10(1): 9462. doi: 10.1038/s41598-020-66294-1. <a href="https://doi.org/10.1038/s41598-020-66294-1" target="_blank" rel="noopener">doi: 10.1038/s41598-020-66294-1</a></li>
+<li value="62">Pinnamaneni R, Potineni K. Integrated Pest Management (IPM) in Oil Palm, Elaeis guineensis Jacq.[M]. Palm Oil - Current Status and Updates, 2023. doi: 10.5772/intechopen.108580. <a href="https://doi.org/10.5772/intechopen.108580" target="_blank" rel="noopener">doi: 10.5772/intechopen.108580</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

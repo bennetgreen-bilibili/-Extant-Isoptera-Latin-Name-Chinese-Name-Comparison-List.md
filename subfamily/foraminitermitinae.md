@@ -47,6 +47,12 @@ breadcrumb:
 <h2>亚科级介绍</h2>
 <p>孔白蚁亚科由 Holmgren 于 1912 年建立，模式属为孔白蚁属 Foraminitermes Holmgren, 1912；亚科名取自模式属（拉丁 foramen，指其囟门结构）。本名录收录 3 属 10 种。</p>
 <p>分布兼及旧热带界（西非、中非至东非）与东洋界（马来半岛与东南亚）。食性以食土（腐殖质）为主，地下栖居，常活动于其他白蚁旧垅基部，十分稀有。形态上，兵蚁头近长方形、背腹略扁平，额区具一枚明显而稍凹陷的囟门；上颚属大颚型粗壮、缓弯而缘齿清晰，行咀嚼而非弹颚；工蚁上颚为食土型，肠瓣具棘状饰构，为本亚科近缘区分的重要鉴别依据。分类演化地位特殊：部分转录组与线粒体系统发育分析均将本亚科置于本科最基部的分化位置之一(21)，与圆球白蚁亚科及培菌的大白蚁亚科构成近缘的早期分支，是研究本科早期演化（尤其是食性转变与肠道共生微生物区系的起源）的关键狭域孑遗支系。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="21">Hellemans S, Rocha MM, Wang M, et al. Genomic data provide insights into the classification of extant termites[J]. Nature Communications, 2024, 15(1): 6724. doi: 10.1038/s41467-024-51028-y. <a href="https://doi.org/10.1038/s41467-024-51028-y" target="_blank" rel="noopener">doi: 10.1038/s41467-024-51028-y</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

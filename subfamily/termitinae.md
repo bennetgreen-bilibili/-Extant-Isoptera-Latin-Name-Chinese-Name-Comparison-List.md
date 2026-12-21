@@ -52,6 +52,13 @@ breadcrumb:
 <p>白蚁亚科与白蚁科同时由 Latreille 于 1802 年建立，模式属为白蚁属 Termes Linnaeus, 1758。本名录收录 23 属 107 种。</p>
 <p>本亚科大多物种兵蚁为咀嚼型：兵蚁上颚延长、齿少而大，以咬、切方式御敌；其中扭白蚁属 Capritermes 等上颚左右不对称，以“弹颚”方式高速击伤入侵者；也有Termes marjoriae 钳白蚁这样对称弹颚的类型。分布概括为四大区系：澳洲界为一大分布区系，十余属主产澳大利亚（部分延及巴布亚新几内亚、所罗门群岛）；新热带界为另一大分布区系，广布墨西哥至南美；旧热带界亦有代表；东洋界仅 Termes 属少数种（马来西亚、印度尼西亚、泰国、越南、新加坡，及中国广东、云南景洪）。食性以木食与土壤腐殖食为主；客白蚁属 Inquilinitermes 为寄居性（inquiline）类群，栖居于其他白蚁属的巢内。工蚁上颚端齿长于或略短于第一、二缘齿之和，右上颚第二缘齿退化或缺失、后缘平直；两对马氏管并成一共用结节连于混合节，肠瓣（P2）位于腹部左侧（仅角扭白蚁属 Cornicapritermes 例外，其回肠在腹面成环、肠瓣位于右侧）。兵蚁头近长方形，额突大小因属而异。(3)</p>
 <p>经济上，巴拉圭牧场调查中 Termes sp. 的冢巢减少牧场有效利用面积(77)。伊斯帕尼奥拉白蚁 Termes hispaniolae 有引入巴哈马的记录。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="3">Krishna K, Grimaldi DA, Krishna V, et al. Treatise on the Isoptera of the World[J]. Bulletin of the American Museum of Natural History, 2013, 377(7): 1-200. doi: 10.1206/377.1. <a href="https://doi.org/10.1206/377.1" target="_blank" rel="noopener">doi: 10.1206/377.1</a></li>
+<li value="77">Cabaña Acosta ME, Alonzo Griffith LA, Gaona Mena E, et al. Incidencia y distribución de termiteros sobre pastizal: requisito previo para su manejo y control en condiciones de campo[J]. Investigaciones y estudios-UNA, 2024, 15(1): 62-70. doi: 10.57201/ieuna2413372. <a href="https://doi.org/10.57201/ieuna2413372" target="_blank" rel="noopener">doi: 10.57201/ieuna2413372</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

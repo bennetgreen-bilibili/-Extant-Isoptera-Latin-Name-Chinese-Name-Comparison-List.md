@@ -48,6 +48,15 @@ breadcrumb:
 <p>响白蚁亚科由 Hellemans、Engel 与 Bourguignon 于 2024 年建立(21)，模式属为响白蚁属 Crepititermes Emerson, 1925；亚科名源自模式属名（拉丁语 crepitus，爆裂声）。本名录收录 1 属 1 种。</p>
 <p>因仅含一属一种，其特征即亚科特征。唯一种分布于南美洲：巴西、哥伦比亚、法属圭亚那、圭亚那、玻利维亚、厄瓜多尔、巴拉圭、秘鲁及特立尼达和多巴哥。食性为腐殖质（土壤）食性。兵蚁头近矩形、额扁平，上唇端缘凹入、侧角尖锐，上颚为对称弹颚（symmetrical snapping mandibles）；其工蚁御敌行自体爆炸(21)（autothysis）：受扰时胸腹部交界处体背破裂，暴露黏性肠内容物御敌。后肠 P3 具盲囊、砂囊具柱状带等特征介于方白蚁亚科与近缘类群之间，为高等白蚁早期分支的代表类群之一。</p>
 <p>Rocha &amp; Cuezzo (2015)(45)首次系统描述了该种工蚁消化道的形态与原位盘绕方式；有翅蚁曾由 Emerson (1925) 据圭亚那 Kartabo正模记述（Crepititermes verruculosus 正模即为成虫），Roonwal &amp; Verma (1980)(46) 另记述其翅面微刻饰。法属圭亚那 Petit Saut 种群的工蚁肠道宏基因组亦有测序记录（Mikaelyan et al., 2015）(47)，为研究土栖高等白蚁肠道共生菌提供了材料。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="21">Hellemans S, Rocha MM, Wang M, et al. Genomic data provide insights into the classification of extant termites[J]. Nature Communications, 2024, 15(1): 6724. doi: 10.1038/s41467-024-51028-y. <a href="https://doi.org/10.1038/s41467-024-51028-y" target="_blank" rel="noopener">doi: 10.1038/s41467-024-51028-y</a></li>
+<li value="45">Rocha MM, Cuezzo C. Redescription of the Monotypic Neotropical Genus Crepititermes Emerson (Termitidae: Termitinae)[J]. Neotropical Entomology, 2015, 44(5): 457-465. doi: 10.1007/s13744-015-0307-4. <a href="https://doi.org/10.1007/s13744-015-0307-4" target="_blank" rel="noopener">doi: 10.1007/s13744-015-0307-4</a></li>
+<li value="46">Roonwal ML, Verma SC. Evolution and systematic significance of wing micro-sculpturing in termites. IX. Subfamily Termitinae of family Termitidae. Proc Indian Natl Sci Acad B. 1980; 46(4):455-469.</li>
+<li value="47">Mikaelyan A, Dietrich C, Köhler T, et al. Diet is the primary determinant of bacterial community structure in the guts of higher termites[J]. Molecular Ecology, 2015, 24(20): 5284-5295. doi: 10.1111/mec.13376. <a href="https://doi.org/10.1111/mec.13376" target="_blank" rel="noopener">doi: 10.1111/mec.13376</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

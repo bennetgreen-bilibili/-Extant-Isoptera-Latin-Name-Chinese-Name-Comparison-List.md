@@ -52,6 +52,16 @@ breadcrumb:
 <p>象白蚁亚科由 Hare 于 1937 年建立（《Termite phylogeny as evidenced by soldier mandible development》，第 462 页）(63)，模式属为象白蚁属 Nasutitermes Dudley, 1890；亚科名取自模式属，Nasutitermes 由拉丁语 nasus（鼻）与 termes 组合，指兵蚁头前端延伸成的锥状象鼻。本名录收录 81 属 606 种。</p>
 <p>本亚科以象鼻型兵蚁（nasute soldier）为共衍征：头壳前端延伸成锥状象鼻，额腺分泌物经此喷出御敌，上颚显著退化、不再行咬啮，是本科防御方式高度特化的一支。额腺分泌物以单萜类树脂为主，经象鼻喷出后遇空气凝成胶粘物，并兼作报警信息素；其详细组成因属种而异，如薄嘴白蚁属 Tenuirostritermes 之 T. tenuirostris 分泌物含约62% 松萜、27% 月桂烯与 11% 柠檬烯(64)。工蚁为单一态，后唇基明显隆起；肠瓣骨化结构随属分化，象白蚁属 Nasutitermes 肠瓣由三对垫状褶突构成、表面覆圆形鳞片。有翅蚁具明显单眼，复眼大。食性涵盖木食、枯枝落叶食、土壤腐殖食与附生藻类等；筑巢有树栖纸质巢、地下巢与地表硬冢巢。本亚科为泛热带分布，以新热带界与旧热带界多样性最高。</p>
 <p>经济上，本亚科是热带木结构建筑与经济林木的重要为害类群：锡兰象白蚁 N. ceylonicus在斯里兰卡为害椰子树干(65)，马唐象白蚁 N. matangensis 在印度尼西亚为害民居传统建筑木材。其中具角象白蚁 Nasutitermes corniger天然分布于墨西哥、中美洲、南美北部及西印度群岛诸岛，引入记录载其传入巴哈马、帕劳、巴布亚新几内亚、美国；该种 2001 年在美国佛罗里达州建立美国首个非本土白蚁科野外种群(4,66)，食谱广及农作物、果园、园林植物与建筑木材。华象白蚁属 Sinonasutitermes 与 Xiaitermes 在中国危害建筑木材(67)，Trinervitermes 在非洲与印度危害牧场与桉树苗(10,68)，Tumulitermes 在澳大利亚危害牧场，Hospitalitermes monoceros 在印度、斯里兰卡为甘蔗主要害虫(69)。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="63">Hare L. Termite Phylogeny as Evidenced by Soldier Mandible Development[J]. Annals of the Entomological Society of America, 1937, 30(3): 459-486. doi: 10.1093/aesa/30.3.459. <a href="https://doi.org/10.1093/aesa/30.3.459" target="_blank" rel="noopener">doi: 10.1093/aesa/30.3.459</a></li>
+<li value="64">Nutting WL, Blum MS, Fales HM. Behavior of the North American Termite Tenuirostritemes Tenuirostris , With Special Reference to the Soldier Frontal Gland Secretion, Its Chemical Composition, and Use in Defense[J]. Psyche: A Journal of Entomology, 1974, 81(1): 167-177. doi: 10.1155/1974/13854. <a href="https://doi.org/10.1155/1974/13854" target="_blank" rel="noopener">doi: 10.1155/1974/13854</a></li>
+<li value="65">Coconut Research Institute (Sri Lanka). Termites and their control [Internet]. [cited 2026 Oct 13].</li>
+<li value="67">Ye F, Ke YL, Li ZQ. Revisiting a Chinese Endemic Termite Genus of Building Timber Pests: Mitochondrial Genomic and Morphological Dissection and Phylogenetic Positioning of Xiaitermes Gao &amp; He, 1994 (Termitidae: Nasutitermitinae)[J]. Insects, 2026, 17(6): 602. doi: 10.3390/insects17060602. <a href="https://doi.org/10.3390/insects17060602" target="_blank" rel="noopener">doi: 10.3390/insects17060602</a></li>
+<li value="69">Lovleen, Prerna. Control measures for Hospitalitermes Monoceros, a major pest of sugarcane by using medicinal plants[J]. Journal of Punjab Academy of Forensic Medicine &amp; Toxicology, 2019, 19(1): 35-38. doi: 10.5958/0974-083X.2019.00007.4. <a href="https://doi.org/10.5958/0974-083X.2019.00007.4" target="_blank" rel="noopener">doi: 10.5958/0974-083X.2019.00007.4</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

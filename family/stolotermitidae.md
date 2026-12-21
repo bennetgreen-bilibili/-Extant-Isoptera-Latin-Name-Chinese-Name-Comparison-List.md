@@ -48,6 +48,14 @@ breadcrumb:
 <h2>科级介绍</h2>
 <p>胄白蚁科由 Holmgren 于 1910 年建立（Holmgren, 1910a: 285）(14)，模式属为胄白蚁属 Stolotermes Hagen, 1858。科名词出模式属 Stolotermes（希腊文 stolos，列队/远征，通俗解释指其列队活动）。本科兵蚁头壳骨化、色素深，上颚长大，跗节4节。本名录收录 2 属 10 种。</p>
 <p>本科为典型冈瓦纳间断分布的“湿木白蚁”：洞白蚁属分布于澳大利亚、南非、智利及南美南部；胄白蚁属分布于澳大利亚、新西兰以及南非。两属均栖息于湿润腐朽倒木、枯立木树皮下，巢群筑于木段内部，营单块木巢。本科历史生物地理格局可能同时受到早期陆地连接与后续跨海扩散等过程影响，不能仅以冈瓦纳大陆裂解解释现生属的分布。经济上，方颈洞白蚁在智利偶危害潮湿木构件(15)。据 Evans et al. (2013)(4)，亚当森洞白蚁 Porotermes adamsoni 随1941年输入新西兰的铁路木质枕木传入，现分布于北岛5处、南岛1处，发生于进口锯材与树木中。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="14">Holmgren N. Das System der Termiten. Zool Anz. 1910; 35(9-10):284-286.</li>
+<li value="15">Artigas JN, Villán L. RESISTENCIA TERMITICA DE LA MADERA A POROTERMES QUADRICOLLIS (RAMBUR), TERMITA DE LA MADERA HUMEDA (ISOPTERA, TERMOPSIDAE)[J]. Gayana (Concepción), 2009, 73(1). doi: 10.4067/S0717-65382009000100001. <a href="https://doi.org/10.4067/S0717-65382009000100001" target="_blank" rel="noopener">doi: 10.4067/S0717-65382009000100001</a></li>
+<li value="4">Evans TA, Forschler BT, Grace JK. Biology of Invasive Termites: A Worldwide Review[J]. Annual Review of Entomology, 2013, 58(1): 455-474. doi: 10.1146/annurev-ento-120811-153554. <a href="https://doi.org/10.1146/annurev-ento-120811-153554" target="_blank" rel="noopener">doi: 10.1146/annurev-ento-120811-153554</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {%- assign fz = site.data.fauna_families["/family/stolotermitidae/"] -%}{%- if fz %}

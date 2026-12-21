@@ -36,6 +36,12 @@ breadcrumb:
 <h2>亚科级介绍</h2>
 <p>剪白蚁亚科由 Hellemans、Engel 与 Bourguignon 于 2024 年建立(21)，模式属为剪白蚁属 Forficulitermes Emerson, 1960；亚科名取自模式属（拉丁 forfex，剪刀，指其细长钳状弯曲的上颚）。本名录收录 1 属 1 种。</p>
 <p>因仅含一属一种，其特征即亚科特征：工蚁为食土（腐殖质）性；兵蚁头近方形，囟门位于浅凹内、前方两侧各具一道平纵脊并形成浅沟通至唇基基部，囟门与触角窝之间两侧另各有小瘤突，上颚细长无齿、行咬合而非弹击，上唇端缘具中突与尖锐的端侧角；工蚁右下颚第二缘齿发达，四条马氏管成对共同开口于混合节连接处——这些特征可与本科中常见的弹击型兵蚁及白蚁亚科相区别。2024 年分析中它在多数运算里位置不稳(21)（被列为 rogue taxon），但拓扑检验未拒绝其与恩格尔白蚁亚科近缘的假说；其独特的形态组合足以独立成亚科，代表本科中非基部、系统位置未定的又一狭域孑遗单型支系。</p>
+<div class="taxon-refs">
+<h3>参考文献</h3>
+<ol>
+<li value="21">Hellemans S, Rocha MM, Wang M, et al. Genomic data provide insights into the classification of extant termites[J]. Nature Communications, 2024, 15(1): 6724. doi: 10.1038/s41467-024-51028-y. <a href="https://doi.org/10.1038/s41467-024-51028-y" target="_blank" rel="noopener">doi: 10.1038/s41467-024-51028-y</a></li>
+</ol>
+</div>
 <p class="taxon-src">本节是本站为这一级分类维护的常设说明，随分类修订在本页更新；名录索引见<a href="{{ site.base_url }}/list/">名录</a>。</p>
 </section>
 {% include taxon-literature.html %}

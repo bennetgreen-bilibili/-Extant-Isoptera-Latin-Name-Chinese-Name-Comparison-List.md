@@ -51,6 +51,13 @@ breadcrumb:
 <h2>Acerca de la subfamilia</h2>
 <p>La subfamilia Promirotermitinae fue establecida por Hellemans, Engel y Bourguignon en 2024 (21), con el género tipo Promirotermes Silvestri, 1914; el nombre de la subfamilia deriva del nombre del género tipo. Este catálogo incluye 2 géneros y 39 especies.</p>
 <p>Su dieta es de alimentación de humus (suelo); un estudio de gradiente ambiental en el Parque Nacional Kruger, Sudáfrica, asignó Promirotermes al grupo de alimentación de suelo–humus (72). Esta subfamilia está ampliamente distribuida en los reinos afrotropical y oriental, con Angulitermes extendiéndose hacia el oeste hasta Oriente Medio y constituyendo el principal elemento diversificado dentro de la subfamilia. Los soldados tienen cabeza de rectangular a ovalada, mandíbulas simétricas de chasquido y una prolongación frontal distintiva —puntiaguda en Angulitermes y en forma de montículo romo en Promirotermes—, acompañada de un labro bifurcado, siendo estas características importantes que los distinguen de los Amitermitinae similares; el íleon del intestino posterior (P1) a menudo está expandido en un saco. En el tipo mandibular de obrera–alado, el segundo diente marginal de la mandíbula derecha está bien desarrollado, lo que los distingue de los grupos relacionados en los que el segundo diente marginal de la mandíbula derecha está reducido o ausente; los dos pares de túbulos de Malpighi del intestino posterior están fusionados en una base común, un carácter diagnóstico estable del intestino posterior de la obrera.</p>
+<div class="taxon-refs">
+<h3>Referencias</h3>
+<ol>
+<li value="21">Hellemans S, Rocha MM, Wang M, et al. Genomic data provide insights into the classification of extant termites[J]. Nature Communications, 2024, 15(1): 6724. doi: 10.1038/s41467-024-51028-y. <a href="https://doi.org/10.1038/s41467-024-51028-y" target="_blank" rel="noopener">doi: 10.1038/s41467-024-51028-y</a></li>
+<li value="72">Lind BM, Hanan NP, Gigliotti LC, et al. Termite diversity along a catena in southern Kruger National Park, South Africa[J]. African Journal of Ecology, 2019, 57(1): 160-165. doi: 10.1111/aje.12569. <a href="https://doi.org/10.1111/aje.12569" target="_blank" rel="noopener">doi: 10.1111/aje.12569</a></li>
+</ol>
+</div>
 <p class="taxon-src">Esta sección es la explicación permanente que el sitio mantiene para este nivel y se actualiza en esta página conforme se revisa la clasificación; el índice del listado está en el <a href="{{ site.base_url }}/es/list/">Listado</a>.</p>
 </section>
 {% include taxon-literature.html %}
