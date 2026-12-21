@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "台湾白蚁的早期命名",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "表皮碳氢化合物、形态与生态",
+   "heading_en": "Cuticular hydrocarbons, morphology and ecology",
+   "heading_es": "Hidrocarburos cuticulares, morfología y ecología",
+   "paragraphs": [
+    {
+     "text": "根据 Takematsu 与 Yamaoka（1997）研究，采自日本鹿儿岛市的赤树白蚁（<i>Glyptotermes satsumensis</i>）工蚁表皮碳氢化合物中，特有的高占比组分为 C23:2(conj.)（3.64%、18.07%）、C23:3(conj.)（1.34%）和 C25:2(conj.)（5.68%）。有翅成虫（n=12）头宽 1.40–1.53 mm，前翅长 9.60–9.90 mm，触角 14–17 节，端距 3:3:3；兵蚁（n=20）头长 1.95–2.80 mm，头宽 1.40–1.92 mm，上颚基部具显著前侧叶，触角 14–16 节，端距 3:3:3，同巢个体体型变异显著。作者指出，赤树白蚁（<i>Glyptotermes satsumensis</i>）兵蚁可凭头部前侧突、第 3 触角节较邻节小及中胸后侧片明显膨大与恒春新白蚁（<i>Neotermes koshunensis</i>）区分。该种通常筑巢于活树树干内，于 6–7 月傍晚分飞，分布于日本（高知、宫崎、鹿儿岛、中之岛）、中国台湾及中国南部。",
+     "text_en": "According to Takematsu and Yamaoka (1997), unique major cuticular hydrocarbons of <i>Glyptotermes satsumensis</i> workers from Kagoshima City, Japan included C23:2(conj.) (3.64%, 18.07%), C23:3(conj.) (1.34%), and C25:2(conj.) (5.68%). Alates (n=12) measure 1.40–1.53 mm in head width and 9.60–9.90 mm in forewing length, with 14–17 antennal segments and tibial spurs 3:3:3. Soldiers (n=20) measure 1.95–2.80 mm in head length and 1.40–1.92 mm in head width, with distinct anterolateral lobes at the mandible bases, 14–16 antennal segments, tibial spurs 3:3:3, and marked intra-colony size variation. Soldiers differ from <i>Neotermes koshunensis</i> by their anterolateral head prominences, a smaller third antennal segment relative to adjacent segments, and a distinctly swollen mesepimeron. The species usually nests in trunks of living trees, swarms in the evening from June to July, and occurs in Japan (Kochi, Miyazaki, Kagoshima, Nakanoshima Island), Taiwan, and southern China.",
+     "text_es": "Según Takematsu y Yamaoka (1997), los hidrocarburos cuticulares únicos mayoritarios de las obreras de <i>Glyptotermes satsumensis</i> de la ciudad de Kagoshima, Japón, incluyeron C23:2(conj.) (3,64%, 18,07%), C23:3(conj.) (1,34%) y C25:2(conj.) (5,68%). Los alados (n=12) miden 1,40–1,53 mm de anchura cefálica y 9,60–9,90 mm de longitud del ala anterior, con 14–17 artejos antenales y espolones tibiales 3:3:3. Los soldados (n=20) miden 1,95–2,80 mm de longitud cefálica y 1,40–1,92 mm de anchura cefálica, con lóbulos anterolaterales distintivos en la base de las mandíbulas, 14–16 artejos antenales, espolones tibiales 3:3:3 y marcada variación de tamaño dentro de la colonia. Se distinguen de <i>Neotermes koshunensis</i> por las prominencias anterolaterales cefálicas, el tercer artejo antenal menor que los adyacentes y el mesepímero notoriamente hinchado. Nidifica habitualmente en troncos de árboles vivos, enjambra al atardecer entre junio y julio, y se distribuye en Japón (Kochi, Miyazaki, Kagoshima e isla Nakanoshima), Taiwán y el sur de China.",
+     "src": [
+      "S0701"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0701",
+   "citation": "Takematsu, Y. & Yamaoka, R. 1997. Taxonomy of Glyptotermes (Isoptera, Kalotermitidae) in Japan with reference to cuticular hydrocarbon analysis as chemotaxonomic characters. Esakia, 37: 1–14.",
+   "url": "https://archive.org/details/esakia-37-001-014"
   }
  ]
 }

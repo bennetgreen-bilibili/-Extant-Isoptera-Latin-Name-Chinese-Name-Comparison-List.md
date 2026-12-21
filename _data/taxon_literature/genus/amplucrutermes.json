@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "属的建立与修订背景",
+   "heading_en": "Establishment of the genus and taxonomic revision",
+   "heading_es": "Establecimiento del género y revisión taxonómica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bourguignon 等（2016）研究，针对南美洲无兵蚁尖白蚁亚科（<i>Apicotermitinae</i>）多样性的分类修订重新描述了灰白蚁属（<i>Grigiotermes</i>），并新建包括大腿白蚁属（<i>Amplucrutermes</i>）在内的 5 个新属（其余为腐殖白蚁属 <i>Humutermes</i>、海德瑞克白蚁属 <i>Hydrecotermes</i>、帕塔瓦白蚁属 <i>Patawatermes</i> 和变红白蚁属 <i>Rubeotermes</i>），共包含 9 个物种，同时提供了新热带区工蚁属级检索表和分子系统发育框架。",
+     "text_en": "According to the abstract of Bourguignon et al. (2016), a revision of Neotropical soldierless termites (<i>Apicotermitinae</i>) redescribed <i>Grigiotermes</i> and established five new genera—<i>Amplucrutermes</i>, <i>Humutermes</i>, <i>Hydrecotermes</i>, <i>Patawatermes</i>, and <i>Rubeotermes</i>—encompassing nine species in total, alongside a molecular phylogeny and a key to Neotropical worker genera.",
+     "text_es": "Según el resumen de Bourguignon et al. (2016), una revisión de las termitas neotropicales sin soldados (<i>Apicotermitinae</i>) redescribió <i>Grigiotermes</i> y estableció cinco géneros nuevos—<i>Amplucrutermes</i>, <i>Humutermes</i>, <i>Hydrecotermes</i>, <i>Patawatermes</i> y <i>Rubeotermes</i>—que abarcan nueve especies en total, junto con una filogenia molecular y una clave de géneros neotropicales basada en obreras.",
+     "src": [
+      "S0054"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0054",
+   "citation": "Bourguignon, T., Scheffrahn, R. H., Nagy, Z. T., Sonet, G., Host, B. & Roisin, Y. 2016. Towards a revision of the Neotropical soldierless termites (Isoptera: Termitidae): redescription of the genus Grigiotermes Mathews and description of five new genera. Zoological Journal of the Linnean Society.",
+   "url": "https://doi.org/10.1111/zoj.12305"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "新种记述与兵蚁量度",
+   "heading_en": "Original description and soldier measurements",
+   "heading_es": "Descripción original y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1922）研究，莫迪利亚尼近扭白蚁（<i>Pericapritermes modiglianii</i>，当时置于旧组合 <i>Capritermes modiglianii</i>）基于 E. Modigliani 采自苏门答腊多洛克托隆（Doloc-Tolong）的兵蚁与工蚁建立；兵蚁体长 6 mm、头长 2.10 mm、头宽 1.21 mm、左上颚长 1.62 mm、触角 14 节（第 3 节明显长于第 2 节且约为第 4 节的 2 倍）、后足胫节长 1.18 mm。",
+     "text_en": "According to Silvestri (1922), <i>Pericapritermes modiglianii</i> (originally described as <i>Capritermes modiglianii</i>) was established from soldier and worker material collected by E. Modigliani at Doloc-Tolong, Sumatra; soldiers measure 6 mm in total length, head length 2.10 mm, head width 1.21 mm, left mandible 1.62 mm, 14-segmented antennae (third segment roughly one-third longer than the second and nearly twice the fourth), and hind tibia 1.18 mm.",
+     "text_es": "Según Silvestri (1922), <i>Pericapritermes modiglianii</i> (descrita originalmente como <i>Capritermes modiglianii</i>) se estableció a partir de material de soldado y obrera recolectado por E. Modigliani en Doloc-Tolong, Sumatra; los soldados miden 6 mm de longitud total, longitud cefálica 2,10 mm, anchura cefálica 1,21 mm, mandíbula izquierda 1,62 mm, antenas de 14 segmentos (el tercero cerca de un tercio más largo que el segundo y casi el doble que el cuarto) y tibia posterior de 1,18 mm.",
+     "src": [
+      "S0823"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0823",
+   "citation": "Silvestri, F. 1922. Descriptions of some Indo-Malayan species of Capritermes (Termitidae). Records of the Indian Museum 24: 535–546.",
+   "url": "https://archive.org/details/records-indian-museum-24-535-546"
+  }
+ ]
+}

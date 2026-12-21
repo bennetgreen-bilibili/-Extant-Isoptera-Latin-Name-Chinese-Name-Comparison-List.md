@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "兵蚁的前胸背板与前胸翅芽",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "阿根廷新记录与形态量度（据摘要）",
+   "heading_en": "First record for Argentina and morphometrics (from abstract)",
+   "heading_es": "Primer registro en Argentina y morfometría (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Godoy 等（2018）研究，真砂白蚁属（<i>Eucryptotermes</i>，木白蚁科 Kalotermitidae）包含 2 种具截头塞孔型兵蚁的新热带干木白蚁；该研究在阿根廷查科区（Chaco Dominion）与查科省天然林中首次记录该属及哈根真砂白蚁（<i>Eucryptotermes hagenii</i>）。标准化抽样显示其丰度中等；作者测量了兵蚁与有翅成虫的 18 项形态量度特征（其中 9 项为首次提供的数据），巢群位于活树干与枯木内，由繁殖蚁、兵蚁、拟工蚁与未成熟个体组成。",
+     "text_en": "According to the abstract of Godoy et al. (2018), <i>Eucryptotermes</i> (Kalotermitidae) comprises two Neotropical drywood species with phragmotic-headed soldiers; <i>Eucryptotermes hagenii</i> and the genus were recorded for the first time in Argentina from native forests of the Chaco Dominion and Chaco Province. Standardized sampling indicated intermediate abundance. Eighteen morphometric characters were measured in soldiers and alates (nine newly reported), and colonies inhabited living trunks and dead wood, containing reproductives, soldiers, pseudergates, and immatures.",
+     "text_es": "Según el resumen de Godoy et al. (2018), <i>Eucryptotermes</i> (Kalotermitidae) incluye dos especies neotropicales de madera seca con soldados fragmóticos; se registra por primera vez el género y <i>Eucryptotermes hagenii</i> en Argentina, en bosques nativos del Dominio y provincia del Chaco. El muestreo estandarizado estimó una abundancia intermedia. Se midieron 18 caracteres morfométricos en soldados y alados (nueve inéditos), y las colonias ocupaban troncos vivos y madera muerta con reproductores, soldados, seudoergates e inmaduros.",
+     "src": [
+      "S1771"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0589",
    "citation": "Snyder, T. E. 1922. New termites from Hawaii, Central and South America, and the Antilles. Proceedings of the United States National Museum 61(20): 1–32.",
    "url": "https://archive.org/details/biostor-70207"
+  },
+  {
+   "id": "S1771",
+   "citation": "Godoy, M. C., Coronel, J. M., Annoni, G., Etcheverry, C. & Laffont, E. R. 2018. First records of the minor pest termite Eucryptotermes hagenii (Müller, 1873) (Blattodea, Termitoidae, Kalotermitidae) from the Chaco Dominion in Argentina. Check List 14(2): 291.",
+   "url": "https://doi.org/10.15560/14.2.291"
   }
  ]
 }

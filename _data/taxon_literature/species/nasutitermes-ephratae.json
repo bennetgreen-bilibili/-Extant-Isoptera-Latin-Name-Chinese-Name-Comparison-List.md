@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "建巢初期的产卵与品级发育",
@@ -99,6 +99,59 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道微生物组的木质纤维素降解潜能（据摘要）",
+   "heading_en": "Lignocellulose degradation capacity of the gut microbiome (from abstract)",
+   "heading_es": "Capacidad de degradación de lignocelulosa del microbioma intestinal (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Auer 等（2017）研究，在对比 4 种白蚁肠道微生物组于厌氧批式生物反应器中降解小麦秸秆的试验中，埃夫拉塔象白蚁（<i>Nasutitermes ephratae</i>）的肠道微生物组表现出最高的小麦秸秆降解率（试验最高达 45% w/w）、羧酸盐产量及酶活性；反应过程中原始接种物内丰富的螺旋体门（Spirochaetes）和纤维杆菌门（Fibrobacteres）逐渐被厚壁菌门（Firmicutes）与变形菌门（Proteobacteria）取代。",
+     "text_en": "According to the abstract of Auer et al. (2017), among four termite gut microbiomes tested in anaerobic batch bioreactors on wheat straw (up to 45% w/w degradation), the gut microbiome of <i>Nasutitermes ephratae</i> achieved the highest wheat straw degradation, carboxylate production, and enzymatic activity, shifting during incubation from Spirochaetes and Fibrobacteres to Firmicutes and Proteobacteria.",
+     "text_es": "Según el resumen de Auer et al. (2017), entre cuatro microbiomas intestinales de termitas evaluados en biorreactores anaerobios discontinuos con paja de trigo (hasta un 45% p/p de degradación), el de <i>Nasutitermes ephratae</i> mostró la mayor degradación de paja, producción de carboxilatos y actividad enzimática, pasando durante la incubación de espiroquetas y fibrobacterias a firmicutes y proteobacterias.",
+     "src": [
+      "S0966"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新热带区系地理格局",
+   "heading_en": "Neotropical phylogeography",
+   "heading_es": "Filogeografía en la región neotropical",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Santos 等（2022）研究，基于 128 份埃夫拉塔象白蚁（<i>Nasutitermes ephratae</i>）样本的线粒体 16S rRNA 和 COII 基因序列分析显示，该种具有高遗传变异性、近期种群扩张和强遗传结构，推断在南美洲与中美洲之间曾发生双向扩散及短暂隔离。",
+     "text_en": "According to the abstract of Santos et al. (2022), mitochondrial 16S rRNA and COII sequences from 128 samples of <i>Nasutitermes ephratae</i> revealed high genetic variability, recent demographic expansion, and strong genetic structure. Ancestral-area reconstruction inferred bidirectional dispersal between South and Central America interspersed with temporary separation.",
+     "text_es": "Según el resumen de Santos et al. (2022), el análisis de secuencias mitocondriales 16S rRNA y COII de 128 muestras de <i>Nasutitermes ephratae</i> reveló alta variabilidad genética, expansión demográfica reciente y fuerte estructura genética, infiriéndose una dispersión bidireccional entre Sudamérica y Centroamérica.",
+     "src": [
+      "S1187"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "系统发育地理与肠道木质素酚类代谢",
+   "heading_en": "Phylogeography and gut phenolic lignin metabolism",
+   "heading_es": "Filogeografía y metabolismo intestinal de lignina fenólica",
+   "paragraphs": [
+    {
+     "text": "据摘要（预印本），根据 Santos 等（2022）研究，对 128 份埃夫拉塔象白蚁（<i>Nasutitermes ephratae</i>）样本的线粒体 16S rRNA 与 COII 基因进行测序分析，结果显示该种具有高遗传变异、近期种群扩张和强遗传结构，并推断其在南美洲与中美洲之间发生过双向扩散且曾出现暂时隔离。",
+     "text_en": "According to the abstract of the preprint by Santos et al. (2022), sequencing mitochondrial 16S rRNA and COII genes from 128 <i>Nasutitermes ephratae</i> samples revealed high genetic variability, recent demographic expansion, and strong genetic structure, indicating bidirectional dispersal between South and Central America with a temporary separation affecting the origin of current Central American populations.",
+     "text_es": "Según el resumen del preimpreso de Santos et al. (2022), la secuenciación de los genes mitocondriales 16S rRNA y COII de 128 muestras de <i>Nasutitermes ephratae</i> reveló alta variabilidad genética, expansión demográfica reciente y fuerte estructura genética, infiriendo dispersión bidireccional entre América del Sur y América Central con una separación temporal.",
+     "src": [
+      "S1224"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Miambi（2020）研究，以商品化草本碱木质素 Protobind 1000（PB1000）饲喂埃夫拉塔象白蚁（<i>Nasutitermes ephratae</i>）工蚁后，其存活率仅为对照组的一半，且 PB1000 的紫丁香基/愈创木基比值由 1.74 升至 2.26；Py-GC/MS 与 16S rRNA 测序表明该变化与肠道内游离酚类单体降解以及厚壁菌门和拟杆菌门相对丰度上升相关。",
+     "text_en": "According to the abstract of Miambi (2020), workers of <i>Nasutitermes ephratae</i> fed commercial grass soda lignin (Protobind 1000, PB1000) exhibited half the survival rate of controls and raised the PB1000 syringyl/guaiacyl ratio from 1.74 to 2.26; Py-GC/MS and 16S rRNA sequencing linked these changes to gut degradation of free phenolic monomers and increased relative abundances of Firmicutes and Bacteroidetes.",
+     "text_es": "Según el resumen de Miambi (2020), las obreras de <i>Nasutitermes ephratae</i> alimentadas con lignina comercial Protobind 1000 (PB1000) mostraron la mitad de la tasa de supervivencia del control y elevaron la relación siringilo/guaiacilo de 1,74 a 2,26; Py-GC/MS y la secuenciación 16S rRNA asociaron estos cambios con la degradación intestinal de monómeros fenólicos libres y el aumento de la abundancia relativa de Firmicutes y Bacteroidetes.",
+     "src": [
+      "S1226"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -120,6 +173,26 @@
    "id": "S0748",
    "citation": "Journal of the Washington Academy of Sciences, 15 (1925), pp. 180–181 (type record from nest of Nasutitermes ephratae, Zetek No. 2210).",
    "url": "https://archive.org/details/journalofwashin151925wash"
+  },
+  {
+   "id": "S0966",
+   "citation": "Auer, L., Lazuka, A., Sillam-Dussès, D., Miambi, E., O'Donohue, M. & Hernandez-Raquet, G. 2017. Uncovering the Potential of Termite Gut Microbiome for Lignocellulose Bioconversion in Anaerobic Batch Bioreactors. Frontiers in Microbiology.",
+   "url": "https://doi.org/10.3389/fmicb.2017.02623"
+  },
+  {
+   "id": "S1187",
+   "citation": "Santos, A. de F., Cancello, E. M., & Morales, A. C. 2022. Phylogeography of Nasutitermes ephratae (Termitidae: Nasutitermitinae) in neotropical region. Scientific Reports.",
+   "url": "https://doi.org/10.1038/s41598-022-15407-z"
+  },
+  {
+   "id": "S1224",
+   "citation": "Santos, A. F., Cancello, E. M. & Morales, A. C. 2022. Phylogeography of Nasutitermes ephratae (Termitidae: Nasutitermitinae) in Neotropical region. Research Square (preprint).",
+   "url": "https://doi.org/10.21203/rs.3.rs-1238841/v1"
+  },
+  {
+   "id": "S1226",
+   "citation": "Miambi, E. 2020. Changes in the Phenolic Fraction of Protobind 1000 and Bacterial Microbiota in the Gut of a Higher Termite, Nasutitermes Ephratae. Open Access Journal of Microbiology & Biotechnology 5(2).",
+   "url": "https://doi.org/10.23880/oajmb-16000169"
   }
  ],
  "originals": []

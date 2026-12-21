@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "伴生喜白蚁隐翅虫记录",
+   "heading_en": "Associated termitophilous rove beetle",
+   "heading_es": "Escarabajo estafilínido termitófilo asociado",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zilberman 与 Fontes（2020）研究，基于 20 世纪 70 年代采集并保存于巴西圣保罗大学动物学博物馆（MZUSP）的标本，新描述的喜白蚁隐翅虫 <i>Fonsechellus heterosetosus</i> 被记录与好斗阿特拉斯白蚁（<i>Atlantitermes guarinim</i>）相伴生。",
+     "text_en": "According to the abstract of Zilberman and Fontes (2020), based on 1970s material housed at the Museu de Zoologia da Universidade de São Paulo (Brazil), the newly described termitophilous rove beetle <i>Fonsechellus heterosetosus</i> is associated with <i>Atlantitermes guarinim</i>.",
+     "text_es": "Según el resumen de Zilberman y Fontes (2020), a partir de material recolectado en la década de 1970 y depositado en el Museu de Zoologia da Universidade de São Paulo (Brasil), el estafilínido termitófilo recién descrito <i>Fonsechellus heterosetosus</i> se halla asociado a <i>Atlantitermes guarinim</i>.",
+     "src": [
+      "S0310"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0310",
+   "citation": "Zilberman, B., & Fontes, L. R. 2020. New species and morphological notes on the termitophilous genera Fonsechellus Silvestri and Oecidiophilus Silvestri from Brazil (Staphylinidae, Aleocharinae, Corotocini, Termitoceina). Papéis Avulsos de Zoologia 60(special-issue).",
+   "url": "https://www.revistas.usp.br/paz/article/download/163677/159649"
+  }
+ ]
+}

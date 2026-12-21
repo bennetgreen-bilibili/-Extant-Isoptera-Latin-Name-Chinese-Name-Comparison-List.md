@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "白昼觅食队列",
@@ -38,6 +38,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "苏门答腊人工林分布与取食部位",
+   "heading_en": "Occurrence and microhabitat in a Sumatran plantation",
+   "heading_es": "Presencia y microhábitat en una plantación de Sumatra",
+   "paragraphs": [
+    {
+     "text": "根据 Haneda 等（2017）研究，在印度尼西亚廖内省厚荚相思（<i>Acacia crassicarpa</i>）人工林为期 5 个月（2016 年 5—9 月）的样带与诱饵调查中，长足长足白蚁（<i>Longipeditermes longipes</i>）仅出现于 2 年生与 3 年生林分（共采获 78 头），栖息和取食于枯死木、伐桩与凋落物，未见危害活立木或入侵松木诱饵桩。作者同时指出长足白蚁属（<i>Longipeditermes</i>）工蚁具三型分化（大、中、小），兵蚁分大、小两型，且倾向于清晨与傍晚在巢外活动以降低被捕食风险。",
+     "text_en": "According to Haneda et al. (2017), during a five-month transect and baiting survey (May–September 2016) in an <i>Acacia crassicarpa</i> plantation in Riau Province, Indonesia, <i>Longipeditermes longipes</i> occurred only in 2- and 3-year-old stands (78 individuals collected), utilizing dead trees, stumps, and litter without attacking living stands or pine bait stakes. The authors also note that <i>Longipeditermes</i> has trimorphic workers (major, medium, and minor) and dimorphic soldiers (major and minor), and tends to forage outside the nest during morning and evening to reduce predation risk.",
+     "text_es": "Según Haneda et al. (2017), durante un muestreo de cinco meses con transectos y cebos (mayo–septiembre de 2016) en una plantación de <i>Acacia crassicarpa</i> en la provincia de Riau, Indonesia, <i>Longipeditermes longipes</i> solo apareció en rodales de 2 y 3 años (78 individuos recolectados), aprovechando árboles muertos, tocones y hojarasca sin atacar rodales vivos ni estacas cebo de pino. Los autores también señalan que <i>Longipeditermes</i> presenta obreras trimórficas (mayores, medianas y menores) y soldados dimórficos (mayores y menores), y suele desplazarse fuera del nido por la mañana y al atardecer para reducir el riesgo de depredación.",
+     "src": [
+      "S0291"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "伴生喜白蚁隐翅虫新属新种",
+   "heading_en": "Associated termitophilous rove beetle",
+   "heading_es": "Estafilínido termitófilo asociado",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kanao 等（2011）研究，在马来半岛雪兰莪州乌鲁贡巴描述了与长足长足白蚁（<i>Longipeditermes longipes</i>）伴生的喜白蚁隐翅虫新属新种 <i>Kistnerella malayensis</i>（隶属 Compactopediina 亚族），并提供该亚族各属检索表与系统发育分析。",
+     "text_en": "According to the abstract of Kanao et al. (2011), the termitophilous rove beetle genus and species <i>Kistnerella malayensis</i> (Staphylinidae: Aleocharinae: Compactopediina) was described from Ulu Gombak, Selangor, Peninsular Malaysia in association with <i>Longipeditermes longipes</i>, along with a key and phylogenetic analysis of all genera in Compactopediina.",
+     "text_es": "Según el resumen de Kanao et al. (2011), se describieron el nuevo género y especie de estafilínido termitófilo <i>Kistnerella malayensis</i> (Compactopediina) en Ulu Gombak, Selangor, Malasia peninsular, asociado a <i>Longipeditermes longipes</i>, junto con una clave y análisis filogenético de los géneros de la subtribu.",
+     "src": [
+      "S1700"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "迁巢过程中若虫参与搬运幼体（据摘要）",
+   "heading_en": "Nymphs participating in brood transport during colony emigration (from abstract)",
+   "heading_es": "Ninfas que transportan crías durante la emigración colonial (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mizumoto、Kaliang 与 Kanao（2026）研究，在长足长足白蚁（<i>Longipeditermes longipes</i>）一次罕见的自然迁巢事件中（约 8 h 野外观测，约 155,000 头个体迁徙并搬运约 35,000 件幼体与 30,000 件食物），观察到发育较成熟的若虫（有翅成虫前期）参与向新巢搬运幼体，且仅承担搬运幼体任务。若虫交通流量与搬运幼体的工蚁呈正相关、与兵蚁呈负相关；搬运与未搬运幼体的若虫移动模式无差异，提示即使在高度特化的白蚁社会中，繁殖品级在生态胁迫下仍具任务弹性。",
+     "text_en": "According to the abstract of Mizumoto, Kaliang, and Kanao (2026), during a rare natural colony emigration of <i>Longipeditermes longipes</i> (~8 h observation; ~155,000 termites moving ~35,000 brood and ~30,000 food items), developed nymphs (pre-alates) participated exclusively in carrying brood to the new nest. Nymph traffic flow correlated positively with brood-carrying workers and negatively with soldiers, and movement patterns did not differ between carrying and non-carrying nymphs, revealing caste task flexibility under ecological stress.",
+     "text_es": "Según el resumen de Mizumoto, Kaliang y Kanao (2026), durante una rara emigración colonial de <i>Longipeditermes longipes</i> (~8 h de observación; ~155,000 termitas trasladando ~35,000 crías y ~30,000 piezas de alimento), las ninfas desarrolladas (pre-alados) participaron exclusivamente en el transporte de crías. Su flujo se correlacionó positivamente con las obreras portadoras de crías y negativamente con los soldados, revelando flexibilidad de tareas incluso en sociedades altamente diferenciadas.",
+     "src": [
+      "S1789"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -49,6 +94,21 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0291",
+   "citation": "Haneda, N. F., Retmadhona, I. Y., Nandika, D., & Arinana, A. 2017. Biodiversity of subterranean termites on the Acacia crassicarpa plantation. Biodiversitas, 18(4): 1657–1662.",
+   "url": "https://doi.org/10.13057/biodiv/d180446"
+  },
+  {
+   "id": "S1700",
+   "citation": "Kanao, T., Maruyama, M. & Hashim, R. 2011. A new genus of Compactopediina (Coleoptera: Staphylinidae) associated with Longipeditermes (Isoptera: Termitidae) in Peninsular Malaysia with a key to and phylogenetic analysis of all genera of the subtribe. Insect Systematics & Evolution 42(4): 353–368.",
+   "url": "https://doi.org/10.1163/187631211x603605"
+  },
+  {
+   "id": "S1789",
+   "citation": "Mizumoto, N., Kaliang, C. H. & Kanao, T. 2026. Hidden role plasticity of the reproductive caste in a morphologically differentiated termite society. Oikos.",
+   "url": "https://doi.org/10.1002/oik.12492"
   }
  ],
  "originals": []

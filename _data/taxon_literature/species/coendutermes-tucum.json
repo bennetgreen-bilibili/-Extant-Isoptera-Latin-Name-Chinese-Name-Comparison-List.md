@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "有翅成虫首次描述",
+   "heading_en": "First description of the imago caste",
+   "heading_es": "Primera descripción de la casta de imago",
+   "paragraphs": [
+    {
+     "text": "据摘要，Cuezzo（2016）首次描述了南美洲单型属箭猪白蚁属（<i>Coendutermes</i>）唯一物种纤维箭猪白蚁（<i>Coendutermes tucum</i>）的有翅成虫品级，并补充了兵蚁、工蚁形态记述与新的分布记录；研究标本保藏于巴西圣保罗大学动物学博物馆（MZUSP），同时辅以砂囊与肠瓣显微图像及兵蚁扫描电镜照片。",
+     "text_en": "According to the abstract of Cuezzo (2016), the imago caste of <i>Coendutermes tucum</i>—the sole member of the monotypic South American genus <i>Coendutermes</i>—was described for the first time, accompanied by additional notes on soldiers and workers and new distributional records. Studied material is deposited at the Museu de Zoologia da Universidade de São Paulo (MZUSP), with light microscopy of the gizzard and enteric valve and SEM imagery of a soldier.",
+     "text_es": "Según el resumen de Cuezzo (2016), se describió por primera vez la casta de imago de <i>Coendutermes tucum</i> —única especie del género monotípico sudamericano <i>Coendutermes</i>—, junto con notas adicionales sobre soldados y obreras y nuevos registros de distribución. El material estudiado se depositó en el Museu de Zoologia da Universidade de São Paulo (MZUSP), con imágenes de la molleja, válvula entérica y microscopía electrónica de barrido de un soldado.",
+     "src": [
+      "S1870"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1870",
+   "citation": "Cuezzo, C. 2016. Coendutermes tucum Fontes (Isoptera, Termitidae, Nasutitermitinae): description of the imago caste and additional notes. Zootaxa 4205(5).",
+   "url": "https://doi.org/10.11646/zootaxa.4205.5.9"
+  }
+ ]
+}

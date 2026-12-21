@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类增补与新组合",
@@ -15,6 +15,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "物种分布与系统发育关系",
+   "heading_en": "Species distribution and phylogenetic relationships",
+   "heading_es": "Distribución de especies y relaciones filogenéticas",
+   "paragraphs": [
+    {
+     "text": "根据 Pinzón-Florián 等（2019）研究，随着刺棘弯肠白蚁（<i>Aparatermes thornatus</i>）的发表，新热带尖白蚁亚科（Apicotermitinae）的弯肠白蚁属（<i>Aparatermes</i>）共承认 4 个种：缩短弯肠白蚁（<i>Aparatermes abbreviatus</i>）与环带弯肠白蚁（<i>Aparatermes cingulatus</i>）横跨亚马孙南部并向南延伸至阿根廷中部的较干旱地区；同属物种 <i>Aparatermes silvestrii</i> 自特立尼达和多巴哥南布至巴拉圭中部；刺棘弯肠白蚁（<i>Aparatermes thornatus</i>）则分布于亚马孙北部至特立尼达和多巴哥。该研究的 COI 贝叶斯系统发育树将弯肠白蚁属（<i>Aparatermes</i>）恢复为并系群：缩短弯肠白蚁（<i>Aparatermes abbreviatus</i>）与环带弯肠白蚁（<i>Aparatermes cingulatus</i>）与肠刺白蚁属（<i>Compositermes</i>）、足白蚁属（<i>Tetimatermes</i>）及腹爆白蚁属（<i>Ruptitermes</i>）关系更近，而刺棘弯肠白蚁（<i>Aparatermes thornatus</i>）与 <i>Aparatermes silvestrii</i> 构成另一独立姐妹支系；鉴于分支支持率偏低且已有相关修订正在进行，作者暂未建立新属。",
+     "text_en": "According to Pinzón-Florián et al. (2019), with the description of <i>Aparatermes thornatus</i>, the Neotropical Apicotermitinae genus <i>Aparatermes</i> comprises four recognized species: <i>Aparatermes abbreviatus</i> and <i>Aparatermes cingulatus</i> straddle southern Amazonia and extend into drier regions south to central Argentina; <i>Aparatermes silvestrii</i> ranges from Trinidad and Tobago south to central Paraguay; and <i>Aparatermes thornatus</i> occurs from northern Amazonia to Trinidad and Tobago. Their COI Bayesian phylogeny recovered <i>Aparatermes</i> as paraphyletic, with <i>Aparatermes abbreviatus</i> and <i>Aparatermes cingulatus</i> more closely related to <i>Compositermes</i>, <i>Tetimatermes</i>, and <i>Ruptitermes</i>, whereas <i>Aparatermes thornatus</i> and <i>Aparatermes silvestrii</i> formed a separate sister pair; citing low branch support and an upcoming revision, the authors refrained from erecting a new genus.",
+     "text_es": "Según Pinzón-Florián et al. (2019), con la descripción de <i>Aparatermes thornatus</i>, el género neotropical de Apicotermitinae <i>Aparatermes</i> comprende cuatro especies reconocidas: <i>Aparatermes abbreviatus</i> y <i>Aparatermes cingulatus</i> abarcan el sur de la Amazonia y se extienden por regiones más secas hasta el centro de Argentina; <i>Aparatermes silvestrii</i> se distribuye desde Trinidad y Tobago hasta el centro de Paraguay; y <i>Aparatermes thornatus</i> habita desde el norte de la Amazonia hasta Trinidad y Tobago. Su filogenia bayesiana de COI recuperó a <i>Aparatermes</i> como parafilético, con <i>Aparatermes abbreviatus</i> y <i>Aparatermes cingulatus</i> más estrechamente relacionados con <i>Compositermes</i>, <i>Tetimatermes</i> y <i>Ruptitermes</i>, mientras que <i>Aparatermes thornatus</i> y <i>Aparatermes silvestrii</i> formaron un par hermano separado; debido al bajo soporte de rama y a una revisión en curso, los autores optaron por no establecer un género nuevo.",
+     "src": [
+      "S0413"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新大陆尖白蚁亚科分属检索与分类难点（据摘要）",
+   "heading_en": "Genera and taxonomic challenges of New World Apicotermitinae (from abstract)",
+   "heading_es": "Géneros y dificultades taxonómicas de Apicotermitinae del Nuevo Mundo (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Fontes（1992）研究，新大陆尖白蚁亚科（Apicotermitinae）分类研究仍较为薄弱。至 1976 年共描述 38 种（归于稀白蚁属 <i>Speculitermes</i> 和解甲白蚁属 <i>Anoplotermes</i>）；Mathews（1977）认为稀白蚁属不分布于新大陆，并建立腹爆白蚁属（<i>Ruptitermes</i>，5 种）和灰白蚁属（<i>Grigiotermes</i>，1 种）；Fontes（1986）又描述两个单型属足白蚁属（<i>Tetimatermes</i>）和弯肠白蚁属（<i>Aparatermes</i>）。5 个新大陆属共含 41 种，其中约 30 种现归解甲白蚁属与腹爆白蚁属的属级位置仍需重评。由于无兵蚁品级、个体微小、地下习性隐蔽以及必须依赖工蚁消化道解剖进行分类，该亚科研究长期受阻。",
+     "text_en": "According to the abstract of Fontes (1992), New World Apicotermitinae taxonomy remains poorly known. After Mathews (1977) excluded <i>Speculitermes</i> from the New World and added <i>Ruptitermes</i> (5 spp.) and <i>Grigiotermes</i> (1 sp.), and Fontes (1986) described the monotypic <i>Tetimatermes</i> and <i>Aparatermes</i>, five New World genera comprised 41 species, with roughly 30 species (in <i>Anoplotermes</i> and <i>Ruptitermes</i>) requiring generic re-evaluation. Taxonomic progress has been hindered by the absence of a soldier caste, small subterranean habits, and reliance on worker digestive-tube dissection.",
+     "text_es": "Según el resumen de Fontes (1992), los Apicotermitinae del Nuevo Mundo abarcan cinco géneros con 41 especies tras los aportes de Mathews (1977) (<i>Ruptitermes</i> y <i>Grigiotermes</i>) y Fontes (1986) (<i>Tetimatermes</i> y <i>Aparatermes</i>, monotípicos), quedando unas 30 especies por reevaluar genéricamente. La ausencia de soldados, el hábito subterráneo y la necesidad de disecar el tubo digestivo de las obreras dificultan su estudio.",
+     "src": [
+      "S1630"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,16 @@
    "id": "S0732",
    "citation": "Fontes, L. R. 1998. Novos aditamentos ao \"Catálogo dos Isoptera do Novo Mundo\", e uma filogenia para os gêneros neotropicais de Nasutitermitinae. In: Fontes, L. R. & Berti Filho, E. (Eds.), Cupins: O desafio do conhecimento. Piracicaba: FEALQ, pp. 309–412.",
    "url": "https://archive.org/details/Termites1998CatalogPhylogeny"
+  },
+  {
+   "id": "S0413",
+   "citation": "Pinzón-Florián, O., Scheffrahn, R. H. & Carrijo, T. F. 2019. Aparatermes thornatus (Isoptera: Termitidae: Apicotermitinae), a new species of soldierless termite from northern Amazonia. Florida Entomologist, 102(1): 141–146.",
+   "url": "https://doi.org/10.1653/024.102.0123"
+  },
+  {
+   "id": "S1630",
+   "citation": "Fontes, L. R. 1992. Key to the genera of New World Apicotermitinae(Isoptera: Termitidae). Oxford University Press eBooks.",
+   "url": "https://doi.org/10.1093/oso/9780198540182.003.0014"
   }
  ]
 }

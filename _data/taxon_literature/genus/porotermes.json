@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类与分布",
@@ -53,6 +53,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "极高的古菌与内微菌比例",
+   "heading_en": "Elevated archaeal and Endomicrobium abundance",
+   "heading_es": "Elevada abundancia de arqueas y Endomicrobium",
+   "paragraphs": [
+    {
+     "text": "根据 Abdul Rahman 等（2015）研究，对澳大利亚采集的 1 份洞白蚁属（<i>Porotermes</i>）样品进行的 SSU rRNA 扩增子焦磷酸测序（该属首次非培养肠道微生物组数据）显示出极高的古菌相对丰度：使用通用引物 926F 时古菌占 57.7%、细菌占 42.1%、原生生物占 0.0%；使用原核引物 803F 复核仍达古菌 49.9%、细菌 50.1%，排除了引物偏好假象。此外，拟杆状内共生菌 <i>Candidatus</i> Endomicrobium（OTU43）占其细菌读段的 65%，为全部 16 个受测属中最高；尽管未扩增出原生生物序列，但镜检显示其肠道内存在多种原生生物形态型。",
+     "text_en": "According to Abdul Rahman et al. (2015), SSU rRNA amplicon pyrosequencing of an Australian <i>Porotermes</i> sample—the first culture-independent gut microbiome profile for the genus—revealed extraordinarily high archaeal relative abundance: 57.7% archaea, 42.1% bacteria, and 0.0% protists with universal primer 926F, confirmed by prokaryote primer 803F (49.9% archaea, 50.1% bacteria). Furthermore, <i>Candidatus</i> Endomicrobium (OTU43) reached 65% of bacterial reads—the highest among all 16 sampled genera; although no protist sequences were amplified, likely due to primer mismatches, microscopy confirmed diverse protist morphotypes in the gut.",
+     "text_es": "Según Abdul Rahman et al. (2015), la pirosecuenciación de amplicones de ARNr SSU de una muestra australiana de <i>Porotermes</i> —el primer perfil independiente de cultivo del microbioma intestinal del género— reveló una abundancia relativa extraordinariamente alta de arqueas: 57,7 % de arqueas, 42,1 % de bacterias y 0,0 % de protistas con el cebador universal 926F, confirmada con el cebador procariota 803F (49,9 % arqueas, 50,1 % bacterias). Además, <i>Candidatus</i> Endomicrobium (OTU43) alcanzó el 65 % de las lecturas bacterianas, la cifra más alta entre los 16 géneros muestreados; aunque no se amplificaron secuencias de protistas, la microscopía confirmó diversos morfotipos en el intestino.",
+     "src": [
+      "S0135"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -69,6 +84,11 @@
    "id": "S0881",
    "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
    "url": "https://archive.org/details/relationsrelictno11emer"
+  },
+  {
+   "id": "S0135",
+   "citation": "Abdul Rahman, N., Parks, D. H., Willner, D. L., Engelbrektson, A. L., Goffredi, S. K., Warnecke, F., Scheffrahn, R. H. & Hugenholtz, P. 2015. A molecular survey of Australian and North American termite genera indicates that vertical inheritance is the primary force shaping termite gut microbiomes. Microbiome 3: 5.",
+   "url": "https://doi.org/10.1186/s40168-015-0067-8"
   }
  ]
 }

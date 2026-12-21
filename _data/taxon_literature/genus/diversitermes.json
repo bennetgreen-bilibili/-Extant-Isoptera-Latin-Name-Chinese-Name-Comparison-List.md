@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属级修订与客虫记录",
@@ -61,6 +61,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "兵蚁品级与 Terrenitermes 的系统关系",
+   "heading_en": "Soldier castes and relationship to Terrenitermes",
+   "heading_es": "Castas de soldados y relación con Terrenitermes",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Spaeth（1967）研究，以原置于缩白蚁属（<i>Constrictotermes</i>）且仅见于伊斯帕尼奥拉岛的 <i>Constrictotermes toussainti</i> 为模式种建立了单型新属 <i>Terrenitermes</i>，指出其在歧白蚁属（<i>Diversitermes</i>，每物种具 3 型兵蚁）与快白蚁属（<i>Velocitermes</i>，具对应于前者中型和小型的 2 型兵蚁）之间处于过渡地位：<i>Terrenitermes</i> 仅具 2 型兵蚁，其大兵蚁和小兵蚁分别近似不同歧白蚁属物种的大兵蚁和中型兵蚁。",
+     "text_en": "According to the abstract of Spaeth (1967), the monotypic genus <i>Terrenitermes</i> (based on <i>Constrictotermes toussainti</i> from Hispaniola, removed from <i>Velocitermes</i>) occupies an intermediate position between <i>Diversitermes</i> (which has three soldier castes per species) and <i>Velocitermes</i> (whose two soldier castes correspond to the intermediate and minor castes of <i>Diversitermes</i>). Its two soldier castes resemble the major soldier of one <i>Diversitermes</i> species and the intermediate soldier of another.",
+     "text_es": "Según el resumen de Spaeth (1967), el género monotípico <i>Terrenitermes</i> (establecido para <i>Constrictotermes toussainti</i> de La Española) resulta intermedio entre <i>Diversitermes</i> (tres castas de soldados por especie) y <i>Velocitermes</i> (cuyas dos castas corresponden a las intermedia y menor de <i>Diversitermes</i>).",
+     "src": [
+      "S1822"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -82,6 +97,11 @@
    "id": "S0082",
    "citation": "Snyder, T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921-1922. Proceedings of the United States National Museum 68(14): 1–76.",
    "url": "https://archive.org/details/biostor-79693"
+  },
+  {
+   "id": "S1822",
+   "citation": "Spaeth, V. A. 1967. Phylogeny of the new termite genus Terrenitermes from Hispaniola (Isoptera: Termitidae: Nasutitermitinae). Annals of the Entomological Society of America 60(4): 849.",
+   "url": "https://doi.org/10.1093/aesa/60.4.849"
   }
  ],
  "originals": [

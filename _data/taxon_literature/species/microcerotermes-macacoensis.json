@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "刚果原始记述",
+   "heading_en": "Original description from the Congo",
+   "heading_es": "Descripción original del Congo",
+   "paragraphs": [
+    {
+     "text": "根据 Sjöstedt（1925）研究，马卡古锯白蚁（<i>Microcerotermes macacoensis</i>）模式标本采自比属刚果马卡古（Macaco，Luebo，Schouteden 采集，存特尔菲伦及斯德哥尔摩博物馆）；兵蚁头红褐色、狭长，含上颚头长 2.13 mm、不含上颚头长 1.53 mm、头宽 0.80 mm、上颚长 0.72–0.75 mm。",
+     "text_en": "According to Sjöstedt (1925), <i>Microcerotermes macacoensis</i> was described from Macaco (Luebo), Belgian Congo (collected by Dr. Schouteden, Tervuren and Stockholm Museums); soldiers have a reddish-brown, long, narrow head measuring 2.13 mm with mandibles (1.53 mm without), width 0.80 mm, and mandibles 0.72–0.75 mm.",
+     "text_es": "Según Sjöstedt (1925), <i>Microcerotermes macacoensis</i> se describió de Macaco (Luebo), Congo Belga (recolectada por el Dr. Schouteden, Museos de Tervuren y Estocolmo); los soldados tienen cabeza pardo rojiza, larga y estrecha, de 2,13 mm con mandíbulas (1,53 mm sin ellas), anchura de 0,80 mm y mandíbulas de 0,72–0,75 mm.",
+     "src": [
+      "S0516"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0516",
+   "citation": "Sjöstedt, Y. 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53–55.",
+   "url": "https://archive.org/details/konowia-4-0053-0055"
+  }
+ ]
+}

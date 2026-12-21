@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "纳米布沙漠的地下觅食隧道",
@@ -23,6 +23,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "南部非洲伴生衣鱼记录",
+   "heading_en": "Associated silverfish records in southern Africa",
+   "heading_es": "Registros de tisanuros asociados en África austral",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Smith（2026a）整理的分类处理记录，通常栖居于半荒漠沙丘干草丛下的衣鱼 <i>Psammolepisma schultzei</i> 有 1 份标本采自海恩斯细颈白蚁（<i>Baucaliotermes hainesi</i>）巢内，但其并非专性寄居生物。",
+     "text_en": "According to the abstract of Smith (2026a), the semi-desert silverfish <i>Psammolepisma schultzei</i>—typically found under dry grass clumps on dunes—has one record from a nest of <i>Baucaliotermes hainesi</i>, though it is not an obligate nidicole.",
+     "text_es": "Según el resumen de Smith (2026a), el tisanuro semidesértico <i>Psammolepisma schultzei</i> cuenta con un registro en un nido de <i>Baucaliotermes hainesi</i>, aunque no es un nidícola obligado.",
+     "src": [
+      "S1832"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Smith（2026b）整理的分类处理记录，通常为喜蚁种的南非衣鱼 <i>Afrolepisma szeptyckii</i> 在 131 条宿主记录中除多种蚂蚁外，亦被记录与海恩斯细颈白蚁（<i>Baucaliotermes hainesi</i>）相关联。",
+     "text_en": "According to the abstract of Smith (2026b), the usually myrmecophilous South African silverfish <i>Afrolepisma szeptyckii</i> includes <i>Baucaliotermes hainesi</i> among its recorded nest hosts (131 host records, primarily ants, plus four non-nidicolous records).",
+     "text_es": "Según el resumen de Smith (2026b), el tisanuro sudafricano <i>Afrolepisma szeptyckii</i>, habitualmente mirmecófilo, también incluye a <i>Baucaliotermes hainesi</i> entre sus hospedadores registrados.",
+     "src": [
+      "S1833"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +53,16 @@
    "id": "S0185",
    "citation": "Tschinkel, W. R. 2010. The foraging tunnel system of the Namibian desert termite, Baucaliotermes hainesi. Journal of Insect Science 10.",
    "doi": "10.1673/031.010.6501"
+  },
+  {
+   "id": "S1832",
+   "citation": "Smith, G. B. 2026. Psammolepisma schultzei. Zenodo / Plazi TreatmentBank.",
+   "url": "https://doi.org/10.5281/zenodo.21182616"
+  },
+  {
+   "id": "S1833",
+   "citation": "Smith, G. B. 2026. Afrolepisma szeptyckii. Zenodo / Plazi TreatmentBank.",
+   "url": "https://doi.org/10.5281/zenodo.21182924"
   }
  ]
 }

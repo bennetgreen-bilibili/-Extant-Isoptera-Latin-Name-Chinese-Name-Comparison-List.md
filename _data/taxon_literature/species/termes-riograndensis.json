@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类处理与形态量度",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "阿根廷四种不同食性高等白蚁的肠道菌群比较（据摘要）",
+   "heading_en": "Gut microbiome comparison across four Neotropical feeding guilds (from abstract)",
+   "heading_es": "Comparación del microbioma intestinal en cuatro gremios tróficos neotropicales (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Vikram 等（2021）研究，对阿根廷 4 种不同食性高等白蚁的 16S rRNA 与 ITS 深度测序表明，螺旋体门（尤其螺旋体属 <i>Treponema</i>）主导了斯特伦基锯白蚁（<i>Microcerotermes strunckii</i>）、具角象白蚁（<i>Nasutitermes corniger</i>）和成堆角象白蚁（<i>Cornitermes cumulans</i>）肠道，而食土/草的里奥格兰德白蚁（<i>Termes riograndensis</i>）则以厚壁菌门为主，且食土/草种类的原核 α-多样性高于严格木食种。",
+     "text_en": "According to the abstract of Vikram et al. (2021), deep 16S rRNA and ITS sequencing of four Argentinian higher termites showed Spirochaetes (<i>Treponema</i>) dominating <i>Microcerotermes strunckii</i>, <i>Nasutitermes corniger</i>, and <i>Cornitermes cumulans</i>, whereas Firmicutes dominated the soil/grass feeder <i>Termes riograndensis</i>, with higher prokaryotic α-diversity in soil/grass feeders than strict wood feeders.",
+     "text_es": "Según el resumen de Vikram et al. (2021), la secuenciación profunda de ARNr 16S e ITS en cuatro termitas superiores argentinas mostró predominio de espiroquetas (<i>Treponema</i>) en <i>Microcerotermes strunckii</i>, <i>Nasutitermes corniger</i> y <i>Cornitermes cumulans</i>, mientras que Firmicutes dominó en <i>Termes riograndensis</i>.",
+     "src": [
+      "S1358"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0766",
    "citation": "Silvestri, F. 1903. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'America Meridionale. Redia, 1: 1–234."
+  },
+  {
+   "id": "S1358",
+   "citation": "Vikram, S., Arneodo, J. D., Calcagno, J., Ortiz, M., Mon, M. L., Etcheverry, C., Cowan, D. A. & Talia, P. 2021. Diversity structure of the microbial communities in the guts of four neotropical termite species. PeerJ 9: e10959.",
+   "url": "https://doi.org/10.7717/peerj.10959"
   }
  ]
 }

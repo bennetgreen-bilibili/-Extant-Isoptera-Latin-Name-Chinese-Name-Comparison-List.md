@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属内首次记录的新成蚁后",
@@ -15,6 +15,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "化学介导共栖隔离与客居繁殖体制（据摘要）",
+   "heading_en": "Chemically mediated cohabitation and inquiline breeding system (from abstract)",
+   "heading_es": "Cohabitación mediada químicamente y sistema reproductivo del inquilino (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Jirošová 等（2016）研究，专性客居白蚁旅居客白蚁（<i>Inquilinitermes inquilinus</i>）的兵蚁在额腺中产生含 (3Z)-dodecenol、(3Z,6Z)-dodecadienol 与十二醇的蜡酯混合物，这些 C12 醇逐步释放并存在于客居区巢壁中；生物测定表明它们吸引同种工蚁并引起停留行为，而宿主凹额缩白蚁（<i>Constrictotermes cavifrons</i>）的兵蚁与工蚁则会回避相关浓度，从而通过化学信号维持巢内空间隔离以减少冲突。",
+     "text_en": "According to the abstract of Jirošová et al. (2016), soldiers of the obligatory inquiline <i>Inquilinitermes inquilinus</i> produce frontal-gland wax esters of C12 alcohols ((3Z)-dodecenol, (3Z,6Z)-dodecadienol, and dodecanol) that occur in the walls of the inquiline nest sector; bioassays showed these compounds attract and arrest conspecific workers while repelling host <i>Constrictotermes cavifrons</i> soldiers and workers, mediating conflict-avoiding spatial separation.",
+     "text_es": "Según el resumen de Jirošová et al. (2016), los soldados del inquilino obligado <i>Inquilinitermes inquilinus</i> producen en su glándula frontal ésteres céreos de alcoholes C12 ((3Z)-dodecenol, (3Z,6Z)-dodecadienol y dodecanol) presentes en las paredes de su sector del nido; los bioensayos mostraron que atraen y detienen a obreras conespecíficas mientras que soldados y obreras del hospedador <i>Constrictotermes cavifrons</i> los evitan, manteniendo la separación espacial.",
+     "src": [
+      "S1103"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Timmermans 等（2024）研究，微卫星标记分析表明宿主凹额缩白蚁（<i>Constrictotermes cavifrons</i>）95% 的巢群为简单家庭且全部为单巢型，而其专性客居种旅居客白蚁（<i>Inquilinitermes inquilinus</i>）具有更高比例的扩展家庭（30%）与混合家庭（5%），25% 的巢内出现幼态繁殖蚁，并记录到雌—雌配对的孤雌生殖现象。",
+     "text_en": "According to the abstract of Timmermans et al. (2024), microsatellite analyses showed that 95% of host <i>Constrictotermes cavifrons</i> colonies were simple, monodomous families, whereas the obligatory inquiline <i>Inquilinitermes inquilinus</i> exhibited higher proportions of extended (30%) and mixed (5%) families, neotenics in 25% of nests, and parthenogenesis by female–female pairs.",
+     "text_es": "Según el resumen de Timmermans et al. (2024), los análisis de microsatélites mostraron que el 95% de las colonias del hospedador <i>Constrictotermes cavifrons</i> eran familias simples y monodómicas, mientras que el inquilino obligado <i>Inquilinitermes inquilinus</i> presentó mayores proporciones de familias extendidas (30%) y mixtas (5%), neoténicos en el 25% de los nidos y partenogénesis por parejas hembra-hembra.",
+     "src": [
+      "S1115"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +45,16 @@
    "id": "S0191",
    "citation": "Hellemans, S.; Dolejšová, K.; Křivánek, J.; Fournier, D.; Hanus, R.; Roisin, Y. 2019. Widespread occurrence of asexual reproduction in higher termites of the Termes group (Termitidae: Termitinae). BMC Evolutionary Biology 19.",
    "doi": "10.1186/s12862-019-1459-3"
+  },
+  {
+   "id": "S1103",
+   "citation": "Jirošová, A., Sillam-Dussès, D., Kyjaková, P., Kalinová, B., Dolejšová, K., Jančařík, A., Majer, P. & Cristaldo, P. F. 2016. Smells Like Home: Chemically Mediated Co-Habitation of Two Termite Species in a Single Nest. Journal of Chemical Ecology.",
+   "url": "https://doi.org/10.1007/s10886-016-0756-1"
+  },
+  {
+   "id": "S1115",
+   "citation": "Timmermans, J., Hellemans, S., Křivánek, J., Kaymak, E., Fontaine, N., Bourguignon, T., Hanus, R. & Roisin, Y. 2024. How inquilinism shaped breeding systems in a termite host-inquiline relationship. Molecular Ecology.",
+   "url": "https://doi.org/10.1111/mec.17494"
   }
  ]
 }

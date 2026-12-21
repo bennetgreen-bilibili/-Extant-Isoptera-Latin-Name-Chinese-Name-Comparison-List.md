@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "巴尔库达岛生境记录与量度",
+   "heading_en": "Barkuda Island habitat records and measurements",
+   "heading_es": "Registros de hábitat y medidas en la isla Barkuda",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1923）研究，在印度吉尔卡湖巴尔库达岛（Barkuda Island, Chilka Lake），研究者于 1920 年 10 月在 <i>Hemigyrosa canescens</i> 根部土堤（24–29 日）及榕树根部小巢室（11 日）内采获阿斯穆斯宽白蚁（<i>Eurytermes assmuthi</i>）的若虫、工蚁与 1 头兵蚁（因无有翅成虫，作者保留一定审慎）。该兵蚁头长 1.82 mm、宽 1.17 mm，上颚长 0.90 mm，触角 14 节；工蚁头宽 0.94 mm；若虫体长 8 mm（翅芽长 2 mm）。",
+     "text_en": "According to Silvestri (1923), nymphs, workers, and 1 soldier tentatively referred to <i>Eurytermes assmuthi</i> (due to the lack of winged forms) were collected on Barkuda Island, Chilka Lake, India, in October 1920 from an earth bank among roots of <i>Hemigyrosa canescens</i> (24–29 October) and from small chambers at the roots of a fig tree (11 October). The soldier measured 1.82 mm in head length, 1.17 mm in head width, and 0.90 mm in mandible length, with 14-segmented antennae; worker head width was 0.94 mm, and nymphs measured 8 mm long (wing pads 2 mm).",
+     "text_es": "Según Silvestri (1923), en la isla Barkuda, lago Chilka, India, se recolectaron en octubre de 1920 ninfas, obreras y 1 soldado atribuidos con reserva a <i>Eurytermes assmuthi</i> (por falta de alados), en un talud de tierra entre raíces de <i>Hemigyrosa canescens</i> (24–29 de octubre) y en pequeñas cámaras junto a raíces de higuera (11 de octubre). El soldado midió 1,82 mm de longitud cefálica, 1,17 mm de anchura cefálica y 0,90 mm de longitud mandibular, con antenas de 14 artejos; la cabeza de la obrera midió 0,94 mm de ancho y las ninfas 8 mm de largo (esbozos alares de 2 mm).",
+     "src": [
+      "S0866"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0866",
+   "citation": "Silvestri, F. 1923. The fauna of an island in the Chilka Lake. Part III. 1. The termites of Barkuda Island. Records of the Indian Museum, 25: 221–232.",
+   "url": "https://archive.org/details/records-indian-museum-25-221-232"
+  }
+ ]
+}

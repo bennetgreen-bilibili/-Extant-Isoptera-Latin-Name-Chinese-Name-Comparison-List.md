@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "群体大小与社会性免疫",
@@ -183,6 +183,157 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道菌群扰动对适合度的长期影响（据摘要）",
+   "heading_en": "Prolonged fitness consequences of gut microbiota disruption (from abstract)",
+   "heading_es": "Consecuencias prolongadas en la eficacia biológica por alteración de la microbiota intestinal (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rosengaus 等（2011）研究，在建巢初期以利福平处理狭颈动白蚁（<i>Zootermopsis angusticollis</i>）和北美散白蚁（<i>Reticulitermes flavipes</i>）的原始繁殖蚁，会导致肠道细菌多样性永久性下降及原生动物密度短暂降低，进而使蚁后产卵率下降、巢群生长延迟与适合度降低；其中狭颈动白蚁（<i>Zootermopsis angusticollis</i>）的初始剂量即引发严重的长期寿命与繁殖力受损。",
+     "text_en": "According to the abstract of Rosengaus et al. (2011), feeding rifampin to primary reproductives of <i>Zootermopsis angusticollis</i> and <i>Reticulitermes flavipes</i> during incipient colony foundation caused a permanent reduction in gut bacterial diversity, a transitory drop in protozoan density, lower queen oviposition rates, delayed colony growth, and reduced colony fitness, with severe long-term reductions in longevity and fecundity documented in <i>Zootermopsis angusticollis</i>.",
+     "text_es": "Según el resumen de Rosengaus et al. (2011), suministrar rifampicina a los reproductores primarios de <i>Zootermopsis angusticollis</i> y <i>Reticulitermes flavipes</i> durante la fundación incipiente de la colonia provocó una reducción permanente en la diversidad bacteriana intestinal, un descenso transitorio en la densidad de protozoos, menor tasa de oviposición de las reinas, retraso del crecimiento colonial y menor eficacia biológica, con graves efectos prolongados sobre la longevidad y la fecundidad en <i>Zootermopsis angusticollis</i>.",
+     "src": [
+      "S0957"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "近交对群体抗病性的影响（据摘要）",
+   "heading_en": "Inbreeding effects on group-level disease resistance (from abstract)",
+   "heading_es": "Efectos de la endogamia en la resistencia grupal a enfermedades (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Calleri 等（2006）研究，一代近交显著降低了狭颈动白蚁（<i>Zootermopsis angusticollis</i>）的杂合度与等位基因多样性；在单独饲养、细菌接种或低剂量真菌暴露下近交与异交个体免疫水平相近，但在较高浓度真菌分生孢子暴露下，近交群居个体的死亡率显著高于异交群居个体且体表微生物载量更高，提示杂合度下降主要通过削弱同巢互理等群体防卫行为提高易感性。",
+     "text_en": "According to the abstract of Calleri et al. (2006), one generation of inbreeding significantly reduced heterozygosity and allelic diversity in <i>Zootermopsis angusticollis</i>; although isolated and low-dose challenges yielded similar survival, inbred grouped termites exposed to a higher concentration of fungal conidia suffered significantly greater mortality and higher cuticular microbial loads than outbred groups, suggesting impaired social grooming rather than reduced individual immune physiology.",
+     "text_es": "Según el resumen de Calleri et al. (2006), una generación de endogamia redujo significativamente la heterocigosidad y la diversidad alélica en <i>Zootermopsis angusticollis</i>; aunque los desafíos individuales y a baja dosis mostraron defensas similares, los grupos endogámicos expuestos a mayor concentración de conidios fúngicos sufrieron mayor mortalidad y cargas microbianas cuticulares más altas, lo que sugiere un acicalamiento social menos eficaz más que menor inmunidad individual.",
+     "src": [
+      "S1037"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道纤维素分解菌与病原警报行为",
+   "heading_en": "Cellulolytic gut bacteria and pathogen alarm behavior",
+   "heading_es": "Bacterias intestinales celulolíticas y comportamiento de alarma patogénica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wenzel 等（2002）研究，在好氧培养条件下从狭颈动白蚁（<i>Zootermopsis angusticollis</i>）肠道分离出 119 株纤维素分解细菌，归为 23 个好氧、兼性厌氧或微好氧类群（含放线菌目、芽孢杆菌目及多种变形菌等）；部分分离株细胞滴度高达 10⁷ 个/mL，提示除鞭毛虫与宿主自身纤维素酶外，细菌亦可能参与肠道纤维素消化。",
+     "text_en": "According to the abstract of Wenzel et al. (2002), aerobic cultivation yielded 119 cellulolytic bacterial strains from the gut of <i>Zootermopsis angusticollis</i> representing 23 groups (Actinomycetales, Bacillales, alpha-proteobacteria, and <i>Spirosoma</i>-like lineages), with titers up to 10⁷ cells/mL indicating a potential role in gut cellulose digestion alongside flagellates and host cellulases.",
+     "text_es": "Según el resumen de Wenzel et al. (2002), el cultivo aeróbico permitió aislar 119 cepas bacterianas celulolíticas del intestino de <i>Zootermopsis angusticollis</i> en 23 grupos (Actinomycetales, Bacillales, alfaproteobacterias y linajes afines a <i>Spirosoma</i>), con títulos de hasta 10⁷ células/mL que sugieren su participación en la digestión de celulosa junto con flagelados y celulasas del hospedador.",
+     "src": [
+      "S1018"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Rosengaus 等（1999）研究，狭颈动白蚁（<i>Zootermopsis angusticollis</i>）个体在直接接触高浓度绿僵菌属（<i>Metarhizium</i>）物种 <i>Metarhizium anisopliae</i> 孢子（10⁷ 孢子/mL）后会发出显著的基质振动警示信号；未直接接触孢子的邻近同巢个体感知该振动后明显远离感染源，而单独孢子或信息素均不能诱发此逃避反应。",
+     "text_en": "According to the abstract of Rosengaus et al. (1999), individuals of <i>Zootermopsis angusticollis</i> directly exposed to high concentrations of <i>Metarhizium anisopliae</i> spores (10⁷ spores/mL) perform a striking vibratory display propagated through the substrate; unexposed nestmates perceiving these vibrations significantly increase their distance from the exposed individuals, a fleeing response not triggered by spores alone or pheromones.",
+     "text_es": "Según el resumen de Rosengaus et al. (1999), los individuos de <i>Zootermopsis angusticollis</i> expuestos directamente a altas concentraciones de esporas de <i>Metarhizium anisopliae</i> (10⁷ esporas/mL) emiten una llamativa señal vibratoria a través del sustrato; los compañeros no expuestos que la perciben se alejan significativamente de la fuente de infección, una respuesta de huida no inducida solo por esporas ni feromonas.",
+     "src": [
+      "S1019"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "诱导性血淋巴抗真菌免疫蛋白",
+   "heading_en": "Inducible antifungal hemolymph proteins",
+   "heading_es": "Proteínas hemolinfáticas antifúngicas inducibles",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rosengaus 等（2007）研究，接触亚致死浓度金龟子绿僵菌（<i>Metarhizium anisopliae</i>）分生孢子可诱导狭颈动白蚁（<i>Zootermopsis angusticollis</i>，原文置于 Termopsidae，现置于古白蚁科 Archotermopsidae）若虫、拟工蚁与兵蚁血淋巴中构成性蛋白（62–85 kDa）增强及新蛋白（28–48 kDa）产生。经免疫的拟工蚁与兵蚁的洗脱诱导蛋白可显著降低真菌孢子萌发率，且抑菌效果在所测 5 个巢群间存在显著差异。",
+     "text_en": "According to the abstract of Rosengaus et al. (2007), exposure to sublethal concentrations of <i>Metarhizium anisopliae</i> conidia induced elevated constitutive proteins (62–85 kDa) and novel proteins (28–48 kDa) in the hemolymph of nymphs, pseudergates, and soldiers of <i>Zootermopsis angusticollis</i> (listed under Termopsidae in the abstract; now placed in Archotermopsidae). Eluted induced proteins from immunized pseudergates and soldiers significantly reduced fungal conidial germination, with fungistatic activity varying significantly among five colonies tested.",
+     "text_es": "Según el resumen de Rosengaus et al. (2007), la exposición subletal a conidios de <i>Metarhizium anisopliae</i> indujo el aumento de proteínas constitutivas (62–85 kDa) y la aparición de proteínas nuevas (28–48 kDa) en la hemolinfa de ninfas, pseudoobreros y soldados de <i>Zootermopsis angusticollis</i> (citada bajo Termopsidae en el resumen; hoy en Archotermopsidae). Las proteínas eluidas redujeron significativamente la germinación fúngica.",
+     "src": [
+      "S1073"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠共生鞭毛虫新种的条形码识别",
+   "heading_en": "Barcoding reveals new hindgut flagellate species",
+   "heading_es": "Códigos de barras revelan nuevas especies de flagelados intestinales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Tai 等（2013）研究，通过单细胞 SSU rRNA 与 ITS 测序重新评估狭颈动白蚁（<i>Zootermopsis angusticollis</i>）后肠共生鞭毛虫群落，在已知 3 种 <i>Trichonympha</i> 和 1 种 <i>Trichomitopsis</i> 基础上新鉴定出 3 个新种：<i>Trichonympha postcylindrica</i>、<i>Trichomitopsis minor</i> 与 <i>Trichomitopsis parvus</i>，使该宿主大型共生原生生物已知种数接近翻倍。",
+     "text_en": "According to the abstract of Tai et al. (2013), single-cell SSU rRNA and ITS barcoding of the hindgut flagellate community of <i>Zootermopsis angusticollis</i> identified three new species—<i>Trichonympha postcylindrica</i>, <i>Trichomitopsis minor</i>, and <i>Trichomitopsis parvus</i>—nearly doubling the recognized diversity of its largest and best-studied gut protists.",
+     "text_es": "Según el resumen de Tai et al. (2013), el código de barras unicelular (SSU rRNA e ITS) en el intestino posterior de <i>Zootermopsis angusticollis</i> identificó tres nuevas especies de flagelados —<i>Trichonympha postcylindrica</i>, <i>Trichomitopsis minor</i> y <i>Trichomitopsis parvus</i>—, casi duplicando la diversidad conocida de sus protistas mayores.",
+     "src": [
+      "S1380"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "对昆虫病原线虫的行为防御反应",
+   "heading_en": "Behavioral responses to an entomopathogenic nematode",
+   "heading_es": "Respuestas conductuales ante un nematodo entomopatógeno",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wilson-Rich 等（2007）研究，狭颈动白蚁（<i>Zootermopsis angusticollis</i>）对土壤昆虫病原线虫小卷蛾斯氏线虫（<i>Steinernema carpocapsae</i>）呈现剂量依赖性敏感性。接触侵染期幼虫后，白蚁不仅增加了相互梳理与振动展示的频率和持续时间，还表现出两种此前未见于其他病原暴露情境的新行为——翘起腹端与自我抓挠。",
+     "text_en": "According to the abstract of Wilson-Rich et al. (2007), <i>Zootermopsis angusticollis</i> exhibited dosage-dependent susceptibility to the entomopathogenic nematode <i>Steinernema carpocapsae</i>. Exposure to infective juveniles increased the frequency and duration of allogrooming and vibratory displays and elicited two novel behaviors—abdominal tip-raising and self-scratching—not previously observed in other pathogenic contexts.",
+     "text_es": "Según el resumen de Wilson-Rich et al. (2007), <i>Zootermopsis angusticollis</i> mostró sensibilidad dependiente de la dosis al nematodo entomopatógeno <i>Steinernema carpocapsae</i>. Los juveniles infectivos incrementaron el acicalamiento mutuo y las exhibiciones vibratorias, además de inducir dos conductas nuevas: elevación del ápice abdominal y rascado propio.",
+     "src": [
+      "S1491"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "真菌感染下的细胞免疫抑制与同巢配对存活优势",
+   "heading_en": "Cellular immunity suppression and nestmate-pair survival advantage",
+   "heading_es": "Supresión inmune celular y ventaja de supervivencia en parejas del mismo nido",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Avulova 与 Rosengaus（2011）研究，未感染狭颈动白蚁（<i>Zootermopsis angusticollis</i>）若虫血淋巴含颗粒血细胞、原血细胞和浆血细胞 3 类（浆血细胞数量分别为前两者的 13.5 倍和 3.3 倍）。接种绿僵菌（<i>Metarhizium anisopliae</i>）孢子后，原血细胞尤其是浆血细胞数量随病程推进与菌丝体出现而急剧下降，表明该真菌主要通过摧毁宿主最丰富的血细胞类型来突破细胞免疫。",
+     "text_en": "According to the abstract of Avulova and Rosengaus (2011), naïve <i>Zootermopsis angusticollis</i> nymphs possess three hemocyte types—granular hemocytes, prohemocytes, and plasmatocytes (13.5× and 3.3× more abundant than the other two). Following exposure to <i>Metarhizium anisopliae</i> conidia, prohemocytes and especially plasmatocytes declined sharply as hyphal bodies appeared, indicating fungal suppression of cellular immunity.",
+     "text_es": "Según el resumen de Avulova y Rosengaus (2011), las ninfas de <i>Zootermopsis angusticollis</i> poseen tres tipos de hemocitos (granulares, prohemocitos y plasmatocitos, siendo estos últimos 13,5× y 3,3× más abundantes). Tras la exposición a <i>Metarhizium anisopliae</i>, los prohemocitos y sobre todo los plasmatocitos descendieron drásticamente, debilitando la inmunidad celular.",
+     "src": [
+      "S1518"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Calleri 等（2005）研究，在狭颈动白蚁（<i>Zootermopsis angusticollis</i>）建巢阶段暴露于绿僵菌（<i>Metarhizium anisopliae</i>）孢子的实验中，同巢来源的原始繁殖蚁配对在对照组及单倍、双倍孢子处理组中的存活率均高于非同巢配对，且病原压力越大优势越显著；但随巢群成熟，近交与远交巢群的存活率趋于稳定且第一代后代产量无显著差异。",
+     "text_en": "According to the abstract of Calleri et al. (2005), during colony foundation under <i>Metarhizium anisopliae</i> challenge, nestmate primary reproductive pairs of <i>Zootermopsis angusticollis</i> survived better than non-nestmate pairs across control, single-, and double-dose treatments, with the advantage increasing under stronger pathogen pressure. As colonies matured, survival stabilized and offspring production did not differ between inbred and outbred colonies.",
+     "text_es": "Según el resumen de Calleri et al. (2005), frente al desafío con <i>Metarhizium anisopliae</i> durante la fundación de colonias de <i>Zootermopsis angusticollis</i>, las parejas de compañeros de nido sobrevivieron mejor que las no emparentadas (con mayor ventaja bajo alta dosis), estabilizándose luego sin diferencias en descendencia en la primera generación.",
+     "src": [
+      "S1519"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "卵黄原蛋白合成与卵黄蛋白特征",
+   "heading_en": "Vitellogenesis and egg yolk proteins",
+   "heading_es": "Vitelogénesis y proteínas vitelinas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Greenberg 等（1978）研究，定量免疫电泳在狭颈动白蚁（<i>Zootermopsis angusticollis</i>，原文置于草白蚁科 Hodotermitidae，现置于古白蚁科 Archotermopsidae）雌性繁殖蚁血淋巴中检出 2 种免疫学上不同的性别特异性卵黄原蛋白，在幼态繁殖蚁蜕皮后 7–9 天方可检出，再过 6–8 天卵母细胞体积显著增大，约在蜕皮后 25 天（22–30 天）产卵；纯化卵黄蛋白含 2 种卵黄素，由至少 3 个亚基（分子量 112,000、89,000 和 71,000 Da）组成。",
+     "text_en": "According to the abstract of Greenberg et al. (1978), quantitative immunoelectrophoresis detected two distinct female-specific vitellogenins in the hemolymph of <i>Zootermopsis angusticollis</i> (placed in Hodotermitidae in the title; now Archotermopsidae). In neotenics, vitellogenins first appeared 7–9 days post-molt, oocyte volume increased markedly 6–8 days later, and oviposition occurred around day 25 (range 22–30 days); purified egg yolk yielded two vitellins composed of at least three subunits (112,000, 89,000, and 71,000 Da).",
+     "text_es": "Según el resumen de Greenberg et al. (1978), se detectaron dos vitelogeninas específicas de hembra en la hemolinfa de <i>Zootermopsis angusticollis</i> (citada en Hodotermitidae; hoy Archotermopsidae). Aparecieron entre los días 7 y 9 tras la muda neoténica, con oviposición cerca del día 25 (22–30 días); las dos vitelinas purificadas constaron de al menos tres subunidades (112.000, 89.000 y 71.000 Da).",
+     "src": [
+      "S1641"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "外源尿酸补充对雌性繁殖蚁卵巢发育的影响（据摘要）",
+   "heading_en": "Effect of 0.05% uric acid supplementation on female reproductive maturation (from abstract)",
+   "heading_es": "Efecto de la suplementación con ácido úrico al 0,05% en la maduración ovárica (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Brent & Traniello（2002）研究，在狭颈动白蚁（<i>Zootermopsis angusticollis</i>，原文置于广义 Termopsidae，依现行分类归古白蚁科 Archotermopsidae）新配对繁殖蚁的木材食料中添加 0.05% 尿酸溶液后，原始繁殖蚁与幼态繁殖蚁的体重增加均减少；但氮素补充显著提高了雌性幼态繁殖蚁的卵巢管数量与繁殖力，对刚脱翅的雌性原始繁殖蚁则无显著影响。",
+     "text_en": "According to the abstract of Brent & Traniello (2002), supplementing the wood diet of newly paired <i>Zootermopsis angusticollis</i> (cited under Termopsidae in the original paper; now placed in Archotermopsidae) with 0.05% uric acid reduced body-mass gain in both primary and neotenic reproductives. Nitrogen supplementation significantly increased ovariole number and fecundity in neotenic females but not in recently dealated primary females.",
+     "text_es": "Según el resumen de Brent & Traniello (2002), suplementar la dieta leñosa de parejas recién formadas de <i>Zootermopsis angusticollis</i> (citada en la antigua Termopsidae; actualmente en Archotermopsidae) con ácido úrico al 0,05% redujo la ganancia de masa corporal en ambos tipos de reproductores y aumentó significativamente el número de ovariolas y la fecundidad en hembras neoténicas, pero no en primarias.",
+     "src": [
+      "S1624"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -218,6 +369,61 @@
    "id": "S0762",
    "citation": "Krantz, G. W. 1958. Lobogyniella tragardhi, a new genus and species of diplogyniid mite associated with dampwood termites in Oregon (Acarina, Diplogyniidae). Proceedings of the Entomological Society of Washington, 60(3): 127–131.",
    "url": "https://archive.org/details/proceedingsofent5960195758ento"
+  },
+  {
+   "id": "S0957",
+   "citation": "Rosengaus, R. B., Zecher, C. N., Schultheis, K. F., Brucker, R. M. & Bordenstein, S. R. 2011. Disruption of the termite gut microbiota and its prolonged consequences for fitness. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.01886-10"
+  },
+  {
+   "id": "S1037",
+   "citation": "Calleri, D. V., McGrail Reid, E., Rosengaus, R. B., Vargo, E. L. & Traniello, J. F. 2006. Inbreeding and disease resistance in a social insect: effects of heterozygosity on immunocompetence in the termite Zootermopsis angusticollis. Proceedings of the Royal Society B: Biological Sciences.",
+   "url": "https://doi.org/10.1098/rspb.2006.3622"
+  },
+  {
+   "id": "S1018",
+   "citation": "Wenzel, M., Schönig, I., Berchtold, M., Kämpfer, P. & König, H. 2002. Aerobic and facultatively anaerobic cellulolytic bacteria from the gut of the termite Zootermopsis angusticollis. Journal of Applied Microbiology.",
+   "url": "https://doi.org/10.1046/j.1365-2672.2002.01502.x"
+  },
+  {
+   "id": "S1019",
+   "citation": "Rosengaus, R. B., Jordan, C., Lefebvre, M. L. & Traniello, J. F. 1999. Pathogen alarm behavior in a termite: A new form of communication in social insects. Naturwissenschaften.",
+   "url": "https://doi.org/10.1007/s001140050672"
+  },
+  {
+   "id": "S1073",
+   "citation": "Rosengaus, R. B., Cornelisse, T., Guschanski, K., & Traniello, J. F. 2007. Inducible immune proteins in the dampwood termite Zootermopsis angusticollis. Naturwissenschaften.",
+   "url": "https://doi.org/10.1007/s00114-006-0151-9"
+  },
+  {
+   "id": "S1380",
+   "citation": "Tai, V., James, E. R., Perlman, S. J., & Keeling, P. J. 2013. Single-cell DNA barcoding using sequences from the small subunit rRNA and internal transcribed spacer region identifies new species of Trichonympha and Trichomitopsis from the hindgut of the termite Zootermopsis angusticollis. PLoS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0058728"
+  },
+  {
+   "id": "S1491",
+   "citation": "Wilson-Rich, N., Stuart, R. J., & Rosengaus, R. B. 2007. Susceptibility and behavioral responses of the dampwood termite Zootermopsis angusticollis to the entomopathogenic nematode Steinernema carpocapsae. Journal of Invertebrate Pathology.",
+   "url": "https://doi.org/10.1016/j.jip.2006.11.004"
+  },
+  {
+   "id": "S1518",
+   "citation": "Avulova, S. & Rosengaus, R. B. 2011. Losing the battle against fungal infection: suppression of termite immune defenses during mycosis. Journal of Insect Physiology.",
+   "url": "https://doi.org/10.1016/j.jinsphys.2011.04.009"
+  },
+  {
+   "id": "S1519",
+   "citation": "Calleri, D. V., Rosengaus, R. B. & Traniello, J. F. 2005. Disease and colony foundation in the dampwood termite Zootermopsis angusticollis: the survival advantage of nestmate pairs. Naturwissenschaften.",
+   "url": "https://doi.org/10.1007/s00114-005-0630-4"
+  },
+  {
+   "id": "S1641",
+   "citation": "Greenberg, S., Kunkel, J. G., & Stuart, A. M. 1978. Vitellogenesis in a primitive termite, Zootermopsis angusticollis (Hagen) (Hodotermitidae). Biological Bulletin.",
+   "url": "https://doi.org/10.2307/1540956"
+  },
+  {
+   "id": "S1624",
+   "citation": "Brent, C. S. & Traniello, J. F. A. 2002. Effect of Enhanced Dietary Nitrogen on Reproductive Maturation of the Termite Zootermopsis angusticollis(Isoptera: Termopsidae). Environmental Entomology.",
+   "url": "https://doi.org/10.1603/0046-225x-31.2.313"
   }
  ],
  "originals": [

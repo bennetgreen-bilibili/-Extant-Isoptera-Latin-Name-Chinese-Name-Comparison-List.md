@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "建属记述与分类依据（据摘要）",
+   "heading_en": "Genus establishment and taxonomic basis (from abstract)",
+   "heading_es": "Establecimiento del género y base taxonómica (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Carrijo 等（2023）研究，毛糙白蚁属（<i>Hirsutitermes</i>）以神崎毛糙白蚁（<i>Hirsutitermes kanzakii</i>）作为新热带区尖白蚁亚科（Apicotermitinae）新属新种建立；研究结合工蚁消化道（含肠瓣）形态、有翅成虫外部特征以及基于完整线粒体基因组的贝叶斯系统发育树支持该分类处理，并提供了已知新热带区尖白蚁亚科（Apicotermitinae）属级分布图与检索表。",
+     "text_en": "According to the abstract of Carrijo et al. (2023), <i>Hirsutitermes</i> was described as a new Neotropical genus of Apicotermitinae for <i>Hirsutitermes kanzakii</i>; worker descriptions relied mainly on gut morphology including the enteric valve, imagoes were described from external characters, and a complete-mitogenome Bayesian phylogeny corroborated the generic placement.",
+     "text_es": "Según el resumen de Carrijo et al. (2023), <i>Hirsutitermes</i> se describió como nuevo género neotropical de Apicotermitinae para <i>Hirsutitermes kanzakii</i>; las descripciones de las obreras se basaron principalmente en la morfología digestiva incluyendo la válvula entérica, los imagos en caracteres externos, y una filogenia bayesiana del mitogenoma completo corroboró la decisión taxonómica.",
+     "src": [
+      "S0027"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0027",
+   "citation": "Carrijo, T. F., Castro, D., Wang, M., Constantini, J. P., Bourguignon, T., Cancello, E. M., Roisin, Y. & Scheffrahn, R. H. 2023. Diminishing the taxonomic gap in the neotropical soldierless termites: descriptions of four new genera and a new Anoplotermes species (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1167.",
+   "url": "https://doi.org/10.3897/zookeys.1167.100001"
+  }
+ ]
+}

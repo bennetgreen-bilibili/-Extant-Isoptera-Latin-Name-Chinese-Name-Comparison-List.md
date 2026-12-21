@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "微流控单细胞液滴筛选分离肠道木质素降解菌",
+   "heading_en": "Microfluidic droplet screening of gut lignin-degrading bacteria",
+   "heading_es": "Cribado microfluídico de bacterias intestinales degradadoras de lignina",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ahmad 等（2026）研究，采用单细胞微升液滴微流控筛选系统（MISS Cell）自天童象白蚁（<i>Nasutitermes tiantongensis</i>）肠道分离木质素降解菌，获 477 个独立菌落（传统平板法仅 73 个），并比传统方法多获得 16.7% 的操作分类单元（OTU）。两法共捕获 97 个 OTU（分属变形菌门、厚壁菌门、拟杆菌门与放线菌门，涵盖 23 科、31 属、54 种），其中约 8.24% 在门水平尚未分类。",
+     "text_en": "According to the abstract of Ahmad et al. (2026), a single-cell microliter droplet microfluidic screening system (MISS Cell) recovered 477 lignin-degrading bacterial colonies from the gut of <i>Nasutitermes tiantongensis</i> (versus 73 by conventional plating) and yielded 16.7% more OTUs. Both methods captured 97 OTUs across Proteobacteria, Firmicutes, Bacteroidota, and Actinobacteriota (23 families, 31 genera, 54 species), with ~8.24% unclassified at the phylum level.",
+     "text_es": "Según el resumen de Ahmad et al. (2026), un sistema microfluídico de gotas unicelulares (MISS Cell) aisló 477 colonias de bacterias ligninolíticas del intestino de <i>Nasutitermes tiantongensis</i> (frente a 73 en placa tradicional), logrando un 16,7% más de OTU. Se obtuvieron 97 OTU en 23 familias, 31 géneros y 54 especies, con ~8,24% sin clasificar a nivel de filo.",
+     "src": [
+      "S1213"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1213",
+   "citation": "Ahmad, F., Haider, S. Z., Nawaz, M. Z., Sethupathy, S., Dar, M. A., Sun, J. & Zhu, D. 2026. Single-cell microliter droplet screening microfluidic system enables high-throughput isolation and cultivation of lignin-degrading bacteria from the termite gut. Insect Science.",
+   "url": "https://doi.org/10.1111/1744-7917.70159"
+  }
+ ]
+}

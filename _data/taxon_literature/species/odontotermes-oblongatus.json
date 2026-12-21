@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "巴尔库达岛记录与兵蚁量度",
+   "heading_en": "Barkuda Island record and soldier measurements",
+   "heading_es": "Registro en la isla Barkuda y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1923）研究，在印度吉尔卡湖巴尔库达岛（Barkuda Island, Chilka Lake）一截枯树干内采获数头矩形土白蚁（<i>Odontotermes oblongatus</i>）兵蚁与工蚁，此前该种仅存疑记录于印度支那／后印度（Hinter Indien）。巴尔库达岛兵蚁量度为：头长（不含上颚）1.85 mm，头宽 1.27 mm，上颚长 0.92 mm，触角 16 节（第 4 节最短）。",
+     "text_en": "According to Silvestri (1923), a few soldiers and workers of <i>Odontotermes oblongatus</i> were collected inside a dead tree-trunk on Barkuda Island, Chilka Lake, India; previously the species had been recorded only doubtfully from 'Hinter Indien'. Soldiers measured 1.85 mm in head length (excluding mandibles), 1.27 mm in head width, and 0.92 mm in mandible length, with 16-segmented antennae (fourth segment shortest).",
+     "text_es": "Según Silvestri (1923), se recolectaron unos pocos soldados y obreras de <i>Odontotermes oblongatus</i> dentro de un tronco muerto en la isla Barkuda, lago Chilka, India; anteriormente la especie solo se había citado con dudas de «Hinter Indien». Los soldados midieron 1,85 mm de longitud cefálica (sin mandíbulas), 1,27 mm de anchura cefálica y 0,92 mm de longitud mandibular, con antenas de 16 artejos (cuarto más corto).",
+     "src": [
+      "S0866"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0866",
+   "citation": "Silvestri, F. 1923. The fauna of an island in the Chilka Lake. Part III. 1. The termites of Barkuda Island. Records of the Indian Museum, 25: 221–232.",
+   "url": "https://archive.org/details/records-indian-museum-25-221-232"
+  }
+ ]
+}

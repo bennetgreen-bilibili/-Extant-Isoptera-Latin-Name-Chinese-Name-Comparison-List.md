@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始记述与栖木生境",
+   "heading_en": "Original description and wood-inhabiting habitat",
+   "heading_es": "Descripción original y hábitat xilófago",
+   "paragraphs": [
+    {
+     "text": "根据 Oshima（1920）研究，内湖新白蚁（<i>Neotermes lagunensis</i>，当时记作 <i>Calotermes (Neotermes) lagunensis</i>，现置于木白蚁科（Kalotermitidae）新白蚁属（<i>Neotermes</i>））作为新种描述，于 1917 年 3 月 7 日采自菲律宾吕宋岛内湖省帕埃特（Paete, Laguna Province, Luzon），栖息于一处老旧棕榈树桩内。其有翅成虫未知；兵蚁头壳（连上颚）长 2.67–3.20 mm、宽 2.13–2.40 mm，工蚁体长 10.00 mm、触角 15 节且第 4 节呈环状、长度约为第 3 节的一半。",
+     "text_en": "According to Oshima (1920), <i>Neotermes lagunensis</i>—originally described as <i>Calotermes (Neotermes) lagunensis</i> and now placed in <i>Neotermes</i> (Kalotermitidae)—was collected on 7 March 1917 at Paete, Laguna Province, Luzon, Philippines, inhabiting an old palm stub. The imago was unknown; soldiers have a head capsule length (with mandibles) of 2.67–3.20 mm and width of 2.13–2.40 mm, while workers measure 10.00 mm in body length with 15-segmented antennae in which segment IV is ring-shaped and about half as long as III.",
+     "text_es": "Según Oshima (1920), <i>Neotermes lagunensis</i> —descrita originalmente como <i>Calotermes (Neotermes) lagunensis</i> y actualmente ubicada en <i>Neotermes</i> (Kalotermitidae)— fue recolectada el 7 de marzo de 1917 en Paete, provincia de Laguna, Luzón, Filipinas, habitando un viejo tocón de palmera. El alado era desconocido; los soldados presentan una cabeza de 2,67–3,20 mm de longitud (con mandíbulas) y 2,13–2,40 mm de ancho, mientras que los obreros miden 10,00 mm de longitud corporal y tienen antenas de 15 segmentos con el IV anular y de aproximadamente la mitad de longitud que el III.",
+     "src": [
+      "S0869"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0869",
+   "citation": "Oshima, M. 1920. Philippine termites collected by R. C. McGregor, with descriptions of one new genus and nine new species. The Philippine Journal of Science 17(5): 489–512.",
+   "url": "https://archive.org/details/biostor-105561"
+  }
+ ]
+}

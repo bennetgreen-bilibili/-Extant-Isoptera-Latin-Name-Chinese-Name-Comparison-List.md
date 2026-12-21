@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与特征",
+   "heading_en": "Original description and characters",
+   "heading_es": "Descripción original y caracteres",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1910）研究，斯科特树白蚁（<i>Glyptotermes scotti</i>，当时记作 <i>Calotermes</i> (<i>Glyptotermes</i>) <i>scotti</i>）有翅成虫呈深褐色、腹面较浅，触角 12 节且第 12 节最长、第 11 节最粗，翅褐色且具近黑色前缘脉；无翅翅芽的“工蚁”体长约 6 mm。",
+     "text_en": "According to Holmgren (1910), <i>Glyptotermes scotti</i> (originally named <i>Calotermes</i> (<i>Glyptotermes</i>) <i>scotti</i>) has dark-brown imagoes with a paler underside, 12-segmented antennae (segment 12 longest, segment 11 thickest), and brown wings with nearly black anterior veins; pseudoworkers without wing pads measure 6 mm long.",
+     "text_es": "Según Holmgren (1910), <i>Glyptotermes scotti</i> (originalmente descrita como <i>Calotermes</i> (<i>Glyptotermes</i>) <i>scotti</i>) presenta imagos pardo oscuros con la parte ventral más clara, antenas de 12 segmentos (el 12.º el más largo y el 11.º el más grueso) y alas pardas con venas anteriores casi negras; los individuos sin esbozos alares miden 6 mm de longitud.",
+     "src": [
+      "S0822"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0822",
+   "citation": "Holmgren, N. 1910. The Percy Sladen Trust Expedition to the Indian Ocean in 1905. No. VIII. — Isoptera. Transactions of the Linnean Society of London, Series 2, Zoology 14(1): 135–148.",
+   "url": "https://archive.org/details/biostor-184507"
+  }
+ ]
+}

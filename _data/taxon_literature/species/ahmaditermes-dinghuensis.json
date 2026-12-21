@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "分类修订与新组合",
+   "heading_en": "Taxonomic revision and new combinations",
+   "heading_es": "Revisión taxonómica y nuevas combinaciones",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ke 等（2024）研究，检视模式标本后发现原 <i>Peribulbitermes jinghongensis</i> 与原 <i>Peribulbitermes dinghuensis</i> 在原始鉴别特征上无法区分，故将前者处理为后者的次异名；结合线粒体 COI、COII 与 16S rRNA 系统发育分析，将 <i>Peribulbitermes</i> 降为钝颚白蚁属（<i>Ahmaditermes</i>）的异名，并分别转移为鼎湖钝颚白蚁（<i>Ahmaditermes dinghuensis</i>）与黄色钝颚白蚁（<i>Ahmaditermes parafulvus</i>）。",
+     "text_en": "According to the abstract of Ke et al. (2024), examination of type specimens showed that <i>Peribulbitermes jinghongensis</i> could not be differentiated from <i>Peribulbitermes dinghuensis</i> and is proposed as its junior synonym; mitochondrial COI, COII, and 16S rRNA phylogenetics placed <i>Peribulbitermes</i> closest to <i>Ahmaditermes</i>, downgrading <i>Peribulbitermes</i> to a synonym of <i>Ahmaditermes</i> and transferring its species as <i>Ahmaditermes dinghuensis</i> and <i>Ahmaditermes parafulvus</i>.",
+     "text_es": "Según el resumen de Ke et al. (2024), el examen de especímenes tipo mostró que <i>Peribulbitermes jinghongensis</i> no puede diferenciarse de <i>Peribulbitermes dinghuensis</i> y se propone como sinónimo menor; la filogenia mitocondrial (COI, COII y 16S rRNA) situó a <i>Peribulbitermes</i> como sinónimo de <i>Ahmaditermes</i>, transfiriendo sus especies a <i>Ahmaditermes dinghuensis</i> y <i>Ahmaditermes parafulvus</i>.",
+     "src": [
+      "S1852"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1852",
+   "citation": "Ke, Y., Ye, F. & Li, Z. 2024. Revision of the Chinese termite genus Peribulbitermes (Blattodea, Isoptera, Termitidae): A new synonym of Ahmaditermes. Zoologischer Anzeiger 313: 245–254.",
+   "url": "https://doi.org/10.1016/j.jcz.2024.10.005"
+  }
+ ]
+}

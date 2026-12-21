@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革与南印度标本记录",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "对 2-苯氧乙醇的循迹行为",
+   "heading_en": "Trail-following behavior toward 2-phenoxyethanol",
+   "heading_es": "Comportamiento de seguimiento de rastro hacia 2-fenoxietanol",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kaur 等（2018）研究，在印度本地治里东北部最丰富的暗头地白蚁（<i>Hypotermes obscuriceps</i>）室内循迹实验中，0.0005%–0.1% 全部 5 个浓度的 2-苯氧乙醇（2-PE）轨迹均能成功吸引白蚁，且在前 60 分钟内未显现毒性。",
+     "text_en": "According to the abstract of Kaur et al. (2018), controlled laboratory trail-following assays with <i>Hypotermes obscuriceps</i>—the most abundant termite in northeastern Puducherry, India—showed that all five tested concentrations of 2-phenoxyethanol (0.0005–0.1%) attracted termites with no toxicity observed during the first 60 minutes.",
+     "text_es": "Según el resumen de Kaur et al. (2018), los ensayos de seguimiento de rastro en laboratorio con <i>Hypotermes obscuriceps</i>—la especie más abundante en el noreste de Puducherry, India—mostraron que las cinco concentraciones de 2-fenoxietanol (0.0005–0.1%) atrajeron a las termitas sin toxicidad durante los primeros 60 minutos.",
+     "src": [
+      "S1804"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0735",
    "citation": "Bose, G. 1984. Termite fauna of southern India. Records of the Zoological Survey of India, Occasional Paper No. 49: 1–270.",
    "url": "https://archive.org/details/dli.zoological.occpapers.049"
+  },
+  {
+   "id": "S1804",
+   "citation": "Kaur, G., Gajalakshmi, A. S. & Abbasi, S. A. 2018. Lab studies on trail following behavior of the termite Hypotermes obscuriceps towards 2-Phenoxyethanol. International Journal of Entomological Research 6(2).",
+   "url": "https://doi.org/10.33687/entomol.006.02.2315"
   }
  ]
 }

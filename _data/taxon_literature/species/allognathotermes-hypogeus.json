@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "模式产地与地下巢习性",
+   "heading_en": "Type locality and subterranean habit",
+   "heading_es": "Localidad tipo y hábito subterráneo",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1914）研究，地下异颚白蚁（<i>Allognathotermes hypogeus</i>）为异颚白蚁属（<i>Allognathotermes</i>）模式种，模式产地为法属几内亚卡库利马（Kakoulima）；作者在石块下方的蚁道中采得 3 头兵蚁和少数工蚁，据此推断本种筑有地下巢。",
+     "text_en": "According to Silvestri (1914), <i>Allognathotermes hypogeus</i> (type species of <i>Allognathotermes</i>) has its type locality at Kakoulima, French Guinea; Silvestri found 3 soldiers and a few workers in galleries beneath stones, indicating a subterranean nesting habit.",
+     "text_es": "Según Silvestri (1914), <i>Allognathotermes hypogeus</i> (especie tipo de <i>Allognathotermes</i>) tiene su localidad tipo en Kakoulima, Guinea Francesa; Silvestri encontró 3 soldados y unas pocas obreras en galerías bajo piedras, lo que indica un hábito de nidificación subterráneo.",
+     "src": [
+      "S0534"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0534",
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di zoologia generale e agraria della R. Scuola superiore d'agricoltura in Portici 9: 3–146.",
+   "url": "https://archive.org/details/bollettinodellab9191415rscufo"
+  }
+ ]
+}

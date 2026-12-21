@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "腹板腺与后腹板腺",
@@ -60,7 +60,7 @@
    "heading_es": "Descripción original y medidas",
    "paragraphs": [
     {
-     "text": "根据 Hill（1921）研究，维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）依据 F. E. Wilson 于 1 月 1 日在澳大利亚维多利亚州比肯斯菲尔德（Beaconsfield）朽木中采得的一个小型蚁群（含卵、幼蚁、若蚁、成熟及未成熟有翅成虫、3 头兵蚁及蚁后）描述。有翅成虫触角 16 节，前胸背板长 0.50 mm、宽 0.80 mm，连翅长 11.0 mm，去翅长 6.5 mm，前翅长 9.00 mm、宽 2.82 mm，后翅长 8.50 mm、宽 2.82 mm，胫距式 3:3:2，尾须 3 节（长 0.282 mm）。",
+     "text": "根据 Hill（1921）研究，维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）依据 F. E. Wilson 于 1 月 1 日在澳大利亚维多利亚州比肯斯菲尔德（Beaconsfield）朽木中采得的一个小型蚁群（含卵、幼蚁、若蚁、成熟及未成熟有翅成虫、3 头兵蚁及蚁后）描述。有翅成虫触角 16 节，前胸背板长 0.50 mm、宽 0.80 mm，连翅长 11.0 mm，去翅长 6.5 mm，前翅长 9.00 mm、宽 2.82 mm，后翅长 8.50 mm、宽 2.82 mm，端距式 3:3:2，尾须 3 节（长 0.282 mm）。",
      "text_en": "According to Hill (1921), <i>Stolotermes victoriensis</i> was described from a small colony containing eggs, larvae, nymphs, mature and immature alates, 3 soldiers, and a queen, taken in a rotten log on January 1 at Beaconsfield, Victoria, Australia (F. E. Wilson). Imagoes had 16-jointed antennae, pronotum 0.50 mm long by 0.80 mm wide, length with wings 11.0 mm and without wings 6.5 mm, forewing 9.00 × 2.82 mm, hindwing 8.50 × 2.82 mm, tibial spines 3:3:2, and 3-jointed cerci (0.282 mm).",
      "text_es": "Según Hill (1921), <i>Stolotermes victoriensis</i> se describió a partir de una pequeña colonia con huevos, larvas, ninfas, alados maduros e inmaduros, 3 soldados y una reina, hallada en un tronco podrido el 1 de enero en Beaconsfield, Victoria, Australia (F. E. Wilson). Los alados presentaban antenas de 16 artejos, pronoto de 0.50 mm de largo por 0.80 mm de ancho, longitud con alas de 11.0 mm y sin alas de 6.5 mm, ala anterior de 9.00 × 2.82 mm, ala posterior de 8.50 × 2.82 mm, espinas tibiales 3:3:2 y cercos de 3 artejos (0.282 mm).",
      "src": [
@@ -68,7 +68,7 @@
      ]
     },
     {
-     "text": "根据 Hill（1921）研究，模式蚁群中 3 头兵蚁的全长分别为 7.00、8.50 与 9.50 mm，头宽分别为 1.41、1.73 与 1.83 mm；其中较大的 2 头兵蚁具着色素复眼及不同长度的翅芽，3 头兵蚁均具腹刺。与近缘的棕角胄白蚁（<i>Stolotermes brunneicornis</i>）相比，维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）有翅成虫头部无明显中缝，两眼间无拟单眼状中斑，触角特征不同，且连翅总长短 2 mm。",
+     "text": "根据 Hill（1921）研究，模式蚁群中 3 头兵蚁的全长分别为 7.00、8.50 与 9.50 mm，头宽分别为 1.41、1.73 与 1.83 mm；其中较大的 2 头兵蚁具着色素复眼及不同长度的翅芽，3 头兵蚁均具刺突。与近缘的棕角胄白蚁（<i>Stolotermes brunneicornis</i>）相比，维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）有翅成虫头部无明显中缝，两眼间无拟单眼状中斑，触角特征不同，且连翅总长短 2 mm。",
      "text_en": "According to Hill (1921), the 3 soldiers found in the type colony of <i>Stolotermes victoriensis</i> measured 7.00, 8.50, and 9.50 mm in total length, with head widths of 1.41, 1.73, and 1.83 mm; the two larger soldiers possessed pigmented eyes and wing rudiments, and all three bore styli. It differs from <i>Stolotermes brunneicornis</i> in lacking an evident median head suture and a median false ocellus-like spot between the eyes, in its antennal structure, and in being 2 mm shorter with wings.",
      "text_es": "Según Hill (1921), los 3 soldados hallados en la colonia tipo de <i>Stolotermes victoriensis</i> midieron 7.00, 8.50 y 9.50 mm de longitud total, con anchos cefálicos de 1.41, 1.73 y 1.83 mm; los dos mayores presentaban ojos pigmentados y esbozos alares, y los tres tenían estilos. Difiere de <i>Stolotermes brunneicornis</i> por carecer de sutura cefálica media evidente y de mancha media oceloide entre los ojos, por sus antenas distintas y por ser 2 mm más corto con alas.",
      "src": [
@@ -106,6 +106,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "螺旋毛鞭毛虫系统型与齿白蚁科的水平转移关联",
+   "heading_en": "Spirotrichosomid phylotypes and horizontal-transfer link to Serritermitidae",
+   "heading_es": "Filotipos espirotricosómidos y vínculo de transferencia horizontal con Serritermitidae",
+   "paragraphs": [
+    {
+     "text": "根据 Radek 等（2023）研究，维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）肠道内此前获得的 3 个螺旋毛鞭毛虫科（Spirotrichosomidae）系统型（大型类 <i>Spirotrichosoma</i> 的 SvUL，以及两个小型类 <i>Leptospironympha</i> 的 SvUM、SvUS）彼此序列差异小于 3%，提示其可能同属一属；在 SSU rRNA 系统发育树上，这组系统型与齿白蚁科（<i>Serritermitidae</i>）独有的 <i>Heliconympha</i> 属构成高支持度姊妹群，为 <i>Heliconympha</i> 由祖先胄白蚁属（<i>Stolotermes</i>）宿主水平转移至齿白蚁科提供了有力证据。",
+     "text_en": "According to Radek et al. (2023), three previously sequenced spirotrichosomid phylotypes from <i>Stolotermes victoriensis</i> (the large <i>Spirotrichosoma</i>-like SvUL and two smaller <i>Leptospironympha</i>-like SvUM and SvUS) show <3% sequence dissimilarity, suggesting they belong to the same genus. In SSU rRNA phylogenies, this cluster forms a strongly supported sister group to <i>Heliconympha</i> (exclusive to Serritermitidae), providing strong support for horizontal transfer of flagellates from an ancestral <i>Stolotermes</i> host to Serritermitidae.",
+     "text_es": "Según Radek et al. (2023), tres filotipos espirotricosómidos previamente secuenciados de <i>Stolotermes victoriensis</i> (SvUL grande similar a <i>Spirotrichosoma</i> y los más pequeños SvUM y SvUS similares a <i>Leptospironympha</i>) muestran <3 % de disimilitud de secuencia, lo que sugiere que pertenecen al mismo género. En las filogenias de ARNr SSU, este grupo forma un clado hermano fuertemente respaldado de <i>Heliconympha</i> (exclusivo de Serritermitidae), respaldando una transferencia horizontal desde un hospedador ancestral de <i>Stolotermes</i> hacia Serritermitidae.",
+     "src": [
+      "S0320"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "胄白蚁科肠道原生生物体表外共生细菌 Endomicrobium 的发现（据摘要）",
+   "heading_en": "Discovery of ectosymbiotic Endomicrobium lineages on gut protists of stolotermitid termites (from abstract)",
+   "heading_es": "Descubrimiento de linajes ectosimbióticos de Endomicrobium en protistas intestinales de Stolotermitidae (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Izawa 等（2017）研究，在维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）肠道螺旋毛滴虫类原生生物（spirotrichosomid protists）表面首次发现了刚毛状的 <i>Endomicrobium</i> 外共生菌（透射电镜显示可能通过菌体顶端突起附着于原生生物表面）。在亚当森洞白蚁（<i>Porotermes adamsoni</i>）肠道原生生物 <i>Trichonympha magna</i> 表面亦检测到 16S rRNA 序列一致性达 98.9% 的同类外共生菌，据此提议新候选种 ‘<i>Candidatus Endomicrobium superficiale</i>’；<i>Trichonympha magna</i> 同时还携带有另一支一致性为 93.5%–94.2% 的外共生谱系，且系统发育分析表明外共生谱系由自由生活谱系多次独立演化而来。",
+     "text_en": "According to the abstract of Izawa et al. (2017), bristle-like ectosymbiotic <i>Endomicrobium</i> cells were discovered attached to the surface of spirotrichosomid protists in the gut of <i>Stolotermes victoriensis</i>. A phylotype sharing 98.9% 16S rRNA identity was also found on <i>Trichonympha magna</i> in <i>Porotermes adamsoni</i>, leading to the proposed name ‘<i>Candidatus Endomicrobium superficiale</i>’. <i>Trichonympha magna</i> simultaneously harbored a second ectosymbiont (93.5–94.2% identity), and phylogenetic analysis indicated multiple independent origins from free-living lineages.",
+     "text_es": "Según el resumen de Izawa et al. (2017), se descubrieron células ectosimbióticas de <i>Endomicrobium</i> adheridas a protistas spirotrichosómidos en el intestino de <i>Stolotermes victoriensis</i>, así como un filotipo con 98,9% de identidad 16S rRNA en <i>Trichonympha magna</i> de <i>Porotermes adamsoni</i>, propuesto como ‘<i>Candidatus Endomicrobium superficiale</i>’.",
+     "src": [
+      "S1632"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -132,6 +162,16 @@
    "id": "S0881",
    "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
    "url": "https://archive.org/details/relationsrelictno11emer"
+  },
+  {
+   "id": "S0320",
+   "citation": "Radek, R.; Platt, K.; Öztas, D.; Šobotník, J.; Sillam-Dussès, D.; Hanus, R.; Brune, A. 2023. New insights into the coevolutionary history of termites and their gut flagellates: Description of Retractinympha glossotermitis gen. nov. sp. nov. (Retractinymphidae fam. nov.). Frontiers in Ecology and Evolution 11: 1111484.",
+   "url": "https://doi.org/10.3389/fevo.2023.1111484"
+  },
+  {
+   "id": "S1632",
+   "citation": "Izawa, K., Kuwahara, H., Sugaya, K., Lo, N. C., Ohkuma, M. & Hongoh, Y. 2017. Discovery of ectosymbiotic Endomicrobium lineages associated with protists in the gut of stolotermitid termites. Environmental Microbiology Reports.",
+   "url": "https://doi.org/10.1111/1758-2229.12549"
   }
  ]
 }

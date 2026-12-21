@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "摩鹿加群岛记录与形态",
+   "heading_en": "Moluccas record and morphology",
+   "heading_es": "Registro de las Molucas y morfología",
+   "paragraphs": [
+    {
+     "text": "根据 Oshima（1914）研究，遥远锯白蚁（<i>Microcerotermes distans</i>）在摩鹿加群岛安汶岛（Ambon, Moluccas）有分布记录，由 Ryozo Kanehira 采集。其兵蚁体长 5.50–6.00 mm，头壳圆柱形且扁平、前端截形，具位于额后方的小而明显的囟，上颚军刀状且咀嚼缘呈不规则锯齿状，触角 13 节且第 2 节为第 3 节长度的两倍，胫节末端具 3 枚端距；工蚁体长 4.10–4.50 mm，头壳圆形，后唇基明显隆起，触角 13 节且第 2 节长于第 3 节。",
+     "text_en": "According to Oshima (1914), <i>Microcerotermes distans</i> was recorded from Ambon, Moluccas, collected by Ryozo Kanehira. Soldiers measure 5.50–6.00 mm in body length, with a cylindrical, flattened head capsule truncated anteriorly, a distinct minute fontanelle just behind the forehead, sabre-shaped mandibles with irregularly serrated masticating edges, 13-segmented antennae (segment II twice as long as III), and three apical tibial spurs. Workers measure 4.10–4.50 mm, with a round head capsule, markedly swollen postclypeus, and 13-segmented antennae (segment II longer than III).",
+     "text_es": "Según Oshima (1914), <i>Microcerotermes distans</i> fue registrada en Ambon, islas Molucas, recolectada por Ryozo Kanehira. Los soldados miden 5,50–6,00 mm de longitud corporal, con cápsula cefálica cilíndrica y aplanada truncada anteriormente, fontanela diminuta pero bien definida justo detrás de la frente, mandíbulas en forma de sable con borde masticador irregularmente aserrado, antenas de 13 segmentos (el II dos veces más largo que el III) y tres espolones apicales en la tibia. Los obreros miden 4,10–4,50 mm, con cabeza redondeada, posclípeo muy hinchado y antenas de 13 segmentos (el II más largo que el III).",
+     "src": [
+      "S0570"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0570",
+   "citation": "Oshima, M. 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8(3): 553–585.",
+   "url": "https://archive.org/details/7f02466962815204bec5ec56726fbd112624129d"
+  }
+ ]
+}

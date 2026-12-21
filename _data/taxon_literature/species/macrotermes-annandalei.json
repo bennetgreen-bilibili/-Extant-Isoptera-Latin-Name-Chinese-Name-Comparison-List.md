@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "蚁巢的外形",
@@ -76,12 +76,72 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道拟杆菌门 β-葡萄糖苷酶基因资源",
+   "heading_en": "Bacteroidetes β-glucosidase genes in the gut microbiota",
+   "heading_es": "Genes de β-glucosidasa de Bacteroidetes en la microbiota intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zhang 等（2014）研究，对培菌白蚁土垄大白蚁（<i>Macrotermes annandalei</i>）宏基因组文库功能筛选获得的 12 个 β-葡萄糖苷酶活性 fosmid 克隆拼装出 10 条含假定 β-葡萄糖苷酶基因（bgl1–10）的叠连群，全部归入拟杆菌门（Bacteroidetes）并近缘于 <i>Bacteroides</i> 或 <i>Dysgonomonas</i>，其中 6 个基因预测具信号肽；454 焦磷酸测序亦证实拟杆菌门是该种最占优势的肠道菌门。已成功表达纯化的 bgl5、bgl7 与 bgl9 最适温度和 pH 均与宿主肠道环境相近。",
+     "text_en": "According to the abstract of Zhang et al. (2014), sequencing 12 fosmid clones with β-glucosidase activity from a metagenomic library of <i>Macrotermes annandalei</i> yielded 10 contigs carrying putative β-glucosidase genes (bgl1–10), all binned to Bacteroidetes (close to <i>Bacteroides</i> or <i>Dysgonomonas</i>), with six predicted to contain signal peptides. 454 pyrosequencing confirmed Bacteroidetes as the most dominant gut phylum, and three expressed enzymes (bgl5, bgl7, and bgl9) showed temperature and pH optima closely matching the host gut environment.",
+     "text_es": "Según el resumen de Zhang et al. (2014), la secuenciación de 12 clones fósmidos con actividad β-glucosidasa del metagenoma de <i>Macrotermes annandalei</i> generó 10 cóntigos con genes bgl1–10, todos asignados a Bacteroidetes (próximos a <i>Bacteroides</i> o <i>Dysgonomonas</i>), seis de ellos con péptido señal predicho. La pirosecuenciación 454 confirmó a Bacteroidetes como el filo dominante y tres enzimas expresadas (bgl5, bgl7 y bgl9) mostraron óptimos acordes al intestino hospedador.",
+     "src": [
+      "S1067"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菌圃防御：掩埋行为与共生抑菌微生物",
+   "heading_en": "Garden defense: burying behavior and antifungal microbes",
+   "heading_es": "Defensa del jardín: enterramiento y microbios antifúngicos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Yang 等（2025）研究，缺乏土垄大白蚁（<i>Macrotermes annandalei</i>）守护的菌圃会迅速被杂菌定殖，初期以机会性的曲霉属与木霉属霉菌为主，随后被协同进化的炭角菌属（<i>Xylaria</i>）取代。土垄大白蚁（<i>Macrotermes annandalei</i>）在鸡枞菌属（<i>Termitomyces</i>）存在时会增强对杂菌的掩埋防御行为，其中对曲霉属和木霉属最强，暗示炭角菌属可在一定程度上逃避该防御；此外，从共生环境分离的芽孢杆菌属、伯克霍尔德菌属细菌及 21 株真菌均具有抗真菌特性。",
+     "text_en": "According to the abstract of Yang et al. (2025), fungus gardens without <i>Macrotermes annandalei</i> are rapidly colonized first by opportunistic <i>Aspergillus</i> and <i>Trichoderma</i> molds and later by coevolved <i>Xylaria</i>. Termite burying defense intensified in the presence of <i>Termitomyces</i>—strongest against <i>Aspergillus</i> and <i>Trichoderma</i>, suggesting partial evasion by <i>Xylaria</i>—while <i>Bacillus</i> and <i>Burkholderia</i> bacteria and 21 fungi isolated from the symbiotic environment showed antifungal properties.",
+     "text_es": "Según el resumen de Yang et al. (2025), los jardines sin <i>Macrotermes annandalei</i> son colonizados rápidamente por mohos <i>Aspergillus</i> y <i>Trichoderma</i> y luego por <i>Xylaria</i>. La conducta de enterramiento de las termitas aumentó en presencia de <i>Termitomyces</i>, siendo más intensa frente a <i>Aspergillus</i> y <i>Trichoderma</i>, y tanto bacterias (<i>Bacillus</i>, <i>Burkholderia</i>) como 21 hongos del entorno simbiótico mostraron actividad antifúngica.",
+     "src": [
+      "S1200"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化道形态与海藻糖酶分布",
+   "heading_en": "Gut morphology and trehalase distribution",
+   "heading_es": "Morfología intestinal y distribución de trehalasa",
+   "paragraphs": [
+    {
+     "text": "据摘要，Tatun 等（2017）比较了食木白蚁黄球白蚁（<i>Globitermes sulphureus</i>）、大锯白蚁（<i>Microcerotermes crassus</i>）、普拉巴瓢白蚁（<i>Bulbitermes prabhae</i>）与培菌白蚁土垄大白蚁（<i>Macrotermes annandalei</i>，大白蚁亚科 Macrotermitinae）的肠道形态与酶活分布。食木白蚁后肠具显著膨大的后肠囊，海藻糖酶活性在中肠最高；而土垄大白蚁（<i>Macrotermes annandalei</i>）消化道较简单呈管状、后肠囊极小，海藻糖酶活性在后肠最高。普拉巴瓢白蚁（<i>Bulbitermes prabhae</i>）与土垄大白蚁（<i>Macrotermes annandalei</i>）后肠均检出极高纤维素酶活性；井冈霉素在体内外均可抑制海藻糖酶活性并引起高死亡率。",
+     "text_en": "According to the abstract of Tatun et al. (2017), gut morphology and enzyme distribution were compared among three wood-feeding termites (<i>Globitermes sulphureus</i>, <i>Microcerotermes crassus</i>, and <i>Bulbitermes prabhae</i>) and the fungus-growing termite <i>Macrotermes annandalei</i> (Macrotermitinae). Wood-feeding species possessed a prominent hindgut paunch with highest trehalase activity in the midgut, whereas <i>Macrotermes annandalei</i> had a simpler tubular gut with a very small paunch and peak trehalase activity in the hindgut. High cellulase (endo-β-1,4-glucanase) activity occurred in the hindguts of <i>Bulbitermes prabhae</i> and <i>Macrotermes annandalei</i>, and validamycin suppressed trehalase activity in vitro and in vivo, causing high mortality.",
+     "text_es": "Según el resumen de Tatun et al. (2017), se compararon la morfología intestinal y la distribución enzimática entre tres termitas xilófagas (<i>Globitermes sulphureus</i>, <i>Microcerotermes crassus</i> y <i>Bulbitermes prabhae</i>) y la cultivadora de hongos <i>Macrotermes annandalei</i> (Macrotermitinae). Las especies xilófagas presentaron una panza prominente en el intestino posterior y mayor actividad de trehalasa en el intestino medio, mientras que <i>Macrotermes annandalei</i> mostró un intestino tubular más simple con panza muy pequeña y máxima actividad de trehalasa en el intestino posterior. La validamicina inhibió la trehalasa in vitro e in vivo, provocando alta mortalidad.",
+     "src": [
+      "S1735"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1067",
+   "citation": "Zhang, M., Liu, N., Qian, C., Wang, Q., Wang, Q., Long, Y., Huang, Y., & Zhou, Z. 2014. Phylogenetic and functional analysis of gut microbiota of a fungus-growing higher termite: Bacteroidetes from higher termites are a rich source of β-glucosidase genes. Microbial Ecology.",
+   "url": "https://doi.org/10.1007/s00248-014-0388-3"
+  },
+  {
+   "id": "S1200",
+   "citation": "Yang, E.-F., Bodawatta, K. H., Tibpromma, S., Samarakoon, M., Rapior, S., Chiu, C.-I., Han, L. & Feng, J. 2025. Host and microbial defenses against fungal invaders in a fungus-farming termite. Insect Science.",
+   "url": "https://doi.org/10.1111/1744-7917.70207"
+  },
+  {
+   "id": "S1735",
+   "citation": "Tatun, N., Sawatnathi, C., Tansay, S., & Tungjitwitayakul, J. 2017. Comparison of gut morphology and distribution of trehalase activity in the gut of wood-feeding and fungus-growing termites (Isoptera: Termitidae). European Journal of Entomology 114: 486–494.",
+   "url": "https://doi.org/10.14411/eje.2017.065"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "兵蚁上颚的分组位置",
@@ -30,6 +30,21 @@
      "text_es": "Según el estudio de Oliveira et al. (2026) en la depresión de Surumu, en el noreste de Roraima, en un ecotono sabana–caatinga, los transectos en Plinthosols y Acrisols registraron 16 especies o morfoespecies de 8 géneros y 2 familias, con predominio de Termitidae; <i>Amitermes excellens</i> no fue numéricamente dominante, pero fue el principal constructor de los grandes montículos cónicos y en forma de catedral que estructuran el paisaje; los montículos difieren notablemente de los suelos adyacentes en sus propiedades físicas y químicas, con incorporación selectiva de partículas finas y enriquecimiento en bases, nitrógeno y materia orgánica; la densidad de montículos fue mayor en Plinthosols mal drenados, mientras que los montículos más grandes y antiguos se presentaron en Acrisols mejor drenados, y los autores estimaron tasas de bioturbación de 47.5–85.3 mm por mil años a lo largo de la toposecuencia."
     }
    ]
+  },
+  {
+   "heading": "地下水埋深与降雨对蚁丘分布的交互影响",
+   "heading_en": "Groundwater–rainfall interaction shaping mound abundance",
+   "heading_es": "Interacción entre agua subterránea y precipitación en la abundancia de montículos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Pequeno（2026）研究，优秀弓白蚁（<i>Amitermes excellens</i>）在亚马孙北部 Lavrado 稀树草原建造高达 4 m 的蚁丘；作者借助 Google Street View 沿约 795 km 路网远程调查 131 个样点后发现，砂质土壤及原住民领地内蚁丘丰度更高，但随火灾频率和归一化植被指数（NDVI）升高而降低；控制其他因素后存在气候—地下水交互作用：在较深地下水位处蚁丘丰度随年降雨量增加而上升，而在浅地下水位（&lt; 5 m）处无论降雨量如何均维持低水平，表明浅层地下水并未为其提供干旱条件下的水文避难所。",
+     "text_en": "According to the abstract of Pequeno (2026), remote surveys via Google Street View across 131 sites along ~795 km of road network in the Lavrado savanna of northern Amazonia showed that mounds of <i>Amitermes excellens</i> (reaching up to 4 m tall) were more abundant on sandier soils and inside Indigenous lands, but declined with fire frequency and NDVI; a climate–groundwater interaction revealed that mound abundance increased with annual rainfall over deeper water tables yet remained consistently low over shallow water tables (&lt; 5 m) regardless of rainfall, showing shallow groundwater did not act as a hydrological refuge.",
+     "text_es": "Según el resumen de Pequeno (2026), los muestreos remotos mediante Google Street View en 131 sitios a lo largo de ~795 km de carreteras en la sabana Lavrado del norte de la Amazonia indicaron que los montículos de <i>Amitermes excellens</i> (de hasta 4 m de altura) eran más abundantes en suelos más arenosos y en tierras indígenas, pero disminuían con la frecuencia de incendios y el NDVI; una interacción clima–agua subterránea mostró que la abundancia aumentaba con la precipitación anual sobre niveles freáticos profundos, pero se mantenía baja sobre niveles freáticos someros (&lt; 5 m) con independencia de la lluvia.",
+     "src": [
+      "S1273"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0440",
    "citation": "Oliveira, M. N. de; do Vale Junior, J. F.; Candido, H. G.; Acioli, A. N. S.; Matos, M. G.; Schaefer, C. E. G. R. 2026. Pedogeomorphology of a Mound-building termite savanna in Roraima, Brazilian Amazonia. Revista Brasileira de Geomorfologia 27(3).",
    "doi": "10.20502/rbg.v27i3.2823"
+  },
+  {
+   "id": "S1273",
+   "citation": "Pequeno, P. A. L. 2026. Groundwater Changes the Climate Niche of an Amazonian Mound‐Building Termite. Ecohydrology.",
+   "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/eco.70175"
   }
  ]
 }

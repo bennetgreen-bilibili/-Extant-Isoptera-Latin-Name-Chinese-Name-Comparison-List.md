@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "现行科位与兵蚁特征",
@@ -239,8 +239,8 @@
    "paragraphs": [
     {
      "text": "乳白蚁属（Coptotermes）含危害种类最多，为 28 种，其次为土白蚁属（Odontotermes）16 种、锯白蚁属 15 种、散白蚁属（Reticulitermes）11 种、异白蚁属（Heterotermes）10 种；《白蚁学》认为把整个乳白蚁属列为检疫危险对象并不妥当，因为筑分离型巢的高等白蚁不具入侵性，热带生活的须白蚁属（Hospitalitermes）与象白蚁属（Nasutitermes）在青岛、大连等地无法存活。",
-     "text_en": "Coptotermes holds the largest number of pest species, 28, followed by Odontotermes with 16, 锯白蚁属 with 15, Reticulitermes with 11 and Heterotermes with 10; Cheng and Yang (2014) argues that treating the whole genus as a quarantine hazard is not justified, since higher termites that build separate nests are not invasive and tropical Hospitalitermes and Nasutitermes cannot survive at Qingdao or Dalian.",
-     "text_es": "Coptotermes concentra el mayor número de especies dañinas, 28, seguido de Odontotermes con 16, 锯白蚁属 con 15, Reticulitermes con 11 y Heterotermes con 10; Cheng y Yang (2014) sostiene que no es correcto declarar peligroso todo el género, pues las termitas superiores de nido separado no son invasoras y las tropicales Hospitalitermes y Nasutitermes no sobreviven en Qingdao ni en Dalian.",
+     "text_en": "Coptotermes holds the largest number of pest species, 28, followed by Odontotermes with 16, <i>Microcerotermes</i> with 15, Reticulitermes with 11 and Heterotermes with 10; Cheng and Yang (2014) argues that treating the whole genus as a quarantine hazard is not justified, since higher termites that build separate nests are not invasive and tropical Hospitalitermes and Nasutitermes cannot survive at Qingdao or Dalian.",
+     "text_es": "Coptotermes concentra el mayor número de especies dañinas, 28, seguido de Odontotermes con 16, <i>Microcerotermes</i> con 15, Reticulitermes con 11 y Heterotermes con 10; Cheng y Yang (2014) sostiene que no es correcto declarar peligroso todo el género, pues las termitas superiores de nido separado no son invasoras y las tropicales Hospitalitermes y Nasutitermes no sobreviven en Qingdao ni en Dalian.",
      "src": [
       "S0001"
      ]
@@ -262,8 +262,8 @@
     },
     {
      "text": "诱杀包由杀白蚁剂氟虫胺或氟虫腈与饵料甘蔗渣粉或大叶桉树皮混配、纸袋包装而成，每包 20 g，纵横每隔 2 m 投放一包，投放时用干草或土覆盖。诱杀管由带孔塑料管与纸质饵剂组成，可按白蚁上树情况、取食点与取食痕迹选点埋设，每亩埋 10~20 只。地下型饵剂装置所用药物均为几丁质合成抑制剂，对乳白蚁属与散白蚁属效果较好，对黑翅土白蚁无效。",
-     "text_en": "On baiting practice, Cheng and Yang (2014) describes bait packets that mix the termiticide sulfluramid or fipronil with bagasse powder or large-leaved eucalyptus bark in paper sachets of 20 g each, laid every 2 m in both directions and covered with dry grass or soil; bait tubes combine a perforated plastic tube with paper bait and are buried at 10–20 per mu where termites climb trees or leave feeding marks; underground bait stations use chitin-synthesis inhibitors, which work well against Coptotermes and Reticulitermes but fail against 黑翅土白蚁.",
-     "text_es": "Sobre el uso de cebos, Cheng y Yang (2014) describe sobres que mezclan el termiticida sulfluramida o fipronil con bagazo o corteza de eucalipto de hoja grande en bolsas de papel de 20 g, colocados cada 2 m en ambas direcciones y cubiertos de hierba seca o tierra; los tubos cebo combinan un tubo plástico perforado con cebo de papel y se entierran a razón de 10–20 por mu donde las termitas trepan o dejan marcas de alimentación; las estaciones subterráneas emplean inhibidores de la síntesis de quitina, eficaces contra Coptotermes y Reticulitermes pero no contra 黑翅土白蚁.",
+     "text_en": "On baiting practice, Cheng and Yang (2014) describes bait packets that mix the termiticide sulfluramid or fipronil with bagasse powder or large-leaved eucalyptus bark in paper sachets of 20 g each, laid every 2 m in both directions and covered with dry grass or soil; bait tubes combine a perforated plastic tube with paper bait and are buried at 10–20 per mu where termites climb trees or leave feeding marks; underground bait stations use chitin-synthesis inhibitors, which work well against Coptotermes and Reticulitermes but fail against <i>Odontotermes formosanus</i>.",
+     "text_es": "Sobre el uso de cebos, Cheng y Yang (2014) describe sobres que mezclan el termiticida sulfluramida o fipronil con bagazo o corteza de eucalipto de hoja grande en bolsas de papel de 20 g, colocados cada 2 m en ambas direcciones y cubiertos de hierba seca o tierra; los tubos cebo combinan un tubo plástico perforado con cebo de papel y se entierran a razón de 10–20 por mu donde las termitas trepan o dejan marcas de alimentación; las estaciones subterráneas emplean inhibidores de la síntesis de quitina, eficaces contra Coptotermes y Reticulitermes pero no contra <i>Odontotermes formosanus</i>.",
      "src": [
       "S0001"
      ]
@@ -337,6 +337,149 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "配对尾随行进中的领导者—跟随者协调机制",
+   "heading_en": "Leader–follower coordination in mating tandem runs",
+   "heading_es": "Coordinación líder-seguidor en las carreras en tándem",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mizumoto 等（2021）研究，尽管格斯特乳白蚁（<i>Coptotermes gestroi</i>）雌虫分泌的信息素少于台湾乳白蚁（<i>Coptotermes formosanus</i>），两个乳白蚁属（<i>Coptotermes</i>）物种均能形成稳定的尾随对。种间配对中，格斯特乳白蚁（<i>Coptotermes gestroi</i>）雄虫能稳定跟随两种雌虫，而台湾乳白蚁（<i>Coptotermes formosanus</i>）雄虫则拒绝格斯特乳白蚁雌虫；信息论分析仅在稳定尾随对中检测到由雌至雄的信息流，揭示了集体运动协调中的隐蔽种间机制差异。",
+     "text_en": "According to the abstract of Mizumoto et al. (2021), although <i>Coptotermes gestroi</i> females produce less pheromone than <i>Coptotermes formosanus</i>, both species achieve stable tandem runs through distinct leader–follower adaptations. Heterospecific tandems were stable with <i>Coptotermes gestroi</i> males (able to follow low pheromone amounts) but not with <i>Coptotermes formosanus</i> males, and information-theoretic analysis detected female-to-male information flow only in stable pairs.",
+     "text_es": "Según el resumen de Mizumoto et al. (2021), aunque las hembras de <i>Coptotermes gestroi</i> producen menos feromona que las de <i>Coptotermes formosanus</i>, ambas especies forman tándems estables. Los tándems interespecíficos fueron estables solo con machos de <i>Coptotermes gestroi</i>, y el análisis de teoría de la información detectó flujo de información hembra-macho únicamente en parejas estables.",
+     "src": [
+      "S1096"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巴西中部桉树人工林调查",
+   "heading_en": "Survey in a central Brazilian eucalypt plantation",
+   "heading_es": "Prospección en una plantación de eucalipto en Brasil central",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Calderon 和 Constantino（2007）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年已将乳白蚁属 <i>Coptotermes</i> 移入异白蚁科 <i>Heterotermitidae</i>），对巴西米纳斯吉拉斯州布里蒂斯一处桉属人工林 12 条样线的调查共记录 28 种白蚁，而在检视的 1,600 株新伐树木中仅 3 株（0.2%）心材遭受乳白蚁属（<i>Coptotermes</i>）危害。",
+     "text_en": "According to the abstract of Calderon and Constantino (2007) (then using the broad <i>Rhinotermitidae</i> prior to the 2024 transfer of <i>Coptotermes</i> to <i>Heterotermitidae</i>), manual sampling along 12 transects in a eucalypt plantation in Buritis, Minas Gerais, Brazil recorded 28 termite species, yet only three of 1,600 recently cut trees (0.2%) showed heartwood damage caused by <i>Coptotermes</i> sp.",
+     "text_es": "Según el resumen de Calderon y Constantino (2007) (bajo el concepto amplio de <i>Rhinotermitidae</i> previo al traslado de <i>Coptotermes</i> a <i>Heterotermitidae</i> en 2024), el muestreo de 12 transectos en una plantación de eucalipto en Buritis, Minas Gerais, Brasil, registró 28 especies de termitas, pero solo tres de 1,600 árboles recién cortados (0.2%) presentaron daño en el duramen causado por <i>Coptotermes</i> sp.",
+     "src": [
+      "S1132"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道淀粉降解菌与柳桉／红梅兰迪人工林危害",
+   "heading_en": "Amylolytic gut bacteria and red meranti plantation attacks",
+   "heading_es": "Bacterias amilolíticas intestinales y ataques en plantaciones de meranti rojo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mulyani 等（2018）研究，分离自乳白蚁属（<i>Coptotermes</i>）肠道的 4 株纤维素降解菌（BSR 2、BSR 3、BSR 8、BSR 9）均具淀粉酶分泌能力，其中未鉴定菌株 BSR 2 活性最高（2.59 ± 0.13 U/mg，最适 pH 7.0、最适温度 40 °C）；16S rRNA 测序将 BSR 3 鉴定为 <i>Pseudomonas alcaligenes</i>（相似度 94.29%），BSR 8 与 BSR 9 分别鉴定为 <i>Brevibacillus parabrevis</i>（92.48%）与 <i>Brevibacillus</i> sp.（95.91%）。",
+     "text_en": "According to the abstract of Mulyani et al. (2018), four cellulolytic bacterial isolates (BSR 2, BSR 3, BSR 8, and BSR 9) from the gut of <i>Coptotermes</i> sp. all exhibited amylolytic activity, with BSR 2 showing the highest activity (2.59 ± 0.13 U/mg; optimum pH 7.0, 40 °C). Based on 16S rRNA sequences, BSR 3 matched <i>Pseudomonas alcaligenes</i> (94.29%), BSR 8 matched <i>Brevibacillus parabrevis</i> (92.48%), and BSR 9 matched <i>Brevibacillus</i> sp. (95.91%).",
+     "text_es": "Según el resumen de Mulyani et al. (2018), cuatro aislados bacterianos celulolíticos del intestino de <i>Coptotermes</i> sp. (BSR 2, BSR 3, BSR 8 y BSR 9) presentaron actividad amilolítica, destacando BSR 2 (2,59 ± 0,13 U/mg; pH óptimo 7,0, 40 °C). Por 16S ARNr, BSR 3 se identificó como <i>Pseudomonas alcaligenes</i> (94,29%), BSR 8 como <i>Brevibacillus parabrevis</i> (92,48%) y BSR 9 como <i>Brevibacillus</i> sp. (95,91%).",
+     "src": [
+      "S1206"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Ngatiman 与 Fernandes（2017）研究，印度尼西亚加里曼丹 4 处红梅兰迪（<i>Shorea leprosula</i>）人工林均遭受乳白蚁属（<i>Coptotermes</i>）危害并致树木死亡：受害率与危害强度分别为 KHDTK Samboja（7.3%、4.7%）、KHDTK Sebulu（11.3%、8.2%）、Inhutani II（5.8%、5.3%）和 PT Suka Jaya Makmur（5.4%、4.8%），虫源来自邻近次生林或林间白蚁巢。",
+     "text_en": "According to the abstract of Ngatiman and Fernandes (2017), <i>Coptotermes</i> sp. attacks causing tree mortality were documented across four red meranti (<i>Shorea leprosula</i>) plantations in Kalimantan, Indonesia, with attack percentage and intensity of 7.3% and 4.7% (KHDTK Samboja), 11.3% and 8.2% (KHDTK Sebulu), 5.8% and 5.3% (Inhutani II), and 5.4% and 4.8% (PT Suka Jaya Makmur), originating from nests in bordering secondary forests or between plantations.",
+     "text_es": "Según el resumen de Ngatiman y Fernandes (2017), los ataques de <i>Coptotermes</i> sp. causaron mortalidad en cuatro plantaciones de meranti rojo (<i>Shorea leprosula</i>) en Kalimantan, Indonesia, con porcentajes e intensidades de 7,3% y 4,7% (Samboja), 11,3% y 8,2% (Sebulu), 5,8% y 5,3% (Inhutani II) y 5,4% y 4,8% (PT Suka Jaya Makmur).",
+     "src": [
+      "S1207"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "林木侵害格局",
+   "heading_en": "Timber tree attack patterns",
+   "heading_es": "Patrones de ataque en árboles maderables",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Fernandes 与 Ngatiman（2015）研究，在印度尼西亚东加里曼丹 KHDTK Sebulu 的龙脑香林中，乳白蚁属（<i>Coptotermes</i>）白蚁对红柳桉（<i>Shorea leprosula</i>）的侵害频率为 6.4%–30.5%，侵害强度为 4.7%–22.1%，且侵害格局呈扩散趋势并伴随建巢以形成巢群。",
+     "text_en": "According to the abstract of Fernandes and Ngatiman (2015), in KHDTK Sebulu, East Kalimantan, <i>Coptotermes</i> sp. attacked red meranti (<i>Shorea leprosula</i>) trees at a frequency of 6.4–30.5% and an intensity of 4.7–22.1%, with attack patterns tending to spread and followed by nest formation to establish colonies.",
+     "text_es": "Según el resumen de Fernandes y Ngatiman (2015), en KHDTK Sebulu, Kalimantan Oriental, <i>Coptotermes</i> sp. atacó árboles de <i>Shorea leprosula</i> con una frecuencia de 6,4–30,5 % y una intensidad de 4,7–22,1 %, mostrando patrones de ataque expansivos seguidos por la formación de nidos para originar colonias.",
+     "src": [
+      "S1230"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道纤维素降解细菌与植物提取物抑制",
+   "heading_en": "Gut cellulolytic bacteria and plant-extract inhibition",
+   "heading_es": "Bacterias celulolíticas intestinales e inhibición con extracto vegetal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Christy 等（2024）研究，从乳白蚁属（<i>Coptotermes</i>）未知种肠道分离出 3 株以纤维素为唯一碳源的降解细菌，经形态与生理特征鉴定为芽孢杆菌属（<i>Bacillus</i>）未定种、<i>Enterobacter</i> sp. 和 <i>Micrococcus</i> sp.，其中芽孢杆菌属菌株的羧甲基纤维素酶活性最高；体外试验表明 3 株菌均对印楝（<i>Azadirachta indica</i>）叶提取物敏感，非选择性生物测定亦显示该提取物具有杀白蚁潜力。",
+     "text_en": "According to the abstract of Christy et al. (2024), three cellulose-degrading bacterial isolates from the gut of an unidentified <i>Coptotermes</i> species were identified morphologically and physiologically as <i>Bacillus</i> sp., <i>Enterobacter</i> sp., and <i>Micrococcus</i> sp., with <i>Bacillus</i> sp. exhibiting the highest cellulolytic activity on CMC media; all three isolates were susceptible to neem (<i>Azadirachta indica</i>) leaf extract in vitro, and no-choice bioassays indicated termiticidal potential of the extract.",
+     "text_es": "Según el resumen de Christy et al. (2024), tres bacterias celulolíticas aisladas del intestino de una especie no determinada de <i>Coptotermes</i> se identificaron morfológica y fisiológicamente como <i>Bacillus</i> sp., <i>Enterobacter</i> sp. y <i>Micrococcus</i> sp., con la mayor actividad celulolítica en <i>Bacillus</i> sp.; las tres cepas fueron sensibles in vitro al extracto de hoja de nim (<i>Azadirachta indica</i>), cuyo potencial termiticida se evaluó además mediante bioensayos sin elección.",
+     "src": [
+      "S1288"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "麻疯树油对乳白蚁属物种的屏障与驱避作用",
+   "heading_en": "Barrier and repellent activity of Jatropha curcas oil",
+   "heading_es": "Actividad de barrera y repelencia del aceite de Jatropha curcas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Acda（2009）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将乳白蚁属移入异白蚁科 Heterotermitidae），在室内以麻疯树（<i>Jatropha curcas</i>）油处理砂土对乳白蚁属（<i>Coptotermes</i>）的 <i>Coptotermes vastator</i> 开展评估显示，该植物油具有拒食效应、降低筑道活动并提高死亡率，其毒性或驱避阈值高于此前针对台湾乳白蚁（<i>Coptotermes formosanus</i>）报道的其他天然化合物。",
+     "text_en": "According to the abstract of Acda (2009) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Coptotermes</i> to Heterotermitidae), laboratory evaluation of sand treated with physic nut (<i>Jatropha curcas</i>) oil against <i>Coptotermes vastator</i> demonstrated anti-feeding effects, reduced tunneling activity, and increased mortality, with toxicity and repellent thresholds higher than those reported for other natural compounds tested against <i>Coptotermes formosanus</i>.",
+     "text_es": "Según el resumen de Acda (2009) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Coptotermes</i> a Heterotermitidae en 2024), la evaluación en laboratorio de arena tratada con aceite de <i>Jatropha curcas</i> frente a <i>Coptotermes vastator</i> evidenció efectos antialimentarios, reducción en la construcción de túneles y mayor mortalidad, con umbrales de toxicidad y repelencia superiores a los reportados para otros compuestos naturales frente a <i>Coptotermes formosanus</i>.",
+     "src": [
+      "S1432"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "几丁质合成抑制剂诱饵的巢群人口学机制",
+   "heading_en": "Colony demography and CSI bait mode of action",
+   "heading_es": "Demografía colonial y mecanismo de acción de cebos CSI",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Chouvenc（2025）研究，以异白蚁科（<i>Heterotermitidae</i>）乳白蚁属（<i>Coptotermes</i>）为主要模式系统的综述阐明，自 1995 年商业化以来，几丁质合成抑制剂（CSI）诱饵通过慢速作用、同巢传递及依赖白蚁蜕皮生物学特性触发特征性的巢群人口学崩溃序列，从而在显著减少土壤农药投入的同时实现地下白蚁巢群根除。",
+     "text_en": "According to the abstract of Chouvenc (2025), a synthesis using <i>Coptotermes</i> (<i>Heterotermitidae</i>) as the primary model system explains how commercial chitin synthesis inhibitor (CSI) baits leverage colony demography, nestmate transfer, and molting biology to trigger a characteristic succession of collapse events, eliminating subterranean colonies while minimizing pesticide loads in soil.",
+     "text_es": "Según el resumen de Chouvenc (2025), una síntesis con <i>Coptotermes</i> (<i>Heterotermitidae</i>) como sistema modelo explica cómo los cebos inhibidores de la síntesis de quitina (CSI) aprovechan la demografía colonial, la transferencia entre compañeras y la muda para desencadenar el colapso y la eliminación colonial reduciendo la carga plaguicida en el suelo.",
+     "src": [
+      "S1454"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁巢核心微生物组与酸杆菌高通量分离",
+   "heading_en": "Core nest microbiome and high-throughput Acidobacteria isolation",
+   "heading_es": "Microbioma central del nido y aislamiento de Acidobacteria",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Oberpaul 等（2020）研究，对 3 种乳白蚁属（<i>Coptotermes</i>）白蚁及其巢材核心微生物组的分析显示，健康巢群菌群高度稳定，而在发生真菌感染的巢中链霉菌属与酸杆菌门等类群丰度显著变化。通过微孔板高通量培养成功分离出新的酸杆菌科菌株，包含可能代表 <i>Terracidiphilus</i> 与 <i>Acidobacterium</i> 新种的两株菌。",
+     "text_en": "According to the abstract of Oberpaul et al. (2020), core microbiomes of three <i>Coptotermes</i> species and their nest materials were highly stable in healthy colonies but shifted markedly during fungal infection (notably in <i>Streptomyces</i> and Acidobacteria). High-throughput microplate cultivation isolated novel Acidobacteriaceae, including two strains potentially representing new species of <i>Terracidiphilus</i> and <i>Acidobacterium</i>.",
+     "text_es": "Según el resumen de Oberpaul et al. (2020), el microbioma central de tres especies de <i>Coptotermes</i> y su material de nido permaneció estable en colonias sanas pero cambió significativamente durante infecciones fúngicas. El cultivo en microplacas aisló nuevas Acidobacteriaceae, incluidas dos cepas candidatas a nuevas especies en <i>Terracidiphilus</i> y <i>Acidobacterium</i>.",
+     "src": [
+      "S1511"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "靶向细胞色素 P450 的植物源杀白蚁化合物虚拟筛选（据摘要）",
+   "heading_en": "In silico screening of plant-derived compounds targeting cytochrome P450 (from abstract)",
+   "heading_es": "Cribado in silico de compuestos vegetales dirigidos al citocromo P450 (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mahanta 等（2026）研究，基于台湾乳白蚁（<i>Coptotermes formosanus</i>）细胞色素 P450 同源建模，对 28 种植物源活性化合物开展乳白蚁属（<i>Coptotermes</i>，原文献按广义口径标为鼻白蚁科，2024 年已置于异白蚁科 Heterotermitidae）靶标虚拟筛选。其中 27 种具良好理化与 ADMET 特征，分子对接显示大豆素（Glyceollin）、蓟苦素（Cnicin）、鹰嘴豆芽素 A（Biochanin A）、铁锈醇（Ferruginol）与 ent-贝壳杉-16-烯-19-酸结合力强，分子动力学模拟进一步支持大豆素对酶构象的稳定作用；生态风险预测提示对哺乳动物、鸟类与传粉昆虫风险总体较低，但对水生生物可能存在潜在敏感性。",
+     "text_en": "According to the abstract of Mahanta et al. (2026), an integrated in silico screen evaluated 28 plant-derived bioactive compounds against a homology model of cytochrome P450 from <i>Coptotermes formosanus</i> (titled under Rhinotermitidae sensu lato; placed in Heterotermitidae under the 2024 revision). Twenty-seven compounds showed favorable physicochemical and ADMET profiles, with Glyceollin, Cnicin, Biochanin A, Ferruginol, and ent-kaur-16-en-19-oic acid exhibiting strong binding in molecular docking, and molecular dynamics simulations supported stabilization of cytochrome P450 by Glyceollin. Predicted risks to mammals, birds, and pollinators were generally low, whereas potential sensitivity in aquatic organisms was noted.",
+     "text_es": "Según el resumen de Mahanta et al. (2026), se realizó un cribado in silico de 28 compuestos bioactivos vegetales frente a un modelo por homología del citocromo P450 de <i>Coptotermes formosanus</i> (citado bajo Rhinotermitidae sensu lato; ubicado en Heterotermitidae desde 2024). Veintisiete compuestos presentaron propiedades fisicoquímicas y ADMET favorables, destacando Glyceollin, Cnicin, Biochanin A, Ferruginol y ácido ent-kaur-16-en-19-oico en el acoplamiento molecular, con estabilización del enzima por Glyceollin en simulaciones dinámicas. El riesgo previsto para mamíferos, aves y polinizadores fue bajo, advirtiéndose sensibilidad potencial en organismos acuáticos.",
+     "src": [
+      "S1584"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -388,6 +531,56 @@
    "id": "S0761",
    "citation": "Snyder, T. E. 1925. New American termites, including a new subgenus (pp. 152–162); A new Rugitermes from Panama (pp. 197–200); New termites from the Solomon Islands and Santa Cruz Archipelago (pp. 395–407). Journal of the Washington Academy of Sciences 15.",
    "url": "https://archive.org/details/dli.ernet.534414"
+  },
+  {
+   "id": "S1096",
+   "citation": "Mizumoto, N., Lee, S. B., Valentini, G., Chouvenc, T. & Pratt, S. C. 2021. Coordination of movement via complementary interactions of leaders and followers in termite mating pairs. Proceedings of the Royal Society B: Biological Sciences.",
+   "url": "https://doi.org/10.1098/rspb.2021.0998"
+  },
+  {
+   "id": "S1132",
+   "citation": "Calderon, R. A. & Constantino, R. 2007. A survey of the termite fauna (Isoptera) of an eucalypt plantation in central Brazil. Neotropical Entomology 36(3).",
+   "url": "https://doi.org/10.1590/s1519-566x2007000300007"
+  },
+  {
+   "id": "S1206",
+   "citation": "Mulyani, P. D., Hamid, R. M., Janatunaim, R. Z. & Purwestri, Y. A. 2018. Amylolytic ability of bacteria isolated from termite (Coptotermes sp.) gut. Indonesian Journal of Biotechnology.",
+   "url": "https://doi.org/10.22146/ijbiotech.32445"
+  },
+  {
+   "id": "S1207",
+   "citation": "Ngatiman & Fernandes, A. 2017. Coptotermes sp. termite attacks in some locations of red meranti (Shorea leprosula Miq.) plantation. KnE Life Sciences, 3(4): 698.",
+   "url": "https://doi.org/10.18502/kls.v3i4.698"
+  },
+  {
+   "id": "S1230",
+   "citation": "Fernandes, A. & Ngatiman. 2015. PATTERNS OF Coptotermes sp. TERMITE ATTACK ON Shorea leprosula Miq IN KHDTK SEBULU, EAST KALIMANTAN. KnE Life Sciences 2(1).",
+   "url": "https://doi.org/10.18502/kls.v2i1.213"
+  },
+  {
+   "id": "S1288",
+   "citation": "Christy, J. J. A., Begum, S. B., Harisma, B. R. & Murugappan, R. M. 2024. Screening the diversity of cellulolytic bacteria inhabiting the gut of subterranean termite Coptotermes sp. and their control using Azadirachta indica leaf extract. Ecology, Environment and Conservation.",
+   "url": "https://doi.org/10.53550/eec.2024.v30i04s.090"
+  },
+  {
+   "id": "S1432",
+   "citation": "Acda, M. N. 2009. Toxicity, tunneling and feeding behavior of the termite, Coptotermes vastator, in sand treated with oil of the physic nut, Jatropha curcas. Journal of Insect Science.",
+   "url": "https://doi.org/10.1673/031.009.6401"
+  },
+  {
+   "id": "S1454",
+   "citation": "Chouvenc, T. 2025. How do termite baits work? Implication of subterranean termite colony demography on the successful implementation of baits. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toae243"
+  },
+  {
+   "id": "S1511",
+   "citation": "Oberpaul, M., Zumkeller, C. M., Culver, T., Spohn, M., Mihajlovic, S., Leis, B., Glaeser, S. P. & Plarre, R. 2020. High-throughput cultivation for the selective isolation of Acidobacteria from termite nests. Frontiers in Microbiology, 11: 597628.",
+   "url": "https://doi.org/10.3389/fmicb.2020.597628"
+  },
+  {
+   "id": "S1584",
+   "citation": "Mahanta, D. K., Bhoi, T. K. & Jangra, S. 2026. In Silico Screening of Plant-Derived Termiticidal Compounds Targeting Cytochrome P450 in Coptotermes spp. (Blattodea: Rhinotermitidae) for Sustainable Termite Management. Plants 15(4): 581.",
+   "url": "https://doi.org/10.3390/plants15040581"
   }
  ],
  "originals": [

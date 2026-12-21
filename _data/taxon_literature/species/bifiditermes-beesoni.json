@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "研究记述",
@@ -60,6 +60,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "建巢与脱翅行为",
+   "heading_en": "Colony-founding and dealation behavior",
+   "heading_es": "Comportamiento de fundación de colonia y desalamiento",
+   "paragraphs": [
+    {
+     "text": "据摘要，Afzal（1984）观察发现比森双裂白蚁（<i>Bifiditermes beesoni</i>）的有翅成虫在婚飞后可维持带翅状态数月之久；新巢入口孔与湿度刺激其脱翅，方式包括沿体轴方向垂直或水平折断翅，或在入口孔壁摩擦翅基缝关节。其繁殖蚁不表现“呼唤”和前后跟随（纵列）行为，但有迹象表明雌虫后胸腹板与第一腹板区域存在仅具触觉吸引作用的腺体以吸引雄虫。",
+     "text_en": "According to the abstract of Afzal (1984), alates of <i>Bifiditermes beesoni</i> may retain their wings for many months after the nuptial flight, with the colony-founding entrance hole and moisture stimulating dealation. Dealation occurs by snapping the wings vertically or horizontally along the body line or by rubbing the wing-suture articulation against the entrance-hole walls. Reproductives do not exhibit calling or tandem behaviors, and evidence suggests glands near the female metathoracic sternite and first abdominal sternite attract males through tactile interaction.",
+     "text_es": "Según el resumen de Afzal (1984), los alados de <i>Bifiditermes beesoni</i> pueden conservar sus alas durante muchos meses tras el vuelo nupcial, estimulándose el desalamiento por el orificio de entrada del nido y la humedad. Las alas se rompen vertical u horizontalmente o frotando la sutura alar contra las paredes de la entrada. Los reproductores no exhiben comportamiento de llamada ni en tándem, y existen indicios de glándulas en la región metatorácica esternal y primer esternito abdominal de la hembra que atraen al macho por contacto táctil.",
+     "src": [
+      "S1722"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "求偶与交配行为（据摘要）",
+   "heading_en": "Courtship and copulation behavior (from abstract)",
+   "heading_es": "Conducta de cortejo y cópula (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Afzal（1985）研究，比森双裂白蚁（<i>Bifiditermes beesoni</i>）的异性吸引属由触角接触触发的触觉性吸引；观察提示相关器官可能位于雌虫后胸至第 1 腹板之间及腹部末端腹板。通常由雄虫主动发起求偶并引导交配，理毛与展示持续时间因个体接受度差异很大；部分雄虫可能生理上无法交配，雌虫即使与有生育力雄虫共处亦可长达一年不受精，且雄虫在同时存在两头雌虫时可能不交配。",
+     "text_en": "According to the abstract of Afzal (1985), opposite-sex attraction in <i>Bifiditermes beesoni</i> is tactile and mediated by antennal contact, with observations suggesting the relevant organs lie between the metathorax and first abdominal sternites and on the terminal abdominal sternites of females. Males usually initiate courtship, with grooming and display durations varying strongly with receptivity; some males appeared physiologically incapable of copulating, females could remain unfertilized for up to a year even with potent males, and males sometimes refrained from copulating when two females were present.",
+     "text_es": "Según el resumen de Afzal (1985), en <i>Bifiditermes beesoni</i> la atracción entre sexos es táctil y se inicia por contacto antenal, sugiriéndose que los órganos implicados se ubican entre el metatórax y los primeros esternitos abdominales y en los esternitos terminales de la hembra. Por lo general el macho inicia el cortejo con duraciones muy variables; algunos machos parecieron fisiológicamente incapaces de copular, ciertas hembras permanecieron sin fecundar hasta un año incluso junto a machos fértiles y algunos machos no copularon en presencia de dos hembras.",
+     "src": [
+      "S1787"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -76,6 +106,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1722",
+   "citation": "Afzal, M. 1984. Studies on colony founding behaviours of Bifiditermes beesoni (Gardner) (Isoptera, Kalotermitidae). Zeitschrift für Angewandte Entomologie.",
+   "url": "https://doi.org/10.1111/j.1439-0418.1984.tb02716.x"
+  },
+  {
+   "id": "S1787",
+   "citation": "Afzal, M. 1985. Courtship and copulation in the termite Bifiditermes beesoni (Gardner) (Isoptera). Zeitschrift für Angewandte Entomologie.",
+   "url": "https://doi.org/10.1111/j.1439-0418.1985.tb02815.x"
   }
  ],
  "originals": []

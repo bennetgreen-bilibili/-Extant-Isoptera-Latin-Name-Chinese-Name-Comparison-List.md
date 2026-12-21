@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "属的建立与形态特征",
+   "heading_en": "Establishment and morphological characters",
+   "heading_es": "Establecimiento y caracteres morfológicos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Almeida-Azevedo 等（2025）研究，黄汁白蚁属（<i>Tucupitermes</i>）为基于乌比沙巴黄汁白蚁（<i>Tucupitermes ubixaba</i>）建立的单型新属，隶属白蚁科（Termitidae）尖白蚁亚科（Apicotermitinae），是亚马孙雨林中已知体型最大的尖白蚁亚科成员。基于工蚁内外部形态分析，该属的独特鉴别特征包括延长的口道瓣、发达的马氏管膨大部（Malpighian ampullae）、长中肠舌及小型双叶状肠瓣座。",
+     "text_en": "According to the abstract of Almeida-Azevedo et al. (2025), <i>Tucupitermes</i> is a new monotypic genus established for <i>Tucupitermes ubixaba</i> within Apicotermitinae (Termitidae), representing the largest known member of Apicotermitinae in the Amazon Rainforest. Based on detailed external and internal morphology of the worker caste, diagnostic traits include an elongated stomodeal valve, developed Malpighian ampullae, a long mesenteric tongue, and a small bilobed enteric valve seating.",
+     "text_es": "Según el resumen de Almeida-Azevedo et al. (2025), <i>Tucupitermes</i> es un nuevo género monotípico establecido para <i>Tucupitermes ubixaba</i> dentro de Apicotermitinae (Termitidae), constituyendo el representante de mayor tamaño de la subfamilia en la selva amazónica. A partir de la morfología externa e interna de los obreros, se distingue por una válvula estomodeal alargada, ampollas de Malpighi desarrolladas, una larga lengua mesentérica y un asiento valvular pequeño y bilobulado.",
+     "src": [
+      "S0055"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0055",
+   "citation": "Almeida-Azevedo, R., Acioli, A. N. S., Heleodoro, R. A., Morais, J. W. de, Brown, G. G., Kille, P., Cunha, L., & Azevedo, R. A. de. 2025. Tucupitermes, the largest Apicotermitinae (Isoptera, Termitidae) from the Amazon Rainforest. Zootaxa 5633(1).",
+   "url": "https://doi.org/10.11646/zootaxa.5633.1.11"
+  }
+ ]
+}

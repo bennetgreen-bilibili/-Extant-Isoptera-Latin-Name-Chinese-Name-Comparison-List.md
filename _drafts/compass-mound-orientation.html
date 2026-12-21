@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>南方弓白蚁 Amitermes meridionalis 罗盘蚁冢定向与受光几何</title>
+<style>
+  :root {
+    --bg: #0f1210;
+    --panel: rgba(20, 24, 21, 0.9);
+    --line: rgba(242, 236, 222, 0.14);
+    --grid: rgba(242, 236, 222, 0.08);
+    --text: #f0ebe0;
+    --muted: #9e998b;
+    --sun: #f0a13a;
+    --mag: #df6352;
+    --cool: #58b4e3;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; width: 100%; height: 100%;
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    overflow: hidden;
+  }
+  .frame {
+    width: 100vw; height: 100vh;
+    display: grid; grid-template-rows: auto 1fr auto;
+    padding: 20px 30px 18px; gap: 12px;
+    background:
+      linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px),
+      radial-gradient(circle at 40% 35%, #181d19 0%, #0f1210 70%);
+    background-size: 32px 32px, 32px 32px, 100% 100%;
+  }
+  header {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+    border-bottom: 1px solid var(--line); padding-bottom: 10px;
+  }
+  h1 { margin: 0; font-size: clamp(19px, 2vw, 28px); font-weight: 700; }
+  .sub { margin-top: 4px; font-size: 13px; color: var(--muted); }
+  .cite {
+    text-align: right; font-size: 12px; line-height: 1.5; color: #d6cfc0;
+    border: 1px solid var(--line); background: var(--panel);
+    padding: 6px 12px; border-radius: 8px; white-space: nowrap;
+  }
+  .cite span { color: var(--muted); }
+
+  main {
+    display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 16px; min-height: 0;
+  }
+  .card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel);
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .card-head {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 9px 14px; border-bottom: 1px solid var(--grid);
+    font-size: 12.5px; font-weight: 600; color: #ddd6c7;
+  }
+  .card-head small { font-weight: 400; color: var(--muted); }
+  .card-body { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 8px; }
+
+  footer {
+    display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: stretch;
+  }
+  .chart-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel);
+    padding: 8px 14px 6px;
+  }
+  .chart-head { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted); margin-bottom: 2px; }
+  .controls {
+    display: flex; align-items: center; gap: 6px; padding: 8px 12px;
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel);
+    transition: opacity 0.25s ease;
+  }
+  .controls.hidden { opacity: 0; pointer-events: none; }
+  button {
+    appearance: none; border: 1px solid var(--line); background: rgba(255,255,255,0.04);
+    color: var(--text); padding: 6px 11px; border-radius: 7px; font-size: 12px; cursor: pointer;
+    white-space: nowrap;
+  }
+  button.active { background: var(--sun); border-color: var(--sun); color: #16120c; font-weight: 700; }
+  button.active-mag { background: var(--mag); border-color: var(--mag); color: #fff; font-weight: 700; }
+
+  svg { width: 100%; height: 100%; display: block; }
+  .svg-label { font-size: 12.5px; fill: #e9e2d2; font-weight: 600; }
+  .svg-sub { font-size: 11px; fill: #a7a090; }
+  .axis { font-size: 10.5px; fill: #9e998b; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <header>
+    <div>
+      <h1>罗盘蚁冢：地磁是“施工坐标系”，控温才是真实功能</h1>
+      <div class="sub">分布地：澳大利亚北部热带季风草地 ｜ 物种：南方弓白蚁 <i>Amitermes meridionalis</i></div>
+    </div>
+    <div class="cite">
+      <strong>Jacklyn (1992) · Jacklyn &amp; Munro (2002)</strong><br>
+      <span><i>Oecologia</i> / <i>Australian Journal of Zoology</i></span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 左：太阳东升西落与扁平蚁冢投影几何 -->
+    <section class="card">
+      <div class="card-head">
+        <span>A. 太阳轨迹与南北长轴受光投影（终极功能：热调控）</span>
+        <small id="sunTimeLbl">上午 08:00</small>
+      </div>
+      <div class="card-body">
+        <svg viewBox="0 0 600 390" aria-label="南方弓白蚁扁平蚁冢太阳受光几何示意">
+          <!-- 地平线 -->
+          <line x1="50" y1="296" x2="550" y2="296" stroke="rgba(242,236,222,0.24)" stroke-width="1.6"/>
+          <text x="58" y="316" class="svg-sub">东 (E · 清晨升温)</text>
+          <text x="300" y="316" text-anchor="middle" class="svg-sub">正午太阳（高仰角）</text>
+          <text x="542" y="316" text-anchor="end" class="svg-sub">西 (W · 傍晚升温)</text>
+
+          <!-- 太阳运动弧线 -->
+          <path d="M 80 288 A 220 205 0 0 1 520 288" fill="none" stroke="rgba(240,161,58,0.32)" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+          <!-- 阳光平行射线 -->
+          <line id="ray1" stroke="rgba(240,161,58,0.55)" stroke-width="2" stroke-dasharray="5 5"/>
+          <line id="ray2" stroke="rgba(240,161,58,0.35)" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+          <!-- 太阳 -->
+          <g id="sunNode">
+            <circle r="24" fill="rgba(240,161,58,0.22)"/>
+            <circle r="11" fill="#f6bf64"/>
+          </g>
+
+          <!-- 东西向看过去的扁平刀片蚁冢截面 -->
+          <path d="M 284 296 L 288 186 Q 300 156 312 186 L 316 296 Z"
+                fill="#7b5a3f" stroke="rgba(242,236,222,0.28)" stroke-width="1.8"/>
+          <text x="300" y="352" text-anchor="middle" class="svg-label">宽面朝东西 · 窄刃朝南北（高约 3 m 级薄片状）</text>
+          <text x="300" y="372" text-anchor="middle" class="svg-sub" id="projLbl">当前受光效率：高（早晚温和光照加热巢体）</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 右：地磁操控实验示意（近因） -->
+    <section class="card">
+      <div class="card-head">
+        <span>B. 地磁操控实验示意（近因：施工参考轴）</span>
+        <small id="magModeLbl">自然地磁场</small>
+      </div>
+      <div class="card-body">
+        <svg viewBox="0 0 420 390" aria-label="人工偏转磁场后新修筑室壁随磁北偏转示意">
+          <!-- 罗盘圆 -->
+          <circle cx="210" cy="192" r="126" fill="none" stroke="rgba(242,236,222,0.16)" stroke-width="1.5"/>
+          <circle cx="210" cy="192" r="90" fill="none" stroke="rgba(242,236,222,0.08)" stroke-dasharray="4 4"/>
+          <text x="210" y="54" text-anchor="middle" class="svg-label">N（自然北）</text>
+          <text x="210" y="338" text-anchor="middle" class="svg-sub">S</text>
+          <text x="70" y="196" text-anchor="end" class="svg-sub">W</text>
+          <text x="350" y="196" class="svg-sub">E</text>
+
+          <!-- 原蚁冢基底长轴（固定南北） -->
+          <ellipse cx="210" cy="192" rx="18" ry="82" fill="rgba(123,90,63,0.45)" stroke="rgba(242,236,222,0.28)" stroke-width="1.5"/>
+
+          <!-- 磁力线 / 磁北箭头（可偏转） -->
+          <g id="magNeedle" style="transition:transform 0.7s ease; transform-origin:210px 192px">
+            <line x1="210" y1="278" x2="210" y2="96" stroke="#df6352" stroke-width="2.5" stroke-dasharray="7 5"/>
+            <polygon points="210,82 203,98 217,98" fill="#df6352"/>
+            <!-- 新修筑的内部室壁轴线 -->
+            <rect x="200" y="138" width="20" height="108" rx="8" fill="rgba(223,99,82,0.28)" stroke="#df6352" stroke-width="2"/>
+          </g>
+
+          <text x="210" y="362" text-anchor="middle" class="svg-sub" id="magExplain">正常情况下，工蚁沿自然地磁水平分量对齐修筑内部室壁</text>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="chart-card">
+      <div class="chart-head">
+        <strong>相对太阳直射投影面积（几何示意曲线）</strong>
+        <span>早晚宽面受光高 → 正午窄刃受光极低，避开热带正午过热</span>
+      </div>
+      <div style="height:64px">
+        <svg viewBox="0 0 800 72" preserveAspectRatio="none">
+          <line x1="36" y1="54" x2="776" y2="54" stroke="rgba(242,236,222,0.18)"/>
+          <path id="projCurve" fill="none" stroke="#f0a13a" stroke-width="2.4"/>
+          <line id="sunCursor" x1="36" y1="8" x2="36" y2="58" stroke="#f0ebe0" stroke-width="1.4"/>
+          <circle id="sunDot" cx="36" cy="30" r="4" fill="#f0a13a"/>
+          <text x="36" y="68" class="axis">06:00 (东)</text>
+          <text x="392" y="68" text-anchor="middle" class="axis">12:00 (正午)</text>
+          <text x="776" y="68" text-anchor="end" class="axis">18:00 (西)</text>
+        </svg>
+      </div>
+    </div>
+    <div class="controls" id="controls">
+      <button id="btnAuto" class="active">太阳循环</button>
+      <button id="btnMag">模拟人工偏转磁场 (+35°)</button>
+      <button id="btnHide">隐藏按钮（H）</button>
+    </div>
+  </footer>
+</div>
+
+<script>
+  const sunNode = document.getElementById('sunNode');
+  const ray1 = document.getElementById('ray1');
+  const ray2 = document.getElementById('ray2');
+  const sunTimeLbl = document.getElementById('sunTimeLbl');
+  const projLbl = document.getElementById('projLbl');
+  const projCurve = document.getElementById('projCurve');
+  const sunCursor = document.getElementById('sunCursor');
+  const sunDot = document.getElementById('sunDot');
+  const magNeedle = document.getElementById('magNeedle');
+  const magModeLbl = document.getElementById('magModeLbl');
+  const magExplain = document.getElementById('magExplain');
+  const btnAuto = document.getElementById('btnAuto');
+  const btnMag = document.getElementById('btnMag');
+  const btnHide = document.getElementById('btnHide');
+  const controls = document.getElementById('controls');
+
+  // 相对受光面积示意：窄刃朝天 => 正午最小，早晚高（|cos(theta)| 近似扁平薄板受光趋势）
+  function relExposure(u) {
+    const theta = Math.PI * u; // 0 -> pi (东 -> 正午 -> 西)
+    return 0.14 + 0.86 * Math.abs(Math.cos(theta));
+  }
+
+  let d = '';
+  for (let i = 0; i <= 120; i++) {
+    const u = i / 120;
+    const x = 36 + u * 740;
+    const y = 54 - relExposure(u) * 42;
+    d += (i === 0 ? 'M' : 'L') + x.toFixed(1) + ' ' + y.toFixed(1) + ' ';
+  }
+  projCurve.setAttribute('d', d);
+
+  let magDeflected = false;
+  let t0 = performance.now();
+  const CYCLE_MS = 10000;
+
+  function render(now) {
+    const u = ((now - t0) % CYCLE_MS) / CYCLE_MS;
+    const angle = Math.PI * (1 - u); // 右->左? 让东(左, pi)->西(右, 0)
+    const sx = 300 + 220 * Math.cos(angle);
+    const sy = 288 - 205 * Math.sin(angle);
+    sunNode.setAttribute('transform', `translate(${sx.toFixed(1)}, ${sy.toFixed(1)})`);
+    ray1.setAttribute('x1', sx.toFixed(1)); ray1.setAttribute('y1', sy.toFixed(1));
+    ray1.setAttribute('x2', '300'); ray1.setAttribute('y2', '238');
+    ray2.setAttribute('x1', sx.toFixed(1)); ray2.setAttribute('y1', sy.toFixed(1));
+    ray2.setAttribute('x2', '300'); ray2.setAttribute('y2', '184');
+
+    const hr = 6 + u * 12;
+    const hh = Math.floor(hr);
+    const mm = Math.floor((hr - hh) * 60);
+    sunTimeLbl.textContent = `${String(hh).padStart(2,'0')}:${String(mm).padStart(2,'0')}`;
+
+    const exp = relExposure(u);
+    if (exp < 0.35) projLbl.textContent = '正午：仅窄刃受光，显著减少过热';
+    else if (u < 0.5) projLbl.textContent = '清晨：宽面迎东，温和升温';
+    else projLbl.textContent = '傍晚：宽面迎西，维持热量';
+
+    const cx = 36 + u * 740;
+    const cy = 54 - exp * 42;
+    sunCursor.setAttribute('x1', cx.toFixed(1));
+    sunCursor.setAttribute('x2', cx.toFixed(1));
+    sunDot.setAttribute('cx', cx.toFixed(1));
+    sunDot.setAttribute('cy', cy.toFixed(1));
+
+    requestAnimationFrame(render);
+  }
+
+  btnMag.onclick = () => {
+    magDeflected = !magDeflected;
+    magNeedle.style.transform = magDeflected ? 'rotate(35deg)' : 'rotate(0deg)';
+    btnMag.className = magDeflected ? 'active-mag' : '';
+    magModeLbl.textContent = magDeflected ? '人工磁场偏转 +35°' : '自然地磁场';
+    magExplain.textContent = magDeflected
+      ? '实验改变人工磁场方向后，新修筑室壁跟着人工磁北轴偏转'
+      : '正常情况下，工蚁沿自然地磁水平分量对齐修筑内部室壁';
+  };
+  btnHide.onclick = () => controls.classList.add('hidden');
+  window.addEventListener('keydown', e => {
+    if (e.key === 'h' || e.key === 'H') controls.classList.toggle('hidden');
+  });
+
+  requestAnimationFrame(render);
+</script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革、分布与为害",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "腐朽茶树茎提取物对有翅成虫的引诱作用（据摘要）",
+   "heading_en": "Attractiveness of rotted tea stem extracts to alates (from abstract)",
+   "heading_es": "Atracción de extractos de tallo de té en descomposición sobre alados (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Senanayake 等（2015）研究，延伸树白蚁（<i>Glyptotermes dilatatus</i>，木白蚁科 Kalotermitidae）有翅成虫对茶树（<i>Camellia sinensis</i>）感病与耐病品种（TRI 2023、TRI 4042、TRI 2027 和 TRI 4049）的腐朽茎乙酸乙酯提取物均较健康茎更具正趋向性。定向生物测定表明，腐朽茎的正己烷馏分引诱力强于氯仿和含水甲醇馏分；柱层析分离获得 2 个具生物活性的亚馏分，提示非极性成分具有引诱潜力，可用于改进诱捕与综合防治策略。",
+     "text_en": "According to the abstract of Senanayake et al. (2015), alates of <i>Glyptotermes dilatatus</i> (Kalotermitidae) responded more positively to ethyl acetate extracts of rotted tea stems (<i>Camellia sinensis</i>) than to healthy stem extracts across both susceptible (TRI 2023, TRI 4042) and tolerant (TRI 2027, TRI 4049) cultivars. Orientation bioassays showed the hexane fraction of rotted stems was more attractive than chloroform or aqueous methanol fractions, and column chromatography yielded two bioactive sub-fractions, indicating potential non-polar attractants for trapping within IPM programs.",
+     "text_es": "Según el resumen de Senanayake et al. (2015), los alados de <i>Glyptotermes dilatatus</i> (Kalotermitidae) respondieron más positivamente a los extractos en acetato de etilo de tallos de té (<i>Camellia sinensis</i>) en descomposición que a los de tallos sanos tanto en cultivares susceptibles (TRI 2023, TRI 4042) como tolerantes (TRI 2027, TRI 4049). La fracción de hexano resultó más atrayente que las de cloroformo y metanol acuoso, y la cromatografía en columna aisló dos subfracciones bioactivas útiles para el desarrollo de trampas en manejo integrado.",
+     "src": [
+      "S1589"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0089",
    "citation": "Holmgren, N. 1913. Termitenstudien 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskaps-Akademiens Handlingar 50(2): 1–276.",
    "url": "https://archive.org/details/biostor-244353"
+  },
+  {
+   "id": "S1589",
+   "citation": "Senanayake, P. D., Mohotti, K. & Paranagama, P. A. 2015. Bioactive constituents of wood rot extract of tea, Camellia sinensis L.O. Kuntze against alates of low country live wood termite Glyptotermes dilatatus Bugnion and Popoff (Isoptera: Kalotermitidae). SpringerPlus.",
+   "url": "https://doi.org/10.1186/s40064-015-1513-6"
   }
  ]
 }

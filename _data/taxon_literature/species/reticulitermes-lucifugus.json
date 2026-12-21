@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "背板腺的缺失与精巢结构",
@@ -53,12 +53,52 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "混居条件下异种表皮碳氢化合物的被动吸附（据摘要）",
+   "heading_en": "Passive adsorption of allospecific cuticular hydrocarbons (from abstract)",
+   "heading_es": "Adsorción pasiva de hidrocarburos cuticulares aloespecíficos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Clément 等（1997）研究，将 <i>Reticulitermes santonensis</i> 与暗黑散白蚁亚种（<i>Reticulitermes lucifugus grassei</i>）混合共栖时，双方体表碳氢化合物谱在最初 2 小时内迅速发生变化；24 小时后前者变化甚微，而后者体表谱比原先更接近前者，且死亡个体混合亦得到相似结果，证实这种差异源于表皮理化组成而非行为差异。",
+     "text_en": "According to the abstract of Clément et al. (1997), when <i>Reticulitermes santonensis</i> and <i>Reticulitermes lucifugus grassei</i> were cohabited, cuticular hydrocarbon profiles shifted most strongly within the first 2 h; after 24 h, profiles of <i>Reticulitermes lucifugus grassei</i> changed far more strongly than those of <i>Reticulitermes santonensis</i>, and similar results with dead specimens demonstrated passive adsorption driven by cuticular physico-chemical composition.",
+     "text_es": "Según el resumen de Clément et al. (1997), al cohabitar <i>Reticulitermes santonensis</i> y <i>Reticulitermes lucifugus grassei</i>, los perfiles de hidrocarburos cuticulares cambiaron rápidamente en las primeras 2 h; tras 24 h, el perfil de <i>Reticulitermes lucifugus grassei</i> varió mucho más que el de <i>Reticulitermes santonensis</i>, y resultados similares con individuos muertos confirmaron una adsorción pasiva debida a la composición fisicoquímica de la cutícula.",
+     "src": [
+      "S1106"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "欧洲地下白蚁引入路径与分子系统学",
+   "heading_en": "Introduction dynamics and phylogenetics in Europe",
+   "heading_es": "Dinámica de introducción y filogenia en Europa",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Jenkins 等（2001）研究，基于两个线粒体基因（1,495 bp）和 1 个核内含子区域（380 bp）的系统发育分析表明，英国德文郡（Devon）的暗黑散白蚁（<i>Reticulitermes lucifugus</i>，原文记作 <i>Reticulitermes lucifugus grassei</i>，并置于广义鼻白蚁科 Rhinotermitidae，现置于异白蚁科 Heterotermitidae）由多条雌性谱系引入，可能源自法国西南部原产地。此外，法国的 <i>Reticulitermes santonensis</i> 与美国北美散白蚁（<i>Reticulitermes flavipes</i>）遗传关系极为接近，结合形态与化学分类数据强力支持两者为同一物种。",
+     "text_en": "According to the abstract of Jenkins et al. (2001), phylogenetic analyses of two mitochondrial genes (1,495 bp) and a 380-bp nuclear spacer indicated that multiple female lineages of <i>Reticulitermes lucifugus grassei</i> (placed under Rhinotermitidae in the title; now Heterotermitidae) were introduced into Devon, UK, possibly from southwestern France. The same analyses, coupled with morphological and chemotaxonomic data, strongly supported European <i>Reticulitermes santonensis</i> and North American <i>Reticulitermes flavipes</i> as the same species.",
+     "text_es": "Según el resumen de Jenkins et al. (2001), el análisis de dos genes mitocondriales (1.495 pb) y un espaciador nuclear (380 pb) indicó que múltiples linajes maternos de <i>Reticulitermes lucifugus grassei</i> (citada bajo Rhinotermitidae; hoy Heterotermitidae) se introdujeron en Devon (Reino Unido), probablemente desde el suroeste de Francia. Asimismo, respaldó fuertemente que <i>Reticulitermes santonensis</i> y <i>Reticulitermes flavipes</i> son la misma especie.",
+     "src": [
+      "S1485"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1106",
+   "citation": "Clément, J.-L., Roux, M., Rivière, G., Bagnères, A.-G., Provost, E. & Vauchot, B. 1997. Differential adsorption of allospecific hydrocarbons by the cuticles of two termite species, Reticulitermes santonensis and R. lucifugus grassei, living in a mixed colony. Passive transfer by contact. Journal of Insect Physiology.",
+   "url": "https://doi.org/10.1016/s0022-1910(97)00104-2"
+  },
+  {
+   "id": "S1485",
+   "citation": "Jenkins, T. M., Dean, R. E., Verkerk, R., & Forschler, B. T. 2001. Phylogenetic analyses of two mitochondrial genes and one nuclear intron region illuminate European subterranean termite (Isoptera: Rhinotermitidae) gene flow, taxonomy, and introduction dynamics. Molecular Phylogenetics and Evolution.",
+   "url": "https://doi.org/10.1006/mpev.2001.0966"
   }
  ]
 }

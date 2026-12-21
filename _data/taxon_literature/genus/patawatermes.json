@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "亚马逊牧场的筑丘种与肥力岛",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "栖巢喜蚁隐翅虫新宿主记录",
+   "heading_en": "New host record for termitophilous rove beetles",
+   "heading_es": "Nuevo registro de hospedador para estafilínidos termitófilos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 da Silva、Caron 与 Moreno（2025）研究，巴西东南部喜蚁隐翅虫属 <i>Macrotrichurus</i>（鞘翅目隐翅虫科）既往已知 2 种分别栖息于解甲白蚁属（<i>Anoplotermes</i>）、角象白蚁属（<i>Cornitermes</i>）及直颚白蚁属（<i>Orthognathotermes</i>）巢内；作者在巴西西南部南马托格罗索州的帕塔瓦白蚁属（<i>Patawatermes</i>）物种 <i>Patawatermes turricula</i> 巢中描述新种 <i>Macrotrichurus granzottorum</i>，构成了该隐翅虫属的新宿主与新分布记录。",
+     "text_en": "According to the abstract of da Silva, Caron, and Moreno (2025), the termitophilous rove-beetle genus <i>Macrotrichurus</i> (previously known from nests of <i>Anoplotermes</i>, <i>Cornitermes</i>, and <i>Orthognathotermes</i> in southeastern Brazil) gained a new species, <i>Macrotrichurus granzottorum</i>, described from nests of <i>Patawatermes turricula</i> in Mato Grosso do Sul, southwestern Brazil—representing a novel host genus and range extension.",
+     "text_es": "Según el resumen de da Silva, Caron y Moreno (2025), el género de estafilínidos termitófilos <i>Macrotrichurus</i> (antes conocido en nidos de <i>Anoplotermes</i>, <i>Cornitermes</i> y <i>Orthognathotermes</i> en el sureste de Brasil) incorporó la nueva especie <i>Macrotrichurus granzottorum</i>, descrita en nidos de <i>Patawatermes turricula</i> en Mato Grosso do Sul (suroeste de Brasil), un nuevo género hospedador y extensión de distribución.",
+     "src": [
+      "S1761"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0363",
    "citation": "Durán Bautista, E. H.; Silva-Olaya, A. M.; Llanos-Cabrera, M. P.; Yalanda-Sepúlveda, K.; Suárez, J. C. 2025. Soil-feeding termites build islands of soil physical and chemical fertility in pastures in Colombian Amazon. PLoS ONE.",
    "url": "https://doi.org/10.1371/journal.pone.0322186"
+  },
+  {
+   "id": "S1761",
+   "citation": "da Silva, R. F., Caron, E. & Moreno, C. 2025. Macrotrichurus granzottorum, a new species of termitophilous rove beetle from Brazil (Staphylinidae: Aleocharinae: Termitonannini). Zootaxa.",
+   "url": "https://doi.org/10.11646/zootaxa.5590.1.4"
   }
  ]
 }

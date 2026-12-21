@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "早中新世新西兰的化石种",
@@ -75,7 +75,7 @@
    "heading_es": "Diagnosis genérica y posición filogenética",
    "paragraphs": [
     {
-     "text": "根据 Emerson（1942）研究，该研究当时将胄白蚁属（<i>Stolotermes</i>）置于草白蚁科（<i>Hodotermitidae</i>）Stolotermitinae 亚科（本站现置于胄白蚁科（<i>Stolotermitidae</i>））。其有翅成虫无囟、单眼退化、触角 15–17 节，跗节 4 节且无中垫，尾须 4–5 节；兵蚁头部扁平或较扁平，无额腺，眼明显，触角 14–18 节，左上颚具 3 枚缘齿、右上颚具 2 枚缘齿，前、中足胫节端刺 2–3 枚，后足胫节端刺 2 枚，雌雄兵蚁均具 1 对腹刺。",
+     "text": "根据 Emerson（1942）研究，该研究当时将胄白蚁属（<i>Stolotermes</i>）置于草白蚁科（<i>Hodotermitidae</i>）Stolotermitinae 亚科（本站现置于胄白蚁科（<i>Stolotermitidae</i>））。其有翅成虫无囟、单眼退化、触角 15–17 节，跗节 4 节且无爪间突，尾须 4–5 节；兵蚁头部扁平或较扁平，无额腺，眼明显，触角 14–18 节，左上颚具 3 枚缘齿、右上颚具 2 枚缘齿，前、中足胫节端刺 2–3 枚，后足胫节端刺 2 枚，雌雄兵蚁均具 1 对刺突。",
      "text_en": "According to Emerson (1942), <i>Stolotermes</i> was placed in Hodotermitidae (subfamily Stolotermitinae) (now placed in Stolotermitidae on this site). The imago lacks a fontanelle, has reduced ocelli, 15–17 antennal articles, 4-segmented tarsi without an arolium, and 4–5-segmented cerci. The soldier has a flat or fairly flat head lacking a frontal gland, distinct eyes, 14–18 antennal articles, a left mandible with 3 marginal teeth and a right mandible with 2 marginal teeth, 2–3 apical spines on the fore and middle tibiae and 2 on the hind tibiae, and a pair of styli in both sexes.",
      "text_es": "Según Emerson (1942), <i>Stolotermes</i> se situaba en Hodotermitidae (subfamilia Stolotermitinae) (actualmente en Stolotermitidae en este sitio). El imago carece de fontanela, tiene ocelos reducidos, antenas de 15–17 artejos, tarsos de 4 artejos sin arolio y cercos de 4–5 artejos. El soldado posee cabeza plana o bastante plana sin glándula frontal, ojos patentes, antenas de 14–18 artejos, mandíbula izquierda con 3 dientes marginales y derecha con 2, 2–3 espinas apicales en las tibias anteriores y medias y 2 en las posteriores, y un par de estilos en ambos sexos.",
      "src": [
@@ -88,6 +88,21 @@
      "text_es": "Según Emerson (1942), la mandíbula imago-ninfa de <i>Stolotermes</i> es muy primitiva, intermedia entre <i>Archotermopsis</i> y <i>Hodotermopsis</i>, y más primitiva que en <i>Hodotermes</i>, <i>Porotermes</i>, <i>Mastotermes</i> o <i>Kalotermes</i>. El estudio incluye además claves de identificación para imagos y soldados de <i>Stolotermes</i>.",
      "src": [
       "S0881"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "鞭毛虫体表共生的内微菌门谱系（据摘要）",
+   "heading_en": "Ectosymbiotic Endomicrobia on gut flagellates (from abstract)",
+   "heading_es": "Endomicrobia ectosimbióticos en flagelados intestinales (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Brune（2017）评述，在胃白蚁科（Stolotermitidae）胄白蚁属（<i>Stolotermes</i>）和洞白蚁属（<i>Porotermes</i>）白蚁后肠副基体鞭毛虫表面发现的内微菌门（Endomicrobia）外共生菌“<i>Candidatus</i> Endomicrobium superficiale”以顶端附着于宿主表面，且在系统发育上与来自内华达动白蚁（<i>Zootermopsis nevadensis</i>）的推测自由生活系及黄颈木白蚁（<i>Kalotermes flavicollis</i>）相关克隆群落聚在一起。该外共生阶段可能代表从自由生活谱系向细胞内共生体演化的过渡形态。",
+     "text_en": "According to the abstract/commentary of Brune (2017), ectosymbiotic members of Endomicrobia (‘<i>Candidatus</i> Endomicrobium superficiale’) discovered on the exterior surface of parabasalid flagellates in <i>Stolotermes</i> and <i>Porotermes</i> (Stolotermitidae) attach apically to their hosts and cluster phylogenetically with putatively free-living clones from <i>Zootermopsis nevadensis</i> and clones associated with <i>Kalotermes flavicollis</i>. This extracellular association may represent a transition stage toward intracellular symbiosis.",
+     "text_es": "Según el resumen/comentario de Brune (2017), los ectosimbiontes de Endomicrobia (‘<i>Candidatus</i> Endomicrobium superficiale’) hallados sobre la superficie externa de flagelados parabasálidos en <i>Stolotermes</i> y <i>Porotermes</i> (Stolotermitidae) se fijan por su ápice al hospedador y se agrupan filogenéticamente con clones presuntamente de vida libre de <i>Zootermopsis nevadensis</i> y clones asociados a <i>Kalotermes flavicollis</i>, pudiendo representar una etapa transicional hacia la endosimbiosis.",
+     "src": [
+      "S1773"
      ]
     }
    ]
@@ -117,6 +132,11 @@
    "id": "S0881",
    "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
    "url": "https://archive.org/details/relationsrelictno11emer"
+  },
+  {
+   "id": "S1773",
+   "citation": "Brune, A. 2017. Ectosymbiotic Endomicrobia – a transition stage towards intracellular symbionts? Environmental Microbiology Reports.",
+   "url": "https://doi.org/10.1111/1758-2229.12587"
   }
  ],
  "originals": []

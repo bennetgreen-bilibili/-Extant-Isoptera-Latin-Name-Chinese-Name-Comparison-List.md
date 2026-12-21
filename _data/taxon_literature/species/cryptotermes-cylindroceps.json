@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "寄主木材、生境与危害",
+   "heading_en": "Host woods, habitats and pest status",
+   "heading_es": "Maderas hospedadoras, hábitats e importancia como plaga",
+   "paragraphs": [
+    {
+     "text": "根据 Casalla 等（2016）研究，筒头堆砂白蚁（<i>Cryptotermes cylindroceps</i>）广泛分布于哥伦比亚加勒比海岸，并可向内陆延伸达 100 km。该研究在 <i>Gliricidia sepium</i>、<i>Prosopis juliflora</i>、<i>Manilkara zapota</i>、<i>Hura crepitans</i> 以及黑红树（<i>Avicennia germinalis</i>）的干枯树干中采获该种；沿海岸地区，它常见于黑红树的枯枝与树干中，在总面积 500 m × 2 m 的样带调查中占全部白蚁遇见次数的 24%（N = 241）。由于上述木材常用于木器、家具和建筑结构（如窗框），该种构成当地重要的室内害虫。基于线粒体 COII 序列（GenBank KU510331），该种与同属新热带特有种凹额堆砂白蚁（<i>Cryptotermes cavifrons</i>）及长颈堆砂白蚁（<i>Cryptotermes longicollis</i>）聚为一支（自举支持率 100%）。",
+     "text_en": "According to Casalla et al. (2016), <i>Cryptotermes cylindroceps</i> is widely distributed along the Colombian Caribbean coast and occurs up to 100 km inland. It was collected in infested drywood trunks of <i>Gliricidia sepium</i>, <i>Prosopis juliflora</i>, <i>Manilkara zapota</i>, <i>Hura crepitans</i>, and black mangrove (<i>Avicennia germinalis</i>). Along the coast, it was common in dead branches and trunks of black mangrove, accounting for 24% of all termite encounters (N = 241) in line transects totaling 500 m × 2 m. Because these woods are frequently used for furniture, wooden artefacts, and structural timber (such as window frames), the species constitutes an important household pest. In the COII phylogeny (GenBank KU510331), it clustered with the Neotropical endemics <i>Cryptotermes cavifrons</i> and <i>Cryptotermes longicollis</i> (100% bootstrap support).",
+     "text_es": "Según Casalla et al. (2016), <i>Cryptotermes cylindroceps</i> está ampliamente distribuida a lo largo de la costa caribeña colombiana y penetra hasta 100 km tierra adentro. Se recolectó en troncos de madera seca infestados de <i>Gliricidia sepium</i>, <i>Prosopis juliflora</i>, <i>Manilkara zapota</i>, <i>Hura crepitans</i> y mangle negro (<i>Avicennia germinalis</i>). En la costa fue común en ramas y troncos muertos de mangle negro, representando el 24% de todos los encuentros de termitas (N = 241) en transectos lineales de 500 m × 2 m en total. Dado que estas maderas se emplean a menudo en muebles, objetos de madera y estructuras (como marcos de ventanas), constituye una importante plaga doméstica. En la filogenia basada en COII (GenBank KU510331), se agrupó con las especies endémicas neotropicales <i>Cryptotermes cavifrons</i> y <i>Cryptotermes longicollis</i> (soporte de bootstrap del 100%).",
+     "src": [
+      "S0251"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0251",
+   "citation": "Casalla, R., Scheffrahn, R. H. & Korb, J. 2016. Cryptotermes colombianus a new drywood termite and distribution record of Cryptotermes in Colombia. ZooKeys, 596: 39–52.",
+   "url": "https://doi.org/10.3897/zookeys.596.9080"
+  }
+ ]
+}

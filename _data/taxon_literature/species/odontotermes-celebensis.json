@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "分布记录与兵蚁变异",
+   "heading_en": "Distribution records and soldier variation",
+   "heading_es": "Registros de distribución y variación en los soldados",
+   "paragraphs": [
+    {
+     "text": "根据 Oshima（1914）研究，西里伯斯土白蚁（<i>Odontotermes celebensis</i>）被记录于苏拉威西岛（Celebes）的马罗斯（Maros，1913 年 4 月 25 日）和万鸦老（Menado，1913 年 5 月 19 日）等地，均由 Ryozo Kanehira 采集。该研究指出，该种兵蚁的头壳尺寸变异很大，但由于极端个体之间存在连续的过渡类型，无法据此划分出两个截然不同的兵蚁亚型。",
+     "text_en": "According to Oshima (1914), <i>Odontotermes celebensis</i> was recorded from Maros (25 April 1913) and Menado (19 May 1913) in Sulawesi (Celebes), all collected by Ryozo Kanehira. The author noted that soldier head-capsule dimensions vary greatly in this species, but because intermediate forms link the extremes, it is impossible to draw a sharp line dividing them into two distinct soldier castes.",
+     "text_es": "Según Oshima (1914), <i>Odontotermes celebensis</i> fue registrada en Maros (25 de abril de 1913) y Menado (19 de mayo de 1913) en Célebes (Sulawesi), recolectada por Ryozo Kanehira. El autor señaló que las dimensiones cefálicas de los soldados varían ampliamente en esta especie, pero debido a la existencia de formas intermedias entre los extremos resulta imposible trazar un límite claro para dividirlos en dos castas de soldados diferenciadas.",
+     "src": [
+      "S0570"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0570",
+   "citation": "Oshima, M. 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8(3): 553–585.",
+   "url": "https://archive.org/details/7f02466962815204bec5ec56726fbd112624129d"
+  }
+ ]
+}

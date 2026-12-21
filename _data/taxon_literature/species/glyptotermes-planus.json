@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与模式标本",
+   "heading_en": "Original description and type material",
+   "heading_es": "Descripción original y material tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1925）研究，平扁树白蚁（<i>Glyptotermes planus</i>）最初作为木白蚁属（<i>Kalotermes</i>）的树白蚁亚属（当时记为 <i>Kalotermes (Glyptotermes) planus</i>）发表，模式产地为哥斯达黎加科伦比亚纳（Colombiana），由 W. M. Mann 于 1924 年 4 月采获 3 头兵蚁、2 头雌性有翅成虫及若虫（正模兵蚁编号 USNM Cat. No. 27736）。雌性有翅成虫全长 6.7 mm，前翅长 5.15 mm，头宽（连复眼）0.80 mm，触角仅 11 节；兵蚁头部色浅，触角 10 节，额部斜倾且前叶不显着，头连上颚长 1.7–1.85 mm，后部头宽 0.9 mm，左上颚长 0.65 mm。",
+     "text_en": "According to Snyder (1925), <i>Glyptotermes planus</i> was originally described as <i>Kalotermes (Glyptotermes) planus</i> from Colombiana, Costa Rica, based on 3 soldiers, 2 winged female adults, and nymphs collected in April 1924 by W. M. Mann (holotype soldier USNM Cat. No. 27736). The winged female measures 6.7 mm in total length, 5.15 mm in forewing length, and 0.80 mm in head width across the eyes, with only 11 antennal segments. Soldiers have a light-colored head with inconspicuous anterior lobes, 10-segmented antennae, head length with mandibles 1.7–1.85 mm, posterior head width 0.9 mm, and left mandible length 0.65 mm.",
+     "text_es": "Según Snyder (1925), <i>Glyptotermes planus</i> fue descrita originalmente como <i>Kalotermes (Glyptotermes) planus</i> de Colombiana, Costa Rica, a partir de 3 soldados, 2 hembras adultas aladas y ninfas recolectadas en abril de 1924 por W. M. Mann (soldado holotipo USNM Cat. n.º 27736). La hembra alada mide 6,7 mm de longitud total, 5,15 mm de longitud del ala anterior y 0,80 mm de anchura cefálica en los ojos, con solo 11 artejos antenales. Los soldados presentan la cabeza clara con lóbulos anteriores poco prominentes, antenas de 10 artejos, cabeza con mandíbulas de 1,7–1,85 mm, anchura cefálica posterior de 0,9 mm y mandíbula izquierda de 0,65 mm.",
+     "src": [
+      "S0718"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0718",
+   "citation": "Snyder, T. E. 1925. New American termites, including a new subgenus. Journal of the Washington Academy of Sciences, 15(7): 152–162.",
+   "url": "https://archive.org/details/biostor-105946"
+  }
+ ]
+}

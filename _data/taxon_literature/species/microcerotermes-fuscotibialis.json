@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "取食招募行为",
@@ -30,6 +30,21 @@
      "text_es": "En el estudio de Ndiaye, Njie y Correa (2019), <i>Microcerotermes fuscotibialis</i> se distingue por morfología, tamaño y ecología de las especies menores del género, pero las dificultades de identificación han provocado repetidas identificaciones erróneas del material africano; el estudio registró la especie en la Reserva Natural de Abuko, el Parque Forestal de Nyambai y la Reserva de Aves de Tanji, en Gambia, un registro nuevo para el país y uno de los seis nuevos registros de Termitinae señalados. El estudio atribuye la dificultad de separarla de sus congéneres pequeños a la falta de una revisión de las especies africanas de <i>Microcerotermes</i>."
     }
    ]
+  },
+  {
+   "heading": "布基纳法索家禽饲料白蚁多样性与新记录",
+   "heading_en": "Poultry-feed termite diversity and new country record in Burkina Faso",
+   "heading_es": "Diversidad de termitas para alimentación avícola y nuevo registro en Burkina Faso",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Dao 等（2025）研究，在布基纳法索 13 个大区中的 8 个大区采集用于家禽饲料的白蚁样本，共鉴定出 2 科（异白蚁科 Heterotermitidae 1 种及白蚁科 Termitidae 19 种）、6 亚科、13 属 20 种；其中棕胫锯白蚁（<i>Microcerotermes fuscotibialis</i>）、标记大颚白蚁（<i>Megagnathotermes notandus</i>）与菌匠等颚白蚁（<i>Isognathotermes fungifaber</i>）均为布基纳法索首次记录，Cascades 大区记录物种数最多（11 种）。",
+     "text_en": "According to the abstract of Dao et al. (2025), termite samples collected for poultry feed across eight of thirteen regions in Burkina Faso yielded 20 species in 13 genera, six subfamilies, and two families (1 Heterotermitidae, 19 Termitidae), with <i>Microcerotermes fuscotibialis</i>, <i>Megagnathotermes notandus</i>, and <i>Isognathotermes fungifaber</i> recorded for the first time in Burkina Faso; the Cascades region held the most species (11).",
+     "text_es": "Según el resumen de Dao et al. (2025), muestras de termitas empleadas como alimento avícola en ocho de trece regiones de Burkina Faso arrojaron 20 especies en 13 géneros, seis subfamilias y dos familias (1 Heterotermitidae y 19 Termitidae), constituyendo <i>Microcerotermes fuscotibialis</i>, <i>Megagnathotermes notandus</i> e <i>Isognathotermes fungifaber</i> primeros registros para el país; la región de Cascades concentró el mayor número de especies (11).",
+     "src": [
+      "S1760"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0346",
    "citation": "Ndiaye, A. B.; Njie, E.; Correa, P. A. 2019. Termites (Blattodea Latreille 1810, Termitoidae Latreille 1802) of Abuko Nature Reserve, Nyambai Forest Park and Tanji Bird Reserve (The Gambia). Insects 10: 122.",
    "doi": "10.3390/insects10050122"
+  },
+  {
+   "id": "S1760",
+   "citation": "Dao, A. N. C., Sankara, F., Ndiaye, M. M., N'Diaye, A., Pousga, S., Somda, I. & Kenis, M. 2025. Diversity of Termites Used in Poultry Feed in Burkina Faso. Insects.",
+   "url": "https://doi.org/10.3390/insects16070687"
   }
  ]
 }

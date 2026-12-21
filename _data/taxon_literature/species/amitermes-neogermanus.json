@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与产地",
+   "heading_en": "Original description and localities",
+   "heading_es": "Descripción original y localidades",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1922）研究，新芽弓白蚁（<i>Amitermes neogermanus</i>）最初置于旧属 <i>Hamitermes</i>（当时记为 <i>Hamitermes neogermanus</i>，现置于弓白蚁属（<i>Amitermes</i>）），模式系列标本采自南澳大利亚洛夫蒂山脉（Mt. Lofty Ranges）、高勒（Gawler）和安加斯顿（Angaston）。兵蚁全长 5.5 mm，头连上颚长 2.16 mm，头宽 1.17 mm，上颚长 1 mm（很长且呈镰刀状，中部之前具 1 枚尖锐钩状齿），触角 15 节；工蚁全长 5.25 mm，头宽 1.12 mm，触角 15 节。该研究未获有翅成虫。",
+     "text_en": "According to Hill (1922), <i>Amitermes neogermanus</i> was originally placed in the former genus <i>Hamitermes</i> (as <i>Hamitermes neogermanus</i>; now in <i>Amitermes</i>), based on type-series specimens from Mt. Lofty Ranges, Gawler, and Angaston in South Australia. Soldiers measure 5.5 mm in total length, 2.16 mm in head length with mandibles, 1.17 mm in head width, and 1 mm in mandible length (very long and falciform, with a sharp hook-like tooth before the middle), with 15-segmented antennae. Workers measure 5.25 mm in total length and 1.12 mm in head width, with 15-segmented antennae. Winged adults were unknown.",
+     "text_es": "Según Hill (1922), <i>Amitermes neogermanus</i> fue situada originalmente en el antiguo género <i>Hamitermes</i> (como <i>Hamitermes neogermanus</i>; actualmente en <i>Amitermes</i>), a partir de la serie tipo de Mt. Lofty Ranges, Gawler y Angaston, en Australia Meridional. Los soldados miden 5,5 mm de longitud total, 2,16 mm de longitud cefálica con mandíbulas, 1,17 mm de anchura cefálica y 1 mm de longitud mandibular (muy largas y falciformes, con un diente ganchudo agudo antes de la mitad), con antenas de 15 artejos. Las obreras miden 5,25 mm de longitud total y 1,12 mm de anchura cefálica, con antenas de 15 artejos. No se conocían los adultos alados.",
+     "src": [
+      "S0873"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "西澳大利亚小麦带地下白蚁的季节性活动动态（据摘要）",
+   "heading_en": "Seasonal activity of subterranean termites in Western Australian wheatbelt habitats (from abstract)",
+   "heading_es": "Cambios estacionales en la actividad de termitas subterráneas en Australia Occidental (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Abensperg-Traun（1991）研究，1988 年 1 至 11 月在西澳大利亚小麦带的林地、桉树灌丛（mallee）和石楠荒原三类生境采用开沟法采样发现，物种丰富度月均值分别为林地 10 种（5–15）、桉树灌丛 8 种（4–15）和石楠荒原 8 种（5–15），秋季和春季土壤湿度适宜时活动与丰富度最高。新芽弓白蚁（<i>Amitermes neogermanus</i>）和修长冢白蚁（<i>Tumulitermes petilus</i>）在各季节均为林地与桉树灌丛最优势种，夏季两者合计占全部观察记录的 50%（林地）和 82%（桉树灌丛）；而在石楠荒原，多尔比冢白蚁（<i>Tumulitermes dalbiensis</i>，20%）、长毛冢白蚁（<i>Tumulitermes comatus</i>，13%）、<i>Amitermes</i> sp. ‘R’（18%）和红头镰白蚁（<i>Drepanotermes rubriceps</i>，12%）相对丰度无显著季节变化。",
+     "text_en": "According to the abstract of Abensperg-Traun (1991), trench sampling from January to November 1988 in Western Australian wheatbelt reserves recorded monthly mean richness of 10 species in woodland (range 5–15), 8 in mallee (4–15), and 8 in heath (5–15), peaking in autumn and spring. <i>Amitermes neogermanus</i> and <i>Tumulitermes petilus</i> dominated woodland and mallee across all seasons, together representing 50% (woodland) and 82% (mallee) of summer observations. In heath, <i>Tumulitermes dalbiensis</i> (20%), <i>Tumulitermes comatus</i> (13%), <i>Amitermes</i> sp. ‘R’ (18%), and <i>Drepanotermes rubriceps</i> (12%) showed no seasonal shift in relative abundance.",
+     "text_es": "Según el resumen de Abensperg-Traun (1991), el muestreo con zanjas en el cinturón triguero de Australia Occidental (1988) registró una riqueza media mensual de 10 especies en bosque, 8 en mallee y 8 en brezal. <i>Amitermes neogermanus</i> y <i>Tumulitermes petilus</i> dominaron bosque y mallee todo el año (50% y 82% de las observaciones estivales, respectivamente), mientras que en brezal abundaron <i>Tumulitermes dalbiensis</i> (20%), <i>Tumulitermes comatus</i> (13%), <i>Amitermes</i> sp. ‘R’ (18%) y <i>Drepanotermes rubriceps</i> (12%).",
+     "src": [
+      "S1625"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0873",
+   "citation": "Hill, G. F. 1922. On some Australian termites of the genera Drepanotermes, Hamitermes, Leucotermes and others. Bulletin of Entomological Research, 12(4): 363–399.",
+   "url": "https://archive.org/details/biostor-59183"
+  },
+  {
+   "id": "S1625",
+   "citation": "Abensperg-Traun, M. 1991. Seasonal changes in activity of subterranean termite species (Isoptera) in Western Australian wheatbelt habitats. Australian Journal of Ecology.",
+   "url": "https://doi.org/10.1111/j.1442-9993.1991.tb01061.x"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "113 个线粒体基因组的系统发育（2021）",
@@ -154,10 +154,25 @@
    "paragraphs": [
     {
      "text": "根据 Romero Arias 等（2020）研究，对来自非洲（喀麦隆、科特迪瓦）和南美洲（法属圭亚那）的 21 种尖白蚁亚科（Apicotermitinae）工蚁砂囊（前胃）进行的共聚焦激光扫描显微与光学显微观察显示，该亚科砂囊柱状带退化缺失，仅保留具 5 或 6 个垫丘的垫丘带且呈两侧对称（其中 9 种第 1 垫丘完全缺失，仅见 5 个垫丘）。聚类分析将研究物种分为两大类：无骨化武装类群（含所有具兵蚁种及新热带无兵蚁种）和具强骨化武装类群（仅含非洲无兵蚁种）。在软组织层中检测到约 420 nm 的蓝色自发荧光，可能指示类似弹性蛋白（resilin）的存在，有助于缓解食土颗粒通过砂囊时的机械应力。",
-     "text_en": "According to Romero Arias et al. (2020), confocal laser scanning microscopy and transmitted light microscopy of worker gizzards (proventriculi) from 21 species of Apicotermitinae collected in Africa (Cameroon, Côte d'Ivoire) and South America (French Guiana) showed that the columnar belt is absent, leaving a bilaterally symmetrical pulvillar belt of five or six pulvilli (pulvillus 1 is completely absent in nine species). Cluster analysis separated two main groups: armature-less species (including all soldiered taxa and all Neotropical soldierless species examined) and species with strongly sclerotized pulvillar armature (exclusively African soldierless taxa). Blue autofluorescence in soft tissues suggests a resilin-like protein that may reduce mechanical stress on the pulvillar belt during soil particle passage.",
-     "text_es": "Según Romero Arias et al. (2020), el estudio mediante microscopía confocal de barrido láser y microscopía óptica de las mollejas (proventrículos) de obreras de 21 especies de Apicotermitinae recolectadas en África (Camerún, Costa de Marfil) y Sudamérica (Guayana Francesa) demostró que el cinturón columnar está ausente, quedando un cinturón pulvillar bilateralmente simétrico de cinco o seis pulvilos (el pulvilo 1 falta por completo en nueve especies). El análisis de conglomerados separó dos grupos principales: especies sin armadura (que incluyen todos los taxones con soldados y todas las especies neotropicales sin soldados examinadas) y especies con armadura pulvillar fuertemente esclerotizada (exclusivamente taxones africanos sin soldados). La autofluorescencia azul en los tejidos blandos sugiere la presencia de una proteína similar a la resilina que podría reducir el estrés mecánico durante el paso de partículas del suelo.",
+     "text_en": "According to Romero Arias et al. (2020), confocal laser scanning microscopy and transmitted light microscopy of worker gizzards (proventriculi) from 21 species of Apicotermitinae collected in Africa (Cameroon, Côte d'Ivoire) and South America (French Guiana) showed that the columnar belt is absent, leaving a bilaterally symmetrical pulvillar belt of five or six pulvilli (pulvillus 1 is completely absent in nine species). Cluster analysis separated two main groups: armature-less species (including all soldiered taxa and all Neotropical soldierless species examined) and species with strongly sclerotized pulvillar armature (exclusively African soldierless taxa). Blue autofluorescence at about 420 nm in soft tissues suggests a resilin-like protein that may reduce mechanical stress on the pulvillar belt during soil particle passage.",
+     "text_es": "Según Romero Arias et al. (2020), el estudio mediante microscopía confocal de barrido láser y microscopía óptica de las mollejas (proventrículos) de obreras de 21 especies de Apicotermitinae recolectadas en África (Camerún, Costa de Marfil) y Sudamérica (Guayana Francesa) demostró que el cinturón columnar está ausente, quedando un cinturón pulvillar bilateralmente simétrico de cinco o seis pulvilos (el pulvilo 1 falta por completo en nueve especies). El análisis de conglomerados separó dos grupos principales: especies sin armadura (que incluyen todos los taxones con soldados y todas las especies neotropicales sin soldados examinadas) y especies con armadura pulvillar fuertemente esclerotizada (exclusivamente taxones africanos sin soldados). La autofluorescencia azul a unos 420 nm en los tejidos blandos sugiere la presencia de una proteína similar a la resilina que podría reducir el estrés mecánico durante el paso de partículas del suelo.",
      "src": [
       "S0846"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁消化道解剖与分类特征观察方法",
+   "heading_en": "Worker digestive-tract dissection and taxonomic preparation protocol",
+   "heading_es": "Protocolo de disección digestiva y preparación taxonómica de obreras",
+   "paragraphs": [
+    {
+     "text": "根据 Almeida-Azevedo 等（2023）研究，所有新热带区尖白蚁亚科（Apicotermitinae）均无兵蚁品级，绝大多数类群必须依赖工蚁上颚与消化道内部特征进行鉴定。该研究指出，尖白蚁亚科的马氏管着生于中肠（常呈弯曲状或具中肠舌），混合节段可呈现缺失、存在或退化（无中肠舌而仅具斜向中肠部）三种状态，肠瓣座形态对肠刺白蚁属（<i>Compositermes</i>）等类群的鉴定尤为关键，而隐藏白蚁属（<i>Dissimulitermes</i>）的退化板等特征需在剖开肠瓣前原位观察。方法上，建议使用甘油辅助剥离背腹板与消化道，并以聚乙烯醇（PVA）溶解砂囊与肠瓣周围的肌肉以制作半永久装片，但因 PVA 会持续作用并损伤脆弱组织，需注意控制时间。",
+     "text_en": "According to Almeida-Azevedo et al. (2023), all Neotropical Apicotermitinae lack a soldier caste, so most taxa must be identified using worker mandibles and internal digestive-tract characters. In Apicotermitinae, the Malpighian tubules insert at the mesenteron (often sinuous or with a mesenteric tongue), the mixed segment may be absent, present, or vestigial (an oblique portion of the midgut without a mesenteric tongue), enteric valve seating is especially critical for identifying genera such as <i>Compositermes</i>, and certain traits such as the reduced plate of <i>Dissimulitermes</i> must be observed in situ before opening the valve. Methodologically, the authors recommend glycerin for handling and removing tergites/sternites, and polyvinyl alcohol (PVA) to dissolve musculature around the gizzard and enteric valve for semi-permanent slides, warning that PVA continues to act on and can damage delicate tissues.",
+     "text_es": "Según Almeida-Azevedo et al. (2023), todas las Apicotermitinae neotropicales carecen de casta de soldados, por lo que la mayoría de los taxones deben identificarse mediante las mandíbulas y caracteres internos del tubo digestivo de la obrera. En Apicotermitinae, los túbulos de Malpighi se insertan en el mesenterón (a menudo sinuoso o con lengua mesentérica), el segmento mixto puede estar ausente, presente o vestigial (porción oblicua sin lengua mesentérica), la base de la válvula entérica es especialmente relevante para identificar géneros como <i>Compositermes</i>, y rasgos como la placa reducida de <i>Dissimulitermes</i> deben observarse in situ antes de abrir la válvula. Metodológicamente, los autores recomiendan glicerina para retirar terguitos y esternitos, y alcohol polivinílico (PVA) para disolver la musculatura que rodea la molleja y la válvula entérica en preparaciones semipermanentes, advirtiendo que el PVA puede seguir actuando y dañar los tejidos delicados.",
+     "src": [
+      "S0016"
      ]
     }
    ]
@@ -177,6 +192,11 @@
    "id": "S0846",
    "citation": "Romero Arias, J., Chevalier, C., & Roisin, Y. 2020. Anatomical specializations of the gizzard in soil-feeding termites (Termitidae, Apicotermitinae): Taxonomical and functional implications. Arthropod Structure & Development, 57: 100942.",
    "url": "https://doi.org/10.1016/j.asd.2020.100942"
+  },
+  {
+   "id": "S0016",
+   "citation": "Almeida-Azevedo, R., Alves-Oliveira, J., Morais, J. W., Franklin, E., & Azevedo, R. A. 2023. Step-by-step Dissection Protocol of Apicotermitinae Worker (Blattaria: Isoptera). Sociobiology, 70(4): e8503.",
+   "url": "https://doi.org/10.13102/sociobiology.v70i4.8503"
   }
  ],
  "originals": [

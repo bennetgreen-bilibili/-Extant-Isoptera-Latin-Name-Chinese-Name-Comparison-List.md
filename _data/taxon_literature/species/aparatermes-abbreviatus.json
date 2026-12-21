@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "模式地位、分布与系统发育",
+   "heading_en": "Type status, distribution and phylogeny",
+   "heading_es": "Estatus tipo, distribución y filogenia",
+   "paragraphs": [
+    {
+     "text": "根据 Pinzón-Florián 等（2019）研究，缩短弯肠白蚁（<i>Aparatermes abbreviatus</i>）原置于解甲白蚁属（<i>Anoplotermes</i>），后被 Fontes（1986）指定为弯肠白蚁属（<i>Aparatermes</i>）的模式种。其工蚁头壳呈浅黄色至浅橙色（与刺棘弯肠白蚁（<i>Aparatermes thornatus</i>）暗橙至红褐色头壳明显不同）；分布横跨亚马孙南部并向南延伸至阿根廷中部的较干旱地区。在基于 COI 条形码序列的系统发育分析中，缩短弯肠白蚁（<i>Aparatermes abbreviatus</i>）与环带弯肠白蚁（<i>Aparatermes cingulatus</i>）的关系比与刺棘弯肠白蚁（<i>Aparatermes thornatus</i>）和 <i>Aparatermes silvestrii</i> 支系更近。",
+     "text_en": "According to Pinzón-Florián et al. (2019), <i>Aparatermes abbreviatus</i> was formerly placed in <i>Anoplotermes</i> before Fontes (1986) designated it as the type species of <i>Aparatermes</i>. Its worker head capsule ranges from pale yellow to light orange (contrasting with the dark orange to reddish brown head capsule of <i>Aparatermes thornatus</i>). Its distribution straddles southern Amazonia and extends into drier regions southward to central Argentina. In the COI barcode phylogeny, <i>Aparatermes abbreviatus</i> grouped more closely with <i>Aparatermes cingulatus</i> than with the pair formed by <i>Aparatermes thornatus</i> and <i>Aparatermes silvestrii</i>.",
+     "text_es": "Según Pinzón-Florián et al. (2019), <i>Aparatermes abbreviatus</i> se situaba anteriormente en <i>Anoplotermes</i> antes de que Fontes (1986) la designara especie tipo de <i>Aparatermes</i>. La cápsula cefálica de su obrera varía de amarillo pálido a naranja claro (en contraste con el naranja oscuro a pardo rojizo de <i>Aparatermes thornatus</i>). Su distribución abarca el sur de la Amazonia y se extiende hacia regiones más secas hasta el centro de Argentina. En la filogenia basada en el código de barras COI, <i>Aparatermes abbreviatus</i> se agrupó más cerca de <i>Aparatermes cingulatus</i> que del par formado por <i>Aparatermes thornatus</i> y <i>Aparatermes silvestrii</i>.",
+     "src": [
+      "S0413"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0413",
+   "citation": "Pinzón-Florián, O., Scheffrahn, R. H. & Carrijo, T. F. 2019. Aparatermes thornatus (Isoptera: Termitidae: Apicotermitinae), a new species of soldierless termite from northern Amazonia. Florida Entomologist, 102(1): 141–146.",
+   "url": "https://doi.org/10.1653/024.102.0123"
+  }
+ ]
+}

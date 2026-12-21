@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "分类描述",
+   "heading_en": "Taxonomic description",
+   "heading_es": "Descripción taxonómica",
+   "paragraphs": [
+    {
+     "text": "据摘要，Hollande（1982）在《法国昆虫学会通报》第 87 卷描述了来自加那利群岛的木白蚁科（Kalotermitidae）新种罗吉尔双裂白蚁（<i>Bifiditermes rogierae</i>）。",
+     "text_en": "According to the abstract of Hollande (1982), the new Kalotermitidae species <i>Bifiditermes rogierae</i> was described from the Canary Islands in the <i>Bulletin de la Société entomologique de France</i> (vol. 87, pp. 61–70).",
+     "text_es": "Según el resumen de Hollande (1982), se describió la nueva especie de Kalotermitidae <i>Bifiditermes rogierae</i> procedente de las islas Canarias en el <i>Bulletin de la Société entomologique de France</i> (vol. 87, pp. 61–70).",
+     "src": [
+      "S1884"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1884",
+   "citation": "Hollande, A. 1982. Description d'un Termite nouveau des îles Canaries: Bifiditermes rogierae n. sp. [Isopt. Kalotermitidae]. Bulletin de la Société entomologique de France 87(3–4): 61–70.",
+   "url": "https://doi.org/10.3406/bsef.1982.18010"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "2011 年的修订",
@@ -76,6 +76,52 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类沿革与岛屿分布",
+   "heading_en": "Taxonomic history and insular distribution",
+   "heading_es": "Historia taxonómica y distribución insular",
+   "paragraphs": [
+    {
+     "text": "根据 Maiti（2006）研究（当时置于广义鼻白蚁科鼻白蚁亚科，2024 年移入沙白蚁科 <i>Psammotermitidae</i>），原鼻白蚁属（<i>Prorhinotermes</i>）由 Silvestri 于 1909 年以意外原鼻白蚁（<i>Prorhinotermes inopinatus</i>）为模式种建立；全球已知 17 种，主要分布于东洋区（9 种），并扩展至巴布亚区（3 种）、马达加斯加区（1 种）、新热带区（2 种）和新北区（1 种）。",
+     "text_en": "According to Maiti (2006) (who placed the genus in Rhinotermitinae within the broad Rhinotermitidae; the 2024 revision transfers it to <i>Psammotermitidae</i>), <i>Prorhinotermes</i> was established by Silvestri (1909) with <i>Prorhinotermes inopinatus</i> as type species; it contains 17 species, predominantly Oriental (9 species), extending to the Papuan (3), Malagasy (1), Neotropical (2), and Nearctic (1) regions.",
+     "text_es": "Según Maiti (2006) (quien situó al género en Rhinotermitinae dentro de Rhinotermitidae en sentido amplio; la revisión de 2024 lo traslada a <i>Psammotermitidae</i>), <i>Prorhinotermes</i> fue establecido por Silvestri (1909) con <i>Prorhinotermes inopinatus</i> como especie tipo; reúne 17 especies, predominantemente orientales (9), extendiéndose a las regiones Papú (3), Malgache (1), Neotropical (2) y Neártica (1).",
+     "src": [
+      "S0720"
+     ]
+    },
+    {
+     "text": "根据 Maiti（2006）研究，原鼻白蚁属（<i>Prorhinotermes</i>）具单态兵蚁，兵蚁上唇缺少广义鼻白蚁科其他各属普遍具有的涂抹毛刷（daubing brush）；其成员具有典型的岛屿栖息习性，几乎不见于大陆内部，仅在佛罗里达和中美洲沿海地区有大陆分布记录。",
+     "text_en": "According to Maiti (2006), <i>Prorhinotermes</i> has monomorphic soldiers whose labrum lacks the daubing brush present in other genera of the broad Rhinotermitidae; its species exhibit a distinctly insular habit, being absent from continental interiors except for coastal areas of Florida and Central America.",
+     "text_es": "Según Maiti (2006), <i>Prorhinotermes</i> posee soldados monomórficos cuyo labro carece del cepillo aplicador presente en otros géneros de Rhinotermitidae en sentido amplio; sus especies muestran un marcado hábito insular, ausentes en el interior de los continentes salvo en zonas costeras de Florida y Centroamérica.",
+     "src": [
+      "S0720"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁额腺硝基烯烃与内共生菌噬菌体",
+   "heading_en": "Soldier frontal-gland nitroalkenes and endosymbiont bacteriophage",
+   "heading_es": "Nitroalquenos de la glándula frontal y bacteriófago endosimbionte",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Piskorski 等（2007）研究，沟额原鼻白蚁（<i>Prorhinotermes canalifrons</i>）、意外原鼻白蚁（<i>Prorhinotermes inopinatus</i>）和简单原鼻白蚁（<i>Prorhinotermes simplex</i>）3 种原鼻白蚁属（<i>Prorhinotermes</i>）兵蚁的额腺分泌物均由硝基烯烃和倍半萜烃两类化合物组成。主要成分 (E)-1-nitropentadec-1-ene 的个体均值分别为 152、207 和 293 μg；倍半萜组成则具物种特异性，其中简单原鼻白蚁（<i>Prorhinotermes simplex</i>）含 (3Z,6E)-α-farnesene（均值 39 μg/头），而另外两种同时含 (3Z,6E) 与 (3E,6E) 异构体。",
+     "text_en": "According to the abstract of Piskorski et al. (2007), frontal-gland secretions of soldiers in <i>Prorhinotermes canalifrons</i>, <i>Prorhinotermes inopinatus</i>, and <i>Prorhinotermes simplex</i> consist of nitroalkenes and sesquiterpene hydrocarbons. The major component (E)-1-nitropentadec-1-ene averaged 152, 207, and 293 μg/individual, respectively, while sesquiterpene profiles were species-specific (e.g., <i>Prorhinotermes simplex</i> contained 39 μg/individual of (3Z,6E)-α-farnesene, whereas the other two contained both (3Z,6E) and (3E,6E) isomers).",
+     "text_es": "Según el resumen de Piskorski et al. (2007), las secreciones de la glándula frontal de soldados en <i>Prorhinotermes canalifrons</i>, <i>Prorhinotermes inopinatus</i> y <i>Prorhinotermes simplex</i> contienen nitroalquenos e hidrocarburos sesquiterpénicos. El componente principal (E)-1-nitropentadec-1-eno promedió 152, 207 y 293 μg/individuo respectivamente, mientras que los sesquiterpenos mostraron perfiles específicos de especie.",
+     "src": [
+      "S1087"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Pramono 等（2017）研究，在 <i>Prorhinotermes japonicus</i> 肠道纤维素分解原生生物 <i>Pseudotrichonympha</i> sp. 的专性胞内共生菌中，首次报道了一种噬菌体（ProJPt-Bp1）的完整基因组（99,517 bp，含 52 个蛋白编码序列），其基因组呈环状或环状排列且未整合进宿主染色体或质粒；它携带一个 tRNA-Gln (CAG) 基因，可能用于补偿宿主缺少该基因所致的密码子使用偏好差异。",
+     "text_en": "According to the abstract of Pramono et al. (2017), the complete genome (99,517 bp, 52 protein-coding sequences) of a bacteriophage (ProJPt-Bp1) was discovered in the obligate intracellular bacterial symbiont of the cellulolytic protist <i>Pseudotrichonympha</i> sp. inhabiting the gut of <i>Prorhinotermes japonicus</i>. The phage genome was not integrated into the host chromosomes or plasmids and encoded a tRNA-Gln (CAG) gene potentially compensating for codon usage bias—the first report of a phage from a permanent eukaryotic-associated obligate endosymbiont.",
+     "text_es": "Según el resumen de Pramono et al. (2017), se secuenció el genoma completo (99.517 pb, 52 secuencias codificantes) del bacteriófago ProJPt-Bp1 procedente del endosimbionte intracelular obligado del protista celulolítico <i>Pseudotrichonympha</i> sp. en el intestino de <i>Prorhinotermes japonicus</i>. El genoma no estaba integrado en el hospedador y portaba un gen tRNA-Gln (CAG), constituyendo el primer registro de un fago en un endosimbionte obligado asociado permanentemente a eucariotas.",
+     "src": [
+      "S1094"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -97,6 +143,21 @@
    "id": "S0748",
    "citation": "Snyder, T. E. 1925. New termites from the Solomon Islands and Santa Cruz Archipelago—II. Journal of the Washington Academy of Sciences, 15(17): 395–407.",
    "url": "https://archive.org/details/journalofwashin151925wash"
+  },
+  {
+   "id": "S0720",
+   "citation": "Maiti, P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.020.04"
+  },
+  {
+   "id": "S1087",
+   "citation": "Piskorski, R., Hanus, R., Vašíčková, S., Cvačka, J., Šobotník, J., Svatoš, A. & Valterová, I. 2007. Nitroalkenes and sesquiterpene hydrocarbons from the frontal gland of three Prorhinotermes termite species. Journal of Chemical Ecology.",
+   "url": "https://doi.org/10.1007/s10886-007-9341-y"
+  },
+  {
+   "id": "S1094",
+   "citation": "Pramono, A. K., Kuwahara, H., Itoh, T., Toyoda, A., Yamada, A. & Hongoh, Y. 2017. Discovery and complete genome sequence of a bacteriophage from an obligate intracellular symbiont of a cellulolytic protist in the termite gut. Microbes and Environments.",
+   "url": "https://doi.org/10.1264/jsme2.me16175"
   }
  ],
  "originals": [

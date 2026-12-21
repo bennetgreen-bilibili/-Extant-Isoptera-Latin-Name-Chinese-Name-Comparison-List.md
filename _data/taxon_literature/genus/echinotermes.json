@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "建属记述与系统位置（据摘要）",
+   "heading_en": "Genus establishment and phylogenetic position (from abstract)",
+   "heading_es": "Establecimiento del género y posición filogenética (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Castro 等（2018）研究，多刺白蚁属（<i>Echinotermes</i>）以比里巴多刺白蚁（<i>Echinotermes biriba</i>）作为尖白蚁亚科（Apicotermitinae）新属新种建立，依据采自哥伦比亚和秘鲁安第斯—亚马孙山麓的工蚁描述；其肠瓣结构极具鉴别性，基于 COI 基因的贝叶斯系统发育分析支持该属在新热带区尖白蚁亚科（Apicotermitinae）中构成独立分支。",
+     "text_en": "According to the abstract of Castro et al. (2018), <i>Echinotermes</i> was described as a new genus of Apicotermitinae for <i>Echinotermes biriba</i> based on workers collected in the Andean-Amazon Piedmont of Colombia and Peru; its enteric valve armature is remarkably diagnostic, and Bayesian phylogenetic analysis of COI supports it as a distinct terminal among Neotropical Apicotermitinae genera.",
+     "text_es": "Según el resumen de Castro et al. (2018), <i>Echinotermes</i> se describió como nuevo género de Apicotermitinae para <i>Echinotermes biriba</i> a partir de obreras recolectadas en el piedemonte andino-amazónico de Colombia y Perú; su armadura de la válvula entérica es notablemente diagnóstica, y el análisis filogenético bayesiano con el gen COI lo respalda como un linaje independiente entre los géneros neotropicales de Apicotermitinae.",
+     "src": [
+      "S0063"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0063",
+   "citation": "Castro, D., Scheffrahn, R. H. & Carrijo, T. F. 2018. Echinotermes biriba, a new genus and species of soldierless termite from the Colombian and Peruvian Amazon (Termitidae, Apicotermitinae). ZooKeys 748.",
+   "url": "https://doi.org/10.3897/zookeys.748.24253"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "新种描述与模式标本",
@@ -38,6 +38,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "原始记述与形态鉴别",
+   "heading_en": "Original description and diagnostic characters",
+   "heading_es": "Descripción original y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lucena 等（2026）研究，马里扎尔红懒白蚁（<i>Mapinguaritermes marizalensis</i>）描述自巴西亚马孙州卡劳阿里（Carauari）高地森林（terra firme）枯木，与象白蚁属（<i>Nasutitermes</i>）、角象白蚁属（<i>Cornitermes</i>）及尖白蚁亚科（Apicotermitinae）同栖。与同属已知的秘鲁红懒白蚁（<i>Mapinguaritermes peruanus</i>）和大齿红懒白蚁（<i>Mapinguaritermes grandidens</i>）相比，其兵蚁头壳明显更大且更呈近长方形（最大头宽 2.36–2.62 mm，连额管长 3.54–4.06 mm），额管比例更短，上颚更粗壮且缺乏尖锐齿。",
+     "text_en": "According to the abstract of Lucena et al. (2026), <i>Mapinguaritermes marizalensis</i> was described from upland (terra firme) forest dead wood in Carauari, Amazonas, Brazil (co-occurring with <i>Nasutitermes</i>, <i>Cornitermes</i>, and Apicotermitinae). Compared with <i>Mapinguaritermes peruanus</i> and <i>Mapinguaritermes grandidens</i>, soldiers have a conspicuously larger, more subrectangular head capsule (maximum width 2.36–2.62 mm; length with frontal tube 3.54–4.06 mm), a proportionally shorter frontal tube, and stouter mandibles lacking sharp teeth.",
+     "text_es": "Según el resumen de Lucena et al. (2026), <i>Mapinguaritermes marizalensis</i> se describió de madera muerta en bosque de tierra firme en Carauari, Amazonas, Brasil. Frente a <i>Mapinguaritermes peruanus</i> y <i>Mapinguaritermes grandidens</i>, los soldados presentan una cabeza notablemente mayor y más subrectangular (anchura máxima 2,36–2,62 mm; longitud con tubo frontal 3,54–4,06 mm) y mandíbulas más robustas sin dientes agudos.",
+     "src": [
+      "S1838"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -45,6 +60,11 @@
    "id": "S0826",
    "citation": "Lucena, E. F., Cysneiros, G., Figueiredo, R. E. C. R., Rocha, M. M., Haugaasen, T., Peres, C. A., & Vasconcellos, A. 2026. Mapinguaritermes marizalensis, a new species of Syntermitinae (Blattodea, Termitidae) from Brazilian Amazon. Zootaxa 5814(4): 498–512.",
    "url": "https://doi.org/10.11646/zootaxa.5814.4.3"
+  },
+  {
+   "id": "S1838",
+   "citation": "Lucena, E. F. de, Cysneiros, G., Figueiredo, R. E. C. R. de, Rocha, M., Haugaasen, T., Peres, C. A., & Vasconcellos, A. 2026. Mapinguaritermes marizalensis Lucena, Cysneiros & Vasconcellos 2026, sp. nov. Zenodo / Plazi TreatmentBank.",
+   "url": "https://doi.org/10.5281/zenodo.21180522"
   }
  ]
 }

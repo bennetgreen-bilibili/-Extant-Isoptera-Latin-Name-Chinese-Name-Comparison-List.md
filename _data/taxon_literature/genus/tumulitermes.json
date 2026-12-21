@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类与分布",
@@ -23,10 +23,40 @@
    "paragraphs": [
     {
      "text": "据 Williams（1968）的估计，澳大利亚北部的筑垄白蚁每公顷将 6000 m³ 土壤带到地面，其中 1500 m³ 保留在地面、以每年 0.0125 mm 的速度累积，12000 年形成 15 cm 厚的土层，其余 4500 m³ 被冲蚀移走；参与筑垄的有挖掘冢白蚁（Tumulitermes pastinator）与三齿程草象白蚁（Nasutitermes triodiae；程冬保、杨兆芬 2014）。",
-     "text_en": "Citing an estimate by Williams (1968), Cheng and Yang (2014) reports that mound-building termites in northern Australia bring 6000 m³ of soil per hectare to the surface, of which 1500 m³ stays there and accumulates at 0.0125 mm per year, forming 15 cm of soil in 12,000 years, while the remaining 4500 m³ is eroded away; the builders include 挖掘冢白蚁 (Tumulitermes pastinator) and 三齿程草象白蚁 (Nasutitermes triodiae).",
-     "text_es": "Citando una estimación de Williams (1968), Cheng y Yang (2014) refiere que las termitas constructoras del norte de Australia llevan 6000 m³ de suelo por hectárea a la superficie, de los cuales 1500 m³ permanecen allí y se acumulan a 0,0125 mm por año, formando 15 cm de suelo en 12 000 años, mientras los 4500 m³ restantes se erosionan; entre los constructores figuran 挖掘冢白蚁 (Tumulitermes pastinator) y 三齿程草象白蚁 (Nasutitermes triodiae).",
+     "text_en": "Citing an estimate by Williams (1968), Cheng and Yang (2014) reports that mound-building termites in northern Australia bring 6000 m³ of soil per hectare to the surface, of which 1500 m³ stays there and accumulates at 0.0125 mm per year, forming 15 cm of soil in 12,000 years, while the remaining 4500 m³ is eroded away; the builders include <i>Tumulitermes pastinator</i> and <i>Nasutitermes triodiae</i>.",
+     "text_es": "Citando una estimación de Williams (1968), Cheng y Yang (2014) refiere que las termitas constructoras del norte de Australia llevan 6000 m³ de suelo por hectárea a la superficie, de los cuales 1500 m³ permanecen allí y se acumulan a 0,0125 mm por año, formando 15 cm de suelo en 12 000 años, mientras los 4500 m³ restantes se erosionan; entre los constructores figuran <i>Tumulitermes pastinator</i> y <i>Nasutitermes triodiae</i>.",
      "src": [
       "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级异常与中间型",
+   "heading_en": "Caste anomalies and intercastes",
+   "heading_es": "Anomalías de casta e intercastas",
+   "paragraphs": [
+    {
+     "text": "据摘要，Gay（1968）描述了一批冢白蚁属（<i>Tumulitermes</i>）标本中的 2 个异常个体：其外形基本似兵蚁，但在触角、头壳、上颚及翅芽存在等方面表现出多项繁殖品级特征，属于在高等白蚁中相当罕见的兵蚁—繁殖蚁中间型。",
+     "text_en": "According to the abstract of Gay (1968), two aberrant specimens of <i>Tumulitermes</i> were described that appeared basically soldier-like yet displayed reproductive-caste characters in the antennae, head capsule, mandibles, and presence of wing rudiments—representing soldier–reproductive intercastes, which are rare in higher termites.",
+     "text_es": "Según el resumen de Gay (1968), se describieron dos ejemplares aberrantes de <i>Tumulitermes</i> con aspecto básicamente de soldado pero con rasgos de la casta reproductora en antenas, cápsula cefálica, mandíbulas y esbozos alares, constituyendo intercastas soldado–reproductor poco comunes en termitas superiores.",
+     "src": [
+      "S1725"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "澳大利亚象白蚁亚科筑丘行为的平行演化",
+   "heading_en": "Parallel evolution of mound building in Australian Nasutitermitinae",
+   "heading_es": "Evolución paralela de la construcción de montículos en Nasutitermitinae australianos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Beasley-Hall 等（2018）研究，澳大利亚象白蚁亚科（Nasutitermitinae）中的两个主要谱系——象白蚁属（<i>Nasutitermes</i>）和冢白蚁属（<i>Tumulitermes</i>）——分别从树栖祖先和土/木栖祖先平行演化出筑丘行为。通过环境生态位模拟与祖先生态位重建发现，尽管象白蚁类存在导致生态位分化的生态物种形成证据，但降水、温度和土壤组成等非生物因子均未与筑丘行为呈一致相关性，筑丘种的环境耐受限制变量亦无规律趋势；这表明筑丘行为的演化历史较为复杂，巢群扩张与防御等生物因子可能在其起源中发挥了关键作用。",
+     "text_en": "According to the abstract of Beasley-Hall et al. (2018), two Australian lineages of Nasutitermitinae—composed primarily of <i>Nasutitermes</i> and <i>Tumulitermes</i>—evolved mound-building behavior in parallel from arboreal and soil/wood-nesting ancestors, respectively. Using environmental niche modeling and ancestral niche reconstruction, the study found strong evidence for ecological speciation leading to niche divergence, yet no abiotic variable (precipitation, temperature, or soil composition) was consistently correlated with mound building, nor was there a trend in variables limiting environmental tolerances. The authors suggest a complex evolutionary history in which biotic factors such as colony expansion and protection may have played a key role.",
+     "text_es": "Según el resumen de Beasley-Hall et al. (2018), dos linajes australianos de Nasutitermitinae —compuestos principalmente por <i>Nasutitermes</i> y <i>Tumulitermes</i>— evolucionaron la construcción de montículos en paralelo a partir de ancestros arbóreos y nidificadores de suelo/madera, respectivamente. Mediante modelado de nicho ambiental y reconstrucción de nichos ancestrales se halló evidencia de especiación ecológica con divergencia de nicho, pero ninguna variable abiótica (precipitación, temperatura o composición del suelo) se correlacionó de forma consistente con la construcción de montículos, ni hubo tendencia en los límites de tolerancia ambiental. Esto sugiere una historia evolutiva compleja donde factores bióticos como la expansión y protección de la colonia pudieron ser clave.",
+     "src": [
+      "S1679"
      ]
     }
    ]
@@ -36,6 +66,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1725",
+   "citation": "Gay, F. J. 1968. Soldier-reproductive intercastes in a species of Tumulitermes (Isoptera: Termitidae). Australian Journal of Entomology.",
+   "url": "https://doi.org/10.1111/j.1440-6055.1968.tb00708.x"
+  },
+  {
+   "id": "S1679",
+   "citation": "Beasley-Hall, P. G., Chui, J. N., Arab, D. A., & Lo, N. C. (2018). Evidence for a complex evolutionary history of mound building in the Australian nasute termites (Nasutitermitinae). Biological Journal of the Linnean Society, 126(1), 160-170.",
+   "url": "https://doi.org/10.1093/biolinnean/bly187"
   }
  ],
  "originals": [

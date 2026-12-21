@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "西非林缘至萨赫勒的分布",
@@ -254,6 +254,231 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "蚁丘热调节与通风机制",
+   "heading_en": "Mound thermoregulation and ventilation mechanisms",
+   "heading_es": "Termorregulación y ventilación de los montículos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Korb（2003）研究，对勇猛大白蚁（<i>Macrotermes bellicosus</i>）的综述表明，其蚁丘虽可实现热稳态，但环境温度亦产生显著影响；在较凉爽森林生境中，蚁丘结构趋向减少代谢热散失，却在大型巢群中带来气体交换受限、巢温偏低与 CO2 升高之权衡，且通风方式由热带草原白昼高效的环流通风转为森林中效率较低的向上气流，从而对传统的“热虹吸通风”范式提出质疑。",
+     "text_en": "According to the abstract of Korb (2003), research on <i>Macrotermes bellicosus</i> demonstrates that while mounds achieve thermal homeostasis, ambient temperature also exerts a strong influence; in cooler forest habitats, mound architecture conserves metabolic heat at the expense of gas exchange in large colonies (yielding lower temperatures and higher CO2), shifting from efficient daytime circular ventilation in savannahs to less efficient upward air movement in forests and challenging the classic thermosiphon-ventilation paradigm.",
+     "text_es": "Según el resumen de Korb (2003), los estudios sobre <i>Macrotermes bellicosus</i> muestran que aunque los montículos logran homeostasis térmica, la temperatura ambiental también influye notablemente; en bosques más fríos la arquitectura conserva el calor metabólico pero limita el intercambio gaseoso en colonias grandes (temperaturas más bajas y mayor CO2), pasando de la ventilación circular diurna eficiente de la sabana a un flujo ascendente menos eficiente y cuestionando el paradigma clásico del termosifón.",
+     "src": [
+      "S0954"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "繁殖蚁长寿与转座子防御机制（据摘要）",
+   "heading_en": "Reproductives' longevity and transposon defense (from abstract)",
+   "heading_es": "Longevidad de los reproductores y defensa frente a transposones (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Elsner 等（2018）研究，野外勇猛大白蚁（<i>Macrotermes bellicosus</i>）年轻与年老繁殖蚁（蚁后及蚁王）的基因表达差异极小，提示衰老可忽略不计；相反，年老大工蚁中大量与转座子（TEs）相关的基因上调，且通常用于生殖系沉默转座子的 piRNA 通路基因仅在年老大工蚁中下调，说明繁殖蚁通过持续维持 piRNA 防御实现长达数十年的寿命。",
+     "text_en": "According to the abstract of Elsner et al. (2018), gene-expression patterns differed little between young and old wild reproductives (queens and kings) of <i>Macrotermes bellicosus</i>, implying negligible aging, whereas old major workers showed strong up-regulation of transposable-element (TE)-related genes and down-regulation of the germline-associated piRNA silencing pathway only in old major workers, explaining the extreme longevity of termite reproductives.",
+     "text_es": "Según el resumen de Elsner et al. (2018), los patrones de expresión génica apenas difirieron entre reproductores jóvenes y viejos (reinas y reyes) de <i>Macrotermes bellicosus</i> en la naturaleza, lo que sugiere un envejecimiento insignificante; en cambio, las obreras mayores viejas presentaron una fuerte regulación al alza de genes relacionados con elementos transponibles (TE) y una regulación a la baja de la vía piRNA solo en ellas, explicando la notable longevidad de los reproductores.",
+     "src": [
+      "S0956"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁丘空间分布格局",
+   "heading_en": "Spatial patterning of mounds",
+   "heading_es": "Patrón espacial de los montículos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Korb 与 Linsenmair（2001）研究，在科特迪瓦科莫埃国家公园，勇猛大白蚁（<i>Macrotermes bellicosus</i>）蚁丘在灌木稀树草原密度较高，在廊道林中很少。不区分龄级时蚁丘呈随机分布；但在稀树草原按龄级分析后，大型老巢群呈较规则分布（受种内食物竞争驱动），而与老巢群共存的小型幼巢群呈聚集分布（受斑块状适宜微气候条件驱动）。",
+     "text_en": "According to the abstract of Korb and Linsenmair (2001), mound densities of <i>Macrotermes bellicosus</i> in Comoé National Park (Côte d'Ivoire) were high in shrub savannah and low in gallery forest. Although mounds appeared randomly distributed overall, separating age classes in the savannah revealed that small, young colonies were aggregated when coexisting with larger, older colonies, which were more regularly distributed—reflecting patchily distributed suitable microclimates for young colonies and intraspecific food competition among older colonies.",
+     "text_es": "Según el resumen de Korb y Linsenmair (2001), en el Parque Nacional de Comoé (Costa de Marfil), las densidades de montículos de <i>Macrotermes bellicosus</i> fueron altas en la sabana arbustiva y bajas en el bosque de galería. Al separar clases de edad en la sabana, las colonias jóvenes pequeñas mostraron distribución agregada junto a colonias viejas mayores, cuya distribución fue más regular, reflejando microclimas parcheados y competencia intraespecífica por alimento respectivamente.",
+     "src": [
+      "S0999"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁丘高 CO2 环境对拮抗真菌的抑制",
+   "heading_en": "Elevated mound CO2 inhibits fungal antagonists",
+   "heading_es": "El CO2 elevado del montículo inhibe hongos antagonistas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Schmidt 等（2023）研究，模拟勇猛大白蚁（<i>Macrotermes bellicosus</i>）蚁丘内部环境测试 5% CO2 对相关真菌的影响表明，高浓度 CO2 显著抑制广谱拮抗真菌曲霉属（<i>Aspergillus</i>）、球孢白僵菌（<i>Beauveria bassiana</i>）和布氏绿僵菌（<i>Metarhizium brunneum</i>）的菌丝生长与分生孢子产生，而对共生作物鸡枞菌属（<i>Termitomyces</i>）及专性伴生菌伪炭角菌属（<i>Pseudoxylaria</i>）总体具有净促进作用（属内不同菌株存在差异），说明蚁丘微气候可作为培菌白蚁防御病原真菌的额外防线。",
+     "text_en": "According to the abstract of Schmidt et al. (2023), testing 5% CO2—reflecting elevated levels inside <i>Macrotermes bellicosus</i> mounds—showed significant suppression of mycelial growth and conidia production in the generalist fungi <i>Aspergillus</i> sp., <i>Beauveria bassiana</i>, and <i>Metarhizium brunneum</i>, while exerting an overall net positive effect on the symbiotic crop <i>Termitomyces</i> and specialist stowaway <i>Pseudoxylaria</i> (with strain-level variation). Thus, mound-generated CO2 provides an adaptive layer of defense protecting fungus gardens.",
+     "text_es": "Según el resumen de Schmidt et al. (2023), una atmósfera con 5 % de CO2 (similar a la de los montículos de <i>Macrotermes bellicosus</i>) redujo significativamente el crecimiento micelial y la producción de conidios de los hongos generalistas <i>Aspergillus</i> sp., <i>Beauveria bassiana</i> y <i>Metarhizium brunneum</i>, mientras tuvo un efecto neto positivo sobre <i>Termitomyces</i> y <i>Pseudoxylaria</i>.",
+     "src": [
+      "S1181"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菌圃化学组成与地理变异（据摘要）",
+   "heading_en": "Chemical composition and geographic variation of fungus combs (from abstract)",
+   "heading_es": "Composición química y variación geográfica de los panales fúngicos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Gnangui（2023）研究，在科特迪瓦 10 个地点采集的勇猛大白蚁（<i>Macrotermes bellicosus</i>）蚁丘菌圃（栽培鸡枞菌属 <i>Termitomyces</i> 的基质）含水量介于 46.73 ± 0.7% 至 48.73 ± 1.59% 之间，呈酸性且无论采样地点如何 pH 均趋近 4.1。主要组分中纤维素含量为 26.04 ± 1.46% 至 28.33 ± 1.34%，木质素含量为 15.59 ± 0.98% 至 18.64 ± 1.13%，蛋白质与灰分亦随地点变化，但菌圃不含脂肪。主成分分析（PCA）依据化学组成将 10 个地点的菌圃分为 3 组，这些分组与当地植被、气候和土壤特征所区分的地理位置相对应。",
+     "text_en": "According to the abstract of Gnangui (2023), fungus combs—the plant-derived substrate used to cultivate <i>Termitomyces</i>—collected from mounds of <i>Macrotermes bellicosus</i> at ten localities in Côte d’Ivoire had moisture levels ranging from 46.73 ± 0.7% to 48.73 ± 1.59% and were acidic, with pH values tending toward 4.1 regardless of sampling origin. Among major constituents, cellulose ranged from 26.04 ± 1.46% to 28.33 ± 1.34% and lignin from 15.59 ± 0.98% to 18.64 ± 1.13%; proteins and ash varied across sites, while the fungus combs contained no fat. Principal component analysis (PCA) separated the samples into three groups corresponding to geographic locations distinguished by vegetation, climate, and soil.",
+     "text_es": "Según el resumen de Gnangui (2023), los panales fúngicos —sustrato vegetal en el que se cultiva <i>Termitomyces</i>— recolectados en montículos de <i>Macrotermes bellicosus</i> en diez localidades de Costa de Marfil presentaron una humedad de entre 46.73 ± 0.7% y 48.73 ± 1.59% y un pH ácido cercano a 4.1 independientemente de su origen. Entre los componentes principales, la celulosa osciló entre 26.04 ± 1.46% y 28.33 ± 1.34% y la lignina entre 15.59 ± 0.98% y 18.64 ± 1.13%; las proteínas y cenizas variaron según el sitio, y los panales carecían de grasa. El análisis de componentes principales (PCA) distinguió tres grupos correspondientes a zonas geográficas diferenciadas por su vegetación, clima y suelo.",
+     "src": [
+      "S1299"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菌圃挥发性有机物",
+   "heading_en": "Fungus-comb volatile organic compounds",
+   "heading_es": "Compuestos orgánicos volátiles de la cámara fúngica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Vidkjaer 等（2025）研究，在自然状态下的健康勇猛大白蚁（<i>Macrotermes bellicosus</i>）巢及遭 <i>Pseudoxylaria</i> 侵占衰败的菌圃中共鉴定出 443 种挥发性有机化合物（VOCs）；巢内挥发物主要由菌圃释放并含白蚁贡献，其中长松蒎酮（longipinocarvone）和长马鞭烯酮（longiverbenone）仅在菌圃衰败过程中释放，且菌圃与 <i>Pseudoxylaria</i> 生物量挥发物中均检测到多种具抗菌活性的成分及氧化脂质。",
+     "text_en": "According to the abstract of Vidkjaer et al. (2025), 443 volatile organic compounds (VOCs) were identified across healthy natural <i>Macrotermes bellicosus</i> nests and decaying fungus combs taken over by <i>Pseudoxylaria</i> spp.; nest volatilomes were composed mainly of fungus comb VOCs with termite contributions, longipinocarvone and longiverbenone were emitted only during comb decay, and both comb and <i>Pseudoxylaria</i> biomass volatilomes contained antimicrobial VOCs alongside oxylipins.",
+     "text_es": "Según el resumen de Vidkjaer et al. (2025), se identificaron 443 compuestos orgánicos volátiles (COV) en nidos naturales sanos de <i>Macrotermes bellicosus</i> y cámaras fúngicas en deterioro invadidas por <i>Pseudoxylaria</i> spp.; los volatilomas del nido se compusieron principalmente de COV de la cámara fúngica con aportes de las termitas, la longipinocarvona y la longiverbenona se emitieron únicamente durante el deterioro, y tanto la cámara como la biomasa de <i>Pseudoxylaria</i> presentaron COV antimicrobianos junto con oxilipinas.",
+     "src": [
+      "S1221"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "昆虫病原线虫生物防治潜力（据摘要）",
+   "heading_en": "Biocontrol potential of entomopathogenic nematodes (from abstract)",
+   "heading_es": "Potencial de control biológico con nematodos entomopatógenos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zadji 等（2014）研究，室内垂直沙柱生物测定表明，来自贝宁南部的 28 株 <i>Heterorhabditis sonorensis</i>、1 株本土 <i>Heterorhabditis indica</i> 及 1 株印度 <i>Heterorhabditis indica</i> 均具巡游型搜寻策略，可在 3 天内于长 20 cm 的沙柱中迁移、侵染并杀死柑橘害虫勇猛大白蚁（<i>Macrotermes bellicosus</i>）工蚁，但仅 3 株 <i>Heterorhabditis sonorensis</i> 在最大测试深度造成 100% 死亡率。选取的 9 株菌株半数致死浓度（LC<sub>50</sub>）为每头白蚁 9–16 条感染期幼虫（IJ），40 条/头可致 80% 死亡率；半数致死时间（LT<sub>50</sub>）以 <i>Heterorhabditis sonorensis</i> Ze2 最短（23.30 h），Yokon 最长（34.76 h），本土 <i>Heterorhabditis indica</i> 为 24.07 h；所有供试菌株均能在该白蚁工蚁体内繁殖，其中 Yokon 产率最高（20,213 条/头），Ze2 毒力最强。",
+     "text_en": "According to the abstract of Zadji et al. (2014), vertical sand-column bioassays showed that 28 isolates of <i>Heterorhabditis sonorensis</i> and one indigenous isolate of <i>Heterorhabditis indica</i> from southern Benin, plus one <i>Heterorhabditis indica</i> isolate from India, used a cruiser search strategy and could migrate, infect, and kill workers of <i>Macrotermes bellicosus</i> in 20 cm sand columns over 3 days, though only three <i>Heterorhabditis sonorensis</i> isolates caused 100% mortality at the greatest depth. Among nine selected isolates, LC<sub>50</sub> values ranged from 9 to 16 infective juveniles (IJ) per termite, and 40 IJ per termite caused 80% mortality; LT<sub>50</sub> was lowest for <i>Heterorhabditis sonorensis</i> Ze2 (23.30 h), highest for Yokon (34.76 h), and 24.07 h for indigenous <i>Heterorhabditis indica</i>. All tested isolates reproduced in workers (peaking at 20,213 IJ/termite for Yokon), with Ze2 being the most virulent.",
+     "text_es": "Según el resumen de Zadji et al. (2014), bioensayos en columnas verticales de arena mostraron que 28 aislados de <i>Heterorhabditis sonorensis</i> y uno nativo de <i>Heterorhabditis indica</i> del sur de Benín, junto con un aislado indio de <i>Heterorhabditis indica</i>, emplearon una estrategia de búsqueda activa y lograron migrar, infectar y matar obreras de <i>Macrotermes bellicosus</i> en columnas de 20 cm durante 3 días, aunque solo tres aislados de <i>Heterorhabditis sonorensis</i> causaron un 100% de mortalidad a máxima profundidad. En nueve aislados seleccionados, la CL<sub>50</sub> osciló entre 9 y 16 juveniles infectivos (IJ) por termita y 40 IJ por termita causaron un 80% de mortalidad; el TL<sub>50</sub> mínimo correspondió a <i>Heterorhabditis sonorensis</i> Ze2 (23.30 h), el máximo a Yokon (34.76 h) y 24.07 h al aislado nativo de <i>Heterorhabditis indica</i>. Todos se reprodujeron en las obreras (máximo de 20,213 IJ/termita en Yokon), siendo Ze2 el más virulento.",
+     "src": [
+      "S1145"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "作为辅助食品的营养强化价值（据摘要）",
+   "heading_en": "Nutritional value in enriched complementary foods (from abstract)",
+   "heading_es": "Valor nutricional en alimentos complementarios enriquecidos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Adepoju 与 Ajayi（2016）研究，在尼日利亚伊巴丹分飞期采集的勇猛大白蚁（<i>Macrotermes bellicosus</i>）有翅成虫经烘烤、去翅、磨粉后，按 0%、10%、15% 和 20% 的比例掺入发酵玉米粉与高粱粉中制成 8 种婴幼儿辅助食品。随着掺入比例增加，混合食品的水分与碳水化合物含量显著下降，而粗蛋白、灰分、脂肪、钙、铁、锌、维生素 B<sub>3</sub>、B<sub>6</sub>、B<sub>12</sub> 及 β-胡萝卜素含量均显著提高（<i>P</i> < 0.05）；抗营养因子水平极低且不构成健康风险，表明该种可用于强化谷物辅食。",
+     "text_en": "According to the abstract of Adepoju and Ajayi (2016), swarming adults of <i>Macrotermes bellicosus</i> collected in Ibadan, Nigeria, were roasted, de-winged, powdered, and blended into fermented corn and sorghum flours at 0%, 10%, 15%, and 20% inclusion levels to produce eight complementary foods. Increasing termite inclusion significantly decreased moisture and carbohydrate contents while significantly increasing crude protein, ash, fat, calcium, iron, zinc, vitamins B<sub>3</sub>, B<sub>6</sub>, and B<sub>12</sub>, and beta-carotene (<i>P</i> < 0.05). Antinutritional factor levels were insignificantly low and posed no health risk.",
+     "text_es": "Según el resumen de Adepoju y Ajayi (2016), adultos enjambrantes de <i>Macrotermes bellicosus</i> recolectados en Ibadán (Nigeria) fueron tostados, desprovistos de alas, molidos e incorporados a harinas fermentadas de maíz y sorgo al 0%, 10%, 15% y 20% para elaborar ocho alimentos complementarios. Al aumentar la proporción de termita disminuyeron significativamente la humedad y los carbohidratos, mientras que aumentaron significativamente la proteína bruta, cenizas, grasa, calcio, hierro, zinc, vitaminas B<sub>3</sub>, B<sub>6</sub> y B<sub>12</sub>, y betacaroteno (<i>P</i> < 0.05), con niveles insignificantes de factores antinutricionales.",
+     "src": [
+      "S1171"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁作为水产饲料蛋白源（据摘要）",
+   "heading_en": "Soldiers as a protein source in fish feed (from abstract)",
+   "heading_es": "Soldados como fuente proteica en alimento para peces (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thomas 等（2023）研究，在尼日利亚巴耶尔萨州以勇猛大白蚁（<i>Macrotermes bellicosus</i>）兵蚁完全替代鱼粉配制“白蚁粉饲料”（TM），并与常规饲料（CM）对比饲喂非洲塘鲺（<i>Clarias gariepinus</i>）幼鱼（共 36 尾）。TM 的粗蛋白（49.7% 对 43.5%）、灰分（11.5% 对 8.39%）、粗纤维（6.0% 对 4.5%）及总能量（3086.0 对 2646.5 kcal/kg）显著高于常规饲料；饲喂 TM 的幼鱼在末重、增重、体长、增长量、特定生长率、相对生长率、饲料效率和蛋白质效率比上均显著更优（<i>P</i> < 0.05），而饲料转化率、肥满度与存活率差异不显著。",
+     "text_en": "According to the abstract of Thomas et al. (2023), soldier termites of <i>Macrotermes bellicosus</i> were used to completely replace fishmeal in a termite meal (TM) diet compared against conventional meal (CM) in feeding trials with 36 juvenile <i>Clarias gariepinus</i> in Bayelsa State, Nigeria. TM contained significantly higher crude protein (49.7% vs. 43.5%), ash (11.5% vs. 8.39%), crude fiber (6.0% vs. 4.5%), and total energy (3086.0 vs. 2646.5 kcal/kg), but lower crude lipid (5.9% vs. 6.6%) and carbohydrate (0.3% vs. 0.6%). Juveniles fed TM achieved significantly higher final weight, weight gain, final length, length gain, specific and relative growth rates, feed efficiency, and protein efficiency ratio (<i>P</i> < 0.05), with no significant differences in feed conversion ratio, condition factor, or survival.",
+     "text_es": "Según el resumen de Thomas et al. (2023), en el estado de Bayelsa (Nigeria) se utilizaron soldados de <i>Macrotermes bellicosus</i> para sustituir totalmente la harina de pescado en una dieta de harina de termita (TM) comparada con una dieta convencional (CM) en 36 juveniles de <i>Clarias gariepinus</i>. La TM presentó mayores contenidos significativos de proteína bruta (49.7% frente a 43.5%), cenizas (11.5% frente a 8.39%), fibra bruta (6.0% frente a 4.5%) y energía total (3086.0 frente a 2646.5 kcal/kg), y menores niveles de lípidos y carbohidratos. Los peces alimentados con TM registraron valores significativamente superiores en peso final, ganancia de peso, longitud, tasas de crecimiento y eficiencia proteica (<i>P</i> < 0.05), sin diferencias significativas en conversión alimentaria ni supervivencia.",
+     "src": [
+      "S1297"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "对昆虫病原线虫的品级敏感性差异",
+   "heading_en": "Caste susceptibility to entomopathogenic nematodes",
+   "heading_es": "Susceptibilidad por casta a nematodos entomopatógenos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zadji 等（2014）研究，室内测定贝宁 4 株昆虫病原线虫（每头白蚁 50 条侵染期幼虫，48 小时后）发现，勇猛大白蚁（<i>Macrotermes bellicosus</i>）与西部三脉白蚁（<i>Trinervitermes occidentalis</i>）兵蚁均比工蚁更敏感。对勇猛大白蚁（<i>Macrotermes bellicosus</i>）工蚁死亡率达 75.0%–96.3%（兵蚁被侵入比例达 13.2%–18.6%），两株 <i>Heterorhabditis</i> 菌株 LC50 最低（11 条侵染期幼虫）；且全部受试线虫均可在两种白蚁体内完成繁殖循环。",
+     "text_en": "According to the abstract of Zadji et al. (2014), bioassays of four entomopathogenic nematode isolates from Benin (50 infective juveniles/termite) showed soldiers of both <i>Macrotermes bellicosus</i> and <i>Trinervitermes occidentalis</i> were more susceptible than workers. Worker mortality in <i>Macrotermes bellicosus</i> ranged from 75.0% to 96.3% at 48 h (LC50 as low as 11 IJ for two <i>Heterorhabditis</i> isolates), and all tested isolates recycled within both termite species.",
+     "text_es": "Según el resumen de Zadji et al. (2014), bioensayos con cuatro nematodos entomopatógenos de Benín (50 juveniles infectivos/termita) mostraron mayor susceptibilidad de los soldados frente a los obreros en <i>Macrotermes bellicosus</i> y <i>Trinervitermes occidentalis</i>. La mortalidad obrera en <i>Macrotermes bellicosus</i> fue de 75,0–96,3 % a las 48 h y todos los aislamientos completaron su ciclo en ambas especies.",
+     "src": [
+      "S1649"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "腰果种植园群落演替",
+   "heading_en": "Assemblage succession in cashew plantations",
+   "heading_es": "Sucesión de ensamblajes en plantaciones de anacardo",
+   "paragraphs": [
+    {
+     "text": "据摘要，Tra Bi 等（2020）在科特迪瓦费尔凯地区沿 3 年、14 年和 20 年以上三个腰果（<i>Anacardium occidentale</i>）种植园龄级梯度开展 100 m×2 m 样线调查，共记录 13 种白蚁（分属 2 科 5 亚科），包括勇猛大白蚁（<i>Macrotermes bellicosus</i>）、几内亚钩白蚁（<i>Ancistrotermes guineensis</i>）、十字钩白蚁（<i>Ancistrotermes crucifer</i>）、好斗伪刺白蚁（<i>Pseudacanthotermes militaris</i>）、阴暗富勒白蚁（<i>Fulleritermes tenebricus</i>）及完胜弓白蚁（<i>Amitermes evuncifer</i>）等。14 年样地香农多样性指数最高（H′ = 1.80）；幼龄园以培菌白蚁为主（3.5 个体/m²），而老龄园以食土白蚁占优势（0.5–9 个体/m²）。",
+     "text_en": "According to the abstract of Tra Bi et al. (2020), 100 m × 2 m transect surveys across three cashew (<i>Anacardium occidentale</i>) plantation age classes (3, 14, and >20 years) in Ferké, Côte d'Ivoire, recorded 13 termite species across two families and five subfamilies, including <i>Macrotermes bellicosus</i>, <i>Ancistrotermes guineensis</i>, <i>Ancistrotermes crucifer</i>, <i>Pseudacanthotermes militaris</i>, <i>Fulleritermes tenebricus</i>, and <i>Amitermes evuncifer</i>. Shannon diversity was highest in the 14-year plot (H′ = 1.80). Fungus-growers dominated young plantations (3.5 ind./m²), whereas soil-feeders dominated older plantations (0.5–9 ind./m²).",
+     "text_es": "Según el resumen de Tra Bi et al. (2020), muestreos en transectos de 100 m × 2 m en tres clases de edad de plantaciones de anacardo (<i>Anacardium occidentale</i>) (3, 14 y >20 años) en Ferké, Costa de Marfil, registraron 13 especies de termitas en dos familias y cinco subfamilias, incluyendo <i>Macrotermes bellicosus</i>, <i>Ancistrotermes guineensis</i>, <i>Ancistrotermes crucifer</i>, <i>Pseudacanthotermes militaris</i>, <i>Fulleritermes tenebricus</i> y <i>Amitermes evuncifer</i>. La diversidad de Shannon fue máxima en la parcela de 14 años (H′ = 1,80). Las cultivadoras de hongos abundaron en parcelas jóvenes (3,5 ind./m²), mientras que las humívoras dominaron las plantaciones antiguas (0,5–9 ind./m²).",
+     "src": [
+      "S1734"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁水分关系与群体耐干燥效应",
+   "heading_en": "Worker water relations and group desiccation resistance",
+   "heading_es": "Relaciones hídricas de las obreras y resistencia grupal a la desecación",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Abushama（1974）研究，在 34°C 干燥空气中，勇猛大白蚁（<i>Macrotermes bellicosus</i>）与成对三脉白蚁（<i>Trinervitermes geminatus</i>）的工蚁均因总体蒸腾而快速失水，前者在不足 300 分钟内死亡，后者在 450 分钟死亡；但 5 头或 10 头成群工蚁的耐受性均高于单头个体。在不同温度干燥空气中，两物种单头工蚁约在 41°C 死亡，而 5 头与 10 头群组分别在 43°C 与 45°C 死亡。勇猛大白蚁失重达初始体重的 50% 后仍可存活，成对三脉白蚁则在失重约 60% 后死亡。此外，勇猛大白蚁单头工蚁的耗氧量显著高于群组个体，且 34°C 干燥空气下群组内的温湿度与周围环境无显著差异。",
+     "text_en": "According to the abstract of Abushama (1974), workers of <i>Macrotermes bellicosus</i> and <i>Trinervitermes geminatus</i> lost water rapidly in dry air at 34°C, dying in less than 300 minutes and 450 minutes, respectively, although groups of five and ten showed greater resistance than solitary individuals. In dry air across temperatures, solitary workers of both species died near 41°C, whereas groups of five and ten died at 43°C and 45°C. <i>Macrotermes bellicosus</i> survived losing up to 50% of initial weight, whereas <i>Trinervitermes geminatus</i> died after losing about 60%. Oxygen uptake in <i>Macrotermes bellicosus</i> was much higher in solitary workers than in groups, while temperature and relative humidity inside groups at 34°C did not differ significantly from the surroundings.",
+     "text_es": "Según el resumen de Abushama (1974), en aire seco a 34°C las obreras de <i>Macrotermes bellicosus</i> y <i>Trinervitermes geminatus</i> perdieron agua rápidamente, muriendo en menos de 300 minutos y en 450 minutos respectivamente, aunque en grupos de cinco y diez mostraron mayor resistencia que en aislamiento. En aire seco a distintas temperaturas, las obreras solitarias de ambas especies murieron cerca de 41°C, mientras que los grupos de cinco y diez murieron a 43°C y 45°C. <i>Macrotermes bellicosus</i> sobrevivió perdiendo hasta el 50% de su peso inicial, mientras que <i>Trinervitermes geminatus</i> murió tras perder cerca del 60%. Además, el consumo de O₂ en <i>Macrotermes bellicosus</i> fue mucho mayor en obreras solitarias que en grupos, sin diferencias significativas de temperatura o humedad interna respecto al ambiente a 34°C.",
+     "src": [
+      "S1690"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "乌干达大型蚁丘动态与寿命（据摘要）",
+   "heading_en": "Mound population dynamics and longevity in Uganda (from abstract)",
+   "heading_es": "Dinámica y longevidad de montículos grandes en Uganda (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Pomeroy（1976）研究，在乌干达坎帕拉附近 2 个样地连续 3 年追踪大型蚁丘体积变化显示，勇猛大白蚁（<i>Macrotermes bellicosus</i>）蚁丘前 3 年近线性生长至约 2.4 m<sup>3</sup>（无明显季节性），此后放缓至最大 4–6 m<sup>3</sup>。勇猛大白蚁蚁丘平均寿命约 10 年（而单巢群平均存活仅 4 年），对照的伪刺白蚁属（<i>Pseudacanthotermes</i>）分别为 5 年与 2.5 年；部分蚁丘在原巢死亡后会被重新定殖。新鲜搬运出土速率至少约 10 m<sup>3</sup>·ha<sup>−1</sup>·yr<sup>−1</sup>，通风道数量随蚁丘体积增大而增多。",
+     "text_en": "According to the abstract of Pomeroy (1976), a 3-year study near Kampala, Uganda, showed that <i>Macrotermes bellicosus</i> mounds grew roughly linearly and aseasonally to ~2.4 m<sup>3</sup> in 3 years, then more slowly to a maximum of 4–6 m<sup>3</sup>. Mean mound lifespan was ~10 years (vs. 4 years mean colony survival); corresponding values for <i>Pseudacanthotermes</i> spp. were 5 and 2.5 years, with some dead mounds recolonized. Minimum soil translocation to the surface was ~10 m<sup>3</sup>·ha<sup>−1</sup>·yr<sup>−1</sup>, and ventilation shaft number increased with mound volume.",
+     "text_es": "Según el resumen de Pomeroy (1976), un estudio de 3 años cerca de Kampala (Uganda) reveló que los montículos de <i>Macrotermes bellicosus</i> crecieron de forma aproximadamente lineal y sin variación estacional hasta ~2.4 m<sup>3</sup> en 3 años, alcanzando luego un máximo de 4–6 m<sup>3</sup>. La longevidad media del montículo fue de ~10 años (4 años por colonia), frente a 5 y 2.5 años en <i>Pseudacanthotermes</i> spp., con recolonización ocasional de montículos muertos. El aporte mínimo de suelo fresco fue de ~10 m<sup>3</sup>·ha<sup>−1</sup>·año<sup>−1</sup>.",
+     "src": [
+      "S1894"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "筑丘土壤颗粒选择背景（据摘要）",
+   "heading_en": "Background on soil-particle selection in mound building (from abstract)",
+   "heading_es": "Contexto sobre la selección de partículas del suelo en la construcción de montículos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Abe、Yamamoto 与 Wakatsuki（2009）引言性摘要所述，该研究聚焦尼日利亚热带稀树草原砂壤土链上勇猛大白蚁（<i>Macrotermes bellicosus</i>）筑丘时的土壤颗粒选择行为，以探讨白蚁利用黏粒与唾液／排泄物改善结构稳定性、引起区域土壤搬运并塑造生态斑块的工程效应。（注：原摘要仅含研究背景与问题陈述，未给出实测粒径数据。）",
+     "text_en": "According to the abstract of Abe, Yamamoto, and Wakatsuki (2009), the study focuses on soil-particle selection by mound-building <i>Macrotermes bellicosus</i> along a sandy loam soil catena in a Nigerian tropical savanna, addressing how termites improve structural stability using clay particles and saliva/excreta and act as ecological engineers. (The available abstract contains background framing without quantitative particle-size results.)",
+     "text_es": "Según el resumen de Abe, Yamamoto y Wakatsuki (2009), el estudio aborda la selección de partículas del suelo por <i>Macrotermes bellicosus</i> a lo largo de una catena de suelos franco-arenosos en una sabana tropical de Nigeria, en el marco del papel de las termitas como ingenieros ecológicos. (El resumen disponible solo recoge el planteamiento de fondo sin datos cuantitativos.)",
+     "src": [
+      "S1900"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "尼日利亚贝努埃州建筑危害调查",
+   "heading_en": "Building infestation survey in Benue State, Nigeria",
+   "heading_es": "Estudio de infestación de edificaciones en Benue, Nigeria",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Omudu 等（2025）研究，对尼日利亚贝努埃州 4 个城乡地方政府区 400 户受访者的住宅调查显示，总体白蚁侵害率高达 71.4%，且老旧建筑（50 年以上 29.0%，60 年以上 23.3%）受侵比例显著更高；主要侵害种为勇猛大白蚁（<i>Macrotermes bellicosus</i>）与马六甲大白蚁（<i>Macrotermes malaccensis</i>）。",
+     "text_en": "According to the abstract of Omudu et al. (2025), household inspections and surveys (400 participants) across four urban and rural areas in Benue State, Nigeria, recorded an overall termite infestation rate of 71.4%, with <i>Macrotermes bellicosus</i> and <i>Macrotermes malaccensis</i> as the predominant building pests.",
+     "text_es": "Según el resumen de Omudu et al. (2025), la inspección de viviendas en cuatro áreas de Benue (Nigeria; 400 participantes) registró una tasa de infestación del 71,4 %, siendo <i>Macrotermes bellicosus</i> y <i>Macrotermes malaccensis</i> las especies predominantes.",
+     "src": [
+      "S1962"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -275,6 +500,81 @@
    "id": "S0736",
    "citation": "Kemp, P. B. 1955. The termites of north-eastern Tanganyika: their distribution and biology. Bulletin of Entomological Research, 46: 113–135.",
    "url": "https://archive.org/details/bulletin-of-entomological-research_1955-1956_46"
+  },
+  {
+   "id": "S0954",
+   "citation": "Korb, J. 2003. Thermoregulation and ventilation of termite mounds. Naturwissenschaften.",
+   "url": "https://doi.org/10.1007/s00114-002-0401-4"
+  },
+  {
+   "id": "S0956",
+   "citation": "Elsner, D., Meusemann, K. & Korb, J. 2018. Longevity and transposon defense, the case of termite reproductives. Proceedings of the National Academy of Sciences of the United States of America.",
+   "url": "https://doi.org/10.1073/pnas.1804046115"
+  },
+  {
+   "id": "S0999",
+   "citation": "Korb, J. & Linsenmair, K. E. 2001. The causes of spatial patterning of mounds of a fungus-cultivating termite: results from nearest-neighbour analysis and ecological studies. Oecologia.",
+   "url": "https://doi.org/10.1007/s004420000597"
+  },
+  {
+   "id": "S1181",
+   "citation": "Schmidt, S., Bos, N., Murphy, R., Koné, N., Silué, K. S., Meyling, N., & Poulsen, M. 2023. Make the environment protect you from disease: elevated CO2 inhibits antagonists of the fungus-farming termite symbiosis. Frontiers in Ecology and Evolution.",
+   "url": "https://www.frontiersin.org/articles/10.3389/fevo.2023.1134492/pdf"
+  },
+  {
+   "id": "S1299",
+   "citation": "Gnangui, A. I. A. 2023. The Influence of Geographical Location of the nest on Chemical Composition of Termite Macrotermes Bellicosus Fungus Comb Collected in Cote d'Ivoire. International Journal of Science and Research (IJSR).",
+   "url": "http://dx.doi.org/10.21275/sr23511032315"
+  },
+  {
+   "id": "S1221",
+   "citation": "Vidkjaer, N. H., Schmidt, S., Davie-Martin, C., Silué, K. S., Koné, N., Rinnan, R. & Poulsen, M. 2025. Volatile Organic Compounds of Diverse Origins and Their Changes Associated With Cultivar Decay in a Fungus-Farming Termite. Environmental Microbiology 27: e70049.",
+   "url": "https://doi.org/10.1111/1462-2920.70049"
+  },
+  {
+   "id": "S1145",
+   "citation": "Zadji, L., Baimey, H., Afouda, L., Moens, M. & Decraemer, W. 2014. Effectiveness of different Heterorhabditis isolates from Southern Benin for biocontrol of the subterranean termite, Macrotermes bellicosus (Isoptera: Macrotermitinae), in laboratory trials. Nematology.",
+   "url": "https://doi.org/10.1163/15685411-00002749"
+  },
+  {
+   "id": "S1171",
+   "citation": "Adepoju, O. T. & Ajayi, K. 2016. Nutrient Composition and Adequacy of two Locally Formulated Winged Termite (Macrotermes Bellicosus) Enriched Complementary Foods. Journal of Food Research 5(4): 79.",
+   "url": "https://doi.org/10.5539/jfr.v5n4p79"
+  },
+  {
+   "id": "S1297",
+   "citation": "Thomas, C. N., Bubu-Davies, O. A. & Otayoor, R. A. 2023. Utilization of Soldier Termite (Macrotermes bellicosus) in Fish Feed Production in Bayelsa State, Nigeria. Journal of Aquatic Sciences 37(1).",
+   "url": "https://doi.org/10.4314/jas.v37i1.1"
+  },
+  {
+   "id": "S1649",
+   "citation": "Zadji, L., Baïmey, H., Afouda, L., Moens, M., & Decraemer, W. 2014. Comparative susceptibility of Macrotermes bellicosus and Trinervitermes occidentalis (Isoptera: Termitidae) to entomopathogenic nematodes from Benin. Nematology.",
+   "url": "https://doi.org/10.1163/15685411-00002800"
+  },
+  {
+   "id": "S1734",
+   "citation": "Tra Bi, C. S., Yeboue, N. L., Kpassou, A. D. S., Konaté, S., Kouassi-Kouassi, P., Senan, S., & Tano, Y. 2020. Structure des assemblages de termites (Insecta: Blattodea) le long d'un gradient d'âge d'anacardiers (Anacardium occidentale L.) dans la région de Ferké (Côte d'Ivoire). Entomologie faunistique - Faunistic Entomology.",
+   "url": "https://doi.org/10.25518/2030-6318.4748"
+  },
+  {
+   "id": "S1690",
+   "citation": "Abushama, F. T. (1974). Water-relations of the termites Macrotermes bellicosus (Smeathman) and Trinervitermes geminatus (Wasmann). Zeitschrift für Angewandte Entomologie, 75(1-4), 124-134.",
+   "url": "https://doi.org/10.1111/j.1439-0418.1974.tb01838.x"
+  },
+  {
+   "id": "S1894",
+   "citation": "Pomeroy, D. E. 1976. Studies on a population of large termite mounds in Uganda. Ecological Entomology.",
+   "url": "https://doi.org/10.1111/j.1365-2311.1976.tb01204.x"
+  },
+  {
+   "id": "S1900",
+   "citation": "Abe, S. S., Yamamoto, S. & Wakatsuki, T. 2009. Soil-particle selection by the mound-building termite Macrotermes bellicosus on a sandy loam soil catena in a Nigerian tropical savanna. Journal of Tropical Ecology.",
+   "url": "https://doi.org/10.1017/s0266467409006142"
+  },
+  {
+   "id": "S1962",
+   "citation": "Omudu, E., Avar-Tsue, S., & Upwa, E. 2025. Termite damage to buildings in Benue State, Nigeria: termite diversity and nature of attacks, economic cost of maintenance and residents' perception and control. American Journal of Entomology 9(4).",
+   "url": "https://doi.org/10.11648/j.aje.20250904.12"
   }
  ],
  "originals": [

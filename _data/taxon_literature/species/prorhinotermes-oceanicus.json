@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "1902 年原始记述",
+   "heading_en": "Original description in 1902",
+   "heading_es": "Descripción original en 1902",
+   "paragraphs": [
+    {
+     "text": "根据 Wasmann（1902）研究，海洋原鼻白蚁（<i>Prorhinotermes oceanicus</i>，当时作为新种置于旧组合 <i>Arrhinotermes oceanicus</i>，现依 2024 年拆分归沙白蚁科 Psammotermitidae）基于大洋洲的有翅成虫建立：无翅体长 4–4.5 mm、含翅体长 9–9.5 mm，体光亮黄褐色，头圆卵形、囟点开放，单眼极小且靠近复眼，翅膜如皱褶薄绢纸般密布细点，前缘域端部具 3–4 条弱横脉。",
+     "text_en": "According to Wasmann (1902), <i>Prorhinotermes oceanicus</i> (originally described as <i>Arrhinotermes oceanicus</i>; now placed in Psammotermitidae under the 2024 classification) was established from winged imagos from Oceania: body length 4–4.5 mm (9–9.5 mm with wings), glossy yellowish brown, oval-rounded head with an open fontanelle, very small ocelli close to the eyes, wings densely pitted like crumpled tissue paper, and 3–4 weak cross-veins near the apex of the costal area.",
+     "text_es": "Según Wasmann (1902), <i>Prorhinotermes oceanicus</i> (descrita originalmente como <i>Arrhinotermes oceanicus</i>; actualmente ubicada en Psammotermitidae según la clasificación de 2024) se estableció a partir de imagos alados de Oceanía: longitud corporal de 4–4,5 mm (9–9,5 mm con alas), color pardo amarillento brillante, cabeza oval-redondeada con fontanela abierta, ocelos muy pequeños cercanos a los ojos, alas densamente punteadas como papel de seda arrugado y 3–4 venas transversales débiles cerca del ápice del área costal.",
+     "src": [
+      "S0868"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0868",
+   "citation": "Wasmann, E. 1902. Termiten, Termitophilen und Myrmekophilen gesammelt auf Ceylon. Zoologische Jahrbücher, Abteilung für Systematik, Geographie und Biologie der Tiere 17: 99–164.",
+   "url": "https://archive.org/details/biostor-99619"
+  }
+ ]
+}

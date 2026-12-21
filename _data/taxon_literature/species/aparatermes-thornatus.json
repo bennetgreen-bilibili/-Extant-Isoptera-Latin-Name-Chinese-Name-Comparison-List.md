@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "新种描述与模式产地",
+   "heading_en": "New species description and type locality",
+   "heading_es": "Descripción de la nueva especie y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Pinzón-Florián 等（2019）研究，刺棘弯肠白蚁（<i>Aparatermes thornatus</i>）是新热带无兵蚁白蚁属弯肠白蚁属（<i>Aparatermes</i>）的第 4 个种，仅依据工蚁品级描述（有翅成虫未知）。模式产地为厄瓜多尔奥雷亚纳省亚苏尼国家公园（Parque Nacional Yasuni，巢群 EC1334，2011 年 6 月 2 日采集），其他模式系列产地包括法属圭亚那 Eau Crique 森林、哥伦比亚卡萨纳雷省 Villanueva 及特立尼达和多巴哥 Mount Harris。该种为已知 4 种弯肠白蚁属（<i>Aparatermes</i>）中体型最小者，工蚁头壳呈暗橙色至红褐色（区别于同属其他种的浅黄色至浅橙色）；19 头工蚁（来自 7 个巢群）的量度为：头长至上颚侧基 0.63–0.93 mm（均值 0.80 mm），头最宽 0.82–1.11 mm（均值 0.92 mm），前胫节长 0.53–0.84 mm（均值 0.68 mm），胫节指数 0.11–0.19（均值 0.16）。其肠瓣由 6 个覆鳞片纹饰的垫构成，且每个肠瓣垫前基部均具 1 枚刺状突起。",
+     "text_en": "According to Pinzón-Florián et al. (2019), <i>Aparatermes thornatus</i> is the fourth described species of the Neotropical soldierless genus <i>Aparatermes</i>, described solely from the worker caste (imago unknown). The type locality is Parque Nacional Yasuni, Francisco de Orellana, Ecuador (colony EC1334, collected 2 June 2011), with additional type-series material from Eau Crique Forest (French Guiana), Villanueva, Casanare (Colombia), and Mount Harris (Trinidad and Tobago). It is the smallest known species of <i>Aparatermes</i>, with a dark orange to reddish brown worker head capsule (versus pale yellow to light orange in congeners). Measurements of 19 workers from 7 colonies are: head length to lateral base of mandibles 0.63–0.93 mm (mean 0.80 mm), maximum head width 0.82–1.11 mm (mean 0.92 mm), protibia length 0.53–0.84 mm (mean 0.68 mm), and tibia index 0.11–0.19 (mean 0.16). Its enteric valve comprises 6 scaly cushions, each bearing a thorn-like spine near its anterior base.",
+     "text_es": "Según Pinzón-Florián et al. (2019), <i>Aparatermes thornatus</i> es la cuarta especie descrita del género neotropical sin soldados <i>Aparatermes</i>, basada únicamente en la casta obrera (imago desconocido). La localidad tipo es el Parque Nacional Yasuní, Francisco de Orellana, Ecuador (colonia EC1334, recolectada el 2 de junio de 2011), con material adicional de la serie tipo procedente de Eau Crique Forest (Guayana Francesa), Villanueva, Casanare (Colombia) y Mount Harris (Trinidad y Tobago). Es la especie más pequeña conocida de <i>Aparatermes</i>, con la cápsula cefálica de la obrera de color naranja oscuro a pardo rojizo (frente al amarillo pálido a naranja claro en las especies congéneres). Las medidas de 19 obreras de 7 colonias son: longitud cefálica hasta la base lateral de las mandíbulas 0,63–0,93 mm (media 0,80 mm), anchura máxima cefálica 0,82–1,11 mm (media 0,92 mm), longitud de la protibia 0,53–0,84 mm (media 0,68 mm) e índice tibial 0,11–0,19 (media 0,16). Su válvula entérica consta de 6 cojinetes escamosos, cada uno provisto de una espina semejante a un aguijón cerca de su base anterior.",
+     "src": [
+      "S0413"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "生态、分布与分子系统发育",
+   "heading_en": "Ecology, distribution and molecular phylogeny",
+   "heading_es": "Ecología, distribución y filogenia molecular",
+   "paragraphs": [
+    {
+     "text": "根据 Pinzón-Florián 等（2019）研究，刺棘弯肠白蚁（<i>Aparatermes thornatus</i>）工蚁肠道内絮状物表明其可能取食富含有机质的碎屑；作者推测其较深的体色可能反映该种工蚁与腹爆白蚁属（<i>Ruptitermes</i>）类似，具有露天觅食习性。该种当前已知分布自亚马孙北部延伸至特立尼达和多巴哥。基于 652 bp 线粒体 COI 条形码序列（BOLD 登录号 ABV3376、AAU1550）的贝叶斯系统发育分析显示，此前 Bourguignon 等（2016a）报道的未定种样本（BLAST 相似度 97%）落入刺棘弯肠白蚁（<i>Aparatermes thornatus</i>）支系内，且刺棘弯肠白蚁（<i>Aparatermes thornatus</i>）与同属物种 <i>Aparatermes silvestrii</i> 互为姐妹种。",
+     "text_en": "According to Pinzón-Florián et al. (2019), the flocculent gut contents of <i>Aparatermes thornatus</i> workers suggest feeding on rich organic debris, and the authors hypothesize that their darker coloration may indicate open-air foraging similar to species of <i>Ruptitermes</i>. Its known distribution extends from northern Amazonia into Trinidad and Tobago. In a Bayesian phylogeny based on 652 bp of the mitochondrial COI barcode region (BOLD accessions ABV3376 and AAU1550), an unnamed sample reported by Bourguignon et al. (2016a) (97% BLAST similarity) clustered within <i>Aparatermes thornatus</i>, which was recovered as sister to its congener <i>Aparatermes silvestrii</i>.",
+     "text_es": "Según Pinzón-Florián et al. (2019), el contenido intestinal floculento de las obreras de <i>Aparatermes thornatus</i> sugiere una alimentación basada en detritos orgánicos ricos, y los autores plantean la hipótesis de que su coloración más oscura podría reflejar un forrajeo a cielo abierto similar al de las especies de <i>Ruptitermes</i>. Su distribución conocida se extiende desde el norte de la Amazonia hasta Trinidad y Tobago. En una filogenia bayesiana basada en 652 pb de la región código de barras del gen mitocondrial COI (accesos BOLD ABV3376 y AAU1550), una muestra sin nombrar citada por Bourguignon et al. (2016a) (97% de similitud en BLAST) se agrupó dentro de <i>Aparatermes thornatus</i>, que resultó hermana de su congénere <i>Aparatermes silvestrii</i>.",
+     "src": [
+      "S0413"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0413",
+   "citation": "Pinzón-Florián, O., Scheffrahn, R. H. & Carrijo, T. F. 2019. Aparatermes thornatus (Isoptera: Termitidae: Apicotermitinae), a new species of soldierless termite from northern Amazonia. Florida Entomologist, 102(1): 141–146.",
+   "url": "https://doi.org/10.1653/024.102.0123"
+  }
+ ]
+}

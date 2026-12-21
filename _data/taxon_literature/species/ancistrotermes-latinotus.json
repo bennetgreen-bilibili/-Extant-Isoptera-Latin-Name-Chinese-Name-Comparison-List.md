@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "研究记述",
@@ -60,6 +60,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "克鲁格国家公园干旱期的取食与泥被行为",
+   "heading_en": "Foraging and soil-runway activity during drought in Kruger National Park",
+   "heading_es": "Forrajeo y actividad de galerías de suelo durante la sequía en Kruger",
+   "paragraphs": [
+    {
+     "text": "根据 Braack（1995）研究，在南非克鲁格国家公园 Tshokwane 与 Mazithi 水坝之间，宽背钩白蚁（<i>Ancistrotermes latinotus</i>）与土白蚁属（<i>Odontotermes</i>）未定种是造成数月内草本与非禾本科植物完全光秃、仅余树木与裸土的主要类群；北部可乐豆木灌丛与河岸林中两者修筑的泥被极为发达，其中宽背钩白蚁（<i>Ancistrotermes latinotus</i>）在 Pafuri 河岸林尤为丰富。该种标本采自覆盖新落枯叶与小枝的指状泥被、树干上的宽片状泥被、松动树皮下，以及干涸大象粪便内部及表面的泥被之中。",
+     "text_en": "According to Braack (1995), between Tshokwane and Mazithi Dam in Kruger National Park, South Africa, <i>Ancistrotermes latinotus</i> and an undetermined <i>Odontotermes</i> species were the principal termites responsible for completely stripping grass and forbs within a few months, leaving only trees and bare earth; soil runways built by both taxa were abundant in northern mopaneveld and riverine woodland, with <i>Ancistrotermes latinotus</i> particularly abundant in the riparian forest of Pafuri. Specimens were recovered from finger-like soil runways over recently fallen leaves and twigs, beneath broad sheet runways along tree trunks, under loose bark, and in runways within and covering drying elephant dung.",
+     "text_es": "Según Braack (1995), entre Tshokwane y la presa Mazithi en el Parque Nacional Kruger (Sudáfrica), <i>Ancistrotermes latinotus</i> y una especie de <i>Odontotermes</i> fueron los principales responsables de desnudar por completo hierbas y plantas herbáceas en pocos meses, dejando solo árboles y suelo desnudo; sus galerías de tierra abundaban en el mopaneveld septentrional y el bosque ribereño, con <i>Ancistrotermes latinotus</i> especialmente abundante en el bosque ribereño de Pafuri. Los ejemplares se hallaron en galerías digitiformes sobre hojas y ramitas recién caídas, bajo amplias láminas de tierra en troncos, bajo corteza suelta y dentro o sobre estiércol seco de elefante.",
+     "src": [
+      "S0265"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -72,6 +87,11 @@
    "id": "S0610",
    "citation": "Harris, W. V. 1966. The genus Ancistrotermes (Isoptera). Bulletin of the British Museum (Natural History), Entomology 18: 1–20.",
    "url": "https://archive.org/details/biostor-113626"
+  },
+  {
+   "id": "S0265",
+   "citation": "Braack, L. E. O. 1995. Seasonal activity of savanna termites during and after severe drought. Koedoe 38(1): 73–82.",
+   "url": "https://doi.org/10.4102/koedoe.v38i1.307"
   }
  ]
 }

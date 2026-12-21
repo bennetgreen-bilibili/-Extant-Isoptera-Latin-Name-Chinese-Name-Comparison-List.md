@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "肠道纤维素酶",
@@ -60,6 +60,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道嗜碱木聚糖降解菌",
+   "heading_en": "Alkaliphilic xylanolytic bacterium from the gut",
+   "heading_es": "Bacteria alcalófila xilanolítica del intestino",
+   "paragraphs": [
+    {
+     "text": "根据 Ohkuma 等（2003）研究，自日本冲绳县采集的食土台湾华扭白蚁（<i>Sinocapritermes mushae</i>，该研究当时置于广义白蚁亚科（Termitinae），本站现置于瘤白蚁亚科（Mirocapritermitinae））肠道中分离出一株嗜碱且降解木聚糖的细菌 SM-XY60（保藏号 JCM10914）。该菌株为严格好氧、产椭圆形芽孢的杆菌，属于类芽孢杆菌属（<i>Paenibacillus</i>）但与已知种明显不同，可在 pH 6.5–10.5 生长（最适 pH 9、37 °C），在含 1% 碳酸钾（K₂CO₃）的碱性培养基中生长良好而在 1% 碳酸钠（Na₂CO₃）中不生长，且在 5% 氯化钠下受到抑制，提示其对富含钾离子的碱性肠道环境具有生理适应。",
+     "text_en": "According to Ohkuma et al. (2003), an alkaliphilic, xylanolytic bacterium designated strain SM-XY60 (deposited as JCM10914) was isolated from the gut of the soil-feeding termite <i>Sinocapritermes mushae</i> collected in Okinawa Prefecture, Japan (placed by the authors in Termitinae sensu lato; currently placed in Mirocapritermitinae on this site). The strictly aerobic, ellipsoidal endospore-forming rod belongs to <i>Paenibacillus</i> but is distinct from known species; it grows at pH 6.5–10.5 (optimum pH 9, 37 °C), thrives in alkaline medium with 1% K₂CO₃ but fails to grow when replaced by 1% Na₂CO₃, and is inhibited by 5% NaCl, indicating physiological adaptation to the potassium-rich alkaline gut environment.",
+     "text_es": "Según Ohkuma et al. (2003), se aisló una bacteria alcalófila y xilanolítica denominada cepa SM-XY60 (depositada como JCM10914) del intestino de la termita geófaga <i>Sinocapritermes mushae</i> recolectada en la prefectura de Okinawa, Japón (ubicada entonces en Termitinae sensu lato; actualmente en Mirocapritermitinae en este sitio). El bacilo estrictamente aerobio formador de endosporas elipsoidales pertenece a <i>Paenibacillus</i>, pero difiere de las especies conocidas; crece entre pH 6,5 y 10,5 (óptimo pH 9, 37 °C), prospera en medio alcalino con 1 % de K₂CO₃ pero no con 1 % de Na₂CO₃, y se inhibe con 5 % de NaCl, lo que refleja adaptación fisiológica al intestino alcalino rico en potasio.",
+     "src": [
+      "S0230"
+     ]
+    },
+    {
+     "text": "根据 Ohkuma 等（2003）研究，台湾华扭白蚁（<i>Sinocapritermes mushae</i>）肠道分离株 SM-XY60 仅在碱性条件下大量产生木聚糖酶：在 pH 10 培养时酶活性达 0.54 U/mg 蛋白，而在中性 pH 下几乎检测不到（不足 0.07 U/mg 蛋白）。该木聚糖酶最适反应温度为 55 °C，在 pH 5–9.5 范围内仍保留最适水平 80% 以上的活性；此外该菌株在碱性和中性条件下均具较弱的纤维素降解活性，可能参与土壤中半纤维素与纤维素的消化。",
+     "text_en": "According to Ohkuma et al. (2003), strain SM-XY60 from the gut of <i>Sinocapritermes mushae</i> produced xylanase abundantly only under alkaline conditions: activity reached 0.54 U/mg protein when grown at pH 10, versus less than 0.07 U/mg protein at neutral pH. The enzyme showed optimal activity at 55 °C and retained more than 80% of its optimal activity between pH 5 and 9.5; the strain also exhibited weak cellulolytic activity under both alkaline and neutral conditions, suggesting a role in digesting hemicellulose and cellulose in ingested soil.",
+     "text_es": "Según Ohkuma et al. (2003), la cepa SM-XY60 aislada del intestino de <i>Sinocapritermes mushae</i> solo produjo xilanasa en abundancia bajo condiciones alcalinas: la actividad alcanzó 0,54 U/mg de proteína a pH 10, frente a menos de 0,07 U/mg a pH neutro. La enzima presentó una temperatura óptima de 55 °C y mantuvo más del 80 % de su actividad óptima entre pH 5 y 9,5; la cepa mostró además una débil actividad celulolítica tanto en medio alcalino como neutro, lo que sugiere su participación en la digestión de hemicelulosa y celulosa en el suelo ingerido.",
+     "src": [
+      "S0230"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -76,6 +99,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0230",
+   "citation": "Ohkuma, M., Shimizu, H., Thongaram, T., Kosono, S., Moriya, K., Trakulnaleamsai, S., Noparatnaraporn, N. & Kudo, T. 2003. An alkaliphilic and xylanolytic Paenibacillus species isolated from the gut of a soil-feeding termite. Microbes and Environments 18(3): 145–151.",
+   "url": "https://doi.org/10.1264/jsme2.18.145"
   }
  ],
  "originals": []

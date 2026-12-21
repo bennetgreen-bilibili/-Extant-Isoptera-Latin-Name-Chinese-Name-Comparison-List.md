@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类与分布",
@@ -45,6 +45,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道微生物组与纤毛虫记录",
+   "heading_en": "Gut microbiome profile and ciliate detection",
+   "heading_es": "Perfil del microbioma intestinal y detección de ciliados",
+   "paragraphs": [
+    {
+     "text": "根据 Abdul Rahman 等（2015）研究，对美国亚利桑那州采集的 8 份颚钩白蚁属（<i>Gnathamitermes</i>）样品进行的 SSU rRNA 扩增子焦磷酸测序（该属首次非培养肠道微生物组数据）显示，细菌占 99.7%、古菌占 0.1%、原生生物占 0.2%。值得注意的是，半数样品中意外检出低丰度（0.2%–0.5%）的与纤毛虫 <i>Clevelandella</i> 近缘的系统型（序列相似度 98%），提示原生生物可能在高等白蚁失去鞭毛虫后被重新获得，或跨越该演化转变以极低数量存留。此外，多食性取食差异（食草与食粪）在加权 Soergel 分析中会引起肠道细菌门相对丰度的次级变化。",
+     "text_en": "According to Abdul Rahman et al. (2015), SSU rRNA amplicon pyrosequencing of eight <i>Gnathamitermes</i> samples from Arizona, USA—the first culture-independent gut microbiome profile for the genus—recovered 99.7% bacteria, 0.1% archaea, and 0.2% protists. Unexpectedly, half of the samples contained a low-abundance (0.2%–0.5%) phylotype closely related to the ciliate <i>Clevelandella</i> (98% sequence identity), suggesting that protists were either reacquired after their loss in higher termites or persisted at low abundance across that evolutionary transition. In addition, dietary differences within this polyphagous genus (grass versus dung feeding) drove secondary shifts in bacterial phylum relative abundance under weighted Soergel analysis.",
+     "text_es": "Según Abdul Rahman et al. (2015), la pirosecuenciación de amplicones de ARNr SSU de ocho muestras de <i>Gnathamitermes</i> de Arizona (EE. UU.) —el primer perfil independiente de cultivo del microbioma intestinal para el género— registró un 99,7 % de bacterias, un 0,1 % de arqueas y un 0,2 % de protistas. De modo inesperado, la mitad de las muestras contenía un filotipo de baja abundancia (0,2 %–0,5 %) próximo al ciliado <i>Clevelandella</i> (98 % de identidad), lo que sugiere una readquisición tras la pérdida de protistas en termitas superiores o su persistencia en baja densidad. Además, las diferencias dietéticas (pasto frente a estiércol) en este género polífago provocaron cambios secundarios en la abundancia relativa bacteriana.",
+     "src": [
+      "S0135"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -56,6 +71,11 @@
    "id": "S0716",
    "citation": "Light, S. F. 1930–1932. The California species of the genus Amitermes Silvestri (Isoptera), pp. 173–214; Contribution toward a revision of the American species of Amitermes Silvestri, pp. 355–414. University of California Publications in Entomology, Vol. 5.",
    "url": "https://archive.org/details/in.ernet.dli.2015.25454"
+  },
+  {
+   "id": "S0135",
+   "citation": "Abdul Rahman, N., Parks, D. H., Willner, D. L., Engelbrektson, A. L., Goffredi, S. K., Warnecke, F., Scheffrahn, R. H. & Hugenholtz, P. 2015. A molecular survey of Australian and North American termite genera indicates that vertical inheritance is the primary force shaping termite gut microbiomes. Microbiome 3: 5.",
+   "url": "https://doi.org/10.1186/s40168-015-0067-8"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革与异名核定",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "巴西圣保罗甘蔗田群落中的优势地位（据摘要）",
+   "heading_en": "Dominance in Brazilian sugarcane termite communities (from abstract)",
+   "heading_es": "Dominancia en comunidades de termitas de caña de azúcar en Brasil (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Junqueira 等（2015）研究，在巴西圣保罗州 53 个市镇甘蔗田的 22 个白蚁类群调查中，白蚁科（Termitidae）占 96.51%，具沟异白蚁（<i>Heterotermes sulcatus</i>，原文置于广义鼻白蚁科，依 2024 年分类现归异白蚁科 Heterotermitidae）占 3.5%；其中发黑新扭白蚁（<i>Neocapritermes opacus</i>）出现频率最高（29.26%），其次为成堆角象白蚁（<i>Cornitermes cumulans</i>，13.10%）。",
+     "text_en": "According to the abstract of Junqueira et al. (2015), across 53 municipalities of São Paulo, Brazil, Termitidae comprised 96.51% of termite occurrences in sugarcane plantations (with <i>Heterotermes sulcatus</i>—cited in Rhinotermitidae, now Heterotermitidae under the 2024 split—at 3.5%), and <i>Neocapritermes opacus</i> was the single most frequent species (29.26%), followed by <i>Cornitermes cumulans</i> (13.10%).",
+     "text_es": "Según el resumen de Junqueira et al. (2015), en plantaciones de caña de azúcar de 53 municipios de São Paulo, Brasil, Termitidae representó el 96,51% de las ocurrencias (y <i>Heterotermes sulcatus</i>, citada en Rhinotermitidae y hoy en Heterotermitidae según la clasificación de 2024, el 3,5%), siendo <i>Neocapritermes opacus</i> la especie más frecuente (29,26%), seguida de <i>Cornitermes cumulans</i> (13,10%).",
+     "src": [
+      "S1166"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0061",
    "citation": "Krishna, K. & Araujo, R. L. 1968. A revision of the neotropical termite genus Neocapritermes (Isoptera, Termitidae, Termitinae). Bulletin of the American Museum of Natural History 138(3): 83–130.",
    "url": "https://archive.org/details/bulletin-american-museum-natural-history-138-085-130"
+  },
+  {
+   "id": "S1166",
+   "citation": "Junqueira, L. K., Gonçalves, E. R. & Teixeira, L. M. C. 2015. Termite Communities in Sugarcane Plantations in Southeastern Brazil: an Ecological Approach. EntomoBrasilis 8(2): 502.",
+   "url": "https://doi.org/10.12741/ebrasilis.v8i2.502"
   }
  ]
 }

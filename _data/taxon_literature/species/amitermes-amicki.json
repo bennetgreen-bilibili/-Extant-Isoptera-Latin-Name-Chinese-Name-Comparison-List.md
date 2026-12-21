@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与形态比较（阿鲁巴）",
+   "heading_en": "Original description and morphological comparison (Aruba)",
+   "heading_es": "Descripción original y comparación morfológica (Aruba)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Scheffrahn 等（1999）研究，作者依据在阿鲁巴岛（Aruba）采集的兵蚁标本正式描述了新种阿米克弓白蚁（<i>Amitermes amicki</i>），它是当时新热带界描述的第 8 个弓白蚁属（<i>Amitermes</i>）物种；作为比较，文中还依据墨西哥、伯利兹和古巴的标本重新描述了博蒙特弓白蚁（<i>Amitermes beaumonti</i>）的兵蚁，并报告了一种用于增强数字化扫描电镜显微图像清晰度的技术。",
+     "text_en": "According to the abstract of Scheffrahn et al. (1999), <i>Amitermes amicki</i> was described as a new species from soldiers collected on Aruba, representing the eighth congener of <i>Amitermes</i> then described from the Neotropical Region. For comparison, the soldier of <i>Amitermes beaumonti</i> was redescribed from specimens collected in Mexico, Belize, and Cuba, and a technique was reported for enhancing the visual clarity of digitized scanning electron micrographs.",
+     "text_es": "Según el resumen de Scheffrahn et al. (1999), <i>Amitermes amicki</i> se describió como nueva especie a partir de soldados recolectados en Aruba, constituyendo el octavo congénere de <i>Amitermes</i> entonces descrito en la Región Neotropical. A modo comparativo, se redescribió el soldado de <i>Amitermes beaumonti</i> con ejemplares de México, Belice y Cuba, y se informó una técnica para mejorar la claridad visual de micrografías electrónicas de barrido digitalizadas.",
+     "src": [
+      "S1675"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1675",
+   "citation": "Scheffrahn, R. H., Su, N.-Y., & Myles, T. G. (1999). Amitermes amicki, a New Subterranean Termite (Isoptera: Termitidae: Termitinae) from Aruba. Florida Entomologist, 82(1), 7-14.",
+   "url": "https://doi.org/10.2307/3495832"
+  }
+ ]
+}

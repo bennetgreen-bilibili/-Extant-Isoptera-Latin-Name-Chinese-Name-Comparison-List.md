@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "筑丘、分飞与共生原生动物",
+   "heading_en": "Mound-building, swarming, and symbiotic protozoa",
+   "heading_es": "Construcción de montículos, enjambrazón y protozoos simbióticos",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 和 Chhotani（1989）研究，小径无刺白蚁（<i>Anacanthotermes viarum</i>）栖居于地下蚁道中，外出取食禾草及其他植物材料，用掘出的颗粒土建造高 7–13 cm 的低矮蚁丘；分飞发生于 10 月下旬，消化道内栖居多种鞭毛原生动物协助消化木材。",
+     "text_en": "According to Roonwal and Chhotani (1989), <i>Anacanthotermes viarum</i> lives in underground tunnels and emerges to forage on grasses and other plant material, constructing low mounds 7–13 cm high of excavated granular earth; swarming takes place in late October, and several species of flagellate protozoa reside in its alimentary canal to aid wood digestion.",
+     "text_es": "Según Roonwal y Chhotani (1989), <i>Anacanthotermes viarum</i> vive en túneles subterráneos y sale a forrajear gramíneas y otros restos vegetales, construyendo montículos bajos de 7–13 cm de altura con tierra granular excavada; el enjambrazón ocurre a finales de octubre, y varias especies de protozoos flagelados habitan su tubo digestivo para facilitar la digestión de la madera.",
+     "src": [
+      "S0561"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0105",
    "citation": "Roonwal M. L.; Bose G. 1988 The Harvester Termites (Anacanthotermes) of the Indian Region. Identity, Distribution and Biology (Isoptera, Hodotermitidae). Records of the Zoological Survey of India, Miscellaneous Publication, Occasional Paper No. 111.",
    "url": "https://archive.org/details/dli.zoological.occpapers.111"
+  },
+  {
+   "id": "S0561",
+   "citation": "Roonwal, M. L. & Chhotani, O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. Zoological Survey of India, Calcutta.",
+   "url": "https://archive.org/details/dli.zoological.fi.026"
   }
  ]
 }

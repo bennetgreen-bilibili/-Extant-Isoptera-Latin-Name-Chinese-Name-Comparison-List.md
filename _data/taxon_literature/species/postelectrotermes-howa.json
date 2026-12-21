@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Wasmann（1897）研究（当时记作 <i>Calotermes howa</i>），合华后琥珀白蚁（<i>Postelectrotermes howa</i>）模式产地为马达加斯加东部的费内里夫（Fenerive）；兵蚁体型比弗尔特科新白蚁（<i>Neotermes voeltzkowi</i>）更大且更为隆起，头色更深，前胸背板呈半圆形。",
+     "text_en": "According to Wasmann (1897) (originally named <i>Calotermes howa</i>), <i>Postelectrotermes howa</i> has its type locality at Fenerive, eastern Madagascar; its soldier is even larger and more convex than <i>Neotermes voeltzkowi</i>, with a darker head, distinctly modified second and third antennal segments, and a semicircular pronotum.",
+     "text_es": "Según Wasmann (1897) (originalmente descrita como <i>Calotermes howa</i>), <i>Postelectrotermes howa</i> tiene su localidad tipo en Fenerive, este de Madagascar; su soldado es aún más grande y convexo que el de <i>Neotermes voeltzkowi</i>, con cabeza más oscura, segundo y tercer segmentos antenales distintos y pronoto semicircular.",
+     "src": [
+      "S0520"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0520",
+   "citation": "Wasmann, E. 1897. Termiten von Madagaskar und Ostafrika. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 21(1): 137–182.",
+   "url": "https://archive.org/details/biostor-184523"
+  }
+ ]
+}

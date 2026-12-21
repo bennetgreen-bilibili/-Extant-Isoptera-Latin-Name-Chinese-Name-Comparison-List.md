@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "塔斯马尼亚桉树林中的危害",
@@ -167,6 +167,66 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道锐滴虫门鞭毛虫新谱系",
+   "heading_en": "Novel gut oxymonad flagellate lineages",
+   "heading_es": "Nuevos linajes de flagelados oximónados intestinales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Radek 等（2019）研究，在胃白蚁类（胄白蚁科 Stolotermitidae）亚当森洞白蚁（<i>Porotermes adamsoni</i>）肠道中首次发现并报道了 3 个深分支锐滴虫门（Oxymonadida）新谱系：小型种 <i>Termitimonas travisi</i>（6–10 μm）、具独特形态组合的 <i>Oxynympha loricata</i>（9–13 μm），以及一种具可收缩轴杆、与锐滴虫科（Oxymonadidae）互为姐妹群的较稀有大型种。",
+     "text_en": "According to the abstract of Radek et al. (2019), three novel deep-branching oxymonad flagellate lineages were discovered in the dampwood termite <i>Porotermes adamsoni</i>—the first report of oxymonads in Stolotermitidae: the tiny <i>Termitimonas travisi</i> (6–10 μm), <i>Oxynympha loricata</i> (9–13 μm, combining unprecedented morphological traits with weak affinity to Saccinobaculidae), and a larger rare species with a contractile axostyle sister to Oxymonadidae.",
+     "text_es": "Según el resumen de Radek et al. (2019), se descubrieron tres nuevos linajes basales de flagelados oximónados en <i>Porotermes adamsoni</i> —primer registro en Stolotermitidae—: <i>Termitimonas travisi</i> (6–10 μm), <i>Oxynympha loricata</i> (9–13 μm) y una especie mayor rara con axostilo contráctil hermana de Oxymonadidae.",
+     "src": [
+      "S1367"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新西兰截获与现存巢群记录",
+   "heading_en": "New Zealand interceptions and extant colonies",
+   "heading_es": "Intercepciones y colonias existentes en Nueva Zelanda",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Pearson 等（2010）研究，亚当森洞白蚁（<i>Porotermes adamsoni</i>）多次在新西兰港口随澳大利亚进口受染木材被截获，主要侵害桉属（<i>Eucalyptus</i>）枯木及活立木；新西兰当时已知存在 3 个现存巢群，分别位于坎特伯雷的 Lyttelton 以及奥克兰的 Kaipara Flats 和 Newmarket。",
+     "text_en": "According to the abstract of Pearson et al. (2010), <i>Porotermes adamsoni</i> has been intercepted repeatedly in New Zealand ports on infested Australian timber and attacks dead and living trees (principally <i>Eucalyptus</i> species); three extant colonies were known in New Zealand at Lyttelton (Canterbury) and Kaipara Flats and Newmarket (Auckland).",
+     "text_es": "Según el resumen de Pearson et al. (2010), <i>Porotermes adamsoni</i> ha sido interceptada reiteradamente en puertos de Nueva Zelanda en madera australiana infestada y ataca árboles muertos y vivos (principalmente <i>Eucalyptus</i>); se conocían tres colonias existentes en Lyttelton (Canterbury) y en Kaipara Flats y Newmarket (Auckland).",
+     "src": [
+      "S1701"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "温度与食料腐朽程度对亚当森洞白蚁存活和取食的交互影响（据摘要）",
+   "heading_en": "Temperature × diet interaction in survival and wood consumption of Porotermes adamsoni (from abstract)",
+   "heading_es": "Interacción temperatura × dieta en la supervivencia y consumo de madera de Porotermes adamsoni (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lenz 等（1982）研究，在 8 至 29°C 恒温范围内测定了亚当森洞白蚁（<i>Porotermes adamsoni</i>，原文置于广义 Termopsidae，依现行分类归胄白蚁科 Stolotermitidae）取食健康辐射松（<i>Pinus radiata</i>）、王桉（<i>Eucalyptus regnans</i>）、腐朽桉木（<i>Eucalyptus viminalis</i>）及雪桉（<i>Eucalyptus pauciflora</i>）健康外层与腐朽内层心材时的存活率与木材消耗量。21°C 以上时，食料显著影响存活和取食格局并呈现显著的温度×木材交互效应：在较高温度区间，白蚁取食腐朽木比健康木存活更多、更久且摄食量更大。",
+     "text_en": "According to the abstract of Lenz et al. (1982), laboratory groups of <i>Porotermes adamsoni</i> (cited under Termopsidae in the original paper; now placed in Stolotermitidae) were maintained at constant temperatures from 8 to 29°C on sound <i>Pinus radiata</i> and <i>Eucalyptus regnans</i>, decayed <i>Eucalyptus viminalis</i>, and sound outer vs. decayed inner heartwood of <i>Eucalyptus pauciflora</i>. Above 21°C, a significant temperature × timber interaction emerged, with higher survival, longer persistence, and greater consumption on decayed wood than on sound wood.",
+     "text_es": "Según el resumen de Lenz et al. (1982), grupos de laboratorio de <i>Porotermes adamsoni</i> (citada en la antigua Termopsidae; actualmente en Stolotermitidae) mantenidos entre 8 y 29°C mostraron por encima de 21°C una interacción significativa temperatura × madera, con mayor supervivencia y consumo en madera descompuesta que en madera sana.",
+     "src": [
+      "S1631"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "外寄生真菌 Termitaria 的感染及其影响（澳大利亚）",
+   "heading_en": "Infection by the fungal ectoparasite Termitaria (Australia)",
+   "heading_es": "Infección por el hongo ectoparásito Termitaria (Australia)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lenz 和 Kimbrough（1982）研究，外寄生真菌 <i>Termitaria</i> 属物种被发现寄生于澳大利亚的澳白蚁属（<i>Mastotermes</i>）、洞白蚁属（<i>Porotermes</i>）、乳白蚁属（<i>Coptotermes</i>）和象白蚁属（<i>Nasutitermes</i>）。野外调查显示，达尔文澳白蚁（<i>Mastotermes darwiniensis</i>）巢群感染率（按活体生物量计）为 0%–1%，而亚当森洞白蚁（<i>Porotermes adamsoni</i>）为 0.05%–8.3%；不同品级的感染情况因物种而异，且较老发育阶段比幼龄阶段更易感染。室内试验中，含带真菌病斑个体的群体往往存活率较低、取食木材量减少，且衰老或食物逐渐匮乏等活力较弱的巢群感染频率似乎更高。",
+     "text_en": "According to the abstract of Lenz and Kimbrough (1982), species of the fungal ectoparasite <i>Termitaria</i> were discovered on the Australian termite genera <i>Mastotermes</i>, <i>Porotermes</i>, <i>Coptotermes</i>, and <i>Nasutitermes</i>. Field colonies of <i>Mastotermes darwiniensis</i> showed infections of 0%–1% by live mass, whereas those of <i>Porotermes adamsoni</i> showed 0.05%–8.3%. Infection across castes varied among species, and older developmental stages were more commonly infected than younger ones. In laboratory groups, termites bearing fungal lesions tended to have lower survival and reduced wood consumption, and infection frequency appeared higher in less vigorous colonies such as older colonies or those with dwindling food supplies.",
+     "text_es": "Según el resumen de Lenz y Kimbrough (1982), se descubrieron especies del hongo ectoparásito <i>Termitaria</i> en los géneros australianos <i>Mastotermes</i>, <i>Porotermes</i>, <i>Coptotermes</i> y <i>Nasutitermes</i>. Las colonias de campo de <i>Mastotermes darwiniensis</i> presentaron infecciones de 0%–1% en biomasa viva, mientras que las de <i>Porotermes adamsoni</i> mostraron 0.05%–8.3%. La infección entre castas varió según la especie, y los estadios de desarrollo más avanzados resultaron infectados con mayor frecuencia que los jóvenes. En laboratorio, los grupos con lesiones fúngicas tendieron a mostrar menor supervivencia y menor consumo de madera, y la frecuencia de infección pareció mayor en colonias menos vigorosas, como colonias más viejas o con escasez de alimento.",
+     "src": [
+      "S1668"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -208,6 +268,26 @@
    "id": "S0881",
    "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
    "url": "https://archive.org/details/relationsrelictno11emer"
+  },
+  {
+   "id": "S1367",
+   "citation": "Radek, R., Meuser, K., Altinay, S., Lo, N., & Brune, A. 2019. Novel lineages of oxymonad flagellates from the termite Porotermes adamsoni (Stolotermitidae): the genera Oxynympha and Termitimonas. Protist.",
+   "url": "https://doi.org/10.1016/j.protis.2019.125683"
+  },
+  {
+   "id": "S1701",
+   "citation": "Pearson, H. G., Bennett, S., Philip, B. A. & Jones, D. C. 2010. The Australian dampwood termite Porotermes adamsoni in New Zealand. New Zealand Plant Protection 63: 243–247.",
+   "url": "https://doi.org/10.30843/nzpp.2010.63.6562"
+  },
+  {
+   "id": "S1631",
+   "citation": "Lenz, M., Barrett, R. A. & Williams, E. R. 1982. Influence of diet on the survival and wood consumption of Porotermes adamsoni(Froggatt) (Isoptera: Termopsidae) at different temperatures. Bulletin of Entomological Research.",
+   "url": "https://doi.org/10.1017/s0007485300013596"
+  },
+  {
+   "id": "S1668",
+   "citation": "Lenz, M., & Kimbrough, J. W. (1982). Effects of Species of Termitaria (Termitariales, Deuteromycetes) on Australian Termites (Isoptera). Botanical Gazette, 143(4), 546-550.",
+   "url": "https://doi.org/10.1086/337335"
   }
  ],
  "originals": []

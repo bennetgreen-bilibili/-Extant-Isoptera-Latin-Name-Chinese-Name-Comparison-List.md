@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "模式产地与生境",
+   "heading_en": "Type locality and habitat",
+   "heading_es": "Localidad tipo y hábitat",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1914）研究，土栖锐颚白蚁（<i>Hoplognathotermes subterraneus</i>）为锐颚白蚁属（<i>Hoplognathotermes</i>）模式种，在法属几内亚的马穆（Mamou）采得；作者曾在一块大石下方的蚁道中采获 3 头工蚁，其变型个体体长 7 mm、头长 1.43 mm、头宽 1.70 mm。",
+     "text_en": "According to Silvestri (1914), <i>Hoplognathotermes subterraneus</i> (type species of <i>Hoplognathotermes</i>) was recorded from Mamou, French Guinea; Silvestri collected 3 workers in a gallery beneath a large stone, with the described variant measuring 7 mm in body length, 1.43 mm in head length, and 1.70 mm in head width.",
+     "text_es": "Según Silvestri (1914), <i>Hoplognathotermes subterraneus</i> (especie tipo de <i>Hoplognathotermes</i>) fue registrada en Mamou, Guinea Francesa; Silvestri recolectó 3 obreras en una galería bajo una piedra grande, midiendo la variante descrita 7 mm de longitud corporal, 1.43 mm de longitud cefálica y 1.70 mm de anchura cefálica.",
+     "src": [
+      "S0534"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0534",
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di zoologia generale e agraria della R. Scuola superiore d'agricoltura in Portici 9: 3–146.",
+   "url": "https://archive.org/details/bollettinodellab9191415rscufo"
+  }
+ ]
+}

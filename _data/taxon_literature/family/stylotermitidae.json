@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类与分布",
@@ -15,11 +15,49 @@
      ]
     },
     {
-     "text": "杆白蚁科只有 1 属，仅分布于东洋区，是等翅目中典型的单型科。",
+     "text": "杆白蚁科只有 1 属，仅分布于东洋区，是等翅下目中典型的单型科。",
      "text_en": "<I>Stylotermitidae</i> contains a single genus confined to the Oriental region, a typical monotypic family within the Isoptera.",
      "text_es": "<I>Stylotermitidae</i> comprende un único género limitado a la región oriental, una familia monotípica típica dentro de Isoptera.",
      "src": [
       "S0001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "科级特征与分类沿革",
+   "heading_en": "Family diagnosis and taxonomic history",
+   "heading_es": "Diagnosis de la familia e historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 和 Chhotani（1989）研究，杆白蚁科（<i>Stylotermitidae</i>）现存种类分布于中国及东洋区，化石见于北美和欧洲的始新世、渐新世及中新世地层；该科以跗节仅具 3 节为突出特征（在现存等翅下目中仅与当时单列的印白蚁科共享这一特征），其他科多为 4 节或 5 节。",
+     "text_en": "According to Roonwal and Chhotani (1989), living members of the family <i>Stylotermitidae</i> occur in China and the Oriental Region, while fossils are known from Eocene, Oligocene, and Miocene deposits of North America and Europe; the family is distinctive for its 3-segmented tarsi (shared among living Isoptera only with the then-recognized family Indotermitidae), whereas other families have 4 or 5 tarsal segments.",
+     "text_es": "Según Roonwal y Chhotani (1989), los representantes actuales de la familia <i>Stylotermitidae</i> habitan en China y la región Oriental, mientras que los fósiles proceden del Eoceno, Oligoceno y Mioceno de Norteamérica y Europa; la familia se distingue por sus tarsos de 3 segmentos (carácter compartido entre los isópteros actuales únicamente con la entonces familia Indotermitidae), frente a los 4 o 5 segmentos de las demás familias.",
+     "src": [
+      "S0561"
+     ]
+    },
+    {
+     "text": "根据 Roonwal 和 Chhotani（1989）研究，杆白蚁科（<i>Stylotermitidae</i>）由 Holmgren 和 Holmgren 于 1917 年作为亚科建立，其后 Chatterjee 和 Thakur 于 1964 年首次提升至科级；有翅成虫头壳近圆形、复眼与单眼发达、触角 16–22 节、前胸背板扁平且狭于头部，现存杆白蚁属（<i>Stylotermes</i>）的端距式为 3:2:2（修正了 1917 年原述中各足均为 3 枚的错误记录）。",
+     "text_en": "According to Roonwal and Chhotani (1989), <i>Stylotermitidae</i> was originally established as a subfamily by Holmgren and Holmgren in 1917 and first elevated to family rank by Chatterjee and Thakur in 1964; imagoes have a subcircular head capsule, well-developed eyes and ocelli, 16–22 antennal segments, and a flat pronotum narrower than the head, with living <i>Stylotermes</i> possessing an apical tibial spur formula of 3:2:2 (correcting the erroneous 3:3:3 stated in 1917).",
+     "text_es": "Según Roonwal y Chhotani (1989), <i>Stylotermitidae</i> fue establecida originalmente como subfamilia por Holmgren y Holmgren en 1917 y elevada por primera vez a familia por Chatterjee y Thakur en 1964; los imagos presentan cápsula cefálica subcircular, ojos y ocelos bien desarrollados, antenas de 16–22 segmentos y pronoto plano más estrecho que la cabeza, con fórmula de espolones tibiales apicales 3:2:2 en <i>Stylotermes</i> (corrigiendo el dato erróneo de 3:3:3 de 1917).",
+     "src": [
+      "S0561"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道鞭毛虫区系的首次调查",
+   "heading_en": "First survey of gut flagellate assemblages",
+   "heading_es": "Primer estudio de las comunidades de flagelados intestinales",
+   "paragraphs": [
+    {
+     "text": "根据 Radek 等（2023）研究，作为现存新等翅类中最基部的科，杆白蚁科（<i>Stylotermitidae</i>）的肠道鞭毛虫组成此前完全缺乏记录。该研究首次对产自中国的穿山甲杆白蚁（<i>Stylotermes halumicus</i>）进行了分子调查，在克隆文库中检出隶属于 <i>Pseudotrichonympha</i>（毛鞭毛虫目 Trichonymphida）的系统型以及 2 个与 <i>Cthulhu</i> 近缘的 Honigbergiellida 系统型，未扩增出尖鞭毛虫目（Oxymonadida）；这一发现将 <i>Pseudotrichonympha</i> 的分布范围扩展至现存新等翅类的最基部支系，支持其在共同祖先中即已存在并与宿主协同物种形成。",
+     "text_en": "According to Radek et al. (2023), the gut flagellate assemblage of Stylotermitidae—the most basal extant family of Neoisoptera—was previously completely unstudied. Their molecular survey of <i>Stylotermes halumicus</i> from China recovered a phylotype belonging to the genus <i>Pseudotrichonympha</i> (Trichonymphida) alongside two <i>Cthulhu</i>-related phylotypes in Honigbergiellida, with no Oxymonadida detected. This extends the occurrence of <i>Pseudotrichonympha</i> to the basalmost extant neoisopteran lineage, supporting its presence in the common ancestor of Neoisoptera and subsequent cospeciation with termite hosts.",
+     "text_es": "Según Radek et al. (2023), la composición de flagelados intestinales de Stylotermitidae —la familia actual más basal de Neoisoptera— no se había estudiado previamente. Su muestreo molecular de <i>Stylotermes halumicus</i> de China recuperó un filotipo perteneciente al género <i>Pseudotrichonympha</i> (Trichonymphida) junto con dos filotipos emparentados con <i>Cthulhu</i> en Honigbergiellida, sin detectar Oxymonadida. Esto amplía la presencia de <i>Pseudotrichonympha</i> al linaje actual más basal de Neoisoptera, respaldando su existencia en el ancestro común de Neoisoptera y la posterior coespeciación con los hospedadores.",
+     "src": [
+      "S0320"
      ]
     }
    ]
@@ -29,6 +67,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0561",
+   "citation": "Roonwal, M. L. & Chhotani, O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. Zoological Survey of India, Calcutta.",
+   "url": "https://archive.org/details/dli.zoological.fi.026"
+  },
+  {
+   "id": "S0320",
+   "citation": "Radek, R.; Platt, K.; Öztas, D.; Šobotník, J.; Sillam-Dussès, D.; Hanus, R.; Brune, A. 2023. New insights into the coevolutionary history of termites and their gut flagellates: Description of Retractinympha glossotermitis gen. nov. sp. nov. (Retractinymphidae fam. nov.). Frontiers in Ecology and Evolution 11: 1111484.",
+   "url": "https://doi.org/10.3389/fevo.2023.1111484"
   }
  ],
  "originals": [

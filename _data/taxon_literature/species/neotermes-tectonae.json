@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "柚木受害方式与木材化学",
@@ -23,6 +23,21 @@
      "text_es": "La madera afectada tiene un pH de 6.16–7.56, superior al 5.4–5.8 de la madera normal; en la pudrición blanda de tipo II la parte hueca presenta 70.92% de holocelulosa y 40.68% de celulosa (celulosa de albura normal 49.28%); el floema incluido del tipo I alcanza 13.27% de extractivos en etanol–tolueno (duramen normal 3.68%–5.75%). Los autores señalan que la resistencia de la teca a las termitas solo se correlaciona débilmente con el contenido de tectoquinona e isodesoxilapacol."
     }
    ]
+  },
+  {
+   "heading": "西伊里安新记录与爪哇柚木林标本",
+   "heading_en": "New record from West Irian and Java teak-forest material",
+   "heading_es": "Nuevo registro en Irián Occidental y material de Java",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal & Maiti（1966）研究，柚木新白蚁（<i>Neotermes tectonae</i>）首次被记录于西伊里安（西新几内亚伊登堡河岸，1 头有翅成虫），并广泛见于印度尼西亚中爪哇（Telawak、Gedangan 等地）的柚木树上，同时记录有苏门答腊（Kateman）和苏拉威西以南的穆纳岛（Muna Island）。",
+     "text_en": "According to Roonwal & Maiti (1966), <i>Neotermes tectonae</i> was newly recorded from West Irian (1 alate from the Idenburg River bank) and was extensively collected from teak trees in Central Java (Telawak and Gedangan), alongside earlier records from Sumatra (Kateman) and Muna Island south of Sulawesi.",
+     "text_es": "Según Roonwal & Maiti (1966), <i>Neotermes tectonae</i> se registró por primera vez en Irián Occidental (1 alado a orillas del río Idenburg) y se recolectó ampliamente en árboles de teca en Java Central (Telawak y Gedangan), junto con registros previos de Sumatra (Kateman) y la isla Muna al sur de Célebes.",
+     "src": [
+      "S0562"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0268",
    "citation": "Lukmandaru, G. 2015. Chemical Characteristics of Teak Wood Attacked by Neotermes tectonae. BioResources.",
    "doi": "10.15376/biores.10.2.2094-2102"
+  },
+  {
+   "id": "S0562",
+   "citation": "Roonwal, M. L. & Maiti, P. K. 1966. Termites from Indonesia including West Irian. Treubia 27(1): 63–140.",
+   "url": "https://archive.org/details/treubia-v27i1-1556"
   }
  ]
 }

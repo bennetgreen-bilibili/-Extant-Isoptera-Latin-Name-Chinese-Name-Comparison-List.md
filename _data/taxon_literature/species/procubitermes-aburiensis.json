@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "消化道细菌的分布与数量",
@@ -45,6 +45,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道与蚁丘链霉菌群落差异",
+   "heading_en": "Gut, soil, and mound streptomycete differences",
+   "heading_es": "Diferencias de estreptomicetos entre intestino, suelo y montículo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bignell 等（1991）研究，自非洲土食性阿布里原方白蚁（<i>Procubitermes aburiensis</i>）与方白蚁属（<i>Cubitermes</i>）的肠道、母土及蚁丘材料中分离出链霉菌属（<i>Streptomyces</i>）菌株。基于 44 项特征的判别分析显示，直接来源于白蚁肠道的菌群与取食土壤及蚁丘材料显著不同；作者另获得 1 株厌氧丝状分离株。",
+     "text_en": "According to the abstract of Bignell et al. (1991), <i>Streptomyces</i> isolates obtained from the guts, parent soil, and mound materials of African soil-feeding <i>Procubitermes aburiensis</i> and <i>Cubitermes severus</i> were analyzed via discriminant analysis of 44 characters, showing that gut-derived populations differed significantly from those of feed soil or mounds. An anaerobic filamentous isolate was also obtained.",
+     "text_es": "Según el resumen de Bignell et al. (1991), el análisis discriminante (44 caracteres) de cepas de <i>Streptomyces</i> aisladas del intestino, suelo y montículos de <i>Procubitermes aburiensis</i> y <i>Cubitermes severus</i> mostró que la población intestinal difiere significativamente de la del suelo y del montículo.",
+     "src": [
+      "S1656"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -56,6 +71,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1656",
+   "citation": "Bignell, D. E., Anderson, J. M., & Crosse, R. 1991. Isolation of facultatively aerobic actinomycetes from the gut, parent soil and mound materials of the termites Procubitermes aburiensis and Cubitermes severus. FEMS Microbiology Letters.",
+   "url": "https://doi.org/10.1111/j.1574-6968.1991.tb04707.x-i1"
   }
  ],
  "originals": []

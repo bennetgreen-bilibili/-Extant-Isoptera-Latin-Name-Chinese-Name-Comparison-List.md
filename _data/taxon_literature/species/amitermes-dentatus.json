@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "腹腺踪迹信息素化学组成（据摘要）",
+   "heading_en": "Chemical composition of sternal gland trail pheromones (from abstract)",
+   "heading_es": "Composición química de las feromonas de rastro de la glándula esternal (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Igwe 与 Eze（2015）研究，以石油醚提取第 5 腹板前端附近腹腺的踪迹信息素，经 GC/MS 与 FT-IR 鉴定出 14 种化合物（原文标题及摘要同时混用了“cubitermes”与具齿弓白蚁 <i>Amitermes dentatus</i>，分类归属需审慎核对）。这些化合物总体由 69.22% 烃类、14.94% 酯类、9.15% 醇类和 6.70% 芳香族化合物构成，含量最高的为 2-甲基十一烷（19.00%），其次为 2,7-二甲基辛烷（12.28%）和十一烷（11.44%），表明该踪迹信息素为多组分混合物。",
+     "text_en": "According to the abstract of Igwe and Eze (2015), petroleum-ether extracts of the sternal gland near the fifth abdominal sternite (referred to in the paper simultaneously as ‘cubitermes termites’ and <i>Amitermes dentatus</i>; taxonomic identity should be treated cautiously) yielded 14 compounds characterized by GC/MS and FT-IR. Overall composition comprised 69.22% hydrocarbons, 14.94% esters, 9.15% alcohols, and 6.70% aromatics, led by 2-methylundecane (19.00%), 2,7-dimethyloctane (12.28%), and undecane (11.44%), indicating a multicomponent trail pheromone.",
+     "text_es": "Según el resumen de Igwe y Eze (2015), los extractos en éter de petróleo de la glándula esternal (referidos simultáneamente en el artículo como «cubitermes» y <i>Amitermes dentatus</i>, por lo que la identidad taxonómica requiere cautela) mostraron 14 compuestos analizados por GC/MS y FT-IR. La mezcla comprendió un 69.22% de hidrocarburos, 14.94% de ésteres, 9.15% de alcoholes y 6.70% de aromáticos, destacando 2-metilundecano (19.00%), 2,7-dimetiloctano (12.28%) y undecano (11.44%).",
+     "src": [
+      "S1776"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1776",
+   "citation": "Igwe, O. U. & Eze, P. 2015. Chemistry of Trail Pheromones from Cubitermes Termites (Amitermes dentatus): An Innovation in Pest Management. Chemical Science International Journal.",
+   "url": "https://doi.org/10.9734/acsj/2015/14256"
+  }
+ ]
+}

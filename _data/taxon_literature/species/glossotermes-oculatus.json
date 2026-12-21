@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "肠道鞭毛虫组合",
@@ -106,6 +106,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "新科新种肠道鞭毛虫 Retractinympha glossotermitis 的模式宿主",
+   "heading_en": "Type host of the newly described gut flagellate Retractinympha glossotermitis",
+   "heading_es": "Hospedador tipo del nuevo flagelado intestinal Retractinympha glossotermitis",
+   "paragraphs": [
+    {
+     "text": "根据 Radek 等（2023）研究，采自法属圭亚那 Petit-Saut 大坝附近（5.0662° N, 53.0460° W）和 Nouragues 自然保护区（4.0717° N, 52.7325° W）的眼显舌白蚁（<i>Glossotermes oculatus</i>，COII 序列号 KY750729）是新科 Retractinymphidae 新属新种肠道鞭毛虫 <i>Retractinympha glossotermitis</i> 的模式宿主。该鞭毛虫细胞呈纺锤形（长 107–260 μm，均值 163 μm；宽 60–92 μm，均值 70 μm），具有可回缩至碗状凹陷中的前端吻部、直径约 8.5 μm 的圆形顶盖（operculum）和 12–15.5 μm 长的吻管；其第二排吻鞭毛与吻后鞭毛等长（22–28 μm，均值 25 μm），核呈独特的液滴状（均值 45.6 × 25.6 μm），胞质内含有大量摄食的木屑颗粒、两类形态的氢化酶体（hydrogenosomes）以及未包裹于液泡内的内共生细菌。",
+     "text_en": "According to Radek et al. (2023), <i>Glossotermes oculatus</i> (COII accession KY750729) collected near the Petit-Saut Dam (5.0662° N, 53.0460° W) and in the Nouragues Natural Reserve (4.0717° N, 52.7325° W), French Guiana, serves as the type host of the newly described gut flagellate <i>Retractinympha glossotermitis</i> gen. nov. sp. nov. (Retractinymphidae fam. nov.). The spindle-shaped cells measure 107–260 μm (mean 163 μm) long × 60–92 μm (mean 70 μm) wide and feature a retractable anterior rostrum, a circular operculum (~8.5 μm diameter), a 12–15.5 μm rostral tube, equal series-2 rostral and postrostral flagella (22–28 μm, mean 25 μm), a unique drop-shaped nucleus (mean 45.6 × 25.6 μm), ingested wood particles, two morphological types of hydrogenosomes, and cytoplasmic endobacteria not enclosed in vacuoles.",
+     "text_es": "Según Radek et al. (2023), <i>Glossotermes oculatus</i> (secuencia COII KY750729) recolectada cerca de la presa Petit-Saut (5,0662° N, 53,0460° O) y en la Reserva Natural Nouragues (4,0717° N, 52,7325° O), Guayana Francesa, es el hospedador tipo del nuevo flagelado intestinal <i>Retractinympha glossotermitis</i> gen. nov. sp. nov. (Retractinymphidae fam. nov.). Las células fusiformes miden 107–260 μm (media 163 μm) de largo × 60–92 μm (media 70 μm) de ancho y presentan un rostro anterior retráctil, opérculo circular (~8,5 μm de diámetro), tubo rostral de 12–15,5 μm, flagelos rostrales de la serie 2 y postrostrales de igual longitud (22–28 μm, media 25 μm), núcleo piriforme o en gota (media 45,6 × 25,6 μm), partículas de madera ingeridas, dos morfotipos de hidrogenosomas y endobacterias citoplasmáticas libres.",
+     "src": [
+      "S0320"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "利用乳白蚁属巢体的次生栖息习性",
+   "heading_en": "Secondary use of Coptotermes nests",
+   "heading_es": "Uso secundario de nidos de Coptotermes",
+   "paragraphs": [
+    {
+     "text": "根据 Davis 等（2009）研究，眼显舌白蚁（<i>Glossotermes oculatus</i>）并不自行建造蚁巢，而是次生利用乳白蚁属（<i>Coptotermes</i>）的巢体（引述 Apolinário 与 Martius 2004）；同时，其有翅成虫—工蚁品级的上颚形态与锯齿白蚁（<i>Serritermes serrifer</i>）相似，可能反映了相近的特殊食性。",
+     "text_en": "According to Davis et al. (2009), citing Apolinário and Martius (2004), <i>Glossotermes oculatus</i> does not construct its own nests and instead secondarily inhabits the nests of <i>Coptotermes</i>. Its imago-worker mandibles are morphologically similar to those of <i>Serritermes serrifer</i>, possibly reflecting a specialized dietary habit.",
+     "text_es": "Según Davis et al. (2009), citando a Apolinário y Martius (2004), <i>Glossotermes oculatus</i> no construye sus propios nidos, sino que utiliza secundariamente los de <i>Coptotermes</i>. Las mandíbulas de sus imago-obreras son morfológicamente similares a las de <i>Serritermes serrifer</i>, lo que podría reflejar un hábito alimentario especializado.",
+     "src": [
+      "S0014"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -132,6 +162,16 @@
    "id": "S0669",
    "citation": "Emerson, A. E. 1950. Five new genera of termites from South America and Madagascar (Isoptera, Rhinotermitidae, Termitidae). American Museum Novitates, 1444: 1–15.",
    "url": "https://hdl.handle.net/2246/4329"
+  },
+  {
+   "id": "S0320",
+   "citation": "Radek, R.; Platt, K.; Öztas, D.; Šobotník, J.; Sillam-Dussès, D.; Hanus, R.; Brune, A. 2023. New insights into the coevolutionary history of termites and their gut flagellates: Description of Retractinympha glossotermitis gen. nov. sp. nov. (Retractinymphidae fam. nov.). Frontiers in Ecology and Evolution 11: 1111484.",
+   "url": "https://doi.org/10.3389/fevo.2023.1111484"
+  },
+  {
+   "id": "S0014",
+   "citation": "Davis, R. B.; Baldauf, S. L.; Mayhew, P. J. 2009. Eusociality and the success of the termites: insights from a supertree of dictyopteran families. Journal of Evolutionary Biology 22(8): 1750–1761.",
+   "url": "https://doi.org/10.1111/j.1420-9101.2009.01789.x"
   }
  ],
  "originals": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类与分布",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属的建立与形态特征",
+   "heading_en": "Establishment of the genus and diagnostic characters",
+   "heading_es": "Establecimiento del género y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1914）研究，大颚白蚁属（<i>Megagnathotermes</i>）由 Silvestri 以标记大颚白蚁（<i>Megagnathotermes notandus</i>）为模式种新建立；该属与 <i>Apilitermes</i>（Holmgren）最接近，但兵蚁头部特征和工蚁上颚明显有别；工蚁头壳近圆形、唇基显著隆起、触角 15 节，中足胫节具 2 枚后外侧端刺，兵蚁刺突极短。",
+     "text_en": "According to Silvestri (1914), <i>Megagnathotermes</i> was newly established with <i>Megagnathotermes notandus</i> as its type species; it is closest to <i>Apilitermes</i> Holmgren but distinct in soldier head characters and worker mandibles; workers have a subrounded head, strongly inflated clypeus, 15-segmented antennae, and two posterior-external distal spines on the midleg tibia, while soldiers bear very short styli.",
+     "text_es": "Según Silvestri (1914), <i>Megagnathotermes</i> fue establecido con <i>Megagnathotermes notandus</i> como especie tipo; es próximo a <i>Apilitermes</i> Holmgren pero difiere en los caracteres cefálicos del soldado y las mandíbulas de la obrera; las obreras tienen cabeza subredondeada, clípeo muy inflado, antenas de 15 segmentos y dos espinas apicales posteroexternas en la tibia media, mientras que los soldados presentan estilos muy cortos.",
+     "src": [
+      "S0534"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0073",
    "citation": "Hellemans, S., Deligne, J., Roisin, Y., & Josens, G. 2021. Phylogeny and revision of the ‘Cubitermes complex’ termites (Termitidae: Cubitermitinae). Systematic Entomology 46: 224–238.",
    "url": "https://doi.org/10.1111/syen.12458"
+  },
+  {
+   "id": "S0534",
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di zoologia generale e agraria della R. Scuola superiore d'agricoltura in Portici 9: 3–146.",
+   "url": "https://archive.org/details/bollettinodellab9191415rscufo"
   }
  ]
 }

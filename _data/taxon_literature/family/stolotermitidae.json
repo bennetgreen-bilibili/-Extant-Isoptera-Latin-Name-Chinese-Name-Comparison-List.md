@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "首个可靠的化石记录",
@@ -99,6 +99,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "螺旋毛鞭毛虫科与跨科水平转移",
+   "heading_en": "Spirotrichosomidae flagellates and cross-family horizontal transfer",
+   "heading_es": "Flagelados Spirotrichosomidae y transferencia horizontal entre familias",
+   "paragraphs": [
+    {
+     "text": "根据 Radek 等（2023）研究，在胄白蚁科（<i>Stolotermitidae</i>）与食木蜚蠊属（<i>Cryptocercus</i>）中此前独占发现的螺旋毛鞭毛虫科（Spirotrichosomidae）在 SSU rRNA 系统发育树上呈并系状态，其中维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）的 3 个系统型与齿白蚁科（<i>Serritermitidae</i>）独有的 <i>Heliconympha</i> 构成高支持度姊妹群。作者据此修订了螺旋毛鞭毛虫科的属级范畴以纳入 <i>Heliconympha</i>，并认为这一亲缘关系证实了齿白蚁科祖先曾从胄白蚁科宿主获得螺旋毛鞭毛虫（水平转移）。",
+     "text_en": "According to Radek et al. (2023), the flagellate family Spirotrichosomidae—previously detected exclusively in Stolotermitidae and the wood-feeding cockroach genus <i>Cryptocercus</i>—is paraphyletic in SSU rRNA phylogenies, with three phylotypes from <i>Stolotermes victoriensis</i> forming a well-supported sister group to <i>Heliconympha</i> of Serritermitidae. The authors emended Spirotrichosomidae to include <i>Heliconympha</i> and concluded that this close relatedness supports ancestral horizontal transfer of flagellates from a stolotermitid host to Serritermitidae.",
+     "text_es": "Según Radek et al. (2023), la familia de flagelados Spirotrichosomidae —detectada previamente solo en Stolotermitidae y en el género de cucarachas xilófagas <i>Cryptocercus</i>— resulta parafilética en las filogenias de ARNr SSU, formando tres filotipos de <i>Stolotermes victoriensis</i> un grupo hermano bien respaldado de <i>Heliconympha</i> (Serritermitidae). Los autores enmendaron Spirotrichosomidae para incluir <i>Heliconympha</i> y concluyeron que esta estrecha relación respalda una transferencia horizontal ancestral de flagelados desde un hospedador estolotermítido hacia Serritermitidae.",
+     "src": [
+      "S0320"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "白垩纪缅甸琥珀中的早期真社会性聚群",
+   "heading_en": "Mid-Cretaceous eusocial aggregations in Burmese amber",
+   "heading_es": "Agregaciones eusociales del Cretácico medio en ámbar birmano",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zhao 等（2020）研究，在距今约 1 亿年的白垩纪中期缅甸琥珀中报道了已知最古老的胄白蚁科（Stolotermitidae）新属 <i>Cosmotermes</i> 的 3 组真社会性聚群化石。其中一个大型聚群包含 8 头兵蚁、56 头工蚁／拟工蚁及 25 头不同龄期若虫，直接展示了合作育幼与世代重叠行为；埋藏学证据表明其很可能栖居于潮湿／腐朽木材中。",
+     "text_en": "According to the abstract of Zhao et al. (2020), three eusocial aggregations of the oldest known Stolotermitidae, <i>Cosmotermes</i> gen. nov., were reported from 100 Ma mid-Cretaceous Burmese amber. One large aggregation comprised 8 soldiers, 56 workers/pseudergates, and 25 immatures of various instars, providing direct evidence of cooperative brood care and overlapping generations, while taphonomic evidence indicates a damp/rotting-wood habitat.",
+     "text_es": "Según el resumen de Zhao et al. (2020), se describieron tres agregaciones eusociales del representante más antiguo conocido de Stolotermitidae, <i>Cosmotermes</i> gen. nov., en ámbar birmano de 100 Ma (Cretácico medio). Una gran agregación reunía 8 soldados, 56 obreras/pseudoergados y 25 inmaduros de distintos estadios, evidenciando cuidado cooperativo de la cría y solapamiento generacional en madera húmeda o en descomposición.",
+     "src": [
+      "S1099"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "非洲首例晚渐新世白蚁化石记录（据摘要）",
+   "heading_en": "First fossil termite from Africa (Late Oligocene) (from abstract)",
+   "heading_es": "Primer fósil de termita de África (Oligoceno tardío) (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Engel（2012）研究，自埃塞俄比亚西北部晚渐新世（28–27 Ma）地层记述的化石新属新种 <i>Chilgatermes diamatensis</i> 是埃塞俄比亚乃至整个非洲大陆发现的首例白蚁化石；根据前翅翅脉特征，作者将其暂置于胄白蚁科（Stolotermitidae）洞白蚁亚科（Porotermitinae）。",
+     "text_en": "According to the abstract of Engel (2012), <i>Chilgatermes diamatensis</i> gen. et sp. nov., described from the Late Oligocene (28–27 Ma) of northwestern Ethiopia, represents the first fossil termite documented from Ethiopia and the entire African continent, tentatively placed in Stolotermitidae: Porotermitinae based on forewing venation.",
+     "text_es": "Según el resumen de Engel (2012), <i>Chilgatermes diamatensis</i> gen. et sp. nov., descrita del Oligoceno tardío (28–27 Ma) del noroeste de Etiopía, representa la primera termita fósil documentada en Etiopía y en todo el continente africano, ubicada tentativamente en Stolotermitidae: Porotermitinae por la venación del ala anterior.",
+     "src": [
+      "S1152"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -110,6 +155,21 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0320",
+   "citation": "Radek, R.; Platt, K.; Öztas, D.; Šobotník, J.; Sillam-Dussès, D.; Hanus, R.; Brune, A. 2023. New insights into the coevolutionary history of termites and their gut flagellates: Description of Retractinympha glossotermitis gen. nov. sp. nov. (Retractinymphidae fam. nov.). Frontiers in Ecology and Evolution 11: 1111484.",
+   "url": "https://doi.org/10.3389/fevo.2023.1111484"
+  },
+  {
+   "id": "S1099",
+   "citation": "Zhao, Z., Yin, X., Shih, C., Gao, T. & Ren, D. 2020. Termite colonies from mid-Cretaceous Myanmar demonstrate their early eusocial lifestyle in damp wood. National Science Review.",
+   "url": "https://doi.org/10.1093/nsr/nwz141"
+  },
+  {
+   "id": "S1152",
+   "citation": "Engel, M. S. 2012. A termite from the Late Oligocene of northern Ethiopia. Acta Palaeontologica Polonica.",
+   "url": "https://doi.org/10.4202/app.2011.0198"
   }
  ],
  "originals": [

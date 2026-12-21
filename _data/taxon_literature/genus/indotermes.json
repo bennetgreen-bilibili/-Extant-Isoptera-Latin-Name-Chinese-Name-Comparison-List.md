@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "印白蚁属旧异名的归并",
@@ -68,6 +68,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类地位与形态特征",
+   "heading_en": "Taxonomic placement and diagnostic characters",
+   "heading_es": "Posición taxonómica y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 和 Chhotani（1989）研究（该书当时将其单列为印白蚁科 Indotermitidae，本站现置于白蚁科 <i>Termitidae</i> 兵白蚁亚科或无兵蚁亚科 Apicotermitinae 系统），印白蚁属（<i>Indotermes</i>）将中国学者建立的 <i>Sinotermes</i>（He 和 Xia）列为异名，分布于南亚和东南亚（不丹、印度东北部、孟加拉国、缅甸、泰国及中国南部）。",
+     "text_en": "According to Roonwal and Chhotani (1989) (who then placed the genus in a separate family Indotermitidae; this site currently places <i>Indotermes</i> within <i>Termitidae</i>: Apicotermitinae), <i>Indotermes</i> includes <i>Sinotermes</i> He and Xia as a synonym and occurs in South and Southeast Asia (Bhutan, northeastern India, Bangladesh, Myanmar, Thailand, and southern China).",
+     "text_es": "Según Roonwal y Chhotani (1989) (quienes entonces ubicaron al género en la familia separada Indotermitidae; este sitio actualmente sitúa a <i>Indotermes</i> en <i>Termitidae</i>: Apicotermitinae), <i>Indotermes</i> incluye a <i>Sinotermes</i> He y Xia como sinónimo y se distribuye por el sur y sudeste asiático (Bután, noreste de la India, Bangladés, Birmania, Tailandia y sur de China).",
+     "src": [
+      "S0561"
+     ]
+    },
+    {
+     "text": "根据 Roonwal 和 Chhotani（1989）研究，印白蚁属（<i>Indotermes</i>）有翅成虫头与体表密被毛、触角 15 节、上颚具 1 枚端齿和 2 枚缘齿（第 2 缘齿较弱），前胸背板微呈马鞍形且向后收窄，跗节 3 节、端距式 2:2:2；前翅长 13–16 mm、宽 3.3 mm，后翅长 12.0–14.5 mm、宽 3.5 mm，翅膜双面具乳突和微星结构。",
+     "text_en": "According to Roonwal and Chhotani (1989), imagoes of <i>Indotermes</i> have a densely pilose head and body, 15-segmented antennae, mandibles with an apical and two marginal teeth (the second small), a weakly saddle-shaped pronotum narrowing posteriorly, 3-segmented tarsi, and an apical tibial spur formula of 2:2:2; forewings measure 13–16 mm long by 3.3 mm wide and hindwings 12.0–14.5 mm by 3.5 mm, with wing microsculpturing of papillae and micrasters on both surfaces.",
+     "text_es": "Según Roonwal y Chhotani (1989), los imagos de <i>Indotermes</i> presentan cabeza y cuerpo densamente pilosos, antenas de 15 segmentos, mandíbulas con un diente apical y dos marginales (el segundo pequeño), pronoto ligeramente en forma de silla estrechado posteriormente, tarsos de 3 segmentos y espolones tibiales apicales 2:2:2; las alas anteriores miden 13–16 mm de largo por 3.3 mm de ancho y las posteriores 12.0–14.5 mm por 3.5 mm, con microescultura de papilas y micrasteres en ambas caras.",
+     "src": [
+      "S0561"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -79,6 +102,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0561",
+   "citation": "Roonwal, M. L. & Chhotani, O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. Zoological Survey of India, Calcutta.",
+   "url": "https://archive.org/details/dli.zoological.fi.026"
   }
  ],
  "originals": [

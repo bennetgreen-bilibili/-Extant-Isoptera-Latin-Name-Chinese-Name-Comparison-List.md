@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属级记录",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道微生物组与系统位置",
+   "heading_en": "Gut microbiome profile and phylogenetic position",
+   "heading_es": "Perfil del microbioma intestinal y posición filogenética",
+   "paragraphs": [
+    {
+     "text": "根据 Abdul Rahman 等（2015）研究，对美国亚利桑那州采集的 2 份薄嘴白蚁属（<i>Tenuirostritermes</i>）样品（编号 7TT2 与 7TT3）进行的 SSU rRNA 扩增子焦磷酸测序（该属首次非培养肠道微生物组数据）显示，细菌占 99.8%、古菌占 0.2%、原生生物占 0.0%。在基于线粒体 COII 基因的宿主系统发育分析中，两份样品与冢白蚁属（<i>Tumulitermes</i>）、须白蚁属（<i>Hospitalitermes</i>）及象白蚁属（<i>Nasutitermes</i>）共同聚入一个非单系的象白蚁亚科（Nasutitermitinae）象鼻兵类群分支。",
+     "text_en": "According to Abdul Rahman et al. (2015), SSU rRNA amplicon pyrosequencing of two <i>Tenuirostritermes</i> samples (7TT2 and 7TT3) from Arizona, USA—the first culture-independent gut microbiome profile for the genus—recovered 99.8% bacteria, 0.2% archaea, and 0.0% protists. In the mitochondrial COII host phylogeny, both specimens clustered with <i>Tumulitermes</i>, <i>Hospitalitermes</i>, and a non-monophyletic <i>Nasutitermes</i> clade within Nasutitermitinae.",
+     "text_es": "Según Abdul Rahman et al. (2015), la pirosecuenciación de amplicones de ARNr SSU de dos muestras de <i>Tenuirostritermes</i> (7TT2 y 7TT3) de Arizona (EE. UU.) —el primer perfil independiente de cultivo del microbioma intestinal para el género— registró un 99,8 % de bacterias, un 0,2 % de arqueas y un 0,0 % de protistas. En la filogenia mitocondrial COII del hospedador, ambos ejemplares se agruparon con <i>Tumulitermes</i>, <i>Hospitalitermes</i> y un clado no monofilético de <i>Nasutitermes</i> dentro de Nasutitermitinae.",
+     "src": [
+      "S0135"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0692",
    "citation": "Snyder, T. E. 1924. Description of a new termite from Porto Rico. Proceedings of the Entomological Society of Washington, 26(5): 131–132.",
    "url": "https://doi.org/10.5281/zenodo.16542464"
+  },
+  {
+   "id": "S0135",
+   "citation": "Abdul Rahman, N., Parks, D. H., Willner, D. L., Engelbrektson, A. L., Goffredi, S. K., Warnecke, F., Scheffrahn, R. H. & Hugenholtz, P. 2015. A molecular survey of Australian and North American termite genera indicates that vertical inheritance is the primary force shaping termite gut microbiomes. Microbiome 3: 5.",
+   "url": "https://doi.org/10.1186/s40168-015-0067-8"
   }
  ]
 }

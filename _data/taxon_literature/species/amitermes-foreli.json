@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "兵蚁上颚的分组位置",
@@ -15,6 +15,21 @@
      "text_es": "Según el resumen, Scheffrahn (2022) sitúa a <i>Amitermes foreli</i> en el grupo de soldados cuyos dientes marginales se proyectan verticalmente y presentan una cara anterior, junto con <i>Amitermes wheeleri</i>, <i>Amitermes excellens</i> y <i>Amitermes amifer</i>."
     }
    ]
+  },
+  {
+   "heading": "原始描述与模式特征",
+   "heading_en": "Original description and diagnostic characters",
+   "heading_es": "Descripción original y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Wasmann（1902）研究附录，福雷尔弓白蚁（<i>Amitermes foreli</i>）依据采自哥伦比亚的标本作为新种发表。兵蚁全长 6–6.5 mm，头连上颚长 2.5 mm，头部大而球状，触角 11 或 12 节，上颚长约为头长的一半，强弯曲且两侧中部前各具 1 枚齿，前胸背板小于头宽的一半且前叶竖起呈半圆形无缺刻；工蚁体长 5–5.5 mm，触角 14 节；若虫体长 6.5 mm，触角 15 节。作者指出，兵蚁触角形态可将其与弓颚弓白蚁（<i>Amitermes amifer</i>）区分，上唇形态可将其与同属旧名 <i>Amitermes brevicorniger</i> 区分。",
+     "text_en": "According to the appendix of Wasmann (1902), <i>Amitermes foreli</i> was described as a new species from Colombia. Soldiers measure 6–6.5 mm in total length and 2.5 mm in head length with mandibles, with a large globose head, 11- or 12-segmented antennae, strongly curved mandibles about half the head length each bearing a tooth before the middle, and a small pronotum less than half the head width with an erect semicircular unnotched anterior lobe. Workers measure 5–5.5 mm long with 14-segmented antennae, and nymphs measure 6.5 mm with 15-segmented antennae. The author distinguished the species from <i>Amitermes amifer</i> by soldier antennal form and from <i>Amitermes brevicorniger</i> by labrum shape.",
+     "text_es": "Según el apéndice de Wasmann (1902), <i>Amitermes foreli</i> fue descrita como especie nueva de Colombia. Los soldados miden 6–6,5 mm de longitud total y 2,5 mm de longitud cefálica con mandíbulas, con cabeza grande y globosa, antenas de 11 o 12 artejos, mandíbulas muy curvadas de aproximadamente la mitad de la longitud cefálica con un diente antes de la mitad, y pronoto menor que la mitad del ancho cefálico con lóbulo anterior erecto semicircular sin escotadura. Las obreras miden 5–5,5 mm con antenas de 14 artejos, y las ninfas 6,5 mm con antenas de 15 artejos. El autor la distinguió de <i>Amitermes amifer</i> por la forma antenal del soldado y de <i>Amitermes brevicorniger</i> por la forma del labro.",
+     "src": [
+      "S0557"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0434",
    "citation": "Scheffrahn, R. H. (2022). Amitermes californicus Banks, 1920 (Isoptera, Termitidae, Termitinae) resurrected after ninety years of synonymy and A. floridensis Scheffrahn, 1989 synonymized into A. wheeleri (Desneux, 1906). Zootaxa, 5128(4), 581–588.",
    "doi": "10.11646/zootaxa.5128.4.7"
+  },
+  {
+   "id": "S0557",
+   "citation": "Wasmann, E. 1902. Species novae insectorum termitophilorum ex America Meridionali. Tijdschrift voor Entomologie, 45: 95–107.",
+   "url": "https://doi.org/10.5281/zenodo.16191490"
   }
  ]
 }

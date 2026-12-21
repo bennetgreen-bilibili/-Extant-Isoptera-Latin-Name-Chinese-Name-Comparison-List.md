@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Schmitz（1917）研究，波纹原方白蚁（<i>Procubitermes undulans</i>）模式产地为刚果上游斯坦利维尔（Stanleyville，今基桑加尼）地区；描述中的蚁后体长 16–18 mm、腹宽约 2.5–3 mm、体色黄褐色且具小点状囟，前胸背板宽 0.57 mm。",
+     "text_en": "According to Schmitz (1917), <i>Procubitermes undulans</i> has its type locality near Stanleyville (now Kisangani) on the upper Congo; the described queen measures 16–18 mm in body length and about 2.5–3 mm in abdominal width, is yellowish-brown with a minute punctiform fontanelle, and has a pronotum width of 0.57 mm.",
+     "text_es": "Según Schmitz (1917), <i>Procubitermes undulans</i> tiene su localidad tipo en las cercanías de Stanleyville (actual Kisangani), en el alto Congo; la reina descrita mide 16–18 mm de longitud corporal y unos 2.5–3 mm de anchura abdominal, es pardo amarillenta con fontanela puntiforme diminuta y presenta un pronoto de 0.57 mm de ancho.",
+     "src": [
+      "S0522"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0522",
+   "citation": "Schmitz, H. 1917. Drei neue Termiten vom belgischen Kongo. Tijdschrift voor Entomologie 60: 225–231.",
+   "url": "https://archive.org/details/biostor-13574"
+  }
+ ]
+}

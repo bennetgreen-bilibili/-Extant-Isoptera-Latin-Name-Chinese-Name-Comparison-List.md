@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始记述与形态特征",
+   "heading_en": "Original description and morphological traits",
+   "heading_es": "Descripción original y rasgos morfológicos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Almeida-Azevedo 等（2023）研究，二型首白蚁（<i>Caputitermes dimorphus</i>）作为亚马孙雨林无兵蚁类群（尖白蚁亚科 Apicotermitinae）的单型新属首白蚁属（<i>Caputitermes</i>）模式种描述，其特征为中肠—前肠（P1）连接处平直、缺乏混合节段，且具有两种类型的工蚁。",
+     "text_en": "According to the abstract of Almeida-Azevedo et al. (2023), <i>Caputitermes dimorphus</i> was described as the sole species of the new monotypic soldierless termite genus <i>Caputitermes</i> (Apicotermitinae) from the Amazon rainforest, characterized by a straight mesenteron–P1 junction, absence of a mixed segment, and two distinct types of workers.",
+     "text_es": "Según el resumen de Almeida-Azevedo et al. (2023), <i>Caputitermes dimorphus</i> se describió como la única especie del nuevo género monotípico sin soldados <i>Caputitermes</i> (Apicotermitinae) de la selva amazónica, caracterizada por una unión mesenterón–P1 recta, ausencia de segmento mixto y dos tipos de obreros.",
+     "src": [
+      "S0051"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0051",
+   "citation": "Almeida-Azevedo, R., Acioli, A. N. S., Morais, J. W. de, & Azevedo, R. A. de. 2023. Caputitermes, a new genus of soldierless termite (Blattaria: Isoptera: Termitidae) with dimorphic workers from the Amazon rainforest. Acta Amazonica.",
+   "url": "https://www.scielo.br/j/aa/a/7rrx55ndshHSdbJnL4GHhxt/?lang=en&format=pdf"
+  }
+ ]
+}

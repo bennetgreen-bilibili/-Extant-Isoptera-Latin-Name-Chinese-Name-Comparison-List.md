@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "印度新种发表记述（据摘要）",
+   "heading_en": "Original description from India (from abstract)",
+   "heading_es": "Descripción original de la India (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thakur（2008）研究，该文记述了产自印度东洋区的角白蚁属（<i>Angulitermes</i>）新种——珀格苏纳格角白蚁（<i>Angulitermes bhagsunagensis</i>），并与近缘种进行了比较。（原摘要极简短，未给出模式产地细节与形态量度。）",
+     "text_en": "According to the abstract of Thakur (2008), <i>Angulitermes bhagsunagensis</i> is described as a new species of the genus <i>Angulitermes</i> from India (Oriental region), with comparisons to closely related species. (The brief abstract omits type locality details and morphometrics.)",
+     "text_es": "Según el resumen de Thakur (2008), se describe <i>Angulitermes bhagsunagensis</i> como una nueva especie del género <i>Angulitermes</i> procedente de la India (región Oriental), acompañada de comparaciones con especies afines. (El breve resumen no detalla la localidad tipo ni medidas morfométricas.)",
+     "src": [
+      "S1780"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1780",
+   "citation": "Thakur, R. 2008. Angulitermes bhagsunagensis, a new species from India (Oriental region) (Isoptera: Termitidae: Termitinae). Indian Journal of Forestry.",
+   "url": "https://doi.org/10.54207/bsmps1000-2008-bl6r4n"
+  }
+ ]
+}

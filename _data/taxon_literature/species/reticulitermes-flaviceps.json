@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分飞的气温与气压条件",
@@ -68,12 +68,52 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "啶虫脒对三种中国重要白蚁的毒效",
+   "heading_en": "Toxicity of acetamiprid to three pest termites",
+   "heading_es": "Toxicidad del acetamiprid en tres termitas plaga",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mo 等（2005）研究，测定啶虫脒（acetamiprid）处理 72 小时后对黄胸散白蚁（<i>Reticulitermes flaviceps</i>，原文置于广义鼻白蚁科 Rhinotermitidae，现置于异白蚁科 Heterotermitidae）、台湾乳白蚁（<i>Coptotermes formosanus</i>）和黑翅土白蚁（<i>Odontotermes formosanus</i>）工蚁的 LD50 分别为 4.41×10⁻⁵、13.8×10⁻⁵ 和 146×10⁻⁵ μg/头。接触含 4.8 ppm 啶虫脒的砂土 120 小时内死亡率超过 90%；10 cm 厚含 8.0 ppm 壤土屏障可完全阻断台湾乳白蚁与黑翅土白蚁穿透。",
+     "text_en": "According to the abstract of Mo et al. (2005), 72 h LD50 values of acetamiprid for workers of <i>Reticulitermes flaviceps</i> (placed under Rhinotermitidae in the title; now Heterotermitidae), <i>Coptotermes formosanus</i>, and <i>Odontotermes formosanus</i> were 4.41×10⁻⁵, 13.8×10⁻⁵, and 146×10⁻⁵ μg/termite, respectively. Over 90% died within 120 h on sand treated with 4.8 ppm acetamiprid, and a 10 cm loam barrier at 8.0 ppm completely blocked penetration by the latter two species.",
+     "text_es": "Según el resumen de Mo et al. (2005), las DL50 a 72 h de acetamiprid en obreros de <i>Reticulitermes flaviceps</i> (citada bajo Rhinotermitidae; hoy Heterotermitidae), <i>Coptotermes formosanus</i> y <i>Odontotermes formosanus</i> fueron 4,41×10⁻⁵, 13,8×10⁻⁵ y 146×10⁻⁵ μg/termita, respectivamente. Una barrera de 10 cm con 8,0 ppm impidió la penetración de las dos últimas especies.",
+     "src": [
+      "S1654"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "保幼激素类似物 W-328 的诱兵效应",
+   "heading_en": "Soldier-differentiation effects of the juvenile hormone analogue W-328",
+   "heading_es": "Efectos de diferenciación de soldados del análogo de hormona juvenil W-328",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Hrdý、Kuldová 与 Wimmer（2001）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将散白蚁属与乳白蚁属移入异白蚁科 Heterotermitidae），在 50–500 ppm 范围内施用保幼激素类似物 W-328 于木质取食基质，可在强制与选择试验中诱使黄胸散白蚁（<i>Reticulitermes flaviceps</i>）与散白蚁属（<i>Reticulitermes</i>）的 <i>Reticulitermes santonensis</i> 41%–100% 个体分化为兵蚁或过渡品级并伴随死亡率升高；该药剂在台湾乳白蚁（<i>Coptotermes formosanus</i>）初建巢群中同样有效，且 500 ppm 处理瓦楞纸板经 27 天仍具诱兵活性。",
+     "text_en": "According to the abstract of Hrdý, Kuldová, and Wimmer (2001) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Reticulitermes</i> and <i>Coptotermes</i> to Heterotermitidae), applying the juvenile hormone analogue W-328 (50–500 ppm) to wood induced 41–100% differentiation into soldiers or intercastes in <i>Reticulitermes flaviceps</i> and <i>Reticulitermes santonensis</i> alongside increased mortality; efficacy was confirmed in incipient <i>Coptotermes formosanus</i> colonies, and 500 ppm on corrugated cardboard remained active after 27 days.",
+     "text_es": "Según el resumen de Hrdý, Kuldová y Wimmer (2001) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Reticulitermes</i> y <i>Coptotermes</i> a Heterotermitidae en 2024), el análogo de hormona juvenil W-328 (50–500 ppm) en madera indujo entre 41% y 100% de diferenciación hacia soldados o intercastas en <i>Reticulitermes flaviceps</i> y <i>Reticulitermes santonensis</i> con mayor mortalidad; su eficacia se confirmó en colonias incipientes de <i>Coptotermes formosanus</i> y persistió 27 días en cartón corrugado a 500 ppm.",
+     "src": [
+      "S1916"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1654",
+   "citation": "Mo, J., Pan, C., Zhang, S., Chen, C., He, H., & Cheng, J. 2005. Toxicity of acetamiprid to workers of Reticulitermes flaviceps (Isoptera: Rhinotermitidae), Coptotermes formosanus (Isoptera: Rhinotermitidae) and Odontotermes formosanus (Isoptera: Termitidae). Journal of Pesticide Science 30: 187.",
+   "url": "https://doi.org/10.1584/jpestics.30.187"
+  },
+  {
+   "id": "S1916",
+   "citation": "Hrdý, I., Kuldová, J. & Wimmer, Z. 2001. A juvenile hormone analogue with potential for termite control: laboratory tests with Reticulitermes santonensis, Reticulitermes flaviceps and Coptotermes formosanus (Isopt., Rhinotermitidae). Journal of Applied Entomology.",
+   "url": "https://doi.org/10.1046/j.1439-0418.2001.00561.x"
   }
  ],
  "originals": [

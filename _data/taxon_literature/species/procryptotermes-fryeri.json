@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1910）研究，弗赖尔前砂白蚁（<i>Procryptotermes fryeri</i>，当时记作 <i>Calotermes</i> (<i>Procryptotermes</i>) <i>fryeri</i>）模式产地为阿尔达布拉环礁塔卡马卡（Takamaka，Aldabra），于 1908 年 10 月 6 日由 Fryer 采获全品级标本；有翅成虫呈浅灰褐色，触角 16 节，含翅体长 9–10 mm、去翅体长 5–6 mm，兵蚁去上颚头长 1.8 mm、头宽 1.24 mm。",
+     "text_en": "According to Holmgren (1910), <i>Procryptotermes fryeri</i> (originally named <i>Calotermes</i> (<i>Procryptotermes</i>) <i>fryeri</i>) has its type locality at Takamaka, Aldabra, where Fryer collected all castes on 6 October 1908; imagoes are pale greyish-brown with 16-segmented antennae, measuring 9–10 mm with wings and 5–6 mm without wings, while soldiers have a head length (excluding mandibles) of 1.8 mm and head width of 1.24 mm.",
+     "text_es": "Según Holmgren (1910), <i>Procryptotermes fryeri</i> (originalmente descrita como <i>Calotermes</i> (<i>Procryptotermes</i>) <i>fryeri</i>) tiene su localidad tipo en Takamaka, Aldabra, donde Fryer recolectó todas las castas el 6 de octubre de 1908; los imagos son pardo grisáceos claros con antenas de 16 segmentos y miden 9–10 mm con alas y 5–6 mm sin alas, mientras que los soldados tienen la cabeza (sin mandíbulas) de 1.8 mm de largo y 1.24 mm de ancho.",
+     "src": [
+      "S0822"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0822",
+   "citation": "Holmgren, N. 1910. The Percy Sladen Trust Expedition to the Indian Ocean in 1905. No. VIII. — Isoptera. Transactions of the Linnean Society of London, Series 2, Zoology 14(1): 135–148.",
+   "url": "https://archive.org/details/biostor-184507"
+  }
+ ]
+}

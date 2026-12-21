@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "异名归并、巢穴与觅食分飞习性",
+   "heading_en": "Synonymy, nests, foraging, and swarming",
+   "heading_es": "Sinonimia, nidos, forrajeo y vuelo nupcial",
+   "paragraphs": [
+    {
+     "text": "根据 Ruelle（1970）研究，明翼大白蚁（<i>Macrotermes vitrialatus</i>）在 1899–1955 年间曾以 6 个不同名称被描述，该修订将 5 个名称（<i>Termes imperator</i>、<i>Termes waterbergi</i>、<i>Macrotermes schoutedeni</i>、<i>Amplitermes mozambicanus</i> 和 <i>Macrotermes angolensis</i>）新归为明翼大白蚁（<i>Macrotermes vitrialatus</i>）的异名，共检视 89 组巢群标本，分布涵盖刚果、安哥拉、罗得西亚、莫桑比克与南非等地。",
+     "text_en": "According to Ruelle (1970), <i>Macrotermes vitrialatus</i> was described under six different names between 1899 and 1955; the revision newly synonymizes <i>Termes imperator</i>, <i>Termes waterbergi</i>, <i>Macrotermes schoutedeni</i>, <i>Amplitermes mozambicanus</i>, and <i>Macrotermes angolensis</i> under it, based on 89 nest series from the Congo, Angola, Rhodesia, Mozambique, and South Africa.",
+     "text_es": "Según Ruelle (1970), <i>Macrotermes vitrialatus</i> fue descrita bajo seis nombres distintos entre 1899 y 1955; la revisión sinonimiza recientemente <i>Termes imperator</i>, <i>Termes waterbergi</i>, <i>Macrotermes schoutedeni</i>, <i>Amplitermes mozambicanus</i> y <i>Macrotermes angolensis</i> con ella, a partir de 89 series de nidos procedentes del Congo, Angola, Rodesia, Mozambique y Sudáfrica.",
+     "src": [
+      "S0490"
+     ]
+    },
+    {
+     "text": "根据 Ruelle（1970）研究，明翼大白蚁（<i>Macrotermes vitrialatus</i>）的巢常不显眼甚至完全位于地下，地表仅见松土堆，但在黏土较重的地区也可筑较硬的小丘；虽非森林型物种，其大工蚁仍会切取叶片碎片，并可在白昼公开觅食。与同属多数种不同，该种似乎不在雨季初分飞（刚果于雨季末采得有翅成虫），且于天黑后立即起飞。",
+     "text_en": "According to Ruelle (1970), nests of <i>Macrotermes vitrialatus</i> are often inconspicuous or completely subterranean, forming loose soil mounds resembling a fresh grave, although harder hummocks occur on more clayey soils; although not a forest species, its major workers cut leaf fragments and forage in broad daylight, and unlike other <i>Macrotermes</i> it appears to swarm near the end of the rainy season immediately after dark.",
+     "text_es": "Según Ruelle (1970), los nidos de <i>Macrotermes vitrialatus</i> suelen ser poco visibles o completamente subterráneos, formando montículos de tierra suelta similares a una tumba reciente, aunque aparecen montículos más duros en suelos arcillosos; pese a no ser una especie forestal, sus obreras mayores cortan fragmentos de hojas y forrajean a plena luz del día, y a diferencia de otras especies de <i>Macrotermes</i> parece enjambrar al final de la estación lluviosa inmediatamente después del anochecer.",
+     "src": [
+      "S0490"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0490",
+   "citation": "Ruelle, J. E. 1970. A revision of the termites of the genus Macrotermes from the Ethiopian region (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology 24(9): 363–444.",
+   "url": "https://www.biodiversitylibrary.org/part/78394"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "印度西北部标本、分布与生境",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "生态习性与兵蚁比例",
+   "heading_en": "Ecology and soldier polymorphism",
+   "heading_es": "Ecología y polimorfismo de soldados",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 和 Chhotani（1989）研究（当时置于广义鼻白蚁科，2024 年移入沙白蚁科 <i>Psammotermitidae</i>），拉贾斯坦沙白蚁（<i>Psammotermes rajasthanicus</i>）偏好干旱少雨地区，常见于沙质土壤石块下方，并在地下筑巢；它既危害苗圃幼树和大型树木，也破坏茅舍及房屋木构件，在其多态兵蚁中以小兵蚁最常见（约占 70%）。",
+     "text_en": "According to Roonwal and Chhotani (1989) (who placed the species in the broad Rhinotermitidae prior to its 2024 transfer to <i>Psammotermitidae</i>), <i>Psammotermes rajasthanicus</i> prefers arid, low-rainfall areas, nests underground, and is common beneath stones in sandy soil; it attacks nursery saplings, larger trees, and woodwork in huts and houses, and among its polymorphic soldiers the minor soldiers are most abundant (about 70%).",
+     "text_es": "Según Roonwal y Chhotani (1989) (quienes ubicaron la especie en Rhinotermitidae en sentido amplio antes de su traslado en 2024 a <i>Psammotermitidae</i>), <i>Psammotermes rajasthanicus</i> prefiere zonas áridas de baja precipitación, anida bajo tierra y es común bajo piedras en suelo arenoso; ataca plantones de vivero, árboles grandes y madera de chozas y viviendas, y entre sus soldados polimórficos los menores son los más frecuentes (alrededor del 70%).",
+     "src": [
+      "S0561"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0726",
    "citation": "Rathore, N. S. & Bhattacharyya, A. K. 2004. Termite (Insecta: Isoptera) Fauna of Gujarat and Rajasthan - Present State of Knowledge. Records of the Zoological Survey of India, Occasional Paper No. 223: 1–77.",
    "url": "https://archive.org/details/dli.zoological.occpapers.223"
+  },
+  {
+   "id": "S0561",
+   "citation": "Roonwal, M. L. & Chhotani, O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. Zoological Survey of India, Calcutta.",
+   "url": "https://archive.org/details/dli.zoological.fi.026"
   }
  ]
 }

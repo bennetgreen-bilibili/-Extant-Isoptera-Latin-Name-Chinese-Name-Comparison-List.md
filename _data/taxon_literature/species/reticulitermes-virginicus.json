@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "肠道簇虫的鉴定与接合",
@@ -83,6 +83,89 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "无性蚁后演替生殖系统",
+   "heading_en": "Asexual queen succession breeding system",
+   "heading_es": "Sistema reproductor de sucesión asexual de reinas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Vargo 等（2012）研究，对美国北卡罗来纳州和得克萨斯州 5 个弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）巢群的 8 个微卫星位点分析表明，巢群内 91%–100% 的功能性雌性幼态繁殖蚁在所有位点均呈纯合，证实其通过末端融合自体受精孤雌生殖产生；相比之下，工蚁、兵蚁和有翅成虫几乎全部由雌性幼态繁殖蚁与单一蚁王有性交配产生。这是继栖北散白蚁（<i>Reticulitermes speratus</i>）之后发现的第 2 种具有无性蚁后演替系统的白蚁。",
+     "text_en": "According to the abstract of Vargo et al. (2012), genotyping five colonies of <i>Reticulitermes virginicus</i> from North Carolina and Texas (USA) at eight microsatellite loci revealed that 91–100% of functional female neotenics were homozygous at all loci, indicating production via automictic parthenogenesis with terminal fusion. In contrast, workers, soldiers, and alates were almost exclusively produced sexually through mating between the female neotenics and a single king, making this the second termite species confirmed to exhibit asexual queen succession after <i>Reticulitermes speratus</i>.",
+     "text_es": "Según el resumen de Vargo et al. (2012), el análisis de ocho loci microsatélites en cinco colonias de <i>Reticulitermes virginicus</i> de Carolina del Norte y Texas (EE. UU.) mostró que el 91–100 % de las neoténicas funcionales eran homocigotas en todos los loci, indicando partenogénesis automíctica con fusión terminal. En cambio, obreros, soldados y alados se produjeron casi exclusivamente por vía sexual, siendo la segunda especie con sucesión asexual de reinas confirmada tras <i>Reticulitermes speratus</i>.",
+     "src": [
+      "S0984"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁聚集信息素组分与功能",
+   "heading_en": "Composition and function of the worker aggregation pheromone",
+   "heading_es": "Composición y función de la feromona de agregación de obreros",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mitaka、Helms 与 Vargo（2024）研究，通过气相色谱—质谱（GC-MS）分析与生物测定，在弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）工蚁中鉴定出由 3-辛酮（3-octanone）、3-辛醇（3-octanol）和棕榈酸组成的聚集信息素；该信息素最可能自虫体表面释放，产生具巢群特异性和剂量依赖性的引诱（attractant）反应而非停留（arrestant）反应，与同属栖北散白蚁（<i>Reticulitermes speratus</i>）的功能机制存在明显差异。",
+     "text_en": "According to the abstract of Mitaka, Helms, and Vargo (2024), GC-MS analyses and bioassays identified a worker aggregation pheromone in <i>Reticulitermes virginicus</i> composed of 3-octanone, 3-octanol, and palmitic acid; likely emitted from the body surface, it elicited a colony-specific, dose-dependent attractant response without arrestant activity, demonstrating marked divergence in aggregation pheromone composition and function from the congeneric <i>Reticulitermes speratus</i>.",
+     "text_es": "Según el resumen de Mitaka, Helms y Vargo (2024), los análisis GC-MS y bioensayos identificaron en los obreros de <i>Reticulitermes virginicus</i> una feromona de agregación integrada por 3-octanona, 3-octanol y ácido palmítico; emitida probablemente desde la superficie corporal, indujo una respuesta de atracción dependiente de la dosis y específica de la colonia, sin actividad de retención, lo que evidencia diferencias claras frente a su congénere <i>Reticulitermes speratus</i>.",
+     "src": [
+      "S1289"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "吡虫啉亚致死效应与尸体掩埋线索协同",
+   "heading_en": "Sublethal imidacloprid effects and corpse-response cue synergism",
+   "heading_es": "Efectos subletales de imidacloprid y sinergia en respuesta a cadáveres",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thorne 与 Breisch（2001）研究，先暴露于亚致死剂量吡虫啉（10 或 100 ppm 砂土 4 小时）并恢复 1 周后的弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>，原文置于广义鼻白蚁科 Rhinotermitidae，现置于异白蚁科 Heterotermitidae）工蚁在再次接触时未表现出明显回避行为，但存活工蚁的挖掘蚁道活动显著减少。",
+     "text_en": "According to the abstract of Thorne and Breisch (2001), workers of <i>Reticulitermes virginicus</i> (placed under Rhinotermitidae in the title; now Heterotermitidae) previously exposed to sublethal imidacloprid-treated sand (10 or 100 ppm for 4 h) and allowed to recover for 1 week showed no apparent behavioral aversion upon a second encounter, although surviving termites tunneled significantly less than naive nestmates.",
+     "text_es": "Según el resumen de Thorne y Breisch (2001), obreros de <i>Reticulitermes virginicus</i> (citada bajo Rhinotermitidae; hoy Heterotermitidae) expuestos a dosis subletales de imidacloprid (10 o 100 ppm durante 4 h) y recuperados 1 semana no mostraron aversión ante un segundo encuentro, pero redujeron significativamente su excavación de túneles.",
+     "src": [
+      "S1490"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Ulyshen 与 Shelton（2012）研究，室内测定表明弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）向含尸体的木块搬运显著更多的沙土以筑隔墙隔离尸体，但不同尸体来源（捕食性蚂蚁、甲虫或同伴）间无差异。油酸仅在涂抹于玻璃珠（仿尸体）上时才会将筑墙搬沙量提升 10 倍，证实触觉与化学线索存在强协同效应；油酸亦显著降低木材取食量。",
+     "text_en": "According to the abstract of Ulyshen and Shelton (2012), laboratory assays showed that <i>Reticulitermes virginicus</i> carried significantly more sand into wood blocks containing corpses to build isolating partitions, regardless of corpse type. Oleic acid induced a tenfold increase in sand-building only when applied to glass beads (imitation corpses), demonstrating strong synergism between tactile and chemical cues while also significantly reducing wood consumption.",
+     "text_es": "Según el resumen de Ulyshen y Shelton (2012), ensayos de laboratorio mostraron que <i>Reticulitermes virginicus</i> acarreó más arena hacia bloques de madera con cadáveres para construir tabiques, independientemente del tipo de cadáver. El ácido oleico multiplicó por diez esta conducta solo aplicado en cuentas de vidrio, demostrando sinergia entre señales táctiles y químicas.",
+     "src": [
+      "S1494"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢群间杀虫剂敏感性差异",
+   "heading_en": "Intercolony variation in insecticide susceptibility",
+   "heading_es": "Variación intercolonial en susceptibilidad a insecticidas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Osbrink 等（2001）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年已将散白蚁属 <i>Reticulitermes</i> 与乳白蚁属 <i>Coptotermes</i> 移入异白蚁科 <i>Heterotermitidae</i>），对 8 种杀虫剂的致死时间测定显示，75% 的弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）巢群对氯丹、甲氧滴滴涕、毒死蜱、氯氰菊酯和氟虫腈显著更耐受，而台湾乳白蚁（<i>Coptotermes formosanus</i>）某一巢群对溴氰菊酯耐受度达另一巢群的 16 倍。",
+     "text_en": "According to the abstract of Osbrink et al. (2001) (then using the broad <i>Rhinotermitidae</i> prior to the 2024 transfer to <i>Heterotermitidae</i>), lethal-time assays of eight insecticides showed 75% of <i>Reticulitermes virginicus</i> colonies were significantly less susceptible than the most sensitive colony to chlordane, methoxychlor, chlorpyrifos, cypermethrin, and fipronil, while one <i>Coptotermes formosanus</i> colony was 16× more tolerant to deltamethrin than another.",
+     "text_es": "Según el resumen de Osbrink et al. (2001) (bajo <i>Rhinotermitidae</i> en sentido amplio previo al traslado en 2024 a <i>Heterotermitidae</i>), los ensayos de tiempo letal con ocho insecticidas mostraron que el 75% de las colonias de <i>Reticulitermes virginicus</i> fueron menos susceptibles a clordano, metoxicloro, clorpirifos, cipermetrina y fipronil, mientras una colonia de <i>Coptotermes formosanus</i> fue 16 veces más tolerante a deltametrina.",
+     "src": [
+      "S1604"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "取食纤维素时的产氢特征",
+   "heading_en": "Hydrogen emission characteristics on a cellulosic substrate",
+   "heading_es": "Características de emisión de hidrógeno sobre sustrato celulósico",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Cao 等（2010）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将散白蚁属与乳白蚁属移入异白蚁科 Heterotermitidae），以纤维素基质测试 3 种木食性白蚁产氢速率存在显著种间差异，其中弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）最高，达 4.78 ± 0.15 μmol/h/g 体重；密封装置内产氢在初期 3–6 h 快速上升随后放缓，降低 H<sub>2</sub> 分压可维持持续释放，地下白蚁将纤维素生物转化为 H<sub>2</sub> 最高可达 3,858 ± 294 μmol/g 纤维素（同测台湾乳白蚁 <i>Coptotermes formosanus</i> 与北美散白蚁 <i>Reticulitermes flavipes</i>）。",
+     "text_en": "According to the abstract of Cao et al. (2010) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Reticulitermes</i> and <i>Coptotermes</i> to Heterotermitidae), hydrogen emission rates on a cellulosic substrate differed significantly among <i>Coptotermes formosanus</i>, <i>Reticulitermes flavipes</i>, and <i>Reticulitermes virginicus</i>, with <i>Reticulitermes virginicus</i> highest at 4.78 ± 0.15 μmol/h/g body weight; bioconversion reached up to 3,858 ± 294 μmol H<sub>2</sub>/g cellulose, and lowering H<sub>2</sub> partial pressure sustained emission.",
+     "text_es": "Según el resumen de Cao et al. (2010) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Reticulitermes</i> y <i>Coptotermes</i> a Heterotermitidae en 2024), las tasas de emisión de hidrógeno sobre celulosa difirieron significativamente entre <i>Coptotermes formosanus</i>, <i>Reticulitermes flavipes</i> y <i>Reticulitermes virginicus</i>, siendo máxima en <i>Reticulitermes virginicus</i> (4.78 ± 0.15 μmol/h/g peso corporal); la bioconversión alcanzó 3,858 ± 294 μmol H<sub>2</sub>/g celulosa.",
+     "src": [
+      "S1914"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -99,6 +182,36 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0984",
+   "citation": "Vargo, E. L., Labadie, P. E., & Matsuura, K. 2012. Asexual queen succession in the subterranean termite Reticulitermes virginicus. Proceedings of the Royal Society B.",
+   "url": "https://doi.org/10.1098/rspb.2011.1030"
+  },
+  {
+   "id": "S1289",
+   "citation": "Mitaka, Y., Helms, A. & Vargo, E. 2024. Identification of a colony- and dose-dependent worker aggregation pheromone in the subterranean termite Reticulitermes virginicus. Preprint (Research Square).",
+   "url": "https://doi.org/10.21203/rs.3.rs-4543011/v1"
+  },
+  {
+   "id": "S1490",
+   "citation": "Thorne, B. L., & Breisch, N. L. 2001. Effects of sublethal exposure to imidacloprid on subsequent behavior of subterranean termite Reticulitermes virginicus (Isoptera: Rhinotermitidae). Journal of Economic Entomology 94(2): 492.",
+   "url": "https://doi.org/10.1603/0022-0493-94.2.492"
+  },
+  {
+   "id": "S1494",
+   "citation": "Ulyshen, M. D., & Shelton, T. G. 2012. Evidence of cue synergism in termite corpse response behavior. Naturwissenschaften.",
+   "url": "https://doi.org/10.1007/s00114-011-0871-3"
+  },
+  {
+   "id": "S1604",
+   "citation": "Osbrink, W. L. A., Lax, A. R. & Brenner, R. J. 2001. Insecticide Susceptibility in Coptotermes formosanus and Reticulitermes virginicus (Isoptera: Rhinotermitidae). Journal of Economic Entomology 94(5): 1217–1228.",
+   "url": "https://doi.org/10.1603/0022-0493-94.5.1217"
+  },
+  {
+   "id": "S1914",
+   "citation": "Cao, Y., Sun, J.-Z., Rodriguez, J. M. & Lee, K. C. 2010. Hydrogen emission by three wood-feeding subterranean termite species (Isoptera: Rhinotermitidae): Production and characteristics. Insect Science.",
+   "url": "https://doi.org/10.1111/j.1744-7917.2009.01311.x"
   }
  ],
  "originals": []

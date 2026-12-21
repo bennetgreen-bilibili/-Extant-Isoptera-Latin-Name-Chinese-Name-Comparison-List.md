@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类与异名",
@@ -15,6 +15,29 @@
    ],
    "heading_en": "Taxonomy and synonymy",
    "heading_es": "Taxonomía y sinonimia"
+  },
+  {
+   "heading": "生态习性与分飞繁殖",
+   "heading_en": "Ecology and swarming biology",
+   "heading_es": "Ecología y biología del enjambrazón",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 和 Chhotani（1989）研究，大头无刺白蚁（<i>Anacanthotermes macrocephalus</i>）危害草地并侵害储存的小麦、玉米、麻袋及部分树皮；它在地下修筑细长而广布的蚁道，并伴有用于储存食物的膨大室，地表筑有由松散颗粒土堆成的低矮圆锥形蚁丘（高约 60–250 mm，基部直径 100–800 mm）。",
+     "text_en": "According to Roonwal and Chhotani (1989), <i>Anacanthotermes macrocephalus</i> is a pest of grasslands and also attacks stored wheat, maize, jute bags, and the bark of some trees; it lives underground in thin, extensive galleries studded with food-storage chambers and builds low conical mounds of loose granular earth measuring about 60–250 mm high and 100–800 mm in basal diameter.",
+     "text_es": "Según Roonwal y Chhotani (1989), <i>Anacanthotermes macrocephalus</i> es una plaga de los pastizales y también ataca trigo, maíz y sacos de yute almacenados, así como la corteza de algunos árboles; vive bajo tierra en galerías finas y extensas con cámaras para almacenar alimento y construye montículos cónicos bajos de tierra granular suelta de unos 60–250 mm de altura y 100–800 mm de diámetro basal.",
+     "src": [
+      "S0561"
+     ]
+    },
+    {
+     "text": "根据 Roonwal 和 Chhotani（1989）研究，大头无刺白蚁（<i>Anacanthotermes macrocephalus</i>）的工蚁队多在夜间出巢觅食（极少伴有兵蚁）；在拉贾斯坦邦分飞多发生于 8 月夜间，有翅成虫雄雌比例约为 9:7，产卵始于分飞后约 10–16 天，雌蚁首批产卵 5–18 枚，卵聚集成团并由巢群共同育幼。",
+     "text_en": "According to Roonwal and Chhotani (1989), foraging parties of <i>Anacanthotermes macrocephalus</i> workers (rarely accompanied by soldiers) emerge mostly at night; in Rajasthan swarming occurs at night chiefly in August with a male-to-female ratio of 9:7, egg-laying begins 10–16 days after swarming with a first batch of 5–18 eggs per female, and eggs are gathered into masses receiving communal brood care.",
+     "text_es": "Según Roonwal y Chhotani (1989), las cuadrillas de obreras de <i>Anacanthotermes macrocephalus</i> (rara vez acompañadas de soldados) salen a forrajear principalmente de noche; en Rajastán el vuelo nupcial ocurre de noche sobre todo en agosto con una proporción machos:hembras de 9:7, la puesta comienza 10–16 días después con una primera tanda de 5–18 huevos por hembra, agrupados en masas con cuidado comunal de la cría.",
+     "src": [
+      "S0561"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +45,11 @@
    "id": "S0105",
    "citation": "Roonwal, M. L. & Bose, G. 1988. The Harvester Termites (Anacanthotermes) of the Indian Region. Identity, Distribution and Biology (Isoptera, Hodotermitidae). Records of the Zoological Survey of India, Miscellaneous Publication, Occasional Paper No. 111.",
    "url": "https://archive.org/details/dli.zoological.occpapers.111"
+  },
+  {
+   "id": "S0561",
+   "citation": "Roonwal, M. L. & Chhotani, O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. Zoological Survey of India, Calcutta.",
+   "url": "https://archive.org/details/dli.zoological.fi.026"
   }
  ]
 }

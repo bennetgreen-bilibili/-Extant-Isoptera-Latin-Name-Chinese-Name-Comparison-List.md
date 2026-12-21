@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属级记录",
@@ -70,6 +70,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "沙特阿拉伯利雅得省的线粒体 COI 条形码鉴定",
+   "heading_en": "Mitochondrial COI barcoding in Riyadh Province, Saudi Arabia",
+   "heading_es": "Código de barras mitocondrial COI en la provincia de Riad, Arabia Saudita",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rasool 等（2024）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将沙白蚁属移入沙白蚁科 Psammotermitidae、将乳白蚁属移入异白蚁科 Heterotermitidae），基于线粒体 <i>COI</i> 基因对沙特阿拉伯利雅得省 42 处采样点标本进行 DNA 条形码分析，鉴定出 31 份样本为沙白蚁属（<i>Psammotermes</i>）的 <i>Psammotermes hypostoma</i>（构成 2 个系统发育分支，序列一致性 78.6%–100%，分歧度 0%–10.7%），另 11 份样本为乳白蚁属（<i>Coptotermes</i>）的 <i>Coptotermes heimi</i>（聚为单一分支，一致性 87.6%–99.5%，分歧度 0.5%–13.6%），相关序列已提交至 GenBank。",
+     "text_en": "According to the abstract of Rasool et al. (2024) (citing the broad Rhinotermitidae prior to the 2024 placement of <i>Psammotermes</i> in Psammotermitidae and <i>Coptotermes</i> in Heterotermitidae), mitochondrial <i>COI</i> DNA barcoding of termite samples from 42 sites in Riyadh Province, Saudi Arabia confirmed 31 samples as <i>Psammotermes hypostoma</i> (forming two clades; 78.6–100% identity, 0–10.7% divergence) and 11 samples as <i>Coptotermes heimi</i> (forming a single clade; 87.6–99.5% identity, 0.5–13.6% divergence), with all sequences deposited in GenBank.",
+     "text_es": "Según el resumen de Rasool et al. (2024) (que cita Rhinotermitidae en sentido amplio antes del traslado en 2024 de <i>Psammotermes</i> a Psammotermitidae y de <i>Coptotermes</i> a Heterotermitidae), el código de barras de ADN <i>COI</i> mitocondrial de muestras de 42 localidades de la provincia de Riad (Arabia Saudita) confirmó 31 muestras como <i>Psammotermes hypostoma</i> (en dos clados; identidad 78.6–100%, divergencia 0–10.7%) y 11 como <i>Coptotermes heimi</i> (en un solo clado; identidad 87.6–99.5%, divergencia 0.5–13.6%), depositando las secuencias en GenBank.",
+     "src": [
+      "S1291"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "杀虫剂毒力与野外防效评估（据摘要）",
+   "heading_en": "Insecticide toxicity and field efficacy (from abstract)",
+   "heading_es": "Toxicidad y eficacia de campo de insecticidas (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Abd-Ella（2020）研究，在埃及艾斯尤特省沙漠带评估了 5 种杀虫剂对沙白蚁属（<i>Psammotermes</i>，原文献按旧分类置于广义鼻白蚁科，2024 年已移至沙白蚁科 Psammotermitidae）种类 <i>Psammotermes hypostoma</i> 的毒力与防效。纸板浸渍测定显示，处理 12 h 和 24 h 后毒死蜱毒力最强（LC<sub>50</sub> 为 1.19 和 0.13 ppm），其次为吡虫啉（3.24 和 0.61 ppm），多杀菌素最弱（9.96 和 4.95 ppm）。野外农村住宅处理后 30、60、90 和 120 天，毒死蜱、吡虫啉与氯虫苯甲酰胺的侵染压制率显著高于茚虫威和多杀菌素，且毒死蜱持效期可达 120 天。",
+     "text_en": "According to the abstract of Abd-Ella (2020), five insecticides were evaluated against <i>Psammotermes hypostoma</i> (placed in Rhinotermitidae sensu lato in 2020; transferred to Psammotermitidae in 2024) in Egypt. In laboratory cardboard dip bioassays at 12 and 24 h, chlorpyrifos was most toxic (LC<sub>50</sub> = 1.19 and 0.13 ppm), followed by imidacloprid (3.24 and 0.61 ppm), while spinosad was least toxic (9.96 and 4.95 ppm). In rural homes monitored over 30–120 days, chlorpyrifos, imidacloprid, and chlorantraniliprole achieved significantly higher infestation reductions than indoxacarb and spinosad, with chlorpyrifos persisting up to 120 days.",
+     "text_es": "Según el resumen de Abd-Ella (2020), se evaluaron cinco insecticidas frente a <i>Psammotermes hypostoma</i> (ubicada en Rhinotermitidae sensu lato en 2020; trasladada a Psammotermitidae en 2024) en Egipto. En bioensayos de inmersión en cartón a 12 y 24 h, el clorpirifos fue el más tóxico (CL<sub>50</sub> = 1.19 y 0.13 ppm), seguido de imidacloprid (3.24 y 0.61 ppm) y spinosad como el menos tóxico (9.96 y 4.95 ppm). En viviendas rurales durante 30–120 días, clorpirifos, imidacloprid y clorantraniliprol redujeron significativamente más las infestaciones que indoxacarb y spinosad, persistiendo el clorpirifos hasta 120 días.",
+     "src": [
+      "S1768"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁与兵蚁消化系统及酶活性差异",
+   "heading_en": "Digestive system and enzyme activity differences between workers and soldiers",
+   "heading_es": "Diferencias en el sistema digestivo y enzimas entre obreros y soldados",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ali、Ropy 与 Batt（2019）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将沙白蚁属移入沙白蚁科 Psammotermitidae），比较埃及主要建筑害虫沙白蚁属（<i>Psammotermes</i>）的 <i>Psammotermes hypostoma</i> 工蚁与兵蚁消化道及 3 种消化酶发现，工蚁的内切-β-1,4-葡聚糖酶与淀粉酶活性更高，兵蚁的纤维二糖酶（β-葡萄糖苷酶）活性更高；工蚁上述 3 种酶的最适温度/pH 分别为 70 °C/pH 6、50 °C/pH 6 与 70 °C/pH 7，兵蚁分别为 70 °C/pH 6、40 °C/pH 6 与 60 °C/pH 7。",
+     "text_en": "According to the abstract of Ali, Ropy, and Batt (2019) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Psammotermes</i> to Psammotermitidae), gut extracts of Egyptian <i>Psammotermes hypostoma</i> showed higher endo-β-1,4-glucanase and amylase activities in workers and higher cellobiase (β-glucosidase) activity in soldiers; optimal temperature/pH values were 70 °C/pH 6, 50 °C/pH 6, and 70 °C/pH 7 in workers, versus 70 °C/pH 6, 40 °C/pH 6, and 60 °C/pH 7 in soldiers.",
+     "text_es": "Según el resumen de Ali, Ropy y Batt (2019) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Psammotermes</i> a Psammotermitidae en 2024), los extractos intestinales de <i>Psammotermes hypostoma</i> en Egipto mostraron mayor actividad de endo-β-1,4-glucanasa y amilasa en obreros y mayor actividad de celobiasa (β-glucosidasa) en soldados; los óptimos de temperatura/pH fueron 70 °C/pH 6, 50 °C/pH 6 y 70 °C/pH 7 en obreros, frente a 70 °C/pH 6, 40 °C/pH 6 y 60 °C/pH 7 en soldados.",
+     "src": [
+      "S1750"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -97,6 +142,21 @@
    "id": "S0747",
    "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
    "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
+  },
+  {
+   "id": "S1291",
+   "citation": "Rasool, K. G., Husain, M., Sharaf, M., Tufail, M., Sutanto, K. D., Alwaneen, W. S. & Aldawood, A. S. 2024. Mitochondrial DNA sequence-based identification of two subterranean termite species, from Riyadh Province, Kingdom of Saudi Arabia. Cellular and Molecular Biology.",
+   "url": "https://cellmolbiol.org/index.php/CMB/article/download/5674/3437"
+  },
+  {
+   "id": "S1768",
+   "citation": "Abd-Ella, A. A. 2020. Toxicity and Field Efficiency of Certain Insecticides Against the Subterranean Termite, Psammotermes hypostoma Desneux (Isoptera: Rhinotermitidae). Egyptian Academic Journal of Biological Sciences F Toxicology & Pest Control.",
+   "url": "https://doi.org/10.21608/eajbsf.2020.133369"
+  },
+  {
+   "id": "S1750",
+   "citation": "Ali, H., Ropy, A. & Batt, A.-G. M. 2019. The Differences in the Digestive System and Enzymes between Soldiers and Workers of the Subterranean Termite, Psammotermes hypostoma Desneux (Rhinotermitidae: Isoptera). Egyptian Academic Journal of Biological Sciences.",
+   "url": "https://doi.org/10.21608/eajbsa.2019.32195"
   }
  ]
 }

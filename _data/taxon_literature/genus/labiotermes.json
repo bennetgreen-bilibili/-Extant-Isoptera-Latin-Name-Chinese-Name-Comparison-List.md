@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属级修订与肠道共生体",
@@ -61,6 +61,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分子系统发育与历史生物地理学",
+   "heading_en": "Molecular phylogeny and historical biogeography",
+   "heading_es": "Filogenia molecular y biogeografía histórica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Pontes-Nogueira 等（2025）研究，基于厚唇白蚁属（<i>Labiotermes</i>，白蚁科 Termitidae、聚白蚁亚科 Syntermitinae）全部已知种完整线粒体基因组（14,985 bp）的贝叶斯定年系统发育分析表明，该属约起源于 21 Mya，结果证实了旧属 <i>Paracornitermes</i> 为厚唇白蚁属的异名；细唇厚唇白蚁（<i>Labiotermes labralis</i>）、大厚唇白蚁（<i>Labiotermes guasu</i>）与山神厚唇白蚁（<i>Labiotermes oreadicus</i>）构成单系群并与其余物种互为姐妹群；BioGeoBEARS 分析显示该属以有限的隔离分化与多次同域成种事件为主，巴西西部塞拉多草原（Cerrado）为其关键分化中心且近 10 Mya 内发生多次扩散。",
+     "text_en": "According to the abstract of Pontes-Nogueira et al. (2025), a dated Bayesian phylogeny of complete mitogenomes (14,985 bp) for all known <i>Labiotermes</i> species (Termitidae: Syntermitinae) placed the genus origin at ~21 Mya and corroborated the synonymy of <i>Paracornitermes</i> with <i>Labiotermes</i>; <i>Labiotermes labralis</i>, <i>Labiotermes guasu</i>, and <i>Labiotermes oreadicus</i> formed a clade sister to all other species, while BioGeoBEARS analyses indicated limited vicariance and multiple sympatric speciation events centered in the western Brazilian Cerrado over the last 10 Mya.",
+     "text_es": "Según el resumen de Pontes-Nogueira et al. (2025), una filogenia bayesiana datada con mitogenomas completos (14,985 pb) de todas las especies descritas de <i>Labiotermes</i> (Termitidae: Syntermitinae) situó el origen del género en ~21 Ma y corroboró la sinonimia de <i>Paracornitermes</i> con <i>Labiotermes</i>; <i>Labiotermes labralis</i>, <i>Labiotermes guasu</i> y <i>Labiotermes oreadicus</i> formaron un clado hermano del resto, y los análisis BioGeoBEARS revelaron vicarianza limitada y múltiples eventos de especiación simpátrica centrados en el Cerrado occidental brasileño durante los últimos 10 Ma.",
+     "src": [
+      "S1742"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -82,6 +97,11 @@
    "id": "S0668",
    "citation": "Emerson, A. E., & Banks, F. A. 1965. The Neotropical genus Labiotermes (Holmgren): its phylogeny, distribution, and ecology (Isoptera, Termitidae, Nasutitermitinae). American Museum Novitates, 2208: 1–33.",
    "url": "https://hdl.handle.net/2246/3321"
+  },
+  {
+   "id": "S1742",
+   "citation": "Pontes-Nogueira, M., Aguilera, S. M., Palma-Onetto, V., Wang, M., Hellemans, S., Scheffrahn, R. H., Cancello, E. M., Bourguignon, T. & Carrijo, T. F. 2025. Phylogeny and Biogeography of the Termite Genus Labiotermes Holmgren, 1912 (Isoptera, Syntermitinae) Suggests Predominant Sympatric Speciation. Journal of Biogeography.",
+   "url": "https://doi.org/10.1111/jbi.70124"
   }
  ],
  "originals": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "对宿主追踪信息素的利用",
@@ -30,6 +30,21 @@
      "text_es": "Según Cruz et al. (2018), <i>Inquilinitermes microcerus</i> habita con frecuencia nidos de <i>Constrictotermes</i>, y sus colonias suelen establecerse aisladas espacialmente de las del hospedador. En los bioensayos, el tiempo medio hasta la muerte de las obreras inquilinas fue menor en contacto con los hospedadores, tanto del mismo nido como de otro, que en el control, y menor en contacto con las paredes externas del nido hospedador que en el control o en contacto con las paredes internas; la distancia recorrida y la velocidad de desplazamiento no difirieron del control cuando las obreras estaban en contacto con los hospedadores, pero fueron menores que el control en contacto con las paredes internas y externas. Los autores concluyen que la especie adopta estrategias conductuales para evitar ser percibida por su hospedador (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "客居共存与宿主种群规模负相关（据摘要）",
+   "heading_en": "Negative correlation with host colony population size (from abstract)",
+   "heading_es": "Correlación negativa con el tamaño poblacional de la colonia hospedadora (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rodrigues 等（2018）研究，对 19 个弯肠缩白蚁（<i>Constrictotermes cyphergaster</i>）自然巢群的调查显示，专性客居种小角客白蚁（<i>Inquilinitermes microcerus</i>）的存在与宿主巢群个体数量及兵蚁/工蚁比例呈负相关；作者提出两种假说，即客居种对宿主种群产生抑制作用，或其入侵时间恰逢宿主进入繁殖期后种群增长自然减缓。",
+     "text_en": "According to the abstract of Rodrigues et al. (2018), sampling 19 natural colonies of <i>Constrictotermes cyphergaster</i> revealed a negative correlation between presence of the obligatory inquiline <i>Inquilinitermes microcerus</i> and both host population size and soldier/worker ratio, consistent either with dampening by the inquiline or coincidence of infiltration with natural growth slowing at reproductive onset.",
+     "text_es": "Según el resumen de Rodrigues et al. (2018), el muestreo de 19 colonias naturales de <i>Constrictotermes cyphergaster</i> reveló una correlación negativa entre la presencia del inquilino obligado <i>Inquilinitermes microcerus</i> y tanto el número de individuos como la proporción soldado/obrera del hospedador.",
+     "src": [
+      "S1111"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0324",
    "citation": "Cruz, J. S.; Cristaldo, P. F.; Sacramento, J. J. M.; Cruz, M. L. R.; Ferreira, D. V.; Araújo, A. P. A. 2018. Survivorship and walking behavior of Inquilinitermes microcerus (Termitidae: Termitinae) in contact with host workers and walls from host nest. Sociobiology 65(1).",
    "url": "https://doi.org/10.13102/sociobiology.v65i1.1780"
+  },
+  {
+   "id": "S1111",
+   "citation": "Rodrigues, V. B., Costa, D. A., Cristaldo, P. F. & DeSouza, O. 2018. Lagged Population Growth in a Termite Host Colony: Cause or Consequence of Inquilinism? Neotropical Entomology.",
+   "url": "https://doi.org/10.1007/s13744-018-0634-3"
   }
  ]
 }

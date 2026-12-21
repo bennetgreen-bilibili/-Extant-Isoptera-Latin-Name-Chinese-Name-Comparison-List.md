@@ -1,7 +1,7 @@
 {
  "version": 1,
  "created": "2026-11-11",
- "updated": "2026-12-20T01:31:45+08:00",
+ "updated": "2026-12-21T00:59:51+08:00",
  "notes": "每轮 20 个阅读单元（15 个文库 chunk + 5 条仅摘要记录）。扫描产出候选后由 _tools/library_scan.py mark --date 登记；只有草稿获用户批准并落盘后，才把该轮 reading_passes 记为完成。",
  "quota": {
   "total": 20,
@@ -75,12 +75,17 @@
    ]
   },
   "Oligocene-termite-nests-with-in-situ-fungus-gardens-from-the-Rukwa-Rift-Basin,-T::full": {
-   "reads": 1,
-   "last_read": "2026-11-11T01:39:12+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-11",
      "focus": "taxonomy",
+     "source_id": "S0007"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0007"
     }
    ]
@@ -130,34 +135,49 @@
    ]
   },
   "Eusociality-and-the-success-of-the-termites-insights-from-a-supertree-of-dictyop::0001-0012": {
-   "reads": 1,
-   "last_read": "2026-11-11T01:39:12+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-11",
      "focus": "taxonomy",
      "source_id": "S0014"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0014"
     }
    ]
   },
   "The-origin-of-a-‘true’-worker-caste-in-termites-mapping-the-real-world-on-the-ph::0001-0003": {
-   "reads": 1,
-   "last_read": "2026-11-11T01:39:12+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-11",
      "focus": "taxonomy",
      "source_id": "S0015"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0015"
     }
    ]
   },
   "Step-by-step-Dissection-Protocol-of-Apicotermitinae-Worker-(Blattaria-Isoptera)::0001-0008": {
-   "reads": 1,
-   "last_read": "2026-11-11T01:39:12+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-11",
      "focus": "taxonomy",
+     "source_id": "S0016"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0016"
     }
    ]
@@ -527,12 +547,17 @@
    ]
   },
   "Arkiv-for-zoologi.-Band-12-(1920)::part-001": {
-   "reads": 1,
-   "last_read": "2026-11-11T02:22:28+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-11-r2",
      "focus": "taxonomy",
+     "source_id": "S0113"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0113"
     }
    ]
@@ -765,23 +790,33 @@
    ]
   },
   "Mining-for-hemicellulases-in-the-fungus-growing-termite-Pseudacanthotermes-milit::full": {
-   "reads": 1,
-   "last_read": "2026-11-12T20:15:41+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-11",
      "focus": "taxonomy",
      "source_id": "S0149"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0149"
     }
    ]
   },
   "Symbiotic-cellulolytic-bacteria-from-the-gut-of-the-subterranean-termite-Psammot::full": {
-   "reads": 1,
-   "last_read": "2026-11-12T20:15:41+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-11",
      "focus": "taxonomy",
+     "source_id": "S0153"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0153"
     }
    ]
@@ -1190,12 +1225,17 @@
    ]
   },
   "10.1264-jsme2.18.152::0001-0008": {
-   "reads": 1,
-   "last_read": "2026-11-12T20:15:41+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-11",
      "focus": "taxonomy",
+     "source_id": "S0174"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0174"
     }
    ]
@@ -2043,12 +2083,17 @@
    ]
   },
   "10.1264-jsme2.18.145::0001-0007": {
-   "reads": 1,
-   "last_read": "2026-11-14T21:23:22+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-14",
      "focus": "taxonomy",
+     "source_id": "S0230"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0230"
     }
    ]
@@ -2428,12 +2473,17 @@
    ]
   },
   "10.3897-zookeys.596.9080::full": {
-   "reads": 1,
-   "last_read": "2026-11-16T00:30:50+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-15-r2b",
      "focus": "taxonomy",
+     "source_id": "S0251"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0251"
     }
    ]
@@ -2582,12 +2632,17 @@
    ]
   },
   "10.4102-koedoe.v38i1.307::full": {
-   "reads": 1,
-   "last_read": "2026-11-16T00:30:50+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-15-r2b",
      "focus": "taxonomy",
+     "source_id": "S0265"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0265"
     }
    ]
@@ -2868,12 +2923,17 @@
    ]
   },
   "10.13057-biodiv-d180445::0001-0006": {
-   "reads": 1,
-   "last_read": "2026-11-16T00:30:50+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-15-r2b",
      "focus": "taxonomy",
+     "source_id": "S0291"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0291"
     }
    ]
@@ -3066,12 +3126,17 @@
    ]
   },
   "10.1007-s13744-022-00946-x::full": {
-   "reads": 1,
-   "last_read": "2026-11-16T00:30:50+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-15-r2b",
      "focus": "taxonomy",
+     "source_id": "S0309"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0309"
     }
    ]
@@ -3088,12 +3153,17 @@
    ]
   },
   "10.11609-jott.3067.8.11.9334-9338::0001-0008": {
-   "reads": 1,
-   "last_read": "2026-11-16T00:30:50+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-15-r2b",
      "focus": "taxonomy",
+     "source_id": "S0311"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0311"
     }
    ]
@@ -3187,12 +3257,17 @@
    ]
   },
   "10.3389-fevo.2023.1111484::0001-0015": {
-   "reads": 1,
-   "last_read": "2026-11-16T00:30:50+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-15-r2b",
      "focus": "taxonomy",
+     "source_id": "S0320"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0320"
     }
    ]
@@ -4353,12 +4428,17 @@
    ]
   },
   "A-molecular-survey-of-Australian-and-North-American-termite-genera-indicates-tha::full": {
-   "reads": 1,
-   "last_read": "2026-11-23T22:53:17+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-23-r2",
      "focus": "taxonomy",
+     "source_id": "S0135"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0135"
     }
    ]
@@ -4518,12 +4598,17 @@
    ]
   },
   "10.1653-024.102.0123::0001-0007": {
-   "reads": 1,
-   "last_read": "2026-11-24T23:31:31+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-24",
      "focus": "taxonomy",
+     "source_id": "S0413"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0413"
     }
    ]
@@ -4737,8 +4822,8 @@
    ]
   },
   "ruelle-1970-macrotermes-ethiopian::part-001": {
-   "reads": 2,
-   "last_read": "2026-11-29T20:14:53+08:00",
+   "reads": 3,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-11-26",
@@ -4748,6 +4833,11 @@
     {
      "date": "2026-11-26",
      "focus": "taxonomy",
+     "source_id": "S0490"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0490"
     }
    ]
@@ -5044,12 +5134,17 @@
    ]
   },
   "10.1590-s0031-10492007002300001::0001-0006": {
-   "reads": 1,
-   "last_read": "2026-12-01T21:03:43+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-01",
      "focus": "taxonomy",
+     "source_id": "S0427"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0427"
     }
    ]
@@ -5110,12 +5205,17 @@
    ]
   },
   "1927::part-001": {
-   "reads": 1,
-   "last_read": "2026-12-02T21:07:04+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-02",
      "focus": "taxonomy",
+     "source_id": "S0515"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0515"
     }
    ]
@@ -5132,12 +5232,17 @@
    ]
   },
   "F.;-1911::full": {
-   "reads": 1,
-   "last_read": "2026-12-02T21:07:04+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-02",
      "focus": "taxonomy",
+     "source_id": "S0518"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0518"
     }
    ]
@@ -5165,12 +5270,17 @@
    ]
   },
   "Neue-Termiten-aus-der-zoologischen-Staatssamlung-in-München-sowie-einigen-andere::full": {
-   "reads": 1,
-   "last_read": "2026-12-02T21:07:04+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-02",
      "focus": "taxonomy",
+     "source_id": "S0521"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0521"
     }
    ]
@@ -5198,23 +5308,33 @@
    ]
   },
   "Termiten-aus-Zambesi,-Rhodesia,-Nyassa-und-Süd-Nigeria::part-001": {
-   "reads": 1,
-   "last_read": "2026-12-02T21:07:04+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-02",
      "focus": "taxonomy",
      "source_id": "S0528"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0528"
     }
    ]
   },
   "Five-new-termites-from-Panama-and-Costa-Rica::part-001": {
-   "reads": 1,
-   "last_read": "2026-12-02T21:07:04+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-02",
      "focus": "taxonomy",
+     "source_id": "S0529"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0529"
     }
    ]
@@ -5275,12 +5395,17 @@
    ]
   },
   "Isoptera-of-New-Guinea-collected-by-L.-Biró::part-001": {
-   "reads": 1,
-   "last_read": "2026-12-04T19:42:17+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-03",
      "focus": "taxonomy",
+     "source_id": "S0538"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0538"
     }
    ]
@@ -5363,12 +5488,17 @@
    ]
   },
   "The-Nasute-Termites-of-the-Philippines::part-001": {
-   "reads": 1,
-   "last_read": "2026-12-04T19:42:17+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-03",
      "focus": "taxonomy",
+     "source_id": "S0549"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0549"
     }
    ]
@@ -5385,12 +5515,17 @@
    ]
   },
   "Species-novae-insectorum-termitophilorum-ex-America-Meridionali::0001-0014": {
-   "reads": 1,
-   "last_read": "2026-12-04T19:42:17+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-03",
      "focus": "taxonomy",
+     "source_id": "S0557"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0557"
     }
    ]
@@ -5429,12 +5564,17 @@
    ]
   },
   "Termites-from-Indonesia-including-West-Irian::full": {
-   "reads": 1,
-   "last_read": "2026-12-04T19:42:17+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-03",
      "focus": "taxonomy",
+     "source_id": "S0562"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0562"
     }
    ]
@@ -5473,23 +5613,33 @@
    ]
   },
   "Notes-on-a-collection-of-termites-from-the-East-Indian-Archipelago::full": {
-   "reads": 1,
-   "last_read": "2026-12-11T20:52:34+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-11",
      "focus": "taxonomy",
      "source_id": "S0570"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0570"
     }
    ]
   },
   "Zur-Termitenfauna-Kongos::full": {
-   "reads": 1,
-   "last_read": "2026-12-11T20:52:34+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-11",
      "focus": "taxonomy",
+     "source_id": "S0535"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0535"
     }
    ]
@@ -5583,12 +5733,17 @@
    ]
   },
   "A-single-endemic-and-three-exotic-species-of-the-termite-genus-Coptotermes-(Isop::0001-0009": {
-   "reads": 1,
-   "last_read": "2026-12-11T20:52:34+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-11",
      "focus": "taxonomy",
+     "source_id": "S0584"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0584"
     }
    ]
@@ -5737,23 +5892,33 @@
    ]
   },
   "A-new-species-of-Angulitermes-from-North-India-(Isoptera-Termitidae-Termitinae)::0001-0010": {
-   "reads": 1,
-   "last_read": "2026-12-13T20:47:40+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-13",
      "focus": "taxonomy",
      "source_id": "S0632"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0632"
     }
    ]
   },
   "New-termites-from-Hawaii,-Central-and-South-America-and-the-Antilles::0001-0033": {
-   "reads": 1,
-   "last_read": "2026-12-13T20:47:40+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-13",
      "focus": "taxonomy",
+     "source_id": "S0633"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0633"
     }
    ]
@@ -7112,12 +7277,17 @@
    ]
   },
   "ruelle-1970-macrotermes-ethiopian::part-002": {
-   "reads": 1,
-   "last_read": "2026-12-20T01:31:45+08:00",
+   "reads": 2,
+   "last_read": "2026-12-21T00:59:51+08:00",
    "history": [
     {
      "date": "2026-12-19",
      "focus": "taxonomy",
+     "source_id": "S0490"
+    },
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
      "source_id": "S0490"
     }
    ]
@@ -8659,6 +8829,842 @@
      "date": "2026-12-19",
      "focus": "taxonomy",
      "source_id": "S0925"
+    }
+   ]
+  },
+  "Arkiv-for-zoologi.-Band-12-(1920)::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0113"
+    }
+   ]
+  },
+  "Arkiv-for-zoologi.-Band-12-(1920)::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0113"
+    }
+   ]
+  },
+  "Arkiv-for-zoologi.-Band-12-(1920)::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0113"
+    }
+   ]
+  },
+  "Arkiv-for-zoologi.-Band-12-(1920)::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0113"
+    }
+   ]
+  },
+  "Arkiv-for-zoologi.-Band-12-(1920)::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0113"
+    }
+   ]
+  },
+  "Arkiv-for-zoologi.-Band-12-(1920)::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0113"
+    }
+   ]
+  },
+  "bub_gb_nyUqAAAAYAAJ::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0118"
+    }
+   ]
+  },
+  "bub_gb_nyUqAAAAYAAJ::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0118"
+    }
+   ]
+  },
+  "bub_gb_nyUqAAAAYAAJ::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0118"
+    }
+   ]
+  },
+  "bub_gb_nyUqAAAAYAAJ::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0118"
+    }
+   ]
+  },
+  "1927::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0515"
+    }
+   ]
+  },
+  "konowia-4-0053-0055::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0516"
+    }
+   ]
+  },
+  "biostor-184523::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0520"
+    }
+   ]
+  },
+  "Drei-neue-Termiten-vom-belgischen-Kongo::0001-0008": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0522"
+    }
+   ]
+  },
+  "Termiten-aus-Zambesi,-Rhodesia,-Nyassa-und-Süd-Nigeria::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0528"
+    }
+   ]
+  },
+  "Termiten-aus-Zambesi,-Rhodesia,-Nyassa-und-Süd-Nigeria::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0528"
+    }
+   ]
+  },
+  "Termiten-aus-Zambesi,-Rhodesia,-Nyassa-und-Süd-Nigeria::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0528"
+    }
+   ]
+  },
+  "Termiten-aus-Zambesi,-Rhodesia,-Nyassa-und-Süd-Nigeria::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0528"
+    }
+   ]
+  },
+  "Termiten-aus-Zambesi,-Rhodesia,-Nyassa-und-Süd-Nigeria::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0528"
+    }
+   ]
+  },
+  "Termiten-aus-Zambesi,-Rhodesia,-Nyassa-und-Süd-Nigeria::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0528"
+    }
+   ]
+  },
+  "Five-new-termites-from-Panama-and-Costa-Rica::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0529"
+    }
+   ]
+  },
+  "Five-new-termites-from-Panama-and-Costa-Rica::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0529"
+    }
+   ]
+  },
+  "Five-new-termites-from-Panama-and-Costa-Rica::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0529"
+    }
+   ]
+  },
+  "Bollettino-del-Laboratorio-di-zoologia-generale-e-agraria-della-R.-Scuola-superi::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0534"
+    }
+   ]
+  },
+  "Bollettino-del-Laboratorio-di-zoologia-generale-e-agraria-della-R.-Scuola-superi::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0534"
+    }
+   ]
+  },
+  "Bollettino-del-Laboratorio-di-zoologia-generale-e-agraria-della-R.-Scuola-superi::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0534"
+    }
+   ]
+  },
+  "Bollettino-del-Laboratorio-di-zoologia-generale-e-agraria-della-R.-Scuola-superi::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0534"
+    }
+   ]
+  },
+  "Isoptera-of-New-Guinea-collected-by-L.-Biró::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0538"
+    }
+   ]
+  },
+  "Isoptera-of-New-Guinea-collected-by-L.-Biró::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0538"
+    }
+   ]
+  },
+  "Isoptera-of-New-Guinea-collected-by-L.-Biró::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0538"
+    }
+   ]
+  },
+  "Isoptera-of-New-Guinea-collected-by-L.-Biró::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0538"
+    }
+   ]
+  },
+  "Isoptera-of-New-Guinea-collected-by-L.-Biró::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0538"
+    }
+   ]
+  },
+  "Isoptera-of-New-Guinea-collected-by-L.-Biró::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0538"
+    }
+   ]
+  },
+  "Isoptera-of-New-Guinea-collected-by-L.-Biró::part-008": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0538"
+    }
+   ]
+  },
+  "Observations-on-termites;-with-descriptions-of-new-species::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0546"
+    }
+   ]
+  },
+  "Observations-on-termites;-with-descriptions-of-new-species::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0546"
+    }
+   ]
+  },
+  "Observations-on-termites;-with-descriptions-of-new-species::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0546"
+    }
+   ]
+  },
+  "Observations-on-termites;-with-descriptions-of-new-species::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0546"
+    }
+   ]
+  },
+  "Observations-on-termites;-with-descriptions-of-new-species::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0546"
+    }
+   ]
+  },
+  "Observations-on-termites;-with-descriptions-of-new-species::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0546"
+    }
+   ]
+  },
+  "Observations-on-termites;-with-descriptions-of-new-species::part-007": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0546"
+    }
+   ]
+  },
+  "Observations-on-termites;-with-descriptions-of-new-species::part-008": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0546"
+    }
+   ]
+  },
+  "Observations-on-termites;-with-descriptions-of-new-species::part-009": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0546"
+    }
+   ]
+  },
+  "The-Nasute-Termites-of-the-Philippines::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0549"
+    }
+   ]
+  },
+  "dli.zoological.fi.026::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0561"
+    }
+   ]
+  },
+  "dli.zoological.fi.026::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0561"
+    }
+   ]
+  },
+  "dli.zoological.fi.026::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0561"
+    }
+   ]
+  },
+  "dli.zoological.fi.026::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0561"
+    }
+   ]
+  },
+  "dli.zoological.fi.026::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0561"
+    }
+   ]
+  },
+  "dli.zoological.fi.026::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0561"
+    }
+   ]
+  },
+  "biostor-258744::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0599"
+    }
+   ]
+  },
+  "Monographie-der-Termiten::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0609"
+    }
+   ]
+  },
+  "Monographie-der-Termiten::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0609"
+    }
+   ]
+  },
+  "Monographie-der-Termiten::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0609"
+    }
+   ]
+  },
+  "Monographie-der-Termiten::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0609"
+    }
+   ]
+  },
+  "Monographie-der-Termiten::part-005": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0609"
+    }
+   ]
+  },
+  "Monographie-der-Termiten::part-006": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0609"
+    }
+   ]
+  },
+  "Über-Termiten-aus-dem-inneren-Kongo-Rhodesia-und-Deutsch-Ostafrika::0001-0042": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0644"
+    }
+   ]
+  },
+  "entomologisk-tidskrift-47-4-238-246::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0671"
+    }
+   ]
+  },
+  "Taxonomy-of-Glyptotermes-(Isoptera,-Kalotermitidae)-in-Japan-with-reference-to-c::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0701"
+    }
+   ]
+  },
+  "New-American-termites::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0718"
+    }
+   ]
+  },
+  "Memoirs-of-the-Zoological-Survey,-Volume-20,-Issue-4::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0720"
+    }
+   ]
+  },
+  "Memoirs-of-the-Zoological-Survey,-Volume-20,-Issue-4::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0720"
+    }
+   ]
+  },
+  "Memoirs-of-the-Zoological-Survey,-Volume-20,-Issue-4::part-003": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0720"
+    }
+   ]
+  },
+  "Memoirs-of-the-Zoological-Survey,-Volume-20,-Issue-4::part-004": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0720"
+    }
+   ]
+  },
+  "Termiten-aus-Madagaskar-eingesammelt-von-Herrn-Dr.-W.-Kaudern-1911–1912::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0821"
+    }
+   ]
+  },
+  "The-Percy-Sladen-Trust-Expedition-to-the-Indian-Ocean-in-1905.-No.-VIII.-—-Isopt::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0822"
+    }
+   ]
+  },
+  "Descriptions-of-some-Indo-Malayan-species-of-Capritermes-(Termitidae)::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0823"
+    }
+   ]
+  },
+  "Madagassische-Termiten-gesammelt-von-Valter-Kaudern::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0828"
+    }
+   ]
+  },
+  "biostor-184511::part-001": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0856"
+    }
+   ]
+  },
+  "biostor-184511::part-002": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0856"
+    }
+   ]
+  },
+  "biostor-105560::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0865"
+    }
+   ]
+  },
+  "records-indian-museum-25-221-232::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0866"
+    }
+   ]
+  },
+  "biostor-99619::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0868"
+    }
+   ]
+  },
+  "biostor-105561::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0869"
+    }
+   ]
+  },
+  "biostor-59183::full": {
+   "reads": 1,
+   "last_read": "2026-12-21T00:59:51+08:00",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "focus": "biology",
+     "source_id": "S0873"
     }
    ]
   }

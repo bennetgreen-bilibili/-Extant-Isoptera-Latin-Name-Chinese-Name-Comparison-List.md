@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "建属记述与分类变动（据摘要）",
+   "heading_en": "Genus establishment and taxonomic transfer (from abstract)",
+   "heading_es": "Establecimiento del género y transferencia taxonómica (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bourguignon 等（2010）研究，长工白蚁属（<i>Longustitermes</i>）在重新界定解甲白蚁属（<i>Anoplotermes</i>）的同时设立，并将曼长工白蚁（<i>Longustitermes manni</i>，原置于解甲白蚁属 <i>Anoplotermes</i>）移入该新属；该研究还归并了 6 个异名，并补充了 4 个遗传标记的 DNA 序列以辅助分子鉴定与系统发育研究。",
+     "text_en": "According to the abstract of Bourguignon et al. (2010), <i>Longustitermes</i> was established during the redefinition of <i>Anoplotermes</i>, transferring <i>Longustitermes manni</i> (formerly placed in <i>Anoplotermes</i>) into the new genus; the study also synonymized six species and provided DNA sequences of four genetic markers for molecular identification and future phylogenetic work.",
+     "text_es": "Según el resumen de Bourguignon et al. (2010), <i>Longustitermes</i> se estableció durante la redefinición de <i>Anoplotermes</i>, transfiriendo <i>Longustitermes manni</i> (anteriormente ubicada en <i>Anoplotermes</i>) al nuevo género; el estudio también sinonimizó seis especies y aportó secuencias de ADN de cuatro marcadores genéticos para identificación molecular y estudios filogenéticos.",
+     "src": [
+      "S0177"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0177",
+   "citation": "Bourguignon, T., Scheffrahn, R. H., Křeček, J., Nagy, Z. T., Sonet, G. & Roisin, Y. 2010. Towards a revision of the Neotropical soldierless termites (Isoptera: Termitidae): redescription of the genus Anoplotermes and description of Longustitermes, gen. nov. Invertebrate Systematics.",
+   "url": "https://doi.org/10.1071/is10012"
+  }
+ ]
+}

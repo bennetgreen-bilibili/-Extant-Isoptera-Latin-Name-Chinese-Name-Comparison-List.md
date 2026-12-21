@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "氟幼脲几丁质合成抑制剂诱饵田间防治",
+   "heading_en": "Area-wide management using noviflumuron baits",
+   "heading_es": "Manejo a escala de área con cebos de noviflumurón",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Chouvenc 等（2026）研究，在毛里求斯皇家植物园针对毛里求斯象白蚁（<i>Nasutitermes mauritianus</i>，异名 <i>Nasutitermes voelzkowi</i>）开展的氟幼脲（noviflumuron）耐久诱饵试验中，46 个处理巢中有 40 个在 5 个月内丧失活动、8 个月内全部失活；此外 26 个对照巢亦有 14 个失活（全园 83% 巢穴失活），提示多巢型巢群可经单巢施饵被远距离根除。",
+     "text_en": "According to the abstract of Chouvenc et al. (2026), noviflumuron durable baits deployed against <i>Nasutitermes mauritianus</i> (syn. <i>Nasutitermes voelzkowi</i>) in Mauritius rendered 40 of 46 treated nests inactive within 5 months and all 46 within 8 months; 14 of 26 untreated control nests also ceased activity (83% overall), indicating long-distance elimination of polydomous colonies.",
+     "text_es": "Según el resumen de Chouvenc et al. (2026), el uso de cebos duraderos de noviflumurón contra <i>Nasutitermes mauritianus</i> (sin. <i>Nasutitermes voelzkowi</i>) en Mauricio inactivó 40 de 46 nidos tratados en 5 meses y los 46 en 8 meses; además, 14 de 26 nidos control dejaron de mostrar actividad (83% total), evidenciando la eliminación a distancia de colonias polidómicas.",
+     "src": [
+      "S1341"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1341",
+   "citation": "Chouvenc, T., Chopinet, F., Balmokune, S., Morin, M. & Savriama, S. 2026. Management of Nasutitermes mauritianus (Blattodea: Termitidae) populations using noviflumuron durable baits. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toag168"
+  }
+ ]
+}

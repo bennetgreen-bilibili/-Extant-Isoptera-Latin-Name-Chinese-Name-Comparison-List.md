@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "内源性内切葡聚糖酶的结构",
@@ -45,6 +45,120 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "鼻突发育与防御分泌物合成基因",
+   "heading_en": "Nasus morphogenesis and defense secretion synthesis genes",
+   "heading_es": "Morfogénesis del naso y genes de síntesis de secreciones defensivas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Toga 等（2012）研究，在高砂象白蚁（<i>Nasutitermes takasagoensis</i>）工蚁向兵蚁（经前兵蚁）蜕皮前，头壳角质层下形成鼻突盘（原基）。免疫组织化学定位显示同源框基因 <i>Distal-less</i>（<i>Dll</i>）表达于发育中的鼻突盘而不表达于额腺原基；相应地，<i>Dll</i> RNA 干扰仅抑制鼻突生长而不影响额腺形成，表明 <i>Dll</i> 被征用以参与象鼻型兵蚁新型防御结构的演化。",
+     "text_en": "According to the abstract of Toga et al. (2012), in <i>Nasutitermes takasagoensis</i> a nasus disc (primordium) forms beneath the worker head cuticle just prior to molting into presoldiers. Immunohistochemistry localized the homeobox gene <i>Distal-less</i> (<i>Dll</i>) to the developing nasus disc but not to the frontal-gland primordium, and RNA interference against <i>Dll</i> repressed nasus growth without affecting frontal-gland formation, suggesting co-option of <i>Dll</i> in acquiring this novel defensive structure.",
+     "text_es": "Según el resumen de Toga et al. (2012), en <i>Nasutitermes takasagoensis</i> se forma un disco o primordio del naso bajo la cutícula cefálica de la obrera justo antes de la muda a presoldado. La inmunohistoquímica localizó el gen <i>Distal-less</i> (<i>Dll</i>) en el disco del naso pero no en el primordio de la glándula frontal, y su interferencia de ARN reprimió únicamente el crecimiento del naso sin afectar a la glándula frontal.",
+     "src": [
+      "S0996"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Hojo 等（2007）研究，高砂象白蚁（<i>Nasutitermes takasagoensis</i>）兵蚁头部专一高表达的 <i>Nts19-1</i> 基因（经 RACE 获得两类全长 cDNA，命名为 <i>NtGGPPS1</i>）是牻牛儿基牻牛儿基焦磷酸（GGPP）合酶基因的同源基因。原位杂交将其表达定位于额腺贮囊的表皮分泌细胞中，提示 <i>NtGGPPS1</i> 参与二萜类防御分泌物的生物合成。",
+     "text_en": "According to the abstract of Hojo et al. (2007), the gene <i>Nts19-1</i> (two full-length cDNA transcript types termed <i>NtGGPPS1</i>), highly expressed exclusively in soldier heads of <i>Nasutitermes takasagoensis</i>, encodes a putative geranylgeranyl diphosphate (GGPP) synthase. In situ hybridization localized <i>NtGGPPS1</i> expression to the epidermal secretory cells of the frontal-gland reservoir where diterpenes are produced, implicating it in the biosynthesis of chemical defense secretions.",
+     "text_es": "Según el resumen de Hojo et al. (2007), el gen <i>Nts19-1</i> (dos transcritos de ADNc completos denominados <i>NtGGPPS1</i>), expresado exclusivamente en la cabeza de los soldados de <i>Nasutitermes takasagoensis</i>, codifica una presunta geranilgeranil difosfato (GGPP) sintasa. La hibridación in situ localizó su expresión en las células secretoras epidérmicas del reservorio de la glándula frontal, sugiriendo su participación en la biosíntesis de diterpenos defensivos.",
+     "src": [
+      "S1006"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "内源纤维素酶分布、表达位点转移与耐热 β-葡萄糖苷酶（据摘要）",
+   "heading_en": "Endogenous cellulases, expression-site shift, and thermostable beta-glucosidase (from abstract)",
+   "heading_es": "Celulasas endógenas, cambio de sitio de expresión y beta-glucosidasa termoestable (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Tokuda 等（1997）研究，高砂象白蚁（<i>Nasutitermes takasagoensis</i>）的 β-葡萄糖苷酶活性主要位于唾腺（66.7%）和中肠（22.2%），而内切-β-1,4-葡聚糖酶活性主要位于中肠（90.1%）；纯化的主要内切-β-1,4-葡聚糖酶分子量 47 kDa，比活力 1,200 units/mg，最适 pH 5.8、最适温度 65°C。",
+     "text_en": "According to the abstract of Tokuda et al. (1997), in <i>Nasutitermes takasagoensis</i> beta-glucosidase activity occurred mainly in the salivary glands (66.7%) and midgut (22.2%), whereas endo-beta-1,4-glucanase activity was concentrated in the midgut (90.1%); the purified major enzyme had a molecular mass of 47 kDa, specific activity of 1,200 units/mg, and optima of pH 5.8 and 65°C.",
+     "text_es": "Según el resumen de Tokuda et al. (1997), en <i>Nasutitermes takasagoensis</i> la actividad beta-glucosidasa se localizó principalmente en las glándulas salivales (66,7%) y el intestino medio (22,2%), mientras que la endo-beta-1,4-glucanasa se concentró en el intestino medio (90,1%); la enzima principal purificada tuvo 47 kDa, actividad específica de 1.200 unidades/mg y óptimos de pH 5,8 y 65°C.",
+     "src": [
+      "S1036"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Tokuda 等（2004）研究，比较酶学与 RT-PCR 分析表明，基础谱系含鞭毛虫白蚁的内源纤维素酶基因特异表达于唾腺，而高砂象白蚁（<i>Nasutitermes takasagoensis</i>）等白蚁科（Termitidae）成员则仅在中肠表达；同时木食的台湾乳白蚁（<i>Coptotermes formosanus</i>）在消化道各段均维持较高纤维素酶活性。",
+     "text_en": "According to the abstract of Tokuda et al. (2004), comparative enzyme assays and RT-PCR demonstrated that basal flagellate-harbouring termites express endogenous cellulase genes specifically in the salivary glands, whereas apical Termitidae such as <i>Nasutitermes takasagoensis</i> express them solely in the midgut; wood-feeding <i>Coptotermes formosanus</i> exhibited high cellulase activity throughout the gut.",
+     "text_es": "Según el resumen de Tokuda et al. (2004), ensayos enzimáticos comparativos y RT-PCR demostraron que los linajes basales con flagelados expresan celulasas endógenas específicamente en las glándulas salivales, mientras que Termitidae como <i>Nasutitermes takasagoensis</i> las expresan únicamente en el intestino medio; <i>Coptotermes formosanus</i> mostró alta actividad en todas las regiones intestinales.",
+     "src": [
+      "S1041"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Uchima 等（2012）研究，自高砂象白蚁（<i>Nasutitermes takasagoensis</i>）中肠纯化的糖苷水解酶第 1 家族 β-葡萄糖苷酶（G1mgNtBG1）天然状态下为同源三聚体（169.5 kDa），最适 pH 5.5、最适温度 65°C，并具极高葡萄糖耐受性（Ki = 600 mM），在 60°C 保温 5 小时后比商用酶 Novozym 188 更耐热且能与 Celluclast 1.5 L 协同降解微晶纤维素。",
+     "text_en": "According to the abstract of Uchima et al. (2012), an endogenous GH1 beta-glucosidase (G1mgNtBG1) from the midgut of <i>Nasutitermes takasagoensis</i> is a 169.5 kDa homotrimer with optima at pH 5.5 and 65°C and high glucose tolerance (Ki = 600 mM), outperforming Novozym 188 in thermostability at 60°C for 5 h and acting synergistically with Celluclast 1.5 L on Avicel.",
+     "text_es": "Según el resumen de Uchima et al. (2012), una beta-glucosidasa endógena GH1 (G1mgNtBG1) del intestino medio de <i>Nasutitermes takasagoensis</i> es un homotrímero de 169,5 kDa con óptimos a pH 5,5 y 65°C y elevada tolerancia a la glucosa (Ki = 600 mM), superando a Novozym 188 en termoestabilidad tras 5 h a 60°C y actuando en sinergia con Celluclast 1.5 L sobre Avicel.",
+     "src": [
+      "S1056"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "TG3 与纤维杆菌优势肠道菌群",
+   "heading_en": "Dominant TG3 and Fibrobacteres gut bacteria",
+   "heading_es": "Bacterias intestinales dominantes TG3 y Fibrobacteres",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Hongoh 等（2006）研究，荧光原位杂交证实候选门 TG3（0.2–0.4 × 1.3–6.0 μm）及纤维杆菌门一亚门（0.2–0.3 × 1.3–4.9 μm）几乎专一栖居于食木白蚁高砂象白蚁（<i>Nasutitermes takasagoensis</i>）和锯白蚁属（<i>Microcerotermes</i>）后肠膨大部的肠腔液中，各自约占总原核细胞数的 10%；其克隆按宿主属而非地理距离聚为单系支系，表明为白蚁固有共生菌。",
+     "text_en": "According to the abstract of Hongoh et al. (2006), fluorescence in situ hybridization localized candidate phylum TG3 (0.2–0.4 × 1.3–6.0 μm) and a subphylum of Fibrobacteres (0.2–0.3 × 1.3–4.9 μm) almost exclusively to the luminal fluid of the dilated hindgut in <i>Nasutitermes takasagoensis</i> and <i>Microcerotermes</i> sp., each accounting for ~10% of total prokaryotic cells; clones clustered by host genus rather than geographic distance, indicating autochthonous symbiosis.",
+     "text_es": "Según el resumen de Hongoh et al. (2006), la hibridación in situ fluorescente localizó el filo candidato TG3 (0.2–0.4 × 1.3–6.0 μm) y un subfilo de Fibrobacteres (0.2–0.3 × 1.3–4.9 μm) casi exclusivamente en el fluido luminal del intestino posterior dilatado de <i>Nasutitermes takasagoensis</i> y <i>Microcerotermes</i> sp., aportando ~10% cada uno del total procariota; los clones se agruparon por género hospedador más que por distancia geográfica.",
+     "src": [
+      "S1032"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食料碳源对肠道细菌群落的影响",
+   "heading_en": "Effect of dietary carbon sources on gut bacterial communities",
+   "heading_es": "Efecto de las fuentes de carbono en las bacterias intestinales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Miyata 等（2007）研究，16S rRNA 测序与 T-RFLP 分析显示，木食性高等白蚁高砂象白蚁（<i>Nasutitermes takasagoensis</i>）肠道细菌群落结构在门级水平随饲喂碳源发生显著变化：取食木材及木粉时螺旋体门（Spirochaetes）占优势；取食木聚糖、纤维二糖与葡萄糖时拟杆菌门（Bacteroidetes）最大；取食木糖时厚壁菌门（Firmicutes）占优势，并检出 Termite Group I（TG1）克隆。",
+     "text_en": "According to the abstract of Miyata et al. (2007), 16S rRNA sequencing and T-RFLP analyses showed that the gut bacterial community of the wood-feeding higher termite <i>Nasutitermes takasagoensis</i> shifted markedly at the phylum level with diet: Spirochaetes predominated on wood and wood powder, Bacteroidetes was largest on xylan, cellobiose, and glucose, and Firmicutes dominated on xylose (where Termite Group I clones were also detected).",
+     "text_es": "Según el resumen de Miyata et al. (2007), los análisis de 16S rRNA y T-RFLP mostraron que la comunidad bacteriana intestinal de <i>Nasutitermes takasagoensis</i> varía notablemente a nivel de filo según el alimento: Spirochaetes predominó con madera y polvo de madera; Bacteroidetes con xilano, celobiosa y glucosa; y Firmicutes con xilosa (junto con clones Termite Group I).",
+     "src": [
+      "S1068"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道优势细菌的长读长宏基因组与代谢功能",
+   "heading_en": "Long-read metagenomics and metabolic functions of dominant gut bacteria",
+   "heading_es": "Metagenómica de lecturas largas y funciones metabólicas de bacterias intestinales dominantes",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Prokhorova 等（2026）研究，基于 13.9 Gb PacBio HiFi 长读长测序数据，从木食性高砂象白蚁（<i>Nasutitermes takasagoensis</i>）肠道重建出环状单重叠群细菌宏基因组组装基因组（MAGs），涵盖 3 个优势支系：11 个 Breznakiellaceae（Spirochaetota）、2 个 <i>Candidatus</i> Fibrimonas（Fibrobacterota）及 1 个 Chitinispirillaceae 基因组；这些基因组普遍编码丰富的碳水化合物活性酶、厌氧发酵及必需氨基酸合成通路，且均含固氮能力代表株（近缘菌株间存在差异），其中 1 个 Breznakiellaceae 基因组具完整 Wood-Ljungdahl 途径，宏转录组比对证实关键代谢功能在纤维相关群落中转录活跃。",
+     "text_en": "According to the abstract of Prokhorova et al. (2026), 13.9 Gb of PacBio HiFi long-read data from the gut microbiota of the wood-feeding termite <i>Nasutitermes takasagoensis</i> yielded circular single-contig metagenome-assembled genomes (MAGs) spanning three dominant lineages: 11 Breznakiellaceae (Spirochaetota), two <i>Candidatus</i> Fibrimonas (Fibrobacterota), and one Chitinispirillaceae genome; they encoded extensive carbohydrate-active enzymes, anaerobic fermentation, essential amino acid biosynthesis, and variable nitrogen-fixation capacity across closely related strains, with one Breznakiellaceae genome carrying a complete Wood-Ljungdahl pathway, and metatranscriptomic mapping confirmed active transcription in fiber-associated communities.",
+     "text_es": "Según el resumen de Prokhorova et al. (2026), 13.9 Gb de datos PacBio HiFi del intestino de la termita xilófaga <i>Nasutitermes takasagoensis</i> permitieron reconstruir genomas ensamblados de metagenoma (MAGs) circulares de un solo cóntigo en tres linajes dominantes: 11 Breznakiellaceae (Spirochaetota), dos <i>Candidatus</i> Fibrimonas (Fibrobacterota) y un genoma de Chitinispirillaceae; codificaron amplios repertorios de enzimas activas sobre carbohidratos, fermentación anaerobia, biosíntesis de aminoácidos esenciales y capacidad de fijación de nitrógeno variable entre cepas cercanas, además de una vía de Wood-Ljungdahl completa en un genoma de Breznakiellaceae, con transcripción activa confirmada por metatranscriptómica en comunidades asociadas a fibra.",
+     "src": [
+      "S1270"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级间纤维素消化系统比较（据摘要）",
+   "heading_en": "Castes' cellulose digestive systems compared across two lineages (from abstract)",
+   "heading_es": "Comparación del sistema digestivo de celulosa entre castas en dos linajes (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Fujita、Miura 与 Matsumoto（2008）研究，比较了高砂象白蚁（<i>Nasutitermes takasagoensis</i>，白蚁科 Termitidae）与原白蚁属（<i>Hodotermopsis</i>，原文献按旧分类置于 Termopsidae，现置于原白蚁科 Hodotermopsidae）物种 <i>Hodotermopsis sjostedti</i> 不同品级的纤维素酶活性与消化道组织学。在高砂象白蚁 4 个受试品级（3 类工蚁及兵蚁）中，内切-β-1,4-葡聚糖酶和 β-葡萄糖苷酶活性均集中于中肠，单头酶活以小工蚁最高、大工蚁与兵蚁最低，且兵蚁砂囊褶皱、垫状突与角质层结构较工蚁欠发达；而在 <i>Hodotermopsis sjostedti</i> 中，内切-β-1,4-葡聚糖酶见于唾腺，β-葡萄糖苷酶见于唾腺与后肠，兵蚁该基因相对表达量显著低于工蚁。",
+     "text_en": "According to the abstract of Fujita, Miura, and Matsumoto (2008), cellulase activity, gene expression, and digestive histology were compared across castes in <i>Nasutitermes takasagoensis</i> (Termitidae) and <i>Hodotermopsis sjostedti</i> (placed in Termopsidae in 2008; now Hodotermopsidae). In <i>Nasutitermes takasagoensis</i>, both endo-β-1,4-glucanase and β-glucosidase activities were restricted to the midgut across four castes (three worker types and soldiers), highest per individual in minor workers and lowest in major workers and soldiers, whose gizzard folds, pulvilli, and cuticle were less developed. In <i>Hodotermopsis sjostedti</i>, endo-β-1,4-glucanase occurred in salivary glands and β-glucosidase in salivary glands and hindgut, with significantly lower soldier gene expression.",
+     "text_es": "Según el resumen de Fujita, Miura y Matsumoto (2008), se comparó la actividad celulasa, la expresión génica y la histología digestiva entre castas de <i>Nasutitermes takasagoensis</i> (Termitidae) y <i>Hodotermopsis sjostedti</i> (ubicada en Termopsidae en 2008; hoy en Hodotermopsidae). En <i>Nasutitermes takasagoensis</i>, tanto la endo-β-1,4-glucanasa como la β-glucosidasa se concentraron en el intestino medio de las cuatro castas, con máxima actividad en obreras menores y mínima en obreras mayores y soldados, cuya molleja estaba menos desarrollada. En <i>Hodotermopsis sjostedti</i>, la endo-β-1,4-glucanasa se detectó en glándulas salivales y la β-glucosidasa en glándulas salivales e intestino posterior.",
+     "src": [
+      "S1899"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -56,6 +170,51 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0996",
+   "citation": "Toga, K., Hojo, M., Miura, T. & Maekawa, K. 2012. Expression and function of a limb-patterning gene Distal-less in the soldier-specific morphogenesis in the nasute termite Nasutitermes takasagoensis. Evolution & Development.",
+   "url": "https://doi.org/10.1111/j.1525-142x.2012.00545.x"
+  },
+  {
+   "id": "S1006",
+   "citation": "Hojo, M., Matsumoto, T. & Miura, T. 2007. Cloning and expression of a geranylgeranyl diphosphate synthase gene: insights into the synthesis of termite defence secretion. Insect Molecular Biology.",
+   "url": "https://doi.org/10.1111/j.1365-2583.2007.00709.x"
+  },
+  {
+   "id": "S1036",
+   "citation": "Tokuda, G., Watanabe, H., Matsumoto, T. & Noda, H. 1997. Cellulose digestion in the wood-eating higher termite, Nasutitermes takasagoensis (Shiraki): distribution of cellulases and properties of endo-beta-1,4-glucanase. Zoological Science.",
+   "url": "https://doi.org/10.2108/zsj.14.83"
+  },
+  {
+   "id": "S1041",
+   "citation": "Tokuda, G., Lo, N., Watanabe, H., Arakawa, G., Matsumoto, T. & Noda, H. 2004. Major alteration of the expression site of endogenous cellulases in members of an apical termite lineage. Molecular Ecology.",
+   "url": "https://doi.org/10.1111/j.1365-294x.2004.02276.x"
+  },
+  {
+   "id": "S1056",
+   "citation": "Uchima, C. A., Tokuda, G., Watanabe, H., Kitamoto, K. & Arioka, M. 2012. Heterologous expression in Pichia pastoris and characterization of an endogenous thermostable and high-glucose-tolerant β-glucosidase from the termite Nasutitermes takasagoensis. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.07718-11"
+  },
+  {
+   "id": "S1032",
+   "citation": "Hongoh, Y., Deevong, P., Hattori, S., Inoue, T., Noda, S., Noparatnaraporn, N., Kudo, T. & Ohkuma, M. 2006. Phylogenetic diversity, localization, and cell morphologies of members of the candidate phylum TG3 and a subphylum in the phylum Fibrobacteres, recently discovered bacterial groups dominant in termite guts. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.00891-06"
+  },
+  {
+   "id": "S1068",
+   "citation": "Miyata, R., Noda, N., Tamaki, H., Kinjyo, K., Aoyagi, H., Uchiyama, H., & Tanaka, H. 2007. Influence of feed components on symbiotic bacterial community structure in the gut of the wood-feeding higher termite Nasutitermes takasagoensis. Bioscience, Biotechnology, and Biochemistry.",
+   "url": "https://doi.org/10.1271/bbb.60672"
+  },
+  {
+   "id": "S1270",
+   "citation": "Prokhorova, A., Liu, C., Emelianenko, V., Barawi, S., Hellemans, S., Sobotnik, J., Tokuda, G. & Hongoh, Y. 2026. High-fidelity long-read metagenomics reveals the metabolic functions of dominant termite gut bacteria. Preprint.",
+   "url": "https://doi.org/10.64898/2026.10.06.756956"
+  },
+  {
+   "id": "S1899",
+   "citation": "Fujita, A., Miura, T. & Matsumoto, T. 2008. Differences in cellulose digestive systems among castes in two termite lineages. Physiological Entomology.",
+   "url": "https://doi.org/10.1111/j.1365-3032.2007.00606.x"
   }
  ],
  "originals": []

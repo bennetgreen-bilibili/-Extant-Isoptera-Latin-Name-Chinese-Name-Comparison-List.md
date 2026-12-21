@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与模式标本",
+   "heading_en": "Original description and type material",
+   "heading_es": "Descripción original y material tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1925）研究，缩角树白蚁（<i>Glyptotermes contracticornis</i>）最初置于木白蚁属（<i>Kalotermes</i>）（当时记为 <i>Kalotermes contracticornis</i>，现置于树白蚁属（<i>Glyptotermes</i>）），模式产地为哥斯达黎加纳瓦罗（Navarro），由 W. M. Mann 于 1924 年 3 月采自一系列兵蚁与若虫（正模兵蚁藏美国国家博物馆，编号 USNM Cat. No. 27733）。兵蚁全长 7.5–8 mm，头连上颚长 4–4.3 mm，后部头宽 1.7–1.9 mm，左上颚长 1.6 mm，前胸背板宽 1.6 mm，触角 13 或 14 节（若为 13 节则第 3 节极小呈环状），胫节端距 3 个。",
+     "text_en": "According to Snyder (1925), <i>Glyptotermes contracticornis</i> was originally described in <i>Kalotermes</i> (as <i>Kalotermes contracticornis</i>; now placed in <i>Glyptotermes</i>) from Navarro, Costa Rica, based on a series of soldiers and nymphs collected in March 1924 by W. M. Mann (holotype soldier USNM Cat. No. 27733). Soldiers measure 7.5–8 mm in total length, 4–4.3 mm in head length with mandibles, 1.7–1.9 mm in posterior head width, 1.6 mm in left mandible length, and 1.6 mm in pronotum width, with 13- or 14-segmented antennae (when 13-segmented, the third segment is very small and ring-like) and 3 apical tibial spines.",
+     "text_es": "Según Snyder (1925), <i>Glyptotermes contracticornis</i> fue descrita originalmente dentro de <i>Kalotermes</i> (como <i>Kalotermes contracticornis</i>; actualmente en <i>Glyptotermes</i>) de Navarro, Costa Rica, a partir de una serie de soldados y ninfas recolectada en marzo de 1924 por W. M. Mann (soldado holotipo USNM Cat. n.º 27733). Los soldados miden 7,5–8 mm de longitud total, 4–4,3 mm de longitud cefálica con mandíbulas, 1,7–1,9 mm de anchura cefálica posterior, 1,6 mm de mandíbula izquierda y 1,6 mm de anchura del pronoto, con antenas de 13 o 14 artejos (el tercero muy pequeño y anular si tiene 13) y 3 espinas apicales tibiales.",
+     "src": [
+      "S0718"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0718",
+   "citation": "Snyder, T. E. 1925. New American termites, including a new subgenus. Journal of the Washington Academy of Sciences, 15(7): 152–162.",
+   "url": "https://archive.org/details/biostor-105946"
+  }
+ ]
+}

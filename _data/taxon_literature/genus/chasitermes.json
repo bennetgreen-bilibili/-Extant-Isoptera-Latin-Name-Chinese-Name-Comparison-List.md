@@ -1,0 +1,40 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "属的建立与鉴别特征",
+   "heading_en": "Establishment of the genus and diagnostic characters",
+   "heading_es": "Establecimiento del género y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Scheffrahn 和 Carrijo（2023）研究，蔡斯白蚁属（<i>Chasitermes</i>）及模式种和平蔡斯白蚁（<i>Chasitermes pax</i>）依据采自特立尼达岛北部山脉单一巢群的工蚁建立；其主要鉴别特征为非骨化肠瓣的形状与质地、管状肠瓣座以及显著的球形中肠舌，基于 COI 基因的贝叶斯分析支持该属在新热带尖白蚁亚科（<i>Apicotermitinae</i>）中构成独立分支。",
+     "text_en": "According to the abstract of Scheffrahn and Carrijo (2023), <i>Chasitermes</i> and its type species <i>Chasitermes pax</i> were described from workers of a single colony in the Northern Range of Trinidad; diagnostic characters include the shape and texture of the unsclerotized enteric valve, tubular enteric valve seating, and prominent spherical mesenteric tongue, with Bayesian COI phylogenetics supporting it as a distinct terminal among Neotropical <i>Apicotermitinae</i>.",
+     "text_es": "Según el resumen de Scheffrahn y Carrijo (2023), <i>Chasitermes</i> y su especie tipo <i>Chasitermes pax</i> se describieron a partir de obreras de una sola colonia en la cordillera Norte de Trinidad; sus caracteres diagnósticos incluyen la forma y textura de la válvula entérica no esclerotizada, el asiento tubular de la válvula entérica y una prominente lengua mesentérica esférica, y el análisis bayesiano de COI lo respalda como un terminal distinto dentro de las <i>Apicotermitinae</i> neotropicales.",
+     "src": [
+      "S0062"
+     ]
+    },
+    {
+     "text": "据摘要，根据 de Azevedo 等（2026）研究，蔡斯白蚁属（<i>Chasitermes</i>）发现了第 2 个物种图潘蔡斯白蚁（<i>Chasitermes tupan</i>，产自亚马孙雨林），其工蚁外部特征表现为胫节显著膨大，内部特征为第一肛道节高度膨大及较长的肠瓣座，并据此补充了属征。",
+     "text_en": "According to the abstract of de Azevedo et al. (2026), a second species of <i>Chasitermes</i>, <i>Chasitermes tupan</i>, was described from the Amazon rainforest; its worker exhibits a strongly dilated tibia externally and a very dilated first proctodeal segment with a long enteric valve seating internally, expanding the diagnosis of the genus.",
+     "text_es": "Según el resumen de de Azevedo et al. (2026), se describió una segunda especie de <i>Chasitermes</i>, <i>Chasitermes tupan</i>, procedente de la selva amazónica; su obrera presenta una tibia fuertemente dilatada externamente y un primer segmento proctodeal muy dilatado con un largo asiento de la válvula entérica internamente, ampliando la diagnosis del género.",
+     "src": [
+      "S0932"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0062",
+   "citation": "Scheffrahn, R. H. & Carrijo, T. F. 2023. Chasitermes pax, a new genus and species of soldierless termite (Termitidae, Apicotermitinae) from the island of Trinidad. ZooKeys 1139.",
+   "url": "https://doi.org/10.3897/zookeys.1139.94972"
+  },
+  {
+   "id": "S0932",
+   "citation": "de Azevedo, R. A., Carrijo, T. F., Pinzón-Florián, O., de Morais, J. W. & de Azevedo, R. A. 2026. Chasitermes tupan, a New Species of Apicotermitinae (Blattodea, Termitidae) from the Amazon Rainforest, with Addition to the Diagnosis of the Genus. Sociobiology 73(3).",
+   "url": "https://doi.org/10.13102/sociobiology.v73i3.11987"
+  }
+ ]
+}

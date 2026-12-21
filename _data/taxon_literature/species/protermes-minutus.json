@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "新记录与兵蚁量度",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "喜白蚁金龟寄主记录（科特迪瓦）",
+   "heading_en": "Termitophile scarab beetle host record (Côte d'Ivoire)",
+   "heading_es": "Registro de hospedador de escarabajo termitófilo (Costa de Marfil)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Paulian（1985）研究，在修订金龟科（Scarabaeidae）喜白蚁属 <i>Termitotrox</i> 的分类地位与中胸腹板特征时指出，作者于 1947 年描述的 <i>Termitotrox monodi</i> 在科特迪瓦以小前白蚁（<i>Protermes minutus</i>）为寄主；此外，模式种 <i>Termitotrox consobrinus</i> 在纳塔尔亦采自土白蚁属（<i>Odontotermes</i>）巢中。",
+     "text_en": "According to the abstract of Paulian (1985), while revising the taxonomic placement and mesosternal morphology of the termitophilous scarab genus <i>Termitotrox</i>, the author notes that <i>Termitotrox monodi</i> (originally described in 1947) is a host associate of <i>Protermes minutus</i> in Côte d'Ivoire; the type species <i>Termitotrox consobrinus</i> was likewise recorded from Natal in association with <i>Odontotermes</i>.",
+     "text_es": "Según el resumen de Paulian (1985), al revisar la posición taxonómica y la morfología mesosternal del género termitófilo de escarabajos <i>Termitotrox</i>, el autor señala que <i>Termitotrox monodi</i> (descrito en 1947) es huésped asociado a <i>Protermes minutus</i> en Costa de Marfil; asimismo, la especie tipo <i>Termitotrox consobrinus</i> fue registrada en Natal junto a <i>Odontotermes</i>.",
+     "src": [
+      "S1667"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0700",
    "citation": "Ruelle, J. E. 1971. New Protermes from central Africa (Isoptera: Termitidae). Journal of the Entomological Society of Southern Africa, 34(2): 369–379.",
    "url": "https://archive.org/details/116b963b499f9561ed6346ac03214167209d5b68"
+  },
+  {
+   "id": "S1667",
+   "citation": "Paulian, R. (1985). Notes sur les Coléoptères Scarabaeidae du Muséum de Genève, II. Revue suisse de zoologie, 92(1), 189-203.",
+   "url": "https://doi.org/10.5962/bhl.part.81609"
   }
  ]
 }

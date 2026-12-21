@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始记述与鉴别特征",
+   "heading_en": "Original description and diagnostic characters",
+   "heading_es": "Descripción original y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Scheffrahn（2014）研究，西村楹白蚁（<i>Incisitermes nishimurai</i>）依据采自中美洲洪都拉斯高地的兵蚁与有翅成虫描述，借兵蚁额部暗色皱纹以及有翅成虫体型较大且通体深暗色而区别于楹白蚁属（<i>Incisitermes</i>）所有其他已知物种。",
+     "text_en": "According to the abstract of Scheffrahn (2014), <i>Incisitermes nishimurai</i> was described from soldiers and winged imagos collected in the highlands of Honduras, distinguished from all other <i>Incisitermes</i> species by the dark rugosity of the soldier frons and its rather large, uniformly very dark imago.",
+     "text_es": "Según el resumen de Scheffrahn (2014), <i>Incisitermes nishimurai</i> se describió a partir de soldados y alados recolectados en las tierras altas de Honduras, distinguiéndose de las demás especies de <i>Incisitermes</i> por la rugosidad oscura de la frente del soldado y el alado relativamente grande y uniformemente muy oscuro.",
+     "src": [
+      "S1193"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1193",
+   "citation": "Scheffrahn, R. H. 2014. Incisitermes nishimurai, a new drywood termite species (Isoptera: Kalotermitidae) from the highlands of Central America. Zootaxa 3878(5).",
+   "url": "https://doi.org/10.11646/zootaxa.3878.5.5"
+  }
+ ]
+}

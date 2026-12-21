@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "印度德里新分布记录（据摘要）",
+   "heading_en": "New distributional record from Delhi, India (from abstract)",
+   "heading_es": "Nuevo registro de distribución en Delhi, India (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thakur（2007）研究，在印度德里共报道隶属 2 科 6 属（乳白蚁属 <i>Coptotermes</i>、稀白蚁属 <i>Speculitermes</i>、漠白蚁属 <i>Eremotermes</i>、锯白蚁属 <i>Microcerotermes</i>、土白蚁属 <i>Odontotermes</i> 与小白蚁属 <i>Microtermes</i>）的 11 种白蚁；其中巨人稀白蚁（<i>Speculitermes cyclops</i>）及另外 6 种土白蚁和小白蚁（如 <i>Odontotermes obesus</i>、<i>Odontotermes assumuthi</i>、<i>Odontotermes brunneus</i>、<i>Odontotermes gurdaspurensis</i>、<i>Microtermes obesi</i> 和 <i>Microtermes unicolor</i>）为德里首次记录。（注：原摘要将乳白蚁属按旧分类归于广义鼻白蚁科，且部分属种名存在拼写笔误。）",
+     "text_en": "According to the abstract of Thakur (2007), eleven termite species in six genera (<i>Coptotermes</i>, <i>Speculitermes</i>, <i>Eremotermes</i>, <i>Microcerotermes</i>, <i>Odontotermes</i>, and <i>Microtermes</i>) were reported from Delhi, India. Seven species—including <i>Speculitermes cyclops</i>, <i>Odontotermes assumuthi</i>, <i>Odontotermes brunneus</i>, <i>Odontotermes gurdaspurensis</i>, <i>Odontotermes obesus</i>, <i>Microtermes obesi</i>, and <i>Microtermes unicolor</i>—were recorded from Delhi for the first time. (The original abstract used Rhinotermitidae sensu lato for <i>Coptotermes</i> and contained minor OCR misspellings of genus/species names.)",
+     "text_es": "Según el resumen de Thakur (2007), se registraron once especies de termitas pertenecientes a seis géneros (<i>Coptotermes</i>, <i>Speculitermes</i>, <i>Eremotermes</i>, <i>Microcerotermes</i>, <i>Odontotermes</i> y <i>Microtermes</i>) en Delhi (India). Siete especies —entre ellas <i>Speculitermes cyclops</i>, <i>Odontotermes assumuthi</i>, <i>Odontotermes brunneus</i>, <i>Odontotermes gurdaspurensis</i>, <i>Odontotermes obesus</i>, <i>Microtermes obesi</i> y <i>Microtermes unicolor</i>— constituyeron primeros registros para Delhi.",
+     "src": [
+      "S1782"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1782",
+   "citation": "Thakur, R. 2007. Termites from Delhi (Insecta: Isoptera), with new distributional records. Indian Journal of Forestry.",
+   "url": "https://doi.org/10.54207/bsmps1000-2022-14ervg"
+  }
+ ]
+}

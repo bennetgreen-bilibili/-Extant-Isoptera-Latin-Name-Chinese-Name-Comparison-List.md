@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "后肠 P1 段嗜碱芽孢杆菌",
+   "heading_en": "Alkaliphilic bacilli in the P1 hindgut segment",
+   "heading_es": "Bacilos alcalófilos en el segmento intestinal posterior P1",
+   "paragraphs": [
+    {
+     "text": "根据 Thongaram 等（2003）研究，自泰国采集的木食性大锯白蚁（<i>Microcerotermes crassus</i>，该研究当时置于广义白蚁亚科（Termitinae），本站现置于锯白蚁亚科（Microcerotermitinae））后肠 P1 段中分离出 2 株嗜碱芽孢杆菌属（<i>Bacillus</i>）菌株（M51 与 <i>Bacillus</i> sp. DSM 8717 聚支，M52 与 <i>Bacillus horti</i> 聚支），同时非培养克隆分析还检测到与所分离嗜碱芽孢杆菌近缘的序列，表明嗜碱芽孢杆菌不仅存在于食土种类，也栖息于木食性高等白蚁的 P1 肠段。",
+     "text_en": "According to Thongaram et al. (2003), two alkaliphilic <i>Bacillus</i> strains were isolated from the P1 hindgut segment of the wood-feeding termite <i>Microcerotermes crassus</i> collected in Thailand (placed by the authors in Termitinae sensu lato; currently placed in Microcerotermitinae on this site): M51 clustered with <i>Bacillus</i> sp. DSM 8717 and M52 with <i>Bacillus horti</i>. Culture-independent PCR cloning also detected closely related sequences, demonstrating that alkaliphilic bacilli inhabit the P1 segment of wood-feeding higher termites as well as soil-feeding species.",
+     "text_es": "Según Thongaram et al. (2003), se aislaron dos cepas alcalófilas de <i>Bacillus</i> del segmento intestinal posterior P1 de la termita xilófaga <i>Microcerotermes crassus</i> recolectada en Tailandia (ubicada entonces en Termitinae sensu lato; actualmente en Microcerotermitinae en este sitio): M51 se agrupó con <i>Bacillus</i> sp. DSM 8717 y M52 con <i>Bacillus horti</i>. La clonación independiente de cultivo también detectó secuencias estrechamente emparentadas, lo que demuestra que los bacilos alcalófilos habitan el segmento P1 tanto en termitas superiores xilófagas como geófagas.",
+     "src": [
+      "S0174"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "种内与种间攻击行为",
+   "heading_en": "Intra- and interspecific agonistic behavior",
+   "heading_es": "Conducta agonística intra- e interespecífica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wong 与 Lee（2010）研究，室内配对试验（每组 10 头）测试大锯白蚁（<i>Microcerotermes crassus</i>）不同野外巢群间及与格斯特乳白蚁（<i>Coptotermes gestroi</i>）、<i>Globitermes sulphureus</i> 和土白蚁属（<i>Odontotermes</i>）相遇时的攻击性发现，大锯白蚁（<i>Microcerotermes crassus</i>）仅在种间遭遇时表现出显著攻击行为（大多数种间配对死亡率达 100%），而在不同巢群的种内配对中死亡率极低或为零。",
+     "text_en": "According to the abstract of Wong and Lee (2010), laboratory pairing assays (10 individuals per group) revealed that <i>Microcerotermes crassus</i> displayed significant agonistic behavior only in interspecific encounters (against <i>Coptotermes gestroi</i>, <i>Globitermes sulphureus</i>, and <i>Odontotermes</i> sp.), with mortality reaching 100% in most pairings, whereas intraspecific pairings across different field colonies showed little or no mortality.",
+     "text_es": "Según el resumen de Wong y Lee (2010), los emparejamientos en laboratorio (10 individuos por grupo) mostraron que <i>Microcerotermes crassus</i> exhibió agresividad significativa solo frente a otras especies (mortalidad de hasta 100 %), mientras que entre distintas colonias coespecíficas la mortalidad fue nula o mínima.",
+     "src": [
+      "S1652"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0174",
+   "citation": "Thongaram, T., Kosono, S., Ohkuma, M., Hongoh, Y., Kitada, M., Yoshinaka, T., Trakulnaleamsai, S., Noparatnaraporn, N. & Kudo, T. 2003. Gut of higher termites as a niche for alkaliphiles as shown by culture-based and culture-independent studies. Microbes and Environments 18(3): 152–159.",
+   "url": "https://doi.org/10.1264/jsme2.18.152"
+  },
+  {
+   "id": "S1652",
+   "citation": "Wong, N., & Lee, C.-Y. 2010. Intra- and interspecific agonistic behavior of the subterranean termite Microcerotermes crassus (Isoptera: Termitidae). Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1603/ec10060"
+  }
+ ]
+}

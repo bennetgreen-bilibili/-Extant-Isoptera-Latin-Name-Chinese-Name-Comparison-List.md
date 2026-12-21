@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "追踪信息素与专性客居者",
@@ -91,6 +91,81 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "活跃蚁巢内陶匠蜂幼体发育的首次记录（据摘要）",
+   "heading_en": "First evidence of potter wasp brood inside active nests (from abstract)",
+   "heading_es": "Primera evidencia de cría de avispa alfarera en nidos activos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Hugo 等（2020）研究，在巴西塞拉多草原弯肠缩白蚁（<i>Constrictotermes cyphergaster</i>）的活跃蚁巢内首次发现并记述了陶匠蜂新种 <i>Montezumia termitophila</i> 的幼体发育，打破了此前仅见于废弃或衰老蚁丘的认知，并提供了新羽化蜂体与白蚁群体初次交互的影像记录。",
+     "text_en": "According to the abstract of Hugo et al. (2020), brood development of a newly described potter wasp, <i>Montezumia termitophila</i>, was documented for the first time inside active nests of <i>Constrictotermes cyphergaster</i> in the Brazilian Cerrado, alongside footage of the initial interaction between a newly emerged wasp and host termites.",
+     "text_es": "Según el resumen de Hugo et al. (2020), se documentó por primera vez el desarrollo de cría de una nueva especie de avispa alfarera, <i>Montezumia termitophila</i>, dentro de nidos activos de <i>Constrictotermes cyphergaster</i> en el Cerrado brasileño, junto con registros de la interacción inicial entre una avispa recién emergida y las termitas hospedadoras.",
+     "src": [
+      "S1109"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "取食地衣对肠道菌群与酶基因的影响",
+   "heading_en": "Lichen diet shifts gut microbiome and enzyme genes",
+   "heading_es": "Efecto de la dieta de líquenes en la microbiota intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Arab 等（2024）研究，向弯肠缩白蚁（<i>Constrictotermes cyphergaster</i>）饲喂天然食料（寄主树皮与地衣的不同组合）并进行 16S rRNA 测序与鸟枪法宏基因组分析表明，含地衣的食料可引起肠道微生物群落组成转变，并提高参与木质素消化的 AA3 酶编码基因丰度。",
+     "text_en": "According to the abstract of Arab et al. (2024), feeding experiments combining natural host-tree bark and lichens for <i>Constrictotermes cyphergaster</i>, analyzed via 16S rRNA sequencing and shotgun metagenomics, showed that lichen-containing diets shift gut microbiota composition and increase the abundance of genes encoding an AA3 enzyme involved in lignin digestion.",
+     "text_es": "Según el resumen de Arab et al. (2024), experimentos de alimentación con corteza y líquenes en <i>Constrictotermes cyphergaster</i> (16S rRNA y metagenómica shotgun) mostraron que una dieta con líquenes modifica la composición microbiana intestinal y aumenta la abundancia de genes que codifican una enzima AA3 implicada en la digestión de lignina.",
+     "src": [
+      "S1186"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "地衣次生代谢物对肠道可培养细菌的选择性抑菌作用",
+   "heading_en": "Selective bacteriostatic effects of lichen-derived atranorin on gut bacteria",
+   "heading_es": "Efectos bacteriostáticos selectivos de la atranorina liquénica sobre bacterias intestinales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lacerda 等（2026）研究，对新热带界白蚁科（Termitidae）象白蚁亚科（Nasutitermitinae）弯肠缩白蚁（<i>Constrictotermes cyphergaster</i>）工蚁与兵蚁嗉囊及 P3 后肠分离的可培养细菌开展体外抑菌试验表明，自地衣 <i>Parmotrema praesorediosum</i> 提取纯化的黑茶渍素（atranorin）对多数分离株呈剂量依赖性抑菌作用，但在低浓度下即可显著抑制生长，而 <i>Sphingomonas paucimobilis</i> 对其表现出明显耐受并可增殖，说明该膳食地衣代谢物对肠道细菌具有选择性而非广谱抑菌效应。",
+     "text_en": "According to the abstract of Lacerda et al. (2026), in vitro bioassays using cultivable bacteria isolated from the crop and P3 hindgut of workers and soldiers of the Neotropical termite <i>Constrictotermes cyphergaster</i> (Termitidae: Nasutitermitinae) showed that purified lichen-derived atranorin from <i>Parmotrema praesorediosum</i> exerted dose-dependent bacteriostatic inhibition against most isolates even at low concentrations, whereas <i>Sphingomonas paucimobilis</i> displayed marked tolerance and proliferation, indicating selective rather than broad-spectrum antimicrobial activity.",
+     "text_es": "Según el resumen de Lacerda et al. (2026), en bioensayos in vitro con bacterias cultivables aisladas del buche y del intestino posterior P3 de obreros y soldados de la termita neotropical <i>Constrictotermes cyphergaster</i> (Termitidae: Nasutitermitinae), la atranorina liquénica purificada de <i>Parmotrema praesorediosum</i> ejerció una inhibición bacteriostática dependiente de la dosis en la mayoría de los aislados incluso a bajas concentraciones, mientras que <i>Sphingomonas paucimobilis</i> mostró notable tolerancia y proliferación, lo que sugiere un efecto selectivo y no de amplio espectro.",
+     "src": [
+      "S1272"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢内兼性客居白蚁新记录",
+   "heading_en": "First records of facultative termite inquilines",
+   "heading_es": "Primeros registros de inquilinos facultativos",
+   "paragraphs": [
+    {
+     "text": "据摘要（预印本），根据 Costa 等（2019）研究，首次在弯肠缩白蚁（<i>Constrictotermes cyphergaster</i>）巢内记录到兼性客居白蚁，包括喜庆生白蚁（<i>Embiratermes festivellus</i>）、凯姆勒象白蚁（<i>Nasutitermes kemneri</i>）、<i>Obitusitermes bacchanalis</i> 及锥白蚁属（<i>Subulitermes</i>）；具潮湿、侵蚀且局部覆盖苔藓的非典型外壁蚁巢拥有更高的兼性客居种丰富度（χ² = 8.3965, P = 0.0038），而专性客居者不受外壁状态影响。",
+     "text_en": "According to the abstract of the preprint by Costa et al. (2019), facultative termite inquilines—<i>Embiratermes festivellus</i>, <i>Nasutitermes kemneri</i>, <i>Obitusitermes bacchanalis</i>, and <i>Subulitermes</i>—were recorded for the first time in <i>Constrictotermes cyphergaster</i> nests; nests with atypical external walls (moist, eroded, moss-covered) held higher facultative inquiline richness (χ² = 8.3965, P = 0.0038), whereas obligate inquiline presence was unaffected by wall status.",
+     "text_es": "Según el resumen del preimpreso de Costa et al. (2019), se registraron por primera vez inquilinos facultativos—<i>Embiratermes festivellus</i>, <i>Nasutitermes kemneri</i>, <i>Obitusitermes bacchanalis</i> y <i>Subulitermes</i>—en nidos de <i>Constrictotermes cyphergaster</i>; los nidos con paredes externas atípicas (húmedas, erosionadas y con musgo) presentaron mayor riqueza de inquilinos facultativos (χ² = 8,3965, P = 0,0038), mientras que los obligados no se vieron afectados.",
+     "src": [
+      "S1712"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "基质传递振动通讯数据集（据摘要）",
+   "heading_en": "Dataset on substrate-borne vibrations (from abstract)",
+   "heading_es": "Conjunto de datos sobre vibraciones transmitidas por el sustrato (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Nunes 等（2019）发表的数据论文，该研究发布了弯肠缩白蚁（<i>Constrictotermes cyphergaster</i>，白蚁科 Termitidae、象白蚁亚科 Nasutitermitinae）工蚁与兵蚁群体在暴露于不同空气传播刺激后产生的基质传递振动数据。实验通过安装于活动场底部下方的加速度计记录振动信号，并辅以摄像机拍摄作为视觉对照。",
+     "text_en": "According to the abstract of Nunes et al. (2019), a published dataset documents substrate-borne vibrations produced by groups of workers and soldiers of <i>Constrictotermes cyphergaster</i> (Termitidae: Nasutitermitinae) exposed to distinct airborne stimuli. Vibrations were captured via an accelerometer attached beneath the arena floor and complemented by video recordings.",
+     "text_es": "Según el resumen de Nunes et al. (2019), se presenta un conjunto de datos sobre las vibraciones transmitidas por el sustrato generadas por grupos de obreras y soldados de <i>Constrictotermes cyphergaster</i> (Termitidae: Nasutitermitinae) ante distintos estímulos aéreos. Las señales se registraron mediante un acelerómetro instalado bajo el suelo de la arena y se complementaron con video.",
+     "src": [
+      "S1769"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -117,6 +192,31 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1109",
+   "citation": "Hugo, H., Hermes, M. G., Garcete-Barrett, B. R. & Couzin, I. D. 2020. First evidence of wasp brood development inside active nests of a termite with the description of a previously unknown potter wasp species. Ecology and Evolution.",
+   "url": "https://doi.org/10.1002/ece3.6872"
+  },
+  {
+   "id": "S1186",
+   "citation": "Arab, A., Paulino, L. C., Rolim, M. S. L., Menezes, L. R. de, Oliveira, M. H. de, Santos, R., Cairo, J. P. L. F., & Bezerra-Gusmão, M. A. 2024. The gut microbiome and lignocellulose digestion in Constrictotermes cyphergaster (Termitidae: Nasutitermitinae): a termite incorporating lichen into its diet. Diversity 16(10): 623.",
+   "url": "https://www.mdpi.com/1424-2818/16/10/623/pdf?version=1728379757"
+  },
+  {
+   "id": "S1272",
+   "citation": "Lacerda, M., Eloi, I., Lira, D., de Araújo, E. G. L., de Oliveira, M. H., Abad, A. C. A., de Lima, L. M. & Pereira, E. C. 2026. Lichen-derived atranorin effects on cultivable gut-associated bacteria in Constrictotermes cyphergaster. Symbiosis.",
+   "url": "https://doi.org/10.1007/s13199-026-01153-7"
+  },
+  {
+   "id": "S1712",
+   "citation": "Costa, D. A., Marins, A. & DeSouza, O. 2019. Unexpected termite inquilines in nests of Constrictotermes cyphergaster (Silvestri, 1901) (Blattodea: Isoptera). bioRxiv (preprint).",
+   "url": "https://doi.org/10.1101/600528"
+  },
+  {
+   "id": "S1769",
+   "citation": "Nunes, L. F., Cristaldo, P. F., Silva, P. S., Félix, L. B., Ribeiro, D. & DeSouza, O. 2019. Dataset on Substrate-Borne Vibrations of Constrictotermes cyphergaster (Blattodea: Isoptera) Termites. Data 4(2): 87.",
+   "url": "https://doi.org/10.3390/data4020087"
   }
  ],
  "originals": []

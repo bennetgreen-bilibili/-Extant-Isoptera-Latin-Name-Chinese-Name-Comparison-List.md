@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "兵蚁与工蚁的脑形态差异",
@@ -38,6 +38,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道与巢体微生物群落特征",
+   "heading_en": "Gut and nest microbial communities",
+   "heading_es": "Comunidades microbianas intestinales y del nido",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Moreira 等（2018）研究，16S 与 ITS rRNA Illumina 测序显示，阿劳若前角白蚁（<i>Procornitermes araujoi</i>）的肠道与巢壁基质在细菌和真菌群落上均显著不同：工蚁与兵蚁肠道细菌以厚壁菌门（Firmicutes）为主，而巢壁以放线菌门（Actinobacteria）比例更高；真菌以粪壳菌纲（Sordariomycetes）最丰富。此外，阿劳若前角白蚁（<i>Procornitermes araujoi</i>）与真弓颚西尔韦斯特里白蚁（<i>Silvestritermes euamignathus</i>）的肠道细菌多样性均高于草/枯落物食性的成堆角象白蚁（<i>Cornitermes cumulans</i>）和可怕聚白蚁（<i>Syntermes dirus</i>）。",
+     "text_en": "According to the abstract of Moreira et al. (2018), 16S and ITS rRNA Illumina sequencing revealed significant differences between gut and nest-wall microbial communities in <i>Procornitermes araujoi</i>: Firmicutes dominated worker and soldier guts, Actinobacteria was more prevalent in nest walls, and Sordariomycetes was the most abundant fungal class overall. Gut bacterial diversity was higher in <i>Procornitermes araujoi</i> and <i>Silvestritermes euamignathus</i> than in grass/litter feeders such as <i>Cornitermes cumulans</i> and <i>Syntermes dirus</i>.",
+     "text_es": "Según el resumen de Moreira et al. (2018), la secuenciación Illumina 16S e ITS mostró diferencias significativas entre las comunidades microbianas intestinales y de pared del nido en <i>Procornitermes araujoi</i>: Firmicutes dominó en el intestino, Actinobacteria en el nido y Sordariomycetes entre los hongos. La diversidad bacteriana intestinal superó a la de <i>Cornitermes cumulans</i> y <i>Syntermes dirus</i>.",
+     "src": [
+      "S1370"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -50,6 +65,11 @@
    "id": "S0820",
    "citation": "Cancello, E. M. 1987. Observation on Cyranotermes Araújo, with a description of C. caete, new species. (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia, 36(21): 251–255.",
    "url": "https://www.revistas.usp.br/paz/article/download/211474/193737"
+  },
+  {
+   "id": "S1370",
+   "citation": "Moreira, E. A., Alvarez, T. M., Persinoti, G. F., Paixão, D. A. A., Menezes, L. R., Cairo, J. P. F., Squina, F. M., & Costa-Leonardo, A. M. 2018. Microbial communities of the gut and nest of the humus- and litter-feeding termite Procornitermes araujoi (Syntermitinae). Current Microbiology.",
+   "url": "https://doi.org/10.1007/s00284-018-1567-0"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "新种记述与量度",
+   "heading_en": "Original description and measurements",
+   "heading_es": "Descripción original y medidas",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1922）研究，桑特斯基突扭白蚁（<i>Dicuspiditermes santschii</i>，当时置于旧组合 <i>Capritermes santschii</i>）模式标本采自苏门答腊巴东班让（Padang-Pandjang），描述涵盖有翅雌虫、兵蚁与工蚁；兵蚁体长 5 mm、头长 2.08 mm、头宽 1.04 mm（长约为宽的 2 倍）、左上颚长 1.50 mm、触角 14 节，有翅雌虫含翅体长 11 mm、前翅长 9.5 mm。",
+     "text_en": "According to Silvestri (1922), <i>Dicuspiditermes santschii</i> (originally described as <i>Capritermes santschii</i>) was based on winged females, soldiers, and workers from Padang-Pandjang, Sumatra; soldiers measure 5 mm in total length, head length 2.08 mm, head width 1.04 mm (twice as long as wide), left mandible 1.50 mm, and 14-segmented antennae, while the winged female is 11 mm long with wings (forewing 9.5 mm).",
+     "text_es": "Según Silvestri (1922), <i>Dicuspiditermes santschii</i> (descrita originalmente como <i>Capritermes santschii</i>) se basó en hembras aladas, soldados y obreras de Padang-Pandjang, Sumatra; los soldados miden 5 mm de longitud total, longitud cefálica 2,08 mm, anchura cefálica 1,04 mm (el doble de larga que ancha), mandíbula izquierda 1,50 mm y antenas de 14 segmentos, mientras que la hembra alada mide 11 mm con alas (ala anterior 9,5 mm).",
+     "src": [
+      "S0823"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0823",
+   "citation": "Silvestri, F. 1922. Descriptions of some Indo-Malayan species of Capritermes (Termitidae). Records of the Indian Museum 24: 535–546.",
+   "url": "https://archive.org/details/records-indian-museum-24-535-546"
+  }
+ ]
+}

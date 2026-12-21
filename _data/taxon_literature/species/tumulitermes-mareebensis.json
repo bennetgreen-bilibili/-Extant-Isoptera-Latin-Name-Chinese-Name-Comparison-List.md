@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "有翅成虫首次记述",
+   "heading_en": "First description of the alate caste",
+   "heading_es": "Primera descripción de la casta alada",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1929）研究，马里巴冢白蚁（<i>Tumulitermes mareebensis</i>，当时记作 <i>Eutermes mareebensis</i>，现归入白蚁科（Termitidae）象白蚁亚科（Nasutitermitinae）冢白蚁属（<i>Tumulitermes</i>））此前未知的有翅成虫首次获得描述。标本于 1924 年 11 月由 F. H. Taylor 采自澳大利亚北昆士兰梅林加（Meringa, North Queensland），经将同巢兵蚁及工蚁与来自模式产地马里巴（Mareeba）的模式标本比对而确认身份。其雄性有翅成虫连翅长 7.50–8.00 mm（去翅长 4.10–4.44 mm），雌性连翅长 8.00–8.50 mm（去翅长 4.67–4.90 mm），前翅长 6.00 mm。",
+     "text_en": "According to Hill (1929), the hitherto undescribed alate caste of <i>Tumulitermes mareebensis</i>—treated at the time as <i>Eutermes mareebensis</i> and now placed in <i>Tumulitermes</i> (Termitidae: Nasutitermitinae)—was described from specimens collected at Meringa, North Queensland, Australia, by F. H. Taylor in November 1924. Their identity was confirmed by comparing associated soldiers and workers with type specimens from Mareeba (Cairns hinterland). Alates measure 7.50–8.00 mm with wings in males (4.10–4.44 mm without wings) and 8.00–8.50 mm with wings in females (4.67–4.90 mm without wings), with forewings 6.00 mm long.",
+     "text_es": "Según Hill (1929), la casta alada hasta entonces desconocida de <i>Tumulitermes mareebensis</i> —tratada entonces como <i>Eutermes mareebensis</i> y actualmente ubicada en <i>Tumulitermes</i> (Termitidae: Nasutitermitinae)— fue descrita a partir de ejemplares recolectados en Meringa, norte de Queensland, Australia, por F. H. Taylor en noviembre de 1924. Su identidad se confirmó comparando soldados y obreros asociados con el material tipo de Mareeba. Los alados miden 7,50–8,00 mm con alas en machos (4,10–4,44 mm sin alas) y 8,00–8,50 mm con alas en hembras (4,67–4,90 mm sin alas), con alas anteriores de 6,00 mm de longitud.",
+     "src": [
+      "S0599"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0599",
+   "citation": "Hill, G. F. 1929. Notes on Australian termites (Isoptera). Descriptions of new species. Proceedings of the Royal Society of Victoria 41(2): 85–96.",
+   "url": "https://archive.org/details/biostor-258744"
+  }
+ ]
+}

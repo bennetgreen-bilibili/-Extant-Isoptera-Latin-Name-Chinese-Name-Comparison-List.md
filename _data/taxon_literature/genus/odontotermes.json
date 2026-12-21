@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "南印度的属级多样性与经济重要性",
@@ -85,8 +85,8 @@
    "paragraphs": [
     {
      "text": "据黑翅土白蚁的微生物研究，其肠道与菌圃中的优势细菌为芽孢杆菌属（Bacillus），可降解木质素并抑制木霉（Trichoderma harzianum；程冬保、杨兆芬 2014）。",
-     "text_en": "Citing microbiological work on 黑翅土白蚁, Cheng and Yang (2014) reports that Bacillus dominates its gut and fungus comb, degrading lignin and inhibiting the mould Trichoderma harzianum.",
-     "text_es": "Citando trabajos microbiológicos sobre 黑翅土白蚁, Cheng y Yang (2014) refiere que Bacillus domina su intestino y su jardín fúngico, degrada la lignina e inhibe el moho Trichoderma harzianum.",
+     "text_en": "Citing microbiological work on <i>Odontotermes formosanus</i>, Cheng and Yang (2014) reports that Bacillus dominates its gut and fungus comb, degrading lignin and inhibiting the mould Trichoderma harzianum.",
+     "text_es": "Citando trabajos microbiológicos sobre <i>Odontotermes formosanus</i>, Cheng y Yang (2014) refiere que Bacillus domina su intestino y su jardín fúngico, degrada la lignina e inhibe el moho Trichoderma harzianum.",
      "src": [
       "S0001"
      ]
@@ -138,6 +138,111 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "化石菌圃比对与最小年龄约束",
+   "heading_en": "Comparison with fossil fungus combs and minimum-age constraint",
+   "heading_es": "Comparación con peines fúngicos fósiles y restricción de edad mínima",
+   "paragraphs": [
+    {
+     "text": "根据 Roberts 等（2016）研究，坦桑尼亚鲁夸裂谷盆地晚渐新世（约 24.8–24.5 Ma）巢室内的菌圃化石（<i>Microfavichnus alveolatus</i>）在整体形态上与现生土白蚁属（<i>Odontotermes</i>）及大白蚁属（<i>Macrotermes</i>）所筑的菌圃相似。在所有 5 组大白蚁亚科（<i>Macrotermitinae</i>）分子钟模拟校准中，作者依据此前乍得盆地与土白蚁属（<i>Odontotermes</i>）巢遗迹化石相伴保存的菌圃化石记录，均将土白蚁属（<i>Odontotermes</i>）节点的最小年龄限定为 7 Ma。",
+     "text_en": "According to Roberts et al. (2016), the late Oligocene (~24.8–24.5 Ma) fossil fungus combs (<i>Microfavichnus alveolatus</i>) from the Rukwa Rift Basin, Tanzania, are comparable in gross morphology to fungus combs produced by extant <i>Odontotermes</i> and <i>Macrotermes</i>. Across all five molecular-clock calibration simulations for Macrotermitinae, the authors constrained the <i>Odontotermes</i> node to a minimum age of 7 Ma based on previously reported Chad Basin fossil fungus combs associated with <i>Odontotermes</i> nest trace fossils.",
+     "text_es": "Según Roberts et al. (2016), los peines fúngicos fósiles del Oligoceno tardío (~24,8–24,5 Ma) de la cuenca del rift de Rukwa, Tanzania (<i>Microfavichnus alveolatus</i>), son comparables en morfología general con los peines producidos por los géneros actuales <i>Odontotermes</i> y <i>Macrotermes</i>. En las cinco simulaciones de calibración del reloj molecular de Macrotermitinae, los autores restringieron el nodo de <i>Odontotermes</i> a una edad mínima de 7 Ma según los peines fósiles de la cuenca del Chad asociados con icnofósiles de nidos de <i>Odontotermes</i>.",
+     "src": [
+      "S0007"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "大型食草动物与林木密度对蚁丘丰度的动态调控（据摘要）",
+   "heading_en": "Herbivore-mediated dynamics of mound abundance (from abstract)",
+   "heading_es": "Dinámica de la abundancia de montículos mediada por herbívoros (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Charles 等（2021）研究，在肯尼亚稀树草原开展的 20 年大型食草动物围栏与 8 年疏伐控制试验表明，土白蚁属（<i>Odontotermes</i>）蚁丘丰度比以往认知更具动态性：蚁丘丰度与家牛存在呈正相关（但与野生中大型食草动物无关），草本生产力与树木密度均为正预测因子，实验性降低树木密度会导致蚁丘数量下降。",
+     "text_en": "According to the abstract of Charles et al. (2021), 20-year herbivore-exclosure and 8-year tree-removal experiments in a Kenyan savanna showed that <i>Odontotermes</i> mound abundance is unexpectedly dynamic: positively associated with cattle (but not wild meso- or megaherbivores), predicted positively by herbaceous productivity and tree density, and reduced following experimental tree removal.",
+     "text_es": "Según el resumen de Charles et al. (2021), experimentos de exclusión de herbívoros (20 años) y tala de árboles (8 años) en una sabana de Kenia demostraron que la abundancia de montículos de <i>Odontotermes</i> es dinámica: se correlaciona positivamente con la presencia de ganado vacuno, productividad herbácea y densidad arbórea, disminuyendo tras la reducción experimental de árboles.",
+     "src": [
+      "S1155"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "不同海拔生境的蚁丘形态差异（据摘要）",
+   "heading_en": "Altitudinal variation in mound nest morphology (from abstract)",
+   "heading_es": "Variación altitudinal en la morfología de los montículos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Brahma 与 Haloi（2023）研究，在印度阿萨姆邦邦盖冈县卡科伊贾纳保护林的丘陵热带落叶林与巴克萨县巴杰冈帕瑟平原村林两地，土白蚁属（<i>Odontotermes</i>）的瓦隆土白蚁（<i>Odontotermes wallonensis</i>）和胖身土白蚁（<i>Odontotermes obesus</i>）的蚁丘在形状、大小和颜色上存在差异。作者记录了蚁丘高度、周长、深度、王室埋深以及菌圃和蚁后重量；年轻蚁丘的菌圃呈淡黄褐色，成熟蚁丘的菌圃呈黑褐色。与平原地区相比，丘陵地区的蚁后与王室未能成功挖掘；在部分蚁丘中未观察到蚁后及其他品级踪迹，蚁后死亡后蚁丘即被废弃。",
+     "text_en": "According to the abstract of Brahma and Haloi (2023), mound nests of <i>Odontotermes wallonensis</i> and <i>Odontotermes obesus</i> differed in shape, size, and color between a hilly tropical deciduous forest (Kakoijana Reserved Forest, Bongaigaon district) and a plain village forest (Bajegaon Pather, Baksa district) in India. Morphometric measurements included mound height, circumference, depth, royal chamber depth, and the weights of the fungus garden and queen; the fungus garden was buff (yellowish brown) in young mounds and blackish brown in established mounds. Queens and royal chambers could not be excavated in the hilly area compared with the plain area, and some mounds lacked any trace of queens or other castes, representing abandoned dead mounds after the death of the queen.",
+     "text_es": "Según el resumen de Brahma y Haloi (2023), los montículos de <i>Odontotermes wallonensis</i> y <i>Odontotermes obesus</i> presentaron diferencias en forma, tamaño y color entre un bosque caducifolio tropical en zona de colinas (Kakoijana Reserved Forest, distrito de Bongaigaon) y un bosque de llanura (Bajegaon Pather, distrito de Baksa) en la India. Se registraron la altura, la circunferencia, la profundidad del montículo y de la cámara real, así como el peso del jardín de hongos y de la reina; el jardín de hongos era de color pardo amarillento en montículos jóvenes y pardo negruzco en los establecidos. En la zona montañosa no se logró excavar la reina ni la cámara real en comparación con la llanura, y en algunos montículos no se observaron rastros de la reina ni de las demás castas, correspondiendo a nidos abandonados tras la muerte de la reina.",
+     "src": [
+      "S1298"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "作物生境白蚁属多样性与优势度（据摘要）",
+   "heading_en": "Termite genera richness and dominance in crop environments (from abstract)",
+   "heading_es": "Diversidad y dominancia de géneros en ambientes agrícolas (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Narayanan 与 Thomas（2016）研究，在印度韦兰尼卡拉园艺学院教学农场采用样线法（每样方 200 m<sup>2</sup>）采集兵蚁调查作物环境白蚁，共鉴定出 9 个属：白蚁科（Termitidae）7 属（土白蚁属 <i>Odontotermes</i>、<i>Procapritermes</i>、突扭白蚁属 <i>Dicuspiditermes</i>、<i>Homallotermes</i>、小白蚁属 <i>Microtermes</i>、锯白蚁属 <i>Microcerotermes</i> 和象白蚁属 <i>Nasutitermes</i>）及当时广义鼻白蚁科（2024 年已移至异白蚁科 Heterotermitidae）2 属（异白蚁属 <i>Heterotermes</i> 和乳白蚁属 <i>Coptotermes</i>）。其中土白蚁属最为优势（占比 62.03%），乳白蚁属出现最少（1.27%）。",
+     "text_en": "According to the abstract of Narayanan and Thomas (2016), transect sampling of soldiers across 200 m<sup>2</sup> plots in crop environments at the College of Horticulture, Vellanikkara, India, identified nine genera: seven in Termitidae (<i>Odontotermes</i>, <i>Procapritermes</i>, <i>Dicuspiditermes</i>, <i>Homallotermes</i>, <i>Microtermes</i>, <i>Microcerotermes</i>, and <i>Nasutitermes</i>) and two placed in Rhinotermitidae sensu lato at the time (<i>Heterotermes</i> and <i>Coptotermes</i>; transferred to Heterotermitidae in 2024). <i>Odontotermes</i> was the most dominant genus (62.03%) and <i>Coptotermes</i> the least common (1.27%).",
+     "text_es": "Según el resumen de Narayanan y Thomas (2016), el muestreo por transectos de soldados en parcelas de 200 m<sup>2</sup> en entornos agrícolas de Vellanikkara (India) identificó nueve géneros: siete de Termitidae (<i>Odontotermes</i>, <i>Procapritermes</i>, <i>Dicuspiditermes</i>, <i>Homallotermes</i>, <i>Microtermes</i>, <i>Microcerotermes</i> y <i>Nasutitermes</i>) y dos situados entonces en Rhinotermitidae sensu lato (<i>Heterotermes</i> y <i>Coptotermes</i>; trasladados a Heterotermitidae en 2024). <i>Odontotermes</i> fue el género dominante (62.03%) y <i>Coptotermes</i> el menos frecuente (1.27%).",
+     "src": [
+      "S1774"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "越南北部春山国家公园的白蚁多样性与生境偏好",
+   "heading_en": "Termite diversity and habitat preferences in Xuan Son National Park, northern Vietnam",
+   "heading_es": "Diversidad de termitas y preferencias de hábitat en el Parque Nacional Xuan Son, norte de Vietnam",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Vu 等（2007）研究，2002—2003 年在越南北部春山国家公园 4 类生境的 12 条样带、588 个采样点共获得 234 号土栖白蚁标本，记录 2 科 8 属 15 种；其中白蚁科（Termitidae）占优势（6 属 12 种），土白蚁属（<i>Odontotermes</i>）物种最多（5 种）。5 种为越南北部新记录：湄索德土白蚁（<i>Odontotermes maesodensis</i>）、卵头象白蚁（<i>Nasutitermes ovatus</i>）、多毛近扭白蚁（<i>Pericapritermes latignathus</i>）、新渡户近扭白蚁（<i>Pericapritermes nitobei</i>）和 <i>Bulbitermes laticephalus</i>。名录含 8 种培菌白蚁，包括黄翅大白蚁（<i>Macrotermes barneyi</i>）、土垄大白蚁（<i>Macrotermes annandalei</i>）、云南土白蚁（<i>Odontotermes yunnanensis</i>）、海南土白蚁（<i>Odontotermes hainanensis</i>）、黑翅土白蚁（<i>Odontotermes formosanus</i>）、湄索德土白蚁（<i>Odontotermes maesodensis</i>）、<i>Odontotermes graveli</i> 和 <i>Microtermes pakistanicus</i>；其中灌草地记录 14 种、森林 12 种、耕地 8 种、居民区仅 6 种，森林与灌草地样方白蚁出现率分别为 56.2% 与 54.5%，耕地与居民区为 32% 与 18%。",
+     "text_en": "According to the abstract of Vu et al. (2007), sampling in 2002–2003 across 588 sites on 12 transects in four habitat types at Xuan Son National Park, northern Vietnam, yielded 234 collections representing 15 species in eight genera and two families. Termitidae dominated (6 genera, 12 species), with <i>Odontotermes</i> having the most species (5). Five species were new records for northern Vietnam: <i>Odontotermes maesodensis</i>, <i>Nasutitermes ovatus</i>, <i>Pericapritermes latignathus</i>, <i>Pericapritermes nitobei</i>, and <i>Bulbitermes laticephalus</i>. Eight fungus-growing species were recorded (<i>Macrotermes barneyi</i>, <i>Macrotermes annandalei</i>, <i>Odontotermes yunnanensis</i>, <i>Odontotermes hainanensis</i>, <i>Odontotermes formosanus</i>, <i>Odontotermes maesodensis</i>, <i>Odontotermes graveli</i>, and <i>Microtermes pakistanicus</i>). Scrubland/grassland held 14 species, forest 12, cultivated land 8, and residential areas 6; plot incidence was 56.2% in forest, 54.5% in scrubland/grassland, 32% in cultivated land, and 18% in residential habitats.",
+     "text_es": "Según el resumen de Vu et al. (2007), el muestreo de 2002–2003 en 588 sitios de 12 transectos en cuatro hábitats del Parque Nacional Xuan Son, norte de Vietnam, produjo 234 colectas correspondientes a 15 especies en ocho géneros y dos familias. Termitidae dominó (6 géneros, 12 especies) y <i>Odontotermes</i> fue el género más rico (5 especies). Cinco especies fueron nuevos registros para el norte de Vietnam: <i>Odontotermes maesodensis</i>, <i>Nasutitermes ovatus</i>, <i>Pericapritermes latignathus</i>, <i>Pericapritermes nitobei</i> y <i>Bulbitermes laticephalus</i>. Se registraron ocho especies cultivadoras de hongos (<i>Macrotermes barneyi</i>, <i>Macrotermes annandalei</i>, <i>Odontotermes yunnanensis</i>, <i>Odontotermes hainanensis</i>, <i>Odontotermes formosanus</i>, <i>Odontotermes maesodensis</i>, <i>Odontotermes graveli</i> y <i>Microtermes pakistanicus</i>). Los matorrales/pastizales albergaron 14 especies, los bosques 12, las tierras cultivadas 8 y las zonas residenciales 6; la incidencia en parcelas fue de 56.2% en bosque, 54.5% en matorral/pastizal, 32% en cultivo y 18% en zonas residenciales.",
+     "src": [
+      "S1671"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁头宽—体重生物量估算方程",
+   "heading_en": "Head width–body mass equation for worker biomass",
+   "heading_es": "Ecuación ancho de cabeza–masa corporal en obreros",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Dahlsjö（2016）研究，基于秘鲁、肯尼亚和马来西亚共 90 份样本建立了用于群落级白蚁生物量估算的工蚁头宽（mm）—体重（mg）线性回归模型。该模型虽然对具特殊形态的类群（如土白蚁属 <i>Odontotermes</i> 的大型头壳工蚁或木白蚁科 Kalotermitidae 的细长腹部）可能低估或高估体重，但仍是仅凭头宽与丰度数据即可稳健估算群落生物量的通用方法。",
+     "text_en": "According to the abstract of Dahlsjö (2016), a linear regression model relating worker head width (mm) to body mass (mg) based on 90 samples from Peru, Kenya, and Malaysia provides a robust tool for community-level termite biomass estimation, although it may under- or overestimate taxa with distinctive morphology such as large-headed <i>Odontotermes</i> workers or elongated-abdomen Kalotermitidae.",
+     "text_es": "Según el resumen de Dahlsjö (2016), un modelo de regresión lineal entre anchura cefálica (mm) y masa corporal (mg) basado en 90 muestras de Perú, Kenia y Malasia facilita la estimación comunitaria de biomasa, aunque puede sesgar taxones con cabezas grandes (<i>Odontotermes</i>) o abdomenes alargados (Kalotermitidae).",
+     "src": [
+      "S1958"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "专性捕食跳蛛的猎物生态位分化",
+   "heading_en": "Prey niche partitioning by specialist termitophagous spiders",
+   "heading_es": "Partición del nicho trófico en arañas termitófagas especialistas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Pekár 等（2020）研究，南非两种专性捕食白蚁的跳蛛（<i>Stenaelurillus guttiger</i> 与 <i>Stenaelurillus modestus</i>）在 5 个样点中的 2 个共域；二者的实现营养生态位在白蚁属级层面存在分化，<i>Stenaelurillus modestus</i> 主要捕食土白蚁属（<i>Odontotermes</i>），而 <i>Stenaelurillus guttiger</i> 则取食数种白蚁，从而促进局部共存。",
+     "text_en": "According to the abstract of Pekár et al. (2020), two specialist termitophagous jumping spiders (<i>Stenaelurillus guttiger</i> and <i>Stenaelurillus modestus</i>) co-occurred at two of five South African sites and partitioned prey at the termite-genus level: <i>Stenaelurillus modestus</i> preyed mainly on <i>Odontotermes</i>, whereas <i>Stenaelurillus guttiger</i> exploited several termite species.",
+     "text_es": "Según el resumen de Pekár et al. (2020), dos arañas saltadoras especialistas termitófagas (<i>Stenaelurillus guttiger</i> y <i>Stenaelurillus modestus</i>) coexistieron en dos de cinco sitios sudafricanos diferenciándose a nivel de género de presa: <i>Stenaelurillus modestus</i> capturó principalmente <i>Odontotermes</i>, mientras <i>Stenaelurillus guttiger</i> aprovechó varias especies.",
+     "src": [
+      "S1928"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -164,6 +269,41 @@
    "id": "S0854",
    "citation": "Basak, J., Roy, M., Das, S., & Rajmohana, K. 2026. First report of three Oriental endemic termite species under Termitidae (Blattodea, Isoptera) from India. Species 27: e28s3307.",
    "url": ""
+  },
+  {
+   "id": "S0007",
+   "citation": "Roberts, E. M.; Todd, C. N.; Aanen, D. K.; Nobre, T.; Hilbert-Wolf, H. L.; O’Connor, P. M.; Tapanila, L.; Mtelela, C.; Stevens, N. J. 2016. Oligocene termite nests with in situ fungus gardens from the Rukwa Rift Basin, Tanzania, support a Paleogene African origin for insect agriculture. PLoS ONE 11(6): e0156847.",
+   "url": "https://doi.org/10.1371/journal.pone.0156847"
+  },
+  {
+   "id": "S1155",
+   "citation": "Charles, G. K., Riginos, C., Veblen, K. E., Kimuyu, D. M. & Young, T. P. 2021. Termite mound cover and abundance respond to herbivore-mediated biotic changes in a Kenyan savanna. Ecology and Evolution.",
+   "url": "https://doi.org/10.1002/ece3.7445"
+  },
+  {
+   "id": "S1298",
+   "citation": "Brahma, N. & Haloi, A. K. 2023. Altitudinal Variations in the Mound Nests of Termites Odontotermes Wallonensis and O. obesus. Indian Journal of Entomology.",
+   "url": "https://indianentomology.org/index.php/ije/article/download/1130/811"
+  },
+  {
+   "id": "S1774",
+   "citation": "Narayanan, J. & Thomas, J. B. 2016. Termite (Isoptera) genera in crop environments. Indian Journal of Entomology.",
+   "url": "https://doi.org/10.5958/0974-8172.2016.00037.7"
+  },
+  {
+   "id": "S1671",
+   "citation": "Vu, Q. M., Nguyen, H. H., & Smith, R. L. (2007). The termites (Isoptera) of Xuan Son National Park, northern Vietnam. The Pan-Pacific Entomologist, 83(2), 85-94.",
+   "url": "https://doi.org/10.3956/0031-0603-83.2.85"
+  },
+  {
+   "id": "S1958",
+   "citation": "Dahlsjö, C. A. L. 2016. Head width–body mass equation: facilitating worker termite biomass estimates. Ecological Entomology.",
+   "url": "https://doi.org/10.1111/een.12349"
+  },
+  {
+   "id": "S1928",
+   "citation": "Pekár, S., Dušátková, L. P., Michálek, O. & Haddad, C. R. 2020. Coexistence of two termite-eating specialists (Araneae). Ecological Entomology.",
+   "url": "https://doi.org/10.1111/een.12914"
   }
  ],
  "originals": [

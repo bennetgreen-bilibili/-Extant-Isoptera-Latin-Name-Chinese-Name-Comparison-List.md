@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-14",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "肠道微生物的 β-木糖苷酶",
@@ -23,6 +23,44 @@
      "text_es": "Según el mismo estudio, cuatro de las ocho enzimas muestran además actividad β-glucosidasa o α-arabinosidasa, por lo que son hemicelulasas bifuncionales; la especie pertenece a Termitidae: Amitermitinae, el trabajo señala que el género se distribuye principalmente en las selvas tropicales del sudeste asiático y que las espiroquetas (Spirochaetaceae) son las bacterias más abundantes en su intestino."
     }
    ]
+  },
+  {
+   "heading": "肠道多糖降解基因簇功能宏基因组",
+   "heading_en": "Functional metagenomics of gut polysaccharide-degrading gene clusters",
+   "heading_es": "Metagenómica funcional de grupos génicos degradadores de polisacáridos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Liu 等（2019）研究，对食木高等白蚁短角球白蚁（<i>Globitermes brachycerastes</i>）肠道微生物群开展 50,000 个福斯质粒克隆的功能筛选获得 464 个具植物多糖降解活性的克隆（含 267 个内切葡聚糖酶、24 个外切葡聚糖酶、72 个 β-葡萄糖苷酶和 101 个内切木聚糖酶阳性克隆）；测序 173 个活性克隆共鉴定约 219 个碳水化合物活性酶（CAZymes）基因及 35 例潜在糖解操纵子。",
+     "text_en": "According to the abstract of Liu et al. (2019), functional screening of 50,000 fosmid clones from the gut microbiota of the wood-feeding higher termite <i>Globitermes brachycerastes</i> yielded 464 polysaccharide-degrading clones (267 endoglucanase-, 24 exoglucanase-, 72 β-glucosidase-, and 101 endoxylanase-positive); sequencing 173 active clones identified ~219 putative CAZyme genes and 35 putative saccharolytic operons alongside diverse cellobiose-metabolizing enzymes.",
+     "text_es": "Según el resumen de Liu et al. (2019), el cribado funcional de 50,000 clones fósmidos de la microbiota intestinal de la termita superior xilófaga <i>Globitermes brachycerastes</i> obtuvo 464 clones activos (267 endoglucanasas, 24 exoglucanasas, 72 β-glucosidasas y 101 endoxilanasas); la secuenciación de 173 clones identificó ~219 genes putativos de CAZymes y 35 operones sacarolíticos, además de diversas enzimas metabolizadoras de celobiosa.",
+     "src": [
+      "S0952"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道细菌木聚糖酶与耐热 β-葡萄糖苷酶",
+   "heading_en": "Gut bacterial xylanase and thermostable β-glucosidase",
+   "heading_es": "Xilanasa bacteriana y β-glucosidasa termoestable intestinales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Han 等（2013）研究，自木食性短角球白蚁（<i>Globitermes brachycerastes</i>）肠道细菌克隆并解析了木聚糖酶 Xyl-ORF19 的晶体结构，其由 C 端 GH10 催化域与 N 端 Big_2 非催化域组成；缺失非催化域后重组酶活性显著降低，且动力学参数及 pH/温度曲线均改变，证实 Big_2 结构域对酶学特性与定位具重要作用。",
+     "text_en": "According to the abstract of Han et al. (2013), the crystal structure of the gut bacterial xylanase Xyl-ORF19 from <i>Globitermes brachycerastes</i> revealed a C-terminal GH10 catalytic domain and an N-terminal Big_2 non-catalytic domain. Removing the non-catalytic domain sharply reduced catalytic activity and altered kinetic parameters as well as pH and temperature profiles.",
+     "text_es": "Según el resumen de Han et al. (2013), la estructura cristalina de la xilanasa Xyl-ORF19 aislada de bacterias intestinales de <i>Globitermes brachycerastes</i> mostró un dominio catalítico GH10 C-terminal y un dominio no catalítico Big_2 N-terminal cuya eliminación redujo notablemente la actividad catalítica.",
+     "src": [
+      "S1379"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Wang 等（2012）研究，自短角球白蚁（<i>Globitermes brachycerastes</i>）肠道宏基因组文库鉴定出 GH1 家族耐热 β-葡萄糖苷酶基因 bgl-gs1（重组蛋白约 51.7 kDa）。其对 pNPG 的最适温度和 pH 为 90 ℃ 和 6.0，在 75 ℃、pH 6.0 孵育 2 小时后仍保留 70% 以上活性；与里氏木霉粗酶液或融合蛋白联用可将微晶纤维素水解效率分别提高 87% 和 137%。",
+     "text_en": "According to the abstract of Wang et al. (2012), the GH1 β-glucosidase gene bgl-gs1 (~51.7 kDa recombinant enzyme) from a metagenomic library of the <i>Globitermes brachycerastes</i> gut showed optimal activity on pNPG at 90 °C and pH 6.0, retaining over 70% activity after 2 h at 75 °C and pH 6.0. Combining Bgl-gs1 with <i>Trichoderma reesei</i> crude enzymes or a TcE1 fusion protein increased microcrystalline cellulose hydrolysis by 87% and 137%, respectively.",
+     "text_es": "Según el resumen de Wang et al. (2012), la β-glucosidasa termoestable Bgl-gs1 (GH1, ~51,7 kDa) obtenida del metagenoma intestinal de <i>Globitermes brachycerastes</i> presentó actividad óptima a 90 °C y pH 6,0, reteniendo más del 70 % tras 2 h a 75 °C y potenciando la hidrólisis de celulosa microcristalina en un 87 % y 137 % en sinergia.",
+     "src": [
+      "S1385"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +68,21 @@
    "id": "S0231",
    "citation": "Liu, C.; Zou, G.; Yan, X.; Zhou, X. J. 2018. Screening of multimeric β-xylosidases from the gut microbiome of a higher termite, Globitermes brachycerastes. International Journal of Biological Sciences.",
    "doi": "10.7150/ijbs.22763"
+  },
+  {
+   "id": "S0952",
+   "citation": "Liu, N., Li, H., Chevrette, M. G., Zhang, L., Cao, L., Zhou, H., Zhou, X. & Zhou, Z. 2019. Functional metagenomics reveals abundant polysaccharide-degrading gene clusters and cellobiose utilization pathways within gut microbiota of a wood-feeding higher termite. The ISME Journal.",
+   "url": "https://doi.org/10.1038/s41396-018-0255-1"
+  },
+  {
+   "id": "S1379",
+   "citation": "Han, Q., Liu, N., Robinson, H., Cao, L., Qian, C., Wang, Q., Xie, L., & Ding, H. 2013. Biochemical characterization and crystal structure of a GH10 xylanase from termite gut bacteria reveal a novel structural feature and significance of its bacterial Ig-like domain. Biotechnology and Bioengineering.",
+   "url": "https://doi.org/10.1002/bit.24982"
+  },
+  {
+   "id": "S1385",
+   "citation": "Wang, Q., Qian, C., Zhang, X. Z., Liu, N., Yan, X., & Zhou, Z. 2012. Characterization of a novel thermostable β-glucosidase from a metagenomic library of termite gut. Enzyme and Microbial Technology.",
+   "url": "https://doi.org/10.1016/j.enzmictec.2012.07.015"
   }
  ]
 }

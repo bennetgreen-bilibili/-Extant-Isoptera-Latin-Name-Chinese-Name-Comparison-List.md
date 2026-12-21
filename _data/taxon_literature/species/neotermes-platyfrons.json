@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "多米尼加新种发表与分布（据摘要）",
+   "heading_en": "Original description and distribution in Hispaniola (from abstract)",
+   "heading_es": "Descripción original y distribución en La Española (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Křeček 与 Scheffrahn（2001）研究，依据有翅成虫及小、大两型兵蚁描述了宽额新白蚁（<i>Neotermes platyfrons</i>，木白蚁科 Kalotermitidae）作为湿木白蚁新种；该种为伊斯帕尼奥拉岛特有种，在多米尼加共和国的调查显示其最大种群分布于最东端沿海林地。",
+     "text_en": "According to the abstract of Křeček and Scheffrahn (2001), <i>Neotermes platyfrons</i> (Kalotermitidae) was described as a new dampwood termite species from winged imagos and small and large soldiers. The species is endemic to Hispaniola, with surveys in the Dominican Republic finding its largest populations in far-eastern coastal woodlands.",
+     "text_es": "Según el resumen de Křeček y Scheffrahn (2001), <i>Neotermes platyfrons</i> (Kalotermitidae) se describió como una nueva especie de termita de madera húmeda a partir de imagos alados y soldados pequeños y grandes. Es endémica de La Española, y los muestreos en República Dominicana sitúan sus mayores poblaciones en los bosques costeros del extremo oriental.",
+     "src": [
+      "S1784"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1784",
+   "citation": "Křeček, J. & Scheffrahn, R. H. 2001. Neotermes platyfrons, a New Dampwood Termite (Isoptera, Kalotermitidae) from the Dominican Republic. Florida Entomologist.",
+   "url": "https://doi.org/10.2307/3496665"
+  }
+ ]
+}

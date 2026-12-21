@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "表皮碳氢化合物特征",
+   "heading_en": "Cuticular hydrocarbon profile",
+   "heading_es": "Perfil de hidrocarburos cuticulares",
+   "paragraphs": [
+    {
+     "text": "根据 Takematsu 与 Yamaoka（1997）研究，对采自日本鹿儿岛县佐多岬的 10–15 头黑树白蚁（<i>Glyptotermes fuscus</i>）工蚁进行正己烷浸提与气相色谱—质谱分析，检出碳链长度在 C21–C29 之间的表皮碳氢化合物。该种特有的高占比组分（≥1%）包括 9-,11-meC25（8.66%）、12-meC26（2.30%）、13-meC28（1.11%）以及一种等效链长 ECL = 27.53 的未定组分（12.82%）；另有占比低于 1% 的特有组分 3,7-dimeC21、7-meC23 和 3,9-dimeC23。",
+     "text_en": "According to Takematsu and Yamaoka (1997), GC–MS analysis of n-hexane extracts from 10–15 workers of <i>Glyptotermes fuscus</i> collected at Cape Sata, Kagoshima Prefecture, Japan revealed cuticular hydrocarbons ranging from C21 to C29. Unique major components (≥1%) comprised 9-,11-meC25 (8.66%), 12-meC26 (2.30%), 13-meC28 (1.11%), and an undetermined peak at ECL 27.53 (12.82%); trace unique components (<1%) included 3,7-dimeC21, 7-meC23, and 3,9-dimeC23.",
+     "text_es": "Según Takematsu y Yamaoka (1997), el análisis mediante GC–MS de extractos en n-hexano de 10–15 obreras de <i>Glyptotermes fuscus</i> recolectadas en el cabo Sata, prefectura de Kagoshima, Japón, reveló hidrocarburos cuticulares de cadena C21 a C29. Los componentes únicos mayoritarios (≥1%) incluyeron 9-,11-meC25 (8,66%), 12-meC26 (2,30%), 13-meC28 (1,11%) y un compuesto no determinado en ECL 27,53 (12,82%); entre los componentes únicos minoritarios (<1%) figuraron 3,7-dimeC21, 7-meC23 y 3,9-dimeC23.",
+     "src": [
+      "S0701"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "形态量度、筑巢与分飞",
+   "heading_en": "Morphology, nesting and swarming",
+   "heading_es": "Morfología, nidificación y enjambrazón",
+   "paragraphs": [
+    {
+     "text": "根据 Takematsu 与 Yamaoka（1997）研究，黑树白蚁（<i>Glyptotermes fuscus</i>）有翅成虫（n=15）头壳深褐，触角 11–13 节，复眼径 0.23–0.25 mm（复眼指数 0.42–0.45），前翅长 5.85–6.15 mm，端距 3:3:3，头长 0.80–0.88 mm，头宽 0.88–0.90 mm；兵蚁（n=10）头壳短而塞头状，额区陡斜呈双叶状，触角 10–11 节，头长 1.03–1.27 mm，头宽 0.92–0.97 mm（头指数 1.12–1.34），端距 3:3:3。该种通常筑巢于活树树干内，于 6 月傍晚分飞；分布于日本（伊豆半岛、纪伊半岛、九州、四国、琉球群岛）、中国台湾及中国南部。",
+     "text_en": "According to Takematsu and Yamaoka (1997), alates of <i>Glyptotermes fuscus</i> (n=15) have a dark brown head capsule, 11–13 antennal segments, compound eye diameter 0.23–0.25 mm (eye index 0.42–0.45), forewing length 5.85–6.15 mm, tibial spurs 3:3:3, head length 0.80–0.88 mm, and head width 0.88–0.90 mm. Soldiers (n=10) have a short phragmotic head capsule with a steeply sloping bilobed frontal area, 10–11 antennal segments, head length 1.03–1.27 mm, head width 0.92–0.97 mm (cephalic index 1.12–1.34), and tibial spurs 3:3:3. The species usually nests in trunks of living trees, swarms in the evening in June, and is distributed in Japan (Izu Peninsula, Kii Peninsula, Kyushu, Shikoku, Ryukyus), Taiwan, and southern China.",
+     "text_es": "Según Takematsu y Yamaoka (1997), los alados de <i>Glyptotermes fuscus</i> (n=15) presentan cápsula cefálica pardo oscura, 11–13 artejos antenales, diámetro del ojo compuesto 0,23–0,25 mm (índice ocular 0,42–0,45), longitud del ala anterior 5,85–6,15 mm, espolones tibiales 3:3:3, longitud cefálica 0,80–0,88 mm y anchura cefálica 0,88–0,90 mm. Los soldados (n=10) tienen una cápsula cefálica corta y fragmótica con la región frontal muy inclinada y bilobulada, 10–11 artejos antenales, longitud cefálica 1,03–1,27 mm, anchura cefálica 0,92–0,97 mm (índice cefálico 1,12–1,34) y espolones tibiales 3:3:3. Nidifica habitualmente en troncos de árboles vivos, enjambra al atardecer en junio y se distribuye en Japón (penínsulas de Izu y Kii, Kyushu, Shikoku y Ryukyu), Taiwán y el sur de China.",
+     "src": [
+      "S0701"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0701",
+   "citation": "Takematsu, Y. & Yamaoka, R. 1997. Taxonomy of Glyptotermes (Isoptera, Kalotermitidae) in Japan with reference to cuticular hydrocarbon analysis as chemotaxonomic characters. Esakia, 37: 1–14.",
+   "url": "https://archive.org/details/esakia-37-001-014"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "印度尼西亚的采集与分布",
@@ -39,6 +39,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "东南亚体表寄生真菌新种首次宿主记录",
+   "heading_en": "First Southeast Asian host record for Termitaria",
+   "heading_es": "Primer registro de hospedador de Termitaria en el sudeste asiático",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ponizovskaya 等（2026）研究，在越南比杜普—努伊巴国家公园（Bidoup-Nui Ba National Park）同一枯枝采获的 61 头缺齿东锥白蚁（<i>Oriensubulitermes inanis</i>）中有 40 头（66%）体表具分生孢子座病斑，吉仙国家公园亦采获 1 头带病斑的黄球白蚁（<i>Globitermes sulphureus</i>）。形态鉴定均为寄生真菌新种 <i>Termitaria hysterioides</i>，为 <i>Termitaria</i> 属在东南亚的首次记录，也是这两种白蚁作为其宿主的首次报道。",
+     "text_en": "According to the abstract of Ponizovskaya et al. (2026), 40 of 61 specimens (66%) of <i>Oriensubulitermes inanis</i> collected from a rotten branch in Bidoup-Nui Ba National Park, Vietnam, and one <i>Globitermes sulphureus</i> from Cat Tien National Park bore sporodochial lesions of the newly described ectoparasitic fungus <i>Termitaria hysterioides</i>—representing the first record of <i>Termitaria</i> in Southeast Asia and the first host report for both termite species.",
+     "text_es": "Según el resumen de Ponizovskaya et al. (2026), 40 de 61 ejemplares (66 %) de <i>Oriensubulitermes inanis</i> y un individuo de <i>Globitermes sulphureus</i> en Vietnam presentaron lesiones del nuevo hongo ectoparásito <i>Termitaria hysterioides</i>, primer registro de <i>Termitaria</i> en el sudeste asiático y primer reporte como hospedadores para ambas especies.",
+     "src": [
+      "S1840"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -46,6 +61,11 @@
    "id": "S0480",
    "citation": "Syaukani, S.; Husni, H.; Alfizar, A.; Kesumawati, E.; Novita, N.; Rusdiana, S.; Muarrif, S.; Pribadi, T. 2019. Deskripsi ulang rayap tanah (Subulitermes-branch): Oriensubulitermes inanis (Haviland) (Termitidae: Nasutitermitinae) di Indonesia. Jurnal Entomologi Indonesia 16(2): 75–82.",
    "doi": "10.5994/jei.16.2.75"
+  },
+  {
+   "id": "S1840",
+   "citation": "Ponizovskaya, V. B., Aleksandrova, A. V., Karpunina, P. V., Blagoveshchenskaya, E. Y., Belyaeva, N. V., Antonova, I. I., & Phạm, T. H. G. 2026. Termitaria hysterioides sp. nov. (Kathistaceae), a novel termite ectoparasite from Vietnam. Phytotaxa 780(3).",
+   "url": "https://doi.org/10.11646/phytotaxa.780.3.5"
   }
  ]
 }

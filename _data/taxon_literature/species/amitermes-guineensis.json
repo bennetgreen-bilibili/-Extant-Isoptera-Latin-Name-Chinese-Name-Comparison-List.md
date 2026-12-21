@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "多哥分布与兵蚁量度",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "科特迪瓦阿比让次生林名录记录",
+   "heading_en": "Forest inventory record in Abidjan, Côte d’Ivoire",
+   "heading_es": "Registro de inventario forestal en Abiyán, Costa de Marfil",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Akpesse 等（2022）研究，在科特迪瓦阿比让费利克斯·乌弗埃-博瓦尼大学校园毗邻森林的 3 条样带（100 m × 2 m）共鉴定出 7 种白蚁，包括几内亚弓白蚁（<i>Amitermes guineensis</i>）、几内亚钩白蚁（<i>Ancistrotermes guineensis</i>）、勇猛大白蚁（<i>Macrotermes bellicosus</i>）及小白蚁属（<i>Microtermes</i>）、基齿白蚁属（<i>Basidentitermes</i>）、土白蚁属（<i>Odontotermes</i>）和近扭白蚁属（<i>Pericapritermes</i>）种类；样带林木受侵害率达 25%，共记录 13 个巢（9 座地表蚁丘与 4 个树栖巢）。",
+     "text_en": "According to the abstract of Akpesse et al. (2022), three 100 m × 2 m transects in a forest on the Félix Houphouët-Boigny University campus in Abidjan, Côte d’Ivoire yielded seven termite species including <i>Amitermes guineensis</i>, <i>Ancistrotermes guineensis</i>, <i>Macrotermes bellicosus</i>, and species of <i>Microtermes</i>, <i>Basidentitermes</i>, <i>Odontotermes</i>, and <i>Pericapritermes</i>; tree attack rate reached 25%, with 13 nests recorded (nine epigeal mounds and four arboreal nests).",
+     "text_es": "Según el resumen de Akpesse et al. (2022), tres transectos de 100 m × 2 m en un bosque del campus universitario de Cocody en Abiyán, Costa de Marfil, registraron siete especies de termitas, incluidas <i>Amitermes guineensis</i>, <i>Ancistrotermes guineensis</i>, <i>Macrotermes bellicosus</i> y especies de <i>Microtermes</i>, <i>Basidentitermes</i>, <i>Odontotermes</i> y <i>Pericapritermes</i>; la tasa de ataque en árboles alcanzó el 25 %, con 13 nidos (nueve montículos epigeos y cuatro arbóreos).",
+     "src": [
+      "S1860"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0845",
    "citation": "Effowe, T. Q., Kasseney, B. D., Ndiaye, A. B., & Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841.",
    "url": "https://doi.org/10.3390/insects13090841"
+  },
+  {
+   "id": "S1860",
+   "citation": "Akpesse, A. A. M., Bassa, A. N. V., Diabaté, D., Coulibaly, T., Kissi, T. A. P., Koua, K. H. & Kouassi, K. P. 2022. Inventory of termites and biogenic structures in the forest adjoining the \"Palm Trees\" restaurant of Félix Houphouët-Boigny University Campus (Abidjan – South Côte d’Ivoire). International Research Journal of Insect Sciences 7(1).",
+   "url": "https://doi.org/10.18488/irjis.v7i1.3142"
   }
  ]
 }

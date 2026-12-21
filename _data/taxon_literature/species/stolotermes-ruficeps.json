@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分布南界",
@@ -60,6 +60,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "核心肠道细菌群落特征",
+   "heading_en": "Core gut bacterial microbiota",
+   "heading_es": "Microbiota bacteriana intestinal central",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Reid 等（2014）研究，对新西兰特有原始白蚁红头胄白蚁（<i>Stolotermes ruficeps</i>）5 个巢群（共 130,800 条 DNA/RNA 16S 序列）的焦磷酸测序估计在 3% 遗传距离下含 4,024 个细菌系统型。主要核心类群包括螺旋体科（Spirochaetaceae）、迷踪菌科（Elusimicrobiaceae）与紫单胞菌科（Porphyromonadaceae），95% 的高丰度系统型（占序列总数 97%）至少出现在 2 个不同巢群中。",
+     "text_en": "According to the abstract of Reid et al. (2014), combined DNA and RNA (cDNA) 16S pyrosequencing of five colonies of the New Zealand endemic basal termite <i>Stolotermes ruficeps</i> (130,800 sequences) estimated 4,024 bacterial phylotypes at 3% distance. Major core taxa included Spirochaetaceae, Elusimicrobiaceae, and Porphyromonadaceae, and 95% of abundant phylotypes (97% of sequences) occurred in at least two colonies.",
+     "text_es": "Según el resumen de Reid et al. (2014), la pirosecuenciación 16S (ADN y ARN) de cinco colonias de <i>Stolotermes ruficeps</i> (130.800 secuencias) estimó 4.024 filotipos bacterianos al 3 % de distancia. Los taxones centrales principales fueron Spirochaetaceae, Elusimicrobiaceae y Porphyromonadaceae, apareciendo el 95 % de los filotipos abundantes en al menos dos colonias.",
+     "src": [
+      "S1378"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -76,6 +91,11 @@
    "id": "S0881",
    "citation": "Emerson, A. E. 1942. The relations of a relict South African termite (Isoptera, Hodotermitidae, Stolotermes). American Museum Novitates, 1187: 1–12.",
    "url": "https://archive.org/details/relationsrelictno11emer"
+  },
+  {
+   "id": "S1378",
+   "citation": "Reid, N. M., Addison, S. L., West, M. A., & Lloyd-Jones, G. 2014. The bacterial microbiota of Stolotermes ruficeps (Stolotermitidae), a phylogenetically basal termite endemic to New Zealand. FEMS Microbiology Ecology.",
+   "url": "https://doi.org/10.1111/1574-6941.12424"
   }
  ],
  "originals": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "品级分化途径",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "食性策略与肠道菌群韧性比较",
+   "heading_en": "Feeding strategy and gut microbiota resilience",
+   "heading_es": "Estrategia alimentaria y resiliencia de la microbiota intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Menezes 等（2025）研究，比较不同纤维复杂度人工饲粮下的两种新热带高等白蚁发现，广食性的真弓颚西尔韦斯特里白蚁（<i>Silvestritermes euamignathus</i>）维持了稳定的肠道微生物组成、酶活性与较高的碳水化合物活性酶（CAZyme）表达，而专食凋落物的成堆角象白蚁（<i>Cornitermes cumulans</i>）在复杂饲粮下出现细菌丰度变化及酶活性显著下降。",
+     "text_en": "According to the abstract of Menezes et al. (2025), when fed artificial diets differing in fiber complexity, the polyphagous <i>Silvestritermes euamignathus</i> maintained stable gut microbial composition, enzymatic activity, and higher CAZyme expression, whereas the litter-feeding specialist <i>Cornitermes cumulans</i> showed bacterial abundance shifts and markedly reduced enzymatic function under complex diets.",
+     "text_es": "Según el resumen de Menezes et al. (2025), ante dietas artificiales de distinta complejidad de fibra, la especie polífaga <i>Silvestritermes euamignathus</i> mantuvo una composición microbiana estable, actividad enzimática y mayor expresión de CAZymes, mientras que la especialista <i>Cornitermes cumulans</i> mostró cambios en abundancia bacteriana y marcada reducción enzimática con dietas complejas.",
+     "src": [
+      "S1707"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0417",
    "citation": "Costa-Leonardo, A. M. 2001. The frontal weapon of the termite Armitermes euamignathus Silvestri (Isoptera, Termitidae, Nasutitermitinae). Revista Brasileira de Zoologia.",
    "doi": "10.1590/s0101-81752001000200012"
+  },
+  {
+   "id": "S1707",
+   "citation": "Menezes, L. R., Cairo, J. P. L. F., Costa-Leonardo, A. M., Clerici, M. T. P. S., Barreto, I. C., dos Santos, B. S. F. & Arab, A. 2025. Dietary resilience of termite gut microbiota and enzymatic function reflects feeding strategy. Frontiers in Ecology and Evolution 13: 1625443.",
+   "url": "https://doi.org/10.3389/fevo.2025.1625443"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "科级归属的变动",
@@ -98,6 +98,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1911 年建属原始记述",
+   "heading_en": "Original establishment of the genus in 1911",
+   "heading_es": "Establecimiento original del género en 1911",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1911）研究，原白蚁属（<i>Hodotermopsis</i>）以越南北部（东京）采得的山林原白蚁（<i>Hodotermopsis sjostedti</i>）为唯一成员建立；当时该属被置于广义原白蚁亚科（Termopsinae），现归原白蚁科（Hodotermopsidae）。Holmgren 记述其兵蚁头宽扁、具明显复眼、触角多达 24 节，左上颚具 4 枚粗齿、右上颚具 3 枚粗齿，后足胫节除 4 枚端距外仅具 2 枚侧刺，尾须短（4–6 节）。",
+     "text_en": "According to Holmgren (1911), <i>Hodotermopsis</i> was established as a new genus for a single species, <i>Hodotermopsis sjostedti</i> from Tonkin (northern Vietnam); it was placed in the former subfamily Termopsinae at that time, whereas it is now placed in Hodotermopsidae. Holmgren diagnosed the soldier by its broad, flattened head, distinct compound eyes, up to 24-segmented antennae, strong mandibles with 4 coarse teeth on the left and 3 on the right, hind tibiae bearing only 2 lateral spines besides the 4 apical spurs, and short 4–6-segmented cerci.",
+     "text_es": "Según Holmgren (1911), <i>Hodotermopsis</i> se estableció como nuevo género para una sola especie, <i>Hodotermopsis sjostedti</i> de Tonkín (norte de Vietnam); entonces se incluyó en la antigua subfamilia Termopsinae, mientras que actualmente se ubica en Hodotermopsidae. Holmgren caracterizó al soldado por su cabeza ancha y aplanada, ojos compuestos bien definidos, antenas de hasta 24 segmentos, mandíbulas robustas con 4 dientes gruesos en la izquierda y 3 en la derecha, tibias posteriores con solo 2 espinas laterales además de los 4 espolones apicales y cercos cortos de 4–6 segmentos.",
+     "src": [
+      "S0856"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "原生动物内共生螺旋体的产乙酸与固氮",
+   "heading_en": "Acetogenesis and nitrogen fixation by an endosymbiotic spirochete",
+   "heading_es": "Acetogénesis y fijación de nitrógeno por una espiroqueta endosimbiótica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ohkuma 等（2015）研究，原白蚁属（<i>Hodotermopsis</i>）物种山林原白蚁（<i>Hodotermopsis sjostedti</i>）肠道中近 60% 的 H2+CO2 还原产乙酸作用以及几乎全部固氮作用均源自纤维素分解原生动物 <i>Eucomonympha</i> 胞内的杆状密螺旋体内共生菌；单细胞基因组分析显示其可利用糖类供能并将固定的氮合成为氨基酸等营养物质。",
+     "text_en": "According to the abstract of Ohkuma et al. (2015), nearly 60% of reductive acetogenesis from H2 + CO2 and almost all nitrogen fixation in the gut of <i>Hodotermopsis sjostedti</i> are carried out by rod-shaped <i>Treponema</i> endosymbionts living inside the cellulolytic protist <i>Eucomonympha</i>; single-cell genomes confirmed their capacity to utilize sugars for energy and synthesize amino acids from fixed nitrogen.",
+     "text_es": "Según el resumen de Ohkuma et al. (2015), casi el 60% de la acetogénesis reductora de H2 + CO2 y prácticamente toda la fijación de nitrógeno en el intestino de <i>Hodotermopsis sjostedti</i> son realizadas por endosimbiontes bacilares del género <i>Treponema</i> dentro del protista celulolítico <i>Eucomonympha</i>; los genomas unicelulares confirmaron su capacidad de usar azúcares y sintetizar aminoácidos a partir del nitrógeno fijado.",
+     "src": [
+      "S1020"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -119,6 +149,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0856",
+   "citation": "Holmgren, N. 1911. Termitenstudien. 2. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungl. Svenska Vetenskapsakademiens Handlingar 46(6): 1–88.",
+   "url": "https://archive.org/details/biostor-184511"
+  },
+  {
+   "id": "S1020",
+   "citation": "Ohkuma, M., Noda, S., Hattori, S., Iida, T., Yuki, M., Starns, D., Inoue, J. & Darby, A. C. 2015. Acetogenesis from H2 plus CO2 and nitrogen fixation by an endosymbiotic spirochete of a termite-gut cellulolytic protist. Proceedings of the National Academy of Sciences of the USA.",
+   "url": "https://doi.org/10.1073/pnas.1423979112"
   }
  ],
  "originals": []

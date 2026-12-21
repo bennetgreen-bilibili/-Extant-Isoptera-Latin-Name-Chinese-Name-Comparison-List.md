@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "分类描述",
+   "heading_en": "Taxonomic description",
+   "heading_es": "Descripción taxonómica",
+   "paragraphs": [
+    {
+     "text": "据摘要，Scheffrahn 等（2001）基于采自西印度群岛圣卢西亚的兵蚁和有翅成虫描述了大型树白蚁（<i>Glyptotermes amplus</i>）。该种为西印度群岛树白蚁属（<i>Glyptotermes</i>）第 7 个已描述种，也是小安的列斯群岛同属物种中体型最大的一种。",
+     "text_en": "According to the abstract of Scheffrahn et al. (2001), <i>Glyptotermes amplus</i> was described from soldiers and imagos collected on St. Lucia, West Indies. It is the seventh described species of West Indian <i>Glyptotermes</i> and the largest species among its Lesser Antillean congeners.",
+     "text_es": "Según el resumen de Scheffrahn et al. (2001), <i>Glyptotermes amplus</i> se describió a partir de soldados e imagos recolectados en Santa Lucía, Indias Occidentales. Es la séptima especie descrita de <i>Glyptotermes</i> en las Indias Occidentales y la de mayor tamaño entre sus congéneres de las Antillas Menores.",
+     "src": [
+      "S1739"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1739",
+   "citation": "Scheffrahn, R. H., Su, N. Y., & Křeček, J. 2001. Glyptotermes amplus, a new dampwood termite (Isoptera: Kalotermitidae) from St. Lucia. Florida Entomologist.",
+   "url": "https://doi.org/10.2307/3496503"
+  }
+ ]
+}

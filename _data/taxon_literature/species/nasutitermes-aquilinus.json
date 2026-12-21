@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "阿根廷东北的树巢尺寸",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道微生物组与木质纤维素降解酶",
+   "heading_en": "Gut microbiome and lignocellulose-degrading enzymes",
+   "heading_es": "Microbioma intestinal y enzimas degradadoras de lignocelulosa",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Romero Victorica 等（2020）研究，对阿根廷两种食性不同的高等白蚁——木食性的鹰喙象白蚁（<i>Nasutitermes aquilinus</i>）与草木食性的栗头利颚白蚁（<i>Cortaritermes fulviceps</i>）——开展宏基因组鸟枪法测序显示，两者肠道菌群均以相同的 5 个细菌门（螺旋体门、厚壁菌门、变形菌门、纤维杆菌门与拟杆菌门）为主，但相对丰度不同。功能潜力上，鹰喙象白蚁（<i>Nasutitermes aquilinus</i>）肠道微生物组富集于碳水化合物代谢与纤维素降解基因，而栗头利颚白蚁（<i>Cortaritermes fulviceps</i>）则含更多氨基酸代谢及脱支和寡糖降解酶基因。研究者还克隆并表达了一个假定的 GH10 内切-β-1,4-木聚糖酶 Xyl10E，其对山毛榉木聚糖表现出高特异性（288.1 IU/mg），最适温度 50 °C，活性 pH 范围为 5–10。",
+     "text_en": "According to the abstract of Romero Victorica et al. (2020), shotgun metagenomic sequencing of two Argentine higher termites with distinct feeding habits—wood-feeding <i>Nasutitermes aquilinus</i> and grass-wood-feeding <i>Cortaritermes fulviceps</i>—showed that both harbor the same five dominant bacterial phyla (Spirochaetes, Firmicutes, Proteobacteria, Fibrobacteres, and Bacteroidetes) at different relative abundances. Functionally, the <i>Nasutitermes aquilinus</i> gut microbiome was enriched in carbohydrate metabolism and cellulose degradation genes, whereas <i>Cortaritermes fulviceps</i> contained more genes for amino acid metabolism and debranching/oligosaccharide-degrading enzymes. A putative GH10 endo-β-1,4-xylanase, Xyl10E, cloned and expressed in <i>Escherichia coli</i> showed high specificity toward beechwood xylan (288.1 IU/mg), with optimum activity at 50 °C and activity across pH 5–10.",
+     "text_es": "Según el resumen de Romero Victorica et al. (2020), la secuenciación metagenómica en dos termitas superiores argentinas de dieta distinta —<i>Nasutitermes aquilinus</i> (xilófaga) y <i>Cortaritermes fulviceps</i> (graminívora-xilófaga)— reveló los mismos cinco filos bacterianos dominantes (Spirochaetes, Firmicutes, Proteobacteria, Fibrobacteres y Bacteroidetes) con distintas abundancias relativas. Funcionalmente, el microbioma de <i>Nasutitermes aquilinus</i> se enriqueció en genes de metabolismo de carbohidratos y degradación de celulosa, mientras que el de <i>Cortaritermes fulviceps</i> mostró más genes de metabolismo de aminoácidos y enzimas desramificantes y degradadoras de oligosacáridos. Una presunta endo-β-1,4-xilanasa GH10 (Xyl10E) expresada en <i>Escherichia coli</i> mostró alta especificidad por xilano de haya (288,1 IU/mg), óptimo a 50 °C y actividad entre pH 5 y 10.",
+     "src": [
+      "S0993"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -23,6 +38,11 @@
    "citation": "Laffont, E. R.; Torales, G. J.; Coronel, J. M.; Arbino, M. O.; Godoy, M. C. 2004. Termite (Insecta, Isoptera) fauna from natural parks of the northeast region of Argentina. Scientia Agricola 61(6): 665–670.",
    "doi": "10.1590/s0103-90162004000600016",
    "url": "https://www.scielo.br/j/sa/a/X7SLZBZHRgxCFJnjsYkZf8P/?lang=en&format=pdf"
+  },
+  {
+   "id": "S0993",
+   "citation": "Romero Victorica, M., Soria, M. A., Batista-García, R. A., Ceja-Navarro, J. A., Vikram, S., Ortiz, M., Ontañon, O. & Ghio, S. 2020. Neotropical termite microbiomes as sources of novel plant cell wall degrading enzymes. Scientific Reports.",
+   "url": "https://doi.org/10.1038/s41598-020-60850-5"
   }
  ]
 }

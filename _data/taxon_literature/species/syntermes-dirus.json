@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "模式标本特征与分类意见",
@@ -15,6 +15,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "持续四千年的大规模土丘景观",
+   "heading_en": "Vast 4,000-year-old mound pattern",
+   "heading_es": "Vasta red de montículos de 4.000 años de antigüedad",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Martin 等（2018）研究，巴西东北部约 230,000 km² 季节性干旱热带森林中存在由可怕聚白蚁（<i>Syntermes dirus</i>）挖掘庞大地下连通蚁道网络而堆积形成的约 2 亿座圆锥形土丘（高 2.5 m、直径约 9 m，总土方量约 10 km³），这些结构已存续长达 4,000 年。土丘本身并非巢室，而是长期排出掘土废料形成的均匀（超分散）空间格局；种内攻击性测试表明其群体范围远超单个土丘尺度。",
+     "text_en": "According to the abstract of Martin et al. (2018), approximately 200 million conical soil mounds (2.5 m tall, ~9 m in diameter; ~10 km³ of excavated soil) spanning an estimated 230,000 km² in northeastern Brazil were built by <i>Syntermes dirus</i> and have persisted for up to 4,000 years. These mounds are not nests, but waste-soil deposits from vast interconnecting tunnel networks, and intra-specific aggression operates at spatial scales far larger than individual mounds.",
+     "text_es": "Según el resumen de Martin et al. (2018), unos 200 millones de montículos cónicos de suelo (2,5 m de alto y ~9 m de diámetro; ~10 km³ de tierra excavada) en unos 230.000 km² del noreste de Brasil fueron generados por <i>Syntermes dirus</i> y han persistido hasta 4.000 años. No son nidos, sino acumulaciones de suelo de desecho de extensas redes subterráneas de túneles.",
+     "src": [
+      "S1369"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "泛喜蚁衣鱼的宿主记录",
+   "heading_en": "Host record for a widespread inquiline silverfish",
+   "heading_es": "Registro como hospedador de un tisanuro inquilino",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Smith（2026）整理的分类处理记录，泛喜蚁衣鱼 <i>Grassiella praestans</i> 广泛分布于美洲多国，除多种蚂蚁巢外亦常栖居于白蚁巢内，宿主名单包括可怕聚白蚁（<i>Syntermes dirus</i>）以及解甲白蚁属（<i>Anoplotermes</i>）、戟白蚁属（<i>Armitermes</i>）、歧白蚁属（<i>Diversitermes</i>）、象白蚁属（<i>Nasutitermes</i>）和乳白蚁属（<i>Coptotermes</i>，原文仍列广义鼻白蚁科 Rhinotermitidae，现置异白蚁科 Heterotermitidae）等。",
+     "text_en": "According to the abstract of Smith (2026), the widespread American inquiline silverfish <i>Grassiella praestans</i> is considered panmyrmecophilic yet frequently inhabits termite nests as well, including <i>Syntermes dirus</i> and species of <i>Anoplotermes</i>, <i>Armitermes</i>, <i>Diversitermes</i>, <i>Nasutitermes</i>, and <i>Coptotermes</i> (listed under Rhinotermitidae in the record; now Heterotermitidae).",
+     "text_es": "Según el resumen de Smith (2026), el tisanuro inquilino <i>Grassiella praestans</i> habita con frecuencia tanto en hormigueros como en nidos de termitas, incluidos <i>Syntermes dirus</i> y especies de <i>Anoplotermes</i>, <i>Armitermes</i>, <i>Diversitermes</i>, <i>Nasutitermes</i> y <i>Coptotermes</i> (citada bajo Rhinotermitidae; hoy Heterotermitidae).",
+     "src": [
+      "S1836"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +52,16 @@
    "id": "S0560",
    "citation": "Snyder, T. E. 1924. Descriptions of new species and hitherto unknown castes of termites from America and Hawaii. Proceedings of the United States National Museum 64(6): 1–40.",
    "url": "https://zenodo.org/api/records/13447157"
+  },
+  {
+   "id": "S1369",
+   "citation": "Martin, S. J., Funch, R. R., Hanson, P. R., & Yoo, E. H. 2018. A vast 4,000-year-old spatial pattern of termite mounds. Current Biology.",
+   "url": "https://doi.org/10.1016/j.cub.2018.09.061"
+  },
+  {
+   "id": "S1836",
+   "citation": "Smith, G. B. 2026. Grassiella praestans Silvestri 1898. Zenodo / Plazi TreatmentBank.",
+   "url": "https://doi.org/10.5281/zenodo.21183597"
   }
  ]
 }

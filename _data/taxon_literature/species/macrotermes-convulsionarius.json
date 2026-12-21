@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "室内人工饲养巢群尝试",
+   "heading_en": "Captive colony rearing attempts",
+   "heading_es": "Intentos de cría de colonias en cautividad",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Harit 等（2016）研究，在回顾 33 项涉及 23 种白蚁的室内建巢研究基础上，对暗头地白蚁（<i>Hypotermes obscuriceps</i>）、震撼大白蚁（<i>Macrotermes convulsionarius</i>）、卡梅伦锯白蚁（<i>Microcerotermes cameroni</i>）、棕色土白蚁（<i>Odontotermes brunneus</i>）、近扭白蚁属（<i>Pericapritermes</i>）及二型三脉白蚁（<i>Trinervitermes biformis</i>）开展多种室内培养尝试，均未能使其发育至成熟巢群，表明白蚁巢对食物、结构与温湿度的微调要求难以在室内模拟。",
+     "text_en": "According to the abstract of Harit et al. (2016), reviewing 33 prior studies across 23 species and testing multiple laboratory rearing strategies for <i>Hypotermes obscuriceps</i>, <i>Macrotermes convulsionarius</i>, <i>Microcerotermes cameroni</i>, <i>Odontotermes brunneus</i>, <i>Pericapritermes</i> sp., and <i>Trinervitermes biformis</i> revealed no success in developing colonies to maturity, indicating finely tuned requirements for food, architecture, humidity, and temperature.",
+     "text_es": "Según el resumen de Harit et al. (2016), tras revisar 33 estudios previos sobre 23 especies y probar diversas estrategias de cría en laboratorio con <i>Hypotermes obscuriceps</i>, <i>Macrotermes convulsionarius</i>, <i>Microcerotermes cameroni</i>, <i>Odontotermes brunneus</i>, <i>Pericapritermes</i> sp. y <i>Trinervitermes biformis</i>, ninguna logró alcanzar la madurez colonial, lo que refleja exigencias muy precisas de alimento, arquitectura, humedad y temperatura.",
+     "src": [
+      "S1713"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1713",
+   "citation": "Harit, A. K., Gajalakshmi, S. & Abbasi, S. A. 2016. Studies on the development of captive termite colonies. Zoology and Ecology 26(4): 301–312.",
+   "url": "https://doi.org/10.1080/21658005.2016.1228731"
+  }
+ ]
+}

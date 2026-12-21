@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "染色体数目与着丝粒融合",
+   "heading_en": "Chromosome number and centric fusions",
+   "heading_es": "Número cromosómico y fusiones céntricas",
+   "paragraphs": [
+    {
+     "text": "据摘要，Vincke 与 Tilquin（1978）发现拉曼节白蚁（<i>Noditermes lamanianus</i>）和原方白蚁属（<i>Procubitermes</i>）1 种的单倍染色体数均为 n = 19，而非洲白蚁科（Termitidae）成员通常为 n = 21；该特征在拉曼节白蚁（<i>Noditermes lamanianus</i>）的整个分布区内保持稳定，推测系两次着丝粒融合所致。",
+     "text_en": "According to the abstract of Vincke & Tilquin (1978), <i>Noditermes lamanianus</i> and an undetermined species of <i>Procubitermes</i> have a haploid chromosome number of n = 19 rather than the n = 21 typical of African Termitidae. This count remained constant across the distribution of <i>Noditermes lamanianus</i> and is attributed to two centric fusions.",
+     "text_es": "Según el resumen de Vincke & Tilquin (1978), <i>Noditermes lamanianus</i> y una especie indeterminada de <i>Procubitermes</i> presentan un número cromosómico haploide n = 19, en lugar de n = 21 habitual en los Termitidae africanos. Este rasgo es constante en todo el área de distribución de <i>Noditermes lamanianus</i> y se explica por dos fusiones céntricas.",
+     "src": [
+      "S1886"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1886",
+   "citation": "Vincke, P. P., & Tilquin, J. P. 1978. Evidence of two centric fusions in chromosome complements of Noditermes lamanianus. Canadian Journal of Genetics and Cytology.",
+   "url": "https://doi.org/10.1139/g78-055"
+  }
+ ]
+}

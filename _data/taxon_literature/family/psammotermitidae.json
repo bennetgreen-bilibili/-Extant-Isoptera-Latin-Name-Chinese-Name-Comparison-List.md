@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "沙白蚁科的建立（2024）",
@@ -38,6 +38,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "历史归属与鉴别特征",
+   "heading_en": "Historical placement and diagnostic characters",
+   "heading_es": "Ubicación histórica y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Maiti（2006）研究（当时置于广义鼻白蚁科，2024 年将沙白蚁属 <i>Psammotermes</i> 与原鼻白蚁属 <i>Prorhinotermes</i> 移入沙白蚁科），沙白蚁亚科（广义鼻白蚁科内）有翅成虫的前翅鳞不长于后翅鳞，以此区别于广义鼻白蚁科其他亚科（其前翅鳞均长于后翅鳞）。",
+     "text_en": "According to Maiti (2006) (who placed these genera within the broad Rhinotermitidae; the 2024 revision places <i>Psammotermes</i> and <i>Prorhinotermes</i> in <i>Psammotermitidae</i>), imagoes of Psammotermitinae (sensu Maiti 2006) are separated from other subfamilies of the broad Rhinotermitidae by having the forewing scale no longer than the hindwing scale.",
+     "text_es": "Según Maiti (2006) (quien ubicó estos géneros en Rhinotermitidae en sentido amplio; la revisión de 2024 sitúa a <i>Psammotermes</i> y <i>Prorhinotermes</i> en <i>Psammotermitidae</i>), los imagos de Psammotermitinae (sensu Maiti 2006) se distinguen de otras subfamilias de Rhinotermitidae en sentido amplio porque la escama del ala anterior no es más larga que la del ala posterior.",
+     "src": [
+      "S0720"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -49,6 +64,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0720",
+   "citation": "Maiti, P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.020.04"
   }
  ],
  "originals": []

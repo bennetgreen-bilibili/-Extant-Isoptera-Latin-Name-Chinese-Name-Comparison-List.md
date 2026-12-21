@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "异白蚁科的建立（2024）",
@@ -38,6 +38,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "生态习性与地理替代",
+   "heading_en": "Ecology and geographical replacement",
+   "heading_es": "Ecología y reemplazo geográfico",
+   "paragraphs": [
+    {
+     "text": "根据 Maiti（2006）研究（当时置于广义鼻白蚁科，2024 年将散白蚁属 <i>Reticulitermes</i>、异白蚁属 <i>Heterotermes</i> 与乳白蚁属 <i>Coptotermes</i> 移入异白蚁科），这些类群通常在埋于土壤或树干内的潮湿木材中筑巢，并以咀嚼木屑和排泄物涂覆的觅食蚁道通向地面以上的干燥木材；除上颚防御外，兵蚁还从额孔分泌大量白色液体进行防御。",
+     "text_en": "According to Maiti (2006) (who treated these genera within the broad Rhinotermitidae; the 2024 revision places <i>Reticulitermes</i>, <i>Heterotermes</i>, and <i>Coptotermes</i> in <i>Heterotermitidae</i>), members typically nest in moist wood buried in soil or tree trunks and forage to dry aboveground wood through tunnels coated with chewed wood and excreta; besides mandibular defense, soldiers exude copious white fluid from the frontal pore.",
+     "text_es": "Según Maiti (2006) (quien incluyó estos géneros en Rhinotermitidae en sentido amplio; la revisión de 2024 ubica a <i>Reticulitermes</i>, <i>Heterotermes</i> y <i>Coptotermes</i> en <i>Heterotermitidae</i>), sus miembros suelen anidar en madera húmeda enterrada en el suelo o en troncos y buscan madera seca superficial a través de túneles recubiertos de madera masticada y excrementos; además de la defensa mandibular, los soldados exudan abundante líquido blanco por el poro frontal.",
+     "src": [
+      "S0720"
+     ]
+    },
+    {
+     "text": "根据 Maiti（2006）研究，散白蚁属（<i>Reticulitermes</i>）主要分布于北温带，而在热带地区由异白蚁属（<i>Heterotermes</i>）所替代；乳白蚁属（<i>Coptotermes</i>）则广泛分布于全球热带，澳大利亚部分筑丘种类能建造具坚硬外壁和木质蜂窝状内部结构的蚁丘。",
+     "text_en": "According to Maiti (2006), <i>Reticulitermes</i> occurs primarily in the northern temperate zone and is replaced in the tropics by <i>Heterotermes</i>, while <i>Coptotermes</i> is widely distributed across the tropics; mound-building Australian species of <i>Coptotermes</i> construct mounds with a tough outer wall enclosing a woody honeycomb interior.",
+     "text_es": "Según Maiti (2006), <i>Reticulitermes</i> se distribuye principalmente en la zona templada norte y es reemplazado en los trópicos por <i>Heterotermes</i>, mientras que <i>Coptotermes</i> se extiende ampliamente por los trópicos; las especies australianas constructoras de montículos de <i>Coptotermes</i> edifican estructuras con una pared exterior resistente que encierra un interior leñoso en forma de panal.",
+     "src": [
+      "S0720"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -49,6 +72,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0720",
+   "citation": "Maiti, P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.020.04"
   }
  ],
  "originals": []

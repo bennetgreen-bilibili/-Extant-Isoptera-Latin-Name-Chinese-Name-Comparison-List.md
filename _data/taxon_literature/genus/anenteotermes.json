@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "形态鉴别与属间关系",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "南部非洲首次记录与克鲁格国家公园名录",
+   "heading_en": "First southern African record and Kruger National Park checklist",
+   "heading_es": "Primer registro en África austral y lista del Parque Nacional Kruger",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lind 与 Davies（2019）研究，南非克鲁格国家公园更新后的白蚁名录较 Coaton 早期调查新增 6 属 13 种，其中无甲白蚁属（<i>Anenteotermes</i>）系南部非洲首次记录；园内多数属归属取食群 II（39%）和白蚁科（<i>Termitidae</i>，75%）。",
+     "text_en": "According to the abstract of Lind and Davies (2019), an updated termite checklist for Kruger National Park, South Africa added six genera and 13 species to Coaton's original survey, including the first southern African record of <i>Anenteotermes</i>; most genera belonged to Feeding Group II (39%) and <i>Termitidae</i> (75%).",
+     "text_es": "Según el resumen de Lind y Davies (2019), la lista actualizada de termitas del Parque Nacional Kruger, Sudáfrica, añadió seis géneros y 13 especies al inventario original de Coaton, incluido el primer registro de <i>Anenteotermes</i> en África austral; la mayoría de los géneros perteneció al grupo trófico II (39 %) y a <i>Termitidae</i> (75 %).",
+     "src": [
+      "S1695"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0074",
    "citation": "Sands, W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology, Supplement 18: 1–244.",
    "url": "https://doi.org/10.5962/p.192782"
+  },
+  {
+   "id": "S1695",
+   "citation": "Lind, B. M. & Davies, A. B. 2019. A checklist of the termites of Kruger National Park, South Africa. Koedoe 61(1): a1531.",
+   "url": "https://doi.org/10.4102/koedoe.v61i1.1531"
   }
  ]
 }

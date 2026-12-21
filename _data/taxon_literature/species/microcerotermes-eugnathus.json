@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "植物提取物、毒死蜱与生物制剂的杀白蚁活性比较",
+   "heading_en": "Anti-termitic activity of plant extracts, chlorpyrifos, and Protecto",
+   "heading_es": "Actividad antitermítica de extractos vegetales, clorpirifos y Protecto",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Salem 等（2020）研究，对比 3 种植物提取物与商品杀虫剂对埃及白蚁科（Termitidae）真颚锯白蚁（<i>Microcerotermes eugnathus</i>）的毒力显示：牛至（<i>Origanum vulgare</i>）提取物（LC<sub>50</sub> = 770.67 mg/L）活性最高，穗薰衣草（<i>Lavandula latifolia</i>）提取物次之（LC<sub>50</sub> = 1,086.39 mg/L），丁香（<i>Syzygium aromaticum</i>）提取物无显著活性（LC<sub>50</sub> &gt; 2,000 mg/L）；相比之下，商品毒死蜱（Dursban）对兵蚁的 LC<sub>50</sub> 为 84.09 mg/L，苏云金芽孢杆菌库斯塔克亚种制剂（Protecto）对工蚁的 LC<sub>50</sub> 为 269.98 mg/L。",
+     "text_en": "According to the abstract of Salem et al. (2020), evaluating three plant extracts alongside commercial products against <i>Microcerotermes eugnathus</i> (Termitidae) in Egypt showed <i>Origanum vulgare</i> extract was most active (LC<sub>50</sub> = 770.67 mg/L), followed by <i>Lavandula latifolia</i> (LC<sub>50</sub> = 1,086.39 mg/L), while <i>Syzygium aromaticum</i> showed no significant activity (LC<sub>50</sub> &gt; 2,000 mg/L); commercial Dursban (chlorpyrifos) and Protecto (<i>Bacillus thuringiensis</i> var. <i>kurstaki</i>) yielded LC<sub>50</sub> values of 84.09 mg/L (soldiers) and 269.98 mg/L (workers), respectively.",
+     "text_es": "Según el resumen de Salem et al. (2020), al comparar tres extractos vegetales con productos comerciales frente a <i>Microcerotermes eugnathus</i> (Termitidae) en Egipto, el extracto de <i>Origanum vulgare</i> fue el más activo (LC<sub>50</sub> = 770.67 mg/L), seguido de <i>Lavandula latifolia</i> (LC<sub>50</sub> = 1,086.39 mg/L), mientras que <i>Syzygium aromaticum</i> no mostró actividad significativa (LC<sub>50</sub> &gt; 2,000 mg/L); los comerciales Dursban (clorpirifos) y Protecto (<i>Bacillus thuringiensis</i> var. <i>kurstaki</i>) presentaron LC<sub>50</sub> de 84.09 mg/L (soldados) y 269.98 mg/L (obreros), respectivamente.",
+     "src": [
+      "S1573"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1573",
+   "citation": "Salem, M. Z. M., Ali, M. F., Mansour, M. M. A., Ali, H. M., Abdel Moneim, E. M. & Abdel-Megeed, A. 2020. Anti-Termitic Activity of Three Plant Extracts, Chlorpyrifos, and a Bioagent Compound (Protecto) against Termite Microcerotermes eugnathus Silvestri (Blattodea: Termitidae) in Egypt. Insects.",
+   "url": "https://doi.org/10.3390/insects11110756"
+  }
+ ]
+}

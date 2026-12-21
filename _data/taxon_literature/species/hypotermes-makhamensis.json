@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "菌圃腔壁上的客居甲虫",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "共生真菌在木质素降解与营养供给中的分化作用",
+   "heading_en": "Differential role of symbiotic fungi in nutrition",
+   "heading_es": "Papel diferencial de los hongos simbióticos en la nutrición",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Hyodo 等（2003）研究，对不同培菌白蚁菌圃化学组成、工蚁肠道几丁质酶活性及 δ¹³C 稳定同位素的测定表明，在大白蚁属（<i>Macrotermes</i>）中共生真菌主要负责降解木质素以助白蚁利用纤维素；而在土白蚁属（<i>Odontotermes</i>）、玛堪地白蚁（<i>Hypotermes makhamensis</i>）、巴基斯坦钩白蚁（<i>Ancistrotermes pakistanicus</i>）及好斗伪刺白蚁（<i>Pseudacanthotermes militaris</i>）中共生真菌主要作为直接食源。",
+     "text_en": "According to the abstract of Hyodo et al. (2003), analyses of fungus-comb chemistry, worker gut chitinolytic activity, and δ¹³C values across fungus-growing termites showed that symbiotic fungi primarily degrade lignin to aid cellulose utilization in <i>Macrotermes</i> spp., whereas they serve mainly as a direct food source in <i>Odontotermes</i> spp., <i>Hypotermes makhamensis</i>, <i>Ancistrotermes pakistanicus</i>, and <i>Pseudacanthotermes militaris</i>.",
+     "text_es": "Según el resumen de Hyodo et al. (2003), los análisis de composición de huertos, actividad quitinolítica intestinal y valores δ¹³C indicaron que los hongos simbióticos degradan principalmente lignina en <i>Macrotermes</i> spp., mientras actúan sobre todo como fuente directa de alimento en <i>Odontotermes</i> spp., <i>Hypotermes makhamensis</i>, <i>Ancistrotermes pakistanicus</i> y <i>Pseudacanthotermes militaris</i>.",
+     "src": [
+      "S1592"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0354",
    "citation": "Maruyama, M. 2012. Termitotrox cupido sp. n. (Coleoptera, Scarabaeidae), a new termitophilous scarab species from the Indo-Chinese subregion, associated with Hypotermes termites. ZooKeys.",
    "url": "https://doi.org/10.3897/zookeys.254.4285"
+  },
+  {
+   "id": "S1592",
+   "citation": "Hyodo, F., Tayasu, I., Inoue, T., Azuma, J.-I., Kudo, T. & Abe, T. 2003. Differential role of symbiotic fungi in lignin degradation and food provision for fungus-growing termites (Macrotermitinae: Isoptera). Functional Ecology.",
+   "url": "https://doi.org/10.1046/j.1365-2435.2003.00718.x"
   }
  ]
 }

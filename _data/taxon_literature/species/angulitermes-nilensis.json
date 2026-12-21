@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "分类描述与分布",
+   "heading_en": "Taxonomic description and distribution",
+   "heading_es": "Descripción taxonómica y distribución",
+   "paragraphs": [
+    {
+     "text": "据摘要，Harris（1962）基于有翅成虫和兵蚁品级描述了采自苏丹和厄立特里亚的尼罗角白蚁（<i>Angulitermes nilensis</i>），同时将此前仅知于阿克拉模式系列的 <i>Angulitermes truncatus</i> 记录至西非与东非多地并补充描述其有翅成虫与兵蚁，另提及南部非洲 3 个已知种及角白蚁属（<i>Angulitermes</i>）在印度次大陆的分布。",
+     "text_en": "According to the abstract of Harris (1962), <i>Angulitermes nilensis</i> was described from both alate and soldier castes from Sudan and Eritrea. In the same revision, <i>Angulitermes truncatus</i>—previously known only from the type series from Accra—was recorded from multiple localities in West and East Africa with additional descriptions of alates and soldiers, alongside notes on three southern African species and the genus's occurrence in the Indian subcontinent.",
+     "text_es": "Según el resumen de Harris (1962), se describió <i>Angulitermes nilensis</i> a partir de las castas de alados y soldados procedentes de Sudán y Eritrea. En la misma revisión, <i>Angulitermes truncatus</i> —conocida antes solo de la serie tipo de Acra— se registró en varias localidades de África occidental y oriental con descripciones adicionales de alados y soldados, mencionándose además tres especies de África austral y la presencia del género en el subcontinente indio.",
+     "src": [
+      "S1726"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1726",
+   "citation": "Harris, W. V. 1962. Termites of the genus Angulitermes in Africa (Isoptera, Termitidae). Annals and Magazine of Natural History.",
+   "url": "https://doi.org/10.1080/00222936208651250"
+  }
+ ]
+}

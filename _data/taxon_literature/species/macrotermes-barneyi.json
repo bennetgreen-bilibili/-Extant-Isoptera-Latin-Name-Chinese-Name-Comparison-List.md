@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "β-葡萄糖苷酶活性",
@@ -122,6 +122,81 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "后肠共生细菌新种分离",
+   "heading_en": "Novel hindgut bacterial isolate",
+   "heading_es": "Nueva bacteria aislada del intestino posterior",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Yang 等（2014）研究，从培菌白蚁黄翅大白蚁（<i>Macrotermes barneyi</i>）后肠分离出革兰氏阴性、兼性厌氧、不运动球杆状至短杆状细菌新种 <i>Dysgonomonas macrotermitis</i>（模式菌株 Dys-CH1T）。其最适生长 pH 为 7.2–7.6，最适培养温度为 35–37 ℃；16S rRNA 基因序列与近缘模式菌株相似度为 94.6% 与 90.9%。",
+     "text_en": "According to the abstract of Yang et al. (2014), the novel Gram-negative, facultatively anaerobic, non-motile bacterium <i>Dysgonomonas macrotermitis</i> (type strain Dys-CH1T) was isolated from the hindgut of the fungus-growing termite <i>Macrotermes barneyi</i>. Its optimal growth conditions are pH 7.2–7.6 and 35–37 °C, with 16S rRNA gene similarities of 94.6% and 90.9% to its closest recognized congeners.",
+     "text_es": "Según el resumen de Yang et al. (2014), se aisló la nueva especie bacteriana gramnegativa, anaerobia facultativa e inmóvil <i>Dysgonomonas macrotermitis</i> (cepa tipo Dys-CH1T) del intestino posterior de <i>Macrotermes barneyi</i>. Su pH y temperatura óptimos son 7,2–7,6 y 35–37 °C, con similitudes de 16S rRNA del 94,6 % y 90,9 % respecto a sus parientes más cercanos.",
+     "src": [
+      "S1066"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道链霉菌产生的多烯类抗真菌物质",
+   "heading_en": "Polyene-producing gut Streptomyces against Xylaria",
+   "heading_es": "Streptomyces intestinales productores de polienos contra Xylaria",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Li 等（2021）研究，从黄翅大白蚁（<i>Macrotermes barneyi</i>）肠道分离出 44 株对菌圃拮抗真菌炭角菌具有中至强抑制活性的放线菌；10 株强活性链霉菌代谢物中检出四烯、五烯和七烯类多烯，基因敲除实验证实四烯和七烯对抑制炭角菌及绿僵菌属（<i>Metarhizium</i>）物种 <i>Metarhizium anisopliae</i> 起关键作用。",
+     "text_en": "According to the abstract of Li et al. (2021), 44 actinomycete isolates from the gut of <i>Macrotermes barneyi</i> inhibited the fungus-garden competitor <i>Xylaria</i> sp.; HPLC revealed tetraene, pentene, and heptaene polyenes in 10 potent <i>Streptomyces</i> strains, and gene-disruption assays confirmed that tetraene and heptaene contribute significantly to inhibition of <i>Xylaria</i> sp. and <i>Metarhizium anisopliae</i>.",
+     "text_es": "Según el resumen de Li et al. (2021), 44 aislamientos de actinomicetos del intestino de <i>Macrotermes barneyi</i> inhibieron al hongo competidor <i>Xylaria</i> sp.; el análisis HPLC detectó polienos (tetraeno, penteno y heptaeno) en 10 cepas potentes de <i>Streptomyces</i>, y la disrupción génica confirmó la contribución de tetraenos y heptaenos frente a <i>Xylaria</i> sp. y <i>Metarhizium anisopliae</i>.",
+     "src": [
+      "S1141"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化道簇虫原生动物首次记录",
+   "heading_en": "First record of gregarine protists in the gut",
+   "heading_es": "Primer registro de protistas gregarinos en el intestino",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zhang 等（2021）研究，在无鞭毛原生生物共生的亚洲培菌白蚁黄翅大白蚁（<i>Macrotermes barneyi</i>）消化道内首次报道了寄生性簇虫（顶复门 Apicomplexa）配子体与联体形态。SSU rDNA 序列分析显示其与蜚蠊簇虫（<i>Gregarina blattarum</i>）相似度最高（90.10%），可能代表一个新种。",
+     "text_en": "According to the abstract of Zhang et al. (2021), parasitic gregarine protists (Apicomplexa) were reported for the first time in the digestive tract of the Asian fungus-growing termite <i>Macrotermes barneyi</i> (which lacks flagellated gut protists). SSU rDNA analysis showed the highest sequence identity (90.10%) to cockroach-associated <i>Gregarina blattarum</i>, suggesting a potentially novel species.",
+     "text_es": "Según el resumen de Zhang et al. (2021), se registró por primera vez la presencia de protistas gregarinos parásitos (Apicomplexa) en el tracto digestivo de <i>Macrotermes barneyi</i>. El análisis de SSU rDNA mostró una identidad máxima del 90,10 % con <i>Gregarina blattarum</i>, sugiriendo una posible nueva especie.",
+     "src": [
+      "S1188"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巢群繁殖制度与菌圃养分及微生物",
+   "heading_en": "Colony breeding system, fungus garden nutrients, and microbiome",
+   "heading_es": "Sistema reproductivo de la colonia, nutrientes y microbioma de la cámara fúngica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zhou 等（2025）研究，对单蚁后型与多蚁后型黄翅大白蚁（<i>Macrotermes barneyi</i>）巢群的分析表明，菌圃是巢内养分最富集的区域，含水量、有机质以及氮、硫、钾、硅、硼含量较高；单蚁后型巢群的菌圃中部分养分浓度高于多蚁后型巢群，且两类巢群的微生物多样性、群落组成及部分微生物功能活性存在差异。",
+     "text_en": "According to the abstract of Zhou et al. (2025), analyses of monogyne and polygyne colonies of <i>Macrotermes barneyi</i> showed that the fungus garden was the most nutrient-rich nest region, containing higher moisture, organic matter, nitrogen, sulfur, potassium, silicon, and boron; fungus gardens in monogynous colonies had higher concentrations of certain nutrients than those in polygynous colonies, and microbial diversity, community composition, and some microbial functions differed between colony types.",
+     "text_es": "Según el resumen de Zhou et al. (2025), el análisis de colonias monóginas y políginas de <i>Macrotermes barneyi</i> mostró que la cámara fúngica es la parte más rica en nutrientes del nido, con mayores niveles de humedad, materia orgánica, nitrógeno, azufre, potasio, silicio y boro; las cámaras fúngicas de colonias monóginas presentaron concentraciones más altas de ciertos nutrientes que las de colonias políginas, y la diversidad, composición y algunas funciones microbianas variaron entre tipos de colonia.",
+     "src": [
+      "S1220"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "共生系统中的木质素修饰与酶活分布",
+   "heading_en": "Lignin disruption and ligninolytic enzyme activity",
+   "heading_es": "Alteración de lignina y actividad ligninolítica en el sistema simbiótico",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ahmad 等（2026）研究，对黄翅大白蚁（<i>Macrotermes barneyi</i>）肠道和菌圃的木质素分析与酶活测定表明，幼龄工蚁虽启动了部分木质素修饰但基本保留对羟基苯基（H）、愈创木基（G）和紫丁香基（S）单体完整，绝大多数木质素衍生化合物随后转移至新鲜菌圃并在成熟及较老菌圃中继续深度降解。",
+     "text_en": "According to the abstract of Ahmad et al. (2026), analytical chemistry and ligninolytic enzyme assays across guts and fungus combs of <i>Macrotermes barneyi</i> showed that young workers initiate limited lignin modification while largely leaving H, G, and S monomers intact; most lignin-derived compounds transfer to fresh comb, where the bulk of lignin modification proceeds through mature and older comb regions.",
+     "text_es": "Según el resumen de Ahmad et al. (2026), los análisis químicos y ensayos de enzimas ligninolíticas en intestinos y huertos de hongos de <i>Macrotermes barneyi</i> indicaron que las obreras jóvenes inician una modificación parcial conservando intactos los monómeros H, G y S; la mayoría de los compuestos derivados de lignina pasan al huerto fresco y se degradan principalmente en las zonas maduras y antiguas.",
+     "src": [
+      "S1333"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -133,6 +208,31 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1066",
+   "citation": "Yang, Y. J., Zhang, N., Ji, S. Q., Lan, X., Zhang, K. D., Shen, Y. L., Li, F. L., & Ni, J. F. 2014. Dysgonomonas macrotermitis sp. nov., isolated from the hindgut of a fungus-growing termite. International Journal of Systematic and Evolutionary Microbiology.",
+   "url": "https://doi.org/10.1099/ijs.0.061739-0"
+  },
+  {
+   "id": "S1141",
+   "citation": "Li, J., Sang, M.-L., Jiang, Y.-T., Wei, J.-H., Shen, Y.-L., Huang, Q.-H., Li, Y.-Y. & Ni, J.-F. 2021. Polyene-Producing Streptomyces spp. From the Fungus-Growing Termite Macrotermes barneyi Exhibit High Inhibitory Activity Against the Antagonistic Fungus Xylaria. Frontiers in Microbiology.",
+   "url": "https://doi.org/10.3389/fmicb.2021.649962"
+  },
+  {
+   "id": "S1188",
+   "citation": "Zhang, S., Lin, Z., Huang, Q., Shen, Y., & Ni, J. 2021. First record of gregarine protists (Apicomplexa: Sporozoa) in Asian fungus-growing termite Macrotermes barneyi (Blattaria: Termitidae). Scientific Reports.",
+   "url": "https://doi.org/10.1038/s41598-020-79671-7"
+  },
+  {
+   "id": "S1220",
+   "citation": "Zhou, J., Qin, W., Zeng, Y., Huang, X., Yuan, J., Yin, Y., Xu, P. & Fan, X. 2025. Effects of Colony Breeding System and Nest Architecture on Soil Microbiome and Fertility in the Fungus-Growing Termite Macrotermes barneyi Light. Insects 16(5): 470.",
+   "url": "https://doi.org/10.3390/insects16050470"
+  },
+  {
+   "id": "S1333",
+   "citation": "Ahmad, F., Hu, J., Nawaz, M. Z., Dar, M. A., Nasser, R., Haider, S. Z., Haq, W. U. & Sun, J. 2026. Lignin disruption and ligninolytic enzyme activity in the symbiotic system of the Macrotermes barneyi termite. Insect Science.",
+   "url": "https://doi.org/10.1111/1744-7917.70026"
   }
  ],
  "originals": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "芒草食性适应与整合组学研究（据摘要）",
+   "heading_en": "Integrative omics of gut adaptation to Miscanthus diet (from abstract)",
+   "heading_es": "Análisis ómico integrativo de la adaptación intestinal a Miscanthus (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Calusinska 等（2020）研究，对利颚白蚁属（<i>Cortaritermes</i>）适应芒草（<i>Miscanthus</i>）食性的整合组学与酶学分析显示，肠道纤维杆菌门与螺旋体门来源的碳水化合物活性酶表达谱发生改变，转向利用芒草木质纤维素中的纤维素和阿拉伯木聚糖；重建微生物基因组与近缘已知物种的较低相似度支持宿主与肠道菌群的紧密系统发育关联。",
+     "text_en": "According to the abstract of Calusinska et al. (2020), integrative omics and enzymatic characterization of <i>Cortaritermes</i> adapted to a <i>Miscanthus</i> diet showed shifts in gut Fibrobacteres and Spirochaetae gene expression toward cellulose and arabinoxylan utilization, while low genomic identity to close relatives supported strong host–microbiome phylogenetic association.",
+     "text_es": "Según el resumen de Calusinska et al. (2020), el análisis ómico integrativo y enzimático de <i>Cortaritermes</i> adaptada a una dieta de <i>Miscanthus</i> mostró cambios de expresión en Fibrobacteres y Spirochaetae intestinales hacia el uso de celulosa y arabinoxilano, mientras que la baja identidad genómica con parientes cercanos respaldó una estrecha asociación filogenética hospedador–microbioma.",
+     "src": [
+      "S1053"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0732",
    "citation": "Fontes, L. R. 1998. Novos aditamentos ao \"Catálogo dos Isoptera do Novo Mundo\", e uma filogenia para os gêneros neotropicais de Nasutitermitinae. In: Fontes, L. R. & Berti Filho, E. (Eds.), Cupins: O desafio do conhecimento. Piracicaba: FEALQ, pp. 309–412.",
    "url": "https://archive.org/details/Termites1998CatalogPhylogeny"
+  },
+  {
+   "id": "S1053",
+   "citation": "Calusinska, M., Marynowska, M., Bertucci, M., Untereiner, B., Klimek, D., Goux, X., Sillam-Dussès, D. & Gawron, P. 2020. Integrative omics analysis of the termite gut system adaptation to Miscanthus diet identifies lignocellulose degradation enzymes. Communications Biology.",
+   "url": "https://doi.org/10.1038/s42003-020-1004-3"
   }
  ]
 }

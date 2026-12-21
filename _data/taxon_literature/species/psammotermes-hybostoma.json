@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "品级体系与干旱适应",
@@ -164,6 +164,97 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道纤维素降解细菌的分离与酶活性",
+   "heading_en": "Isolation and enzymatic activity of gut cellulolytic bacteria",
+   "heading_es": "Aislamiento y actividad enzimática de bacterias celulolíticas intestinales",
+   "paragraphs": [
+    {
+     "text": "根据 Ali 等（2019）研究（原文将种加词拼作 <i>Psammotermes hypostoma</i> Desneux，对应本站正名弯嘴沙白蚁 <i>Psammotermes hybostoma</i> Desneux, 1902；原文当时置于广义鼻白蚁科 <i>Rhinotermitidae</i>，本站现按 2024 年修订置于沙白蚁科 <i>Psammotermitidae</i>），作者于 2017 年 2 月在埃及法尤姆省（Fayoum Governorate）Al-Haraga 村用纤维素诱饵阱采集该种，从 100 头工蚁的肠道中以羧甲基纤维素（CMC）为唯一碳源分离出 33 株细菌。刚果红透明圈测定与 16S rRNA 测序筛选出 5 株具显著内切葡聚糖酶（CMCase）活性的需氧菌株：<i>Stenotrophomonas maltophilia</i> AFC3（MG991565，2.28 ± 0.1 U/mL，透明圈 31 mm）、<i>Lysinibacillus macrolides</i> AFC4（MG991564，1.93 ± 0.1 U/mL，25 mm）、<i>Paenibacillus lactis</i> AFC1（MG991563，1.47 ± 0.1 U/mL，22 mm）、<i>Bacillus cereus</i> AFC5（MG991567，0.23 ± 0.1 U/mL，11 mm）与 <i>Lysinibacillus fusiformis</i> AFC2（MG991566，0.22 ± 0.1 U/mL，10 mm）。",
+     "text_en": "According to Ali et al. (2019) (who spelled the epithet <i>Psammotermes hypostoma</i> Desneux, matching <i>Psammotermes hybostoma</i> Desneux, 1902 on this site, and placed it in Rhinotermitidae sensu lato; this site now places it in Psammotermitidae following the 2024 revision), workers were collected in February 2017 using cellulose traps in Al-Haraga village, Fayoum Governorate, Egypt. From the guts of 100 workers, 33 bacterial isolates were obtained on carboxymethylcellulose (CMC) medium; Congo red clear-zone assays and 16S rRNA sequencing identified five aerobic isolates with significant endoglucanase (CMCase) activity: <i>Stenotrophomonas maltophilia</i> AFC3 (MG991565, 2.28 ± 0.1 U/mL, 31 mm zone), <i>Lysinibacillus macrolides</i> AFC4 (MG991564, 1.93 ± 0.1 U/mL, 25 mm), <i>Paenibacillus lactis</i> AFC1 (MG991563, 1.47 ± 0.1 U/mL, 22 mm), <i>Bacillus cereus</i> AFC5 (MG991567, 0.23 ± 0.1 U/mL, 11 mm), and <i>Lysinibacillus fusiformis</i> AFC2 (MG991566, 0.22 ± 0.1 U/mL, 10 mm).",
+     "text_es": "Según Ali et al. (2019) (quienes escribieron el epíteto como <i>Psammotermes hypostoma</i> Desneux, correspondiente a <i>Psammotermes hybostoma</i> Desneux, 1902 en este sitio, y la ubicaron en Rhinotermitidae sensu lato; actualmente en Psammotermitidae tras la revisión de 2024), las obreras se recolectaron en febrero de 2017 mediante trampas de celulosa en la aldea de Al-Haraga, gobernación de Fayún, Egipto. Del intestino de 100 obreras se obtuvieron 33 aislados bacterianos en medio con carboximetilcelulosa (CMC); los ensayos de halo con rojo Congo y la secuenciación del ARNr 16S identificaron cinco cepas aerobias con actividad endoglucanasa (CMCase) destacada: <i>Stenotrophomonas maltophilia</i> AFC3 (MG991565, 2,28 ± 0,1 U/mL, halo de 31 mm), <i>Lysinibacillus macrolides</i> AFC4 (MG991564, 1,93 ± 0,1 U/mL, 25 mm), <i>Paenibacillus lactis</i> AFC1 (MG991563, 1,47 ± 0,1 U/mL, 22 mm), <i>Bacillus cereus</i> AFC5 (MG991567, 0,23 ± 0,1 U/mL, 11 mm) y <i>Lysinibacillus fusiformis</i> AFC2 (MG991566, 0,22 ± 0,1 U/mL, 10 mm).",
+     "src": [
+      "S0153"
+     ]
+    },
+    {
+     "text": "根据 Ali 等（2019）研究，上述 5 株需氧纤维素降解菌除参与纤维素消化外，还能消耗肠道内的氧气以维持专性厌氧共生鞭毛虫所需的厌氧微环境；其中降解效率最高的 3 株已保藏于 SCUF（AFC1 = SCUF01200，AFC3 = SCUF01201，AFC4 = SCUF01202）。该研究同时记录弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）在埃及上埃及、中埃及与新河谷省等地对建筑、家具、粮仓及作物等含纤维素材料造成严重危害。",
+     "text_en": "According to Ali et al. (2019), in addition to digesting cellulose, these five aerobic cellulolytic bacteria help consume oxygen and maintain anaerobic gut conditions required by obligatory anaerobic symbiotic flagellates. The three most efficient strains were deposited in SCUF (AFC1 = SCUF01200, AFC3 = SCUF01201, AFC4 = SCUF01202). The study also notes severe damage by <i>Psammotermes hybostoma</i> (spelled <i>Psammotermes hypostoma</i> in the paper) to buildings, furniture, grain silos, and crops across Upper Egypt, Central Egypt, and the New Valley Governorate.",
+     "text_es": "Según Ali et al. (2019), además de digerir celulosa, estas cinco bacterias celulolíticas aerobias ayudan a consumir oxígeno y a mantener condiciones anaerobias necesarias para los flagelados simbiontes anaerobios estrictos. Las tres cepas más eficientes se depositaron en SCUF (AFC1 = SCUF01200, AFC3 = SCUF01201, AFC4 = SCUF01202). El estudio documenta asimismo daños graves ocasionados por <i>Psammotermes hybostoma</i> (escrita <i>Psammotermes hypostoma</i> en el artículo) en edificios, muebles, silos de grano y cultivos en el Alto Egipto, Egipto Central y la gobernación de Nuevo Valle.",
+     "src": [
+      "S0153"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁额腺防御化学成分与地理变异",
+   "heading_en": "Soldier frontal gland chemistry and geographic variation",
+   "heading_es": "Química de la glándula frontal del soldado y variación geográfica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Krasulová 等（2012）研究，对埃及 5 个地点 9 个弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）巢群兵蚁额腺分泌物的气相色谱—质谱（GC-MS）分析共检出 30 种倍半萜烃及其含氧衍生物，部分巢群另检出酮、酯与二萜化合物。同巢内不同体型兵蚁的化学组成稳定一致，但不同巢群及地理种群之间存在显著的定量与定性差异。",
+     "text_en": "According to the abstract of Krasulová et al. (2012), GC-MS analysis of soldier frontal gland secretions from nine colonies of <i>Psammotermes hybostoma</i> across five localities in Egypt detected 30 sesquiterpene hydrocarbons or oxygenated derivatives, plus a ketone, ester, and diterpene in some colonies. Chemical profiles were stable across soldier size classes within a colony but varied markedly quantitatively and qualitatively among colonies and geographic localities.",
+     "text_es": "Según el resumen de Krasulová et al. (2012), el análisis GC-MS de la glándula frontal de soldados de nueve colonias de <i>Psammotermes hybostoma</i> en cinco localidades de Egipto detectó 30 hidrocarburos sesquiterpénicos o derivados oxigenados, además de una cetona, un éster y un diterpeno en algunas colonias. La composición fue estable entre tamaños dentro de una colonia, pero varió entre colonias y localidades.",
+     "src": [
+      "S1386"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "性信息素与循迹信息素的化学一致性",
+   "heading_en": "Shared identity of sex and trail pheromones",
+   "heading_es": "Identidad compartida de las feromonas sexual y de rastro",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Sillam-Dussès 等（2011）研究，弯嘴沙白蚁（<i>Psammotermes hybostoma</i>，原文置于广义鼻白蚁科，按 2024 年拆分沙白蚁属（<i>Psammotermes</i>）与原鼻白蚁属（<i>Prorhinotermes</i>）现置沙白蚁科、散白蚁属（<i>Reticulitermes</i>）现置异白蚁科）雌性有翅成虫背腺与腹腺释放的性信息素以及工蚁腹腺分泌的循迹信息素均为 (3Z,6Z,8E)-dodeca-3,6,8-trien-1-ol（dodecatrienol），与大多数原归广义鼻白蚁科的类群（如散白蚁属）一致，而不同于以二萜为主要循迹信息素的近缘原鼻白蚁属。",
+     "text_en": "According to the abstract of Sillam-Dussès et al. (2011), <i>Psammotermes hybostoma</i> (placed in broad Rhinotermitidae in 2011; following the 2024 split, <i>Psammotermes</i> and <i>Prorhinotermes</i> are in Psammotermitidae and <i>Reticulitermes</i> in Heterotermitidae) uses (3Z,6Z,8E)-dodeca-3,6,8-trien-1-ol both as the female sex pheromone (from tergal and sternal glands) and as the worker trail pheromone (from the sternal gland), matching <i>Reticulitermes</i> rather than the diterpene-based trail pheromone of closely related <i>Prorhinotermes</i>.",
+     "text_es": "Según el resumen de Sillam-Dussès et al. (2011), <i>Psammotermes hybostoma</i> (situada en Rhinotermitidae s.l. en 2011; tras la división de 2024, <i>Psammotermes</i> y <i>Prorhinotermes</i> pasan a Psammotermitidae y <i>Reticulitermes</i> a Heterotermitidae) emplea (3Z,6Z,8E)-dodeca-3,6,8-trien-1-ol tanto como feromona sexual femenina como feromona de rastro obrera, coincidiendo con <i>Reticulitermes</i> y no con el diterpeno de <i>Prorhinotermes</i>.",
+     "src": [
+      "S1391"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "植物乙醇提取物的毒杀与驱避活性",
+   "heading_en": "Toxicity and repellency of plant extracts",
+   "heading_es": "Toxicidad y repelencia de extractos vegetales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Asiry 等（2021）研究（当时将弯嘴沙白蚁置于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移至沙白蚁科 <i>Psammotermitidae</i>），评价 4 种植物乙醇提取物对弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）的活性发现，马缨丹（<i>Lantana camara</i>）和 <i>Rhazya stricta</i> 毒力较强，24 h 与 48 h LC50 分别为 177.5、131.5 mg/kg 与 199.8、140.3 mg/kg，且在 500 mg/kg 浓度下驱避率分别达 88.3% 与 81.67%。",
+     "text_en": "According to the abstract of Asiry et al. (2021), which placed <i>Psammotermes hybostoma</i> in the broad <i>Rhinotermitidae</i> (transferred to <i>Psammotermitidae</i> in 2024), ethanolic extracts of <i>Lantana camara</i> and <i>Rhazya stricta</i> exhibited the strongest toxicity against <i>Psammotermes hybostoma</i> with 24/48 h LC50 values of 177.5/131.5 and 199.8/140.3 mg/kg, respectively, and repellencies of 88.3% and 81.67% at 500 mg/kg.",
+     "text_es": "Según el resumen de Asiry et al. (2021), que situaron a <i>Psammotermes hybostoma</i> en <i>Rhinotermitidae</i> en sentido amplio (transferido a <i>Psammotermitidae</i> en 2024), los extractos etanólicos de <i>Lantana camara</i> y <i>Rhazya stricta</i> mostraron la mayor toxicidad con CL50 a 24/48 h de 177,5/131,5 y 199,8/140,3 mg/kg, respectivamente, y repelencias del 88,3 % y 81,67 % a 500 mg/kg.",
+     "src": [
+      "S1710"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "物理防护与品级组成",
+   "heading_en": "Physical barriers and caste composition",
+   "heading_es": "Barreras físicas y composición de castas",
+   "paragraphs": [
+    {
+     "text": "据摘要，Ahmed（2012）在 2009–2011 年连续三年测试了 4 种地基混凝土板（仅砂层、碎砾石、人工搅拌碎花岗岩和机械搅拌碎花岗岩）阻隔弯嘴沙白蚁（<i>Psammotermes hybostoma</i>，原文置于广义鼻白蚁科 Rhinotermitidae，按 2024 年分类拆分，沙白蚁属 <i>Psammotermes</i> 现置于沙白蚁科 Psammotermitidae）侵蚀木板的效果。机械搅拌碎花岗岩板实现 100% 阻隔，人工搅拌板具高抗性，碎砾石板抗性有限，仅砂层则无阻隔作用。",
+     "text_en": "According to the abstract of Ahmed (2012), a three-year study (2009–2011) evaluated four foundation concrete slab types—sand only, bush gravel, manually mixed crushed granite, and mechanically mixed crushed granite—against <i>Psammotermes hybostoma</i> (placed in Rhinotermitidae sensu lato; <i>Psammotermes</i> is now assigned to Psammotermitidae following the 2024 split). Mechanically mixed crushed granite achieved 100% prevention of penetration, manually mixed granite showed high resistance, bush gravel had limited resistance, and sand alone provided no resistance.",
+     "text_es": "Según el resumen de Ahmed (2012), un estudio de tres años (2009–2011) evaluó cuatro tipos de losas de cimentación —solo arena, grava gruesa, granito triturado mezclado manualmente y mezclado mecánicamente— frente a <i>Psammotermes hybostoma</i> (Rhinotermitidae sensu lato; actualmente <i>Psammotermes</i> pertenece a Psammotermitidae tras la división de 2024). El granito mezclado mecánicamente logró un 100 % de bloqueo, el manual mostró alta resistencia, la grava tuvo resistencia limitada y la arena sola no ofreció protección.",
+     "src": [
+      "S1872"
+     ]
+    },
+    {
+     "text": "据摘要，El-Sherif 等（2009）连续两年调查了埃及法尤姆省黏土区黄赭无刺白蚁（<i>Anacanthotermes ochraceus</i>，草白蚁科 Hodotermitidae）与伊斯梅利亚省沙土区弯嘴沙白蚁（<i>Psammotermes hybostoma</i>，原文置于广义鼻白蚁科 Rhinotermitidae，现置于沙白蚁科 Psammotermitidae）的品级组成。黄赭无刺白蚁（<i>Anacanthotermes ochraceus</i>）平均占比为幼虫 1.80%、工蚁 97.60%、兵蚁 0.20%、若虫 0.40%、有翅成虫 0.00%；弯嘴沙白蚁（<i>Psammotermes hybostoma</i>）分别为 1.28%、93.20%、4.81%、0.54% 与 0.17%，两者全年均以工蚁占绝对优势。",
+     "text_en": "According to the abstract of El-Sherif et al. (2009), a two-year Egyptian survey compared caste composition of <i>Anacanthotermes ochraceus</i> (Hodotermitidae, clay soil, El-Fayoum) and <i>Psammotermes hybostoma</i> (Rhinotermitidae sensu lato; now Psammotermitidae, sandy soil, Ismailia). Mean proportions for <i>Anacanthotermes ochraceus</i> were 1.80% larvae, 97.60% workers, 0.20% soldiers, 0.40% nymphs, and 0.00% alates; for <i>Psammotermes hybostoma</i>, 1.28%, 93.20%, 4.81%, 0.54%, and 0.17%, respectively.",
+     "text_es": "Según el resumen de El-Sherif et al. (2009), un estudio de dos años en Egipto comparó la composición de castas de <i>Anacanthotermes ochraceus</i> (Hodotermitidae, suelo arcilloso en El-Fayoum) y <i>Psammotermes hybostoma</i> (Rhinotermitidae sensu lato; actualmente Psammotermitidae, suelo arenoso en Ismailia). Las proporciones medias fueron 1,80 % larvas, 97,60 % obreras, 0,20 % soldados, 0,40 % ninfas y 0,00 % alados en la primera especie, frente a 1,28 %, 93,20 %, 4,81 %, 0,54 % y 0,17 % en la segunda.",
+     "src": [
+      "S1876"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -207,6 +298,36 @@
    "citation": "Silvestri, F. 1908. B. Archiptera (I.). Termitidae. Denkschriften der Medizinisch-Naturwissenschaftlichen Gesellschaft zu Jena 13: 69–82.",
    "doi": "10.5281/zenodo.16465618",
    "url": "https://zenodo.org/records/16465618"
+  },
+  {
+   "id": "S0153",
+   "citation": "Ali, H. R. K.; Hemeda, N. F.; Abdelaliem, Y. F. 2019. Symbiotic cellulolytic bacteria from the gut of the subterranean termite Psammotermes hypostoma Desneux and their role in cellulose digestion. AMB Express 9: 111.",
+   "url": "https://doi.org/10.1186/s13568-019-0830-5"
+  },
+  {
+   "id": "S1386",
+   "citation": "Krasulová, J., Hanus, R., Kutalová, K., Šobotník, J., Sillam-Dussès, D., Tichý, M., & Valterová, I. 2012. Chemistry and anatomy of the frontal gland in soldiers of the sand termite Psammotermes hybostoma. Journal of Chemical Ecology.",
+   "url": "https://doi.org/10.1007/s10886-012-0123-9"
+  },
+  {
+   "id": "S1391",
+   "citation": "Sillam-Dussès, D., Hanus, R., Abd El-Latif, A. O., Jiroš, P., Krasulová, J., Kalinová, B., Valterová, I. & Šobotník, J. 2011. Sex pheromone and trail pheromone of the sand termite Psammotermes hybostoma. Journal of Chemical Ecology.",
+   "url": "https://doi.org/10.1007/s10886-011-9910-y"
+  },
+  {
+   "id": "S1710",
+   "citation": "Asiry, K. A., Al-Nasser, A. S. & Abohassan, R. A. A. 2021. Repellent and toxic effects of some plant extracts on subterranean termite Psammotermes hybostoma (Isoptera: Rhinotermitidae). International Journal of Agriculture and Biology 27(1).",
+   "url": "https://doi.org/10.17957/ijab/15.1905"
+  },
+  {
+   "id": "S1872",
+   "citation": "Ahmed, H. M. 2012. Effects of foundation concrete slabs in preventing attack of subterranean termite Psammotermes hybostoma (Desneux) (Isoptera: Rhinotermitidae) to wooden boards. Egyptian Journal of Agricultural Research.",
+   "url": "https://doi.org/10.21608/ejar.2012.163502"
+  },
+  {
+   "id": "S1876",
+   "citation": "El-Sherif, S. I., El-Sebay, Y., & El-Latif, N. A. A. 2009. Caste composition of two subterranean termite species, Anacanthotermes ochraceus (Burmeister) (Isoptera: Hodotermitidae) and Psammotermes hybostoma (Desneux) (Isoptera: Rhinotermitidae). Fayoum Journal of Agricultural Research and Development.",
+   "url": "https://doi.org/10.21608/fjard.2009.197079"
   }
  ],
  "originals": []

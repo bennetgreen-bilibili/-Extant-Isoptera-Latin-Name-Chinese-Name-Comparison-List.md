@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "1972 年非洲无兵蚁白蚁修订",
@@ -85,6 +85,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "无兵蚁与具兵蚁巢群的生活史投入比例（据摘要）",
+   "heading_en": "Scaling of colony investment in growth, reproduction, and defense (from abstract)",
+   "heading_es": "Escalamiento de la inversión colonial en crecimiento, reproducción y defensa (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Pequeno 与 Franklin（2018）研究，对比亚马孙 3 种常见白蚁——巴西新扭白蚁（<i>Neocapritermes braziliensis</i>）、细唇厚唇白蚁（<i>Labiotermes labralis</i>）以及无兵蚁的班克斯解甲白蚁（<i>Anoplotermes banksi</i>，解甲白蚁属 <i>Anoplotermes</i>）——随工蚁数量增长在未成熟个体、有翅成虫与兵蚁上的投入关系。结果显示，3 种白蚁的未成熟个体数量均呈等速增长；各规模巢群产生有翅成虫的概率相近；兵蚁数量在巴西新扭白蚁中呈等速增长而在细唇厚唇白蚁中呈负异速增长；班克斯解甲白蚁单头工蚁对应的未成熟个体数及最大有翅成虫数均高于另外两种，提示兵蚁缺失可能提高了其相对生长与潜在繁殖投入。",
+     "text_en": "According to the abstract of Pequeno and Franklin (2018), colony allocation to immatures, alates, and soldiers relative to worker number was compared in three Amazonian species: <i>Neocapritermes braziliensis</i>, <i>Labiotermes labralis</i>, and the soldierless <i>Anoplotermes banksi</i>. Immature numbers scaled isometrically in all three species, and colonies of all sizes showed similar likelihood of producing alates. Soldier scaling ranged from isometric in <i>Neocapritermes braziliensis</i> to negatively allometric in <i>Labiotermes labralis</i>. <i>Anoplotermes banksi</i> had more immatures and higher maximum alate numbers per worker than the other two species, suggesting soldier loss may allow greater relative investment in growth and possibly reproduction.",
+     "text_es": "Según el resumen de Pequeno y Franklin (2018), se analizó la asignación colonial a inmaduros, alados y soldados en función del número de obreras en tres especies amazónicas: <i>Neocapritermes braziliensis</i>, <i>Labiotermes labralis</i> y la especie sin soldados <i>Anoplotermes banksi</i>. El número de inmaduros escaló de manera isométrica en las tres y no hubo un umbral claro de tamaño para producir alados. La proporción de soldados fue isométrica en <i>Neocapritermes braziliensis</i> y alométrica negativa en <i>Labiotermes labralis</i>; <i>Anoplotermes banksi</i> presentó más inmaduros y un mayor máximo de alados por obrera, sugiriendo que la pérdida de soldados permite mayor inversión relativa en crecimiento y reproducción.",
+     "src": [
+      "S1772"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁攻击行为",
+   "heading_en": "Worker agonistic behavior",
+   "heading_es": "Comportamiento agonístico de las obreras",
+   "paragraphs": [
+    {
+     "text": "据摘要，Espíndola 等（2000）通过室内配对试验比较了阿根廷科连特斯省 5 种白蚁工蚁的攻防与攻击行为：象白蚁亚科（Nasutitermitinae）的 <i>Nasutitermes aquilinas</i>、具角象白蚁（<i>Nasutitermes corniger</i>）、<i>Nasutitermes fulviceps</i>，以及无兵蚁的尖白蚁亚科（Apicotermitinae）解甲白蚁属（<i>Anoplotermes</i>）的 <i>Anoplotermes cingulatus</i> 与灰白蚁属（<i>Grigiotermes</i>）的 <i>Grigiotermes bequaerti</i>。10 组种间配对均出现攻击行为，其中 7 组双方死亡率差异显著（α = 0.05）；两亚科工蚁行为相似，攻击强度因对手不同而异，尖白蚁亚科（Apicotermitinae）工蚁并未表现出更高的攻击性。",
+     "text_en": "According to the abstract of Espíndola et al. (2000), laboratory pairing bioassays examined agonistic behavior among workers of five termite species from Corrientes Province, Argentina: three Nasutitermitinae (<i>Nasutitermes aquilinas</i>, <i>Nasutitermes corniger</i>, and <i>Nasutitermes fulviceps</i>) and two soldierless Apicotermitinae (<i>Anoplotermes cingulatus</i> and <i>Grigiotermes bequaerti</i>). All ten interspecific pairings displayed aggression, with significant mortality differences between opponents in seven pairings (α = 0.05). Worker behavior was similar across both subfamilies, and Apicotermitinae workers did not exhibit greater aggressiveness.",
+     "text_es": "Según el resumen de Espíndola et al. (2000), bioensayos de emparejamiento evaluaron el comportamiento agonístico de obreras de cinco especies de Corrientes, Argentina: tres Nasutitermitinae (<i>Nasutitermes aquilinas</i>, <i>Nasutitermes corniger</i> y <i>Nasutitermes fulviceps</i>) y dos Apicotermitinae sin soldados (<i>Anoplotermes cingulatus</i> y <i>Grigiotermes bequaerti</i>). Los diez emparejamientos mostraron agresión, con diferencias significativas de mortalidad en siete (α = 0,05). El comportamiento fue similar en ambas subfamilias, sin mayor agresividad en las obreras de Apicotermitinae.",
+     "src": [
+      "S1881"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -116,6 +146,16 @@
    "id": "S0560",
    "citation": "Snyder, T. E. 1924. Descriptions of new species and hitherto unknown castes of termites from America and Hawaii. Proceedings of the United States National Museum 64(6): 1–40.",
    "url": "https://zenodo.org/api/records/13447157"
+  },
+  {
+   "id": "S1772",
+   "citation": "Pequeno, P. A. C. L. & Franklin, E. 2018. The scaling of growth, reproduction and defense in colonies of Amazonian Termites. Sociobiology 65(1).",
+   "url": "https://doi.org/10.13102/sociobiology.v65i1.1786"
+  },
+  {
+   "id": "S1881",
+   "citation": "Espíndola, V., Godoy, M. C., & Porcel, E. 2000. Comportamiento agonístico de especies de obreras de las subfamilias Nasutitermitinae y Apicotermitinae (Insecta: Isoptera, Termitidae). FACENA 16: 35–42.",
+   "url": "https://doi.org/10.30972/fac.1617745"
   }
  ],
  "originals": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属级记录",
@@ -45,6 +45,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "原始建立与兵蚁特征",
+   "heading_en": "Original establishment and soldier characters",
+   "heading_es": "Establecimiento original y caracteres del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Wasmann（1897）研究（当时作为白蚁属 <i>Termes</i> 下的新亚属建立），针刺白蚁属（<i>Spinitermes</i>）以亚马孙地区的 <i>Termes trispinosus</i> Bates 为模式种；其兵蚁头部前端具三叉状突起，上颚呈剪刀形且直，上唇呈长方形并在前端加宽微凹。",
+     "text_en": "According to Wasmann (1897) (originally proposed as a new subgenus of <i>Termes</i>), <i>Spinitermes</i> was established with the Amazonian <i>Termes trispinosus</i> Bates as its type species; its soldiers are diagnosed by a tridentate anterior head, straight scissor-like mandibles, and a long rectangular labrum widened and emarginate anteriorly.",
+     "text_es": "Según Wasmann (1897) (propuesto originalmente como nuevo subgénero de <i>Termes</i>), <i>Spinitermes</i> fue establecido con la especie amazónica <i>Termes trispinosus</i> Bates como especie tipo; sus soldados se caracterizan por una frente tridentada, mandíbulas rectas en forma de tijera y un labro largo y rectangular, ensanchado y escotado anteriormente.",
+     "src": [
+      "S0520"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -61,6 +76,11 @@
    "id": "S0729",
    "citation": "Ahmad, M. 1950. The phylogeny of termite genera based on imago-worker mandibles. Bulletin of the American Museum of Natural History, 95(2): 37–86.",
    "url": "https://archive.org/details/bulletin-american-museum-natural-history-95-041-086"
+  },
+  {
+   "id": "S0520",
+   "citation": "Wasmann, E. 1897. Termiten von Madagaskar und Ostafrika. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 21(1): 137–182.",
+   "url": "https://archive.org/details/biostor-184523"
   }
  ]
 }

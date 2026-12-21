@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "坦噶尼喀农田的巢室密度",
@@ -129,6 +129,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "尼日利亚玉米田密度与产量损失",
+   "heading_en": "Maize crop damage and abundance in Nigeria",
+   "heading_es": "Daños al maíz y abundancia en Nigeria",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wood 等（1980）研究，在尼日利亚莫夸地区的玉米田中，几乎所有白蚁危害均由小白蚁属（<i>Microtermes</i>）造成；其密度由开垦第 1 年的 877 头/m² 增至第 3 年的 2,997 头/m² 及长期耕作田（10–27 年）的约 4,000 头/m²，产量损失亦从 0.1%–3.0% 升至 3.9%–9.5%。",
+     "text_en": "According to the abstract of Wood et al. (1980), virtually all termite damage to maize at Mokwa, Nigeria was caused by <i>Microtermes</i>, whose abundance rose from 877/m² in year 1 of cultivation to 2,997/m² after 3 years and ~4,000/m² in long-cultivated fields (10–27 years), driving yield losses from 0.1–3.0% to 3.9–9.5%.",
+     "text_es": "Según el resumen de Wood et al. (1980), prácticamente todo el daño al maíz en Mokwa, Nigeria, fue causado por <i>Microtermes</i>, cuya abundancia aumentó de 877/m² el primer año a 2,997/m² a los 3 años y ~4,000/m² en parcelas de cultivo prolongado (10–27 años), con pérdidas de rendimiento del 0.1–3.0% al 3.9–9.5%.",
+     "src": [
+      "S1601"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "印度尼西亚茂物地下白蚁对社区木材饵料的偏好（据摘要）",
+   "heading_en": "Timber bait preference of subterranean termites in Bogor, Indonesia (from abstract)",
+   "heading_es": "Preferencia de madera para cebos por termitas subterráneas en Bogor, Indonesia (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Arinana 等（2022）研究，在印度尼西亚西爪哇茂物 IPB 大学林学与环境学院树木园按 ASTM D 1758-06 标准开展为期 1 至 6 个月的 7 种木材田间诱饵试验，共鉴定出小白蚁属（<i>Microtermes</i> sp.）、大白蚁属（<i>Macrotermes</i> sp.）、扭白蚁属（<i>Capritermes</i> sp.）及原文拼作 <i>Shedorhinotermes</i> sp.（疑为长鼻白蚁属 <i>Schedorhinotermes</i>）的 4 种白蚁。试验样地白蚁侵害频率达 93.1%，橡胶木（<i>Hevea brasiliensis</i>）平均失重率最高（65.8%），且最佳诱饵时间较短（最长 1 个月），是最具潜力的替代松木的诱饵木材。",
+     "text_en": "According to the abstract of Arinana et al. (2022), field baiting tests (1–6 months, ASTM D 1758-06) of seven community timber species at the IPB University Arboretum in Bogor, West Java, Indonesia recorded four termites: <i>Microtermes</i> sp., <i>Macrotermes</i> sp., <i>Capritermes</i> sp., and <i>Shedorhinotermes</i> sp. (sic in abstract, likely <i>Schedorhinotermes</i>). Overall termite attack frequency reached 93.1%, and rubberwood (<i>Hevea brasiliensis</i>) showed the highest average weight loss (65.8%) with a shorter optimal baiting period (up to one month).",
+     "text_es": "Según el resumen de Arinana et al. (2022), ensayos de campo (1–6 meses, ASTM D 1758-06) con siete maderas en Bogor, Java Occidental (Indonesia), identificaron cuatro termitas: <i>Microtermes</i> sp., <i>Macrotermes</i> sp., <i>Capritermes</i> sp. y <i>Shedorhinotermes</i> sp. (sic en el resumen, probablemente <i>Schedorhinotermes</i>). La frecuencia de ataque alcanzó el 93,1% y el caucho (<i>Hevea brasiliensis</i>) presentó la mayor pérdida media de peso (65,8%) en hasta un mes.",
+     "src": [
+      "S1619"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -160,6 +190,16 @@
    "id": "S0647",
    "citation": "Bacchus, S. 1997. Microtermes in East Africa (Isoptera: Termitidae: Macrotermitinae). Bulletin of the Natural History Museum, London (Entomology) 66(2): 123–171.",
    "url": "https://doi.org/10.5281/zenodo.16060443"
+  },
+  {
+   "id": "S1601",
+   "citation": "Wood, T. G., Johnson, R. A. & Ohiagu, C. E. 1980. Termite Damage and Crop Loss Studies in Nigeria — a Review of Termite (Isoptera) Damage to Maize and Estimation of Damage, Loss in Yield and Termite (Microtermes) Abundance at Mokwa. Tropical Pest Management.",
+   "url": "https://doi.org/10.1080/09670878009414406"
+  },
+  {
+   "id": "S1619",
+   "citation": "Arinana, A., Rahman, M. M., SILABAN, R. E., Himmi, S. K. & Nandika, D. 2022. Preference of Subterranean Termites among Community Timber Species in Bogor, Indonesia. Journal of the Korean Wood Science and Technology.",
+   "url": "https://doi.org/10.5658/wood.2022.50.6.458"
   }
  ],
  "originals": []

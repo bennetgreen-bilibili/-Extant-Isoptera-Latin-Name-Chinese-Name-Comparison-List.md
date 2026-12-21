@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "工蚁足部外分泌腺的首次报道",
@@ -208,6 +208,217 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "澳美七属的肠道微生物组与垂直遗传",
+   "heading_en": "Gut microbiomes and vertical inheritance across seven Australian and North American genera",
+   "heading_es": "Microbiomas intestinales y herencia vertical en siete géneros de Australia y Norteamérica",
+   "paragraphs": [
+    {
+     "text": "根据 Abdul Rahman 等（2015）研究，对采自澳大利亚与北美的 42 份白蚁科（Termitidae）样品（7 个属）进行的 SSU rRNA 扩增子焦磷酸测序表明，其全肠微生物组平均由 95.4% 细菌、4.5% 古菌与 0.1% 原生生物组成。与低等白蚁相比，高等白蚁肠道中螺旋体门（44.3%）、纤维杆菌门（5.7%）和酸杆菌门（2.0%）显著更丰富，而拟杆菌门（6.3%）显著较低；核心门类还包括厚壁菌门（24.0%）、变形菌门（5.5%）及浮霉菌门（4.3%）。系统发育分析表明，垂直遗传（经交哺或食粪代际传递）是塑造白蚁科（Termitidae）肠道微生物组的首要力量，而食性仅在多食性属内发挥次级作用，主要改变相对丰度而非群落成员。",
+     "text_en": "According to Abdul Rahman et al. (2015), SSU rRNA amplicon pyrosequencing of 42 Termitidae samples (seven genera) from Australia and North America recovered an average of 95.4% bacteria, 4.5% archaea, and 0.1% protists. Compared with lower termites, higher termites were significantly enriched in Spirochaetes (44.3%), Fibrobacteres (5.7%), and Acidobacteria (2.0%), and significantly depleted in Bacteroidetes (6.3%); other abundant core phyla included Firmicutes (24.0%), Proteobacteria (5.5%), and Planctomycetes (4.3%). Phylogenetic beta-diversity analyses indicate that vertical inheritance via trophallaxis or coprophagy is the primary force shaping termite gut microbiota, whereas diet plays a secondary role affecting relative abundance rather than membership.",
+     "text_es": "Según Abdul Rahman et al. (2015), la pirosecuenciación de amplicones de ARNr SSU de 42 muestras de Termitidae (siete géneros) de Australia y Norteamérica registró un promedio del 95,4 % de bacterias, 4,5 % de arqueas y 0,1 % de protistas. Frente a las termitas inferiores, las superiores mostraron un enriquecimiento significativo en Spirochaetes (44,3 %), Fibrobacteres (5,7 %) y Acidobacteria (2,0 %), y menor abundancia de Bacteroidetes (6,3 %); otros filos centrales incluyeron Firmicutes (24,0 %), Proteobacteria (5,5 %) y Planctomycetes (4,3 %). Los análisis filogenéticos indican que la herencia vertical mediante trofalaxia o coprofagia es la fuerza primaria que moldea el microbioma intestinal, mientras que la dieta cumple un papel secundario sobre la abundancia relativa.",
+     "src": [
+      "S0135"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "网翅总目超树中的辐射速率与生态幅度",
+   "heading_en": "Radiation rate and ecological breadth in a dictyopteran supertree",
+   "heading_es": "Tasa de radiación y amplitud ecológica en un superárbol de Dictyoptera",
+   "paragraphs": [
+    {
+     "text": "根据 Davis 等（2009）研究，在基于纯出生模型的平均辐射速率比较中，白蚁科（<i>Termitidae</i>）在所有网翅总目科中表现出最快的辐射速率（但与 Blaberidae、Blattellidae、木白蚁科 <i>Kalotermitidae</i> 及广义鼻白蚁科 <i>Rhinotermitidae</i> 之间无统计学显著差异）。该研究在祖先状态重建中将白蚁科（<i>Termitidae</i>）编码为具真工蚁品级、分离式觅食、食性覆盖木材／枯草／枯叶／土壤／地衣、筑巢覆盖木栖／地下／地表／树栖且平均巢群规模约 10<sup>6</sup>。",
+     "text_en": "According to Davis et al. (2009), Termitidae exhibited the highest mean radiation rate under a pure-birth model among all dictyopteran families analyzed, although this rate was not significantly different from those of Blaberidae, Blattellidae, Kalotermitidae, and Rhinotermitidae (sensu lato). In ancestral-state analyses, Termitidae was coded as possessing a true worker caste, separate foraging, broad diet (wood, dead grass, dead leaves, soil, lichen), diverse nesting habits (wood, subterranean, epigeal, arboreal), and large colony sizes (~10<sup>6</sup>).",
+     "text_es": "Según Davis et al. (2009), Termitidae mostró la tasa media de radiación más alta bajo un modelo de nacimiento puro entre todas las familias de Dictyoptera analizadas, aunque sin diferencia estadísticamente significativa respecto a Blaberidae, Blattellidae, Kalotermitidae y Rhinotermitidae (sensu lato). En los análisis de estados ancestrales, Termitidae se codificó con casta de obreras verdaderas, forrajeo separado, dieta amplia (madera, hierba seca, hojarasca, suelo, líquenes), hábitos de nidificación diversos (madera, subterráneos, epigeos, arbóreos) y colonias grandes (~10<sup>6</sup>).",
+     "src": [
+      "S0014"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道共生鞭毛虫的彻底丢失",
+   "heading_en": "Complete loss of symbiotic gut flagellates",
+   "heading_es": "Pérdida completa de los flagelados intestinales simbiontes",
+   "paragraphs": [
+    {
+     "text": "根据 Radek 等（2023）研究，在新等翅类肠道毛鞭毛虫的演化史中，<i>Pseudotrichonympha</i> 谱系至少独立丢失了 3 次——分别发生在散白蚁属（<i>Reticulitermes</i>）的共同祖先、齿白蚁科（<i>Serritermitidae</i>）的共同祖先以及白蚁科（<i>Termitidae</i>）的共同祖先中；每次丢失均伴随部分其他肠道鞭毛虫的丧失，而在白蚁科（<i>Termitidae</i>）中则彻底丢失了全部肠道鞭毛虫。",
+     "text_en": "According to Radek et al. (2023), within the evolutionary history of neoisopteran gut trichonymphids, the <i>Pseudotrichonympha</i> lineage was lost independently at least three times—in the common ancestors of <i>Reticulitermes</i>, Serritermitidae, and Termitidae. Each loss was accompanied by the loss of some other gut flagellates, culminating in Termitidae losing all symbiotic gut flagellates entirely.",
+     "text_es": "Según Radek et al. (2023), dentro de la historia evolutiva de los triconínfidos intestinales de Neoisoptera, el linaje <i>Pseudotrichonympha</i> se perdió de forma independiente al menos tres veces: en los ancestros comunes de <i>Reticulitermes</i>, Serritermitidae y Termitidae. Cada pérdida estuvo acompañada por la desaparición de otros flagelados intestinales, llegando en Termitidae a la pérdida total de todos los flagelados simbiontes.",
+     "src": [
+      "S0320"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "原生动物丢失与高等白蚁的演化兴起（据摘要）",
+   "heading_en": "Loss of protists and evolutionary rise of Termitidae (from abstract)",
+   "heading_es": "Pérdida de protozoos y auge evolutivo de Termitidae (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Chouvenc 等（2021）综述，白蚁现存已描述物种超过 3,000 种，真社会性起源于约 1.5 亿年前；区别于依赖肠道纤维素降解原生动物的“低等”白蚁，约占白蚁物种总数 70% 的白蚁科（Termitidae）不再依赖原生动物消化纤维素，原生动物的丢失促进了其形态、食性与生态位的广泛分化（可能源于消化外置化或食性转变），但具体机制与演化顺序仍具推测性。",
+     "text_en": "According to the abstract of Chouvenc et al. (2021), termites comprise over 3,000 described species whose eusociality emerged ~150 million years ago; whereas all lower termites rely on cellulolytic gut protists, higher termites (Termitidae)—representing ~70% of termite species—lost these protists, a key evolutionary step fostering broad diversification in morphology, diets, and ecological niches, though the exact causal mechanism (externalization of digestion vs. dietary transition) remains speculative.",
+     "text_es": "Según el resumen de Chouvenc et al. (2021), las termitas comprenden más de 3.000 especies descritas cuya eusocialidad surgió hace unos 150 millones de años; a diferencia de las termitas inferiores dependientes de protistas celulolíticos, las termitas superiores (Termitidae)—cerca del 70% de las especies—perdieron dichos protistas, paso evolutivo clave que impulsó su diversificación morfológica, trófica y de nichos, aunque el mecanismo exacto sigue siendo especulativo.",
+     "src": [
+      "S0961"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道菌群驱动因子与新热带工蚁形态综述",
+   "heading_en": "Gut microbiota drivers and Neotropical worker morphology",
+   "heading_es": "Factores de la microbiota intestinal y morfología de obreras neotropicales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mikaelyan 等（2015）研究，基于 18 种白蚁科（<i>Termitidae</i>）高等白蚁 16S rRNA 扩增子的比较分析表明，无论系统发育归属如何，食木物种均与腐殖质食性和食土物种明显分离，证实食性是决定高等白蚁肠道细菌群落结构的首要因素；而在同一食性组内，同亚科物种的菌群彼此更为相似。",
+     "text_en": "According to the abstract of Mikaelyan et al. (2015), comparative 16S rRNA amplicon analyses across 18 species of higher termites (<i>Termitidae</i>) clearly separated wood-feeders from humus- and soil-feeders regardless of taxonomy, showing that diet is the primary determinant of gut bacterial community structure; within each feeding group, species from the same subfamily harbored more similar communities.",
+     "text_es": "Según el resumen de Mikaelyan et al. (2015), el análisis comparado de amplicones de ARNr 16S en 18 especies de termitas superiores (<i>Termitidae</i>) separó claramente las xilófagas de las humívoras y geófagas con independencia de su taxonomía, demostrando que la dieta es el principal determinante de la comunidad bacteriana intestinal; dentro de cada grupo trófico, las especies de la misma subfamilia mostraron comunidades más similares.",
+     "src": [
+      "S1123"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Rocha 等（2019）研究，针对新热带白蚁工蚁（含拟工蚁）形态的综述汇编了消化道、上颚、足和背板等鉴定技术，并提供了新热带各科检索表及白蚁科（<i>Termitidae</i>）各亚科工蚁特征与属级诊断形态图示。",
+     "text_en": "According to the abstract of Rocha et al. (2019), a comprehensive overview of Neotropical termite worker and pseudergate morphology compiles techniques focusing on the gut, mandibles, legs, and nota, presenting a family-level key for the Neotropical Region alongside worker characterizations and diagnostic illustrations for the subfamilies and genera of <i>Termitidae</i>.",
+     "text_es": "Según el resumen de Rocha et al. (2019), una revisión sobre la morfología de obreras y pseudoobreras neotropicales recopila técnicas centradas en intestino, mandíbulas, patas y noto, ofreciendo una clave para las familias de la región Neotropical junto con caracterizaciones e ilustraciones diagnósticas para las subfamilias y géneros de <i>Termitidae</i>.",
+     "src": [
+      "S1144"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "哥伦比亚干林多样性与降水梯度",
+   "heading_en": "Dry-forest diversity and precipitation gradient in Colombia",
+   "heading_es": "Diversidad en bosque seco y gradiente de precipitación en Colombia",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Casalla 与 Korb（2019）研究，在哥伦比亚加勒比海沿岸热带干林中共记录白蚁 32 种（1,103 次出现记录），其中白蚁科（Termitidae）占物种丰富度的 78%，优势属为解甲白蚁属（<i>Anoplotermes</i>）类群、锯白蚁属（<i>Microcerotermes</i>）和象白蚁属（<i>Nasutitermes</i>）。调查中海拔最高样点（334 m）的物种丰富度反而最高，作者将其归因于干林中随海拔上升而增加的降水，并在全球尺度分析中确认白蚁物种丰富度与降雨量呈正相关。",
+     "text_en": "According to the abstract of Casalla and Korb (2019), surveys in tropical dry forests of the Colombian Caribbean coast recorded 32 termite species across 1,103 occurrences, with Termitidae comprising 78% of species richness and dominated by the <i>Anoplotermes</i>-group, <i>Microcerotermes</i>, and <i>Nasutitermes</i>. Strikingly, the highest-elevation site (334 m) exhibited the greatest richness—an inverted elevation–diversity gradient attributed to increasing rainfall with elevation—consistent with a global-scale positive correlation between termite species richness and precipitation.",
+     "text_es": "Según el resumen de Casalla y Korb (2019), en los bosques secos tropicales de la costa caribeña de Colombia se registraron 32 especies de termitas (1.103 ocurrencias), representando Termitidae el 78 % de la riqueza con predominio del grupo <i>Anoplotermes</i>, <i>Microcerotermes</i> y <i>Nasutitermes</i>. El sitio de mayor altitud (334 m) mostró la mayor riqueza, atribuida al incremento de la precipitación con la altura.",
+     "src": [
+      "S1174"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "白蚁社会中的合作与冲突及仙人掌共栖促果效应（据摘要）",
+   "heading_en": "Cooperation/conflict in termite societies and cactus–nest association (from abstract)",
+   "heading_es": "Cooperación y conflicto en sociedades de termitas y asociación con cactus (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Korb（2025）综述，二倍体白蚁社会中通常不存在单双倍体膜翅目典型的性比冲突；潜在冲突主要源于非单配对繁殖（多见于工蚁大多不育的白蚁科 Termitidae 中由多对繁殖蚁建巢，或栖木白蚁邻近巢群融合）以及工蚁发育为补充繁殖蚁以继承巢内繁殖位的竞争。",
+     "text_en": "According to the abstract of Korb (2025), diploid termite societies generally lack the sex-ratio conflicts typical of haplodiploid Hymenoptera; potential conflict arises mainly from nonmonogamy—via multiple founding pairs (chiefly in Termitidae with largely sterile workers) or colony fusion—and from competition over inheriting the natal breeding position.",
+     "text_es": "Según el resumen de Korb (2025), las sociedades diploides de termitas suelen carecer de los conflictos de proporción de sexos típicos de los himenópteros haplodiploides; el conflicto potencial surge sobre todo de la no monogamia (frecuente en Termitidae con obreras mayormente estériles) y de la herencia del puesto reproductor.",
+     "src": [
+      "S1346"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Souza 等（2025）研究，对巴西高山草原（Campo Rupestre）62 株特有仙人掌 <i>Cipocereus minensis</i> 连续 94 周的物候监测表明，生长于白蚁科（Termitidae）蚁巢上的植株（共 24 座活跃巢内鉴定出 7 种白蚁）比岩石基质上的植株产生更多花蕾与果实，证实蚁巢作为“肥力岛”调节微气候并供给养分与水分。",
+     "text_en": "According to the abstract of Souza et al. (2025), 94-week phenological monitoring of 62 <i>Cipocereus minensis</i> cacti in Brazil's Campo Rupestre (31 on Termitidae nests, 31 on rock; seven termite species identified across 24 active nests) showed higher flower-bud and fruit production on termite nests, demonstrating a 'fertility island' effect.",
+     "text_es": "Según el resumen de Souza et al. (2025), el seguimiento fenológico durante 94 semanas de 62 cactus <i>Cipocereus minensis</i> en Brasil (31 sobre nidos de Termitidae y 31 sobre roca; siete especies de termitas en 24 nidos activos) mostró mayor producción de botones florales y frutos en los nidos, evidenciando un efecto de 'isla de fertilidad'.",
+     "src": [
+      "S1354"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "老挝稻作村落对蚁丘的原住民利用与可持续性",
+   "heading_en": "Indigenous mound utilization and sustainability in Laos",
+   "heading_es": "Uso indígena de montículos y sostenibilidad en Laos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Miyagawa 等（2011）研究，2007–2009 年对老挝中部平原一处雨养稻作村落的调查共记录白蚁科（Termitidae）11 种。村民将蚁丘土用于稻田与菜畦肥料及炭窑，并采集白蚁作食物和养鱼饲料。2009 年监测 63 个蚁丘显示，尽管 81% 的蚁丘体积增长，但因部分蚁丘被整体挖掘，平均体积仍年均减少 0.114 m³／丘，当前利用方式不可持续。",
+     "text_en": "According to the abstract of Miyagawa et al. (2011), a 2007–2009 survey in a rain-fed rice village on the central plain of Laos recorded 11 species of Termitidae. Villagers used mound soil as fertilizer and for charcoal kilns and collected termites for food and fish feed. Among 63 mounds measured in 2009, 81% increased in volume, yet complete removal of several mounds produced a mean net loss of 0.114 m³ mound⁻¹ year⁻¹, indicating unsustainable exploitation.",
+     "text_es": "Según el resumen de Miyagawa et al. (2011), una prospección (2007–2009) en una aldea arrocera de Laos registró 11 especies de Termitidae cuyos montículos se usaban como abono y para hornos de carbón. Aunque el 81% de los 63 montículos medidos en 2009 creció, la extracción total de varios causó una pérdida media de 0,114 m³ montículo⁻¹ año⁻¹, revelando un aprovechamiento insostenible.",
+     "src": [
+      "S1392"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道链霉菌的木质素溶解能力",
+   "heading_en": "Lignin-solubilizing ability of gut streptomycetes",
+   "heading_es": "Capacidad ligninolítica de estreptomicetos intestinales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Pasti 等（1990）研究，从白蚁科（Termitidae）白蚁肠道分离出 11 株新放线菌（均属链霉菌属 <i>Streptomyces</i>）并与模式菌株 <i>Streptomyces viridosporus</i> T7A 比较木质纤维素降解能力。其中 5 株降解能力优于 T7A（菌株 A2 最强），3 株相当，3 株较弱；与 T7A 显著提高培养基 pH 不同，这些白蚁肠道菌株在木质纤维素上生长 3 周后培养基 pH 未见上升。",
+     "text_en": "According to the abstract of Pasti et al. (1990), 11 novel actinomycete strains (all <i>Streptomyces</i>) isolated from guts of Termitidae were evaluated for lignocellulose degradation against <i>Streptomyces viridosporus</i> T7A. Five strains surpassed T7A (strain A2 performing best), three matched it, and three were weaker; unlike T7A, the termite-gut strains did not raise medium pH after 3 weeks of growth on lignocellulose.",
+     "text_es": "Según el resumen de Pasti et al. (1990), 11 cepas intestinales de <i>Streptomyces</i> aisladas de Termitidae mostraron capacidad ligninolítica frente a <i>Streptomyces viridosporus</i> T7A: cinco la superaron (destacando la cepa A2), tres fueron equivalentes y tres inferiores; además, no elevaron el pH del medio tras 3 semanas.",
+     "src": [
+      "S1486"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠纤维素分解放线菌",
+   "heading_en": "Cellulolytic actinomycetes from hindguts",
+   "heading_es": "Actinomicetos celulolíticos del intestino posterior",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Pasti 和 Belli（1985）研究，从白蚁科（<i>Termitidae</i>）大白蚁属（<i>Macrotermes</i>）、戟白蚁属（<i>Armitermes</i>）、土白蚁属（<i>Odontotermes</i>）和锯白蚁属（<i>Microcerotermes</i>）后肠分离的链霉菌与小单孢菌均能降解可溶性和不溶性纤维素（最适条件 28 ℃、pH 6.2–6.7，其中 3 株可在 48 ℃ 生长），并具有持续 5–7 天的胞外纤维素酶活性。",
+     "text_en": "According to the abstract of Pasti and Belli (1985), <i>Streptomyces</i> and <i>Micromonospora</i> actinomycetes isolated from the hindguts of <i>Macrotermes</i>, <i>Armitermes</i>, <i>Odontotermes</i>, and <i>Microcerotermes</i> (<i>Termitidae</i>) degraded both soluble and insoluble cellulose (optimum 28 °C, pH 6.2–6.7; three strains growing at 48 °C), with extracellular cellulase activities stable for 5–7 days.",
+     "text_es": "Según el resumen de Pasti y Belli (1985), los actinomicetos <i>Streptomyces</i> y <i>Micromonospora</i> aislados del intestino posterior de <i>Macrotermes</i>, <i>Armitermes</i>, <i>Odontotermes</i> y <i>Microcerotermes</i> (<i>Termitidae</i>) degradaron celulosa soluble e insoluble (óptimo 28 °C, pH 6.2–6.7; tres cepas crecieron a 48 °C) con actividad celulasa constante durante 5–7 días.",
+     "src": [
+      "S1598"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "印度哈里亚纳邦白蚁名录综述",
+   "heading_en": "Review of Haryana termite fauna in India",
+   "heading_es": "Revisión de la fauna de termitas de Haryana en India",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Poonia（2019）综述（当时采用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年乳白蚁属与异白蚁属等已移至异白蚁科 <i>Heterotermitidae</i>），印度哈里亚纳邦已报道 37 种白蚁，隶属 3 科（广义鼻白蚁科、木白蚁科 <i>Kalotermitidae</i> 与白蚁科 <i>Termitidae</i>）共 11 属，包括土白蚁属（<i>Odontotermes</i>）、小白蚁属（<i>Microtermes</i>）、锯白蚁属（<i>Microcerotermes</i>）、异白蚁属（<i>Heterotermes</i>）、乳白蚁属（<i>Coptotermes</i>）、三脉白蚁属（<i>Trinervitermes</i>）、双裂白蚁属（<i>Bifiditermes</i>）、新白蚁属（<i>Neotermes</i>）、稀白蚁属（<i>Speculitermes</i>）、漠白蚁属（<i>Eremotermes</i>）和角白蚁属（<i>Angulitermes</i>）。",
+     "text_en": "According to the abstract of Poonia (2019), which used the broad <i>Rhinotermitidae</i> (misspelled \"Rhiotermitidae\" in the abstract; <i>Coptotermes</i> and <i>Heterotermes</i> were transferred to <i>Heterotermitidae</i> in 2024), 37 termite species belonging to three families (broad <i>Rhinotermitidae</i>, <i>Kalotermitidae</i>, and <i>Termitidae</i>) and 11 genera (<i>Odontotermes</i>, <i>Microtermes</i>, <i>Microcerotermes</i>, <i>Heterotermes</i>, <i>Coptotermes</i>, <i>Trinervitermes</i>, <i>Bifiditermes</i>, <i>Neotermes</i>, <i>Speculitermes</i>, <i>Eremotermes</i>, and <i>Angulitermes</i>) have been reported from Haryana, India.",
+     "text_es": "Según el resumen de Poonia (2019), que empleó <i>Rhinotermitidae</i> en sentido amplio (escrito \"Rhiotermitidae\" en el resumen; <i>Coptotermes</i> y <i>Heterotermes</i> fueron transferidos a <i>Heterotermitidae</i> en 2024), se han registrado 37 especies de termitas en Haryana, India, pertenecientes a tres familias y 11 géneros (<i>Odontotermes</i>, <i>Microtermes</i>, <i>Microcerotermes</i>, <i>Heterotermes</i>, <i>Coptotermes</i>, <i>Trinervitermes</i>, <i>Bifiditermes</i>, <i>Neotermes</i>, <i>Speculitermes</i>, <i>Eremotermes</i> y <i>Angulitermes</i>).",
+     "src": [
+      "S1696"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新热带白蚁群落的氮稳定同位素取食生态（据摘要）",
+   "heading_en": "Nitrogen stable isotope feeding ecology of a Neotropical assemblage (from abstract)",
+   "heading_es": "Ecología trófica por isótopos estables de nitrógeno en un ensamblaje neotropical (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bourguignon 等（2011）研究，利用氮稳定同位素（δ<sup>15</sup>N）对法属圭亚那热带雨林白蚁群落沿着“木材—土壤”腐解梯度定位分析，测得 δ<sup>15</sup>N 变化幅度达 13‰，白蚁科（Termitidae）各亚科的分布区间相近且广泛重叠，但各自倾向在腐解梯度的某一侧分化；同属物种食性相近。该结果与基于形态的 4 个取食类群（I–IV）并非完全吻合：类群 III 与 IV 间缺乏明显间断，且当时广义鼻白蚁科（Rhinotermitidae，I 类）与白蚁科（II 类）食木白蚁间亦无一致差异。（注：原文献发表时采用广义鼻白蚁科口径，2024 年已拆分。）",
+     "text_en": "According to the abstract of Bourguignon et al. (2011), nitrogen stable isotope ratios (δ<sup>15</sup>N) across termites from French Guiana rainforests spanned 13‰ along a wood–soil decomposition gradient. All subfamilies of Termitidae occupied broadly overlapping intervals while diversifying preferentially toward one side of the gradient, and congeners shared similar diets. However, isotope values did not strictly match traditional feeding groups (I–IV): no discontinuity separated Groups III and IV, nor did wood feeders in Rhinotermitidae (sensu lato at the time; split in 2024) and Termitidae differ consistently.",
+     "text_es": "Según el resumen de Bourguignon et al. (2011), los valores de isótopos estables de nitrógeno (δ<sup>15</sup>N) en termitas de la selva de la Guayana Francesa abarcaron un rango de 13‰ a lo largo del gradiente madera–suelo. Las subfamilias de Termitidae mostraron rangos ampliamente solapados, diversificándose preferentemente hacia un lado del gradiente, con dietas similares entre congéneres. No obstante, los datos isotópicos no coincidieron exactamente con los cuatro grupos tróficos (I–IV): no hubo discontinuidad entre los grupos III y IV ni diferencias consistentes entre xilófagas de Rhinotermitidae (sensu lato en 2011) y Termitidae.",
+     "src": [
+      "S1888"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "印度哈里亚纳邦白蚁区系",
+   "heading_en": "Termite fauna of Haryana state, India",
+   "heading_es": "Fauna de termitas del estado de Haryana, India",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bhanupriya 等（2023）研究（当时将乳白蚁属与异白蚁属置于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移至异白蚁科 <i>Heterotermitidae</i>），截至当时印度哈里亚纳邦共描述 50 种白蚁，隶属 3 科（广义鼻白蚁科、木白蚁科 <i>Kalotermitidae</i> 与白蚁科 <i>Termitidae</i>）、6 亚科与 12 属（弓白蚁属 <i>Amitermes</i>、小白蚁属 <i>Microtermes</i>、土白蚁属 <i>Odontotermes</i>、异白蚁属 <i>Heterotermes</i>、锯白蚁属 <i>Microcerotermes</i>、三脉白蚁属 <i>Trinervitermes</i>、乳白蚁属 <i>Coptotermes</i>、双裂白蚁属 <i>Bifiditermes</i>、漠白蚁属 <i>Eremotermes</i>、稀白蚁属 <i>Speculitermes</i>、角白蚁属 <i>Angulitermes</i> 与新白蚁属 <i>Neotermes</i>）。",
+     "text_en": "According to the abstract of Bhanupriya et al. (2023), which placed <i>Coptotermes</i> and <i>Heterotermes</i> within the broad <i>Rhinotermitidae</i> (transferred to <i>Heterotermitidae</i> in 2024), 50 termite species were recorded from Haryana state, India, spanning three families (broad <i>Rhinotermitidae</i>, <i>Kalotermitidae</i>, and <i>Termitidae</i>), six subfamilies, and 12 genera (<i>Amitermes</i>, <i>Microtermes</i>, <i>Odontotermes</i>, <i>Heterotermes</i>, <i>Microcerotermes</i>, <i>Trinervitermes</i>, <i>Coptotermes</i>, <i>Bifiditermes</i>, <i>Eremotermes</i>, <i>Speculitermes</i>, <i>Angulitermes</i>, and <i>Neotermes</i>).",
+     "text_es": "Según el resumen de Bhanupriya et al. (2023), que situaron a <i>Coptotermes</i> y <i>Heterotermes</i> en <i>Rhinotermitidae</i> en sentido amplio (transferidos a <i>Heterotermitidae</i> en 2024), se habían descrito 50 especies de termitas en el estado de Haryana, India, distribuidas en tres familias, seis subfamilias y 12 géneros (<i>Amitermes</i>, <i>Microtermes</i>, <i>Odontotermes</i>, <i>Heterotermes</i>, <i>Microcerotermes</i>, <i>Trinervitermes</i>, <i>Coptotermes</i>, <i>Bifiditermes</i>, <i>Eremotermes</i>, <i>Speculitermes</i>, <i>Angulitermes</i> y <i>Neotermes</i>).",
+     "src": [
+      "S1856"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -225,6 +436,81 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0135",
+   "citation": "Abdul Rahman, N., Parks, D. H., Willner, D. L., Engelbrektson, A. L., Goffredi, S. K., Warnecke, F., Scheffrahn, R. H. & Hugenholtz, P. 2015. A molecular survey of Australian and North American termite genera indicates that vertical inheritance is the primary force shaping termite gut microbiomes. Microbiome 3: 5.",
+   "url": "https://doi.org/10.1186/s40168-015-0067-8"
+  },
+  {
+   "id": "S0014",
+   "citation": "Davis, R. B.; Baldauf, S. L.; Mayhew, P. J. 2009. Eusociality and the success of the termites: insights from a supertree of dictyopteran families. Journal of Evolutionary Biology 22(8): 1750–1761.",
+   "url": "https://doi.org/10.1111/j.1420-9101.2009.01789.x"
+  },
+  {
+   "id": "S0320",
+   "citation": "Radek, R.; Platt, K.; Öztas, D.; Šobotník, J.; Sillam-Dussès, D.; Hanus, R.; Brune, A. 2023. New insights into the coevolutionary history of termites and their gut flagellates: Description of Retractinympha glossotermitis gen. nov. sp. nov. (Retractinymphidae fam. nov.). Frontiers in Ecology and Evolution 11: 1111484.",
+   "url": "https://doi.org/10.3389/fevo.2023.1111484"
+  },
+  {
+   "id": "S0961",
+   "citation": "Chouvenc, T., Šobotník, J., Engel, M. S. & Bourguignon, T. 2021. Termite evolution: mutualistic associations, key innovations, and the rise of Termitidae. Cellular and Molecular Life Sciences.",
+   "url": "https://doi.org/10.1007/s00018-020-03728-z"
+  },
+  {
+   "id": "S1123",
+   "citation": "Mikaelyan, A., Dietrich, C., Köhler, T., Poulsen, M., Sillam-Dussès, D. & Brune, A. 2015. Diet is the primary determinant of bacterial community structure in the guts of higher termites. Molecular Ecology.",
+   "url": "https://doi.org/10.1111/mec.13376"
+  },
+  {
+   "id": "S1144",
+   "citation": "Rocha, M. M., Cuezzo, C., Constantini, J. P., de Oliveira, D. E., Santos, R. G., Carrijo, T. F. & Cancello, E. M. 2019. Overview of the Morphology of Neotropical Termite Workers: History and Practice. Sociobiology 66(1).",
+   "url": "https://doi.org/10.13102/sociobiology.v66i1.2067"
+  },
+  {
+   "id": "S1174",
+   "citation": "Casalla, R., & Korb, J. 2019. Termite diversity in Neotropical dry forests of Colombia and the potential role of rainfall in structuring termite diversity. Biotropica.",
+   "url": "https://doi.org/10.1111/btp.12626"
+  },
+  {
+   "id": "S1346",
+   "citation": "Korb, J. 2025. Cooperation and conflict in termite societies. Current Opinion in Insect Science 101401.",
+   "url": "https://doi.org/10.1016/j.cois.2025.101401"
+  },
+  {
+   "id": "S1354",
+   "citation": "Souza, J. P., de Ávila, L. S., Carrijo, T. F., Mendonça-Filho, C. V. & Santos, T. 2025. Increased fruit production in Cipocereus minensis (Cactaceae) associated with termite nests (Isoptera: Termitidae) in Campo Rupestre (Brazilian altitude grassland). PLOS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0335162"
+  },
+  {
+   "id": "S1392",
+   "citation": "Miyagawa, S., Koyama, Y., Kokubo, M., Matsushita, Y., Adachi, Y., Sivilay, S., Kawakubo, N. & Oba, S. 2011. Indigenous utilization of termite mounds and their sustainability in a rice growing village of the central plain of Laos. Journal of Ethnobiology and Ethnomedicine, 7: 24.",
+   "url": "https://doi.org/10.1186/1746-4269-7-24"
+  },
+  {
+   "id": "S1486",
+   "citation": "Pasti, M. B., Pometto, A. L., Nuti, M. P., & Crawford, D. L. 1990. Lignin-solubilizing ability of actinomycetes isolated from termite (Termitidae) gut. Applied and Environmental Microbiology 56(7): 2213–2218.",
+   "url": "https://doi.org/10.1128/aem.56.7.2213-2218.1990"
+  },
+  {
+   "id": "S1598",
+   "citation": "Pasti, M. B. & Belli, M. L. 1985. Cellulolytic activity of Actinomycetes isolated from termites (Termitidae) gut. FEMS Microbiology Letters.",
+   "url": "https://doi.org/10.1111/j.1574-6968.1985.tb01574.x"
+  },
+  {
+   "id": "S1696",
+   "citation": "Poonia, A. 2019. Termites (Insecta: Isoptera) of Haryana present state of knowledge—A review. Agricultural Reviews 40(1).",
+   "url": "https://doi.org/10.18805/ag.r-1570"
+  },
+  {
+   "id": "S1888",
+   "citation": "Bourguignon, T., Šobotník, J., Lepoint, G., Martin, J.-M., Hardy, O. J., Dejean, A. & Roisin, Y. 2011. Feeding ecology and phylogenetic structure of a complex neotropical termite assemblage, revealed by nitrogen stable isotope ratios. Ecological Entomology.",
+   "url": "https://doi.org/10.1111/j.1365-2311.2011.01265.x"
+  },
+  {
+   "id": "S1856",
+   "citation": "Bhanupriya, Kakkar, N. & Gupta, S. K. 2023. Termite (Insecta: Isoptera) fauna in Haryana state, India. Journal of Entomological Research 47(3).",
+   "url": "https://doi.org/10.5958/0974-4576.2023.00076.2"
   }
  ],
  "originals": [

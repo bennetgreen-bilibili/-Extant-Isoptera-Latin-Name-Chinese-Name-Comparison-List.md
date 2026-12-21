@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "肠道鞭毛虫组合",
@@ -60,7 +60,7 @@
    "heading_es": "Tipos celulares de la glándula salival de la obrera",
    "paragraphs": [
     {
-     "text": "据摘要，根据 Costa-Leonardo（1997）研究，锯齿白蚁（<i>Serritermes serrifer</i>）工蚁的唾液腺腺泡由 4 型分泌细胞与中央管细胞组成：I 型细胞含大量电子透明液泡且液泡可相互汇合，II 型细胞窄小、液泡少，III 型细胞位于腺泡周边、常 2 个一组、顶端膜深内陷并具微绒毛，IV 型细胞含电子致密颗粒（小颗粒或螺旋、同心环状大颗粒）；其中 IV 型细胞为等翅目唾液腺中首次报道（摘要为法文）。",
+     "text": "据摘要，根据 Costa-Leonardo（1997）研究，锯齿白蚁（<i>Serritermes serrifer</i>）工蚁的唾液腺腺泡由 4 型分泌细胞与中央管细胞组成：I 型细胞含大量电子透明液泡且液泡可相互汇合，II 型细胞窄小、液泡少，III 型细胞位于腺泡周边、常 2 个一组、顶端膜深内陷并具微绒毛，IV 型细胞含电子致密颗粒（小颗粒或螺旋、同心环状大颗粒）；其中 IV 型细胞为等翅下目唾液腺中首次报道（摘要为法文）。",
      "text_en": "According to the study by Costa-Leonardo (1997), the salivary gland acini of <i>Serritermes serrifer</i> workers consist of four types of secretory cells plus central duct cells: type I cells contain numerous electron-lucent vacuoles that may coalesce, type II cells are narrow with few vacuoles, type III cells lie at the periphery of the acinus, often in pairs, with deeply invaginated apical membranes bearing microvilli, and type IV cells contain electron-dense granules (small granules or large spiral and concentric ones); type IV cells are reported for the first time in the salivary glands of Isoptera (abstract in French).",
      "text_es": "Según el estudio de Costa-Leonardo (1997), los acinos de la glándula salival de las obreras de <i>Serritermes serrifer</i> constan de cuatro tipos de células secretoras y células del conducto central: las células de tipo I contienen numerosas vacuolas electrónlucidas que pueden fusionarse, las de tipo II son estrechas y con pocas vacuolas, las de tipo III se sitúan en la periferia del acino, a menudo en pares, con membranas apicales profundamente invaginadas y microvellosidades, y las de tipo IV contienen gránulos electrón-densos (gránulos pequeños o grandes espirales y concéntricos); las células de tipo IV se registran por primera vez en las glándulas salivales de Isoptera (resumen en francés).",
      "src": [
@@ -136,6 +136,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "Retractinympha 肠道鞭毛虫系统发育归属的确认",
+   "heading_en": "Phylogenetic confirmation of its Retractinympha gut flagellates",
+   "heading_es": "Confirmación filogenética de sus flagelados intestinales Retractinympha",
+   "paragraphs": [
+    {
+     "text": "根据 Radek 等（2023）研究，锯齿白蚁（<i>Serritermes serrifer</i>）肠道内此前形态上似 <i>Pseudotrichonympha</i> 的大型鞭毛虫系统型，在基于全部已知 SSU rRNA 序列的系统发育分析中与眼显舌白蚁（<i>Glossotermes oculatus</i>）的新种 <i>Retractinympha glossotermitis</i> 聚为紧密且高支持的单系支系，因而被正式归入新设立的 Retractinymphidae 科，而非 Teranymphidae。",
+     "text_en": "According to Radek et al. (2023), the large <i>Pseudotrichonympha</i>-like gut flagellate phylotypes previously recorded from <i>Serritermes serrifer</i> formed a tight, strongly supported clade with <i>Retractinympha glossotermitis</i> from <i>Glossotermes oculatus</i> in SSU rRNA phylogenetic analyses, placing them in the newly erected family Retractinymphidae rather than Teranymphidae.",
+     "text_es": "Según Radek et al. (2023), los filotipos grandes de flagelados intestinales similares a <i>Pseudotrichonympha</i> previamente registrados en <i>Serritermes serrifer</i> formaron un clado estrecho y fuertemente respaldado con <i>Retractinympha glossotermitis</i> de <i>Glossotermes oculatus</i> en los análisis filogenéticos de ARNr SSU, situándolos en la nueva familia Retractinymphidae en lugar de Teranymphidae.",
+     "src": [
+      "S0320"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -166,6 +181,11 @@
   {
    "id": "S0766",
    "citation": "Silvestri, F. 1903. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'America Meridionale. Redia, 1: 1–234."
+  },
+  {
+   "id": "S0320",
+   "citation": "Radek, R.; Platt, K.; Öztas, D.; Šobotník, J.; Sillam-Dussès, D.; Hanus, R.; Brune, A. 2023. New insights into the coevolutionary history of termites and their gut flagellates: Description of Retractinympha glossotermitis gen. nov. sp. nov. (Retractinymphidae fam. nov.). Frontiers in Ecology and Evolution 11: 1111484.",
+   "url": "https://doi.org/10.3389/fevo.2023.1111484"
   }
  ],
  "originals": []

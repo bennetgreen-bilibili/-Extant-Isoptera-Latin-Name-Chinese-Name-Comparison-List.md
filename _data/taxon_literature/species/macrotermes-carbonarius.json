@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "四龄幼蚁的鉴别特征",
@@ -60,6 +60,66 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "兵蚁防御液成分",
+   "heading_en": "Soldier defense fluid composition",
+   "heading_es": "Composición del fluido defensivo de los soldados",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Alia Diyana 等（2019）研究，利用薄层色谱（TLC）与气相色谱-质谱联用（GC-MS）分析炭色大白蚁（<i>Macrotermes carbonarius</i>）兵蚁的防御液，TLC 检出 3 种未知化合物和 1 种主要化合物，GC-MS 将该主要化合物鉴定为月桂酸甲酯（原文拼作 lauric acid methyl esther）。",
+     "text_en": "According to the abstract of Alia Diyana et al. (2019), thin-layer chromatography (TLC) and gas chromatography–mass spectrometry (GC-MS) of <i>Macrotermes carbonarius</i> soldier defense fluid detected three unknown compounds and one major compound confirmed by GC-MS as lauric acid methyl ester (spelled \"esther\" in the abstract).",
+     "text_es": "Según el resumen de Alia Diyana et al. (2019), el análisis por cromatografía en capa fina (TLC) y cromatografía de gases-espectrometría de masas (GC-MS) del fluido defensivo de los soldados de <i>Macrotermes carbonarius</i> detectó tres compuestos desconocidos y un compuesto principal confirmado mediante GC-MS como éster metílico del ácido láurico.",
+     "src": [
+      "S1228"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "多态性微卫星标记与种群遗传分化（据摘要）",
+   "heading_en": "Polymorphic microsatellites and population differentiation (from abstract)",
+   "heading_es": "Microsatélites polimórficos y diferenciación poblacional (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lim 等（2026）研究，基于 Illumina 测序开发的 7 个高多态性微卫星位点在马来西亚槟城 6 个地点共 60 头炭色大白蚁（<i>Macrotermes carbonarius</i>）个体中均有效扩增（每位点等位基因 9–13 个，期望杂合度 0.751–0.888，PIC = 0.707–0.869）；群体间分化系数 FST 达 0.282–0.424、近交系数 FIS = 1，反映巢群间基因流有限且内部亲缘度高。",
+     "text_en": "According to the abstract of Lim et al. (2026), seven genome-derived polymorphic microsatellite loci validated across 60 individuals of <i>Macrotermes carbonarius</i> from six sites in Penang, Malaysia (9–13 alleles/locus, HE = 0.751–0.888, PIC = 0.707–0.869), revealed strong population differentiation (FST = 0.282–0.424) and high inbreeding (FIS = 1), indicating limited gene flow and closely related nestmates.",
+     "text_es": "Según el resumen de Lim et al. (2026), siete locus de microsatélites polimórficos validados en 60 individuos de <i>Macrotermes carbonarius</i> de seis localidades de Penang, Malasia (9–13 alelos/locus, HE = 0,751–0,888, PIC = 0,707–0,869), revelaron fuerte diferenciación poblacional (FST = 0,282–0,424) y elevada endogamia (FIS = 1).",
+     "src": [
+      "S1345"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "越南吉仙国家公园觅食季节动态（据摘要）",
+   "heading_en": "Seasonal foraging dynamics in Cat Tien National Park, Vietnam (from abstract)",
+   "heading_es": "Dinámica estacional de forrajeo en el Parque Nacional Cat Tien, Vietnam (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Semenyuk 与 Nguyen（2025）研究，在越南南部吉仙国家公园对包括炭色大白蚁（<i>Macrotermes carbonarius</i>）、暗黄大白蚁（<i>Macrotermes gilvus</i>）、<i>Macrotermes malaccensis</i>、暗头地白蚁（<i>Hypotermes obscuriceps</i>）及双色须白蚁（<i>Hospitalitermes bicolor</i>）在内的 5 种白蚁进行了为期 2 年的逐月地表觅食路线监测。白蚁群落全年维持觅食活动，与月降水量及土壤温度无显著相关；多数物种旱季活动增强、强降雨月份减弱，且旱季仅于夜间觅食，而在雨季除典型的夜间觅食外亦活跃于白昼。",
+     "text_en": "According to the abstract of Semenyuk and Nguyen (2025), a 2-year monthly route count of open foraging in Cat Tien National Park, southern Vietnam, monitored five species: <i>Macrotermes carbonarius</i>, <i>Macrotermes gilvus</i>, <i>Macrotermes malaccensis</i>, <i>Hypotermes obscuriceps</i>, and <i>Hospitalitermes bicolor</i>. Foraging continued year-round without significant correlation to monthly precipitation or soil temperature. Most species increased foraging in dry months and decreased during heavy rains; dry-season foraging occurred exclusively at night, whereas rainy-season foraging included both nocturnal and daytime activity.",
+     "text_es": "Según el resumen de Semenyuk y Nguyen (2025), mediante conteos mensuales en ruta durante dos años en el Parque Nacional Cat Tien (sur de Vietnam), se evaluó el forrajeo de cinco especies: <i>Macrotermes carbonarius</i>, <i>Macrotermes gilvus</i>, <i>Macrotermes malaccensis</i>, <i>Hypotermes obscuriceps</i> y <i>Hospitalitermes bicolor</i>. La comunidad mantuvo actividad todo el año sin correlación significativa con la precipitación ni la temperatura mensual del suelo. La mayoría intensificó su actividad en meses secos y la redujo con lluvias intensas, forrajeando solo de noche en la estación seca y tanto de día como de noche en la estación lluviosa.",
+     "src": [
+      "S1790"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "越南吉仙国家公园白蚁蚁丘密度与生物量（据摘要）",
+   "heading_en": "Termite mound density and biomass in Cat Tien National Park, Vietnam (from abstract)",
+   "heading_es": "Densidad de montículos y biomasa de termitas en el Parque Nacional Cat Tien, Vietnam (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Belyaeva & Tiunov（2010）研究，在越南南部吉仙国家公园 5 类森林生境中共发现 24 种白蚁，包括广义鼻白蚁科（Rhinotermitidae）1 种和白蚁科（Termitidae）23 种（以大白蚁亚科 Macrotermitinae 为主）。样地蚁丘平均密度为 68 座/公顷，主要属于 3 种大白蚁属物种；对黄球白蚁（<i>Globitermes sulphureus</i>）、<i>Microcerotermes burmanicus</i>、炭色大白蚁（<i>Macrotermes carbonarius</i>）、暗黄大白蚁（<i>Macrotermes gilvus</i>）、马六甲大白蚁（<i>Macrotermes malaccensis</i>）和暗头地白蚁（<i>Hypotermes obscuriceps</i>）共 6 座蚁丘的破坏性采样显示，单巢个体数介于 65,000 至 3,150,000 头，鲜重生物量介于 185 至 2,440 g。仅筑丘大白蚁属（<i>Macrotermes</i>）保守估计即达 250 万头/公顷、鲜重 20.5 kg/公顷，食土与食凋落物白蚁平均约 60 头/m²。",
+     "text_en": "According to the abstract of Belyaeva & Tiunov (2010), five forest habitats in Cat Tien National Park (Southern Vietnam) harbored 24 termite species: 1 Rhinotermitidae sensu lato and 23 Termitidae (predominantly Macrotermitinae). Mound density averaged 68/ha, mainly of three <i>Macrotermes</i> species. Destructive sampling of six mounds (<i>Globitermes sulphureus</i>, <i>Microcerotermes burmanicus</i>, <i>Macrotermes carbonarius</i>, <i>Macrotermes gilvus</i>, <i>Macrotermes malaccensis</i>, and <i>Hypotermes obscuriceps</i>) yielded 65,000 to 3,150,000 individuals and 185 to 2,440 g live weight per nest. Nesting <i>Macrotermes</i> alone reached a conservative 2.5 million individuals and 20.5 kg live weight per hectare.",
+     "text_es": "Según el resumen de Belyaeva & Tiunov (2010), cinco hábitats forestales del Parque Nacional Cat Tien (sur de Vietnam) registraron 24 especies (1 Rhinotermitidae sensu lato y 23 Termitidae), con una densidad media de 68 montículos/ha. El muestreo destructivo de seis montículos (incluidos <i>Macrotermes carbonarius</i>, <i>Macrotermes gilvus</i>, <i>Macrotermes malaccensis</i>, <i>Globitermes sulphureus</i>, <i>Microcerotermes burmanicus</i> y <i>Hypotermes obscuriceps</i>) arrojó 65.000–3.150.000 individuos por nido y 2,5 millones/ha (20,5 kg peso vivo/ha) solo para <i>Macrotermes</i>.",
+     "src": [
+      "S1629"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -76,6 +136,26 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1228",
+   "citation": "Alia Diyana, M. H., Appalasamy, S., Arumugam, N. & Boon, J. G. 2019. A study of a termite chemical defense fluid compound of Macrotermes carbonarius. IOP Conference Series: Earth and Environmental Science 269: 012009.",
+   "url": "https://doi.org/10.1088/1755-1315/269/1/012009"
+  },
+  {
+   "id": "S1345",
+   "citation": "Lim, L., Von, K. Y. & Ab Majid, A. H. 2026. Development and characterization of polymorphic microsatellite markers for Macrotermes carbonarius (Blattodea: Termitidae). Journal of Insect Science.",
+   "url": "https://doi.org/10.1093/jisesa/ieag008"
+  },
+  {
+   "id": "S1790",
+   "citation": "Semenyuk, I. & Nguyen, T. V. 2025. Seasonal dynamic of termite foraging (Isoptera) in Cat Tien National Park (South Vietnam). Tạp chí Khoa học và Công nghệ nhiệt đới 32.",
+   "url": "https://doi.org/10.58334/vrtc.jtst.n32.01"
+  },
+  {
+   "id": "S1629",
+   "citation": "Belyaeva, N. V. & Tiunov, A. V. 2010. Termites (Isoptera) in forest ecosystems of Cat Tien National Park (Southern Vietnam). Biology Bulletin.",
+   "url": "https://doi.org/10.1134/s1062359010040072"
   }
  ],
  "originals": []

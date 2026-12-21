@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "澳大利亚的间断分布",
@@ -61,6 +61,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "COII 序列与肠道微生物组",
+   "heading_en": "COII sequence and gut microbiome profile",
+   "heading_es": "Secuencia COII y perfil del microbioma intestinal",
+   "paragraphs": [
+    {
+     "text": "根据 Abdul Rahman 等（2015）研究，采自美国亚利桑那州的边白蚁属（<i>Marginitermes</i>）标本 8MH1 与 9MH1 提供了该属首次线粒体 COII 序列及首次非培养肠道微生物组数据：COII 序列将其归入木白蚁科（Kalotermitidae），与形态学判断一致。扩增子测序显示其肠道读段中细菌占 98.5%、古菌占 0.0%、原生生物占 0.2%，并保有丰富的拟杆菌门共生菌 <i>Candidatus</i> Vestibaculum（OTU105，占 8%–22%）；研究者指出该共生菌是此前仅见于木白蚁科（Kalotermitidae）的鞭毛虫 <i>Staurojoenina</i> 的已知体表共生体。",
+     "text_en": "According to Abdul Rahman et al. (2015), specimens 8MH1 and 9MH1 of <i>Marginitermes</i> from Arizona, USA yielded both the first mitochondrial COII sequences and the first culture-independent gut microbiome profile for the genus: COII placed them within Kalotermitidae, matching morphological expectations. Amplicon sequencing recovered 98.5% bacteria, 0.0% archaea, and 0.2% protists, with abundant populations (8%–22%) of <i>Candidatus</i> Vestibaculum (OTU105), a known epibiont of the flagellate <i>Staurojoenina</i> restricted to Kalotermitidae.",
+     "text_es": "Según Abdul Rahman et al. (2015), los ejemplares 8MH1 y 9MH1 de <i>Marginitermes</i> de Arizona (EE. UU.) aportaron tanto las primeras secuencias mitocondriales COII como el primer perfil independiente de cultivo del microbioma intestinal del género: COII los ubicó en Kalotermitidae, en coincidencia con la morfología. La secuenciación registró un 98,5 % de bacterias, un 0,0 % de arqueas y un 0,2 % de protistas, con poblaciones abundantes (8 %–22 %) de <i>Candidatus</i> Vestibaculum (OTU105), un epibionte conocido del flagelado <i>Staurojoenina</i> exclusivo de Kalotermitidae.",
+     "src": [
+      "S0135"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +92,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0135",
+   "citation": "Abdul Rahman, N., Parks, D. H., Willner, D. L., Engelbrektson, A. L., Goffredi, S. K., Warnecke, F., Scheffrahn, R. H. & Hugenholtz, P. 2015. A molecular survey of Australian and North American termite genera indicates that vertical inheritance is the primary force shaping termite gut microbiomes. Microbiome 3: 5.",
+   "url": "https://doi.org/10.1186/s40168-015-0067-8"
   }
  ],
  "originals": []

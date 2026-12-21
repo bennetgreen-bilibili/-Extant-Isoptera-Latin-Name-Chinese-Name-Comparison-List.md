@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "研究记述",
@@ -38,6 +38,21 @@
      "text_es": "Según el resumen, Liang et al. (2017) compararon especímenes del este de Taiwán con las descripciones originales de las otras 44 especies de <i>Stylotermes</i> y los describieron como la nueva especie <i>Stylotermes halumicus</i>."
     }
    ]
+  },
+  {
+   "heading": "肠道共生鞭毛虫的分子多样性",
+   "heading_en": "Molecular diversity of symbiotic gut flagellates",
+   "heading_es": "Diversidad molecular de los flagelados intestinales simbiontes",
+   "paragraphs": [
+    {
+     "text": "根据 Radek 等（2023）研究，该研究对 2015 年采自中国的穿山甲杆白蚁（<i>Stylotermes halumicus</i>，采集号 CHI15-156，COII 序列与 KY449049 完全一致）进行了肠道鞭毛虫 SSU rRNA 基因扩增。在所得的 19 个副基体门（Parabasalia）克隆中共鉴定出 3 个系统型（序列相似度 >99.5%）：11 个克隆落入广义鼻白蚁科 <i>Pseudotrichonympha</i> 属的辐射支系中，其余 2 个系统型（分别含 5 个和 3 个克隆）则与细瘦异白蚁（<i>Heterotermes tenuis</i>）体内的 <i>Cthulhu</i> 鞭毛虫高度近缘（序列差异 <3.5%），隶属于 Honigbergiellida；使用尖鞭毛虫目（Oxymonadida）特异性引物未获扩增产物。",
+     "text_en": "According to Radek et al. (2023), SSU rRNA amplification from the gut of <i>Stylotermes halumicus</i> collected in China in 2015 (CHI15-156; COII identical to KY449049) yielded a 19-clone parabasalid library comprising three phylotypes (>99.5% sequence similarity): 11 clones fell within the radiation of <i>Pseudotrichonympha</i> from Rhinotermitidae (sensu lato), while the other two phylotypes (5 and 3 clones) were closely related (<3.5% divergence) to a <i>Cthulhu</i> flagellate from <i>Heterotermes tenuis</i> in Honigbergiellida. No PCR products were obtained with Oxymonadida-specific primers.",
+     "text_es": "Según Radek et al. (2023), la amplificación de ARNr SSU del intestino de <i>Stylotermes halumicus</i> recolectada en China en 2015 (CHI15-156; COII idéntica a KY449049) generó una biblioteca de 19 clones de parabasálidos con tres filotipos (similitud >99,5 %): 11 clones pertenecían a la radiación de <i>Pseudotrichonympha</i> de Rhinotermitidae (sensu lato), mientras que los otros dos filotipos (5 y 3 clones) resultaron muy cercanos (<3,5 % de divergencia) a un flagelado del género <i>Cthulhu</i> de <i>Heterotermes tenuis</i> en Honigbergiellida. No se obtuvieron productos de PCR con cebadores específicos para Oxymonadida.",
+     "src": [
+      "S0320"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -55,6 +70,11 @@
    "id": "S0250",
    "citation": "Liang, W.-R.; Wu, C.-C.; Li, H.-F. 2017. Discovery of a Cryptic Termite Genus, Stylotermes (Isoptera: Stylotermitidae), in Taiwan, With the Description of a New Species. Annals of the Entomological Society of America.",
    "doi": "10.1093/aesa/sax034"
+  },
+  {
+   "id": "S0320",
+   "citation": "Radek, R.; Platt, K.; Öztas, D.; Šobotník, J.; Sillam-Dussès, D.; Hanus, R.; Brune, A. 2023. New insights into the coevolutionary history of termites and their gut flagellates: Description of Retractinympha glossotermitis gen. nov. sp. nov. (Retractinymphidae fam. nov.). Frontiers in Ecology and Evolution 11: 1111484.",
+   "url": "https://doi.org/10.3389/fevo.2023.1111484"
   }
  ]
 }

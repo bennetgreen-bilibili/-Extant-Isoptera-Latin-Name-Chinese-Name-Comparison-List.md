@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "与同属种的形态比较",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类描述",
+   "heading_en": "Taxonomic description",
+   "heading_es": "Descripción taxonómica",
+   "paragraphs": [
+    {
+     "text": "据摘要，Cancello 与 Bandeira（2023，原文发表年份 1992）描述了象白蚁亚科（Nasutitermitinae）大颚型兵蚁类群的新属新种三角马库希白蚁（<i>Macuxitermes triceratops</i>）。模式标本采自巴西罗赖马州马拉卡岛（3°27′N，61°21′W）林内腐烂倒木中；兵蚁二型，其头部颊部膨肿、大兵蚁具丘状隆起、小兵蚁具显著突起，连同工蚁上颚形态构成了马库希白蚁属（<i>Macuxitermes</i>）的鉴别特征。",
+     "text_en": "According to the abstract of Cancello & Bandeira (2023; originally published 1992), <i>Macuxitermes triceratops</i> was described as a new genus and species of mandibulate-soldier Nasutitermitinae from a rotten fallen tree trunk inside forest on the Island of Maracá, Roraima, Brazil. Diagnostic characters of the genus include the swollen cheek-like sides of the soldier head, pimple-like elevations in major soldiers, conspicuous protuberances in minor soldiers, and worker mandible morphology.",
+     "text_es": "Según el resumen de Cancello & Bandeira (2023; publicado originalmente en 1992), <i>Macuxitermes triceratops</i> se describió como un nuevo género y especie de Nasutitermitinae con soldados mandibulados a partir de material colectado en un tronco caído podrido en la isla de Maracá, Roraima, Brasil. Los caracteres diagnósticos del género incluyen los lados cefálicos hinchados en los soldados, elevaciones pustulosas en soldados mayores, protuberancias conspicuas en soldados menores y la morfología mandibular de las obreras.",
+     "src": [
+      "S1730"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0078",
    "citation": "Postle, A. C. & Scheffrahn, R. H. 2016. A new termite (Isoptera, Termitidae, Syntermitinae, Macuxitermes) from Colombia. ZooKeys, 587.",
    "url": "https://doi.org/10.3897/zookeys.587.7557"
+  },
+  {
+   "id": "S1730",
+   "citation": "Cancello, E. M., & Bandeira, A. G. 1992 (indexed 2023). Macuxitermes triceratops (Isoptera; Termitidae; Nasutitermitinae), a new genus and species from island of Maracá, Roraima. Papéis Avulsos de Zoologia 38: 1–8.",
+   "url": "https://doi.org/10.11606/0031-1049.1992.38.p1-8"
   }
  ]
 }

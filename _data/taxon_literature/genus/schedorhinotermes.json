@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "兵蚁二型、分布与火烧后存活",
@@ -130,6 +130,66 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "翅面微纳结构与分飞策略",
+   "heading_en": "Wing micro/nano architecture and dispersal flight strategy",
+   "heading_es": "Micro y nanoarquitectura alar y estrategia de vuelo de dispersión",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Watson 等（2011）研究，雨中白昼分飞的象白蚁属（<i>Nasutitermes</i>）和锯白蚁属（<i>Microcerotermes</i>）翅面具有疏水微纳结构以应对飞行的雨滴；相比之下，雨后（多在夜间）分飞的长鼻白蚁属（<i>Schedorhinotermes</i>）翅面呈亲水微纳结构且表面能较高，便于在水分充足的建巢地点滞留，其角质层对亲水硅珠、4 µm 疏水微珠及三种花粉等微粒的黏附力均强于对照的蜡蝉（<i>Desudaba psittacus</i>）。",
+     "text_en": "According to the abstract of Watson et al. (2011), <i>Nasutitermes</i> sp. and <i>Microcerotermes</i> sp. fly during daylight rain periods and possess hydrophobic wing micro/nano structures to contend with falling droplets, whereas <i>Schedorhinotermes</i> sp. flies after rain (typically at night) and displays hydrophilic wing structuring with high surface energy that facilitates capture in water-rich colonization sites and produces stronger particle adhesion than the superhydrophobic planthopper <i>Desudaba psittacus</i>.",
+     "text_es": "Según el resumen de Watson et al. (2011), <i>Nasutitermes</i> sp. y <i>Microcerotermes</i> sp. vuelan durante lluvias diurnas y presentan micro/nanoestructuras hidrófobas en sus alas para afrontar las gotas, mientras que <i>Schedorhinotermes</i> sp. vuela después de la lluvia (generalmente de noche) y exhibe estructuras hidrófilas de alta energía superficial que facilitan su captura en sitios ricos en agua para la colonización y generan mayor adhesión de partículas que el fulgoromorfo <i>Desudaba psittacus</i>.",
+     "src": [
+      "S1416"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "印度尼西亚松木处理诱饵野外测试",
+   "heading_en": "Field palatability of treated pine wood",
+   "heading_es": "Palatabilidad en campo de madera de pino tratada",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Arinana 等（2020）研究，在印度尼西亚西爪哇茂物（Bogor）林学院植物园测试经蒸煮、蒸汽、热蒸气压（1 bar，105 ℃）和烘箱处理的苏门答腊松（<i>Pinus merkusii</i>）木样，共吸引长鼻白蚁属（<i>Schedorhinotermes</i>）、小白蚁属（<i>Microtermes</i>）、扭白蚁属（<i>Capritermes</i>）和大白蚁属（<i>Macrotermes</i>）4 属地下白蚁取食，其中热蒸气压处理木样的受袭频率与受损强度最高。",
+     "text_en": "According to the abstract of Arinana et al. (2020), field tests in Bogor, West Java, Indonesia, evaluating differently treated <i>Pinus merkusii</i> wood stakes recorded attacks by <i>Schedorhinotermes</i>, <i>Microtermes</i>, <i>Capritermes</i>, and <i>Macrotermes</i> species. Hot vapor pressure-treated wood (1 bar, 105 °C for 5 h) exhibited the highest attack frequency and damage intensity.",
+     "text_es": "Según el resumen de Arinana et al. (2020), pruebas de campo en Bogor (Java Occidental, Indonesia) con madera de <i>Pinus merkusii</i> sometida a distintos tratamientos registraron ataques de <i>Schedorhinotermes</i>, <i>Microtermes</i>, <i>Capritermes</i> y <i>Macrotermes</i>, siendo la madera tratada con vapor a presión caliente la más atacada.",
+     "src": [
+      "S1648"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁客隐翅虫与寄主特异性",
+   "heading_en": "Termitophilous rove beetles and host specificity",
+   "heading_es": "Estafilínidos termitófilos y especificidad de hospedador",
+   "paragraphs": [
+    {
+     "text": "据摘要，Pasteels 等（2007）调查了新几内亚及邻近岛屿白蚁巢内的 Trichopseniini 族蚁客隐翅虫。此前该地区仅知 1 种与木白蚁科（Kalotermitidae）新白蚁属（<i>Neotermes</i>）共生的种类（<i>Prorhinopsenius neotermitis</i>）；后续自鼻白蚁科（Rhinotermitidae）长鼻白蚁属（<i>Schedorhinotermes</i>）和棒鼻白蚁属（<i>Parrhinotermes</i>）巢群中共采得 11 个新种（分属 <i>Schizelythron</i> 1 种、<i>Schedolimulus</i> 5 种、<i>Parrhinopsenius</i> 4 种及新属 <i>Papuapsenius</i> 1 种），且蚁客—寄主关系可能具属级特异性。相比之下，澳大利亚的长鼻白蚁属（<i>Schedorhinotermes</i>）尚无该族记录，而澳白蚁科（Mastotermitidae）澳白蚁属（<i>Mastotermes</i>）则已知 2 种共生种类。",
+     "text_en": "According to the abstract of Pasteels et al. (2007), surveys of termitophilous staphylinid beetles of the tribe Trichopseniini in New Guinea and adjacent islands expanded the fauna beyond <i>Prorhinopsenius neotermitis</i> (associated with <i>Neotermes</i>, Kalotermitidae) by discovering 11 new species in colonies of <i>Schedorhinotermes</i> and <i>Parrhinotermes</i> (Rhinotermitidae): <i>Schizelythron</i> (1), <i>Schedolimulus</i> (5), <i>Parrhinopsenius</i> (4), and the new genus <i>Papuapsenius</i> (1). Guest–host associations appear specific at the genus level. By contrast, no Trichopseniini have been recorded from Australian <i>Schedorhinotermes</i>, whereas two species occur with <i>Mastotermes</i> (Mastotermitidae) in Australia.",
+     "text_es": "Según el resumen de Pasteels et al. (2007), las colectas de estafilínidos termitófilos de la tribu Trichopseniini en Nueva Guinea e islas adyacentes ampliaron el registro previo (<i>Prorhinopsenius neotermitis</i> con <i>Neotermes</i>, Kalotermitidae) con 11 especies nuevas en colonias de <i>Schedorhinotermes</i> y <i>Parrhinotermes</i> (Rhinotermitidae): <i>Schizelythron</i> (1), <i>Schedolimulus</i> (5), <i>Parrhinopsenius</i> (4) y el nuevo género <i>Papuapsenius</i> (1). Las relaciones huésped-hospedador parecen específicas a nivel de género. En contraste, no existen registros de Trichopseniini en <i>Schedorhinotermes</i> de Australia, aunque dos especies se asocian con <i>Mastotermes</i> (Mastotermitidae).",
+     "src": [
+      "S1717"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "非洲长鼻白蚁属分类及伴生喜蚁谷蛾类群（据摘要）",
+   "heading_en": "African Schedorhinotermes species and associated termitophilous tineid moths (from abstract)",
+   "heading_es": "Especies africanas de Schedorhinotermes y polillas termitófilas asociadas (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Harris（1968）研究，埃塞俄比亚区（非洲）长鼻白蚁属（<i>Schedorhinotermes</i>）的两种代表——臭鼬长鼻白蚁（<i>Schedorhinotermes putorius</i>）和拉曼长鼻白蚁（<i>Schedorhinotermes lamanianus</i>）——得到了异名整理与分布梳理，并给出了有翅成虫和兵蚁品级的检索表及部分生物学记述；研究同时讨论了与宿主密切相关的两种喜蚁鳞翅目谷蛾科昆虫 <i>Paraclystis divisus</i> 和 <i>Paraclystis integer</i> 的异名、分布及其与寄主的关系。",
+     "text_en": "According to the abstract of Harris (1968), the two representatives of <i>Schedorhinotermes</i> in the Ethiopian Region—<i>Schedorhinotermes putorius</i> and <i>Schedorhinotermes lamanianus</i>—were reviewed for synonymy and distribution, with keys to the imago and soldier castes and biological notes. The paper also discusses the synonymy, distribution, and host relationships of two closely associated termitophilous tineid moths, <i>Paraclystis divisus</i> and <i>Paraclystis integer</i>.",
+     "text_es": "Según el resumen de Harris (1968), se revisan la sinonimia y distribución de las dos especies africanas de <i>Schedorhinotermes</i> (<i>Schedorhinotermes putorius</i> y <i>Schedorhinotermes lamanianus</i>), aportando claves para imagos y soldados y notas biológicas, además de discutir las polillas termitófilas <i>Paraclystis divisus</i> y <i>Paraclystis integer</i> (Tineidae).",
+     "src": [
+      "S1640"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -161,6 +221,26 @@
    "id": "S0693",
    "citation": "Hill, G. F. 1933. Australian Rhinotermes (Isoptera). Proceedings of the Royal Society of Victoria (New Series), 45(1): 1–17, Plates I–IV.",
    "url": "https://doi.org/10.5281/zenodo.16464111"
+  },
+  {
+   "id": "S1416",
+   "citation": "Watson, G. S., Cribb, B. W. & Watson, J. A. 2011. Contrasting micro/nano architecture on termite wings: two divergent strategies for optimising success of colonisation flights. PLoS ONE 6(9): e24368.",
+   "url": "https://doi.org/10.1371/journal.pone.0024368"
+  },
+  {
+   "id": "S1648",
+   "citation": "Arinana, A., Fannani, A., Nandika, D., & Haneda, N. F. 2020. Field test on the palatability of the subterranean termites to pine wood with various treatments. Biodiversitas 21: 5763–5771.",
+   "url": "https://doi.org/10.13057/biodiv/d211237"
+  },
+  {
+   "id": "S1717",
+   "citation": "Pasteels, J., Roisin, Y., & Bourguignon, T. 2007. Taxonomy, distribution and host specificity of the termitophile tribe Trichopseniini (Coleoptera: Staphylinidae) in New Guinea and adjacent islands. Insect Systematics & Evolution.",
+   "url": "https://doi.org/10.1163/187631207794760967"
+  },
+  {
+   "id": "S1640",
+   "citation": "Harris, W. V. 1968. African termites of the genus Schedorhinotermes (Isoptera: Rhinotermitidae) and associated termitophiles (Lepidoptera: Tineidae). Proceedings of the Royal Entomological Society of London Series B Taxonomy.",
+   "url": "https://doi.org/10.1111/j.1365-3113.1968.tb00207.x"
   }
  ],
  "originals": []

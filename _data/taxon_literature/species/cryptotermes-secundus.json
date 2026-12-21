@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类地位与澳大利亚的分布",
@@ -30,7 +30,7 @@
      ]
     },
     {
-     "text": "据 Korb（2008）的研究，第二堆砂白蚁（Cryptotermes secundus）筑单块型蚁巢，拟工蚁具全能性，可发育为不育兵蚁、补充型繁殖蚁或有翅繁殖蚁，具体走向取决于群体当时的需求。",
+     "text": "据 Korb（2008）的研究，第二堆砂白蚁（Cryptotermes secundus）筑单块型蚁巢，拟工蚁具全能性，可发育为不育兵蚁、补充型繁殖蚁或有翅成虫，具体走向取决于群体当时的需求。",
      "text_en": "Citing Korb (2008), Cheng and Yang (2014) describes Cryptotermes secundus as building a single-piece nest in which the false workers are totipotent and can develop into sterile soldiers, replacement reproductives or alate reproductives, the outcome depending on the colony's current needs.",
      "text_es": "Citando a Korb (2008), Cheng y Yang (2014) describe a Cryptotermes secundus como constructor de un nido de una sola pieza en el que las falsas obreras son totipotentes y pueden convertirse en soldados estériles, reproductores de reemplazo o reproductores alados, según las necesidades del momento de la colonia.",
      "src": [
@@ -68,6 +68,128 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "基因组与真社会性演化",
+   "heading_en": "Genome and evolution of eusociality",
+   "heading_es": "Genoma y evolución de la eusocialidad",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Harrison 等（2018）研究，第二堆砂白蚁（<i>Cryptotermes secundus</i>）基因组大小为 1.3 Gb；将其与其他白蚁、德国小蠊及 16 种昆虫比较发现，信息素合成与感知相关基因经历了剧烈适应性演化，同时伴随基因调控和品级决定分子机制的重大变化，与膜翅目真社会性演化呈显著趋同。",
+     "text_en": "According to the abstract of Harrison et al. (2018), the drywood termite <i>Cryptotermes secundus</i> has a 1.3-Gb genome; comparisons with other termites, the German cockroach, and 16 additional insects revealed dramatic adaptive changes in genes governing pheromone production and perception, along with major shifts in gene regulation and caste-determination pathways parallel to those in eusocial Hymenoptera.",
+     "text_es": "Según el resumen de Harrison et al. (2018), la termita de madera seca <i>Cryptotermes secundus</i> posee un genoma de 1.3 Gb; las comparaciones con otras termitas, la cucaracha alemana y otros 16 insectos revelaron cambios adaptativos notables en genes de producción y percepción de feromonas, junto con modificaciones en la regulación génica y en la determinación de castas convergentes con los himenópteros eusociales.",
+     "src": [
+      "S0939"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级分化、内分泌与长寿机制",
+   "heading_en": "Caste differentiation, endocrinology, and longevity",
+   "heading_es": "Diferenciación de castas, endocrinología y longevidad",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Weil 等（2007）研究，在第二堆砂白蚁（<i>Cryptotermes secundus</i>）中通过 cDNA 代表性差异分析与定量 PCR，鉴定并部分克隆了 5 个在雌性幼态繁殖蚁中高表达的新基因，并在不同品级（幼态繁殖蚁、建巢繁殖蚁、有翅成虫及雌雄工蚁）和体段（头、胸、腹）中证实了差异表达格局，提示这些基因可能参与繁殖分工的调控。",
+     "text_en": "According to the abstract of Weil et al. (2007), representational difference analysis of cDNAs and quantitative real-time PCR in <i>Cryptotermes secundus</i> identified and partially cloned five novel genes highly expressed in female neotenics, confirming differential expression across castes and body segments (head, thorax, and abdomen) and suggesting a role in regulating reproductive division of labor.",
+     "text_es": "Según el resumen de Weil et al. (2007), mediante análisis diferencial representacional de cDNA y PCR cuantitativa en <i>Cryptotermes secundus</i> se identificaron y clonaron parcialmente cinco genes nuevos altamente expresados en neoténicas hembras, confirmándose patrones diferenciales entre castas y segmentos corporales.",
+     "src": [
+      "S0982"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Korb 与 Katrantzis（2004）研究，第二堆砂白蚁（<i>Cryptotermes secundus</i>）中工蚁与扩散型有翅成虫的发育选择同时受季节和巢内食物可得性调控：未能在季节发育截止期前达标的个体退化回工蚁，而巢内食物减少时产生的扩散型有翅成虫比例升高。",
+     "text_en": "According to the abstract of Korb and Katrantzis (2004), the developmental decision between worker and dispersing sexual phenotypes in <i>Cryptotermes secundus</i> is jointly regulated by season and food availability: individuals failing to meet seasonal deadlines develop back into workers, while reduced food availability in the nest increases the production of dispersing sexuals.",
+     "text_es": "Según el resumen de Korb y Katrantzis (2004), la decisión entre obrero y sexuado dispersor en <i>Cryptotermes secundus</i> está regulada por la estación y la disponibilidad de alimento: quienes no alcanzan el límite estacional regresan al estado obrero, mientras que la reducción de alimento aumenta los alados dispersores.",
+     "src": [
+      "S0983"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Korb 等（2009）研究，在第二堆砂白蚁（<i>Cryptotermes secundus</i>）中，保幼激素（JH）血淋巴滴度在幼虫向若虫转变时下降；有翅成虫与原始繁殖蚁的 JH 滴度较低（低于 200 pg/μL），而幼态补充繁殖蚁高出一个数量级，且退行性蜕皮亦伴随升高的 JH 滴度。蜕皮甾类滴度在若虫期与原始繁殖蚁中总体较低（低于 50 pg/μL），仅在第 3、4 龄若虫及有翅成虫部分个体中升高。",
+     "text_en": "According to the abstract of Korb et al. (2009), hemolymph juvenile hormone (JH) titers in <i>Cryptotermes secundus</i> drop during the larval-to-nymphal transition; JH titers are low in alates and primary reproductives (<200 pg/μL) but an order of magnitude higher in neotenic replacement reproductives, and regressive molts are associated with elevated JH. Ecdysteroid titers remain generally low (<50 pg/μL) in nymphs and primary reproductives, rising only in some third- and fourth-instar nymphs and winged sexuals.",
+     "text_es": "Según el resumen de Korb et al. (2009), los títulos hemolinfáticos de hormona juvenil (JH) en <i>Cryptotermes secundus</i> caen en la transición larva-ninfa; son bajos en alados y reproductores primarios (<200 pg/μL) pero un orden de magnitud mayores en neoténicos de reemplazo, y las mudas regresivas muestran JH elevada. Los ecdisteroides suelen ser bajos (<50 pg/μL), elevándose solo en algunas ninfas de tercer y cuarto estadio y en alados.",
+     "src": [
+      "S0987"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Lin 等（2021）研究，转录组分析在第二堆砂白蚁（<i>Cryptotermes secundus</i>）中识别出一个标志蚁后的共表达基因模块，该模块涵盖独居模式生物生命史调控的核心通路；内分泌操纵实验不支持「营养感知—内分泌—繁殖力轴重编程」足以反转繁殖力与寿命权衡的假说，但揭示了该模块与社会通讯之间的显著关联。",
+     "text_en": "According to the abstract of Lin et al. (2021), transcriptomic analysis of <i>Cryptotermes secundus</i> identified a single module of co-expressed genes characterizing queens and spanning essential life-history regulatory pathways. Endocrine manipulation did not support rewiring of the nutrient-sensing/endocrine/fecundity axis as the sole explanation for reversing the fecundity/longevity trade-off, instead highlighting strong links to social communication.",
+     "text_es": "Según el resumen de Lin et al. (2021), el análisis transcriptómico de <i>Cryptotermes secundus</i> identificó un módulo único de genes coexpresados característico de las reinas en vías esenciales de historia de vida; la manipulación endocrina no respaldó la hipótesis del eje nutrición-endocrino-fecundidad, revelando en cambio vínculos marcados con la comunicación social.",
+     "src": [
+      "S0985"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Korb（2007）研究，在栖居于食物内部的基础干木白蚁第二堆砂白蚁（<i>Cryptotermes secundus</i>）中，占巢群绝大多数的「工蚁」并不表现育幼或高成本的利他协助行为；幼体补充实验显示其发育为有翅成虫或无翅补充繁殖蚁的概率不受巢内幼体数量影响，表明其本质上为大型未成熟后代。",
+     "text_en": "According to the abstract of Korb (2007), in the wood-dwelling drywood termite <i>Cryptotermes secundus</i>, the so-called 'workers' comprising most of the colony exhibit neither brood-caring behavior nor costly altruistic helping. A brood-addition experiment showed that their probability of developing into winged or unwinged replacement reproductives was unaffected by brood number, indicating they are large immature offspring rather than altruistic helpers.",
+     "text_es": "Según el resumen de Korb (2007), en la termita de madera seca <i>Cryptotermes secundus</i> los llamados «obreros» no realizan cuidado de crías ni ayuda altruista costosa; un experimento de adición de crías demostró que su probabilidad de desarrollarse en reproductores alados o ápteros no depende del número de crías en el nido.",
+     "src": [
+      "S0992"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级与衰老相关的转录组差异",
+   "heading_en": "Caste-specific aging transcriptomics",
+   "heading_es": "Transcriptómica del envejecimiento dependiente de la casta",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Monroy Kuhn 等（2019）研究，在巢群仅数百头个体的第二堆砂白蚁（<i>Cryptotermes secundus</i>）中，比较老幼个体转录组发现繁殖蚁出现与 DNA 及蛋白质损伤和转座子活性相关的衰老信号；相比之下，作为全能未成熟个体、仍保有繁殖潜力的工蚁似乎具有更强的抗衰老保护。",
+     "text_en": "According to the abstract of Monroy Kuhn et al. (2019), comparing transcriptomes of young and old individuals in <i>Cryptotermes secundus</i> (which forms small colonies of a few hundred members) revealed aging signatures in reproductives associated with DNA and protein damage and transposable element activity. By contrast, workers—totipotent immatures retaining full reproductive options—appeared better protected against aging.",
+     "text_es": "Según el resumen de Monroy Kuhn et al. (2019), al comparar transcriptomas de individuos jóvenes y viejos en <i>Cryptotermes secundus</i> (sociedades de unos pocos cientos de miembros), los reproductores mostraron signos de envejecimiento asociados a daño en ADN y proteínas y actividad de transposones, mientras que las obreras —inmaduros totipotentes con opciones reproductivas— parecían mejor protegidas frente al envejecimiento.",
+     "src": [
+      "S1001"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道氢周转与木质纤维素降解",
+   "heading_en": "Gut hydrogen turnover during lignocellulose degradation",
+   "heading_es": "Recambio de hidrógeno intestinal durante la degradación de lignocelulosa",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Pester 和 Brune（2007）研究，对第二堆砂白蚁（<i>Cryptotermes secundus</i>）、内华达动白蚁（<i>Zootermopsis nevadensis</i>）及 <i>Reticulitermes santonensis</i> 的高分辨氢微电极与放射性示踪测定表明，后肠每日氢周转率达 9–33 m³ H2/m³ 后肠体积（相当于白蚁呼吸活性的 22%–26%），以 CO2 还原产乙酸为主要耗氢途径，其中第二堆砂白蚁（<i>Cryptotermes secundus</i>）肠道呈较温和的氢积累，反映产氢与耗氢在径向上分布更为均衡。",
+     "text_en": "According to the abstract of Pester and Brune (2007), microsensor and radiotracer measurements across <i>Cryptotermes secundus</i>, <i>Zootermopsis nevadensis</i>, and <i>Reticulitermes santonensis</i> showed daily hindgut H2 turnover rates of 9–33 m³ H2 per m³ hindgut volume (22–26% of termite respiration), dominated by reductive acetogenesis from CO2; moderate H2 accumulation in <i>Cryptotermes secundus</i> indicated a more balanced radial distribution of production and consumption.",
+     "text_es": "Según el resumen de Pester y Brune (2007), las mediciones con microsensores y radiotrazadores en <i>Cryptotermes secundus</i>, <i>Zootermopsis nevadensis</i> y <i>Reticulitermes santonensis</i> revelaron tasas diarias de recambio de H2 de 9–33 m³ por m³ de volumen del intestino posterior (22–26% de la respiración), dominadas por la acetogénesis reductora de CO2; la acumulación moderada en <i>Cryptotermes secundus</i> reflejó un equilibrio radial más uniforme entre producción y consumo.",
+     "src": [
+      "S1025"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁后寿命与衰老基因网络（据摘要）",
+   "heading_en": "Queen lifespan and aging gene networks (from abstract)",
+   "heading_es": "Longevidad de la reina y redes génicas del envejecimiento (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Monroy Kuhn 等（2020，预印本）研究，对第二堆砂白蚁（<i>Cryptotermes secundus</i>）蚁后超过 15 年的存活概率追踪与全生命周期转录组分析显示，其最长寿命为 13 年，中位最长寿命为 11.0 年。基因表达时间序列与共表达网络分析表明，蚁后呈非渐进式衰老：差异表达基因网络仅在晚年（10 岁以后）集中出现，反映了应激、衰退、防御与修复相关的剧烈生理变化，包括表观遗传调控、转座元件活性改变以及蛋白质稳态网络中蛋白质降解、合成与折叠的同步上调；作者指出这种由转录因子 <i>cnc</i>（人类 <i>nrf</i> 同源基因）介导的蛋白质稳态重塑可能是蚁后长寿的核心机制。",
+     "text_en": "According to the abstract of Monroy Kuhn et al. (2020, preprint), tracking survival probabilities for over 15 years alongside whole-lifespan transcriptome analyses revealed that queens of <i>Cryptotermes secundus</i> reach a maximum lifespan of 13 years and a median maximum longevity of 11.0 years. Co-expression network analyses showed a non-gradual aging pattern characterized by gene networks becoming differentially expressed late in life (after age 10), reflecting stress, decline, defense, and repair across epigenetic control, transposable element activity, and the proteostasis network—including simultaneous upregulation of protein degradation, synthesis, and folding consistent with a <i>cnc</i>-mediated stress response.",
+     "text_es": "Según el resumen de Monroy Kuhn et al. (2020, prepublicación), el seguimiento de la supervivencia durante más de 15 años y los análisis transcriptómicos de todo el ciclo vital mostraron que las reinas de <i>Cryptotermes secundus</i> alcanzan una longevidad máxima de 13 años y una longevidad máxima mediana de 11.0 años. Las redes de coexpresión revelaron un envejecimiento no gradual en el que los cambios diferenciales aparecen tardíamente (tras los 10 años), reflejando estrés, declive, defensa y reparación a nivel epigenético, de elementos transponibles y de la red de proteostasis, con regulación simultánea al alza de la degradación, síntesis y plegamiento proteicos mediada por <i>cnc</i>.",
+     "src": [
+      "S1311"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁后寿命与非线性衰老基因网络",
+   "heading_en": "Queen longevity and nonlinear senescence gene networks",
+   "heading_es": "Longevidad de la reina y redes génicas de senescencia no lineal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Monroy Kuhn 等（2021）研究，历时 15 年测定第二堆砂白蚁（<i>Cryptotermes secundus</i>）蚁后存活率并结合全寿命已知龄期转录组分析显示：蚁后最长寿命 13 年，中位最大寿命 11.0 年。基因共表达网络揭示其衰老呈非线性特征，差异表达网络主要在 10 岁以后（临近死亡前）集中激活，涉及表观遗传调控、转座子活性以及蛋白稳态网络重塑（蛋白质合成、折叠与自噬降解同时上调）。",
+     "text_en": "According to the abstract of Monroy Kuhn et al. (2021), 15-year survival tracking and lifespan-wide transcriptomics in <i>Cryptotermes secundus</i> queens documented a maximum lifespan of 13 years (median maximum 11.0 years). Gene co-expression networks indicated nonlinear senescence, with abrupt physiological upheaval after age 10 involving epigenetic control, transposable elements, and simultaneous upregulation of protein synthesis, folding, and autophagy.",
+     "text_es": "Según el resumen de Monroy Kuhn et al. (2021), un seguimiento de 15 años y transcriptómica en reinas de <i>Cryptotermes secundus</i> registró una longevidad máxima de 13 años (mediana 11,0 años). Las redes de coexpresión revelaron una senescencia no lineal con alteración abrupta tras los 10 años, implicando epigenética, transposones y reajuste de la proteostasis.",
+     "src": [
+      "S1510"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -84,6 +206,56 @@
    "id": "S0643",
    "citation": "Hill, G. F. 1925. Termites from the Australian Region: Descriptions of New Species and hitherto undescribed Castes. Proceedings of the Royal Society of Victoria 37 (N.S.), Pt. II: 206–228.",
    "url": "https://doi.org/10.5281/zenodo.16384911"
+  },
+  {
+   "id": "S0939",
+   "citation": "Harrison, M. C., Jongepier, E., Robertson, H. M., Arning, N., Bitard-Feildel, T., Chao, H., Childers, C. P. & Dinh, H. et al. 2018. Hemimetabolous genomes reveal molecular basis of termite eusociality. Nature Ecology & Evolution.",
+   "url": "https://doi.org/10.1038/s41559-017-0459-1"
+  },
+  {
+   "id": "S0982",
+   "citation": "Weil, T., Rehli, M., & Korb, J. 2007. Molecular basis for the reproductive division of labour in a lower termite. BMC Genomics.",
+   "url": "https://doi.org/10.1186/1471-2164-8-198"
+  },
+  {
+   "id": "S0983",
+   "citation": "Korb, J., & Katrantzis, S. 2004. Influence of environmental conditions on the expression of the sexual dispersal phenotype in a lower termite: implications for the evolution of workers in termites. Evolution & Development.",
+   "url": "https://doi.org/10.1111/j.1525-142x.2004.04042.x"
+  },
+  {
+   "id": "S0987",
+   "citation": "Korb, J., Hoffmann, K., & Hartfelder, K. 2009. Endocrine signatures underlying plasticity in postembryonic development of a lower termite, Cryptotermes secundus (Kalotermitidae). Evolution & Development.",
+   "url": "https://doi.org/10.1111/j.1525-142x.2009.00329.x"
+  },
+  {
+   "id": "S0985",
+   "citation": "Lin, S., Werle, J., & Korb, J. 2021. Transcriptomic analyses of the termite, Cryptotermes secundus, reveal a gene network underlying a long lifespan and high fecundity. Communications Biology.",
+   "url": "https://doi.org/10.1038/s42003-021-01892-x"
+  },
+  {
+   "id": "S0992",
+   "citation": "Korb, J. 2007. Workers of a drywood termite do not work. Frontiers in Zoology.",
+   "url": "https://doi.org/10.1186/1742-9994-4-7"
+  },
+  {
+   "id": "S1001",
+   "citation": "Monroy Kuhn, J. M., Meusemann, K. & Korb, J. 2019. Long live the queen, the king and the commoner? Transcript expression differences between old and young in the termite Cryptotermes secundus. PLoS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0210371"
+  },
+  {
+   "id": "S1025",
+   "citation": "Pester, M. & Brune, A. 2007. Hydrogen is the central free intermediate during lignocellulose degradation by termite gut symbionts. The ISME Journal.",
+   "url": "https://doi.org/10.1038/ismej.2007.62"
+  },
+  {
+   "id": "S1311",
+   "citation": "Monroy Kuhn, J. M., Meusemann, K. & Korb, J. 2020. Disentangling the aging network of a termite queen. bioRxiv (preprint).",
+   "url": "https://doi.org/10.1101/2020.12.19.423576"
+  },
+  {
+   "id": "S1510",
+   "citation": "Monroy Kuhn, J. M., Meusemann, K. & Korb, J. 2021. Disentangling the aging gene expression network of termite queens. BMC Genomics, 22.",
+   "url": "https://doi.org/10.1186/s12864-021-07649-4"
   }
  ],
  "originals": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "湖南的分布与别名",
@@ -99,6 +99,81 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "酪胺与章鱼胺调控兵蚁防御行为",
+   "heading_en": "Tyraminergic and octopaminergic modulation of soldier defense",
+   "heading_es": "Modulación tiraminérgica y octopaminérgica de la defensa del soldado",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ishikawa 等（2016）研究，在山林原白蚁（<i>Hodotermopsis sjostedti</i>）中，高效液相色谱显示兵蚁脑与食道下神经节的酪胺（TA）水平及脑内章鱼胺（OA）水平均高于拟工蚁；免疫组化表明支配上颚肌、触角神经、中央复合体、食道下神经节及胸腹神经节的 TA/OA 神经元在兵蚁中特异性膨大。药理学施用 TA 可促进拟工蚁的防御行为，表明 TA/OA 水平升高诱导了兵蚁的高攻击性与防御行为。",
+     "text_en": "According to the abstract of Ishikawa et al. (2016), HPLC analyses in <i>Hodotermopsis sjostedti</i> showed higher tyramine (TA) levels in the brain and suboesophageal ganglion (SOG) and higher octopamine (OA) levels in the brain of soldiers than in pseudergates. Immunohistochemistry revealed soldier-specific enlargement of TA/OA neurons innervating mandibular muscles, antennal nerves, central complex, SOG, and thoracic/abdominal ganglia, and pharmacological TA application promoted defensive behavior in pseudergates.",
+     "text_es": "Según el resumen de Ishikawa et al. (2016), en <i>Hodotermopsis sjostedti</i> los análisis por HPLC mostraron niveles más altos de tiramina (TA) en el cerebro y el ganglio subesofágico y de octopamina (OA) en el cerebro de los soldados que en los pseudoergados. Las neuronas TA/OA que inervan músculos mandibulares y ganglios resultaron agrandadas específicamente en soldados, y la aplicación farmacológica de TA indujo conducta defensiva en pseudoergados.",
+     "src": [
+      "S1008"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "保幼激素滴度与品级分化",
+   "heading_en": "Juvenile hormone titers and caste differentiation",
+   "heading_es": "Niveles de hormona juvenil y diferenciación de castas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Cornette 等（2008）研究，液相色谱—质谱测定显示山林原白蚁（<i>Hodotermopsis sjostedti</i>）血淋巴保幼激素（JH）滴度波动于 20–720 pg/μL 之间；在拟工蚁静止蜕皮和前兵蚁分化期间出现 JH 峰值，而有翅成虫蜕皮前则无此峰值，兵蚁分化伴随高 JH 滴度、若虫向有翅成虫分化伴随低 JH 滴度，且补充繁殖蚁的 JH 滴度出人意料地偏低。",
+     "text_en": "According to the abstract of Cornette et al. (2008), LC-MS quantification in <i>Hodotermopsis sjostedti</i> showed hemolymph juvenile hormone (JH) titers ranging from 20 to 720 pg/μL; JH peaked during pseudergate stationary molts and presoldier differentiation but not prior to imaginal molts, with soldier differentiation linked to high JH, nymph-to-alate differentiation to low JH, rising JH in maturing female alates, and unexpectedly low JH in neotenics.",
+     "text_es": "Según el resumen de Cornette et al. (2008), la cuantificación por LC-MS en <i>Hodotermopsis sjostedti</i> mostró títulos hemolinfáticos de hormona juvenil (HJ) entre 20 y 720 pg/μL; la HJ alcanzó picos en mudas estacionarias de pseudoobreras y diferenciación de presoldados pero no antes de la muda imaginal, asociándose niveles altos a soldados, bajos a la transición ninfa-alado, crecientes en hembras aladas maduras y sorprendentemente bajos en neoténicos.",
+     "src": [
+      "S1015"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "13C 标记纤维素消化的代谢组分析",
+   "heading_en": "Metabolomic profiling of 13C-labelled cellulose digestion",
+   "heading_es": "Perfilado metabolómico de la digestión de celulosa marcada con 13C",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Tokuda 等（2014）研究，向湿木白蚁山林原白蚁（<i>Hodotermopsis sjostedti</i>）饲喂 13C 标记纤维素并进行原位代谢组学追踪表明，宿主内源性纤维素酶分泌在消化过程中发挥重要作用，而后肠细菌的重要贡献在于对纤维糊精或纤维二糖进行磷酸解；同时证实白蚁通过肛交哺获取并裂解微生物组织以获得必需氨基酸。",
+     "text_en": "According to the abstract of Tokuda et al. (2014), metabolomic tracking of 13C-cellulose catabolism in the dampwood termite <i>Hodotermopsis sjostedti</i> confirmed a significant role for host endogenous cellulases, indicated that hindgut bacteria contribute substantially through phosphorolysis of cellodextrins or cellobiose, and provided evidence that essential amino acids are acquired via lysis of microbial tissue obtained through proctodaeal trophallaxis.",
+     "text_es": "Según el resumen de Tokuda et al. (2014), el seguimiento metabolómico in situ del catabolismo de celulosa marcada con 13C en <i>Hodotermopsis sjostedti</i> confirmó un papel importante de las celulasas endógenas del hospedador, señaló la fosforólisis bacteriana de celodextrinas o celobiosa en el intestino posterior y evidenció la obtención de aminoácidos esenciales mediante lisis de tejido microbiano adquirido por trofalaxia proctodeal.",
+     "src": [
+      "S1065"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Ciboulot 同源基因参与兵蚁上颚形态建成",
+   "heading_en": "Ciboulot homolog in soldier-specific morphogenesis",
+   "heading_es": "Homólogo de Ciboulot en la morfogénesis del soldado",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Koshikawa 等（2010）研究，在山林原白蚁（<i>Hodotermopsis sjostedti</i>）兵蚁分化期间，肌动蛋白结合蛋白基因 <i>HsjCib</i>（<i>Ciboulot</i> 同源基因，由单基因转录产生多种异构体）在发育中的上颚及头部高表达，与其异速生长一致；作者认为该基因作为下游效应基因参与兵蚁头部形态建成与神经重组。",
+     "text_en": "According to the abstract of Koshikawa et al. (2010), the actin-binding protein gene <i>HsjCib</i> (a <i>Ciboulot</i> homolog producing multiple isoforms from a single gene) is highly expressed in developing mandibles and heads during soldier differentiation of <i>Hodotermopsis sjostedti</i>, matching allometric growth and implicating it in cephalic morphogenesis and neural reorganization.",
+     "text_es": "Según el resumen de Koshikawa et al. (2010), el gen <i>HsjCib</i> (homólogo de <i>Ciboulot</i> con múltiples isoformas) se expresa intensamente en las mandíbulas y la cabeza durante la diferenciación de soldados de <i>Hodotermopsis sjostedti</i>, en consonancia con su crecimiento alométrico, sugiriendo un papel en la morfogénesis cefálica y reorganización neural.",
+     "src": [
+      "S1397"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "无生殖力的类兵蚁间型",
+   "heading_en": "Non-reproductive soldier-like intercastes",
+   "heading_es": "Intercastas soldado-reproductoras no fértiles",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Koshikawa 等（2004）研究，在山林原白蚁（<i>Hodotermopsis sjostedti</i>，原文置于 Termopsidae，现置于原白蚁科 Hodotermopsidae）中发现兼具兵蚁与繁殖蚁特征的类兵蚁间型。形态测量与组织学检查表明其起源于拟工蚁、若虫或 6 龄幼虫，虽具相对发达的性腺，但雌虫卵巢与雄虫储精囊内分别未见成熟卵母细胞与精子，证实该间型不具生殖能力。",
+     "text_en": "According to the abstract of Koshikawa et al. (2004), soldier-like intercastes combining soldier and reproductive traits were discovered in <i>Hodotermopsis sjostedti</i> (placed under Termopsidae in the title; now Hodotermopsidae). Morphometric and histological analyses indicated they arise from pseudergates, nymphs, or sixth-instar larvae; despite relatively well-developed gonads, mature oocytes and spermatozoa were absent, demonstrating they lack reproductive ability.",
+     "text_es": "Según el resumen de Koshikawa et al. (2004), se hallaron intercastas tipo soldado en <i>Hodotermopsis sjostedti</i> (citada bajo Termopsidae; hoy Hodotermopsidae), originadas a partir de pseudoobreros, ninfas o larvas de sexto estadio. Aunque poseían gónadas desarrolladas, carecían de ovocitos maduros y espermatozoides, resultando infértiles.",
+     "src": [
+      "S1663"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -120,6 +195,31 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1008",
+   "citation": "Ishikawa, Y., Aonuma, H., Sasaki, K. & Miura, T. 2016. Tyraminergic and octopaminergic modulation of defensive behavior in termite soldier. PLoS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0154230"
+  },
+  {
+   "id": "S1015",
+   "citation": "Cornette, R., Gotoh, H., Koshikawa, S. & Miura, T. 2008. Juvenile hormone titers and caste differentiation in the damp-wood termite Hodotermopsis sjostedti (Isoptera, Termopsidae). Journal of Insect Physiology.",
+   "url": "https://doi.org/10.1016/j.jinsphys.2008.04.017"
+  },
+  {
+   "id": "S1065",
+   "citation": "Tokuda, G., Tsuboi, Y., Kihara, K., Saitou, S., Moriya, S., Lo, N., & Kikuchi, J. 2014. Metabolomic profiling of 13C-labelled cellulose digestion in a lower termite: insights into gut symbiont function. Proceedings of the Royal Society B.",
+   "url": "https://doi.org/10.1098/rspb.2014.0990"
+  },
+  {
+   "id": "S1397",
+   "citation": "Koshikawa, S., Cornette, R., Matsumoto, T. & Miura, T. 2010. The homolog of Ciboulot in the termite (Hodotermopsis sjostedti): a multimeric beta-thymosin involved in soldier-specific morphogenesis. BMC Developmental Biology, 10: 63.",
+   "url": "https://doi.org/10.1186/1471-213x-10-63"
+  },
+  {
+   "id": "S1663",
+   "citation": "Koshikawa, S., Matsumoto, T., & Miura, T. 2004. Soldier-like intercastes in the rotten-wood termite Hodotermopsis sjostedti (Isoptera: Termopsidae). Zoological Science 21: 583.",
+   "url": "https://doi.org/10.2108/zsj.21.583"
   }
  ],
  "originals": []

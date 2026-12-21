@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "1949 年世界名录中的异名",
@@ -83,6 +83,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "粪粒形态作为无损监测指标的局限性",
+   "heading_en": "Limitations of fecal pellet morphometrics as a monitoring marker",
+   "heading_es": "Limitaciones de la morfometría de excrementos como marcador",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zega 等（2020）研究，对长颚堆砂白蚁（<i>Cryptotermes dudleyi</i>）孤雌／无后群与成熟巢群及 3 种食料（草、阔叶材、针叶材）条件下粪粒物理特征（最大径、对角宽、二维表面积与周长）的初步检测显示，各特征均值与范围随采集条件变化显著，尚不足以单独作为稳定准确的物种鉴别标记。",
+     "text_en": "According to the abstract of Zega et al. (2020), preliminary measurements of fecal pellet maximum diameter, diagonal width, 2D surface area, and perimeter in orphaned and mature colonies of <i>Cryptotermes dudleyi</i> across three diets (grass, hardwood, softwood) showed distinct means and ranges depending on collection conditions, indicating these features alone are not yet robust as standalone species markers.",
+     "text_es": "Según el resumen de Zega et al. (2020), la medición preliminar del diámetro máximo, anchura diagonal, área superficial 2D y perímetro de las heces de <i>Cryptotermes dudleyi</i> en tres dietas (gramíneas, madera dura y blanda) mostró medias y rangos dependientes de la procedencia, resultando insuficientes por sí solos como marcadores estables de especie.",
+     "src": [
+      "S1204"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "木质素酚醛树脂改性木材抗白蚁评价",
+   "heading_en": "Resistance to lignin–phenol–formaldehyde modified wood",
+   "heading_es": "Resistencia de madera modificada con resina lignina-fenol-formaldehído",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Karthäuser 等（2026）研究，以木质素裂解产物（LCP）替代 30%（w/w）苯酚制成的酚醛树脂（LPF）与传统酚醛树脂（PF）处理欧洲赤松边材后，非选择试验均降低了长颚堆砂白蚁（<i>Cryptotermes dudleyi</i>）和北美散白蚁（<i>Reticulitermes flavipes</i>）造成的失重，且选择试验证实处理无杀生毒性；按 EN 117（2023）外观评级，因取食方式不同，长颚堆砂白蚁（<i>Cryptotermes dudleyi</i>）的受损评级较北美散白蚁更重。",
+     "text_en": "According to the abstract of Karthäuser et al. (2026), Pinus sylvestris sapwood impregnated with phenol-formaldehyde (PF) or lignin-cleavage-product PF resin (30% w/w phenol replacement) reduced mass loss from both <i>Cryptotermes dudleyi</i> and <i>Reticulitermes flavipes</i> in non-biocidal tests. Under EN 117 (2023) visual ratings, <i>Cryptotermes dudleyi</i> produced worse resistance scores than <i>Reticulitermes flavipes</i> due to differing modes of attack.",
+     "text_es": "Según el resumen de Karthäuser et al. (2026), la madera tratada con resinas PF y LPF (30 % de sustitución con lignina) redujo la pérdida de masa ante <i>Cryptotermes dudleyi</i> y <i>Reticulitermes flavipes</i> de manera no biocida, aunque la evaluación visual EN 117 (2023) fue más severa para <i>Cryptotermes dudleyi</i>.",
+     "src": [
+      "S1956"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -109,6 +139,16 @@
    "id": "S0724",
    "citation": "Bacchus, S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7. London: Tropical Development and Research Institute.",
    "url": ""
+  },
+  {
+   "id": "S1204",
+   "citation": "Zega, S. L. D., Fajar, A., Himmi, S. K., Adi, D. S., Tarmadi, D., Nandika, D. & Yusuf, S. 2020. Examination of fecal pellet physical characteristics of an invasive drywood termite, Cryptotermes dudleyi (Isoptera: Kalotermitidae). IOP Conference Series: Materials Science and Engineering, 935(1): 012050.",
+   "url": "https://doi.org/10.1088/1757-899x/935/1/012050"
+  },
+  {
+   "id": "S1956",
+   "citation": "Karthäuser, J., Candelier, K., Damay, J., Pignolet, L., & Militz, H. 2026. Comparison of termite resistance of wood modified with lignin cleavage products-phenol-formaldehyde and phenol-formaldehyde resins against subterranean and drywood termites. Holzforschung.",
+   "url": "https://doi.org/10.1515/hf-2025-0090"
   }
  ],
  "originals": [

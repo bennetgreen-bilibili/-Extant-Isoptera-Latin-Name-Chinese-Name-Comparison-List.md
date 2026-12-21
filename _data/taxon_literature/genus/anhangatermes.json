@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属级分类修订与 4 新种（据摘要）",
+   "heading_en": "Taxonomic revision and four new species (from abstract)",
+   "heading_es": "Revisión taxonómica y cuatro nuevas especies (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 de Oliveira、da Cunha 与 Constantino（2014）研究，修订了食土白蚁属魔白蚁属（<i>Anhangatermes</i>，象白蚁亚科 Nasutitermitinae），新描述 4 个物种：魔鬼魔白蚁（<i>Anhangatermes anhanguera</i>）、宽头魔白蚁（<i>Anhangatermes eurycephalus</i>）、茹鲁埃纳魔白蚁（<i>Anhangatermes juruena</i>）与多毛魔白蚁（<i>Anhangatermes pilosus</i>）。该研究首次依据多毛魔白蚁描述了本属有翅成虫，首次详述工蚁砂囊结构，更新属征并提供基于兵蚁和工蚁的物种检索表，同时将本属地理分布范围扩展至巴西中部塞拉多（Cerrado）地区。",
+     "text_en": "According to the abstract of de Oliveira, da Cunha, and Constantino (2014), the soil-feeding genus <i>Anhangatermes</i> (Nasutitermitinae) was revised with four new species described: <i>Anhangatermes anhanguera</i>, <i>Anhangatermes eurycephalus</i>, <i>Anhangatermes juruena</i>, and <i>Anhangatermes pilosus</i>. The study provides the first description of the genus imago (based on <i>Anhangatermes pilosus</i>), the first detailed account of worker gizzard armature, an updated genus diagnosis, a soldier- and worker-based key, and extends the known range to the Cerrado region of Central Brazil.",
+     "text_es": "Según el resumen de de Oliveira, da Cunha y Constantino (2014), se revisó el género humívoro <i>Anhangatermes</i> (Nasutitermitinae) describiendo cuatro nuevas especies: <i>Anhangatermes anhanguera</i>, <i>Anhangatermes eurycephalus</i>, <i>Anhangatermes juruena</i> y <i>Anhangatermes pilosus</i>. Se describe por primera vez el imago del género (a partir de <i>Anhangatermes pilosus</i>) y en detalle la armadura de la molleja obrera, se actualiza el diagnóstico genérico con una clave de soldados y obreras, y se amplía su distribución al Cerrado del centro de Brasil.",
+     "src": [
+      "S1777"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0649",
    "citation": "Constantino, R. 1990. Anhangatermes macarthuri, a new genus and species of soil-feeding nasute termite from Amapá, Brazil (Isoptera, Termitidae, Nasutitermitinae). Goeldiana Zoologia, 3: 1–6.",
    "url": "https://archive.org/details/Goeldianazoolog00"
+  },
+  {
+   "id": "S1777",
+   "citation": "de Oliveira, D. E., da Cunha, H. F. & Constantino, R. 2014. A taxonomic revision of the soil-feeding termite genus Anhangatermes (Isoptera: Termitidae: Nasutitermitinae). Zootaxa 3869(5): 2.",
+   "url": "https://doi.org/10.11646/zootaxa.3869.5.2"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "美国唯一的木白蚁属成员",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "害虫属性与科普资料（据摘要）",
+   "heading_en": "Pest status and extension profile (from abstract)",
+   "heading_es": "Estatus como plaga y ficha técnica (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Velenovsky 与 Scheffrahn（2018）发布的佛罗里达大学 UF/IFAS 推广资料（EENY-699/IN1208），邻近木白蚁（<i>Kalotermes approximatus</i>，木白蚁科 Kalotermitidae）被归类为“不常见的建筑害虫”，但已有部分侵染建筑的记录；该 5 页资料概述了其鉴定特征、分布、历史、生物学与防治管理信息。",
+     "text_en": "According to the abstract of Velenovsky and Scheffrahn (2018), a five-page UF/IFAS extension fact sheet (EENY-699/IN1208) classifies <i>Kalotermes approximatus</i> (Kalotermitidae) as an uncommon structural pest, although some infestations have been recorded, and provides information on its identification, distribution, history, biology, and management.",
+     "text_es": "Según el resumen de Velenovsky y Scheffrahn (2018), una ficha técnica de cinco páginas publicada por UF/IFAS (EENY-699/IN1208) clasifica a <i>Kalotermes approximatus</i> (Kalotermitidae) como una plaga estructural poco común, aunque se han registrado algunas infestaciones, y reúne información sobre su identificación, distribución, historia, biología y manejo.",
+     "src": [
+      "S1317"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0406",
    "citation": "Cabrera, B. J.; Scheffrahn, R. H. 2001 (revised 2005). Western Drywood Termite, Incisitermes minor (Hagen) (Insecta: Isoptera: Kalotermitidae). EDIS, University of Florida (EENY-248/IN526).",
    "doi": "10.32473/edis-in526-2005"
+  },
+  {
+   "id": "S1317",
+   "citation": "Velenovsky, J. F. & Scheffrahn, R. H. 2018. Dark Southern Drywood Termite (suggested common name) Kalotermes approximatus Snyder (Insecta: Blattodea: Kalotermitidae). EDIS.",
+   "url": "https://doi.org/10.32473/edis-in1208-2018"
   }
  ]
 }

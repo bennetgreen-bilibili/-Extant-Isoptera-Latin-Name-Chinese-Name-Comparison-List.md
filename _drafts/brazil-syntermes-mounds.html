@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可怕聚白蚁 Syntermes dirus 废土堆系统（据 Martin et al. 2018 Current Biology）</title>
+<style>
+  :root {
+    --bg: #0f1210;
+    --panel: rgba(20, 24, 21, 0.9);
+    --line: rgba(242, 236, 222, 0.14);
+    --grid: rgba(242, 236, 222, 0.08);
+    --text: #f0ebe0;
+    --muted: #9e998b;
+    --accent: #e5a044;
+    --accent-soft: rgba(229, 160, 68, 0.18);
+    --earth: #7e5c3e;
+    --earth-dark: #3b2a1d;
+    --leaf: #8eb478;
+    --danger: #d65c4c;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; width: 100%; height: 100%;
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    overflow: hidden;
+  }
+  .frame {
+    width: 100vw; height: 100vh;
+    display: grid; grid-template-rows: auto 1fr auto;
+    padding: 20px 30px 18px; gap: 12px;
+    background:
+      linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px),
+      radial-gradient(circle at 42% 38%, #181d19 0%, #0f1210 70%);
+    background-size: 32px 32px, 32px 32px, 100% 100%;
+  }
+  header {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+    border-bottom: 1px solid var(--line); padding-bottom: 10px;
+  }
+  h1 { margin: 0; font-size: clamp(19px, 2vw, 28px); font-weight: 700; }
+  .sub { margin-top: 4px; font-size: 13px; color: var(--muted); }
+  .cite {
+    text-align: right; font-size: 12px; line-height: 1.5; color: #d6cfc0;
+    border: 1px solid var(--line); background: var(--panel);
+    padding: 6px 12px; border-radius: 8px; white-space: nowrap;
+  }
+  .cite span { color: var(--muted); }
+
+  main {
+    display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(300px, 0.88fr);
+    gap: 16px; min-height: 0;
+  }
+  .card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel);
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .card-head {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 9px 14px; border-bottom: 1px solid var(--grid);
+    font-size: 12.5px; font-weight: 600; color: #ddd6c7;
+  }
+  .card-head small { font-weight: 400; color: var(--muted); }
+  .card-body { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 8px; }
+  .right-col { display: grid; grid-template-rows: auto 1fr; gap: 12px; min-height: 0; }
+
+  .stats-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 14px;
+  }
+  .stat {
+    border: 1px solid var(--grid); background: rgba(255,255,255,0.03);
+    border-radius: 8px; padding: 8px 10px;
+  }
+  .stat .k { font-size: 11px; color: var(--muted); }
+  .stat .v { font-size: 16px; font-weight: 700; color: var(--accent); margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .stat .s { font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+
+  footer {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  }
+  .note { font-size: 11.5px; color: var(--muted); }
+  .controls {
+    display: flex; gap: 6px; padding: 6px 10px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--panel);
+    transition: opacity 0.25s ease;
+  }
+  .controls.hidden { opacity: 0; pointer-events: none; }
+  button {
+    appearance: none; border: 1px solid var(--line); background: rgba(255,255,255,0.04);
+    color: var(--text); padding: 6px 12px; border-radius: 7px; font-size: 12px; cursor: pointer;
+  }
+  button.active { background: var(--accent); border-color: var(--accent); color: #16120c; font-weight: 700; }
+  button.active-myth { background: var(--danger); border-color: var(--danger); color: #fff; font-weight: 700; }
+
+  svg { width: 100%; height: 100%; display: block; }
+  .excavate {
+    fill: none; stroke: #e5a044; stroke-width: 3; stroke-dasharray: 8 10;
+    stroke-linecap: round; animation: up 1.6s linear infinite;
+  }
+  @keyframes up { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+  .svg-label { font-size: 12.5px; fill: #e9e2d2; font-weight: 600; }
+  .svg-sub { font-size: 11px; fill: #a7a090; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <header>
+    <div>
+      <h1>巴西 4,000 年巨型锥形土堆：不是蚁巢，是地下隧道废土堆</h1>
+      <div class="sub">研究地：巴西东北部半干旱林地（Caatinga）｜ 物种：可怕聚白蚁 <i>Syntermes dirus</i></div>
+    </div>
+    <div class="cite">
+      <strong>Martin, Funch, Hanson &amp; Yoo (2018)</strong> · <i>Current Biology</i><br>
+      <span>DOI: 10.1016/j.cub.2018.09.061</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 左：单丘剖面与地下觅食隧道 -->
+    <section class="card">
+      <div class="card-head">
+        <span>A. 单座土堆剖面机制（非居住巢腔）</span>
+        <small>单丘均值：高约 2.5 m · 直径约 9 m</small>
+      </div>
+      <div class="card-body">
+        <svg viewBox="0 0 720 430" aria-label="可怕聚白蚁土堆与地下隧道剖面">
+          <defs>
+            <linearGradient id="soilB" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3c2b1e"/>
+              <stop offset="100%" stop-color="#19130e"/>
+            </linearGradient>
+            <linearGradient id="pileG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#946c49"/>
+              <stop offset="100%" stop-color="#60442d"/>
+            </linearGradient>
+          </defs>
+
+          <!-- 地面与土壤 -->
+          <rect x="0" y="232" width="720" height="198" fill="url(#soilB)"/>
+          <line x1="0" y1="232" x2="720" y2="232" stroke="rgba(242,236,222,0.24)" stroke-width="1.6"/>
+
+          <!-- 落叶层示意 -->
+          <g fill="#8eb478" opacity="0.65">
+            <ellipse cx="90" cy="229" rx="18" ry="3.5"/>
+            <ellipse cx="145" cy="228" rx="14" ry="3"/>
+            <ellipse cx="575" cy="229" rx="20" ry="3.5"/>
+            <ellipse cx="635" cy="228" rx="16" ry="3"/>
+          </g>
+
+          <!-- 锥形废土堆（实心，无居住巢腔） -->
+          <path d="M 186 232 Q 286 202 346 92 Q 360 72 374 92 Q 434 202 534 232 Z"
+                fill="url(#pileG)" stroke="rgba(242,236,222,0.25)" stroke-width="1.8"/>
+
+          <!-- 中心排土竖井（仅在建造排土期连通） -->
+          <rect x="352" y="106" width="16" height="202" rx="4" fill="#231912"/>
+
+          <!-- 地下水平觅食隧道网络 -->
+          <path d="M 60 308 L 660 308" stroke="#1e150f" stroke-width="16" stroke-linecap="round"/>
+          <path d="M 122 308 L 122 232" stroke="#1e150f" stroke-width="9"/>
+          <path d="M 225 308 L 225 232" stroke="#1e150f" stroke-width="9"/>
+          <path d="M 498 308 L 498 232" stroke="#1e150f" stroke-width="9"/>
+          <path d="M 608 308 L 608 232" stroke="#1e150f" stroke-width="9"/>
+          <path d="M 290 308 L 290 366 L 430 366 L 430 308" fill="none" stroke="#1e150f" stroke-width="11"/>
+
+          <!-- 废土向上搬运路径 -->
+          <path class="excavate" d="M 248 308 L 356 308 L 360 112"/>
+          <path class="excavate" d="M 472 308 L 364 308 L 360 112"/>
+
+          <!-- 实心废土堆标注 -->
+          <text x="360" y="182" text-anchor="middle" fill="#f3ead9" font-size="14" font-weight="700">实心废土堆（无巢腔）</text>
+          <text x="360" y="202" text-anchor="middle" fill="#d3c2ac" font-size="11.5">矿物颗粒 OSL 测年：距今 690–3,820 年</text>
+
+          <!-- 标尺 -->
+          <line x1="186" y1="252" x2="534" y2="252" stroke="rgba(242,236,222,0.45)" stroke-width="1"/>
+          <text x="360" y="268" text-anchor="middle" class="svg-sub">平均直径 ≈ 9 m</text>
+          <line x1="556" y1="82" x2="556" y2="232" stroke="rgba(242,236,222,0.45)" stroke-width="1"/>
+          <text x="566" y="160" class="svg-sub">高 ≈ 2.5 m</text>
+
+          <!-- 隧道标注 -->
+          <text x="122" y="218" text-anchor="middle" class="svg-sub" fill="#9bc79a">夜间觅食出口（落叶）</text>
+          <text x="608" y="218" text-anchor="middle" class="svg-sub" fill="#9bc79a">夜间觅食出口</text>
+          <text x="360" y="392" text-anchor="middle" class="svg-label">深层互联地下觅食隧道网络</text>
+
+          <!-- 旧观念划叉覆盖 -->
+          <g id="mythBox" style="opacity:0; transition:opacity 0.25s ease; pointer-events:none">
+            <rect x="196" y="114" width="328" height="84" rx="10" fill="rgba(26,16,14,0.94)" stroke="#d65c4c" stroke-width="1.8"/>
+            <text x="360" y="148" text-anchor="middle" fill="#f3c1ba" font-size="16" font-weight="700">旧观念：巨型“白蚁摩天巢”</text>
+            <text x="360" y="174" text-anchor="middle" fill="#c7aba6" font-size="12">误认为地面土堆是白蚁主巢室所在</text>
+            <line x1="222" y1="184" x2="498" y2="128" stroke="#e26656" stroke-width="4" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 右：定量指标 + 规则分布示意 -->
+    <div class="right-col">
+      <section class="card">
+        <div class="card-head">
+          <span>论文关键实测与估算指标</span>
+          <small>Martin et al., 2018</small>
+        </div>
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="k">总覆盖面积</div>
+            <div class="v">~230,000 km²</div>
+            <div class="s">近似大不列颠岛面积</div>
+          </div>
+          <div class="stat">
+            <div class="k">土堆总数估算</div>
+            <div class="v">~2 亿座</div>
+            <div class="s">规则过离散空间格局</div>
+          </div>
+          <div class="stat">
+            <div class="k">累计挖掘土方</div>
+            <div class="v">&gt;10 km³</div>
+            <div class="s">≈ 4,000 座胡夫金字塔</div>
+          </div>
+          <div class="stat">
+            <div class="k">OSL 测年范围</div>
+            <div class="v">690–3,820 年</div>
+            <div class="s">土堆中心矿物颗粒年代</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <span>B. 规则均匀分布格局（俯视示意）</span>
+          <small>并非随机扎堆</small>
+        </div>
+        <div class="card-body">
+          <svg id="patternSvg" viewBox="0 0 320 205" aria-label="规则均匀分布的土堆阵列示意"></svg>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="note">※ 图中剖面与俯视阵列为论文机制示意图，非实地航拍/实测坐标图 ｜ 资料整理：termite-extant-isoptera.org</div>
+    <div class="controls" id="controls">
+      <button id="btnTruth" class="active">实测真相：废土堆</button>
+      <button id="btnMyth">旧观念对比</button>
+      <button id="btnHide">隐藏按钮（H）</button>
+    </div>
+  </footer>
+</div>
+
+<script>
+  // 生成近似六边形/规则间距土堆点阵（示意 over-dispersed pattern）
+  const svg = document.getElementById('patternSvg');
+  const ns = 'http://www.w3.org/2000/svg';
+  const rows = 5, cols = 7, dx = 40, dy = 34;
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const cx = 36 + c * dx + (r % 2 ? dx / 2 : 0) + (Math.sin(r * 3 + c * 5) * 3);
+      const cy = 28 + r * dy + (Math.cos(r * 4 + c * 2) * 3);
+      if (cx > 294) continue;
+      const halo = document.createElementNS(ns, 'circle');
+      halo.setAttribute('cx', cx.toFixed(1));
+      halo.setAttribute('cy', cy.toFixed(1));
+      halo.setAttribute('r', '10');
+      halo.setAttribute('fill', 'rgba(229,160,68,0.16)');
+      svg.appendChild(halo);
+      const dot = document.createElementNS(ns, 'circle');
+      dot.setAttribute('cx', cx.toFixed(1));
+      dot.setAttribute('cy', cy.toFixed(1));
+      dot.setAttribute('r', '4.2');
+      dot.setAttribute('fill', '#c98e46');
+      svg.appendChild(dot);
+    }
+  }
+  const cap = document.createElementNS(ns, 'text');
+  cap.setAttribute('x', '160');
+  cap.setAttribute('y', '196');
+  cap.setAttribute('text-anchor', 'middle');
+  cap.setAttribute('class', 'svg-sub');
+  cap.textContent = '地下隧道排土效率驱动自组织等距排布';
+  svg.appendChild(cap);
+
+  const mythBox = document.getElementById('mythBox');
+  const btnTruth = document.getElementById('btnTruth');
+  const btnMyth = document.getElementById('btnMyth');
+  const btnHide = document.getElementById('btnHide');
+  const controls = document.getElementById('controls');
+
+  btnTruth.onclick = () => {
+    mythBox.style.opacity = '0';
+    btnTruth.className = 'active';
+    btnMyth.className = '';
+  };
+  btnMyth.onclick = () => {
+    mythBox.style.opacity = '1';
+    btnTruth.className = '';
+    btnMyth.className = 'active-myth';
+  };
+  btnHide.onclick = () => controls.classList.add('hidden');
+  window.addEventListener('keydown', e => {
+    if (e.key === 'h' || e.key === 'H') controls.classList.toggle('hidden');
+  });
+</script>
+</body>
+</html>

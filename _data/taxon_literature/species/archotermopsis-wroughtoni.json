@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "1920 年的野外生境记录",
@@ -129,6 +129,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "印度喜马偕尔邦海拔分布、分飞与巢群规模",
+   "heading_en": "Elevation, swarming, and colony size in Himachal Pradesh",
+   "heading_es": "Altitud, enjambrazón y tamaño colonial en Himachal Pradesh",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thakur 等（2026）研究，在印度喜马偕尔邦记录的 3 种单木栖食木白蚁中，罗夫顿古白蚁（<i>Archotermopsis wroughtoni</i>）分布海拔达 1,429.02–2,841.23 m，夜间 20:00 后分飞发生于 7–8 月，大型原木内巢群约 250–1,050 头而小树桩内不足 100 头；同区调查的鲍斯新白蚁（<i>Neotermes bosei</i>）于 5–7 月夜间分飞，凹胸杆白蚁（<i>Stylotermes faveolus</i>）两个树干巢群规模约为 1,500 头。",
+     "text_en": "According to the abstract of Thakur et al. (2026), among three one-piece wood-feeding termites in Himachal Pradesh, India, <i>Archotermopsis wroughtoni</i> ranged from 1,429.02 to 2,841.23 m elevation, swarmed nocturnally (post-20:00 h) in July–August, and formed colonies of ~250–1,050 individuals in large logs versus <100 in small stumps; <i>Neotermes bosei</i> swarmed in May–July, and two tree-trunk colonies of <i>Stylotermes faveolus</i> contained ~1,500 individuals each.",
+     "text_es": "Según el resumen de Thakur et al. (2026), entre tres termitas de una sola pieza en Himachal Pradesh, India, <i>Archotermopsis wroughtoni</i> habitó entre 1,429.02 y 2,841.23 m de altitud, realizó vuelos nupciales nocturnos (tras las 20:00 h) en julio-agosto y presentó colonias de ~250–1,050 individuos en troncos grandes frente a <100 en tocones pequeños; <i>Neotermes bosei</i> enjambró en mayo-julio y dos colonias de <i>Stylotermes faveolus</i> reunieron ~1,500 individuos.",
+     "src": [
+      "S1342"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巴基斯坦曼塞赫拉分布与寄主偏好",
+   "heading_en": "Distribution and host preference in Mansehra, Pakistan",
+   "heading_es": "Distribución y preferencia de hospedador en Mansehra, Pakistán",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rahman 等（2023）研究（文中沿用旧科名 Termopsidae，本站现置于古白蚁科 <i>Archotermopsidae</i>），形态测量与 mtDNA COII 条形码证实罗夫顿古白蚁（<i>Archotermopsis wroughtoni</i>）分布于巴基斯坦曼塞赫拉县北部的卡甘、纳兰、马汉德里和肖格兰山谷森林，偏好在雪松（<i>Cedrus deodara</i>）与乔松（<i>Pinus excelsa</i>）腐倒木中筑巢与觅食。",
+     "text_en": "According to the abstract of Rahman et al. (2023) (using the older family name Termopsidae; this site places <i>Archotermopsis</i> in <i>Archotermopsidae</i>), morphometrics and mtDNA COII barcoding confirmed <i>Archotermopsis wroughtoni</i> in Kaghan, Naran, Mahandri, and Shogran valleys of northern Mansehra, Pakistan, preferring decayed logs of <i>Cedrus deodara</i> and <i>Pinus excelsa</i>.",
+     "text_es": "Según el resumen de Rahman et al. (2023) (empleando el nombre antiguo Termopsidae; este sitio ubica a <i>Archotermopsis</i> en <i>Archotermopsidae</i>), la morfometría y el código de barras COII confirmaron a <i>Archotermopsis wroughtoni</i> en los valles de Kaghan, Naran, Mahandri y Shogran (Mansehra, Pakistán), prefiriendo troncos de <i>Cedrus deodara</i> y <i>Pinus excelsa</i>.",
+     "src": [
+      "S1794"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠寄生原生生物新属记述",
+   "heading_en": "Novel hindgut protozoan genus described",
+   "heading_es": "Descripción de un nuevo género de protozoos intestinales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Cutler（1920）研究，在印度罗夫顿古白蚁（<i>Archotermopsis wroughtoni</i>）后肠寄生原生生物的研究中，继此前记述最常见的 <i>Ditrichomonas termitis</i> 之后，作者据此建立了新属 <i>Joenopsis</i>（原文拼作 <i>Jœnopsis</i>），包含 <i>Joenopsis cephalotricha</i> 与 <i>Joenopsis polytricha</i> 两个物种。",
+     "text_en": "According to the abstract of Cutler (1920), following an earlier study of the common hindgut protozoan <i>Ditrichomonas termitis</i> in the Indian termite <i>Archotermopsis wroughtoni</i>, the author established the new genus <i>Joenopsis</i> (spelled <i>Jœnopsis</i> in the text) comprising <i>Joenopsis cephalotricha</i> and <i>Joenopsis polytricha</i>.",
+     "text_es": "Según el resumen de Cutler (1920), tras describir previamente a <i>Ditrichomonas termitis</i> en el intestino posterior de <i>Archotermopsis wroughtoni</i> en la India, el autor propuso el nuevo género <i>Joenopsis</i> con las especies <i>Joenopsis cephalotricha</i> y <i>Joenopsis polytricha</i>.",
+     "src": [
+      "S1824"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -163,6 +208,21 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1342",
+   "citation": "Thakur, H., Verma, K. S., Chandel, R. S. & Jasrotia, P. 2026. Observations on some bio-ecological attributes of cryptic one-piece wood-feeding termites (Blattodea, Isoptera) in Himachal Pradesh (India). Scientific Reports.",
+   "url": "https://doi.org/10.1038/s41598-026-61666-5"
+  },
+  {
+   "id": "S1794",
+   "citation": "Rahman, H. U., Attaullah, S., Mahmood, T. & Ahmad, A. 2023. Distribution, Morphometrics and DNA barcoding of Archotermopsis wroughtoni Desneux (Termopsidae: Blattodea) in District Mansehra, Pakistan. Proceedings of the Pakistan Academy of Sciences B 60(2).",
+   "url": "https://doi.org/10.53560/ppasb(60-2)888"
+  },
+  {
+   "id": "S1824",
+   "citation": "Cutler, D. W. 1920. Protozoa parasitic in termites. Journal of Cell Science.",
+   "url": "https://doi.org/10.1242/jcs.s2-64.255.383"
   }
  ],
  "originals": []

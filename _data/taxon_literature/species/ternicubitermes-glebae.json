@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与兵蚁特征",
+   "heading_en": "Original description and soldier characters",
+   "heading_es": "Descripción original y caracteres del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Sjöstedt（1913）研究，土块三方白蚁（<i>Ternicubitermes glebae</i>）最初置于旧属 <i>Eutermes</i> 的方白蚁亚属（当时记为 <i>Eutermes (Cubitermes) glebae</i>，现置于三方白蚁属（<i>Ternicubitermes</i>）），标本采自乞力马扎罗山（Kilimandjaro）。兵蚁头浅黄色、矩形且两侧笔直、后角宽圆，额部中央仅微隆，具淡色刚毛环的小囟近乎外露；上颚细长、红黑至基部黄褐色，内缘红黄交界处具 1 枚极小齿；前胸背板马鞍形，前后缘均不具缺刻；触角 14 节。",
+     "text_en": "According to Sjöstedt (1913), <i>Ternicubitermes glebae</i> was originally described as <i>Eutermes (Cubitermes) glebae</i> (now in <i>Ternicubitermes</i>) from Kilimanjaro. Soldiers have a pale yellow rectangular head with straight sides and broadly rounded posterior corners, only slightly bulging median frons leaving the small bristled fontanelle nearly open, slender mandibles (red-black distally, yellowish basally) with a minute tooth at the color transition on the inner margin, a saddle-shaped pronotum with unnotched anterior and posterior margins, and 14-segmented antennae.",
+     "text_es": "Según Sjöstedt (1913), <i>Ternicubitermes glebae</i> fue descrita originalmente como <i>Eutermes (Cubitermes) glebae</i> (actualmente en <i>Ternicubitermes</i>) del Kilimanjaro. Los soldados presentan cabeza rectangular amarillo pálido con lados rectos y esquinas posteriores anchamente redondeadas, frente apenas abombada en el centro dejando la pequeña fontanela casi expuesta, mandíbulas finas con un diminuto diente interno en la transición cromática, pronoto en silla de montar sin escotaduras anterior ni posterior, y antenas de 14 artejos.",
+     "src": [
+      "S0644"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0644",
+   "citation": "Sjöstedt, Y. 1913. Über Termiten aus dem inneren Kongo, Rhodesia und Deutsch-Ostafrika. Revue Zoologique Africaine, 2: 354–391.",
+   "url": "https://doi.org/10.5281/zenodo.16268487"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "消化道固氮菌与食粪行为",
@@ -53,6 +53,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "后肠球状螺旋体新种分离（据摘要）",
+   "heading_en": "Novel coccoid spirochete from the hindgut (from abstract)",
+   "heading_es": "Nueva espiroqueta cocoide del intestino posterior (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Dröge 等（2006）研究，自栗色新白蚁（<i>Neotermes castaneus</i>）后肠内容物分离出一株专性厌氧、无运动性的球状螺旋体新种（<i>Spirochaeta coccoides</i>，菌株 SPN1）；该菌发酵单糖、二糖与寡糖生成甲酸、乙酸和乙醇，并具有 β-D-葡萄糖苷酶、α-L-阿拉伯糖苷酶及 β-D-木糖苷酶活性。",
+     "text_en": "According to the abstract of Dröge et al. (2006), an obligately anaerobic, non-motile, coccoid spirochete (strain SPN1) isolated from the hindgut of <i>Neotermes castaneus</i> was described as <i>Spirochaeta coccoides</i> sp. nov.; it ferments mono-, di-, and oligosaccharides to formate, acetate, and ethanol and exhibits beta-D-glucosidase, alpha-L-arabinosidase, and beta-D-xylosidase activities.",
+     "text_es": "Según el resumen de Dröge et al. (2006), se aisló del intestino posterior de <i>Neotermes castaneus</i> una espiroqueta anaerobia estricta, inmóvil y cocoide (cepa SPN1), descrita como <i>Spirochaeta coccoides</i> sp. nov.; fermenta mono-, di- y oligosacáridos produciendo formiato, acetato y etanol, y presenta actividades beta-D-glucosidasa, alfa-L-arabinosidasa y beta-D-xilosidasa.",
+     "src": [
+      "S1049"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠共生菌完整基因组测序",
+   "heading_en": "Complete genome of a hindgut bacterial symbiont",
+   "heading_es": "Genoma completo de una bacteria simbionte intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Abt 等（2012）研究，对分离自栗色新白蚁（<i>Neotermes castaneus</i>）后肠的专性厌氧革兰氏阴性球形菌模式菌株 SPN1T（原名 <i>Spirochaeta coccoides</i>）完成全基因组测序（2,227,296 bp，含 1,866 个蛋白质编码基因与 58 个 RNA 基因），并据生理与基因组特征将其重分类为 <i>Sphaerochaeta coccoides</i> 新组合。",
+     "text_en": "According to the abstract of Abt et al. (2012), complete genome sequencing of strain SPN1T (originally <i>Spirochaeta coccoides</i>), an obligately anaerobic spherical bacterium isolated from the hindgut of <i>Neotermes castaneus</i>, revealed a 2,227,296 bp genome encoding 1,866 proteins and 58 RNA genes, supporting its reclassification as <i>Sphaerochaeta coccoides</i>.",
+     "text_es": "Según el resumen de Abt et al. (2012), la secuenciación del genoma completo de la cepa SPN1T (antes <i>Spirochaeta coccoides</i>), bacteria anaerobia aislada del intestino posterior de <i>Neotermes castaneus</i>, arrojó 2.227.296 pb (1.866 genes codificantes y 58 de ARN), respaldando su reclasificación como <i>Sphaerochaeta coccoides</i>.",
+     "src": [
+      "S1383"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -69,6 +99,16 @@
    "id": "S0719",
    "citation": "Miller, E. M. & Miller, D. B. 1943 [1944]. A preliminary study on the distribution and habits of South Florida termites. Proceedings of the Florida Academy of Sciences, 6(3–4): 101–107 (bound with Miller, E. M. 1943).",
    "url": "https://archive.org/details/proceedingsof67194344flor"
+  },
+  {
+   "id": "S1049",
+   "citation": "Dröge, S., Fröhlich, J., Radek, R. & König, H. 2006. Spirochaeta coccoides sp. nov., a novel coccoid spirochete from the hindgut of the termite Neotermes castaneus. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.72.1.392-397.2006"
+  },
+  {
+   "id": "S1383",
+   "citation": "Abt, B., Han, C., Scheuner, C., Lu, M., Lapidus, A., Nolan, M., Lucas, S., & Hammon, N. 2012. Complete genome sequence of the termite hindgut bacterium Spirochaeta coccoides type strain (SPN1(T)), reclassification in the genus Sphaerochaeta as Sphaerochaeta coccoides comb. nov. Standards in Genomic Sciences.",
+   "url": "https://doi.org/10.4056/sigs.2796069"
   }
  ],
  "originals": []

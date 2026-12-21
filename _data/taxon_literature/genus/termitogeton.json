@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "形态与分布",
@@ -30,6 +30,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1911 年分类位置与种级区分",
+   "heading_en": "Taxonomic placement and species distinction in 1911",
+   "heading_es": "Posición taxonómica y distinción de especies en 1911",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1911）研究，寡脉白蚁属（<i>Termitogeton</i>）当时作为唯一属置于广义中白蚁科（Mesotermitidae）下的寡脉白蚁亚科（Termitogetoninae），现依 2024 年拆分归寡脉白蚁科（Termitogetonidae）；全属各品级高度扁平，前胸背板极小且前缘中央前伸。Holmgren 比较其馆藏标本后驳回了 Desneux 将平坦寡脉白蚁（<i>Termitogeton planus</i>）存疑并入中凹寡脉白蚁（<i>Termitogeton umbilicatus</i>）的处理，指出后者兵蚁体型更大、上颚更长、头缝更明显且额腺更大。",
+     "text_en": "According to Holmgren (1911), <i>Termitogeton</i> was placed as the sole genus of the subfamily Termitogetoninae within the former family Mesotermitidae (now raised to Termitogetonidae under the 2024 classification); all castes are strongly flattened with a very small pronotum produced anteriorly in the middle. Examining both species in his collection, Holmgren rejected Desneux's tentative synonymization of <i>Termitogeton planus</i> with <i>Termitogeton umbilicatus</i>, noting that soldiers of the latter are larger with longer mandibles, more distinct head sutures, and a larger frontal gland.",
+     "text_es": "Según Holmgren (1911), <i>Termitogeton</i> se ubicó como único género de la subfamilia Termitogetoninae dentro de la antigua familia Mesotermitidae (actualmente elevada a Termitogetonidae según la clasificación de 2024); todas las castas son marcadamente aplanadas con un pronoto muy pequeño proyectado hacia adelante en el centro. Tras examinar ambas especies en su colección, Holmgren rechazó la sinonimización tentativa de Desneux entre <i>Termitogeton planus</i> y <i>Termitogeton umbilicatus</i>, señalando que los soldados de esta última son más grandes, con mandíbulas más largas, suturas cefálicas más visibles y glándula frontal mayor.",
+     "src": [
+      "S0856"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类沿革与兵蚁特征",
+   "heading_en": "Taxonomic history and soldier characters",
+   "heading_es": "Historia taxonómica y caracteres del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Maiti（2006）研究，寡脉白蚁属（<i>Termitogeton</i>）由 Desneux 于 1904 年作为白蚁属的亚属建立，后由 Holmgren 于 1911 年提升为属，模式种为中凹寡脉白蚁（<i>Termitogeton umbilicatus</i>）；该属共包含 3 个东洋区物种，兵蚁头壳呈背腹扁平的三角形、后部宽而前端显著收窄、触角 13–15 节、端距式 3:2:2。",
+     "text_en": "According to Maiti (2006), <i>Termitogeton</i> was proposed by Desneux (1904) as a subgenus of <i>Termes</i> and elevated to genus rank by Holmgren (1911), with <i>Termitogeton umbilicatus</i> as its type species; this specialized Oriental genus comprises three species whose soldiers possess a dorsoventrally flattened triangular head capsule that is broad posteriorly and strongly narrowed anteriorly, 13–15 antennal segments, and an apical tibial spur formula of 3:2:2.",
+     "text_es": "Según Maiti (2006), <i>Termitogeton</i> fue propuesto por Desneux (1904) como subgénero de <i>Termes</i> y elevado a género por Holmgren (1911), con <i>Termitogeton umbilicatus</i> como especie tipo; este especializado género oriental abarca tres especies cuyos soldados presentan una cápsula cefálica triangular aplanada dorsoventralmente, ancha posteriormente y muy estrechada en la parte anterior, antenas de 13–15 segmentos y fórmula de espolones tibiales apicales 3:2:2.",
+     "src": [
+      "S0720"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +71,16 @@
    "id": "S0575",
    "citation": "Bourguignon, T. & Roisin, Y. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys, 148: 55–103.",
    "url": "https://doi.org/10.3897/zookeys.148.1826"
+  },
+  {
+   "id": "S0856",
+   "citation": "Holmgren, N. 1911. Termitenstudien. 2. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungl. Svenska Vetenskapsakademiens Handlingar 46(6): 1–88.",
+   "url": "https://archive.org/details/biostor-184511"
+  },
+  {
+   "id": "S0720",
+   "citation": "Maiti, P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.020.04"
   }
  ]
 }

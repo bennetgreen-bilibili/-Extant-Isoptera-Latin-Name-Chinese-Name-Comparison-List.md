@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "澳大利亚的种与检索表",
@@ -198,6 +198,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "哥伦比亚的物种记录",
+   "heading_en": "Species records in Colombia",
+   "heading_es": "Registros de especies en Colombia",
+   "paragraphs": [
+    {
+     "text": "根据 Casalla 等（2016）研究，随着哥伦比亚堆砂白蚁（<i>Cryptotermes colombianus</i>）的描述及曼戈尔德堆砂白蚁（<i>Cryptotermes mangoldi</i>）在加勒比大陆的首次记录，哥伦比亚已知的堆砂白蚁属（<i>Cryptotermes</i>）物种增至 5 种，包括麻头堆砂白蚁（<i>Cryptotermes brevis</i>）、哥伦比亚堆砂白蚁（<i>Cryptotermes colombianus</i>）、筒头堆砂白蚁（<i>Cryptotermes cylindroceps</i>）、长颚堆砂白蚁（<i>Cryptotermes dudleyi</i>）和曼戈尔德堆砂白蚁（<i>Cryptotermes mangoldi</i>）。当时该研究统计新热带区堆砂白蚁属（<i>Cryptotermes</i>）共 34 种（含 2 个化石种、4 个引入种和 28 个特有种），全球共描述 69 种。",
+     "text_en": "According to Casalla et al. (2016), with the description of <i>Cryptotermes colombianus</i> and the first mainland record of <i>Cryptotermes mangoldi</i>, the number of <i>Cryptotermes</i> species recorded from Colombia reached five: <i>Cryptotermes brevis</i>, <i>Cryptotermes colombianus</i>, <i>Cryptotermes cylindroceps</i>, <i>Cryptotermes dudleyi</i>, and <i>Cryptotermes mangoldi</i>. At that time, they tallied 34 Neotropical species (2 fossils, 4 introduced, and 28 endemic) out of 69 described worldwide.",
+     "text_es": "Según Casalla et al. (2016), con la descripción de <i>Cryptotermes colombianus</i> y el primer registro continental de <i>Cryptotermes mangoldi</i>, el número de especies de <i>Cryptotermes</i> registradas en Colombia ascendió a cinco: <i>Cryptotermes brevis</i>, <i>Cryptotermes colombianus</i>, <i>Cryptotermes cylindroceps</i>, <i>Cryptotermes dudleyi</i> y <i>Cryptotermes mangoldi</i>. En ese momento contabilizaron 34 especies neotropicales (2 fósiles, 4 introducidas y 28 endémicas) de un total de 69 descritas en el mundo.",
+     "src": [
+      "S0251"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -229,6 +244,11 @@
    "id": "S0724",
    "citation": "Bacchus, S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7. London: Tropical Development and Research Institute.",
    "url": ""
+  },
+  {
+   "id": "S0251",
+   "citation": "Casalla, R., Scheffrahn, R. H. & Korb, J. 2016. Cryptotermes colombianus a new drywood termite and distribution record of Cryptotermes in Colombia. ZooKeys, 596: 39–52.",
+   "url": "https://doi.org/10.3897/zookeys.596.9080"
   }
  ],
  "originals": []

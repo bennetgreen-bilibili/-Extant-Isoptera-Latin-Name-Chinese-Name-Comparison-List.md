@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革",
@@ -61,6 +61,165 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "菌圃共生与防御细菌",
+   "heading_en": "Fungus-comb symbiosis and defensive bacteria",
+   "heading_es": "Simbiosis del huerto de hongos y bacterias defensivas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Poulsen 等（2014）研究，对纳塔尔大白蚁（<i>Macrotermes natalensis</i>）、其共生鸡枞菌属（<i>Termitomyces</i>）真菌以及工蚁、兵蚁和蚁后肠道宏基因组的测序显示，该共生体系涵盖 128 个已知糖苷水解酶家族中的 111 个；鸡枞菌属（<i>Termitomyces</i>）负责分解复杂多糖，工蚁肠道细菌主要在菌圃第二次通过肠道时完成寡糖的最终消化，而蚁后肠道菌群植物分解潜力显著降低。",
+     "text_en": "According to the abstract of Poulsen et al. (2014), draft genomes of <i>Macrotermes natalensis</i>, its <i>Termitomyces</i> symbiont, and gut metagenomes of workers, soldiers, and a queen encompass 111 of 128 known glycoside hydrolase families; <i>Termitomyces</i> degrades complex polysaccharides while worker gut bacteria primarily finalize oligosaccharide digestion during the second gut passage of comb material, whereas the queen gut microbiota shows sharply reduced plant-decomposing potential.",
+     "text_es": "Según el resumen de Poulsen et al. (2014), los genomas de <i>Macrotermes natalensis</i>, su simbionte <i>Termitomyces</i> y los metagenomas intestinales de obreras, soldados y reina abarcan 111 de las 128 familias conocidas de glucósido hidrolasas; <i>Termitomyces</i> degrada polisacáridos complejos mientras las bacterias del intestino de las obreras completan la digestión de oligosacáridos en el segundo paso intestinal del huerto, en contraste con el reducido potencial degradador de la reina.",
+     "src": [
+      "S0941"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Um 等（2013）研究，从纳塔尔大白蚁（<i>Macrotermes natalensis</i>）巢群分离出的共生芽孢杆菌属（<i>Bacillus</i>）菌株能够产生抗生素 bacillaene A，选择性抑制鸡枞菌属（<i>Termitomyces</i>）的已知及潜在拮抗真菌；比较基因组显示这些菌株彼此高度同源，提示其可能充当保护菌圃培养物的防御性共生菌。",
+     "text_en": "According to the abstract of Um et al. (2013), symbiotic <i>Bacillus</i> strains from <i>Macrotermes natalensis</i> colonies produce the major antibiotic bacillaene A, which selectively inhibits known and putative antagonistic fungi of <i>Termitomyces</i>; comparative genomics revealed high homology among termite-associated strains, suggesting they act as defensive symbionts protecting the fungal cultivar.",
+     "text_es": "Según el resumen de Um et al. (2013), cepas simbióticas de <i>Bacillus</i> aisladas de colonias de <i>Macrotermes natalensis</i> producen el antibiótico bacilaeno A, que inhibe selectivamente hongos antagonistas conocidos y potenciales de <i>Termitomyces</i>; la genómica comparada mostró alta homología entre las cepas asociadas a termitas, sugiriendo un papel defensivo en la protección del cultivo fúngico.",
+     "src": [
+      "S0949"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "伴生放线菌与消化酶获取（据摘要）",
+   "heading_en": "Associated actinomycete and acquired digestive enzymes (from abstract)",
+   "heading_es": "Actinomiceto asociado y enzimas digestivas adquiridas (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kim 等（2014）研究，从南非纳塔尔大白蚁（<i>Macrotermes natalensis</i>）蚁巢中分离的链霉菌属（<i>Streptomyces</i>）菌株 M56 经抗真菌活性导向分离，获得了一种结构罕见的格尔德霉素类似物 natalamycin A，并结合核磁共振波谱、X 射线晶体学和量子化学计算阐明了其三维结构。",
+     "text_en": "According to the abstract of Kim et al. (2014), bioassay-guided fractionation for antifungal activity from <i>Streptomyces</i> strain M56 recovered from a South African nest of <i>Macrotermes natalensis</i> yielded natalamycin A, an unusual geldanamycin analog whose three-dimensional solid- and solution-state structure was elucidated by NMR spectroscopy, X-ray crystallography, and quantum-chemical calculations.",
+     "text_es": "Según el resumen de Kim et al. (2014), el fraccionamiento guiado por actividad antifúngica de la cepa M56 de <i>Streptomyces</i> aislada de un nido sudafricano de <i>Macrotermes natalensis</i> permitió obtener natalamicina A, un análogo inusual de la geldanamicina cuya estructura tridimensional en estado sólido y en solución se determinó mediante resonancia magnética nuclear, cristalografía de rayos X y cálculos químico-cuánticos.",
+     "src": [
+      "S0958"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Martin & Martin（1978）研究，纳塔尔大白蚁（<i>Macrotermes natalensis</i>）成龄工蚁中肠具备降解天然纤维素所需的全部消化酶：其中 Cx-纤维素酶与 β-葡萄糖苷酶至少部分由白蚁自身的中肠上皮与唾腺产生，而 C1-纤维素酶则通过取食巢内生长的共生真菌获取。",
+     "text_en": "According to the abstract of Martin & Martin (1978), the midguts of adult workers of <i>Macrotermes natalensis</i> contain the full suite of enzymes required to digest native cellulose: Cx-cellulases and beta-glucosidases are produced at least partly by the termite's own midgut epithelium and salivary glands, whereas C1-cellulases are acquired by feeding on the fungus growing in their nests.",
+     "text_es": "Según el resumen de Martin & Martin (1978), el intestino medio de las obreras adultas de <i>Macrotermes natalensis</i> contiene todo el conjunto enzimático necesario para digerir celulosa nativa: las Cx-celulasas y beta-glucosidasas son producidas al menos en parte por el epitelio del intestino medio y las glándulas salivales de la propia termita, mientras que las C1-celulasas se adquieren al ingerir el hongo que crece en sus nidos.",
+     "src": [
+      "S0965"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "长寿繁殖蚁的分子调控机制",
+   "heading_en": "Molecular mechanisms of longevity in reproductives",
+   "heading_es": "Mecanismos moleculares de longevidad en reproductores",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Séité 等（2022）研究，结合纳塔尔大白蚁（<i>Macrotermes natalensis</i>）短命不育工蚁、长寿蚁王及跨越 20 年成熟期的 5 个阶段蚁后的转录组、脂质组与代谢组分析，繁殖蚁相对于工蚁上调了 DNA 损伤修复和线粒体功能相关基因，同时下调了抗氧化基因表达且蚁后膜脂过氧化敏感性降低。出人意料的是，繁殖蚁脂肪体中胰岛素样肽 Ilp9 等多个 IIS 通路组分表达上调，但未导致腹膨蚁后出现有害的脂肪堆积，而是将大量资源分配至卵子发生。",
+     "text_en": "According to the abstract of Séité et al. (2022), transcriptomic, lipidomic, and metabolomic analyses of <i>Macrotermes natalensis</i> comparing sterile short-lived workers, long-lived kings, and five stages spanning 20 years of adult queen maturation revealed upregulation of DNA damage repair and mitochondrial functions alongside downregulated antioxidant gene expression and reduced membrane peroxidability in queens. Unexpectedly, several components of the IIS pathway—including an insulin-like peptide, Ilp9—were upregulated in reproductive fat bodies without causing deleterious fat accumulation in physogastric queens, while simple sugars dominated the hemolymph and resources were allocated toward oogenesis.",
+     "text_es": "Según el resumen de Séité et al. (2022), análisis transcriptómicos, lipidómicos y metabolómicos en <i>Macrotermes natalensis</i> (obreros, reyes longevos y cinco etapas de maduración de reinas a lo largo de 20 años) mostraron mayor expresión de reparación del ADN y función mitocondrial, menor expresión de genes antioxidantes y menor peroxidabilidad de membranas en reinas. De forma inesperada, varios componentes de la vía IIS (incluido Ilp9) estaban sobreexpresados en el cuerpo graso sin acumulación perjudicial de grasa.",
+     "src": [
+      "S0988"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "共生鸡枞菌的交配系统",
+   "heading_en": "Mating system of symbiotic Termitomyces",
+   "heading_es": "Sistema de apareamiento de Termitomyces simbiótico",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 De Fine Licht 等（2005）研究，对南非纳塔尔大白蚁（<i>Macrotermes natalensis</i>）菌圃中共生鸡枞菌属（<i>Termitomyces</i>）真菌的核染色与 ITS 测序表明，菌圃培养物与单担孢子培养物均具多核细胞，而多数孢子为单核。菌圃菌丝体含有两种不同的 ITS 类型并在单孢子培养物中分离，首次证实该鸡枞菌属（<i>Termitomyces</i>）共生真菌具有异宗配合交配系统，蚁丘内的菌圃处于异核阶段。",
+     "text_en": "According to the abstract of De Fine Licht et al. (2005), nuclear staining and ITS sequencing of a <i>Termitomyces</i> fungus cultivated by <i>Macrotermes natalensis</i> in South Africa showed that both fungus-comb cultures and single-basidiospore cultures have multinucleate cells, while most spores are uninucleate. The comb mycelium possessed two distinct ITS types that segregated into single ITS types in single-spore cultures, proving for the first time a heterothallic mating system with the fungus garden existing in the heterokaryotic phase.",
+     "text_es": "Según el resumen de De Fine Licht et al. (2005), la tinción nuclear y secuenciación ITS de una especie de <i>Termitomyces</i> asociada a <i>Macrotermes natalensis</i> en Sudáfrica revelaron células multinucleadas tanto en el micelio del jardín como en cultivos monospóricos, con esporas mayoritariamente uninucleadas. El micelio del jardín presentó dos tipos ITS que segregaron en los cultivos monospóricos, demostrando por primera vez un sistema de apareamiento heterotálico con el jardín fúngico en fase heterocariótica.",
+     "src": [
+      "S1000"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "体表共生链霉菌的异黄酮类产物",
+   "heading_en": "Isoflavonoid glycosides from cuticle-associated Streptomyces",
+   "heading_es": "Glucósidos isoflavonoides de Streptomyces asociado a la cutícula",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kang 等（2016）研究，从南非纳塔尔大白蚁（<i>Macrotermes natalensis</i>）体表分离出的共生链霉菌 <i>Streptomyces</i> sp. RB1 中鉴定出 3 个新的异黄酮苷（termisoflavones A–C）以及 8 个已知异黄酮类化合物。这些化合物均未表现出抗真菌或抗菌活性（MIC > 100 μg/mL），但其中化合物 6 与 11 在 25 μM 顺铂剂量下可将顺铂诱导的肾细胞损伤缓解至对照组的 80%。",
+     "text_en": "According to the abstract of Kang et al. (2016), three new isoflavonoid glycosides (termisoflavones A–C) and eight isoflavonoids were isolated from <i>Streptomyces</i> sp. RB1 recovered from the cuticle of the South African termite <i>Macrotermes natalensis</i>. None exhibited antifungal or antimicrobial activity (MIC > 100 μg/mL), although compounds 6 and 11 ameliorated cisplatin-induced kidney cell damage to 80% of the control value at 25 μM cisplatin.",
+     "text_es": "Según el resumen de Kang et al. (2016), se aislaron tres nuevos glucósidos isoflavonoides (termisoflavonas A–C) y ocho isoflavonoides de <i>Streptomyces</i> sp. RB1 obtenido de la cutícula de <i>Macrotermes natalensis</i> en Sudáfrica. Ninguno mostró actividad antifúngica ni antimicrobiana (CMI > 100 μg/mL), pero los compuestos 6 y 11 atenuaron el daño renal inducido por cisplatino (25 μM) hasta el 80% del control.",
+     "src": [
+      "S1080"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁定向振动感知",
+   "heading_en": "Directional vibration sensing in soldiers",
+   "heading_es": "Percepción direccional de vibraciones en soldados",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Hager 和 Kirchner（2014）研究，纳塔尔大白蚁（<i>Macrotermes natalensis</i>）兵蚁受袭时叩击头部产生脉冲振动信号以警报工蚁撤离并招募邻近兵蚁；双振动平台实验证实兵蚁利用信号到达左右两侧足部的时间差进行定向趋振定位，最短可分辨 0.2 ms 的延迟。",
+     "text_en": "According to the abstract of Hager and Kirchner (2014), <i>Macrotermes natalensis</i> soldiers drum their heads against the substrate when attacked, recruiting nearby soldiers and sending workers retreating; dual-platform experiments demonstrated that soldiers localize vibration sources via arrival-time differences between left and right legs, detecting delays as short as 0.2 ms (vibrotropotaxis).",
+     "text_es": "Según el resumen de Hager y Kirchner (2014), los soldados de <i>Macrotermes natalensis</i> golpean la cabeza contra el sustrato al ser atacados para alertar a las obreras y reclutar soldados; experimentos con dos plataformas móviles demostraron que se orientan mediante diferencias en el tiempo de llegada entre ambos lados del cuerpo, detectando retrasos de apenas 0.2 ms.",
+     "src": [
+      "S1139"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菌圃特征挥发性萜烯组与合成酶基因（据摘要）",
+   "heading_en": "Fungus-garden volatile terpenome and biosynthetic enzyme (from abstract)",
+   "heading_es": "Terpenoma volátil del jardín de hongos y enzima biosintética (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kreuzenbeck 等（2022）研究，纳塔尔大白蚁（<i>Macrotermes natalensis</i>）菌圃及鸡枞菌属（<i>Termitomyces</i>）菌结释放的特征挥发物以 α-蒎烯、莰烯和 D-柠檬烯为主；基因组挖掘与异源表达证实一个高表达基因编码罕见的双功能单/倍半萜环化酶，可合成菌圃优势挥发物莰烯与 D-柠檬烯。",
+     "text_en": "According to the abstract of Kreuzenbeck et al. (2022), volatile profiling of <i>Macrotermes natalensis</i> fungus combs and <i>Termitomyces</i> nodules identified α-pinene, camphene, and d-limonene as the most abundant terpenes; genome mining and heterologous expression demonstrated a highly expressed bifunctional mono-/sesquiterpene cyclase producing camphene and d-limonene.",
+     "text_es": "Según el resumen de Kreuzenbeck et al. (2022), el perfil de volátiles del jardín de hongos de <i>Macrotermes natalensis</i> y los nódulos de <i>Termitomyces</i> reveló α-pineno, canfeno y d-limoneno como los terpenos más abundantes; la minería genómica y expresión heteróloga confirmaron una ciclasa bifuncional de mono-/sesquiterpenos productora de canfeno y d-limoneno.",
+     "src": [
+      "S1156"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "季节性淹水稀树草原中的蚁丘岛屿与空间格局（据摘要）",
+   "heading_en": "Mound islands and spatial patterns in seasonally flooded savannas (from abstract)",
+   "heading_es": "Islas de montículos y patrones espaciales en sabanas estacionalmente inundadas (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Jürgens 等（2022）研究，在非洲中南部季节性淹水景观中，纳塔尔大白蚁（<i>Macrotermes natalensis</i>）修筑的大型蚁丘在雨季形成相对干燥的孤立“岛屿”，为不耐水涝的树木及相关动物提供避难所，而周围受季节性积水、厌氧土壤及大型植食动物啃食影响的基质仅能生长草本植物。旱季该白蚁会尝试建立新巢群与新蚁丘，但成功形成新蚁丘岛屿的事件较为罕见。基于赞比亚卡富埃国家公园 Dundumwezi 案例研究及卡富埃国家公园、班韦乌卢平原／卡桑卡国家公园周边的遥感影像空间分析证实，均质生境中大型蚁丘巢群间的竞争导致了高度规则的空间分布格局。",
+     "text_en": "According to the abstract of Jürgens et al. (2022), large mounds built by <i>Macrotermes natalensis</i> in seasonally inundated landscapes of southern central Africa form relatively dry isolated islands during the rainy season, providing refuges for flood-intolerant trees and associated fauna, whereas the surrounding matrix—subject to seasonal waterlogging, anaerobic soils, and megaherbivore browsing—supports only grasses and herbs. New colonies and mounds are attempted during the dry season, but successful formation of new termitaria islands appears rare. A case study at Dundumwezi in Kafue National Park, Zambia, together with remote sensing analyses around Kafue National Park and the Bangweulu Plains / Kasanka National Park, confirmed that competition among large colonies in homogeneous habitats generates very regular spatial patterns.",
+     "text_es": "Según el resumen de Jürgens et al. (2022), los grandes montículos de <i>Macrotermes natalensis</i> en paisajes estacionalmente inundados del centro-sur de África forman islas aisladas y relativamente secas durante la estación lluviosa, ofreciendo refugio a árboles intolerantes a la inundación y fauna asociada, mientras que la matriz circundante —sometida a encharcamiento estacional, suelos anaerobios y ramoneo de megaherbívoros— solo sustenta gramíneas y vegetación herbácea. En la estación seca intentan establecer nuevas colonias y montículos, aunque la formación exitosa de nuevas islas parece poco frecuente. El estudio de caso en Dundumwezi (Parque Nacional de Kafue, Zambia) y los análisis por teledetección en Kafue y las llanuras de Bangweulu / Parque Nacional de Kasanka confirmaron que la competencia entre grandes colonias en hábitats homogéneos produce patrones espaciales muy regulares.",
+     "src": [
+      "S1303"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "脱脂有翅成虫粉在肉鸡饲料中的应用（据摘要）",
+   "heading_en": "Defatted winged termite meal in broiler chicken diets (from abstract)",
+   "heading_es": "Harina desgrasada de alados en dietas de pollos de engorde (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kolobe 等（2026）研究，将含 53.34% 粗蛋白的脱脂纳塔尔大白蚁（<i>Macrotermes natalensis</i>）有翅成虫粉（WTM）按 0%、5% 和 10% 添加以部分替代豆粕，饲喂 150 只 1 日龄 Ross 308 肉鸡共 42 天。除第 42 天小肠重（WTM5 组更重）、盲肠重与热胴体重（WTM10 组较低）存在显著差异（<i>P</i> < 0.05）外，其余内脏器官重、肠道形态指标、胴体性状与肉品质在各组间均无显著差异，表明日粮中可替代至 10%。",
+     "text_en": "According to the abstract of Kolobe et al. (2026), defatted winged termite meal (WTM) from <i>Macrotermes natalensis</i> (53.34% crude protein) was included at 0%, 5%, and 10% to partially replace soybean meal in diets for 150 one-day-old Ross 308 broiler chickens over 42 days. WTM inclusion had no significant effect (<i>P</i> > 0.05) on internal organ weights, gut morphology, carcass characteristics, or meat quality except for small intestine weight (heavier in WTM5) and caeca and hot carcass weights (lower in WTM10) at day 42 (<i>P</i> < 0.05), indicating that up to 10% WTM can be supplemented without adverse effects.",
+     "text_es": "Según el resumen de Kolobe et al. (2026), la harina desgrasada de alados (WTM) de <i>Macrotermes natalensis</i> (53.34% de proteína bruta) se incorporó al 0%, 5% y 10% para sustituir parcialmente la harina de soya en 150 pollos de engorde Ross 308 durante 42 días. No se observaron efectos significativos (<i>P</i> > 0.05) sobre órganos internos, morfología intestinal, canal ni calidad de carne, salvo en el peso del intestino delgado (mayor en WTM5), ciegos y canal caliente (menores en WTM10) al día 42 (<i>P</i> < 0.05), lo que permite una inclusión de hasta el 10%.",
+     "src": [
+      "S1267"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Kolobe、Mafuna 与 Mabelebele（2026）研究，基于 16S 靶向基因测序评估日粮中添加 0%、50 g/kg（5%）和 10% 脱脂纳塔尔大白蚁（<i>Macrotermes natalensis</i>）有翅成虫粉（WTM）对 150 只 Ross 308 肉鸡盲肠菌群的影响。在育雏期与生长期，WTM10 组拟杆菌门（Bacteroidota）丰度更高（<i>P</i> < 0.05），生长期蓝藻门（Cyanobacteria）随添加量递增；WTM5 组在生长期与育肥期厚壁菌门（Firmicutes）计数更高，且在育雏期与生长期 <i>Subdoligranulum</i> 丰度更高；育雏期瘤胃球菌科（Ruminococcaceae）UCG-005 随 WTM 增加而增多，表明添加至 10% 可提高肉鸡盲肠细菌多样性与丰度。",
+     "text_en": "According to the abstract of Kolobe, Mafuna, and Mabelebele (2026), 16S targeted gene sequencing evaluated caecal bacterial communities of 150 Ross 308 broiler chickens fed diets containing 0%, 50 g/kg (WTM5), or 10% (WTM10) defatted winged termite meal from <i>Macrotermes natalensis</i>. Broilers on WTM10 had higher Bacteroidota abundance at starter and grower phases (<i>P</i> < 0.05), and Cyanobacteria increased proportionally with WTM level during the grower phase. WTM5 birds showed higher Firmicutes counts at grower and finisher phases and higher <i>Subdoligranulum</i> abundance at starter and grower phases, while Ruminococcaceae UCG-005 increased with WTM level during the starter phase; overall, supplementation up to 10% improved caecal bacterial diversity and abundance.",
+     "text_es": "Según el resumen de Kolobe, Mafuna y Mabelebele (2026), mediante secuenciación dirigida del gen 16S se analizó la microbiota cecal de 150 pollos de engorde Ross 308 alimentados con 0%, 50 g/kg (WTM5) o 10% (WTM10) de harina desgrasada de alados de <i>Macrotermes natalensis</i>. El grupo WTM10 presentó mayor abundancia de Bacteroidota en inicio y crecimiento (<i>P</i> < 0.05), y Cyanobacteria aumentó proporcionalmente en crecimiento. El grupo WTM5 mostró mayores conteos de Firmicutes en crecimiento y finalización, así como mayor abundancia de <i>Subdoligranulum</i> en inicio y crecimiento, mientras que Ruminococcaceae UCG-005 aumentó con la dosis en inicio; la suplementación hasta el 10% mejoró la diversidad y abundancia bacteriana cecal.",
+     "src": [
+      "S1268"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -72,6 +231,66 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0941",
+   "citation": "Poulsen, M., Hu, H., Li, C., Chen, Z., Xu, L., Otani, S., Nygaard, S. & Nobre, T. et al. 2014. Complementary symbiont contributions to plant decomposition in a fungus-farming termite. Proceedings of the National Academy of Sciences of the USA.",
+   "url": "https://doi.org/10.1073/pnas.1319718111"
+  },
+  {
+   "id": "S0949",
+   "citation": "Um, S., Fraimout, A., Sapountzis, P., Oh, D. C. & Poulsen, M. 2013. The fungus-growing termite Macrotermes natalensis harbors bacillaene-producing Bacillus sp. that inhibit potentially antagonistic fungi. Scientific Reports 3: 3250.",
+   "url": "https://doi.org/10.1038/srep03250"
+  },
+  {
+   "id": "S0958",
+   "citation": "Kim, K. H., Ramadhar, T. R., Beemelmanns, C., Cao, S., Poulsen, M., Currie, C. R. & Clardy, J. 2014. Natalamycin A, an Ansamycin from a Termite-Associated Streptomyces sp. Chemical Science.",
+   "url": "https://doi.org/10.1039/c4sc01136h"
+  },
+  {
+   "id": "S0965",
+   "citation": "Martin, M. M. & Martin, J. S. 1978. Cellulose Digestion in the Midgut of the Fungus-Growing Termite Macrotermes natalensis: The Role of Acquired Digestive Enzymes. Science 199(4336): 1453–1455.",
+   "url": "https://doi.org/10.1126/science.199.4336.1453"
+  },
+  {
+   "id": "S0988",
+   "citation": "Séité, S., Harrison, M. C., Sillam-Dussès, D., Lupoli, R., Van Dooren, T. J. M., Robert, A., Poissonnier, L. A., & Lemainque, A. 2022. Lifespan prolonging mechanisms and insulin upregulation without fat accumulation in long-lived reproductives of a higher termite. Communications Biology.",
+   "url": "https://doi.org/10.1038/s42003-021-02974-6"
+  },
+  {
+   "id": "S1000",
+   "citation": "De Fine Licht, H. H., Andersen, A. & Aanen, D. K. 2005. Termitomyces sp. associated with the termite Macrotermes natalensis has a heterothallic mating system and multinucleate cells. Mycological Research.",
+   "url": "https://doi.org/10.1017/s0953756204001844"
+  },
+  {
+   "id": "S1080",
+   "citation": "Kang, H. R., Lee, D., Benndorf, R., Jung, W. H., Beemelmanns, C., Kang, K. S. & Kim, K. H. 2016. Termisoflavones A–C, isoflavonoid glycosides from termite-associated Streptomyces sp. RB1. Journal of Natural Products.",
+   "url": "https://doi.org/10.1021/acs.jnatprod.6b00738"
+  },
+  {
+   "id": "S1139",
+   "citation": "Hager, F. A. & Kirchner, W. H. 2014. Directional vibration sensing in the termite Macrotermes natalensis. Journal of Experimental Biology.",
+   "url": "https://doi.org/10.1242/jeb.103184"
+  },
+  {
+   "id": "S1156",
+   "citation": "Kreuzenbeck, N. B., Seibel, E., Schwitalla, J. W., Fricke, J., Conlon, B. H., Schmidt, S., Hammerbacher, A. & Köllner, T. 2022. Comparative Genomic and Metabolomic Analysis of Termitomyces Species Provides Insights into the Terpenome of the Fungal Cultivar and the Characteristic Odor of the Fungus Garden of Macrotermes natalensis Termites. mSystems.",
+   "url": "https://doi.org/10.1128/msystems.01214-21"
+  },
+  {
+   "id": "S1303",
+   "citation": "Jürgens, N., Sichone, P., Revermann, R., Gunter, F. & Oldeland, J. 2022. Macrotermes natalensis termite colonies in seasonally flooded savannas. Biodiversity & Ecology.",
+   "url": "https://doi.org/10.7809/b-e.00373"
+  },
+  {
+   "id": "S1267",
+   "citation": "Kolobe, S. D., Sebola, N. A., Malematja, E. & Mabelebele, M. 2026. Influence of Defatted Winged Termite Meal (Macrotermes natalensis) Inclusion Levels on Gut Morphology, Carcass Characteristics and Meat Quality of Ross 308 Broiler Chickens. Asian Journal of Dairy and Food Research.",
+   "url": "https://doi.org/10.18805/ajdfr.drf-644"
+  },
+  {
+   "id": "S1268",
+   "citation": "Kolobe, S. D., Mafuna, T. & Mabelebele, M. 2026. Influence of defatted winged termite (Macrotermes natalensis) inclusion levels in diets on caeca bacterial community of Ross 308 broiler chickens. Scientific Reports.",
+   "url": "https://doi.org/10.1038/s41598-026-65638-7"
   }
  ],
  "originals": [

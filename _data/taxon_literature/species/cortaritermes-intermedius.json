@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "蚁丘兵蚁比例与巢群规模关系",
+   "heading_en": "Soldier proportion and colony size relationship in mounds",
+   "heading_es": "Proporción de soldados y relación con el tamaño colonial en montículos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mendoza、Starr 与 Arneaud（2024，预印本；正式版见 2025 年 <i>Insectes Sociaux</i>）研究，在特立尼达岛，象白蚁亚科（Nasutitermitinae）的中间利颚白蚁（<i>Cortaritermes intermedius</i>）仅见于单一稀树草原微生境，兵蚁占成虫比例为 7%–19%，且与巢群总规模呈负相关；其蚁丘中部分元素与有机质浓度高于周边表层土，呈现与部分大白蚁亚科（Macrotermitinae）筑丘白蚁相似的富集趋势。",
+     "text_en": "According to the abstract of Mendoza, Starr, and Arneaud (2024 preprint; formally published in <i>Insectes Sociaux</i> in 2025), on Trinidad, <i>Cortaritermes intermedius</i> (Nasutitermitinae) is restricted to one distinct savanna habitat, with soldiers comprising 7–19% of adults and showing a negative correlation with overall colony size; mounds also had higher concentrations of some elements and organic matter than surrounding surface soil, paralleling patterns in mound-nesting Macrotermitinae.",
+     "text_es": "Según el resumen de Mendoza, Starr y Arneaud (2024, preimpresión; versión formal en <i>Insectes Sociaux</i> en 2025), en Trinidad, <i>Cortaritermes intermedius</i> (Nasutitermitinae) se conoce de un único hábitat de sabana, con soldados que representan el 7–19% de los adultos en correlación negativa con el tamaño total de la colonia; sus montículos también mostraron mayores concentraciones de ciertos elementos y materia orgánica que el suelo superficial circundante, al igual que algunas Macrotermitinae.",
+     "src": [
+      "S1285"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1285",
+   "citation": "Mendoza, A., Starr, C. K. & Arneaud, L. L. 2024. Nest structure and colony composition of two neotropical mound-building termites (Blattaria: Termitidae: Nasutitermes coxipoensis and Cortaritermes intermedius). Preprint (Research Square).",
+   "url": "https://doi.org/10.21203/rs.3.rs-5106059/v1"
+  }
+ ]
+}

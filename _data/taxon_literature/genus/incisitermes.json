@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "西部大陆亚群的 3 个成员",
@@ -46,8 +46,8 @@
    "paragraphs": [
     {
      "text": "据 Li 等（2009）的研究，原置于木白蚁属（Kalotermes）的台湾木白蚁被重新描述，认为应归入楹白蚁属（Incisitermes），学名改为稻村楹白蚁（Incisitermes inamurae；程冬保、杨兆芬 2014）。",
-     "text_en": "Citing Li et al. (2009), Cheng and Yang (2014) reports that 台湾木白蚁, originally placed in Kalotermes, was redescribed and referred to Incisitermes under the name Incisitermes inamurae.",
-     "text_es": "Citando a Li et al. (2009), Cheng y Yang (2014) refiere que 台湾木白蚁, situada originalmente en Kalotermes, fue redescrita y transferida a Incisitermes con el nombre Incisitermes inamurae.",
+     "text_en": "Citing Li et al. (2009), Cheng and Yang (2014) reports that the species formerly placed in <i>Kalotermes</i> (known in Chinese as 台湾木白蚁) was redescribed and referred to <i>Incisitermes</i> as <i>Incisitermes inamurae</i>.",
+     "text_es": "Citando a Li et al. (2009), Cheng y Yang (2014) refiere que la especie situada originalmente en <i>Kalotermes</i> (conocida en chino como 台湾木白蚁) fue redescrita y transferida a <i>Incisitermes</i> como <i>Incisitermes inamurae</i>.",
      "src": [
       "S0001"
      ]
@@ -61,8 +61,8 @@
    "paragraphs": [
     {
      "text": "楹白蚁属（Incisitermes）共 29 种，中国有 2 种，即小楹白蚁与台湾楹白蚁（稻村楹白蚁；程冬保、杨兆芬 2014）。",
-     "text_en": "Incisitermes holds 29 species, two of which occur in China: 小楹白蚁 and 台湾楹白蚁 (稻村楹白蚁; Cheng & Yang 2014).",
-     "text_es": "Incisitermes reúne 29 especies, dos de ellas en China: 小楹白蚁 y 台湾楹白蚁 (稻村楹白蚁; Cheng y Yang 2014).",
+     "text_en": "Incisitermes holds 29 species, two of which occur in China: <i>Incisitermes minor</i> and <i>Incisitermes inamurai</i> (Cheng & Yang 2014).",
+     "text_es": "Incisitermes reúne 29 especies, dos de ellas en China: <i>Incisitermes minor</i> e <i>Incisitermes inamurai</i> (Cheng y Yang 2014).",
      "src": [
       "S0001"
      ]
@@ -113,6 +113,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "后肠鞭毛虫共生体的隐存多样性",
+   "heading_en": "Cryptic diversity of hindgut parabasalian symbionts",
+   "heading_es": "Diversidad críptica de simbiontes parabasalidos del intestino posterior",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Harper 等（2009）研究，结合单细胞分离、环境 PCR 条形码与电镜观察分析 4 种楹白蚁属（<i>Incisitermes</i>）后肠中的共生鞭毛虫 <i>Coronympha</i> 与 <i>Metacoronympha</i> 发现，这两个形态差异显著的属实为同一物种的不同生活史阶段（故 <i>Metacoronympha</i> 无效）。同时，不同楹白蚁属（<i>Incisitermes</i>）宿主中的 <i>Coronympha octonaria</i> 序列差异等于或高于宿主本身，表明其实际上应分为 4 个独立物种。",
+     "text_en": "According to the abstract of Harper et al. (2009), single-cell isolation, environmental PCR barcoding, and microscopy of hindgut symbionts across four species of <i>Incisitermes</i> revealed that the morphologically distinct parabasalian genera <i>Coronympha</i> and <i>Metacoronympha</i> are two life-history stages of the same species (rendering <i>Metacoronympha</i> invalid). Conversely, sequence divergence among symbionts from different <i>Incisitermes</i> hosts equaled or exceeded host divergence, indicating that <i>Coronympha octonaria</i> actually represents four distinct species.",
+     "text_es": "Según el resumen de Harper et al. (2009), mediante aislamiento unicelular, códigos de barras por PCR ambiental y microscopía en cuatro especies de <i>Incisitermes</i>, se halló que los géneros simbiontes <i>Coronympha</i> y <i>Metacoronympha</i> son dos etapas del ciclo de vida de una misma especie (invalidando <i>Metacoronympha</i>). Paralelamente, la divergencia genética entre simbiontes de distintos hospedadores <i>Incisitermes</i> igualó o superó la de los hospedadores, indicando cuatro especies distintas dentro de <i>Coronympha octonaria</i>.",
+     "src": [
+      "S0991"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "鞭毛虫内共生放线菌新谱系",
+   "heading_en": "Novel endosymbiotic Actinobacteria in gut flagellates",
+   "heading_es": "Nuevo linaje de Actinobacteria endosimbionte en flagelados",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Strassert 等（2012）研究，木白蚁科（Kalotermitidae）楹白蚁属（<i>Incisitermes</i>）肠道内的 Cluster II 披发虫（<i>Trichonympha</i>）缺乏常见的内微菌（Endomicrobia），而是携带一种罕见的放线菌内共生新谱系——<i>Candidatus</i> Ancillula trichonymphae（多定位于鞭毛虫前部）；而在 <i>Trichonympha globulosa</i> 中，其数量少于定位于细胞前端质膜深内褶内的 <i>Desulfovibrio</i> 共生菌。",
+     "text_en": "According to the abstract of Strassert et al. (2012), Cluster II <i>Trichonympha</i> flagellates from <i>Incisitermes</i> (Kalotermitidae) lacked 'Endomicrobia' and instead harbored a novel, deep-branching lineage of endosymbiotic Actinobacteria—'<i>Candidatus</i> Ancillula trichonymphae'—preferentially colonizing the anterior host cell (except in <i>Trichonympha globulosa</i>, where it was outnumbered by a <i>Desulfovibrio</i> symbiont).",
+     "text_es": "Según el resumen de Strassert et al. (2012), los flagelados <i>Trichonympha</i> del grupo II en <i>Incisitermes</i> (Kalotermitidae) carecen de «Endomicrobia» y albergan un linaje basal de Actinobacteria endosimbiontes denominado «<i>Candidatus</i> Ancillula trichonymphae» en la parte anterior celular (salvo en <i>Trichonympha globulosa</i>, donde predomina un simbionte <i>Desulfovibrio</i>).",
+     "src": [
+      "S1384"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠共生密螺旋体新种",
+   "heading_en": "Novel hindgut spirochaete symbiont",
+   "heading_es": "Nueva espiroqueta simbionte del intestino posterior",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Dröge 等（2008）研究，从楹白蚁属（<i>Incisitermes</i>）的干木白蚁 <i>Incisitermes tabogae</i> 后肠中分离并命名了严格厌氧螺旋体新种 <i>Treponema isoptericolens</i>（模式菌株 SPIT5ᵀ）。该菌长 12–20 μm、宽 0.4–0.5 μm，最适生长温度 30 °C、最适 pH 7.2，可发酵多种糖类产生乙醇，并具备 β-D-葡萄糖苷酶、α-L-阿拉伯糖苷酶和 β-D-木糖苷酶等木质纤维素降解酶活。",
+     "text_en": "According to the abstract of Dröge et al. (2008), a novel obligately anaerobic spirochaete, <i>Treponema isoptericolens</i> (strain SPIT5ᵀ), was isolated from the hindgut of <i>Incisitermes tabogae</i>. Cells measure 0.4–0.5 × 12–20 μm, grow fastest at 30 °C and pH 7.2, ferment sugars primarily to ethanol, and exhibit β-D-glucosidase, α-L-arabinosidase, and β-D-xylosidase activities.",
+     "text_es": "Según el resumen de Dröge et al. (2008), se aisló la nueva espiroqueta anaerobia estricta <i>Treponema isoptericolens</i> (cepa SPIT5ᵀ) del intestino posterior de <i>Incisitermes tabogae</i>. Crece óptimamente a 30 °C y pH 7,2, fermenta azúcares produciendo etanol y presenta actividades de β-D-glucosidasa, α-L-arabinosidasa y β-D-xilosidasa.",
+     "src": [
+      "S1401"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -134,6 +179,21 @@
    "id": "S0664",
    "citation": "Rust, M. K. 1979. A new species of drywood termite from southwestern North America (Isoptera: Kalotermitidae). Pan-Pacific Entomologist, 55(4): 273–278.",
    "url": "https://doi.org/10.5281/zenodo.15911064"
+  },
+  {
+   "id": "S0991",
+   "citation": "Harper, J. T., Gile, G. H., James, E. R., Carpenter, K. J., & Keeling, P. J. 2009. The inadequacy of morphology for species and genus delineation in microbial eukaryotes: an example from the parabasalian termite symbiont Coronympha. PLoS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0006577"
+  },
+  {
+   "id": "S1384",
+   "citation": "Strassert, J. F., Köhler, T., Wienemann, T. H., Ikeda-Ohtsubo, W., Faivre, N., Franckenberg, S., Plarre, R., & Radek, R. 2012. 'Candidatus Ancillula trichonymphae', a novel lineage of endosymbiotic Actinobacteria in termite gut flagellates of the genus Trichonympha. Environmental Microbiology.",
+   "url": "https://doi.org/10.1111/1462-2920.12012"
+  },
+  {
+   "id": "S1401",
+   "citation": "Dröge, S., Rachel, R., Radek, R. & König, H. 2008. Treponema isoptericolens sp. nov., a novel spirochaete from the hindgut of the termite Incisitermes tabogae. International Journal of Systematic and Evolutionary Microbiology.",
+   "url": "https://doi.org/10.1099/ijs.0.64699-0"
   }
  ],
  "originals": []

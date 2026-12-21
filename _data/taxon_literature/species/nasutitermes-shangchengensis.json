@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "肠道细菌群落比较",
+   "heading_en": "Comparative gut microbiome analysis",
+   "heading_es": "Análisis comparado del microbioma intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Su 等（2016）研究（文中记作 <i>Mironasutitermes shangchengensis</i>），16S V1–V3 测序首次报道了食木高等白蚁商城象白蚁（<i>Nasutitermes shangchengensis</i>）和低等白蚁 <i>Tsaitermes ampliceps</i> 的肠道细菌群落；与培菌种黑翅土白蚁（<i>Odontotermes formosanus</i>）和黄胸散白蚁（<i>Reticulitermes flaviceps</i>）共 4 种白蚁比较发现，高等白蚁菌群多样性显著高于低等白蚁，但商城象白蚁（<i>Nasutitermes shangchengensis</i>）的菌群组成更接近食木低等白蚁且螺旋体门与固氮菌占绝对优势。",
+     "text_en": "According to the abstract of Su et al. (2016) (using the name <i>Mironasutitermes shangchengensis</i>), 16S V1–V3 pyrosequencing provided the first gut bacterial profiles of <i>Nasutitermes shangchengensis</i> and <i>Tsaitermes ampliceps</i> alongside <i>Odontotermes formosanus</i> and <i>Reticulitermes flaviceps</i>; higher termites harbored significantly greater diversity, yet wood-feeding <i>Nasutitermes shangchengensis</i> resembled the wood-feeding lower termites more than fungus-growing <i>Odontotermes formosanus</i>, with Spirochaetes and nitrogen-fixing bacteria super-dominant.",
+     "text_es": "Según el resumen de Su et al. (2016) (bajo el nombre <i>Mironasutitermes shangchengensis</i>), la pirosecuenciación 16S V1–V3 describió por primera vez la microbiota intestinal de <i>Nasutitermes shangchengensis</i> y <i>Tsaitermes ampliceps</i> junto con <i>Odontotermes formosanus</i> y <i>Reticulitermes flaviceps</i>; las termitas superiores tuvieron mayor diversidad, aunque la xilófaga <i>Nasutitermes shangchengensis</i> se asemejó más a las inferiores xilófagas que a <i>Odontotermes formosanus</i>, con dominancia de Spirochaetes y bacterias fijadoras de nitrógeno.",
+     "src": [
+      "S1127"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1127",
+   "citation": "Su, L., Yang, L., Huang, S. W., Su, X., Li, Y., Wang, F., Wang, E. T. & Ning, K. 2016. Comparative Gut Microbiomes of Four Species Representing the Higher and the Lower Termites. Journal of Insect Science 16(1): 97.",
+   "url": "https://doi.org/10.1093/jisesa/iew081"
+  }
+ ]
+}

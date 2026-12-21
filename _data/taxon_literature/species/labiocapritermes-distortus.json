@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "形态鉴别特征对照",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "原始记述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1922）研究，扭曲唇扭白蚁（<i>Labiocapritermes distortus</i>，当时置于旧组合 <i>Capritermes distortus</i>）基于 F. H. Gravely 于 1914 年 9 月 24–27 日在印度科钦邦卡瓦莱（Kavalai，海拔 1,300–3,000 ft）采获的有翅雌虫、少量工蚁及 1 头兵蚁建立；有翅雌虫含翅体长 10 mm（无翅 6 mm）、触角 15 节，兵蚁体长 5 mm、头长 1.65 mm、头宽 0.98 mm、左上颚长 1.15 mm。",
+     "text_en": "According to Silvestri (1922), <i>Labiocapritermes distortus</i> (originally described as <i>Capritermes distortus</i>) was established from several alates, a few workers, and 1 soldier collected by F. H. Gravely at Kavalai (1,300–3,000 ft), Cochin State, India, on 24–27 September 1914; the winged female measures 10 mm with wings (6 mm without) with 15-segmented antennae, and the soldier measures 5 mm total length, head length 1.65 mm, head width 0.98 mm, and left mandible 1.15 mm.",
+     "text_es": "Según Silvestri (1922), <i>Labiocapritermes distortus</i> (descrita originalmente como <i>Capritermes distortus</i>) se estableció a partir de varios alados, unas pocas obreras y 1 soldado recolectados por F. H. Gravely en Kavalai (1.300–3.000 pies), estado de Cochín, India, el 24–27 de septiembre de 1914; la hembra alada mide 10 mm con alas (6 mm sin alas) y tiene antenas de 15 segmentos, y el soldado mide 5 mm de longitud total, cabeza de 1,65 mm de largo por 0,98 mm de ancho y mandíbula izquierda de 1,15 mm.",
+     "src": [
+      "S0823"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0825",
    "citation": "Aiswarya, P. M., Amina, P., & Sudhikumar, A. V. 2026. Two new termite species (Blattodea: Termitidae: Apicotermitinae and Mirocapritermitinae) from the Western Ghats, India. Zootaxa 5787(1): 127–142.",
    "url": "https://doi.org/10.11646/zootaxa.5787.1.6"
+  },
+  {
+   "id": "S0823",
+   "citation": "Silvestri, F. 1922. Descriptions of some Indo-Malayan species of Capritermes (Termitidae). Records of the Indian Museum 24: 535–546.",
+   "url": "https://archive.org/details/records-indian-museum-24-535-546"
   }
  ]
 }

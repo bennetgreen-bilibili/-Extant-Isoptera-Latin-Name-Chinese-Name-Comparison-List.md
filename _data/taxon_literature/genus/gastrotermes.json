@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "建属记述与消化道特征（据摘要）",
+   "heading_en": "Genus establishment and gut characters (from abstract)",
+   "heading_es": "Establecimiento del género y caracteres digestivos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Scheffrahn（2020）研究，胃白蚁属（<i>Gastrotermes</i>）以多刺胃白蚁（<i>Gastrotermes spinatus</i>）作为非洲食土白蚁新属新种建立，基于采自喀麦隆单个觅食群体的工蚁描述；因其肠瓣结构不突出且对称、P1 短而 P3a 呈球状，该属归入钳白蚁属（<i>Labidotermes</i>）亚群，且 P3a 开口处具一片不对称的粗壮骨化刺区为该亚群其余属所未见。",
+     "text_en": "According to the abstract of Scheffrahn (2020), <i>Gastrotermes</i> was established for <i>Gastrotermes spinatus</i> based on workers from a single foraging group collected in Cameroon; this soil-feeding termite aligns with the <i>Labidotermes</i> subgroup because of its non-protruding symmetrical enteric valve armature, short P1, and globular P3a, and is unique in having an asymmetrical field of robust sclerotized spines at the opening of the P3a.",
+     "text_es": "Según el resumen de Scheffrahn (2020), <i>Gastrotermes</i> se estableció para <i>Gastrotermes spinatus</i> a partir de obreras de un único grupo de forrajeo recolectado en Camerún; esta termita humívora se alinea con el subgrupo <i>Labidotermes</i> por su armadura de la válvula entérica simétrica y no protuberante, su P1 corto y su P3a globular, y se distingue por presentar un campo asimétrico de espinas esclerotizadas robustas en la abertura del P3a.",
+     "src": [
+      "S0065"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0065",
+   "citation": "Scheffrahn, R. H. 2020. Gastrotermes spinatus gen. n. sp. n., an African soil-feeding termite described from the worker caste (Isoptera, Termitidae, Apicotermitidae). Zootaxa 4789(1).",
+   "url": "https://doi.org/10.11646/zootaxa.4789.1.12"
+  }
+ ]
+}

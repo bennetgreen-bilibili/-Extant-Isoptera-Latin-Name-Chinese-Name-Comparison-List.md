@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "异名与模式产地",
@@ -15,6 +15,21 @@
      "text_es": "En el estudio de Ndiaye, Njie y Correa (2019), <i>Microtermes lepidus</i>, descrita por Sjöstedt, es la especie en la que Emerson incluyó <i>Microtermes hollandei</i> en un catálogo inédito; los ejemplares usados para las descripciones originales de ambos nombres procedían de la región de Cap Vert, Dakar, Senegal, lo que según el estudio justifica plenamente la sinonimia."
     }
    ]
+  },
+  {
+   "heading": "氟蚁腙迟效毒性室内测定",
+   "heading_en": "Delayed toxicity of hydramethylnon in laboratory trials",
+   "heading_es": "Toxicidad retardada de hidrametilnona en laboratorio",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Logan 与 Abood（1990）研究，脒腙类杀虫剂氟蚁腙（hydramethylnon）对可爱小白蚁（<i>Microtermes lepidus</i>）及 <i>Reticulitermes santonensis</i>（原文置于广义鼻白蚁科 Rhinotermitidae，现置于异白蚁科 Heterotermitidae）工蚁均表现出迟效毒性，死亡始于接触后 2–6 天；在后者的室内巢群中可通过交哺传递给同伴并在 20 天内致全巢死亡。",
+     "text_en": "According to the abstract of Logan and Abood (1990), hydramethylnon exhibited delayed toxicity to workers of <i>Microtermes lepidus</i> and <i>Reticulitermes santonensis</i> (placed under Rhinotermitidae in the title; now Heterotermitidae), with mortality starting 2–6 days post-exposure. Exposed <i>Reticulitermes santonensis</i> workers transferred the compound via trophallaxis, killing laboratory colonies within 20 days.",
+     "text_es": "Según el resumen de Logan y Abood (1990), la hidrametilnona mostró toxicidad retardada en obreros de <i>Microtermes lepidus</i> y <i>Reticulitermes santonensis</i> (citada bajo Rhinotermitidae; hoy Heterotermitidae), iniciándose la mortalidad entre los días 2 y 6. En <i>Reticulitermes santonensis</i> se transmitió por trofalaxia y eliminó colonias de laboratorio en 20 días.",
+     "src": [
+      "S1657"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0346",
    "citation": "Ndiaye, A. B.; Njie, E.; Correa, P. A. 2019. Termites (Blattodea Latreille 1810, Termitoidae Latreille 1802) of Abuko Nature Reserve, Nyambai Forest Park and Tanji Bird Reserve (The Gambia). Insects 10: 122.",
    "doi": "10.3390/insects10050122"
+  },
+  {
+   "id": "S1657",
+   "citation": "Logan, J. W. M., & Abood, F. 1990. Laboratory trials on the toxicity of hydramethylnon (Amdro; AC 217,300) to Reticulitermes santonensis Feytaud (Isoptera: Rhinotermitidae) and Microtermes lepidus Sjöstedt (Isoptera: Termitidae). Bulletin of Entomological Research.",
+   "url": "https://doi.org/10.1017/s0007485300045867"
   }
  ]
 }

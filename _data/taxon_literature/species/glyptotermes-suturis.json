@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与模式标本",
+   "heading_en": "Original description and type material",
+   "heading_es": "Descripción original y material tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Snyder（1925）研究，缝合树白蚁（<i>Glyptotermes suturis</i>）最初作为木白蚁属（<i>Kalotermes</i>）的树白蚁亚属（当时记为 <i>Kalotermes (Glyptotermes) suturis</i>）发表，模式产地为哥斯达黎加拉卡彭特拉（La Carpentera），由 W. M. Mann 于 1924 年 4 月采获 1 头兵蚁、1 头雌性有翅成虫及若虫（正模兵蚁编号 USNM Cat. No. 27737）。雌性有翅成虫全长 7.8 mm，前翅长 6 mm，头宽（连复眼）1.2 mm；兵蚁全长 5 mm，头连上颚长 2.25 mm，后部头宽 1.15 mm，左上颚长 0.8 mm，触角 10 节，额部中央具宽而圆润的缝线，前叶微隆且边缘圆钝。",
+     "text_en": "According to Snyder (1925), <i>Glyptotermes suturis</i> was originally described as <i>Kalotermes (Glyptotermes) suturis</i> from La Carpentera, Costa Rica, based on 1 soldier, 1 winged female adult, and nymphs collected in April 1924 by W. M. Mann (holotype soldier USNM Cat. No. 27737). The winged female measures 7.8 mm in total length, 6 mm in forewing length, and 1.2 mm in head width across the eyes. The soldier measures 5 mm in total length, 2.25 mm in head length with mandibles, 1.15 mm in posterior head width, and 0.8 mm in left mandible length, with 10-segmented antennae, a broad rounded median suture on the front, and slightly elevated rounded anterior lobes.",
+     "text_es": "Según Snyder (1925), <i>Glyptotermes suturis</i> fue descrita originalmente como <i>Kalotermes (Glyptotermes) suturis</i> de La Carpentera, Costa Rica, a partir de 1 soldado, 1 hembra adulta alada y ninfas recolectadas en abril de 1924 por W. M. Mann (soldado holotipo USNM Cat. n.º 27737). La hembra alada mide 7,8 mm de longitud total, 6 mm de longitud del ala anterior y 1,2 mm de anchura cefálica en los ojos. El soldado mide 5 mm de longitud total, 2,25 mm de longitud cefálica con mandíbulas, 1,15 mm de anchura cefálica posterior y 0,8 mm de mandíbula izquierda, con antenas de 10 artejos, una sutura mediana ancha y redondeada en la frente, y lóbulos anteriores redondeados y ligeramente elevados.",
+     "src": [
+      "S0718"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0718",
+   "citation": "Snyder, T. E. 1925. New American termites, including a new subgenus. Journal of the Washington Academy of Sciences, 15(7): 152–162.",
+   "url": "https://archive.org/details/biostor-105946"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "1985 年移出的 11 个种",
@@ -30,6 +30,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "巴西马托格罗索州戟白蚁属新种描述",
+   "heading_en": "Description of a new Armitermes species from Brazil",
+   "heading_es": "Descripción de una nueva especie de Armitermes de Brasil",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Canter（1968）研究，作者自巴西马托格罗索州 Três Lagoas 描述了白蚁科（Termitidae）象白蚁亚科（Nasutitermitinae）戟白蚁属（<i>Armitermes</i>）新种 <i>Armitermes lanei</i>（摘要误拼作 <i>Armitermes laneij</i>）；该种与 <i>Armitermes minutus</i> 相似但体型更小，其侧观头壳呈曲颈瓶状，上颚弯曲但弧度小于 <i>Armitermes minutus</i>，且短于鼻突、不达鼻端。",
+     "text_en": "According to the abstract of Canter (1968), <i>Armitermes lanei</i> (printed as <i>Armitermes laneij</i> in the abstract; Termitidae: Nasutitermitinae) was described from Três Lagoas, Mato Grosso, Brazil; resembling <i>Armitermes minutus</i> but smaller, it differs in having a retort-shaped head in lateral view and bowed mandibles less curved than in <i>Armitermes minutus</i> and shorter than the nasus.",
+     "text_es": "Según el resumen de Canter (1968), se describió <i>Armitermes lanei</i> (escrito <i>Armitermes laneij</i> en el resumen; Termitidae: Nasutitermitinae) de Três Lagoas, Mato Grosso, Brasil; similar a <i>Armitermes minutus</i> pero de menor tamaño, difiere por la cabeza en forma de retorta en vista lateral y mandíbulas curvadas menos arqueadas y más cortas que la nasus.",
+     "src": [
+      "S1759"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "若虫型补充生殖蚁的形态学（巴西）",
+   "heading_en": "Morphology of nymphoid replacement reproductives (Brazil)",
+   "heading_es": "Morfología de reproductores suplementarios ninfoides (Brasil)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Costa-Leonardo 等（1999）研究，在巴西采集的 3 个野外 <i>Armitermes euamignathus</i> 巢群中发现了大量若虫型补充生殖蚁；与末 3 个若虫龄期个体相比，这些补充生殖蚁的翅芽较窄，胸部形态与倒数第 2 若虫龄期（N4）或末龄若虫（N5）相似，且均具复眼、单眼与 15 节触角。第 1 号巢群的若虫型雌蚁呈现不同程度的腹膨现象并具王室脂肪体，而第 2、3 号巢群的若虫型雌蚁、全部巢群的若虫型雄蚁以及第 2、3 号巢群的原始蚁王均具与有翅成虫相似的普通脂肪体；补充生殖蚁的卵巢与精巢均已完全成熟，咽侧体大于成虫，上颚腺亦膨大，但背腺缺失。",
+     "text_en": "According to the abstract of Costa-Leonardo et al. (1999), numerous nymphoid replacement reproductives were found in three field nests of <i>Armitermes euamignathus</i> collected in Brazil. Compared with nymphs from the last three instars, these nymphoids displayed narrow wing buds, thoracic morphology similar to the penultimate (N4) or ultimate (N5) nymphal instar, eyes, ocelli, and 15 antennal segments. Nymphoid females from nest 1 showed varying degrees of physogastry and a royal fat body, whereas nymphoid females from nests 2 and 3, nymphoid males from all nests, and the primary king from nests 2 and 3 had a common fat body similar to that of alates; their ovaries and testes were fully mature, corpora allata were larger than in imagoes, mandibular glands were enlarged, and tergal glands were absent.",
+     "text_es": "Según el resumen de Costa-Leonardo et al. (1999), se hallaron numerosos reproductores suplementarios ninfoides en tres nidos de campo de <i>Armitermes euamignathus</i> recolectados en Brasil. En comparación con las ninfas de los tres últimos estadios, estos ninfoides presentaban esbozos alares estrechos, morfología torácica similar al penúltimo (N4) o último (N5) estadio ninfal, ojos, ocelos y 15 segmentos antenales. Las hembras ninfoides del nido 1 mostraban distintos grados de fisogastria y cuerpo graso real, mientras que las hembras de los nidos 2 y 3, los machos de todos los nidos y el rey primario de los nidos 2 y 3 tenían un cuerpo graso común similar al de los alados; sus ovarios y testículos estaban completamente maduros, los cuerpos alados eran mayores que en los imagos, las glándulas mandibulares estaban agrandadas y las glándulas tergales estaban ausentes.",
+     "src": [
+      "S1666"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "若虫型补充繁殖蚁形态",
+   "heading_en": "Morphology of nymphoid replacement reproductives",
+   "heading_es": "Morfología de reproductores suplementarios ninfoides",
+   "paragraphs": [
+    {
+     "text": "据摘要，Costa-Leonardo 等（1999）描述了在巴西 3 个戟白蚁属（<i>Armitermes</i>）物种 <i>Armitermes euamignathus</i> 野外巢中采获的大量若虫型补充繁殖蚁。这些个体具较窄翅芽，胸部形态类似于倒数第二（N4）或末龄（N5）若虫，均具复眼、单眼和 15 节触角；卵巢与精巢均已完全成熟，咽侧体大于有翅成虫，上颚腺亦膨大但缺背板腺。",
+     "text_en": "According to the abstract of Costa-Leonardo et al. (1999), numerous nymphoid replacement reproductives from three field nests of <i>Armitermes euamignathus</i> in Brazil exhibited narrow wing buds and thoracic morphology resembling penultimate (N4) or ultimate (N5) nymphal instars, with compound eyes, ocelli, and 15 antennal segments. Ovaries and testes were fully mature, corpora allata were larger than in imagoes, mandibular glands were enlarged, and tergal glands were absent.",
+     "text_es": "Según el resumen de Costa-Leonardo et al. (1999), numerosos reproductores suplementarios ninfoides hallados en tres nidos de <i>Armitermes euamignathus</i> en Brasil presentaban esbozos alares estrechos y morfología torácica similar a los estadios ninfales N4 o N5, con ojos compuestos, ocelos y 15 segmentos antenales. Sus ovarios y testículos estaban completamente maduros, los cuerpos alados eran mayores que en imagos, las glándulas mandibulares estaban agrandadas y carecían de glándulas tergales.",
+     "src": [
+      "S1882"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +86,21 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1759",
+   "citation": "Canter, H. M. 1968. Uma nova espécie de Armitermes Wasmann, 1897 (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia.",
+   "url": "https://doi.org/10.11606/0031-1049.1968.21.p243-245"
+  },
+  {
+   "id": "S1666",
+   "citation": "Costa-Leonardo, A. M., Barsotti, R. C., & Soares, H. X. (1999). Morphology of the nymphoid replacement reproductives in the neotropical termite Armitermes euamignathus (Isoptera, Termitidae, Nasutitermitinae). Journal of Morphology, 239(2), 131-141.",
+   "url": "https://doi.org/10.1002/(sici)1097-4687(199902)239:2 3.0.co;2-w"
+  },
+  {
+   "id": "S1882",
+   "citation": "Costa-Leonardo, A. M., Barsotti, R. C., & Soares, H. X. 1999. Morphology of the nymphoid replacement reproductives in the neotropical termite Armitermes euamignathus (Isoptera, Termitidae, Nasutitermitinae). Journal of Morphology 239(2): 131–141.",
+   "url": "https://doi.org/10.1002/(sici)1097-4687(199902)239:2<131"
   }
  ],
  "originals": []

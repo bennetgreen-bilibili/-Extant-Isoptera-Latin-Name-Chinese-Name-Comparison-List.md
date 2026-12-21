@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属的恢复与形态鉴别",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1911 年建属原始记述",
+   "heading_en": "Original establishment of the genus in 1911",
+   "heading_es": "Establecimiento original del género en 1911",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1911）研究，翅白蚁属（<i>Pterotermes</i>）以中美洲西海岸采得的西部翅白蚁（<i>Pterotermes occidentis</i>）建立；当时 Holmgren 暂将其归入草白蚁亚科（Hodotermitinae），现归木白蚁科（Kalotermitidae）。该研究记述兵蚁体型粗壮、触角 19 节、复眼椭圆形明显、前胸背板与头等宽且前缘显著凹入，翅芽发达、跗节 4 节、尾须 2 节而短，并引用 Gahan 对大英博物馆模式标本上颚齿序和胫节刺数的核查。",
+     "text_en": "According to Holmgren (1911), <i>Pterotermes</i> was established for <i>Pterotermes occidentis</i> from the west coast of Central America; Holmgren tentatively placed it in Hodotermitinae at that time, whereas it is now placed in Kalotermitidae. The soldier was diagnosed as large and robust, with 19-segmented antennae, distinct oval compound eyes, a pronotum as wide as the head with a strongly concave anterior margin, well-developed wing pads, 4-segmented tarsi, and short 2-segmented cerci, incorporating Gahan's re-examination of the British Museum type specimen's mandibular teeth and tibial spines.",
+     "text_es": "Según Holmgren (1911), <i>Pterotermes</i> se estableció para <i>Pterotermes occidentis</i> de la costa occidental de Centroamérica; entonces Holmgren lo ubicó provisionalmente en Hodotermitinae, mientras que actualmente se sitúa en Kalotermitidae. El soldado se diagnosticó como grande y robusto, con antenas de 19 segmentos, ojos compuestos ovalados y nítidos, pronoto tan ancho como la cabeza con el borde anterior fuertemente cóncavo, esbozos alares bien desarrollados, tarsos de 4 segmentos y cercos cortos de 2 segmentos, incorporando la revisión de Gahan sobre los dientes mandibulares y espinas tibiales del ejemplar tipo del Museo Británico.",
+     "src": [
+      "S0856"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0021",
    "citation": "Krishna, K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122(4): 303–408.",
    "url": "https://digitallibrary.amnh.org/server/api/core/bitstreams/10527e9f-b713-405d-8c02-834dc641dfbb/content"
+  },
+  {
+   "id": "S0856",
+   "citation": "Holmgren, N. 1911. Termitenstudien. 2. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungl. Svenska Vetenskapsakademiens Handlingar 46(6): 1–88.",
+   "url": "https://archive.org/details/biostor-184511"
   }
  ]
 }

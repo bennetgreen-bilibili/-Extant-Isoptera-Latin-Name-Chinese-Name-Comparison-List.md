@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "朝鲜半岛分布调查",
+   "heading_en": "Distribution survey in the Korean Peninsula",
+   "heading_es": "Estudio de distribución en la península de Corea",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kim 等（2024）研究，对朝鲜半岛 85 个采样点（每点 3 个巢群）开展的形态与遗传分析共鉴定出 3 个地下白蚁类群：关门散白蚁（<i>Reticulitermes kanmonensis</i>）以及栖北散白蚁（<i>Reticulitermes speratus</i>）的两个亚种（<i>Reticulitermes speratus kyushuensis</i> 与 <i>Reticulitermes speratus speratus</i>），并在庆尚南道昌原市镇海区检出干木白蚁小楹白蚁（<i>Incisitermes minor</i>）。结合气温与地温分析认为这些物种均适宜在韩国生存。",
+     "text_en": "According to the abstract of Kim et al. (2024), morphological and genetic analyses of subterranean termites from 85 localities (three colonies each) in the Korean Peninsula identified <i>Reticulitermes kanmonensis</i> along with two subspecies of <i>Reticulitermes speratus</i> (<i>Reticulitermes speratus kyushuensis</i> and <i>Reticulitermes speratus speratus</i>), while the drywood termite <i>Incisitermes minor</i> was detected in Jinhae-gu, Changwon. Temperature analyses indicated all identified taxa are suitable for living in Korea.",
+     "text_es": "Según el resumen de Kim et al. (2024), el análisis morfológico y genético en 85 localidades de la península de Corea identificó a <i>Reticulitermes kanmonensis</i> junto con dos subespecies de <i>Reticulitermes speratus</i> (<i>Reticulitermes speratus kyushuensis</i> y <i>Reticulitermes speratus speratus</i>), además de <i>Incisitermes minor</i> en Changwon; los datos térmicos indicaron condiciones aptas para su supervivencia en Corea.",
+     "src": [
+      "S1185"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "同步分飞中的社会互动与群体决策",
+   "heading_en": "Social interactions and collective decision-making in synchronized swarming",
+   "heading_es": "Interacciones sociales y decisión colectiva en el vuelo sincronizado de dispersión",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mizumoto 与 Nozaki（2023）研究，结合模拟模型与关门散白蚁（<i>Reticulitermes kanmonensis</i>）实验证实，同巢有翅成虫的同步分飞源于群体决策：在温度波动的半自然环境下，较高气温促发同步分飞而低温抑制分飞；即便在室内恒温条件下，有翅成虫仍能同步分飞，说明环境线索并非唯一必需条件，且无论哪种条件下，有翅成虫个体数量越多，分飞同步程度越高。",
+     "text_en": "According to the abstract of Mizumoto and Nozaki (2023), simulation modeling combined with experiments on <i>Reticulitermes kanmonensis</i> demonstrated that synchronized dispersal flight arises from collective decision-making among alates: under fluctuating semi-field temperatures, higher air temperatures promoted synchronized flights while lower temperatures suppressed them, yet synchronization also occurred under constant laboratory temperatures; in both settings, larger numbers of alates yielded greater synchronization.",
+     "text_es": "Según el resumen de Mizumoto y Nozaki (2023), el modelado por simulación y los experimentos con <i>Reticulitermes kanmonensis</i> demostraron que el vuelo de dispersión sincronizado resulta de la toma de decisiones colectiva entre alados: en condiciones semidecampo con temperatura variable, las temperaturas más altas favorecieron vuelos sincronizados y las más bajas los inhibieron, pero también hubo sincronización a temperatura constante en laboratorio; en ambos casos, grupos mayores de alados mostraron mayor sincronización.",
+     "src": [
+      "S1292"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1185",
+   "citation": "Kim, M. J., Shin, S.-J., Cho, S., Ki, H., Seo, J., & Shim, K.-B. 2024. An analysis of the distribution of termites in the Korean Peninsula. Journal of the Korean Wood Science and Technology 52(6): 573.",
+   "url": "https://www.woodj.org/download/download_pdf?pid=wood-52-6-573"
+  },
+  {
+   "id": "S1292",
+   "citation": "Mizumoto, N. & Nozaki, T. 2023. The significance of social interactions in synchronized swarming flight in a termite. Preprint (bioRxiv).",
+   "url": "https://doi.org/10.1101/2023.12.25.573318"
+  }
+ ]
+}

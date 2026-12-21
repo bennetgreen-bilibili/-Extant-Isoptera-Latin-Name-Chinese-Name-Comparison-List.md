@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "专性体表寄生真菌模式化",
+   "heading_en": "Typification of ectoparasitic fungus",
+   "heading_es": "Tipificación de hongo ectoparásito",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ferretti-Cisneros 等（2023）研究，子囊菌门粪壳菌纲无性型真菌属 <i>Mattirolella</i> 显然是微小鼻白蚁（<i>Rhinotermes marginalis</i>）的专性体表寄生菌，其吸器穿透宿主表皮并引发局部增生；该研究将 <i>Mattirolella silvestrii</i> 的分生孢子器处理为盾状分生孢子器（pycnothyrium）。",
+     "text_en": "According to the abstract of Ferretti-Cisneros et al. (2023), the anamorphic fungal genus <i>Mattirolella</i> (Ascomycota: Sordariomycetes) is an apparent exclusive ectoparasite of <i>Rhinotermes marginalis</i>, forming haustoria that penetrate the host tegumentum and cause epidermal hypertrophy; the study treats the conidiomata of <i>Mattirolella silvestrii</i> as a pycnothyrium.",
+     "text_es": "Según el resumen de Ferretti-Cisneros et al. (2023), el género fúngico anamórfico <i>Mattirolella</i> es un aparente ectoparásito exclusivo de <i>Rhinotermes marginalis</i>, cuyos haustorios penetran el tegumento causando hipertrofia epidérmica; el estudio trata los conidiomas de <i>Mattirolella silvestrii</i> como picnotirios.",
+     "src": [
+      "S1858"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1858",
+   "citation": "Ferretti-Cisneros, N. U., Souza, P. S., Barbosa, J. R. C., Lima, R. S., Vasconcellos, A. & Wartchow, F. 2023. Typification of Mattirolella silvestrii (Ophiostomatales, Ascomycota). Phytotaxa 585(1): 8.",
+   "url": "https://doi.org/10.11646/phytotaxa.585.1.8"
+  }
+ ]
+}

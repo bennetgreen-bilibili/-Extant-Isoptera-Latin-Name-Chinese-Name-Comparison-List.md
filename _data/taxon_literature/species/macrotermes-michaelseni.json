@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "丘的通风方式",
@@ -184,6 +184,89 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "东非草原食性的稳定碳同位素测定（据摘要）",
+   "heading_en": "Stable carbon isotope diet analysis in East Africa (from abstract)",
+   "heading_es": "Análisis de isótopos estables de carbono en la dieta (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Boutton 等（1983）研究，肯尼亚半干旱草原米夏埃尔森大白蚁（<i>Macrotermes michaelseni</i>）的稳定碳同位素分析显示其食性存在局地差异：在 Kajiado 约 70% 取食草本植被、30% 取食木本植被，而在 Ruiru 约 64% 取食木本、36% 取食草本；δ13C 值沿“食物→菌圃→非繁殖品级→繁殖品级”依次富集。",
+     "text_en": "According to the abstract of Boutton et al. (1983), stable carbon isotope analysis of <i>Macrotermes michaelseni</i> in Kenya showed site-dependent diets—~70% herbaceous and 30% woody vegetation at Kajiado vs. ~64% woody and 36% herbaceous at Ruiru—with δ13C increasing sequentially from diet to fungus comb to nonreproductive castes to reproductive castes.",
+     "text_es": "Según el resumen de Boutton et al. (1983), el análisis de isótopos estables de carbono en <i>Macrotermes michaelseni</i> en Kenia mostró dietas variables según el sitio—~70% vegetación herbácea y 30% leñosa en Kajiado frente a ~64% leñosa y 36% herbácea en Ruiru—con valores de δ13C crecientes desde la dieta al jardín de hongos, castas no reproductoras y castas reproductoras.",
+     "src": [
+      "S1050"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "昆虫病原真菌毒力与驱避性关系",
+   "heading_en": "Relationship between fungal virulence and repellency",
+   "heading_es": "Relación entre virulencia fúngica y repelencia",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mburu 等（2009）研究，米夏埃尔森大白蚁（<i>Macrotermes michaelseni</i>）可在一定距离外感知并避免直接接触高毒力绿僵菌属（<i>Metarhizium</i>）菌株 <i>Metarhizium anisopliae</i>；针对该菌与白僵菌属（<i>Beauveria</i>）物种 <i>Beauveria bassiana</i> 不同分离株的比较均显示毒力与驱避性之间存在正相关关系。",
+     "text_en": "According to the abstract of Mburu et al. (2009), <i>Macrotermes michaelseni</i> detects virulent isolates of <i>Metarhizium anisopliae</i> from a distance and avoids direct physical contact; comparisons across isolates of both <i>Metarhizium anisopliae</i> and <i>Beauveria bassiana</i> demonstrated significant positive correlations between fungal virulence and repellency to the termite.",
+     "text_es": "Según el resumen de Mburu et al. (2009), <i>Macrotermes michaelseni</i> detecta a distancia cepas virulentas de <i>Metarhizium anisopliae</i> y evita el contacto físico directo; las comparaciones entre aislamientos de <i>Metarhizium anisopliae</i> y <i>Beauveria bassiana</i> revelaron correlaciones positivas significativas entre la virulencia y la repelencia.",
+     "src": [
+      "S1030"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "伴生树木对蚁丘发育的促进作用",
+   "heading_en": "Partner trees facilitate mound growth and activity",
+   "heading_es": "Los árboles asociados favorecen el crecimiento del montículo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wildermuth 等（2021）研究，对纳米比亚荆棘萨瓦纳 1 km² 样地内 345 个米夏埃尔森大白蚁（<i>Macrotermes michaelseni</i>）蚁丘开展的 12 年追踪显示，超过 50% 的蚁丘与相邻树木相伴生，且有伴生树木遮阴的蚁丘活性更高、生长更快、高度更大（与常绿树种 <i>Boscia albitrunca</i> 伴生的蚁丘平均高度最高，达 195.06±11.76 cm）；北侧树冠遮蔽太阳天顶位置的蚁丘尤其显著。作者提议将此类伴生树木称为「伙伴树」（partner tree）。",
+     "text_en": "According to the abstract of Wildermuth et al. (2021), a 12-year study of all 345 <i>Macrotermes michaelseni</i> mounds in 1 km² of Namibian thornbush savanna showed that over 50% were associated with adjacent trees. Mounds shaded by trees—especially on the northern (average solar zenith) side—showed greater activity, growth, and height, reaching the highest average height (195.06 ± 11.76 cm) when associated with evergreen <i>Boscia albitrunca</i>; the authors proposed calling such trees \"partner trees.\"",
+     "text_es": "Según el resumen de Wildermuth et al. (2021), un seguimiento de 12 años de 345 montículos de <i>Macrotermes michaelseni</i> en 1 km² de sabana en Namibia mostró que más del 50 % estaban asociados a árboles vecinos. Los montículos sombreados —especialmente en el lado norte— exhibieron mayor actividad, crecimiento y altura (máximo promedio de 195,06 ± 11,76 cm junto a <i>Boscia albitrunca</i>).",
+     "src": [
+      "S1189"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "病原真菌挥发物组分与驱避性差异",
+   "heading_en": "Entomopathogenic fungal volatiles and repellency",
+   "heading_es": "Volátiles fúngicos entomopatógenos y repelencia",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mburu 等（2013）研究，比较对米夏埃尔森大白蚁（<i>Macrotermes michaelseni</i>）毒力与驱避性不同的两株球孢白僵菌（<i>Beauveria bassiana</i>）挥发物谱显示，两者在化学组成上存在定性与定量差异。各 10 种主要组分的合成混合物驱避性显著不同，减法生物测定证实驱避性源自少数成分的协同效应，且两菌株间存在核苷酸序列差异。",
+     "text_en": "According to the abstract of Mburu et al. (2013), two <i>Beauveria bassiana</i> isolates differing in virulence and repellency toward <i>Macrotermes michaelseni</i> showed qualitative and quantitative differences in volatile profiles. Synthetic blends of 10 prominent constituents differed significantly in repellency, with subtractive bioassays attributing activity to synergistic effects of a few components and nucleotide differences indicating a genetic basis.",
+     "text_es": "Según el resumen de Mburu et al. (2013), dos aislamientos de <i>Beauveria bassiana</i> con distinta virulencia y repelencia frente a <i>Macrotermes michaelseni</i> presentaron perfiles volátiles diferentes. Las mezclas sintéticas de 10 componentes principales difirieron significativamente en repelencia, atribuida a efectos sinérgicos de unos pocos compuestos.",
+     "src": [
+      "S1498"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Mburu 等（2011）研究，对米夏埃尔森大白蚁（<i>Macrotermes michaelseni</i>）毒力更强且驱避性更高的金龟子绿僵菌（<i>Metarhizium anisopliae</i>）菌株，其 10 种主要挥发物合成混合物显著强于低毒力菌株的混合物；减法测试表明驱避性主要由少数成分协同作用决定，且两菌株间亦反映出核苷酸序列差异。",
+     "text_en": "According to the abstract of Mburu et al. (2011), comparing two <i>Metarhizium anisopliae</i> isolates against <i>Macrotermes michaelseni</i> showed that a synthetic 10-component volatile blend from the more virulent (and repellent) isolate was significantly more repellent than that of the less virulent isolate, with subtractive assays demonstrating synergy among a smaller subset of constituents.",
+     "text_es": "Según el resumen de Mburu et al. (2011), la mezcla sintética de 10 volátiles principales de un aislamiento más virulento de <i>Metarhizium anisopliae</i> resultó significativamente más repelente para <i>Macrotermes michaelseni</i> que la del menos virulento, debido a la sinergia de un subconjunto menor de compuestos.",
+     "src": [
+      "S1500"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肯尼亚成熟蚁丘内部结构（据摘要）",
+   "heading_en": "Structure of mature mounds in Kenya (from abstract)",
+   "heading_es": "Estructura de montículos maduros en Kenia (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Darlington（1985）研究，米夏埃尔森大白蚁（<i>Macrotermes michaelseni</i>）在肯尼亚筑建无外部开口的圆锥形土质蚁丘；菌圃与育幼室位于同一主巢腔室的不同区域而共享同一空气空间，蚁丘内部由相互连通的封闭通道系统构成，有助于将代谢热量散失至大气。",
+     "text_en": "According to the abstract of Darlington (1985), <i>Macrotermes michaelseni</i> builds conical earth mounds without external openings in Kenya. Fungus combs and the nursery occupy separate regions of a single hive chamber sharing the same air space, while a closed system of interconnected passages facilitates dissipation of metabolic heat to the atmosphere.",
+     "text_es": "Según el resumen de Darlington (1985), <i>Macrotermes michaelseni</i> construye en Kenia montículos cónicos de tierra sin aberturas externas. Los panales fúngicos y la cámara de cría ocupan partes separadas de una misma cámara central compartiendo el espacio aéreo, y un sistema cerrado de conductos interconectados facilita la pérdida de calor metabólico hacia la atmósfera.",
+     "src": [
+      "S1898"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -210,6 +293,36 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1050",
+   "citation": "Boutton, T. W., Arshad, M. A. & Tieszen, L. L. 1983. Stable isotope analysis of termite food habits in East African grasslands. Oecologia.",
+   "url": "https://doi.org/10.1007/bf00388065"
+  },
+  {
+   "id": "S1030",
+   "citation": "Mburu, D. M., Ochola, L., Maniania, N. K., Njagi, P. G., Gitonga, L. M., Ndung'u, M. W., Wanjoya, A. K. & Hassanali, A. 2009. Relationship between virulence and repellency of entomopathogenic isolates of Metarhizium anisopliae and Beauveria bassiana to the termite Macrotermes michaelseni. Journal of Insect Physiology.",
+   "url": "https://doi.org/10.1016/j.jinsphys.2009.04.015"
+  },
+  {
+   "id": "S1189",
+   "citation": "Wildermuth, B., Oldeland, J., & Juergens, N. 2021. A beneficial relationship: associated trees facilitate termite colonies (Macrotermes michaelseni) in Namibia. Ecosphere.",
+   "url": "https://doi.org/10.1002/ecs2.3671"
+  },
+  {
+   "id": "S1498",
+   "citation": "Mburu, D. M., Maniania, N. K., & Hassanali, A. 2013. Comparison of volatile blends and nucleotide sequences of two Beauveria bassiana isolates of different virulence and repellency towards the termite Macrotermes michaelseni. Journal of Chemical Ecology.",
+   "url": "https://doi.org/10.1007/s10886-012-0207-6"
+  },
+  {
+   "id": "S1500",
+   "citation": "Mburu, D. M., Ndung'u, M. W., Maniania, N. K., & Hassanali, A. 2011. Comparison of volatile blends and gene sequences of two isolates of Metarhizium anisopliae of different virulence and repellency toward the termite Macrotermes michaelseni. Journal of Experimental Biology.",
+   "url": "https://doi.org/10.1242/jeb.050419"
+  },
+  {
+   "id": "S1898",
+   "citation": "Darlington, J. P. E. C. 1985. The structure of mature mounds of the termite Macrotermes michaelseni in Kenya. Insect Science and Its Application.",
+   "url": "https://doi.org/10.1017/s1742758400006536"
   }
  ],
  "originals": [

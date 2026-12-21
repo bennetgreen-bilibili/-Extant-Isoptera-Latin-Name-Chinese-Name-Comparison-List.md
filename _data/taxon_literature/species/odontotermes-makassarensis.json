@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "巴厘岛新记录与兵蚁量度",
+   "heading_en": "New record from Bali and soldier measurements",
+   "heading_es": "Nuevo registro en Bali y medidas del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal & Maiti（1966）研究，望加锡土白蚁（<i>Odontotermes makassarensis</i>）此前仅知苏拉威西望加锡（模式产地），该研究首次在巴厘岛布拉坦湖畔（Bedugul 及 Dadjan Danu，海拔约 1,200 m）采获该种多组样本；兵蚁触角 17 节，不含上颚头长 1.78–1.90 mm、最大头宽 1.55–1.65 mm。",
+     "text_en": "According to Roonwal & Maiti (1966), <i>Odontotermes makassarensis</i>—previously known only from Makassar, Sulawesi (its type locality)—was newly recorded from Bali around Lake Bratan (Bedugul and Dadjan Danu, ca. 1,200 m altitude); soldiers have 17-segmented antennae, head length without mandibles of 1.78–1.90 mm, and maximum head width of 1.55–1.65 mm.",
+     "text_es": "Según Roonwal & Maiti (1966), <i>Odontotermes makassarensis</i>—anteriormente conocida solo de Makassar, Célebes (su localidad tipo)—se registró por primera vez en Bali alrededor del lago Bratan (Bedugul y Dadjan Danu, aprox. 1.200 m de altitud); los soldados tienen antenas de 17 segmentos, longitud cefálica sin mandíbulas de 1,78–1,90 mm y anchura cefálica máxima de 1,55–1,65 mm.",
+     "src": [
+      "S0562"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0562",
+   "citation": "Roonwal, M. L. & Maiti, P. K. 1966. Termites from Indonesia including West Irian. Treubia 27(1): 63–140.",
+   "url": "https://archive.org/details/treubia-v27i1-1556"
+  }
+ ]
+}

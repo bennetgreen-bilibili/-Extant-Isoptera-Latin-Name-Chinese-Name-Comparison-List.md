@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "1981 年的属级修订",
@@ -30,6 +30,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道微生物组",
+   "heading_en": "Gut microbiome profile",
+   "heading_es": "Perfil del microbioma intestinal",
+   "paragraphs": [
+    {
+     "text": "根据 Abdul Rahman 等（2015）研究，对澳大利亚采集的 1 份镰白蚁属（<i>Drepanotermes</i>）样品进行的 SSU rRNA 扩增子焦磷酸测序（该属首次非培养肠道微生物组数据）显示，细菌占 97.5%、古菌占 2.5%、原生生物占 0.0%。在基于线粒体 COII 基因的宿主系统发育树中，镰白蚁属（<i>Drepanotermes</i>）与弓白蚁属（<i>Amitermes</i>）及颚钩白蚁属（<i>Gnathamitermes</i>）聚为一支（本站现均置于弓白蚁亚科（Amitermitinae））。",
+     "text_en": "According to Abdul Rahman et al. (2015), SSU rRNA amplicon pyrosequencing of one <i>Drepanotermes</i> sample collected in Australia—the first culture-independent gut microbiome profile for the genus—recovered 97.5% bacteria, 2.5% archaea, and 0.0% protists. In the host mitochondrial COII phylogeny, <i>Drepanotermes</i> clustered with <i>Amitermes</i> and <i>Gnathamitermes</i> (all currently placed in Amitermitinae on this site).",
+     "text_es": "Según Abdul Rahman et al. (2015), la pirosecuenciación de amplicones de ARNr SSU de una muestra de <i>Drepanotermes</i> recolectada en Australia —el primer perfil independiente de cultivo del microbioma intestinal para el género— registró un 97,5 % de bacterias, un 2,5 % de arqueas y un 0,0 % de protistas. En la filogenia mitocondrial COII del hospedador, <i>Drepanotermes</i> se agrupó con <i>Amitermes</i> y <i>Gnathamitermes</i> (todos ubicados actualmente en Amitermitinae en este sitio).",
+     "src": [
+      "S0135"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "筑丘行为演化与气候变化下的生境扩张",
+   "heading_en": "Evolution of mound-building and range expansion under climate change",
+   "heading_es": "Evolución de la construcción de montículos y expansión bajo cambio climático",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Heimburger 等（2022）研究，结合物种界定、系统发育推断与祖先状态重建分析澳大利亚特有镰白蚁属（<i>Drepanotermes</i>）发现，筑丘行为在该属内多次独立演化，似促成了其向热带与湿润地区的扩张；基于 8 个物种在两种排放情景下的生态位模型预测显示，未来其现有分布区仍保持适宜且多数物种将获得显著新增适宜生境，但人为气候变化速率可能快于白蚁自然扩散速度。",
+     "text_en": "According to the abstract of Heimburger et al. (2022), species delineation, phylogenetic inference, and ancestral-state reconstruction in the Australian-endemic genus <i>Drepanotermes</i> indicated mound-building evolved independently several times, facilitating expansion into tropical and mesic regions; ecological niche modeling for eight species under two emission scenarios projected continued suitability and substantial future habitat gains, though human-driven climate change outpaces termite dispersal.",
+     "text_es": "Según el resumen de Heimburger et al. (2022), la delimitación de especies, inferencia filogenética y reconstrucción de estados ancestrales en el género endémico australiano <i>Drepanotermes</i> indicaron que la construcción de montículos evolucionó independientemente varias veces, facilitando su expansión hacia regiones tropicales y mésicas; el modelado de nicho para ocho especies bajo dos escenarios de emisiones proyectó ganancias sustanciales de hábitat futuro, aunque el cambio climático avanza más rápido que la dispersión natural de las termitas.",
+     "src": [
+      "S1748"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "西澳大利亚筑丘白蚁多样性与蚁丘特征综述（据摘要）",
+   "heading_en": "Review of mound-building termite diversity and mound characteristics in Western Australia (from abstract)",
+   "heading_es": "Revisión de termitas constructoras de montículos en Australia Occidental (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Abensperg-Traun & Perry（1998）研究，西澳大利亚已知 4 科 26 属 153 个已描述白蚁种，其中至少 21 种（14%，隶属 2 科 7 属）筑造蚁丘，9 种（43%）为专性筑丘种。包含筑丘种的属有广义鼻白蚁科的乳白蚁属（<i>Coptotermes</i>，3 种；依 2024 年分类现归异白蚁科 Heterotermitidae），以及白蚁科的弓白蚁属（<i>Amitermes</i>，2 种）、镰白蚁属（<i>Drepanotermes</i>，6 种）、锯白蚁属（<i>Microcerotermes</i>，2 种）、象白蚁属（<i>Nasutitermes</i>，2 种）、冢白蚁属（<i>Tumulitermes</i>，5 种）和木堆白蚁属（<i>Xylochomitermes</i>，1 种）；北部金伯利地区还可能有至少 5 个附加种筑丘（含长颚白蚁属 <i>Macrognathotermes</i>）。蚁丘高度从几乎贴近地表的铺面状矮丘至热带地区超过 4 m 的高大蚁丘，材质由纯黏土至砂-黏土混合物、土壤与排泄物不等。",
+     "text_en": "According to the abstract of Abensperg-Traun & Perry (1998), Western Australia harbors 153 described termite species in 4 families and 26 genera, of which at least 21 species (14%) in 2 families and 7 genera build mounds, including 9 obligate mound-builders. Mound-building genera include <i>Coptotermes</i> (3 spp.; cited in Rhinotermitidae, now Heterotermitidae under the 2024 classification), <i>Amitermes</i> (2 spp.), <i>Drepanotermes</i> (6 spp.), <i>Microcerotermes</i> (2 spp.), <i>Nasutitermes</i> (2 spp.), <i>Tumulitermes</i> (5 spp.), and <i>Xylochomitermes</i> (1 sp.), with at least 5 additional candidate species in the Kimberley (including <i>Macrognathotermes</i>). Mound heights range from pavement-like low mounds to over 4 m in the tropics.",
+     "text_es": "Según el resumen de Abensperg-Traun & Perry (1998), en Australia Occidental se conocen 153 especies descritas (4 familias, 26 géneros), de las cuales al menos 21 construyen montículos (9 obligadas), destacando <i>Drepanotermes</i> (6 spp.), <i>Tumulitermes</i> (5 spp.), <i>Coptotermes</i> (3 spp.; hoy en Heterotermitidae), <i>Amitermes</i> (2 spp.), <i>Microcerotermes</i> (2 spp.), <i>Nasutitermes</i> (2 spp.) y <i>Xylochomitermes</i> (1 sp.), con alturas desde montículos planos hasta más de 4 m en los trópicos.",
+     "src": [
+      "S1639"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +86,21 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0135",
+   "citation": "Abdul Rahman, N., Parks, D. H., Willner, D. L., Engelbrektson, A. L., Goffredi, S. K., Warnecke, F., Scheffrahn, R. H. & Hugenholtz, P. 2015. A molecular survey of Australian and North American termite genera indicates that vertical inheritance is the primary force shaping termite gut microbiomes. Microbiome 3: 5.",
+   "url": "https://doi.org/10.1186/s40168-015-0067-8"
+  },
+  {
+   "id": "S1748",
+   "citation": "Heimburger, B., Maurer, S. S., Schardt, L., Scheu, S. & Hartke, T. R. 2022. Historical and future climate change fosters expansion of Australian harvester termites, Drepanotermes. Evolution.",
+   "url": "https://doi.org/10.1111/evo.14573"
+  },
+  {
+   "id": "S1639",
+   "citation": "Abensperg-Traun, M. & Perry, D. H. 1998. Distribution and characteristics of mound-building termites (Isoptera) in Western Australia. Biodiversity Heritage Library (Smithsonian Institution).",
+   "url": "https://doi.org/10.5281/zenodo.15927895"
   }
  ],
  "originals": [

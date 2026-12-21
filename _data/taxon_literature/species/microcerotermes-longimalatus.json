@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "刚果原始记述",
+   "heading_en": "Original description from the Congo",
+   "heading_es": "Descripción original del Congo",
+   "paragraphs": [
+    {
+     "text": "根据 Sjöstedt（1925）研究，长腭锯白蚁（<i>Microcerotermes longimalatus</i>）模式标本采自比属刚果卢卢阿堡（Luluabourg，Callewaert 采集，存特尔菲伦及斯德哥尔摩博物馆）；兵蚁近缘于小锯白蚁（<i>Microcerotermes parvus</i>），但上颚相对极长（长 0.88 mm，对比不含上颚头长 1.52 mm、头宽 0.68 mm、含上颚头长 1.93 mm）。",
+     "text_en": "According to Sjöstedt (1925), <i>Microcerotermes longimalatus</i> was described from Luluabourg, Belgian Congo (collected by Callewaert, Tervuren and Stockholm Museums); soldiers are close to <i>Microcerotermes parvus</i> but possess relatively very long mandibles (0.88 mm compared with head length without mandibles 1.52 mm, head width 0.68 mm, and head length with mandibles 1.93 mm).",
+     "text_es": "Según Sjöstedt (1925), <i>Microcerotermes longimalatus</i> se describió de Luluabourg, Congo Belga (recolectada por Callewaert, Museos de Tervuren y Estocolmo); los soldados son cercanos a <i>Microcerotermes parvus</i> pero poseen mandíbulas relativamente muy largas (0,88 mm frente a una longitud cefálica sin mandíbulas de 1,52 mm, anchura de 0,68 mm y longitud con mandíbulas de 1,93 mm).",
+     "src": [
+      "S0516"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0516",
+   "citation": "Sjöstedt, Y. 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53–55.",
+   "url": "https://archive.org/details/konowia-4-0053-0055"
+  }
+ ]
+}

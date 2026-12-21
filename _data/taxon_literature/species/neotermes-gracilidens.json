@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "马达加斯加原始记述",
+   "heading_en": "Original description from Madagascar",
+   "heading_es": "Descripción original de Madagascar",
+   "paragraphs": [
+    {
+     "text": "根据 Sjöstedt（1925）研究，细齿新白蚁（<i>Neotermes gracilidens</i>）模式标本采自马达加斯加（Sikora 采集，存斯德哥尔摩博物馆）；兵蚁头宽 2 mm，含上颚头长 5.75–6 mm，头部狭长近为宽的 2 倍（比例 60–63 : 33），触角第 2 节与第 3 节近等长，上颚仅具极小的细齿。",
+     "text_en": "According to Sjöstedt (1925), <i>Neotermes gracilidens</i> was described from Madagascar (collected by Sikora, Stockholm Museum); soldiers have a head width of 2 mm, head length with mandibles of 5.75–6 mm, an elongated head nearly twice as long as wide (ratio 60–63 : 33), second and third antennal segments roughly equal in length, and mandibles with very small teeth.",
+     "text_es": "Según Sjöstedt (1925), <i>Neotermes gracilidens</i> se describió de Madagascar (recolectada por Sikora, Museo de Estocolmo); los soldados presentan una anchura cefálica de 2 mm, longitud cefálica con mandíbulas de 5,75–6 mm, cabeza alargada casi el doble de larga que ancha (proporción 60–63 : 33), segundo y tercer segmentos antenales aproximadamente iguales y mandíbulas con dientecillos muy pequeños.",
+     "src": [
+      "S0516"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0516",
+   "citation": "Sjöstedt, Y. 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53–55.",
+   "url": "https://archive.org/details/konowia-4-0053-0055"
+  }
+ ]
+}

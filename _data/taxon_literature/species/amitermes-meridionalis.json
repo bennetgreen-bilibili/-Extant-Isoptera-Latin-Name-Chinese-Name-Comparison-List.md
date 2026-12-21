@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "罗盘状蚁丘的量度",
@@ -38,12 +38,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "微卫星标记开发",
+   "heading_en": "Microsatellite marker development",
+   "heading_es": "Desarrollo de marcadores microsatélite",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Schmidt 等（2007）研究，为澳大利亚北领地季节性泛滥平原的南方弓白蚁（<i>Amitermes meridionalis</i>）开发了 10 个多态性微卫星位点；在两个种群至少 20 个个体上的检测显示每位点具 3–12 个等位基因，杂合度介于 0.05–0.74。",
+     "text_en": "According to the abstract of Schmidt et al. (2007), 10 polymorphic microsatellite loci were isolated for the magnetic termite <i>Amitermes meridionalis</i> from seasonally flooded plains in Australia's Northern Territory; screening at least 20 individuals from two populations revealed 3–12 alleles per locus with heterozygosities of 0.05–0.74.",
+     "text_es": "Según el resumen de Schmidt et al. (2007), se aislaron 10 loci microsatélite polimórficos para la termita magnética <i>Amitermes meridionalis</i> en el Territorio del Norte de Australia; la evaluación en al menos 20 individuos de dos poblaciones mostró de 3 a 12 alelos por locus con heterocigosidad entre 0,05 y 0,74.",
+     "src": [
+      "S1702"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1702",
+   "citation": "Schmidt, A. M., Trindl, A. & Korb, J. 2007. Isolation and characterization of 10 microsatellite loci in the magnetic termite, Amitermes meridionalis (Isoptera: Termitidae). Molecular Ecology Notes 7(5): 821–823.",
+   "url": "https://doi.org/10.1111/j.1471-8286.2007.01771.x"
   }
  ],
  "originals": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分布记录与形态特征",
@@ -30,6 +30,29 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "模式描述与船体危害记录",
+   "heading_en": "Original description and barge infestation record",
+   "heading_es": "Descripción original y registro de infestación en barcaza",
+   "paragraphs": [
+    {
+     "text": "根据 Wasmann（1897）研究（当时置于广义鼻白蚁科并记作 <i>Termes</i> (<i>Coptotermes</i>) <i>truncatus</i>，2024 年移入异白蚁科 <i>Heterotermitidae</i>），伤残乳白蚁（<i>Coptotermes truncatus</i>）依据马达加斯加诺西贝岛（Nossi-Bé）1895 年 6 月采得的标本描述，其兵蚁头壳前倾强烈收窄、额角短而截断且开口衬以白色膜质、触角 15 节。",
+     "text_en": "According to Wasmann (1897) (originally named <i>Termes</i> (<i>Coptotermes</i>) <i>truncatus</i>; transferred to <i>Heterotermitidae</i> in 2024), <i>Coptotermes truncatus</i> was described from specimens collected at Nossi-Bé, Madagascar in June 1895; its soldier has a strongly anteriorly narrowed head capsule, a short truncated frontal tube lined with a white membrane, and 15-segmented antennae.",
+     "text_es": "Según Wasmann (1897) (descrita originalmente como <i>Termes</i> (<i>Coptotermes</i>) <i>truncatus</i>; trasladada a <i>Heterotermitidae</i> en 2024), <i>Coptotermes truncatus</i> se describió a partir de ejemplares de Nossi-Bé, Madagascar, recolectados en junio de 1895; su soldado presenta cápsula cefálica fuertemente estrechada anteriormente, un tubo frontal corto y truncado revestido por una membrana blanca y antenas de 15 segmentos.",
+     "src": [
+      "S0520"
+     ]
+    },
+    {
+     "text": "根据 Holmgren（1910）研究，伤残乳白蚁（<i>Coptotermes truncatus</i>）的若虫、兵蚁和工蚁曾在塞舌尔马埃岛维多利亚港一艘驳船（lighter）的底部被采获，主要在船底横梁与木板之间蛀蚀营巢。",
+     "text_en": "According to Holmgren (1910), nymphs, soldiers, and workers of <i>Coptotermes truncatus</i> were collected from the bottom of a lighter (barge) in Port Victoria harbor, Mahé, Seychelles, working chiefly between the cross-beams and bottom planks.",
+     "text_es": "Según Holmgren (1910), se recolectaron ninfas, soldados y obreras de <i>Coptotermes truncatus</i> en el fondo de una barcaza en el puerto de Port Victoria, Mahé, Seychelles, donde trabajaban principalmente entre los travesaños y las tablas inferiores.",
+     "src": [
+      "S0822"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -37,6 +60,16 @@
    "id": "S0722",
    "citation": "Holmgren, N. 1910. Madagassische Termiten. Arkiv för Zoologi 5(13): 1–28.",
    "url": "https://archive.org/details/arkivfrzoologi05kung"
+  },
+  {
+   "id": "S0520",
+   "citation": "Wasmann, E. 1897. Termiten von Madagaskar und Ostafrika. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 21(1): 137–182.",
+   "url": "https://archive.org/details/biostor-184523"
+  },
+  {
+   "id": "S0822",
+   "citation": "Holmgren, N. 1910. The Percy Sladen Trust Expedition to the Indian Ocean in 1905. No. VIII. — Isoptera. Transactions of the Linnean Society of London, Series 2, Zoology 14(1): 135–148.",
+   "url": "https://archive.org/details/biostor-184507"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属级记录",
@@ -61,6 +61,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "1898 年的广义属界",
+   "heading_en": "Broad generic concept in 1898",
+   "heading_es": "Concepto genérico amplio en 1898",
+   "paragraphs": [
+    {
+     "text": "根据 Haviland（1898）研究，作者沿用 Hagen 的广义属界而暂不使用命名亚属，将大批形态与习性各异的物种置于白蚁属（<i>Termes</i>）下，但同时明确指出乳白蚁属（<i>Coptotermes</i>，兵蚁头前具大额孔、受惊时可喷吐大量黏稠乳白色液体）与鼻白蚁属（<i>Rhinotermes</i>，兵蚁额孔微小、上唇伸长至强齿上颚尖端）均足以独立成属；并强调在广义白蚁属中，兵蚁远比有翅成虫更适合用于种级鉴定。",
+     "text_en": "According to Haviland (1898), following Hagen's broad generic limits without adopting named subgenera, he kept numerous morphologically and ecologically diverse species within <i>Termes</i>, yet explicitly stated that both <i>Coptotermes</i> (soldiers with a large frontal foramen discharging copious viscid milky fluid) and <i>Rhinotermes</i> (soldiers with a minute frontal foramen and an elongate labrum reaching the tips of strongly toothed mandibles) merited full generic rank. He further emphasized that within broad <i>Termes</i>, the soldier caste was far superior to the imago for species determination.",
+     "text_es": "Según Haviland (1898), siguiendo los amplios límites genéricos de Hagen y evitando subgéneros nombrados, mantuvo numerosas especies diversas dentro de <i>Termes</i>, pero señaló explícitamente que tanto <i>Coptotermes</i> (soldados con un gran foramen frontal que descarga abundante líquido lechoso viscoso) como <i>Rhinotermes</i> (soldados con foramen frontal diminuto y labro largo hasta la punta de las mandíbulas dentadas) merecían rango de género independiente. Asimismo subrayó que en <i>Termes</i> s.l. el soldado resultaba mucho más fiable que el imago para determinar especies.",
+     "src": [
+      "S0546"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类史",
+   "heading_en": "Taxonomic history",
+   "heading_es": "Historia taxonómica",
+   "paragraphs": [
+    {
+     "text": "据摘要，Desneux（1904）回顾了白蚁属（<i>Termes</i>）及早期分类系统，指出林奈于 1758 年在《自然系统》第十版中建立白蚁属（<i>Termes</i>）并将其置于无翅类之中；对比 Hagen（1856–1858）基于约 60 种建立的属级体系（含木白蚁属旧名 <i>Calotermes</i>、<i>Termopsis</i>、草白蚁属（<i>Hodotermes</i>）及其亚属洞白蚁属（<i>Porotermes</i>）与胄白蚁属（<i>Stolotermes</i>），以及白蚁属（<i>Termes</i>）及其亚属白蚁属（<i>Termes</i>）狭义、<i>Eutermes</i> 与鼻白蚁属（<i>Rhinotermes</i>））时，该研究认为洞白蚁属（<i>Porotermes</i>）与胄白蚁属（<i>Stolotermes</i>）具完整属级地位，而 Hagen 界定的白蚁属（<i>Termes</i>）为人工类群且当时已知种数已逾 300 种。此外，该研究基于翅脉对比指出白蚁前后翅仅表面同型，肛区尤其在后翅明显退化，从而排除了白蚁与纺足目昆虫的系统发育亲缘。",
+     "text_en": "According to the abstract of Desneux (1904), Linnaeus established <i>Termes</i> in the 10th edition of <i>Systema Naturae</i> (1758) among the Aptera. Reviewing Hagen's (1856–1858) generic system based on roughly 60 species—comprising <i>Calotermes</i>, <i>Termopsis</i>, <i>Hodotermes</i> (with subgenera <i>Porotermes</i> and <i>Stolotermes</i>), and <i>Termes</i> (with subgenera <i>Termes</i> sensu stricto, <i>Eutermes</i>, and <i>Rhinotermes</i>)—Desneux regarded <i>Porotermes</i> and <i>Stolotermes</i> as full genera and considered Hagen's broad concept of <i>Termes</i> artificial, noting that over 300 species were known by 1904. From wing venation, Desneux argued that termite wings are only superficially homonomous owing to atrophy of the anal field (originally more developed in the hindwing), thereby excluding a phylogenetic affinity with embiids.",
+     "text_es": "Según el resumen de Desneux (1904), Linneo estableció el género <i>Termes</i> en la décima edición de <i>Systema Naturae</i> (1758) dentro de los ápteros. Al revisar el sistema genérico de Hagen (1856–1858) basado en unas 60 especies —con <i>Calotermes</i>, <i>Termopsis</i>, <i>Hodotermes</i> (con los subgéneros <i>Porotermes</i> y <i>Stolotermes</i>) y <i>Termes</i> (con los subgéneros <i>Termes</i> sensu stricto, <i>Eutermes</i> y <i>Rhinotermes</i>)—, Desneux consideró que <i>Porotermes</i> y <i>Stolotermes</i> poseen rango genérico completo y calificó de artificial el concepto amplio de <i>Termes</i> de Hagen, señalando que en 1904 ya se conocían más de 300 especies. A partir de la venación alar, sostuvo que las alas de las termitas solo son superficialmente homónomas por la atrofia del campo anal (originalmente más desarrollado en el ala posterior), excluyendo así una relación filogenética con los embiidos.",
+     "src": [
+      "S1263"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "沙巴雨林白蚁群落结构与温室气体通量",
+   "heading_en": "Termite assemblages and greenhouse gas fluxes in Sabah",
+   "heading_es": "Ensamblajes de termitas y flujos de gases de efecto invernadero en Sabah",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Eggleton 等（1999）研究，马来西亚沙巴丹浓谷保护区的白蚁区系以白蚁属（<i>Termes</i>）类群土食性种和象白蚁亚科（Nasutitermitinae）为主。择伐对群落结构与总气体能量通量影响相对较小（土食种受中度影响）；尽管白蚁产生甲烷，保护区所有土壤均表现为甲烷汇，提示土壤甲烷氧化菌的作用超过肠道古菌产甲烷。",
+     "text_en": "According to the abstract of Eggleton et al. (1999), the termite fauna of Danum Valley Conservation Area, Sabah, East Malaysia, is dominated by <i>Termes</i>-group soil-feeders and Nasutitermitinae. Selective logging had relatively minor effects on assemblage structure and gross gas/energy fluxes; although gross methane production was high, all soils acted as methane sinks, indicating methanotrophic oxidation exceeded gut archaeal methanogenesis.",
+     "text_es": "Según el resumen de Eggleton et al. (1999), la fauna de termitas del valle de Danum, Sabah, está dominada por comedores de suelo del grupo <i>Termes</i> y Nasutitermitinae. La tala selectiva tuvo efectos moderados; aunque la producción bruta de metano fue alta, todos los suelos actuaron como sumideros de metano debido a la oxidación metanotrófica.",
+     "src": [
+      "S1406"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +122,21 @@
    "id": "S0080",
    "citation": "Miller, L. R. 1990. A revision of the Termes-Capritermes branch of the Termitinae in Australia (Isoptera: Termitidae). Invertebrate Taxonomy 4(6): 1147–1282.",
    "url": "https://doi.org/10.1071/IT9901147"
+  },
+  {
+   "id": "S0546",
+   "citation": "Haviland, G. D. 1898. Observations on termites; with descriptions of new species. Zoological Journal of the Linnean Society, 26: 358–442.",
+   "url": "https://archive.org/details/zoological-journal-of-the-linnean-society_1898_26"
+  },
+  {
+   "id": "S1263",
+   "citation": "Desneux, J. 1904. Isoptera Fam. Termitidæ. Biodiversity Heritage Library (Smithsonian Institution).",
+   "url": "https://doi.org/10.5281/zenodo.16051895"
+  },
+  {
+   "id": "S1406",
+   "citation": "Eggleton, P., Homathevi, R., Jones, D. T., MacDonald, J. A., Jeeva, D., Bignell, D. E., Davies, R. G. & Maryati, M. 1999. Termite assemblages, forest disturbance and greenhouse gas fluxes in Sabah, East Malaysia. Philosophical Transactions of the Royal Society B: Biological Sciences.",
+   "url": "https://doi.org/10.1098/rstb.1999.0521"
   }
  ]
 }

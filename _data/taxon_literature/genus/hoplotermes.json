@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类与分布",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "工蚁肠道解剖特征",
+   "heading_en": "Worker gut anatomy",
+   "heading_es": "Anatomía intestinal de la casta obrera",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rocha 和 Cuezzo（2019）研究（当时沿用旧广义白蚁亚科，2024 年已将圆筒白蚁属 <i>Cylindrotermes</i> 移入圆筒白蚁亚科 <i>Cylindrotermitinae</i>），作者描述并图示了新热带武白蚁属（<i>Hoplotermes</i>）和圆筒白蚁属（<i>Cylindrotermes</i>）工蚁的肠道原位构型以及砂囊、肠瓣和第一肛道节的角质饰纹。",
+     "text_en": "According to the abstract of Rocha and Cuezzo (2019) (then treating both genera in the broad Termitinae prior to the 2024 transfer of <i>Cylindrotermes</i> to <i>Cylindrotermitinae</i>), the authors described and illustrated the in situ worker gut anatomy and cuticular ornamentation of the gizzard, enteric valve, and first proctodeal segment in <i>Hoplotermes</i> and <i>Cylindrotermes</i>.",
+     "text_es": "Según el resumen de Rocha y Cuezzo (2019) (tratando ambos géneros en Termitinae en sentido amplio antes del traslado de <i>Cylindrotermes</i> a <i>Cylindrotermitinae</i> en 2024), se describió e ilustró la anatomía intestinal in situ y la ornamentación cuticular de molleja, válvula entérica y primer segmento proctodeal en <i>Hoplotermes</i> y <i>Cylindrotermes</i>.",
+     "src": [
+      "S1802"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0074",
    "citation": "Sands, W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology, Supplement 18: 1–244.",
    "url": "https://doi.org/10.5962/p.192782"
+  },
+  {
+   "id": "S1802",
+   "citation": "Rocha, M. M. & Cuezzo, C. 2019. Gut anatomy of the worker caste of Neotropical genera Cylindrotermes Holmgren and Hoplotermes Light (Infraorder Isoptera, Termitidae). Revista Brasileira de Entomologia.",
+   "url": "https://doi.org/10.1016/j.rbe.2019.06.002"
   }
  ]
 }

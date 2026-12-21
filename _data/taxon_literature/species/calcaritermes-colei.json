@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "新种记述与量度",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "中美洲分布范围大幅扩展",
+   "heading_en": "Major range extension into Central America",
+   "heading_es": "Amplia extensión de distribución en Centroamérica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Scheffrahn（2026）研究，最初仅据墨西哥中部单一地点兵蚁描述的科尔距白蚁（<i>Calcaritermes colei</i>）首次在伯利兹、危地马拉和洪都拉斯获得记录，将其已知分布范围自模式产地向外扩展约 1,280 km；距白蚁属（<i>Calcaritermes</i>）以兵蚁前足胫节具大型显著端距而区别于木白蚁科（Kalotermitidae）所有其他属。",
+     "text_en": "According to the abstract of Scheffrahn (2026), <i>Calcaritermes colei</i>—originally described from a single locality in central Mexico—was recorded for the first time from Belize, Guatemala, and Honduras, roughly 1,280 km from its type locality. The genus <i>Calcaritermes</i> is uniquely diagnosed within Kalotermitidae by a large, conspicuous spur on each soldier foretibia.",
+     "text_es": "Según el resumen de Scheffrahn (2026), <i>Calcaritermes colei</i> —descrita originalmente de un único sitio del centro de México— se registró por primera vez en Belice, Guatemala y Honduras, a unos 1.280 km de la localidad tipo.",
+     "src": [
+      "S1834"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0717",
    "citation": "Krishna, K. 1962. New species and a hitherto undescribed imago caste of the genus Calcaritermes Snyder (Isoptera, Kalotermitidae). American Museum Novitates, 2098: 1–13.",
    "url": "https://archive.org/details/newspecieshithe2098kris"
+  },
+  {
+   "id": "S1834",
+   "citation": "Scheffrahn, R. H. 2026. New records and range extension for the termite Calcaritermes colei Krishna, 1962 (Isoptera, Kalotermitidae) from Belize, Guatemala, and Honduras. Check List 22(3): 562.",
+   "url": "https://doi.org/10.15560/22.3.562"
   }
  ]
 }

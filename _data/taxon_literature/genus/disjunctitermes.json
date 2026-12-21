@@ -1,0 +1,40 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "属的建立与生物地理",
+   "heading_en": "Establishment of the genus and biogeography",
+   "heading_es": "Establecimiento del género y biogeografía",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Scheffrahn 等（2017）研究，间断白蚁属（<i>Disjunctitermes</i>）及模式种岛生间断白蚁（<i>Disjunctitermes insularis</i>）依据瓜德罗普岛和秘鲁采集的工蚁描述，是已知首个发现于深水岛屿的无兵蚁物种；肠瓣形态是重要鉴别特征，随机动态扩散模型提示其在瓜德罗普岛的分布可能源于哥伦布时代之前自南美大陆的跨海扩散。",
+     "text_en": "According to the abstract of Scheffrahn et al. (2017), <i>Disjunctitermes</i> and its type species <i>Disjunctitermes insularis</i> were described from workers collected in Guadeloupe and Peru, representing the first soldierless termite recorded on a deep-water island; enteric valve morphology is essential for diagnosis, and a stochastic dynamic spread model suggests its occurrence on Guadeloupe may reflect a pre-Columbian overwater dispersal from mainland South America.",
+     "text_es": "Según el resumen de Scheffrahn et al. (2017), <i>Disjunctitermes</i> y su especie tipo <i>Disjunctitermes insularis</i> se describieron a partir de obreras recolectadas en Guadalupe y Perú, siendo la primera termita sin soldados hallada en una isla de aguas profundas; la morfología de la válvula entérica es diagnóstica, y un modelo estocástico dinámico sugiere que su presencia en Guadalupe podría derivar de una dispersión transoceánica precolombina desde Sudamérica continental.",
+     "src": [
+      "S0052"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Duran-Bautista 等（2026）研究，基于 COI 和 16S 串联基因的贝叶斯推断与最大似然分析显示，来自哥伦比亚的无兵蚁新属新种阿莱罗辛肠棘白蚁（<i>Ekueitermes alerosinus</i>）构成独立分支，且与岛生间断白蚁（<i>Disjunctitermes insularis</i>）互为姐妹群。",
+     "text_en": "According to the abstract of Duran-Bautista et al. (2026), Bayesian inference and maximum-likelihood phylogenetic analyses of concatenated COI and 16S genes support the newly described Colombian soldierless termite <i>Ekueitermes alerosinus</i> as a distinct terminal sister to <i>Disjunctitermes insularis</i>.",
+     "text_es": "Según el resumen de Duran-Bautista et al. (2026), los análisis filogenéticos de inferencia bayesiana y máxima verosimilitud con genes concatenados COI y 16S respaldan a la nueva termita colombiana sin soldados <i>Ekueitermes alerosinus</i> como un terminal distinto y grupo hermano de <i>Disjunctitermes insularis</i>.",
+     "src": [
+      "S0053"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0052",
+   "citation": "Scheffrahn, R. H., Carrijo, T. F., Postle, A. C. & Tonini, F. 2017. Disjunctitermes insularis, a new soldierless termite genus and species (Isoptera, Termitidae, Apicotermitinae) from Guadeloupe and Peru. ZooKeys 665.",
+   "url": "https://doi.org/10.3897/zookeys.665.11599"
+  },
+  {
+   "id": "S0053",
+   "citation": "Duran-Bautista, E. H., Celis-Daza, F., Poveda Quezada, N. S., Ortiz-Morea, F. A., Scheffrahn, R. H. & Castro, D. 2026. Ekueitermes alerosinus, a new genus and species of soldierless termite from Colombia (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1292.",
+   "url": "https://doi.org/10.3897/zookeys.1292.195853"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "巢群结构与空间分布",
+   "heading_en": "Colony structure and spatial distribution",
+   "heading_es": "Estructura de colonia y distribución espacial",
+   "paragraphs": [
+    {
+     "text": "据摘要，Eyer 等（2022，预印本）开发了幼小弓白蚁（<i>Amitermes parvulus</i>）的微卫星标记，并在城市环境中将其与北美散白蚁（<i>Reticulitermes flavipes</i>）的巢群结构及空间分布进行对比。结果显示，北美散白蚁（<i>Reticulitermes flavipes</i>）在有限区域内分布着数量众多的巢群，而幼小弓白蚁（<i>Amitermes parvulus</i>）则表现为巢群数量少但空间分布范围广；且幼小弓白蚁（<i>Amitermes parvulus</i>）的巢群频繁发生融合，所有巢群均由近交的幼态繁殖蚁主导，这两项特征在高等白蚁中均较为罕见。",
+     "text_en": "According to the abstract of Eyer et al. (2022, preprint), microsatellite markers were developed for <i>Amitermes parvulus</i> to compare its breeding system and spatial colony distribution with those of <i>Reticulitermes flavipes</i> across an urban landscape using fine-scale monitoring grids and large-scale sampling. Numerous colonies of <i>Reticulitermes flavipes</i> occupied a restricted area, contrasting with the few but spatially expansive colonies of <i>Amitermes parvulus</i>. Colonies of <i>Amitermes parvulus</i> frequently merged and were all headed by inbred neotenic reproductives, two traits rarely observed in higher termites.",
+     "text_es": "Según el resumen de Eyer et al. (2022, prepublicación), se desarrollaron marcadores de microsatélites para <i>Amitermes parvulus</i> con el fin de comparar su sistema reproductivo y la distribución espacial de sus colonias con los de <i>Reticulitermes flavipes</i> en un paisaje urbano mediante estaciones de monitoreo en cuadrícula y muestreo a gran escala. Numerosas colonias de <i>Reticulitermes flavipes</i> ocuparon un área restringida, en contraste con las pocas colonias pero espacialmente extensas de <i>Amitermes parvulus</i>. Las colonias de <i>Amitermes parvulus</i> se fusionaban con frecuencia y estaban encabezadas exclusivamente por reproductores neoténicos consanguíneos, dos rasgos raramente observados en termitas superiores.",
+     "src": [
+      "S1253"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1253",
+   "citation": "Eyer, P.-A., Moran, M. N., Richardson, S., Shults, P. T., Liu, K.-L. K., Blumenfeld, A. J., Davis, R., & Vargo, E. L. 2022. Comparative genetic study of the colony structure and colony spatial distribution between the higher termite Amitermes parvulus and the lower, subterranean termite Reticulitermes flavipes in an urban environment. bioRxiv preprint.",
+   "url": "https://doi.org/10.1101/2022.12.27.522004"
+  }
+ ]
+}

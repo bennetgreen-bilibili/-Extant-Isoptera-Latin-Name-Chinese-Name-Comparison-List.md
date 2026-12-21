@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "蚁客眼菌蚊共生",
+   "heading_en": "Termitophilous black fungus gnat associates",
+   "heading_es": "Dípteros termitófilos asociados",
+   "paragraphs": [
+    {
+     "text": "据摘要，Sutou 等（2012）在马来西亚乌鲁贡巴克似黑翅象白蚁（<i>Nasutitermes proatripennis</i>）巢中发现并描述了东南亚首例蚁客眼菌蚊新种 <i>Pnyxiopalpus roslii</i>，该种以胸部刚毛全部退化为微毛为显著特征，且具羽化后脱翅的“翅桩”结构。此外，当地还观察到第二种尚未描述的 <i>Pnyxiopalpus</i> 物种混行于长足长足白蚁（<i>Longipeditermes longipes</i>）的行军队列中。",
+     "text_en": "According to the abstract of Sutou et al. (2012), the first termitophilous black fungus gnat recorded from Southeast Asia, <i>Pnyxiopalpus roslii</i>, was discovered and described from nests of <i>Nasutitermes proatripennis</i> in Ulu Gombak, Malaysia. It is distinguished by the degeneration of all thoracic setae into tiny setulae and possesses wing stumps indicating wing loss after eclosion. A second, undescribed species of <i>Pnyxiopalpus</i> was observed walking in a marching column of <i>Longipeditermes longipes</i> at the same locality.",
+     "text_es": "Según el resumen de Sutou et al. (2012), se descubrió y describió en Ulu Gombak, Malasia, el primer díptero termitófilo de la familia Sciaridae del sudeste asiático, <i>Pnyxiopalpus roslii</i>, en nidos de <i>Nasutitermes proatripennis</i>. Se distingue por la degeneración de todas las setas torácicas en diminutas setulas y presenta muñones alares indicativos de pérdida de alas tras la eclosión. Una segunda especie aún no descrita de <i>Pnyxiopalpus</i> se observó caminando en una columna de marcha de <i>Longipeditermes longipes</i>.",
+     "src": [
+      "S1737"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1737",
+   "citation": "Sutou, M., Maruyama, M., Komatsu, T. E., & Kanao, T. 2012. Discovery of a remarkable new species of black fungus gnat (Diptera, Sciaridae) from termite nests in Malaysia. Journal of Natural History.",
+   "url": "https://doi.org/10.1080/00222933.2012.654478"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "粪便的碳氮富集",
@@ -38,12 +38,45 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道耗氧产乙酸细菌与蚁丘甲烷通量",
+   "heading_en": "Gut homoacetogen and mound methane emissions",
+   "heading_es": "Homoacetógeno intestinal y emisiones de metano del montículo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Boga 等（2003）研究，从食土白蚁大胸胸白蚁（<i>Thoracotermes macrothorax</i>）肠道分离出新种 <i>Sporomusa aerivorans</i>（菌体 0.6–0.7 × 1.3–7.0 μm），该菌在 H₂/CO₂ 上同型产乙酸生长，其静息细胞具极强的氢依赖性耗氧还原能力（826 nmol·min⁻¹·mg⁻¹ 蛋白）。",
+     "text_en": "According to the abstract of Boga et al. (2003), a new homoacetogenic bacterium, <i>Sporomusa aerivorans</i> (0.6–0.7 × 1.3–7.0 μm), was isolated from the gut of the soil-feeding termite <i>Thoracotermes macrothorax</i>; it grew homoacetogenically on H₂/CO₂ and showed high hydrogen-dependent oxygen reduction (826 nmol min⁻¹ mg protein⁻¹).",
+     "text_es": "Según el resumen de Boga et al. (2003), se aisló la nueva bacteria homoacetogénica <i>Sporomusa aerivorans</i> (0.6–0.7 × 1.3–7.0 μm) del intestino de la termita humívora <i>Thoracotermes macrothorax</i>, capaz de crecer con H₂/CO₂ y presentar alta reducción de oxígeno dependiente de hidrógeno (826 nmol min⁻¹ mg proteína⁻¹).",
+     "src": [
+      "S1602"
+     ]
+    },
+    {
+     "text": "据摘要，根据 MacDonald 等（1998）研究，在喀麦隆姆巴尔马约森林保护区沿干扰梯度测定的甲烷通量为 -24.6 至 40.7 ng·m⁻²·s⁻¹，皆伐和人工林样地的土壤 CH₄ 氧化速率较近原始林平均下降 60%；大胸胸白蚁（<i>Thoracotermes macrothorax</i>）和方白蚁属（<i>Cubitermes</i>）物种 <i>Cubitermes fungifaber</i> 蚁丘的 CH₄ 排放分别为 636 和 53.4 ng·s⁻¹·丘⁻¹。",
+     "text_en": "According to the abstract of MacDonald et al. (1998), methane fluxes across a disturbance gradient in Mbalmayo Forest Reserve, Cameroon ranged from −24.6 to 40.7 ng m⁻² s⁻¹, with soil CH₄ oxidation dropping 60% on average at clearfelled and plantation sites; mounds of <i>Thoracotermes macrothorax</i> and <i>Cubitermes fungifaber</i> emitted 636 and 53.4 ng CH₄ s⁻¹ mound⁻¹, respectively.",
+     "text_es": "Según el resumen de MacDonald et al. (1998), los flujos de metano en un gradiente de perturbación en Mbalmayo, Camerún, oscilaron entre −24.6 y 40.7 ng m⁻² s⁻¹, cayendo un 60% la oxidación del suelo en sitios talados y plantaciones; los montículos de <i>Thoracotermes macrothorax</i> y <i>Cubitermes fungifaber</i> emitieron 636 y 53.4 ng s⁻¹ montículo⁻¹, respectivamente.",
+     "src": [
+      "S1606"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1602",
+   "citation": "Boga, H. I., Ludwig, W. & Brune, A. 2003. Sporomusa aerivorans sp. nov., an oxygen-reducing homoacetogenic bacterium from the gut of a soil-feeding termite. International Journal of Systematic and Evolutionary Microbiology.",
+   "url": "https://doi.org/10.1099/ijs.0.02534-0"
+  },
+  {
+   "id": "S1606",
+   "citation": "MacDonald, J., Eggleton, P., Bignell, D. E., Forzi, F. & Fowler, D. 1998. Methane emission by termites and oxidation by soils, across a forest disturbance gradient in the Mbalmayo Forest Reserve, Cameroon. Global Change Biology.",
+   "url": "https://doi.org/10.1046/j.1365-2486.1998.00163.x"
   }
  ]
 }

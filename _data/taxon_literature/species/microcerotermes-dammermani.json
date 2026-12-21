@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "新种记述与兵蚁鉴别特征",
+   "heading_en": "Original description and soldier diagnosis",
+   "heading_es": "Descripción original y diagnóstico del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal & Maiti（1966）研究，达梅尔曼锯白蚁（<i>Microcerotermes dammermani</i>）作为新种被记述，模式标本采自印度尼西亚廖内群岛（Riouw Archipelago）榴莲岛（Durian，约 1°N、104°E），共 8 头兵蚁和 20 头工蚁，有翅成虫未知；正模为 1 头兵蚁（保藏于印度动物调查局加尔各答馆，编号 4881/H8）。",
+     "text_en": "According to Roonwal & Maiti (1966), <i>Microcerotermes dammermani</i> was described as a new species from 8 soldiers and 20 workers collected on Durian Island in the Riouw (Rhio) Archipelago, Indonesia (ca. 1°N, 104°E), with the imago unknown; the holotype soldier is deposited in the Zoological Survey of India, Calcutta (Reg. No. 4881/H8).",
+     "text_es": "Según Roonwal & Maiti (1966), <i>Microcerotermes dammermani</i> se describió como nueva especie a partir de 8 soldados y 20 obreras recolectados en la isla Durian, archipiélago de Riouw (Rhio), Indonesia (ca. 1°N, 104°E), siendo el imago desconocido; el soldado holotipo está depositado en el Zoological Survey of India, Calcuta (n.º de registro 4881/H8).",
+     "src": [
+      "S0562"
+     ]
+    },
+    {
+     "text": "根据 Roonwal & Maiti（1966）研究，达梅尔曼锯白蚁（<i>Microcerotermes dammermani</i>）兵蚁头长（不含上颚）1.45–1.55 mm，上颚细长似军刀且内缘具细锯齿，触角 13 节，囟不明显；与洛斯巴尼奥斯锯白蚁（<i>Microcerotermes losbanosensis</i>）相比头部更小、上颚相对更长（头—颚长指数 0.69–0.75 对 0.54），与西里伯斯锯白蚁（<i>Microcerotermes celebensis</i>）相比上颚更细且锯齿更细。",
+     "text_en": "According to Roonwal & Maiti (1966), soldiers of <i>Microcerotermes dammermani</i> have a head length without mandibles of 1.45–1.55 mm, slender sabre-shaped mandibles with finely serrated inner margins, 13-segmented antennae, and an indistinct fontanelle; they differ from <i>Microcerotermes losbanosensis</i> in having a smaller head and relatively longer mandibles (mandible/head index 0.69–0.75 vs. 0.54), and from <i>Microcerotermes celebensis</i> in having thinner, more finely serrated mandibles.",
+     "text_es": "Según Roonwal & Maiti (1966), los soldados de <i>Microcerotermes dammermani</i> presentan una longitud cefálica sin mandíbulas de 1,45–1,55 mm, mandíbulas delgadas en forma de sable con bordes internos finamente aserrados, antenas de 13 segmentos y fontanela indistinta; se diferencian de <i>Microcerotermes losbanosensis</i> por su cabeza más pequeña y mandíbulas relativamente más largas (índice mandíbula/cabeza 0,69–0,75 frente a 0,54), y de <i>Microcerotermes celebensis</i> por sus mandíbulas más delgadas y más finamente aserradas.",
+     "src": [
+      "S0562"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0562",
+   "citation": "Roonwal, M. L. & Maiti, P. K. 1966. Termites from Indonesia including West Irian. Treubia 27(1): 63–140.",
+   "url": "https://archive.org/details/treubia-v27i1-1556"
+  }
+ ]
+}

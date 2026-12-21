@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "鼻白蚁科的拆分（2024）",
@@ -177,6 +177,111 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "三元共生系统协同成种",
+   "heading_en": "Cospeciation in the triplex symbiotic system",
+   "heading_es": "Coespeciación en el sistema simbiótico tripartito",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Noda 等（2007）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i> 范畴，2024 年已将部分属拆分为异白蚁科、沙白蚁科与寡脉白蚁科），对白蚁宿主、肠道纤维素分解原生动物 <i>Pseudotrichonympha</i> 及其胞内拟杆菌目内共生菌这一三元共生系统的分子系统发育比较显示，三者总体上呈现高度一致的协同分化，可能由白蚁的肛道交哺或食粪行为维持严格垂直传递所致。",
+     "text_en": "According to the abstract of Noda et al. (2007) (using the broad 2007 concept of <i>Rhinotermitidae</i> prior to the 2024 split), molecular phylogenies of the triplex symbiosis—host termites, cellulolytic gut protists (<i>Pseudotrichonympha</i>), and their intracellular Bacteroidales endosymbionts—revealed nearly complete codivergence across all three partners with minor exceptions, likely maintained by strict transmission via proctodeal trophallaxis or coprophagy.",
+     "text_es": "Según el resumen de Noda et al. (2007) (bajo el concepto amplio de <i>Rhinotermitidae</i> de 2007 previo a la división de 2024), las filogenias moleculares del sistema simbiótico tripartito—termitas hospedadoras, protistas celulolíticos intestinales (<i>Pseudotrichonympha</i>) y sus endosimbiontes intracelulares Bacteroidales—mostraron una codivergencia casi completa entre los tres componentes con excepciones menores, probablemente mantenida por trofalaxia proctodeal o coprofagia.",
+     "src": [
+      "S0948"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道木质纤维素降解细菌特征（据摘要）",
+   "heading_en": "Characteristics of gut lignocellulolytic bacteria (from abstract)",
+   "heading_es": "Características de bacterias lignocelulolíticas intestinales (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mulyani 等（2021）研究，从当时广义的鼻白蚁科（Rhinotermitidae）与白蚁科（Termitidae）白蚁肠道中共分离出 10 株兼性厌氧木质纤维素降解细菌，能产生纤维素酶、漆酶和木质素过氧化物酶；菌落呈白色至黄白色、不规则或丝状，边缘呈浅裂、波状或丝状。革兰氏染色显示多数菌株为革兰氏阳性球菌或杆菌；生化测定表明这些菌株能够发酵葡萄糖、水解淀粉、分解 30% 过氧化氢并还原硝酸盐。（注：该文献采用广义鼻白蚁科口径，2024 年修订已将部分原属拆出为异白蚁科等科。）",
+     "text_en": "According to the abstract of Mulyani et al. (2021), ten facultatively anaerobic bacterial isolates capable of producing cellulase, laccase, and lignin peroxidase were obtained from the guts of termites classified in Rhinotermitidae (sensu lato at the time of publication) and Termitidae. The isolates formed white to yellowish-white, irregular or filamentous colonies with lobate, undulate, or filamentous margins; most were Gram-positive cocci or bacilli. Biochemical tests showed that these bacteria fermented glucose, hydrolyzed starch, decomposed 30% hydrogen peroxide, and reduced nitrate.",
+     "text_es": "Según el resumen de Mulyani et al. (2021), se aislaron diez cepas bacterianas anaerobias facultativas capaces de producir celulasa, lacasa y lignina peroxidasa del intestino de termitas clasificadas entonces en Rhinotermitidae (sensu lato) y Termitidae. Las colonias eran de color blanco a blanco amarillento, irregulares o filamentosas, con bordes lobulados, ondulados o filamentosos; la mayoría fueron cocos o bacilos grampositivos. Las pruebas bioquímicas indicaron que fermentaban glucosa, hidrolizaban almidón, descomponían peróxido de hidrógeno al 30% y reducían nitratos.",
+     "src": [
+      "S1307"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "季度补饵灭巢效果",
+   "heading_en": "Quarterly bait replenishment colony elimination",
+   "heading_es": "Eliminación de colonias con reposición trimestral de cebos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Eger 等（2012）研究（当时将地下白蚁统归于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年分类修订已将其拆分为异白蚁科 <i>Heterotermitidae</i> 等科），在美国按每季度（3 个月）监测并补充含 0.5% 氟啶虫酰脲（noviflumuron）的精制纤维素诱饵基质，共处理 122 个地下白蚁巢群；经长期监测和遗传标记确认，全部巢群均在 1 年内被消灭，其中 63% 在第一季度内消灭、77% 在消耗不超过 2 管诱饵后消灭，消灭周期与按月补饵的层压纤维素诱饵相近。",
+     "text_en": "According to the abstract of Eger et al. (2012), which treated subterranean termites under the broad <i>Rhinotermitidae</i> (split in 2024 into <i>Heterotermitidae</i> and related families), 122 subterranean termite colonies across the United States were baited quarterly (every 3 months) with a refined cellulose matrix containing 0.5% noviflumuron; long-term monitoring and genetic markers confirmed all colonies were eliminated in under 1 year, with 63% eliminated in the first quarter and 77% after consuming two bait tubes or fewer, comparable to monthly replenished laminated cellulose baits.",
+     "text_es": "Según el resumen de Eger et al. (2012), que agrupó a las termitas subterráneas en <i>Rhinotermitidae</i> en sentido amplio (dividida en 2024 en <i>Heterotermitidae</i> y familias afines), 122 colonias subterráneas de Estados Unidos fueron tratadas trimestralmente con una matriz de celulosa refinada con 0,5 % de noviflumurón; el seguimiento prolongado y marcadores genéticos confirmaron la eliminación de todas en menos de 1 año, el 63 % en el primer trimestre y el 77 % tras consumir dos tubos de cebo o menos, un plazo similar al de la reposición mensual.",
+     "src": [
+      "S1412"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "桉树人工林根部施用氟虫腈对白蚁群落的影响（据摘要）",
+   "heading_en": "Effects of root-applied fipronil on termite communities in eucalypt plantations (from abstract)",
+   "heading_es": "Efectos del fipronil aplicado a raíces sobre comunidades de termitas en eucaliptales (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Silva 等（2016）研究，在巴西 4 种样地（施用与未施用氟虫腈的新建桉树人工林、自然更新次生林和原生巴西稀树草原）的造林前 90 天及造林后 90、180 天调查非靶标白蚁群落，共采得隶属白蚁科（Termitidae）和当时广义鼻白蚁科（Rhinotermitidae）的 53 种白蚁。食草类在造林前 90 天的自然更新样地中物种丰富度最高，食土类在原生草原及造林后 180 天的更新样地中较高，食木类丰富度无显著差异；新建桉树林中氟虫腈处理区与未处理区的白蚁群落组成无显著差异。（注：该文献采用广义鼻白蚁科口径，2024 年修订已将部分原属拆出为异白蚁科等科。）",
+     "text_en": "According to the abstract of Silva et al. (2016), non-target termite assemblages were surveyed 90 days before and 90 and 180 days after planting across four treatments in Brazil (fipronil-treated and untreated new eucalypt plantations, naturally regenerating secondary forest, and native savanna), yielding 53 species in Termitidae and Rhinotermitidae (sensu lato at the time of publication). Grass-feeders peaked in regenerating forest before planting, soil-feeders were richer in native savanna and regenerating forest 180 days post-planting, wood-feeders showed no significant differences, and assemblage composition did not differ between fipronil-treated and untreated eucalypt plantations.",
+     "text_es": "Según el resumen de Silva et al. (2016), se evaluaron comunidades no objetivo de termitas 90 días antes y 90 y 180 días después de la plantación en cuatro parcelas de Brasil (plantaciones nuevas de eucalipto tratadas y no tratadas con fipronil, bosque secundario en regeneración y sabana nativa), recolectándose 53 especies de Termitidae y Rhinotermitidae (sensu lato en 2016). La riqueza de termitas gramívoras fue máxima en regeneración antes de la siembra, la de humívoras en sabana nativa y regeneración a los 180 días, y no hubo diferencias en xilófagas ni en la composición de las plantaciones tratadas y no tratadas.",
+     "src": [
+      "S1579"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "生物碱去甲哈尔满的抗真菌活性",
+   "heading_en": "Antifungal activity of norharmane",
+   "heading_es": "Actividad antifúngica del norharmano",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Chouvenc 等（2008）研究（当时将受试地下白蚁统归于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年该科已拆分出异白蚁科 <i>Heterotermitidae</i> 等科），在生理浓度（10 µg/ml）下，白蚁体内存在的 β-咔啉生物碱去甲哈尔满（norharmane）对虫生真菌 <i>Aspergillus nomius</i> 菌丝生长速率无显著影响，仅使金龟子绿僵菌（<i>Metarhizium anisopliae</i>）生长速率降低 11.9%，提示其在个体抗真菌防御中的作用有限。",
+     "text_en": "According to the abstract of Chouvenc et al. (2008), which treated subterranean termites under the broad <i>Rhinotermitidae</i> (split in 2024 into <i>Heterotermitidae</i> and related families), at a physiological concentration (10 µg/ml) the beta-carboline alkaloid norharmane had no significant effect on mycelial growth of <i>Aspergillus nomius</i> and reduced the growth rate of <i>Metarhizium anisopliae</i> by 11.9%, suggesting a limited role in individual fungal disease resistance.",
+     "text_es": "Según el resumen de Chouvenc et al. (2008), que agruparon a las termitas subterráneas en <i>Rhinotermitidae</i> en sentido amplio (dividida en 2024 en <i>Heterotermitidae</i> y familias afines), a concentración fisiológica (10 µg/ml) el alcaloide beta-carbolina norharmano no tuvo efecto significativo sobre el crecimiento micelial de <i>Aspergillus nomius</i> y redujo en un 11,9 % la tasa de crecimiento de <i>Metarhizium anisopliae</i>, lo que sugiere un papel limitado en la resistencia individual.",
+     "src": [
+      "S1523"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "饵剂站布设与监测",
+   "heading_en": "Bait station placement and monitoring",
+   "heading_es": "Colocación y monitoreo de estaciones de cebo",
+   "paragraphs": [
+    {
+     "text": "据摘要，Jones（2003）在美国俄亥俄州中部 15 处建筑周围比较了标准间隔（3–4.5 m）与基于室内外白蚁活动迹象及适宜湿度条件的定向布设两种地下饵剂站布置方式（研究当时将地下白蚁广义置于鼻白蚁科 Rhinotermitidae）。定向布设点位的侵害率（70/374）显著高于标准布设（35/372），且白蚁首次侵害监测站的时间平均提前 38 天；定向点位中木质监测器的侵害数多于 Sentricon 站，但差异不显著，提示布设位置比纤维素基质更为关键。",
+     "text_en": "According to the abstract of Jones (2003), field trials at 15 structures in central Ohio compared standard placement of in-ground stations (3–4.5 m intervals) with targeted placement based on indoor and outdoor signs of termite activity and conducive moisture conditions (treating subterranean termites within Rhinotermitidae sensu lato at the time). Termites infested significantly more targeted placements (70/374) than standard placements (35/372), and first infested stations an average of 38 days sooner at targeted sites. At targeted sites, wooden monitors were infested more often than Sentricon stations, though the difference was not statistically significant, indicating that placement mattered more than cellulose composition.",
+     "text_es": "Según el resumen de Jones (2003), ensayos de campo en 15 estructuras del centro de Ohio compararon la colocación estándar de estaciones subterráneas (intervalos de 3–4,5 m) con una colocación dirigida basada en indicios de actividad interior y exterior y condiciones favorables de humedad (considerando a las termitas subterráneas en Rhinotermitidae sensu lato). Las termitas infestaron significativamente más estaciones dirigidas (70/374) que estándar (35/372), y la primera infestación ocurrió en promedio 38 días antes en los sitios dirigidos. En estos, los monitores de madera presentaron más infestaciones que las estaciones Sentricon, aunque sin diferencia estadísticamente significativa, lo que sugiere que la ubicación influyó más que la composición de celulosa.",
+     "src": [
+      "S1544"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "美国中部地下白蚁肠道菌群季节波动",
+   "heading_en": "Seasonal shifts in subterranean termite gut microbiota",
+   "heading_es": "Cambios estacionales en la microbiota intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Sapkota 等（2024）研究，于 2020 年 5 月至 10 月在美国中部按月采集同一地下白蚁巢群（原文标题沿用广义鼻白蚁科 Rhinotermitidae 指称东部地下白蚁，现按 2024 年分类归入异白蚁科 Heterotermitidae）进行 16S rRNA 测序显示，细菌 α 多样性与 β 多样性指标在各月间均显著变化，且有 41 个细菌类群与平均地温显著相关。",
+     "text_en": "According to the abstract of Sapkota et al. (2024), monthly 16S rRNA surveys from May to October 2020 on a single eastern subterranean termite colony in the central United States (placed under Rhinotermitidae in the title; now Heterotermitidae) revealed significant seasonal variation in bacterial alpha and beta diversity, with 41 bacterial taxa significantly correlated with average soil temperature.",
+     "text_es": "Según el resumen de Sapkota et al. (2024), el muestreo mensual (mayo–octubre de 2020) de una colonia de termita subterránea oriental en el centro de EE. UU. (citada bajo Rhinotermitidae en el título; hoy Heterotermitidae) mostró variaciones mensuales significativas en diversidad alfa y beta, correlacionándose 41 taxones bacterianos con la temperatura del suelo.",
+     "src": [
+      "S1949"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -188,6 +293,41 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0948",
+   "citation": "Noda, S., Kitade, O., Inoue, T., Kawai, M., Kanuka, M., Hiroshima, K., Hongoh, Y. & Constantino, R. 2007. Cospeciation in the triplex symbiosis of termite gut protists (Pseudotrichonympha spp.), their hosts, and their bacterial endosymbionts. Molecular Ecology.",
+   "url": "https://doi.org/10.1111/j.1365-294x.2006.03219.x"
+  },
+  {
+   "id": "S1307",
+   "citation": "Mulyani, P. D., Albab, M. R. U. & Purwestri, Y. A. 2021. Characterization of Lignocellulolytic Bacteria from Gut of Termite (Isoptera: Rhinotermitidae and Termitidae). Jurnal Biologi Tropis 21(2).",
+   "url": "https://doi.org/10.29303/jbt.v21i2.2737"
+  },
+  {
+   "id": "S1412",
+   "citation": "Eger, J. E., Lees, M. D., Neese, P. A., Atkinson, T. H., Thoms, E. M., Messenger, M. T., Demark, J. J. & Lee, C. 2012. Elimination of subterranean termite (Isoptera: Rhinotermitidae) colonies using a refined cellulose bait matrix containing noviflumuron when monitored and replenished quarterly. Journal of Economic Entomology 105(2): 533–539.",
+   "url": "https://doi.org/10.1603/ec11027"
+  },
+  {
+   "id": "S1579",
+   "citation": "Silva, E., Santos, A., Korasaki, V., Evangelista, A., Bignell, D., Constantino, R. & Zanetti, R. 2016. Does fipronil application on roots affect the structure of termite communities in eucalypt plantations? Forest Ecology and Management.",
+   "url": "https://doi.org/10.1016/j.foreco.2016.06.035"
+  },
+  {
+   "id": "S1523",
+   "citation": "Chouvenc, T., Su, N.-Y. & Elliott, M. I. 2008. Antifungal activity of the termite alkaloid norharmane against the mycelial growth of Metarhizium anisopliae and Aspergillus nomius. Journal of Invertebrate Pathology 99(3): 345–347.",
+   "url": "https://doi.org/10.1016/j.jip.2008.07.003"
+  },
+  {
+   "id": "S1544",
+   "citation": "Jones, S. C. 2003. Targeted versus standard bait station placement affects subterranean termite (Isoptera: Rhinotermitidae) infestation rates. Journal of Economic Entomology 96(5): 1520.",
+   "url": "https://doi.org/10.1093/jee/96.5.1520"
+  },
+  {
+   "id": "S1949",
+   "citation": "Sapkota, R., Nakatsu, C. H., & Scharf, M. E. 2024. Seasonal impacts on gut microbial composition of the Eastern subterranean termite (Blattodea: Rhinotermitidae). Environmental Entomology.",
+   "url": "https://doi.org/10.1093/ee/nvae028"
   }
  ],
  "originals": [

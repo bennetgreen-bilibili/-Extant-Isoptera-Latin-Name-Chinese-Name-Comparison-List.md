@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属名的早期历史与现行科位",
@@ -61,6 +61,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "头部寄生线虫记录与宿主名核注",
+   "heading_en": "Associated Halicephalobus nematodes and host-name note",
+   "heading_es": "Nematodos Halicephalobus asociados y nota sobre el nombre del hospedador",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mahboob 与 Tahseen（2021）研究，作者自白蚁头部描述线虫新种 <i>Halicephalobus termitis</i>，并将 4 个已知种 <i>Halicephalobus similigaster</i> 种群中的 2 个分别分离自土白蚁属（<i>Odontotermes</i>）未知种及原文记作 <i>Rhinotermes lucifugus</i> Rossi, 1792 的白蚁头部（注：按命名人与年份该学名对应散白蚁属暗黑散白蚁 <i>Reticulitermes lucifugus</i>，而非鼻白蚁属 <i>Rhinotermes</i>）。",
+     "text_en": "According to the abstract of Mahboob and Tahseen (2021), the new nematode <i>Halicephalobus termitis</i> was isolated from termite heads cited as <i>Rhinotermes lucifugus</i> Rossi, 1792, and two of four <i>Halicephalobus similigaster</i> populations were isolated from heads of <i>Odontotermes</i> sp. and <i>Rhinotermes lucifugus</i> (note: by author and year, that binomial corresponds to <i>Reticulitermes lucifugus</i> rather than <i>Rhinotermes</i>).",
+     "text_es": "Según el resumen de Mahboob y Tahseen (2021), el nuevo nematodo <i>Halicephalobus termitis</i> se aisló de cabezas de termitas citadas como <i>Rhinotermes lucifugus</i> Rossi, 1792, y dos de cuatro poblaciones de <i>Halicephalobus similigaster</i> procedían de cabezas de <i>Odontotermes</i> sp. y <i>Rhinotermes lucifugus</i> (nota: por autor y año, ese binomio corresponde a <i>Reticulitermes lucifugus</i> y no a <i>Rhinotermes</i>).",
+     "src": [
+      "S1765"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +92,11 @@
    "id": "S0286",
    "citation": "Schlemmermeyer, T.; Cancello, E. M. 2000. New fóssil termite species: Dolichorhinotermes Dominicanusfrom Dominican Amber (Isoptera, Rhinotermitidae, Rjhinotermitinae). Universidade de São Paulo. Agência de Bibliotecas e Coleções Digitais.",
    "doi": "10.11606/0031-1049.2000.41.p303-311"
+  },
+  {
+   "id": "S1765",
+   "citation": "Mahboob, M. & Tahseen, Q. 2021. Description of a new and a known insect-associated species of the genus Halicephalobus Timm, 1956 (Panagrolaimidae: Rhabditida) along with intrageneric relationship. Journal of Natural History.",
+   "url": "https://doi.org/10.1080/00222933.2021.2006352"
   }
  ],
  "originals": []

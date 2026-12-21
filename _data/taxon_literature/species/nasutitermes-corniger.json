@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "多生殖蚁群体的来源与亲缘",
@@ -99,6 +99,248 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "工蚁的攻击防御角色",
+   "heading_en": "Workers as an agonistic caste in colony interactions",
+   "heading_es": "Las obreras como casta agonística en interacciones coloniales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thorne（1982）研究，除配备上颚和额腺化学分泌物的兵蚁外，草白蚁科（<i>Hodotermitidae</i>）、木白蚁科（<i>Kalotermitidae</i>）、鼻白蚁科（<i>Rhinotermitidae</i>，当时广义概念）及白蚁科（<i>Termitidae</i>）等部分白蚁的工蚁亦能参与打斗；该研究通过在哥斯达黎加开展的野外操作实验检验了具角象白蚁（<i>Nasutitermes corniger</i>）巢群间的种内冲突，并在巴拿马完成了室内种内与种间互作实验。",
+     "text_en": "According to the abstract of Thorne (1982), besides soldiers equipped with mandibles and frontal gland secretions, workers of some species across four families (<i>Kalotermitidae</i>, <i>Hodotermitidae</i>, the then-broad <i>Rhinotermitidae</i>, and <i>Termitidae</i>) also act as fighters; field manipulations in Costa Rica examined intraspecific encounters among colonies of <i>Nasutitermes corniger</i> alongside laboratory trials on Panamanian termites.",
+     "text_es": "Según el resumen de Thorne (1982), además de los soldados provistos de mandíbulas y secreciones de la glándula frontal, las obreras de algunas especies de cuatro familias (<i>Kalotermitidae</i>, <i>Hodotermitidae</i>, <i>Rhinotermitidae</i> en sentido amplio de la época y <i>Termitidae</i>) también combaten; manipulaciones de campo en Costa Rica evaluaron enfrentamientos intraespecíficos entre colonias de <i>Nasutitermes corniger</i> junto con ensayos de laboratorio en Panamá.",
+     "src": [
+      "S1126"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "木材腐朽程度对觅食招募的吸引作用（据摘要）",
+   "heading_en": "Attraction to decayed versus undecayed wood (from abstract)",
+   "heading_es": "Atracción hacia madera en descomposición frente a madera sana (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Gazal 等（2014）研究，1 小时觅食招募试验表明，腐朽木材对具角象白蚁（<i>Nasutitermes corniger</i>）的吸引力显著强于未腐朽木材：对经 6 个月风化腐朽的湿地松（<i>Pinus elliottii</i>）与巨桉（<i>Eucalyptus grandis</i>）分别招募 191 头和 185 头个体（对比未腐朽木材 12 头和 69 头），而密度较高的 <i>Manilkara huberi</i> 需腐朽 9 个月后才显著吸引（249 头对 7 头）。",
+     "text_en": "According to the abstract of Gazal et al. (2014), 1-hour foraging bioassays demonstrated that decayed wood attracts far more <i>Nasutitermes corniger</i> than undecayed wood: 6-month-decayed <i>Pinus elliottii</i> and <i>Eucalyptus grandis</i> recruited 191 and 185 individuals (vs. 12 and 69 undecayed), whereas denser <i>Manilkara huberi</i> required 9 months of decay (249 vs. 7).",
+     "text_es": "Según el resumen de Gazal et al. (2014), bioensayos de forrajeo de 1 hora demostraron que la madera en descomposición atrae significativamente más a <i>Nasutitermes corniger</i> que la madera sana: tras 6 meses de descomposición, <i>Pinus elliottii</i> y <i>Eucalyptus grandis</i> reclutaron 191 y 185 individuos (frente a 12 y 69), mientras que <i>Manilkara huberi</i> requirió 9 meses (249 frente a 7).",
+     "src": [
+      "S1150"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "群体战斗、城市分飞与觅食化学信号",
+   "heading_en": "Group combat, urban dispersal flights and foraging chemical signals",
+   "heading_es": "Combate grupal, vuelos urbanos de dispersión y señales químicas de forrajeo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Clifton 等（2022）研究，通过具角象白蚁（<i>Nasutitermes corniger</i>）不同兵力比例巢群间的对抗实验检验兰彻斯特战斗模型发现，数量更大的一方确实占优，但其优势不如兰彻斯特平方律预测那样显著。录像行为分析不支持平方律假设的作用机制，而表明同巢同伴的存在会提高单个个体的杀伤力，从而赋予大群体不成比例的优势。",
+     "text_en": "According to the abstract of Clifton et al. (2022), colony battle experiments with varying fighter ratios in <i>Nasutitermes corniger</i> showed that numerically larger armies hold an advantage, though less pronounced than predicted by Lanchester's square law. Video analysis did not support the model's assumed mechanism; instead, the presence of nestmates increased individual killing power, giving larger groups a disproportionate advantage.",
+     "text_es": "Según el resumen de Clifton et al. (2022), los experimentos de combate entre colonias de <i>Nasutitermes corniger</i> con distintas proporciones de combatientes confirmaron que el ejército más numeroso tiene ventaja, aunque menor que la predicha por la ley cuadrática de Lanchester. El análisis en vídeo reveló que la presencia de compañeros aumenta la capacidad letal individual en lugar del mecanismo asumido por el modelo.",
+     "src": [
+      "S1196"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Chaves 等（2026）研究，2019–2022 年在巴西东北部若昂佩索阿（João Pessoa）57 个城市采样点的雨季分飞调查共采获 43 种白蚁有翅成虫（木食 16 种、土食 16 种、木土界面 7 种、木叶界面 4 种）。全部 43 种均在城市化程度最高区域（75%–100%）被采集到，且 83.7% 仅见于这些区域；在本地种中，仅具角象白蚁（<i>Nasutitermes corniger</i>）被视为害虫。",
+     "text_en": "According to the abstract of Chaves et al. (2026), three years of rainy-season dispersal-flight sampling (2019–2022) at 57 urban sites in João Pessoa, northeastern Brazil, captured 43 termite alate species (16 wood-feeders, 16 soil-feeders, 7 wood–soil interface feeders, and 4 wood–leaf interface feeders). All species occurred in the most urbanized areas (75%–100% urbanization), and 83.7% were restricted to them; among native species, only <i>Nasutitermes corniger</i> was regarded as a pest.",
+     "text_es": "Según el resumen de Chaves et al. (2026), tres años de muestreo de vuelos de dispersión (2019–2022) en 57 puntos urbanos de João Pessoa, noreste de Brasil, registraron 43 especies de alados (16 xilófagas, 16 edafófagas, 7 de interfase madera-suelo y 4 de interfase madera-hoja). Todas aparecieron en las zonas más urbanizadas (75%–100%) y el 83,7% solo en ellas; entre las nativas, únicamente <i>Nasutitermes corniger</i> se considera plaga.",
+     "src": [
+      "S1215"
+     ]
+    },
+    {
+     "text": "据摘要，根据 da Cruz 等（2025）研究，实验室踪迹与吸引生测表明，具角象白蚁（<i>Nasutitermes corniger</i>）的腹腺（胸腹腺）提取物在觅食信号中引发最强的循迹行为并起招募作用，而直肠液提取物似诱发循迹行为。此外，接触巢间（intercolonial）觅食信号时的行为与吸引力同巢内信号无显著差异。",
+     "text_en": "According to the abstract of da Cruz et al. (2025), laboratory trailing and attraction bioassays showed that sternal-gland extract triggers the strongest trail-following behavior and acts as a recruitment signal in <i>Nasutitermes corniger</i>, whereas rectal fluid extract appears to elicit trail-following behavior. Notably, behavioral responses and attractiveness to intercolonial foraging signals did not differ from intracolonial signals.",
+     "text_es": "Según el resumen de da Cruz et al. (2025), los bioensayos de seguimiento de rastro y atracción mostraron que el extracto de la glándula esternal provoca el mayor seguimiento y actúa como señal de reclutamiento en <i>Nasutitermes corniger</i>, mientras que el fluido rectal parece inducir seguimiento. El comportamiento y la atracción frente a señales intercoloniales no difirieron de las intracoloniales.",
+     "src": [
+      "S1216"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "社会性胡蜂捕食工蚁记录（据摘要）",
+   "heading_en": "Predation on workers by a social wasp (from abstract)",
+   "heading_es": "Depredación de obreras por una avispa social (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Starr（2017）观察，在西印度群岛特立尼达记录到社会性胡蜂 <i>Polybia quadricincta</i> 机会性地捕食具角象白蚁（<i>Nasutitermes corniger</i>）工蚁；此前虽已知多种 <i>Polybia</i> 及其他社会性胡蜂捕食有翅成虫，但这似乎是首例关于社会性胡蜂捕食白蚁工蚁的报道。",
+     "text_en": "According to the abstract of Starr (2017), the social wasp <i>Polybia quadricincta</i> was observed opportunistically preying on workers of <i>Nasutitermes corniger</i> in Trinidad, West Indies. Although several <i>Polybia</i> species and other social wasps are known to prey on winged reproductives, this appears to be the first report of any social wasp preying on termite workers.",
+     "text_es": "Según el resumen de Starr (2017), se observó a la avispa social <i>Polybia quadricincta</i> depredando de forma oportunista a obreras de <i>Nasutitermes corniger</i> en Trinidad, Indias Occidentales. Aunque se conocía que diversas especies de <i>Polybia</i> y otras avispas sociales depredan reproductores alados, este parece ser el primer registro de depredación sobre obreras de termitas.",
+     "src": [
+      "S1318"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "城市基质中的种群遗传结构",
+   "heading_en": "Population genetic structure in an urban matrix",
+   "heading_es": "Estructura genética poblacional en matriz urbana",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Andrade 等（2026）研究，在巴西东北部若昂佩索阿都会区城市基质内的 10 个残存天然林斑块中采集 30 个具角象白蚁（<i>Nasutitermes corniger</i>）巢群（每巢 4 头兵蚁，共 120 头样本）并进行 4 个微卫星位点分型；未发现遗传多样性下降、种群遗传结构或距离隔离现象，但多数亚种群存在中度近交和杂合子缺失。",
+     "text_en": "According to the abstract of Andrade et al. (2026), genotyping 120 soldiers from 30 <i>Nasutitermes corniger</i> colonies across 10 remnant natural forest patches inside the metropolitan urban matrix of João Pessoa (northeast Brazil) at four microsatellite loci revealed no reduction in genetic diversity, population genetic structure, or isolation by distance, although moderate endogamy and heterozygote deficit occurred in most subpopulations.",
+     "text_es": "Según el resumen de Andrade et al. (2026), el genotipado en cuatro loci microsatélite de 120 soldados procedentes de 30 colonias de <i>Nasutitermes corniger</i> en 10 fragmentos de bosque remanente de la matriz urbana de João Pessoa (noreste de Brasil) no mostró reducción de diversidad genética, estructura poblacional ni aislamiento por distancia, aunque se detectó endogamia moderada y déficit de heterocigotos en la mayoría de las subpoblaciones.",
+     "src": [
+      "S1234"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "多型分工、取食化学信号与行为调控",
+   "heading_en": "Polyethism, foraging chemical signals, and behavioral regulation",
+   "heading_es": "Polietismo, señales químicas de forrajeo y regulación conductual",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Gazal（2026）研究，具角象白蚁（<i>Nasutitermes corniger</i>）属于白蚁科（Termitidae）树栖性白蚁，其兵蚁与工蚁的形态多型分工及取食行为受化学、物理、形态与生态因素共同调控；该综述梳理了这些行为特征，为理解其基础生物学及制定受侵染区域的可持续治理策略提供依据。",
+     "text_en": "According to the abstract of Gazal (2026), the arboreal termite <i>Nasutitermes corniger</i> (Termitidae) exhibits morphological polyethism among soldiers and workers and foraging behavior regulated by interacting chemical, physical, morphological, and ecological factors; the review synthesizes these traits to support basic biological understanding and sustainable management strategies in infested areas.",
+     "text_es": "Según el resumen de Gazal (2026), la termita arborícola <i>Nasutitermes corniger</i> (Termitidae) muestra un polietismo morfológico de soldados y obreros y un comportamiento de forrajeo regulado por la interacción de factores químicos, físicos, morfológicos y ecológicos; la revisión sintetiza estos rasgos para fundamentar su biología básica y el manejo sostenible en áreas infestadas.",
+     "src": [
+      "S1266"
+     ]
+    },
+    {
+     "text": "据摘要，根据 da Cruz 等（2023）研究，在白蚁科（Termitidae）象白蚁亚科（Nasutitermitinae）的具角象白蚁（<i>Nasutitermes corniger</i>）室内踪迹、行为与趋避生物测定中，腹板腺提取物引发的踪迹行为强于其他取食化学信号并起招募作用，直肠液提取物似承担定向功能；与对照相比，巢群间取食信号未改变个体行为及其吸引力。",
+     "text_en": "According to the abstract of da Cruz et al. (2023), in laboratory trail, behavior, and attraction/repellency bioassays with <i>Nasutitermes corniger</i> (Termitidae: Nasutitermitinae), sternal gland extract elicited stronger trail behavior than other foraging signals and acted as a recruitment signal, whereas rectal fluid extract appeared to serve an orientation function; intercolonial foraging signals did not alter behavior or attractiveness relative to controls.",
+     "text_es": "Según el resumen de da Cruz et al. (2023), en bioensayos de rastro, conducta y atracción/repelencia en laboratorio con <i>Nasutitermes corniger</i> (Termitidae: Nasutitermitinae), el extracto de glándula esternal indujo un seguimiento de rastro mayor que otras señales de forrajeo y actuó como señal de reclutamiento, mientras el extracto de fluido rectal pareció cumplir una función de orientación; las señales intercoloniales no alteraron la conducta ni la atracción frente al control.",
+     "src": [
+      "S1293"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "寄生与入侵生态",
+   "heading_en": "Parasitism and invasion ecology",
+   "heading_es": "Parasitismo y ecología de invasión",
+   "paragraphs": [
+    {
+     "text": "据摘要，Costa-Leonardo 与 Janei（2023）报道了一种与 <i>Hormiscioideus filamentosus</i> 相似的虫生真菌寄生于具角象白蚁（<i>Nasutitermes corniger</i>）的卵上。该真菌生自卵壳并具细长的单丝，其小型吸器细胞侵入卵壳内部，每个受侵卵上的菌体数量为 2 至 10 个。",
+     "text_en": "According to the abstract of Costa-Leonardo & Janei (2023), an entomogenous fungus similar to <i>Hormiscioideus filamentosus</i> was recorded infesting the eggs of <i>Nasutitermes corniger</i>. The fungus arises from the egg chorion with long, simple filaments; small haustorial cells infiltrate the chorion, and the number of fungal thalli ranges from two to ten.",
+     "text_es": "Según el resumen de Costa-Leonardo & Janei (2023), se registró un hongo entomógeno similar a <i>Hormiscioideus filamentosus</i> parasitando los huevos de <i>Nasutitermes corniger</i>. El hongo surge del corion del huevo con filamentos largos y simples; pequeñas células haustoriales infiltran el corion y el número de talos fúngicos varía de dos a diez.",
+     "src": [
+      "S1250"
+     ]
+    },
+    {
+     "text": "据摘要，Tong 等（2020）概述指出，具角象白蚁（<i>Nasutitermes corniger</i>）是美国记录的首个外来定殖的白蚁科（Termitidae）物种。该新热带广布种在佛罗里达州白蚁中以兵蚁头部的细长额突（鼻突）及显眼巢体为显著特征，可取食建筑木材和活树上的死木，栖息于多种生境并具重要经济意义。",
+     "text_en": "According to the abstract of Tong et al. (2020), <i>Nasutitermes corniger</i> represents the first record of a non-endemic establishment of the family Termitidae in the United States. This widespread Neotropical species is distinguished among Florida termites by the soldier's elongated frontal projection (nasus) and conspicuous nests, feeds on structural wood and dead wood on living trees across diverse habitats, and holds economic importance.",
+     "text_es": "Según el resumen de Tong et al. (2020), <i>Nasutitermes corniger</i> constituye el primer registro de establecimiento no endémico de la familia Termitidae en Estados Unidos. Esta especie neotropical ampliamente distribuida se distingue entre las termitas de Florida por la proyección frontal alargada (nasus) del soldado y sus nidos llamativos; se alimenta de madera estructural y madera muerta en árboles vivos en diversos hábitats y reviste importancia económica.",
+     "src": [
+      "S1258"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "佛罗里达入侵种群的地下筑巢与觅食行为（据摘要）",
+   "heading_en": "Subterranean nesting in invasive Florida populations (from abstract)",
+   "heading_es": "Nidificación subterránea en poblaciones invasoras de Florida (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thorne 等（2025）研究，以往认为主要在地上筑树巢或地表巢的具角象白蚁（<i>Nasutitermes corniger</i>），在美国佛罗里达州布劳沃德县的入侵种群中普遍出现完全地下或半地下的巢穴与觅食蚁道，显著拓展了该入侵种的生境适应认知并提示防治检疫需关注隐蔽地下巢。",
+     "text_en": "According to the abstract of Thorne et al. (2025), although <i>Nasutitermes corniger</i> normally builds arboreal or epigeal nests above ground, invasive populations in Broward County, Florida, commonly construct entirely or partially underground nests and foraging tunnels, expanding recognized habitat flexibility for eradication and management programs.",
+     "text_es": "Según el resumen de Thorne et al. (2025), aunque <i>Nasutitermes corniger</i> suele construir nidos arbóreos o epigeos, las poblaciones invasoras del condado de Broward, Florida, construyen frecuentemente nidos y túneles de forrajeo parcial o totalmente subterráneos, ampliando su plasticidad ecológica.",
+     "src": [
+      "S1352"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁巢水提物的抗生素增效活性",
+   "heading_en": "Antibiotic-modifying activity of nest aqueous extract",
+   "heading_es": "Actividad modificadora de antibióticos del extracto acuoso del nido",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Coutinho 等（2010）研究，巴西东北部民间入药的具角象白蚁（<i>Nasutitermes corniger</i>）蚁巢水提物（ANCE）自身对两株耐药大肠杆菌的直接抑菌活性较低（MIC、MBC 均 ≥ 2,048 μg/mL）；但与氨基糖苷类抗生素联用时，该煎剂可与卡那霉素产生协同作用（降低最低抑菌浓度），表明其含具抗生素修饰潜力的天然产物。",
+     "text_en": "According to the abstract of Coutinho et al. (2010), an aqueous extract from nests of <i>Nasutitermes corniger</i> (ANCE, used in folk medicine in northeastern Brazil) showed low direct antibacterial activity against two resistant <i>Escherichia coli</i> strains (MIC and MBC ≥ 2,048 μg/mL), yet acted synergistically with kanamycin, lowering its minimum inhibitory concentration.",
+     "text_es": "Según el resumen de Coutinho et al. (2010), el extracto acuoso del nido de <i>Nasutitermes corniger</i> (ANCE) presentó baja actividad antibacteriana directa frente a <i>Escherichia coli</i> resistente (CMI y CMB ≥ 2.048 μg/mL), pero mostró sinergismo con la kanamicina al reducir su concentración mínima inhibitoria.",
+     "src": [
+      "S1395"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "传统药用产物对氨基糖苷类抗生素的协同作用（据摘要）",
+   "heading_en": "Synergism of traditional medicinal decoctions with aminoglycosides (from abstract)",
+   "heading_es": "Sinergia de decocciones medicinales tradicionales con aminoglucósidos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Coutinho 等（2009）研究，在巴西东北部常用于民间医药的具角象白蚁（<i>Nasutitermes corniger</i>）水煎液被测试与氨基糖苷类抗生素联用对耐药大肠杆菌（<i>Escherichia coli</i>）菌株的抑菌调节作用。单独使用时两株细菌的 MIC 与 MBC 均 ≥ 1024 µg/mL；而当两种煎液及氯丙嗪与新霉素联用时均观察到显著协同效应，提示该种动物源天然产物可能通过影响外排系统增强抗生素活性。",
+     "text_en": "According to the abstract of Coutinho et al. (2009), decoctions of <i>Nasutitermes corniger</i>—a termite used in traditional folk medicine in northeastern Brazil—were tested for antibiotic-modifying activity against aminoglycoside-resistant <i>Escherichia coli</i> strains. Alone, both decoctions showed MIC and MBC values ≥ 1024 µg/mL for both strains; however, significant synergism was observed when the decoctions and chlorpromazine were combined with neomycin, indicating potential involvement of an efflux system and suggesting utility as zoo-derived antibiotic-modifying agents.",
+     "text_es": "Según el resumen de Coutinho et al. (2009), se evaluó la actividad modificadora de antibióticos de decocciones de <i>Nasutitermes corniger</i> —empleada en medicina popular del noreste de Brasil— frente a cepas de <i>Escherichia coli</i> resistentes a aminoglucósidos. Por separado, las CMI y CMB fueron ≥ 1024 µg/mL; sin embargo, al combinar ambas decocciones o clorpromazina con neomicina se observó una sinergia significativa, lo que sugiere la participación de un sistema de eflujo y su potencial como productos naturales modificadores de antibióticos.",
+     "src": [
+      "S1399"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食物数量与风险信号权衡下的觅食选择（据摘要）",
+   "heading_en": "Food-quantity versus risk trade-off in foraging choice (from abstract)",
+   "heading_es": "Equilibrio entre cantidad de alimento y señal de riesgo en el forrajeo (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Silva 等（2022 预印本）研究，在双选与多选行为测定中，具角象白蚁（<i>Nasutitermes corniger</i>）进行食物资源选择时整体上将食物数量置于风险信号之上，但在多选空场条件下仍能感知风险并偏好高收益（食物量多）且低成本（风险信号弱）的资源。",
+     "text_en": "According to the abstract of Silva et al. (2022 preprint), binary and multiple-choice bioassays showed that <i>Nasutitermes corniger</i> generally prioritized food quantity over risk signals during resource selection, yet perceived risk and preferred high-food, low-risk options in multiple-choice arenas.",
+     "text_es": "Según el resumen de Silva et al. (2022 preprint), bioensayos de elección mostraron que <i>Nasutitermes corniger</i> priorizó generalmente la cantidad de alimento sobre la señal de riesgo, aunque en ensayos múltiples prefirió recursos de alto alimento y bajo riesgo.",
+     "src": [
+      "S1480"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道微生物代谢互作网络",
+   "heading_en": "Gut microbiome metabolic interaction network",
+   "heading_es": "Red de interacción metabólica del microbioma intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kundu 等（2019）研究，基于具角象白蚁（<i>Nasutitermes corniger</i>）各肠道节段宏基因组数据与已发表实验数据，作者构建了包含 205 种微生物与 265 种代谢物的全物种代谢交叉喂养网络。种间影响网络识别出维持群落稳定与功能所需的 37 种关键微生物，其中 15 种在天然半纤维素降解中起核心作用。",
+     "text_en": "According to the abstract of Kundu et al. (2019), metagenomic data across gut segments of <i>Nasutitermes corniger</i> were integrated with published experimental data to construct a species-wide metabolic cross-feeding network of 205 microbes and 265 metabolites. Network analysis identified 37 influential microbes maintaining microbiota stability and function, including 15 key hemicellulolytic taxa and their enzyme machinery.",
+     "text_es": "Según el resumen de Kundu et al. (2019), se construyó una red metabólica de alimentación cruzada para <i>Nasutitermes corniger</i> que abarca 205 microbios y 265 metabolitos. El análisis identificó 37 microbios clave para la estabilidad comunitaria, incluidos 15 microorganismos hemicelulolíticos esenciales.",
+     "src": [
+      "S1493"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "吡虫啉暴露诱发的警报行为（据摘要）",
+   "heading_en": "Alert behavior triggered by imidacloprid exposure (from abstract)",
+   "heading_es": "Conducta de alerta inducida por exposición a imidacloprid (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 de Mendonça 等（2023）研究，生物测定评估了吡虫啉对具角象白蚁（<i>Nasutitermes corniger</i>，白蚁科 Termitidae、象白蚁亚科 Nasutitermitinae）身体颤抖动作与行走活动的影响。暴露于吡虫啉的白蚁群体颤抖动作显著增多且呈剂量依赖性正相关，而行走活动则有所下降；结果表明该种存在此前未获认识的“杀虫剂警报行为”，有助于降低巢群中毒风险。",
+     "text_en": "According to the abstract of de Mendonça et al. (2023), bioassays assessed body-shaking movements and walking activity of <i>Nasutitermes corniger</i> (Termitidae: Nasutitermitinae) exposed to imidacloprid. Exposed groups exhibited significantly increased body shaking in a positive dose-dependent manner alongside reduced walking activity, demonstrating a previously unrecognized insecticide alert behavior that may reduce colony intoxication risk.",
+     "text_es": "Según el resumen de de Mendonça et al. (2023), bioensayos evaluaron las sacudidas corporales y la actividad locomotora de <i>Nasutitermes corniger</i> (Termitidae: Nasutitermitinae) expuesta a imidacloprid. Los grupos expuestos mostraron un aumento significativo y dosis-dependiente de las sacudidas corporales junto con menor actividad de desplazamiento, evidenciando una conducta de alerta ante insecticidas que podría reducir el riesgo de intoxicación colonial.",
+     "src": [
+      "S1586"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁比例与社会性免疫",
+   "heading_en": "Soldier ratio and social immunity",
+   "heading_es": "Proporción de soldados e inmunidad social",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ferreira 等（2023）研究，在暴露于绿僵菌属（<i>Metarhizium</i>）物种 <i>Metarhizium anisopliae</i> 的实验中，具角象白蚁（<i>Nasutitermes corniger</i>）的工蚁与兵蚁混合群体较单一品级群体存活时间更长且死后真菌感染迹象更少，提示兵蚁参与病原警报并通过接近自然比例下的互理毛与交哺增强巢群免疫。",
+     "text_en": "According to the abstract of Ferreira et al. (2023), mixed worker–soldier groups of <i>Nasutitermes corniger</i> exposed to <i>Metarhizium anisopliae</i> survived longer and showed fewer fungal infections upon death than single-caste groups; soldiers may trigger pathogen alarm signals, enhancing allogrooming and trophallaxis at natural soldier ratios.",
+     "text_es": "Según el resumen de Ferreira et al. (2023), los grupos mixtos de obreras y soldados de <i>Nasutitermes corniger</i> expuestos a <i>Metarhizium anisopliae</i> sobrevivieron más tiempo y presentaron menos signos de infección fúngica al morir que los grupos de una sola casta.",
+     "src": [
+      "S1933"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -115,6 +357,96 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1126",
+   "citation": "Thorne, B. L. 1982. Termite-Termite Interactions: Workers as an Agonistic Caste. Psyche: A Journal of Entomology.",
+   "url": "https://doi.org/10.1155/1982/86584"
+  },
+  {
+   "id": "S1150",
+   "citation": "Gazal, V., Bailez, O., Viana-Bailez, A. M., Menezes, E. D. L. A. & Menezes, E. B. 2014. Decayed Wood Affecting the Attraction of the Pest Arboretum Termite Nasutitermes corniger (Isoptera: Termitidae) to Resource Foods. Sociobiology 59(1): 684.",
+   "url": "https://doi.org/10.13102/sociobiology.v59i1.684"
+  },
+  {
+   "id": "S1196",
+   "citation": "Clifton, E. M., Lewis, P. O., Jockusch, E. & Adams, E. 2022. An experimental test of Lanchester's models of combat in the neotropical termite Nasutitermes corniger (Blattodea: Termitidae). Proceedings of the Royal Society B: Biological Sciences.",
+   "url": "https://doi.org/10.1098/rspb.2022.0343"
+  },
+  {
+   "id": "S1215",
+   "citation": "Chaves, R. E. C. R. de F., Silva, I. S., Couto, A. A. V. de O., Carvalho, A., De Lucena, E. F. & Vasconcellos, A. 2026. Dispersal flights of termites in an urban ecosystem in Northeastern Brazil. Urban Ecosystems.",
+   "url": "https://link.springer.com/content/pdf/10.1007/s11252-026-01933-5.pdf"
+  },
+  {
+   "id": "S1216",
+   "citation": "da Cruz, M. R. P., Santos, R. E. C., Silva, C. R., Watanabe, S. Y. M. & Cristaldo, P. F. 2025. Foraging signals in the Neotropical termite Nasutitermes corniger: the role of castes and intercolonial perception. Entomologia Experimentalis et Applicata.",
+   "url": "https://doi.org/10.1111/eea.13611"
+  },
+  {
+   "id": "S1318",
+   "citation": "Starr, C. K. 2017. First observations of a social wasp preying on termite workers. Sociobiology 64(2).",
+   "url": "https://doi.org/10.13102/sociobiology.v64i2.1559"
+  },
+  {
+   "id": "S1234",
+   "citation": "Andrade, G. S., Chaves, R. E. C. R. F., Couto, A. A. V. O., Fava, W. S. & Vasconcellos, A. 2026. Genetic analysis reveals urban matrix permeability to Nasutitermes corniger (Isoptera: Termitidae), a native termite species and pest in the Neotropical region. Urban Ecosystems.",
+   "url": "https://doi.org/10.1007/s11252-025-01896-z"
+  },
+  {
+   "id": "S1266",
+   "citation": "Gazal, V. 2026. Aspectos comportamentais do térmita arborícola Nasutitermes corniger (Isoptera: Termitidae): polietismo e forrageamento. Scientific Electronic Archives.",
+   "url": "https://doi.org/10.36560/19220262185"
+  },
+  {
+   "id": "S1293",
+   "citation": "da Cruz, M., Santos, R., Silva, C. R., Watanabe, S. Y. & Cristaldo, P. 2023. Foraging chemical signals in the Neotropical termite Nasutitermes corniger (Motschulsky, 1855) (Termitidae: Nasutitermitinae): the role of castes and the intercolonial perception. Preprint (Research Square).",
+   "url": "https://doi.org/10.21203/rs.3.rs-3160635/v1"
+  },
+  {
+   "id": "S1250",
+   "citation": "Costa-Leonardo, A. M., & Janei, V. 2023. Record of an ectoparasitic fungus on eggs of the Neotropical termite Nasutitermes corniger (Blattaria, Isoptera, Termitidae). Sociobiology 70(4).",
+   "url": "https://doi.org/10.13102/sociobiology.v70i4.9592"
+  },
+  {
+   "id": "S1258",
+   "citation": "Tong, R., Tenn, K., & Scheffrahn, R. H. 2020. Conehead termite Nasutitermes corniger (Motschulsky) (Insecta: Blattodea: Termitidae: Nasutitermitinae). EDIS.",
+   "url": "https://doi.org/10.32473/edis-in1275-2019"
+  },
+  {
+   "id": "S1352",
+   "citation": "Thorne, B. L., Tenn, K. E., Alspach, S., Roden, M. N. & Clark, M. S. 2025. Underground Nests and Foraging Activity of Invasive Conehead Termites (Nasutitermes corniger; Blattodea: Termitidae). Insects 16(12): 1262.",
+   "url": "https://doi.org/10.3390/insects16121262"
+  },
+  {
+   "id": "S1395",
+   "citation": "Coutinho, H. D., Vasconcellos, A., Freire-Pessôa, H. L., Gadelha, C. A., Gadelha, T. S. & Almeida-Filho, G. G. 2010. Natural products from the termite Nasutitermes corniger lowers aminoglycoside minimum inhibitory concentrations. Pharmacognosy Magazine.",
+   "url": "https://doi.org/10.4103/0973-1296.59958"
+  },
+  {
+   "id": "S1399",
+   "citation": "Coutinho, H. D., Vasconcellos, A., Lima, M. A., Almeida-Filho, G. G. & Alves, R. R. 2009. Termite usage associated with antibiotic therapy: enhancement of aminoglycoside antibiotic activity by natural products of Nasutitermes corniger (Motschulsky 1855). BMC Complementary and Alternative Medicine 9: 35.",
+   "url": "https://doi.org/10.1186/1472-6882-9-35"
+  },
+  {
+   "id": "S1480",
+   "citation": "Silva, A., Silva, C., Santos, R., Arce, C., Araújo, A. P. & Cristaldo, P. 2022. The dilemma between colony growth and survival: an experiment on food resource selection with a nasute termite. Research Square Preprint.",
+   "url": "https://doi.org/10.21203/rs.3.rs-1723229/v1"
+  },
+  {
+   "id": "S1493",
+   "citation": "Kundu, P., Manna, B., Majumder, S., & Ghosh, A. 2019. Species-wide metabolic interaction network for understanding natural lignocellulose digestion in termite Gut microbiota. Scientific Reports.",
+   "url": "https://doi.org/10.1038/s41598-019-52843-w"
+  },
+  {
+   "id": "S1586",
+   "citation": "de Mendonça, T. H. C., Silva, C. R., Watanabe, S. Y. M., Silva, A. N. F., Santos, R. E. C. & Cristaldo, P. F. 2023. How to perceive the insecticide? The Neotropical termite Nasutitermes corniger (Termitidae: Nasutitermitinae) triggers alert behavior after exposure to imidacloprid. Behavioural Processes.",
+   "url": "https://doi.org/10.1016/j.beproc.2023.104887"
+  },
+  {
+   "id": "S1933",
+   "citation": "Ferreira, L. F., Silva, C. R., Santos, R. E. C., Moreira, C. C. & Cristaldo, P. F. 2023. Caste composition contributes to improve the social immunity in a nasute termite species exposed to entomopathogenic fungus. Ecological Entomology.",
+   "url": "https://doi.org/10.1111/een.13274"
   }
  ],
  "originals": [

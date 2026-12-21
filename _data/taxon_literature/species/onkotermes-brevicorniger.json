@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分布新记录与生态习性",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "弥散巢结构与遗迹化石比较",
+   "heading_en": "Diffuse nest structure and trace fossil comparison",
+   "heading_es": "Estructura de nidos difusos y comparación con icnofósiles",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Cantil 等（2021）研究（当时将短角倒钩白蚁归入广义白蚁亚科 <i>Termitinae</i>，2024 年白蚁科亚科体系已作修订），首次详细描述了阿根廷布宜诺斯艾利斯省海岸沙丘干旱—半干旱灌丛中短角倒钩白蚁（<i>Onkotermes brevicorniger</i>）由互联小室构成的脆弱弥散巢；该结构及其风蚀碎片与坦桑尼亚莱托利上新世遗迹化石 <i>Laetolichnus kwekai</i> 高度相似，可能反映干旱生境下的趋同筑巢行为。",
+     "text_en": "According to the abstract of Cantil et al. (2021), which treated <i>Onkotermes brevicorniger</i> in the broad <i>Termitinae</i> (subfamily limits revised in 2024), the fragile interconnected-chamber nests of <i>Onkotermes brevicorniger</i> in coastal dunes of Buenos Aires Province, Argentina closely resemble both interconnected and wind-broken isolated specimens of the Pliocene trace fossil <i>Laetolichnus kwekai</i> from Laetoli, Tanzania, suggesting convergent nesting under arid to semiarid conditions.",
+     "text_es": "Según el resumen de Cantil et al. (2021), que situaron a <i>Onkotermes brevicorniger</i> en <i>Termitinae</i> en sentido amplio (límites revisados en 2024), los nidos frágiles de cámaras interconectadas de esta especie en dunas costeras de Buenos Aires, Argentina, se asemejan estrechamente al icnofósil plioceno <i>Laetolichnus kwekai</i> de Laetoli, Tanzania, lo que sugiere convergencia conductual en ambientes áridos o semiáridos.",
+     "src": [
+      "S1864"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0573",
    "citation": "Torales, G. J., & Fontes, L. R. 2008. Onkotermes corochus, a new species of termite from Argentina (Isoptera, Termitidae, Termitinae). Sociobiology 52(3): 471–484.",
    "url": "https://archive.org/details/OnkotermesCorochusANewSpeciesOfTermiteFromArgentinaisoptera"
+  },
+  {
+   "id": "S1864",
+   "citation": "Cantil, L. F., Genise, J. F., Farina, J. L., Lupo, S., Porrini, D. P., Kwekason, A. & Harrison, T. 2021. Diffuse Termitinae nests shed light on the affinities of Laetolichnus kwekai (Krausichnidae). Palaios 36(3).",
+   "url": "https://doi.org/10.2110/palo.2020.057"
   }
  ]
 }

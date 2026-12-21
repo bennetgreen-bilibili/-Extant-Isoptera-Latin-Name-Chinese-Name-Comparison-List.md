@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "蚂蚁对白蚁踪迹信息素的差异化捕食偏好（据摘要）",
+   "heading_en": "Ant prey preference driven by termite trail pheromones (from abstract)",
+   "heading_es": "Preferencia de depredación por hormigas guiada por feromonas de rastro (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wen 等（2026）研究，野外诱捕与室内行为测定表明，捕食蚁 <i>Odontoponera transversa</i> 对小头钩白蚁（<i>Ancistrotermes dimorphus</i>）和黄翅大白蚁（<i>Macrotermes barneyi</i>）的捕食响应显著强于台湾乳白蚁（<i>Coptotermes formosanus</i>）；当存在前两者时极少攻击台湾乳白蚁（<i>Coptotermes formosanus</i>），说明踪迹信息素差异是形成该捕食偏好等级的关键化学线索。",
+     "text_en": "According to the abstract of Wen et al. (2026), field trapping and laboratory behavioral assays showed that the predatory ant <i>Odontoponera transversa</i> responded more strongly to <i>Ancistrotermes dimorphus</i> and <i>Macrotermes barneyi</i> than to <i>Coptotermes formosanus</i>, rarely attacking the latter when either preferred species was present, driven largely by differential responses to termite trail pheromones.",
+     "text_es": "Según el resumen de Wen et al. (2026), ensayos de campo y laboratorio mostraron que la hormiga depredadora <i>Odontoponera transversa</i> respondió con mayor intensidad a <i>Ancistrotermes dimorphus</i> y <i>Macrotermes barneyi</i> que a <i>Coptotermes formosanus</i>, rara vez atacando a esta última en presencia de las anteriores, mediado principalmente por feromonas de rastro.",
+     "src": [
+      "S1118"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1118",
+   "citation": "Wen, X.-L., Fan, S.-M., Jia, B., Wu, Y.-R. & Li, Z.-T. 2026. Differential Responses of the Ant Odontoponera transversa to Termite Chemical Signals: Evidence for Prey Preference. Insects 17(5): 501.",
+   "url": "https://doi.org/10.3390/insects17050501"
+  }
+ ]
+}

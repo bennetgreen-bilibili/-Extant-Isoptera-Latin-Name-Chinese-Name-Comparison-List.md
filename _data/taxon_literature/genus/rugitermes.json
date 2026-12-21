@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属的组成与南美分布",
@@ -84,6 +84,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道共生原生生物",
+   "heading_en": "Gut symbiotic protists",
+   "heading_es": "Protistas simbióticos intestinales",
+   "paragraphs": [
+    {
+     "text": "据摘要，Froilano de Mello（1954）讨论了毛滴虫属（<i>Trichonympha</i>）与拟毛滴虫属（<i>Pseudotrichonympha</i>）的属、种特征，并从巴西圣保罗采得的一种皱白蚁属（<i>Rugitermes</i>）未定名新种肠道中描述了共生鞭毛虫新种 <i>Pseudotrichonympha sertaneja</i>。",
+     "text_en": "According to the abstract of Froilano de Mello (1954), the generic and specific characters of <i>Trichonympha</i> and <i>Pseudotrichonympha</i> were reviewed, and a new symbiotic flagellate, <i>Pseudotrichonympha sertaneja</i>, was described from the intestine of an undescribed species of <i>Rugitermes</i> collected in São Paulo, Brazil.",
+     "text_es": "Según el resumen de Froilano de Mello (1954), se analizaron los caracteres genéricos y específicos de <i>Trichonympha</i> y <i>Pseudotrichonympha</i>, y se describió el nuevo flagelado simbiótico <i>Pseudotrichonympha sertaneja</i> del intestino de una especie no descrita de <i>Rugitermes</i> recolectada en São Paulo, Brasil.",
+     "src": [
+      "S1727"
+     ]
+    },
+    {
+     "text": "据摘要，Singh 等（2021）结合光镜、扫描电镜、共生体小亚基 rRNA 测序及寄主线粒体大亚基 rRNA 条形码，从秘鲁和厄瓜多尔的毛白蚁属（<i>Comatermes</i>）、距白蚁属（<i>Calcaritermes</i>）和皱白蚁属（<i>Rugitermes</i>）白蚁后肠中描述了 7 个副基体纲鞭毛虫新种，包括新属 <i>Runanympha</i> 的 2 个新种（<i>Runanympha illapa</i> 与 <i>Runanympha pacha</i>）以及 <i>Devescovina</i> 2 个新种和 <i>Macrotrichomonas</i> 3 个新种。",
+     "text_en": "According to the abstract of Singh et al. (2021), light and scanning electron microscopy, symbiont small subunit rRNA sequencing, and host mitochondrial large subunit rRNA barcoding were used to describe seven new species of cristamonad parabasalian protists from <i>Comatermes</i>, <i>Calcaritermes</i>, and <i>Rugitermes</i> termites in Peru and Ecuador: five species in <i>Devescovina</i> and <i>Macrotrichomonas</i> (<i>Devescovina sapara</i>, <i>Devescovina aymara</i>, <i>Macrotrichomonas ashaninka</i>, <i>Macrotrichomonas secoya</i>, and <i>Macrotrichomonas yanesha</i>) and two in the new genus <i>Runanympha</i> (<i>Runanympha illapa</i> and <i>Runanympha pacha</i>).",
+     "text_es": "Según el resumen de Singh et al. (2021), mediante microscopía óptica y electrónica de barrido, secuenciación de ARNr de la subunidad pequeña de simbiontes y código de barras de ARNr mitocondrial del hospedador, se describieron siete nuevas especies de protistas cristamonádidos en termitas de <i>Comatermes</i>, <i>Calcaritermes</i> y <i>Rugitermes</i> de Perú y Ecuador: cinco en <i>Devescovina</i> y <i>Macrotrichomonas</i> y dos en el nuevo género <i>Runanympha</i> (<i>Runanympha illapa</i> y <i>Runanympha pacha</i>).",
+     "src": [
+      "S1732"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "阿根廷马黛茶种植园首次记录",
+   "heading_en": "First record in yerba mate plantations in Argentina",
+   "heading_es": "Primer registro en cultivos de yerba mate en Argentina",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Laffont（2005）研究，木白蚁科（Kalotermitidae）皱白蚁属（<i>Rugitermes</i>）未知种在阿根廷科连特斯省 Gobernador Virasoro 约 40 年树龄的马黛茶（<i>Ilex paraguariensis</i>）种植园被首次记录与该作物相关联，其蛀孔、巢室与蚁路主要分布于绿枯三级枝与末梢枝木质部内。",
+     "text_en": "According to the abstract of Laffont (2005), an unidentified species of <i>Rugitermes</i> (Kalotermitidae) was recorded for the first time in Argentina associated with ~40-year-old yerba mate (<i>Ilex paraguariensis</i>) plantations in Gobernador Virasoro, Corrientes Province, excavating perforations, cells, and galleries mainly inside green and dry tertiary and terminal branches.",
+     "text_es": "Según el resumen de Laffont (2005), se registró por primera vez en Argentina la asociación de <i>Rugitermes</i> sp. (Kalotermitidae) con cultivos de yerba mate (<i>Ilex paraguariensis</i>) de ~40 años en Gobernador Virasoro, provincia de Corrientes, causando perforaciones, celdas y galerías principalmente en ramas terciarias y terminales verdes y secas.",
+     "src": [
+      "S1754"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -120,6 +158,21 @@
    "id": "S0761",
    "citation": "Snyder, T. E. 1925. New American termites, including a new subgenus (pp. 152–162); A new Rugitermes from Panama (pp. 197–200); New termites from the Solomon Islands and Santa Cruz Archipelago (pp. 395–407). Journal of the Washington Academy of Sciences 15.",
    "url": "https://archive.org/details/dli.ernet.534414"
+  },
+  {
+   "id": "S1727",
+   "citation": "Froilano de Mello, I. 1954. Pseudotrichonympha sertaneja n.sp. (Protozoa, Mastigophora), from the intestine of a new termite (Rugitermes sp.) collected in Brazil. Parasitology.",
+   "url": "https://doi.org/10.1017/s0031182000018734"
+  },
+  {
+   "id": "S1732",
+   "citation": "Singh, R. A., Boscaro, V., James, E. R., Karnkowska, A., Kolísko, M., Gavelis, G. S., Okamoto, N., del Campo, J., Fiorito, R., Hehenberger, E., Irwin, N. A. T., & Mathur, V. 2021. Characterization of new cristamonad species from kalotermitid termites including a novel genus, Runanympha. Scientific Reports 11: 7374.",
+   "url": "https://doi.org/10.1038/s41598-021-86645-w"
+  },
+  {
+   "id": "S1754",
+   "citation": "Laffont, E. R. 2005. Primer registro de Rugitermes sp. (Isoptera: Kalotermitidae) en cultivos de yerba mate (Ilex paraguariensis) en la Argentina. Agriscientia.",
+   "url": "https://doi.org/10.31047/1668.298x.v22.n1.2677"
   }
  ],
  "originals": []

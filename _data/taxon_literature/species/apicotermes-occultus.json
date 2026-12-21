@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "模式产地与地下生境",
+   "heading_en": "Type locality and subterranean habitat",
+   "heading_es": "Localidad tipo y hábitat subterráneo",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1914）研究，隐蔽尖白蚁（<i>Apicotermes occultus</i>）发现于法属几内亚卡库利马（Kakoulima）；兵蚁触角 14 节、上颚短而粗壮且前端略向内弯、上唇近三角形，作者曾在一块石头下的蚁道中采获 2 头兵蚁和少数工蚁，推断该种亦营地下筑巢生活。",
+     "text_en": "According to Silvestri (1914), <i>Apicotermes occultus</i> was discovered at Kakoulima, French Guinea; soldiers have 14-segmented antennae, short robust mandibles slightly curved apically, and a subtriangular labrum, and Silvestri collected 2 soldiers and a few workers in a gallery under a stone, concluding that it nests underground.",
+     "text_es": "Según Silvestri (1914), <i>Apicotermes occultus</i> fue descubierta en Kakoulima, Guinea Francesa; los soldados tienen antenas de 14 segmentos, mandíbulas cortas y robustas ligeramente curvadas en el ápice y labro subtriangular, y Silvestri recolectó 2 soldados y pocas obreras en una galería bajo una piedra, concluyendo que anida bajo tierra.",
+     "src": [
+      "S0534"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0534",
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di zoologia generale e agraria della R. Scuola superiore d'agricoltura in Portici 9: 3–146.",
+   "url": "https://archive.org/details/bollettinodellab9191415rscufo"
+  }
+ ]
+}

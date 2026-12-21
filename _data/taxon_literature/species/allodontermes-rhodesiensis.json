@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "干旱期的巢室结构与地表活动",
+   "heading_en": "Nest structure and surface activity during drought",
+   "heading_es": "Estructura del nido y actividad superficial durante la sequía",
+   "paragraphs": [
+    {
+     "text": "根据 Braack（1995）研究，罗得西亚奇齿白蚁（<i>Allodontermes rhodesiensis</i>）隶属白蚁科（Termitidae）大白蚁亚科（Macrotermitinae），为地下筑巢的培菌白蚁，偶尔也会机会性地利用其他大白蚁亚科（Macrotermitinae）所筑地表蚁丘的一部分；其巢系由散布在土壤中的大量巢室构成，每室含 1 块菌圃，室间以狭窄隧道相连。在南非克鲁格国家公园 Skukuza 附近 100 个 1 m² 样方的 24 个月联合监测（与小白蚁属（<i>Microtermes</i>）未定种合记）中，1992 年干旱期泥被覆盖面积平均稳定在 4%，1992 年 11 月显著降雨后迅速降至 2% 以下，1993 年雨季及旱季冬季持续偏低，直至 1994 年 3 月在连续数月降水偏少后再次升至 4%。",
+     "text_en": "According to Braack (1995), <i>Allodontermes rhodesiensis</i> (Termitidae: Macrotermitinae) is a subterranean fungus-growing termite that occasionally exploits parts of aboveground mounds built by other Macrotermitinae; its nest system comprises numerous scattered soil cells, each containing a single fungus comb and linked by narrow tunnels. In a 24-month combined survey with an undetermined <i>Microtermes</i> species across 100 1-m² plots near Skukuza in Kruger National Park, protective soil runways covered a consistent mean of 4% of each plot during the 1992 drought, dropped sharply below 2% with the onset of significant rain in November 1992, remained low through the 1993 wet and dry seasons, and rose back to 4% in March 1994 after several months of below-average rainfall.",
+     "text_es": "Según Braack (1995), <i>Allodontermes rhodesiensis</i> (Termitidae: Macrotermitinae) es una termita subterránea cultivadora de hongos que ocasionalmente aprovecha partes de los termiteros superficiales construidos por otros Macrotermitinae; su sistema de nidos consiste en numerosas cámaras dispersas en el suelo, cada una con un único huerto de hongos y conectadas por túneles estrechos. En un seguimiento combinado de 24 meses con una especie no determinada de <i>Microtermes</i> en 100 parcelas de 1 m² cerca de Skukuza (Parque Nacional Kruger), las galerías protectoras de suelo cubrieron una media constante del 4 % de cada parcela durante la sequía de 1992, descendieron por debajo del 2 % tras las lluvias de noviembre de 1992, permanecieron bajas durante 1993 y volvieron al 4 % en marzo de 1994 tras varios meses con precipitaciones inferiores a la media.",
+     "src": [
+      "S0265"
+     ]
+    },
+    {
+     "text": "根据 Braack（1995）研究，在罗得西亚奇齿白蚁（<i>Allodontermes rhodesiensis</i>）与小白蚁属（<i>Microtermes</i>）未定种共同活动的 Skukuza 监测样方内，地表基底植被覆盖率自 1992 年 4 月的约 58% 迅速下降至 1992 年 11 月的 17%；由于当地大型食草动物密度较低且灌木覆盖较密，作者认为这两类白蚁极可能是造成这一约 41% 地表枯落物消耗的最主要因素。",
+     "text_en": "According to Braack (1995), in the Skukuza monitoring plots occupied by <i>Allodontermes rhodesiensis</i> and an undetermined <i>Microtermes</i> species, average basal vegetation cover fell rapidly from approximately 58% in April 1992 to 17% in November 1992; given the low density of large herbivores and fairly dense shrub cover, the author concluded that termites were probably the greatest contributors to this consumption approaching 41% of available aboveground litter.",
+     "text_es": "Según Braack (1995), en las parcelas de seguimiento de Skukuza ocupadas por <i>Allodontermes rhodesiensis</i> y una especie de <i>Microtermes</i>, la cobertura vegetal basal media descendió rápidamente de aproximadamente el 58 % en abril de 1992 al 17 % en noviembre de 1992; dada la baja densidad de grandes herbívoros y la cubierta arbustiva relativamente densa, el autor concluyó que las termitas fueron probablemente el principal factor responsable de ese consumo cercano al 41 % de la hojarasca disponible.",
+     "src": [
+      "S0265"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0265",
+   "citation": "Braack, L. E. O. 1995. Seasonal activity of savanna termites during and after severe drought. Koedoe 38(1): 73–82.",
+   "url": "https://doi.org/10.4102/koedoe.v38i1.307"
+  }
+ ]
+}

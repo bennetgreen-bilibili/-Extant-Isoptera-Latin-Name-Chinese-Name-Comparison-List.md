@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "巢群组成与实验室饲养",
@@ -61,6 +61,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属级特征与异名",
+   "heading_en": "Genus diagnosis and synonymy",
+   "heading_es": "Diagnosis del género y sinonimia",
+   "paragraphs": [
+    {
+     "text": "根据 Roonwal 和 Chhotani（1989）研究，杆白蚁属（<i>Stylotermes</i>）以弗莱彻杆白蚁（<i>Stylotermes fletcheri</i>）为模式种；该书将 1964 年建立的两个属名 <i>Sarvaritermes</i>（Chatterjee 和 Thakur）和 <i>Operculitermes</i>（Yu 和 Ping）列为本属异名，并指出杆白蚁属（<i>Stylotermes</i>）端距式为 3:2:2，不同于化石属 <i>Parastylotermes</i> 的 2:2:2。",
+     "text_en": "According to Roonwal and Chhotani (1989), the genus <i>Stylotermes</i> has <i>Stylotermes fletcheri</i> as its type species; the authors treat both <i>Sarvaritermes</i> Chatterjee and Thakur, 1964 and <i>Operculitermes</i> Yu and Ping, 1964 as synonyms of <i>Stylotermes</i>, and note its apical tibial spur formula is 3:2:2, contrasting with 2:2:2 in the fossil genus <i>Parastylotermes</i>.",
+     "text_es": "Según Roonwal y Chhotani (1989), el género <i>Stylotermes</i> tiene a <i>Stylotermes fletcheri</i> como especie tipo; los autores consideran a <i>Sarvaritermes</i> Chatterjee y Thakur, 1964 y a <i>Operculitermes</i> Yu y Ping, 1964 como sinónimos de <i>Stylotermes</i>, y señalan una fórmula de espolones tibiales apicales de 3:2:2, frente a 2:2:2 en el género fósil <i>Parastylotermes</i>.",
+     "src": [
+      "S0561"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化石种与早期系统位置",
+   "heading_en": "Fossil species and phylogenetic position",
+   "heading_es": "Especie fósil y posición filogenética",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Snyder（1931）研究，作者鉴定出杆白蚁属（<i>Stylotermes</i>，原文置于广义鼻白蚁科 Rhinotermitidae，现独立为杆白蚁科 Stylotermitidae）的 1 个化石新种。该研究指出杆白蚁属（<i>Stylotermes</i>）由 Holmgren 夫妇于 1917 年建立，在波罗的海琥珀中亦有至少 1 个化石种，并认为其形态特征在木白蚁科（Kalotermitidae）与鼻白蚁科（Rhinotermitidae）之间具有过渡桥梁意义。",
+     "text_en": "According to the abstract of Snyder (1931), a new fossil species of <i>Stylotermes</i> (placed in Rhinotermitidae in the abstract; now elevated to Stylotermitidae) was identified. Established by Karin and Nils Holmgren in 1917 and also represented by at least one fossil in Baltic amber, <i>Stylotermes</i> was highlighted as displaying morphological links connecting Kalotermitidae and Rhinotermitidae.",
+     "text_es": "Según el resumen de Snyder (1931), se identificó una nueva especie fósil de <i>Stylotermes</i> (ubicada entonces en Rhinotermitidae; hoy en Stylotermitidae). Establecido en 1917 y presente también en ámbar báltico, el género presenta rasgos morfológicos intermedios entre Kalotermitidae y Rhinotermitidae.",
+     "src": [
+      "S1823"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -82,6 +112,16 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0561",
+   "citation": "Roonwal, M. L. & Chhotani, O. B. 1989. The Fauna of India and the Adjacent Countries: Isoptera (Termites), Volume I. Zoological Survey of India, Calcutta.",
+   "url": "https://archive.org/details/dli.zoological.fi.026"
+  },
+  {
+   "id": "S1823",
+   "citation": "Snyder, T. E. 1931. IV. Isoptera. Annals of the Entomological Society of America 24(2): 317.",
+   "url": "https://doi.org/10.1093/aesa/24.2.317"
   }
  ],
  "originals": []

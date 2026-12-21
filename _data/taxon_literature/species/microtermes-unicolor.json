@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "印度南部新记录与食性",
+   "heading_en": "New record in southern India and feeding group",
+   "heading_es": "Nuevo registro en el sur de la India y grupo alimentario",
+   "paragraphs": [
+    {
+     "text": "根据 Amina 等（2016）研究，单色小白蚁（<i>Microtermes unicolor</i>）首次记录于印度喀拉拉邦（Wayanad 的 Tholpetti，采获 1 个巢群）以及整个印度南部；此前该种见于印度古吉拉特邦、哈里亚纳邦、喜马偕尔邦、查谟和克什米尔、中央邦、旁遮普邦、拉贾斯坦邦、北阿坎德邦及北方邦。生态上，该种属培菌取食木材与凋落物的第 II 类功能群。",
+     "text_en": "According to Amina et al. (2016), <i>Microtermes unicolor</i> was reported for the first time from Kerala (one colony from Tholpetti, Wayanad) and from southern India as a whole; previously it was known in India from Gujarat, Haryana, Himachal Pradesh, Jammu & Kashmir, Madhya Pradesh, Punjab, Rajasthan, Uttarakhand, and Uttar Pradesh. Ecologically, it is a fungus-growing wood/litter feeder of functional group II.",
+     "text_es": "Según Amina et al. (2016), <i>Microtermes unicolor</i> se citó por primera vez en Kerala (una colonia de Tholpetti, Wayanad) y en todo el sur de la India; anteriormente se conocía en India de Gujarat, Haryana, Himachal Pradesh, Jammu y Cachemira, Madhya Pradesh, Punjab, Rajastán, Uttarakhand y Uttar Pradesh. Ecológicamente, es una especie cultivadora de hongos que se alimenta de madera y hojarasca (grupo funcional II).",
+     "src": [
+      "S0311"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "兵蚁与工蚁鉴别特征",
+   "heading_en": "Diagnostic features of soldiers and workers",
+   "heading_es": "Caracteres diagnósticos de soldados y obreras",
+   "paragraphs": [
+    {
+     "text": "根据 Amina 等（2016）研究（引述并改写自 Chhotani, 1997），单色小白蚁（<i>Microtermes unicolor</i>）兵蚁头壳卵形，至上颚基部头长 0.82–0.96 mm，最大头宽 0.75–0.86 mm；上唇较长且端部相对宽阔（长 0.30–0.37 mm，最大宽 0.23–0.25 mm）；触角 14 节（第 2 节略短于第 3、4 节之和）。工蚁头壳近方形（至上颚基部头长 0.78–0.85 mm，最大宽 0.85–0.95 mm），触角 14–15 节（第 2 节与第 3、4 节之和近等长）。",
+     "text_en": "According to Amina et al. (2016) (adapted from Chhotani, 1997), the soldier of <i>Microtermes unicolor</i> has an oval head capsule (length to base of mandibles 0.82–0.96 mm, maximum width 0.75–0.86 mm), a long labrum with a comparatively wide tip (length 0.30–0.37 mm, maximum width 0.23–0.25 mm), and 14-segmented antennae (segment 2 slightly shorter than segments 3+4). The worker has a subsquarish head capsule (length to base of mandibles 0.78–0.85 mm, maximum width 0.85–0.95 mm) and 14- or 15-segmented antennae (segment 2 subequal to segments 3+4).",
+     "text_es": "Según Amina et al. (2016) (adaptado de Chhotani, 1997), el soldado de <i>Microtermes unicolor</i> presenta una cápsula cefálica ovalada (longitud hasta la base de las mandíbulas 0,82–0,96 mm, anchura máxima 0,75–0,86 mm), un labro largo de ápice relativamente ancho (longitud 0,30–0,37 mm, anchura máxima 0,23–0,25 mm) y antenas de 14 artejos (el segundo ligeramente más corto que la suma del tercero y cuarto). La obrera tiene cápsula cefálica subcuadrada (longitud hasta la base de las mandíbulas 0,78–0,85 mm, anchura máxima 0,85–0,95 mm) y antenas de 14–15 artejos (el segundo subigual a la suma del tercero y cuarto).",
+     "src": [
+      "S0311"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0311",
+   "citation": "Amina, P., Rajmohana, K., Bhavana, K. V., & Rabeeha, P. P. 2016. New records of Termite species from Kerala (Isoptera: Termitidae). Journal of Threatened Taxa, 8(11): 9334–9338.",
+   "url": "https://doi.org/10.11609/jott.3067.8.11.9334-9338"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "与尖白蚁属的比较及物种归入",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属的建立与鉴别特征",
+   "heading_en": "Establishment of the genus and diagnostic characters",
+   "heading_es": "Establecimiento del género y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1914）研究，异颚白蚁属（<i>Allognathotermes</i>）由 Silvestri 以地下异颚白蚁（<i>Allognathotermes hypogeus</i>）为模式种新建立；该属与尖白蚁属（<i>Apicotermes</i>）极为近缘，但兵蚁上唇和上颚形状不同、前胸背板较窄，且前足胫节外端距极短而其余两枚端距发达。",
+     "text_en": "According to Silvestri (1914), <i>Allognathotermes</i> was newly established with <i>Allognathotermes hypogeus</i> as its type species; it is closely allied to <i>Apicotermes</i>, but differs in soldier labrum and mandible shape, a narrower pronotum, and a very short external apical spur on the foreleg tibia alongside two well-developed spurs.",
+     "text_es": "Según Silvestri (1914), <i>Allognathotermes</i> fue establecido con <i>Allognathotermes hypogeus</i> como especie tipo; es muy afín a <i>Apicotermes</i>, pero difiere en la forma del labro y las mandíbulas del soldado, el pronoto más estrecho y un espolón apical externo muy corto en la tibia anterior junto a otros dos bien desarrollados.",
+     "src": [
+      "S0534"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0707",
    "citation": "Emerson, A. E. 1956. Ethospecies, ethotypes, taxonomy, and evolution of Apicotermes and Allognathotermes (Isoptera, Termitidae). American Museum Novitates, 1771: 1–31.",
    "url": "https://archive.org/details/ethospeciesetho1771emer"
+  },
+  {
+   "id": "S0534",
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di zoologia generale e agraria della R. Scuola superiore d'agricoltura in Portici 9: 3–146.",
+   "url": "https://archive.org/details/bollettinodellab9191415rscufo"
   }
  ]
 }

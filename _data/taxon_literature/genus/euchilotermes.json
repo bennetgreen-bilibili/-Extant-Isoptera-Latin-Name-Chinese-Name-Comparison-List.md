@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属的分布与已知种",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属的建立与鉴别特征",
+   "heading_en": "Establishment of the genus and diagnostic characters",
+   "heading_es": "Establecimiento del género y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1914）研究，真唇白蚁属（<i>Euchilotermes</i>）由 Silvestri 以拉长真唇白蚁（<i>Euchilotermes tensus</i>）为模式种新建立；该属与方白蚁属（<i>Cubitermes</i>）相比，兵蚁上唇大而前缘深凹、上颚镰刀形且长度约等于头宽、触角 15 节，工蚁触角 14–15 节且第 3 节极小呈环状。",
+     "text_en": "According to Silvestri (1914), <i>Euchilotermes</i> was newly established with <i>Euchilotermes tensus</i> as its type species; it is distinguished from <i>Cubitermes</i> by soldier labrum and mandible shape (large labrum deeply sinuate anteriorly, falcate mandibles equal to head width, 15-segmented antennae) and by worker antennal and mandibular characters (14–15 segments with a minute, ring-shaped third segment).",
+     "text_es": "Según Silvestri (1914), <i>Euchilotermes</i> fue establecido con <i>Euchilotermes tensus</i> como especie tipo; se distingue de <i>Cubitermes</i> por la forma del labro y las mandíbulas del soldado (labro grande y profundamente sinuado anteriormente, mandíbulas falciformes iguales al ancho cefálico, antenas de 15 segmentos) y por las mandíbulas y antenas de la obrera (14–15 segmentos con el tercero diminuto y anular).",
+     "src": [
+      "S0534"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0534",
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di zoologia generale e agraria della R. Scuola superiore d'agricoltura in Portici 9: 3–146.",
+   "url": "https://archive.org/details/bollettinodellab9191415rscufo"
   }
  ],
  "originals": []

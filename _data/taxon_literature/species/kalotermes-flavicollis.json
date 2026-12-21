@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "基名与模式产地",
@@ -115,6 +115,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "南蒂罗尔新记录与生态危害",
+   "heading_en": "New record for South Tyrol and pest potential",
+   "heading_es": "Nuevo registro para el Tirol del Sur y potencial como plaga",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Guariento 和 Demetz（2019）研究，黄颈木白蚁（<i>Kalotermes flavicollis</i>）为地中海盆地干木白蚁，隐居于木地板、画框等木材内部并仅在婚飞时大量外出，可能危害文化遗产木构件及葡萄园；该文报道了其在南蒂罗尔的新记录。",
+     "text_en": "According to the abstract of Guariento and Demetz (2019), <i>Kalotermes flavicollis</i>—a Mediterranean drywood termite restricted from Greece to Spain—lives hidden inside timber (emerging chiefly for alate swarming) and can threaten cultural wooden artefacts as well as vineyards; the authors report it as new for South Tyrol.",
+     "text_es": "Según el resumen de Guariento y Demetz (2019), <i>Kalotermes flavicollis</i>—termita mediterránea de madera seca—vive oculta en la madera (saliendo principalmente durante el vuelo nupcial), puede dañar bienes culturales y viñedos, y se registra por primera vez en el Tirol del Sur.",
+     "src": [
+      "S1803"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "植物精油对后肠共生体及木材腐朽菌的抑制作用",
+   "heading_en": "Essential oil effects on hindgut symbionts and wood-rot fungi",
+   "heading_es": "Efecto de aceites esenciales sobre simbiontes intestinales y hongos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Alfazairy（2004）研究，将黄颈木白蚁（<i>Kalotermes flavicollis</i>）拟工蚁暴露于不同浓度（5、15、30 μL/2 g）植物精油处理的木麻黄木片后，落羽杉精油对鞭毛虫抑制最强（2–4 天减少 95%–100%），柠檬桉精油对后肠螺旋体（减少 54%–100%）及 4 种伴生腐朽真菌抑制最强。",
+     "text_en": "According to the abstract of Alfazairy (2004), exposing <i>Kalotermes flavicollis</i> pseudergates to Casuarina wafers treated with essential oils (5, 15, or 30 μL/2 g) showed <i>Taxodium distichum</i> oil caused the steepest flagellate decline (95–100% in 2–4 d), whereas <i>Eucalyptus citriodora</i> oil most strongly suppressed hindgut spirochetes (54–100%) and four wood-rotting fungi.",
+     "text_es": "Según el resumen de Alfazairy (2004), la exposición de pseudoobreras de <i>Kalotermes flavicollis</i> a madera de <i>Casuarina</i> tratada con aceites esenciales (5, 15 y 30 μL/2 g) mostró que el aceite de <i>Taxodium distichum</i> redujo más los flagelados (95–100% en 2–4 días), mientras <i>Eucalyptus citriodora</i> inhibió más las espiroquetas (54–100%) y cuatro hongos de pudrición.",
+     "src": [
+      "S1930"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -130,6 +160,16 @@
    "id": "S0843",
    "citation": "Ghesini, S., Simon, D. & Marini, M. 2014. Kalotermes sinaicus Kemner (Isoptera, Kalotermitidae): new morphological and genetic evidence, and assignment to the new genus Longicaputermes gen. nov. Insectes Sociaux, 61.",
    "url": "https://doi.org/10.1007/s00040-013-0335-1"
+  },
+  {
+   "id": "S1803",
+   "citation": "Guariento, E. & Demetz, T. 2019. Kalotermes flavicollis (Fabricius, 1793) (Isoptera: Kalotermitidae), the yellownecked dry-wood termite new for South Tyrol. Libera Università di Bolzano.",
+   "url": "https://doi.org/10.5281/zenodo.3565381"
+  },
+  {
+   "id": "S1930",
+   "citation": "Alfazairy, A. A. M. 2004. Antimicrobial activity of certain essential oils against hindgut symbionts of the drywood termite Kalotermes flavicollis Fabr. and prevalent fungi on termite-infested wood. Journal of Applied Entomology.",
+   "url": "https://doi.org/10.1111/j.1439-0418.2004.00886.x"
   }
  ],
  "originals": [

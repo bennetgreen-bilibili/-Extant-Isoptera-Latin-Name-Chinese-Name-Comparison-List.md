@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Rosen（1912）研究，阿图尔米勒新白蚁（<i>Neotermes arthurimuelleri</i>，原记作 <i>Calotermes</i> (<i>Neotermes</i>) <i>arthuri-muelleri</i>）依据 1891 年 9 月 7 日 Arthur Mueller 在巴西里约热内卢科尔科瓦多（Corcovado）采得的 1 头干制模式标本建立；体深栗褐色有光泽，触角 16 节，头宽 1.7 mm，前翅径分脉具 8 条分支、肘脉具 16–18 条分支。",
+     "text_en": "According to Rosen (1912), <i>Neotermes arthurimuelleri</i> (originally named <i>Calotermes</i> (<i>Neotermes</i>) <i>arthuri-muelleri</i>) was described from a single dried type specimen collected by Arthur Mueller at Corcovado, Rio de Janeiro, Brazil on 7 September 1891; it is shiny dark castaneous-brown with 16-segmented antennae, head width 1.7 mm, and a forewing whose radial sector has 8 branches and cubitus 16–18 branches.",
+     "text_es": "Según Rosen (1912), <i>Neotermes arthurimuelleri</i> (originalmente descrita como <i>Calotermes</i> (<i>Neotermes</i>) <i>arthuri-muelleri</i>) se describió a partir de un único ejemplar tipo seco recolectado por Arthur Mueller en Corcovado, Río de Janeiro, Brasil, el 7 de septiembre de 1891; es de color pardo castaño oscuro brillante, con antenas de 16 segmentos, anchura cefálica de 1.7 mm y ala anterior con sector radial de 8 ramas y cúbito de 16–18 ramas.",
+     "src": [
+      "S0521"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0521",
+   "citation": "Rosen, K. von 1912. Neue Termiten aus der zoologischen Staatssammlung in München sowie einigen anderen Sammlungen. Zoologischer Anzeiger 39: 221–232.",
+   "url": "https://archive.org/details/biostor-58542"
+  }
+ ]
+}

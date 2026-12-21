@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类与分布",
@@ -38,8 +38,8 @@
    "paragraphs": [
     {
      "text": "多米尼加中新世琥珀中保存的 1 头兵蚁是快白蚁属（Velocitermes）已知唯一的化石，Velocitermes bulbus；程冬保、杨兆芬 2014。",
-     "text_en": "Velocitermes has a single fossil, 球头快白蚁 (Velocitermes bulbus), a soldier in Miocene amber from the Dominican Republic (Cheng & Yang 2014).",
-     "text_es": "Velocitermes tiene un solo fósil, 球头快白蚁 (Velocitermes bulbus), un soldado del ámbar mioceno de la República Dominicana (Cheng y Yang 2014).",
+     "text_en": "Velocitermes has a single fossil, <i>Velocitermes bulbus</i>, a soldier in Miocene amber from the Dominican Republic (Cheng & Yang 2014).",
+     "text_es": "Velocitermes tiene un solo fósil, <i>Velocitermes bulbus</i>, un soldado del ámbar mioceno de la República Dominicana (Cheng y Yang 2014).",
      "src": [
       "S0001"
      ]
@@ -60,6 +60,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "法属圭亚那新种与属级首录",
+   "heading_en": "First genus record in French Guiana",
+   "heading_es": "Primer registro del género en Guayana Francesa",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ensaf 与 Nel（2002）研究，基于采自法属圭亚那卡考（Cacao）与圣欧仁（St-Eugène）地区的兵蚁与工蚁描述了新种 <i>Velocitermes betschi</i>，构成新热带快白蚁属（<i>Velocitermes</i>）第 10 个已知物种，亦为该属在法属圭亚那的首次记录。",
+     "text_en": "According to the abstract of Ensaf and Nel (2002), <i>Velocitermes betschi</i> was described from soldiers and workers collected at Cacao and St-Eugène in French Guiana, representing the tenth described Neotropical species of <i>Velocitermes</i> and the first record of the genus from French Guiana.",
+     "text_es": "Según el resumen de Ensaf y Nel (2002), <i>Velocitermes betschi</i> se describió a partir de soldados y obreros de Cacao y St-Eugène en Guayana Francesa, siendo la décima especie descrita de <i>Velocitermes</i> en el Neotrópico y el primer registro del género en el territorio.",
+     "src": [
+      "S1817"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -71,6 +86,11 @@
    "id": "S0082",
    "citation": "Snyder, T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921-1922. Proceedings of the United States National Museum 68(14): 1–76.",
    "url": "https://archive.org/details/biostor-79693"
+  },
+  {
+   "id": "S1817",
+   "citation": "Ensaf, A., & Nel, A. 2002. Velocitermes betschi n. sp., a new species of termite from French Guyana (Isoptera, Termitidae, Nasutitermitinae). Bulletin de la Société entomologique de France.",
+   "url": "https://doi.org/10.3406/bsef.2002.16824"
   }
  ],
  "originals": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "系统位置与分类检索",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "印度尼西亚勒塞尔生态系统的头壳新特征描述",
+   "heading_en": "Head-capsule diagnostic characters from the Leuser Ecosystem",
+   "heading_es": "Caracteres cefálicos diagnósticos en el ecosistema de Leuser",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Muarrif 等（2023）研究，在印度尼西亚苏门答腊勒塞尔生态系统开展标准化样带调查后，作者补充描述了白蚁科（Termitidae）白蚁亚科（Termitinae）前钩白蚁属（<i>Prohamitermes</i>）的头壳新鉴别特征，重点聚焦于侧观额部形状与背观头壳左右两侧轮廓，并讨论了其生态学特征。",
+     "text_en": "According to the abstract of Muarrif et al. (2023), standardized transect surveys in the Leuser Ecosystem (Sumatra, Indonesia) provided additional morphological description of <i>Prohamitermes</i> (Termitidae: Termitinae), focusing on the lateral profile of the frons and the dorsal lateral margins of the head capsule alongside notes on its ecology.",
+     "text_es": "Según el resumen de Muarrif et al. (2023), transectos estandarizados en el ecosistema de Leuser (Sumatra, Indonesia) permitieron describir nuevos caracteres cefálicos de <i>Prohamitermes</i> (Termitidae: Termitinae), centrados en la forma lateral de la frente y el contorno dorsal de los lados de la cápsula cefálica, junto con aspectos ecológicos.",
+     "src": [
+      "S1764"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +50,11 @@
    "id": "S0727",
    "citation": "Ahmad, M. 1958. Key to the Indomalayan Termites (Concluded). Biologia 4(2): 119–198.",
    "url": "https://archive.org/details/biologia_1958-12_4_2"
+  },
+  {
+   "id": "S1764",
+   "citation": "Muarrif, S., Samadi, S., Jauharlina, J. & Syaukani, S. 2023. Description of the termite genus Prohamitermes (Termitinae) with new characters from the Leuser Ecosystem, Sumatra, Indonesia. Biodiversitas.",
+   "url": "https://doi.org/10.13057/biodiv/d241133"
   }
  ]
 }

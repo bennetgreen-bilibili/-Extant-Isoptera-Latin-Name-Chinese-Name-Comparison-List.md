@@ -1,0 +1,35 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "属的建立与形态特征",
+   "heading_en": "Establishment of the genus and diagnostic characters",
+   "heading_es": "Establecimiento del género y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1914）研究，锐颚白蚁属（<i>Hoplognathotermes</i>）系 Silvestri 依据土栖锐颚白蚁（<i>Hoplognathotermes subterraneus</i>）作为模式种新建立的西非属；该属与尖白蚁属（<i>Apicotermes</i>）在兵蚁特征上明显不同，兵蚁端距式为 2:2:2，中足胫节无外端刺，腹部具较短的近圆锥形尾须且无刺突。",
+     "text_en": "According to Silvestri (1914), <i>Hoplognathotermes</i> was newly established as a West African genus based on the type species <i>Hoplognathotermes subterraneus</i>; it is readily distinguished from <i>Apicotermes</i> by soldier characters, with an apical tibial spur formula of 2:2:2, no external distal spines on the midleg tibia, short subconical cerci, and no styli.",
+     "text_es": "Según Silvestri (1914), <i>Hoplognathotermes</i> fue establecido como un nuevo género de África occidental basado en la especie tipo <i>Hoplognathotermes subterraneus</i>; se distingue claramente de <i>Apicotermes</i> por los caracteres del soldado, con fórmula de espolones tibiales apicales 2:2:2, ausencia de espinas distales externas en la tibia media, cercos subcónicos cortos y sin estilos.",
+     "src": [
+      "S0534"
+     ]
+    },
+    {
+     "text": "根据 Silvestri（1914）研究，锐颚白蚁属（<i>Hoplognathotermes</i>）具大型和小型工蚁两型，工蚁触角 14–15 节，唇基明显隆起，足部和腹部构造与兵蚁相似。",
+     "text_en": "According to Silvestri (1914), <i>Hoplognathotermes</i> possesses major and minor worker subcastes with 14–15 antennal segments, a distinctly inflated clypeus, and legs and abdomen similar to those of the soldier.",
+     "text_es": "Según Silvestri (1914), <i>Hoplognathotermes</i> presenta obreras mayores y menores con antenas de 14–15 segmentos, clípeo notablemente inflado y patas y abdomen similares a los del soldado.",
+     "src": [
+      "S0534"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0534",
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di zoologia generale e agraria della R. Scuola superiore d'agricoltura in Portici 9: 3–146.",
+   "url": "https://archive.org/details/bollettinodellab9191415rscufo"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "取代勇猛大白蚁的种级地位",
@@ -107,6 +107,81 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "活跃蚁丘的二氧化碳与甲烷通量特征（据摘要）",
+   "heading_en": "CO2 and CH4 fluxes from active mounds (from abstract)",
+   "heading_es": "Flujos de CO2 y CH4 en montículos activos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Räsänen 等（2023）研究，对非洲草原与灌丛中近明大白蚁（<i>Macrotermes subhyalinus</i>）及米夏埃尔森大白蚁（<i>Macrotermes michaelseni</i>）活跃蚁丘的气体通量测定显示，CO2 通量为 120–2,100 mg C m⁻² h⁻¹、CH4 通量为 0.06–3.7 mg C m⁻² h⁻¹；雨季 CO2 通量与蚁丘体积显著相关，且距蚁丘 2 m 内土壤呼吸亦有增强。",
+     "text_en": "According to the abstract of Räsänen et al. (2023), gas fluxes from active mounds of <i>Macrotermes subhyalinus</i> and <i>Macrotermes michaelseni</i> in African grassland and bushland ranged from 120 to 2,100 mg CO2–C m⁻² h⁻¹ and 0.06 to 3.7 mg CH4–C m⁻² h⁻¹; wet-season CO2 flux correlated significantly with mound volume, and soil CO2/CH4 fluxes remained elevated up to 2 m around mounds.",
+     "text_es": "Según el resumen de Räsänen et al. (2023), los flujos de gases en montículos activos de <i>Macrotermes subhyalinus</i> y <i>Macrotermes michaelseni</i> variaron entre 120–2.100 mg CO2–C m⁻² h⁻¹ y 0,06–3,7 mg CH4–C m⁻² h⁻¹; en la estación húmeda el CO2 se correlacionó con el volumen del montículo y los flujos del suelo se elevaron hasta 2 m alrededor.",
+     "src": [
+      "S1158"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "不同生境提取物的抗菌活性与营养差异（据摘要）",
+   "heading_en": "Habitat-dependent antimicrobial activity of extracts (from abstract)",
+   "heading_es": "Actividad antimicrobiana de extractos según el hábitat (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Oluoch 等（2025）研究，采自不同植被环境的近明大白蚁（<i>Macrotermes subhyalinus</i>）提取物抗菌活性存在显著差异：丘陵灌丛生境采集个体的提取物营养更丰富，且对大肠杆菌与金黄色葡萄球菌的抑菌活性明显高于农田和草原样本。",
+     "text_en": "According to the abstract of Oluoch et al. (2025), extracts of <i>Macrotermes subhyalinus</i> collected from hilly thicket environments exhibited richer nutritional profiles and stronger antimicrobial activity against <i>Escherichia coli</i> and <i>Staphylococcus aureus</i> than those from farmland or grassland habitats.",
+     "text_es": "Según el resumen de Oluoch et al. (2025), los extractos de <i>Macrotermes subhyalinus</i> recolectados en matorrales de ladera mostraron perfiles nutricionales más ricos y mayor actividad antimicrobiana frente a <i>Escherichia coli</i> y <i>Staphylococcus aureus</i> que los de cultivos o pastizales.",
+     "src": [
+      "S1351"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "有蹄类食土行为维持蚁丘微生境与温度",
+   "heading_en": "Ungulate geophagy maintains mound heterogeneity and temperature",
+   "heading_es": "La geofagia de ungulados mantiene la heterogeneidad y temperatura del montículo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Moe 等（2026）研究，野生有蹄类（主要为黑斑羚）选择性啃食近明大白蚁（<i>Macrotermes subhyalinus</i>）地表蚁丘钠含量更高的东侧植被，使其受晨光曝晒而西侧保持遮阴；围封排除大型食草动物后东西侧钠浓度差异消失，树木逐渐覆盖东侧导致蚁丘内部温度下降 1.6 ℃，从而造成对白蚁巢群不利的微气候条件。",
+     "text_en": "According to the abstract of Moe et al. (2026), ungulates (predominantly impala) selectively forage on the sodium-rich eastern sector of <i>Macrotermes subhyalinus</i> mounds, keeping it sunlit while vegetation shades the western side; excluding large herbivores eliminated the east–west sodium difference and allowed tree overgrowth that lowered internal mound temperature by 1.6 °C, creating suboptimal colony conditions.",
+     "text_es": "Según el resumen de Moe et al. (2026), los ungulados (principalmente impalas) se alimentan selectivamente en el sector oriental rico en sodio de los montículos de <i>Macrotermes subhyalinus</i>, manteniéndolo expuesto al sol matutino mientras el oeste queda sombreado; excluir a los grandes herbívoros eliminó el gradiente de sodio y permitió el crecimiento arbóreo, reduciendo la temperatura interna en 1.6 °C.",
+     "src": [
+      "S1332"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "四个品级的营养成分差异（据摘要）",
+   "heading_en": "Nutritional composition across four castes (from abstract)",
+   "heading_es": "Composición nutricional en cuatro castas (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ajayi & Adedire（2007）研究，近明大白蚁（<i>Macrotermes subhyalinus</i>）4 个品级营养成分差异显著：工蚁粗蛋白最高（57.87%），其次为蚁后（51.90%）、兵蚁（43.05%）和有翅成虫（34.54%）；有翅成虫脂肪含量最高（47.03%，其次为蚁后 27.37%、工蚁 5.55%、兵蚁 4.80%），而兵蚁灰分与粗纤维最高。",
+     "text_en": "According to the abstract of Ajayi & Adedire (2007), proximate composition differed significantly among four castes of <i>Macrotermes subhyalinus</i>: workers had the highest protein (57.87%), followed by queens (51.90%), soldiers (43.05%), and alates (34.54%), whereas alates had the highest fat (47.03% vs. queens 27.37%, workers 5.55%, soldiers 4.80%) and soldiers had the highest ash and crude fiber.",
+     "text_es": "Según el resumen de Ajayi & Adedire (2007), la composición proximal varió significativamente entre cuatro castas de <i>Macrotermes subhyalinus</i>: mayor proteína en obreras (57,87%) frente a reinas (51,90%), soldados (43,05%) y alados (34,54%), y mayor grasa en alados (47,03%).",
+     "src": [
+      "S1475"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "科特迪瓦自然保护区白蚁多样性调查",
+   "heading_en": "Termite diversity survey in a Côte d'Ivoire reserve",
+   "heading_es": "Estudio de diversidad de termitas en una reserva de Costa de Marfil",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Akpesse 等（2022）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将乳白蚁属移入异白蚁科 Heterotermitidae），在科特迪瓦 Bingerville 的 Dalhia Fleurs 自然保护区原生林与园艺林各设 3 条标准化快速评估样带，共采集到 20 种白蚁（原生林 18 种、园艺林 16 种）；其中包括白蚁科（Termitidae）的近明大白蚁（<i>Macrotermes subhyalinus</i>）、勇猛大白蚁（<i>Macrotermes bellicosus</i>）、几内亚钩白蚁（<i>Ancistrotermes guineensis</i>）、小锯白蚁（<i>Microcerotermes parvus</i>）与几内亚弓白蚁（<i>Amitermes guineensis</i>）等 17 种，以及中间乳白蚁（<i>Coptotermes intermedius</i>）、舍斯泰特乳白蚁（<i>Coptotermes sjostedti</i>）与拉曼长鼻白蚁（<i>Schedorhinotermes lamanianus</i>）3 种。",
+     "text_en": "According to the abstract of Akpesse et al. (2022) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Coptotermes</i> to Heterotermitidae), standardized rapid assessment transects in primary and horticultural forests of the Dalhia Fleurs Partial Natural Reserve (Côte d'Ivoire) recorded 20 termite species (18 in primary forest, 16 in horticultural forest), including 17 Termitidae (such as <i>Macrotermes subhyalinus</i>, <i>Macrotermes bellicosus</i>, <i>Ancistrotermes guineensis</i>, <i>Microcerotermes parvus</i>, and <i>Amitermes guineensis</i>) plus <i>Coptotermes intermedius</i>, <i>Coptotermes sjostedti</i>, and <i>Schedorhinotermes lamanianus</i>.",
+     "text_es": "Según el resumen de Akpesse et al. (2022) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Coptotermes</i> a Heterotermitidae en 2024), los transectos de evaluación rápida en bosque primario y hortícola de la Reserva Natural Parcial Dalhia Fleurs (Costa de Marfil) registraron 20 especies (18 en bosque primario y 16 en hortícola), incluidas 17 de Termitidae (como <i>Macrotermes subhyalinus</i>, <i>Macrotermes bellicosus</i>, <i>Ancistrotermes guineensis</i>, <i>Microcerotermes parvus</i> y <i>Amitermes guineensis</i>) además de <i>Coptotermes intermedius</i>, <i>Coptotermes sjostedti</i> y <i>Schedorhinotermes lamanianus</i>.",
+     "src": [
+      "S1746"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -118,6 +193,31 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1158",
+   "citation": "Räsänen, M., Vesala, R., Rönnholm, P., Arppe, L., Manninen, P., Jylhä, M., Rikkinen, J. & Pellikka, P. 2023. Carbon dioxide and methane fluxes from mounds of African fungus-growing termites. Biogeosciences 20: 4029.",
+   "url": "https://doi.org/10.5194/bg-20-4029-2023"
+  },
+  {
+   "id": "S1351",
+   "citation": "Oluoch, M. A., Onyango, B. O. & Bulli, P. 2025. Interactive effects of environment on antimicrobial activity of extracts of the termite Macrotermes subhyalinus (Blattodea: Termitidae). Journal of Insect Science.",
+   "url": "https://doi.org/10.1093/jisesa/ieaf075"
+  },
+  {
+   "id": "S1332",
+   "citation": "Moe, S. R., Glosli, C., Støen, O. G. & Okullo, P. 2026. Ungulate geophagy maintains termite mound habitat heterogeneity and increases internal mound temperature. Scientific Reports.",
+   "url": "https://doi.org/10.1038/s41598-026-57864-w"
+  },
+  {
+   "id": "S1475",
+   "citation": "Ajayi, O. E. & Adedire, C. O. 2007. Nutrient Characteristics of the Subterranean Termite, Macrotermes subhyalinus (Rambur) (Isoptera: Termitidae). Nigerian Journal of Entomology 24.",
+   "url": "https://doi.org/10.36108/nje/7002/42.0150"
+  },
+  {
+   "id": "S1746",
+   "citation": "Akpesse, A. A. M., Diabaté, D., Coulibaly, T., Kouadja, Y. O., Koua, K. H. & Kouassi, K. P. 2022. Termitic Diversity of the Dalhia Fleurs Partial Natural Reserve (Bingerville, Côte d’Ivoire). Journal of Agriculture and Ecology Research International.",
+   "url": "https://doi.org/10.9734/jaeri/2022/v23i6501"
   }
  ],
  "originals": []

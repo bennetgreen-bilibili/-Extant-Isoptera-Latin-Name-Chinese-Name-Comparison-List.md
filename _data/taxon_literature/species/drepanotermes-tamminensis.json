@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "采收活动与蚁丘养分",
@@ -31,6 +31,21 @@
      "text_es": "Según Park et al. (1994), las mediciones en la reserva de Durokoppin, Australia Occidental, en 1991 mostraron que el suelo de los montículos de <i>Drepanotermes tamminensis</i> es más ácido que el suelo exterior al nido, que los nutrientes del suelo del nido representan el 0.3%–21.9% del total de nutrientes por hectárea y que las reservas de nutrientes por hectárea eran mayores en el bosque de Wandoo que en el matorral; por ello los montículos se consideran reservorios de nutrientes significativos cuya liberación depende de la tasa de erosión y de la longevidad del montículo (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "凋落物采集与养分动态模型",
+   "heading_en": "Litter harvesting and nutrient dynamics model",
+   "heading_es": "Modelo de recolección de hojarasca y dinámica de nutrientes",
+   "paragraphs": [
+    {
+     "text": "据摘要，Park 等（1996）构建了一个由地表凋落物动态、蚁丘内凋落物动态及生境养分负荷三个模块组成的计算机模拟模型，用以整合西澳大利亚小麦带塔明镰白蚁（<i>Drepanotermes tamminensis</i>）在不同植被与土壤类型下的凋落物采集及其对土壤养分预算贡献的研究成果。模型输出显示该种在当地养分动态中发挥重要作用，并对未直接测量的蚁丘内白蚁消耗量给出了与同类食性白蚁实测值相符的估算。",
+     "text_en": "According to the abstract of Park et al. (1996), a computer simulation model comprising three modules—litter dynamics on the ground, litter dynamics inside termite mounds, and habitat nutrient loads—integrated field studies on <i>Drepanotermes tamminensis</i> in the Western Australian wheatbelt. Model outputs indicated that this litter-harvesting termite plays an important role in local nutrient dynamics and provided estimates of unmeasured in-mound litter consumption consistent with measurements for termites with similar feeding habits.",
+     "text_es": "Según el resumen de Park et al. (1996), un modelo de simulación informática integrado por tres módulos —dinámica de la hojarasca en el suelo, dinámica dentro de los montículos y carga de nutrientes del hábitat— sintetizó estudios previos sobre <i>Drepanotermes tamminensis</i> en el cinturón triguero de Australia Occidental. Los resultados indicaron que esta especie cumple un papel relevante en la dinámica local de nutrientes y estimaron el consumo de hojarasca dentro de los montículos de forma coherente con otras especies de hábitos similares.",
+     "src": [
+      "S1740"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -48,6 +63,11 @@
    "id": "S0306",
    "citation": "Park, H. C.; Majer, J. D.; Hobbs, R. J. 1994. Influence of vegetation and soil types on the wheatbelt termite, Drepanotermes tamminensis (Hill), in the Western Australian wheatbelt. Ecological Research.",
    "doi": "10.1007/bf02347490"
+  },
+  {
+   "id": "S1740",
+   "citation": "Park, H. C., Orsini, J.-P., Majer, J. D., & Hobbs, R. J. 1996. A model of litter harvesting by the Western Australian wheatbelt termite, Drepanotermes tamminensis (Hill), with particular reference to nutrient dynamics. Ecological Research.",
+   "url": "https://doi.org/10.1007/bf02347821"
   }
  ]
 }

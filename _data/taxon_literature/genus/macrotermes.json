@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "两种同域大白蚁的幼蚁品级",
@@ -231,8 +231,8 @@
     },
     {
      "text": "据园林树木的危害调查，次要危害种类有黄翅大白蚁、海南土白蚁与弯颚散白蚁，另有堆砂白蚁属（Cryptotermes，危害榕树）、树白蚁属、新白蚁属、杆白蚁属与原白蚁属危害园林树木的零星报道。",
-     "text_en": "Citing a survey of damage to garden trees, Cheng and Yang (2014) lists 黄翅大白蚁, 海南土白蚁 and 弯颚散白蚁 as secondary pests, plus scattered records of Cryptotermes (on banyan), 树白蚁属, 新白蚁属, 杆白蚁属 and 原白蚁属 attacking amenity trees.",
-     "text_es": "Citando un estudio de daños en árboles ornamentales, Cheng y Yang (2014) cita a 黄翅大白蚁, 海南土白蚁 y 弯颚散白蚁 como plagas secundarias, además de registros dispersos de Cryptotermes (sobre higuera de Bengala), 树白蚁属, 新白蚁属, 杆白蚁属 y 原白蚁属 atacando árboles ornamentales.",
+     "text_en": "Citing a survey of damage to garden trees, Cheng and Yang (2014) lists <i>Macrotermes barneyi</i>, <i>Odontotermes hainanensis</i> and <i>Reticulitermes curvatus</i> as secondary pests, plus scattered records of Cryptotermes (on banyan), <i>Glyptotermes</i>, <i>Neotermes</i>, <i>Stylotermes</i> and <i>Hodotermopsis</i> attacking amenity trees.",
+     "text_es": "Citando un estudio de daños en árboles ornamentales, Cheng y Yang (2014) cita a <i>Macrotermes barneyi</i>, <i>Odontotermes hainanensis</i> y <i>Reticulitermes curvatus</i> como plagas secundarias, además de registros dispersos de Cryptotermes (sobre higuera de Bengala), <i>Glyptotermes</i>, <i>Neotermes</i>, <i>Stylotermes</i> y <i>Hodotermopsis</i> atacando árboles ornamentales.",
      "src": [
       "S0001"
      ]
@@ -261,6 +261,239 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "化石菌圃比对与分子钟校准",
+   "heading_en": "Comparison with fossil fungus combs and molecular-clock calibration",
+   "heading_es": "Comparación con peines fúngicos fósiles y calibración del reloj molecular",
+   "paragraphs": [
+    {
+     "text": "根据 Roberts 等（2016）研究，坦桑尼亚鲁夸裂谷盆地晚渐新世（约 24.8–24.5 Ma）巢室中保存的原位菌圃化石（<i>Microfavichnus alveolatus</i>）呈层片状向上堆积并具有浓缩粪球结构，其整体形态与现生大白蚁属（<i>Macrotermes</i>）及土白蚁属（<i>Odontotermes</i>）的菌圃相似。在基于 COI、COII 和 ITS2 序列的大白蚁亚科（<i>Macrotermitinae</i>）贝叶斯分子钟校准分析中，该研究依据此前报道的坦桑尼亚莱托利（Laetoli）遗迹化石记录，将大白蚁属（<i>Macrotermes</i>）中 <i>Macrotermes jeanneli</i>（本站未收录该种独立页面）祖先节点的最小年龄限定为 3.4 Ma。",
+     "text_en": "According to Roberts et al. (2016), the in situ fossil fungus combs (<i>Microfavichnus alveolatus</i>) preserved within late Oligocene (~24.8–24.5 Ma) nest chambers from the Rukwa Rift Basin, Tanzania, exhibit upward laminar construction and peloidal mylosphere fabric comparable to fungus combs built by extant <i>Macrotermes</i> and <i>Odontotermes</i>. In their Bayesian relaxed-clock dating of Macrotermitinae using COI, COII, and ITS2 sequences, the authors constrained the ancestor of <i>Macrotermes jeanneli</i> (not represented by a separate species page on this site) to a minimum age of 3.4 Ma based on previously published trace fossils from Laetoli, Tanzania.",
+     "text_es": "Según Roberts et al. (2016), los peines fúngicos fósiles in situ (<i>Microfavichnus alveolatus</i>) conservados en cámaras del Oligoceno tardío (~24,8–24,5 Ma) en la cuenca del rift de Rukwa, Tanzania, muestran una construcción laminar ascendente y una textura de milosferas comparable a los peines producidos por los géneros actuales <i>Macrotermes</i> y <i>Odontotermes</i>. En su datación bayesiana de reloj relajado de Macrotermitinae con secuencias de COI, COII e ITS2, los autores restringieron el ancestro de <i>Macrotermes jeanneli</i> (sin página específica en este sitio) a una edad mínima de 3,4 Ma sobre la base de icnofósiles previamente descritos de Laetoli, Tanzania.",
+     "src": [
+      "S0007"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁丘养分富集特征",
+   "heading_en": "Mound nutrient enrichment",
+   "heading_es": "Enriquecimiento de nutrientes en los montículos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Seymour 等（2014）研究，在津巴布韦养分贫瘠的 miombo 植被区中，大白蚁属（<i>Macrotermes</i>）大型蚁丘相对周边基质土壤富集了除铵、可提取磷、锌和硒之外的全部大量与微量元素，而新生小蚁丘则无显著富集。在 9 种微量元素中，钼、铜、铁、锌、硒和锰 6 种在大型蚁丘中的含量与周边表土显著相关；蚁丘木本植物叶片的氮和磷峰值（分别为 5.7% 与 0.4%）亦高于基质土壤植物（4.3% 与 0.24%）。",
+     "text_en": "According to the abstract of Seymour et al. (2014), in nutrient-poor miombo vegetation in Zimbabwe, large mounds of <i>Macrotermes</i> were enriched in all macro- and micronutrients relative to matrix soils except ammonium, extractable P, Zn, and Se, whereas incipient mounds showed no significant enrichment. Six of nine tested micronutrients (Mo, Cu, Fe, Zn, Se, and Mn) in large mounds correlated with surrounding topsoils. Foliar maxima in mound woody plants reached 5.7% N and 0.4% P (versus 4.3% and 0.24% in matrix species), and mound species contained maxima for 75% of tested micronutrients.",
+     "text_es": "Según el resumen de Seymour et al. (2014), en vegetación miombo pobre en nutrientes de Zimbabue, los montículos grandes de <i>Macrotermes</i> concentraron todos los macro y micronutrientes respecto al suelo matriz salvo amonio, P extraíble, Zn y Se, mientras que los montículos incipientes no mostraron enriquecimiento significativo. Seis de los nueve micronutrientes analizados (Mo, Cu, Fe, Zn, Se y Mn) se correlacionaron con el suelo circundante, y las hojas de plantas leñosas del montículo alcanzaron máximos superiores de N (5,7% frente a 4,3%) y P (0,4% frente a 0,24%).",
+     "src": [
+      "S0998"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁丘对热带干林木本植物功能性状的筛选（据摘要）",
+   "heading_en": "Trait divergence of woody plants on Macrotermes mounds (from abstract)",
+   "heading_es": "Divergencia de rasgos en plantas leñosas asociadas a montículos de Macrotermes (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Cuma Mushagalusa 等（2020）研究，在刚果（金）上加丹加 4 处干热带林地对 3,454 株木本植物（丘上与丘外）及 36 个物种 21 项功能性状的分析显示，22 个物种（31%）强烈偏好大白蚁属（<i>Macrotermes</i>）蚁丘（出现率 >90%），43 个物种（61%）回避蚁丘（<10%）；偏好蚁丘的物种呈更高比叶面积（SLA）与叶片 B、Ca、Fe、K、Mg 含量及更低叶干物质含量（LDMC），体现了更快的资源获取策略。",
+     "text_en": "According to the abstract of Cuma Mushagalusa et al. (2020), across 3,454 woody stems in four dry tropical woodlands of Upper Katanga (DR Congo), 22 species (31%) showed strong positive affinity (>90% occurrence) for <i>Macrotermes</i> mounds and 43 (61%) showed strong negative affinity (<10%); mound-affiliated species displayed higher SLA and foliar B, Ca, Fe, K, and Mg with lower LDMC and leaf thickness, reflecting faster resource capture.",
+     "text_es": "Según el resumen de Cuma Mushagalusa et al. (2020), en 3.454 tallos leñosos de cuatro bosques secos de Alto Katanga (RD Congo), 22 especies (31%) mostraron fuerte afinidad positiva (>90%) por montículos de <i>Macrotermes</i> y 43 (61%) afinidad negativa (<10%), presentando las primeras mayor área foliar específica (SLA) y nutrientes foliares (B, Ca, Fe, K, Mg) y menor contenido de materia seca foliar (LDMC).",
+     "src": [
+      "S1117"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "稀树草原蚁丘上的木材分解速率加速效应（据摘要）",
+   "heading_en": "Accelerated wood decomposition on savanna mounds (from abstract)",
+   "heading_es": "Descomposición acelerada de la madera en montículos de sabana (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Acanakwo 等（2019）研究，在乌干达姆布罗湖国家公园对 8 种常见木本植物木材进行的 12 个月分解试验显示，大白蚁属（<i>Macrotermes</i>）活跃蚁丘上的木材失重率（25.9 ± 1.5%）与非活跃蚁丘（19.7 ± 1.2%）均显著高于丘间空地（12.6 ± 0.8%），且未用网袋阻隔大型食腐动物的样本失重率达阻隔处理的 4 倍。",
+     "text_en": "According to the abstract of Acanakwo et al. (2019), a 12-month wood decomposition experiment across eight woody species in Lake Mburo National Park, Uganda, showed markedly higher mass loss on active (25.9 ± 1.5%) and inactive (19.7 ± 1.2%) <i>Macrotermes</i> mounds than off-mound (12.6 ± 0.8%), with unprotected wood losing four times more mass than mesh-excluded wood on mound sites.",
+     "text_es": "Según el resumen de Acanakwo et al. (2019), un experimento de descomposición de madera durante 12 meses en ocho especies leñosas en Uganda mostró pérdidas de masa notablemente mayores en montículos activos (25,9 ± 1,5%) e inactivos (19,7 ± 1,2%) de <i>Macrotermes</i> que fuera de ellos (12,6 ± 0,8%), con una pérdida cuatro veces superior cuando se permitió el acceso a macrodetritívoros.",
+     "src": [
+      "S1148"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "线粒体基因组测序与白蚁系统发育",
+   "heading_en": "Mitogenome sequencing and termite phylogeny",
+   "heading_es": "Secuenciación de mitogenomas y filogenia de termitas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wang 等（2024）研究，通过二代测序测定了大白蚁属（<i>Macrotermes</i>）1 种白蚁的完整线粒体基因组并首次预测白蚁 rRNA 二级结构，结合 321 条已发表白蚁线粒体基因组与 8 条蜚蠊外群开展系统发育分析。结果支持白蚁领科（Termitoidae）单系性、澳白蚁科（Mastotermitidae）为其余各科姐妹群，以及新等翅类（Neoisoptera）单系性；文中亦指出广义鼻白蚁科（Rhinotermitidae）为非单系群（注：该研究沿用广义鼻白蚁科与锯白蚁科 <i>Serritermitidae</i> 框架）。",
+     "text_en": "According to the abstract of Wang et al. (2024), the complete mitogenome of a <i>Macrotermes</i> species was sequenced alongside the first prediction of termite rRNA secondary structures, and analyzed with 321 published termite mitogenomes and eight cockroach outgroups. Results strongly supported Termitoidae monophyly, Mastotermitidae as sister to all other families, the clade comprising Hodotermitidae, Stolotermitidae, and Archotermopsidae, Neoisoptera monophyly, and non-monophyly of Rhinotermitidae sensu lato (with Serritermitidae nested near Psammotermitinae).",
+     "text_es": "Según el resumen de Wang et al. (2024), se secuenció el mitogenoma completo de una especie de <i>Macrotermes</i> y se predijo por primera vez la estructura secundaria del rRNA de termitas, analizándolo junto con 321 mitogenomas de termitas y ocho de cucarachas. Se respaldó la monofilia de Termitoidae, Mastotermitidae como grupo hermano del resto, Neoisoptera y la no monofilia de Rhinotermitidae sensu lato.",
+     "src": [
+      "S1179"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "纳米比亚大白蚁属的隐蔽遗传多样性",
+   "heading_en": "Cryptic genetic diversity of Macrotermes in Namibia",
+   "heading_es": "Diversidad genética críptica de Macrotermes en Namibia",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Gergonne 等（2025）研究，结合新遗传数据与 1964–1967 年南部非洲等翅目调查历史记录重新评估纳米比亚大白蚁属（<i>Macrotermes</i>）多样性发现 4 个遗传群（G07、G18、G19、G21），数量虽与历史名录（纳塔尔大白蚁（<i>Macrotermes natalensis</i>）、米夏埃尔森大白蚁（<i>Macrotermes michaelseni</i>）、明翼大白蚁（<i>Macrotermes vitrialatus</i>）和近明大白蚁（<i>Macrotermes subhyalinus</i>））相符，但分子界定表明仅 G07 对应纳塔尔大白蚁（<i>Macrotermes natalensis</i>），其余 3 群均为此前未识别的新谱系；此外，明翼大白蚁（<i>Macrotermes vitrialatus</i>）与近明大白蚁（<i>Macrotermes subhyalinus</i>）可能正在减少。",
+     "text_en": "According to the abstract of Gergonne et al. (2025), revisiting Namibian <i>Macrotermes</i> diversity after six decades identified four genetic groups (G07, G18, G19, G21), matching the count of four historically recorded species (<i>Macrotermes natalensis</i>, <i>Macrotermes michaelseni</i>, <i>Macrotermes vitrialatus</i>, and <i>Macrotermes subhyalinus</i>). However, DNA-based species delimitation showed only G07 corresponds to nominal <i>Macrotermes natalensis</i>, while the other three represent novel lineages; the two rarest species, <i>Macrotermes vitrialatus</i> and <i>Macrotermes subhyalinus</i>, may be declining.",
+     "text_es": "Según el resumen de Gergonne et al. (2025), la revisión genética de <i>Macrotermes</i> en Namibia tras seis décadas identificó cuatro grupos (G07, G18, G19 y G21), igual al número histórico (<i>Macrotermes natalensis</i>, <i>Macrotermes michaelseni</i>, <i>Macrotermes vitrialatus</i> y <i>Macrotermes subhyalinus</i>). Sin embargo, solo G07 correspondió a <i>Macrotermes natalensis</i> y los otros tres representan linajes nuevos; las dos especies más raras podrían estar en declive.",
+     "src": [
+      "S1217"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菌圃伴生炭角菌与菌核诱导",
+   "heading_en": "Comb-associated Xylaria and sclerotium induction",
+   "heading_es": "Xylaria asociada a cámaras fúngicas e inducción de esclerocios",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Yang 等（2026）研究，通过培养成熟的大白蚁属（<i>Macrotermes</i>）菌圃可诱导菌圃伴生真菌 <i>Xylaria minima</i> 形成小型菌核，该真菌在菌圃浸提液琼脂（CLA）上较 PDA、水琼脂及燕麦培养基生长更快且更易形成菌核；与菌丝体相比，菌核富含粗多糖、生物碱、萜类以及 L-谷氨酸和 γ-氨基丁酸（GABA）。",
+     "text_en": "According to the abstract of Yang et al. (2026), incubating mature <i>Macrotermes</i> fungus combs induced small sclerotium formation in the comb-associated fungus <i>Xylaria minima</i>; growth was faster and sclerotia developed more readily on comb leachate agar (CLA) than on potato dextrose agar, water agar, or oat-based media, and sclerotia were enriched in crude polysaccharides, alkaloids, terpenoids, L-glutamic acid, and γ-aminobutyric acid (GABA) compared with mycelia.",
+     "text_es": "Según el resumen de Yang et al. (2026), la incubación de cámaras fúngicas maduras de <i>Macrotermes</i> indujo la formación de pequeños esclerocios en el hongo asociado <i>Xylaria minima</i>; el crecimiento fue más rápido y los esclerocios se formaron con mayor facilidad en agar de lixiviado de cámara (CLA) que en agar de papa y dextrosa, agar agua o medios de avena, y los esclerocios resultaron enriquecidos en polisacáridos crudos, alcaloides, terpenoides, ácido L-glutámico y ácido γ-aminobutírico (GABA) en comparación con el micelio.",
+     "src": [
+      "S1238"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分化时间格局与蚁丘结构调控真菌温度需求",
+   "heading_en": "Divergence times and mound thermoregulation of fungal symbionts",
+   "heading_es": "Tiempos de divergencia y termorregulación de hongos simbiontes",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Brandl 等（2007）研究，基于线粒体 COII 与 COI 贝叶斯定年分析，大白蚁属（<i>Macrotermes</i>）至少包含 6 个远缘演化支，东洋区支系可追溯至早第三纪，非洲许多种形成事件发生在更新世之前的 600–2,300 万年前，提示非洲稀树草原适应性支系在中新世随半干旱生态系统扩张而辐射。",
+     "text_en": "According to the abstract of Brandl et al. (2007), Bayesian dating using mitochondrial COII and COI sequences showed that <i>Macrotermes</i> comprises at least six distantly related clades. Oriental clades date back to the early Tertiary, while many African speciation events occurred 6–23 Ma prior to the Pleistocene, suggesting radiation with the spread of Miocene semi-arid ecosystems.",
+     "text_es": "Según el resumen de Brandl et al. (2007), la datación bayesiana (COII/COI) mostró al menos seis clados distantes en <i>Macrotermes</i>: los orientales se remontan al Terciario temprano y numerosos eventos africanos ocurrieron hace 6–23 Ma, acompañando la expansión miocena de ecosistemas semiáridos.",
+     "src": [
+      "S1509"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Vesala 等（2019）研究，在肯尼亚南部察沃生态系统中测量 164 个大白蚁属（<i>Macrotermes</i>）蚁丘并测序鉴定 3 种共生鸡枞菌属（<i>Termitomyces</i>）真菌发现：具开放通风系统的大型蚁丘内部较凉爽，而封闭通风或小型开放蚁丘温度持续较高，且其中一种嗜热真菌仅局限于“高温巢”。这表明白蚁可通过调整蚁丘结构满足不同共生菌的温度需求，但同时面临保温与气体交换之间的权衡。",
+     "text_en": "According to the abstract of Vesala et al. (2019), measuring 164 <i>Macrotermes</i> mounds and sequencing three cultivated <i>Termitomyces</i> symbionts in Kenya's Tsavo Ecosystem showed that large open-ventilated mounds remained cooler whereas closed or small open mounds were consistently warmer; one thermophilic fungus was confined to 'hot nests', revealing a trade-off between thermal requirements and adequate gas exchange.",
+     "text_es": "Según el resumen de Vesala et al. (2019), el estudio de 164 montículos de <i>Macrotermes</i> y tres hongos <i>Termitomyces</i> en Kenia reveló temperaturas más frescas en montículos grandes abiertos y más cálidas en montículos cerrados o pequeños, restringiéndose una especie termófila a «nidos calientes» en equilibrio con el intercambio gaseoso.",
+     "src": [
+      "S1512"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "植物源提取物的室内毒杀活性",
+   "heading_en": "Botanical extract efficacy against Macrotermes workers",
+   "heading_es": "Eficacia de extractos botánicos contra obreras de Macrotermes",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Addisu 等（2014）研究，针对埃塞俄比亚危害严重的大白蚁属（<i>Macrotermes</i>）工蚁点滴测试 5 种植物提取物（10%–35% w/v）显示，35% 麻疯树（<i>Jatropha curcas</i>）提取物致死中时最短（LT₅₀ = 8.36 h），20%–35% 浓度暴露 72 小时可致 100% 死亡。",
+     "text_en": "According to the abstract of Addisu et al. (2014), topical bioassays of five botanical extracts (10–35% w/v) against <i>Macrotermes</i> spp. workers from Ethiopia showed that 35% <i>Jatropha curcas</i> extract achieved the shortest LT₅₀ (8.36 h), causing 100% mortality at 20–35% concentrations within 72 h.",
+     "text_es": "Según el resumen de Addisu et al. (2014), los bioensayos tópicos de cinco extractos botánicos (10–35% p/v) contra obreras de <i>Macrotermes</i> spp. en Etiopía mostraron que el extracto de <i>Jatropha curcas</i> al 35% tuvo el menor TL₅₀ (8.36 h), alcanzando el 100% de mortalidad a los 72 h entre el 20% y 35%.",
+     "src": [
+      "S1603"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "埃塞俄比亚蚁丘密度与物种名录",
+   "heading_en": "Mound density and species survey in Ethiopia",
+   "heading_es": "Densidad de montículos e inventario en Etiopía",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Daniel（2018）研究，在埃塞俄比亚西部、中部与南部 100×100 m 样地调查中，南部蚁丘密度（16.7±1.53 座）与平均高度（2.9±1.69 m）显著高于西部（5.3±4.16 座，高 0.3±0.24 m）。结合外部蚁丘形态共记录 7 种大白蚁属（<i>Macrotermes</i>）物种，除已知的优势大白蚁（<i>Macrotermes herus</i>）和近明大白蚁（<i>Macrotermes subhyalinus</i>）外，其余 4 个具名种（如纳塔尔大白蚁 <i>Macrotermes natalensis</i>、米夏埃尔森大白蚁 <i>Macrotermes michaelseni</i> 等）均被作者报为埃塞俄比亚首次记录。",
+     "text_en": "According to the abstract of Daniel (2018), surveys of 100×100 m plots in western, central, and southern Ethiopia showed significantly greater mound density (16.7 ± 1.53 mounds) and height (2.9 ± 1.69 m) in the south than the west (5.3 ± 4.16 mounds; 0.3 ± 0.24 m). Seven <i>Macrotermes</i> morphospecies/species were recorded, adding <i>Macrotermes natalensis</i>, <i>Macrotermes michaelseni</i>, <i>Macrotermes jeanneli</i>, and <i>Macrotermes falciger</i> as first records for Ethiopia alongside previously known <i>Macrotermes herus</i> and <i>Macrotermes subhyalinus</i>.",
+     "text_es": "Según el resumen de Daniel (2018), los muestreos en parcelas de 100×100 m en Etiopía revelaron mayor densidad y altura de montículos en el sur (16,7 ± 1,53 montículos; 2,9 ± 1,69 m) que en el oeste (5,3 ± 4,16; 0,3 ± 0,24 m). Se registraron siete especies/morfoespecies de <i>Macrotermes</i>, ampliando la lista previa de <i>Macrotermes herus</i> y <i>Macrotermes subhyalinus</i>.",
+     "src": [
+      "S1651"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "东洋界菌圃培养白蚁早期综述与筑巢特征",
+   "heading_en": "Early Oriental-region review and nesting habits",
+   "heading_es": "Revisión temprana de la región oriental y hábitos de nidificación",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thakur（1983）研究（当时单列大白蚁科 Macrotermitidae，现置白蚁科 Termitidae 大白蚁亚科 Macrotermitinae），该菌圃培养类群当时统计包含 12 属 304 个种及亚种（分布于埃塞俄比亚界、马达加斯加界与东洋界）；小白蚁属（<i>Microtermes</i>）多营分散地下巢，而大白蚁属（<i>Macrotermes</i>）、土白蚁属（<i>Odontotermes</i>）与地白蚁属（<i>Hypotermes</i>）许多物种营集中地下巢或筑大型蚁丘，在适宜条件下蚁丘可高逾 6 m、基径约 12 m。",
+     "text_en": "According to the abstract of Thakur (1983) (then treating Macrotermitidae as a separate family, now subfamily Macrotermitinae within Termitidae), the fungus-growing group then comprised 12 genera and 304 species and subspecies across Ethiopian, Malagasy, and Oriental regions; <i>Microtermes</i> mostly built diffuse subterranean nests, whereas many species of <i>Macrotermes</i>, <i>Odontotermes</i>, and <i>Hypotermes</i> formed concentrated underground nests or large earth mounds exceeding 6 m height and ~12 m basal diameter under optimal conditions.",
+     "text_es": "Según el resumen de Thakur (1983) (que trataba Macrotermitidae como familia separada, hoy subfamilia Macrotermitinae en Termitidae), este grupo cultivador de hongos comprendía entonces 12 géneros y 304 especies y subespecies en las regiones etiópica, malgache y oriental; <i>Microtermes</i> construía principalmente nidos subterráneos difusos, mientras muchas especies de <i>Macrotermes</i>, <i>Odontotermes</i> e <i>Hypotermes</i> formaban nidos concentrados o grandes montículos que podían superar 6 m de altura y ~12 m de diámetro basal.",
+     "src": [
+      "S1757"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肯尼亚 Macrotermes jeanneli 巢群调查（据摘要）",
+   "heading_en": "Nest population study of Macrotermes jeanneli in Kenya (from abstract)",
+   "heading_es": "Estudio poblacional de nidos de Macrotermes jeanneli en Kenia (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Darlington、Zimmerman 与 Wandiga（1992）研究，作者在肯尼亚估算了 7 个不同大小的大白蚁属（<i>Macrotermes</i>）种类 <i>Macrotermes jeanneli</i> 蚁巢的种群规模，检验了品级与龄期组成及其与蚁丘尺寸的关系，并连续 4 年追踪不同规模蚁巢的存活情况。（注：原摘要极简短，未给出具体数量与存活率。）",
+     "text_en": "According to the abstract of Darlington, Zimmerman, and Wandiga (1992), population estimates were carried out for seven differently sized nests of <i>Macrotermes jeanneli</i> in Kenya, examining caste and instar composition in relation to mound dimensions and tracking nest survival over four years. (The brief abstract omits numerical estimates.)",
+     "text_es": "Según el resumen de Darlington, Zimmerman y Wandiga (1992), se estimaron las poblaciones de siete nidos de distinto tamaño de <i>Macrotermes jeanneli</i> en Kenia, analizando la composición de castas e estadios respecto a las dimensiones del montículo y siguiendo la supervivencia durante cuatro años. (El breve resumen omite valores numéricos.)",
+     "src": [
+      "S1905"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "有翅成虫形态概述",
+   "heading_en": "Overview of alate morphology",
+   "heading_es": "Resumen morfológico de los alados",
+   "paragraphs": [
+    {
+     "text": "据摘要，Robinson（2009）概述了有翅成虫的体型跨度与头部形态：大型大白蚁属（<i>Macrotermes</i>）体长 19–20 mm、翅展约 90 mm，而小型非锥白蚁属（<i>Afrosubulitermes</i>）体长仅 4–5 mm、翅展 9–10 mm。在广义鼻白蚁科（Rhinotermitidae）与白蚁科（Termitidae）中，额区中央通常在眼后缘后方具额腺外口即囟；除原白蚁类与草白蚁科（Hodotermitidae）外各科均具单眼，触角长而呈念珠状、具 15–32 节。",
+     "text_en": "According to the abstract of Robinson (2009), winged termites span in size from large <i>Macrotermes</i> (body length 19–20 mm, wingspan ~90 mm) to small <i>Afrosubulitermes</i> (body length 4–5 mm, wingspan 9–10 mm). In Rhinotermitidae sensu lato and Termitidae, a small median frontal pore (fontanelle) opens behind the posterior margin of the eyes as the external opening of the frontal gland; ocelli occur near the upper border of the compound eyes in all families except Termopsidae and Hodotermitidae, and antennae comprise 15–32 beadlike segments.",
+     "text_es": "Según el resumen de Robinson (2009), el tamaño de los alados varía desde grandes <i>Macrotermes</i> (19–20 mm de longitud corporal y ~90 mm de envergadura alar) hasta pequeños <i>Afrosubulitermes</i> (4–5 mm y 9–10 mm, respectivamente). En Rhinotermitidae sensu lato y Termitidae existe una fontanela media tras el margen posterior de los ojos que corresponde a la abertura de la glándula frontal; todas las familias salvo Termopsidae y Hodotermitidae poseen ocelos, y las antenas cuentan con 15–32 segmentos moniliformes.",
+     "src": [
+      "S1875"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "刚果基桑加尼植物园蚁丘多样性",
+   "heading_en": "Mound diversity in Kisangani Botanical Garden, DR Congo",
+   "heading_es": "Diversidad de montículos en el Jardín Botánico de Kisangani, RD Congo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lionge 等（2025）研究，2022 年 6–9 月在刚果（金）基桑加尼大学植物园 4 个样方共调查 78 座蚁丘（55 座活跃、23 座废弃），鉴定出白蚁科（<i>Termitidae</i>，6 属）和鼻白蚁科（<i>Rhinotermitidae</i>，1 属）；其中大白蚁属（<i>Macrotermes</i>）和前奇白蚁属（<i>Promirotermes</i>）蚁丘土壤呈微酸性（pH 6.5），鼻白蚁属（<i>Rhinotermes</i>）、方白蚁属（<i>Cubitermes</i>）和 <i>Malaysiocapritermes</i> 亦依附树基建巢，且后者蚁丘土壤 pH 为 7.1。",
+     "text_en": "According to the abstract of Lionge et al. (2025), surveys across four quadrats in the Stanislas Lisowski Botanical Garden of the University of Kisangani (DR Congo) between June and September 2022 recorded 78 termite mounds (55 active, 23 extinct) belonging to <i>Termitidae</i> (six genera) and <i>Rhinotermitidae</i> (one genus); <i>Macrotermes</i> and <i>Promirotermes</i> mounds had slightly acidic soil (pH 6.5), <i>Malaysiocapritermes</i> mounds had pH 7.1, and five genera (including <i>Rhinotermes</i> and <i>Cubitermes</i>) built nests attached to eight tree species.",
+     "text_es": "Según el resumen de Lionge et al. (2025), los muestreos realizados entre junio y septiembre de 2022 en cuatro cuadrantes del Jardín Botánico Stanislas Lisowski de la Universidad de Kisangani (RD Congo) registraron 78 termiteros (55 activos, 23 inactivos) de <i>Termitidae</i> (seis géneros) y <i>Rhinotermitidae</i> (un género); los suelos de <i>Macrotermes</i> y <i>Promirotermes</i> presentaron pH 6,5, los de <i>Malaysiocapritermes</i> pH 7,1, y cinco géneros (incluidos <i>Rhinotermes</i> y <i>Cubitermes</i>) adosaron sus nidos a la base de ocho especies arbóreas.",
+     "src": [
+      "S1850"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "尼日利亚贝努埃州经济林木危害",
+   "heading_en": "Damage to economic trees in Benue State, Nigeria",
+   "heading_es": "Daños a árboles económicos en Benue, Nigeria",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Avar-Tsue 等（2025）研究，在尼日利亚贝努埃州 4 个地方政府区 120 个果园检查 2,458 株经济树木，发现 572 株（23.7%）受白蚁侵害，其中腰果树受害率最高（37.1%）；危害优势属为大白蚁属（<i>Macrotermes</i>），主要物种包括勇猛大白蚁（<i>Macrotermes bellicosus</i>）与马六甲大白蚁（<i>Macrotermes malaccensis</i>）。",
+     "text_en": "According to the abstract of Avar-Tsue et al. (2025), inspection of 2,458 economic trees across 120 orchards in Benue State, Nigeria, found 572 (23.7%) infested by termites, highest in cashew trees (37.1%), with <i>Macrotermes</i> (<i>Macrotermes bellicosus</i> and <i>Macrotermes malaccensis</i>) predominating.",
+     "text_es": "Según el resumen de Avar-Tsue et al. (2025), entre 2.458 árboles inspeccionados en 120 huertos del estado de Benue (Nigeria), 572 (23,7 %) mostraron infestación (37,1 % en marañón), predominando <i>Macrotermes bellicosus</i> y <i>Macrotermes malaccensis</i>.",
+     "src": [
+      "S1961"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -282,6 +515,86 @@
    "id": "S0747",
    "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
    "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
+  },
+  {
+   "id": "S0007",
+   "citation": "Roberts, E. M.; Todd, C. N.; Aanen, D. K.; Nobre, T.; Hilbert-Wolf, H. L.; O’Connor, P. M.; Tapanila, L.; Mtelela, C.; Stevens, N. J. 2016. Oligocene termite nests with in situ fungus gardens from the Rukwa Rift Basin, Tanzania, support a Paleogene African origin for insect agriculture. PLoS ONE 11(6): e0156847.",
+   "url": "https://doi.org/10.1371/journal.pone.0156847"
+  },
+  {
+   "id": "S0998",
+   "citation": "Seymour, C. L., Milewski, A. V., Mills, A. J., Joseph, G. S., Cumming, G. S., Cumming, D. H. M. & Mahlangu, Z. 2014. Do the large termite mounds of Macrotermes concentrate micronutrients in addition to macronutrients in nutrient-poor African savannas? Soil Biology and Biochemistry.",
+   "url": "https://doi.org/10.1016/j.soilbio.2013.09.022"
+  },
+  {
+   "id": "S1117",
+   "citation": "Cuma Mushagalusa, F., Bauman, D., Ngoy Shutcha, M. & Meerts, P. 2020. Trait divergence of woody species in relation to affinity for termite mounds in Upper Katanga (DR Congo). Journal of Vegetation Science.",
+   "url": "https://doi.org/10.1111/jvs.12827"
+  },
+  {
+   "id": "S1148",
+   "citation": "Acanakwo, E. F., Sheil, D. & Moe, S. R. 2019. Wood decomposition is more rapid on than off termite mounds in an African savanna. Ecosphere.",
+   "url": "https://doi.org/10.1002/ecs2.2554"
+  },
+  {
+   "id": "S1179",
+   "citation": "Wang, M., Song, N., Guo, S., & Yin, X. 2024. A comprehensive sampling of mitogenomes shows the utility to infer phylogeny of termites (Blattodea: Termitoidae). Journal of Insect Science.",
+   "url": "https://doi.org/10.1093/jisesa/ieae029"
+  },
+  {
+   "id": "S1217",
+   "citation": "Gergonne, D., Basson, K. T., Rajaruthnam, S., Périquet, S. & van Asch, B. 2025. Historical and present-day records on African termites: revisiting the diversity and distribution of Macrotermes in Namibia after six decades. Insectes Sociaux.",
+   "url": "https://link.springer.com/content/pdf/10.1007/s00040-025-01042-0.pdf"
+  },
+  {
+   "id": "S1238",
+   "citation": "Yang, E.-F., Stadler, M., Möllerke, A., Samarakoon, M., Chiu, C.-I, Dai, D.-Q., Promputtha, I. & Yu, F.-Q. 2026. Cultivation and preliminary chemical analyses of the sclerotium-forming, termite fungus garden-associated Xylaria minima. MycoKeys 139.",
+   "url": "https://doi.org/10.3897/mycokeys.139.206447"
+  },
+  {
+   "id": "S1509",
+   "citation": "Brandl, R., Hyodo, F., von Korff-Schmising, M., Maekawa, K., Miura, T., Takematsu, Y., Matsumoto, T. & Abe, T. 2007. Divergence times in the termite genus Macrotermes (Isoptera: Termitidae). Molecular Phylogenetics and Evolution.",
+   "url": "https://doi.org/10.1016/j.ympev.2007.07.007"
+  },
+  {
+   "id": "S1512",
+   "citation": "Vesala, R., Harjuntausta, A., Hakkarainen, A., Rönnholm, P., Pellikka, P. & Rikkinen, J. 2019. Termite mound architecture regulates nest temperature and correlates with species identities of symbiotic fungi. PeerJ, 7: e6237.",
+   "url": "https://doi.org/10.7717/peerj.6237"
+  },
+  {
+   "id": "S1603",
+   "citation": "Addisu, S., Mohamed, D. S. & Waktole, S. 2014. Efficacy of Botanical Extracts against Termites, Macrotermes spp., (Isoptera: Termitidae) under Laboratory Conditions. International Journal of Agricultural Research.",
+   "url": "https://doi.org/10.3923/ijar.2014.60.73"
+  },
+  {
+   "id": "S1651",
+   "citation": "Daniel, G. D. 2018. Faunal survey of the termites of the genus Macrotermes (Isoptera: Termitidae) of Ethiopia. Journal of Entomology and Nematology.",
+   "url": "https://doi.org/10.5897/jen2018.0216"
+  },
+  {
+   "id": "S1757",
+   "citation": "Thakur, M. L. 1983. A review of the family Macrotermitidae (Isoptera) from the Oriental Region. Oriental Insects.",
+   "url": "https://doi.org/10.1080/00305316.1983.10433691"
+  },
+  {
+   "id": "S1905",
+   "citation": "Darlington, J. P. E. C., Zimmerman, P. R. & Wandiga, S. O. 1992. Populations in nests of the termite Macrotermes jeanneli in Kenya. Journal of Tropical Ecology.",
+   "url": "https://doi.org/10.1017/s0266467400006118"
+  },
+  {
+   "id": "S1875",
+   "citation": "Robinson, W. H. 2009. Isoptera. Cambridge University Press eBooks.",
+   "url": "https://doi.org/10.1017/cbo9780511542718.011"
+  },
+  {
+   "id": "S1850",
+   "citation": "Lionge, M. D., Choula, F., Mubenga, O., Kasaka, L., Alebadwa, S. & Heumou, C. R. 2025. Diversité et activités des termites terricoles dans le jardin botanique Stanislas Lisowski de la Faculté des Sciences de l’Université de Kisangani, République Démocratique du Congo. European Scientific Journal 21(30): 175.",
+   "url": "https://doi.org/10.19044/esj.2025.v21n30p175"
+  },
+  {
+   "id": "S1961",
+   "citation": "Avar-Tsue, S., Ahule, B., & Omudu, E. 2025. Termite damage to economic trees in Benue State, Nigeria: termite diversity and nature of attacks, economic cost of control and plantation owners' knowledge and perception. American Journal of Entomology 9(4).",
+   "url": "https://doi.org/10.11648/j.aje.20250904.13"
   }
  ],
  "originals": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "额腺的分布与超微结构",
@@ -61,6 +61,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道鞭毛虫 Cthulhu macrofasciculumque 的系统发育归类",
+   "heading_en": "Phylogenetic placement of its gut flagellate Cthulhu macrofasciculumque",
+   "heading_es": "Ubicación filogenética de su flagelado intestinal Cthulhu macrofasciculumque",
+   "paragraphs": [
+    {
+     "text": "根据 Radek 等（2023）研究（该研究当时将简单原鼻白蚁（<i>Prorhinotermes simplex</i>）置于广义鼻白蚁科 <i>Rhinotermitidae</i>，本站现按 2024 年修订置于沙白蚁科 <i>Psammotermitidae</i>），简单原鼻白蚁（<i>Prorhinotermes simplex</i>）体内的 <i>Cthulhu macrofasciculumque</i> 在 Honigbergiellida 的 SSU rRNA 系统发育树上与穿山甲杆白蚁（<i>Stylotermes halumicus</i>）的两个系统型、细瘦异白蚁（<i>Heterotermes tenuis</i>）的 <i>Cthulhu</i> 成员以及眼显舌白蚁（<i>Glossotermes oculatus</i>）和锯齿白蚁（<i>Serritermes serrifer</i>）的类 <i>Hexamastix</i> 鞭毛虫共同构成一个高支持度支系（序列差异 <10%）。",
+     "text_en": "According to Radek et al. (2023) (who placed <i>Prorhinotermes simplex</i> in Rhinotermitidae sensu lato; this site now places it in Psammotermitidae following the 2024 revision), <i>Cthulhu macrofasciculumque</i> from <i>Prorhinotermes simplex</i> forms a strongly supported clade (<10% sequence divergence) in Honigbergiellida together with two phylotypes from <i>Stylotermes halumicus</i>, a <i>Cthulhu</i> flagellate from <i>Heterotermes tenuis</i>, and unclassified <i>Hexamastix</i>-like flagellates from <i>Glossotermes oculatus</i> and <i>Serritermes serrifer</i>.",
+     "text_es": "Según Radek et al. (2023) (quienes situaron a <i>Prorhinotermes simplex</i> en Rhinotermitidae sensu lato; este sitio la ubica actualmente en Psammotermitidae tras la revisión de 2024), <i>Cthulhu macrofasciculumque</i> de <i>Prorhinotermes simplex</i> forma un clado fuertemente respaldado (<10 % de divergencia) en Honigbergiellida junto con dos filotipos de <i>Stylotermes halumicus</i>, un flagelado <i>Cthulhu</i> de <i>Heterotermes tenuis</i> y flagelados similares a <i>Hexamastix</i> sin clasificar de <i>Glossotermes oculatus</i> y <i>Serritermes serrifer</i>.",
+     "src": [
+      "S0320"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "功能性繁殖蚁的蛋白类分泌物",
+   "heading_en": "Proteinaceous secretions of functional reproductives",
+   "heading_es": "Secreciones proteicas de reproductores funcionales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Hanus 等（2010）研究，在简单原鼻白蚁（<i>Prorhinotermes simplex</i>）、<i>Reticulitermes santonensis</i> 与黄颈木白蚁（<i>Kalotermes flavicollis</i>）中，首次报道了功能性繁殖蚁分泌极性蛋白类化合物：其水洗液含有性别特异性蛋白类物质，而在非繁殖阶段几乎缺失，且其存在与繁殖蚁的龄期及繁殖状态明显相关。",
+     "text_en": "According to the abstract of Hanus et al. (2010), polar proteinaceous secretions produced by functional reproductives were reported for the first time in <i>Prorhinotermes simplex</i>, <i>Reticulitermes santonensis</i>, and <i>Kalotermes flavicollis</i>. Aqueous washes of functional reproductives contained sex-specific proteinaceous compounds virtually absent in non-reproducing stages, clearly correlated with reproductive age and status.",
+     "text_es": "Según el resumen de Hanus et al. (2010), se documentaron por primera vez secreciones polares de origen proteico en reproductores funcionales de <i>Prorhinotermes simplex</i>, <i>Reticulitermes santonensis</i> y <i>Kalotermes flavicollis</i>. Los lavados acuosos presentaron compuestos proteicos específicos del sexo casi ausentes en estadios no reproductores, claramente correlacionados con la edad y el estado reproductivo.",
+     "src": [
+      "S1009"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新大陆分布范围与生境特征",
+   "heading_en": "New World distribution and coastal habitat",
+   "heading_es": "Distribución en el Nuevo Mundo y hábitat costero",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Scheffrahn 等（2004）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将原鼻白蚁属移入沙白蚁科 Psammotermitidae），原鼻白蚁属（<i>Prorhinotermes</i>）约含 20 种且以东南亚多样性最高，新大陆分布 3 种；其中简单原鼻白蚁（<i>Prorhinotermes simplex</i>）仅见于佛罗里达东南部、古巴西部、牙买加与波多黎各，该属物种通常栖息于沿海生境或岛屿上。",
+     "text_en": "According to the abstract of Scheffrahn et al. (2004) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Prorhinotermes</i> to Psammotermitidae), the tropical genus <i>Prorhinotermes</i> comprises ~20 species (most diverse in Southeast Asia) with three in the New World; <i>Prorhinotermes simplex</i> is endemic to southeastern Florida, western Cuba, Jamaica, and Puerto Rico, typically inhabiting coastal habitats and islands.",
+     "text_es": "Según el resumen de Scheffrahn et al. (2004) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Prorhinotermes</i> a Psammotermitidae en 2024), el género tropical <i>Prorhinotermes</i> incluye unas 20 especies (mayor diversidad en el sudeste asiático) con tres en el Nuevo Mundo; <i>Prorhinotermes simplex</i> es endémica del sureste de Florida, oeste de Cuba, Jamaica y Puerto Rico, viviendo habitualmente en hábitats costeros e islas.",
+     "src": [
+      "S1755"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -72,6 +117,21 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0320",
+   "citation": "Radek, R.; Platt, K.; Öztas, D.; Šobotník, J.; Sillam-Dussès, D.; Hanus, R.; Brune, A. 2023. New insights into the coevolutionary history of termites and their gut flagellates: Description of Retractinympha glossotermitis gen. nov. sp. nov. (Retractinymphidae fam. nov.). Frontiers in Ecology and Evolution 11: 1111484.",
+   "url": "https://doi.org/10.3389/fevo.2023.1111484"
+  },
+  {
+   "id": "S1009",
+   "citation": "Hanus, R., Vrkoslav, V., Hrdý, I., Cvačka, J. & Šobotník, J. 2010. Beyond cuticular hydrocarbons: evidence of proteinaceous secretion specific to termite kings and queens. Proceedings of the Royal Society B: Biological Sciences.",
+   "url": "https://doi.org/10.1098/rspb.2009.1857"
+  },
+  {
+   "id": "S1755",
+   "citation": "Scheffrahn, R. H., Su, N.-Y., Cabrera, B. J. & Kern, W. Jr. 2004. Cuban Subterranean Termite (proposed), Florida Dampwood Termite (old unofficial name), Prorhinotermes simplex (Hagen) (Insecta: Isoptera: Rhinotermitidae). EDIS.",
+   "url": "https://doi.org/10.32473/edis-in558-2003"
   }
  ],
  "originals": [

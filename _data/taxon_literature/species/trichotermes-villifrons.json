@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与生境",
+   "heading_en": "Original description and habitat",
+   "heading_es": "Descripción original y hábitat",
+   "paragraphs": [
+    {
+     "text": "根据 Sjöstedt（1911）研究，毛额发白蚁（<i>Trichotermes villifrons</i>）最初置于旧属 <i>Eutermes</i>（当时记为 <i>Eutermes villifrons</i>，现置于发白蚁属（<i>Trichotermes</i>）），模式产地为刚果穆金本古（Mukimbungu，1904 年 10 月 19 日采集）。兵蚁全长 8 mm，头连上颚长 4 mm，上颚长 1.2 mm（黑色粗壮、无明显齿，侧面观微上翘），触角 15 节（第 3 节最短），额部前伸形成宽圆短突且前方密被短毛；前胸背板呈马鞍形。据 K. E. Laman 记述，该种营土栖生活。",
+     "text_en": "According to Sjöstedt (1911), <i>Trichotermes villifrons</i> was originally described in the former genus <i>Eutermes</i> (as <i>Eutermes villifrons</i>; now in <i>Trichotermes</i>) from Mukimbungu, Congo (19 October 1904). Soldiers measure 8 mm in total length, 4 mm in head length with mandibles, and 1.2 mm in mandible length (black, stout, without distinct teeth, slightly upturned in profile), with 15-segmented antennae (third segment shortest), a densely short-haired front drawn out into a short broadly rounded process, and a saddle-shaped pronotum. Collector K. E. Laman noted that the species lives in the soil.",
+     "text_es": "Según Sjöstedt (1911), <i>Trichotermes villifrons</i> fue descrita originalmente en el antiguo género <i>Eutermes</i> (como <i>Eutermes villifrons</i>; actualmente en <i>Trichotermes</i>) de Mukimbungu, Congo (19 de octubre de 1904). Los soldados miden 8 mm de longitud total, 4 mm de longitud cefálica con mandíbulas y 1,2 mm de longitud mandibular (negras, robustas, sin dientes claros y ligeramente curvadas hacia arriba de perfil), con antenas de 15 artejos (el tercero más corto), la frente densamente pubescente prolongada en un proceso corto y anchamente redondeado, y pronoto en forma de silla de montar. Según K. E. Laman, vive en el suelo.",
+     "src": [
+      "S0535"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0535",
+   "citation": "Sjöstedt, Y. 1911. Zur Termitenfauna Kongos. Entomologisk Tidskrift, 32(3): 137–170.",
+   "url": "https://archive.org/details/entomologisktids3132191011ento"
+  }
+ ]
+}

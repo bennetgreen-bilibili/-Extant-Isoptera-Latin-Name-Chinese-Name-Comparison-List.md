@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "肠道共生体的组成",
@@ -53,6 +53,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "喜蚁隐翅虫与树栖巢记录",
+   "heading_en": "Termitophilous rove beetle and arboreal nest record",
+   "heading_es": "Escarabajo estafilínido termitófilo y registro de nido arbóreo",
+   "paragraphs": [
+    {
+     "text": "根据 Żyła 等（2022）研究，在秘鲁亚马孙低地（洛雷托大区 Allpahuayo-Mishana 国家公园及 Jenaro Herrera 附近，海拔 100–200 m 的雨林与次生林／人工林），研究者在细唇厚唇白蚁（<i>Labiotermes labralis</i>）树栖巢的巢室内采获新描述的喜蚁隐翅虫 <i>Ruptor cordatus</i>（鞘翅目：隐翅虫科：毒隐翅虫亚科）；宿主身份经线粒体 COI 序列（GenBank OK310885、OK310886，与 KY436201 一致性达 98.0%）及形态检索共同核实。该研究指出，在所检查的约每 4 个树栖巢中即有 1 个检出该隐翅虫，且所有检出该甲虫的巢均含白蚁有翅成虫，同时伴随其他寄居隐翅虫（多为尖腹隐翅虫亚科）。原文另据 Constantino 等（2006）指出，细唇厚唇白蚁（<i>Labiotermes labralis</i>）是厚唇白蚁属（<i>Labiotermes</i>）中唯一筑树栖巢的物种。",
+     "text_en": "According to Żyła et al. (2022), in the Peruvian Amazon lowlands (Allpahuayo-Mishana National Park and near Jenaro Herrera, Loreto Region, 100–200 m elevation, rainforest and secondary forest/plantation), the newly described termitophilous rove beetle <i>Ruptor cordatus</i> (Coleoptera: Staphylinidae: Paederinae) was collected inside chambers of arboreal nests of <i>Labiotermes labralis</i>. Host identity was confirmed by both mitochondrial COI sequences (GenBank OK310885 and OK310886, 98.0% identical to KY436201) and morphological keys. The beetle was encountered in roughly every fourth searched nest, and all inhabited nests contained winged termites together with other inquiline staphylinids (mostly Aleocharinae). Citing Constantino et al. (2006), the authors noted that <i>Labiotermes labralis</i> is the only species in <i>Labiotermes</i> known to build arboreal nests.",
+     "text_es": "Según Żyła et al. (2022), en las tierras bajas amazónicas del Perú (Parque Nacional Allpahuayo-Mishana y cercanías de Jenaro Herrera, región de Loreto, 100–200 m de altitud, selva húmeda y bosque secundario/plantación), el escarabajo estafilínido termitófilo recién descrito <i>Ruptor cordatus</i> (Coleoptera: Staphylinidae: Paederinae) fue recolectado en el interior de las cámaras de nidos arbóreos de <i>Labiotermes labralis</i>. La identidad del hospedador se confirmó mediante secuencias mitocondriales de COI (GenBank OK310885 y OK310886, con un 98,0% de identidad respecto a KY436201) y claves morfológicas. El escarabajo se encontró aproximadamente en uno de cada cuatro nidos examinados, y todos los nidos ocupados contenían termitas aladas junto con otros estafilínidos inquilinos (en su mayoría Aleocharinae). Citando a Constantino et al. (2006), los autores señalaron que <i>Labiotermes labralis</i> es la única especie de <i>Labiotermes</i> que construye nidos arbóreos.",
+     "src": [
+      "S0309"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "多态微卫星标记开发与跨属扩增",
+   "heading_en": "Polymorphic microsatellite markers and cross-genus amplification",
+   "heading_es": "Marcadores microsatélite polimórficos y amplificación intergenérica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Harry 等（2006）研究，作者为局限于新热带雨林的食土白蚁细唇厚唇白蚁（<i>Labiotermes labralis</i>）开发并鉴定了 6 个多态微卫星位点，该物种被视为森林破碎化人为干扰的潜在生物指示种。引物在法属圭亚那 22 个巢群各取 1 头兵蚁的群体样本中进行了检验，并在同一象白蚁亚科（Nasutitermitinae）的 9 个其他物种中测试跨种扩增，其中 5 个位点在 <i>Armitermes minutus</i> 中成功扩增。",
+     "text_en": "According to the abstract of Harry et al. (2006), six polymorphic microsatellite loci were isolated and characterized for the Neotropical rainforest soil-feeding termite <i>Labiotermes labralis</i>, a candidate bio-indicator of anthropogenic forest fragmentation. Primers were tested on a French Guyanese population sampled with 1 soldier from each of 22 nests, and across nine other species in Nasutitermitinae, successfully amplifying five loci in <i>Armitermes minutus</i>.",
+     "text_es": "Según el resumen de Harry et al. (2006), se aislaron y caracterizaron seis loci microsatélite polimórficos para la termita geófaga de bosque lluvioso neotropical <i>Labiotermes labralis</i>, candidata como bioindicadora de fragmentación forestal antrópica. Los cebadores se probaron en una población de Guayana Francesa (1 soldado de cada uno de 22 nidos) y en nueve especies adicionales de Nasutitermitinae, amplificando con éxito cinco loci en <i>Armitermes minutus</i>.",
+     "src": [
+      "S1683"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -75,6 +105,16 @@
    "id": "S0668",
    "citation": "Emerson, A. E., & Banks, F. A. 1965. The Neotropical genus Labiotermes (Holmgren): its phylogeny, distribution, and ecology (Isoptera, Termitidae, Nasutitermitinae). American Museum Novitates, 2208: 1–33.",
    "url": "https://hdl.handle.net/2246/3321"
+  },
+  {
+   "id": "S0309",
+   "citation": "Żyła, D., Bogri, A., Hansen, A. K., Shaw, J. J., Kypke, J. L. & Solodovnikov, A. 2022. A new termitophilous genus of Paederinae rove beetles (Coleoptera, Staphylinidae) from the Neotropics and its phylogenetic position. Neotropical Entomology.",
+   "url": "https://doi.org/10.1007/s13744-022-00946-x"
+  },
+  {
+   "id": "S1683",
+   "citation": "Harry, M., Roy, V., Mercier, A., Livet, A., Garnier, E., Bousserrhıne, N., & Demanche, C. (2006). Isolation and characterization of microsatellite markers in Labiotermes labralis (Isoptera, Termitidae, Nasutitermitinae). Molecular Ecology Notes, 7(1), 87-89.",
+   "url": "https://doi.org/10.1111/j.1471-8286.2006.01548.x"
   }
  ]
 }

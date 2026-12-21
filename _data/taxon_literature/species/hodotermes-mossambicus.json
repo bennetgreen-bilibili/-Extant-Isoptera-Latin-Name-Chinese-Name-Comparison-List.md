@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "婚飞时间与地点",
@@ -160,6 +160,89 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "严重干旱期间与雨后的季节性活动",
+   "heading_en": "Seasonal activity during and after severe drought",
+   "heading_es": "Actividad estacional durante y después de sequía severa",
+   "paragraphs": [
+    {
+     "text": "根据 Braack（1995）研究，在南非克鲁格国家公园南部 Skukuza 附近总长 25 km 的 3 条路线上进行的 24 个月监测表明，莫桑比克草白蚁（<i>Hodotermes mossambicus</i>）地表金字塔状排土堆数量在 1992 年 5 月干旱加剧前夕达到最高值；1992 年干旱期的排土堆计数比次年同期高 28%，而 1993 年又比 1994 年同期低 19%。其活动在旱季初期（4–7 月）较高，旱季末期（8–9/10 月）下降，雨季初期（10–12 月）短暂回升，多雨月份多维持在较低水平，但排土堆数量与月降水量之间无统计学显著相关性。",
+     "text_en": "According to Braack (1995), a 24-month survey along three routes totalling 25 km near Skukuza in southern Kruger National Park, South Africa, showed that aboveground pyramid-shaped soil dumps of <i>Hodotermes mossambicus</i> peaked in May 1992, immediately before the severest phase of the drought; counts during the 1992 drought were 28% higher than in equivalent months of 1993, whereas 1993 counts were 19% lower than in equivalent months of 1994. Activity was high in the early dry season (April–July), declined in the late dry season (August–September/October), showed brief increases in the early wet season (October–December), and remained low in wet months, though without a statistically valid correlation to monthly rainfall.",
+     "text_es": "Según Braack (1995), un seguimiento de 24 meses a lo largo de tres rutas que sumaban 25 km cerca de Skukuza, en el sur del Parque Nacional Kruger (Sudáfrica), mostró que los montones piramidales de tierra de <i>Hodotermes mossambicus</i> alcanzaron su máximo en mayo de 1992, justo antes de la fase más aguda de la sequía; los recuentos de la sequía de 1992 fueron un 28 % superiores a los meses equivalentes de 1993, mientras que los de 1993 fueron un 19 % inferiores a los de 1994. La actividad fue alta al inicio de la estación seca (abril–julio), descendió al final (agosto–septiembre/octubre), repuntó brevemente al inicio de la estación húmeda (octubre–diciembre) y fue baja en los meses lluviosos, sin correlación estadística significativa con la lluvia mensual.",
+     "src": [
+      "S0265"
+     ]
+    },
+    {
+     "text": "根据 Braack（1995）研究，尽管莫桑比克草白蚁（<i>Hodotermes mossambicus</i>）在克鲁格国家公园分布广泛且偏好利用过度放牧或退化草地，但该研究指出先前将 1981–1983 年干旱期间草被完全光秃主要归因于本种属于过度简化；在 Tshokwane 与 Lower Sabie 等受影响最剧烈的地段，植被剥蚀主要由大白蚁亚科（Macrotermitinae）成员造成，且往往未见莫桑比克草白蚁（<i>Hodotermes mossambicus</i>）的踪迹。",
+     "text_en": "According to Braack (1995), although <i>Hodotermes mossambicus</i> is widespread in Kruger National Park and preferentially colonizes overgrazed or degraded veld, attributing the severe grass denudation during the 1981–1983 drought solely or mainly to this species is an oversimplification; the most dramatically denuded sites near Tshokwane and Lower Sabie were heavily populated by Macrotermitinae and often showed no evidence of <i>Hodotermes mossambicus</i>.",
+     "text_es": "Según Braack (1995), aunque <i>Hodotermes mossambicus</i> está ampliamente distribuida en el Parque Nacional Kruger y coloniza preferentemente pastizales sobrepastoreados o degradados, atribuir la severa denudación herbácea de la sequía de 1981–1983 únicamente o principalmente a esta especie es una simplificación excesiva; los sitios más afectados cerca de Tshokwane y Lower Sabie estaban densamente poblados por Macrotermitinae y a menudo no presentaban indicios de <i>Hodotermes mossambicus</i>.",
+     "src": [
+      "S0265"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "单食性专性捕食蜘蛛记录",
+   "heading_en": "Monophagous specialist spider predator record",
+   "heading_es": "Registro de araña depredadora monófaga especialista",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Petráková 等（2015）研究，次世代测序分析显示食白蚁蜘蛛 <i>Ammoxenus amphalodes</i>（蜘蛛目：Ammoxenidae）肠道内容物的全部 140 万条序列均为莫桑比克草白蚁（<i>Hodotermes mossambicus</i>），且实验室中不接受其他任何猎物（含其他白蚁物种）。该蜘蛛攻击白蚁胸部侧面并于 1 分钟内将其麻痹，麻痹效率不受捕食者与猎物体型比影响，显示其为特化捕食该种的单食性捕食者。",
+     "text_en": "According to the abstract of Petráková et al. (2015), next-generation sequencing of gut contents from the spider <i>Ammoxenus amphalodes</i> (Araneae: Ammoxenidae) found that all 1.4 million sequences belonged exclusively to <i>Hodotermes mossambicus</i>. In the laboratory, the spider rejected all alternative prey (including other termites), attacking the lateral thorax and immobilizing prey within 1 minute regardless of size ratio—indicating true monophagous specialization.",
+     "text_es": "Según el resumen de Petráková et al. (2015), la secuenciación masiva del contenido intestinal de la araña <i>Ammoxenus amphalodes</i> (Araneae: Ammoxenidae) mostró que los 1,4 millones de lecturas correspondían únicamente a <i>Hodotermes mossambicus</i>. En laboratorio rechazó cualquier otra presa e inmovilizó a estas termitas en menos de 1 minuto atacando el costado del tórax, actuando como un verdadero depredador monófago.",
+     "src": [
+      "S1093"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食草接受度模型与诱饵载体评估",
+   "heading_en": "Food acceptance model and bait carrier evaluation",
+   "heading_es": "Modelo de aceptación alimentaria y evaluación de portadores de cebos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Duncan 等（1990）研究，在南非奥兰治自由邦西北部与德兰士瓦西南部的田间试验显示，当时常用的两种含甲萘威或氟硅酸钠商品诱饵未能有效防治莫桑比克草白蚁（<i>Hodotermes mossambicus</i>）；数学模型表明原因在于商品诱饵载体不被白蚁取食，而 5 种供试牧草接受度相近，改用天然牧草作载体后两种有效成分均表现有效。",
+     "text_en": "According to the abstract of Duncan et al. (1990), field trials in South Africa showed that two common commercial baits containing carbaryl or sodium fluosilicate failed against <i>Hodotermes mossambicus</i> because termites rejected the bait carriers; a mathematical food-acceptance model showed all five tested grasses had similar acceptability, and the active ingredients were effective when natural grass served as the carrier.",
+     "text_es": "Según el resumen de Duncan et al. (1990), ensayos de campo en Sudáfrica demostraron que dos cebos comerciales con carbaril o fluosilicato de sodio fueron ineficaces contra <i>Hodotermes mossambicus</i> porque las termitas rechazaban los portadores; un modelo matemático indicó aceptabilidad similar para cinco gramíneas y eficacia de los ingredientes activos al usar pasto natural como portador.",
+     "src": [
+      "S1704"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "莫桑比克草白蚁的工蚁分工与收割行为（据摘要）",
+   "heading_en": "Foraging division of labor and grass-harvesting behavior of Hodotermes mossambicus (from abstract)",
+   "heading_es": "División de tareas de forrajeo y corte de hierba en Hodotermes mossambicus (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Duncan & Hewitt（1989）研究，在南非奥兰治自由邦西北部退化稀树草原的野外观察显示，莫桑比克草白蚁（<i>Hodotermes mossambicus</i>）工蚁对特定草种无明显偏好；防治中使用的两种市售毒饵（含甲萘威或氟硅酸钠）比工蚁天然收集的植物材料更短、更重且更宽，因而可能不易被搬运回巢。行为上，小工蚁主要负责搬运植物材料，大工蚁主要负责切割；室内巢群观察表明工蚁先收集凋落物，随后自上而下收割草丛，当草丛被修剪至约 3 cm 高时停止觅食。",
+     "text_en": "According to the abstract of Duncan & Hewitt (1989), field observations in a degraded savanna in north-western Orange Free State, South Africa showed that <i>Hodotermes mossambicus</i> workers exhibited no marked preference among grass species. Two commercial baits (carbaryl and sodium fluosilicate) were shorter, heavier, and wider than naturally harvested plant material and thus likely less readily transported into the nest. Minor workers mainly transported plant material while major workers primarily cut it. In laboratory colonies, workers collected litter first and then harvested grass tussocks from the top downwards, stopping once trimmed to approximately 3 cm.",
+     "text_es": "Según el resumen de Duncan & Hewitt (1989), las obreras de <i>Hodotermes mossambicus</i> en Sudáfrica no mostraron preferencia marcada por una especie de hierba concreta; las obreras menores transportaron principalmente el material vegetal y las mayores lo cortaron. En laboratorio, recolectaron primero hojarasca y luego cosecharon matas de hierba de arriba abajo hasta dejarlas a unos 3 cm.",
+     "src": [
+      "S1634"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "半干旱草地种群季节动态与植被影响（津巴布韦）",
+   "heading_en": "Seasonal abundance and vegetation impact in semi-arid grassland (Zimbabwe)",
+   "heading_es": "Abundancia estacional e impacto sobre la vegetación en pastizal semiárido (Zimbabue)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bissett 等（2019）研究，在津巴布韦西南部黏质红土半干旱草地中，莫桑比克草白蚁（<i>Hodotermes mossambicus</i>）任意旱季的种群规模受前一雨季年降雨量及上一旱季种群大小的显著影响：连续干旱年份种群增长，而在降雨量明显高于常年的雨季后骤降，若翌年雨季仍偏湿则进一步下降。旱季进程中觅食活动增强，但季末骤降并在整个夏季保持低水平；早旱季觅食局限于退化斑块，晚旱季扩展至其他草群。其觅食活动防止非放牧样地枯死草叶过度堆积，利于不耐枯立物堆积的禾草如 <i>Heteropogon contortus</i> 与 <i>Themeda triandra</i>。",
+     "text_en": "According to the abstract of Bissett et al. (2019), dry-season population size of the harvester termite <i>Hodotermes mossambicus</i> on clay-rich red soils in southwestern Zimbabwe was strongly influenced by the preceding rainy season's annual rainfall and the antecedent dry-season population. Populations built up over successive dry years and crashed following substantially above-average rainfall, falling further after a second wet rainy season. Foraging rose through the dry season, dropped sharply at its end, and remained low through summer; it was confined to degraded patches in the early dry season before expanding into other grass communities later. Foraging prevented excessive dead foliage accumulation and favored grasses intolerant of heavy litter such as <i>Heteropogon contortus</i> and <i>Themeda triandra</i>.",
+     "text_es": "Según el resumen de Bissett et al. (2019), el tamaño poblacional de <i>Hodotermes mossambicus</i> en suelos rojos arcillosos de pastizales semiáridos del suroeste de Zimbabue estuvo fuertemente influido por la lluvia del período lluvioso previo y por la población de la estación seca anterior. Las poblaciones aumentaron en años secos sucesivos y colapsaron tras lluvias muy superiores al promedio. El forrajeo creció durante la estación seca, cayó bruscamente al final y siguió bajo en verano; al inicio se concentró en parches degradados y luego se expandió a otras comunidades herbáceas, evitando la acumulación excesiva de hojarasca muerta y favoreciendo gramíneas como <i>Heteropogon contortus</i> y <i>Themeda triandra</i>.",
+     "src": [
+      "S1686"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -187,6 +270,31 @@
    "id": "S0736",
    "citation": "Kemp, P. B. 1955. The termites of north-eastern Tanganyika: their distribution and biology. Bulletin of Entomological Research, 46: 113–135.",
    "url": "https://archive.org/details/bulletin-of-entomological-research_1955-1956_46"
+  },
+  {
+   "id": "S0265",
+   "citation": "Braack, L. E. O. 1995. Seasonal activity of savanna termites during and after severe drought. Koedoe 38(1): 73–82.",
+   "url": "https://doi.org/10.4102/koedoe.v38i1.307"
+  },
+  {
+   "id": "S1093",
+   "citation": "Petráková, L., Líznarová, E., Pekár, S., Haddad, C. R., Sentenská, L. & Symondson, W. O. 2015. Discovery of a monophagous true predator, a specialist termite-eating spider (Araneae: Ammoxenidae). Scientific Reports.",
+   "url": "https://doi.org/10.1038/srep14013"
+  },
+  {
+   "id": "S1704",
+   "citation": "Duncan, F. D., Nel, A. A., Batzofin, S. H. & Hewitt, P. H. 1990. A mathematical approach to rating food acceptance of the harvester termite, Hodotermes mossambicus (Isoptera: Hodotermitidae) and the evaluation of baits for its control. Bulletin of Entomological Research 80(3): 277–287.",
+   "url": "https://doi.org/10.1017/s0007485300050471"
+  },
+  {
+   "id": "S1634",
+   "citation": "Duncan, F. D. & Hewitt, P. H. 1989. Observations on the foraging behaviour of the harvester termite, Hodotermes mossambicus (Hagen) (Isoptera: Hodotermitidae). Bulletin of Entomological Research.",
+   "url": "https://doi.org/10.1017/s0007485300018782"
+  },
+  {
+   "id": "S1686",
+   "citation": "Bissett, J. L., Macdonald, I. A. W., & Mitchell, J. D. (2019). Seasonal Abundance of the Harvester Termite, Hodotermes mossambicus (Hagen) (Isoptera: Hodotermitidae), and Its Impact on Vegetation in a Semi-Arid Grassland in Zimbabwe. African Entomology, 27(1), 201-215.",
+   "url": "https://doi.org/10.4001/003.027.0201"
   }
  ],
  "originals": []

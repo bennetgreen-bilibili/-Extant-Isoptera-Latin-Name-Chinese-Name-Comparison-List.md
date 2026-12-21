@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "加蓬标本的分子与质谱鉴定",
@@ -15,6 +15,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道与菌圃微生物组的功能宏基因组",
+   "heading_en": "Functional metagenomics of gut and fungus-comb microbiomes",
+   "heading_es": "Metagenómica funcional de los microbiomas intestinal y del huerto de hongos",
+   "paragraphs": [
+    {
+     "text": "根据 Bastien 等（2013）研究，基于 1992 年采自刚果共和国、长期饲养于法国第戎大学（28 ± 1 °C、相对湿度 80%）的好斗伪刺白蚁（<i>Pseudacanthotermes militaris</i>）巢群，研究者分别以工蚁完整消化道（16,000 个克隆）与菌圃材料（24,000 个克隆）构建了 2 个 fosmid 宏基因组文库。功能筛选共获得 101 个阳性克隆，其中消化道文库占 79 个（命中率 0.49%），是菌圃文库（22 个，0.09%）的 5 倍以上；全部 9 个具内切木聚糖酶活性的克隆均来自肠道文库。测序获得 1.46 Mbp 数据及 63 个推定的碳水化合物活性酶（CAZyme）编码序列，涵盖 18 个糖苷水解酶（GH）家族、3 个糖基转移酶（GT）家族和 2 个碳水化合物酯酶（CE）家族。",
+     "text_en": "According to Bastien et al. (2013), two fosmid metagenomic libraries were built from worker digestive tracts (16,000 clones) and fungus-comb material (24,000 clones) of a laboratory colony of <i>Pseudacanthotermes militaris</i> originally established in the Republic of Congo in 1992 and maintained at the University of Dijon (28 ± 1 °C, 80% relative humidity). High-throughput screening yielded 101 positive clones: 79 from the gut library (0.49% hit rate), more than fivefold higher than the 22 from the comb library (0.09%), and all nine endoxylanase-positive clones came from the gut library. Sequencing generated 1.46 Mbp containing 63 putative non-redundant carbohydrate-active enzyme (CAZyme) sequences spanning 18 glycoside hydrolase (GH), 3 glycosyltransferase (GT), and 2 carbohydrate esterase (CE) families.",
+     "text_es": "Según Bastien et al. (2013), se construyeron dos genotecas metagenómicas en fósmidos a partir del tracto digestivo de obreras (16.000 clones) y de material del huerto de hongos (24.000 clones) de una colonia de laboratorio de <i>Pseudacanthotermes militaris</i> establecida en la República del Congo en 1992 y mantenida en la Universidad de Dijon (28 ± 1 °C, 80 % de humedad relativa). El cribado funcional detectó 101 clones positivos: 79 en la genoteca intestinal (tasa del 0,49 %), más de cinco veces superior a los 22 del huerto de hongos (0,09 %), procediendo los nueve clones con actividad endoxilanasa exclusivamente del intestino. La secuenciación generó 1,46 Mbp con 63 secuencias no redundantes putativas de enzimas activas sobre carbohidratos (CAZyme) distribuidas en 18 familias GH, 3 GT y 2 CE.",
+     "src": [
+      "S0149"
+     ]
+    },
+    {
+     "text": "根据 Bastien 等（2013）研究，好斗伪刺白蚁（<i>Pseudacanthotermes militaris</i>）肠道与菌圃微生物群落的分类组成显著分化：肠道文库以拟杆菌门（Bacteroidetes）和厚壁菌门（Firmicutes）占主导，且在筛选克隆中未检出螺旋体门（Spirochaetes），而菌圃文库则更接近典型土壤菌群，以变形菌门（Proteobacteria）、根瘤菌目（Rhizobiales）、伯克霍尔德氏菌属（<i>Burkholderia</i>）、放线菌亚纲及肠杆菌科为主。酶学测定显示绝大多数克隆活性最适条件为 pH ≥ 6 与约 40 °C（部分克隆在 pH 8–10 仍具活性），与其肠道各段 pH（6–8.5）及蚁丘温度（约 30 °C）相吻合；这证实本种并非完全依赖鸡枞菌属（<i>Termitomyces</i>）真菌降解植物生物质，其肠道细菌亦具显著的阿拉伯木聚糖与阿拉伯聚糖降解潜力。",
+     "text_en": "According to Bastien et al. (2013), taxonomic assignment revealed a clear split between the gut and comb microbiomes of <i>Pseudacanthotermes militaris</i>: the gut library was dominated by Bacteroidetes and Firmicutes (notably lacking Spirochaetes among the screened clones), whereas the comb library resembled typical soil communities (Proteobacteria, Rhizobiales, <i>Burkholderia</i>, Actinobacteridae, and Enterobacteriaceae). Enzyme assays showed optima generally at pH ≥ 6 and around 40 °C (with some clones remaining active up to pH 8–10), matching the gut pH range (6–8.5) and typical mound temperature (~30 °C). These results confirm that <i>Pseudacanthotermes militaris</i> does not rely solely on <i>Termitomyces</i> fungi for biomass degradation, as its gut bacteria also contribute arabinoxylan- and arabinan-degrading enzymes.",
+     "text_es": "Según Bastien et al. (2013), la asignación taxonómica mostró una clara diferenciación entre el intestino y el huerto de hongos de <i>Pseudacanthotermes militaris</i>: la genoteca intestinal estuvo dominada por Bacteroidetes y Firmicutes (destacando la ausencia de Spirochaetes en los clones cribados), mientras que la del huerto se asemejaba a comunidades típicas del suelo (Proteobacteria, Rhizobiales, <i>Burkholderia</i>, Actinobacteridae y Enterobacteriaceae). Los ensayos enzimáticos revelaron óptimos generales a pH ≥ 6 y alrededor de 40 °C (algunos clones activos hasta pH 8–10), acordes con el pH intestinal (6–8,5) y la temperatura del termitero (~30 °C). Ello confirma que <i>Pseudacanthotermes militaris</i> no depende exclusivamente de <i>Termitomyces</i> para degradar biomasa vegetal.",
+     "src": [
+      "S0149"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道宏基因组多模块 GH10 木聚糖酶特征（据摘要）",
+   "heading_en": "Multimodular GH10 xylanase from the gut metagenome (from abstract)",
+   "heading_es": "Xilanasa GH10 multimodular del metagenoma intestinal (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wu 等（2021）研究，自好斗伪刺白蚁（<i>Pseudacanthotermes militaris</i>）肠道宏基因组筛选出的 GH10 木聚糖酶 Pm25（源于拟杆菌门多糖利用位点）具有催化域被 2 个 CBM4 碳水化合物结合模块插入的罕见多模块结构；2 个串联 CBM4 模块协同作用并显著提高酶对不溶性多糖的水解活性。",
+     "text_en": "According to the abstract of Wu et al. (2021), functional screening of a <i>Pseudacanthotermes militaris</i> gut metagenomic library identified Pm25, a multimodular GH10 xylanase from a Bacteroidetes polysaccharide utilization locus whose catalytic domain is interrupted by two family-4 carbohydrate-binding modules (CBM4s) that act synergistically to boost activity on insoluble polysaccharides.",
+     "text_es": "Según el resumen de Wu et al. (2021), el cribado funcional del metagenoma intestinal de <i>Pseudacanthotermes militaris</i> identificó a Pm25, una xilanasa GH10 multimodular de Bacteroidetes cuyo dominio catalítico está interrumpido por dos módulos CBM4 que actúan en sinergia sobre polisacáridos insolubles.",
+     "src": [
+      "S1359"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +60,16 @@
    "id": "S0751",
    "citation": "Hasnaoui, B., Diarra, A. Z., Makouloutou-Nzassi, P., Bérenger, J.-M., Hamame, A., Ngoubangoye, B., Gaye, M., Davoust, B., Mediannikov, O., Lekana-Douki, J. B., & Parola, P. 2024. Identification of termites from Gabon using MALDI-TOF MS. Heliyon: e28081.",
    "url": "https://doi.org/10.1016/j.heliyon.2024.e28081"
+  },
+  {
+   "id": "S0149",
+   "citation": "Bastien, G., Arnal, G., Bozonnet, S., Laguerre, S., Ferreira, F., Fauré, R., Henrissat, B., Lefèvre, F., Robe, P., Bouchez, O., Noirot, C. & Dumon, C. 2013. Mining for hemicellulases in the fungus-growing termite Pseudacanthotermes militaris using functional metagenomics. Biotechnology for Biofuels 6: 78.",
+   "url": "https://doi.org/10.1186/1754-6834-6-78"
+  },
+  {
+   "id": "S1359",
+   "citation": "Wu, H., Ioannou, E., Henrissat, B., Montanier, C. Y., Bozonnet, S., O'Donohue, M. J. & Dumon, C. 2021. Multimodularity of a GH10 Xylanase Found in the Termite Gut Metagenome. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.01714-20"
   }
  ]
 }

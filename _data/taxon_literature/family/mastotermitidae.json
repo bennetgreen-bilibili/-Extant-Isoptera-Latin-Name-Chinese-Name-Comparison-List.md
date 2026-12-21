@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "形态与内部解剖",
@@ -54,7 +54,7 @@
      ]
     },
     {
-     "text": "澳白蚁科有翅成虫后翅有臀叶，跗节明显 5 节，触角 29~32 节，左上颚有 2 个缘齿，是等翅目中保留原始特征最多的类群。",
+     "text": "澳白蚁科有翅成虫后翅有臀叶，跗节明显 5 节，触角 29~32 节，左上颚有 2 个缘齿，是等翅下目中保留原始特征最多的类群。",
      "text_en": "Alates of <i>Mastotermitidae</i> have an anal lobe on the hindwing, five distinctly visible tarsal segments, 29–32 antennal segments and two marginal teeth on the left mandible, the greatest set of primitive features retained by any isopteran group.",
      "text_es": "Los alados de <i>Mastotermitidae</i> presentan lóbulo anal en el ala posterior, cinco segmentos tarsales claramente visibles, 29–32 segmentos antenales y dos dientes marginales en la mandíbula izquierda, el mayor conjunto de caracteres primitivos conservado entre los isópteros.",
      "src": [
@@ -77,12 +77,92 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "网翅总目超树中的辐射速率与生活史特征",
+   "heading_en": "Radiation rate and life-history traits in a dictyopteran supertree",
+   "heading_es": "Tasa de radiación y rasgos de historia de vida en un superárbol de Dictyoptera",
+   "paragraphs": [
+    {
+     "text": "根据 Davis 等（2009）研究，整合 26 棵输入树的网翅总目科级超树将澳白蚁科（<i>Mastotermitidae</i>）置于所有其他等翅下目（<i>Isoptera</i>）白蚁的姊妹群位置。在纯出生模型平均辐射速率比较中，单型科澳白蚁科（<i>Mastotermitidae</i>）与齿白蚁科（<i>Serritermitidae</i>）并列最低，而排除澳白蚁科后的其余等翅下目支系检测到显著的正向辐射速率偏移；该研究同时引用 Higashi 等（2000）的性状编码，将其记录为具真工蚁品级、分离式觅食、食木、木栖／地下筑巢且平均巢群规模约 10<sup>4</sup>。",
+     "text_en": "According to Davis et al. (2009), a family-level dictyopteran supertree synthesizing 26 input trees recovered Mastotermitidae as sister to all other Isoptera. Under pure-birth mean radiation-rate comparisons, the monotypic Mastotermitidae and Serritermitidae showed the lowest rates, while a positive shift in radiation rate was detected along the branch uniting all other Isoptera excluding Mastotermitidae. Following Higashi et al. (2000), the study coded Mastotermitidae as having a true worker caste, separate foraging strategy, wood diet, wood/subterranean nesting, and colony size around 10<sup>4</sup>.",
+     "text_es": "Según Davis et al. (2009), un superárbol familiar de Dictyoptera basado en 26 árboles de entrada recuperó a Mastotermitidae como grupo hermano del resto de Isoptera. En comparaciones de tasa media de radiación bajo un modelo de nacimiento puro, las familias monotípicas Mastotermitidae y Serritermitidae presentaron las tasas más bajas, mientras que se detectó un desplazamiento positivo en la rama que agrupa a los demás Isoptera excluyendo Mastotermitidae. Siguiendo a Higashi et al. (2000), el estudio codificó a Mastotermitidae con casta de obreras verdaderas, forrajeo separado, dieta xilófaga, nidificación en madera/subterránea y tamaño colonial cercano a 10<sup>4</sup>.",
+     "src": [
+      "S0014"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "基部演化地位与原始形态特征",
+   "heading_en": "Basal phylogenetic position and primitive traits",
+   "heading_es": "Posición filogenética basal y rasgos primitivos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wappler 和 Engel（2006）研究，澳白蚁科（<i>Mastotermitidae</i>）是等翅下目最基部的科，现存仅含分布于澳大利亚北部的达尔文澳白蚁（<i>Mastotermes darwiniensis</i>）；该种保留了类似蜚蠊的卵鞘状卵块、明显的后翅臀叶以及原始的 5 节跗节。",
+     "text_en": "According to the abstract of Wappler and Engel (2006), <i>Mastotermitidae</i> is the most basal termite family, represented today solely by <i>Mastotermes darwiniensis</i> from northern Australia, which retains cockroach-like ootheca-like egg masses, a distinct hindwing anal lobe, and primitive 5-segmented tarsi.",
+     "text_es": "Según el resumen de Wappler y Engel (2006), <i>Mastotermitidae</i> es la familia más basal de termitas, representada hoy únicamente por <i>Mastotermes darwiniensis</i> en el norte de Australia, que conserva puestas tipo ooteca, un lóbulo anal marcado en el ala posterior y tarsos primitivos de 5 segmentos.",
+     "src": [
+      "S1613"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "法国早始新世瓦兹琥珀中的澳白蚁科与木白蚁科化石（据摘要）",
+   "heading_en": "Early Eocene Oise amber fossils of Mastotermitidae and Kalotermitidae (from abstract)",
+   "heading_es": "Fósiles del Eoceno temprano del ámbar de Oise (Mastotermitidae y Kalotermitidae) (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Nel & Bourguet（2006）研究，基于法国瓦兹早始新世琥珀描述了澳白蚁科（Mastotermitidae）新种 <i>Mastotermes minutus</i> 和木白蚁科（Kalotermitidae）新种 <i>Electrotermes flecki</i>（该属已知最古老代表）。澳白蚁科在波罗的海琥珀中缺席可能与琥珀化学成分有关，因所有含澳白蚁科化石的琥珀均起源于被子植物。此外，白蚁科（Termitidae）化石记录在晚阿尔比期与早渐新世之间存在约 6,500 万年的空白，作者据此提出其姐妹群广义鼻白蚁科（Rhinotermitidae）可能存在并系性。",
+     "text_en": "According to the abstract of Nel & Bourguet (2006), <i>Mastotermes minutus</i> (Mastotermitidae) and <i>Electrotermes flecki</i> (Kalotermitidae, oldest known representative of the genus) were described from Early Eocene Oise amber in France. The absence of Mastotermitidae in Baltic amber may relate to amber chemistry, as all fossiliferous ambers containing Mastotermitidae are of angiosperm origin. The authors also note a 65 Ma fossil gap for Termitidae between the Late Albian and Early Oligocene, raising questions about potential paraphyly of Rhinotermitidae sensu lato.",
+     "text_es": "Según el resumen de Nel & Bourguet (2006), se describen <i>Mastotermes minutus</i> (Mastotermitidae) y <i>Electrotermes flecki</i> (Kalotermitidae) del ámbar del Eoceno temprano de Oise (Francia). La ausencia de Mastotermitidae en ámbar báltico podría deberse a su origen botánico, y se señala una laguna fósil de 65 Ma en Termitidae.",
+     "src": [
+      "S1633"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "基于 16S rRNA 基因的白蚁科级系统发育（据摘要）",
+   "heading_en": "Family-level phylogeny based on mitochondrial 16S rRNA (from abstract)",
+   "heading_es": "Filogenia a nivel de familia basada en el gen mitocondrial 16S rRNA (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kambhampati、Kjer 与 Thorne（1996）研究，基于当时划分的 5 科 10 属白蚁线粒体 16S rRNA 基因部分序列开展简约法与距离法系统发育分析，支持澳白蚁科（Mastotermitidae）为现存白蚁的最基部谱系；木白蚁科（Kalotermitidae）并非澳白蚁科的姐妹群，而是与当时广义的鼻白蚁科（Rhinotermitidae，2024 年已拆分为四科）及白蚁科（Termitidae）关系更近；原文献所称的旧原白蚁科（Termopsidae）代表类群较木白蚁科更为基部。",
+     "text_en": "According to the abstract of Kambhampati, Kjer, and Thorne (1996), parsimony and distance analyses of partial mitochondrial 16S rRNA gene sequences across ten termite genera in five families supported Mastotermitidae as the basal lineage of extant termites. Kalotermitidae was recovered as more closely related to Rhinotermitidae (sensu lato at the time; split in 2024) and Termitidae than to Mastotermitidae, and representatives of the former Termopsidae placed more basally than Kalotermitidae.",
+     "text_es": "Según el resumen de Kambhampati, Kjer y Thorne (1996), los análisis de parsimonia y distancia de secuencias parciales del gen mitocondrial 16S rRNA en diez géneros de cinco familias respaldaron a Mastotermitidae como el linaje basal de las termitas actuales. Kalotermitidae resultó más próxima a Rhinotermitidae (sensu lato en 1996; dividida en 2024) y Termitidae que a Mastotermitidae, y los representantes de la antigua Termopsidae se situaron en una posición más basal que Kalotermitidae.",
+     "src": [
+      "S1890"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0014",
+   "citation": "Davis, R. B.; Baldauf, S. L.; Mayhew, P. J. 2009. Eusociality and the success of the termites: insights from a supertree of dictyopteran families. Journal of Evolutionary Biology 22(8): 1750–1761.",
+   "url": "https://doi.org/10.1111/j.1420-9101.2009.01789.x"
+  },
+  {
+   "id": "S1613",
+   "citation": "Wappler, T. & Engel, M. S. 2006. A new record of Mastotermes from the Eocene of Germany (Isoptera: Mastotermitidae). Journal of Paleontology 80(2): 380–385.",
+   "url": "https://doi.org/10.1666/0022-3360(2006)080[0380:anromf]2.0.co;2"
+  },
+  {
+   "id": "S1633",
+   "citation": "Nel, A. & Bourguet, É. 2006. Termite of the Early Eocene amber of France (Isoptera: Mastotermitidae, Kalotermitidae). Neues Jahrbuch für Geologie und Paläontologie - Monatshefte.",
+   "url": "https://doi.org/10.1127/njgpm/2006/2006/101"
+  },
+  {
+   "id": "S1890",
+   "citation": "Kambhampati, S., Kjer, K. M. & Thorne, B. L. 1996. Phylogenetic relationship among termite families based on DNA sequence of mitochondrial 16S ribosomal RNA gene. Insect Molecular Biology.",
+   "url": "https://doi.org/10.1111/j.1365-2583.1996.tb00097.x"
   }
  ],
  "originals": [

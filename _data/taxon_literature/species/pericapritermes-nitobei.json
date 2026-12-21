@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "线粒体基因组与系统发育",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "日本冲绳岛首次记录",
+   "heading_en": "First record from Okinawa Island, Japan",
+   "heading_es": "Primer registro en la isla de Okinawa, Japón",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Nozaki 等（2021）研究，在琉球群岛中部的冲绳岛北部本部半岛首次记录到土食土栖的新渡户近扭白蚁（<i>Pericapritermes nitobei</i>）；结合既往调查缺失及不连续分布，推断其与冲绳岛南部的黑翅土白蚁（<i>Odontotermes formosanus</i>）类似，系近期由八重山群岛经人类活动引入并定殖。",
+     "text_en": "According to the abstract of Nozaki et al. (2021), the soil-feeding, soil-nesting termite <i>Pericapritermes nitobei</i> was recorded for the first time on the Motobu Peninsula, northern Okinawa Island (Central Ryukyus, Japan); its absence in prior surveys and discontinuous range indicate recent human-mediated introduction from the Yaeyama Islands, mirroring <i>Odontotermes formosanus</i> in southern Okinawa.",
+     "text_es": "Según el resumen de Nozaki et al. (2021), la termita geófaga <i>Pericapritermes nitobei</i> se registró por primera vez en la península de Motobu, norte de la isla de Okinawa (Ryukyu centrales, Japón); su ausencia en prospecciones previas y distribución discontinua indican una introducción reciente desde las islas Yaeyama, similar a la de <i>Odontotermes formosanus</i> en el sur de Okinawa.",
+     "src": [
+      "S1865"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0752",
    "citation": "Liao, Y. et al. 2018. The complete mitochondrial genome of Pericapritermes nitobei (Isoptera: Termitidae). Mitochondrial DNA Part B.",
    "url": "https://doi.org/10.1080/23802359.2018.1481793"
+  },
+  {
+   "id": "S1865",
+   "citation": "Nozaki, T., Hojo, M., Yashiro, T. & Matsuura, K. 2021. First record of the soil-feeding higher termites (Isoptera: Termitidae) from Okinawa Island, the Central Ryukyus, Japan. Sociobiology 68(2): e6159.",
+   "url": "https://doi.org/10.13102/sociobiology.v68i2.6159"
   }
  ]
 }

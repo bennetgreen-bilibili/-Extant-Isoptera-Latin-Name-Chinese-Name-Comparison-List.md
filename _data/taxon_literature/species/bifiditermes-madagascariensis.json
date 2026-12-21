@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "马达加斯加筑巢观察",
+   "heading_en": "Nesting observation in Madagascar",
+   "heading_es": "Observación de nidificación en Madagascar",
+   "paragraphs": [
+    {
+     "text": "根据 Holmgren（1909）研究，马达加斯加双裂白蚁（<i>Bifiditermes madagascariensis</i>，当时记作旧组合 <i>Calotermes madagascariensis</i>，现置于木白蚁科（Kalotermitidae）双裂白蚁属（<i>Bifiditermes</i>））由 Valter Kaudern 在马达加斯加马任加附近的马罗沃艾圣玛丽（Sainte-Marie de Marovoay, Majunga）采获 3 头兵蚁和 2 头幼体。标本发现于一株自巴西引入的橡胶树干枯枝桩内，白昼时兵蚁以头壳堵住坑道开口；作者推断该巢群规模可能较小。",
+     "text_en": "According to Holmgren (1909), <i>Bifiditermes madagascariensis</i>—treated at the time under the older combination <i>Calotermes madagascariensis</i> and now placed in <i>Bifiditermes</i> (Kalotermitidae)—was collected by Valter Kaudern at Sainte-Marie de Marovoay, Majunga, Madagascar (3 soldiers and 2 larval forms). The specimens were nesting in a dry branch stub of a rubber tree introduced from Brazil; during the daytime, soldiers were observed positioning their heads at the openings of the tunnels, and the colony was judged to be probably small.",
+     "text_es": "Según Holmgren (1909), <i>Bifiditermes madagascariensis</i> —tratada entonces bajo la combinación antigua <i>Calotermes madagascariensis</i> y hoy ubicada en <i>Bifiditermes</i> (Kalotermitidae)— fue recolectada por Valter Kaudern en Sainte-Marie de Marovoay, Majunga, Madagascar (3 soldados y 2 formas larvarias). Los ejemplares nidificaban en un tocón de rama seca de un árbol de caucho introducido desde Brasil; durante el día se observó a los soldados mostrando las cabezas en las aberturas de sus galerías, estimándose que la colonia era probablemente pequeña.",
+     "src": [
+      "S0828"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "原始描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Wasmann（1897）研究（当时记作 <i>Calotermes madagascariensis</i>，现置于双裂白蚁属 <i>Bifiditermes</i>），马达加斯加双裂白蚁（<i>Bifiditermes madagascariensis</i>）模式产地为马达加斯加诺西贝岛（Nossi-Bé），由 Voeltzkow 采获；有翅成虫锈红色、体表光滑近无毛，头长略大于头宽且近圆形，前胸背板方形且宽不大于头壳。",
+     "text_en": "According to Wasmann (1897) (originally named <i>Calotermes madagascariensis</i>; now placed in <i>Bifiditermes</i>), <i>Bifiditermes madagascariensis</i> has its type locality at Nossi-Bé, Madagascar, collected by A. Voeltzkow; imagoes are ferruginous, polished, and nearly glabrous, with a rounded head slightly longer than wide and a quadrate pronotum no wider than the head.",
+     "text_es": "Según Wasmann (1897) (originalmente descrita como <i>Calotermes madagascariensis</i>; actualmente ubicada en <i>Bifiditermes</i>), <i>Bifiditermes madagascariensis</i> tiene su localidad tipo en Nossi-Bé, Madagascar, recolectada por A. Voeltzkow; los imagos son ferruginosos, brillantes y casi glabros, con cabeza redondeada ligeramente más larga que ancha y pronoto cuadrado no más ancho que la cabeza.",
+     "src": [
+      "S0520"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0828",
+   "citation": "Holmgren, N. 1909. Madagassische Termiten gesammelt von Valter Kaudern. Arkiv för Zoologi 5(13): 1–24.",
+   "url": "https://archive.org/details/biostor-184509"
+  },
+  {
+   "id": "S0520",
+   "citation": "Wasmann, E. 1897. Termiten von Madagaskar und Ostafrika. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 21(1): 137–182.",
+   "url": "https://archive.org/details/biostor-184523"
+  }
+ ]
+}

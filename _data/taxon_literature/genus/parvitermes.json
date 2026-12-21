@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "中美洲的种类",
@@ -83,6 +83,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分类描述",
+   "heading_en": "Taxonomic descriptions",
+   "heading_es": "Descripciones taxonómicas",
+   "paragraphs": [
+    {
+     "text": "据摘要，Scheffrahn 与 Křeček（1993）首次描述了采自古巴和多米尼加共和国的地下白蚁新种 <i>Parvitermes subtilis</i> 的兵蚁和工蚁，并提供了西印度群岛微白蚁属（<i>Parvitermes</i>）狭义物种的兵蚁检索表。",
+     "text_en": "According to the abstract of Scheffrahn & Křeček (1993), the soldier and worker castes of the new subterranean termite species <i>Parvitermes subtilis</i> from Cuba and the Dominican Republic were described for the first time, accompanied by a key to soldiers of West Indian species of <i>Parvitermes</i> sensu stricto.",
+     "text_es": "Según el resumen de Scheffrahn & Křeček (1993), se describieron por primera vez las castas de soldado y obrera de la nueva especie subterránea <i>Parvitermes subtilis</i> de Cuba y República Dominicana, junto con una clave para los soldados de las especies antillanas de <i>Parvitermes</i> sensu stricto.",
+     "src": [
+      "S1720"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -104,6 +119,11 @@
    "id": "S0884",
    "citation": "Scheffrahn, R. H., Roisin, Y., & Su, N.-Y. 1998. Greater Antillean Nasutitermitinae (Isoptera: Termitidae): Parvitermes dominicanae, a new subterranean termite from Hispaniola. Florida Entomologist 81(2): 179–187.",
    "url": "https://doi.org/10.2307/3496084"
+  },
+  {
+   "id": "S1720",
+   "citation": "Scheffrahn, R. H., & Křeček, J. 1993. Parvitermes subtilis, a new subterranean termite (Isoptera: Termitidae) from Cuba and the Dominican Republic. Florida Entomologist.",
+   "url": "https://doi.org/10.2307/3495793"
   }
  ],
  "originals": []

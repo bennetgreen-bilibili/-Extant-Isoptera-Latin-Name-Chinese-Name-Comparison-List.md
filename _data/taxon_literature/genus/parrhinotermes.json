@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "兵蚁单型与亚科内的位置",
@@ -31,8 +31,8 @@
    "paragraphs": [
     {
      "text": "棒鼻白蚁属（Parrhinotermes）现含 13 种，其中卡西棒鼻白蚁与瑞丽棒鼻白蚁 2 种产于中国（程冬保、杨兆芬 2014）。",
-     "text_en": "Parrhinotermes contains 13 species, two of them in China: 卡西棒鼻白蚁 and 瑞丽棒鼻白蚁 (Cheng & Yang 2014).",
-     "text_es": "Parrhinotermes reúne 13 especies, dos de ellas en China: 卡西棒鼻白蚁 y 瑞丽棒鼻白蚁 (Cheng y Yang 2014).",
+     "text_en": "Parrhinotermes contains 13 species, two of them in China: <i>Parrhinotermes khasii</i> and <i>Parrhinotermes ruiliensis</i> (Cheng & Yang 2014).",
+     "text_es": "Parrhinotermes reúne 13 especies, dos de ellas en China: <i>Parrhinotermes khasii</i> y <i>Parrhinotermes ruiliensis</i> (Cheng y Yang 2014).",
      "src": [
       "S0001"
      ]
@@ -76,6 +76,44 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分布与形态特征",
+   "heading_en": "Distribution and diagnostic characters",
+   "heading_es": "Distribución y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "根据 Maiti（2006）研究，棒鼻白蚁属（<i>Parrhinotermes</i>）由 Holmgren 于 1910 年以相等棒鼻白蚁（<i>Parrhinotermes aequalis</i>）为模式种建立，含 11 种，其中东洋区 10 种、澳大利亚区 1 种；该属与原鼻白蚁属（<i>Prorhinotermes</i>）近缘，二者均具单态兵蚁。",
+     "text_en": "According to Maiti (2006), <i>Parrhinotermes</i> was erected by Holmgren (1910) based on the type species <i>Parrhinotermes aequalis</i> and comprises 11 species (10 Oriental and 1 Australian); it is closely related to <i>Prorhinotermes</i> in possessing a monomorphic soldier caste.",
+     "text_es": "Según Maiti (2006), <i>Parrhinotermes</i> fue erigido por Holmgren (1910) sobre la especie tipo <i>Parrhinotermes aequalis</i> y comprende 11 especies (10 orientales y 1 australiana); está estrechamente relacionado con <i>Prorhinotermes</i> por presentar una casta de soldados monomórfica.",
+     "src": [
+      "S0720"
+     ]
+    },
+    {
+     "text": "根据 Maiti（2006）研究，棒鼻白蚁属（<i>Parrhinotermes</i>）有翅成虫头壳近圆形且显著扁平，囟靠前并具伸至后唇基的沟槽，复眼大而突出，尾须 2 节、无刺突；兵蚁头壳卵形扁平、前端收窄，囟近乎位于唇基旁，沟槽直达上唇顶端。",
+     "text_en": "According to Maiti (2006), imagoes of <i>Parrhinotermes</i> have a subcircular, considerably flattened head capsule, a forwardly placed fontanelle with a groove extending to the postclypeus, large bulging eyes, 2-jointed cerci, and no styli; soldiers have a flattened ovoid head narrowed anteriorly with the fontanelle placed close to the clypeus and a groove running to the apex of the labrum.",
+     "text_es": "Según Maiti (2006), los imagos de <i>Parrhinotermes</i> presentan cápsula cefálica subcircular y notablemente aplanada, fontanela anterior con un surco hasta el postclípeo, ojos grandes y prominentes, cercos de 2 artejos y ausencia de estilos; los soldados tienen la cabeza ovoide aplanada, estrechada anteriormente, con la fontanela próxima al clípeo y un surco que alcanza el ápice del labro.",
+     "src": [
+      "S0720"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "越南新种与工蚁形态记录",
+   "heading_en": "New species from Vietnam and COI barcoding",
+   "heading_es": "Nueva especie de Vietnam y código de barras COI",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Schiff 等（2023）研究（属级仍属狭义鼻白蚁科 <i>Rhinotermitidae</i>），作者基于越南南部的工蚁和兵蚁描述了棒鼻白蚁属（<i>Parrhinotermes</i>）第 14 个物种 <i>Parrhinotermes moliserratus</i>（首次在该属中描述并图示工蚁外部形态），并提供了 COI 条形码，系该属在东南亚大陆的首次记录。",
+     "text_en": "According to the abstract of Schiff et al. (2023) (<i>Parrhinotermes</i> remains in <i>Rhinotermitidae</i> sensu novo), a 14th species of the genus, <i>Parrhinotermes moliserratus</i>, was described from workers and soldiers in southern Vietnam—the first species in the genus with worker external morphology described and illustrated—alongside COI DNA barcoding.",
+     "text_es": "Según el resumen de Schiff et al. (2023) (<i>Parrhinotermes</i> permanece en <i>Rhinotermitidae</i> sensu novo), se describió la 14.ª especie del género, <i>Parrhinotermes moliserratus</i>, en el sur de Vietnam a partir de obreras y soldados, siendo la primera especie con morfología externa de la obrera ilustrada junto con su código de barras COI.",
+     "src": [
+      "S1795"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -97,6 +135,16 @@
    "id": "S0760",
    "citation": "Hill, G. F. 1927. Termites from the Australian region, Part I. Memoirs of the National Museum, Melbourne, 7: 5–120.",
    "url": "https://doi.org/10.24199/j.mmv.1927.7.01"
+  },
+  {
+   "id": "S0720",
+   "citation": "Maiti, P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.020.04"
+  },
+  {
+   "id": "S1795",
+   "citation": "Schiff, N. M., Myles, T. G., Pham, T. H., Lancaster, A., Scheffler, B. E., Hanner, R. & deWaard, J. D. 2023. A New Species of Parrhinotermes (Isoptera: Rhinotermitidae: Rhinotermitinae) from Vietnam. Transactions of the American Entomological Society 149(3).",
+   "url": "https://doi.org/10.3157/061.149.0302"
   }
  ],
  "originals": []

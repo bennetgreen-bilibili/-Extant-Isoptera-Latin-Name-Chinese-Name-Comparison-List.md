@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属级记录",
@@ -45,6 +45,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "布基纳法索传统建筑白蚁多样性与危害",
+   "heading_en": "Diversity and hut damage in southern Burkina Faso",
+   "heading_es": "Diversidad y daños en chozas de Burkina Faso meridional",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Sankara 等（2021）研究，在布基纳法索南部提贝莱皇庭建筑、保护区与农田 3 类生境的调查共记录原方白蚁属（<i>Procubitermes</i>）、钩白蚁属（<i>Ancistrotermes</i>）、大白蚁属（<i>Macrotermes</i>）、锯白蚁属（<i>Microcerotermes</i>）和三脉白蚁属（<i>Trinervitermes</i>）共 5 属 5 种；所检视的 77 座传统茅屋中有 93.50% 遭受不同程度白蚁侵害。",
+     "text_en": "According to the abstract of Sankara et al. (2021), belt-transect surveys across three ecosystems in southern Burkina Faso recorded five species in five genera (<i>Ancistrotermes</i>, <i>Macrotermes</i>, <i>Procubitermes</i>, <i>Microcerotermes</i>, and <i>Trinervitermes</i>); 93.50% of 77 examined royal-court huts at Tiébélé showed varying levels of termite attack.",
+     "text_es": "Según el resumen de Sankara et al. (2021), los muestreos en tres ecosistemas del sur de Burkina Faso registraron cinco especies en cinco géneros (<i>Ancistrotermes</i>, <i>Macrotermes</i>, <i>Procubitermes</i>, <i>Microcerotermes</i> y <i>Trinervitermes</i>); el 93.50% de 77 chozas examinadas en Tiébélé presentó daños por termitas.",
+     "src": [
+      "S1799"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "西非喜白蚁衣鱼宿主名录",
+   "heading_en": "West African termitophile silverfish hosts",
+   "heading_es": "Hospedadores de un tisanuro termitófilo en África occidental",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Smith（2026）整理的分类处理记录，分布于几内亚与科特迪瓦的喜白蚁衣鱼 <i>Pauronychella cubitermina</i> 被记录栖息于弯曲原方白蚁（<i>Procubitermes curvatus</i>）、催促近扭白蚁（<i>Pericapritermes urgens</i>）以及多种方白蚁属（<i>Cubitermes</i>）和基齿白蚁属（<i>Basidentitermes</i>）物种巢内。",
+     "text_en": "According to the abstract of Smith (2026), the termitophilous silverfish <i>Pauronychella cubitermina</i> (Guinea and Ivory Coast) is recorded in nests of <i>Procubitermes curvatus</i>, <i>Pericapritermes urgens</i>, and multiple species of <i>Cubitermes</i> and <i>Basidentitermes</i>.",
+     "text_es": "Según el resumen de Smith (2026), el tisanuro termitófilo <i>Pauronychella cubitermina</i> (Guinea y Costa de Marfil) se ha registrado en nidos de <i>Procubitermes curvatus</i>, <i>Pericapritermes urgens</i> y varias especies de <i>Cubitermes</i> y <i>Basidentitermes</i>.",
+     "src": [
+      "S1831"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "几内亚巢内喜白蚁缨尾目记录",
+   "heading_en": "Termitophilous silverfish host record in Guinea",
+   "heading_es": "Registro de pececillo de plata termitófilo en Guinea",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Smith（2026）整理的模式信息，喜白蚁物种 <i>Allonychella ruficauda ruficauda</i> 的模式产地为几内亚 Kakoulima，模式宿主及生态栖息巢为原方白蚁属（<i>Procubitermes</i>）的 <i>Procubitermes sjoestedti</i>（属白蚁科 <i>Termitidae</i>）。",
+     "text_en": "According to the abstract of Smith (2026), the type locality of the termitophile <i>Allonychella ruficauda ruficauda</i> is Kakoulima, Guinea, and its type host is <i>Procubitermes sjoestedti</i> (<i>Termitidae</i>).",
+     "text_es": "Según el resumen de Smith (2026), la localidad tipo del termitófilo <i>Allonychella ruficauda ruficauda</i> es Kakoulima, Guinea, y su hospedero tipo es <i>Procubitermes sjoestedti</i> (<i>Termitidae</i>).",
+     "src": [
+      "S1845"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -61,6 +106,21 @@
    "id": "S0747",
    "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
    "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
+  },
+  {
+   "id": "S1799",
+   "citation": "Sankara, A., Ilboudo, M. E., Yamkoulga, M., Ndiaye, A. B., Sanon, A. & Sanon, A. 2021. Diversity of termites (Blattodea Latreille, 1810) and their damage in the royal court of huts of Tiébélé and surrounding areas in Burkina Faso. Journal of Entomology and Zoology Studies 9(5).",
+   "url": "https://doi.org/10.22271/j.ento.2021.v9.i5e.8859"
+  },
+  {
+   "id": "S1831",
+   "citation": "Smith, G. B. 2026. Pauronychella cubitermina Silvestri 1918. Zenodo / Plazi TreatmentBank.",
+   "url": "https://doi.org/10.5281/zenodo.21183530"
+  },
+  {
+   "id": "S1845",
+   "citation": "Smith, G. B. 2026. Allonychella ruficauda subsp. ruficauda Silvestri 1918. Zenodo.",
+   "url": "https://doi.org/10.5281/zenodo.21183466"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "达荷美原始记述",
+   "heading_en": "Original description from Dahomey",
+   "heading_es": "Descripción original de Dahomey",
+   "paragraphs": [
+    {
+     "text": "根据 Sjöstedt（1925）研究，短小锯白蚁（<i>Microcerotermes nanulus</i>）模式标本采自达荷美阿瓜贡（Agouagon，存巴黎及斯德哥尔摩博物馆）；兵蚁近缘于细小锯白蚁（<i>Microcerotermes parvulus</i>）但体型更小，含上颚头长 1.55–1.66 mm、头宽 0.65–0.68 mm、上颚长 0.55–0.61 mm。",
+     "text_en": "According to Sjöstedt (1925), <i>Microcerotermes nanulus</i> was described from Agouagon, Dahomey (Paris and Stockholm Museums); soldiers are closest to <i>Microcerotermes parvulus</i> but even smaller, with head length with mandibles 1.55–1.66 mm, head width 0.65–0.68 mm, and mandible length 0.55–0.61 mm.",
+     "text_es": "Según Sjöstedt (1925), <i>Microcerotermes nanulus</i> se describió de Agouagon, Dahomey (Museos de París y Estocolmo); los soldados son muy cercanos a <i>Microcerotermes parvulus</i> pero aún más pequeños, con longitud cefálica con mandíbulas de 1,55–1,66 mm, anchura cefálica de 0,65–0,68 mm y longitud mandibular de 0,55–0,61 mm.",
+     "src": [
+      "S0516"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0516",
+   "citation": "Sjöstedt, Y. 1925. Neue Termiten aus Afrika und Madagaskar. Konowia 4: 53–55.",
+   "url": "https://archive.org/details/konowia-4-0053-0055"
+  }
+ ]
+}

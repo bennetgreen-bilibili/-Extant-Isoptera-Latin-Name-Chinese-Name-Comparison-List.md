@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类与分布",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "基于红外碳氮特征的快速识别",
+   "heading_en": "Infrared carbon–nitrogen identification",
+   "heading_es": "Identificación por carbono y nitrógeno mediante infrarrojos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Traoré 与 Jouquet（2026）研究，基于形态测量与近红外干生物量碳氮含量分析本地采获的 16 种白蚁（3 亚科 7 属 4 取食类群），净白蚁属（<i>Nitiditermes</i>）与大白蚁属（<i>Macrotermes</i>）、土白蚁属（<i>Odontotermes</i>）和三脉白蚁属（<i>Trinervitermes</i>）为主要属；红外碳氮比成功区分出勇猛大白蚁（<i>Macrotermes bellicosus</i>）、近明大白蚁（<i>Macrotermes subhyalinus</i>）、常见土白蚁（<i>Odontotermes vulgaris</i>）及 <i>Trinervitermes trinervius</i>。",
+     "text_en": "According to the abstract of Traoré and Jouquet (2026), morphometric and infrared carbon–nitrogen analyses of 16 harvested termite species (7 genera, 3 subfamilies) showed <i>Macrotermes</i>, <i>Nitiditermes</i>, <i>Odontotermes</i>, and <i>Trinervitermes</i> as the main genera, and successfully discriminated <i>Macrotermes bellicosus</i>, <i>Macrotermes subhyalinus</i>, <i>Odontotermes vulgaris</i>, and <i>Trinervitermes trinervius</i> by dry-biomass C and N signatures.",
+     "text_es": "Según el resumen de Traoré y Jouquet (2026), el análisis morfométrico y de carbono–nitrógeno por infrarrojos de 16 especies (7 géneros, 3 subfamilias) situó a <i>Macrotermes</i>, <i>Nitiditermes</i>, <i>Odontotermes</i> y <i>Trinervitermes</i> como géneros principales y permitió diferenciar <i>Macrotermes bellicosus</i>, <i>Macrotermes subhyalinus</i>, <i>Odontotermes vulgaris</i> y <i>Trinervitermes trinervius</i>.",
+     "src": [
+      "S1839"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0073",
    "citation": "Hellemans, S., Deligne, J., Roisin, Y., & Josens, G. 2021. Phylogeny and revision of the ‘Cubitermes complex’ termites (Termitidae: Cubitermitinae). Systematic Entomology 46: 224–238.",
    "url": "https://doi.org/10.1111/syen.12458"
+  },
+  {
+   "id": "S1839",
+   "citation": "Traoré, S., & Jouquet, P. 2026. Testing the infrared technique in identifying termite species based on indigenous knowledge. International Journal of Tropical Insect Science.",
+   "url": "https://doi.org/10.1007/s42690-026-01988-z"
   }
  ]
 }

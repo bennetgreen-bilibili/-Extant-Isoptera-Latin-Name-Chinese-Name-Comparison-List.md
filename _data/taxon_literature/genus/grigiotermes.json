@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "橡胶林中的丰度与属的建立",
@@ -23,6 +23,21 @@
      "text_es": "Según Carrijo et al. (2015), Mathews estableció <i>Grigiotermes</i> y <i>Ruptitermes</i> en 1977; antes de ello, todos los <i>Apicotermitinae</i> neotropicales se incluían en el único género <i>Anoplotermes</i> (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "大西洋森林北部新种描述",
+   "heading_en": "New species from the northern Atlantic Forest",
+   "heading_es": "Nueva especie del norte de la Mata Atlántica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Carvalho 等（2024）研究，结合形态特征（含肠道形态）与 DNA 数据，作者自巴西大西洋森林北部描述了白蚁科（Termitidae）尖白蚁亚科（Apicotermitinae）灰白蚁属（<i>Grigiotermes</i>）新种皮亚萨瓦灰白蚁（<i>Grigiotermes piassava</i>），描述了成虫与工蚁品级；该种似局限于圣弗朗西斯科河以北的大西洋森林受威胁区域。",
+     "text_en": "According to the abstract of Carvalho et al. (2024), morphological (including gut morphology) and DNA data supported describing <i>Grigiotermes piassava</i> (Termitidae: Apicotermitinae) from the imago and worker castes in the Brazilian Atlantic Forest; its distribution appears restricted to the northern sector above the São Francisco River.",
+     "text_es": "Según el resumen de Carvalho et al. (2024), datos morfológicos (incluida la morfología intestinal) y de ADN respaldaron la descripción de <i>Grigiotermes piassava</i> (Termitidae: Apicotermitinae) a partir de imagos y obreros en la Mata Atlántica brasileña, aparentemente restringida al sector norte más allá del río São Francisco.",
+     "src": [
+      "S1762"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -35,6 +50,11 @@
    "id": "S0300",
    "citation": "Carrijo, T. F.; Scheffrahn, R. H.; Jan Křeček. 2015. Compositermes bani sp.n. (Isoptera, Termitidae, Apicotermitinae), a new species of soldierless termite from Bolivia. Zootaxa.",
    "doi": "10.11646/zootaxa.3941.2.10"
+  },
+  {
+   "id": "S1762",
+   "citation": "Carvalho, A. F., Rocha, M. M., Koroiva, R., Monteiro, S. R. P. & Vasconcellos, A. 2024. New Species of Grigiotermes (Apicotermitinae, Termitidae) from the Northern Atlantic Forest, Delimited by Morphological and Molecular Data. Sociobiology.",
+   "url": "https://doi.org/10.13102/sociobiology.v71i1.9708"
   }
  ]
 }

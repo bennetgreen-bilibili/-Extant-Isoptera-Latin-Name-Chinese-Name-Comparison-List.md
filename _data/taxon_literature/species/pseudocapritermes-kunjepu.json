@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "新种描述",
+   "heading_en": "Species description",
+   "heading_es": "Descripción de la especie",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ipe 等（2020）研究（当时将伪扭白蚁属置于广义白蚁亚科 <i>Termitinae</i>，2024 年该亚科已拆分），基于兵蚁与工蚁形态特征在印度喀拉拉邦描述了昆杰普伪扭白蚁（<i>Pseudocapritermes kunjepu</i>），并提供印度伪扭白蚁属（<i>Pseudocapritermes</i>）兵蚁修订检索表与分布图。",
+     "text_en": "According to the abstract of Ipe et al. (2020), which placed <i>Pseudocapritermes</i> in the broad <i>Termitinae</i> (split in 2024), <i>Pseudocapritermes kunjepu</i> was described from Kerala, India based on soldier and worker morphology, accompanied by a revised soldier identification key for Indian <i>Pseudocapritermes</i> (18 species in the Oriental-endemic genus) and a distribution map.",
+     "text_es": "Según el resumen de Ipe et al. (2020), que situaron a <i>Pseudocapritermes</i> en <i>Termitinae</i> en sentido amplio (subdividida en 2024), se describió <i>Pseudocapritermes kunjepu</i> de Kerala, India, con base en morfología de soldados y obreras, junto con una clave revisada de soldados para las especies indias de <i>Pseudocapritermes</i> y un mapa de distribución.",
+     "src": [
+      "S1711"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1711",
+   "citation": "Ipe, C., Amina, P., Joseph, E., Vijayan, S. & Mathew, J. 2020. New species of termite Pseudocapritermes kunjepu Mathew sp. nov. (Blattodea: Termitidae: Termitinae) from India. Journal of Insect Biodiversity 19(1): 1–10.",
+   "url": "https://doi.org/10.12976/jib/2020.19.1.1"
+  }
+ ]
+}

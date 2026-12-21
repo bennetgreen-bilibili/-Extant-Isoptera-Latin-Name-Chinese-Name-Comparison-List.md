@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "兵蚁二型与琥珀化石",
@@ -46,6 +46,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "亚马逊木材野外天然耐腐试验中记录的白蚁属",
+   "heading_en": "Termite genera recorded in field durability tests of Amazonian woods",
+   "heading_es": "Géneros de termitas registrados en ensayos de durabilidad de maderas amazónicas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Corassa 等（2019）研究，在开阔地与林下 2 种环境中对 10 种亚马逊森林木材（试件尺寸 5 × 5 × 40 cm）开展了为期 660 天的野外天然耐腐试验。在供试木材上共观察到 4 个白蚁属：异白蚁属（<i>Heterotermes</i> sp.）、乳白蚁属（<i>Coptotermes</i> sp.）、狭鼻白蚁属（<i>Dolichorhinotermes</i> sp.）及戟白蚁属（<i>Armitermes</i> sp.）。其中 <i>Trattinnickia burserifolia</i>、<i>Hymenolobium petraeum</i>、<i>Qualea albiflora</i> 和 <i>Erisma uncinatum</i> 受白蚁蛀蚀较重，<i>Mezilaurus itauba</i> 在所有测试中耐腐性最强，而林下环境的木材强度损失最为显著。",
+     "text_en": "According to the abstract of Corassa et al. (2019), a 660-day field deterioration test of ten Amazonian tree species (5 × 5 × 40 cm wood specimens) conducted in open field and forest environments recorded four termite genera attacking the test woods: <i>Heterotermes</i> sp., <i>Coptotermes</i> sp., <i>Dolichorhinotermes</i> sp., and <i>Armitermes</i> sp. <i>Trattinnickia burserifolia</i>, <i>Hymenolobium petraeum</i>, <i>Qualea albiflora</i>, and <i>Erisma uncinatum</i> showed the greatest termite deterioration, <i>Mezilaurus itauba</i> exhibited the highest natural durability across all tests, and the forest environment produced the greatest loss of wood resistance.",
+     "text_es": "Según el resumen de Corassa et al. (2019), un ensayo de campo de 660 días con diez especies forestales amazónicas (probetas de 5 × 5 × 40 cm) en campo abierto y bosque registró cuatro géneros de termitas en la madera evaluada: <i>Heterotermes</i> sp., <i>Coptotermes</i> sp., <i>Dolichorhinotermes</i> sp. y <i>Armitermes</i> sp. <i>Trattinnickia burserifolia</i>, <i>Hymenolobium petraeum</i>, <i>Qualea albiflora</i> y <i>Erisma uncinatum</i> presentaron mayor deterioro, <i>Mezilaurus itauba</i> mostró la mayor durabilidad natural en todas las pruebas y el ambiente de bosque provocó la mayor pérdida de resistencia.",
+     "src": [
+      "S1685"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -57,6 +72,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1685",
+   "citation": "Corassa, J. D. N., Tiesen, C. M. A., Dall'Oglio, O. T., & Melo, R. R. de. (2019). Durabilidade natural de dez madeiras amazônicas sob condições de campo. Nativa, 7(6), 758-762.",
+   "url": "https://doi.org/10.31413/nativa.v7i6.7460"
   }
  ],
  "originals": []

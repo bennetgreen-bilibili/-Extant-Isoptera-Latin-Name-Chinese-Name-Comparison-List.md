@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "种名保留与肠道固氮菌",
@@ -53,6 +53,59 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道产氢富集菌群基因组草图",
+   "heading_en": "Draft genomes from hydrogenogenic gut enrichment cultures",
+   "heading_es": "Genomas borrador de cultivos de enriquecimiento hidrogenogénicos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wang 等（2015）研究，从澳大利亚破坏象白蚁（<i>Nasutitermes exitiosus</i>）肠道来源、以木聚糖为底物的产氢微生物富集菌群宏基因组中重建了 <i>Ruminoclostridium</i> sp. Ne3 的基因组草图；该菌很可能是此菌群中主要的半纤维素降解者。",
+     "text_en": "According to the abstract of Wang et al. (2015), a draft genome sequence of <i>Ruminoclostridium</i> sp. Ne3 was reconstructed from a xylan-grown hydrogenogenic microbial consortium derived from the Australian termite <i>Nasutitermes exitiosus</i>; the organism is likely the primary hemicellulose degrader in the consortium.",
+     "text_es": "Según el resumen de Wang et al. (2015), se reconstruyó el genoma borrador de <i>Ruminoclostridium</i> sp. Ne3 a partir de un consorcio microbiano hidrogenogénico cultivado en xilano derivado de <i>Nasutitermes exitiosus</i>, siendo probablemente el principal degradador de hemicelulosa del consorcio.",
+     "src": [
+      "S1208"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Wang 等（2015）另一项研究，自同一破坏象白蚁（<i>Nasutitermes exitiosus</i>）肠道产氢富集菌群宏基因组中亦重建了严格厌氧菌 <i>Clostridium</i> sp. Ne2 的基因组草图，该菌与 <i>Clostridium magnum</i> 亲缘最近，预测可发酵多种单糖。",
+     "text_en": "According to the abstract of a companion study by Wang et al. (2015), a draft genome sequence of <i>Clostridium</i> sp. Ne2 was reconstructed from the metagenome of a hydrogenogenic consortium derived from <i>Nasutitermes exitiosus</i>; it is most closely related to <i>Clostridium magnum</i> and is a strict anaerobe predicted to ferment a range of simple sugars.",
+     "text_es": "Según el resumen de otro estudio de Wang et al. (2015), se reconstruyó el genoma borrador de <i>Clostridium</i> sp. Ne2 a partir del metagenoma de un consorcio hidrogenogénico procedente de <i>Nasutitermes exitiosus</i>; es un anaerobio estricto emparentado con <i>Clostridium magnum</i> y capaz de fermentar azúcares simples.",
+     "src": [
+      "S1209"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "富集培养细菌基因组",
+   "heading_en": "Genome from gut enrichment culture",
+   "heading_es": "Genoma bacteriano de cultivo de enriquecimiento",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wang 等（2015）研究，从源自澳大利亚破坏象白蚁（<i>Nasutitermes exitiosus</i>）且以木聚糖为唯一碳源产氢的混合微生物富集培养物宏基因组中，重建了贝氏梭菌（<i>Clostridium beijerinckii</i>）Ne1 菌株的基因组草图，该菌株的半纤维素分解能力相对有限。",
+     "text_en": "According to the abstract of Wang et al. (2015), the draft genome of <i>Clostridium beijerinckii</i> strain Ne1 was reconstructed from the metagenome of a hydrogen-producing mixed-microbial enrichment culture obtained from the Australian termite <i>Nasutitermes exitiosus</i> fed xylan as a sole feedstock; the organism possesses relatively limited hemicellulolytic capacity.",
+     "text_es": "Según el resumen de Wang et al. (2015), el genoma borrador de la cepa Ne1 de <i>Clostridium beijerinckii</i> se reconstruyó a partir del metagenoma de un cultivo microbiano mixto productor de hidrógeno obtenido de la termita australiana <i>Nasutitermes exitiosus</i> con xilano como único sustrato; el organismo presenta una capacidad hemicelulolítica relativamente limitada.",
+     "src": [
+      "S1229"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "双三氟虫脲诱饵灭杀蚁丘试验",
+   "heading_en": "Mound elimination using bistrifluron bait",
+   "heading_es": "Eliminación de montículos con cebo de bistriflurón",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Webb 与 Mcclintock（2015）研究，在澳大利亚东南部对白蚁科（Termitidae）破坏象白蚁（<i>Nasutitermes exitiosus</i>）蚁丘投放双三氟虫脲（bistrifluron，商品 Xterm）粒状诱饵（处理丘 60 g、对照空白丘 120 g）后，全部 5 座处理蚁丘最终被灭杀（其中 4 座于第 26 周确认死亡并剖查，1 座在第 47 周仍有活动并于第 49 周剖查确认无活动），而 5 座对照蚁丘始终保持活跃；处理丘平均移走 39.1% 诱饵（对照 97%），且第 11 周起丘内温度已出现下降。",
+     "text_en": "According to the abstract of Webb and Mcclintock (2015), containerized bistrifluron pellet baits (Xterm; 60 g treated vs. 120 g blank control) placed in mounds of <i>Nasutitermes exitiosus</i> (Termitidae) in south-eastern Australia eliminated all five treated mounds (four dead and excavated at 26 wk; the fifth active until 47 wk and dead at 49 wk excavation), while all five controls remained active; treated colonies removed an average of 39.1% of bait (controls 97%), with reduced internal temperatures detected after 11 wk.",
+     "text_es": "Según el resumen de Webb y Mcclintock (2015), cebos de bistriflurón en gránulos (Xterm; 60 g tratados frente a 120 g en blanco) aplicados en montículos de <i>Nasutitermes exitiosus</i> (Termitidae) en el sureste de Australia eliminaron los cinco montículos tratados (cuatro excavados muertos a las 26 semanas y el quinto confirmado muerto a las 49 semanas), permaneciendo activos los cinco controles; las colonias tratadas retiraron en promedio un 39.1% del cebo (97% los controles) y mostraron menor temperatura interna tras 11 semanas.",
+     "src": [
+      "S1563"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -63,6 +116,26 @@
   {
    "id": "S0004",
    "citation": "Krishna K. et al. Treatise on the Isoptera of the world. Bulletin of the American Museum of Natural History 377, 2013."
+  },
+  {
+   "id": "S1208",
+   "citation": "Wang, H., Lin, H., Tran-Dinh, N., Li, D., Greenfield, P. & Midgley, D. J. 2015. Draft genome sequence of Ruminoclostridium sp. Ne3, Clostridia from an enrichment culture obtained from Australian subterranean termite, Nasutitermes exitiosus. Genome Announcements.",
+   "url": "https://doi.org/10.1128/genomea.00305-15"
+  },
+  {
+   "id": "S1209",
+   "citation": "Wang, H., Lin, H., Tran-Dinh, N., Li, D., Greenfield, P. & Midgley, D. J. 2015. Draft genome sequence of Clostridium sp. Ne2, Clostridia from an enrichment culture obtained from Australian subterranean termite, Nasutitermes exitiosus. Genome Announcements.",
+   "url": "https://doi.org/10.1128/genomea.00304-15"
+  },
+  {
+   "id": "S1229",
+   "citation": "Wang, H., Lin, H., Tran-Dinh, N., Li, D., Greenfield, P. & Midgley, D. J. 2015. Draft Genome Sequence of Clostridium beijerinckii Ne1, Clostridia from an Enrichment Culture Obtained from Australian Subterranean Termite, Nasutitermes exitiosus. Genome Announcements 3(3): e00303-15.",
+   "url": "https://doi.org/10.1128/genomea.00303-15"
+  },
+  {
+   "id": "S1563",
+   "citation": "Webb, G. A. & Mcclintock, C. 2015. Elimination of the Mound-Building Termite, Nasutitermes exitiosus (Isoptera: Termitidae) in South-Eastern Australia Using Bistrifluron Bait. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/tov232"
   }
  ],
  "originals": []

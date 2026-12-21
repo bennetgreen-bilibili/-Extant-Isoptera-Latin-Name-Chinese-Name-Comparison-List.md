@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "分布新记录",
+   "heading_en": "New distribution records",
+   "heading_es": "Nuevos registros de distribución",
+   "paragraphs": [
+    {
+     "text": "据摘要，Roy 等（2025）记录了印度四个邦 13 种白蚁的分布新记录，其中阿鲁纳恰尔邦和奥迪沙邦各新增 5 种，泰米尔纳德邦新增 2 种，西孟加拉邦新增 1 种；印度特有属安瓿白蚁属（<i>Ampoulitermes</i>）首次在泰米尔纳德邦被报道，近扭白蚁属（<i>Pericapritermes</i>）则首次在奥迪沙邦被报道。",
+     "text_en": "According to the abstract of Roy et al. (2025), new distributional records of 13 termite species were documented from four Indian states: five species each newly added to Arunachal Pradesh and Odisha, two to Tamil Nadu, and one to West Bengal. The Indian endemic genus <i>Ampoulitermes</i> (Mathur & Thapa, 1962) was reported for the first time from Tamil Nadu, and <i>Pericapritermes</i> (Silvestri, 1914) was reported for the first time from Odisha.",
+     "text_es": "Según el resumen de Roy et al. (2025), se documentaron nuevos registros de distribución de 13 especies de termitas en cuatro estados de la India: cinco especies añadidas a Arunachal Pradesh y cinco a Odisha, dos a Tamil Nadu y una a Bengala Occidental. El género endémico de la India <i>Ampoulitermes</i> (Mathur & Thapa, 1962) se registró por primera vez en Tamil Nadu y <i>Pericapritermes</i> (Silvestri, 1914) por primera vez en Odisha.",
+     "src": [
+      "S1243"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -34,6 +49,11 @@
    "id": "S0929",
    "citation": "Joseph, E.; Joseph, S.; Sandra, V. P.; Jerin, M. D.; Binu, A.; Radhika, B.; Samyuktha, S.; Renjith, L. M.; Mathew, J. 2024. A new species of an endemic termite Ampoulitermes zacharia sp.nov (Blattodea: Isoptera: Termitidae: Nasutitermitinae) from Idukki, Kerala, India. International Journal of Tropical Insect Science 44: 2857–2862. https://doi.org/10.1007/s42690-024-01387-2",
    "doi": "10.1007/s42690-024-01387-2"
+  },
+  {
+   "id": "S1243",
+   "citation": "Roy, M., Basak, J., Baraik, B., & Rajmohana, K. 2025. New state records and distributional range extensions of termite species in India. ENTOMON 50(3).",
+   "url": "https://doi.org/10.33307/entomon.v50i3.1531"
   }
  ],
  "originals": [

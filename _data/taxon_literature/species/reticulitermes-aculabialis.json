@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "三个品级的精巢面积比",
@@ -30,12 +30,52 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "品级间内表皮厚度与蛋白基因表达",
+   "heading_en": "Endocuticle thickness and protein gene expression across castes",
+   "heading_es": "Espesor de la endocutícula y expresión génica entre castas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rasheed 等（2019）研究，尖唇散白蚁（<i>Reticulitermes aculabialis</i>）工蚁头部内表皮最厚（7.88±1.67 µm），约为兵蚁的 3 倍和有翅成虫的 9 倍，而有翅成虫头、胸、腹部内表皮最薄（分别为 0.86±0.15、0.76±0.24 与 0.52±0.17 µm）；转录组与 qRT-PCR 显示所选 5 个 RR-1 家族内表皮蛋白基因（<i>SgAbd-2</i>、<i>SgAbd-9</i>、<i>Abd-5</i>、<i>SgAbd-2-like</i> 与 <i>Abd-4-like</i>）在工蚁中的表达量均高于兵蚁与有翅成虫。",
+     "text_en": "According to the abstract of Rasheed et al. (2019), the head endocuticle of <i>Reticulitermes aculabialis</i> workers (7.88±1.67 µm) was approximately three-fold and nine-fold thicker than in soldiers and alates, respectively, whereas alates had the thinnest endocuticles in the head (0.86±0.15 µm), thorax (0.76±0.24 µm), and abdomen (0.52±0.17 µm); qRT-PCR of five RR-1 endocuticular genes (<i>SgAbd-2</i>, <i>SgAbd-9</i>, <i>Abd-5</i>, <i>SgAbd-2-like</i>, and <i>Abd-4-like</i>) showed higher expression in workers than in soldiers and alates.",
+     "text_es": "Según el resumen de Rasheed et al. (2019), la endocutícula cefálica de las obreras de <i>Reticulitermes aculabialis</i> (7,88±1,67 µm) fue unas tres veces más gruesa que en soldados y nueve veces más que en alados, siendo más delgada en cabeza (0,86±0,15 µm), tórax (0,76±0,24 µm) y abdomen (0,52±0,17 µm) de los alados; el qRT-PCR de cinco genes RR-1 (<i>SgAbd-2</i>, <i>SgAbd-9</i>, <i>Abd-5</i>, <i>SgAbd-2-like</i> y <i>Abd-4-like</i>) mostró mayor expresión en obreras que en soldados y alados.",
+     "src": [
+      "S1524"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "缺同种雄虫时的种间杂交偏好",
+   "heading_en": "Preference for hybrid mating over parthenogenesis",
+   "heading_es": "Preferencia por apareamiento híbrido frente a partenogénesis",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wu 等（2024）研究，在缺少同种雄虫条件下，尖唇散白蚁（<i>Reticulitermes aculabialis</i>）雌虫与黄胸散白蚁（<i>Reticulitermes flaviceps</i>）雄虫形成的尾随配对较雌—雌配对更为普遍且稳定。配对中断时雌虫会更长时间等待异种雄虫，且双方确能交配并产出杂交后代，提示种间杂交与重组是生殖策略权衡的重要组成部分。",
+     "text_en": "According to the abstract of Wu et al. (2024), when conspecific males were absent, tandem pairs between female <i>Reticulitermes aculabialis</i> and male <i>Reticulitermes flaviceps</i> were more prevalent and stable than female–female tandems. Females paused longer waiting for <i>Reticulitermes flaviceps</i> males after separations, mated, and produced hybrid offspring.",
+     "text_es": "Según el resumen de Wu et al. (2024), en ausencia de machos coespecíficos, los tándems entre hembras de <i>Reticulitermes aculabialis</i> y machos de <i>Reticulitermes flaviceps</i> resultaron más frecuentes y estables que entre dos hembras, produciendo descendencia híbrida.",
+     "src": [
+      "S1957"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1524",
+   "citation": "Rasheed, H., Ye, C., Meng, Y., Ran, Y., Li, J. & Su, X. 2019. Comparative transcriptomic analysis and endocuticular protein gene expression of alate adults, workers and soldiers of the termite Reticulitermes aculabialis. BMC Genomics 20: 760.",
+   "url": "https://doi.org/10.1186/s12864-019-6149-4"
+  },
+  {
+   "id": "S1957",
+   "citation": "Wu, J., Wang, J., Yue, Z., Jiang, Q., Guo, R., & Jia, B. 2024. Termite females prefer hybrid mating to parthenogenesis when conspecific males are absent. Ecological Entomology.",
+   "url": "https://doi.org/10.1111/een.13331"
   }
  ],
  "originals": [

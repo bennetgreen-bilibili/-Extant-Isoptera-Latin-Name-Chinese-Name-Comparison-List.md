@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "海拔记录与形态重描述",
@@ -46,6 +46,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "后肠副基体共生鞭毛虫新属新种",
+   "heading_en": "New hindgut parabasalid symbiont genus and species",
+   "heading_es": "Nuevo género y especie de simbionte parabasalido intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Hehenberger 等（2023）研究，作者自南美皱白蚁属（<i>Rugitermes</i>）宿主后肠描述了 Calonymphidae 科 <i>Snyderella</i> 属 4 个新种，并自宽颈皱白蚁（<i>Rugitermes laticollis</i>）报道了新属 <i>Daimonympha</i>；其 SSU rRNA 基因序列支持其独立地位，且该细胞前端（含多个核鞭毛器）可呈快速、平滑且持续的旋转运动，表现出与少数远缘 Cristamonadea 类似的平行演化特征。",
+     "text_en": "According to the abstract of Hehenberger et al. (2023), four new species of <i>Snyderella</i> (Calonymphidae, Parabasalia) were described from South American <i>Rugitermes</i> hosts, along with a new genus, <i>Daimonympha</i>, from <i>Rugitermes laticollis</i>; SSU rRNA sequences corroborated its distinctness, and <i>Daimonympha</i> shares a rare, rapid, continuous rotation of the anterior end (including multiple karyomastigont nuclei) in parallel with distantly related Cristamonadea.",
+     "text_es": "Según el resumen de Hehenberger et al. (2023), se describieron cuatro nuevas especies de <i>Snyderella</i> (Calonymphidae, Parabasalia) en hospedadores sudamericanos de <i>Rugitermes</i> y el nuevo género <i>Daimonympha</i> en <i>Rugitermes laticollis</i>; su secuencia de ARNr SSU corroboró su singularidad, y exhibe una rotación rápida, suave y continua del extremo anterior (con múltiples núcleos cariomastigontes) en paralelo con Cristamonadea lejanamente emparentadas.",
+     "src": [
+      "S1745"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -58,6 +73,11 @@
    "id": "S0762",
    "citation": "Snyder, T. E. 1957. A new Rugitermes from Bolivia (Isoptera, Kalotermitidae). Proceedings of the Entomological Society of Washington, 59(2): 81–82.",
    "url": "https://archive.org/details/proceedingsofent5960195758ento"
+  },
+  {
+   "id": "S1745",
+   "citation": "Hehenberger, E., Boscaro, V., James, E. R., Hirakawa, Y., Trznadel, M., Mtawali, M., Fiorito, R., del Campo, J., Karnkowska, A., Kolísko, M., Irwin, N. A. T. & Mathur, V. 2023. New Parabasalia symbionts Snyderella spp. and Daimonympha gen. nov. from South American Rugitermes termites and the parallel evolution of a cell with a rotating “head”. Journal of Eukaryotic Microbiology.",
+   "url": "https://doi.org/10.1111/jeu.12987"
   }
  ]
 }

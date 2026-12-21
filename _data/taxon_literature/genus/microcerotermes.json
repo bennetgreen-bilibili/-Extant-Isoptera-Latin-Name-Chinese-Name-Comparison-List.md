@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "新几内亚区系修订与生境分布",
@@ -106,6 +106,66 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道细菌群落与宿主协同演化",
+   "heading_en": "Gut bacterial community and host coevolution",
+   "heading_es": "Comunidad bacteriana intestinal y coevolución con el hospedador",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Hongoh 等（2005）研究，对 4 种锯白蚁属（<i>Microcerotermes</i>）和 4 种散白蚁属（<i>Reticulitermes</i>）共 32 个巢群的 16S rRNA 分析表明，同属内肠道细菌群落结构高度相似（锯白蚁属和散白蚁属种间分别共享 18% 和 50% 的细菌系统型），而两属间仅共享 1 个系统型；所分析 960 个克隆中有 95% 归入分布在 15 个细菌门中的白蚁单系类群，支持多数肠道细菌与白蚁宿主长期协同演化。",
+     "text_en": "According to the abstract of Hongoh et al. (2005), 16S rRNA profiling of 32 colonies representing four <i>Microcerotermes</i> species and four <i>Reticulitermes</i> species showed strongly similar gut bacterial communities within each genus (18% and 50% phylotype sharing between congeneric species, respectively) versus only one shared phylotype between genera; 95% of 960 clones fell into monophyletic termite clusters across 15 bacterial phyla, supporting coevolution of specific gut symbionts with their termite hosts.",
+     "text_es": "Según el resumen de Hongoh et al. (2005), el análisis de ARNr 16S de 32 colonias de cuatro especies de <i>Microcerotermes</i> y cuatro de <i>Reticulitermes</i> mostró comunidades bacterianas intestinales muy similares dentro de cada género (18% y 50% de filotipos compartidos entre especies congenéricas, respectivamente), frente a un solo filotipo compartido entre géneros; el 95% de los 960 clones perteneció a clústeres monofiléticos de termitas repartidos en 15 filos bacterianos, respaldando la coevolución con sus hospedadores.",
+     "src": [
+      "S0940"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "热改性巨竹的抗白蚁性能（据摘要）",
+   "heading_en": "Termite resistance of thermally modified Dendrocalamus asper bamboo (from abstract)",
+   "heading_es": "Resistencia a termitas del bambú Dendrocalamus asper modificado térmicamente (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Manalo 与 Garcia（2012）研究，在初榨椰子油中于 140–200 ℃ 下热处理 30–120 min 可显著提高巨竹（<i>Dendrocalamus asper</i>）抗锯白蚁属（<i>Microcerotermes</i>）种类 <i>Microcerotermes losbañosensis</i> 蛀蚀的能力（依据失重与目测评估）。200 ℃ 时抗性提升最为显著，而延长处理时间仅在较低温度下呈现正向效应。",
+     "text_en": "According to the abstract of Manalo and Garcia (2012), thermal modification of <i>Dendrocalamus asper</i> bamboo in virgin coconut oil at 140–200 °C for 30–120 min significantly improved resistance against <i>Microcerotermes losbañosensis</i> based on mass loss and visual ratings. Enhancement peaked at 200 °C, while prolonged treatment duration improved resistance only at lower temperatures.",
+     "text_es": "Según el resumen de Manalo y Garcia (2012), la modificación térmica del bambú <i>Dendrocalamus asper</i> en aceite de coco virgen a 140–200 °C durante 30–120 min mejoró significativamente su resistencia frente a <i>Microcerotermes losbañosensis</i> según la pérdida de masa y la evaluación visual. El mayor efecto se alcanzó a 200 °C, mientras que la duración prolongada solo resultó beneficiosa a temperaturas más bajas.",
+     "src": [
+      "S1583"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "病原真菌生防试验",
+   "heading_en": "Entomopathogenic fungal bioassays",
+   "heading_es": "Bioensayos con hongos entomopatógenos",
+   "paragraphs": [
+    {
+     "text": "据摘要，Gutiérrez 等（2005）在哥伦比亚马格达莱纳省桉属（<i>Eucalyptus</i>）人工林采集锯白蚁属（<i>Microcerotermes</i>）工蚁，于 25 °C、相对湿度 59.5% 的黑暗条件下测定淡紫拟青霉（<i>Paecilomyces lilacinus</i>）和金龟子绿僵菌（<i>Metarhizium anisopliae</i>）的致病力。结果显示淡紫拟青霉与对照总体差异不显著（P = 0.51），但不同浓度间差异显著（3×10^8 conidia/mL 死亡率最高，2 天 DL50 为 1.78×10^8 conidia/mL）；金龟子绿僵菌各浓度与对照间差异显著（P < 0.001），且两菌在死虫体表的产孢量均以 3×10^8 conidia/mL 最高。",
+     "text_en": "According to the abstract of Gutiérrez et al. (2005), laboratory bioassays at 25 °C and 59.5% relative humidity in darkness tested <i>Paecilomyces lilacinus</i> and <i>Metarhizium anisopliae</i> against <i>Microcerotermes</i> sp. workers from <i>Eucalyptus</i> plantations in Magdalena, Colombia. Overall mortality with <i>Paecilomyces lilacinus</i> did not differ significantly from the control (P = 0.51), though differences among concentrations were significant (highest mortality at 3×10^8 conidia/mL; 2-day LD50 = 1.78×10^8 conidia/mL). <i>Metarhizium anisopliae</i> caused significant mortality across concentrations relative to the control (P < 0.001), and conidiation on cadavers peaked at 3×10^8 conidia/mL for both fungi.",
+     "text_es": "Según el resumen de Gutiérrez et al. (2005), bioensayos de laboratorio (25 °C, 59,5 % de humedad relativa en oscuridad) evaluaron <i>Paecilomyces lilacinus</i> y <i>Metarhizium anisopliae</i> sobre obreras de <i>Microcerotermes</i> sp. de plantaciones de <i>Eucalyptus</i> en Magdalena, Colombia. <i>Paecilomyces lilacinus</i> no difirió significativamente del control en conjunto (P = 0,51), aunque varió entre concentraciones (mayor mortalidad a 3×10^8 conidios/mL; DL50 a 2 días = 1,78×10^8 conidios/mL). <i>Metarhizium anisopliae</i> produjo mortalidad significativa respecto al control (P < 0,001), y la esporulación sobre cadáveres alcanzó su máximo a 3×10^8 conidios/mL para ambos hongos.",
+     "src": [
+      "S1718"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "西巴布亚白蚁巢分布与寄主树记录（印度尼西亚）",
+   "heading_en": "Termite nest distribution and host trees in West Papua (Indonesia)",
+   "heading_es": "Distribución de nidos y árboles hospedadores en Papúa Occidental (Indonesia)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Subekti 等（2018）研究，在印度尼西亚西巴布亚采用样线法（长宽间隔 50 m）调查白蚁巢分布，共在 10 种寄主树上记录 35 个白蚁巢，栖息 3 个白蚁属：锯白蚁属（<i>Microcerotermes</i>）、长足白蚁属（<i>Longipeditermes</i>）和瓢白蚁属（<i>Bulbitermes</i>）；其中锯白蚁属最常见，在几乎所有观测点均有广泛分布。",
+     "text_en": "According to the abstract of Subekti et al. (2018), a transect survey (50 m width and length intervals) in West Papua, Indonesia, recorded 35 termite nests on 10 host tree species harboring three genera: <i>Microcerotermes</i>, <i>Longipeditermes</i>, and <i>Bulbitermes</i>. <i>Microcerotermes</i> was the most commonly encountered genus and was widely distributed across nearly all observation points.",
+     "text_es": "Según el resumen de Subekti et al. (2018), un muestreo por transectos (intervalos de 50 m) en Papúa Occidental, Indonesia, registró 35 nidos de termitas en 10 especies de árboles hospedadores con tres géneros: <i>Microcerotermes</i>, <i>Longipeditermes</i> y <i>Bulbitermes</i>. <i>Microcerotermes</i> fue el género más común y se distribuyó ampliamente en casi todos los puntos de observación.",
+     "src": [
+      "S1687"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -142,6 +202,26 @@
    "id": "S0114",
    "citation": "Hill, G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Commonwealth of Australia, Melbourne, 479 pp.",
    "url": "https://nla.gov.au/nla.obj-911352544"
+  },
+  {
+   "id": "S0940",
+   "citation": "Hongoh, Y., Deevong, P., Inoue, T., Moriya, S., Trakulnaleamsai, S., Ohkuma, M., Vongkaluang, C. & Noparatnaraporn, N. 2005. Intra- and interspecific comparisons of bacterial diversity and community structure support coevolution of gut microbiota and termite host. Applied and Environmental Microbiology 71(11): 6590–6599.",
+   "url": "https://doi.org/10.1128/aem.71.11.6590-6599.2005"
+  },
+  {
+   "id": "S1583",
+   "citation": "Manalo, R. D. & Garcia, C. M. 2012. Termite Resistance of Thermally-Modified Dendrocalamus asper (Schultes f.) Backer ex Heyne. Insects 3(2): 390.",
+   "url": "https://doi.org/10.3390/insects3020390"
+  },
+  {
+   "id": "S1718",
+   "citation": "Gutiérrez G., A. I., Saldarriaga O., Y., Uribe S., S., Zuluaga A., M. P., & Pineda G., F. 2005. Pathogenicity of Paecilomyces lilacinus and Metarhizium anisopliae on Microcerotermes sp. termites (Isoptera: Termitidae). Revista Colombiana de Entomología 31(1).",
+   "url": "https://doi.org/10.25100/socolen.v31i1.9406"
+  },
+  {
+   "id": "S1687",
+   "citation": "Subekti, N., Nurvaizah, I., Nunaki, J. H., & Wambrau, H. L. (2018). Biodiversity and distribution of termite nests in West Papua, Indonesia. Biodiversitas Journal of Biological Diversity, 19(5), 1659-1664.",
+   "url": "https://doi.org/10.13057/biodiv/d190509"
   }
  ],
  "originals": []

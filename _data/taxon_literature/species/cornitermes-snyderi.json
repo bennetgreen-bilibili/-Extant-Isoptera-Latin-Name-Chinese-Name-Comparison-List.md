@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "与客白蚁的可能关系",
@@ -15,6 +15,51 @@
      "text_es": "En el estudio de Scheffrahn (2014), aunque <i>Inquilinitermes johnchapmani</i> no es inquilina en nidos de <i>Constrictotermes</i>, se considera probable su asociación con nidos de <i>Cornitermes snyderi</i>, lo que sugiere que este inquilino podría vivir en nidos de <i>Cornitermes snyderi</i>; es la única afirmación del estudio sobre el sitio de nidificación de la especie. (Según el resumen.)"
     }
    ]
+  },
+  {
+   "heading": "牧场蚁丘的种—面积关系与共生群落",
+   "heading_en": "Species-area relationship in pasture mounds",
+   "heading_es": "Relación especie-área en montículos de pastizal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 da Cunha 和 Morais（2010）研究，在巴西戈亚尼亚一处 1 公顷牧场中，地表蚁丘多由斯奈德角象白蚁（<i>Cornitermes snyderi</i>）建造，并栖居其他白蚁客居种及喜白蚁生物；面积更大、年代更久的蚁丘倾向容纳更多物种，呈现约每 3 m² 基部面积 5 个物种的种—面积关系。",
+     "text_en": "According to the abstract of da Cunha and Morais (2010), across a one-hectare pasture in Goiânia, Brazil, most epigeal mounds belonged to <i>Cornitermes snyderi</i> and sheltered inquiline termite species and termitophiles; larger, older mounds tended to host more species, approximating five species per nearly 3 m² of basal area.",
+     "text_es": "Según el resumen de da Cunha y Morais (2010), en una hectárea de pastizal en Goiânia, Brasil, la mayoría de los montículos epigeos pertenecían a <i>Cornitermes snyderi</i> y albergaban termitas inquilinas y termitófilos; los montículos más grandes y antiguos tendían a contener más especies, con una relación aproximada de cinco especies por casi 3 m² de área basal.",
+     "src": [
+      "S1137"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁丘空间分布",
+   "heading_en": "Spatial distribution of mounds",
+   "heading_es": "Distribución espacial de montículos",
+   "paragraphs": [
+    {
+     "text": "据摘要，Peres Filho 等（2012）在巴西马托格罗索州波尔图埃斯佩里迪昂一块 581.27 公顷的柚木（<i>Tectona grandis</i>）人工林中调查了斯奈德角象白蚁（<i>Cornitermes snyderi</i>）的蚁丘分布。GPS 定位与 Morisita 指数分析显示，其蚁丘呈聚集的负二项分布；这些巢未影响柚木的胸高围生长，被巢环绕的树木亦未观察到明显受害。",
+     "text_en": "According to the abstract of Peres Filho et al. (2012), mounds of <i>Cornitermes snyderi</i> were mapped with GPS in a 581.27 ha teak (<i>Tectona grandis</i>) plantation in Porto Esperidião, Mato Grosso, Brazil. Using Morisita's index, the spatial distribution of mounds was found to be aggregated (negative binomial). Nests did not affect tree growth measured by circumference at breast height, and no damage was observed on trees surrounded by nests.",
+     "text_es": "Según el resumen de Peres Filho et al. (2012), los montículos de <i>Cornitermes snyderi</i> se cartografiaron mediante GPS en una plantación de teca (<i>Tectona grandis</i>) de 581,27 ha en Porto Esperidião, Mato Grosso, Brasil. Mediante el índice de Morisita, la distribución espacial de los montículos resultó agregada (binomial negativa). Los nidos no afectaron el crecimiento de los árboles medido por la circunferencia a la altura del pecho, y no se observaron daños en los árboles rodeados por nidos.",
+     "src": [
+      "S1262"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巴西中部洪泛区“murundus”土堆的蚁巢起源假说（据摘要）",
+   "heading_en": "Termite-origin hypothesis for floodplain 'murundus' mounds (from abstract)",
+   "heading_es": "Hipótesis del origen termítico de los montículos «murundus» (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 De Oliveira-Filho（1992）研究，在巴西马托格罗索州库亚巴地区 5.065 ha 的季节性洪泛草场（campo de murundus）中测绘了直径 0.2–22.0 m、高 0.1–1.1 m 的土堆。其中 445 个小土堆（直径 < 0.8 m）呈聚集分布，占面积 0.1%，实为戟白蚁属（<i>Armitermes</i>）种类 <i>Armitermes euamignathus</i> 修筑的小巢；80 个大土堆（直径 > 0.8 m）呈均匀分布，占面积 6.3%，其顶部由斯奈德角象白蚁（<i>Cornitermes snyderi</i>）与贝奎特角象白蚁（<i>Cornitermes bequaerti</i>）筑建大型蚁巢。土壤分析显示土堆与蚁巢土壤质地更细、pH 更低且矿质养分更高，支持该类土堆主要由多代白蚁持续筑巢与巢体风化退化形成。",
+     "text_en": "According to the abstract of De Oliveira-Filho (1992), earthmounds (‘murundus’, diameter 0.2–22.0 m, height 0.1–1.1 m) were mapped across a 5.065 ha floodplain savanna near Cuiabá, Mato Grosso, Brazil. The 445 smaller mounds (< 0.8 m diameter; 0.1% area) were clumped and represented nests of <i>Armitermes euamignathus</i>, whereas the 80 larger mounds (> 0.8 m; 6.3% area) were uniformly distributed and crowned with large nests built by <i>Cornitermes snyderi</i> and <i>Cornitermes bequaerti</i>. Mound and nest soils were finer-textured, lower in pH, and richer in mineral nutrients than surrounding soils, supporting a termite-origin hypothesis.",
+     "text_es": "Según el resumen de De Oliveira-Filho (1992), se cartografiaron montículos de tierra («murundus», de 0.2–22.0 m de diámetro y 0.1–1.1 m de altura) en un campo inundable de 5.065 ha en Cuiabá (Mato Grosso, Brasil). Los 445 montículos pequeños (< 0.8 m; 0.1% del área) presentaron distribución agregada y eran nidos de <i>Armitermes euamignathus</i>, mientras que los 80 mayores (> 0.8 m; 6.3% del área) eran uniformes y estaban coronados por grandes nidos de <i>Cornitermes snyderi</i> y <i>Cornitermes bequaerti</i>. Los suelos de montículos y nidos resultaron más finos, más ácidos y más ricos en nutrientes minerales, respaldando un origen por actividad constructora y degradación sucesiva de nidos.",
+     "src": [
+      "S1889"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +67,21 @@
    "id": "S0351",
    "citation": "Scheffrahn, R. H. 2014. Inquilinitermes johnchapmani, a New Termite (Isoptera: Termitidae: Termitinae) from the Llanos of North Central Bolivia. Sociobiology 61(1): 95-99.",
    "doi": "10.13102/sociobiology.v61i1.95-99"
+  },
+  {
+   "id": "S1137",
+   "citation": "da Cunha, H. F. & Morais, P. P. A. M. 2010. Relação Espécie-Área em Cupinzeiros de Pastagem, Goiânia-GO, Brasil. EntomoBrasilis 3(3).",
+   "url": "https://doi.org/10.12741/ebrasilis.v3i3.102"
+  },
+  {
+   "id": "S1262",
+   "citation": "Peres Filho, O., Souza, J. C. de, Souza, M. D. de, & Dorval, A. 2012. Distribuição espacial de cupinzeiros de Cornitermes snyderi (Isoptera: Termitidae) e sua associação com teca. Pesquisa Florestal Brasileira 32(70): 59.",
+   "url": "https://doi.org/10.4336/2012.pfb.32.70.59"
+  },
+  {
+   "id": "S1889",
+   "citation": "De Oliveira-Filho, A. T. 1992. Floodplain 'murundus' of Central Brazil: evidence for the termite-origin hypothesis. Journal of Tropical Ecology.",
+   "url": "https://doi.org/10.1017/s0266467400006027"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "分布记录与寄主危害",
+   "heading_en": "Distribution records and host damage",
+   "heading_es": "Registros de distribución y daños en hospedadores",
+   "paragraphs": [
+    {
+     "text": "根据 Oshima（1920）研究，吕宋象白蚁（<i>Nasutitermes luzonicus</i>，当时置于旧组合 <i>Eutermes (Grallatotermes) luzonicus</i>，后由 Light 与 Wilson 于 1936 年移入象白蚁属 <i>Nasutitermes</i>）分布于菲律宾吕宋岛的圣胡安德尔蒙特（San Juan del Monte）、拉斯皮尼亚斯（Las Piñas）与帕埃特（Paete），以及班乃岛的蒂比亚奥（Tibiao）与伊巴海（Ibajay）。该研究记录该种可危害牛蹄豆（<i>Pithecellobium dulce</i>，原文拼作 <i>Pithecolobium dulce</i>）、紫槟榔青（<i>Spondias purpurea</i>）、竹类与椰子树（<i>Cocos</i>），且经常侵入房屋蛀蚀木质构件。",
+     "text_en": "According to Oshima (1920), <i>Nasutitermes luzonicus</i>—placed at the time under the combination <i>Eutermes (Grallatotermes) luzonicus</i> and later transferred to <i>Nasutitermes</i> by Light and Wilson (1936)—was recorded from San Juan del Monte, Las Piñas, and Paete on Luzon, as well as Tibiao and Ibajay on Panay, Philippines. The study reported that this species attacks <i>Pithecellobium dulce</i> (spelled <i>Pithecolobium dulce</i> in the text), <i>Spondias purpurea</i>, bamboos, and coconut palms (<i>Cocos</i>), and very frequently enters houses to attack wooden parts.",
+     "text_es": "Según Oshima (1920), <i>Nasutitermes luzonicus</i> —ubicada entonces bajo la combinación <i>Eutermes (Grallatotermes) luzonicus</i> y transferida posteriormente a <i>Nasutitermes</i> por Light y Wilson (1936)— fue registrada en San Juan del Monte, Las Piñas y Paete en Luzón, así como en Tibiao e Ibajay en Panay, Filipinas. El estudio señaló que ataca <i>Pithecellobium dulce</i> (escrito <i>Pithecolobium dulce</i> en el texto), <i>Spondias purpurea</i>, bambúes y cocoteros (<i>Cocos</i>), y entra con mucha frecuencia en las viviendas para dañar las partes de madera.",
+     "src": [
+      "S0869"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0869",
+   "citation": "Oshima, M. 1920. Philippine termites collected by R. C. McGregor, with descriptions of one new genus and nine new species. The Philippine Journal of Science 17(5): 489–512.",
+   "url": "https://archive.org/details/biostor-105561"
+  }
+ ]
+}

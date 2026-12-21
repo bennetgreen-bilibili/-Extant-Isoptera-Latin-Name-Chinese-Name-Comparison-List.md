@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "北澳稀树草原的群落组成",
@@ -375,6 +375,180 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "后肠菌群宏基因组与木质纤维素降解",
+   "heading_en": "Hindgut microbiome metagenomics and lignocellulose degradation",
+   "heading_es": "Metagenómica del microbioma del intestino posterior y degradación de lignocelulosa",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Warnecke 等（2007）研究，对一种不含纤维素发酵原生动物的食木象白蚁属（<i>Nasutitermes</i>）后肠囊细菌群落开展的宏基因组分析发现了大量多样的纤维素和木聚糖水解细菌基因，其中许多在体内表达或具离体纤维素酶活性；螺旋体和纤维杆菌类群参与肠道木质纤维素降解，同时揭示了氢代谢、二氧化碳还原产乙酸和固氮等共生功能。",
+     "text_en": "According to the abstract of Warnecke et al. (2007), metagenomic analysis of the bacterial community in the hindgut paunch of a wood-feeding <i>Nasutitermes</i> species lacking cellulose-fermenting protozoa revealed a large, diverse repertoire of bacterial genes for cellulose and xylan hydrolysis, many expressed in vivo or active in vitro; spirochete and fibrobacter lineages were implicated in lignocellulose degradation alongside H2 metabolism, CO2-reductive acetogenesis, and N2 fixation.",
+     "text_es": "Según el resumen de Warnecke et al. (2007), el análisis metagenómico de la comunidad bacteriana de la bolsa del intestino posterior de una especie xilófaga de <i>Nasutitermes</i> carente de protozoos fermentadores de celulosa reveló un amplio y diverso conjunto de genes bacterianos para la hidrólisis de celulosa y xilano, muchos expresados in vivo o con actividad celulasa in vitro; se implicó a espiroquetas y fibrobacterias en la degradación de lignocelulosa junto con el metabolismo del H2, la acetogénesis reductora de CO2 y la fijación de N2.",
+     "src": [
+      "S0937"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "免疫基因正选择与太平洋热带分子系统地理（据摘要）",
+   "heading_en": "Positive selection in immunity genes and Pacific phylogeny (from abstract)",
+   "heading_es": "Selección positiva en genes inmunes y filogenia del Pacífico (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bulmer & Crozier（2006）研究，对 13 种澳大利亚象白蚁属（<i>Nasutitermes</i>）的 3 个先天免疫基因（2 个革兰氏阴性菌结合蛋白基因及转录因子 Relish）的替代率分析显示，正选择（dN/dS > 1）在谱系与基因间存在差异，其中 Relish 承受最强选择压力，且正选择位点位于其激活关键区域；3 个地下白蚁祖先谱系中全部 3 个基因均检出正选择信号。",
+     "text_en": "According to the abstract of Bulmer & Crozier (2006), dN/dS analyses of three innate immunity genes (two GNBPs and Relish) across 13 Australian <i>Nasutitermes</i> species revealed positive selection (dN/dS > 1) varying among lineages and genes, affecting all three genes along an ancestral subterranean lineage and acting most strongly on activation-critical regions of Relish.",
+     "text_es": "Según el resumen de Bulmer & Crozier (2006), el análisis dN/dS de tres genes de inmunidad innata (dos GNBP y Relish) en 13 especies australianas de <i>Nasutitermes</i> reveló selección positiva (dN/dS > 1) variable entre linajes y genes, actuando sobre los tres en un linaje subterráneo ancestral y con mayor intensidad en regiones clave para la activación de Relish.",
+     "src": [
+      "S1042"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Miura 等（2000）研究，基于线粒体 COII 与 16S rRNA 基因的 17 种太平洋热带象白蚁属（<i>Nasutitermes</i>）系统发育分析表明，新热带、澳大利亚及新几内亚物种连同东南亚的高砂象白蚁（<i>Nasutitermes takasagoensis</i>）等聚为高支持度支系，而排除了部分亚洲物种以及须白蚁属（<i>Hospitalitermes</i>）和长足白蚁属（<i>Longipeditermes</i>）。",
+     "text_en": "According to the abstract of Miura et al. (2000), COII and 16S rRNA phylogenies of 17 Pacific tropical <i>Nasutitermes</i> species recovered a well-supported clade uniting Neotropical, Australian, New Guinean, and certain Southeast Asian taxa (including <i>Nasutitermes takasagoensis</i>), excluding several Asian species as well as <i>Hospitalitermes</i> and <i>Longipeditermes</i>.",
+     "text_es": "Según el resumen de Miura et al. (2000), las filogenias de COII y ARNr 16S de 17 especies de <i>Nasutitermes</i> del Pacífico tropical recuperaron un clado bien respaldado que reúne taxones neotropicales, australianos, de Nueva Guinea y del sudeste asiático (incluida <i>Nasutitermes takasagoensis</i>), excluyendo varias especies asiáticas así como a <i>Hospitalitermes</i> y <i>Longipeditermes</i>.",
+     "src": [
+      "S1051"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "伴生真菌的抗真菌代谢物",
+   "heading_en": "Antifungal metabolites from an associated fungus",
+   "heading_es": "Metabolitos antifúngicos de un hongo asociado",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Nirma 等（2013）研究，从象白蚁属（<i>Nasutitermes</i>）白蚁分离得到的共生真菌波氏假阿利什霉（<i>Pseudallescheria boydii</i>）菌株 SNB-CN73 可产生两种抗真菌代谢物：tyroscherin 与此前未报道的新化合物 N-methyltyroscherin；两者对白色念珠菌（<i>Candida albicans</i>）和红色毛癣菌（<i>Trichophyton rubrum</i>）均具良好抗真菌活性与选择性指数。",
+     "text_en": "According to the abstract of Nirma et al. (2013), a <i>Pseudallescheria boydii</i> strain (SNB-CN73) isolated from a <i>Nasutitermes</i> termite produced two antifungal metabolites—tyroscherin and the previously undescribed N-methyltyroscherin—both active against <i>Candida albicans</i> and <i>Trichophyton rubrum</i> with favorable selectivity indices.",
+     "text_es": "Según el resumen de Nirma et al. (2013), una cepa de <i>Pseudallescheria boydii</i> (SNB-CN73) aislada de una termita del género <i>Nasutitermes</i> produjo dos metabolitos antifúngicos: tiroscherina y el nuevo compuesto N-metiltiroscherina, ambos activos frente a <i>Candida albicans</i> y <i>Trichophyton rubrum</i>.",
+     "src": [
+      "S1069"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "中新世琥珀中的蚁—白蚁共包体记录（据摘要）",
+   "heading_en": "Miocene amber ant–termite syninclusion (from abstract)",
+   "heading_es": "Sin inclusión hormiga-termita en ámbar del Mioceno (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Coty 等（2014）研究，墨西哥恰帕斯琥珀（Totolapa 矿床）中发现的首例蚂蚁—白蚁共包体（经 CT 扫描分析）将阿兹特克蚁属（<i>Azteca</i>）与象白蚁属（<i>Nasutitermes</i>）的现代关系至少追溯至中中新世，同时保存了一头行军蚁（<i>Neivamyrmex</i>）上颚叼持白蚁工蚁及另一头腹部受损白蚁的原位袭击证据。",
+     "text_en": "According to the abstract of Coty et al. (2014), the first ant–termite syninclusion discovered in Mexican amber (Totolapa deposit, Chiapas) and imaged by CT scan dates the association between <i>Azteca</i> ants and <i>Nasutitermes</i> termites to at least the middle Miocene, while preserving an in situ raid by a <i>Neivamyrmex</i> army ant holding a termite worker between its mandibles.",
+     "text_es": "Según el resumen de Coty et al. (2014), la primera sininclusión de hormigas y termitas hallada en ámbar mexicano (yacimiento Totolapa, Chiapas) y analizada mediante tomografía computarizada sitúa la relación entre hormigas <i>Azteca</i> y termitas <i>Nasutitermes</i> al menos en el Mioceno medio, preservando además un ataque in situ de una hormiga guerrera <i>Neivamyrmex</i> sujetando a una obrera entre sus mandíbulas.",
+     "src": [
+      "S1105"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分类健康评估框架与肠道酵母新种",
+   "heading_en": "Taxonomic health protocol and novel gut yeast",
+   "heading_es": "Protocolo de estado taxonómico y nueva levadura intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rocha 等（2024）研究，作者提出一套用于评估物种分类学资料完整度的标准化方案，并以新热带象白蚁属（<i>Nasutitermes</i>）作为测试类群。该方案通过记录与列表评估模式标本保存状态、形态描述与图版可用性、分布数据汇编及分子数据等关键维度并对各分类单元排序，以定位亟待优先修订的信息缺口。",
+     "text_en": "According to the abstract of Rocha et al. (2024), a standardized protocol was proposed to evaluate the taxonomic health and information gaps of species, tested using Neotropical <i>Nasutitermes</i>. The protocol tabulates and ranks key aspects—type specimen condition, usefulness of descriptions and figures, compilation of distribution data, and availability of molecular data—to prioritize future taxonomic investigations.",
+     "text_es": "Según el resumen de Rocha et al. (2024), se propuso un protocolo para evaluar el estado taxonómico y los vacíos de información de las especies, probado en las especies neotropicales de <i>Nasutitermes</i>. El método tabula y clasifica el estado de los tipos, utilidad de descripciones e ilustraciones, datos de distribución y datos moleculares.",
+     "src": [
+      "S1178"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Tiwari 等（2023）研究，自印度马哈拉施特拉邦采集的木食性象白蚁属（<i>Nasutitermes</i>）白蚁肠道中分离出两株菌株（ATS2.16 与 ATS2.18），经形态生理及 ITS/D1-D2 和全基因组测序鉴定为子囊菌无性酵母新种 <i>Metschnikowia ahupensis</i>。该种不能单独利用乙醇和琥珀酸作为唯一碳源，可在高达 50% 葡萄糖浓度下生长，且在多种产孢培养基上未观察到子囊孢子形成。",
+     "text_en": "According to the abstract of Tiwari et al. (2023), two yeast strains (ATS2.16 and ATS2.18) isolated from the gut of a wood-feeding <i>Nasutitermes</i> termite in Maharashtra, India, were described as the novel asexual ascomycetous yeast <i>Metschnikowia ahupensis</i> based on morphology, physiology, rRNA sequencing, and whole-genome comparisons (79–80% ANI to large-spored congeners). It cannot utilize ethanol or succinate as sole carbon sources, grows in up to 50% glucose, and produced no ascospores on tested media.",
+     "text_es": "Según el resumen de Tiwari et al. (2023), se aislaron dos cepas (ATS2.16 y ATS2.18) del intestino de una termita xilófaga de <i>Nasutitermes</i> en Maharashtra, India, descritas como la nueva levadura asexual <i>Metschnikowia ahupensis</i>. No utiliza etanol ni succinato como única fuente de carbono, crece hasta con un 50 % de glucosa y no formó ascosporas en los medios ensayados.",
+     "src": [
+      "S1180"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁蚁共栖网络与蚁丘土壤理化性质",
+   "heading_en": "Termite–ant cohabitation networks and mound soil properties",
+   "heading_es": "Redes de cohabitación termita–hormiga y propiedades del suelo de montículos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Castro 与 Fernández（2025）研究，在哥伦比亚亚马孙不同森林覆盖类型下共采集 283 个共栖网络中的 413 份标本，鉴定出 197 个互作种（蚂蚁 110 种、白蚁 87 种），网络连通度 C = 0.279、模块度 Q = 0.602；象白蚁属（<i>Nasutitermes</i>）、异白蚁属（<i>Heterotermes</i>）和阿劳若白蚁属（<i>Araujotermes</i>）作为关键节点出现，原始林网络较次生林更复杂，木质巢支持最高的共栖蚂蚁多样性。",
+     "text_en": "According to the abstract of Castro and Fernández (2025), 413 specimens from 283 termite–ant cohabitation networks across forest types in the Colombian Amazon yielded 197 interacting species (110 ants and 87 termites) with connectance C = 0.279 and modularity Q = 0.602; <i>Nasutitermes</i>, <i>Heterotermes</i>, and <i>Araujotermes</i> emerged as key nodes, primary forests supported more complex networks than secondary forests, and wood-based nests supported the highest diversity of cohabiting ants.",
+     "text_es": "Según el resumen de Castro y Fernández (2025), 413 especímenes de 283 redes de cohabitación termita–hormiga en distintos tipos de bosque de la Amazonia colombiana arrojaron 197 especies interactuantes (110 hormigas y 87 termitas) con conectancia C = 0,279 y modularidad Q = 0,602; <i>Nasutitermes</i>, <i>Heterotermes</i> y <i>Araujotermes</i> emergieron como nodos clave, los bosques primarios sostuvieron redes más complejas que los secundarios y los nidos en madera albergaron la mayor diversidad de hormigas cohabitantes.",
+     "src": [
+      "S1218"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Usman 等（2026）研究，在尼日利亚卡诺巴耶罗大学新旧校区按 400 m × 400 m 样方调查并挖掘蚁丘，共记录到勇猛大白蚁（<i>Macrotermes bellicosus</i>）、旧组合 <i>Eutermes parvulus</i> 以及象白蚁属（<i>Nasutitermes</i>）种类；象白蚁属（<i>Nasutitermes</i>）蚁丘土壤的钙（3.12 cmol/kg）、镁（2.52 cmol/kg）、钠（0.35 cmol/kg）和钾（0.36 cmol/kg）含量均高于其余两者。",
+     "text_en": "According to the abstract of Usman et al. (2026), mound surveys in 400 m × 400 m grids across the new and old campuses of Bayero University, Kano, Nigeria recorded <i>Macrotermes bellicosus</i>, <i>Eutermes parvulus</i>, and <i>Nasutitermes</i> spp.; mound soil of <i>Nasutitermes</i> spp. contained higher calcium (3.12 cmol/kg), magnesium (2.52 cmol/kg), sodium (0.35 cmol/kg), and potassium (0.36 cmol/kg) than mound soils of both <i>Eutermes parvulus</i> and <i>Macrotermes bellicosus</i>.",
+     "text_es": "Según el resumen de Usman et al. (2026), el muestreo de montículos en cuadrículas de 400 m × 400 m en los campus nuevo y antiguo de la Universidad Bayero de Kano, Nigeria, registró <i>Macrotermes bellicosus</i>, <i>Eutermes parvulus</i> y <i>Nasutitermes</i> spp.; el suelo de los montículos de <i>Nasutitermes</i> spp. presentó mayores contenidos de calcio (3,12 cmol/kg), magnesio (2,52 cmol/kg), sodio (0,35 cmol/kg) y potasio (0,36 cmol/kg) que los de <i>Eutermes parvulus</i> y <i>Macrotermes bellicosus</i>.",
+     "src": [
+      "S1237"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "热带天然木材提取物抗象白蚁属蛀蚀试验（据摘要）",
+   "heading_en": "Resistance of extractive-treated wood against Nasutitermes (from abstract)",
+   "heading_es": "Resistencia de madera tratada con extractivos frente a Nasutitermes (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Nascimento 等（2025）研究，以 4 种热带树种天然提取物处理 <i>Simarouba amara</i> 木材抵抗象白蚁属（<i>Nasutitermes</i>）蛀蚀时，质量损失率为 0.40%–22%；其中 <i>Carapa guianensis</i> 与 <i>Dipteryx odorata</i> 提取物防护效果最佳，可媲美化学防腐剂 CCA（失重率 3.50%）。",
+     "text_en": "According to the abstract of Nascimento et al. (2025), natural extractives from four tropical tree species protected <i>Simarouba amara</i> wood against <i>Nasutitermes</i> attack (mass loss 0.40%–22%), with <i>Carapa guianensis</i> and <i>Dipteryx odorata</i> extracts matching the efficacy of CCA preservative (3.50% mass loss).",
+     "text_es": "Según el resumen de Nascimento et al. (2025), extractivos naturales de cuatro especies forestales tropicales protegieron la madera de <i>Simarouba amara</i> frente a <i>Nasutitermes</i> (pérdida de masa 0,40%–22%), igualando <i>Carapa guianensis</i> y <i>Dipteryx odorata</i> la eficacia del conservante CCA (3,50%).",
+     "src": [
+      "S1470"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "象鼻兵蚁对食蚁兽捕食的防御作用",
+   "heading_en": "Defense of nasute soldiers against tamandua anteaters",
+   "heading_es": "Defensa de los soldados nasutos frente a osos hormigueros",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lubin 和 Montgomery（1981）研究，象白蚁属（<i>Nasutitermes</i>）纸巢或有盖蚁道受损时，兵蚁迅速聚集于破口处并由额腺喷射粘性挥发性萜类分泌物；野外观察发现两种小食蚁兽（<i>Tamandua</i>）多避开完整纸巢而在巢外树干、枝条和蚁道中取食，圈养的 <i>Tamandua mexicana</i> 拒食刚死亡的兵蚁却接受工蚁和繁殖蚁。",
+     "text_en": "According to the abstract of Lubin and Montgomery (1981), breaches in carton nests or covered trails of <i>Nasutitermes</i> triggered rapid recruitment of nasute soldiers spraying sticky terpenoid secretions from the cephalic gland; two <i>Tamandua</i> anteater species largely ignored or rejected nests and fed primarily away from nests, while a captive <i>Tamandua mexicana</i> rejected freshly killed soldiers yet accepted workers and reproductives.",
+     "text_es": "Según el resumen de Lubin y Montgomery (1981), al abrirse nidos de cartón o galerías de <i>Nasutitermes</i> los soldados nasutos acudieron rápidamente secretando compuestos terpénicos pegajosos; dos especies de <i>Tamandua</i> rechazaron la mayoría de los nidos y forrajearon lejos de ellos, y un <i>Tamandua mexicana</i> cautivo rechazó soldados recién muertos pero aceptó obreras y reproductores.",
+     "src": [
+      "S1599"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新热带界物种的电离辐射敏感性",
+   "heading_en": "Sensitivity of Neotropical species to ionizing radiation",
+   "heading_es": "Sensibilidad a la radiación ionizante en especies neotropicales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 McMahan（1969）研究，以钴-60 源在 2 个剂量率（615 与 42 rad/min）和 3 个累积剂量（3,000、6,000 与 12,000 rad）下照射波多黎各山地雨林的象白蚁属（<i>Nasutitermes</i>）物种 <i>Nasutitermes costalis</i>、黑头象白蚁（<i>Nasutitermes nigriceps</i>）及微白蚁属（<i>Parvitermes</i>）的 <i>Parvitermes discolor</i> 表明，<i>Nasutitermes costalis</i> 与 <i>Parvitermes discolor</i> 间存在显著辐射敏感性差异，而两象白蚁属种间无显著差异；3 种中工蚁均比兵蚁更敏感，总体上个体越大越敏感。",
+     "text_en": "According to the abstract of McMahan (1969), cobalt-60 irradiation (615 and 42 rad/min; 3,000, 6,000, and 12,000 rad) of Puerto Rican montane rain-forest workers and soldiers of <i>Nasutitermes costalis</i>, <i>Nasutitermes nigriceps</i>, and <i>Parvitermes discolor</i> revealed significant sensitivity differences between <i>Nasutitermes costalis</i> and <i>Parvitermes discolor</i> (but not between the two <i>Nasutitermes</i> species); workers were more radiosensitive than soldiers in all three species, and larger individuals were generally more sensitive.",
+     "text_es": "Según el resumen de McMahan (1969), la irradiación con cobalto-60 (615 y 42 rad/min; 3,000, 6,000 y 12,000 rad) de obreros y soldados de <i>Nasutitermes costalis</i>, <i>Nasutitermes nigriceps</i> y <i>Parvitermes discolor</i> de la selva montana de Puerto Rico mostró diferencias significativas entre <i>Nasutitermes costalis</i> y <i>Parvitermes discolor</i> (pero no entre las dos especies de <i>Nasutitermes</i>); los obreros fueron más radiosensibles que los soldados en las tres especies.",
+     "src": [
+      "S1758"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "象白蚁亚科筑巢生物学（苏门答腊古农勒塞尔国家公园）",
+   "heading_en": "Nest biology of Nasutitermitinae (Gunung Leuser National Park, Sumatra)",
+   "heading_es": "Biología de nidificación de Nasutitermitinae (Parque Nacional Gunung Leuser, Sumatra)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ervany 等（2019）研究，2017 年 5 月至 2018 年 2 月在古农勒塞尔国家公园 Suaq Balimbing 研究站共鉴定象白蚁亚科（Nasutitermitinae）6 属 18 种，涵盖象白蚁属（<i>Nasutitermes</i>）、须白蚁属（<i>Hospitalitermes</i>）、白脸白蚁属（<i>Leucopitermes</i>）、长足白蚁属（<i>Longipeditermes</i>）、瓢白蚁属（<i>Bulbitermes</i>）和针白蚁属（<i>Aciculitermes</i>）。巢体分为 3 类：（1）树栖蚁丘型，如 <i>Nasutitermes roboratus</i>、<i>Nasutitermes matangensis</i>、<i>Hospitalitermes bicolor</i> 与 <i>Nasutitermes neoparvus</i>，用于伪装并防御天敌；（2）木栖巢型，如 <i>Nasutitermes havilandi</i>、<i>Nasutitermes proatripennis</i>、寄宿须白蚁（<i>Hospitalitermes hospitalis</i>）、<i>Bulbitermes neopusillus</i>、<i>Leucopitermes leucops</i> 与 <i>Aciculitermes</i> sp. 1，以干木构筑带通气空间的较稳固巢体；（3）土栖巢型，如长足长足白蚁（<i>Longipeditermes longipes</i>），由唾液黏合土壤建成，结构比前两类更坚固。",
+     "text_en": "According to the abstract of Ervany et al. (2019), surveys from May 2017 to February 2018 at Suaq Balimbing Research Center, Gunung Leuser National Park, recorded 18 species in 6 genera of Nasutitermitinae: <i>Nasutitermes</i>, <i>Hospitalitermes</i>, <i>Leucopitermes</i>, <i>Longipeditermes</i>, <i>Bulbitermes</i>, and <i>Aciculitermes</i>. Three nest types were found: (1) arboreal mounds (<i>Nasutitermes roboratus</i>, <i>Nasutitermes matangensis</i>, <i>Hospitalitermes bicolor</i>, and <i>Nasutitermes neoparvus</i>) serving for camouflage and predator defense; (2) wood-nesting types (<i>Nasutitermes havilandi</i>, <i>Nasutitermes proatripennis</i>, <i>Hospitalitermes hospitalis</i>, <i>Bulbitermes neopusillus</i>, <i>Leucopitermes leucops</i>, and <i>Aciculitermes</i> sp. 1) built from dry wood with ventilation spaces; and (3) subterranean nests (<i>Longipeditermes longipes</i>) built from soil bound with saliva, exhibiting stronger construction than the other two types.",
+     "text_es": "Según el resumen de Ervany et al. (2019), los muestreos realizados entre mayo de 2017 y febrero de 2018 en Suaq Balimbing, Parque Nacional Gunung Leuser, identificaron 18 especies en 6 géneros de Nasutitermitinae: <i>Nasutitermes</i>, <i>Hospitalitermes</i>, <i>Leucopitermes</i>, <i>Longipeditermes</i>, <i>Bulbitermes</i> y <i>Aciculitermes</i>. Se distinguieron tres tipos de nido: (1) montículos arbóreos (<i>Nasutitermes roboratus</i>, <i>Nasutitermes matangensis</i>, <i>Hospitalitermes bicolor</i> y <i>Nasutitermes neoparvus</i>) para camuflaje y protección frente a depredadores; (2) nidos en madera (<i>Nasutitermes havilandi</i>, <i>Nasutitermes proatripennis</i>, <i>Hospitalitermes hospitalis</i>, <i>Bulbitermes neopusillus</i>, <i>Leucopitermes leucops</i> y <i>Aciculitermes</i> sp. 1) construidos con madera seca y espacios de ventilación; y (3) nidos subterráneos (<i>Longipeditermes longipes</i>) de suelo unido con saliva, de estructura más resistente.",
+     "src": [
+      "S1677"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -441,6 +615,71 @@
    "id": "S0232",
    "citation": "Gathorne-Hardy, F. J. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506.",
    "url": "https://doi.org/10.1080/002229301317067647"
+  },
+  {
+   "id": "S0937",
+   "citation": "Warnecke, F., Luginbühl, P., Ivanova, N., Ghassemian, M., Richardson, T. H., Stege, J. T., Cayouette, M. & McHardy, A. C. et al. 2007. Metagenomic and functional analysis of hindgut microbiota of a wood-feeding higher termite. Nature.",
+   "url": "https://doi.org/10.1038/nature06269"
+  },
+  {
+   "id": "S1042",
+   "citation": "Bulmer, M. S. & Crozier, R. H. 2006. Variation in positive selection in termite GNBPs and Relish. Molecular Biology and Evolution.",
+   "url": "https://doi.org/10.1093/molbev/msj037"
+  },
+  {
+   "id": "S1051",
+   "citation": "Miura, T., Roisin, Y. & Matsumoto, T. 2000. Molecular phylogeny and biogeography of the nasute termite genus Nasutitermes (Isoptera: Termitidae) in the pacific tropics. Molecular Phylogenetics and Evolution.",
+   "url": "https://doi.org/10.1006/mpev.2000.0790"
+  },
+  {
+   "id": "S1069",
+   "citation": "Nirma, C., Eparvier, V., & Stien, D. 2013. Antifungal agents from Pseudallescheria boydii SNB-CN73 isolated from a Nasutitermes sp. termite. Journal of Natural Products.",
+   "url": "https://doi.org/10.1021/np4001703"
+  },
+  {
+   "id": "S1105",
+   "citation": "Coty, D., Aria, C., Garrouste, R., Wils, P., Legendre, F. & Nel, A. 2014. The first ant-termite syninclusion in amber with CT-scan analysis of taphonomy. PLOS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0104410"
+  },
+  {
+   "id": "S1178",
+   "citation": "Rocha, M. M., Lima, K. S. S., & Cancello, E. M. 2024. A protocol to evaluate the taxonomic health of Neotropical species of Nasutitermes (Termitidae, Nasutitermitinae). ZooKeys 1210.",
+   "url": "https://doi.org/10.3897/zookeys.1210.116666"
+  },
+  {
+   "id": "S1180",
+   "citation": "Tiwari, S., Lee, D. K., Lachance, M.-A., & Baghela, A. 2023. Metschnikowia ahupensis f.a., sp. nov., a new yeast species isolated from the gut of the wood-feeding termite Nasutitermes sp. International Journal of Systematic and Evolutionary Microbiology.",
+   "url": "https://doi.org/10.1099/ijsem.0.006012"
+  },
+  {
+   "id": "S1218",
+   "citation": "Castro, D. & Fernández, F. 2025. Cohabitation networks: exploring how termites and ants share nests in Amazonian forests. Neotropical Biology and Conservation 20: e154485.",
+   "url": "https://doi.org/10.3897/neotropical.20.e154485"
+  },
+  {
+   "id": "S1237",
+   "citation": "Usman, B., Tukur, Z., Kamba, B. & Ransom, U. J. 2026. Species Composition and Physicochemical Characteristics of Termite Mounds in the New and Old Campuses of Bayero University, Kano, Nigeria. International Journal of Science for Global Sustainability 12(1): 1022.",
+   "url": "https://doi.org/10.57233/ijsgs.v12i1.1022"
+  },
+  {
+   "id": "S1470",
+   "citation": "Nascimento, C. S., Barbosa, A. P. R., Morais, J. W., Godoy, A. J. O., Campos, M. A. A., dos Santos, J. & Higuchi, N. 2025. Enhanced termite resistance of Simarouba amara wood with tropical extractives treatment against Nasutitermes (Isoptera: Termitidae). International Wood Products Journal.",
+   "url": "https://doi.org/10.1177/20426445251323793"
+  },
+  {
+   "id": "S1599",
+   "citation": "Lubin, Y. & Montgomery, G. G. 1981. Defenses of Nasutitermes Termites (Isoptera, Termitidae) Against Tamandua Anteaters (Edentata, Myrmecophagidae). Biotropica.",
+   "url": "https://doi.org/10.2307/2387872"
+  },
+  {
+   "id": "S1758",
+   "citation": "McMahan, E. A. 1969. Effects of Ionizing Radiation on Three Neotropical Termite Species. Annals of the Entomological Society of America.",
+   "url": "https://doi.org/10.1093/aesa/62.1.120"
+  },
+  {
+   "id": "S1677",
+   "citation": "Ervany, H., Syaukani, S., & Husni, H. (2019). Biologi Sarang Rayap Subfamili Nasutitermitinae di Stasiun Penelitian Suaq Balimbing Taman Nasional Gunung Leuser. BIOTIK: Jurnal Ilmiah Biologi Teknologi dan Kependidikan, 7(1), 62-70.",
+   "url": "https://doi.org/10.22373/biotik.v7i1.5467"
   }
  ]
 }

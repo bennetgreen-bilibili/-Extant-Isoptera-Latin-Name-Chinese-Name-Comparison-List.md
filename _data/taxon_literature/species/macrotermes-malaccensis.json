@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "西马来西亚低地雨林分布与优势度",
+   "heading_en": "Abundance and dominance in Pasoh lowland rainforest",
+   "heading_es": "Abundancia y dominancia en la selva de Pasoh",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Abe 和 Matsumoto（1979）研究，在西马来西亚帕索森林保护区 1 公顷低地雨林样地中共记录 52 种白蚁，总密度达 3,000–4,000 头/m²、生物量 2.2–2.6 g 干重/m²；马六甲大白蚁（<i>Macrotermes malaccensis</i>）、<i>Macrotermes carbonarius</i> 及树荫突扭白蚁（<i>Dicuspiditermes nemorosus</i>）为优势种，逾半数白蚁生物量属于培菌种类。",
+     "text_en": "According to the abstract of Abe and Matsumoto (1979), a 1-ha plot in the lowland rainforest of Pasoh Forest Reserve, West Malaysia harbored 52 termite species at 3,000–4,000 individuals/m² and 2.2–2.6 g dry weight/m²; <i>Macrotermes malaccensis</i>, <i>Macrotermes carbonarius</i>, and <i>Dicuspiditermes nemorosus</i> were dominant, with fungus-growers exceeding half of total biomass.",
+     "text_es": "Según el resumen de Abe y Matsumoto (1979), una parcela de 1 ha en la selva baja de Pasoh, Malasia Occidental, albergó 52 especies de termitas (3,000–4,000 individuos/m²; 2.2–2.6 g peso seco/m²); dominaron <i>Macrotermes malaccensis</i>, <i>Macrotermes carbonarius</i> y <i>Dicuspiditermes nemorosus</i>, con las cultivadoras de hongos superando la mitad de la biomasa total.",
+     "src": [
+      "S1600"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1600",
+   "citation": "Abe, T. & Matsumoto, T. 1979. Studies on the distribution and ecological role of termites in a lowland rain forest of West Malaysia, 3: Distribution and abundance of termites in Pasoh Forest Reserve. Japanese Journal of Ecology 29(4): 337–351.",
+   "url": "https://doi.org/10.18960/seitai.29.4_337"
+  }
+ ]
+}

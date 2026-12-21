@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "生境与食性",
@@ -46,6 +46,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "印度南部新记录与二型工蚁特征",
+   "heading_en": "New record in southern India and dimorphic worker characters",
+   "heading_es": "Nuevo registro en el sur de la India y caracteres de las obreras dimórficas",
+   "paragraphs": [
+    {
+     "text": "根据 Amina 等（2016）研究，马登象白蚁（<i>Nasutitermes matangensis</i>）指名亚种（<i>Nasutitermes matangensis matangensis</i>）首次记录于印度西高止山脉、喀拉拉邦（Wayanad 的 Kartikulam，采获 2 个巢群）及整个印度南部；此前该指名亚种在印度仅记录于安达曼群岛、阿鲁纳恰尔邦与尼科巴群岛。该研究将其归为食木性第 II 类功能群，并补充了改写自 Chhotani（1997）的工蚁二型特征：大型工蚁头壳方形（宽 1.08–1.25 mm），头盖缝与囟明显，触角 14 节（第 4 节最短）；小型工蚁头壳较小（宽 0.95–1.14 mm），触角 13 节（第 3 节与第 2 节近等长）。",
+     "text_en": "According to Amina et al. (2016), the nominate subspecies <i>Nasutitermes matangensis matangensis</i> was recorded for the first time from the Western Ghats, Kerala (two colonies at Kartikulam, Wayanad), and southern India as a whole; in India it had previously been reported only from the Andaman Islands, Arunachal Pradesh, and the Nicobar Islands. The authors classify it as a wood-feeding type II functional-group termite and summarize dimorphic worker characters adapted from Chhotani (1997): major workers have a squarish head capsule (width 1.08–1.25 mm), distinct epicranial suture and fontanelle, and 14-segmented antennae (segment 4 shortest); minor workers have a smaller head capsule (width 0.95–1.14 mm) and 13-segmented antennae (segment 3 nearly subequal to segment 2).",
+     "text_es": "Según Amina et al. (2016), la subespecie nominal <i>Nasutitermes matangensis matangensis</i> se registró por primera vez en los Ghats Occidentales, Kerala (dos colonias en Kartikulam, Wayanad) y en todo el sur de la India; anteriormente solo se conocía en India de las islas Andamán, Arunachal Pradesh y las islas Nicobar. Los autores la clasifican como una termita xilófaga del grupo funcional II y resumen los caracteres de sus obreras dimórficas (adaptados de Chhotani, 1997): las obreras mayores tienen cápsula cefálica cuadrada (anchura 1,08–1,25 mm), sutura epicraneal y fontanela nítidas y antenas de 14 artejos (el cuarto el más corto); las obreras menores tienen cabeza más pequeña (anchura 0,95–1,14 mm) y antenas de 13 artejos (el tercero casi subigual al segundo).",
+     "src": [
+      "S0311"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -68,6 +83,11 @@
    "id": "S0232",
    "citation": "Gathorne-Hardy, F. J. 2001. A review of the South-East Asian Nasutitermitinae (Isoptera: Termidae), with descriptions of one new genus and a new species and including a key to the genera. Journal of Natural History 35(10): 1485–1506.",
    "url": "https://doi.org/10.1080/002229301317067647"
+  },
+  {
+   "id": "S0311",
+   "citation": "Amina, P., Rajmohana, K., Bhavana, K. V., & Rabeeha, P. P. 2016. New records of Termite species from Kerala (Isoptera: Termitidae). Journal of Threatened Taxa, 8(11): 9334–9338.",
+   "url": "https://doi.org/10.11609/jott.3067.8.11.9334-9338"
   }
  ]
 }

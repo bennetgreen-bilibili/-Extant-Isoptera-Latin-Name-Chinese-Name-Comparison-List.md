@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "1921 年的新种与命名",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "与台湾近缘种的形态比较与潜在异名",
+   "heading_en": "Morphological comparison and potential synonymy",
+   "heading_es": "Comparación morfológica y posible sinonimia",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Li 等（2009）研究，作者依据首次描述的有翅成虫将原置于木白蚁属（<i>Kalotermes</i>）的台湾热带干木种 <i>Incisitermes inamurae</i>（Oshima, 1912）重新归入楹白蚁属（<i>Incisitermes</i>），并指出产自菲律宾吕宋岛的麦格雷戈楹白蚁（<i>Incisitermes mcgregori</i>）与前者兵蚁形态相似，可能为其晚出异名。",
+     "text_en": "According to the abstract of Li et al. (2009), based on the first description of its winged imago, <i>Kalotermes inamurae</i> Oshima, 1912 (restricted to tropical Taiwan) was reassigned to <i>Incisitermes</i>; the authors noted that <i>Incisitermes mcgregori</i> from Luzon, Philippines shares similar soldier morphology and may be a junior synonym of <i>Incisitermes inamurae</i>.",
+     "text_es": "Según el resumen de Li et al. (2009), a partir de la primera descripción del alado se reasignó <i>Kalotermes inamurae</i> Oshima, 1912 (restringida al sur tropical de Taiwán) al género <i>Incisitermes</i>, señalando que <i>Incisitermes mcgregori</i> de Luzón, Filipinas, podría ser un sinónimo posterior.",
+     "src": [
+      "S1946"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0641",
    "citation": "Light, S. F. 1921. Notes on Philippine termites, II. The Philippine Journal of Science 19(1): 23–60.",
    "url": "https://zenodo.org/records/16132774"
+  },
+  {
+   "id": "S1946",
+   "citation": "Li, H.-F., Kanzaki, N. & Su, N.-Y. 2009. Redescription of the Drywood Termite Incisitermes inamurae (Isoptera: Kalotermitidae) From Southern Taiwan. Annals of the Entomological Society of America 102(5).",
+   "url": "https://doi.org/10.1603/008.102.0503"
   }
  ]
 }

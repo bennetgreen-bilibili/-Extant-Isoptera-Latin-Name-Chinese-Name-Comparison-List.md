@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属级记录",
@@ -15,12 +15,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "外部鉴别特征",
+   "heading_en": "External diagnostic character",
+   "heading_es": "Carácter diagnóstico externo",
+   "paragraphs": [
+    {
+     "text": "根据 Almeida-Azevedo 等（2023）研究（引述 Rocha 等，2019），足白蚁属（<i>Tetimatermes</i>）属于少数无需解剖即可凭外部特征识别的新热带尖白蚁亚科（Apicotermitinae）属群之一，其主要外部识别特征为工蚁胫节膨大。",
+     "text_en": "According to Almeida-Azevedo et al. (2023) (citing Rocha et al., 2019), <i>Tetimatermes</i> is among the few Neotropical Apicotermitinae genera that can be recognized without dissection using external characters, specifically the dilated tibiae of the workers.",
+     "text_es": "Según Almeida-Azevedo et al. (2023) (citando a Rocha et al., 2019), <i>Tetimatermes</i> se encuentra entre los pocos géneros neotropicales de Apicotermitinae que pueden reconocerse sin disección mediante caracteres externos, en concreto las tibias dilatadas de las obreras.",
+     "src": [
+      "S0016"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0016",
+   "citation": "Almeida-Azevedo, R., Alves-Oliveira, J., Morais, J. W., Franklin, E., & Azevedo, R. A. 2023. Step-by-step Dissection Protocol of Apicotermitinae Worker (Blattaria: Isoptera). Sociobiology, 70(4): e8503.",
+   "url": "https://doi.org/10.13102/sociobiology.v70i4.8503"
   }
  ]
 }

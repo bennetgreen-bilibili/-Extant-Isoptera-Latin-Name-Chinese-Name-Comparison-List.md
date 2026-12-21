@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属级记录",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "后肠 P1 段嗜碱芽孢杆菌",
+   "heading_en": "Alkaliphilic bacilli in the P1 hindgut segment",
+   "heading_es": "Bacilos alcalófilos en el segmento intestinal posterior P1",
+   "paragraphs": [
+    {
+     "text": "根据 Thongaram 等（2003）研究，自泰国采集的尖白蚁亚科（Apicotermitinae）稀白蚁属（<i>Speculitermes</i>）未定种后肠 P1 段中分离出 3 株嗜碱芽孢杆菌属（<i>Bacillus</i>）菌株（S21、S22 与 S23）。其中代表株 S23 与 <i>Bacillus clausii</i> 亲缘最近（16S rDNA 相似度 98.8%），在碱性条件下生长需要钾离子并对 5% 氯化钠敏感，且在 pH 9–10 下的产芽孢效率高于中性条件（pH 7）。",
+     "text_en": "According to Thongaram et al. (2003), three alkaliphilic <i>Bacillus</i> strains (S21, S22, and S23) were isolated from the P1 hindgut segment of an undetermined <i>Speculitermes</i> species (Apicotermitinae) collected in Thailand. Representative strain S23 was most closely related to <i>Bacillus clausii</i> (98.8% 16S rDNA identity), required K⁺ for growth at alkaline pH, was sensitive to 5% NaCl, and sporulated more efficiently at pH 9–10 than at pH 7.",
+     "text_es": "Según Thongaram et al. (2003), se aislaron tres cepas alcalófilas de <i>Bacillus</i> (S21, S22 y S23) del segmento intestinal posterior P1 de una especie no determinada de <i>Speculitermes</i> (Apicotermitinae) recolectada en Tailandia. La cepa representativa S23 resultó más próxima a <i>Bacillus clausii</i> (98,8 % de identidad en ADNr 16S), requirió K⁺ para crecer a pH alcalino, fue sensible al 5 % de NaCl y esporuló más eficientemente a pH 9–10 que a pH 7.",
+     "src": [
+      "S0174"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0074",
    "citation": "Sands, W. A. 1972. The soldierless termites of Africa (Isoptera: Termitidae). Bulletin of the British Museum (Natural History), Entomology, Supplement 18: 1–244.",
    "url": "https://doi.org/10.5962/p.192782"
+  },
+  {
+   "id": "S0174",
+   "citation": "Thongaram, T., Kosono, S., Ohkuma, M., Hongoh, Y., Kitada, M., Yoshinaka, T., Trakulnaleamsai, S., Noparatnaraporn, N. & Kudo, T. 2003. Gut of higher termites as a niche for alkaliphiles as shown by culture-based and culture-independent studies. Microbes and Environments 18(3): 152–159.",
+   "url": "https://doi.org/10.1264/jsme2.18.152"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "觅食品级与性别判定",
@@ -46,6 +46,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "兵蚁鼻突盘的发现",
+   "heading_en": "Discovery of the soldier-nasus disc",
+   "heading_es": "Descubrimiento del disco del naso del soldado",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Miura 与 Matsumoto（2000）研究，在队列行进的中黄须白蚁（<i>Hospitalitermes medioflavus</i>）品级分化过程中，由雄性小型工蚁蜕皮为前兵蚁阶段发生最剧烈的形态建成。在蜕皮为前兵蚁之前，角质层与上皮形成双层折叠结构并迅速生长发育为鼻突；作者将其命名为“兵蚁鼻突盘（soldier-nasus disc）”，认为其类似全变态昆虫的成虫盘。",
+     "text_en": "According to the abstract of Miura and Matsumoto (2000), during caste differentiation of the processional nasute termite <i>Hospitalitermes medioflavus</i>, the most dynamic morphogenesis occurs during the molt from male minor worker to presoldier. Just prior to this molt, the nasus develops rapidly from two folding layers of cuticle and epithelium termed the 'soldier-nasus disc', resembling the imaginal discs of holometabolous insects.",
+     "text_es": "Según el resumen de Miura y Matsumoto (2000), en la diferenciación de castas de la termita procesional <i>Hospitalitermes medioflavus</i>, la morfogénesis más dinámica ocurre en la muda de obrera menor macho a presoldado. Justo antes de dicha muda, el naso se desarrolla rápidamente a partir de dos capas plegadas de cutícula y epitelio denominadas «disco del naso del soldado», semejantes a los discos imaginales de los insectos holometábolos.",
+     "src": [
+      "S1003"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -57,6 +72,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1003",
+   "citation": "Miura, T. & Matsumoto, T. 2000. Soldier morphogenesis in a nasute termite: discovery of a disc-like structure forming a soldier nasus. Proceedings of the Royal Society B: Biological Sciences.",
+   "url": "https://doi.org/10.1098/rspb.2000.1127"
   }
  ],
  "originals": [

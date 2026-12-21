@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "2005 年基于 16S rRNA 的异名处理",
@@ -284,6 +284,714 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "后肠代谢与产甲烷/产乙酸共生",
+   "heading_en": "Hindgut metabolism, methanogenesis, and acetogenesis",
+   "heading_es": "Metabolismo del intestino posterior, metanogénesis y acetogénesis",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Breznak 和 Switzer（1986）研究，北美散白蚁（<i>Reticulitermes flavipes</i>）肠道微生物群可催化依赖 H2 的 CO2 还原产乙酸作用，离体速率约为 1.11 ± 0.37 μmol 乙酸·g⁻¹（鲜重）·h⁻¹，可占后肠发酵全部乙酸产量的约 1/3；淀粉饲喂除去原生动物后该反应基本不受影响而抗菌药物可将其终止，证明肠道细菌为主要产乙酸者。",
+     "text_en": "According to the abstract of Breznak and Switzer (1986), gut microbiota of <i>Reticulitermes flavipes</i> catalyze H2-dependent acetate synthesis from CO2 at in vitro rates of 1.11 ± 0.37 μmol acetate g⁻¹ (fresh weight) h⁻¹, accounting for roughly one-third of hindgut acetate production; antibacterial drugs abolished this activity whereas starch-induced defaunation had little effect, indicating bacteria as the acetogenic agents.",
+     "text_es": "Según el resumen de Breznak y Switzer (1986), la microbiota intestinal de <i>Reticulitermes flavipes</i> cataliza la síntesis de acetato a partir de CO2 dependiente de H2 a tasas in vitro de 1.11 ± 0.37 μmol g⁻¹ (peso fresco) h⁻¹, lo que representa cerca de un tercio del acetato fermentativo; los antibióticos anularon la actividad mientras la defaunación por almidón apenas la afectó, indicando que las bacterias son los agentes acetogénicos.",
+     "src": [
+      "S0947"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Leadbetter 和 Breznak（1996）研究，从北美散白蚁（<i>Reticulitermes flavipes</i>）后肠分离出两种利用 H2 和 CO2 的产甲烷新种 <i>Methanobrevibacter cuticularis</i> 与 <i>Methanobrevibacter curvatus</i>，其在体细胞密度约为 10⁶ 个/肠，足以解释活体白蚁的甲烷排放速率；二者定殖于后肠外周微氧区，具类过氧化氢酶活性并可消耗氧气。",
+     "text_en": "According to the abstract of Leadbetter and Breznak (1996), two new H2/CO2-utilizing methanogens—<i>Methanobrevibacter cuticularis</i> and <i>Methanobrevibacter curvatus</i>—were isolated from the hindgut of <i>Reticulitermes flavipes</i> at in situ densities of ca. 10⁶ cells gut⁻¹, sufficient to account for live termite methane emission rates; both colonize the microoxic hindgut periphery and exhibit catalase-like activity capable of net O2 consumption.",
+     "text_es": "Según el resumen de Leadbetter y Breznak (1996), se aislaron dos nuevas especies metanogénicas consumidoras de H2/CO2—<i>Methanobrevibacter cuticularis</i> y <i>Methanobrevibacter curvatus</i>—del intestino posterior de <i>Reticulitermes flavipes</i> con densidades in situ de ca. 10⁶ células intestino⁻¹, suficientes para explicar la emisión viva de metano; ambas colonizan la periferia microóxica del intestino posterior y muestran actividad similar a la catalasa.",
+     "src": [
+      "S0944"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Ebert 和 Brune（1997）研究，微电极测定表明北美散白蚁（<i>Reticulitermes flavipes</i>）后肠囊在低氧化还原电位（Eh = -200 mV）和缺氧条件下形成高浓度 H2（约 5 kPa）；陡峭的径向 H2 梯度指示肠腔内与肠上皮附近均存在耗氢活动，外源 20 kPa H2 可使活体白蚁甲烷生成速率提高 5–6 倍至 0.93 μmol·g⁻¹·h⁻¹。",
+     "text_en": "According to the abstract of Ebert and Brune (1997), microsensor profiling of <i>Reticulitermes flavipes</i> showed that the hindgut paunch generates high luminal H2 partial pressures (ca. 5 kPa) under anoxic, low-redox conditions (Eh = -200 mV), with steep radial gradients indicating H2 consumption both in the lumen and at the epithelium; supplying 20 kPa H2 stimulated live methane emission five- to sixfold to 0.93 μmol g⁻¹ h⁻¹.",
+     "text_es": "Según el resumen de Ebert y Brune (1997), las mediciones con microelectrodos en <i>Reticulitermes flavipes</i> demostraron que la bolsa del intestino posterior genera altas presiones parciales de H2 (ca. 5 kPa) bajo condiciones anóxicas y bajo potencial redox (Eh = -200 mV), con gradientes radiales pronunciados indicativos de consumo de H2 luminal y epitelial; aportar 20 kPa de H2 multiplicó por cinco o seis la emisión de metano vivo hasta 0.93 μmol g⁻¹ h⁻¹.",
+     "src": [
+      "S0953"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Tartar 等（2009）研究，对北美散白蚁（<i>Reticulitermes flavipes</i>）宿主肠道与后肠共生体双 cDNA 文库进行平行宏转录组测序，获得逾 10,000 条表达序列标签（拼接为 6,555 条候选转录本，含 171 个木质纤维素酶基因）；纤维素酶由宿主与共生体共同贡献，半纤维素酶仅来源于共生体，而漆酶等酚氧化酶及抗氧化解毒基因仅见于宿主文库且主要表达于无共生体的前肠与唾腺中。",
+     "text_en": "According to the abstract of Tartar et al. (2009), parallel metatranscriptomics of host gut and hindgut symbiont cDNA libraries in <i>Reticulitermes flavipes</i> yielded over 10,000 ESTs (6,555 putative transcripts, including 171 putative lignocellulase genes); cellulases derived from both host and symbionts, hemicellulases exclusively from symbionts, and laccase/antioxidant/detoxification genes exclusively from the host, with phenoloxidase activity chiefly restricted to the symbiont-free foregut and salivary glands.",
+     "text_es": "Según el resumen de Tartar et al. (2009), la metatranscriptómica paralela de bibliotecas de ADNc del intestino hospedador y de los simbiontes en <i>Reticulitermes flavipes</i> generó más de 10,000 EST (6,555 transcritos putativos, incluidos 171 genes de lignocelulasas); las celulasas procedieron de ambos, las hemicelulasas solo de los simbiontes y las lacasas, antioxidantes y enzimas de detoxificación únicamente del hospedador, principalmente en el intestino anterior y glándulas salivales.",
+     "src": [
+      "S0945"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "繁殖体制、巢群融合、核心菌群与王后/蚁王识别信息素（据摘要）",
+   "heading_en": "Breeding system, colony fusion, core microbiota, and royal recognition pheromone (from abstract)",
+   "heading_es": "Sistema reproductivo, fusión colonial, microbiota central y feromona de reconocimiento real (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Vargo（2003）研究，基于北卡罗来纳中部 3 处自然林地 57 个采样点共 1,272 头工蚁的微卫星与线粒体 DNA 分析，北美散白蚁（<i>Reticulitermes flavipes</i>）57 个采样点代表 56 个遗传独立巢群；约 77% 为由异交单配对繁殖蚁领导的简单家庭，其余为由少数幼态繁殖蚁（约 2 雌 1 雄）领导的扩展家庭。",
+     "text_en": "According to the abstract of Vargo (2003), microsatellite and mitochondrial DNA analyses of 1,272 workers from 57 collection points across three forested sites in central North Carolina showed that those points represented 56 genetically distinct colonies of <i>Reticulitermes flavipes</i>, with 77% being simple families headed by outbred monogamous pairs and the remainder extended inbred families headed by small numbers of neotenics (about two females and one male).",
+     "text_es": "Según el resumen de Vargo (2003), el análisis de microsatélites y ADN mitocondrial de 1.272 obreras de 57 puntos en tres bosques del centro de Carolina del Norte indicó que representaban 56 colonias genéticamente distintas de <i>Reticulitermes flavipes</i>, siendo el 77% familias simples lideradas por parejas monógamas exogámicas y el resto familias extendidas con pocos neoténicos (unas dos hembras y un macho).",
+     "src": [
+      "S0963"
+     ]
+    },
+    {
+     "text": "据摘要，根据 DeHeer & Vargo（2004）研究，对北美散白蚁（<i>Reticulitermes flavipes</i>）觅食位点的时空追踪显示，多数巢群（70%）为简单家庭、27% 含少数中度近交繁殖蚁，且大多数巢群的觅食边界持续且排他；但有 1 个巢群（3%）包含超过 2 个无亲缘关系繁殖蚁的后代，证实自然条件下存在整群融合现象。",
+     "text_en": "According to the abstract of DeHeer & Vargo (2004), spatiotemporal tracking of foraging sites in <i>Reticulitermes flavipes</i> showed that 70% of colonies were simple families, 27% contained low effective numbers of moderately inbred reproductives, and most foraging boundaries remained persistent and exclusive; however, one colony (3%) contained offspring of more than two unrelated reproductives, demonstrating natural whole-colony fusion.",
+     "text_es": "Según el resumen de DeHeer & Vargo (2004), el seguimiento espaciotemporal de los sitios de forrajeo de <i>Reticulitermes flavipes</i> reveló que el 70% de las colonias eran familias simples, el 27% contenían pocos reproductores moderadamente endogámicos y la mayoría mantenía límites de forrajeo exclusivos y persistentes; sin embargo, una colonia (3%) albergaba descendencia de más de dos reproductores no emparentados, demostrando fusión natural entre colonias completas.",
+     "src": [
+      "S0967"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Benjamino & Graf（2016）研究，16S rRNA V4 区测序显示北美散白蚁（<i>Reticulitermes flavipes</i>）工蚁后肠核心细菌群落由 69 个 OTU（归属 16 个类群）组成，占细菌序列的 67.05%，其中螺旋体属（<i>Treponema</i>）占约 32%；与工蚁和兵蚁相比，有翅成虫品级中 <i>Treponema</i> 与 <i>Endomicrobia</i> 丰度显著下降，且副基体门（Parabasalia）原生动物在有翅成虫中明显减少。",
+     "text_en": "According to the abstract of Benjamino & Graf (2016), 16S rRNA V4 sequencing of individual <i>Reticulitermes flavipes</i> hindguts identified a worker core microbiota of 69 OTUs across 16 taxa representing 67.05% of bacterial sequences, dominated by <i>Treponema</i> (~32%, 36 OTUs); compared with workers and soldiers, alate castes had significantly lower abundances of <i>Treponema</i> and <i>Endomicrobia</i>, while winged alates also showed marked drops in Parabasalia protists.",
+     "text_es": "Según el resumen de Benjamino & Graf (2016), la secuenciación del gen ARNr 16S (región V4) del intestino posterior de <i>Reticulitermes flavipes</i> identificó una microbiota central de 69 OTU en 16 taxones (67,05% de las secuencias), dominada por <i>Treponema</i> (~32%, 36 OTU); en comparación con obreras y soldados, las castas aladas presentaron abundancias significativamente menores de <i>Treponema</i> y <i>Endomicrobia</i>, y los alados mostraron además una caída pronunciada de protozoos Parabasalia.",
+     "src": [
+      "S0970"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Funaro 等（2018）研究，北美散白蚁（<i>Reticulitermes flavipes</i>）中鉴定出一种王室特异表皮碳氢化合物——二十一烷（heneicosane），其在蚁后与蚁王体表均富集；将该化合物涂布于玻璃假体上可诱发工蚁产生与面对活体蚁后相同的震颤抖动和触角探究行为，且在叠加同巢工蚁表皮提取物时效果进一步增强。",
+     "text_en": "According to the abstract of Funaro et al. (2018), the royal-specific cuticular hydrocarbon heneicosane was identified in both queens and kings of <i>Reticulitermes flavipes</i>; applied to glass dummies, heneicosane elicited worker vibratory shaking and antennation matching responses to live queens, with effects amplified by nestmate worker cuticular extracts.",
+     "text_es": "Según el resumen de Funaro et al. (2018), se identificó el hidrocarburo cuticular real heneicosano tanto en reinas como en reyes de <i>Reticulitermes flavipes</i>; aplicado sobre modelos de vidrio, el heneicosano provocó sacudidas vibratorias y antenación por parte de las obreras equivalentes a las inducidas por reinas vivas, amplificándose en presencia de extractos cuticulares de obreras compañeras de nido.",
+     "src": [
+      "S0971"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "品级调控六聚蛋白、β-葡萄糖苷酶与丝状产甲烷菌（据摘要）",
+   "heading_en": "Hexamerins, beta-glucosidase, and filamentous methanogen (from abstract)",
+   "heading_es": "Hexamerinas, beta-glucosidasa y metanógeno filamentoso (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zhou 等（2006）研究，北美散白蚁（<i>Reticulitermes flavipes</i>）的 2 个六聚蛋白基因（<i>Hex-1</i> 与 <i>Hex-2</i>）主要在脂肪体表达，仅 <i>Hex-2</i> 受保幼激素（JH）显著诱导；随着 JH 滴度升高而分化的品级（工蚁、前兵蚁及兵蚁）中 <i>Hex-2/Hex-1</i> 转录比上升，支持两者通过调节 JH 可利用度参与品级分化调控。",
+     "text_en": "According to the abstract of Zhou et al. (2006), two hexamerin genes (<i>Hex-1</i> and <i>Hex-2</i>) in <i>Reticulitermes flavipes</i> are expressed primarily in the fat body, with only <i>Hex-2</i> substantially induced by juvenile hormone (JH); elevated <i>Hex-2/Hex-1</i> ratios in workers, presoldiers, and soldiers support a role in regulating caste differentiation by modulating JH availability.",
+     "text_es": "Según el resumen de Zhou et al. (2006), dos genes de hexamerina (<i>Hex-1</i> y <i>Hex-2</i>) de <i>Reticulitermes flavipes</i> se expresan principalmente en el cuerpo graso, y solo <i>Hex-2</i> es inducido significativamente por la hormona juvenil (JH); el aumento de la proporción <i>Hex-2/Hex-1</i> en obreras, presoldados y soldados respalda su papel en regular la diferenciación de castas modulando la disponibilidad de JH.",
+     "src": [
+      "S1046"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Scharf 等（2010）研究，北美散白蚁（<i>Reticulitermes flavipes</i>）糖苷水解酶第 1 家族 β-葡萄糖苷酶基因 <i>RfBGluc-1</i> 主要在唾腺与前肠表达，其重组蛋白除水解纤维素衍生底物外还对微生物细胞壁成分昆布二糖（laminaribose）具活性，提示该酶兼具纤维素消化与免疫双重功能。",
+     "text_en": "According to the abstract of Scharf et al. (2010), the GH1 beta-glucosidase gene <i>RfBGluc-1</i> from <i>Reticulitermes flavipes</i> is expressed mainly in the salivary gland and foregut; recombinant RfBGluc-1 also showed activity against laminaribose, a component of microbial cell walls, suggesting dual functions in cellulose digestion and immunity.",
+     "text_es": "Según el resumen de Scharf et al. (2010), el gen de beta-glucosidasa GH1 <i>RfBGluc-1</i> de <i>Reticulitermes flavipes</i> se expresa principalmente en las glándulas salivales y el intestino anterior; la enzima recombinante mostró además actividad frente a laminaribosa, componente de la pared celular microbiana, sugiriendo doble función en digestión de celulosa e inmunidad.",
+     "src": [
+      "S1047"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Leadbetter 等（1998）研究，自北美散白蚁（<i>Reticulitermes flavipes</i>，原文置于广义鼻白蚁科，依 2024 年分类现归异白蚁科 Heterotermitidae）后肠壁分离出一株形态独特的丝状产甲烷菌株 RFM-3，仅利用 H2 + CO2 生成甲烷（最适 pH 7.0–7.2、30°C），经 SSU rRNA 测定被命名为新种 <i>Methanobrevibacter filiformis</i>。",
+     "text_en": "According to the abstract of Leadbetter et al. (1998), a filamentous methanogen (strain RFM-3) colonizing the hindgut wall of <i>Reticulitermes flavipes</i> (cited in Rhinotermitidae in the original paper; now placed in Heterotermitidae under the 2024 classification) produced methane solely from H2 + CO2 (optima pH 7.0–7.2, 30°C) and was described as <i>Methanobrevibacter filiformis</i> sp. nov.",
+     "text_es": "Según el resumen de Leadbetter et al. (1998), un metanógeno filamentoso (cepa RFM-3) que coloniza la pared del intestino posterior de <i>Reticulitermes flavipes</i> (incluida en Rhinotermitidae en el trabajo original; actualmente en Heterotermitidae según la clasificación de 2024) produjo metano únicamente a partir de H2 + CO2 (óptimos pH 7,0–7,2 y 30°C) y se describió como <i>Methanobrevibacter filiformis</i> sp. nov.",
+     "src": [
+      "S1048"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "RNA 干扰、品级基因表达与肠道微生态",
+   "heading_en": "RNA interference, caste gene expression, and gut microbiome",
+   "heading_es": "Interferencia de ARN, expresión génica de castas y microbioma intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zhou 等（2008）研究，经由自愿取食高剂量双链 RNA 对北美散白蚁（<i>Reticulitermes flavipes</i>）内源消化纤维素酶基因或品级调控六聚体蛋白基因进行 RNA 干扰沉默，均显著降低群体适应度并导致死亡；六聚体蛋白沉默叠加外源保幼激素处理还可引发致死性蜕皮效应并促进无法自主取食的前兵蚁分化。",
+     "text_en": "According to the abstract of Zhou et al. (2008), high-dose double-stranded RNA feeding to silence either an endogenous digestive cellulase gene or a caste-regulatory hexamerin storage protein gene in <i>Reticulitermes flavipes</i> significantly reduced group fitness and caused mortality; combining hexamerin silencing with ectopic juvenile hormone treatment induced lethal molting defects and increased differentiation of non-feeding presoldiers.",
+     "text_es": "Según el resumen de Zhou et al. (2008), la ingestión de ARN bicatenario en alta dosis para silenciar un gen endógeno de celulasa o un gen regulador de castas (hexamerina) en <i>Reticulitermes flavipes</i> redujo significativamente la aptitud grupal y causó mortalidad; al combinar el silenciamiento de hexamerina con hormona juvenil ectópica se produjeron mudas letales y mayor diferenciación de presoldados incapaces de alimentarse.",
+     "src": [
+      "S1013"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Boucias 等（2013）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i>），对北美散白蚁（<i>Reticulitermes flavipes</i>）后肠腔原核菌群进行的 16S V5–V6 高通量测序获得约 475,000 条高质量读段（细菌占 99.9%、古菌占 0.11%），检出逾 4,761 个种级系统型（以螺旋体门 24.9%、迷踪菌门 19.8%、厚壁菌门 17.8% 和拟杆菌门 14.1% 为主）；饲喂 7 天富木质素与贫木质素纤维素食谱后，菌群未出现跨巢群一致且显著的偏移。",
+     "text_en": "According to the abstract of Boucias et al. (2013) (then placed in the broad <i>Rhinotermitidae</i>), 454 pyrosequencing of 16S V5–V6 amplicons from the hindgut lumen of <i>Reticulitermes flavipes</i> yielded ~475,000 reads (99.9% bacteria, 0.11% archaea) spanning over 4,761 species-level phylotypes dominated by Spirochaetes (24.9%), Elusimicrobia (19.8%), Firmicutes (17.8%), and Bacteroidetes (14.1%); 7-day lignin-rich versus lignin-poor cellulose diets produced no uniform statistically significant shifts across colonies.",
+     "text_es": "Según el resumen de Boucias et al. (2013) (ubicada entonces en <i>Rhinotermitidae</i> en sentido amplio), la pirosecuenciación 454 de amplicones 16S V5–V6 de la luz del intestino posterior de <i>Reticulitermes flavipes</i> generó ~475,000 lecturas (99.9% bacterias, 0.11% arqueas) con más de 4,761 filotipos a nivel de especie dominados por Spirochaetes (24.9%), Elusimicrobia (19.8%), Firmicutes (17.8%) y Bacteroidetes (14.1%); las dietas de celulosa ricas y pobres en lignina durante 7 días no provocaron cambios significativos uniformes entre colonias.",
+     "src": [
+      "S1021"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Scharf 等（2003）研究，cDNA 宏阵列与定量 PCR 揭示北美散白蚁（<i>Reticulitermes flavipes</i>）品级间存在显著差异基因表达：工蚁与若虫偏好表达白蚁宿主及内共生体纤维素酶转录本，前兵蚁偏好表达卵黄原蛋白类储存/激素结合蛋白转录本，而兵蚁则偏好表达两种转录/翻译因子、两种信号转导因子及四种细胞骨架/肌肉蛋白。",
+     "text_en": "According to the abstract of Scharf et al. (2003), cDNA macroarrays and qPCR in <i>Reticulitermes flavipes</i> revealed worker- and nymph-biased expression of both host and endosymbiont cellulase transcripts, presoldier-biased expression of vitellogenin storage/hormone-binding protein transcripts, and soldier-biased expression of two transcription/translation factors, two signal transduction factors, and four cytoskeletal/muscle proteins.",
+     "text_es": "Según el resumen de Scharf et al. (2003), los macroarreglos de ADNc y qPCR en <i>Reticulitermes flavipes</i> revelaron expresión sesgada hacia obreras y ninfas de celulasas del hospedador y endosimbiontes, hacia presoldados de transcritos de vitelogenina y hacia soldados de dos factores de transcripción/traducción, dos de transducción de señales y cuatro proteínas citoesqueléticas/musculares.",
+     "src": [
+      "S1023"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Lilburn 等（1999）研究，对北美散白蚁（<i>Reticulitermes flavipes</i>）肠道未培养螺旋体的 98 个近全长 16S rDNA 克隆分析表明，全部克隆均归入密螺旋体属且仅在该种内即可识别至少 21 个新种；结合来自台湾乳白蚁（<i>Coptotermes formosanus</i>）、狭颈动白蚁（<i>Zootermopsis angusticollis</i>）、截头堆砂白蚁（<i>Cryptotermes domesticus</i>）、达尔文澳白蚁（<i>Mastotermes darwiniensis</i>）、卢哈象白蚁（<i>Nasutitermes lujae</i>）和栖北散白蚁（<i>Reticulitermes speratus</i>）的数据，绝大多数白蚁螺旋体聚为以特定特征核苷酸区分的“白蚁支系”。",
+     "text_en": "According to the abstract of Lilburn et al. (1999), 98 near-full-length 16S rDNA clones of uncultured gut spirochetes from <i>Reticulitermes flavipes</i> all grouped within <i>Treponema</i> and represented at least 21 new species in that host alone; combined with clones from <i>Coptotermes formosanus</i>, <i>Zootermopsis angusticollis</i>, <i>Cryptotermes domesticus</i>, <i>Mastotermes darwiniensis</i>, <i>Nasutitermes lujae</i>, and <i>Reticulitermes speratus</i>, most clustered into a distinct \"termite cluster\" marked by diagnostic signature nucleotides.",
+     "text_es": "Según el resumen de Lilburn et al. (1999), 98 clones de ADNr 16S de espiroquetas intestinales no cultivadas de <i>Reticulitermes flavipes</i> se agruparon en <i>Treponema</i> representando al menos 21 especies nuevas en ese hospedador; junto con clones de <i>Coptotermes formosanus</i>, <i>Zootermopsis angusticollis</i>, <i>Cryptotermes domesticus</i>, <i>Mastotermes darwiniensis</i>, <i>Nasutitermes lujae</i> y <i>Reticulitermes speratus</i>, la mayoría formó un «clúster de termitas» distinguido por nucleótidos firma.",
+     "src": [
+      "S1024"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Scharf 等（2005）研究，cDNA 宏阵列分析在北美散白蚁（<i>Reticulitermes flavipes</i>）中鉴定出 34 个若虫偏好表达基因（分属 8 个发育类别），突出显示了卵黄生成、营养储存、保幼激素结合、核糖体翻译调控、脂肪酸合成、凋亡抑制以及内源和共生纤维素酶营养在繁殖蚁品级发育中的重要作用。",
+     "text_en": "According to the abstract of Scharf et al. (2005), cDNA macroarrays identified 34 nymph-biased genes across eight ontogenic categories in <i>Reticulitermes flavipes</i>, highlighting vitellogenesis, nutrient storage, juvenile hormone sequestration, ribosomal translation, fatty acid biosynthesis, apoptosis inhibition, and endogenous plus symbiont cellulase nutrition in reproductive caste development.",
+     "text_es": "Según el resumen de Scharf et al. (2005), los macroarreglos de ADNc identificaron 34 genes sesgados hacia ninfas en ocho categorías ontogénicas de <i>Reticulitermes flavipes</i>, destacando vitelogénesis, almacenamiento nutritivo, secuestro de hormona juvenil, traducción ribosómica, biosíntesis de ácidos grasos, inhibición de apoptosis y nutrición asistida por celulasas endógenas y simbióticas.",
+     "src": [
+      "S1027"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Scharf 等（2011）研究，结合北美散白蚁（<i>Reticulitermes flavipes</i>）天然肠道组织制备物与宿主转录组重组酶的实验证实，宿主酶之间以及宿主与肠道共生体之间在将木材木质纤维素降解为可发酵单糖（葡萄糖和戊糖）的过程中存在多层次协同作用，同时也存在有利于维持与共生微生物互利的催化权衡。",
+     "text_en": "According to the abstract of Scharf et al. (2011), combining native gut tissue preparations with recombinant enzymes from the host transcriptome of <i>Reticulitermes flavipes</i> demonstrated multi-level synergistic collaborations—both among host enzymes and between host and symbiont enzymes—in releasing fermentable glucose and pentoses from wood lignocellulose, alongside catalytic tradeoffs favoring mutualism with gut microbes.",
+     "text_es": "Según el resumen de Scharf et al. (2011), la combinación de tejidos intestinales nativos y enzimas recombinantes del transcriptoma hospedador de <i>Reticulitermes flavipes</i> demostró colaboraciones sinérgicas a múltiples niveles—entre enzimas del hospedador y entre hospedador y simbiontes—para liberar glucosa y pentosas fermentables a partir de lignocelulosa, junto con compromisos catalíticos que favorecen el mutualismo.",
+     "src": [
+      "S1031"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道抗真菌防御、免疫包囊与耗氧共生菌",
+   "heading_en": "Gut antifungal defense, cellular encapsulation, and O2-consuming symbionts",
+   "heading_es": "Defensa antifúngica intestinal, encapsulación celular y simbiontes consumidores de O2",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Chouvenc 等（2009a）研究，对北美散白蚁（<i>Reticulitermes flavipes</i>）工蚁个体接种 10,000 个金龟子绿僵菌（<i>Metarhizium anisopliae</i>）分生孢子并 20 头一组饲养 1–6 天后，组织病理学观察显示大多数孢子在 24 小时内被同巢同伴通过梳理从体表清除并进入梳理者肠道。在所有受检个体肠道内的数千个分生孢子中均未观察到萌发；即便虫体因体表感染死亡并分解 2 天后，菌丝在体腔内广泛生长，但仍未侵入肠道管腔，提示肠道抗真菌防御涉及多来源的生化物质。",
+     "text_en": "According to the abstract of Chouvenc et al. (2009a), when <i>Reticulitermes flavipes</i> workers were inoculated with 10,000 conidia of <i>Metarhizium anisopliae</i> and kept in groups of 20 for 1–6 days, histopathology showed most conidia were groomed from the cuticle by nestmates within 24 h and ingested into the groomers' guts. Conidial germination never occurred among thousands of conidia observed in the gut, and even 2 days after death from external infection, hyphal growth spread through the body cavity but never entered the gut lumen, suggesting multi-origin biochemical gut defenses.",
+     "text_es": "Según el resumen de Chouvenc et al. (2009a), tras inocular obreros de <i>Reticulitermes flavipes</i> con 10.000 conidios de <i>Metarhizium anisopliae</i> y mantenerlos en grupos de 20 durante 1–6 días, la histopatología mostró que la mayoría fueron retirados por acicalamiento en 24 h e ingeridos. No se observó germinación entre miles de conidios intestinales, e incluso 2 días post mortem por infección externa las hifas invadieron el hemocele pero nunca la luz intestinal.",
+     "src": [
+      "S1057"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Chouvenc 等（2009b）研究，对北美散白蚁（<i>Reticulitermes flavipes</i>）工蚁体表接种约 10,000 个金龟子绿僵菌（<i>Metarhizium anisopliae</i>）分生孢子并 20 头一组饲养 1–9 天后，组织病理学证实白蚁具备个体免疫反应：菌丝入侵处形成的结节属于细胞包囊。接触真菌 24 小时后，每头白蚁血淋巴中的相对血细胞数量升高，并至少维持 3 天高水平后回落至暴露前。",
+     "text_en": "According to the abstract of Chouvenc et al. (2009b), histopathological examination of <i>Reticulitermes flavipes</i> workers topically inoculated with roughly 10,000 conidia of <i>Metarhizium anisopliae</i> and held in groups of 20 for 1–9 days demonstrated an individual immune response: nodules formed at hyphal entry points were identified as cellular encapsulation. Relative hemocyte counts increased 24 h post-exposure and remained elevated for at least 3 days before returning to pre-exposure levels.",
+     "text_es": "Según el resumen de Chouvenc et al. (2009b), la histopatología en obreros de <i>Reticulitermes flavipes</i> inoculados tópicamente con unos 10.000 conidios de <i>Metarhizium anisopliae</i> (grupos de 20 durante 1–9 días) evidenció encapsulación celular en los nódulos de entrada fúngica. El número relativo de hemocitos aumentó a las 24 h y permaneció elevado al menos 3 días antes de volver al nivel basal.",
+     "src": [
+      "S1060"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Hamilton 等（2011）研究，北美散白蚁（<i>Reticulitermes flavipes</i>）与弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）可在体表分泌具抗真菌活性的 β-1,3-葡聚糖酶。使用 δ-葡萄糖酸内酯（GDL）特异性抑制革兰氏阴性菌结合蛋白（GNBP）相关的 β-1,3-葡聚糖酶活性后，白蚁暴露于金龟子绿僵菌（<i>Metarhizium anisopliae</i>）后的死亡率显著上升，表明分泌型 β-1,3-葡聚糖酶在体表预防真菌侵染中起关键作用。",
+     "text_en": "According to the abstract of Hamilton et al. (2011), both <i>Reticulitermes flavipes</i> and <i>Reticulitermes virginicus</i> secrete antifungal β-1,3-glucanases onto their cuticle. Specific inhibition of GNBP-associated β-1,3-glucanase activity using d-δ-gluconolactone (GDL) reduced enzymatic activity and significantly increased mortality following exposure to <i>Metarhizium anisopliae</i>, indicating these secreted enzymes are essential for external antifungal defense.",
+     "text_es": "Según el resumen de Hamilton et al. (2011), tanto <i>Reticulitermes flavipes</i> como <i>Reticulitermes virginicus</i> secretan β-1,3-glucanasas antifúngicas sobre la cutícula. La inhibición específica de la actividad asociada a GNBP con d-δ-gluconolactona (GDL) redujo dicha actividad y elevó significativamente la mortalidad tras la exposición a <i>Metarhizium anisopliae</i>.",
+     "src": [
+      "S1062"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Wertz 与 Breznak（2007）研究，从北美散白蚁（<i>Reticulitermes flavipes</i>）后肠分离并建立耗氧细菌新属新种 <i>Stenoxybacter acetivorans</i>（专性微好氧 β-变形菌，约占后肠原核生物群落的 2%–7%）。代表菌株 TAM-DN1 可利用乙酸及有限种类有机酸和氨基酸供能，具过氧化氢酶与超氧化物歧化酶；在固体培养基上其最适氧浓度约为 2%，低于缺氧或高于 4% 时不生长，液相培养则可在较长延迟期后耐受最高 16% 的氧浓度。",
+     "text_en": "According to the abstract of Wertz and Breznak (2007), the novel obligately microaerophilic beta-proteobacterium <i>Stenoxybacter acetivorans</i> (strain TAM-DN1) was isolated from hindguts of <i>Reticulitermes flavipes</i>, where it represents approximately 2–7% of the hindgut prokaryote community. It oxidizes acetate and a limited set of organic and amino acids, possesses catalase and superoxide dismutase, grows optimally at about 2% O2 on solid medium (no growth under anoxia or above 4% O2), and can grow in liquid medium at up to 16% O2 after extended lag phases.",
+     "text_es": "Según el resumen de Wertz y Breznak (2007), se aisló la nueva betaproteobacteria microaerófila obligada <i>Stenoxybacter acetivorans</i> (cepa TAM-DN1) del intestino posterior de <i>Reticulitermes flavipes</i>, donde representa cerca del 2–7 % de los procariotas. Utiliza acetato y pocos ácidos orgánicos y aminoácidos, posee catalasa y superóxido dismutasa, y en medio sólido crece óptimamente al 2 % de O2 (sin crecimiento en anoxia ni sobre el 4 %).",
+     "src": [
+      "S1076"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "抗真菌肽进化、病原真菌互作与入侵扩散",
+   "heading_en": "Antifungal peptide evolution, pathogen interaction and invasion dispersal",
+   "heading_es": "Evolución de péptidos antifúngicos, interacción con patógenos y dispersión invasora",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bulmer 等（2010）研究，在北美散白蚁（<i>Reticulitermes flavipes</i>）与弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）中鉴定出两个免疫蛋白基因：抗真菌肽 termicin 与兼作模式识别受体及抗真菌效应子的 GNBP2（对应于远缘的象白蚁属（<i>Nasutitermes</i>）中的同类蛋白）。群体遗传分析显示 termicin 经历了由正选择驱动的选择性清除导致多态性降低，而 GNBP2 的多态性与分化格局符合标准中性进化模型。",
+     "text_en": "According to the abstract of Bulmer et al. (2010), mRNA sequences of two immune proteins—the antifungal peptide termicin and GNBP2 (a pattern recognition receptor and direct antifungal effector)—were identified in <i>Reticulitermes flavipes</i> and <i>Reticulitermes virginicus</i>, matching homologs in the distantly related genus <i>Nasutitermes</i>. Population genetic analyses indicated a selective sweep driven by positive selection in termicins, whereas polymorphism and divergence in GNBP2 fit the standard neutral model.",
+     "text_es": "Según el resumen de Bulmer et al. (2010), se identificaron los ARNm de dos proteínas inmunes —el péptido antifúngico termicina y GNBP2— en <i>Reticulitermes flavipes</i> y <i>Reticulitermes virginicus</i>, homólogas a las descritas en <i>Nasutitermes</i>. Los análisis de genética de poblaciones indicaron un barrido selectivo impulsado por selección positiva en las termicinas, mientras que GNBP2 se ajustó al modelo neutro estándar.",
+     "src": [
+      "S1081"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Chouvenc 等（2008）研究，在实验室觅食装置中测试昆虫病原真菌金龟子绿僵菌（<i>Metarhizium anisopliae</i>）对北美散白蚁（<i>Reticulitermes flavipes</i>，原文置于广义鼻白蚁科，现按 2024 年拆分置于异白蚁科）的“诱捕—处理—释放”效应时，经孢子悬液处理的个体在 5 天后死亡率达 90%，但释放后 90 天内未处理同巢个体的死亡率无显著上升，也未引发流行病；90 天后自装置中回收的菌落形成单位平均不足引入孢子数的 0.1%。",
+     "text_en": "According to the abstract of Chouvenc et al. (2008), laboratory foraging-arena tests of <i>Metarhizium anisopliae</i> against <i>Reticulitermes flavipes</i> (placed in broad Rhinotermitidae in the original paper; now in Heterotermitidae following the 2024 split) showed 90% mortality among treated individuals after 5 days, but no significant mortality increase in untreated nestmates over 90 days and no epizootic; fungal colony-forming units recovered after 90 days averaged less than 0.1% of the introduced conidia.",
+     "text_es": "Según el resumen de Chouvenc et al. (2008), en ensayos de laboratorio con <i>Metarhizium anisopliae</i> frente a <i>Reticulitermes flavipes</i> (situada entonces en Rhinotermitidae s.l.; actualmente en Heterotermitidae tras la división de 2024), el 90% de los individuos tratados murió tras 5 días, pero no aumentó la mortalidad de los compañeros no tratados durante 90 días ni hubo epizootia; las unidades formadoras de colonias recuperadas fueron inferiores al 0,1% de los conidios introducidos.",
+     "src": [
+      "S1088"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Eyer 等（2021）研究，基于美国东部 23 个原产地种群和全球 6 个引入种群的 SNP 数据集分析，入侵种北美散白蚁（<i>Reticulitermes flavipes</i>）的全球扩散呈现复杂路径，包括多次自原产地迁出以及经由法国引入种群形成的桥头堡二次引入。研究表明，人类运输介导的长距离跳跃式扩散在其原产地与入侵地均十分常见，且入侵前的原产地种群混合可能通过提高遗传多样性促进入侵成功。",
+     "text_en": "According to the abstract of Eyer et al. (2021), SNP analyses of 23 native populations from the eastern United States and six introduced populations worldwide revealed a complex invasion history for <i>Reticulitermes flavipes</i>, involving multiple introductions from the native range and bridgehead introductions via France. Extensive human-mediated long-distance jump dispersal appears common in both native and introduced ranges, and admixture prior to invasion may promote success by increasing genetic diversity.",
+     "text_es": "Según el resumen de Eyer et al. (2021), un conjunto de datos de SNP de 23 poblaciones nativas del este de Estados Unidos y seis introducidas reveló una compleja historia de invasión para <i>Reticulitermes flavipes</i>, con múltiples introducciones desde el área nativa y colonizaciones puente desde Francia. La dispersión a larga distancia mediada por humanos es común tanto en áreas nativas como introducidas.",
+     "src": [
+      "S1098"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "病原振动警报与社会性卫生行为",
+   "heading_en": "Social vibratory alarm and hygienic grooming responses",
+   "heading_es": "Alarma vibratoria social e higiene ante hongos patógenos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bulmer 等（2019）研究，在暴露于 9 株绿僵菌属（<i>Metarhizium</i>）分生孢子悬液的 12 头北美散白蚁（<i>Reticulitermes flavipes</i>）工蚁群组中，持续 2–7 秒的快速纵向振荡警报（LOM）频率与同巢工蚁聚集互相理毛时间呈正相关，且与致死性真菌感染率呈负相关；孤立工蚁接触孢子后不表现该振动警报，表明其为条件性社会行为。",
+     "text_en": "According to the abstract of Bulmer et al. (2019), groups of 12 <i>Reticulitermes flavipes</i> workers challenged with nine <i>Metarhizium</i> strains displayed 2–7 s bursts of rapid longitudinal oscillatory movement (LOM) whose frequency correlated positively with aggregation and allogrooming time and negatively with fatal fungal infection; isolated workers did not produce LOMs, confirming a conditional social alarm response.",
+     "text_es": "Según el resumen de Bulmer et al. (2019), grupos de 12 obreras de <i>Reticulitermes flavipes</i> expuestos a nueve cepas de <i>Metarhizium</i> emitieron ráfagas de 2–7 s de movimiento oscilatorio longitudinal (LOM), cuya frecuencia se correlacionó positivamente con el tiempo de agregación y acicalamiento mutuo y negativamente con las muertes fúngicas; las obreras aisladas no emitieron LOM, demostrando una respuesta social condicional.",
+     "src": [
+      "S1133"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食性对肠道碳源利用菌群的影响与苯酚降解菌",
+   "heading_en": "Diet effects on gut carbon ecology and phenol-degrading bacteria",
+   "heading_es": "Efecto de la dieta en la ecología del carbono intestinal y degradación de fenol",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Van Dexter 等（2019）研究，在对比橡树、红枫与水紫树 3 种阔叶材对北美散白蚁（<i>Reticulitermes flavipes</i>，原文置于广义鼻白蚁科，现按 2024 年拆分置于异白蚁科）腹部匀浆细菌在乙酸盐、纤维二糖与苯酚碳源上生长的影响时，纤维二糖上菌落生长最好（尤其取食橡树的巢群）；此外，此前分离自其肠道的 <i>Acinetobacter tandoii</i> 可在以苯酚为唯一碳源的条件下耐受并降解高达 600 mg/L 的苯酚。",
+     "text_en": "According to the abstract of Van Dexter et al. (2019), testing abdomen homogenates from <i>Reticulitermes flavipes</i> (placed in broad Rhinotermitidae in the original paper; now in Heterotermitidae following the 2024 split) fed on oak, red maple, or tupelo showed highest bacterial growth on cellobiose (especially from oak-fed colonies), with no significant difference between aerobic and anaerobic incubation; an isolated gut bacterium, <i>Acinetobacter tandoii</i>, degraded phenol up to 600 mg/L as the sole carbon source.",
+     "text_es": "Según el resumen de Van Dexter et al. (2019), al evaluar homogeneizados abdominales de <i>Reticulitermes flavipes</i> (situada entonces en Rhinotermitidae s.l.; actualmente en Heterotermitidae tras la división de 2024) alimentadas con roble, arce rojo o tupelo, el mayor crecimiento bacteriano ocurrió en celobiosa (especialmente en colonias alimentadas con roble); además, <i>Acinetobacter tandoii</i> degradó hasta 600 mg/L de fenol como única fuente de carbono.",
+     "src": [
+      "S1205"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠原生动物体表与共生细菌群落（据摘要）",
+   "heading_en": "Protist-associated bacterial communities in the hindgut (from abstract)",
+   "heading_es": "Comunidades bacterianas asociadas a protistas del intestino posterior (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Stephens 与 Gage（2018，预印本）研究，利用单细胞 16S rRNA 基因 V4 区高通量扩增子测序，分析了北美散白蚁（<i>Reticulitermes flavipes</i>）后肠中隶属 <i>Pyrsonympha</i>、<i>Dinenympha</i> 与 <i>Trichonympha</i> 三个属共 6 种原生动物的共生细菌群落。扩增子序列变体（ASV）分析表明，每个原生动物属通常与独特且跨巢群保守的细菌群落共生，但部分对应于体表共生螺旋体（Spirochaetes）的 ASV 在不同 <i>Dinenympha</i> 种间共享，且在一定程度上亦见于 <i>Pyrsonympha</i> 与 <i>Trichonympha</i>；荧光细胞实验观察到体表结合细菌的水平获取具有时间依赖性、涉及主动过程，且在部分原生动物上的结合位点呈非随机分布。",
+     "text_en": "According to the abstract of Stephens and Gage (2018, preprint), single-cell 16S rRNA V4 amplicon sequencing was used to profile bacterial communities associated with six hindgut protist species from the genera <i>Pyrsonympha</i>, <i>Dinenympha</i>, and <i>Trichonympha</i> in <i>Reticulitermes flavipes</i>. Amplicon sequence variant (ASV) analysis showed that each protist genus generally harbors a distinct, colony-conserved bacterial community; however, some ectosymbiont ASVs (Spirochaetes) were shared among <i>Dinenympha</i> species and to a lesser extent with <i>Pyrsonympha</i> and <i>Trichonympha</i>. A fluorescence-based cell assay demonstrated that horizontal acquisition of surface-bound bacteria is time-dependent, involves active processes, and is non-random in binding location on some protists.",
+     "text_es": "Según el resumen de Stephens y Gage (2018, prepublicación), mediante secuenciación unicelular de amplicones de la región V4 del gen 16S rRNA se estudiaron las comunidades bacterianas asociadas a seis especies de protistas de los géneros <i>Pyrsonympha</i>, <i>Dinenympha</i> y <i>Trichonympha</i> en el intestino posterior de <i>Reticulitermes flavipes</i>. El análisis de variantes de secuencia (ASV) mostró que cada género de protista suele albergar una comunidad bacteriana distintiva y conservada entre colonias, aunque algunas ASV ectosimbiontes (Spirochaetes) se compartían entre especies de <i>Dinenympha</i> y, en menor grado, con <i>Pyrsonympha</i> y <i>Trichonympha</i>. Un ensayo de fluorescencia reveló que la adquisición horizontal de bacterias adheridas a la superficie depende del tiempo, implica procesos activos y no es aleatoria respecto a los sitios de unión en algunos protistas.",
+     "src": [
+      "S1316"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "化学通讯与繁殖蚁识别",
+   "heading_en": "Chemical communication and royal recognition",
+   "heading_es": "Comunicación química y reconocimiento real",
+   "paragraphs": [
+    {
+     "text": "据摘要，Funaro 等（2018，预印本）报道北美散白蚁（<i>Reticulitermes flavipes</i>）的工蚁和兵蚁在与幼态蚁后和蚁王触角接触后会发生横向或纵向摇动行为。将繁殖蚁体表化学提取物转移至活工蚁或惰性玻璃模型后，同样会以剂量依赖方式诱发触角触探与摇动反应，表明繁殖蚁特异的表皮化合物起识别信息素作用。",
+     "text_en": "According to the abstract of Funaro et al. (2018, preprint), workers and soldiers of <i>Reticulitermes flavipes</i> perform lateral or longitudinal shaking behavior upon antennal contact with neotenic queens and kings. Transferring royal cuticular chemical extracts onto live workers or inert glass dummies elicited antennation and shaking in a dose-dependent manner, indicating that royal-specific cuticular compounds function as recognition pheromones.",
+     "text_es": "Según el resumen de Funaro et al. (2018, prepublicación), las obreras y soldados de <i>Reticulitermes flavipes</i> ejecutan un comportamiento de sacudida lateral o longitudinal tras el contacto antenal con reinas y reyes neoténicos. Al transferir extractos químicos cuticulares reales a obreras vivas o modelos inertes de vidrio, se desencadenaron respuestas de antenación y sacudida dependientes de la dosis, lo que indica que compuestos cuticulares específicos de los reproductores actúan como feromonas de reconocimiento.",
+     "src": [
+      "S1259"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "调节繁殖分工的协作监管行为（据摘要）",
+   "heading_en": "Cooperative policing regulating reproductive division of labor (from abstract)",
+   "heading_es": "Vigilancia cooperativa en la regulación de la división reproductiva del trabajo (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Sun 等（2020）研究，在失去原始蚁王与蚁后后的北美散白蚁（<i>Reticulitermes flavipes</i>）巢群中，存在调节幼态繁殖蚁竞争的协作监管（policing）行为：由较年长的优势幼态繁殖蚁率先撕咬攻击年轻竞争者并发出警报行为，随后招募工蚁分食受伤个体，证实蜚蠊目白蚁与真社会性膜翅目趋同演化出监管行为。",
+     "text_en": "According to the abstract of Sun et al. (2020), <i>Reticulitermes flavipes</i> resolves competition among neotenic reproductives via cooperative policing: older successful neotenics initiate attacks on younger rivals with biting and alarm displays, recruiting workers to cannibalize injured individuals—providing empirical evidence of convergent evolution of policing between termites and social Hymenoptera.",
+     "text_es": "Según el resumen de Sun et al. (2020), <i>Reticulitermes flavipes</i> resuelve la competencia entre reproductores neoténicos mediante vigilancia cooperativa: los neoténicos mayores atacan y muerden a los más jóvenes con señales de alarma y reclutan a las obreras para canibalizar al individuo herido.",
+     "src": [
+      "S1364"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "血淋巴诱导抗菌活性与差异葬尸行为",
+   "heading_en": "Inducible hemolymph antibacterials and differential undertaking behavior",
+   "heading_es": "Actividad antibacteriana hemolinfática y comportamiento funerario diferencial",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Zeng 等（2016）研究，未处理北美散白蚁（<i>Reticulitermes flavipes</i>）粗提物对 4 种非多重耐药人类病原菌具广谱抗菌活性，但对多重耐药菌无效；饲喂热灭活铜绿假单胞菌（<i>Pseudomonas aeruginosa</i>）或耐甲氧西林金黄色葡萄球菌（MRSA）后可诱导出针对相应耐药菌的蛋白类抗菌活性。抗菌活性主要源于血淋巴而非后肠，二维电泳在 493 个血淋巴蛋白点中检出分别有 38 个与 65 个蛋白差异表达至少 2.5 倍。",
+     "text_en": "According to the abstract of Zeng et al. (2016), crude extracts of naïve <i>Reticulitermes flavipes</i> showed broad-spectrum proteinaceous antibacterial activity against four non-multidrug-resistant human pathogens, while feeding heat-killed <i>Pseudomonas aeruginosa</i> or MRSA induced activity against those MDR pathogens. Activity originated primarily from hemolymph rather than the hindgut, with 2D electrophoresis showing 38 and 65 of 493 hemolymph protein spots differentially expressed by at least 2.5-fold, respectively.",
+     "text_es": "Según el resumen de Zeng et al. (2016), el extracto crudo de <i>Reticulitermes flavipes</i> no inmunizadas mostró actividad antibacteriana proteica frente a patógenos no multirresistentes, mientras que la ingestión de <i>Pseudomonas aeruginosa</i> o MRSA inactivadas indujo actividad frente a estas cepas resistentes. La fuente principal fue la hemolinfa (38 y 65 de 493 proteínas cambiaron al menos 2,5 veces).",
+     "src": [
+      "S1374"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Sun 等（2013）研究，北美散白蚁（<i>Reticulitermes flavipes</i>）在个体死亡数分钟内即可识别尸体，并依来源呈现截然不同的葬尸行为：同属异种弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）尸体被工蚁就地掩埋并由大量兵蚁警卫（参与个体数为同种尸体的 10 倍）；而同种尸体不论来自本巢或异巢均被拖回储室用于营养回收与卫生清理。",
+     "text_en": "According to the abstract of Sun et al. (2013), <i>Reticulitermes flavipes</i> recognized corpses within minutes of death and showed distinct undertaking responses by species origin: corpses of congeneric <i>Reticulitermes virginicus</i> were buried on-site by workers guarded by numerous soldiers (involving ten times more termites), whereas dead conspecifics—regardless of colony origin—were retrieved into holding chambers for nutrient recycling and hygiene.",
+     "text_es": "Según el resumen de Sun et al. (2013), <i>Reticulitermes flavipes</i> respondió a cadáveres pocos minutos después de la muerte de forma diferencial: los de la congénere <i>Reticulitermes virginicus</i> fueron enterrados in situ con amplia guardia de soldados (diez veces más individuos), mientras que los coespecíficos se trasladaron a la cámara para reciclaje de nutrientes e higiene.",
+     "src": [
+      "S1381"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "神经肽 F 样免疫反应分布",
+   "heading_en": "Neuropeptide F-like immunoreactivity distribution",
+   "heading_es": "Distribución de inmunorreactividad similar al neuropéptido F",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Nuss 等（2008）研究，对北美散白蚁（<i>Reticulitermes flavipes</i>，原文置于广义鼻白蚁科，现按 2024 年拆分置于异白蚁科）工蚁、兵蚁与有翅成虫的免疫染色显示，脑及腹神经索各神经节存在超过 145 条神经肽 F（NPF）样免疫反应轴突和胞体，且各品级中肠均均匀分布至少 600 个免疫反应内分泌细胞（工蚁数量更多）；除有翅成虫视叶外，染色模式在各品级间一致，提示其参与协调取食与消化。",
+     "text_en": "According to the abstract of Nuss et al. (2008), immunostaining of workers, soldiers, and alates of <i>Reticulitermes flavipes</i> (placed in broad Rhinotermitidae in 2008; now in Heterotermitidae following the 2024 split) revealed >145 NPF-like immunoreactive axons and cell bodies across the brain and ventral nerve cord, plus at least 600 endocrine cells evenly distributed in the midgut (more numerous in workers), suggesting coordination of feeding and digestion.",
+     "text_es": "Según el resumen de Nuss et al. (2008), en <i>Reticulitermes flavipes</i> (situada en Rhinotermitidae s.l. en 2008; actualmente en Heterotermitidae tras la división de 2024) se detectaron >145 axones y somas inmunorreactivos similares a NPF en el cerebro y cordón nervioso ventral, y al menos 600 células endocrinas en el intestino medio, sugiriendo un papel en la coordinación de la alimentación y digestión.",
+     "src": [
+      "S1402"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "乌桕木材与提取物的抗白蚁活性（据摘要）",
+   "heading_en": "Antitermitic activity of Triadica sebifera wood and extracts (from abstract)",
+   "heading_es": "Actividad antitermítica de la madera y extractos de Triadica sebifera (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mankowski 等（2026）研究，在无选择试验中以未萃取及溶剂萃取的入侵植物乌桕（<i>Triadica sebifera</i>）木材测定其对北美散白蚁（<i>Reticulitermes flavipes</i>，异白蚁科 Heterotermitidae）的影响，28 天后两者均致 99%–100% 死亡率（未萃取木材失重约 9%，萃取木材无明显失重，但因试件普遍长霉，难以将木材组死亡率完全归因于提取物）。滤纸生物测定表明，乌桕提取物在 2.5–10 mg/mL 浓度下引起 66%–81% 死亡率并呈浓度依赖性抑制取食，存活工蚁肠道原生动物丰度有所下降；GC-MS 初步指认出樟脑磺酸、角鲨烯、γ-谷甾醇、豆甾-4-烯-3-酮及一种环庚烷相关化合物。",
+     "text_en": "According to the abstract of Mankowski et al. (2026), no-choice assays exposing <i>Reticulitermes flavipes</i> (Heterotermitidae) to unextracted and solvent-extracted wood of the invasive tree <i>Triadica sebifera</i> resulted in 99%–100% mortality after 28 days (unextracted wood lost ~9% mass, whereas extracted wood showed no measurable loss, though extensive fungal growth prevented attributing mortality solely to extractives). In filter-paper bioassays, extracts at 2.5–10 mg/mL produced 66%–81% mortality with concentration-dependent feeding suppression and lower gut protozoan abundance in surviving workers; GC-MS tentatively matched camphorsulfonic acid, squalene, γ-sitosterol, stigmast-4-en-3-one, and a cycloheptane-related compound.",
+     "text_es": "Según el resumen de Mankowski et al. (2026), ensayos sin elección con madera no extraída y extraída del árbol invasor <i>Triadica sebifera</i> provocaron un 99%–100% de mortalidad en <i>Reticulitermes flavipes</i> (Heterotermitidae) tras 28 días (con un 9% de pérdida de masa en madera no extraída y ninguna medible en la extraída, aunque el abundante crecimiento fúngico impidió atribuir la mortalidad solo a extractivos). En papel de filtro, los extractos de 2.5–10 mg/mL causaron un 66%–81% de mortalidad, supresión dependiente de la dosis y menor abundancia de protozoos intestinales; GC-MS identificó tentativamente ácido canforsulfónico, escualeno, γ-sitosterol, estigmast-4-en-3-ona y un compuesto relacionado con cicloheptano.",
+     "src": [
+      "S1339"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "氯虫苯甲酰胺防治建筑侵染的效果（据摘要）",
+   "heading_en": "Field efficacy of chlorantraniliprole against structural infestations (from abstract)",
+   "heading_es": "Eficacia de clorantraniliprol frente a infestaciones estructurales (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Jones 等（2017）研究，在美国得克萨斯、北卡罗来纳和俄亥俄 3 州评估了非驱避型杀白蚁剂 Altriset（有效成分：氯虫苯甲酰胺）防治北美散白蚁（<i>Reticulitermes flavipes</i>，原文献按旧分类置于鼻白蚁科，2024 年移至异白蚁科 Heterotermitidae）建筑侵染的效果。微卫星标记显示每处建筑均仅受单一巢群侵染；单次施药后，在约 1 个月至研究结束时的 2 年内，绝大多数建筑内及表面未再出现白蚁活动迹象，且周边监测站显示受侵染巢群活动范围明显缩小。",
+     "text_en": "According to the abstract of Jones et al. (2017), field trials in Texas, North Carolina, and Ohio assessed the nonrepellent termiticide Altriset (chlorantraniliprole) against structural infestations of <i>Reticulitermes flavipes</i> (placed in Rhinotermitidae sensu lato in 2017; transferred to Heterotermitidae in 2024). Microsatellite markers showed a single colony infesting each structure. A single chlorantraniliprole treatment provided effective structural protection, with no further termite activity observed in or on most structures from approximately 1 month to 2 years post-treatment, and landscape monitors indicated severe reductions in the infesting colony footprint.",
+     "text_es": "Según el resumen de Jones et al. (2017), ensayos en Texas, Carolina del Norte y Ohio evaluaron el termiticida no repelente Altriset (clorantraniliprol) contra infestaciones estructurales de <i>Reticulitermes flavipes</i> (situada en Rhinotermitidae sensu lato en 2017; trasladada a Heterotermitidae en 2024). Los microsatélites indicaron una sola colonia por estructura. Una única aplicación protegió eficazmente la mayoría de las edificaciones sin nuevos indicios de actividad entre aproximadamente 1 mes y 2 años después, reduciendo severamente la extensión de las colonias en los monitores exteriores.",
+     "src": [
+      "S1112"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食性宏转录组与田间防控评估",
+   "heading_en": "Diet metatranscriptomics and field control evaluations",
+   "heading_es": "Metatranscriptómica alimentaria y evaluaciones de control en campo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Raychoudhury 等（2013）研究（当时将北美散白蚁置于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移至异白蚁科 <i>Heterotermitidae</i>），对取食木质纤维素（木材）或纯纤维素（纸张）的北美散白蚁（<i>Reticulitermes flavipes</i>）进行定制寡核苷酸微阵列比较分析表明，响应木材和纸张而高表达的 EST 分别主要源于宿主与肠道共生体，二者涉及不同代谢通路并编码潜在消化酶及木材相关解毒酶。",
+     "text_en": "According to the abstract of Raychoudhury et al. (2013), which placed <i>Reticulitermes flavipes</i> in the broad <i>Rhinotermitidae</i> (transferred to <i>Heterotermitidae</i> in 2024), microarray comparison of termites fed complex lignocellulose (wood) versus pure cellulose (paper) showed that responsive wood- and paper-abundant expressed sequence tags originated predominantly from the host and gut symbionts, respectively, involving distinct pathways and putative digestive and wood-detoxification enzymes.",
+     "text_es": "Según el resumen de Raychoudhury et al. (2013), que situaron a <i>Reticulitermes flavipes</i> en <i>Rhinotermitidae</i> en sentido amplio (transferido a <i>Heterotermitidae</i> en 2024), la comparación mediante microarreglos entre dietas de madera y papel mostró que las etiquetas de secuencia expresada abundantes en madera y papel provinieron mayoritariamente del huésped y de los simbiontes intestinales, respectivamente, involucrando rutas distintas y enzimas digestivas y de detoxificación.",
+     "src": [
+      "S1410"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Vargo 与 Parman（2012）研究（当时将北美散白蚁置于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移至异白蚁科 <i>Heterotermitidae</i>），在美国北卡罗来纳州罗利地区 8 处受北美散白蚁（<i>Reticulitermes flavipes</i>）侵害的住宅开展 3 年微卫星追踪试验，全部 11 个侵害建筑的受处理巢群均在氟虫腈施药 90 天内消失且未再出现；相比之下，距地基墙超过 6 m 的未处理巢群仍有 60% 持续存在，距墙 0.5 m 的疑似受处理巢群仍有 25% 存活。",
+     "text_en": "According to the abstract of Vargo and Parman (2012), which placed <i>Reticulitermes flavipes</i> in the broad <i>Rhinotermitidae</i> (transferred to <i>Heterotermitidae</i> in 2024), a 3-year microsatellite tracking study across eight houses in Raleigh, North Carolina showed that all 11 fipronil-treated colonies attacking structures disappeared within 90 days and were not detected again, whereas 60% of untreated colonies (>6 m from foundations) and 25% of likely treated colonies (0.5 m from foundations) persisted.",
+     "text_es": "Según el resumen de Vargo y Parman (2012), que situaron a <i>Reticulitermes flavipes</i> en <i>Rhinotermitidae</i> en sentido amplio (transferido a <i>Heterotermitidae</i> en 2024), un estudio de seguimiento de 3 años con microsatélites en ocho viviendas de Raleigh, Carolina del Norte, mostró que las 11 colonias tratadas con fipronil que atacaban estructuras desaparecieron en 90 días sin reaparecer, mientras que persistieron el 60 % de las no tratadas (>6 m de los cimientos) y el 25 % de las probablemente tratadas (0,5 m).",
+     "src": [
+      "S1418"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Ripa 等（2007）研究（当时将北美散白蚁置于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移至异白蚁科 <i>Heterotermitidae</i>），在智利基约塔和瓦尔帕莱索比较 4 种防治策略对入侵性北美散白蚁（<i>Reticulitermes flavipes</i>）的田间效果：2003 年 1 月施药后，仅氟铃脲诱饵在首 6 个月显著降低木材消耗与活动站比例，并在 2004 年 1 月后使周边至少 15 m 半径内取食活动降至 0；氯氰菊酯与氟虫腈土壤处理阻止了 75% 住宅的白蚁入侵，但氟虫腈仅在 2 m 内降低活动站数量。",
+     "text_en": "According to the abstract of Ripa et al. (2007), which placed <i>Reticulitermes flavipes</i> in the broad <i>Rhinotermitidae</i> (transferred to <i>Heterotermitidae</i> in 2024), among four strategies tested against invasive colonies in Quillota and Valparaíso, Chile, only hexaflumuron baits significantly reduced wood consumption and active monitoring stations during the first 6 months and drove surrounding feeding to zero across at least a 15-m radius after January 2004; cypermethrin and fipronil soil treatments blocked structural access in 75% of homes, with fipronil reducing active monitors only within 2 m.",
+     "text_es": "Según el resumen de Ripa et al. (2007), que situaron a <i>Reticulitermes flavipes</i> en <i>Rhinotermitidae</i> en sentido amplio (transferido a <i>Heterotermitidae</i> en 2024), entre cuatro estrategias probadas en Quillota y Valparaíso, Chile, solo los cebos con hexaflumurón redujeron significativamente el consumo de madera y estaciones activas en los primeros 6 meses, anulando la alimentación en un radio mínimo de 15 m tras enero de 2004; los tratamientos de suelo con cipermetrina y fipronil bloquearon el acceso en el 75 % de las viviendas, aunque el fipronil solo redujo estaciones activas hasta 2 m.",
+     "src": [
+      "S1421"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Shults 等（2021）研究，在区域尺度田间试验中利用微卫星标记追踪北美散白蚁（<i>Reticulitermes flavipes</i>）巢群动态，投放含氟酰脲（novaluron）的 Trelona 诱饵后 2 个月内，处理区约 70% 的原有巢群不再检出，其余巢群的取食活动随后逐步停止，且新入侵巢群未能在该区域成功建立。",
+     "text_en": "According to the abstract of Shults et al. (2021), microsatellite tracking in an area-wide field trial showed that within 2 months of introducing Trelona baits (novaluron), roughly 70% of pre-existing <i>Reticulitermes flavipes</i> colonies were no longer detected in the treated site; remaining colonies subsequently ceased feeding, and newly invading colonies failed to establish within the treated area.",
+     "text_es": "Según el resumen de Shults et al. (2021), el seguimiento con microsatélites en un ensayo de área amplia mostró que a los 2 meses de instalar cebos Trelona (novalurón), aproximadamente el 70 % de las colonias previas de <i>Reticulitermes flavipes</i> dejaron de detectarse; las colonias restantes cesaron posteriormente su alimentación y las nuevas invasoras no lograron establecerse.",
+     "src": [
+      "S1423"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "姜黄提取物毒力与双链 RNA 杀白蚁筛选",
+   "heading_en": "Turmeric extract toxicity and candidate dsRNA screening",
+   "heading_es": "Toxicidad de extractos de cúrcuma y cribado de ARN bicatenario",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Raje 等（2015）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将散白蚁属移入异白蚁科 Heterotermitidae），在连续暴露试验中，纯化姜黄素类的己烷提取物对北美散白蚁（<i>Reticulitermes flavipes</i>）无毒杀效应，而粗姜黄粉己烷提取物的 LC<sub>50</sub> 为 9.6 mg（约合滤纸每平方厘米 1.0 mg 原料）；经薄层色谱与气相色谱—质谱分离鉴定，活性成分主要为芳姜黄酮（ar-turmerone）、姜黄酮（turmerone）和姜黄醇酮（curlone）的混合物。",
+     "text_en": "According to the abstract of Raje et al. (2015) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Reticulitermes</i> to Heterotermitidae), hexane extracts of purified curcuminoids had no effect on <i>Reticulitermes flavipes</i>, whereas hexane extracts of crude turmeric powder yielded a continuous-exposure LC<sub>50</sub> of 9.6 mg (1.0 mg starting material per cm<sup>2</sup> filter paper); TLC fractionation and GC-MS identified the active blend as mainly ar-turmerone, turmerone, and curlone.",
+     "text_es": "Según el resumen de Raje et al. (2015) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Reticulitermes</i> a Heterotermitidae en 2024), los extractos en hexano de curcuminoides purificados no afectaron a <i>Reticulitermes flavipes</i>, mientras que los extractos en hexano de cúrcuma cruda mostraron una LC<sub>50</sub> de 9.6 mg (1.0 mg de material inicial por cm<sup>2</sup> de papel filtro); la separación por TLC y GC-MS identificó la mezcla activa compuesta principalmente por ar-turmerona, turmerona y curlona.",
+     "src": [
+      "S1438"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Raje、Peterson 与 Scharf（2018）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将散白蚁属移入异白蚁科 Heterotermitidae），作者针对北美散白蚁（<i>Reticulitermes flavipes</i>）31 个靶基因成功合成 57 条长度约 125 bp 的双链 RNA（dsRNA）；初筛与浓度梯度饲喂试验锁定了 2 条具杀白蚁活性的候选 dsRNA（3' Hexamerin-2 与 3' GHF9-2 纤维素酶）以及 1 条促食 dsRNA（5' GHF9-2 纤维素酶），矩阵组合测试中以 3' Hexamerin-2 与 3' GHF9-2 纤维素酶的组合效果最为稳定。",
+     "text_en": "According to the abstract of Raje, Peterson, and Scharf (2018) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Reticulitermes</i> to Heterotermitidae), 57 double-stranded RNAs (~125 bp each) targeting 31 genes were synthesized and screened against <i>Reticulitermes flavipes</i>; feeding assays identified two lead termiticidal dsRNAs (3' Hexamerin-2 and 3' GHF9-2 cellulase) plus one feeding-enhancing dsRNA (5' GHF9-2 cellulase), with the 3' Hexamerin-2 + 3' GHF9-2 cellulase combination proving most consistently effective.",
+     "text_es": "Según el resumen de Raje, Peterson y Scharf (2018) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Reticulitermes</i> a Heterotermitidae en 2024), se sintetizaron y evaluaron 57 ARN bicatenarios (~125 pb) dirigidos a 31 genes de <i>Reticulitermes flavipes</i>; los bioensayos alimentarios identificaron dos dsRNA termiticidas principales (3' Hexamerin-2 y celulasa 3' GHF9-2) y uno estimulante de la alimentación (celulasa 5' GHF9-2), resultando la combinación 3' Hexamerin-2 + celulasa 3' GHF9-2 la más consistentemente eficaz.",
+     "src": [
+      "S1441"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "抗氧化剂拒食效应与长期巢群发育",
+   "heading_en": "Antioxidant feeding deterrence and long-term colony ontogeny",
+   "heading_es": "Disuasión alimentaria por antioxidantes y ontogenia colonial a largo plazo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Little 等（2010）研究，按 AWPA E1 标准对北美散白蚁（<i>Reticulitermes flavipes</i>）开展的无选择室内试验表明，对人类无害的天然及合成抗氧化剂均表现出拒食和致死效应，而缺乏抗氧化特性的类似物（除一种杂环黄烷酮外）作用甚微，说明富含酚类抗氧化提取物的心材更具天然抗白蚁性。",
+     "text_en": "According to the abstract of Little et al. (2010), AWPA Standard E1 no-choice laboratory tests with <i>Reticulitermes flavipes</i> showed that benign natural and synthetic antioxidants deterred feeding and caused mortality, whereas non-antioxidant analogs (except a heterocyclic flavanone) had little effect, indicating that termites avoid heartwood rich in phenolic antioxidants.",
+     "text_es": "Según el resumen de Little et al. (2010), ensayos sin elección (AWPA E1) con <i>Reticulitermes flavipes</i> mostraron que antioxidantes naturales y sintéticos benignos disuadieron la alimentación y causaron mortalidad, mientras análogos no antioxidantes (salvo una flavanona heterocíclica) apenas surtieron efecto.",
+     "src": [
+      "S1449"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Long 等（2007）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移入异白蚁科 <i>Heterotermitidae</i>），野外采集有翅成虫建立并在室内饲养 11 年的北美散白蚁（<i>Reticulitermes flavipes</i>）巢群平均达 11,623.5 ± 910 头；雌性补充繁殖蚁以“少数大型”或“多数小型”集群替代死亡的原始蚁后，且无论集群大小，补充繁殖蚁的生殖生物量均超过原始蚁后。",
+     "text_en": "According to the abstract of Long et al. (2007) (then placed in the broad <i>Rhinotermitidae</i> prior to its 2024 transfer to <i>Heterotermitidae</i>), laboratory colonies of <i>Reticulitermes flavipes</i> reared for 11 years averaged 11,623.5 ± 910 individuals; female neotenic replacement reproductives formed clusters of either few large or many small individuals, exceeding primary queens in colony reproductive biomass regardless of cluster size.",
+     "text_es": "Según el resumen de Long et al. (2007) (ubicada entonces en <i>Rhinotermitidae</i> en sentido amplio antes de su traslado en 2024 a <i>Heterotermitidae</i>), colonias de laboratorio de <i>Reticulitermes flavipes</i> criadas durante 11 años promediaron 11,623.5 ± 910 individuos; las hembras neoténicas superaron a las reinas primarias en biomasa reproductiva colonial.",
+     "src": [
+      "S1463"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道菌群必需氨基酸供给与宿主源肠道漆酶（据摘要）",
+   "heading_en": "Microbial essential amino acid provisioning and host-derived gut laccases (from abstract)",
+   "heading_es": "Suministro microbiano de aminoácidos esenciales y lacasas intestinales endógenas (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ayayee 等（2015 预印本）研究，δ13C 稳定同位素分析显示北美散白蚁（<i>Reticulitermes flavipes</i>）虫体（-27.0 ± 0.43‰）与肠道滤液（-27.3 ± 0.58‰）较木材食料（-26.0 ± 0.48‰）明显贫 13C，表明其组织中的必需氨基酸主要来自肠道细菌（伴少量真菌），推测通过肛交哺获取并消化。",
+     "text_en": "According to the abstract of Ayayee et al. (2015 preprint), δ13C stable isotope analysis showed 13C-depletion in <i>Reticulitermes flavipes</i> carcasses (-27.0 ± 0.43‰) and gut filtrates (-27.3 ± 0.58‰) relative to wood diets (-26.0 ± 0.48‰), demonstrating incorporation of essential amino acids derived predominantly from gut bacteria via proctodeal trophallaxis.",
+     "text_es": "Según el resumen de Ayayee et al. (2015 preprint), el análisis de δ13C mostró empobrecimiento en 13C en tejidos (-27,0 ± 0,43‰) y filtrados intestinales (-27,3 ± 0,58‰) de <i>Reticulitermes flavipes</i> frente a su dieta de madera (-26,0 ± 0,48‰), indicando adquisición de aminoácidos esenciales principalmente bacterianos.",
+     "src": [
+      "S1482"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Coy 等（2010）研究，自北美散白蚁（<i>Reticulitermes flavipes</i>）克隆测序的 2 种肠道漆酶亚型（<i>RfLacA</i> 与 <i>RfLacB</i>）在无共生体唾腺及前肠组织中高表达，证实其为宿主内源酶；重组蛋白均对木质素单体芥子酸及其他酚类底物具强活性，而对黑色素前体活性极弱，表明其参与木质纤维素消化而非体壁形成。",
+     "text_en": "According to the abstract of Coy et al. (2010), two evolutionarily distinct gut laccase isoforms (<i>RfLacA</i> and <i>RfLacB</i>) from <i>Reticulitermes flavipes</i> are expressed predominantly in symbiont-free salivary gland and foregut tissues, confirming host origin; recombinant copper-binding enzymes showed strong activity toward sinapinic acid and phenolic substrates but little activity on melanin precursors, supporting a role in lignocellulose digestion.",
+     "text_es": "Según el resumen de Coy et al. (2010), dos isoformas de lacasa intestinal (<i>RfLacA</i> y <i>RfLacB</i>) de <i>Reticulitermes flavipes</i> se expresan en las glándulas salivales y el intestino anterior libres de simbiontes, confirmando su origen endógeno; mostraron alta actividad frente a ácido sinápico y sustratos fenólicos, apoyando su papel en la digestión de lignocelulosa.",
+     "src": [
+      "S1483"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "病原挑战下的细菌宏转录组",
+   "heading_en": "Bacterial metatranscriptome under fungal pathogen challenge",
+   "heading_es": "Metatranscriptoma bacteriano ante desafío fúngico",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Peterson 与 Scharf（2016）研究，基于定制去核糖体策略组装的北美散白蚁（<i>Reticulitermes flavipes</i>）共生全息体宏转录组证实细菌直接参与固氮、氨基酸生物合成及木质纤维素消化。在真菌病原挑战下，共检出 563 个差异表达的宿主与共生体候选叠连群（上调 162 个、下调 401 个，α/FDR = 0.05），其中包括 1 个上调的细菌酰胺水解酶基因。",
+     "text_en": "According to the abstract of Peterson and Scharf (2016), a metatranscriptomic assembly of the <i>Reticulitermes flavipes</i> holobiont corroborated direct bacterial roles in nitrogen fixation, amino acid biosynthesis, and lignocellulose digestion. Upon fungal pathogen challenge, 563 candidate host and symbiont contigs were differentially expressed (162 up- and 401 downregulated; FDR = 0.05), including an upregulated bacterial amidohydrolase.",
+     "text_es": "Según el resumen de Peterson y Scharf (2016), el metatranscriptoma del holobionte de <i>Reticulitermes flavipes</i> corroboró el papel directo de las bacterias en fijación de nitrógeno, biosíntesis de aminoácidos y digestión lignocelulósica. Frente a un hongo patógeno se identificaron 563 cóntigos diferencialmente expresados (162 al alza y 401 a la baja; FDR = 0,05).",
+     "src": [
+      "S1497"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠微好氧菌、药剂穿透与新烟碱—病原协同机制",
+   "heading_en": "Hindgut microaerophiles, termiticide penetration and nicotinoid–pathogen synergy",
+   "heading_es": "Microaerófilos intestinales, penetración de termiticidas y sinergia nicotinoide–patógeno",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wertz 与 Breznak（2007）研究，对北美散白蚁（<i>Reticulitermes flavipes</i>）后肠物理分馏与靶向 16S rRNA PCR 显示，专性微好氧 β-变形菌 <i>Stenoxybacter acetivorans</i> 主要定殖于后肠肠壁附近；RT-PCR 检出其乙酸活化酶及高亲和力 cbb₃ 型细胞色素氧化酶基因 <i>ccoN</i> 的转录本。该菌虽占提取后肠总耗氧量的约 0.2%，但饮食干扰试验提示后肠大部分耗氧源自长期被视作“严格厌氧”的原生生物。",
+     "text_en": "According to the abstract of Wertz and Breznak (2007), physical fractionation and 16S rRNA PCR of <i>Reticulitermes flavipes</i> hindguts showed that the obligate microaerophile <i>Stenoxybacter acetivorans</i> colonizes primarily the hindgut wall and expresses acetate-activating enzymes and <i>ccoN</i> (high-affinity cbb₃-type cytochrome oxidase). It accounted for ~0.2% of extracted-gut O₂ consumption, while diet-disruption assays implied that most gut O₂ consumption derives from protozoans long regarded as strict anaerobes.",
+     "text_es": "Según el resumen de Wertz y Breznak (2007), el fraccionamiento del intestino posterior de <i>Reticulitermes flavipes</i> mostró que <i>Stenoxybacter acetivorans</i> coloniza principalmente la pared intestinal y expresa enzimas de activación de acetato y el gen <i>ccoN</i>. Contribuyó con ~0,2% del consumo de O₂ intestinal, sugiriendo que la mayor parte proviene de protozoos considerados tradicionalmente anaerobios estrictos.",
+     "src": [
+      "S1502"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Gahlhoff 与 Koehler（2001）研究，实验室评估北美散白蚁（<i>Reticulitermes flavipes</i>）穿透 1.0–50.0 mm 厚度及不同浓度 Dursban TC 与 Premise 75 处理土壤的能力显示：工蚁在所有厚度下仅能穿透 500 ppm Dursban TC 处理土数毫米，但可完全穿透 5.0 与 0.5 ppm 处理土；对 100 ppm Premise 75，工蚁至少可穿透 10、25 与 50 mm 处理层的 30%，而 1.0 与 0.1 ppm Premise 75 在各厚度下所致死亡率一般不超过 50%。",
+     "text_en": "According to the abstract of Gahlhoff and Koehler (2001), laboratory assays of <i>Reticulitermes flavipes</i> penetrating 1.0–50.0 mm layers of treated soil showed only a few millimeters of penetration into 500 ppm Dursban TC across all thicknesses, versus complete penetration at 5.0 and 0.5 ppm. Termites penetrated at least 30% into 10-, 25-, and 50-mm layers of 100 ppm Premise 75, while 1.0 and 0.1 ppm Premise 75 generally caused ≤50% mortality.",
+     "text_es": "Según el resumen de Gahlhoff y Koehler (2001), en ensayos de laboratorio con suelos tratados (1,0–50,0 mm de espesor), <i>Reticulitermes flavipes</i> penetró solo unos milímetros en Dursban TC 500 ppm pero atravesó por completo 5,0 y 0,5 ppm. En Premise 75 100 ppm penetró al menos un 30% en capas de 10–50 mm, mientras que 1,0 y 0,1 ppm causaron en general ≤50% de mortalidad.",
+     "src": [
+      "S1504"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Sen 等（2015）研究，通过联合检测宿主与共生原生生物基因表达的 cDNA 微阵列探究新烟碱类药剂吡虫啉与病原菌（绿僵菌、粘质沙雷氏菌）对北美散白蚁（<i>Reticulitermes flavipes</i>）的协同机制发现：协同致死的主要驱动因素是原生生物菌群失调与社会行为受损，而非典型免疫防御被抑制；真菌病原的影响大于细菌病原，提示肠道内超过 5,000 个种级细菌类群可能形成生态屏障排斥外源细菌病原。",
+     "text_en": "According to the abstract of Sen et al. (2015), cDNA microarrays covering both host and protist transcripts in <i>Reticulitermes flavipes</i> exposed to sublethal imidacloprid combined with fungal (<i>Metarhizium anisopliae</i>) or bacterial (<i>Serratia marcescens</i>) pathogens pointed to protist dysbiosis and compromised social behavior—rather than suppressed stereotypical immunity—as the main drivers of synergy. Greater impact of the fungal pathogen suggests the >5,000 bacterial phylotypes help exclude exogenous bacterial pathogens.",
+     "text_es": "Según el resumen de Sen et al. (2015), los microarrays de ADNc en <i>Reticulitermes flavipes</i> expuesta a imidacloprid subletal junto con hongos o bacterias indicaron que la disbiosis de protistas y el deterioro conductual —y no la supresión inmune típica— explican la sinergia patógeno-nicotinoide. El mayor efecto fúngico sugiere que los >5.000 filotipos bacterianos excluyen patógenos bacterianos exógenos.",
+     "src": [
+      "S1517"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "杀白蚁剂对尸体化学信号与葬礼行为的影响（据摘要）",
+   "heading_en": "Impact of termiticides on postmortem cues and undertaking behavior (from abstract)",
+   "heading_es": "Impacto de los termiticidas en señales post mortem y conducta funeraria (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Shi 等（2025）研究，比较了不同合成杀白蚁剂处理后北美散白蚁（<i>Reticulitermes flavipes</i>）尸体的化学信号及活体同伴的尸体管理（葬礼）行为。暴露于不同药剂（尤其是联苯菊酯与氟虫腈）的尸体在死后化学特征上差异显著，特别体现在 3-辛醇和 3-辛酮；然而除联苯菊酯外，尽管回收时机不同，基本的尸体搬运与处置行为并无显著差异，提示杀白蚁剂本身并非决定白蚁葬礼行为的唯一因素。",
+     "text_en": "According to the abstract of Shi et al. (2025), postmortem chemical profiles and live-worker undertaking behaviors were examined in <i>Reticulitermes flavipes</i> exposed to different synthetic termiticides. Significant variations in postmortem cues—particularly 3-octanol and 3-octanone—occurred among treatments, especially bifenthrin and fipronil; however, except for bifenthrin, fundamental undertaking behaviors remained consistent despite differences in retrieval timing, indicating that termiticides alone do not fully dictate corpse management behavior.",
+     "text_es": "Según el resumen de Shi et al. (2025), se analizaron los perfiles químicos post mortem y las conductas funerarias en <i>Reticulitermes flavipes</i> expuesta a distintos termiticidas sintéticos. Se registraron variaciones significativas en las señales post mortem —en particular 3-octanol y 3-octanona—, especialmente con bifentrina y fipronil; sin embargo, salvo con bifentrina, la conducta funeraria básica fue consistente pese a diferencias en el momento de retirada, lo que sugiere que el termiticida por sí solo no determina plenamente el manejo de cadáveres.",
+     "src": [
+      "S1585"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "药剂毒力、免疫应答与肠道共生组",
+   "heading_en": "Insecticide toxicity, immune response, and gut holobiome",
+   "heading_es": "Toxicidad de insecticidas, respuesta inmune y holobioma intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Buczkowski 等（2012）研究，氯虫苯甲酰胺（chlorantraniliprole）在 5–100 ppm 范围内均可在 14 天内使北美散白蚁（<i>Reticulitermes flavipes</i>）达到 100% 死亡率，且 5 ppm 即可阻止白蚁取食与处理沙接触的滤纸；水平传递试验显示，25 和 50 ppm 处理组供体与受体在接触 21 天后死亡率均达 100%，表明其具有缓效和高效传递特性。",
+     "text_en": "According to the abstract of Buczkowski et al. (2012), chlorantraniliprole across 5–100 ppm caused 100% mortality in <i>Reticulitermes flavipes</i> workers within 14 days, and as little as 5 ppm in sand prevented consumption of contacting filter paper; in transfer assays, both 25 and 50 ppm produced 100% mortality in donors and recipients 21 days after mixing.",
+     "text_es": "Según el resumen de Buczkowski et al. (2012), el clorantraniliprol entre 5 y 100 ppm causó un 100 % de mortalidad en obreras de <i>Reticulitermes flavipes</i> en 14 días, y apenas 5 ppm en arena impidieron el consumo de papel en contacto; en ensayos de transferencia horizontal, 25 y 50 ppm causaron un 100 % de mortalidad en donantes y receptoras a los 21 días.",
+     "src": [
+      "S1527"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Clausen 等（2011）研究，以颗粒状纳米氧化锌（30 与 70 nm）浸渍南方黄松边材后其淋失率低于 4%（而可溶性硫酸锌为 13%–25%）；无选择室内试验中，北美散白蚁（<i>Reticulitermes flavipes</i>）对淋洗后纳米氧化锌处理材的取食率低于 10%，且各浓度死亡率达 93%–100%（显著高于硫酸锌组），两种粒径之间无显著差异。",
+     "text_en": "According to the abstract of Clausen et al. (2011), particulate nano-zinc oxide (30 and 70 nm) leached at under 4% from southern yellow pine sapwood compared with 13–25% for soluble zinc sulphate; in no-choice assays, <i>Reticulitermes flavipes</i> consumed under 10% of leached nano-ZnO wood yet suffered 93–100% mortality across all concentrations (with no difference between particle sizes), markedly exceeding zinc sulphate mortality.",
+     "text_es": "Según el resumen de Clausen et al. (2011), el nanoóxido de zinc particulado (30 y 70 nm) se lixivió en menos del 4 % en albura de pino amarillo del sur frente al 13–25 % del sulfato de zinc soluble; en bioensayos sin elección, <i>Reticulitermes flavipes</i> consumió menos del 10 % de la madera tratada con nano-ZnO pero sufrió entre un 93 % y un 100 % de mortalidad en todas las concentraciones, sin diferencias entre tamaños de partícula.",
+     "src": [
+      "S1528"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Gao 等（2012）研究（当时将北美散白蚁置于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移至异白蚁科 <i>Heterotermitidae</i>），利用抑制消减杂交技术构建北美散白蚁（<i>Reticulitermes flavipes</i>）感染金龟子绿僵菌（<i>Metarhizium anisopliae</i>）24 小时后的归一化 cDNA 文库，获得 182 个 EST 克隆（组装为 13 条重叠群和 6 条单序列，代表 19 种 mRNA），qPCR 验证所选编码基因在真菌感染后均上调表达。",
+     "text_en": "According to the abstract of Gao et al. (2012), which placed <i>Reticulitermes flavipes</i> in the broad <i>Rhinotermitidae</i> (transferred to <i>Heterotermitidae</i> in 2024), suppression subtractive hybridization 24 h post-infection with <i>Metarhizium anisopliae</i> yielded 182 expressed sequence tag clones assembling into 13 contigs and 6 singletons (19 mRNAs), with qPCR confirming post-infection upregulation of the tested coding genes in workers.",
+     "text_es": "Según el resumen de Gao et al. (2012), que situaron a <i>Reticulitermes flavipes</i> en <i>Rhinotermitidae</i> en sentido amplio (transferido a <i>Heterotermitidae</i> en 2024), la hibridación sustractiva por supresión a las 24 h de la infección con <i>Metarhizium anisopliae</i> identificó 182 clones EST agrupados en 13 contigs y 6 singletons (19 ARNm), confirmando mediante qPCR la sobrerregulación tras la infección.",
+     "src": [
+      "S1531"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Scharf 等（2017）研究，对涵盖食性、社会、激素、免疫与外源物 5 大类共 13 种处理的北美散白蚁（<i>Reticulitermes flavipes</i>）宿主—共生体肠道宏转录组进行荟萃分析，识别出 4 个跨处理普遍响应的共选项主控基因（其中 3 个源自共进化原生生物共生体），分别编码宿主蛋白质翻译及共生体蛋白质降解和微生物细胞壁成孔功能。",
+     "text_en": "According to the abstract of Scharf et al. (2017), a meta-analysis of <i>Reticulitermes flavipes</i> host-and-symbiont gut metatranscriptomes across 13 treatments in five categories (dietary, social, hormonal, immunological, and xenobiotic) identified four universally responsive co-opted master genes—three originating from co-evolved protist symbionts—encoding host protein translation and symbiont protein degradation and cell-wall pore formation.",
+     "text_es": "Según el resumen de Scharf et al. (2017), un metaanálisis de los metatranscriptomas intestinales de <i>Reticulitermes flavipes</i> (huésped y simbiontes) en 13 tratamientos de cinco categorías identificó cuatro genes maestros cooptados con respuesta universal—tres de protistas simbiontes coevolucionados—relacionados con la traducción proteica del huésped y la degradación proteica y formación de poros en simbiontes.",
+     "src": [
+      "S1534"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "药剂毒理与代谢酶",
+   "heading_en": "Termiticide toxicology and metabolizing enzymes",
+   "heading_es": "Toxicología de termiticidas y enzimas metabolizadoras",
+   "paragraphs": [
+    {
+     "text": "据摘要，Quarcoo 等（2012）评估了非驱避性杀虫剂氟虫腈和茚虫威对北美散白蚁（<i>Reticulitermes flavipes</i>，原文置于广义鼻白蚁科 Rhinotermitidae，按 2024 年分类拆分，散白蚁属 <i>Reticulitermes</i> 现置于异白蚁科 Heterotermitidae）行走与掘道能力的影响。暴露于 1、10 或 50 mg/L 氟虫腈，或 50、100 或 200 mg/L 茚虫威均显著降低了该种的行走距离、掘道长度与隧道分支数；相比之下，未处理对照白蚁的行走距离约 73 mm（处理后至少 16 小时内保持不变），并构筑约 150 cm 长、含约 40 个分支的隧道。",
+     "text_en": "According to the abstract of Quarcoo et al. (2012), exposing <i>Reticulitermes flavipes</i> (placed in Rhinotermitidae sensu lato; <i>Reticulitermes</i> is now assigned to Heterotermitidae following the 2024 split) to 1, 10, or 50 mg/L fipronil or 50, 100, or 200 mg/L indoxacarb significantly reduced walking distance, tunneling ability, and the number of tunnel branches. Untreated control termites walked approximately 73 mm (unchanged for at least 16 h) and constructed approximately 150 cm of tunnels with around 40 branches.",
+     "text_es": "Según el resumen de Quarcoo et al. (2012), la exposición de <i>Reticulitermes flavipes</i> (ubicada en Rhinotermitidae sensu lato; actualmente <i>Reticulitermes</i> pertenece a Heterotermitidae) a 1, 10 o 50 mg/L de fipronil o a 50, 100 o 200 mg/L de indoxacarb redujo significativamente la distancia caminada, la capacidad de excavación y el número de ramificaciones de túneles. Los controles no tratados caminaron unos 73 mm (sin cambios durante al menos 16 h) y construyeron aproximadamente 150 cm de túneles con unas 40 ramificaciones.",
+     "src": [
+      "S1538"
+     ]
+    },
+    {
+     "text": "据摘要，Spomer 与 Kamble（2011）在四种美国中西部土壤中模拟测定了氯虫苯甲酰胺（0.05%、0.10%）和茚虫威（0.0625%、0.125%）在 705 天内的动态变化及其对北美散白蚁（<i>Reticulitermes flavipes</i>，原文置于广义鼻白蚁科 Rhinotermitidae，现置于异白蚁科 Heterotermitidae）工蚁的生物活性。茚虫威在 0–180 天内损失较快，且表层浓度最低，处理后第 360 天白蚁可完全穿透 50 mm 低浓度（0.0625%）处理土，第 705 天可完全穿透全部茚虫威处理土；而氯虫苯甲酰胺降解更慢且不受土类或深度影响，至第 705 天白蚁仍无法完全穿透处理土层且工蚁死亡率始终很高。",
+     "text_en": "According to the abstract of Spomer & Kamble (2011), simulated applications of indoxacarb (0.0625% and 0.125%) and chlorantraniliprole (0.05% and 0.10%) in four midwestern US soils were monitored up to 705 days against <i>Reticulitermes flavipes</i> workers (Rhinotermitidae sensu lato; now Heterotermitidae). Indoxacarb declined faster during days 0–180 with lowest residues near the surface, allowing complete 50 mm penetration at 0.0625% by day 360 and across all concentrations by day 705. Chlorantraniliprole degraded more slowly regardless of soil type or depth, preventing complete penetration and maintaining high worker mortality through day 705.",
+     "text_es": "Según el resumen de Spomer & Kamble (2011), aplicaciones simuladas de indoxacarb (0,0625 % y 0,125 %) y clorantraniliprol (0,05 % y 0,10 %) en cuatro suelos del medio oeste estadounidense se evaluaron durante 705 días frente a obreras de <i>Reticulitermes flavipes</i> (Rhinotermitidae sensu lato; ahora Heterotermitidae). El indoxacarb se redujo con mayor rapidez entre los días 0 y 180 con menores residuos superficiales, permitiendo la penetración completa de 50 mm a 0,0625 % el día 360 y en todas las concentraciones el día 705. El clorantraniliprol se degradó más lentamente sin depender del tipo de suelo ni la profundidad, impidiendo la penetración completa y manteniendo una alta mortalidad hasta el día 705.",
+     "src": [
+      "S1547"
+     ]
+    },
+    {
+     "text": "据摘要，Valles 等（2001）从北美散白蚁（<i>Reticulitermes flavipes</i>）工蚁微粒体中纯化出 3 种可水解 α-乙酸萘酯的微粒体酯酶同工酶（ME 1、ME 2 与 ME 3）。三者均为酸性单体蛋白（等电点 4.61、4.70、4.77；凝胶过滤分子量 69、64、62 kDa；SDS-PAGE 均呈 63 kDa 单带），在 25–55 °C 具活性并随 pH 升高而增强；受对氧磷、毒死蜱、DEF 和 PMSF 低浓度抑制而属 B 型丝氨酸酯酶，不受吡虫啉、氟虫腈和增效醚抑制，代谢反式氯菊酯的速率分别为 21.8、21.0 和 38.8 nmol/h/mg 蛋白。",
+     "text_en": "According to the abstract of Valles et al. (2001), three microsomal esterase isozymes (ME 1, ME 2, and ME 3) hydrolyzing alpha-naphthyl acetate were purified from <i>Reticulitermes flavipes</i> workers. They were acidic monomers (pI 4.61, 4.70, and 4.77; gel-filtration masses 69, 64, and 62 kDa; single 63 kDa SDS-PAGE bands), active across 25–55 °C and inhibited by low concentrations of paraoxon, chlorpyrifos, DEF, and PMSF (indicating B-type serine esterases) but not by imidacloprid, fipronil, or PBO. They metabolized <i>trans</i>-permethrin at 21.8, 21.0, and 38.8 nmol/h/mg protein, respectively.",
+     "text_es": "Según el resumen de Valles et al. (2001), se purificaron tres isoenzimas de esterasas microsomales (ME 1, ME 2 y ME 3) a partir de obreras de <i>Reticulitermes flavipes</i>. Resultaron monómeros ácidos (pI 4,61, 4,70 y 4,77; masas de 69, 64 y 62 kDa por filtración en gel; banda única de 63 kDa en SDS-PAGE), activos entre 25 y 55 °C e inhibidos por bajas concentraciones de paraoxón, clorpirifos, DEF y PMSF (esterasas serínicas tipo B), pero no por imidacloprid, fipronil ni PBO. Metabolizaron <i>trans</i>-permetrina a 21,8, 21,0 y 38,8 nmol/h/mg proteína, respectivamente.",
+     "src": [
+      "S1553"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "无机营养调节、复合材料抗性与土壤药剂评估",
+   "heading_en": "Inorganic nutrient regulation, biocomposite resistance, and soil termiticide assays",
+   "heading_es": "Regulación de nutrientes inorgánicos, resistencia de biocompuestos y ensayos de suelo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Judd 等（2017）研究，采用营养几何框架向北美散白蚁（<i>Reticulitermes flavipes</i>）提供不同配比 KCl、MgSO<sub>4</sub> 与 FePO<sub>4</sub> 的食物并测定 2 周取食量后发现，白蚁在达到 MgSO<sub>4</sub> 摄入上限时即停止继续取食，并宁愿过量摄入 KCl 或 FePO<sub>4</sub> 以避免过量摄入 MgSO<sub>4</sub>，显示其巢群可借助折中规则调节无机营养摄入平衡。",
+     "text_en": "According to the abstract of Judd et al. (2017), geometric-framework feeding trials over 2 weeks presenting <i>Reticulitermes flavipes</i> with varying levels of KCl, MgSO<sub>4</sub>, and FePO<sub>4</sub> indicated that termites fed until reaching a limit for MgSO<sub>4</sub>, over-consuming KCl or FePO<sub>4</sub> to avoid excess MgSO<sub>4</sub>, demonstrating colony-level regulation of inorganic nutrient intake via a rule of compromise.",
+     "text_es": "Según el resumen de Judd et al. (2017), ensayos alimentarios de 2 semanas bajo el marco geométrico con niveles variables de KCl, MgSO<sub>4</sub> y FePO<sub>4</sub> mostraron que <i>Reticulitermes flavipes</i> se alimentaba hasta alcanzar un límite de MgSO<sub>4</sub>, sobreconsumiendo KCl o FePO<sub>4</sub> para evitar el exceso de MgSO<sub>4</sub>, lo que evidencia regulación colonial de nutrientes inorgánicos.",
+     "src": [
+      "S1561"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Bajwa 等（2017）研究，依 ASTM D3345-01 标准评估以岩兰草油（<i>Vetiveria zizanioides</i>）、银胶菊树脂（<i>Parthenium argentatum</i>）、雪松油（<i>Juniperus virginiana</i>）及硼砂处理的菌丝体粘结生物纤维复合材料对北美散白蚁（<i>Reticulitermes flavipes</i>）的抗性表明，银胶菊树脂与岩兰草油处理板致死率极高至完全死亡，且在洋麻与大麻纤维板上驱避性最强，硼砂效果最弱；处理样失重为 17.4%–33.7%（未处理对照为 19.9%–55.8%）。",
+     "text_en": "According to the abstract of Bajwa et al. (2017), ASTM D3345-01 resistance tests of mycelium-bonded cellulosic biocomposites treated with vetiver oil (<i>Vetiveria zizanioides</i>), guayule resin (<i>Parthenium argentatum</i>), cedar oil (<i>Juniperus virginiana</i>), or borax against <i>Reticulitermes flavipes</i> showed heavy to complete mortality with guayule resin and vetiver oil—with strongest repellency on kenaf and hemp boards—while borax was least effective; weight loss was 17.4–33.7% in treated versus 19.9–55.8% in untreated samples.",
+     "text_es": "Según el resumen de Bajwa et al. (2017), pruebas ASTM D3345-01 en biocompuestos celulósicos unidos por micelio tratados con aceite de vetiver (<i>Vetiveria zizanioides</i>), resina de guayule (<i>Parthenium argentatum</i>), aceite de cedro (<i>Juniperus virginiana</i>) o bórax frente a <i>Reticulitermes flavipes</i> registraron mortalidad alta o total con resina de guayule y aceite de vetiver (máxima repelencia en kenaf y cáñamo), siendo el bórax el menos eficaz; la pérdida de peso fue del 17.4–33.7% frente al 19.9–55.8% sin tratar.",
+     "src": [
+      "S1570"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Barwary、Gorzlancyk 与 Hu（2015）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将散白蚁属移入异白蚁科 Heterotermitidae），室内测试氯虫苯甲酰胺（Altriset）对北美散白蚁（<i>Reticulitermes flavipes</i>）的药效显示：在既成蚁路 1 m 处施药 19 天后，50 与 100 μg/g 达 100% 防治、25 μg/g 死亡率为 27%；50 μg/g 在 2 m 与 4 m 距离下 22 天均达 100% 防治；而在建道前施药效力更高，1 m 处 25 与 12.5 μg/g 分别在 9 天和 12 天达 100% 防治。",
+     "text_en": "According to the abstract of Barwary, Gorzlancyk, and Hu (2015) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Reticulitermes</i> to Heterotermitidae), laboratory trials of Altriset (chlorantraniliprole) against <i>Reticulitermes flavipes</i> achieved 100% control in 19 days at 50 and 100 μg/g (27% mortality at 25 μg/g) at 1 m on established tunnels, and 100% control in 22 days at 50 μg/g at both 2 m and 4 m; soil treatments applied before tunnel construction were more efficacious, reaching 100% control in 9 days (25 μg/g) and 12 days (12.5 μg/g).",
+     "text_es": "Según el resumen de Barwary, Gorzlancyk y Hu (2015) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Reticulitermes</i> a Heterotermitidae en 2024), ensayos de laboratorio con Altriset (clorantraniliprol) frente a <i>Reticulitermes flavipes</i> lograron un 100% de control en 19 días a 50 y 100 μg/g (27% a 25 μg/g) a 1 m en túneles establecidos, y un 100% en 22 días a 50 μg/g tanto a 2 m como a 4 m; la aplicación previa a la construcción de túneles fue más eficaz, con un 100% en 9 días (25 μg/g) y 12 días (12.5 μg/g).",
+     "src": [
+      "S1572"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "COII 基因比较遗传分析",
+   "heading_en": "Comparative COII genetic analysis",
+   "heading_es": "Análisis genético comparado del gen COII",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Austin 等（2002）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移入异白蚁科 <i>Heterotermitidae</i>），对三大洲 21 个散白蚁属（<i>Reticulitermes</i>）物种和亚种线粒体 COII 基因 677 bp 片段的测序发现 221 个多态位点（种间 Tajima-Nei 遗传距离 0.9%–12.7%）；北美散白蚁（<i>Reticulitermes flavipes</i>）与 <i>Reticulitermes santonensis</i> 聚为独立支系，而土耳其与欧洲 <i>Reticulitermes lucifugus</i> 明显分化。",
+     "text_en": "According to the abstract of Austin et al. (2002) (then using the broad <i>Rhinotermitidae</i> prior to the 2024 transfer to <i>Heterotermitidae</i>), sequencing a 677-bp mtDNA COII region across 21 <i>Reticulitermes</i> species and subspecies from three continents identified 221 polymorphic sites (Tajima-Nei distances 0.9–12.7%); <i>Reticulitermes flavipes</i> clustered with <i>Reticulitermes santonensis</i>, while Turkish <i>Reticulitermes lucifugus</i> separated clearly from European populations.",
+     "text_es": "Según el resumen de Austin et al. (2002) (bajo <i>Rhinotermitidae</i> en sentido amplio previo al traslado en 2024 a <i>Heterotermitidae</i>), la secuenciación de 677 pb del gen mitocondrial COII en 21 especies y subespecies de <i>Reticulitermes</i> reveló 221 sitios polimórficos (distancias 0.9–12.7%); <i>Reticulitermes flavipes</i> se agrupó con <i>Reticulitermes santonensis</i>, mientras las poblaciones turcas de <i>Reticulitermes lucifugus</i> se diferenciaron de las europeas.",
+     "src": [
+      "S1595"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工蚁—繁殖蚁转变中的表皮碳氢化合物与尸体管理",
+   "heading_en": "Cuticular hydrocarbons during ergatoid transition and corpse management",
+   "heading_es": "Hidrocarburos cuticulares en la transición reproductora y manejo de cadáveres",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Sun、Haynes 与 Zhou（2021）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将散白蚁属移入异白蚁科 Heterotermitidae），分析北美散白蚁（<i>Reticulitermes flavipes</i>）工蚁与不同日龄及性别工蚁型繁殖蚁（ergatoids）的表皮碳氢化合物（CHCs）显示，雌雄工蚁型繁殖蚁均具较高含量的二十三烷及长链/甲基支链烃（碳链 ≥ 33），新分化（3–4 d）与老龄（20–25 d）个体间存在差异但雌雄间无差异；既往报道的王权识别信息素二十一烷未被检出。",
+     "text_en": "According to the abstract of Sun, Haynes, and Zhou (2021) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Reticulitermes</i> to Heterotermitidae), cuticular hydrocarbon (CHC) profiling in <i>Reticulitermes flavipes</i> showed both female and male ergatoids had significantly higher tricosane and long-chain/methyl-branched hydrocarbons (chain length ≥ 33) than workers; profiles differed between newly differentiated (3–4 d) and older (20–25 d) ergatoids but not between sexes, and previously reported heneicosane was not detected.",
+     "text_es": "Según el resumen de Sun, Haynes y Zhou (2021) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Reticulitermes</i> a Heterotermitidae en 2024), el perfil de hidrocarburos cuticulares (CHC) de <i>Reticulitermes flavipes</i> mostró que los ergatoides macho y hembra presentaban mayores niveles de tricosano e hidrocarburos de cadena larga/ramificados (≥ 33 carbonos) que los obreros, con diferencias por edad (3–4 d frente a 20–25 d) pero no por sexo, sin detectarse heneicosano.",
+     "src": [
+      "S1926"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Shi 等（2021）研究，北美散白蚁（<i>Reticulitermes flavipes</i>）工蚁会将在 64 h 内分解的各品级尸体搬回巢内同类相食（不论早期死亡信号 3-辛醇与 3-辛酮有无）；超过 64 h 后，除兵蚁外所有品级尸体均被就地掩埋，这与晚期死亡信号油酸在兵蚁中累积更慢、水平更低相一致。",
+     "text_en": "According to the abstract of Shi et al. (2021), workers of <i>Reticulitermes flavipes</i> retrieved and cannibalized corpses of all castes decomposed <64 h regardless of early death cues (3-octanol and 3-octanone); after 64 h, all corpses except soldiers were buried on site, consistent with slower and lower accumulation of the late death cue oleic acid in soldiers.",
+     "text_es": "Según el resumen de Shi et al. (2021), los obreros de <i>Reticulitermes flavipes</i> recogían y consumían cadáveres de todas las castas con <64 h de descomposición independientemente de las señales tempranas (3-octanol y 3-octanona); tras 64 h, todos excepto los soldados fueron enterrados in situ, acorde con una acumulación más lenta y menor de ácido oleico en soldados.",
+     "src": [
+      "S1927"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "放射性核素交哺传递与协同警卫行为",
+   "heading_en": "Radionuclide trophallactic transfer and cooperative policing",
+   "heading_es": "Transferencia por trofalaxia de radionúclidos y vigilancia cooperativa",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rosengaus 等（1986）研究，以发射 γ 射线的放射性核素标记北美散白蚁（<i>Reticulitermes flavipes</i>）工蚁后，取食 3 天内即可检测到可辨识能谱，10 天内全部工蚁均被标记，并可通过交哺扩散至其他同巢成员。除 54Mn 生物半衰期长达 125.9 天（德文摘要另记为 129.5 天，清除率 2.6%）外，其余受试同位素生物半衰期为 9–13 天（60Co 清除率达 17%）。",
+     "text_en": "According to the abstract of Rosengaus et al. (1986), gamma-emitting radionuclides fed to <i>Reticulitermes flavipes</i> workers yielded discernible spectra within 3 days, labeled all workers within 10 days, and spread to nestmates via trophallaxis. Biological half-lives ranged from 9 to 13 days except for 54Mn (125.9 days in the English abstract; 129.5 days in the German summary), with elimination rates ranging from 2.6% for 54Mn to 17% for 60Co.",
+     "text_es": "Según el resumen de Rosengaus et al. (1986), radionúclidos emisores gamma suministrados a obreros de <i>Reticulitermes flavipes</i> marcaron al 100 % en 10 días y se transmitieron por trofalaxia. Las semividas biológicas fueron de 9–13 días excepto para 54Mn (125,9 días; tasa de eliminación de 2,6 %), frente al 17 % en 60Co.",
+     "src": [
+      "S1948"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Sun 等（2020）研究（预印本），在原始繁殖蚁死亡后，北美散白蚁（<i>Reticulitermes flavipes</i>）存在调控繁殖分工的协同「监管」（policing）行为：由较年长的幼态繁殖蚁率先撕咬攻击较年轻的同类并发出警报，随后招募工蚁吞食受伤的幼态繁殖蚁，从而继承巢群繁殖地位。",
+     "text_en": "According to the abstract of Sun et al. (2020; preprint), <i>Reticulitermes flavipes</i> regulates reproductive conflict among neotenics through cooperative policing: older neotenics initiate attacks on younger fellow neotenics by biting and displaying alarm behavior, recruiting workers to cannibalize the injured rival and thereby inherit the breeding position.",
+     "text_es": "Según el resumen de Sun et al. (2020; preimpresión), <i>Reticulitermes flavipes</i> regula los conflictos entre neoténicos mediante vigilancia cooperativa: un neoténico más viejo ataca a otro más joven y da la alarma, reclutando obreros para canibalizar al rival herido.",
+     "src": [
+      "S1955"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -328,6 +1036,326 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0947",
+   "citation": "Breznak, J. A. & Switzer, J. M. 1986. Acetate synthesis from H2 plus CO2 by termite gut microbes. Applied and Environmental Microbiology 52(4): 623–630.",
+   "url": "https://doi.org/10.1128/aem.52.4.623-630.1986"
+  },
+  {
+   "id": "S0944",
+   "citation": "Leadbetter, J. R. & Breznak, J. A. 1996. Physiological ecology of Methanobrevibacter cuticularis sp. nov. and Methanobrevibacter curvatus sp. nov., isolated from the hindgut of the termite Reticulitermes flavipes. Applied and Environmental Microbiology 62(10): 3620–3631.",
+   "url": "https://doi.org/10.1128/aem.62.10.3620-3631.1996"
+  },
+  {
+   "id": "S0953",
+   "citation": "Ebert, A. & Brune, A. 1997. Hydrogen concentration profiles at the oxic-anoxic interface: a microsensor study of the hindgut of the wood-feeding lower termite Reticulitermes flavipes (Kollar). Applied and Environmental Microbiology 63(10): 4039–4046.",
+   "url": "https://doi.org/10.1128/aem.63.10.4039-4046.1997"
+  },
+  {
+   "id": "S0945",
+   "citation": "Tartar, A., Wheeler, M. M., Zhou, X., Coy, M. R., Boucias, D. G. & Scharf, M. E. 2009. Parallel metatranscriptome analyses of host and symbiont gene expression in the gut of the termite Reticulitermes flavipes. Biotechnology for Biofuels 2: 25.",
+   "url": "https://doi.org/10.1186/1754-6834-2-25"
+  },
+  {
+   "id": "S0963",
+   "citation": "Vargo, E. L. 2003. Hierarchical analysis of colony and population genetic structure of the eastern subterranean termite, Reticulitermes flavipes, using two classes of molecular markers. Evolution.",
+   "url": "https://doi.org/10.1111/j.0014-3820.2003.tb01522.x"
+  },
+  {
+   "id": "S0967",
+   "citation": "DeHeer, C. J. & Vargo, E. L. 2004. Colony genetic organization and colony fusion in the termite Reticulitermes flavipes as revealed by foraging patterns over time and space. Molecular Ecology.",
+   "url": "https://doi.org/10.1046/j.1365-294x.2003.2065.x"
+  },
+  {
+   "id": "S0970",
+   "citation": "Benjamino, J. & Graf, J. 2016. Characterization of the Core and Caste-Specific Microbiota in the Termite, Reticulitermes flavipes. Frontiers in Microbiology.",
+   "url": "https://doi.org/10.3389/fmicb.2016.00171"
+  },
+  {
+   "id": "S0971",
+   "citation": "Funaro, C. F., Böröczky, K., Vargo, E. L. & Schal, C. 2018. Identification of a queen and king recognition pheromone in the subterranean termite Reticulitermes flavipes. Proceedings of the National Academy of Sciences of the United States of America.",
+   "url": "https://doi.org/10.1073/pnas.1721419115"
+  },
+  {
+   "id": "S1046",
+   "citation": "Zhou, X., Tarver, M. R., Bennett, G. W., Oi, F. M. & Scharf, M. E. 2006. Two hexamerin genes from the termite Reticulitermes flavipes: Sequence, expression, and proposed functions in caste regulation. Gene.",
+   "url": "https://doi.org/10.1016/j.gene.2006.02.002"
+  },
+  {
+   "id": "S1047",
+   "citation": "Scharf, M. E., Kovaleva, E. S., Jadhao, S., Campbell, J. H., Buchman, G. W. & Boucias, D. G. 2010. Functional and translational analyses of a beta-glucosidase gene (glycosyl hydrolase family 1) isolated from the gut of the lower termite Reticulitermes flavipes. Insect Biochemistry and Molecular Biology.",
+   "url": "https://doi.org/10.1016/j.ibmb.2010.06.002"
+  },
+  {
+   "id": "S1048",
+   "citation": "Leadbetter, J. R., Crosby, L. D. & Breznak, J. A. 1998. Methanobrevibacter filiformis sp. nov., A filamentous methanogen from termite hindguts. Archives of Microbiology.",
+   "url": "https://doi.org/10.1007/s002030050574"
+  },
+  {
+   "id": "S1013",
+   "citation": "Zhou, X., Wheeler, M. M., Oi, F. M. & Scharf, M. E. 2008. RNA interference in the termite Reticulitermes flavipes through ingestion of double-stranded RNA. Insect Biochemistry and Molecular Biology.",
+   "url": "https://doi.org/10.1016/j.ibmb.2008.05.005"
+  },
+  {
+   "id": "S1021",
+   "citation": "Boucias, D. G., Cai, Y., Sun, Y., Lietze, V. U., Sen, R., Raychoudhury, R. & Scharf, M. E. 2013. The hindgut lumen prokaryotic microbiota of the termite Reticulitermes flavipes and its responses to dietary lignocellulose composition. Molecular Ecology.",
+   "url": "https://doi.org/10.1111/mec.12230"
+  },
+  {
+   "id": "S1023",
+   "citation": "Scharf, M. E., Wu-Scharf, D., Pittendrigh, B. R. & Bennett, G. W. 2003. Caste- and development-associated gene expression in a lower termite. Genome Biology 4(10): R62.",
+   "url": "https://doi.org/10.1186/gb-2003-4-10-r62"
+  },
+  {
+   "id": "S1024",
+   "citation": "Lilburn, T. G., Schmidt, T. M. & Breznak, J. A. 1999. Phylogenetic diversity of termite gut spirochaetes. Environmental Microbiology.",
+   "url": "https://doi.org/10.1046/j.1462-2920.1999.00043.x"
+  },
+  {
+   "id": "S1027",
+   "citation": "Scharf, M. E., Wu-Scharf, D., Zhou, X., Pittendrigh, B. R. & Bennett, G. W. 2005. Gene expression profiles among immature and adult reproductive castes of the termite Reticulitermes flavipes. Insect Molecular Biology.",
+   "url": "https://doi.org/10.1111/j.1365-2583.2004.00527.x"
+  },
+  {
+   "id": "S1031",
+   "citation": "Scharf, M. E., Karl, Z. J., Sethi, A. & Boucias, D. G. 2011. Multiple levels of synergistic collaboration in termite lignocellulose digestion. PLoS ONE 6(7): e21709.",
+   "url": "https://doi.org/10.1371/journal.pone.0021709"
+  },
+  {
+   "id": "S1057",
+   "citation": "Chouvenc, T., Su, N. Y., & Robert, A. 2009. Inhibition of Metarhizium anisopliae in the alimentary tract of the eastern subterranean termite Reticulitermes flavipes. Journal of Invertebrate Pathology.",
+   "url": "https://doi.org/10.1016/j.jip.2009.04.005"
+  },
+  {
+   "id": "S1060",
+   "citation": "Chouvenc, T., Su, N. Y., & Robert, A. 2009. Cellular encapsulation in the eastern subterranean termite, Reticulitermes flavipes (Isoptera), against infection by the entomopathogenic fungus Metarhizium anisopliae. Journal of Invertebrate Pathology.",
+   "url": "https://doi.org/10.1016/j.jip.2009.05.008"
+  },
+  {
+   "id": "S1062",
+   "citation": "Hamilton, C., Lay, F., & Bulmer, M. S. 2011. Subterranean termite prophylactic secretions and external antifungal defenses. Journal of Insect Physiology.",
+   "url": "https://doi.org/10.1016/j.jinsphys.2011.05.016"
+  },
+  {
+   "id": "S1076",
+   "citation": "Wertz, J. T., & Breznak, J. A. 2007. Stenoxybacter acetivorans gen. nov., sp. nov., an acetate-oxidizing obligate microaerophile among diverse O2-consuming bacteria from termite guts. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.00786-07"
+  },
+  {
+   "id": "S1081",
+   "citation": "Bulmer, M. S., Lay, F. & Hamilton, C. 2010. Adaptive evolution in subterranean termite antifungal peptides. Insect Molecular Biology.",
+   "url": "https://doi.org/10.1111/j.1365-2583.2010.01023.x"
+  },
+  {
+   "id": "S1088",
+   "citation": "Chouvenc, T., Su, N.-Y. & Elliott, M. L. 2008. Interaction between the subterranean termite Reticulitermes flavipes (Isoptera: Rhinotermitidae) and the entomopathogenic fungus Metarhizium anisopliae in foraging arenas. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1603/0022-0493(2008)101[885:ibtstr]2.0.co;2"
+  },
+  {
+   "id": "S1098",
+   "citation": "Eyer, P. A., Blumenfeld, A. J., Johnson, L. N. L., Perdereau, E., Shults, P., Wang, S., Dedeine, F. & Dupont, S. 2021. Extensive human-mediated jump dispersal within and across the native and introduced ranges of the invasive termite Reticulitermes flavipes. Molecular Ecology.",
+   "url": "https://doi.org/10.1111/mec.16022"
+  },
+  {
+   "id": "S1133",
+   "citation": "Bulmer, M. S., Franco, B. A. & Fields, E. G. 2019. Subterranean Termite Social Alarm and Hygienic Responses to Fungal Pathogens. Insects 10(8): 240.",
+   "url": "https://doi.org/10.3390/insects10080240"
+  },
+  {
+   "id": "S1205",
+   "citation": "Van Dexter, S., Oubre, C. & Boopathy, R. 2019. Carbon ecology of termite gut and phenol degradation by a bacterium isolated from the gut of termite. Journal of Industrial Microbiology and Biotechnology.",
+   "url": "https://doi.org/10.1007/s10295-019-02183-5"
+  },
+  {
+   "id": "S1316",
+   "citation": "Stephens, M. E. & Gage, D. J. 2018. Single-Cell Amplicon Sequencing Reveals Community Structures and Transmission Trends of Protist-Associated Bacteria in a Termite Host. bioRxiv (preprint).",
+   "url": "https://doi.org/10.1101/299255"
+  },
+  {
+   "id": "S1259",
+   "citation": "Funaro, C. F., Schal, C., & Vargo, E. L. 2018. Queen and king recognition in the subterranean termite, Reticulitermes flavipes: Evidence for royal recognition pheromones. bioRxiv preprint.",
+   "url": "https://doi.org/10.1101/496240"
+  },
+  {
+   "id": "S1364",
+   "citation": "Sun, Q., Hampton, J. D., Merchant, A., Haynes, K. F. & Zhou, X. 2020. Cooperative policing behaviour regulates reproductive division of labour in a termite. Proceedings of the Royal Society B: Biological Sciences.",
+   "url": "https://doi.org/10.1098/rspb.2020.0780"
+  },
+  {
+   "id": "S1374",
+   "citation": "Zeng, Y., Hu, X. P., & Suh, S. J. 2016. Characterization of antibacterial activities of eastern subterranean termite, Reticulitermes flavipes, against human pathogens. PLoS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0162249"
+  },
+  {
+   "id": "S1381",
+   "citation": "Sun, Q., Haynes, K. F., & Zhou, X. 2013. Differential undertaking response of a lower termite to congeneric and conspecific corpses. Scientific Reports.",
+   "url": "https://doi.org/10.1038/srep01650"
+  },
+  {
+   "id": "S1402",
+   "citation": "Nuss, A. B., Forschler, B. T., Crim, J. W. & Brown, M. R. 2008. Distribution of neuropeptide F-like immunoreactivity in the Eastern Subterranean termite, Reticulitermes flavipes. Journal of Insect Science, 8: 68.",
+   "url": "https://doi.org/10.1673/031.008.6801"
+  },
+  {
+   "id": "S1339",
+   "citation": "Mankowski, M. E., Hassan, B. & Kirker, G. T. 2026. Antitermitic Activity of Wood and Wood Extracts of the Invasive Chinese Tallow Tree, Triadica sebifera (Malpighiales: Euphorbiaceae) Against Reticulitermes flavipes (Isoptera: Heterotermitidae). Insects 17(11): 1200.",
+   "url": "https://doi.org/10.3390/insects17111200"
+  },
+  {
+   "id": "S1112",
+   "citation": "Jones, S. C., Vargo, E. L., Keefer, T. C., Labadie, P., Scherer, C. W., Gallagher, N. T. & Gold, R. E. 2017. Efficacy of Chlorantraniliprole in Controlling Structural Infestations of the Eastern Subterranean Termite in the USA. Insects 8(3): 92.",
+   "url": "https://doi.org/10.3390/insects8030092"
+  },
+  {
+   "id": "S1410",
+   "citation": "Raychoudhury, R., Sen, R., Cai, Y., Sun, Y., Lietze, V.-U., Boucias, D. G. & Scharf, M. E. 2013. Comparative metatranscriptomic signatures of wood and paper feeding in the gut of the termite Reticulitermes flavipes (Isoptera: Rhinotermitidae). Insect Molecular Biology 22(2): 155–171.",
+   "url": "https://doi.org/10.1111/imb.12011"
+  },
+  {
+   "id": "S1418",
+   "citation": "Vargo, E. L. & Parman, V. 2012. Effect of fipronil on subterranean termite colonies (Isoptera: Rhinotermitidae) in the field. Journal of Economic Entomology 105(2): 523–532.",
+   "url": "https://doi.org/10.1603/ec11155"
+  },
+  {
+   "id": "S1421",
+   "citation": "Ripa, R., Luppichini, P., Su, N.-Y. & Rust, M. K. 2007. Field evaluation of potential control strategies against the invasive eastern subterranean termite (Isoptera: Rhinotermitidae) in Chile. Journal of Economic Entomology 100(4): 1391–1399.",
+   "url": "https://doi.org/10.1603/0022-0493(2007)100[1391:feopcs]2.0.co;2"
+  },
+  {
+   "id": "S1423",
+   "citation": "Shults, P., Richardson, S., Eyer, P.-A., Chura, M., Barreda, H., Davis, R. W. & Vargo, E. L. 2021. Area-wide elimination of subterranean termite colonies using a novaluron bait. Insects 12(3): 192.",
+   "url": "https://doi.org/10.3390/insects12030192"
+  },
+  {
+   "id": "S1438",
+   "citation": "Raje, K. R., Hughes, G. P., Gondhalekar, A. D., Ginzel, M. D. & Scharf, M. E. 2015. Toxicity of Turmeric Extracts to the Termite Reticulitermes flavipes (Blattodea: Rhinotermitidae). Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/tov109"
+  },
+  {
+   "id": "S1441",
+   "citation": "Raje, K. R., Peterson, B. F. & Scharf, M. E. 2018. Screening of 57 Candidate Double-Stranded RNAs for Insecticidal Activity Against the Pest Termite Reticulitermes flavipes (Isoptera: Rhinotermitidae). Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toy294"
+  },
+  {
+   "id": "S1449",
+   "citation": "Little, N. S., Schultz, T. P. & Nicholas, D. D. 2010. Termite-resistant heartwood. Effect of antioxidants on termite feeding deterrence and mortality. Holzforschung.",
+   "url": "https://doi.org/10.1515/hf.2010.053"
+  },
+  {
+   "id": "S1463",
+   "citation": "Long, C. E., Thorne, B. L. & Breisch, N. L. 2007. Termite colony ontogeny: supplemental data in the long-term assessment of reproductive lifespan, female neotenic production and colony size in Reticulitermes flavipes (Isoptera: Rhinotermitidae). Bulletin of Entomological Research.",
+   "url": "https://doi.org/10.1017/s0007485307004919"
+  },
+  {
+   "id": "S1482",
+   "citation": "Ayayee, P. A., Jones, S. C. & Sabree, Z. L. 2015. Essential amino acid provisioning by termite-associated gut microbiota. PeerJ PrePrints.",
+   "url": "https://doi.org/10.7287/peerj.preprints.1109v1"
+  },
+  {
+   "id": "S1483",
+   "citation": "Coy, M. R., Salem, T. Z., Denton, J. S., Kovaleva, E. S., Liu, Z., Barber, D. S., Campbell, J. H. & Davis, D. C. 2010. Phenol-oxidizing laccases from the termite gut. Insect Biochemistry and Molecular Biology.",
+   "url": "https://doi.org/10.1016/j.ibmb.2010.07.004"
+  },
+  {
+   "id": "S1497",
+   "citation": "Peterson, B. F., & Scharf, M. E. 2016. Metatranscriptome analysis reveals bacterial symbiont contributions to lower termite physiology and potential immune functions. BMC Genomics.",
+   "url": "https://doi.org/10.1186/s12864-016-3126-z"
+  },
+  {
+   "id": "S1502",
+   "citation": "Wertz, J. T. & Breznak, J. A. 2007. Physiological ecology of Stenoxybacter acetivorans, an obligate microaerophile in termite guts. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.00787-07"
+  },
+  {
+   "id": "S1504",
+   "citation": "Gahlhoff, J. E. & Koehler, P. G. 2001. Penetration of the eastern subterranean termite into soil treated at various thicknesses and concentrations of Dursban TC and Premise 75. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1603/0022-0493-94.2.486"
+  },
+  {
+   "id": "S1517",
+   "citation": "Sen, R., Raychoudhury, R., Cai, Y., Sun, Y., Lietze, V. U., Peterson, B. F., Scharf, M. E. & Boucias, D. G. 2015. Molecular signatures of nicotinoid-pathogen synergy in the termite gut. PLoS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0123391"
+  },
+  {
+   "id": "S1585",
+   "citation": "Shi, J., Merchant, A. & Zhou, X. 2025. The Impact of Termiticides on Termite Corpse Management. Insects 16(2): 208.",
+   "url": "https://doi.org/10.3390/insects16020208"
+  },
+  {
+   "id": "S1527",
+   "citation": "Buczkowski, G., Scherer, C. W. & Bennett, G. W. 2012. Toxicity and horizontal transfer of chlorantraniliprole in the eastern subterranean termite. Journal of Economic Entomology 105(5): 1736–1745.",
+   "url": "https://doi.org/10.1603/ec12038"
+  },
+  {
+   "id": "S1528",
+   "citation": "Clausen, C. A., Kartal, S. N., Arango, R. A. & Green, F. 2011. The role of particle size of particulate nano-zinc oxide wood preservatives on termite mortality and leach resistance. Nanoscale Research Letters 6: 427.",
+   "url": "https://doi.org/10.1186/1556-276x-6-427"
+  },
+  {
+   "id": "S1531",
+   "citation": "Gao, Q., Tancredi, S. E. & Thompson, G. J. 2012. Identification of mycosis-related genes in the eastern subterranean termite by suppression subtractive hybridization. Archives of Insect Biochemistry and Physiology 80(2): 63–76.",
+   "url": "https://doi.org/10.1002/arch.21026"
+  },
+  {
+   "id": "S1534",
+   "citation": "Scharf, M. E., Cai, Y., Sun, Y., Sen, R., Raychoudhury, R. & Boucias, D. G. 2017. A meta-analysis testing eusocial co-option theories in termite gut physiology and symbiosis. Communicative & Integrative Biology 10(2): e1295187.",
+   "url": "https://doi.org/10.1080/19420889.2017.1295187"
+  },
+  {
+   "id": "S1538",
+   "citation": "Quarcoo, F. Y., Hu, X. P., & Appel, A. G. 2012. Effects of non-repellent termiticides on the tunneling and walking ability of the eastern subterranean termite (Isoptera: Rhinotermitidae). Pest Management Science 68(10): 1352–1359.",
+   "url": "https://doi.org/10.1002/ps.3302"
+  },
+  {
+   "id": "S1547",
+   "citation": "Spomer, N. A., & Kamble, S. T. 2011. Temporal changes in chlorantraniliprole and indoxacarb in four midwestern soils and bioefficacy against the eastern subterranean termite (Isoptera: Rhinotermitidae). Journal of Economic Entomology 104(3): 990–1001.",
+   "url": "https://doi.org/10.1603/ec10371"
+  },
+  {
+   "id": "S1553",
+   "citation": "Valles, S. M., Oi, F. M., & Strong, C. A. 2001. Purification and characterization of trans-permethrin metabolizing microsomal esterases from workers of the eastern subterranean termite, Reticulitermes flavipes (Kollar). Insect Biochemistry and Molecular Biology 31(8): 765–772.",
+   "url": "https://doi.org/10.1016/s0965-1748(00)00179-x"
+  },
+  {
+   "id": "S1561",
+   "citation": "Judd, T. M., Landes, J. R., Ohara, H. & Riley, A. W. 2017. A Geometric Analysis of the Regulation of Inorganic Nutrient Intake by the Subterranean Termite Reticulitermes flavipes Kollar. Insects.",
+   "url": "https://doi.org/10.3390/insects8030097"
+  },
+  {
+   "id": "S1570",
+   "citation": "Bajwa, D. S., Holt, G. A., Bajwa, S. G., Duke, S. E. & McIntyre, G. 2017. Enhancement of termite (Reticulitermes flavipes L.) resistance in mycelium reinforced biofiber-composites. Industrial Crops and Products.",
+   "url": "https://doi.org/10.1016/j.indcrop.2017.06.032"
+  },
+  {
+   "id": "S1572",
+   "citation": "Barwary, Z., Gorzlancyk, A. & Hu, X. P. 2015. Effects of concentration, distance, and application methods of Altriset (Chlorantraniliprole) on eastern subterranean termite (Isoptera: Rhinotermitidae). Insect Science.",
+   "url": "https://doi.org/10.1111/1744-7917.12122"
+  },
+  {
+   "id": "S1595",
+   "citation": "Austin, J. W., Szalanski, A. L., Uva, P., Bagnères, A.-G. & Kence, A. 2002. A Comparative Genetic Analysis of the Subterranean Termite Genus Reticulitermes (Isoptera: Rhinotermitidae). Annals of the Entomological Society of America 95(6): 753–760.",
+   "url": "https://doi.org/10.1603/0013-8746(2002)095[0753:acgaot]2.0.co;2"
+  },
+  {
+   "id": "S1926",
+   "citation": "Sun, Q., Haynes, K. F. & Zhou, X. 2021. Temporal Changes in Cuticular Hydrocarbons During Worker-Reproductive Transition in the Eastern Subterranean Termite (Blattodea: Rhinotermitidae). Annals of the Entomological Society of America.",
+   "url": "https://doi.org/10.1093/aesa/saaa027"
+  },
+  {
+   "id": "S1927",
+   "citation": "Shi, J., Zhang, C., Huang, S., Merchant, A., Sun, Q., Zhou, C., Haynes, K. F. & Zhou, X. 2021. Managing Corpses From Different Castes in the Eastern Subterranean Termite. Annals of the Entomological Society of America.",
+   "url": "https://doi.org/10.1093/aesa/saaa060"
+  },
+  {
+   "id": "S1948",
+   "citation": "Rosengaus, R. B., Traniello, J. F. A., & Levy, C. K. 1986. Social transfer, elimination, and biological half-life of gamma-emitting radionuclides in the termite Reticulitermes flavipes Kol. Journal of Applied Entomology.",
+   "url": "https://doi.org/10.1111/j.1439-0418.1986.tb00860.x"
+  },
+  {
+   "id": "S1955",
+   "citation": "Sun, Q., Hampton, J. D., Haynes, K. F., Merchant, A., & Zhou, X. 2020. Cooperative policing behavior regulates reproductive division of labor in a termite. bioRxiv (preprint).",
+   "url": "https://doi.org/10.1101/2020.02.04.934315"
   }
  ],
  "originals": [

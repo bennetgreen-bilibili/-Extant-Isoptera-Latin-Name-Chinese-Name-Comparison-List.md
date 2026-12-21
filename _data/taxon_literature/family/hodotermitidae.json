@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "头部与触角",
@@ -115,12 +115,52 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "单眼与触角节数的早期比较",
+   "heading_en": "Early comparative notes on ocelli and antennal segments",
+   "heading_es": "Notas comparativas tempranas sobre ocelos y artejos antenales",
+   "paragraphs": [
+    {
+     "text": "根据 Hagen（1858）《白蚁专著》的比较形态记述，草白蚁属（<i>Hodotermes</i>）与旧属 <i>Termopsis</i> 完全缺乏侧单眼，或仅以不具视觉功能的浅色斑点表示；其有翅成虫触角节数可超过 20 节（达到 20–27 节的范围上限），而其他大多数白蚁类群的触角不超过 20 节（通常 13–20 节）。",
+     "text_en": "According to the comparative morphology in Hagen's (1858) monograph, <i>Hodotermes</i> and the former genus <i>Termopsis</i> completely lack lateral ocelli or show them only as pale non-visual spots; their winged adults may also exceed 20 antennal segments (spanning the upper end of the 13–27 range), whereas other termites do not exceed 20 segments.",
+     "text_es": "Según la morfología comparada de la monografía de Hagen (1858), <i>Hodotermes</i> y el antiguo género <i>Termopsis</i> carecen por completo de ocelos laterales o solo los insinúan como manchas claras sin función visual; además, sus adultos alados pueden superar los 20 artejos antenales (alcanzando el extremo superior del rango 13–27), mientras que las demás termitas no superan los 20.",
+     "src": [
+      "S0609"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "英国早白垩世化石白蚁记述（据摘要）",
+   "heading_en": "Early Cretaceous fossil termite from southern England (from abstract)",
+   "heading_es": "Termita fósil del Cretácico inferior en el sur de Inglaterra (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Jarzembowski（1981）研究，从英国萨里郡威尔德粘土层（早白垩世，约 1.2 亿年前）描述了化石新属新种 <i>Valditermes brenanae</i>，当时被作者视为已知最早的白蚁及社会性昆虫记录，并归入草白蚁科（Hodotermitidae）已灭绝的 Cretatermitinae 亚科（此前仅知拉布拉多半岛约 9,500 万年前的 <i>Cretatermes carpenteri</i>）。作者认为 <i>Valditermes</i> 特征比 <i>Cretatermes</i> 更为原始，可能是其祖先。",
+     "text_en": "According to the abstract of Jarzembowski (1981), the fossil genus and species <i>Valditermes brenanae</i> was described from the Weald Clay of Surrey, England (Early Cretaceous, ca. 120 Ma), described at the time as the earliest known termite and social insect. It was referred to the extinct subfamily Cretatermitinae within Hodotermitidae (previously known only from <i>Cretatermes carpenteri</i> from Labrador, ca. 95 Ma) and interpreted as more generalized and possibly ancestral to <i>Cretatermes</i>.",
+     "text_es": "Según el resumen de Jarzembowski (1981), se describió el taxón fósil <i>Valditermes brenanae</i> procedente de la arcilla de Weald en Surrey, Inglaterra (Cretácico inferior, aprox. 120 Ma), considerado entonces como la termita e insecto social más antiguo conocido. Fue asignado a la subfamilia extinta Cretatermitinae de Hodotermitidae (antes conocida solo por <i>Cretatermes carpenteri</i> del Labrador, aprox. 95 Ma) como una forma más generalizada y posiblemente ancestral de <i>Cretatermes</i>.",
+     "src": [
+      "S1892"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0609",
+   "citation": "Hagen, H. A. 1858. Monographie der Termiten. Linnaea Entomologica, 12: 1–342.",
+   "url": "https://archive.org/details/bub_gb_QJo-AAAAcAAJ"
+  },
+  {
+   "id": "S1892",
+   "citation": "Jarzembowski, E. A. 1981. An early Cretaceous termite from southern England (Isoptera: Hodotermitidae). Systematic Entomology.",
+   "url": "https://doi.org/10.1111/j.1365-3113.1981.tb00018.x"
   }
  ],
  "originals": [

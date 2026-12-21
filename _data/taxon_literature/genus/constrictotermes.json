@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革",
@@ -45,6 +45,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "亚马孙雨林蚁巢木质素特征与取食功能群",
+   "heading_en": "Nest lignin characteristics indicating feeding guilds",
+   "heading_es": "Características de lignina en nidos como indicador del gremio alimenticio",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Amelung 等（2002）研究，对巴西亚马孙马瑙斯附近雨林 6 个属（象白蚁属（<i>Nasutitermes</i>）、角象白蚁属（<i>Cornitermes</i>）、白蚁属（<i>Termes</i>）、生白蚁属（<i>Embiratermes</i>）、解甲白蚁属（<i>Anoplotermes</i>）和缩白蚁属（<i>Constrictotermes</i>））蚁巢的密度分级与木质素酚分析表明：木质素衍生酚含量自象白蚁属的 111 g/kg 沿食性梯度递减至解甲白蚁属的 3 g/kg（表土仅 0.5 g/kg）；而缩白蚁属（<i>Constrictotermes</i>）蚁巢轻质组分比例高但木质素含量低，反映了其取食微型附生植物的习性。",
+     "text_en": "According to the abstract of Amelung et al. (2002), density fractionation and lignin analysis of nests from six genera near Manaus, Brazil showed particle density increasing from <i>Nasutitermes</i> < <i>Cornitermes</i> < <i>Termes</i> < <i>Embiratermes</i> < <i>Anoplotermes</i>, while lignin-derived phenols declined from 111 to 3 g kg⁻¹ nest material (0.5 g kg⁻¹ in soil). Nests of <i>Constrictotermes</i> had low lignin despite high light-fraction content, reflecting microepiphyte feeding.",
+     "text_es": "Según el resumen de Amelung et al. (2002), el análisis de lignina y densidad de nidos de seis géneros en Manaos, Brasil, mostró un aumento de densidad en el orden <i>Nasutitermes</i> < <i>Cornitermes</i> < <i>Termes</i> < <i>Embiratermes</i> < <i>Anoplotermes</i>, mientras los fenoles derivados de lignina bajaron de 111 a 3 g kg⁻¹. Los nidos de <i>Constrictotermes</i> presentaron baja lignina pese a alta fracción ligera, indicando alimentación de microepífitos.",
+     "src": [
+      "S1405"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -56,6 +71,11 @@
    "id": "S0532",
    "citation": "Banks, N. 1919. Antillean Isoptera. Bulletin of the Museum of Comparative Zoology at Harvard College, 62(10): 475–489.",
    "url": "https://archive.org/details/bulletinofmuseum62harv"
+  },
+  {
+   "id": "S1405",
+   "citation": "Amelung, W., Martius, C., Bandeira, A. G., Garcia, M. V. B. & Zech, W. 2002. Lignin characteristics and density fractions of termite nests in an Amazonian rain forest—indicators of termite feeding guilds? Soil Biology and Biochemistry.",
+   "url": "https://doi.org/10.1016/s0038-0717(01)00192-4"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "Archotermopsidae 的收窄",
@@ -30,7 +30,7 @@
      ]
     },
     {
-     "text": "据属征记述，动白蚁属（Zootermopsis）的有翅成虫针突短、不超过腹部，复眼小至中等，前翅翅缝强烈拱起。",
+     "text": "据属征记述，动白蚁属（Zootermopsis）的有翅成虫刺突短、不超过腹部，复眼小至中等，前翅翅缝强烈拱起。",
      "text_en": "Citing the generic diagnosis, Cheng and Yang (2014) describes the alates of Zootermopsis as having short styli that do not extend beyond the abdomen, small to medium compound eyes, and a strongly arched forewing suture.",
      "text_es": "Citando la diagnosis genérica, Cheng y Yang (2014) describe los alados de Zootermopsis con estilos cortos que no sobrepasan el abdomen, ojos compuestos pequeños a medianos y una sutura alar anterior muy arqueada.",
      "src": [
@@ -62,8 +62,8 @@
     },
     {
      "text": "据各属有翅成虫的比例，有翅成虫占群体总个体数的比例在翅白蚁属为 30%、近新白蚁属为 14%~16%、动白蚁属（Zootermopsis）为 39%、胖身土白蚁为 28%~43%。",
-     "text_en": "Citing alate proportions by genus, Cheng and Yang (2014) gives 30% for 翅白蚁属, 14–16% for 近新白蚁属, 39% for Zootermopsis and 28–43% for 胖身土白蚁 as the share of alates in the colony.",
-     "text_es": "Citando las proporciones de alados por género, Cheng y Yang (2014) da 30 % para 翅白蚁属, 14–16 % para 近新白蚁属, 39 % para Zootermopsis y 28–43 % para 胖身土白蚁 como fracción de alados en la colonia.",
+     "text_en": "Citing alate proportions by genus, Cheng and Yang (2014) gives 30% for <i>Pterotermes</i>, 14–16% for <i>Paraneotermes</i>, 39% for Zootermopsis and 28–43% for <i>Odontotermes obesus</i> as the share of alates in the colony.",
+     "text_es": "Citando las proporciones de alados por género, Cheng y Yang (2014) da 30 % para <i>Pterotermes</i>, 14–16 % para <i>Paraneotermes</i>, 39 % para Zootermopsis y 28–43 % para <i>Odontotermes obesus</i> como fracción de alados en la colonia.",
      "src": [
       "S0001"
      ]
@@ -161,6 +161,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "北美动白蚁属分布、诊断特征与表皮碳氢化合物表型（据摘要）",
+   "heading_en": "Distribution, diagnostic characters, and hydrocarbon phenotypes of North American Zootermopsis (from abstract)",
+   "heading_es": "Distribución, caracteres diagnósticos y fenotipos de hidrocarburos de Zootermopsis en Norteamérica (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thorne 等（1993）研究，基于馆藏标本复核和广泛野外采集，并结合非兵蚁品级右上颚副齿的形状与位置这一新发现诊断形态特征及表皮碳氢化合物分析，修订了北美动白蚁属（<i>Zootermopsis</i>，原文置于广义 Termopsidae，依现行分类归古白蚁科 Archotermopsidae）各种的现代分布图，重点讨论了加利福尼亚州动白蚁及其寄主树木的历史生物地理格局。研究还证实内华达动白蚁（<i>Zootermopsis nevadensis</i>）复合体内存在两种基本异域分布的碳氢化合物表型，结合表型间攻击行为和遗传变异证据，提示两者之间存在生殖隔离。",
+     "text_en": "According to the abstract of Thorne et al. (1993), reexamination of museum specimens and new field collections—using a newly discovered diagnostic character (shape and position of the right mandibular subsidiary tooth in nonsoldier castes) together with hydrocarbon analysis—revised distribution maps for North American <i>Zootermopsis</i> (cited under Termopsidae in the original paper; now placed in Archotermopsidae), emphasizing California's paleoclimatic and paleobotanic history. Evidence of two largely allopatric hydrocarbon phenotypes within the <i>Zootermopsis nevadensis</i> complex, combined with interphenotype agonistic behavior and genetic variation, suggests reproductive isolation between them.",
+     "text_es": "Según el resumen de Thorne et al. (1993), la revisión de especímenes de museo y nuevas colectas de campo—mediante la forma y posición del diente subsidiario mandibular derecho en castas no soldados y el análisis de hidrocarburos—permitió revisar la distribución de <i>Zootermopsis</i> en Norteamérica (citada en la antigua Termopsidae; actualmente en Archotermopsidae) y evidenciar dos fenotipos de hidrocarburos mayormente alopátricos en el complejo <i>Zootermopsis nevadensis</i>.",
+     "src": [
+      "S1621"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -182,6 +197,11 @@
    "id": "S0848",
    "citation": "Thorne, B. L. & Haverty, M. I. 1989. Accurate Identification of Zootermopsis Species (Isoptera: Termopsidae) Based on a Mandibular Character of Nonsoldier Castes. Annals of the Entomological Society of America, 82(3): 262–266.",
    "url": "https://doi.org/10.1093/aesa/82.3.262"
+  },
+  {
+   "id": "S1621",
+   "citation": "Thorne, B. L., Haverty, M. I., Page, M. & Nutting, W. L. 1993. Distribution and Biogeography of the North American Termite Genus Zootermopsis (Isoptera: Termopsidae). Annals of the Entomological Society of America.",
+   "url": "https://doi.org/10.1093/aesa/86.5.532"
   }
  ],
  "originals": [

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "法医学埋葬学与死亡时间估算记录（据摘要）",
+   "heading_en": "Forensic taphonomy and postmortem interval record (from abstract)",
+   "heading_es": "Tafonomía forense y estimación del intervalo post mortem (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Gaedke 等（2026）研究，2024 年 8 月在巴西南卡塔琳娜州弗洛里亚诺波利斯一处林地发现的成年女性部分掩埋遗骸上，伊塔波库象白蚁（<i>Nasutitermes itapocuensis</i>）造成了大量埋葬学骨骼侵蚀痕迹，并在颅腔内形成片状似巢结构；结合骨骼降解特征，研究将最可能的死亡时间（PMI）估算为最长 3 年。",
+     "text_en": "According to the abstract of Gaedke et al. (2026), partially buried adult female skeletal remains found in a forest in Florianópolis, Brazil (August 2024), showed extensive taphonomic alterations caused by <i>Nasutitermes itapocuensis</i>, including a lamellar nest-like mass inside the cranial cavity; combined with skull changes, this enabled estimating a probable postmortem interval of up to 3 years.",
+     "text_es": "Según el resumen de Gaedke et al. (2026), restos óseos humanos hallados en un bosque de Florianópolis, Brasil (agosto de 2024), mostraron abundantes alteraciones tafonómicas causadas por <i>Nasutitermes itapocuensis</i>, incluida una masa laminar semejante a un nido en la cavidad craneal, permitiendo estimar un intervalo post mortem probable de hasta 3 años.",
+     "src": [
+      "S1343"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1343",
+   "citation": "Gaedke, A., Miamoto, P., Botteon, V. W., Chupel, M. C. S., Fontes, L. R. & Mouga, D. 2026. Contribution of the Termite Nasutitermes itapocuensis (Isoptera, Termitidae, Nasutitermitinae) to the Estimation of the Postmortem Interval in Florianópolis, Santa Catarina, Brazil. Neotropical Entomology.",
+   "url": "https://doi.org/10.1007/s13744-026-01392-9"
+  }
+ ]
+}

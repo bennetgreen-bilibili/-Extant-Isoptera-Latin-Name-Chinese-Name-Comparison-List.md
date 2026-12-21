@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "天然木材偏好",
@@ -68,6 +68,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "专性共生原生动物 18S rRNA 基因组内变异",
+   "heading_en": "Intragenomic 18S variation in Kofoidia symbionts",
+   "heading_es": "Variación intragenómica de 18S en simbiontes Kofoidia",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mirza 等（2025）研究，对美国亚利桑那州沙漠湿木白蚁简角近新白蚁（<i>Paraneotermes simplicicornis</i>）单细胞分离的共生副基体门鞭毛虫进行 18S rRNA 克隆测序发现，其体内栖居两个 <i>Kofoidia</i> 物种（含新种 <i>Kofoidia repleta</i>）；两物种均存在基因组内 18S 变异（单细胞内克隆最低相似度为 96.4%，而种间均值相似度为 92.4%）。",
+     "text_en": "According to the abstract of Mirza et al. (2025), single-cell cloning and sequencing of 18S rRNA genes from parabasalid symbionts of <i>Paraneotermes simplicicornis</i> in Arizona revealed two <i>Kofoidia</i> species (<i>Kofoidia loriculata</i> and <i>Kofoidia repleta</i> n. sp.), both exhibiting intragenomic 18S variability (as low as 96.4% identity within a single cell versus 92.4% mean interspecific identity).",
+     "text_es": "Según el resumen de Mirza et al. (2025), la clonación y secuenciación de genes ARNr 18S en células aisladas de simbiontes de <i>Paraneotermes simplicicornis</i> en Arizona reveló dos especies de <i>Kofoidia</i> (<i>Kofoidia loriculata</i> y <i>Kofoidia repleta</i> n. sp.), ambas con variabilidad intragenómica (hasta 96.4% de identidad intracelular frente a 92.4% interespecífica).",
+     "src": [
+      "S1791"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -85,6 +100,11 @@
    "id": "S0395",
    "citation": "Nutting, W. L. 1966. Colonizing flights and associated activities of termites. I. The desert damp-wood termite Paraneotermes simplicicornis (Kalotermitidae). Psyche 73: 131–149.",
    "url": "https://doi.org/10.1155/1966/59080"
+  },
+  {
+   "id": "S1791",
+   "citation": "Mirza, E., Jasso-Selles, D. E., Mizumoto, N. & Gile, G. H. 2025. Intragenomic 18S Sequence Variability in the Termite Symbionts Kofoidia loriculata and Kofoidia repleta n. sp. (Parabasalia). Journal of Eukaryotic Microbiology.",
+   "url": "https://doi.org/10.1111/jeu.70039"
   }
  ]
 }

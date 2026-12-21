@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "丘体与表土的理化差异",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "哥伦比亚亚马孙牧场蚁丘空间格局（预印本）",
+   "heading_en": "Mound spatial distribution in Amazonian pastures (preprint)",
+   "heading_es": "Distribución espacial de montículos en pastizales amazónicos (preimpresión)",
+   "paragraphs": [
+    {
+     "text": "据摘要（预印本），根据 Durán Bautista 等（2023）研究，在哥伦比亚亚马孙西北部埃尔东塞约酸性贫瘠牧场 25 个 400 m² 样方中，土栖帕塔瓦白蚁（<i>Patawatermes turricola</i>）与博特罗拉斯特白蚁（<i>Rustitermes boteroi</i>）的地表蚁丘总密度高达 62.5 座/公顷，但仅占总面积 0.08%；前者蚁丘更高且搬土量最大，后者蚁丘体积与基部周长更大。",
+     "text_en": "According to the abstract of Durán Bautista et al. (2023) (Research Square preprint), surveys of 25 plots (400 m² each) in northwestern Colombian Amazon cattle pastures recorded a combined mound density of 62.5 mounds/ha for <i>Patawatermes turricola</i> and <i>Rustitermes boteroi</i> occupying just 0.08% of area; <i>Patawatermes turricola</i> built taller mounds moving more soil, while <i>Rustitermes boteroi</i> built larger-volume nests.",
+     "text_es": "Según el resumen de Durán Bautista et al. (2023) (preimpresión en Research Square), 25 parcelas de 400 m² en pastizales de la Amazonia colombiana registraron 62.5 montículos/ha de <i>Patawatermes turricola</i> y <i>Rustitermes boteroi</i> ocupando solo el 0.08% del área; la primera construyó montículos más altos y movió más suelo.",
+     "src": [
+      "S1796"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0363",
    "citation": "Durán Bautista, E. H.; Silva-Olaya, A. M.; Llanos-Cabrera, M. P.; Yalanda-Sepúlveda, K.; Suárez, J. C. 2025. Soil-feeding termites build islands of soil physical and chemical fertility in pastures in Colombian Amazon. PLoS ONE.",
    "url": "https://doi.org/10.1371/journal.pone.0322186"
+  },
+  {
+   "id": "S1796",
+   "citation": "Durán Bautista, E. H., Suárez, J. C. & Yalanda-Sepúlveda, K. 2023. Spatial distribution patterns and structure of epigeal nests of soldierless termites in livestock systems in the northwestern Colombian Amazon. Research Square (preprint).",
+   "url": "https://doi.org/10.21203/rs.3.rs-3167807/v1"
   }
  ]
 }

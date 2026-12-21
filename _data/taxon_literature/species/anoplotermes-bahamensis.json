@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "新种描述与巴哈马群岛调查",
+   "heading_en": "New species description and Bahamas archipelago survey",
+   "heading_es": "Descripción de especie nueva y prospección en Bahamas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Scheffrahn 等（2006）研究，对巴哈马与特克斯和凯科斯群岛 33 座岛屿的 593 个样点采集的 3,533 份巢群样本共记录 27 种白蚁；其中新描述的无兵蚁种巴哈马解甲白蚁（<i>Anoplotermes bahamensis</i>）和意外解甲白蚁（<i>Anoplotermes inopinatus</i>）采自巴哈马中部，并依据有翅成虫和工蚁进行了描述。",
+     "text_en": "According to the abstract of Scheffrahn et al. (2006), surveys across 33 islands and 593 sites in the Bahamas and Turks and Caicos archipelago yielded 3,533 colony samples representing 27 species; two new soldierless species, <i>Anoplotermes bahamensis</i> and <i>Anoplotermes inopinatus</i>, were described from imagoes and workers collected in the central Bahamas.",
+     "text_es": "Según el resumen de Scheffrahn et al. (2006), la prospección de 33 islas y 593 sitios en Bahamas e Islas Turcas y Caicos produjo 3,533 muestras coloniales de 27 especies; se describieron dos nuevas especies sin soldados, <i>Anoplotermes bahamensis</i> y <i>Anoplotermes inopinatus</i>, a partir de imagos y obreras del centro de Bahamas.",
+     "src": [
+      "S1129"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1129",
+   "citation": "Scheffrahn, R. H., Křeček, J., Chase, J. A., Maharajh, B. & Mangold, J. R. 2006. Taxonomy, Biogeography, and Notes on Termites (Isoptera: Kalotermitidae, Rhinotermitidae, Termitidae) of the Bahamas and Turks and Caicos Islands. Annals of the Entomological Society of America 99(3): 463–486.",
+   "url": "https://doi.org/10.1603/0013-8746(2006)99[463:tbanot]2.0.co;2"
+  }
+ ]
+}

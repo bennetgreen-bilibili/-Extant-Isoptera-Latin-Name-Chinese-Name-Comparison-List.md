@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "名称与分布",
@@ -38,6 +38,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "原始建立与兵蚁特征",
+   "heading_en": "Original establishment and soldier characters",
+   "heading_es": "Establecimiento original y caracteres del soldado",
+   "paragraphs": [
+    {
+     "text": "根据 Wasmann（1897）研究（当时作为白蚁科旧分类下的新亚属建立，本站现置于齿白蚁科 <i>Serritermitidae</i>），齿白蚁属（<i>Serritermes</i>）以 <i>Termes serrifer</i> Bates 为模式种；其兵蚁触角 12 节，上颚极窄且呈锯齿状并长于头壳，上唇呈长三角形尖突，胸部区段明显缢缩。",
+     "text_en": "According to Wasmann (1897) (originally proposed as a new subgenus; this site currently places it in <i>Serritermitidae</i>), <i>Serritermes</i> was established with <i>Termes serrifer</i> Bates as its type species; its soldiers have 12-segmented antennae, very narrow serrated mandibles longer than the head, a long triangularly pointed labrum, and a body constricted in the thoracic region.",
+     "text_es": "Según Wasmann (1897) (propuesto originalmente como nuevo subgénero; este sitio lo ubica actualmente en <i>Serritermitidae</i>), <i>Serritermes</i> fue establecido con <i>Termes serrifer</i> Bates como especie tipo; sus soldados presentan antenas de 12 segmentos, mandíbulas muy estrechas y aserradas más largas que la cabeza, labro largamente triangular y puntiagudo y cuerpo constreñido en la región torácica.",
+     "src": [
+      "S0520"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -48,6 +63,11 @@
   {
    "id": "S0766",
    "citation": "Silvestri, F. 1903. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'America Meridionale. Redia, 1: 1–234."
+  },
+  {
+   "id": "S0520",
+   "citation": "Wasmann, E. 1897. Termiten von Madagaskar und Ostafrika. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 21(1): 137–182.",
+   "url": "https://archive.org/details/biostor-184523"
   }
  ]
 }

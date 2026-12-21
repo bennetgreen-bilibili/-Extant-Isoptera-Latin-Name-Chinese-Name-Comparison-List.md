@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "品级特异的 DNA 甲基化与科级归属",
@@ -138,6 +138,149 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "基因组与社会性及神经肽",
+   "heading_en": "Genome, social organization, and neuropeptides",
+   "heading_es": "Genoma, organización social y neuropéptidos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Terrapon 等（2014）研究，对内华达动白蚁（<i>Zootermopsis nevadensis</i>）基因组及各发育阶段转录组的测序显示，与雄性生殖力相关的基因发生扩增且在雄性繁殖蚁中上调，部分化学感受器基因家族数目与膜翅目社会性昆虫存在分化；同时 DNA 甲基化与可变剪接模式支持品级分化的表观遗传调控假说。",
+     "text_en": "According to the abstract of Terrapon et al. (2014), sequencing of the genome and stage-specific transcriptomes of <i>Zootermopsis nevadensis</i> revealed an expansion of male fertility-related genes upregulated in male reproductives and divergent chemoreceptor family counts compared with eusocial Hymenoptera, while DNA methylation and alternative splicing patterns supported epigenetic regulation of caste differentiation.",
+     "text_es": "Según el resumen de Terrapon et al. (2014), la secuenciación del genoma y los transcriptomas específicos de estadio de <i>Zootermopsis nevadensis</i> reveló una expansión de genes ligados a la fertilidad masculina sobreexpresados en reproductores machos y números divergentes de familias quimiorreceptoras frente a himenópteros eusociales, mientras que la metilación del ADN y el empalme alternativo respaldaron una regulación epigenética de la diferenciación de castas.",
+     "src": [
+      "S0938"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Veenstra（2014）研究，基因组挖掘表明内华达动白蚁（<i>Zootermopsis nevadensis</i>）比完全变态昆虫保留了更多神经肽、神经激素及其 G 蛋白偶联受体（GPCRs）；其 CNMa 神经肽基因可产生两种预测结构不同的 CNMa 肽，且降钙素基因同时产生 A、B 两型转录本。",
+     "text_en": "According to the abstract of Veenstra (2014), genome mining showed that <i>Zootermopsis nevadensis</i> retains a larger repertoire of neuropeptides, neurohormones, and their G-protein coupled receptors than better-known holometabolous insects; its CNMa gene yields two transcripts predicted to produce structurally distinct peptides, and its calcitonin gene produces both calcitonin A and B transcripts.",
+     "text_es": "Según el resumen de Veenstra (2014), la minería genómica mostró que <i>Zootermopsis nevadensis</i> conserva un repertorio mayor de neuropéptidos, neurohormonas y sus receptores acoplados a proteínas G que los insectos holometábolos mejor estudiados; su gen CNMa produce dos transcritos que codifican péptidos estructuralmente distintos y su gen de calcitonina genera tanto calcitonina A como B.",
+     "src": [
+      "S0946"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "TGFβ 信号调控兵蚁分化",
+   "heading_en": "TGFβ signaling in soldier differentiation",
+   "heading_es": "Señalización TGFβ en la diferenciación de soldados",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Masuoka 等（2018）研究，对内华达动白蚁（<i>Zootermopsis nevadensis</i>）新生巢群工蚁、前兵蚁和兵蚁蜕皮期间头部的比较转录组分析发现，超过 50 个基因在前兵蚁蜕皮前高表达。在保幼激素类似物诱导的前兵蚁分化中，对两个 TGFβ 信号相关基因实施 RNA 干扰会产生异常的兵蚁样个体，它们面对蚂蚁时表现出与天然兵蚁相似的攻击行为且不再蜕皮（可能因蜕皮激素 20-羟基蜕皮酮信号基因表达降低），表明 TGFβ 信号在兵蚁分化中参与调控保幼激素与蜕皮激素的相互作用。",
+     "text_en": "According to the abstract of Masuoka et al. (2018), comparative head transcriptomics across worker, presoldier, and soldier molts in incipient colonies of <i>Zootermopsis nevadensis</i> identified more than 50 genes highly expressed before the presoldier molt. During juvenile hormone analog-induced differentiation, RNAi of two TGFβ signaling-related genes produced unusual soldier-like presoldiers that exhibited aggressive behaviors toward ants and never molted further (presumably due to reduced 20-hydroxyecdysone signaling gene expression), indicating a novel role for TGFβ signaling in mediating JH and 20E during soldier differentiation.",
+     "text_es": "Según el resumen de Masuoka et al. (2018), la transcriptómica cefálica comparada durante las mudas de obrera, presoldado y soldado en colonias incipientes de <i>Zootermopsis nevadensis</i> reveló más de 50 genes muy expresados antes de la muda a presoldado. El ARN de interferencia de dos genes de señalización TGFβ durante la inducción con análogo de hormona juvenil generó presoldados anómalos de aspecto y agresividad similares a soldados que no volvieron a mudar, sugiriendo que TGFβ media entre la hormona juvenil y la 20-hidroxiecdisona.",
+     "src": [
+      "S1004"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "鞭毛虫内共生菌的产乙酸与固氮功能",
+   "heading_en": "Acetogenic and nitrogen-fixing flagellate endosymbiont",
+   "heading_es": "Endosimbionte de flagelados acetogénico y fijador de nitrógeno",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ikeda-Ohtsubo 等（2016）研究，内华达动白蚁（<i>Zootermopsis nevadensis</i>）肠道鞭毛虫 <i>Trichonympha collaris</i> 的胞内共生菌 <i>Candidatus</i> Adiutrix intracellularis 代表 δ-变形菌纲一个未培养的深层分支，定位于宿主细胞后部氢化酶体附近及前部外共生菌 <i>Candidatus</i> Desulfovibrio trichonymphae 旁。宏基因组草图显示其具备完整的 Wood-Ljungdahl 途径基因（含氢依赖性二氧化碳还原酶 HDCR 复合体组分），并含有固氮及氨基酸与辅因子生物合成基因，证实该共生关系兼具产乙酸与营养补给功能。",
+     "text_en": "According to the abstract of Ikeda-Ohtsubo et al. (2016), the intracellular symbiont \"<i>Candidatus</i> Adiutrix intracellularis\" inside the gut flagellate <i>Trichonympha collaris</i> of <i>Zootermopsis nevadensis</i> represents a deep-branching clade of Deltaproteobacteria located near posterior hydrogenosomes and anterior ectosymbionts. Its metagenome-derived draft genome encodes the complete Wood–Ljungdahl pathway (including the HDCR complex) for reductive acetogenesis from CO2 and H2, alongside genes for nitrogen fixation and biosynthesis of amino acids and cofactors.",
+     "text_es": "Según el resumen de Ikeda-Ohtsubo et al. (2016), el endosimbionte «<i>Candidatus</i> Adiutrix intracellularis» del flagelado <i>Trichonympha collaris</i> en <i>Zootermopsis nevadensis</i> pertenece a un clado basal de Deltaproteobacteria situado cerca de los hidrogenosomas posteriores. Su genoma borrador codifica la vía completa de Wood–Ljungdahl (incluido el complejo HDCR) para acetogénesis reductora, así como genes de fijación de nitrógeno y biosíntesis de aminoácidos y cofactores.",
+     "src": [
+      "S1061"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "无亲缘巢群合并与资源继承",
+   "heading_en": "Colony fusion and resource inheritance by nonrelatives",
+   "heading_es": "Fusión de colonias y herencia de recursos por no emparentados",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Johns 等（2009）研究，在模拟树皮下自然相遇的实验中，两个无亲缘关系的内华达动白蚁（<i>Zootermopsis nevadensis</i>）巢群相遇后，蚁王或蚁后被杀死，幸存成员合并为一个协作社会单元。随后出现的替代繁殖蚁可由任一或两个原巢群的工蚁发育而来，继承合并后的巢群资源并有时相互交配，表明生态因素可通过提高直接适合度机会推动真社会性演化。",
+     "text_en": "According to the abstract of Johns et al. (2009), staged encounters mimicking natural under-bark meetings between unrelated colonies of <i>Zootermopsis nevadensis</i> resulted in killing of kings and/or queens and fusion of survivors into a single cooperative social unit. Replacement reproductives developed from workers of either or both original colonies, inherited the merged colony resources, and sometimes interbred, illustrating how direct fitness opportunities can favor eusocial evolution.",
+     "text_es": "Según el resumen de Johns et al. (2009), los encuentros experimentales entre colonias no emparentadas de <i>Zootermopsis nevadensis</i> provocaron la muerte de reyes y/o reinas y la fusión de los supervivientes en una sola unidad cooperativa. Los reproductores de reemplazo se desarrollaron a partir de obreras de una o ambas colonias originales, heredando los recursos fusionados y a veces cruzándose entre sí.",
+     "src": [
+      "S1085"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "繁殖型兵蚁的头壳形态与性腺发育预测",
+   "heading_en": "Head capsule morphometrics predicting gonad development in soldiers",
+   "heading_es": "Morfometría cefálica predictora del desarrollo gonadal en soldados",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Johnson 等（2011）研究，在内华达动白蚁（<i>Zootermopsis nevadensis</i>，指名亚种 <i>Zootermopsis nevadensis nevadensis</i>）中，将繁殖型／幼态兵蚁与不育兵蚁及原始雄性繁殖蚁对比发现，多种头壳量度与两性各型兵蚁的性腺大小显著相关；其中上颚长与上唇长之比可作为野外稳定可靠的外部形态指标，预测其性腺发育与繁殖潜力而不受龄期、性别或活体重影响。",
+     "text_en": "According to the abstract of Johnson et al. (2011), comparing reproductive (neotenic) soldiers, sterile soldiers, and primary male reproductives of <i>Zootermopsis nevadensis nevadensis</i> showed that several head-capsule morphometrics correlate significantly with gonad size across forms and sexes; specifically, the ratio of mandible length to labrum length reliably predicts gonad development and reproductive potential regardless of age, sex, or live weight.",
+     "text_es": "Según el resumen de Johnson et al. (2011), al comparar soldados reproductores (neoténicos), soldados estériles y machos primarios de <i>Zootermopsis nevadensis nevadensis</i>, la proporción entre la longitud mandibular y la del labro resultó un carácter externo fiable para predecir el desarrollo gonadal y el potencial reproductivo con independencia de la edad, el sexo o el peso vivo.",
+     "src": [
+      "S1394"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "微卫星分子标记开发",
+   "heading_en": "Development of polymorphic microsatellite markers",
+   "heading_es": "Desarrollo de marcadores microsatélites polimórficos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Aldrich 与 Kambhampati（2004）研究，从内华达动白蚁（<i>Zootermopsis nevadensis</i>，原文置于 Termopsidae，现置于古白蚁科 Archotermopsidae）分离出一套微卫星位点，其引物亦可跨物种扩增狭颈动白蚁（<i>Zootermopsis angusticollis</i>）的同源位点。其中 12 个位点在至少一个受测种或亚种中呈多态性，每个位点含 1–6 个等位基因。",
+     "text_en": "According to the abstract of Aldrich and Kambhampati (2004), microsatellite loci isolated from <i>Zootermopsis nevadensis</i> (placed in Termopsidae in the title; now Archotermopsidae) cross-amplified homologous loci in <i>Zootermopsis angusticollis</i>, yielding 12 polymorphic loci with one to six alleles per locus for population-genetic analysis.",
+     "text_es": "Según el resumen de Aldrich y Kambhampati (2004), se aislaron loci microsatélites de <i>Zootermopsis nevadensis</i> (citada en Termopsidae; hoy Archotermopsidae) que también amplificaron en <i>Zootermopsis angusticollis</i>, obteniéndose 12 loci polimórficos con entre uno y seis alelos por locus.",
+     "src": [
+      "S1650"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "性信息素、踪迹信息素与化学通讯演化（据摘要）",
+   "heading_en": "Sex and trail-following pheromones in Zootermopsis nevadensis and Zootermopsis angusticollis (from abstract)",
+   "heading_es": "Feromonas sexuales y de rastro en Zootermopsis nevadensis y Zootermopsis angusticollis (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bordereau 等（2010）研究，在内华达动白蚁（<i>Zootermopsis nevadensis</i>）和狭颈动白蚁（<i>Zootermopsis angusticollis</i>，原文置于广义 Termopsidae，依现行分类归古白蚁科 Archotermopsidae）中，雌性性信息素鉴定为 (5E)-2,6,10-trimethylundeca-5,9-dienal（5–10 ng/头），雄性性信息素鉴定为 (+)- 或 (−)-syn-4,6-dimethyldodecanal（2–5 ng/头）。两同域分布物种的信息素成分无差异，生殖隔离可能主要通过分飞时间差异维持。踪迹信息素与雄性性信息素同为 syn-4,6-dimethyldodecanal（每头拟工蚁约 0.1–0.5 ng），活性为外消旋混合物的 10 倍。系统发育上，动白蚁属雌性性信息素在结构上接近达尔文澳白蚁（<i>Mastotermes darwiniensis</i>）、亚当森洞白蚁（<i>Porotermes adamsoni</i>）和维多利亚胄白蚁（<i>Stolotermes victoriensis</i>）的踪迹信息素，而动白蚁属与后两者的踪迹信息素明显不同，印证了旧 Termopsidae 为并系类群（现拆分为古白蚁科 Archotermopsidae 与胄白蚁科 Stolotermitidae）。",
+     "text_en": "According to the abstract of Bordereau et al. (2010), in <i>Zootermopsis nevadensis</i> and <i>Zootermopsis angusticollis</i> (cited under Termopsidae in the original paper; now placed in Archotermopsidae), the female sex pheromone is (5E)-2,6,10-trimethylundeca-5,9-dienal (5–10 ng/individual) and the male sex pheromone is (+)- or (−)-syn-4,6-dimethyldodecanal (2–5 ng/individual). Because the two sympatric species share the same pheromone composition, reproductive isolation is likely mediated mainly by dispersal-flight timing. The trail-following pheromone is also syn-4,6-dimethyldodecanal (0.1–0.5 ng/pseudergate), ten times more active than the racemic mixture. Structurally, the female sex pheromone resembles the trail-following pheromones of <i>Mastotermes darwiniensis</i>, <i>Porotermes adamsoni</i>, and <i>Stolotermes victoriensis</i>, mirroring the paraphyly of the former Termopsidae.",
+     "text_es": "Según el resumen de Bordereau et al. (2010), en <i>Zootermopsis nevadensis</i> y <i>Zootermopsis angusticollis</i> (citadas en la antigua Termopsidae; actualmente en Archotermopsidae), la feromona sexual femenina es (5E)-2,6,10-trimethylundeca-5,9-dienal (5–10 ng/individuo) y la masculina es (+)- o (−)-syn-4,6-dimethyldodecanal (2–5 ng/individuo). La feromona de rastro coincide con la sexual masculina (0,1–0,5 ng/pseudoobrera) y es diez veces más activa que la mezcla racémica.",
+     "src": [
+      "S1620"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "无间断气体交换循环与低氧主动防护（据摘要）",
+   "heading_en": "Absence of DGC and active oxygen guarding in Zootermopsis nevadensis (from abstract)",
+   "heading_es": "Ausencia de ciclo de intercambio gaseoso discontinuo y regulación hipóxica activa (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lighton & Ottesen（2005）研究，内华达动白蚁（<i>Zootermopsis nevadensis</i>，原文置于广义 Termopsidae，依现行分类归古白蚁科 Archotermopsidae）并不表现出间断气体交换循环（DGC），但在外界氧浓度升高时会缩小气门开度，导致二氧化碳排放暂时下降并在气管内维持高二氧化碳浓度；恢复常氧后又出现二氧化碳排放的暂时回升。该主动维持低内部氧浓度的机制表明，调节气管低氧优先于防止二氧化碳累积，可能用于保护肠道内对氧敏感的专性厌氧共生体（“肠道微生物防护”）。",
+     "text_en": "According to the abstract of Lighton & Ottesen (2005), <i>Zootermopsis nevadensis</i> (cited under Termopsidae in the original paper; now placed in Archotermopsidae) does not exhibit a discontinuous gas-exchange cycle (DGC). Instead, it responds to elevated ambient oxygen by restricting spiracular area, transiently reducing CO2 emission and maintaining high internal CO2; returning to normoxia causes a transient rebound in CO2 release. This active guarding of low internal O2 prioritizes endotracheal hypoxia over preventing CO2 buildup, likely protecting oxygen-sensitive obligate anaerobes in the gut.",
+     "text_es": "Según el resumen de Lighton & Ottesen (2005), <i>Zootermopsis nevadensis</i> (citada en la antigua Termopsidae; actualmente en Archotermopsidae) no muestra un ciclo de intercambio gaseoso discontinuo (DGC), sino que reduce la apertura espiracular ante oxígeno elevado para mantener baja presión interna de O2 y proteger probablemente a los simbiontes anaerobios intestinales sensibles al oxígeno.",
+     "src": [
+      "S1622"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "完整线粒体基因组特征",
+   "heading_en": "Complete mitochondrial genome features",
+   "heading_es": "Características del genoma mitocondrial completo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Qian（2014）研究，基于全基因组 Illumina 测序数据（平均覆盖度 7,052×）重建了湿木白蚁内华达动白蚁（<i>Zootermopsis nevadensis</i>；标题按旧分类置于 Termopsidae，现置古白蚁科 Archotermopsidae）的完整环状线粒体基因组。其全长 15,444 bp，含 22 个 tRNA 基因、13 个蛋白质编码基因（PCGs）、2 个 rRNA 基因及 1 个 D-loop 控制区；所有 PCGs 均以 ATN 起始，唯 ND1 与 ND5 使用 GTG；终止密码子包括 TAG（ND1）、不完全密码子 T（COII、ND5 与 Cytb）以及其余基因的 TAA。碱基组成呈明显不对称性（A 45.8%、C 19.8%、G 10.9%、T 23.5%），总 GC 含量为 30.7%。",
+     "text_en": "According to the abstract of Qian (2014), the complete circular mitogenome of the dampwood termite <i>Zootermopsis nevadensis</i> (placed in Termopsidae in the title; now placed in Archotermopsidae) was reconstructed from Illumina whole-genome sequencing data at 7,052× average coverage. Measuring 15,444 bp, it comprises 22 tRNAs, 13 protein-coding genes (PCGs), 2 rRNAs, and one D-loop region. All PCGs initiate with ATN codons except ND1 and ND5 (GTG); stop codons are TAG (ND1), incomplete T (COII, ND5, and Cytb), and TAA for the remaining genes. Nucleotide composition is asymmetric (45.8% A, 19.8% C, 10.9% G, 23.5% T), with an overall GC content of 30.7%.",
+     "text_es": "Según el resumen de Qian (2014), el mitogenoma circular completo de la termita de madera húmeda <i>Zootermopsis nevadensis</i> (ubicada en Termopsidae en el título; actualmente en Archotermopsidae) se reconstruyó a partir de datos Illumina de genoma completo con una cobertura media de 7,052×. Tiene 15,444 pb y contiene 22 ARNt, 13 genes codificantes de proteínas (PCG), 2 ARNr y una región D-loop. Todos los PCG inician con codones ATN salvo ND1 y ND5 (GTG); los codones de parada son TAG (ND1), T incompleto (COII, ND5 y Cytb) y TAA en los restantes. La composición nucleotídica es asimétrica (45.8% A, 19.8% C, 10.9% G, 23.5% T), con un contenido total de GC del 30.7%.",
+     "src": [
+      "S1681"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -164,6 +307,56 @@
    "id": "S0848",
    "citation": "Thorne, B. L. & Haverty, M. I. 1989. Accurate Identification of Zootermopsis Species (Isoptera: Termopsidae) Based on a Mandibular Character of Nonsoldier Castes. Annals of the Entomological Society of America, 82(3): 262–266.",
    "url": "https://doi.org/10.1093/aesa/82.3.262"
+  },
+  {
+   "id": "S0938",
+   "citation": "Terrapon, N., Li, C., Robertson, H. M., Ji, L., Meng, X., Booth, W., Chen, Z. & Childers, C. P. et al. 2014. Molecular traces of alternative social organization in a termite genome. Nature Communications.",
+   "url": "https://doi.org/10.1038/ncomms4636"
+  },
+  {
+   "id": "S0946",
+   "citation": "Veenstra, J. A. 2014. The contribution of the genomes of a termite and a locust to our understanding of insect neuropeptides and neurohormones. Frontiers in Physiology 5: 454.",
+   "url": "https://doi.org/10.3389/fphys.2014.00454"
+  },
+  {
+   "id": "S1004",
+   "citation": "Masuoka, Y., Yaguchi, H., Toga, K., Shigenobu, S. & Maekawa, K. 2018. TGFβ signaling related genes are involved in hormonal mediation during termite soldier differentiation. PLoS Genetics.",
+   "url": "https://doi.org/10.1371/journal.pgen.1007338"
+  },
+  {
+   "id": "S1061",
+   "citation": "Ikeda-Ohtsubo, W., Strassert, J. F., Köhler, T., Mikaelyan, A., Gregor, I., McHardy, A. C., Tringe, S. G., & Hugenholtz, P. 2016. 'Candidatus Adiutrix intracellularis', an endosymbiont of termite gut flagellates, is the first representative of a deep-branching clade of Deltaproteobacteria and a putative homoacetogen. Environmental Microbiology.",
+   "url": "https://doi.org/10.1111/1462-2920.13234"
+  },
+  {
+   "id": "S1085",
+   "citation": "Johns, P. M., Howard, K. J., Breisch, N. L., Rivera, A. & Thorne, B. L. 2009. Nonrelatives inherit colony resources in a primitive termite. Proceedings of the National Academy of Sciences.",
+   "url": "https://doi.org/10.1073/pnas.0907961106"
+  },
+  {
+   "id": "S1394",
+   "citation": "Johnson, S. E., Breisch, N. L., Momen, B. & Thorne, B. L. 2011. Morphology and gonad development of normal soldiers and reproductive soldiers of the termite Zootermopsis nevadensis nevadensis (Isoptera, Archotermopsidae). ZooKeys, 148.",
+   "url": "https://doi.org/10.3897/zookeys.148.1672"
+  },
+  {
+   "id": "S1650",
+   "citation": "Aldrich, B. T., & Kambhampati, S. 2004. Microsatellite markers for two species of dampwood termites in the genus Zootermopsis (Isoptera: Termopsidae). Molecular Ecology Notes.",
+   "url": "https://doi.org/10.1111/j.1471-8286.2004.00791.x"
+  },
+  {
+   "id": "S1620",
+   "citation": "Bordereau, C., Lacey, M. J., Sémon, E., Braekman, J. C., Ghostin, J., Robert, A., SHERMAN, J. S. & Sillam-Dussès, D. 2010. Sex pheromones and trail-following pheromone in the basal termites Zootermopsis nevadensis (Hagen) and Z. angusticollis (Hagen) (Isoptera: Termopsidae: Termopsinae). Biological Journal of the Linnean Society.",
+   "url": "https://doi.org/10.1111/j.1095-8312.2010.01446.x"
+  },
+  {
+   "id": "S1622",
+   "citation": "Lighton, J. R. B. & Ottesen, E. A. 2005. To DGC or not to DGC: oxygen guarding in the termite Zootermopsis nevadensis (Isoptera: Termopsidae). Journal of Experimental Biology.",
+   "url": "https://doi.org/10.1242/jeb.01934"
+  },
+  {
+   "id": "S1681",
+   "citation": "Qian, Z.-Q. (2014). The complete mitogenome of the dampwood termite Zootermopsis nevadensis (Insecta: Isoptera: Termopsidae). Mitochondrial DNA Part A, 27(2), 926-927.",
+   "url": "https://doi.org/10.3109/19401736.2014.936419"
   }
  ],
  "originals": [

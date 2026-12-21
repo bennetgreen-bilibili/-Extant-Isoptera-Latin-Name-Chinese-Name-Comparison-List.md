@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "新亚属与原始描述",
+   "heading_en": "New subgenus and original description",
+   "heading_es": "Nuevo subgénero y descripción original",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1923）研究，第一左转白蚁（<i>Euscaiotermes primus</i>）最初作为土白蚁属（<i>Odontotermes</i>）新建亚属左转白蚁属（<i>Euscaiotermes</i>）的模式种（当时记为 <i>Odontotermes (Euscaiotermes) primus</i>）发表，模式产地为印度吉尔卡湖巴尔库达岛（Barkuda Island, Chilka Lake），采自石块下的 1 头兵蚁和数头工蚁。该亚属以兵蚁左上颚特化为特征：基部具钝齿，远端具大型凹陷（下以锐角、上以钝齿界定），尖端渐细弯曲；右上颚远端简单无齿。兵蚁体长 8 mm，头长 2.85 mm、宽 2.40 mm，上颚长 1.60 mm，触角 17 节；工蚁体长 5.5 mm，头长 1.62 mm、宽 1.78 mm，触角 19 节。",
+     "text_en": "According to Silvestri (1923), <i>Euscaiotermes primus</i> was originally described as the type species of a new subgenus of <i>Odontotermes</i> (as <i>Odontotermes (Euscaiotermes) primus</i>; now in the genus <i>Euscaiotermes</i>) from Barkuda Island, Chilka Lake, India, based on 1 soldier and a few workers found under a stone. The subgenus was distinguished by the soldier's left mandible, which bears a blunt basal tooth and a large distal excavation bordered below by an acute angle and above by a blunt tooth, with an attenuated curved apex, while the right mandible is simple and unarmed distally. The soldier measures 8 mm long (head 2.85 mm long, 2.40 mm wide, mandibles 1.60 mm) with 17-segmented antennae; workers measure 5.5 mm long (head 1.62 mm long, 1.78 mm wide) with 19-segmented antennae.",
+     "text_es": "Según Silvestri (1923), <i>Euscaiotermes primus</i> fue descrita originalmente como especie tipo de un nuevo subgénero de <i>Odontotermes</i> (como <i>Odontotermes (Euscaiotermes) primus</i>; actualmente en el género <i>Euscaiotermes</i>) de la isla Barkuda, lago Chilka, India, a partir de 1 soldado y algunas obreras bajo una piedra. El subgénero se caracterizó por la mandíbula izquierda del soldado, con diente basal romo y gran excavación distal limitada abajo por un ángulo agudo y arriba por un diente romo, y ápice atenuado y curvado, mientras la derecha es simple e inerme distalmente. El soldado mide 8 mm (cabeza 2,85 mm de largo, 2,40 mm de ancho, mandíbulas 1,60 mm) con antenas de 17 artejos; la obrera mide 5,5 mm (cabeza 1,62 × 1,78 mm) con antenas de 19 artejos.",
+     "src": [
+      "S0866"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0866",
+   "citation": "Silvestri, F. 1923. The fauna of an island in the Chilka Lake. Part III. 1. The termites of Barkuda Island. Records of the Indian Museum, 25: 221–232.",
+   "url": "https://archive.org/details/records-indian-museum-25-221-232"
+  }
+ ]
+}

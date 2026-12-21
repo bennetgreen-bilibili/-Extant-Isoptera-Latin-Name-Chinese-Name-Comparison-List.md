@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "模式产地与生境",
+   "heading_en": "Type locality and habitat",
+   "heading_es": "Localidad tipo y hábitat",
+   "paragraphs": [
+    {
+     "text": "根据 Maiti（2006）研究，相等棒鼻白蚁（<i>Parrhinotermes aequalis</i>）为棒鼻白蚁属（<i>Parrhinotermes</i>）模式种，由 Haviland 于 1898 年依据蚁后、兵蚁和工蚁描述，模式产地为婆罗洲砂拉越（Sarawak）；该书核验的沙巴州卡拉巴坎（Kalabakan）区布兰蒂安（Brantian）兵蚁和工蚁标本采自腐木。",
+     "text_en": "According to Maiti (2006), <i>Parrhinotermes aequalis</i> (type species of <i>Parrhinotermes</i>) was described by Haviland (1898) from queen, soldier, and worker castes with its type locality in Sarawak, Borneo; soldiers and workers examined by Maiti from Brantian, Kalabakan District, Sabah were collected from rotten wood.",
+     "text_es": "Según Maiti (2006), <i>Parrhinotermes aequalis</i> (especie tipo de <i>Parrhinotermes</i>) fue descrita por Haviland (1898) a partir de reina, soldado y obrera con localidad tipo en Sarawak, Borneo; los soldados y obreras examinados por Maiti procedentes de Brantian, distrito de Kalabakan, Sabah, fueron recolectados en madera podrida.",
+     "src": [
+      "S0720"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "马来西亚砂拉越泥炭地油棕园白蚁群落结构（据摘要）",
+   "heading_en": "Termite assemblage structure in Sarawak peat-zone oil palm plantations (from abstract)",
+   "heading_es": "Estructura de la comunidad de termitas en plantaciones de palma aceitera en turberas de Sarawak (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bong 等（2011）研究，在马来西亚砂拉越农业泥炭地的两个样地采用样带法调查并测量 15 项形态测量特征后，共发现 6 属 13 种白蚁，其中包括相等棒鼻白蚁（<i>Parrhinotermes aequalis</i>）、曲颚乳白蚁（<i>Coptotermes curvignathus</i>）、赛庞乳白蚁（<i>Coptotermes sepangensis</i>）、格斯特乳白蚁（<i>Coptotermes gestroi</i>）、短翅长鼻白蚁（<i>Schedorhinotermes brevialatus</i>）、<i>Schedorhinotermes javanicus</i>、<i>Schedorhinotermes sarawakensis</i>、长头近扭白蚁（<i>Pericapritermes dolichocephalus</i>）、多毛近扭白蚁（<i>Pericapritermes latignathus</i>）、哈维兰象白蚁（<i>Nasutitermes havilandi</i>）、似鼻长象白蚁（<i>Nasutitermes longinasoides</i>）、<i>Nasutitermes matangensiformis</i> 及 <i>Havilanditermes atripennis</i>。食木白蚁为最占优势类群，原文指出广义鼻白蚁科（Rhinotermitidae；依 2024 年分类，其中的乳白蚁属 <i>Coptotermes</i> 现归异白蚁科 Heterotermitidae）物种最丰富，与天然保护林中食土白蚁多样性最高的格局相反。",
+     "text_en": "According to the abstract of Bong et al. (2011), belt-transect sampling at two Sarawak agricultural peat-zone sites in Malaysia using 15 morphometric characters recorded six genera and thirteen species, including <i>Parrhinotermes aequalis</i>, <i>Coptotermes curvignathus</i>, <i>Coptotermes sepangensis</i>, <i>Coptotermes gestroi</i>, <i>Schedorhinotermes brevialatus</i>, <i>Schedorhinotermes javanicus</i>, <i>Schedorhinotermes sarawakensis</i>, <i>Pericapritermes dolichocephalus</i>, <i>Pericapritermes latignathus</i>, <i>Nasutitermes havilandi</i>, <i>Nasutitermes longinasoides</i>, <i>Nasutitermes matangensiformis</i>, and <i>Havilanditermes atripennis</i>. Wood-feeding termites were dominant and Rhinotermitidae sensu lato was the most species-rich family (note: under the 2024 classification, <i>Coptotermes</i> is placed in Heterotermitidae), contrasting with conserved forests where soil feeders are most diverse.",
+     "text_es": "Según el resumen de Bong et al. (2011), el muestreo por transectos en dos plantaciones de palma aceitera sobre turberas de Sarawak (Malasia) mediante 15 caracteres morfométricos registró seis géneros y trece especies, entre ellas <i>Parrhinotermes aequalis</i>, <i>Coptotermes curvignathus</i>, <i>Coptotermes sepangensis</i>, <i>Coptotermes gestroi</i>, <i>Schedorhinotermes brevialatus</i>, <i>Schedorhinotermes javanicus</i>, <i>Schedorhinotermes sarawakensis</i>, <i>Pericapritermes dolichocephalus</i>, <i>Pericapritermes latignathus</i>, <i>Nasutitermes havilandi</i>, <i>Nasutitermes longinasoides</i>, <i>Nasutitermes matangensiformis</i> y <i>Havilanditermes atripennis</i>. Dominaron las termitas xilófagas y Rhinotermitidae sensu lato fue la familia más rica (bajo la clasificación de 2024, <i>Coptotermes</i> pertenece a Heterotermitidae).",
+     "src": [
+      "S1617"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0720",
+   "citation": "Maiti, P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.020.04"
+  },
+  {
+   "id": "S1617",
+   "citation": "Bong, J. C. F., King, P. J. H., Ong, K. H. & Mahadi, N. M. 2011. Termites Assemblages in Oil Palm Plantation in Sarawak, Malaysia. Journal of Entomology.",
+   "url": "https://doi.org/10.3923/je.2012.68.78"
+  }
+ ]
+}

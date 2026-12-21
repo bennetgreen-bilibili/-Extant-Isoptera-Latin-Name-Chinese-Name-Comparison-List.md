@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "亚科的建立与科群名称整理",
@@ -10,7 +10,7 @@
      "src": [
       "S0146"
      ],
-     "text": "据摘要，Engel 与 Krishna（2004）确认等翅目共有 39 个可用的科群名称，并首次为每个名称给出正确的作者、年代、模式属与组合词干；文中把圆球白蚁亚科（Sphaerotermitinae）作为新亚科提出，用于圆球白蚁属（<i>Sphaerotermes</i>），同时新提出聚白蚁亚科（Syntermitinae）以容纳具上颚的象白蚁类群，并诊断了此前长期被误解的孔白蚁亚科（Foraminitermitinae），指出该亚科由 Holmgren 在近一个世纪前建立，而非当时新提出的亚科。",
+     "text": "据摘要，Engel 与 Krishna（2004）确认等翅下目共有 39 个可用的科群名称，并首次为每个名称给出正确的作者、年代、模式属与组合词干；文中把圆球白蚁亚科（Sphaerotermitinae）作为新亚科提出，用于圆球白蚁属（<i>Sphaerotermes</i>），同时新提出聚白蚁亚科（Syntermitinae）以容纳具上颚的象白蚁类群，并诊断了此前长期被误解的孔白蚁亚科（Foraminitermitinae），指出该亚科由 Holmgren 在近一个世纪前建立，而非当时新提出的亚科。",
      "text_en": "According to the abstract, Engel and Krishna (2004) recognized 39 available family-group names in Isoptera and for the first time provided the correct author, date, type genus and combining stem for each; they proposed Sphaerotermitinae as a new subfamily for the genus <i>Sphaerotermes</i>, simultaneously proposed Syntermitinae for the mandibulate nasute termites, and diagnosed the long-misunderstood Foraminitermitinae, showing that it had been established by Holmgren nearly a century earlier rather than being a new subfamily.",
      "text_es": "Según el resumen, Engel y Krishna (2004) reconocieron 39 nombres de grupo de familia disponibles en Isoptera y, por primera vez, proporcionaron el autor, la fecha, el género tipo y la raíz de combinación correctos para cada uno; propusieron Sphaerotermitinae como subfamilia nueva para el género <i>Sphaerotermes</i>, propusieron simultáneamente Syntermitinae para las termitas nasutas mandibuladas y diagnosticaron la largamente malinterpretada Foraminitermitinae, mostrando que había sido establecida por Holmgren casi un siglo antes y no era una subfamilia nueva."
     }
@@ -38,6 +38,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "与大白蚁亚科的姐妹群关系及共生演化",
+   "heading_en": "Sister relationship with Macrotermitinae and evolution of comb-building",
+   "heading_es": "Relación hermana con Macrotermitinae y evolución de los huertos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Buček 等（2019）研究，基于 68 种白蚁多达 4,065 个直系同源基因的系统发育树强有力支持：在巢内菌圃上培养细菌共生体的圆球白蚁亚科（<i>Sphaerotermitinae</i>）与在菌圃上栽培真菌的大白蚁亚科（<i>Macrotermitinae</i>）互为姐妹群；这一结果表明筑圃行为属于白蚁科（<i>Termitidae</i>）内部的衍生特征，可能并非祖先类群丧失肠道原生动物的驱动原因。",
+     "text_en": "According to the abstract of Buček et al. (2019), phylogenomic trees from up to 4,065 orthologous genes across 68 termite species strongly support a sister-group relationship between bacterial comb-building <i>Sphaerotermitinae</i> and fungus comb-building <i>Macrotermitinae</i>, indicating that comb building is a derived trait within <i>Termitidae</i> rather than the driver of ancestral gut-protozoa loss.",
+     "text_es": "Según el resumen de Buček et al. (2019), los árboles filogenómicos de hasta 4,065 genes ortólogos en 68 especies de termitas respaldan fuertemente una relación de grupos hermanos entre las <i>Sphaerotermitinae</i> (constructoras de huertos bacterianos) y las <i>Macrotermitinae</i> (cultivadoras de hongos), indicando que la construcción de huertos es un rasgo derivado dentro de <i>Termitidae</i> y no necesariamente el motor de la pérdida ancestral de protozoos intestinales.",
+     "src": [
+      "S0951"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -49,6 +64,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0951",
+   "citation": "Buček, A., Šobotník, J., He, S., Shi, M., McMahon, D. P., Holmes, E. C., Roisin, Y. & Lo, N. 2019. Evolution of termite symbiosis informed by transcriptome-based phylogenies. Current Biology.",
+   "url": "https://doi.org/10.1016/j.cub.2019.08.076"
   }
  ],
  "originals": [

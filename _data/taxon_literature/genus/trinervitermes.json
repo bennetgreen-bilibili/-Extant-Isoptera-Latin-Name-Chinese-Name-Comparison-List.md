@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "西非五种的取食与共存",
@@ -106,6 +106,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "蚁丘土壤侵蚀对草原斑块的影响",
+   "heading_en": "Effects of mound erosion on savannah grassland types",
+   "heading_es": "Efectos de la erosión de montículos en los tipos de pastizal de sabana",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Gosling 等（2012）研究，在非洲稀树草原通过野外与温室模拟三脉白蚁属（<i>Trinervitermes</i>）、大白蚁属（<i>Macrotermes</i>）和土白蚁属（<i>Odontotermes</i>）3 属蚁丘土壤侵蚀发现：温室中大量元素含量最高的三脉白蚁属（<i>Trinervitermes</i>）蚁丘土促进了草坪草 <i>Digitaria longiflora</i> 与丛生草 <i>Sporobolus pyramidalis</i> 的生物量和品质；野外中微量元素含量最高的大白蚁属（<i>Macrotermes</i>）蚁丘土则最显著提高放牧草坪物种的盖度。",
+     "text_en": "According to the abstract of Gosling et al. (2012), simulating erosion of mound soil from <i>Trinervitermes</i>, <i>Macrotermes</i>, and <i>Odontotermes</i> in an African savannah showed that in the greenhouse, macronutrient-richest soils from <i>Trinervitermes</i> enhanced the quality and biomass of both <i>Digitaria longiflora</i> and <i>Sporobolus pyramidalis</i>; in the field, micronutrient-richest soils from <i>Macrotermes</i> produced the greatest increase in grazing-lawn grass cover.",
+     "text_es": "Según el resumen de Gosling et al. (2012), al simular la erosión del suelo de montículos de <i>Trinervitermes</i>, <i>Macrotermes</i> y <i>Odontotermes</i> en una sabana africana, en invernadero los suelos de <i>Trinervitermes</i> (más ricos en macronutrientes) impulsaron la biomasa de <i>Digitaria longiflora</i> y <i>Sporobolus pyramidalis</i>, mientras que en campo los de <i>Macrotermes</i> (más ricos en micronutrientes) aumentaron más la cobertura de césped de pastoreo.",
+     "src": [
+      "S1387"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -127,6 +142,11 @@
    "id": "S0566",
    "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Entomologisk Tidskrift 34: 321–366.",
    "url": "https://archive.org/details/entomologisk-tidskrift-34-2-4-321-366"
+  },
+  {
+   "id": "S1387",
+   "citation": "Gosling, C. M., Cromsigt, J. P., Mpanza, N. & Olff, H. 2012. Effects of erosion from mounds of different termite genera on distinct functional grassland types in an African savannah. Ecosystems.",
+   "url": "https://doi.org/10.1007/s10021-011-9497-8"
   }
  ],
  "originals": []

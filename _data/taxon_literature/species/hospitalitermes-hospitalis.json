@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "行进队列的兵蚁护卫",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "热带雨林 4 种列队白蚁的空间分异",
+   "heading_en": "Spatial segregation of coexisting processional termites",
+   "heading_es": "Segregación espacial de cuatro termitas procesionales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Takematsu 等（2013）研究，在马来西亚砂拉越蓝卑尔山国家公园共存的 4 种列队白蚁呈明显垂直生态位分异：<i>Hospitalitermes rufus</i> 仅栖息于 20 m 以上树冠并在 10 m 以上觅食，长足长足白蚁（<i>Longipeditermes longipes</i>）地下筑巢并仅在林地表面觅食，而寄宿须白蚁（<i>Hospitalitermes hospitalis</i>）与 <i>Hospitalitermes lividiceps</i> 则自地面至树冠广泛活动，但三者未见于同一树冠区域同时觅食。",
+     "text_en": "According to the abstract of Takematsu et al. (2013), four coexisting processional termites in Lambir Hills National Park, Sarawak show distinct vertical segregation: <i>Hospitalitermes rufus</i> nests >20 m up and forages >10 m in the canopy, <i>Longipeditermes longipes</i> nests underground and forages strictly on the forest floor, and <i>Hospitalitermes hospitalis</i> plus <i>Hospitalitermes lividiceps</i> range from floor to canopy without simultaneous foraging among the three <i>Hospitalitermes</i> species in the same canopy patch.",
+     "text_es": "Según el resumen de Takematsu et al. (2013), cuatro termitas procesionales simpátricas en Lambir Hills, Sarawak, exhiben segregación vertical: <i>Hospitalitermes rufus</i> se restringe al dosel (>20 m nido, >10 m forrajeo), <i>Longipeditermes longipes</i> anida bajo tierra y forrajea solo en el suelo, y <i>Hospitalitermes hospitalis</i> y <i>Hospitalitermes lividiceps</i> abarcan del suelo al dosel.",
+     "src": [
+      "S1811"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0531",
    "citation": "Oshima, M. 1916. A collection of termites from the Philippine Islands. The Philippine Journal of Science, Section D 11(6): 351–369.",
    "url": "https://archive.org/details/philippinejourna0011unse"
+  },
+  {
+   "id": "S1811",
+   "citation": "Takematsu, Y., Kambara, K., Yamaguchi, T. & Mitsumaki, K. 2013. Spatial segregation of four coexisting processional termites (Termitidae: Nasutitermitinae) in tropical rainforest. Entomological Science.",
+   "url": "https://doi.org/10.1111/ens.12015"
   }
  ]
 }

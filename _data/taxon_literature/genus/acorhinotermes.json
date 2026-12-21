@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "属征与在鼻白蚁亚科中的位置",
@@ -23,6 +23,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "属级鉴别特征",
+   "heading_en": "Genus diagnostic characters",
+   "heading_es": "Caracteres diagnósticos del género",
+   "paragraphs": [
+    {
+     "text": "根据 Maiti（2006）研究，尖鼻白蚁属（<i>Acorhinotermes</i>）由 Emerson 和 Snyder（1949 年）以棕头尖鼻白蚁（<i>Acorhinotermes subfusciceps</i>）为模式种确立属级地位；该属缺乏大兵蚁，仅具小兵蚁，小兵蚁额腺开口位于头部前伸的突起上，头壳两侧在最宽处的前后均向内凹入，有翅成虫形态与狭鼻白蚁属（<i>Dolichorhinotermes</i>）十分相似。",
+     "text_en": "According to Maiti (2006), <i>Acorhinotermes</i> was elevated to genus rank by Emerson and Snyder (1949) with <i>Acorhinotermes subfusciceps</i> as its type species; it lacks major soldiers, and its minor soldier has the frontal gland opening situated on a forward projection of the head with sides concave both anterior and posterior to the widest point, while imagoes closely resemble those of <i>Dolichorhinotermes</i>.",
+     "text_es": "Según Maiti (2006), <i>Acorhinotermes</i> fue elevado a género por Emerson y Snyder (1949) con <i>Acorhinotermes subfusciceps</i> como especie tipo; carece de soldados mayores, y el soldado menor presenta la abertura de la glándula frontal en una proyección anterior de la cabeza con los lados cóncavos tanto delante como detrás de la parte más ancha, mientras que los imagos se asemejan mucho a los de <i>Dolichorhinotermes</i>.",
+     "src": [
+      "S0720"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -30,6 +45,11 @@
    "id": "S0041",
    "citation": "Castro Torres, D.; Scheffrahn, R. H. 2019. A new species of Acorhinotermes Emerson, 1949 (Blattodea, Isoptera, Rhinotermitidae) from Colombia, with a key to Neotropical Rhinotermitinae species based on minor soldiers. ZooKeys 891: 61–70. https://doi.org/10.3897/zookeys.891.37523",
    "doi": "10.3897/zookeys.891.37523"
+  },
+  {
+   "id": "S0720",
+   "citation": "Maiti, P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
+   "url": "https://archive.org/details/dli.zoological.memoirs.020.04"
   }
  ]
 }

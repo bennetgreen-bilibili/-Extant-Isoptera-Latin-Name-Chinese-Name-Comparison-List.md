@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "后肠与木聚糖分解",
@@ -75,6 +75,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "额腺启动信息素抑制兵蚁分化",
+   "heading_en": "Frontal-gland primer pheromone suppressing soldier formation",
+   "heading_es": "Feromona cebadora de la glándula frontal que inhibe la formación de soldados",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lefeuve 与 Bordereau（1984）研究，在卢哈象白蚁（<i>Nasutitermes lujae</i>）中，兵蚁本身会抑制或延迟新兵蚁的分化。实验表明，该抑制效应源于兵蚁额腺分泌的一种必须通过直接接触发挥作用的启动信息素，表明兵蚁额腺除报警和防御外还承担兵蚁比例调控功能。",
+     "text_en": "According to the abstract of Lefeuve and Bordereau (1984), in <i>Nasutitermes lujae</i> the differentiation of new soldiers is suppressed or delayed by existing soldiers. Experimental evidence indicates that this inhibition is mediated by a primer pheromone secreted by the soldier frontal gland that requires direct contact, assigning a caste-regulatory role to the frontal gland beyond alarm and defense.",
+     "text_es": "Según el resumen de Lefeuve y Bordereau (1984), en <i>Nasutitermes lujae</i> la diferenciación de nuevos soldados queda suprimida o retrasada por los propios soldados. Los datos experimentales indican que este efecto depende de una feromona cebadora secretada por la glándula frontal del soldado que requiere contacto directo, ampliando la función glandular más allá de la alarma y la defensa.",
+     "src": [
+      "S1007"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "后肠未培养螺旋体系统发育（据摘要）",
+   "heading_en": "Phylogeny of uncultured hindgut spirochetes (from abstract)",
+   "heading_es": "Filogenia de espiroquetas no cultivadas del intestino posterior (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Paster 等（1996）研究，基于卢哈象白蚁（<i>Nasutitermes lujae</i>）后肠 16S rDNA 克隆（NL1，1,410 bp）的系统发育分析支持其归属螺旋体属（<i>Treponema</i>）新种，与达尔文澳白蚁（<i>Mastotermes darwiniensis</i>）克隆 MDS1 相似度约 87%；原位杂交显示 NL1 细胞宽约 0.3–0.4 μm、长约 30 μm，提示白蚁肠道螺旋体构成独立演化支系。",
+     "text_en": "According to the abstract of Paster et al. (1996), 16S rDNA analysis (1,410 positions) of hindgut spirochete clone NL1 from <i>Nasutitermes lujae</i> assigned it to a novel <i>Treponema</i> species sharing ca. 87% similarity with clone MDS1 from <i>Mastotermes darwiniensis</i>; FISH revealed cells of ~0.3–0.4 × 30 μm, suggesting termite gut spirochetes form a distinct evolutionary lineage.",
+     "text_es": "Según el resumen de Paster et al. (1996), el análisis del ADNr 16S (1.410 posiciones) del clon de espiroqueta NL1 del intestino posterior de <i>Nasutitermes lujae</i> lo ubicó como una nueva especie de <i>Treponema</i> con ~87% de similitud respecto al clon MDS1 de <i>Mastotermes darwiniensis</i>; la hibridación in situ mostró células de ~0,3–0,4 × 30 μm, sugiriendo un linaje evolutivo independiente.",
+     "src": [
+      "S1039"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -91,6 +121,16 @@
    "id": "S0542",
    "citation": "Scheffrahn, R. H., Wang, M., Bourguignon, T., Rocha, M. M., Cancello, E. M., Roisin, Y., & Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
    "url": "https://doi.org/10.3897/zookeys.1256.158192"
+  },
+  {
+   "id": "S1007",
+   "citation": "Lefeuve, P. & Bordereau, C. 1984. Soldier formation regulated by a primer pheromone from the soldier frontal gland in a higher termite, Nasutitermes lujae. Proceedings of the National Academy of Sciences.",
+   "url": "https://doi.org/10.1073/pnas.81.23.7665"
+  },
+  {
+   "id": "S1039",
+   "citation": "Paster, B. J., Dewhirst, F. E., Cooke, S. M., Fussing, V., Poulsen, L. K. & Breznak, J. A. 1996. Phylogeny of not-yet-cultured spirochetes from termite guts. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.62.2.347-352.1996"
   }
  ],
  "originals": []

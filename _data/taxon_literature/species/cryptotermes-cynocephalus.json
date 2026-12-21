@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革",
@@ -38,6 +38,36 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "蚁后特异性基因表达比较",
+   "heading_en": "Queen-specific gene expression comparison",
+   "heading_es": "Comparación de expresión génica específica de reinas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Weil 等（2009）研究，在犬头堆砂白蚁（<i>Cryptotermes cynocephalus</i>）雌性补充繁殖蚁与工蚁间开展 cDNA 代表性差异分析，鉴定出 13 个在蚁后中高表达的基因；与近缘种第二堆砂白蚁（<i>Cryptotermes secundus</i>）比较 10 个同源基因发现，多数偏好表达并不保守，仅 <i>Neofem1</i>、<i>Neofem2</i> 和 <i>Neofem3</i> 3 个基因在两物种雌性补充繁殖蚁中均保守高表达。",
+     "text_en": "According to the abstract of Weil et al. (2009), representational difference analysis of cDNAs in <i>Cryptotermes cynocephalus</i> identified 13 genes highly expressed in female neotenic queens compared with workers; comparison of 10 homologous genes with closely related <i>Cryptotermes secundus</i> revealed that only three genes (<i>Neofem1</i>, <i>Neofem2</i>, and <i>Neofem3</i>) showed conserved queen-biased expression.",
+     "text_es": "Según el resumen de Weil et al. (2009), el análisis diferencial de ADNc en <i>Cryptotermes cynocephalus</i> identificó 13 genes altamente expresados en reinas neoténicas frente a obreras; al comparar 10 genes homólogos con <i>Cryptotermes secundus</i>, solo tres (<i>Neofem1</i>, <i>Neofem2</i> y <i>Neofem3</i>) mantuvieron una expresión conservada en hembras reproductoras.",
+     "src": [
+      "S1130"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "有机络合物木材防腐剂防效（据摘要）",
+   "heading_en": "Efficacy of an organo-complex wood preservative (from abstract)",
+   "heading_es": "Eficacia de un preservante de madera basado en complejos orgánicos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ismayati 等（2011）研究，由铜铬化合物与天然有机提取物复配而成的有机络合物木材防腐配方在 10 ppm 浓度下对犬头堆砂白蚁（<i>Cryptotermes cynocephalus</i>）表现出良好防效，表现为木材消耗量低且白蚁死亡迅速。该溶液毒性分级属 WHO（2003）IV 级（无害）；喷施 4 周后残留分析显示，无机成分（铬酸铜络合物）下降约 35%，天然提取物成分下降超过 80%。",
+     "text_en": "According to the abstract of Ismayati et al. (2011), an organo-complex wood preservative combining copper chromium with natural organic compounds showed good efficacy against <i>Cryptotermes cynocephalus</i> at 10 ppm, yielding low wood consumption and rapid termite mortality. The solution was classified as WHO (2003) grade IV (not harmful); residual analysis 4 weeks after spraying showed reductions of roughly 35% in inorganic copper chromate complex content and over 80% in natural extract content.",
+     "text_es": "Según el resumen de Ismayati et al. (2011), una fórmula preservante de madera basada en complejos orgánicos (cromo-cobre con extractos orgánicos naturales) mostró buena eficacia contra <i>Cryptotermes cynocephalus</i> a 10 ppm, con bajo consumo de madera y rápida mortalidad. La solución se clasificó como grado IV de la OMS (2003) (no perjudicial); cuatro semanas tras la pulverización, el residuo inorgánico disminuyó aproximadamente un 35% y los extractos naturales más del 80%.",
+     "src": [
+      "S1590"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -50,6 +80,16 @@
    "id": "S0641",
    "citation": "Light, S. F. 1921. Notes on Philippine termites, II. The Philippine Journal of Science 19(1): 23–60.",
    "url": "https://zenodo.org/records/16132774"
+  },
+  {
+   "id": "S1130",
+   "citation": "Weil, T., Korb, J. & Rehli, M. 2009. Comparison of Queen-Specific Gene Expression in Related Lower Termite Species. Molecular Biology and Evolution 26(8): 1841–1850.",
+   "url": "https://doi.org/10.1093/molbev/msp095"
+  },
+  {
+   "id": "S1590",
+   "citation": "Ismayati, M., Setiawan, K. H., Tarmadi, D., Zulfiana, D., Yusuf, S. & Santoso, B. 2011. The Efficacy of Organo-Complex-Based Wood Preservative Formula Against Dry-Wood Termite Cryptotermes cynocephalus Light. Insects 2(4): 491.",
+   "url": "https://doi.org/10.3390/insects2040491"
   }
  ]
 }

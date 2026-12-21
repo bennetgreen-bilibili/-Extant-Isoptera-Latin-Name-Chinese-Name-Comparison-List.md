@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "地上廊道的建造代价",
@@ -38,6 +38,36 @@
      "text_es": "Según Allen et al. (1980), en el oeste de Texas la dieta de esta especie se compone de tres gramíneas: <i>Aristida longiseta</i> con 46%, <i>Buchloe dactyloides</i> con 26% y <i>Bouteloua gracilis</i> con 24%, con un consumo anual de unos 27.1, 15.4 y 14.1 g/m² respectivamente; la actividad de alimentación es mínima en primavera y máxima en otoño, las plantas vivas predominan en primavera y principios de verano, y a finales de verano y en otoño se recurre a las plantas secas en pie (según el resumen)."
     }
    ]
+  },
+  {
+   "heading": "奇瓦瓦荒漠生态系统的养分循环",
+   "heading_en": "Nutrient cycling in a Chihuahuan desert ecosystem",
+   "heading_es": "Ciclo de nutrientes en el desierto de Chihuahua",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Schaefer 与 Whitford（1981）研究，奇瓦瓦荒漠中管形颚钩白蚁（<i>Gnathamitermes tubiformans</i>）密度估计为 800,000 头/ha（现存生物量 2 kg/ha），捕食损失约 5.73 kg ha⁻¹ yr⁻¹。通过捕食流入表土的养分通量为氮 410 g、硫 33 g 与磷 19 g ha⁻¹ yr⁻¹（分别占凋落物的 8%、2.9% 与 1.5%）；固氮量估计为 66 g ha⁻¹ yr⁻¹，地表泥被纸板归还量约 100 g ha⁻¹ yr⁻¹；年周转率估计为氮 3.5 次、磷与硫各 2.5 次。",
+     "text_en": "According to the abstract of Schaefer and Whitford (1981), <i>Gnathamitermes tubiformans</i> in the Chihuahuan desert reached an estimated density of 800,000 ha⁻¹ (2 kg ha⁻¹ biomass), with predation losses of 5.73 kg ha⁻¹ yr⁻¹ releasing 410 g N, 33 g S, and 19 g P ha⁻¹ yr⁻¹ (8%, 2.9%, and 1.5% of litter fluxes). Atmospheric N fixation was estimated at 66 g ha⁻¹ yr⁻¹ and annual turnover at 3.5× for N and 2.5× each for P and S.",
+     "text_es": "Según el resumen de Schaefer y Whitford (1981), <i>Gnathamitermes tubiformans</i> alcanzó en el desierto de Chihuahua 800.000 ind ha⁻¹ (biomasa 2 kg ha⁻¹), liberando por depredación 410 g N, 33 g S y 19 g P ha⁻¹ año⁻¹. La fijación atmosférica de N se estimó en 66 g ha⁻¹ año⁻¹ y el recambio anual en 3,5× (N) y 2,5× (P y S).",
+     "src": [
+      "S1507"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "美国俄克拉何马州白蚁调查",
+   "heading_en": "Oklahoma termite survey record",
+   "heading_es": "Registro en el inventario de Oklahoma",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Brown 等（2004）研究，通过 200 余个地表与地下监测装置及建筑/树桩采集，确认管形颚钩白蚁（<i>Gnathamitermes tubiformans</i>）为美国俄克拉何马州本土种并扩展了其已知分布范围；同时采获 4 种散白蚁属（<i>Reticulitermes</i>）地下白蚁，其婚飞高峰出现在 3 月中旬至 5 月中旬。",
+     "text_en": "According to the abstract of Brown et al. (2004), over 200 monitoring devices and structural collections across Oklahoma extended the known distributions of indigenous <i>Gnathamitermes tubiformans</i> and <i>Reticulitermes virginicus</i> alongside three other <i>Reticulitermes</i> species. Reproductive flights of subterranean termites in Oklahoma peaked from mid-March to mid-May.",
+     "text_es": "Según el resumen de Brown et al. (2004), más de 200 dispositivos de monitoreo y muestreos en Oklahoma ampliaron la distribución conocida de la especie nativa <i>Gnathamitermes tubiformans</i> y de <i>Reticulitermes virginicus</i>. Los vuelos reproductivos de termitas subterráneas alcanzaron su máximo entre mediados de marzo y mediados de mayo.",
+     "src": [
+      "S1645"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -55,6 +85,16 @@
    "id": "S0316",
    "citation": "Allen, C. T.; Foster, D. E.; Darrell Ν. Ueckert. 1980. Seasonal Food Habits of a Desert Termite, Gnathamitermes tubiformans1 , in West Texas 2. Environmental Entomology.",
    "doi": "10.1093/ee/9.4.461"
+  },
+  {
+   "id": "S1507",
+   "citation": "Schaefer, D. A. & Whitford, W. G. 1981. Nutrient cycling by the subterranean termite Gnathamitermes tubiformans in a Chihuahuan desert ecosystem. Oecologia.",
+   "url": "https://doi.org/10.1007/bf00347977"
+  },
+  {
+   "id": "S1645",
+   "citation": "Brown, K. S., Kard, B. M. R., & Doss, M. P. 2004. 2002 Oklahoma termite survey (Isoptera). Journal of the Kansas Entomological Society.",
+   "url": "https://doi.org/10.2317/0303-31.1"
   }
  ]
 }

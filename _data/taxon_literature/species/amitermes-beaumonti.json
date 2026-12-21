@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "肠道原生动物",
@@ -30,6 +30,21 @@
      "text_es": "Según el resumen, Kanzaki et al. (2010) aislaron el nuevo nematodo <i>Pseudaphelenchus vindai</i> de <i>Amitermes beaumonti</i> recolectada en la isla Barro Colorado, Panamá; en el árbol de SSU rDNA este nematodo forma un clado con fuerte apoyo con el congénere <i>Pseudaphelenchus yukiae</i> en la base de Aphelenchoididae."
     }
    ]
+  },
+  {
+   "heading": "旱季对牛粪资源的利用与改造",
+   "heading_en": "Dry-season use and modification of cattle dung",
+   "heading_es": "Uso y modificación de estiércol bovino en la estación seca",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Gould 等（2001）研究，在哥斯达黎加瓜纳卡斯特旱季利用诱饵与土芯调查显示，博蒙特弓白蚁（<i>Amitermes beaumonti</i>）大量聚集并改造牛粪斑块（粪块样方平均 100±120 头，对照仅 8±11 头），而武白蚁属（<i>Hoplotermes</i>）新种相对较少（平均 22±87 头 vs 对照 2±9 头）。尽管两者均不筑蚁丘，但通过改造牛粪获得了集中的食物资源及对干旱和捕食者的局部庇护。",
+     "text_en": "According to the abstract of Gould et al. (2001), dry-season sampling in Guanacaste, Costa Rica, showed that <i>Amitermes beaumonti</i> heavily exploited cattle dung patches (mean 100 ± 120 individuals/plot vs. 8 ± 11 in controls), while an undescribed <i>Hoplotermes</i> species was less abundant (22 ± 87 vs. 2 ± 9). Neither builds mounds, yet modifying dung patches provides concentrated food and partial shelter from dry conditions and predators.",
+     "text_es": "Según el resumen de Gould et al. (2001), el muestreo en época seca en Guanacaste (Costa Rica) mostró que <i>Amitermes beaumonti</i> explotó intensamente las boñigas bovinas (media 100 ± 120 individuos frente a 8 ± 11 en controles), mientras que una especie de <i>Hoplotermes</i> fue menos abundante (22 ± 87 frente a 2 ± 9), obteniendo alimento concentrado y refugio.",
+     "src": [
+      "S1665"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0212",
    "citation": "Kanzaki, N., Giblin-Davis, R. M., Herre, E. A., Scheffrahn, R. H. & Center, B. J. (2010). Pseudaphelenchus vindai n. sp. (Tylenchomorpha: Aphelenchoididae) associated with termites in Barro Colorado Island, Panama. Nematology.",
    "doi": "10.1163/138855410x496187"
+  },
+  {
+   "id": "S1665",
+   "citation": "Gould, K., Herrick, J. E., & Lezama, H. J. 2001. Refuse to refuge: dry season use and modification of cattle dung by subterranean termites in Guanacaste, Costa Rica. Biotropica 33(1): 121.",
+   "url": "https://doi.org/10.1646/0006-3606(2001)033[0121:rtrdsu]2.0.co;2"
   }
  ]
 }

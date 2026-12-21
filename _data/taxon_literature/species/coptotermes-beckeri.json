@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "分布新记录",
+   "heading_en": "New distribution record",
+   "heading_es": "Nuevo registro de distribución",
+   "paragraphs": [
+    {
+     "text": "据摘要，Poovoli 等（2016）首次在印度喀拉拉邦记录了贝克乳白蚁（<i>Coptotermes beckeri</i>），该研究当时将其置于广义鼻白蚁科（Rhinotermitidae），按 2024 年分类拆分，乳白蚁属（<i>Coptotermes</i>）现置于异白蚁科（Heterotermitidae）。摘要指出该种为地下生活的多食性害虫，取食纸张、建筑死木以及人工林和森林中的活木等纤维素材料。",
+     "text_en": "According to the abstract of Poovoli et al. (2016), <i>Coptotermes beckeri</i> was reported for the first time from Kerala, India. The study treated the species within Rhinotermitidae sensu lato, whereas following the 2024 taxonomic split <i>Coptotermes</i> is now placed in Heterotermitidae. The species is characterized as a polyphagous subterranean pest that consumes cellulose materials including paper, dead wood in structural frames, and live wood in plantations and forests.",
+     "text_es": "Según el resumen de Poovoli et al. (2016), <i>Coptotermes beckeri</i> se registró por primera vez en Kerala, India. El estudio la ubicó en Rhinotermitidae sensu lato, mientras que tras la división taxonómica de 2024 el género <i>Coptotermes</i> se sitúa ahora en Heterotermitidae. La especie se describe como una plaga subterránea polífaga que consume materiales celulósicos como papel, madera muerta en estructuras y madera viva en plantaciones y bosques.",
+     "src": [
+      "S1260"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1260",
+   "citation": "Poovoli, A., Shweta, M., & Rajmohana, K. 2016. First record of the pest termite Coptotermes beckeri Mathur and Chhottani (Isoptera: Rhinotermitidae) from Kerala. ENTOMON 41(1).",
+   "url": "https://doi.org/10.33307/entomon.v41i1.126"
+  }
+ ]
+}

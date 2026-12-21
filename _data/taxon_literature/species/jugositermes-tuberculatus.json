@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "碳释放中的甲烷份额",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道固着缘毛类纤毛虫新属新种",
+   "heading_en": "Gut sessilid peritrich ciliates",
+   "heading_es": "Ciliados peritricos sésiles intestinales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Radek 等（2025）研究，基于 SSU rRNA 基因的调查仅在喀麦隆采集的部分尖白蚁亚科（<i>Apicotermitinae</i>）属——无利器白蚁属（<i>Astalotermes</i>）、岗白蚁属（<i>Jugositermes</i>）和锐白蚁属（<i>Phoxotermes</i>）中检出固着缘毛类纤毛虫；显微与单细胞测序在具瘤岗白蚁（<i>Jugositermes tuberculatus</i>）肠道内识别出两种形态型，即 <i>Termitophrya africana</i> 以及新属新种 <i>Doliophrys denislynni</i>（体呈桶状且无外共生菌覆盖）。",
+     "text_en": "According to the abstract of Radek et al. (2025), an SSU rRNA survey recovered monophyletic sessilid peritrich ciliates (Epistylididae) from <i>Astalotermes</i>, <i>Jugositermes</i>, and <i>Phoxotermes</i> collected in Cameroon; microscopy and single-cell sequencing of <i>Jugositermes tuberculatus</i> guts distinguished two morphotypes: <i>Termitophrya africana</i> and the newly described barrel-shaped, ectobiont-free <i>Doliophrys denislynni</i>.",
+     "text_es": "Según el resumen de Radek et al. (2025), un muestreo basado en SSU rRNA recuperó ciliados peritricos sésiles (Epistylididae) de <i>Astalotermes</i>, <i>Jugositermes</i> y <i>Phoxotermes</i> recolectados en Camerún; la microscopía y secuenciación unicelular en el intestino de <i>Jugositermes tuberculatus</i> diferenciaron dos morfotipos: <i>Termitophrya africana</i> y el nuevo género y especie <i>Doliophrys denislynni</i>.",
+     "src": [
+      "S1849"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -41,6 +56,11 @@
    "id": "S0747",
    "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History, 57: 401–574.",
    "url": "https://archive.org/details/bulletin-american-museum-natural-history-57-401-574"
+  },
+  {
+   "id": "S1849",
+   "citation": "Radek, R., Hassler, J., Platt, K., Ahmad, H., Fromm, T., Strüder-Kypke, M. C., Sillam-Dussès, D., Synek, J., Šobotník, J., Hervé, V. & Brune, A. 2025. Phylogeny, morphology, and ultrastructure of sessilid peritrich ciliates in termite guts, Termitophrya africana and Doliophrys denislynni gen. nov., sp. nov. European Journal of Protistology 99: 126140.",
+   "url": "https://doi.org/10.1016/j.ejop.2025.126140"
   }
  ]
 }

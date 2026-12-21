@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Odontotermes obesus 蚁垅昼夜温差通风机制（据 King, Ocko &amp; Mahadevan 2015 PNAS）</title>
+<style>
+  :root {
+    --bg: #0f1210;
+    --panel: rgba(20, 24, 21, 0.9);
+    --line: rgba(242, 236, 222, 0.14);
+    --grid: rgba(242, 236, 222, 0.08);
+    --text: #f0ebe0;
+    --muted: #9e998b;
+    --warm: #eb9338;
+    --warm-soft: rgba(235, 147, 56, 0.18);
+    --cool: #58b4e3;
+    --cool-soft: rgba(88, 180, 227, 0.18);
+    --pore: #8ab889;
+    --mound-wall: #6f523a;
+    --mound-inner: #2b1f16;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    overflow: hidden;
+  }
+
+  .frame {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding: 20px 30px 18px;
+    gap: 12px;
+    background:
+      linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px),
+      radial-gradient(circle at 38% 36%, #181d19 0%, #0f1210 68%, #090b0a 100%);
+    background-size: 32px 32px, 32px 32px, 100% 100%;
+  }
+
+  /* 顶栏 */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 10px;
+  }
+  .title h1 {
+    margin: 0;
+    font-size: clamp(19px, 2vw, 28px);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+  .title .sub {
+    margin-top: 4px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .cite-badge {
+    text-align: right;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #d6cfc0;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    padding: 6px 12px;
+    border-radius: 8px;
+    white-space: nowrap;
+  }
+  .cite-badge span { color: var(--muted); }
+
+  /* 主网格：左纵剖面 + 右横截面与参数说明 */
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.38fr) minmax(300px, 0.82fr);
+    gap: 16px;
+    min-height: 0;
+  }
+
+  .card {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 14px;
+    border-bottom: 1px solid var(--grid);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #ddd6c7;
+  }
+  .card-head small {
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .card-body {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+  }
+
+  .right-col {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    gap: 12px;
+    min-height: 0;
+  }
+
+  /* 读数与机制框 */
+  .metrics {
+    padding: 12px 14px;
+    display: grid;
+    gap: 10px;
+  }
+  .phase-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    width: fit-content;
+  }
+  .phase-tag.day { color: var(--warm); background: var(--warm-soft); }
+  .phase-tag.night { color: var(--cool); background: var(--cool-soft); }
+  .phase-tag.myth { color: #f0b7ae; background: rgba(214, 92, 76, 0.2); }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+
+  .metrics p {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.58;
+    color: #dcd5c5;
+  }
+  .kv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    border-top: 1px solid var(--grid);
+    padding-top: 9px;
+  }
+  .kv {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--grid);
+    border-radius: 8px;
+    padding: 7px 9px;
+  }
+  .kv .k { font-size: 11px; color: var(--muted); }
+  .kv .v { font-size: 14px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+
+  .note-line {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+
+  /* 底部：同步相位曲线 + 控制栏 */
+  footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 14px;
+    align-items: stretch;
+  }
+  .chart-card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel);
+    padding: 8px 14px 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .chart-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .chart-head strong { color: #e2dbcc; }
+
+  .controls {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel);
+    transition: opacity 0.25s ease;
+  }
+  .controls.hidden { opacity: 0; pointer-events: none; }
+  .btn-row { display: flex; gap: 6px; flex-wrap: nowrap; }
+  button {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: rgba(255,255,255,0.04);
+    color: var(--text);
+    padding: 6px 11px;
+    border-radius: 7px;
+    font-size: 12px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  button:hover { border-color: rgba(242,236,222,0.4); }
+  button.active-warm { background: var(--warm); border-color: var(--warm); color: #16120c; font-weight: 700; }
+  button.active-cool { background: var(--cool); border-color: var(--cool); color: #0a151c; font-weight: 700; }
+  button.active-myth { background: #d65c4c; border-color: #d65c4c; color: #fff; font-weight: 700; }
+
+  svg { width: 100%; height: 100%; display: block; }
+
+  /* 流动虚线 */
+  .flow {
+    fill: none;
+    stroke-linecap: round;
+    stroke-dasharray: 10 14;
+    animation: flow-fwd 1.4s linear infinite;
+  }
+  .flow-rev { animation-name: flow-rev; }
+  .pore-flow {
+    fill: none;
+    stroke-linecap: round;
+    stroke-dasharray: 3 7;
+    animation: flow-fwd 2.2s linear infinite;
+  }
+  @keyframes flow-fwd { from { stroke-dashoffset: 48; } to { stroke-dashoffset: 0; } }
+  @keyframes flow-rev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 48; } }
+
+  .svg-label { font-size: 12.5px; fill: #e9e2d2; font-weight: 600; }
+  .svg-sub { font-size: 11px; fill: #a7a090; }
+  .axis-label { font-size: 10.5px; fill: #9f998a; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <header>
+    <div class="title">
+      <h1>封闭式褶皱蚁垅如何靠昼夜温差“呼吸”</h1>
+      <div class="sub">研究地：印度班加罗尔（25 座蚁垅原位实测）｜ 物种：胖身土白蚁 <i>Odontotermes obesus</i>（大白蚁亚科）</div>
+    </div>
+    <div class="cite-badge">
+      <strong>King, Ocko &amp; Mahadevan (2015)</strong> · <i>PNAS</i> 112(37):11589–11593<br>
+      <span>DOI: 10.1073/pnas.1423242112 ｜ PMCID: PMC4577200</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 左：纵剖面原理图 -->
+    <section class="card">
+      <div class="card-head">
+        <span>A. 纵剖面结构与封闭对流环路</span>
+        <small>无顶部大开口 · 经多孔土壁进行 O₂ / CO₂ 交换</small>
+      </div>
+      <div class="card-body">
+        <svg viewBox="0 0 760 470" aria-label="Odontotermes obesus 蚁垅纵剖面图">
+          <defs>
+            <linearGradient id="soilG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#35271d"/>
+              <stop offset="100%" stop-color="#19130f"/>
+            </linearGradient>
+            <linearGradient id="moundG" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#7c5b41"/>
+              <stop offset="50%" stop-color="#583f2c"/>
+              <stop offset="100%" stop-color="#7a593f"/>
+            </linearGradient>
+            <filter id="glowF" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="11"/>
+            </filter>
+          </defs>
+
+          <!-- 地面与地下 -->
+          <rect x="0" y="346" width="760" height="124" fill="url(#soilG)"/>
+          <line x1="0" y1="346" x2="760" y2="346" stroke="rgba(242,236,222,0.22)" stroke-width="1.5"/>
+
+          <!-- 封闭式蚁垅外轮廓（顶部封闭，无敞开大排气口） -->
+          <path d="M 228 346
+                   C 256 296, 286 238, 304 172
+                   C 316 126, 332 82, 348 56
+                   C 356 44, 376 44, 384 56
+                   C 400 82, 416 126, 428 172
+                   C 446 238, 476 296, 504 346 Z"
+                fill="url(#moundG)" stroke="rgba(242,236,222,0.25)" stroke-width="1.8"/>
+
+          <!-- 多孔外墙热状态光晕 -->
+          <path id="warmL" d="M 294 316 C 312 248, 326 184, 344 102" stroke="#eb9338" stroke-width="26" fill="none" opacity="0.26" filter="url(#glowF)"/>
+          <path id="warmR" d="M 438 316 C 420 248, 406 184, 388 102" stroke="#eb9338" stroke-width="26" fill="none" opacity="0.26" filter="url(#glowF)"/>
+          <path id="coolL" d="M 294 316 C 312 248, 326 184, 344 102" stroke="#58b4e3" stroke-width="26" fill="none" opacity="0" filter="url(#glowF)"/>
+          <path id="coolR" d="M 438 316 C 420 248, 406 184, 388 102" stroke="#58b4e3" stroke-width="26" fill="none" opacity="0" filter="url(#glowF)"/>
+
+          <!-- 中央粗大主烟道（热容大、远离外表面） -->
+          <path d="M 346 355 L 346 112 C 346 92, 386 92, 386 112 L 386 355 Z" fill="#251a13"/>
+          <!-- 左外侧薄壁褶状烟道（flute） -->
+          <path d="M 278 346 C 296 276, 310 202, 328 118 C 331 104, 343 105, 341 120 C 325 204, 311 278, 294 346 Z" fill="#211711"/>
+          <!-- 右外侧薄壁褶状烟道（flute） -->
+          <path d="M 454 346 C 436 276, 422 202, 404 118 C 401 104, 389 105, 391 120 C 407 204, 421 278, 438 346 Z" fill="#211711"/>
+          <!-- 顶部内部连通拱（封闭在土壳之内） -->
+          <path d="M 332 114 C 345 92, 387 92, 400 114" fill="none" stroke="#211711" stroke-width="18" stroke-linecap="round"/>
+
+          <!-- 地下巢腔（fungus garden / nest） -->
+          <ellipse cx="366" cy="404" rx="116" ry="44" fill="#1e1510" stroke="rgba(242,236,222,0.18)" stroke-width="1.5"/>
+          <path d="M 286 346 L 286 378 C 286 386, 298 391, 312 390" fill="none" stroke="#1e1510" stroke-width="18" stroke-linecap="round"/>
+          <path d="M 446 346 L 446 378 C 446 386, 434 391, 420 390" fill="none" stroke="#1e1510" stroke-width="18" stroke-linecap="round"/>
+          <!-- 菌圃示意 -->
+          <g fill="#738d5c" opacity="0.85">
+            <ellipse cx="326" cy="414" rx="28" ry="12"/>
+            <ellipse cx="368" cy="418" rx="34" ry="14"/>
+            <ellipse cx="408" cy="413" rx="26" ry="11"/>
+          </g>
+
+          <!-- 封闭对流环路（外烟道 vs 中央主烟道） -->
+          <path id="fLeft" class="flow" stroke="#eb9338" stroke-width="4.2"
+                d="M 294 378 C 286 356, 286 326, 292 296 C 304 238, 318 176, 333 114 C 337 98, 353 96, 360 108"/>
+          <path id="fRight" class="flow" stroke="#eb9338" stroke-width="4.2"
+                d="M 438 378 C 446 356, 446 326, 440 296 C 428 238, 414 176, 399 114 C 395 98, 379 96, 372 108"/>
+          <path id="fCenter" class="flow" stroke="#58b4e3" stroke-width="5.6"
+                d="M 366 108 L 366 378"/>
+          <path id="fNestL" class="flow" stroke="#58b4e3" stroke-width="3.2"
+                d="M 360 384 C 338 394, 316 394, 298 384"/>
+          <path id="fNestR" class="flow" stroke="#58b4e3" stroke-width="3.2"
+                d="M 372 384 C 394 394, 416 394, 434 384"/>
+
+          <!-- 多孔土壁的微弱扩散交换（CO2 ⇄ O2） -->
+          <g opacity="0.85">
+            <path class="pore-flow" stroke="#8ab889" stroke-width="2" d="M 294 218 L 246 210"/>
+            <path class="pore-flow" stroke="#8ab889" stroke-width="2" d="M 248 232 L 296 238"/>
+            <path class="pore-flow" stroke="#8ab889" stroke-width="2" d="M 438 218 L 486 210"/>
+            <path class="pore-flow" stroke="#8ab889" stroke-width="2" d="M 484 232 L 436 238"/>
+            <text x="238" y="212" text-anchor="end" class="svg-sub" fill="#9bc79a">CO₂ 扩散排出</text>
+            <text x="238" y="236" text-anchor="end" class="svg-sub" fill="#9bc79a">O₂ 渗入</text>
+            <text x="494" y="212" class="svg-sub" fill="#9bc79a">CO₂ 扩散排出</text>
+            <text x="494" y="236" class="svg-sub" fill="#9bc79a">O₂ 渗入</text>
+          </g>
+
+          <!-- 剖面位置虚线（对应右侧 B 横截面） -->
+          <line x1="250" y1="264" x2="482" y2="264" stroke="rgba(242,236,222,0.45)" stroke-width="1" stroke-dasharray="5 5"/>
+          <text x="242" y="268" text-anchor="end" class="svg-sub">B–B'</text>
+
+          <!-- 旧观念对比覆盖层 -->
+          <g id="mythLayer" style="opacity:0; transition:opacity 0.3s ease; pointer-events:none">
+            <rect x="210" y="138" width="312" height="86" rx="10" fill="rgba(24,16,14,0.94)" stroke="#d65c4c" stroke-width="1.8"/>
+            <text x="366" y="172" text-anchor="middle" fill="#f2bfb7" font-size="16" font-weight="700">旧观念：代谢热虹吸“空调”</text>
+            <text x="366" y="198" text-anchor="middle" fill="#c7aba6" font-size="12">误认为靠巢内恒热持续排热、主动控温</text>
+            <line x1="234" y1="208" x2="498" y2="150" stroke="#e26656" stroke-width="4" stroke-linecap="round"/>
+          </g>
+
+          <!-- 结构引线标注 -->
+          <line x1="286" y1="168" x2="196" y2="156" stroke="rgba(242,236,222,0.35)" stroke-width="1"/>
+          <text x="188" y="152" text-anchor="end" class="svg-label">外围薄壁烟道 (Flutes)</text>
+          <text x="188" y="170" text-anchor="end" class="svg-sub" id="lblFlute">热容小 · 升温快</text>
+
+          <line x1="366" y1="168" x2="538" y2="150" stroke="rgba(242,236,222,0.35)" stroke-width="1"/>
+          <text x="546" y="146" class="svg-label">中央主烟道 (Chimney)</text>
+          <text x="546" y="164" class="svg-sub" id="lblChimney">热容大 · 温度滞后</text>
+
+          <line x1="366" y1="62" x2="538" y2="62" stroke="rgba(242,236,222,0.28)" stroke-width="1"/>
+          <text x="546" y="66" class="svg-sub">顶部封闭多孔土壳（无大通气孔）</text>
+
+          <text x="366" y="452" text-anchor="middle" class="svg-sub">地下巢腔：白天实测 CO₂ 可达 ~6%，主烟道内 &lt;1%（论文实测背景）</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 右：横截面 + 当前状态参数 -->
+    <div class="right-col">
+      <section class="card">
+        <div class="card-head">
+          <span>B. 水平横截面（B–B'）</span>
+          <small>径向放射状薄壁褶皱</small>
+        </div>
+        <div class="card-body">
+          <svg viewBox="0 0 320 220" aria-label="蚁垅水平横截面示意">
+            <!-- 多孔土壁星形褶皱轮廓（展示高比表面积） -->
+            <path id="crossOuter"
+                  d="M 160 22 L 176 58 L 214 38 L 208 78 L 248 84 L 222 114 L 252 146 L 212 152 L 218 190 L 180 170 L 160 202 L 140 170 L 102 190 L 108 152 L 68 146 L 98 114 L 72 84 L 112 78 L 106 38 L 144 58 Z"
+                  fill="#684c35" stroke="rgba(242,236,222,0.26)" stroke-width="1.5"/>
+            <!-- 外围薄壁烟道孔 -->
+            <g id="crossFlutes" fill="#eb9338" opacity="0.88">
+              <circle cx="160" cy="48" r="7"/>
+              <circle cx="202" cy="64" r="6.5"/>
+              <circle cx="225" cy="96" r="6.5"/>
+              <circle cx="224" cy="138" r="6.5"/>
+              <circle cx="198" cy="167" r="6.5"/>
+              <circle cx="160" cy="179" r="7"/>
+              <circle cx="122" cy="167" r="6.5"/>
+              <circle cx="96" cy="138" r="6.5"/>
+              <circle cx="95" cy="96" r="6.5"/>
+              <circle cx="118" cy="64" r="6.5"/>
+            </g>
+            <!-- 中央主烟道 -->
+            <circle id="crossCore" cx="160" cy="112" r="24" fill="#58b4e3" opacity="0.88" stroke="#1b140f" stroke-width="4"/>
+            <text x="160" y="116" text-anchor="middle" fill="#101311" font-size="10.5" font-weight="700">主烟道</text>
+            <text x="160" y="214" text-anchor="middle" class="svg-sub">橙色 = 较暖/上行 ｜ 蓝色 = 较凉/下行</text>
+          </svg>
+        </div>
+      </section>
+
+      <section class="card metrics">
+        <div class="phase-tag day" id="phaseTag"><span class="dot"></span><span id="phaseTitle">白天相位 · ΔT &gt; 0</span></div>
+        <p id="phaseBody">外围褶状烟道贴近表面、热容小，白天受环境升温影响远快于中央核心，形成 <b>T<sub>flute</sub> &gt; T<sub>chimney</sub></b>，驱动“外升内降”的封闭对流。</p>
+        <div class="kv-grid">
+          <div class="kv">
+            <div class="k">温差 ΔT = T<sub>flute</sub> − T<sub>chimney</sub></div>
+            <div class="v" id="valDT" style="color:var(--warm)">正（外暖）</div>
+          </div>
+          <div class="kv">
+            <div class="k">中央主烟道气流方向</div>
+            <div class="v" id="valV" style="color:var(--cool)">↓ 向下（cm/s 量级）</div>
+          </div>
+        </div>
+        <div class="note-line">※ 图中曲线为依据论文机制绘制的<b>相位示意曲线</b>（非逐点原始测定值），气体实测背景引自 King et al., 2015 (PMC4577200)。</div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="chart-card">
+      <div class="chart-head">
+        <strong>昼夜周期相位关系（示意）</strong>
+        <span><b style="color:var(--warm)">━ ΔT = T<sub>flute</sub> − T<sub>chimney</sub></b> &nbsp;｜&nbsp; <b style="color:var(--cool)">┄ 中央主烟道流速 v（向上为正）</b></span>
+      </div>
+      <div style="height:68px">
+        <svg viewBox="0 0 860 80" preserveAspectRatio="none" aria-label="昼夜温差与流速相位示意图">
+          <!-- 零基线 -->
+          <line x1="40" y1="40" x2="840" y2="40" stroke="rgba(242,236,222,0.22)" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="70" stroke="rgba(242,236,222,0.08)" stroke-width="1"/>
+          <line x1="440" y1="10" x2="440" y2="70" stroke="rgba(242,236,222,0.08)" stroke-width="1"/>
+          <line x1="640" y1="10" x2="640" y2="70" stroke="rgba(242,236,222,0.08)" stroke-width="1"/>
+          <!-- 曲线由 JS 绘制 -->
+          <path id="curveDT" fill="none" stroke="#eb9338" stroke-width="2.4"/>
+          <path id="curveV" fill="none" stroke="#58b4e3" stroke-width="2.2" stroke-dasharray="6 4"/>
+          <!-- 游标线 -->
+          <line id="cursorLine" x1="40" y1="6" x2="40" y2="72" stroke="#f0ebe0" stroke-width="1.5"/>
+          <circle id="dotDT" cx="40" cy="40" r="4.2" fill="#eb9338"/>
+          <circle id="dotV" cx="40" cy="40" r="4" fill="#58b4e3"/>
+          <!-- 坐标标签 -->
+          <text x="40" y="78" class="axis-label">00:00</text>
+          <text x="226" y="78" class="axis-label">06:00</text>
+          <text x="426" y="78" class="axis-label">12:00</text>
+          <text x="626" y="78" class="axis-label">18:00</text>
+          <text x="808" y="78" class="axis-label">24:00</text>
+          <text x="34" y="16" text-anchor="end" class="axis-label">+</text>
+          <text x="34" y="43" text-anchor="end" class="axis-label">0</text>
+          <text x="34" y="68" text-anchor="end" class="axis-label">−</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="controls" id="controls">
+      <div class="btn-row">
+        <button id="btnAuto" class="active-warm">自动 24h 循环</button>
+        <button id="btnDay">定格白天</button>
+        <button id="btnNight">定格夜晚</button>
+      </div>
+      <div class="btn-row">
+        <button id="btnMyth">旧观念对比</button>
+        <button id="btnHide">隐藏按钮（H）</button>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  const curveDT = document.getElementById('curveDT');
+  const curveV = document.getElementById('curveV');
+  const cursorLine = document.getElementById('cursorLine');
+  const dotDT = document.getElementById('dotDT');
+  const dotV = document.getElementById('dotV');
+
+  const warmL = document.getElementById('warmL');
+  const warmR = document.getElementById('warmR');
+  const coolL = document.getElementById('coolL');
+  const coolR = document.getElementById('coolR');
+  const fLeft = document.getElementById('fLeft');
+  const fRight = document.getElementById('fRight');
+  const fCenter = document.getElementById('fCenter');
+  const fNestL = document.getElementById('fNestL');
+  const fNestR = document.getElementById('fNestR');
+  const crossFlutes = document.getElementById('crossFlutes');
+  const crossCore = document.getElementById('crossCore');
+  const mythLayer = document.getElementById('mythLayer');
+  const lblFlute = document.getElementById('lblFlute');
+  const lblChimney = document.getElementById('lblChimney');
+  const phaseTag = document.getElementById('phaseTag');
+  const phaseTitle = document.getElementById('phaseTitle');
+  const phaseBody = document.getElementById('phaseBody');
+  const valDT = document.getElementById('valDT');
+  const valV = document.getElementById('valV');
+  const controls = document.getElementById('controls');
+
+  const btnAuto = document.getElementById('btnAuto');
+  const btnDay = document.getElementById('btnDay');
+  const btnNight = document.getElementById('btnNight');
+  const btnMyth = document.getElementById('btnMyth');
+  const btnHide = document.getElementById('btnHide');
+
+  // 归一化相位函数：0..1 对应 00:00..24:00
+  // 白天（~07:00–18:00）外围薄壁更暖 => ΔT = T_flute - T_chimney > 0，中央主烟道气流向下 (v < 0)
+  function deltaT(u) {
+    return -Math.cos(2 * Math.PI * (u - 0.04)); // 约 13:00 达正峰，01:00 达负峰
+  }
+  function velCenter(u) {
+    return -deltaT(u); // 理想相位关系：外暖时中央向下(负)，外冷时中央向上(正)
+  }
+
+  // 绘制两条示意曲线
+  let dTPath = '', vPath = '';
+  for (let i = 0; i <= 160; i++) {
+    const u = i / 160;
+    const x = 40 + u * 800;
+    const yDT = 40 - deltaT(u) * 26;
+    const yV = 40 - velCenter(u) * 22;
+    dTPath += (i === 0 ? 'M' : 'L') + x.toFixed(1) + ' ' + yDT.toFixed(1) + ' ';
+    vPath += (i === 0 ? 'M' : 'L') + x.toFixed(1) + ' ' + yV.toFixed(1) + ' ';
+  }
+  curveDT.setAttribute('d', dTPath);
+  curveV.setAttribute('d', vPath);
+
+  let mode = 'auto';
+  let t0 = performance.now();
+  const CYCLE_MS = 14000;
+
+  function setBtns() {
+    btnAuto.className = mode === 'auto' ? 'active-warm' : '';
+    btnDay.className = mode === 'day' ? 'active-warm' : '';
+    btnNight.className = mode === 'night' ? 'active-cool' : '';
+    btnMyth.className = mode === 'myth' ? 'active-myth' : '';
+  }
+
+  function renderAt(u, isMyth = false) {
+    const dt = deltaT(u);
+    const v = velCenter(u);
+    const isDay = dt >= 0;
+
+    // 游标与点
+    const x = 40 + u * 800;
+    cursorLine.setAttribute('x1', x.toFixed(1));
+    cursorLine.setAttribute('x2', x.toFixed(1));
+    dotDT.setAttribute('cx', x.toFixed(1));
+    dotDT.setAttribute('cy', (40 - dt * 26).toFixed(1));
+    dotV.setAttribute('cx', x.toFixed(1));
+    dotV.setAttribute('cy', (40 - v * 22).toFixed(1));
+
+    // 光晕强度随 |ΔT| 变化
+    const mag = Math.min(1, Math.abs(dt));
+    warmL.setAttribute('opacity', isDay ? (0.08 + mag * 0.24).toFixed(2) : '0');
+    warmR.setAttribute('opacity', isDay ? (0.08 + mag * 0.24).toFixed(2) : '0');
+    coolL.setAttribute('opacity', !isDay ? (0.08 + mag * 0.24).toFixed(2) : '0');
+    coolR.setAttribute('opacity', !isDay ? (0.08 + mag * 0.24).toFixed(2) : '0');
+
+    // 气流颜色与方向
+    const outerCol = isDay ? '#eb9338' : '#58b4e3';
+    const coreCol = isDay ? '#58b4e3' : '#eb9338';
+    const dur = (2.6 - mag * 1.45).toFixed(2) + 's';
+
+    [fLeft, fRight].forEach(el => {
+      el.setAttribute('stroke', outerCol);
+      el.classList.toggle('flow-rev', !isDay);
+      el.style.animationDuration = dur;
+    });
+    [fCenter, fNestL, fNestR].forEach(el => {
+      el.setAttribute('stroke', coreCol);
+      el.classList.toggle('flow-rev', !isDay);
+      el.style.animationDuration = dur;
+    });
+
+    crossFlutes.setAttribute('fill', outerCol);
+    crossCore.setAttribute('fill', coreCol);
+
+    mythLayer.style.opacity = isMyth ? '1' : '0';
+
+    if (isMyth) {
+      phaseTag.className = 'phase-tag myth';
+      phaseTitle.textContent = '旧观念对比 · 热虹吸模型';
+      phaseBody.innerHTML = '传统模型把蚁垅视作靠巢内代谢热持续散热的“天然空调”。实测证明真正驱动周期性对流换气的是<b>昼夜环境温差</b>与<b>热容差异</b>。';
+    } else if (isDay) {
+      phaseTag.className = 'phase-tag day';
+      phaseTitle.textContent = '白天相位 · ΔT > 0（外暖内凉）';
+      phaseBody.innerHTML = '外围薄壁褶状烟道热容小、升温快（<b>T<sub>flute</sub> &gt; T<sub>chimney</sub></b>），推动空气<b>沿外烟道上升、经中央主烟道下沉</b>入地下巢腔。';
+      lblFlute.textContent = '升温快 · 较暖（上行）';
+      lblChimney.textContent = '热容大 · 较凉（下行）';
+      valDT.textContent = '正（外围较暖）';
+      valDT.style.color = 'var(--warm)';
+      valV.textContent = '↓ 向下（cm/s 量级）';
+      valV.style.color = 'var(--cool)';
+    } else {
+      phaseTag.className = 'phase-tag night';
+      phaseTitle.textContent = '夜晚相位 · ΔT < 0（外冷内暖）';
+      phaseBody.innerHTML = '外围薄壁烟道散热快、先变冷（<b>T<sub>flute</sub> &lt; T<sub>chimney</sub></b>），温度梯度反转，<b>空气沿外侧下沉、经中央主烟道上升</b>，循环冲刷巢内气体。';
+      lblFlute.textContent = '散热快 · 较冷（下行）';
+      lblChimney.textContent = '热容大 · 较暖（上行）';
+      valDT.textContent = '负（外围较冷）';
+      valDT.style.color = 'var(--cool)';
+      valV.textContent = '↑ 向上（cm/s 量级）';
+      valV.style.color = 'var(--warm)';
+    }
+  }
+
+  function loop(now) {
+    if (mode === 'auto') {
+      const u = ((now - t0) % CYCLE_MS) / CYCLE_MS;
+      renderAt(u, false);
+    } else if (mode === 'day') {
+      renderAt(0.54, false);
+    } else if (mode === 'night') {
+      renderAt(0.04, false);
+    } else if (mode === 'myth') {
+      renderAt(0.54, true);
+    }
+    requestAnimationFrame(loop);
+  }
+
+  btnAuto.onclick = () => { mode = 'auto'; t0 = performance.now(); setBtns(); };
+  btnDay.onclick = () => { mode = 'day'; setBtns(); };
+  btnNight.onclick = () => { mode = 'night'; setBtns(); };
+  btnMyth.onclick = () => { mode = 'myth'; setBtns(); };
+  btnHide.onclick = () => controls.classList.add('hidden');
+  window.addEventListener('keydown', e => {
+    if (e.key === 'h' || e.key === 'H') controls.classList.toggle('hidden');
+  });
+
+  setBtns();
+  requestAnimationFrame(loop);
+</script>
+</body>
+</html>

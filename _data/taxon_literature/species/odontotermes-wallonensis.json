@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "蚁丘与取食活立木",
@@ -83,6 +83,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "植物精油的杀虫与拒食活性（据摘要）",
+   "heading_en": "Insecticidal and antifeedant activity of plant essential oils (from abstract)",
+   "heading_es": "Actividad insecticida y antialimentaria de aceites esenciales vegetales (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Vasanthi 等（2018）研究，评估了蓝桉、柠檬草、香茅、丁香与罗勒 5 种植物精油在 0.1% 浓度下对瓦隆土白蚁（<i>Odontotermes wallonensis</i>）的毒力与拒食作用。罗勒油、蓝桉油和柠檬草油分别造成该白蚁 89%、88.66% 和 81.33% 的死亡率；5 种精油均具拒食活性，对应取食量分别为丁香油 0.32 g、柠檬草油 0.43 g、蓝桉油 0.52 g、香茅油 0.56 g 和罗勒油 0.67 g。",
+     "text_en": "According to the abstract of Vasanthi et al. (2018), five plant essential oils—eucalyptus (<i>Eucalyptus globules</i>), lemongrass (<i>Cymbopogon citratus</i>), citronella (<i>Cymbopogon nardus</i>), clove (<i>Syzygium aromaticum</i>), and basil (<i>Occimum basilicum</i>)—were evaluated at 0.1% against <i>Odontotermes wallonensis</i>. Basil, eucalyptus, and lemongrass oils caused 89%, 88.66%, and 81.33% mortality, respectively; all five oils displayed antifeedant activity, with corresponding values reported as clove (0.32 g), lemongrass (0.43 g), eucalyptus (0.52 g), citronella (0.56 g), and basil (0.67 g).",
+     "text_es": "Según el resumen de Vasanthi et al. (2018), se evaluó el potencial bioplaguicida al 0.1% de cinco aceites esenciales vegetales —eucalipto (<i>Eucalyptus globules</i>), hierba limón (<i>Cymbopogon citratus</i>), citronela (<i>Cymbopogon nardus</i>), clavo (<i>Syzygium aromaticum</i>) y albahaca (<i>Occimum basilicum</i>)— frente a <i>Odontotermes wallonensis</i>. Los aceites de albahaca, eucalipto y hierba limón causaron mortalidades del 89%, 88.66% y 81.33%, respectivamente, y los cinco mostraron actividad antialimentaria (clavo 0.32 g, hierba limón 0.43 g, eucalipto 0.52 g, citronela 0.56 g y albahaca 0.67 g).",
+     "src": [
+      "S1314"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -109,6 +124,11 @@
    "id": "S0739",
    "citation": "Rathore, N. S. & Tak, N. 2004. Insecta: Isoptera (Termites). In: State Fauna Series 8: Fauna of Gujarat (Part-2): 41–87. Zoological Survey of India, Kolkata.",
    "url": "https://archive.org/details/dli.zoological.sfs.043"
+  },
+  {
+   "id": "S1314",
+   "citation": "Vasanthi, E., Nelson, S. & Muthukrishnan, N. 2018. Biopesticidal value of plant essential oils on subterranean termite (Odontotermes wallonensis). Current Advances in Agricultural Sciences.",
+   "url": "https://doi.org/10.5958/2394-4471.2018.00026.6"
   }
  ],
  "originals": [

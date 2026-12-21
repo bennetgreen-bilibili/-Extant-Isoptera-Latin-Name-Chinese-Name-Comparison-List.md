@@ -1,0 +1,40 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "属的建立与诊断特征",
+   "heading_en": "Establishment and diagnostic characters",
+   "heading_es": "Establecimiento y caracteres diagnósticos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ferreira 等（2025）研究，三棒白蚁属（<i>Triclavitermes</i>）及卡托莱三棒白蚁（<i>Triclavitermes catoleensis</i>）作为白蚁科（Termitidae）尖白蚁亚科（Apicotermitinae）的无兵蚁新属新种描述于巴西东北部卡廷加干林（Caatinga）。结合工蚁外部形态、肠道形态及线粒体分子标记（COI、COII 与 16S），该属的主要鉴别特征为肠瓣座呈环状排列，且肠瓣结构具 3 枚大小不等的骨化半球形板（中央 1 枚较大），其上均具刺。系统发育分析（BI 与 ML）提示卡托莱三棒白蚁（<i>Triclavitermes catoleensis</i>）与隐形隐藏白蚁（<i>Dissimulitermes invisibilis</i>）及博特罗拉斯特白蚁（<i>Rustitermes boteroi</i>）亲缘关系较近；目前分布仅限于卡廷加生态系统，但可能亦见于南美干旱对角线上的塞拉多（Cerrado）和查科（Chaco）地区。",
+     "text_en": "According to the abstract of Ferreira et al. (2025), <i>Triclavitermes</i> and <i>Triclavitermes catoleensis</i> were described as a new soldierless genus and species of Apicotermitinae (Termitidae) from the Caatinga dry forest of northeastern Brazil. Integrating worker external morphology, gut morphology, and molecular markers (COI, COII, and 16S), the genus is diagnosed by a ring-shaped arrangement of the enteric valve seating and an enteric valve armature bearing three sclerotized hemispherical plates of unequal size (the central plate largest), all armed with spines. Phylogenetic analyses (BI and ML) suggest relationships with <i>Dissimulitermes invisibilis</i> and <i>Rustitermes boteroi</i>; known distribution is currently restricted to the Caatinga, though the species may also occur elsewhere along South America's dry diagonal (Cerrado and Chaco).",
+     "text_es": "Según el resumen de Ferreira et al. (2025), <i>Triclavitermes</i> y <i>Triclavitermes catoleensis</i> se describieron como un nuevo género y especie sin soldados de Apicotermitinae (Termitidae) del bosque seco de la Caatinga, noreste de Brasil. A partir de la morfología externa e intestinal de los obreros y marcadores moleculares (COI, COII y 16S), los rasgos diagnósticos incluyen la disposición anular del asiento de la válvula entérica y una armadura valvular con tres placas hemisféricas esclerotizadas de distinto tamaño (la central mayor), todas provistas de espinas. Los análisis filogenéticos (BI y ML) relacionan a <i>Triclavitermes catoleensis</i> con <i>Dissimulitermes invisibilis</i> y <i>Rustitermes boteroi</i>; su distribución conocida se restringe a la Caatinga, aunque podría extenderse al Cerrado y al Chaco.",
+     "src": [
+      "S0071"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Vasconcellos 等（2026）研究，在巴西帕拉伊巴州（Paraíba）白蚁名录综述中共记录 89 种（约占巴西已知种数的 25%），隶属 41 属 4 科，其中卡托莱三棒白蚁（<i>Triclavitermes catoleensis</i>）被明确列为 2025 年新描述的物种。",
+     "text_en": "According to the abstract of Vasconcellos et al. (2026), a regional synthesis of termites in Paraíba state, Brazil, recorded 89 species (about 25% of those known from Brazil) in 41 genera and four families, explicitly citing <i>Triclavitermes catoleensis</i> as a species described in 2025.",
+     "text_es": "Según el resumen de Vasconcellos et al. (2026), la síntesis de las termitas del estado de Paraíba, Brasil, registró 89 especies (alrededor del 25 % de las conocidas en Brasil) en 41 géneros y cuatro familias, citando explícitamente a <i>Triclavitermes catoleensis</i> como especie descrita en 2025.",
+     "src": [
+      "S0933"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0071",
+   "citation": "Ferreira, R. R., Carvalho, A., Lucena, E. F. de, Chaves, R. E. C. R. de F., & Vasconcellos, A. 2025. Triclavitermes catoleensis (Termitidae: Apicotermitinae), a new soldierless termite genus and species from the Caatinga dry forest, northeastern Brazil. Zootaxa 5706(3).",
+   "url": "https://doi.org/10.11646/zootaxa.5706.3.4"
+  },
+  {
+   "id": "S0933",
+   "citation": "Vasconcellos, A., Ernesto, M. V., Moura, F. M. da S., Lucena, E. F. de, Rocha, M. M. da, & Chaves, R. E. C. R. de F. 2026. Cupins do Estado da Paraíba. Editora Científica Digital eBooks.",
+   "url": "https://downloads.editoracientifica.com.br/articles/261223520.pdf"
+  }
+ ]
+}

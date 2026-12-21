@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "乳白蚁属旧名 Coptotermes vastator 的异名化",
@@ -123,6 +123,339 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "人工林木桩诱饵与林龄分布",
+   "heading_en": "Bait-stake capture and stand-age distribution in Sumatra",
+   "heading_es": "Captura en estacas cebo y distribución por edad de rodal en Sumatra",
+   "paragraphs": [
+    {
+     "text": "根据 Haneda 等（2017）研究，在印尼廖内省 Bengkalis 县的厚荚相思（<i>Acacia crassicarpa</i>）人工林中，格斯特乳白蚁（<i>Coptotermes gestroi</i>）于 1 至 3 年生各林龄样地内均稳定检出，累计采获 130 头（位居 5 种地下白蚁第 2），且同时出现于树干、伐桩、枯落物及地下松木诱饵桩。文中沿用旧分类将其归入广义鼻白蚁科（Rhinotermitidae），按 2024 年分类修订现置于异白蚁科（Heterotermitidae）。",
+     "text_en": "According to Haneda et al. (2017), in an <i>Acacia crassicarpa</i> plantation in Bengkalis District, Riau Province, Indonesia, <i>Coptotermes gestroi</i> occurred consistently across 1-, 2-, and 3-year-old stands with 130 individuals collected (second most abundant of the five subterranean termite species), infesting standing trees, stumps, litter, and subsurface pine bait stakes. The paper followed the older placement in Rhinotermitidae sensu lato; following the 2024 revision, this site places the genus in Heterotermitidae.",
+     "text_es": "Según Haneda et al. (2017), en una plantación de <i>Acacia crassicarpa</i> en el distrito de Bengkalis, provincia de Riau, Indonesia, <i>Coptotermes gestroi</i> estuvo presente de forma constante en rodales de 1, 2 y 3 años con 130 individuos recolectados (la segunda especie más abundante entre las cinco registradas), afectando troncos vivos, tocones, hojarasca y estacas cebo de pino. El artículo seguía la clasificación antigua en Rhinotermitidae sensu lato; tras la revisión de 2024, este sitio la sitúa en Heterotermitidae.",
+     "src": [
+      "S0291"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "与台湾乳白蚁的同域分飞与杂交潜力",
+   "heading_en": "Sympatric flights and hybridization potential with Coptotermes formosanus",
+   "heading_es": "Vuelos simpátricos y potencial de hibridación con Coptotermes formosanus",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Su 等（2017）研究，原属热带物种的格斯特乳白蚁（<i>Coptotermes gestroi</i>，原文置于广义鼻白蚁科，现按 2024 年拆分置于异白蚁科）近年向亚热带扩张，已至少在台湾、夏威夷与佛罗里达与台湾乳白蚁（<i>Coptotermes formosanus</i>）同域分布。自 2013 年起在佛罗里达南部观察到两物种同步分飞及种间尾随行为；室内配对产生的杂交初建巢群规模更大，野外杂交巢群及其温度耐受、耗木率与繁殖力尚在评估中。",
+     "text_en": "According to the abstract of Su et al. (2017), the tropical termite <i>Coptotermes gestroi</i> (placed in broad Rhinotermitidae in the original paper; now in Heterotermitidae following the 2024 split) has expanded into subtropical areas, becoming sympatric with <i>Coptotermes formosanus</i> in Taiwan, Hawaii, and Florida. Simultaneous flights and interspecies tandems have been observed in south Florida since 2013, and laboratory matings produced larger hybrid incipient colonies, prompting ongoing assessment of field hybridization risk.",
+     "text_es": "Según el resumen de Su et al. (2017), <i>Coptotermes gestroi</i> (situada entonces en Rhinotermitidae s.l.; actualmente en Heterotermitidae tras la división de 2024) se ha expandido a zonas subtropicales, volviéndose simpátrica con <i>Coptotermes formosanus</i> en Taiwán, Hawái y Florida. Desde 2013 se observan vuelos simultáneos y tándems interespecíficos en el sur de Florida, y los cruces de laboratorio generaron colonias incipientes híbridas de mayor tamaño.",
+     "src": [
+      "S1097"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "游离原核菌群宏基因组与建巢期断触角行为（据摘要）",
+   "heading_en": "Free-living gut prokaryote metagenome and antennal cropping (from abstract)",
+   "heading_es": "Metagenoma procariota intestinal y recorte antenal durante la fundación (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Do 等（2023）研究，对格斯特乳白蚁（<i>Coptotermes gestroi</i>）肠道游离原核生物 5.4 Gb 宏基因组（125,431 个预测基因）的功能注释显示，95,751 个细菌基因分属 35 个门（以高厚壁菌门/拟杆菌门比值为特征），古菌（533 个基因）中甲烷杆菌目占 61%；此外细菌携带 2,223 个抗生素合成基因及 18 种有毒芳香族化合物（含 4 种商业杀白蚁剂）降解基因。",
+     "text_en": "According to the abstract of Do et al. (2023), annotation of 125,431 genes from the 5.4 Gb metagenome of free-living gut prokaryotes in <i>Coptotermes gestroi</i> classified 95,751 bacterial genes into 35 phyla (high Firmicutes/Bacteroidetes ratio) and 533 archaeal genes (61% Methanobacteriales), alongside 2,223 antibiotic-biosynthesis genes and pathways degrading 18 toxic aromatic compounds including four commercial termiticides.",
+     "text_es": "Según el resumen de Do et al. (2023), la anotación de 125.431 genes del metagenoma de 5,4 Gb de procariotas intestinales libres de <i>Coptotermes gestroi</i> clasificó 95.751 genes bacterianos en 35 filos y 533 arqueanos (61% Methanobacteriales), junto con 2.223 genes de biosíntesis de antibióticos y vías de degradación de 18 compuestos aromáticos tóxicos, incluidos cuatro termiticidas comerciales.",
+     "src": [
+      "S1153"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Nalepa 等（2011）研究，比较 16 种澳大利亚白蚁及格斯特乳白蚁（<i>Coptotermes gestroi</i>）有翅成虫与脱翅繁殖蚁触角节数表明，建巢期的“触角修剪”（antennal cropping）广泛存在（16 种中 14 种显著减少，仅 2 种白蚁科 Termitidae 物种例外），且科间差异明显：木白蚁科（Kalotermitidae）去除节数最多（41.3%），白蚁科（Termitidae）最少（8.9%）。",
+     "text_en": "According to the abstract of Nalepa et al. (2011), comparing antennal segment counts in alates and dealates across 16 Australian species plus <i>Coptotermes gestroi</i> revealed widespread 'antennal cropping' during colony foundation in 14 of 16 species, with no sex difference but marked family-level variation: Kalotermitidae removed the most segments (41.3%) and Termitidae the fewest (8.9%).",
+     "text_es": "Según el resumen de Nalepa et al. (2011), al comparar el número de segmentos antenales entre alados y desalados en 16 especies australianas y <i>Coptotermes gestroi</i> se confirmó un extendido 'recorte antenal' durante la fundación colonial en 14 de 16 especies, sin diferencias entre sexos pero con marcada variación entre familias: Kalotermitidae eliminó más segmentos (41,3%) y Termitidae menos (8,9%).",
+     "src": [
+      "S1164"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "佛罗里达野外杂交与 F1 有翅成虫",
+   "heading_en": "Field hybridization and F1 hybrid alates in Florida",
+   "heading_es": "Hibridación en campo y alados F1 en Florida",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Chouvenc 等（2025）研究，在美国佛罗里达州，入侵物种格斯特乳白蚁（<i>Coptotermes gestroi</i>）与台湾乳白蚁（<i>Coptotermes formosanus</i>）有翅成虫的异种求偶已在野外建立了成熟的 F1 杂交巢群并产生 F1 杂交有翅成虫。实验室回交实验证实 F1 雌性有翅成虫可与任一亲本种雄虫建立存活的 F2 巢群；连同此前台湾地区的渐渗杂交报道，表明两物种在分布重叠区均可独立发生杂交。",
+     "text_en": "According to the abstract of Chouvenc et al. (2025), heterospecific courtship between invasive <i>Coptotermes gestroi</i> and <i>Coptotermes formosanus</i> in Florida has resulted in field-established F1 hybrid colonies that matured to produce F1 hybrid alates. Laboratory backcrosses confirmed that F1 hybrid female alates can establish viable F2 colonies with males of either parental species, demonstrating independent hybridization wherever the two species overlap (alongside earlier documentation in Taiwan).",
+     "text_es": "Según el resumen de Chouvenc et al. (2025), el cortejo heteroespecífico entre las especies invasoras <i>Coptotermes gestroi</i> y <i>Coptotermes formosanus</i> en Florida ha originado colonias híbridas F1 maduras en campo que producen alados F1. Los retrocruzamientos en laboratorio confirmaron que las hembras F1 pueden establecer colonias F2 viables con machos de cualquiera de las especies parentales.",
+     "src": [
+      "S1190"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "超氧化物歧化酶氧化裂解多糖促进纤维素降解（据摘要）",
+   "heading_en": "Oxidative polysaccharide cleavage by Cu/Zn SOD (from abstract)",
+   "heading_es": "Escisión oxidativa de polisacáridos mediante Cu/Zn SOD (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Franco Cairo 等（2022）研究，格斯特乳白蚁（<i>Coptotermes gestroi</i>）自身编码的铜/锌超氧化物歧化酶（CgSOD-1）在面对难降解木质纤维素时表达上调，并与主纤维素酶 CgEG-1-GH9 共定位于前肠和中肠腔内，通过产生活性氧氧化裂解多糖以显著增强糖苷水解酶的糖化效率。",
+     "text_en": "According to the abstract of Franco Cairo et al. (2022), a termite-encoded Cu/Zn superoxide dismutase (CgSOD-1) in <i>Coptotermes gestroi</i> is up-regulated on recalcitrant lignocellulose, co-localizes with the main cellulase CgEG-1-GH9 in the fore- and midgut lumen, and generates reactive oxygen species to oxidatively cleave polysaccharides and boost enzymatic saccharification.",
+     "text_es": "Según el resumen de Franco Cairo et al. (2022), la superóxido dismutasa Cu/Zn codificada por <i>Coptotermes gestroi</i> (CgSOD-1) se regula al alza frente a lignocelulosa recalcitrante, colocaliza con la celulasa principal CgEG-1-GH9 en el intestino anterior y medio y genera especies reactivas de oxígeno para potenciar la sacarificación.",
+     "src": [
+      "S1357"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁被几何形态与地下蚁道定向",
+   "heading_en": "Shelter tube geometry and subterranean tunnel orientation",
+   "heading_es": "Geometría de tubos de protección y orientación de túneles subterráneos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Lim 等（2026）研究，在开放竞技场及 3 种木材丰度（0、2、4 块木块）条件下测定 9 个不同规模格斯特乳白蚁（<i>Coptotermes gestroi</i>）巢群发现，木材丰度对蚁被几何参数和修建速度无显著影响，而巢群个体数量显著正影响蚁道总长度和分枝频率。",
+     "text_en": "According to the abstract of Lim et al. (2026), testing nine <i>Coptotermes gestroi</i> colonies of varying population sizes across three wood-abundance levels (0, 2, and 4 blocks) showed that wood abundance had no significant effect on shelter tube geometry or construction speed, whereas colony population size positively increased both tunnel length and branching frequency.",
+     "text_es": "Según el resumen de Lim et al. (2026), al evaluar nueve colonias de <i>Coptotermes gestroi</i> de distinto tamaño bajo tres niveles de abundancia de madera (0, 2 y 4 bloques), la madera no afectó significativamente la geometría ni la velocidad de construcción de los tubos de protección, mientras que el tamaño poblacional incrementó la longitud y la frecuencia de ramificación.",
+     "src": [
+      "S1322"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Su 等（2026）研究，室内大型竞技场中的格斯特乳白蚁（<i>Coptotermes gestroi</i>）可在 13.1 ± 3.2 天内拦截相距 3 m 的诱饵站（与台湾乳白蚁 <i>Coptotermes formosanus</i> 的 20.5 ± 3.5 天无显著差异），但修建更多较短的次级蚁道且网络分形复杂度较低；当蚁道接近诱饵至 17.8 ± 6.8 cm 时会明显转向诱饵，其短距探测感官机制尚待解析。",
+     "text_en": "According to the abstract of Su et al. (2026), laboratory colonies of <i>Coptotermes gestroi</i> intercepted baits placed 3 m apart in 13.1 ± 3.2 d (statistically comparable to <i>Coptotermes formosanus</i> at 20.5 ± 3.5 d) while building more numerous, shorter secondary tunnels with lower fractal complexity; tunnels turned toward baits when within 17.8 ± 6.8 cm by an as-yet unresolved short-range sensory cue.",
+     "text_es": "Según el resumen de Su et al. (2026), colonias de laboratorio de <i>Coptotermes gestroi</i> interceptaron cebos situados a 3 m en 13.1 ± 3.2 días (sin diferencia significativa frente a <i>Coptotermes formosanus</i> con 20.5 ± 3.5 días), construyendo túneles secundarios más cortos y numerosos de menor complejidad fractal; los túneles se desviaron hacia el cebo a 17.8 ± 6.8 cm mediante una señal sensorial aún desconocida.",
+     "src": [
+      "S1327"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "雄性生殖系统与储精囊糖蛋白分泌物",
+   "heading_en": "Male reproductive system and seminal vesicle glycoproteins",
+   "heading_es": "Sistema reproductor masculino y glucoproteínas en vesículas seminales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Laranjo 等（2019）研究，比较格斯特乳白蚁（<i>Coptotermes gestroi</i>，原文置于广义鼻白蚁科 Rhinotermitidae，现置于异白蚁科 Heterotermitidae）若虫、有翅成虫、幼态繁殖蚁和蚁王的雄性生殖系统发现，蚁王每侧精巢约含 7 叶，精子发生始于 3 龄若虫。其储精囊相互独立（远端具分泌功能、近端储精），囊腔分泌物呈强过碘酸—雪夫（PAS）阳性且蛋白质含量随雄虫老熟增加，为白蚁储精囊内首次记录糖蛋白分泌物。",
+     "text_en": "According to the abstract of Laranjo et al. (2019), comparison of the male reproductive system across nymphs, alates, neotenics, and kings of <i>Coptotermes gestroi</i> (placed under Rhinotermitidae in the title; now Heterotermitidae) showed that each king testis has about seven lobes and spermatogenesis starts in third-instar nymphs. The individualized seminal vesicles comprise a secretory distal portion and a sperm-storing proximal portion; their lumen contains strongly PAS-positive glycoproteinaceous secretions increasing with male age—the first such record in termites.",
+     "text_es": "Según el resumen de Laranjo et al. (2019), en machos de <i>Coptotermes gestroi</i> (citada bajo Rhinotermitidae en el título; hoy Heterotermitidae) cada testículo del rey posee unos siete lóbulos y la espermatogénesis comienza en ninfas de tercer estadio. Las vesículas seminales individualizadas presentan una secreción glucoproteica fuertemente PAS-positiva que aumenta con la edad, primer registro en termitas.",
+     "src": [
+      "S1368"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "消化组蛋白质组与糖苷水解酶谱",
+   "heading_en": "Digestome proteomics and glycoside hydrolase repertoire",
+   "heading_es": "Proteómica del digestoma y repertorio de glucósido hidrolasas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Franco Cairo 等（2011）研究，对格斯特乳白蚁（<i>Coptotermes gestroi</i>）整体粗提物与消化组（digestome）的蛋白质组学分析共鉴定出 55 种不同蛋白，归入 29 个 CAZy 家族，其中以纤维素降解酶占比最高。检出的完整植物多糖水解酶体系包括纤维素酶（GH1、GH3、GH5、GH7、GH9 及 CBM6）、半纤维素酶（GH2、GH10、GH11、GH16、GH43 及 CBM27）和果胶酶（GH28、GH29）。",
+     "text_en": "According to the abstract of Franco Cairo et al. (2011), global proteomics of the digestome of <i>Coptotermes gestroi</i> identified 55 distinct proteins across 29 CAZy families, dominated by cellulose-degrading enzymes. The repertoire comprised cellulases (GH1, GH3, GH5, GH7, GH9, CBM6), hemicellulases (GH2, GH10, GH11, GH16, GH43, CBM27), and pectinases (GH28, GH29).",
+     "text_es": "Según el resumen de Franco Cairo et al. (2011), el análisis proteómico del digestoma de <i>Coptotermes gestroi</i> identificó 55 proteínas en 29 familias CAZy, predominando las celulasas. El conjunto incluyó celulasas (GH1, GH3, GH5, GH7, GH9, CBM6), hemicelulasas (GH2, GH10, GH11, GH16, GH43, CBM27) y pectinasas (GH28, GH29).",
+     "src": [
+      "S1390"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "烟秆水热炭化生物油的杀白蚁活性（据摘要）",
+   "heading_en": "Termiticidal activity of tobacco stem bio-oil (from abstract)",
+   "heading_es": "Actividad termiticida del bioaceite de tallo de tabaco (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Romano 与 Acda（2024，预印本）研究，评估了菲律宾弗吉尼亚与本土品种烟草（<i>Nicotiana tabacum</i>，原摘要拼作 <i>Nicotinia tabacum</i>）茎秆水热炭化生物油对格斯特乳白蚁（<i>Coptotermes gestroi</i>，原文献按旧分类置于鼻白蚁科，2024 年移至异白蚁科 Heterotermitidae）的毒力。室内无选择与选择性取食试验显示，5% 浓度下两类生物油在暴露 3–5 天后即致高死亡率并抑制滤纸取食；0.5%–1% 浓度下死亡率显著下降但仍较高，在 0.1%–0.5% 浓度下本土烟草生物油毒力强于弗吉尼亚品种。所有测试浓度下该生物油均无驱避性；GC-MS 分析表明其主要成分为有机酸和芳香族化合物。",
+     "text_en": "According to the abstract of Romano and Acda (2024, preprint), bio-oils from hydrothermal carbonization of Virginia and Native Philippine tobacco (<i>Nicotiana tabacum</i>) stems were tested against <i>Coptotermes gestroi</i> (placed in Rhinotermitidae sensu lato in the preprint; transferred to Heterotermitidae in 2024). In no-choice and choice feeding bioassays, 5% bio-oil caused high mortality after 3–5 days and prevented feeding on treated filter paper; mortality decreased at 0.5%–1% but remained relatively high, with Native tobacco bio-oil appearing more potent at 0.1%–0.5%. The bio-oils were not repellent at any tested concentration, and GC-MS identified organic acids and aromatic compounds as the major constituents.",
+     "text_es": "Según el resumen de Romano y Acda (2024, prepublicación), se evaluaron bioaceites obtenidos por carbonización hidrotermal de tallos de tabaco Virginia y Nativo de Filipinas contra <i>Coptotermes gestroi</i> (situada en Rhinotermitidae sensu lato en el original; trasladada a Heterotermitidae en 2024). En ensayos sin elección y de elección, al 5% causaron alta mortalidad tras 3–5 días e impidieron el consumo del papel de filtro; entre 0.5% y 1% la mortalidad disminuyó pero siguió siendo relativamente alta, siendo el tabaco Nativo más potente entre 0.1% y 0.5%. No presentaron repelencia a ninguna concentración evaluada, y GC-MS identificó principalmente ácidos orgánicos y compuestos aromáticos.",
+     "src": [
+      "S1286"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "长距离觅食下诱饵与液剂对比",
+   "heading_en": "Bait versus non-repellent liquid termiticide over foraging distance",
+   "heading_es": "Comparación entre cebos y termiticidas líquidos no repelentes a larga distancia",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Chouvenc（2018）研究（当时将格斯特乳白蚁置于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移至异白蚁科 <i>Heterotermitidae</i>），在室内 12 m 觅食距离模拟实验中，氟虫腈液剂处理 2 周内虽杀死距处理点 1.5 m 内全部个体，但尸体堆积引发次生驱避并使巢群改道，12 周末种群规模与对照无差异；相比之下，氟啶虫酰脲诱饵处理前约 40 天活动无变化，随后逐步衰减并于第 95 天消灭全部格斯特乳白蚁（<i>Coptotermes gestroi</i>）巢群。",
+     "text_en": "According to the abstract of Chouvenc (2018), which placed <i>Coptotermes gestroi</i> in the broad <i>Rhinotermitidae</i> (transferred to <i>Heterotermitidae</i> in 2024), in 12-m laboratory foraging arenas fipronil killed termites within 1.5 m in 2 weeks, but accumulating cadavers caused secondary repellency and colonies shifted to alternative galleries with no population difference from controls at 12 weeks; conversely, noviflumuron-baited colonies showed unchanged foraging for about 40 days before declining to near-elimination at 12 weeks and complete elimination by day 95.",
+     "text_es": "Según el resumen de Chouvenc (2018), que situó a <i>Coptotermes gestroi</i> en <i>Rhinotermitidae</i> en sentido amplio (transferido a <i>Heterotermitidae</i> en 2024), en arenas de forrajeo de 12 m el fipronil mató a las termitas a menos de 1,5 m en 2 semanas, pero los cadáveres acumulados indujeron repelencia secundaria y las colonias mantuvieron su tamaño a las 12 semanas; en cambio, las colonias tratadas con cebo de noviflumurón mantuvieron su actividad unos 40 días y luego fueron eliminadas completamente al día 95.",
+     "src": [
+      "S1417"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "地上诱饵灭巢与氟虫腈“死亡区”效应",
+   "heading_en": "Above-ground baiting and fipronil death-zone dynamics",
+   "heading_es": "Cebado aéreo y dinámica de la zona de muerte con fipronil",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Su 等（2023）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移入异白蚁科 <i>Heterotermitidae</i>），在佛罗里达东南部设置的 83 个地下监测站均未拦截到格斯特乳白蚁（<i>Coptotermes gestroi</i>），但使用含 0.5% 氟幼脲的地上诱饵站在两次野外试验中成功灭巢，平均灭巢时间分别为 6.4 ± 3.8 周（<i>n</i> = 4）与 8.0 ± 2.1 周（<i>n</i> = 12）。",
+     "text_en": "According to the abstract of Su et al. (2023) (then placed in the broad <i>Rhinotermitidae</i> prior to its 2024 transfer to <i>Heterotermitidae</i>), none of 83 in-ground stations intercepted <i>Coptotermes gestroi</i> in southeastern Florida, yet above-ground stations with 0.5% noviflumuron eliminated colonies in 6.4 ± 3.8 wk (<i>n</i> = 4) and 8.0 ± 2.1 wk (<i>n</i> = 12) across two field trials.",
+     "text_es": "Según el resumen de Su et al. (2023) (ubicada entonces en <i>Rhinotermitidae</i> en sentido amplio antes de su traslado en 2024 a <i>Heterotermitidae</i>), ninguna de 83 estaciones subterráneas interceptó a <i>Coptotermes gestroi</i> en el sureste de Florida, pero las estaciones aéreas con noviflumurón al 0.5% eliminaron colonias en 6.4 ± 3.8 semanas (<i>n</i> = 4) y 8.0 ± 2.1 semanas (<i>n</i> = 12).",
+     "src": [
+      "S1452"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Chouvenc（2021）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移入异白蚁科 <i>Heterotermitidae</i>），在模拟 15 m 觅食距离且提供替代食源的室内试验中，暴露于氟酰脲（novaluron）商品诱饵的格斯特乳白蚁（<i>Coptotermes gestroi</i>）完整巢群（约 63,910 头工蚁）在 45 天内逐步停止取食木材，并在 91 天内彻底覆灭。",
+     "text_en": "According to the abstract of Chouvenc (2021) (then placed in the broad <i>Rhinotermitidae</i> prior to its 2024 transfer to <i>Heterotermitidae</i>), laboratory colonies of <i>Coptotermes gestroi</i> (~63,910 workers) exposed to a novaluron chitin synthesis inhibitor bait across a simulated 15-m foraging distance ceased feeding on wood within 45 days and were eliminated by day 91.",
+     "text_es": "Según el resumen de Chouvenc (2021) (ubicada entonces en <i>Rhinotermitidae</i> en sentido amplio antes de su traslado en 2024 a <i>Heterotermitidae</i>), colonias de laboratorio de <i>Coptotermes gestroi</i> (~63,910 obreras) expuestas a un cebo de novalurón a 15 m simulados dejaron de consumir madera en 45 días y quedaron eliminadas al día 91.",
+     "src": [
+      "S1453"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Chouvenc（2024）研究，在距中心巢 1.5 m、7.5 m 或 12.5 m 处施用氟虫腈处理土壤时，尸体堆积会迅速形成“死亡区”并引发次级驱避而阻断毒剂传递：7.5 m 和 12.5 m 处理在 40 天后稳定出约 2.56 m 的死亡区，200 天死亡率仅 1.5%；1.5 m 处理的死亡区约 1.1 m，死亡率仅 23.5%。",
+     "text_en": "According to the abstract of Chouvenc (2024), fipronil soil treatments placed 7.5 m or 12.5 m from central nests of <i>Coptotermes gestroi</i> stabilized a ~2.56-m cadaver-lined \"death zone\" after 40 days, causing only 1.5% colony mortality by day 200; treatments 1.5 m away created a ~1.1-m death zone and only 23.5% mortality, as rapid mortality negated further toxicant transfer.",
+     "text_es": "Según el resumen de Chouvenc (2024), los tratamientos del suelo con fipronil a 7.5 m o 12.5 m del nido central de <i>Coptotermes gestroi</i> estabilizaron una «zona de muerte» de ~2.56 m tras 40 días con solo 1.5% de mortalidad a los 200 días; a 1.5 m la zona fue de ~1.1 m con 23.5% de mortalidad.",
+     "src": [
+      "S1461"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Su 和 Mullins（2023）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移入异白蚁科 <i>Heterotermitidae</i>），对比地上诱饵站（3 个样点，灭巢 7.1–28.1 周，均值 17.4 ± 10.5 周）与实验性可注射填缝诱饵（7 个样点含 1 艘停泊帆船，灭巢 3.1–13.6 周，均值 8.4 ± 3.8 周）消灭格斯特乳白蚁（<i>Coptotermes gestroi</i>）野外巢群，二者灭巢时间无统计学差异。",
+     "text_en": "According to the abstract of Su and Mullins (2023) (then placed in the broad <i>Rhinotermitidae</i> prior to its 2024 transfer to <i>Heterotermitidae</i>), comparing above-ground bait stations (3 sites; 7.1–28.1 wk, mean 17.4 ± 10.5 wk) with experimental injectable caulk baits (7 sites including a docked sailboat; 3.1–13.6 wk, mean 8.4 ± 3.8 wk) against field colonies of <i>Coptotermes gestroi</i> showed equal efficacy with no statistically significant difference in elimination time.",
+     "text_es": "Según el resumen de Su y Mullins (2023) (ubicada entonces en <i>Rhinotermitidae</i> en sentido amplio antes de su traslado en 2024 a <i>Heterotermitidae</i>), la comparación entre estaciones aéreas (3 sitios; 7.1–28.1 semanas, media 17.4 ± 10.5) y cebos experimentales inyectables tipo masilla (7 sitios; 3.1–13.6 semanas, media 8.4 ± 3.8) contra colonias de <i>Coptotermes gestroi</i> mostró eficacia equivalente.",
+     "src": [
+      "S1464"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "农业废弃物纤维素作为诱饵基质的筛选（据摘要）",
+   "heading_en": "Agricultural waste cellulose as bait substrate (from abstract)",
+   "heading_es": "Celulosa de residuos agrícolas como sustrato de cebo (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Panthawong（2026）研究，在为期 28 天的取食偏好试验中，格斯特乳白蚁（<i>Coptotermes gestroi</i>）对玉米苞叶手工纸的消耗率最高（失重 44.09%），其次为榴莲壳纸（22.99%）和菠萝冠纸（19.12%），其中玉米苞叶纸与榴莲壳纸的消耗量与滤纸对照（36.66%）无显著差异。",
+     "text_en": "According to the abstract of Panthawong (2026), in 28-day feeding tests with <i>Coptotermes gestroi</i>, handmade corn-husk paper suffered the highest consumption (44.09% weight loss), followed by durian-peel (22.99%) and pineapple-crown paper (19.12%), with corn husk and durian peel not differing significantly from Whatman No. 1 filter paper (36.66%).",
+     "text_es": "Según el resumen de Panthawong (2026), en ensayos de 28 días con <i>Coptotermes gestroi</i>, el papel artesanal de hoja de maíz tuvo el mayor consumo (44,09% de pérdida de peso), seguido de cáscara de durián (22,99%) y corona de piña (19,12%), sin diferencias significativas de las dos primeras respecto al papel filtro control (36,66%).",
+     "src": [
+      "S1478"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "氯虫苯甲酰胺的毒力与水平传递效应",
+   "heading_en": "Toxicity and horizontal transfer of chlorantraniliprole",
+   "heading_es": "Toxicidad y transferencia horizontal de clorantraniliprol",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Neoh 等（2012）研究，在对比氯虫苯甲酰胺（chlorantraniliprole）与其他 5 种杀虫剂对格斯特乳白蚁（<i>Coptotermes gestroi</i>）的毒力与水平传递试验中，尽管其 24 h 点滴活性较低，但在 7 天与 14 天后达到半数致死所需的剂量更低；在沙土与砂黏土中暴露 14 天后，无论浓度高低，供体与受体死亡率均超过 90%。工蚁在 50 mg/kg 处理砂黏土中暴露 1 小时后即停止取食。",
+     "text_en": "According to the abstract of Neoh et al. (2012), although chlorantraniliprole showed lower 24 h topical activity than five other insecticides against <i>Coptotermes gestroi</i>, it required lower doses to cause 50% mortality at 7 and 14 days. By day 14, >90% of both donor and recipient termites died in sand and sandy clay regardless of concentration, and workers ceased feeding after 1 h exposure to 50 mg/kg treated sandy clay.",
+     "text_es": "Según el resumen de Neoh et al. (2012), aunque el clorantraniliprol tuvo menor actividad tópica a las 24 h frente a <i>Coptotermes gestroi</i>, requirió menores dosis para la mortalidad del 50% a los 7 y 14 días. A los 14 días murió >90% de donantes y receptores en arena y arcilla arenosa, y las obreras dejaron de alimentarse tras 1 h de exposición a 50 mg/kg.",
+     "src": [
+      "S1515"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "噻虫嗪的毒力与水平传递作用（据摘要）",
+   "heading_en": "Toxicity and horizontal transmission of thiamethoxam (from abstract)",
+   "heading_es": "Toxicidad y transmisión horizontal del tiametoxam (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Acda（2014）研究，评估了噻虫嗪对格斯特乳白蚁（<i>Coptotermes gestroi</i>，原文献按旧分类置于鼻白蚁科，2024 年移至异白蚁科 Heterotermitidae）工蚁的毒力与水平传递。短暂接触含 0.25–50 µg/mL 噻虫嗪的处理沙呈现剂量依赖性死亡率：50 µg/mL 在 30–60 min 内即致极高死亡率，0.25–25 µg/mL 则表现延迟毒力且无驱避性。在 25 µg/mL 处理下，当供体与受体比例至少为 2:5 时，噻虫嗪可在接触与未接触工蚁间水平传递，并在处理后 1–3 天内致未接触工蚁显著死亡。",
+     "text_en": "According to the abstract of Acda (2014), workers of <i>Coptotermes gestroi</i> (placed in Rhinotermitidae sensu lato in 2014; transferred to Heterotermitidae in 2024) exposed briefly to sand treated with 0.25–50 µg/mL thiamethoxam showed dose-dependent mortality. Sand treated at 50 µg/mL caused very high mortality within 30–60 min, whereas 0.25–25 µg/mL exhibited delayed toxicity and nonrepellency; at 25 µg/mL with a donor-to-recipient ratio of at least 2:5, thiamethoxam transferred horizontally and caused significant mortality in unexposed workers within 1–3 days.",
+     "text_es": "Según el resumen de Acda (2014), obreras de <i>Coptotermes gestroi</i> (situada en Rhinotermitidae sensu lato en 2014; trasladada a Heterotermitidae en 2024) expuestas brevemente a arena tratada con 0.25–50 µg/mL de tiametoxam mostraron mortalidad dependiente de la dosis. A 50 µg/mL la mortalidad fue muy alta en 30–60 min, mientras que entre 0.25 y 25 µg/mL se observó toxicidad retardada sin repelencia; a 25 µg/mL con una proporción donante:receptor mínima de 2:5, el compuesto se transmitió horizontalmente causando mortalidad significativa en obreras no expuestas en 1–3 días.",
+     "src": [
+      "S1580"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "氟啶脲选择性诱饵防治",
+   "heading_en": "Selective chlorfluazuron baiting",
+   "heading_es": "Cebo selectivo con clorfluazurón",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Wan Umar 与 Ab Majid（2020）研究（当时将格斯特乳白蚁置于广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移至异白蚁科 <i>Heterotermitidae</i>），仅在 6 个活跃站点中的 1 个投放氟啶脲诱饵即可消灭与之相连的格斯特乳白蚁（<i>Coptotermes gestroi</i>）巢群；在研究地点通常仅需不到 300 g 诱饵、平均 4–8 周即可清除白蚁侵害。",
+     "text_en": "According to the abstract of Wan Umar and Ab Majid (2020), which placed <i>Coptotermes gestroi</i> in the broad <i>Rhinotermitidae</i> (transferred to <i>Heterotermitidae</i> in 2024), selectively placing chlorfluazuron bait in just one of six active stations eradicated interconnected urban populations of <i>Coptotermes gestroi</i>, typically requiring less than 300 g of bait and an average of 4–8 weeks to remove the infestation.",
+     "text_es": "Según el resumen de Wan Umar y Ab Majid (2020), que situaron a <i>Coptotermes gestroi</i> en <i>Rhinotermitidae</i> en sentido amplio (transferido a <i>Heterotermitidae</i> en 2024), colocar cebo de clorfluazurón en solo una de seis estaciones activas erradicó poblaciones urbanas interconectadas de <i>Coptotermes gestroi</i>, requiriendo en promedio de 4 a 8 semanas y menos de 300 g de cebo.",
+     "src": [
+      "S1533"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "药剂暴露与交哺行为",
+   "heading_en": "Termiticide exposure and reciprocal food exchange",
+   "heading_es": "Exposición a termiticidas e intercambio recíproco de alimento",
+   "paragraphs": [
+    {
+     "text": "据摘要，Neoh 等（2014）以铷为示踪剂研究了氯虫苯甲酰胺和氟虫腈处理后的格斯特乳白蚁（<i>Coptotermes gestroi</i>）工蚁与未处理同巢工蚁之间的交哺和理毛行为。氯虫苯甲酰胺处理个体因停止取食而进入饥饿状态，比氟虫腈处理个体更频繁地受到未处理同巢工蚁照料与交哺，且不受双方营养状况影响；在氟虫腈处理下，由处理个体向饥饿未处理个体转移的铷含量较高，表明中毒诱导的消化道或肛门排泄液可成为饥饿个体的食物来源。",
+     "text_en": "According to the abstract of Neoh et al. (2014), rubidium tracing examined mutual interactions—including reciprocal food exchange (trophallaxis) and grooming—between chlorantraniliprole- or fipronil-treated workers and untreated nestmates of <i>Coptotermes gestroi</i>. Chlorantraniliprole-treated workers were more regularly attended and exchanged food with untreated nestmates than fipronil-treated workers, independent of nutritional status, because they ceased feeding and became starved. Under fipronil exposure, high rubidium transfer from treated workers to starved untreated workers indicated that intoxication-induced alimentary or anal fluids served as a food source for starved nestmates.",
+     "text_es": "Según el resumen de Neoh et al. (2014), el trazado con rubidio evaluó las interacciones mutuas —incluido el intercambio recíproco de alimento (trofalaxia) y el acicalamiento— entre obreras tratadas con clorantraniliprol o fipronil y compañeras no tratadas de <i>Coptotermes gestroi</i>. Las obreras expuestas a clorantraniliprol recibieron atención e intercambio alimenticio más frecuentes que las tratadas con fipronil, independientemente del estado nutricional, al cesar su alimentación y sufrir inanición. Con fipronil, la elevada transferencia de rubidio hacia obreras no tratadas hambrientas indicó que los fluidos alimentarios o anales inducidos por la intoxicación sirvieron como fuente de alimento.",
+     "src": [
+      "S1552"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "4 种植物提取物对筑道活动与存活率的影响",
+   "heading_en": "Effects of four plant extracts on tunneling activity and survival",
+   "heading_es": "Efecto de cuatro extractos vegetales sobre la actividad de tunelización y supervivencia",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bakaruddin 和 Ab Majid（2019）研究，作者以甲醇、正己烷和水 3 种溶剂提取 4 种植物（<i>Phyllanthus niruri</i>、<i>Azadirachta indica</i>、<i>Leucaena leucocephala</i> 和 <i>Andrographis paniculata</i>），在 500、5,000 和 10,000 ppm 浓度下测定每组 50 头工蚁与 2 头兵蚁的格斯特乳白蚁（<i>Coptotermes gestroi</i>）和黄球白蚁（<i>Globitermes sulphureus</i>）在 7 天内的筑道行为与存活率。不同溶剂处理对格斯特乳白蚁的筑道活动影响显著（χ²(2) = 31.790，p < 0.0001；甲醇平均秩 8.50，正己烷与水均为 32.50），而对黄球白蚁无显著差异（χ²(2) = 2.200，p = 0.333）。甲醇提取物表现强驱避性与致死活性，在处理沙土上的筑道活动为 0，且 10,000 ppm 下两种白蚁存活率均为 0%，并出现回避、逐渐丧失行走能力与取食下降等反应。",
+     "text_en": "According to the abstract of Bakaruddin and Ab Majid (2019), extracts of four plants (<i>Phyllanthus niruri</i>, <i>Azadirachta indica</i>, <i>Leucaena leucocephala</i>, and <i>Andrographis paniculata</i>) prepared with methanol, hexane, and water at 500, 5,000, and 10,000 ppm were tested against groups of 50 workers and 2 soldiers of <i>Coptotermes gestroi</i> and <i>Globitermes sulphureus</i> over seven days. Solvent type significantly affected tunneling by <i>Coptotermes gestroi</i> (χ²(2) = 31.790, p < 0.0001; mean ranks: methanol 8.50, hexane and water 32.50), but not <i>Globitermes sulphureus</i> (χ²(2) = 2.200, p = 0.333). Methanolic extracts showed strong repellency (zero tunneling on treated sand) and termiticidal activity, causing 0% survival of both species at 10,000 ppm alongside avoidance, progressive loss of walking ability, and reduced feeding.",
+     "text_es": "Según el resumen de Bakaruddin y Ab Majid (2019), extractos de cuatro plantas (<i>Phyllanthus niruri</i>, <i>Azadirachta indica</i>, <i>Leucaena leucocephala</i> y <i>Andrographis paniculata</i>) en metanol, hexano y agua a 500, 5,000 y 10,000 ppm se evaluaron sobre grupos de 50 obreras y 2 soldados de <i>Coptotermes gestroi</i> y <i>Globitermes sulphureus</i> durante siete días. El disolvente afectó significativamente la tunelización de <i>Coptotermes gestroi</i> (χ²(2) = 31.790, p < 0.0001; rangos medios: metanol 8.50, hexano y agua 32.50), pero no la de <i>Globitermes sulphureus</i> (χ²(2) = 2.200, p = 0.333). Los extractos metanólicos mostraron fuerte repelencia (cero túneles en arena tratada) y actividad termiticida, con 0% de supervivencia en ambas especies a 10,000 ppm, además de evitación, pérdida gradual de movilidad y menor consumo.",
+     "src": [
+      "S1678"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "初建巢群育幼职责的不可逆转移（据摘要）",
+   "heading_en": "Irreversible transfer of brood care in incipient colonies (from abstract)",
+   "heading_es": "Transferencia irreversible del cuidado de la cría en colonias incipientes (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Chouvenc 与 Su（2017）研究，对格斯特乳白蚁（<i>Coptotermes gestroi</i>）初建巢群的实验表明，建巢后 5 个月内育幼职责即完全移交工蚁，原始繁殖蚁在存活、繁殖与巢群生长方面均对工蚁形成不可逆依赖。一旦转为完全异亲育幼，仅需 1 头工蚁即可维持蚁王与蚁后的存活，但会出现严重幼体损失及蚁后产卵受抑，说明单一工蚁难以承受育幼负荷，需达到一定工蚁数量临界值方可启动巢群增长。",
+     "text_en": "According to the abstract of Chouvenc and Su (2017), experiments on incipient colonies of <i>Coptotermes gestroi</i> showed that within 5 months of colony foundation, brood care shifted completely to workers and the king and queen became irreversibly dependent on them for survival, reproduction, and growth. Once strictly alloparental, even a single worker sufficed to keep the king and queen alive, but suffered severe brood loss and suppressed queen egg-laying, indicating that a critical worker number is required to initiate colony growth.",
+     "text_es": "Según el resumen de Chouvenc y Su (2017), experimentos en colonias incipientes de <i>Coptotermes gestroi</i> demostraron que en 5 meses tras la fundación el cuidado de la cría pasa totalmente a las obreras, generando dependencia irreversible de la pareja real. Una vez establecido el cuidado aloparental, una sola obrera bastó para mantener vivos al rey y a la reina, aunque con fuerte pérdida de crías y supresión de la puesta, indicando la necesidad de un número crítico de obreras para iniciar el crecimiento colonial.",
+     "src": [
+      "S1901"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "温度对掘洞、食物搬运与杂交种偏好的影响",
+   "heading_en": "Temperature effects on tunneling, food transport, and hybrid preference",
+   "heading_es": "Efectos de la temperatura en excavación, transporte y preferencia de híbridos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Cao 与 Su（2014）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将乳白蚁属与散白蚁属移入异白蚁科 Heterotermitidae），在 15–35 °C、约 99% 相对湿度的平面实验场中测试格斯特乳白蚁（<i>Coptotermes gestroi</i>）、台湾乳白蚁（<i>Coptotermes formosanus</i>）、弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）与北美散白蚁（<i>Reticulitermes flavipes</i>）发现，除弗吉尼亚散白蚁外高温下白蚁均更快触达食物且一旦触达掘洞速度显著放缓；前 3 种搬运的食物颗粒数与直线距离总体随温度升高而增加，而北美散白蚁则与温度无关。",
+     "text_en": "According to the abstract of Cao and Su (2014) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Coptotermes</i> and <i>Reticulitermes</i> to Heterotermitidae), planar arena trials (15–35 °C, ~99% RH) on <i>Coptotermes gestroi</i>, <i>Coptotermes formosanus</i>, <i>Reticulitermes virginicus</i>, and <i>Reticulitermes flavipes</i> showed faster arrival at food under higher temperatures except in <i>Reticulitermes virginicus</i>, with tunneling slowing after contact; food-particle count and transport distance increased with temperature in the first three species but were temperature-independent in <i>Reticulitermes flavipes</i>.",
+     "text_es": "Según el resumen de Cao y Su (2014) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Coptotermes</i> y <i>Reticulitermes</i> a Heterotermitidae en 2024), ensayos en arenas planas (15–35 °C, ~99% HR) con <i>Coptotermes gestroi</i>, <i>Coptotermes formosanus</i>, <i>Reticulitermes virginicus</i> y <i>Reticulitermes flavipes</i> mostraron llegada más rápida al alimento a mayor temperatura salvo en <i>Reticulitermes virginicus</i>; la cantidad y distancia de transporte de partículas aumentaron con la temperatura en las tres primeras especies, pero fueron independientes en <i>Reticulitermes flavipes</i>.",
+     "src": [
+      "S1909"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Patel、Chouvenc 与 Su（2019）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将乳白蚁属移入异白蚁科 Heterotermitidae），在水平温度梯度中测定格斯特乳白蚁（<i>Coptotermes gestroi</i>）、台湾乳白蚁（<i>Coptotermes formosanus</i>）及正反交杂交工蚁的活动范围显示：格斯特乳白蚁为 21.9–39.5 °C，台湾乳白蚁为 11.1–39.5 °C，Hybrid G（♀格斯特×♂台湾）为 25.3–38.2 °C，Hybrid F（♀台湾×♂格斯特）为 24.9–39.3 °C；两种杂交组合的平均偏好温度（mTPV）与格斯特乳白蚁无显著差异，但均显著高于台湾乳白蚁。",
+     "text_en": "According to the abstract of Patel, Chouvenc, and Su (2019) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Coptotermes</i> to Heterotermitidae), horizontal thermal-gradient trials showed active worker ranges of 21.9–39.5 °C for <i>Coptotermes gestroi</i>, 11.1–39.5 °C for <i>Coptotermes formosanus</i>, 25.3–38.2 °C for Hybrid G (♀<i>Coptotermes gestroi</i> × ♂<i>Coptotermes formosanus</i>), and 24.9–39.3 °C for Hybrid F (reciprocal); mean temperature preference values (mTPV) of both hybrids did not differ from <i>Coptotermes gestroi</i> but significantly exceeded <i>Coptotermes formosanus</i>.",
+     "text_es": "Según el resumen de Patel, Chouvenc y Su (2019) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Coptotermes</i> a Heterotermitidae en 2024), ensayos en gradiente térmico horizontal mostraron rangos activos de 21.9–39.5 °C en <i>Coptotermes gestroi</i>, 11.1–39.5 °C en <i>Coptotermes formosanus</i>, 25.3–38.2 °C en Hybrid G y 24.9–39.3 °C en Hybrid F; las temperaturas preferidas medias (mTPV) de ambos híbridos no difirieron de <i>Coptotermes gestroi</i> pero superaron significativamente a <i>Coptotermes formosanus</i>.",
+     "src": [
+      "S1912"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -139,6 +472,131 @@
    "id": "S0372",
    "citation": "Li H.-F.; Ye W.; Su N.-Y.; Kanzaki N. 2009. Phylogeography of Coptotermes gestroi and Coptotermes formosanus (Isoptera: Rhinotermitidae) in Taiwan. Annals of the Entomological Society of America 102(4): 684–693.",
    "doi": "10.1603/008.102.0413"
+  },
+  {
+   "id": "S0291",
+   "citation": "Haneda, N. F., Retmadhona, I. Y., Nandika, D., & Arinana, A. 2017. Biodiversity of subterranean termites on the Acacia crassicarpa plantation. Biodiversitas, 18(4): 1657–1662.",
+   "url": "https://doi.org/10.13057/biodiv/d180446"
+  },
+  {
+   "id": "S1097",
+   "citation": "Su, N.-Y., Chouvenc, T. & Li, H.-F. 2017. Potential hybridization between two invasive termite species, Coptotermes formosanus and C. gestroi (Isoptera: Rhinotermitidae), and its biological and economic implications. Insects.",
+   "url": "https://doi.org/10.3390/insects8010014"
+  },
+  {
+   "id": "S1153",
+   "citation": "Do, T. H., Dao, T. K., Nguyen, H. D. & Truong, N. H. 2023. Understanding the Role of Free-Living Bacteria in the Gut of the Lower Termite Coptotermes gestroi Based on Metagenomic DNA Analysis. Insects 14(11): 832.",
+   "url": "https://doi.org/10.3390/insects14110832"
+  },
+  {
+   "id": "S1164",
+   "citation": "Nalepa, C. A., Evans, T. A. & Lenz, M. 2011. Antennal cropping during colony foundation in termites. ZooKeys 148.",
+   "url": "https://doi.org/10.3897/zookeys.148.1854"
+  },
+  {
+   "id": "S1190",
+   "citation": "Chouvenc, T., Helmick, E. E., Brown, A., Velenovsky, J. F., Lee, S.-B., Gordon, J. M., Bahder, B. W., & Su, N.-Y. 2025. Ongoing human-mediated spread and hybridization of two major invasive termite species. Proceedings of the Royal Society B.",
+   "url": "https://doi.org/10.1098/rspb.2025.0413"
+  },
+  {
+   "id": "S1357",
+   "citation": "Franco Cairo, J. P. L., Mandelli, F., Tramontina, R., Cannella, D., Paradisi, A., Ciano, L., Ferreira, M. R. & Liberato, M. V. 2022. Oxidative cleavage of polysaccharides by a termite-derived superoxide dismutase boosts the degradation of biomass by glycoside hydrolases. Green Chemistry.",
+   "url": "https://doi.org/10.1039/d1gc04519a"
+  },
+  {
+   "id": "S1322",
+   "citation": "Lim, K., Lee, S.-B., Chouvenc, T., Oi, F., Gordon, J., Cook, M. & Su, N.-Y. 2026. Shelter tube geometry of the Asian subterranean termite in response to wood abundance across population size. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toag305"
+  },
+  {
+   "id": "S1327",
+   "citation": "Su, N.-Y., Chouvenc, T., Gordon, J. & Lim, K. 2026. Tunnel geometry of the Asian subterranean termite, Coptotermes gestroi (Blattodea: Heterotermitidae) in large arenas. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toag222"
+  },
+  {
+   "id": "S1368",
+   "citation": "Laranjo, L. T., Haifig, I., & Costa-Leonardo, A. M. 2019. A glycoproteinaceous secretion in the seminal vesicles of the termite Coptotermes gestroi (Isoptera: Rhinotermitidae). Insects 10(12): 428.",
+   "url": "https://doi.org/10.3390/insects10120428"
+  },
+  {
+   "id": "S1390",
+   "citation": "Franco Cairo, J. P., Leonardo, F. C., Alvarez, T. M., Ribeiro, D. A., Büchli, F., Costa-Leonardo, A. M., Carazzolle, M. F. & Costa, F. F. 2011. Functional characterization and target discovery of glycoside hydrolases from the digestome of the lower termite Coptotermes gestroi. Biotechnology for Biofuels, 4: 50.",
+   "url": "https://doi.org/10.1186/1754-6834-4-50"
+  },
+  {
+   "id": "S1286",
+   "citation": "Romano, A. D. & Acda, M. N. 2024. Termiticidal Activity of Bio-oil from Hydrothermal Carbonization of Tobacco Stem against the Asian Subterranean Termite Coptotermes gestroi (Blattodea: Rhinotermitidae). Research Square (preprint).",
+   "url": "https://doi.org/10.21203/rs.3.rs-4330021/v1"
+  },
+  {
+   "id": "S1417",
+   "citation": "Chouvenc, T. 2018. Comparative impact of chitin synthesis inhibitor baits and non-repellent liquid termiticides on subterranean termite colonies over foraging distances: colony elimination versus localized termite exclusion. Journal of Economic Entomology 111(5): 2317–2328.",
+   "url": "https://doi.org/10.1093/jee/toy210"
+  },
+  {
+   "id": "S1452",
+   "citation": "Su, N.-Y., Mullins, A. & Chouvenc, T. 2023. Elimination of structural and tree infestations of the Asian subterranean termite, Coptotermes gestroi (Wasmann) (Blattodea: Rhinotermitidae) with noviflumuron baits in above-ground stations. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toad077"
+  },
+  {
+   "id": "S1453",
+   "citation": "Chouvenc, T. 2021. Subterranean Termite (Coptotermes gestroi (Blattodea: Rhinotermitidae)) Colony Elimination Through Exposure to a Novaluron CSI Bait Formulation in Laboratory. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toab061"
+  },
+  {
+   "id": "S1461",
+   "citation": "Chouvenc, T. 2024. Death zone minimizes the impact of fipronil-treated soils on subterranean termite colonies by negating transfer effects. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toae150"
+  },
+  {
+   "id": "S1464",
+   "citation": "Su, N.-Y. & Mullins, A. 2023. A comparison between above-ground bait stations and experimental caulk baits for elimination of field colonies of the Asian subterranean termite, Coptotermes gestroi (Blattodea: Rhinotermitidae). Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toad157"
+  },
+  {
+   "id": "S1478",
+   "citation": "Panthawong, A. 2026. Evaluation of agricultural waste-derived cellulose as sustainable bait substrate for subterranean termite (Coptotermes gestroi) control. BIO Web of Conferences 230: 02004.",
+   "url": "https://doi.org/10.1051/bioconf/202623002004"
+  },
+  {
+   "id": "S1515",
+   "citation": "Neoh, K. B., Hu, J., Yeoh, B. H. & Lee, C. Y. 2012. Toxicity and horizontal transfer of chlorantraniliprole against the Asian subterranean termite Coptotermes gestroi (Wasmann): effects of donor:recipient ratio, exposure duration and soil type. Pest Management Science.",
+   "url": "https://doi.org/10.1002/ps.2322"
+  },
+  {
+   "id": "S1580",
+   "citation": "Acda, M. N. 2014. Toxicity and transmission of thiamethoxam in the Asian subterranean termite Coptotermes gestroi (Isoptera: Rhinotermitidae). Journal of Insect Science.",
+   "url": "https://doi.org/10.1093/jisesa/ieu084"
+  },
+  {
+   "id": "S1533",
+   "citation": "Wan Umar, W. A. S. & Ab Majid, A. H. 2020. Efficacy of minimum application of chlorfluazuron baiting to control urban subterranean termite populations of Coptotermes gestroi (Wasmann) (Blattodea: Rhinotermitidae). Insects 11(9): 569.",
+   "url": "https://doi.org/10.3390/insects11090569"
+  },
+  {
+   "id": "S1552",
+   "citation": "Neoh, K. B., Lee, C. C., & Lee, C. Y. 2014. Effects of termiticide exposure on mutual interactions between the treated and untreated workers of the Asian subterranean termite Coptotermes gestroi. Pest Management Science 70(2): 245–250.",
+   "url": "https://doi.org/10.1002/ps.3544"
+  },
+  {
+   "id": "S1678",
+   "citation": "Bakaruddin, N. H., & Ab Majid, A. H. (2019). Efficacy of Several Plants Extracts on the Tunneling Activity and Survival of Subterranean Termites (Coptotermes gestroi and Globitermes sulphureus). Tropical Life Sciences Research, 30(1), 43-55.",
+   "url": "https://doi.org/10.21315/tlsr2019.30.1.3"
+  },
+  {
+   "id": "S1901",
+   "citation": "Chouvenc, T. & Su, N.-Y. 2017. Irreversible transfer of brood care duties and insights into the burden of caregiving in incipient subterranean termite colonies. Ecological Entomology.",
+   "url": "https://doi.org/10.1111/een.12443"
+  },
+  {
+   "id": "S1909",
+   "citation": "Cao, R. & Su, N.-Y. 2014. Tunneling and Food Transportation Activity of Four Subterranean Termite Species (Isoptera: Rhinotermitidae) at Various Temperatures. Annals of the Entomological Society of America.",
+   "url": "https://doi.org/10.1603/an13181"
+  },
+  {
+   "id": "S1912",
+   "citation": "Patel, J. S., Chouvenc, T. & Su, N.-Y. 2019. Temperature Preference of Two Invasive Subterranean Termite Species and Their Hybrids (Blattodea: Rhinotermitidae: Coptotermes). Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toz210"
   }
  ],
  "originals": [

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "建属记述与分类依据（据摘要）",
+   "heading_en": "Genus establishment and taxonomic basis (from abstract)",
+   "heading_es": "Establecimiento del género y base taxonómica (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Carrijo 等（2023）研究，海胆白蚁属（<i>Ourissotermes</i>）以吉布林海胆白蚁（<i>Ourissotermes giblinorum</i>）作为新热带区尖白蚁亚科（Apicotermitinae）新属新种发表，其属级界定结合了工蚁内部消化道（含肠瓣）形态、有翅成虫外部形态及完整线粒体基因组系统发育证据。",
+     "text_en": "According to the abstract of Carrijo et al. (2023), <i>Ourissotermes</i> was described as a new Neotropical Apicotermitinae genus for <i>Ourissotermes giblinorum</i>, combining worker internal gut and enteric valve morphology, external imago characters, and complete-mitogenome phylogenetic evidence.",
+     "text_es": "Según el resumen de Carrijo et al. (2023), <i>Ourissotermes</i> se describió como nuevo género neotropical de Apicotermitinae para <i>Ourissotermes giblinorum</i>, combinando la morfología interna del intestino y la válvula entérica de las obreras, caracteres externos del imago y evidencia filogenética del mitogenoma completo.",
+     "src": [
+      "S0027"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0027",
+   "citation": "Carrijo, T. F., Castro, D., Wang, M., Constantini, J. P., Bourguignon, T., Cancello, E. M., Roisin, Y. & Scheffrahn, R. H. 2023. Diminishing the taxonomic gap in the neotropical soldierless termites: descriptions of four new genera and a new Anoplotermes species (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1167.",
+   "url": "https://doi.org/10.3897/zookeys.1167.100001"
+  }
+ ]
+}

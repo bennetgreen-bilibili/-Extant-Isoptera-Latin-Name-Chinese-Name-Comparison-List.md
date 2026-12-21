@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "群体结构特点与琥珀化石中的肠道共生体",
@@ -31,8 +31,8 @@
    "paragraphs": [
     {
      "text": "澳大利亚有 360 多种白蚁，地下、干木、食草、筑垄四类俱全，最具地域特点的是澳白蚁属（Mastotermes）、胄白蚁属与洞白蚁属；当地仅 5%~15% 种类的生物学特性已被了解（程冬保、杨兆芬 2014）。",
-     "text_en": "Australia has more than 360 termite species spanning the subterranean, dry-wood, grass-feeding and mound-building groups, the most characteristic being Mastotermes, 胄白蚁属 and 洞白蚁属; the biology of only 5–15% of the species is known.",
-     "text_es": "Australia tiene más de 360 especies de termitas que abarcan los grupos subterráneos, de madera seca, herbívoros y constructores de montículos, y los más característicos son Mastotermes, 胄白蚁属 y 洞白蚁属; solo se conoce la biología del 5–15 % de las especies.",
+     "text_en": "Australia has more than 360 termite species spanning the subterranean, dry-wood, grass-feeding and mound-building groups, the most characteristic being Mastotermes, <i>Stolotermes</i> and <i>Porotermes</i>; the biology of only 5–15% of the species is known.",
+     "text_es": "Australia tiene más de 360 especies de termitas que abarcan los grupos subterráneos, de madera seca, herbívoros y constructores de montículos, y los más característicos son Mastotermes, <i>Stolotermes</i> y <i>Porotermes</i>; solo se conoce la biología del 5–15 % de las especies.",
      "src": [
       "S0001"
      ]
@@ -130,6 +130,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "澳大利亚体表寄生真菌首次记录",
+   "heading_en": "First Australian records of parasitic Termitaria fungi",
+   "heading_es": "Primeros registros australianos de hongos parásitos Termitaria",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kimbrough 与 Lenz（1982）研究，该研究在澳大利亚首次报道了白蚁体表寄生真菌 <i>Termitaria</i>，并在澳白蚁属（<i>Mastotermes</i>）、乳白蚁属（<i>Coptotermes</i>）和洞白蚁属（<i>Porotermes</i>）上描述了 3 个新种（前两者为此前未报道的新宿主属），同时在象白蚁属（<i>Nasutitermes</i>）另 2 个物种上记录了 <i>Termitaria coronata</i>。",
+     "text_en": "According to the abstract of Kimbrough and Lenz (1982), reporting the external fungal parasite genus <i>Termitaria</i> from Australia for the first time, the authors described three new species on <i>Mastotermes</i>, <i>Coptotermes</i> (both previously unreported hosts), and <i>Porotermes</i>, and recorded <i>Termitaria coronata</i> on two additional species of <i>Nasutitermes</i>.",
+     "text_es": "Según el resumen de Kimbrough y Lenz (1982), se registró por primera vez en Australia el género fúngico ectoparásito <i>Termitaria</i>, describiéndose tres especies nuevas sobre <i>Mastotermes</i>, <i>Coptotermes</i> (hospedadores inéditos) y <i>Porotermes</i>, además de <i>Termitaria coronata</i> en dos especies de <i>Nasutitermes</i>.",
+     "src": [
+      "S1658"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -156,6 +171,11 @@
    "id": "S0760",
    "citation": "Hill, G. F. 1927. Termites from the Australian region, Part I. Memoirs of the National Museum, Melbourne, 7: 5–120.",
    "url": "https://doi.org/10.24199/j.mmv.1927.7.01"
+  },
+  {
+   "id": "S1658",
+   "citation": "Kimbrough, J. W., & Lenz, M. 1982. New species of Termitaria (Termitariales, Deuteromycetes) on Australian termites (Isoptera). Botanical Gazette.",
+   "url": "https://doi.org/10.1086/337299"
   }
  ],
  "originals": [

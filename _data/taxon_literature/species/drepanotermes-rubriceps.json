@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "分类沿革",
@@ -30,6 +30,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "抗真菌肽基因复制与正选择",
+   "heading_en": "Duplication and positive selection of termicin antifungal peptides",
+   "heading_es": "Duplicación y selección positiva de péptidos antifúngicos termicina",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bulmer 和 Crozier（2004）研究，作者从 11 种澳大利亚象白蚁属（<i>Nasutitermes</i>）物种及外群红头镰白蚁（<i>Drepanotermes rubriceps</i>）中扩增并鉴定出 20 条与 termicin 高度相似的新型防御素样抗真菌肽 mRNA 序列；分析显示象白蚁属（<i>Nasutitermes</i>）辐射演化期间发生反复基因复制并受强烈正选择驱动电荷降低，可能用以应对真菌抗性演化。",
+     "text_en": "According to the abstract of Bulmer and Crozier (2004), 20 new termicin-like antifungal peptide mRNAs were identified from 11 Australian <i>Nasutitermes</i> species and the outgroup <i>Drepanotermes rubriceps</i>; repeated gene duplication and positive selection during the <i>Nasutitermes</i> radiation drove reduced net charge in one duplicate at three critical sites, potentially countering fungal resistance evolution.",
+     "text_es": "Según el resumen de Bulmer y Crozier (2004), se identificaron 20 nuevos ARNm de péptidos antifúngicos similares a termicina en 11 especies australianas de <i>Nasutitermes</i> y en el grupo externo <i>Drepanotermes rubriceps</i>; las duplicaciones repetidas y la selección positiva impulsaron una reducción de carga neta en un duplicado, posiblemente como respuesta frente a la resistencia fúngica.",
+     "src": [
+      "S1022"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +57,11 @@
    "id": "S0553",
    "citation": "Hill, G. F. 1922. On some Australian termites of the genera Drepanotermes, Hamitermes and Leucotermes. Bulletin of Entomological Research 12: 363–399.",
    "url": "https://doi.org/10.5281/zenodo.16157381"
+  },
+  {
+   "id": "S1022",
+   "citation": "Bulmer, M. S. & Crozier, R. H. 2004. Duplication and diversifying selection among termite antifungal peptides. Molecular Biology and Evolution.",
+   "url": "https://doi.org/10.1093/molbev/msh236"
   }
  ]
 }

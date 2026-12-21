@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "西印度群岛的分布",
@@ -61,6 +61,96 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道 Cthulhu 鞭毛虫与杆白蚁属共生体的近缘关系",
+   "heading_en": "Relatedness of its Cthulhu gut flagellate to Stylotermes symbionts",
+   "heading_es": "Parentesco de su flagelado intestinal Cthulhu con simbiontes de Stylotermes",
+   "paragraphs": [
+    {
+     "text": "根据 Radek 等（2023）研究（该研究当时将细瘦异白蚁（<i>Heterotermes tenuis</i>）置于广义鼻白蚁科 <i>Rhinotermitidae</i>，本站现按 2024 年修订置于异白蚁科 <i>Heterotermitidae</i>），此前在细瘦异白蚁（<i>Heterotermes tenuis</i>）体内归入 <i>Cthulhu</i> 属的鞭毛虫（Honigbergiellida），与该研究新从穿山甲杆白蚁（<i>Stylotermes halumicus</i>）中检出的两个系统型最为近缘（序列差异 <3.5%）。",
+     "text_en": "According to Radek et al. (2023) (who placed <i>Heterotermes tenuis</i> in Rhinotermitidae sensu lato; this site now places it in Heterotermitidae following the 2024 revision), a gut flagellate from <i>Heterotermes tenuis</i> recently assigned to the genus <i>Cthulhu</i> (Honigbergiellida) is the closest relative (<3.5% sequence divergence) of two newly discovered phylotypes from <i>Stylotermes halumicus</i>.",
+     "text_es": "Según Radek et al. (2023) (quienes situaron a <i>Heterotermes tenuis</i> en Rhinotermitidae sensu lato; este sitio la ubica actualmente en Heterotermitidae tras la revisión de 2024), un flagelado intestinal de <i>Heterotermes tenuis</i> asignado al género <i>Cthulhu</i> (Honigbergiellida) es el pariente más cercano (<3,5 % de divergencia de secuencia) de dos filotipos recién hallados en <i>Stylotermes halumicus</i>.",
+     "src": [
+      "S0320"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "单眼缺失的早期观察",
+   "heading_en": "Early observation of absent lateral ocelli",
+   "heading_es": "Observación temprana de la ausencia de ocelos laterales",
+   "paragraphs": [
+    {
+     "text": "根据 Hagen（1858）研究，细瘦异白蚁（<i>Heterotermes tenuis</i>，当时置于广义白蚁属（<i>Termes</i>），记为 <i>Termes tenuis</i>；按 2024 年鼻白蚁科拆分现置于异白蚁科异白蚁属（<i>Heterotermes</i>））在外部构造上与具备明显侧单眼的近缘种十分相似，却独独完全缺乏侧单眼，被作者视为当时已知白蚁中极为反常的特例。",
+     "text_en": "According to Hagen (1858), <i>Heterotermes tenuis</i> (then placed in broad <i>Termes</i> as <i>Termes tenuis</i>; now placed in Heterotermitidae following the 2024 split of Rhinotermitidae s.l.) closely resembled congeners possessing distinct lateral ocelli in its remaining anatomy, yet uniquely lacked lateral ocelli—a feature Hagen regarded as remarkably anomalous.",
+     "text_es": "Según Hagen (1858), <i>Heterotermes tenuis</i> (situada entonces en el amplio género <i>Termes</i> como <i>Termes tenuis</i>; actualmente en Heterotermitidae tras la división de Rhinotermitidae s.l. en 2024) coincidía en su organización general con parientes dotados de ocelos laterales claros, pero carecía por completo de ellos, lo que el autor consideró muy llamativo.",
+     "src": [
+      "S0609"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "巴西亚克里州森林名录高频种",
+   "heading_en": "Most frequent species in Acre, Brazil",
+   "heading_es": "Especie más frecuente en Acre, Brasil",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Ferreira 等（2023）研究，在巴西亚马孙西南部阿克里州（Acre）4 处保护区的野外调查与文献整合中共记录白蚁 128 种及形态种，隶属 59 属 4 科（含 112 个州新记录和 6 个巴西新记录），取食功能群以土食性和木食性为主。其中细瘦异白蚁（<i>Heterotermes tenuis</i>）是阿克里州出现频率最高的物种。",
+     "text_en": "According to the abstract of Ferreira et al. (2023), field surveys across four protected areas and literature records in Acre state (southwestern Amazon, Brazil) documented 128 termite species and morphospecies in 59 genera and four families (including 112 new state records and six new records for Brazil), dominated by soil-feeders and wood-feeders. <i>Heterotermes tenuis</i> was the most frequently occurring species in Acre.",
+     "text_es": "Según el resumen de Ferreira et al. (2023), los inventarios de campo en cuatro áreas protegidas y los registros bibliográficos del estado de Acre (suroeste amazónico, Brasil) documentaron 128 especies y morfoespecies de termitas en 59 géneros y cuatro familias (incluidos 112 nuevos registros estatales y seis para Brasil), dominadas por humívoras y xilófagas. <i>Heterotermes tenuis</i> fue la especie de aparición más frecuente.",
+     "src": [
+      "S1172"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "城市—森林景观下的遗传多样性与基因流",
+   "heading_en": "Urban-forest genetic diversity and population structure",
+   "heading_es": "Diversidad genética y estructura poblacional en mosaicos urbano-forestales",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Gheyle 等（2026）研究，利用 18 个多态微卫星位点对瓜德罗普岛 3 组配对城市—森林样点 50 个巢穴的 414 头细瘦异白蚁（<i>Heterotermes tenuis</i>）工蚁进行基因分型显示，城市与森林种群的中性遗传多样性及近交系数无差异且均以扩展家族巢群为主，但生境类型解释了 14%–22% 的遗传变异，较地理距离更能预测种群分化。",
+     "text_en": "According to the abstract of Gheyle et al. (2026), genotyping 414 <i>Heterotermes tenuis</i> workers from 50 nests across three paired urban-forest sites in Guadeloupe using 18 microsatellite loci revealed comparable neutral genetic diversity and predominant extended-family colonies in both habitats, yet significant habitat-associated differentiation explaining 14–22% of genetic variation—a stronger predictor than geographic distance.",
+     "text_es": "Según el resumen de Gheyle et al. (2026), el genotipado de 414 obreras de <i>Heterotermes tenuis</i> de 50 nidos en tres pares de sitios urbano-forestales de Guadalupe mediante 18 loci microsatélites mostró diversidad genética neutra comparable y predominio de colonias de familia extendida en ambos hábitats, aunque con diferenciación asociada al hábitat que explicó el 14–22% de la variación genética.",
+     "src": [
+      "S1326"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "海藻糖与尿素对细瘦异白蚁的诱食作用（据摘要）",
+   "heading_en": "Trehalose and urea as phagostimulants for Heterotermes tenuis (from abstract)",
+   "heading_es": "Trehalosa y urea como fagoestimulantes para Heterotermes tenuis (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Haifig 等（2008）研究，通过为期 28 天的滤纸双选择取食试验评估了多种糖类与尿素溶液对巴西重要害虫细瘦异白蚁（<i>Heterotermes tenuis</i>，原文置于广义鼻白蚁科，依 2024 年分类现归异白蚁科 Heterotermitidae）取食偏好的影响。多数测试溶液无显著效应，但该种优先取食经 0.03 g/mL 海藻糖溶液或 0.015 g/mL 尿素溶液处理的滤纸，表明两者可作为诱食剂用于优化诱饵基质。",
+     "text_en": "According to the abstract of Haifig et al. (2008), 28-day double-choice filter-paper feeding assays tested sugars and urea against the Brazilian pest <i>Heterotermes tenuis</i> (cited in Rhinotermitidae in the original paper; now placed in Heterotermitidae under the 2024 classification). Most solutions had no significant effect, whereas 0.03 g/mL trehalose and 0.015 g/mL urea significantly increased consumption, indicating phagostimulatory potential for bait matrices.",
+     "text_es": "Según el resumen de Haifig et al. (2008), ensayos de doble elección durante 28 días con papel de filtro en <i>Heterotermes tenuis</i> (citada en Rhinotermitidae; actualmente en Heterotermitidae según la clasificación de 2024) mostraron preferencia significativa por soluciones de trehalosa (0,03 g/mL) y urea (0,015 g/mL) como posibles fagoestimulantes para cebos.",
+     "src": [
+      "S1637"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "白僵菌生防菌株筛选（据摘要）",
+   "heading_en": "Selection of Beauveria isolates for biological control (from abstract)",
+   "heading_es": "Selección de aislados de Beauveria para control biológico (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Almeida、Alves 与 Pereira（1997）研究，针对巴西甘蔗害虫细瘦异白蚁（<i>Heterotermes tenuis</i>）评估了白僵菌属（<i>Beauveria</i>）菌株的毒力与产孢性能。15 株入选菌株的半数致死时间（LT<sub>50</sub>）为 2.91–4.91 天，第 8 天死亡率达 78.7%–98.7%；虽然在人工培养基（PDA 和熟米）上的产孢量彼此相关，但与白蚁尸体上的产孢量不相关。菌株 634 在尸体上的产孢量最高（较次佳菌株高 21%），且在人工培养基上亦较高，因而被选为进一步开发的候选生防菌剂。",
+     "text_en": "According to the abstract of Almeida, Alves, and Pereira (1997), <i>Beauveria</i> isolates were screened for virulence and spore production against the sugarcane pest <i>Heterotermes tenuis</i> in Brazil. Across 15 selected isolates, LT<sub>50</sub> ranged from 2.91 to 4.91 days with 8-day mortalities of 78.7%–98.7%. Conidial yield on artificial media (PDA and cooked rice) did not correlate with sporulation on termite cadavers; isolate 634 produced 21% more spores on cadavers than the runner-up and was chosen for further development to facilitate nest transmission.",
+     "text_es": "Según el resumen de Almeida, Alves y Pereira (1997), se evaluaron aislados de <i>Beauveria</i> frente a la plaga de la caña de azúcar <i>Heterotermes tenuis</i> en Brasil. En 15 aislados seleccionados, el TL<sub>50</sub> osciló entre 2.91 y 4.91 días con mortalidades del 78.7%–98.7% al día 8. La producción de conidios en medios artificiales no se correlacionó con la esporulación en cadáveres de termitas; el aislado 634 superó en un 21% al segundo mejor en cadáveres y fue seleccionado para desarrollo ulterior.",
+     "src": [
+      "S1897"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +167,36 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S0320",
+   "citation": "Radek, R.; Platt, K.; Öztas, D.; Šobotník, J.; Sillam-Dussès, D.; Hanus, R.; Brune, A. 2023. New insights into the coevolutionary history of termites and their gut flagellates: Description of Retractinympha glossotermitis gen. nov. sp. nov. (Retractinymphidae fam. nov.). Frontiers in Ecology and Evolution 11: 1111484.",
+   "url": "https://doi.org/10.3389/fevo.2023.1111484"
+  },
+  {
+   "id": "S0609",
+   "citation": "Hagen, H. A. 1858. Monographie der Termiten. Linnaea Entomologica, 12: 1–342.",
+   "url": "https://archive.org/details/bub_gb_QJo-AAAAcAAJ"
+  },
+  {
+   "id": "S1172",
+   "citation": "Ferreira, R. R., Lucena, E. F. de, Koroiva, R., Azevedo, R. A. de, Haugaasen, T., Peres, C. A., Hawes, J. E., & Vasconcellos, A. 2023. Amazonian forest termites: a species checklist from the State of Acre, Brazil. Biota Neotropica.",
+   "url": "https://www.scielo.br/j/bn/a/7VfCD7rcR587yLrNLY8Cvdg/?lang=en&format=pdf"
+  },
+  {
+   "id": "S1326",
+   "citation": "Gheyle, E., Duquesne, E., Roisin, Y. & Fournier, D. 2026. Urban Habitat Mosaics Structure Gene Flow but Preserve Genetic Diversity in an Invasive Termite. Ecology and Evolution.",
+   "url": "https://doi.org/10.1002/ece3.74439"
+  },
+  {
+   "id": "S1637",
+   "citation": "Haifig, I., Costa-Leonardo, A. M. & Marchetti, F. F. 2008. Effects of nutrients on feeding activities of the pest termite Heterotermes tenuis (Isoptera: Rhinotermitidae). Journal of Applied Entomology.",
+   "url": "https://doi.org/10.1111/j.1439-0418.2008.01288.x"
+  },
+  {
+   "id": "S1897",
+   "citation": "Almeida, J. E. M., Alves, S. B. & Pereira, R. M. 1997. Selection of Beauveria spp. isolates for control of the termite Heterotermes tenuis (Hagen, 1858). Journal of Applied Entomology.",
+   "url": "https://doi.org/10.1111/j.1439-0418.1997.tb01446.x"
   }
  ],
  "originals": []

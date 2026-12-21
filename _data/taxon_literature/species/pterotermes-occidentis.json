@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "寄主植物与分布",
@@ -91,6 +91,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "肠道产乙酸细菌新属新种",
+   "heading_en": "Acetonema longum, an acetogenic gut bacterium",
+   "heading_es": "Acetonema longum, bacteria intestinal acetogénica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Kane 和 Breznak（1991）研究，从食木白蚁西部翅白蚁（<i>Pterotermes occidentis</i>）肠道内容物中分离出一种严格厌氧、革兰氏阴性、产内生孢子的氧化氢—还原二氧化碳产乙酸新属新种细菌 <i>Acetonema longum</i>（菌体 0.30–0.40 × 6–60 μm，最适生长温度 30–33 ℃、初始 pH 7.8），可生成乙酸、丙酸和丁酸为宿主提供碳源与能量。",
+     "text_en": "According to the abstract of Kane and Breznak (1991), a strictly anaerobic, Gram-negative, endospore-forming H2-oxidizing CO2-reducing acetogenic bacterium, <i>Acetonema longum</i> gen. nov. sp. nov. (0.30–0.40 × 6–60 μm; optimum 30–33 °C, initial pH 7.8), was isolated from the gut of <i>Pterotermes occidentis</i>; it forms acetate, propionate, and butyrate that may serve as important carbon and energy sources for the host.",
+     "text_es": "Según el resumen de Kane y Breznak (1991), se aisló del intestino de <i>Pterotermes occidentis</i> la bacteria acetogénica anaerobia estricta, gramnegativa y formadora de endosporas <i>Acetonema longum</i> gen. nov. sp. nov. (0.30–0.40 × 6–60 μm; óptimo 30–33 °C, pH inicial 7.8), capaz de producir acetato, propionato y butirato como fuentes de carbono y energía para el hospedador.",
+     "src": [
+      "S1034"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -107,6 +122,11 @@
    "id": "S0154",
    "citation": "Margulis, L.; To, L. P.; Chase, D. 1978. Microtubules in prokaryotes. Science.",
    "doi": "10.1126/science.349692"
+  },
+  {
+   "id": "S1034",
+   "citation": "Kane, M. D. & Breznak, J. A. 1991. Acetonema longum gen. nov. sp. nov., an H2/CO2 acetogenic bacterium from the termite, Pterotermes occidentis. Archives of Microbiology.",
+   "url": "https://doi.org/10.1007/bf00290979"
   }
  ],
  "originals": []

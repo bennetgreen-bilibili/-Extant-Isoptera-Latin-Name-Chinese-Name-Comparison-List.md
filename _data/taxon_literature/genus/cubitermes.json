@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "蚁巢被蚂蚁占用",
@@ -246,6 +246,97 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "蚁丘微生物群落与蚁道网络结构",
+   "heading_en": "Mound bacterial communities and gallery network architecture",
+   "heading_es": "Comunidades bacterianas de montículos y arquitectura de galerías",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Fall 等（2007）研究，对土食性方白蚁属（<i>Cubitermes</i>）白蚁蚁丘、肠道节段及周围土壤的 16S rRNA PCR-DGGE 与 266 个克隆分析表明，蚁丘细菌群落遗传结构与肠道和周围土壤存在显著差异。蚁丘由放线菌门（Actinobacteria，分布于 10 个不同科）主导，而白蚁肠道与周围土壤分别由厚壁菌门（Firmicutes）和变形菌门（Proteobacteria）主导，证实此类土食性白蚁蚁丘构成热带地区独特的细菌生境。",
+     "text_en": "According to the abstract of Fall et al. (2007), PCR-DGGE and sequencing of 266 16S rRNA gene clones comparing mounds, gut sections, and surrounding soil of a soil-feeding <i>Cubitermes</i> species (<i>Cubitermes niokoloensis</i>) revealed drastic differences between gut and mound bacterial community structures. Mounds were dominated by Actinobacteria (distributed among 10 distinct families), whereas gut sections and surrounding soil were dominated by Firmicutes and Proteobacteria, respectively, confirming that these mounds represent a specific bacterial habitat in the tropics.",
+     "text_es": "Según el resumen de Fall et al. (2007), el análisis PCR-DGGE y de 266 clones de 16S rRNA que comparó montículos, tramos intestinales y suelo circundante de una especie humívora de <i>Cubitermes</i> (<i>Cubitermes niokoloensis</i>) reveló marcadas diferencias comunitarias. El montículo estuvo dominado por Actinobacteria (10 familias distintas), mientras que el intestino y el suelo circundante estuvieron dominados por Firmicutes y Proteobacteria, respectivamente.",
+     "src": [
+      "S0979"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Perna 等（2008）研究，利用 X 射线计算机断层扫描（CT）与图论工具重构方白蚁属（<i>Cubitermes</i>）白蚁巢内的三维蚁道网络表明，巢内连接关系在蚁巢整个生命周期中不断重组；功能分析显示其最终网络拓扑结构在巢内高效连通性与抵御捕食者攻击之间达到了极佳的平衡。",
+     "text_en": "According to the abstract of Perna et al. (2008), X-ray computed tomography (CT) and graph-theory analyses of three-dimensional gallery networks inside <i>Cubitermes</i> nests showed that internal connections are rearranged throughout nest life. Functional analysis revealed that the resulting network topology achieves an effective compromise between efficient internal connectivity and defense against attacking predators.",
+     "text_es": "Según el resumen de Perna et al. (2008), el mapeo por tomografía computarizada (CT) y teoría de grafos de las redes tridimensionales de galerías en nidos de <i>Cubitermes</i> mostró que las conexiones internas se reorganizan a lo largo de la vida del nido. El análisis funcional indicó que la topología final ofrece un compromiso eficaz entre conectividad interna eficiente y defensa frente a depredadores.",
+     "src": [
+      "S0989"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "肠道古菌与产甲烷菌群",
+   "heading_en": "Gut archaea and methanogenic communities",
+   "heading_es": "Arqueas intestinales y comunidades metanogénicas",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Paul 等（2012）研究，对 16S rRNA 和 <i>mcrA</i> 基因的比较系统发育分析以及自方白蚁属（<i>Cubitermes</i>）物种 <i>Cubitermes ugandensis</i> 肠道富集培养的产甲烷菌证实，此前被视为“未培养热原体目”的支系实际代表第 7 个产甲烷古菌目，作者暂命名为“Methanoplasmatales”。",
+     "text_en": "According to the abstract of Paul et al. (2012), comparative phylogenetic analyses of 16S rRNA and <i>mcrA</i> genes together with enriched methanogen cultures from the gut of <i>Cubitermes ugandensis</i> (and a millipede) demonstrated that the lineage of \"uncultured Thermoplasmatales\" represents the seventh order of methanogenic archaea, provisionally named \"Methanoplasmatales.\"",
+     "text_es": "Según el resumen de Paul et al. (2012), los análisis filogenéticos comparados de los genes ARNr 16S y <i>mcrA</i> junto con cultivos enriquecidos de metanógenos del intestino de <i>Cubitermes ugandensis</i> demostraron que el linaje de «Thermoplasmatales no cultivados» constituye el séptimo orden de arqueas metanogénicas, denominado provisionalmente «Methanoplasmatales».",
+     "src": [
+      "S1011"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Friedrich 等（2001）研究，对食土白蚁方白蚁属（<i>Cubitermes</i>）物种 <i>Cubitermes orthognathus</i> 高度分区肠道的 T-RFLP 指纹和克隆分析揭示出古菌群落的显著轴向分异：极强碱性的前部后肠段（P1）以甲烷八叠球菌科为主，随后的 P3/4a 和 P4b 段以甲烷杆菌科与甲烷微菌目占优，直肠（P5）中热原体目丰度升高，且全部肠段均检出泉古菌门序列。",
+     "text_en": "According to the abstract of Friedrich et al. (2001), clonal and T-RFLP analyses of the highly compartmentalized gut of the soil-feeding termite <i>Cubitermes orthognathus</i> revealed pronounced axial heterogeneity in archaeal communities: Methanosarcinaceae dominated the extremely alkaline anterior hindgut (P1), Methanobacteriaceae and Methanomicrobiales predominated in P3/4a and P4b, Thermoplasmales increased toward the rectum (P5), and Crenarchaeota sequences occurred in every section.",
+     "text_es": "Según el resumen de Friedrich et al. (2001), los análisis clonales y T-RFLP del intestino altamente compartimentado de la termita humívora <i>Cubitermes orthognathus</i> revelaron una marcada heterogeneidad axial de arqueas: Methanosarcinaceae dominó el intestino posterior anterior extremadamente alcalino (P1), Methanobacteriaceae y Methanomicrobiales predominaron en P3/4a y P4b, Thermoplasmales aumentó hacia el recto (P5) y se detectaron secuencias de Crenarchaeota en todos los tramos.",
+     "src": [
+      "S1026"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分子标记揭示的隐存种分化（据摘要）",
+   "heading_en": "Cryptic species revealed by nuclear and mitochondrial markers (from abstract)",
+   "heading_es": "Especies crípticas reveladas por marcadores nucleares y mitocondriales (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Roy 等（2006）研究，对加蓬洛佩保护区 19 个形态归为方白蚁属（<i>Cubitermes</i>）的 <i>Cubitermes</i> sp. aff. <i>subarquatus</i> 食土巢群进行的线粒体 COII、核 ITS2 与 5 个微卫星位点联合分析，一致揭示出 4 个主要谱系，强有力支持存在 4 个隐存种（其中 3 个在保护区内同域分布，1 个局限于保护区以北的一处狭窄廊道林斑块）。",
+     "text_en": "According to the abstract of Roy et al. (2006), concordant analyses of mitochondrial COII, nuclear ITS2, and five microsatellites across 19 soil-feeding colonies morphologically assigned to <i>Cubitermes</i> sp. aff. <i>subarquatus</i> in Lopé Reserve (Gabon) revealed four major lineages supporting four cryptic species—three sympatric inside the reserve and one restricted to a small gallery-forest patch to the north.",
+     "text_es": "Según el resumen de Roy et al. (2006), los análisis concordantes de COII mitocondrial, ITS2 nuclear y cinco microsatélites en 19 colonias humívoras asignadas morfológicamente a <i>Cubitermes</i> sp. aff. <i>subarquatus</i> en la Reserva de Lopé (Gabón) revelaron cuatro linajes principales que respaldan la existencia de cuatro especies crípticas: tres simpátricas en la reserva y una restringida a un pequeño bosque de galería al norte.",
+     "src": [
+      "S1104"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "土食性物种微卫星标记开发",
+   "heading_en": "Microsatellite markers for soil-feeding Cubitermes",
+   "heading_es": "Marcadores microsatélites para especies humívoras de Cubitermes",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Harry 等（2001）研究，从土食性方白蚁属（<i>Cubitermes</i>，原文置于广义白蚁亚科 Termitinae，现置于方白蚁亚科 Cubitermitinae）物种 <i>Cubitermes subarquatus</i> 分离出 7 个微卫星标记。对加蓬拉洛佩森林保护区 42 个巢体 73 个个体的检测显示每位点具 4–12 个等位基因（杂合度 0.28–0.84），且引物可在同域其他 8 个土食性白蚁属中实现跨属扩增。",
+     "text_en": "According to the abstract of Harry et al. (2001), seven microsatellite markers were isolated from the soil-feeding termite <i>Cubitermes subarquatus</i> (placed under Termitinae in the title; now Cubitermitinae). Across 73 individuals from 42 nests in Gabon's La Lopé forest reserve, loci showed 4–12 alleles and heterozygosity of 0.28–0.84, with cross-amplification successful in a congener and eight other sympatric soil-feeding genera.",
+     "text_es": "Según el resumen de Harry et al. (2001), se aislaron siete microsatélites de <i>Cubitermes subarquatus</i> (citada bajo Termitinae; hoy Cubitermitinae). En 73 individuos de 42 nidos en Gabón se hallaron 4–12 alelos por locus (heterocigosidad 0,28–0,84), con amplificación cruzada en otros ocho géneros humívoros simpátricos.",
+     "src": [
+      "S1655"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "喜白蚁衣鱼伴生记录的分类核查",
+   "heading_en": "Taxonomic uncertainty of a silverfish host record",
+   "heading_es": "Incertidumbre taxonómica de un registro termitófilo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Smith（2026）整理的分类处理记录，南非标本曾将衣鱼 <i>Pseudogastrotheus aplurus</i> 记为栖息于方白蚁属（<i>Cubitermes</i>）和弓白蚁属（<i>Amitermes</i>）巢内及石下尖白蚁属（<i>Apicotermes</i>）伴生种，但 2003 年的后续文献认为该宿主鉴定有误，其确切生态关系仍存疑。",
+     "text_en": "According to the abstract of Smith (2026), a 1970 record from South Africa listed the silverfish <i>Pseudogastrotheus aplurus</i> as a termitophile in nests of <i>Cubitermes</i> and <i>Amitermes</i> and under boulders with <i>Apicotermes</i>, though a subsequent 2003 study treated this report as a misidentification, leaving its ecology uncertain.",
+     "text_es": "Según el resumen de Smith (2026), un registro de 1970 en Sudáfrica citó al tisanuro <i>Pseudogastrotheus aplurus</i> en nidos de <i>Cubitermes</i> y <i>Amitermes</i> y junto a <i>Apicotermes</i>, pero un trabajo posterior de 2003 lo consideró una identificación errónea.",
+     "src": [
+      "S1829"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -292,6 +383,41 @@
    "id": "S0847",
    "citation": "Sands, W. A. 1998. The Identification of Worker Castes of Termite Genera from Soils of Africa and the Middle East. CAB International, Wallingford. 500 pp.",
    "url": ""
+  },
+  {
+   "id": "S0979",
+   "citation": "Fall, S., Hamelin, J., Ndiaye, F., Assigbetse, K., Aragno, M., Chotte, J. L., & Brauman, A. 2007. Differences between bacterial communities in the gut of a soil-feeding termite (Cubitermes niokoloensis) and its mounds. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.02616-06"
+  },
+  {
+   "id": "S0989",
+   "citation": "Perna, A., Jost, C., Couturier, E., Valverde, S., Douady, S., & Theraulaz, G. 2008. The structure of gallery networks in the nests of termite Cubitermes spp. revealed by X-ray tomography. Naturwissenschaften.",
+   "url": "https://doi.org/10.1007/s00114-008-0388-6"
+  },
+  {
+   "id": "S1011",
+   "citation": "Paul, K., Nonoh, J. O., Mikulski, L. & Brune, A. 2012. \"Methanoplasmatales,\" Thermoplasmatales-related archaea in termite guts and other environments, are the seventh order of methanogens. Applied and Environmental Microbiology.",
+   "url": "https://doi.org/10.1128/aem.02193-12"
+  },
+  {
+   "id": "S1026",
+   "citation": "Friedrich, M. W., Schmitt-Wagner, D., Lueders, T. & Brune, A. 2001. Axial differences in community structure of Crenarchaeota and Euryarchaeota in the highly compartmentalized gut of the soil-feeding termite Cubitermes orthognathus. Applied and Environmental Microbiology 67(10): 4880–4890.",
+   "url": "https://doi.org/10.1128/aem.67.10.4880-4890.2001"
+  },
+  {
+   "id": "S1104",
+   "citation": "Roy, V., Demanche, C., Livet, A. & Harry, M. 2006. Genetic differentiation in the soil-feeding termite Cubitermes sp. affinis subarquatus: occurrence of cryptic species revealed by nuclear and mitochondrial markers. BMC Evolutionary Biology.",
+   "url": "https://doi.org/10.1186/1471-2148-6-102"
+  },
+  {
+   "id": "S1655",
+   "citation": "Harry, M., Roose-Amsaleg, C. L., Garnier-Sillam, E., & Solignac, M. 2001. Microsatellite markers in soil-feeding termites (Cubitermes subarquatus, Isoptera, Termitidae, Termitinae). Molecular Ecology Notes.",
+   "url": "https://doi.org/10.1046/j.1471-8278.2001.00080.x"
+  },
+  {
+   "id": "S1829",
+   "citation": "Smith, G. B. 2026. Pseudogastrotheus aplurus. Zenodo / Plazi TreatmentBank.",
+   "url": "https://doi.org/10.5281/zenodo.21183356"
   }
  ],
  "originals": [

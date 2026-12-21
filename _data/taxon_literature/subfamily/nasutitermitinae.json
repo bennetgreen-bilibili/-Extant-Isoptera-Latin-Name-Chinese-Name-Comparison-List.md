@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "象鼻兵与额腺",
@@ -69,7 +69,7 @@
      ]
     },
     {
-     "text": "象白蚁亚科兵蚁头部有上颚的痕迹，囟门窄，胫距 2:2:2；工蚁肠道没有双重混合节。",
+     "text": "象白蚁亚科兵蚁头部有上颚的痕迹，囟门窄，端距 2:2:2；工蚁肠道没有双重混合节。",
      "text_en": "Soldiers of <i>Nasutitermitinae</i> retain traces of the mandibles, have a narrow fontanelle and tibial spurs in the formula 2:2:2, and the worker gut lacks the mixed segment.",
      "text_es": "Los soldados de <i>Nasutitermitinae</i> conservan vestigios de las mandíbulas, tienen fontanela estrecha y espolones tibiales en la fórmula 2:2:2, y el intestino de las obreras carece del segmento mixto.",
      "src": [
@@ -92,12 +92,72 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "兵蚁额腺解剖与额管超微形态比较（据摘要）",
+   "heading_en": "Comparative frontal gland anatomy and frontal tube ultramorphology (from abstract)",
+   "heading_es": "Anatomía comparada de la glándula frontal y ultramorfología del tubo frontal (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 dos Santos & Costa-Leonardo（2006）研究，对象白蚁亚科（Nasutitermitinae）多个新热带代表种（包括当时置于该亚科的 <i>Syntermes dirus</i> 可怕聚白蚁、<i>Syntermes nanus</i> 侏儒聚白蚁，以及弯肠缩白蚁 <i>Constrictotermes cyphergaster</i>、具角象白蚁 <i>Nasutitermes corniger</i> 和异翅快白蚁 <i>Velocitermes heteropterus</i>）兵蚁的额腺解剖与额管超微结构进行了系统比较。",
+     "text_en": "According to the abstract of dos Santos & Costa-Leonardo (2006), a comparative anatomical study examined the soldier frontal gland and frontal-tube ultramorphology across Neotropical species treated under Nasutitermitinae at the time: <i>Syntermes dirus</i>, <i>Syntermes nanus</i>, <i>Constrictotermes cyphergaster</i>, <i>Nasutitermes corniger</i>, and <i>Velocitermes heteropterus</i>.",
+     "text_es": "Según el resumen de dos Santos & Costa-Leonardo (2006), se realizó un estudio anatómico comparativo de la glándula frontal y la ultramorfología del tubo frontal en soldados de especies neotropicales tratadas entonces en Nasutitermitinae: <i>Syntermes dirus</i>, <i>Syntermes nanus</i>, <i>Constrictotermes cyphergaster</i>, <i>Nasutitermes corniger</i> y <i>Velocitermes heteropterus</i>.",
+     "src": [
+      "S1154"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "早期属间系统发育假说",
+   "heading_en": "Early generic phylogeny hypothesis",
+   "heading_es": "Hipótesis temprana de filogenia genérica",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Sen-Sarma（1968）研究，基于成虫—工蚁上颚结构提出的早期系统发育假说曾认为广义象白蚁亚科（Nasutitermitinae）自原始的聚白蚁属（<i>Syntermes</i>）经由前角白蚁属（<i>Procornitermes</i>）与 <i>Paracornitermes</i> 两条主支双系演化，并与大白蚁亚科（Macrotermitinae）关系最密切（注：现代分类已将 <i>Syntermes</i>、<i>Procornitermes</i> 等迁入聚白蚁亚科 Syntermitinae）。",
+     "text_en": "According to the abstract of Sen-Sarma (1968), an early phylogenetic hypothesis based on imago–worker mandibles proposed a diphyletic origin of Nasutitermitinae sensu lato from <i>Syntermes</i> via two main branches (<i>Procornitermes</i> and <i>Paracornitermes</i>), with Macrotermitinae viewed as the closest ally (note: <i>Syntermes</i> and <i>Procornitermes</i> are now placed in Syntermitinae).",
+     "text_es": "Según el resumen de Sen-Sarma (1968), una hipótesis temprana basada en las mandíbulas de alados y obreros propuso un origen difilético de Nasutitermitinae sensu lato a partir de <i>Syntermes</i> mediante dos ramas (<i>Procornitermes</i> y <i>Paracornitermes</i>), considerando a Macrotermitinae como su pariente más próximo (actualmente <i>Syntermes</i> y <i>Procornitermes</i> pertenecen a Syntermitinae).",
+     "src": [
+      "S1660"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新几内亚喜蚁隐翅虫的宿主关联（据摘要）",
+   "heading_en": "Host associations of termitophilous Pseudoperinthini beetles in New Guinea (from abstract)",
+   "heading_es": "Asociaciones de escarabajos termitófilos Pseudoperinthini en Nueva Guinea (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Bourguignon 与 Roisin（2006）研究，修订了新几内亚喜蚁隐翅虫族（Pseudoperinthini，鞘翅目：隐翅虫科），新增报道 5 个种（含 4 个新种，归入 <i>Pseudoperinthus</i>、<i>Austrointhus</i> 及新属 <i>Papuinthus</i>），全部发现于象白蚁亚科（Nasutitermitinae）的象白蚁属（<i>Nasutitermes</i>）、冢白蚁属（<i>Tumulitermes</i>）、新几内亚白蚁属（<i>Niuginitermes</i>）和木象白蚁属（<i>Diwaitermes</i>）巢内。部分喜蚁隐翅虫分布广泛且寄生多种近缘宿主，而另一些则分布狭窄且具宿主种特异性。",
+     "text_en": "According to the abstract of Bourguignon and Roisin (2006), revision of the termitophilous staphylinid tribe Pseudoperinthini in New Guinea reported five additional species (four new to science across <i>Pseudoperinthus</i>, <i>Austrointhus</i>, and the new genus <i>Papuinthus</i>), all associated with nests of the Nasutitermitinae genera <i>Nasutitermes</i>, <i>Tumulitermes</i>, <i>Niuginitermes</i>, and <i>Diwaitermes</i>. Some species were widespread across several related hosts, whereas others appeared narrowly distributed and host-specific.",
+     "text_es": "Según el resumen de Bourguignon y Roisin (2006), la revisión de la tribu termitófila Pseudoperinthini (Coleoptera: Staphylinidae) en Nueva Guinea añadió cinco especies (cuatro nuevas para la ciencia en <i>Pseudoperinthus</i>, <i>Austrointhus</i> y el nuevo género <i>Papuinthus</i>), todas asociadas a nidos de los géneros de Nasutitermitinae <i>Nasutitermes</i>, <i>Tumulitermes</i>, <i>Niuginitermes</i> y <i>Diwaitermes</i>. Algunas mostraron amplia distribución y varios hospedadores afines, mientras que otras parecieron restringidas y específicas.",
+     "src": [
+      "S1783"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1154",
+   "citation": "dos Santos, C. A. & Costa-Leonardo, A. M. 2006. Anatomy of the frontal gland and ultramorphology of the frontal tube in the soldier caste of species of Nasutitermitinae (Isoptera, Termitidae). Microscopy Research and Technique.",
+   "url": "https://doi.org/10.1002/jemt.20365"
+  },
+  {
+   "id": "S1660",
+   "citation": "Sen-Sarma, P. K. 1968. Phylogenetic relationship of the termite genera of the subfamily Nasutitermitinae (Isoptera: Termitidae). Oriental Insects.",
+   "url": "https://doi.org/10.1080/00305316.1968.10433868"
+  },
+  {
+   "id": "S1783",
+   "citation": "Bourguignon, T. & Roisin, Y. 2006. Revision of the termitophilous tribe Pseudoperinthini (Coleoptera: Staphylinidae) in New Guinea. Insect Systematics & Evolution.",
+   "url": "https://doi.org/10.1163/187631206788831461"
   }
  ],
  "originals": [

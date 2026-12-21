@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "寄居衣鱼宿主记录",
+   "heading_en": "Inquiline silverfish host record",
+   "heading_es": "Registro como hospedador de pececillo de plata inquilino",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Smith（2026）整理的分类处理记录，奥里维尔基齿白蚁（<i>Basidentitermes aurivillii</i>）为衣鱼 <i>Lasiotheus brachyurus</i>（1918 年采自加纳阿布里 Aburi）的模式宿主；生态记录表明该衣鱼与奥里维尔基齿白蚁（<i>Basidentitermes aurivillii</i>）共栖寄居，亦见于方白蚁属（<i>Cubitermes</i>）的废弃巢内。",
+     "text_en": "According to the abstract of Smith (2026), <i>Basidentitermes aurivillii</i> is the type host of the silverfish <i>Lasiotheus brachyurus</i> (type locality Aburi, Ghana, 1918), which lives as an inquiline with <i>Basidentitermes aurivillii</i> and is also recorded in abandoned nests of <i>Cubitermes</i> species.",
+     "text_es": "Según el resumen de Smith (2026), <i>Basidentitermes aurivillii</i> es el hospedador tipo del tisanuro <i>Lasiotheus brachyurus</i> (localidad tipo Aburi, Ghana, 1918), que vive como inquilino junto con <i>Basidentitermes aurivillii</i> y también se ha registrado en nidos abandonados de especies de <i>Cubitermes</i>.",
+     "src": [
+      "S0935"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0935",
+   "citation": "Smith, G. B. 2026. Lasiotheus brachyurus. Plazi TreatmentBank.",
+   "url": "http://treatment.plazi.org/id/1C13C956E09DFF4FFF423283FB93FCDA"
+  }
+ ]
+}

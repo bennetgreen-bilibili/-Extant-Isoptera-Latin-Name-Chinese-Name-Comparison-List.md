@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "虫粪酯酶活性用于新鲜度判定（据摘要）",
+   "heading_en": "Esterase activity in frass for freshness estimation (from abstract)",
+   "heading_es": "Actividad esterasa en excrementos para estimar su frescura (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Novoselov、Iline 与 Phillips（2013）研究，检验利用虫粪酯酶活性判断木材害虫虫粪新鲜度的可行性。针对布龙木白蚁（<i>Kalotermes brouni</i>）与未料胄白蚁（<i>Stolotermes inopinus</i>）两种白蚁，均在 1 天龄的新鲜虫粪中检测到活性酯酶，而在 1 个月龄虫粪中未检测到，表明该方法在评估白蚁根除或熏蒸防效方面具明显开发潜力。",
+     "text_en": "According to the abstract of Novoselov, Iline, and Phillips (2013), esterase enzyme activity was tested as an indicator of frass age in two termites, <i>Kalotermes brouni</i> and <i>Stolotermes inopinus</i>, alongside two weevils. In both termite species, active esterases were detected in 1-day-old frass but absent from 1-month-old frass, indicating clear potential for developing a test to verify eradication or fumigation success.",
+     "text_es": "Según el resumen de Novoselov, Iline y Phillips (2013), se evaluó la actividad esterasa como indicador de la antigüedad de los excrementos (frass) en dos termitas, <i>Kalotermes brouni</i> y <i>Stolotermes inopinus</i>, junto con dos gorgojos. En ambas termitas se detectaron esterasas activas en muestras de 1 día de edad pero no en las de 1 mes, mostrando potencial para monitorear la eficacia de tratamientos de erradicación o fumigación.",
+     "src": [
+      "S1779"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1779",
+   "citation": "Novoselov, M. A., Iline, I. I. & Phillips, C. B. 2013. How fresh is that frass. Proceedings of the New Zealand Plant Protection 66.",
+   "url": "https://doi.org/10.30843/nzpp.2013.66.5679"
+  }
+ ]
+}

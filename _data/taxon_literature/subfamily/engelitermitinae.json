@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "亚科建立与系统发育位置",
+   "heading_en": "Subfamily establishment and phylogenetic position",
+   "heading_es": "Establecimiento de la subfamilia y posición filogenética",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Romero Arias 等（2023）研究，恩格尔白蚁亚科（<i>Engelitermitinae</i>）系为非洲白蚁科（<i>Termitidae</i>）新属新种赞博恩格尔白蚁（<i>Engelitermes zambo</i>）所建立的新亚科；基于 4 份样本序列的系统发育树虽自举支持率较低，但仍将恩格尔白蚁属（<i>Engelitermes</i>）置于长枝上并与剪白蚁属（<i>Forficulitermes</i>）互为姐妹群（二者工蚁肠道结构相似），该姐妹群又与包括方白蚁亚科（<i>Cubitermitinae</i>）、象白蚁亚科（<i>Nasutitermitinae</i>）、聚白蚁亚科（<i>Syntermitinae</i>）及其他白蚁亚科（<i>Termitinae</i>）在内的支系互为姐妹群，而恩格尔白蚁属（<i>Engelitermes</i>）兵蚁外观则似头白蚁属（<i>Cephalotermes</i>）。",
+     "text_en": "According to the abstract of Romero Arias et al. (2023), <i>Engelitermitinae</i> was established as a new subfamily for the African <i>Termitidae</i> species <i>Engelitermes zambo</i>; phylogenetic trees including sequences from four samples placed <i>Engelitermes</i> on a long branch sister to <i>Forficulitermes</i> (albeit with low bootstrap support, yet corroborated by similar worker gut structure), together forming the sister group to a clade comprising <i>Cubitermitinae</i>, <i>Nasutitermitinae</i>, <i>Syntermitinae</i>, and all other <i>Termitinae</i>, whereas <i>Engelitermes</i> soldiers resemble those of <i>Cephalotermes</i>.",
+     "text_es": "Según el resumen de Romero Arias et al. (2023), <i>Engelitermitinae</i> se estableció como nueva subfamilia para la especie africana de <i>Termitidae</i> <i>Engelitermes zambo</i>; los árboles filogenéticos que incluyeron secuencias de cuatro muestras ubicaron a <i>Engelitermes</i> en una rama larga como grupo hermano de <i>Forficulitermes</i> (aunque con bajo soporte bootstrap, pero respaldado por la estructura intestinal similar de sus obreras), formando ambos el grupo hermano de un clado que incluye <i>Cubitermitinae</i>, <i>Nasutitermitinae</i>, <i>Syntermitinae</i> y las demás <i>Termitinae</i>, mientras que los soldados de <i>Engelitermes</i> se asemejan a los de <i>Cephalotermes</i>.",
+     "src": [
+      "S0030"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0030",
+   "citation": "Romero Arias, J., Hellemans, S., Kaymak, E., Akama, P. D., Bourguignon, T., Roisin, Y., Scheffrahn, R. H. & Šobotník, J. 2023. Mitochondrial phylogenetics position a new Afrotropical termite species into its own subfamily, the Engelitermitinae (Blattodea: Termitidae). Systematic Entomology.",
+   "url": "https://doi.org/10.1111/syen.12607"
+  }
+ ]
+}

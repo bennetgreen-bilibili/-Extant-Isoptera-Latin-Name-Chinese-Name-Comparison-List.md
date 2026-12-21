@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-14",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "觅食与巢域",
@@ -30,6 +30,59 @@
      "text_es": "Según el resumen, Richardson y Levitan (1994) indican que <i>Trinervitermes trinervoides</i> constituye más del 90% de la dieta del proteles sudafricano (<i>Proteles cristatus</i>), aunque sus soldados producen una secreción defensiva química eficaz que impide a la mayoría de los mirmecófagos especializarse en la especie; al mezclar homogeneizado de soldados en la dieta a distintas concentraciones, los otociones (<i>Otocyon megalotis</i>) lo rechazaron, las civetas africanas (<i>Civettictis civetta</i>) toleraron el 1,0% y los proteles toleraron más del 7,5%, lo que apoya la hipótesis de que los proteles ancestrales se preadaptaron a esas sustancias tóxicas a través de ancestros vivérridos."
     }
    ]
+  },
+  {
+   "heading": "后肠宏基因组糖苷水解酶与阿魏酸酯酶",
+   "heading_en": "Hindgut metagenomic glycoside hydrolases and feruloyl esterases",
+   "heading_es": "Hidrolasas de glucósidos y feruloilesterasas metagenómicas del intestino posterior",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Rashamuse 等（2017）研究，对似三脉三脉白蚁（<i>Trinervitermes trinervoides</i>）后肠细菌共生体宏基因组进行功能筛选，共发现 25 个纤维素酶与半纤维素酶开放阅读框，归属 14 个糖苷水解酶（GH）家族（含 8 个 GH5 和 4 个 GH9）。其中 GH11（Xyl1）为由 1 个催化域与 2 个碳水化合物结合域（CBM）组成的多模块 β-1,4-木聚糖酶，最适 pH 6、最适温度 50 ℃。",
+     "text_en": "According to the abstract of Rashamuse et al. (2017), functional metagenomic screening of hindgut bacterial symbionts of <i>Trinervitermes trinervoides</i> discovered 25 cellulase and hemicellulase open reading frames across 14 glycoside hydrolase (GH) families (including eight GH5 and four GH9). In particular, GH11 (Xyl1) was characterized as a multimodular β-1,4-xylanase carrying two carbohydrate-binding modules (CBMs), optimal at pH 6 and 50 °C.",
+     "text_es": "Según el resumen de Rashamuse et al. (2017), el cribado metagenómico funcional de simbiontes bacterianos intestinales de <i>Trinervitermes trinervoides</i> identificó 25 enzimas celulolíticas y hemicelulolíticas en 14 familias GH (ocho GH5 y cuatro GH9). Destacó GH11 (Xyl1), una β-1,4-xilanasa multimodular con dos módulos de unión a carbohidratos, óptima a pH 6 y 50 °C.",
+     "src": [
+      "S1372"
+     ]
+    },
+    {
+     "text": "据摘要，根据 Rashamuse 等（2014）研究，自似三脉三脉白蚁（<i>Trinervitermes trinervoides</i>）后肠共生菌宏基因组文库筛选出 7 个阿魏酸酯酶（FAE）阳性 fosmid 克隆（编码 260–274 个氨基酸、28.9–31.4 kDa，均含经典 G-x-S-x-G 丝氨酸水解酶基序）。成功异源表达的 6 个酶最适温度为 40–70 ℃、最适 pH 6.5–8.0，底物偏好顺序为芥子酸甲酯 > 阿魏酸甲酯 > 阿魏酸乙酯。",
+     "text_en": "According to the abstract of Rashamuse et al. (2014), metagenomic screening of hindgut symbionts from <i>Trinervitermes trinervoides</i> yielded seven feruloyl esterase (FAE) fosmid clones (260–274 aa, 28.9–31.4 kDa) containing the classical G-x-S-x-G motif. Six heterologously expressed enzymes displayed optima of 40–70 °C and pH 6.5–8.0, with substrate preference ordered methyl sinapate > methyl ferulate > ethyl ferulate.",
+     "text_es": "Según el resumen de Rashamuse et al. (2014), el cribado metagenómico de simbiontes de <i>Trinervitermes trinervoides</i> identificó siete clones con actividad feruloilesterasa (260–274 aa, motivo G-x-S-x-G). Seis enzimas expresadas mostraron óptimos de 40–70 °C y pH 6,5–8,0, prefiriendo sinapato de metilo > ferulato de metilo > ferulato de etilo.",
+     "src": [
+      "S1377"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "无地下部分蚁丘的季节性保温特征",
+   "heading_en": "Thermal buffering in wholly epigeal mounds",
+   "heading_es": "Amortiguación térmica en montículos totalmente epigeos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Field 与 Duncan（2013）研究，在南非约翰内斯堡自然保护区测定的 6 座似三脉三脉白蚁（<i>Trinervitermes trinervoides</i>）蚁丘因基岩浅埋而完全限于地表、无地下巢体，幼体与蚁后位于地表交界处的蚁丘核心。核心温度在月内保持稳定但随季节波动（5 月维持在约 20 ℃，10 月约 30 ℃），且空置蚁丘核心温度亦较稳定、大蚁丘日温差更小，显示其保温缓冲主要依赖蚁丘结构本身的隔热性能。",
+     "text_en": "According to the abstract of Field and Duncan (2013), six mounds of <i>Trinervitermes trinervoides</i> studied in Johannesburg, South Africa, were wholly restricted to the soil surface due to shallow bedrock, with brood and queen at the core–soil interface. Core temperatures remained stable within months while fluctuating seasonally (20 °C in May to 30 °C in October); uninhabited mounds also maintained relatively constant core temperatures, indicating thermal buffering derives from mound insulation.",
+     "text_es": "Según el resumen de Field y Duncan (2013), seis montículos de <i>Trinervitermes trinervoides</i> en Johannesburgo (Sudáfrica) carecían de componente subterráneo por la roca madre somera, albergando crías y reina en el núcleo superficial. Las temperaturas del núcleo se mantuvieron estables dentro de cada mes (20 °C en mayo; 30 °C en octubre), atribuyéndose el efecto amortiguador al aislamiento del propio montículo.",
+     "src": [
+      "S1644"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "蚁丘尺寸与火灾存活率关系",
+   "heading_en": "Mound size and fire survival",
+   "heading_es": "Tamaño del montículo y supervivencia al fuego",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 de la Fontaine 与 Edwards（2022）研究（预印本），在南非马坎达（Makhanda）4 个样地调查 207 座似三脉三脉白蚁（<i>Trinervitermes trinervoides</i>）与弓白蚁属（<i>Amitermes</i>）蚁丘显示，无论是过火还是未过火样地，存活蚁丘均显著大于死亡蚁丘；且至少在其中 1 个物种中，蚁丘尺寸等级与过火样地存活率强相关而在未过火样地中无此关联，提示蚁丘尺寸有助于抵御火灾。",
+     "text_en": "According to the abstract of de la Fontaine and Edwards (2022; preprint), surveying 207 mounds of <i>Trinervitermes trinervoides</i> and <i>Amitermes</i> sp. across burnt and unburnt plots in Makhanda, South Africa, showed that live mounds were significantly larger than dead mounds in both plot types. For at least one species, survivorship correlated strongly with mound size class in burnt plots only, suggesting mound size influences fire survival.",
+     "text_es": "Según el resumen de de la Fontaine y Edwards (2022; preimpresión), el muestreo de 207 montículos de <i>Trinervitermes trinervoides</i> y <i>Amitermes</i> sp. en Sudáfrica mostró que los montículos vivos fueron significativamente mayores que los muertos, correlacionándose el tamaño con la supervivencia en parcelas quemadas para al menos una especie.",
+     "src": [
+      "S1964"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -42,6 +95,26 @@
    "id": "S0233",
    "citation": "Richardson, P. R. K.; Levitan, C. D. 1994. Tolerance of Aardwolves to Defense Secretions of Trinervitermes trinervoides. Journal of Mammalogy.",
    "doi": "10.2307/1382238"
+  },
+  {
+   "id": "S1372",
+   "citation": "Rashamuse, K., Sanyika, T. W., Mathiba, K., Ngcobo, T., Mtimka, S., & Brady, D. 2017. Metagenomic mining of glycoside hydrolases from the hindgut bacterial symbionts of a termite (Trinervitermes trinervoides) and the characterization of a multimodular β-1,4-xylanase (GH11). Biotechnology and Applied Biochemistry.",
+   "url": "https://doi.org/10.1002/bab.1480"
+  },
+  {
+   "id": "S1377",
+   "citation": "Rashamuse, K., Ronneburg, T., Sanyika, W., Mathiba, K., Mmutlane, E., & Brady, D. 2014. Metagenomic mining of feruloyl esterases from termite enteric flora. Applied Microbiology and Biotechnology.",
+   "url": "https://doi.org/10.1007/s00253-013-4909-7"
+  },
+  {
+   "id": "S1644",
+   "citation": "Field, M. A., & Duncan, F. D. 2013. Does thermoregulation occur in the mounds of the harvester termite, Trinervitermes trinervoides (Sjöstedt) (Isoptera: Termitidae)? African Entomology.",
+   "url": "https://doi.org/10.4001/003.021.0110"
+  },
+  {
+   "id": "S1964",
+   "citation": "de la Fontaine, B., & Edwards, S. 2022. Does the size of termite mounds affect chances of fire survival? A study of two southern African mound-building termite (Termitidae) species. bioRxiv (preprint).",
+   "url": "https://doi.org/10.1101/2022.07.08.495810"
   }
  ]
 }

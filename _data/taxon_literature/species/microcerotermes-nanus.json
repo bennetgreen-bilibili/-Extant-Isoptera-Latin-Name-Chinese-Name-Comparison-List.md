@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "筑巢生态与侵占行为",
+   "heading_en": "Nesting ecology and nest-usurping behavior",
+   "heading_es": "Ecología de nidificación y usurpación de nidos",
+   "paragraphs": [
+    {
+     "text": "根据 Hill（1927）研究，侏儒锯白蚁（<i>Microcerotermes nanus</i>）最初根据采自地面倒落椰子下的一小群兵蚁与工蚁描述，其有翅成虫随后于 1914 年 10 月 30 日在澳大利亚北领地达尔文（Darwin）采集。该研究记录了该种显著的侵巢习性：在岩石山脊上的白蚁巢（蚁丘）内，侏儒锯白蚁（<i>Microcerotermes nanus</i>）与另一白蚁巢群共占巢体下半部，并在顶部废弃蚁道中堆积着大量原巢主兵蚁和工蚁的头壳。1913 年 9 月 9 日在附近一处竹丛中（蚁丘高 14 英寸，受周围竹竿影响呈不规则形态）又发现一巢群占据了另一处白蚁巢的大部分空间，废弃蚁道内同样存放着许多原巢主的头壳，表明侏儒锯白蚁（<i>Microcerotermes nanus</i>）在侵巢过程中具有主动攻击性。",
+     "text_en": "According to Hill (1927), <i>Microcerotermes nanus</i> was originally described from a small colony of soldiers and workers found beneath a coconut lying on the ground, with the alate caste subsequently collected on 30 October 1914 at Darwin, Northern Territory, Australia. Hill documented striking nest-usurping behavior: inside a termitarium on a rocky ridge, a colony of <i>Microcerotermes nanus</i> shared the lower half with another termite colony while numerous heads of soldiers and workers of the original occupants lay in disused galleries near the apex. On 9 September 1913, another colony was found nearby occupying the greater part of an active termitarium built in a clump of giant bamboos (14 inches high and irregular in shape), with many heads of the original occupants stored in disused galleries, indicating that <i>Microcerotermes nanus</i> acted as the aggressor.",
+     "text_es": "Según Hill (1927), <i>Microcerotermes nanus</i> fue descrita originalmente a partir de una pequeña colonia de soldados y obreros hallada bajo un coco caído en el suelo, recolectándose posteriormente los alados el 30 de octubre de 1914 en Darwin, Territorio del Norte, Australia. Hill documentó un llamativo comportamiento usurpador: en un termitero situado sobre una cresta rocosa, una colonia de <i>Microcerotermes nanus</i> compartía la mitad inferior con otra colonia mientras numerosas cabezas de soldados y obreros de los ocupantes originales se acumulaban en galerías abandonadas cerca del ápice. El 9 de septiembre de 1913 se halló cerca otra colonia ocupando la mayor parte de un termitero activo construido entre bambúes gigantes (14 pulgadas de alto y forma irregular), con muchas cabezas de los ocupantes originales almacenadas en galerías en desuso, lo que indica un papel agresor por parte de <i>Microcerotermes nanus</i>.",
+     "src": [
+      "S0515"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0515",
+   "citation": "Hill, G. F. 1927. Termites from the Australian region.—Part I. Memoirs of the National Museum, Melbourne 7: 5–120.",
+   "url": "https://archive.org/details/biostor-113330"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "分布新记录与形态",
+   "heading_en": "New distribution record and morphology",
+   "heading_es": "Nuevo registro de distribución y morfología",
+   "paragraphs": [
+    {
+     "text": "据摘要，Bhanupriya 等（2022）首次在印度哈里亚纳邦南部榕树上采获并记录埃默森乳白蚁（<i>Coptotermes emersoni</i>），该研究当时将其置于广义鼻白蚁科（Rhinotermitidae），按 2024 年分类拆分，乳白蚁属（<i>Coptotermes</i>）现置于异白蚁科（Heterotermitidae）。对兵蚁体长、头长、体色、触角节数、端距、跗节数及头宽体宽的形态测量分析表明，该种兵蚁右上颚具 2 个圆齿、左上颚具 5 个圆齿，在乳白蚁属（<i>Coptotermes</i>）内具鉴别意义。",
+     "text_en": "According to the abstract of Bhanupriya et al. (2022), <i>Coptotermes emersoni</i> was recorded for the first time from Southern Haryana, India, from specimens trapped on a banyan tree. The study treated it within Rhinotermitidae sensu lato, whereas following the 2024 taxonomic split <i>Coptotermes</i> is now placed in Heterotermitidae. Soldier morphometrics—covering body length, head length with and without mandibles, pigmentation, antennal segments, tibial spur, tarsal segments, head width, and body width—showed two crenulations on the right mandible and five crenulations on the left mandible, distinguishing it from other species in <i>Coptotermes</i>.",
+     "text_es": "Según el resumen de Bhanupriya et al. (2022), <i>Coptotermes emersoni</i> se registró por primera vez en el sur de Haryana, India, a partir de especímenes capturados en un baniano. El estudio la situó en Rhinotermitidae sensu lato, mientras que tras la división taxonómica de 2024 <i>Coptotermes</i> se incluye ahora en Heterotermitidae. La morfometría de los soldados —longitud corporal, longitud cefálica con y sin mandíbulas, pigmentación, segmentos antenales, espolón tibial, segmentos tarsales y anchura cefálica y corporal— mostró dos crenulaciones en la mandíbula derecha y cinco en la mandíbula izquierda, lo que la distingue dentro de <i>Coptotermes</i>.",
+     "src": [
+      "S1255"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1255",
+   "citation": "Bhanupriya, Kakkar, N., & Gupta, S. K. 2022. A new record of termite Coptotermes emersoni Ahmed. Indian Journal of Entomology.",
+   "url": "https://doi.org/10.55446/ije.2022.685"
+  }
+ ]
+}

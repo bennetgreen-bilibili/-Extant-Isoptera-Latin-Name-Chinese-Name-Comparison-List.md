@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与模式产地",
+   "heading_en": "Original description and type locality",
+   "heading_es": "Descripción original y localidad tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Sjöstedt（1913）研究，开赛小白蚁（<i>Microtermes kasaiensis</i>）最初置于旧属 <i>Eutermes</i>（当时记为 <i>Eutermes kasaiensis</i>，现置于小白蚁属（<i>Microtermes</i>）），标本采自比属刚果开赛地区孔杜埃（Kondué，E. Luja 采）及加丹加伊丽莎白维尔（Elisabethville，1912 年 3 月 20 日，J. Bequaert 采）。兵蚁体长 3.5 mm，头连上颚长 1.45–1.50 mm（不含上颚 1 mm），头宽 0.65 mm，前胸背板马鞍形且前叶中央深凹；工蚁体长 3 mm，头长 1 mm、宽 0.65 mm，触角 13 节（第 3 节最短）。",
+     "text_en": "According to Sjöstedt (1913), <i>Microtermes kasaiensis</i> was originally described as <i>Eutermes kasaiensis</i> (now in <i>Microtermes</i>) from Kondué, Kasai (E. Luja), and Elisabethville, Katanga (20 March 1912, J. Bequaert), Belgian Congo. Soldiers measure 3.5 mm long, head with mandibles 1.45–1.50 mm (without mandibles 1 mm), head width 0.65 mm, with a saddle-shaped pronotum deeply notched at the center of the anterior lobe. Workers measure 3 mm long (head 1 mm long, 0.65 mm wide) with 13-segmented antennae (third segment shortest).",
+     "text_es": "Según Sjöstedt (1913), <i>Microtermes kasaiensis</i> fue descrita originalmente como <i>Eutermes kasaiensis</i> (actualmente en <i>Microtermes</i>) de Kondué, Kasai (E. Luja), y Elisabethville, Katanga (20 de marzo de 1912, J. Bequaert), Congo Belga. Los soldados miden 3,5 mm, cabeza con mandíbulas 1,45–1,50 mm (sin ellas 1 mm), anchura cefálica 0,65 mm, con pronoto en silla de montar profundamente escotado en el lóbulo anterior. Las obreras miden 3 mm (cabeza 1 × 0,65 mm) con antenas de 13 artejos (tercero más corto).",
+     "src": [
+      "S0644"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0644",
+   "citation": "Sjöstedt, Y. 1913. Über Termiten aus dem inneren Kongo, Rhodesia und Deutsch-Ostafrika. Revue Zoologique Africaine, 2: 354–391.",
+   "url": "https://doi.org/10.5281/zenodo.16268487"
+  }
+ ]
+}

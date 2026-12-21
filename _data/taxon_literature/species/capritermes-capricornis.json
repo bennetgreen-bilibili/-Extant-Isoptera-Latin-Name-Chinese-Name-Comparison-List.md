@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "模式种地位",
+   "heading_en": "Type species status",
+   "heading_es": "Condición de especie tipo",
+   "paragraphs": [
+    {
+     "text": "根据 Wasmann（1897）研究，山羊角扭白蚁（<i>Capritermes capricornis</i>，最初由 Wasmann 于 1893 年记作旧名 <i>Eutermes capricornis</i>）被指定为新建立的扭白蚁亚属（现扭白蚁属 <i>Capritermes</i>）的模式种，分布于马达加斯加。",
+     "text_en": "According to Wasmann (1897), <i>Capritermes capricornis</i> (originally described by Wasmann in 1893 as <i>Eutermes capricornis</i>) from Madagascar was designated as the type species of the newly established subgenus (now genus) <i>Capritermes</i>.",
+     "text_es": "Según Wasmann (1897), <i>Capritermes capricornis</i> (descrita originalmente por Wasmann en 1893 como <i>Eutermes capricornis</i>), procedente de Madagascar, fue designada como especie tipo del recién establecido subgénero (hoy género) <i>Capritermes</i>.",
+     "src": [
+      "S0520"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "取食功能群与氧化亚氮（N₂O）排放",
+   "heading_en": "Feeding guild and nitrous oxide emissions",
+   "heading_es": "Gremio trófico y emisiones de óxido nitroso",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Brauman 等（2015）研究，对 14 种不同食性白蚁的离体培养测定显示食土白蚁（排放 13.14–117.62 ng N₂O-N·d⁻¹·g⁻¹ 干重，以方白蚁属 <i>Cubitermes</i> 最高）和培菌白蚁（39.61–65.61）为 N₂O 排放源，而食木白蚁则为净吸收汇；将活体白蚁与蚁丘土共同培养可使食土白蚁排放提高 6–13 倍（以山羊角扭白蚁 <i>Capritermes capricornis</i> 增幅最大），培菌白蚁提高 14–34 倍。",
+     "text_en": "According to the abstract of Brauman et al. (2015), incubations of 14 termite species revealed soil-feeders (13.14–117.62 ng N₂O-N d⁻¹ g⁻¹ dry wt., highest in <i>Cubitermes</i> spp.) and fungus-growers (39.61–65.61) as N₂O emitters, whereas wood-feeders were net consumers; co-incubation with mound material raised emissions 6–13-fold in soil-feeders (highest increase in <i>Capritermes capricornis</i>) and 14–34-fold in fungus-growers.",
+     "text_es": "Según el resumen de Brauman et al. (2015), la incubación de 14 especies mostró que geófagas (13.14–117.62 ng N₂O-N d⁻¹ g⁻¹ peso seco, máximo en <i>Cubitermes</i> spp.) y cultivadoras de hongos (39.61–65.61) emiten N₂O, mientras las xilófagas lo consumen; incubarlas con su montículo multiplicó la emisión por 6–13 en geófagas (máximo aumento en <i>Capritermes capricornis</i>).",
+     "src": [
+      "S1609"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0520",
+   "citation": "Wasmann, E. 1897. Termiten von Madagaskar und Ostafrika. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 21(1): 137–182.",
+   "url": "https://archive.org/details/biostor-184523"
+  },
+  {
+   "id": "S1609",
+   "citation": "Brauman, A., Majeed, M. Z., Buatois, B., Robert, A., Pablo, A.-L. & Miambi, E. 2015. Nitrous Oxide (N2O) Emissions by Termites: Does the Feeding Guild Matter? PLoS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0144340"
+  }
+ ]
+}

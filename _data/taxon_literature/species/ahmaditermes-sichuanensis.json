@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "纤维素酶活性与肠道分布",
+   "heading_en": "Cellulase activity and gut compartmentalization",
+   "heading_es": "Actividad celulasa y compartimentación intestinal",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Li 等（2015）研究（文中沿用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年已将乳白蚁属 <i>Coptotermes</i> 移入异白蚁科 <i>Heterotermitidae</i>），比较 3 种食木白蚁工蚁发现，高等白蚁四川钝颚白蚁（<i>Ahmaditermes sichuanensis</i>）总纤维素酶活性显著高于截头堆砂白蚁（<i>Cryptotermes domesticus</i>）和台湾乳白蚁（<i>Coptotermes formosanus</i>）；其内切-β-1,4-葡聚糖酶主位于中肠而 β-葡萄糖苷酶主位于头部/前肠，明显不同于两种低等白蚁。",
+     "text_en": "According to the abstract of Li et al. (2015) (then placing <i>Coptotermes</i> in the broad <i>Rhinotermitidae</i> prior to its 2024 transfer to <i>Heterotermitidae</i>), total cellulase activity of the higher termite <i>Ahmaditermes sichuanensis</i> was markedly higher than in <i>Cryptotermes domesticus</i> and <i>Coptotermes formosanus</i>, with endo-β-1,4-glucanase concentrated in the midgut (versus hindgut in lower termites) and β-glucosidase in the head/foregut (versus midgut).",
+     "text_es": "Según el resumen de Li et al. (2015) (ubicando entonces a <i>Coptotermes</i> en <i>Rhinotermitidae</i> en sentido amplio previo al traslado de 2024 a <i>Heterotermitidae</i>), la actividad celulasa total de <i>Ahmaditermes sichuanensis</i> superó marcadamente a <i>Cryptotermes domesticus</i> y <i>Coptotermes formosanus</i>, concentrándose la endo-β-1,4-glucanasa en el intestino medio y la β-glucosidasa en cabeza/intestino anterior.",
+     "src": [
+      "S1808"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1808",
+   "citation": "Li, Z.-Q., Zeng, W.-H., Zhong, J., Liu, B.-R., Li, Q. & Xiao, W.-L. 2015. Cellulase Activity in Higher and Lower Wood-Feeding Termites. Sociobiology 59(4).",
+   "url": "https://doi.org/10.13102/sociobiology.v59i4.886"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "建属记述与消化道特征（据摘要）",
+   "heading_en": "Genus establishment and gut characters (from abstract)",
+   "heading_es": "Establecimiento del género y caracteres digestivos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Duran-Bautista 等（2026）研究，肠棘白蚁属（<i>Ekueitermes</i>）以阿莱罗辛肠棘白蚁（<i>Ekueitermes alerosinus</i>）作为哥伦比亚无兵蚁白蚁新属新种建立；其鉴别特征包括混合节段具短而未膨大的中肠舌、极短管状的 P1、明显管状的肠瓣座，以及肠瓣结构具 6 个垫片（各带 7–17 枚掌状排列的骨化刺与多边形鳞片）；COI 与 16S 联合系统发育分析支持其与岛生间断白蚁（<i>Disjunctitermes insularis</i>）互为姐妹群。",
+     "text_en": "According to the abstract of Duran-Bautista et al. (2026), <i>Ekueitermes</i> was described from Colombia for <i>Ekueitermes alerosinus</i> based on morphological and molecular evidence; diagnostic characters include a mixed segment with a short non-inflated mesenteric tongue, a very short tubular P1, a well-differentiated tubular enteric valve seating, and an enteric valve armature with six cushions bearing 7–17 palmate sclerotized spines and polygonal scales. Concatenated COI and 16S phylogenies recover it as a distinct terminal sister to <i>Disjunctitermes insularis</i>.",
+     "text_es": "Según el resumen de Duran-Bautista et al. (2026), <i>Ekueitermes</i> se describió de Colombia para <i>Ekueitermes alerosinus</i> con evidencia morfológica y molecular; sus caracteres diagnósticos incluyen un segmento mixto con lengua mesentérica corta y no inflamada, un P1 muy corto y tubular, un asiento tubular bien diferenciado de la válvula entérica y una armadura valvular con seis cojinetes provistos de 7–17 espinas esclerotizadas dispuestas de forma palmada y escamas poligonales. Las filogenias concatenadas de COI y 16S la recuperan como grupo hermano de <i>Disjunctitermes insularis</i>.",
+     "src": [
+      "S0053"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0053",
+   "citation": "Duran-Bautista, E. H., Celis-Daza, F., Poveda Quezada, N. S., Ortiz-Morea, F. A., Scheffrahn, R. H. & Castro, D. 2026. Ekueitermes alerosinus, a new genus and species of soldierless termite from Colombia (Isoptera, Termitidae, Apicotermitinae). ZooKeys 1292.",
+   "url": "https://doi.org/10.3897/zookeys.1292.195853"
+  }
+ ]
+}

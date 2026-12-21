@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "农作物危害记录",
@@ -15,6 +15,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "印度库马翁地区新记录",
+   "heading_en": "New distributional record for Kumaon, Uttarakhand",
+   "heading_es": "Nuevo registro distribucional en Kumaon, Uttarakhand",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Thakur 等（2009）研究，在印度北阿坎德邦库马翁丘陵共记录 4 科 9 属 15 种白蚁，其中奇异漠白蚁（<i>Eremotermes paradoxalis</i>）、细颚锯白蚁（<i>Microcerotermes tenuignathus</i>）、<i>Angulitermes akhorisainesis</i> 和瓦隆土白蚁（<i>Odontotermes wallonensis</i>）共 4 种为该地区首次分布记录。",
+     "text_en": "According to the abstract of Thakur et al. (2009), surveys of Kumaon Hills, Uttarakhand, India recorded 15 species across four families and nine genera, with <i>Eremotermes paradoxalis</i>, <i>Microcerotermes tenuignathus</i>, <i>Angulitermes akhorisainesis</i>, and <i>Odontotermes wallonensis</i> reported for the first time from Kumaon.",
+     "text_es": "Según el resumen de Thakur et al. (2009), los muestreos en las colinas de Kumaon, Uttarakhand, India, registraron 15 especies en cuatro familias y nueve géneros, siendo <i>Eremotermes paradoxalis</i>, <i>Microcerotermes tenuignathus</i>, <i>Angulitermes akhorisainesis</i> y <i>Odontotermes wallonensis</i> nuevos registros para la región.",
+     "src": [
+      "S1813"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0741",
    "citation": "Chhotani, O. B. 1980. Termite Pests of Agriculture in the Indian Region and their Control. Zoological Survey of India, Technical Monograph No. 4.",
    "url": "https://archive.org/details/dli.zoological.tcm.004"
+  },
+  {
+   "id": "S1813",
+   "citation": "Thakur, R., Kumar, S. & Tyagi, V. 2009. Termites fauna of Kumaon, Uttarakhand (Insecta: Isoptera). Indian Journal of Forestry.",
+   "url": "https://doi.org/10.54207/bsmps1000-2009-wqkg48"
   }
  ]
 }

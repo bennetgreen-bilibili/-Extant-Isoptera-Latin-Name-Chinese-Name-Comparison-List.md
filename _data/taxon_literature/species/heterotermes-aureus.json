@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "天然木材偏好",
@@ -61,6 +61,81 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "耐久诱饵基质取食与致死性",
+   "heading_en": "Palatability and efficacy of durable bait matrix",
+   "heading_es": "Palatabilidad y eficacia de una matriz de cebo duradera",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Hamm 等（2013）研究（当时沿用广义鼻白蚁科 <i>Rhinotermitidae</i>，2024 年移入异白蚁科 <i>Heterotermitidae</i>），针对金黄异白蚁（<i>Heterotermes aureus</i>）、北美散白蚁（<i>Reticulitermes flavipes</i>）、弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）、西方散白蚁（<i>Reticulitermes hesperus</i>）和台湾乳白蚁（<i>Coptotermes formosanus</i>）的室内试验表明，含氟幼脲的新型耐久诱饵基质取食量高于对照基质，可使金黄异白蚁、弗吉尼亚散白蚁及台湾乳白蚁存活率降至 2% 及以下。",
+     "text_en": "According to the abstract of Hamm et al. (2013) (then placed in the broad <i>Rhinotermitidae</i> prior to its 2024 transfer to <i>Heterotermitidae</i>), laboratory trials with <i>Heterotermes aureus</i>, <i>Reticulitermes flavipes</i>, <i>Reticulitermes virginicus</i>, <i>Reticulitermes hesperus</i>, and <i>Coptotermes formosanus</i> showed high palatability of a durable noviflumuron bait matrix, reducing survivorship of <i>Heterotermes aureus</i>, <i>Reticulitermes virginicus</i>, and <i>Coptotermes formosanus</i> to ≤2%.",
+     "text_es": "Según el resumen de Hamm et al. (2013) (ubicada entonces en <i>Rhinotermitidae</i> en sentido amplio antes de su traslado en 2024 a <i>Heterotermitidae</i>), ensayos de laboratorio con <i>Heterotermes aureus</i>, <i>Reticulitermes flavipes</i>, <i>Reticulitermes virginicus</i>, <i>Reticulitermes hesperus</i> y <i>Coptotermes formosanus</i> mostraron alta palatabilidad de una matriz duradera con noviflumurón, reduciendo la supervivencia de <i>Heterotermes aureus</i>, <i>Reticulitermes virginicus</i> y <i>Coptotermes formosanus</i> a ≤2%.",
+     "src": [
+      "S1458"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "氟虫腈与虫螨腈土壤处理的田间距离效应（据摘要）",
+   "heading_en": "Field distance effects of fipronil and chlorfenapyr soil treatments (from abstract)",
+   "heading_es": "Efectos a distancia de tratamientos de suelo con fipronil y clorfenapir (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Baker & Miguelena（2020）研究，在美国亚利桑那南部针对金黄异白蚁（<i>Heterotermes aureus</i>，原文置于广义鼻白蚁科，依 2024 年分类现归异白蚁科 Heterotermitidae）的田间试验中，氟虫腈仅显著降低了紧邻施药带监测站的活动，而虫螨腈在整个试验网格及远离施药带的中心与最远端站点均降低了活动，符合药剂传递介导的距离效应，但单纯周边处理不足以根除大型巢群。",
+     "text_en": "According to the abstract of Baker & Miguelena (2020), in southern Arizona field grids targeting <i>Heterotermes aureus</i> (cited in Rhinotermitidae in the original paper; now placed in Heterotermitidae under the 2024 classification), fipronil reduced termite activity only in stations adjacent to treated soil, whereas chlorfenapyr suppressed activity across the entire grid including central and farthest stations—consistent with toxicant transfer, though perimeter treatments alone failed to eliminate large infestations.",
+     "text_es": "Según el resumen de Baker & Miguelena (2020), en ensayos de campo en el sur de Arizona contra <i>Heterotermes aureus</i> (citada en Rhinotermitidae; actualmente en Heterotermitidae según la clasificación de 2024), el fipronil redujo la actividad solo junto al suelo tratado, mientras que el clorfenapir la redujo en toda la cuadrícula incluyendo estaciones centrales y más lejanas.",
+     "src": [
+      "S1466"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "沙漠草原地表觅食密度与枯木分布",
+   "heading_en": "Desert grassland foraging density and dead wood",
+   "heading_es": "Densidad de forrajeo en pastizal desértico y madera muerta",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Haverty 和 Nutting（1975）研究，在美国亚利桑那州图森以南的沙漠草原 50 个随机圆形样方调查中，5 种地下白蚁估算总密度为 1,025 头/m²（生物量 0.414 g/m²），地表觅食均密度以金黄异白蚁（<i>Heterotermes aureus</i>）最高（6.89 头/m²），其后为惠勒弓白蚁（<i>Amitermes wheeleri</i>，1.51）与简角近新白蚁（<i>Paraneotermes simplicicornis</i>，1.31），均呈聚集分布。",
+     "text_en": "According to the abstract of Haverty and Nutting (1975), 50 random circular quadrats in a desert grassland south of Tucson, Arizona estimated total foraging density across five species at 1,025 termites/m² (0.414 g/m²), with mean surface densities led by <i>Heterotermes aureus</i> (6.89/m²), followed by <i>Amitermes wheeleri</i> (1.51/m²) and <i>Paraneotermes simplicicornis</i> (1.31/m²), all aggregated with dead wood.",
+     "text_es": "Según el resumen de Haverty y Nutting (1975), 50 cuadrantes en un pastizal desértico al sur de Tucson, Arizona, estimaron 1,025 termitas/m² (0.414 g/m²) en cinco especies, lideradas en superficie por <i>Heterotermes aureus</i> (6.89/m²), <i>Amitermes wheeleri</i> (1.51/m²) y <i>Paraneotermes simplicicornis</i> (1.31/m²), todas con distribución agregada.",
+     "src": [
+      "S1610"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "建巢个体与工蚁的掘土搬运方式",
+   "heading_en": "Soil excavation rules in founders and workers",
+   "heading_es": "Reglas de excavación del suelo en fundadores y obreros",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Mizumoto 等（2020）研究，比较 3 种白蚁建巢配对与工蚁的掘道行为发现，金黄异白蚁（<i>Heterotermes aureus</i>，原文置于广义鼻白蚁科 Rhinotermitidae，现置于异白蚁科 Heterotermitidae）与复杂颚钩白蚁（<i>Gnathamitermes perplexus</i>）仅用上颚搬运沙粒，而简角近新白蚁（<i>Paraneotermes simplicicornis</i>）则用足将沙粒向后踢出；同种建巢配对与工蚁的行为方式保持高度一致。",
+     "text_en": "According to the abstract of Mizumoto et al. (2020), comparing soil excavation across colony founders and workers of three species showed that <i>Heterotermes aureus</i> (placed under Rhinotermitidae in the abstract; now Heterotermitidae) and <i>Gnathamitermes perplexus</i> carry sand particles using only their mandibles, whereas <i>Paraneotermes simplicicornis</i> uses its legs to kick sand backward. Within each species, excavation behavior remained consistent between founders and workers.",
+     "text_es": "Según el resumen de Mizumoto et al. (2020), al comparar la excavación de fundadores y obreros en tres especies, <i>Heterotermes aureus</i> (citada bajo Rhinotermitidae; hoy Heterotermitidae) y <i>Gnathamitermes perplexus</i> transportan arena solo con las mandíbulas, mientras que <i>Paraneotermes simplicicornis</i> la empuja hacia atrás con las patas.",
+     "src": [
+      "S1642"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "昆虫病原线虫对金黄异白蚁等地下白蚁的室内致死作用（据摘要）",
+   "heading_en": "Laboratory parasitism of Heterotermes aureus and other subterranean termites by entomopathogenic nematodes (from abstract)",
+   "heading_es": "Parasitismo en laboratorio de Heterotermes aureus y otras termitas subterráneas por nematodos entomopatógenos (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Yu 等（2006）研究，在室内砂土生测中，四种昆虫病原线虫（<i>Steinernema riobrave</i> 355 株、<i>Steinernema carpocapsae</i> Mexican 33 株、<i>Steinernema feltiae</i> UK76 株和 <i>Heterorhabditis bacteriophora</i> HP88 株）均能侵染并致死金黄异白蚁（<i>Heterotermes aureus</i>，原文置于广义鼻白蚁科，依 2024 年分类现归异白蚁科 Heterotermitidae）、复杂颚钩白蚁（<i>Gnathamitermes perplexus</i>）和北美散白蚁（<i>Reticulitermes flavipes</i>）；22°C 下 <i>Steinernema riobrave</i> 对金黄异白蚁（<i>Heterotermes aureus</i>）与复杂颚钩白蚁（<i>Gnathamitermes perplexus</i>）工蚁的死亡率达 80% 及以上，且对金黄异白蚁始终产生最高侵染率与死亡率。在弗吉尼亚散白蚁（<i>Reticulitermes virginicus</i>）中仅 <i>Steinernema riobrave</i> 和 <i>Steinernema feltiae</i> 引起低水平死亡，且仅前者能完成发育；因生测时间最长仅 3 天，未记录到线虫繁殖。",
+     "text_en": "According to the abstract of Yu et al. (2006), in laboratory sand bioassays four entomopathogenic nematodes—<i>Steinernema riobrave</i> (strain 355), <i>Steinernema carpocapsae</i> (Mexican 33), <i>Steinernema feltiae</i> (UK76), and <i>Heterorhabditis bacteriophora</i> (HP88)—infected and killed <i>Heterotermes aureus</i> (cited in Rhinotermitidae in the original paper; now placed in Heterotermitidae under the 2024 classification), <i>Gnathamitermes perplexus</i>, and <i>Reticulitermes flavipes</i>. At 22°C, <i>Steinernema riobrave</i> caused >=80% worker mortality in <i>Heterotermes aureus</i> and <i>Gnathamitermes perplexus</i> and consistently yielded the highest infection and mortality rates in <i>Heterotermes aureus</i>. Only <i>Steinernema riobrave</i> and <i>Steinernema feltiae</i> caused low mortality in <i>Reticulitermes virginicus</i>, and only <i>Steinernema riobrave</i> developed inside it.",
+     "text_es": "Según el resumen de Yu et al. (2006), en bioensayos en arena cuatro nematodos entomopatógenos (<i>Steinernema riobrave</i>, <i>Steinernema carpocapsae</i>, <i>Steinernema feltiae</i> y <i>Heterorhabditis bacteriophora</i>) infectaron y mataron a <i>Heterotermes aureus</i> (citada en Rhinotermitidae; actualmente en Heterotermitidae según la clasificación de 2024), <i>Gnathamitermes perplexus</i> y <i>Reticulitermes flavipes</i>. A 22°C, <i>Steinernema riobrave</i> causó >=80% de mortalidad en obreras de <i>Heterotermes aureus</i> y <i>Gnathamitermes perplexus</i>; en <i>Reticulitermes virginicus</i> solo <i>Steinernema riobrave</i> y <i>Steinernema feltiae</i> produjeron baja mortalidad.",
+     "src": [
+      "S1618"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -77,6 +152,31 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1458",
+   "citation": "Hamm, R. L., DeMark, J. J., Chin-Heady, E. & Tolley, M. P. 2013. Consumption of a durable termite bait matrix by subterranean termites (Isoptera: Rhinotermitidae) and resulting insecticidal activity. Pest Management Science.",
+   "url": "https://doi.org/10.1002/ps.3401"
+  },
+  {
+   "id": "S1466",
+   "citation": "Baker, P. B. & Miguelena, J. G. 2020. Field Distance Effects of Fipronil and Chlorfenapyr as Soil Termiticides Against the Desert Subterranean Termite, Heterotermes aureus (Blattodea: Rhinotermitidae). Sociobiology 67(1): 4459.",
+   "url": "https://doi.org/10.13102/sociobiology.v67i1.4459"
+  },
+  {
+   "id": "S1610",
+   "citation": "Haverty, M. I. & Nutting, W. L. 1975. Density, Dispersion, and Composition of Desert Termite Foraging Populations and Their Relationship to Superficial Dead Wood. Environmental Entomology 4(3): 480–486.",
+   "url": "https://doi.org/10.1093/ee/4.3.480"
+  },
+  {
+   "id": "S1642",
+   "citation": "Mizumoto, N., Gile, G. H., & Pratt, S. C. 2020. Behavioral rules for soil excavation by colony founders and workers in termites. Annals of the Entomological Society of America.",
+   "url": "https://doi.org/10.1093/aesa/saaa017"
+  },
+  {
+   "id": "S1618",
+   "citation": "Yu, H., Gouge, D. H. & Baker, P. B. 2006. Parasitism of Subterranean Termites (Isoptera: Rhinotermitidae: Termitidae) by Entomopathogenic Nematodes (Rhabditida: Steinernematidae; Heterorhabditidae). Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/99.4.1112"
   }
  ],
  "originals": []

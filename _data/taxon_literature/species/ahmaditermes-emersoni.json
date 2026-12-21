@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "印度梅加拉亚邦新记录",
+   "heading_en": "First record from Meghalaya, India",
+   "heading_es": "Primer registro para Meghalaya, India",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Das 和 Choudhury（2023）研究，埃默森钝颚白蚁（<i>Ahmaditermes emersoni</i>）及钝颚白蚁属（<i>Ahmaditermes</i>）首次在印度梅加拉亚邦记录；全部样本采自东卡西山县马林农地区的槟榔园，文中重新描述并修订了兵蚁和工蚁的形态与量度。",
+     "text_en": "According to the abstract of Das and Choudhury (2023), <i>Ahmaditermes emersoni</i> and the genus <i>Ahmaditermes</i> were recorded for the first time from Meghalaya, India (collected in a betel nut plantation in Mawlynnong, East Khasi Hills), accompanied by morphological redescriptions and morphometric revisions of soldiers and workers.",
+     "text_es": "Según el resumen de Das y Choudhury (2023), <i>Ahmaditermes emersoni</i> y el género <i>Ahmaditermes</i> se registraron por primera vez en Meghalaya, India (plantación de nuez de betel en Mawlynnong, East Khasi Hills), aportando redescripciones y revisiones morfométricas de soldados y obreras.",
+     "src": [
+      "S1793"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1793",
+   "citation": "Das, K. S. & Choudhury, S. 2023. First record of Ahmaditermes emersoni Maiti (Isoptera, Termitidae, Nasutitermitinae) from Meghalaya, India. ENTOMON 48(1).",
+   "url": "https://doi.org/10.33307/entomon.v48i1.856"
+  }
+ ]
+}

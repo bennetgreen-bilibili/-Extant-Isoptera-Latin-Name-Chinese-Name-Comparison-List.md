@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "原始描述与有翅成虫特征",
+   "heading_en": "Original description and imago characters",
+   "heading_es": "Descripción original y caracteres del imago",
+   "paragraphs": [
+    {
+     "text": "根据 Silvestri（1909）研究（当时置于象白蚁属旧名 <i>Eutermes</i>，本站现置于冢白蚁属 <i>Tumulitermes</i>），蜂头冢白蚁（<i>Tumulitermes apiocephalus</i>）有翅成虫呈黄栗褐色、头部（除唇基外）黑褐色，复眼大而突出、触角 15 节且第 3 节细小近乎仅为第 4 节长度的一半，唇基明显隆起。",
+     "text_en": "According to Silvestri (1909) (originally described in <i>Eutermes</i>; this site currently places it in <i>Tumulitermes</i>), imagoes of <i>Tumulitermes apiocephalus</i> are fulvo-castaneous with a blackish-brown head (except the clypeus), large prominent eyes, a strongly inflated clypeus, and 15-segmented antennae with the slender third segment nearly half as long as the fourth.",
+     "text_es": "Según Silvestri (1909) (descrita originalmente en <i>Eutermes</i>; este sitio la ubica actualmente en <i>Tumulitermes</i>), los imagos de <i>Tumulitermes apiocephalus</i> son castaño amarillentos con cabeza pardo negruzca (salvo el clípeo), ojos grandes y prominentes, clípeo muy inflado y antenas de 15 segmentos con el tercer segmento delgado y casi la mitad de largo que el cuarto.",
+     "src": [
+      "S0865"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0865",
+   "citation": "Silvestri, F. 1909. Isoptera. In: Michaelsen, W. & Hartmeyer, R. (eds.), Die Fauna Südwest-Australiens 2(17): 279–314.",
+   "url": "https://archive.org/details/biostor-105560"
+  }
+ ]
+}

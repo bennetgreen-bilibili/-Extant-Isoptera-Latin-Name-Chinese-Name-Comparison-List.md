@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "婆罗洲记录与形态描述",
+   "heading_en": "Borneo record and morphological description",
+   "heading_es": "Registro de Borneo y descripción morfológica",
+   "paragraphs": [
+    {
+     "text": "根据 Oshima（1914）研究，不等棒鼻白蚁（<i>Parrhinotermes inaequalis</i>）在荷属婆罗洲巴厘巴板（Balik-Papan, Dutch Borneo）有采集记录，标本于 1913 年 4 月 21 日由 Ryozo Kanehira 采获；该研究当时将其置于中白蚁科（Mesotermitidae）鼻白蚁亚科（Rhinotermitinae），现仍归入狭义鼻白蚁科（Rhinotermitidae）棒鼻白蚁属（<i>Parrhinotermes</i>）。文中记述其兵蚁体长 4.50 mm，头壳粗壮扁平，后缘平直，前额具圆形小囟并向前延伸出浅沟至上唇顶端；左上颚具 2 枚齿（前齿较后齿大且呈叶状），咀嚼缘中部明显呈锯齿状，右上颚具 1 枚钝三角形齿且基部咀嚼缘具锯齿，触角 13 节且第 3 节长于第 2 节；工蚁体长 3.50 mm，触角亦为 13 节，前胸背板呈鞍状。",
+     "text_en": "According to Oshima (1914), <i>Parrhinotermes inaequalis</i> was recorded from Balik-Papan, Dutch Borneo, collected by Ryozo Kanehira on 21 April 1913; the study placed it at the time in Mesotermitidae (subfamily Rhinotermitinae), and it remains in Rhinotermitidae sensu novo under <i>Parrhinotermes</i>. Soldiers measure 4.50 mm in body length, with a stout, flattened head capsule, straight posterior margin, and a minute round fontanelle from which a shallow groove runs to the apex of the labrum; the left mandible bears two teeth (the first larger and leaf-shaped) with the median masticating border distinctly serrated, the right mandible bears one obtuse triangular tooth with the basal masticating border serrated, and the antennae are 13-segmented with segment III longer than II. Workers measure 3.50 mm, also with 13-segmented antennae and a saddle-shaped pronotum.",
+     "text_es": "Según Oshima (1914), <i>Parrhinotermes inaequalis</i> fue registrada en Balik-Papan, Borneo Neerlandés, recolectada por Ryozo Kanehira el 21 de abril de 1913; el estudio la ubicó entonces en Mesotermitidae (subfamilia Rhinotermitinae), y continúa en Rhinotermitidae sensu novo dentro de <i>Parrhinotermes</i>. Los soldados miden 4,50 mm de longitud corporal, con cápsula cefálica robusta y aplanada, borde posterior recto y una fontanela circular diminuta de la que parte un surco somero hacia el ápice del labro; la mandíbula izquierda presenta dos dientes (el primero más grande y foliar) con el borde masticador medio claramente aserrado, la derecha tiene un diente triangular obtuso con la base del borde masticador aserrada, y las antenas tienen 13 segmentos (el III más largo que el II). Los obreros miden 3,50 mm, igualmente con antenas de 13 segmentos y pronoto en forma de silla de montar.",
+     "src": [
+      "S0570"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0570",
+   "citation": "Oshima, M. 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8(3): 553–585.",
+   "url": "https://archive.org/details/7f02466962815204bec5ec56726fbd112624129d"
+  }
+ ]
+}

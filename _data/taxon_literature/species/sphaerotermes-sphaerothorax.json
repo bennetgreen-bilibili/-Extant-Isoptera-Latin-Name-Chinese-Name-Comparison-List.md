@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "埃及巢迹化石与亚科归属",
@@ -38,6 +38,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "文献中的 Syntermes emersoni 命名辨析",
+   "heading_en": "Nomenclatural note on Syntermes emersoni",
+   "heading_es": "Nota nomenclatural sobre Syntermes emersoni",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Constantino（2015）研究，1949 年发表于非洲圆胸圆球白蚁（<i>Sphaerotermes sphaerothorax</i>）巢穴与生物学论文中的名称 <i>Syntermes emersoni</i> Grassé & Noirot 虽满足《国际动物命名法规》可用性要求，但因系 <i>Syntermes emersoni</i> Snyder, 1924 的次异物同名而不可作为有效名使用。",
+     "text_en": "According to the abstract of Constantino (2015), the name <i>Syntermes emersoni</i> Grassé & Noirot, 1949—published in a study on the nest and biology of the African termite <i>Sphaerotermes sphaerothorax</i>—meets ICZN availability criteria despite a brief description, but is invalid as a junior primary homonym of <i>Syntermes emersoni</i> Snyder, 1924.",
+     "text_es": "Según el resumen de Constantino (2015), el nombre <i>Syntermes emersoni</i> Grassé & Noirot, 1949—publicado en un artículo sobre la biología de <i>Sphaerotermes sphaerothorax</i>—cumple criterios de disponibilidad del CINZ pero resulta inválido por ser homónimo primario posterior de <i>Syntermes emersoni</i> Snyder, 1924.",
+     "src": [
+      "S1809"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -50,6 +65,11 @@
    "id": "S0857",
    "citation": "Holmgren, N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar, 48(4): 1–166.",
    "url": "https://archive.org/details/biostor-184513"
+  },
+  {
+   "id": "S1809",
+   "citation": "Constantino, R. 2015. On the identity of Syntermes noiroti Krishna et al. 2013 (Isoptera: Termitidae: Syntermitinae). Zootaxa 3990(4).",
+   "url": "https://doi.org/10.11646/zootaxa.3990.4.9"
   }
  ]
 }

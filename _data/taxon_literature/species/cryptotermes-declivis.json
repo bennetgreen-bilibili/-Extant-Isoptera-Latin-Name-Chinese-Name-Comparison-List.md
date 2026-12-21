@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "肠道细菌 AA10 裂解性多糖单加氧酶与纤维素氧化裂解",
+   "heading_en": "Gut bacterial AA10 lytic polysaccharide monooxygenases and oxidative cellulose cleavage",
+   "heading_es": "Monooxigenasas líticas de polisacáridos AA10 bacterianas y escisión oxidativa de celulosa",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Yu、Wu 与 Li（2026）研究，通过 16S rRNA 测序、转录组学与蛋白质组学分析木食性铲头堆砂白蚁（<i>Cryptotermes declivis</i>）肠道发现，其细菌群落由拟杆菌门（Bacteroidota）、厚壁菌门（Firmicutes）与螺旋体门（Spirochaetota）主导，6 种细菌共鉴定出 9 个 AA10 裂解性多糖单加氧酶（LPMO）基因，蛋白质组在 9 个细菌类群中检测到相应肽段；来自芽孢杆菌属（<i>Bacillus</i>）物种 <i>Bacillus mycoides</i> 的重组酶 BmAA10（455 个氨基酸）在抗坏血酸存在下可对磷酸溶胀纤维素进行 C1 位氧化裂解，产生纤维寡糖及葡萄糖酸、纤维二糖酸和纤维三糖酸等产物。",
+     "text_en": "According to the abstract of Yu, Wu, and Li (2026), 16S rRNA sequencing, transcriptomics, and proteomics of the gut of the wood-feeding termite <i>Cryptotermes declivis</i> showed dominance by Bacteroidota, Firmicutes, and Spirochaetota, identifying nine bacterial AA10 lytic polysaccharide monooxygenase (LPMO) genes across six species and AA10-derived peptides from nine bacterial taxa; recombinant BmAA10 (455 amino acids) from <i>Bacillus mycoides</i> acted with ascorbate as a C1-oxidizing LPMO on phosphoric acid-swollen cellulose, producing cello-oligosaccharides and gluconic, cellobionic, and cellotrionic acids.",
+     "text_es": "Según el resumen de Yu, Wu y Li (2026), la secuenciación ARNr 16S, transcriptómica y proteómica del intestino de la termita xilófaga <i>Cryptotermes declivis</i> mostraron dominancia de Bacteroidota, Firmicutes y Spirochaetota, identificando nueve genes bacterianos de monooxigenasas líticas de polisacáridos (LPMO) AA10 en seis especies y péptidos derivados en nueve taxones bacterianos; la enzima recombinante BmAA10 (455 aminoácidos) de <i>Bacillus mycoides</i> actuó con ascorbato como una LPMO oxidante en C1 sobre celulosa hinchada con ácido fosfórico, generando celooligosacáridos y ácidos glucónico, celobiónico y celotriónico.",
+     "src": [
+      "S1271"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S1271",
+   "citation": "Yu, W., Wu, Y. & Li, D. 2026. Bacterial AA10 lytic polysaccharide monooxygenases mediate oxidative cleavage of cellulose in the termite gut. Preprint (Research Square).",
+   "url": "https://doi.org/10.21203/rs.3.rs-11939467/v1"
+  }
+ ]
+}

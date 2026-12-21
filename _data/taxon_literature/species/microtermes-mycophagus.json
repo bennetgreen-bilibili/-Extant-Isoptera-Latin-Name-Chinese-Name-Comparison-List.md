@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "氟虫腈饵剂防除",
@@ -15,6 +15,21 @@
      "text_es": "En el estudio de Iqbal et al. (2015), se evaluaron cebos de papel higiénico con 10 ppm y 30 ppm de fipronil contra <i>Microtermes mycophagus</i> en Pakistán, concentraciones seleccionadas a partir de pruebas de repelencia en laboratorio; cuatro colonias se monitorearon durante un mes antes del cebado, con sus territorios de forrajeo cartografiados mediante marcaje con azul de Nilo A y pruebas agonísticas, y antes del cebado cada estación de cebo promediaba 782-1938 obreros y soldados; tras el cebado las colonias fueron eliminadas, sin obreros en las estaciones, mientras que la colonia testigo seguía promediando 1142 obreros por estación; las tres colonias consideradas posiblemente eliminadas consumieron unos 47 mg de formulación, equivalentes a 4.7 mg de ingrediente activo, en 45-90 días. (Según el resumen.)"
     }
    ]
+  },
+  {
+   "heading": "昆虫病原线虫共生细菌毒杀活性",
+   "heading_en": "Efficacy of entomopathogenic nematode symbiotic bacteria",
+   "heading_es": "Eficacia de bacterias simbióticas de nematodos entomopatógenos",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Iqbal 等（2020）研究，测试 4 株巴基斯坦分离的昆虫病原线虫共生细菌对食菌小白蚁（<i>Microtermes mycophagus</i>）的室内毒杀活性显示，20 ℃ 喷雾 24 小时后无细胞滤液致死率为 33%–100%，其中 <i>Xenorhabdus steinernematis</i> C.B.10 在喷雾与沙土试验（20 ℃ 和 25 ℃）中均实现 100% 死亡率。",
+     "text_en": "According to the abstract of Iqbal et al. (2020), laboratory assays of four Pakistani <i>Xenorhabdus</i> isolates against <i>Microtermes mycophagus</i> yielded 24-h cell-free filtrate spray mortalities of 33–100% at 20 °C; <i>Xenorhabdus steinernematis</i> C.B.10 achieved 100% mortality in both spray and sand assays at 20 °C and 25 °C.",
+     "text_es": "Según el resumen de Iqbal et al. (2020), los ensayos de laboratorio con cuatro aislamientos pakistaníes de <i>Xenorhabdus</i> contra <i>Microtermes mycophagus</i> produjeron mortalidades de 33–100% a las 24 h (20 °C), alcanzando <i>Xenorhabdus steinernematis</i> C.B.10 el 100% en aspersión y ensayo en arena.",
+     "src": [
+      "S1801"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -22,6 +37,11 @@
    "id": "S0349",
    "citation": "Iqbal, N.; Evans, T. A.; Saeed, S.; Khan, H. A. A. 2015. Evaluation of fipronil baits against Microtermes mycophagus (Blattodea: Termitidae). The Canadian Entomologist.",
    "doi": "10.4039/tce.2015.56"
+  },
+  {
+   "id": "S1801",
+   "citation": "Iqbal, E. Y., Memon, U. A., Abidi, S. F. Z., Raza, S. & Fayyaz, S. 2020. Assessment of the entomopathogenic nematode bacteria against the termite, Microtermes mycophagus D. (Isoptera: Termitidae). Egyptian Journal of Biological Pest Control.",
+   "url": "https://doi.org/10.1186/s41938-020-00230-3"
   }
  ]
 }

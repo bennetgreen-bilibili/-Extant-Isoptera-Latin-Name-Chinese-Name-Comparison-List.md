@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-21",
+ "sections": [
+  {
+   "heading": "加勒比大陆首次记录",
+   "heading_en": "First record from the Caribbean mainland",
+   "heading_es": "Primer registro en el continente caribeño",
+   "paragraphs": [
+    {
+     "text": "根据 Casalla 等（2016）研究，曼戈尔德堆砂白蚁（<i>Cryptotermes mangoldi</i>）此前仅知分布于多米尼加共和国（Scheffrahn 与 Křeček，1999）。该研究首次将其报道于加勒比大陆地区，依据为 R. H. Scheffrahn 于 2009 年在哥伦比亚圣玛尔塔附近 2 个地点采集的 3 份标本。",
+     "text_en": "According to Casalla et al. (2016), <i>Cryptotermes mangoldi</i> was previously known only from the Dominican Republic (Scheffrahn and Křeček, 1999). The study reported it from the Caribbean mainland for the first time based on three samples collected by R. H. Scheffrahn in 2009 at two localities near Santa Marta, Colombia.",
+     "text_es": "Según Casalla et al. (2016), <i>Cryptotermes mangoldi</i> se conocía anteriormente solo de la República Dominicana (Scheffrahn y Křeček, 1999). El estudio la registró por primera vez en el continente caribeño a partir de tres muestras recolectadas por R. H. Scheffrahn en 2009 en dos localidades cercanas a Santa Marta, Colombia.",
+     "src": [
+      "S0251"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "id": "S0251",
+   "citation": "Casalla, R., Scheffrahn, R. H. & Korb, J. 2016. Cryptotermes colombianus a new drywood termite and distribution record of Cryptotermes in Colombia. ZooKeys, 596: 39–52.",
+   "url": "https://doi.org/10.3897/zookeys.596.9080"
+  }
+ ]
+}

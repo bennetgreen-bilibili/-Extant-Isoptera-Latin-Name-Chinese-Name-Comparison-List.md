@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "肠道共生原核生物的 16S rRNA 调查",
@@ -106,6 +106,51 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "种间竞争加剧巢群内部冲突代价",
+   "heading_en": "Interspecific competition exacerbating within-colony conflict",
+   "heading_es": "Competencia interespecífica que agrava el conflicto intracolonial",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Korb 与 Foster（2010）研究，在为期 2 年的操控实验中，研究者比较了同域生态相似的截头堆砂白蚁（<i>Cryptotermes domesticus</i>）与第二堆砂白蚁（<i>Cryptotermes secundus</i>）在蚁王／蚁后缺失（种内冲突）及两物种共居（种间竞争）下的存活情况。单独施加任一因素均无明显影响；但同时诱发种内与种间冲突会导致绝大多数巢群死亡，且冲突更强的截头堆砂白蚁（<i>Cryptotermes domesticus</i>）巢群崩溃远快于第二堆砂白蚁（<i>Cryptotermes secundus</i>）。",
+     "text_en": "According to the abstract of Korb and Foster (2010), 2-year experiments manipulating royal loss (within-species conflict) and cohabitation (between-species competition) in sympatric <i>Cryptotermes domesticus</i> and <i>Cryptotermes secundus</i> showed no detectable effect when either factor acted alone. Combining both conflicts caused the great majority of colonies to die, with collapse occurring much more rapidly in the conflict-ridden <i>Cryptotermes domesticus</i> than in <i>Cryptotermes secundus</i>.",
+     "text_es": "Según el resumen de Korb y Foster (2010), en experimentos de 2 años con <i>Cryptotermes domesticus</i> y <i>Cryptotermes secundus</i>, la pérdida de reyes o la cohabitación por separado no tuvieron efecto detectable. En cambio, combinar ambos conflictos provocó la muerte de la gran mayoría de las colonias, mucho más rápidamente en <i>Cryptotermes domesticus</i> que en <i>Cryptotermes secundus</i>.",
+     "src": [
+      "S1095"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "台湾兰屿岛调查记录",
+   "heading_en": "Survey record from Lanyu Island, Taiwan",
+   "heading_es": "Registro de la isla Lanyu, Taiwán",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Li 等（2008）研究，2007 年 6 月在台湾兰屿岛（面积 48 km²）11 个地点采集的 24 份白蚁巢群样本共记录 3 科 6 属 6 种。其中截头堆砂白蚁（<i>Cryptotermes domesticus</i>）既有自游艇上采获的有翅成虫，也有 4 巢采自活树枯枝，表明其在兰屿兼具建筑害虫与林地栖息双重生态类型。",
+     "text_en": "According to the abstract of Li et al. (2008), a June 2007 survey of 11 localities on Lanyu Island, Taiwan (48 km²), collected 24 colony samples representing six species in six genera and three families. <i>Cryptotermes domesticus</i> alates were taken from a yacht while four other colonies inhabited dead branches of living trees, indicating it functions as both a structural pest and a woodland species on the island.",
+     "text_es": "Según el resumen de Li et al. (2008), un inventario en junio de 2007 en 11 localidades de la isla Lanyu, Taiwán (48 km²), registró seis especies en seis géneros y tres familias. <i>Cryptotermes domesticus</i> apareció tanto en un yate (alados) como en cuatro colonias en ramas muertas de árboles vivos.",
+     "src": [
+      "S1653"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "基于深度学习图像的害虫识别模型",
+   "heading_en": "Deep-learning image identification of pest termites",
+   "heading_es": "Identificación de termitas plaga mediante aprendizaje profundo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Huang 等（2021）研究（原文沿用广义鼻白蚁科 Rhinotermitidae，2024 年修订已将乳白蚁属与散白蚁属移入异白蚁科 Heterotermitidae），利用智能手机拍摄木白蚁科（Kalotermitidae）截头堆砂白蚁（<i>Cryptotermes domesticus</i>）、台湾乳白蚁（<i>Coptotermes formosanus</i>）、黄胸散白蚁（<i>Reticulitermes flaviceps</i>）与白蚁科（Termitidae）黑翅土白蚁（<i>Odontotermes formosanus</i>）共 24,000 张个体图像并基于 MobileNetV2 构建分类模型，识别兵蚁、工蚁及双品级合并的准确率分别达 0.947、0.946 与 0.929，与人类专家无显著差异。",
+     "text_en": "According to the abstract of Huang et al. (2021) (citing the broad Rhinotermitidae prior to the 2024 transfer of <i>Coptotermes</i> and <i>Reticulitermes</i> to Heterotermitidae), a MobileNetV2 classifier trained on 24,000 smartphone-derived individual images of <i>Cryptotermes domesticus</i> (Kalotermitidae), <i>Coptotermes formosanus</i>, <i>Reticulitermes flaviceps</i>, and <i>Odontotermes formosanus</i> (Termitidae) achieved accuracies of 0.947 (soldiers), 0.946 (workers), and 0.929 (combined), matching human expert performance.",
+     "text_es": "Según el resumen de Huang et al. (2021) (que cita Rhinotermitidae en sentido amplio antes del traslado de <i>Coptotermes</i> y <i>Reticulitermes</i> a Heterotermitidae en 2024), un clasificador MobileNetV2 entrenado con 24,000 imágenes individuales obtenidas con teléfono móvil de <i>Cryptotermes domesticus</i> (Kalotermitidae), <i>Coptotermes formosanus</i>, <i>Reticulitermes flaviceps</i> y <i>Odontotermes formosanus</i> (Termitidae) alcanzó precisiones de 0.947 (soldados), 0.946 (obreros) y 0.929 (ambas castas), comparables a expertos humanos.",
+     "src": [
+      "S1918"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -132,6 +177,21 @@
    "id": "S0724",
    "citation": "Bacchus, S. 1987. A taxonomic and biometric study of the genus Cryptotermes (Isoptera: Kalotermitidae). Tropical Pest Bulletin 7. London: Tropical Development and Research Institute.",
    "url": ""
+  },
+  {
+   "id": "S1095",
+   "citation": "Korb, J. & Foster, K. R. 2010. Ecological competition favours cooperation in termite societies. Ecology Letters.",
+   "url": "https://doi.org/10.1111/j.1461-0248.2010.01471.x"
+  },
+  {
+   "id": "S1653",
+   "citation": "Li, H.-F., Scheffrahn, R. H., Su, N.-Y., Kanzaki, N., & Yang, R.-L. 2008. Survey of the termites (Isoptera: Kalotermitidae, Rhinotermitidae, Termitidae) of Lanyu Island, Taiwan. Florida Entomologist 91: 472.",
+   "url": "https://doi.org/10.1653/0015-4040(2008)91[472:sottik]2.0.co;2"
+  },
+  {
+   "id": "S1918",
+   "citation": "Huang, J.-H., Liu, Y.-T., Ni, H. C., Chen, B.-Y., Huang, S.-Y., Tsai, H.-K. & Li, H.-F. 2021. Termite Pest Identification Method Based on Deep Convolution Neural Networks. Journal of Economic Entomology.",
+   "url": "https://doi.org/10.1093/jee/toab162"
   }
  ],
  "originals": []

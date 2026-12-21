@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "群体迁移（sociotomy）",
@@ -45,6 +45,21 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "同域白蚁天然追踪信息素的特异性",
+   "heading_en": "Specificity of natural foraging trails",
+   "heading_es": "Especificidad de los senderos naturales de forrajeo",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Oloo（1981）研究，室内选择试验显示贝顿三脉白蚁（<i>Trinervitermes bettonianus</i>）对本巢与相邻同种巢群的天然蚁道无显著偏好；但在同域种群间，贝顿三脉白蚁（<i>Trinervitermes bettonianus</i>）、米夏埃尔森大白蚁（<i>Macrotermes michaelseni</i>）及土白蚁属（<i>Odontotermes</i>）均能极精准地识别并追踪本属的天然蚁道。",
+     "text_en": "According to the abstract of Oloo (1981), laboratory choice tests showed that <i>Trinervitermes bettonianus</i> displayed no significant preference for its own colony's trails over those of neighboring conspecific colonies, whereas sympatric <i>Trinervitermes bettonianus</i>, <i>Macrotermes michaelseni</i>, and <i>Odontotermes</i> sp. each recognized their own genus's natural trails with high precision.",
+     "text_es": "Según el resumen de Oloo (1981), ensayos de elección en laboratorio mostraron que <i>Trinervitermes bettonianus</i> no prefirió los senderos de su propia colonia sobre los de colonias vecinas coespecíficas, mientras que poblaciones simpátricas de <i>Trinervitermes bettonianus</i>, <i>Macrotermes michaelseni</i> y <i>Odontotermes</i> sp. reconocieron con gran precisión sus propios senderos.",
+     "src": [
+      "S1659"
+     ]
+    }
+   ]
   }
  ],
  "references": [
@@ -56,6 +71,11 @@
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1659",
+   "citation": "Oloo, G. W. 1981. Specificity of termite trails: analysis of natural trails of Trinervitermes, Macrotermes and Odontotermes from sympatric populations. Entomologia Experimentalis et Applicata.",
+   "url": "https://doi.org/10.1111/j.1570-7458.1981.tb03055.x"
   }
  ],
  "originals": []

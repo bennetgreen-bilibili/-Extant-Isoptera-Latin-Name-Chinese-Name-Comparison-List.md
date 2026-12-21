@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-21",
  "sections": [
   {
    "heading": "沙漠食物源",
@@ -23,12 +23,32 @@
      ]
     }
    ]
+  },
+  {
+   "heading": "杀白蚁剂试验中的非靶标觅食种群变化（据摘要）",
+   "heading_en": "Foraging populations during termiticide experiments (from abstract)",
+   "heading_es": "Poblaciones de forrajeo durante ensayos con termiticidas (según el resumen)",
+   "paragraphs": [
+    {
+     "text": "据摘要，根据 Baker（2014）研究，在美国亚利桑那州圣丽塔实验场（9 块样地，随机分配对照、氟虫腈 Termidor 与虫螨腈 Phantom 3 个处理）连续 3 年每月采集评估复杂颚钩白蚁（<i>Gnathamitermes perplexus</i>，白蚁科 Termitidae）在针对金黄异白蚁（<i>Heterotermes aureus</i>）杀白蚁剂试验中的种群响应。结果显示，虫螨腈处理区内的觅食种群在施药后显著增加（且靠近样地中心更多），而氟虫腈处理区采集到的复杂颚钩白蚁数量较对照减少（且样地中心下降更显著）。",
+     "text_en": "According to the abstract of Baker (2014), non-target foraging populations of <i>Gnathamitermes perplexus</i> (Termitidae) were monitored monthly for 3 years across nine plots in Arizona assigned to control, fipronil (Termidor), or chlorfenapyr (Phantom) treatments originally targeting <i>Heterotermes aureus</i>. Chlorfenapyr plots showed a significant post-treatment increase in foraging populations (concentrated near plot centers), whereas fipronil plots exhibited reduced counts relative to controls, with stronger declines near plot centers.",
+     "text_es": "Según el resumen de Baker (2014), se monitorearon mensualmente durante 3 años las poblaciones de forrajeo de <i>Gnathamitermes perplexus</i> (Termitidae) en nueve parcelas de Arizona sometidas a control, fipronil (Termidor) o clorfenapir (Phantom) en ensayos dirigidos a <i>Heterotermes aureus</i>. Las parcelas con clorfenapir mostraron un aumento significativo tras el tratamiento (mayor cerca del centro), mientras que las tratadas con fipronil redujeron las capturas respecto al control, con mayor descenso hacia el centro.",
+     "src": [
+      "S1778"
+     ]
+    }
+   ]
   }
  ],
  "references": [
   {
    "id": "S0001",
    "citation": "程冬保, 杨兆芬. 2014. 白蚁学. 北京: 科学出版社."
+  },
+  {
+   "id": "S1778",
+   "citation": "Baker, P. B. 2014. Foraging Populations of Tube Building Termites, Gnathamitermes perplexus (Banks), Associated With Termiticide Experiments in Southern Arizona (Isoptera: Termitidae). Sociobiology 59(3).",
+   "url": "https://doi.org/10.13102/sociobiology.v59i3.539"
   }
  ],
  "originals": [
