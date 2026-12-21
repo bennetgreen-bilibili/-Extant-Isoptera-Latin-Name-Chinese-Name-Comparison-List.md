@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Globitermes (球白蚁属): 7 species"
-description: "The genus Globitermes (球白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Amitermitinae (弓白蚁亚科); the site records 7 species, 2 subspecies."
+description: "Globitermes (球白蚁属, Termitidae): 7 species, 2 subspecies. Type species: Globitermes globosus. Covers morphology, distribution, etymology and primary references."
 lang: en
 single_lang: true
 author: 班奈特格林

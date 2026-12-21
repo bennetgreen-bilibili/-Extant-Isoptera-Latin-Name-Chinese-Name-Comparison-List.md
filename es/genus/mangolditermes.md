@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Mangolditermes (曼戈尔德白蚁属): 1 especie"
-description: "El género Mangolditermes (曼戈尔德白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Mangolditermes (曼戈尔德白蚁属, Termitidae): 1 especie. Especie tipo: Mangolditermes curveileum. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

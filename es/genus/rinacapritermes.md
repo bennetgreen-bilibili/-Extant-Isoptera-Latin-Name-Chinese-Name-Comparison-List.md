@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Rinacapritermes (丽娜扭白蚁属): 2 especies"
-description: "El género Rinacapritermes (丽娜扭白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 2 especies."
+description: "Rinacapritermes (丽娜扭白蚁属, Termitidae): 2 especies. Especie tipo: Rinacapritermes silvius. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

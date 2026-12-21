@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Hodotermopsidae (原白蚁科): 1 genus, 1 species"
-description: "The family Hodotermopsidae (原白蚁科) is one of the extant termite families (Isoptera); the site records 1 genus and 1 species. See below. See the list below."
+description: "Hodotermopsidae (原白蚁科): extant termite family, 1 genus and 1 species. Covers morphology, distribution, etymology and primary references. CC BY 4.0 data."
 lang: en
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Microtermes (小白蚁属): 69 especies"
-description: "El género Microtermes (小白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Macrotermitinae (大白蚁亚科); el sitio registra 69 especies, 2 subespecies."
+description: "Microtermes (小白蚁属, Termitidae): 69 especies, 2 subespecies. Especie tipo: Microtermes incertus. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

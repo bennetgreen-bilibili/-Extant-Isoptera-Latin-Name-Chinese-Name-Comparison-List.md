@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Polyspathotermes (多铲白蚁属): 8 especies"
-description: "El género Polyspathotermes (多铲白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 8 especies. Ver abajo."
+description: "Polyspathotermes (多铲白蚁属, Termitidae): 8 especies. Especie tipo: Polyspathotermes sulcifrons. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

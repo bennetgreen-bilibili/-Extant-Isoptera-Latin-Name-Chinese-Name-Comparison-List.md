@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Mirocapritermitinae (瘤白蚁亚科): 14 genera, 135 species"
-description: "The subfamily Mirocapritermitinae (瘤白蚁亚科) belongs to the family Termitidae (白蚁科); the site records 14 genera, 135 species and 3 subspecies. See below."
+description: "Mirocapritermitinae (瘤白蚁亚科, Termitidae): 14 genera, 135 species and 3 subspecies. Includes morphological notes, distribution maps, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

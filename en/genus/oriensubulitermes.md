@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Oriensubulitermes (东锥白蚁属): 2 species"
-description: "The genus Oriensubulitermes (东锥白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 2 species. See below."
+description: "Oriensubulitermes (东锥白蚁属, Termitidae): 2 species. Type species: Oriensubulitermes inanis. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

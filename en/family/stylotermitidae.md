@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Stylotermitidae (杆白蚁科): 1 genus, 45 species"
-description: "The family Stylotermitidae (杆白蚁科) is one of the extant termite families (Isoptera); the site records 1 genus and 45 species. See below. See the list below."
+description: "Stylotermitidae (杆白蚁科): extant termite family, 1 genus and 45 species. Covers morphology, distribution, etymology and primary references. CC BY 4.0 data."
 lang: en
 single_lang: true
 author: 班奈特格林

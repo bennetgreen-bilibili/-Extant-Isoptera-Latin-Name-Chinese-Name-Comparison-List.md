@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Protohamitermitinae (始钩白蚁亚科): 2 géneros, 2 especies"
-description: "La subfamilia Protohamitermitinae (始钩白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 2 géneros y 2 especies. Ver abajo. Ver el listado."
+description: "Protohamitermitinae (始钩白蚁亚科, Termitidae): 2 géneros y 2 especies. Incluye morfología, mapas de distribución, nombres chinos y bibliografía. Datos CC BY 4.0."
 lang: es
 single_lang: true
 author: 班奈特格林

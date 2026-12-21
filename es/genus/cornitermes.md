@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Cornitermes (角象白蚁属): 14 especies"
-description: "El género Cornitermes (角象白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 14 especies. Ver abajo."
+description: "Cornitermes (角象白蚁属, Termitidae): 14 especies. Especie tipo: Cornitermes cumulans. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

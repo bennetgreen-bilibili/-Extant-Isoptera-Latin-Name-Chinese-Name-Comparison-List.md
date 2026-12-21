@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Syntermitinae (聚白蚁亚科): 22 genera, 105 species"
-description: "The subfamily Syntermitinae (聚白蚁亚科) belongs to the family Termitidae (白蚁科); the site records 22 genera and 105 species. See below. See the list below."
+description: "Syntermitinae (聚白蚁亚科, Termitidae): 22 genera and 105 species. Includes morphological notes, distribution maps, Chinese names and references. CC BY 4.0 data."
 lang: en
 single_lang: true
 author: 班奈特格林

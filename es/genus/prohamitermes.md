@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Prohamitermes (前钩白蚁属): 2 especies"
-description: "El género Prohamitermes (前钩白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Amitermitinae (弓白蚁亚科); el sitio registra 2 especies, 2 subespecies."
+description: "Prohamitermes (前钩白蚁属, Termitidae): 2 especies, 2 subespecies. Especie tipo: Prohamitermes mirabilis. Datos CC BY 4.0. Incluye API y CSV. Con notas de sinonimia."
 lang: es
 single_lang: true
 author: 班奈特格林

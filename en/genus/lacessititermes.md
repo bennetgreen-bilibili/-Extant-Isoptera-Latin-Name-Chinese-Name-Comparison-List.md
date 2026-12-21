@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Lacessititermes (怒白蚁属): 20 species"
-description: "The genus Lacessititermes (怒白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 20 species. See below."
+description: "Lacessititermes (怒白蚁属, Termitidae): 20 species. Type species: Lacessititermes lacessitus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

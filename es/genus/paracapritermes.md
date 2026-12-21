@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Paracapritermes (旁扭白蚁属): 4 especies"
-description: "El género Paracapritermes (旁扭白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Termitinae (白蚁亚科); el sitio registra 4 especies. Ver abajo."
+description: "Paracapritermes (旁扭白蚁属, Termitidae): 4 especies. Especie tipo: Paracapritermes primus. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

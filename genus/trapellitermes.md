@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "菱角白蚁属 Trapellitermes 物种名录（1 种）"
-description: "菱角白蚁属（Trapellitermes）是白蚁科（Termitidae）下的一个属，隶属方白蚁亚科（Cubitermitinae），本站收录 1 种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。属的分类位置见名录索引与上级科、亚科页面。详见名录索引。按分类系统逐级排列。"
+description: "菱角白蚁属（Trapellitermes，白蚁科·方白蚁亚科）：1 种。模式种 Trapellitermes loxomastax。含属级形态特征、词源、分布地图、全部物种与参考文献。物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。中拉双名对照，附命名人与年份。"
 lang: zh-CN
 single_lang: true
 author: 班奈特格林

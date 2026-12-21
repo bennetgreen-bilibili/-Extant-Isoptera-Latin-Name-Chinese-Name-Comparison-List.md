@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Engelitermitinae (恩格尔白蚁亚科): 1 genus, 1 species"
-description: "The subfamily Engelitermitinae (恩格尔白蚁亚科) belongs to the family Termitidae (白蚁科); the site records 1 genus and 1 species. See below. See the list below."
+description: "Engelitermitinae (恩格尔白蚁亚科, Termitidae): 1 genus and 1 species. Includes morphological notes, distribution maps, Chinese names and references. CC BY 4.0 data."
 lang: en
 single_lang: true
 author: 班奈特格林

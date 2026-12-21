@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Pericapritermes (近扭白蚁属): 40 especies"
-description: "Género Pericapritermes (近扭白蚁属), de la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 40 especies, 3 subespecies."
+description: "Pericapritermes (近扭白蚁属, Termitidae): 40 especies, 3 subespecies. Especie tipo: Pericapritermes urgens. Datos CC BY 4.0. Incluye API y CSV. Con formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

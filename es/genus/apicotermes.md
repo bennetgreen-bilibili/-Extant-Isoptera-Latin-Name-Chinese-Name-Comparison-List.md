@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Apicotermes (尖白蚁属): 13 especies"
-description: "El género Apicotermes (尖白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 13 especies. Ver abajo."
+description: "Apicotermes (尖白蚁属, Termitidae): 13 especies. Especie tipo: Apicotermes tragardhi. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

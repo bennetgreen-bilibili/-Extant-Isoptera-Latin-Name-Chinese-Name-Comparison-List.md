@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Procryptotermes (前砂白蚁属): 14 especies"
-description: "El género Procryptotermes (前砂白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 14 especies. La morfología y la etimología se resumen arriba."
+description: "Procryptotermes (前砂白蚁属, Kalotermitidae): 14 especies. Especie tipo: Procryptotermes fryeri. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

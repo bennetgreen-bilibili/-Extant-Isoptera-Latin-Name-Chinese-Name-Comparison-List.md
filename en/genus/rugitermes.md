@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Rugitermes (皱白蚁属): 18 species"
-description: "The genus Rugitermes (皱白蚁属) belongs to the family Kalotermitidae (木白蚁科); the site records 18 species. Every species and subspecies of the genus is listed below."
+description: "Rugitermes (皱白蚁属, Kalotermitidae): 18 species. Type species: Rugitermes nodulosus. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

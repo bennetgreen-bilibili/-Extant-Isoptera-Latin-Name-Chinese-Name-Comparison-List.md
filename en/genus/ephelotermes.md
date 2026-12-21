@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ephelotermes (棒颚白蚁属): 6 species"
-description: "The genus Ephelotermes (棒颚白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Termitinae (白蚁亚科); the site records 6 species. See the list below."
+description: "Ephelotermes (棒颚白蚁属, Termitidae): 6 species. Type species: Ephelotermes melachoma. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

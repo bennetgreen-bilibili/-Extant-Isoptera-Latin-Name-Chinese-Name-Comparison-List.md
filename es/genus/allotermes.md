@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Allotermes (奇白蚁属): 3 especies"
-description: "El género Allotermes (奇白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 3 especies. La morfología y la etimología se resumen arriba."
+description: "Allotermes (奇白蚁属, Kalotermitidae): 3 especies. Especie tipo: Allotermes paradoxus. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

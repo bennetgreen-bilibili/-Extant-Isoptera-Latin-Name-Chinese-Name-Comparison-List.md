@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Anacanthotermes (无刺白蚁属): 16 species"
-description: "The genus Anacanthotermes (无刺白蚁属) belongs to the family Hodotermitidae (草白蚁科); the site records 16 species. Morphology and etymology are summarized above."
+description: "Anacanthotermes (无刺白蚁属, Hodotermitidae): 16 species. Type species: Anacanthotermes ochraceus. Covers morphology, distribution, etymology and primary references."
 lang: en
 single_lang: true
 author: 班奈特格林

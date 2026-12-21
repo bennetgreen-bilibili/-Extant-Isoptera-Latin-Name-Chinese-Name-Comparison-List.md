@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Procapritermes (前扭白蚁属): 13 species"
-description: "The genus Procapritermes (前扭白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Mirocapritermitinae (瘤白蚁亚科); the site records 13 species. See below."
+description: "Procapritermes (前扭白蚁属, Termitidae): 13 species. Type species: Procapritermes setiger. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

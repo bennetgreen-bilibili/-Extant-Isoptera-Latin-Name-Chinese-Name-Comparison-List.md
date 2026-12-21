@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Kalotermes (木白蚁属): 21 especies"
-description: "El género Kalotermes (木白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 21 especies, 2 subespecies. Ver abajo. Ver el índice del listado."
+description: "Kalotermes (木白蚁属, Kalotermitidae): 21 especies, 2 subespecies. Especie tipo: Kalotermes flavicollis. Datos CC BY 4.0. Incluye API y CSV. Con notas de sinonimia."
 lang: es
 single_lang: true
 author: 班奈特格林

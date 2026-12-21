@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Synacanthotermes (聚刺白蚁属): 3 especies"
-description: "El género Synacanthotermes (聚刺白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Macrotermitinae (大白蚁亚科); el sitio registra 3 especies. Ver abajo."
+description: "Synacanthotermes (聚刺白蚁属, Termitidae): 3 especies. Especie tipo: Synacanthotermes heterodon. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

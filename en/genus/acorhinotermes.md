@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Acorhinotermes (尖鼻白蚁属): 3 species"
-description: "The genus Acorhinotermes (尖鼻白蚁属) belongs to the family Rhinotermitidae (鼻白蚁科); the site records 3 species. Morphology and etymology are summarized above."
+description: "Acorhinotermes (尖鼻白蚁属, Rhinotermitidae): 3 species. Type species: Acorhinotermes subfusciceps. CC BY 4.0 data. Includes API & CSV. With open JSON data."
 lang: en
 single_lang: true
 author: 班奈特格林

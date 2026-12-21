@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ceylonitermellus (小锡兰白蚁属): 3 species"
-description: "The genus Ceylonitermellus (小锡兰白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 3 species. See below."
+description: "Ceylonitermellus (小锡兰白蚁属, Termitidae): 3 species. Type species: Ceylonitermellus hantanae. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

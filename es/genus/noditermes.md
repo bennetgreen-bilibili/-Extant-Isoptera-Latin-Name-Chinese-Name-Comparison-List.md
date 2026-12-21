@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Noditermes (节白蚁属): 7 especies"
-description: "El género Noditermes (节白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 7 especies. Ver abajo."
+description: "Noditermes (节白蚁属, Termitidae): 7 especies. Especie tipo: Noditermes lamanianus. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

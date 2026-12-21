@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Curvitermes (曲白蚁属): 2 species"
-description: "The genus Curvitermes (曲白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Syntermitinae (聚白蚁亚科); the site records 2 species. See the list below."
+description: "Curvitermes (曲白蚁属, Termitidae): 2 species. Type species: Curvitermes odontognathus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

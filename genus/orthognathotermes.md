@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "直颚白蚁属 Orthognathotermes 物种名录（15 种）"
-description: "直颚白蚁属（Orthognathotermes）是白蚁科（Termitidae）下的一个属，隶属弓白蚁亚科（Amitermitinae），本站收录 15 种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。属的分类位置见名录索引与上级科、亚科页面。详见名录索引。按分类系统逐级排列。"
+description: "直颚白蚁属（Orthognathotermes，白蚁科·弓白蚁亚科）：15 种。模式种 Orthognathotermes macrocephalus。含属级形态特征、词源、分布地图、全部物种与参考文献。物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。附数据下载与 API。"
 lang: zh-CN
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Incolitermes (子民白蚁属): 1 species"
-description: "The genus Incolitermes (子民白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Amitermitinae (弓白蚁亚科); the site records 1 species. See the list below."
+description: "Incolitermes (子民白蚁属, Termitidae): 1 species. Type species: Incolitermes pumilus. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

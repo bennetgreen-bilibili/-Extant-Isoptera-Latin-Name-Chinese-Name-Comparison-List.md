@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Macrotermes (大白蚁属): 57 species"
-description: "The genus Macrotermes (大白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Macrotermitinae (大白蚁亚科); the site records 57 species. See below."
+description: "Macrotermes (大白蚁属, Termitidae): 57 species. Type species: Macrotermes lilljeborgi. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

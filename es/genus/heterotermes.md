@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Heterotermes (异白蚁属): 31 especies"
-description: "El género Heterotermes (异白蚁属) pertenece a la familia Heterotermitidae (异白蚁科); el sitio registra 31 especies. La morfología y la etimología se resumen arriba."
+description: "Heterotermes (异白蚁属, Heterotermitidae): 31 especies. Especie tipo: Heterotermes platycephalus. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

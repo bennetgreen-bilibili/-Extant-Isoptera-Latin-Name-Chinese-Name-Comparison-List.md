@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Oriencapritermes (东扭白蚁属): 1 especie"
-description: "El género Oriencapritermes (东扭白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 1 especie."
+description: "Oriencapritermes (东扭白蚁属, Termitidae): 1 especie. Especie tipo: Oriencapritermes kluangensis. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Syncapritermes (聚扭白蚁属): 1 especie"
-description: "El género Syncapritermes (聚扭白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Syncapritermes (聚扭白蚁属, Termitidae): 1 especie. Especie tipo: Syncapritermes greeni. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

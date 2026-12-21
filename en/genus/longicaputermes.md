@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Longicaputermes (头长白蚁属): 1 species"
-description: "The genus Longicaputermes (头长白蚁属) belongs to the family Kalotermitidae (木白蚁科); the site records 1 species. Morphology and etymology are summarized above."
+description: "Longicaputermes (头长白蚁属, Kalotermitidae): 1 species. Type species: Longicaputermes sinaicus. Covers morphology, distribution, etymology and primary references."
 lang: en
 single_lang: true
 author: 班奈特格林

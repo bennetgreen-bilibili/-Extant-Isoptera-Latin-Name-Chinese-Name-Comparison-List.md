@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Stolotermes (胄白蚁属): 7 especies"
-description: "El género Stolotermes (胄白蚁属) pertenece a la familia Stolotermitidae (胄白蚁科); el sitio registra 7 especies. La morfología y la etimología se resumen arriba."
+description: "Stolotermes (胄白蚁属, Stolotermitidae): 7 especies. Especie tipo: Stolotermes brunneicornis. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

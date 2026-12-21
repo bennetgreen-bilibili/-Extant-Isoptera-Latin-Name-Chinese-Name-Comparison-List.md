@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Crepititermitinae (响白蚁亚科): 1 género, 1 especie"
-description: "La subfamilia Crepititermitinae (响白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 1 género y 1 especie. Ver abajo. Ver el índice del listado."
+description: "Crepititermitinae (响白蚁亚科, Termitidae): 1 género y 1 especie. Incluye morfología, mapas de distribución, nombres chinos y bibliografía. Datos CC BY 4.0."
 lang: es
 single_lang: true
 author: 班奈特格林

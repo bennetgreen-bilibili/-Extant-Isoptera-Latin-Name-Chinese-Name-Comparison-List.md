@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Calcaritermes (距白蚁属): 12 especies"
-description: "El género Calcaritermes (距白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 12 especies. La morfología y la etimología se resumen arriba."
+description: "Calcaritermes (距白蚁属, Kalotermitidae): 12 especies. Especie tipo: Calcaritermes imminens. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

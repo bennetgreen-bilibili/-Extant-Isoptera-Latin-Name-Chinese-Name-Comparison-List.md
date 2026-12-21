@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Vaninitermes (瓦宁白蚁属): 2 especies"
-description: "El género Vaninitermes (瓦宁白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 2 especies. Ver abajo."
+description: "Vaninitermes (瓦宁白蚁属, Termitidae): 2 especies. Especie tipo: Vaninitermes ignotus. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

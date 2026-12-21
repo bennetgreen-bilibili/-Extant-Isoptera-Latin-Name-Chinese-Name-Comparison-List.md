@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Crenetermes (刻痕白蚁属): 5 especies"
-description: "El género Crenetermes (刻痕白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 5 especies. Ver abajo."
+description: "Crenetermes (刻痕白蚁属, Termitidae): 5 especies. Especie tipo: Crenetermes albotarsalis. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

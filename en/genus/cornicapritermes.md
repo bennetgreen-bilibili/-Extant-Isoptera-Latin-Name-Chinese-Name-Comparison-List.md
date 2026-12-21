@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Cornicapritermes (角扭白蚁属): 1 species"
-description: "The genus Cornicapritermes (角扭白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Termitinae (白蚁亚科); the site records 1 species. See the list below."
+description: "Cornicapritermes (角扭白蚁属, Termitidae): 1 species. Type species: Cornicapritermes mucronatus. Covers morphology, distribution, etymology and primary references."
 lang: en
 single_lang: true
 author: 班奈特格林

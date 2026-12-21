@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Prorhinotermes (原鼻白蚁属): 12 especies"
-description: "El género Prorhinotermes (原鼻白蚁属) pertenece a la familia Psammotermitidae (沙白蚁科); el sitio registra 12 especies. La morfología y la etimología se resumen arriba."
+description: "Prorhinotermes (原鼻白蚁属, Psammotermitidae): 12 especies. Especie tipo: Prorhinotermes inopinatus. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

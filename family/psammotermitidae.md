@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "沙白蚁科 Psammotermitidae 分类名录（2 属、18 种）"
-description: "沙白蚁科（Psammotermitidae）是现存等翅下目（Isoptera）下的一个科，本站收录 2 个属、18 个种。本页按分类系统列出该科的全部属，并汇总各级物种数量。点击任一属可查看其全部物种与亚种，点击物种可查看模式产地、分布地图、同属物种与 GB/T 7714、BibTeX、RIS 引用格式。"
+description: "沙白蚁科（Psammotermitidae）：现存等翅下目 2 个属、18 个种。含科级形态特征、分布地图、词源、属清单及参考文献。物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。中拉双名对照，支持按学名、中文名与分布检索。附数据下载与 API。附分类树与上下级链接。"
 lang: zh-CN
 single_lang: true
 author: 班奈特格林

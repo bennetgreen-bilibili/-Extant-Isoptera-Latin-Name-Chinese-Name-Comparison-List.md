@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Furculitermes (叉白蚁属): 8 species"
-description: "The genus Furculitermes (叉白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 8 species. See below."
+description: "Furculitermes (叉白蚁属, Termitidae): 8 species. Type species: Furculitermes winifredae. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

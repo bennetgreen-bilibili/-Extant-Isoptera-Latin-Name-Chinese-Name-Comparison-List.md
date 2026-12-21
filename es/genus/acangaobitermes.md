@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Acangaobitermes (漏斗白蚁属): 1 especie"
-description: "El género Acangaobitermes (漏斗白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Acangaobitermes (漏斗白蚁属, Termitidae): 1 especie. Especie tipo: Acangaobitermes krishnai. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

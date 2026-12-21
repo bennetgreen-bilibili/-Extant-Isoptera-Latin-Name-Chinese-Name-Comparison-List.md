@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ovambotermes (奥万博兰白蚁属): 1 species"
-description: "The genus Ovambotermes (奥万博兰白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 1 species. See below."
+description: "Ovambotermes (奥万博兰白蚁属, Termitidae): 1 species. Type species: Ovambotermes sylvaticus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

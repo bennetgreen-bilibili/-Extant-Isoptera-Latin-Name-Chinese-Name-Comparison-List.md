@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Apicotermitinae (尖白蚁亚科): 68 géneros, 241 especies"
-description: "La subfamilia Apicotermitinae (尖白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 68 géneros, 241 especies y 2 subespecies. Ver el listado."
+description: "Apicotermitinae (尖白蚁亚科, Termitidae): 68 géneros, 241 especies y 2 subespecies. Incluye morfología, mapas de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

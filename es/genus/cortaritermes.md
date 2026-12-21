@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Cortaritermes (利颚白蚁属): 5 especies"
-description: "El género Cortaritermes (利颚白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 5 especies. Ver abajo."
+description: "Cortaritermes (利颚白蚁属, Termitidae): 5 especies. Especie tipo: Cortaritermes silvestrii. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

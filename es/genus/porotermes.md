@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Porotermes (洞白蚁属): 3 especies"
-description: "El género Porotermes (洞白蚁属) pertenece a la familia Stolotermitidae (胄白蚁科); el sitio registra 3 especies. La morfología y la etimología se resumen arriba."
+description: "Porotermes (洞白蚁属, Stolotermitidae): 3 especies. Especie tipo: Porotermes quadricollis. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

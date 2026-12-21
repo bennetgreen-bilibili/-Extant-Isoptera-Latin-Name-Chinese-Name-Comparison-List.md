@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Promirotermes (前奇白蚁属): 10 species"
-description: "The genus Promirotermes (前奇白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Promirotermitinae (前奇白蚁亚科); the site records 10 species, 2 subspecies."
+description: "Promirotermes (前奇白蚁属, Termitidae): 10 species, 2 subspecies. Type species: Promirotermes holmgreni. CC BY 4.0 data. Includes API & CSV. With open JSON data."
 lang: en
 single_lang: true
 author: 班奈特格林

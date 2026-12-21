@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Apsenterotermes (后肠白蚁属): 5 especies"
-description: "El género Apsenterotermes (后肠白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Termitinae (白蚁亚科); el sitio registra 5 especies. Ver abajo."
+description: "Apsenterotermes (后肠白蚁属, Termitidae): 5 especies. Especie tipo: Apsenterotermes iridipennis. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

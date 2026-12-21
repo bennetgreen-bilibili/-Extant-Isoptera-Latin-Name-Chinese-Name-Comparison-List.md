@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Astratotermes (无刃白蚁属): 6 especies"
-description: "El género Astratotermes (无刃白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 6 especies. Ver abajo."
+description: "Astratotermes (无刃白蚁属, Termitidae): 6 especies. Especie tipo: Astratotermes prosenus. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

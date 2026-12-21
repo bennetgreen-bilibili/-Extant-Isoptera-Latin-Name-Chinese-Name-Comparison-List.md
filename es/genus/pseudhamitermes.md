@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Pseudhamitermes (伪钩白蚁属): 2 especies"
-description: "El género Pseudhamitermes (伪钩白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Amitermitinae (弓白蚁亚科); el sitio registra 2 especies. Ver abajo."
+description: "Pseudhamitermes (伪钩白蚁属, Termitidae): 2 especies. Especie tipo: Pseudhamitermes khmerensis. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

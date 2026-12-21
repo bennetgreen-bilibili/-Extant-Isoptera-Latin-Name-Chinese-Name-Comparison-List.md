@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Noirotitermes (努瓦罗白蚁属): 1 especie"
-description: "El género Noirotitermes (努瓦罗白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Noirotitermes (努瓦罗白蚁属, Termitidae): 1 especie. Especie tipo: Noirotitermes noiroti. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

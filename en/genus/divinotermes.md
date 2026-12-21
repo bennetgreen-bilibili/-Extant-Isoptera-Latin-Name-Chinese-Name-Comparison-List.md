@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Divinotermes (迪维努白蚁属): 3 species"
-description: "The genus Divinotermes (迪维努白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Termitinae (白蚁亚科); the site records 3 species. See the list below."
+description: "Divinotermes (迪维努白蚁属, Termitidae): 3 species. Type species: Divinotermes allognathus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

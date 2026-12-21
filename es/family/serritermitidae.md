@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Serritermitidae (齿白蚁科): 2 géneros, 3 especies"
-description: "La familia Serritermitidae (齿白蚁科) es una de las familias de termitas actuales (Isoptera); el sitio registra 2 géneros y 3 especies. Ver abajo. Ver el listado."
+description: "Serritermitidae (齿白蚁科): familia de termitas, 2 géneros y 3 especies. Incluye morfología, mapas de distribución, nombres chinos y bibliografía. Datos CC BY 4.0."
 lang: es
 single_lang: true
 author: 班奈特格林

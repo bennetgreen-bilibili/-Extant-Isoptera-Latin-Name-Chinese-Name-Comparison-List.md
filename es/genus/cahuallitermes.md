@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Cahuallitermes (弃白蚁属): 2 especies"
-description: "El género Cahuallitermes (弃白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 2 especies. Ver abajo."
+description: "Cahuallitermes (弃白蚁属, Termitidae): 2 especies. Especie tipo: Cahuallitermes intermedius. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

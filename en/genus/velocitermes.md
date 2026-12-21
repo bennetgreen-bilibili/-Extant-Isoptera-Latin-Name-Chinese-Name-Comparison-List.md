@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Velocitermes (快白蚁属): 9 species"
-description: "The genus Velocitermes (快白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 9 species. See below."
+description: "Velocitermes (快白蚁属, Termitidae): 9 species. Type species: Velocitermes heteropterus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Astalotermes (无利器白蚁属): 17 species"
-description: "The genus Astalotermes (无利器白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 17 species. See below."
+description: "Astalotermes (无利器白蚁属, Termitidae): 17 species. Type species: Astalotermes concilians. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

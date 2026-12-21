@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Silvestritermes (西尔韦斯特里白蚁属): 7 especies"
-description: "El género Silvestritermes (西尔韦斯特里白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 7 especies. Ver abajo."
+description: "Silvestritermes (西尔韦斯特里白蚁属, Termitidae): 7 especies. Especie tipo: Silvestritermes euamignathus. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

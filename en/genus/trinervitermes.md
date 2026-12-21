@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Trinervitermes (三脉白蚁属): 21 species"
-description: "The genus Trinervitermes (三脉白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 21 species. See below."
+description: "Trinervitermes (三脉白蚁属, Termitidae): 21 species. Type species: Trinervitermes trinervius. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

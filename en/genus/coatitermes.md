@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Coatitermes (凸鼻白蚁属): 4 species"
-description: "The genus Coatitermes (凸鼻白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 4 species. See below."
+description: "Coatitermes (凸鼻白蚁属, Termitidae): 4 species. Type species: Coatitermes clevelandi. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Zootermopsis (动白蚁属): 3 species"
-description: "The genus Zootermopsis (动白蚁属) belongs to the family Archotermopsidae (古白蚁科); the site records 3 species, 2 subspecies. See below. See the checklist index."
+description: "Zootermopsis (动白蚁属, Archotermopsidae): 3 species, 2 subspecies. Type species: Zootermopsis angusticollis. Includes API & CSV. Includes synonymy notes."
 lang: en
 single_lang: true
 author: 班奈特格林

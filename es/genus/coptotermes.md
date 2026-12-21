@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Coptotermes (乳白蚁属): 58 especies"
-description: "El género Coptotermes (乳白蚁属) pertenece a la familia Heterotermitidae (异白蚁科); el sitio registra 58 especies, 2 subespecies. Ver abajo. Ver el índice del listado."
+description: "Coptotermes (乳白蚁属, Heterotermitidae): 58 especies, 2 subespecies. Especie tipo: Coptotermes gestroi. Datos CC BY 4.0. Incluye API y CSV. Con notas de sinonimia."
 lang: es
 single_lang: true
 author: 班奈特格林

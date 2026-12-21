@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Glossotermes (舌白蚁属): 2 species"
-description: "The genus Glossotermes (舌白蚁属) belongs to the family Serritermitidae (齿白蚁科); the site records 2 species. Morphology and etymology are summarized above."
+description: "Glossotermes (舌白蚁属, Serritermitidae): 2 species. Type species: Glossotermes oculatus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

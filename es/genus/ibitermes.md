@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ibitermes (地球白蚁属): 2 especies"
-description: "El género Ibitermes (地球白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Syntermitinae (聚白蚁亚科); el sitio registra 2 especies. Ver el listado."
+description: "Ibitermes (地球白蚁属, Termitidae): 2 especies. Especie tipo: Ibitermes inflatus. Especies con localidades tipo, sinonimia y formatos de cita. Datos CC BY 4.0."
 lang: es
 single_lang: true
 author: 班奈特格林

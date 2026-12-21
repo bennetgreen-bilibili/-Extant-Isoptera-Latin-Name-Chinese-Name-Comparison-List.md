@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Protohamitermes (始钩白蚁属): 1 especie"
-description: "El género Protohamitermes (始钩白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Protohamitermitinae (始钩白蚁亚科); el sitio registra 1 especie."
+description: "Protohamitermes (始钩白蚁属, Termitidae): 1 especie. Especie tipo: Protohamitermes globiceps. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

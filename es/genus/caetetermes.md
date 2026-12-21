@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Caetetermes (林白蚁属): 2 especies"
-description: "El género Caetetermes (林白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 2 especies. Ver abajo."
+description: "Caetetermes (林白蚁属, Termitidae): 2 especies. Especie tipo: Caetetermes taquarussu. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

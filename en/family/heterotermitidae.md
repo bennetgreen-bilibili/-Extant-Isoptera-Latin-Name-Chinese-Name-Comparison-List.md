@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Heterotermitidae (异白蚁科): 3 genera, 229 species"
-description: "The family Heterotermitidae (异白蚁科) is one of the extant termite families (Isoptera); the site records 3 genera, 229 species and 8 subspecies. See below."
+description: "Heterotermitidae (异白蚁科): extant termite family, 3 genera, 229 species and 8 subspecies. Covers morphology, distribution, etymology and primary references."
 lang: en
 single_lang: true
 author: 班奈特格林

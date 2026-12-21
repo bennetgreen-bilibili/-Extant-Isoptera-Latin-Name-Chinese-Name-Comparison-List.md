@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Krishnacapritermes (克里希纳扭白蚁属): 4 especies"
-description: "El género Krishnacapritermes (克里希纳扭白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Mirocapritermitinae (瘤白蚁亚科); el sitio registra 4 especies."
+description: "Krishnacapritermes (克里希纳扭白蚁属, Termitidae): 4 especies. Especie tipo: Krishnacapritermes maitii. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

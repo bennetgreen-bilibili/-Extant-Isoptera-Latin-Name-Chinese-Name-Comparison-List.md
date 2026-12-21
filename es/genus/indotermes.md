@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Indotermes (印白蚁属): 10 especies"
-description: "El género Indotermes (印白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 10 especies. Ver abajo."
+description: "Indotermes (印白蚁属, Termitidae): 10 especies. Especie tipo: Indotermes maymensis. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

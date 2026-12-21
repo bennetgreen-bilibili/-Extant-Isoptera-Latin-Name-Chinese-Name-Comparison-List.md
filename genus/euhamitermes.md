@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "亮白蚁属 Euhamitermes 物种名录（24 种）"
-description: "亮白蚁属（Euhamitermes）是白蚁科（Termitidae）下的一个属，隶属尖白蚁亚科（Apicotermitinae），本站收录 24 种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。属的分类位置见名录索引与上级科、亚科页面。详见名录索引。按分类系统逐级排列。"
+description: "亮白蚁属（Euhamitermes，白蚁科·尖白蚁亚科）：24 种。模式种 Euhamitermes hamatus。含属级形态特征、词源、分布地图、全部物种与参考文献。物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。中拉双名对照，附命名人与年份。附数据下载与 API。"
 lang: zh-CN
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Humutermes (腐殖白蚁属): 2 species"
-description: "The genus Humutermes (腐殖白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 2 species. See the list below."
+description: "Humutermes (腐殖白蚁属, Termitidae): 2 species. Type species: Humutermes krishnai. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

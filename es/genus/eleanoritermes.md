@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Eleanoritermes (埃莉诺白蚁属): 1 especie"
-description: "El género Eleanoritermes (埃莉诺白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Eleanoritermes (埃莉诺白蚁属, Termitidae): 1 especie. Especie tipo: Eleanoritermes borneensis. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

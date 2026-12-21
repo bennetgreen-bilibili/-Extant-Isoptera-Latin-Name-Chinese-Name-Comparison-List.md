@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Pseudacanthotermes (伪刺白蚁属): 6 especies"
-description: "Género Pseudacanthotermes (伪刺白蚁属), de la familia Termitidae (白蚁科), en la subfamilia Macrotermitinae (大白蚁亚科); el sitio registra 6 especies, 2 subespecies."
+description: "Pseudacanthotermes (伪刺白蚁属, Termitidae): 6 especies, 2 subespecies. Especie tipo: Pseudacanthotermes militaris. Datos CC BY 4.0. Con datos JSON abiertos."
 lang: es
 single_lang: true
 author: 班奈特格林

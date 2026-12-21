@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "棒鼻白蚁属 Parrhinotermes 物种名录（13 种）"
-description: "棒鼻白蚁属（Parrhinotermes）是鼻白蚁科（Rhinotermitidae）下的一个属，本站收录 13 种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。每一条目均可跳转到对应的物种页面，查看拉丁学名、命名人年份、中文正名、参考文献与引用格式。详见名录索引。"
+description: "棒鼻白蚁属（Parrhinotermes，鼻白蚁科）：13 种。模式种 Parrhinotermes aequalis。含属级形态特征、词源、分布地图、全部物种与参考文献。物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。中拉双名对照，附命名人与年份。附数据下载与 API。"
 lang: zh-CN
 single_lang: true
 author: 班奈特格林

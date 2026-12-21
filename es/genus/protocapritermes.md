@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Protocapritermes (始扭白蚁属): 2 especies"
-description: "El género Protocapritermes (始扭白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Termitinae (白蚁亚科); el sitio registra 2 especies. Ver abajo."
+description: "Protocapritermes (始扭白蚁属, Termitidae): 2 especies. Especie tipo: Protocapritermes krisiformis. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

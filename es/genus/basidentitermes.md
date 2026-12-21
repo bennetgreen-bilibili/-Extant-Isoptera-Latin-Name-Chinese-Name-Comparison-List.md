@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Basidentitermes (基齿白蚁属): 8 especies"
-description: "El género Basidentitermes (基齿白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 8 especies, 2 subespecies."
+description: "Basidentitermes (基齿白蚁属, Termitidae): 8 especies, 2 subespecies. Especie tipo: Basidentitermes aurivillii. Datos CC BY 4.0. Incluye notas morfológicas."
 lang: es
 single_lang: true
 author: 班奈特格林

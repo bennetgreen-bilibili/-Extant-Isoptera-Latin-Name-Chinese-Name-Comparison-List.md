@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Tauritermes (牛白蚁属): 4 species"
-description: "The genus Tauritermes (牛白蚁属) belongs to the family Kalotermitidae (木白蚁科); the site records 4 species. Every species and subspecies of the genus is listed below."
+description: "Tauritermes (牛白蚁属, Kalotermitidae): 4 species. Type species: Tauritermes taurocephalus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

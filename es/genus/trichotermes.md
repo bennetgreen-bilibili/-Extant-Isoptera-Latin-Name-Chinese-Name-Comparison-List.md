@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Trichotermes (发白蚁属): 3 especies"
-description: "El género Trichotermes (发白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 3 especies. Ver abajo."
+description: "Trichotermes (发白蚁属, Termitidae): 3 especies. Especie tipo: Trichotermes villifrons. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

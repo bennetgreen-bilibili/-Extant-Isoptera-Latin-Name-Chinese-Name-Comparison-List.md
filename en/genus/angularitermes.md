@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Angularitermes (棱角白蚁属): 6 species"
-description: "The genus Angularitermes (棱角白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 6 species. See below."
+description: "Angularitermes (棱角白蚁属, Termitidae): 6 species. Type species: Angularitermes nasutissimus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Mapinguaritermes (红懒白蚁属): 3 species"
-description: "The genus Mapinguaritermes (红懒白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Syntermitinae (聚白蚁亚科); the site records 3 species. See below."
+description: "Mapinguaritermes (红懒白蚁属, Termitidae): 3 species. Type species: Mapinguaritermes peruanus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

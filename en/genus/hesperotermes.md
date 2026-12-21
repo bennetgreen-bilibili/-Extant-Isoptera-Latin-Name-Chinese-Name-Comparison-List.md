@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Hesperotermes (西澳白蚁属): 1 species"
-description: "The genus Hesperotermes (西澳白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Termitinae (白蚁亚科); the site records 1 species. See the list below."
+description: "Hesperotermes (西澳白蚁属, Termitidae): 1 species. Type species: Hesperotermes infrequens. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

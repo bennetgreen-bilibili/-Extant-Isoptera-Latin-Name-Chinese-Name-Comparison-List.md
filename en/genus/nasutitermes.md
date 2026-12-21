@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Nasutitermes (象白蚁属): 243 species"
-description: "The genus Nasutitermes (象白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 243 species, 8 subspecies."
+description: "Nasutitermes (象白蚁属, Termitidae): 243 species, 8 subspecies. Type species: Nasutitermes corniger. CC BY 4.0 data. Includes API & CSV. With open JSON data."
 lang: en
 single_lang: true
 author: 班奈特格林

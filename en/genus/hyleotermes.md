@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Hyleotermes (森林白蚁属): 1 species"
-description: "The genus Hyleotermes (森林白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 1 species. See below."
+description: "Hyleotermes (森林白蚁属, Termitidae): 1 species. Type species: Hyleotermes brevipilus. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

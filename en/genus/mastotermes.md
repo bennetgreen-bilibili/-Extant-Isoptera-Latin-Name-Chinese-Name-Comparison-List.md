@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Mastotermes (澳白蚁属): 1 species"
-description: "The genus Mastotermes (澳白蚁属) belongs to the family Mastotermitidae (澳白蚁科); the site records 1 species. Morphology and etymology are summarized above. See below."
+description: "Mastotermes (澳白蚁属, Mastotermitidae): 1 species. Type species: Mastotermes darwiniensis. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

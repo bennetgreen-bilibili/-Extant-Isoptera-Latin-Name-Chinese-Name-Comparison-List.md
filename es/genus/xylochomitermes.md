@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Xylochomitermes (木堆白蚁属): 6 especies"
-description: "El género Xylochomitermes (木堆白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Termitinae (白蚁亚科); el sitio registra 6 especies. Ver abajo."
+description: "Xylochomitermes (木堆白蚁属, Termitidae): 6 especies. Especie tipo: Xylochomitermes occidualis. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

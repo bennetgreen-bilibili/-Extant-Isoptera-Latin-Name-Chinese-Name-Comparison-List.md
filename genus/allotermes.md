@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "奇白蚁属 Allotermes 物种名录（3 种）"
-description: "奇白蚁属（Allotermes）是木白蚁科（Kalotermitidae）下的一个属，本站收录 3 种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。每一条目均可跳转到对应的物种页面，查看拉丁学名、命名人年份、中文正名、参考文献与引用格式。属的分类位置见名录索引与上级科、亚科页面。"
+description: "奇白蚁属（Allotermes，木白蚁科）：3 种。模式种 Allotermes paradoxus。含属级形态特征、词源、分布地图、全部物种与参考文献。物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。中拉双名对照，附命名人与年份。附数据下载与 API。附分类树与上下级链接。"
 lang: zh-CN
 single_lang: true
 author: 班奈特格林

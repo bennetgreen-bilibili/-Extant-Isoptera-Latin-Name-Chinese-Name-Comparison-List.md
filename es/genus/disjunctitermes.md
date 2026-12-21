@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Disjunctitermes (间断白蚁属): 1 especie"
-description: "El género Disjunctitermes (间断白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Disjunctitermes (间断白蚁属, Termitidae): 1 especie. Especie tipo: Disjunctitermes insularis. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

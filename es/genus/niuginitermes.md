@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Niuginitermes (新几内亚白蚁属): 2 especies"
-description: "El género Niuginitermes (新几内亚白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 2 especies. Ver abajo."
+description: "Niuginitermes (新几内亚白蚁属, Termitidae): 2 especies. Especie tipo: Niuginitermes variratae. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

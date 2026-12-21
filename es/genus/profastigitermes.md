@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Profastigitermes (前峰白蚁属): 1 especie"
-description: "El género Profastigitermes (前峰白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Profastigitermes (前峰白蚁属, Termitidae): 1 especie. Especie tipo: Profastigitermes putnami. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

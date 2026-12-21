@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Hodotermopsis (原白蚁属): 1 especie"
-description: "El género Hodotermopsis (原白蚁属) pertenece a la familia Hodotermopsidae (原白蚁科); el sitio registra 1 especie. La morfología y la etimología se resumen arriba."
+description: "Hodotermopsis (原白蚁属, Hodotermopsidae): 1 especie. Especie tipo: Hodotermopsis sjostedti. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

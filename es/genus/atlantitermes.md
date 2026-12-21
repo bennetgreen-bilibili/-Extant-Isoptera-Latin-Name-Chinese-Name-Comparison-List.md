@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Atlantitermes (阿特拉斯白蚁属): 8 especies"
-description: "El género Atlantitermes (阿特拉斯白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 8 especies. Ver abajo."
+description: "Atlantitermes (阿特拉斯白蚁属, Termitidae): 8 especies. Especie tipo: Atlantitermes guarinim. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

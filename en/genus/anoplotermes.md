@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Anoplotermes (解甲白蚁属): 23 species"
-description: "The genus Anoplotermes (解甲白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 23 species. See below."
+description: "Anoplotermes (解甲白蚁属, Termitidae): 23 species. Type species: Anoplotermes pacificus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

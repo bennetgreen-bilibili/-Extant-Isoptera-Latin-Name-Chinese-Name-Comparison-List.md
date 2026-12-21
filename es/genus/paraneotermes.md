@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Paraneotermes (近新白蚁属): 1 especie"
-description: "El género Paraneotermes (近新白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 1 especie. La morfología y la etimología se resumen arriba."
+description: "Paraneotermes (近新白蚁属, Kalotermitidae): 1 especie. Especie tipo: Paraneotermes simplicicornis. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

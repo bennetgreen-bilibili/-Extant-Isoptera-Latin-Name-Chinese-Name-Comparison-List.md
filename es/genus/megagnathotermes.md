@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Megagnathotermes (大颚白蚁属): 1 especie"
-description: "El género Megagnathotermes (大颚白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Megagnathotermes (大颚白蚁属, Termitidae): 1 especie. Especie tipo: Megagnathotermes notandus. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

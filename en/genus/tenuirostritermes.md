@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Tenuirostritermes (薄嘴白蚁属): 5 species"
-description: "The genus Tenuirostritermes (薄嘴白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 5 species. See below."
+description: "Tenuirostritermes (薄嘴白蚁属, Termitidae): 5 species. Type species: Tenuirostritermes tenuirostris. CC BY 4.0 data. Includes API & CSV. With open JSON data."
 lang: en
 single_lang: true
 author: 班奈特格林

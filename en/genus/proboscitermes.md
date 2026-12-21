@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Proboscitermes (象鼻白蚁属): 2 species"
-description: "The genus Proboscitermes (象鼻白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 2 species. See below."
+description: "Proboscitermes (象鼻白蚁属, Termitidae): 2 species. Type species: Proboscitermes tubuliferus. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

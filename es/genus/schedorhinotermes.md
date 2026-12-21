@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Schedorhinotermes (长鼻白蚁属): 35 especies"
-description: "El género Schedorhinotermes (长鼻白蚁属) pertenece a la familia Rhinotermitidae (鼻白蚁科); el sitio registra 35 especies. Ver abajo. Ver el índice del listado."
+description: "Schedorhinotermes (长鼻白蚁属, Rhinotermitidae): 35 especies. Especie tipo: Schedorhinotermes intermedius. Datos CC BY 4.0. Incluye API y CSV. Con formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

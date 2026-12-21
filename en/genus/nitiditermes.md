@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Nitiditermes (净白蚁属): 15 species"
-description: "The genus Nitiditermes (净白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 15 species. See below."
+description: "Nitiditermes (净白蚁属, Termitidae): 15 species. Type species: Nitiditermes berghei. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

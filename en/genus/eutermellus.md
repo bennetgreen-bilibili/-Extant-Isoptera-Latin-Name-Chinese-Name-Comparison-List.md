@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Eutermellus (小真白蚁属): 5 species"
-description: "The genus Eutermellus (小真白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 5 species. See below."
+description: "Eutermellus (小真白蚁属, Termitidae): 5 species. Type species: Eutermellus convergens. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Acholotermes (顺白蚁属): 5 species"
-description: "The genus Acholotermes (顺白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 5 species. See below."
+description: "Acholotermes (顺白蚁属, Termitidae): 5 species. Type species: Acholotermes tithasus. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

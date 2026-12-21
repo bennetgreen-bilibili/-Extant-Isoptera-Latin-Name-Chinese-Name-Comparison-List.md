@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Cylindrotermitinae (圆筒白蚁亚科): 2 géneros, 9 especies"
-description: "La subfamilia Cylindrotermitinae (圆筒白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 2 géneros y 9 especies. Ver abajo. Ver el listado."
+description: "Cylindrotermitinae (圆筒白蚁亚科, Termitidae): 2 géneros y 9 especies. Incluye morfología, mapas de distribución, nombres chinos y bibliografía. Datos CC BY 4.0."
 lang: es
 single_lang: true
 author: 班奈特格林

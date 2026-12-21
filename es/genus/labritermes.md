@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Labritermes (唇白蚁属): 3 especies"
-description: "El género Labritermes (唇白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Foraminitermitinae (孔白蚁亚科); el sitio registra 3 especies. Ver abajo."
+description: "Labritermes (唇白蚁属, Termitidae): 3 especies. Especie tipo: Labritermes buttelreepeni. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

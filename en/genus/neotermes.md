@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Neotermes (新白蚁属): 121 species"
-description: "The genus Neotermes (新白蚁属) belongs to the family Kalotermitidae (木白蚁科); the site records 121 species, 2 subspecies. See below. See the checklist index."
+description: "Neotermes (新白蚁属, Kalotermitidae): 121 species, 2 subspecies. Type species: Neotermes castaneus. CC BY 4.0 data. Includes API & CSV. With open JSON data."
 lang: en
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Microcerotermes (锯白蚁属): 148 especies"
-description: "Género Microcerotermes (锯白蚁属), de la familia Termitidae (白蚁科), en la subfamilia Microcerotermitinae (锯白蚁亚科); el sitio registra 148 especies, 7 subespecies."
+description: "Microcerotermes (锯白蚁属, Termitidae): 148 especies, 7 subespecies. Especie tipo: Microcerotermes strunckii. Datos CC BY 4.0. Incluye notas morfológicas."
 lang: es
 single_lang: true
 author: 班奈特格林

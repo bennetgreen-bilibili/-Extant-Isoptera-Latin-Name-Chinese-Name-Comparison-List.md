@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Paraconvexitermes (近凸白蚁属): 3 especies"
-description: "El género Paraconvexitermes (近凸白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 3 especies. Ver abajo."
+description: "Paraconvexitermes (近凸白蚁属, Termitidae): 3 especies. Especie tipo: Paraconvexitermes nigricornis. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "象白蚁亚科 Nasutitermitinae 属与物种名录（81 属、606 种）"
-description: "象白蚁亚科（Nasutitermitinae）是白蚁科（Termitidae）下的一个亚科，本站收录 81 个属、606 个种、10 个亚种。本页列出该亚科下属的全部属及其物种数量，逐级链接到属页面与物种页面。物种页包含拉丁学名与命名人年份、中文正名、模式产地、分布地图、同属物种、参考文献与引用格式。"
+description: "象白蚁亚科（Nasutitermitinae，白蚁科）：81 个属、606 个种、10 个亚种。含亚科形态特征、分布地图、属与物种清单及参考文献。物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。中拉双名对照，支持按学名、中文名与分布检索。附数据下载与 API。"
 lang: zh-CN
 single_lang: true
 author: 班奈特格林

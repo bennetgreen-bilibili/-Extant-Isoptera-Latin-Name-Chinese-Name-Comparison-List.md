@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Foraminitermitinae (孔白蚁亚科): 3 géneros, 10 especies"
-description: "La subfamilia Foraminitermitinae (孔白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 3 géneros y 10 especies. Ver abajo. Ver el listado."
+description: "Foraminitermitinae (孔白蚁亚科, Termitidae): 3 géneros y 10 especies. Incluye morfología, mapas de distribución, nombres chinos y bibliografía. Datos CC BY 4.0."
 lang: es
 single_lang: true
 author: 班奈特格林

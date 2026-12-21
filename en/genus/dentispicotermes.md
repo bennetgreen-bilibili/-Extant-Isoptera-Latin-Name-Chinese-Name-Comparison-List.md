@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Dentispicotermes (齿尖白蚁属): 6 species"
-description: "The genus Dentispicotermes (齿尖白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Amitermitinae (弓白蚁亚科); the site records 6 species. See below."
+description: "Dentispicotermes (齿尖白蚁属, Termitidae): 6 species. Type species: Dentispicotermes globicephalus. CC BY 4.0 data. Includes API & CSV. With open JSON data."
 lang: en
 single_lang: true
 author: 班奈特格林

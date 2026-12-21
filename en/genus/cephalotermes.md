@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Cephalotermes (头白蚁属): 1 species"
-description: "The genus Cephalotermes (头白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cylindrotermitinae (圆筒白蚁亚科); the site records 1 species. See below."
+description: "Cephalotermes (头白蚁属, Termitidae): 1 species. Type species: Cephalotermes rectangularis. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

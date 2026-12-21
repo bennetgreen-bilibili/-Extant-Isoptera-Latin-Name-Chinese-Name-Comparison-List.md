@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Odontotermes (土白蚁属): 198 species"
-description: "The genus Odontotermes (土白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Macrotermitinae (大白蚁亚科); the site records 198 species, 10 subspecies."
+description: "Odontotermes (土白蚁属, Termitidae): 198 species, 10 subspecies. Type species: Odontotermes vulgaris. CC BY 4.0 data. Includes API & CSV. With open JSON data."
 lang: en
 single_lang: true
 author: 班奈特格林

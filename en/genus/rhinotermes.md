@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Rhinotermes (鼻白蚁属): 4 species"
-description: "The genus Rhinotermes (鼻白蚁属) belongs to the family Rhinotermitidae (鼻白蚁科); the site records 4 species. Morphology and etymology are summarized above. See below."
+description: "Rhinotermes (鼻白蚁属, Rhinotermitidae): 4 species. Type species: Rhinotermes nasutus. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

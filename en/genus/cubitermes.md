@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Cubitermes (方白蚁属): 11 species"
-description: "The genus Cubitermes (方白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 11 species, 2 subspecies."
+description: "Cubitermes (方白蚁属, Termitidae): 11 species, 2 subspecies. Type species: Cubitermes bilobatus. Covers morphology, distribution, etymology and primary references."
 lang: en
 single_lang: true
 author: 班奈特格林

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Parvitermes (微白蚁属): 11 species"
-description: "The genus Parvitermes (微白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 11 species. See below."
+description: "Parvitermes (微白蚁属, Termitidae): 11 species. Type species: Parvitermes brooksi. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

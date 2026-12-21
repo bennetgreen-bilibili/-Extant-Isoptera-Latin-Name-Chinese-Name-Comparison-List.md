@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Okavangotermes (奥卡万戈白蚁属): 2 species"
-description: "The genus Okavangotermes (奥卡万戈白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 2 species. See below."
+description: "Okavangotermes (奥卡万戈白蚁属, Termitidae): 2 species. Type species: Okavangotermes giessi. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

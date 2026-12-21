@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Marginitermes (边白蚁属): 3 species"
-description: "The genus Marginitermes (边白蚁属) belongs to the family Kalotermitidae (木白蚁科); the site records 3 species. Morphology and etymology are summarized above."
+description: "Marginitermes (边白蚁属, Kalotermitidae): 3 species. Type species: Marginitermes hubbardi. Species entries carry type localities, synonyms and citation formats."
 lang: en
 single_lang: true
 author: 班奈特格林

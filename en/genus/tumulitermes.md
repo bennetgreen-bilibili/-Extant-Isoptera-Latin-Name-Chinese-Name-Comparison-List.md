@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Tumulitermes (冢白蚁属): 17 species"
-description: "The genus Tumulitermes (冢白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 17 species. See below."
+description: "Tumulitermes (冢白蚁属, Termitidae): 17 species. Type species: Tumulitermes tumuli. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

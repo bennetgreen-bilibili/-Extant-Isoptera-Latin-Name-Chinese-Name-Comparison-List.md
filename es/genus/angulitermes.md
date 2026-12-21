@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Angulitermes (角白蚁属): 29 especies"
-description: "El género Angulitermes (角白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Promirotermitinae (前奇白蚁亚科); el sitio registra 29 especies. Ver abajo."
+description: "Angulitermes (角白蚁属, Termitidae): 29 especies. Especie tipo: Angulitermes frontalis. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

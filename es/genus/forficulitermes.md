@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Forficulitermes (剪白蚁属): 1 especie"
-description: "El género Forficulitermes (剪白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Forficulitermitinae (剪白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Forficulitermes (剪白蚁属, Termitidae): 1 especie. Especie tipo: Forficulitermes planifrons. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

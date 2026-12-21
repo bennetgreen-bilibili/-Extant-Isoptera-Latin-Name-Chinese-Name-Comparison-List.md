@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ternicubitermes (三方白蚁属): 13 species"
-description: "The genus Ternicubitermes (三方白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Cubitermitinae (方白蚁亚科); the site records 13 species. See below."
+description: "Ternicubitermes (三方白蚁属, Termitidae): 13 species. Type species: Ternicubitermes bilobatodes. Covers morphology, distribution, etymology and primary references."
 lang: en
 single_lang: true
 author: 班奈特格林

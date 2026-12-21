@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Orthognathotermes (直颚白蚁属): 15 especies"
-description: "El género Orthognathotermes (直颚白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Amitermitinae (弓白蚁亚科); el sitio registra 15 especies. Ver abajo."
+description: "Orthognathotermes (直颚白蚁属, Termitidae): 15 especies. Especie tipo: Orthognathotermes macrocephalus. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

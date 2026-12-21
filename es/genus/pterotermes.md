@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Pterotermes (翅白蚁属): 1 especie"
-description: "El género Pterotermes (翅白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 1 especie. La morfología y la etimología se resumen arriba."
+description: "Pterotermes (翅白蚁属, Kalotermitidae): 1 especie. Especie tipo: Pterotermes occidentis. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

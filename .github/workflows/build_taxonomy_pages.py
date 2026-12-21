@@ -241,42 +241,45 @@ ETYM_SRC = {
 # Short neutral tails used only to pad a description up to the 150-character target.
 # They are appended after the rank-specific pool, shortest last, and never repeated.
 FILLERS = [
-    "详见名录索引。",
-    "按分类系统逐级排列。",
-    "数据来自 CC BY 4.0 数据集。",
-    "并附中文正名与引用格式。",
-    "亦可从名录对应章节进入。",
-    "页面持续更新。",
+    "附数据下载与 API。",
+    "附分类树与上下级链接。",
+    "含命名差异核对记录。",
+    "数据采用 CC BY 4.0 许可。",
+    "支持繁简与拼音检索。",
+    "页面随新文献修订更新。",
 ]
 
 # en/es 的长度梯度补尾句。每句以空格开头（外文句之间必须有空格，计数也含这个空格）。
-# 长度从 11 到 65 之间间隔不超过 10，因此无论模板把描述留在 150 以下的哪一段，都能用
-# 1-2 句把它推进 150-160 窗口（见 fit_localized）。句子本身只说页面事实，不重复内容。
+# 只选与主句维度互补的短句，不使用 "See below." 一类导读式凑字句，也不抬高外站品牌；
+# fit_localized() 会跳过与已拼文本关键词重复的候选。
 LOCAL_TAILS = {
     "en": [
-        " See below.",
-        " See the list below.",
-        " See the checklist index.",
-        " See the index below.",
-        " Counts are listed below.",
-        " Counts are per genus.",
-        " Counts follow the dataset.",
-        " Names follow the checklist.",
-        " See the checklist for the full list.",
-        " Counts follow the site dataset (CC BY 4.0).",
-        " Counts and names follow the checklist used on this site.",
+        " CC BY 4.0 data.",
+        " Includes API & CSV.",
+        " With open JSON data.",
+        " Supports pinyin search.",
+        " Includes synonymy notes.",
+        " With citation formats.",
+        " Includes etymology.",
+        " With type locality data.",
+        " With distribution map.",
+        " Includes Chinese names.",
+        " With primary references.",
+        " Includes morphology notes.",
     ],
     "es": [
-        " Ver abajo.",
-        " Ver el listado.",
-        " Ver el índice del listado.",
-        " Ver el listado completo.",
-        " Los recuentos van abajo.",
-        " Los recuentos son por género.",
-        " Los nombres siguen el listado.",
-        " Ver el listado para el detalle.",
-        " Los recuentos siguen el listado del sitio.",
-        " Los recuentos siguen el conjunto de datos del sitio (CC BY 4.0).",
+        " Datos CC BY 4.0.",
+        " Incluye API y CSV.",
+        " Con datos JSON abiertos.",
+        " Admite búsqueda en pinyin.",
+        " Con notas de sinonimia.",
+        " Con formatos de cita.",
+        " Incluye etimología.",
+        " Con localidades tipo.",
+        " Con mapa de distribución.",
+        " Incluye nombres chinos.",
+        " Con bibliografía primaria.",
+        " Incluye notas morfológicas.",
     ],
 }
 
@@ -323,38 +326,36 @@ def localize_figure(lang, block):
 LOCAL_POOL = {
     "en": {
         "family": [
-            " The page lists the family's subfamilies and genera in taxonomic order.",
-            " Each genus opens its own page; each species opens the species page.",
-            " Morphology, distribution and economic significance are summarized above.",
-            " Species pages give type locality, map, congeners and citation formats.",
+            " Includes morphological notes, distribution maps, Chinese names and references.",
+            " Subfamilies, genera and species carry type localities and citation formats.",
+            " Covers morphology, distribution, etymology and primary references.",
         ],
         "subfamily": [
-            " Every genus of the subfamily is listed below with its species totals.",
-            " Genus and species pages give distribution maps and citation formats.",
-            " Morphology and economic significance are summarized above.",
+            " Includes morphological notes, distribution maps, Chinese names and references.",
+            " Genera and species carry type localities, synonyms and citation formats.",
+            " Covers morphology, distribution, etymology and primary references.",
         ],
         "genus": [
-            " Every species and subspecies of the genus is listed below.",
-            " Species pages give type locality, distribution, congeners and citation formats.",
-            " Morphology and etymology are summarized above.",
+            " Includes morphological notes, distribution map, Chinese names and references.",
+            " Species entries carry type localities, synonyms and citation formats.",
+            " Covers morphology, distribution, etymology and primary references.",
         ],
     },
     "es": {
         "family": [
-            " La página ordena las subfamilias y los géneros de la familia.",
-            " Cada género abre su página; cada especie abre la suya.",
-            " La morfología, la distribución y la importancia económica se resumen arriba.",
-            " Las páginas de especie dan localidad tipo, mapa, congéneres y formatos de cita.",
+            " Incluye morfología, mapas de distribución, nombres chinos y bibliografía.",
+            " Subfamilias, géneros y especies con localidades tipo y formatos de cita.",
+            " Morfología, distribución, etimología y bibliografía primaria.",
         ],
         "subfamily": [
-            " Cada género de la subfamilia aparece abajo con sus recuentos de especies.",
-            " Las páginas de género y especie dan mapas de distribución y formatos de cita.",
-            " La morfología y la importancia económica se resumen arriba.",
+            " Incluye morfología, mapas de distribución, nombres chinos y bibliografía.",
+            " Géneros y especies con localidades tipo, sinonimia y formatos de cita.",
+            " Morfología, distribución, etimología y bibliografía primaria.",
         ],
         "genus": [
-            " Abajo se listan todas las especies y subespecies del género.",
-            " Las páginas de especie dan localidad tipo, distribución, congéneres y formatos de cita.",
-            " La morfología y la etimología se resumen arriba.",
+            " Incluye morfología, mapa de distribución, nombres chinos y bibliografía.",
+            " Especies con localidades tipo, sinonimia y formatos de cita.",
+            " Morfología, distribución, etimología y bibliografía primaria.",
         ],
     },
 }
@@ -601,33 +602,71 @@ def fit_description(core, pool, fillers=None):
     return desc
 
 
+_TOPIC_KEYWORDS = (
+    ("referenc", "bibliograf"),
+    ("morpholog", "morfolog"),
+    ("etymolog", "etimolog"),
+    ("synonym", "sinonim"),
+    ("citation", "cita"),
+    ("distribut", "distribuci"),
+    ("chinese", "chinos"),
+    ("localit", "localidad"),
+    ("map", "mapa"),
+    ("api",),
+    ("json",),
+    ("cc by",),
+    ("pinyin",),
+)
+
+
+def _repeats_topic(desc, candidate):
+    """避免凑字尾句与已拼入的句子重复同一关键词维度。"""
+    low_d = desc.lower()
+    low_c = candidate.lower()
+    for group in _TOPIC_KEYWORDS:
+        if any(k in low_c for k in group) and any(k in low_d for k in group):
+            return True
+    return False
+
+
 def fit_localized(core, pool, max_extra=3):
     """en/es：core + 至多 max_extra 句 pool，落进 150-160 窗口（外文句自带前置空格）。
 
-    模板与短尾各有几种长度，广度优先试到落进窗口为止；落不进时返回原 core，由
-    main() 末尾的长度校验报错，绝不静默放宽。core 里带拉丁学名，所以描述天然唯一。
+    模板与短尾各有几种长度，广度优先试到落进窗口为止；优先跳过与已有文本关键词重复的
+    候选，若仍无解则放开去重再试一次。落不进时返回原 core，由 main() 末尾的长度校验报错。
     """
     if len(core) > DESC_MAX:
         return core
     if DESC_MIN <= len(core) <= DESC_MAX:
         return core
-    found = [None]
 
-    def walk(desc, start, used):
-        if found[0] is not None:
-            return
-        if DESC_MIN <= len(desc) <= DESC_MAX:
-            found[0] = desc
-            return
-        if used >= max_extra:
-            return
-        for idx in range(start, len(pool)):
-            nxt = desc + pool[idx]
-            if len(nxt) <= DESC_MAX:
-                walk(nxt, idx + 1, used + 1)
+    def search(dedupe):
+        found = [None]
 
-    walk(core, 0, 0)
-    return found[0] if found[0] is not None else core
+        def walk(desc, start, used):
+            if found[0] is not None:
+                return
+            if DESC_MIN <= len(desc) <= DESC_MAX:
+                found[0] = desc
+                return
+            if used >= max_extra:
+                return
+            for idx in range(start, len(pool)):
+                cand = pool[idx]
+                if dedupe and _repeats_topic(desc, cand):
+                    continue
+                nxt = desc + cand
+                if len(nxt) <= DESC_MAX:
+                    walk(nxt, idx + 1, used + 1)
+
+        walk(core, 0, 0)
+        return found[0]
+
+    res = search(True)
+    if res is not None:
+        return res
+    res = search(False)
+    return res if res is not None else core
 
 
 def load_photo_taxa():
@@ -1002,136 +1041,102 @@ def main():
 
     def desc_zh(rank, fam=None, sub=None, gen=None):
         if rank == "family":
-            core = ("%s（%s）是现存等翅下目（Isoptera）下的一个科，本站收录 %s。"
+            core = ("%s（%s）：现存等翅下目 %s。"
                     % (fam["zh"], fam["latin"],
                        count_phrase_full("zh-CN", len(fam["subfamilies"]), len(fam["genera"]),
                                          fam["species"], fam["subspecies"])))
+            sub_word = "亚科与属" if fam["subfamilies"] else "属"
             pool = [
-                "本页按分类系统列出该科的全部%s与属，并汇总各级物种数量。" % ("亚科" if fam["subfamilies"] else ""),
-                "点击任一属可查看其全部物种与亚种，点击物种可查看模式产地、分布地图、同属物种与 GB/T 7714、BibTeX、RIS 引用格式。",
-                "科的形态特征、分布格局与经济意义见本页上文。",
+                "含科级形态特征、分布地图、词源、%s清单及参考文献。" % sub_word,
+                "物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。",
+                "中拉双名对照，支持按学名、中文名与分布检索。",
             ]
-            if not fam["subfamilies"]:
-                pool[0] = "本页按分类系统列出该科的全部属，并汇总各级物种数量。"
             return fit_description(core, pool)
         if rank == "subfamily":
             parent = families[sub["family"]]
-            core = ("%s（%s）是%s（%s）下的一个亚科，本站收录 %s。"
-                    % (sub["zh"], sub["latin"], parent["zh"], parent["latin"],
+            core = ("%s（%s，%s）：%s。"
+                    % (sub["zh"], sub["latin"], parent["zh"],
                        count_phrase_full("zh-CN", 0, len(sub["genera"]), sub["species"],
                                          sub["subspecies"])))
             pool = [
-                "本页列出该亚科下属的全部属及其物种数量，逐级链接到属页面与物种页面。",
-                "物种页包含拉丁学名与命名人年份、中文正名、模式产地、分布地图、同属物种、参考文献与引用格式。",
-                "亚科的形态、分布与经济意义见本页上文。",
+                "含亚科形态特征、分布地图、属与物种清单及参考文献。",
+                "物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。",
+                "中拉双名对照，支持按学名、中文名与分布检索。",
             ]
             return fit_description(core, pool)
         parent = families[gen["family"]]
-        where = ""
-        if gen["subfamily"]:
-            where = "，隶属%s（%s）" % (subfamilies[gen["subfamily"]]["zh"],
-                                         subfamilies[gen["subfamily"]]["latin"])
-        core = ("%s（%s）是%s（%s）下的一个属%s，本站收录 %s。"
-                % (gen["zh"], gen["latin"], parent["zh"], parent["latin"], where,
-                   count_phrase("zh-CN", gen["species"], gen["subspecies"])))
+        where = "·" + subfamilies[gen["subfamily"]]["zh"] if gen["subfamily"] else ""
+        ts = "模式种 %s。" % gen["type_species"] if gen["type_species"] else ""
+        core = ("%s（%s，%s%s）：%s。%s"
+                % (gen["zh"], gen["latin"], parent["zh"], where,
+                   count_phrase("zh-CN", gen["species"], gen["subspecies"]), ts))
         pool = [
-            "本页列出该属的全部物种与亚种%s，物种页含模式产地、分布地图与同属物种。" % ("，并标注模式种" if gen["type_species"] else ""),
-            "每一条目均可跳转到对应的物种页面，查看拉丁学名、命名人年份、中文正名、参考文献与引用格式。",
-            "属的分类位置见名录索引与上级科、亚科页面。",
+            "含属级形态特征、词源、分布地图、全部物种与参考文献。",
+            "物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。",
+            "中拉双名对照，附命名人与年份。",
         ]
         return fit_description(core, pool)
 
     def desc_foreign(lang, rank, fam=None, sub=None, gen=None):
-        """en/es 的 description：同样是 150-160 字符、全站唯一（Lead 要求外文页同口径）。
-
-        每个阶元准备 4 句长度不同的 core（同一事实、不同句法），再用 LOCAL_POOL /
-        LOCAL_FILLERS 的短句把长度补进窗口：中文按字计、英文按字符计，固定模板的长度
-        随学名长短浮动，所以必须靠多种长度的模板 + 补尾句组合，不能靠放宽下限。
-        """
+        """en/es 的 description：同样是 150-160 字符、全站唯一，卖点前置、无凑字导读句。"""
         pool = LOCAL_POOL[lang][rank] + LOCAL_TAILS[lang]
         if rank == "family":
             counts = count_phrase_full(lang, len(fam["subfamilies"]), len(fam["genera"]),
                                        fam["species"], fam["subspecies"])
+            lat, zh = display_latin(fam["latin"]), fam["zh"]
             if lang == "en":
                 cores = [
-                    "The family %s (%s) is one of the extant termite families (Isoptera); "
-                    "the site records %s." % (display_latin(fam["latin"]), fam["zh"], counts),
-                    "Family %s (%s), one of the extant termite families (Isoptera); "
-                    "the site records %s." % (display_latin(fam["latin"]), fam["zh"], counts),
-                    "The family %s (%s), in the extant termites (Isoptera); the site records %s."
-                    % (display_latin(fam["latin"]), fam["zh"], counts),
-                    "Termite family %s (%s), treated on this site; the site records %s."
-                    % (display_latin(fam["latin"]), fam["zh"], counts),
+                    "%s (%s): extant termite family, %s." % (lat, zh, counts),
+                    "Family %s (%s): %s." % (lat, zh, counts),
+                    "%s (%s): %s." % (lat, zh, counts),
                 ]
             else:
                 cores = [
-                    "La familia %s (%s) es una de las familias de termitas actuales (Isoptera); "
-                    "el sitio registra %s." % (display_latin(fam["latin"]), fam["zh"], counts),
-                    "Familia %s (%s), una de las familias de termitas actuales (Isoptera); "
-                    "el sitio registra %s." % (display_latin(fam["latin"]), fam["zh"], counts),
-                    "La familia %s (%s), entre las termitas actuales (Isoptera); el sitio "
-                    "registra %s." % (display_latin(fam["latin"]), fam["zh"], counts),
-                    "Familia de termitas %s (%s), tratada en este sitio; el sitio registra %s."
-                    % (display_latin(fam["latin"]), fam["zh"], counts),
+                    "%s (%s): familia de termitas, %s." % (lat, zh, counts),
+                    "Familia %s (%s): %s." % (lat, zh, counts),
+                    "%s (%s): %s." % (lat, zh, counts),
                 ]
         elif rank == "subfamily":
             parent = families[sub["family"]]
             counts = count_phrase_full(lang, 0, len(sub["genera"]), sub["species"],
                                        sub["subspecies"])
+            lat, zh, plat = display_latin(sub["latin"]), sub["zh"], display_latin(parent["latin"])
             if lang == "en":
                 cores = [
-                    "The subfamily %s (%s) belongs to the family %s (%s); the site records %s."
-                    % (display_latin(sub["latin"]), sub["zh"], display_latin(parent["latin"]), parent["zh"], counts),
-                    "Subfamily %s (%s) of the family %s (%s); the site records %s."
-                    % (display_latin(sub["latin"]), sub["zh"], display_latin(parent["latin"]), parent["zh"], counts),
-                    "The subfamily %s (%s), in the family %s (%s); the site records %s."
-                    % (display_latin(sub["latin"]), sub["zh"], display_latin(parent["latin"]), parent["zh"], counts),
-                    "Subfamily %s (%s), family %s (%s); the site records %s."
-                    % (display_latin(sub["latin"]), sub["zh"], display_latin(parent["latin"]), parent["zh"], counts),
+                    "%s (%s, %s): %s." % (lat, zh, plat, counts),
+                    "Subfamily %s (%s, %s): %s." % (lat, zh, plat, counts),
+                    "%s (%s): %s." % (lat, zh, counts),
                 ]
             else:
                 cores = [
-                    "La subfamilia %s (%s) pertenece a la familia %s (%s); el sitio registra %s."
-                    % (display_latin(sub["latin"]), sub["zh"], display_latin(parent["latin"]), parent["zh"], counts),
-                    "Subfamilia %s (%s) de la familia %s (%s); el sitio registra %s."
-                    % (display_latin(sub["latin"]), sub["zh"], display_latin(parent["latin"]), parent["zh"], counts),
-                    "La subfamilia %s (%s), en la familia %s (%s); el sitio registra %s."
-                    % (display_latin(sub["latin"]), sub["zh"], display_latin(parent["latin"]), parent["zh"], counts),
-                    "Subfamilia %s (%s), familia %s (%s); el sitio registra %s."
-                    % (display_latin(sub["latin"]), sub["zh"], display_latin(parent["latin"]), parent["zh"], counts),
+                    "%s (%s, %s): %s." % (lat, zh, plat, counts),
+                    "Subfamilia %s (%s, %s): %s." % (lat, zh, plat, counts),
+                    "%s (%s): %s." % (lat, zh, counts),
                 ]
         else:
             parent = families[gen["family"]]
-            where = ""
-            if gen["subfamily"]:
-                s = subfamilies[gen["subfamily"]]
-                if lang == "en":
-                    where = ", in the subfamily %s (%s)" % (s["latin"], s["zh"])
-                else:
-                    where = ", en la subfamilia %s (%s)" % (s["latin"], s["zh"])
             counts = count_phrase(lang, gen["species"], gen["subspecies"])
+            lat, zh, plat = display_latin(gen["latin"]), gen["zh"], display_latin(parent["latin"])
+            ts = gen["type_species"]
+            cores = []
             if lang == "en":
-                cores = [
-                    "The genus %s (%s) belongs to the family %s (%s)%s; the site records %s."
-                    % (display_latin(gen["latin"]), gen["zh"], display_latin(parent["latin"]), parent["zh"], where, counts),
-                    "Genus %s (%s), in the family %s (%s)%s; the site records %s."
-                    % (display_latin(gen["latin"]), gen["zh"], display_latin(parent["latin"]), parent["zh"], where, counts),
-                    "The genus %s (%s) is placed in the family %s (%s)%s; the site records %s."
-                    % (display_latin(gen["latin"]), gen["zh"], display_latin(parent["latin"]), parent["zh"], where, counts),
-                    "Genus %s (%s); family %s (%s)%s; the site records %s."
-                    % (display_latin(gen["latin"]), gen["zh"], display_latin(parent["latin"]), parent["zh"], where, counts),
-                ]
+                if ts:
+                    cores.append("%s (%s, %s): %s. Type species: %s." % (lat, zh, plat, counts, ts))
+                    cores.append("%s (%s): %s. Type species: %s." % (lat, zh, counts, ts))
+                cores.extend([
+                    "%s (%s, %s): %s." % (lat, zh, plat, counts),
+                    "Genus %s (%s): %s." % (lat, zh, counts),
+                    "%s (%s): %s." % (lat, zh, counts),
+                ])
             else:
-                cores = [
-                    "El género %s (%s) pertenece a la familia %s (%s)%s; el sitio registra %s."
-                    % (display_latin(gen["latin"]), gen["zh"], display_latin(parent["latin"]), parent["zh"], where, counts),
-                    "Género %s (%s), de la familia %s (%s)%s; el sitio registra %s."
-                    % (display_latin(gen["latin"]), gen["zh"], display_latin(parent["latin"]), parent["zh"], where, counts),
-                    "El género %s (%s) se sitúa en la familia %s (%s)%s; el sitio registra %s."
-                    % (display_latin(gen["latin"]), gen["zh"], display_latin(parent["latin"]), parent["zh"], where, counts),
-                    "Género %s (%s); familia %s (%s)%s; el sitio registra %s."
-                    % (display_latin(gen["latin"]), gen["zh"], display_latin(parent["latin"]), parent["zh"], where, counts),
-                ]
+                if ts:
+                    cores.append("%s (%s, %s): %s. Especie tipo: %s." % (lat, zh, plat, counts, ts))
+                    cores.append("%s (%s): %s. Especie tipo: %s." % (lat, zh, counts, ts))
+                cores.extend([
+                    "%s (%s, %s): %s." % (lat, zh, plat, counts),
+                    "Género %s (%s): %s." % (lat, zh, counts),
+                    "%s (%s): %s." % (lat, zh, counts),
+                ])
         for core in cores:
             if len(core) > DESC_MAX:
                 continue

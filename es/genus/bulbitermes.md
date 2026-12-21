@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Bulbitermes (瓢白蚁属): 34 especies"
-description: "El género Bulbitermes (瓢白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 34 especies. Ver abajo."
+description: "Bulbitermes (瓢白蚁属, Termitidae): 34 especies. Especie tipo: Bulbitermes constrictus. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

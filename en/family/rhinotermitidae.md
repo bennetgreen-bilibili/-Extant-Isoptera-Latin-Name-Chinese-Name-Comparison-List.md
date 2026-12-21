@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Rhinotermitidae (鼻白蚁科): 5 genera, 62 species"
-description: "The family Rhinotermitidae (鼻白蚁科) is one of the extant termite families (Isoptera); the site records 5 genera and 62 species. See below. See the list below."
+description: "Rhinotermitidae (鼻白蚁科): extant termite family, 5 genera and 62 species. Includes morphological notes, distribution maps, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

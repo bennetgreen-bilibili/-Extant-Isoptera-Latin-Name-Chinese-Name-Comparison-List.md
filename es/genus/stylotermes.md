@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Stylotermes (杆白蚁属): 45 especies"
-description: "El género Stylotermes (杆白蚁属) pertenece a la familia Stylotermitidae (杆白蚁科); el sitio registra 45 especies. La morfología y la etimología se resumen arriba."
+description: "Stylotermes (杆白蚁属, Stylotermitidae): 45 especies. Especie tipo: Stylotermes fletcheri. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

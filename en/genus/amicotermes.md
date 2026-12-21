@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Amicotermes (善白蚁属): 12 species"
-description: "The genus Amicotermes (善白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Apicotermitinae (尖白蚁亚科); the site records 12 species. See below."
+description: "Amicotermes (善白蚁属, Termitidae): 12 species. Type species: Amicotermes galenus. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

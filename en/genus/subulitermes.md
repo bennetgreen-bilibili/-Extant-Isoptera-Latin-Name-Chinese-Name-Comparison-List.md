@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Subulitermes (锥白蚁属): 6 species"
-description: "The genus Subulitermes (锥白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 6 species. See below."
+description: "Subulitermes (锥白蚁属, Termitidae): 6 species. Type species: Subulitermes microsoma. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

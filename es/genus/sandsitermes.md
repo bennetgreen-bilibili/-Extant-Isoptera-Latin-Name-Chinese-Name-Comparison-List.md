@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Sandsitermes (桑兹白蚁属): 1 especie"
-description: "El género Sandsitermes (桑兹白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Nasutitermitinae (象白蚁亚科); el sitio registra 1 especie. Ver abajo."
+description: "Sandsitermes (桑兹白蚁属, Termitidae): 1 especie. Especie tipo: Sandsitermes robustus. Incluye morfología, mapa de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

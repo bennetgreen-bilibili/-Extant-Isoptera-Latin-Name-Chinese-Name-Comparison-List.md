@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Rounditermes (胖白蚁属): 1 species"
-description: "The genus Rounditermes (胖白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Nasutitermitinae (象白蚁亚科); the site records 1 species. See below."
+description: "Rounditermes (胖白蚁属, Termitidae): 1 species. Type species: Rounditermes dechambrei. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

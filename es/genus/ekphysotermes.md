@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ekphysotermes (瘤突白蚁属): 5 especies"
-description: "El género Ekphysotermes (瘤突白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Termitinae (白蚁亚科); el sitio registra 5 especies. Ver el listado."
+description: "Ekphysotermes (瘤突白蚁属, Termitidae): 5 especies. Especie tipo: Ekphysotermes kalgoorliensis. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

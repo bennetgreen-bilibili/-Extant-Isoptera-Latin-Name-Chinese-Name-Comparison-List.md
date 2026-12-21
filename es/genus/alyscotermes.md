@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Alyscotermes (逃白蚁属): 2 especies"
-description: "El género Alyscotermes (逃白蚁属) pertenece a la familia Termitidae (白蚁科), en la subfamilia Apicotermitinae (尖白蚁亚科); el sitio registra 2 especies. Ver abajo."
+description: "Alyscotermes (逃白蚁属, Termitidae): 2 especies. Especie tipo: Alyscotermes kilimandjaricus. Morfología, distribución, etimología y bibliografía primaria."
 lang: es
 single_lang: true
 author: 班奈特格林

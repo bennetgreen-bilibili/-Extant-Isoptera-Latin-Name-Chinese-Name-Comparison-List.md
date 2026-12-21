@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ahamitermes (无钩白蚁属): 3 species"
-description: "The genus Ahamitermes (无钩白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Amitermitinae (弓白蚁亚科); the site records 3 species. See the list below."
+description: "Ahamitermes (无钩白蚁属, Termitidae): 3 species. Type species: Ahamitermes nidicola. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林

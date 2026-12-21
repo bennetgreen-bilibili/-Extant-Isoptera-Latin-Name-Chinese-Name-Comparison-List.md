@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Epicalotermes (上木白蚁属): 6 especies"
-description: "El género Epicalotermes (上木白蚁属) pertenece a la familia Kalotermitidae (木白蚁科); el sitio registra 6 especies. La morfología y la etimología se resumen arriba."
+description: "Epicalotermes (上木白蚁属, Kalotermitidae): 6 especies. Especie tipo: Epicalotermes aethiopicus. Especies con localidades tipo, sinonimia y formatos de cita."
 lang: es
 single_lang: true
 author: 班奈特格林

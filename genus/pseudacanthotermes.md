@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "伪刺白蚁属 Pseudacanthotermes 物种名录（6 种）"
-description: "伪刺白蚁属（Pseudacanthotermes）是白蚁科（Termitidae）下的一个属，隶属大白蚁亚科（Macrotermitinae），本站收录 6 种、2 亚种。本页列出该属的全部物种与亚种，并标注模式种，物种页含模式产地、分布地图与同属物种。属的分类位置见名录索引与上级科、亚科页面。详见名录索引。"
+description: "伪刺白蚁属（Pseudacanthotermes，白蚁科·大白蚁亚科）：6 种、2 亚种。模式种 Pseudacanthotermes militaris。含属级形态特征、词源、分布地图、全部物种与参考文献。物种页附模式产地、异名、分布地图与 GB/T 7714、BibTeX、RIS 引用格式。附数据下载与 API。"
 lang: zh-CN
 single_lang: true
 author: 班奈特格林

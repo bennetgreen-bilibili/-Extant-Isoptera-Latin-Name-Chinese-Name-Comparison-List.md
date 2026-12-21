@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Isognathotermes (等颚白蚁属): 16 especies"
-description: "Género Isognathotermes (等颚白蚁属), de la familia Termitidae (白蚁科), en la subfamilia Cubitermitinae (方白蚁亚科); el sitio registra 16 especies, 4 subespecies."
+description: "Isognathotermes (等颚白蚁属, Termitidae): 16 especies, 4 subespecies. Especie tipo: Isognathotermes minitabundus. Datos CC BY 4.0. Con datos JSON abiertos."
 lang: es
 single_lang: true
 author: 班奈特格林

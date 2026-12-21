@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Psammotermitidae (沙白蚁科): 2 géneros, 18 especies"
-description: "La familia Psammotermitidae (沙白蚁科) es una de las familias de termitas actuales (Isoptera); el sitio registra 2 géneros y 18 especies. Ver abajo. Ver el listado."
+description: "Psammotermitidae (沙白蚁科): familia de termitas, 2 géneros y 18 especies. Subfamilias, géneros y especies con localidades tipo y formatos de cita. Datos CC BY 4.0."
 lang: es
 single_lang: true
 author: 班奈特格林

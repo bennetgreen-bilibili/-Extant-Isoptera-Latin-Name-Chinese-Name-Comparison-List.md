@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Amitermitinae (弓白蚁亚科): 14 géneros, 194 especies"
-description: "La subfamilia Amitermitinae (弓白蚁亚科) pertenece a la familia Termitidae (白蚁科); el sitio registra 14 géneros, 194 especies y 4 subespecies. Ver el listado."
+description: "Amitermitinae (弓白蚁亚科, Termitidae): 14 géneros, 194 especies y 4 subespecies. Incluye morfología, mapas de distribución, nombres chinos y bibliografía."
 lang: es
 single_lang: true
 author: 班奈特格林

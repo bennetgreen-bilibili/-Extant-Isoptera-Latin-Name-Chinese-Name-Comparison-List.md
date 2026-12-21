@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Protermes (前白蚁属): 5 species"
-description: "The genus Protermes (前白蚁属) belongs to the family Termitidae (白蚁科), in the subfamily Macrotermitinae (大白蚁亚科); the site records 5 species. See the list below."
+description: "Protermes (前白蚁属, Termitidae): 5 species. Type species: Protermes prorepens. Includes morphological notes, distribution map, Chinese names and references."
 lang: en
 single_lang: true
 author: 班奈特格林
