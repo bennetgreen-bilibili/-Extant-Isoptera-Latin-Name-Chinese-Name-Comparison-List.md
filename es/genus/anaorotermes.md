@@ -58,7 +58,7 @@ breadcrumb:
 {% include genus-morphology.html %}
 {% include taxon-literature.html %}
 <section class="taxon-section">
-<h2>Especies (1)</h2><ul class="taxon-list"><li><a href="{{ site.base_url }}/es/species/anaorotermes-echinocolon/"><i>Anaorotermes echinocolon</i> Sands, 1972 海胆肠无戟白蚁</a> <span class="taxon-type" title="Especie tipo">★ Especie tipo</span></li></ul>
+<h2>Especies (1)</h2><div class="table-wrap taxon-species-wrap"><table class="taxon-species-table"><thead><tr><th scope="col" class="col-latin">Nombre científico</th><th scope="col" class="col-author">Autor y año</th><th scope="col" class="col-zh">Nombre en chino</th></tr></thead><tbody><tr><td class="col-latin"><a href="{{ site.base_url }}/es/species/anaorotermes-echinocolon/"><i>Anaorotermes echinocolon</i></a> <span class="taxon-type" title="Especie tipo">★ Especie tipo</span></td><td class="col-author">Sands, 1972</td><td class="col-zh"><a href="{{ site.base_url }}/es/species/anaorotermes-echinocolon/">海胆肠无戟白蚁</a></td></tr></tbody></table></div>
 </section>
 <p class="taxon-more">Nivel superior: <a href="{{ site.base_url }}/es/list/">Índice del listado</a> · <a href="{{ site.base_url }}/es/subfamily/apicotermitinae/"><i>Apicotermitinae</i> 尖白蚁亚科</a> · <a href="{{ site.base_url }}/es/data/">Datos y descargas</a></p>
 <p class="taxon-back"><a href="{{ site.base_url }}/es/list/">← Volver al listado</a> · <a href="{{ site.base_url }}/es/">Inicio</a></p>

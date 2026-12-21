@@ -52,7 +52,7 @@ breadcrumb:
 {% include genus-morphology.html %}
 {% include taxon-literature.html %}
 <section class="taxon-section">
-<h2>物种（2 种）</h2><ul class="taxon-list"><li><a href="{{ site.base_url }}/species/grigiotermes-hageni/"><i>Grigiotermes hageni</i> Snyder & Emerson, 1949 哈根灰白蚁</a> <span class="taxon-type" title="模式种">★ 模式种</span></li><li><a href="{{ site.base_url }}/species/grigiotermes-piassava/"><i>Grigiotermes piassava</i> Carvalho & Vasconcellos, 2024 皮亚萨瓦灰白蚁</a></li></ul>
+<h2>物种（2 种）</h2><div class="table-wrap taxon-species-wrap"><table class="taxon-species-table"><thead><tr><th scope="col" class="col-latin">拉丁学名</th><th scope="col" class="col-author">命名人与年份</th><th scope="col" class="col-zh">中文正名</th></tr></thead><tbody><tr><td class="col-latin"><a href="{{ site.base_url }}/species/grigiotermes-hageni/"><i>Grigiotermes hageni</i></a> <span class="taxon-type" title="模式种">★ 模式种</span></td><td class="col-author">Snyder & Emerson, 1949</td><td class="col-zh"><a href="{{ site.base_url }}/species/grigiotermes-hageni/">哈根灰白蚁</a></td></tr><tr><td class="col-latin"><a href="{{ site.base_url }}/species/grigiotermes-piassava/"><i>Grigiotermes piassava</i></a></td><td class="col-author">Carvalho & Vasconcellos, 2024</td><td class="col-zh"><a href="{{ site.base_url }}/species/grigiotermes-piassava/">皮亚萨瓦灰白蚁</a></td></tr></tbody></table></div>
 </section>
 <p class="taxon-more">上一级：<a href="{{ site.base_url }}/list/">名录索引</a> · <a href="{{ site.base_url }}/subfamily/apicotermitinae/">尖白蚁亚科 <i>Apicotermitinae</i></a> · <a href="{{ site.base_url }}/data/">数据与下载</a></p>
 <p class="taxon-back"><a href="{{ site.base_url }}/list/">← 返回名录索引</a> · <a href="{{ site.base_url }}/">首页</a></p>

@@ -139,6 +139,9 @@ COPY = {
         "distribution": "分布图",
         "etymology": "词源",
         "type_species": "模式种",
+        "col_latin": "拉丁学名",
+        "col_author": "命名人与年份",
+        "col_zh": "中文正名",
         "search_scope": {"family": "本科", "subfamily": "本亚科", "genus": "本属"},
         "search_placeholder": "如 白蚁 / Amitermes / 澳大利亚",
     },
@@ -157,6 +160,9 @@ COPY = {
         "distribution": "Distribution map",
         "etymology": "Etymology",
         "type_species": "Type species",
+        "col_latin": "Scientific name",
+        "col_author": "Author &amp; year",
+        "col_zh": "Chinese name",
         "search_scope": {"family": "this family", "subfamily": "this subfamily", "genus": "this genus"},
         "search_placeholder": "e.g. termite / Amitermes / Australia",
     },
@@ -176,6 +182,9 @@ COPY = {
         "distribution": "Mapa de distribución",
         "etymology": "Etimología",
         "type_species": "Especie tipo",
+        "col_latin": "Nombre científico",
+        "col_author": "Autor y año",
+        "col_zh": "Nombre en chino",
         "search_scope": {"family": "esta familia", "subfamily": "esta subfamilia",
                          "genus": "este género"},
         "search_placeholder": "p. ej. termita / Amitermes / Australia",
@@ -932,23 +941,37 @@ def main():
                 % (lp_url(lang, "/genus/%s/" % gid), gen["latin"], gen["zh"],
                    count_phrase(lang, gen["species"], gen["subspecies"])))
 
-    def species_items(lang, gen):
-        mark_text = COPY[lang]["type_species"]
-        out = []
+    def species_table(lang, gen):
+        c = COPY[lang]
+        mark_text = c["type_species"]
+        rows = []
         for row in gen["rows"]:
+            url = lp_url(lang, "/species/%s/" % row["slug"])
             mark = (' <span class="taxon-type" title="%s">★ %s</span>' % (mark_text, mark_text)
                     if row["type"] else "")
             # 外文页的正文检查把 ≥12 连续汉字当成残留中文句子；极长的中文正名插 <wbr> 断行。
             name = break_long_cjk(row["zh"]) if lang != "zh-CN" else row["zh"]
-            if row["rank"] == "subspecies":
-                out.append('<li class="taxon-sub"><a href="%s"><i>%s</i> %s %s</a>%s</li>'
-                           % (lp_url(lang, "/species/%s/" % row["slug"]), row["latin"],
-                              row["author_year"], name, mark))
-            else:
-                out.append('<li><a href="%s"><i>%s</i> %s %s</a>%s</li>'
-                           % (lp_url(lang, "/species/%s/" % row["slug"]), row["latin"],
-                              row["author_year"], name, mark))
-        return out
+            cls = ' class="taxon-sub"' if row["rank"] == "subspecies" else ""
+            rows.append(
+                '<tr%s>'
+                '<td class="col-latin"><a href="%s"><i>%s</i></a>%s</td>'
+                '<td class="col-author">%s</td>'
+                '<td class="col-zh"><a href="%s">%s</a></td>'
+                '</tr>'
+                % (cls, url, row["latin"], mark, row["author_year"], url, name)
+            )
+        return (
+            '<div class="table-wrap taxon-species-wrap">'
+            '<table class="taxon-species-table">'
+            '<thead><tr>'
+            '<th scope="col" class="col-latin">%s</th>'
+            '<th scope="col" class="col-author">%s</th>'
+            '<th scope="col" class="col-zh">%s</th>'
+            '</tr></thead>'
+            '<tbody>%s</tbody>'
+            '</table></div>'
+            % (c["col_latin"], c["col_author"], c["col_zh"], "".join(rows))
+        )
 
     def taxon_jsonld(lang, rank, taxon_id, latin, zh, parent):
         payload = {
@@ -1614,7 +1637,7 @@ def main():
                           "alternateName": [fam["zh"]], "taxonRank": "Family",
                           "url": lp_url(lang, "/family/%s/" % fam["id"])}
             sections = ['<h2>' + species_heading(lang, gen) + '</h2>'
-                        + html_list(species_items(lang, gen))]
+                        + species_table(lang, gen)]
             mapped = has_geo("genus", gid)
             body = (
                 '<article class="taxon-page">\n'

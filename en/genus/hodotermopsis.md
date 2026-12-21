@@ -60,7 +60,7 @@ breadcrumb:
 {% include genus-morphology.html %}
 {% include taxon-literature.html %}
 <section class="taxon-section">
-<h2>Species (1)</h2><ul class="taxon-list"><li><a href="{{ site.base_url }}/en/species/hodotermopsis-sjostedti/"><i>Hodotermopsis sjostedti</i> Holmgren, 1911 山林原白蚁</a> <span class="taxon-type" title="Type species">★ Type species</span></li></ul>
+<h2>Species (1)</h2><div class="table-wrap taxon-species-wrap"><table class="taxon-species-table"><thead><tr><th scope="col" class="col-latin">Scientific name</th><th scope="col" class="col-author">Author &amp; year</th><th scope="col" class="col-zh">Chinese name</th></tr></thead><tbody><tr><td class="col-latin"><a href="{{ site.base_url }}/en/species/hodotermopsis-sjostedti/"><i>Hodotermopsis sjostedti</i></a> <span class="taxon-type" title="Type species">★ Type species</span></td><td class="col-author">Holmgren, 1911</td><td class="col-zh"><a href="{{ site.base_url }}/en/species/hodotermopsis-sjostedti/">山林原白蚁</a></td></tr></tbody></table></div>
 </section>
 <p class="taxon-more">Parent level: <a href="{{ site.base_url }}/en/list/">Checklist index</a> · <a href="{{ site.base_url }}/en/family/hodotermopsidae/"><i>Hodotermopsidae</i> 原白蚁科</a> · <a href="{{ site.base_url }}/en/data/">Data &amp; downloads</a></p>
 <p class="taxon-back"><a href="{{ site.base_url }}/en/list/">← Back to the checklist</a> · <a href="{{ site.base_url }}/en/">Home</a></p>

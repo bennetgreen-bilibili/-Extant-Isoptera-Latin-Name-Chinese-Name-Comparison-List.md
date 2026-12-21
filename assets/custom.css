@@ -17,6 +17,7 @@
   --nav-h:52px;
   color-scheme:light;
 }
+:root[lang="zh-CN"]{--measure:none}
 /* 暗色变量有两份：系统偏好（用户尚未手动选择时）与页头「昼 / 夜」按钮写入的
    html[data-theme="dark"]；改动时两处必须同步。打印样式在文件末尾另有一套浅色变量，
    用 :root[data-theme] 提高优先级，避免手动选暗色后打印出深底。 */
@@ -711,6 +712,35 @@ body.ai-byok-open{overflow:hidden}
 .taxon-sub{display:block;padding-left:1.1em;font-size:.88em;color:var(--muted)}
 .taxon-more,.taxon-back{font-size:.92em;color:var(--muted);margin:.6em 0 0}
 @media (max-width:600px){.taxon-list{grid-template-columns:1fr}}
+/* 属页物种对照表：拉丁学名 / 命名人与年份 / 中文正名三列对齐 */
+.taxon-species-wrap{margin:.6em 0 1em}
+.content .taxon-species-table{width:100%;border-collapse:collapse;border-spacing:0;margin:0;font-size:.94em;background:transparent;border:none;border-top:2px solid var(--rule-strong);border-bottom:2px solid var(--rule-strong);border-radius:0;box-shadow:none;overflow:visible;table-layout:fixed}
+.content .taxon-species-table thead th{background:transparent;color:var(--muted);font-size:.82em;font-weight:600;letter-spacing:.02em;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.content .taxon-species-table tbody td{padding:7px 10px;border-bottom:1px solid var(--line-soft);vertical-align:top;line-height:1.55;overflow-wrap:break-word}
+.content .taxon-species-table tbody tr:last-child td{border-bottom:none}
+.content .taxon-species-table tbody tr:hover{background:var(--accent-softer)}
+.content .taxon-species-table .col-latin{width:35%;font-family:var(--font-serif)}
+.content .taxon-species-table .col-latin a{color:var(--accent-strong);text-decoration:none}
+.content .taxon-species-table .col-latin a:hover{text-decoration:underline}
+.content .taxon-species-table .col-latin i{font-style:italic}
+.content .taxon-species-table .col-author{width:33%;color:var(--ink-soft);font-size:.92em;font-variant-numeric:tabular-nums}
+.content .taxon-species-table .col-zh{width:32%}
+.content .taxon-species-table .col-zh a{color:var(--ink);text-decoration:none}
+.content .taxon-species-table .col-zh a:hover{color:var(--accent-strong);text-decoration:underline}
+.content .taxon-species-table tr.taxon-sub{display:table-row;padding-left:0;font-size:.96em;color:var(--muted)}
+.content .taxon-species-table tr.taxon-sub .col-latin{padding-left:22px}
+.content .taxon-species-table tr.taxon-sub .col-zh a,.content .taxon-species-table tr.taxon-sub .col-latin a{color:var(--ink-soft)}
+.content .taxon-species-table .taxon-type{display:inline-block;margin-left:.35em;font-family:var(--font-sans);font-size:.78em;color:var(--earth);vertical-align:baseline}
+@media (max-width:640px){
+  .content .taxon-species-table{table-layout:auto}
+  .content .taxon-species-table thead{display:none}
+  .content .taxon-species-table,.content .taxon-species-table tbody{display:block;width:100%}
+  .content .taxon-species-table tr,.content .taxon-species-table tr.taxon-sub{display:flex;flex-direction:column;gap:2px;padding:9px 4px;border-bottom:1px solid var(--line-soft)}
+  .content .taxon-species-table tr:last-child{border-bottom:none}
+  .content .taxon-species-table tbody td,.content .taxon-species-table .col-latin,.content .taxon-species-table .col-author,.content .taxon-species-table .col-zh{display:block;width:auto;padding:0;border:0}
+  .content .taxon-species-table tr.taxon-sub .col-latin{padding-left:14px}
+  .content .taxon-species-table .col-author{font-size:.82em;color:var(--muted)}
+}
 /* 名录索引页：支系为嵌套层级（真等翅类 → 远／近等翅类 → 新等翅类 → 土栖等翅类），逐级缩进 */
 .content h6.clade-h{font-size:.98em;font-weight:700;line-height:1.32;color:var(--ink);margin:1em 0 .3em}
 .clade-h{scroll-margin-top:calc(var(--nav-h) + 18px)}
@@ -742,7 +772,7 @@ body.ai-byok-open{overflow:hidden}
 .taxon-search-empty a{color:var(--accent)}
 .taxon-search-hint{font-size:.82em;color:var(--muted);margin:.55em 0 0;line-height:1.65}
 .taxon-search-hint a{color:var(--accent-strong)}
-.taxon-intro p{line-height:1.85;margin:.75em 0;text-align:justify}
+.taxon-intro p{line-height:1.85;margin:.75em 0;text-align:left}
 .taxon-intro .taxon-src{font-size:.85em;color:var(--muted);margin-top:1em;text-align:left}
 .taxon-intro .taxon-src a{color:var(--accent-strong)}
 /* 研究记述：人工整理、按页面 URL 注入（_includes/taxon-literature.html） */
@@ -756,7 +786,7 @@ body.ai-byok-open{overflow:hidden}
 .taxon-literature-switch button[aria-pressed="true"]{background:var(--card);color:var(--accent-strong);font-weight:600;box-shadow:var(--shadow-sm)}
 .taxon-literature-switch button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .taxon-literature h3{font-size:1.05em;margin:1.25em 0 .35em;color:var(--ink)}
-.taxon-literature p{margin:.4em 0 .85em;line-height:1.8;text-align:justify}
+.taxon-literature p{margin:.4em 0 .85em;line-height:1.8;text-align:left}
 .taxon-literature .taxon-literature-lead{color:var(--muted);font-size:.9em;line-height:1.7;margin:.1em 0 .9em}
 .taxon-literature .taxon-literature-meta{color:var(--muted);font-size:.82em;margin:.9em 0 0;text-align:left}
 .taxon-literature-refs{font-size:.88em;line-height:1.7;color:var(--muted);padding-left:1.3em;margin:.5em 0 0}

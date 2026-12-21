@@ -52,7 +52,7 @@ breadcrumb:
 {% include genus-morphology.html %}
 {% include taxon-literature.html %}
 <section class="taxon-section">
-<h2>物种（2 种）</h2><ul class="taxon-list"><li><a href="{{ site.base_url }}/species/tiunatermes-mariuzani/"><i>Tiunatermes mariuzani</i> Carrijo, Cuezzo & Santos, 2015 马里乌赞暗鼻白蚁</a> <span class="taxon-type" title="模式种">★ 模式种</span></li><li><a href="{{ site.base_url }}/species/tiunatermes-tapirape/"><i>Tiunatermes tapirape</i> Oliveira, 2026 塔皮拉佩暗鼻白蚁</a></li></ul>
+<h2>物种（2 种）</h2><div class="table-wrap taxon-species-wrap"><table class="taxon-species-table"><thead><tr><th scope="col" class="col-latin">拉丁学名</th><th scope="col" class="col-author">命名人与年份</th><th scope="col" class="col-zh">中文正名</th></tr></thead><tbody><tr><td class="col-latin"><a href="{{ site.base_url }}/species/tiunatermes-mariuzani/"><i>Tiunatermes mariuzani</i></a> <span class="taxon-type" title="模式种">★ 模式种</span></td><td class="col-author">Carrijo, Cuezzo & Santos, 2015</td><td class="col-zh"><a href="{{ site.base_url }}/species/tiunatermes-mariuzani/">马里乌赞暗鼻白蚁</a></td></tr><tr><td class="col-latin"><a href="{{ site.base_url }}/species/tiunatermes-tapirape/"><i>Tiunatermes tapirape</i></a></td><td class="col-author">Oliveira, 2026</td><td class="col-zh"><a href="{{ site.base_url }}/species/tiunatermes-tapirape/">塔皮拉佩暗鼻白蚁</a></td></tr></tbody></table></div>
 </section>
 <p class="taxon-more">上一级：<a href="{{ site.base_url }}/list/">名录索引</a> · <a href="{{ site.base_url }}/subfamily/nasutitermitinae/">象白蚁亚科 <i>Nasutitermitinae</i></a> · <a href="{{ site.base_url }}/data/">数据与下载</a></p>
 <p class="taxon-back"><a href="{{ site.base_url }}/list/">← 返回名录索引</a> · <a href="{{ site.base_url }}/">首页</a></p>
