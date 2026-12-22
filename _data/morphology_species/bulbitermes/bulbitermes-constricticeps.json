@@ -1,17 +1,1 @@
-{
-  "zh_name": "缩头瓢白蚁",
-  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
-  "sources": [
-    {
-      "id": "S0879",
-      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
-      "locator": "Bulbitermes constricticeps (Light & Wilson) (key to soldiers)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征（兵蚁）",
-      "text": "头烟褐色，显著向后延伸；鼻具低基部隆起。触角 13 节，第 3 节为第 2 节之 2 倍。量度（据 Light & Wilson 1936，mm）：连鼻头长 1.56–1.68，无鼻头长 1.05–1.20，头宽 0.87–1.02。"
-    }
-  ]
-}
+{"zh_name":"缩头瓢白蚁","note":"据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。","sources":[{"id":"S0879","citation":"Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.","locator":"Bulbitermes constricticeps (Light & Wilson) (key to soldiers)"}],"sections":[{"label":"鉴别特征（兵蚁）","text":"头烟褐色，显著向后延伸；鼻具低基部隆起。触角 13 节，第 3 节为第 2 节之 2 倍。量度（据 Light & Wilson 1936，mm）：连鼻头长 1.56–1.68，无鼻头长 1.05–1.20，头宽 0.87–1.02。"}]}

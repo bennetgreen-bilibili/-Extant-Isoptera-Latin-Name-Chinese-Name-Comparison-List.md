@@ -1,17 +1,1 @@
-{
-  "zh_name": "白足树白蚁",
-  "note": "据 Chia-Chien Wu, Jing-Fu Tsai, Hou-Feng Li (2024) 原文整理。",
-  "sources": [
-    {
-      "id": "S0918",
-      "citation": "Chia-Chien Wu, Jing-Fu Tsai, Hou-Feng Li (2024). Taxonomy of Glyptotermes (Blattodea: Kalotermitidae) in Taiwan.",
-      "locator": "p. 45, Soldier description"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头壳暗淡橙色（5YR 6/10），矩形，长大于宽（头长 2.38±0.19 mm，头宽 1.37±0.08 mm，头高 1.23±0.08 mm），两侧平行，每侧具 5–8 根刚毛，前缘微凸，额部中央凹陷。眼点白色、卵圆形。触角 11–12 节（11.7±0.47），第 1 节最长，约为第 2 节的两倍，第 3 或第 4 节最短。后颏棒状，最宽 0.52±0.04 mm（前 1/4），最窄 0.23±0.02 mm（后 1/4）。左上颚长 1.07±0.05 mm，具 3 缘齿；前胸背板长 0.79±0.06 mm、宽 1.34±0.12 mm；足白色。"
-    }
-  ]
-}
+{"zh_name":"白足树白蚁","note":"据 Chia-Chien Wu, Jing-Fu Tsai, Hou-Feng Li (2024) 原文整理。","sources":[{"id":"S0918","citation":"Chia-Chien Wu, Jing-Fu Tsai, Hou-Feng Li (2024). Taxonomy of Glyptotermes (Blattodea: Kalotermitidae) in Taiwan.","locator":"p. 45, Soldier description"}],"sections":[{"label":"兵蚁","text":"头壳暗淡橙色（5YR 6/10），矩形，长大于宽（头长 2.38±0.19 mm，头宽 1.37±0.08 mm，头高 1.23±0.08 mm），两侧平行，每侧具 5–8 根刚毛，前缘微凸，额部中央凹陷。眼点白色、卵圆形。触角 11–12 节（11.7±0.47），第 1 节最长，约为第 2 节的两倍，第 3 或第 4 节最短。后颏棒状，最宽 0.52±0.04 mm（前 1/4），最窄 0.23±0.02 mm（后 1/4）。左上颚长 1.07±0.05 mm，具 3 缘齿；前胸背板长 0.79±0.06 mm、宽 1.34±0.12 mm；足白色。"}]}

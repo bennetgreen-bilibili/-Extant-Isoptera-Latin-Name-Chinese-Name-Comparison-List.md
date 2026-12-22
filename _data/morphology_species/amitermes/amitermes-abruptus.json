@@ -1,17 +1,1 @@
-{
- "zh_name": "陡额弓白蚁",
- "sections": [
-  {
-   "label": "兵蚁",
-   "text": "小至中型。头浅至暗赭黄色，触角黄色，上唇白色，上颚铁锈色、端部 1/3 较深。头深、约长于宽 1/5，两侧近直或略圆，后缘略平截；侧面观头顶突出或微悬，额下折约 90°。上颚略长于头，中等粗壮、均匀弯曲，中部之后具很小齿（约距外关节至端 4/7）；后颏窄、基部稍缢。上唇长大于宽，侧圆至窄锥形尖。触角 15 节，第 3 节最小。"
-  }
- ],
- "note": "据 Gay (1968) 英文原文改写，非逐字翻译；原文量度表在扫描文本层中不全，未录数值。有翅成虫未知。",
- "sources": [
-  {
-   "id": "S0279",
-   "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
-   "locator": "印刷 p. 406 起（Soldier 节）"
-  }
- ]
-}
+{"zh_name":"陡额弓白蚁","sections":[{"label":"兵蚁","text":"小至中型。头浅至暗赭黄色，触角黄色，上唇白色，上颚铁锈色、端部 1/3 较深。头深、约长于宽 1/5，两侧近直或略圆，后缘略平截；侧面观头顶突出或微悬，额下折约 90°。上颚略长于头，中等粗壮、均匀弯曲，中部之后具很小齿（约距外关节至端 4/7）；后颏窄、基部稍缢。上唇长大于宽，侧圆至窄锥形尖。触角 15 节，第 3 节最小。"}],"note":"据 Gay (1968) 英文原文改写，非逐字翻译；原文量度表在扫描文本层中不全，未录数值。有翅成虫未知。","sources":[{"id":"S0279","citation":"Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405","locator":"印刷 p. 406 起（Soldier 节）"}]}

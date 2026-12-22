@@ -1,13 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Caracteres diagnósticos",
-   "text": "Soldado con la parte posterior de la cabeza más ancha que la anterior; mandíbulas estrechadas hacia el ápice; labro bifurcado y más ancho en el extremo; palpos maxilares tan largos como las mandíbulas. Estos caracteres siguen las observaciones de especímenes de Togo de Effowe et al. 2022."
-  },
-  {
-   "label": "Soldado",
-   "text": "Parte posterior de la cabeza más ancha que la anterior; mandíbulas estrechadas hacia el ápice; labro bifurcado y más ancho en el extremo; palpos maxilares tan largos como las mandíbulas. Medidas (mm): longitud de la cabeza 1.27–1.31 (1.29 ± 0.014), anchura de la cabeza 0.994–1.08 (1.040 ± 0.034), longitud de la mandíbula izquierda 1.57–1.74 (1.674 ± 0.063), anchura del pronoto 0.787–0.826 (0.802 ± 0.02), anchura de la gula 0.27–0.36 (0.31 ± 0.037), longitud de la tibia posterior 1.1–1.23 (1.136 ± 0.05)."
-  }
- ],
- "note": "Basado en la descripción y las medidas del soldado de especímenes de Togo de Effowe et al. 2022 (Tabla 12); los alados y obreros no se describen en la fuente. La fuente lo examinó junto con un Promirotermes sp. no identificado."
-}
+{"sections":[{"label":"Caracteres diagnósticos","text":"Soldado con la parte posterior de la cabeza más ancha que la anterior; mandíbulas estrechadas hacia el ápice; labro bifurcado y más ancho en el extremo; palpos maxilares tan largos como las mandíbulas. Estos caracteres siguen las observaciones de especímenes de Togo de Effowe et al. 2022."},{"label":"Soldado","text":"Parte posterior de la cabeza más ancha que la anterior; mandíbulas estrechadas hacia el ápice; labro bifurcado y más ancho en el extremo; palpos maxilares tan largos como las mandíbulas. Medidas (mm): longitud de la cabeza 1.27–1.31 (1.29 ± 0.014), anchura de la cabeza 0.994–1.08 (1.040 ± 0.034), longitud de la mandíbula izquierda 1.57–1.74 (1.674 ± 0.063), anchura del pronoto 0.787–0.826 (0.802 ± 0.02), anchura de la gula 0.27–0.36 (0.31 ± 0.037), longitud de la tibia posterior 1.1–1.23 (1.136 ± 0.05)."}],"note":"Basado en la descripción y las medidas del soldado de especímenes de Togo de Effowe et al. 2022 (Tabla 12); los alados y obreros no se describen en la fuente. La fuente lo examinó junto con un Promirotermes sp. no identificado."}

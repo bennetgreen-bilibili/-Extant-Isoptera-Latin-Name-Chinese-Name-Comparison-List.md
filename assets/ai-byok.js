@@ -1,18 +1,3 @@
-/* assets/ai-byok.js — 站内 AI 问答：访客自带 API Key（BYOK）
- *
- * 边界（与 README §5.1 一致）：
- *  - 无后端：请求由浏览器直接发往访客选择的服务商（OpenAI / Anthropic / Gemini /
- *    DeepSeek / OpenRouter / 任意 OpenAI 兼容接口）；本站不中转、不记录 API Key。
- *  - 检索在本站：提问先用 Pagefind 全站索引取相关页面，再按查询词挑段落，把片段
- *    连同问题发给模型，要求逐句标注片段编号；片段里没有就直说，不许凭常识补。
- *  - Key 存储：默认 sessionStorage（关标签页即失效），勾选「记住」才落 localStorage；
- *    可一键清除。设置存 JSON {provider, model, base, key, remember}。
- *  - 服务商适配：openai 兼容（OpenAI / DeepSeek / OpenRouter / 自建）、Anthropic
- *    Messages（需要 anthropic-dangerous-direct-browser-access）、Gemini
- *    generateContent。部分服务商不允许浏览器直连（CORS），失败时给出可读提示。
- *  - 界面文案：/search/ 入口块的六个 key 在 _data/i18n.yml；对话窗细粒度文案在
- *    下面的 STRINGS（三语内置，与 assets/search-page.js 的做法一致）。
- */
 (function () {
   'use strict';
 
@@ -41,7 +26,6 @@
   var MAX_CALLS_PER_ROUND = 5;
   var MAX_SESSIONS = 20;
 
-  /* ===== 三语文案 ===== */
   var STRINGS = {
     'zh-CN': {
       settings: '设置', close: '关闭', send: '发送', stop: '停止',
@@ -178,7 +162,6 @@
     'Never invent URLs, API endpoints or file paths; mention a link only if it appears in the excerpts. Match length to complexity: brief for single lookups, thorough and well-structured for comparisons, filters, and syntheses.'
   ].join(' ');
 
-  /* ===== 服务商目录 ===== */
   var PROVIDERS = {
     openai: {
       label: 'OpenAI', kind: 'openai', base: 'https://api.openai.com/v1',
@@ -206,7 +189,6 @@
   };
   var PROVIDER_ORDER = ['openai', 'anthropic', 'gemini', 'deepseek', 'openrouter', 'custom'];
 
-  /* ===== DOM 引用 ===== */
   var headActions = dialog.querySelector('[data-ai-byok-head-actions]');
   var settingsBox = dialog.querySelector('[data-ai-byok-settings]');
   var thread = dialog.querySelector('[data-ai-byok-thread]');
@@ -216,7 +198,7 @@
   var sendBtn = dialog.querySelector('[data-ai-byok-send]');
   var foot = dialog.querySelector('[data-ai-byok-foot]');
 
-  var S = {};            /* 设置表单控件 */
+  var S = {};
   var cfg = readConfig();
   var busy = false;
   var asking = false;
@@ -269,7 +251,6 @@
         }
       }
     } catch (err) { }
-    // Migrate legacy single thread if present
     var first = newSessionObj('');
     try {
       var oldLog = JSON.parse(localStorage.getItem(LEGACY_THREAD_KEY) || '[]');
@@ -290,7 +271,6 @@
       store.sessions = store.sessions.slice(0, MAX_SESSIONS);
       localStorage.setItem(SESSIONS_KEY, JSON.stringify(store));
     } catch (err) {
-      // Quota fallback: strip older HTML payloads
       try {
         store.sessions.forEach(function (s, idx) {
           if (idx > 2) (s.log || []).forEach(function (m) { m.h = ''; });
@@ -475,7 +455,6 @@
     return d;
   }
 
-  /* ===== 小工具 ===== */
   function el(tag, attrs, text) {
     var n = document.createElement(tag);
     if (attrs) {
@@ -512,7 +491,6 @@
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   }
 
-  /* ===== 配置存取 ===== */
   function readConfig() {
     var raw = null;
     try { raw = sessionStorage.getItem(SS_KEY) || localStorage.getItem(LS_KEY); } catch (e) { }
@@ -540,7 +518,6 @@
     } catch (e) { }
   }
 
-  /* ===== 设置表单 ===== */
   function buildSettings() {
     settingsBox.textContent = '';
 
@@ -679,7 +656,6 @@
     }
   }
 
-  /* ===== 头部按钮与页脚 ===== */
   function buildChrome() {
     var sessionsBtn = el('button', {
       type: 'button', class: 'ai-byok-icon', 'data-ai-byok-sessions-btn': '',
@@ -741,13 +717,11 @@
     headActions.appendChild(gear);
     headActions.appendChild(close);
 
-    // Insert collapsible sessions bar directly below settingsBox
     sessionsBar = el('div', { class: 'ai-byok-sessions', hidden: '' });
     if (settingsBox && settingsBox.parentNode) {
       settingsBox.parentNode.insertBefore(sessionsBar, settingsBox.nextSibling);
     }
 
-    // Insert active entity chips bar directly above composeForm
     chipsBar = el('div', { class: 'ai-byok-chips', hidden: '' });
     if (composeForm && composeForm.parentNode) {
       composeForm.parentNode.insertBefore(chipsBar, composeForm);
@@ -799,7 +773,6 @@
     input.style.height = clamp(input.scrollHeight, 40, 160) + 'px';
   }
 
-  /* ===== 对话窗 ===== */
   function openDialog() {
     if (!dialog.open) {
       if (typeof dialog.showModal === 'function') {
@@ -828,7 +801,6 @@
     document.body.classList.remove('ai-byok-open');
   }
 
-  /* ===== 消息渲染 ===== */
   function addMessage(role, text) {
     var wrap = el('div', { class: 'ai-byok-msg ai-byok-msg-' + role });
     wrap.appendChild(el('div', { class: 'ai-byok-msg-head' }, role === 'user' ? T.you : T.assistant));
@@ -890,7 +862,6 @@
       var trimmed = line.trim();
       if (!trimmed) { i++; continue; }
 
-      // Markdown heading (### / ####)
       var hm = trimmed.match(/^(#{1,4})\s+(.+)$/);
       if (hm) {
         out += '<p class="ai-byok-h">' + inlineFormat(hm[2]) + '</p>';
@@ -898,7 +869,6 @@
         continue;
       }
 
-      // Markdown table
       if (trimmed.indexOf('|') >= 0 && i + 1 < lines.length && isTableSep(lines[i + 1])) {
         var tLines = [lines[i], lines[i + 1]];
         i += 2;
@@ -910,7 +880,6 @@
         continue;
       }
 
-      // Unordered list
       if (/^[-*+]\s+/.test(trimmed)) {
         out += '<ul class="ai-byok-md-list">';
         while (i < lines.length && /^[-*+]\s+/.test(lines[i].trim())) {
@@ -921,7 +890,6 @@
         continue;
       }
 
-      // Ordered list
       if (/^\d+\.\s+/.test(trimmed)) {
         out += '<ol class="ai-byok-md-list">';
         while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
@@ -932,7 +900,6 @@
         continue;
       }
 
-      // Regular paragraph
       var pLines = [];
       while (i < lines.length) {
         var cur = lines[i].trim();
@@ -1011,7 +978,6 @@
     body.appendChild(wrap);
   }
 
-  /* ===== 检索 ===== */
   var pagefindPromise = null;
 
   function loadPagefind() {
@@ -1134,7 +1100,6 @@
     return pickPassages(docs, tokenize(q));
   }
 
-  /* ===== 模型调用 ===== */
   function HttpError(status, message) {
     this.name = 'HttpError';
     this.status = status;
@@ -1382,7 +1347,6 @@
         if (e.zh && e.zh !== q) out.push(e.zh);
         if (r.key && r.key !== q) out.push(r.key);
         if (e.rank === 'genus' && e.latin) out.push(e.latin + ' species');
-        // 问题里除名字之外的限定词（形态、图、习性…）单独再检索一次
         var qual = residueQuery(q, [e.latin, e.zh, r.key,
           String(e.zh || '').replace(/(亚科|科|属)$/, '')])
           .replace(PURE_STOP, ' ').replace(/[^a-z0-9一-鿿]/g, ' ').trim();
@@ -1500,7 +1464,6 @@
     }
   }
 
-  /* ===== 客户端结构化工具执行器 ===== */
   function compactSpeciesText(sp) {
     var out = {};
     if (sp.zh) out.zh = sp.zh;
@@ -1645,7 +1608,6 @@
       seen[id] = 1;
       found.push({ key: key, entry: entry });
     }
-    // Collect non-overlapping longest matches first
     var keys = Object.keys(map).filter(function (k) {
       if (k.length < 2 || nq.indexOf(k) < 0) return false;
       if (/^[a-z]/.test(k) && k.length < 4) return false;
@@ -1879,7 +1841,6 @@
     }
   }
 
-  /* ===== 提问流程 ===== */
   function setBusy(on) {
     busy = on;
     sendBtn.textContent = on ? T.stop : T.send;
@@ -1936,8 +1897,6 @@
     var direct = null;
     try { direct = await directAnswer(q); } catch (err) { direct = null; }
 
-    // 没有 Key：用站内记录直答（零 token），记录类问题不需要模型。
-    // 有 Key：把记录作为「权威片段」交给模型组织语言，模型才能综合、比较、按问法作答。
     if (!cfg) {
       if (direct) {
         var dbody = addMessage('assistant', '');
@@ -2010,7 +1969,6 @@
       }
       lastPlan = plan;
 
-      // Apply vernacular alias mapping once on round 1 if confident
       if (round === 1 && plan && plan.alias && plan.latin && q.indexOf(plan.alias) >= 0
         && /^[A-Z][a-z]+ [a-z]{2,}$/.test(plan.latin)) {
         try {
@@ -2044,7 +2002,6 @@
       if (tr.summary) roundSummaries.push('Round ' + round + ':\n' + tr.summary);
       if (tr.steps && tr.steps.length) traceSteps = traceSteps.concat(tr.steps);
 
-      // Run Pagefind full-text backup on round 1 (or if no tool returned results yet)
       if (round === 1 || (!toolPassages.length && !ftPassages.length)) {
         var ftT0 = Date.now();
         try {
@@ -2183,8 +2140,6 @@
     }
   }
 
-  /* ===== 答案核对（非阻断，追加在模型答案之后） ===== */
-
   var CHECK_ITALIC = /\*([A-Z][a-z]{2,}) ([a-z]{2,})(?: [a-z]{2,})?\*/g;
   var CHECK_PAREN = /[（(]([A-Z][a-z]{2,}) ([a-z]{2,})[）)]/g;
   var CHECK_PAIR = /([\u4e00-\u9fff]{2,12})\s*[（(]\s*\*?([A-Z][a-z]{2,}) ([a-z]{2,})\*?\s*[）)]/g;
@@ -2253,10 +2208,8 @@
         box.appendChild(el('p', { class: 'ai-byok-verify-line' }, n));
       });
       body.appendChild(box);
-    }).catch(function () { /* 核对失败不影响答案 */ });
+    }).catch(function () {  });
   }
-
-  /* ===== 站内数据直答（api/v1，不经过模型） ===== */
 
   var API = base + '/api/v1';
   var apiCache = {};
@@ -2307,7 +2260,6 @@
       var kk = norm(k);
       var at = nq.indexOf(kk);
       if (kk.length < 2 || at < 0) return;
-      // 「家白蚁科」「家白蚁属」是分类阶元名，不是这个种的俗名。
       if (/[科属亞亚]/.test(nq.charAt(at + kk.length))) return;
       if (!best || kk.length > norm(best).length) best = k;
     });
@@ -2486,8 +2438,6 @@
 
   var D = DATA_STRINGS[lang] || DATA_STRINGS['zh-CN'];
 
-  // 大洲/区域 → 分布记录里可能出现的地名（中/英/西混排，按“词”匹配，不做子串）。
-  // 词表只用于直答的分布过滤：查询里出现大洲名时，把该大洲的国家/区域词展开再比对。
   var PLACE_GROUPS = [
     {
       label: { 'zh-CN': '非洲', en: 'Africa', es: 'África' },
@@ -2633,8 +2583,6 @@
       return terms.some(function (term) {
         var lower = String(term).toLowerCase();
         if (t === lower) return true;
-        // 中文地名允许前缀（中国云南 → 中国）；拉丁地名只允许“地名 + 空格”前缀，
-        // 避免 guinea 命中 papua new guinea、niger 命中 nigeria 这类词内误判。
         if (/^[a-z]/.test(lower)) return t.indexOf(lower + ' ') === 0;
         return t.indexOf(lower) === 0;
       });
@@ -2687,7 +2635,6 @@
     if (best) return { key: best, entry: map[best] };
     var alias = aliasHit(q, map);
     if (alias) return alias;
-    // 中文简称：名录里只有「乳白蚁属 / 白蚁科」，用户问「乳白蚁有哪些种」时按词尾推断
     var wantFamily = /科/.test(q);
     var shortBest = null;
     Object.keys(map).forEach(function (k) {
@@ -2846,7 +2793,6 @@
     try { meta = await fetchJson(API + '/genus/' + entry.slug + '.json'); } catch (err) { meta = null; }
     var members = (meta && meta.members) || [];
     if (!members.length) {
-      // 旧 API 或网络失败时退回 names.json 前缀检索（只有种名，没有分布）
       var map = await namesMap();
       var prefix = String(entry.latin || '').toLowerCase() + ' ';
       var seen = {};
@@ -2907,7 +2853,6 @@
       return n + ((g.counts && g.counts.species) || 0);
     }, 0);
     var listing = /(有哪些|有什么|哪些|包括|包含|含有|都有|多少属|几个属|列出|清单|list|which|how many|cuáles|cuántos)/i.test(q);
-    // 「包含哪些亚科」只问亚科时不再附全属清单（亚科已在上面的行里）。
     if (/亚科/.test(q) && !/属/.test(q.replace(/亚科/g, ''))) listing = false;
     var rows = [
       [D.subfamilies, (fam.subfamilies || []).map(function (s) {
@@ -3006,11 +2951,8 @@
   }
 
   var TRAIT_WORDS = [
-    // 体色放最前：问「头部是什么颜色」时颜色才是要查的特性，不该被「头部」抢先命中。
-    // 单字词（头/翅/眼）尽量不收：物种中文名里可能带这些字（黑翅土白蚁），会把整句带偏。
     ['体色', 'color'], ['颜色', 'color'], ['黑不黑', 'color'], ['褐不褐', 'color'],
     ['黄不黄', 'color'], ['白不白', 'color'], ['colour', 'color'], ['color', 'color'],
-    // 量度类问法先于身体部位：「黑翅土白蚁有多大」不能被「翅」抢成翅的描述。
     ['量度', 'measurements'], ['体长', 'measurements'], ['长度', 'measurements'],
     ['多大', 'measurements'], ['多长', 'measurements'], ['大不大', 'measurements'],
     ['长不长', 'measurements'], ['大小', 'measurements'], ['尺寸', 'measurements'],
@@ -3039,8 +2981,6 @@
     ['ojos', 'eyes'], ['ojo', 'eyes'], ['cabeza', 'head']
   ];
 
-  // 颜色值本身也是查形态的入口：问「有没有黑色的乳白蚁」时不会出现「体色/颜色」二字。
-  // 这些词不参与 residue 剥离，因为颜色值正是要在颜色句里匹配的对象。
   var COLOR_VALUE_WORDS = [
     '颜色很深', '颜色很浅', '颜色偏深', '颜色偏浅', '颜色较深', '颜色较浅', '颜色深', '颜色浅',
     '深褐色', '暗褐色', '黑褐色', '黑棕色', '红褐色', '黄褐色', '灰白色', '深灰色', '浅灰色',
@@ -3063,7 +3003,6 @@
     return '';
   }
 
-  // 品级：站内形态按 soldier/worker/alate/nymph 分桶，用户口语常问「兵蚁/飞蚁」。
   var CASTE_WORDS = [
     ['兵蚁', 'soldier'], ['工蚁', 'worker'],
     ['有翅成虫', 'alate'], ['繁殖蚁', 'alate'], ['分飞蚁', 'alate'], ['飞蚁', 'alate'], ['有翅蚁', 'alate'],
@@ -3080,8 +3019,6 @@
     return '';
   }
 
-  // 颜色词按色系放宽：问「黑色」时，「深褐」「暗褐」这类近黑描述也应算命中，
-  // 否则站点写「深褐色」、用户问「黑色」就永远对不上。
   function colorLemmas(text) {
     var t = String(text || '').toLowerCase();
     var out = [];
@@ -3096,8 +3033,6 @@
     return out;
   }
 
-  // 有些记录把颜色写在 head 段、把量度写在 head 段（如「头暗黄褐」），
-  // 该特性没有独立桶时按关键词扫其余段，避免“站内没有颜色记录”的假否定。
   var TRAIT_HINTS = {
     color: /[黑褐黄白红灰棕]|色|black|brown|yellow|white|red|gr[ae]y|colou?r/,
     measurements: /[毫厘]米|mm|cm|length|width|长|宽|高/,
@@ -3173,8 +3108,6 @@
     return { html: html + sourceBox(source), text: label + ' — ' + residue + ' — ' + matches.length, sources: source };
   }
 
-  // 单一物种：直接给该种的原句。用户问「什么颜色/几节/多大」时，
-  // 列一条「提到某词」的清单没有意义，原句才是答案。
   function traitSpeciesHtml(trait, hit, sents, caste, noteText) {
     var label = traitLabel(trait, caste);
     var name = itemLabel(hit.zh, hit.latin);
@@ -3213,8 +3146,6 @@
       entries = all.filter(function (e) { return e.s === hit.slug; });
       scoped = true;
     } else if (hit && (hit.rank === 'genus' || hit.rank === 'family')) {
-      // 属/科范围内没有形态记录时必须留空并交给上层，不能退回全库：
-      // 退回全库会把别的属的颜色句当成该属的证据。
       var genus = String(hit.latin || '').toLowerCase();
       entries = all.filter(function (e) { return String(e.g || '').toLowerCase() === genus; });
       scoped = true;
@@ -3223,8 +3154,6 @@
       entries = entries.filter(function (e) { return (e.c || []).indexOf(caste) >= 0; });
     }
 
-    // 单一物种要在“范围过滤后为空”之前处理：该种没有该品级记录时，
-    // 退到它的整体描述并显式说明，而不是把兵蚁问题答成“没有”。
     if (hit && hit.rank === 'species' && hit.slug) {
       try {
         var rec = await fetchJson(API + '/species/' + hit.slug + '.json');
@@ -3249,7 +3178,6 @@
     names.forEach(function (name) {
       if (name) residue = residue.split(norm(name)).join(' ');
     });
-    // 颜色值要在剥离剩余词之前取出：问「是黑的吗」时「黑的」会被停用词拆掉。
     var colorVal = '';
     if (trait === 'color') {
       for (var ci = 0; ci < COLOR_VALUE_WORDS.length; ci++) {
@@ -3330,7 +3258,6 @@
         if (tr) return tr;
       } catch (err) { }
     }
-    // 「白蚁有几科 / 多少属」这类全名录计数，不能因为「白蚁」被推成「白蚁科」就答成该科。
     var globalQ = /(全名录|名录|全站|一共|总共|总计|统计|总览|多少种|几种|多少科|多少属|几科|几属|多少个)/.test(q);
     if (globalQ && (!hit || norm(q).indexOf(norm(hit.key)) < 0) && !trait) {
       try { return await globalAnswer(); } catch (err) { }
@@ -3346,8 +3273,6 @@
       if ((e.rank === 'genus' || e.rank === 'family')
         && /(什么目|哪个目|什么纲|什么门|什么界|总科|order|class|phylum|kingdom)/i.test(q)) return null;
       var listing = /(有哪些|有什么|哪些|包括|包含|含有|都有|多少种|几种|列出|清单|list|which|how many|cuáles|cuántas|cuántos)/i.test(q);
-      // 物种详情问法（介绍/长什么样/所属科/多大/命名人）直接下发；其余带限定词的清单问题交给检索，
-      // 否则会把限定条件吞掉，直接把全属列出来。
       var detail = (e.rank === 'species' || e.rank === 'subspecies') && DETAIL_INTENT.test(q) && !trait;
       if ((e.rank === 'genus' || e.rank === 'family') && listing && !pureGroupListing(q, e)) return null;
       if ((e.rank === 'species' || e.rank === 'subspecies') && !detail && !pureSpeciesQuery(q, e)) return null;
@@ -3367,7 +3292,6 @@
     return null;
   }
 
-  /* ===== 启动 ===== */
   buildChrome();
   restoreThread();
   buildSettings();

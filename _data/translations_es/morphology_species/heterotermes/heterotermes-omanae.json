@@ -1,13 +1,1 @@
-{
-  "note": "Adaptado de Maiti (2006), Memoirs of the Zoological Survey of India 20(4), originalmente en inglés.",
-  "sections": [
-    {
-      "label": "Soldado mayor",
-      "text": "Cabeza amarillo dorado pálido; postclípeo, antenas y labro algo más oscuros. Cabeza rectangular, mucho más larga que ancha, lados subparalelos o débilmente divergentes adelante; frente inclinada ~45°, deprimida medialmente. Fontanela pequeña circular en el cuarto anterior. Antenas de 15 artejos, el 2.º subigual a 3.º+4.º. Labro triangular con punta transparente acicular. Mandíbulas casi la mitad de la longitud cefálica. Postmentón largo claviforme, cintura cerca de la mitad de la anchura máxima. Pronoto plano, margen anterior profundamente escotado medialmente."
-    },
-    {
-      "label": "Soldado menor",
-      "text": "Mucho menor y más pálido que el mayor; mandíbulas largas y delgadas, más largas que la cabeza."
-    }
-  ]
-}
+{"note":"Adaptado de Maiti (2006), Memoirs of the Zoological Survey of India 20(4), originalmente en inglés.","sections":[{"label":"Soldado mayor","text":"Cabeza amarillo dorado pálido; postclípeo, antenas y labro algo más oscuros. Cabeza rectangular, mucho más larga que ancha, lados subparalelos o débilmente divergentes adelante; frente inclinada ~45°, deprimida medialmente. Fontanela pequeña circular en el cuarto anterior. Antenas de 15 artejos, el 2.º subigual a 3.º+4.º. Labro triangular con punta transparente acicular. Mandíbulas casi la mitad de la longitud cefálica. Postmentón largo claviforme, cintura cerca de la mitad de la anchura máxima. Pronoto plano, margen anterior profundamente escotado medialmente."},{"label":"Soldado menor","text":"Mucho menor y más pálido que el mayor; mandíbulas largas y delgadas, más largas que la cabeza."}]}

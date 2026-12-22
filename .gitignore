@@ -1,4 +1,4 @@
-# Jekyll 产物与三语切片（CI 里生成；_langsrc/ 只是指向真源文件的硬链接镜像，不该进仓库）
+# Jekyll 构建产物与三语硬链接镜像
 _site/
 _site-*/
 _langsrc/
@@ -7,33 +7,29 @@ _langsrc/
 __pycache__/
 *.pyc
 
-# 本地临时目录（数据导入、生成样例等）
+# 本地临时目录与根级调试文件
 _tmp/
 .tmp/
-# 根目录下的会话/调试临时文件（_tmp_xxx.py、_tmp_xxx.txt 等），别误提交进仓库
 _tmp_*
 _drafts/食木白蚁饲养入门-从新白蚁与堆砂白蚁开始.md
 
-# 未发布的原始素材（含第三方版权图片的 PDF / 插图）：不部署、不进仓库
+# 未发布素材与书稿（不进仓库、不部署）
 _unpublished/
-# 书稿工作目录（中文名，曾被提交过 8 个 docx 版本）：不部署、不进仓库。
-# 与 _unpublished/ 同一个理由，只是当初只写了英文名那一份，这份漏网。
 未发布内容/
 nul
 
-# 构建日志 / 误落在仓库根目录的抓取产物（Jekyll 只跳过 _ 和 . 开头的文件，
-# 这些会被原样复制进 _site 供人下载，所以既 ignore 又在 _config.yml 的 exclude 里兜一层）
+# 构建日志与抓取产物（_config.yml exclude 同步兜底）
 debug.log
 prev_build_log.zip
 prev_build_log.txt
 *.log
 undefined/
 
-# Office 打开文档时生成的锁文件
+# Office 锁文件
 ~$*
 nul.baiduyun.uploading.cfg
 
-# Python 包（packages/termite-names）构建产物
+# Python 包构建产物（packages/termite-names）
 packages/termite-names/build/
 packages/termite-names/dist/
 packages/termite-names/src/*.egg-info/

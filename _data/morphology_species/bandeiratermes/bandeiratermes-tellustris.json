@@ -1,17 +1,1 @@
-{
-  "zh_name": "大地班代拉白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 11574455）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0904",
-      "citation": "Constantini J. P. & Rocha M. M. 2022. Updated taxonomy of Syntermitinae. Zootaxa.",
-      "locator": "GBIF 11574455"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁消化道",
-      "text": "消化道构型与 B. silvestrii 相同，但整体略小、中肠舌略宽。"
-    }
-  ]
-}
+{"zh_name":"大地班代拉白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 11574455）整理，原文英文。","sources":[{"id":"S0904","citation":"Constantini J. P. & Rocha M. M. 2022. Updated taxonomy of Syntermitinae. Zootaxa.","locator":"GBIF 11574455"}],"sections":[{"label":"工蚁消化道","text":"消化道构型与 B. silvestrii 相同，但整体略小、中肠舌略宽。"}]}

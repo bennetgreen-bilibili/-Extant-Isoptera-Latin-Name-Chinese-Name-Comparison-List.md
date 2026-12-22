@@ -1,17 +1,1 @@
-{
-  "zh_name": "旅居客白蚁",
-  "note": "据 Emerson (1925) 以 Mirotermes (Mirotermes) inquilinus sp. nov. 原描述整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0083",
-      "citation": "Emerson A. E. 1925. The Termites of Kartabo, Bartica District, British Guiana. Zoologica (New York) 6(4): 291–459.",
-      "locator": "p. 441, Mirotermes (Mirotermes) inquilinus sp. nov."
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "头深褐色，宽卵圆形，被极细短毛，无长刚毛。囟裂缝状，等于或略长于单眼。触角 15 节，第 3 节极短，有时刚与第 4 节分离。复眼中等大、突出，距头下缘约为其直径的 3/4；单眼小，距复眼约为其长度的 3/4。后唇基较头浅，长而拱起，长约为宽的 3/4，具中线。前胸背板深褐色，有时略宽于头，侧缘直而下压，后缘圆形。中、后胸背板后缘凹入。翅暗烟色，脉明显，中脉通常不分枝。腹部背板深褐色。"
-    }
-  ]
-}
+{"zh_name":"旅居客白蚁","note":"据 Emerson (1925) 以 Mirotermes (Mirotermes) inquilinus sp. nov. 原描述整理，原文英文。","sources":[{"id":"S0083","citation":"Emerson A. E. 1925. The Termites of Kartabo, Bartica District, British Guiana. Zoologica (New York) 6(4): 291–459.","locator":"p. 441, Mirotermes (Mirotermes) inquilinus sp. nov."}],"sections":[{"label":"有翅成虫","text":"头深褐色，宽卵圆形，被极细短毛，无长刚毛。囟裂缝状，等于或略长于单眼。触角 15 节，第 3 节极短，有时刚与第 4 节分离。复眼中等大、突出，距头下缘约为其直径的 3/4；单眼小，距复眼约为其长度的 3/4。后唇基较头浅，长而拱起，长约为宽的 3/4，具中线。前胸背板深褐色，有时略宽于头，侧缘直而下压，后缘圆形。中、后胸背板后缘凹入。翅暗烟色，脉明显，中脉通常不分枝。腹部背板深褐色。"}]}

@@ -1,4 +1,3 @@
-/* ===== 现存等翅下目名录 · 主题样式 v2026.10 ===== */
 :root{
   --accent:#1f513b; --accent-strong:#143828; --accent-fill:#1f513b; --accent-on-fill:#ffffff;
   --accent-soft:#e6efe9; --accent-softer:#f2f6f3;
@@ -18,9 +17,6 @@
   color-scheme:light;
 }
 :root[lang="zh-CN"]{--measure:none}
-/* 暗色变量有两份：系统偏好（用户尚未手动选择时）与页头「昼 / 夜」按钮写入的
-   html[data-theme="dark"]；改动时两处必须同步。打印样式在文件末尾另有一套浅色变量，
-   用 :root[data-theme] 提高优先级，避免手动选暗色后打印出深底。 */
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --accent:#6ec497; --accent-strong:#94dcb6; --accent-fill:#1f4f39; --accent-on-fill:#edf6f0;
@@ -59,7 +55,6 @@ a{color:var(--accent);text-underline-offset:3px}
 h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
 
-/* ===== 头部刊头（首页完整刊头，内页 .hero-compact 收窄为单行眉栏） ===== */
 .hero{background:var(--masthead-bg);color:var(--masthead-ink);padding:0;border-bottom:1px solid rgba(255,255,255,.1)}
 .hero-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:11px 0;font-size:13.5px}
 .hero-brand{color:var(--masthead-ink);text-decoration:none;font-weight:700;letter-spacing:.4px;font-size:14.5px}
@@ -70,9 +65,6 @@ p{text-wrap:pretty}
 .lang-switch{color:var(--masthead-muted);text-decoration:none;font-size:13px;font-weight:500;padding:2px 0;border-bottom:1.5px solid transparent;transition:color .15s,border-color .15s;white-space:nowrap}
 .lang-switch:hover{color:#fff}
 .lang-switch.is-current{color:#fff;font-weight:600;border-bottom-color:rgba(255,255,255,.75);cursor:default}
-/* 昼 / 夜显示模式切换：按钮在 _layouts/default.html 的 .hero-actions 内。
-   图标按「将要切换到的模式」显示——暗色时是太阳，浅色时是月亮。
-   无 JS 时 html.theme-js 不会出现，按钮保持 display:none，不会留下点不动的死钮。 */
 .theme-toggle{display:none;align-items:center;justify-content:center;flex:0 0 auto;width:28px;height:28px;padding:0;border:1px solid rgba(255,255,255,.28);border-radius:2px;background:transparent;color:var(--masthead-ink);cursor:pointer;font:inherit;line-height:1;transition:background .15s,border-color .15s}
 html.theme-js .theme-toggle{display:inline-flex}
 .theme-toggle:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6)}
@@ -85,14 +77,11 @@ html.theme-js .theme-toggle{display:inline-flex}
 .hero-title{margin:0;font-family:var(--font-serif);font-size:clamp(32px,4.2vw,44px);line-height:1.22;font-weight:700;letter-spacing:.02em;color:#fff}
 .hero-sub{margin:14px 0 0;max-width:64ch;font-size:14.5px;line-height:1.7;color:rgba(244,247,245,.86)}
 .hero-sub b{font-weight:600}
-/* 双语标题：主行=页面语言，副行=另一语言（衬线斜体、稍小）；副行只出现在首页刊头 */
 .hero-title-main{display:block}
 .hero-title-alt{display:block;margin-top:6px;font-size:clamp(16px,2vw,20px);font-weight:400;letter-spacing:.2px;font-style:italic;font-family:var(--font-serif);color:var(--masthead-muted)}
 
-/* ===== 吸顶导航 ===== */
 .site-nav{position:sticky;top:0;z-index:500;background:var(--paper);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;align-items:center;gap:6px;min-height:var(--nav-h)}
-/* 导航链接单独一层：窄屏时只有这一层横滑，搜索按钮固定留在可见的右端 */
 .nav-links{display:flex;align-items:center;gap:4px;flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
 .nav-links::-webkit-scrollbar{display:none}
 .nav-link{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500;padding:14px 9px;white-space:nowrap;position:relative;flex:0 0 auto;transition:color .15s}
@@ -100,7 +89,6 @@ html.theme-js .theme-toggle{display:inline-flex}
 .nav-link.active{color:var(--accent-strong);font-weight:700}
 .nav-link.active::after{content:"";position:absolute;left:9px;right:9px;bottom:-1px;height:2px;background:var(--rule-strong)}
 
-/* ===== 正文 ===== */
 .content-wrap{padding:32px 0 72px}
 .content a{color:var(--accent);text-decoration:none;transition:color .15s}
 .content a:hover{text-decoration:underline;text-underline-offset:3px}
@@ -120,7 +108,6 @@ html.theme-js .theme-toggle{display:inline-flex}
 .content pre{background:#17201b;color:#dbe5df;padding:14px 16px;border-radius:var(--radius-sm);overflow:auto;font-size:.9em;line-height:1.6}
 .content pre code{background:none;border:none;padding:0;color:inherit}
 
-/* ===== 首页专著版式：统计标尺 + 书籍目录式两栏索引 + 版权页双栏 ===== */
 .count-ledger{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px 32px;padding:18px 0 20px;border-top:2px solid var(--rule-strong);border-bottom:1px solid var(--line);margin:0 0 36px}
 .count-item{display:flex;align-items:baseline;gap:8px}
 .count-num{font-family:var(--font-serif);font-size:30px;font-weight:700;line-height:1;color:var(--accent-strong);font-variant-numeric:tabular-nums}
@@ -144,7 +131,6 @@ html.theme-js .theme-toggle{display:inline-flex}
 @media (max-width:860px){.content .directory-list{grid-template-columns:1fr}.colophon-grid{grid-template-columns:1fr}}
 @media (max-width:600px){.count-actions{margin-left:0;width:100%}}
 
-/* ===== 名录页：家族/属标题 + 物种条目 ===== */
 .is-list-page h3{border-left:4px solid var(--accent);padding:7px 12px;background:linear-gradient(90deg,var(--accent-soft),transparent);border-radius:0 8px 8px 0;margin-top:2.1em}
 .is-list-page h5{color:var(--accent-strong);border-bottom:1px dashed var(--line);padding-bottom:3px}
 .taxa-item{margin:2px 0!important;padding:2px 6px;border-radius:6px;font-size:.98em}
@@ -152,7 +138,6 @@ html.theme-js .theme-toggle{display:inline-flex}
 .latin{font-family:var(--font-serif);font-style:italic;font-weight:500}
 .type-mark{color:var(--earth);font-weight:700;margin-right:2px}
 
-/* ===== 目录侧栏：贴视口左缘固定，正文整体右移让出宽度，不遮挡页头 ===== */
 .is-list-page .content-wrap.has-toc{padding:26px 0 64px 320px}
 .toc-side{position:fixed;left:max(0px,calc((100vw - 1100px)/2 - 350px));top:calc(var(--nav-h) + 16px);width:320px;max-height:calc(100vh - var(--nav-h) - 32px);overflow-y:auto;overscroll-behavior:contain;padding:16px 12px 20px 22px;background:var(--card);border:1px solid var(--line);border-left:none;border-radius:0 var(--radius) var(--radius) 0;box-shadow:var(--shadow-md);font-size:13.5px;line-height:1.55;z-index:400}
 .toc-heading{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin-bottom:8px;font-weight:700}
@@ -166,15 +151,12 @@ html.theme-js .theme-toggle{display:inline-flex}
 .toc-side a{flex:1 1 auto;min-width:0;display:block;padding:3px 8px;color:var(--ink);text-decoration:none;border-radius:6px;border-left:2px solid transparent;word-break:keep-all;overflow-wrap:break-word;transition:color .12s,background .12s}
 .toc-side a:hover{color:var(--accent);background:var(--accent-softer)}
 .toc-side ul ul{padding-left:11px;border-left:1px solid var(--line-soft);margin-left:5px}
-/* 全类群目录最深六层（支系→子支系→科→亚科→属）：四层以后收窄缩进并缩小字号，320px 栏宽才放得下 */
 .toc-side ul ul ul ul{font-size:12.5px}
 .toc-side ul ul ul ul ul{padding-left:9px;margin-left:3px}
 .is-list-page .content h2,.is-list-page .content h3,.is-list-page .content h4,.is-list-page .content h5,.is-list-page .content h6,.is-list-page .content .fauna-keys h2{scroll-margin-top:calc(var(--nav-h) + 18px)}
-/* 视口足够宽时侧栏不再贴左缘，改为贴着正文列，四周留圆角边框 */
 @media (min-width:1801px){.toc-side{border:1px solid var(--line);border-radius:var(--radius)}}
 @media (max-width:1080px){.is-list-page .content-wrap.has-toc{padding:26px 0 64px}.toc-side{position:static;width:auto;max-height:none;overflow:visible;margin:0 20px 18px;padding:14px;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}}
 
-/* ===== 表格 ===== */
 .content table{border-collapse:separate;border-spacing:0;width:100%;margin:1.2em 0;font-size:.94em;border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;box-shadow:var(--shadow-sm);background:var(--card)}
 .content th,.content td{padding:8px 13px;text-align:left;border-bottom:1px solid var(--line-soft);vertical-align:top}
 .content thead th{background:var(--accent-fill);color:var(--accent-on-fill);font-weight:600;border-bottom:none}
@@ -182,16 +164,11 @@ html.theme-js .theme-toggle{display:inline-flex}
 .content tbody tr:hover{background:var(--accent-soft)}
 .content tbody tr:last-child td{border-bottom:none}
 .content td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-/* 宽表在窄屏改为容器内横滑（assets/site.js 的 wrapTables() 注入包裹层），不再把整页顶宽，
-   也不再让浏览器把列压成一个汉字宽；窄表仍撑满容器，视觉不变 */
 .table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2em 0}
 .table-wrap > table{margin:0}
-/* 路径、URL、DOI 这类长串允许在必要时断行（只在断不开时生效，不影响正常排版） */
 .content code,.content td,.content th,.content a{overflow-wrap:anywhere}
-/* 正文里的长拉丁学名/DOI 也别把行盒顶出容器：break-word 只在整词放不下时才断 */
 .content p,.content li,.content dd,.content dt,.content blockquote,.content figcaption,.content span{overflow-wrap:break-word}
 
-/* ===== 搜索 ===== */
 .search-wrap{max-width:640px;margin:1.2em 0 1.6em;position:relative}
 .search-input{width:100%;padding:12px 16px;font-size:1rem;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--card);color:var(--ink);box-shadow:var(--shadow-sm);transition:border-color .15s,box-shadow .15s}
 .search-input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
@@ -204,14 +181,12 @@ html.theme-js .theme-toggle{display:inline-flex}
 .search-results .latin{font-style:italic;color:var(--muted);font-size:.92em}
 .search-results .syn-hint{color:var(--earth);font-size:.82em;font-weight:500}
 
-/* ===== 名录检索提示 / 全站全文搜索（Pagefind） ===== */
 .search-hint{margin:-.6em 0 1.6em;color:var(--muted);font-size:.88em;max-width:640px}
 .search-hint code{background:var(--accent-softer);border:1px solid var(--line-soft);border-radius:4px;padding:0 4px;font-size:.95em}
 .search-results .search-empty{color:var(--muted);font-size:.92em}
 .search-results .search-empty a{color:var(--accent)}
 .search-fallback{color:var(--muted);background:var(--accent-softer);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:14px 16px}
 
-/* Pagefind 默认 UI 主题变量对齐本站配色 */
 #pagefind-search{max-width:820px;--pagefind-ui-scale:.95;--pagefind-ui-primary:var(--accent);--pagefind-ui-text:var(--ink);--pagefind-ui-background:var(--card);--pagefind-ui-border:var(--line);--pagefind-ui-tag:var(--line-soft);--pagefind-ui-border-width:1px;--pagefind-ui-border-radius:var(--radius-sm);--pagefind-ui-font:var(--font-sans)}
 #pagefind-search .pagefind-ui__search-input{box-shadow:var(--shadow-sm)}
 #pagefind-search .pagefind-ui__result{border-top:1px solid var(--line-soft);padding:16px 0}
@@ -220,7 +195,6 @@ html.theme-js .theme-toggle{display:inline-flex}
 #pagefind-search .pagefind-ui__result-excerpt{color:var(--muted);font-size:.94em}
 #pagefind-search .pagefind-ui__message{color:var(--muted);font-size:.92em}
 
-/* ===== 引用与导出（数据页） ===== */
 .cite-block{position:relative;margin:1em 0 1.2em}
 .cite-block .cite-text{margin:0;padding:14px 16px 42px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);font-size:.86em;line-height:1.55;overflow-x:auto;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,var(--font-sans)}
 .cite-block .cite-copy{position:absolute;right:10px;bottom:10px;font:inherit;font-size:.8em;padding:5px 12px;border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent-strong);border-radius:999px;cursor:pointer;transition:background .15s,color .15s}
@@ -228,7 +202,6 @@ html.theme-js .theme-toggle{display:inline-flex}
 .cite-block .cite-copy.is-copied{background:var(--accent-fill);color:var(--accent-on-fill);border-color:var(--accent-strong)}
 .cite-note{color:var(--muted);font-size:.9em}
 
-/* ===== 博客 ===== */
 .post{max-width:780px;margin:0 auto}
 .post-header h1{font-size:2em;border-bottom:none;padding-bottom:0;margin:.4em 0 .3em}
 .post-meta{color:var(--muted);font-size:.92em}
@@ -242,20 +215,16 @@ html.theme-js .theme-toggle{display:inline-flex}
 .post-list h2{margin:.1em 0 .3em;border-bottom:none;padding-bottom:0}
 .post-excerpt{color:var(--muted);margin:.4em 0 0}
 
-/* ===== 页脚 ===== */
 .site-footer{border-top:1px solid var(--line);background:var(--card);padding:24px 0 28px;margin-top:20px}
 .footer-line{margin:.2em 0;color:var(--muted);font-size:.92em;text-align:center}
 .footer-sub{opacity:.85;font-size:.85em}
 .footer-line a{color:var(--muted)}
 
-/* ===== 回到顶部 ===== */
 .back-top{position:fixed;right:22px;bottom:24px;z-index:600;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--accent-strong);font-size:18px;cursor:pointer;box-shadow:var(--shadow-sm);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
 .back-top:hover{transform:translateY(-2px);border-color:var(--accent)}
 
 @media (max-width:640px){.hero-top{flex-wrap:wrap}.hero-title{font-size:20px}.hero-title-alt{font-size:15px}.lang-switch{font-size:12px;padding:4px 10px}.container{padding:0 15px}.post-list>li{padding:16px}}
 
-
-/* ===== 物种详情页（专著双栏版式，零圆角卡片） ===== */
 .species-crumbs{font-size:.88em;color:var(--muted);margin:0 0 16px}
 .species-crumbs a{color:var(--muted);text-decoration:none;word-break:keep-all;overflow-wrap:break-word}
 .species-crumbs a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
@@ -282,19 +251,16 @@ html.theme-js .theme-toggle{display:inline-flex}
 .species-lang-nav a:hover{text-decoration:underline}
 @media (max-width:860px){.monograph-grid{grid-template-columns:1fr;gap:22px}.monograph-aside{position:static}}
 
-/* ===== 名录页：物种链接行（替代旧 JS 的 .taxa-item 效果） ===== */
 .is-list-page .content p:has(> a[href*="/species/"]){margin:2px 0;padding:2px 6px;border-radius:6px;font-size:.98em}
 .is-list-page .content p:has(> a[href*="/species/"]):hover{background:var(--accent-softer)}
 .is-list-page .content p:has(> a[href*="/species/"]) a{text-decoration:none;color:var(--ink)}
 .is-list-page .content p:has(> a[href*="/species/"]) a em{color:var(--accent-strong)}
 .is-list-page .content p:has(> a[href*="/species/"]):hover a{color:var(--accent-strong)}
 
-/* ===== 物种详情页：次异名列表 ===== */
 .synonym-list,.synonym-localities{margin:.3em 0 .3em 1.25em;padding:0}
 .synonym-list li,.synonym-localities li{margin:.18em 0;line-height:1.55}
 .synonym-localities-label{margin:.7em 0 .15em;font-weight:600}
 
-/* ===== 物种详情页：同属其他种（内链） ===== */
 .species-siblings{margin:1.9em 0 .6em;border-top:1px solid var(--line);padding-top:1.1em}
 .siblings-title{font-size:1.02em;font-weight:700;margin:0 0 .75em;line-height:1.5}
 .sibling-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:.3em 1.3em}
@@ -308,11 +274,9 @@ html.theme-js .theme-toggle{display:inline-flex}
 .sibling-more a:hover{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:640px){.sibling-list{grid-template-columns:1fr}}
 
-/* ===== 名录页：科/亚科插图 ===== */
 .taxa-illustration{margin:1.5em 0 1.9em;text-align:center}
 .taxa-illustration img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);background:var(--card)}
 .taxa-illustration figcaption{font-size:.86em;color:var(--muted);margin-top:.55em;line-height:1.55;text-align:center;overflow-wrap:anywhere}
-/* ===== 物种页「其他数据库」：细线台账（零圆角卡片） ===== */
 .species-authority{margin:2.2em 0 0;padding:1.2em 0 0;background:transparent;border:none;border-top:1px solid var(--line);border-radius:0;box-shadow:none}
 .species-authority h2{margin:0 0 .5em;font-size:1.45em;border-bottom:1px solid var(--line);padding-bottom:.3em}
 .authority-lead{font-size:.92em;color:var(--muted);margin:.2em 0 1em}
@@ -348,7 +312,6 @@ html.theme-js .theme-toggle{display:inline-flex}
 .authority-meta{margin:1.1em 0 0;font-size:.78em;color:var(--muted);line-height:1.65}
 @media (max-width:640px){.authority-source{min-width:0;flex-basis:100%}}
 
-/* ===== 命名差异看板 /list/name-issues/：筛选项、表格、分页 ===== */
 .ni-crumbs{font-size:.88em;color:var(--muted);margin:.2em 0 1em;line-height:1.7}
 .ni-crumbs a{color:var(--accent)}
 .ni-title{margin:.1em 0 .5em;line-height:1.35}
@@ -402,9 +365,7 @@ html.theme-js .theme-toggle{display:inline-flex}
 .ni-download{margin:1.4em 0 .4em;font-size:.9em}
 .ni-note-foot{font-size:.82em;color:var(--muted);line-height:1.7;max-width:900px}
 .ni-noscript{font-size:.9em;color:var(--earth);background:var(--earth-soft);padding:8px 12px;border-radius:var(--radius-sm)}
-/* 站内另有收录：外部库给出的接受名在本名录也有一条记录（可点进物种页） */
 .ni-insite{display:inline-block;margin-left:6px;font-size:.76em;padding:0 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent-strong);white-space:nowrap}
-/* 名称差异逐对归并：关系 / 方向 / 接收名 / 补录（一行一对） */
 .ni-syn-title{margin:2.4em 0 .4em;line-height:1.4;scroll-margin-top:5em}
 .ni-syn-title-alt{display:block;font-size:.58em;font-weight:400;color:var(--muted);margin-top:.2em}
 .ni-syn-lead{max-width:900px;color:var(--ink);line-height:1.75}
@@ -444,15 +405,11 @@ html.theme-js .theme-toggle{display:inline-flex}
 .authority-board-link a{color:var(--accent-strong);font-weight:600}
 .authority-board-link a:hover{text-decoration:underline}
 
-/* ===== 全局搜索：导航按钮 + Ctrl/⌘+K 浮层（Pagefind JS API） ===== */
 .nav-search-btn{flex:0 0 auto;font:inherit;font-size:.86em;margin-left:auto;padding:5px 11px;border-radius:2px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;white-space:nowrap;transition:border-color .15s,color .15s}
 .nav-search-btn:hover{background:var(--paper-alt);border-color:var(--accent);color:var(--ink)}
 .nav-search-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .search-results .fam{font-size:.78em;color:var(--muted);border:1px solid var(--line-soft);border-radius:4px;padding:0 5px;white-space:nowrap}
 body.search-overlay-open{overflow:hidden}
-/* 浮层默认关闭：.search-overlay 的 display:flex 是作者样式，会盖掉浏览器 UA 样式表里
-   [hidden]{display:none}，若少了下面这条，浮层一进页面就常显、close() 把 hidden 设回 true
-   也关不掉（整页被遮罩挡住 = 网站无法使用）。 */
 .search-overlay{position:fixed;inset:0;z-index:1000;display:flex;align-items:flex-start;justify-content:center;padding:10vh 16px 16px}
 .search-overlay[hidden]{display:none!important}
 .search-overlay-backdrop{position:absolute;inset:0;background:rgba(10,20,15,.55);backdrop-filter:blur(2px)}
@@ -477,10 +434,6 @@ body.search-overlay-open{overflow:hidden}
 @media (max-width:640px){.search-overlay{padding:6vh 10px 10px}.search-overlay-panel{padding:13px}}
 @media print{.search-overlay{display:none!important}}
 
-/* ===== AI 问答（自带 API Key）：/search/ 入口块 + 气泡按钮 + 站内对话窗 =====
-   对话窗内的细粒度文案在 assets/ai-byok.js（三语内置）；_data/ai_chat.yml 的
-   enabled 为 false 时模板整段不输出，这些规则也就不生效。
-   气泡抬到 76px，避开右下角的 .back-top（bottom 24px + 44px 高）。 */
 .ai-chat-block{margin:1.2em 0 2em;padding:16px 18px;background:var(--card);border:1px solid var(--accent-soft);border-left:4px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
 .ai-chat-heading{margin:0 0 .45em;font-size:1.02em;letter-spacing:.01em}
 .ai-chat-lead{margin:0 0 .85em;font-size:.88em;line-height:1.7;color:var(--muted);max-width:860px}
@@ -492,12 +445,10 @@ body.search-overlay-open{overflow:hidden}
 @media (max-width:640px){.ai-chat-block{padding:13px 14px}.ai-chat-lead{font-size:.85em}}
 @media print{.ai-chat-block{display:none!important}}
 
-/* 气泡按钮 */
 .ai-byok-bubble{position:fixed;right:22px;bottom:72px;z-index:900;width:42px;height:42px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:var(--accent-fill);color:var(--accent-on-fill);font-size:17px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow-sm);transition:transform .15s ease,filter .15s ease}
 .ai-byok-bubble:hover{filter:brightness(1.08);transform:translateY(-1px)}
 .ai-byok-bubble:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px rgba(47,107,79,.45)}
 
-/* 对话窗：原生 dialog，窄屏铺满 */
 .ai-byok-dialog{width:min(760px,calc(100vw - 28px));max-width:760px;height:min(86vh,820px);max-height:86vh;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);box-shadow:var(--shadow-md);overflow:hidden;transition:width .18s ease,height .18s ease,max-width .18s ease,max-height .18s ease}
 .ai-byok-dialog.is-expanded{width:min(1180px,calc(100vw - 24px));max-width:1180px;height:min(94vh,960px);max-height:94vh}
 .ai-byok-sessions{padding:8px 14px;border-bottom:1px solid var(--line);background:var(--card);max-height:190px;overflow-y:auto}
@@ -534,7 +485,6 @@ body.search-overlay-open{overflow:hidden}
 .ai-byok-icon:hover{background:var(--line-soft);color:var(--ink)}
 .ai-byok-icon:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 
-/* 设置表单 */
 .ai-byok-settings{padding:12px 16px 14px;border-bottom:1px solid var(--line);background:var(--card);overflow-y:auto;max-height:52vh;flex:none}
 .ai-byok-settings[hidden]{display:none}
 .ai-byok-row{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;align-items:end;margin-bottom:10px}
@@ -553,7 +503,6 @@ body.search-overlay-open{overflow:hidden}
 .ai-byok-hint{margin:.6em 0 0;font-size:.75em;color:var(--muted);line-height:1.65}
 .ai-byok-settings-status{margin:.45em 0 0;min-height:1.1em;font-size:.8em;color:var(--danger-ink);line-height:1.5}
 
-/* 消息区 */
 .ai-byok-thread{flex:1 1 auto;min-height:0;overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:12px;background:var(--paper)}
 .ai-byok-msg{max-width:94%;min-width:0}
 .ai-byok-msg-user{align-self:flex-end}
@@ -586,7 +535,6 @@ body.search-overlay-open{overflow:hidden}
 .ai-byok-source-list a{color:var(--accent-strong);word-break:break-all}
 .ai-byok-cite-note{margin:.5em 0 0;font-size:.94em;color:var(--muted)}
 
-/* 站内数据直答 */
 .ai-byok-direct-title{margin:0 0 6px;line-height:1.55}
 .ai-byok-direct-title em{font-style:italic;color:var(--muted)}
 .ai-byok-tag{display:inline-block;padding:0 6px;border-radius:5px;background:var(--accent-soft);color:var(--accent-strong);font-size:.72em;font-weight:600;vertical-align:1px}
@@ -604,7 +552,6 @@ body.search-overlay-open{overflow:hidden}
 .ai-byok-verify-h{font-weight:700;color:var(--warn-ink);margin-bottom:2px}
 .ai-byok-verify-line{margin:2px 0}
 
-/* 状态行与输入区 */
 .ai-byok-status{margin:0;padding:0 16px;min-height:1.25em;font-size:.78em;color:var(--accent-strong);line-height:1.5;background:var(--paper)}
 .ai-byok-compose{display:flex;align-items:flex-end;gap:8px;padding:10px 14px;border-top:1px solid var(--line);background:var(--card)}
 .ai-byok-input{flex:1 1 auto;min-width:0;min-height:40px;max-height:160px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:.9em;line-height:1.5;resize:none}
@@ -624,7 +571,6 @@ body.ai-byok-open{overflow:hidden}
 }
 @media print{.ai-byok-bubble,.ai-byok-dialog{display:none!important}}
 
-/* ===== 版本记录 /changelog/ 与文章标题备行 ===== */
 .page-title-alt{display:block;font-size:.52em;font-weight:400;color:var(--muted);margin-top:.3em}
 .cl-lead{max-width:900px;color:var(--ink);line-height:1.75}
 .cl-version{margin:1.6em 0 0;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
@@ -637,7 +583,6 @@ body.ai-byok-open{overflow:hidden}
 .cl-item code{font-size:.9em}
 .cl-note{font-size:.84em;color:var(--muted);line-height:1.7;margin-top:1.6em;max-width:900px}
 
-/* ===== 物种页「引用本种」：GB/T 7714 / BibTeX / RIS（折叠区块，复制按钮由 site.js 的 setupCitations 接管） ===== */
 .species-cite{margin:1.8em 0 .6em;padding:10px 16px 6px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
 .species-cite-summary{cursor:pointer;font-weight:700;font-size:.98em;padding:3px 0;line-height:1.6}
 .species-cite-summary:hover{color:var(--accent-strong)}
@@ -648,27 +593,21 @@ body.ai-byok-open{overflow:hidden}
 .species-cite .cite-block{margin:.45em 0 .9em}
 @media (max-width:640px){.species-cite{padding:8px 12px 4px}.species-cite .cite-block .cite-text{font-size:.8em}}
 
-/* ===== 无障碍：跳过导航直达正文（_layouts/default.html 首个元素 .skip-link 指向 #main-content） ===== */
 .skip-link{position:absolute;left:-9999px;top:0;z-index:1200;padding:9px 16px;background:#1f4d38;color:#fff;font-weight:600;text-decoration:none;border-radius:0 0 var(--radius-sm) 0;box-shadow:none}
 .skip-link:focus,.skip-link:focus-visible{left:0;top:0;background:#1f4d38;color:#fff;outline:3px solid #fff;outline-offset:-4px}
 
-/* ===== 打印样式：正文白底黑字、隐藏导航与交互控件、外链附 URL、避免分页截断 ===== */
 @page{margin:14mm}
 @media print{
-  /* :root[data-theme] 把优先级提到 (0,2,0)，压在 :root[data-theme="dark"] 之上，手选暗色后打印仍是白底 */
   :root,:root[data-theme]{--paper:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#9a9a9a;--line-soft:#c8c8c8;--accent:#000;--accent-strong:#000;--accent-soft:#efefef;--accent-softer:#f6f6f6;--earth:#000;--earth-soft:#f0f0f0;--shadow-sm:none;--shadow-md:none}
   html{scroll-behavior:auto}
   body{background:#fff!important;color:#000!important;font-size:11pt;line-height:1.5}
-  /* 站点外壳与纯交互控件 */
   .hero,.site-nav,.site-footer,.back-top,.search-overlay,.skip-link,.hero-actions,.lang-switch-group,.nav-search-btn,.species-crumbs,.species-lang-nav,.species-siblings,.sibling-more,.species-gallery,.gallery-head,.gallery-grid,.pswp,.species-map,.distribution-map,.leaflet-container,.leaflet-control,.leaflet-control-container,.toc-side,#toc,.ni-controls,.ni-pager,.ni-download,.ni-noscript,.refs-toolbar,.refs-actions,.refs-copy,.cite-copy,.authority-board-link,.authority-report,.authority-report-note{display:none!important}
-  /* 版心：去掉固定宽度、卡片的底色与阴影 */
   .content-wrap,.content,.monograph-grid{display:block!important;max-width:none!important;width:auto!important;margin:0!important;padding:0!important}
   .monograph-aside{position:static!important;border-top:1px solid #9a9a9a!important;margin-bottom:12px!important}
   .species-page,.species-authority,.cl-version,.species-cite,.taxa-illustration{background:#fff!important;box-shadow:none!important;border-color:#9a9a9a!important}
   .species-authority,.species-cite{padding:8px 0!important}
   .species-cite-body{display:block}
   .cite-block .cite-text{background:#fff!important;border:1px solid #9a9a9a!important;box-shadow:none!important;font-size:9pt;line-height:1.45;padding:8px 10px;white-space:pre-wrap;word-break:break-word}
-  /* 表格：边框可见、表头不吸顶、整行尽量不跨页 */
   table{width:100%;border-collapse:collapse;font-size:10pt}
   th,td{border:1px solid #9a9a9a!important;padding:3px 5px;vertical-align:top}
   thead{display:table-header-group}
@@ -678,20 +617,16 @@ body.ai-byok-open{overflow:hidden}
   h1,h2,h3,h4,h5,h6{page-break-after:avoid;break-after:avoid;color:#000}
   .is-list-page .content h3,.is-list-page .content h5{page-break-after:avoid;break-after:avoid;page-break-inside:avoid}
   p{orphans:3;widows:3}
-  /* 外链在正文后附 URL；导航/图片/按钮类装饰链接不附 */
   a{color:#000!important;text-decoration:underline}
   a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em;color:#444;word-break:break-all}
   .btn a::after,.btn::after,.nav-link::after,.site-nav a::after,.site-footer a::after,.hero a::after,.skip-link::after,.species-crumbs a::after,.species-lang-nav a::after,.species-siblings a::after,.sibling-list a::after,.sibling-more a::after,.toc-side a::after,.search-overlay a::after,.species-gallery a::after,.gallery-card a::after,.gallery-caption a::after,.authority-board-link a::after{content:""!important}
 }
 
-/* ===== 物种页「报告错误」入口（_includes/species-authority.html 末尾，始终显示） ===== */
 .authority-report{margin:1.1em 0 0;font-size:.92em}
 .authority-report a{color:var(--accent-strong);font-weight:600}
 .authority-report a:hover{text-decoration:underline}
 .authority-report-note{font-size:.82em;color:var(--muted);margin:.35em 0 0;line-height:1.65}
-/* 打印时随上面的隐藏清单一起隐藏（放在同一 @media print 块里，别另起一个块） */
 
-/* ===== 科／亚科／属聚合页（.github/workflows/build_taxonomy_pages.py 生成） ===== */
 .taxon-page{max-width:960px;margin:0 auto}
 .taxon-crumbs{font-size:.9em;color:var(--muted);line-height:1.7;margin:0 0 .8em;word-break:break-word}
 .taxon-crumbs a{color:var(--accent-strong);text-decoration:none;word-break:keep-all;overflow-wrap:break-word}
@@ -712,7 +647,6 @@ body.ai-byok-open{overflow:hidden}
 .taxon-sub{display:block;padding-left:1.1em;font-size:.88em;color:var(--muted)}
 .taxon-more,.taxon-back{font-size:.92em;color:var(--muted);margin:.6em 0 0}
 @media (max-width:600px){.taxon-list{grid-template-columns:1fr}}
-/* 属页物种对照表：拉丁学名 / 命名人与年份 / 中文正名三列对齐 */
 .taxon-species-wrap{margin:.6em 0 1em}
 .content .taxon-species-table{width:100%;border-collapse:collapse;border-spacing:0;margin:0;font-size:.94em;background:transparent;border:none;border-top:2px solid var(--rule-strong);border-bottom:2px solid var(--rule-strong);border-radius:0;box-shadow:none;overflow:visible;table-layout:fixed}
 .content .taxon-species-table thead th{background:transparent;color:var(--muted);font-size:.82em;font-weight:600;letter-spacing:.02em;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
@@ -741,7 +675,6 @@ body.ai-byok-open{overflow:hidden}
   .content .taxon-species-table tr.taxon-sub .col-latin{padding-left:14px}
   .content .taxon-species-table .col-author{font-size:.82em;color:var(--muted)}
 }
-/* 名录索引页：支系为嵌套层级（真等翅类 → 远／近等翅类 → 新等翅类 → 土栖等翅类），逐级缩进 */
 .content h6.clade-h{font-size:.98em;font-weight:700;line-height:1.32;color:var(--ink);margin:1em 0 .3em}
 .clade-h{scroll-margin-top:calc(var(--nav-h) + 18px)}
 .clade-lvl-2{margin-left:1.1em}
@@ -751,7 +684,6 @@ body.ai-byok-open{overflow:hidden}
 .clade-count{color:var(--muted);font-size:.9em;margin:.4em 0 .2em}
 .clade-sub{margin:.3em 0 .5em}
 @media (max-width:600px){.clade-lvl-2{margin-left:.6em}.clade-lvl-3{margin-left:1.2em}.clade-lvl-4{margin-left:1.8em}.clade-lvl-5{margin-left:2.4em}}
-/* 中转页（科／亚科／属）局部检索框、介绍正文与无图提示 */
 .taxon-search{margin:1em 0 1.5em;padding:12px 14px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--accent-softer)}
 .taxon-search-label{display:block;font-size:.88em;color:var(--muted);margin:0 0 .45em}
 .taxon-search-input{width:100%;padding:10px 13px;font:inherit;font-size:.95rem;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--card);color:var(--ink);box-shadow:var(--shadow-sm)}
@@ -775,7 +707,6 @@ body.ai-byok-open{overflow:hidden}
 .taxon-intro p{line-height:1.85;margin:.75em 0;text-align:left}
 .taxon-intro .taxon-src{font-size:.85em;color:var(--muted);margin-top:1em;text-align:left}
 .taxon-intro .taxon-src a{color:var(--accent-strong)}
-/* 研究记述：人工整理、按页面 URL 注入（_includes/taxon-literature.html） */
 .taxon-literature{margin:2em 0 .8em;border-top:1px solid var(--line);padding-top:1.1em}
 .taxon-literature [hidden]{display:none!important}
 .taxon-literature-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.7em 1.2em;flex-wrap:wrap;margin:0 0 .65em}
@@ -803,15 +734,6 @@ body.ai-byok-open{overflow:hidden}
   .taxon-intro p{text-align:left}
 }
 
-
-
-
-
-
-
-
-
-/* ---------- 物种页：形态描述（据《中国动物志》改写） ---------- */
 .species-fauna{margin:2em 0 .6em;border-top:1px solid var(--line);padding-top:1.1em}
 .species-fauna h2{font-size:1.25em;margin:0 0 .7em}
 .species-fauna h3{font-size:1.05em;margin:1.2em 0 .35em}
@@ -824,7 +746,6 @@ body.ai-byok-open{overflow:hidden}
 .fauna-cite{color:var(--muted);font-size:.86em;margin-top:1.1em!important}
 .fk-dropped,.fk-omitted{font-size:.9em;color:var(--muted);line-height:1.75;margin:.6em .9em .2em}
 
-/* ---------- 物种页：量度（期刊三线表 booktabs 风格，浅暗色高对比） ---------- */
 .species-measurements{margin:2em 0 .6em;border-top:1px solid var(--line);padding-top:1.1em}
 .species-measurements h2{font-size:1.45em;margin:0 0 .7em}
 .species-measurements h3{font-size:1.18em;margin:1.2em 0 .35em}
@@ -838,7 +759,6 @@ body.ai-byok-open{overflow:hidden}
 .content .measure-table tbody tr:last-child th,.content .measure-table tbody tr:last-child td{border-bottom:none}
 .content .measure-table td,.content .measure-table thead th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 
-/* ---------- 形态检索表（据《中国动物志》重新整理） ---------- */
 .fauna-keys{margin:2em 0 .6em;border-top:1px solid var(--line);padding-top:1.1em}
 .fauna-keys h2{font-size:1.25em;margin:0 0 .6em}
 .fauna-keys .fauna-lead{margin:.2em 0 .8em}
@@ -868,21 +788,15 @@ body.ai-byok-open{overflow:hidden}
   .fk-meta{margin-left:0}
   .fk-dest{white-space:normal}
 }
-/* 白蚁基础知识页：页内目录与弱化说明段 */
 .content .basics-toc{background:var(--accent-softer);border:1px solid var(--line-soft);border-radius:10px;padding:14px 18px;margin:1.4em 0;font-size:.95em}
 .content .basics-toc li{margin:.25em 0}
 .content p.muted{color:var(--muted);font-size:.92em}
 
-
-/* 单语页「部分小节暂缺译文」提示条（_includes/translation-missing.html） */
 .content .lang-note{background:var(--accent-softer);border:1px solid var(--line-soft);border-left:3px solid var(--accent,#8a6d3b);border-radius:8px;padding:10px 14px;margin:0 0 1.4em;font-size:.93em;color:var(--muted)}
 .content .lang-note p{margin:.15em 0}
 .content .lang-note strong{color:inherit}
 
-/* ===== 移动端（≤720px）：导航可发现性、目录收起、触摸目标 ===== */
 @media (max-width:720px){
-  /* 顶部导航是横向长条（10 项 ≈740px）：只有链接那层横滑，右侧渐隐暗示还有内容；
-     搜索按钮不再被推到滚动容器末尾，而是固定可见 */
   .nav-links{
     overflow-x:auto;
     scrollbar-width:none;
@@ -893,15 +807,12 @@ body.ai-byok-open{overflow:hidden}
   .nav-link{padding:15px 12px;font-size:14px}
   .nav-search-btn{margin-left:8px;flex:0 0 auto}
 
-  /* 正文表格保持自然列宽，超出部分在 .table-wrap 内横滑（包裹层由 site.js 注入）；
-     还能继续滑时右侧渐隐，提示表格没结束 */
   .table-wrap > table{width:max-content;min-width:100%}
   .table-wrap.is-scrollable{
     -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 26px),transparent 100%);
     mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 26px),transparent 100%);
   }
 
-  /* 名录页目录：默认收起成一行标题，点标题展开（site.js 的 setupTocCollapse） */
   .toc-side.is-collapsed{margin-bottom:12px}
   .toc-side.is-collapsed > ul{display:none}
   .toc-heading.is-toggleable{display:flex;align-items:center;gap:8px;cursor:pointer;margin-bottom:8px;padding:2px 0}
@@ -913,7 +824,6 @@ body.ai-byok-open{overflow:hidden}
   .toc-row{min-height:36px;gap:4px}
   .toc-side{font-size:14px}
 
-  /* 触摸目标：向 40px 靠，别让 26~32px 的控件挨在一起（WCAG 2.5.8 AA 只要求 24px） */
   .theme-toggle{width:40px;height:40px}
   .lang-switch{padding:8px 12px}
   .nav-search-btn{padding:8px 12px}
@@ -921,8 +831,6 @@ body.ai-byok-open{overflow:hidden}
   .content summary{padding:6px 0}
 }
 
-/* ===== 移动端导航横滑提示：两端可点箭头（由 site.js 注入，纯增强，无 JS 时不影响） =====
-   .nav-inner 作为定位上下文；右箭头用 --nav-search-w 让开搜索按钮（JS 量宽后写入）。 */
 .nav-inner{position:relative}
 .nav-scroll{
   display:none;position:absolute;top:50%;transform:translateY(-50%);z-index:2;
@@ -956,7 +864,6 @@ body.ai-byok-open{overflow:hidden}
 .id-key-entry-link{display:inline-flex;align-items:center;gap:0.3rem;padding:0.32rem 0.72rem;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--accent-strong);text-decoration:none;font-weight:500}
 .id-key-entry-link:hover{border-color:var(--accent);background:var(--card);text-decoration:none}
 
-/* ===== 首页：物种形态描述覆盖率与待补滚轴 ===== */
 .morph-coverage{
   margin:-12px 0 36px;
   padding:18px 20px 16px;

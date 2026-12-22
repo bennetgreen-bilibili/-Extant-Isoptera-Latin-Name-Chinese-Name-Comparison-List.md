@@ -1,17 +1,1 @@
-{
-  "zh_name": "小贫土白蚁",
-  "note": "据 Filippo Silvestri (1912) 原文整理。",
-  "sources": [
-    {
-      "id": "S0927",
-      "citation": "Filippo Silvestri (1912). Termiti raccolte da L. Fea alla Guinea Portoghese e alle isole S. Thome, Annobon, Principe e Fernando Poo.",
-      "locator": "pp. 224–226 (Annali del Museo Civico di Storia Naturale di Genova, ser. 3, vol. 5), originally as Termes pauperans sp. n."
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁鉴别特征",
-      "text": "大兵蚁体蜜黄色，头红砖色至枣褐色、上颚黑色（或体乳黄赭色、头赭黄色）。头长约宽的 1⅓ 倍，近长方形，向前微窄；触角 16 节（第 4 节短于第 3 节）或 17 节（第 3 节短于第 4 节）。前胸背板前叶前缘中央微凹或不凹。体长约 6.5 mm，头宽 1.50–1.65 mm，上颚长 1.10–1.17 mm，后足胫节长 1.30 mm。本种近于 *O. transvaalensis*，但以兵蚁体型略小、头部向前略窄最为显著。"
-    }
-  ]
-}
+{"zh_name":"小贫土白蚁","note":"据 Filippo Silvestri (1912) 原文整理。","sources":[{"id":"S0927","citation":"Filippo Silvestri (1912). Termiti raccolte da L. Fea alla Guinea Portoghese e alle isole S. Thome, Annobon, Principe e Fernando Poo.","locator":"pp. 224–226 (Annali del Museo Civico di Storia Naturale di Genova, ser. 3, vol. 5), originally as Termes pauperans sp. n."}],"sections":[{"label":"兵蚁鉴别特征","text":"大兵蚁体蜜黄色，头红砖色至枣褐色、上颚黑色（或体乳黄赭色、头赭黄色）。头长约宽的 1⅓ 倍，近长方形，向前微窄；触角 16 节（第 4 节短于第 3 节）或 17 节（第 3 节短于第 4 节）。前胸背板前叶前缘中央微凹或不凹。体长约 6.5 mm，头宽 1.50–1.65 mm，上颚长 1.10–1.17 mm，后足胫节长 1.30 mm。本种近于 *O. transvaalensis*，但以兵蚁体型略小、头部向前略窄最为显著。"}]}

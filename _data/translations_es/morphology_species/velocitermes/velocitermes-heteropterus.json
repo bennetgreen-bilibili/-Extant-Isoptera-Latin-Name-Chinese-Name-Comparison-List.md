@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Caracteres diagnósticos",
-   "text": "Especie tipo de Velocitermes. Soldado dimórfico, mandíbulas vestigiales pero con puntas, apéndices alargados; obrero con buche grande, segmento mixto corto, P1 corto y recto; según Mathews (1977) y Fontes (1987a), los túbulos de Malpighi se insertan ligeramente antes del extremo del mesenterón, pero Roisin et al. (1996) no pudieron confirmarlo en el material tipo disponible; mandíbulas del obrero alargadas, dientes apicales tan largos como los 1.os marginales."
-  },
-  {
-   "label": "Soldado",
-   "text": "Dimórfico; mandíbulas vestigiales, con puntas; apéndices alargados."
-  },
-  {
-   "label": "Obrero",
-   "text": "Buche grande; segmento mixto corto; P1 corto y recto; túbulos de Malpighi insertados ligeramente antes del extremo del mesenterón (según Mathews 1977 y Fontes 1987a; no confirmado en el material tipo por Roisin et al. 1996); mandíbulas alargadas, dientes apicales tan largos como los 1.os marginales."
-  }
- ],
- "note": "Roisin et al. (1996) señalaron que la especie fue descrita originalmente por Silvestri (1901, 1903) y complementada por Mathews (1977) y Fontes (1987a); debido a las limitaciones del material tipo, la inserción de los túbulos de Malpighi no pudo confirmarse en el material examinado, por lo que se conserva el registro bibliográfico con esa salvedad."
-}
+{"sections":[{"label":"Caracteres diagnósticos","text":"Especie tipo de Velocitermes. Soldado dimórfico, mandíbulas vestigiales pero con puntas, apéndices alargados; obrero con buche grande, segmento mixto corto, P1 corto y recto; según Mathews (1977) y Fontes (1987a), los túbulos de Malpighi se insertan ligeramente antes del extremo del mesenterón, pero Roisin et al. (1996) no pudieron confirmarlo en el material tipo disponible; mandíbulas del obrero alargadas, dientes apicales tan largos como los 1.os marginales."},{"label":"Soldado","text":"Dimórfico; mandíbulas vestigiales, con puntas; apéndices alargados."},{"label":"Obrero","text":"Buche grande; segmento mixto corto; P1 corto y recto; túbulos de Malpighi insertados ligeramente antes del extremo del mesenterón (según Mathews 1977 y Fontes 1987a; no confirmado en el material tipo por Roisin et al. 1996); mandíbulas alargadas, dientes apicales tan largos como los 1.os marginales."}],"note":"Roisin et al. (1996) señalaron que la especie fue descrita originalmente por Silvestri (1901, 1903) y complementada por Mathews (1977) y Fontes (1987a); debido a las limitaciones del material tipo, la inserción de los túbulos de Malpighi no pudo confirmarse en el material examinado, por lo que se conserva el registro bibliográfico con esa salvedad."}

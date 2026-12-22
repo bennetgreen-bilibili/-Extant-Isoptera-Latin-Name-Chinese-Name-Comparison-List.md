@@ -1,17 +1,1 @@
-{
-  "zh_name": "弗吉尼亚散白蚁",
-  "note": "据 Lim & Forschler (2012) 新种鉴别特征整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0894",
-      "citation": "Lim S. Y. & Forschler B. T. 2012. A new species of Reticulitermes Holmgren, 1913 (Isoptera: Rhinotermitidae) from the southeastern United States. Insecta Mundi 0252: 1–4.",
-      "locator": "pp. 1–2, Diagnosis"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征",
-      "text": "兵蚁：头囊长至少较 R. nelsonae（均值 1.41 mm）长 0.2 mm，宽至少宽 0.1 mm。有翅成虫：体深褐色；连翅体长与前翅长均值比典型为 1.32–1.37（大于 R. nelsonae 的 1.27–1.31）。"
-    }
-  ]
-}
+{"zh_name":"弗吉尼亚散白蚁","note":"据 Lim & Forschler (2012) 新种鉴别特征整理，原文英文。","sources":[{"id":"S0894","citation":"Lim S. Y. & Forschler B. T. 2012. A new species of Reticulitermes Holmgren, 1913 (Isoptera: Rhinotermitidae) from the southeastern United States. Insecta Mundi 0252: 1–4.","locator":"pp. 1–2, Diagnosis"}],"sections":[{"label":"鉴别特征","text":"兵蚁：头囊长至少较 R. nelsonae（均值 1.41 mm）长 0.2 mm，宽至少宽 0.1 mm。有翅成虫：体深褐色；连翅体长与前翅长均值比典型为 1.32–1.37（大于 R. nelsonae 的 1.27–1.31）。"}]}

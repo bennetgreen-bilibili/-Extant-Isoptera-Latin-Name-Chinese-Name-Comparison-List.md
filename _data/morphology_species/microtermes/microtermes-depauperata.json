@@ -1,17 +1,1 @@
-{
-  "zh_name": "矮小小白蚁",
-  "note": "据 Filippo Silvestri (1914) 原文整理。",
-  "sources": [
-    {
-      "id": "S0534",
-      "citation": "Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.",
-      "locator": "Boll. Lab. Zool. gen. agr. Portici 9 (1914), Fig. X (Cameroon: Victoria)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "兵蚁（原描述作 Microtermes subhyalinus var. depauperata nov.）：体麦秆黄色，头淡赭白色。头背面具许多极短与较短刚毛。触角 12 节，第 2 节较第 3 节长约 1/2，第 4 节与第 3 节近等长。模式产地：喀麦隆维多利亚。与指名种的区别在于头略窄，触角为 12 节（指名种 13 节）。测量（部分 OCR 模糊）：体长 3 mm，头宽 0.61 mm，触角长 0.82 mm，后足胫节长 0.45 mm。"
-    }
-  ]
-}
+{"zh_name":"矮小小白蚁","note":"据 Filippo Silvestri (1914) 原文整理。","sources":[{"id":"S0534","citation":"Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.","locator":"Boll. Lab. Zool. gen. agr. Portici 9 (1914), Fig. X (Cameroon: Victoria)"}],"sections":[{"label":"兵蚁","text":"兵蚁（原描述作 Microtermes subhyalinus var. depauperata nov.）：体麦秆黄色，头淡赭白色。头背面具许多极短与较短刚毛。触角 12 节，第 2 节较第 3 节长约 1/2，第 4 节与第 3 节近等长。模式产地：喀麦隆维多利亚。与指名种的区别在于头略窄，触角为 12 节（指名种 13 节）。测量（部分 OCR 模糊）：体长 3 mm，头宽 0.61 mm，触角长 0.82 mm，后足胫节长 0.45 mm。"}]}

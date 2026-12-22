@@ -1,17 +1,1 @@
-{
-  "zh_name": "青色象白蚁",
-  "note": "据 Nathan Banks (1919) 原文整理。",
-  "sources": [
-    {
-      "id": "S0920",
-      "citation": "Nathan Banks (1919). Antillean Isoptera.",
-      "locator": "Nasutitermes lividus (Burmeister), imago comparison (Haiti & Cuba)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "整体小于里珀特象白蚁（N. rippertii），体色相近，但前胸背板不显著浅于头部，头部色泽不如其深；单眼比例大得多、接近复眼、斜置且拉长；上唇先端圆钝；前胸背板前缘比例较窄；翅鳞短，翅膜无明显毛被；头部遍布较密的长毛。"
-    }
-  ]
-}
+{"zh_name":"青色象白蚁","note":"据 Nathan Banks (1919) 原文整理。","sources":[{"id":"S0920","citation":"Nathan Banks (1919). Antillean Isoptera.","locator":"Nasutitermes lividus (Burmeister), imago comparison (Haiti & Cuba)"}],"sections":[{"label":"有翅成虫","text":"整体小于里珀特象白蚁（N. rippertii），体色相近，但前胸背板不显著浅于头部，头部色泽不如其深；单眼比例大得多、接近复眼、斜置且拉长；上唇先端圆钝；前胸背板前缘比例较窄；翅鳞短，翅膜无明显毛被；头部遍布较密的长毛。"}]}

@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Caracteres diagnósticos",
-   "text": "Soldado dimórfico, soldados mayores raros; puntas mandibulares raras; obrero con antenas de 14 o 15 segmentos, placa molar con 4-5 crestas distales a la muesca basal y 6-8 en total; el resto de los caracteres del obrero, del tubo digestivo y de la válvula entérica similar a P. brooksi."
-  },
-  {
-   "label": "Soldado",
-   "text": "Dimórfico; soldados mayores raros; puntas mandibulares raras; cápsula cefálica constreñida detrás de las antenas."
-  },
-  {
-   "label": "Obrero",
-   "text": "Antenas de 14 o 15 segmentos; placa molar con 4-5 crestas distales a la muesca basal, 6-8 en total; el resto de los caracteres similar a P. brooksi."
-  }
- ],
- "note": "Roisin et al. (1996) registraron soldados dimórficos con soldados mayores raros y puntas mandibulares ocasionales; los obreros coinciden estrechamente con P. brooksi."
-}
+{"sections":[{"label":"Caracteres diagnósticos","text":"Soldado dimórfico, soldados mayores raros; puntas mandibulares raras; obrero con antenas de 14 o 15 segmentos, placa molar con 4-5 crestas distales a la muesca basal y 6-8 en total; el resto de los caracteres del obrero, del tubo digestivo y de la válvula entérica similar a P. brooksi."},{"label":"Soldado","text":"Dimórfico; soldados mayores raros; puntas mandibulares raras; cápsula cefálica constreñida detrás de las antenas."},{"label":"Obrero","text":"Antenas de 14 o 15 segmentos; placa molar con 4-5 crestas distales a la muesca basal, 6-8 en total; el resto de los caracteres similar a P. brooksi."}],"note":"Roisin et al. (1996) registraron soldados dimórficos con soldados mayores raros y puntas mandibulares ocasionales; los obreros coinciden estrechamente con P. brooksi."}

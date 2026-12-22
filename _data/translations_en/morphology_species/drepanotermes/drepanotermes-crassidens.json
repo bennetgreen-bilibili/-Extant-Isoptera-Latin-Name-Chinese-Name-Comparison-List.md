@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Diagnostic characters",
-   "text": "Soldier large, head large and massive, dark reddish brown; mandibles short and stout, much shorter than the head, teeth large and hatchet-shaped, forming an acute angle with the mandibular apex, left tooth larger than the right and closer to the base; antennae 17–19-segmented (mostly 17)."
-  },
-  {
-   "label": "Soldier",
-   "text": "Large. Head dark reddish brown, uniform; mandibles reddish brown to dark reddish brown, basal half often paler, teeth concolorous with the darkest part; postclypeus paler than the head, labrum pale yellow; antennae yellow to pale brown; thorax and abdomen pale brown. Head large and massive, usually slightly longer than wide, wedge-shaped, sides slightly rounded, posterior margin rounded; head capsule moderately pale to moderately dark, arched above; mentum pale (sometimes moderately ridged). Mandibles short and stout, moderately curved, much shorter than the head; teeth large and hatchet-shaped, forming an acute angle with the mandibular apex, left tooth larger than the right and closer to the base. Antennae 17–19-segmented, mostly 17, rather short."
-  },
-  {
-   "label": "Worker",
-   "text": "Head dark reddish brown, postclypeus generally similar or paler; antennae yellow; thoracic sclerites pale brown, abdominal sternites colourless; fontanelle distinct, eye spots and ocelli clear."
-  }
- ],
- "note": "Adapted from the English original of Watson & Perry (1981), not a verbatim translation; values in the original measurement tables are missing from the scanned text layer and were omitted. Alate unknown."
-}
+{"sections":[{"label":"Diagnostic characters","text":"Soldier large, head large and massive, dark reddish brown; mandibles short and stout, much shorter than the head, teeth large and hatchet-shaped, forming an acute angle with the mandibular apex, left tooth larger than the right and closer to the base; antennae 17–19-segmented (mostly 17)."},{"label":"Soldier","text":"Large. Head dark reddish brown, uniform; mandibles reddish brown to dark reddish brown, basal half often paler, teeth concolorous with the darkest part; postclypeus paler than the head, labrum pale yellow; antennae yellow to pale brown; thorax and abdomen pale brown. Head large and massive, usually slightly longer than wide, wedge-shaped, sides slightly rounded, posterior margin rounded; head capsule moderately pale to moderately dark, arched above; mentum pale (sometimes moderately ridged). Mandibles short and stout, moderately curved, much shorter than the head; teeth large and hatchet-shaped, forming an acute angle with the mandibular apex, left tooth larger than the right and closer to the base. Antennae 17–19-segmented, mostly 17, rather short."},{"label":"Worker","text":"Head dark reddish brown, postclypeus generally similar or paler; antennae yellow; thoracic sclerites pale brown, abdominal sternites colourless; fontanelle distinct, eye spots and ocelli clear."}],"note":"Adapted from the English original of Watson & Perry (1981), not a verbatim translation; values in the original measurement tables are missing from the scanned text layer and were omitted. Alate unknown."}

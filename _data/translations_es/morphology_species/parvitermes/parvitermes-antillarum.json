@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Caracteres diagnósticos",
-   "text": "Originalmente situada en Velocitermes y transferida a Parvitermes por Roisin et al. (1996). Soldado dimórfico, soldados mayores comunes; antenas de 12 o 13 segmentos en soldados menores y de 14 o 15 segmentos en soldados mayores; obrero con antenas de 14 o 15 segmentos; cuerpo oscuro, similar a P. toussainti."
-  },
-  {
-   "label": "Soldado",
-   "text": "Dimórfico; antenas de 12 o 13 segmentos en soldados menores y de 14 o 15 segmentos en soldados mayores; cápsula cefálica variablemente constreñida detrás de las antenas; puntas mandibulares generalmente presentes; soldados mayores comunes."
-  },
-  {
-   "label": "Obrero",
-   "text": "Antenas de 14 o 15 segmentos; placa molar con 4-5 crestas distales a la muesca basal, 6-8 en total; el resto de los caracteres del obrero similar a P. brooksi."
-  }
- ],
- "note": "Roisin et al. (1996) transfirieron Velocitermes antillarum a Parvitermes con base en la morfología del obrero y señalaron que su pigmentación oscura se parece a la de P. toussainti."
-}
+{"sections":[{"label":"Caracteres diagnósticos","text":"Originalmente situada en Velocitermes y transferida a Parvitermes por Roisin et al. (1996). Soldado dimórfico, soldados mayores comunes; antenas de 12 o 13 segmentos en soldados menores y de 14 o 15 segmentos en soldados mayores; obrero con antenas de 14 o 15 segmentos; cuerpo oscuro, similar a P. toussainti."},{"label":"Soldado","text":"Dimórfico; antenas de 12 o 13 segmentos en soldados menores y de 14 o 15 segmentos en soldados mayores; cápsula cefálica variablemente constreñida detrás de las antenas; puntas mandibulares generalmente presentes; soldados mayores comunes."},{"label":"Obrero","text":"Antenas de 14 o 15 segmentos; placa molar con 4-5 crestas distales a la muesca basal, 6-8 en total; el resto de los caracteres del obrero similar a P. brooksi."}],"note":"Roisin et al. (1996) transfirieron Velocitermes antillarum a Parvitermes con base en la morfología del obrero y señalaron que su pigmentación oscura se parece a la de P. toussainti."}

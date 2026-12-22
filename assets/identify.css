@@ -1,4 +1,3 @@
-/* ===== 标本鉴定检索器 v2 · 博物学图鉴风格 · assets/identify.css ===== */
 .id-page-title {
   margin: 0 0 1.1rem;
   font-family: var(--font-serif);
@@ -23,7 +22,6 @@
   font-size: 0.92rem;
 }
 
-/* 顶部单行上下文栏 */
 .id-bar {
   position: relative;
   display: flex;
@@ -46,7 +44,6 @@
   gap: 0.5rem;
 }
 
-/* 触发浮层的胶囊按钮 */
 .id-trigger {
   position: relative;
   display: inline-flex;
@@ -79,7 +76,6 @@
   color: var(--muted);
 }
 
-/* 品级分段开关 */
 .id-seg {
   display: inline-flex;
   padding: 0.18rem;
@@ -109,7 +105,6 @@
   cursor: not-allowed;
 }
 
-/* 轻量文字/边框动作按钮 */
 .id-ghost-btn {
   border: 0;
   background: transparent;
@@ -155,7 +150,6 @@
   color: var(--accent-on-fill);
 }
 
-/* 浮层 Popover（分类树 / 采集地 / 容错） */
 .id-pop-wrap {
   position: relative;
 }
@@ -183,7 +177,6 @@
   margin: 0 0 0.5rem;
 }
 
-/* 分类树浮层 */
 .id-tree-list {
   list-style: none;
   margin: 0;
@@ -236,7 +229,6 @@
   white-space: nowrap;
 }
 
-/* 采集地浮层 */
 .id-geo-section {
   margin-bottom: 0.75rem;
 }
@@ -271,7 +263,6 @@
   background: var(--paper-alt);
 }
 
-/* 已选条件胶囊条 */
 .id-active-bar {
   display: flex;
   flex-wrap: wrap;
@@ -306,7 +297,6 @@
   color: var(--danger-ink);
 }
 
-/* 主双栏容器：无重框纸面层次 */
 .id-split {
   display: grid;
   grid-template-columns: minmax(290px, 380px) minmax(0, 1fr);
@@ -323,7 +313,6 @@
   }
 }
 
-/* 左侧：暖纸底性状检视面板 */
 .id-sidebar {
   background: var(--paper-alt);
   border-right: 1px solid var(--line);
@@ -339,7 +328,6 @@
   }
 }
 
-/* 推荐下一步聚焦区 */
 .id-recommend {
   background: var(--card);
   border: 1px solid var(--line);
@@ -361,7 +349,6 @@
   color: var(--accent);
 }
 
-/* 解剖部位手风琴 */
 .id-accordion {
   display: flex;
   flex-direction: column;
@@ -418,7 +405,6 @@
   gap: 0.75rem;
 }
 
-/* 单个性状项（极简无重框） */
 .id-trait {
   display: flex;
   flex-direction: column;
@@ -446,7 +432,6 @@
   line-height: 1.4;
 }
 
-/* 流式胶囊选项 */
 .id-opts {
   display: flex;
   flex-wrap: wrap;
@@ -506,7 +491,6 @@
   color: var(--muted);
 }
 
-/* 底部已收敛抽屉 */
 .id-muted-drawer {
   border-top: 1px dashed var(--line);
   padding-top: 0.55rem;
@@ -533,7 +517,6 @@
   opacity: 0.72;
 }
 
-/* 右侧：纯净候选区 */
 .id-main {
   padding: 1rem 1.2rem;
   display: flex;
@@ -565,7 +548,6 @@
   color: var(--muted);
 }
 
-/* 标本目录列表（候选 > 8 时紧凑；≤ 8 时自动展开摘要） */
 .id-list {
   display: flex;
   flex-direction: column;
@@ -634,7 +616,6 @@
   cursor: pointer;
 }
 
-/* 极简语义微点诊断行（替代花哨徽章） */
 .id-diag-line {
   display: flex;
   flex-wrap: wrap;
@@ -708,7 +689,6 @@
   color: var(--danger-ink);
 }
 
-/* 并排 Diff 视图 */
 .id-diff-box {
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -752,7 +732,6 @@
   background: var(--earth-soft);
 }
 
-/* 原地 L3 种级下钻视图 */
 .id-breadcrumb {
   display: flex;
   align-items: center;

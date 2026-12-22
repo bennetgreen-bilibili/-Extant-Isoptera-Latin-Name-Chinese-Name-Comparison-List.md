@@ -1,6 +1,4 @@
 {%- include lang-path.html -%}
-{%- comment -%} 数据分片：_data/fauna_species/<属>/<slug>.json，值是条目本身；
-     键＝page.genus_id（属 id）＋ 页面 URL 最后一段（slug）。 {%- endcomment -%}
 {%- assign _slug = path_no_lang | split: '/' | last -%}
 {%- assign _gid = page.genus_id | default: page.latin | split: ' ' | first | downcase -%}
 {%- assign fauna_zh = site.data.fauna_species[_gid][_slug] -%}

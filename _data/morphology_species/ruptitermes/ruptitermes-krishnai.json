@@ -1,17 +1,1 @@
-{
-  "zh_name": "克里希纳腹爆白蚁",
-  "note": "据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8688272）原描述整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0897",
-      "citation": "Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.",
-      "locator": "GBIF 8688272"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁",
-      "text": "头囊圆，浅褐色，前部较浅，疏生刚毛并具多数前倾短毛；后唇基中度隆起，每叶中央具 1 根长刚毛；囟小而圆，界限模糊，位于凹陷中，周绕数个不规则同心环；额斑椭圆形、明显浅色；退化单眼显著。左上颚切口约 60°。"
-    }
-  ]
-}
+{"zh_name":"克里希纳腹爆白蚁","note":"据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8688272）原描述整理，原文英文。","sources":[{"id":"S0897","citation":"Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.","locator":"GBIF 8688272"}],"sections":[{"label":"工蚁","text":"头囊圆，浅褐色，前部较浅，疏生刚毛并具多数前倾短毛；后唇基中度隆起，每叶中央具 1 根长刚毛；囟小而圆，界限模糊，位于凹陷中，周绕数个不规则同心环；额斑椭圆形、明显浅色；退化单眼显著。左上颚切口约 60°。"}]}

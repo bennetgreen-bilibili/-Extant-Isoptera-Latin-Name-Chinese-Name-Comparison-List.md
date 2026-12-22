@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Caracteres diagnósticos",
-   "text": "El género es actualmente monotípico. Membranas alares del alado transparentes, con sombreado marrón claro principalmente en el área basal y a lo largo del margen costal; media esclerotizada pero menos que la costa y el radio; cubitus no esclerotizado; arolios muy pequeños. Soldados de dos clases, de cabeza corta (longitud cefálica menor que 2.6 mm) y de cabeza larga (más de 2.7 mm); sin tubérculos basales en el lado externo de las mandíbulas; fémures hinchados."
-  },
-  {
-   "label": "Alado",
-   "text": "Membranas alares transparentes, con sombreado marrón claro principalmente en el área basal y a lo largo del margen costal; venación alar como en la Fig. 4b; media esclerotizada pero menos que la costa y el radio; cubitus no esclerotizado; arolios muy pequeños."
-  },
-  {
-   "label": "Soldado",
-   "text": "Soldados de dos clases, de cabeza corta (longitud cefálica menor que 2.6 mm) y de cabeza larga (más de 2.7 mm); sin tubérculos basales en el lado externo de las mandíbulas; fémures hinchados."
-  }
- ],
- "note": "Género Longicaputermes Ghesini, Marini & Simon, 2014; especie tipo Kalotermes sinaicus Kemner, 1932; actualmente monotípico. El nombre deriva del latín longus (largo) y caput (cabeza), con el sufijo termes de uso común en la nomenclatura de termites, aludiendo a la cabeza peculiarmente larga de los soldados de cabeza larga. Se describen alados y soldados; obreros y ninfas no fueron descritos."
-}
+{"sections":[{"label":"Caracteres diagnósticos","text":"El género es actualmente monotípico. Membranas alares del alado transparentes, con sombreado marrón claro principalmente en el área basal y a lo largo del margen costal; media esclerotizada pero menos que la costa y el radio; cubitus no esclerotizado; arolios muy pequeños. Soldados de dos clases, de cabeza corta (longitud cefálica menor que 2.6 mm) y de cabeza larga (más de 2.7 mm); sin tubérculos basales en el lado externo de las mandíbulas; fémures hinchados."},{"label":"Alado","text":"Membranas alares transparentes, con sombreado marrón claro principalmente en el área basal y a lo largo del margen costal; venación alar como en la Fig. 4b; media esclerotizada pero menos que la costa y el radio; cubitus no esclerotizado; arolios muy pequeños."},{"label":"Soldado","text":"Soldados de dos clases, de cabeza corta (longitud cefálica menor que 2.6 mm) y de cabeza larga (más de 2.7 mm); sin tubérculos basales en el lado externo de las mandíbulas; fémures hinchados."}],"note":"Género Longicaputermes Ghesini, Marini & Simon, 2014; especie tipo Kalotermes sinaicus Kemner, 1932; actualmente monotípico. El nombre deriva del latín longus (largo) y caput (cabeza), con el sufijo termes de uso común en la nomenclatura de termites, aludiendo a la cabeza peculiarmente larga de los soldados de cabeza larga. Se describen alados y soldados; obreros y ninfas no fueron descritos."}

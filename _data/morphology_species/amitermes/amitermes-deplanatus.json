@@ -1,17 +1,1 @@
-{
- "zh_name": "变平弓白蚁",
- "sections": [
-  {
-   "label": "兵蚁",
-   "text": "小至中型。头浅橙黄，具相当明显的较浅前中区；触角较头浅，上唇白色，上颚铁锈色。头略长于宽，两侧几乎直，前 1/3 微缢；触角着生处后最宽，其后向前明显收窄；后缘均匀凸或微波状；侧面观头顶突出，但不及 A. capito 明显。头疏生数根很长毛。上颚很长而细，与头等长，基部 2/3 直、端部 1/3 微内弯；基部 1/3 的齿退化为较长扁平基、仅微突出于缘。上唇侧圆，端锥形、尖清晰。下颚须异常长，约为上颚长 2/3。触角 15 节，第 3 节最小。"
-  }
- ],
- "note": "据 Gay (1968) 英文原文改写，非逐字翻译；原文量度表在扫描文本层中不全，未录数值。有翅成虫未知。",
- "sources": [
-  {
-   "id": "S0279",
-   "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
-   "locator": "印刷 p. 418 起（Soldier 节）"
-  }
- ]
-}
+{"zh_name":"变平弓白蚁","sections":[{"label":"兵蚁","text":"小至中型。头浅橙黄，具相当明显的较浅前中区；触角较头浅，上唇白色，上颚铁锈色。头略长于宽，两侧几乎直，前 1/3 微缢；触角着生处后最宽，其后向前明显收窄；后缘均匀凸或微波状；侧面观头顶突出，但不及 A. capito 明显。头疏生数根很长毛。上颚很长而细，与头等长，基部 2/3 直、端部 1/3 微内弯；基部 1/3 的齿退化为较长扁平基、仅微突出于缘。上唇侧圆，端锥形、尖清晰。下颚须异常长，约为上颚长 2/3。触角 15 节，第 3 节最小。"}],"note":"据 Gay (1968) 英文原文改写，非逐字翻译；原文量度表在扫描文本层中不全，未录数值。有翅成虫未知。","sources":[{"id":"S0279","citation":"Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405","locator":"印刷 p. 418 起（Soldier 节）"}]}

@@ -1,10 +1,5 @@
 name: Crawl species photos
 
-# 线上循环爬取：每天定时 + 手动触发。
-# 每一轮由 --round-budget 限时，_data/species_photos/ 本身就是断点缓存，
-# 没抓完的物种下一次运行接着抓，不需要从头开始。
-# 照片许可白名单见 _tools/图片授权与署名说明.md（CC0 / CC BY / CC BY-SA / 公有领域）。
-
 on:
   workflow_dispatch:
     inputs:
@@ -26,7 +21,6 @@ on:
         type: boolean
         default: false
   schedule:
-    # 每天 03:17 UTC（北京时间 11:17）自动补抓一轮
     - cron: "17 3 * * *"
 
 permissions:
@@ -98,7 +92,7 @@ jobs:
           done
 
       - name: Trigger the Pages build
-        # GITHUB_TOKEN 推送不会触发其它工作流，所以这里显式派发 pages.yml
+        # GITHUB_TOKEN pushes do not trigger other workflows, so dispatch explicitly.
         if: steps.commit.outputs.changed == 'true'
         continue-on-error: true
         env:

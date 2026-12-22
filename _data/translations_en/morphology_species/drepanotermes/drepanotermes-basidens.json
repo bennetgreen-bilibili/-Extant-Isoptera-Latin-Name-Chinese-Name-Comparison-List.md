@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Diagnostic characters",
-   "text": "Soldier small; head uniformly reddish brown to dark reddish brown; mandibles slender and clearly longer than the head, teeth situated at about 2/3 from the base, left tooth usually larger and trapezoidal, right tooth usually narrowly pointed or reduced; antennae 16–19-segmented (mostly 17). Darker than D. diversicolor, with pale brown abdominal tergites and more reduced mandibular teeth; differs from dark forms of D. calabyi in the symmetrical mandibular blades and only moderately ridged mentum."
-  },
-  {
-   "label": "Soldier",
-   "text": "Small. Head reddish brown to dark reddish brown, uniform; postclypeus very pale yellow, labrum almost transparent, antennae pale brown to brown; pronotum pale brown. Head longer than wide, wedge-shaped to parallel-sided, posterior angles sometimes swollen, sides slightly convex, posterior margin usually rounded; head capsule pale to moderately dark, mentum with a moderate ridge. Mandibles slender, clearly longer than the head; teeth at about 2/3 from the base, mostly pointed, wedge-shaped or narrowly trapezoidal, apex often curved forward; left tooth usually larger and trapezoidal, right tooth usually narrowly pointed or very short. Antennae 16–19-segmented, mostly 17, more than twice as long as the head."
-  },
-  {
-   "label": "Worker",
-   "text": "Head dark reddish brown to very dark brown, postclypeus paler; fontanelle very distinct, dorsal ecdysial line visible as far as the first abdominal tergite; antennae pale brown; thorax and abdomen very pale brown, pronotum darkest; eye spots clear, ocelli mostly clear."
-  }
- ],
- "note": "Adapted from the English original of Watson & Perry (1981), not a verbatim translation; values in the original measurement tables are missing from the scanned text layer and were omitted. Alate unknown."
-}
+{"sections":[{"label":"Diagnostic characters","text":"Soldier small; head uniformly reddish brown to dark reddish brown; mandibles slender and clearly longer than the head, teeth situated at about 2/3 from the base, left tooth usually larger and trapezoidal, right tooth usually narrowly pointed or reduced; antennae 16–19-segmented (mostly 17). Darker than D. diversicolor, with pale brown abdominal tergites and more reduced mandibular teeth; differs from dark forms of D. calabyi in the symmetrical mandibular blades and only moderately ridged mentum."},{"label":"Soldier","text":"Small. Head reddish brown to dark reddish brown, uniform; postclypeus very pale yellow, labrum almost transparent, antennae pale brown to brown; pronotum pale brown. Head longer than wide, wedge-shaped to parallel-sided, posterior angles sometimes swollen, sides slightly convex, posterior margin usually rounded; head capsule pale to moderately dark, mentum with a moderate ridge. Mandibles slender, clearly longer than the head; teeth at about 2/3 from the base, mostly pointed, wedge-shaped or narrowly trapezoidal, apex often curved forward; left tooth usually larger and trapezoidal, right tooth usually narrowly pointed or very short. Antennae 16–19-segmented, mostly 17, more than twice as long as the head."},{"label":"Worker","text":"Head dark reddish brown to very dark brown, postclypeus paler; fontanelle very distinct, dorsal ecdysial line visible as far as the first abdominal tergite; antennae pale brown; thorax and abdomen very pale brown, pronotum darkest; eye spots clear, ocelli mostly clear."}],"note":"Adapted from the English original of Watson & Perry (1981), not a verbatim translation; values in the original measurement tables are missing from the scanned text layer and were omitted. Alate unknown."}

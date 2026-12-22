@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Diagnostic characters",
-   "text": "Soldier head, antennae and pronotum uniformly coloured dark reddish brown to almost black; mandibles slender, strongly curved and about as long as the head, left tooth trapezoidal, right tooth narrowly wedge-shaped with a very sharp apical angle. Differs from D. corax in the paler and smaller head and the narrower, sharper teeth, and from D. perniger in the darker thorax and abdomen."
-  },
-  {
-   "label": "Soldier",
-   "text": "Small to medium-sized. Head, antennae and pronotum dark reddish brown to almost black, uniform; postclypeus pale yellow, labrum almost transparent; meso- and metathorax and abdominal tergites brown to pale brown. Head longer than wide, sides slightly rounded, slightly narrowed anteriorly, posterior margin rounded; head capsule pale to moderately pale, mentum pale. Mandibles slender, strongly curved, about as long as the head, teeth rather close to the base; left tooth trapezoidal, longer than wide, anterior margin longest, cutting edge straight or slightly concave; right tooth narrowly wedge-shaped with a very sharp apical angle, teeth forming an acute angle with the mandibular apex. Antennae 16 or 17 segments, more than twice as long as the head; pronotum about as wide as the head."
-  },
-  {
-   "label": "Worker",
-   "text": "Head dark reddish brown; antennae and postclypeus similar; thoracic and abdominal sclerites brown. Fontanelle distinct, eye spots and ocelli clear, dorsal ecdysial line strongly visible on head, thorax and first 2 abdominal tergites."
-  }
- ],
- "note": "Adapted from the English original of Watson & Perry (1981), not a verbatim translation; values in the original measurement tables are missing from the scanned text layer and were omitted. Alate unknown."
-}
+{"sections":[{"label":"Diagnostic characters","text":"Soldier head, antennae and pronotum uniformly coloured dark reddish brown to almost black; mandibles slender, strongly curved and about as long as the head, left tooth trapezoidal, right tooth narrowly wedge-shaped with a very sharp apical angle. Differs from D. corax in the paler and smaller head and the narrower, sharper teeth, and from D. perniger in the darker thorax and abdomen."},{"label":"Soldier","text":"Small to medium-sized. Head, antennae and pronotum dark reddish brown to almost black, uniform; postclypeus pale yellow, labrum almost transparent; meso- and metathorax and abdominal tergites brown to pale brown. Head longer than wide, sides slightly rounded, slightly narrowed anteriorly, posterior margin rounded; head capsule pale to moderately pale, mentum pale. Mandibles slender, strongly curved, about as long as the head, teeth rather close to the base; left tooth trapezoidal, longer than wide, anterior margin longest, cutting edge straight or slightly concave; right tooth narrowly wedge-shaped with a very sharp apical angle, teeth forming an acute angle with the mandibular apex. Antennae 16 or 17 segments, more than twice as long as the head; pronotum about as wide as the head."},{"label":"Worker","text":"Head dark reddish brown; antennae and postclypeus similar; thoracic and abdominal sclerites brown. Fontanelle distinct, eye spots and ocelli clear, dorsal ecdysial line strongly visible on head, thorax and first 2 abdominal tergites."}],"note":"Adapted from the English original of Watson & Perry (1981), not a verbatim translation; values in the original measurement tables are missing from the scanned text layer and were omitted. Alate unknown."}

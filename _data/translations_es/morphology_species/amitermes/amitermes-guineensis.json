@@ -1,13 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Caracteres diagnósticos",
-   "text": "Soldado con antenas de 14 artejos; mandíbulas fuertemente curvadas en el extremo apical, con 1 diente en el margen interno, de puntas horizontales; cabeza casi rectangular en vista dorsal. Entre las 4 especies de Amitermes comparadas en Togo, esta especie tiene la mayor longitud de cabeza (1.225 ± 0.031 mm) y de mandíbula izquierda (0.722 ± 0.058 mm)."
-  },
-  {
-   "label": "Soldado",
-   "text": "Cabeza casi rectangular en vista dorsal; antenas de 14 artejos; mandíbulas fuertemente curvadas en el extremo apical, con 1 diente en el margen interno, de puntas horizontales. Medidas (mm): longitud de la cabeza 1.17–1.27 (1.225 ± 0.031), anchura de la cabeza 0.677–0.979 (0.871 ± 0.008), longitud de la mandíbula izquierda 0.611–0.795 (0.722 ± 0.058), anchura del pronoto 0.139–0.287, anchura de la gula 0.139–0.287 (0.213 ± 0.041), longitud de la tibia posterior 0.503–0.519 (0.509 ± 0.005)."
-  }
- ],
- "note": "Basado en la descripción y las medidas del soldado de especímenes de Togo de Effowe et al. 2022 (Tabla 9); los alados y obreros no se describen en la fuente. La tabla 1 de la fuente escribe el nombre A. guinensis; en la tabla 9 la media de la anchura del pronoto se da como 0.438 ± 0.013 mm, fuera del intervalo indicado 0.139–0.287 mm, lo que parece un error tipográfico o de medición; aquí solo se utiliza el intervalo."
-}
+{"sections":[{"label":"Caracteres diagnósticos","text":"Soldado con antenas de 14 artejos; mandíbulas fuertemente curvadas en el extremo apical, con 1 diente en el margen interno, de puntas horizontales; cabeza casi rectangular en vista dorsal. Entre las 4 especies de Amitermes comparadas en Togo, esta especie tiene la mayor longitud de cabeza (1.225 ± 0.031 mm) y de mandíbula izquierda (0.722 ± 0.058 mm)."},{"label":"Soldado","text":"Cabeza casi rectangular en vista dorsal; antenas de 14 artejos; mandíbulas fuertemente curvadas en el extremo apical, con 1 diente en el margen interno, de puntas horizontales. Medidas (mm): longitud de la cabeza 1.17–1.27 (1.225 ± 0.031), anchura de la cabeza 0.677–0.979 (0.871 ± 0.008), longitud de la mandíbula izquierda 0.611–0.795 (0.722 ± 0.058), anchura del pronoto 0.139–0.287, anchura de la gula 0.139–0.287 (0.213 ± 0.041), longitud de la tibia posterior 0.503–0.519 (0.509 ± 0.005)."}],"note":"Basado en la descripción y las medidas del soldado de especímenes de Togo de Effowe et al. 2022 (Tabla 9); los alados y obreros no se describen en la fuente. La tabla 1 de la fuente escribe el nombre A. guinensis; en la tabla 9 la media de la anchura del pronoto se da como 0.438 ± 0.013 mm, fuera del intervalo indicado 0.139–0.287 mm, lo que parece un error tipográfico o de medición; aquí solo se utiliza el intervalo."}

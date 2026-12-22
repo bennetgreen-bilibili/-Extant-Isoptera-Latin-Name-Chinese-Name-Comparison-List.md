@@ -1,17 +1,1 @@
-{
-  "zh_name": "含糊锯白蚁",
-  "note": "据 G. D. Haviland (1898) 原文整理。",
-  "sources": [
-    {
-      "id": "S0564",
-      "citation": "G. D. Haviland (1898). Observations on termites; with descriptions of new species.",
-      "locator": "pp. 402–403 (as Termes dubius n. sp., replaced by Termes duplex Desneux, 1904; Borneo, Type No. 577)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "兵蚁（据被替代原名 Termes dubius Haviland, 1898 原描述）：体长 4.5 mm。头赭黄色，长 1.4 mm，宽 1 mm。触角 13 节，第 2 节长于第 3 节。上唇达上颚长的 1/5。上颚长 1.1 mm，细长，全长弯曲，切缘具细锯齿。后颏长，端半部略宽。前胸背板马鞍形，很短。后足达腹部末端。腹部乳突极微小。有翅成虫雄虫长 5.5 mm，翅长 7 mm、宽 2 mm，触角 14 节。"
-    }
-  ]
-}
+{"zh_name":"含糊锯白蚁","note":"据 G. D. Haviland (1898) 原文整理。","sources":[{"id":"S0564","citation":"G. D. Haviland (1898). Observations on termites; with descriptions of new species.","locator":"pp. 402–403 (as Termes dubius n. sp., replaced by Termes duplex Desneux, 1904; Borneo, Type No. 577)"}],"sections":[{"label":"兵蚁","text":"兵蚁（据被替代原名 Termes dubius Haviland, 1898 原描述）：体长 4.5 mm。头赭黄色，长 1.4 mm，宽 1 mm。触角 13 节，第 2 节长于第 3 节。上唇达上颚长的 1/5。上颚长 1.1 mm，细长，全长弯曲，切缘具细锯齿。后颏长，端半部略宽。前胸背板马鞍形，很短。后足达腹部末端。腹部乳突极微小。有翅成虫雄虫长 5.5 mm，翅长 7 mm、宽 2 mm，触角 14 节。"}]}

@@ -1,17 +1,1 @@
-{
-  "zh_name": "文达肠刺白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 8483205）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0905",
-      "citation": "Scheffrahn R. H. 2013. Compositermes vindai (Isoptera: Termitidae: Apicotermitinae). Zootaxa.",
-      "locator": "GBIF 8483205"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁",
-      "text": "中型至中大型。头囊与触角浅黄色，前胸背板与足半透明，腹部体壁透明无脂肪体。触角 14 节，第 2 > 3 = 4 < 5 节，向端渐暗。头囊与前胸背板疏生散在长刚毛；前胸背板侧视陡二叶状。后唇基与前胫节中度膨大。"
-    }
-  ]
-}
+{"zh_name":"文达肠刺白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 8483205）整理，原文英文。","sources":[{"id":"S0905","citation":"Scheffrahn R. H. 2013. Compositermes vindai (Isoptera: Termitidae: Apicotermitinae). Zootaxa.","locator":"GBIF 8483205"}],"sections":[{"label":"工蚁","text":"中型至中大型。头囊与触角浅黄色，前胸背板与足半透明，腹部体壁透明无脂肪体。触角 14 节，第 2 > 3 = 4 < 5 节，向端渐暗。头囊与前胸背板疏生散在长刚毛；前胸背板侧视陡二叶状。后唇基与前胫节中度膨大。"}]}

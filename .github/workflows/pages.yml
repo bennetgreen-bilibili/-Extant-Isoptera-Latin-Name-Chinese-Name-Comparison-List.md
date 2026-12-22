@@ -9,8 +9,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
-  # 仅用于失败时打印 Pages 部署状态（Dump Pages deployment statuses）。
-  # 显式列 permissions 时其余作用域一律为 none，不写这条会 403。
+  # Needed to dump deployment statuses on failure (explicit permissions default rest to none).
   deployments: read
 
 concurrency:
@@ -29,29 +28,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      # pyyaml：check_site.py 的 front matter YAML 闸门要真解析；没装时它只能退回启发式
+      # Needed for YAML front-matter parsing in check_site.py.
       - name: Install python-docx and pyyaml
         run: pip install python-docx pyyaml
 
-      # 结构一致性闸门：三语索引页同构、层级页面齐备、计数、sitemap、i18n、命名差异产物
-      # （数据本身有错就不部署；生成产物由下面的步骤重新生成，不在此处比较）
       - name: Structural checks before build
         run: python _tools/check_site.py
 
       - name: Convert _inbox to posts
         run: python .github/workflows/convert_inbox.py
 
-      # 分类层级 / 科亚科正文 / 索引页说明块三项数据自洽（只校验 JSON，不读 list.md）
       - name: Verify taxonomy data files
         run: python _tools/extract_taxon_data.py --check
 
-      # 三语 /list/ 索引页 + 英西译文页（/en/list/sections/、/es/list/sections/）：
-      # 从 _data/taxonomy.json + list_index_blocks.json + taxon_prose.json 生成
       - name: Build list index pages
         run: python _tools/build_list_index.py
 
-      # 分类树结构化数据（isoptera-data.json / data/）与三语统计页（stats.md）：
-      # 从 _data/taxonomy.json + _species/ 确定性生成；必须在物种页正文与数据集之前跑
+      # Order: must run before build_species_body and build_dataset.
       - name: Build taxonomy data and statistics pages
         run: python _tools/build_taxonomy_data.py --write
 
@@ -61,47 +54,31 @@ jobs:
       - name: Build species page bodies
         run: python .github/workflows/build_species_body.py --write
 
-      # 「全部图片」页（/species/<slug>/photos/、/genus/<id>/photos/ 等）与
-      # _data/photo_taxa.json（哪些分类单元有照片）：从 _data/species_photos/ 确定性生成。
-      # 必须在 build_taxonomy_pages.py 之前跑——科/亚科/属页会按 photo_taxa.json 决定
-      # 要不要挂图片小节、front matter 写不写 has_photos。
+      # Order: must run before build_taxonomy_pages (reads _data/photo_taxa.json).
       - name: Build /photos/ pages for taxa with photos
         run: python .github/workflows/build_photo_pages.py
 
-      # 科／亚科／属聚合页（/family/、/subfamily/、/genus/）：从 _species front matter 确定性生成
       - name: Build family / subfamily / genus hub pages
         run: python .github/workflows/build_taxonomy_pages.py
 
-      # 三语分页自检：zh / en / es 三份页面齐备、各自单语、站内链接带语言前缀。
-      # 放在分类页与物种页都生成之后、Jekyll 之前——一旦某语言漏页或混语，这里先红，
-      # 不用等整站构建完再在线上发现 404。
       - name: Check three-language pages (zh / en / es)
         run: python _tools/check_lang_pages.py --ci
 
       - name: Build sitemap.txt
         run: python .github/workflows/build_sitemap_txt.py
 
-      # 分类核心页优先 sitemap（三语 首页 + 名录索引 + 科/亚科/属聚合页，约 1,000 条）：
-      # 新域名抓取配额有限，先提交这一份，整份 sitemap.xml 等核心页收录稳定后再提交
       - name: Build sitemap-core.xml (taxonomy hubs first)
         run: python .github/workflows/build_sitemap_core.py
 
-      # 按「语言 + 页面类型」拆分的五份 sitemap 分片：URL 集合与 sitemap.xml 相同，
-      # 拆开是为了在 Search Console 的 Sitemaps 报告里分别看各语言的收录数
       - name: Build per-language sitemap shards
         run: python .github/workflows/build_sitemap_shards.py
 
-      # 命名差异看板数据（/list/name-issues/）：从 GBIF / COL / BSF 缓存整理，确定性输出
       - name: Build name-issues dashboard data
         run: python .github/workflows/build_name_issues.py --write
 
-      # 版本记录（/changelog/ 三语 + changelog.atom）：_data/changelog.json 与 Atom feed
-      # 都由 dataset/CHANGELOG.md 生成，确定性输出（不含时间戳）；
-      # validate.yml 会重跑同一脚本并用 git status 断言产物已提交，所以这里漏跑会立刻红
       - name: Build changelog data and Atom feed
         run: python _tools/build_changelog.py --write
 
-      # 拼音 / 繁体是可选增强：装不上时 build_search_index.py 会自动跳过，不阻断部署
       - name: Install search index libraries (pinyin / traditional Chinese)
         continue-on-error: true
         run: pip install pypinyin opencc-python-reimplemented
@@ -112,31 +89,16 @@ jobs:
       - name: Build dataset package (DOI export)
         run: python .github/workflows/build_dataset.py --write
 
-      # 西语地名表：es 物种页与 API 的 distribution.es 共用（见 _tools/build_distribution_es.py）。
       - name: Build Spanish distribution names
         run: python _tools/build_distribution_es.py
 
-      # 结构化形态特征（_data/morphology_traits/）：逐字句子，供 API 物种记录与站内 AI 检索。
       - name: Build structured morphology traits
         run: python _tools/morphology/build_traits.py --write
 
-      # API v1 静态 JSON（api/v1/）：读 dataset/data/* 与 _data/name_issues.json，
-      # 必须排在 build_dataset 与 build_name_issues 之后、Jekyll 之前。
+      # Order: must run after build_dataset and build_name_issues.
       - name: Build API v1 JSON
         run: python _tools/build_api.py --write
 
-      # ------------------------------------------------------------------
-      # 外部数据与增强产物的校验（离线；损坏的 JSON 在这里就暴露，但不阻断部署）。
-      # 数据缓存随仓库提交，因此构建不需要现场抓 3000+ 次 API；刷新方式见各 _tools/*.md：
-      #   python .github/workflows/build_authority_links.py --write   （GBIF / Catalogue of Life / Wikidata）
-      #   python .github/workflows/build_bsf_links.py --write         （Blattodea Species File 半自动对照）
-      #   python .github/workflows/build_species_photos.py --write    （iNaturalist + Wikimedia Commons 图片）
-      #   python .github/workflows/build_references.py --write        （Crossref 文献增强）
-      #   python .github/workflows/build_papers.py --write             （/papers/ 属级文献缓存 + 摘要）
-      #   python .github/workflows/build_occurrence_geojson.py --write（GBIF 分布图）
-      # ------------------------------------------------------------------
-      # 离线校验：坏了就应当阻断部署（线上只剩排版错误比缺数据更糟）。
-      # 注意：网络类步骤（权威库增量刷新 / Pagefind 安装与索引）仍保留 continue-on-error。
       - name: Verify external data caches (offline)
         run: |
           python .github/workflows/build_authority_links.py --check
@@ -145,15 +107,9 @@ jobs:
           python .github/workflows/build_photo_pages.py --check
           python .github/workflows/build_references.py --verify
           python .github/workflows/build_papers.py --check
-          # GeoJSON 与索引必须一一对应：既校验 JSON 合法，也防止孤儿/缺失文件。
-          # 索引 = _data/occurrence_summary.json（科 / 属 / 种）+ _data/subfamily_maps.json（亚科，
-          # 由 build_taxonomy_pages.py 合并属级网格生成）。实现在 _tools/check_geo.py，
-          # 与 _tools/check_site.py 共用同一份逻辑——不要在 YAML 里再内联一份（加亚科时就是
-          # 因为内联版只认 occurrence_summary.json，把 15 个亚科地图全判成孤儿，部署假红）。
+          # Checks GeoJSON vs occurrence_summary + subfamily_maps (keep in _tools/check_geo.py).
           python _tools/check_geo.py
 
-      # 构建时增量刷新外部权威库：只用已提交缓存 + 过期条目，最多 120 秒；
-      # 因此部署版可能比仓库缓存新，但绝不让构建因外部 API 变慢/失败而卡住。
       - name: Refresh authority links (budgeted, non-blocking)
         continue-on-error: true
         run: python .github/workflows/build_authority_links.py --write --refresh --stale-days 30 --budget 120
@@ -161,40 +117,17 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
-      # Liquid 语法闸门：放在 Jekyll 之前，同一类错误在这里给出 file:line，
-      # 而不是几分钟后的一条 Liquid Exception + Ruby 堆栈。
       - name: Lint Liquid templates before build
         run: python _tools/check_liquid.py
 
-      # 静态资源缓存戳：按 assets/*.css|js 的内容写 _data/build.json，模板里的 ?v= 读它。
-      # 必须在 Jekyll 之前跑——迟到一步，本次构建的 CSS/JS URL 就还是上一版指纹。
+      # Order: must run before Jekyll so ?v= fingerprints update.
       - name: Stamp static asset versions from file content
         run: python _tools/stamp_assets.py
 
-      # DwC-A 是提交进仓库的派生产物（dataset/dwca/ 与 downloads/*-dwca.zip）。
-      # 部署前断言它与 taxonomy/synonyms 源一致，避免把过期归档包发上线；
-      # 完整的重建由 validate.yml 的 regen_all 兜底。
       - name: Check Darwin Core Archive is current
         run: python _tools/build_dwca.py --check
 
-      # ── Jekyll：按语言切三份源、三个容器并行建、再并回一份 _site ───────────────────
-      #
-      # 为什么这么做：全站 11,301 页里 9,267 页（82%）是三语言的物种页，Jekyll 单线程
-      # 渲染，实测一次构建 1165s，其中 90%+ 都耗在这一步（run 43882480252）。
-      # 三语之间没有交叉引用（_layouts/、_includes/ 里 site.pages / site.documents 出现 0 次），
-      # 所以可以三份互不重叠地并行渲染；实测 488 页小样：单份 45s → 三份并行各 17–22s。
-      #
-      # 为什么用「切片目录 + 硬链接镜像」而不是三份 _config.<lang>.yml：
-      # Jekyll 的 deep_merge 对数组是**替换**不是合并，三份配置各写一份 exclude 必然漂移；
-      # 而且绕过 actions/jekyll-build-pages 直接调 jekyll 会丢掉 Pages 工具链自动开着的
-      # 插件（jekyll-optional-front-matter、jekyll-readme-index），静默 404。
-      # 切片只放本语言要渲染的条目，排除靠「不在切片里」，配置与插件矩阵完全不变。
-      # 用硬链接而不是符号链接：容器只把仓库根挂到 /src，绝对链接在容器里指向不存在的路径，
-      # 相对链接又要赌 Jekyll 会穿过链接目录；硬链接在容器内外都是普通文件。
-      # _posts 与 downloads/ 三份都带（blog.md 用 site.posts、download.md 用 site.static_files）。
-      #
-      # 注意 --source/--destination 用相对路径 + GITHUB_WORKSPACE=/src：
-      # 镜像的 entrypoint 会拼 ${GITHUB_WORKSPACE}/${INPUT_SOURCE}，与上面用 action 时同一条路径算式。
+      # Parallel per-language Jekyll builds via hardlinked slices (preserves Pages plugins).
       - name: Prepare per-language Jekyll sources
         run: |
           python _tools/make_lang_sources.py
@@ -239,29 +172,21 @@ jobs:
           fi
           exit "$rc"
 
-      # 三个容器里构建，产物归 root 所有；后续 merge / Pagefind 以 runner 身份读写会失败
-      #（Pagefind 的历史报错：thread 'main' panicked at pagefind/src/output/mod.rs: Os error 13）。
+      # Docker outputs are owned by root; chown before merge/Pagefind.
       - name: Fix language build ownership (Jekyll runs in Docker as root)
         run: sudo chown -R "$(id -u):$(id -g)" _site-zh _site-en _site-es
 
-      # 并集 + sitemap 合并 + 体检（语言目录越界、页数骤降、同名文件内容冲突都判失败）。
-      # 小样实测：合并产物与单体构建逐字节一致，只有 sitemap.xml 的 URL 顺序不同（URL 集合与 lastmod 相同）。
       - name: Merge per-language builds into _site
         run: python _tools/merge_lang_sites.py
 
-      # 发布面守卫：Jekyll 会把仓库根目录的一切（除 _ / . 开头）复制进 _site，
-      # 历史上就漏过 build 日志、4.3MB 出版社 PDF 和未发表书稿。_config.yml 的 exclude
-      # 挡住已知的那几样，这里再断言一次，避免下一次误放进来的东西悄悄上线。
       - name: Guard published surface (no draft/manuscript/log files)
         run: python _tools/check_publish_surface.py _site
 
-      # 全站全文检索：Pagefind 在 Jekyll 产物上生成静态索引 /pagefind/
-      # extended 版才带中文 / 日文分词支持，务必装 [extended] 额外包。
+      # [extended] is required for CJK tokenization.
       - name: "Install Pagefind (extended: Chinese tokenizer)"
         continue-on-error: true
         run: pip install "pagefind[extended]==1.5.2"
 
-      # 全文检索索引失败时不阻断发布：搜索页会显示「索引尚未生成」的回退提示
       - name: Index site with Pagefind
         continue-on-error: true
         run: python -m pagefind --site _site
@@ -285,11 +210,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
-    # 2026-11-03 事故：Pages 后端把部署卡在 updating_pages，超过 deploy-pages 自带的
-    # timeout（默认 600000 ms = 10 分钟）后被 abort，同一 sha 连续两次 attempt 都是 10 分钟整
-    # 挂死（run 41669679212 attempt 1/2，deployment 7523872615 / 7524597129）。
-    # 把等待窗口放宽到 30 分钟：既给「后端只是慢」留出余量，也能把「慢」和「真卡死」区分开
-    # ——若 30 分钟仍未收敛，就不要再加时长，直接改用 gh-pages 分支发布或找 GitHub Support。
+    # 30m window to avoid premature abort when Pages backend stalls in updating_pages.
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
@@ -297,8 +218,6 @@ jobs:
         with:
           timeout: 1800000
 
-      # 失败时把 Pages 部署状态打出来：日志里只会说 "Timeout reached"，而到底卡在哪个
-      # deployment、状态是什么，只能从这里看。continue-on-error 保证它不掩盖真正的失败。
       - name: Dump Pages deployment statuses (diagnostics)
         if: failure()
         continue-on-error: true
@@ -314,8 +233,6 @@ jobs:
             gh api "$api/$id/statuses" --jq '.[] | "\(.state) \(.created_at)"' || true
           done
 
-  # 部署后线上抽检：状态码 200 + 关键内容。任一失败让工作流变红
-  # （部署"成功"但页面缺失 / 错版 / 静态产物没上传时，这里会立刻发现）。
   verify:
     needs: deploy
     if: needs.deploy.result == 'success'
@@ -328,7 +245,6 @@ jobs:
         with:
           fetch-depth: 1
 
-      # 只跑标准库脚本，但显式装 Python 保证 python 命令存在（与其它 job 一致）
       - name: Setup Python
         uses: actions/setup-python@v6
         with:
@@ -363,8 +279,6 @@ jobs:
             exit 0
           fi
           if [ "$code" -ne 0 ]; then
-            # 原来这一步挂着 continue-on-error: true，等于把失败藏起来（2026-11 之前一次都没成功过也没人知道）。
-            # 现在失败会让 job 变红，并在 job summary 里留一行。
             echo "IndexNow 提交失败（exit $code）：检查根目录 IndexNow key 文件、sitemap 可达性与 endpoints 返回码。" >> "$GITHUB_STEP_SUMMARY"
             exit "$code"
           fi

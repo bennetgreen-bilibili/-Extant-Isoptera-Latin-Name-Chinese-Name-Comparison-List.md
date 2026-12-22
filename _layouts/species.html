@@ -83,7 +83,6 @@ layout: default
   {% include related-papers.html %}
   {% include taxon-literature.html %}
 
-  {%- comment -%} 同属其他种：_data/species_by_genus.json 由 .github/workflows/build_genus_index.py 生成 {%- endcomment -%}
   {%- assign genus_siblings = site.data.species_by_genus[page.genus_id] -%}
   {%- if genus_siblings and genus_siblings.size > 1 -%}
   {%- assign sibling_total = genus_siblings.size -%}
@@ -105,11 +104,6 @@ layout: default
   {%- endif -%}
   {%- endif -%}
 
-  {%- comment -%}
-    引用本种：GB/T 7714、BibTeX、RIS 三种引用字符串全部由本页字段与 site.dataset 拼出。
-    复制按钮由 assets/site.js 的 setupCitations() 绑定（.cite-block > pre.cite-text + button.cite-copy）。
-    注意：BibTeX 中紧邻 Liquid 输出标记的花括号一律写成 HTML 实体，避免 Jekyll 解析错误。
-  {%- endcomment -%}
   {%- assign cite_slug = page.slug | replace: '-', '_' -%}
   {%- assign cite_zh_rank = '' -%}
   {%- if is_zh and page.rank == 'subspecies' -%}{%- assign cite_zh_rank = '（亚种 subspecies）' -%}{%- endif -%}

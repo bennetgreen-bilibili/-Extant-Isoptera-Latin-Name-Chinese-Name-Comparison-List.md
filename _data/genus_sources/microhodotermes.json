@@ -1,15 +1,1 @@
-{
- "latin": "Microhodotermes",
- "zh": "小草白蚁属",
- "family": "hodotermitidae",
- "treatise": false,
- "citation": "",
- "type_species": "Microhodotermes viator (Latreille, 1804)",
- "references": [
-  {
-   "ref": "Sands, 1998: 62–64, figs. 20–32, pl. 1: fig. 2",
-   "note": "Microhodotermes; worker (largest and smallest) described; worker mandibles, gut figured; biology and economic status; distribution."
-  }
- ],
- "nrefs": 1
-}
+{"latin":"Microhodotermes","zh":"小草白蚁属","family":"hodotermitidae","treatise":false,"citation":"","type_species":"Microhodotermes viator (Latreille, 1804)","references":[{"ref":"Sands, 1998: 62–64, figs. 20–32, pl. 1: fig. 2","note":"Microhodotermes; worker (largest and smallest) described; worker mandibles, gut figured; biology and economic status; distribution."}],"nrefs":1}

@@ -1,17 +1,1 @@
-{
-  "zh_name": "细窄土白蚁",
-  "note": "据 Sjöstedt (1900) 以 Termes angustatus 记述整理，原文德文/拉丁文。",
-  "sources": [
-    {
-      "id": "S0118",
-      "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
-      "locator": "Termes angustatus Rambur"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "体背面黑褐色，口器淡锈黄或黄色；足污黄色，胫节略暗。头相对很小，复眼间宽 2.4 mm；额扁平、微凹，囟点极不明显；唇基小，略隆起，色与额相近，中央具暗线。复眼异常小，微突出；单眼距复眼远大于其直径，两单眼间横过一平嵴。触角 19 节。前胸背板半圆形，与连眼头宽相等。翅暗淡不透明，浅褐灰色，前缘脉较暗；翼展 64–67 mm，连翅长 33–38 mm，翅长 30–32 mm，翅宽 7–7.5 mm，体连头长 13 mm。"
-    }
-  ]
-}
+{"zh_name":"细窄土白蚁","note":"据 Sjöstedt (1900) 以 Termes angustatus 记述整理，原文德文/拉丁文。","sources":[{"id":"S0118","citation":"Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.","locator":"Termes angustatus Rambur"}],"sections":[{"label":"有翅成虫","text":"体背面黑褐色，口器淡锈黄或黄色；足污黄色，胫节略暗。头相对很小，复眼间宽 2.4 mm；额扁平、微凹，囟点极不明显；唇基小，略隆起，色与额相近，中央具暗线。复眼异常小，微突出；单眼距复眼远大于其直径，两单眼间横过一平嵴。触角 19 节。前胸背板半圆形，与连眼头宽相等。翅暗淡不透明，浅褐灰色，前缘脉较暗；翼展 64–67 mm，连翅长 33–38 mm，翅长 30–32 mm，翅宽 7–7.5 mm，体连头长 13 mm。"}]}

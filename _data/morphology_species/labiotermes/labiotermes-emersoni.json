@@ -1,17 +1,1 @@
-{
-  "zh_name": "埃默森厚唇白蚁",
-  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 7451380）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0902",
-      "citation": "Constantino R., Acioli A. N. S., Schmidt K., Cuezzo C., Carvalho S. H. C. & Vasconcellos A. 2006. A taxonomic revision of the Neotropical termite genera Labiotermes and Paracornitermes. Zootaxa.",
-      "locator": "GBIF 7451380"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "头囊圆形；囟显著，椭圆形，大小近等于触角窝；复眼卵圆、中等大，距头下缘约为其径 1/5；单眼小、椭圆形，小于触角窝；后唇基侧视中度拱起。前胸背板宽近等于去眼头宽；中、后胸背板后缘深凹。左上颚 M3 显著小于 M1，M3 至 M4 间距约等于 M1 至 M3。"
-    }
-  ]
-}
+{"zh_name":"埃默森厚唇白蚁","note":"据原分类学修订（经由 GBIF/Plazi GBIF 7451380）整理，原文英文。","sources":[{"id":"S0902","citation":"Constantino R., Acioli A. N. S., Schmidt K., Cuezzo C., Carvalho S. H. C. & Vasconcellos A. 2006. A taxonomic revision of the Neotropical termite genera Labiotermes and Paracornitermes. Zootaxa.","locator":"GBIF 7451380"}],"sections":[{"label":"有翅成虫","text":"头囊圆形；囟显著，椭圆形，大小近等于触角窝；复眼卵圆、中等大，距头下缘约为其径 1/5；单眼小、椭圆形，小于触角窝；后唇基侧视中度拱起。前胸背板宽近等于去眼头宽；中、后胸背板后缘深凹。左上颚 M3 显著小于 M1，M3 至 M4 间距约等于 M1 至 M3。"}]}

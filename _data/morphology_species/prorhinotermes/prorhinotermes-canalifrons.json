@@ -1,17 +1,1 @@
-{
-  "zh_name": "沟额原鼻白蚁",
-  "note": "据 Maiti (2006)《鼻白蚁科世界专著》描述改写，原文英文。",
-  "sources": [
-    {
-      "id": "S0720",
-      "citation": "Maiti P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
-      "locator": "Prorhinotermes canalifrons (Sjöstedt), part-003.txt"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头淡褐色，上唇、后颏与前胸背板较浅。头疏被毛，腹部密被毛。头扁平，后 1/3 最宽，向前收窄，后缘宽圆。囟小而圆形，具细弱纵沟达后唇基。上颚细长，微内弯，末端尖锐。触角第 3 节远大于第 4 节。上唇近圆形，长宽近等。"
-    }
-  ]
-}
+{"zh_name":"沟额原鼻白蚁","note":"据 Maiti (2006)《鼻白蚁科世界专著》描述改写，原文英文。","sources":[{"id":"S0720","citation":"Maiti P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.","locator":"Prorhinotermes canalifrons (Sjöstedt), part-003.txt"}],"sections":[{"label":"兵蚁","text":"头淡褐色，上唇、后颏与前胸背板较浅。头疏被毛，腹部密被毛。头扁平，后 1/3 最宽，向前收窄，后缘宽圆。囟小而圆形，具细弱纵沟达后唇基。上颚细长，微内弯，末端尖锐。触角第 3 节远大于第 4 节。上唇近圆形，长宽近等。"}]}

@@ -1,17 +1,1 @@
-{
-  "note": "Adapted from the new species description of Fontaine et al. (2026), originally in English; figure numbers, type material and locality records omitted.",
-  "sections": [
-    {
-      "label": "Soldier",
-      "text": "Head rectangular with slightly rounded posterior edges, relatively short, with sparse fine setae; uniformly pale yellow. Frontal process forming an acute triangle with an almost straight dorsal margin; setae more numerous on tip and anterior side. Antennae longer than mandibles, 14 articles (scape as 1st), 4th < 3rd < 2nd = 5th. Labrum translucent, rectangular, ending in two very fine lateral points. Mandibles rod-shaped, nearly symmetrical and dark, slightly enlarged distally and ending in a hook-like tip. Postmentum constricted posteriorly to about half its maximal width. Pronotum saddle-shaped."
-    },
-    {
-      "label": "Worker",
-      "text": "Head rounded dorsally, flattened laterally, yellow to pale yellow. Clypeus bulging dorsally, divided into two lateral bulges in frontal view. Pronotum saddle-shaped, much narrower than head. Antennae 14 articles. Abdomen rounded in lateral view, not elongated. Midgut long and well-developed with a left bulging pocket; mixed segment ventral; P1 dorsal, enlarged, looping clockwise; enteric valve (P2) with 6 cushions alternating bigger (25–30 spines) and smaller (15–25 spines); spines barely sclerotized, with large flattened crescent-shaped bases and very short tips."
-    },
-    {
-      "label": "Diagnosis",
-      "text": "Best distinguished by worker enteric valve armature: roughly half as many spines as in the T. fatalis species complex, and lacking the heavily sclerotized spines and cushions of T. hispaniolae. Soldier frontal process has a straighter dorsal edge with tip never bent upwards; head width greater than most members of the complex, and lighter head color in soldiers and workers."
-    }
-  ]
-}
+{"note":"Adapted from the new species description of Fontaine et al. (2026), originally in English; figure numbers, type material and locality records omitted.","sections":[{"label":"Soldier","text":"Head rectangular with slightly rounded posterior edges, relatively short, with sparse fine setae; uniformly pale yellow. Frontal process forming an acute triangle with an almost straight dorsal margin; setae more numerous on tip and anterior side. Antennae longer than mandibles, 14 articles (scape as 1st), 4th < 3rd < 2nd = 5th. Labrum translucent, rectangular, ending in two very fine lateral points. Mandibles rod-shaped, nearly symmetrical and dark, slightly enlarged distally and ending in a hook-like tip. Postmentum constricted posteriorly to about half its maximal width. Pronotum saddle-shaped."},{"label":"Worker","text":"Head rounded dorsally, flattened laterally, yellow to pale yellow. Clypeus bulging dorsally, divided into two lateral bulges in frontal view. Pronotum saddle-shaped, much narrower than head. Antennae 14 articles. Abdomen rounded in lateral view, not elongated. Midgut long and well-developed with a left bulging pocket; mixed segment ventral; P1 dorsal, enlarged, looping clockwise; enteric valve (P2) with 6 cushions alternating bigger (25–30 spines) and smaller (15–25 spines); spines barely sclerotized, with large flattened crescent-shaped bases and very short tips."},{"label":"Diagnosis","text":"Best distinguished by worker enteric valve armature: roughly half as many spines as in the T. fatalis species complex, and lacking the heavily sclerotized spines and cushions of T. hispaniolae. Soldier frontal process has a straighter dorsal edge with tip never bent upwards; head width greater than most members of the complex, and lighter head color in soldiers and workers."}]}

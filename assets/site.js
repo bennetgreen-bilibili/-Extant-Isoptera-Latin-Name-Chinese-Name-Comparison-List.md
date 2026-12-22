@@ -1,6 +1,4 @@
-/* 站点交互增强：目录侧栏 / 学名斜体 / 回到顶部 */
 (function () {
-  /* 目录侧栏的文案（按页面语言） */
   var TOC_TITLES = { zh: '目录', en: 'Contents', es: 'Índice' };
   var TOC_TOGGLE_LABELS = { zh: '展开/收起', en: 'Expand/collapse', es: 'Expandir/contraer' };
 
@@ -11,7 +9,6 @@
     return 'zh';
   }
 
-  /* 标题自身没有 id 时（如 kramdown 生成的锚点不同）按文本补一个 */
   function ensureHeadingId(heading) {
     if (heading.id) return heading.id;
     var text = (heading.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -23,7 +20,6 @@
     return id;
   }
 
-  /* 按标题层级搭出嵌套目录树：li > a + ul */
   function buildTocTree(headings) {
     var root = document.createElement('ul');
     var stack = [{ level: 1, ul: root }];
@@ -42,7 +38,6 @@
       top.ul.appendChild(li);
       stack.push({ level: level, ul: sub });
     }
-    /* 没有子项的 UL 去掉，否则会多出空白的折叠按钮 */
     var empty = root.querySelectorAll('ul');
     for (var k = empty.length - 1; k >= 0; k--) {
       if (!empty[k].children.length) empty[k].parentNode.removeChild(empty[k]);
@@ -52,7 +47,6 @@
 
   var tocAside = null;
 
-  /* 页面顶部有横幅时吸顶导航不在视口顶端：目录顶边跟着导航底边走，避免被导航压住 */
   function syncTocTop() {
     if (!tocAside) return;
     if (window.matchMedia && window.matchMedia('(max-width:1080px)').matches) {
@@ -67,8 +61,6 @@
     tocAside.style.maxHeight = 'calc(100vh - ' + (top + 16) + 'px)';
   }
 
-  /* 目录数据源：页面正文里的 <nav id="toc">（由 _tools/build_list_index.py 生成，
-     含全部支系/科/亚科/属）。移到侧栏后把源块从正文删除；没有源块时退回按标题生成。 */
   function setupToc() {
     if (!document.body.classList.contains('is-list-page')) return;
     var content = document.querySelector('.content');
@@ -117,7 +109,6 @@
     window.addEventListener('resize', onShift);
   }
 
-  /* 默认只把六个支系摊开：科、亚科收起（点开才显示下一级），首屏即可看全 13 个科 */
   function enhanceToc(tree, lang) {
     var items = tree.querySelectorAll('li');
     for (var i = 0; i < items.length; i++) {
@@ -162,8 +153,6 @@
     }
   }
 
-  /* 手机上目录块若常开，首屏全被目录吃掉：≤720px 默认收起成一行标题，点标题展开；
-     桌面端侧栏保持常开，标题不可点。用户手动切换过后不再随窗口宽度变化重置。 */
   function setupTocCollapse(aside) {
     var head = aside.querySelector('.toc-heading');
     if (!head) return;
@@ -203,8 +192,6 @@
     else if (mq && mq.addListener) mq.addListener(sync);
   }
 
-  /* 正文宽表在手机上会把整页顶宽（如 /stats/ 的 10 列表）：统一包一层横向滚动容器，
-     表格本身保持自然列宽，只在容器内横滑。已在滚动容器里的（如 .ni-table-wrap）跳过。 */
   function wrapTables() {
     var tables = document.querySelectorAll('.content table');
     for (var i = 0; i < tables.length; i++) {
@@ -227,7 +214,6 @@
     syncTableHints();
   }
 
-  /* 表格还能继续横滑时给容器右侧渐隐（.table-wrap.is-scrollable），滑到头就去掉 */
   function syncTableHints() {
     var wraps = document.querySelectorAll('.table-wrap');
     for (var i = 0; i < wraps.length; i++) {
@@ -296,7 +282,7 @@
     ta.style.top = '-1000px';
     document.body.appendChild(ta);
     ta.select();
-    try { document.execCommand('copy'); done(); } catch (e) { /* 剪贴板不可用：保持原样 */ }
+    try { document.execCommand('copy'); done(); } catch (e) {  }
     document.body.removeChild(ta);
   }
 
@@ -320,9 +306,6 @@
     }
   }
 
-  /* ===== 显示模式（昼 / 夜）=====
-     初始值由 _layouts/default.html 的 head 内联脚本写进 <html data-theme>（样式表之前，避免闪烁），
-     这里只负责按钮交互、按钮文案与 meta theme-color；用户没手动选过时继续跟随系统偏好。 */
   var THEME_KEY = 'theme';
   var THEME_COLORS = { light: '#1f4d38', dark: '#111915' };
   var themeBtn = null;
@@ -363,21 +346,17 @@
       try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
       applyTheme(next);
     });
-    /* 没手动选过时跟随系统；选过就不再被系统带跑 */
     var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
     if (mq) {
       var onSystem = function (ev) { if (!savedTheme()) applyTheme(ev.matches ? 'dark' : 'light'); };
       if (mq.addEventListener) mq.addEventListener('change', onSystem);
       else if (mq.addListener) mq.addListener(onSystem);
     }
-    /* 同一浏览器的多个标签页保持同步 */
     window.addEventListener('storage', function (ev) {
       if (ev.key === THEME_KEY && (ev.newValue === 'light' || ev.newValue === 'dark')) applyTheme(ev.newValue);
     });
   }
 
-  /* 移动端顶部导航是横向长条（10 项约 740px），只靠右端渐隐不足以让人发现还能滑：
-     在两端各放一个可点的箭头，滚到头就隐藏；首次出现时轻推两下。 */
   var NAV_SCROLL_LABELS = {
     zh: { prev: '向左滚动导航', next: '向右滚动导航' },
     en: { prev: 'Scroll navigation left', next: 'Scroll navigation right' },
@@ -442,7 +421,6 @@
     links.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
 
-    /* 右箭头要让开右侧的搜索按钮：量一次宽度给 CSS 变量 */
     var searchBtn = document.getElementById('nav-search-btn');
     function syncGutter() {
       var w = searchBtn ? searchBtn.getBoundingClientRect().width : 0;
@@ -457,15 +435,11 @@
     update();
   }
 
-  /* 打印时自动展开「引用本种」区块，避免 <details> 折叠内容打印不出来 */
   function openCiteDetailsForPrint() {
     var details = document.querySelectorAll('details.species-cite');
     for (var i = 0; i < details.length; i++) details[i].open = true;
   }
 
-  /* 站内检索入口（「检索本种文献」「命名差异看板」）：静态 HTML 里只给基址，
-     查询串在点击时才拼到地址上。这样搜索引擎拿不到 ?q= 这类参数 URL，
-     而人点进去仍然是筛选好的结果页。见 _reports/搜索表现优化方案-2026-11-29.md §4 P0-2。 */
   function setupParamLinks() {
     document.addEventListener('click', function (ev) {
       if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;

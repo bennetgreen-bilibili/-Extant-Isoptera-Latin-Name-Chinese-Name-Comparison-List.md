@@ -1,8 +1,3 @@
-{%- comment -%}
-  数据集结构化数据（Dataset）。与首页 index.md 内联的 Dataset 用同一个 @id（#dataset），
-  让 /data/、/download/ 页与首页指向同一个实体；三语页面共用此模板，靠 page.lang 切换语言字段。
-  调用方式：{% include dataset-jsonld.html landing=path_no_lang %}，landing 决定 url 落到哪个落地页。
-{%- endcomment -%}
 {%- assign ds_landing = include.landing | default: '/data/' -%}
 {%- assign ds_lang = 'zh-CN' -%}
 {%- assign ds_lp = '' -%}

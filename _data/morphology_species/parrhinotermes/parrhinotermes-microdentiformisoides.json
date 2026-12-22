@@ -1,17 +1,1 @@
-{
-  "zh_name": "似小齿棒鼻白蚁",
-  "note": "据 Maiti (2006)《鼻白蚁科世界专著》描述改写，原文英文。",
-  "sources": [
-    {
-      "id": "S0871",
-      "citation": "Maiti P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.",
-      "locator": "Parrhinotermes microdentiformisoides Thapa, part-003.txt"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "所有基本形态特征与沙巴的 P. microdentiformis Thapa 极为相似，区别仅在于各部位量度均明显较小。"
-    }
-  ]
-}
+{"zh_name":"似小齿棒鼻白蚁","note":"据 Maiti (2006)《鼻白蚁科世界专著》描述改写，原文英文。","sources":[{"id":"S0871","citation":"Maiti P. K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India 20(4): 1–272.","locator":"Parrhinotermes microdentiformisoides Thapa, part-003.txt"}],"sections":[{"label":"兵蚁","text":"所有基本形态特征与沙巴的 P. microdentiformis Thapa 极为相似，区别仅在于各部位量度均明显较小。"}]}

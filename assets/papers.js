@@ -1,10 +1,3 @@
-/*
-  文献检索器（/papers/ 三语页面，纯原生 JS，无依赖）
-  数据源：OpenAlex（主，CORS）、Crossref（辅，CORS）、本站 papers-index.json（兜底缓存）。
-  检索：自由关键词默认限定白蚁（等翅目）范围；多个关键词 AND；常见中英术语互扩（分子↔molecular）。
-  摘要：OpenAlex abstract_inverted_index 还原；Crossref JATS 去标签；单 DOI 缺失时可再试 Semantic Scholar。
-  注意：所有结果文本都用 textContent 写入，避免把 API 返回的 HTML 当页面 HTML 执行。
-*/
 (function () {
   'use strict';
 
@@ -68,7 +61,7 @@
       var parsed = JSON.parse(i18nNode.textContent || '{}');
       for (var k in parsed) { if (Object.prototype.hasOwnProperty.call(parsed, k)) T[k] = parsed[k]; }
     }
-  } catch (e) { /* 文案解析失败时用英文默认值，继续检索 */ }
+  } catch (e) {  }
 
   var els = {
     q: document.getElementById('papers-q'),
@@ -111,7 +104,6 @@
     activeSuggestion: -1
   };
 
-  // ---------------------------------------------------------------- 基础工具
   function node(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -126,7 +118,7 @@
     try { return window.sessionStorage ? window.sessionStorage.getItem(key) : null; } catch (e) { return null; }
   }
   function safeStorageSet(key, val) {
-    try { if (window.sessionStorage) window.sessionStorage.setItem(key, val); } catch (e) { /* 忽略配额/隐私模式 */ }
+    try { if (window.sessionStorage) window.sessionStorage.setItem(key, val); } catch (e) {  }
   }
   function setStatus(message, cls) {
     els.status.textContent = message || '';
@@ -147,7 +139,6 @@
     return b;
   }
 
-  // ---------------------------------------------------------------- 数据加载
   function fetchJson(url, signal) {
     return fetch(url, { signal: signal, credentials: 'same-origin', headers: { 'Accept': 'application/json' } })
       .then(function (res) {
@@ -180,7 +171,6 @@
     return state.cachePromise;
   }
 
-  // ---------------------------------------------------------------- 自动补全
   function searchTaxa(raw) {
     var list = state.taxa || [];
     var q = norm(raw).trim();
@@ -278,7 +268,6 @@
     }).catch(function () { return null; });
   }
 
-  // ---------------------------------------------------------------- 查询构造
   function cleanSynonym(raw) {
     var s = text(raw).replace(/\s+/g, ' ').trim();
     if (!s) return '';
@@ -298,7 +287,6 @@
     });
   }
 
-  // 默认只检索白蚁（等翅目）文献；用户可在页面取消勾选。
   var TERMITE_CONTEXT = [
     'termite', 'termites', 'isoptera', '白蚁', '白蟻', '等翅目', '螱',
     'Coptotermes', 'Reticulitermes', 'Odontotermes', 'Macrotermes',
@@ -312,8 +300,6 @@
     'Serritermitidae'
   ];
 
-  // 常见中英术语互扩：中文关键词也能命中英文论文，反之亦然。
-  // 只做整词映射，不做语义猜测；每个关键词内部用 OR，关键词之间用 AND。
   var KEYWORD_ALIASES = {
     '分子': ['molecular'], 'molecular': ['分子'],
     '生物学': ['biology'], 'biology': ['生物学'],
@@ -427,8 +413,6 @@
     return '"' + clean + '"';
   }
 
-  // 关键词模式：每个关键词生成一个 AND 过滤器；关键词内部与中英别名之间是 OR。
-  // 默认搜标题+摘要；勾选“全文检索”后改用 default.search（含全文，召回更高）。
   function openAlexUrl(page) {
     var filters = [];
     var field = fulltextOn() ? 'default.search' : 'title_and_abstract.search';
@@ -481,9 +465,6 @@
     return norm(text(p.title) + ' ' + text(p.abstract));
   }
 
-  // 拉丁名首词（属名）整词匹配：OpenAlex/Crossref 全文检索会把属名词干化
-  // （如 Termes → term），整词匹配确保命中 Termes 本身，而非 term/terms/termites/Coptotermes。
-  // 属名只含字母，无需转义正则元字符。
   function genusInText(hay, latin) {
     var m = text(latin).match(/^[A-Za-z]+/);
     if (!m) return true;
@@ -493,13 +474,11 @@
     return re.test(hay);
   }
 
-  // 标题/摘要是否带白蚁语境（termit-/isopter- 前缀或中文名）。
   var TERMITE_CONTEXT_RE = /termit|isopter|白蚁|白蟻|等翅目|螱/i;
   function termiteContextIn(hay) {
     return TERMITE_CONTEXT_RE.test(hay);
   }
 
-  // taxon 模式本地校验：属名整词命中即可（OpenAlex 查询已用白蚁 scope 严格限定）。
   function taxonRelevant(p) {
     if (state.mode !== 'taxon') return true;
     var hay = haystack(p);
@@ -509,7 +488,6 @@
     return false;
   }
 
-  // Crossref 只能做相关性检索，taxon 模式额外要求白蚁语境。
   function taxonRelevantStrict(p) {
     if (state.mode !== 'taxon') return true;
     var hay = haystack(p);
@@ -538,7 +516,6 @@
     return false;
   }
 
-  // Crossref 只能做相关性检索，合并前用标题+摘要做一次本地校验，避免把无关结果带进来。
   function crossrefRelevant(p) {
     if (state.mode !== 'keyword') return true;
     var hay = haystack(p);
@@ -549,7 +526,6 @@
     return true;
   }
 
-  // ---------------------------------------------------------------- 结果规范化
   function reconstructAbstract(inv) {
     if (!inv || typeof inv !== 'object') return '';
     var positions = [];
@@ -714,7 +690,6 @@
     return list;
   }
 
-  // ---------------------------------------------------------------- 渲染
   function renderCard(p) {
     var card = node('article', 'papers-card');
     var head = node('div', 'papers-card-head');
@@ -815,7 +790,7 @@
     var b = node('button', 'papers-copy', label);
     b.type = 'button';
     b.addEventListener('click', function () {
-      copyText(getText()).then(function () { flash(b); }).catch(function () { /* 文本仍可手动选中 */ });
+      copyText(getText()).then(function () { flash(b); }).catch(function () {  });
     });
     return b;
   }
@@ -858,7 +833,6 @@
     });
   }
 
-  // ---------------------------------------------------------------- 引用格式
   function bibEscape(s) {
     return text(s).replace(/[\\{}&%$#_~^]/g, function (c) { return '\\' + c; });
   }
@@ -913,7 +887,6 @@
     return gbt.join(' ');
   }
 
-  // ---------------------------------------------------------------- 摘要补取
   function applyAbstract(p, abs, source, holder, card) {
     p.abstract = text(abs);
     p.abstract_source = source || '';
@@ -935,7 +908,7 @@
         applyAbstract(p, obj.text, obj.source, btn.closest('.papers-abstract-missing'));
         state.abstractFetching = false;
         return;
-      } catch (e) { /* 坏缓存继续联网 */ }
+      } catch (e) {  }
     }
     fetchCrossrefAbstract(p.doi).then(function (r) {
       if (r) return r;
@@ -970,7 +943,6 @@
     }).catch(function () { return null; });
   }
 
-  // ---------------------------------------------------------------- 外部链接
   function updateExternalLinks(query) {
     var q = text(query).trim();
     var cnkiQ = (state.selected && state.selected.z) ? state.selected.z : q;
@@ -990,7 +962,6 @@
     }
   }
 
-  // ---------------------------------------------------------------- 检索主流程
   function clearResults() {
     clearNode(els.results);
     state.results = [];
@@ -1131,7 +1102,6 @@
     return out;
   }
 
-  // ---------------------------------------------------------------- URL 状态
   function syncUrl() {
     try {
       var params = new URLSearchParams();
@@ -1144,7 +1114,7 @@
       if (els.sort.value !== 'relevance') params.set('sort', els.sort.value);
       var qs = params.toString();
       history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
-    } catch (e) { /* file:// 或旧浏览器忽略 */ }
+    } catch (e) {  }
   }
 
   function restoreFromUrl() {
@@ -1164,10 +1134,9 @@
         if (entry) { state.selected = entry; renderSelected(); }
         runSearch(1);
       });
-    } catch (e) { /* 忽略 */ }
+    } catch (e) {  }
   }
 
-  // ---------------------------------------------------------------- 事件绑定
   var sugTimer = null;
   els.q.addEventListener('input', function () {
     clearTimeout(sugTimer);
@@ -1243,7 +1212,7 @@
     els.sort.value = 'relevance';
     state.synTouched = false;
     hideSuggestions();
-    try { history.replaceState(null, '', location.pathname); } catch (e) { /* ignore */ }
+    try { history.replaceState(null, '', location.pathname); } catch (e) {  }
   });
   [els.syn, els.zh, els.hasAbstract, els.scope, els.fulltext].forEach(function (cb) {
     if (!cb) return;
@@ -1264,8 +1233,6 @@
     });
   });
 
-  // ---------------------------------------------------------------- 启动
-  // 索引 466 KB，不在首屏无条件下载；输入/聚焦时才加载（带 ?q= 的分享链接仍会立即加载）。
   restoreFromUrl();
   updateExternalLinks('');
 })();

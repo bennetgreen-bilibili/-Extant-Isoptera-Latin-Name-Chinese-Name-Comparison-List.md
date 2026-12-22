@@ -1,35 +1,19 @@
-# lychee 链接检查配置（.github/workflows/linkcheck.yml 使用；本地也可
-# `lychee --offline --include-fragments _site` 手动复现）
-#
-# 为什么排除这些域名（外链巡检每周跑一次，误报会淹没真正失效的链接）：
-#   - iNaturalist：观察记录页与图片 CDN 对批量抓取返回 429 / 反爬页面；
-#     图片本身由 build_species_photos.py --check 在构建阶段用已提交缓存离线校验。
-#   - Wikimedia 图床：upload.wikimedia.org / commons.wikimedia.org 对爬虫限流（403 / 429）。
-#   - doi.org：跳转目标多为出版社页面（Cloudflare 403 / 登录墙），失败不代表 DOI 失效；
-#     DOI 与归档由 dataset/metadata.json、Zenodo 记录保证，不靠链接巡检判断。
-#   - 本站 Pages 域名：站内链接由 linkcheck.yml 的 --offline 步骤校验，不必再发网络请求。
-#
-# 注意：命令行参数优先于本文件（linkcheck.yml 里显式写了 --max-retries / --accept）。
-
+# lychee 链接检查配置（.github/workflows/linkcheck.yml；命令行参数优先级更高）
 max_retries = 2
-# 202：digitallibrary.amnh.org 的 DSpace 条目页以 202 Accepted 返回（页面本身正常）。
-# 403 / 418 视为「可达」：gbif.org、checklistbank.org 等库对批量抓取返回 WAF 页
-# （403 / 418 + __goaway_challenge），状态码说明不了条目是否存在。
+# 202: AMNH DSpace; 403/418: gbif/checklistbank 等反爬 WAF 页
 accept = [200, 202, 206, 403, 418, 429]
 
 exclude = [
-  # iNaturalist 观察记录页、图片 CDN 与开放数据镜像
+  # iNaturalist / Wikimedia（限流与反爬，图片由离线缓存校验）
   "^https?://([a-z0-9-]+\\.)*inaturalist\\.org/",
   "^https?://static\\.inaturalist\\.org/",
   "^https?://inaturalist-open-data\\.s3\\.amazonaws\\.com/",
-  # Wikimedia / Wikipedia（图床与条目页）
   "^https?://([a-z0-9-]+\\.)*wikimedia\\.org/",
   "^https?://([a-z0-9-]+\\.)*wikipedia\\.org/",
-  # doi.org 跳转（出版社反爬导致误报，见文件头说明）
+  # doi.org 跳转多为出版社 Cloudflare 403 / 登录墙
   "^https?://(dx\\.)?doi\\.org/",
-  # 本站域名（站内链接由 --offline 步骤负责）；2026-11-12 起为自定义域名
+  # 本站域名由 --offline 步骤校验
   "^https?://termite-extant-isoptera\\.org/",
-  # GitHub「新建 issue」预填链接：3 语言 × 3000+ 物种，共 9,267 条，永远是同一张表单页；
-  # 每条都请求一次既拖慢巡检，也不提供任何「链接是否活着」的信息。
+  # GitHub 预填新建 Issue 表单（9,000+ 条重复链接）
   "^https?://github\\.com/[^/]+/[^/]+/issues/new",
 ]

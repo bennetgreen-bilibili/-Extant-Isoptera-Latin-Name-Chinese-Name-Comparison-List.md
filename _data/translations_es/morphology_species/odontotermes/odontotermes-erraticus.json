@@ -1,13 +1,1 @@
-{
-  "note": "Adaptado de Insects 10(5): 122 (2019), originalmente en inglés; basado en ejemplares de Abuya.",
-  "sections": [
-    {
-      "label": "Soldado",
-      "text": "Cabeza amarillo-anaranjada o pardo oscura. Antenas de 16 artejos. Mandíbula izquierda con un diente marginal. Medidas de dos soldados (mm): longitud cefálica 1,61 y 1,64, anchura cefálica 1,27 y 1,28, longitud mandibular izquierda 1,10 y 1,15, tibia posterior 1,09."
-    },
-    {
-      "label": "Obrero",
-      "text": "Obreros mayores con antenas de 17 artejos; obreros menores con 16 artejos."
-    }
-  ]
-}
+{"note":"Adaptado de Insects 10(5): 122 (2019), originalmente en inglés; basado en ejemplares de Abuya.","sections":[{"label":"Soldado","text":"Cabeza amarillo-anaranjada o pardo oscura. Antenas de 16 artejos. Mandíbula izquierda con un diente marginal. Medidas de dos soldados (mm): longitud cefálica 1,61 y 1,64, anchura cefálica 1,27 y 1,28, longitud mandibular izquierda 1,10 y 1,15, tibia posterior 1,09."},{"label":"Obrero","text":"Obreros mayores con antenas de 17 artejos; obreros menores con 16 artejos."}]}

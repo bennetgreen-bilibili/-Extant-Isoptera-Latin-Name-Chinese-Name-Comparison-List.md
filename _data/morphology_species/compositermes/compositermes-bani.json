@@ -1,17 +1,1 @@
-{
-  "zh_name": "班恩肠刺白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 8559728）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0906",
-      "citation": "Carrijo T. F. 2015. Compositermes bani sp. n. (Isoptera, Termitidae, Apicotermitinae). Zootaxa.",
-      "locator": "GBIF 8559728"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁",
-      "text": "单型。头囊背视近梯形，后缘圆；囟斑大、卵圆形，略浅于头面，位于头后半部。侧视头背略卵圆；后唇基强膨大且拱起。头囊与触角浅黄色，前胸背板淡黄，足白透明。触角 14 节，第 1 > 2 > 3 < 4 < 5 节。"
-    }
-  ]
-}
+{"zh_name":"班恩肠刺白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 8559728）整理，原文英文。","sources":[{"id":"S0906","citation":"Carrijo T. F. 2015. Compositermes bani sp. n. (Isoptera, Termitidae, Apicotermitinae). Zootaxa.","locator":"GBIF 8559728"}],"sections":[{"label":"工蚁","text":"单型。头囊背视近梯形，后缘圆；囟斑大、卵圆形，略浅于头面，位于头后半部。侧视头背略卵圆；后唇基强膨大且拱起。头囊与触角浅黄色，前胸背板淡黄，足白透明。触角 14 节，第 1 > 2 > 3 < 4 < 5 节。"}]}

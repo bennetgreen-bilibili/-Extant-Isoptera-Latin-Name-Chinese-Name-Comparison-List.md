@@ -1,18 +1,1 @@
-{
- "zh_name": "长鼻象白蚁",
- "sections": [
-  {
-   "label": "兵蚁",
-   "text": "头黄褐色，触角稍淡，胸、腹部及足淡黄白色，前胸背板前缘褐色。头近光裸，象鼻端具 4 枚长毛及数根短毛，头顶后具 2 枚长毛，腹背板间有 4 列纵毛。头扁圆，宽为长的 1.1–1.2 倍，中点处最宽，两侧连同后缘甚圆；象鼻粗长圆锥状，鼻长为头长（不连鼻）的 1.02–1.35 倍，侧观鼻翘起、端部高于头顶，头顶与象鼻之间凹下、鼻基后最低；上颚端具尖刺；触角 11–12 节，第 2 节最短，第 4 节短于或等于第 3 节。前胸背板马鞍状，宽约为长的 2 倍多，前后缘中央无凹刻；胫节距式 2:2:2，跗节 4 节。量度：头长连象鼻 1.48–1.78 mm（均 1.65 mm），头长不连象鼻 0.64–0.84 mm（均 0.76 mm），头最宽 0.75–0.98 mm（均 0.86 mm），鼻长 0.84–0.94 mm（均 0.90 mm），前胸背板宽 0.36–0.46 mm，后足胫节长 0.89–1.25 mm。",
-   "es": "Cápsula cefálica marrón amarillenta, antena algo más clara, tórax, abdomen y patas amarillo blanquecino claro, borde anterior del pronoto marrón. La cabeza es casi glabra; el ápice del rostro lleva 4 sedas largas y varias cortas, detrás del vértice hay 2 sedas largas y entre los tergitos abdominales hay 4 hileras de sedas longitudinales. La cabeza es aplanada y redondeada, 1,1–1,2 veces más ancha que larga, más ancha en el punto medio, con los lados y el borde posterior muy redondeados; el rostro es grueso, largo y cónico, 1,02–1,35 veces la longitud de la cabeza sin el rostro, en vista lateral levantado y con el ápice por encima del vértice, deprimido entre el vértice y el rostro, más bajo por detrás de la base del rostro; la mandíbula lleva una espina apical; antena de 11–12 artejos, el artejo 2 el más corto, el artejo 4 más corto o igual al 3. Pronoto en forma de silla de montar, más de 2 veces más ancho que largo, sin escotadura en el centro de los bordes anterior y posterior; fórmula de espolones tibiales 2:2:2, tarso de 4 artejos. Medidas: longitud de la cabeza con el rostro 1,48–1,78 mm (media 1,65 mm), longitud de la cabeza sin el rostro 0,64–0,84 mm (media 0,76 mm), anchura máxima de la cabeza 0,75–0,98 mm (media 0,86 mm), longitud del rostro 0,84–0,9"
-  }
- ],
- "note": "据《中国动物志·昆虫纲 第十七卷 等翅目》条目 410 改写，保留兵蚁形态与主要量度。",
- "sources": [
-  {
-   "id": "S0003",
-   "citation": "黄复生等. 2000. 中国动物志·昆虫纲 第十七卷 等翅目. 北京: 科学出版社.",
-   "locator": "条目 410 / 801-900.txt"
-  }
- ]
-}
+{"zh_name":"长鼻象白蚁","sections":[{"label":"兵蚁","text":"头黄褐色，触角稍淡，胸、腹部及足淡黄白色，前胸背板前缘褐色。头近光裸，象鼻端具 4 枚长毛及数根短毛，头顶后具 2 枚长毛，腹背板间有 4 列纵毛。头扁圆，宽为长的 1.1–1.2 倍，中点处最宽，两侧连同后缘甚圆；象鼻粗长圆锥状，鼻长为头长（不连鼻）的 1.02–1.35 倍，侧观鼻翘起、端部高于头顶，头顶与象鼻之间凹下、鼻基后最低；上颚端具尖刺；触角 11–12 节，第 2 节最短，第 4 节短于或等于第 3 节。前胸背板马鞍状，宽约为长的 2 倍多，前后缘中央无凹刻；胫节距式 2:2:2，跗节 4 节。量度：头长连象鼻 1.48–1.78 mm（均 1.65 mm），头长不连象鼻 0.64–0.84 mm（均 0.76 mm），头最宽 0.75–0.98 mm（均 0.86 mm），鼻长 0.84–0.94 mm（均 0.90 mm），前胸背板宽 0.36–0.46 mm，后足胫节长 0.89–1.25 mm。","es":"Cápsula cefálica marrón amarillenta, antena algo más clara, tórax, abdomen y patas amarillo blanquecino claro, borde anterior del pronoto marrón. La cabeza es casi glabra; el ápice del rostro lleva 4 sedas largas y varias cortas, detrás del vértice hay 2 sedas largas y entre los tergitos abdominales hay 4 hileras de sedas longitudinales. La cabeza es aplanada y redondeada, 1,1–1,2 veces más ancha que larga, más ancha en el punto medio, con los lados y el borde posterior muy redondeados; el rostro es grueso, largo y cónico, 1,02–1,35 veces la longitud de la cabeza sin el rostro, en vista lateral levantado y con el ápice por encima del vértice, deprimido entre el vértice y el rostro, más bajo por detrás de la base del rostro; la mandíbula lleva una espina apical; antena de 11–12 artejos, el artejo 2 el más corto, el artejo 4 más corto o igual al 3. Pronoto en forma de silla de montar, más de 2 veces más ancho que largo, sin escotadura en el centro de los bordes anterior y posterior; fórmula de espolones tibiales 2:2:2, tarso de 4 artejos. Medidas: longitud de la cabeza con el rostro 1,48–1,78 mm (media 1,65 mm), longitud de la cabeza sin el rostro 0,64–0,84 mm (media 0,76 mm), anchura máxima de la cabeza 0,75–0,98 mm (media 0,86 mm), longitud del rostro 0,84–0,9"}],"note":"据《中国动物志·昆虫纲 第十七卷 等翅目》条目 410 改写，保留兵蚁形态与主要量度。","sources":[{"id":"S0003","citation":"黄复生等. 2000. 中国动物志·昆虫纲 第十七卷 等翅目. 北京: 科学出版社.","locator":"条目 410 / 801-900.txt"}]}

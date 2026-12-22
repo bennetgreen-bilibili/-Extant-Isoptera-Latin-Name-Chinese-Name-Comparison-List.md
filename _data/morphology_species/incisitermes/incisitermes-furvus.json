@@ -1,17 +1,1 @@
-{
-  "zh_name": "暗黑楹白蚁",
-  "note": "据 Scheffrahn, Rudolf H. (2014) 原文整理。",
-  "sources": [
-    {
-      "id": "S0889",
-      "citation": "Scheffrahn, Rudolf H. (2014). Incisitermes nishimurai Scheffrahn, 2014, sp. nov..",
-      "locator": "Comparison (Zenodo 6124915)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征",
-      "text": "据 Scheffrahn (2014) 对比：属新热带具暗色有翅成虫的楹白蚁类群（包括 I. milleri、I. furvus、I. platycephalus、I. bequaerti 与 I. rhyzophorae）；兵蚁体型小于 I. nishimurai，触角第 3 节按比例较长。"
-    }
-  ]
-}
+{"zh_name":"暗黑楹白蚁","note":"据 Scheffrahn, Rudolf H. (2014) 原文整理。","sources":[{"id":"S0889","citation":"Scheffrahn, Rudolf H. (2014). Incisitermes nishimurai Scheffrahn, 2014, sp. nov..","locator":"Comparison (Zenodo 6124915)"}],"sections":[{"label":"鉴别特征","text":"据 Scheffrahn (2014) 对比：属新热带具暗色有翅成虫的楹白蚁类群（包括 I. milleri、I. furvus、I. platycephalus、I. bequaerti 与 I. rhyzophorae）；兵蚁体型小于 I. nishimurai，触角第 3 节按比例较长。"}]}

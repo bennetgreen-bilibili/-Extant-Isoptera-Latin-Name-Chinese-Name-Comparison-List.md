@@ -1,17 +1,1 @@
-{
- "zh_name": "镰颚弓白蚁",
- "sections": [
-  {
-   "label": "兵蚁",
-   "text": "小至中型。头黄色，有时染褐；上颚基部橙黄、端部铁锈色；触角远比头浅。头约长于宽 1/5，较浅；两侧几乎直，但有时前部略增宽；后侧角宽圆，后缘几乎直或仅微凸。上颚基部宽、强弯，略长于头长 1/2，端部 2/5 处具倒刺状齿。上唇基部平行，端宽而平滑圆。触角通常 14 节，第 4 节最小；偶因第 3 节部分分隔而呈 15 节。"
-  }
- ],
- "note": "据 Gay (1968) 英文原文改写，非逐字翻译；原文量度表在扫描文本层中不全，未录数值。有翅成虫未知。",
- "sources": [
-  {
-   "id": "S0279",
-   "citation": "Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405",
-   "locator": "印刷 p. 420 起（Soldier 节）"
-  }
- ]
-}
+{"zh_name":"镰颚弓白蚁","sections":[{"label":"兵蚁","text":"小至中型。头黄色，有时染褐；上颚基部橙黄、端部铁锈色；触角远比头浅。头约长于宽 1/5，较浅；两侧几乎直，但有时前部略增宽；后侧角宽圆，后缘几乎直或仅微凸。上颚基部宽、强弯，略长于头长 1/2，端部 2/5 处具倒刺状齿。上唇基部平行，端宽而平滑圆。触角通常 14 节，第 4 节最小；偶因第 3 节部分分隔而呈 15 节。"}],"note":"据 Gay (1968) 英文原文改写，非逐字翻译；原文量度表在扫描文本层中不全，未录数值。有翅成虫未知。","sources":[{"id":"S0279","citation":"Gay F. J. 1968. A contribution to the systematics of the genus Amitermes (Isoptera: Termitidae) in Australia. Australian Journal of Zoology 16: 405–457. https://doi.org/10.1071/zo9680405","locator":"印刷 p. 420 起（Soldier 节）"}]}

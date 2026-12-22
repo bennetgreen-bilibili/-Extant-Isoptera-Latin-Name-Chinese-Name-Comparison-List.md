@@ -96,7 +96,6 @@
       maxZoom: MAX_ZOOM
     });
     osm.on('tileloadstart', function (event) {
-      // OSM tile usage policy asks for the referrer to be trimmed, not stripped
       if (event.tile && event.tile.setAttribute) {
         event.tile.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
       }
@@ -123,7 +122,7 @@
     }
 
     var unit = text(el, 'data-unit', 'records');
-    el.innerHTML = ''; // drop the "loading" placeholder before Leaflet builds its panes
+    el.innerHTML = '';
     var map = L.map(el, {
       scrollWheelZoom: false,
       zoomControl: true,
@@ -217,8 +216,6 @@
   }
 
   function ensureLeafletCss() {
-    // Leaflet's stylesheet must sit next to leaflet.js. The layout normally loads it,
-    // but if a page only loads the script the map would collapse -- inject it once here.
     if (document.querySelector('link[href*="leaflet"]')) {
       return;
     }
@@ -240,7 +237,6 @@
     }
     ensureLeafletCss();
     if (!('IntersectionObserver' in window)) {
-      // No lazy loading available: draw only what the first screen shows.
       for (var i = 0; i < nodes.length; i++) {
         var rect = nodes[i].getBoundingClientRect();
         if (rect.top < window.innerHeight && rect.bottom > 0) {

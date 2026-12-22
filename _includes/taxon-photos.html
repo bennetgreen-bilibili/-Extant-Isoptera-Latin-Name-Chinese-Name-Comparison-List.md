@@ -1,20 +1,3 @@
-{%- comment -%}
-  分类单元（科 / 亚科 / 属）的照片：内联小节与「全部图片」页共用这一个 include。
-  参数：
-    kind    genus | subfamily | family
-    id      分类单元 id（如 termitidae / macrotermitinae / reticulitermes）
-    limit   展示张数：扁平预览时是全页上限；分组时是每个种的上限（默认 6，0 = 不限）
-    more    "1" 时输出小节标题与「查看全部」按钮（分类单元页上的内联预览）
-    grouped "1" 时按物种分组渲染（分类单元的「全部图片」页）；否则扁平预览
-  数据：_data/species_by_*.json（build_genus_index.py）给出该单元下的种（每项带 genus_id），
-        _data/species_photos/species/<属>.json 给出每种的照片（{拉丁学名: [照片]}）；两者都只含种，不含亚种。
-  为什么不直接全量渲染：白蚁科现有上千张照片，一次性输出会成为几千个 <img>。
-  所以分类单元页只给 6 张预览，独立页按种分组、每种再截 6 张，
-  更深的入口落在种级的 /species/<slug>/photos/（全量）。
-
-  三语分页（2026-11）：文案只输出页面语言那一份；站内链接（「全部图片」、种页）
-  一律加 LP = '' / '/en' / '/es' 前缀，指向同语言的页面。
-{%- endcomment -%}
 {%- assign tp_kind = include.kind | default: 'genus' -%}
 {%- assign tp_id = include.id -%}
 {%- assign tp_limit = include.limit | default: 6 | plus: 0 -%}

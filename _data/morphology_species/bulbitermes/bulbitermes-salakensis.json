@@ -1,17 +1,1 @@
-{
-  "zh_name": "萨拉山瓢白蚁",
-  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
-  "sources": [
-    {
-      "id": "S0879",
-      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
-      "locator": "Bulbitermes salakensis (Kemner) (key to imagoes)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征（有翅成虫）",
-      "text": "囟大而卵形；单眼与复眼间距等于其短径。触角第 3 节长于第 2 节，第 2 节略长于第 4 节。前胸背板前缘近直，两侧向后强收敛。量度（据 Kemner 1934，mm）：至唇端头长 1.45–1.52，头宽 1.31–1.32，前胸背板长 0.53–0.65、宽 1.16。"
-    }
-  ]
-}
+{"zh_name":"萨拉山瓢白蚁","note":"据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。","sources":[{"id":"S0879","citation":"Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.","locator":"Bulbitermes salakensis (Kemner) (key to imagoes)"}],"sections":[{"label":"鉴别特征（有翅成虫）","text":"囟大而卵形；单眼与复眼间距等于其短径。触角第 3 节长于第 2 节，第 2 节略长于第 4 节。前胸背板前缘近直，两侧向后强收敛。量度（据 Kemner 1934，mm）：至唇端头长 1.45–1.52，头宽 1.31–1.32，前胸背板长 0.53–0.65、宽 1.16。"}]}

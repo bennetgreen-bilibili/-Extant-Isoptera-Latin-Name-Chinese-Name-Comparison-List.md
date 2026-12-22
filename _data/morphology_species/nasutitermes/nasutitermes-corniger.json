@@ -1,17 +1,1 @@
-{
-  "zh_name": "具角象白蚁",
-  "note": "据 Scheffrahn 等 (2025) 中美洲象白蚁属兵蚁检索表整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0511",
-      "citation": "Scheffrahn R. H., Wang M., Bourguignon T., Rocha M. M. & Cancello E. M. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
-      "locator": "p. 170 (key)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头囊褐色至近黑色，头宽 > 0.9 mm；侧视鼻突后具 4 根刚毛、基部附近具 2 根刚毛；前胸背板背叶具众多长刚毛；腹背板表面被清晰可见的微毛。有翅成虫翅黑色；树栖巢表面不平、易碎。"
-    }
-  ]
-}
+{"zh_name":"具角象白蚁","note":"据 Scheffrahn 等 (2025) 中美洲象白蚁属兵蚁检索表整理，原文英文。","sources":[{"id":"S0511","citation":"Scheffrahn R. H., Wang M., Bourguignon T., Rocha M. M. & Cancello E. M. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.","locator":"p. 170 (key)"}],"sections":[{"label":"兵蚁","text":"头囊褐色至近黑色，头宽 > 0.9 mm；侧视鼻突后具 4 根刚毛、基部附近具 2 根刚毛；前胸背板背叶具众多长刚毛；腹背板表面被清晰可见的微毛。有翅成虫翅黑色；树栖巢表面不平、易碎。"}]}

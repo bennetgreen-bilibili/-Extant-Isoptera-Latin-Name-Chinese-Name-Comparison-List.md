@@ -1,17 +1,1 @@
-{
-  "zh_name": "闽华扭白蚊",
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "闽华扭白蚁兵蚁头壳呈淡黄色，上颚则为紫褐色，上唇显黄白色，触角连同胸腹部及足部亦为淡黄色。头部被毛甚密，额面毛发尤其丰茂，额腺孔前方具有一对交叉短毛，上唇脊部毛发较为丰长，前胸背板周缘毛发同样显著且修长。",
-      "es": "En el soldado de Sinocapritermes fujianensis la cápsula cefálica es amarillo pálido, las mandíbulas pardo purpúreo, el labro manifiestamente amarillo-blanquecino y la antena, junto con el tórax, el abdomen y las patas, también amarillo pálido. La cabeza está muy densamente pilosa, con la pilosidad especialmente abundante en la cara frontal; por delante de la fontanela hay un par de setas cortas cruzadas, la pilosidad de la cresta del labro es relativamente larga y abundante, y la pilosidad del borde del pronoto es igualmente conspicua y alargada."
-    }
-  ],
-  "sources": [
-    {
-      "id": "S0003",
-      "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
-      "locator": "第 358 号条目（701-800.txt 第 665 行）"
-    }
-  ]
-}
+{"zh_name":"闽华扭白蚊","sections":[{"label":"兵蚁","text":"闽华扭白蚁兵蚁头壳呈淡黄色，上颚则为紫褐色，上唇显黄白色，触角连同胸腹部及足部亦为淡黄色。头部被毛甚密，额面毛发尤其丰茂，额腺孔前方具有一对交叉短毛，上唇脊部毛发较为丰长，前胸背板周缘毛发同样显著且修长。","es":"En el soldado de Sinocapritermes fujianensis la cápsula cefálica es amarillo pálido, las mandíbulas pardo purpúreo, el labro manifiestamente amarillo-blanquecino y la antena, junto con el tórax, el abdomen y las patas, también amarillo pálido. La cabeza está muy densamente pilosa, con la pilosidad especialmente abundante en la cara frontal; por delante de la fontanela hay un par de setas cortas cruzadas, la pilosidad de la cresta del labro es relativamente larga y abundante, y la pilosidad del borde del pronoto es igualmente conspicua y alargada."}],"sources":[{"id":"S0003","citation":"黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.","locator":"第 358 号条目（701-800.txt 第 665 行）"}]}

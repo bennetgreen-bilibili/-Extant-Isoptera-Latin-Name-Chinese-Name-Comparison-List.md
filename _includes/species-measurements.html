@@ -1,5 +1,4 @@
 {%- include lang-path.html -%}
-{%- comment -%} 数据分片：_data/fauna_measurements/<属>/<slug>.json，值是条目本身；键＝属 id ＋ slug。 {%- endcomment -%}
 {%- assign _slug = path_no_lang | split: '/' | last -%}
 {%- assign _gid = page.genus_id | default: page.latin | split: ' ' | first | downcase -%}
 {%- assign fmeas = site.data.fauna_measurements[_gid][_slug] -%}

@@ -1,17 +1,1 @@
-{
-  "zh_name": "似鼻长象白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 9349475）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0909",
-      "citation": "Syaukani. 2016. Taxonomic Notes on Nasutitermes and Bulbitermes from the Sunda region. Zootaxa.",
-      "locator": "GBIF 9349475"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头囊去鼻突淡黄至黄色，鼻突较暗，触角略浅。头具 3–4 根散生刚毛，鼻突尖具短毛与 4 根刚毛；背视头囊圆形，后缘中央圆凸；连鼻突背缘侧视近直。触角 13 节，第 2 与第 4 节近等长，第 3 节明显长于第 4 节。"
-    }
-  ]
-}
+{"zh_name":"似鼻长象白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 9349475）整理，原文英文。","sources":[{"id":"S0909","citation":"Syaukani. 2016. Taxonomic Notes on Nasutitermes and Bulbitermes from the Sunda region. Zootaxa.","locator":"GBIF 9349475"}],"sections":[{"label":"兵蚁","text":"头囊去鼻突淡黄至黄色，鼻突较暗，触角略浅。头具 3–4 根散生刚毛，鼻突尖具短毛与 4 根刚毛；背视头囊圆形，后缘中央圆凸；连鼻突背缘侧视近直。触角 13 节，第 2 与第 4 节近等长，第 3 节明显长于第 4 节。"}]}

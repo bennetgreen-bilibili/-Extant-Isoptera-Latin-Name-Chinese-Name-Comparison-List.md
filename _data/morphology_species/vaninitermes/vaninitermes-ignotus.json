@@ -1,17 +1,1 @@
-{
-  "zh_name": "忽视瓦宁白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 11492789）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0904",
-      "citation": "Constantini J. P. & Rocha M. M. 2022. Updated taxonomy of Syntermitinae. Zootaxa.",
-      "locator": "GBIF 11492789"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "头圆形；复眼极大、半球形突出并达头腹缘；单眼大而突出，背视肾形、侧视椭圆形，近触及复眼；囟大、三角形；后唇基微凸。触角 15 节，第 3 < 4 = 5 < 6–8 节。颅缝与额唇基缝显著。"
-    }
-  ]
-}
+{"zh_name":"忽视瓦宁白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 11492789）整理，原文英文。","sources":[{"id":"S0904","citation":"Constantini J. P. & Rocha M. M. 2022. Updated taxonomy of Syntermitinae. Zootaxa.","locator":"GBIF 11492789"}],"sections":[{"label":"有翅成虫","text":"头圆形；复眼极大、半球形突出并达头腹缘；单眼大而突出，背视肾形、侧视椭圆形，近触及复眼；囟大、三角形；后唇基微凸。触角 15 节，第 3 < 4 = 5 < 6–8 节。颅缝与额唇基缝显著。"}]}

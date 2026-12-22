@@ -1,17 +1,1 @@
-{
-  "zh_name": "锈色新白蚁",
-  "note": "据 Hill (1942) 引录 Holmgren (1911) 原描述整理，原文德文。",
-  "sources": [
-    {
-      "id": "S0888",
-      "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. 479 pp.",
-      "locator": "Calotermes (Neotermes) ferrugineus Holmgren / part-001.txt"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "体锈黄褐色，腹面黄白至锈黄色；翅透明略带黄，前翅主脉黄褐色；毛极稀。头卵圆而厚，额微凹，无囟。复眼较小不突出；单眼小而卵圆，略斜，紧贴复眼。触角 18 节，第 3 节略长于第 2 节，第 4 节近等于第 2 节。前胸背板宽等于头宽，近矩形圆角，前缘凹入，后缘几乎不凹。亚前缘脉伸出翅鳞甚远；径脉伸过翅长之半；前翅径分脉具约 5 前枝，后翅 3–4 枝；中脉具约 4 条径分脉连脉；肘脉伸越翅端并具 8–10 枝（外枝分叉）。连翅长 13 mm，无翅长 6–6.5 mm；头长 1.86 mm，头宽 1.6 mm；前胸背板长 0.8 mm，宽 1.6 mm。"
-    }
-  ]
-}
+{"zh_name":"锈色新白蚁","note":"据 Hill (1942) 引录 Holmgren (1911) 原描述整理，原文德文。","sources":[{"id":"S0888","citation":"Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. 479 pp.","locator":"Calotermes (Neotermes) ferrugineus Holmgren / part-001.txt"}],"sections":[{"label":"有翅成虫","text":"体锈黄褐色，腹面黄白至锈黄色；翅透明略带黄，前翅主脉黄褐色；毛极稀。头卵圆而厚，额微凹，无囟。复眼较小不突出；单眼小而卵圆，略斜，紧贴复眼。触角 18 节，第 3 节略长于第 2 节，第 4 节近等于第 2 节。前胸背板宽等于头宽，近矩形圆角，前缘凹入，后缘几乎不凹。亚前缘脉伸出翅鳞甚远；径脉伸过翅长之半；前翅径分脉具约 5 前枝，后翅 3–4 枝；中脉具约 4 条径分脉连脉；肘脉伸越翅端并具 8–10 枝（外枝分叉）。连翅长 13 mm，无翅长 6–6.5 mm；头长 1.86 mm，头宽 1.6 mm；前胸背板长 0.8 mm，宽 1.6 mm。"}]}

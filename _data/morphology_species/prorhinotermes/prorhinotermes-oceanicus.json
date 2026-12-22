@@ -1,17 +1,1 @@
-{
-  "zh_name": "海洋原鼻白蚁",
-  "note": "据 Wasmann (1902) 原始描述（原组合 Arrhinotermes oceanicus）改写，原文德文；由 Internet Archive OCR 文本核读。",
-  "sources": [
-    {
-      "id": "S0868",
-      "citation": "Wasmann E. 1902. Termiten, Termitophilen und Myrmekophilen gesammelt auf Ceylon. Zoologische Jahrbücher (Abteilung für Systematik) 17: 99–164.",
-      "locator": "p. 139, Arrhinotermes oceanicus n. sp."
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "无翅体长 4–4.5 mm，连翅长 9–9.5 mm。近缘于东印度的 P. inopinatus/heimi 类群，但更小、更光亮且更光滑无毛，头略长，前胸更宽，缘域端具 3–4 条弱横脉。光亮黄褐色，头与前胸如抛光，腹部疏被长毛。头圆卵形，略长于宽；囟呈开放小点；单眼极小，靠近复眼；唇基具浅中沟。触角向端加粗，各节排列极密，第 3、4 节短于第 2 节。翅膜薄如皱褶丝纸，密具麻点，仅前缘脉与亚前缘脉深色清晰。"
-    }
-  ]
-}
+{"zh_name":"海洋原鼻白蚁","note":"据 Wasmann (1902) 原始描述（原组合 Arrhinotermes oceanicus）改写，原文德文；由 Internet Archive OCR 文本核读。","sources":[{"id":"S0868","citation":"Wasmann E. 1902. Termiten, Termitophilen und Myrmekophilen gesammelt auf Ceylon. Zoologische Jahrbücher (Abteilung für Systematik) 17: 99–164.","locator":"p. 139, Arrhinotermes oceanicus n. sp."}],"sections":[{"label":"有翅成虫","text":"无翅体长 4–4.5 mm，连翅长 9–9.5 mm。近缘于东印度的 P. inopinatus/heimi 类群，但更小、更光亮且更光滑无毛，头略长，前胸更宽，缘域端具 3–4 条弱横脉。光亮黄褐色，头与前胸如抛光，腹部疏被长毛。头圆卵形，略长于宽；囟呈开放小点；单眼极小，靠近复眼；唇基具浅中沟。触角向端加粗，各节排列极密，第 3、4 节短于第 2 节。翅膜薄如皱褶丝纸，密具麻点，仅前缘脉与亚前缘脉深色清晰。"}]}

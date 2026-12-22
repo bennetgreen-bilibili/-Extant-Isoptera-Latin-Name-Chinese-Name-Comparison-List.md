@@ -1,17 +1,1 @@
-{
-  "note": "Compilado de Goellner (1931), descripción original.",
-  "sections": [
-    {
-      "label": "Imago",
-      "text": "Pardo a pardo negruzco, longitud total 9–10 mm (menor que R. flavipes, mayor que R. hageni y R. virginicus). Vértice y frente pardo negruzcos, occipucio más claro; mitad anterior del clípeo blanquecina y posterior pardo amarillenta; fémures pardo oliváceos, tibias y tarsos blanco amarillentos claros. Ocelos separados del ojo por menos de su diámetro. Pronoto relativamente estrecho."
-    },
-    {
-      "label": "Soldado",
-      "text": "Menor que R. flavipes. Cabeza amarillo clara, mandíbulas pardo oscuras, antenas amarillentas; cabeza con pilosidad dispersa, abdomen muy piloso. Cabeza alargada, sin mandíbulas menos del doble de larga que ancha, lados paralelos, borde posterior anchamente redondeado; fontanela distinta pero no prominente; frente biconvexa con depresión media somera. Antenas de 14–16 artejos. Gula estrechada posteriormente (ancho máximo más del doble del mínimo)."
-    },
-    {
-      "label": "Obrera",
-      "text": "Blanquecina, menor que R. flavipes, longitud 4.12–5.02 mm; ancho cefálico 0.947–1.00 mm, cabeza con mandíbulas 1.28 mm."
-    }
-  ]
-}
+{"note":"Compilado de Goellner (1931), descripción original.","sections":[{"label":"Imago","text":"Pardo a pardo negruzco, longitud total 9–10 mm (menor que R. flavipes, mayor que R. hageni y R. virginicus). Vértice y frente pardo negruzcos, occipucio más claro; mitad anterior del clípeo blanquecina y posterior pardo amarillenta; fémures pardo oliváceos, tibias y tarsos blanco amarillentos claros. Ocelos separados del ojo por menos de su diámetro. Pronoto relativamente estrecho."},{"label":"Soldado","text":"Menor que R. flavipes. Cabeza amarillo clara, mandíbulas pardo oscuras, antenas amarillentas; cabeza con pilosidad dispersa, abdomen muy piloso. Cabeza alargada, sin mandíbulas menos del doble de larga que ancha, lados paralelos, borde posterior anchamente redondeado; fontanela distinta pero no prominente; frente biconvexa con depresión media somera. Antenas de 14–16 artejos. Gula estrechada posteriormente (ancho máximo más del doble del mínimo)."},{"label":"Obrera","text":"Blanquecina, menor que R. flavipes, longitud 4.12–5.02 mm; ancho cefálico 0.947–1.00 mm, cabeza con mandíbulas 1.28 mm."}]}

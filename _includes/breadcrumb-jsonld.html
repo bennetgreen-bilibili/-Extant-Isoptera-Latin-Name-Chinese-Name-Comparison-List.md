@@ -1,14 +1,3 @@
-{%- comment -%}
-  面包屑结构化数据（BreadcrumbList）。大多数页面只有「首页 › 本页」两级，由模板兜底生成；
-  新生成的分类聚合页（family/、subfamily/、genus/）在 front matter 里写 breadcrumb 列表，
-  不含首页（本模板自动补第一项），例如：
-    breadcrumb:
-      - name: 名录
-        url: /list/
-      - name: 白蚁科 Termitidae
-        url: /family/termitidae/
-  首页不输出（首页没有上级）。
-{%- endcomment -%}
 {%- if page.url != '/' -%}
 {%- assign home_url = '/' -%}
 {%- assign home_name = '首页' -%}

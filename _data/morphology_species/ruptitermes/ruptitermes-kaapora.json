@@ -1,17 +1,1 @@
-{
-  "zh_name": "森林腹爆白蚁",
-  "note": "据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8514876）原描述整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0897",
-      "citation": "Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.",
-      "locator": "GBIF 8514876"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "头囊红褐色，触角窝周较浅、单眼周较暗，具多根长刚毛并密被短毛（约为刚毛长 1/5）；复眼圆而较小；囟椭圆形、小而白色；单眼小、远离复眼；后唇基大而隆起，褐黄色，显著浅于头。触角黄色。前胸背板浅褐色、略浅于头，前缘凹。"
-    }
-  ]
-}
+{"zh_name":"森林腹爆白蚁","note":"据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8514876）原描述整理，原文英文。","sources":[{"id":"S0897","citation":"Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.","locator":"GBIF 8514876"}],"sections":[{"label":"有翅成虫","text":"头囊红褐色，触角窝周较浅、单眼周较暗，具多根长刚毛并密被短毛（约为刚毛长 1/5）；复眼圆而较小；囟椭圆形、小而白色；单眼小、远离复眼；后唇基大而隆起，褐黄色，显著浅于头。触角黄色。前胸背板浅褐色、略浅于头，前缘凹。"}]}

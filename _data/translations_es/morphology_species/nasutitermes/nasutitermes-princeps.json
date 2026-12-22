@@ -1,13 +1,1 @@
-{
-  "note": "Adaptado de Hill (1942), Termites (Isoptera) from the Australian Region, originalmente en inglés.",
-  "sections": [
-    {
-      "label": "Alado",
-      "text": "Medidas del cotipo (mm): con alas 17,00+, cabeza al labro 2,16, anchura cefálica 1,83, ojo 0,77, ocelo 0,22, pronoto 0,88 × 1,54, postclípeo 0,22 × 0,68; fontanela pequeña, estrecha, bifurcada adelante."
-    },
-    {
-      "label": "Soldado",
-      "text": "Especie mediana, cabeza pardo muy oscuro, nasa casi negra con punta rojiza (~2/5 del largo cefálico). Perfil casi recto; vista dorsal muy redondeada, hemisférica atrás. Antenas de 13 artejos, el 3.º notablemente mayor que el 2.º y el 4.º. Mandíbulas con puntas bien desarrolladas. Medidas (mm): total 4,50–5,00, cabeza con nasa 1,70–1,94, anchura cefálica 1,10–1,32, pronoto 0,51–0,66."
-    }
-  ]
-}
+{"note":"Adaptado de Hill (1942), Termites (Isoptera) from the Australian Region, originalmente en inglés.","sections":[{"label":"Alado","text":"Medidas del cotipo (mm): con alas 17,00+, cabeza al labro 2,16, anchura cefálica 1,83, ojo 0,77, ocelo 0,22, pronoto 0,88 × 1,54, postclípeo 0,22 × 0,68; fontanela pequeña, estrecha, bifurcada adelante."},{"label":"Soldado","text":"Especie mediana, cabeza pardo muy oscuro, nasa casi negra con punta rojiza (~2/5 del largo cefálico). Perfil casi recto; vista dorsal muy redondeada, hemisférica atrás. Antenas de 13 artejos, el 3.º notablemente mayor que el 2.º y el 4.º. Mandíbulas con puntas bien desarrolladas. Medidas (mm): total 4,50–5,00, cabeza con nasa 1,70–1,94, anchura cefálica 1,10–1,32, pronoto 0,51–0,66."}]}

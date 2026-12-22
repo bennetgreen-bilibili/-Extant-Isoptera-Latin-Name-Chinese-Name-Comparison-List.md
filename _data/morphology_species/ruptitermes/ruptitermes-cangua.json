@@ -1,17 +1,1 @@
-{
-  "zh_name": "圆头腹爆白蚁",
-  "note": "据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8644153）原描述整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0897",
-      "citation": "Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.",
-      "locator": "GBIF 8644153"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁",
-      "text": "头囊大而圆，红褐色，前部较浅，疏生大小不一的刚毛与毛；后唇基扁平，浅褐色，每叶具 2–3 根刚毛；囟大而圆凸，较头浅，边界模糊。左上颚切口约 60°。胸背板浅褐色；前足基节前表面沿椭圆线具 10 枚以上刺状刚毛（外侧者较大）；中、后足基节无刺状刚毛；前胫节中度膨大。"
-    }
-  ]
-}
+{"zh_name":"圆头腹爆白蚁","note":"据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8644153）原描述整理，原文英文。","sources":[{"id":"S0897","citation":"Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.","locator":"GBIF 8644153"}],"sections":[{"label":"工蚁","text":"头囊大而圆，红褐色，前部较浅，疏生大小不一的刚毛与毛；后唇基扁平，浅褐色，每叶具 2–3 根刚毛；囟大而圆凸，较头浅，边界模糊。左上颚切口约 60°。胸背板浅褐色；前足基节前表面沿椭圆线具 10 枚以上刺状刚毛（外侧者较大）；中、后足基节无刺状刚毛；前胫节中度膨大。"}]}

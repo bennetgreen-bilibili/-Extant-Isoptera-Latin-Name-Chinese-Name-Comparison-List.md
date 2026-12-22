@@ -1,17 +1,1 @@
-{
-  "zh_name": "马达加斯加双裂白蚁",
-  "note": "据 Wasmann (1897) 原始拉丁文诊断（原组合 Calotermes madagascariensis）改写；由 Internet Archive OCR 文本核读。",
-  "sources": [
-    {
-      "id": "S0520",
-      "citation": "Wasmann E. 1897. Termiten von Madagaskar und Ostafrika. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 21: 137–182.",
-      "locator": "pp. 153–154, Calotermes madagascariensis n. sp."
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "锈红色，光亮，近无毛（仅具极少直立长毛）；唇基、触角与足淡黄。头长略大于宽，圆形。前胸背板不宽于头且明显较短，方形、宽大于长，前缘几乎不凹，后缘近直、中央微凹。触角略长于头，向端几乎不加粗。翅透明，前缘脉、亚前缘脉及二者间横脉沥青色；前缘脉与亚前缘脉间有 3–7 条横脉（第 1 条极长，自翅鳞达翅中部）；中脉近亚前缘脉并平行直达翅端，中后部向亚前缘脉发出 4–5 条横脉；亚中脉远离中脉并平行，向后缘发出 13–15 条支脉。量度（mm）：连翅体长 11–12，无翅 5–6。"
-    }
-  ]
-}
+{"zh_name":"马达加斯加双裂白蚁","note":"据 Wasmann (1897) 原始拉丁文诊断（原组合 Calotermes madagascariensis）改写；由 Internet Archive OCR 文本核读。","sources":[{"id":"S0520","citation":"Wasmann E. 1897. Termiten von Madagaskar und Ostafrika. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 21: 137–182.","locator":"pp. 153–154, Calotermes madagascariensis n. sp."}],"sections":[{"label":"有翅成虫","text":"锈红色，光亮，近无毛（仅具极少直立长毛）；唇基、触角与足淡黄。头长略大于宽，圆形。前胸背板不宽于头且明显较短，方形、宽大于长，前缘几乎不凹，后缘近直、中央微凹。触角略长于头，向端几乎不加粗。翅透明，前缘脉、亚前缘脉及二者间横脉沥青色；前缘脉与亚前缘脉间有 3–7 条横脉（第 1 条极长，自翅鳞达翅中部）；中脉近亚前缘脉并平行直达翅端，中后部向亚前缘脉发出 4–5 条横脉；亚中脉远离中脉并平行，向后缘发出 13–15 条支脉。量度（mm）：连翅体长 11–12，无翅 5–6。"}]}

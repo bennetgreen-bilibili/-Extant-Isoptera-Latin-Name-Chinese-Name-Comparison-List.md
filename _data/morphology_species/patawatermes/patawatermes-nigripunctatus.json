@@ -1,17 +1,1 @@
-{
-  "zh_name": "黑点帕塔瓦白蚁",
-  "note": "据 Emerson (1925) 以 Anoplotermes (Anoplotermes) nigripunctatus sp. nov. 原描述整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0083",
-      "citation": "Emerson A. E. 1925. The Termites of Kartabo, Bartica District, British Guiana. Zoologica (New York) 6(4): 291–459.",
-      "locator": "pp. 426–427, Anoplotermes (Anoplotermes) nigripunctatus sp. nov."
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "蚁后：头深褐色，卵圆形；囟暗于头色，小而易见。触角浅色，第 3 节小，第 4 节短于第 2 节。复眼较小（径 0.28 mm），距头下缘不甚近；单眼中等大，距复眼约为其自身长度。后唇基略浅于头，中线极微弱。前胸背板近与头同暗，中央具 T 形浅斑，长 0.57–0.58 mm、宽 0.90–1.00 mm。中、后胸背板后缘窄而深凹。头长 1.25–1.33 mm，宽 1.06–1.16 mm；后足胫节长 1.30 mm。蚁后全长 40.00 mm，腹宽 6.00 mm。"
-    }
-  ]
-}
+{"zh_name":"黑点帕塔瓦白蚁","note":"据 Emerson (1925) 以 Anoplotermes (Anoplotermes) nigripunctatus sp. nov. 原描述整理，原文英文。","sources":[{"id":"S0083","citation":"Emerson A. E. 1925. The Termites of Kartabo, Bartica District, British Guiana. Zoologica (New York) 6(4): 291–459.","locator":"pp. 426–427, Anoplotermes (Anoplotermes) nigripunctatus sp. nov."}],"sections":[{"label":"有翅成虫","text":"蚁后：头深褐色，卵圆形；囟暗于头色，小而易见。触角浅色，第 3 节小，第 4 节短于第 2 节。复眼较小（径 0.28 mm），距头下缘不甚近；单眼中等大，距复眼约为其自身长度。后唇基略浅于头，中线极微弱。前胸背板近与头同暗，中央具 T 形浅斑，长 0.57–0.58 mm、宽 0.90–1.00 mm。中、后胸背板后缘窄而深凹。头长 1.25–1.33 mm，宽 1.06–1.16 mm；后足胫节长 1.30 mm。蚁后全长 40.00 mm，腹宽 6.00 mm。"}]}

@@ -1,13 +1,1 @@
-{
-  "note": "Adapted from Scheffrahn (2024), Check List 20(3): 700–705 (citing Snyder 1926 and describing worker EVA), originally in English.",
-  "sections": [
-    {
-      "label": "Diagnosis (soldier)",
-      "text": "Very small species; nasus broadly conical in dorsal view (basal width >1/3 maximum head width). Compared with sympatric C. pallidus: less robust nasus, front of head at base of nasus less elevated, third antennal segment relatively longer, head capsule slightly constricted behind antennae, and nasus noticeably paler in the field."
-    },
-    {
-      "label": "Worker (enteric valve)",
-      "text": "Enteric valve armature (EVA) consisting of three major cushions (each with 8–10 small basal spines and a crown of 4–5 larger spines) and three smaller less sclerotized cushions (one larger with ~8 small spines and 3–4 crown spines, and two smaller with ~8 small spines in total)."
-    }
-  ]
-}
+{"note":"Adapted from Scheffrahn (2024), Check List 20(3): 700–705 (citing Snyder 1926 and describing worker EVA), originally in English.","sections":[{"label":"Diagnosis (soldier)","text":"Very small species; nasus broadly conical in dorsal view (basal width >1/3 maximum head width). Compared with sympatric C. pallidus: less robust nasus, front of head at base of nasus less elevated, third antennal segment relatively longer, head capsule slightly constricted behind antennae, and nasus noticeably paler in the field."},{"label":"Worker (enteric valve)","text":"Enteric valve armature (EVA) consisting of three major cushions (each with 8–10 small basal spines and a crown of 4–5 larger spines) and three smaller less sclerotized cushions (one larger with ~8 small spines and 3–4 crown spines, and two smaller with ~8 small spines in total)."}]}

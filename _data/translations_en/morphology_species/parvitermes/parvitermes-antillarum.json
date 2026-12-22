@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Diagnostic characters",
-   "text": "Originally placed in Velocitermes and transferred to Parvitermes by Roisin et al. (1996). Soldier dimorphic, major soldiers common; antennae 12 or 13-segmented in minor soldiers and 14 or 15-segmented in major soldiers; worker antennae 14 or 15-segmented; body darkly pigmented, similar to P. toussainti."
-  },
-  {
-   "label": "Soldier",
-   "text": "Dimorphic; antennae 12 or 13-segmented in minor soldiers and 14 or 15-segmented in major soldiers; head capsule variably constricted behind the antennal sockets; mandibular points generally present; major soldiers common."
-  },
-  {
-   "label": "Worker",
-   "text": "Antennae 14 or 15-segmented; molar plate with 4-5 ridges distal to the basal notch, 6-8 in total; remaining worker characters similar to P. brooksi."
-  }
- ],
- "note": "Roisin et al. (1996) transferred Velocitermes antillarum to Parvitermes on worker morphology and noted that its dark pigmentation resembles that of P. toussainti."
-}
+{"sections":[{"label":"Diagnostic characters","text":"Originally placed in Velocitermes and transferred to Parvitermes by Roisin et al. (1996). Soldier dimorphic, major soldiers common; antennae 12 or 13-segmented in minor soldiers and 14 or 15-segmented in major soldiers; worker antennae 14 or 15-segmented; body darkly pigmented, similar to P. toussainti."},{"label":"Soldier","text":"Dimorphic; antennae 12 or 13-segmented in minor soldiers and 14 or 15-segmented in major soldiers; head capsule variably constricted behind the antennal sockets; mandibular points generally present; major soldiers common."},{"label":"Worker","text":"Antennae 14 or 15-segmented; molar plate with 4-5 ridges distal to the basal notch, 6-8 in total; remaining worker characters similar to P. brooksi."}],"note":"Roisin et al. (1996) transferred Velocitermes antillarum to Parvitermes on worker morphology and noted that its dark pigmentation resembles that of P. toussainti."}

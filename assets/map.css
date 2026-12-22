@@ -1,12 +1,3 @@
-/* ===== 分布图 · distribution maps =====
-   Used on the checklist pages (/list/, /en/list/, /es/list/), on every species
-   page, and on the /family/, /subfamily/, /genus/ hub pages: each family /
-   subfamily / genus / species block carries one Leaflet map.
-   Leaflet itself comes from assets/vendor/leaflet/leaflet.css; this file styles
-   the inline blocks, the lazy map containers, the legend and the method note.
-   Token names (--card, --line, --accent, …) come from assets/custom.css. */
-
-/* 内嵌地图块：科 / 亚科 / 属标题下方的一张图 */
 .distribution-inline{
   margin:1.1em 0 1.6em;
   padding:12px 12px 10px;
@@ -20,8 +11,6 @@
   background:var(--accent-softer);
 }
 
-/* 地图容器：未进入视口时只是一个占位块，不会请求任何瓦片。
-   窗口刻意做大：1° 网格点在更大的画布上更容易分辨采样格局。 */
 .distribution-map{
   position:relative;
   height:460px;
@@ -78,7 +67,6 @@
   white-space:nowrap;
 }
 
-/* 图例（Leaflet 控件内的一个小盒子） */
 .map-legend{
   background:rgba(255,255,255,.94);
   color:#22302a;
@@ -113,7 +101,6 @@
   font-variant-numeric:tabular-nums;
 }
 
-/* Leaflet 与站点风格的衔接 */
 .distribution-map .leaflet-container{
   font-family:var(--font-sans);
   background:#dfe7dd;
@@ -133,7 +120,6 @@
   line-height:1.4;
 }
 
-/* 名录页顶部的「分布图怎么读」折叠说明 */
 .distribution-method{
   margin:1.4em 0;
   padding:12px 16px;
@@ -165,7 +151,6 @@
 }
 .distribution-method-list li{margin:.25em 0}
 
-/* 物种页的种级地图 */
 .species-map{
   margin:1.8em 0 1.4em;
 }
@@ -200,11 +185,9 @@
   .distribution-inline-subfamily .distribution-map,
   .distribution-inline-genus .distribution-map,
   .distribution-map-species{height:300px}
-  /* 小地图上三行图例原本占掉右三分之一，字号提到 12px 收窄内边距，别盖住点位 */
   .map-legend{font-size:12px;line-height:1.35;padding:6px 8px;max-width:132px}
 }
 
-/* 减少动效偏好：Leaflet 的缩放动画（若浏览器开启）不应影响阅读 */
 @media (prefers-reduced-motion:reduce){
   .distribution-map .leaflet-zoom-animated{
     transition:none;

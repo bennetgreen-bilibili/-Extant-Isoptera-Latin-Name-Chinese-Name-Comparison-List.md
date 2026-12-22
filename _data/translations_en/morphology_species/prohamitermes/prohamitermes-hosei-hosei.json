@@ -1,13 +1,1 @@
-{
-  "note": "Adapted from Ahmad (1958), Key to the Indomalayan termites (Biologia 4: 33–198), originally in English.",
-  "sections": [
-    {
-      "label": "Diagnosis (imago)",
-      "text": "Antennae 16 articles; eyes small and bulging; ocelli separated from eyes by less than their long diameter; pronotum straight anteriorly and shallowly emarginate posteriorly; body length with wings 7.75 mm (Holmgren 1913)."
-    },
-    {
-      "label": "Diagnosis (soldier)",
-      "text": "Antennae 15 articles, 2nd–4th subequal; larger species; postmentum arched; pronotum distinctly indented anteriorly. Measurements (Holmgren 1913, mm): head with mandibles 2.85, without mandibles 2.09, width 1.82, pronotum width 1.14."
-    }
-  ]
-}
+{"note":"Adapted from Ahmad (1958), Key to the Indomalayan termites (Biologia 4: 33–198), originally in English.","sections":[{"label":"Diagnosis (imago)","text":"Antennae 16 articles; eyes small and bulging; ocelli separated from eyes by less than their long diameter; pronotum straight anteriorly and shallowly emarginate posteriorly; body length with wings 7.75 mm (Holmgren 1913)."},{"label":"Diagnosis (soldier)","text":"Antennae 15 articles, 2nd–4th subequal; larger species; postmentum arched; pronotum distinctly indented anteriorly. Measurements (Holmgren 1913, mm): head with mandibles 2.85, without mandibles 2.09, width 1.82, pronotum width 1.14."}]}

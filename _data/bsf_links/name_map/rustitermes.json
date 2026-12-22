@@ -1,13 +1,1 @@
-{
- "Rustitermes boteroi": {
-  "label": "",
-  "match": null,
-  "notes": "",
-  "otu": null,
-  "status": "missing",
-  "url": null,
-  "valid_label": null,
-  "valid_otu": null,
-  "verified": false
- }
-}
+{"Rustitermes boteroi":{"label":"","match":null,"notes":"","otu":null,"status":"missing","url":null,"valid_label":null,"valid_otu":null,"verified":false}}

@@ -1,4 +1,3 @@
-/* ===== 标本鉴定检索器 v2 · 层级展开与智能收敛 · assets/identify.js ===== */
 (function () {
   "use strict";
 
@@ -282,17 +281,17 @@
 
   const state = {
     moduleId: "higher_taxa",
-    caste: "soldier", // soldier | alate | worker (all castes' selections are always remembered & combined)
+    caste: "soldier",
     realm: "",
     province: "",
-    geoMode: "soft", // soft | pure | strict
+    geoMode: "soft",
     tolerance: 0,
-    selected: {}, // { charId: stateId | number }
-    openPopover: null, // null | 'scope' | 'geo' | 'tol'
+    selected: {},
+    openPopover: null,
     expandedFamilies: { termitidae: true },
-    openGroups: {}, // { groupId: true }
+    openGroups: {},
     mutedOpen: false,
-    expandedGenera: {}, // { genusId: true } when list is compact (>8)
+    expandedGenera: {},
     compareIds: [],
     compareOpen: false,
     compareDiffOnly: true,
@@ -304,7 +303,7 @@
     speciesGeoOnly: false,
     speciesCompareIds: [],
     speciesCompareOpen: false,
-    soldierMorph: "all" // all | major | medium | minor
+    soldierMorph: "all"
   };
 
   let CORE = null;
@@ -461,7 +460,6 @@
     if (known < 2) return 0;
     const vals = Object.values(counts);
     if (vals.length <= 1) return 0;
-    // 若存在某个状态覆盖所有已知属且没有其他切分价值
     if (vals.every(v => v === known)) return 0;
     const total = vals.reduce((s, v) => s + v, 0);
     let entropy = 0;
@@ -515,7 +513,6 @@
             const exp = !!state.expandedFamilies[fam.id];
             const isAct = fam.module_id && fam.module_id === state.moduleId;
             const clickable = !!fam.module_id;
-            // 无自身模块但有亚科的科（如白蚁科）：行本身是可展开分组，不是"待录入"
             const groupOnly = hasSub && !clickable;
             const label = LANG === "zh-CN" ? `${fam.zh} <i>${fam.latin}</i>` : `<i>${fam.latin}</i>`;
             const rowAttr = clickable ? `data-pick-module="${esc(fam.module_id)}"` : (hasSub ? `data-toggle-fam="${esc(fam.id)}"` : "");
@@ -593,7 +590,6 @@
   function renderTopBar(mod, sv) {
     const tolText = state.tolerance === 0 ? T.tol0 : state.tolerance === 1 ? T.tol1 : T.tol2;
     const modShort = tr(mod.title).split("—")[0].split("分属")[0].trim();
-    // Count active selections per caste so switching tabs shows remembered counts
     let soldierSelCnt = 0;
     let alateSelCnt = 0;
     let workerSelCnt = 0;
@@ -745,7 +741,6 @@
     const gains = {};
     visibleChars.forEach(c => { gains[c.id] = computeGain(c, strictGenera); });
 
-    // Top-2 推荐下一步（未选择且有区分力，优先 L1）
     const recChars = visibleChars
       .filter(c => selList(state.selected[c.id]).length === 0 && gains[c.id] >= 0.15)
       .sort((a, b) => {
@@ -757,7 +752,6 @@
 
     const recIds = new Set(recChars.map(c => c.id));
 
-    // 分离有区分力/已选性状 vs 已收敛（零区分力且未选）性状
     const activeChars = [];
     const mutedChars = [];
     for (const c of visibleChars) {
@@ -769,7 +763,6 @@
       }
     }
 
-    // 按解剖部位分组（排除已在「推荐下一步」中展示的性状，避免重复）
     const groups = (mod.groups || []).filter(g => state.caste === "both" || g.caste === state.caste);
     const byGroup = {};
     for (const c of activeChars) {
@@ -898,7 +891,6 @@
     return entropy * (known / speciesList.length);
   }
 
-  // Spanish snippets live in `snippets_es` alongside the Chinese `snippets`; merge per key.
   function spSnippets(sp) {
     const zh = (sp && sp.snippets) || {};
     if (LANG !== "es") return zh;
@@ -1127,13 +1119,11 @@
     const { activeCaste, genusMorphsSet, hasSoldierMorphs, allMeasKeys, shownMeasKeys, activeSpChars, hasGeoSel, selectedSpTraitEntries } = sv;
     const termMap = CORE.measure_terms || {};
 
-    // Top-2 recommended discriminating species traits
     const recSpChars = activeSpChars
       .filter(x => selList(state.speciesTraits[x.charDef.id]).length === 0 && x.gain >= 0.15)
       .slice(0, 2);
     const recSpIds = new Set(recSpChars.map(x => x.charDef.id));
 
-    // Group remaining species traits by anatomical region (excluding those already in recSpChars)
     const byGrp = {};
     for (const item of activeSpChars) {
       if (recSpIds.has(item.charDef.id)) continue;
@@ -1364,9 +1354,7 @@
             if (matchedTraits > 0) spDots.push(`<span class="id-dot id-dot-ok">${matchedTraits} ${esc(T.speciesMatched)}</span>`);
             if (conflicts && conflicts.length > 0) spDots.push(`<span class="id-dot id-dot-danger">${conflicts.length} ${esc(T.diagConflict)}</span>`);
             if (hasGeoSel && inGeo) spDots.push(`<span class="id-dot id-dot-ok">${esc(T.geoIn)}</span>`);
-            // Show top 3 discriminating traits recorded on this species for quick visual confirmation
             const traitTags = [];
-            // 单种属或全属同态时 activeSpChars 为空，仍回退展示该种已记录性状，避免整行无标签
             const tagSource = sv.activeSpChars.length
               ? sv.activeSpChars
               : (CORE.species_characters || []).filter(c => c.caste === activeCaste).map(c => ({ charDef: c }));
@@ -1514,7 +1502,6 @@
   }
 
   function bindEvents() {
-    // Popover toggles
     root.querySelectorAll("[data-open-pop]").forEach(btn => {
       btn.addEventListener("click", e => {
         e.stopPropagation();
@@ -1554,7 +1541,6 @@
       });
     });
 
-    // Caste segmented buttons
     root.querySelectorAll("[data-caste]").forEach(btn => {
       btn.addEventListener("click", () => {
         state.caste = btn.dataset.caste;
@@ -1562,7 +1548,6 @@
       });
     });
 
-    // Geo popover inputs
     const realmSel = document.getElementById("id-pop-realm");
     if (realmSel) realmSel.addEventListener("change", () => { state.realm = realmSel.value; state.province = ""; render(); });
     const provSel = document.getElementById("id-pop-prov");
@@ -1574,7 +1559,6 @@
       r.addEventListener("change", () => { state.tolerance = Number(r.value); state.openPopover = null; render(); });
     });
 
-    // Reset & share
     const resetBtn = document.getElementById("id-btn-reset");
     if (resetBtn) {
       resetBtn.addEventListener("click", () => {
@@ -1599,7 +1583,6 @@
       });
     }
 
-    // Sidebar accordion & muted drawer
     root.querySelectorAll("[data-toggle-group]").forEach(btn => {
       btn.addEventListener("click", () => {
         const gid = btn.dataset.toggleGroup;
@@ -1610,7 +1593,6 @@
     const mutedBtn = document.getElementById("id-toggle-muted");
     if (mutedBtn) mutedBtn.addEventListener("click", () => { state.mutedOpen = !state.mutedOpen; render(); });
 
-    // Trait selection
     root.querySelectorAll("[data-char][data-state]").forEach(btn => {
       btn.addEventListener("click", () => {
         const cid = btn.dataset.char;
@@ -1636,7 +1618,6 @@
       });
     });
 
-    // Genus row expand & compare
     root.querySelectorAll("[data-toggle-genus]").forEach(el => {
       el.addEventListener("click", () => {
         const gid = el.dataset.toggleGenus;
@@ -1663,7 +1644,6 @@
     const togDiff = document.getElementById("id-btn-toggle-diff");
     if (togDiff) togDiff.addEventListener("click", () => { state.compareDiffOnly = !state.compareDiffOnly; render(); });
 
-    // Species drilldown
     root.querySelectorAll("[data-open-species]").forEach(btn => {
       btn.addEventListener("click", () => {
         const gid = btn.dataset.openSpecies;

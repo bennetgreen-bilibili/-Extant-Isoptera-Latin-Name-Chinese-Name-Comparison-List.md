@@ -1,17 +1,1 @@
-{
-  "zh_name": "光背象白蚁",
-  "note": "据 Scheffrahn 等 (2025) 中美洲象白蚁属兵蚁检索表整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0511",
-      "citation": "Scheffrahn R. H., Wang M., Bourguignon T., Rocha M. M. & Cancello E. M. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
-      "locator": "p. 170 (key)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头囊黄色，背视卵圆形（区别于头橙色、背视三角形的 N. aurantius 及头褐至近黑的其他中美洲同属种）。"
-    }
-  ]
-}
+{"zh_name":"光背象白蚁","note":"据 Scheffrahn 等 (2025) 中美洲象白蚁属兵蚁检索表整理，原文英文。","sources":[{"id":"S0511","citation":"Scheffrahn R. H., Wang M., Bourguignon T., Rocha M. M. & Cancello E. M. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.","locator":"p. 170 (key)"}],"sections":[{"label":"兵蚁","text":"头囊黄色，背视卵圆形（区别于头橙色、背视三角形的 N. aurantius 及头褐至近黑的其他中美洲同属种）。"}]}

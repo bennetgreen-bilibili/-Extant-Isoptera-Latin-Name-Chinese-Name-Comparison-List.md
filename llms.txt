@@ -1,96 +1,88 @@
 # 现存等翅下目（白蚁）拉丁学名—中文正名对照名录
 
-> 本文件是 llms.txt：面向 AI 助手的站点说明，见 https://llmstxt.org/
+> 本文件遵循 llms.txt 规范，面向 AI 助手提供站点说明：https://llmstxt.org/
 
 ## 站点简介
-本站收录现存等翅下目（白蚁）全部现生类群的中文正名与拉丁学名对照名录（2026-12-11 正式版），共 13 科、18 亚科、326 属、3021 种、68 亚种。每条含模式种标记（*）与分布信息；文末附 77 篇参考文献（含 DOI）。作者：班奈特格林（bilibili）。免费发布，注明作者可随意参考使用。
+现存等翅下目（白蚁）全部现生类群的三语对照名录（2026.12.11 版）：13 科、18 亚科、326 属、3021 种、68 亚种。含模式种标记、分布、次异名与 77 篇参考文献（含 DOI）。作者：班奈特格林（bilibili）。数据以 CC BY 4.0 发布。
 
-站点提供三种语言版本，页面结构一一对应：中文（站点根目录）、英文（/en/）、西班牙文（/es/）。
+三语版本结构一一对应：中文（`/`）、English（`/en/`）、Español（`/es/`）。
 
 ## 关键页面（中文）
-- [首页（简介 + 页面导航）](https://termite-extant-isoptera.org/)
-- [名录索引（分类框架说明 + 按科浏览 + 支系—科两层入口；逐条名录在科／亚科／属页面，科页与属页标题下方内嵌 GBIF 1° 网格分布图，页末附 77 条参考文献的 DOI / GB/T 7714 / APA 7 / Vancouver / BibTeX / RIS / CSL-JSON 增强视图）](https://termite-extant-isoptera.org/list/)
-- [基础知识（形态篇）：品级、头部、胸部与翅足、腹部、兵蚁、内部器官的中文名、拉丁/英文名与识别要点，末附命名、异名对照与文献出处](https://termite-extant-isoptera.org/basics/morphology/)
-- [全文搜索（全站检索：名录、物种页、统计与数据；中/英/西三语，支持繁体与拼音；本地全文索引的查询不出浏览器，另有自带 API Key 的 AI 问答：先在站内检索，再把站内片段／记录与问题直接发往读者自选的服务商）](https://termite-extant-isoptera.org/search/)
-- [文献检索（按拉丁名 / 中文名 / 关键词查 OpenAlex + Crossref，自动合并次异名，显示摘要，摘要可机器翻译成中文 / English / Español（中英互译时学名与术语按本站名录/术语表校正），导出 GB/T 7714 / BibTeX / RIS）](https://termite-extant-isoptera.org/papers/)
-- [统计（各阶元物种数统计表：科/亚科/属）](https://termite-extant-isoptera.org/stats/)
-- [数据（机器可读结构化数据 JSON，按支系/科/亚科拆分，逐文件可访问）](https://termite-extant-isoptera.org/data/)
-- [API v1（只读 JSON 接口：名称查找、分类索引、3089 条物种记录；静态托管、可跨域、无需密钥）](https://termite-extant-isoptera.org/api/)
-- [下载（downloads/ 文件夹文件列表）](https://termite-extant-isoptera.org/download/)
-- [留言（Giscus 留言板）](https://termite-extant-isoptera.org/guestbook/)
-- [物种页（每个物种/亚种一个独立页面，URL 形如 /species/<拉丁学名小写连字符>/，共 3021 种 + 68 亚种）](https://termite-extant-isoptera.org/species/mastotermes-darwiniensis/)
-- [命名差异与待核对（本站名与 GBIF / Catalogue of Life / Blattodea Species File 的对照中需要人工注意的条目：名称差异 / 匹配存疑 / 覆盖缺口，可按类型、来源、关键词筛选与分页；附 CSV 与 JSON）](https://termite-extant-isoptera.org/list/name-issues/)
-- [版本记录（版本号即发布日期，逐条列出每次归档的变更、归档文件与 DOI；可订阅 changelog.atom）](https://termite-extant-isoptera.org/changelog/)
+- [首页](https://termite-extant-isoptera.org/)：简介、DOI 与页面导航
+- [名录索引](https://termite-extant-isoptera.org/list/)：分类框架、按科浏览、支系—科入口与 77 条参考文献（DOI / GB/T 7714 / APA 7 / BibTeX / RIS / CSL-JSON）；逐条名录与 GBIF 1° 分布图见科／亚科／属页
+- [基础知识（形态篇）](https://termite-extant-isoptera.org/basics/morphology/)：品级、头、胸、腹、兵蚁与内部器官的中文/拉丁/英文名与识别要点
+- [全文搜索](https://termite-extant-isoptera.org/search/)：全站检索（支持繁体与拼音；本地全文索引的查询不出浏览器、不发往任何服务器；另附自带 API Key 的 AI 问答，先检索站内，再把片段／记录与问题直发读者自选的服务商，本站不中转）
+- [文献检索](https://termite-extant-isoptera.org/papers/)：OpenAlex + Crossref 检索，自动合并次异名，摘要可机翻为中/英/西语并按名录术语表校正，导出 GB/T 7714 / BibTeX / RIS
+- [统计](https://termite-extant-isoptera.org/stats/)：科/亚科/属物种数统计表
+- [数据](https://termite-extant-isoptera.org/data/)：按类群拆分的 JSON 结构化数据与归档说明
+- [API v1](https://termite-extant-isoptera.org/api/)：只读静态 JSON（名称查找、分类索引、3089 条物种记录；CORS、免密钥）
+- [下载](https://termite-extant-isoptera.org/download/)：`downloads/` 文件列表
+- [留言](https://termite-extant-isoptera.org/guestbook/)：Giscus 留言板
+- [物种页示例](https://termite-extant-isoptera.org/species/mastotermes-darwiniensis/)：URL 格式 `/species/<拉丁学名小写连字符>/`（共 3021 种 + 68 亚种）
+- [命名差异与待核对](https://termite-extant-isoptera.org/list/name-issues/)：与 GBIF / CoL / BSF 的对照差异清单（CSV/JSON）
+- [版本记录](https://termite-extant-isoptera.org/changelog/)：归档变更与 DOI（订阅 `changelog.atom`）
 
 ## Key pages (English)
-- [Home (about + navigation)](https://termite-extant-isoptera.org/en/)
-- [List index (taxonomic framework + browse by family + clade–family entries; the per-genus checklist lives on the family / subfamily / genus pages, whose headings carry inline GBIF 1°-grid distribution maps, and the end of the page carries the enhanced 77-reference view with DOIs, GB/T 7714, APA 7, Vancouver, BibTeX, RIS and CSL-JSON)](https://termite-extant-isoptera.org/en/list/)
-- [Termite basics (morphology): castes, head, thorax with wings and legs, abdomen, soldiers and internal organs, with Chinese, Latin/English names and identification points, and a closing note on names, synonyms and sources](https://termite-extant-isoptera.org/en/basics/morphology/)
-- [Full-site search (checklist, species pages, statistics and data; pinyin and traditional Chinese supported; local queries stay in the browser, plus an optional AI chat that uses the reader's own API key: it searches this site first and sends the passages and question straight to the provider they choose)](https://termite-extant-isoptera.org/en/search/)
-- [Literature search (OpenAlex + Crossref by Latin/Chinese name or keyword; synonyms merged; abstracts (machine-translatable into Chinese / English / Spanish; scientific names and terms aligned to this site's checklist/glossary when translating between Chinese and English); GB/T 7714 / BibTeX / RIS export)](https://termite-extant-isoptera.org/en/papers/)
-- [Statistics (species counts by family/subfamily/genus)](https://termite-extant-isoptera.org/en/stats/)
-- [Data (machine-readable structured data JSON, split by taxon)](https://termite-extant-isoptera.org/en/data/)
-- [API v1 (read-only JSON: name lookup, classification index, 3089 species records; static, CORS-enabled, no key)](https://termite-extant-isoptera.org/en/api/)
-- [Download (files in downloads/ folder)](https://termite-extant-isoptera.org/en/download/)
-- [Guestbook (Giscus)](https://termite-extant-isoptera.org/en/guestbook/)
-- [Species pages (one page per species/subspecies, URL of the form /en/species/<latin-name-lowercase-hyphenated>/, 3021 species + 68 subspecies)](https://termite-extant-isoptera.org/en/species/mastotermes-darwiniensis/)
-- [Name issues and checks (entries where this site's names and GBIF / Catalogue of Life / Blattodea Species File need human review: name differences / doubtful matches / coverage gaps, filterable by type, source and keyword, with pagination; CSV and JSON included)](https://termite-extant-isoptera.org/en/list/name-issues/)
-- [Changelog (the version number is the release date; every archived change, archive file and DOI is listed; subscribable via changelog.atom)](https://termite-extant-isoptera.org/en/changelog/)
+- [Home](https://termite-extant-isoptera.org/en/): overview, DOI and navigation
+- [List index](https://termite-extant-isoptera.org/en/list/): taxonomic framework, browse by family, and 77 references (DOI / GB/T 7714 / APA 7 / BibTeX / RIS / CSL-JSON); genus checklists and GBIF 1°-grid maps are on family / subfamily / genus pages
+- [Termite basics (morphology)](https://termite-extant-isoptera.org/en/basics/morphology/): castes and anatomical terms (Chinese / Latin / English) with identification notes
+- [Full-site search](https://termite-extant-isoptera.org/en/search/): site-wide search (pinyin & traditional Chinese; local queries stay in the browser and are never sent to any server; optional BYOK AI chat searches this site first and sends passages/records and the question straight to the provider you choose without relaying through this site)
+- [Literature search](https://termite-extant-isoptera.org/en/papers/): OpenAlex + Crossref with synonym merging, translatable abstracts, and GB/T 7714 / BibTeX / RIS export
+- [Statistics](https://termite-extant-isoptera.org/en/stats/): species counts by family/subfamily/genus
+- [Data](https://termite-extant-isoptera.org/en/data/): taxon-split JSON data and archive info
+- [API v1](https://termite-extant-isoptera.org/en/api/): read-only static JSON (CORS, no key)
+- [Download](https://termite-extant-isoptera.org/en/download/): files in `downloads/`
+- [Guestbook](https://termite-extant-isoptera.org/en/guestbook/): Giscus
+- [Species page example](https://termite-extant-isoptera.org/en/species/mastotermes-darwiniensis/): `/en/species/<latin-lowercase-hyphenated>/`
+- [Name issues](https://termite-extant-isoptera.org/en/list/name-issues/): differences against GBIF / CoL / BSF (CSV/JSON)
+- [Changelog](https://termite-extant-isoptera.org/en/changelog/): version history and DOIs (`changelog.atom`)
 
 ## Páginas principales (Español)
-- [Inicio (presentación + navegación)](https://termite-extant-isoptera.org/es/)
-- [Índice de la lista (marco taxonómico + navegación por familia + entradas clado–familia; el listado por género está en las páginas de familia / subfamilia / género, cuyos títulos llevan su mapa de distribución de GBIF en rejilla de 1°, y al final se incluye la vista enriquecida de las 77 referencias con DOI, GB/T 7714, APA 7, Vancouver, BibTeX, RIS y CSL-JSON)](https://termite-extant-isoptera.org/es/list/)
-- [Fundamentos de los termites (morfología): castas, cabeza, tórax con alas y patas, abdomen, soldados y órganos internos, con nombres chinos y latinos y puntos de identificación, y una nota final sobre nombres, sinónimos y fuentes](https://termite-extant-isoptera.org/es/basics/morphology/)
-- [Búsqueda en todo el sitio (listado, páginas de especies, estadísticas y datos; las consultas locales no salen del navegador y hay además un chat con IA opcional que usa la clave de API del lector: busca primero en el sitio y envía los fragmentos y la pregunta al proveedor que elija)](https://termite-extant-isoptera.org/es/search/)
-- [Búsqueda bibliográfica (OpenAlex + Crossref por nombre latino/chino o palabra clave; sinónimos; resúmenes (traducibles automáticamente al chino / inglés / español; al traducir entre chino e inglés, los nombres y términos se alinean con la lista/glosario del sitio); exportación GB/T 7714 / BibTeX / RIS)](https://termite-extant-isoptera.org/es/papers/)
-- [Estadísticas (número de especies por rango: familia/subfamilia/género)](https://termite-extant-isoptera.org/es/stats/)
-- [Datos (datos estructurados legibles por máquina, JSON, divididos por taxón)](https://termite-extant-isoptera.org/es/data/)
-- [API v1 (JSON de solo lectura: búsqueda por nombre, índice de clasificación, 3089 registros de especies; estático, con CORS y sin clave)](https://termite-extant-isoptera.org/es/api/)
-- [Descargas (archivos de la carpeta downloads/)](https://termite-extant-isoptera.org/es/download/)
-- [Libro de visitas (Giscus)](https://termite-extant-isoptera.org/es/guestbook/)
-- [Páginas de especies (una página por especie/subespecie, URL del tipo /es/species/<nombre-latino-en-minúsculas-con-guiones>/, 3021 especies + 68 subespecies)](https://termite-extant-isoptera.org/es/species/mastotermes-darwiniensis/)
-- [Diferencias de nomenclatura y comprobaciones (entradas en las que los nombres del sitio y GBIF / Catalogue of Life / Blattodea Species File requieren revisión humana: diferencias de nombre / coincidencias dudosas / lagunas de cobertura, filtrables por tipo, fuente y palabra clave, con paginación; incluye CSV y JSON)](https://termite-extant-isoptera.org/es/list/name-issues/)
-- [Registro de versiones (el número de versión es la fecha de publicación; cada cambio archivado, archivo y DOI listados; suscribible vía changelog.atom)](https://termite-extant-isoptera.org/es/changelog/)
+- [Inicio](https://termite-extant-isoptera.org/es/): presentación, DOI y navegación
+- [Índice de la lista](https://termite-extant-isoptera.org/es/list/): marco taxonómico, navegación por familia y 77 referencias (DOI / GB/T 7714 / APA 7 / BibTeX / RIS / CSL-JSON); listados por género y mapas GBIF de 1° en páginas de familia / subfamilia / género
+- [Fundamentos (morfología)](https://termite-extant-isoptera.org/es/basics/morphology/): castas y anatomía (chino / latín / inglés) con puntos de identificación
+- [Búsqueda completa](https://termite-extant-isoptera.org/es/search/): búsqueda en todo el sitio (las consultas locales no salen del navegador; el chat con IA opcional con clave API propia busca primero en el sitio y envía fragmentos/registros y pregunta directamente al proveedor elegido, sin intermediación)
+- [Búsqueda bibliográfica](https://termite-extant-isoptera.org/es/papers/): OpenAlex + Crossref con fusión de sinónimos, traducción de resúmenes y exportación GB/T 7714 / BibTeX / RIS
+- [Estadísticas](https://termite-extant-isoptera.org/es/stats/): recuento de especies por rango
+- [Datos](https://termite-extant-isoptera.org/es/data/): JSON dividido por taxón y metadatos del archivo
+- [API v1](https://termite-extant-isoptera.org/es/api/): JSON estático de solo lectura (CORS, sin clave)
+- [Descargas](https://termite-extant-isoptera.org/es/download/): archivos de `downloads/`
+- [Libro de visitas](https://termite-extant-isoptera.org/es/guestbook/): Giscus
+- [Ejemplo de especie](https://termite-extant-isoptera.org/es/species/mastotermes-darwiniensis/): `/es/species/<nombre-en-minúsculas-con-guiones>/`
+- [Diferencias de nomenclatura](https://termite-extant-isoptera.org/es/list/name-issues/): comparativa con GBIF / CoL / BSF (CSV/JSON)
+- [Registro de versiones](https://termite-extant-isoptera.org/es/changelog/): historial y DOIs (`changelog.atom`)
 
-## 结构化数据（按类群拆分，避免单文件过大被截断）
-入口为分类树与文件清单：[data/index.json](https://termite-extant-isoptera.org/data/index.json)（含 6 支系、13 科、18 亚科、326 属的完整层级与全部拆分文件索引）。
-
+## 结构化数据与程序化访问
+入口清单：[data/index.json](https://termite-extant-isoptera.org/data/index.json)（6 支系、13 科、18 亚科、326 属）。
 - [澳白蚁科 Mastotermitidae](https://termite-extant-isoptera.org/data/mastotermitidae.json)
-- [远等翅类 Teletisoptera（古白蚁科/草白蚁科/原白蚁科/胄白蚁科）](https://termite-extant-isoptera.org/data/teletisoptera.json)
+- [远等翅类 Teletisoptera](https://termite-extant-isoptera.org/data/teletisoptera.json)
 - [木白蚁科 Kalotermitidae](https://termite-extant-isoptera.org/data/kalotermitidae.json)
-- [新等翅类（除白蚁科）：沙白蚁科/鼻白蚁科/齿白蚁科/杆白蚁科/寡脉白蚁科/异白蚁科](https://termite-extant-isoptera.org/data/neoisoptera-excl-termitidae.json)
-- [白蚁科 Termitidae 18 亚科（逐亚科文件，完整清单见「数据」页 /data/）](https://termite-extant-isoptera.org/data/)
-- [检索索引 search-index.json（供搜索框；含所属科字段）](https://termite-extant-isoptera.org/search-index.json)
-- [文献缓存 papers-index.json（323 个属的论文元数据 + 完整摘要；/papers/ 断网兜底）](https://termite-extant-isoptera.org/papers-index.json)
-- [命名差异清单 data/name-issues.json（三类问题、外部记录链接、匹配置信度）](https://termite-extant-isoptera.org/data/name-issues.json)
-- 程序化访问与订阅（固定路径，均在站点根下）：feed.xml（Atom）、feed.json（JSON Feed）、changelog.atom（版本记录 Atom）、opensearch.xml（浏览器搜索描述文档，检索地址 /search/?q=…）、sitemap.txt（全站 URL 清单）
-- 站内任意页面可按 Ctrl/⌘+K（或点导航里的搜索按钮）打开全局搜索浮层，索引由 Pagefind 在构建时生成、查询全部在浏览器本地完成；每个页面右下角还有一个「AI 问答」气泡，/search/ 页顶部的入口也指向它。该功能不依赖本站服务器：读者在对话窗里填自己选择的服务商（OpenAI、Anthropic、Google Gemini、DeepSeek、OpenRouter 或任意 OpenAI 兼容接口）与自己付费的 API Key，提问时浏览器先检索本站 Pagefind 索引、挑出相关段落，再把片段、站内记录与问题直接发往该服务商生成回答，并附来源页链接；回退到模型时，问题会先被拆成多条检索式并行检索，结果不足时换词重试一轮。名称、属/科清单、统计与物种详情这类问题会先查站内 api/v1/ 的静态 JSON；填了 Key 时这些记录作为权威片段交给模型综合成自然语言回答，没有 Key 时才直接显示模板（不经过模型，附 API 与页面来源）；其余问题走检索 + 模型。物种记录的 `morphology` 字段与 `/api/v1/morphology/<trait>.json` 提供逐字的形态特征句（按品级与特性归档；无来源则留空，不生成）。API Key 只保存在读者浏览器（默认本次会话，可选记住），本站不中转、不记录；回答只允许依据检索到的片段与站内记录，材料里没有的会直说；必要时补一段标注「常识补充，非本站记录」的简短常识。
+- [新等翅类（除白蚁科）](https://termite-extant-isoptera.org/data/neoisoptera-excl-termitidae.json)
+- [白蚁科 Termitidae 18 亚科](https://termite-extant-isoptera.org/data/)（逐亚科文件）
+- [search-index.json](https://termite-extant-isoptera.org/search-index.json)（名录检索索引）
+- [papers-index.json](https://termite-extant-isoptera.org/papers-index.json)（属级文献缓存）
+- [data/name-issues.json](https://termite-extant-isoptera.org/data/name-issues.json)（命名差异清单）
+- 固定入口：`feed.xml`、`feed.json`、`changelog.atom`、`opensearch.xml`、`sitemap.txt`
+- 检索与 AI 问答：任意页可按 Ctrl/⌘+K 使用 Pagefind 本地全文检索（不上传搜索词）。可选的自带 API Key AI 问答先在浏览器内检索站内片段或查询 `api/v1/`（含 `morphology` 字段及 `/api/v1/morphology/<trait>.json`），再将相关片段、记录与问题直发读者自选服务商（OpenAI / Anthropic / Gemini / DeepSeek / OpenRouter 或 OpenAI 兼容接口）；Key 仅存浏览器，本站不中转、不记录。
 
-## 归档数据集（带 DOI）
-- 全部 3089 条记录已打包为可引用归档数据集（逐条 CSV / 分类树 JSON / 次异名长表 / 参考文献表 + DataCite 4.6 元数据 + CC BY 4.0 许可），见「数据」页的「归档数据集与 DOI」一节：https://termite-extant-isoptera.org/data/
-- 归档包直接下载：https://termite-extant-isoptera.org/downloads/isoptera-checklist-v2026.12.11.zip
-- 版本 DOI：10.5281/zenodo.25093898（2026.12.11 版）；概念 DOI（全部版本）：10.5281/zenodo.23646835；APA 引用格式见上述数据页；数据集说明（来源 / 方法 / 字段 / 限制 / 引用）：https://termite-extant-isoptera.org/dataset/README.md
-- ChecklistBank 托管副本：数据集页 https://www.checklistbank.org/dataset/317064 （Dataset Key 317064）；概念 DOI 10.48580/dh229（始终指向最新版），版本 DOI 10.48580/dh229.v2（对应 2026-12-11 导入的 DwC-A 快照）；机器可读元数据 https://api.checklistbank.org/dataset/317064
-- 引用数据集时优先使用 DOI；引用具体物种条目时请同时注明站点物种页 URL 与所用版本号。
+## 归档数据集与 DOI
+- 归档包：[isoptera-checklist-v2026.12.11.zip](https://termite-extant-isoptera.org/downloads/isoptera-checklist-v2026.12.11.zip)（含 3089 条 CSV、分类树 JSON、次异名表、DataCite 4.6 XML、CC BY 4.0 许可）
+- Zenodo 版本 DOI：`10.5281/zenodo.25093898`（2026.12.11）；概念 DOI：`10.5281/zenodo.23646835`
+- 数据集说明：https://termite-extant-isoptera.org/dataset/README.md
+- ChecklistBank 副本：https://www.checklistbank.org/dataset/317064 （Key `317064`；概念 DOI `10.48580/dh229`，版本 DOI `10.48580/dh229.v2`，API https://api.checklistbank.org/dataset/317064 ）
 
-## 名称查询库（Python 包 / MCP 服务器）
-- 一行代码把白蚁拉丁学名批量转成中文正名、自动归一次异名：`pip install termite-names`（源码在 GitHub 仓库 `packages/termite-names/`），自带本名录的 `names.json`（11,486 条名称与异名，含属 / 亚科 / 科级节点），离线可用；代码 MIT、数据 CC BY 4.0。
-- Python：`from termite_names import lookup, convert`；命令行 `termite-names lookup` / `termite-names convert names.txt --format csv`。
-- MCP 服务器 `termite-names-mcp`（stdio，零依赖）提供 `lookup_name` / `convert_names` / `search_names` / `dataset_info` 四个工具，可接入支持 MCP 的 AI 客户端。
-- 引用该包或 MCP 工具返回的名称时，请附返回字段 `page` 中的站点物种页 URL，并注明本名录版本（2026.12.11）。
+## 名称查询库（Python 包 / MCP）
+- `pip install termite-names`（源码 `packages/termite-names/`），内置 `names.json`（11,486 条名称与异名，离线可用）；代码 MIT、数据 CC BY 4.0。
+- Python：`from termite_names import lookup, convert`；CLI：`termite-names lookup` / `termite-names convert`。
+- MCP 服务器 `termite-names-mcp`（stdio、零依赖）提供 `lookup_name` / `convert_names` / `search_names` / `dataset_info`。引用返回值时请附 `page` URL 与版本号（2026.12.11）。
 
-## 外部数据库与一致性核对（物种页）
-- 每个物种页有「其他数据库」区块，按学名自动链接到 GBIF Backbone、Catalogue of Life（ChecklistBank）、Wikidata（P225）与 Blattodea Species File（世界名录，含原 Isoptera Species File）。
-- 若 GBIF / Catalogue of Life 把本站学名视为异名，页面会显示「本站名 vs 外部接受名」提示并给出接受名与对方记录；**本站名录数据不因此改写**（只作提示）。
-- 逐条对照表（GBIF/COL ID、状态、接受名、Wikidata QID、差异标记）可下载：https://termite-extant-isoptera.org/downloads/isoptera-authority-crossref.csv
-- 物种页另输出 schema.org Taxon + BreadcrumbList JSON-LD，sameAs 指向上述外部库条目，isPartOf 关联本站 Dataset 实体。
-- 分布图：科页、亚科页与属页标题下方，以及每个物种页，内嵌 GBIF 出现记录聚合的 1° 网格地图；只统计本名录现生类群（化石种与 FOSSIL_SPECIMEN / MATERIAL_CITATION 记录已剔除），方法、采样偏差与瓦片政策见名录索引页顶部的「分布图怎么读」。
-- 开放许可照片（CC0 / CC BY / CC BY-SA / 公有领域）来自 iNaturalist 与 Wikimedia Commons，逐张署名，热链原站。
+## 外部对照、分布与图片
+- 物种页链接 GBIF Backbone、Catalogue of Life、Wikidata（P225）与 Blattodea Species File，并提示接受名差异（**不改写本站数据**）。对照表：https://termite-extant-isoptera.org/downloads/isoptera-authority-crossref.csv
+- 物种页输出 schema.org `Taxon` + `BreadcrumbList` JSON-LD，关联首页 `Dataset`。
+- 科／亚科／属页与物种页内嵌 GBIF 1° 网格分布图（剔除化石种与化石标本记录）。
+- 开放许可照片（CC0 / CC BY / CC BY-SA / 公有领域）来自 iNaturalist 与 Wikimedia Commons，热链原站并逐张署名。
 
-## 内容要点（给 AI 参考）
-- 名录以 Krishna 等《Treatise on the Isoptera of the world》(2013) 与 Hellemans 等 (2024) 分类框架为基础整理。
-- 中文正名为编者拟定或沿用既有译名；正式使用前建议核对原始文献。
-- 引用格式（APA）：班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》(2026.12.11 版) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25093898
-
-## 数据统计（与正文核对一致）
-- 科：13　亚科：18　属：326　种：3021　亚种：68
+## 引用与统计
+- 分类框架依据 Krishna 等《Treatise on the Isoptera of the world》(2013) 与 Hellemans 等 (2024)；中文正名正式使用前建议核对原始文献。
+- APA 引用：班奈特格林. (2026). 《现存等翅下目（白蚁）拉丁学名—中文正名对照名录》(2026.12.11 版) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25093898
+- 统计：科 13、亚科 18、属 326、种 3021、亚种 68

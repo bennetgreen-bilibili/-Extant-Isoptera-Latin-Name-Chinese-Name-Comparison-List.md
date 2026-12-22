@@ -1,17 +1,1 @@
-{
-  "zh_name": "丹徒散白蚁",
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "此兵蚁头壳呈淡黄褐色且形态长方形，阔指数约 0.68，两侧中段向外扩展而后至后缘宽圆，额峰显著隆起；上颚赤褐色且末端细直，其长度约为头壳长的 0.60 倍及头宽的 0.89 倍，具端毛而缺侧端毛，状似钝矛并透明微圆；触角结构清晰共十四至十五节；前胸背板橙黄色、明显窄于头部，前后缘平直且前缘凹刻宽深后缘较浅；腹部通体黄色；后颏较短宽，腰缩指数约 0.41。",
-      "es": "La cápsula cefálica de este soldado es pardo amarillento claro y de forma rectangular, con índice de anchura de aproximadamente 0,68; los lados se dilatan en el tercio medio y luego pasan al borde posterior, ancho y redondeado, y la cresta frontal está notablemente elevada. Las mandíbulas son pardo rojizas, con el extremo delgado y recto, y su longitud es de unas 0,60 veces la de la cápsula cefálica y de 0,89 veces la anchura cefálica; llevan sedas apicales y carecen de sedas apicolaterales, y tienen forma de lanza obtusa, hialina y ligeramente redondeada. La antena está bien definida y consta de 14–15 artejos. El pronoto es amarillo anaranjado y manifiestamente más estrecho que la cabeza, con los bordes anterior y posterior rectos y la escotadura anterior ancha y profunda frente a la posterior, más somera; el abdomen es enteramente amarillo; el postmentón es relativamente corto y ancho, con índice de contracción de la cintura de aproximadamente 0,41."
-    }
-  ],
-  "sources": [
-    {
-      "id": "S0003",
-      "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
-      "locator": "第 165 号条目（401-500.txt 第 881 行）"
-    }
-  ]
-}
+{"zh_name":"丹徒散白蚁","sections":[{"label":"兵蚁","text":"此兵蚁头壳呈淡黄褐色且形态长方形，阔指数约 0.68，两侧中段向外扩展而后至后缘宽圆，额峰显著隆起；上颚赤褐色且末端细直，其长度约为头壳长的 0.60 倍及头宽的 0.89 倍，具端毛而缺侧端毛，状似钝矛并透明微圆；触角结构清晰共十四至十五节；前胸背板橙黄色、明显窄于头部，前后缘平直且前缘凹刻宽深后缘较浅；腹部通体黄色；后颏较短宽，腰缩指数约 0.41。","es":"La cápsula cefálica de este soldado es pardo amarillento claro y de forma rectangular, con índice de anchura de aproximadamente 0,68; los lados se dilatan en el tercio medio y luego pasan al borde posterior, ancho y redondeado, y la cresta frontal está notablemente elevada. Las mandíbulas son pardo rojizas, con el extremo delgado y recto, y su longitud es de unas 0,60 veces la de la cápsula cefálica y de 0,89 veces la anchura cefálica; llevan sedas apicales y carecen de sedas apicolaterales, y tienen forma de lanza obtusa, hialina y ligeramente redondeada. La antena está bien definida y consta de 14–15 artejos. El pronoto es amarillo anaranjado y manifiestamente más estrecho que la cabeza, con los bordes anterior y posterior rectos y la escotadura anterior ancha y profunda frente a la posterior, más somera; el abdomen es enteramente amarillo; el postmentón es relativamente corto y ancho, con índice de contracción de la cintura de aproximadamente 0,41."}],"sources":[{"id":"S0003","citation":"黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.","locator":"第 165 号条目（401-500.txt 第 881 行）"}]}

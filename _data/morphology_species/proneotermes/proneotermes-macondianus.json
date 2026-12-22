@@ -1,18 +1,1 @@
-{
- "zh_name": "马康多前新白蚁",
- "sections": [
-  {
-   "label": "兵蚁",
-   "text": "头背面观后唇基几乎黑色，向额缘转为铁锈橙，枕部黄色。背面观头形长，两侧平行，额宽而浅，额缘微弱。眼斑明显，无色素。上颚全黑。前胸背板黄色，前缘褐色。侧面观额在头顶之下约成 43 度角。额与头顶的皱褶退化。前角粗壮，向前突出。颊角在背面观显著，向前侧方约成 45 度角。上颚端部相对颚片纵轴弯曲约 60–65 度，齿列显著，具圆而突出的颚瘤：左瘤大于右瘤。后颏中部略收缩，呈杯状。触角第 3 节膨大并硬化，节式 2<3>4=5=6，共 11 节。前胸背板与头等宽；前缘凹缺。",
-   "es": "En vista dorsal el postclípeo es casi negro, se torna naranja herrumbroso hacia el borde frontal, y el occipucio es amarillo. En vista dorsal la cápsula cefálica es alargada, con los lados paralelos y la frente ancha y poco profunda, de borde frontal débil. Máculas oculares evidentes, sin pigmento. Mandíbulas completamente negras. Pronoto amarillo, con el margen anterior pardo. En vista lateral la frente forma con el vértice un ángulo de unos 43 grados. Las arrugas de la frente y del vértice están reducidas. Ángulo anterior robusto, proyectado hacia delante. Cuernos genales conspicuos en vista dorsal, dirigidos hacia delante y lateralmente en un ángulo de unos 45 grados. Ápice mandibular curvado unos 60–65 grados respecto al eje longitudinal de la lámina mandibular, dentición conspicua, con tubérculos mandibulares redondeados y salientes: el izquierdo mayor que el derecho. Gula algo contraída en el centro, en forma de copa. Artejo 3.º de la antena dilatado y esclerotizado; fórmula de artejos 2<3>4=5=6, 11 artejos en total. Pronoto tan ancho como la cápsula cefálica; margen anterior escotado."
-  }
- ],
- "note": "据 Proneotermes macondianus 新种描述改写；原文为英文 XML 抽取；兵蚁描述完整，有翅成虫仅有量度表，故只列兵蚁；伪工蚁未记；量度表、分子数据与产地间体色差异的记述未录。",
- "sources": [
-  {
-   "id": "S0348",
-   "citation": "Robin Casalla; Rudolf H. Scheffrahn; Judith Korb 2016. Proneotermes macondianus, a new drywood termite from Colombia and expanded distribution of Proneotermes in the Neotropics (Isoptera, Kalotermitidae). 10.3897/zookeys.623.9677",
-   "locator": "条目（10.3897-zookeys.623.9677）"
-  }
- ]
-}
+{"zh_name":"马康多前新白蚁","sections":[{"label":"兵蚁","text":"头背面观后唇基几乎黑色，向额缘转为铁锈橙，枕部黄色。背面观头形长，两侧平行，额宽而浅，额缘微弱。眼斑明显，无色素。上颚全黑。前胸背板黄色，前缘褐色。侧面观额在头顶之下约成 43 度角。额与头顶的皱褶退化。前角粗壮，向前突出。颊角在背面观显著，向前侧方约成 45 度角。上颚端部相对颚片纵轴弯曲约 60–65 度，齿列显著，具圆而突出的颚瘤：左瘤大于右瘤。后颏中部略收缩，呈杯状。触角第 3 节膨大并硬化，节式 2<3>4=5=6，共 11 节。前胸背板与头等宽；前缘凹缺。","es":"En vista dorsal el postclípeo es casi negro, se torna naranja herrumbroso hacia el borde frontal, y el occipucio es amarillo. En vista dorsal la cápsula cefálica es alargada, con los lados paralelos y la frente ancha y poco profunda, de borde frontal débil. Máculas oculares evidentes, sin pigmento. Mandíbulas completamente negras. Pronoto amarillo, con el margen anterior pardo. En vista lateral la frente forma con el vértice un ángulo de unos 43 grados. Las arrugas de la frente y del vértice están reducidas. Ángulo anterior robusto, proyectado hacia delante. Cuernos genales conspicuos en vista dorsal, dirigidos hacia delante y lateralmente en un ángulo de unos 45 grados. Ápice mandibular curvado unos 60–65 grados respecto al eje longitudinal de la lámina mandibular, dentición conspicua, con tubérculos mandibulares redondeados y salientes: el izquierdo mayor que el derecho. Gula algo contraída en el centro, en forma de copa. Artejo 3.º de la antena dilatado y esclerotizado; fórmula de artejos 2<3>4=5=6, 11 artejos en total. Pronoto tan ancho como la cápsula cefálica; margen anterior escotado."}],"note":"据 Proneotermes macondianus 新种描述改写；原文为英文 XML 抽取；兵蚁描述完整，有翅成虫仅有量度表，故只列兵蚁；伪工蚁未记；量度表、分子数据与产地间体色差异的记述未录。","sources":[{"id":"S0348","citation":"Robin Casalla; Rudolf H. Scheffrahn; Judith Korb 2016. Proneotermes macondianus, a new drywood termite from Colombia and expanded distribution of Proneotermes in the Neotropics (Isoptera, Kalotermitidae). 10.3897/zookeys.623.9677","locator":"条目（10.3897-zookeys.623.9677）"}]}

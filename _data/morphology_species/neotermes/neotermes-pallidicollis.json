@@ -1,17 +1,1 @@
-{
-  "zh_name": "灰颈新白蚁",
-  "note": "据 Sjöstedt (1902) 原始描述（原组合 Calotermes pallidicollis）改写，原文德文；由 Internet Archive OCR 文本核读。",
-  "sources": [
-    {
-      "id": "S0860",
-      "citation": "Sjöstedt Y. 1902. Neue afrikanische Termiten. Entomologisk Tidskrift 23(4): 302–304.",
-      "locator": "p. 302, Calotermes pallidicollis n. sp."
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "最接近 C. camerunensis Sjöstedt，但翅更窄（宽 3 mm 而非 4 mm），单眼窄而呈透镜形（非近圆形），前胸淡黄色。翅展 26.5–27.5 mm，连翅体长 15 mm，翅长 12 mm、宽 3 mm。"
-    }
-  ]
-}
+{"zh_name":"灰颈新白蚁","note":"据 Sjöstedt (1902) 原始描述（原组合 Calotermes pallidicollis）改写，原文德文；由 Internet Archive OCR 文本核读。","sources":[{"id":"S0860","citation":"Sjöstedt Y. 1902. Neue afrikanische Termiten. Entomologisk Tidskrift 23(4): 302–304.","locator":"p. 302, Calotermes pallidicollis n. sp."}],"sections":[{"label":"有翅成虫","text":"最接近 C. camerunensis Sjöstedt，但翅更窄（宽 3 mm 而非 4 mm），单眼窄而呈透镜形（非近圆形），前胸淡黄色。翅展 26.5–27.5 mm，连翅体长 15 mm，翅长 12 mm、宽 3 mm。"}]}

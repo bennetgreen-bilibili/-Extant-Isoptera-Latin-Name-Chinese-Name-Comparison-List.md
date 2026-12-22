@@ -1,17 +1,1 @@
-{
-  "zh_name": "阿波雷马弓白蚁",
-  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 9683041）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0898",
-      "citation": "Rocha M. M. & Cancello E. M. 2020. Comparative anatomy of the gut of the South American species of Amitermes (Isoptera, Termitidae, Termitinae). Zootaxa.",
-      "locator": "GBIF 9683041"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁消化道",
-      "text": "嗉囊不对称，食管偏左侧插入，砂囊前内壁被栉状鳞片；砂囊通用型，柱带与垫带近等长，一级垫显著具细栉鳞，二级垫退化；口道瓣插于中肠顶端；中肠舌位于中肠弓内侧，近端较窄、向末端渐宽。"
-    }
-  ]
-}
+{"zh_name":"阿波雷马弓白蚁","note":"据原分类学修订（经由 GBIF/Plazi GBIF 9683041）整理，原文英文。","sources":[{"id":"S0898","citation":"Rocha M. M. & Cancello E. M. 2020. Comparative anatomy of the gut of the South American species of Amitermes (Isoptera, Termitidae, Termitinae). Zootaxa.","locator":"GBIF 9683041"}],"sections":[{"label":"工蚁消化道","text":"嗉囊不对称，食管偏左侧插入，砂囊前内壁被栉状鳞片；砂囊通用型，柱带与垫带近等长，一级垫显著具细栉鳞，二级垫退化；口道瓣插于中肠顶端；中肠舌位于中肠弓内侧，近端较窄、向末端渐宽。"}]}

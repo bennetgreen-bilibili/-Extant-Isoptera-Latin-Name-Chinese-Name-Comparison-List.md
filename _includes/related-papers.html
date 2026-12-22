@@ -1,16 +1,6 @@
 {%- assign T = site.data.i18n[page.lang] | default: site.data.i18n['zh-CN'] -%}
 {%- assign LP = '' -%}
 {%- if page.lang == 'en' -%}{%- assign LP = '/en' -%}{%- elsif page.lang == 'es' -%}{%- assign LP = '/es' -%}{%- endif -%}
-{%- comment -%}
-  物种页「相关文献」区块：数据来自 _data/papers.json（.github/workflows/build_papers.py 生成）。
-  没有缓存时只显示检索入口，不影响页面构建；摘要为完整文本（JSON 已转义，Liquid 再 escape）。
-  语言：按 page.lang 单语输出（zh / en / es）。
-{%- endcomment -%}
-{%- comment -%}
-  只取本属那一小块，不要把整份 papers.json（2MB）assign 出来：
-  Liquid 4 的 Assign 会用 assign_score_of() 递归遍历被赋的值（资源限额计分），
-  整份 papers.json 每页要多花 ~16ms、分配 3.2 万个对象；直取子哈希是 0.02ms 级。
-{%- endcomment -%}
 {%- assign genus_papers = site.data.papers.genera[page.genus_id] -%}
 <section class="species-papers" aria-labelledby="species-papers-title">
   <h2 id="species-papers-title" class="species-papers-title">{% if page.lang == 'en' %}Related papers{% elsif page.lang == 'es' %}Artículos relacionados{% else %}相关文献{% endif %}</h2>
@@ -33,7 +23,6 @@
   <p class="species-papers-empty">{{ T.papers_no_results }}</p>
   {%- endif -%}
   <p class="species-papers-actions">
-    {%- comment -%}静态 HTML 不带 ?q=：查询串在点击时由 assets/site.js 拼上（P0-2）{%- endcomment -%}
     <a class="papers-cta" href="{{ site.base_url }}{{ LP }}/papers/" data-qparam="q" data-qvalue="{{ page.latin | uri_escape }}" data-qextra="syn=1" rel="nofollow">{% if page.lang == 'en' %}Papers on this species, synonyms included →{% elsif page.lang == 'es' %}Artículos sobre esta especie, sinónimos incluidos →{% else %}检索本种文献（含异名）→{% endif %}</a>
     <a href="https://openalex.org/works?search={{ page.latin | uri_escape }}" target="_blank" rel="noopener">OpenAlex</a>
     <a href="https://scholar.google.com/scholar?q={{ page.latin | uri_escape }}" target="_blank" rel="noopener">Google Scholar</a>

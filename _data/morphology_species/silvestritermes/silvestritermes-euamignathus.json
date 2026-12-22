@@ -1,17 +1,1 @@
-{
-  "zh_name": "真弓颚西尔韦斯特里白蚁",
-  "note": "据 Silvestri (1901) sp. 43, Armitermes euamignathus 原描述整理，原文拉丁文。",
-  "sources": [
-    {
-      "id": "S0896",
-      "citation": "Silvestri F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia Comparata della R. Università di Torino 16(389): 1–8.",
-      "locator": "sp. 43, Armitermes euamignathus"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "触角 15 节，第 2 节长于第 3 节（不足第 3 节的 2 倍）。前胸背板宽显著大于长，后缘凹入颇深。连翅体长 12 mm，无翅体长 6.5 mm。"
-    }
-  ]
-}
+{"zh_name":"真弓颚西尔韦斯特里白蚁","note":"据 Silvestri (1901) sp. 43, Armitermes euamignathus 原描述整理，原文拉丁文。","sources":[{"id":"S0896","citation":"Silvestri F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia Comparata della R. Università di Torino 16(389): 1–8.","locator":"sp. 43, Armitermes euamignathus"}],"sections":[{"label":"有翅成虫","text":"触角 15 节，第 2 节长于第 3 节（不足第 3 节的 2 倍）。前胸背板宽显著大于长，后缘凹入颇深。连翅体长 12 mm，无翅体长 6.5 mm。"}]}

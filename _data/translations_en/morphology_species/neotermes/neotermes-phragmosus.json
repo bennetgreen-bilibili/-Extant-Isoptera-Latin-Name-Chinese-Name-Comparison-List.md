@@ -1,17 +1,1 @@
-{
-  "note": "Adapted from Křeček & Scheffrahn (2003) original description (FLVC OA PDF), originally in English.",
-  "sections": [
-    {
-      "label": "Imago",
-      "text": "Head capsule ferruginous orange dorsally, anterior frons and postclypeus slightly darker; compound eyes almost black; mandibles chestnut brown. Frons uniquely truncated, depressed, encircled by a ridge and rugose. Total length with wings 15.80–19.04 mm. Measurements (n=19, mm): head with labrum 2.24–2.74, to postclypeus 1.56–2.00, max width at eyes 1.83–2.27, head height without postmentum 1.00–1.19, labrum width 0.74–0.83, eye diameter 0.56–0.68, pronotum width 2.10–2.59."
-    },
-    {
-      "label": "Soldier",
-      "text": "Two distinct morphs, large and small, usually present in mature colonies; differing mainly in size."
-    },
-    {
-      "label": "Diagnosis",
-      "text": "Imago unique among congeners in having frons truncated, depressed, encircled by a ridge and rugose. Larger than sympatric N. jouteli (total length 15.80–19.04 vs 13.92–16.05 mm; pronotum width 2.10–2.59 vs 1.75–2.05 mm). Less densely pilose than N. mona, and with a few short setae on basal hump of mandibles (absent in N. mona and N. jouteli)."
-    }
-  ]
-}
+{"note":"Adapted from Křeček & Scheffrahn (2003) original description (FLVC OA PDF), originally in English.","sections":[{"label":"Imago","text":"Head capsule ferruginous orange dorsally, anterior frons and postclypeus slightly darker; compound eyes almost black; mandibles chestnut brown. Frons uniquely truncated, depressed, encircled by a ridge and rugose. Total length with wings 15.80–19.04 mm. Measurements (n=19, mm): head with labrum 2.24–2.74, to postclypeus 1.56–2.00, max width at eyes 1.83–2.27, head height without postmentum 1.00–1.19, labrum width 0.74–0.83, eye diameter 0.56–0.68, pronotum width 2.10–2.59."},{"label":"Soldier","text":"Two distinct morphs, large and small, usually present in mature colonies; differing mainly in size."},{"label":"Diagnosis","text":"Imago unique among congeners in having frons truncated, depressed, encircled by a ridge and rugose. Larger than sympatric N. jouteli (total length 15.80–19.04 vs 13.92–16.05 mm; pronotum width 2.10–2.59 vs 1.75–2.05 mm). Less densely pilose than N. mona, and with a few short setae on basal hump of mandibles (absent in N. mona and N. jouteli)."}]}

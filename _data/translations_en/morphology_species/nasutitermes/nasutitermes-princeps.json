@@ -1,13 +1,1 @@
-{
-  "note": "Adapted from Hill (1942), Termites (Isoptera) from the Australian Region, originally in English.",
-  "sections": [
-    {
-      "label": "Winged adult",
-      "text": "Cotype measurements (mm): length with wings 17.00+, head to labrum 2.16, to clypeofrontal suture 1.32, head width 1.83, eye max diameter 0.77, ocellus length 0.22, pronotum 0.88 × 1.54, postclypeus 0.22 × 0.68; fontanelle small, narrow, forked anteriorly."
-    },
-    {
-      "label": "Soldier",
-      "text": "Medium species, very dark brown head, nearly black rostrum with reddish tip (~2/5 head length). Head profile nearly straight; dorsal view very broadly rounded, posterior half hemispherical, sides narrowing to very stout rostrum. Antennae 13 segments, 3rd markedly longer than 2nd and 4th. Mandibles with well-developed points. Measurements (mm): total 4.50–5.00, head to rostrum tip 1.70–1.94, head width 1.10–1.32, pronotum width 0.51–0.66."
-    }
-  ]
-}
+{"note":"Adapted from Hill (1942), Termites (Isoptera) from the Australian Region, originally in English.","sections":[{"label":"Winged adult","text":"Cotype measurements (mm): length with wings 17.00+, head to labrum 2.16, to clypeofrontal suture 1.32, head width 1.83, eye max diameter 0.77, ocellus length 0.22, pronotum 0.88 × 1.54, postclypeus 0.22 × 0.68; fontanelle small, narrow, forked anteriorly."},{"label":"Soldier","text":"Medium species, very dark brown head, nearly black rostrum with reddish tip (~2/5 head length). Head profile nearly straight; dorsal view very broadly rounded, posterior half hemispherical, sides narrowing to very stout rostrum. Antennae 13 segments, 3rd markedly longer than 2nd and 4th. Mandibles with well-developed points. Measurements (mm): total 4.50–5.00, head to rostrum tip 1.70–1.94, head width 1.10–1.32, pronotum width 0.51–0.66."}]}

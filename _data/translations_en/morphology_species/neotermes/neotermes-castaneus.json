@@ -1,13 +1,1 @@
-{
-  "note": "Compiled from Nickle & Collins (1989) keys to eastern US Kalotermitidae.",
-  "sections": [
-    {
-      "label": "Imago",
-      "text": "Body length greater than 12 mm; body darkly pigmented; wings dark brown; forewing with numerous crossveins between Rs and M; head and pronotum usually with both long and short setae."
-    },
-    {
-      "label": "Soldier",
-      "text": "Head not phragmotic (front sloping gradually at less than 45°); mandibles well developed. Third antennal article only slightly longer than 4th; hind femur moderately inflated (L/W > 3.0); head length > 3.4 mm; head depth > 1.7 mm. Anterior margin of pronotum neither deeply concave nor incised."
-    }
-  ]
-}
+{"note":"Compiled from Nickle & Collins (1989) keys to eastern US Kalotermitidae.","sections":[{"label":"Imago","text":"Body length greater than 12 mm; body darkly pigmented; wings dark brown; forewing with numerous crossveins between Rs and M; head and pronotum usually with both long and short setae."},{"label":"Soldier","text":"Head not phragmotic (front sloping gradually at less than 45°); mandibles well developed. Third antennal article only slightly longer than 4th; hind femur moderately inflated (L/W > 3.0); head length > 3.4 mm; head depth > 1.7 mm. Anterior margin of pronotum neither deeply concave nor incised."}]}

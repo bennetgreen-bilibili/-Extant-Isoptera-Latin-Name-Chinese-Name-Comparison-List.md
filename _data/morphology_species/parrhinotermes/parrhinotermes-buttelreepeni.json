@@ -1,17 +1,1 @@
-{
-  "zh_name": "巴特里彭棒鼻白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 8770256）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0910",
-      "citation": "Sornnuwat Y., Vongkaluang C. & Takematsu Y. 2004. A taxonomic review of the Rhinotermitidae of Thailand. Kasetsart J.",
-      "locator": "GBIF 8770256"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头囊、触角、胸背板、足与腹部均淡黄色，上唇淡褐黄，上颚淡褐（基部更浅）。头疏被毛；头囊近矩形，最宽位于中点稍下，长大于宽（最大头宽/头长 = 0.85）；囟小、圆形；无眼。触角 13 节。"
-    }
-  ]
-}
+{"zh_name":"巴特里彭棒鼻白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 8770256）整理，原文英文。","sources":[{"id":"S0910","citation":"Sornnuwat Y., Vongkaluang C. & Takematsu Y. 2004. A taxonomic review of the Rhinotermitidae of Thailand. Kasetsart J.","locator":"GBIF 8770256"}],"sections":[{"label":"兵蚁","text":"头囊、触角、胸背板、足与腹部均淡黄色，上唇淡褐黄，上颚淡褐（基部更浅）。头疏被毛；头囊近矩形，最宽位于中点稍下，长大于宽（最大头宽/头长 = 0.85）；囟小、圆形；无眼。触角 13 节。"}]}

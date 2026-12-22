@@ -1,17 +1,1 @@
-{
-  "zh_name": "相似瓢白蚁",
-  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
-  "sources": [
-    {
-      "id": "S0879",
-      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
-      "locator": "Bulbitermes vicinus (Kemner) (key to imagoes)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征（有翅成虫）",
-      "text": "头宽与前胸背板宽之差 0.08 mm；头深褐色，疏被毛；囟大而卵形；触角 14 节；前胸背板前缘直、后缘微凹。量度（据 Kemner 1934，mm）：连翅长 14.00，至唇端头长 1.38–1.41，头宽 1.31，前胸背板长 0.77、宽 1.23。"
-    }
-  ]
-}
+{"zh_name":"相似瓢白蚁","note":"据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。","sources":[{"id":"S0879","citation":"Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.","locator":"Bulbitermes vicinus (Kemner) (key to imagoes)"}],"sections":[{"label":"鉴别特征（有翅成虫）","text":"头宽与前胸背板宽之差 0.08 mm；头深褐色，疏被毛；囟大而卵形；触角 14 节；前胸背板前缘直、后缘微凹。量度（据 Kemner 1934，mm）：连翅长 14.00，至唇端头长 1.38–1.41，头宽 1.31，前胸背板长 0.77、宽 1.23。"}]}

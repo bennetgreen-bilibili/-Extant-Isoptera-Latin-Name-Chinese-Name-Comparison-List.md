@@ -1,6 +1,3 @@
-/* 文献检索器：/papers/ 三语页面 + 物种页「相关文献」区块
-   纯静态增强，无框架；配色沿用 assets/custom.css 的 CSS 变量。 */
-
 .visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 .papers-title{margin:1.2rem 0 .4rem;font-size:clamp(1.7rem,3.2vw,2.3rem);line-height:1.2}
@@ -63,7 +60,6 @@
 .papers-abstract-missing button:disabled{opacity:.6;cursor:progress}
 .papers-abstract-source{display:block;margin-top:.3rem;color:var(--muted);font-size:.8rem}
 
-/* 摘要翻译：目标语言 + 翻译按钮 + 译文区（机器翻译，仅前端） */
 .papers-translate{margin:.55rem 0 0;display:flex;flex-direction:column;gap:.4rem}
 .papers-translate-row{display:flex;flex-wrap:wrap;gap:.35rem .5rem;align-items:center;font-size:.85rem}
 .papers-translate-select{font:inherit;font-size:.85rem;padding:.18rem .4rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
@@ -100,7 +96,6 @@
 .papers-external-list a{color:var(--accent-strong)}
 .papers-noscript{margin:1rem 0;padding:.8rem 1rem;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--paper);color:var(--muted)}
 
-/* 物种页「相关文献」 */
 .species-papers{margin:2rem 0 0;padding:1.1rem 1.15rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow-sm)}
 .species-papers-title{font-size:1.15rem;margin:0 0 .45rem}
 .species-papers-lead{margin:0 0 .7rem;color:var(--muted);font-size:.92rem;line-height:1.65}

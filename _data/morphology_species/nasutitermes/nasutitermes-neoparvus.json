@@ -1,17 +1,1 @@
-{
-  "zh_name": "新微象白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 9612684）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0909",
-      "citation": "Syaukani. 2016. Taxonomic Notes on Nasutitermes and Bulbitermes from the Sunda region. Zootaxa.",
-      "locator": "GBIF 9612684"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头囊去鼻突深褐至棕褐色，鼻突较暗，触角明显较浅。头兼被长、短刚毛；鼻突尖具短毛与 4 根长刚毛；腹背板密被短毛与长刚毛。头背视近圆形，后缘中央圆凸；去鼻突背缘侧视近直。触角 11 节。"
-    }
-  ]
-}
+{"zh_name":"新微象白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 9612684）整理，原文英文。","sources":[{"id":"S0909","citation":"Syaukani. 2016. Taxonomic Notes on Nasutitermes and Bulbitermes from the Sunda region. Zootaxa.","locator":"GBIF 9612684"}],"sections":[{"label":"兵蚁","text":"头囊去鼻突深褐至棕褐色，鼻突较暗，触角明显较浅。头兼被长、短刚毛；鼻突尖具短毛与 4 根长刚毛；腹背板密被短毛与长刚毛。头背视近圆形，后缘中央圆凸；去鼻突背缘侧视近直。触角 11 节。"}]}

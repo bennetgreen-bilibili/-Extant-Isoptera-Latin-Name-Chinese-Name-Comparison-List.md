@@ -1,17 +1,1 @@
-{
-  "zh_name": "帕埃特近扭白蚁",
-  "note": "据 Oshima (1920) 原始描述（原组合 Capritermes paetensis）改写，原文英文；由 Internet Archive OCR 文本核读。",
-  "sources": [
-    {
-      "id": "S0869",
-      "citation": "Oshima M. 1920. Philippine termites collected by R. C. McGregor, with descriptions of one new genus and nine new species. Philippine Journal of Science 17(5): 489–512.",
-      "locator": "pp. 506–507, Capritermes paetensis sp. nov."
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头褐黄色，前部较深；触角、下唇须与上唇略浅；上颚暗红褐色（左颚更深）；前胸背板深黄色，中后胸背板较浅；腹部与足草黄色。头与胸部疏被刺毛；腹背板具两横排刺毛。头圆柱形，两侧向前端极微收敛，后缘圆；额急剧倾斜，略凹并具浅中沟；Y 形缝纵枝色深；囟小。触角 14 节，第 1 节极粗大，第 2 节略短于第 3 节，第 4 节最短，第 5–13 节长棒状。上唇短、不对称，前部显著宽大，前缘近直，左前侧角尖锐、右前侧角钝圆。上颚不对称：右颚较短较直，末端外弯尖锐；左颚强烈弯曲呈 S 形，基 1/3 内指、中 1/3 急剧外折、端 1/3 前指且尖端钝尖。后颏细长窄，前部显著扩大。"
-    }
-  ]
-}
+{"zh_name":"帕埃特近扭白蚁","note":"据 Oshima (1920) 原始描述（原组合 Capritermes paetensis）改写，原文英文；由 Internet Archive OCR 文本核读。","sources":[{"id":"S0869","citation":"Oshima M. 1920. Philippine termites collected by R. C. McGregor, with descriptions of one new genus and nine new species. Philippine Journal of Science 17(5): 489–512.","locator":"pp. 506–507, Capritermes paetensis sp. nov."}],"sections":[{"label":"兵蚁","text":"头褐黄色，前部较深；触角、下唇须与上唇略浅；上颚暗红褐色（左颚更深）；前胸背板深黄色，中后胸背板较浅；腹部与足草黄色。头与胸部疏被刺毛；腹背板具两横排刺毛。头圆柱形，两侧向前端极微收敛，后缘圆；额急剧倾斜，略凹并具浅中沟；Y 形缝纵枝色深；囟小。触角 14 节，第 1 节极粗大，第 2 节略短于第 3 节，第 4 节最短，第 5–13 节长棒状。上唇短、不对称，前部显著宽大，前缘近直，左前侧角尖锐、右前侧角钝圆。上颚不对称：右颚较短较直，末端外弯尖锐；左颚强烈弯曲呈 S 形，基 1/3 内指、中 1/3 急剧外折、端 1/3 前指且尖端钝尖。后颏细长窄，前部显著扩大。"}]}

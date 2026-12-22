@@ -1,17 +1,1 @@
-{
-  "zh_name": "西部小白蚁",
-  "note": "据 Claude Fuller (1922) 原文整理。",
-  "sources": [
-    {
-      "id": "S0484",
-      "citation": "Claude Fuller (1922). The termites of South Africa.",
-      "locator": "S. Afr. J. Nat. Hist. 3(2), p. 99 (and key on p. 103)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "有翅成虫（原描述作 M. havilandi form occidentalis f. nov.）：翅径脉下方具明显黄色条纹。复眼较大，直径 0.40–0.42 mm（检索表作 0.40–0.43 mm）。中、后胸背板较窄，两侧较直，后缘明显呈深角状凹入；前胸背板两侧向后收窄较快。触角 15–17 节。体连头伸展长 9–10.5 mm，带翅长 17–19 mm，翅展 32–34 mm。"
-    }
-  ]
-}
+{"zh_name":"西部小白蚁","note":"据 Claude Fuller (1922) 原文整理。","sources":[{"id":"S0484","citation":"Claude Fuller (1922). The termites of South Africa.","locator":"S. Afr. J. Nat. Hist. 3(2), p. 99 (and key on p. 103)"}],"sections":[{"label":"有翅成虫","text":"有翅成虫（原描述作 M. havilandi form occidentalis f. nov.）：翅径脉下方具明显黄色条纹。复眼较大，直径 0.40–0.42 mm（检索表作 0.40–0.43 mm）。中、后胸背板较窄，两侧较直，后缘明显呈深角状凹入；前胸背板两侧向后收窄较快。触角 15–17 节。体连头伸展长 9–10.5 mm，带翅长 17–19 mm，翅展 32–34 mm。"}]}

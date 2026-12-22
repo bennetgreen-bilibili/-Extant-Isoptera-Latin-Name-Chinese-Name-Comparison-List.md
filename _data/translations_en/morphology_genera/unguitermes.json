@@ -1,13 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Diagnostic characters",
-   "text": "Soldier head almost square and yellow-orange in dorsal view; apex of labrum rectilinear and wider than its base; mandibles longer than the head capsule; antennae 14-segmented. These characters are based only on an unidentified specimen from Togo and are not a complete generic diagnosis."
-  },
-  {
-   "label": "Soldier",
-   "text": "Head almost square and yellow-orange in dorsal view; apex of labrum rectilinear and wider than its base; mandibles longer than the head capsule; antennae 14-segmented. Measurements of the unidentified Togolese specimen (mm): head length 1.16–1.2 (1.18 ± 0.028), head width 0.986–1.02 (1.003 ± 0.024), left mandible length 1.21–1.28 (1.245 ± 0.045), pronotum width 0.54–0.6 (0.57 ± 0.04), gula width 0.301–0.32 (0.31 ± 0.013), hind tibia length 0.772–0.793 (0.782 ± 0.014)."
-  }
- ],
- "note": "Effowe et al. 2022 give the soldier morphology and measurements only for Unguitermes sp. from Togo; the species is unidentified, so this is a genus-level reference rather than a complete generic diagnosis. Alates and workers are not described in the source."
-}
+{"sections":[{"label":"Diagnostic characters","text":"Soldier head almost square and yellow-orange in dorsal view; apex of labrum rectilinear and wider than its base; mandibles longer than the head capsule; antennae 14-segmented. These characters are based only on an unidentified specimen from Togo and are not a complete generic diagnosis."},{"label":"Soldier","text":"Head almost square and yellow-orange in dorsal view; apex of labrum rectilinear and wider than its base; mandibles longer than the head capsule; antennae 14-segmented. Measurements of the unidentified Togolese specimen (mm): head length 1.16–1.2 (1.18 ± 0.028), head width 0.986–1.02 (1.003 ± 0.024), left mandible length 1.21–1.28 (1.245 ± 0.045), pronotum width 0.54–0.6 (0.57 ± 0.04), gula width 0.301–0.32 (0.31 ± 0.013), hind tibia length 0.772–0.793 (0.782 ± 0.014)."}],"note":"Effowe et al. 2022 give the soldier morphology and measurements only for Unguitermes sp. from Togo; the species is unidentified, so this is a genus-level reference rather than a complete generic diagnosis. Alates and workers are not described in the source."}

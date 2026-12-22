@@ -1,17 +1,1 @@
-{
-  "zh_name": "黄腹拟象白蚁",
-  "note": "据 Holmgren (1913) 兵蚁检索表特征整理，原文德文。",
-  "sources": [
-    {
-      "id": "S0089",
-      "citation": "Holmgren N. 1913. Termitenstudien. 4. K. Sv. Vet.-Akad. Handl. 50(2): 1–276.",
-      "locator": "key / part-003.txt, Eutermes (H.) flaviventris Wasm., S. 215"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "腹部背面黄色。头长 1.63 mm；触角第 3 节长为第 2 节的 2 倍；头褐色，鼻突与头同色。"
-    }
-  ]
-}
+{"zh_name":"黄腹拟象白蚁","note":"据 Holmgren (1913) 兵蚁检索表特征整理，原文德文。","sources":[{"id":"S0089","citation":"Holmgren N. 1913. Termitenstudien. 4. K. Sv. Vet.-Akad. Handl. 50(2): 1–276.","locator":"key / part-003.txt, Eutermes (H.) flaviventris Wasm., S. 215"}],"sections":[{"label":"兵蚁","text":"腹部背面黄色。头长 1.63 mm；触角第 3 节长为第 2 节的 2 倍；头褐色，鼻突与头同色。"}]}

@@ -1,17 +1,1 @@
-{
-  "zh_name": "马拉卡腹爆白蚁",
-  "note": "据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8478934）原描述整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0897",
-      "citation": "Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.",
-      "locator": "GBIF 8478934"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁",
-      "text": "头囊圆，黄色，前部较浅，疏生少数刚毛、无短毛；后唇基大而隆起，每叶中央具 1 根长刚毛；囟小而不明显；额斑圆而浅。左上颚切口约 45°。前足基节前表面沿弧线具 4 根刺状刚毛；中、后足基节无刺状刚毛；前胫节细长不膨大，内缘具两不规则排刺状刚毛。"
-    }
-  ]
-}
+{"zh_name":"马拉卡腹爆白蚁","note":"据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8478934）原描述整理，原文英文。","sources":[{"id":"S0897","citation":"Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.","locator":"GBIF 8478934"}],"sections":[{"label":"工蚁","text":"头囊圆，黄色，前部较浅，疏生少数刚毛、无短毛；后唇基大而隆起，每叶中央具 1 根长刚毛；囟小而不明显；额斑圆而浅。左上颚切口约 45°。前足基节前表面沿弧线具 4 根刺状刚毛；中、后足基节无刺状刚毛；前胫节细长不膨大，内缘具两不规则排刺状刚毛。"}]}

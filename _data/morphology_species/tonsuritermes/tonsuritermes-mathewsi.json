@@ -1,17 +1,1 @@
-{
-  "zh_name": "马修斯奇囟白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 10305890）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0913",
-      "citation": "Constantini J. P. & Carrijo T. F. 2018. Tonsuritermes, a new soldierless termite genus. Zootaxa.",
-      "locator": "GBIF 10305890"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁",
-      "text": "单型。头囊具近等长长刚毛，腹背板刚毛散生；后唇基极度膨大；囟背视占头囊直径 1/4。前胫节强膨大，前腿节内表面具沟。"
-    }
-  ]
-}
+{"zh_name":"马修斯奇囟白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 10305890）整理，原文英文。","sources":[{"id":"S0913","citation":"Constantini J. P. & Carrijo T. F. 2018. Tonsuritermes, a new soldierless termite genus. Zootaxa.","locator":"GBIF 10305890"}],"sections":[{"label":"工蚁","text":"单型。头囊具近等长长刚毛，腹背板刚毛散生；后唇基极度膨大；囟背视占头囊直径 1/4。前胫节强膨大，前腿节内表面具沟。"}]}

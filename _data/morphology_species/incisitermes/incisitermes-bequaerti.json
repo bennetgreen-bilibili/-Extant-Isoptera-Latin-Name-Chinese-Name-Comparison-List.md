@@ -1,17 +1,1 @@
-{
-  "zh_name": "贝奎特楹白蚁",
-  "note": "据 Scheffrahn, Rudolf H. (2014) 原文整理。",
-  "sources": [
-    {
-      "id": "S0889",
-      "citation": "Scheffrahn, Rudolf H. (2014). Incisitermes nishimurai Scheffrahn, 2014, sp. nov..",
-      "locator": "Comparison (Zenodo 6124915)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征",
-      "text": "据 Scheffrahn (2014) 对比：属新热带具暗色有翅成虫的楹白蚁类群；有翅成虫股节色较 I. nishimurai 浅；兵蚁体型小于 I. nishimurai 且头壳背腹更为扁平。"
-    }
-  ]
-}
+{"zh_name":"贝奎特楹白蚁","note":"据 Scheffrahn, Rudolf H. (2014) 原文整理。","sources":[{"id":"S0889","citation":"Scheffrahn, Rudolf H. (2014). Incisitermes nishimurai Scheffrahn, 2014, sp. nov..","locator":"Comparison (Zenodo 6124915)"}],"sections":[{"label":"鉴别特征","text":"据 Scheffrahn (2014) 对比：属新热带具暗色有翅成虫的楹白蚁类群；有翅成虫股节色较 I. nishimurai 浅；兵蚁体型小于 I. nishimurai 且头壳背腹更为扁平。"}]}

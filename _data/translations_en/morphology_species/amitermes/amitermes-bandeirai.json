@@ -1,13 +1,1 @@
-{
-  "note": "Compiled from Rocha & Cancello (2020) via GBIF/Plazi (10783254).",
-  "sections": [
-    {
-      "label": "Imago",
-      "text": "Head round; eyes small and oval (0.18–0.20 mm), less than half their diameter from ventral head margin; ocelli small, separated from eyes by at least their longest diameter. Postclypeus short, not swollen; fontanelle white, drop-shaped, pointed anteriorly. Antennae 15-articled, 3rd shortest. Pronotum nearly square, narrower than head (0.45–0.48 × 0.75–0.82 mm). Head, pronotum, body and wings brown; head 0.58–0.75 × 0.93–1.00 mm, hind tibia 1.00–1.10 mm."
-    },
-    {
-      "label": "Soldier",
-      "text": "Head subrectangular, sides slightly convergent anteriorly, top convex in profile; labrum rounded, slightly angled apically; postmentum elongate with sinusoid margins. Mandibles arched inward, fishhook-shaped, marginal teeth marked and directed slightly backward. Antennae 14-articled. Anterior and posterior pronotal margins rounded."
-    }
-  ]
-}
+{"note":"Compiled from Rocha & Cancello (2020) via GBIF/Plazi (10783254).","sections":[{"label":"Imago","text":"Head round; eyes small and oval (0.18–0.20 mm), less than half their diameter from ventral head margin; ocelli small, separated from eyes by at least their longest diameter. Postclypeus short, not swollen; fontanelle white, drop-shaped, pointed anteriorly. Antennae 15-articled, 3rd shortest. Pronotum nearly square, narrower than head (0.45–0.48 × 0.75–0.82 mm). Head, pronotum, body and wings brown; head 0.58–0.75 × 0.93–1.00 mm, hind tibia 1.00–1.10 mm."},{"label":"Soldier","text":"Head subrectangular, sides slightly convergent anteriorly, top convex in profile; labrum rounded, slightly angled apically; postmentum elongate with sinusoid margins. Mandibles arched inward, fishhook-shaped, marginal teeth marked and directed slightly backward. Antennae 14-articled. Anterior and posterior pronotal margins rounded."}]}

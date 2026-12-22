@@ -1,18 +1,1 @@
-{
- "zh_name": "埃德温小白蚁",
- "sections": [
-  {
-   "label": "兵蚁",
-   "text": "头壳与上唇黄至淡橙色；上颚褐色、基部黄色；触角淡黄至黄色，两侧褐色，第 1 节较深；后颏与头、颊同色，两侧褐色；胸部各背板、体与足淡黄色。头壳长卵形，后缘微圆；头面刚毛多，排列规则而对称；上唇舌状，前三分之一有 3—4 对刚毛，端部一对长，后方各对短于长对之半。上颚端部微内弯，弯曲度 0.03—0.04 mm。触角 13 节，第 3 节最短、略短于第 4 节，第 1、2 节近等长。后颏中等长，约为宽的 1.5 倍。前胸背板鞍形，前缘有中等深度的 V 形凹口，后缘直或微凹。前胫节微膨大，距 3 枚，背距几乎与外腹距等长。",
-   "es": "Soldado: cápsula cefálica y labro amarillos a anaranjado pálido; mandíbula parda con la base amarilla; antena amarillo pálido a amarilla, con los flancos pardos, artejo 1 más oscuro; postmentón del mismo color que la cabeza y las mejillas, con los flancos pardos; tergitos torácicos, cuerpo y patas amarillo pálido. Cápsula cefálica ovalada larga, con el borde posterior débilmente redondeado; superficie cefálica con setas numerosas, dispuestas regular y simétricamente; labro liguliforme, con 3–4 pares de setas en el tercio anterior, el par apical largo y los pares posteriores de menos de la mitad del par largo. Ápice mandibular débilmente curvado hacia dentro, curvatura 0,03–0,04 mm. Antena de 13 artejos, el 3 el más corto y algo más corto que el 4, los artejos 1 y 2 subiguales. Postmentón de longitud media, aproximadamente 1,5 veces su anchura. Pronoto en silla de montar, con una escotadura en V de profundidad media en el borde anterior, borde posterior recto o débilmente escotado. Tibia anterior débilmente dilatada, con 3 espólones, el dorsal casi tan largo como el ventroexterno."
-  }
- ],
- "sources": [
-  {
-   "id": "S0647",
-   "citation": "Microtermes in East Africa (Isoptera: Termitidae: Macrotermitinae) (1997) ［Zenodo 镜像：10.5281/zenodo.16060443］",
-   "locator": "种级描述节「Microtermes edwini 新种」，SOLDIER 段（全文 pp. 123–171）"
-  }
- ],
- "note": "据 Bacchus (1997) 英文种级描述改写；原文有翅成虫记作 Unknown，本条只取兵蚁段；量度表 OCR 错位，未引数字。"
-}
+{"zh_name":"埃德温小白蚁","sections":[{"label":"兵蚁","text":"头壳与上唇黄至淡橙色；上颚褐色、基部黄色；触角淡黄至黄色，两侧褐色，第 1 节较深；后颏与头、颊同色，两侧褐色；胸部各背板、体与足淡黄色。头壳长卵形，后缘微圆；头面刚毛多，排列规则而对称；上唇舌状，前三分之一有 3—4 对刚毛，端部一对长，后方各对短于长对之半。上颚端部微内弯，弯曲度 0.03—0.04 mm。触角 13 节，第 3 节最短、略短于第 4 节，第 1、2 节近等长。后颏中等长，约为宽的 1.5 倍。前胸背板鞍形，前缘有中等深度的 V 形凹口，后缘直或微凹。前胫节微膨大，距 3 枚，背距几乎与外腹距等长。","es":"Soldado: cápsula cefálica y labro amarillos a anaranjado pálido; mandíbula parda con la base amarilla; antena amarillo pálido a amarilla, con los flancos pardos, artejo 1 más oscuro; postmentón del mismo color que la cabeza y las mejillas, con los flancos pardos; tergitos torácicos, cuerpo y patas amarillo pálido. Cápsula cefálica ovalada larga, con el borde posterior débilmente redondeado; superficie cefálica con setas numerosas, dispuestas regular y simétricamente; labro liguliforme, con 3–4 pares de setas en el tercio anterior, el par apical largo y los pares posteriores de menos de la mitad del par largo. Ápice mandibular débilmente curvado hacia dentro, curvatura 0,03–0,04 mm. Antena de 13 artejos, el 3 el más corto y algo más corto que el 4, los artejos 1 y 2 subiguales. Postmentón de longitud media, aproximadamente 1,5 veces su anchura. Pronoto en silla de montar, con una escotadura en V de profundidad media en el borde anterior, borde posterior recto o débilmente escotado. Tibia anterior débilmente dilatada, con 3 espólones, el dorsal casi tan largo como el ventroexterno."}],"sources":[{"id":"S0647","citation":"Microtermes in East Africa (Isoptera: Termitidae: Macrotermitinae) (1997) ［Zenodo 镜像：10.5281/zenodo.16060443］","locator":"种级描述节「Microtermes edwini 新种」，SOLDIER 段（全文 pp. 123–171）"}],"note":"据 Bacchus (1997) 英文种级描述改写；原文有翅成虫记作 Unknown，本条只取兵蚁段；量度表 OCR 错位，未引数字。"}

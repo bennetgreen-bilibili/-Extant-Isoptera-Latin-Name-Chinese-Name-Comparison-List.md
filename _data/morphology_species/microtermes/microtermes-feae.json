@@ -1,17 +1,1 @@
-{
-  "zh_name": "菲氏小白蚁",
-  "note": "据 Filippo Silvestri (1914) 原文整理。",
-  "sources": [
-    {
-      "id": "S0534",
-      "citation": "Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.",
-      "locator": "Boll. Lab. Zool. gen. agr. Portici 9 (1914), under Microtermes Feae Silv. (Cameroon: Victoria)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征",
-      "text": "鉴别特征（Silvestri 1914 与前种 M. congoensis 对比）：采自喀麦隆维多利亚地下巢的若虫、工蚁与兵蚁与费尔南多波岛（比奥科岛）模式标本特征一致。本种成虫体型更小且翅被毛，易于区分；兵蚁上颚更粗壮，上唇略宽。"
-    }
-  ]
-}
+{"zh_name":"菲氏小白蚁","note":"据 Filippo Silvestri (1914) 原文整理。","sources":[{"id":"S0534","citation":"Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.","locator":"Boll. Lab. Zool. gen. agr. Portici 9 (1914), under Microtermes Feae Silv. (Cameroon: Victoria)"}],"sections":[{"label":"鉴别特征","text":"鉴别特征（Silvestri 1914 与前种 M. congoensis 对比）：采自喀麦隆维多利亚地下巢的若虫、工蚁与兵蚁与费尔南多波岛（比奥科岛）模式标本特征一致。本种成虫体型更小且翅被毛，易于区分；兵蚁上颚更粗壮，上唇略宽。"}]}

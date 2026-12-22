@@ -1,14 +1,3 @@
-/* 中转页局部检索（科 / 亚科 / 属页）
-   与 /search/ 的全文搜索共用同一份 Pagefind 索引（含研究记述），
-   再用 scope 过滤器把范围限制在本页登记的分类单元：
-     科页 → 整个科；亚科页 → 整个亚科；属页 → 该属。
-   scope / lang 过滤器由 _layouts/default.html 按 front matter 写成隐藏 span
-   （每一页都带本页及所有上级 id），所以这里只需过滤 `data-anchors` 的首项，
-   即本页自身 id。研究记述已从 data-pagefind-ignore 中移出，会被一起检索到。
-
-   Pagefind 不可用（本地 jekyll serve、或 CI 里 Pagefind 构建失败）时，
-   回退到 /search-index.json 的结构化字段检索（名字 / 分布 / 模式产地），
-   不改动名录页的 assets/search.js。 */
 (function(){
   var box = document.querySelector('.taxon-search');
   if (!box) return;
@@ -24,11 +13,9 @@
     var a = anchors[i].trim();
     if (!a) continue;
     scope[a] = 1;
-    if (!selfId) selfId = a;   /* 生成器把本页自身 id 放在首位 */
+    if (!selfId) selfId = a;
   }
   var INDEX = box.getAttribute('data-index') || '/search-index.json';
-  /* 三语分页：页面语言与本语言的站内前缀。搜索结果要跳到**同语言**的中转页/物种页，
-     否则英文页上点一条结果会掉回中文页（LP = '' / '/en' / '/es'）。 */
   var LANG = box.getAttribute('data-lang') || document.documentElement.lang || 'zh-CN';
   var LP = box.getAttribute('data-lang-prefix') || '';
   var SEARCH_PAGE = box.getAttribute('data-search-page') || (LP + '/search/');
@@ -36,7 +23,6 @@
   var BUNDLE = BASE + '/pagefind/';
   var LIMIT = 40;
 
-  /* 界面文案：只在本页语言那一份里取，缺配置时回落中文（生成器应总是写好 data-lang）。 */
   var STR = {
     'zh-CN': {
       loading: '检索中…',
@@ -99,8 +85,6 @@
     show(true);
   }
 
-  /* ---------- Pagefind：与 /search/ 相同的全文索引 ---------- */
-
   var dynamicImport = null;
   try { dynamicImport = new Function('p', 'return import(p);'); } catch (e) { dynamicImport = null; }
 
@@ -108,8 +92,6 @@
   var pagefindUnavailable = false;
   var seq = 0;
 
-  // Pagefind 结果 URL 可能是绝对地址（已带 baseUrl）或站内相对路径；只有两者都不是时才补前缀，
-  // 避免把 /base/base/… 拼成死链（逻辑与 assets/search-widget.js 的 fixUrl 一致）。
   var REL_BASE = BASE ? BASE.replace(/^https?:\/\/[^/]+/, '') : '';
   function fixUrl(url){
     if (!url) return SEARCH_PAGE;
@@ -188,8 +170,6 @@
     });
   }
 
-  /* ---------- 回退：/search-index.json 的结构化字段检索 ---------- */
-
   var CONTEXT_FIELDS = [
     { key: 'dz', label: S.dz },
     { key: 't',  label: S.t },
@@ -222,7 +202,6 @@
     return BASE + LP + '/list/#' + encodeURIComponent(e.h);
   }
 
-  /* 在 text 里给每个 token 的出现位置加 <mark>（大小写不敏感，保留原文大小写） */
   function highlight(text, tokens){
     var src = String(text == null ? '' : text);
     var low = src.toLowerCase();
@@ -252,7 +231,6 @@
     return html + esc(src.slice(pos));
   }
 
-  /* 截取命中词附近的片段，两端视情况加省略号 */
   function snippet(text, tokens){
     var src = String(text == null ? '' : text);
     var low = src.toLowerCase(), at = -1, hitLen = 0, k, idx;
@@ -266,14 +244,12 @@
     var end = Math.min(src.length, at + hitLen + 30);
     if (start > 0){ var sp = src.slice(start, at).search(/[、,;：:；\s]/); if (sp >= 0) start += sp + 1; }
     if (end < src.length){
-      // 在窗口末尾找分隔符断开，但断点离命中词太近（< 12 字）时宁可保留整段窗口
       var ep = src.slice(at + hitLen, end).search(/[、,;：:；\s]/);
       if (ep >= 12) end = at + hitLen + ep;
     }
     return (start > 0 ? '…' : '') + highlight(src.slice(start, end), tokens) + (end < src.length ? '…' : '');
   }
 
-  /* 单词命中：返回 {score, key}，score 越小越贴题；没命中返回 null */
   function hitOne(e, qn, qc, ascii){
     var l = norm(e.l), z = norm(e.z), s = norm(e.s || '');
     if (l === qn || z === qn || s === qn) return { score: 0, key: l === qn ? 'l' : (z === qn ? 'z' : 's') };
@@ -281,7 +257,6 @@
     if (li === 0 || zi === 0) return { score: 1, key: li === 0 ? 'l' : 'z' };
     if (li > 0 || zi > 0 || si >= 0) return { score: 2, key: li > 0 ? 'l' : (zi > 0 ? 'z' : 's') };
     if (ascii && qc.length >= 3){
-      // 拉丁学名的紧凑匹配（例如 amitermesabruptus）
       var lc = compact(l);
       if (lc === qc) return { score: 3, key: 'l' };
       if (lc.indexOf(qc) === 0) return { score: 4, key: 'l' };
@@ -364,8 +339,6 @@
     });
     renderJson(scored.slice(0, LIMIT), raw, tokens);
   }
-
-  /* ---------- 入口 ---------- */
 
   function run(q){
     var raw = String(q == null ? '' : q).trim();

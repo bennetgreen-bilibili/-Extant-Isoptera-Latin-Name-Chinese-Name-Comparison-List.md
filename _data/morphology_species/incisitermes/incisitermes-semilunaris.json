@@ -1,17 +1,1 @@
-{
-  "zh_name": "半月楹白蚁",
-  "note": "据 Hill (1942) 引录 Holmgren & Holmgren (1915, Nova Caledonia) 以 Calotermes (Neotermes) semilunaris 原描述整理，原文德文。",
-  "sources": [
-    {
-      "id": "S0888",
-      "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. 479 pp.",
-      "locator": "Calotermes (Neotermes) semilunaris N. and K. Holmgren / part-001.txt"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头黄褐色、前部较暗，上颚黑色，其余体淡黄。头具较密刚毛，每腹背板具两排刚毛（前排长于后排）。头厚，四方卵圆，额扁平。复眼小。上唇宽大于长，四方圆角。上颚较宽、相对较短而极粗壮，强镰状弯曲；左上颚第 1 中齿三角形，第 2、3 齿延长且二裂；右上颚具两个等大三角形中齿。触角 17 节，第 3 节显著长于第 2 节且为第 4 节的 2 倍。前胸背板宽近等于头宽，半月形，长显著大于半宽，前缘凹入，后缘略凹。体长 9–11 mm，连上颚头长 3.95–4.37 mm，去上颚头长 2.81–3.23 mm，头宽 2.12–2.32 mm；前胸背板长 1.10–1.29 mm，宽 2.05–2.2 mm。"
-    }
-  ]
-}
+{"zh_name":"半月楹白蚁","note":"据 Hill (1942) 引录 Holmgren & Holmgren (1915, Nova Caledonia) 以 Calotermes (Neotermes) semilunaris 原描述整理，原文德文。","sources":[{"id":"S0888","citation":"Hill G. F. 1942. Termites (Isoptera) from the Australian Region. Council for Scientific and Industrial Research, Melbourne. 479 pp.","locator":"Calotermes (Neotermes) semilunaris N. and K. Holmgren / part-001.txt"}],"sections":[{"label":"兵蚁","text":"头黄褐色、前部较暗，上颚黑色，其余体淡黄。头具较密刚毛，每腹背板具两排刚毛（前排长于后排）。头厚，四方卵圆，额扁平。复眼小。上唇宽大于长，四方圆角。上颚较宽、相对较短而极粗壮，强镰状弯曲；左上颚第 1 中齿三角形，第 2、3 齿延长且二裂；右上颚具两个等大三角形中齿。触角 17 节，第 3 节显著长于第 2 节且为第 4 节的 2 倍。前胸背板宽近等于头宽，半月形，长显著大于半宽，前缘凹入，后缘略凹。体长 9–11 mm，连上颚头长 3.95–4.37 mm，去上颚头长 2.81–3.23 mm，头宽 2.12–2.32 mm；前胸背板长 1.10–1.29 mm，宽 2.05–2.2 mm。"}]}

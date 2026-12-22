@@ -1,17 +1,1 @@
-{
-  "zh_name": "指名亚种",
-  "note": "据 Holmgren (1913) 原始描述（原组合 Odontotermes javanicus）改写，原文德文；由 Internet Archive OCR 文本核读。",
-  "sources": [
-    {
-      "id": "S0089",
-      "citation": "Holmgren N. 1913. Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungl. Svenska Vetenskapsakademiens Handlingar 50(2): 1–276.",
-      "locator": "Odontotermes javanicus n. sp., Imago / part-002.txt"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "栗褐色；触角斑、后唇基、口器、触角、前胸背板 T 斑与两肩斑、中后胸背板前部、腹面与足锈黄色；翅黄褐色（浸液标本）。头毛兼具长短，不甚密；翅膜仅近端部疏被毛。头宽卵形、向前收窄；复眼中大略突出；单眼略侧向，距复眼约为其直径；囟点状隆起，周具淡区；后唇基明显短于宽之半，较扁平。触角 19 节，第 3 节约与第 2 节等长、略长于第 4 节。前胸背板梯形，前后缘微凹。中脉于中部前后分叉，具 3–4 条常再分叉的支脉；肘脉具 10–15 支。量度（mm）：连翅体长 25–27，无翅 10–12，前翅长 22.6。"
-    }
-  ]
-}
+{"zh_name":"指名亚种","note":"据 Holmgren (1913) 原始描述（原组合 Odontotermes javanicus）改写，原文德文；由 Internet Archive OCR 文本核读。","sources":[{"id":"S0089","citation":"Holmgren N. 1913. Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungl. Svenska Vetenskapsakademiens Handlingar 50(2): 1–276.","locator":"Odontotermes javanicus n. sp., Imago / part-002.txt"}],"sections":[{"label":"有翅成虫","text":"栗褐色；触角斑、后唇基、口器、触角、前胸背板 T 斑与两肩斑、中后胸背板前部、腹面与足锈黄色；翅黄褐色（浸液标本）。头毛兼具长短，不甚密；翅膜仅近端部疏被毛。头宽卵形、向前收窄；复眼中大略突出；单眼略侧向，距复眼约为其直径；囟点状隆起，周具淡区；后唇基明显短于宽之半，较扁平。触角 19 节，第 3 节约与第 2 节等长、略长于第 4 节。前胸背板梯形，前后缘微凹。中脉于中部前后分叉，具 3–4 条常再分叉的支脉；肘脉具 10–15 支。量度（mm）：连翅体长 25–27，无翅 10–12，前翅长 22.6。"}]}

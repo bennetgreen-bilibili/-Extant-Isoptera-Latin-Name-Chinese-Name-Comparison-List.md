@@ -1,17 +1,1 @@
-{
-  "zh_name": "斯佩瑟前堆砂白蚁",
-  "note": "据 Hill (1942) 引录 Holmgren & Holmgren (1915, Nova Caledonia) 原描述整理，原文德文。",
-  "sources": [
-    {
-      "id": "S0888",
-      "citation": "Hill G. F. 1942. Termites (Isoptera) from the Australian Region. CSIR, Melbourne. 479 pp.",
-      "locator": "Calotermes (Procryptotermes) speiseri / part-001.txt"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头红褐色、前部较暗，上颚黑色，其余体黄白色，前胸背板具暗斑。头几乎无毛；腹背板具两排极不明显的刚毛。头近圆筒形，长大于宽，背视前端二叶状、具近矩形突起，两突间额部陡降；上颚基部头侧缘突出成角。上唇短宽，中央短突。上颚较长而直，末端内弯，齿弱：左上颚第 1 中齿短三角形、余齿低长；右上颚仅第 2 中齿明显。触角 10 节，第 3 节长近为第 2 节的 2 倍，第 4 节短于第 2 节。前胸背板宽近等于头宽，肾形，前缘二叶状，后缘不凹入。头宽 1.44 mm，去上颚头长 2.13 mm；前胸背板长 0.68 mm、宽 1.55 mm。"
-    }
-  ]
-}
+{"zh_name":"斯佩瑟前堆砂白蚁","note":"据 Hill (1942) 引录 Holmgren & Holmgren (1915, Nova Caledonia) 原描述整理，原文德文。","sources":[{"id":"S0888","citation":"Hill G. F. 1942. Termites (Isoptera) from the Australian Region. CSIR, Melbourne. 479 pp.","locator":"Calotermes (Procryptotermes) speiseri / part-001.txt"}],"sections":[{"label":"兵蚁","text":"头红褐色、前部较暗，上颚黑色，其余体黄白色，前胸背板具暗斑。头几乎无毛；腹背板具两排极不明显的刚毛。头近圆筒形，长大于宽，背视前端二叶状、具近矩形突起，两突间额部陡降；上颚基部头侧缘突出成角。上唇短宽，中央短突。上颚较长而直，末端内弯，齿弱：左上颚第 1 中齿短三角形、余齿低长；右上颚仅第 2 中齿明显。触角 10 节，第 3 节长近为第 2 节的 2 倍，第 4 节短于第 2 节。前胸背板宽近等于头宽，肾形，前缘二叶状，后缘不凹入。头宽 1.44 mm，去上颚头长 2.13 mm；前胸背板长 0.68 mm、宽 1.55 mm。"}]}

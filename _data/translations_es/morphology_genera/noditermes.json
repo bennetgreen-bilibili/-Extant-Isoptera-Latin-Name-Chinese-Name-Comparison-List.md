@@ -1,13 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Caracteres diagnósticos",
-   "text": "Las 3 morfoespecies de soldados examinadas tienen la cabeza casi rectangular y naranja en vista dorsal, el ápice del labro bifurcado y antenas de 14 artejos. Estos caracteres se basan en especímenes de Togo y no constituyen un diagnóstico genérico completo."
-  },
-  {
-   "label": "Soldado",
-   "text": "Cabeza casi rectangular y naranja en vista dorsal; ápice del labro bifurcado; antenas de 14 artejos. La descripción se basa en 3 especies examinadas, incluida Noditermes cristifrons."
-  }
- ],
- "note": "Effowe et al. 2022 examinaron soldados de Noditermes cristifrons y dos especies no identificadas (Noditermes sp. 1 y Noditermes sp. 2) de Togo; la descripción genérica se resume a partir de estas 3 especies y no es un diagnóstico completo. Los alados y obreros no se describen en la fuente."
-}
+{"sections":[{"label":"Caracteres diagnósticos","text":"Las 3 morfoespecies de soldados examinadas tienen la cabeza casi rectangular y naranja en vista dorsal, el ápice del labro bifurcado y antenas de 14 artejos. Estos caracteres se basan en especímenes de Togo y no constituyen un diagnóstico genérico completo."},{"label":"Soldado","text":"Cabeza casi rectangular y naranja en vista dorsal; ápice del labro bifurcado; antenas de 14 artejos. La descripción se basa en 3 especies examinadas, incluida Noditermes cristifrons."}],"note":"Effowe et al. 2022 examinaron soldados de Noditermes cristifrons y dos especies no identificadas (Noditermes sp. 1 y Noditermes sp. 2) de Togo; la descripción genérica se resume a partir de estas 3 especies y no es un diagnóstico completo. Los alados y obreros no se describen en la fuente."}

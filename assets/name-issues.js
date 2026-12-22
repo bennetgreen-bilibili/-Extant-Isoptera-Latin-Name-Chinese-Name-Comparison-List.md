@@ -1,9 +1,3 @@
-/* 命名差异看板 /list/name-issues/：筛选 + 分页（无依赖，渐进增强）。
-   页面已在服务端渲染全部行（无 JS 也能看到全部条目）；这里只做：
-     - 按 group（冲突/存疑/缺口）、source（GBIF/CoL/BSF）、关键词过滤
-     - 每页 50 条分页
-     - 把筛选状态写进 URL（?group=&source=&q=&page=，可分享/可刷新）
-   行内 data-q 已由 Liquid 预拼好（小写拉丁名 + 中文名 + 外部名 + 接受名 + 科名）。 */
 (function () {
   var root = document.getElementById('ni-root');
   if (!root) return;
@@ -51,7 +45,7 @@
       state.q = p.get('q') || '';
       var pg = parseInt(p.get('page') || '1', 10);
       if (pg > 0) state.page = pg;
-    } catch (e) { /* 老浏览器：忽略 URL 状态，用默认值 */ }
+    } catch (e) {  }
   }
 
   function writeUrl() {
@@ -63,7 +57,7 @@
       if (state.page > 1) p.set('page', String(state.page));
       var qs = p.toString();
       history.replaceState(null, '', window.location.pathname + (qs ? '?' + qs : '') + window.location.hash);
-    } catch (e) { /* 忽略：不影响页面功能 */ }
+    } catch (e) {  }
   }
 
   function apply() {
@@ -140,7 +134,6 @@
       });
     }
   }
-
 
   readUrl();
   bind();

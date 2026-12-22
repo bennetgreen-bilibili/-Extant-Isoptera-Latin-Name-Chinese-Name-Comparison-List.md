@@ -1,17 +1,1 @@
-{
-  "zh_name": "坝湾地白蚊",
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头部呈黄褐色，后半部略染烟色，上唇末端至唇基纵列七对毛发且显黄色，触角亦为黄色，其上十七节中第三节最短，第二节长约其两倍。上颚赤褐，左上者具三缘齿而第三齿尖内弯，右上者基部有小尖突并伴内缘深凹，整体轮廓近椭圆，唇部钝舌状长宽相当且两侧弧形外凸。头顶仅存少量长毛，后颏粗壮微弧，前胸背板浅黄褐，前半略翘起伴中线隆起，前缘中央呈 V 形深凹，后缘同样具凹陷，腹部及足部皆显浅黄色。",
-      "es": "Cabeza pardo amarillenta, mitad posterior ligeramente teñida de ahumado; desde el extremo del labro hasta el clípeo una serie longitudinal de siete pares de sedas, de color amarillo; antena también amarilla, con diecisiete artejos, de los cuales el tercero es el más corto y el segundo mide unas dos veces su longitud. Mandíbulas castaño rojizo: la izquierda con tres dientes marginales y el ápice del tercero curvado hacia dentro; la derecha con un pequeño proceso puntiagudo en la base y una profunda escotadura en el borde interno; contorno general casi elíptico; labro lingüiforme obtuso, de longitud y anchura semejantes, con los lados convexos en arco. Vértice con escasas sedas largas; postmentón robusto y débilmente arqueado; pronoto pardo amarillento claro, mitad anterior algo levantada con una elevación en la línea media, centro del margen anterior con una escotadura profunda en V, margen posterior también escotado; abdomen y patas de color amarillo claro."
-    }
-  ],
-  "sources": [
-    {
-      "id": "S0003",
-      "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
-      "locator": "第 284 号条目（601-700.txt 第 306 行）"
-    }
-  ]
-}
+{"zh_name":"坝湾地白蚊","sections":[{"label":"兵蚁","text":"头部呈黄褐色，后半部略染烟色，上唇末端至唇基纵列七对毛发且显黄色，触角亦为黄色，其上十七节中第三节最短，第二节长约其两倍。上颚赤褐，左上者具三缘齿而第三齿尖内弯，右上者基部有小尖突并伴内缘深凹，整体轮廓近椭圆，唇部钝舌状长宽相当且两侧弧形外凸。头顶仅存少量长毛，后颏粗壮微弧，前胸背板浅黄褐，前半略翘起伴中线隆起，前缘中央呈 V 形深凹，后缘同样具凹陷，腹部及足部皆显浅黄色。","es":"Cabeza pardo amarillenta, mitad posterior ligeramente teñida de ahumado; desde el extremo del labro hasta el clípeo una serie longitudinal de siete pares de sedas, de color amarillo; antena también amarilla, con diecisiete artejos, de los cuales el tercero es el más corto y el segundo mide unas dos veces su longitud. Mandíbulas castaño rojizo: la izquierda con tres dientes marginales y el ápice del tercero curvado hacia dentro; la derecha con un pequeño proceso puntiagudo en la base y una profunda escotadura en el borde interno; contorno general casi elíptico; labro lingüiforme obtuso, de longitud y anchura semejantes, con los lados convexos en arco. Vértice con escasas sedas largas; postmentón robusto y débilmente arqueado; pronoto pardo amarillento claro, mitad anterior algo levantada con una elevación en la línea media, centro del margen anterior con una escotadura profunda en V, margen posterior también escotado; abdomen y patas de color amarillo claro."}],"sources":[{"id":"S0003","citation":"黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.","locator":"第 284 号条目（601-700.txt 第 306 行）"}]}

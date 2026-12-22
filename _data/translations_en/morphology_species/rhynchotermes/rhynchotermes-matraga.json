@@ -1,17 +1,1 @@
-{
- "note": "Adapted from the revision by Constantini & Cancello (2016), originally in English; the alate is recorded as unknown; figure numbers and locality discussion omitted.",
- "sections": [
-  {
-   "label": "Soldier",
-   "text": "Soldier monomorphic. Head pyriform, antennal articles short; frontal tube conical, about one-third longer than head, dorsal profile straight. Mandibles strongly curved, inner margin serrated, marginal tooth subrectangular; when closed, distal part of each mandible abuts proximal part of the opposite. Postmentum quadrangular; forecoxa process subcylindrical. Head with 6 long bristles (4 lateral, 2 central), anterior pronotal lobe with 2–4 long bristles and a set of short ones. Head orange to reddish brown, body yellow. Measurements (mm; head length including frontal tube, mean in parentheses): head length 1.81–1.90 (1.86), width 0.87–0.93 (0.91), pronotal width 0.53–0.56 (0.54), hind tibia 0.90–1.00 (0.96), n=8."
-  },
-  {
-   "label": "Worker",
-   "text": "Fontanelle inconspicuous; median line of postclypeus pale and inconspicuous. Measurements (mm, mean in parentheses): head length 0.75–0.80 (0.76), width 0.90–0.92 (0.91), pronotal width 0.42–0.47 (0.44), hind tibia 0.80–0.87 (0.84), n=4."
-  },
-  {
-   "label": "Diagnostic characters",
-   "text": "Close to R. piauy but more robust, with a wider head and relatively shorter legs; frontal tube distinctly longer than head, whereas in piauy it is almost as long as the head."
-  }
- ]
-}
+{"note":"Adapted from the revision by Constantini & Cancello (2016), originally in English; the alate is recorded as unknown; figure numbers and locality discussion omitted.","sections":[{"label":"Soldier","text":"Soldier monomorphic. Head pyriform, antennal articles short; frontal tube conical, about one-third longer than head, dorsal profile straight. Mandibles strongly curved, inner margin serrated, marginal tooth subrectangular; when closed, distal part of each mandible abuts proximal part of the opposite. Postmentum quadrangular; forecoxa process subcylindrical. Head with 6 long bristles (4 lateral, 2 central), anterior pronotal lobe with 2–4 long bristles and a set of short ones. Head orange to reddish brown, body yellow. Measurements (mm; head length including frontal tube, mean in parentheses): head length 1.81–1.90 (1.86), width 0.87–0.93 (0.91), pronotal width 0.53–0.56 (0.54), hind tibia 0.90–1.00 (0.96), n=8."},{"label":"Worker","text":"Fontanelle inconspicuous; median line of postclypeus pale and inconspicuous. Measurements (mm, mean in parentheses): head length 0.75–0.80 (0.76), width 0.90–0.92 (0.91), pronotal width 0.42–0.47 (0.44), hind tibia 0.80–0.87 (0.84), n=4."},{"label":"Diagnostic characters","text":"Close to R. piauy but more robust, with a wider head and relatively shorter legs; frontal tube distinctly longer than head, whereas in piauy it is almost as long as the head."}]}

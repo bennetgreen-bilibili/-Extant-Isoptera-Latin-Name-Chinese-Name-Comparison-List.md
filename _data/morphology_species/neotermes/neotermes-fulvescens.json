@@ -1,17 +1,1 @@
-{
-  "zh_name": "金黄新白蚁",
-  "note": "据 Silvestri (1903) 以 Calotermes fulvescens 记述整理，原文拉丁文。",
-  "sources": [
-    {
-      "id": "S0895",
-      "citation": "Silvestri F. 1903. Contribuzione alla conoscenza dei termitidi e termitofili dell'America meridionale. Redia 1: 1–234.",
-      "locator": "p. 21, Calotermes fulvescens"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "全身黄褐（腹面乳白），复眼黑色，翅主脉黄褐色；疏被短毛。头近圆形，长略大于宽。触角 17–18 节（16–19 节），第 3 节与第 2 节近等长而略粗，第 4 节显著短于第 3 节，第 5 节与第 4 节近等长。复眼突出；单眼卵圆形，紧贴复眼。前胸背板宽近为长的 2 倍，略宽于头，矩形，前角尤为圆钝，前缘微凹，后缘平直。翅面散生颗粒；前翅前缘脉与亚前缘脉间具 2 基脉，亚前缘脉以 7–8 条横脉连至前缘脉，中脉靠近亚前缘脉并以 5–6 条横脉相连。"
-    }
-  ]
-}
+{"zh_name":"金黄新白蚁","note":"据 Silvestri (1903) 以 Calotermes fulvescens 记述整理，原文拉丁文。","sources":[{"id":"S0895","citation":"Silvestri F. 1903. Contribuzione alla conoscenza dei termitidi e termitofili dell'America meridionale. Redia 1: 1–234.","locator":"p. 21, Calotermes fulvescens"}],"sections":[{"label":"有翅成虫","text":"全身黄褐（腹面乳白），复眼黑色，翅主脉黄褐色；疏被短毛。头近圆形，长略大于宽。触角 17–18 节（16–19 节），第 3 节与第 2 节近等长而略粗，第 4 节显著短于第 3 节，第 5 节与第 4 节近等长。复眼突出；单眼卵圆形，紧贴复眼。前胸背板宽近为长的 2 倍，略宽于头，矩形，前角尤为圆钝，前缘微凹，后缘平直。翅面散生颗粒；前翅前缘脉与亚前缘脉间具 2 基脉，亚前缘脉以 7–8 条横脉连至前缘脉，中脉靠近亚前缘脉并以 5–6 条横脉相连。"}]}

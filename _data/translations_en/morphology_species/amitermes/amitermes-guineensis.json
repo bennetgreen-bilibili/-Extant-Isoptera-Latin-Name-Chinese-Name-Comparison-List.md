@@ -1,13 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Diagnostic characters",
-   "text": "Soldier antennae 14-segmented; mandibles strongly curved at the apical end, with 1 tooth on the inner margin, the tooth tips horizontal; head almost rectangular in dorsal view. Among the 4 Amitermes species compared in Togo, this species has the greatest head length (1.225 ± 0.031 mm) and left mandible length (0.722 ± 0.058 mm)."
-  },
-  {
-   "label": "Soldier",
-   "text": "Head almost rectangular in dorsal view; antennae 14-segmented; mandibles strongly curved at the apical end, with 1 tooth on the inner margin, the tooth tips horizontal. Measurements (mm): head length 1.17–1.27 (1.225 ± 0.031), head width 0.677–0.979 (0.871 ± 0.008), left mandible length 0.611–0.795 (0.722 ± 0.058), pronotum width 0.139–0.287, gula width 0.139–0.287 (0.213 ± 0.041), hind tibia length 0.503–0.519 (0.509 ± 0.005)."
-  }
- ],
- "note": "Based on the soldier description and measurements of Togolese specimens by Effowe et al. 2022 (Table 9); alates and workers are not described in the source. Table 1 of the source spells the name A. guinensis; in Table 9 the mean pronotum width is given as 0.438 ± 0.013 mm, outside the stated range 0.139–0.287 mm, which appears to be a typographical or measurement error; only the range is used here."
-}
+{"sections":[{"label":"Diagnostic characters","text":"Soldier antennae 14-segmented; mandibles strongly curved at the apical end, with 1 tooth on the inner margin, the tooth tips horizontal; head almost rectangular in dorsal view. Among the 4 Amitermes species compared in Togo, this species has the greatest head length (1.225 ± 0.031 mm) and left mandible length (0.722 ± 0.058 mm)."},{"label":"Soldier","text":"Head almost rectangular in dorsal view; antennae 14-segmented; mandibles strongly curved at the apical end, with 1 tooth on the inner margin, the tooth tips horizontal. Measurements (mm): head length 1.17–1.27 (1.225 ± 0.031), head width 0.677–0.979 (0.871 ± 0.008), left mandible length 0.611–0.795 (0.722 ± 0.058), pronotum width 0.139–0.287, gula width 0.139–0.287 (0.213 ± 0.041), hind tibia length 0.503–0.519 (0.509 ± 0.005)."}],"note":"Based on the soldier description and measurements of Togolese specimens by Effowe et al. 2022 (Table 9); alates and workers are not described in the source. Table 1 of the source spells the name A. guinensis; in Table 9 the mean pronotum width is given as 0.438 ± 0.013 mm, outside the stated range 0.139–0.287 mm, which appears to be a typographical or measurement error; only the range is used here."}

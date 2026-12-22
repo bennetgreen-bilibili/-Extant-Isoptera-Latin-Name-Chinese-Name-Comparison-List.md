@@ -1,7 +1,3 @@
-{%- comment -%}
-  分类页（科/亚科/属）与物种页 → 标本鉴定检索器对应层级的直达内链。
-  仅对已在 _data/id_key/characters/ 上线的模块输出（O(1) 查找，不遍历大哈希）。
-{%- endcomment -%}
 {%- assign _id_mod = nil -%}
 {%- if page.subfamily_id and site.data.id_key.characters[page.subfamily_id] -%}
   {%- assign _id_mod = page.subfamily_id -%}

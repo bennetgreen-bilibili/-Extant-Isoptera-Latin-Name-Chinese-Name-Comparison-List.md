@@ -1,13 +1,1 @@
-{
-  "note": "Adapted from Maiti (2006), Memoirs of the Zoological Survey of India 20(4) (based on Kemner 1931), originally in English.",
-  "sections": [
-    {
-      "label": "Major soldier",
-      "text": "Head pale yellow with rust-brown mandibles, sparsely hairy. Head somewhat oval, weakly narrowing anteriorly, slightly longer than broad, antero-lateral corners prominent. Fontanelle small, round, distinctly wrinkled, with shallow groove to below frons. Labrum roundish with a pair of hairs at tip. Antennae 16 segments, 2nd–4th subequal (3rd slightly longer). Mandibles more than half head length, thin, almost straight, strongly hooked at fine apices. Pronotum narrower than head, width nearly double length, anterior margin concave, posterior convex."
-    },
-    {
-      "label": "Minor soldier",
-      "text": "Very similar to major soldier, but distinctly smaller."
-    }
-  ]
-}
+{"note":"Adapted from Maiti (2006), Memoirs of the Zoological Survey of India 20(4) (based on Kemner 1931), originally in English.","sections":[{"label":"Major soldier","text":"Head pale yellow with rust-brown mandibles, sparsely hairy. Head somewhat oval, weakly narrowing anteriorly, slightly longer than broad, antero-lateral corners prominent. Fontanelle small, round, distinctly wrinkled, with shallow groove to below frons. Labrum roundish with a pair of hairs at tip. Antennae 16 segments, 2nd–4th subequal (3rd slightly longer). Mandibles more than half head length, thin, almost straight, strongly hooked at fine apices. Pronotum narrower than head, width nearly double length, anterior margin concave, posterior convex."},{"label":"Minor soldier","text":"Very similar to major soldier, but distinctly smaller."}]}

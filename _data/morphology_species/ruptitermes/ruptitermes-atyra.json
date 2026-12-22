@@ -1,17 +1,1 @@
-{
-  "zh_name": "硬毛腹爆白蚁",
-  "note": "据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8635856）原描述整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0897",
-      "citation": "Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.",
-      "locator": "GBIF 8635856"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁",
-      "text": "头囊大而圆，浅褐色，前部较浅，疏生刚毛、无短毛；后唇基大而隆起，每叶具 1–2 根刚毛；囟大而明显，位于头中凹陷内。前足基节前表面具 5–6 根长刺状刚毛（通常 4 根排成直线）；中、后足基节外表面具明显纵列 3–4 根粗长刚毛。"
-    }
-  ]
-}
+{"zh_name":"硬毛腹爆白蚁","note":"据 Acioli & Constantino (2015)（经由 GBIF/Plazi GBIF 8635856）原描述整理，原文英文。","sources":[{"id":"S0897","citation":"Acioli A. N. S. & Constantino R. 2015. A taxonomic revision of the neotropical termite genus Ruptitermes (Isoptera, Termitidae, Apicotermitinae). Zootaxa 4032(5): 451–492.","locator":"GBIF 8635856"}],"sections":[{"label":"工蚁","text":"头囊大而圆，浅褐色，前部较浅，疏生刚毛、无短毛；后唇基大而隆起，每叶具 1–2 根刚毛；囟大而明显，位于头中凹陷内。前足基节前表面具 5–6 根长刺状刚毛（通常 4 根排成直线）；中、后足基节外表面具明显纵列 3–4 根粗长刚毛。"}]}

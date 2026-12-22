@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Diagnostic characters",
-   "text": "A representative species for the worker hindgut morphology of Velocitermes. Soldier dimorphic, mandibles vestigial but with points, appendages elongated; worker crop large, mixed segment short, P1 short and straight; Malpighian tubules in 2 pairs at the mesentero-proctodeal junction; enteric valve with 3 major swellings alternating with 3 slightly smaller swellings, all bearing small triangular spines; worker mandibles elongated, apical teeth as long as the 1st marginals."
-  },
-  {
-   "label": "Soldier",
-   "text": "Dimorphic; mandibles vestigial, with points; appendages elongated."
-  },
-  {
-   "label": "Worker",
-   "text": "Crop large; mixed segment short; P1 short and straight; Malpighian tubules in 2 pairs at the mesentero-proctodeal junction; enteric valve with 3 major swellings alternating with 3 slightly smaller swellings, all bearing small triangular spines; mandibles elongated, apical teeth as long as the 1st marginals."
-  }
- ],
- "note": "Roisin et al. (1996) used the worker anatomy of this species to illustrate the genus Velocitermes and noted that its anatomy closely resembles that of V. heteropterus."
-}
+{"sections":[{"label":"Diagnostic characters","text":"A representative species for the worker hindgut morphology of Velocitermes. Soldier dimorphic, mandibles vestigial but with points, appendages elongated; worker crop large, mixed segment short, P1 short and straight; Malpighian tubules in 2 pairs at the mesentero-proctodeal junction; enteric valve with 3 major swellings alternating with 3 slightly smaller swellings, all bearing small triangular spines; worker mandibles elongated, apical teeth as long as the 1st marginals."},{"label":"Soldier","text":"Dimorphic; mandibles vestigial, with points; appendages elongated."},{"label":"Worker","text":"Crop large; mixed segment short; P1 short and straight; Malpighian tubules in 2 pairs at the mesentero-proctodeal junction; enteric valve with 3 major swellings alternating with 3 slightly smaller swellings, all bearing small triangular spines; mandibles elongated, apical teeth as long as the 1st marginals."}],"note":"Roisin et al. (1996) used the worker anatomy of this species to illustrate the genus Velocitermes and noted that its anatomy closely resembles that of V. heteropterus."}

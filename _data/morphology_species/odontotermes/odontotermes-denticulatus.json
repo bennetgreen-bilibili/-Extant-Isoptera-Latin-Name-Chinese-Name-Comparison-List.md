@@ -1,17 +1,1 @@
-{
-  "zh_name": "齿小土白蚁",
-  "note": "据 Holmgren (1913) 兵蚁检索表特征整理，原文德文。",
-  "sources": [
-    {
-      "id": "S0089",
-      "citation": "Holmgren N. 1913. Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskapsakademiens Handlingar 50(2): 1–276.",
-      "locator": "p. 106 (key), Odontotermes denticulatus n. sp., S. 119"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "左上颚仅具一个明显齿，齿尖锐、或多或少明显前指。上颚较短、微弯而粗壮。触角第 4 节明显短于第 3 节。"
-    }
-  ]
-}
+{"zh_name":"齿小土白蚁","note":"据 Holmgren (1913) 兵蚁检索表特征整理，原文德文。","sources":[{"id":"S0089","citation":"Holmgren N. 1913. Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskapsakademiens Handlingar 50(2): 1–276.","locator":"p. 106 (key), Odontotermes denticulatus n. sp., S. 119"}],"sections":[{"label":"兵蚁","text":"左上颚仅具一个明显齿，齿尖锐、或多或少明显前指。上颚较短、微弯而粗壮。触角第 4 节明显短于第 3 节。"}]}

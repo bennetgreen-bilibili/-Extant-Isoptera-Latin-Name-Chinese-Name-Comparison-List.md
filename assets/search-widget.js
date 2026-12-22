@@ -1,7 +1,3 @@
-/* 全局搜索浮层：Ctrl/⌘+K（或点击导航里的搜索按钮）在任何页面直接搜索。
-   用 Pagefind 的 JS API（/pagefind/pagefind.js，由 CI 在 Jekyll 构建后生成），
-   索引不存在（本地 jekyll serve）时自动回退到 /search/ 页面。
-   不新增第三方依赖；样式见 assets/custom.css 的 .search-overlay。 */
 (function () {
   var overlay = document.getElementById('search-overlay');
   if (!overlay) return;
@@ -45,9 +41,6 @@
     });
   }
 
-  // 结果 URL 的两种形态都要认：Pagefind 若已按 baseUrl 前缀化，则可能是
-  // 绝对地址（https://host/baseurl/stats/）或站点内相对路径（/baseurl/stats/）；
-  // 只有两者都不是时才补前缀。重复补前缀会拼出 /baseurl/baseurl/… 而 404。
   var REL_BASE = BASE ? BASE.replace(/^https?:\/\/[^/]+/, '') : '';
   function fixUrl(url) {
     if (!url) return SEARCH_PAGE;
@@ -62,7 +55,6 @@
     if (!pagefindPromise) {
       pagefindPromise = dynamicImport(BUNDLE + 'pagefind.js').then(function (pf) {
         if (!pf) return null;
-        // 非 UI 入口不会自动带上 site.baseurl，这里显式设定，结果 URL 即带前缀的绝对地址
         var setup;
         try {
           setup = (typeof pf.options === 'function' && BASE)
@@ -86,7 +78,7 @@
       if (window.goatcounter && window.goatcounter.count) {
         window.goatcounter.count({ path: '/search?q=' + encodeURIComponent(term), title: 'search', event: true });
       }
-    } catch (e) { /* 统计失败不影响搜索 */ }
+    } catch (e) {  }
   }
 
   function showState(text) {

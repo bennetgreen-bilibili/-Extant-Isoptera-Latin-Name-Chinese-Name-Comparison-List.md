@@ -1,18 +1,1 @@
-{
- "zh_name": "卡旺达树白蚁",
- "sections": [
-  {
-   "label": "有翅成虫",
-   "text": "头壳颇深褐色，腹面及近上颚关节处色较淡，散生刚毛基部具淡黄小斑；蜕裂线（epicranial suture）清晰可见，呈细黄线；复眼黑色、中等凸出；单眼小、近圆形，多数个体单眼距复眼约等于自身直径的 2/3；上唇两侧圆、前缘宽截形；触角多为 13 或 14 节，第 3 节长短变异但从不长于第 1 节，第 4 节起渐长，端节明显窄于倒数第 2 节；上颚淡褐色、齿缘色深得多。前胸背板与头同色、具淡斑，极微窄于头，前半部具黑色细中线，前缘中等凹入，两侧向后角收束，后缘微弯（部分个体中央极微凹）；翅褐色，被较密暗色乳突。",
-   "es": "Cápsula cefálica de color pardo bastante oscuro, más clara en el vientre y cerca de la articulación mandibular, con pequeñas manchas amarillo claro en la base de las setas dispersas; línea de eclosión (epicranial suture) claramente visible como una fina línea amarilla; ojos compuestos negros, medianamente prominentes; ocelos pequeños, casi circulares, en la mayoría de los individuos separados de los ojos compuestos por aproximadamente 2/3 de su propio diámetro; labro con los lados redondeados y el margen anterior ampliamente truncado; antena con 13 o 14 artejos en la mayoría de los casos, artejo 3 de longitud variable pero nunca más largo que el 1, alargándose desde el 4, artejo apical claramente más estrecho que el penúltimo; mandíbulas pardo claro, con el borde dentario mucho más oscuro. Pronoto del mismo color que la cabeza, con manchas claras, muy ligeramente más estrecho que ella, con una fina línea media negra en la mitad anterior, margen anterior medianamente escotado, lados convergentes hacia los ángulos posteriores, margen posterior débilmente curvado (muy débilmente cóncavo en el centro en algunos individuos); alas pardas, con papilas oscuras bastante densas."
-  }
- ],
- "note": "据 Wilkinson (1954) 原始新种描述中的有翅成虫形态改写。",
- "sources": [
-  {
-   "id": "S0743",
-   "citation": "Proceedings of the Royal Entomological Society of London, Series B: Taxonomy, Vol. 23 (1954).",
-   "locator": "p. 78 / part-001.txt (pos 177110)"
-  }
- ]
-}
+{"zh_name":"卡旺达树白蚁","sections":[{"label":"有翅成虫","text":"头壳颇深褐色，腹面及近上颚关节处色较淡，散生刚毛基部具淡黄小斑；蜕裂线（epicranial suture）清晰可见，呈细黄线；复眼黑色、中等凸出；单眼小、近圆形，多数个体单眼距复眼约等于自身直径的 2/3；上唇两侧圆、前缘宽截形；触角多为 13 或 14 节，第 3 节长短变异但从不长于第 1 节，第 4 节起渐长，端节明显窄于倒数第 2 节；上颚淡褐色、齿缘色深得多。前胸背板与头同色、具淡斑，极微窄于头，前半部具黑色细中线，前缘中等凹入，两侧向后角收束，后缘微弯（部分个体中央极微凹）；翅褐色，被较密暗色乳突。","es":"Cápsula cefálica de color pardo bastante oscuro, más clara en el vientre y cerca de la articulación mandibular, con pequeñas manchas amarillo claro en la base de las setas dispersas; línea de eclosión (epicranial suture) claramente visible como una fina línea amarilla; ojos compuestos negros, medianamente prominentes; ocelos pequeños, casi circulares, en la mayoría de los individuos separados de los ojos compuestos por aproximadamente 2/3 de su propio diámetro; labro con los lados redondeados y el margen anterior ampliamente truncado; antena con 13 o 14 artejos en la mayoría de los casos, artejo 3 de longitud variable pero nunca más largo que el 1, alargándose desde el 4, artejo apical claramente más estrecho que el penúltimo; mandíbulas pardo claro, con el borde dentario mucho más oscuro. Pronoto del mismo color que la cabeza, con manchas claras, muy ligeramente más estrecho que ella, con una fina línea media negra en la mitad anterior, margen anterior medianamente escotado, lados convergentes hacia los ángulos posteriores, margen posterior débilmente curvado (muy débilmente cóncavo en el centro en algunos individuos); alas pardas, con papilas oscuras bastante densas."}],"note":"据 Wilkinson (1954) 原始新种描述中的有翅成虫形态改写。","sources":[{"id":"S0743","citation":"Proceedings of the Royal Entomological Society of London, Series B: Taxonomy, Vol. 23 (1954).","locator":"p. 78 / part-001.txt (pos 177110)"}]}

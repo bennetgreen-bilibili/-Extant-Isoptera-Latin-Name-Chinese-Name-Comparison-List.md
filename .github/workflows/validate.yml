@@ -1,11 +1,5 @@
 name: Validate data and templates
 
-# PR / 推送闸门：结构一致性检查 + "生成产物是否最新" 检查。
-# 只读与生成都不访问外部 API（权威库缓存已提交在仓库里），所以快且稳定。
-#
-# 关于「生成产物过期」这一类红：main 上的推送会先跑一遍 _tools/regen_all.sh 自愈——
-# 重跑生成链，产物有差异就自动提交推回去，再继续跑后面的检查；
-# PR（和手动 dispatch）保持严格闸门，不改写分支。
 on:
   pull_request:
   push:
@@ -22,7 +16,7 @@ concurrency:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    # 自愈步骤要往 main 推一次提交，所以 job 级需要写权限（fork PR 拿到的仍是只读令牌）。
+    # Write needed for main auto-repair push (fork PRs still get read-only token).
     permissions:
       contents: write
     steps:
@@ -34,50 +28,32 @@ jobs:
         with:
           python-version: "3.12"
 
-      # pyyaml：check_site.py 的 front matter YAML 闸门要真解析
-      # （2026-11 英文首页 title 里一个没加引号的「冒号+空格」让整块 front matter 被
-      # Jekyll 静默吞掉，线上 /en/ 的 <title> 空了一整天）
+      # Needed for YAML front-matter parsing in check_site.py.
       - name: Install pyyaml
         run: pip install pyyaml
 
-      # 结构一致性：JSON、分布图产物、三语名录同构、锚点、计数、sitemap、i18n、命名差异产物
       - name: Structural checks
         run: python _tools/check_site.py --ci
 
-      # 来源存档（.sources/）只读校验：id / 去重键 / 摘录长度 / used_in / 正文 <!-- src:Sxxxx --> 引用完整性。
-      # 存档为空、没有引用时直接通过；失败说明记录坏了（例如引用了不存在的 id），而不是「没存」。
       - name: Validate source archive
         run: python _tools/sources.py check --ci
 
-      # 发布面（静态判定，不用先构建）：被 git 跟踪、且会被 Jekyll 复制进 _site 的文件里，
-      # 不该出现 pdf / docx / 构建日志 / undefined 之类。2026-11 漏过 8 个未发表书稿 docx
-      # 和一份 4.3MB 出版社 PDF，都是在仓库根目录被静默复制进站点的。
       - name: Guard published surface
         run: python _tools/check_publish_surface.py --tracked
 
-      # Liquid 模板语法闸门：Liquid 4 在解析阶段就会因一个标签语法错让整站构建失败，
-      # 而 comment 块内部的「示例标签」同样会被解析（曾因此红过部署）。
-      # 这一步把同类错误提前到秒级，并直接给出 file:line，不必等 Jekyll 的 Ruby 堆栈。
       - name: Lint Liquid templates
         run: python _tools/check_liquid.py
 
-      # Python 包 packages/termite-names（PyPI 分发）：包内 names.json 必须与 api/v1/names.json
-      # 字节一致（regen_all.sh 末尾已同步），否则用户装到的是过期名录。
       - name: Check termite-names package data
         run: python _tools/sync_termite_names_pkg.py --check
 
-      # 查询语义、异名归一、CLI 与 MCP 协议的最小回归集（标准库 unittest，无第三方依赖）。
       - name: Test termite-names package
         run: python -m unittest discover -s packages/termite-names/tests
 
-      # 入口索引 SITE-INDEX.md：_data 文件、build_*.py、说明文档有没有漏登记，计数快照是否最新。
-      # 漏登记不报错就等于没索引——下一个改站的 AI 会以为表里没有的东西不重要。
       - name: Check site index coverage
         run: python _tools/build_ai_index.py --check
 
-      # _data 分片守卫：14 个数据集都必须是「目录分片」状态（聚合文件已删除）。
-      # 不用 data_shards.py --verify-all：它需要拆分前的原始 JSON（_tmp/shard_orig/，不入库），
-      # CI 里没有；全量合并校验只在本地做，CI 校验目录齐备与「无聚合文件回潮」。
+      # Uses --status because --verify-all needs gitignored _tmp/shard_orig/.
       - name: Verify data shard layout
         run: |
           out="$(python _tools/data_shards.py --status)"
@@ -89,9 +65,6 @@ jobs:
             exit 1
           fi
 
-      # 外部数据缓存（离线，不联网）：与 pages.yml 部署前的同一组校验。
-      # 放在这里是为了让 PR 阶段就能发现脚本问题（例如本次的 Python 3.13-only API），
-      # 而不是等到部署时构建 job 才红。
       - name: Verify external data caches (offline)
         run: |
           python .github/workflows/build_authority_links.py --check
@@ -99,9 +72,6 @@ jobs:
           python .github/workflows/build_species_photos.py --check
           python .github/workflows/build_references.py --verify
 
-      # main 自愈：改了数据 / 文案（含 dataset/CHANGELOG.md）却忘了重跑脚本时，
-      # 这里重跑一遍生成链并提交回去，不再让 main 因为「忘了重跑」而变红。
-      # 放在只读检查之后：源数据本身不自洽时不会产生自动提交。
       - name: Auto-repair generated artifacts (main push only)
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
@@ -127,21 +97,14 @@ jobs:
           echo "::error::自动修复提交推送失败（已重试 3 次）"
           exit 1
 
-      # 数据集归档与其它产物一样要已提交；zip 只比内容（成员名 + 字节），
-      # 因为 deflate 压缩结果依赖平台 zlib，不同平台不逐字节一致。
-      # 这一步放在重新生成之前，比对的是「仓库里已提交的产物」（main 上已先被自愈步骤刷新）。
+      # Check committed zip contents before regen (deflate varies across platforms).
       - name: Verify dataset archive content
         run: python .github/workflows/build_dataset.py --check
 
-      # 重新生成全部派生产物（不装 pypinyin / OpenCC：仓库内的 search-index.json 是基础版，
-      # 部署时由 pages.yml 安装依赖后重新生成增强版，两者互不干扰）。
-      # 生成顺序统一收在 _tools/regen_all.sh，本地收尾与 CI 自愈跑的是同一份。
       - name: Regenerate derived artifacts
         run: bash _tools/regen_all.sh
 
-      # 生成产物必须已提交：改了数据却忘了重跑脚本，这里立刻红
-      # 例外：downloads/*.zip 已在上面用 --check 逐成员比对过内容，这里只排除它的字节比对
-      #（build_dataset.py --write 在 manifest 一致时会保留仓库原字节，避免平台间抖动）。
+      # Excludes downloads/*.zip (checked by content above; deflate bytes vary by platform).
       - name: Fail if generated artifacts are stale
         run: |
           status="$(git status --porcelain -- . ':(exclude)downloads/*.zip')"

@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Caracteres diagnósticos",
-   "text": "Soldado grande, cabeza grande y maciza, pardo rojiza oscura; mandíbulas cortas y robustas, mucho más cortas que la cabeza, dientes grandes y en forma de hacha, formando ángulo agudo con el ápice mandibular, diente izquierdo mayor que el derecho y más cercano a la base; antenas de 17–19 segmentos (mayormente 17)."
-  },
-  {
-   "label": "Soldado",
-   "text": "Grande. Cabeza pardo rojiza oscura, uniforme; mandíbulas pardo rojizas a pardo rojizo oscuras, mitad basal a menudo más pálida, dientes del color de la parte más oscura; postclípeo más pálido que la cabeza, labro amarillo pálido; antenas amarillas a pardo pálidas; tórax y abdomen pardo pálidos. Cabeza grande y maciza, generalmente algo más larga que ancha, en cuña, lados ligeramente redondeados, margen posterior redondeado; cápsula cefálica moderadamente pálida a moderadamente oscura, arqueada arriba; mentón pálido (a veces moderadamente crestado). Mandíbulas cortas y robustas, moderadamente curvadas, mucho más cortas que la cabeza; dientes grandes y en forma de hacha, formando ángulo agudo con el ápice mandibular, diente izquierdo mayor que el derecho y más cercano a la base. Antenas de 17–19 segmentos, mayormente 17, bastante cortas."
-  },
-  {
-   "label": "Obrero",
-   "text": "Cabeza pardo rojiza oscura, postclípeo generalmente similar o más pálido; antenas amarillas; escleritos torácicos pardo pálidos, esternitos abdominales incoloros; fontanela distinta, manchas oculares y ocelos claros."
-  }
- ],
- "note": "Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."
-}
+{"sections":[{"label":"Caracteres diagnósticos","text":"Soldado grande, cabeza grande y maciza, pardo rojiza oscura; mandíbulas cortas y robustas, mucho más cortas que la cabeza, dientes grandes y en forma de hacha, formando ángulo agudo con el ápice mandibular, diente izquierdo mayor que el derecho y más cercano a la base; antenas de 17–19 segmentos (mayormente 17)."},{"label":"Soldado","text":"Grande. Cabeza pardo rojiza oscura, uniforme; mandíbulas pardo rojizas a pardo rojizo oscuras, mitad basal a menudo más pálida, dientes del color de la parte más oscura; postclípeo más pálido que la cabeza, labro amarillo pálido; antenas amarillas a pardo pálidas; tórax y abdomen pardo pálidos. Cabeza grande y maciza, generalmente algo más larga que ancha, en cuña, lados ligeramente redondeados, margen posterior redondeado; cápsula cefálica moderadamente pálida a moderadamente oscura, arqueada arriba; mentón pálido (a veces moderadamente crestado). Mandíbulas cortas y robustas, moderadamente curvadas, mucho más cortas que la cabeza; dientes grandes y en forma de hacha, formando ángulo agudo con el ápice mandibular, diente izquierdo mayor que el derecho y más cercano a la base. Antenas de 17–19 segmentos, mayormente 17, bastante cortas."},{"label":"Obrero","text":"Cabeza pardo rojiza oscura, postclípeo generalmente similar o más pálido; antenas amarillas; escleritos torácicos pardo pálidos, esternitos abdominales incoloros; fontanela distinta, manchas oculares y ocelos claros."}],"note":"Adaptado del original en inglés de Watson & Perry (1981), no es una traducción literal; los valores de las tablas de medidas originales faltan en la capa de texto escaneada y se omitieron. Alado desconocido."}

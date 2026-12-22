@@ -1,17 +1,1 @@
-{
- "sections": [
-  {
-   "label": "Caracteres diagnósticos",
-   "text": "Especie muy pequeña con cabeza pardo amarillento claro, antenas algo más pálidas. Cápsula cefálica corta y profunda, ligeramente más larga que ancha. Mandíbulas pardo rojizo oscuro, ligeramente más largas que la cápsula cefálica. Tubérculo frontal muy grande y ancho en la base, margen posterior dirigido hacia arriba a aproximadamente 30° respecto al eje horizontal de la cápsula cefálica; tubérculos laterales grandes y muy separados. Labro pequeño, margen anterior recto, esquinas redondeadas. Gula muy profundamente carenada, con una proyección posterior grande y estrecha. Antenas de 14 segmentos, 4.º segmento más corto. Alado pequeño, pardo claro, cabeza y pronoto más oscuros, ojos compuestos muy grandes y prominentes, ocelos ovales, en contacto con los ojos, diámetro máximo la mitad del ojo; índice mandibular izquierdo c. 1.6. El soldado se parece más a C. tutulatus pero es más pequeño y con gula más prominente; el alado se distingue de las otras especies conocidas por su tamaño pequeño y ojos y ocelos muy grandes."
-  },
-  {
-   "label": "Alado",
-   "text": "Longitud con alas 6.60–7.10 mm, longitud sin alas 4.00–4.94 mm, ancho de la cabeza 0.68–0.71 mm, diámetro máximo del ojo 0.25 mm, longitud máxima del ocelo 0.12–0.13 mm, longitud del pronoto 0.35–0.37 mm (11 especímenes de 3 colonias)."
-  },
-  {
-   "label": "Soldado",
-   "text": "Longitud de la cabeza hasta el ápice del tubérculo frontal 0.95–1.08 mm, ancho de la cabeza 0.68–0.75 mm, profundidad de la cabeza 0.48–0.59 mm, ancho del pronoto 0.33–0.43 mm, longitud de la mandíbula izquierda 1.00–1.23 mm, longitud de la gula 0.33–0.40 mm (95 especímenes de 16 colonias)."
-  }
- ],
- "note": "Holotipo soldado y morfotipo hembra alada, Berrimah, Northern Territory (ANIC Type No. 9144). Obrero no descrito en este trabajo."
-}
+{"sections":[{"label":"Caracteres diagnósticos","text":"Especie muy pequeña con cabeza pardo amarillento claro, antenas algo más pálidas. Cápsula cefálica corta y profunda, ligeramente más larga que ancha. Mandíbulas pardo rojizo oscuro, ligeramente más largas que la cápsula cefálica. Tubérculo frontal muy grande y ancho en la base, margen posterior dirigido hacia arriba a aproximadamente 30° respecto al eje horizontal de la cápsula cefálica; tubérculos laterales grandes y muy separados. Labro pequeño, margen anterior recto, esquinas redondeadas. Gula muy profundamente carenada, con una proyección posterior grande y estrecha. Antenas de 14 segmentos, 4.º segmento más corto. Alado pequeño, pardo claro, cabeza y pronoto más oscuros, ojos compuestos muy grandes y prominentes, ocelos ovales, en contacto con los ojos, diámetro máximo la mitad del ojo; índice mandibular izquierdo c. 1.6. El soldado se parece más a C. tutulatus pero es más pequeño y con gula más prominente; el alado se distingue de las otras especies conocidas por su tamaño pequeño y ojos y ocelos muy grandes."},{"label":"Alado","text":"Longitud con alas 6.60–7.10 mm, longitud sin alas 4.00–4.94 mm, ancho de la cabeza 0.68–0.71 mm, diámetro máximo del ojo 0.25 mm, longitud máxima del ocelo 0.12–0.13 mm, longitud del pronoto 0.35–0.37 mm (11 especímenes de 3 colonias)."},{"label":"Soldado","text":"Longitud de la cabeza hasta el ápice del tubérculo frontal 0.95–1.08 mm, ancho de la cabeza 0.68–0.75 mm, profundidad de la cabeza 0.48–0.59 mm, ancho del pronoto 0.33–0.43 mm, longitud de la mandíbula izquierda 1.00–1.23 mm, longitud de la gula 0.33–0.40 mm (95 especímenes de 16 colonias)."}],"note":"Holotipo soldado y morfotipo hembra alada, Berrimah, Northern Territory (ANIC Type No. 9144). Obrero no descrito en este trabajo."}

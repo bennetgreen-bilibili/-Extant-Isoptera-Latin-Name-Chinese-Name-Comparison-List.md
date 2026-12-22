@@ -1,17 +1,1 @@
-{
-  "zh_name": "大头象白蚁",
-  "note": "据 Filippo Silvestri (1903) 原文整理。",
-  "sources": [
-    {
-      "id": "S0895",
-      "citation": "Filippo Silvestri (1903). Contribuzione alla conoscenza dei termitidi e termitofili dell' America meridionale.",
-      "locator": "49. Eutermes Rippertii subsp. macrocephalus n., Miles & Operarius"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头部赭黄色，其余体部淡黄白色。头近圆形，鼻突较长且渐细。触角第 3 节明显长于第 2 节，第 4 节略短于第 3 节，第 5 节稍长于第 4 节（注：原文印刷作 18 节）。体长 5 mm，头长 2.1 mm，头宽 1.45 mm，鼻突长 1 mm。（原始组合：Eutermes Rippertii subsp. macrocephalus）"
-    }
-  ]
-}
+{"zh_name":"大头象白蚁","note":"据 Filippo Silvestri (1903) 原文整理。","sources":[{"id":"S0895","citation":"Filippo Silvestri (1903). Contribuzione alla conoscenza dei termitidi e termitofili dell' America meridionale.","locator":"49. Eutermes Rippertii subsp. macrocephalus n., Miles & Operarius"}],"sections":[{"label":"兵蚁","text":"头部赭黄色，其余体部淡黄白色。头近圆形，鼻突较长且渐细。触角第 3 节明显长于第 2 节，第 4 节略短于第 3 节，第 5 节稍长于第 4 节（注：原文印刷作 18 节）。体长 5 mm，头长 2.1 mm，头宽 1.45 mm，鼻突长 1 mm。（原始组合：Eutermes Rippertii subsp. macrocephalus）"}]}

@@ -1,17 +1,1 @@
-{
-  "zh_name": "利比里亚亚种",
-  "note": "据 Filippo Silvestri (1914) 原文整理。",
-  "sources": [
-    {
-      "id": "S0534",
-      "citation": "Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.",
-      "locator": "Boll. Lab. Zool. gen. agr. Portici 9, p. 67 (Guinea francese: Camayenne)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "兵蚁（Silvestri 1914 采自几内亚卡马耶纳标本，与 Rosen 1912 原描述一致）：头连上颚长 2.92 mm，头不连上颚长 1.85 mm，头宽 1.08–1.12 mm，上颚长 1.18 mm。习性与指名亚种相同，用咀嚼的植物材料在树上筑近球形巢（观察到直径约 10 cm、高约 15 m 的巢），并在树干与藤本上筑宽 5–18 mm 的覆盖蚁路。"
-    }
-  ]
-}
+{"zh_name":"利比里亚亚种","note":"据 Filippo Silvestri (1914) 原文整理。","sources":[{"id":"S0534","citation":"Filippo Silvestri (1914). Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi.","locator":"Boll. Lab. Zool. gen. agr. Portici 9, p. 67 (Guinea francese: Camayenne)"}],"sections":[{"label":"兵蚁","text":"兵蚁（Silvestri 1914 采自几内亚卡马耶纳标本，与 Rosen 1912 原描述一致）：头连上颚长 2.92 mm，头不连上颚长 1.85 mm，头宽 1.08–1.12 mm，上颚长 1.18 mm。习性与指名亚种相同，用咀嚼的植物材料在树上筑近球形巢（观察到直径约 10 cm、高约 15 m 的巢），并在树干与藤本上筑宽 5–18 mm 的覆盖蚁路。"}]}

@@ -1,17 +1,1 @@
-{
-  "zh_name": "麦克格鲁象鼻白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 8380235）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0911",
-      "citation": "Scheffrahn R. H. 2010. A new termite (Proboscitermes) from Panama. Zootaxa.",
-      "locator": "GBIF 8380235"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫（蚁后）/ 兵蚁",
-      "text": "膨腹蚁后：头与背面褐色，全长 22.7 mm，最大背宽 4.3 mm，最大头宽 1.56 mm，复眼最大径 0.23 mm，前胸背板宽 0.94 mm、长 0.54 mm。兵蚁：单型，体白色、消化道退化；体形相对于头部显著小（小于工蚁）；头囊浅橙色渐变。"
-    }
-  ]
-}
+{"zh_name":"麦克格鲁象鼻白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 8380235）整理，原文英文。","sources":[{"id":"S0911","citation":"Scheffrahn R. H. 2010. A new termite (Proboscitermes) from Panama. Zootaxa.","locator":"GBIF 8380235"}],"sections":[{"label":"有翅成虫（蚁后）/ 兵蚁","text":"膨腹蚁后：头与背面褐色，全长 22.7 mm，最大背宽 4.3 mm，最大头宽 1.56 mm，复眼最大径 0.23 mm，前胸背板宽 0.94 mm、长 0.54 mm。兵蚁：单型，体白色、消化道退化；体形相对于头部显著小（小于工蚁）；头囊浅橙色渐变。"}]}

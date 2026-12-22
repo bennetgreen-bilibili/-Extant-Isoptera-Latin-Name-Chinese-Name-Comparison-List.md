@@ -1,28 +1,13 @@
-# robots.txt — 允许主流搜索引擎与 AI 爬虫抓取
-#
-# 位置说明（2026-11-12 起站点改用自己的域名 termite-extant-isoptera.org）
-#   以前是 GitHub Pages 项目子路径，域名根没有 robots.txt，文末的 Sitemap: 指令
-#   等于没生效；现在站点就在根上，本文件会发布到
-#     https://termite-extant-isoptera.org/robots.txt
-#   文末的 Sitemap: 指令从此真正被执行。
-#   仓库里没有 CNAME 文件是正常的：本站用自定义 GitHub Actions 发布，
-#   GitHub 会忽略 CNAME 文件，域名在 Settings → Pages 里配置。
-#
+# robots.txt — 允许主流搜索引擎与 AI 爬虫抓取正文（跳过非页面资源与参数检索页）
 User-agent: *
 Allow: /
-
-# 抓取配额的止损（2026-12-11，依据 GSC 覆盖率钻取 24 条「已抓取-尚未编入索引」）：
-#   12 条是地图 geojson、8 条是 ?q=/?syn= 站内检索、2 条是 feed——这些不是页面，永远不会被编入索引，
-#   但爬虫渲染地图页时会顺带抓 geojson、读 <head> 里的 feed，白耗配额。
-#   参数页的源头已在 2026-11-29 堵住（静态链接改用 data-*），这几条规则让重抓也停下。
-#   Bingbot 不再单列，直接继承 * 组；下方 AI 爬虫专属组同样继承这组 Disallow，避免按 RFC 9309 覆盖 * 组。
 Disallow: /assets/geo/
 Disallow: /*?q=
 Disallow: /*?syn=
 Disallow: /feed.xml
 Disallow: /changelog.atom
 
-# AI / LLM 爬虫（允许抓正文，但同样跳过非页面资源与参数检索页）
+# AI 爬虫显式继承相同 Disallow（避免按 RFC 9309 覆盖 * 组）
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
@@ -40,19 +25,12 @@ Disallow: /*?syn=
 Disallow: /feed.xml
 Disallow: /changelog.atom
 
-# 核心 sitemap 排在第一：只含三语的首页、名录索引与科/亚科/属聚合页（约 1,000 条），
-# 新域名抓取配额有限时，先在 Search Console 提交这一份，等这批页稳定收录再提交下面整份。
-# Google 不把 sitemap 当抓取队列，也不看 <priority>；真正的排序信号是站内链接与页面质量。
+# 核心 sitemap + 按语言/类型分片 + 完整 sitemap
 Sitemap: https://termite-extant-isoptera.org/sitemap-core.xml
-
-# 按「语言 + 页面类型」拆开的五份分片（.github/workflows/build_sitemap_shards.py 生成）。
-# 覆盖的 URL 与下面整份 sitemap.xml 完全相同，拆开只为在 Search Console 的 Sitemaps 报告里
-# 分别看到每一片自己的「已编入索引 / 已发现未编入索引」，从而定位收录缺口落在哪个语言。
 Sitemap: https://termite-extant-isoptera.org/sitemap-species-zh.xml
 Sitemap: https://termite-extant-isoptera.org/sitemap-species-en.xml
 Sitemap: https://termite-extant-isoptera.org/sitemap-species-es.xml
 Sitemap: https://termite-extant-isoptera.org/sitemap-taxonomy.xml
 Sitemap: https://termite-extant-isoptera.org/sitemap-pages.xml
-
 Sitemap: https://termite-extant-isoptera.org/sitemap.xml
 Sitemap: https://termite-extant-isoptera.org/sitemap.txt

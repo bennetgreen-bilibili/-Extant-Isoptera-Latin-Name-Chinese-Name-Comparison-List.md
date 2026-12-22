@@ -1,17 +1,1 @@
-{
-  "zh_name": "指名亚种",
-  "note": "据 Sjöstedt (1900)《非洲白蚁专著》再描述（原组合 Termes badius Haviland, 1898）改写，原文拉丁文/德文。",
-  "sources": [
-    {
-      "id": "S0118",
-      "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungl. Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
-      "locator": "p. 111, Termes badius Hav. / part-002.txt"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "背面红褐色，中后胸前部较浅、红黄色；触角、须与足淡褐黄色。头卵形、较长，前部尤多毛；囟低而不太明显，周具淡区；两单眼间具低平脊。唇基小，中线纵分。复眼近圆形、较小、微突出；单眼大、卵形，距复眼大于其直径。触角 19 节，第 3 节略小于第 2 与第 4 节。前胸背板半圆形，前缘微凹。"
-    }
-  ]
-}
+{"zh_name":"指名亚种","note":"据 Sjöstedt (1900)《非洲白蚁专著》再描述（原组合 Termes badius Haviland, 1898）改写，原文拉丁文/德文。","sources":[{"id":"S0118","citation":"Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungl. Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.","locator":"p. 111, Termes badius Hav. / part-002.txt"}],"sections":[{"label":"有翅成虫","text":"背面红褐色，中后胸前部较浅、红黄色；触角、须与足淡褐黄色。头卵形、较长，前部尤多毛；囟低而不太明显，周具淡区；两单眼间具低平脊。唇基小，中线纵分。复眼近圆形、较小、微突出；单眼大、卵形，距复眼大于其直径。触角 19 节，第 3 节略小于第 2 与第 4 节。前胸背板半圆形，前缘微凹。"}]}

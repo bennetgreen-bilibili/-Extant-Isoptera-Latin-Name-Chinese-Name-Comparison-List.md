@@ -1,17 +1,1 @@
-{
-  "zh_name": "谢尔贝小白蚁",
-  "note": "据 Solomon Bacchus (1997) 原文整理。",
-  "sources": [
-    {
-      "id": "S0916",
-      "citation": "Solomon Bacchus (1997). Microtermes in East Africa (Isoptera: Termitidae: Macrotermitinae).",
-      "locator": "p. 135 (spelled Microtermes cheberensis sp. n. in original description; Kenya)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "兵蚁（原描述作 Microtermes cheberensis sp. n.）：头壳黄色，上唇浅橙色，上颚褐色、基部黄色，后颏及颊部黄色。头壳短卵形至卵形，两侧向前收窄，后缘微圆，背面具许多对称排列的长短刚毛。上唇长而适度宽，前端渐尖，前半部具 8 根刚毛。上颚细长，近等长于头，顶端微内弯（曲率 0.03 mm）。触角 13 节，第 3 节最小。后颏短，近等宽于长。前胸背板马鞍形，前缘中央浅缺刻，后缘微凹。测量（5 头，单位 mm）：头连上颚长 1.25–1.30，头至上颚基长 0.76–0.78，头最宽 0.65–0.68，左上颚长 0.53–0.55，前胸背板宽 0.49–0.50。"
-    }
-  ]
-}
+{"zh_name":"谢尔贝小白蚁","note":"据 Solomon Bacchus (1997) 原文整理。","sources":[{"id":"S0916","citation":"Solomon Bacchus (1997). Microtermes in East Africa (Isoptera: Termitidae: Macrotermitinae).","locator":"p. 135 (spelled Microtermes cheberensis sp. n. in original description; Kenya)"}],"sections":[{"label":"兵蚁","text":"兵蚁（原描述作 Microtermes cheberensis sp. n.）：头壳黄色，上唇浅橙色，上颚褐色、基部黄色，后颏及颊部黄色。头壳短卵形至卵形，两侧向前收窄，后缘微圆，背面具许多对称排列的长短刚毛。上唇长而适度宽，前端渐尖，前半部具 8 根刚毛。上颚细长，近等长于头，顶端微内弯（曲率 0.03 mm）。触角 13 节，第 3 节最小。后颏短，近等宽于长。前胸背板马鞍形，前缘中央浅缺刻，后缘微凹。测量（5 头，单位 mm）：头连上颚长 1.25–1.30，头至上颚基长 0.76–0.78，头最宽 0.65–0.68，左上颚长 0.53–0.55，前胸背板宽 0.49–0.50。"}]}

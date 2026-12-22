@@ -1,11 +1,3 @@
-{%- comment -%}
-  「全部图片」页（科 / 亚科 / 属 / 种四级，_layouts/photos.html）的本页检索框。
-  只筛当前页已经渲染出来的照片，不发任何请求：匹配目标是 _includes/photo-card.html
-  写在 .gallery-card 上的 data-label（「拉丁 中文」）与 data-credit（摄影师 / 作者）。
-  交互与筛选逻辑在 assets/photo-search.js；样式见 assets/gallery.css 的 .photo-search 段。
-  文案按 page.lang 单语输出（zh / en / es）。计数徽章已移除：photo-search.js 里的计数文本
-  是写死的三语串（N 张 / N photos / N fotos），单语页上会混语；计数改由照片列表本身表达。
-{%- endcomment -%}
 <div class="photo-search" role="search" data-pagefind-ignore data-search-page="{{ site.base_url }}/search/">
   <label class="photo-search-label" for="photo-search-input">{% if page.lang == 'en' %}Search the photos on this page by scientific name, Chinese name or photographer{% elsif page.lang == 'es' %}Busque entre las fotos de esta página por nombre científico, nombre chino o fotógrafo{% else %}在本页照片中检索：拉丁学名、中文名或摄影师{% endif %}</label>
   <div class="photo-search-row">

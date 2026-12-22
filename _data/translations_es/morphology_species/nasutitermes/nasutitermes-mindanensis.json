@@ -1,13 +1,1 @@
-{
-  "note": "Adaptado de Ahmad (1958), Key to the Indomalayan termites (Biologia 4: 33–198), originalmente en inglés.",
-  "sections": [
-    {
-      "label": "Caracteres diagnósticos (alado)",
-      "text": "Medidas (mm): cabeza sin mandíbulas 0,70–0,82, fontanela 0,05–0,06, ojo 0,26–0,285 × 0,23–0,26, ocelo 0,09–0,10 × 0,06–0,08, pronoto 0,41–0,49 × 0,78–0,84."
-    },
-    {
-      "label": "Caracteres diagnósticos (soldado)",
-      "text": "Porción apical mandibular completamente ausente; cabeza pardo ahumado claro; nasa con joroba basal baja; antenas de 11 artejos. Medidas (mm): cabeza con nasa 1,41, sin nasa 0,87, anchura 0,87, nasa 0,54."
-    }
-  ]
-}
+{"note":"Adaptado de Ahmad (1958), Key to the Indomalayan termites (Biologia 4: 33–198), originalmente en inglés.","sections":[{"label":"Caracteres diagnósticos (alado)","text":"Medidas (mm): cabeza sin mandíbulas 0,70–0,82, fontanela 0,05–0,06, ojo 0,26–0,285 × 0,23–0,26, ocelo 0,09–0,10 × 0,06–0,08, pronoto 0,41–0,49 × 0,78–0,84."},{"label":"Caracteres diagnósticos (soldado)","text":"Porción apical mandibular completamente ausente; cabeza pardo ahumado claro; nasa con joroba basal baja; antenas de 11 artejos. Medidas (mm): cabeza con nasa 1,41, sin nasa 0,87, anchura 0,87, nasa 0,54."}]}

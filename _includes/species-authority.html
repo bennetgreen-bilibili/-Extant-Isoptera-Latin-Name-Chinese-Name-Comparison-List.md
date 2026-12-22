@@ -1,17 +1,9 @@
-{%- comment -%}
-  其他数据库 / Other databases —— GBIF Backbone、Catalogue of Life (ChecklistBank)、Wikidata、Blattodea Species File 外链 +
-  「本站名 vs 外部接受名」一致性提示。
-  数据来源：_data/authority_links/taxa/、_data/bsf_links/name_map/（按属分片）；原则：只做外链与提示，不改动本站分类数据。
-  语言：按 page.lang 单语输出（zh / en / es），中文只出现在 zh 页。
-{%- endcomment -%}
 {%- assign LP = '' -%}
 {%- assign en = false -%}
 {%- assign es = false -%}
 {%- if page.lang == 'en' -%}{%- assign LP = '/en' -%}{%- assign en = true -%}
 {%- elsif page.lang == 'es' -%}{%- assign LP = '/es' -%}{%- assign es = true -%}{%- endif -%}
 {%- assign EXT = site.external -%}
-{%- comment -%} 外链缓存分片：_data/authority_links/taxa/<属>.json、_data/bsf_links/name_map/<属>.json，
-     值是 {拉丁学名: 条目}，<属>＝学名首词小写＝page.genus_id。 {%- endcomment -%}
 {%- assign _gid = page.genus_id | default: page.latin | split: ' ' | first | downcase -%}
 {%- assign AUTH = nil -%}
 {%- if site.data.authority_links -%}{%- assign AUTH = site.data.authority_links.taxa[_gid][page.latin] -%}{%- endif -%}
@@ -99,10 +91,6 @@
     {%- endif -%}
   {%- endif -%}
 
-  {%- comment -%}
-    外部库异名：incoming = 外部库把某名字当作本种的异名（接收名在本页）；
-    outgoing = 外部库把本名放在某个名字下。数据来自 _data/name_issues.json 的 species_authority。
-  {%- endcomment -%}
   {%- assign AUTH_INDEX = site.data.name_issues.species_authority[page.slug] -%}
   {%- assign INCOMING = AUTH_INDEX.incoming -%}
   {%- assign OUTGOING = AUTH_INDEX.outgoing -%}
@@ -130,7 +118,6 @@
   </div>
   {%- endif -%}
 
-  {%- comment -%} 反向：本页的名字已被补录为另一个接受名的异名（synonym_of_slug），给出跳转。 {%- endcomment -%}
   {%- assign RECORDED_AS = site.data.name_issues.synonym_of_slug[page.slug] -%}
   {%- if RECORDED_AS -%}
   <p class="authority-recorded">{% if en %}This name has been recorded as a synonym of <a href="{{ site.base_url }}{{ LP }}/species/{{ RECORDED_AS.accepted_slug }}/"><i>{{ RECORDED_AS.accepted_latin }}</i></a> on that species page.{% elsif es %}Este nombre se ha registrado como sinónimo de <a href="{{ site.base_url }}{{ LP }}/species/{{ RECORDED_AS.accepted_slug }}/"><i>{{ RECORDED_AS.accepted_latin }}</i></a> en esa página.{% else %}本站已把本名补录为 <a href="{{ site.base_url }}{{ LP }}/species/{{ RECORDED_AS.accepted_slug }}/"><i>{{ RECORDED_AS.accepted_latin }}</i></a> 的异名（见该页「次异名」一节的「依外部权威库补录的异名」）。{% endif %}</p>
@@ -143,17 +130,11 @@
 
   {%- assign issue_count = site.data.name_issues.meta.by_latin[page.latin] -%}
   {%- if issue_count -%}
-  {%- comment -%}静态 HTML 不带 ?q=：查询串在点击时由 assets/site.js 拼上（P0-2）{%- endcomment -%}
   <p class="authority-board-link"><a href="{{ site.base_url }}{{ LP }}/list/name-issues/" data-qparam="q" data-qvalue="{{ page.latin | uri_escape }}" rel="nofollow">{% if en %}Name discrepancies: {{ issue_count }} pending checks for this species{% elsif es %}Discrepancias de nombres: {{ issue_count }} comprobaciones pendientes para esta especie{% else %}命名差异看板：该种有 {{ issue_count }} 条待核对{% endif %} →</a></p>
   {%- endif -%}
 </section>
 {%- endif -%}
 
-{%- comment -%}
-  纠错入口 / Report an error —— 始终显示，不依赖外部权威库是否匹配到该种。
-  链接预填 GitHub Issue Form（.github/ISSUE_TEMPLATE/name-correction.yml）；
-  字段值逐个 uri_escape，换行用字面量 %0A。
-{%- endcomment -%}
 {%- assign report_page_url = site.base_url | append: page.url -%}
 {%- if en -%}
 {%- assign report_title = page.latin | prepend: 'Correction: ' | uri_escape -%}

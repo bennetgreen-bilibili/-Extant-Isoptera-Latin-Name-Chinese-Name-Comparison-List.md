@@ -1,13 +1,1 @@
-{
-  "note": "Adaptado de Maiti (2006), Memoirs of the Zoological Survey of India 20(4), originalmente en inglés.",
-  "sections": [
-    {
-      "label": "Soldado mayor",
-      "text": "Cabeza, base mandibular y antenas amarillo pálido; labro y pronoto más claros. Cabeza mucho más larga que ancha, estrechada anteriormente. Labro cupuliforme con ápice puntiagudo, casi tan largo como ancho. Antenas de 16 artejos, el 2.º menos de la mitad del 3.º. Mandíbulas mucho más largas que la mitad de la cabeza, ápices agudos. Postmentón largo y estrecho. Pronoto alargado, borde anterior débilmente escotado, posterior casi recto."
-    },
-    {
-      "label": "Soldado menor",
-      "text": "Semejante al mayor pero menor y más pálido. Cabeza casi rectangular de borde posterior redondeado. Labro cupuliforme hasta cerca de la mitad mandibular. Antenas de 15 artejos. Mandíbulas casi rectas y aserradas. Pronoto con escotadura media anterior distinta."
-    }
-  ]
-}
+{"note":"Adaptado de Maiti (2006), Memoirs of the Zoological Survey of India 20(4), originalmente en inglés.","sections":[{"label":"Soldado mayor","text":"Cabeza, base mandibular y antenas amarillo pálido; labro y pronoto más claros. Cabeza mucho más larga que ancha, estrechada anteriormente. Labro cupuliforme con ápice puntiagudo, casi tan largo como ancho. Antenas de 16 artejos, el 2.º menos de la mitad del 3.º. Mandíbulas mucho más largas que la mitad de la cabeza, ápices agudos. Postmentón largo y estrecho. Pronoto alargado, borde anterior débilmente escotado, posterior casi recto."},{"label":"Soldado menor","text":"Semejante al mayor pero menor y más pálido. Cabeza casi rectangular de borde posterior redondeado. Labro cupuliforme hasta cerca de la mitad mandibular. Antenas de 15 artejos. Mandíbulas casi rectas y aserradas. Pronoto con escotadura media anterior distinta."}]}

@@ -1,17 +1,1 @@
-{
-  "zh_name": "山神厚唇白蚁",
-  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 7953976）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0902",
-      "citation": "Constantino R., Acioli A. N. S., Schmidt K., Cuezzo C., Carvalho S. H. C. & Vasconcellos A. 2006. A taxonomic revision of the Neotropical termite genera Labiotermes and Paracornitermes. Zootaxa.",
-      "locator": "GBIF 7953976"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头囊背视近矩形，两侧平行；额管短而显著，端宽且上翘；头顶侧视凸。触角 16 节。上唇宽大于长，侧缘凸。上颚中度延长而粗壮；左上颚 A 与 M1 间切缘微呈 S 形；右上颚具 2 等大缘齿。前足基节无侧突。头与上唇褐黄色。"
-    }
-  ]
-}
+{"zh_name":"山神厚唇白蚁","note":"据原分类学修订（经由 GBIF/Plazi GBIF 7953976）整理，原文英文。","sources":[{"id":"S0902","citation":"Constantino R., Acioli A. N. S., Schmidt K., Cuezzo C., Carvalho S. H. C. & Vasconcellos A. 2006. A taxonomic revision of the Neotropical termite genera Labiotermes and Paracornitermes. Zootaxa.","locator":"GBIF 7953976"}],"sections":[{"label":"兵蚁","text":"头囊背视近矩形，两侧平行；额管短而显著，端宽且上翘；头顶侧视凸。触角 16 节。上唇宽大于长，侧缘凸。上颚中度延长而粗壮；左上颚 A 与 M1 间切缘微呈 S 形；右上颚具 2 等大缘齿。前足基节无侧突。头与上唇褐黄色。"}]}

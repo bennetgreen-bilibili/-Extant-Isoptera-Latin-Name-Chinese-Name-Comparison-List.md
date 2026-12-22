@@ -1,17 +1,1 @@
-{
-  "zh_name": "大鼻瓢白蚁",
-  "note": "据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。",
-  "sources": [
-    {
-      "id": "S0879",
-      "citation": "Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.",
-      "locator": "Bulbitermes nasutus (Holmgren) (key to soldiers)"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征（兵蚁）",
-      "text": "前胸背板宽 0.61 mm；鼻颇呈圆锥形、基部粗。触角 13–14 节。量度（据 Holmgren 1913，mm）：连鼻头长 1.52–1.63，无鼻头长 0.95，头宽 0.91–0.95。"
-    }
-  ]
-}
+{"zh_name":"大鼻瓢白蚁","note":"据 Ahmad (1958)《东洋界白蚁检索表》鉴别条目改写，原文英文。","sources":[{"id":"S0879","citation":"Ahmad M. 1958. Key to the Indomalayan termites. Biologia 4(1–2): 33–198.","locator":"Bulbitermes nasutus (Holmgren) (key to soldiers)"}],"sections":[{"label":"鉴别特征（兵蚁）","text":"前胸背板宽 0.61 mm；鼻颇呈圆锥形、基部粗。触角 13–14 节。量度（据 Holmgren 1913，mm）：连鼻头长 1.52–1.63，无鼻头长 0.95，头宽 0.91–0.95。"}]}

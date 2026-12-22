@@ -114,11 +114,9 @@
     trackA.appendChild(fragA);
     trackB.appendChild(fragB);
 
-    // Scale duration gently with batch length for steady reading speed
     var durationSec = Math.max(45, Math.round(batch.length * 3.2));
     ticker.style.setProperty("--morph-duration", durationSec + "s");
 
-    // Restart CSS animation cleanly
     trackA.style.animation = "none";
     trackB.style.animation = "none";
     void trackA.offsetWidth;

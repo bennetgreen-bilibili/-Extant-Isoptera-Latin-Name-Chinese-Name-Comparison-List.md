@@ -1,17 +1,1 @@
-{
-  "zh_name": "哈根散白蚁",
-  "note": "据 Lim & Forschler (2012) 新种鉴别特征整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0894",
-      "citation": "Lim S. Y. & Forschler B. T. 2012. A new species of Reticulitermes Holmgren, 1913 (Isoptera: Rhinotermitidae) from the southeastern United States. Insecta Mundi 0252: 1–4.",
-      "locator": "pp. 1–2, Diagnosis"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征",
-      "text": "兵蚁：右上颚自外弯拐点至颚尖的弯曲角 < 25°（均值 23.39°），小于 R. nelsonae（均值 27.27°）。有翅成虫：体黄褐色（区别于浅褐的 R. nelsonae 与深褐的 R. virginicus）。"
-    }
-  ]
-}
+{"zh_name":"哈根散白蚁","note":"据 Lim & Forschler (2012) 新种鉴别特征整理，原文英文。","sources":[{"id":"S0894","citation":"Lim S. Y. & Forschler B. T. 2012. A new species of Reticulitermes Holmgren, 1913 (Isoptera: Rhinotermitidae) from the southeastern United States. Insecta Mundi 0252: 1–4.","locator":"pp. 1–2, Diagnosis"}],"sections":[{"label":"鉴别特征","text":"兵蚁：右上颚自外弯拐点至颚尖的弯曲角 < 25°（均值 23.39°），小于 R. nelsonae（均值 27.27°）。有翅成虫：体黄褐色（区别于浅褐的 R. nelsonae 与深褐的 R. virginicus）。"}]}

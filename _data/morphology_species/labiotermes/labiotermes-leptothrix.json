@@ -1,17 +1,1 @@
-{
-  "zh_name": "纤毛厚唇白蚁",
-  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 8055459）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0902",
-      "citation": "Constantino R., Acioli A. N. S., Schmidt K., Cuezzo C., Carvalho S. H. C. & Vasconcellos A. 2006. A taxonomic revision of the Neotropical termite genera Labiotermes and Paracornitermes. Zootaxa.",
-      "locator": "GBIF 8055459"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征",
-      "text": "兵蚁极易由头囊具众多微毛识别（需 40× 以上放大与适当光照观察），区别于缺此微毛且上唇形态不同的 L. longilabius 与 L. brevilabius。工蚁头囊与后唇基具众多刚毛。"
-    }
-  ]
-}
+{"zh_name":"纤毛厚唇白蚁","note":"据原分类学修订（经由 GBIF/Plazi GBIF 8055459）整理，原文英文。","sources":[{"id":"S0902","citation":"Constantino R., Acioli A. N. S., Schmidt K., Cuezzo C., Carvalho S. H. C. & Vasconcellos A. 2006. A taxonomic revision of the Neotropical termite genera Labiotermes and Paracornitermes. Zootaxa.","locator":"GBIF 8055459"}],"sections":[{"label":"鉴别特征","text":"兵蚁极易由头囊具众多微毛识别（需 40× 以上放大与适当光照观察），区别于缺此微毛且上唇形态不同的 L. longilabius 与 L. brevilabius。工蚁头囊与后唇基具众多刚毛。"}]}

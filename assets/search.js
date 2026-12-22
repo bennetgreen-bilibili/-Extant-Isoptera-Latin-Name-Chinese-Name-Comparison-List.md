@@ -1,6 +1,3 @@
-/* 名录检索：中文名 / 拉丁学名 / 次异名 / 拼音（py、pi）/ 繁体（zt）
-   索引由 .github/workflows/build_search_index.py 生成；
-   未命中时给出跳转「全站全文搜索」（Pagefind，/search/ 等页面）的入口。 */
 (function(){
   var BASE = "https://termite-extant-isoptera.org";
   var input = document.getElementById('search-input');
@@ -84,7 +81,6 @@
     render(scored.slice(0, 60), raw);
   }
 
-  // 搜索词回流：用户停手 1.5 秒且词长 ≥ 2 时记一次 GoatCounter 事件（无 Cookie、无新依赖）
   var logged = {};
   function trackTerm(raw){
     var q = String(raw || '').trim();
@@ -94,7 +90,7 @@
       if (window.goatcounter && window.goatcounter.count) {
         window.goatcounter.count({ path: '/list?q=' + encodeURIComponent(q), title: 'list-search', event: true });
       }
-    } catch (e) { /* 统计失败不影响检索 */ }
+    } catch (e) {  }
   }
   var timer, trackTimer;
   input.addEventListener('input', function(){

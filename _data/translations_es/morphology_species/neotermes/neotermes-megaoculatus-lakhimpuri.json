@@ -1,13 +1,1 @@
-{
- "note": "Adaptado del texto en inglés de Roonwal & Chhotani (1989); el alado es desconocido en el original, se describen el soldado y el seudotrabajador, y la descripción del soldado se da como comparación con la subespecie nominal; el seudotrabajador se sitúa aquí en Obrero. La entrada original de la especie registra la distribución en Makum (Lakhimpur), Assam, India.",
- "sections": [
-  {
-   "label": "Soldado",
-   "text": "Cercana a la subespecie nominal, Neotermes megaoculatus megaoculatus, de la que difiere como sigue: (1) cabeza mayor: longitud hasta la base de las mandíbulas 4,1—5,0 mm (3,87—4,50 mm en la subespecie nominal); (2) mandíbulas absolutamente más cortas, 2,00—2,20 mm (2,10—2,76 mm en la subespecie nominal), y más cortas en relación con la longitud de la cabeza hasta la base de las mandíbulas, relación longitud de la mandíbula/longitud de la cabeza hasta la base de la mandíbula 0,42—0,47 (0,50—0,65 en la subespecie nominal, mayoritariamente 0,55—0,65); (3) antenas de 16—17 artejos (14—16 artejos en la subespecie nominal)."
-  },
-  {
-   "label": "Obrero",
-   "text": "El original la denomina seudotrabajador. Como en la subespecie nominal, pero el labro está mejor desarrollado que en la subespecie nominal. Longitud del cuerpo 7,0—8,5 mm; longitud hasta la base de las mandíbulas 2,0—2,3 mm; anchura de la cabeza 2,1—2,3 mm; longitud del pronoto 1,1—1,3 mm, anchura 2,1—2,3 mm."
-  }
- ]
-}
+{"note":"Adaptado del texto en inglés de Roonwal & Chhotani (1989); el alado es desconocido en el original, se describen el soldado y el seudotrabajador, y la descripción del soldado se da como comparación con la subespecie nominal; el seudotrabajador se sitúa aquí en Obrero. La entrada original de la especie registra la distribución en Makum (Lakhimpur), Assam, India.","sections":[{"label":"Soldado","text":"Cercana a la subespecie nominal, Neotermes megaoculatus megaoculatus, de la que difiere como sigue: (1) cabeza mayor: longitud hasta la base de las mandíbulas 4,1—5,0 mm (3,87—4,50 mm en la subespecie nominal); (2) mandíbulas absolutamente más cortas, 2,00—2,20 mm (2,10—2,76 mm en la subespecie nominal), y más cortas en relación con la longitud de la cabeza hasta la base de las mandíbulas, relación longitud de la mandíbula/longitud de la cabeza hasta la base de la mandíbula 0,42—0,47 (0,50—0,65 en la subespecie nominal, mayoritariamente 0,55—0,65); (3) antenas de 16—17 artejos (14—16 artejos en la subespecie nominal)."},{"label":"Obrero","text":"El original la denomina seudotrabajador. Como en la subespecie nominal, pero el labro está mejor desarrollado que en la subespecie nominal. Longitud del cuerpo 7,0—8,5 mm; longitud hasta la base de las mandíbulas 2,0—2,3 mm; anchura de la cabeza 2,1—2,3 mm; longitud del pronoto 1,1—1,3 mm, anchura 2,1—2,3 mm."}]}

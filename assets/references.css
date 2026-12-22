@@ -1,15 +1,7 @@
-/*
-  参考文献页（名录页 /list/、/en/list/、/es/list/ 底部）样式。
-  只服务 _includes/references.html，与 assets/custom.css 的 CSS 变量、圆角与阴影保持一致；
-  不覆盖任何全站样式，全部类名以 .refs- 前缀隔离。
-  无 JavaScript 时同样完整可读：复制按钮只是增强，正文与链接都是静态 HTML。
-*/
-
 .refs {
   margin: 1.4em 0 2em;
 }
 
-/* 统计条 ---------------------------------------------------------------- */
 .refs-stats {
   display: flex;
   flex-wrap: wrap;
@@ -37,7 +29,6 @@
   color: var(--muted);
 }
 
-/* 条目 ------------------------------------------------------------------ */
 .refs-list {
   margin: 0;
   padding: 0;
@@ -94,7 +85,6 @@
   color: var(--earth);
 }
 
-/* 引用正文：正文用衬线，DOI 用等宽 --------------- */
 .refs-cite {
   margin: 0 0 .5em;
   font-family: var(--font-serif);
@@ -108,7 +98,6 @@
   font-size: .92em;
 }
 
-/* 链接行 --------------------------------------------------------------- */
 .refs-links {
   display: flex;
   flex-wrap: wrap;
@@ -131,7 +120,6 @@
   border-bottom: none;
 }
 
-/* 复制按钮 ------------------------------------------------------------- */
 .refs-actions {
   display: flex;
   flex-wrap: wrap;
@@ -167,7 +155,6 @@
   opacity: .6;
 }
 
-/* 其他格式（details 展开，无 JS 同样可用） ----------------------------- */
 .refs-more {
   margin: .7em 0 0;
   border-top: 1px dashed var(--line-soft);

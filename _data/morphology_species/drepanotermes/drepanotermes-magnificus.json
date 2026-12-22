@@ -1,17 +1,1 @@
-{
-  "zh_name": "巨大镰白蚁",
-  "note": "据 Mjöberg (1920) 原始描述（原组合 Eutermes magnificus，OCR 中标题作 iiiagiiificus，图注作 magnificus）改写，原文英文。",
-  "sources": [
-    {
-      "id": "S0113",
-      "citation": "Mjöberg E. 1920. Results of Dr. E. Mjöberg’s Swedish Scientific Expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15): 1–128.",
-      "locator": "pp. 63–64, Eutermes magnificus n. sp."
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "大型种，头深栗色，翅褐色。头极大、宽圆，头顶扁平，疏被毛；复眼中大，颇突出；单眼大、卵形，距复眼内缘近等于单眼长；囟长形，后部最宽；后唇基浅色，具较小圆黄斑，宽远大于长，前缘平截，具中缝；上唇极大而宽，向端显著膨大，端缘透明带毛。上颚极粗壮。触角 18 节，淡褐色，柄节极大（近第 2 节之 2 倍），第 3 节约第 2 节之半并与更短的第 4 节部分愈合，第 5 节约等于第 3 节，第 15–18 节长约为宽的 2 倍，末节最长且尖。前胸背板近与头等宽，前缘平截、微上翘，前角宽圆，后缘极微凹，深栗色、密被毛。翅极长宽，淡锈色而脉深，翅端前两脉愈合形成小黄斑；中脉靠翅上部，向前发出 3–4 支、向后 2–3 支；肘脉具约 11 条不分叉斜支。"
-    }
-  ]
-}
+{"zh_name":"巨大镰白蚁","note":"据 Mjöberg (1920) 原始描述（原组合 Eutermes magnificus，OCR 中标题作 iiiagiiificus，图注作 magnificus）改写，原文英文。","sources":[{"id":"S0113","citation":"Mjöberg E. 1920. Results of Dr. E. Mjöberg’s Swedish Scientific Expeditions to Australia 1910–1913. 19. Isoptera. Arkiv för Zoologi 12(15): 1–128.","locator":"pp. 63–64, Eutermes magnificus n. sp."}],"sections":[{"label":"有翅成虫","text":"大型种，头深栗色，翅褐色。头极大、宽圆，头顶扁平，疏被毛；复眼中大，颇突出；单眼大、卵形，距复眼内缘近等于单眼长；囟长形，后部最宽；后唇基浅色，具较小圆黄斑，宽远大于长，前缘平截，具中缝；上唇极大而宽，向端显著膨大，端缘透明带毛。上颚极粗壮。触角 18 节，淡褐色，柄节极大（近第 2 节之 2 倍），第 3 节约第 2 节之半并与更短的第 4 节部分愈合，第 5 节约等于第 3 节，第 15–18 节长约为宽的 2 倍，末节最长且尖。前胸背板近与头等宽，前缘平截、微上翘，前角宽圆，后缘极微凹，深栗色、密被毛。翅极长宽，淡锈色而脉深，翅端前两脉愈合形成小黄斑；中脉靠翅上部，向前发出 3–4 支、向后 2–3 支；肘脉具约 11 条不分叉斜支。"}]}

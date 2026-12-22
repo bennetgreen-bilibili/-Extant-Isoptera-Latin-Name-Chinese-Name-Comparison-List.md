@@ -1,17 +1,1 @@
-{
-  "zh_name": "特雷高土白蚁",
-  "note": "据 Claude Fuller (1922) 原文整理。",
-  "sources": [
-    {
-      "id": "S0484",
-      "citation": "Claude Fuller (1922). The termites of South Africa.",
-      "locator": "discussion under Termes, p. 84 (S. Afr. J. Nat. Hist. 3(2))"
-    }
-  ],
-  "sections": [
-    {
-      "label": "鉴别特征",
-      "text": "Fuller (1922) 指出，Holmgren (1913) 依据彼得马里茨堡、德班与埃斯特科特材料建立的特雷高土白蚁（*Odontotermes tragardhi*），其大兵蚁描述与 *O. badius* 吻合，而小兵蚁、工蚁与有翅成虫可能属于 *O. angustatus*，因此怀疑该种系基于混杂材料建立。"
-    }
-  ]
-}
+{"zh_name":"特雷高土白蚁","note":"据 Claude Fuller (1922) 原文整理。","sources":[{"id":"S0484","citation":"Claude Fuller (1922). The termites of South Africa.","locator":"discussion under Termes, p. 84 (S. Afr. J. Nat. Hist. 3(2))"}],"sections":[{"label":"鉴别特征","text":"Fuller (1922) 指出，Holmgren (1913) 依据彼得马里茨堡、德班与埃斯特科特材料建立的特雷高土白蚁（*Odontotermes tragardhi*），其大兵蚁描述与 *O. badius* 吻合，而小兵蚁、工蚁与有翅成虫可能属于 *O. angustatus*，因此怀疑该种系基于混杂材料建立。"}]}

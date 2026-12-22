@@ -1,17 +1,1 @@
-{
-  "zh_name": "粗鼻壶头白蚁",
-  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 7413055）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0901",
-      "citation": "Constantino R. & Carvalho S. H. C. 2012. A taxonomic revision of the Neotropical termite genus Cyrilliotermes. Zootaxa.",
-      "locator": "GBIF 7413055"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头囊黄色至铁锈色，头顶较浅，鼻突端部较暗；胸、足与腹部大部透明无色。头囊疏生约 14 根刚毛，鼻突基下具 2 根长刚毛，无短毛；后唇基约 4 根刚毛；鼻突孔周具短毛环；胸背板边缘具长刚毛。"
-    }
-  ]
-}
+{"zh_name":"粗鼻壶头白蚁","note":"据原分类学修订（经由 GBIF/Plazi GBIF 7413055）整理，原文英文。","sources":[{"id":"S0901","citation":"Constantino R. & Carvalho S. H. C. 2012. A taxonomic revision of the Neotropical termite genus Cyrilliotermes. Zootaxa.","locator":"GBIF 7413055"}],"sections":[{"label":"兵蚁","text":"头囊黄色至铁锈色，头顶较浅，鼻突端部较暗；胸、足与腹部大部透明无色。头囊疏生约 14 根刚毛，鼻突基下具 2 根长刚毛，无短毛；后唇基约 4 根刚毛；鼻突孔周具短毛环；胸背板边缘具长刚毛。"}]}

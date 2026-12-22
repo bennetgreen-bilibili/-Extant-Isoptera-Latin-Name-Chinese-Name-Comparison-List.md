@@ -1,17 +1,1 @@
-{
-  "zh_name": "喀麦隆新白蚁",
-  "note": "据 Sjöstedt (1900) 以 Calotermes camerunensis 记述整理，原文德文/拉丁文。",
-  "sources": [
-    {
-      "id": "S0118",
-      "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.",
-      "locator": "Calotermes camerunensis Sjöst."
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "背面黄红色，头略暗；腹面、触角、须与足较浅；全身强光泽，疏生长直单毛。头几乎正圆，仅微长于眼间宽；额宽阔平截。复眼大；单眼大而卵圆，紧贴复眼上方。前胸背板宽于头，矩形圆角，后缘平直。翅透明略带黄，前缘脉与中脉黄红色，中脉粗壮并接近亚前缘脉，亚中脉不明显。翼展 30 mm，连翅长 17 mm，翅长 12.5 mm，翅宽 4 mm，体连头长 9 mm。"
-    }
-  ]
-}
+{"zh_name":"喀麦隆新白蚁","note":"据 Sjöstedt (1900) 以 Calotermes camerunensis 记述整理，原文德文/拉丁文。","sources":[{"id":"S0118","citation":"Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kungliga Svenska Vetenskapsakademiens Handlingar 34(4): 1–236.","locator":"Calotermes camerunensis Sjöst."}],"sections":[{"label":"有翅成虫","text":"背面黄红色，头略暗；腹面、触角、须与足较浅；全身强光泽，疏生长直单毛。头几乎正圆，仅微长于眼间宽；额宽阔平截。复眼大；单眼大而卵圆，紧贴复眼上方。前胸背板宽于头，矩形圆角，后缘平直。翅透明略带黄，前缘脉与中脉黄红色，中脉粗壮并接近亚前缘脉，亚中脉不明显。翼展 30 mm，连翅长 17 mm，翅长 12.5 mm，翅宽 4 mm，体连头长 9 mm。"}]}

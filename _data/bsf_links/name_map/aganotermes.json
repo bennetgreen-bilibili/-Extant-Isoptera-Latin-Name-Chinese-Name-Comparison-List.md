@@ -1,13 +1,1 @@
-{
- "Aganotermes oryctes": {
-  "label": "Aganotermes oryctes Sands, 1972",
-  "match": "exact",
-  "notes": "",
-  "otu": 83925,
-  "status": "valid",
-  "url": "https://cockroach.speciesfile.org/otus/83925/overview",
-  "valid_label": null,
-  "valid_otu": 83925,
-  "verified": false
- }
-}
+{"Aganotermes oryctes":{"label":"Aganotermes oryctes Sands, 1972","match":"exact","notes":"","otu":83925,"status":"valid","url":"https://cockroach.speciesfile.org/otus/83925/overview","valid_label":null,"valid_otu":83925,"verified":false}}

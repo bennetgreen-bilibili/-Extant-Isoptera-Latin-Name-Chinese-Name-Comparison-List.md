@@ -1,18 +1,1 @@
-{
- "zh_name": "考登考登白蚁",
- "sections": [
-  {
-   "label": "兵蚁",
-   "text": "象鼻兵蚁。头橙红色，象鼻几不同色（略深）；象鼻直、与头顶不完全在同一直线上，侧观鼻后与头顶交界处略具缢缩；背观头卵圆形、向前明显收窄；触角 13 节，基节长约等于第 2、3 节之和，第 3 节远长于邻节并向基部略细，第 4 节最短，中段各节长约为宽的 2 倍；前胸背板前叶扁弧形、中央无缺刻、色远深于后叶；足浅褐黄色；腹部背板褐色、远深于腹板。量度：体长 4.0 mm，头长（连鼻）1.46 mm，头宽 0.85 mm，头高 0.60 mm。",
-   "es": "Soldado nasuto. Cabeza naranja rojiza, la nasus casi del mismo color (algo más oscura); nasus recta, no del todo en la misma línea que el vértice de la cabeza, en vista lateral con una ligera constricción en la unión entre la nasus y el vértice; cabeza oval en vista dorsal, claramente estrechada hacia delante; antena de 13 artejos, artejo basal de longitud aproximadamente igual a la suma de los artejos 2 y 3, artejo 3 mucho más largo que los vecinos y ligeramente más estrecho hacia la base, artejo 4 el más corto, artejos medios aproximadamente 2 veces más largos que anchos; lóbulo anterior del pronoto en arco aplanado, sin escotadura en el centro, mucho más oscuro que el lóbulo posterior; patas pardo amarillento claro; tergitos abdominales pardos, mucho más oscuros que los esternitos. Medidas: longitud del cuerpo 4,0 mm, longitud de la cabeza (con la nasus) 1,46 mm, anchura de la cabeza 0,85 mm, altura de la cabeza 0,60 mm."
-  }
- ],
- "note": "据 Sjöstedt (1914) 原始新种描述（象鼻兵蚁与若虫，原定名 Eutermes kaudernianus）改写。",
- "sources": [
-  {
-   "id": "S0821",
-   "citation": "Sjöstedt Y. 1914. Termiten aus Madagaskar eingesammelt von Herrn Dr. W. Kaudern 1911–1912. Arkiv för Zoologi 8(27): 1–18.",
-   "locator": "pp. 13–14 / full.txt (as Eutermes kaudernianus)"
-  }
- ]
-}
+{"zh_name":"考登考登白蚁","sections":[{"label":"兵蚁","text":"象鼻兵蚁。头橙红色，象鼻几不同色（略深）；象鼻直、与头顶不完全在同一直线上，侧观鼻后与头顶交界处略具缢缩；背观头卵圆形、向前明显收窄；触角 13 节，基节长约等于第 2、3 节之和，第 3 节远长于邻节并向基部略细，第 4 节最短，中段各节长约为宽的 2 倍；前胸背板前叶扁弧形、中央无缺刻、色远深于后叶；足浅褐黄色；腹部背板褐色、远深于腹板。量度：体长 4.0 mm，头长（连鼻）1.46 mm，头宽 0.85 mm，头高 0.60 mm。","es":"Soldado nasuto. Cabeza naranja rojiza, la nasus casi del mismo color (algo más oscura); nasus recta, no del todo en la misma línea que el vértice de la cabeza, en vista lateral con una ligera constricción en la unión entre la nasus y el vértice; cabeza oval en vista dorsal, claramente estrechada hacia delante; antena de 13 artejos, artejo basal de longitud aproximadamente igual a la suma de los artejos 2 y 3, artejo 3 mucho más largo que los vecinos y ligeramente más estrecho hacia la base, artejo 4 el más corto, artejos medios aproximadamente 2 veces más largos que anchos; lóbulo anterior del pronoto en arco aplanado, sin escotadura en el centro, mucho más oscuro que el lóbulo posterior; patas pardo amarillento claro; tergitos abdominales pardos, mucho más oscuros que los esternitos. Medidas: longitud del cuerpo 4,0 mm, longitud de la cabeza (con la nasus) 1,46 mm, anchura de la cabeza 0,85 mm, altura de la cabeza 0,60 mm."}],"note":"据 Sjöstedt (1914) 原始新种描述（象鼻兵蚁与若虫，原定名 Eutermes kaudernianus）改写。","sources":[{"id":"S0821","citation":"Sjöstedt Y. 1914. Termiten aus Madagaskar eingesammelt von Herrn Dr. W. Kaudern 1911–1912. Arkiv för Zoologi 8(27): 1–18.","locator":"pp. 13–14 / full.txt (as Eutermes kaudernianus)"}]}

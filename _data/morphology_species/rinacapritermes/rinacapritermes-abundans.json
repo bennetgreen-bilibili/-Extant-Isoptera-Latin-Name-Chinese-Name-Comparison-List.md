@@ -1,17 +1,1 @@
-{
-  "zh_name": "丰富丽娜扭白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 11692777）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0912",
-      "citation": "Amina P. & Rajmohana K. 2022. Integrative taxonomic studies on Rinacapritermes. Zootaxa.",
-      "locator": "GBIF 11692777"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "单型。头囊黄色，囟腺区淡黄，触角浅褐，上唇半透明；左上颚黑褐色，右上颚红褐色；足与体黄白色。头中度被毛（多数长毛与少数短毛）；前胸背板前缘具 5–8 根长毛；体密被长毛。"
-    }
-  ]
-}
+{"zh_name":"丰富丽娜扭白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 11692777）整理，原文英文。","sources":[{"id":"S0912","citation":"Amina P. & Rajmohana K. 2022. Integrative taxonomic studies on Rinacapritermes. Zootaxa.","locator":"GBIF 11692777"}],"sections":[{"label":"兵蚁","text":"单型。头囊黄色，囟腺区淡黄，触角浅褐，上唇半透明；左上颚黑褐色，右上颚红褐色；足与体黄白色。头中度被毛（多数长毛与少数短毛）；前胸背板前缘具 5–8 根长毛；体密被长毛。"}]}

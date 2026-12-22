@@ -5,19 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" id="theme-color-meta" content="#1f4d38">
 <meta name="google-site-verification" content="UgTDesQYwnBYDDIKYr9N0H_3YSh8tM3mSk5cgCieZkw">
-{%- comment -%} Bing / Yandex 站长验证：值在 _config.yml 的 verification 里，留空则整行不输出 {%- endcomment -%}
 {%- if site.verification.bing and site.verification.bing != empty %}
 <meta name="msvalidate.01" content="{{ site.verification.bing }}">
 {%- endif %}
 {%- if site.verification.yandex and site.verification.yandex != empty %}
 <meta name="yandex-verification" content="{{ site.verification.yandex }}">
 {%- endif %}
-{%- comment -%}
-  站点图标（favicon）：Google 搜索结果左侧的小方块只认页面 <head> 里声明出来的图标，
-  没有声明就在结果里显示灰色地球（图标文件本身放在根目录也没用）。所以这里必须显式写全：
-  浏览器标签页优先用 SVG，Googlebot 只认 ICO / PNG（不支持 SVG），iOS 用 apple-touch-icon。
-  图标文件由 _tools/make_favicon.py 生成（改图标后重跑；--check 校验磁盘产物是否过期）。
-{%- endcomment -%}
 <link rel="icon" href="{{ site.base_url }}/favicon.ico" sizes="16x16 32x32 48x48 64x64">
 <link rel="icon" type="image/png" sizes="48x48" href="{{ site.base_url }}/assets/icons/favicon-48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="{{ site.base_url }}/assets/icons/favicon-96.png">
@@ -26,11 +19,6 @@
 <link rel="icon" type="image/png" sizes="512x512" href="{{ site.base_url }}/assets/icons/favicon-512.png">
 <link rel="icon" type="image/svg+xml" href="{{ site.base_url }}/assets/icons/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="{{ site.base_url }}/assets/icons/apple-touch-icon.png">
-{%- comment -%}
-  显示模式（昼 / 夜）：在样式表之前就把 <html data-theme> 定下来，避免首屏先按错误的主题画一遍。
-  读过 localStorage 就尊重用户上次的选择；没读过就跟随系统（之后系统切换由 site.js 继续跟随）。
-  theme-js 这个 class 让 CSS 只对有 JS 的页面显示切换按钮。
-{%- endcomment -%}
 <script>
 (function(){
   var root=document.documentElement,saved=null;
@@ -42,24 +30,12 @@
   root.classList.add('theme-js');
 })();
 </script>
-{%- comment -%}
-  标签页标题（<title>）：只保留本页语言，不做双语拼接；另一种语言只出现在页头副行（.hero-title-alt），
-  换语言用页头的语言切换（中文 / English / Español）。模板规则：
-    · 物种页（_species/ 下 3089 条 × 三语）：中文页「中文正名（拉丁学名）— 白蚁名录」，
-      en/es 页「拉丁学名 — 中文正名 — Termite Checklist / Lista de termitas」。不用 front matter 的 title，
-      那里带着命名人年份（例："Anacanthotermes ahngerianus Jacobson, 1905 安格无刺白蚁"），
-      直接当 <title> 会长到 99 字；命名人年份仍出现在 H1 与 JSON-LD 里。
-    · 首页：front matter 的 title 本身就是完整站点名，原样使用。
-    · 其余栏目页：front matter 的 title 已含站点名就不再加品牌，否则追加语言品牌名——
-      把 20 字左右的过短标题补到 25–50 字，同时避免重复站点名。
-{%- endcomment -%}
 {%- assign lang_brand = '白蚁名录' -%}
 {%- if page.lang == 'en' -%}{%- assign lang_brand = 'Termite Checklist' -%}
 {%- elsif page.lang == 'es' -%}{%- assign lang_brand = 'Lista de termitas' -%}
 {%- endif -%}
 {%- assign seo_title = page.title -%}
 {%- if page.collection == 'species' or page.species_page -%}
-  {%- comment -%} 物种页标题：学名在前，中文正名与三个栏目关键词随后，品牌置尾；SERP 截断时先丢品牌、不丢学名 {%- endcomment -%}
   {%- if page.lang == 'en' -%}
   {%- assign seo_title = page.latin | append: ' (' | append: page.zh | append: ') — Taxonomy, distribution and identification | Termite Checklist' -%}
   {%- elsif page.lang == 'es' -%}
@@ -73,11 +49,9 @@
   {%- assign seo_title = seo_title | append: ' — ' | append: lang_brand -%}
 {%- endif -%}
 <title>{{ seo_title }}</title>
-{%- comment -%} 页面描述：手写 description → 物种页自动拼唯一描述 → 文章 excerpt → 站点按语言兜底（150–160 字），逻辑见 _includes/meta-description-value.html {%- endcomment -%}
 {%- capture meta_desc -%}{%- include meta-description-value.html -%}{%- endcapture -%}
 {%- assign meta_desc = meta_desc | strip -%}
 {%- assign canonical_url = site.base_url | append: page.url -%}
-{%- comment -%} 社交分享图：物种页优先 iNaturalist 照片（_data/species_photos/species/<属>.json，{拉丁名: [照片]}），否则用所在科/亚科照片，最后兜底站点首图 {%- endcomment -%}
 {%- assign og_image = page.image -%}
 {%- if og_image == nil or og_image == '' -%}
   {%- if page.collection == 'species' or page.species_page -%}
@@ -104,13 +78,6 @@
 {%- endif -%}
 <meta name="description" content="{{ meta_desc | escape }}">
 <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{% endif %}">
-{%- comment -%}
-  站内检索的参数页（?q=、?syn= 以及由它们派生的筛选参数）在渲染后改成 noindex, follow：
-  /papers/、/list/name-issues/、/photos/ 都会把筛选状态写进 URL，站内链接把这些
-  「搜索结果页」交给 Google 后会被当成独立页面收录（有展示、无点击）。GitHub Pages
-  没有服务端，无法按 query 输出不同 HTML，只能改同一枚 meta；Google 以渲染后的 DOM
-  为准，基页（不带参数）仍保持 index。已经静态 noindex 的页面（如 search.md）跳过。
-{%- endcomment -%}
 {%- unless page.noindex -%}
 <script>
 (function () {
@@ -140,17 +107,13 @@
 <meta property="article:published_time" content="{{ page.date | date: '%Y-%m-%d' }}">
 {%- endif %}
 {%- endif %}
-{% if site.dataset.doi %}{%- comment -%} FAIR signposting：站点页面指向数据集 DOI，便于 DataCite / Google Dataset Search 关联 {%- endcomment -%}
+{% if site.dataset.doi %}
 <link rel="cite-as" href="https://doi.org/{{ site.dataset.doi }}">
 <link rel="describedby" type="application/vnd.datacite.datacite+xml" href="{{ site.base_url }}/dataset/datacite-metadata.xml">
 {% endif %}
-{%- comment -%} 订阅与搜索发现：版本记录 Atom / OpenSearch 描述文档。博客已封存（2026-11-26），
-    feed.xml 与 feed.json 仍照常生成、仍可直达，但不再写进 head 的 alternate；恢复步骤见 _pending_pages/blog/README.md。 {%- endcomment -%}
 <link rel="alternate" type="application/atom+xml" title="Changelog" href="{{ site.base_url }}/changelog.atom">
 <link rel="search" type="application/opensearchdescription+xml" title="{{ site.title_zh }}" href="{{ site.base_url }}/opensearch.xml">
-{%- comment -%} 页面路径去掉语言前缀（/en、/es），用于 hreflang 与语言切换；只认第一段，实现见 _includes/lang-path.html {%- endcomment -%}
 {% include lang-path.html %}
-{%- comment -%} 只有名录主页面才加载地图 / 文献增强与名录排版；/list/ 的子页面（如 /list/name-issues/）不继承这些资源 {%- endcomment -%}
 {%- assign is_list_page = false -%}{%- if path_no_lang == '/list/' -%}{%- assign is_list_page = true -%}{%- endif -%}
 {%- assign is_papers_page = false -%}{%- if path_no_lang == '/papers/' -%}{%- assign is_papers_page = true -%}{%- endif -%}
 {%- assign is_identify_page = false -%}{%- if path_no_lang == '/identify/' -%}{%- assign is_identify_page = true -%}{%- endif -%}
@@ -163,26 +126,16 @@
 <link rel="alternate" hreflang="es" href="{{ site.base_url }}/es{{ path_no_lang }}">
 <link rel="alternate" hreflang="x-default" href="{{ site.base_url }}{{ path_no_lang }}">
 {% endif %}{% endunless %}
-{%- comment -%} 面包屑结构化数据：物种页另有自己的 BreadcrumbList（_includes/species-jsonld.html），此处只覆盖其余页面 {%- endcomment -%}
 {% unless page.collection == 'species' or page.species_page %}{% include breadcrumb-jsonld.html %}{% endunless %}
-{%- comment -%} 数据集落地页（三语 /data/ 与 /download/）：输出 Dataset 结构化数据，与首页的 @id 保持一致 {%- endcomment -%}
 {% if path_no_lang == '/data/' or path_no_lang == '/download/' %}{% include dataset-jsonld.html landing=path_no_lang %}{% endif %}
-{%- comment -%} 物种页 Taxon + BreadcrumbList：放在 <head> 内便于解析；描述复用上方已算好的 meta_desc，避免重复拼接 {%- endcomment -%}
 {% if page.collection == 'species' or page.species_page %}{% include species-jsonld.html taxon_desc=meta_desc %}{% endif %}
-{%- comment -%} 全文搜索页（pagefind: true）：Pagefind 的样式与脚本由 CI 在 _site/pagefind/ 生成 {%- endcomment -%}
-{%- comment -%}
-  静态资源缓存戳：_data/build.json 由 _tools/stamp_assets.py 按文件内容生成（CI 在 Jekyll 构建之前跑，
-  本地由 _tools/regen_all.sh 收尾），只随 assets/*.css|js 的实际字节变化；不再用部署时间，
-  否则每次部署 16 个 CSS/JS 的 URL 全变，浏览器与 CDN 缓存全部失效。缺失时回退到数据集版本号。
-{%- endcomment -%}
 {%- assign AV = site.data.build.assets -%}
 {%- assign AV_FALLBACK = site.dataset.version | default: '0' -%}
 {% if page.pagefind %}<link rel="stylesheet" href="{{ site.base_url }}/pagefind/pagefind-ui.css">
 {% endif %}<link rel="stylesheet" href="{{ site.base_url }}/assets/custom.css?v={{ AV['custom.css'] | default: AV_FALLBACK }}">
-{%- comment -%} 图片图集（PhotoSwipe，MIT）：物种页、/photos/ 图片页，以及挂了图片小节的科/亚科/属页（front matter 的 has_photos） {%- endcomment -%}
 {% if page.collection == 'species' or page.species_page or page.photo_kind or page.has_photos %}<link rel="stylesheet" href="{{ site.base_url }}/assets/vendor/photoswipe/photoswipe.css">
 <link rel="stylesheet" href="{{ site.base_url }}/assets/gallery.css?v={{ AV['gallery.css'] | default: AV_FALLBACK }}">
-{% endif %}{%- comment -%} 名录页（分布图 + 文献增强）、物种页（种级分布图）与带 has_map 的科/亚科/属中转页的专用样式：Leaflet 本地托管，不从 CDN 加载 {%- endcomment -%}
+{% endif %}
 {% if is_list_page or page.collection == 'species' or page.species_page or page.has_map %}<link rel="stylesheet" href="{{ site.base_url }}/assets/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="{{ site.base_url }}/assets/map.css?v={{ AV['map.css'] | default: AV_FALLBACK }}">
 {% endif %}{% if is_list_page %}<link rel="stylesheet" href="{{ site.base_url }}/assets/references.css?v={{ AV['references.css'] | default: AV_FALLBACK }}">
@@ -193,7 +146,6 @@
 {% endif %}</head>
 <body{% if is_list_page %} class="is-list-page"{% endif %}>
 
-{%- comment -%} 界面文案按页面语言取自 _data/i18n.yml，未知语言回退中文 {%- endcomment -%}
 {%- assign T = site.data.i18n[page.lang] | default: site.data.i18n['zh-CN'] -%}
 {%- if page.lang == 'en' -%}
 {%- assign LANGP = '/en' -%}
@@ -203,13 +155,8 @@
 {%- assign LANGP = '' -%}
 {%- endif -%}
 
-{%- comment -%} 无障碍：键盘/读屏用户跳过页头导航直达正文（样式见 assets/custom.css 的 .skip-link） {%- endcomment -%}
 <a class="skip-link" href="#main-content">{{ T.skip_to_content }}</a>
 
-{%- comment -%}
-  页头双语标题：主行 = 页面语言（_config.yml 的 title_zh / title_en / title_es），
-  副行 = 另一语言（中文页→英文，英文页→中文，西语页→英文）。副行只出现在页头。
-{%- endcomment -%}
 {%- if page.lang == 'en' -%}
 {%- assign hero_title_main = site.title_en | default: site.title -%}
 {%- assign hero_title_main_lang = 'en' -%}
@@ -227,14 +174,6 @@
 {%- assign hero_title_alt_lang = 'en' -%}
 {%- endif -%}
 
-{%- comment -%}
-  三语切换目标：文章页没有其他语种版本，指向各语种博客列表（博客已封存 2026-11-26，
-  目前没有文章页，此分支闲置；恢复见 _pending_pages/blog/README.md）；
-  分类页/物种页现在三语各有独立页面，path_no_lang 派生的 /en、/es 地址就是对应语言页；
-  仍然单语无对照的页面（图集、待审稿页）用 front matter 的 lang_only: true 排除。
-  hreflang_skip: true 的页面（只有 en/es 版的 /list/sections/ 合订本）不输出 hreflang，
-  其 lang_fallback_zh 指出中文版该去哪儿（/list/）。
-{%- endcomment -%}
 {%- if page.layout == 'post' -%}
 {%- assign url_zh = page.url -%}
 {%- assign url_en = '/en/blog/' -%}
@@ -292,13 +231,10 @@
   </div>
 </nav>
 
-{%- comment -%} Pagefind：分类页 / 物种页写下 scope（本页及所有上级 id）与 lang 过滤器。
-    科 / 亚科 / 属页的局部检索据此把全文搜索限定在本单元范围内；物种页另带拉丁名 meta 供展示。 {%- endcomment -%}
 <main class="content-wrap" id="main-content" tabindex="-1"{% if page.photo_kind %} data-pagefind-ignore{% else %} data-pagefind-body{% if page.collection == 'species' or page.species_page %} data-pagefind-meta="latin:{{ page.latin }}"{% endif %}{% endif %}>
 {%- if page.family_id %}
 <span hidden data-pagefind-filter="scope:{{ page.family_id }}"></span>{% if page.subfamily_id %}<span hidden data-pagefind-filter="scope:{{ page.subfamily_id }}"></span>{% endif %}{% if page.genus_id %}<span hidden data-pagefind-filter="scope:{{ page.genus_id }}"></span>{% endif %}<span hidden data-pagefind-filter="lang:{{ page.lang | default: 'zh-CN' | downcase }}"></span>{% if page.collection == 'species' or page.species_page %}<span hidden data-pagefind-filter="family:{{ page.family_latin }}"></span>{% endif %}
 {%- endif %}
-  {%- comment -%} 单语页若有个别小节尚未翻译，由这条提示说明（页面自报 translation_pending，缺省零输出） {%- endcomment -%}
   <div class="container content">
     {% include translation-missing.html %}
     {% if page.family_id and page.collection != 'species' and page.species_page != true and page.photo_kind == nil %}{% include id-key-link.html %}{% endif %}
@@ -315,7 +251,6 @@
 
 <button class="back-top" id="back-top" aria-label="{{ T.back_top }}" title="{{ T.back_top }}" data-pagefind-ignore>↑</button>
 
-{%- comment -%} 全局搜索浮层：Ctrl/⌘+K 或点击导航里的搜索按钮；Pagefind 索引不存在时回退到 /search/ {%- endcomment -%}
 <div class="search-overlay" id="search-overlay" hidden data-pagefind-ignore>
   <div class="search-overlay-backdrop" id="search-overlay-backdrop"></div>
   <div class="search-overlay-panel" role="dialog" aria-modal="true" aria-labelledby="search-overlay-title">
@@ -329,7 +264,6 @@
   </div>
 </div>
 <script src="{{ site.base_url }}/assets/search-widget.js?v={{ AV['search-widget.js'] | default: AV_FALLBACK }}" defer data-bundle="{{ site.base_url }}/pagefind/" data-base="{{ site.base_url }}" data-search-page="{{ site.base_url }}{{ LANGP }}/search/" data-text-empty="{{ T.search_overlay_empty }}" data-text-loading="{{ T.search_overlay_loading }}" data-text-all="{{ T.search_overlay_all }}" data-text-close="{{ T.search_overlay_close }}" data-text-shortcut="{{ T.search_shortcut }}"></script>
-{%- comment -%} 站点 AI 问答（可选层）：气泡按钮与对话窗骨架由 _includes/ai-chat.html 输出，逻辑在 assets/ai-byok.js（访客自带 API Key，请求从浏览器直发所选服务商）；_data/ai_chat.yml 的 enabled 为 false 则整段不输出 {%- endcomment -%}
 {% include ai-chat.html %}
 {% if site.data.ai_chat.enabled %}
 <script src="{{ site.base_url }}/assets/ai-byok.js?v={{ AV['ai-byok.js'] | default: AV_FALLBACK }}" defer data-base="{{ site.base_url }}" data-bundle="{{ site.base_url }}/pagefind/" data-lang="{{ page.lang | default: 'zh-CN' }}" data-loading="{{ T.ai_chat_loading | escape }}" data-error="{{ T.ai_chat_error | escape }}"></script>
@@ -339,16 +273,14 @@
 <script src="{{ site.base_url }}/pagefind/pagefind-ui.js" defer></script>
 <script src="{{ site.base_url }}/assets/search-page.js?v={{ AV['search-page.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}
-{%- comment -%} 科 / 亚科 / 属中转页的局部检索框：用 Pagefind 全文索引检索本页登记的分类单元（含研究记述），Pagefind 不可用时回退 /search-index.json {%- endcomment -%}
 {% if page.taxon_search %}<script src="{{ site.base_url }}/assets/taxon-search.js?v={{ AV['taxon-search.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}
-{%- comment -%} 图片图集：PhotoSwipe 5 UMD + gallery.js（懒初始化，只在有图片时接管）；页面判定同上 {%- endcomment -%}
 {% if page.collection == 'species' or page.species_page or page.photo_kind or page.has_photos %}<script src="{{ site.base_url }}/assets/vendor/photoswipe/photoswipe.umd.min.js" defer></script>
 <script src="{{ site.base_url }}/assets/vendor/photoswipe/photoswipe-lightbox.umd.min.js" defer></script>
 <script src="{{ site.base_url }}/assets/gallery.js?v={{ AV['gallery.js'] | default: AV_FALLBACK }}" defer></script>
-{% endif %}{%- comment -%} 「全部图片」页（四级共用）的本页检索：只筛当前页照片，按拉丁学名 / 中文名 / 摄影师 {%- endcomment -%}
+{% endif %}
 {% if page.photo_kind %}<script src="{{ site.base_url }}/assets/photo-search.js?v={{ AV['photo-search.js'] | default: AV_FALLBACK }}" defer></script>
-{% endif %}{%- comment -%} 名录页 / 物种页 / 中转页（has_map）的分布图脚本与名录页的文献增强脚本 {%- endcomment -%}
+{% endif %}
 {% if is_list_page or page.collection == 'species' or page.species_page or page.has_map %}<script src="{{ site.base_url }}/assets/vendor/leaflet/leaflet.js" defer></script>
 <script src="{{ site.base_url }}/assets/map.js?v={{ AV['map.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}{% if is_list_page %}<script src="{{ site.base_url }}/assets/references.js?v={{ AV['references.js'] | default: AV_FALLBACK }}" defer></script>
@@ -357,11 +289,6 @@
 {% endif %}
 {% if is_list_page %}<script src="{{ site.base_url }}/assets/search.js?v={{ AV['search.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}<script src="{{ site.base_url }}/assets/site.js?v={{ AV['site.js'] | default: AV_FALLBACK }}" defer></script>
-{%- comment -%}
-  访问统计（GoatCounter，开源无 Cookie）：_data/analytics.yml 的 count_url / script_src；
-  对应官方片段 <script data-goatcounter="…" async src="//gc.zgo.at/count.js">。
-  count_url 留空则不输出任何统计脚本。
-{%- endcomment -%}
 {%- assign gc = site.data.analytics.goatcounter -%}
 {%- if gc.count_url.size > 0 %}
 {%- if gc.count_local %}

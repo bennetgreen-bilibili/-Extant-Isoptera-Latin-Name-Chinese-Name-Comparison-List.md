@@ -1,17 +1,1 @@
-{
-  "zh_name": "齿颚曲白蚁",
-  "note": "据 Silvestri (1901) sp. 44, Armitermes odontognathus 原描述整理，原文拉丁文。",
-  "sources": [
-    {
-      "id": "S0896",
-      "citation": "Silvestri F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia Comparata della R. Università di Torino 16(389): 1–8.",
-      "locator": "sp. 44, Armitermes odontognathus"
-    }
-  ],
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "上唇较小，前缘圆。上颚极细长、尖锐而呈镰状，内缘具一指向口器的三角齿。触角 14 节，第 3 节略短于第 2 节。体长 4 mm。"
-    }
-  ]
-}
+{"zh_name":"齿颚曲白蚁","note":"据 Silvestri (1901) sp. 44, Armitermes odontognathus 原描述整理，原文拉丁文。","sources":[{"id":"S0896","citation":"Silvestri F. 1901. Nota preliminare sui Termitidi sud-americani. Bollettino dei Musei di Zoologia ed Anatomia Comparata della R. Università di Torino 16(389): 1–8.","locator":"sp. 44, Armitermes odontognathus"}],"sections":[{"label":"兵蚁","text":"上唇较小，前缘圆。上颚极细长、尖锐而呈镰状，内缘具一指向口器的三角齿。触角 14 节，第 3 节略短于第 2 节。体长 4 mm。"}]}

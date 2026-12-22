@@ -1,17 +1,1 @@
-{
-  "zh_name": "若尖象白蚊",
-  "sections": [
-    {
-      "label": "兵蚁",
-      "text": "头部呈梨形，其宽度略大于或等于长度，表面覆有稀疏短毛并夹杂数根长毛。象鼻具管状结构且侧视微向上翘，基部色泽较淡而末端乳白，基峰显著，侧端秃钝无尖刺。触角通常由十三节组成，其中第三节最长、第四节最短；少数个体达十四节时则呈相反情况。前胸背板短小呈马鞍形，前半部近直立且短于后部，后缘中部微凹。腹部背板为褐色，足部黄色，整体色泽自头部的黄褐色渐变至象鼻的赤褐色。",
-      "es": "Cabeza piriforme, de anchura ligeramente mayor o igual a su longitud, superficie cubierta de sedas cortas dispersas mezcladas con unas pocas sedas largas. Rostro tubular y débilmente levantado en vista lateral, de color más claro en la base y blanco lechoso en el ápice, con una elevación basal conspicua y el extremo lateral romo, sin espina. Antena generalmente de trece artejos, de los cuales el tercero es el más largo y el cuarto el más corto; en los pocos individuos con catorce artejos la situación es la inversa. Pronoto corto y pequeño, en silla de montar, con la mitad anterior casi vertical y más corta que la posterior, y el centro del borde posterior débilmente escotado. Tergitos abdominales marrones, patas amarillas, coloración general que pasa gradualmente del marrón amarillento de la cabeza al marrón rojizo del rostro."
-    }
-  ],
-  "sources": [
-    {
-      "id": "S0003",
-      "citation": "黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.",
-      "locator": "第 416 号条目（801-900.txt 第 522 行）"
-    }
-  ]
-}
+{"zh_name":"若尖象白蚊","sections":[{"label":"兵蚁","text":"头部呈梨形，其宽度略大于或等于长度，表面覆有稀疏短毛并夹杂数根长毛。象鼻具管状结构且侧视微向上翘，基部色泽较淡而末端乳白，基峰显著，侧端秃钝无尖刺。触角通常由十三节组成，其中第三节最长、第四节最短；少数个体达十四节时则呈相反情况。前胸背板短小呈马鞍形，前半部近直立且短于后部，后缘中部微凹。腹部背板为褐色，足部黄色，整体色泽自头部的黄褐色渐变至象鼻的赤褐色。","es":"Cabeza piriforme, de anchura ligeramente mayor o igual a su longitud, superficie cubierta de sedas cortas dispersas mezcladas con unas pocas sedas largas. Rostro tubular y débilmente levantado en vista lateral, de color más claro en la base y blanco lechoso en el ápice, con una elevación basal conspicua y el extremo lateral romo, sin espina. Antena generalmente de trece artejos, de los cuales el tercero es el más largo y el cuarto el más corto; en los pocos individuos con catorce artejos la situación es la inversa. Pronoto corto y pequeño, en silla de montar, con la mitad anterior casi vertical y más corta que la posterior, y el centro del borde posterior débilmente escotado. Tergitos abdominales marrones, patas amarillas, coloración general que pasa gradualmente del marrón amarillento de la cabeza al marrón rojizo del rostro."}],"sources":[{"id":"S0003","citation":"黄复生, 朱世模, 平正明 et al. 2000. 中国动物志-昆虫纲-第十七卷-等翅目.","locator":"第 416 号条目（801-900.txt 第 522 行）"}]}

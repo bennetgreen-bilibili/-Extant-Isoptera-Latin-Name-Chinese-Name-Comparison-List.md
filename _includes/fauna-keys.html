@@ -1,12 +1,3 @@
-{%- comment -%}
-形态检索表（目级 / 族级）。来源逐表标注：目级与白蚁科亚科表署 Hellemans 等（2024），
-木白蚁科世界分属表署 Krishna 等（2013）。中国动物志（黄复生等, 2000）的检索表已撤下，
-本站不再转述该书表。
-数据在 _data/fauna_keys.json（zh 页）或 _data/translations_en|es.json 的 fauna_keys 桶
-（en/es 页），键为页面 URL；include 时传入已取出的 fk 变量：
-  {%- assign fk = site.data.fauna_keys["/family/kalotermitidae/"] -%}{%- if fk %}{%- include fauna-keys.html fk=fk -%}{%- endif %}
-本块只渲染数据，不判断页面语言之外的任何内容；无数据时不输出任何内容。
-{%- endcomment -%}
 {%- assign LP = '' -%}
 {%- if page.lang == 'en' -%}{%- assign LP = '/en' -%}{%- elsif page.lang == 'es' -%}{%- assign LP = '/es' -%}{%- endif -%}
 {%- assign fk_n = fk.keys.size | default: 0 -%}

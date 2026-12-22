@@ -1,9 +1,3 @@
-/* ============================================================
-   现存等翅下目 · 科—亚科级系统发育树（数据驱动渲染）
-   数据：_data/phylogeny.json（页面通过 window.PHYLOGENY 注入）
-   - 拓扑/名称/支持值/备注全部来自数据文件
-   - 两种布局：cladogram（按支序展开）/ rank（按分类阶元分列）
-   ============================================================ */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) { module.exports = factory(); }
   else { root.Phylo = factory(); }
@@ -20,7 +14,7 @@
     padLeft: 240,
     padRight: 30,
     padBottom: 28,
-    mode: 'cladogram',      // 'cladogram' | 'rank'
+    mode: 'cladogram',
     showSupport: true,
     notesLang: 'zh',
     guideLabels: { clade: '', family: '', subfamily: '' }
@@ -59,7 +53,6 @@
 
   function partsWidth(parts) { return parts.reduce(function (a, p) { return a + textWidth(p.t); }, 0); }
 
-  /* 支持值：有数值则 UFB + sCF；否则用定性文本（单系 / monophyletic） */
   function supportInline(node, lang) {
     if (node.support) {
       var s = 'UFB ' + node.support.ufb;
@@ -170,14 +163,12 @@
     var lines = [], bands = [], labels = [], guides = [];
     var rightEdge = opts.padLeft + maxX;
 
-    /* --- 分类阶元参考线（rank 模式） --- */
     if (rankMode) {
       guides.push({ x: opts.padLeft, top: opts.padTop * 0.62, bottom: height - opts.padBottom * 0.4, label: opts.guideLabels.clade, labelX: opts.padLeft + 8 });
       guides.push({ x: colFamily, top: opts.padTop * 0.62, bottom: height - opts.padBottom * 0.4, label: opts.guideLabels.family, labelX: colFamily + 8 });
       guides.push({ x: colSubfamily, top: opts.padTop * 0.62, bottom: height - opts.padBottom * 0.4, label: opts.guideLabels.subfamily, labelX: colSubfamily + 8 });
     }
 
-    /* --- 科级背景带 --- */
     (function collectBands(n) {
       if (n.data.type === 'family' && n.children.length) {
         bands.push({
@@ -189,7 +180,6 @@
       n.children.forEach(collectBands);
     })(rootNode);
 
-    /* --- 分支 --- */
     (function drawBranches(n) {
       var kids = n.children;
       if (kids.length) {
@@ -207,7 +197,6 @@
       kids.forEach(drawBranches);
     })(rootNode);
 
-    /* --- 名称与支持值 --- */
     var maxLabelRight = 0;
     (function collectLabels(n) {
       var d = n.data;
@@ -237,7 +226,6 @@
           maxLabelRight = Math.max(maxLabelRight, n.x + opts.labelGap + tw);
         }
       } else if (d.type === 'family' && (d.latin || d.zh)) {
-        // 内部科级节点（白蚁科）：标签放在其亚科之上的一行间隙
         var cparts = nameParts(d, opts.zhMode || 'both');
         var sup = opts.showSupport ? supportInline(d, opts.notesLang) : '';
         var bg = partsWidth(cparts) + (sup ? textWidth(' · ' + sup) + 8 : 0) + 16;
@@ -253,7 +241,6 @@
       n.children.forEach(collectLabels);
     })(rootNode);
 
-    // 支系：左侧括号 + 名称（两种布局共用；括号高度覆盖该支系的全部末端）
     var cladeNodes = nodes.filter(function (n) { return n.data.type === 'clade' && (n.data.latin || n.data.zh); });
     var maxCladeDepth = cladeNodes.reduce(function (a, n) { return Math.max(a, n.cladeDepth); }, 0);
     cladeNodes.forEach(function (n) {
@@ -274,7 +261,6 @@
       });
     });
 
-    // 支系名同处左栏，做最小间距去重叠（保持自上而下的嵌套顺序）
     {
       var colLabels = labels.filter(function (l) { return l.cls.indexOf('clade-name') === 0; });
       colLabels.sort(function (a, b) { return a.y - b.y; });
@@ -284,7 +270,6 @@
       }
     }
 
-    // 右边界：末端名称与支系名称的最大延伸
     var width = Math.max(opts.padLeft + maxX + opts.labelGap + 40, maxLabelRight + opts.padRight);
 
     return {
@@ -294,7 +279,6 @@
     };
   }
 
-  /* ---------------- DOM 渲染 ---------------- */
   var SVGNS = 'http://www.w3.org/2000/svg';
   function svgEl(tag, attrs) {
     var e = document.createElementNS(SVGNS, tag);
@@ -378,7 +362,6 @@
       });
       svg.setAttribute('class', 'phylo-svg ' + (state.mode === 'rank' ? 'is-rank' : 'is-cladogram'));
 
-      // 参考线
       layout.guides.forEach(function (g) {
         svg.appendChild(svgEl('path', { d: 'M' + g.x + ' ' + g.top + 'L' + g.x + ' ' + g.bottom, 'class': 'guide' }));
         if (g.label) {
@@ -386,17 +369,14 @@
         }
       });
 
-      // 背景带
       layout.bands.forEach(function (b) {
         svg.appendChild(svgEl('rect', { x: b.x, y: b.y, width: b.w, height: b.h, rx: 8, 'class': b.cls }));
       });
 
-      // 分支
       layout.lines.forEach(function (l) {
         svg.appendChild(svgEl('path', { d: 'M' + l.x1 + ' ' + l.y1 + 'L' + l.x2 + ' ' + l.y2, 'class': l.cls }));
       });
 
-      // 名称
       layout.labels.forEach(function (lb) {
         var g = svgEl('g', { 'class': 'label ' + lb.cls });
         if (lb.bg) {
@@ -413,7 +393,6 @@
         if (lb.support) text.appendChild(svgEl('tspan', { 'class': 'part-support', text: ' · ' + lb.support }));
         if (lb.suffix) text.appendChild(svgEl('tspan', { 'class': 'part-suffix', text: lb.suffix }));
         if (lb.tail) text.appendChild(svgEl('tspan', { 'class': 'part-tail', text: ' · ' + lb.tail }));
-
 
         if (lb.href) {
           var a = svgEl('a', { href: lb.href });

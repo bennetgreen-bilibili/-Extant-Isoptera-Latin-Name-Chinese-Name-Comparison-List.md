@@ -1,13 +1,3 @@
-{%- comment -%}
-  单语页的「部分小节暂缺译文」提示条。
-  由 _layouts/default.html 在 <main> 内统一 include；只有页面 front matter 写了
-  `translation_pending: true` 时才渲染，所以正常页面零输出、零开销。
-
-  约定（见 _tmp/lang-split-CONTRACT.md）：缺失的译文**不回退中文**，整块省略，
-  由这条提示说明「暂缺 + 另一语言页面有全文」，避免页面里混进另一种语言。
-  链接一律用 {{ site.base_url }} 拼绝对地址（本站有 base_url，裸相对路径会 404）；
-  另两语地址由 default.html 的 path_no_lang（去掉 /en、/es 前缀）派生。
-{%- endcomment -%}
 {%- if page.translation_pending -%}
 {%- assign pnl = path_no_lang | default: page.url -%}
 <aside class="lang-note" role="note">

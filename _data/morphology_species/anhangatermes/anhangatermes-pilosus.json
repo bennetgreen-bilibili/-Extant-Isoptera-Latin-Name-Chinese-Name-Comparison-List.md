@@ -1,17 +1,1 @@
-{
-  "zh_name": "多毛魔白蚁",
-  "note": "据原分类学修订（经由 GBIF/Plazi GBIF 8565206）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0900",
-      "citation": "Oliveira D. E. & Constantino R. 2016. A taxonomic revision of the soil-feeding termite genus Anhangatermes (Isoptera: Termitidae: Nasutitermitinae). Zootaxa.",
-      "locator": "GBIF 8565206"
-    }
-  ],
-  "sections": [
-    {
-      "label": "有翅成虫",
-      "text": "头囊深褐色，后唇基浅褐色具较暗中线，上唇褐黄色，囟白色，触角褐色。前胸背板褐色、略浅于头，中线较浅；翅褐色半透明，前缘脉较暗。头囊与后唇基具多数长短不一的斜毛与疏刚毛；前胸背板密被毛（近缘较长）。"
-    }
-  ]
-}
+{"zh_name":"多毛魔白蚁","note":"据原分类学修订（经由 GBIF/Plazi GBIF 8565206）整理，原文英文。","sources":[{"id":"S0900","citation":"Oliveira D. E. & Constantino R. 2016. A taxonomic revision of the soil-feeding termite genus Anhangatermes (Isoptera: Termitidae: Nasutitermitinae). Zootaxa.","locator":"GBIF 8565206"}],"sections":[{"label":"有翅成虫","text":"头囊深褐色，后唇基浅褐色具较暗中线，上唇褐黄色，囟白色，触角褐色。前胸背板褐色、略浅于头，中线较浅；翅褐色半透明，前缘脉较暗。头囊与后唇基具多数长短不一的斜毛与疏刚毛；前胸背板密被毛（近缘较长）。"}]}

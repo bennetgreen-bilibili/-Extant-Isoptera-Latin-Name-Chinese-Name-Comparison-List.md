@@ -1,17 +1,1 @@
-{
-  "zh_name": "短鼻瓦宁白蚁",
-  "note": "据原分类学描述（经由 GBIF/Plazi GBIF 11892275）整理，原文英文。",
-  "sources": [
-    {
-      "id": "S0904",
-      "citation": "Constantini J. P. & Rocha M. M. 2022. Updated taxonomy of Syntermitinae. Zootaxa.",
-      "locator": "GBIF 11892275"
-    }
-  ],
-  "sections": [
-    {
-      "label": "工蚁消化道",
-      "text": "消化道构型与 V. ignotus 相同，仅尺寸不同；工蚁外部形态符合属级特征。"
-    }
-  ]
-}
+{"zh_name":"短鼻瓦宁白蚁","note":"据原分类学描述（经由 GBIF/Plazi GBIF 11892275）整理，原文英文。","sources":[{"id":"S0904","citation":"Constantini J. P. & Rocha M. M. 2022. Updated taxonomy of Syntermitinae. Zootaxa.","locator":"GBIF 11892275"}],"sections":[{"label":"工蚁消化道","text":"消化道构型与 V. ignotus 相同，仅尺寸不同；工蚁外部形态符合属级特征。"}]}

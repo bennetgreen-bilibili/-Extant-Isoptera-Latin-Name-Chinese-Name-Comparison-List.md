@@ -48,7 +48,7 @@ def exists(name):
 
 
 def _dumps(value):
-    return json.dumps(value, indent=1, ensure_ascii=False) + "\n"
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
 def buckets(name, root):

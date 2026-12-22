@@ -1,13 +1,1 @@
-{
-  "note": "Adapted from Ahmad (1958), Key to the Indomalayan termites (Biologia 4: 33–198), originally in English.",
-  "sections": [
-    {
-      "label": "Diagnosis (imago)",
-      "text": "Ocelli separated from eyes by their short diameter; antennae 15 articles; postclypeus shorter than half its width; pronotum without anterior or posterior emargination. Measurements (Holmgren 1914, mm): head width 0.84, pronotum 0.38 × 0.61."
-    },
-    {
-      "label": "Diagnosis (soldier)",
-      "text": "Head rectangular with short hairs; fontanelle distinct; antennae 14 articles, 3rd slightly shorter than 4th; pronotum indented anteriorly. Measurements (Holmgren 1914, mm): head with mandibles 4.67, without mandibles 2.39, width 1.44, pronotum width 0.95."
-    }
-  ]
-}
+{"note":"Adapted from Ahmad (1958), Key to the Indomalayan termites (Biologia 4: 33–198), originally in English.","sections":[{"label":"Diagnosis (imago)","text":"Ocelli separated from eyes by their short diameter; antennae 15 articles; postclypeus shorter than half its width; pronotum without anterior or posterior emargination. Measurements (Holmgren 1914, mm): head width 0.84, pronotum 0.38 × 0.61."},{"label":"Diagnosis (soldier)","text":"Head rectangular with short hairs; fontanelle distinct; antennae 14 articles, 3rd slightly shorter than 4th; pronotum indented anteriorly. Measurements (Holmgren 1914, mm): head with mandibles 4.67, without mandibles 2.39, width 1.44, pronotum width 0.95."}]}
