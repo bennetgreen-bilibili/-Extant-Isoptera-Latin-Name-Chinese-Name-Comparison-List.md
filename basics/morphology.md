@@ -65,14 +65,14 @@ permalink: /basics/morphology/
 触角念珠状或椭圆形，9–30 节以上；柄节、梗节之后的鞭节常因第 3 节分裂而出现一个“不完整分裂节”，数节数时要留意。
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/head-zh.png" alt="有翅成虫头壳的分区：横缝、纵缝、额、头顶、囟、复眼、单眼、唇基、上唇的位置" width="2300" height="1480" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/head-zh.webp" alt="有翅成虫头壳的分区：横缝、纵缝、额、头顶、囟、复眼、单眼、唇基、上唇的位置" width="2300" height="1480" loading="lazy" decoding="async">
   <figcaption>头壳分区：横缝、纵缝、额、头顶、囟、复眼、单眼、唇基与上唇的位置；单眼是紧贴复眼的小圈。后头位于头壳后壁（面向颈部），背面观不可见，故图中未标注。（底图 Holmgren, 1909, Fig. 1a，公有领域）</figcaption>
 </figure>
 
 口器为咀嚼式：上唇盖在口前，唇基分柔软的前唇基与骨化的后唇基（鼻白蚁科、白蚁科的后唇基常有纵沟）；一对上颚强壮，内缘有端齿、缘齿和基部的臼齿板；一对下颚由轴节、茎节、外颚叶、内颚叶与 5 节下颚须组成；下唇由后颏、前颏、两对唇舌与 3 节下唇须组成。口腔由上唇、上下颚与下唇围成，底部是舌。
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/mouthparts-zh.png" alt="头部腹面与口器：后头孔、后颏、前颏、下唇须（外侧）、下颚须（内侧）的位置" width="2000" height="1500" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/mouthparts-zh.webp" alt="头部腹面与口器：后头孔、后颏、前颏、下唇须（外侧）、下颚须（内侧）的位置" width="2000" height="1500" loading="lazy" decoding="async">
   <figcaption>头部腹面观：上方为头后（后头孔），下方为头前（口器）；后头孔、后颏、前颏、下唇须（外侧）与下颚须（内侧）的位置如图。上颚在此视角被下唇遮盖。（底图 Holmgren, 1909, Fig. 1b，公有领域）</figcaption>
 </figure>
 
@@ -130,7 +130,7 @@ permalink: /basics/morphology/
 翅两对，膜质狭长，静止时平叠在腹背，一般前翅略长于后翅——“等翅目”之名即由此而来（实际并不完全等长）。翅面被毛情况因科而异：澳白蚁科、木白蚁科、草白蚁科的翅膜无毛（或仅微毛），乳白蚁属翅面多毛。澳白蚁科与草白蚁科的翅面有网纹与细小横脉；仅澳白蚁科后翅具大臀域。分飞后，翅沿肩缝（基缝）折断脱落，残留的三角形翅基即**翅鳞**：木白蚁科、鼻白蚁科的前翅鳞显著大于后翅鳞，白蚁科前后约等大。
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/wing-zh.png" alt="前翅基部与翅脉：翅鳞、关节片与各条纵脉的位置" width="2350" height="990" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/wing-zh.webp" alt="前翅基部与翅脉：翅鳞、关节片与各条纵脉的位置" width="2350" height="990" loading="lazy" decoding="async">
   <figcaption>前翅基部与翅脉：翅鳞、关节片与各条纵脉的位置，右侧为原图德文脉名的中文对照。翅鳞所在处即翅基，分飞时翅沿此断裂。（底图 Holmgren, 1909, Fig. 43，公有领域）</figcaption>
 </figure>
 
@@ -184,7 +184,7 @@ permalink: /basics/morphology/
 繁殖蚁腹部常有褐色斑点，并生有短而直立的黄毛，称**分泌毛**：分泌物可引诱工蚁舐吮，可能参与品级形成。腹板腺的位置因类群而异：木白蚁科、鼻白蚁科、白蚁科在工蚁第 5 腹节腹板基部，澳白蚁科在第 3、4、5 腹节各有一个，草白蚁科与古白蚁科在第 4 腹节腹板基部。
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/abdomen-zh.png" alt="腹端纵切：左为雌性（直肠、卵巢、附属腺、贮精囊、输卵管与生殖孔），右为雄性（直肠、贮精囊与阳茎）" width="1781" height="940" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/abdomen-zh.webp" alt="腹端纵切：左为雌性（直肠、卵巢、附属腺、贮精囊、输卵管与生殖孔），右为雄性（直肠、贮精囊与阳茎）" width="1781" height="940" loading="lazy" decoding="async">
   <figcaption>腹端纵切：左为雌性（直肠、卵巢、附属腺、贮精囊、输卵管与生殖孔），右为雄性（直肠、贮精囊与阳茎，VII–IX 为腹节）。原图手写德文标注保留，中文对照见图。（底图 Holmgren, 1909, Fig. 73、74，公有领域）</figcaption>
 </figure>
 
@@ -213,7 +213,7 @@ permalink: /basics/morphology/
 兵蚁的头壳与上颚极度特化，触角节数常减少，复眼退化到只剩痕迹。按上颚的发育可分两类——**上颚兵**（mandibulate soldier）上颚极发达、头壳不向前伸突，左右上颚内缘的齿突常不同，有的扭曲成极不对称的“歪嘴”（如扭白蚁属 *Capritermes*）；**象鼻兵**（nasute soldier）上颚退化，头壳极度前伸成长象鼻，囟开口在象鼻先端，可喷射黏性分泌物（如象白蚁属 *Nasutitermes*）。个别属介于两者之间，上颚退化但头壳只略前伸的戟白蚁属 *Armitermes*，有时称“类象兵”（nasutoid）。
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/castes-head-zh.png" alt="工蚁与兵蚁的头壳对比：工蚁头壳近圆、上颚短小；兵蚁头壳延长、上颚显著加长" width="1385" height="1000" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/castes-head-zh.webp" alt="工蚁与兵蚁的头壳对比：工蚁头壳近圆、上颚短小；兵蚁头壳延长、上颚显著加长" width="1385" height="1000" loading="lazy" decoding="async">
   <figcaption>工蚁与兵蚁的头壳对比：工蚁头壳近圆、上颚短小；兵蚁头壳延长、上颚显著加长。头壳的形状与长宽比、上颚长短与齿式，是分属、分种最常用的特征。（Hamitermes hamifer；底图 Holmgren, 1909, Fig. 19、20，公有领域）</figcaption>
 </figure>
 

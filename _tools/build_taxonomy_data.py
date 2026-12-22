@@ -606,7 +606,7 @@ def main() -> int:
     for path, (name, counts, payload) in files.items():
         payloads[path] = dump_json(payload)
     payloads['data/index.json'] = dump_json(index)
-    payloads['isoptera-data.json'] = dump_json(data)
+    payloads['isoptera-data.json'] = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     payloads.update(stats_payloads(site, doc, subs, totals))
 
     print('分类单元：科 %d / 亚科 %d / 属 %d / 种 %d / 亚种 %d；数据文件 %d 个'

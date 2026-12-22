@@ -26,6 +26,9 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from repo_io import load_json as read_json  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 EXCLUSIONS = ROOT / "_data" / "occurrence_exclusions.json"
 SUMMARY = ROOT / "_data" / "occurrence_summary.json"
@@ -41,10 +44,6 @@ def load_generator():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
-
-
-def read_json(path):
-    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def write_json(path, payload):

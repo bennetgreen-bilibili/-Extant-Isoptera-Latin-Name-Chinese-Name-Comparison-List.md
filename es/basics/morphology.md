@@ -61,7 +61,7 @@ Los reproductores neoténicos tienen dos nomenclaturas paralelas: una por el des
 La cápsula cefálica es redonda, ovalada, cuadrada o piriforme y prognata. Su rasgo más visible es la **sutura epicraneal**: una línea transversal (de ecdisis) y una línea media longitudinal que se unen en T o en Y; en muchas especies apenas se marca. Delante de la línea transversal está la **frente**; detrás, el **vértice**, y más atrás el **occipucio**. En Rhinotermitidae y Termitidae la confluencia de ambas líneas suele deprimirse o elevarse y se abre como **fontanela**, la salida de la glándula frontal y una de las marcas de Neoisoptera.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/head-es.png" alt="Regiones de la cápsula cefálica: suturas epicraneales" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/head-es.webp" alt="Regiones de la cápsula cefálica: suturas epicraneales" loading="lazy" decoding="async">
   <figcaption>Regiones de la cápsula cefálica: suturas epicraneales (frontal y coronal), frente, vértice, fontanela, ojo compuesto, ocelo, clípeo y labro; el ocelo es el pequeño anillo junto al ojo compuesto. El occipucio es la pared posterior de la cabeza y no se ve en vista dorsal. (según Holmgren, 1909, Fig. 1a; dominio público)</figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ Las antenas son moniliformes u ovaladas, con 9–30+ segmentos; tras el escapo y
 El aparato bucal es masticador: el labro cubre la boca; el clípeo se divide en un anteclípeo blando y un postclípeo esclerotizado (a menudo con surco medio en Rhinotermitidae y Termitidae); las mandíbulas llevan diente apical, dientes marginales y una placa molar basal; cada maxila tiene cardo, estipe, gálea, lacinia y un palpo de 5 segmentos; el labio tiene postmentón, prementón, glosas, paraglosas y palpos de 3 segmentos. La cavidad bucal queda cerrada por el labro, las mandíbulas, las maxilas y el labio, con la hipofaringe como suelo.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/mouthparts-es.png" alt="Cabeza en vista ventral: foramen occipital, postmento, premento, palpo maxilar" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/mouthparts-es.webp" alt="Cabeza en vista ventral: foramen occipital, postmento, premento, palpo maxilar" loading="lazy" decoding="async">
   <figcaption>Cabeza en vista ventral: foramen occipital, postmento, premento, palpo labial (externo) y palpo maxilar (interno). Las mandíbulas quedan ocultas por el labio en esta vista. (según Holmgren, 1909, Fig. 1b; dominio público)</figcaption>
 </figure>
 
@@ -130,7 +130,7 @@ El tórax tiene tres segmentos: protórax, mesotórax y metatórax. El pronoto e
 Hay dos pares de alas membranosas y alargadas, plegadas planas sobre el abdomen en reposo, con el ala anterior algo más larga que la posterior —de ahí «Isoptera», aunque no son iguales—. La pilosidad alar varía por familia: alas desnudas (o solo con microtriquias) en Mastotermitidae, Kalotermitidae y Hodotermitidae, y vellosas en <i>Coptotermes</i>. Mastotermitidae y Hodotermitidae muestran membrana reticulada con venas transversales finas; solo Mastotermitidae tienen un lóbulo anal grande en el ala posterior. Tras el vuelo, las alas se rompen en la sutura humeral (basal) y dejan **escamas alares** triangulares: la escama anterior es mucho mayor que la posterior en Kalotermitidae y Rhinotermitidae, pero casi iguales en Termitidae.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/wing-es.png" alt="Base del ala anterior y nerviación: escama alar, escleritos articulares y venas longitudinales" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/wing-es.webp" alt="Base del ala anterior y nerviación: escama alar, escleritos articulares y venas longitudinales" loading="lazy" decoding="async">
   <figcaption>Base del ala anterior y nerviación: escama alar, escleritos articulares (Gelenkplatten) y venas longitudinales, con los rótulos alemanes traducidos a la derecha. La escama alar marca la base del ala, por donde se rompe tras el vuelo. (según Holmgren, 1909, Fig. 43; dominio público)</figcaption>
 </figure>
 
@@ -184,7 +184,7 @@ El abdomen tiene 10 segmentos, de cilíndrico a elipsoidal, con terguitos y este
 Los reproductores suelen mostrar manchas pardas en el abdomen con **setas secretoras** cortas, erectas y amarillas; su secreción atrae a las obreras y puede intervenir en la formación de castas. La glándula esternal se sitúa en la base del esternito 5 en obreras de Kalotermitidae, Rhinotermitidae y Termitidae, en los esternitos 3–5 en Mastotermitidae y en el esternito 4 en Hodotermitidae y Archotermopsidae.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/abdomen-es.png" alt="Ápice del abdomen en corte sagital, hembra y macho" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/abdomen-es.webp" alt="Ápice del abdomen en corte sagital, hembra y macho" loading="lazy" decoding="async">
   <figcaption>Ápice del abdomen en corte sagital: hembra a la izquierda (recto, ovarios, glándulas accesorias, espermateca, oviducto, abertura genital) y macho a la derecha (recto, vesícula seminal, pene; VII–IX = segmentos abdominales). (según Holmgren, 1909, Fig. 73, 74; dominio público)</figcaption>
 </figure>
 
@@ -213,7 +213,7 @@ Los reproductores suelen mostrar manchas pardas en el abdomen con **setas secret
 El soldado es el «plan soldado»: cápsula cefálica y mandíbulas muy especializadas, a menudo menos segmentos antenales y ojos compuestos reducidos a trazas. Se distinguen dos tipos principales. Los **soldados mandibulados** tienen mandíbulas enormes y una cápsula que no se proyecta hacia delante; los dientes internos de las mandíbulas izquierda y derecha suelen diferir y en algunos géneros (p. ej. <i>Capritermes</i>) se tuercen en una mordida muy asimétrica. Los **soldados nasutos** tienen mandíbulas reducidas y la cabeza prolongada en un naso largo, con la fontanela en su extremo expulsando una secreción pegajosa (p. ej. <i>Nasutitermes</i>). Algunos géneros son intermedios, como <i>Armitermes</i>, a veces llamados nasutoides.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/castes-head-es.png" alt="Cabezas de una obrera y de un soldado: la obrera tiene la cabeza casi redonda y mandíbulas cortas; el soldado, la cabeza alargada y mandíbulas muy desarrolladas." loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/castes-head-es.webp" alt="Cabezas de una obrera y de un soldado: la obrera tiene la cabeza casi redonda y mandíbulas cortas; el soldado, la cabeza alargada y mandíbulas muy desarrolladas." loading="lazy" decoding="async">
   <figcaption>Cabezas de una obrera y de un soldado: la obrera tiene la cabeza casi redonda y mandíbulas cortas; el soldado, la cabeza alargada y mandíbulas muy desarrolladas. La forma de la cabeza, la relación largo/ancho y la dentición mandibular son los caracteres más usados. (Hamitermes hamifer; según Holmgren, 1909, Fig. 19, 20; dominio público)</figcaption>
 </figure>
 

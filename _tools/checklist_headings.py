@@ -26,8 +26,3 @@ NON_TAXON_IDS = frozenset({
 
 # 旧名兼容：脚本里的常量一直叫 SKIP_IDS，含义即「解析标题时要跳过的锚点」
 SKIP_IDS = NON_TAXON_IDS
-
-
-def is_non_taxon(anchor: str) -> bool:
-    """该标题锚点是否属于非分类学标题（导航 / 目录 / 参考文献）。"""
-    return anchor in NON_TAXON_IDS

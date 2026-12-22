@@ -11,7 +11,7 @@
 
 输出（确定性、可 --check）：
   _data/papers/        分片（meta.json + genera/<属>.json），Jekyll 模板用（site.data.papers）
-  papers-index.json    公开副本（字节完全相同），/papers/ 页面断网时的兜底缓存
+  papers-index.json    公开精简去重副本（{meta, papers, genera}，去冗余/空字段并按 ID 去重），/papers/ 页面断网时的兜底缓存
   两者都包含完整摘要（超过 MAX_ABSTRACT_CHARS 才截断，并标记 abstract_truncated）。
 
 用法：
@@ -534,8 +534,70 @@ def build_document(entries: dict, genera: list) -> dict:
     }
 
 
+def compact_paper(paper: dict) -> dict:
+    """精简公开副本的单条文献：去掉可推导/冗余字段及空值，保留非默认信息。"""
+    out = {}
+    for k, v in paper.items():
+        if k in ("openalex_url", "doi_url", "abstract_chars"):
+            continue
+        if v == "" or v == [] or v is None:
+            continue
+        if k == "abstract_truncated" and not v:
+            continue
+        out[k] = v
+    return out
+
+
+def merge_compact_paper(prev: dict, cur: dict) -> dict:
+    """同一文献 ID 在不同属间出现时，保留更完整/更新的字段。"""
+    merged = dict(prev)
+    for k, v in cur.items():
+        if k not in merged:
+            merged[k] = v
+        elif k == "cited_by" and isinstance(v, (int, float)) and isinstance(merged[k], (int, float)):
+            if v > merged[k]:
+                merged[k] = v
+        elif k == "abstract" and isinstance(v, str) and isinstance(merged[k], str):
+            if len(v) > len(merged[k]):
+                merged[k] = v
+        elif k == "pages" and isinstance(v, str) and isinstance(merged[k], str):
+            if len(v) > len(merged[k]):
+                merged[k] = v
+    return merged
+
+
+def compact_public_document(document: dict) -> dict:
+    """把 _data/papers/ 结构转为去重且精简的 papers-index.json：{meta, papers, genera}。"""
+    papers: dict[str, dict] = {}
+    genera: dict[str, dict] = {}
+    for gid, entry in (document.get("genera") or {}).items():
+        ids: list[str] = []
+        for paper in entry.get("papers") or []:
+            pid = str(paper.get("id") or paper.get("doi") or paper.get("title") or "")
+            if not pid:
+                continue
+            slim = compact_paper(paper)
+            if pid in papers:
+                papers[pid] = merge_compact_paper(papers[pid], slim)
+            else:
+                papers[pid] = slim
+            ids.append(pid)
+        genera[gid] = {
+            "latin": entry.get("latin", ""),
+            "zh": entry.get("zh", ""),
+            "fetched_at": entry.get("fetched_at", ""),
+            "papers": ids,
+        }
+    return {
+        "meta": document.get("meta") or {},
+        "papers": papers,
+        "genera": genera,
+    }
+
+
 def write_outputs(document: dict) -> tuple[int, int]:
-    payload = json.dumps(document, ensure_ascii=False, separators=(",", ":"), sort_keys=False) + "\n"
+    public_doc = compact_public_document(document)
+    payload = json.dumps(public_doc, ensure_ascii=False, separators=(",", ":"), sort_keys=False) + "\n"
     written, removed = shard_io.save(DATA_NAME, document)
     if written or removed:
         print(shard_io.summary(written, removed, "_data/%s/" % DATA_NAME), flush=True)
@@ -558,8 +620,9 @@ def check_outputs(expected_genera: list) -> int:
     except (UnicodeDecodeError, json.JSONDecodeError) as exc:
         print(f"error: papers-index.json 不是合法 JSON：{exc}")
         return 1
-    if json.dumps(document, sort_keys=True) != json.dumps(public_doc, sort_keys=True):
-        problems.append(f"_data/{DATA_NAME}/ 分片与 papers-index.json 内容不一致")
+    expected_public = compact_public_document(document)
+    if json.dumps(expected_public, sort_keys=True) != json.dumps(public_doc, sort_keys=True):
+        problems.append(f"papers-index.json 与 _data/{DATA_NAME}/ 分片精简去重结果不一致")
     data_bytes = public_bytes
 
     meta = document.get("meta") if isinstance(document, dict) else None
@@ -690,13 +753,17 @@ def main() -> int:
         return check_outputs(genera)
 
     existing: dict = {}
+    existing_meta = None
     if shard_io.exists(DATA_NAME):
         try:
             existing_doc = shard_io.load(DATA_NAME)
-            existing = (existing_doc.get("genera") or {}) if isinstance(existing_doc, dict) else {}
+            if isinstance(existing_doc, dict):
+                existing = existing_doc.get("genera") or {}
+                existing_meta = existing_doc.get("meta")
         except (ValueError, OSError) as exc:
             print(f"warn: 现有 _data/{DATA_NAME}/ 不可读（{exc}），从头生成", file=sys.stderr, flush=True)
             existing = {}
+            existing_meta = None
 
     cache: dict = {}
     if CACHE_PATH.is_file():
@@ -785,6 +852,8 @@ def main() -> int:
         write_json(CACHE_PATH, json.dumps(cache, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
 
     document = build_document(existing, genera)
+    if updated == 0 and isinstance(existing_meta, dict) and existing_meta.get("counts") == document["meta"]["counts"]:
+        document["meta"] = existing_meta
     size, count = write_outputs(document)
     print(
         "写入 %s 与 %s：%d 属、%d 条文献；本次更新 %d、跳过 %d、失败 %d、网络查询 %d；%.1f KB"

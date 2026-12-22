@@ -658,11 +658,15 @@
   }
 
   function normalizeCachePaper(p) {
+    var id = text(p.id);
     var doi = text(p.doi);
+    var openalexUrl = text(p.openalex_url) || (
+      /^https?:\/\/openalex\.org\//.test(id) ? id : (id && /^W/.test(id) ? ('https://openalex.org/' + id) : '')
+    );
     return {
-      key: p.id || doi || p.title || '',
-      id: text(p.id),
-      openalex_url: text(p.openalex_url) || (p.id && /^W/.test(p.id) ? ('https://openalex.org/' + p.id) : ''),
+      key: id || doi || p.title || '',
+      id: id,
+      openalex_url: openalexUrl,
       doi: doi,
       doi_url: doi ? ('https://doi.org/' + doi) : '',
       title: text(p.title) || 'Untitled',
@@ -1075,14 +1079,21 @@
   function cacheResults() {
     var data = state.cache;
     if (!data || !data.genera) return [];
+    var paperMap = data.papers && typeof data.papers === 'object' ? data.papers : null;
+    function resolvePaper(item) {
+      if (typeof item === 'string') return paperMap ? paperMap[item] : null;
+      return item;
+    }
     var q = norm(state.query).trim();
     var genusKey = state.selected ? state.selected.h : null;
     var pool = [];
     if (genusKey && data.genera[genusKey]) {
-      pool = data.genera[genusKey].papers || [];
+      pool = (data.genera[genusKey].papers || []).map(resolvePaper).filter(Boolean);
+    } else if (paperMap) {
+      pool = Object.keys(paperMap).map(function (k) { return paperMap[k]; }).filter(Boolean);
     } else {
       Object.keys(data.genera).forEach(function (k) {
-        pool = pool.concat(data.genera[k].papers || []);
+        pool = pool.concat((data.genera[k].papers || []).map(resolvePaper).filter(Boolean));
       });
     }
     var out = pool.filter(function (p) {

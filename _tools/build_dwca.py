@@ -57,6 +57,9 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape, quoteattr
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from repo_io import load_json as read_json  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 DATASET_DIR = ROOT / "dataset"
 DWCA_DIR = DATASET_DIR / "dwca"
@@ -156,10 +159,6 @@ SLUG_STRIP = re.compile(r"[^a-z0-9]+")
 
 
 # ---------------------------------------------------------------- 小工具
-
-def read_json(path: Path):
-    return json.loads(path.read_text(encoding="utf-8"))
-
 
 def title_case_family(latin: str) -> str:
     """Darwin Core 的科名写成 Mastotermitidae（首字母大写）。

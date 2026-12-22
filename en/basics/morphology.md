@@ -61,7 +61,7 @@ Neotenic reproductives carry two parallel nomenclatures: one by wing development
 The head capsule is round, oval, square or pear-shaped and prognathous. Its most conspicuous feature is the **epicranial suture**: a transverse (ecdysial) line and a median longitudinal line meeting in a T or Y. Many species show it only faintly. The area in front of the transverse line is the **frons**; behind it lies the **vertex**, and behind that the **occiput**. In Rhinotermitidae and Termitidae the junction of the two lines is often depressed or raised and opens as the **fontanelle**, the opening of the frontal gland and one of the hallmarks of Neoisoptera.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/head-en.png" alt="Regions of the head capsule: epicranial" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/head-en.webp" alt="Regions of the head capsule: epicranial" loading="lazy" decoding="async">
   <figcaption>Regions of the head capsule: epicranial (frontal + coronal) sutures, frons, vertex, fontanelle, compound eye, ocellus, clypeus and labrum; the ocellus is the small ring beside the compound eye. The occiput is the posterior wall of the head and is not visible in dorsal view. (after Holmgren, 1909, Fig. 1a; public domain)</figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ Antennae are moniliform or oval with 9–30+ segments; beyond the scape and pedi
 Mouthparts are of the chewing type: the labrum covers the mouth; the clypeus is divided into a soft anteclypeus and a sclerotised postclypeus (often with a median groove in Rhinotermitidae and Termitidae); the paired mandibles carry an apical tooth, marginal teeth and a basal molar plate; each maxilla has a cardo, stipes, galea, lacinia and a 5-segmented palp; the labium has a postmentum, prementum, glossa, paraglossa and 3-segmented palps. The mouth cavity is enclosed by the labrum, mandibles, maxillae and labium, with the hypopharynx forming its floor.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/mouthparts-en.png" alt="Head in ventral view: occipital foramen, postmentum, prementum, maxillary palp" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/mouthparts-en.webp" alt="Head in ventral view: occipital foramen, postmentum, prementum, maxillary palp" loading="lazy" decoding="async">
   <figcaption>Head in ventral view: occipital foramen, postmentum, prementum, labial palp (outer) and maxillary palp (inner). The mandibles are hidden by the labium in this view. (after Holmgren, 1909, Fig. 1b; public domain)</figcaption>
 </figure>
 
@@ -130,7 +130,7 @@ The thorax has three segments: pro-, meso- and metathorax. The pronotum is free 
 There are two pairs of membranous, elongate wings, folded flat over the abdomen at rest, the forewing usually a little longer than the hindwing — hence “Isoptera”, although they are not truly equal. Wing vestiture differs by family: wings are bare (or with microtrichia only) in Mastotermitidae, Kalotermitidae and Hodotermitidae, hairy in <i>Coptotermes</i>. Mastotermitidae and Hodotermitidae have a reticulate membrane with fine cross-veins; only Mastotermitidae have a large anal lobe on the hindwing. After the dispersal flight the wings break off along the humeral (basal) suture, leaving triangular **wing scales**: the forewing scale is distinctly larger than the hindwing scale in Kalotermitidae and Rhinotermitidae, but about equal in Termitidae.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/wing-en.png" alt="Base of the forewing and venation: wing scale, articulating sclerites and the longitudinal veins" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/wing-en.webp" alt="Base of the forewing and venation: wing scale, articulating sclerites and the longitudinal veins" loading="lazy" decoding="async">
   <figcaption>Base of the forewing and venation: wing scale, articulating sclerites (Gelenkplatten) and the longitudinal veins, with the German plate labels translated at the right. The wing scale marks the wing base, where the wing breaks off after the dispersal flight. (after Holmgren, 1909, Fig. 43; public domain)</figcaption>
 </figure>
 
@@ -184,7 +184,7 @@ The abdomen has 10 segments, cylindrical to olive-shaped, with tergites and ster
 Reproductives often show brownish patches on the abdomen bearing short, erect yellow **secretory setae**; their secretion attracts workers to lick it and may play a role in caste formation. The sternal gland lies at the base of sternite 5 in workers of Kalotermitidae, Rhinotermitidae and Termitidae, on sternites 3–5 in Mastotermitidae, and on sternite 4 in Hodotermitidae and Archotermopsidae.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/abdomen-en.png" alt="Abdominal apex in sagittal section: female on the left" loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/abdomen-en.webp" alt="Abdominal apex in sagittal section: female on the left" loading="lazy" decoding="async">
   <figcaption>Abdominal apex in sagittal section: female on the left (rectum, ovaries, accessory glands, spermatheca, oviduct, genital opening) and male on the right (rectum, seminal vesicle, penis; VII–IX = abdominal segments). (after Holmgren, 1909, Fig. 73, 74; public domain)</figcaption>
 </figure>
 
@@ -213,7 +213,7 @@ Reproductives often show brownish patches on the abdomen bearing short, erect ye
 Soldiers are the “soldier plan”: head capsule and mandibles highly specialised, antennal segments often fewer, compound eyes reduced to traces. Two main types are recognised. **Mandibulate soldiers** have enormous mandibles and a head capsule that does not project forward; the inner teeth of the left and right mandibles often differ, and in some genera (e.g. <i>Capritermes</i>) the mandibles are twisted into a strongly asymmetric “snapping” bite. **Nasute soldiers** have reduced mandibles and a head drawn out into a long nasus, with the fontanelle opening at its tip and ejecting a sticky secretion (e.g. <i>Nasutitermes</i>). A few genera are intermediate, such as <i>Armitermes</i>, sometimes called nasutoid.
 
 <figure class="taxa-illustration">
-  <img src="{{ site.baseurl }}/assets/images/basics/castes-head-en.png" alt="Heads of a worker and a soldier: the worker head is nearly round with short mandibles, the soldier head is elongated with much enlarged mandibles. Head shape, the length/width ratio and the mandibular teeth are the most used characters in genus and species keys." loading="lazy" decoding="async">
+  <img src="{{ site.baseurl }}/assets/images/basics/castes-head-en.webp" alt="Heads of a worker and a soldier: the worker head is nearly round with short mandibles, the soldier head is elongated with much enlarged mandibles. Head shape, the length/width ratio and the mandibular teeth are the most used characters in genus and species keys." loading="lazy" decoding="async">
   <figcaption>Heads of a worker and a soldier: the worker head is nearly round with short mandibles, the soldier head is elongated with much enlarged mandibles. Head shape, the length/width ratio and the mandibular teeth are the most used characters in genus and species keys. (Hamitermes hamifer; after Holmgren, 1909, Fig. 19, 20; public domain)</figcaption>
 </figure>
 

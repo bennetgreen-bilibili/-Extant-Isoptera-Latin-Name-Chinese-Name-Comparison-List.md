@@ -59,6 +59,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_geo as geo_artifacts  # noqa: E402  （必须先插入 sys.path 才能导入同级脚本）
 import data_shards  # noqa: E402  （_data 分片布局的唯一定义：ALL / NESTED / merge）
+from repo_io import parse_front_matter  # noqa: E402
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -250,25 +251,6 @@ def check_geo() -> None:
             % (len(report["orphan"]), report["orphan"][:3]))
     for rel, msg in report["invalid"]:
         err(rel, "GeoJSON 解析失败：" + msg[:80])
-
-
-def parse_front_matter(path: Path) -> dict:
-    text = read(path)
-    if not text.startswith("---"):
-        return {}
-    end = text.find("\n---", 3)
-    if end < 0:
-        return {}
-    fields = {}
-    for line in text[4:end].splitlines():
-        m = FM_RE.match(line)
-        if not m:
-            continue
-        value = m.group("value")
-        if len(value) >= 2 and value[0] == '"' and value[-1] == '"':
-            value = value[1:-1].replace('\\"', '"')
-        fields[m.group("key")] = value
-    return fields
 
 
 AUTHORITY_SOURCE_CODES = {"gbif", "col", "bsf"}
@@ -701,6 +683,67 @@ def check_glossary() -> None:
             err(page, "缺少 {% include papers-glossary.html %}（术语表不会进入页面）")
 
 
+def _compact_paper(paper: dict) -> dict:
+    """Mirror build_papers.compact_paper for verifying papers-index.json."""
+    out = {}
+    for k, v in paper.items():
+        if k in ("openalex_url", "doi_url", "abstract_chars"):
+            continue
+        if v == "" or v == [] or v is None:
+            continue
+        if k == "abstract_truncated" and not v:
+            continue
+        out[k] = v
+    return out
+
+
+def _merge_compact_paper(prev: dict, cur: dict) -> dict:
+    """Mirror build_papers.merge_compact_paper for verifying papers-index.json."""
+    merged = dict(prev)
+    for k, v in cur.items():
+        if k not in merged:
+            merged[k] = v
+        elif k == "cited_by" and isinstance(v, (int, float)) and isinstance(merged[k], (int, float)):
+            if v > merged[k]:
+                merged[k] = v
+        elif k == "abstract" and isinstance(v, str) and isinstance(merged[k], str):
+            if len(v) > len(merged[k]):
+                merged[k] = v
+        elif k == "pages" and isinstance(v, str) and isinstance(merged[k], str):
+            if len(v) > len(merged[k]):
+                merged[k] = v
+    return merged
+
+
+def _compact_papers_public(document: dict) -> dict:
+    """Mirror build_papers.compact_public_document for verifying papers-index.json."""
+    papers: dict = {}
+    genera: dict = {}
+    for gid, entry in (document.get("genera") or {}).items():
+        ids = []
+        for paper in entry.get("papers") or []:
+            pid = str(paper.get("id") or paper.get("doi") or paper.get("title") or "")
+            if not pid:
+                continue
+            slim = _compact_paper(paper)
+            if pid in papers:
+                papers[pid] = _merge_compact_paper(papers[pid], slim)
+            else:
+                papers[pid] = slim
+            ids.append(pid)
+        genera[gid] = {
+            "latin": entry.get("latin", ""),
+            "zh": entry.get("zh", ""),
+            "fetched_at": entry.get("fetched_at", ""),
+            "papers": ids,
+        }
+    return {
+        "meta": document.get("meta") or {},
+        "papers": papers,
+        "genera": genera,
+    }
+
+
 def check_papers(base_url: str) -> None:
     """文献检索器：三语页面、sitemap、缓存文件与摘要字段。"""
     sitemap = read(SITEMAP).splitlines() if SITEMAP.is_file() else []
@@ -749,9 +792,9 @@ def check_papers(base_url: str) -> None:
         except json.JSONDecodeError as exc:
             err(PAPERS_PUBLIC.relative_to(ROOT).as_posix(), "JSON 不可解析：%s" % exc)
         else:
-            if public != document:
+            if public != _compact_papers_public(document):
                 err(PAPERS_PUBLIC.relative_to(ROOT).as_posix(),
-                    "与 _data/papers/ 分片合并结果不一致（运行 build_papers.py --write）")
+                    "与 _data/papers/ 分片精简去重结果不一致（运行 build_papers.py --write）")
 
     expected_genera = {
         str(e.get("h"))

@@ -978,7 +978,7 @@ def build(entries: list, fetcher: Fetcher, bhl: bool, bhl_key: str, limit: int, 
 
 
 def dumps(document: dict) -> str:
-    return json.dumps(document, ensure_ascii=False, indent=2) + "\n"
+    return json.dumps(document, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
 def strip_generated(document: dict) -> dict:

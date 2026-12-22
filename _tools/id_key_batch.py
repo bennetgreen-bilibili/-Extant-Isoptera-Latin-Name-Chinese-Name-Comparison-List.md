@@ -25,8 +25,10 @@ import io
 import json
 import re
 import sys
-from collections import Counter
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from repo_io import load_json  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 ID_KEY_DIR = ROOT / "_data" / "id_key"
@@ -38,10 +40,6 @@ TMP_DIR = ROOT / "_tmp"
 
 NUM_RANGE_RE = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*(?:[-–—~]|\.\.)\s*(\d+(?:\.\d+)?)\s*$")
 SINGLE_NUM_RE = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*$")
-
-
-def load_json(path: Path) -> dict | list:
-    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def load_taxonomy() -> tuple[dict, dict, dict, list[dict]]:

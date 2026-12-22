@@ -33,6 +33,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from repo_io import load_json, parse_front_matter  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 ID_KEY_DIR = ROOT / "_data" / "id_key"
 OUT_CORE = ROOT / "data" / "id-core.json"
@@ -101,33 +104,6 @@ PROVINCE_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 ]
 
 NUM_RE = re.compile(r"\d+(?:\.\d+)?")
-
-
-def load_json(path: Path) -> dict | list:
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def parse_front_matter(path: Path) -> dict[str, str]:
-    text = path.read_text(encoding="utf-8")
-    if not text.startswith("---"):
-        return {}
-    end = text.find("\n---", 3)
-    if end == -1:
-        return {}
-    block = text[3:end]
-    out: dict[str, str] = {}
-    for line in block.splitlines():
-        if ":" not in line:
-            continue
-        k, v = line.split(":", 1)
-        k = k.strip()
-        v = v.strip()
-        if len(v) >= 2 and v[0] == '"' and v[-1] == '"':
-            v = v[1:-1].replace('\\"', '"')
-        elif len(v) >= 2 and v[0] == "'" and v[-1] == "'":
-            v = v[1:-1]
-        out[k] = v
-    return out
 
 
 def extract_geo(text: str) -> tuple[list[str], list[str]]:

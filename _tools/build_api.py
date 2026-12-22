@@ -41,6 +41,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "_tools"))
 from build_dwca import parse_synonym  # noqa: E402
 from build_distribution_es import translate_distribution  # noqa: E402
+from repo_io import load_json as read_json  # noqa: E402
 
 API_VERSION = "1"
 SITE = "https://termite-extant-isoptera.org"
@@ -77,11 +78,6 @@ def strip_subgenus(name: str) -> str:
     """去掉属名后的亚属括号，便于用「Coptotermes changtaiensis」查到带亚属的异名。"""
     stripped = PAREN_RE.sub(" ", name or "")
     return SPACE_RE.sub(" ", stripped).strip()
-
-
-def read_json(path: Path):
-    with path.open("r", encoding="utf-8") as fh:
-        return json.load(fh)
 
 
 TRAITS_DIR = ROOT / "_data" / "morphology_traits"

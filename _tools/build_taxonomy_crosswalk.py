@@ -26,6 +26,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from repo_io import load_json  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 NAME_ISSUES_PATH = ROOT / "_data" / "name_issues.json"
 SOURCE_INDEX_PATH = ROOT / ".sources" / "index.json"
@@ -187,11 +190,6 @@ HIGHER_RANKS = [
         ),
     },
 ]
-
-
-def load_json(path: Path):
-    with path.open("r", encoding="utf-8") as fh:
-        return json.load(fh)
 
 
 def dump_json(path: Path, data):

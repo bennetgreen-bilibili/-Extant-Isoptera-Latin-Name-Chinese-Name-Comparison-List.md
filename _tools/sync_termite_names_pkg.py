@@ -23,6 +23,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from repo_io import load_json as _load_json  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "api" / "v1" / "names.json"
 META_SOURCE = ROOT / "dataset" / "metadata.json"
@@ -30,10 +33,6 @@ PKG = ROOT / "packages" / "termite-names"
 DATA_DIR = PKG / "src" / "termite_names" / "data"
 TARGET = DATA_DIR / "names.json"
 META_TARGET = DATA_DIR / "_meta.json"
-
-
-def _load_json(path: Path) -> dict:
-    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def _dump(obj: dict) -> str:

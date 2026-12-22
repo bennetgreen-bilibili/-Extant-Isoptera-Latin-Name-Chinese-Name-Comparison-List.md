@@ -45,6 +45,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "_tools"))
 import shard_io  # noqa: E402
+from repo_io import load_json  # noqa: E402
 
 MANIFEST_PATH = ROOT / "_unpublished" / "文库" / "manifest.json"
 SOURCE_INDEX_PATH = ROOT / ".sources" / "index.json"
@@ -132,13 +133,6 @@ WORD_RE = re.compile(r"[A-Za-z][A-Za-z\-]*")
 ABSTRACT_LOCATOR_RE = re.compile(r"摘要|abstract", re.IGNORECASE)
 
 
-def load_json(path: Path, default=None):
-    if not path.is_file():
-        return default
-    with path.open("r", encoding="utf-8") as fh:
-        return json.load(fh)
-
-
 def dump_json(path: Path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="\n") as fh:
@@ -169,10 +163,6 @@ def latin_key(value: str) -> str:
 
 def norm_path(value: str) -> str:
     return (value or "").replace("\\", "/")
-
-
-def fold_text(value: str) -> str:
-    return value.casefold()
 
 
 class Trie:

@@ -28,7 +28,6 @@ _data/list_index_blocks.json 三语索引页原样保留的说明块（H1 / 导�
 from __future__ import annotations
 
 import argparse
-import io
 import json
 import re
 import sys

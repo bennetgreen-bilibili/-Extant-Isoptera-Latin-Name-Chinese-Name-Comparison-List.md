@@ -17,19 +17,16 @@ Usage:
   python _tools/check_translations.py --ci --files fauna_genera,morphology_genera
   python _tools/check_translations.py --langs es
 """
-from __future__ import print_function
-
 import argparse
-import io
-import json
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import shard_io  # noqa: E402
+from repo_io import load_json  # noqa: E402
 
-from translations_split import DATA, ROOT, count_chars, extract  # noqa: E402
+from translations_split import DATA, count_chars, extract  # noqa: E402
 from translations_merge import (  # noqa: E402
     CJK_RE,
     LABELS,
@@ -39,11 +36,6 @@ from translations_merge import (  # noqa: E402
 )
 
 MAX_PRINTED = 12
-
-
-def load_json(path):
-    with io.open(path, encoding="utf-8") as fh:
-        return json.load(fh)
 
 
 def load_source(name):

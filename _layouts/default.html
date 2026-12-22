@@ -266,7 +266,48 @@
 <script src="{{ site.base_url }}/assets/search-widget.js?v={{ AV['search-widget.js'] | default: AV_FALLBACK }}" defer data-bundle="{{ site.base_url }}/pagefind/" data-base="{{ site.base_url }}" data-search-page="{{ site.base_url }}{{ LANGP }}/search/" data-text-empty="{{ T.search_overlay_empty }}" data-text-loading="{{ T.search_overlay_loading }}" data-text-all="{{ T.search_overlay_all }}" data-text-close="{{ T.search_overlay_close }}" data-text-shortcut="{{ T.search_shortcut }}"></script>
 {% include ai-chat.html %}
 {% if site.data.ai_chat.enabled %}
-<script src="{{ site.base_url }}/assets/ai-byok.js?v={{ AV['ai-byok.js'] | default: AV_FALLBACK }}" defer data-base="{{ site.base_url }}" data-bundle="{{ site.base_url }}/pagefind/" data-lang="{{ page.lang | default: 'zh-CN' }}" data-loading="{{ T.ai_chat_loading | escape }}" data-error="{{ T.ai_chat_error | escape }}"></script>
+<script id="ai-byok-loader" data-src="{{ site.base_url }}/assets/ai-byok.js?v={{ AV['ai-byok.js'] | default: AV_FALLBACK }}" data-base="{{ site.base_url }}" data-bundle="{{ site.base_url }}/pagefind/" data-lang="{{ page.lang | default: 'zh-CN' }}" data-loading="{{ T.ai_chat_loading | escape }}" data-error="{{ T.ai_chat_error | escape }}">
+(function () {
+  var el = document.getElementById('ai-byok-loader');
+  if (!el) return;
+  var loaded = false, loading = false, pending = null;
+  function onTrigger(e) {
+    if (loaded) return;
+    var hit = e.target && e.target.closest ? e.target.closest('[data-ai-chat-open]') : null;
+    if (!hit) return;
+    e.preventDefault();
+    if (pending && pending !== hit) pending.removeAttribute('aria-busy');
+    pending = hit;
+    if (loading) return;
+    loading = true;
+    hit.setAttribute('aria-busy', 'true');
+    var s = document.createElement('script');
+    s.src = el.getAttribute('data-src');
+    ['data-base', 'data-bundle', 'data-lang', 'data-loading', 'data-error'].forEach(function (k) {
+      s.setAttribute(k, el.getAttribute(k) || '');
+    });
+    s.onload = function () {
+      loaded = true;
+      loading = false;
+      document.removeEventListener('click', onTrigger, true);
+      var btn = pending;
+      pending = null;
+      if (btn) {
+        btn.removeAttribute('aria-busy');
+        btn.click();
+      }
+    };
+    s.onerror = function () {
+      loading = false;
+      if (pending) pending.removeAttribute('aria-busy');
+      pending = null;
+      if (s.parentNode) s.parentNode.removeChild(s);
+    };
+    document.body.appendChild(s);
+  }
+  document.addEventListener('click', onTrigger, true);
+})();
+</script>
 {% endif %}
 
 {% if page.pagefind %}

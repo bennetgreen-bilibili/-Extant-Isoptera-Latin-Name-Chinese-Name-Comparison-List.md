@@ -14,10 +14,12 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import json
 import sys
 from collections import Counter
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from repo_io import load_json  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 ID_KEY_DIR = ROOT / "_data" / "id_key"
@@ -31,10 +33,6 @@ MULTI_ALLOWED_TRAITS = {
     # 肠瓣内垫常分两段（近端鳞状、远端网纹），同一标本可同时命中两态。
     "sp_w_ev_cushions",
 }
-
-
-def load_json(p: Path):
-    return json.loads(p.read_text(encoding="utf-8"))
 
 
 def main() -> int:
