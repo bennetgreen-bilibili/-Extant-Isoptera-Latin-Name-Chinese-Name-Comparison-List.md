@@ -2,7 +2,7 @@
   "_comment": "由 _tools/stamp_assets.py 生成，请勿手改；内容指纹随 assets/*.css|js 变化。",
   "assets": {
     "ai-byok.js": "4ba70ffac8",
-    "custom.css": "818e4c37a8",
+    "custom.css": "d392677988",
     "gallery.css": "6f608219f6",
     "gallery.js": "31d57e8234",
     "identify.css": "2e75f773aa",
@@ -12,7 +12,7 @@
     "morphology-coverage.js": "02c923e3fa",
     "name-issues.js": "8187d414c4",
     "papers.css": "5bf7e0cbb2",
-    "papers.js": "655afe1b34",
+    "papers.js": "626ab02324",
     "photo-search.js": "d697e69c68",
     "phylogeny.css": "757dbd5f87",
     "phylogeny.js": "69482663fe",
