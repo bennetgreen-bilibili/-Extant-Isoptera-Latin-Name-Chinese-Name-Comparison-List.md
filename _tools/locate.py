@@ -15,10 +15,17 @@ Usage:
   python _tools/locate.py i18n <kw>             # matching _data/i18n.yml keys (zh/en/es, max 25)
   python _tools/locate.py fm <slug_or_path>     # YAML front matter only from _species/*.md
   python _tools/locate.py json <rel> [dot_path] # JSON summary or compact slice (max 4000 chars)
+  python _tools/locate.py outline <rel>         # function/class/heading line numbers
+  python _tools/locate.py find <rel> <kw>       # matching line numbers + clipped line (max 25)
+  python _tools/locate.py src <id|kw>           # .sources/records lookup (max 15, compact)
+  python _tools/locate.py bundle <slug>         # species metadata + existing shard paths
+  python _tools/locate.py check [target]        # quiet check runner (site|liquid|lang|index|sources|all)
 """
 from __future__ import annotations
 
 import json
+import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -520,6 +527,204 @@ def cmd_json(rel: str, dot_path: str | None = None, max_chars: int = 4000) -> in
     return 0
 
 
+def _safe_repo_path(rel: str) -> Path | None:
+    path = (ROOT / rel).resolve()
+    try:
+        path.relative_to(ROOT)
+    except ValueError:
+        print(f"path outside repo: {rel}")
+        return None
+    if not path.is_file():
+        print(f"missing file: {rel}")
+        return None
+    return path
+
+
+def cmd_outline(rel: str, limit: int = 80) -> int:
+    path = _safe_repo_path(rel)
+    if not path:
+        return 1
+    lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
+    ext = path.suffix.lower()
+    hits: list[str] = []
+    if ext == ".py":
+        pat = re.compile(r"^(\s*)(def|class)\s+([A-Za-z_][A-Za-z0-9_]*)\s*[\(:]")
+        for i, line in enumerate(lines, 1):
+            m = pat.match(line)
+            if m and len(m.group(1)) <= 4:
+                hits.append(f"{i}:{m.group(1)}{m.group(2)} {m.group(3)}")
+    elif ext in (".js", ".mjs", ".ts"):
+        pat = re.compile(
+            r"^\s*(?:export\s+)?(?:async\s+)?(?:function\s+([A-Za-z_$][\w$]*)|class\s+([A-Za-z_$][\w$]*)|(?:const|let|var)\s+([A-Za-z_$][\w$]*)\s*=\s*(?:async\s*)?(?:function|\([^)]*\)\s*=>))"
+        )
+        for i, line in enumerate(lines, 1):
+            m = pat.match(line)
+            if m:
+                name = m.group(1) or m.group(2) or m.group(3)
+                hits.append(f"{i}:{name}")
+    elif ext == ".css":
+        for i, line in enumerate(lines, 1):
+            s = line.strip()
+            if s.endswith("{") and not s.startswith("@keyframes") and len(s) <= 80:
+                hits.append(f"{i}:{s[:-1].strip()}")
+    elif ext == ".md":
+        for i, line in enumerate(lines, 1):
+            if line.startswith("#"):
+                hits.append(f"{i}:{line.strip()[:80]}")
+    else:
+        pat = re.compile(r"<(section|header|main|footer|nav|article|script)\b[^>]*>|{%\s*if\b")
+        for i, line in enumerate(lines, 1):
+            if pat.search(line):
+                hits.append(f"{i}:{line.strip()[:80]}")
+    if not hits:
+        print(f"no outline symbols in {rel} ({len(lines)} lines)")
+        return 0
+    for h in hits[:limit]:
+        print(h)
+    if len(hits) > limit:
+        print(f"... +{len(hits) - limit} more")
+    print(f"total_lines={len(lines)}")
+    return 0
+
+
+def cmd_find(rel: str, kw: str, limit: int = 25) -> int:
+    path = _safe_repo_path(rel)
+    if not path:
+        return 1
+    needle = kw.lower()
+    hits: list[str] = []
+    for i, line in enumerate(path.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+        if needle in line.lower():
+            hits.append(f"{i}:{line.strip()[:140]}")
+    if not hits:
+        print(f"no match in {rel} for '{kw}'")
+        return 1
+    for h in hits[:limit]:
+        print(h)
+    if len(hits) > limit:
+        print(f"... +{len(hits) - limit} more (narrow keyword)")
+    return 0
+
+
+def _parse_src_header(path: Path) -> tuple[str, str, str, int]:
+    head = path.read_text(encoding="utf-8", errors="replace")[:4000]
+    sid = path.stem
+    title = stype = ""
+    used_n = 0
+    m = re.search(r"^id:\s*(\S+)", head, re.M)
+    if m:
+        sid = m.group(1)
+    m = re.search(r'^title:\s*"?([^"\n]+)"?', head, re.M)
+    if m:
+        title = m.group(1).strip()[:90]
+    m = re.search(r"^source_type:\s*(\S+)", head, re.M)
+    if m:
+        stype = m.group(1)
+    m = re.search(r"^used_in:\s*\[([^\n]*)", head, re.M)
+    if m:
+        used_n = m.group(1).count('"') // 2
+    return sid, stype, title, used_n
+
+
+def cmd_src(kw: str, limit: int = 15) -> int:
+    rec_dir = ROOT / ".sources" / "records"
+    if not rec_dir.is_dir():
+        print("missing .sources/records")
+        return 1
+    q = kw.strip()
+    if re.fullmatch(r"S\d{4}", q, re.I):
+        p = rec_dir / f"{q.upper()}.md"
+        if not p.is_file():
+            print(f"not found: {q.upper()}")
+            return 1
+        sid, stype, title, used_n = _parse_src_header(p)
+        print(f"{sid} | {stype} | {title} | used_in={used_n} | .sources/records/{p.name}")
+        return 0
+    needle = q.lower()
+    hits: list[str] = []
+    for p in sorted(rec_dir.glob("S*.md")):
+        head = p.read_text(encoding="utf-8", errors="replace")[:1500]
+        if needle in head.lower() or needle in p.name.lower():
+            sid, stype, title, used_n = _parse_src_header(p)
+            hits.append(f"{sid} | {stype} | {title} | used_in={used_n}")
+            if len(hits) >= limit:
+                break
+    if not hits:
+        print(f"no .sources match for '{kw}'")
+        return 1
+    for h in hits:
+        print(h)
+    if len(hits) == limit:
+        print("... capped at 15 (narrow keyword)")
+    return 0
+
+
+def cmd_bundle(spec: str) -> int:
+    norm = spec.strip().replace("\\", "/").removeprefix("_species/").removesuffix(".md")
+    sp = ROOT / "_species" / f"{norm}.md"
+    if not sp.is_file():
+        print(f"missing _species/{norm}.md")
+        return 1
+    lines = sp.read_text(encoding="utf-8").splitlines()
+    keep = ("latin", "zh", "genus_id", "family_id", "subfamily_id", "rank", "type", "authority")
+    meta: list[str] = []
+    if lines and lines[0].strip() == "---":
+        for line in lines[1:]:
+            if line.strip() == "---":
+                break
+            for k in keep:
+                if line.startswith(f"{k}:"):
+                    meta.append(line.strip())
+                    break
+    genus = norm.split("-", 1)[0]
+    print(f"species=_species/{norm}.md")
+    if meta:
+        print("fm: " + " | ".join(meta))
+    found: list[str] = []
+    for d in sorted(p for p in (ROOT / "_data").iterdir() if p.is_dir()):
+        for rel in (
+            f"{norm}.json",
+            f"species/{norm}.json",
+            f"{genus}/{norm}.json",
+            f"{genus}.json",
+            f"genus/{genus}.json",
+        ):
+            cand = d / rel
+            if cand.is_file():
+                found.append(f"_data/{d.name}/{rel}")
+    if found:
+        print("shards: " + " ".join(found))
+    return 0
+
+
+def cmd_check(target: str) -> int:
+    checks: dict[str, list[str]] = {
+        "index": [sys.executable, "_tools/build_ai_index.py", "--check"],
+        "site": [sys.executable, "_tools/check_site.py", "--ci"],
+        "liquid": [sys.executable, "_tools/check_liquid.py"],
+        "lang": [sys.executable, "_tools/check_lang_pages.py", "--ci"],
+        "sources": [sys.executable, "_tools/sources.py", "check", "--strict"],
+    }
+    names = list(checks) if target in ("", "all") else [target]
+    rc = 0
+    for name in names:
+        cmd = checks.get(name)
+        if not cmd:
+            print(f"unknown check '{name}' (choices: {', '.join(checks)}, all)")
+            return 2
+        proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if proc.returncode == 0:
+            print(f"OK {name}")
+        else:
+            rc = proc.returncode
+            print(f"FAIL {name} (exit {proc.returncode})")
+            out = (proc.stdout + "\n" + proc.stderr).splitlines()
+            errs = [ln for ln in out if ln.strip() and not ln.startswith("::warning") and "[W001]" not in ln]
+            for ln in errs[:30]:
+                print("  " + ln)
+    return rc
+
+
 def main(argv: list[str]) -> int:
     if not argv:
         return cmd_list()
@@ -542,6 +747,16 @@ def main(argv: list[str]) -> int:
     if cmd == "json" and len(argv) >= 2:
         dot = argv[2] if len(argv) >= 3 else None
         return cmd_json(argv[1], dot)
+    if cmd == "outline" and len(argv) >= 2:
+        return cmd_outline(argv[1])
+    if cmd == "find" and len(argv) >= 3:
+        return cmd_find(argv[1], " ".join(argv[2:]))
+    if cmd == "src" and arg:
+        return cmd_src(arg)
+    if cmd == "bundle" and arg:
+        return cmd_bundle(arg)
+    if cmd == "check":
+        return cmd_check(arg)
     return cmd_list()
 
 
