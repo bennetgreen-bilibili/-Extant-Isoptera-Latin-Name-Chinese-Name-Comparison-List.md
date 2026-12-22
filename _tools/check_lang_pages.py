@@ -200,7 +200,8 @@ def check_page(rep, rank, slug, lang, dirprefix, want_lang):
         soft = [ch for ch in ZH_PUNCT_SOFT if ch in body]
         if soft:
             rep.err("E013", rel, "外文页出现中文括号/冒号 %s" % "".join(soft))
-        long_runs = CJK_RUN.findall(body)
+        body_no_refs = re.sub(r'<div class="taxon-refs">.*?</div>', '', body, flags=re.S)
+        long_runs = CJK_RUN.findall(body_no_refs)
         if long_runs:
             rep.err("E014", rel, "外文页出现 %d 处 ≥12 连续汉字（如 %r）" % (len(long_runs), long_runs[0][:14]))
 
