@@ -1,0 +1,38 @@
+{
+  "video_id": "ISO-TEST-001",
+  "language": "zh",
+  "audio_path": "audio/ISO-TEST-001.mp3",
+  "subtitle_path": "audio/ISO-TEST-001.srt",
+  "taxon": {
+    "scientific_name": "Exampletermes exemplaris",
+    "author_year": "Author, 1900",
+    "common_name": "示例白蚁",
+    "family": "Termitidae",
+    "genus": "Exampletermes"
+  },
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "category": "morphology",
+      "statement_short": "示例核心形态特征，不超过22字",
+      "source_ids": ["S0001"]
+    },
+    {
+      "fact_id": "F2",
+      "category": "distribution",
+      "statement_short": "示例分布或鉴别特征，不超过22字",
+      "source_ids": ["S0002"]
+    }
+  ],
+  "metrics": {
+    "soldier_head_length_mm": "1.50–1.80 mm",
+    "scale_bar_mm": 1.65,
+    "source_ids": ["S0001"]
+  },
+  "visual_asset": {
+    "mode": "info_card",
+    "file_path": "",
+    "license_label": "CC BY 4.0",
+    "credit_text": "Photo: Author Name"
+  }
+}

@@ -804,9 +804,16 @@ def main():
     if shard_io.exists("etymology"):
         etym_genera = shard_io.load("etymology").get("genera") or {}
 
+    def _row_sort_key(r):
+        parts = r["latin"].casefold().split()
+        genus_tok = parts[0] if parts else ""
+        species_tok = parts[1] if len(parts) > 1 else ""
+        if r["rank"] == "subspecies" and len(parts) >= 3:
+            return (genus_tok, species_tok, 1, " ".join(parts[2:]), r["slug"])
+        return (genus_tok, species_tok, 0, "", r["slug"])
+
     for gen in genera.values():
-        gen["rows"].sort(key=lambda r: (0 if r["rank"] != "subspecies" else 1,
-                                        r["latin"].casefold(), r["slug"]))
+        gen["rows"].sort(key=_row_sort_key)
     for fam in families.values():
         fam["subfamilies"].sort()
         fam["genera"] = sorted(fam["genera"])

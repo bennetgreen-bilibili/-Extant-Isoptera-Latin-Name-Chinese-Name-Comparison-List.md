@@ -2,7 +2,11 @@
   "_comment": "由 _tools/stamp_assets.py 生成，请勿手改；内容指纹随 assets/*.css|js 变化。",
   "assets": {
     "ai-byok.js": "4ba70ffac8",
+<<<<<<< Updated upstream
     "custom.css": "d392677988",
+=======
+    "custom.css": "fa482bef4a",
+>>>>>>> Stashed changes
     "gallery.css": "6f608219f6",
     "gallery.js": "31d57e8234",
     "identify.css": "2e75f773aa",

@@ -716,12 +716,19 @@ body.ai-byok-open{overflow:hidden}
 .taxon-literature-switch button:hover{color:var(--accent-strong)}
 .taxon-literature-switch button[aria-pressed="true"]{background:var(--card);color:var(--accent-strong);font-weight:600;box-shadow:var(--shadow-sm)}
 .taxon-literature-switch button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
-.taxon-literature h3{font-size:1.05em;margin:1.25em 0 .35em;color:var(--ink)}
-.taxon-literature p{margin:.4em 0 .85em;line-height:1.8;text-align:left}
+.taxon-literature h3{font-size:1.12em;font-weight:700;line-height:1.4;margin:1.7em 0 .5em;padding:.12em 0 .32em .62em;border-left:3px solid var(--accent);border-bottom:1px solid var(--line-soft);color:var(--accent-strong);letter-spacing:.01em}
+.taxon-literature h3.taxon-literature-refs-head{font-size:1.06em;font-weight:700;color:var(--ink);margin:2.1em 0 .55em;padding:.95em 0 .32em 0;border-left:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line-soft)}
+.taxon-literature p{margin:.45em 0 .9em;line-height:1.82;text-align:left}
+.taxon-lit-cites{white-space:nowrap;margin-left:.18em}
+.taxon-lit-cite{display:inline;font-size:.76em;font-weight:600;line-height:0;vertical-align:super;color:var(--accent-strong);text-decoration:none;padding:0 .12em;border-radius:3px}
+.taxon-lit-cite:hover{background:var(--accent-soft);text-decoration:underline}
 .taxon-literature .taxon-literature-lead{color:var(--muted);font-size:.9em;line-height:1.7;margin:.1em 0 .9em}
 .taxon-literature .taxon-literature-meta{color:var(--muted);font-size:.82em;margin:.9em 0 0;text-align:left}
-.taxon-literature-refs{font-size:.88em;line-height:1.7;color:var(--muted);padding-left:1.3em;margin:.5em 0 0}
-.taxon-literature-refs li{margin:.35em 0;word-break:break-word}
+.taxon-literature-refs{font-size:.88em;line-height:1.7;color:var(--muted);list-style:none;padding-left:0;margin:.55em 0 0}
+.taxon-literature-refs.taxon-literature-originals{list-style:disc;padding-left:1.3em}
+.taxon-literature-refs li{margin:.4em 0;padding:2px 6px;border-radius:4px;word-break:break-word;scroll-margin-top:5rem;transition:background-color .2s ease}
+.taxon-literature-refs li:target{background:var(--accent-softer);color:var(--ink);box-shadow:inset 3px 0 0 var(--accent)}
+.taxon-literature-refs .ref-num{display:inline-block;min-width:2.1em;font-weight:700;color:var(--accent-strong);font-variant-numeric:tabular-nums;margin-right:.2em}
 .taxon-literature-refs a{color:var(--accent-strong);text-decoration:none}
 .taxon-literature-refs a:hover{text-decoration:underline}
 @media (max-width:600px){.taxon-literature p{text-align:left}}

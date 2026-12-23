@@ -15,28 +15,27 @@
   {%- endif %}
   {%- for para in sec.paragraphs %}
   {%- if LL == 'en' %}
-  {%- if para.text_en %}
-  <p>{{ para.text_en }}{% for sid in para.src %} <!-- src:{{ sid }} -->{% endfor %}</p>
-  {%- endif %}
+  {%- assign p_text = para.text_en %}
   {%- elsif LL == 'es' %}
-  {%- if para.text_es %}
-  <p>{{ para.text_es }}{% for sid in para.src %} <!-- src:{{ sid }} -->{% endfor %}</p>
-  {%- endif %}
+  {%- assign p_text = para.text_es %}
   {%- else %}
-  <p>{{ para.text }}{% for sid in para.src %} <!-- src:{{ sid }} -->{% endfor %}</p>
+  {%- assign p_text = para.text %}
+  {%- endif %}
+  {%- if p_text %}
+  <p>{{ p_text }}{% if para.src and para.src.size > 0 and lit.references and lit.references.size > 0 %}<span class="taxon-lit-cites">{% for sid in para.src %}{% assign ref_num = '' %}{% assign ref_tip = '' %}{% for ref in lit.references %}{% if ref.id == sid %}{% assign ref_num = forloop.index %}{% assign ref_tip = ref.citation %}{% break %}{% endif %}{% endfor %}{% if ref_num != '' %}<a class="taxon-lit-cite" href="#ref-{{ sid }}" title="{{ ref_tip | escape }}">[{{ ref_num }}]</a>{% endif %}{% endfor %}</span>{% endif %}{% for sid in para.src %} <!-- src:{{ sid }} -->{% endfor %}</p>
   {%- endif %}
   {%- endfor %}
   {%- endfor %}
   {%- if lit.references and lit.references.size > 0 %}
-  <h3>{% if LL == 'en' %}References{% elsif LL == 'es' %}Referencias{% else %}参考文献{% endif %}</h3>
-  <ul class="taxon-literature-refs">
+  <h3 class="taxon-literature-refs-head">{% if LL == 'en' %}References{% elsif LL == 'es' %}Referencias{% else %}参考文献{% endif %}</h3>
+  <ol class="taxon-literature-refs">
     {%- for ref in lit.references %}
-    <li id="ref-{{ ref.id }}">{% if ref.url %}<a href="{{ ref.url }}">{{ ref.citation }}</a>{% elsif ref.doi %}<a href="https://doi.org/{{ ref.doi }}">{{ ref.citation }}</a>{% else %}{{ ref.citation }}{% endif %}</li>
+    <li id="ref-{{ ref.id }}"><span class="ref-num">[{{ forloop.index }}]</span> {% if ref.url %}<a href="{{ ref.url }}">{{ ref.citation }}</a>{% elsif ref.doi %}<a href="https://doi.org/{{ ref.doi }}">{{ ref.citation }}</a>{% else %}{{ ref.citation }}{% endif %}</li>
     {%- endfor %}
-  </ul>
+  </ol>
   {%- endif %}
   {%- if lit.originals and lit.originals.size > 0 %}
-  <h3>{% if LL == 'en' %}Original sources (as cited in the Chinese textbook, not verified directly){% elsif LL == 'es' %}Fuentes originales (citadas en el manual chino, no verificadas directamente){% else %}原始文献（转引自《白蚁学》，未直接核验）{% endif %}</h3>
+  <h3 class="taxon-literature-refs-head">{% if LL == 'en' %}Original sources (as cited in the Chinese textbook, not verified directly){% elsif LL == 'es' %}Fuentes originales (citadas en el manual chino, no verificadas directamente){% else %}原始文献（转引自《白蚁学》，未直接核验）{% endif %}</h3>
   <ul class="taxon-literature-refs taxon-literature-originals">
     {%- for item in lit.originals %}
     <li>{{ item }}</li>
