@@ -70,9 +70,9 @@ description: >-
   三语（中文/English/Español）
   现存等翅下目（白蚁）现生类群对照名录：13 科、18 亚科、326 属、3021 种、68 亚种。
   提供名录检索、各阶元物种数统计，并按类群拆分的结构化数据（JSON-LD）。
-description_zh: "白蚁名录：收录现生白蚁 13 科、18 亚科、326 属、3021 种、68 亚种，可按拉丁学名、中文正名、异名、拼音与分布检索；含科、亚科、属、种四级页面，形态检索表、词源、模式产地与分布地图，文献可导出 GB/T 7714、BibTeX，另有 JSON 数据集与中英西三语界面。"
-description_en: "Termite Checklist: 3,021 extant termite species and 68 subspecies in 13 families — Latin and Chinese names, distribution, identification keys and open data."
-description_es: "Lista de termitas: 3.021 especies y 68 subespecies actuales de isópteros en 13 familias, con nombres latinos y chinos, distribución, claves y datos abiertos."
+description_zh: "白蚁名录：收录现生白蚁 13 科、18 亚科、326 属、3021 种、68 亚种，可按拉丁学名、异名、拼音与分布检索；含科、亚科、属、种四级页面，形态检索表、词源、模式产地与分布地图，文献可导出 GB/T 7714、BibTeX，另有 JSON 数据集与多语界面。"
+description_en: "Termite Checklist: 3,021 extant termite species and 68 subspecies in 13 families — Latin names, distribution, identification keys and open data."
+description_es: "Lista de termitas: 3.021 especies y 68 subespecies actuales de isópteros en 13 familias, con nombres latinos, distribución, claves y datos abiertos."
 lang: zh-CN
 author: 班奈特格林
 

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Lista de termitas — Isópteros actuales: taxonomía y nombres"
-description: "Lista de termitas: 3.021 especies y 68 subespecies actuales de isópteros en 13 familias — nombres latinos y chinos, mapas, claves y datos abiertos (JSON, DOI)."
+description: "Lista de termitas: 3.021 especies y 68 subespecies actuales de isópteros en 13 familias — nombres latinos, mapas, claves y datos abiertos (JSON, DOI)."
 lang: es
 author: 班奈特格林 (Bennet Green)
 date: 2026-10-17

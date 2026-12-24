@@ -6,6 +6,7 @@ Usage:
     python _tools/translations_split.py --file morphology_genera
     python _tools/translations_split.py --files fauna_families,fauna_genera,fauna_keys,morphology_genera
     python _tools/translations_split.py --file fauna_species --max-chars 3800 --reset
+    python _tools/translations_split.py --files fauna_keys --langs fr --reset   # new language only
 
 Output:
     _tmp/tr/<lang>/<name>-<NNN>.json      (same content for en and es)
@@ -109,10 +110,10 @@ def load_source(name):
         return json.load(fh)
 
 
-def split_file(name, max_chars, reset):
+def split_file(name, max_chars, reset, langs=LANGS):
     src = load_source(name)
 
-    for lang in LANGS:
+    for lang in langs:
         d = os.path.join(TR, lang)
         os.makedirs(d, exist_ok=True)
         for fn in os.listdir(d):
@@ -139,7 +140,7 @@ def split_file(name, max_chars, reset):
     for i, (data, chars) in enumerate(shards):
         fn = "%s-%03d.json" % (name, i)
         manifest["shards"].append({"file": fn, "keys": list(data), "chars": chars})
-        for lang in LANGS:
+        for lang in langs:
             with open(os.path.join(TR, lang, fn), "w", encoding="utf-8") as fh:
                 json.dump(data, fh, indent=1, ensure_ascii=False)
                 fh.write("\n")
@@ -157,7 +158,10 @@ def main():
     ap.add_argument("--files")
     ap.add_argument("--max-chars", type=int, default=4000)
     ap.add_argument("--reset", action="store_true")
+    ap.add_argument("--langs", default=",".join(LANGS),
+                    help="target language dirs under _tmp/tr/ (comma-separated, default en,es)")
     args = ap.parse_args()
+    langs = tuple(x.strip() for x in args.langs.split(",") if x.strip())
     names = []
     if args.file:
         names.append(args.file)
@@ -168,7 +172,7 @@ def main():
     for name in names:
         if not (shard_io.exists(name) or os.path.isfile(os.path.join(DATA, name + ".json"))):
             raise SystemExit("no such data source: %s" % name)
-        split_file(name, args.max_chars, args.reset)
+        split_file(name, args.max_chars, args.reset, langs)
 
 
 if __name__ == "__main__":

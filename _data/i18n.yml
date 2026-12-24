@@ -85,7 +85,7 @@ zh-CN:
   nav_download: 下载
   nav_blog: 博客
   nav_guestbook: 留言
-  hero_sub: 拉丁学名 · 中文正名 · 双语对照 —— 13 科 · 18 亚科 · 326 属 · 3021 种 · 68 亚种
+  hero_sub: 拉丁学名 · 分类检索 · 分布地图 —— 13 科 · 18 亚科 · 326 属 · 3021 种 · 68 亚种
   footer_copy: © 2026 班奈特格林 · 白蚁名录（现生等翅下目）
   footer_note: 注明作者可免费引用 · CC BY 4.0 · 13 科 326 属 3021 种 68 亚种
   footer_doi: 数据集 DOI
@@ -233,7 +233,7 @@ en:
   nav_download: Download
   nav_blog: Blog
   nav_guestbook: Guestbook
-  hero_sub: Latin names · Chinese names · bilingual checklist — 13 families · 18 subfamilies · 326 genera · 3021 species · 68 subspecies
+  hero_sub: Latin names · taxonomy · distribution — 13 families · 18 subfamilies · 326 genera · 3021 species · 68 subspecies
   footer_copy: © 2026 Bennet Green (班奈特格林) · Termite Checklist (extant Isoptera)
   footer_note: Free to cite with attribution · CC BY 4.0 · 13 families, 326 genera, 3021 species, 68 subspecies
   footer_doi: Dataset DOI
@@ -381,7 +381,7 @@ es:
   nav_download: Descargas
   nav_blog: Blog
   nav_guestbook: Libro de visitas
-  hero_sub: Nombres latinos · nombres chinos · lista bilingüe — 13 familias · 18 subfamilias · 326 géneros · 3021 especies · 68 subespecies
+  hero_sub: Nombres latinos · taxonomía · distribución — 13 familias · 18 subfamilias · 326 géneros · 3021 especies · 68 subespecies
   footer_copy: © 2026 Bennet Green (班奈特格林) · Lista de termitas (isópteros actuales)
   footer_note: Uso libre citando al autor · CC BY 4.0 · 13 familias, 326 géneros, 3021 especies, 68 subespecies
   footer_doi: DOI del conjunto de datos
@@ -529,7 +529,7 @@ vi:
   nav_download: Tải xuống
   nav_blog: Blog
   nav_guestbook: Sổ lưu bút
-  hero_sub: Tên Latinh · tên tiếng Trung · danh lục song ngữ — 13 họ · 18 phân họ · 326 chi · 3021 loài · 68 phân loài
+  hero_sub: Tên Latinh · phân loại · phân bố — 13 họ · 18 phân họ · 326 chi · 3021 loài · 68 phân loài
   footer_copy: © 2026 Bennet Green (班奈特格林) · Danh lục Mối (Isoptera hiện sinh)
   footer_note: Tự do trích dẫn khi ghi nguồn tác giả · CC BY 4.0 · 13 họ, 326 chi, 3021 loài, 68 phân loài
   footer_doi: DOI bộ dữ liệu
@@ -677,7 +677,7 @@ fr:
   nav_download: Téléchargement
   nav_blog: Blog
   nav_guestbook: Livre d'or
-  hero_sub: Noms latins · noms chinois · liste bilingue — 13 familles · 18 sous-familles · 326 genres · 3021 espèces · 68 sous-espèces
+  hero_sub: Noms latins · taxonomie · répartition — 13 familles · 18 sous-familles · 326 genres · 3021 espèces · 68 sous-espèces
   footer_copy: © 2026 Bennet Green (班奈特格林) · Inventaire des termites (Isoptera actuels)
   footer_note: Citation libre avec mention de l'auteur · CC BY 4.0 · 13 familles, 326 genres, 3021 espèces, 68 sous-espèces
   footer_doi: DOI du jeu de données
@@ -825,7 +825,7 @@ pt:
   nav_download: Downloads
   nav_blog: Blog
   nav_guestbook: Livro de visitas
-  hero_sub: Nomes latinos · nomes chineses · lista bilíngue — 13 famílias · 18 subfamílias · 326 gêneros · 3021 espécies · 68 subespécies
+  hero_sub: Nomes latinos · taxonomia · distribuição — 13 famílias · 18 subfamílias · 326 gêneros · 3021 espécies · 68 subespécies
   footer_copy: © 2026 Bennet Green (班奈特格林) · Lista de Cupins (Isoptera atuais)
   footer_note: Citação livre com atribuição · CC BY 4.0 · 13 famílias, 326 gêneros, 3021 espécies, 68 subespécies
   footer_doi: DOI do conjunto de dados
@@ -973,7 +973,7 @@ de:
   nav_download: Download
   nav_blog: Blog
   nav_guestbook: Gästebuch
-  hero_sub: Lateinische Namen · chinesische Namen · zweisprachige Checkliste — 13 Familien · 18 Unterfamilien · 326 Gattungen · 3021 Arten · 68 Unterarten
+  hero_sub: Lateinische Namen · Taxonomie · Verbreitung — 13 Familien · 18 Unterfamilien · 326 Gattungen · 3021 Arten · 68 Unterarten
   footer_copy: © 2026 Bennet Green (班奈特格林) · Termiten-Checkliste (rezente Isoptera)
   footer_note: Mit Quellenangabe frei zitierbar · CC BY 4.0 · 13 Familien, 326 Gattungen, 3021 Arten, 68 Unterarten
   footer_doi: Datensatz-DOI
@@ -1121,7 +1121,7 @@ ja:
   nav_download: ダウンロード
   nav_blog: ブログ
   nav_guestbook: 掲示板
-  hero_sub: ラテン学名 · 中国語正名 · 対照目録 — 13科 · 18亜科 · 326属 · 3021種 · 68亜種
+  hero_sub: ラテン学名 · 分類 · 分布 — 13科 · 18亜科 · 326属 · 3021種 · 68亜種
   footer_copy: © 2026 Bennet Green (班奈特格林) · シロアリ目録（現生 Isoptera）
   footer_note: 出典明記で自由に引用可能 · CC BY 4.0 · 13科 326属 3021種 68亜種
   footer_doi: データセット DOI
@@ -1269,7 +1269,7 @@ ar:
   nav_download: تنزيل
   nav_blog: المدونة
   nav_guestbook: سجل الزوار
-  hero_sub: الأسماء اللاتينية · الأسماء الصينية · قائمة ثنائية اللغة — 13 فصيلة · 18 أسرة · 326 جنساً · 3021 نوعاً · 68 نويعاً
+  hero_sub: الأسماء اللاتينية · التصنيف · التوزيع — 13 فصيلة · 18 أسرة · 326 جنساً · 3021 نوعاً · 68 نويعاً
   footer_copy: © 2026 Bennet Green (班奈特格林) · قائمة النمل الأبيض (Isoptera الحية)
   footer_note: حر الاقتباس مع نسب المصدر · CC BY 4.0 · 13 فصيلة، 326 جنساً، 3021 نوعاً، 68 نويعاً
   footer_doi: معرّف DOI لمجموعة البيانات
@@ -1417,7 +1417,7 @@ hi:
   nav_download: डाउनलोड
   nav_blog: ब्लॉग
   nav_guestbook: अतिथि पुस्तिका
-  hero_sub: लैटिन नाम · चीनी नाम · द्विभाषी सूची — 13 कुल · 18 उपकुल · 326 वंश · 3021 प्रजातियाँ · 68 उपप्रजातियाँ
+  hero_sub: लैटिन नाम · वर्गीकरण · वितरण — 13 कुल · 18 उपकुल · 326 वंश · 3021 प्रजातियाँ · 68 उपप्रजातियाँ
   footer_copy: © 2026 Bennet Green (班奈特格林) · दीमक सूची (विद्यमान Isoptera)
   footer_note: स्रोत उल्लेख के साथ निःशुल्क उद्धृत करें · CC BY 4.0 · 13 कुल, 326 वंश, 3021 प्रजातियाँ, 68 उपप्रजातियाँ
   footer_doi: डेटासेट DOI

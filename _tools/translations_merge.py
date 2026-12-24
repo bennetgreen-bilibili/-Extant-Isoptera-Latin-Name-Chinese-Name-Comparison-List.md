@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.join(ROOT, "_tools"))
 
 import shard_io  # noqa: E402
 TR = os.path.join(ROOT, "_tmp", "tr")
-LANGS = ("en", "es")
+LANGS = ("en", "es", "fr")
 ORDER = ["meta", "morphology_genera", "morphology_species", "fauna_families",
          "fauna_genera", "fauna_species", "fauna_keys"]
 NAMES = [n for n in ORDER if n != "meta"]
@@ -55,6 +55,8 @@ LABELS = {
            "兵蚁": "Soldier", "工蚁": "Worker", "若虫": "Nymph"},
     "es": {"鉴别要点": "Caracteres diagnósticos", "有翅成虫": "Alado",
            "兵蚁": "Soldado", "工蚁": "Obrero", "若虫": "Ninfa"},
+    "fr": {"鉴别要点": "Caractères diagnostiques", "有翅成虫": "Imago ailé",
+           "兵蚁": "Soldat", "工蚁": "Ouvrier", "若虫": "Nymphe"},
 }
 
 # Number words so that "第 3 缘齿" -> "third marginal tooth" and "2 倍" -> "twice"
@@ -88,6 +90,19 @@ _NUM_WORDS = {
         20: ["veinte", "vigésimo"], 21: ["veintiuno", "vigésimo primero"],
         22: ["veintidós", "vigésimo segundo"], 23: ["veintitrés", "vigésimo tercero"],
         24: ["veinticuatro", "vigésimo cuarto"], 25: ["veinticinco", "vigésimo quinto"],
+    },
+    # forms are diacritic-free: _has_word() compares against fold(dst)
+    "fr": {
+        1: ["un", "une", "premier", "premiere", "seul", "seule"],
+        2: ["deux", "deuxieme", "second", "seconde", "double", "moitie"],
+        3: ["trois", "troisieme", "tiers", "triple"], 4: ["quatre", "quatrieme", "quart"],
+        5: ["cinq", "cinquieme"], 6: ["six", "sixieme"], 7: ["sept", "septieme"],
+        8: ["huit", "huitieme"], 9: ["neuf", "neuvieme"], 10: ["dix", "dixieme"],
+        11: ["onze", "onzieme"], 12: ["douze", "douzieme"], 13: ["treize", "treizieme"],
+        14: ["quatorze", "quatorzieme"], 15: ["quinze", "quinzieme"],
+        16: ["seize", "seizieme"], 17: ["dix-sept", "dix-septieme"],
+        18: ["dix-huit", "dix-huitieme"], 19: ["dix-neuf", "dix-neuvieme"],
+        20: ["vingt", "vingtieme"],
     },
 }
 
@@ -125,6 +140,9 @@ PHRASES = [
     (r"\bboth\b", "2"), (r"\bambos\b", "2"), (r"\bambas\b", "2"),
     (r"\ba single\b", "1"), (r"\bsingle\b", "1"),
     (r"\bunico\b", "1"), (r"\bunica\b", "1"),
+    (r"un et demi", "1.5"), (r"une et demie", "1.5"), (r"deux et demi", "2.5"),
+    (r"\ble double\b", "2"), (r"\bdeux fois\b", "2"), (r"\btrois fois\b", "3"),
+    (r"\bles deux\b", "2"), (r"\bunique\b", "1"),
 ]
 
 

@@ -53,6 +53,7 @@ Extra checks: `python _tools/build_distribution_es.py --check`; `python _tools/m
 | `python _tools/sources.py check --strict` | source archive (id,quote,`used_in`,`src:` refs) |
 | `python _tools/check_publish_surface.py --tracked` | no unpublishable files tracked (pdf/docx/log/`未发布内容/`) |
 | `python _tools/translations_merge.py --all --check-only` | translation coverage & numbers |
+| `python _tools/tr_pack.py {export,import,status} <lang>` | new-language translation via web Gemini packs (`_tmp/tr/packs/<lang>/`), then `translations_merge.py --all --langs <lang>` |
 | `python .github/workflows/build_dataset.py --check` | archive matches source |
 | `python _tools/build_api.py --check` | `api/v1/` matches data |
 | `python _tools/build_ai_index.py --check` | `SITE-INDEX.md`+`_meta/*.md` counts & registry |
