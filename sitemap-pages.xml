@@ -7,6 +7,30 @@
     <loc>https://termite-extant-isoptera.org/api/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/ar/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/api/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/data/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/download/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/identify/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/stats/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/basics/</loc>
   </url>
   <url>
@@ -17,6 +41,30 @@
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/data/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/api/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/data/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/download/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/identify/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/stats/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/download/</loc>
@@ -100,7 +148,79 @@
     <loc>https://termite-extant-isoptera.org/es/stats/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/fr/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/api/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/data/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/download/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/identify/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/stats/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/api/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/data/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/download/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/identify/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/stats/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/identify/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/api/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/data/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/download/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/identify/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/stats/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/list/</loc>
@@ -112,6 +232,54 @@
     <loc>https://termite-extant-isoptera.org/papers/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/pt/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/api/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/data/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/download/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/identify/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/stats/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/stats/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/api/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/data/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/download/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/identify/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/stats/</loc>
   </url>
 </urlset>
