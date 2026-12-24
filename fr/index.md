@@ -9,24 +9,42 @@ version: 2026.12.11
 permalink: /fr/
 ---
 
-# Inventaire des termites — Isoptera actuels
+<section class="count-ledger" aria-label="Inventaire des termites — Isoptera actuels : taxonomie et nomenclature">
+  <div class="count-item"><span class="count-num">13</span><span class="count-label">Familles</span></div>
+  <div class="count-item"><span class="count-num">18</span><span class="count-label">Sous-familles</span></div>
+  <div class="count-item"><span class="count-num">326</span><span class="count-label">Genres</span></div>
+  <div class="count-item"><span class="count-num">3,021</span><span class="count-label">Espèces</span></div>
+  <div class="count-item"><span class="count-num">68</span><span class="count-label">Sous-espèces</span></div>
+  <div class="count-actions">
+    <a class="action-primary" href="{{ site.base_url }}/fr/list/">Parcourir la liste</a>
+    <a href="{{ site.base_url }}/fr/search/">Rechercher</a>
+  </div>
+</section>
 
-Cette version française donne accès à l'interface principale et aux ressources clés de l'inventaire des **Isoptera actuels** (**13 familles · 18 sous-familles · 326 genres · 3 021 espèces · 68 sous-espèces**). Conformément aux usages de la taxonomie internationale, les noms de taxons sont conservés sous leur **nom scientifique latin** afin d'éviter toute nomenclature non vérifiée.
+{% include morphology-coverage.html %}
 
-> **Note sur les traductions** : Toutes les langues du site contiennent des éléments traduits automatiquement. L'auteur ne peut vérifier manuellement que le chinois et l'anglais. Si vous repérez une erreur de traduction ou de terminologie, merci de la signaler dans le [Livre d'or](/fr/guestbook/) ou par e-mail à `Termite-Extant-Isoptera@protonmail.com`.
+## Pages principales
 
-## Accès rapide
+<ul class="directory-list">
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/fr/list/"><div class="dir-head"><span class="dir-name">Index de la liste</span><span class="dir-meta">/fr/list/</span></div><p class="dir-desc">Parcourir les 13 familles, 18 sous-familles, 326 genres et 3 021 espèces en nom latin.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/fr/search/"><div class="dir-head"><span class="dir-name">Recherche</span><span class="dir-meta">/fr/search/</span></div><p class="dir-desc">Recherche plein texte locale (Pagefind) et chat IA intégré.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/fr/identify/"><div class="dir-head"><span class="dir-name">Identifier</span><span class="dir-meta">/fr/identify/</span></div><p class="dir-desc">Clé d'identification interactive multi-accès.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/fr/basics/"><div class="dir-head"><span class="dir-name">Notions de base</span><span class="dir-meta">/fr/basics/</span></div><p class="dir-desc">Repères de biologie, morphologie et taxonomie des termites.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/fr/stats/"><div class="dir-head"><span class="dir-name">Statistiques</span><span class="dir-meta">/fr/stats/</span></div><p class="dir-desc">Effectifs des genres, espèces et sous-espèces par rang.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/fr/data/"><div class="dir-head"><span class="dir-name">Données</span><span class="dir-meta">/fr/data/</span></div><p class="dir-desc">Données structurées JSON découpées par clade, famille et sous-famille.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/fr/api/"><div class="dir-head"><span class="dir-name">API v1</span><span class="dir-meta">/fr/api/</span></div><p class="dir-desc">Points de terminaison JSON statiques, CORS, sans clé API.</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/fr/download/"><div class="dir-head"><span class="dir-name">Téléchargement</span><span class="dir-meta">/fr/download/</span></div><p class="dir-desc">CSV, archives ZIP et Darwin Core Archive (CC BY 4.0).</p></a></li>
+  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/fr/guestbook/"><div class="dir-head"><span class="dir-name">Livre d'or</span><span class="dir-meta">/fr/guestbook/</span></div><p class="dir-desc">Laisser un message ou proposer une correction via GitHub Discussions.</p></a></li>
+</ul>
 
-- [Index de la liste](/fr/list/) — parcourir les 13 familles par nom latin
-- [Recherche](/fr/search/) — recherche plein texte locale (Pagefind) et chat IA
-- [Statistiques](/fr/stats/) — effectifs par rang et par famille
-- [Téléchargement](/fr/download/) — CSV, archives ZIP, Darwin Core Archive (CC BY 4.0)
-- [Données structurées](/fr/data/) — fichiers JSON découpés par clade, famille et sous-famille
-- [API v1](/fr/api/) — points de terminaison JSON statiques, CORS, sans clé API
-- [Identifier](/fr/identify/) — clé d'identification interactive multi-accès
-- [Notions de base](/fr/basics/) — repères de biologie et de taxonomie des termites
-- [Livre d'or](/fr/guestbook/) — remarques et corrections via GitHub Discussions
-
-## Portée des données
-
-Les fiches détaillées des familles, sous-familles, genres et espèces sont maintenues intégralement en [English](/en/), [中文](/) et [Español](/es/), sur la même base de données ouverte (`data/index.json`).
+<section class="colophon-grid" aria-label="À propos et citation">
+  <div class="colophon-col">
+    <h2>À propos et citation</h2>
+    <p>Compilé par <strong>班奈特格林 (Bennet Green, bilibili)</strong> ; œuvre personnelle, libre d'utilisation avec attribution (CC BY 4.0). Version actuelle : <strong>{{ site.dataset.version }}</strong>.</p>
+    {% if site.dataset.doi %}<p class="doi-line"><strong>DOI</strong>: <a href="https://doi.org/{{ site.dataset.doi }}">{{ site.dataset.doi }}</a></p>{% endif %}
+  </div>
+  <div class="colophon-col">
+    <h2>Contact et note de traduction</h2>
+    <p><strong>Note sur les traductions</strong> : Toutes les langues du site contiennent des éléments traduits automatiquement. L'auteur ne peut vérifier manuellement que le chinois et l'anglais. Merci de signaler toute erreur dans le <a href="{{ site.base_url }}/fr/guestbook/">Livre d'or</a> ou par e-mail à <a href="mailto:Termite-Extant-Isoptera@protonmail.com">Termite-Extant-Isoptera@protonmail.com</a>.</p>
+  </div>
+</section>

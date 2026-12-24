@@ -11,41 +11,41 @@ layout: default
 {%- assign zh_url = path_no_lang -%}
 {%- assign is_zh = false -%}{%- if LP == '' -%}{%- assign is_zh = true -%}{%- endif -%}
 <article class="species-page">
-  <nav class="species-crumbs" aria-label="{% if page.lang == 'en' %}Taxonomic position{% elsif page.lang == 'es' %}Posición taxonómica{% else %}分类位置{% endif %}">
-    <a href="{{ site.base_url }}{{ LP }}/list/">{% if page.lang == 'en' %}List{% elsif page.lang == 'es' %}Listado{% else %}名录{% endif %}</a>
+  <nav class="species-crumbs" aria-label="{% if is_zh %}分类位置{% elsif page.lang == 'es' %}Posición taxonómica{% else %}Taxonomic position{% endif %}">
+    <a href="{{ site.base_url }}{{ LP }}/list/">{% if is_zh %}名录{% elsif page.lang == 'es' %}Listado{% else %}List{% endif %}</a>
     › <a href="{{ site.base_url }}{{ LP }}/family/{{ page.family_id }}/">{% if is_zh %}{{ page.family_zh }}{% else %}{{ page.family_latin }}{% endif %}</a>{% if page.subfamily_id %} › <a href="{{ site.base_url }}{{ LP }}/subfamily/{{ page.subfamily_id }}/">{% if is_zh %}{{ page.subfamily_zh }}{% else %}{{ page.subfamily_latin }}{% endif %}</a>{% endif %} › <a href="{{ site.base_url }}{{ LP }}/genus/{{ page.genus_id }}/">{% if is_zh %}{{ page.genus_zh }} {% endif %}<i>{{ page.genus_latin }}</i></a>
   </nav>
 
   <header class="taxon-head">
-    <p class="species-meta">{% if page.rank == 'subspecies' %}{% if page.lang == 'en' %}Subspecies{% elsif page.lang == 'es' %}Subespecie{% else %}亚种{% endif %}{% else %}{% if page.lang == 'en' %}Species{% elsif page.lang == 'es' %}Especie{% else %}种{% endif %}{% endif %}{% if page.type %} · <span class="species-type-mark">* {% if page.lang == 'en' %}Type species{% elsif page.lang == 'es' %}Especie tipo{% else %}模式种{% endif %}</span>{% endif %}{% if page.synonym_count and page.synonym_count > 0 %} · <span class="species-syn-count">{% if page.lang == 'en' %}{{ page.synonym_count }} junior synonyms{% elsif page.lang == 'es' %}{{ page.synonym_count }} sinónimos junior{% else %}{{ page.synonym_count }} 个次异名{% endif %}</span>{% endif %}</p>
-    <h1 class="species-title" data-pagefind-filter="rank:{{ page.rank }}" data-pagefind-meta="zh:{{ page.zh }}"><i class="species-latin">{{ page.latin }}</i>{% if page.author_year %} <span class="species-author">{{ page.author_year }}</span>{% endif %} <span class="species-zh"{% if page.lang == 'en' or page.lang == 'es' %} lang="zh-CN"{% endif %}>{{ page.zh }}</span></h1>
+    <p class="species-meta">{% if page.rank == 'subspecies' %}{% if is_zh %}亚种{% elsif page.lang == 'es' %}Subespecie{% else %}Subspecies{% endif %}{% else %}{% if is_zh %}种{% elsif page.lang == 'es' %}Especie{% else %}Species{% endif %}{% endif %}{% if page.type %} · <span class="species-type-mark">* {% if is_zh %}模式种{% elsif page.lang == 'es' %}Especie tipo{% else %}Type species{% endif %}</span>{% endif %}{% if page.synonym_count and page.synonym_count > 0 %} · <span class="species-syn-count">{% if is_zh %}{{ page.synonym_count }} 个次异名{% elsif page.lang == 'es' %}{{ page.synonym_count }} sinónimos junior{% else %}{{ page.synonym_count }} junior synonyms{% endif %}</span>{% endif %}</p>
+    <h1 class="species-title" data-pagefind-filter="rank:{{ page.rank }}" data-pagefind-meta="zh:{{ page.zh }}"><i class="species-latin">{{ page.latin }}</i>{% if page.author_year %} <span class="species-author">{{ page.author_year }}</span>{% endif %} <span class="species-zh"{% unless is_zh %} lang="zh-CN"{% endunless %}>{{ page.zh }}</span></h1>
   </header>
 
   <div class="monograph-grid">
-    <aside class="monograph-aside" aria-label="{% if page.lang == 'en' %}Taxon metadata{% elsif page.lang == 'es' %}Datos del taxón{% else %}物种摘要信息{% endif %}">
+    <aside class="monograph-aside" aria-label="{% if is_zh %}物种摘要信息{% elsif page.lang == 'es' %}Datos del taxón{% else %}Taxon metadata{% endif %}">
       <dl class="species-facts">
         <div class="species-fact">
-          <dt>{% if page.lang == 'en' %}Family / Genus{% elsif page.lang == 'es' %}Familia / Género{% else %}所属科 / 属{% endif %}</dt>
+          <dt>{% if is_zh %}所属科 / 属{% elsif page.lang == 'es' %}Familia / Género{% else %}Family / Genus{% endif %}</dt>
           <dd><a href="{{ site.base_url }}{{ LP }}/family/{{ page.family_id }}/">{% if is_zh %}{{ page.family_zh }}{% else %}{{ page.family_latin }}{% endif %}</a> › <a href="{{ site.base_url }}{{ LP }}/genus/{{ page.genus_id }}/">{% if is_zh %}{{ page.genus_zh }} {% endif %}<i>{{ page.genus_latin }}</i></a></dd>
         </div>
 
         {% if page.rank == 'subspecies' %}
         <div class="species-fact">
-          <dt>{% if page.lang == 'en' %}Parent species{% elsif page.lang == 'es' %}Especie parental{% else %}隶属{% endif %}</dt>
+          <dt>{% if is_zh %}隶属{% elsif page.lang == 'es' %}Especie parental{% else %}Parent species{% endif %}</dt>
           <dd><a href="{{ site.base_url }}{{ LP }}/species/{{ page.parent_slug }}/"><i>{{ page.parent_latin }}</i>{% if is_zh %} {{ page.parent_zh }}{% endif %}</a></dd>
         </div>
         {% endif %}
 
         {% if page.type_locality %}
         <div class="species-fact">
-          <dt>{% if page.lang == 'en' %}Type locality{% elsif page.lang == 'es' %}Localidad tipo{% else %}模式产地{% endif %}</dt>
+          <dt>{% if is_zh %}模式产地{% elsif page.lang == 'es' %}Localidad tipo{% else %}Type locality{% endif %}</dt>
           <dd>{{ page.type_locality }}</dd>
         </div>
         {% endif %}
 
         {% if page.distribution_zh or page.distribution_en %}
         <div class="species-fact">
-          <dt>{% if page.lang == 'en' %}Distribution{% elsif page.lang == 'es' %}Distribución (según la fuente){% else %}分布{% endif %}</dt>
+          <dt>{% if is_zh %}分布{% elsif page.lang == 'es' %}Distribución (según la fuente){% else %}Distribution{% endif %}</dt>
           <dd>{% if is_zh %}{{ page.distribution_zh }}{% elsif page.lang == 'en' %}{{ page.distribution_en }}{% elsif site.data[_dist_key] and site.data[_dist_key][page.slug] %}{{ site.data[_dist_key][page.slug] }}{% else %}{{ page.distribution_en }}{% endif %}</dd>
         </div>
         {% endif %}
@@ -54,17 +54,22 @@ layout: default
       {% include id-key-link.html %}
 
       <p class="species-lang-nav">
-        <span class="species-lang-nav-label">{% if page.lang == 'en' %}List{% elsif page.lang == 'es' %}Listado{% else %}名录{% endif %}：</span>
-        {% if page.lang == 'en' -%}
-        <a href="{{ site.base_url }}/en/genus/{{ page.genus_id }}/" hreflang="en" lang="en">English (genus page)</a> ·
-        <a href="{{ site.base_url }}/species/{{ page.slug }}/" hreflang="zh-CN" lang="zh-CN">中文</a> ·
+        <span class="species-lang-nav-label">{% if is_zh %}名录{% elsif page.lang == 'es' %}Listado{% else %}List{% endif %}：</span>
+        {% if is_zh -%}
+        <a href="{{ site.base_url }}/genus/{{ page.genus_id }}/" hreflang="zh-CN" lang="zh-CN">中文（属页）</a> ·
+        <a href="{{ site.base_url }}/en/species/{{ page.slug }}/" hreflang="en" lang="en">English</a> ·
         <a href="{{ site.base_url }}/es/species/{{ page.slug }}/" hreflang="es" lang="es">Español</a>
         {%- elsif page.lang == 'es' -%}
         <a href="{{ site.base_url }}/es/genus/{{ page.genus_id }}/" hreflang="es" lang="es">Español (página del género)</a> ·
         <a href="{{ site.base_url }}/species/{{ page.slug }}/" hreflang="zh-CN" lang="zh-CN">中文</a> ·
         <a href="{{ site.base_url }}/en/species/{{ page.slug }}/" hreflang="en" lang="en">English</a>
+        {%- elsif page.lang == 'en' -%}
+        <a href="{{ site.base_url }}/en/genus/{{ page.genus_id }}/" hreflang="en" lang="en">English (genus page)</a> ·
+        <a href="{{ site.base_url }}/species/{{ page.slug }}/" hreflang="zh-CN" lang="zh-CN">中文</a> ·
+        <a href="{{ site.base_url }}/es/species/{{ page.slug }}/" hreflang="es" lang="es">Español</a>
         {%- else -%}
-        <a href="{{ site.base_url }}/genus/{{ page.genus_id }}/" hreflang="zh-CN" lang="zh-CN">中文（属页）</a> ·
+        <a href="{{ site.base_url }}{{ LP }}/genus/{{ page.genus_id }}/">{{ page.genus_latin }}</a> ·
+        <a href="{{ site.base_url }}/species/{{ page.slug }}/" hreflang="zh-CN" lang="zh-CN">中文</a> ·
         <a href="{{ site.base_url }}/en/species/{{ page.slug }}/" hreflang="en" lang="en">English</a> ·
         <a href="{{ site.base_url }}/es/species/{{ page.slug }}/" hreflang="es" lang="es">Español</a>
         {%- endif %}
@@ -92,7 +97,7 @@ layout: default
   {%- if page.rank != 'subspecies' -%}{%- assign sibling_total = sibling_total | minus: 1 -%}{%- endif -%}
   {%- if sibling_total > 0 -%}
   <section class="species-siblings" aria-labelledby="siblings-title" data-pagefind-ignore>
-    <h2 id="siblings-title" class="siblings-title">{% if page.lang == 'en' %}Other species in <i>{{ page.genus_latin }}</i> ({{ sibling_total }} species){% elsif page.lang == 'es' %}Otras especies de <i>{{ page.genus_latin }}</i> ({{ sibling_total }} especies){% else %}同属其他种（{{ sibling_total }} 种）{% endif %}</h2>
+    <h2 id="siblings-title" class="siblings-title">{% if is_zh %}同属其他种（{{ sibling_total }} 种）{% elsif page.lang == 'es' %}Otras especies de <i>{{ page.genus_latin }}</i> ({{ sibling_total }} especies){% else %}Other species in <i>{{ page.genus_latin }}</i> ({{ sibling_total }} species){% endif %}</h2>
     <ul class="sibling-list">
       {%- assign shown = 0 -%}
       {%- for sp in genus_siblings -%}
@@ -102,7 +107,7 @@ layout: default
         {%- endif -%}
       {%- endfor -%}
     </ul>
-    <p class="sibling-more">{%- if sibling_total > shown -%}{% if page.lang == 'en' %}{{ sibling_total }} species in this genus. {% elsif page.lang == 'es' %}{{ sibling_total }} especies en este género. {% else %}该属共 {{ sibling_total }} 种，{% endif %}{%- endif -%}<a href="{{ site.base_url }}{{ LP }}/genus/{{ page.genus_id }}/">{% if page.lang == 'en' %}See all species on the genus page{% elsif page.lang == 'es' %}Ver todas las especies en la página del género{% else %}在 {{ page.genus_zh }} <i>{{ page.genus_latin }}</i> 属页面查看全部物种{% endif %} →</a></p>
+    <p class="sibling-more">{%- if sibling_total > shown -%}{% if is_zh %}该属共 {{ sibling_total }} 种，{% elsif page.lang == 'es' %}{{ sibling_total }} especies en este género. {% else %}{{ sibling_total }} species in this genus. {% endif %}{%- endif -%}<a href="{{ site.base_url }}{{ LP }}/genus/{{ page.genus_id }}/">{% if is_zh %}在 {{ page.genus_zh }} <i>{{ page.genus_latin }}</i> 属页面查看全部物种{% elsif page.lang == 'es' %}Ver todas las especies en la página del género{% else %}See all species on the genus page{% endif %} →</a></p>
   </section>
   {%- endif -%}
   {%- endif -%}
@@ -113,40 +118,40 @@ layout: default
   {%- assign cite_rank_suffix = '' -%}
   {%- if page.rank == 'subspecies' -%}{%- assign cite_rank_suffix = ' (subspecies)' -%}{%- endif -%}
   <details class="species-cite">
-    <summary class="species-cite-summary">{% if page.lang == 'en' %}Cite this species{% elsif page.lang == 'es' %}Citar esta especie{% else %}引用本种{% endif %}</summary>
+    <summary class="species-cite-summary">{% if is_zh %}引用本种{% elsif page.lang == 'es' %}Citar esta especie{% else %}Cite this species{% endif %}</summary>
     <div class="species-cite-body">
-      <p class="species-cite-lead">{% if page.lang == 'en' %}Please keep the DOI and the version number when citing.{% elsif page.lang == 'es' %}Conserve el DOI y el número de versión al citar.{% else %}引用时请保留 DOI 与版本号。{% endif %}</p>
+      <p class="species-cite-lead">{% if is_zh %}引用时请保留 DOI 与版本号。{% elsif page.lang == 'es' %}Conserve el DOI y el número de versión al citar.{% else %}Please keep the DOI and the version number when citing.{% endif %}</p>
 
       <h3 class="species-cite-h">GB/T 7714</h3>
       <div class="cite-block">
-        <pre class="cite-text">{% if page.lang == 'en' %}班奈特格林. Extant Isoptera (termites): a checklist of Latin and Chinese names: <i>{{ page.latin }}</i> {{ page.zh }}{{ cite_rank_suffix }}[EB/OL]. Version {{ site.dataset.version }}. {{ site.base_url }}{{ page.url }}. DOI: {{ site.dataset.doi }}.{% elsif page.lang == 'es' %}班奈特格林. Lista de nombres latinos y chinos de los Isoptera (termitas) actuales: <i>{{ page.latin }}</i> {{ page.zh }}{{ cite_rank_suffix }}[EB/OL]. Versión {{ site.dataset.version }}. {{ site.base_url }}{{ page.url }}. DOI: {{ site.dataset.doi }}.{% else %}班奈特格林. 现存等翅下目（白蚁）拉丁学名—中文正名对照名录：<i>{{ page.latin }}</i> {{ page.zh }}{{ cite_zh_rank }}[EB/OL]. {{ site.dataset.version }} 版. {{ site.base_url }}{{ page.url }}. DOI: {{ site.dataset.doi }}.{% endif %}</pre>
-        <button class="cite-copy" type="button" data-label="{% if page.lang == 'en' %}Copy GB/T 7714{% elsif page.lang == 'es' %}Copiar GB/T 7714{% else %}复制 GB/T 7714{% endif %}" data-copied-label="{% if page.lang == 'en' %}Copied{% elsif page.lang == 'es' %}Copiado{% else %}已复制{% endif %}">{% if page.lang == 'en' %}Copy GB/T 7714{% elsif page.lang == 'es' %}Copiar GB/T 7714{% else %}复制 GB/T 7714{% endif %}</button>
+        <pre class="cite-text">{% if is_zh %}班奈特格林. 现存等翅下目（白蚁）拉丁学名—中文正名对照名录：<i>{{ page.latin }}</i> {{ page.zh }}{{ cite_zh_rank }}[EB/OL]. {{ site.dataset.version }} 版. {{ site.base_url }}{{ page.url }}. DOI: {{ site.dataset.doi }}.{% elsif page.lang == 'es' %}班奈特格林. Lista de nombres latinos y chinos de los Isoptera (termitas) actuales: <i>{{ page.latin }}</i> {{ page.zh }}{{ cite_rank_suffix }}[EB/OL]. Versión {{ site.dataset.version }}. {{ site.base_url }}{{ page.url }}. DOI: {{ site.dataset.doi }}.{% else %}班奈特格林. Extant Isoptera (termites): a checklist of Latin and Chinese names: <i>{{ page.latin }}</i> {{ page.zh }}{{ cite_rank_suffix }}[EB/OL]. Version {{ site.dataset.version }}. {{ site.base_url }}{{ page.url }}. DOI: {{ site.dataset.doi }}.{% endif %}</pre>
+        <button class="cite-copy" type="button" data-label="{% if is_zh %}复制 GB/T 7714{% elsif page.lang == 'es' %}Copiar GB/T 7714{% else %}Copy GB/T 7714{% endif %}" data-copied-label="{% if is_zh %}已复制{% elsif page.lang == 'es' %}Copiado{% else %}Copied{% endif %}">{% if is_zh %}复制 GB/T 7714{% elsif page.lang == 'es' %}Copiar GB/T 7714{% else %}Copy GB/T 7714{% endif %}</button>
       </div>
 
       <h3 class="species-cite-h">BibTeX</h3>
       <div class="cite-block">
         <pre class="cite-text">@misc{isoptera_{{ cite_slug }}_2026,
   author       = {班奈特格林},
-  title        = &#123;{{ page.latin }}{% if page.lang == 'en' %}{{ cite_rank_suffix }}: a checklist of extant Isoptera (termites){% elsif page.lang == 'es' %}{{ cite_rank_suffix }}: lista de Isoptera (termitas) actuales{% else %}{{ cite_zh_rank }}：{{ page.zh }} · 现存等翅下目（白蚁）拉丁学名—中文正名对照名录{% endif %}&#125;,
+  title        = &#123;{{ page.latin }}{% if is_zh %}{{ cite_zh_rank }}：{{ page.zh }} · 现存等翅下目（白蚁）拉丁学名—中文正名对照名录{% elsif page.lang == 'es' %}{{ cite_rank_suffix }}: lista de Isoptera (termitas) actuales{% else %}{{ cite_rank_suffix }}: a checklist of extant Isoptera (termites){% endif %}&#125;,
   year         = {2026},
   version      = &#123;{{ site.dataset.version }}&#125;,
   howpublished = &#123;{{ site.base_url }}{{ page.url }}&#125;,
-  note         = &#123;{% if page.lang == 'en' %}{{ page.family_latin }}; version {{ site.dataset.version }}; DOI: {{ site.dataset.doi }}{% elsif page.lang == 'es' %}{{ page.family_latin }}; versión {{ site.dataset.version }}; DOI: {{ site.dataset.doi }}{% else %}{{ page.family_latin }} {{ page.family_zh }}；{{ site.dataset.version }} 版；DOI: {{ site.dataset.doi }}{% endif %}&#125;,
+  note         = &#123;{% if is_zh %}{{ page.family_latin }} {{ page.family_zh }}；{{ site.dataset.version }} 版；DOI: {{ site.dataset.doi }}{% elsif page.lang == 'es' %}{{ page.family_latin }}; versión {{ site.dataset.version }}; DOI: {{ site.dataset.doi }}{% else %}{{ page.family_latin }}; version {{ site.dataset.version }}; DOI: {{ site.dataset.doi }}{% endif %}&#125;,
   doi          = &#123;{{ site.dataset.doi }}&#125;
 }</pre>
-        <button class="cite-copy" type="button" data-label="{% if page.lang == 'en' %}Copy BibTeX{% elsif page.lang == 'es' %}Copiar BibTeX{% else %}复制 BibTeX{% endif %}" data-copied-label="{% if page.lang == 'en' %}Copied{% elsif page.lang == 'es' %}Copiado{% else %}已复制{% endif %}">{% if page.lang == 'en' %}Copy BibTeX{% elsif page.lang == 'es' %}Copiar BibTeX{% else %}复制 BibTeX{% endif %}</button>
+        <button class="cite-copy" type="button" data-label="{% if is_zh %}复制 BibTeX{% elsif page.lang == 'es' %}Copiar BibTeX{% else %}Copy BibTeX{% endif %}" data-copied-label="{% if is_zh %}已复制{% elsif page.lang == 'es' %}Copiado{% else %}Copied{% endif %}">{% if is_zh %}复制 BibTeX{% elsif page.lang == 'es' %}Copiar BibTeX{% else %}Copy BibTeX{% endif %}</button>
       </div>
 
       <h3 class="species-cite-h">RIS</h3>
       <div class="cite-block">
         <pre class="cite-text">TY  - ELEC
-TI  - {% if page.lang == 'en' %}{{ page.latin }}{{ cite_rank_suffix }}: a checklist of extant Isoptera (termites){% elsif page.lang == 'es' %}{{ page.latin }}{{ cite_rank_suffix }}: lista de Isoptera (termitas) actuales{% else %}{{ page.latin }}{{ cite_zh_rank }}：{{ page.zh }} · 现存等翅下目（白蚁）拉丁学名—中文正名对照名录{% endif %}
+TI  - {% if is_zh %}{{ page.latin }}{{ cite_zh_rank }}：{{ page.zh }} · 现存等翅下目（白蚁）拉丁学名—中文正名对照名录{% elsif page.lang == 'es' %}{{ page.latin }}{{ cite_rank_suffix }}: lista de Isoptera (termitas) actuales{% else %}{{ page.latin }}{{ cite_rank_suffix }}: a checklist of extant Isoptera (termites){% endif %}
 AU  - 班奈特格林
 PY  - 2026
 UR  - {{ site.base_url }}{{ page.url }}
 DO  - {{ site.dataset.doi }}
 ER  - </pre>
-        <button class="cite-copy" type="button" data-label="{% if page.lang == 'en' %}Copy RIS{% elsif page.lang == 'es' %}Copiar RIS{% else %}复制 RIS{% endif %}" data-copied-label="{% if page.lang == 'en' %}Copied{% elsif page.lang == 'es' %}Copiado{% else %}已复制{% endif %}">{% if page.lang == 'en' %}Copy RIS{% elsif page.lang == 'es' %}Copiar RIS{% else %}复制 RIS{% endif %}</button>
+        <button class="cite-copy" type="button" data-label="{% if is_zh %}复制 RIS{% elsif page.lang == 'es' %}Copiar RIS{% else %}Copy RIS{% endif %}" data-copied-label="{% if is_zh %}已复制{% elsif page.lang == 'es' %}Copiado{% else %}Copied{% endif %}">{% if is_zh %}复制 RIS{% elsif page.lang == 'es' %}Copiar RIS{% else %}Copy RIS{% endif %}</button>
       </div>
     </div>
   </details>
