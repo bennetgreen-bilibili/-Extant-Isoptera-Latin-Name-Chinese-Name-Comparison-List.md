@@ -17,8 +17,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  prepare:
     runs-on: ubuntu-latest
+    outputs:
+      langs: ${{ steps.langs.outputs.json }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -27,6 +29,10 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+
+      - name: Resolve language slice matrix
+        id: langs
+        run: echo "json=$(python _tools/langs.py --json)" >> "$GITHUB_OUTPUT"
 
       # Needed for YAML front-matter parsing in check_site.py.
       - name: Install python-docx and pyyaml
@@ -127,57 +133,157 @@ jobs:
       - name: Check Darwin Core Archive is current
         run: python _tools/build_dwca.py --check
 
-      # Parallel per-language Jekyll builds via hardlinked slices (preserves Pages plugins).
-      - name: Prepare per-language Jekyll sources
+      - name: Pack pre-build overlay for matrix runners
+        shell: bash
         run: |
-          python _tools/make_lang_sources.py
-          python _tools/make_lang_sources.py --check
+          mkdir -p _tmp/prep
+          git diff --name-only --diff-filter=D > _tmp/prep/deleted.txt
+          git ls-files -z -m -o --exclude-standard > _tmp/prep/changed.list
+          if [ -s _tmp/prep/changed.list ]; then
+            tar -czf _tmp/prep/overlay.tar.gz --exclude='_tmp/*' --null -T _tmp/prep/changed.list
+          fi
+          rm -f _tmp/prep/changed.list
 
-      - name: Build Jekyll per language (3 containers in parallel)
+      - name: Upload pre-build overlay
+        uses: actions/upload-artifact@v4
+        with:
+          name: prep-overlay
+          path: _tmp/prep
+          if-no-files-found: ignore
+          retention-days: 1
+
+  # Each language builds on its own runner via hardlinked slices (preserves Pages plugins).
+  build-lang:
+    needs: prepare
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix:
+        lang: ${{ fromJSON(needs.prepare.outputs.langs) }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Download pre-build overlay
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-overlay
+          path: _tmp/prep
+
+      - name: Apply pre-build overlay
+        shell: bash
+        run: |
+          if [ -f _tmp/prep/overlay.tar.gz ]; then
+            tar -xzf _tmp/prep/overlay.tar.gz
+          fi
+          if [ -s _tmp/prep/deleted.txt ]; then
+            while IFS= read -r p; do
+              [ -n "$p" ] && rm -f "$p"
+            done < _tmp/prep/deleted.txt
+          fi
+
+      - name: Build localized distribution & taxon pages for ${{ matrix.lang }} (if glossary exists)
+        shell: bash
+        env:
+          LANG_SLICE: ${{ matrix.lang }}
+        run: |
+          if [ "$LANG_SLICE" != "zh" ] && [ "$LANG_SLICE" != "en" ] && [ "$LANG_SLICE" != "es" ] && [ -f "_data/place_names_${LANG_SLICE}.yml" ]; then
+            python _tools/build_distribution.py --lang "$LANG_SLICE"
+            python _tools/build_lang_taxon_pages.py --lang "$LANG_SLICE" --workers 4
+          fi
+
+      - name: Prepare Jekyll slice for ${{ matrix.lang }}
+        run: |
+          python _tools/make_lang_sources.py --lang "${{ matrix.lang }}"
+          python _tools/make_lang_sources.py --check --lang "${{ matrix.lang }}"
+
+      - name: Build Jekyll [${{ matrix.lang }}]
         env:
           PAGES_IMAGE: ghcr.io/actions/jekyll-build-pages:v1.0.13
           INPUT_TOKEN: ${{ github.token }}
           INPUT_BUILD_REVISION: ${{ github.sha }}
+          LANG_SLICE: ${{ matrix.lang }}
         run: |
           set -u
           docker pull "$PAGES_IMAGE" || { echo "::error::拉取 $PAGES_IMAGE 失败（网络或 ghcr 限流？）"; exit 1; }
           mkdir -p _tmp/jekyll-logs
-          pids=""
-          for lang in zh en es; do
-            docker run --rm --name "pages-jekyll-$lang" \
-              -e GITHUB_WORKSPACE=/src \
-              -e INPUT_SOURCE="_langsrc/$lang" \
-              -e INPUT_DESTINATION="_site-$lang" \
-              -e INPUT_TOKEN="$INPUT_TOKEN" \
-              -e INPUT_BUILD_REVISION="$INPUT_BUILD_REVISION" \
-              -e INPUT_VERBOSE=true \
-              -e INPUT_FUTURE=false \
-              -e GITHUB_REPOSITORY \
-              -e GITHUB_API_URL \
-              -v "$PWD:/src" \
-              "$PAGES_IMAGE" > "_tmp/jekyll-logs/$lang.log" 2>&1 &
-            pids="$pids $!"
-          done
-          rc=0
-          for pid in $pids; do
-            wait "$pid" || rc=1
-          done
-          # 容器带 --rm 跑，日志必须先落盘再打出来，否则失败了只剩「容器已删除」
-          for lang in zh en es; do
-            echo "===== Jekyll [$lang]（末 40 行）====="
-            tail -n 40 "_tmp/jekyll-logs/$lang.log" || true
-          done
+          docker run --rm --name "pages-jekyll-$LANG_SLICE" \
+            -e GITHUB_WORKSPACE=/src \
+            -e INPUT_SOURCE="_langsrc/$LANG_SLICE" \
+            -e INPUT_DESTINATION="_site-$LANG_SLICE" \
+            -e INPUT_TOKEN="$INPUT_TOKEN" \
+            -e INPUT_BUILD_REVISION="$INPUT_BUILD_REVISION" \
+            -e INPUT_VERBOSE=true \
+            -e INPUT_FUTURE=false \
+            -e GITHUB_REPOSITORY \
+            -e GITHUB_API_URL \
+            -v "$PWD:/src" \
+            "$PAGES_IMAGE" > "_tmp/jekyll-logs/$LANG_SLICE.log" 2>&1
+          rc=$?
+          echo "===== Jekyll [$LANG_SLICE]（末 40 行）====="
+          tail -n 40 "_tmp/jekyll-logs/$LANG_SLICE.log" || true
           if [ "$rc" -ne 0 ]; then
-            echo "::error::至少一种语言的 Jekyll 构建失败，完整日志见 _tmp/jekyll-logs/<lang>.log 与各容器的 --verbose 输出"
+            echo "::error::Jekyll [$LANG_SLICE] 构建失败，完整日志见 _tmp/jekyll-logs/$LANG_SLICE.log"
           fi
           exit "$rc"
 
-      # Docker outputs are owned by root; chown before merge/Pagefind.
-      - name: Fix language build ownership (Jekyll runs in Docker as root)
-        run: sudo chown -R "$(id -u):$(id -g)" _site-zh _site-en _site-es
+      # Docker outputs are owned by root; chown before artifact upload.
+      - name: Fix build ownership [${{ matrix.lang }}]
+        run: sudo chown -R "$(id -u):$(id -g)" "_site-${{ matrix.lang }}"
+
+      - name: Upload built slice [${{ matrix.lang }}]
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ matrix.lang }}
+          path: _site-${{ matrix.lang }}
+          retention-days: 1
+
+  merge-and-upload:
+    needs: [prepare, build-lang]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Download pre-build overlay
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-overlay
+          path: _tmp/prep
+
+      - name: Apply pre-build overlay
+        shell: bash
+        run: |
+          if [ -f _tmp/prep/overlay.tar.gz ]; then
+            tar -xzf _tmp/prep/overlay.tar.gz
+          fi
+          if [ -s _tmp/prep/deleted.txt ]; then
+            while IFS= read -r p; do
+              [ -n "$p" ] && rm -f "$p"
+            done < _tmp/prep/deleted.txt
+          fi
+
+      - name: Download built language slices
+        uses: actions/download-artifact@v4
+        with:
+          pattern: site-*
+          path: .
 
       - name: Merge per-language builds into _site
-        run: python _tools/merge_lang_sites.py
+        shell: bash
+        run: |
+          sites=$(python _tools/langs.py --sites | sed 's/_site-/site-/g')
+          python _tools/merge_lang_sites.py --sites $sites --dest _site
 
       - name: Guard published surface (no draft/manuscript/log files)
         run: python _tools/check_publish_surface.py _site
@@ -209,7 +315,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
-    needs: build
+    needs: merge-and-upload
     # 30m window to avoid premature abort when Pages backend stalls in updating_pages.
     steps:
       - name: Deploy to GitHub Pages

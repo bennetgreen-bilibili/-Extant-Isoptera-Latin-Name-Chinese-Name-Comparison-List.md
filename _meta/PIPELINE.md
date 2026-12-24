@@ -17,6 +17,8 @@
 | 12 | `_tools/build_changelog.py --write` | `dataset/CHANGELOG.md` → 3-lang `changelog.md`,`changelog.atom`,`_data/changelog.json` |
 | 13 | `build_name_issues.py --write` | cache+`_species` → `_data/name_issues.json`,`data/name-issues.json`,CSV |
 | 14 | `_tools/build_distribution_es.py` | `_species` `distribution_en`+`_data/place_names_es.yml` → `_data/distribution_es.json` |
+| 14b | `_tools/build_distribution.py` | CI-only: `_species` `distribution_en`+`_data/place_names_<lang>.yml` → `_data/distribution_<lang>.json` (gitignored except `es`) |
+| 14c | `_tools/build_lang_taxon_pages.py` | CI-only multithreaded: `_species`+`distribution_<lang>.json` → `<lang>/{species,genus,subfamily,family}/*.md` (gitignored, 3,446 pages/lang) |
 | 15 | `_tools/morphology/build_traits.py --write` | morph DB → `_data/morphology_traits/` (3089 slugs, verbatim) |
 | 15b | `_tools/build_morphology_coverage.py --write` | morph DB → `_data/morphology_coverage.json`,`data/morphology-coverage.json` |
 | 16 | `_tools/build_api.py --write` | `dataset/data/*`+`_data/name_issues.json`+`_data/morphology_traits/` → `api/v1/` (names,tax,3089 sp,13 traits) |

@@ -31,11 +31,14 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 
-# 切片的产物边界：zh 不许出现 en/ es/；en 只许有 en/；es 只许有 es/。
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from langs import MIN_SLICE_PAGES, NON_ROOT_LANGS, ROOT_LANG, SLICES  # noqa: E402
+
+# 切片的产物边界由 langs.py 与传入的 --sites 动态推导：
+# 根语言不许出现其他语言目录；非根语言只许有自身语言目录。
 # 这两条一旦破了，说明切片没把别的语言挡住（白渲染几千页）或整份语言漏构建，
 # 而合并这一步是唯一能在发布前发现它的地方。
-ZH_FORBIDDEN = ("en/", "es/")
-ONLY_PREFIX = {"en": "en/", "es": "es/"}
 # jekyll-sitemap 在没有 robots.txt 时会自己生成一份（内容只取决于 site.url），
 # 于是三份切片都会各产一份同名文件；内容一致就只留一份，不算切片泄漏。
 SHARED_ROOT = {"robots.txt"}
@@ -129,17 +132,17 @@ def _merge_sitemaps(slices: list[tuple[str, Path]], dest: Path) -> tuple[int, st
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="合并三语言构建产物")
-    ap.add_argument("--sites", nargs="+", default=["_site-zh", "_site-en", "_site-es"],
-                    help="三份切片产物目录（顺序即优先级）")
+    ap = argparse.ArgumentParser(description="合并多语言构建产物")
+    ap.add_argument("--sites", nargs="+", default=[f"_site-{lang}" for lang in SLICES],
+                    help="各语言切片产物目录（顺序即优先级，默认读 langs.py）")
     ap.add_argument("--dest", default="_site", help="合并后的站点目录")
     ap.add_argument("--min-pages", type=int, default=10500,
                     help="合并后 index.html 总数的合格下限（本机小样本调试时可调小）")
     ap.add_argument("--min-urls", type=int, default=10500,
                     help="sitemap.txt 不存在时 sitemap.xml URL 数的合格下限"
                          "（存在时与 sitemap.txt 自动比对，不用这个值）")
-    ap.add_argument("--min-lang-pages", type=int, default=2000,
-                    help="每一份切片各自的 index.html 下限（防某一语言整份漏构建；小样本调试时可调小）")
+    ap.add_argument("--min-lang-pages", type=int, default=None,
+                    help="覆盖所有切片的 index.html 下限（未指定时按 langs.py MIN_SLICE_PAGES 分语校验）")
     args = ap.parse_args()
 
     slices: list[tuple[str, Path]] = []
@@ -150,6 +153,10 @@ def main() -> int:
             return 1
         lang = name.rsplit("-", 1)[-1]
         slices.append((lang, path))
+
+    active_non_root = tuple(dict.fromkeys([*NON_ROOT_LANGS, *(l for l, _ in slices if l != ROOT_LANG)]))
+    zh_forbidden = tuple(f"{l}/" for l in active_non_root)
+    only_prefix = {l: f"{l}/" for l in active_non_root}
 
     dest = REPO / args.dest
     if dest.exists():
@@ -169,23 +176,24 @@ def main() -> int:
         counts[lang] = len(files)
         html_pages = sum(1 for p in files if p.name == "index.html")
         slice_html[lang] = html_pages
-        if html_pages < args.min_lang_pages:
+        lang_floor = MIN_SLICE_PAGES.get(lang, 1) if args.min_lang_pages is None else args.min_lang_pages
+        if html_pages < lang_floor:
             problems.append(
-                f"{lang} 切片只产出 {html_pages} 个 index.html（下限 {args.min_lang_pages}）"
+                f"{lang} 切片只产出 {html_pages} 个 index.html（下限 {lang_floor}）"
                 f"——这一份构建是空的或被截断了"
             )
         for path in files:
             rel = path.relative_to(site).as_posix()
             if rel == "sitemap.xml":
-                continue  # 三份都在这里，单独合并
-            # 语言目录归属体检：zh 里不该出现 en/ es/；en/es 切片只该有自己的语言目录
+                continue  # 各切片都在这里，单独合并
+            # 语言目录归属体检：根语言不该出现其他语言目录；非根语言切片只该有自己的语言目录
             top = rel.split("/", 1)[0] + "/" if "/" in rel else rel
             shared_output = _is_shared_output(rel, shared_posts)
             if not shared_output:
-                if lang == "zh":
-                    if top in ZH_FORBIDDEN:
-                        problems.append(f"zh 切片产物里出现了 {top} 路径（{rel}），切片漏了东西")
-                elif top != ONLY_PREFIX[lang]:
+                if lang == ROOT_LANG:
+                    if top in zh_forbidden:
+                        problems.append(f"{ROOT_LANG} 切片产物里出现了 {top} 路径（{rel}），切片漏了东西")
+                elif top != only_prefix[lang]:
                     problems.append(
                         f"{lang} 切片产物里出现了不属于它的路径（{rel}），切片漏了东西"
                         f"——本语言目录之外，只有 `assets/`、`downloads/`、`_posts` 的 permalink 页"

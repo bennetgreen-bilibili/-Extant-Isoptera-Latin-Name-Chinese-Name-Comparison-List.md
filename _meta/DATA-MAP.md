@@ -25,6 +25,13 @@
 | `ai_chat.yml` | BYOK AI toggle `enabled` | bubble,`/search/`,`assets/ai-byok.js` |
 | `name_aliases.json` | zh common→accepted slug (seed; full via `_tools/build_name_aliases.py` Wikidata) | AI alias,`api/v1/name_aliases.json` |
 | `place_names_es.yml` | EN→ES place names (exact segment) | `build_distribution_es.py`,es sp,`distribution.es` |
+| `place_names_vi.yml` | EN→VI place names (exact segment) | `build_distribution.py` (CI-only `distribution_vi.json`) |
+| `place_names_fr.yml` | EN→FR place names (exact segment) | `build_distribution.py` (CI-only `distribution_fr.json`) |
+| `place_names_pt.yml` | EN→PT place names (exact segment) | `build_distribution.py` (CI-only `distribution_pt.json`) |
+| `place_names_de.yml` | EN→DE place names (exact segment) | `build_distribution.py` (CI-only `distribution_de.json`) |
+| `place_names_ja.yml` | EN→JA place names (exact segment) | `build_distribution.py` (CI-only `distribution_ja.json`) |
+| `place_names_ar.yml` | EN→AR place names (exact segment) | `build_distribution.py` (CI-only `distribution_ar.json`) |
+| `place_names_hi.yml` | EN→HI place names (exact segment) | `build_distribution.py` (CI-only `distribution_hi.json`) |
 | `occurrence_exclusions.json` | bad GBIF occs (key+evid+reason; sp `slug`/genus `genus_id`) | `build_occurrence_geojson.py`,`_tools/apply_geo_exclusions.py` |
 | `analytics.yml` | GoatCounter (`count_url` empty=off) | footer |
 | `id_key/` | ID key (`characters/`,`geo_adjacency.json`,`genera/`) | `build_id_index.py`→`data/id-*.json`,3-lang `/identify/` |

@@ -445,3 +445,1039 @@ es:
   papers_clear: Limpiar
   papers_synonym_count: "{n} sinónimos"
   papers_cache_download: Descargar la caché bibliográfica del sitio (JSON, incluye resúmenes)
+
+
+vi:
+  lang_label: Tiếng Việt
+  brand: Danh lục Mối
+  brand_sub: 13 họ · 326 chi · 3.021 loài
+  nav_label: Điều hướng chính
+  theme_toggle: "Chuyển đổi chế độ sáng và tối"
+  theme_to_light: "Chuyển sang chế độ sáng"
+  theme_to_dark: "Chuyển sang chế độ tối"
+  nav_home: Trang chủ
+  nav_list: Chỉ mục danh lục
+  nav_basics: Kiến thức cơ bản
+  nav_identify: Định loại
+  identify_heading: Khóa định loại tương tác
+  nav_search: Tìm kiếm
+  nav_papers: Tài liệu
+  nav_phylogeny: Phát sinh chủng loại
+  phylogeny:
+    heading: Cây phát sinh chủng loại cấp họ và phân họ
+    sep: ": "
+    listSummary: 13 họ · 18 phân họ · 326 chi · 3021 loài
+    modeLabel: Bố cục
+    lead2: Cryptocercus (Cryptocercidae) được dùng làm nhóm ngoài, giống như trong cả hai bài báo gốc; so sánh từng nút với bài báo thứ nhất (Song et al. 2026, hệ gen ty thể) có trong chế độ xem Đối chiếu.
+    btnCompare: Đối chiếu
+    colNode: Nút
+    colHellemans: Hellemans 2024 (UCE)
+    colSong: Song 2026 (hệ gen ty thể; UFB AA/NT123/rRNA)
+    colVerdict: Nhận định
+    statusAgree: Thống nhất
+    statusConflict: Xung đột
+    statusPartial: Một phần / chưa phân giải
+    compareSummary: 'So với cây hệ gen ty thể của Song et al. (2026): {a} nút thống nhất, {b} nút xung đột, {c} nút một phần hoặc chưa phân giải; mở chế độ xem Đối chiếu để xem chi tiết từng nút.'
+    compareLead: 'So sánh từng nút giữa hai bài báo gốc: kết quả phát sinh hệ gen dựa trên UCE của Hellemans et al. (2024), là cơ sở cho cây hiện tại, và kết quả hệ gen ty thể của Song et al. (2026) (13 họ cùng bảy nhóm ngoài thuộc Cryptocercus; giá trị UFBoot cho PCG_AA / PCG_NT123 / PCG_rRNA). Nhận định chỉ so sánh mối quan hệ tại nút tương ứng của cây hiện tại.'
+    btnModeCladogram: Nhánh đồ
+    btnModeRank: Theo bậc phân loại
+    btnSupport: Độ tin cậy
+    colSupport: Độ tin cậy
+    guideClade: Nhánh
+    guideFamily: Họ
+    guideSubfamily: Phân họ
+    supportHint: 'Các giá trị độ tin cậy theo chính văn của Hellemans et al. (2024): UFB = ultrafast bootstrap, LPP = local posterior probability, sCF = site concordance factor. Các nút ghi "monophyletic" được phục hồi là đơn ngành trong mọi phân tích; những giá trị không được báo cáo trong bài báo sẽ không hiển thị.'
+    lead: >-
+      Nhánh đồ tóm tắt được vẽ lại từ nghiên cứu phát sinh hệ gen của Hellemans et al. (2024, Nature Communications 15: 6724, Fig. 3) sử dụng các yếu tố siêu bảo thủ (UCE). Nét liền biểu thị các nhánh được nghiên cứu này hỗ trợ; nét đứt đánh dấu các vùng bất thường, nơi tô-pô thay đổi giữa phân tích nối chuỗi và phân tích hợp nhất cũng như giữa các phép kiểm định tô-pô.
+    hint: Di chuột (hoặc dùng bàn phím) để xem ghi chú; nhấp vào tên nhánh để thu gọn hoặc mở rộng; nhấp vào tên đơn vị phân loại để mở mục tương ứng. Dùng các nút phía trên để chuyển giữa bố cục nhánh đồ và theo bậc phân loại, cũng như hiện hoặc ẩn giá trị độ tin cậy.
+    toolbarLabel: Công cụ biểu đồ
+    namesLabel: Tên gọi
+    btnNamesBoth: Tiếng Trung + Latinh
+    btnNamesLatin: Chỉ tên Latinh
+    btnNamesZh: Chỉ tiếng Trung
+    btnExpand: Mở rộng tất cả
+    btnCollapse: Thu gọn Termitidae
+    btnTree: Dạng cây
+    btnTable: Dạng bảng
+    btnPrint: In
+    legendSolid: Nét liền — nhánh được các phân tích hỗ trợ
+    legendDashed: Nét đứt — vùng bất thường, tô-pô chưa chắc chắn
+    legendClade: Tên nhánh (có thể nhấp)
+    legendFamily: Họ
+    legendSubfamily: Phân họ
+    colRank: Bậc phân loại
+    colZh: Tên tiếng Trung
+    colLatin: Tên Latinh
+    colGenera: Chi
+    colSpecies: Loài
+    colNote: Ghi chú
+    rankClade: Nhánh
+    rankFamily: Họ
+    rankSubfamily: Phân họ
+    ariaTree: Cây phát sinh chủng loại cấp họ và phân họ của Isoptera hiện sinh
+    taxaUnit: đơn vị phân loại
+    sourceHeading: Dữ liệu và tài liệu tham khảo
+    sourceTree: Tô-pô
+    corroboration: Đối chứng hệ gen ty thể
+    sourceList: Danh lục
+    countNote: Số lượng chi và loài theo thống kê hiện hành của danh lục
+    editHint: Trang này được tạo từ _data/phylogeny.json; chỉnh sửa tệp đó để thay đổi tô-pô, tên gọi, số lượng hoặc ghi chú rồi dựng lại trang web.
+    noJs: Biểu đồ cần bật JavaScript; hãy dùng trang danh lục để duyệt hệ thống phân loại.
+  nav_stats: Thống kê
+  nav_data: Dữ liệu
+  nav_api: API
+  nav_download: Tải xuống
+  nav_blog: Blog
+  nav_guestbook: Sổ lưu bút
+  hero_sub: Tên Latinh · tên tiếng Trung · danh lục song ngữ — 13 họ · 18 phân họ · 326 chi · 3021 loài · 68 phân loài
+  footer_copy: © 2026 Bennet Green (班奈特格林) · Danh lục Mối (Isoptera hiện sinh)
+  footer_note: Tự do trích dẫn khi ghi nguồn tác giả · CC BY 4.0 · 13 họ, 326 chi, 3021 loài, 68 phân loài
+  footer_doi: DOI bộ dữ liệu
+  back_top: Lên đầu trang
+  skip_to_content: Chuyển đến nội dung chính
+  search_shortcut: Tìm kiếm (Ctrl/⌘+K)
+  search_overlay_placeholder: Tìm trong danh lục, trang loài… (Esc để đóng)
+  search_overlay_all: Xem tất cả kết quả
+  search_overlay_empty: Không có kết quả phù hợp
+  search_overlay_loading: Đang tìm kiếm…
+  search_overlay_close: Đóng
+  ai_chat_placeholder: "Đặt câu hỏi, vd. “những loài Coptotermes nào được ghi nhận ở đây”"
+  ai_chat_heading: "Hỏi đáp AI (tự dùng API Key)"
+  ai_chat_lead: "Biểu tượng góc dưới bên phải mở khung trò chuyện ngay trên trang. Nhập API Key của riêng bạn trong Cài đặt (OpenAI, Claude, Gemini, DeepSeek, OpenRouter hoặc bất kỳ điểm cuối tương thích OpenAI nào). Khi bạn đặt câu hỏi, trình duyệt sẽ tìm trong chỉ mục Pagefind cục bộ của trang này trước, chọn các đoạn liên quan và gửi trực tiếp cùng câu hỏi tới nhà cung cấp đó kèm liên kết trang nguồn; trang này không trung chuyển hay lưu khóa của bạn. Lưu ý: gói thuê bao ChatGPT / Claude không bao gồm hạn mức API — cần tạo API Key riêng."
+  ai_chat_cta: "Mở hỏi đáp AI"
+  ai_chat_loading: "Đang tải hỏi đáp AI…"
+  ai_chat_error: "Không thể khởi chạy hỏi đáp AI. Tính năng tìm kiếm toàn văn của trang vẫn hoạt động bình thường."
+  search_local_heading: Tìm kiếm toàn văn (chỉ mục cục bộ, không tải truy vấn lên máy chủ)
+
+  papers_heading: Tra cứu tài liệu
+  papers_placeholder: "Tên Latinh, tên tiếng Trung hoặc từ khóa, vd. Coptotermes / molecular phylogeny"
+  papers_search: Tìm kiếm
+  papers_hint: "Mặc định chỉ tìm tài liệu về mối (Isoptera). Phân tách nhiều từ khóa bằng dấu cách; tất cả đều phải khớp (dùng dấu ngoặc kép cho cụm từ), vd. “molecular phylogeny”. Các thuật ngữ tiếng Trung/tiếng Anh phổ biến được tự động mở rộng. Tỷ lệ có tóm tắt khoảng 60–70%."
+  papers_examples: Ví dụ
+  papers_synonyms: Bao gồm tên đồng nghĩa
+  papers_chinese_only: Chỉ tài liệu tiếng Trung
+  papers_has_abstract: Chỉ có tóm tắt
+  papers_scope: Chỉ tài liệu về mối
+  papers_fulltext: Tìm kiếm toàn văn
+  papers_sort: Sắp xếp
+  papers_sort_relevance: Mức độ liên quan
+  papers_sort_newest: Mới nhất
+  papers_sort_cited: Trích dẫn nhiều nhất
+  papers_loading: Đang tìm kiếm…
+  papers_results: "Tìm thấy {n} kết quả"
+  papers_no_results: "Không tìm thấy tài liệu phù hợp. Hãy thử giảm bớt từ khóa, tắt “Chỉ tài liệu về mối” hoặc bật “Tìm kiếm toàn văn”; bạn cũng có thể dùng các liên kết ngoài bên dưới."
+  papers_error: "Tìm kiếm thất bại: {msg}. Hãy thử lại sau hoặc dùng các liên kết ngoài bên dưới."
+  papers_cached: Tìm kiếm trực tiếp hiện không khả dụng; đang hiển thị tài liệu cấp chi được lưu đệm trên trang này.
+  papers_more: Tải thêm
+  papers_abstract: Tóm tắt
+  papers_show_abstract: Hiện tóm tắt
+  papers_hide_abstract: Ẩn tóm tắt
+  papers_no_abstract: Không có tóm tắt
+  papers_try_abstract: Thử lấy tóm tắt
+  papers_try_abstract_loading: Đang lấy…
+  papers_abstract_source: Nguồn tóm tắt
+  papers_external: Tìm trên nền tảng khác
+  papers_copy: Sao chép trích dẫn
+  papers_copied: Đã sao chép
+  papers_cite_gbt: GB/T 7714
+  papers_cite_bibtex: BibTeX
+  papers_cite_ris: RIS
+  papers_synonym_badge: tên đồng nghĩa
+  papers_cached_badge: bộ nhớ đệm trang
+  papers_source_openalex: OpenAlex
+  papers_source_crossref: Crossref
+  papers_source_s2: Semantic Scholar
+  papers_source_cache: Bộ nhớ đệm trang
+  papers_abstract_note: Tóm tắt lấy từ siêu dữ liệu mở; bản quyền thuộc về tác giả/nhà xuất bản gốc. Chỉ dùng để tham khảo tra cứu — vui lòng kiểm tra bản gốc.
+  papers_cited: lượt trích dẫn
+  papers_clear: Xóa
+  papers_synonym_count: "{n} tên đồng nghĩa"
+  papers_cache_download: Tải bộ nhớ đệm tài liệu của trang (JSON, gồm tóm tắt)
+
+
+fr:
+  lang_label: Français
+  brand: Inventaire des termites
+  brand_sub: 13 familles · 326 genres · 3 021 espèces
+  nav_label: Navigation principale
+  theme_toggle: "Basculer entre le mode clair et le mode sombre"
+  theme_to_light: "Passer au mode clair"
+  theme_to_dark: "Passer au mode sombre"
+  nav_home: Accueil
+  nav_list: Index de la liste
+  nav_basics: Notions de base
+  nav_identify: Identifier
+  identify_heading: Clé d'identification interactive
+  nav_search: Recherche
+  nav_papers: Publications
+  nav_phylogeny: Phylogénie
+  phylogeny:
+    heading: Phylogénie aux niveaux famille et sous-famille
+    sep: " : "
+    listSummary: 13 familles · 18 sous-familles · 326 genres · 3021 espèces
+    modeLabel: Disposition
+    lead2: Cryptocercus (Cryptocercidae) sert de groupe externe, comme dans les deux études sources ; une comparaison nœud par nœud avec le premier article (Song et al. 2026, mitogénomes) est disponible dans la vue Comparaison.
+    btnCompare: Comparaison
+    colNode: Nœud
+    colHellemans: Hellemans 2024 (UCE)
+    colSong: Song 2026 (mitogénomes ; UFB AA/NT123/rRNA)
+    colVerdict: Verdict
+    statusAgree: Concordant
+    statusConflict: Conflit
+    statusPartial: Partiel / non résolu
+    compareSummary: 'Par rapport à l''arbre mitogénomique de Song et al. (2026) : {a} nœuds concordants, {b} en conflit, {c} partiels ou non résolus ; ouvrez la vue Comparaison pour le détail nœud par nœud.'
+    compareLead: 'Comparaison nœud par nœud des deux études sources : les résultats phylogénomiques par UCE de Hellemans et al. (2024), suivis par l''arbre, et les résultats mitogénomiques de Song et al. (2026) (13 familles plus sept groupes externes de Cryptocercus ; valeurs UFBoot pour PCG_AA / PCG_NT123 / PCG_rRNA). Le verdict compare uniquement la relation au nœud correspondant de l''arbre actuel.'
+    btnModeCladogram: Cladogramme
+    btnModeRank: Par rang
+    btnSupport: Support
+    colSupport: Support
+    guideClade: Clade
+    guideFamily: Famille
+    guideSubfamily: Sous-famille
+    supportHint: 'Les valeurs de support suivent le texte de Hellemans et al. (2024) : UFB = ultrafast bootstrap, LPP = local posterior probability, sCF = site concordance factor. Les nœuds marqués "monophyletic" ont été retrouvés monophylétiques dans toutes les analyses ; les valeurs non rapportées dans le texte ne sont pas affichées.'
+    lead: >-
+      Cladogramme synthétique redessiné à partir de l'étude phylogénomique de Hellemans et al. (2024, Nature Communications 15: 6724, Fig. 3), fondée sur les éléments ultraconservés (UCE). Les branches pleines sont soutenues par cette étude ; les branches en pointillés indiquent ses zones d'anomalie, où la topologie varie entre analyses concaténées et de coalescence ainsi qu'entre tests topologiques.
+    hint: Survolez (ou naviguez au clavier) pour afficher les notes ; cliquez sur le nom d'un clade pour le replier ou le déplier ; cliquez sur le nom d'un taxon pour ouvrir sa fiche. Utilisez les boutons ci-dessus pour alterner entre les dispositions cladogramme et par rang, et afficher ou masquer les valeurs de support.
+    toolbarLabel: Outils du graphique
+    namesLabel: Noms
+    btnNamesBoth: Chinois + latin
+    btnNamesLatin: Latin uniquement
+    btnNamesZh: Chinois uniquement
+    btnExpand: Tout déplier
+    btnCollapse: Replier Termitidae
+    btnTree: Vue arbre
+    btnTable: Vue tableau
+    btnPrint: Imprimer
+    legendSolid: Trait plein — branches soutenues par les analyses
+    legendDashed: Pointillés — zones d'anomalie, topologie incertaine
+    legendClade: Nom de clade (cliquable)
+    legendFamily: Famille
+    legendSubfamily: Sous-famille
+    colRank: Rang
+    colZh: Nom chinois
+    colLatin: Nom latin
+    colGenera: Genres
+    colSpecies: Espèces
+    colNote: Notes
+    rankClade: Clade
+    rankFamily: Famille
+    rankSubfamily: Sous-famille
+    ariaTree: Phylogénie aux niveaux famille et sous-famille des Isoptera actuels
+    taxaUnit: taxons
+    sourceHeading: Données et références
+    sourceTree: Topologie
+    corroboration: Corroboration mitogénomique
+    sourceList: Inventaire
+    countNote: Les nombres de genres et d'espèces suivent l'inventaire actuel
+    editHint: Cette page est pilotée par _data/phylogeny.json ; modifiez ce fichier pour ajuster la topologie, les noms, les effectifs ou les notes, puis reconstruisez le site.
+    noJs: Le graphique nécessite JavaScript ; utilisez la page d'index pour parcourir la classification.
+  nav_stats: Statistiques
+  nav_data: Données
+  nav_api: API
+  nav_download: Téléchargement
+  nav_blog: Blog
+  nav_guestbook: Livre d'or
+  hero_sub: Noms latins · noms chinois · liste bilingue — 13 familles · 18 sous-familles · 326 genres · 3021 espèces · 68 sous-espèces
+  footer_copy: © 2026 Bennet Green (班奈特格林) · Inventaire des termites (Isoptera actuels)
+  footer_note: Citation libre avec mention de l'auteur · CC BY 4.0 · 13 familles, 326 genres, 3021 espèces, 68 sous-espèces
+  footer_doi: DOI du jeu de données
+  back_top: Haut de page
+  skip_to_content: Aller au contenu principal
+  search_shortcut: Recherche (Ctrl/⌘+K)
+  search_overlay_placeholder: Rechercher dans la liste, les fiches espèces… (Échap pour fermer)
+  search_overlay_all: Voir tous les résultats
+  search_overlay_empty: Aucun résultat correspondant
+  search_overlay_loading: Recherche…
+  search_overlay_close: Fermer
+  ai_chat_placeholder: "Posez une question, ex. « quelles espèces de Coptotermes figurent ici »"
+  ai_chat_heading: "Chat IA (avec votre propre clé API)"
+  ai_chat_lead: "La bulle en bas à droite ouvre un chat intégré à la page. Saisissez votre propre clé API dans Paramètres (OpenAI, Claude, Gemini, DeepSeek, OpenRouter ou tout point de terminaison compatible OpenAI). Lors d'une question, le navigateur interroge d'abord l'index Pagefind local du site, sélectionne les passages pertinents et les envoie avec votre question directement à ce fournisseur, avec des liens vers les pages sources ; ce site ne relaie ni n'enregistre votre clé. Remarque : les abonnements ChatGPT / Claude n'incluent pas de crédits API — créez une clé API distincte."
+  ai_chat_cta: "Ouvrir le chat IA"
+  ai_chat_loading: "Chargement du chat IA…"
+  ai_chat_error: "Impossible de démarrer le chat IA. La recherche plein texte du site reste fonctionnelle."
+  search_local_heading: Recherche plein texte (index local, requêtes jamais envoyées)
+
+  papers_heading: Recherche bibliographique
+  papers_placeholder: "Nom latin, nom chinois ou mots-clés, ex. Coptotermes / molecular phylogeny"
+  papers_search: Rechercher
+  papers_hint: "Par défaut, seule la littérature sur les termites (Isoptera) est interrogée. Séparez plusieurs mots-clés par des espaces ; tous doivent correspondre (utilisez des guillemets pour les expressions), ex. « molecular phylogeny ». Les termes courants chinois/anglais sont étendus automatiquement. Couverture des résumés : environ 60–70 %."
+  papers_examples: Exemples
+  papers_synonyms: Inclure les synonymes
+  papers_chinese_only: Articles en chinois uniquement
+  papers_has_abstract: Avec résumé uniquement
+  papers_scope: Littérature sur les termites uniquement
+  papers_fulltext: Recherche plein texte
+  papers_sort: Trier
+  papers_sort_relevance: Pertinence
+  papers_sort_newest: Plus récents
+  papers_sort_cited: Plus cités
+  papers_loading: Recherche…
+  papers_results: "{n} résultats trouvés"
+  papers_no_results: "Aucun article correspondant trouvé. Essayez moins de mots-clés, désactivez « Littérature sur les termites uniquement » ou activez « Recherche plein texte » ; vous pouvez aussi utiliser les liens externes ci-dessous."
+  papers_error: "Échec de la recherche : {msg}. Réessayez plus tard ou utilisez les liens externes ci-dessous."
+  papers_cached: La recherche en direct est indisponible ; affichage des articles au niveau du genre mis en cache sur ce site.
+  papers_more: Charger plus
+  papers_abstract: Résumé
+  papers_show_abstract: Afficher le résumé
+  papers_hide_abstract: Masquer le résumé
+  papers_no_abstract: Aucun résumé
+  papers_try_abstract: Tenter de récupérer le résumé
+  papers_try_abstract_loading: Récupération…
+  papers_abstract_source: Source du résumé
+  papers_external: Rechercher sur d'autres plateformes
+  papers_copy: Copier la référence
+  papers_copied: Copié
+  papers_cite_gbt: GB/T 7714
+  papers_cite_bibtex: BibTeX
+  papers_cite_ris: RIS
+  papers_synonym_badge: synonyme
+  papers_cached_badge: cache du site
+  papers_source_openalex: OpenAlex
+  papers_source_crossref: Crossref
+  papers_source_s2: Semantic Scholar
+  papers_source_cache: Cache du site
+  papers_abstract_note: Les résumés proviennent de métadonnées ouvertes ; les droits d'auteur appartiennent aux auteurs/éditeurs d'origine. À titre indicatif uniquement — veuillez consulter l'original.
+  papers_cited: citations
+  papers_clear: Effacer
+  papers_synonym_count: "{n} synonymes"
+  papers_cache_download: Télécharger le cache bibliographique du site (JSON, résumés inclus)
+
+
+pt:
+  lang_label: Português
+  brand: Lista de Cupins
+  brand_sub: 13 famílias · 326 gêneros · 3.021 espécies
+  nav_label: Navegação principal
+  theme_toggle: "Alternar entre modo claro e escuro"
+  theme_to_light: "Mudar para o modo claro"
+  theme_to_dark: "Mudar para o modo escuro"
+  nav_home: Início
+  nav_list: Índice da lista
+  nav_basics: Conceitos básicos
+  nav_identify: Identificar
+  identify_heading: Chave de identificação interativa
+  nav_search: Busca
+  nav_papers: Artigos
+  nav_phylogeny: Filogenia
+  phylogeny:
+    heading: Filogenia em nível de família e subfamília
+    sep: ": "
+    listSummary: 13 famílias · 18 subfamílias · 326 gêneros · 3021 espécies
+    modeLabel: Layout
+    lead2: Cryptocercus (Cryptocercidae) é usado como grupo externo, assim como nos dois artigos de referência; a comparação nó a nó com o primeiro artigo (Song et al. 2026, mitogenomas) está disponível na visão Comparação.
+    btnCompare: Comparação
+    colNode: Nó
+    colHellemans: Hellemans 2024 (UCE)
+    colSong: Song 2026 (mitogenomas; UFB AA/NT123/rRNA)
+    colVerdict: Parecer
+    statusAgree: Concorda
+    statusConflict: Conflito
+    statusPartial: Parcial / não resolvido
+    compareSummary: 'Em relação à árvore mitogenômica de Song et al. (2026): {a} nós concordam, {b} em conflito, {c} parciais ou não resolvidos; abra a visão Comparação para detalhes nó a nó.'
+    compareLead: 'Comparação nó a nó dos dois artigos de referência: os resultados filogenômicos com UCE de Hellemans et al. (2024), que a árvore segue, e os resultados mitogenômicos de Song et al. (2026) (13 famílias mais sete grupos externos de Cryptocercus; valores de UFBoot para PCG_AA / PCG_NT123 / PCG_rRNA). O parecer compara apenas a relação no nó correspondente da árvore atual.'
+    btnModeCladogram: Cladograma
+    btnModeRank: Por categoria
+    btnSupport: Suporte
+    colSupport: Suporte
+    guideClade: Clado
+    guideFamily: Família
+    guideSubfamily: Subfamília
+    supportHint: 'Os valores de suporte seguem o texto de Hellemans et al. (2024): UFB = ultrafast bootstrap, LPP = local posterior probability, sCF = site concordance factor. Nós marcados como "monophyletic" foram recuperados como monofiléticos em todas as análises; valores não informados no texto não são exibidos.'
+    lead: >-
+      Cladograma resumido redesenhado a partir do estudo filogenômico de Hellemans et al. (2024, Nature Communications 15: 6724, Fig. 3), que utilizou elementos ultraconservados (UCEs). Ramos contínuos são suportados por esse estudo; ramos tracejados indicam suas zonas de anomalia, onde a topologia varia entre análises concatenadas e de coalescência e entre testes topológicos.
+    hint: Passe o cursor (ou navegue com o teclado) para ver notas; clique no nome de um clado para recolher ou expandir; clique no nome de um táxon para abrir sua página. Use os botões acima para alternar entre os layouts de cladograma e por categoria, e para mostrar ou ocultar valores de suporte.
+    toolbarLabel: Ferramentas do gráfico
+    namesLabel: Nomes
+    btnNamesBoth: Chinês + latim
+    btnNamesLatin: Apenas latim
+    btnNamesZh: Apenas chinês
+    btnExpand: Expandir tudo
+    btnCollapse: Recolher Termitidae
+    btnTree: Visão em árvore
+    btnTable: Visão em tabela
+    btnPrint: Imprimir
+    legendSolid: Linha contínua — ramos suportados pelas análises
+    legendDashed: Linha tracejada — zonas de anomalia, topologia incerta
+    legendClade: Nome do clado (clicável)
+    legendFamily: Família
+    legendSubfamily: Subfamília
+    colRank: Categoria
+    colZh: Nome chinês
+    colLatin: Nome latino
+    colGenera: Gêneros
+    colSpecies: Espécies
+    colNote: Notas
+    rankClade: Clado
+    rankFamily: Família
+    rankSubfamily: Subfamília
+    ariaTree: Filogenia em nível de família e subfamília de Isoptera atuais
+    taxaUnit: táxons
+    sourceHeading: Dados e referências
+    sourceTree: Topologia
+    corroboration: Corroboração mitogenômica
+    sourceList: Lista
+    countNote: As contagens de gêneros e espécies seguem a lista atual
+    editHint: Esta página é gerada a partir de _data/phylogeny.json; edite esse arquivo para alterar a topologia, os nomes, as contagens ou as notas e reconstrua o site.
+    noJs: O gráfico requer JavaScript; use a página da lista para explorar a classificação.
+  nav_stats: Estatísticas
+  nav_data: Dados
+  nav_api: API
+  nav_download: Downloads
+  nav_blog: Blog
+  nav_guestbook: Livro de visitas
+  hero_sub: Nomes latinos · nomes chineses · lista bilíngue — 13 famílias · 18 subfamílias · 326 gêneros · 3021 espécies · 68 subespécies
+  footer_copy: © 2026 Bennet Green (班奈特格林) · Lista de Cupins (Isoptera atuais)
+  footer_note: Citação livre com atribuição · CC BY 4.0 · 13 famílias, 326 gêneros, 3021 espécies, 68 subespécies
+  footer_doi: DOI do conjunto de dados
+  back_top: Voltar ao topo
+  skip_to_content: Ir para o conteúdo principal
+  search_shortcut: Busca (Ctrl/⌘+K)
+  search_overlay_placeholder: Buscar na lista, páginas de espécies… (Esc para fechar)
+  search_overlay_all: Ver todos os resultados
+  search_overlay_empty: Nenhum resultado encontrado
+  search_overlay_loading: Buscando…
+  search_overlay_close: Fechar
+  ai_chat_placeholder: "Faça uma pergunta, ex.: “quais espécies de Coptotermes constam aqui”"
+  ai_chat_heading: "Chat com IA (traga sua própria chave de API)"
+  ai_chat_lead: "O balão no canto inferior direito abre um chat na página. Insira sua própria chave de API em Configurações (OpenAI, Claude, Gemini, DeepSeek, OpenRouter ou qualquer endpoint compatível com OpenAI). Ao perguntar, o navegador primeiro busca no índice Pagefind local deste site, seleciona os trechos relevantes e os envia com sua pergunta diretamente a esse provedor, com links para as páginas de origem; este site não retransmite nem registra sua chave. Nota: assinaturas do ChatGPT / Claude não incluem créditos de API — crie uma chave de API separada."
+  ai_chat_cta: "Abrir o chat com IA"
+  ai_chat_loading: "Carregando o chat com IA…"
+  ai_chat_error: "Não foi possível iniciar o chat com IA. A busca de texto completo do site continua funcionando."
+  search_local_heading: Busca de texto completo (índice local, consultas nunca enviadas)
+
+  papers_heading: Busca bibliográfica
+  papers_placeholder: "Nome latino, nome chinês ou palavras-chave, ex.: Coptotermes / molecular phylogeny"
+  papers_search: Buscar
+  papers_hint: "Por padrão, busca apenas literatura sobre cupins (Isoptera). Separe várias palavras-chave com espaços; todas devem coincidir (use aspas para frases), ex.: “molecular phylogeny”. Termos comuns em chinês/inglês são expandidos automaticamente. A cobertura de resumos é de cerca de 60–70%."
+  papers_examples: Exemplos
+  papers_synonyms: Incluir sinônimos
+  papers_chinese_only: Apenas artigos em chinês
+  papers_has_abstract: Apenas com resumo
+  papers_scope: Apenas literatura sobre cupins
+  papers_fulltext: Busca em texto completo
+  papers_sort: Ordenar
+  papers_sort_relevance: Relevância
+  papers_sort_newest: Mais recentes
+  papers_sort_cited: Mais citados
+  papers_loading: Buscando…
+  papers_results: "{n} resultados encontrados"
+  papers_no_results: "Nenhum artigo correspondente encontrado. Tente menos palavras-chave, desative “Apenas literatura sobre cupins” ou ative “Busca em texto completo”; você também pode usar os links externos abaixo."
+  papers_error: "Falha na busca: {msg}. Tente novamente mais tarde ou use os links externos abaixo."
+  papers_cached: A busca ao vivo está indisponível; exibindo artigos em nível de gênero armazenados em cache neste site.
+  papers_more: Carregar mais
+  papers_abstract: Resumo
+  papers_show_abstract: Mostrar resumo
+  papers_hide_abstract: Ocultar resumo
+  papers_no_abstract: Sem resumo
+  papers_try_abstract: Tentar obter resumo
+  papers_try_abstract_loading: Obtendo…
+  papers_abstract_source: Fonte do resumo
+  papers_external: Buscar em outras plataformas
+  papers_copy: Copiar citação
+  papers_copied: Copiado
+  papers_cite_gbt: GB/T 7714
+  papers_cite_bibtex: BibTeX
+  papers_cite_ris: RIS
+  papers_synonym_badge: sinônimo
+  papers_cached_badge: cache do site
+  papers_source_openalex: OpenAlex
+  papers_source_crossref: Crossref
+  papers_source_s2: Semantic Scholar
+  papers_source_cache: Cache do site
+  papers_abstract_note: Os resumos vêm de metadados abertos; os direitos autorais permanecem com os autores/editores originais. Apenas para referência — consulte o original.
+  papers_cited: citações
+  papers_clear: Limpar
+  papers_synonym_count: "{n} sinônimos"
+  papers_cache_download: Baixar o cache bibliográfico do site (JSON, inclui resumos)
+
+
+de:
+  lang_label: Deutsch
+  brand: Termiten-Checkliste
+  brand_sub: 13 Familien · 326 Gattungen · 3.021 Arten
+  nav_label: Hauptnavigation
+  theme_toggle: "Zwischen hellem und dunklem Modus wechseln"
+  theme_to_light: "Zum hellen Modus wechseln"
+  theme_to_dark: "Zum dunklen Modus wechseln"
+  nav_home: Startseite
+  nav_list: Listenindex
+  nav_basics: Grundlagen
+  nav_identify: Bestimmen
+  identify_heading: Interaktiver Bestimmungsschlüssel
+  nav_search: Suche
+  nav_papers: Literatur
+  nav_phylogeny: Phylogenie
+  phylogeny:
+    heading: Phylogenie auf Familien- und Unterfamilienebene
+    sep: ": "
+    listSummary: 13 Familien · 18 Unterfamilien · 326 Gattungen · 3021 Arten
+    modeLabel: Layout
+    lead2: Cryptocercus (Cryptocercidae) dient wie in beiden Quellpublikationen als Außengruppe; ein Knoten-für-Knoten-Vergleich mit der ersten Studie (Song et al. 2026, Mitogenome) ist in der Vergleichsansicht verfügbar.
+    btnCompare: Vergleich
+    colNode: Knoten
+    colHellemans: Hellemans 2024 (UCE)
+    colSong: Song 2026 (Mitogenome; UFB AA/NT123/rRNA)
+    colVerdict: Bewertung
+    statusAgree: Übereinstimmend
+    statusConflict: Konflikt
+    statusPartial: Teilweise / ungelöst
+    compareSummary: 'Im Vergleich zum Mitogenom-Baum von Song et al. (2026): {a} Knoten stimmen überein, {b} im Konflikt, {c} teilweise oder ungelöst; öffnen Sie die Vergleichsansicht für Details pro Knoten.'
+    compareLead: 'Knoten-für-Knoten-Vergleich beider Quellpublikationen: die UCE-phylogenomischen Ergebnisse von Hellemans et al. (2024), denen der Baum folgt, und die Mitogenom-Ergebnisse von Song et al. (2026) (13 Familien sowie sieben Außengruppen aus Cryptocercus; UFBoot-Werte für PCG_AA / PCG_NT123 / PCG_rRNA). Die Bewertung vergleicht ausschließlich die Beziehung am entsprechenden Knoten des aktuellen Baums.'
+    btnModeCladogram: Kladogramm
+    btnModeRank: Nach Rang
+    btnSupport: Unterstützung
+    colSupport: Unterstützung
+    guideClade: Klade
+    guideFamily: Familie
+    guideSubfamily: Unterfamilie
+    supportHint: 'Die Unterstützungswerte folgen dem Text von Hellemans et al. (2024): UFB = ultrafast bootstrap, LPP = local posterior probability, sCF = site concordance factor. Als "monophyletic" markierte Knoten wurden in allen Analysen als monophyletisch wiedergefunden; im Text nicht berichtete Werte werden nicht angezeigt.'
+    lead: >-
+      Zusammenfassendes Kladogramm, neu gezeichnet nach der phylogenomischen Studie von Hellemans et al. (2024, Nature Communications 15: 6724, Fig. 3) auf Basis ultrakonservierter Elemente (UCEs). Durchgezogene Äste werden von dieser Studie gestützt; gestrichelte Äste markieren ihre Anomaliezonen, in denen die Topologie zwischen konkatenierten und Koaleszenz-Analysen sowie zwischen Topologietests variiert.
+    hint: Fahren Sie mit der Maus darüber (oder nutzen Sie die Tastatur), um Hinweise zu sehen; klicken Sie auf einen Kladennamen zum Ein- oder Ausklappen; klicken Sie auf einen Taxonnamen, um seinen Eintrag zu öffnen. Mit den Schaltflächen oben wechseln Sie zwischen Kladogramm- und Rang-Layout und blenden Unterstützungswerte ein oder aus.
+    toolbarLabel: Diagrammwerkzeuge
+    namesLabel: Namen
+    btnNamesBoth: Chinesisch + Latein
+    btnNamesLatin: Nur Latein
+    btnNamesZh: Nur Chinesisch
+    btnExpand: Alle ausklappen
+    btnCollapse: Termitidae einklappen
+    btnTree: Baumansicht
+    btnTable: Tabellenansicht
+    btnPrint: Drucken
+    legendSolid: Durchgezogen — von den Analysen gestützte Äste
+    legendDashed: Gestrichelt — Anomaliezonen, unsichere Topologie
+    legendClade: Kladenname (anklickbar)
+    legendFamily: Familie
+    legendSubfamily: Unterfamilie
+    colRank: Rang
+    colZh: Chinesischer Name
+    colLatin: Lateinischer Name
+    colGenera: Gattungen
+    colSpecies: Arten
+    colNote: Hinweise
+    rankClade: Klade
+    rankFamily: Familie
+    rankSubfamily: Unterfamilie
+    ariaTree: Phylogenie rezenter Isoptera auf Familien- und Unterfamilienebene
+    taxaUnit: Taxa
+    sourceHeading: Daten und Literatur
+    sourceTree: Topologie
+    corroboration: Mitogenomische Bestätigung
+    sourceList: Checkliste
+    countNote: Gattungs- und Artenzahlen entsprechen der aktuellen Checkliste
+    editHint: Diese Seite wird aus _data/phylogeny.json erzeugt; bearbeiten Sie diese Datei, um Topologie, Namen, Zahlen oder Hinweise zu ändern, und bauen Sie die Website anschließend neu.
+    noJs: Für das Diagramm ist JavaScript erforderlich; nutzen Sie die Checklisten-Seite zum Durchsuchen der Klassifikation.
+  nav_stats: Statistik
+  nav_data: Daten
+  nav_api: API
+  nav_download: Download
+  nav_blog: Blog
+  nav_guestbook: Gästebuch
+  hero_sub: Lateinische Namen · chinesische Namen · zweisprachige Checkliste — 13 Familien · 18 Unterfamilien · 326 Gattungen · 3021 Arten · 68 Unterarten
+  footer_copy: © 2026 Bennet Green (班奈特格林) · Termiten-Checkliste (rezente Isoptera)
+  footer_note: Mit Quellenangabe frei zitierbar · CC BY 4.0 · 13 Familien, 326 Gattungen, 3021 Arten, 68 Unterarten
+  footer_doi: Datensatz-DOI
+  back_top: Nach oben
+  skip_to_content: Zum Hauptinhalt springen
+  search_shortcut: Suche (Ctrl/⌘+K)
+  search_overlay_placeholder: Checkliste, Artseiten durchsuchen… (Esc zum Schließen)
+  search_overlay_all: Alle Ergebnisse anzeigen
+  search_overlay_empty: Keine passenden Ergebnisse
+  search_overlay_loading: Suche läuft…
+  search_overlay_close: Schließen
+  ai_chat_placeholder: "Frage stellen, z. B. „welche Coptotermes-Arten sind hier verzeichnet“"
+  ai_chat_heading: "KI-Chat (eigener API-Key)"
+  ai_chat_lead: "Die Schaltfläche unten rechts öffnet einen Chat direkt auf der Seite. Hinterlegen Sie Ihren eigenen API-Key in den Einstellungen (OpenAI, Claude, Gemini, DeepSeek, OpenRouter oder jeder OpenAI-kompatible Endpunkt). Bei einer Frage durchsucht der Browser zuerst den lokalen Pagefind-Index dieser Website, wählt relevante Abschnitte aus und sendet sie zusammen mit Ihrer Frage direkt an diesen Anbieter, inklusive Links zu den Quellseiten; diese Website leitet Ihren Schlüssel weder weiter noch speichert sie ihn. Hinweis: ChatGPT-/Claude-Abonnements enthalten kein API-Guthaben — erstellen Sie einen separaten API-Key."
+  ai_chat_cta: "KI-Chat öffnen"
+  ai_chat_loading: "KI-Chat wird geladen…"
+  ai_chat_error: "Der KI-Chat konnte nicht gestartet werden. Die Volltextsuche der Website funktioniert weiterhin."
+  search_local_heading: Volltextsuche (lokaler Index, Anfragen werden nicht übertragen)
+
+  papers_heading: Literatursuche
+  papers_placeholder: "Lateinischer Name, chinesischer Name oder Stichwörter, z. B. Coptotermes / molecular phylogeny"
+  papers_search: Suchen
+  papers_hint: "Standardmäßig wird nur Literatur zu Termiten (Isoptera) durchsucht. Mehrere Stichwörter durch Leerzeichen trennen; alle müssen vorkommen (Phrasen in Anführungszeichen), z. B. „molecular phylogeny“. Häufige chinesische/englische Fachbegriffe werden automatisch erweitert. Abstract-Abdeckung ca. 60–70 %."
+  papers_examples: Beispiele
+  papers_synonyms: Synonyme einbeziehen
+  papers_chinese_only: Nur chinesischsprachige Arbeiten
+  papers_has_abstract: Nur mit Abstract
+  papers_scope: Nur Termiten-Literatur
+  papers_fulltext: Volltextsuche
+  papers_sort: Sortierung
+  papers_sort_relevance: Relevanz
+  papers_sort_newest: Neueste
+  papers_sort_cited: Meistzitiert
+  papers_loading: Suche läuft…
+  papers_results: "{n} Ergebnisse gefunden"
+  papers_no_results: "Keine passenden Arbeiten gefunden. Versuchen Sie weniger Stichwörter, deaktivieren Sie „Nur Termiten-Literatur“ oder aktivieren Sie „Volltextsuche“; alternativ nutzen Sie die externen Links unten."
+  papers_error: "Suche fehlgeschlagen: {msg}. Versuchen Sie es später erneut oder nutzen Sie die externen Links unten."
+  papers_cached: Die Live-Suche ist derzeit nicht verfügbar; es werden zwischengespeicherte Publikationen auf Gattungsebene angezeigt.
+  papers_more: Mehr laden
+  papers_abstract: Abstract
+  papers_show_abstract: Abstract anzeigen
+  papers_hide_abstract: Abstract ausblenden
+  papers_no_abstract: Kein Abstract
+  papers_try_abstract: Abstract abrufen
+  papers_try_abstract_loading: Wird abgerufen…
+  papers_abstract_source: Abstract-Quelle
+  papers_external: Auf anderen Plattformen suchen
+  papers_copy: Zitat kopieren
+  papers_copied: Kopiert
+  papers_cite_gbt: GB/T 7714
+  papers_cite_bibtex: BibTeX
+  papers_cite_ris: RIS
+  papers_synonym_badge: Synonym
+  papers_cached_badge: Website-Cache
+  papers_source_openalex: OpenAlex
+  papers_source_crossref: Crossref
+  papers_source_s2: Semantic Scholar
+  papers_source_cache: Website-Cache
+  papers_abstract_note: Abstracts stammen aus offenen Metadaten; das Urheberrecht verbleibt bei den jeweiligen Autorinnen/Autoren bzw. Verlagen. Nur zu Recherchezwecken — bitte prüfen Sie das Original.
+  papers_cited: Zitierungen
+  papers_clear: Zurücksetzen
+  papers_synonym_count: "{n} Synonyme"
+  papers_cache_download: Literatur-Cache der Website herunterladen (JSON, inkl. Abstracts)
+
+
+ja:
+  lang_label: 日本語
+  brand: シロアリ目録
+  brand_sub: 13科 · 326属 · 3,021種
+  nav_label: メインナビゲーション
+  theme_toggle: "ライトモードとダークモードを切り替え"
+  theme_to_light: "ライトモードに切り替え"
+  theme_to_dark: "ダークモードに切り替え"
+  nav_home: ホーム
+  nav_list: 目録索引
+  nav_basics: 基礎知識
+  nav_identify: 同定検索
+  identify_heading: 対話型同定検索表
+  nav_search: 全文検索
+  nav_papers: 文献
+  nav_phylogeny: 系統樹
+  phylogeny:
+    heading: 科・亜科レベルの系統樹
+    sep: "："
+    listSummary: 13科 · 18亜科 · 326属 · 3021種
+    modeLabel: レイアウト
+    lead2: 両出典論文と同様に Cryptocercus（Cryptocercidae）を外群としています。第1論文（Song et al. 2026、ミトゲノム）とのノードごとの比較は「論文比較」ビューで確認できます。
+    btnCompare: 論文比較
+    colNode: ノード
+    colHellemans: Hellemans 2024（UCE）
+    colSong: Song 2026（ミトゲノム；UFB AA/NT123/rRNA）
+    colVerdict: 判定
+    statusAgree: 一致
+    statusConflict: 矛盾
+    statusPartial: 部分的 / 未解決
+    compareSummary: 'Song et al.（2026）のミトゲノム系統樹との比較：一致 {a} ノード、矛盾 {b} ノード、部分的または未解決 {c} ノード。ノード別の詳細は「論文比較」ビューをご覧ください。'
+    compareLead: '2つの出典論文のノードごとの比較：本ページの系統樹が依拠する Hellemans et al.（2024）の UCE 系統ゲノミクス解析結果と、Song et al.（2026）のミトゲノム解析結果（13科＋Cryptocercus 外群7種；PCG_AA / PCG_NT123 / PCG_rRNA の UFBoot 値）。判定は現在の系統樹における対応ノードの関係のみを比較しています。'
+    btnModeCladogram: 分岐図
+    btnModeRank: 階級別
+    btnSupport: 支持率
+    colSupport: 支持率
+    guideClade: クレード
+    guideFamily: 科
+    guideSubfamily: 亜科
+    supportHint: '支持率は Hellemans et al.（2024）の本文に準拠します：UFB = ultrafast bootstrap、LPP = local posterior probability、sCF = site concordance factor。"monophyletic" と記されたノードは全解析で単系統として支持されたことを示します。本文に記載のない数値は表示していません。'
+    lead: >-
+      超保存領域（UCE）を用いた Hellemans et al.（2024, Nature Communications 15: 6724, Fig. 3）の系統ゲノミクス研究に基づき再描画した要約分岐図です。実線は同研究で支持された分岐を、破線は異常帯（anomaly zones）——連結解析と多樹種合祖解析の間、および樹形検定間でトポロジーが変動する箇所——を示します。
+    hint: カーソルを合わせる（またはキーボードでフォーカスする）と注記を表示します。クレード名をクリックすると折りたたみ・展開でき、分類群名をクリックすると該当項目へ移動します。上部ボタンで「分岐図 / 階級別」レイアウトの切替や支持率の表示・非表示が行えます。
+    toolbarLabel: 図のツール
+    namesLabel: 名称表示
+    btnNamesBoth: 中国語＋学名
+    btnNamesLatin: 学名のみ
+    btnNamesZh: 中国語のみ
+    btnExpand: すべて展開
+    btnCollapse: Termitidae を折りたたむ
+    btnTree: 樹形ビュー
+    btnTable: 表ビュー
+    btnPrint: 印刷
+    legendSolid: 実線 — 解析で支持された分岐
+    legendDashed: 破線 — 異常帯、トポロジー不確定
+    legendClade: クレード名（クリック可）
+    legendFamily: 科
+    legendSubfamily: 亜科
+    colRank: 階級
+    colZh: 中国語名
+    colLatin: ラテン学名
+    colGenera: 属
+    colSpecies: 種
+    colNote: 備考
+    rankClade: クレード
+    rankFamily: 科
+    rankSubfamily: 亜科
+    ariaTree: 現生 Isoptera の科・亜科レベル系統樹
+    taxaUnit: 分類群
+    sourceHeading: データと参考文献
+    sourceTree: トポロジー出典
+    corroboration: ミトゲノムによる裏付け
+    sourceList: 目録
+    countNote: 属数・種数は本目録の現行集計に準拠
+    editHint: 本ページの図は _data/phylogeny.json から生成されています。トポロジー・名称・集計数・備考を変更する場合は同ファイルを編集し、サイトを再ビルドしてください。
+    noJs: 図の表示には JavaScript が必要です。分類体系を閲覧するには目録索引ページをご利用ください。
+  nav_stats: 統計
+  nav_data: データ
+  nav_api: API
+  nav_download: ダウンロード
+  nav_blog: ブログ
+  nav_guestbook: 掲示板
+  hero_sub: ラテン学名 · 中国語正名 · 対照目録 — 13科 · 18亜科 · 326属 · 3021種 · 68亜種
+  footer_copy: © 2026 Bennet Green (班奈特格林) · シロアリ目録（現生 Isoptera）
+  footer_note: 出典明記で自由に引用可能 · CC BY 4.0 · 13科 326属 3021種 68亜種
+  footer_doi: データセット DOI
+  back_top: ページ上部へ
+  skip_to_content: メインコンテンツへ移動
+  search_shortcut: 検索（Ctrl/⌘+K）
+  search_overlay_placeholder: 目録や種ページを検索…（Esc で閉じる）
+  search_overlay_all: すべての結果を見る
+  search_overlay_empty: 一致する結果はありません
+  search_overlay_loading: 検索中…
+  search_overlay_close: 閉じる
+  ai_chat_placeholder: "質問を入力（例：「ここに収録されている Coptotermes の種は？」）"
+  ai_chat_heading: "AI チャット（各自の API Key を使用）"
+  ai_chat_lead: "右下のボタンからページ内チャットを開けます。設定にご自身の API Key（OpenAI、Claude、Gemini、DeepSeek、OpenRouter、または OpenAI 互換エンドポイント）を入力してください。質問するとブラウザがまず本サイトのローカル Pagefind 索引を検索し、関連箇所を抽出して質問とともに選択したプロバイダーへ直接送信し、出典ページへのリンク付きで回答を生成します。本サイトはキーを中継・保存しません。注意：ChatGPT / Claude の定額プランには API クレジットは含まれないため、別途 API Key を作成してください。"
+  ai_chat_cta: "AI チャットを開く"
+  ai_chat_loading: "AI チャットを読み込み中…"
+  ai_chat_error: "AI チャットを起動できませんでした。サイト内の全文検索は引き続き利用できます。"
+  search_local_heading: 全文検索（ローカル索引・検索語は外部送信されません）
+
+  papers_heading: 文献検索
+  papers_placeholder: "学名・中国語名・キーワードを入力（例：Coptotermes / molecular phylogeny）"
+  papers_search: 検索
+  papers_hint: "初期設定ではシロアリ（Isoptera）関連文献のみを対象とします。複数キーワードはスペース区切りで AND 検索（フレーズは引用符で囲む）、例：「molecular phylogeny」。主要な中英用語は自動で相互展開されます。要旨の収録率は約 60–70% です。"
+  papers_examples: 検索例
+  papers_synonyms: シノニムを含む
+  papers_chinese_only: 中国語文献のみ
+  papers_has_abstract: 要旨ありのみ
+  papers_scope: シロアリ文献のみ
+  papers_fulltext: 全文検索
+  papers_sort: 並び替え
+  papers_sort_relevance: 関連度順
+  papers_sort_newest: 新着順
+  papers_sort_cited: 被引用数順
+  papers_loading: 検索中…
+  papers_results: "{n} 件見つかりました"
+  papers_no_results: "該当する文献が見つかりませんでした。キーワードを減らす、「シロアリ文献のみ」をオフにする、または「全文検索」を有効にしてみてください。下の外部リンクも利用できます。"
+  papers_error: "検索に失敗しました：{msg}。時間をおいて再試行するか、下の外部リンクをご利用ください。"
+  papers_cached: ライブ検索が利用できないため、本サイトにキャッシュされた属レベル文献を表示しています。
+  papers_more: さらに読み込む
+  papers_abstract: 要旨
+  papers_show_abstract: 要旨を表示
+  papers_hide_abstract: 要旨を隠す
+  papers_no_abstract: 要旨なし
+  papers_try_abstract: 要旨の取得を試す
+  papers_try_abstract_loading: 取得中…
+  papers_abstract_source: 要旨出典
+  papers_external: 他のプラットフォームで検索
+  papers_copy: 引用をコピー
+  papers_copied: コピーしました
+  papers_cite_gbt: GB/T 7714
+  papers_cite_bibtex: BibTeX
+  papers_cite_ris: RIS
+  papers_synonym_badge: シノニム
+  papers_cached_badge: サイトキャッシュ
+  papers_source_openalex: OpenAlex
+  papers_source_crossref: Crossref
+  papers_source_s2: Semantic Scholar
+  papers_source_cache: サイトキャッシュ
+  papers_abstract_note: 要旨はオープンメタデータから取得しており、著作権は原著者・出版社に帰属します。検索参考用ですので必ず原典をご確認ください。
+  papers_cited: 被引用
+  papers_clear: クリア
+  papers_synonym_count: "シノニム {n} 件"
+  papers_cache_download: 本サイトの文献キャッシュをダウンロード（JSON、要旨含む）
+
+
+ar:
+  lang_label: العربية
+  brand: قائمة النمل الأبيض
+  brand_sub: 13 فصيلة · 326 جنساً · 3,021 نوعاً
+  nav_label: التنقل الرئيسي
+  theme_toggle: "التبديل بين الوضع الفاتح والداكن"
+  theme_to_light: "التبديل إلى الوضع الفاتح"
+  theme_to_dark: "التبديل إلى الوضع الداكن"
+  nav_home: الرئيسية
+  nav_list: فهرس القائمة
+  nav_basics: أساسيات
+  nav_identify: التعريف
+  identify_heading: مفتاح التعريف التفاعلي
+  nav_search: بحث
+  nav_papers: الأبحاث
+  nav_phylogeny: الشجرة التطورية
+  phylogeny:
+    heading: الشجرة التطورية على مستوى الفصيلة والأسرة
+    sep: ": "
+    listSummary: 13 فصيلة · 18 أسرة · 326 جنساً · 3021 نوعاً
+    modeLabel: التخطيط
+    lead2: يُستخدم جنس Cryptocercus (Cryptocercidae) كمجموعة خارجية كما في كلتا الدراستين المصدريتين؛ وتتوفر مقارنة عقدة بعقدة مع الدراسة الأولى (Song et al. 2026، الجينومات الميتوكوندرية) في عرض المقارنة.
+    btnCompare: المقارنة
+    colNode: العقدة
+    colHellemans: Hellemans 2024 (UCE)
+    colSong: Song 2026 (الجينومات الميتوكوندرية؛ UFB AA/NT123/rRNA)
+    colVerdict: الحكم
+    statusAgree: متفق
+    statusConflict: متعارض
+    statusPartial: جزئي / غير محسوم
+    compareSummary: 'مقارنةً بشجرة الجينوم الميتوكوندري لدى Song et al. (2026): {a} عقد متفقة، و{b} متعارضة، و{c} جزئية أو غير محسومة؛ افتح عرض المقارنة للاطلاع على تفاصيل كل عقدة.'
+    compareLead: 'مقارنة عقدة بعقدة بين الدراستين المصدريتين: نتائج التطور الجينومي باستخدام UCE لدى Hellemans et al. (2024) التي تتبعها هذه الشجرة، ونتائج الجينوم الميتوكوندري لدى Song et al. (2026) (13 فصيلة بالإضافة إلى سبع مجموعات خارجية من Cryptocercus؛ قيم UFBoot لـ PCG_AA / PCG_NT123 / PCG_rRNA). يقارن الحكم العلاقة عند العقدة المقابلة في الشجرة الحالية فقط.'
+    btnModeCladogram: مخطط تفرعي
+    btnModeRank: حسب المرتبة
+    btnSupport: قيم الدعم
+    colSupport: قيم الدعم
+    guideClade: فرع حيوي
+    guideFamily: فصيلة
+    guideSubfamily: أسرة
+    supportHint: 'تتبع قيم الدعم نص Hellemans et al. (2024): UFB = ultrafast bootstrap، وLPP = local posterior probability، وsCF = site concordance factor. العقد الموسومة بـ "monophyletic" ثبتت أحادية أصلها في جميع التحليلات؛ ولا تُعرض القيم التي لم يرد ذكرها في النص.'
+    lead: >-
+      مخطط تفرعي موجز أُعيد رسمه من دراسة التطور الجينومي لـ Hellemans et al. (2024, Nature Communications 15: 6724, Fig. 3) المعتمدة على العناصر فائقة الحفظ (UCEs). تمثل الخطوط المتصلة الفروع المدعومة في تلك الدراسة، بينما تشير الخطوط المتقطعة إلى مناطق الشذوذ حيث يتباين الطوبولوجيا بين التحليلات المتسلسلة وتحليلات الاندماج وعبر اختبارات الطوبولوجيا.
+    hint: مرّر المؤشر (أو استخدم لوحة المفاتيح) لعرض الملاحظات؛ انقر على اسم الفرع الحيوي لطيّه أو توسيعه؛ انقر على اسم المصنّف لفتح صفحته. استخدم الأزرار أعلاه للتبديل بين التخطيط التفرعي والتخطيط حسب المرتبة، ولإظهار قيم الدعم أو إخفائها.
+    toolbarLabel: أدوات المخطط
+    namesLabel: الأسماء
+    btnNamesBoth: صيني + لاتيني
+    btnNamesLatin: لاتيني فقط
+    btnNamesZh: صيني فقط
+    btnExpand: توسيع الكل
+    btnCollapse: طي Termitidae
+    btnTree: عرض الشجرة
+    btnTable: عرض الجدول
+    btnPrint: طباعة
+    legendSolid: خط متصل — فروع مدعومة بالتحليلات
+    legendDashed: خط متقطع — مناطق شذوذ، طوبولوجيا غير مؤكدة
+    legendClade: اسم الفرع الحيوي (قابل للنقر)
+    legendFamily: فصيلة
+    legendSubfamily: أسرة
+    colRank: المرتبة
+    colZh: الاسم الصيني
+    colLatin: الاسم اللاتيني
+    colGenera: الأجناس
+    colSpecies: الأنواع
+    colNote: ملاحظات
+    rankClade: فرع حيوي
+    rankFamily: فصيلة
+    rankSubfamily: أسرة
+    ariaTree: الشجرة التطورية على مستوى الفصيلة والأسرة لـ Isoptera الحية
+    taxaUnit: مصنّفات
+    sourceHeading: البيانات والمراجع
+    sourceTree: الطوبولوجيا
+    corroboration: التأييد الميتوكوندري
+    sourceList: القائمة
+    countNote: تتبع أعداد الأجناس والأنواع القائمة الحالية
+    editHint: تعتمد هذه الصفحة على الملف _data/phylogeny.json؛ عدّل هذا الملف لتغيير الطوبولوجيا أو الأسماء أو الأعداد أو الملاحظات ثم أعد بناء الموقع.
+    noJs: يتطلب المخطط تفعيل JavaScript؛ استخدم صفحة فهرس القائمة لتصفح التصنيف.
+  nav_stats: إحصاءات
+  nav_data: البيانات
+  nav_api: API
+  nav_download: تنزيل
+  nav_blog: المدونة
+  nav_guestbook: سجل الزوار
+  hero_sub: الأسماء اللاتينية · الأسماء الصينية · قائمة ثنائية اللغة — 13 فصيلة · 18 أسرة · 326 جنساً · 3021 نوعاً · 68 نويعاً
+  footer_copy: © 2026 Bennet Green (班奈特格林) · قائمة النمل الأبيض (Isoptera الحية)
+  footer_note: حر الاقتباس مع نسب المصدر · CC BY 4.0 · 13 فصيلة، 326 جنساً، 3021 نوعاً، 68 نويعاً
+  footer_doi: معرّف DOI لمجموعة البيانات
+  back_top: العودة للأعلى
+  skip_to_content: الانتقال إلى المحتوى الرئيسي
+  search_shortcut: بحث (Ctrl/⌘+K)
+  search_overlay_placeholder: ابحث في القائمة وصفحات الأنواع… (Esc للإغلاق)
+  search_overlay_all: عرض جميع النتائج
+  search_overlay_empty: لا توجد نتائج مطابقة
+  search_overlay_loading: جارٍ البحث…
+  search_overlay_close: إغلاق
+  ai_chat_placeholder: "اطرح سؤالاً، مثلاً: «ما أنواع Coptotermes المسجلة هنا»"
+  ai_chat_heading: "محادثة الذكاء الاصطناعي (باستخدام مفتاح API الخاص بك)"
+  ai_chat_lead: "تفتح الأيقونة في الزاوية السفلية نافذة محادثة داخل الصفحة. أدخل مفتاح API الخاص بك في الإعدادات (OpenAI أو Claude أو Gemini أو DeepSeek أو OpenRouter أو أي نقطة نهاية متوافقة مع OpenAI). عند طرح سؤال، يبحث المتصفح أولاً في فهرس Pagefind المحلي لهذا الموقع، ويختار الفقرات ذات الصلة، ويرسلها مع سؤالك مباشرة إلى المزود المختار مع روابط للصفحات المصدرية؛ لا يقوم هذا الموقع بتمرير مفتاحك أو تسجيله. ملاحظة: اشتراكات ChatGPT / Claude لا تتضمن رصيد API — أنشئ مفتاح API منفصلاً."
+  ai_chat_cta: "فتح محادثة الذكاء الاصطناعي"
+  ai_chat_loading: "جارٍ تحميل محادثة الذكاء الاصطناعي…"
+  ai_chat_error: "تعذّر تشغيل محادثة الذكاء الاصطناعي. لا يزال البحث النصي الكامل في الموقع يعمل."
+  search_local_heading: البحث النصي الكامل (فهرس محلي، لا تُرفع الاستعلامات)
+
+  papers_heading: البحث في الأبحاث
+  papers_placeholder: "اسم لاتيني أو صيني أو كلمات مفتاحية، مثل Coptotermes / molecular phylogeny"
+  papers_search: بحث
+  papers_hint: "يقتصر البحث افتراضياً على أدبيات النمل الأبيض (Isoptera). افصل بين الكلمات المفتاحية بمسافات ويجب تطابقها جميعاً (ضع العبارات بين علامتي اقتباس)، مثل «molecular phylogeny». يتم توسيع المصطلحات الصينية/الإنجليزية الشائعة تلقائياً. تغطية الملخصات نحو 60–70%."
+  papers_examples: أمثلة
+  papers_synonyms: تضمين المرادفات
+  papers_chinese_only: الأبحاث بالصينية فقط
+  papers_has_abstract: بملخص فقط
+  papers_scope: أدبيات النمل الأبيض فقط
+  papers_fulltext: البحث في النص الكامل
+  papers_sort: ترتيب
+  papers_sort_relevance: الصلة
+  papers_sort_newest: الأحدث
+  papers_sort_cited: الأكثر استشهاداً
+  papers_loading: جارٍ البحث…
+  papers_results: "تم العثور على {n} نتيجة"
+  papers_no_results: "لم يُعثر على أبحاث مطابقة. جرّب تقليل الكلمات المفتاحية، أو إيقاف «أدبيات النمل الأبيض فقط»، أو تفعيل «البحث في النص الكامل»؛ ويمكنك أيضاً استخدام الروابط الخارجية أدناه."
+  papers_error: "فشل البحث: {msg}. أعد المحاولة لاحقاً أو استخدم الروابط الخارجية أدناه."
+  papers_cached: البحث المباشر غير متاح حالياً؛ تُعرض الأبحاث المخزنة مؤقتاً على مستوى الجنس من هذا الموقع.
+  papers_more: تحميل المزيد
+  papers_abstract: الملخص
+  papers_show_abstract: عرض الملخص
+  papers_hide_abstract: إخفاء الملخص
+  papers_no_abstract: لا يوجد ملخص
+  papers_try_abstract: محاولة جلب الملخص
+  papers_try_abstract_loading: جارٍ الجلب…
+  papers_abstract_source: مصدر الملخص
+  papers_external: البحث في منصات أخرى
+  papers_copy: نسخ الاستشهاد
+  papers_copied: تم النسخ
+  papers_cite_gbt: GB/T 7714
+  papers_cite_bibtex: BibTeX
+  papers_cite_ris: RIS
+  papers_synonym_badge: مرادف
+  papers_cached_badge: ذاكرة الموقع
+  papers_source_openalex: OpenAlex
+  papers_source_crossref: Crossref
+  papers_source_s2: Semantic Scholar
+  papers_source_cache: ذاكرة الموقع
+  papers_abstract_note: تأتي الملخصات من بيانات وصفية مفتوحة، وتبقى حقوق النشر للمؤلفين/الناشرين الأصليين. للاستدلال البحثي فقط — يُرجى مراجعة الأصل.
+  papers_cited: استشهادات
+  papers_clear: مسح
+  papers_synonym_count: "{n} مرادفات"
+  papers_cache_download: تنزيل ذاكرة الأبحاث المخزنة للموقع (JSON، تشمل الملخصات)
+
+
+hi:
+  lang_label: हिन्दी
+  brand: दीमक सूची
+  brand_sub: 13 कुल · 326 वंश · 3,021 प्रजातियाँ
+  nav_label: मुख्य नेविगेशन
+  theme_toggle: "लाइट और डार्क मोड के बीच स्विच करें"
+  theme_to_light: "लाइट मोड में स्विच करें"
+  theme_to_dark: "डार्क मोड में स्विच करें"
+  nav_home: मुखपृष्ठ
+  nav_list: सूची अनुक्रमणिका
+  nav_basics: मूल बातें
+  nav_identify: पहचान
+  identify_heading: इंटरैक्टिव पहचान कुंजी
+  nav_search: खोज
+  nav_papers: शोधपत्र
+  nav_phylogeny: जातिवृत्त
+  phylogeny:
+    heading: कुल और उपकुल स्तरीय जातिवृत्त
+    sep: ": "
+    listSummary: 13 कुल · 18 उपकुल · 326 वंश · 3021 प्रजातियाँ
+    modeLabel: लेआउट
+    lead2: दोनों स्रोत शोधपत्रों की तरह Cryptocercus (Cryptocercidae) को बाह्य समूह के रूप में उपयोग किया गया है; पहले शोधपत्र (Song et al. 2026, माइटोजीनोम) के साथ नोड-दर-नोड तुलना तुलना दृश्य में उपलब्ध है।
+    btnCompare: तुलना
+    colNode: नोड
+    colHellemans: Hellemans 2024 (UCE)
+    colSong: Song 2026 (माइटोजीनोम; UFB AA/NT123/rRNA)
+    colVerdict: निष्कर्ष
+    statusAgree: सहमत
+    statusConflict: विरोधाभास
+    statusPartial: आंशिक / अनसुलझा
+    compareSummary: 'Song et al. (2026) के माइटोजीनोम वृक्ष की तुलना में: {a} नोड सहमत, {b} विरोधाभासी, {c} आंशिक या अनसुलझे; नोड-दर-नोड विवरण के लिए तुलना दृश्य खोलें।'
+    compareLead: 'दोनों स्रोत शोधपत्रों की नोड-दर-नोड तुलना: Hellemans et al. (2024) के UCE फाइलोजीनोमिक परिणाम, जिनका यह वृक्ष अनुसरण करता है, और Song et al. (2026) के माइटोजीनोम परिणाम (13 कुल तथा सात Cryptocercus बाह्य समूह; PCG_AA / PCG_NT123 / PCG_rRNA के लिए UFBoot मान)। निष्कर्ष केवल वर्तमान वृक्ष के संगत नोड पर संबंध की तुलना करता है।'
+    btnModeCladogram: क्लैडोग्राम
+    btnModeRank: वर्गानुसार
+    btnSupport: समर्थन मान
+    colSupport: समर्थन मान
+    guideClade: क्लैड
+    guideFamily: कुल
+    guideSubfamily: उपकुल
+    supportHint: 'समर्थन मान Hellemans et al. (2024) के मूल पाठ का अनुसरण करते हैं: UFB = ultrafast bootstrap, LPP = local posterior probability, sCF = site concordance factor। "monophyletic" चिह्नित नोड सभी विश्लेषणों में एकस्रोतीय पाए गए; पाठ में न दिए गए मान प्रदर्शित नहीं किए गए हैं।'
+    lead: >-
+      अति-संरक्षित तत्वों (UCEs) का उपयोग करने वाले Hellemans et al. (2024, Nature Communications 15: 6724, Fig. 3) के फाइलोजीनोमिक अध्ययन से पुनः बनाया गया सारांश क्लैडोग्राम। ठोस शाखाएँ उस अध्ययन द्वारा समर्थित हैं; टूटी रेखाएँ उसके विसंगति क्षेत्रों को दर्शाती हैं, जहाँ संयुग्मित और सहसंयोजन विश्लेषणों तथा टोपोलॉजी परीक्षणों के बीच टोपोलॉजी बदलती रहती है।
+    hint: नोट्स देखने के लिए कर्सर ले जाएँ (या कीबोर्ड से फ़ोकस करें); किसी क्लैड को समेटने या फैलाने के लिए उसके नाम पर क्लिक करें; किसी टैक्सोन की प्रविष्टि खोलने के लिए उसके नाम पर क्लिक करें। क्लैडोग्राम और वर्गानुसार लेआउट बदलने तथा समर्थन मान दिखाने या छिपाने के लिए ऊपर दिए गए बटनों का उपयोग करें।
+    toolbarLabel: चार्ट उपकरण
+    namesLabel: नाम
+    btnNamesBoth: चीनी + लैटिन
+    btnNamesLatin: केवल लैटिन
+    btnNamesZh: केवल चीनी
+    btnExpand: सभी फैलाएँ
+    btnCollapse: Termitidae समेटें
+    btnTree: वृक्ष दृश्य
+    btnTable: तालिका दृश्य
+    btnPrint: प्रिंट करें
+    legendSolid: ठोस रेखा — विश्लेषणों द्वारा समर्थित शाखाएँ
+    legendDashed: टूटी रेखा — विसंगति क्षेत्र, अनिश्चित टोपोलॉजी
+    legendClade: क्लैड नाम (क्लिक करने योग्य)
+    legendFamily: कुल
+    legendSubfamily: उपकुल
+    colRank: वर्ग
+    colZh: चीनी नाम
+    colLatin: लैटिन नाम
+    colGenera: वंश
+    colSpecies: प्रजातियाँ
+    colNote: नोट्स
+    rankClade: क्लैड
+    rankFamily: कुल
+    rankSubfamily: उपकुल
+    ariaTree: विद्यमान Isoptera का कुल और उपकुल स्तरीय जातिवृत्त
+    taxaUnit: टैक्सोन
+    sourceHeading: डेटा और संदर्भ
+    sourceTree: टोपोलॉजी
+    corroboration: माइटोजीनोमिक पुष्टि
+    sourceList: सूची
+    countNote: वंश और प्रजाति संख्याएँ वर्तमान सूची के अनुसार हैं
+    editHint: यह पृष्ठ _data/phylogeny.json द्वारा संचालित है; टोपोलॉजी, नाम, संख्या या नोट्स बदलने के लिए उस फ़ाइल को संपादित करें और साइट को पुनः बिल्ड करें।
+    noJs: चार्ट के लिए JavaScript आवश्यक है; वर्गीकरण देखने के लिए सूची पृष्ठ का उपयोग करें।
+  nav_stats: आँकड़े
+  nav_data: डेटा
+  nav_api: API
+  nav_download: डाउनलोड
+  nav_blog: ब्लॉग
+  nav_guestbook: अतिथि पुस्तिका
+  hero_sub: लैटिन नाम · चीनी नाम · द्विभाषी सूची — 13 कुल · 18 उपकुल · 326 वंश · 3021 प्रजातियाँ · 68 उपप्रजातियाँ
+  footer_copy: © 2026 Bennet Green (班奈特格林) · दीमक सूची (विद्यमान Isoptera)
+  footer_note: स्रोत उल्लेख के साथ निःशुल्क उद्धृत करें · CC BY 4.0 · 13 कुल, 326 वंश, 3021 प्रजातियाँ, 68 उपप्रजातियाँ
+  footer_doi: डेटासेट DOI
+  back_top: शीर्ष पर वापस जाएँ
+  skip_to_content: मुख्य सामग्री पर जाएँ
+  search_shortcut: खोज (Ctrl/⌘+K)
+  search_overlay_placeholder: सूची, प्रजाति पृष्ठ खोजें… (बंद करने के लिए Esc)
+  search_overlay_all: सभी परिणाम देखें
+  search_overlay_empty: कोई मिलता-जुलता परिणाम नहीं
+  search_overlay_loading: खोज जारी है…
+  search_overlay_close: बंद करें
+  ai_chat_placeholder: "प्रश्न पूछें, उदा. “यहाँ कौन-सी Coptotermes प्रजातियाँ दर्ज हैं”"
+  ai_chat_heading: "AI चैट (अपनी API Key उपयोग करें)"
+  ai_chat_lead: "नीचे दाएँ कोने का बबल पेज के भीतर चैट खोलता है। सेटिंग्स में अपनी API Key दर्ज करें (OpenAI, Claude, Gemini, DeepSeek, OpenRouter या कोई भी OpenAI-संगत एंडपॉइंट)। प्रश्न पूछने पर ब्राउज़र पहले इस साइट के स्थानीय Pagefind इंडेक्स में खोजता है, संबंधित अंश चुनता है और उन्हें आपके प्रश्न के साथ सीधे उस प्रदाता को भेजता है, साथ ही स्रोत पृष्ठों के लिंक देता है; यह साइट आपकी कुंजी को न तो रिले करती है और न ही सहेजती है। नोट: ChatGPT / Claude सब्सक्रिप्शन में API क्रेडिट शामिल नहीं होते — अलग से API Key बनाएँ।"
+  ai_chat_cta: "AI चैट खोलें"
+  ai_chat_loading: "AI चैट लोड हो रहा है…"
+  ai_chat_error: "AI चैट शुरू नहीं हो सका। साइट की पूर्ण-पाठ खोज अभी भी कार्य कर रही है।"
+  search_local_heading: पूर्ण-पाठ खोज (स्थानीय इंडेक्स, प्रश्न कभी अपलोड नहीं होते)
+
+  papers_heading: साहित्य खोज
+  papers_placeholder: "लैटिन नाम, चीनी नाम या मुख्य शब्द, उदा. Coptotermes / molecular phylogeny"
+  papers_search: खोजें
+  papers_hint: "डिफ़ॉल्ट रूप से केवल दीमक (Isoptera) साहित्य में खोजा जाता है। एक से अधिक मुख्य शब्दों को स्पेस से अलग करें; सभी का मेल होना आवश्यक है (वाक्यांश के लिए उद्धरण चिह्न लगाएँ), उदा. “molecular phylogeny”। सामान्य चीनी/अंग्रेज़ी शब्द स्वतः विस्तारित हो जाते हैं। सारांश कवरेज लगभग 60–70% है।"
+  papers_examples: उदाहरण
+  papers_synonyms: पर्यायवाची शामिल करें
+  papers_chinese_only: केवल चीनी भाषा के शोधपत्र
+  papers_has_abstract: केवल सारांश सहित
+  papers_scope: केवल दीमक साहित्य
+  papers_fulltext: पूर्ण-पाठ खोज
+  papers_sort: क्रमबद्ध करें
+  papers_sort_relevance: प्रासंगिकता
+  papers_sort_newest: नवीनतम
+  papers_sort_cited: सर्वाधिक उद्धृत
+  papers_loading: खोज जारी है…
+  papers_results: "{n} परिणाम मिले"
+  papers_no_results: "कोई मिलता-जुलता शोधपत्र नहीं मिला। कम मुख्य शब्द आज़माएँ, “केवल दीमक साहित्य” बंद करें, या “पूर्ण-पाठ खोज” सक्षम करें; आप नीचे दिए गए बाहरी लिंक भी उपयोग कर सकते हैं।"
+  papers_error: "खोज विफल रही: {msg}। बाद में पुनः प्रयास करें या नीचे दिए गए बाहरी लिंक का उपयोग करें।"
+  papers_cached: लाइव खोज उपलब्ध नहीं है; इस साइट पर कैश किए गए वंश-स्तरीय शोधपत्र दिखाए जा रहे हैं।
+  papers_more: और लोड करें
+  papers_abstract: सारांश
+  papers_show_abstract: सारांश दिखाएँ
+  papers_hide_abstract: सारांश छिपाएँ
+  papers_no_abstract: कोई सारांश नहीं
+  papers_try_abstract: सारांश प्राप्त करने का प्रयास करें
+  papers_try_abstract_loading: प्राप्त किया जा रहा है…
+  papers_abstract_source: सारांश स्रोत
+  papers_external: अन्य प्लेटफ़ॉर्म पर खोजें
+  papers_copy: उद्धरण कॉपी करें
+  papers_copied: कॉपी हो गया
+  papers_cite_gbt: GB/T 7714
+  papers_cite_bibtex: BibTeX
+  papers_cite_ris: RIS
+  papers_synonym_badge: पर्यायवाची
+  papers_cached_badge: साइट कैश
+  papers_source_openalex: OpenAlex
+  papers_source_crossref: Crossref
+  papers_source_s2: Semantic Scholar
+  papers_source_cache: साइट कैश
+  papers_abstract_note: सारांश खुले मेटाडेटा से प्राप्त होते हैं; कॉपीराइट मूल लेखकों/प्रकाशकों के पास रहता है। केवल संदर्भ हेतु — कृपया मूल शोधपत्र जाँचें।
+  papers_cited: उद्धरण
+  papers_clear: साफ़ करें
+  papers_synonym_count: "{n} पर्यायवाची"
+  papers_cache_download: साइट का शोधपत्र कैश डाउनलोड करें (JSON, सारांश सहित)

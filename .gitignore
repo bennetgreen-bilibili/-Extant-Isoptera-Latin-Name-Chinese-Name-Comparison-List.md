@@ -3,6 +3,40 @@ _site/
 _site-*/
 _langsrc/
 
+# 多语种构建期生成的分布查找表（仅保留既有 es，其余 CI 按需生成避免膨胀）
+_data/distribution_*.json
+!_data/distribution_es.json
+
+# 新增语种构建期生成的分类/物种页（CI matrix 并行生成，不提交进 Git）
+/vi/species/
+/vi/genus/
+/vi/subfamily/
+/vi/family/
+/fr/species/
+/fr/genus/
+/fr/subfamily/
+/fr/family/
+/pt/species/
+/pt/genus/
+/pt/subfamily/
+/pt/family/
+/de/species/
+/de/genus/
+/de/subfamily/
+/de/family/
+/ja/species/
+/ja/genus/
+/ja/subfamily/
+/ja/family/
+/ar/species/
+/ar/genus/
+/ar/subfamily/
+/ar/family/
+/hi/species/
+/hi/genus/
+/hi/subfamily/
+/hi/family/
+
 # Python
 __pycache__/
 *.pyc

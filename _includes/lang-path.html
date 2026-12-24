@@ -1,7 +1,13 @@
 {%- assign _lp_segs = page.url | split: '/' -%}
 {%- assign path_no_lang = page.url -%}
-{%- if _lp_segs[1] == 'en' or _lp_segs[1] == 'es' -%}
-  {%- assign _lp_cut = _lp_segs[1] | size | plus: 1 -%}
-  {%- assign path_no_lang = page.url | slice: _lp_cut, 100000 -%}
-  {%- if path_no_lang == '' -%}{%- assign path_no_lang = '/' -%}{%- endif -%}
+{%- if _lp_segs.size > 1 and _lp_segs[1] != '' -%}
+  {%- assign _lp_cand = '/' | append: _lp_segs[1] -%}
+  {%- for _lp_l in site.langs -%}
+    {%- if _lp_l.prefix == _lp_cand -%}
+      {%- assign _lp_cut = _lp_segs[1] | size | plus: 1 -%}
+      {%- assign path_no_lang = page.url | slice: _lp_cut, 100000 -%}
+      {%- if path_no_lang == '' -%}{%- assign path_no_lang = '/' -%}{%- endif -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
 {%- endif -%}

@@ -223,6 +223,7 @@ permalink: /
     <p><strong>QQ 群</strong>：「班奈特格林的主巢」<code>952218784</code>（在 QQ 搜索群号加入）</p>
     <p><strong>邮箱</strong>：<a href="mailto:Termite-Extant-Isoptera@protonmail.com">Termite-Extant-Isoptera@protonmail.com</a></p>
     <p>也可以直接在<a href="{{ site.base_url }}/guestbook/">留言板</a>留言，或订阅 <a href="{{ site.base_url }}/changelog.atom">Atom 版本记录</a>。</p>
+    <p><strong>多语言翻译说明</strong>：站内各语言版本均包含机器翻译内容；作者仅具备人工核对中文与英文的能力。如发现译文错误或术语不当，欢迎通过上方邮箱或<a href="{{ site.base_url }}/guestbook/">留言板</a>指正。</p>
   </div>
 </section>
 
@@ -235,7 +236,7 @@ permalink: /
  "url": "{{ site.base_url }}/",
  "name": {{ site.title_zh | jsonify }},
  "alternateName": {{ site.title_en | jsonify }},
- "inLanguage": ["zh-CN", "en", "es"],
+ "inLanguage": ["zh-CN", "en", "es", "vi", "fr", "pt", "de", "ja", "ar", "hi"],
  "publisher": { "@type": "Person", "name": "班奈特格林" },
  "potentialAction": {
   "@type": "SearchAction",

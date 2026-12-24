@@ -58,6 +58,10 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "_langsrc"
 
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from langs import MIN_SOURCE_PAGES, NON_ROOT_LANGS, ROOT_LANG, SLICES  # noqa: E402
+
 # 三种语言切片共用：站点配置 + 模板/数据/样式/插件目录 + 两处「页面会全站枚举」的东西。
 # `_posts` 与 `downloads/` 必须三份都带：`blog.md`/`en/blog.md`/`es/blog.md` 用 `site.posts`、
 # `download.md`/`en/download.md`/`es/download.md` 用 `site.static_files | where contains '/downloads/'`，
@@ -77,8 +81,11 @@ SHARED = (
     "robots.txt",
 )
 
-# 每种语言切片额外挂的目录（zh 另外还要挂根目录下所有非 _/. 开头的条目，见 main()）
-LANG_DIRS = {"zh": (), "en": ("en",), "es": ("es",)}
+# 每种语言切片额外挂的目录（根语言另外还要挂根目录下所有非 _/. 开头的条目，见 main()）
+LANG_DIRS: dict[str, tuple[str, ...]] = {
+    ROOT_LANG: (),
+    **{lang: (lang,) for lang in NON_ROOT_LANGS},
+}
 
 # 只有中文切片需要的集合/根目录（en/es 页面不引用它们：模板里 site.species 出现 0 次）
 ZH_ONLY = ("_species",)
@@ -140,7 +147,7 @@ def _root_entries_for_zh() -> list[str]:
     for entry in sorted(os.listdir(REPO)):
         if entry.startswith(("_", ".")):
             continue
-        if entry in ("en", "es"):
+        if entry in NON_ROOT_LANGS:
             continue
         if entry in excluded:  # _config.yml 已排除的发布面卫生条目，无需链入
             continue
@@ -150,15 +157,24 @@ def _root_entries_for_zh() -> list[str]:
     return names
 
 
-def build() -> int:
-    if OUT.exists():
-        shutil.rmtree(OUT)
+def build(target_lang: str = "all") -> int:
+    langs = SLICES if target_lang == "all" else (target_lang,)
+    if target_lang == "all":
+        if OUT.exists():
+            shutil.rmtree(OUT)
+    else:
+        if target_lang not in SLICES:
+            print(f"::error::未知语言切片：{target_lang}（可选：{', '.join(SLICES)}）", file=sys.stderr)
+            return 1
+        target_dir = OUT / target_lang
+        if target_dir.exists():
+            shutil.rmtree(target_dir)
     total = 0
-    for lang in ("zh", "en", "es"):
+    for lang in langs:
         slice_dir = OUT / lang
         slice_dir.mkdir(parents=True, exist_ok=True)
         wanted = list(SHARED) + list(LANG_DIRS[lang])
-        if lang == "zh":
+        if lang == ROOT_LANG:
             wanted += list(ZH_ONLY) + _root_entries_for_zh()
         missing = []
         for name in wanted:
@@ -174,14 +190,23 @@ def build() -> int:
     return 0
 
 
-def check(min_zh: int = 1000, min_lang: int = 3000) -> int:
+def check(
+    min_zh: int | None = None,
+    min_lang: int | None = None,
+    target_lang: str = "all",
+) -> int:
     problems: list[str] = []
     if not OUT.exists():
         print(f"::error::切片目录不存在：{OUT}（先运行 python _tools/make_lang_sources.py）", file=sys.stderr)
         return 1
 
+    if target_lang != "all" and target_lang not in SLICES:
+        print(f"::error::未知语言切片：{target_lang}（可选：{', '.join(SLICES)}）", file=sys.stderr)
+        return 1
+    langs = SLICES if target_lang == "all" else (target_lang,)
+
     pages: dict[str, set[str]] = {}
-    for lang in ("zh", "en", "es"):
+    for lang in langs:
         slice_dir = OUT / lang
         if not slice_dir.is_dir():
             problems.append(f"缺切片目录 {slice_dir}")
@@ -200,47 +225,55 @@ def check(min_zh: int = 1000, min_lang: int = 3000) -> int:
                 continue
             rel = path.relative_to(slice_dir).as_posix()
             top = rel.split("/", 1)[0]
-            if top in _SHARED_TOP:  # 三份切片共用的配置/模板/数据/帖子/下载区，不算页面重叠
+            if top in _SHARED_TOP:  # 各切片共用的配置/模板/数据/帖子/下载区，不算页面重叠
                 continue
             found.add(rel)
         pages[lang] = found
 
-    # 互不重叠：同一个页面不能出现在两份切片里（否则合并时会被判成冲突）
-    for a, b in (("zh", "en"), ("zh", "es"), ("en", "es")):
-        if a in pages and b in pages:
-            overlap = pages[a] & pages[b]
-            if overlap:
-                sample = ", ".join(sorted(overlap)[:5])
-                problems.append(f"{a} 与 {b} 切片有 {len(overlap)} 个重叠文件，例如 {sample}")
+    # 互不重叠：同一个页面不能出现在两份切片里（仅全量校验时比对跨切片）
+    if len(langs) > 1:
+        for i, a in enumerate(langs):
+            for b in langs[i + 1:]:
+                if a in pages and b in pages:
+                    overlap = pages[a] & pages[b]
+                    if overlap:
+                        sample = ", ".join(sorted(overlap)[:5])
+                        problems.append(f"{a} 与 {b} 切片有 {len(overlap)} 个重叠文件，例如 {sample}")
 
-    # 语言目录归属：zh 不许有 en/ es/；en/es 切片不许有自己的语言目录之外的东西
-    if "zh" in pages:
-        leaked = sorted(p for p in pages["zh"] if p.startswith(("en/", "es/")))
+    non_root_prefixes = tuple(f"{l}/" for l in NON_ROOT_LANGS)
+
+    # 语言目录归属：根语言不许有其他语言目录；非根语言切片不许有自身目录之外的东西
+    if ROOT_LANG in pages:
+        leaked = sorted(p for p in pages[ROOT_LANG] if p.startswith(non_root_prefixes))
         if leaked:
-            problems.append(f"zh 切片混进了 {len(leaked)} 个 en/es 页面，例如 {leaked[0]}")
-    for lang in ("en", "es"):
-        if lang not in pages:
+            problems.append(f"{ROOT_LANG} 切片混进了 {len(leaked)} 个非根语言页面，例如 {leaked[0]}")
+    for lang in langs:
+        if lang == ROOT_LANG or lang not in pages:
             continue
         foreign = sorted(p for p in pages[lang] if not p.startswith(lang + "/"))
         if foreign:
             problems.append(f"{lang} 切片混进了 {len(foreign)} 个非 {lang}/ 文件，例如 {foreign[0]}")
-        other = "es" if lang == "en" else "en"
-        leaked = sorted(p for p in pages[lang] if p.startswith(other + "/"))
-        if leaked:
-            problems.append(f"{lang} 切片混进了 {len(leaked)} 个 {other} 页面，例如 {leaked[0]}")
+        other_prefixes = tuple(f"{l}/" for l in NON_ROOT_LANGS if l != lang)
+        if other_prefixes:
+            leaked = sorted(p for p in pages[lang] if p.startswith(other_prefixes))
+            if leaked:
+                problems.append(f"{lang} 切片混进了 {len(leaked)} 个其他语言页面，例如 {leaked[0]}")
 
-    # 中文切片的量级体检：物种页与根页面都在，且没有把 en/es 目录整个漏掉
-    if "zh" in pages:
-        n_species = sum(1 for p in pages["zh"] if p.startswith("_species/") and p.endswith(".md"))
-        if n_species < min_zh:
-            problems.append(f"zh 切片只有 {n_species} 个 _species 页面，明显不对（应在 {min_zh} 以上）")
-        if not any(p == "index.md" for p in pages["zh"]):
-            problems.append("zh 切片缺根页面 index.md")
-    for lang in ("en", "es"):
-        if lang in pages:
-            n = sum(1 for p in pages[lang] if p.startswith(lang + "/") and p.endswith(".md"))
-            if n < min_lang:
-                problems.append(f"{lang} 切片只有 {n} 个 {lang}/ 页面（应在 {min_lang} 以上）")
+    # 量级体检：物种页与根页面都在，非根语言达到配置的源页下限
+    if ROOT_LANG in pages:
+        zh_floor = MIN_SOURCE_PAGES.get(ROOT_LANG, 1000) if min_zh is None else min_zh
+        n_species = sum(1 for p in pages[ROOT_LANG] if p.startswith("_species/") and p.endswith(".md"))
+        if n_species < zh_floor:
+            problems.append(f"{ROOT_LANG} 切片只有 {n_species} 个 _species 页面，明显不对（应在 {zh_floor} 以上）")
+        if not any(p == "index.md" for p in pages[ROOT_LANG]):
+            problems.append(f"{ROOT_LANG} 切片缺根页面 index.md")
+    for lang in langs:
+        if lang == ROOT_LANG or lang not in pages:
+            continue
+        lang_floor = MIN_SOURCE_PAGES.get(lang, 1) if min_lang is None else min_lang
+        n = sum(1 for p in pages[lang] if p.startswith(lang + "/") and p.endswith(".md"))
+        if n < lang_floor:
+            problems.append(f"{lang} 切片只有 {n} 个 {lang}/ 页面（应在 {lang_floor} 以上）")
 
     if problems:
         for p in problems:
@@ -257,17 +290,19 @@ def main() -> int:
             stream.reconfigure(encoding="utf-8", errors="replace")  # type: ignore[attr-defined]
         except Exception:  # noqa: BLE001 - 老 Python / 非标准流时保持原样
             pass
-    ap = argparse.ArgumentParser(description="生成/校验三语言构建切片（_langsrc/）")
+    ap = argparse.ArgumentParser(description="生成/校验多语言构建切片（_langsrc/）")
     ap.add_argument("--check", action="store_true", help="只校验切片，不重建")
-    ap.add_argument("--min-zh", type=int, default=1000,
-                    help="zh 切片 _species 页面数的下限（在裁剪过的小样站点上调试时可调小）")
-    ap.add_argument("--min-lang", type=int, default=3000,
-                    help="en/es 切片各语言页面数的下限（同上）")
+    ap.add_argument("--lang", default="all",
+                    help=f"只构建/校验单个语言切片（默认 all；可选：{', '.join(SLICES)}）")
+    ap.add_argument("--min-zh", type=int, default=None,
+                    help="zh 切片 _species 页面数的下限（默认读 langs.py）")
+    ap.add_argument("--min-lang", type=int, default=None,
+                    help="非根语言切片各语言页面数的下限（默认读 langs.py）")
     args = ap.parse_args()
     if args.check:
-        return check(min_zh=args.min_zh, min_lang=args.min_lang)
+        return check(min_zh=args.min_zh, min_lang=args.min_lang, target_lang=args.lang)
     print("生成语言切片：")
-    return build()
+    return build(target_lang=args.lang)
 
 
 if __name__ == "__main__":

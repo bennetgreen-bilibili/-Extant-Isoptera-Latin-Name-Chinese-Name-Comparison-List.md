@@ -3,6 +3,68 @@ title: "白蚁名录 — 现生等翅下目 | Termite Checklist — Extant Isopt
 title_zh: 白蚁名录 — 现生等翅下目
 title_en: Termite Checklist — Extant Isoptera
 title_es: Lista de termitas — Isópteros actuales
+title_vi: Danh lục Mối — Isoptera hiện sinh
+title_fr: Inventaire des termites — Isoptera actuels
+title_pt: Lista de Cupins — Isoptera atuais
+title_de: Termiten-Checkliste — rezente Isoptera
+title_ja: シロアリ目録 — 現生 Isoptera
+title_ar: قائمة النمل الأبيض — Isoptera الحية
+title_hi: दीमक सूची — विद्यमान Isoptera
+# 已启用语言（顺序即下拉菜单顺序；full: true 表示全站含物种页，false 表示仅启用 L0/L1 核心页）
+langs:
+  - code: zh-CN
+    prefix: ""
+    title_key: title_zh
+    full: true
+  - code: en
+    prefix: /en
+    title_key: title_en
+    full: true
+  - code: es
+    prefix: /es
+    title_key: title_es
+    full: true
+  - code: vi
+    prefix: /vi
+    title_key: title_vi
+    full: false
+  - code: fr
+    prefix: /fr
+    title_key: title_fr
+    full: false
+  - code: pt
+    prefix: /pt
+    title_key: title_pt
+    full: false
+  - code: de
+    prefix: /de
+    title_key: title_de
+    full: false
+  - code: ja
+    prefix: /ja
+    title_key: title_ja
+    full: false
+  - code: ar
+    prefix: /ar
+    title_key: title_ar
+    full: false
+    dir: rtl
+  - code: hi
+    prefix: /hi
+    title_key: title_hi
+    full: false
+# 轻量语言（full: false）已提供的核心页面路径；仅在这些路径输出 hreflang 并直跳对应页
+core_lang_paths:
+  - /
+  - /list/
+  - /basics/
+  - /identify/
+  - /stats/
+  - /data/
+  - /api/
+  - /download/
+  - /guestbook/
+  - /search/
 # feed.xml 将 description 用作 <subtitle>，勿删改结构
 description: >-
   三语（中文/English/Español）

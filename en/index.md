@@ -222,6 +222,7 @@ permalink: /en/
     <p><strong>QQ group</strong>: “班奈特格林的主巢” (Bennet Green's Main Nest), <code>952218784</code></p>
     <p><strong>Email</strong>: <a href="mailto:Termite-Extant-Isoptera@protonmail.com">Termite-Extant-Isoptera@protonmail.com</a></p>
     <p>You can also leave a note on the <a href="{{ site.base_url }}/en/guestbook/">guestbook</a> or subscribe via <a href="{{ site.base_url }}/changelog.atom">Atom</a>.</p>
+    <p><strong>Translation note</strong>: All languages on this site include machine-translated content. The author can only manually verify Chinese and English. If you spot any translation or terminology errors, please report them via email or the <a href="{{ site.base_url }}/en/guestbook/">guestbook</a>.</p>
   </div>
 </section>
 
@@ -234,7 +235,7 @@ permalink: /en/
  "url": "{{ site.base_url }}/",
  "name": {{ site.title_zh | jsonify }},
  "alternateName": {{ site.title_en | jsonify }},
- "inLanguage": ["zh-CN", "en", "es"],
+ "inLanguage": ["zh-CN", "en", "es", "vi", "fr", "pt", "de", "ja", "ar", "hi"],
  "publisher": { "@type": "Person", "name": "班奈特格林" },
  "potentialAction": {
   "@type": "SearchAction",

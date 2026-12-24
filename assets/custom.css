@@ -65,6 +65,18 @@ p{text-wrap:pretty}
 .lang-switch{color:var(--masthead-muted);text-decoration:none;font-size:13px;font-weight:500;padding:2px 0;border-bottom:1.5px solid transparent;transition:color .15s,border-color .15s;white-space:nowrap}
 .lang-switch:hover{color:#fff}
 .lang-switch.is-current{color:#fff;font-weight:600;border-bottom-color:rgba(255,255,255,.75);cursor:default}
+.lang-dropdown{position:relative;z-index:600}
+.lang-dropdown-toggle{list-style:none;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid rgba(255,255,255,.28);border-radius:3px;color:var(--masthead-ink);font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap;user-select:none;transition:background .15s,border-color .15s}
+.lang-dropdown-toggle::-webkit-details-marker{display:none}
+.lang-dropdown-toggle:hover,.lang-dropdown[open] .lang-dropdown-toggle{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6)}
+.lang-dropdown-toggle:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.lang-dropdown-icon{font-size:12px;line-height:1}
+.lang-dropdown-caret{font-size:11px;opacity:.85;transition:transform .15s}
+.lang-dropdown[open] .lang-dropdown-caret{transform:rotate(180deg)}
+.lang-dropdown-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:148px;margin:0;padding:4px;list-style:none;background:var(--paper);border:1px solid var(--line);border-radius:4px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.lang-dropdown-item{display:block;padding:6px 10px;border-radius:2px;color:var(--ink);text-decoration:none;font-size:13px;font-weight:500;white-space:nowrap;transition:background .12s,color .12s}
+.lang-dropdown-item:hover{background:var(--accent-soft,rgba(0,0,0,.06));color:var(--accent-strong);text-decoration:none}
+.lang-dropdown-item.is-current{font-weight:700;color:var(--accent-strong);background:var(--accent-soft,rgba(0,0,0,.05));cursor:default}
 .theme-toggle{display:none;align-items:center;justify-content:center;flex:0 0 auto;width:28px;height:28px;padding:0;border:1px solid rgba(255,255,255,.28);border-radius:2px;background:transparent;color:var(--masthead-ink);cursor:pointer;font:inherit;line-height:1;transition:background .15s,border-color .15s}
 html.theme-js .theme-toggle{display:inline-flex}
 .theme-toggle:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6)}
@@ -601,7 +613,7 @@ body.ai-byok-open{overflow:hidden}
   :root,:root[data-theme]{--paper:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#9a9a9a;--line-soft:#c8c8c8;--accent:#000;--accent-strong:#000;--accent-soft:#efefef;--accent-softer:#f6f6f6;--earth:#000;--earth-soft:#f0f0f0;--shadow-sm:none;--shadow-md:none}
   html{scroll-behavior:auto}
   body{background:#fff!important;color:#000!important;font-size:11pt;line-height:1.5}
-  .hero,.site-nav,.site-footer,.back-top,.search-overlay,.skip-link,.hero-actions,.lang-switch-group,.nav-search-btn,.species-crumbs,.species-lang-nav,.species-siblings,.sibling-more,.species-gallery,.gallery-head,.gallery-grid,.pswp,.species-map,.distribution-map,.leaflet-container,.leaflet-control,.leaflet-control-container,.toc-side,#toc,.ni-controls,.ni-pager,.ni-download,.ni-noscript,.refs-toolbar,.refs-actions,.refs-copy,.cite-copy,.authority-board-link,.authority-report,.authority-report-note{display:none!important}
+  .hero,.site-nav,.site-footer,.back-top,.search-overlay,.skip-link,.hero-actions,.lang-switch-group,.lang-dropdown,.nav-search-btn,.species-crumbs,.species-lang-nav,.species-siblings,.sibling-more,.species-gallery,.gallery-head,.gallery-grid,.pswp,.species-map,.distribution-map,.leaflet-container,.leaflet-control,.leaflet-control-container,.toc-side,#toc,.ni-controls,.ni-pager,.ni-download,.ni-noscript,.refs-toolbar,.refs-actions,.refs-copy,.cite-copy,.authority-board-link,.authority-report,.authority-report-note{display:none!important}
   .content-wrap,.content,.monograph-grid{display:block!important;max-width:none!important;width:auto!important;margin:0!important;padding:0!important}
   .monograph-aside{position:static!important;border-top:1px solid #9a9a9a!important;margin-bottom:12px!important}
   .species-page,.species-authority,.cl-version,.species-cite,.taxa-illustration{background:#fff!important;box-shadow:none!important;border-color:#9a9a9a!important}
