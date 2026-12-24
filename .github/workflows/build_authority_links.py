@@ -479,6 +479,8 @@ def build_entries(taxa: list[dict], existing: dict, args: argparse.Namespace) ->
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {pool.submit(work, t): t for t in todo}
         for future in as_completed(futures):
+            if future.cancelled():
+                continue
             name, entry = future.result()
             if not entry:
                 stopped = True

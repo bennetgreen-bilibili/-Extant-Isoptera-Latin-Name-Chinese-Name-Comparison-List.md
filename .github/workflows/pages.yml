@@ -212,6 +212,7 @@ jobs:
           set -u
           docker pull "$PAGES_IMAGE" || { echo "::error::拉取 $PAGES_IMAGE 失败（网络或 ghcr 限流？）"; exit 1; }
           mkdir -p _tmp/jekyll-logs
+          set +e
           docker run --rm --name "pages-jekyll-$LANG_SLICE" \
             -e GITHUB_WORKSPACE=/src \
             -e INPUT_SOURCE="_langsrc/$LANG_SLICE" \
@@ -225,6 +226,7 @@ jobs:
             -v "$PWD:/src" \
             "$PAGES_IMAGE" > "_tmp/jekyll-logs/$LANG_SLICE.log" 2>&1
           rc=$?
+          set -e
           echo "===== Jekyll [$LANG_SLICE]（末 40 行）====="
           tail -n 40 "_tmp/jekyll-logs/$LANG_SLICE.log" || true
           if [ "$rc" -ne 0 ]; then
